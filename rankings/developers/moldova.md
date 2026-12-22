@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 592</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1107,8 +1107,8 @@
 | 465 | [Doru Furtuna](https://github.com/dorufurtuna) <sub>&#64;dorufurtuna</sub> | **7** | 20 | <sub>Chisinau, Moldova</sub> |
 | 466 | [Vitaly Bicov](https://github.com/himaster) <sub>&#64;himaster</sub> | **7** | 20 | <sub>Chisinau, Moldova</sub> |
 | 467 | [Vadim](https://github.com/ronik-v) <sub>&#64;ronik-v</sub> | **7** | 18 | <sub>Moldova, Kishinev</sub> |
-| 468 | [Marin Rusu](https://github.com/marinrusu1997) <sub>&#64;marinrusu1997</sub> | **7** | 15 | <sub>Balti, Moldova</sub> |
-| 469 | [Nicolae Postica](https://github.com/nicolaepostica) <sub>&#64;nicolaepostica</sub> | **7** | 15 | <sub>Moldova</sub> |
+| 468 | [Nicolae Postica](https://github.com/nicolaepostica) <sub>&#64;nicolaepostica</sub> | **7** | 15 | <sub>Moldova</sub> |
+| 469 | [Marin Rusu](https://github.com/marinrusu1997) <sub>&#64;marinrusu1997</sub> | **7** | 14 | <sub>Balti, Moldova</sub> |
 | 470 | [oliviasv](https://github.com/oliviasv) <sub>&#64;oliviasv</sub> | **7** | 14 | <sub>Orhei, Moldova</sub> |
 | 471 | [Vsevolod Subbotkin](https://github.com/SVGvsevolod) <sub>&#64;SVGvsevolod</sub> | **7** | 14 | <sub>Chisinau, Moldova</sub> |
 | 472 | [Victor Creciun](https://github.com/VictorCreciun) <sub>&#64;VictorCreciun</sub> | **7** | 14 | <sub>Chișinău, Moldova</sub> |

@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Akmyrat03"><img src="https://avatars.githubusercontent.com/u/180042184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akmyrat03"><b>Aky</b></a><br><sub>&#64;Akmyrat03 · 30 followers</sub></td>
+<td><a href="https://github.com/Akmyrat03"><img src="https://avatars.githubusercontent.com/u/180042184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akmyrat03"><b>Aky</b></a><br><sub>&#64;Akmyrat03 · 31 followers</sub></td>
 <td align="right"><b>120</b></td>
 <td align="right">15</td>
 <td align="right">0</td>
@@ -503,37 +503,37 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/nazarovberdi"><img src="https://avatars.githubusercontent.com/u/87562105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazarovberdi"><b>Berdimyrat</b></a><br><sub>&#64;nazarovberdi · 20 followers</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">106</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/agamyratchariyev"><img src="https://avatars.githubusercontent.com/u/65080855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agamyratchariyev"><b>Agamyrat</b></a><br><sub>&#64;agamyratchariyev · 50 followers</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">92</td>
+<td align="right"><b>110</b></td>
+<td align="right">94</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
-<td><a href="https://github.com/mekanio20"><img src="https://avatars.githubusercontent.com/u/145034680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mekanio20"><b>Mekan Baýlyýew</b></a><br><sub>&#64;mekanio20 · 7 followers</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">97</td>
+<td align="right">55</td>
+<td><a href="https://github.com/nazarovberdi"><img src="https://avatars.githubusercontent.com/u/87562105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazarovberdi"><b>Berdimyrat</b></a><br><sub>&#64;nazarovberdi · 20 followers</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">104</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/milkaxq"><img src="https://avatars.githubusercontent.com/u/81508021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milkaxq"><b>Eziz</b></a><br><sub>&#64;milkaxq · 18 followers</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">102</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><a href="https://github.com/mekanio20"><img src="https://avatars.githubusercontent.com/u/145034680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mekanio20"><b>Mekan Baýlyýew</b></a><br><sub>&#64;mekanio20 · 7 followers</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">95</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -584,6 +584,15 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/pp2561291-oss"><img src="https://avatars.githubusercontent.com/u/350401456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pp2561291-oss"><b>Alparslan Myradow</b></a><br><sub>&#64;pp2561291-oss · 2 followers</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">58</td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/aylar23"><img src="https://avatars.githubusercontent.com/u/121233592?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aylar23"><b>Aylar Bayramdurdyyeva</b></a><br><sub>&#64;aylar23 · 11 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">82</td>
@@ -592,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/ErdanJorayev"><img src="https://avatars.githubusercontent.com/u/106279401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErdanJorayev"><b>Erdan</b></a><br><sub>&#64;ErdanJorayev · 5 followers</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">79</td>
@@ -601,20 +610,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bridgecoresystems-cmd"><b>BridgeCore SYSTEMS</b></a><br><sub>&#64;bridgecoresystems-cmd · 114 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">82</td>
 <td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/hudaynazarovbabageldi"><img src="https://avatars.githubusercontent.com/u/154533671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hudaynazarovbabageldi"><b>Babageldi</b></a><br><sub>&#64;hudaynazarovbabageldi · 42 followers</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">82</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -656,15 +656,6 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/Arduinonk"><img src="https://avatars.githubusercontent.com/u/66387419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arduinonk"><b>Turkmen</b></a><br><sub>&#64;Arduinonk · 2 followers</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">75</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/4rchi-nv"><img src="https://avatars.githubusercontent.com/u/91261682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4rchi-nv"><b>Arslan</b></a><br><sub>&#64;4rchi-nv · 8 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">68</td>
@@ -673,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/lightRain0629"><img src="https://avatars.githubusercontent.com/u/135526131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lightRain0629"><b>Umyt</b></a><br><sub>&#64;lightRain0629 · 11 followers</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">66</td>
@@ -682,13 +673,22 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/AsmanHud"><img src="https://avatars.githubusercontent.com/u/100230676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsmanHud"><b>Asman!</b></a><br><sub>&#64;AsmanHud · 4 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">80</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/saggeldi"><img src="https://avatars.githubusercontent.com/u/64743718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saggeldi"><b>Shageldi Alyyew</b></a><br><sub>&#64;saggeldi · 140 followers</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">67</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -701,24 +701,15 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/saggeldi"><img src="https://avatars.githubusercontent.com/u/64743718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saggeldi"><b>Shageldi Alyyew</b></a><br><sub>&#64;saggeldi · 140 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">65</td>
-<td align="right">11</td>
+<td><a href="https://github.com/Arduinonk"><img src="https://avatars.githubusercontent.com/u/66387419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arduinonk"><b>Turkmen</b></a><br><sub>&#64;Arduinonk · 2 followers</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">71</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/pp2561291-oss"><img src="https://avatars.githubusercontent.com/u/350401456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pp2561291-oss"><b>Alparslan Myradow</b></a><br><sub>&#64;pp2561291-oss · 2 followers</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">48</td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/guvanch999"><img src="https://avatars.githubusercontent.com/u/88178412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guvanch999"><b>Guvanch D.</b></a><br><sub>&#64;guvanch999 · 5 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">72</td>
@@ -727,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/kervenov"><img src="https://avatars.githubusercontent.com/u/147517980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kervenov"><b>Kakamyrat</b></a><br><sub>&#64;kervenov · 7 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">70</td>
@@ -736,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Abdyrahmandeveloper"><img src="https://avatars.githubusercontent.com/u/334112753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdyrahmandeveloper"><b>Abdyrahman Döwletgulyýew</b></a><br><sub>&#64;Abdyrahmandeveloper · 0 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">66</td>
@@ -745,9 +736,18 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/rasulow"><img src="https://avatars.githubusercontent.com/u/91959072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasulow"><b>Arslan</b></a><br><sub>&#64;rasulow · 21 followers</sub></td>
 <td align="right"><b>71</b></td>
+<td align="right">68</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/hudaynazarovbabageldi"><img src="https://avatars.githubusercontent.com/u/154533671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hudaynazarovbabageldi"><b>Babageldi</b></a><br><sub>&#64;hudaynazarovbabageldi · 41 followers</sub></td>
+<td align="right"><b>70</b></td>
 <td align="right">68</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1325,7 +1325,7 @@
 - **Measured:** 793 of 793 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 85 of 132 in round 2.
+- **Location discovery:** term 87 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

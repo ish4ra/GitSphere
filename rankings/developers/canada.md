@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 860</sub></a> |
+| <a href="../canada.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 870</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/anshlambagit"><img src="https://avatars.githubusercontent.com/u/187516785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anshlambagit"><b>Ansh Lamba</b></a><br><sub>&#64;anshlambagit</sub></td>
-<td align="right"><b>3,597</b></td>
+<td align="right"><b>3,598</b></td>
 <td align="right">75</td>
 <td><sub>Canada</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/orangeduck"><img src="https://avatars.githubusercontent.com/u/177299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orangeduck"><b>Daniel Holden</b></a><br><sub>&#64;orangeduck</sub></td>
-<td align="right"><b>3,068</b></td>
+<td align="right"><b>3,069</b></td>
 <td align="right">40</td>
 <td><sub>Montreal</sub></td>
 </tr>
@@ -1456,11 +1456,11 @@
 | 798 | [Pascal Lamblin](https://github.com/lamblin) <sub>&#64;lamblin</sub> | **312** | 18 | <sub>Tiohtià:ke / Montréal</sub> |
 | 799 | [Nicholas Brochu](https://github.com/nbrochu) <sub>&#64;nbrochu</sub> | **312** | 6 | <sub>Montréal, Canada</sub> |
 | 800 | [Destination FAANG](https://github.com/DestinationFAANG) <sub>&#64;DestinationFAANG</sub> | **312** | 3 | <sub>canada</sub> |
-| 801 | [Pippin Barr](https://github.com/pippinbarr) <sub>&#64;pippinbarr</sub> | **311** | 159 | <sub>Montréal</sub> |
-| 802 | [Christina Moulton](https://github.com/cmoulton) <sub>&#64;cmoulton</sub> | **311** | 41 | <sub>Kitchener, Ontario, Canada</sub> |
-| 803 | [Ken Nickerson](https://github.com/kcnickerson) <sub>&#64;kcnickerson</sub> | **311** | 3 | <sub>Toronto, ON</sub> |
-| 804 | [Robin Millette](https://github.com/millette) <sub>&#64;millette</sub> | **310** | 3,684 | <sub>Lac-aux-Sables, Québec, Canada</sub> |
-| 805 | [Carl Sverre](https://github.com/carlsverre) <sub>&#64;carlsverre</sub> | **310** | 170 | <sub>Vancouver, BC, Canada</sub> |
+| 801 | [Carl Sverre](https://github.com/carlsverre) <sub>&#64;carlsverre</sub> | **311** | 170 | <sub>Vancouver, BC, Canada</sub> |
+| 802 | [Pippin Barr](https://github.com/pippinbarr) <sub>&#64;pippinbarr</sub> | **311** | 159 | <sub>Montréal</sub> |
+| 803 | [Christina Moulton](https://github.com/cmoulton) <sub>&#64;cmoulton</sub> | **311** | 41 | <sub>Kitchener, Ontario, Canada</sub> |
+| 804 | [Ken Nickerson](https://github.com/kcnickerson) <sub>&#64;kcnickerson</sub> | **311** | 3 | <sub>Toronto, ON</sub> |
+| 805 | [Robin Millette](https://github.com/millette) <sub>&#64;millette</sub> | **310** | 3,684 | <sub>Lac-aux-Sables, Québec, Canada</sub> |
 | 806 | [Patrick Gaskin](https://github.com/pgaskin) <sub>&#64;pgaskin</sub> | **310** | 106 | <sub>Ottawa, Canada</sub> |
 | 807 | [ricky](https://github.com/rickycodes) <sub>&#64;rickycodes</sub> | **309** | 98 | <sub>Canada</sub> |
 | 808 | [Brook Heisler](https://github.com/bheisler) <sub>&#64;bheisler</sub> | **309** | 22 | <sub>Saskatoon</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 906</sub></a> |
+| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/haileys"><img src="https://avatars.githubusercontent.com/u/179065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haileys"><b>Hailey Somerville</b></a><br><sub>&#64;haileys</sub></td>
-<td align="right"><b>9,487</b></td>
+<td align="right"><b>9,490</b></td>
 <td align="right">389</td>
 <td><sub>Naarm / Melbourne</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/jph00"><img src="https://avatars.githubusercontent.com/u/346999?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jph00"><b>Jeremy Howard</b></a><br><sub>&#64;jph00</sub></td>
-<td align="right"><b>7,806</b></td>
+<td align="right"><b>7,809</b></td>
 <td align="right">71</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
@@ -1033,9 +1033,9 @@
 | 391 | [Stanisław Pitucha](https://github.com/viraptor) <sub>&#64;viraptor</sub> | **349** | 185 | <sub>Australia</sub> |
 | 392 | [Daniel Del Core](https://github.com/danieldelcore) <sub>&#64;danieldelcore</sub> | **349** | 51 | <sub>Sydney, Australia</sub> |
 | 393 | [Justin French](https://github.com/justinfrench) <sub>&#64;justinfrench</sub> | **349** | 4 | <sub>Melbourne, Australia</sub> |
-| 394 | [Yogesh Khatri (&#64;swiftforensics)](https://github.com/ydkhatri) <sub>&#64;ydkhatri</sub> | **346** | 46 | <sub>Sydney, Australia</sub> |
-| 395 | [Tim Buchalka](https://github.com/tim-buchalka) <sub>&#64;tim-buchalka</sub> | **346** | 9 | <sub>Adelaide, Australia</sub> |
-| 396 | [Eugene Ware](https://github.com/eugeneware) <sub>&#64;eugeneware</sub> | **345** | 263 | <sub>Melbourne, Australia</sub> |
+| 394 | [Eugene Ware](https://github.com/eugeneware) <sub>&#64;eugeneware</sub> | **346** | 263 | <sub>Melbourne, Australia</sub> |
+| 395 | [Yogesh Khatri (&#64;swiftforensics)](https://github.com/ydkhatri) <sub>&#64;ydkhatri</sub> | **346** | 46 | <sub>Sydney, Australia</sub> |
+| 396 | [Tim Buchalka](https://github.com/tim-buchalka) <sub>&#64;tim-buchalka</sub> | **346** | 9 | <sub>Adelaide, Australia</sub> |
 | 397 | [Gordon Pedersen](https://github.com/deathau) <sub>&#64;deathau</sub> | **344** | 56 | <sub>Australia</sub> |
 | 398 | [Brody McKee](https://github.com/mrmckeb) <sub>&#64;mrmckeb</sub> | **344** | 21 | <sub>Australia</sub> |
 | 399 | [Aaron Dinnage](https://github.com/AaronDinnage) <sub>&#64;AaronDinnage</sub> | **344** | 2 | <sub>Australia</sub> |

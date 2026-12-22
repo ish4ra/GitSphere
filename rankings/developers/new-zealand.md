@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 748</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -871,17 +871,17 @@
 | 237 | [AJ Christensen](https://github.com/fujin) <sub>&#64;fujin</sub> | **129** | 143 | <sub>Rotorua, New Zealand</sub> |
 | 238 | [Pasindu Vidunitha](https://github.com/AlgorithmicPV) <sub>&#64;AlgorithmicPV</sub> | **129** | 7 | <sub>New Zealand</sub> |
 | 239 | [Gardner Bickford](https://github.com/gardner) <sub>&#64;gardner</sub> | **128** | 433 | <sub>New Zealand</sub> |
-| 240 | [Azriel Hoh](https://github.com/azriel91) <sub>&#64;azriel91</sub> | **128** | 223 | <sub>New Zealand</sub> |
+| 240 | [Azriel Hoh](https://github.com/azriel91) <sub>&#64;azriel91</sub> | **127** | 223 | <sub>New Zealand</sub> |
 | 241 | [Piet Geursen](https://github.com/pietgeursen) <sub>&#64;pietgeursen</sub> | **126** | 179 | <sub>Wellington NZ</sub> |
 | 242 | [Marcus Crane](https://github.com/marcus-crane) <sub>&#64;marcus-crane</sub> | **126** | 170 | <sub>Auckland, New Zealand</sub> |
 | 243 | [Steven Mcleod](https://github.com/369gtech) <sub>&#64;369gtech</sub> | **126** | 122 | <sub>Hamilton, New Zealand</sub> |
-| 244 | [Taslim A Hussain](https://github.com/taslim-a-hussain) <sub>&#64;taslim-a-hussain</sub> | **126** | 89 | <sub>Auckland, New Zealand</sub> |
-| 245 | [Matt Harlum](https://github.com/LIV2) <sub>&#64;LIV2</sub> | **126** | 75 | <sub>Auckland, NZ</sub> |
-| 246 | [Chris Barrett](https://github.com/chrisbarrett) <sub>&#64;chrisbarrett</sub> | **126** | 69 | <sub>Auckland, NZ</sub> |
-| 247 | [Anigulig](https://github.com/Anigulig) <sub>&#64;Anigulig</sub> | **126** | 22 | <sub>New Zealand</sub> |
-| 248 | [Robert Ancell](https://github.com/robert-ancell) <sub>&#64;robert-ancell</sub> | **125** | 164 | <sub>Napier, New Zealand</sub> |
-| 249 | [Richard Schneider](https://github.com/richardschneider) <sub>&#64;richardschneider</sub> | **125** | 92 | <sub>Alive and well in Whangaroa Har…</sub> |
-| 250 | [Neo Sun](https://github.com/sunhuachuang) <sub>&#64;sunhuachuang</sub> | **125** | 83 | <sub>Auckland, NZ</sub> |
+| 244 | [Matt Harlum](https://github.com/LIV2) <sub>&#64;LIV2</sub> | **126** | 75 | <sub>Auckland, NZ</sub> |
+| 245 | [Chris Barrett](https://github.com/chrisbarrett) <sub>&#64;chrisbarrett</sub> | **126** | 69 | <sub>Auckland, NZ</sub> |
+| 246 | [Robert Ancell](https://github.com/robert-ancell) <sub>&#64;robert-ancell</sub> | **125** | 164 | <sub>Napier, New Zealand</sub> |
+| 247 | [Richard Schneider](https://github.com/richardschneider) <sub>&#64;richardschneider</sub> | **125** | 92 | <sub>Alive and well in Whangaroa Har…</sub> |
+| 248 | [Neo Sun](https://github.com/sunhuachuang) <sub>&#64;sunhuachuang</sub> | **125** | 83 | <sub>Auckland, NZ</sub> |
+| 249 | [Anigulig](https://github.com/Anigulig) <sub>&#64;Anigulig</sub> | **125** | 22 | <sub>New Zealand</sub> |
+| 250 | [Hamish Mackenzie](https://github.com/hamishmack) <sub>&#64;hamishmack</sub> | **124** | 146 | <sub>New Zealand</sub> |
 
 </details>
 
@@ -890,7 +890,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Hamish Mackenzie](https://github.com/hamishmack) <sub>&#64;hamishmack</sub> | **124** | 146 | <sub>New Zealand</sub> |
+| 251 | [Taslim A Hussain](https://github.com/taslim-a-hussain) <sub>&#64;taslim-a-hussain</sub> | **124** | 89 | <sub>Auckland, New Zealand</sub> |
 | 252 | [Peter Reutemann](https://github.com/fracpete) <sub>&#64;fracpete</sub> | **123** | 164 | <sub>New Zealand</sub> |
 | 253 | [Evan Shaw](https://github.com/edsrzf) <sub>&#64;edsrzf</sub> | **123** | 77 | <sub>Auckland, New Zealand</sub> |
 | 254 | [Matthaus Woolard](https://github.com/hishnash) <sub>&#64;hishnash</sub> | **123** | 63 | <sub>Alexandra, New Zealand</sub> |
@@ -899,10 +899,10 @@
 | 257 | [Oli Treadwell (he/him)](https://github.com/olitreadwell) <sub>&#64;olitreadwell</sub> | **122** | 323 | <sub>Te Whanganui-a-Tara Wellington,…</sub> |
 | 258 | [Lucas Saldanha](https://github.com/lucassaldanha) <sub>&#64;lucassaldanha</sub> | **122** | 103 | <sub>New Zealand</sub> |
 | 259 | [Mark Derricutt](https://github.com/talios) <sub>&#64;talios</sub> | **122** | 103 | <sub>Auckland, New Zealand</sub> |
-| 260 | [Otis Sutton](https://github.com/chopfitzroy) <sub>&#64;chopfitzroy</sub> | **122** | 97 | <sub>New Zealand</sub> |
-| 261 | [Kaarthik Andavar](https://github.com/kaarthik108) <sub>&#64;kaarthik108</sub> | **122** | 47 | <sub>New Zealand</sub> |
-| 262 | [Ruslan Golovinskii](https://github.com/golxzn) <sub>&#64;golxzn</sub> | **122** | 40 | <sub>Auckland, New Zealand</sub> |
-| 263 | [Felix Schlitter](https://github.com/felixSchl) <sub>&#64;felixSchl</sub> | **121** | 163 | <sub>Auckland, New Zealand</sub> |
+| 260 | [Kaarthik Andavar](https://github.com/kaarthik108) <sub>&#64;kaarthik108</sub> | **122** | 47 | <sub>New Zealand</sub> |
+| 261 | [Ruslan Golovinskii](https://github.com/golxzn) <sub>&#64;golxzn</sub> | **122** | 40 | <sub>Auckland, New Zealand</sub> |
+| 262 | [Felix Schlitter](https://github.com/felixSchl) <sub>&#64;felixSchl</sub> | **121** | 163 | <sub>Auckland, New Zealand</sub> |
+| 263 | [Otis Sutton](https://github.com/chopfitzroy) <sub>&#64;chopfitzroy</sub> | **121** | 97 | <sub>New Zealand</sub> |
 | 264 | [Jonathan Guthrie](https://github.com/iamjono) <sub>&#64;iamjono</sub> | **121** | 74 | <sub>Auckland, New Zealand</sub> |
 | 265 | [Ryan Maxwell](https://github.com/ryanmaxwell) <sub>&#64;ryanmaxwell</sub> | **121** | 61 | <sub>Auckland, New Zealand</sub> |
 | 266 | [Slackermanz](https://github.com/Slackermanz) <sub>&#64;Slackermanz</sub> | **121** | 3 | <sub>New Zealand</sub> |
@@ -1680,7 +1680,7 @@
 | Canterbury | 3 | ▏ | #144 <a href="https://github.com/dm-p">&#64;dm-p</a> |
 | Rotorua | 3 | ▏ | #161 <a href="https://github.com/aaronpearce">&#64;aaronpearce</a> |
 | Taranaki | 3 | ▏ | #190 <a href="https://github.com/sirselim">&#64;sirselim</a> |
-| Napier | 3 | ▏ | #248 <a href="https://github.com/robert-ancell">&#64;robert-ancell</a> |
+| Napier | 3 | ▏ | #246 <a href="https://github.com/robert-ancell">&#64;robert-ancell</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,204 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,205 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

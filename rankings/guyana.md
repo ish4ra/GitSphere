@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/panoply.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/panoply/liquify"><b>panoply/liquify</b></a><br><sub>💧 WIP ~ Liquid Language Support</sub></td>
-<td align="right"><b>68</b></td>
+<td align="right"><b>69</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
@@ -736,7 +736,7 @@
 | JavaScript | 13 | ██████▌ | 40 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
 | Python | 11 | █████▌ | 38 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
 | Java | 10 | █████ | 235 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
-| TypeScript | 8 | ████ | 349 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
+| TypeScript | 8 | ████ | 350 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
 | PHP | 5 | ██▌ | 41 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
 | HTML | 5 | ██▌ | 12 | #30 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
 | Dart | 4 | ██ | 12 | #38 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |

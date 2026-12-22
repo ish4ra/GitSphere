@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 670</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 677</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -739,18 +739,18 @@
 | 105 | [Kevin Davila Benavides](https://github.com/kevindaviladev) <sub>&#64;kevindaviladev</sub> | **129** | 69 | <sub>Perú</sub> |
 | 106 | [Brayan Cruces](https://github.com/brayancruces) <sub>&#64;brayancruces</sub> | **125** | 221 | <sub>Perú</sub> |
 | 107 | [Jose Mascaro](https://github.com/JoseMascaros) <sub>&#64;JoseMascaros</sub> | **124** | 10 | <sub>Lima, Peru</sub> |
-| 108 | [Nilton pv](https://github.com/NPollito) <sub>&#64;NPollito</sub> | **124** | 3 | <sub>Perú</sub> |
-| 109 | [Tito Hinostroza](https://github.com/t-edson) <sub>&#64;t-edson</sub> | **123** | 64 | <sub>Lima - Perú</sub> |
-| 110 | [Andres Ghersi](https://github.com/aghersidev) <sub>&#64;aghersidev</sub> | **122** | 21 | <sub>Lima, Peru</sub> |
-| 111 | [Jeanmartin Pachas Villa](https://github.com/JeanmartinPV) <sub>&#64;JeanmartinPV</sub> | **121** | 14 | <sub>Chincha - Perú</sub> |
-| 112 | [Jaen Figueroa](https://github.com/jaenfigueroa) <sub>&#64;jaenfigueroa</sub> | **120** | 108 | <sub>Perú</sub> |
-| 113 | [Luis Alberto Correa Yancel](https://github.com/luiscorrea8) <sub>&#64;luiscorrea8</sub> | **120** | 31 | <sub>Cercado Lima - Lima - Perú</sub> |
-| 114 | [Jaime Tarazona](https://github.com/JaimeTR) <sub>&#64;JaimeTR</sub> | **119** | 386 | <sub>Lima - Perú</sub> |
-| 115 | [Gerald Moreno Morales](https://github.com/geraldmoreno993) <sub>&#64;geraldmoreno993</sub> | **117** | 41 | <sub>Lima, Peru</sub> |
-| 116 | [Jesus Angulo](https://github.com/jesulink2514) <sub>&#64;jesulink2514</sub> | **116** | 221 | <sub>Lima, Peru</sub> |
-| 117 | [Carlos Eduardo Piñán Indacochea](https://github.com/cpinan) <sub>&#64;cpinan</sub> | **116** | 103 | <sub>LIMA</sub> |
-| 118 | [Rivaldo Esteban](https://github.com/RivaldoEsteban) <sub>&#64;RivaldoEsteban</sub> | **116** | 87 | <sub>Perú</sub> |
-| 119 | [Alex Christian](https://github.com/alexchristianqr) <sub>&#64;alexchristianqr</sub> | **116** | 61 | <sub>Perú</sub> |
+| 108 | [Tito Hinostroza](https://github.com/t-edson) <sub>&#64;t-edson</sub> | **123** | 64 | <sub>Lima - Perú</sub> |
+| 109 | [Alex Christian](https://github.com/alexchristianqr) <sub>&#64;alexchristianqr</sub> | **123** | 61 | <sub>Perú</sub> |
+| 110 | [Nilton pv](https://github.com/NPollito) <sub>&#64;NPollito</sub> | **123** | 3 | <sub>Perú</sub> |
+| 111 | [Andres Ghersi](https://github.com/aghersidev) <sub>&#64;aghersidev</sub> | **122** | 21 | <sub>Lima, Peru</sub> |
+| 112 | [Jeanmartin Pachas Villa](https://github.com/JeanmartinPV) <sub>&#64;JeanmartinPV</sub> | **121** | 14 | <sub>Chincha - Perú</sub> |
+| 113 | [Jaen Figueroa](https://github.com/jaenfigueroa) <sub>&#64;jaenfigueroa</sub> | **120** | 108 | <sub>Perú</sub> |
+| 114 | [Luis Alberto Correa Yancel](https://github.com/luiscorrea8) <sub>&#64;luiscorrea8</sub> | **120** | 31 | <sub>Cercado Lima - Lima - Perú</sub> |
+| 115 | [Jaime Tarazona](https://github.com/JaimeTR) <sub>&#64;JaimeTR</sub> | **119** | 386 | <sub>Lima - Perú</sub> |
+| 116 | [Gerald Moreno Morales](https://github.com/geraldmoreno993) <sub>&#64;geraldmoreno993</sub> | **117** | 41 | <sub>Lima, Peru</sub> |
+| 117 | [Jesus Angulo](https://github.com/jesulink2514) <sub>&#64;jesulink2514</sub> | **116** | 221 | <sub>Lima, Peru</sub> |
+| 118 | [Carlos Eduardo Piñán Indacochea](https://github.com/cpinan) <sub>&#64;cpinan</sub> | **116** | 103 | <sub>LIMA</sub> |
+| 119 | [Rivaldo Esteban](https://github.com/RivaldoEsteban) <sub>&#64;RivaldoEsteban</sub> | **116** | 87 | <sub>Perú</sub> |
 | 120 | [Juan Carlos Ramón Condezo](https://github.com/rcjuancarlosuwu) <sub>&#64;rcjuancarlosuwu</sub> | **116** | 37 | <sub>Perú</sub> |
 | 121 | [Angel Chávez](https://github.com/angelchavez19) <sub>&#64;angelchavez19</sub> | **116** | 10 | <sub>Perú</sub> |
 | 122 | [Moisés Cachay Tello](https://github.com/Xpktro) <sub>&#64;Xpktro</sub> | **115** | 69 | <sub>Lima - Perú</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,082 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,104 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

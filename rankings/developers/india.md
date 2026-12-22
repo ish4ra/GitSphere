@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
+| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 713</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/knadh"><img src="https://avatars.githubusercontent.com/u/547147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knadh"><b>Kailash Nadh</b></a><br><sub>&#64;knadh</sub></td>
-<td align="right"><b>14,291</b></td>
+<td align="right"><b>14,290</b></td>
 <td align="right">68</td>
 <td><sub>Bengaluru</sub></td>
 </tr>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mohd Aasim Ansari](https://github.com/aasimansari1) <sub>&#64;aasimansari1</sub> | **2,144** | 55 | <sub>India</sub> |
+| 101 | [Mohd Aasim Ansari](https://github.com/aasimansari1) <sub>&#64;aasimansari1</sub> | **2,145** | 55 | <sub>India</sub> |
 | 102 | [ＭＵＨＩＬＡＮ](https://github.com/codewithMUHILAN) <sub>&#64;codewithMUHILAN</sub> | **2,143** | 11 | <sub>chennai, india</sub> |
 | 103 | [Ayush Singh](https://github.com/ayush714) <sub>&#64;ayush714</sub> | **2,139** | 46 | <sub>Bihar , patna</sub> |
 | 104 | [Shekhar Gulati](https://github.com/shekhargulati) <sub>&#64;shekhargulati</sub> | **2,136** | 265 | <sub>India</sub> |
@@ -1328,8 +1328,8 @@
 | 678 | [Apurva Sharma](https://github.com/Apurva-tech) <sub>&#64;Apurva-tech</sub> | **529** | 55 | <sub>India</sub> |
 | 679 | [Subhajit Saha](https://github.com/subhajit51193) <sub>&#64;subhajit51193</sub> | **529** | 48 | <sub>Kolkata, West Bengal</sub> |
 | 680 | [Divyansh singh](https://github.com/ThakurDivyanshsingh-77) <sub>&#64;ThakurDivyanshsingh-77</sub> | **527** | 57 | <sub>valsad gujrat india</sub> |
-| 681 | [Aryan Kyatham](https://github.com/ARYANK-08) <sub>&#64;ARYANK-08</sub> | **524** | 35 | <sub>Mumbai, India</sub> |
-| 682 | [Hemanth R](https://github.com/hhhrrrttt222111) <sub>&#64;hhhrrrttt222111</sub> | **523** | 66 | <sub>Kochi, India</sub> |
+| 681 | [Hemanth R](https://github.com/hhhrrrttt222111) <sub>&#64;hhhrrrttt222111</sub> | **524** | 66 | <sub>Kochi, India</sub> |
+| 682 | [Aryan Kyatham](https://github.com/ARYANK-08) <sub>&#64;ARYANK-08</sub> | **524** | 35 | <sub>Mumbai, India</sub> |
 | 683 | [Subham Bhattacharya](https://github.com/subham-hq) <sub>&#64;subham-hq</sub> | **522** | 33 | <sub>India</sub> |
 | 684 | [Krish Lalwani](https://github.com/krishealty) <sub>&#64;krishealty</sub> | **522** | 20 | <sub>India</sub> |
 | 685 | [Akash Padhiyar](https://github.com/akashpadhiyar) <sub>&#64;akashpadhiyar</sub> | **521** | 77 | <sub>Ahmedabad India</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 644</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 652</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,16 +122,16 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/luislopez-dev"><img src="https://avatars.githubusercontent.com/u/48783255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luislopez-dev"><b>Luis René López</b></a><br><sub>&#64;luislopez-dev</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">16</td>
+<td><a href="https://github.com/Alvaro-SP"><img src="https://avatars.githubusercontent.com/u/82612644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-SP"><b>Alvaro Socop</b></a><br><sub>&#64;Alvaro-SP</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">89</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Alvaro-SP"><img src="https://avatars.githubusercontent.com/u/82612644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-SP"><b>Alvaro Socop</b></a><br><sub>&#64;Alvaro-SP</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">89</td>
+<td><a href="https://github.com/luislopez-dev"><img src="https://avatars.githubusercontent.com/u/48783255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luislopez-dev"><b>Luis René López</b></a><br><sub>&#64;luislopez-dev</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">16</td>
 <td><sub>Guatemala</sub></td>
 </tr>
 <tr>
@@ -1075,11 +1075,11 @@
 | 433 | [Isai Figueroa](https://github.com/ifigueroa065) <sub>&#64;ifigueroa065</sub> | **13** | 55 | <sub>Guatemala</sub> |
 | 434 | [Estuardo López](https://github.com/estuardolh) <sub>&#64;estuardolh</sub> | **13** | 47 | <sub>Guatemala</sub> |
 | 435 | [Yimmi](https://github.com/yimmirp) <sub>&#64;yimmirp</sub> | **13** | 47 | <sub>Guatemala</sub> |
-| 436 | [Guillermo Galindo](https://github.com/DryMemoG) <sub>&#64;DryMemoG</sub> | **13** | 43 | <sub>Quetzaltenango, Guatemala</sub> |
-| 437 | [Ronald Berdúo](https://github.com/neftdev) <sub>&#64;neftdev</sub> | **13** | 42 | <sub>Guatemala</sub> |
-| 438 | [Eliezer Guevara](https://github.com/EliezerGG) <sub>&#64;EliezerGG</sub> | **13** | 41 | <sub>Guatemala</sub> |
-| 439 | [Andrea Palomo](https://github.com/201700670) <sub>&#64;201700670</sub> | **13** | 39 | <sub>Guatemala</sub> |
-| 440 | [Andre](https://github.com/AndreLau11) <sub>&#64;AndreLau11</sub> | **13** | 38 | <sub>Guatemala</sub> |
+| 436 | [Andre](https://github.com/AndreLau11) <sub>&#64;AndreLau11</sub> | **13** | 43 | <sub>Guatemala</sub> |
+| 437 | [Guillermo Galindo](https://github.com/DryMemoG) <sub>&#64;DryMemoG</sub> | **13** | 43 | <sub>Quetzaltenango, Guatemala</sub> |
+| 438 | [Ronald Berdúo](https://github.com/neftdev) <sub>&#64;neftdev</sub> | **13** | 42 | <sub>Guatemala</sub> |
+| 439 | [Eliezer Guevara](https://github.com/EliezerGG) <sub>&#64;EliezerGG</sub> | **13** | 41 | <sub>Guatemala</sub> |
+| 440 | [Andrea Palomo](https://github.com/201700670) <sub>&#64;201700670</sub> | **13** | 39 | <sub>Guatemala</sub> |
 | 441 | [Emely Garcia](https://github.com/devemg) <sub>&#64;devemg</sub> | **13** | 35 | <sub>Guatemala</sub> |
 | 442 | [José Luis](https://github.com/devjoseluis) <sub>&#64;devjoseluis</sub> | **13** | 35 | <sub>Guatemala</sub> |
 | 443 | [Miguel Chuga](https://github.com/miguelchuga) <sub>&#64;miguelchuga</sub> | **13** | 34 | <sub>Guatemala</sub> |

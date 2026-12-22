@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 566</sub> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 569</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>566</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>569</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BF.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–566
+### Ranks 101–569
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–566</b></summary>
+<summary><b>Ranks 501–569</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1411,11 +1411,14 @@
 | 559 | [DeliPro Developer](https://github.com/delifast67) <sub>&#64;delifast67</sub> | **1** | 0 | 0 | 0 | 0 |
 | 560 | [KABORE Rayann Wendyaam Elden](https://github.com/Denladi) <sub>&#64;Denladi</sub> | **1** | 0 | 0 | 0 | 0 |
 | 561 | [diallis-design](https://github.com/diallis-design) <sub>&#64;diallis-design</sub> | **1** | 0 | 0 | 0 | 0 |
-| 562 | [Leo](https://github.com/Leonard0AKOBA) <sub>&#64;Leonard0AKOBA</sub> | **1** | 0 | 0 | 0 | 0 |
-| 563 | [Masotouo](https://github.com/Masotouo) <sub>&#64;Masotouo</sub> | **1** | 0 | 0 | 0 | 0 |
-| 564 | [Ousséni OUEDRAOGO](https://github.com/moeilab) <sub>&#64;moeilab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 565 | [BORO SIMON](https://github.com/simonboro-svs) <sub>&#64;simonboro-svs</sub> | **1** | 0 | 0 | 0 | 0 |
-| 566 | [THeBID](https://github.com/thebid-sarl) <sub>&#64;thebid-sarl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 562 | [Ouedraogo honoré](https://github.com/e05765720251) <sub>&#64;e05765720251</sub> | **1** | 0 | 0 | 0 | 0 |
+| 563 | [Emerson Yougbaré](https://github.com/emzrsxn) <sub>&#64;emzrsxn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 564 | [Serge Eric KALAGA](https://github.com/erickalaga) <sub>&#64;erickalaga</sub> | **1** | 0 | 0 | 0 | 0 |
+| 565 | [Leo](https://github.com/Leonard0AKOBA) <sub>&#64;Leonard0AKOBA</sub> | **1** | 0 | 0 | 0 | 0 |
+| 566 | [Masotouo](https://github.com/Masotouo) <sub>&#64;Masotouo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 567 | [Ousséni OUEDRAOGO](https://github.com/moeilab) <sub>&#64;moeilab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 568 | [BORO SIMON](https://github.com/simonboro-svs) <sub>&#64;simonboro-svs</sub> | **1** | 0 | 0 | 0 | 0 |
+| 569 | [THeBID](https://github.com/thebid-sarl) <sub>&#64;thebid-sarl</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1479,7 +1482,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 931 of 1,056 discovered developers (125 awaiting measurement).
+- **Measured:** 942 of 1,056 discovered developers (114 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 106 of 115 in round 1.

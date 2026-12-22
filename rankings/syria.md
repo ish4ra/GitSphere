@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 661</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 669</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -640,87 +640,87 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/KaraBala10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KaraBala10/whatsapp-audio-stickers"><b>KaraBala10/whatsapp-audio-stickers</b></a><br><sub>🔊 Make WhatsApp stickers that talk! Turn any video, image or GIF into a sticker with sound and send it straight from W…</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">5</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/youzarsiph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youzarsiph/drf-restwind"><b>youzarsiph/drf-restwind</b></a><br><sub>drf-restwind, a modern re-imagining of the Django REST Framework utilizes TailwindCSS and DaisyUI to provide flexible a…</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/abdnh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdnh/anki-wiktionary"><b>abdnh/anki-wiktionary</b></a><br><sub>Anki add-on to look up vocabulary using Wiktionary</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/RakoSY.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RakoSY/RakoAI"><b>RakoSY/RakoAI</b></a><br><sub>مشروع قيادة سيارات بالذكاء الاصطناعي بايثون</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/ObaidaNa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ObaidaNa/syria-marks"><b>ObaidaNa/syria-marks</b></a><br><sub>This is a Telegram bot written in Python that gets student&#39;s marks based on their ID number</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Abdalqader27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdalqader27/Driveta"><b>Abdalqader27/Driveta</b></a></td>
 <td align="right"><b>27</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Blacktoviche.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo"><b>Blacktoviche/springboot-graphql-sqqr-jwt-demo</b></a><br><sub>GraphQL java backend representing the right way to authenticate/authorize using Spring boot, graphql-spqr &amp; jsonwebtoken</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/SaleemAdhamKassab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaleemAdhamKassab/ProblemSolving"><b>SaleemAdhamKassab/ProblemSolving</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Syrian-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Syrian-Open-Source/laravel-relational-metrics"><b>Syrian-Open-Source/laravel-relational-metrics</b></a><br><sub>This package will help you to make your metrics easier, You could get metrics about your Models, Models depending on th…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/nebrassy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP"><b>nebrassy/device&#95;xiaomi&#95;vayu-TWRP</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">36</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Yassin522.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yassin522/SchoolMate-Dashboard"><b>Yassin522/SchoolMate-Dashboard</b></a><br><sub>School Management System, The project is an Flutter application for the student, teacher and parents and also admin pan…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Syrian-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Syrian-Open-Source/Hotel-Management-System"><b>Syrian-Open-Source/Hotel-Management-System</b></a><br><sub>Our online Hotel Management System is a web application. This system was developed to automate day to day activity of a…</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">6</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ibrahimkarimeddin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahimkarimeddin/postgres-extensions-pg_ttl"><b>ibrahimkarimeddin/postgres-extensions-pg&#95;ttl</b></a><br><sub>ttl index</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">3</td>
-<td>PLpgSQL</td>
 </tr>
 </tbody>
 </table>
@@ -728,13 +728,13 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by Python (19 repositories)</summary>
+<summary><b>21 languages</b> — led by Python (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 1.7k | #2 <a href="https://github.com/yaser01/mkv-muxing-batch-gui">yaser01/mkv-muxing-batch-gui</a> |
+| JavaScript | 13 | █████▌ | 978 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
 | No language detected | 12 | █████ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
-| JavaScript | 12 | █████ | 949 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
 | TypeScript | 8 | ███▍ | 589 | #16 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
 | HTML | 8 | ███▍ | 394 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
 | Dart | 7 | ███ | 379 | #15 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
@@ -751,9 +751,8 @@
 | Go | 1 | ▍ | 32 | #84 <a href="https://github.com/Red1C3/go-pong">Red1C3/go-pong</a> |
 | Tcl | 1 | ▍ | 32 | #78 <a href="https://github.com/Eng-Hasan-Hajjar/auto_py_to_exe">Eng-Hasan-Hajjar/auto&#95;py&#95;to&#95;exe</a> |
 | MATLAB | 1 | ▍ | 30 | #87 <a href="https://github.com/maher-alndiwee/WSN-NSGA-III">maher-alndiwee/WSN-NSGA-III</a> |
-| Java | 1 | ▍ | 26 | #94 <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo">Blacktoviche/springboot-graphql-sqqr-jw…</a> |
-| Makefile | 1 | ▍ | 25 | #97 <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP">nebrassy/device&#95;xiaomi&#95;vayu-TWRP</a> |
-| PLpgSQL | 1 | ▍ | 24 | #100 <a href="https://github.com/ibrahimkarimeddin/postgres-extensions-pg_ttl">ibrahimkarimeddin/postgres-extensions-p…</a> |
+| Java | 1 | ▍ | 26 | #95 <a href="https://github.com/Blacktoviche/springboot-graphql-sqqr-jwt-demo">Blacktoviche/springboot-graphql-sqqr-jw…</a> |
+| Makefile | 1 | ▍ | 25 | #98 <a href="https://github.com/nebrassy/device_xiaomi_vayu-TWRP">nebrassy/device&#95;xiaomi&#95;vayu-TWRP</a> |
 
 </details>
 
@@ -763,7 +762,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
-- 103 multi-repository owners are queued for expansion.
+- 102 multi-repository owners are queued for expansion.
 - **Location discovery:** term 18 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

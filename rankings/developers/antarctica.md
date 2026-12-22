@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 476</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 478</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Sivnerof"><img src="https://avatars.githubusercontent.com/u/86132210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sivnerof"><b>Sivnerof</b></a><br><sub>&#64;Sivnerof</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">34</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/lyricwulf"><img src="https://avatars.githubusercontent.com/u/5668217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lyricwulf"><b>LyricWulf</b></a><br><sub>&#64;lyricwulf</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">42</td>
 <td><sub>Ecopoint, Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/Sivnerof"><img src="https://avatars.githubusercontent.com/u/86132210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sivnerof"><b>Sivnerof</b></a><br><sub>&#64;Sivnerof</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">34</td>
+<td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

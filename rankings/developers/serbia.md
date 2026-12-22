@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 699</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 706</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -749,8 +749,8 @@
 | 115 | [KonH](https://github.com/KonH) <sub>&#64;KonH</sub> | **128** | 224 | <sub>Novi Sad, Serbia</sub> |
 | 116 | [Šeila Čalaković](https://github.com/seilacalakovic) <sub>&#64;seilacalakovic</sub> | **127** | 5 | <sub>Serbia</sub> |
 | 117 | [Marko Tadic](https://github.com/tadija) <sub>&#64;tadija</sub> | **126** | 67 | <sub>Belgrade</sub> |
-| 118 | [Darkø Tasevski](https://github.com/darktasevski) <sub>&#64;darktasevski</sub> | **124** | 191 | <sub>Serbia</sub> |
-| 119 | [&#91;eureka&#64;nixos&#93;](https://github.com/eureka-cpu) <sub>&#64;eureka-cpu</sub> | **124** | 79 | <sub>/nix</sub> |
+| 118 | [&#91;eureka&#64;nixos&#93;](https://github.com/eureka-cpu) <sub>&#64;eureka-cpu</sub> | **125** | 79 | <sub>/nix</sub> |
+| 119 | [Darkø Tasevski](https://github.com/darktasevski) <sub>&#64;darktasevski</sub> | **124** | 191 | <sub>Serbia</sub> |
 | 120 | [tooolg](https://github.com/tooolg) <sub>&#64;tooolg</sub> | **124** | 0 | <sub>lock</sub> |
 | 121 | [Damjan Pavlica](https://github.com/mudroljub) <sub>&#64;mudroljub</sub> | **123** | 50 | <sub>Belgrade</sub> |
 | 122 | [Tomislav Jovanovic](https://github.com/zombie) <sub>&#64;zombie</sub> | **123** | 47 | <sub>Serbia</sub> |
@@ -898,10 +898,10 @@
 | 256 | [Ivan R. Mršulja](https://github.com/ivanmrsulja) <sub>&#64;ivanmrsulja</sub> | **67** | 33 | <sub>Novi Sad, Serbia</sub> |
 | 257 | [Marko Šolajić](https://github.com/msolajic) <sub>&#64;msolajic</sub> | **67** | 20 | <sub>Serbia</sub> |
 | 258 | [Marko](https://github.com/ajdara91) <sub>&#64;ajdara91</sub> | **67** | 1 | <sub>Serbia</sub> |
-| 259 | [Nikolay Matrosov](https://github.com/nikolaymatrosov) <sub>&#64;nikolaymatrosov</sub> | **66** | 118 | <sub>Serbia, Belgrade</sub> |
-| 260 | [Dragan Bajcic](https://github.com/kodi) <sub>&#64;kodi</sub> | **66** | 62 | <sub>Belgrade, Serbia</sub> |
-| 261 | [Aleksandar Skrbic](https://github.com/aleksandarskrbic) <sub>&#64;aleksandarskrbic</sub> | **66** | 50 | <sub>Novi Sad, Serbia</sub> |
-| 262 | [Miša Stefanović](https://github.com/MikMik1011) <sub>&#64;MikMik1011</sub> | **66** | 40 | <sub>Novi Sad, Serbia</sub> |
+| 259 | [Dragan Bajcic](https://github.com/kodi) <sub>&#64;kodi</sub> | **66** | 62 | <sub>Belgrade, Serbia</sub> |
+| 260 | [Aleksandar Skrbic](https://github.com/aleksandarskrbic) <sub>&#64;aleksandarskrbic</sub> | **66** | 50 | <sub>Novi Sad, Serbia</sub> |
+| 261 | [Miša Stefanović](https://github.com/MikMik1011) <sub>&#64;MikMik1011</sub> | **66** | 40 | <sub>Novi Sad, Serbia</sub> |
+| 262 | [Nikolay Matrosov](https://github.com/nikolaymatrosov) <sub>&#64;nikolaymatrosov</sub> | **65** | 118 | <sub>Serbia, Belgrade</sub> |
 | 263 | [Nikola Stamatović](https://github.com/stamat) <sub>&#64;stamat</sub> | **65** | 85 | <sub>Belgrade, Serbia</sub> |
 | 264 | [Stanislav Deviatov](https://github.com/stn1slv) <sub>&#64;stn1slv</sub> | **65** | 75 | <sub>Novi Sad, Serbia</sub> |
 | 265 | [Aleksandar Dezelin](https://github.com/dezelin) <sub>&#64;dezelin</sub> | **65** | 4 | <sub>Novi Sad, Serbia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,279 attributed developers are tracked; the cutoff is 20 followers.
+- Organizations are excluded. 2,294 attributed developers are tracked; the cutoff is 20 followers.
 - **Location discovery:** term 0 of 148 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

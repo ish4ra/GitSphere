@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 321</sub> |
+| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 324</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>321</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>324</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–321
+### Ranks 101–324
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–321</b></summary>
+<summary><b>Ranks 251–324</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1163,6 +1163,9 @@
 | 319 | [Renewably Intelligent](https://github.com/renewablyintelligent-Lab) <sub>&#64;renewablyintelligent-Lab</sub> | **1** | 0 | 0 | 0 | 0 |
 | 320 | [Richard Komal](https://github.com/richardkomal85-eng) <sub>&#64;richardkomal85-eng</sub> | **1** | 0 | 0 | 0 | 0 |
 | 321 | [Ritesh Bridgemohan](https://github.com/Riteshbridg) <sub>&#64;Riteshbridg</sub> | **1** | 0 | 0 | 0 | 0 |
+| 322 | [Samiyah &#124; Analytics and Data Engineer](https://github.com/samiyah-dataeng) <sub>&#64;samiyah-dataeng</sub> | **1** | 0 | 0 | 0 | 0 |
+| 323 | [Spxcorp Ltd](https://github.com/spxcorp-ltd) <sub>&#64;spxcorp-ltd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 324 | [Sumatee](https://github.com/sumatee-r) <sub>&#64;sumatee-r</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1226,7 +1229,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 815 of 854 discovered developers (39 awaiting measurement).
+- **Measured:** 825 of 854 discovered developers (29 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

@@ -8,7 +8,7 @@
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":338,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":74,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCaSUDw","login":"Helionux","name":"Deoule-Allah Madjitoloum Heliodore","url":"https://github.com/Helionux","avatarUrl":"https://avatars.githubusercontent.com/u/161780751?s=80&v=4","followers":228,"publicRepos":62,"location":"Tchad","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":2,"id":"U_kgDOCeCj9g","login":"Abdelkerim516","name":"ABDEL_ABBO","url":"https://github.com/Abdelkerim516","avatarUrl":"https://avatars.githubusercontent.com/u/165716982?s=80&v=4","followers":126,"publicRepos":51,"location":"N'djamena","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-21"},
+  {"rank":2,"id":"U_kgDOCeCj9g","login":"Abdelkerim516","name":"ABDEL_ABBO","url":"https://github.com/Abdelkerim516","avatarUrl":"https://avatars.githubusercontent.com/u/165716982?s=80&v=4","followers":126,"publicRepos":51,"location":"N'djamena","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
   {"rank":3,"id":"MDQ6VXNlcjE3NTYxOTg=","login":"black-roland","name":"Black Roland","url":"https://github.com/black-roland","avatarUrl":"https://avatars.githubusercontent.com/u/1756198?s=80&v=4","followers":61,"publicRepos":63,"location":"Bir Tawil","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":4,"id":"U_kgDOBoW-_w","login":"Kakaymi10","name":"Moussa","url":"https://github.com/Kakaymi10","avatarUrl":"https://avatars.githubusercontent.com/u/109428479?s=80&v=4","followers":57,"publicRepos":108,"location":"NDjamena, Chad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":5,"id":"U_kgDOB3qsFg","login":"adoumouangnamouemmanuel","name":"Emmanuel Adoum","url":"https://github.com/adoumouangnamouemmanuel","avatarUrl":"https://avatars.githubusercontent.com/u/125479958?s=80&v=4","followers":28,"publicRepos":60,"location":"Chad","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -346,8 +346,8 @@
   {"rank":337,"id":"U_kgDOCx1EJA","login":"Youssoufsalehyoussouf","name":"Youssouf Saleh Youssouf","url":"https://github.com/Youssoufsalehyoussouf","avatarUrl":"https://avatars.githubusercontent.com/u/186467364?s=80&v=4","followers":0,"publicRepos":0,"location":"Guinebor, Ndjamena - Tchad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":338,"id":"U_kgDOCppc1g","login":"ZaraZsa","name":"Zara_Saleh","url":"https://github.com/ZaraZsa","avatarUrl":"https://avatars.githubusercontent.com/u/177888470?s=80&v=4","followers":0,"publicRepos":0,"location":"Ndjamena, Tchad","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "d9399ac44146a20e",
-"updatedAt": "2026-12-21T23:15:17.449Z",
+"contentHash": "b68259c9c63d9dba",
+"updatedAt": "2026-12-22T04:31:13.651Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T23:15:17.449Z"
+"generatedAt": "2026-12-22T04:31:13.651Z"
 }

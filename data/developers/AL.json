@@ -72,7 +72,7 @@
   {"rank":63,"id":"MDQ6VXNlcjM5MDMwNzI=","login":"AleksanderKoko","name":"AleksanderKoko","url":"https://github.com/AleksanderKoko","avatarUrl":"https://avatars.githubusercontent.com/u/3903072?s=80&v=4","followers":38,"publicRepos":4,"location":"Albania tirane","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":64,"id":"MDQ6VXNlcjIzNzQyNzU3","login":"orges","name":"orges","url":"https://github.com/orges","avatarUrl":"https://avatars.githubusercontent.com/u/23742757?s=80&v=4","followers":37,"publicRepos":63,"location":"Albania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":65,"id":"MDQ6VXNlcjI1MDYyNTk5","login":"JulianHysi","name":"Julian","url":"https://github.com/JulianHysi","avatarUrl":"https://avatars.githubusercontent.com/u/25062599?s=80&v=4","followers":37,"publicRepos":4,"location":"Tirana","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"},
-  {"rank":66,"id":"MDQ6VXNlcjg3NTI5MTE2","login":"edisnord","name":"Edis Hasaj","url":"https://github.com/edisnord","avatarUrl":"https://avatars.githubusercontent.com/u/87529116?s=80&v=4","followers":36,"publicRepos":33,"location":"Tirana, Albania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
+  {"rank":66,"id":"MDQ6VXNlcjg3NTI5MTE2","login":"edisnord","name":"Edis Hasaj","url":"https://github.com/edisnord","avatarUrl":"https://avatars.githubusercontent.com/u/87529116?s=80&v=4","followers":36,"publicRepos":33,"location":"Tirana, Albania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":67,"id":"U_kgDOCvRC6A","login":"kleahila","name":"Klea Hila","url":"https://github.com/kleahila","avatarUrl":"https://avatars.githubusercontent.com/u/183780072?s=80&v=4","followers":36,"publicRepos":11,"location":"Tirana","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"},
   {"rank":68,"id":"MDQ6VXNlcjY5MDUz","login":"Zatvobor","name":"O.Z11I","url":"https://github.com/Zatvobor","avatarUrl":"https://avatars.githubusercontent.com/u/69053?s=80&v=4","followers":36,"location":"CET","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-19"},
   {"rank":69,"id":"MDQ6VXNlcjgwOTE3OTM2","login":"EndiMimini","name":"Endi Mimini","url":"https://github.com/EndiMimini","avatarUrl":"https://avatars.githubusercontent.com/u/80917936?s=80&v=4","followers":35,"publicRepos":54,"location":"Tirana, Albania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE5MTY5NTM2","login":"aureliii","name":null,"url":"https://github.com/aureliii","avatarUrl":"https://avatars.githubusercontent.com/u/19169536?s=80&v=4","followers":1,"publicRepos":16,"location":"Tirana","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOB6Nn8g","login":"FrankoKaloshi1","name":"Franko","url":"https://github.com/FrankoKaloshi1","avatarUrl":"https://avatars.githubusercontent.com/u/128149490?s=80&v=4","followers":1,"publicRepos":16,"location":"Albania,Tirana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "adb8a85238419066",
-"updatedAt": "2026-12-22T03:21:39.930Z",
+"contentHash": "bd96882fcf67d294",
+"updatedAt": "2026-12-22T04:31:13.651Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T03:21:39.930Z"
+"generatedAt": "2026-12-22T04:31:13.651Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 609</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 616</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -807,7 +807,7 @@
 | 173 | [Josué](https://github.com/Josu3-DL) <sub>&#64;Josu3-DL</sub> | **16** | 24 | <sub>Nicaragua &#124; Granada</sub> |
 | 174 | [David Santana](https://github.com/DavidSantana872) <sub>&#64;DavidSantana872</sub> | **16** | 23 | <sub>Nicaragua</sub> |
 | 175 | [Erick Fariñas](https://github.com/farinas09) <sub>&#64;farinas09</sub> | **16** | 15 | <sub>Managua, Nicaragua</sub> |
-| 176 | [Deifhelt Steven Ulloa](https://github.com/StevenU21) <sub>&#64;StevenU21</sub> | **16** | 12 | <sub>Nicaragua</sub> |
+| 176 | [Deifhelt Steven Ulloa](https://github.com/StevenU21) <sub>&#64;StevenU21</sub> | **16** | 8 | <sub>Nicaragua</sub> |
 | 177 | [Javier González](https://github.com/DonArtisan) <sub>&#64;DonArtisan</sub> | **16** | 3 | <sub>Managua, Nicaragua</sub> |
 | 178 | [Carlos Espinoza](https://github.com/Fernan14C) <sub>&#64;Fernan14C</sub> | **16** | 1 | <sub>Nicaragua</sub> |
 | 179 | [Gerald González Zeledón](https://github.com/GedGonz) <sub>&#64;GedGonz</sub> | **15** | 109 | <sub>Masaya. Nicaragua</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,613 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 57 of 112 in round 1.
+- **Location discovery:** term 60 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

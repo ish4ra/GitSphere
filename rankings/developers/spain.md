@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 767</sub></a> |
+| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 774</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/R0rt1z2"><img src="https://avatars.githubusercontent.com/u/39171306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R0rt1z2"><b>Roger Ortiz</b></a><br><sub>&#64;R0rt1z2</sub></td>
-<td align="right"><b>1,175</b></td>
+<td align="right"><b>1,176</b></td>
 <td align="right">100</td>
 <td><sub>Barcelona, Spain</sub></td>
 </tr>
@@ -961,8 +961,8 @@
 | 319 | [Nacho Sanchez Gines](https://github.com/drhelius) <sub>&#64;drhelius</sub> | **327** | 123 | <sub>Madrid, Spain</sub> |
 | 320 | [Dominic Clifton](https://github.com/hydra) <sub>&#64;hydra</sub> | **327** | 99 | <sub>Malaga, Spain</sub> |
 | 321 | [Felix Ableitner](https://github.com/Nutomic) <sub>&#64;Nutomic</sub> | **327** | 59 | <sub>Spain</sub> |
-| 322 | [Miguel Molina](https://github.com/erizocosmico) <sub>&#64;erizocosmico</sub> | **325** | 267 | <sub>Spain</sub> |
-| 323 | [Jack Vanlightly](https://github.com/Vanlightly) <sub>&#64;Vanlightly</sub> | **325** | 57 | <sub>Barcelona, Spain</sub> |
+| 322 | [Jack Vanlightly](https://github.com/Vanlightly) <sub>&#64;Vanlightly</sub> | **326** | 57 | <sub>Barcelona, Spain</sub> |
+| 323 | [Miguel Molina](https://github.com/erizocosmico) <sub>&#64;erizocosmico</sub> | **325** | 267 | <sub>Spain</sub> |
 | 324 | [Salvador Gomez](https://github.com/sgolivernet) <sub>&#64;sgolivernet</sub> | **325** | 8 | <sub>Spain</sub> |
 | 325 | [GrenderG](https://github.com/GrenderG) <sub>&#64;GrenderG</sub> | **324** | 303 | <sub>Spain</sub> |
 | 326 | [Rafael Caixeta](https://github.com/Caixetadev) <sub>&#64;Caixetadev</sub> | **324** | 54 | <sub>Sama, Astúrias, Espanha</sub> |
@@ -1642,20 +1642,20 @@
 | 984 | [Abian Suarez](https://github.com/AbianS) <sub>&#64;AbianS</sub> | **128** | 27 | <sub>Spain</sub> |
 | 985 | [Alba Cervera-Lierta](https://github.com/AlbaCL) <sub>&#64;AlbaCL</sub> | **128** | 14 | <sub>Barcelona, Spain</sub> |
 | 986 | [Sergi Sergio](https://github.com/gurugray) <sub>&#64;gurugray</sub> | **128** | 11 | <sub>Barcelona, Spain</sub> |
-| 987 | [Manuel Masías](https://github.com/mmasias) <sub>&#64;mmasias</sub> | **127** | 210 | <sub>Santander, Cantabria</sub> |
-| 988 | [Jose](https://github.com/J-Rios) <sub>&#64;J-Rios</sub> | **127** | 130 | <sub>Málaga, Spain</sub> |
-| 989 | [Ale Mohamad ⌘](https://github.com/alemohamad) <sub>&#64;alemohamad</sub> | **127** | 104 | <sub>Málaga, Spain</sub> |
-| 990 | [Brais Gabín](https://github.com/BraisGabin) <sub>&#64;BraisGabin</sub> | **127** | 84 | <sub>Barcelona (Spain)</sub> |
-| 991 | [Ricardo Markiewicz](https://github.com/Gazer) <sub>&#64;Gazer</sub> | **127** | 67 | <sub>España</sub> |
-| 992 | [Marco Gonzalo Gómez Pérez](https://github.com/marcogonzalo) <sub>&#64;marcogonzalo</sub> | **127** | 54 | <sub>Madrid, España</sub> |
-| 993 | [Lucas Rodés-Guirao](https://github.com/lucasrodes) <sub>&#64;lucasrodes</sub> | **127** | 50 | <sub>Barcelona, Catalonia (Spain)</sub> |
-| 994 | [Morgade](https://github.com/DavidMorgade) <sub>&#64;DavidMorgade</sub> | **127** | 29 | <sub>Spain</sub> |
-| 995 | [Fran Raga](https://github.com/All4Gis) <sub>&#64;All4Gis</sub> | **127** | 26 | <sub>Madrid/Valencia , Spain</sub> |
-| 996 | [Eduard Ereza Martínez](https://github.com/Ereza) <sub>&#64;Ereza</sub> | **127** | 19 | <sub>Barcelona / L&#39;Espluga Calba, Ca…</sub> |
-| 997 | [Daniel](https://github.com/danielml3) <sub>&#64;danielml3</sub> | **127** | 14 | <sub>Spain</sub> |
-| 998 | [Victor Fresco](https://github.com/hacefresko) <sub>&#64;hacefresko</sub> | **127** | 10 | <sub>Madrid</sub> |
-| 999 | [Giovanni Rosa](https://github.com/grosa1) <sub>&#64;grosa1</sub> | **126** | 262 | <sub>Spain</sub> |
-| 1000 | [Manuel Parra-Royón](https://github.com/manuparra) <sub>&#64;manuparra</sub> | **126** | 178 | <sub>Granada, Spain</sub> |
+| 987 | [Alberto Alejandro Noste Pérez](https://github.com/alexnpz) <sub>&#64;alexnpz</sub> | **128** | 9 | <sub>Spain</sub> |
+| 988 | [Manuel Masías](https://github.com/mmasias) <sub>&#64;mmasias</sub> | **127** | 212 | <sub>Santander, Cantabria</sub> |
+| 989 | [Jose](https://github.com/J-Rios) <sub>&#64;J-Rios</sub> | **127** | 130 | <sub>Málaga, Spain</sub> |
+| 990 | [Ale Mohamad ⌘](https://github.com/alemohamad) <sub>&#64;alemohamad</sub> | **127** | 104 | <sub>Málaga, Spain</sub> |
+| 991 | [Brais Gabín](https://github.com/BraisGabin) <sub>&#64;BraisGabin</sub> | **127** | 84 | <sub>Barcelona (Spain)</sub> |
+| 992 | [Ricardo Markiewicz](https://github.com/Gazer) <sub>&#64;Gazer</sub> | **127** | 67 | <sub>España</sub> |
+| 993 | [Marco Gonzalo Gómez Pérez](https://github.com/marcogonzalo) <sub>&#64;marcogonzalo</sub> | **127** | 54 | <sub>Madrid, España</sub> |
+| 994 | [Lucas Rodés-Guirao](https://github.com/lucasrodes) <sub>&#64;lucasrodes</sub> | **127** | 50 | <sub>Barcelona, Catalonia (Spain)</sub> |
+| 995 | [Morgade](https://github.com/DavidMorgade) <sub>&#64;DavidMorgade</sub> | **127** | 29 | <sub>Spain</sub> |
+| 996 | [Fran Raga](https://github.com/All4Gis) <sub>&#64;All4Gis</sub> | **127** | 26 | <sub>Madrid/Valencia , Spain</sub> |
+| 997 | [Eduard Ereza Martínez](https://github.com/Ereza) <sub>&#64;Ereza</sub> | **127** | 19 | <sub>Barcelona / L&#39;Espluga Calba, Ca…</sub> |
+| 998 | [Daniel](https://github.com/danielml3) <sub>&#64;danielml3</sub> | **127** | 14 | <sub>Spain</sub> |
+| 999 | [Victor Fresco](https://github.com/hacefresko) <sub>&#64;hacefresko</sub> | **127** | 10 | <sub>Madrid</sub> |
+| 1000 | [Giovanni Rosa](https://github.com/grosa1) <sub>&#64;grosa1</sub> | **126** | 262 | <sub>Spain</sub> |
 
 </details>
 
@@ -1670,7 +1670,7 @@
 | Barcelona | 135 | ████▍ | #2 <a href="https://github.com/ai">&#64;ai</a> |
 | Valencia | 28 | ▉ | #14 <a href="https://github.com/leonardomso">&#64;leonardomso</a> |
 | España | 17 | ▌ | #3 <a href="https://github.com/JCSIVO">&#64;JCSIVO</a> |
-| Granada | 14 | ▌ | #80 <a href="https://github.com/JJ">&#64;JJ</a> |
+| Granada | 13 | ▍ | #80 <a href="https://github.com/JJ">&#64;JJ</a> |
 | Málaga | 11 | ▍ | #234 <a href="https://github.com/Nekmo">&#64;Nekmo</a> |
 | Sevilla | 10 | ▍ | #44 <a href="https://github.com/trishagee">&#64;trishagee</a> |
 | Madrid (Spain) | 9 | ▎ | #5 <a href="https://github.com/antoniolg">&#64;antoniolg</a> |

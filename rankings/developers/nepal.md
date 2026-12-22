@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 744</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 751</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -772,8 +772,8 @@
 | 138 | [Aashish KC](https://github.com/kcaashish) <sub>&#64;kcaashish</sub> | **124** | 46 | <sub>Kathmandu, Nepal</sub> |
 | 139 | [Mamata Maharjan](https://github.com/Mavis021) <sub>&#64;Mavis021</sub> | **123** | 22 | <sub>Nepal</sub> |
 | 140 | [Hemraj Adhikari](https://github.com/Hemraj-Adhikari) <sub>&#64;Hemraj-Adhikari</sub> | **123** | 15 | <sub>Kathmandu,Nepal</sub> |
-| 141 | [ZARA](https://github.com/Nirzarah) <sub>&#64;Nirzarah</sub> | **123** | 9 | <sub>Nepal</sub> |
-| 142 | [Pankaj Koirala](https://github.com/koiralapankaj7) <sub>&#64;koiralapankaj7</sub> | **122** | 113 | <sub>Kathmandu Nepal</sub> |
+| 141 | [Pankaj Koirala](https://github.com/koiralapankaj7) <sub>&#64;koiralapankaj7</sub> | **122** | 113 | <sub>Kathmandu Nepal</sub> |
+| 142 | [ZARA](https://github.com/Nirzarah) <sub>&#64;Nirzarah</sub> | **121** | 9 | <sub>Nepal</sub> |
 | 143 | [yāλu](https://github.com/yalu) <sub>&#64;yalu</sub> | **121** | 8 | <sub>Kathmandu</sub> |
 | 144 | [Yugansu Rijal](https://github.com/yugansurijal) <sub>&#64;yugansurijal</sub> | **121** | 3 | <sub>Nepal</sub> |
 | 145 | [Sachit Yadav](https://github.com/ASACHIT) <sub>&#64;ASACHIT</sub> | **120** | 34 | <sub>Nepal</sub> |
@@ -1467,8 +1467,8 @@
 | 809 | [Milan Shrestha](https://github.com/milanshresta) <sub>&#64;milanshresta</sub> | **36** | 72 | <sub>Lalitpur, Nepal</sub> |
 | 810 | [Mou Sam Dahal](https://github.com/leodahal4) <sub>&#64;leodahal4</sub> | **36** | 70 | <sub>Kathmandu, Nepal</sub> |
 | 811 | [Sushan Khatri](https://github.com/KhatriSuson) <sub>&#64;KhatriSuson</sub> | **36** | 69 | <sub>Kathmandu, Nepal</sub> |
-| 812 | [Sanchit](https://github.com/retrysanchit) <sub>&#64;retrysanchit</sub> | **36** | 60 | <sub>Nepal</sub> |
-| 813 | [Adesh Pokhrel](https://github.com/adeshpokhrel15) <sub>&#64;adeshpokhrel15</sub> | **36** | 59 | <sub>Kathmandu, Nepal</sub> |
+| 812 | [Adesh Pokhrel](https://github.com/adeshpokhrel15) <sub>&#64;adeshpokhrel15</sub> | **36** | 59 | <sub>Kathmandu, Nepal</sub> |
+| 813 | [retrysanchit](https://github.com/retrysanchit) <sub>&#64;retrysanchit</sub> | **36** | 59 | <sub>Nepal</sub> |
 | 814 | [Pratik Bhujel](https://github.com/prateekbhujel) <sub>&#64;prateekbhujel</sub> | **36** | 51 | <sub>Nepal, Biratnagar</sub> |
 | 815 | [Suman Pokharel](https://github.com/iamsumanp) <sub>&#64;iamsumanp</sub> | **36** | 45 | <sub>Kathmandu, Nepal</sub> |
 | 816 | [Bijay Shrestha](https://github.com/bjayshrestha11) <sub>&#64;bjayshrestha11</sub> | **36** | 43 | <sub>Lalitpur, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,291 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,301 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

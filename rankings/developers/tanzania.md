@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 625</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 631</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/ProducerG-hub"><img src="https://avatars.githubusercontent.com/u/226245281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProducerG-hub"><b>Gwamaka Mwakabuta</b></a><br><sub>&#64;ProducerG-hub</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">24</td>
+<td><sub>Dar es Salaam, Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/Heed725"><img src="https://avatars.githubusercontent.com/u/86722789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heed725"><b>Hemed Lungo</b></a><br><sub>&#64;Heed725</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">184</td>
 <td><sub>Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><a href="https://github.com/ProducerG-hub"><img src="https://avatars.githubusercontent.com/u/226245281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProducerG-hub"><b>Gwamaka Mwakabuta</b></a><br><sub>&#64;ProducerG-hub</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">24</td>
-<td><sub>Dar es Salaam, Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">93</td>

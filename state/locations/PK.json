@@ -6,9 +6,9 @@
 "terms": {"count":147,"fingerprint":"147:ff96d1d5"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Pakistan","kind":"users","queue":[{"metric":[10,10],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[9,9],"created":null,"cursor":null,"page":1},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:12:46.830Z","stats":{"splits":34,"leaves":31,"pages":164}},
+"active": {"term":"Pakistan","kind":"users","queue":[{"metric":[10,10],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[9,9],"created":null,"cursor":null,"page":1},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T03:12:46.830Z","stats":{"splits":34,"leaves":31,"pages":170}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":198,"pages":164,"accounts":7056},
+"stats": {"requests":204,"pages":170,"accounts":7356},
 "updatedAt": "2026-12-10T03:12:46.830Z"
 }

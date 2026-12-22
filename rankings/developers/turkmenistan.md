@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/agamyratchariyev"><img src="https://avatars.githubusercontent.com/u/65080855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agamyratchariyev"><b>Agamyrat</b></a><br><sub>&#64;agamyratchariyev</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Turkmenistan, Ashgabat</sub></td>
 </tr>
 <tr>
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/hudaynazarovbabageldi"><img src="https://avatars.githubusercontent.com/u/154533671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hudaynazarovbabageldi"><b>Babageldi</b></a><br><sub>&#64;hudaynazarovbabageldi</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">94</td>
-<td><sub>Ashgabat , Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/krahmanov"><img src="https://avatars.githubusercontent.com/u/70893861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krahmanov"><b>Kerim Rahmanov</b></a><br><sub>&#64;krahmanov</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">1</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/hudaynazarovbabageldi"><img src="https://avatars.githubusercontent.com/u/154533671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hudaynazarovbabageldi"><b>Babageldi</b></a><br><sub>&#64;hudaynazarovbabageldi</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">94</td>
+<td><sub>Ashgabat , Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -367,38 +367,38 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/Akmyrat03"><img src="https://avatars.githubusercontent.com/u/180042184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akmyrat03"><b>Aky</b></a><br><sub>&#64;Akmyrat03</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">11</td>
+<td><sub>Ashgabat, Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/agajan"><img src="https://avatars.githubusercontent.com/u/8917101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agajan"><b>Agajan Hezretkuliyev</b></a><br><sub>&#64;agajan</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">2</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/wepashka"><img src="https://avatars.githubusercontent.com/u/76197847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wepashka"><b>Vepa Sabyrow</b></a><br><sub>&#64;wepashka</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">2</td>
 <td><sub>Ashgabat</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/AysheSammy"><img src="https://avatars.githubusercontent.com/u/72293795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AysheSammy"><b>Aishe</b></a><br><sub>&#64;AysheSammy</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">21</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/wekilos"><img src="https://avatars.githubusercontent.com/u/72508537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wekilos"><b>Wekil</b></a><br><sub>&#64;wekilos</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">14</td>
 <td><sub>Ashgabat Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/Akmyrat03"><img src="https://avatars.githubusercontent.com/u/180042184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akmyrat03"><b>Aky</b></a><br><sub>&#64;Akmyrat03</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">11</td>
-<td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -1463,7 +1463,7 @@
 | Balkan | 20 | ▌ | #3 <a href="https://github.com/mxhm11cr">&#64;mxhm11cr</a> |
 | Mary | 18 | ▌ | #188 <a href="https://github.com/yazkhanov93">&#64;yazkhanov93</a> |
 | Turkmenabat | 11 | ▎ | #21 <a href="https://github.com/Shatlyk1011">&#64;Shatlyk1011</a> |
-| Ashgabat Turkmenistan | 7 | ▎ | #53 <a href="https://github.com/wekilos">&#64;wekilos</a> |
+| Ashgabat Turkmenistan | 7 | ▎ | #54 <a href="https://github.com/wekilos">&#64;wekilos</a> |
 | Turkmenistan Ashgabat | 6 | ▏ | #74 <a href="https://github.com/Ezkahan">&#64;Ezkahan</a> |
 | Türkmenistan | 6 | ▏ | #249 <a href="https://github.com/MUSA-ANN1">&#64;MUSA-ANN1</a> |
 | Туркменистан | 6 | ▏ | #379 <a href="https://github.com/ylhamshadyyew">&#64;ylhamshadyyew</a> |
@@ -1482,7 +1482,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 793 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 85 of 132 in round 2.
+- **Location discovery:** term 87 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Knucklesfangirl"><img src="https://avatars.githubusercontent.com/u/195807884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Knucklesfangirl"><b>𝘚𝘵𝘳𝘢𝘸𝘣𝘦𝘳𝘳𝘺 𝘔𝘦𝘵𝘢𝘭 (𐰁.ᐟ)</b></a><br><sub>&#64;Knucklesfangirl</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">1</td>
 <td><sub>⭑ sth - tadc - crk areas , &#91;sometimes on the is…</sub></td>
 </tr>

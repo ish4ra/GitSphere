@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><a href="https://github.com/mkk2026"><img src="https://avatars.githubusercontent.com/u/175357468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkk2026"><b>Momodu Kamara-Kolleh</b></a><br><sub>&#64;mkk2026</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
 <tr>
@@ -933,10 +933,10 @@
 | 291 | [Eugene Jones](https://github.com/joneseugene) <sub>&#64;joneseugene</sub> | **1** | 20 | <sub>Freetown, Sierra Leone</sub> |
 | 292 | [Jinjon](https://github.com/adewoleeugene) <sub>&#64;adewoleeugene</sub> | **1** | 17 | <sub>Freetown,Sierra Leone</sub> |
 | 293 | [Alim Ismael Kamara](https://github.com/akamara2002) <sub>&#64;akamara2002</sub> | **1** | 17 | <sub>Sierra Leone</sub> |
-| 294 | [Dev-Link Sl](https://github.com/devlinksl) <sub>&#64;devlinksl</sub> | **1** | 17 | <sub>Sierra Leone</sub> |
-| 295 | [Joel O.K Anthony](https://github.com/KusheYemi) <sub>&#64;KusheYemi</sub> | **1** | 17 | <sub>Freetown , Sierra Leone</sub> |
-| 296 | [Joseph Melvin Kanu](https://github.com/Melo034) <sub>&#64;Melo034</sub> | **1** | 17 | <sub>Freetown, Sierra Leone</sub> |
-| 297 | [Alusine Conteh](https://github.com/Alusine92) <sub>&#64;Alusine92</sub> | **1** | 15 | <sub>Freetown, Sierra Leone</sub> |
+| 294 | [Joel O.K Anthony](https://github.com/KusheYemi) <sub>&#64;KusheYemi</sub> | **1** | 17 | <sub>Freetown , Sierra Leone</sub> |
+| 295 | [Joseph Melvin Kanu](https://github.com/Melo034) <sub>&#64;Melo034</sub> | **1** | 17 | <sub>Freetown, Sierra Leone</sub> |
+| 296 | [Alusine Conteh](https://github.com/Alusine92) <sub>&#64;Alusine92</sub> | **1** | 15 | <sub>Freetown, Sierra Leone</sub> |
+| 297 | [Dev-Link Sl](https://github.com/devlinksl) <sub>&#64;devlinksl</sub> | **1** | 14 | <sub>Sierra Leone</sub> |
 | 298 | [Zafir Ahmad](https://github.com/Zfrahmd) <sub>&#64;Zfrahmd</sub> | **1** | 14 | <sub>Freetown, Sierra Leone</sub> |
 | 299 | [super-octol-tool](https://github.com/super-octol-tool) <sub>&#64;super-octol-tool</sub> | **1** | 13 | <sub>west Africa/sierra leone</sub> |
 | 300 | [Maria-Williams](https://github.com/mariawilliams2103-netizen) <sub>&#64;mariawilliams2103-netizen</sub> | **1** | 12 | <sub>Sierra Leone</sub> |

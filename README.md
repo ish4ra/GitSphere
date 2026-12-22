@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>106,937 contributors ranked · 250 countries with results</sub>
+<sub>107,987 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -150,11 +150,11 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | 🥈 | 🇨🇳 <a href="./rankings/china.md">China</a> | **5.4M** | 1.2M | 1.1M |
 | 🥉 | 🇬🇧 <a href="./rankings/united-kingdom.md">United Kingdom</a> | **3.2M** | 673k | 1.1M |
 | 4 | 🇩🇪 <a href="./rankings/germany.md">Germany</a> | **2.9M** | 435k | 1.0M |
-| 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 602k | 477k |
+| 5 | 🇮🇳 <a href="./rankings/india.md">India</a> | **2.3M** | 602k | 476k |
 | 6 | 🇨🇦 <a href="./rankings/canada.md">Canada</a> | **2.1M** | 456k | 1.2M |
-| 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **2.0M** | 337k | 748k |
+| 7 | 🇫🇷 <a href="./rankings/france.md">France</a> | **2.0M** | 337k | 758k |
 | 8 | 🇸🇬 <a href="./rankings/singapore.md">Singapore</a> | **1.9M** | 344k | 545k |
-| 9 | 🇳🇱 <a href="./rankings/netherlands.md">Netherlands</a> | **1.5M** | 216k | 994k |
+| 9 | 🇳🇱 <a href="./rankings/netherlands.md">Netherlands</a> | **1.5M** | 216k | 1000k |
 | 10 | 🇦🇺 <a href="./rankings/australia.md">Australia</a> | **1.4M** | 255k | 890k |
 
 ## 📊 Coverage
@@ -162,7 +162,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | Ranking | 🟢 Published | 🟡 Provisional | 🔵 Building | 🟠 Stale | ⚪ No attributable results | 🔴 Blocked | Total |
 | :-- | --: | --: | --: | --: | --: | --: | --: |
 | Top Repositories | 140 | 110 | 0 | 0 | 0 | 0 | 250 |
-| Top Developers | 130 | 120 | 0 | 0 | 0 | 0 | 250 |
+| Top Developers | 131 | 119 | 0 | 0 | 0 | 0 | 250 |
 | Top Contributors | 98 | 152 | 0 | 0 | 0 | 0 | 250 |
 
 Every country has exactly one status per ranking. **Published** means coverage was established by the scans; **Provisional** rankings are verified results while deeper discovery continues. Nothing is presented as complete unless the scan establishes it.

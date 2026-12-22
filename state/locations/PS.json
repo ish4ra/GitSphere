@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T01:07:27.499Z",
 "terms": {"count":141,"fingerprint":"141:c635ec38"},
-"termIndex": 25,
-"specIndex": 1,
-"active": null,
+"termIndex": 27,
+"specIndex": 0,
+"active": {"term":"West Bank","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-22T04:11:14.307Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":234,"pages":204,"accounts":6735},
-"updatedAt": "2026-12-22T01:34:14.933Z"
+"stats": {"requests":240,"pages":210,"accounts":6920},
+"updatedAt": "2026-12-22T04:11:14.307Z"
 }

@@ -135,11 +135,11 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Malaikamadi"><img src="https://avatars.githubusercontent.com/u/183289995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Malaikamadi"><b>Malaika~madi</b></a><br><sub>&#64;Malaikamadi · 3 followers</sub></td>
-<td align="right"><b>572</b></td>
-<td align="right">546</td>
+<td align="right"><b>580</b></td>
+<td align="right">552</td>
+<td align="right">1</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -161,30 +161,30 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/Barrie20"><img src="https://avatars.githubusercontent.com/u/65796868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barrie20"><b>Alpha Yerroh Barrie</b></a><br><sub>&#64;Barrie20 · 5 followers</sub></td>
+<td align="right"><b>520</b></td>
+<td align="right">507</td>
+<td align="right">3</td>
+<td align="right">1</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/IshmaelKargbo"><img src="https://avatars.githubusercontent.com/u/68370070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IshmaelKargbo"><b>Ishmael Kargbo</b></a><br><sub>&#64;IshmaelKargbo · 29 followers</sub></td>
-<td align="right"><b>508</b></td>
-<td align="right">506</td>
+<td align="right"><b>510</b></td>
+<td align="right">508</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Kingkamarasl"><img src="https://avatars.githubusercontent.com/u/153751680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kingkamarasl"><b>Shiaka Mustapha</b></a><br><sub>&#64;Kingkamarasl · 0 followers</sub></td>
 <td align="right"><b>504</b></td>
 <td align="right">466</td>
 <td align="right">33</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/Barrie20"><img src="https://avatars.githubusercontent.com/u/65796868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barrie20"><b>Alpha Yerroh Barrie</b></a><br><sub>&#64;Barrie20 · 5 followers</sub></td>
-<td align="right"><b>502</b></td>
-<td align="right">489</td>
-<td align="right">3</td>
-<td align="right">1</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -218,7 +218,7 @@
 <td><a href="https://github.com/joemrnice"><img src="https://avatars.githubusercontent.com/u/148826159?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joemrnice"><b>Joseph Lahai Kanu</b></a><br><sub>&#64;joemrnice · 12 followers</sub></td>
 <td align="right"><b>439</b></td>
 <td align="right">341</td>
-<td align="right">20</td>
+<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/konneh-hub"><img src="https://avatars.githubusercontent.com/u/213483488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konneh-hub"><b>Mohamed Kortu Konneh</b></a><br><sub>&#64;konneh-hub · 1 followers</sub></td>
-<td align="right"><b>350</b></td>
-<td align="right">305</td>
+<td align="right"><b>355</b></td>
+<td align="right">309</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/devlinksl"><img src="https://avatars.githubusercontent.com/u/261812297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devlinksl"><b>Dev-Link Sl</b></a><br><sub>&#64;devlinksl · 1 followers</sub></td>
-<td align="right"><b>290</b></td>
-<td align="right">267</td>
+<td align="right"><b>282</b></td>
+<td align="right">262</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -305,24 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/SaiduDev"><img src="https://avatars.githubusercontent.com/u/191396136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaiduDev"><b>Saidu Mohamed Koroma</b></a><br><sub>&#64;SaiduDev · 4 followers</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">175</td>
-<td align="right">5</td>
+<td><a href="https://github.com/AmaduKamara"><img src="https://avatars.githubusercontent.com/u/50941074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmaduKamara"><b>Amadu Kamara</b></a><br><sub>&#64;AmaduKamara · 111 followers</sub></td>
+<td align="right"><b>213</b></td>
+<td align="right">182</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/AmaduKamara"><img src="https://avatars.githubusercontent.com/u/50941074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmaduKamara"><b>Amadu Kamara</b></a><br><sub>&#64;AmaduKamara · 111 followers</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">174</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/Swaray10"><img src="https://avatars.githubusercontent.com/u/94499324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swaray10"><b>Alusine Swaray</b></a><br><sub>&#64;Swaray10 · 4 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">190</td>
@@ -331,11 +322,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/yusifu-m-barrie"><img src="https://avatars.githubusercontent.com/u/34960874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusifu-m-barrie"><b>Yusifu M. Barrie</b></a><br><sub>&#64;yusifu-m-barrie · 5 followers</sub></td>
 <td align="right"><b>199</b></td>
 <td align="right">184</td>
 <td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/SaiduDev"><img src="https://avatars.githubusercontent.com/u/191396136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaiduDev"><b>Saidu Mohamed Koroma</b></a><br><sub>&#64;SaiduDev · 4 followers</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">163</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1288,7 +1288,7 @@
 | 7 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **2** | #5 |
 | 8 | [Micheal](https://github.com/micheal-tucker) <sub>&#64;micheal-tucker</sub> | **2** | #58 |
 | 9 | [Abdul Malik Barrie](https://github.com/Bahri232) <sub>&#64;Bahri232</sub> | **2** | #82 |
-| 10 | [Alpha Yerroh Barrie](https://github.com/Barrie20) <sub>&#64;Barrie20</sub> | **1** | #18 |
+| 10 | [Alpha Yerroh Barrie](https://github.com/Barrie20) <sub>&#64;Barrie20</sub> | **1** | #16 |
 
 </details>
 

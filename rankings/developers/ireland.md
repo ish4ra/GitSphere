@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 762</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 772</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -950,27 +950,27 @@
 | 308 | [Eamonn de Leastar](https://github.com/edeleastar) <sub>&#64;edeleastar</sub> | **127** | 171 | <sub>Waterford, Ireland</sub> |
 | 309 | [Nigel Babu](https://github.com/nigelbabu) <sub>&#64;nigelbabu</sub> | **127** | 69 | <sub>Ireland</sub> |
 | 310 | [Eric Moynihan](https://github.com/ericm) <sub>&#64;ericm</sub> | **127** | 66 | <sub>Dublin, Ireland</sub> |
-| 311 | [Fábio Theophilo](https://github.com/Ziggoto) <sub>&#64;Ziggoto</sub> | **127** | 60 | <sub>Dublin, Ireland</sub> |
-| 312 | [Honey Sukesan](https://github.com/honey-speaks-tech) <sub>&#64;honey-speaks-tech</sub> | **127** | 57 | <sub>Ireland</sub> |
-| 313 | [Jake Ward](https://github.com/GamingGeek) <sub>&#64;GamingGeek</sub> | **127** | 22 | <sub>Ireland</sub> |
-| 314 | [Elise Landman](https://github.com/elisemercury) <sub>&#64;elisemercury</sub> | **127** | 20 | <sub>Dublin, Ireland</sub> |
-| 315 | [Júlia Finassi](https://github.com/julia-finassi) <sub>&#64;julia-finassi</sub> | **127** | 19 | <sub>Dublin, Ireland</sub> |
+| 311 | [Jake Ward](https://github.com/GamingGeek) <sub>&#64;GamingGeek</sub> | **127** | 22 | <sub>Ireland</sub> |
+| 312 | [Elise Landman](https://github.com/elisemercury) <sub>&#64;elisemercury</sub> | **127** | 20 | <sub>Dublin, Ireland</sub> |
+| 313 | [Júlia Finassi](https://github.com/julia-finassi) <sub>&#64;julia-finassi</sub> | **127** | 19 | <sub>Dublin, Ireland</sub> |
+| 314 | [Fábio Theophilo](https://github.com/Ziggoto) <sub>&#64;Ziggoto</sub> | **126** | 60 | <sub>Dublin, Ireland</sub> |
+| 315 | [Honey Sukesan](https://github.com/honey-speaks-tech) <sub>&#64;honey-speaks-tech</sub> | **126** | 57 | <sub>Ireland</sub> |
 | 316 | [Jon Hanna](https://github.com/JonHanna) <sub>&#64;JonHanna</sub> | **126** | 21 | <sub>Dublin, Ireland</sub> |
 | 317 | [Zeeshan Rafique](https://github.com/zeeshanrafique23) <sub>&#64;zeeshanrafique23</sub> | **126** | 21 | <sub>Cork, Ireland</sub> |
 | 318 | [Eduarda Scharnhorst](https://github.com/dudaschar) <sub>&#64;dudaschar</sub> | **126** | 14 | <sub>Dublin, IE</sub> |
-| 319 | [Albert](https://github.com/Albert-W) <sub>&#64;Albert-W</sub> | **125** | 50 | <sub>Dublin, Ireland</sub> |
-| 320 | [mo](https://github.com/michaeloliverx) <sub>&#64;michaeloliverx</sub> | **125** | 41 | <sub>Ireland</sub> |
-| 321 | [nating](https://github.com/nating) <sub>&#64;nating</sub> | **125** | 41 | <sub>Dublin, Ireland</sub> |
-| 322 | [Guillermo](https://github.com/guillermo-navas-palencia) <sub>&#64;guillermo-navas-palencia</sub> | **125** | 37 | <sub>Dublin, Ireland</sub> |
-| 323 | [Dmitrii Okunev](https://github.com/xaionaro) <sub>&#64;xaionaro</sub> | **124** | 139 | <sub>Dublin, Ireland</sub> |
-| 324 | [Laura Hayes](https://github.com/hayesla) <sub>&#64;hayesla</sub> | **124** | 95 | <sub>Dublin, Ireland</sub> |
+| 319 | [Laura Hayes](https://github.com/hayesla) <sub>&#64;hayesla</sub> | **125** | 95 | <sub>Dublin, Ireland</sub> |
+| 320 | [Albert](https://github.com/Albert-W) <sub>&#64;Albert-W</sub> | **125** | 50 | <sub>Dublin, Ireland</sub> |
+| 321 | [mo](https://github.com/michaeloliverx) <sub>&#64;michaeloliverx</sub> | **125** | 41 | <sub>Ireland</sub> |
+| 322 | [nating](https://github.com/nating) <sub>&#64;nating</sub> | **125** | 41 | <sub>Dublin, Ireland</sub> |
+| 323 | [Guillermo](https://github.com/guillermo-navas-palencia) <sub>&#64;guillermo-navas-palencia</sub> | **125** | 37 | <sub>Dublin, Ireland</sub> |
+| 324 | [Dmitrii Okunev](https://github.com/xaionaro) <sub>&#64;xaionaro</sub> | **124** | 139 | <sub>Dublin, Ireland</sub> |
 | 325 | [Mirzad Ismail](https://github.com/Mirzzie) <sub>&#64;Mirzzie</sub> | **124** | 47 | <sub>Ireland</sub> |
 | 326 | [Joshua Cassidy](https://github.com/joshuacassidy) <sub>&#64;joshuacassidy</sub> | **123** | 269 | <sub>Dublin</sub> |
 | 327 | [Kiall Mac Innes](https://github.com/kiall) <sub>&#64;kiall</sub> | **123** | 120 | <sub>Dublin, Ireland</sub> |
 | 328 | [Paul Bourke](https://github.com/brk3) <sub>&#64;brk3</sub> | **123** | 119 | <sub>Dublin, Ireland</sub> |
 | 329 | [Chenyang Lyu](https://github.com/lyuchenyang) <sub>&#64;lyuchenyang</sub> | **123** | 18 | <sub>Dublin, Ireland</sub> |
 | 330 | [Caio Emidio de Andrade Carnelós](https://github.com/caio-emidio) <sub>&#64;caio-emidio</sub> | **122** | 52 | <sub>Dublin/IE</sub> |
-| 331 | [Darth Joker](https://github.com/darth30joker) <sub>&#64;darth30joker</sub> | **122** | 37 | <sub>Dublin, Ireland</sub> |
+| 331 | [Darth Joker](https://github.com/darth30joker) <sub>&#64;darth30joker</sub> | **121** | 37 | <sub>Dublin, Ireland</sub> |
 | 332 | [Junior Torres](https://github.com/JuniorTorresMTJ) <sub>&#64;JuniorTorresMTJ</sub> | **121** | 34 | <sub>Dublin, Ireland</sub> |
 | 333 | [Anatoly Mikhaylov](https://github.com/mikhailov) <sub>&#64;mikhailov</sub> | **121** | 3 | <sub>Ireland</sub> |
 | 334 | [Peter David Fagan](https://github.com/peterdavidfagan) <sub>&#64;peterdavidfagan</sub> | **120** | 114 | <sub>Ireland</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"OM","name":"Oman","slug":"oman"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":16,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":99,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":44,"terms":46,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":16,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":99,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":46,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOUpnk2g","name":"DiPlay","nameWithOwner":"shihabal3amri/DiPlay","url":"https://github.com/shihabal3amri/DiPlay","description":"Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.","stars":14847,"forks":1904,"primaryLanguage":"Kotlin","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-09-24T15:36:38Z","pushedAt":"2026-12-21T22:31:51Z","archived":false,"owner":{"login":"shihabal3amri","name":"Shihab","type":"User","url":"https://github.com/shihabal3amri","location":"Oman","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDON64kbQ","name":"awesome-cursor-rules-mdc","nameWithOwner":"sanjeed5/awesome-cursor-rules-mdc","url":"https://github.com/sanjeed5/awesome-cursor-rules-mdc","description":"Curated list of awesome Cursor Rules .mdc files","stars":3587,"forks":457,"primaryLanguage":"Python","license":{"spdxId":"CC0-1.0"},"createdAt":"2025-02-17T11:23:04Z","pushedAt":"2026-11-23T09:49:55Z","archived":false,"owner":{"login":"sanjeed5","name":"Sanjeed","type":"User","url":"https://github.com/sanjeed5","location":"Bangalore / Oman","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOKmmhQQ","name":"a-star-hex-grid-2d","nameWithOwner":"OmarQurashi868/a-star-hex-grid-2d","url":"https://github.com/OmarQurashi868/a-star-hex-grid-2d","description":"Custom class implementation of AStar2D for hexagonal grids in the Godot game engine.","stars":16,"forks":2,"primaryLanguage":"GDScript","license":{"spdxId":"MIT"},"createdAt":"2023-10-29T16:51:35Z","pushedAt":"2024-08-29T10:21:16Z","archived":false,"owner":{"login":"OmarQurashi868","name":"Omar Qurashi","type":"User","url":"https://github.com/OmarQurashi868","location":"Muscat, Oman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-19"},
   {"rank":100,"id":"R_kgDOQJF1Sw","name":"GoPro-CycleSafe-AI","nameWithOwner":"samyakrajbayar/GoPro-CycleSafe-AI","url":"https://github.com/samyakrajbayar/GoPro-CycleSafe-AI","description":"AI-Powered Cycling Safety System with Dual GoPro Camera Support","stars":16,"forks":1,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2025-10-25T17:29:53Z","pushedAt":"2025-10-25T17:37:05Z","archived":false,"owner":{"login":"samyakrajbayar","name":"Samyakraj Bayar","type":"User","url":"https://github.com/samyakrajbayar","location":"Muscat, Oman","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-19"}
 ],
-"contentHash": "fda2246cf821cfde",
-"updatedAt": "2026-12-22T01:18:23.027Z",
+"contentHash": "55a9f7e76da75c7c",
+"updatedAt": "2026-12-22T04:31:13.651Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-22T01:18:23.027Z"
+"generatedAt": "2026-12-22T04:31:13.651Z"
 }
