@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 673</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 681</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,28 +200,28 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/jjsantos01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jjsantos01/qgis_mcp"><b>jjsantos01/qgis&#95;mcp</b></a><br><sub>Model Context Protocol (MCP) that allows LLMs to use QGIS Desktop</sub></td>
-<td align="right"><b>1,189</b></td>
+<td align="right"><b>1,193</b></td>
 <td align="right">194</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/pinyon-shift"><b>arcanite24/pinyon-shift</b></a><br><sub>A playable preview of Forza Horizon static recompilation</sub></td>
-<td align="right"><b>1,128</b></td>
-<td align="right">57</td>
+<td align="right"><b>1,134</b></td>
+<td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/ronaldo-avalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ronaldo-avalos/Maya"><b>ronaldo-avalos/Maya</b></a><br><sub>🖥️ 📱 ▶️ Wrap your iPhone screen recordings in a beautiful device frame, add cinematic zoom moments, and export ready-…</sub></td>
-<td align="right"><b>1,107</b></td>
-<td align="right">63</td>
+<td align="right"><b>1,108</b></td>
+<td align="right">64</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/kde-material-you-colors"><b>luisbocanegra/kde-material-you-colors</b></a><br><sub>Automatic color scheme generator from your wallpaper for KDE Plasma powered by Material You</sub></td>
-<td align="right"><b>1,083</b></td>
+<td align="right"><b>1,084</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>

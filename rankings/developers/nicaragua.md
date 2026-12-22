@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 592</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 595</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1295,10 +1295,10 @@
 | 645 | [Brayan Davict Calderón Ortez](https://github.com/brayancode2004) <sub>&#64;brayancode2004</sub> | **4** | 15 | <sub>Managua, Nicaragua</sub> |
 | 646 | [Ernesto Inglés](https://github.com/ErnestoIngles) <sub>&#64;ErnestoIngles</sub> | **4** | 15 | <sub>Nicaragua</sub> |
 | 647 | [Jonathan Mejía Guadamuz](https://github.com/jonamejia) <sub>&#64;jonamejia</sub> | **4** | 15 | <sub>Managua, Nicaragua</sub> |
-| 648 | [Carlos Briceño](https://github.com/Hisoka15) <sub>&#64;Hisoka15</sub> | **4** | 14 | <sub>Chinandega,Nicaragua</sub> |
-| 649 | [JhostinCruz](https://github.com/jhostindelaT) <sub>&#64;jhostindelaT</sub> | **4** | 14 | <sub>Nicaragua</sub> |
-| 650 | [Ángel Noe García Solorzano](https://github.com/angelgarciasolorzano) <sub>&#64;angelgarciasolorzano</sub> | **4** | 13 | <sub>Nicaragua</sub> |
-| 651 | [Tony Centeno](https://github.com/fcenteno) <sub>&#64;fcenteno</sub> | **4** | 13 | <sub>Nicaragua</sub> |
+| 648 | [Tony Centeno](https://github.com/fcenteno) <sub>&#64;fcenteno</sub> | **4** | 14 | <sub>Nicaragua</sub> |
+| 649 | [Carlos Briceño](https://github.com/Hisoka15) <sub>&#64;Hisoka15</sub> | **4** | 14 | <sub>Chinandega,Nicaragua</sub> |
+| 650 | [JhostinCruz](https://github.com/jhostindelaT) <sub>&#64;jhostindelaT</sub> | **4** | 14 | <sub>Nicaragua</sub> |
+| 651 | [Ángel Noe García Solorzano](https://github.com/angelgarciasolorzano) <sub>&#64;angelgarciasolorzano</sub> | **4** | 13 | <sub>Nicaragua</sub> |
 | 652 | [Marwan Samuel Flores Orozco](https://github.com/ItsSam11) <sub>&#64;ItsSam11</sub> | **4** | 13 | <sub>Nicaragua</sub> |
 | 653 | [Leoncio Pavón](https://github.com/LeoncioPavon) <sub>&#64;LeoncioPavon</sub> | **4** | 13 | <sub>Nicaragua</sub> |
 | 654 | [Mario J. Gaitan](https://github.com/maryoga) <sub>&#64;maryoga</sub> | **4** | 13 | <sub>Managua, Nicaragua</sub> |

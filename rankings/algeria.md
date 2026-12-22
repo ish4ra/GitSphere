@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 740</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 748</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;71k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;71k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
 
 </div>
 
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/M4sc3r4n0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M4sc3r4n0/Evil-Droid"><b>M4sc3r4n0/Evil-Droid</b></a></td>
 <td align="right"><b>1,101</b></td>
-<td align="right">456</td>
+<td align="right">457</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/azouaoui-med.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azouaoui-med/pro-sidebar-template"><b>azouaoui-med/pro-sidebar-template</b></a><br><sub>Responsive layout with advanced sidebar menu built with SCSS and vanilla Javascript</sub></td>
-<td align="right"><b>1,011</b></td>
+<td align="right"><b>1,012</b></td>
 <td align="right">440</td>
 <td>HTML</td>
 </tr>

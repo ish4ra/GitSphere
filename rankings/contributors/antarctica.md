@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 467</sub> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 470</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>467</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;73k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>470</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;73k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–467
+### Ranks 101–470
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–467</b></summary>
+<summary><b>Ranks 251–470</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1299,16 +1299,19 @@
 | 455 | [0xDomitian](https://github.com/0xDomitian) <sub>&#64;0xDomitian</sub> | **1** | 0 | 0 | 0 | 0 |
 | 456 | [8ball](https://github.com/8ball-truth) <sub>&#64;8ball-truth</sub> | **1** | 0 | 0 | 0 | 0 |
 | 457 | [Agartha Foundation AQ](https://github.com/AgarthaFoundationAQ) <sub>&#64;AgarthaFoundationAQ</sub> | **1** | 0 | 0 | 0 | 0 |
-| 458 | [EclipseFever](https://github.com/EclipseFever) <sub>&#64;EclipseFever</sub> | **1** | 0 | 0 | 0 | 0 |
-| 459 | [Ensatum](https://github.com/ensatum) <sub>&#64;ensatum</sub> | **1** | 0 | 0 | 0 | 0 |
-| 460 | [Jialin77777](https://github.com/Jialin77777) <sub>&#64;Jialin77777</sub> | **1** | 0 | 0 | 0 | 0 |
-| 461 | [moneriko](https://github.com/moneriko) <sub>&#64;moneriko</sub> | **1** | 0 | 0 | 0 | 0 |
-| 462 | [monsteroflove](https://github.com/monsteroflove) <sub>&#64;monsteroflove</sub> | **1** | 0 | 0 | 0 | 1 |
-| 463 | [VPS](https://github.com/Repoxitory) <sub>&#64;Repoxitory</sub> | **1** | 0 | 0 | 0 | 0 |
-| 464 | [Lapse](https://github.com/SekwangCity) <sub>&#64;SekwangCity</sub> | **1** | 0 | 0 | 0 | 0 |
-| 465 | [smitt](https://github.com/Smittual) <sub>&#64;Smittual</sub> | **1** | 0 | 0 | 0 | 1 |
-| 466 | [Switz](https://github.com/switz14) <sub>&#64;switz14</sub> | **1** | 0 | 0 | 0 | 0 |
-| 467 | [Zekken117](https://github.com/Zekken117) <sub>&#64;Zekken117</sub> | **1** | 0 | 0 | 0 | 0 |
+| 458 | [antarcticasoldier](https://github.com/antarcticasoldier) <sub>&#64;antarcticasoldier</sub> | **1** | 0 | 0 | 0 | 0 |
+| 459 | [penguin](https://github.com/anubrata184-dot) <sub>&#64;anubrata184-dot</sub> | **1** | 0 | 0 | 0 | 0 |
+| 460 | [Remi](https://github.com/AphrodiseTR) <sub>&#64;AphrodiseTR</sub> | **1** | 0 | 0 | 0 | 0 |
+| 461 | [EclipseFever](https://github.com/EclipseFever) <sub>&#64;EclipseFever</sub> | **1** | 0 | 0 | 0 | 0 |
+| 462 | [Ensatum](https://github.com/ensatum) <sub>&#64;ensatum</sub> | **1** | 0 | 0 | 0 | 0 |
+| 463 | [Jialin77777](https://github.com/Jialin77777) <sub>&#64;Jialin77777</sub> | **1** | 0 | 0 | 0 | 0 |
+| 464 | [moneriko](https://github.com/moneriko) <sub>&#64;moneriko</sub> | **1** | 0 | 0 | 0 | 0 |
+| 465 | [monsteroflove](https://github.com/monsteroflove) <sub>&#64;monsteroflove</sub> | **1** | 0 | 0 | 0 | 1 |
+| 466 | [VPS](https://github.com/Repoxitory) <sub>&#64;Repoxitory</sub> | **1** | 0 | 0 | 0 | 0 |
+| 467 | [Lapse](https://github.com/SekwangCity) <sub>&#64;SekwangCity</sub> | **1** | 0 | 0 | 0 | 0 |
+| 468 | [smitt](https://github.com/Smittual) <sub>&#64;Smittual</sub> | **1** | 0 | 0 | 0 | 1 |
+| 469 | [Switz](https://github.com/switz14) <sub>&#64;switz14</sub> | **1** | 0 | 0 | 0 | 0 |
+| 470 | [Zekken117](https://github.com/Zekken117) <sub>&#64;Zekken117</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1372,7 +1375,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 910 of 1,133 discovered developers (223 awaiting measurement).
+- **Measured:** 920 of 1,133 discovered developers (213 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

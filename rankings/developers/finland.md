@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/hugovk"><img src="https://avatars.githubusercontent.com/u/1324225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugovk"><b>Hugo van Kemenade</b></a><br><sub>&#64;hugovk</sub></td>
-<td align="right"><b>1,230</b></td>
+<td align="right"><b>1,229</b></td>
 <td align="right">1,423</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -834,11 +834,11 @@
 | 200 | [Dmitry Kan](https://github.com/DmitryKey) <sub>&#64;DmitryKey</sub> | **186** | 53 | <sub>Espoo, Finland</sub> |
 | 201 | [Ari Arnbjörnsson](https://github.com/Flassari) <sub>&#64;Flassari</sub> | **186** | 22 | <sub>Helsinki, Finland</sub> |
 | 202 | [Jani Anttonen](https://github.com/JaniAnttonen) <sub>&#64;JaniAnttonen</sub> | **185** | 59 | <sub>Turku, Finland</sub> |
-| 203 | [Jari Oksanen](https://github.com/jarioksa) <sub>&#64;jarioksa</sub> | **184** | 44 | <sub>Helsinki, Finland</sub> |
-| 204 | [Inan Evin](https://github.com/inanevin) <sub>&#64;inanevin</sub> | **184** | 32 | <sub>Helsinki, Finland</sub> |
-| 205 | [GQ](https://github.com/gq23401) <sub>&#64;gq23401</sub> | **184** | 22 | <sub>Helsinki</sub> |
-| 206 | [Vincent Cantin](https://github.com/green-coder) <sub>&#64;green-coder</sub> | **183** | 29 | <sub>Tampere, Finland</sub> |
-| 207 | [Andy Shevchenko](https://github.com/andy-shev) <sub>&#64;andy-shev</sub> | **183** | 19 | <sub>Espoo, Finland</sub> |
+| 203 | [Andy Shevchenko](https://github.com/andy-shev) <sub>&#64;andy-shev</sub> | **185** | 19 | <sub>Espoo, Finland</sub> |
+| 204 | [Jari Oksanen](https://github.com/jarioksa) <sub>&#64;jarioksa</sub> | **184** | 44 | <sub>Helsinki, Finland</sub> |
+| 205 | [Inan Evin](https://github.com/inanevin) <sub>&#64;inanevin</sub> | **184** | 32 | <sub>Helsinki, Finland</sub> |
+| 206 | [GQ](https://github.com/gq23401) <sub>&#64;gq23401</sub> | **184** | 22 | <sub>Helsinki</sub> |
+| 207 | [Vincent Cantin](https://github.com/green-coder) <sub>&#64;green-coder</sub> | **183** | 29 | <sub>Tampere, Finland</sub> |
 | 208 | [Mikael Sand](https://github.com/msand) <sub>&#64;msand</sub> | **182** | 174 | <sub>Finland</sub> |
 | 209 | [Leo Lahti](https://github.com/antagomir) <sub>&#64;antagomir</sub> | **181** | 23 | <sub>Finland</sub> |
 | 210 | [Ha-Duong Nguyen](https://github.com/cmpitg) <sub>&#64;cmpitg</sub> | **180** | 58 | <sub>Finland</sub> |
@@ -1114,26 +1114,26 @@
 | 472 | [Fan, Mengying](https://github.com/miafan23) <sub>&#64;miafan23</sub> | **85** | 19 | <sub>Helsinki, Finland</sub> |
 | 473 | [Marko Mäkelä](https://github.com/dr-m) <sub>&#64;dr-m</sub> | **85** | 14 | <sub>Vantaa, Finland</sub> |
 | 474 | [Tuomo Venäläinen](https://github.com/vendu) <sub>&#64;vendu</sub> | **85** | 10 | <sub>Finland</sub> |
-| 475 | [rasmus](https://github.com/ahtavarasmus) <sub>&#64;ahtavarasmus</sub> | **85** | 0 | <sub>Helsinki</sub> |
-| 476 | [Luukas Pörtfors](https://github.com/lajp) <sub>&#64;lajp</sub> | **84** | 72 | <sub>Finland</sub> |
-| 477 | [Henrik Nygren](https://github.com/nygrenh) <sub>&#64;nygrenh</sub> | **84** | 65 | <sub>Helsinki, Finland</sub> |
-| 478 | [Heikki Hellgren](https://github.com/drodil) <sub>&#64;drodil</sub> | **84** | 49 | <sub>Kempele, Finland</sub> |
-| 479 | [Eevis Panula](https://github.com/eevajonnapanula) <sub>&#64;eevajonnapanula</sub> | **84** | 48 | <sub>Finland</sub> |
-| 480 | [João Cardoso](https://github.com/jcxplorer) <sub>&#64;jcxplorer</sub> | **84** | 46 | <sub>Helsinki, Finland</sub> |
-| 481 | [Stanislav Bashkyrtsev](https://github.com/ctapobep) <sub>&#64;ctapobep</sub> | **84** | 40 | <sub>Helsinki, Finland</sub> |
-| 482 | [Jonne Kokkonen](https://github.com/laamaa) <sub>&#64;laamaa</sub> | **84** | 27 | <sub>Janakkala, FI</sub> |
-| 483 | [Bruno Posa](https://github.com/BrunoPosa) <sub>&#64;BrunoPosa</sub> | **84** | 19 | <sub>Helsinki, Finland</sub> |
-| 484 | [Petri Kola](https://github.com/pe3) <sub>&#64;pe3</sub> | **84** | 1 | <sub>Helsinki, Finland</sub> |
-| 485 | [Ian Tuomi](https://github.com/i-tu) <sub>&#64;i-tu</sub> | **84** | 0 | <sub>Helsinki</sub> |
-| 486 | [Fotis Papadogeorgopoulos](https://github.com/fpapado) <sub>&#64;fpapado</sub> | **83** | 169 | <sub>Helsinki, Finland</sub> |
-| 487 | [Richard Darst](https://github.com/rkdarst) <sub>&#64;rkdarst</sub> | **83** | 139 | <sub>Helsinki, Finland</sub> |
-| 488 | [Ilia Motornyi](https://github.com/elmot) <sub>&#64;elmot</sub> | **83** | 121 | <sub>Turku, Finland</sub> |
-| 489 | [Jukka Suomela](https://github.com/suomela) <sub>&#64;suomela</sub> | **83** | 59 | <sub>Helsinki, Finland</sub> |
-| 490 | [Amy Blais](https://github.com/amyblais) <sub>&#64;amyblais</sub> | **83** | 21 | <sub>Finland</sub> |
-| 491 | [Swafox](https://github.com/Swafox) <sub>&#64;Swafox</sub> | **83** | 20 | <sub>Finland</sub> |
-| 492 | [Roni Äikäs](https://github.com/raikasdev) <sub>&#64;raikasdev</sub> | **82** | 117 | <sub>Jämsä, Finland</sub> |
-| 493 | [Risto Saarelma](https://github.com/rsaarelm) <sub>&#64;rsaarelm</sub> | **82** | 94 | <sub>Finland</sub> |
-| 494 | [Teemu Matilainen](https://github.com/tmatilai) <sub>&#64;tmatilai</sub> | **82** | 84 | <sub>Helsinki, Finland</sub> |
+| 475 | [Luukas Pörtfors](https://github.com/lajp) <sub>&#64;lajp</sub> | **84** | 72 | <sub>Finland</sub> |
+| 476 | [Henrik Nygren](https://github.com/nygrenh) <sub>&#64;nygrenh</sub> | **84** | 65 | <sub>Helsinki, Finland</sub> |
+| 477 | [Heikki Hellgren](https://github.com/drodil) <sub>&#64;drodil</sub> | **84** | 49 | <sub>Kempele, Finland</sub> |
+| 478 | [Eevis Panula](https://github.com/eevajonnapanula) <sub>&#64;eevajonnapanula</sub> | **84** | 48 | <sub>Finland</sub> |
+| 479 | [João Cardoso](https://github.com/jcxplorer) <sub>&#64;jcxplorer</sub> | **84** | 46 | <sub>Helsinki, Finland</sub> |
+| 480 | [Stanislav Bashkyrtsev](https://github.com/ctapobep) <sub>&#64;ctapobep</sub> | **84** | 40 | <sub>Helsinki, Finland</sub> |
+| 481 | [Jonne Kokkonen](https://github.com/laamaa) <sub>&#64;laamaa</sub> | **84** | 27 | <sub>Janakkala, FI</sub> |
+| 482 | [Bruno Posa](https://github.com/BrunoPosa) <sub>&#64;BrunoPosa</sub> | **84** | 19 | <sub>Helsinki, Finland</sub> |
+| 483 | [Petri Kola](https://github.com/pe3) <sub>&#64;pe3</sub> | **84** | 1 | <sub>Helsinki, Finland</sub> |
+| 484 | [Ian Tuomi](https://github.com/i-tu) <sub>&#64;i-tu</sub> | **84** | 0 | <sub>Helsinki</sub> |
+| 485 | [Fotis Papadogeorgopoulos](https://github.com/fpapado) <sub>&#64;fpapado</sub> | **83** | 169 | <sub>Helsinki, Finland</sub> |
+| 486 | [Richard Darst](https://github.com/rkdarst) <sub>&#64;rkdarst</sub> | **83** | 139 | <sub>Helsinki, Finland</sub> |
+| 487 | [Ilia Motornyi](https://github.com/elmot) <sub>&#64;elmot</sub> | **83** | 121 | <sub>Turku, Finland</sub> |
+| 488 | [Jukka Suomela](https://github.com/suomela) <sub>&#64;suomela</sub> | **83** | 59 | <sub>Helsinki, Finland</sub> |
+| 489 | [Amy Blais](https://github.com/amyblais) <sub>&#64;amyblais</sub> | **83** | 21 | <sub>Finland</sub> |
+| 490 | [Swafox](https://github.com/Swafox) <sub>&#64;Swafox</sub> | **83** | 20 | <sub>Finland</sub> |
+| 491 | [Roni Äikäs](https://github.com/raikasdev) <sub>&#64;raikasdev</sub> | **82** | 117 | <sub>Jämsä, Finland</sub> |
+| 492 | [Risto Saarelma](https://github.com/rsaarelm) <sub>&#64;rsaarelm</sub> | **82** | 94 | <sub>Finland</sub> |
+| 493 | [Teemu Matilainen](https://github.com/tmatilai) <sub>&#64;tmatilai</sub> | **82** | 84 | <sub>Helsinki, Finland</sub> |
+| 494 | [rasmus](https://github.com/ahtavarasmus) <sub>&#64;ahtavarasmus</sub> | **82** | 0 | <sub>Helsinki</sub> |
 | 495 | [Jarkko Saltiola](https://github.com/jasalt) <sub>&#64;jasalt</sub> | **81** | 165 | <sub>Finland, Helsinki</sub> |
 | 496 | [Kenzan Hase](https://github.com/kenzan8000) <sub>&#64;kenzan8000</sub> | **81** | 55 | <sub>Helsinki, Finland</sub> |
 | 497 | [Maria Rohnonen](https://github.com/mrohnonen) <sub>&#64;mrohnonen</sub> | **81** | 51 | <sub>Espoo, Finland</sub> |
@@ -1465,21 +1465,21 @@
 | 807 | [Kimmo Koskinen](https://github.com/viesti) <sub>&#64;viesti</sub> | **57** | 0 | <sub>Espoo</sub> |
 | 808 | [yasin inat](https://github.com/risyasin) <sub>&#64;risyasin</sub> | **56** | 112 | <sub>Helsinki, Finland</sub> |
 | 809 | [Md. Salman Hossan Prottoy](https://github.com/salmanprottoy) <sub>&#64;salmanprottoy</sub> | **56** | 96 | <sub>Jyväskylä, Finland</sub> |
-| 810 | [Markus Hjort](https://github.com/mhjort) <sub>&#64;mhjort</sub> | **56** | 71 | <sub>Helsinki</sub> |
-| 811 | [Roman Zaynetdinov](https://github.com/zaynetro) <sub>&#64;zaynetro</sub> | **56** | 68 | <sub>Finland</sub> |
-| 812 | [Luka Pajukanta](https://github.com/japsu) <sub>&#64;japsu</sub> | **56** | 59 | <sub>Tampere, Finland</sub> |
-| 813 | [Joona Pääkkönen](https://github.com/paksu) <sub>&#64;paksu</sub> | **56** | 43 | <sub>Helsinki, Finland</sub> |
-| 814 | [Heikki Ahonen](https://github.com/HeikkiHei) <sub>&#64;HeikkiHei</sub> | **56** | 42 | <sub>Kokkola, Finland</sub> |
-| 815 | [Mehrshad Firouzian](https://github.com/KH4St3H) <sub>&#64;KH4St3H</sub> | **56** | 36 | <sub>Turku, Finland</sub> |
-| 816 | [Tuomo Torppa](https://github.com/totutotu) <sub>&#64;totutotu</sub> | **56** | 23 | <sub>Finland</sub> |
-| 817 | [Hien Nguyen](https://github.com/novth17) <sub>&#64;novth17</sub> | **56** | 22 | <sub>Helsinki, Finland</sub> |
-| 818 | [Tanja Menkovic](https://github.com/TanjaMenkovic) <sub>&#64;TanjaMenkovic</sub> | **56** | 18 | <sub>Vantaa, Finland</sub> |
-| 819 | [Bushnev Yuri](https://github.com/BushnevYuri) <sub>&#64;BushnevYuri</sub> | **56** | 15 | <sub>Helsinki, Finland</sub> |
-| 820 | [Ed Bartosh](https://github.com/bartosh) <sub>&#64;bartosh</sub> | **56** | 11 | <sub>Finland</sub> |
-| 821 | [Janette Metelinen](https://github.com/janettem) <sub>&#64;janettem</sub> | **56** | 7 | <sub>Finland</sub> |
-| 822 | [Roope Palmroos](https://github.com/outobugi) <sub>&#64;outobugi</sub> | **56** | 3 | <sub>Pori, Finland</sub> |
-| 823 | [Olaf](https://github.com/hackingvolvo) <sub>&#64;hackingvolvo</sub> | **56** | 2 | <sub>Finland</sub> |
-| 824 | [Nyan Lin Tun](https://github.com/nyan-lin-tun) <sub>&#64;nyan-lin-tun</sub> | **55** | 88 | <sub>Finland</sub> |
+| 810 | [Roman Zaynetdinov](https://github.com/zaynetro) <sub>&#64;zaynetro</sub> | **56** | 68 | <sub>Finland</sub> |
+| 811 | [Luka Pajukanta](https://github.com/japsu) <sub>&#64;japsu</sub> | **56** | 59 | <sub>Tampere, Finland</sub> |
+| 812 | [Joona Pääkkönen](https://github.com/paksu) <sub>&#64;paksu</sub> | **56** | 43 | <sub>Helsinki, Finland</sub> |
+| 813 | [Heikki Ahonen](https://github.com/HeikkiHei) <sub>&#64;HeikkiHei</sub> | **56** | 42 | <sub>Kokkola, Finland</sub> |
+| 814 | [Mehrshad Firouzian](https://github.com/KH4St3H) <sub>&#64;KH4St3H</sub> | **56** | 36 | <sub>Turku, Finland</sub> |
+| 815 | [Tuomo Torppa](https://github.com/totutotu) <sub>&#64;totutotu</sub> | **56** | 23 | <sub>Finland</sub> |
+| 816 | [Hien Nguyen](https://github.com/novth17) <sub>&#64;novth17</sub> | **56** | 22 | <sub>Helsinki, Finland</sub> |
+| 817 | [Tanja Menkovic](https://github.com/TanjaMenkovic) <sub>&#64;TanjaMenkovic</sub> | **56** | 18 | <sub>Vantaa, Finland</sub> |
+| 818 | [Bushnev Yuri](https://github.com/BushnevYuri) <sub>&#64;BushnevYuri</sub> | **56** | 15 | <sub>Helsinki, Finland</sub> |
+| 819 | [Ed Bartosh](https://github.com/bartosh) <sub>&#64;bartosh</sub> | **56** | 11 | <sub>Finland</sub> |
+| 820 | [Janette Metelinen](https://github.com/janettem) <sub>&#64;janettem</sub> | **56** | 7 | <sub>Finland</sub> |
+| 821 | [Roope Palmroos](https://github.com/outobugi) <sub>&#64;outobugi</sub> | **56** | 3 | <sub>Pori, Finland</sub> |
+| 822 | [Olaf](https://github.com/hackingvolvo) <sub>&#64;hackingvolvo</sub> | **56** | 2 | <sub>Finland</sub> |
+| 823 | [Nyan Lin Tun](https://github.com/nyan-lin-tun) <sub>&#64;nyan-lin-tun</sub> | **55** | 88 | <sub>Finland</sub> |
+| 824 | [Markus Hjort](https://github.com/mhjort) <sub>&#64;mhjort</sub> | **55** | 71 | <sub>Helsinki</sub> |
 | 825 | [Hunam](https://github.com/Hunam6) <sub>&#64;Hunam6</sub> | **55** | 52 | <sub>Finland (French)</sub> |
 | 826 | [Eetu Raunio](https://github.com/ConcernedHobbit) <sub>&#64;ConcernedHobbit</sub> | **55** | 51 | <sub>Helsinki, Finland</sub> |
 | 827 | [Jari Jääskelä](https://github.com/Jarijaas) <sub>&#64;Jarijaas</sub> | **55** | 46 | <sub>Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,293 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,314 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

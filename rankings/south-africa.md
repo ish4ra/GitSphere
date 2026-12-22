@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 655</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 662</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;124k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;124k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZA.json">JSON</a>
 
 </div>
 
@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/AlexvZyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexvZyl/nordic.nvim"><b>AlexvZyl/nordic.nvim</b></a><br><sub>🌒 Nord for Neovim, but warmer and darker. Supports a variety of plugins and other platforms.</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,084</b></td>
 <td align="right">71</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/lostpebble.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lostpebble/pullstate"><b>lostpebble/pullstate</b></a><br><sub>Simple state stores using immer and React hooks - re-use parts of your state by pulling it anywhere you like!</sub></td>
-<td align="right"><b>1,069</b></td>
+<td align="right"><b>1,068</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/JichangTuijian"><b>limbopro/JichangTuijian</b></a><br><sub>毒奶博主日常自用机场推荐—— 150GB / 14元/月起，VLESS、AnyTLS 协议。Google、油管、Ins、X、电报日常流畅使用；ChatGPT 等 AI 工具尽力支持；Netflix 等主流媒体视节点情况支持区域解锁（会员需…</sub></td>
+<td align="right"><b>1,028</b></td>
+<td align="right">18</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><img src="https://github.com/IzakMarais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IzakMarais/reporter"><b>IzakMarais/reporter</b></a><br><sub>Service that generates a PDF report from a Grafana dashboard</sub></td>
 <td align="right"><b>1,020</b></td>
 <td align="right">320</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/JichangTuijian"><b>limbopro/JichangTuijian</b></a><br><sub>毒奶博主日常自用机场推荐—— 150GB / 14元/月起，VLESS、AnyTLS 协议。Google、油管、Ins、X、电报日常流畅使用；ChatGPT 等 AI 工具尽力支持；Netflix 等主流媒体视节点情况支持区域解锁（会员需…</sub></td>
-<td align="right"><b>1,020</b></td>
-<td align="right">17</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/stackworx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stackworx/formik-mui"><b>stackworx/formik-mui</b></a><br><sub>Bindings for using Formik with Material-UI</sub></td>
-<td align="right"><b>972</b></td>
+<td align="right"><b>971</b></td>
 <td align="right">134</td>
 <td>TypeScript</td>
 </tr>

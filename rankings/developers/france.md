@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 822</sub></a> |
+| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 831</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/gre"><img src="https://avatars.githubusercontent.com/u/211411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gre"><b>&#64;greweb</b></a><br><sub>&#64;gre</sub></td>
-<td align="right"><b>1,958</b></td>
+<td align="right"><b>1,959</b></td>
 <td align="right">235</td>
 <td><sub>Paris, France</sub></td>
 </tr>
@@ -811,7 +811,7 @@
 | 177 | [Graven &#124; Developpement](https://github.com/GravenilvecTV) <sub>&#64;GravenilvecTV</sub> | **921** | 74 | <sub>Paris</sub> |
 | 178 | [Pixis](https://github.com/Hackndo) <sub>&#64;Hackndo</sub> | **912** | 84 | <sub>Paris</sub> |
 | 179 | [Leo Camus](https://github.com/Dev-next-gen) <sub>&#64;Dev-next-gen</sub> | **911** | 261 | <sub>Paris</sub> |
-| 180 | [Stéphane Caron](https://github.com/stephane-caron) <sub>&#64;stephane-caron</sub> | **893** | 58 | <sub>Paris</sub> |
+| 180 | [Stéphane Caron](https://github.com/stephane-caron) <sub>&#64;stephane-caron</sub> | **894** | 58 | <sub>Paris</sub> |
 | 181 | [Steven K](https://github.com/Xyl2k) <sub>&#64;Xyl2k</sub> | **888** | 83 | <sub>France</sub> |
 | 182 | [Johann-S](https://github.com/Johann-S) <sub>&#64;Johann-S</sub> | **888** | 37 | <sub>France</sub> |
 | 183 | [Alexandre Défossez](https://github.com/adefossez) <sub>&#64;adefossez</sub> | **871** | 33 | <sub>France</sub> |
@@ -972,7 +972,7 @@
 | 330 | [Arnaud Le Blanc](https://github.com/arnaud-lb) <sub>&#64;arnaud-lb</sub> | **560** | 189 | <sub>Paris, France</sub> |
 | 331 | [Adrien Navratil](https://github.com/Litarvan) <sub>&#64;Litarvan</sub> | **557** | 101 | <sub>Paris, France</sub> |
 | 332 | [pierre](https://github.com/millsp) <sub>&#64;millsp</sub> | **555** | 51 | <sub>France</sub> |
-| 333 | [FemtoTrader](https://github.com/femtotrader) <sub>&#64;femtotrader</sub> | **553** | 357 | <sub>France</sub> |
+| 333 | [FemtoTrader](https://github.com/femtotrader) <sub>&#64;femtotrader</sub> | **554** | 357 | <sub>France</sub> |
 | 334 | [Julien Genoud](https://github.com/JulienGenoud) <sub>&#64;JulienGenoud</sub> | **553** | 87 | <sub>Poitiers</sub> |
 | 335 | [Yoan Bernabeu](https://github.com/yoanbernabeu) <sub>&#64;yoanbernabeu</sub> | **552** | 178 | <sub>France</sub> |
 | 336 | [Thomas Parisot](https://github.com/thom4parisot) <sub>&#64;thom4parisot</sub> | **550** | 212 | <sub>Crest, Drôme, France</sub> |
@@ -1044,9 +1044,9 @@
 | 402 | [vkz&#64;8200e/k-S9CD](https://github.com/Kusanagi8200) <sub>&#64;Kusanagi8200</sub> | **467** | 14 | <sub>FRANCE - GRENOBLE</sub> |
 | 403 | [Vincelwt](https://github.com/vincelwt) <sub>&#64;vincelwt</sub> | **465** | 93 | <sub>France</sub> |
 | 404 | [(ARCHIVED ACCOUNT)](https://github.com/jbilcke-hf) <sub>&#64;jbilcke-hf</sub> | **464** | 79 | <sub>Paris, France</sub> |
-| 405 | [Bubhux Paindépice](https://github.com/Bubhux) <sub>&#64;Bubhux</sub> | **462** | 27 | <sub>France</sub> |
-| 406 | [Jean-Marie Alfonsi](https://github.com/roubachof) <sub>&#64;roubachof</sub> | **461** | 64 | <sub>Paris</sub> |
-| 407 | [Pariente Manuel](https://github.com/mpariente) <sub>&#64;mpariente</sub> | **461** | 59 | <sub>Sophia Antipolis</sub> |
+| 405 | [Pariente Manuel](https://github.com/mpariente) <sub>&#64;mpariente</sub> | **462** | 59 | <sub>Sophia Antipolis</sub> |
+| 406 | [Bubhux Paindépice](https://github.com/Bubhux) <sub>&#64;Bubhux</sub> | **462** | 27 | <sub>France</sub> |
+| 407 | [Jean-Marie Alfonsi](https://github.com/roubachof) <sub>&#64;roubachof</sub> | **461** | 64 | <sub>Paris</sub> |
 | 408 | [JavaScript de Zéro](https://github.com/javascriptdezero) <sub>&#64;javascriptdezero</sub> | **461** | 10 | <sub>Grenoble, FRANCE</sub> |
 | 409 | [Benjamin Bouvier](https://github.com/bnjbvr) <sub>&#64;bnjbvr</sub> | **460** | 263 | <sub>Brittany, France</sub> |
 | 410 | [Vincent Composieux](https://github.com/eko) <sub>&#64;eko</sub> | **460** | 115 | <sub>Annecy, France</sub> |

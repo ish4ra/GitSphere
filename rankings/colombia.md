@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 774</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,37 +109,37 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/proyecto26.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proyecto26/awesome-jsgames"><b>proyecto26/awesome-jsgames</b></a><br><sub>A curated list of awesome JavaScript Games 🎮</sub></td>
-<td align="right"><b>998</b></td>
-<td align="right">150</td>
+<td align="right"><b>1,001</b></td>
+<td align="right">152</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/savq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/savq/melange-nvim"><b>savq/melange-nvim</b></a><br><sub>🗡️ Warm color scheme for Neovim and beyond</sub></td>
-<td align="right"><b>995</b></td>
+<td align="right"><b>997</b></td>
 <td align="right">82</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/jahirfiquitiva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jahirfiquitiva/Blueprint"><b>jahirfiquitiva/Blueprint</b></a><br><sub>Free, feature-rich, easily customizable Android dashboard for icon packs</sub></td>
-<td align="right"><b>955</b></td>
-<td align="right">179</td>
+<td align="right"><b>956</b></td>
+<td align="right">180</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/rohaquinlop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohaquinlop/complexipy"><b>rohaquinlop/complexipy</b></a><br><sub>Blazingly fast cognitive complexity analysis for Python, written in Rust.</sub></td>
-<td align="right"><b>951</b></td>
-<td align="right">29</td>
-<td>Rust</td>
+<td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold-3"><b>aqlaboratory/openfold-3</b></a><br><sub>A fully open source biomolecular structure prediction model based on AlphaFold3</sub></td>
+<td align="right"><b>952</b></td>
+<td align="right">196</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
-<td><img src="https://github.com/aqlaboratory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aqlaboratory/openfold-3"><b>aqlaboratory/openfold-3</b></a><br><sub>A fully open source biomolecular structure prediction model based on AlphaFold3</sub></td>
-<td align="right"><b>949</b></td>
-<td align="right">196</td>
-<td>Python</td>
+<td><img src="https://github.com/rohaquinlop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rohaquinlop/complexipy"><b>rohaquinlop/complexipy</b></a><br><sub>Blazingly fast cognitive complexity analysis for Python, written in Rust.</sub></td>
+<td align="right"><b>952</b></td>
+<td align="right">29</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 14 | ████████ | 12k | #3 <a href="https://github.com/aqlaboratory/openfold">aqlaboratory/openfold</a> |
 | No language detected | 12 | ██████▉ | 8.3k | #6 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
-| Rust | 11 | ██████▎ | 4.6k | #16 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
+| Rust | 11 | ██████▎ | 4.6k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
 | JavaScript | 10 | █████▊ | 6.6k | #10 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
 | TypeScript | 9 | █████▏ | 4.7k | #22 <a href="https://github.com/elpapi42/pi-observational-memory">elpapi42/pi-observational-memory</a> |
 | Java | 8 | ████▋ | 4.9k | #8 <a href="https://github.com/proyecto26/react-native-inappbrowser">proyecto26/react-native-inappbrowser</a> |

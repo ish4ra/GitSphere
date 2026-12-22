@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sierra-leone.md">👥<br><sub>Developers</sub><br><sub>🟢 824</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 400</sub> |
+| <a href="../sierra-leone.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/sierra-leone.md">👥<br><sub>Developers</sub><br><sub>🟢 824</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 403</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>400</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>403</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SL.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–400
+### Ranks 101–403
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–400</b></summary>
+<summary><b>Ranks 251–403</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1239,9 +1239,12 @@
 | 395 | [Mohamed Mustapha Kormoh](https://github.com/mohamedkormohdev-ops) <sub>&#64;mohamedkormohdev-ops</sub> | **1** | 0 | 0 | 0 | 0 |
 | 396 | [Taisia Hathaway](https://github.com/mysteryengineer7) <sub>&#64;mysteryengineer7</sub> | **1** | 0 | 0 | 0 | 0 |
 | 397 | [Otogu26](https://github.com/Otogu26) <sub>&#64;Otogu26</sub> | **1** | 0 | 0 | 0 | 0 |
-| 398 | [Tejan Salam Kamara](https://github.com/Salam-Tec) <sub>&#64;Salam-Tec</sub> | **1** | 0 | 0 | 0 | 0 |
-| 399 | [Sampha-cloud](https://github.com/Sampha-cloud) <sub>&#64;Sampha-cloud</sub> | **1** | 0 | 0 | 0 | 0 |
-| 400 | [Sahid Kamara](https://github.com/SKamara84) <sub>&#64;SKamara84</sub> | **1** | 0 | 0 | 0 | 0 |
+| 398 | [Ekundayo Robin-Scott](https://github.com/robin01-blip) <sub>&#64;robin01-blip</sub> | **1** | 0 | 0 | 0 | 0 |
+| 399 | [Roland Mansaray](https://github.com/rolandjmansaray) <sub>&#64;rolandjmansaray</sub> | **1** | 0 | 0 | 0 | 0 |
+| 400 | [Saidu Kanugba](https://github.com/saidukanugba26-tech) <sub>&#64;saidukanugba26-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 401 | [Tejan Salam Kamara](https://github.com/Salam-Tec) <sub>&#64;Salam-Tec</sub> | **1** | 0 | 0 | 0 | 0 |
+| 402 | [Sampha-cloud](https://github.com/Sampha-cloud) <sub>&#64;Sampha-cloud</sub> | **1** | 0 | 0 | 0 | 0 |
+| 403 | [Sahid Kamara](https://github.com/SKamara84) <sub>&#64;SKamara84</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1305,7 +1308,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 797 of 824 discovered developers (27 awaiting measurement).
+- **Measured:** 806 of 824 discovered developers (18 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,14 +256,14 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/innocentemutabazi"><img src="https://avatars.githubusercontent.com/u/159420918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/innocentemutabazi"><b>Innocente Mutabazi Umuhuza</b></a><br><sub>&#64;innocentemutabazi</sub></td>
-<td align="right"><b>175</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">75</td>
 <td><sub>Kigali</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/ndizeyedavid"><img src="https://avatars.githubusercontent.com/u/126089767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndizeyedavid"><b>David Ndizeye</b></a><br><sub>&#64;ndizeyedavid</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>174</b></td>
 <td align="right">127</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>

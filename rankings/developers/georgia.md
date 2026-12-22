@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 563</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/aleko988"><img src="https://avatars.githubusercontent.com/u/175729640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aleko988"><b>Aleko Bedinadze</b></a><br><sub>&#64;aleko988</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>176</b></td>
 <td align="right">17</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -774,12 +774,12 @@
 | 140 | [Dato Diasamidze](https://github.com/Datodia) <sub>&#64;Datodia</sub> | **62** | 108 | <sub>Tbilisi, Georgia</sub> |
 | 141 | [Levan Jmukhadze](https://github.com/levart) <sub>&#64;levart</sub> | **62** | 91 | <sub>Georgia, Tbilisi</sub> |
 | 142 | [German Khokhlov](https://github.com/gekh) <sub>&#64;gekh</sub> | **62** | 27 | <sub>Tbilisi</sub> |
-| 143 | [Fyodor](https://github.com/kfyodor) <sub>&#64;kfyodor</sub> | **61** | 41 | <sub>Tbilisi</sub> |
-| 144 | [Levan Katsadze](https://github.com/leodevbro) <sub>&#64;leodevbro</sub> | **61** | 39 | <sub>Tbilisi, Georgia</sub> |
-| 145 | [Davit Khaburdzania](https://github.com/davit-khaburdzania) <sub>&#64;davit-khaburdzania</sub> | **61** | 37 | <sub>Tbilisi, Georgia</sub> |
-| 146 | [Sᴛѧʀʟɪɴɢ](https://github.com/Max-Starling) <sub>&#64;Max-Starling</sub> | **61** | 15 | <sub>Georgia, Tbilisi</sub> |
-| 147 | [armjscom](https://github.com/armjscom) <sub>&#64;armjscom</sub> | **61** | 0 | <sub>Tbilisi, Georgia</sub> |
-| 148 | [Nikita Pochaev](https://github.com/po4yka) <sub>&#64;po4yka</sub> | **60** | 56 | <sub>Tbilisi</sub> |
+| 143 | [Levan Katsadze](https://github.com/leodevbro) <sub>&#64;leodevbro</sub> | **61** | 39 | <sub>Tbilisi, Georgia</sub> |
+| 144 | [Davit Khaburdzania](https://github.com/davit-khaburdzania) <sub>&#64;davit-khaburdzania</sub> | **61** | 37 | <sub>Tbilisi, Georgia</sub> |
+| 145 | [Sᴛѧʀʟɪɴɢ](https://github.com/Max-Starling) <sub>&#64;Max-Starling</sub> | **61** | 15 | <sub>Georgia, Tbilisi</sub> |
+| 146 | [armjscom](https://github.com/armjscom) <sub>&#64;armjscom</sub> | **61** | 0 | <sub>Tbilisi, Georgia</sub> |
+| 147 | [Nikita Pochaev](https://github.com/po4yka) <sub>&#64;po4yka</sub> | **60** | 56 | <sub>Tbilisi</sub> |
+| 148 | [Fyodor](https://github.com/kfyodor) <sub>&#64;kfyodor</sub> | **60** | 41 | <sub>Tbilisi</sub> |
 | 149 | [Mois Ilya](https://github.com/mois-ilya) <sub>&#64;mois-ilya</sub> | **60** | 29 | <sub>Tbilisi</sub> |
 | 150 | [Ani Avazneli](https://github.com/AniAvazneli) <sub>&#64;AniAvazneli</sub> | **59** | 57 | <sub>Tbilisi, Georgia</sub> |
 | 151 | [kote khomeriki](https://github.com/KhomerikiK) <sub>&#64;KhomerikiK</sub> | **59** | 13 | <sub>Tbilisi</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,200 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 25 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 801</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 810</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/craftzdog"><img src="https://avatars.githubusercontent.com/u/1332805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craftzdog"><b>Takuya Matsuyama</b></a><br><sub>&#64;craftzdog</sub></td>
-<td align="right"><b>11,857</b></td>
+<td align="right"><b>11,858</b></td>
 <td align="right">172</td>
 <td><sub>Osaka, Japan</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/pilcrowonpaper"><img src="https://avatars.githubusercontent.com/u/80624252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pilcrowonpaper"><b>Pilcrow</b></a><br><sub>&#64;pilcrowonpaper</sub></td>
-<td align="right"><b>3,131</b></td>
+<td align="right"><b>3,132</b></td>
 <td align="right">61</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -985,8 +985,8 @@
 | 343 | [k-tanaka](https://github.com/neka-nat) <sub>&#64;neka-nat</sub> | **542** | 214 | <sub>JAPAN</sub> |
 | 344 | [Akinori Musha](https://github.com/knu) <sub>&#64;knu</sub> | **541** | 149 | <sub>Tokyo, Japan</sub> |
 | 345 | [1024jp](https://github.com/1024jp) <sub>&#64;1024jp</sub> | **541** | 43 | <sub>Tokyo, Japan</sub> |
-| 346 | [Yosuke Kurami](https://github.com/Quramy) <sub>&#64;Quramy</sub> | **539** | 296 | <sub>Tokyo, Japan</sub> |
-| 347 | [Daisuke Majima (MLBoy)](https://github.com/john-rocky) <sub>&#64;john-rocky</sub> | **539** | 246 | <sub>Japan</sub> |
+| 346 | [Daisuke Majima (MLBoy)](https://github.com/john-rocky) <sub>&#64;john-rocky</sub> | **540** | 246 | <sub>Japan</sub> |
+| 347 | [Yosuke Kurami](https://github.com/Quramy) <sub>&#64;Quramy</sub> | **539** | 296 | <sub>Tokyo, Japan</sub> |
 | 348 | [Re&#42;Index. (ot&#95;inc)](https://github.com/reindex-ot) <sub>&#64;reindex-ot</sub> | **538** | 476 | <sub>Ibaraki-ken, Japan</sub> |
 | 349 | [Hiroshiba](https://github.com/Hiroshiba) <sub>&#64;Hiroshiba</sub> | **536** | 210 | <sub>Japan</sub> |
 | 350 | [Edgar Simo-Serra](https://github.com/bobbens) <sub>&#64;bobbens</sub> | **536** | 81 | <sub>Japan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,432 attributed developers are tracked; the cutoff is 230 followers.
+- Organizations are excluded. 2,437 attributed developers are tracked; the cutoff is 230 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

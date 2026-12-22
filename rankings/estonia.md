@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 684</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 691</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/AvaloniaEdit"><b>AvaloniaUI/AvaloniaEdit</b></a><br><sub>Avalonia-based text editor (port of AvalonEdit)</sub></td>
 <td align="right"><b>1,154</b></td>
-<td align="right">244</td>
+<td align="right">245</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -340,8 +340,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
-<td align="right"><b>1,070</b></td>
-<td align="right">94</td>
+<td align="right"><b>1,076</b></td>
+<td align="right">96</td>
 <td>Markdown</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/rebane2001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebane2001/x86CSS"><b>rebane2001/x86CSS</b></a><br><sub>x86CSS is a working CSS-only x86 CPU/emulator/computer. No JavaScript required.</sub></td>
-<td align="right"><b>944</b></td>
+<td align="right"><b>945</b></td>
 <td align="right">24</td>
 <td>HTML</td>
 </tr>

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟢 894</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 356</sub> |
+| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟢 894</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 358</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>356</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>358</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–356
+### Ranks 101–358
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–356</b></summary>
+<summary><b>Ranks 251–358</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1195,9 +1195,11 @@
 | 351 | [Munganyinka Angelique](https://github.com/munganyagaku-crypto) <sub>&#64;munganyagaku-crypto</sub> | **1** | 0 | 0 | 0 | 0 |
 | 352 | [Nebula Archives LLC](https://github.com/nebula-archives) <sub>&#64;nebula-archives</sub> | **1** | 0 | 0 | 0 | 0 |
 | 353 | [National Investment Commission](https://github.com/nicipd26-dotcom) <sub>&#64;nicipd26-dotcom</sub> | **1** | 0 | 0 | 0 | 0 |
-| 354 | [Otis S. Bundor Jr](https://github.com/Otis172024) <sub>&#64;Otis172024</sub> | **1** | 0 | 0 | 0 | 0 |
-| 355 | [PrimeNova Technology Inc.](https://github.com/PrimeNovaTech) <sub>&#64;PrimeNovaTech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 356 | [Sam B Sieh II](https://github.com/Samsong3025) <sub>&#64;Samsong3025</sub> | **1** | 0 | 0 | 0 | 0 |
+| 354 | [Mark S Nyenkan](https://github.com/nyenkanmarks-glitch) <sub>&#64;nyenkanmarks-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 355 | [Otis S. Bundor Jr](https://github.com/Otis172024) <sub>&#64;Otis172024</sub> | **1** | 0 | 0 | 0 | 0 |
+| 356 | [Mohammed Oury Diallo](https://github.com/ourydiallo3805-oss) <sub>&#64;ourydiallo3805-oss</sub> | **1** | 0 | 0 | 0 | 0 |
+| 357 | [PrimeNova Technology Inc.](https://github.com/PrimeNovaTech) <sub>&#64;PrimeNovaTech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 358 | [Sam B Sieh II](https://github.com/Samsong3025) <sub>&#64;Samsong3025</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1259,7 +1261,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 831 of 894 discovered developers (63 awaiting measurement).
+- **Measured:** 840 of 894 discovered developers (54 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

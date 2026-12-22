@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 744</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/gimlet-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gimlet-io/capacitor"><b>gimlet-io/capacitor</b></a><br><sub>A general purpose UI for FluxCD.</sub></td>
-<td align="right"><b>1,202</b></td>
+<td align="right"><b>1,203</b></td>
 <td align="right">47</td>
 <td>TypeScript</td>
 </tr>
@@ -320,22 +320,22 @@
 <td align="right">43</td>
 <td><img src="https://github.com/sequenceiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sequenceiq/hadoop-docker"><b>sequenceiq/hadoop-docker</b></a> <sub>archived</sub><br><sub>Hadoop docker image</sub></td>
 <td align="right"><b>1,196</b></td>
-<td align="right">544</td>
+<td align="right">543</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/foxssake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxssake/netfox"><b>foxssake/netfox</b></a><br><sub>Addons for building multiplayer games with Godot</sub></td>
-<td align="right"><b>1,164</b></td>
-<td align="right">102</td>
-<td>GDScript</td>
+<td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
+<td align="right"><b>1,173</b></td>
+<td align="right">159</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/GarethManning.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GarethManning/education-agent-skills"><b>GarethManning/education-agent-skills</b></a><br><sub>Evidence-based teaching &amp; curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigr…</sub></td>
-<td align="right"><b>1,163</b></td>
-<td align="right">157</td>
-<td>Python</td>
+<td><img src="https://github.com/foxssake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxssake/netfox"><b>foxssake/netfox</b></a><br><sub>Addons for building multiplayer games with Godot</sub></td>
+<td align="right"><b>1,165</b></td>
+<td align="right">103</td>
+<td>GDScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/l7mp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l7mp/stunner"><b>l7mp/stunner</b></a><br><sub>A Kubernetes media gateway for WebRTC. Contact: &#91;email&#93;</sub></td>
 <td align="right"><b>1,074</b></td>
-<td align="right">101</td>
+<td align="right">99</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/soyersoyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyersoyer/cameractrls"><b>soyersoyer/cameractrls</b></a><br><sub>Camera controls for Linux</sub></td>
-<td align="right"><b>970</b></td>
+<td align="right"><b>971</b></td>
 <td align="right">55</td>
 <td>Python</td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/janosmiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janosmiko/lfk"><b>janosmiko/lfk</b></a><br><sub>⚡ LFK is a lightning-fast, keyboard-focused, yazi-inspired terminal user interface for navigating and managing Kubernet…</sub></td>
-<td align="right"><b>956</b></td>
+<td align="right"><b>957</b></td>
 <td align="right">42</td>
 <td>Go</td>
 </tr>
@@ -750,7 +750,7 @@
 | Lua | 1 | ▌ | 3.1k | #14 <a href="https://github.com/Aylur/dotfiles">Aylur/dotfiles</a> |
 | Objective-C | 1 | ▌ | 1.3k | #41 <a href="https://github.com/milgra/macmediakeyforwarder">milgra/macmediakeyforwarder</a> |
 | Dockerfile | 1 | ▌ | 1.2k | #43 <a href="https://github.com/sequenceiq/hadoop-docker">sequenceiq/hadoop-docker</a> |
-| GDScript | 1 | ▌ | 1.2k | #44 <a href="https://github.com/foxssake/netfox">foxssake/netfox</a> |
+| GDScript | 1 | ▌ | 1.2k | #45 <a href="https://github.com/foxssake/netfox">foxssake/netfox</a> |
 | F# | 1 | ▌ | 1.1k | #47 <a href="https://github.com/fsbolero/Bolero">fsbolero/Bolero</a> |
 | Vala | 1 | ▌ | 1.0k | #51 <a href="https://github.com/Aylur/astal">Aylur/astal</a> |
 | Jupyter Notebook | 1 | ▌ | 969 | #53 <a href="https://github.com/vizzuhq/ipyvizzu">vizzuhq/ipyvizzu</a> |

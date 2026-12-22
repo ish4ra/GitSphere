@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 681</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/m-jovanovic"><img src="https://avatars.githubusercontent.com/u/34191235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-jovanovic"><b>Milan Jovanović</b></a><br><sub>&#64;m-jovanovic</sub></td>
-<td align="right"><b>5,169</b></td>
+<td align="right"><b>5,170</b></td>
 <td align="right">45</td>
 <td><sub>Niš, Serbia</sub></td>
 </tr>
@@ -528,24 +528,24 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/majkinetor"><img src="https://avatars.githubusercontent.com/u/85767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majkinetor"><b>Miodrag Milić</b></a><br><sub>&#64;majkinetor</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">49</td>
-<td><sub>Serbia, Belgrade</sub></td>
+<td><a href="https://github.com/izemskov"><img src="https://avatars.githubusercontent.com/u/22930466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izemskov"><b>Ilya</b></a><br><sub>&#64;izemskov</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">22</td>
+<td><sub>Belgrade, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/fiftin"><img src="https://avatars.githubusercontent.com/u/914224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiftin"><b>Denis Gukov</b></a><br><sub>&#64;fiftin</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>184</b></td>
 <td align="right">90</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/kirilinsky"><img src="https://avatars.githubusercontent.com/u/37263320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirilinsky"><b>Kir</b></a><br><sub>&#64;kirilinsky</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">63</td>
-<td><sub>Serbia</sub></td>
+<td><a href="https://github.com/majkinetor"><img src="https://avatars.githubusercontent.com/u/85767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/majkinetor"><b>Miodrag Milić</b></a><br><sub>&#64;majkinetor</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">49</td>
+<td><sub>Serbia, Belgrade</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -556,24 +556,24 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/izemskov"><img src="https://avatars.githubusercontent.com/u/22930466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izemskov"><b>Ilya</b></a><br><sub>&#64;izemskov</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">22</td>
-<td><sub>Belgrade, Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/nikolalsvk"><img src="https://avatars.githubusercontent.com/u/3028124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikolalsvk"><b>Nikola Đuza</b></a><br><sub>&#64;nikolalsvk</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">117</td>
 <td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/nbursa"><img src="https://avatars.githubusercontent.com/u/14315378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbursa"><b>Nenad Bursać</b></a><br><sub>&#64;nbursa</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>177</b></td>
 <td align="right">72</td>
 <td><sub>Belgrade, Serbia</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/kirilinsky"><img src="https://avatars.githubusercontent.com/u/37263320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirilinsky"><b>Kir</b></a><br><sub>&#64;kirilinsky</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">63</td>
+<td><sub>Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1422,7 +1422,7 @@
 | 764 | [Marko](https://github.com/markotitel) <sub>&#64;markotitel</sub> | **25** | 64 | <sub>Serbia, Vojvodina, Titel</sub> |
 | 765 | [Jovan Ivošević](https://github.com/L4v) <sub>&#64;L4v</sub> | **25** | 55 | <sub>Novi Sad, Serbia</sub> |
 | 766 | [Samir Talovic](https://github.com/SamirTalovic) <sub>&#64;SamirTalovic</sub> | **25** | 55 | <sub>Sjenica, Serbia</sub> |
-| 767 | [Dušan Mitrović](https://github.com/dusnm) <sub>&#64;dusnm</sub> | **25** | 39 | <sub>Belgrade, Serbia</sub> |
+| 767 | [Dušan Mitrović](https://github.com/dusnm) <sub>&#64;dusnm</sub> | **25** | 41 | <sub>Belgrade, Serbia</sub> |
 | 768 | [Miroslav](https://github.com/gavrilovmiroslav) <sub>&#64;gavrilovmiroslav</sub> | **25** | 38 | <sub>Belgrade, Serbia</sub> |
 | 769 | [Mateja Marić](https://github.com/MatejaMaric) <sub>&#64;MatejaMaric</sub> | **25** | 36 | <sub>Belgrade, Serbia</sub> |
 | 770 | [Nikola Vitanović](https://github.com/NVitanovic) <sub>&#64;NVitanovic</sub> | **25** | 36 | <sub>Serbia</sub> |

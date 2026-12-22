@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/soapshippingceo"><img src="https://avatars.githubusercontent.com/u/273202465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/soapshippingceo"><b>soapshippingceo</b></a><br><sub>&#64;soapshippingceo</sub></td>
-<td align="right"><b>180</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">1</td>
 <td><sub>⠀ ⠀p-did / osdd-1b ⠀⠀⠀﹒ ⠀⠀⠀⠀ ⠀⠀⠀⠀</sub></td>
 </tr>
@@ -987,14 +987,14 @@
 | 345 | [Bernard Solien](https://github.com/bernardstuff) <sub>&#64;bernardstuff</sub> | **0** | 8 | <sub>Papua New Guinea</sub> |
 | 346 | [Berenice Inia](https://github.com/Besecateringservices) <sub>&#64;Besecateringservices</sub> | **0** | 8 | <sub>Port Moresby (4mile boroko)</sub> |
 | 347 | [fabian jafa](https://github.com/fabianbagofajafa) <sub>&#64;fabianbagofajafa</sub> | **0** | 8 | <sub>Papua New Guinea</sub> |
-| 348 | [Gregory Pilau Jr](https://github.com/gpilau) <sub>&#64;gpilau</sub> | **0** | 7 | <sub>Papua New Guinea</sub> |
-| 349 | [Huonvilleprimaryschool](https://github.com/Huonvilleprimaryschool) <sub>&#64;Huonvilleprimaryschool</sub> | **0** | 7 | <sub>Papua New Guinea, Morobe provin…</sub> |
-| 350 | [Kanawi Daniel](https://github.com/Kanawi1992) <sub>&#64;Kanawi1992</sub> | **0** | 7 | <sub>Port Moresby</sub> |
-| 351 | [Nicholas Bing](https://github.com/nicholasbingprojects) <sub>&#64;nicholasbingprojects</sub> | **0** | 7 | <sub>Lae, Morobe Province, Papua New…</sub> |
-| 352 | [Roeden Alfonso](https://github.com/roeden) <sub>&#64;roeden</sub> | **0** | 7 | <sub>Papua New Guinea</sub> |
-| 353 | [Abraham Mondo](https://github.com/abii-mondo) <sub>&#64;abii-mondo</sub> | **0** | 6 | <sub>Port Moresby - Papua New Guinea</sub> |
-| 354 | [Jeremiah Ewande](https://github.com/FaiyaMaiya) <sub>&#64;FaiyaMaiya</sub> | **0** | 6 | <sub>Papua New Guinea</sub> |
-| 355 | [Christopher Vagalia](https://github.com/foxterella) <sub>&#64;foxterella</sub> | **0** | 6 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 348 | [Christopher Vagalia](https://github.com/foxterella) <sub>&#64;foxterella</sub> | **0** | 7 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 349 | [Gregory Pilau Jr](https://github.com/gpilau) <sub>&#64;gpilau</sub> | **0** | 7 | <sub>Papua New Guinea</sub> |
+| 350 | [Huonvilleprimaryschool](https://github.com/Huonvilleprimaryschool) <sub>&#64;Huonvilleprimaryschool</sub> | **0** | 7 | <sub>Papua New Guinea, Morobe provin…</sub> |
+| 351 | [Kanawi Daniel](https://github.com/Kanawi1992) <sub>&#64;Kanawi1992</sub> | **0** | 7 | <sub>Port Moresby</sub> |
+| 352 | [Nicholas Bing](https://github.com/nicholasbingprojects) <sub>&#64;nicholasbingprojects</sub> | **0** | 7 | <sub>Lae, Morobe Province, Papua New…</sub> |
+| 353 | [Roeden Alfonso](https://github.com/roeden) <sub>&#64;roeden</sub> | **0** | 7 | <sub>Papua New Guinea</sub> |
+| 354 | [Abraham Mondo](https://github.com/abii-mondo) <sub>&#64;abii-mondo</sub> | **0** | 6 | <sub>Port Moresby - Papua New Guinea</sub> |
+| 355 | [Jeremiah Ewande](https://github.com/FaiyaMaiya) <sub>&#64;FaiyaMaiya</sub> | **0** | 6 | <sub>Papua New Guinea</sub> |
 | 356 | [Noel Kuasmapa](https://github.com/kuazii07) <sub>&#64;kuazii07</sub> | **0** | 6 | <sub>Papua New Guinea</sub> |
 | 357 | [stk-tech](https://github.com/ml-stk) <sub>&#64;ml-stk</sub> | **0** | 6 | <sub>Papua New Guinea</sub> |
 | 358 | [Polen059](https://github.com/Polen059) <sub>&#64;Polen059</sub> | **0** | 6 | <sub>Lae City, Papua New Guinea</sub> |

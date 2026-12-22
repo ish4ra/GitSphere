@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 712</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -661,24 +661,24 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/safnimj"><img src="https://avatars.githubusercontent.com/u/141785061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safnimj"><b>SAFNI mj</b></a><br><sub>&#64;safnimj</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">21</td>
+<td><sub>Batticaloa</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/darkalphaxteam"><img src="https://avatars.githubusercontent.com/u/106463443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkalphaxteam"><b>DARK&#95;ALPHA&#95;XTEAM</b></a><br><sub>&#64;darkalphaxteam</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">13</td>
 <td><sub>Kurunegala / Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Rashmi-Wijesekara"><img src="https://avatars.githubusercontent.com/u/89580298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rashmi-Wijesekara"><b>Rashmi Wijesekara</b></a><br><sub>&#64;Rashmi-Wijesekara</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">45</td>
 <td><sub>Hanwella, Colombo, Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/safnimj"><img src="https://avatars.githubusercontent.com/u/141785061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safnimj"><b>SAFNI mj</b></a><br><sub>&#64;safnimj</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">21</td>
-<td><sub>Batticaloa</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -740,7 +740,7 @@
 | 106 | [Vihanga Anuththara](https://github.com/vihanga-anuththara) <sub>&#64;vihanga-anuththara</sub> | **177** | 21 | <sub>Sri Lanka</sub> |
 | 107 | [Supun Lakmal Abesekara](https://github.com/supunlakmal) <sub>&#64;supunlakmal</sub> | **176** | 104 | <sub>Sri Lanka</sub> |
 | 108 | [Theekshana Jayasinghe](https://github.com/DaVe-Smith-89) <sub>&#64;DaVe-Smith-89</sub> | **176** | 16 | <sub>Kurunegala, Sri lanka</sub> |
-| 109 | [Janindu Malshan](https://github.com/ImJanindu) <sub>&#64;ImJanindu</sub> | **173** | 32 | <sub>Matara, Sri Lanka</sub> |
+| 109 | [Janindu Malshan](https://github.com/ImJanindu) <sub>&#64;ImJanindu</sub> | **173** | 33 | <sub>Matara, Sri Lanka</sub> |
 | 110 | [Mithushan Jalangan](https://github.com/octalpixel) <sub>&#64;octalpixel</sub> | **172** | 316 | <sub>Sri Lanka</sub> |
 | 111 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **170** | 325 | <sub>Colombo, Sri Lanka</sub> |
 | 112 | [Janith Niroshan](https://github.com/neroIJN) <sub>&#64;neroIJN</sub> | **170** | 30 | <sub>Horana, Kaluthara, Sri Lanka</sub> |
@@ -1672,7 +1672,7 @@
 | Kandy | 27 | █ | #46 <a href="https://github.com/YoshithaRathnayake">&#64;YoshithaRathnayake</a> |
 | Gampaha | 17 | ▋ | #17 <a href="https://github.com/lynx7843">&#64;lynx7843</a> |
 | Jaffna | 8 | ▎ | #130 <a href="https://github.com/sahithyandev">&#64;sahithyandev</a> |
-| Kurunegala | 7 | ▎ | #92 <a href="https://github.com/darkalphaxteam">&#64;darkalphaxteam</a> |
+| Kurunegala | 7 | ▎ | #93 <a href="https://github.com/darkalphaxteam">&#64;darkalphaxteam</a> |
 | Kalutara | 6 | ▎ | #81 <a href="https://github.com/chamithgithub">&#64;chamithgithub</a> |
 | Panadura | 6 | ▎ | #174 <a href="https://github.com/hiranthaPeiris">&#64;hiranthaPeiris</a> |
 | Horana | 5 | ▏ | #19 <a href="https://github.com/chamodshehanka">&#64;chamodshehanka</a> |

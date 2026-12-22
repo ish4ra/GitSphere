@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 818</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 828</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -368,8 +368,8 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/mlomb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mlomb/chat-analytics"><b>mlomb/chat-analytics</b></a><br><sub>Generate interactive, beautiful and insightful chat analysis reports</sub></td>
-<td align="right"><b>1,204</b></td>
-<td align="right">81</td>
+<td align="right"><b>1,206</b></td>
+<td align="right">82</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -417,8 +417,8 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/asternic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asternic/wuzapi"><b>asternic/wuzapi</b></a><br><sub>Simple RESTful API for WhatsApp in Golang (using the Whatsmeow multi device library)</sub></td>
-<td align="right"><b>1,086</b></td>
-<td align="right">510</td>
+<td align="right"><b>1,087</b></td>
+<td align="right">512</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -439,13 +439,13 @@
 <td align="right">60</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/css"><b>bevacqua/css</b></a><br><sub>:art: CSS: The Good Parts</sub></td>
 <td align="right"><b>1,060</b></td>
-<td align="right">133</td>
+<td align="right">132</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/lucperkins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucperkins/colossus"><b>lucperkins/colossus</b></a><br><sub>Colossus — An example microservice architecture for Kubernetes using Bazel, Go, Java, Docker, Kubernetes, Minikube, Gaz…</sub></td>
-<td align="right"><b>1,044</b></td>
+<td align="right"><b>1,043</b></td>
 <td align="right">67</td>
 <td>Starlark</td>
 </tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/FlyingPumba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FlyingPumba/SimpleRatingBar"><b>FlyingPumba/SimpleRatingBar</b></a><br><sub>Open source project which features a simple yet powerful RatingBar alternative to Android&#39;s default</sub></td>
 <td align="right"><b>1,029</b></td>
-<td align="right">140</td>
+<td align="right">139</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -466,8 +466,8 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/soyHenry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soyHenry/Python-Prep"><b>soyHenry/Python-Prep</b></a></td>
-<td align="right"><b>1,009</b></td>
-<td align="right">15,196</td>
+<td align="right"><b>1,010</b></td>
+<td align="right">15,194</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/RainbowCookie32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RainbowCookie32/rusty-psn"><b>RainbowCookie32/rusty-psn</b></a><br><sub>A GUI/CLI tool for downloading PS3, PS4, and PSVita game updates</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>967</b></td>
 <td align="right">52</td>
 <td>Rust</td>
 </tr>

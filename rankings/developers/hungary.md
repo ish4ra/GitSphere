@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 744</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -451,37 +451,37 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/Hajer45"><img src="https://avatars.githubusercontent.com/u/38655255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hajer45"><b>Hajer Talbi</b></a><br><sub>&#64;Hajer45</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">45</td>
-<td><sub>Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><a href="https://github.com/martonlederer"><img src="https://avatars.githubusercontent.com/u/30638105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martonlederer"><b>Marton Lederer</b></a><br><sub>&#64;martonlederer</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">136</td>
-<td><sub>Budapest, Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/gdotdesign"><img src="https://avatars.githubusercontent.com/u/302692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdotdesign"><b>Szikszai Gusztáv</b></a><br><sub>&#64;gdotdesign</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">106</td>
 <td><sub>Budapest</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">63</td>
 <td><a href="https://github.com/arsekil"><img src="https://avatars.githubusercontent.com/u/20362038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsekil"><b>Ciocan Paul Andrei</b></a><br><sub>&#64;arsekil</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">53</td>
 <td><sub>Hungary</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">64</td>
+<td><a href="https://github.com/Hajer45"><img src="https://avatars.githubusercontent.com/u/38655255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hajer45"><b>Hajer Talbi</b></a><br><sub>&#64;Hajer45</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">45</td>
+<td><sub>Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/oroszgy"><img src="https://avatars.githubusercontent.com/u/145334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oroszgy"><b>György Orosz</b></a><br><sub>&#64;oroszgy</sub></td>
 <td align="right"><b>182</b></td>
 <td align="right">144</td>
+<td><sub>Budapest, Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/martonlederer"><img src="https://avatars.githubusercontent.com/u/30638105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martonlederer"><b>Marton Lederer</b></a><br><sub>&#64;martonlederer</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">136</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
@@ -919,11 +919,11 @@
 | 277 | [D. Nagy Gergő](https://github.com/iamgergo) <sub>&#64;iamgergo</sub> | **57** | 2 | <sub>Hungary</sub> |
 | 278 | [soyer](https://github.com/soyersoyer) <sub>&#64;soyersoyer</sub> | **56** | 45 | <sub>Budapest, Hungary</sub> |
 | 279 | [Laszlo Merczel](https://github.com/TheTinkerDad) <sub>&#64;TheTinkerDad</sub> | **56** | 19 | <sub>Szeged, Hungary</sub> |
-| 280 | [Gergely Szabo](https://github.com/gergelyszabo94) <sub>&#64;gergelyszabo94</sub> | **56** | 3 | <sub>Budapest, Hungary</sub> |
-| 281 | [Gábor Plesz](https://github.com/gplesz) <sub>&#64;gplesz</sub> | **55** | 99 | <sub>Budapest, Hungary</sub> |
-| 282 | [Artifex Maximus](https://github.com/artifexor) <sub>&#64;artifexor</sub> | **55** | 40 | <sub>Hungary</sub> |
-| 283 | [George Krajcsovits](https://github.com/krajorama) <sub>&#64;krajorama</sub> | **55** | 30 | <sub>Budapest, Hungary</sub> |
-| 284 | [Gareth Manning](https://github.com/GarethManning) <sub>&#64;GarethManning</sub> | **55** | 7 | <sub>Budapest, Hungary</sub> |
+| 280 | [Gareth Manning](https://github.com/GarethManning) <sub>&#64;GarethManning</sub> | **56** | 7 | <sub>Budapest, Hungary</sub> |
+| 281 | [Gergely Szabo](https://github.com/gergelyszabo94) <sub>&#64;gergelyszabo94</sub> | **56** | 3 | <sub>Budapest, Hungary</sub> |
+| 282 | [Gábor Plesz](https://github.com/gplesz) <sub>&#64;gplesz</sub> | **55** | 99 | <sub>Budapest, Hungary</sub> |
+| 283 | [Artifex Maximus](https://github.com/artifexor) <sub>&#64;artifexor</sub> | **55** | 40 | <sub>Hungary</sub> |
+| 284 | [George Krajcsovits](https://github.com/krajorama) <sub>&#64;krajorama</sub> | **55** | 30 | <sub>Budapest, Hungary</sub> |
 | 285 | [P3ti](https://github.com/P3ti) <sub>&#64;P3ti</sub> | **55** | 2 | <sub>Hungary</sub> |
 | 286 | [Iván Szkiba](https://github.com/szkiba) <sub>&#64;szkiba</sub> | **54** | 85 | <sub>Biatorbágy, Hungary</sub> |
 | 287 | [Evans Njogu](https://github.com/EvansNjogu) <sub>&#64;EvansNjogu</sub> | **54** | 41 | <sub>Budapest, Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,245 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,256 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

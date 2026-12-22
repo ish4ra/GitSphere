@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 677</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,8 +179,8 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/test-reporter"><b>dorny/test-reporter</b></a><br><sub>Displays test results from popular testing frameworks directly in GitHub</sub></td>
-<td align="right"><b>1,187</b></td>
-<td align="right">319</td>
+<td align="right"><b>1,186</b></td>
+<td align="right">320</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -192,22 +192,22 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/wessamlauf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wessamlauf/homeassistant-frosted-glass-themes"><b>wessamlauf/homeassistant-frosted-glass-themes</b></a><br><sub>✨ Beautiful and modern Theme for Home Assistant</sub></td>
+<td align="right"><b>1,116</b></td>
+<td align="right">29</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/Kin69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kin69/EasyNotes"><b>Kin69/EasyNotes</b></a><br><sub>EasyNotes: Jetpack Compose MVVM for seamless note-taking. Effortless creation, editing, and organization.</sub></td>
 <td align="right"><b>1,115</b></td>
 <td align="right">75</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">26</td>
-<td><img src="https://github.com/wessamlauf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wessamlauf/homeassistant-frosted-glass-themes"><b>wessamlauf/homeassistant-frosted-glass-themes</b></a><br><sub>✨ Beautiful and modern Theme for Home Assistant</sub></td>
-<td align="right"><b>1,115</b></td>
-<td align="right">29</td>
-<td>JavaScript</td>
-</tr>
-<tr>
 <td align="right">27</td>
 <td><img src="https://github.com/AlephNullSK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlephNullSK/dnsgen"><b>AlephNullSK/dnsgen</b></a><br><sub>DNSGen is a powerful and flexible DNS name permutation tool designed for security researchers and penetration testers.…</sub></td>
-<td align="right"><b>1,087</b></td>
+<td align="right"><b>1,088</b></td>
 <td align="right">130</td>
 <td>Python</td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/python-project-blueprint"><b>MartinHeinz/python-project-blueprint</b></a><br><sub>Blueprint/Boilerplate For Python Projects</sub></td>
 <td align="right"><b>970</b></td>
-<td align="right">227</td>
+<td align="right">226</td>
 <td>Makefile</td>
 </tr>
 <tr>

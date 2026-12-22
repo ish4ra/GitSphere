@@ -160,7 +160,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 41 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 1,000 | 7.4k | <sub>&#64;tortuvshin · 1.7k</sub> |
 | 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 5.3k | <sub>&#64;ken0225 · 428</sub> |
 | 43 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 793 | 4.6k | <sub>&#64;Kemalstudio · 254</sub> |
-| 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 1,000 | 4.5k | <sub>&#64;abdullokhonz · 434</sub> |
+| 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟡 1,000 | 4.6k | <sub>&#64;abdullokhonz · 434</sub> |
 | 45 | 🇧🇭 [Bahrain](./bahrain.md) | 🟢 1,000 | 3.8k | <sub>&#64;walidshaari · 720</sub> |
 | 46 | 🇲🇻 [Maldives](./maldives.md) | 🟢 888 | 3.5k | <sub>&#64;CustomIcon · 208</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟡 695 | 2.0k | <sub>&#64;esticrayon · 616</sub> |
@@ -319,7 +319,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 14 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟢 96 | 135 | <sub>&#64;anikwai · 32</sub> |
 | 15 | 🇳🇷 [Nauru](./nauru.md) | 🟢 15 | 133 | <sub>&#64;Melonbwead · 113</sub> |
 | 16 | 🇼🇸 [Samoa](./samoa.md) | 🟢 45 | 106 | <sub>&#64;Green-Ranger11 · 33</sub> |
-| 17 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟢 16 | 102 | <sub>&#64;IiDxmon · 89</sub> |
+| 17 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟢 16 | 101 | <sub>&#64;IiDxmon · 88</sub> |
 | 18 | 🇫🇲 [Micronesia](./micronesia.md) | 🟢 26 | 82 | <sub>&#64;MotherSphere · 60</sub> |
 | 19 | 🇻🇺 [Vanuatu](./vanuatu.md) | 🟢 80 | 66 | <sub>&#64;alfnitacoder · 16</sub> |
 | 20 | 🇲🇵 [Northern Mariana Islands](./northern-mariana-islands.md) | 🟢 18 | 61 | <sub>&#64;donnaada · 27</sub> |

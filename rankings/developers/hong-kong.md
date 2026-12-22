@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 747</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 753</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -846,8 +846,8 @@
 | 212 | [Xu-Vision-Group](https://github.com/danxuhk) <sub>&#64;danxuhk</sub> | **181** | 18 | <sub>Clear Water Bay, Kowloon, Hong…</sub> |
 | 213 | [luckyzhou](https://github.com/zslucky) <sub>&#64;zslucky</sub> | **180** | 68 | <sub>Hong Kong</sub> |
 | 214 | [Larry Salibra](https://github.com/larrysalibra) <sub>&#64;larrysalibra</sub> | **180** | 47 | <sub>Hong Kong</sub> |
-| 215 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **179** | 93 | <sub>Hong Kong</sub> |
-| 216 | [Xiao Fu](https://github.com/fuxiao0719) <sub>&#64;fuxiao0719</sub> | **179** | 4 | <sub>Hong Kong</sub> |
+| 215 | [Xiao Fu](https://github.com/fuxiao0719) <sub>&#64;fuxiao0719</sub> | **179** | 4 | <sub>Hong Kong</sub> |
+| 216 | [Kris Stern](https://github.com/krisstern) <sub>&#64;krisstern</sub> | **178** | 93 | <sub>Hong Kong</sub> |
 | 217 | [Jiwen Yu](https://github.com/yujiwen) <sub>&#64;yujiwen</sub> | **177** | 11 | <sub>Hong Kong</sub> |
 | 218 | [zhujiem](https://github.com/zhujiem) <sub>&#64;zhujiem</sub> | **176** | 35 | <sub>Hong Kong</sub> |
 | 219 | [tiptiptip](https://github.com/timip) <sub>&#64;timip</sub> | **175** | 54 | <sub>Hong Kong / San Francisco</sub> |
@@ -1235,13 +1235,13 @@
 | 585 | [Xiangyue Liu](https://github.com/Lxiangyue) <sub>&#64;Lxiangyue</sub> | **78** | 8 | <sub>Hong Kong</sub> |
 | 586 | [Alan Yip](https://github.com/a1anyip) <sub>&#64;a1anyip</sub> | **78** | 6 | <sub>Hong Kong</sub> |
 | 587 | [Tsuki](https://github.com/Tsuki) <sub>&#64;Tsuki</sub> | **77** | 125 | <sub>Hong Kong</sub> |
-| 588 | [SPC](https://github.com/specialpointcentral) <sub>&#64;specialpointcentral</sub> | **77** | 86 | <sub>Hong Kong</sub> |
-| 589 | [Edwin Cheng](https://github.com/edwin0cheng) <sub>&#64;edwin0cheng</sub> | **77** | 75 | <sub>Hong Kong</sub> |
-| 590 | [William Wu](https://github.com/justwillim) <sub>&#64;justwillim</sub> | **77** | 21 | <sub>Hong Kong</sub> |
-| 591 | [Kai Chen](https://github.com/KaiChen1998) <sub>&#64;KaiChen1998</sub> | **77** | 19 | <sub>Hong Kong</sub> |
-| 592 | [Shuyu Zhang](https://github.com/Lionelsy) <sub>&#64;Lionelsy</sub> | **77** | 19 | <sub>Hong Kong</sub> |
-| 593 | [Diplodocus](https://github.com/DarlingHang) <sub>&#64;DarlingHang</sub> | **77** | 18 | <sub>Clear Water Bay, Hong Kong</sub> |
-| 594 | [Eason Lai](https://github.com/easonlai) <sub>&#64;easonlai</sub> | **76** | 120 | <sub>Hong Kong</sub> |
+| 588 | [Eason Lai](https://github.com/easonlai) <sub>&#64;easonlai</sub> | **77** | 120 | <sub>Hong Kong</sub> |
+| 589 | [SPC](https://github.com/specialpointcentral) <sub>&#64;specialpointcentral</sub> | **77** | 86 | <sub>Hong Kong</sub> |
+| 590 | [Edwin Cheng](https://github.com/edwin0cheng) <sub>&#64;edwin0cheng</sub> | **77** | 75 | <sub>Hong Kong</sub> |
+| 591 | [William Wu](https://github.com/justwillim) <sub>&#64;justwillim</sub> | **77** | 21 | <sub>Hong Kong</sub> |
+| 592 | [Kai Chen](https://github.com/KaiChen1998) <sub>&#64;KaiChen1998</sub> | **77** | 19 | <sub>Hong Kong</sub> |
+| 593 | [Shuyu Zhang](https://github.com/Lionelsy) <sub>&#64;Lionelsy</sub> | **77** | 19 | <sub>Hong Kong</sub> |
+| 594 | [Diplodocus](https://github.com/DarlingHang) <sub>&#64;DarlingHang</sub> | **77** | 18 | <sub>Clear Water Bay, Hong Kong</sub> |
 | 595 | [Lin Fu 傅林](https://github.com/LMNS3d) <sub>&#64;LMNS3d</sub> | **76** | 113 | <sub>Hong Kong</sub> |
 | 596 | [Tamas Herman](https://github.com/onetom) <sub>&#64;onetom</sub> | **76** | 100 | <sub>Hong Kong</sub> |
 | 597 | [JosephChen](https://github.com/JosephChenHub) <sub>&#64;JosephChenHub</sub> | **76** | 56 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,317 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,344 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

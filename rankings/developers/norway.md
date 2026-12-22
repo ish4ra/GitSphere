@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 747</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/kgolid"><img src="https://avatars.githubusercontent.com/u/7930694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kgolid"><b>Kjetil Midtgarden Golid</b></a><br><sub>&#64;kgolid</sub></td>
-<td align="right"><b>1,084</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">59</td>
 <td><sub>Trondheim, Norway</sub></td>
 </tr>
@@ -844,13 +844,13 @@
 | 210 | [Tim Kurvers](https://github.com/timkurvers) <sub>&#64;timkurvers</sub> | **188** | 38 | <sub>Oslo, Norway</sub> |
 | 211 | [Daniel Eckermann](https://github.com/ecrmnn) <sub>&#64;ecrmnn</sub> | **187** | 82 | <sub>Norway</sub> |
 | 212 | [Håkon Hukkelås](https://github.com/hukkelas) <sub>&#64;hukkelas</sub> | **187** | 65 | <sub>Trondheim, Norway</sub> |
-| 213 | [Vagif Abilov](https://github.com/object) <sub>&#64;object</sub> | **186** | 64 | <sub>Oslo, Norway</sub> |
+| 213 | [Vagif Abilov](https://github.com/object) <sub>&#64;object</sub> | **185** | 64 | <sub>Oslo, Norway</sub> |
 | 214 | [Geir Gåsodden](https://github.com/zrrrzzt) <sub>&#64;zrrrzzt</sub> | **184** | 166 | <sub>Norway</sub> |
 | 215 | [Kristian Haugene](https://github.com/haugene) <sub>&#64;haugene</sub> | **184** | 32 | <sub>Oslo, Norway</sub> |
 | 216 | [Carsten Maartmann-Moe](https://github.com/carmaa) <sub>&#64;carmaa</sub> | **182** | 16 | <sub>Oslo</sub> |
 | 217 | [Håvard Fossli](https://github.com/hfossli) <sub>&#64;hfossli</sub> | **180** | 102 | <sub>Oslo, Norway</sub> |
 | 218 | [Robin Heggelund Hansen](https://github.com/robinheghan) <sub>&#64;robinheghan</sub> | **180** | 32 | <sub>Norway</sub> |
-| 219 | [Alexander Alemayhu](https://github.com/aalemayhu) <sub>&#64;aalemayhu</sub> | **179** | 164 | <sub>Oslo, Norway</sub> |
+| 219 | [Alexander Alemayhu](https://github.com/aalemayhu) <sub>&#64;aalemayhu</sub> | **177** | 164 | <sub>Oslo, Norway</sub> |
 | 220 | [Jan Egil Ring](https://github.com/janegilring) <sub>&#64;janegilring</sub> | **177** | 123 | <sub>Norway</sub> |
 | 221 | [Asbjorn Enge](https://github.com/asbjornenge) <sub>&#64;asbjornenge</sub> | **176** | 268 | <sub>Norway</sub> |
 | 222 | [Tor Arne Vestbø](https://github.com/torarnv) <sub>&#64;torarnv</sub> | **176** | 98 | <sub>Oslo, Norway</sub> |

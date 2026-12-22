@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;R &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;R &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KN.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/bench-scripts"><b>haydenjames/bench-scripts</b></a><br><sub>A compilation of Linux server benchmarking scripts.</sub></td>
-<td align="right"><b>1,193</b></td>
+<td align="right"><b>1,192</b></td>
 <td align="right">164</td>
 <td>—</td>
 </tr>

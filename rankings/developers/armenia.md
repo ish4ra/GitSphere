@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 688</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -255,23 +255,23 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/mahdis24"><img src="https://avatars.githubusercontent.com/u/17318665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahdis24"><b>Mahdi Salek</b></a><br><sub>&#64;mahdis24</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">13</td>
+<td><sub>Yerevan, Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/vtereshkov"><img src="https://avatars.githubusercontent.com/u/52492460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vtereshkov"><b>Vasiliy Tereshkov</b></a><br><sub>&#64;vtereshkov</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">19</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Hrant-Khachatrian"><img src="https://avatars.githubusercontent.com/u/933808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hrant-Khachatrian"><b>Hrant Khachatrian</b></a><br><sub>&#64;Hrant-Khachatrian</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">31</td>
-<td><sub>Yerevan, Armenia</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/mahdis24"><img src="https://avatars.githubusercontent.com/u/17318665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahdis24"><b>Mahdi Salek</b></a><br><sub>&#64;mahdis24</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">13</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>

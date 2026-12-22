@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/berachain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berachain/polaris"><b>berachain/polaris</b></a> <sub>archived</sub><br><sub>Polaris is a modular implementation of the Ethereum Virtual Machine (EVM). It can be easily integrated into any consens…</sub></td>
 <td align="right"><b>1,069</b></td>
-<td align="right">354</td>
+<td align="right">353</td>
 <td>Go</td>
 </tr>
 <tr>

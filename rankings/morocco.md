@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/authx"><b>yezz123/authx</b></a><br><sub>Ready-to-use and customizable Authentications and Oauth2 management for FastAPI ✨</sub></td>
-<td align="right"><b>1,200</b></td>
+<td align="right"><b>1,199</b></td>
 <td align="right">65</td>
 <td>Python</td>
 </tr>
@@ -130,35 +130,35 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/Chaos-Rootkit"><b>ZeroMemoryEx/Chaos-Rootkit</b></a><br><sub>Now You See Me, Now You Don&#39;t</sub></td>
-<td align="right"><b>1,080</b></td>
+<td align="right"><b>1,081</b></td>
 <td align="right">161</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/Terminator"><b>ZeroMemoryEx/Terminator</b></a><br><sub>Reproducing Spyboy technique to terminate all EDR/XDR/AVs processes</sub></td>
-<td align="right"><b>1,063</b></td>
+<td align="right"><b>1,062</b></td>
 <td align="right">174</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/SaadAhla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaadAhla/FilelessPELoader"><b>SaadAhla/FilelessPELoader</b></a><br><sub>Loading Remote AES Encrypted PE in memory , Decrypted it and run it</sub></td>
-<td align="right"><b>1,047</b></td>
+<td align="right"><b>1,046</b></td>
 <td align="right">196</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/meel-hd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meel-hd/lofi-engine"><b>meel-hd/lofi-engine</b></a><br><sub>Generate LoFi music on the go, offline and locally.</sub></td>
-<td align="right"><b>1,035</b></td>
+<td align="right"><b>1,036</b></td>
 <td align="right">93</td>
 <td>Svelte</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/Blackout"><b>ZeroMemoryEx/Blackout</b></a><br><sub>kill anti-malware protected processes ( BYOVD )</sub></td>
-<td align="right"><b>1,004</b></td>
+<td align="right"><b>1,005</b></td>
 <td align="right">156</td>
 <td>C++</td>
 </tr>

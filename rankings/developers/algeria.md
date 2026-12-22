@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 740</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 748</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/h4x0r-dz"><img src="https://avatars.githubusercontent.com/u/26070859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h4x0r-dz"><b>h4x0r&#95;dz</b></a><br><sub>&#64;h4x0r-dz</sub></td>
-<td align="right"><b>882</b></td>
+<td align="right"><b>883</b></td>
 <td align="right">24</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -577,31 +577,31 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><a href="https://github.com/bboysidou"><img src="https://avatars.githubusercontent.com/u/10978947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bboysidou"><b>SidouXP3</b></a><br><sub>&#64;bboysidou</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">41</td>
+<td><sub>Algeria</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><a href="https://github.com/wailbentafat"><img src="https://avatars.githubusercontent.com/u/150479778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wailbentafat"><b>bentafat wail</b></a><br><sub>&#64;wailbentafat</sub></td>
 <td align="right"><b>177</b></td>
 <td align="right">82</td>
 <td><sub>algeria</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Zinoujoker"><img src="https://avatars.githubusercontent.com/u/96150190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zinoujoker"><b>Zine Eddine</b></a><br><sub>&#64;Zinoujoker</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">41</td>
 <td><sub>Algerie</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/1FarZ1"><img src="https://avatars.githubusercontent.com/u/91225280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1FarZ1"><b>FarZ</b></a><br><sub>&#64;1FarZ1</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>172</b></td>
 <td align="right">58</td>
 <td><sub>Algeries,Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/bboysidou"><img src="https://avatars.githubusercontent.com/u/10978947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bboysidou"><b>SidouXP3</b></a><br><sub>&#64;bboysidou</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">41</td>
-<td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,098 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,105 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

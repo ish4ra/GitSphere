@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 563</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/lukakldiashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lukakldiashvili/Unified-Universal-Blur"><b>lukakldiashvili/Unified-Universal-Blur</b></a><br><sub>UI blur (translucent) effect for Unity.</sub></td>
-<td align="right"><b>993</b></td>
+<td align="right"><b>994</b></td>
 <td align="right">89</td>
 <td>C#</td>
 </tr>
@@ -332,45 +332,45 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/fadiegorov1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadiegorov1/tracktion-f-em"><b>fadiegorov1/tracktion-f-em</b></a><br><sub>Tracktion F Em is the company&#39;s FM synthesis instrument for Windows producers, combining operator-level control with a…</sub></td>
+<td align="right"><b>397</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/pozitronik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pozitronik/CloudMailRu"><b>pozitronik/CloudMailRu</b></a><br><sub>Total Commander plugin for cloud.mail.ru service</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">53</td>
 <td>Pascal</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/cofob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cofob/autogenlib"><b>cofob/autogenlib</b></a><br><sub>Import wisdom, export code.</sub></td>
 <td align="right"><b>384</b></td>
 <td align="right">15</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/h-mdm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-mdm/hmdm-android"><b>h-mdm/hmdm-android</b></a><br><sub>Mobile Device Management (MDM) System for Android (mobile agent - launcher). Used for silent app installation and sendi…</sub></td>
 <td align="right"><b>383</b></td>
 <td align="right">214</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/alexandrius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexandrius/react-native_3d_store"><b>alexandrius/react-native&#95;3d&#95;store</b></a></td>
 <td align="right"><b>371</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/georgegognadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/georgegognadze/awesome-resources"><b>georgegognadze/awesome-resources</b></a><br><sub>:zap: Awesome coding resources for all stages and ages</sub></td>
 <td align="right"><b>370</b></td>
 <td align="right">101</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/fadiegorov1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadiegorov1/tracktion-f-em"><b>fadiegorov1/tracktion-f-em</b></a><br><sub>Tracktion F Em is the company&#39;s FM synthesis instrument for Windows producers, combining operator-level control with a…</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -750,7 +750,7 @@
 | Jupyter Notebook | 1 | ▍ | 1.4k | #12 <a href="https://github.com/bonlime/keras-deeplab-v3-plus">bonlime/keras-deeplab-v3-plus</a> |
 | CoffeeScript | 1 | ▍ | 1.2k | #16 <a href="https://github.com/andreyvit/json-diff">andreyvit/json-diff</a> |
 | GDScript | 1 | ▍ | 425 | #42 <a href="https://github.com/H2xDev/GodotVMF">H2xDev/GodotVMF</a> |
-| Pascal | 1 | ▍ | 395 | #45 <a href="https://github.com/pozitronik/CloudMailRu">pozitronik/CloudMailRu</a> |
+| Pascal | 1 | ▍ | 395 | #46 <a href="https://github.com/pozitronik/CloudMailRu">pozitronik/CloudMailRu</a> |
 | C | 1 | ▍ | 364 | #51 <a href="https://github.com/Paxa/fast_excel">Paxa/fast&#95;excel</a> |
 | Ruby | 1 | ▍ | 281 | #72 <a href="https://github.com/7even/vkontakte_api">7even/vkontakte&#95;api</a> |
 
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 193 stars; 150 attributed candidates are tracked.
-- 91 multi-repository owners are queued for expansion.
+- 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 25 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

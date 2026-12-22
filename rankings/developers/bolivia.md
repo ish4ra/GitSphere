@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 702</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/EdsonAP1"><img src="https://avatars.githubusercontent.com/u/155203145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdsonAP1"><b>ed4r</b></a><br><sub>&#64;EdsonAP1</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">28</td>
+<td><sub>Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/mariocesar"><img src="https://avatars.githubusercontent.com/u/25034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mariocesar"><b>Mario-César</b></a><br><sub>&#64;mariocesar</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">83</td>
 <td><sub>Santa Cruz de la Sierra, Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/EdsonAP1"><img src="https://avatars.githubusercontent.com/u/155203145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EdsonAP1"><b>ed4r</b></a><br><sub>&#64;EdsonAP1</sub></td>
-<td align="right"><b>171</b></td>
-<td align="right">26</td>
-<td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><a href="https://github.com/srllamadev"><img src="https://avatars.githubusercontent.com/u/192006049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srllamadev"><b>Sr LLama Dev</b></a><br><sub>&#64;srllamadev</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>La Paz, Bolivia</sub></td>
 </tr>
 <tr>

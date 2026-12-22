@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 539</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 546</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/sweko"><img src="https://avatars.githubusercontent.com/u/1137872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweko"><b>Wekoslav Stefanovski</b></a><br><sub>&#64;sweko</sub></td>
+<td align="right"><b>175</b></td>
+<td align="right">136</td>
+<td><sub>Skopje</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/visar"><img src="https://avatars.githubusercontent.com/u/188270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/visar"><b>Visar Zejnullahu</b></a><br><sub>&#64;visar</sub></td>
 <td align="right"><b>174</b></td>
 <td align="right">247</td>
 <td><sub>Skopje, Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/sweko"><img src="https://avatars.githubusercontent.com/u/1137872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sweko"><b>Wekoslav Stefanovski</b></a><br><sub>&#64;sweko</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">136</td>
-<td><sub>Skopje</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -1335,12 +1335,12 @@
 | 685 | [Kristijan Kofiloski](https://github.com/Kofiloski) <sub>&#64;Kofiloski</sub> | **4** | 14 | <sub>Skopje, Macedonia</sub> |
 | 686 | [Nikolina Gareska](https://github.com/ngareska) <sub>&#64;ngareska</sub> | **4** | 14 | <sub>Skopje, Macedonia</sub> |
 | 687 | [Ariton](https://github.com/ariton1) <sub>&#64;ariton1</sub> | **4** | 13 | <sub>North Macedonia</sub> |
-| 688 | [Bojan Dukovski](https://github.com/BojanDukovski) <sub>&#64;BojanDukovski</sub> | **4** | 12 | <sub>Bitola, Republic of Macedonia</sub> |
-| 689 | [Luanda Nuredini](https://github.com/Lu4nd4) <sub>&#64;Lu4nd4</sub> | **4** | 12 | <sub>Skopje, North Macedonia</sub> |
-| 690 | [Nenad Georgievski](https://github.com/NenadGeorgievski) <sub>&#64;NenadGeorgievski</sub> | **4** | 12 | <sub>Skopje, Macedonia</sub> |
-| 691 | [Rron Alimi](https://github.com/RonAlimi) <sub>&#64;RonAlimi</sub> | **4** | 12 | <sub>Macedonia</sub> |
-| 692 | [Aleksandar Nikolovski](https://github.com/aceniko) <sub>&#64;aceniko</sub> | **4** | 11 | <sub>Skopje, Macedonia</sub> |
-| 693 | [AleksandarNecovski](https://github.com/AleksandarNecovski) <sub>&#64;AleksandarNecovski</sub> | **4** | 11 | <sub>Resen,Macedonia</sub> |
+| 688 | [AleksandarNecovski](https://github.com/AleksandarNecovski) <sub>&#64;AleksandarNecovski</sub> | **4** | 12 | <sub>Resen,Macedonia</sub> |
+| 689 | [Bojan Dukovski](https://github.com/BojanDukovski) <sub>&#64;BojanDukovski</sub> | **4** | 12 | <sub>Bitola, Republic of Macedonia</sub> |
+| 690 | [Luanda Nuredini](https://github.com/Lu4nd4) <sub>&#64;Lu4nd4</sub> | **4** | 12 | <sub>Skopje, North Macedonia</sub> |
+| 691 | [Nenad Georgievski](https://github.com/NenadGeorgievski) <sub>&#64;NenadGeorgievski</sub> | **4** | 12 | <sub>Skopje, Macedonia</sub> |
+| 692 | [Rron Alimi](https://github.com/RonAlimi) <sub>&#64;RonAlimi</sub> | **4** | 12 | <sub>Macedonia</sub> |
+| 693 | [Aleksandar Nikolovski](https://github.com/aceniko) <sub>&#64;aceniko</sub> | **4** | 11 | <sub>Skopje, Macedonia</sub> |
 | 694 | [Mila Andonovikj](https://github.com/andonovikj) <sub>&#64;andonovikj</sub> | **4** | 11 | <sub>Macedonia</sub> |
 | 695 | [Dimche Kartinov](https://github.com/Kartinov) <sub>&#64;Kartinov</sub> | **4** | 11 | <sub>Macedonia</sub> |
 | 696 | [Marija Zlatkova](https://github.com/marijazlatkova) <sub>&#64;marijazlatkova</sub> | **4** | 11 | <sub>Macedonia</sub> |

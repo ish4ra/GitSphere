@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 739</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/twelvesec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twelvesec/PwnPad"><b>twelvesec/PwnPad</b></a><br><sub>PwnPad is an affordable, hands-on hardware hacking platform built for practical learning. It features a range of challe…</sub></td>
-<td align="right"><b>1,211</b></td>
+<td align="right"><b>1,212</b></td>
 <td align="right">112</td>
 <td>C++</td>
 </tr>
@@ -417,37 +417,37 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/educ8s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2"><b>educ8s/Raylib-CPP-Starter-Template-for-VSCODE-V2</b></a><br><sub>Raylib C++ Starter Template for VSCODE V2</sub></td>
-<td align="right"><b>1,086</b></td>
-<td align="right">86</td>
+<td align="right"><b>1,088</b></td>
+<td align="right">87</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/boubounokefalos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boubounokefalos/Ender_SW"><b>boubounokefalos/Ender&#95;SW</b></a><br><sub>This is a full conversion of the popular Ender 3 Pro/V2 to a Voron Switchwire.</sub></td>
-<td align="right"><b>1,084</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">121</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ggeop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggeop/Python-ai-assistant"><b>ggeop/Python-ai-assistant</b></a><br><sub>Python AI assistant 🧠</sub></td>
-<td align="right"><b>1,017</b></td>
+<td align="right"><b>1,018</b></td>
 <td align="right">246</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><img src="https://github.com/scoumbourdis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scoumbourdis/grocery-crud"><b>scoumbourdis/grocery-crud</b></a><br><sub>Grocery CRUD is a PHP Codeigniter Framework library that creates a full functional CRUD system without the requirement…</sub></td>
-<td align="right"><b>1,004</b></td>
-<td align="right">463</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">61</td>
 <td><img src="https://github.com/rvpanoz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rvpanoz/luna"><b>rvpanoz/luna</b></a><br><sub>Manage npm dependencies through a modern UI.</sub></td>
 <td align="right"><b>1,004</b></td>
 <td align="right">44</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><img src="https://github.com/scoumbourdis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scoumbourdis/grocery-crud"><b>scoumbourdis/grocery-crud</b></a><br><sub>Grocery CRUD is a PHP Codeigniter Framework library that creates a full functional CRUD system without the requirement…</sub></td>
+<td align="right"><b>1,003</b></td>
+<td align="right">463</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">62</td>

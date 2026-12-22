@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 614</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -953,11 +953,11 @@
 | 311 | [IslamHouse.com](https://github.com/IslamHouse-API) <sub>&#64;IslamHouse-API</sub> | **47** | 30 | <sub>Saudi Arabia - Riyadh</sub> |
 | 312 | [Mohammad Albuainain](https://github.com/DevMohammad-SA) <sub>&#64;DevMohammad-SA</sub> | **47** | 25 | <sub>Saudi Arabia</sub> |
 | 313 | [Apple&#95;Nati0n](https://github.com/AppleNati0n) <sub>&#64;AppleNati0n</sub> | **47** | 7 | <sub>Saudi Arabia</sub> |
-| 314 | [Xiaopeng Xu](https://github.com/charlesxu90) <sub>&#64;charlesxu90</sub> | **46** | 78 | <sub>Thuwal, Saudi Arabia</sub> |
-| 315 | [mohammed abdulrahman idrees](https://github.com/bu7maydAbdu) <sub>&#64;bu7maydAbdu</sub> | **46** | 57 | <sub>jeddah, saudi arabia</sub> |
-| 316 | [Abdulellah](https://github.com/AbdulellahMoj) <sub>&#64;AbdulellahMoj</sub> | **46** | 27 | <sub>Saudi Arabia, Jeddah</sub> |
-| 317 | [sharjeel](https://github.com/sharjeel) <sub>&#64;sharjeel</sub> | **46** | 18 | <sub>Saudi Arabia</sub> |
-| 318 | [Layla Kamal](https://github.com/LaylaKamal) <sub>&#64;LaylaKamal</sub> | **46** | 10 | <sub>Taif, Saudi Arabia</sub> |
+| 314 | [mohammed abdulrahman idrees](https://github.com/bu7maydAbdu) <sub>&#64;bu7maydAbdu</sub> | **46** | 57 | <sub>jeddah, saudi arabia</sub> |
+| 315 | [Abdulellah](https://github.com/AbdulellahMoj) <sub>&#64;AbdulellahMoj</sub> | **46** | 27 | <sub>Saudi Arabia, Jeddah</sub> |
+| 316 | [sharjeel](https://github.com/sharjeel) <sub>&#64;sharjeel</sub> | **46** | 18 | <sub>Saudi Arabia</sub> |
+| 317 | [Layla Kamal](https://github.com/LaylaKamal) <sub>&#64;LaylaKamal</sub> | **46** | 10 | <sub>Taif, Saudi Arabia</sub> |
+| 318 | [Xiaopeng Xu](https://github.com/charlesxu90) <sub>&#64;charlesxu90</sub> | **45** | 78 | <sub>Thuwal, Saudi Arabia</sub> |
 | 319 | [Sameer Alsabea](https://github.com/Sameer-13) <sub>&#64;Sameer-13</sub> | **45** | 44 | <sub>Saudi Arabia, Dhahran</sub> |
 | 320 | [neutron](https://github.com/nn0z) <sub>&#64;nn0z</sub> | **45** | 20 | <sub>Saudi Arabia</sub> |
 | 321 | [Mohamed Radwan](https://github.com/MohamedBnRadwan) <sub>&#64;MohamedBnRadwan</sub> | **45** | 13 | <sub>Al Khobar, Saudi Arabia · Open…</sub> |

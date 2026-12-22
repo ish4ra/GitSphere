@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 607</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 613</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -802,9 +802,9 @@
 | 168 | [$](https://github.com/0x24char36) <sub>&#64;0x24char36</sub> | **62** | 4 | <sub>Iceland</sub> |
 | 169 | [Naoki Nishida](https://github.com/domitry) <sub>&#64;domitry</sub> | **61** | 49 | <sub>cats&#39; island</sub> |
 | 170 | [Hlynur Sigurþórsson](https://github.com/hlysig) <sub>&#64;hlysig</sub> | **61** | 0 | <sub>Iceland, Reykjavík</sub> |
-| 171 | [Valtýr Örn Kjartansson](https://github.com/valtyr) <sub>&#64;valtyr</sub> | **60** | 73 | <sub>Reykjavík, Iceland</sub> |
-| 172 | [Kichi !!](https://github.com/Kazusbikeshop) <sub>&#64;Kazusbikeshop</sub> | **60** | 2 | <sub>Jabberwock Island</sub> |
-| 173 | [Lena](https://github.com/adryzz) <sub>&#64;adryzz</sub> | **59** | 204 | <sub>BLÅHAJ Island</sub> |
+| 171 | [Kichi !!](https://github.com/Kazusbikeshop) <sub>&#64;Kazusbikeshop</sub> | **60** | 2 | <sub>Jabberwock Island</sub> |
+| 172 | [Lena](https://github.com/adryzz) <sub>&#64;adryzz</sub> | **59** | 204 | <sub>BLÅHAJ Island</sub> |
+| 173 | [Valtýr Örn Kjartansson](https://github.com/valtyr) <sub>&#64;valtyr</sub> | **59** | 73 | <sub>Reykjavík, Iceland</sub> |
 | 174 | [Ansel Santosa](https://github.com/anstosa) <sub>&#64;anstosa</sub> | **59** | 35 | <sub>Whidbey Island, WA</sub> |
 | 175 | [Jacob Neumann](https://github.com/jacobneu) <sub>&#64;jacobneu</sub> | **59** | 16 | <sub>Reykjavik, Iceland</sub> |
 | 176 | [Daryl Richter](https://github.com/ngzax) <sub>&#64;ngzax</sub> | **59** | 13 | <sub>Pawleys Island, SC</sub> |

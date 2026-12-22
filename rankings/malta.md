@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 521</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -612,31 +612,31 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/football_ai_commentary"><b>ChintanTrivedi/football&#95;ai&#95;commentary</b></a><br><sub>AI generating real-time football commentary</sub></td>
+<td align="right"><b>80</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/DanieleGravina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanieleGravina/divergence-and-quality-diversity"><b>DanieleGravina/divergence-and-quality-diversity</b></a><br><sub>A collection of papers on divergence and quality diversity</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/CM2Walki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CM2Walki/TF2"><b>CM2Walki/TF2</b></a><br><sub>Dockerfile for automated build of a TF2 gameserver: https://hub.docker.com/r/cm2network/tf2/</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">32</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/ripienaar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ripienaar/mysql-dump-split"><b>ripienaar/mysql-dump-split</b></a> <sub>archived</sub><br><sub>Ruby script that splits a MySQL dump into a file per table.</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">28</td>
 <td>Ruby</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/ChintanTrivedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChintanTrivedi/football_ai_commentary"><b>ChintanTrivedi/football&#95;ai&#95;commentary</b></a><br><sub>AI generating real-time football commentary</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">13</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">89</td>

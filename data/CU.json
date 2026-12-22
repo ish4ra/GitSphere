@@ -5,7 +5,7 @@
 "country": {"code":"CU","name":"Cuba","slug":"cuba"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":56,"terms":90,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":59,"terms":90,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMDIyNzE5MDI=","name":"MystiQ","nameWithOwner":"swl-x/MystiQ","url":"https://github.com/swl-x/MystiQ","description":"Qt5/C++ FFmpeg Media Converter","stars":596,"forks":82,"primaryLanguage":"C++","license":{"spdxId":"GPL-3.0"},"createdAt":"2019-08-14T04:02:26Z","pushedAt":"2024-06-12T02:50:36Z","archived":false,"owner":{"login":"swl-x","name":"SWL-X Project","type":"Organization","url":"https://github.com/swl-x","location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-14"},
   {"rank":2,"id":"R_kgDOHLgXKQ","name":"GamerHack.github.io","nameWithOwner":"GamerHack/GamerHack.github.io","url":"https://github.com/GamerHack/GamerHack.github.io","description":"PS4 Jailbreak for all exploitable firmwares","stars":334,"forks":275,"primaryLanguage":"HTML","license":null,"createdAt":"2022-04-15T03:36:41Z","pushedAt":"2026-12-19T14:28:50Z","archived":false,"owner":{"login":"GamerHack","name":null,"type":"User","url":"https://github.com/GamerHack","location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-19"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOQ1sdpA","name":"kodekloud.inspector","nameWithOwner":"rodnye/kodekloud.inspector","url":"https://github.com/rodnye/kodekloud.inspector","description":"Inspector for all KodeKloud courses compiled in markdown","stars":15,"forks":2,"primaryLanguage":"TypeScript","license":null,"createdAt":"2026-01-08T00:28:58Z","pushedAt":"2026-05-12T19:03:38Z","archived":false,"owner":{"login":"rodnye","name":"Rodny Estrada León","type":"User","url":"https://github.com/rodnye","location":"La Habana, Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOQKy5ng","name":"pixel-avatar-api","nameWithOwner":"melisapo/pixel-avatar-api","url":"https://github.com/melisapo/pixel-avatar-api","description":"Generador de avatares estilo pixel-art <𝟑 .ᐟ","stars":15,"forks":1,"primaryLanguage":"JavaScript","license":null,"createdAt":"2025-10-28T14:33:38Z","pushedAt":"2026-06-17T15:39:00Z","archived":false,"owner":{"login":"melisapo","name":"melisapo ᯓ★","type":"User","url":"https://github.com/melisapo","location":"Matanzas, Cuba","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "6500b3df2bc98ac4",
-"updatedAt": "2026-12-21T23:15:17.449Z",
+"contentHash": "6075b4206af1fd2d",
+"updatedAt": "2026-12-22T00:37:54.702Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-21T23:15:17.449Z"
+"generatedAt": "2026-12-22T00:37:54.702Z"
 }

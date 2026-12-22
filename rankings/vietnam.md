@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 662</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 669</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><img src="https://github.com/KhoaSuperman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhoaSuperman/findseat"><b>KhoaSuperman/findseat</b></a><br><sub>A Completed Functional Flutter App - FindSeat (BLoC + Json API + Unit Test + Firebase Auth)</sub></td>
 <td align="right"><b>1,212</b></td>
-<td align="right">354</td>
+<td align="right">353</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/heyhuynhgiabuu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyhuynhgiabuu/proxypal"><b>heyhuynhgiabuu/proxypal</b></a><br><sub>A desktop app that lets you use your AI subscriptions (Claude, ChatGPT, Gemini, GitHub Copilot) with any coding tool. W…</sub></td>
-<td align="right"><b>1,201</b></td>
+<td align="right"><b>1,200</b></td>
 <td align="right">222</td>
 <td>TypeScript</td>
 </tr>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/tuanpmt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuanpmt/esp_mqtt"><b>tuanpmt/esp&#95;mqtt</b></a><br><sub>MQTT client library for ESP8266</sub></td>
 <td align="right"><b>1,169</b></td>
-<td align="right">395</td>
+<td align="right">394</td>
 <td>C</td>
 </tr>
 <tr>
@@ -613,65 +613,65 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/tuan3w.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuan3w/obsidian-template"><b>tuan3w/obsidian-template</b></a><br><sub>Starter templates for Obsidian</sub></td>
-<td align="right"><b>1,149</b></td>
+<td align="right"><b>1,150</b></td>
 <td align="right">149</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
+<td align="right"><b>1,133</b></td>
+<td align="right">343</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/maudzung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maudzung/SFA3D"><b>maudzung/SFA3D</b></a><br><sub>Super Fast and Accurate 3D Object Detection based on 3D LiDAR Point Clouds (The PyTorch implementation)</sub></td>
 <td align="right"><b>1,129</b></td>
 <td align="right">276</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/truong-bui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truong-bui/AsyncLoadingScreen"><b>truong-bui/AsyncLoadingScreen</b></a><br><sub>Async Loading Screen is a free and open-source plugin for Unreal Engine. Async Loading Screen allows you to easily conf…</sub></td>
-<td align="right"><b>1,125</b></td>
-<td align="right">142</td>
+<td align="right"><b>1,127</b></td>
+<td align="right">143</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Kotlin-Android-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kotlin-Android-Open-Source/MVI-Coroutines-Flow"><b>Kotlin-Android-Open-Source/MVI-Coroutines-Flow</b></a><br><sub>Play MVI with Kotlin Coroutines Flow &#124; MVI pattern on Android using Kotlin Coroutines Flow &#124; Dagger Hilt DI &#124; Koin DI &#124;…</sub></td>
 <td align="right"><b>1,116</b></td>
 <td align="right">116</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
-<td align="right"><b>1,110</b></td>
-<td align="right">334</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">90</td>
 <td><img src="https://github.com/toidicode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toidicode/template"><b>toidicode/template</b></a><br><sub>Share 100 templates HTML5 CSS3 for developer or beginner</sub></td>
-<td align="right"><b>1,066</b></td>
+<td align="right"><b>1,065</b></td>
 <td align="right">454</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/YangJiiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YangJiiii/3105"><b>YangJiiii/3105</b></a><br><sub>Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.</sub></td>
+<td align="right"><b>1,063</b></td>
+<td align="right">234</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/bluzky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluzky/salad_ui"><b>bluzky/salad&#95;ui</b></a><br><sub>Phoenix Liveview component library inspired by shadcn UI</sub></td>
 <td align="right"><b>1,058</b></td>
 <td align="right">73</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><img src="https://github.com/hnvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hnvn/flutter_image_cropper"><b>hnvn/flutter&#95;image&#95;cropper</b></a><br><sub>A Flutter plugin for Android and iOS supports cropping images</sub></td>
-<td align="right"><b>1,056</b></td>
-<td align="right">478</td>
-<td>Dart</td>
-</tr>
-<tr>
 <td align="right">93</td>
-<td><img src="https://github.com/YangJiiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YangJiiii/3105"><b>YangJiiii/3105</b></a><br><sub>Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.</sub></td>
-<td align="right"><b>1,055</b></td>
-<td align="right">229</td>
-<td>Swift</td>
+<td><img src="https://github.com/hnvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hnvn/flutter_image_cropper"><b>hnvn/flutter&#95;image&#95;cropper</b></a><br><sub>A Flutter plugin for Android and iOS supports cropping images</sub></td>
+<td align="right"><b>1,057</b></td>
+<td align="right">479</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/vnphanquang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vnphanquang/svelte-put"><b>vnphanquang/svelte-put</b></a><br><sub>Useful svelte stuff to put in your projects</sub></td>
-<td align="right"><b>1,043</b></td>
+<td align="right"><b>1,044</b></td>
 <td align="right">26</td>
 <td>Svelte</td>
 </tr>
@@ -711,8 +711,8 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/tuyenvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuyenvm/OpenKey"><b>tuyenvm/OpenKey</b></a><br><sub>Vietnamese Input for macOS, Windows and Linux - Bộ gõ Tiếng Việt nguồn mở đa nền tảng</sub></td>
-<td align="right"><b>988</b></td>
-<td align="right">396</td>
+<td align="right"><b>990</b></td>
+<td align="right">399</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -748,12 +748,12 @@
 | Rust | 2 | ▉ | 5.9k | #17 <a href="https://github.com/nguyenphutrong/quotio">nguyenphutrong/quotio</a> |
 | Swift | 2 | ▉ | 4.8k | #22 <a href="https://github.com/duongductrong/Snapzy">duongductrong/Snapzy</a> |
 | Shell | 2 | ▉ | 2.9k | #49 <a href="https://github.com/tungbq/devops-basics">tungbq/devops-basics</a> |
-| C++ | 2 | ▉ | 2.1k | #87 <a href="https://github.com/truong-bui/AsyncLoadingScreen">truong-bui/AsyncLoadingScreen</a> |
+| C++ | 2 | ▉ | 2.1k | #88 <a href="https://github.com/truong-bui/AsyncLoadingScreen">truong-bui/AsyncLoadingScreen</a> |
 | TeX | 1 | ▌ | 14k | #6 <a href="https://github.com/tuhdo/os01">tuhdo/os01</a> |
 | SCSS | 1 | ▌ | 2.5k | #33 <a href="https://github.com/khang-nd/7.css">khang-nd/7.css</a> |
 | Vue | 1 | ▌ | 2.2k | #40 <a href="https://github.com/tuandm/laravue">tuandm/laravue</a> |
 | PLpgSQL | 1 | ▌ | 1.9k | #47 <a href="https://github.com/thanglequoc/vietnamese-provinces-database">thanglequoc/vietnamese-provinces-databa…</a> |
-| Elixir | 1 | ▌ | 1.1k | #91 <a href="https://github.com/bluzky/salad_ui">bluzky/salad&#95;ui</a> |
+| Elixir | 1 | ▌ | 1.1k | #92 <a href="https://github.com/bluzky/salad_ui">bluzky/salad&#95;ui</a> |
 | Svelte | 1 | ▌ | 1.0k | #96 <a href="https://github.com/vnphanquang/svelte-put">vnphanquang/svelte-put</a> |
 
 </details>

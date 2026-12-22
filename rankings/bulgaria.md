@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 747</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/NikolayIT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NikolayIT/ASP.NET-Core-Template"><b>NikolayIT/ASP.NET-Core-Template</b></a><br><sub>A ready-to-use, layered ASP.NET Core 10 MVC solution template with Identity, EF Core, the repository pattern, Mapster m…</sub></td>
 <td align="right"><b>1,192</b></td>
-<td align="right">174</td>
+<td align="right">173</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/telerik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/telerik/UI-For-UWP"><b>telerik/UI-For-UWP</b></a> <sub>archived</sub><br><sub>Telerik UI for Universal Windows Platform (UWP) is no longer supported.</sub></td>
-<td align="right"><b>1,138</b></td>
+<td align="right"><b>1,137</b></td>
 <td align="right">225</td>
 <td>C#</td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/Deep-Learning-For-Hackers"><b>curiousily/Deep-Learning-For-Hackers</b></a><br><sub>Machine Learning tutorials with TensorFlow 2 and Keras in Python (Jupyter notebooks included) - (LSTMs, Hyperameter tun…</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,081</b></td>
 <td align="right">430</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -522,14 +522,14 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/Whimfoome.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Whimfoome/godot-FirstPersonStarter"><b>Whimfoome/godot-FirstPersonStarter</b></a><br><sub>FPS (First Person Shooter) controller template for Godot 4 to give starter content for a new or already existing projec…</sub></td>
-<td align="right"><b>1,045</b></td>
+<td align="right"><b>1,046</b></td>
 <td align="right">66</td>
 <td>GDScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/ivandokov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivandokov/phockup"><b>ivandokov/phockup</b></a><br><sub>Media sorting tool to organize photos and videos from your camera in folders by year, month and day.</sub></td>
-<td align="right"><b>1,017</b></td>
+<td align="right"><b>1,016</b></td>
 <td align="right">111</td>
 <td>Python</td>
 </tr>
@@ -537,14 +537,14 @@
 <td align="right">74</td>
 <td><img src="https://github.com/itay-grudev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itay-grudev/SingleApplication"><b>itay-grudev/SingleApplication</b></a><br><sub>Replacement of QtSingleApplication for Qt 5 and Qt 6 with support for inter-instance communication.</sub></td>
 <td align="right"><b>1,012</b></td>
-<td align="right">246</td>
+<td align="right">247</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/PactInteractive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PactInteractive/image-downloader"><b>PactInteractive/image-downloader</b></a><br><sub>⬇️ Download images from the web with ease. A browser extension for Google Chrome, Microsoft Edge, Brave, and Firefox.</sub></td>
-<td align="right"><b>1,004</b></td>
-<td align="right">323</td>
+<td align="right"><b>1,005</b></td>
+<td align="right">324</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -557,23 +557,23 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/dbrizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dbrizov/Unity-WaterBuoyancy"><b>dbrizov/Unity-WaterBuoyancy</b></a><br><sub>Water Buoyancy Simulation for Unity</sub></td>
-<td align="right"><b>967</b></td>
+<td align="right"><b>965</b></td>
 <td align="right">123</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/AI-Bootcamp"><b>curiousily/AI-Bootcamp</b></a><br><sub>Self-paced bootcamp on Generative AI. Tutorials on ML fundamentals, Ollama, LLMs, RAGs, LangChain, LangGraph, Fine-tuni…</sub></td>
+<td align="right"><b>960</b></td>
+<td align="right">301</td>
+<td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/HackSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackSoftware/Django-Styleguide-Example"><b>HackSoftware/Django-Styleguide-Example</b></a><br><sub>Repository for example styleguide project</sub></td>
 <td align="right"><b>960</b></td>
 <td align="right">147</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/curiousily.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curiousily/AI-Bootcamp"><b>curiousily/AI-Bootcamp</b></a><br><sub>Self-paced bootcamp on Generative AI. Tutorials on ML fundamentals, Ollama, LLMs, RAGs, LangChain, LangGraph, Fine-tuni…</sub></td>
-<td align="right"><b>959</b></td>
-<td align="right">301</td>
-<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">80</td>

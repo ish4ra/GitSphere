@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 826</sub></a> |
+| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 828</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/rovo89"><img src="https://avatars.githubusercontent.com/u/1573299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rovo89"><b>Robert Vollmer</b></a><br><sub>&#64;rovo89</sub></td>
-<td align="right"><b>8,171</b></td>
+<td align="right"><b>8,172</b></td>
 <td align="right">81</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -796,7 +796,7 @@
 | 162 | [Rom](https://github.com/brillout) <sub>&#64;brillout</sub> | **1,415** | 403 | <sub>Germany, Munich</sub> |
 | 163 | [Kamila Szewczyk](https://github.com/iczelia) <sub>&#64;iczelia</sub> | **1,409** | 80 | <sub>Germany</sub> |
 | 164 | [Mark Paluch](https://github.com/mp911de) <sub>&#64;mp911de</sub> | **1,400** | 108 | <sub>Ostfriesland 🌊🌬️🌞🌧️ Germany</sub> |
-| 165 | [David Heckhoff](https://github.com/davidhckh) <sub>&#64;davidhckh</sub> | **1,391** | 6 | <sub>Germany</sub> |
+| 165 | [David Heckhoff](https://github.com/davidhckh) <sub>&#64;davidhckh</sub> | **1,392** | 6 | <sub>Germany</sub> |
 | 166 | [Travis CI](https://github.com/traviscibot) <sub>&#64;traviscibot</sub> | **1,391** | 0 | <sub>Berlin, Germany</sub> |
 | 167 | [Julien Schmidt](https://github.com/julienschmidt) <sub>&#64;julienschmidt</sub> | **1,387** | 55 | <sub>Cologne, Germany</sub> |
 | 168 | [WESAM OTHMAN](https://github.com/wisamosman) <sub>&#64;wisamosman</sub> | **1,379** | 67 | <sub>Germany</sub> |
@@ -945,7 +945,7 @@
 | 303 | [Henner Zeller](https://github.com/hzeller) <sub>&#64;hzeller</sub> | **885** | 217 | <sub>München, Germany</sub> |
 | 304 | [Oleg Isonen](https://github.com/kof) <sub>&#64;kof</sub> | **885** | 113 | <sub>Germany, Berlin</sub> |
 | 305 | [Oleg Abrazhaev](https://github.com/seyfer) <sub>&#64;seyfer</sub> | **883** | 132 | <sub>Berlin, Germany</sub> |
-| 306 | [Pascal Welsch](https://github.com/passsy) <sub>&#64;passsy</sub> | **883** | 90 | <sub>Cologne</sub> |
+| 306 | [Pascal Welsch](https://github.com/passsy) <sub>&#64;passsy</sub> | **882** | 90 | <sub>Cologne</sub> |
 | 307 | [Hendrik Kleinwaechter](https://github.com/hendricius) <sub>&#64;hendricius</sub> | **881** | 105 | <sub>Hamburg, Germany</sub> |
 | 308 | [Jan Karger ツ ☀](https://github.com/punker76) <sub>&#64;punker76</sub> | **880** | 837 | <sub>Aachen (Germany)</sub> |
 | 309 | [Krille-chan](https://github.com/krille-chan) <sub>&#64;krille-chan</sub> | **878** | 60 | <sub>Germany, NRW</sub> |
@@ -1244,8 +1244,8 @@
 | 594 | [aap](https://github.com/aap) <sub>&#64;aap</sub> | **525** | 68 | <sub>Berlin</sub> |
 | 595 | [Soner](https://github.com/shyim) <sub>&#64;shyim</sub> | **524** | 356 | <sub>Germany</sub> |
 | 596 | [Nuh Koca](https://github.com/nuhkoca) <sub>&#64;nuhkoca</sub> | **524** | 132 | <sub>Berlin, Germany</sub> |
-| 597 | [Frank Bültge](https://github.com/bueltge) <sub>&#64;bueltge</sub> | **523** | 102 | <sub>Earth, Europe, Germany, Jena, S…</sub> |
-| 598 | [Reini Urban](https://github.com/rurban) <sub>&#64;rurban</sub> | **522** | 455 | <sub>Dresden, Germany</sub> |
+| 597 | [Reini Urban](https://github.com/rurban) <sub>&#64;rurban</sub> | **523** | 455 | <sub>Dresden, Germany</sub> |
+| 598 | [Frank Bültge](https://github.com/bueltge) <sub>&#64;bueltge</sub> | **523** | 102 | <sub>Earth, Europe, Germany, Jena, S…</sub> |
 | 599 | [Daniel Kleine](https://github.com/d-kleine) <sub>&#64;d-kleine</sub> | **522** | 25 | <sub>Berlin, Germany</sub> |
 | 600 | [Tobias Pfeiffer](https://github.com/PragTob) <sub>&#64;PragTob</sub> | **520** | 235 | <sub>Berlin</sub> |
 | 601 | [Florian Rappl](https://github.com/FlorianRappl) <sub>&#64;FlorianRappl</sub> | **520** | 138 | <sub>Munich, Germany</sub> |
