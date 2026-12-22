@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../turkiye.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
+| <a href="../turkiye.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 681</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -785,7 +785,7 @@
 | 151 | [𝐒𝐭𝐲𝐱HQ](https://github.com/raxwqx) <sub>&#64;raxwqx</sub> | **604** | 21 | <sub>Türkiye</sub> |
 | 152 | [Berat Erol ÇELİK](https://github.com/BerattCelikk) <sub>&#64;BerattCelikk</sub> | **597** | 123 | <sub>Istanbul, Turkey</sub> |
 | 153 | [Hercules](https://github.com/HerculesNode) <sub>&#64;HerculesNode</sub> | **597** | 63 | <sub>İstanbul</sub> |
-| 154 | [Gökay Aydoğan](https://github.com/gokayfem) <sub>&#64;gokayfem</sub> | **591** | 116 | <sub>Turkey</sub> |
+| 154 | [Gökay Aydoğan](https://github.com/gokayfem) <sub>&#64;gokayfem</sub> | **592** | 116 | <sub>Turkey</sub> |
 | 155 | [Seyhun Akyürek](https://github.com/seyhunak) <sub>&#64;seyhunak</sub> | **589** | 76 | <sub>Turkiye</sub> |
 | 156 | [Sumeyra Duran](https://github.com/smyrduran3535) <sub>&#64;smyrduran3535</sub> | **588** | 24 | <sub>Turkey</sub> |
 | 157 | [İbrahim Furkan Sarkım](https://github.com/dribrahimfurkansarkim) <sub>&#64;dribrahimfurkansarkim</sub> | **586** | 41 | <sub>Turkiye</sub> |
@@ -1051,9 +1051,9 @@
 | 409 | [Musa Yiğit Yayla](https://github.com/Musa-Yigit-Yayla) <sub>&#64;Musa-Yigit-Yayla</sub> | **302** | 27 | <sub>Turkey</sub> |
 | 410 | [Halil Enes](https://github.com/halilenesozdemir) <sub>&#64;halilenesozdemir</sub> | **301** | 25 | <sub>Ankara</sub> |
 | 411 | [Ertunga Yusuf OCAK](https://github.com/ErtungaYusuf) <sub>&#64;ErtungaYusuf</sub> | **300** | 22 | <sub>İstanbul</sub> |
-| 412 | [Burak](https://github.com/brkckr) <sub>&#64;brkckr</sub> | **299** | 14 | <sub>Istanbul, Turkey</sub> |
-| 413 | [Ali Osman](https://github.com/aliosmandev) <sub>&#64;aliosmandev</sub> | **298** | 38 | <sub>İstanbul / Turkey</sub> |
-| 414 | [Beyza Nur Keskin](https://github.com/BeyzaNurKeskinn) <sub>&#64;BeyzaNurKeskinn</sub> | **298** | 21 | <sub>Gebze, Kocaeli</sub> |
+| 412 | [Ali Osman](https://github.com/aliosmandev) <sub>&#64;aliosmandev</sub> | **298** | 38 | <sub>İstanbul / Turkey</sub> |
+| 413 | [Beyza Nur Keskin](https://github.com/BeyzaNurKeskinn) <sub>&#64;BeyzaNurKeskinn</sub> | **298** | 21 | <sub>Gebze, Kocaeli</sub> |
+| 414 | [Burak](https://github.com/brkckr) <sub>&#64;brkckr</sub> | **298** | 14 | <sub>Istanbul, Turkey</sub> |
 | 415 | [Veri Bilimi Okulu](https://github.com/veribilimiokulu) <sub>&#64;veribilimiokulu</sub> | **298** | 6 | <sub>İstanbul</sub> |
 | 416 | [Saba ÜRGÜP](https://github.com/SabaUrgup) <sub>&#64;SabaUrgup</sub> | **297** | 22 | <sub>Turkey</sub> |
 | 417 | [Hasan Aydoğdu](https://github.com/hsnaydd) <sub>&#64;hsnaydd</sub> | **297** | 13 | <sub>Aydın, Turkey</sub> |
@@ -1379,13 +1379,13 @@
 | 729 | [Zehra](https://github.com/zehrocknroll) <sub>&#64;zehrocknroll</sub> | **208** | 20 | <sub>İstanbul</sub> |
 | 730 | [Mustafa Ali Çetinkaya](https://github.com/MustafaAliCetinkaya) <sub>&#64;MustafaAliCetinkaya</sub> | **208** | 11 | <sub>Ankara</sub> |
 | 731 | [Erdinç Uzun](https://github.com/erdincuzun) <sub>&#64;erdincuzun</sub> | **207** | 21 | <sub>Turkey</sub> |
-| 732 | [Taha İPEK](https://github.com/tahaipek) <sub>&#64;tahaipek</sub> | **207** | 12 | <sub>Ankara, Turkey</sub> |
-| 733 | [Mahmut Hüdayi Hançerli](https://github.com/hudayihancerli) <sub>&#64;hudayihancerli</sub> | **207** | 9 | <sub>Gaziantep</sub> |
-| 734 | [M.Furkan](https://github.com/muhammedfurkan) <sub>&#64;muhammedfurkan</sub> | **206** | 294 | <sub>Kahramanmaraş, Turkey</sub> |
-| 735 | [RedKit ❄️](https://github.com/Skips1) <sub>&#64;Skips1</sub> | **206** | 274 | <sub>Turkey</sub> |
-| 736 | [Mehmet BACIK](https://github.com/mehmetbacik) <sub>&#64;mehmetbacik</sub> | **206** | 64 | <sub>Istanbul</sub> |
-| 737 | [RAZİYE DOGAN](https://github.com/raziyedogan) <sub>&#64;raziyedogan</sub> | **206** | 29 | <sub>Turkey</sub> |
-| 738 | [Serhat Acar](https://github.com/sserhatacarr) <sub>&#64;sserhatacarr</sub> | **206** | 13 | <sub>Istanbul, Turkey</sub> |
+| 732 | [Mahmut Hüdayi Hançerli](https://github.com/hudayihancerli) <sub>&#64;hudayihancerli</sub> | **207** | 9 | <sub>Gaziantep</sub> |
+| 733 | [M.Furkan](https://github.com/muhammedfurkan) <sub>&#64;muhammedfurkan</sub> | **206** | 294 | <sub>Kahramanmaraş, Turkey</sub> |
+| 734 | [RedKit ❄️](https://github.com/Skips1) <sub>&#64;Skips1</sub> | **206** | 274 | <sub>Turkey</sub> |
+| 735 | [Mehmet BACIK](https://github.com/mehmetbacik) <sub>&#64;mehmetbacik</sub> | **206** | 64 | <sub>Istanbul</sub> |
+| 736 | [RAZİYE DOGAN](https://github.com/raziyedogan) <sub>&#64;raziyedogan</sub> | **206** | 29 | <sub>Turkey</sub> |
+| 737 | [Serhat Acar](https://github.com/sserhatacarr) <sub>&#64;sserhatacarr</sub> | **206** | 13 | <sub>Istanbul, Turkey</sub> |
+| 738 | [Taha İPEK](https://github.com/tahaipek) <sub>&#64;tahaipek</sub> | **206** | 12 | <sub>Ankara, Turkey</sub> |
 | 739 | [Hüseyin ERİKCİ](https://github.com/huseyinerikci) <sub>&#64;huseyinerikci</sub> | **205** | 64 | <sub>Turkey</sub> |
 | 740 | [Mehmet Erim](https://github.com/mehmet-erim) <sub>&#64;mehmet-erim</sub> | **205** | 43 | <sub>Bursa / Turkey</sub> |
 | 741 | [Ateş](https://github.com/devmehmetates) <sub>&#64;devmehmetates</sub> | **205** | 32 | <sub>İstanbul</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,242 attributed developers are tracked; the cutoff is 167 followers.
+- Organizations are excluded. 2,246 attributed developers are tracked; the cutoff is 167 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

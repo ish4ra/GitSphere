@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/IzzyMuni"><img src="https://avatars.githubusercontent.com/u/205698761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IzzyMuni"><b>Izzy Muni</b></a><br><sub>&#64;IzzyMuni</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">8</td>
-<td><sub>Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/jonathan-aru45"><img src="https://avatars.githubusercontent.com/u/115216381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonathan-aru45"><b>Jonathan Aru</b></a><br><sub>&#64;jonathan-aru45</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Mckenzie-GENZIE"><img src="https://avatars.githubusercontent.com/u/208890137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mckenzie-GENZIE"><b>Mckenzie GENZIE</b></a><br><sub>&#64;Mckenzie-GENZIE</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">7</td>
 <td><sub>Lae Morobe Province</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/lronald"><img src="https://avatars.githubusercontent.com/u/12437918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lronald"><b>Louis Ronald</b></a><br><sub>&#64;lronald</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Port Moresby</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/tuwokHowardii"><img src="https://avatars.githubusercontent.com/u/34435371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuwokHowardii"><b>Howard Numan</b></a><br><sub>&#64;tuwokHowardii</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">6</td>
+<td><sub>Papua New Guinea</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,22 +732,22 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Howard Numan](https://github.com/tuwokHowardii) <sub>&#64;tuwokHowardii</sub> | **2** | 6 | <sub>Papua New Guinea</sub> |
-| 102 | [Casper N&#39;drih](https://github.com/casndrih) <sub>&#64;casndrih</sub> | **2** | 5 | <sub>Papua New Guinea</sub> |
-| 103 | [Randall Paiva](https://github.com/randallpaiva) <sub>&#64;randallpaiva</sub> | **2** | 5 | <sub>Port Moresby, N.C.D, Papua New…</sub> |
-| 104 | [Reynolds Lyakisa](https://github.com/reynoldslyakisa) <sub>&#64;reynoldslyakisa</sub> | **2** | 5 | <sub>Papua New Guinea</sub> |
-| 105 | [solsar](https://github.com/solsar2019) <sub>&#64;solsar2019</sub> | **2** | 5 | <sub>Papua New Guinea</sub> |
-| 106 | [dnjora](https://github.com/dnjora) <sub>&#64;dnjora</sub> | **2** | 4 | <sub>Kundiawa,Papua New Guinea</sub> |
-| 107 | [MECK MALIDONG](https://github.com/meckm2021) <sub>&#64;meckm2021</sub> | **2** | 4 | <sub>Papua New Guinea - Port Moresby</sub> |
-| 108 | [Melky Warinak](https://github.com/myitsolutionspg) <sub>&#64;myitsolutionspg</sub> | **2** | 4 | <sub>Port Moresby</sub> |
-| 109 | [Valentine Cherake](https://github.com/valentinesmaven) <sub>&#64;valentinesmaven</sub> | **2** | 4 | <sub>Port Moresby, PNG</sub> |
-| 110 | [Amista Hawaiki](https://github.com/AMISTAHAWAIKI) <sub>&#64;AMISTAHAWAIKI</sub> | **2** | 3 | <sub>Port Moresby, Papua New Guinea</sub> |
-| 111 | [Jonathan Patel](https://github.com/cybertais) <sub>&#64;cybertais</sub> | **2** | 3 | <sub>Papua New Guinea</sub> |
-| 112 | [Eugene Pande](https://github.com/eugene-pande) <sub>&#64;eugene-pande</sub> | **2** | 3 | <sub>Port Moresby, Papua New Guinea</sub> |
-| 113 | [Kkay](https://github.com/karonama-zz) <sub>&#64;karonama-zz</sub> | **2** | 3 | <sub>Papua New Guinea</sub> |
-| 114 | [Nia Vasii](https://github.com/niavasii) <sub>&#64;niavasii</sub> | **2** | 3 | <sub>DWU, Madang Province, Papua New…</sub> |
-| 115 | [Sandra N Ralai](https://github.com/SandraRalai) <sub>&#64;SandraRalai</sub> | **2** | 3 | <sub>Port Moresby, PNG</sub> |
-| 116 | [Jonathan Toliman](https://github.com/1217jonah) <sub>&#64;1217jonah</sub> | **2** | 2 | <sub>Port moresby</sub> |
+| 101 | [Casper N&#39;drih](https://github.com/casndrih) <sub>&#64;casndrih</sub> | **2** | 5 | <sub>Papua New Guinea</sub> |
+| 102 | [Randall Paiva](https://github.com/randallpaiva) <sub>&#64;randallpaiva</sub> | **2** | 5 | <sub>Port Moresby, N.C.D, Papua New…</sub> |
+| 103 | [Reynolds Lyakisa](https://github.com/reynoldslyakisa) <sub>&#64;reynoldslyakisa</sub> | **2** | 5 | <sub>Papua New Guinea</sub> |
+| 104 | [solsar](https://github.com/solsar2019) <sub>&#64;solsar2019</sub> | **2** | 5 | <sub>Papua New Guinea</sub> |
+| 105 | [dnjora](https://github.com/dnjora) <sub>&#64;dnjora</sub> | **2** | 4 | <sub>Kundiawa,Papua New Guinea</sub> |
+| 106 | [MECK MALIDONG](https://github.com/meckm2021) <sub>&#64;meckm2021</sub> | **2** | 4 | <sub>Papua New Guinea - Port Moresby</sub> |
+| 107 | [Melky Warinak](https://github.com/myitsolutionspg) <sub>&#64;myitsolutionspg</sub> | **2** | 4 | <sub>Port Moresby</sub> |
+| 108 | [Valentine Cherake](https://github.com/valentinesmaven) <sub>&#64;valentinesmaven</sub> | **2** | 4 | <sub>Port Moresby, PNG</sub> |
+| 109 | [Amista Hawaiki](https://github.com/AMISTAHAWAIKI) <sub>&#64;AMISTAHAWAIKI</sub> | **2** | 3 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 110 | [Jonathan Patel](https://github.com/cybertais) <sub>&#64;cybertais</sub> | **2** | 3 | <sub>Papua New Guinea</sub> |
+| 111 | [Eugene Pande](https://github.com/eugene-pande) <sub>&#64;eugene-pande</sub> | **2** | 3 | <sub>Port Moresby, Papua New Guinea</sub> |
+| 112 | [Kkay](https://github.com/karonama-zz) <sub>&#64;karonama-zz</sub> | **2** | 3 | <sub>Papua New Guinea</sub> |
+| 113 | [Nia Vasii](https://github.com/niavasii) <sub>&#64;niavasii</sub> | **2** | 3 | <sub>DWU, Madang Province, Papua New…</sub> |
+| 114 | [Sandra N Ralai](https://github.com/SandraRalai) <sub>&#64;SandraRalai</sub> | **2** | 3 | <sub>Port Moresby, PNG</sub> |
+| 115 | [Jonathan Toliman](https://github.com/1217jonah) <sub>&#64;1217jonah</sub> | **2** | 2 | <sub>Port moresby</sub> |
+| 116 | [Ishmael Vaii](https://github.com/ishmaelvaii) <sub>&#64;ishmaelvaii</sub> | **2** | 2 | <sub>Papua New Guinea</sub> |
 | 117 | [Gabriel Jambert](https://github.com/riel712) <sub>&#64;riel712</sub> | **2** | 2 | <sub>Port Moresby, Papua New Guinea</sub> |
 | 118 | [Abigail LAPE](https://github.com/Abigaillape) <sub>&#64;Abigaillape</sub> | **2** | 1 | <sub>Papua New Guinea</sub> |
 | 119 | [Alefay Kombil](https://github.com/alefay-SM) <sub>&#64;alefay-SM</sub> | **2** | 1 | <sub>Port Moresby</sub> |

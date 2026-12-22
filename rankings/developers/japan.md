@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,126</b></td>
+<td align="right"><b>41,169</b></td>
 <td align="right">390</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/privatenumber"><img src="https://avatars.githubusercontent.com/u/1075694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/privatenumber"><b>Hiroki Osame</b></a><br><sub>&#64;privatenumber</sub></td>
-<td align="right"><b>3,996</b></td>
+<td align="right"><b>3,997</b></td>
 <td align="right">164</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/AkihiroSuda"><img src="https://avatars.githubusercontent.com/u/9248427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkihiroSuda"><b>Akihiro Suda</b></a><br><sub>&#64;AkihiroSuda</sub></td>
-<td align="right"><b>1,805</b></td>
+<td align="right"><b>1,804</b></td>
 <td align="right">333</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -990,8 +990,8 @@
 | 348 | [Re&#42;Index. (ot&#95;inc)](https://github.com/reindex-ot) <sub>&#64;reindex-ot</sub> | **538** | 476 | <sub>Ibaraki-ken, Japan</sub> |
 | 349 | [Hiroshiba](https://github.com/Hiroshiba) <sub>&#64;Hiroshiba</sub> | **536** | 210 | <sub>Japan</sub> |
 | 350 | [Edgar Simo-Serra](https://github.com/bobbens) <sub>&#64;bobbens</sub> | **536** | 81 | <sub>Japan</sub> |
-| 351 | [sheepla](https://github.com/sheepla) <sub>&#64;sheepla</sub> | **529** | 125 | <sub>Japan</sub> |
-| 352 | [Ryuichi Ueda](https://github.com/ryuichiueda) <sub>&#64;ryuichiueda</sub> | **528** | 282 | <sub>Narashino, Chiba</sub> |
+| 351 | [Ryuichi Ueda](https://github.com/ryuichiueda) <sub>&#64;ryuichiueda</sub> | **529** | 282 | <sub>Narashino, Chiba</sub> |
+| 352 | [sheepla](https://github.com/sheepla) <sub>&#64;sheepla</sub> | **529** | 125 | <sub>Japan</sub> |
 | 353 | [Masafumi Oyamada](https://github.com/mooz) <sub>&#64;mooz</sub> | **527** | 73 | <sub>Japan</sub> |
 | 354 | [shuirong](https://github.com/shuiRong) <sub>&#64;shuiRong</sub> | **527** | 55 | <sub>Tokyo, Japan</sub> |
 | 355 | [grace2riku](https://github.com/grace2riku) <sub>&#64;grace2riku</sub> | **525** | 158 | <sub>Tokyo, Japan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,464 attributed developers are tracked; the cutoff is 230 followers.
+- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 230 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

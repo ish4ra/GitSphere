@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 674</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 678</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ruanyf"><img src="https://avatars.githubusercontent.com/u/905434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruanyf"><b>Ruan YiFeng</b></a><br><sub>&#64;ruanyf</sub></td>
-<td align="right"><b>88,245</b></td>
+<td align="right"><b>88,244</b></td>
 <td align="right">79</td>
 <td><sub>Shanghai, China</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/peng-zhihui"><img src="https://avatars.githubusercontent.com/u/12994887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peng-zhihui"><b>稚晖</b></a><br><sub>&#64;peng-zhihui</sub></td>
-<td align="right"><b>87,857</b></td>
+<td align="right"><b>87,856</b></td>
 <td align="right">61</td>
 <td><sub>Shanghai</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac</sub></td>
-<td align="right"><b>17,298</b></td>
+<td align="right"><b>17,297</b></td>
 <td align="right">460</td>
 <td><sub>Tianjin, China</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/RubyLouvre"><img src="https://avatars.githubusercontent.com/u/190846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RubyLouvre"><b>司徒正美</b></a><br><sub>&#64;RubyLouvre</sub></td>
-<td align="right"><b>14,724</b></td>
+<td align="right"><b>14,723</b></td>
 <td align="right">129</td>
 <td><sub>China</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/haoel"><img src="https://avatars.githubusercontent.com/u/1014558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haoel"><b>Hao Chen</b></a><br><sub>&#64;haoel</sub></td>
-<td align="right"><b>12,714</b></td>
+<td align="right"><b>12,713</b></td>
 <td align="right">24</td>
 <td><sub>Beijing</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/i5ting"><img src="https://avatars.githubusercontent.com/u/3118295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i5ting"><b>狼叔</b></a><br><sub>&#64;i5ting</sub></td>
-<td align="right"><b>9,208</b></td>
+<td align="right"><b>9,207</b></td>
 <td align="right">918</td>
 <td><sub>china beijing</sub></td>
 </tr>
@@ -1107,9 +1107,9 @@
 | 465 | [lessfish](https://github.com/lessfish) <sub>&#64;lessfish</sub> | **1,479** | 7 | <sub>Hangzhou</sub> |
 | 466 | [Ziqi Fan](https://github.com/fan-ziqi) <sub>&#64;fan-ziqi</sub> | **1,473** | 86 | <sub>Shenzhen</sub> |
 | 467 | [zhisheng](https://github.com/zhisheng17) <sub>&#64;zhisheng17</sub> | **1,471** | 28 | <sub>hangzhou China</sub> |
-| 468 | [safe6](https://github.com/safe6Sec) <sub>&#64;safe6Sec</sub> | **1,468** | 123 | <sub>kunming,China</sub> |
-| 469 | [Crifan Li](https://github.com/crifan) <sub>&#64;crifan</sub> | **1,467** | 289 | <sub>Suzhou, China</sub> |
-| 470 | [t8y2](https://github.com/t8y2) <sub>&#64;t8y2</sub> | **1,466** | 60 | <sub>China</sub> |
+| 468 | [t8y2](https://github.com/t8y2) <sub>&#64;t8y2</sub> | **1,469** | 60 | <sub>China</sub> |
+| 469 | [safe6](https://github.com/safe6Sec) <sub>&#64;safe6Sec</sub> | **1,468** | 123 | <sub>kunming,China</sub> |
+| 470 | [Crifan Li](https://github.com/crifan) <sub>&#64;crifan</sub> | **1,467** | 289 | <sub>Suzhou, China</sub> |
 | 471 | [orvice](https://github.com/orvice) <sub>&#64;orvice</sub> | **1,464** | 188 | <sub>Shenzhen</sub> |
 | 472 | [hackerxu](https://github.com/taizilongxu) <sub>&#64;taizilongxu</sub> | **1,464** | 70 | <sub>Beijing</sub> |
 | 473 | [Ethan](https://github.com/ethan-li-coding) <sub>&#64;ethan-li-coding</sub> | **1,459** | 18 | <sub>Wuhan, China</sub> |

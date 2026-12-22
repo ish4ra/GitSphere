@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
+| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 762</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/developedbyed"><img src="https://avatars.githubusercontent.com/u/31110235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developedbyed"><b>Simo Edwin</b></a><br><sub>&#64;developedbyed</sub></td>
-<td align="right"><b>20,590</b></td>
+<td align="right"><b>20,589</b></td>
 <td align="right">22</td>
 <td><sub>Scotland</sub></td>
 </tr>
@@ -739,7 +739,7 @@
 | 105 | [Kornel](https://github.com/kornelski) <sub>&#64;kornelski</sub> | **2,208** | 401 | <sub>United Kingdom</sub> |
 | 106 | [Simon Lightfoot](https://github.com/slightfoot) <sub>&#64;slightfoot</sub> | **2,206** | 102 | <sub>London, UK</sub> |
 | 107 | [Sefik Ilkin Serengil](https://github.com/serengil) <sub>&#64;serengil</sub> | **2,191** | 37 | <sub>London</sub> |
-| 108 | [Marc Gravell](https://github.com/mgravell) <sub>&#64;mgravell</sub> | **2,171** | 84 | <sub>UK</sub> |
+| 108 | [Marc Gravell](https://github.com/mgravell) <sub>&#64;mgravell</sub> | **2,170** | 84 | <sub>UK</sub> |
 | 109 | [Robin Cole](https://github.com/robmarkcole) <sub>&#64;robmarkcole</sub> | **2,129** | 137 | <sub>London, UK</sub> |
 | 110 | [Oliver](https://github.com/whitakeroliver) <sub>&#64;whitakeroliver</sub> | **2,105** | 78 | <sub>Manchester, United Kingdom</sub> |
 | 111 | [Praveen Kumar Purushothaman](https://github.com/praveenscience) <sub>&#64;praveenscience</sub> | **2,101** | 664 | <sub>London, England, United Kingdom</sub> |
@@ -841,7 +841,7 @@
 | 207 | [Chris Sainty](https://github.com/chrissainty) <sub>&#64;chrissainty</sub> | **1,387** | 73 | <sub>United Kingdom</sub> |
 | 208 | [Joshua Barretto](https://github.com/zesterer) <sub>&#64;zesterer</sub> | **1,385** | 165 | <sub>Bristol, UK</sub> |
 | 209 | [云微](https://github.com/yunwei37) <sub>&#64;yunwei37</sub> | **1,382** | 193 | <sub>London</sub> |
-| 210 | [sadra soleimani](https://github.com/sadrax4) <sub>&#64;sadrax4</sub> | **1,381** | 27 | <sub>United Kingdom</sub> |
+| 210 | [sadra soleimani](https://github.com/sadrax4) <sub>&#64;sadrax4</sub> | **1,382** | 27 | <sub>United Kingdom</sub> |
 | 211 | [Jack Franklin](https://github.com/jackfranklin) <sub>&#64;jackfranklin</sub> | **1,374** | 328 | <sub>London</sub> |
 | 212 | [Dmitry Ulyanov](https://github.com/DmitryUlyanov) <sub>&#64;DmitryUlyanov</sub> | **1,370** | 70 | <sub>London</sub> |
 | 213 | [Drew Neil](https://github.com/nelstrom) <sub>&#64;nelstrom</sub> | **1,367** | 126 | <sub>London, UK</sub> |
@@ -1072,7 +1072,7 @@
 | 430 | [Liam McLoughlin](https://github.com/Hexxeh) <sub>&#64;Hexxeh</sub> | **775** | 41 | <sub>United Kingdom</sub> |
 | 431 | [Stephen Colebourne](https://github.com/jodastephen) <sub>&#64;jodastephen</sub> | **775** | 36 | <sub>London, UK</sub> |
 | 432 | [Don Turner](https://github.com/dturner) <sub>&#64;dturner</sub> | **774** | 98 | <sub>London</sub> |
-| 433 | [Yi-Wen LIN](https://github.com/yiwenl) <sub>&#64;yiwenl</sub> | **771** | 94 | <sub>London, United Kingdom</sub> |
+| 433 | [Yi-Wen LIN](https://github.com/yiwenl) <sub>&#64;yiwenl</sub> | **770** | 94 | <sub>London, United Kingdom</sub> |
 | 434 | [Roger Peppe](https://github.com/rogpeppe) <sub>&#64;rogpeppe</sub> | **764** | 75 | <sub>Newcastle upon Tyne, UK</sub> |
 | 435 | [Darren Burns](https://github.com/darrenburns) <sub>&#64;darrenburns</sub> | **763** | 52 | <sub>Edinburgh, Scotland</sub> |
 | 436 | [pizzaboxer](https://github.com/pizzaboxer) <sub>&#64;pizzaboxer</sub> | **763** | 18 | <sub>United Kingdom</sub> |
@@ -1441,17 +1441,17 @@
 | 783 | [Ash Wolf](https://github.com/Treeki) <sub>&#64;Treeki</sub> | **474** | 58 | <sub>Glasgow, Scotland</sub> |
 | 784 | [Bruno Gavranović](https://github.com/bgavran) <sub>&#64;bgavran</sub> | **474** | 30 | <sub>London, United Kingdom</sub> |
 | 785 | [John Aslanides](https://github.com/aslanides) <sub>&#64;aslanides</sub> | **473** | 21 | <sub>London</sub> |
-| 786 | [Nerdy Rodent](https://github.com/nerdyrodent) <sub>&#64;nerdyrodent</sub> | **473** | 16 | <sub>UK</sub> |
-| 787 | [Engen](https://github.com/enggen) <sub>&#64;enggen</sub> | **472** | 324 | <sub>London, UK</sub> |
-| 788 | [Sam Pfeiffer](https://github.com/awesomebytes) <sub>&#64;awesomebytes</sub> | **472** | 320 | <sub>London</sub> |
-| 789 | [Andy Shora](https://github.com/andyshora) <sub>&#64;andyshora</sub> | **472** | 101 | <sub>London, UK</sub> |
-| 790 | [Richie McIlroy](https://github.com/richiemcilroy) <sub>&#64;richiemcilroy</sub> | **472** | 27 | <sub>Liverpool, United Kingdom</sub> |
+| 786 | [Engen](https://github.com/enggen) <sub>&#64;enggen</sub> | **472** | 324 | <sub>London, UK</sub> |
+| 787 | [Sam Pfeiffer](https://github.com/awesomebytes) <sub>&#64;awesomebytes</sub> | **472** | 320 | <sub>London</sub> |
+| 788 | [Andy Shora](https://github.com/andyshora) <sub>&#64;andyshora</sub> | **472** | 101 | <sub>London, UK</sub> |
+| 789 | [Richie McIlroy](https://github.com/richiemcilroy) <sub>&#64;richiemcilroy</sub> | **472** | 27 | <sub>Liverpool, United Kingdom</sub> |
+| 790 | [Nerdy Rodent](https://github.com/nerdyrodent) <sub>&#64;nerdyrodent</sub> | **472** | 16 | <sub>UK</sub> |
 | 791 | [ilya-klyuchnikov](https://github.com/ilya-klyuchnikov) <sub>&#64;ilya-klyuchnikov</sub> | **471** | 150 | <sub>London</sub> |
-| 792 | [Johannes Weiss](https://github.com/weissi) <sub>&#64;weissi</sub> | **471** | 86 | <sub>London, UK</sub> |
-| 793 | [Ola Sitarska](https://github.com/olasitarska) <sub>&#64;olasitarska</sub> | **471** | 39 | <sub>London, United Kingdom</sub> |
-| 794 | [Andrey Mokhov](https://github.com/snowleopard) <sub>&#64;snowleopard</sub> | **471** | 28 | <sub>UK</sub> |
-| 795 | [Mike Anderson](https://github.com/mikera) <sub>&#64;mikera</sub> | **470** | 115 | <sub>United Kingdom</sub> |
-| 796 | [Konstantin Lopuhin](https://github.com/lopuhin) <sub>&#64;lopuhin</sub> | **470** | 99 | <sub>UK</sub> |
+| 792 | [Konstantin Lopuhin](https://github.com/lopuhin) <sub>&#64;lopuhin</sub> | **471** | 99 | <sub>UK</sub> |
+| 793 | [Johannes Weiss](https://github.com/weissi) <sub>&#64;weissi</sub> | **471** | 86 | <sub>London, UK</sub> |
+| 794 | [Ola Sitarska](https://github.com/olasitarska) <sub>&#64;olasitarska</sub> | **471** | 39 | <sub>London, United Kingdom</sub> |
+| 795 | [Andrey Mokhov](https://github.com/snowleopard) <sub>&#64;snowleopard</sub> | **471** | 28 | <sub>UK</sub> |
+| 796 | [Mike Anderson](https://github.com/mikera) <sub>&#64;mikera</sub> | **470** | 115 | <sub>United Kingdom</sub> |
 | 797 | [Pavel Odintsov](https://github.com/pavel-odintsov) <sub>&#64;pavel-odintsov</sub> | **470** | 57 | <sub>UK, London</sub> |
 | 798 | [Luca Bertinetto](https://github.com/bertinetto) <sub>&#64;bertinetto</sub> | **470** | 21 | <sub>UK</sub> |
 | 799 | [Jason Kneen](https://github.com/jasonkneen) <sub>&#64;jasonkneen</sub> | **469** | 787 | <sub>Wiltshire, UK</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 386 followers.
+- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 386 followers.
 - **Location discovery:** term 0 of 192 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../switzerland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
+| <a href="../switzerland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1243,71 +1243,71 @@
 | 593 | [Pascal Bach](https://github.com/bachp) <sub>&#64;bachp</sub> | **142** | 180 | <sub>Zürich, Switzerland</sub> |
 | 594 | [Janik](https://github.com/Janik-Haag) <sub>&#64;Janik-Haag</sub> | **142** | 64 | <sub>Zug, Switzerland</sub> |
 | 595 | [BusesCanFly](https://github.com/BusesCanFly) <sub>&#64;BusesCanFly</sub> | **142** | 16 | <sub>root&#64;</sub> |
-| 596 | [Nicolas Gregori](https://github.com/nikgreg99) <sub>&#64;nikgreg99</sub> | **142** | 9 | <sub>Lugano</sub> |
-| 597 | [Bryan Honof](https://github.com/bryanhonof) <sub>&#64;bryanhonof</sub> | **141** | 133 | <sub>Zurich, Switzerland</sub> |
-| 598 | [Lars Yencken](https://github.com/larsyencken) <sub>&#64;larsyencken</sub> | **141** | 82 | <sub>Geneva, Switzerland</sub> |
-| 599 | [Marco Forgione](https://github.com/forgi86) <sub>&#64;forgi86</sub> | **141** | 61 | <sub>Lugano (CH)</sub> |
-| 600 | [Hans Pabst](https://github.com/hfp) <sub>&#64;hfp</sub> | **141** | 39 | <sub>Switzerland</sub> |
-| 601 | [Thomas Mueller](https://github.com/thomasmueller) <sub>&#64;thomasmueller</sub> | **141** | 34 | <sub>Switzerland</sub> |
-| 602 | [multiOTP](https://github.com/multiOTP) <sub>&#64;multiOTP</sub> | **141** | 18 | <sub>Neuchâtel, Switzerland</sub> |
-| 603 | [Dominik Könitzer](https://github.com/dominikkoenitzer) <sub>&#64;dominikkoenitzer</sub> | **141** | 12 | <sub>Zürich, Switzerland</sub> |
-| 604 | [Andre&#95;601](https://github.com/Andre601) <sub>&#64;Andre601</sub> | **140** | 298 | <sub>Switzerland</sub> |
-| 605 | [Valentin C](https://github.com/Vinetos) <sub>&#64;Vinetos</sub> | **140** | 109 | <sub>Geneva, CH</sub> |
-| 606 | [Francesco Renzi](https://github.com/rentziass) <sub>&#64;rentziass</sub> | **140** | 86 | <sub>Switzerland</sub> |
-| 607 | [Matteo Romanello](https://github.com/mromanello) <sub>&#64;mromanello</sub> | **140** | 73 | <sub>Lausanne (CH)</sub> |
-| 608 | [Jonatan Männchen](https://github.com/maennchen) <sub>&#64;maennchen</sub> | **140** | 70 | <sub>Winterthur - Switzerland</sub> |
-| 609 | [Nikolas Göbel](https://github.com/comnik) <sub>&#64;comnik</sub> | **140** | 42 | <sub>Switzerland</sub> |
-| 610 | [Pascal Luther](https://github.com/lupas) <sub>&#64;lupas</sub> | **140** | 38 | <sub>Zurich, Switzerland</sub> |
-| 611 | [Bernardo Pires](https://github.com/bernardopires) <sub>&#64;bernardopires</sub> | **140** | 9 | <sub>Zurich, Switzerland</sub> |
+| 596 | [Bryan Honof](https://github.com/bryanhonof) <sub>&#64;bryanhonof</sub> | **141** | 133 | <sub>Zurich, Switzerland</sub> |
+| 597 | [Lars Yencken](https://github.com/larsyencken) <sub>&#64;larsyencken</sub> | **141** | 82 | <sub>Geneva, Switzerland</sub> |
+| 598 | [Marco Forgione](https://github.com/forgi86) <sub>&#64;forgi86</sub> | **141** | 61 | <sub>Lugano (CH)</sub> |
+| 599 | [Hans Pabst](https://github.com/hfp) <sub>&#64;hfp</sub> | **141** | 39 | <sub>Switzerland</sub> |
+| 600 | [Thomas Mueller](https://github.com/thomasmueller) <sub>&#64;thomasmueller</sub> | **141** | 34 | <sub>Switzerland</sub> |
+| 601 | [multiOTP](https://github.com/multiOTP) <sub>&#64;multiOTP</sub> | **141** | 18 | <sub>Neuchâtel, Switzerland</sub> |
+| 602 | [Dominik Könitzer](https://github.com/dominikkoenitzer) <sub>&#64;dominikkoenitzer</sub> | **141** | 12 | <sub>Zürich, Switzerland</sub> |
+| 603 | [Andre&#95;601](https://github.com/Andre601) <sub>&#64;Andre601</sub> | **140** | 298 | <sub>Switzerland</sub> |
+| 604 | [Valentin C](https://github.com/Vinetos) <sub>&#64;Vinetos</sub> | **140** | 109 | <sub>Geneva, CH</sub> |
+| 605 | [Francesco Renzi](https://github.com/rentziass) <sub>&#64;rentziass</sub> | **140** | 86 | <sub>Switzerland</sub> |
+| 606 | [Matteo Romanello](https://github.com/mromanello) <sub>&#64;mromanello</sub> | **140** | 73 | <sub>Lausanne (CH)</sub> |
+| 607 | [Jonatan Männchen](https://github.com/maennchen) <sub>&#64;maennchen</sub> | **140** | 70 | <sub>Winterthur - Switzerland</sub> |
+| 608 | [Nikolas Göbel](https://github.com/comnik) <sub>&#64;comnik</sub> | **140** | 43 | <sub>Switzerland</sub> |
+| 609 | [Pascal Luther](https://github.com/lupas) <sub>&#64;lupas</sub> | **140** | 38 | <sub>Zurich, Switzerland</sub> |
+| 610 | [Bernardo Pires](https://github.com/bernardopires) <sub>&#64;bernardopires</sub> | **140** | 9 | <sub>Zurich, Switzerland</sub> |
+| 611 | [Nicolas Gregori](https://github.com/nikgreg99) <sub>&#64;nikgreg99</sub> | **140** | 9 | <sub>Lugano</sub> |
 | 612 | [Philip Whitfield](https://github.com/underdoeg) <sub>&#64;underdoeg</sub> | **139** | 125 | <sub>Basel, Switzerland</sub> |
 | 613 | [Mauro Bieg](https://github.com/mb21) <sub>&#64;mb21</sub> | **139** | 78 | <sub>Zürich, Switzerland</sub> |
 | 614 | [Jesse van den Kieboom](https://github.com/jessevdk) <sub>&#64;jessevdk</sub> | **139** | 35 | <sub>Lausanne</sub> |
 | 615 | [Noraa Junker](https://github.com/noraa-junker) <sub>&#64;noraa-junker</sub> | **139** | 18 | <sub>Switzerland</sub> |
-| 616 | [Lars Holm Nielsen](https://github.com/lnielsen) <sub>&#64;lnielsen</sub> | **138** | 241 | <sub>Geneva, Switzerland</sub> |
-| 617 | [Florian Rathgeber](https://github.com/kynan) <sub>&#64;kynan</sub> | **138** | 143 | <sub>Zurich area, Switzerland</sub> |
-| 618 | [Andrew Hankinson](https://github.com/ahankinson) <sub>&#64;ahankinson</sub> | **138** | 95 | <sub>Basel, Switzerland</sub> |
-| 619 | [Zihan Zhu](https://github.com/Zzh2000) <sub>&#64;Zzh2000</sub> | **138** | 9 | <sub>Zurich, Switzerland</sub> |
-| 620 | [alex](https://github.com/octralex) <sub>&#64;octralex</sub> | **138** | 5 | <sub>zug, switzerland</sub> |
-| 621 | [Ludovic Räss](https://github.com/luraess) <sub>&#64;luraess</sub> | **137** | 51 | <sub>Lausanne, Switzerland</sub> |
-| 622 | [Yiming Wang](https://github.com/19reborn) <sub>&#64;19reborn</sub> | **137** | 25 | <sub>Zurich, Switzerland</sub> |
-| 623 | [Matthias Kovatsch](https://github.com/mkovatsc) <sub>&#64;mkovatsc</sub> | **137** | 23 | <sub>Zug, Switzerland</sub> |
-| 624 | [Tobias Fischer](https://github.com/tobiasfshr) <sub>&#64;tobiasfshr</sub> | **137** | 11 | <sub>Zurich, Switzerland</sub> |
-| 625 | [Francesco Abbate](https://github.com/franko) <sub>&#64;franko</sub> | **136** | 79 | <sub>Bienne, Switzerland</sub> |
-| 626 | [Lena Fuhrimann](https://github.com/cloudlena) <sub>&#64;cloudlena</sub> | **136** | 42 | <sub>Bern, Switzerland</sub> |
-| 627 | [Christian Humer](https://github.com/chumer) <sub>&#64;chumer</sub> | **136** | 25 | <sub>Zürich Switzerland</sub> |
-| 628 | [Jingcheng Chen](https://github.com/jingcheng-chen) <sub>&#64;jingcheng-chen</sub> | **136** | 22 | <sub>Zurich, Switzerland</sub> |
-| 629 | [Corsin Camichel](https://github.com/cocaman) <sub>&#64;cocaman</sub> | **135** | 103 | <sub>Switzerland</sub> |
-| 630 | [Vlad Ureche](https://github.com/VladUreche) <sub>&#64;VladUreche</sub> | **135** | 46 | <sub>Zurich, Switzerland</sub> |
-| 631 | [Douglas Simon](https://github.com/dougxc) <sub>&#64;dougxc</sub> | **135** | 28 | <sub>Zurich, Switzerland</sub> |
-| 632 | [Katarina Sheremet](https://github.com/ksheremet) <sub>&#64;ksheremet</sub> | **135** | 28 | <sub>Zürich, Switzerland</sub> |
-| 633 | [Vincent Dörig](https://github.com/vincentdoerig) <sub>&#64;vincentdoerig</sub> | **135** | 28 | <sub>Zürich, Switzerland</sub> |
-| 634 | [Batiste Bieler](https://github.com/batiste) <sub>&#64;batiste</sub> | **134** | 93 | <sub>Lausanne, Switzerland</sub> |
-| 635 | [Kevin Dubois](https://github.com/kdubois) <sub>&#64;kdubois</sub> | **134** | 85 | <sub>Valais, Switzerland</sub> |
-| 636 | [Orjan Ameye](https://github.com/oameye) <sub>&#64;oameye</sub> | **134** | 78 | <sub>Zwitserland</sub> |
-| 637 | [Armin Braun](https://github.com/original-brownbear) <sub>&#64;original-brownbear</sub> | **134** | 64 | <sub>Schwyz, Switzerland</sub> |
-| 638 | [Martyna Plomecka](https://github.com/MartynaPlomecka) <sub>&#64;MartynaPlomecka</sub> | **134** | 31 | <sub>Zurich, Switzerland &lt;3</sub> |
-| 639 | [Andrew Ashikhmin](https://github.com/yperbasis) <sub>&#64;yperbasis</sub> | **134** | 23 | <sub>Basel, Switzerland</sub> |
-| 640 | [Edoardo Gerosa](https://github.com/edoardogerosa) <sub>&#64;edoardogerosa</sub> | **134** | 12 | <sub>Switzerland</sub> |
-| 641 | [Dreamcat4](https://github.com/dreamcat4) <sub>&#64;dreamcat4</sub> | **133** | 434 | <sub>switzerland</sub> |
-| 642 | [Dominik Gresch](https://github.com/greschd) <sub>&#64;greschd</sub> | **133** | 77 | <sub>Zurich, Switzerland</sub> |
-| 643 | [Nathanael Bosch](https://github.com/nathanaelbosch) <sub>&#64;nathanaelbosch</sub> | **133** | 57 | <sub>Lausanne, Switzerland</sub> |
-| 644 | [Csordás Róbert](https://github.com/RobertCsordas) <sub>&#64;RobertCsordas</sub> | **133** | 56 | <sub>Switzerland</sub> |
-| 645 | [Ben Ruijl](https://github.com/benruijl) <sub>&#64;benruijl</sub> | **133** | 46 | <sub>Zug, Switzerland</sub> |
-| 646 | [Romain Sacchi](https://github.com/romainsacchi) <sub>&#64;romainsacchi</sub> | **133** | 41 | <sub>Villigen, Switzerland</sub> |
-| 647 | [Fraccaroli Gianmarco](https://github.com/Fraccaman) <sub>&#64;Fraccaman</sub> | **133** | 34 | <sub>Switzerland</sub> |
-| 648 | [David Schweikert](https://github.com/schweikert) <sub>&#64;schweikert</sub> | **133** | 27 | <sub>Zurich, Switzerland</sub> |
-| 649 | [Giuseppe Carleo](https://github.com/gcarleo) <sub>&#64;gcarleo</sub> | **133** | 8 | <sub>Lausanne, Switzerland</sub> |
-| 650 | [François Georgy](https://github.com/francoisgeorgy) <sub>&#64;francoisgeorgy</sub> | **132** | 180 | <sub>Lausanne, Switzerland</sub> |
-| 651 | [Sacha Bron](https://github.com/BinaryBrain) <sub>&#64;BinaryBrain</sub> | **132** | 110 | <sub>Vevey, Switzerland</sub> |
-| 652 | [Morgan :)](https://github.com/davidmorgan) <sub>&#64;davidmorgan</sub> | **132** | 91 | <sub>Switzerland</sub> |
-| 653 | [Bartosz Majsak](https://github.com/bartoszmajsak) <sub>&#64;bartoszmajsak</sub> | **132** | 85 | <sub>Zurich, Switzerland</sub> |
-| 654 | [Patrick Baumgartner](https://github.com/patbaumgartner) <sub>&#64;patbaumgartner</sub> | **132** | 70 | <sub>Switzerland</sub> |
-| 655 | [Joel Barmettler](https://github.com/joelbarmettlerUZH) <sub>&#64;joelbarmettlerUZH</sub> | **132** | 61 | <sub>Zurich, Switzerland</sub> |
-| 656 | [Julien Herzen](https://github.com/hrzn) <sub>&#64;hrzn</sub> | **132** | 27 | <sub>Switzerland</sub> |
-| 657 | [Francois Fleuret](https://github.com/francoisfleuret) <sub>&#64;francoisfleuret</sub> | **132** | 3 | <sub>Switzerland</sub> |
-| 658 | [Yuhuang Hu](https://github.com/duguyue100) <sub>&#64;duguyue100</sub> | **131** | 211 | <sub>Zurich, Switzerland</sub> |
-| 659 | [Lei Shi](https://github.com/LeiShi1313) <sub>&#64;LeiShi1313</sub> | **131** | 138 | <sub>Switzerland</sub> |
-| 660 | [Avi B](https://github.com/inspiringsource) <sub>&#64;inspiringsource</sub> | **131** | 79 | <sub>Windisch, Switzerland</sub> |
+| 616 | [alex](https://github.com/octralex) <sub>&#64;octralex</sub> | **139** | 5 | <sub>zug, switzerland</sub> |
+| 617 | [Lars Holm Nielsen](https://github.com/lnielsen) <sub>&#64;lnielsen</sub> | **138** | 241 | <sub>Geneva, Switzerland</sub> |
+| 618 | [Florian Rathgeber](https://github.com/kynan) <sub>&#64;kynan</sub> | **138** | 143 | <sub>Zurich area, Switzerland</sub> |
+| 619 | [Andrew Hankinson](https://github.com/ahankinson) <sub>&#64;ahankinson</sub> | **138** | 95 | <sub>Basel, Switzerland</sub> |
+| 620 | [Avi B](https://github.com/inspiringsource) <sub>&#64;inspiringsource</sub> | **138** | 79 | <sub>Windisch, Switzerland</sub> |
+| 621 | [Zihan Zhu](https://github.com/Zzh2000) <sub>&#64;Zzh2000</sub> | **138** | 9 | <sub>Zurich, Switzerland</sub> |
+| 622 | [Ludovic Räss](https://github.com/luraess) <sub>&#64;luraess</sub> | **137** | 51 | <sub>Lausanne, Switzerland</sub> |
+| 623 | [Yiming Wang](https://github.com/19reborn) <sub>&#64;19reborn</sub> | **137** | 25 | <sub>Zurich, Switzerland</sub> |
+| 624 | [Matthias Kovatsch](https://github.com/mkovatsc) <sub>&#64;mkovatsc</sub> | **137** | 23 | <sub>Zug, Switzerland</sub> |
+| 625 | [Tobias Fischer](https://github.com/tobiasfshr) <sub>&#64;tobiasfshr</sub> | **137** | 11 | <sub>Zurich, Switzerland</sub> |
+| 626 | [Francesco Abbate](https://github.com/franko) <sub>&#64;franko</sub> | **136** | 79 | <sub>Bienne, Switzerland</sub> |
+| 627 | [Lena Fuhrimann](https://github.com/cloudlena) <sub>&#64;cloudlena</sub> | **136** | 42 | <sub>Bern, Switzerland</sub> |
+| 628 | [Christian Humer](https://github.com/chumer) <sub>&#64;chumer</sub> | **136** | 25 | <sub>Zürich Switzerland</sub> |
+| 629 | [Jingcheng Chen](https://github.com/jingcheng-chen) <sub>&#64;jingcheng-chen</sub> | **136** | 22 | <sub>Zurich, Switzerland</sub> |
+| 630 | [Corsin Camichel](https://github.com/cocaman) <sub>&#64;cocaman</sub> | **135** | 103 | <sub>Switzerland</sub> |
+| 631 | [Vlad Ureche](https://github.com/VladUreche) <sub>&#64;VladUreche</sub> | **135** | 46 | <sub>Zurich, Switzerland</sub> |
+| 632 | [Douglas Simon](https://github.com/dougxc) <sub>&#64;dougxc</sub> | **135** | 28 | <sub>Zurich, Switzerland</sub> |
+| 633 | [Katarina Sheremet](https://github.com/ksheremet) <sub>&#64;ksheremet</sub> | **135** | 28 | <sub>Zürich, Switzerland</sub> |
+| 634 | [Vincent Dörig](https://github.com/vincentdoerig) <sub>&#64;vincentdoerig</sub> | **135** | 28 | <sub>Zürich, Switzerland</sub> |
+| 635 | [Batiste Bieler](https://github.com/batiste) <sub>&#64;batiste</sub> | **134** | 93 | <sub>Lausanne, Switzerland</sub> |
+| 636 | [Kevin Dubois](https://github.com/kdubois) <sub>&#64;kdubois</sub> | **134** | 85 | <sub>Valais, Switzerland</sub> |
+| 637 | [Orjan Ameye](https://github.com/oameye) <sub>&#64;oameye</sub> | **134** | 78 | <sub>Zwitserland</sub> |
+| 638 | [Armin Braun](https://github.com/original-brownbear) <sub>&#64;original-brownbear</sub> | **134** | 64 | <sub>Schwyz, Switzerland</sub> |
+| 639 | [Martyna Plomecka](https://github.com/MartynaPlomecka) <sub>&#64;MartynaPlomecka</sub> | **134** | 31 | <sub>Zurich, Switzerland &lt;3</sub> |
+| 640 | [Andrew Ashikhmin](https://github.com/yperbasis) <sub>&#64;yperbasis</sub> | **134** | 23 | <sub>Basel, Switzerland</sub> |
+| 641 | [Edoardo Gerosa](https://github.com/edoardogerosa) <sub>&#64;edoardogerosa</sub> | **134** | 12 | <sub>Switzerland</sub> |
+| 642 | [Dreamcat4](https://github.com/dreamcat4) <sub>&#64;dreamcat4</sub> | **133** | 434 | <sub>switzerland</sub> |
+| 643 | [Dominik Gresch](https://github.com/greschd) <sub>&#64;greschd</sub> | **133** | 77 | <sub>Zurich, Switzerland</sub> |
+| 644 | [Nathanael Bosch](https://github.com/nathanaelbosch) <sub>&#64;nathanaelbosch</sub> | **133** | 57 | <sub>Lausanne, Switzerland</sub> |
+| 645 | [Csordás Róbert](https://github.com/RobertCsordas) <sub>&#64;RobertCsordas</sub> | **133** | 56 | <sub>Switzerland</sub> |
+| 646 | [Ben Ruijl](https://github.com/benruijl) <sub>&#64;benruijl</sub> | **133** | 46 | <sub>Zug, Switzerland</sub> |
+| 647 | [Romain Sacchi](https://github.com/romainsacchi) <sub>&#64;romainsacchi</sub> | **133** | 41 | <sub>Villigen, Switzerland</sub> |
+| 648 | [Fraccaroli Gianmarco](https://github.com/Fraccaman) <sub>&#64;Fraccaman</sub> | **133** | 34 | <sub>Switzerland</sub> |
+| 649 | [David Schweikert](https://github.com/schweikert) <sub>&#64;schweikert</sub> | **133** | 27 | <sub>Zurich, Switzerland</sub> |
+| 650 | [Giuseppe Carleo](https://github.com/gcarleo) <sub>&#64;gcarleo</sub> | **133** | 8 | <sub>Lausanne, Switzerland</sub> |
+| 651 | [François Georgy](https://github.com/francoisgeorgy) <sub>&#64;francoisgeorgy</sub> | **132** | 180 | <sub>Lausanne, Switzerland</sub> |
+| 652 | [Sacha Bron](https://github.com/BinaryBrain) <sub>&#64;BinaryBrain</sub> | **132** | 110 | <sub>Vevey, Switzerland</sub> |
+| 653 | [Morgan :)](https://github.com/davidmorgan) <sub>&#64;davidmorgan</sub> | **132** | 91 | <sub>Switzerland</sub> |
+| 654 | [Bartosz Majsak](https://github.com/bartoszmajsak) <sub>&#64;bartoszmajsak</sub> | **132** | 85 | <sub>Zurich, Switzerland</sub> |
+| 655 | [Patrick Baumgartner](https://github.com/patbaumgartner) <sub>&#64;patbaumgartner</sub> | **132** | 70 | <sub>Switzerland</sub> |
+| 656 | [Joel Barmettler](https://github.com/joelbarmettlerUZH) <sub>&#64;joelbarmettlerUZH</sub> | **132** | 61 | <sub>Zurich, Switzerland</sub> |
+| 657 | [Julien Herzen](https://github.com/hrzn) <sub>&#64;hrzn</sub> | **132** | 27 | <sub>Switzerland</sub> |
+| 658 | [Francois Fleuret](https://github.com/francoisfleuret) <sub>&#64;francoisfleuret</sub> | **132** | 3 | <sub>Switzerland</sub> |
+| 659 | [Yuhuang Hu](https://github.com/duguyue100) <sub>&#64;duguyue100</sub> | **131** | 211 | <sub>Zurich, Switzerland</sub> |
+| 660 | [Lei Shi](https://github.com/LeiShi1313) <sub>&#64;LeiShi1313</sub> | **131** | 138 | <sub>Switzerland</sub> |
 | 661 | [Alexander Temerev](https://github.com/atemerev) <sub>&#64;atemerev</sub> | **131** | 63 | <sub>Geneva, Switzerland</sub> |
 | 662 | [Lewin Bormann](https://github.com/dermesser) <sub>&#64;dermesser</sub> | **131** | 62 | <sub>Zürich, Switzerland</sub> |
 | 663 | [Marco Bonetti](https://github.com/mbi) <sub>&#64;mbi</sub> | **131** | 59 | <sub>Lausanne, Switzerland</sub> |
@@ -1577,7 +1577,7 @@
 | 919 | [Leeroy Brun](https://github.com/leeroybrun) <sub>&#64;leeroybrun</sub> | **99** | 171 | <sub>Lausanne (Switzerland)</sub> |
 | 920 | [Benjamin Stocker](https://github.com/stineb) <sub>&#64;stineb</sub> | **99** | 143 | <sub>Biel, Switzerland</sub> |
 | 921 | [Philipp Küng](https://github.com/philippkueng) <sub>&#64;philippkueng</sub> | **99** | 84 | <sub>Zürich, Switzerland</sub> |
-| 922 | [Aymen](https://github.com/aymen94) <sub>&#64;aymen94</sub> | **99** | 82 | <sub>Ticino, Switzerland</sub> |
+| 922 | [Aymen](https://github.com/aymen94) <sub>&#64;aymen94</sub> | **99** | 83 | <sub>Ticino, Switzerland</sub> |
 | 923 | [Max Musumeci](https://github.com/massmux) <sub>&#64;massmux</sub> | **99** | 71 | <sub>La Chaux-de-Fonds, Switzerland</sub> |
 | 924 | [Roham Z. Nobari](https://github.com/rzninvo) <sub>&#64;rzninvo</sub> | **99** | 71 | <sub>Switzerland, Zürich</sub> |
 | 925 | [Marco](https://github.com/marco76) <sub>&#64;marco76</sub> | **99** | 69 | <sub>Switzerland</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,283 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,296 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

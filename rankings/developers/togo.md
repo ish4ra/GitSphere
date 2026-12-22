@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 624</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 632</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/kpidiba"><img src="https://avatars.githubusercontent.com/u/61798569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kpidiba"><b>KaizenCoder</b></a><br><sub>&#64;kpidiba</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>145</b></td>
 <td align="right">55</td>
 <td><sub>Lomé-Togo</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Agadafrancis"><img src="https://avatars.githubusercontent.com/u/57049528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agadafrancis"><b>Agada Francis Louis N.</b></a><br><sub>&#64;Agadafrancis</sub></td>
-<td align="right"><b>138</b></td>
+<td align="right"><b>137</b></td>
 <td align="right">17</td>
 <td><sub>Togo</sub></td>
 </tr>

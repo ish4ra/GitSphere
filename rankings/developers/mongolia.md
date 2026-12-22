@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 516</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 521</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/khangaikhuu"><img src="https://avatars.githubusercontent.com/u/1220899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khangaikhuu"><b>khangaikhuu</b></a><br><sub>&#64;khangaikhuu</sub></td>
 <td align="right"><b>143</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><sub>Ulaanbaatar</sub></td>
 </tr>
 <tr>

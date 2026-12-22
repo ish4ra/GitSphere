@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 601</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 609</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,14 +298,14 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/kyawthuhtay"><img src="https://avatars.githubusercontent.com/u/9270881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyawthuhtay"><b>Kyaw Thu Htay</b></a><br><sub>&#64;kyawthuhtay</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>141</b></td>
 <td align="right">30</td>
 <td><sub>Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/heinhtetzaw949"><img src="https://avatars.githubusercontent.com/u/83506573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinhtetzaw949"><b>Hein Htet Zaw</b></a><br><sub>&#64;heinhtetzaw949</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>138</b></td>
 <td align="right">14</td>
 <td><sub>Yangon</sub></td>
 </tr>
@@ -1456,8 +1456,8 @@
 | 798 | [Travis Deane Ashworth](https://github.com/TravisA9) <sub>&#64;TravisA9</sub> | **6** | 25 | <sub>Mandalay, Myanmar</sub> |
 | 799 | [Zeyar Min](https://github.com/zeyarmin10) <sub>&#64;zeyarmin10</sub> | **6** | 24 | <sub>Myanmar</sub> |
 | 800 | [KhantMinAung (Dean)](https://github.com/Khantminaung313) <sub>&#64;Khantminaung313</sub> | **6** | 23 | <sub>Yangon, Myanmar</sub> |
-| 801 | [Phyu Phyu](https://github.com/phyumarwin) <sub>&#64;phyumarwin</sub> | **6** | 23 | <sub>Kamayut, Yangon, Myanmar</sub> |
-| 802 | [Mi Mi](https://github.com/mimikhainglin2001) <sub>&#64;mimikhainglin2001</sub> | **6** | 22 | <sub>Yangon, Myanmar</sub> |
+| 801 | [Mi Mi](https://github.com/mimikhainglin2001) <sub>&#64;mimikhainglin2001</sub> | **6** | 23 | <sub>Yangon, Myanmar</sub> |
+| 802 | [Phyu Phyu](https://github.com/phyumarwin) <sub>&#64;phyumarwin</sub> | **6** | 23 | <sub>Kamayut, Yangon, Myanmar</sub> |
 | 803 | [pancake](https://github.com/ppzh0) <sub>&#64;ppzh0</sub> | **6** | 21 | <sub>Magway, Myanmar</sub> |
 | 804 | [Aye Nyein Thaw](https://github.com/Aye-Nyein-Thaw) <sub>&#64;Aye-Nyein-Thaw</sub> | **6** | 20 | <sub>Myanmar</sub> |
 | 805 | [Phone Thet Naing (Breezy)](https://github.com/phone-thet-naing) <sub>&#64;phone-thet-naing</sub> | **6** | 20 | <sub>Myanmar</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 766</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 774</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1316,15 +1316,15 @@
 | 666 | [Jaaron Kot](https://github.com/jaaronkot) <sub>&#64;jaaronkot</sub> | **68** | 156 | <sub>Hong Kong</sub> |
 | 667 | [cloudgen](https://github.com/cloudgen) <sub>&#64;cloudgen</sub> | **68** | 82 | <sub>Hong Kong</sub> |
 | 668 | [Xiangguo Sun](https://github.com/sheldonresearch) <sub>&#64;sheldonresearch</sub> | **68** | 73 | <sub>Hong Kong</sub> |
-| 669 | [SuperChen](https://github.com/SuperChenSSS) <sub>&#64;SuperChenSSS</sub> | **68** | 69 | <sub>Hong Kong</sub> |
-| 670 | [SolClover](https://github.com/SolClover) <sub>&#64;SolClover</sub> | **68** | 56 | <sub>Hong Kong</sub> |
-| 671 | [He Cao](https://github.com/CiaoHe) <sub>&#64;CiaoHe</sub> | **68** | 34 | <sub>Hong Kong</sub> |
-| 672 | [Andrew Pantyukhin](https://github.com/pandrewhk) <sub>&#64;pandrewhk</sub> | **68** | 28 | <sub>Saigon · Hong Kong</sub> |
-| 673 | [ZHENG, Su](https://github.com/shelljane) <sub>&#64;shelljane</sub> | **68** | 16 | <sub>Hong Kong SAR</sub> |
-| 674 | [Lingwei Meng](https://github.com/LingweiMeng) <sub>&#64;LingweiMeng</sub> | **68** | 12 | <sub>Hong Kong</sub> |
-| 675 | [Larry](https://github.com/larrykoo711) <sub>&#64;larrykoo711</sub> | **67** | 106 | <sub>HongKong</sub> |
-| 676 | [Chris Yuen](https://github.com/kizzx2) <sub>&#64;kizzx2</sub> | **67** | 91 | <sub>Hong Kong</sub> |
-| 677 | [SHANG Jiayu](https://github.com/KennthShang) <sub>&#64;KennthShang</sub> | **67** | 74 | <sub>Hong Kong</sub> |
+| 669 | [SolClover](https://github.com/SolClover) <sub>&#64;SolClover</sub> | **68** | 56 | <sub>Hong Kong</sub> |
+| 670 | [He Cao](https://github.com/CiaoHe) <sub>&#64;CiaoHe</sub> | **68** | 34 | <sub>Hong Kong</sub> |
+| 671 | [Andrew Pantyukhin](https://github.com/pandrewhk) <sub>&#64;pandrewhk</sub> | **68** | 28 | <sub>Saigon · Hong Kong</sub> |
+| 672 | [ZHENG, Su](https://github.com/shelljane) <sub>&#64;shelljane</sub> | **68** | 16 | <sub>Hong Kong SAR</sub> |
+| 673 | [Lingwei Meng](https://github.com/LingweiMeng) <sub>&#64;LingweiMeng</sub> | **68** | 12 | <sub>Hong Kong</sub> |
+| 674 | [Larry](https://github.com/larrykoo711) <sub>&#64;larrykoo711</sub> | **67** | 106 | <sub>HongKong</sub> |
+| 675 | [Chris Yuen](https://github.com/kizzx2) <sub>&#64;kizzx2</sub> | **67** | 91 | <sub>Hong Kong</sub> |
+| 676 | [SHANG Jiayu](https://github.com/KennthShang) <sub>&#64;KennthShang</sub> | **67** | 74 | <sub>Hong Kong</sub> |
+| 677 | [SuperChen](https://github.com/SuperChenSSS) <sub>&#64;SuperChenSSS</sub> | **67** | 69 | <sub>Hong Kong</sub> |
 | 678 | [sebastian-heinz](https://github.com/sebastian-heinz) <sub>&#64;sebastian-heinz</sub> | **67** | 25 | <sub>Hong Kong</sub> |
 | 679 | [Evsio0n](https://github.com/Evsio0n) <sub>&#64;Evsio0n</sub> | **66** | 96 | <sub>Hong Kong</sub> |
 | 680 | [Philip Yu](https://github.com/Seitk) <sub>&#64;Seitk</sub> | **66** | 63 | <sub>Hong Kong</sub> |

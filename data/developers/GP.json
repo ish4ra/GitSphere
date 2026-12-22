@@ -7,8 +7,8 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":273,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":25,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjIyNDI1Mzk3","login":"iamcryptoki","name":"Gael Gentil","url":"https://github.com/iamcryptoki","avatarUrl":"https://avatars.githubusercontent.com/u/22425397?s=80&v=4","followers":142,"publicRepos":23,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":2,"id":"MDQ6VXNlcjE0MDUzMjM3","login":"DanielAbalde","name":"DaniGA","url":"https://github.com/DanielAbalde","avatarUrl":"https://avatars.githubusercontent.com/u/14053237?s=80&v=4","followers":140,"publicRepos":21,"location":"Web3 / London / Vigo","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-21"},
+  {"rank":1,"id":"MDQ6VXNlcjIyNDI1Mzk3","login":"iamcryptoki","name":"Gael Gentil","url":"https://github.com/iamcryptoki","avatarUrl":"https://avatars.githubusercontent.com/u/22425397?s=80&v=4","followers":142,"publicRepos":23,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":2,"id":"MDQ6VXNlcjE0MDUzMjM3","login":"DanielAbalde","name":"DaniGA","url":"https://github.com/DanielAbalde","avatarUrl":"https://avatars.githubusercontent.com/u/14053237?s=80&v=4","followers":140,"publicRepos":21,"location":"Web3 / London / Vigo","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-22"},
   {"rank":3,"id":"MDQ6VXNlcjg2MDIzMjI4","login":"liobrasil","name":"Lionel LIMOL","url":"https://github.com/liobrasil","avatarUrl":"https://avatars.githubusercontent.com/u/86023228?s=80&v=4","followers":74,"publicRepos":23,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":4,"id":"MDQ6VXNlcjUyMjIyNTc0","login":"D0wzy","name":"0x656e7a6f","url":"https://github.com/D0wzy","avatarUrl":"https://avatars.githubusercontent.com/u/52222574?s=80&v=4","followers":50,"publicRepos":2,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":5,"id":"MDQ6VXNlcjQxNzY0MQ==","login":"khalil-tabbal","name":"Khalil TABBAL","url":"https://github.com/khalil-tabbal","avatarUrl":"https://avatars.githubusercontent.com/u/417641?s=80&v=4","followers":36,"publicRepos":9,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -281,8 +281,8 @@
   {"rank":272,"id":"U_kgDOBv-yzw","login":"Wilel0","name":"Wilfrid DUNTER","url":"https://github.com/Wilel0","avatarUrl":"https://avatars.githubusercontent.com/u/117420751?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":273,"id":"MDQ6VXNlcjY0MzI4ODk0","login":"zandoligwada","name":null,"url":"https://github.com/zandoligwada","avatarUrl":"https://avatars.githubusercontent.com/u/64328894?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "4cbb778b0d263c70",
-"updatedAt": "2026-12-21T19:14:19.113Z",
+"contentHash": "0e955071d1093ec8",
+"updatedAt": "2026-12-22T02:38:10.554Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T19:14:19.113Z"
+"generatedAt": "2026-12-22T02:38:10.554Z"
 }

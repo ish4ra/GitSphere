@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 764</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -796,12 +796,12 @@
 | 162 | [Shai Almog](https://github.com/shai-almog) <sub>&#64;shai-almog</sub> | **150** | 84 | <sub>Tel Aviv</sub> |
 | 163 | [Avi Avni](https://github.com/AviAvni) <sub>&#64;AviAvni</sub> | **150** | 26 | <sub>Israel</sub> |
 | 164 | [Nir Gazit](https://github.com/nirga) <sub>&#64;nirga</sub> | **148** | 46 | <sub>Israel</sub> |
-| 165 | [Jossef Kadouri](https://github.com/jossef) <sub>&#64;jossef</sub> | **146** | 67 | <sub>Tel Aviv, Israel</sub> |
-| 166 | [Zvi Mints](https://github.com/ZviMints) <sub>&#64;ZviMints</sub> | **146** | 36 | <sub>Israel</sub> |
-| 167 | [Yoav Ram](https://github.com/yoavram) <sub>&#64;yoavram</sub> | **144** | 176 | <sub>Israel</sub> |
-| 168 | [Adam Goldschmidt](https://github.com/AdamGold) <sub>&#64;AdamGold</sub> | **144** | 65 | <sub>Israel</sub> |
-| 169 | [David Yahalomi](https://github.com/davidyaha) <sub>&#64;davidyaha</sub> | **142** | 87 | <sub>Tel Aviv</sub> |
-| 170 | [Ewerton Daniel](https://github.com/EwertonDaniel) <sub>&#64;EwertonDaniel</sub> | **141** | 11 | <sub>Israel</sub> |
+| 165 | [Ewerton Daniel](https://github.com/EwertonDaniel) <sub>&#64;EwertonDaniel</sub> | **147** | 11 | <sub>Israel</sub> |
+| 166 | [Jossef Kadouri](https://github.com/jossef) <sub>&#64;jossef</sub> | **146** | 67 | <sub>Tel Aviv, Israel</sub> |
+| 167 | [Zvi Mints](https://github.com/ZviMints) <sub>&#64;ZviMints</sub> | **146** | 36 | <sub>Israel</sub> |
+| 168 | [Yoav Ram](https://github.com/yoavram) <sub>&#64;yoavram</sub> | **144** | 176 | <sub>Israel</sub> |
+| 169 | [Adam Goldschmidt](https://github.com/AdamGold) <sub>&#64;AdamGold</sub> | **144** | 65 | <sub>Israel</sub> |
+| 170 | [David Yahalomi](https://github.com/davidyaha) <sub>&#64;davidyaha</sub> | **142** | 87 | <sub>Tel Aviv</sub> |
 | 171 | [Gilad Shoham](https://github.com/GiladShoham) <sub>&#64;GiladShoham</sub> | **140** | 83 | <sub>Tel-Aviv, Israel</sub> |
 | 172 | [Tomer Shalev](https://github.com/HendrixString) <sub>&#64;HendrixString</sub> | **140** | 27 | <sub>Israel</sub> |
 | 173 | [Felix Kreuk](https://github.com/felixkreuk) <sub>&#64;felixkreuk</sub> | **140** | 21 | <sub>Israel</sub> |

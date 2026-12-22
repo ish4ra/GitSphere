@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 674</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 681</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/vsalguero"><img src="https://avatars.githubusercontent.com/u/9466739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vsalguero"><b>Vladimir Salguero</b></a><br><sub>&#64;vsalguero</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">38</td>
 <td><sub>Chalatenango El Salvador</sub></td>
 </tr>
@@ -742,7 +742,7 @@
 | 108 | [Dan Espino](https://github.com/danespino) <sub>&#64;danespino</sub> | **41** | 11 | <sub>San Salvador, El Salvador</sub> |
 | 109 | [Jaime Mejía](https://github.com/jaimemejia) <sub>&#64;jaimemejia</sub> | **41** | 6 | <sub>El Salvador</sub> |
 | 110 | [Mark Seaborn](https://github.com/mseaborn) <sub>&#64;mseaborn</sub> | **41** | 0 | <sub>California, US</sub> |
-| 111 | [Alejandro Avalos](https://github.com/Avalojandro) <sub>&#64;Avalojandro</sub> | **40** | 60 | <sub>El Salvador</sub> |
+| 111 | [Alejandro Avalos](https://github.com/Avalojandro) <sub>&#64;Avalojandro</sub> | **39** | 60 | <sub>El Salvador</sub> |
 | 112 | [Irvin Sandoval](https://github.com/Irvandoval) <sub>&#64;Irvandoval</sub> | **39** | 44 | <sub>Soyapango, El Salvador</sub> |
 | 113 | [Nelson Castro](https://github.com/nelsoncaastro) <sub>&#64;nelsoncaastro</sub> | **38** | 22 | <sub>El Salvador</sub> |
 | 114 | [Carlos Campos](https://github.com/codercampos) <sub>&#64;codercampos</sub> | **37** | 63 | <sub>San Salvador, El Salvador</sub> |

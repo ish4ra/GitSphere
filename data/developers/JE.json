@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":443,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":17,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjQ1MjgwOTI=","login":"digitalbuddha","name":"Mike Nakhimovich","url":"https://github.com/digitalbuddha","avatarUrl":"https://avatars.githubusercontent.com/u/4528092?s=80&v=4","followers":791,"publicRepos":85,"location":"The dirty (jersey)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":1,"id":"MDQ6VXNlcjQ1MjgwOTI=","login":"digitalbuddha","name":"Mike Nakhimovich","url":"https://github.com/digitalbuddha","avatarUrl":"https://avatars.githubusercontent.com/u/4528092?s=80&v=4","followers":791,"publicRepos":85,"location":"The dirty (jersey)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"MDQ6VXNlcjEwMDk4NzQ=","login":"simonbrowndotje","name":"Simon Brown","url":"https://github.com/simonbrowndotje","avatarUrl":"https://avatars.githubusercontent.com/u/1009874?s=80&v=4","followers":769,"publicRepos":5,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":3,"id":"MDQ6VXNlcjEyNTYzODI=","login":"acjay","name":"Alan Johnson","url":"https://github.com/acjay","avatarUrl":"https://avatars.githubusercontent.com/u/1256382?s=80&v=4","followers":69,"publicRepos":77,"location":"Central Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":4,"id":"MDQ6VXNlcjQwMDA5Mg==","login":"PhilETaylor","name":"Phil E. Taylor","url":"https://github.com/PhilETaylor","avatarUrl":"https://avatars.githubusercontent.com/u/400092?s=80&v=4","followers":68,"publicRepos":96,"location":"Jersey, Channel Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -451,8 +451,8 @@
   {"rank":442,"id":"U_kgDOD659Mw","login":"TitleDoc1","name":"John Starn","url":"https://github.com/TitleDoc1","avatarUrl":"https://avatars.githubusercontent.com/u/263093555?s=80&v=4","followers":0,"publicRepos":0,"location":"Red Bank New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":443,"id":"U_kgDOEB7bng","login":"TopPenguinABA","name":"Top Penguin ABA","url":"https://github.com/TopPenguinABA","avatarUrl":"https://avatars.githubusercontent.com/u/270457758?s=80&v=4","followers":0,"publicRepos":0,"location":"Central New Jersey","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "ce4342ae859f39b6",
-"updatedAt": "2026-12-22T01:18:23.027Z",
+"contentHash": "4c7ac95f8312cdf6",
+"updatedAt": "2026-12-22T02:38:10.554Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T01:18:23.027Z"
+"generatedAt": "2026-12-22T02:38:10.554Z"
 }

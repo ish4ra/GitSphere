@@ -31,7 +31,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 | 4 | 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a> | **673k** | ██▉ | <sub>&#64;mattpocock · 61k</sub> |
 | 5 | 🇮🇳 <a href="./india.md">India</a> | **602k** | ██▌ | <sub>&#64;hiteshchoudhary · 62k</sub> |
 | 6 | 🇨🇦 <a href="./canada.md">Canada</a> | **456k** | ██ | <sub>&#64;wesbos · 37k</sub> |
-| 7 | 🇩🇪 <a href="./germany.md">Germany</a> | **435k** | █▉ | <sub>&#64;schacon · 14k</sub> |
+| 7 | 🇩🇪 <a href="./germany.md">Germany</a> | **435k** | █▉ | <sub>&#64;schacon · 15k</sub> |
 | 8 | 🇯🇵 <a href="./japan.md">Japan</a> | **412k** | █▊ | <sub>&#64;antfu · 41k</sub> |
 | 9 | 🇸🇬 <a href="./singapore.md">Singapore</a> | **344k** | █▌ | <sub>&#64;yyx990803 · 111k</sub> |
 | 10 | 🇫🇷 <a href="./france.md">France</a> | **337k** | █▍ | <sub>&#64;elder-plinius · 26k</sub> |
@@ -176,7 +176,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | # | Country | Developers | Combined followers | Leader |
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇬🇧 [United Kingdom](./united-kingdom.md) | 🟢 1,000 | 673k | <sub>&#64;mattpocock · 61k</sub> |
-| 2 | 🇩🇪 [Germany](./germany.md) | 🟢 1,000 | 435k | <sub>&#64;schacon · 14k</sub> |
+| 2 | 🇩🇪 [Germany](./germany.md) | 🟢 1,000 | 435k | <sub>&#64;schacon · 15k</sub> |
 | 3 | 🇫🇷 [France](./france.md) | 🟢 1,000 | 337k | <sub>&#64;elder-plinius · 26k</sub> |
 | 4 | 🇪🇸 [Spain](./spain.md) | 🟢 1,000 | 232k | <sub>&#64;mouredev · 38k</sub> |
 | 5 | 🇳🇱 [Netherlands](./netherlands.md) | 🟢 1,000 | 216k | <sub>&#64;lucasmontano · 9.7k</sub> |
@@ -208,8 +208,8 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 31 | 🇸🇰 [Slovakia](./slovakia.md) | 🟡 1,000 | 22k | <sub>&#64;tibbi · 1.4k</sub> |
 | 32 | 🇱🇹 [Lithuania](./lithuania.md) | 🟡 1,000 | 21k | <sub>&#64;PovilasKorop · 2.8k</sub> |
 | 33 | 🇦🇱 [Albania](./albania.md) | 🟡 1,000 | 16k | <sub>&#64;vasilirigels · 3.8k</sub> |
-| 34 | 🇲🇹 [Malta](./malta.md) | 🟡 1,000 | 15k | <sub>&#64;ripienaar · 4.1k</sub> |
-| 35 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟡 1,000 | 15k | <sub>&#64;qdm12 · 861</sub> |
+| 34 | 🇱🇺 [Luxembourg](./luxembourg.md) | 🟡 1,000 | 15k | <sub>&#64;qdm12 · 861</sub> |
+| 35 | 🇲🇹 [Malta](./malta.md) | 🟡 1,000 | 15k | <sub>&#64;ripienaar · 4.1k</sub> |
 | 36 | 🇽🇰 [Kosovo](./kosovo.md) | 🟢 1,000 | 14k | <sub>&#64;vjanz · 9.0k</sub> |
 | 37 | 🇲🇩 [Moldova](./moldova.md) | 🟡 1,000 | 12k | <sub>&#64;face-hh · 2.3k</sub> |
 | 38 | 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟡 1,000 | 9.8k | <sub>&#64;henryruhs · 648</sub> |

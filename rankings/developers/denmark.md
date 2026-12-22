@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 833</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -908,12 +908,12 @@
 | 266 | [Adám Brudzewsky](https://github.com/abrudz) <sub>&#64;abrudz</sub> | **144** | 106 | <sub>Denmark</sub> |
 | 267 | [Daniel Lavrushin](https://github.com/DanielLavrushin) <sub>&#64;DanielLavrushin</sub> | **144** | 38 | <sub>Denmark</sub> |
 | 268 | [Frederik Wessberg](https://github.com/wessberg) <sub>&#64;wessberg</sub> | **142** | 54 | <sub>Denmark</sub> |
-| 269 | [Martin Juhl](https://github.com/MrMEEE) <sub>&#64;MrMEEE</sub> | **140** | 247 | <sub>Denmark</sub> |
+| 269 | [Martin Juhl](https://github.com/MrMEEE) <sub>&#64;MrMEEE</sub> | **140** | 248 | <sub>Denmark</sub> |
 | 270 | [Luke W. Johnston](https://github.com/lwjohnst86) <sub>&#64;lwjohnst86</sub> | **140** | 109 | <sub>Copenhagen, Denmark</sub> |
 | 271 | [Alexandre Alapetite](https://github.com/Alkarex) <sub>&#64;Alkarex</sub> | **140** | 62 | <sub>Copenhagen, Denmark</sub> |
 | 272 | [Jonas Drewsen](https://github.com/jcd) <sub>&#64;jcd</sub> | **140** | 43 | <sub>Copenhagen, Denmark</sub> |
-| 273 | [Prayson Wilfred Daniel](https://github.com/Proteusiq) <sub>&#64;Proteusiq</sub> | **139** | 27 | <sub>Copenhagen, DK</sub> |
-| 274 | [Juha Hellén](https://github.com/jshellen) <sub>&#64;jshellen</sub> | **139** | 8 | <sub>Copenhagen</sub> |
+| 273 | [Juha Hellén](https://github.com/jshellen) <sub>&#64;jshellen</sub> | **140** | 8 | <sub>Copenhagen</sub> |
+| 274 | [Prayson Wilfred Daniel](https://github.com/Proteusiq) <sub>&#64;Proteusiq</sub> | **139** | 27 | <sub>Copenhagen, DK</sub> |
 | 275 | [Jesper Schulz-Wedde](https://github.com/JesperSchulz) <sub>&#64;JesperSchulz</sub> | **139** | 3 | <sub>MDCC, Lyngby, Denmark</sub> |
 | 276 | [Mathias Lykkegaard Lorenzen](https://github.com/ffMathy) <sub>&#64;ffMathy</sub> | **138** | 258 | <sub>Aarhus, Denmark</sub> |
 | 277 | [Martin Høst Normark](https://github.com/martinnormark) <sub>&#64;martinnormark</sub> | **138** | 121 | <sub>Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,340 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,371 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

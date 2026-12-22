@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 320</sub> |
+| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 321</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>320</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>321</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–320
+### Ranks 101–321
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–320</b></summary>
+<summary><b>Ranks 251–321</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1129,39 +1129,40 @@
 | 285 | [Ashly Ramessar](https://github.com/CodingWithAshlyRamessar) <sub>&#64;CodingWithAshlyRamessar</sub> | **1** | 0 | 0 | 0 | 0 |
 | 286 | [Luca Castillo](https://github.com/FaustGJ-lab) <sub>&#64;FaustGJ-lab</sub> | **1** | 0 | 0 | 0 | 0 |
 | 287 | [IWhoI](https://github.com/IWhoI) <sub>&#64;IWhoI</sub> | **1** | 0 | 0 | 0 | 0 |
-| 288 | [Lisa O&#39;Neil](https://github.com/theLilyDev) <sub>&#64;theLilyDev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 289 | [Anthony Cadette](https://github.com/AnthonyCadetteX100) <sub>&#64;AnthonyCadetteX100</sub> | **1** | 0 | 0 | 0 | 1 |
-| 290 | [Nigel Evelyn](https://github.com/Caribbeanridge) <sub>&#64;Caribbeanridge</sub> | **1** | 0 | 0 | 0 | 0 |
-| 291 | [Amey Skinner](https://github.com/Ceralyxx) <sub>&#64;Ceralyxx</sub> | **1** | 0 | 0 | 0 | 0 |
-| 292 | [talos](https://github.com/control-technologies) <sub>&#64;control-technologies</sub> | **1** | 0 | 0 | 0 | 0 |
-| 293 | [Coreline Remote Solutions](https://github.com/corelineremotesolutions-commits) <sub>&#64;corelineremotesolutions-commits</sub> | **1** | 0 | 0 | 0 | 0 |
-| 294 | [Darion](https://github.com/Darion-05) <sub>&#64;Darion-05</sub> | **1** | 0 | 0 | 0 | 0 |
-| 295 | [Elizabeth-Mary Alexander](https://github.com/emalizy2020) <sub>&#64;emalizy2020</sub> | **1** | 0 | 0 | 0 | 0 |
-| 296 | [Emeryx Technologies Limited](https://github.com/EmeryxTech) <sub>&#64;EmeryxTech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 297 | [Heidi Jewelle James](https://github.com/HeidiJewelleJames) <sub>&#64;HeidiJewelleJames</sub> | **1** | 0 | 0 | 0 | 0 |
-| 298 | [IT Department](https://github.com/it-irpltd) <sub>&#64;it-irpltd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 299 | [Ivor Lodge](https://github.com/IvorLodge) <sub>&#64;IvorLodge</sub> | **1** | 0 | 0 | 0 | 0 |
-| 300 | [John Boyd](https://github.com/jboyd79) <sub>&#64;jboyd79</sub> | **1** | 0 | 0 | 0 | 1 |
-| 301 | [Kerlan London](https://github.com/kerlanlondon) <sub>&#64;kerlanlondon</sub> | **1** | 0 | 0 | 0 | 0 |
-| 302 | [Kevon Garcia](https://github.com/kevongarcia-rfhl) <sub>&#64;kevongarcia-rfhl</sub> | **1** | 0 | 0 | 0 | 0 |
-| 303 | [Kosi Thomas](https://github.com/kothomasdesouza-sudo) <sub>&#64;kothomasdesouza-sudo</sub> | **1** | 0 | 0 | 0 | 0 |
-| 304 | [Kyelle-kode](https://github.com/Kyelle-kode) <sub>&#64;Kyelle-kode</sub> | **1** | 0 | 0 | 0 | 0 |
-| 305 | [Latrell Miguel](https://github.com/latrellmiguel14-collab) <sub>&#64;latrellmiguel14-collab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 306 | [Vijai Maharaj](https://github.com/maharajv) <sub>&#64;maharajv</sub> | **1** | 0 | 0 | 0 | 0 |
-| 307 | [Mathew LeeQuay](https://github.com/Mathew728) <sub>&#64;Mathew728</sub> | **1** | 0 | 0 | 0 | 0 |
-| 308 | [Melissa Pascal](https://github.com/MelissaPascal) <sub>&#64;MelissaPascal</sub> | **1** | 0 | 0 | 0 | 0 |
-| 309 | [Michelle Baptiste](https://github.com/michellewillstar) <sub>&#64;michellewillstar</sub> | **1** | 0 | 0 | 0 | 0 |
-| 310 | [Rakesh Beharry](https://github.com/mingling31-newbie) <sub>&#64;mingling31-newbie</sub> | **1** | 0 | 0 | 0 | 0 |
-| 311 | [Naeem Nelson](https://github.com/nbnelson0604-hash) <sub>&#64;nbnelson0604-hash</sub> | **1** | 0 | 0 | 0 | 0 |
-| 312 | [Newcreatives](https://github.com/newcreatives) <sub>&#64;newcreatives</sub> | **1** | 0 | 0 | 0 | 0 |
-| 313 | [Nick Thurn](https://github.com/nicthu1) <sub>&#64;nicthu1</sub> | **1** | 0 | 0 | 0 | 1 |
-| 314 | [Nekeisha Lewis](https://github.com/nnlbusinessenterprise-tt) <sub>&#64;nnlbusinessenterprise-tt</sub> | **1** | 0 | 0 | 0 | 0 |
-| 315 | [Reynaldo King](https://github.com/Pascal-Fortran) <sub>&#64;Pascal-Fortran</sub> | **1** | 0 | 0 | 0 | 0 |
-| 316 | [Quinn7737](https://github.com/Quinn7737) <sub>&#64;Quinn7737</sub> | **1** | 0 | 0 | 0 | 0 |
-| 317 | [RedTent Media](https://github.com/redtentmedialtd) <sub>&#64;redtentmedialtd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 318 | [Renewably Intelligent](https://github.com/renewablyintelligent-Lab) <sub>&#64;renewablyintelligent-Lab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 319 | [Richard Komal](https://github.com/richardkomal85-eng) <sub>&#64;richardkomal85-eng</sub> | **1** | 0 | 0 | 0 | 0 |
-| 320 | [Ritesh Bridgemohan](https://github.com/Riteshbridg) <sub>&#64;Riteshbridg</sub> | **1** | 0 | 0 | 0 | 0 |
+| 288 | [Ronnie Cyrus](https://github.com/ronnie647) <sub>&#64;ronnie647</sub> | **1** | 0 | 0 | 0 | 0 |
+| 289 | [Lisa O&#39;Neil](https://github.com/theLilyDev) <sub>&#64;theLilyDev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 290 | [Anthony Cadette](https://github.com/AnthonyCadetteX100) <sub>&#64;AnthonyCadetteX100</sub> | **1** | 0 | 0 | 0 | 1 |
+| 291 | [Nigel Evelyn](https://github.com/Caribbeanridge) <sub>&#64;Caribbeanridge</sub> | **1** | 0 | 0 | 0 | 0 |
+| 292 | [Amey Skinner](https://github.com/Ceralyxx) <sub>&#64;Ceralyxx</sub> | **1** | 0 | 0 | 0 | 0 |
+| 293 | [talos](https://github.com/control-technologies) <sub>&#64;control-technologies</sub> | **1** | 0 | 0 | 0 | 0 |
+| 294 | [Coreline Remote Solutions](https://github.com/corelineremotesolutions-commits) <sub>&#64;corelineremotesolutions-commits</sub> | **1** | 0 | 0 | 0 | 0 |
+| 295 | [Darion](https://github.com/Darion-05) <sub>&#64;Darion-05</sub> | **1** | 0 | 0 | 0 | 0 |
+| 296 | [Elizabeth-Mary Alexander](https://github.com/emalizy2020) <sub>&#64;emalizy2020</sub> | **1** | 0 | 0 | 0 | 0 |
+| 297 | [Emeryx Technologies Limited](https://github.com/EmeryxTech) <sub>&#64;EmeryxTech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 298 | [Heidi Jewelle James](https://github.com/HeidiJewelleJames) <sub>&#64;HeidiJewelleJames</sub> | **1** | 0 | 0 | 0 | 0 |
+| 299 | [IT Department](https://github.com/it-irpltd) <sub>&#64;it-irpltd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 300 | [Ivor Lodge](https://github.com/IvorLodge) <sub>&#64;IvorLodge</sub> | **1** | 0 | 0 | 0 | 0 |
+| 301 | [John Boyd](https://github.com/jboyd79) <sub>&#64;jboyd79</sub> | **1** | 0 | 0 | 0 | 1 |
+| 302 | [Kerlan London](https://github.com/kerlanlondon) <sub>&#64;kerlanlondon</sub> | **1** | 0 | 0 | 0 | 0 |
+| 303 | [Kevon Garcia](https://github.com/kevongarcia-rfhl) <sub>&#64;kevongarcia-rfhl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 304 | [Kosi Thomas](https://github.com/kothomasdesouza-sudo) <sub>&#64;kothomasdesouza-sudo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 305 | [Kyelle-kode](https://github.com/Kyelle-kode) <sub>&#64;Kyelle-kode</sub> | **1** | 0 | 0 | 0 | 0 |
+| 306 | [Latrell Miguel](https://github.com/latrellmiguel14-collab) <sub>&#64;latrellmiguel14-collab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 307 | [Vijai Maharaj](https://github.com/maharajv) <sub>&#64;maharajv</sub> | **1** | 0 | 0 | 0 | 0 |
+| 308 | [Mathew LeeQuay](https://github.com/Mathew728) <sub>&#64;Mathew728</sub> | **1** | 0 | 0 | 0 | 0 |
+| 309 | [Melissa Pascal](https://github.com/MelissaPascal) <sub>&#64;MelissaPascal</sub> | **1** | 0 | 0 | 0 | 0 |
+| 310 | [Michelle Baptiste](https://github.com/michellewillstar) <sub>&#64;michellewillstar</sub> | **1** | 0 | 0 | 0 | 0 |
+| 311 | [Rakesh Beharry](https://github.com/mingling31-newbie) <sub>&#64;mingling31-newbie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 312 | [Naeem Nelson](https://github.com/nbnelson0604-hash) <sub>&#64;nbnelson0604-hash</sub> | **1** | 0 | 0 | 0 | 0 |
+| 313 | [Newcreatives](https://github.com/newcreatives) <sub>&#64;newcreatives</sub> | **1** | 0 | 0 | 0 | 0 |
+| 314 | [Nick Thurn](https://github.com/nicthu1) <sub>&#64;nicthu1</sub> | **1** | 0 | 0 | 0 | 1 |
+| 315 | [Nekeisha Lewis](https://github.com/nnlbusinessenterprise-tt) <sub>&#64;nnlbusinessenterprise-tt</sub> | **1** | 0 | 0 | 0 | 0 |
+| 316 | [Reynaldo King](https://github.com/Pascal-Fortran) <sub>&#64;Pascal-Fortran</sub> | **1** | 0 | 0 | 0 | 0 |
+| 317 | [Quinn7737](https://github.com/Quinn7737) <sub>&#64;Quinn7737</sub> | **1** | 0 | 0 | 0 | 0 |
+| 318 | [RedTent Media](https://github.com/redtentmedialtd) <sub>&#64;redtentmedialtd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 319 | [Renewably Intelligent](https://github.com/renewablyintelligent-Lab) <sub>&#64;renewablyintelligent-Lab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 320 | [Richard Komal](https://github.com/richardkomal85-eng) <sub>&#64;richardkomal85-eng</sub> | **1** | 0 | 0 | 0 | 0 |
+| 321 | [Ritesh Bridgemohan](https://github.com/Riteshbridg) <sub>&#64;Riteshbridg</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1225,7 +1226,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 806 of 854 discovered developers (48 awaiting measurement).
+- **Measured:** 815 of 854 discovered developers (39 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

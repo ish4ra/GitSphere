@@ -215,28 +215,28 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/northernwolf00"><img src="https://avatars.githubusercontent.com/u/95754874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/northernwolf00"><b>Googa Dev</b></a><br><sub>&#64;northernwolf00 · 46 followers</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">244</td>
-<td align="right">40</td>
+<td><a href="https://github.com/babamurad"><img src="https://avatars.githubusercontent.com/u/12201452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babamurad"><b>Babamurad</b></a><br><sub>&#64;babamurad · 2 followers</sub></td>
+<td align="right"><b>298</b></td>
+<td align="right">264</td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/babamurad"><img src="https://avatars.githubusercontent.com/u/12201452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babamurad"><b>Babamurad</b></a><br><sub>&#64;babamurad · 2 followers</sub></td>
-<td align="right"><b>294</b></td>
-<td align="right">260</td>
-<td align="right">29</td>
+<td><a href="https://github.com/northernwolf00"><img src="https://avatars.githubusercontent.com/u/95754874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/northernwolf00"><b>Googa Dev</b></a><br><sub>&#64;northernwolf00 · 46 followers</sub></td>
+<td align="right"><b>296</b></td>
+<td align="right">240</td>
+<td align="right">40</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/leonid-belousov"><img src="https://avatars.githubusercontent.com/u/41046801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonid-belousov"><b>Leonid</b></a><br><sub>&#64;leonid-belousov · 6 followers</sub></td>
-<td align="right"><b>285</b></td>
+<td align="right"><b>284</b></td>
 <td align="right">254</td>
-<td align="right">22</td>
+<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -324,8 +324,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/mad808"><img src="https://avatars.githubusercontent.com/u/172385199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mad808"><b>Abdyleziz Sopyyev</b></a><br><sub>&#64;mad808 · 7 followers</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">155</td>
+<td align="right"><b>169</b></td>
+<td align="right">157</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -701,7 +701,7 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/saggeldi"><img src="https://avatars.githubusercontent.com/u/64743718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saggeldi"><b>Shageldi Alyyew</b></a><br><sub>&#64;saggeldi · 141 followers</sub></td>
+<td><a href="https://github.com/saggeldi"><img src="https://avatars.githubusercontent.com/u/64743718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saggeldi"><b>Shageldi Alyyew</b></a><br><sub>&#64;saggeldi · 140 followers</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">65</td>
 <td align="right">11</td>
@@ -1277,7 +1277,7 @@
 | 6 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **83** | #6 |
 | 7 | [Yuri (W1ns)](https://github.com/yuri-w1ns) <sub>&#64;yuri-w1ns</sub> | **81** | #14 |
 | 8 | [Emran](https://github.com/EmranP) <sub>&#64;EmranP</sub> | **51** | #42 |
-| 9 | [Googa Dev](https://github.com/northernwolf00) <sub>&#64;northernwolf00</sub> | **40** | #22 |
+| 9 | [Googa Dev](https://github.com/northernwolf00) <sub>&#64;northernwolf00</sub> | **40** | #23 |
 | 10 | [Dessan Hemrayev](https://github.com/dessanhemrayev) <sub>&#64;dessanhemrayev</sub> | **34** | #39 |
 
 </details>

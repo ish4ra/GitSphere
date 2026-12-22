@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/saggeldi"><img src="https://avatars.githubusercontent.com/u/64743718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saggeldi"><b>Shageldi Alyyew</b></a><br><sub>&#64;saggeldi</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">208</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/nyansterowo"><img src="https://avatars.githubusercontent.com/u/49908303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyansterowo"><b>Данил Бездушный</b></a><br><sub>&#64;nyansterowo</sub></td>
+<td><a href="https://github.com/nyansterowo"><img src="https://avatars.githubusercontent.com/u/49908303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyansterowo"><b>nyansterowo</b></a><br><sub>&#64;nyansterowo</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">3</td>
 <td><sub>Turkmenistan, Ashabat</sub></td>

@@ -6,9 +6,9 @@
 "terms": {"count":140,"fingerprint":"140:eeb2d722"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Bulgaria","kind":"users","queue":[{"metric":[1,1],"created":["2022-02-08T08:08:09Z","2026-11-22T10:50:50Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2017-04-27T05:25:26Z","2022-02-08T08:08:08Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T05:25:25Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:50:50.311Z","stats":{"splits":37,"leaves":34,"pages":195}},
+"active": {"term":"Bulgaria","kind":"users","queue":[{"metric":[1,1],"created":["2022-02-08T08:08:09Z","2026-11-22T10:50:50Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[1,1],"created":["2017-04-27T05:25:26Z","2022-02-08T08:08:08Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T05:25:25Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:50:50.311Z","stats":{"splits":37,"leaves":34,"pages":201}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":232,"pages":195,"accounts":8598},
+"stats": {"requests":238,"pages":201,"accounts":8898},
 "updatedAt": "2026-11-22T10:50:50.311Z"
 }

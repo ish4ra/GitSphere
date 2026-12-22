@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 680</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -94,17 +94,17 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/florentak"><img src="https://avatars.githubusercontent.com/u/139459025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florentak"><b>Florent Ayidedji</b></a><br><sub>&#64;florentak</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">0</td>
+<td><sub>Cotonou, Littoral, Benin</sub></td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/Tednoob17"><img src="https://avatars.githubusercontent.com/u/93818186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tednoob17"><b>Tedsig42</b></a><br><sub>&#64;Tednoob17</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">289</td>
 <td><sub>Cotonou</sub></td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/florentak"><img src="https://avatars.githubusercontent.com/u/139459025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florentak"><b>Florent Ayidedji</b></a><br><sub>&#64;florentak</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">0</td>
-<td><sub>Cotonou, Littoral, Benin</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,637 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 33 of 86 in round 1.
+- Organizations are excluded. 1,639 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 36 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
