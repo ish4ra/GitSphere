@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 714</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,14 +193,14 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/NzolaKiampava"><img src="https://avatars.githubusercontent.com/u/81561091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NzolaKiampava"><b>Nzola Kiampava</b></a><br><sub>&#64;NzolaKiampava</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">118</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/tavaresevaristo"><img src="https://avatars.githubusercontent.com/u/118382424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tavaresevaristo"><b>Tavares Evaristo</b></a><br><sub>&#64;tavaresevaristo</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">3</td>
 <td><sub>Angola - Luanda</sub></td>
 </tr>

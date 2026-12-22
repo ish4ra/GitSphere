@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 574</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 580</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,23 +151,23 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/saiid20k"><img src="https://avatars.githubusercontent.com/u/77093838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saiid20k"><b>سعيد عبدالله</b></a><br><sub>&#64;saiid20k</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">48</td>
 <td><sub>somalia</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/Manka-Mohamet"><img src="https://avatars.githubusercontent.com/u/112868742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manka-Mohamet"><b>عبد الرحمان محمد</b></a><br><sub>&#64;Manka-Mohamet</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">7</td>
+<td><sub>Somalia</sub></td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/hanad124"><img src="https://avatars.githubusercontent.com/u/77287775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanad124"><b>Hanad Mohamed Dahir</b></a><br><sub>&#64;hanad124</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">68</td>
 <td><sub>Mogadishu &#124; Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/Manka-Mohamet"><img src="https://avatars.githubusercontent.com/u/112868742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manka-Mohamet"><b>عبد الرحمان محمد</b></a><br><sub>&#64;Manka-Mohamet</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">7</td>
-<td><sub>Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>

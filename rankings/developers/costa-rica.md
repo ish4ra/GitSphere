@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 679</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 687</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,24 +206,24 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/xandro2021"><img src="https://avatars.githubusercontent.com/u/88587370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xandro2021"><b>xandro2021</b></a><br><sub>&#64;xandro2021</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">68</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/tuto1902"><img src="https://avatars.githubusercontent.com/u/2152532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tuto1902"><b>Arturo Rojas</b></a><br><sub>&#64;tuto1902</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">69</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Arikatsu"><img src="https://avatars.githubusercontent.com/u/104459145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arikatsu"><b>Scald</b></a><br><sub>&#64;Arikatsu</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">33</td>
 <td><sub>Andromeda</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/xandro2021"><img src="https://avatars.githubusercontent.com/u/88587370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xandro2021"><b>xandro2021</b></a><br><sub>&#64;xandro2021</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">68</td>
-<td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1673,7 +1673,7 @@
 | Alajuela | 14 | █▍ | #13 <a href="https://github.com/Crisrod0912">&#64;Crisrod0912</a> |
 | San Carlos | 11 | █ | #110 <a href="https://github.com/nahum0804">&#64;nahum0804</a> |
 | Mallorca | 7 | ▋ | #23 <a href="https://github.com/afgsanchez">&#64;afgsanchez</a> |
-| Andromeda | 3 | ▎ | #28 <a href="https://github.com/Arikatsu">&#64;Arikatsu</a> |
+| Andromeda | 3 | ▎ | #29 <a href="https://github.com/Arikatsu">&#64;Arikatsu</a> |
 | Puntarenas | 3 | ▎ | #146 <a href="https://github.com/armandocodecr">&#64;armandocodecr</a> |
 | Santa Ana | 3 | ▎ | #182 <a href="https://github.com/tylergannon">&#64;tylergannon</a> |
 | SJ | 3 | ▎ | #217 <a href="https://github.com/nekramste">&#64;nekramste</a> |

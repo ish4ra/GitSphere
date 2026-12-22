@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 774</sub></a> |
+| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1002,7 +1002,7 @@
 | 360 | [Juan Antonio Breña Moral](https://github.com/jabrena) <sub>&#64;jabrena</sub> | **302** | 638 | <sub>Madrid, Spain</sub> |
 | 361 | [Luísa Ribeiro Bezerra](https://github.com/luisarbezerra) <sub>&#64;luisarbezerra</sub> | **301** | 35 | <sub>Spain</sub> |
 | 362 | [Pablo Sirera](https://github.com/pablosirera) <sub>&#64;pablosirera</sub> | **300** | 80 | <sub>Spain</sub> |
-| 363 | [Borja Merino](https://github.com/BorjaMerino) <sub>&#64;BorjaMerino</sub> | **299** | 53 | <sub>Spain (León)</sub> |
+| 363 | [Borja Merino](https://github.com/BorjaMerino) <sub>&#64;BorjaMerino</sub> | **300** | 53 | <sub>Spain (León)</sub> |
 | 364 | [René Romero](https://github.com/ReneGRomCodes) <sub>&#64;ReneGRomCodes</sub> | **299** | 19 | <sub>Spain</sub> |
 | 365 | [Miguel Araujo](https://github.com/maraujop) <sub>&#64;maraujop</sub> | **298** | 73 | <sub>Madrid, Spain</sub> |
 | 366 | [Onesait Platform Community](https://github.com/onesaitplatform) <sub>&#64;onesaitplatform</sub> | **298** | 56 | <sub>Spain</sub> |

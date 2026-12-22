@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bridgecoresystems-cmd"><b>BridgeCore SYSTEMS</b></a><br><sub>&#64;bridgecoresystems-cmd</sub></td>
-<td align="right"><b>114</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">2</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
@@ -157,24 +157,24 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/Kesha005"><img src="https://avatars.githubusercontent.com/u/106481430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kesha005"><b>Kerimberdi Saparow</b></a><br><sub>&#64;Kesha005</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">38</td>
-<td><sub>Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/Shatlyk1011"><img src="https://avatars.githubusercontent.com/u/90685859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shatlyk1011"><b>Shatlyk</b></a><br><sub>&#64;Shatlyk1011</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">49</td>
 <td><sub>Turkmenabat</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/atageldi194229"><img src="https://avatars.githubusercontent.com/u/75357565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atageldi194229"><b>Atageldi</b></a><br><sub>&#64;atageldi194229</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">48</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/Kesha005"><img src="https://avatars.githubusercontent.com/u/106481430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kesha005"><b>Kerimberdi Saparow</b></a><br><sub>&#64;Kesha005</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">38</td>
+<td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -346,24 +346,24 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/RahymCharyyev"><img src="https://avatars.githubusercontent.com/u/62890688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahymCharyyev"><b>Rahym Charyyev</b></a><br><sub>&#64;RahymCharyyev</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">55</td>
-<td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/danifdev"><img src="https://avatars.githubusercontent.com/u/90039480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danifdev"><b>danisultan</b></a><br><sub>&#64;danifdev</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">14</td>
 <td><sub>Ashgabat</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/akmuhammetakmyradov"><img src="https://avatars.githubusercontent.com/u/97049945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akmuhammetakmyradov"><b>Akmuhammet Akmyradov</b></a><br><sub>&#64;akmuhammetakmyradov</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">5</td>
 <td><sub>Ashgabat , Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/RahymCharyyev"><img src="https://avatars.githubusercontent.com/u/62890688?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RahymCharyyev"><b>Rahym Charyyev</b></a><br><sub>&#64;RahymCharyyev</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">55</td>
+<td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -605,38 +605,38 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/noxur05"><img src="https://avatars.githubusercontent.com/u/149511416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noxur05"><b>Bagtyyar Rejepov</b></a><br><sub>&#64;noxur05</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">27</td>
-<td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/gylychmedov"><img src="https://avatars.githubusercontent.com/u/78946365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gylychmedov"><b>Dagdan</b></a><br><sub>&#64;gylychmedov</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">13</td>
 <td><sub>Turkmenistan, Ashgabat</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/akynyaz"><img src="https://avatars.githubusercontent.com/u/81246520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akynyaz"><b>Akynýaz</b></a><br><sub>&#64;akynyaz</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">7</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Nephys222"><img src="https://avatars.githubusercontent.com/u/59939839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nephys222"><b>Nephys</b></a><br><sub>&#64;Nephys222</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">28</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/rasulow"><img src="https://avatars.githubusercontent.com/u/91959072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rasulow"><b>Arslan</b></a><br><sub>&#64;rasulow</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">28</td>
 <td><sub>Ashgabat</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/noxur05"><img src="https://avatars.githubusercontent.com/u/149511416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noxur05"><b>Bagtyyar Rejepov</b></a><br><sub>&#64;noxur05</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">24</td>
+<td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -1462,7 +1462,7 @@
 | Ashgabat | 288 | ████████ | #2 <a href="https://github.com/evgeniy-dammer">&#64;evgeniy-dammer</a> |
 | Balkan | 20 | ▌ | #3 <a href="https://github.com/mxhm11cr">&#64;mxhm11cr</a> |
 | Mary | 18 | ▌ | #188 <a href="https://github.com/yazkhanov93">&#64;yazkhanov93</a> |
-| Turkmenabat | 11 | ▎ | #21 <a href="https://github.com/Shatlyk1011">&#64;Shatlyk1011</a> |
+| Turkmenabat | 11 | ▎ | #20 <a href="https://github.com/Shatlyk1011">&#64;Shatlyk1011</a> |
 | Ashgabat Turkmenistan | 7 | ▎ | #54 <a href="https://github.com/wekilos">&#64;wekilos</a> |
 | Turkmenistan Ashgabat | 6 | ▏ | #74 <a href="https://github.com/Ezkahan">&#64;Ezkahan</a> |
 | Türkmenistan | 6 | ▏ | #249 <a href="https://github.com/MUSA-ANN1">&#64;MUSA-ANN1</a> |

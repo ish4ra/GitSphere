@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 644</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 648</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/fcoagz"><img src="https://avatars.githubusercontent.com/u/103836660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcoagz"><b>Francisco Griman</b></a><br><sub>&#64;fcoagz</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>118</b></td>
 <td align="right">34</td>
 <td><sub>Venezuela</sub></td>
 </tr>
@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/eriker75"><img src="https://avatars.githubusercontent.com/u/67813946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eriker75"><b>Eribert Marquez</b></a><br><sub>&#64;eriker75</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">239</td>
+<td><sub>Caracas, Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/R3mmurd"><img src="https://avatars.githubusercontent.com/u/943506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R3mmurd"><b>Alejandro Mujica</b></a><br><sub>&#64;R3mmurd</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">44</td>
 <td><sub>Mérida, Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/eriker75"><img src="https://avatars.githubusercontent.com/u/67813946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eriker75"><b>Eribert Marquez</b></a><br><sub>&#64;eriker75</sub></td>
-<td align="right"><b>108</b></td>
-<td align="right">239</td>
-<td><sub>Caracas, Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,225 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,228 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

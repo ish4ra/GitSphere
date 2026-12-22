@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -809,7 +809,7 @@
 | 175 | [Kim In Hoi](https://github.com/hotire) <sub>&#64;hotire</sub> | **454** | 100 | <sub>Seoul</sub> |
 | 176 | [smith&#95;정성민](https://github.com/JSpiner) <sub>&#64;JSpiner</sub> | **452** | 120 | <sub>Republic of Korea, Seoul</sub> |
 | 177 | [Jace Yang](https://github.com/Scanf-s) <sub>&#64;Scanf-s</sub> | **451** | 47 | <sub>Seoul, South Korea</sub> |
-| 178 | [Jeffrey (Dongkyu) Kim](https://github.com/vkehfdl1) <sub>&#64;vkehfdl1</sub> | **450** | 89 | <sub>Seoul, South Korea</sub> |
+| 178 | [Jeffrey (Dongkyu) Kim](https://github.com/vkehfdl1) <sub>&#64;vkehfdl1</sub> | **449** | 89 | <sub>Seoul, South Korea</sub> |
 | 179 | [Wonny](https://github.com/wonny-log) <sub>&#64;wonny-log</sub> | **449** | 4 | <sub>Korea</sub> |
 | 180 | [Arc-Jung](https://github.com/Arc-Jung) <sub>&#64;Arc-Jung</sub> | **448** | 193 | <sub>Seoul, Republic of Korea</sub> |
 | 181 | [E414CF6](https://github.com/E414CF6) <sub>&#64;E414CF6</sub> | **448** | 10 | <sub>South Korea</sub> |
@@ -849,8 +849,8 @@
 | 215 | [Miryang](https://github.com/MiryangJung) <sub>&#64;MiryangJung</sub> | **394** | 60 | <sub>Republic of Korea</sub> |
 | 216 | [SungHyun Kim](https://github.com/witch-factory) <sub>&#64;witch-factory</sub> | **389** | 58 | <sub>Seoul, South Korea</sub> |
 | 217 | [YoungJoong Kim](https://github.com/revsic) <sub>&#64;revsic</sub> | **388** | 52 | <sub>Seoul, Republic of Korea</sub> |
-| 218 | [Seo Sanghyeon](https://github.com/sanxiyn) <sub>&#64;sanxiyn</sub> | **387** | 75 | <sub>Seoul, South Korea</sub> |
-| 219 | [Junghwan Park](https://github.com/9bow) <sub>&#64;9bow</sub> | **386** | 133 | <sub>Korea</sub> |
+| 218 | [Junghwan Park](https://github.com/9bow) <sub>&#64;9bow</sub> | **387** | 133 | <sub>Korea</sub> |
+| 219 | [Seo Sanghyeon](https://github.com/sanxiyn) <sub>&#64;sanxiyn</sub> | **387** | 75 | <sub>Seoul, South Korea</sub> |
 | 220 | [YouJin Jung](https://github.com/jung-youjin) <sub>&#64;jung-youjin</sub> | **386** | 96 | <sub>Seoul, Korea</sub> |
 | 221 | [hojun.lee](https://github.com/paullabkorea) <sub>&#64;paullabkorea</sub> | **383** | 52 | <sub>jeju</sub> |
 | 222 | [Joohong Lee](https://github.com/roomylee) <sub>&#64;roomylee</sub> | **383** | 25 | <sub>Seoul, South Korea</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,349 attributed developers are tracked; the cutoff is 149 followers.
+- Organizations are excluded. 2,352 attributed developers are tracked; the cutoff is 149 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

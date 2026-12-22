@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟢 894</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 366</sub> |
+| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟢 894</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 369</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>366</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>369</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–366
+### Ranks 101–369
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–366</b></summary>
+<summary><b>Ranks 251–369</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1208,6 +1208,9 @@
 | 364 | [S. Amos L. Kpoblie Jr.](https://github.com/sayeamosluahkpobliejr-coder) <sub>&#64;sayeamosluahkpobliejr-coder</sub> | **1** | 0 | 0 | 0 | 0 |
 | 365 | [Franklin SB Miaway](https://github.com/sbmiaway) <sub>&#64;sbmiaway</sub> | **1** | 0 | 0 | 0 | 0 |
 | 366 | [Emmanuel T. Cole](https://github.com/T197940) <sub>&#64;T197940</sub> | **1** | 0 | 0 | 0 | 0 |
+| 367 | [G. Thomas Dahn, Jr.](https://github.com/thomasdahn969-bit) <sub>&#64;thomasdahn969-bit</sub> | **1** | 0 | 0 | 0 | 0 |
+| 368 | [Aaron Thompson King](https://github.com/thompsonking2024alx-hash) <sub>&#64;thompsonking2024alx-hash</sub> | **1** | 0 | 0 | 0 | 0 |
+| 369 | [WeFixer-dev](https://github.com/WEFIXER-dev) <sub>&#64;WEFIXER-dev</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1269,7 +1272,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 875 of 894 discovered developers (19 awaiting measurement).
+- **Measured:** 884 of 894 discovered developers (10 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

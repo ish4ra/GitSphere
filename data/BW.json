@@ -5,7 +5,7 @@
 "country": {"code":"BW","name":"Botswana","slug":"botswana"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":67,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":77,"terms":118,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":2,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":67,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":80,"terms":118,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQ9w05Q","name":"shimmer-from-structure","nameWithOwner":"darula-hpp/shimmer-from-structure","url":"https://github.com/darula-hpp/shimmer-from-structure","description":"A structure-aware skeleton loader that mirrors your rendered UI at runtime. Zero layout duplication. Built for modern frameworks.","stars":1141,"forks":20,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-01-20T18:59:27Z","pushedAt":"2026-10-04T19:57:33Z","archived":false,"owner":{"login":"darula-hpp","name":"Olebogeng Mbedzi","type":"User","url":"https://github.com/darula-hpp","location":"Gaborone","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"R_kgDOSBw5Gg","name":"uigen","nameWithOwner":"darula-hpp/uigen","url":"https://github.com/darula-hpp/uigen","description":"Runtime-rendered UI for web, IoT, and embedded systems. Zero codegen","stars":94,"forks":3,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-04-13T19:59:03Z","pushedAt":"2026-10-04T20:23:06Z","archived":false,"owner":{"login":"darula-hpp","name":"Olebogeng Mbedzi","type":"User","url":"https://github.com/darula-hpp","location":"Gaborone","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-20"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDORmfvBw","name":"dipps-dev","nameWithOwner":"DippsDev/dipps-dev","url":"https://github.com/DippsDev/dipps-dev","description":"Personal portfolio of Dipako Thupayatlase, a full-stack software engineer. Next.js site with bio, selected projects, services, and contact.","stars":2,"forks":1,"primaryLanguage":"TypeScript","license":null,"createdAt":"2026-03-13T21:53:47Z","pushedAt":"2026-10-18T13:28:28Z","archived":false,"owner":{"login":"DippsDev","name":"DippsDev","type":"User","url":"https://github.com/DippsDev","location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOTRx06g","name":"memgrep","nameWithOwner":"gitwork-oss/memgrep","url":"https://github.com/gitwork-oss/memgrep","description":"Local memory + cron scheduling for Cursor agents. Recall past sessions, schedule playbooks, MCP-native.","stars":2,"forks":1,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-07-08T14:23:02Z","pushedAt":"2026-12-14T13:39:01Z","archived":false,"owner":{"login":"gitwork-oss","name":"Gitwork","type":"Organization","url":"https://github.com/gitwork-oss","location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "4f5ccc8646da0cd5",
-"updatedAt": "2026-12-22T02:38:10.554Z",
+"contentHash": "584a14d1296fa9bb",
+"updatedAt": "2026-12-22T05:11:59.407Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-22T02:38:10.554Z"
+"generatedAt": "2026-12-22T05:11:59.407Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 772</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 779</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/purcell"><img src="https://avatars.githubusercontent.com/u/5636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/purcell"><b>Steve Purcell</b></a><br><sub>&#64;purcell</sub></td>
-<td align="right"><b>3,277</b></td>
+<td align="right"><b>3,278</b></td>
 <td align="right">1,048</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -986,8 +986,8 @@
 | 344 | [Laura Kalbag](https://github.com/laurakalbag) <sub>&#64;laurakalbag</sub> | **118** | 16 | <sub>Bray, Ireland</sub> |
 | 345 | [Albert Au Yeung](https://github.com/albertauyeung) <sub>&#64;albertauyeung</sub> | **117** | 37 | <sub>Ireland</sub> |
 | 346 | [Marco Lampis](https://github.com/Guray00) <sub>&#64;Guray00</sub> | **117** | 29 | <sub>Dublin, Ireland</sub> |
-| 347 | [Jibin K John](https://github.com/jibinkj-07) <sub>&#64;jibinkj-07</sub> | **117** | 17 | <sub>Limerick &#124; Ireland</sub> |
-| 348 | [Edmundo Santos](https://github.com/manfromanotherland) <sub>&#64;manfromanotherland</sub> | **116** | 31 | <sub>Ireland</sub> |
+| 347 | [Edmundo Santos](https://github.com/manfromanotherland) <sub>&#64;manfromanotherland</sub> | **116** | 31 | <sub>Ireland</sub> |
+| 348 | [Jibin K John](https://github.com/jibinkj-07) <sub>&#64;jibinkj-07</sub> | **116** | 17 | <sub>Limerick &#124; Ireland</sub> |
 | 349 | [Peng-Yu Chen](https://github.com/starrify) <sub>&#64;starrify</sub> | **115** | 115 | <sub>Ireland</sub> |
 | 350 | [Nebojša Cvetković](https://github.com/nebkat) <sub>&#64;nebkat</sub> | **115** | 98 | <sub>Dublin, Ireland</sub> |
 | 351 | [Sergey Beryozkin](https://github.com/sberyozkin) <sub>&#64;sberyozkin</sub> | **115** | 80 | <sub>Dublin, Ireland</sub> |

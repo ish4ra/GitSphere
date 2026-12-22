@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -743,7 +743,7 @@
 | 109 | [András Polgár](https://github.com/azazdeaz) <sub>&#64;azazdeaz</sub> | **122** | 101 | <sub>Budapest, Hungary</sub> |
 | 110 | [Attila Bagossy](https://github.com/battila7) <sub>&#64;battila7</sub> | **119** | 79 | <sub>Hungary</sub> |
 | 111 | [Timur Kristóf](https://github.com/Venemo) <sub>&#64;Venemo</sub> | **119** | 26 | <sub>Budapest, Hungary</sub> |
-| 112 | [Szujó János](https://github.com/Szujo-Janos) <sub>&#64;Szujo-Janos</sub> | **119** | 16 | <sub>Hungary</sub> |
+| 112 | [Szujó János](https://github.com/Szujo-Janos) <sub>&#64;Szujo-Janos</sub> | **118** | 16 | <sub>Hungary</sub> |
 | 113 | [Laszlo Fogas](https://github.com/laszlocph) <sub>&#64;laszlocph</sub> | **117** | 108 | <sub>Budapest</sub> |
 | 114 | [Raffy E.](https://github.com/Raffy27) <sub>&#64;Raffy27</sub> | **117** | 20 | <sub>Hungary</sub> |
 | 115 | [Péter Magyar](https://github.com/Relintai) <sub>&#64;Relintai</sub> | **115** | 120 | <sub>Hungary</sub> |
@@ -1037,26 +1037,26 @@
 | 395 | [JAXA](https://github.com/khasizadaj) <sub>&#64;khasizadaj</sub> | **42** | 21 | <sub>Budapest, Hungary</sub> |
 | 396 | [Andras Timar](https://github.com/timar) <sub>&#64;timar</sub> | **42** | 10 | <sub>Hungary</sub> |
 | 397 | [Zsolt Varga](https://github.com/hisorange) <sub>&#64;hisorange</sub> | **42** | 4 | <sub>Hungary, Debrecen</sub> |
-| 398 | [Barnabás BARTHA](https://github.com/barnabasbartha) <sub>&#64;barnabasbartha</sub> | **42** | 0 | <sub>Budapest</sub> |
-| 399 | [Bence](https://github.com/robot9706) <sub>&#64;robot9706</sub> | **41** | 76 | <sub>Hungary</sub> |
-| 400 | [Andras Lederer](https://github.com/wowjeeez) <sub>&#64;wowjeeez</sub> | **41** | 65 | <sub>Hungary</sub> |
-| 401 | [anuka](https://github.com/Anubisss) <sub>&#64;Anubisss</sub> | **41** | 48 | <sub>Budapest, Hungary</sub> |
-| 402 | [Robert Csakany](https://github.com/robertcsakany) <sub>&#64;robertcsakany</sub> | **41** | 48 | <sub>Budapest, Hungary</sub> |
-| 403 | [FeriVOQ](https://github.com/ferivoq) <sub>&#64;ferivoq</sub> | **41** | 43 | <sub>Hungary</sub> |
-| 404 | [Splint3rsec](https://github.com/splint3rsec) <sub>&#64;splint3rsec</sub> | **41** | 20 | <sub>Budapest, Hungary</sub> |
-| 405 | [Gábor Fási](https://github.com/maerlyn) <sub>&#64;maerlyn</sub> | **41** | 17 | <sub>Budapest, Hungary</sub> |
-| 406 | [Zyrenth](https://github.com/Zyrenth) <sub>&#64;Zyrenth</sub> | **41** | 11 | <sub>Hungary</sub> |
-| 407 | [Miklos Szeredi](https://github.com/szmi) <sub>&#64;szmi</sub> | **41** | 5 | <sub>Hungary</sub> |
-| 408 | [Peter Salvi](https://github.com/salvipeter) <sub>&#64;salvipeter</sub> | **40** | 126 | <sub>Hungary</sub> |
-| 409 | [Dávid Schneidhoffer](https://github.com/kisPocok) <sub>&#64;kisPocok</sub> | **40** | 59 | <sub>Hungary</sub> |
-| 410 | [Ildikó Czeller](https://github.com/czeildi) <sub>&#64;czeildi</sub> | **40** | 45 | <sub>Budapest, Hungary</sub> |
-| 411 | [Gergo Bogdan](https://github.com/gergob) <sub>&#64;gergob</sub> | **40** | 41 | <sub>Budapest</sub> |
-| 412 | [Gábor Vészi](https://github.com/veszig) <sub>&#64;veszig</sub> | **40** | 20 | <sub>Budapest, Hungary</sub> |
-| 413 | [AdvancedAntiSkid](https://github.com/AdvancedAntiSkid) <sub>&#64;AdvancedAntiSkid</sub> | **40** | 18 | <sub>Hungary</sub> |
-| 414 | [Gábor Farkas](https://github.com/GaborFarkas) <sub>&#64;GaborFarkas</sub> | **40** | 11 | <sub>Pécs, Hungary</sub> |
-| 415 | [Ferenc Fekete](https://github.com/azabaj) <sub>&#64;azabaj</sub> | **40** | 9 | <sub>Budapest, Hungary</sub> |
-| 416 | [Viktória Nemkin](https://github.com/nemkin) <sub>&#64;nemkin</sub> | **40** | 4 | <sub>Budapest, Hungary</sub> |
-| 417 | [Dávid Nagy](https://github.com/NagyD) <sub>&#64;NagyD</sub> | **40** | 2 | <sub>Hungary</sub> |
+| 398 | [Bence](https://github.com/robot9706) <sub>&#64;robot9706</sub> | **41** | 76 | <sub>Hungary</sub> |
+| 399 | [Andras Lederer](https://github.com/wowjeeez) <sub>&#64;wowjeeez</sub> | **41** | 65 | <sub>Hungary</sub> |
+| 400 | [anuka](https://github.com/Anubisss) <sub>&#64;Anubisss</sub> | **41** | 48 | <sub>Budapest, Hungary</sub> |
+| 401 | [Robert Csakany](https://github.com/robertcsakany) <sub>&#64;robertcsakany</sub> | **41** | 48 | <sub>Budapest, Hungary</sub> |
+| 402 | [FeriVOQ](https://github.com/ferivoq) <sub>&#64;ferivoq</sub> | **41** | 43 | <sub>Hungary</sub> |
+| 403 | [Splint3rsec](https://github.com/splint3rsec) <sub>&#64;splint3rsec</sub> | **41** | 20 | <sub>Budapest, Hungary</sub> |
+| 404 | [Gábor Fási](https://github.com/maerlyn) <sub>&#64;maerlyn</sub> | **41** | 17 | <sub>Budapest, Hungary</sub> |
+| 405 | [Zyrenth](https://github.com/Zyrenth) <sub>&#64;Zyrenth</sub> | **41** | 11 | <sub>Hungary</sub> |
+| 406 | [Miklos Szeredi](https://github.com/szmi) <sub>&#64;szmi</sub> | **41** | 5 | <sub>Hungary</sub> |
+| 407 | [Peter Salvi](https://github.com/salvipeter) <sub>&#64;salvipeter</sub> | **40** | 126 | <sub>Hungary</sub> |
+| 408 | [Dávid Schneidhoffer](https://github.com/kisPocok) <sub>&#64;kisPocok</sub> | **40** | 59 | <sub>Hungary</sub> |
+| 409 | [Ildikó Czeller](https://github.com/czeildi) <sub>&#64;czeildi</sub> | **40** | 45 | <sub>Budapest, Hungary</sub> |
+| 410 | [Gergo Bogdan](https://github.com/gergob) <sub>&#64;gergob</sub> | **40** | 41 | <sub>Budapest</sub> |
+| 411 | [Gábor Vészi](https://github.com/veszig) <sub>&#64;veszig</sub> | **40** | 20 | <sub>Budapest, Hungary</sub> |
+| 412 | [AdvancedAntiSkid](https://github.com/AdvancedAntiSkid) <sub>&#64;AdvancedAntiSkid</sub> | **40** | 18 | <sub>Hungary</sub> |
+| 413 | [Gábor Farkas](https://github.com/GaborFarkas) <sub>&#64;GaborFarkas</sub> | **40** | 11 | <sub>Pécs, Hungary</sub> |
+| 414 | [Ferenc Fekete](https://github.com/azabaj) <sub>&#64;azabaj</sub> | **40** | 9 | <sub>Budapest, Hungary</sub> |
+| 415 | [Viktória Nemkin](https://github.com/nemkin) <sub>&#64;nemkin</sub> | **40** | 4 | <sub>Budapest, Hungary</sub> |
+| 416 | [Dávid Nagy](https://github.com/NagyD) <sub>&#64;NagyD</sub> | **40** | 2 | <sub>Hungary</sub> |
+| 417 | [Barnabás BARTHA](https://github.com/barnabasbartha) <sub>&#64;barnabasbartha</sub> | **40** | 0 | <sub>Budapest</sub> |
 | 418 | [gyurisc](https://github.com/gyurisc) <sub>&#64;gyurisc</sub> | **39** | 117 | <sub>Budapest</sub> |
 | 419 | [Javlonbek Kosimov](https://github.com/javydevx) <sub>&#64;javydevx</sub> | **39** | 104 | <sub>Budapest, Hungary</sub> |
 | 420 | [Gábor Gyebnár](https://github.com/aedm) <sub>&#64;aedm</sub> | **39** | 55 | <sub>Budapest, Hungary</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -234,23 +234,23 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><a href="https://github.com/HairanRins"><img src="https://avatars.githubusercontent.com/u/159486391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HairanRins"><b>H. Rino</b></a><br><sub>&#64;HairanRins</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">66</td>
+<td><sub>Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><a href="https://github.com/lubain"><img src="https://avatars.githubusercontent.com/u/156168338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lubain"><b>fadhel</b></a><br><sub>&#64;lubain</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">23</td>
 <td><sub>Antananarivo</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/rica213"><img src="https://avatars.githubusercontent.com/u/10439283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rica213"><b>Clarielle Larissa (Ƭao)</b></a><br><sub>&#64;rica213</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">24</td>
-<td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/HairanRins"><img src="https://avatars.githubusercontent.com/u/159486391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HairanRins"><b>H. Rino</b></a><br><sub>&#64;HairanRins</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">66</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>

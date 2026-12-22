@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 745</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 753</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1377,27 +1377,27 @@
 | 727 | [00](https://github.com/YishengCheww) <sub>&#64;YishengCheww</sub> | **32** | 11 | <sub>Malaysia 马来西亚</sub> |
 | 728 | [Karthigesan Arumugam](https://github.com/Karthik-0521) <sub>&#64;Karthik-0521</sub> | **32** | 3 | <sub>Johor Bahru, Malaysia</sub> |
 | 729 | [Lee Yuan Lee](https://github.com/leeyuanlee) <sub>&#64;leeyuanlee</sub> | **32** | 2 | <sub>Malaysia</sub> |
-| 730 | [bhavdip](https://github.com/Bhavdip) <sub>&#64;Bhavdip</sub> | **31** | 172 | <sub>Malaysia</sub> |
-| 731 | [zag](https://github.com/danishayman) <sub>&#64;danishayman</sub> | **31** | 86 | <sub>Penang, Malaysia</sub> |
-| 732 | [Syahrin Seth](https://github.com/syahrinseth) <sub>&#64;syahrinseth</sub> | **31** | 75 | <sub>Malaysia</sub> |
-| 733 | [Afif Sohaili](https://github.com/afifsohaili) <sub>&#64;afifsohaili</sub> | **31** | 54 | <sub>Malaysia</sub> |
-| 734 | [Yusri](https://github.com/yusriy) <sub>&#64;yusriy</sub> | **31** | 52 | <sub>Pulau Pinang, Malaysia</sub> |
-| 735 | [Arfin Hosain](https://github.com/arfinhosainn) <sub>&#64;arfinhosainn</sub> | **31** | 50 | <sub>Malaysia</sub> |
-| 736 | [Sek Fook](https://github.com/sfsf9797) <sub>&#64;sfsf9797</sub> | **31** | 50 | <sub>Malaysia</sub> |
-| 737 | [Ali Alrabeei](https://github.com/ali-commits) <sub>&#64;ali-commits</sub> | **31** | 41 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 738 | [Wong Xing Hao](https://github.com/xinghao2003) <sub>&#64;xinghao2003</sub> | **31** | 37 | <sub>Malaysia</sub> |
-| 739 | [Ninad Subba](https://github.com/Ninad99) <sub>&#64;Ninad99</sub> | **31** | 30 | <sub>Johor Bahru, Malaysia</sub> |
-| 740 | [Taki Eddine TORKI](https://github.com/takieddinetorki) <sub>&#64;takieddinetorki</sub> | **31** | 28 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 741 | [Aqil Anwar](https://github.com/aqilanwar) <sub>&#64;aqilanwar</sub> | **31** | 26 | <sub>Malaysia</sub> |
-| 742 | [Michael Cheah](https://github.com/cheah) <sub>&#64;cheah</sub> | **31** | 24 | <sub>Petaling Jaya, Malaysia</sub> |
-| 743 | [Sulaiha Subi](https://github.com/sulaihasubi) <sub>&#64;sulaihasubi</sub> | **31** | 21 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 744 | [Al Noman](https://github.com/noman404) <sub>&#64;noman404</sub> | **31** | 15 | <sub>Kuala lumpur, Malaysia</sub> |
-| 745 | [Stephen Sii](https://github.com/ninjitsuytber) <sub>&#64;ninjitsuytber</sub> | **31** | 13 | <sub>Malaysia</sub> |
-| 746 | [Hizam Mohd](https://github.com/zam3858) <sub>&#64;zam3858</sub> | **31** | 11 | <sub>Malaysia</sub> |
-| 747 | [Daniel Wan](https://github.com/KeluhingBavui) <sub>&#64;KeluhingBavui</sub> | **31** | 10 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 748 | [Talal Al-Ahdal](https://github.com/talalOthman) <sub>&#64;talalOthman</sub> | **31** | 10 | <sub>Malaysia</sub> |
-| 749 | [Faris](https://github.com/f-a-a) <sub>&#64;f-a-a</sub> | **31** | 1 | <sub>Malaysia</sub> |
-| 750 | [Bukely&#95;](https://github.com/BukeLy) <sub>&#64;BukeLy</sub> | **31** | 0 | <sub>Kuala Lumpur</sub> |
+| 730 | [Bukely&#95;](https://github.com/BukeLy) <sub>&#64;BukeLy</sub> | **32** | 0 | <sub>Kuala Lumpur</sub> |
+| 731 | [bhavdip](https://github.com/Bhavdip) <sub>&#64;Bhavdip</sub> | **31** | 172 | <sub>Malaysia</sub> |
+| 732 | [zag](https://github.com/danishayman) <sub>&#64;danishayman</sub> | **31** | 86 | <sub>Penang, Malaysia</sub> |
+| 733 | [Syahrin Seth](https://github.com/syahrinseth) <sub>&#64;syahrinseth</sub> | **31** | 75 | <sub>Malaysia</sub> |
+| 734 | [Afif Sohaili](https://github.com/afifsohaili) <sub>&#64;afifsohaili</sub> | **31** | 54 | <sub>Malaysia</sub> |
+| 735 | [Yusri](https://github.com/yusriy) <sub>&#64;yusriy</sub> | **31** | 52 | <sub>Pulau Pinang, Malaysia</sub> |
+| 736 | [Arfin Hosain](https://github.com/arfinhosainn) <sub>&#64;arfinhosainn</sub> | **31** | 50 | <sub>Malaysia</sub> |
+| 737 | [Sek Fook](https://github.com/sfsf9797) <sub>&#64;sfsf9797</sub> | **31** | 50 | <sub>Malaysia</sub> |
+| 738 | [Ali Alrabeei](https://github.com/ali-commits) <sub>&#64;ali-commits</sub> | **31** | 41 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 739 | [Wong Xing Hao](https://github.com/xinghao2003) <sub>&#64;xinghao2003</sub> | **31** | 37 | <sub>Malaysia</sub> |
+| 740 | [Ninad Subba](https://github.com/Ninad99) <sub>&#64;Ninad99</sub> | **31** | 30 | <sub>Johor Bahru, Malaysia</sub> |
+| 741 | [Taki Eddine TORKI](https://github.com/takieddinetorki) <sub>&#64;takieddinetorki</sub> | **31** | 28 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 742 | [Aqil Anwar](https://github.com/aqilanwar) <sub>&#64;aqilanwar</sub> | **31** | 26 | <sub>Malaysia</sub> |
+| 743 | [Michael Cheah](https://github.com/cheah) <sub>&#64;cheah</sub> | **31** | 24 | <sub>Petaling Jaya, Malaysia</sub> |
+| 744 | [Sulaiha Subi](https://github.com/sulaihasubi) <sub>&#64;sulaihasubi</sub> | **31** | 21 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 745 | [Al Noman](https://github.com/noman404) <sub>&#64;noman404</sub> | **31** | 15 | <sub>Kuala lumpur, Malaysia</sub> |
+| 746 | [Stephen Sii](https://github.com/ninjitsuytber) <sub>&#64;ninjitsuytber</sub> | **31** | 13 | <sub>Malaysia</sub> |
+| 747 | [Hizam Mohd](https://github.com/zam3858) <sub>&#64;zam3858</sub> | **31** | 11 | <sub>Malaysia</sub> |
+| 748 | [Daniel Wan](https://github.com/KeluhingBavui) <sub>&#64;KeluhingBavui</sub> | **31** | 10 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 749 | [Talal Al-Ahdal](https://github.com/talalOthman) <sub>&#64;talalOthman</sub> | **31** | 10 | <sub>Malaysia</sub> |
+| 750 | [Faris](https://github.com/f-a-a) <sub>&#64;f-a-a</sub> | **31** | 1 | <sub>Malaysia</sub> |
 
 </details>
 

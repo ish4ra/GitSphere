@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
+| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/infosec-au"><img src="https://avatars.githubusercontent.com/u/5241936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infosec-au"><b>Shubs</b></a><br><sub>&#64;infosec-au</sub></td>
-<td align="right"><b>1,936</b></td>
+<td align="right"><b>1,937</b></td>
 <td align="right">43</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -788,7 +788,7 @@
 | 154 | [Danny Ma](https://github.com/datawithdanny) <sub>&#64;datawithdanny</sub> | **701** | 22 | <sub>Sydney, Australia</sub> |
 | 155 | [WizardOfOzzie](https://github.com/wizardofozzie) <sub>&#64;wizardofozzie</sub> | **697** | 184 | <sub>Vienna, Australia</sub> |
 | 156 | [Jayden Seric](https://github.com/jaydenseric) <sub>&#64;jaydenseric</sub> | **692** | 106 | <sub>Melbourne, Australia</sub> |
-| 157 | [zoidsec](https://github.com/ethicalhackingplayground) <sub>&#64;ethicalhackingplayground</sub> | **689** | 177 | <sub>Australia</sub> |
+| 157 | [zoidsec](https://github.com/ethicalhackingplayground) <sub>&#64;ethicalhackingplayground</sub> | **690** | 177 | <sub>Australia</sub> |
 | 158 | [Re4son Kernel](https://github.com/Re4son) <sub>&#64;Re4son</sub> | **687** | 134 | <sub>Australia</sub> |
 | 159 | [Xidorn Quan](https://github.com/upsuper) <sub>&#64;upsuper</sub> | **683** | 63 | <sub>Sydney, Australia</sub> |
 | 160 | [Ryan Seddon](https://github.com/ryanseddon) <sub>&#64;ryanseddon</sub> | **676** | 120 | <sub>Melbourne, Australia</sub> |

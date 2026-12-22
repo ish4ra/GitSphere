@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 718</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 723</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/asenabeshiktepeli"><img src="https://avatars.githubusercontent.com/u/241377981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asenabeshiktepeli"><b>Asena Beshiktepeli</b></a><br><sub>&#64;asenabeshiktepeli</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">25</td>
-<td><sub>Kyrenia, Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/larixer"><img src="https://avatars.githubusercontent.com/u/1259926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larixer"><b>Victor Vlasenko</b></a><br><sub>&#64;larixer</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">46</td>
 <td><sub>Paphos</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/asenabeshiktepeli"><img src="https://avatars.githubusercontent.com/u/241377981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asenabeshiktepeli"><b>Asena Beshiktepeli</b></a><br><sub>&#64;asenabeshiktepeli</sub></td>
+<td align="right"><b>118</b></td>
+<td align="right">25</td>
+<td><sub>Kyrenia, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -836,10 +836,10 @@
 | 202 | [Chrysanthos](https://github.com/chrysanthos) <sub>&#64;chrysanthos</sub> | **41** | 45 | <sub>Cyprus</sub> |
 | 203 | [anstylian](https://github.com/anstylian) <sub>&#64;anstylian</sub> | **41** | 36 | <sub>Cyprus</sub> |
 | 204 | [Emad](https://github.com/Emadram) <sub>&#64;Emadram</sub> | **41** | 36 | <sub>Cyprus</sub> |
-| 205 | [Aishah Ayomide Mabayoje](https://github.com/m-aishah) <sub>&#64;m-aishah</sub> | **40** | 74 | <sub>Northern Cyprus</sub> |
-| 206 | [lodz](https://github.com/loiclaudet) <sub>&#64;loiclaudet</sub> | **40** | 32 | <sub>cyprus</sub> |
-| 207 | [Zakhar Rodionov](https://github.com/zakrodionov) <sub>&#64;zakrodionov</sub> | **40** | 24 | <sub>Cyprus, Nicosia</sub> |
-| 208 | [Vitalii](https://github.com/Ravvioli) <sub>&#64;Ravvioli</sub> | **40** | 20 | <sub>Cyprus</sub> |
+| 205 | [Vitalii](https://github.com/Ravvioli) <sub>&#64;Ravvioli</sub> | **41** | 20 | <sub>Cyprus</sub> |
+| 206 | [Aishah Ayomide Mabayoje](https://github.com/m-aishah) <sub>&#64;m-aishah</sub> | **40** | 74 | <sub>Northern Cyprus</sub> |
+| 207 | [lodz](https://github.com/loiclaudet) <sub>&#64;loiclaudet</sub> | **40** | 32 | <sub>cyprus</sub> |
+| 208 | [Zakhar Rodionov](https://github.com/zakrodionov) <sub>&#64;zakrodionov</sub> | **40** | 24 | <sub>Cyprus, Nicosia</sub> |
 | 209 | [Sergei Lepinin (Сергей Лепинин)](https://github.com/SergioPerm) <sub>&#64;SergioPerm</sub> | **40** | 17 | <sub>Paphos, Cyprus</sub> |
 | 210 | [Pavlos Nicolaou](https://github.com/p4vlos) <sub>&#64;p4vlos</sub> | **39** | 125 | <sub>Cyprus</sub> |
 | 211 | [Ahad Ahmadi](https://github.com/codewithahad01) <sub>&#64;codewithahad01</sub> | **39** | 52 | <sub>Limassol, Cyprus</sub> |
@@ -1675,7 +1675,7 @@
 | North Cyprus | 7 | ▎ | #271 <a href="https://github.com/Pamphilemkp">&#64;Pamphilemkp</a> |
 | Northern Cyprus | 5 | ▎ | #5 <a href="https://github.com/lyushher">&#64;lyushher</a> |
 | Pafos | 5 | ▎ | #23 <a href="https://github.com/atercattus">&#64;atercattus</a> |
-| Kyrenia | 3 | ▏ | #61 <a href="https://github.com/asenabeshiktepeli">&#64;asenabeshiktepeli</a> |
+| Kyrenia | 3 | ▏ | #62 <a href="https://github.com/asenabeshiktepeli">&#64;asenabeshiktepeli</a> |
 | Nicosia Cyprus | 3 | ▏ | #411 <a href="https://github.com/Kyriakos-Michael">&#64;Kyriakos-Michael</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,822 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 1,823 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 0 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 687</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 693</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -737,8 +737,8 @@
 | 103 | [Jianrong Yu](https://github.com/YuJianrong) <sub>&#64;YuJianrong</sub> | **44** | 0 | <sub>San Francisco, US</sub> |
 | 104 | [Yonathan Sánchez](https://github.com/YonaZakkart) <sub>&#64;YonaZakkart</sub> | **43** | 17 | <sub>El Salvador</sub> |
 | 105 | [Forte11](https://github.com/Forte11Cuba) <sub>&#64;Forte11Cuba</sub> | **42** | 44 | <sub>El Salvador</sub> |
-| 106 | [Robert](https://github.com/Elixir-Software-Developer) <sub>&#64;Elixir-Software-Developer</sub> | **42** | 24 | <sub>San Salvador, El Salvador</sub> |
-| 107 | [Eliseo Arévalo](https://github.com/eliseo-arevalo) <sub>&#64;eliseo-arevalo</sub> | **41** | 71 | <sub>San Salvador, El Salvador</sub> |
+| 106 | [Eliseo Arévalo](https://github.com/eliseo-arevalo) <sub>&#64;eliseo-arevalo</sub> | **41** | 71 | <sub>San Salvador, El Salvador</sub> |
+| 107 | [Robert](https://github.com/Elixir-Software-Developer) <sub>&#64;Elixir-Software-Developer</sub> | **41** | 24 | <sub>San Salvador, El Salvador</sub> |
 | 108 | [Dan Espino](https://github.com/danespino) <sub>&#64;danespino</sub> | **41** | 11 | <sub>San Salvador, El Salvador</sub> |
 | 109 | [Jaime Mejía](https://github.com/jaimemejia) <sub>&#64;jaimemejia</sub> | **41** | 6 | <sub>El Salvador</sub> |
 | 110 | [Mark Seaborn](https://github.com/mseaborn) <sub>&#64;mseaborn</sub> | **41** | 0 | <sub>California, US</sub> |

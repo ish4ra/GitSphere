@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 715</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/RaymondCoplin"><img src="https://avatars.githubusercontent.com/u/4911690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaymondCoplin"><b>Raymond Coplin</b></a><br><sub>&#64;RaymondCoplin</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">44</td>
 <td><sub>Dominican Republic, Santo Domingo</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/xenomuta"><img src="https://avatars.githubusercontent.com/u/498704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xenomuta"><b>Rilke Petrosky Ulloa</b></a><br><sub>&#64;xenomuta</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">52</td>
 <td><sub>Santo Domingo, Dominican Republic</sub></td>
 </tr>

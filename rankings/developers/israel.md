@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 786</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -842,12 +842,12 @@
 | 208 | [Eliran Eliassy](https://github.com/eliraneliassy) <sub>&#64;eliraneliassy</sub> | **122** | 110 | <sub>Tel Aviv</sub> |
 | 209 | [Linoy Tsaban](https://github.com/linoytsaban) <sub>&#64;linoytsaban</sub> | **122** | 25 | <sub>Tel Aviv</sub> |
 | 210 | [George Djabarov](https://github.com/djabarovgeorge) <sub>&#64;djabarovgeorge</sub> | **122** | 21 | <sub>Tel Aviv, Israel</sub> |
-| 211 | [Lior Boord](https://github.com/liorboord) <sub>&#64;liorboord</sub> | **121** | 46 | <sub>Israel</sub> |
-| 212 | [Yisroel Mirsky](https://github.com/ymirsky) <sub>&#64;ymirsky</sub> | **121** | 19 | <sub>Israel</sub> |
-| 213 | [benny daon](https://github.com/daonb) <sub>&#64;daonb</sub> | **120** | 164 | <sub>Tel-Aviv</sub> |
+| 211 | [Yisroel Mirsky](https://github.com/ymirsky) <sub>&#64;ymirsky</sub> | **121** | 19 | <sub>Israel</sub> |
+| 212 | [benny daon](https://github.com/daonb) <sub>&#64;daonb</sub> | **120** | 164 | <sub>Tel-Aviv</sub> |
+| 213 | [Alon Fliess](https://github.com/alonf) <sub>&#64;alonf</sub> | **120** | 99 | <sub>Israel</sub> |
 | 214 | [Tomer Steinfeld](https://github.com/corevo) <sub>&#64;corevo</sub> | **120** | 51 | <sub>Tel Aviv</sub> |
-| 215 | [gal kahana](https://github.com/galkahana) <sub>&#64;galkahana</sub> | **120** | 40 | <sub>Israel</sub> |
-| 216 | [Alon Fliess](https://github.com/alonf) <sub>&#64;alonf</sub> | **119** | 99 | <sub>Israel</sub> |
+| 215 | [Lior Boord](https://github.com/liorboord) <sub>&#64;liorboord</sub> | **120** | 46 | <sub>Israel</sub> |
+| 216 | [gal kahana](https://github.com/galkahana) <sub>&#64;galkahana</sub> | **120** | 40 | <sub>Israel</sub> |
 | 217 | [Shlomo](https://github.com/ShlomoCode) <sub>&#64;ShlomoCode</sub> | **119** | 85 | <sub>Israel</sub> |
 | 218 | [Eva Prokofiev](https://github.com/ex16x41) <sub>&#64;ex16x41</sub> | **119** | 2 | <sub>Israel</sub> |
 | 219 | [Eyal Z](https://github.com/eyalz800) <sub>&#64;eyalz800</sub> | **117** | 211 | <sub>Israel</sub> |

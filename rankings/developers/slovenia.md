@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 697</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -778,11 +778,11 @@
 | 144 | [Iztok Jeras](https://github.com/jeras) <sub>&#64;jeras</sub> | **48** | 93 | <sub>Ljubljana, Slovenia</sub> |
 | 145 | [Matic Jurglič](https://github.com/jurgenwerk) <sub>&#64;jurgenwerk</sub> | **48** | 90 | <sub>Slovenija</sub> |
 | 146 | [Rok Fajfar](https://github.com/rokf) <sub>&#64;rokf</sub> | **48** | 84 | <sub>Slovenia</sub> |
-| 147 | [Urban Škudnik](https://github.com/uskudnik) <sub>&#64;uskudnik</sub> | **48** | 51 | <sub>Ljubljana, Slovenia</sub> |
-| 148 | [Patrick](https://github.com/patik123) <sub>&#64;patik123</sub> | **48** | 9 | <sub>Slovenia</sub> |
-| 149 | [Mario Rub](https://github.com/mario-rub) <sub>&#64;mario-rub</sub> | **48** | 2 | <sub>Slovenia</sub> |
-| 150 | [Andraž Bajt](https://github.com/edofic) <sub>&#64;edofic</sub> | **47** | 104 | <sub>Ljubljana, Slovenia</sub> |
-| 151 | [Mitja Bezenšek](https://github.com/MitjaBezensek) <sub>&#64;MitjaBezensek</sub> | **47** | 59 | <sub>Slovenia</sub> |
+| 147 | [Mitja Bezenšek](https://github.com/MitjaBezensek) <sub>&#64;MitjaBezensek</sub> | **48** | 59 | <sub>Slovenia</sub> |
+| 148 | [Urban Škudnik](https://github.com/uskudnik) <sub>&#64;uskudnik</sub> | **48** | 51 | <sub>Ljubljana, Slovenia</sub> |
+| 149 | [Patrick](https://github.com/patik123) <sub>&#64;patik123</sub> | **48** | 9 | <sub>Slovenia</sub> |
+| 150 | [Mario Rub](https://github.com/mario-rub) <sub>&#64;mario-rub</sub> | **48** | 2 | <sub>Slovenia</sub> |
+| 151 | [Andraž Bajt](https://github.com/edofic) <sub>&#64;edofic</sub> | **47** | 104 | <sub>Ljubljana, Slovenia</sub> |
 | 152 | [Lenart Rudel](https://github.com/lenart) <sub>&#64;lenart</sub> | **47** | 31 | <sub>Ljubljana, Slovenia</sub> |
 | 153 | [Vid Čufar](https://github.com/cufarvid) <sub>&#64;cufarvid</sub> | **47** | 25 | <sub>Ljubljana, Slovenia</sub> |
 | 154 | [Nik Jan Špruk](https://github.com/nyanSpruk) <sub>&#64;nyanSpruk</sub> | **47** | 25 | <sub>Slovenia</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 638</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 647</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -585,14 +585,14 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/oversleptt"><img src="https://avatars.githubusercontent.com/u/220172959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oversleptt"><b>slept / grox . . ^w°</b></a><br><sub>&#64;oversleptt</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">1</td>
 <td><sub>&#42; . island, docks, dw, mcyt, sikayd area, club</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/crucifixkill"><img src="https://avatars.githubusercontent.com/u/155371653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crucifixkill"><b>.ᐟ nova - moonberryyuri. on discord</b></a><br><sub>&#64;crucifixkill</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">0</td>
 <td><sub>𐔌 dw , mouthwashing , or party island ♡</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 705</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -917,16 +917,16 @@
 | 275 | [Artur Trifonov](https://github.com/arturtrifonov) <sub>&#64;arturtrifonov</sub> | **32** | 51 | <sub>Bratislava, Slovakia</sub> |
 | 276 | [Miro Koczka](https://github.com/mkoczka) <sub>&#64;mkoczka</sub> | **32** | 38 | <sub>Slovakia</sub> |
 | 277 | [DevVali](https://github.com/DevVali) <sub>&#64;DevVali</sub> | **32** | 14 | <sub>Slovakia</sub> |
-| 278 | [Peter Štovka](https://github.com/ptrstovka) <sub>&#64;ptrstovka</sub> | **32** | 0 | <sub>Presov</sub> |
-| 279 | [Andrej Hudec](https://github.com/pulzarraider) <sub>&#64;pulzarraider</sub> | **31** | 81 | <sub>Slovakia</sub> |
-| 280 | [Viliam Vadocz](https://github.com/ViliamVadocz) <sub>&#64;ViliamVadocz</sub> | **31** | 72 | <sub>Slovakia</sub> |
-| 281 | [Peter Paulis](https://github.com/peterpaulis) <sub>&#64;peterpaulis</sub> | **31** | 40 | <sub>Bratislava, Slovakia</sub> |
-| 282 | [Juraj Lutter](https://github.com/jurajlutter) <sub>&#64;jurajlutter</sub> | **31** | 30 | <sub>Bratislava, Slovakia</sub> |
-| 283 | [Igor Rjabinin](https://github.com/igor-kamil) <sub>&#64;igor-kamil</sub> | **31** | 27 | <sub>Bratislava, Slovakia</sub> |
-| 284 | [Ondrej Vaško](https://github.com/Lirt) <sub>&#64;Lirt</sub> | **31** | 24 | <sub>Poprad, Slovakia</sub> |
-| 285 | [Ľubo Kučera](https://github.com/lubo) <sub>&#64;lubo</sub> | **31** | 22 | <sub>Bratislava, Slovakia</sub> |
-| 286 | [Sebastian](https://github.com/xezrunner) <sub>&#64;xezrunner</sub> | **31** | 14 | <sub>Slovakia</sub> |
-| 287 | [Piotr Hass](https://github.com/phass) <sub>&#64;phass</sub> | **31** | 5 | <sub>Slovakia, Bratislava</sub> |
+| 278 | [Andrej Hudec](https://github.com/pulzarraider) <sub>&#64;pulzarraider</sub> | **31** | 81 | <sub>Slovakia</sub> |
+| 279 | [Viliam Vadocz](https://github.com/ViliamVadocz) <sub>&#64;ViliamVadocz</sub> | **31** | 72 | <sub>Slovakia</sub> |
+| 280 | [Peter Paulis](https://github.com/peterpaulis) <sub>&#64;peterpaulis</sub> | **31** | 40 | <sub>Bratislava, Slovakia</sub> |
+| 281 | [Juraj Lutter](https://github.com/jurajlutter) <sub>&#64;jurajlutter</sub> | **31** | 30 | <sub>Bratislava, Slovakia</sub> |
+| 282 | [Igor Rjabinin](https://github.com/igor-kamil) <sub>&#64;igor-kamil</sub> | **31** | 27 | <sub>Bratislava, Slovakia</sub> |
+| 283 | [Ondrej Vaško](https://github.com/Lirt) <sub>&#64;Lirt</sub> | **31** | 24 | <sub>Poprad, Slovakia</sub> |
+| 284 | [Ľubo Kučera](https://github.com/lubo) <sub>&#64;lubo</sub> | **31** | 22 | <sub>Bratislava, Slovakia</sub> |
+| 285 | [Sebastian](https://github.com/xezrunner) <sub>&#64;xezrunner</sub> | **31** | 14 | <sub>Slovakia</sub> |
+| 286 | [Piotr Hass](https://github.com/phass) <sub>&#64;phass</sub> | **31** | 5 | <sub>Slovakia, Bratislava</sub> |
+| 287 | [Peter Štovka](https://github.com/ptrstovka) <sub>&#64;ptrstovka</sub> | **31** | 0 | <sub>Presov</sub> |
 | 288 | [Matej Fandl](https://github.com/mfandl) <sub>&#64;mfandl</sub> | **30** | 44 | <sub>Bratislava, Slovakia</sub> |
 | 289 | [Patrik Mäsiar](https://github.com/patrikmasiar) <sub>&#64;patrikmasiar</sub> | **30** | 40 | <sub>Trencin, Slovakia</sub> |
 | 290 | [Matej Žilák](https://github.com/teo-sk) <sub>&#64;teo-sk</sub> | **30** | 36 | <sub>Bratislava, Slovakia</sub> |
@@ -1679,7 +1679,7 @@
 | Bratislava Slovakia | 3 | ▏ | #20 <a href="https://github.com/haad">&#64;haad</a> |
 | Banska Bystrica | 3 | ▏ | #46 <a href="https://github.com/amosbastian">&#64;amosbastian</a> |
 | Prešov | 3 | ▏ | #220 <a href="https://github.com/vzahradnik">&#64;vzahradnik</a> |
-| Presov | 3 | ▏ | #278 <a href="https://github.com/ptrstovka">&#64;ptrstovka</a> |
+| Presov | 3 | ▏ | #287 <a href="https://github.com/ptrstovka">&#64;ptrstovka</a> |
 | Bratislava - Slovakia | 3 | ▏ | #883 <a href="https://github.com/chungngoops">&#64;chungngoops</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

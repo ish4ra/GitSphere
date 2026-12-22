@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 536</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1422,9 +1422,9 @@
 | 764 | [Emil](https://github.com/nurbekovemil) <sub>&#64;nurbekovemil</sub> | **7** | 35 | <sub>Kyrgyzstan bishkek</sub> |
 | 765 | [Andrew Peshko](https://github.com/sttshka) <sub>&#64;sttshka</sub> | **7** | 35 | <sub>Bishkek</sub> |
 | 766 | [Aizada](https://github.com/Aizada30) <sub>&#64;Aizada30</sub> | **7** | 33 | <sub>Bishkek</sub> |
-| 767 | [Beka](https://github.com/beka009-12) <sub>&#64;beka009-12</sub> | **7** | 31 | <sub>Bishkek</sub> |
-| 768 | [Manas](https://github.com/ManassAsylbek) <sub>&#64;ManassAsylbek</sub> | **7** | 31 | <sub>Kyrgyzstan</sub> |
-| 769 | [Aziret](https://github.com/Aziret890) <sub>&#64;Aziret890</sub> | **7** | 30 | <sub>Kyrgyztan, Bishkek</sub> |
+| 767 | [Manas](https://github.com/ManassAsylbek) <sub>&#64;ManassAsylbek</sub> | **7** | 31 | <sub>Kyrgyzstan</sub> |
+| 768 | [Aziret](https://github.com/Aziret890) <sub>&#64;Aziret890</sub> | **7** | 30 | <sub>Kyrgyztan, Bishkek</sub> |
+| 769 | [Beka](https://github.com/beka009-12) <sub>&#64;beka009-12</sub> | **7** | 30 | <sub>Bishkek</sub> |
 | 770 | [Erik Sultanaliev](https://github.com/ersul4ik) <sub>&#64;ersul4ik</sub> | **7** | 30 | <sub>Bishkek</sub> |
 | 771 | [Ulan Ashirov](https://github.com/UlanAshirov) <sub>&#64;UlanAshirov</sub> | **7** | 30 | <sub>Kyrgyzstan/Bishkek</sub> |
 | 772 | [damilurg](https://github.com/damilurg) <sub>&#64;damilurg</sub> | **7** | 29 | <sub>Kyrgyzstan, Bishkek</sub> |
