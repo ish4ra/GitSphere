@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 789</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 799</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -799,8 +799,8 @@
 | 165 | [Jinyoung Eom](https://github.com/eomjinyoung) <sub>&#64;eomjinyoung</sub> | **460** | 80 | <sub>SOUTH KOREA</sub> |
 | 166 | [Sungdong Kim](https://github.com/DSKSD) <sub>&#64;DSKSD</sub> | **460** | 57 | <sub>Seoul</sub> |
 | 167 | [Heewon Jeon(gogamza)](https://github.com/haven-jeon) <sub>&#64;haven-jeon</sub> | **459** | 146 | <sub>Seoul,Korea</sub> |
-| 168 | [강수진](https://github.com/sujinnaljin) <sub>&#64;sujinnaljin</sub> | **459** | 64 | <sub>Seoul, SouthKorea</sub> |
-| 169 | [Chungsub Kim](https://github.com/subicura) <sub>&#64;subicura</sub> | **458** | 114 | <sub>seoul</sub> |
+| 168 | [Chungsub Kim](https://github.com/subicura) <sub>&#64;subicura</sub> | **459** | 114 | <sub>seoul</sub> |
+| 169 | [강수진](https://github.com/sujinnaljin) <sub>&#64;sujinnaljin</sub> | **459** | 64 | <sub>Seoul, SouthKorea</sub> |
 | 170 | [Hyunjae Chung](https://github.com/lidarbtc) <sub>&#64;lidarbtc</sub> | **458** | 80 | <sub>South Korea</sub> |
 | 171 | [Theo(TaeHwan)](https://github.com/taehwandev) <sub>&#64;taehwandev</sub> | **458** | 49 | <sub>South Korea</sub> |
 | 172 | [Johnson Lee](https://github.com/johnsonlee) <sub>&#64;johnsonlee</sub> | **457** | 230 | <sub>Seoul</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,358 attributed developers are tracked; the cutoff is 149 followers.
+- Organizations are excluded. 2,372 attributed developers are tracked; the cutoff is 149 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

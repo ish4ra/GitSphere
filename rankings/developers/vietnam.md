@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 711</sub></a> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 720</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1075,16 +1075,16 @@
 | 433 | [Hung Vu](https://github.com/hungdev) <sub>&#64;hungdev</sub> | **108** | 482 | <sub>Ha Noi, Viet Nam</sub> |
 | 434 | [NNB](https://github.com/NNBnh) <sub>&#64;NNBnh</sub> | **108** | 109 | <sub>Hà Nội</sub> |
 | 435 | [Tuan Truong](https://github.com/tuan188) <sub>&#64;tuan188</sub> | **108** | 59 | <sub>Hanoi, Vietnam</sub> |
-| 436 | [LuckyResearch Labs](https://github.com/LuckyResearch) <sub>&#64;LuckyResearch</sub> | **108** | 30 | <sub>Viet Nam</sub> |
+| 436 | [LuckyResearch Labs](https://github.com/LuckyResearch) <sub>&#64;LuckyResearch</sub> | **108** | 31 | <sub>Viet Nam</sub> |
 | 437 | [SonZinDev](https://github.com/hongsonjs) <sub>&#64;hongsonjs</sub> | **108** | 8 | <sub>Hanoi City, Vietnam</sub> |
 | 438 | [TRINH MINH HAI](https://github.com/haitm36) <sub>&#64;haitm36</sub> | **108** | 1 | <sub>THANH HÓA</sub> |
 | 439 | [Lam Pham](https://github.com/completejavascript) <sub>&#64;completejavascript</sub> | **107** | 133 | <sub>Vietnam</sub> |
 | 440 | [Van-Loc Nguyen](https://github.com/vanloc1808) <sub>&#64;vanloc1808</sub> | **107** | 21 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 441 | [Nguyễn Tiến Hội](https://github.com/reddevilc1) <sub>&#64;reddevilc1</sub> | **107** | 19 | <sub>Việt Nam</sub> |
-| 442 | [The Tute](https://github.com/theanh3695) <sub>&#64;theanh3695</sub> | **107** | 8 | <sub>VIETNAME</sub> |
-| 443 | [Tuan](https://github.com/tuanbit) <sub>&#64;tuanbit</sub> | **107** | 1 | <sub>Viet Nam</sub> |
-| 444 | [Kiet Le](https://github.com/zenkiet) <sub>&#64;zenkiet</sub> | **106** | 98 | <sub>Ho Chi Minh, Viet Nam</sub> |
-| 445 | [Le Academy](https://github.com/codegymdanang) <sub>&#64;codegymdanang</sub> | **106** | 91 | <sub>Da Nang</sub> |
+| 441 | [The Tute](https://github.com/theanh3695) <sub>&#64;theanh3695</sub> | **107** | 8 | <sub>VIETNAME</sub> |
+| 442 | [Tuan](https://github.com/tuanbit) <sub>&#64;tuanbit</sub> | **107** | 1 | <sub>Viet Nam</sub> |
+| 443 | [Kiet Le](https://github.com/zenkiet) <sub>&#64;zenkiet</sub> | **106** | 98 | <sub>Ho Chi Minh, Viet Nam</sub> |
+| 444 | [Le Academy](https://github.com/codegymdanang) <sub>&#64;codegymdanang</sub> | **106** | 91 | <sub>Da Nang</sub> |
+| 445 | [Nguyễn Tiến Hội](https://github.com/reddevilc1) <sub>&#64;reddevilc1</sub> | **106** | 19 | <sub>Việt Nam</sub> |
 | 446 | [Hai Nguyen](https://github.com/ng-hai) <sub>&#64;ng-hai</sub> | **106** | 8 | <sub>Saigon, Vietnam</sub> |
 | 447 | [Near Huscarl](https://github.com/NearHuscarl) <sub>&#64;NearHuscarl</sub> | **105** | 110 | <sub>HCM City - Vietnam</sub> |
 | 448 | [Htet Naing (Rex)](https://github.com/rex-9) <sub>&#64;rex-9</sub> | **104** | 108 | <sub>Vietnam</sub> |
@@ -1176,14 +1176,14 @@
 | 526 | [Lê Hậu](https://github.com/howljs) <sub>&#64;howljs</sub> | **90** | 9 | <sub>Ho Chi Minh city, Vietnam</sub> |
 | 527 | [Nguyễn Ngọc Anh Tú](https://github.com/k4z3x0r) <sub>&#64;k4z3x0r</sub> | **90** | 6 | <sub>Vietnam (UTC+7)</sub> |
 | 528 | [TayJava](https://github.com/luongquoctay87) <sub>&#64;luongquoctay87</sub> | **90** | 6 | <sub>Hanoi - Vietnam</sub> |
-| 529 | [nguyen tuannghia](https://github.com/nguyentuannghia) <sub>&#64;nguyentuannghia</sub> | **90** | 1 | <sub>vietnam</sub> |
-| 530 | [Nguyễn Quốc An](https://github.com/an678-mhg) <sub>&#64;an678-mhg</sub> | **90** | 0 | <sub>HCM, VN</sub> |
-| 531 | [Đinh Xuân Vũ](https://github.com/dxv2k) <sub>&#64;dxv2k</sub> | **89** | 134 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 532 | [Việt Hùng](https://github.com/hunglc007) <sub>&#64;hunglc007</sub> | **89** | 28 | <sub>Hanoi, VietNam</sub> |
-| 533 | [Cam Nguyen Tran](https://github.com/cnmeow) <sub>&#64;cnmeow</sub> | **89** | 24 | <sub>Vietnam</sub> |
-| 534 | [Thế Anh Cao](https://github.com/phanmemkhoinghiep) <sub>&#64;phanmemkhoinghiep</sub> | **89** | 21 | <sub>Vietnam</sub> |
-| 535 | [Maru Design Studio](https://github.com/marudesignstudio) <sub>&#64;marudesignstudio</sub> | **89** | 10 | <sub>Vietnam</sub> |
-| 536 | [T-Troll](https://github.com/T-Troll) <sub>&#64;T-Troll</sub> | **89** | 6 | <sub>Vietnam</sub> |
+| 529 | [T-Troll](https://github.com/T-Troll) <sub>&#64;T-Troll</sub> | **90** | 6 | <sub>Vietnam</sub> |
+| 530 | [nguyen tuannghia](https://github.com/nguyentuannghia) <sub>&#64;nguyentuannghia</sub> | **90** | 1 | <sub>vietnam</sub> |
+| 531 | [Nguyễn Quốc An](https://github.com/an678-mhg) <sub>&#64;an678-mhg</sub> | **90** | 0 | <sub>HCM, VN</sub> |
+| 532 | [Đinh Xuân Vũ](https://github.com/dxv2k) <sub>&#64;dxv2k</sub> | **89** | 134 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 533 | [Việt Hùng](https://github.com/hunglc007) <sub>&#64;hunglc007</sub> | **89** | 28 | <sub>Hanoi, VietNam</sub> |
+| 534 | [Cam Nguyen Tran](https://github.com/cnmeow) <sub>&#64;cnmeow</sub> | **89** | 24 | <sub>Vietnam</sub> |
+| 535 | [Thế Anh Cao](https://github.com/phanmemkhoinghiep) <sub>&#64;phanmemkhoinghiep</sub> | **89** | 21 | <sub>Vietnam</sub> |
+| 536 | [Maru Design Studio](https://github.com/marudesignstudio) <sub>&#64;marudesignstudio</sub> | **89** | 10 | <sub>Vietnam</sub> |
 | 537 | [Nguyễn Duy Hiếu](https://github.com/nguyenduyhieukma) <sub>&#64;nguyenduyhieukma</sub> | **89** | 4 | <sub>Việt Nam</sub> |
 | 538 | [son mai](https://github.com/sonmai2912) <sub>&#64;sonmai2912</sub> | **89** | 1 | <sub>hanoi, vietnam</sub> |
 | 539 | [Nguyễn Hoài Nam](https://github.com/hoainam10th123) <sub>&#64;hoainam10th123</sub> | **89** | 0 | <sub>Long Xuyên, An Giang, Việt Nam</sub> |

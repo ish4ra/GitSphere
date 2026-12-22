@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/chengsokdara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chengsokdara/use-whisper"><b>chengsokdara/use-whisper</b></a><br><sub>React hook for OpenAI Whisper with speech recorder, real-time transcription, and silence removal built-in</sub></td>
-<td align="right"><b>784</b></td>
+<td align="right"><b>783</b></td>
 <td align="right">139</td>
 <td>TypeScript</td>
 </tr>
@@ -737,7 +737,7 @@
 | CSS | 11 | ██▋ | 7.3k | #1 <a href="https://github.com/drgullin/icheck">drgullin/icheck</a> |
 | HTML | 9 | ██▏ | 43 | #22 <a href="https://github.com/DEVPRIMIS/dsprimis-portfolios">DEVPRIMIS/dsprimis-portfolios</a> |
 | Python | 7 | █▊ | 158 | #4 <a href="https://github.com/perjayro/Facebook_brute">perjayro/Facebook&#95;brute</a> |
-| TypeScript | 6 | █▌ | 810 | #2 <a href="https://github.com/chengsokdara/use-whisper">chengsokdara/use-whisper</a> |
+| TypeScript | 6 | █▌ | 809 | #2 <a href="https://github.com/chengsokdara/use-whisper">chengsokdara/use-whisper</a> |
 | Dart | 3 | ▊ | 19 | #17 <a href="https://github.com/didierganthier/track_covid">didierganthier/track&#95;covid</a> |
 | Ruby | 3 | ▊ | 14 | #32 <a href="https://github.com/certilremy/moncash_ruby">certilremy/moncash&#95;ruby</a> |
 | C | 2 | ▌ | 80 | #5 <a href="https://github.com/uael/sv">uael/sv</a> |

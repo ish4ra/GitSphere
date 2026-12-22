@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 720</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 728</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
 
 </div>
 
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/YuriSizov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YuriSizov/boscaceoil-blue"><b>YuriSizov/boscaceoil-blue</b></a><br><sub>A beginner-friendly music making app.</sub></td>
-<td align="right"><b>850</b></td>
+<td align="right"><b>849</b></td>
 <td align="right">44</td>
 <td>GDScript</td>
 </tr>
@@ -396,15 +396,15 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/kristijanhusak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristijanhusak/vim-dadbod-completion"><b>kristijanhusak/vim-dadbod-completion</b></a><br><sub>Database autocompletion powered by https://github.com/tpope/vim-dadbod</sub></td>
-<td align="right"><b>802</b></td>
+<td align="right"><b>801</b></td>
 <td align="right">43</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/stefanpejcic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanpejcic/OpenPanel"><b>stefanpejcic/OpenPanel</b></a><br><sub>Open source web hosting control panel built around containers ✌️</sub></td>
-<td align="right"><b>797</b></td>
-<td align="right">120</td>
+<td align="right"><b>800</b></td>
+<td align="right">121</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -753,7 +753,7 @@
 | Ruby | 1 | ▌ | 1.1k | #36 <a href="https://github.com/nikolalsvk/render_async">nikolalsvk/render&#95;async</a> |
 | Vue | 1 | ▌ | 975 | #40 <a href="https://github.com/Wlada/vue-carousel-3d">Wlada/vue-carousel-3d</a> |
 | Nix | 1 | ▌ | 896 | #47 <a href="https://github.com/namishh/crystal">namishh/crystal</a> |
-| GDScript | 1 | ▌ | 850 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
+| GDScript | 1 | ▌ | 849 | #49 <a href="https://github.com/YuriSizov/boscaceoil-blue">YuriSizov/boscaceoil-blue</a> |
 | CSS | 1 | ▌ | 706 | #65 <a href="https://github.com/StefanKovac/flex-layout-attribute">StefanKovac/flex-layout-attribute</a> |
 | Markdown | 1 | ▌ | 574 | #80 <a href="https://github.com/stn1slv/awesome-integration">stn1slv/awesome-integration</a> |
 | Lua | 1 | ▌ | 475 | #98 <a href="https://github.com/saxon1964/neovim-tips">saxon1964/neovim-tips</a> |

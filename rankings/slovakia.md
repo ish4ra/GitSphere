@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 718</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 725</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;114k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Kotlin &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;114k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Kotlin &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SK.json">JSON</a>
 
 </div>
 
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Notes"><b>SimpleMobileTools/Simple-Notes</b></a><br><sub>A simple textfield for adding quick notes without ads.</sub></td>
 <td align="right"><b>873</b></td>
-<td align="right">284</td>
+<td align="right">283</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -257,14 +257,14 @@
 <td align="right">34</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Contacts"><b>SimpleMobileTools/Simple-Contacts</b></a><br><sub>Easy and quick contact management with no ads, handles groups and favorites too.</sub></td>
 <td align="right"><b>827</b></td>
-<td align="right">258</td>
+<td align="right">257</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Camera"><b>SimpleMobileTools/Simple-Camera</b></a><br><sub>Quick photo and video camera with a flash, customizable aspect ratio.</sub></td>
 <td align="right"><b>806</b></td>
-<td align="right">285</td>
+<td align="right">284</td>
 <td>Kotlin</td>
 </tr>
 <tr>

@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/miohtama"><img src="https://avatars.githubusercontent.com/u/49922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miohtama"><b>Mikko Ohtamaa</b></a><br><sub>&#64;miohtama · 572 followers</sub></td>
+<td><a href="https://github.com/miohtama"><img src="https://avatars.githubusercontent.com/u/49922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miohtama"><b>Mikko Ohtamaa</b></a><br><sub>&#64;miohtama · 571 followers</sub></td>
 <td align="right"><b>6,363</b></td>
 <td align="right">4,086</td>
 <td align="right">2,234</td>

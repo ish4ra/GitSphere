@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 801</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;184k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HU.json">JSON</a>
 
 </div>
 
@@ -439,14 +439,14 @@
 <td align="right">60</td>
 <td><img src="https://github.com/bitrise-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitrise-io/bitrise"><b>bitrise-io/bitrise</b></a><br><sub>Bitrise runner CLI - run your automations on your Mac or Linux machine -</sub></td>
 <td align="right"><b>905</b></td>
-<td align="right">132</td>
+<td align="right">133</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/everit-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/everit-org/json-schema"><b>everit-org/json-schema</b></a><br><sub>JSON Schema validator for java, based on the org.json API</sub></td>
 <td align="right"><b>898</b></td>
-<td align="right">279</td>
+<td align="right">280</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/rdbende.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rdbende/Azure-ttk-theme"><b>rdbende/Azure-ttk-theme</b></a><br><sub>A stunning modern theme for ttk inspired by Fluent Design 💠</sub></td>
-<td align="right"><b>851</b></td>
+<td align="right"><b>852</b></td>
 <td align="right">141</td>
 <td>Tcl</td>
 </tr>
@@ -508,14 +508,14 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/banzaicloud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banzaicloud/koperator"><b>banzaicloud/koperator</b></a> <sub>archived</sub><br><sub>Oh no! Yet another Apache Kafka operator for Kubernetes</sub></td>
-<td align="right"><b>787</b></td>
+<td align="right"><b>786</b></td>
 <td align="right">197</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/omnetpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnetpp/omnetpp"><b>omnetpp/omnetpp</b></a><br><sub>OMNeT++ Discrete Event Simulator</sub></td>
-<td align="right"><b>777</b></td>
+<td align="right"><b>778</b></td>
 <td align="right">179</td>
 <td>C</td>
 </tr>

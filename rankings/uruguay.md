@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 632</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 640</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Vextil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vextil/Wwise-Unpacker"><b>Vextil/Wwise-Unpacker</b></a><br><sub>Unpack game audio Wwise files (pck, bnk)</sub></td>
-<td align="right"><b>815</b></td>
+<td align="right"><b>816</b></td>
 <td align="right">119</td>
 <td>Batchfile</td>
 </tr>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/zzseba78.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zzseba78/Kick-Off"><b>zzseba78/Kick-Off</b></a><br><sub>UIkit 3 Starter Layout / Templates - Quick start for your UIkit 3 project!</sub></td>
 <td align="right"><b>787</b></td>
-<td align="right">171</td>
+<td align="right">170</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | Dart | 2 | ▊ | 1.6k | #10 <a href="https://github.com/SongTube/SongTube-App">SongTube/SongTube-App</a> |
 | C++ | 2 | ▊ | 860 | #22 <a href="https://github.com/git-artes/gr-tempest">git-artes/gr-tempest</a> |
 | Clojure | 2 | ▊ | 366 | #80 <a href="https://github.com/jpmonettas/clograms">jpmonettas/clograms</a> |
-| Batchfile | 1 | ▍ | 815 | #17 <a href="https://github.com/Vextil/Wwise-Unpacker">Vextil/Wwise-Unpacker</a> |
+| Batchfile | 1 | ▍ | 816 | #17 <a href="https://github.com/Vextil/Wwise-Unpacker">Vextil/Wwise-Unpacker</a> |
 | PHP | 1 | ▍ | 683 | #21 <a href="https://github.com/andres-montanez/Magallanes">andres-montanez/Magallanes</a> |
 | Pascal | 1 | ▍ | 476 | #28 <a href="https://github.com/URUWorks/TeroSubtitler">URUWorks/TeroSubtitler</a> |
 | Perl | 1 | ▍ | 257 | #56 <a href="https://github.com/httpdss/collectd-web">httpdss/collectd-web</a> |

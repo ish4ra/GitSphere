@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 631</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 638</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/musungare-tanaka"><img src="https://avatars.githubusercontent.com/u/115931503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musungare-tanaka"><b>Tanaka Musungare Wonder</b></a><br><sub>&#64;musungare-tanaka</sub></td>
 <td align="right"><b>108</b></td>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><sub>Harare</sub></td>
 </tr>
 <tr>

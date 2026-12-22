@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 594</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>28,945</b></td>
+<td align="right"><b>28,947</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -796,13 +796,13 @@
 | 162 | [eao197](https://github.com/eao197) <sub>&#64;eao197</sub> | **35** | 39 | <sub>Homyel, Belarus</sub> |
 | 163 | [Artsiom-Mazurkevich](https://github.com/Artsiom-Mazurkevich) <sub>&#64;Artsiom-Mazurkevich</sub> | **35** | 24 | <sub>Belarus</sub> |
 | 164 | [Aliaksandr Kliujeŭ](https://github.com/PlagaMedicum) <sub>&#64;PlagaMedicum</sub> | **34** | 39 | <sub>Belarus</sub> |
-| 165 | [Andrew Avdeev](https://github.com/aandrewww) <sub>&#64;aandrewww</sub> | **34** | 37 | <sub>Belarus</sub> |
-| 166 | [Nick Pupko](https://github.com/npupko) <sub>&#64;npupko</sub> | **34** | 24 | <sub>Belarus, Minsk</sub> |
-| 167 | [Alexander Mohorev](https://github.com/mohorev) <sub>&#64;mohorev</sub> | **34** | 15 | <sub>Belarus, Minsk</sub> |
-| 168 | [Chichikaylo Vitaliy](https://github.com/Briclyaz) <sub>&#64;Briclyaz</sub> | **34** | 7 | <sub>Belarus</sub> |
-| 169 | [Alex Shkor](https://github.com/AlexShkor) <sub>&#64;AlexShkor</sub> | **33** | 73 | <sub>Minsk, Belarus</sub> |
-| 170 | [Aliaksei](https://github.com/roadhump) <sub>&#64;roadhump</sub> | **33** | 47 | <sub>Belarus, Minsk</sub> |
-| 171 | [kolo](https://github.com/koloideal) <sub>&#64;koloideal</sub> | **33** | 39 | <sub>Belarus</sub> |
+| 165 | [Nick Pupko](https://github.com/npupko) <sub>&#64;npupko</sub> | **34** | 24 | <sub>Belarus, Minsk</sub> |
+| 166 | [Alexander Mohorev](https://github.com/mohorev) <sub>&#64;mohorev</sub> | **34** | 15 | <sub>Belarus, Minsk</sub> |
+| 167 | [Chichikaylo Vitaliy](https://github.com/Briclyaz) <sub>&#64;Briclyaz</sub> | **34** | 7 | <sub>Belarus</sub> |
+| 168 | [Alex Shkor](https://github.com/AlexShkor) <sub>&#64;AlexShkor</sub> | **33** | 73 | <sub>Minsk, Belarus</sub> |
+| 169 | [Aliaksei](https://github.com/roadhump) <sub>&#64;roadhump</sub> | **33** | 47 | <sub>Belarus, Minsk</sub> |
+| 170 | [kolo](https://github.com/koloideal) <sub>&#64;koloideal</sub> | **33** | 39 | <sub>Belarus</sub> |
+| 171 | [Andrew Avdeev](https://github.com/aandrewww) <sub>&#64;aandrewww</sub> | **33** | 37 | <sub>Belarus</sub> |
 | 172 | [Vital Ozierski](https://github.com/Ozerich) <sub>&#64;Ozerich</sub> | **33** | 37 | <sub>Belarus, Minsk</sub> |
 | 173 | [Mikalai Daronin](https://github.com/lassana) <sub>&#64;lassana</sub> | **33** | 33 | <sub>Brest, Belarus</sub> |
 | 174 | [Vyacheslav Rineisky](https://github.com/rineisky) <sub>&#64;rineisky</sub> | **33** | 15 | <sub>Minsk, Belarus</sub> |

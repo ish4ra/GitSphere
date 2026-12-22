@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 785</sub></a> |
+| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/angelabauer"><img src="https://avatars.githubusercontent.com/u/8798027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelabauer"><b>Angela Yu</b></a><br><sub>&#64;angelabauer</sub></td>
-<td align="right"><b>20,615</b></td>
+<td align="right"><b>20,613</b></td>
 <td align="right">46</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/danielroe"><img src="https://avatars.githubusercontent.com/u/28706372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielroe"><b>Daniel Roe</b></a><br><sub>&#64;danielroe</sub></td>
-<td align="right"><b>6,120</b></td>
+<td align="right"><b>6,121</b></td>
 <td align="right">921</td>
 <td><sub>Edinburgh, UK</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/willmcgugan"><img src="https://avatars.githubusercontent.com/u/554369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willmcgugan"><b>Will McGugan</b></a><br><sub>&#64;willmcgugan</sub></td>
-<td align="right"><b>5,246</b></td>
+<td align="right"><b>5,247</b></td>
 <td align="right">44</td>
 <td><sub>Edinburgh, UK</sub></td>
 </tr>
@@ -1207,10 +1207,10 @@
 | 557 | [Adam Stuart](https://github.com/adstuart) <sub>&#64;adstuart</sub> | **623** | 51 | <sub>United Kingdom</sub> |
 | 558 | [Daniel Card](https://github.com/mr-r3b00t) <sub>&#64;mr-r3b00t</sub> | **622** | 383 | <sub>London</sub> |
 | 559 | [Raouf Rahiche](https://github.com/Rahiche) <sub>&#64;Rahiche</sub> | **622** | 116 | <sub>London, UK</sub> |
-| 560 | [Kris Jenkins](https://github.com/krisajenkins) <sub>&#64;krisajenkins</sub> | **621** | 321 | <sub>London</sub> |
-| 561 | [Cristian Garcia](https://github.com/cgarciae) <sub>&#64;cgarciae</sub> | **621** | 230 | <sub>UK</sub> |
-| 562 | [Stan Lo](https://github.com/st0012) <sub>&#64;st0012</sub> | **621** | 81 | <sub>London</sub> |
-| 563 | [Cláudio Toledo](https://github.com/claudio-toledo) <sub>&#64;claudio-toledo</sub> | **621** | 78 | <sub>London</sub> |
+| 560 | [Stan Lo](https://github.com/st0012) <sub>&#64;st0012</sub> | **621** | 81 | <sub>London</sub> |
+| 561 | [Cláudio Toledo](https://github.com/claudio-toledo) <sub>&#64;claudio-toledo</sub> | **621** | 78 | <sub>London</sub> |
+| 562 | [Kris Jenkins](https://github.com/krisajenkins) <sub>&#64;krisajenkins</sub> | **620** | 321 | <sub>London</sub> |
+| 563 | [Cristian Garcia](https://github.com/cgarciae) <sub>&#64;cgarciae</sub> | **620** | 230 | <sub>UK</sub> |
 | 564 | [Junhyuk Oh](https://github.com/junhyukoh) <sub>&#64;junhyukoh</sub> | **620** | 8 | <sub>London, UK</sub> |
 | 565 | [xenodium](https://github.com/xenodium) <sub>&#64;xenodium</sub> | **619** | 130 | <sub>London, UK</sub> |
 | 566 | [Andrew Cutts](https://github.com/acgeospatial) <sub>&#64;acgeospatial</sub> | **619** | 41 | <sub>West Sussex</sub> |

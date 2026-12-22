@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 714</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin</sub></td>
-<td align="right"><b>37,586</b></td>
+<td align="right"><b>37,585</b></td>
 <td align="right">172</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -584,31 +584,31 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/mkruselj"><img src="https://avatars.githubusercontent.com/u/2393720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkruselj"><b>EvilDragon</b></a><br><sub>&#64;mkruselj</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">44</td>
+<td><sub>Croatia</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/LeonardM01"><img src="https://avatars.githubusercontent.com/u/86668031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeonardM01"><b>Leonard Martinis</b></a><br><sub>&#64;LeonardM01</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">28</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/maliMirkec"><img src="https://avatars.githubusercontent.com/u/2345786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maliMirkec"><b>Silvestar Bistrović</b></a><br><sub>&#64;maliMirkec</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">62</td>
 <td><sub>Osijek, Croatia</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/bstrahija"><img src="https://avatars.githubusercontent.com/u/125499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bstrahija"><b>Boris Strahija</b></a><br><sub>&#64;bstrahija</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">45</td>
 <td><sub>Croatia, Čakovec</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/mkruselj"><img src="https://avatars.githubusercontent.com/u/2393720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkruselj"><b>EvilDragon</b></a><br><sub>&#64;mkruselj</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">44</td>
-<td><sub>Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>

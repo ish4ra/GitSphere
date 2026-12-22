@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 708</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 714</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Blarc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blarc/ai-commits-intellij-plugin"><b>Blarc/ai-commits-intellij-plugin</b></a><br><sub>AI Commits for IntelliJ based IDEs/Android Studio.</sub></td>
-<td align="right"><b>872</b></td>
+<td align="right"><b>873</b></td>
 <td align="right">69</td>
 <td>Kotlin</td>
 </tr>
@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/bokysan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bokysan/docker-postfix"><b>bokysan/docker-postfix</b></a><br><sub>Multi architecture simple SMTP server (postfix null relay) host for your Docker and Kubernetes containers. Based on Deb…</sub></td>
-<td align="right"><b>836</b></td>
-<td align="right">177</td>
+<td align="right"><b>839</b></td>
+<td align="right">179</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | OCaml | 2 | ▊ | 1.9k | #18 <a href="https://github.com/andrejbauer/plzoo">andrejbauer/plzoo</a> |
 | Java | 2 | ▊ | 1.4k | #32 <a href="https://github.com/blazsolar/FlowLayout">blazsolar/FlowLayout</a> |
 | Erlang | 1 | ▍ | 1.9k | #16 <a href="https://github.com/biokoda/actordb">biokoda/actordb</a> |
-| Kotlin | 1 | ▍ | 872 | #28 <a href="https://github.com/Blarc/ai-commits-intellij-plugin">Blarc/ai-commits-intellij-plugin</a> |
+| Kotlin | 1 | ▍ | 873 | #28 <a href="https://github.com/Blarc/ai-commits-intellij-plugin">Blarc/ai-commits-intellij-plugin</a> |
 | Cuda | 1 | ▍ | 729 | #34 <a href="https://github.com/jzbontar/mc-cnn">jzbontar/mc-cnn</a> |
 | CoffeeScript | 1 | ▍ | 712 | #38 <a href="https://github.com/alekseykulikov/backbone-offline">alekseykulikov/backbone-offline</a> |
 | Pascal | 1 | ▍ | 515 | #49 <a href="https://github.com/gabr42/OmniThreadLibrary">gabr42/OmniThreadLibrary</a> |

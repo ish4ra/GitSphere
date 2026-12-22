@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 692</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 698</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -500,51 +500,51 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/ce0th"><img src="https://avatars.githubusercontent.com/u/45222492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ce0th"><b>Serik Serikbay</b></a><br><sub>&#64;ce0th</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">17</td>
+<td><sub>Almaty, Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/Shevchik"><img src="https://avatars.githubusercontent.com/u/1553020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shevchik"><b>Denis Shevchenko</b></a><br><sub>&#64;Shevchik</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">15</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Kirill8805"><img src="https://avatars.githubusercontent.com/u/126455983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kirill8805"><b>WebStudioPvl</b></a><br><sub>&#64;Kirill8805</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">21</td>
 <td><sub>Kazakstan</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/temirlanZH"><img src="https://avatars.githubusercontent.com/u/86709653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temirlanZH"><b>tima?!</b></a><br><sub>&#64;temirlanZH</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">86</td>
 <td><sub>Astana, Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/drugoi"><img src="https://avatars.githubusercontent.com/u/1858708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drugoi"><b>Nikita Bayev</b></a><br><sub>&#64;drugoi</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">58</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/0x7CFE"><img src="https://avatars.githubusercontent.com/u/3784017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x7CFE"><b>Dmitry</b></a><br><sub>&#64;0x7CFE</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">21</td>
 <td><sub>Almaty</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/anuveyatsu"><img src="https://avatars.githubusercontent.com/u/17809581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anuveyatsu"><b>Anuar Ustayev (aka Anu)</b></a><br><sub>&#64;anuveyatsu</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">99</td>
-<td><sub>Almaty, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/ce0th"><img src="https://avatars.githubusercontent.com/u/45222492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ce0th"><b>Serik Serikbay</b></a><br><sub>&#64;ce0th</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">17</td>
 <td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,222 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,237 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

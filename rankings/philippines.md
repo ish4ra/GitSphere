@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 778</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,14 +256,14 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/solatis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/solatis/claude-config"><b>solatis/claude-config</b></a><br><sub>My claude code customizations / config.</sub></td>
-<td align="right"><b>916</b></td>
+<td align="right"><b>915</b></td>
 <td align="right">131</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/sejjy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sejjy/mechabar"><b>sejjy/mechabar</b></a><br><sub>A mecha-themed Waybar configuration</sub></td>
-<td align="right"><b>892</b></td>
+<td align="right"><b>891</b></td>
 <td align="right">77</td>
 <td>CSS</td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/smoochiee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smoochiee/Noisy-boy-esp32-Bluetooth-jammer"><b>smoochiee/Noisy-boy-esp32-Bluetooth-jammer</b></a><br><sub>Bluetooth jammer using esp32 with webserver</sub></td>
-<td align="right"><b>860</b></td>
+<td align="right"><b>861</b></td>
 <td align="right">94</td>
 <td>HTML</td>
 </tr>
@@ -297,24 +297,24 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/jantinnerezo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jantinnerezo/livewire-alert"><b>jantinnerezo/livewire-alert</b></a><br><sub>SweetAlert2 integration for Livewire</sub></td>
+<td><img src="https://github.com/Blapples.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blapples/SekaiPop"><b>Blapples/SekaiPop</b></a><br><sub>a project sekai inspired quickshell rice</sub></td>
 <td align="right"><b>803</b></td>
+<td align="right">61</td>
+<td>QML</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/jantinnerezo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jantinnerezo/livewire-alert"><b>jantinnerezo/livewire-alert</b></a><br><sub>SweetAlert2 integration for Livewire</sub></td>
+<td align="right"><b>802</b></td>
 <td align="right">89</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/qxb3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qxb3/conf"><b>qxb3/conf</b></a><br><sub>My hyprland configurations</sub></td>
 <td align="right"><b>802</b></td>
 <td align="right">16</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/Blapples.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Blapples/SekaiPop"><b>Blapples/SekaiPop</b></a><br><sub>a project sekai inspired quickshell rice</sub></td>
-<td align="right"><b>800</b></td>
-<td align="right">58</td>
-<td>QML</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -752,7 +752,7 @@
 | Astro | 1 | ▌ | 1.5k | #18 <a href="https://github.com/bryllim/workout-guide">bryllim/workout-guide</a> |
 | Vue | 1 | ▌ | 1.1k | #30 <a href="https://github.com/markterence/discord-quest-completer">markterence/discord-quest-completer</a> |
 | Shell | 1 | ▌ | 934 | #31 <a href="https://github.com/janleigh/dotfiles">janleigh/dotfiles</a> |
-| QML | 1 | ▌ | 800 | #42 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
+| QML | 1 | ▌ | 803 | #40 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
 | Visual Basic .NET | 1 | ▌ | 630 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
 | Swift | 1 | ▌ | 600 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
 | Typst | 1 | ▌ | 519 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |

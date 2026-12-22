@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 837</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/wooorm"><img src="https://avatars.githubusercontent.com/u/944406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wooorm"><b>Titus</b></a><br><sub>&#64;wooorm</sub></td>
-<td align="right"><b>3,585</b></td>
+<td align="right"><b>3,586</b></td>
 <td align="right">183</td>
 <td><sub>Amsterdam, The Netherlands</sub></td>
 </tr>
@@ -1367,13 +1367,13 @@
 | 717 | [Marit van Dijk](https://github.com/mlvandijk) <sub>&#64;mlvandijk</sub> | **184** | 68 | <sub>Amstelveen</sub> |
 | 718 | [Tiemen](https://github.com/ThaTiemsz) <sub>&#64;ThaTiemsz</sub> | **184** | 45 | <sub>The Netherlands</sub> |
 | 719 | [Peer de Bakker](https://github.com/pde-bakk) <sub>&#64;pde-bakk</sub> | **184** | 20 | <sub>Amsterdam, the Netherlands</sub> |
-| 720 | [Bart Oostveen](https://github.com/bartoostveen) <sub>&#64;bartoostveen</sub> | **183** | 55 | <sub>The Netherlands</sub> |
-| 721 | [Marten Deinum](https://github.com/mdeinum) <sub>&#64;mdeinum</sub> | **183** | 54 | <sub>Meppel, The Netherlands</sub> |
-| 722 | [Giorgio Patrini](https://github.com/giorgiop) <sub>&#64;giorgiop</sub> | **183** | 21 | <sub>Amsterdam, Netherlands</sub> |
-| 723 | [Gido van de Ven](https://github.com/GMvandeVen) <sub>&#64;GMvandeVen</sub> | **183** | 11 | <sub>Groningen, the Netherlands</sub> |
-| 724 | [Martijn Braam](https://github.com/MartijnBraam) <sub>&#64;MartijnBraam</sub> | **182** | 155 | <sub>Smilde, Netherlands</sub> |
-| 725 | [David de Boer](https://github.com/ddeboer) <sub>&#64;ddeboer</sub> | **182** | 142 | <sub>The Netherlands</sub> |
-| 726 | [Don Hopkins](https://github.com/SimHacker) <sub>&#64;SimHacker</sub> | **182** | 59 | <sub>Amsterdam, Netherlands</sub> |
+| 720 | [Don Hopkins](https://github.com/SimHacker) <sub>&#64;SimHacker</sub> | **183** | 59 | <sub>Amsterdam, Netherlands</sub> |
+| 721 | [Bart Oostveen](https://github.com/bartoostveen) <sub>&#64;bartoostveen</sub> | **183** | 55 | <sub>The Netherlands</sub> |
+| 722 | [Marten Deinum](https://github.com/mdeinum) <sub>&#64;mdeinum</sub> | **183** | 54 | <sub>Meppel, The Netherlands</sub> |
+| 723 | [Giorgio Patrini](https://github.com/giorgiop) <sub>&#64;giorgiop</sub> | **183** | 21 | <sub>Amsterdam, Netherlands</sub> |
+| 724 | [Gido van de Ven](https://github.com/GMvandeVen) <sub>&#64;GMvandeVen</sub> | **183** | 11 | <sub>Groningen, the Netherlands</sub> |
+| 725 | [Martijn Braam](https://github.com/MartijnBraam) <sub>&#64;MartijnBraam</sub> | **182** | 155 | <sub>Smilde, Netherlands</sub> |
+| 726 | [David de Boer](https://github.com/ddeboer) <sub>&#64;ddeboer</sub> | **182** | 142 | <sub>The Netherlands</sub> |
 | 727 | [White Rabbit](https://github.com/orchestr7) <sub>&#64;orchestr7</sub> | **182** | 52 | <sub>Netherlands</sub> |
 | 728 | [Cagri Dursun](https://github.com/cagridursun) <sub>&#64;cagridursun</sub> | **182** | 24 | <sub>Netherlands, Amsterdam</sub> |
 | 729 | [B](https://github.com/zoidyzoidzoid) <sub>&#64;zoidyzoidzoid</sub> | **181** | 225 | <sub>Amsterdam, Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,399 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,418 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

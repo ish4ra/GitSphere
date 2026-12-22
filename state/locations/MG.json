@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:47:56.065Z",
 "terms": {"count":174,"fingerprint":"174:f8851c46"},
-"termIndex": 16,
+"termIndex": 17,
 "specIndex": 0,
-"active": {"term":"Antananarivo","kind":"users","queue":[{"metric":[0,1],"created":null,"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-19T00:09:42.485Z","stats":{"splits":26,"leaves":26,"pages":52}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":240,"pages":184,"accounts":5428},
-"updatedAt": "2026-12-18T22:00:54.978Z"
+"stats": {"requests":246,"pages":190,"accounts":5677},
+"updatedAt": "2026-12-22T06:10:28.934Z"
 }

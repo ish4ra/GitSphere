@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
+| <a href="../australia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/australia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 938</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/geelen"><img src="https://avatars.githubusercontent.com/u/23264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geelen"><b>Glen Maddern</b></a><br><sub>&#64;geelen</sub></td>
-<td align="right"><b>1,533</b></td>
+<td align="right"><b>1,535</b></td>
 <td align="right">288</td>
 <td><sub>Melbourne/Naarm</sub></td>
 </tr>
@@ -757,7 +757,7 @@
 | 123 | [Asherah Connor](https://github.com/kivikakk) <sub>&#64;kivikakk</sub> | **849** | 67 | <sub>Melbourne, Australia</sub> |
 | 124 | [琴梨梨OvO](https://github.com/qinlili23333) <sub>&#64;qinlili23333</sub> | **848** | 107 | <sub>Brisbane</sub> |
 | 125 | [Adam Lyttle](https://github.com/adamlyttleapps) <sub>&#64;adamlyttleapps</sub> | **836** | 13 | <sub>Melbourne, Australia</sub> |
-| 126 | [Michael Hart](https://github.com/mhart) <sub>&#64;mhart</sub> | **830** | 75 | <sub>Melbourne</sub> |
+| 126 | [Michael Hart](https://github.com/mhart) <sub>&#64;mhart</sub> | **831** | 75 | <sub>Melbourne</sub> |
 | 127 | [Lea Anthony](https://github.com/leaanthony) <sub>&#64;leaanthony</sub> | **829** | 201 | <sub>Sydney, Australia</sub> |
 | 128 | [Wilson Chen](https://github.com/unruledboy) <sub>&#64;unruledboy</sub> | **829** | 19 | <sub>Sydney, Australia</sub> |
 | 129 | [milord.eth earthangel.eth &quot;wakethefucku…](https://github.com/bokkypoobah) <sub>&#64;bokkypoobah</sub> | **824** | 222 | <sub>Sydney, Australia</sub> |
@@ -929,7 +929,7 @@
 | 287 | [Marais Rossouw](https://github.com/maraisr) <sub>&#64;maraisr</sub> | **446** | 41 | <sub>Gold Coast, Australia</sub> |
 | 288 | [Elijah W Gummer](https://github.com/elijahgummer) <sub>&#64;elijahgummer</sub> | **444** | 73 | <sub>Brisbane, QLD, Australia</sub> |
 | 289 | [Mohammad Karimi](https://github.com/mohammadKarimi) <sub>&#64;mohammadKarimi</sub> | **443** | 12 | <sub>Melbourne</sub> |
-| 290 | [Alessandro Decina](https://github.com/alessandrod) <sub>&#64;alessandrod</sub> | **440** | 109 | <sub>Sydney, Australia</sub> |
+| 290 | [Alessandro Decina](https://github.com/alessandrod) <sub>&#64;alessandrod</sub> | **441** | 109 | <sub>Sydney, Australia</sub> |
 | 291 | [Anthony Kolber](https://github.com/kolber) <sub>&#64;kolber</sub> | **440** | 43 | <sub>Melbourne, Australia</sub> |
 | 292 | [Frames White](https://github.com/oxinabox) <sub>&#64;oxinabox</sub> | **439** | 301 | <sub>Perth, Australia</sub> |
 | 293 | [Linhao Luo](https://github.com/RManLuo) <sub>&#64;RManLuo</sub> | **438** | 97 | <sub>Melbourne</sub> |

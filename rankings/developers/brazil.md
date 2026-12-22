@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gustavoguanabara"><img src="https://avatars.githubusercontent.com/u/8683378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gustavoguanabara"><b>Gustavo Guanabara</b></a><br><sub>&#64;gustavoguanabara</sub></td>
-<td align="right"><b>118,970</b></td>
+<td align="right"><b>118,972</b></td>
 <td align="right">16</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/insidegui"><img src="https://avatars.githubusercontent.com/u/67184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/insidegui"><b>Guilherme Rambo</b></a><br><sub>&#64;insidegui</sub></td>
-<td align="right"><b>5,006</b></td>
+<td align="right"><b>5,007</b></td>
 <td align="right">237</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/renatogroffe"><img src="https://avatars.githubusercontent.com/u/8309296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renatogroffe"><b>Renato Groffe</b></a><br><sub>&#64;renatogroffe</sub></td>
-<td align="right"><b>3,346</b></td>
+<td align="right"><b>3,345</b></td>
 <td align="right">1,984</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -1621,9 +1621,9 @@
 | 963 | [Breno Ariel](https://github.com/B-Ariel) <sub>&#64;B-Ariel</sub> | **390** | 4 | <sub>Rio de Janeiro, Brasil</sub> |
 | 964 | [Flavia Rosa](https://github.com/FlavRose) <sub>&#64;FlavRose</sub> | **389** | 26 | <sub>Porto Alegre - RS, Brasil</sub> |
 | 965 | [Victor Fructuoso](https://github.com/fructuoso) <sub>&#64;fructuoso</sub> | **389** | 12 | <sub>Recife</sub> |
-| 966 | [Carlos dos Santos](https://github.com/carloscds) <sub>&#64;carloscds</sub> | **388** | 82 | <sub>Brazil</sub> |
-| 967 | [Vinicius Mesel](https://github.com/vmesel) <sub>&#64;vmesel</sub> | **388** | 81 | <sub>São Paulo</sub> |
-| 968 | [Leonardo](https://github.com/leo-aa88) <sub>&#64;leo-aa88</sub> | **387** | 160 | <sub>Brazil</sub> |
+| 966 | [Leonardo](https://github.com/leo-aa88) <sub>&#64;leo-aa88</sub> | **388** | 160 | <sub>Brazil</sub> |
+| 967 | [Carlos dos Santos](https://github.com/carloscds) <sub>&#64;carloscds</sub> | **388** | 82 | <sub>Brazil</sub> |
+| 968 | [Vinicius Mesel](https://github.com/vmesel) <sub>&#64;vmesel</sub> | **388** | 81 | <sub>São Paulo</sub> |
 | 969 | [Leonardo](https://github.com/agenciabesouro) <sub>&#64;agenciabesouro</sub> | **387** | 54 | <sub>São Paulo, Brazil</sub> |
 | 970 | [Chris Lima](https://github.com/chrislima) <sub>&#64;chrislima</sub> | **387** | 18 | <sub>Santa Rita do Sapucaí</sub> |
 | 971 | [João Flávio Santos](https://github.com/joaoflaviosantos) <sub>&#64;joaoflaviosantos</sub> | **387** | 3 | <sub>Criciúma-SC, Brazil</sub> |

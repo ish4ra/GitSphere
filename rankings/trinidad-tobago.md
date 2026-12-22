@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;64k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;64k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TT.json">JSON</a>
 
 </div>
 
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/trinib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trinib/AdGuard-WireGuard-Unbound-DNScrypt"><b>trinib/AdGuard-WireGuard-Unbound-DNScrypt</b></a><br><sub>Linux ultimate self-hosted network security guide ║ Linux 终极自托管网络安全指南 ║ Guía definitiva de seguridad de red autohospeda…</sub></td>
-<td align="right"><b>908</b></td>
+<td align="right"><b>907</b></td>
 <td align="right">59</td>
 <td>YAML</td>
 </tr>
@@ -747,7 +747,7 @@
 | No language detected | 2 | █ | 4.5k | #3 <a href="https://github.com/trinib/Linux-Bash-Commands">trinib/Linux-Bash-Commands</a> |
 | Elm | 2 | █ | 81 | #69 <a href="https://github.com/dwayne/elm-conduit">dwayne/elm-conduit</a> |
 | Ruby | 1 | ▌ | 1.2k | #6 <a href="https://github.com/inket/update_xcode_plugins">inket/update&#95;xcode&#95;plugins</a> |
-| YAML | 1 | ▌ | 908 | #7 <a href="https://github.com/trinib/AdGuard-WireGuard-Unbound-DNScrypt">trinib/AdGuard-WireGuard-Unbound-DNScry…</a> |
+| YAML | 1 | ▌ | 907 | #7 <a href="https://github.com/trinib/AdGuard-WireGuard-Unbound-DNScrypt">trinib/AdGuard-WireGuard-Unbound-DNScry…</a> |
 | Objective-C | 1 | ▌ | 619 | #9 <a href="https://github.com/inket/Autoclick">inket/Autoclick</a> |
 | Markdown | 1 | ▌ | 520 | #12 <a href="https://github.com/trinib/trinib">trinib/trinib</a> |
 | MDX | 1 | ▌ | 438 | #16 <a href="https://github.com/labstack/echox">labstack/echox</a> |

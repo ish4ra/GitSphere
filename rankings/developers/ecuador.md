@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 728</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1183,8 +1183,8 @@
 | 533 | [David Villacis](https://github.com/dvillacis) <sub>&#64;dvillacis</sub> | **14** | 52 | <sub>Quito-Ecuador</sub> |
 | 534 | [Cristian Intriago M.](https://github.com/CrisIntriago) <sub>&#64;CrisIntriago</sub> | **14** | 50 | <sub>Ecuador</sub> |
 | 535 | [Pablo Fuentes](https://github.com/fpabl0) <sub>&#64;fpabl0</sub> | **14** | 43 | <sub>Ecuador</sub> |
-| 536 | [Juan Francisco Cevallos Valdivieso](https://github.com/JuanFCVal) <sub>&#64;JuanFCVal</sub> | **14** | 42 | <sub>Loja, Ecuador</sub> |
-| 537 | [Kaar Joseph](https://github.com/KaarJoseph) <sub>&#64;KaarJoseph</sub> | **14** | 42 | <sub>Ecuador</sub> |
+| 536 | [Kaar Joseph](https://github.com/KaarJoseph) <sub>&#64;KaarJoseph</sub> | **14** | 43 | <sub>Ecuador</sub> |
+| 537 | [Juan Francisco Cevallos Valdivieso](https://github.com/JuanFCVal) <sub>&#64;JuanFCVal</sub> | **14** | 42 | <sub>Loja, Ecuador</sub> |
 | 538 | [Keny Ramírez](https://github.com/KBRR11) <sub>&#64;KBRR11</sub> | **14** | 41 | <sub>Ecuador</sub> |
 | 539 | [Rene Arias](https://github.com/renearias) <sub>&#64;renearias</sub> | **14** | 39 | <sub>Ecuador</sub> |
 | 540 | [Santiago Montoya](https://github.com/santgeek) <sub>&#64;santgeek</sub> | **14** | 35 | <sub>Quito - Ecuador</sub> |

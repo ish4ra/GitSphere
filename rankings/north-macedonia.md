@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 573</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/north-macedonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 578</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/sAleksovski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sAleksovski/react-native-android-widget"><b>sAleksovski/react-native-android-widget</b></a><br><sub>Build Android Widgets with React Native</sub></td>
 <td align="right"><b>899</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/EVOLCORE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EVOLCORE/FalconEye-FPV"><b>EVOLCORE/FalconEye-FPV</b></a><br><sub>Autonomous AI FPV Drone System: Edge AI vision (YOLO11/TensorRT), visual tracking &amp; collision intercept, multi-drone ai…</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/Risto-Stevcev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Risto-Stevcev/bs-declaredom"><b>Risto-Stevcev/bs-declaredom</b></a> <sub>archived</sub><br><sub>Strongly typed declarative markup for the DOM and CSS</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">2</td>
 <td>OCaml</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/EVOLCORE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EVOLCORE/FalconEye-FPV"><b>EVOLCORE/FalconEye-FPV</b></a><br><sub>Autonomous AI FPV Drone System: Edge AI vision (YOLO11/TensorRT), visual tracking &amp; collision intercept, multi-drone ai…</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
 - 71 multi-repository owners are queued for expansion.
-- **Location discovery:** term 46 of 142 in round 1.
+- **Location discovery:** term 49 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

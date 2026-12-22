@@ -6,9 +6,9 @@
 "terms": {"count":210,"fingerprint":"210:b1f00a4e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Philippines","kind":"users","queue":[{"metric":[4,4],"created":["2022-02-09T12:50:00Z","2026-11-24T01:06:38Z"],"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[4,4],"created":["2017-04-28T00:33:20Z","2022-02-09T12:49:59Z"],"cursor":null,"page":1},{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-28T00:33:19Z"],"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:06:38.131Z","stats":{"splits":36,"leaves":32,"pages":204}},
+"active": {"term":"Philippines","kind":"users","queue":[{"metric":[4,4],"created":["2017-04-28T00:33:20Z","2022-02-09T12:49:59Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[4,4],"created":["2007-10-01T00:00:00Z","2017-04-28T00:33:19Z"],"cursor":null,"page":1},{"metric":[3,3],"created":null,"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:06:38.131Z","stats":{"splits":36,"leaves":33,"pages":210}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":240,"pages":204,"accounts":9022},
+"stats": {"requests":246,"pages":210,"accounts":9321},
 "updatedAt": "2026-11-24T01:06:38.131Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 811</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1043,10 +1043,10 @@
 | 401 | [Joe Bayer](https://github.com/joexbayer) <sub>&#64;joexbayer</sub> | **107** | 29 | <sub>Norway</sub> |
 | 402 | [Fredrik Eilertsen](https://github.com/fredeil) <sub>&#64;fredeil</sub> | **107** | 19 | <sub>Tromsø, Norway</sub> |
 | 403 | [Michael R. P. Ragazzon](https://github.com/mikke89) <sub>&#64;mikke89</sub> | **107** | 13 | <sub>Oslo, Norway</sub> |
-| 404 | [Andy Nichols](https://github.com/nezticle) <sub>&#64;nezticle</sub> | **106** | 72 | <sub>Oslo, Norway</sub> |
-| 405 | [B.E. Henriksen](https://github.com/jiku) <sub>&#64;jiku</sub> | **106** | 70 | <sub>Bergen, Norway</sub> |
-| 406 | [Muhammed Kocaoglu](https://github.com/muhammedkocaoglu) <sub>&#64;muhammedkocaoglu</sub> | **106** | 19 | <sub>Oslo</sub> |
-| 407 | [Nikolai Røed Kristiansen](https://github.com/nikolaik) <sub>&#64;nikolaik</sub> | **105** | 142 | <sub>Oslo, Norway</sub> |
+| 404 | [Nikolai Røed Kristiansen](https://github.com/nikolaik) <sub>&#64;nikolaik</sub> | **106** | 142 | <sub>Oslo, Norway</sub> |
+| 405 | [Andy Nichols](https://github.com/nezticle) <sub>&#64;nezticle</sub> | **106** | 72 | <sub>Oslo, Norway</sub> |
+| 406 | [B.E. Henriksen](https://github.com/jiku) <sub>&#64;jiku</sub> | **106** | 70 | <sub>Bergen, Norway</sub> |
+| 407 | [Muhammed Kocaoglu](https://github.com/muhammedkocaoglu) <sub>&#64;muhammedkocaoglu</sub> | **106** | 19 | <sub>Oslo</sub> |
 | 408 | [Flávio Oliveira](https://github.com/wisespace-io) <sub>&#64;wisespace-io</sub> | **105** | 23 | <sub>Norway</sub> |
 | 409 | [Håvar Aambø Fosstveit](https://github.com/havfo) <sub>&#64;havfo</sub> | **105** | 18 | <sub>Trondheim</sub> |
 | 410 | [Leif Olsen](https://github.com/leifoolsen) <sub>&#64;leifoolsen</sub> | **105** | 4 | <sub>Norway</sub> |
@@ -1631,7 +1631,7 @@
 | 973 | [Antony M. Gitau](https://github.com/Antony-gitau) <sub>&#64;Antony-gitau</sub> | **46** | 82 | <sub>Tønsberg, Norway</sub> |
 | 974 | [Long Vuong](https://github.com/hellovuong) <sub>&#64;hellovuong</sub> | **46** | 74 | <sub>Oslo, Norway</sub> |
 | 975 | [Radical](https://github.com/justradical) <sub>&#64;justradical</sub> | **46** | 64 | <sub>Norway</sub> |
-| 976 | [Peter Remøy Paulsen](https://github.com/petrepa) <sub>&#64;petrepa</sub> | **46** | 62 | <sub>Oslo</sub> |
+| 976 | [Peter Remøy Paulsen](https://github.com/petrepa) <sub>&#64;petrepa</sub> | **46** | 63 | <sub>Oslo</sub> |
 | 977 | [David Steinsland](https://github.com/davidsteinsland) <sub>&#64;davidsteinsland</sub> | **46** | 56 | <sub>Stavanger, Norway</sub> |
 | 978 | [Martin Storø Nyfløtt](https://github.com/martinmine) <sub>&#64;martinmine</sub> | **46** | 55 | <sub>Oslo, Norway</sub> |
 | 979 | [Erik Kvanli](https://github.com/Illedan) <sub>&#64;Illedan</sub> | **46** | 54 | <sub>Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,217 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,235 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 711</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 720</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;497k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;497k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VN.json">JSON</a>
 
 </div>
 
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/vinhnx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinhnx/VTCode"><b>vinhnx/VTCode</b></a><br><sub>VT Code is an open-source agent harness.</sub></td>
-<td align="right"><b>933</b></td>
-<td align="right">107</td>
-<td>Rust</td>
+<td><img src="https://github.com/lumtekvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lumtekvn/lumreels"><b>lumtekvn/lumreels</b></a><br><sub>Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/…</sub></td>
+<td align="right"><b>978</b></td>
+<td align="right">292</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -736,7 +736,7 @@
 | TypeScript | 13 | █████▊ | 22k | #30 <a href="https://github.com/hudy9x/namviek">hudy9x/namviek</a> |
 | C# | 9 | ████ | 62k | #3 <a href="https://github.com/thangchung/awesome-dotnet-core">thangchung/awesome-dotnet-core</a> |
 | No language detected | 8 | ███▌ | 56k | #2 <a href="https://github.com/ZuzooVn/machine-learning-for-software-engineers">ZuzooVn/machine-learning-for-software-e…</a> |
-| JavaScript | 7 | ███▏ | 18k | #7 <a href="https://github.com/evolus/pencil">evolus/pencil</a> |
+| JavaScript | 8 | ███▌ | 19k | #7 <a href="https://github.com/evolus/pencil">evolus/pencil</a> |
 | Dart | 7 | ███▏ | 11k | #32 <a href="https://github.com/hungps/flutter_pokedex">hungps/flutter&#95;pokedex</a> |
 | Go | 5 | ██▎ | 14k | #19 <a href="https://github.com/thangchung/go-coffeeshop">thangchung/go-coffeeshop</a> |
 | Kotlin | 4 | █▊ | 21k | #4 <a href="https://github.com/maxrave-dev/SimpMusic">maxrave-dev/SimpMusic</a> |
@@ -745,11 +745,11 @@
 | HTML | 3 | █▍ | 5.7k | #29 <a href="https://github.com/anonystick/anonystick">anonystick/anonystick</a> |
 | PHP | 3 | █▍ | 4.6k | #51 <a href="https://github.com/anhskohbo/no-captcha">anhskohbo/no-captcha</a> |
 | Lua | 2 | ▉ | 6.3k | #20 <a href="https://github.com/windwp/nvim-autopairs">windwp/nvim-autopairs</a> |
-| Rust | 2 | ▉ | 5.9k | #17 <a href="https://github.com/nguyenphutrong/quotio">nguyenphutrong/quotio</a> |
 | Swift | 2 | ▉ | 4.8k | #22 <a href="https://github.com/duongductrong/Snapzy">duongductrong/Snapzy</a> |
 | Shell | 2 | ▉ | 2.9k | #49 <a href="https://github.com/tungbq/devops-basics">tungbq/devops-basics</a> |
 | C++ | 2 | ▉ | 2.1k | #88 <a href="https://github.com/truong-bui/AsyncLoadingScreen">truong-bui/AsyncLoadingScreen</a> |
 | TeX | 1 | ▌ | 14k | #6 <a href="https://github.com/tuhdo/os01">tuhdo/os01</a> |
+| Rust | 1 | ▌ | 4.9k | #17 <a href="https://github.com/nguyenphutrong/quotio">nguyenphutrong/quotio</a> |
 | SCSS | 1 | ▌ | 2.5k | #33 <a href="https://github.com/khang-nd/7.css">khang-nd/7.css</a> |
 | Vue | 1 | ▌ | 2.2k | #40 <a href="https://github.com/tuandm/laravue">tuandm/laravue</a> |
 | PLpgSQL | 1 | ▌ | 1.9k | #47 <a href="https://github.com/thanglequoc/vietnamese-provinces-database">thanglequoc/vietnamese-provinces-databa…</a> |
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 933 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 978 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

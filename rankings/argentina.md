@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 881</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 890</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/feedi"><b>facundoolano/feedi</b></a><br><sub>A personal feed reader</sub></td>
-<td align="right"><b>934</b></td>
+<td align="right"><b>933</b></td>
 <td align="right">33</td>
 <td>Python</td>
 </tr>
@@ -523,21 +523,21 @@
 <td align="right">72</td>
 <td><img src="https://github.com/atralice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atralice/Curso.Prep.Henry"><b>atralice/Curso.Prep.Henry</b></a><br><sub>Curso de Preparación para Ingresar a Henry.</sub></td>
 <td align="right"><b>927</b></td>
-<td align="right">23,562</td>
+<td align="right">23,561</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/lambdaclass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambdaclass/ethrex"><b>lambdaclass/ethrex</b></a><br><sub>Minimalist, stable, modular, fast, and ZK native implementation of the Ethereum protocol in Rust. L1 and L2 execution c…</sub></td>
-<td align="right"><b>923</b></td>
-<td align="right">274</td>
+<td align="right"><b>926</b></td>
+<td align="right">277</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/efsw"><b>SpartanJ/efsw</b></a><br><sub>efsw is a C++ cross-platform file system watcher and notifier.</sub></td>
-<td align="right"><b>923</b></td>
-<td align="right">140</td>
+<td align="right"><b>924</b></td>
+<td align="right">141</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/AntonioTepsich.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntonioTepsich/Convolutional-KANs"><b>AntonioTepsich/Convolutional-KANs</b></a><br><sub>This project extends the idea of the innovative architecture of Kolmogorov-Arnold Networks (KAN) to the Convolutional L…</sub></td>
-<td align="right"><b>920</b></td>
+<td align="right"><b>921</b></td>
 <td align="right">94</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/reingart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reingart/pyfpdf"><b>reingart/pyfpdf</b></a><br><sub>Simple PDF generation for Python (FPDF PHP port)</sub></td>
 <td align="right"><b>912</b></td>
-<td align="right">680</td>
+<td align="right">681</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><img src="https://github.com/elmasse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elmasse/nextein"><b>elmasse/nextein</b></a> <sub>archived</sub><br><sub>A static site generator with markdown + react for Next.js</sub></td>
 <td align="right"><b>886</b></td>
-<td align="right">33</td>
+<td align="right">32</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/manoloide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manoloide/AllSketchs"><b>manoloide/AllSketchs</b></a><br><sub>Processing sketches, in which I have worked in the last years; images, videos, prototypes, experiments, tools, works, c…</sub></td>
-<td align="right"><b>879</b></td>
+<td align="right"><b>880</b></td>
 <td align="right">141</td>
 <td>Processing</td>
 </tr>
@@ -599,8 +599,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/Haervwe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Haervwe/open-webui-tools"><b>Haervwe/open-webui-tools</b></a><br><sub>Open‑WebUI Tools is a modular toolkit designed to extend and enrich your Open WebUI instance, turning it into a powerfu…</sub></td>
-<td align="right"><b>848</b></td>
-<td align="right">89</td>
+<td align="right"><b>851</b></td>
+<td align="right">90</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -612,29 +612,29 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/lucasromerodb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucasromerodb/liquid-glass-effect-macos"><b>lucasromerodb/liquid-glass-effect-macos</b></a><br><sub>Demo here</sub></td>
+<td align="right"><b>835</b></td>
+<td align="right">54</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/instaBrute"><b>chinoogawa/instaBrute</b></a><br><sub>Instagram bruteforce exploit module</sub></td>
 <td align="right"><b>834</b></td>
 <td align="right">182</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
-<td><img src="https://github.com/lucasromerodb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucasromerodb/liquid-glass-effect-macos"><b>lucasromerodb/liquid-glass-effect-macos</b></a><br><sub>Demo here</sub></td>
-<td align="right"><b>833</b></td>
-<td align="right">55</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">87</td>
 <td><img src="https://github.com/atom-material.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atom-material/atom-material-ui"><b>atom-material/atom-material-ui</b></a> <sub>archived</sub><br><sub>A dynamic UI theme for Atom that follows Google&#39;s Material Design Guidelines</sub></td>
 <td align="right"><b>817</b></td>
-<td align="right">199</td>
+<td align="right">198</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/enzonotario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzonotario/dolarapi.com"><b>enzonotario/dolarapi.com</b></a><br><sub>API desarrollada en EsJS para las diferentes cotizaciones de Dólar en Argentina, Chile, Venezuela, Uruguay, México, Bol…</sub></td>
-<td align="right"><b>780</b></td>
+<td align="right"><b>781</b></td>
 <td align="right">65</td>
 <td>JavaScript</td>
 </tr>
@@ -754,7 +754,7 @@
 | Starlark | 1 | ▍ | 1.0k | #61 <a href="https://github.com/lucperkins/colossus">lucperkins/colossus</a> |
 | Pug | 1 | ▍ | 930 | #71 <a href="https://github.com/frontend-rescue/keep-up-to-date">frontend-rescue/keep-up-to-date</a> |
 | Nix | 1 | ▍ | 888 | #78 <a href="https://github.com/linuxmobile/shin">linuxmobile/shin</a> |
-| Processing | 1 | ▍ | 879 | #81 <a href="https://github.com/manoloide/AllSketchs">manoloide/AllSketchs</a> |
+| Processing | 1 | ▍ | 880 | #81 <a href="https://github.com/manoloide/AllSketchs">manoloide/AllSketchs</a> |
 | CSS | 1 | ▍ | 817 | #87 <a href="https://github.com/atom-material/atom-material-ui">atom-material/atom-material-ui</a> |
 | Dockerfile | 1 | ▍ | 772 | #91 <a href="https://github.com/aaaguirrep/offensive-docker">aaaguirrep/offensive-docker</a> |
 | Elixir | 1 | ▍ | 718 | #99 <a href="https://github.com/valpackett/httpotion">valpackett/httpotion</a> |

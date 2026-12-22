@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/chengsokdara"><img src="https://avatars.githubusercontent.com/u/2707253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chengsokdara"><b>Sokdara Cheng</b></a><br><sub>&#64;chengsokdara</sub></td>
-<td align="right"><b>31</b></td>
+<td align="right"><b>30</b></td>
 <td align="right">26</td>
 <td><sub>Source</sub></td>
 </tr>

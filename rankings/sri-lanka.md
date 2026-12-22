@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,29 +151,29 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-mac"><b>sameerasw/airsync-mac</b></a><br><sub>AirSync macOS - Bring the forbidden macOS continuity to Android</sub></td>
-<td align="right"><b>925</b></td>
-<td align="right">109</td>
+<td align="right"><b>927</b></td>
+<td align="right">110</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/folder-icons"><b>sameerasw/folder-icons</b></a><br><sub>Folder icons I made in Windows 11 style.</sub></td>
-<td align="right"><b>918</b></td>
+<td align="right"><b>922</b></td>
 <td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Oshan96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oshan96/monkey-dl"><b>Oshan96/monkey-dl</b></a><br><sub>Bulk download your favourite anime episodes from your favourite anime websites</sub></td>
-<td align="right"><b>915</b></td>
+<td align="right"><b>916</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/mediaflow-proxy"><b>mhdzumair/mediaflow-proxy</b></a><br><sub>A high-performance proxy server for streaming media, supporting HTTP(S), HLS, and MPEG-DASH with real-time DRM decrypti…</sub></td>
-<td align="right"><b>852</b></td>
-<td align="right">561</td>
+<td align="right"><b>851</b></td>
+<td align="right">562</td>
 <td>Python</td>
 </tr>
 <tr>

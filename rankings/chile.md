@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 794</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;68k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;68k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CL.json">JSON</a>
 
 </div>
 
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/michelson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelson/dante2"><b>michelson/dante2</b></a> <sub>archived</sub><br><sub>A complete rewrite of dante editor in draft-js</sub></td>
-<td align="right"><b>908</b></td>
+<td align="right"><b>907</b></td>
 <td align="right">113</td>
 <td>JavaScript</td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/z411.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z411/trackma"><b>z411/trackma</b></a><br><sub>Open multi-site list manager for Unix-like systems. (ex-wMAL)</sub></td>
-<td align="right"><b>891</b></td>
+<td align="right"><b>892</b></td>
 <td align="right">93</td>
 <td>Python</td>
 </tr>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/jsgrrchg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsgrrchg/NeverWrite"><b>jsgrrchg/NeverWrite</b></a><br><sub>Your ultimate agentic markdown workspace</sub></td>
 <td align="right"><b>814</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td>TypeScript</td>
 </tr>
 <tr>

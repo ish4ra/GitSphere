@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;6.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/JE.json">JSON</a>
 
 </div>
 
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/papapitufo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/papapitufo/atlas"><b>papapitufo/atlas</b></a><br><sub>Claude Code plugin: see a codebase as nested boxes, and what changed</sub></td>
-<td align="right"><b>916</b></td>
-<td align="right">70</td>
+<td align="right"><b>957</b></td>
+<td align="right">71</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 16 | ████████ | 1.3k | #2 <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> |
+| JavaScript | 16 | ████████ | 1.4k | #2 <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> |
 | Java | 15 | ███████▌ | 3.1k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
 | Python | 14 | ███████ | 365 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
 | TypeScript | 7 | ███▌ | 207 | #11 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |

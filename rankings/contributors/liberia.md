@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Carlostala04"><img src="https://avatars.githubusercontent.com/u/232259048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carlostala04"><b>Carlos Talavera</b></a><br><sub>&#64;Carlostala04 · 3 followers</sub></td>
-<td align="right"><b>1,175</b></td>
-<td align="right">1,113</td>
+<td align="right"><b>1,187</b></td>
+<td align="right">1,124</td>
 <td align="right">52</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/eNyanforh"><img src="https://avatars.githubusercontent.com/u/111320115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eNyanforh"><b>Emmanuel N. Nyanforh</b></a><br><sub>&#64;eNyanforh · 6 followers</sub></td>
-<td align="right"><b>1,002</b></td>
-<td align="right">809</td>
+<td align="right"><b>996</b></td>
+<td align="right">804</td>
 <td align="right">187</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/jdaltonll02"><img src="https://avatars.githubusercontent.com/u/234013161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdaltonll02"><b>John Dalton Gibson</b></a><br><sub>&#64;jdaltonll02 · 1 followers</sub></td>
-<td align="right"><b>909</b></td>
-<td align="right">773</td>
+<td align="right"><b>917</b></td>
+<td align="right">780</td>
 <td align="right">107</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -89,9 +89,9 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/timtjoe"><img src="https://avatars.githubusercontent.com/u/106974662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timtjoe"><b>Timothy</b></a><br><sub>&#64;timtjoe · 63 followers</sub></td>
-<td align="right"><b>575</b></td>
-<td align="right">534</td>
+<td><a href="https://github.com/timtjoe"><img src="https://avatars.githubusercontent.com/u/106974662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timtjoe"><b>Timothy</b></a><br><sub>&#64;timtjoe · 62 followers</sub></td>
+<td align="right"><b>568</b></td>
+<td align="right">527</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/JohannFonseca"><img src="https://avatars.githubusercontent.com/u/152025025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohannFonseca"><b>Johann Curry</b></a><br><sub>&#64;JohannFonseca · 3 followers</sub></td>
-<td align="right"><b>416</b></td>
-<td align="right">387</td>
+<td align="right"><b>426</b></td>
+<td align="right">397</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -108,38 +108,38 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/RA9"><img src="https://avatars.githubusercontent.com/u/20514920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RA9"><b>Carlos S. Nah</b></a><br><sub>&#64;RA9 · 101 followers</sub></td>
-<td align="right"><b>413</b></td>
-<td align="right">363</td>
+<td align="right"><b>407</b></td>
+<td align="right">357</td>
 <td align="right">10</td>
 <td align="right">3</td>
 <td align="right">34</td>
 </tr>
 <tr>
 <td align="right">11</td>
+<td><a href="https://github.com/Byaxy"><img src="https://avatars.githubusercontent.com/u/84663523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Byaxy"><b>Charles Byakutaga</b></a><br><sub>&#64;Byaxy · 0 followers</sub></td>
+<td align="right"><b>376</b></td>
+<td align="right">342</td>
+<td align="right">29</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 156 followers</sub></td>
-<td align="right"><b>342</b></td>
-<td align="right">208</td>
-<td align="right">34</td>
+<td align="right"><b>363</b></td>
+<td align="right">233</td>
+<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/FranklinD10"><img src="https://avatars.githubusercontent.com/u/54560710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranklinD10"><b>FrApps</b></a><br><sub>&#64;FranklinD10 · 2 followers</sub></td>
-<td align="right"><b>337</b></td>
+<td align="right"><b>340</b></td>
 <td align="right">225</td>
-<td align="right">99</td>
+<td align="right">102</td>
 <td align="right">7</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/Byaxy"><img src="https://avatars.githubusercontent.com/u/84663523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Byaxy"><b>Charles Byakutaga</b></a><br><sub>&#64;Byaxy · 0 followers</sub></td>
-<td align="right"><b>336</b></td>
-<td align="right">304</td>
-<td align="right">27</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/prince14-D"><img src="https://avatars.githubusercontent.com/u/69342525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prince14-D"><b>Dr. Prince W Dahn Jr</b></a><br><sub>&#64;prince14-D · 3 followers</sub></td>
-<td align="right"><b>272</b></td>
-<td align="right">218</td>
+<td align="right"><b>274</b></td>
+<td align="right">220</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1226,7 +1226,7 @@
 | 🥈 | [Emmanuel N. Nyanforh](https://github.com/eNyanforh) <sub>&#64;eNyanforh</sub> | **187** | #5 |
 | 🥉 | [Ryan Sartor](https://github.com/ryanmsartor) <sub>&#64;ryanmsartor</sub> | **140** | #1 |
 | 4 | [John Dalton Gibson](https://github.com/jdaltonll02) <sub>&#64;jdaltonll02</sub> | **107** | #6 |
-| 5 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **99** | #12 |
+| 5 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **102** | #13 |
 | 6 | [Karamba Zelany](https://github.com/Karam-0-Jasper) <sub>&#64;Karam-0-Jasper</sub> | **95** | #19 |
 | 7 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **65** | #7 |
 | 8 | [Carlos Talavera](https://github.com/Carlostala04) <sub>&#64;Carlostala04</sub> | **52** | #3 |
@@ -1242,7 +1242,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Ryan Sartor](https://github.com/ryanmsartor) <sub>&#64;ryanmsartor</sub> | **28** | #1 |
 | 🥈 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **12** | #7 |
-| 🥉 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **7** | #12 |
+| 🥉 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **7** | #13 |
 | 4 | [Liberia AI](https://github.com/Sellpayliberia) <sub>&#64;Sellpayliberia</sub> | **4** | #171 |
 | 5 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **3** | #10 |
 | 6 | [Prince M Gbolon](https://github.com/princegbolon3-debu) <sub>&#64;princegbolon3-debu</sub> | **2** | #75 |
@@ -1262,9 +1262,9 @@
 | 4 | [Pastoreekahk S Arthur](https://github.com/pastoreekahk96) <sub>&#64;pastoreekahk96</sub> | **9** | #17 |
 | 5 | [Chris Octavius](https://github.com/ChrisOctavius) <sub>&#64;ChrisOctavius</sub> | **9** | #100 |
 | 6 | [Alton V. Kesselly](https://github.com/kessellyalton) <sub>&#64;kessellyalton</sub> | **5** | #67 |
-| 7 | [Martin M Sheriff](https://github.com/1989shack) <sub>&#64;1989shack</sub> | **4** | #11 |
+| 7 | [Martin M Sheriff](https://github.com/1989shack) <sub>&#64;1989shack</sub> | **4** | #12 |
 | 8 | [Armando José Solís Villegas](https://github.com/armandosolisvillegas-max) <sub>&#64;armandosolisvillegas-max</sub> | **4** | #22 |
-| 9 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **2** | #12 |
+| 9 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **2** | #13 |
 | 10 | [Jerry K. Roberts, III](https://github.com/robertsiiikumeh-code) <sub>&#64;robertsiiikumeh-code</sub> | **1** | #77 |
 
 </details>

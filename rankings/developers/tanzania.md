@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 645</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 651</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/joshuamshana"><img src="https://avatars.githubusercontent.com/u/21006343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuamshana"><b>Joshua Mshana</b></a><br><sub>&#64;joshuamshana</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">17</td>
 <td><sub>Mikocheni, Dar es Salaam Tanzania</sub></td>
 </tr>
@@ -783,10 +783,10 @@
 | 149 | [George Raphael](https://github.com/george-raphael) <sub>&#64;george-raphael</sub> | **48** | 43 | <sub>Mbeya, Tanzania</sub> |
 | 150 | [Emmanuel E. Tweve](https://github.com/tweve09) <sub>&#64;tweve09</sub> | **48** | 21 | <sub>Tanzania</sub> |
 | 151 | [Prosper Absalom](https://github.com/ProsperChihimba) <sub>&#64;ProsperChihimba</sub> | **47** | 103 | <sub>Tanzania</sub> |
-| 152 | [Yohana Samile](https://github.com/yohana-samile) <sub>&#64;yohana-samile</sub> | **47** | 23 | <sub>Dar Es Salaam Tanzania</sub> |
+| 152 | [raksbaliwena](https://github.com/raksbaliwena) <sub>&#64;raksbaliwena</sub> | **47** | 23 | <sub>Dar es Salaam, Tanzania</sub> |
 | 153 | [Vicent Simon](https://github.com/RonnieTaz) <sub>&#64;RonnieTaz</sub> | **47** | 14 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 154 | [Bryce](https://github.com/bryceandy) <sub>&#64;bryceandy</sub> | **46** | 25 | <sub>Dar Es Salaam, Tanzania</sub> |
-| 155 | [raksbaliwena](https://github.com/raksbaliwena) <sub>&#64;raksbaliwena</sub> | **46** | 23 | <sub>Dar es Salaam, Tanzania</sub> |
+| 155 | [Yohana Samile](https://github.com/yohana-samile) <sub>&#64;yohana-samile</sub> | **46** | 23 | <sub>Dar Es Salaam Tanzania</sub> |
 | 156 | [kelvin mbwilo](https://github.com/kelvinmbwilo) <sub>&#64;kelvinmbwilo</sub> | **45** | 67 | <sub>dar es saalam tanzania</sub> |
 | 157 | [Joshua Wilfred](https://github.com/Joshuawilfred) <sub>&#64;Joshuawilfred</sub> | **45** | 34 | <sub>Tanzania</sub> |
 | 158 | [RONALD HENRY CHAULA](https://github.com/ronaldchaula) <sub>&#64;ronaldchaula</sub> | **45** | 16 | <sub>Dar es Salaam, Tanzania</sub> |

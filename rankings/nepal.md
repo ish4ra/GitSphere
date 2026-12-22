@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 767</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -131,13 +131,13 @@
 <td align="right">16</td>
 <td><img src="https://github.com/sarbagyastha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarbagyastha/youtube_player_flutter"><b>sarbagyastha/youtube&#95;player&#95;flutter</b></a><br><sub>A Flutter plugin for inline playback or streaming of YouTube videos using the official iFrame Player API.</sub></td>
 <td align="right"><b>815</b></td>
-<td align="right">1,004</td>
+<td align="right">1,005</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/bhimrazy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhimrazy/receipt-ocr"><b>bhimrazy/receipt-ocr</b></a><br><sub>Receipt OCR: turn receipt photos into structured JSON with vision LLMs. CLI, library and API for any OpenAI-compatible…</sub></td>
-<td align="right"><b>774</b></td>
+<td align="right"><b>776</b></td>
 <td align="right">92</td>
 <td>Python</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -157,31 +157,31 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
+<td align="right"><b>843</b></td>
+<td align="right">120</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/stivenhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stivenhacker/GhostStrike"><b>stivenhacker/GhostStrike</b></a><br><sub>Deploy stealthy reverse shells using advanced process hollowing with GhostStrike – a C++ tool for ethical hacking and R…</sub></td>
 <td align="right"><b>832</b></td>
 <td align="right">95</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/bithavoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bithavoc/express-winston"><b>bithavoc/express-winston</b></a><br><sub>express.js middleware for winstonjs</sub></td>
 <td align="right"><b>790</b></td>
 <td align="right">185</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
-<td><img src="https://github.com/elpapi42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elpapi42/pi-observational-memory"><b>elpapi42/pi-observational-memory</b></a><br><sub>Make Pi sessions feel endless</sub></td>
-<td align="right"><b>782</b></td>
-<td align="right">109</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">23</td>
-<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
-<td align="right"><b>780</b></td>
-<td align="right">113</td>
-<td>Java</td>
+<td><img src="https://github.com/elpapi42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elpapi42/pi-observational-memory"><b>elpapi42/pi-observational-memory</b></a><br><sub>Make Pi sessions feel endless</sub></td>
+<td align="right"><b>783</b></td>
+<td align="right">108</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -736,8 +736,8 @@
 | No language detected | 12 | ██████▉ | 8.3k | #6 <a href="https://github.com/GTRONICK/QSS">GTRONICK/QSS</a> |
 | Rust | 11 | ██████▎ | 4.6k | #17 <a href="https://github.com/rohaquinlop/complexipy">rohaquinlop/complexipy</a> |
 | JavaScript | 10 | █████▊ | 6.6k | #10 <a href="https://github.com/sdkcarlos/artyom.js">sdkcarlos/artyom.js</a> |
-| TypeScript | 9 | █████▏ | 4.7k | #22 <a href="https://github.com/elpapi42/pi-observational-memory">elpapi42/pi-observational-memory</a> |
-| Java | 8 | ████▋ | 4.9k | #8 <a href="https://github.com/proyecto26/react-native-inappbrowser">proyecto26/react-native-inappbrowser</a> |
+| TypeScript | 9 | █████▏ | 4.7k | #23 <a href="https://github.com/elpapi42/pi-observational-memory">elpapi42/pi-observational-memory</a> |
+| Java | 8 | ████▋ | 5.0k | #8 <a href="https://github.com/proyecto26/react-native-inappbrowser">proyecto26/react-native-inappbrowser</a> |
 | Shell | 6 | ███▍ | 16k | #1 <a href="https://github.com/nodesource/distributions">nodesource/distributions</a> |
 | C# | 5 | ██▉ | 3.1k | #9 <a href="https://github.com/proyecto26/RestClient">proyecto26/RestClient</a> |
 | Kotlin | 5 | ██▉ | 2.9k | #15 <a href="https://github.com/jahirfiquitiva/Blueprint">jahirfiquitiva/Blueprint</a> |
@@ -748,7 +748,7 @@
 | HTML | 2 | █▏ | 1.1k | #35 <a href="https://github.com/DiegoRBaquero/BTorrent">DiegoRBaquero/BTorrent</a> |
 | Vim Script | 1 | ▋ | 3.6k | #2 <a href="https://github.com/tomasr/molokai">tomasr/molokai</a> |
 | Ruby | 1 | ▋ | 1.1k | #12 <a href="https://github.com/amro/gibbon">amro/gibbon</a> |
-| C++ | 1 | ▋ | 832 | #20 <a href="https://github.com/stivenhacker/GhostStrike">stivenhacker/GhostStrike</a> |
+| C++ | 1 | ▋ | 832 | #21 <a href="https://github.com/stivenhacker/GhostStrike">stivenhacker/GhostStrike</a> |
 | Verilog | 1 | ▋ | 661 | #28 <a href="https://github.com/fguzman82/gateGPT">fguzman82/gateGPT</a> |
 | Squirrel | 1 | ▋ | 399 | #61 <a href="https://github.com/CafeFPS/r5_flowstate">CafeFPS/r5&#95;flowstate</a> |
 | Erlang | 1 | ▋ | 299 | #99 <a href="https://github.com/cabol/shards">cabol/shards</a> |

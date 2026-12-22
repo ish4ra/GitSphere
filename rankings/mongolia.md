@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 542</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><img src="https://github.com/orshih6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orshih6/webmail"><b>orshih6/webmail</b></a><br><sub>A fast, secure, self-hosted webmail client for any IMAP/SMTP server — Rust + Svelte</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">2</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><img src="https://github.com/doljko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doljko/dayofcode"><b>doljko/dayofcode</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ebattulga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ebattulga/LongToMongolString"><b>ebattulga/LongToMongolString</b></a><br><sub>Тоог Монгол үг болгон бичихэд зориулсан функц</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><img src="https://github.com/orshih6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orshih6/webmail"><b>orshih6/webmail</b></a><br><sub>A fast, secure, self-hosted webmail client for any IMAP/SMTP server — Rust + Svelte</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -747,13 +747,13 @@
 | C++ | 2 | █▏ | 84 | #19 <a href="https://github.com/bilguun0203/WSL-ArchLinux">bilguun0203/WSL-ArchLinux</a> |
 | HTML | 2 | █▏ | 46 | #34 <a href="https://github.com/Pekly/modern-html5-music-player">Pekly/modern-html5-music-player</a> |
 | CSS | 2 | █▏ | 29 | #61 <a href="https://github.com/tortuvshin/intelligo-game">tortuvshin/intelligo-game</a> |
-| Rust | 2 | █▏ | 20 | #88 <a href="https://github.com/orshih6/webmail">orshih6/webmail</a> |
+| Rust | 2 | █▏ | 20 | #90 <a href="https://github.com/orshih6/webmail">orshih6/webmail</a> |
 | Astro | 1 | ▋ | 4.5k | #1 <a href="https://github.com/tortuvshin/open-apps">tortuvshin/open-apps</a> |
 | ActionScript | 1 | ▋ | 35 | #30 <a href="https://github.com/dolgion1/FlashPunk-JRPG-Engine">dolgion1/FlashPunk-JRPG-Engine</a> |
 | C | 1 | ▋ | 24 | #42 <a href="https://github.com/ochko/safeexec">ochko/safeexec</a> |
 | Scheme | 1 | ▋ | 22 | #50 <a href="https://github.com/tortuvshin/intelligo-market">tortuvshin/intelligo-market</a> |
 | Haskell | 1 | ▋ | 11 | #82 <a href="https://github.com/iohkedu-Mn2020/haskell-2020">iohkedu-Mn2020/haskell-2020</a> |
-| C# | 1 | ▋ | 10 | #90 <a href="https://github.com/ebattulga/LongToMongolString">ebattulga/LongToMongolString</a> |
+| C# | 1 | ▋ | 10 | #89 <a href="https://github.com/ebattulga/LongToMongolString">ebattulga/LongToMongolString</a> |
 | Solidity | 1 | ▋ | 9 | #100 <a href="https://github.com/DiverseSolutions/SolidityExample-ERC20-ERC721-Wallet">DiverseSolutions/SolidityExample-ERC20-…</a> |
 
 </details>
@@ -764,7 +764,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
-- 82 multi-repository owners are queued for expansion.
+- 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 44 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

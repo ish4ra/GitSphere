@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 679</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -213,24 +213,24 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/Bakarseck"><img src="https://avatars.githubusercontent.com/u/86267786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bakarseck"><b>Bakarseck</b></a><br><sub>&#64;Bakarseck</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">133</td>
+<td><sub>Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/rygelouv"><img src="https://avatars.githubusercontent.com/u/7549316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rygelouv"><b>Rygel Louv</b></a><br><sub>&#64;rygelouv</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">21</td>
 <td><sub>Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/aniasse"><img src="https://avatars.githubusercontent.com/u/76425361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aniasse"><b>Adama Niasse</b></a><br><sub>&#64;aniasse</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">69</td>
 <td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/Bakarseck"><img src="https://avatars.githubusercontent.com/u/86267786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bakarseck"><b>Bakarseck</b></a><br><sub>&#64;Bakarseck</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">133</td>
-<td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -661,31 +661,31 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/Arahmane1007"><img src="https://avatars.githubusercontent.com/u/154461324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arahmane1007"><b>Abdourahmane FAYE</b></a><br><sub>&#64;Arahmane1007</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">21</td>
+<td><sub>Dakar, Sénégal</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/bngesp"><img src="https://avatars.githubusercontent.com/u/12564865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bngesp"><b>bassirou ngom</b></a><br><sub>&#64;bngesp</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">105</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/thiareMohamed"><img src="https://avatars.githubusercontent.com/u/92308305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thiareMohamed"><b>THIARE</b></a><br><sub>&#64;thiareMohamed</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">100</td>
 <td><sub>Dakar - SENEGAL</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Pascal1812"><img src="https://avatars.githubusercontent.com/u/67648310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pascal1812"><b>Pascal SARR</b></a><br><sub>&#64;Pascal1812</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">22</td>
 <td><sub>Dakar</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/Arahmane1007"><img src="https://avatars.githubusercontent.com/u/154461324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arahmane1007"><b>Abdourahmane FAYE</b></a><br><sub>&#64;Arahmane1007</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">21</td>
-<td><sub>Dakar, Sénégal</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -777,7 +777,7 @@
 | 143 | [THackSRT](https://github.com/THackSRT) <sub>&#64;THackSRT</sub> | **32** | 86 | <sub>Senegal</sub> |
 | 144 | [Mouhamed El Malick Hanne](https://github.com/mouhamedhanne) <sub>&#64;mouhamedhanne</sub> | **32** | 63 | <sub>Dakar</sub> |
 | 145 | [Mouhamadou Moustapha SISSOKHO](https://github.com/sissokho) <sub>&#64;sissokho</sub> | **32** | 52 | <sub>Thies, Senegal</sub> |
-| 146 | [Emmanuel Ebeh](https://github.com/manuelebeh) <sub>&#64;manuelebeh</sub> | **32** | 21 | <sub>Dakar, Sénégal</sub> |
+| 146 | [Emmanuel Ebeh](https://github.com/manuelebeh) <sub>&#64;manuelebeh</sub> | **32** | 22 | <sub>Dakar, Sénégal</sub> |
 | 147 | [lU](https://github.com/lucien-loua) <sub>&#64;lucien-loua</sub> | **32** | 15 | <sub>Dakar, Senegal</sub> |
 | 148 | [Ousmane BA](https://github.com/Ousmane-ba) <sub>&#64;Ousmane-ba</sub> | **32** | 11 | <sub>Dakar, Senegal</sub> |
 | 149 | [Abdou TOP](https://github.com/abdotop) <sub>&#64;abdotop</sub> | **31** | 22 | <sub>Senegal</sub> |

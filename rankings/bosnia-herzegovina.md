@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 571</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -110,13 +110,13 @@
 <td align="right">13</td>
 <td><img src="https://github.com/mrakodol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrakodol/Laravel-5-Bootstrap-3-Starter-Site"><b>mrakodol/Laravel-5-Bootstrap-3-Starter-Site</b></a><br><sub>Laravel Framework 5 Bootstrap 3 Starter Site is a basic application with news, photo and video galeries.</sub></td>
 <td align="right"><b>876</b></td>
-<td align="right">387</td>
+<td align="right">386</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/adnanademovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adnanademovic/rosrust"><b>adnanademovic/rosrust</b></a><br><sub>Pure Rust implementation of a ROS client library</sub></td>
-<td align="right"><b>789</b></td>
+<td align="right"><b>788</b></td>
 <td align="right">82</td>
 <td>Rust</td>
 </tr>
@@ -744,7 +744,7 @@
 | Python | 3 | █▎ | 389 | #50 <a href="https://github.com/AleksaMCode/Preferred-Network-List-Sniffer">AleksaMCode/Preferred-Network-List-Snif…</a> |
 | HTML | 3 | █▎ | 352 | #46 <a href="https://github.com/MS-WEB-BN/c41n">MS-WEB-BN/c41n</a> |
 | Lua | 2 | ▊ | 1.8k | #10 <a href="https://github.com/marko-cerovac/material.nvim">marko-cerovac/material.nvim</a> |
-| Rust | 2 | ▊ | 917 | #14 <a href="https://github.com/adnanademovic/rosrust">adnanademovic/rosrust</a> |
+| Rust | 2 | ▊ | 916 | #14 <a href="https://github.com/adnanademovic/rosrust">adnanademovic/rosrust</a> |
 | Swift | 2 | ▊ | 571 | #26 <a href="https://github.com/amerhukic/AHDownloadButton">amerhukic/AHDownloadButton</a> |
 | Scala | 2 | ▊ | 190 | #70 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
 | PowerShell | 1 | ▍ | 612 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |

@@ -34,7 +34,7 @@
   {"rank":25,"id":"MDQ6VXNlcjE0MDQyMTUy","login":"KeitelDOG","name":"Keitel Jovin","url":"https://github.com/KeitelDOG","avatarUrl":"https://avatars.githubusercontent.com/u/14042152?s=80&v=4","followers":32,"publicRepos":35,"location":"Delmas 41, Ouest, Haiti","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":26,"id":"MDQ6VXNlcjEyNzMwODc1","login":"thecassion","name":"Pierre Robentz CASSION","url":"https://github.com/thecassion","avatarUrl":"https://avatars.githubusercontent.com/u/12730875?s=80&v=4","followers":31,"publicRepos":75,"location":"Haiti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":27,"id":"MDQ6VXNlcjEyOTYwODk0","login":"skydevht","name":"Holy-Elie Scaïde","url":"https://github.com/skydevht","avatarUrl":"https://avatars.githubusercontent.com/u/12960894?s=80&v=4","followers":31,"publicRepos":60,"location":"Port-au-prince, Haïti","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
-  {"rank":28,"id":"MDQ6VXNlcjI3MDcyNTM=","login":"chengsokdara","name":"Sokdara Cheng","url":"https://github.com/chengsokdara","avatarUrl":"https://avatars.githubusercontent.com/u/2707253?s=80&v=4","followers":31,"publicRepos":26,"location":"Source","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-19"},
+  {"rank":28,"id":"MDQ6VXNlcjI3MDcyNTM=","login":"chengsokdara","name":"Sokdara Cheng","url":"https://github.com/chengsokdara","avatarUrl":"https://avatars.githubusercontent.com/u/2707253?s=80&v=4","followers":30,"publicRepos":26,"location":"Source","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":29,"id":"MDQ6VXNlcjQ1ODA4NzQy","login":"jecode93","name":"Jean Emmanuel Cadet","url":"https://github.com/jecode93","avatarUrl":"https://avatars.githubusercontent.com/u/45808742?s=80&v=4","followers":28,"publicRepos":82,"location":"Haiti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":30,"id":"MDQ6VXNlcjYwMTk3MzU3","login":"desorgui","name":"Guishny Desor","url":"https://github.com/desorgui","avatarUrl":"https://avatars.githubusercontent.com/u/60197357?s=80&v=4","followers":26,"publicRepos":80,"location":"Haiti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":31,"id":"MDQ6VXNlcjUzOTE0NDUx","login":"Schleidens","name":"Schleidens Dev","url":"https://github.com/Schleidens","avatarUrl":"https://avatars.githubusercontent.com/u/53914451?s=80&v=4","followers":26,"publicRepos":71,"location":"Haiti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -788,8 +788,8 @@
   {"rank":779,"id":"MDQ6VXNlcjI2MTkwOTY0","login":"zacketi","name":"zacketi","url":"https://github.com/zacketi","avatarUrl":"https://avatars.githubusercontent.com/u/26190964?s=80&v=4","followers":0,"publicRepos":0,"location":"Haiti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":780,"id":"U_kgDODGbuvA","login":"Zylotechno","name":null,"url":"https://github.com/Zylotechno","avatarUrl":"https://avatars.githubusercontent.com/u/208072380?s=80&v=4","followers":0,"publicRepos":0,"location":"Haiti","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "4c9c62d32edffd81",
-"updatedAt": "2026-12-22T05:52:54.146Z",
+"contentHash": "3034992e52fc13d8",
+"updatedAt": "2026-12-22T06:30:24.584Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T05:52:54.146Z"
+"generatedAt": "2026-12-22T06:30:24.584Z"
 }

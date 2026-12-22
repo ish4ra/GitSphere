@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 714</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;191k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;191k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HR.json">JSON</a>
 
 </div>
 
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/DSVW"><b>stamparm/DSVW</b></a><br><sub>Damn Small Vulnerable Web</sub></td>
-<td align="right"><b>888</b></td>
+<td align="right"><b>887</b></td>
 <td align="right">382</td>
 <td>Python</td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/loboris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo"><b>loboris/MicroPython&#95;ESP32&#95;psRAM&#95;LoBo</b></a><br><sub>MicroPython for ESP32 with psRAM support</sub></td>
-<td align="right"><b>877</b></td>
+<td align="right"><b>878</b></td>
 <td align="right">348</td>
 <td>C</td>
 </tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_metaverse"><b>adrianhajdin/project&#95;metaverse</b></a><br><sub>Build and Deploy a Modern Next 13 Website With Framer Motion &amp; Tailwind CSS</sub></td>
 <td align="right"><b>853</b></td>
-<td align="right">299</td>
+<td align="right">298</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -704,8 +704,8 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_crowdfunding"><b>adrianhajdin/project&#95;crowdfunding</b></a><br><sub>With a stunning design, connected to the blockchain, metamask pairing, interaction with smart contracts, sending Ethere…</sub></td>
-<td align="right"><b>780</b></td>
-<td align="right">396</td>
+<td align="right"><b>778</b></td>
+<td align="right">395</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | Perl | 1 | ▎ | 1.8k | #34 <a href="https://github.com/kost/dvcs-ripper">kost/dvcs-ripper</a> |
 | Rust | 1 | ▎ | 1.6k | #39 <a href="https://github.com/hudikhq/hoodik">hudikhq/hoodik</a> |
 | VBA | 1 | ▎ | 1.4k | #51 <a href="https://github.com/ivankokan/Excel2LaTeX">ivankokan/Excel2LaTeX</a> |
-| C | 1 | ▎ | 877 | #90 <a href="https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo">loboris/MicroPython&#95;ESP32&#95;psRAM&#95;LoBo</a> |
+| C | 1 | ▎ | 878 | #90 <a href="https://github.com/loboris/MicroPython_ESP32_psRAM_LoBo">loboris/MicroPython&#95;ESP32&#95;psRAM&#95;LoBo</a> |
 | Vue | 1 | ▎ | 804 | #96 <a href="https://github.com/ditdot-dev/vue-flow-form">ditdot-dev/vue-flow-form</a> |
 
 </details>

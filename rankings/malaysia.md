@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 762</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 771</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/zernonia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zernonia/supabase-schema"><b>zernonia/supabase-schema</b></a><br><sub>Secured &amp; Simple Supabase Schema Visualizer</sub></td>
-<td align="right"><b>864</b></td>
+<td align="right"><b>863</b></td>
 <td align="right">52</td>
 <td>Vue</td>
 </tr>
@@ -248,22 +248,22 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS4PKGTool"><b>pearlxcore/PS4PKGTool</b></a><br><sub>Manage and perform various operations on PS4 PKG.</sub></td>
+<td align="right"><b>824</b></td>
+<td align="right">69</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/zernonia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zernonia/vue0"><b>zernonia/vue0</b></a><br><sub>Vue version open source alternative for v0.dev</sub></td>
 <td align="right"><b>820</b></td>
 <td align="right">95</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">34</td>
-<td><img src="https://github.com/pearlxcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pearlxcore/PS4PKGTool"><b>pearlxcore/PS4PKGTool</b></a><br><sub>Manage and perform various operations on PS4 PKG.</sub></td>
-<td align="right"><b>819</b></td>
-<td align="right">69</td>
-<td>C#</td>
-</tr>
-<tr>
 <td align="right">35</td>
 <td><img src="https://github.com/joscha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joscha/play-authenticate"><b>joscha/play-authenticate</b></a> <sub>archived</sub><br><sub>An authentication plugin for Play Framework 2.x (Java)</sub></td>
-<td align="right"><b>804</b></td>
+<td align="right"><b>803</b></td>
 <td align="right">347</td>
 <td>Java</td>
 </tr>
@@ -747,7 +747,7 @@
 | CSS | 3 | ██▍ | 2.7k | #14 <a href="https://github.com/efemkay/obsidian-modular-css-layout">efemkay/obsidian-modular-css-layout</a> |
 | Dart | 3 | ██▍ | 2.0k | #20 <a href="https://github.com/lamarios/clipious">lamarios/clipious</a> |
 | Vue | 3 | ██▍ | 2.0k | #31 <a href="https://github.com/zernonia/supabase-schema">zernonia/supabase-schema</a> |
-| C# | 3 | ██▍ | 1.6k | #34 <a href="https://github.com/pearlxcore/PS4PKGTool">pearlxcore/PS4PKGTool</a> |
+| C# | 3 | ██▍ | 1.6k | #33 <a href="https://github.com/pearlxcore/PS4PKGTool">pearlxcore/PS4PKGTool</a> |
 | MATLAB | 2 | █▋ | 1.4k | #39 <a href="https://github.com/cs-chan/Total-Text-Dataset">cs-chan/Total-Text-Dataset</a> |
 | Objective-C | 2 | █▋ | 1.4k | #26 <a href="https://github.com/jefferyleo/f.lux">jefferyleo/f.lux</a> |
 | Ruby | 2 | █▋ | 1.1k | #36 <a href="https://github.com/mkhairi/materialize-sass">mkhairi/materialize-sass</a> |

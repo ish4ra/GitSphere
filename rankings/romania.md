@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 763</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;480k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;480k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RO.json">JSON</a>
 
 </div>
 
@@ -628,14 +628,14 @@
 <td align="right">87</td>
 <td><img src="https://github.com/cosdensolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cosdensolutions/code"><b>cosdensolutions/code</b></a><br><sub>Source code for all Cosden Solutions videos</sub></td>
 <td align="right"><b>914</b></td>
-<td align="right">438</td>
+<td align="right">437</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/invergent-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/invergent-ai/surogate"><b>invergent-ai/surogate</b></a><br><sub>Train and serve LLMs at extreme speed and massive throughput.</sub></td>
 <td align="right"><b>901</b></td>
-<td align="right">17</td>
+<td align="right">18</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -669,14 +669,14 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/andreipfeiffer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreipfeiffer/css-in-js"><b>andreipfeiffer/css-in-js</b></a><br><sub>A thorough analysis of all the current CSS-in-JS solutions with SSR &amp; TypeScript support for Next.js</sub></td>
-<td align="right"><b>850</b></td>
+<td align="right"><b>851</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/CanciuCostin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CanciuCostin/android-spyware"><b>CanciuCostin/android-spyware</b></a><br><sub>Rails c&amp;c web application for spying Android devices</sub></td>
-<td align="right"><b>835</b></td>
+<td align="right"><b>836</b></td>
 <td align="right">191</td>
 <td>HTML</td>
 </tr>
@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/icflorescu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icflorescu/trpc-sveltekit"><b>icflorescu/trpc-sveltekit</b></a><br><sub>End-to-end typesafe APIs with tRPC.io for your SvelteKit applications.</sub></td>
 <td align="right"><b>834</b></td>
-<td align="right">45</td>
+<td align="right">43</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -697,15 +697,15 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/peterbuga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterbuga/HASS-sonoff-ewelink"><b>peterbuga/HASS-sonoff-ewelink</b></a> <sub>archived</sub><br><sub>Home Assistant component to control Sonoff/eWeLink devices with original firmware</sub></td>
-<td align="right"><b>788</b></td>
+<td align="right"><b>789</b></td>
 <td align="right">280</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
-<td align="right"><b>788</b></td>
-<td align="right">155</td>
+<td align="right"><b>789</b></td>
+<td align="right">156</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -753,7 +753,7 @@
 | Lua | 1 | ▎ | 2.1k | #36 <a href="https://github.com/3rd/image.nvim">3rd/image.nvim</a> |
 | CMake | 1 | ▎ | 1.9k | #39 <a href="https://github.com/filipdutescu/modern-cpp-template">filipdutescu/modern-cpp-template</a> |
 | Assembly | 1 | ▎ | 935 | #83 <a href="https://github.com/icebreaker/floppybird">icebreaker/floppybird</a> |
-| Shell | 1 | ▎ | 788 | #98 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
+| Shell | 1 | ▎ | 789 | #98 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
 
 </details>
 

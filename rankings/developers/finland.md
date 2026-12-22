@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 836</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 846</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -996,11 +996,11 @@
 | 354 | [Jarmo Puttonen](https://github.com/putsi) <sub>&#64;putsi</sub> | **110** | 28 | <sub>Finland</sub> |
 | 355 | [Lewis](https://github.com/oystercafe) <sub>&#64;oystercafe</sub> | **110** | 19 | <sub>Helsinki</sub> |
 | 356 | [Eero af Heurlin](https://github.com/rambo) <sub>&#64;rambo</sub> | **109** | 118 | <sub>Finland</sub> |
-| 357 | [Q-Hưng](https://github.com/q-hung) <sub>&#64;q-hung</sub> | **109** | 77 | <sub>Espoo</sub> |
-| 358 | [quaK](https://github.com/Joelrau) <sub>&#64;Joelrau</sub> | **109** | 11 | <sub>Finland</sub> |
-| 359 | [Mika Karaila](https://github.com/mikakaraila) <sub>&#64;mikakaraila</sub> | **109** | 9 | <sub>Tampere, Finland</sub> |
-| 360 | [Xiao Han](https://github.com/xiaohan2012) <sub>&#64;xiaohan2012</sub> | **108** | 171 | <sub>Helsinki, Finland</sub> |
-| 361 | [Tatu Pesonen](https://github.com/tatupesonen) <sub>&#64;tatupesonen</sub> | **108** | 108 | <sub>Hämeenlinna, Finland</sub> |
+| 357 | [Tatu Pesonen](https://github.com/tatupesonen) <sub>&#64;tatupesonen</sub> | **109** | 108 | <sub>Hämeenlinna, Finland</sub> |
+| 358 | [Q-Hưng](https://github.com/q-hung) <sub>&#64;q-hung</sub> | **109** | 77 | <sub>Espoo</sub> |
+| 359 | [quaK](https://github.com/Joelrau) <sub>&#64;Joelrau</sub> | **109** | 11 | <sub>Finland</sub> |
+| 360 | [Mika Karaila](https://github.com/mikakaraila) <sub>&#64;mikakaraila</sub> | **109** | 9 | <sub>Tampere, Finland</sub> |
+| 361 | [Xiao Han](https://github.com/xiaohan2012) <sub>&#64;xiaohan2012</sub> | **108** | 171 | <sub>Helsinki, Finland</sub> |
 | 362 | [Joonas Nättilä](https://github.com/natj) <sub>&#64;natj</sub> | **108** | 43 | <sub>Helsinki</sub> |
 | 363 | [Dmitry Yutkin](https://github.com/yutkin) <sub>&#64;yutkin</sub> | **108** | 39 | <sub>Helsini, Finland</sub> |
 | 364 | [Ville Lautanala](https://github.com/lautis) <sub>&#64;lautis</sub> | **107** | 138 | <sub>Helsinki, Finland</sub> |

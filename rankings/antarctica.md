@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 485</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;93k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Shell &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;93k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Shell &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AQ.json">JSON</a>
 
 </div>
 
@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/image-template"><b>ublue-os/image-template</b></a><br><sub>Build your own custom Universal Blue Image!</sub></td>
-<td align="right"><b>906</b></td>
-<td align="right">193</td>
+<td align="right"><b>907</b></td>
+<td align="right">194</td>
 <td>Just</td>
 </tr>
 <tr>
@@ -137,9 +137,9 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/aurora"><b>ublue-os/aurora</b></a><br><sub>The ultimate productivity workstation</sub></td>
-<td align="right"><b>861</b></td>
+<td align="right"><b>860</b></td>
 <td align="right">74</td>
-<td>Just</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -728,26 +728,26 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by Shell (12 repositories)</summary>
+<summary><b>22 languages</b> — led by Shell (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Shell | 12 | ████████ | 5.4k | #8 <a href="https://github.com/ublue-os/bluefin">ublue-os/bluefin</a> |
-| Python | 10 | ██████▋ | 4.1k | #12 <a href="https://github.com/nvk/llm-wiki">nvk/llm-wiki</a> |
-| Go | 9 | ██████ | 2.6k | #19 <a href="https://github.com/ublue-os/fleek">ublue-os/fleek</a> |
-| TypeScript | 8 | █████▍ | 16k | #4 <a href="https://github.com/FxEmbed/FxEmbed">FxEmbed/FxEmbed</a> |
-| C# | 8 | █████▍ | 2.8k | #13 <a href="https://github.com/Washi1337/AsmResolver">Washi1337/AsmResolver</a> |
-| JavaScript | 8 | █████▍ | 2.1k | #22 <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern">TerraFirmaGreg-Team/Modpack-Modern</a> |
-| No language detected | 7 | ████▋ | 14k | #2 <a href="https://github.com/r-lyeh/single_file_libs">r-lyeh/single&#95;file&#95;libs</a> |
-| C | 6 | ████ | 3.7k | #9 <a href="https://github.com/MarlinFirmware/Configurations">MarlinFirmware/Configurations</a> |
-| Just | 5 | ███▍ | 12k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
-| Java | 5 | ███▍ | 1.7k | #14 <a href="https://github.com/sedmelluq/lavaplayer">sedmelluq/lavaplayer</a> |
-| Dockerfile | 4 | ██▋ | 973 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
-| Rust | 3 | ██ | 6.4k | #5 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
-| Ruby | 3 | ██ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
-| C++ | 2 | █▍ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
-| Solidity | 2 | █▍ | 355 | #49 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
-| HTML | 2 | █▍ | 295 | #67 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
+| Shell | 13 | ████████ | 6.3k | #8 <a href="https://github.com/ublue-os/bluefin">ublue-os/bluefin</a> |
+| Python | 10 | ██████▏ | 4.1k | #12 <a href="https://github.com/nvk/llm-wiki">nvk/llm-wiki</a> |
+| Go | 9 | █████▌ | 2.6k | #19 <a href="https://github.com/ublue-os/fleek">ublue-os/fleek</a> |
+| TypeScript | 8 | ████▉ | 16k | #4 <a href="https://github.com/FxEmbed/FxEmbed">FxEmbed/FxEmbed</a> |
+| C# | 8 | ████▉ | 2.8k | #13 <a href="https://github.com/Washi1337/AsmResolver">Washi1337/AsmResolver</a> |
+| JavaScript | 8 | ████▉ | 2.1k | #22 <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern">TerraFirmaGreg-Team/Modpack-Modern</a> |
+| No language detected | 7 | ████▎ | 14k | #2 <a href="https://github.com/r-lyeh/single_file_libs">r-lyeh/single&#95;file&#95;libs</a> |
+| C | 6 | ███▊ | 3.7k | #9 <a href="https://github.com/MarlinFirmware/Configurations">MarlinFirmware/Configurations</a> |
+| Java | 5 | ███▏ | 1.7k | #14 <a href="https://github.com/sedmelluq/lavaplayer">sedmelluq/lavaplayer</a> |
+| Just | 4 | ██▌ | 11k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
+| Dockerfile | 4 | ██▌ | 973 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
+| Rust | 3 | █▉ | 6.4k | #5 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
+| Ruby | 3 | █▉ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
+| C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
+| Solidity | 2 | █▎ | 355 | #49 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
+| HTML | 2 | █▎ | 295 | #67 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
 | Assembly | 1 | ▋ | 412 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
 | Perl | 1 | ▋ | 320 | #40 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 741</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 749</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -777,13 +777,13 @@
 | 143 | [Arash](https://github.com/ara6i) <sub>&#64;ara6i</sub> | **51** | 60 | <sub>Yerevan , Armenia</sub> |
 | 144 | [Saneyuki Tadokoro](https://github.com/Saneyan) <sub>&#64;Saneyan</sub> | **51** | 55 | <sub>Yerevan, Armenia</sub> |
 | 145 | [Edgar](https://github.com/emarukyan) <sub>&#64;emarukyan</sub> | **50** | 29 | <sub>Armenia</sub> |
-| 146 | [Artak](https://github.com/artakvg) <sub>&#64;artakvg</sub> | **50** | 17 | <sub>Armenia</sub> |
-| 147 | [Anton Georgievsky](https://github.com/jespy666) <sub>&#64;jespy666</sub> | **50** | 16 | <sub>🇦🇲 Armenia</sub> |
-| 148 | [Khachatur Gevorgyan](https://github.com/gevorgyankhachatur) <sub>&#64;gevorgyankhachatur</sub> | **50** | 11 | <sub>Armenia</sub> |
-| 149 | [Vadim Pashkov](https://github.com/vpashkov) <sub>&#64;vpashkov</sub> | **50** | 0 | <sub>Yerevan</sub> |
-| 150 | [Aaron Yordanyan](https://github.com/diazoxide) <sub>&#64;diazoxide</sub> | **49** | 49 | <sub>Armenia</sub> |
-| 151 | [Igor Shevchenko](https://github.com/igor-shevchenko) <sub>&#64;igor-shevchenko</sub> | **49** | 40 | <sub>Yerevan, Armenia</sub> |
-| 152 | [Gor Mirzoyan](https://github.com/xwtk) <sub>&#64;xwtk</sub> | **49** | 21 | <sub>Armenia</sub> |
+| 146 | [Gor Mirzoyan](https://github.com/xwtk) <sub>&#64;xwtk</sub> | **50** | 21 | <sub>Armenia</sub> |
+| 147 | [Artak](https://github.com/artakvg) <sub>&#64;artakvg</sub> | **50** | 17 | <sub>Armenia</sub> |
+| 148 | [Anton Georgievsky](https://github.com/jespy666) <sub>&#64;jespy666</sub> | **50** | 16 | <sub>🇦🇲 Armenia</sub> |
+| 149 | [Khachatur Gevorgyan](https://github.com/gevorgyankhachatur) <sub>&#64;gevorgyankhachatur</sub> | **50** | 11 | <sub>Armenia</sub> |
+| 150 | [Vadim Pashkov](https://github.com/vpashkov) <sub>&#64;vpashkov</sub> | **50** | 0 | <sub>Yerevan</sub> |
+| 151 | [Aaron Yordanyan](https://github.com/diazoxide) <sub>&#64;diazoxide</sub> | **49** | 49 | <sub>Armenia</sub> |
+| 152 | [Igor Shevchenko](https://github.com/igor-shevchenko) <sub>&#64;igor-shevchenko</sub> | **49** | 40 | <sub>Yerevan, Armenia</sub> |
 | 153 | [Mahdi Youseftabar](https://github.com/roboticsexpert) <sub>&#64;roboticsexpert</sub> | **48** | 94 | <sub>Yerevan/Armenia</sub> |
 | 154 | [Sergey Korotkov](https://github.com/sergeyksv) <sub>&#64;sergeyksv</sub> | **48** | 43 | <sub>Yerevan, Armenia</sub> |
 | 155 | [Arman Tovmasyan](https://github.com/aetovmasyan) <sub>&#64;aetovmasyan</sub> | **48** | 24 | <sub>Armenia, Yerevan</sub> |

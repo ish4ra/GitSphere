@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;124k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;125k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ZA.json">JSON</a>
 
 </div>
 
@@ -150,80 +150,80 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
+<td align="right"><b>1,412</b></td>
+<td align="right">76</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/NetherSX2-classic"><b>Trixarian/NetherSX2-classic</b></a><br><sub>Continuation of NetherSX2 based on AetherSX2 3668</sub></td>
 <td align="right"><b>1,273</b></td>
 <td align="right">44</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/AlexvZyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexvZyl/nordic.nvim"><b>AlexvZyl/nordic.nvim</b></a><br><sub>🌒 Nord for Neovim, but warmer and darker. Supports a variety of plugins and other platforms.</sub></td>
 <td align="right"><b>1,084</b></td>
 <td align="right">71</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/lostpebble.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lostpebble/pullstate"><b>lostpebble/pullstate</b></a><br><sub>Simple state stores using immer and React hooks - re-use parts of your state by pulling it anywhere you like!</sub></td>
 <td align="right"><b>1,068</b></td>
 <td align="right">22</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/Stacked-Org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stacked-Org/stacked"><b>Stacked-Org/stacked</b></a><br><sub>A Flutter application architecture created from real world scenarios</sub></td>
 <td align="right"><b>1,037</b></td>
 <td align="right">247</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/JichangTuijian"><b>limbopro/JichangTuijian</b></a><br><sub>毒奶博主日常自用机场推荐—— 150GB / 14元/月起，VLESS、AnyTLS 协议。Google、油管、Ins、X、电报日常流畅使用；ChatGPT 等 AI 工具尽力支持；Netflix 等主流媒体视节点情况支持区域解锁（会员需…</sub></td>
 <td align="right"><b>1,028</b></td>
 <td align="right">18</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/IzakMarais.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IzakMarais/reporter"><b>IzakMarais/reporter</b></a><br><sub>Service that generates a PDF report from a Grafana dashboard</sub></td>
 <td align="right"><b>1,020</b></td>
 <td align="right">320</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/mitchellkrogza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitchellkrogza/apache-ultimate-bad-bot-blocker"><b>mitchellkrogza/apache-ultimate-bad-bot-blocker</b></a><br><sub>Apache Block Bad Bots, (Referer) Spam Referrer Blocker, Vulnerability Scanners, Malware, Adware, Ransomware, Malicious…</sub></td>
 <td align="right"><b>995</b></td>
 <td align="right">198</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/stackworx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stackworx/formik-mui"><b>stackworx/formik-mui</b></a><br><sub>Bindings for using Formik with Material-UI</sub></td>
 <td align="right"><b>971</b></td>
 <td align="right">134</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/dothething"><b>fluffypony/dothething</b></a><br><sub>an autonomous AI agent: you describe the thing, it does the thing.</sub></td>
 <td align="right"><b>872</b></td>
 <td align="right">140</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/stevedonovan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevedonovan/gentle-intro"><b>stevedonovan/gentle-intro</b></a><br><sub>A gentle Rust tutorial</sub></td>
-<td align="right"><b>848</b></td>
+<td align="right"><b>847</b></td>
 <td align="right">112</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/rizonesoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rizonesoft/impossible-os"><b>rizonesoft/impossible-os</b></a><br><sub>A 64-bit operating system built from scratch for modern x86-64 hardware: UEFI boot, a compositing desktop, and a native…</sub></td>
-<td align="right"><b>841</b></td>
-<td align="right">31</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -745,11 +745,11 @@
 | PHP | 3 | █ | 1.5k | #50 <a href="https://github.com/darrenjacoby/intervention">darrenjacoby/intervention</a> |
 | C# | 3 | █ | 1.4k | #52 <a href="https://github.com/FortuneN/FineCodeCoverage">FortuneN/FineCodeCoverage</a> |
 | C++ | 2 | ▊ | 7.2k | #4 <a href="https://github.com/rizonesoft/Notepad3">rizonesoft/Notepad3</a> |
-| C | 2 | ▊ | 1.8k | #25 <a href="https://github.com/mitchellkrogza/apache-ultimate-bad-bot-blocker">mitchellkrogza/apache-ultimate-bad-bot-…</a> |
+| C | 2 | ▊ | 2.4k | #19 <a href="https://github.com/rizonesoft/impossible-os">rizonesoft/impossible-os</a> |
 | CSS | 2 | ▊ | 1.6k | #33 <a href="https://github.com/micah5/PSone.css">micah5/PSone.css</a> |
 | Elixir | 2 | ▊ | 1.0k | #63 <a href="https://github.com/redrabbit/git.limo">redrabbit/git.limo</a> |
 | Objective-C | 1 | ▍ | 2.5k | #11 <a href="https://github.com/mrackwitz/MRProgress">mrackwitz/MRProgress</a> |
-| Lua | 1 | ▍ | 1.1k | #20 <a href="https://github.com/AlexvZyl/nordic.nvim">AlexvZyl/nordic.nvim</a> |
+| Lua | 1 | ▍ | 1.1k | #21 <a href="https://github.com/AlexvZyl/nordic.nvim">AlexvZyl/nordic.nvim</a> |
 | Swift | 1 | ▍ | 799 | #34 <a href="https://github.com/fluffypony/yojam">fluffypony/yojam</a> |
 | Scala | 1 | ▍ | 670 | #47 <a href="https://github.com/AbsaOSS/spline">AbsaOSS/spline</a> |
 | Ruby | 1 | ▍ | 536 | #57 <a href="https://github.com/danini-the-panini/mittsu">danini-the-panini/mittsu</a> |

@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/timtjoe"><img src="https://avatars.githubusercontent.com/u/106974662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timtjoe"><b>Timothy</b></a><br><sub>&#64;timtjoe</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">83</td>
 <td><sub>Liberia, West Africa</sub></td>
 </tr>
@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><a href="https://github.com/Carlostala04"><img src="https://avatars.githubusercontent.com/u/232259048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Carlostala04"><b>Carlos Talavera</b></a><br><sub>&#64;Carlostala04</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><sub>Liberia</sub></td>
 </tr>
 <tr>
@@ -753,7 +753,7 @@
 | 119 | [Liight Williams](https://github.com/liightwilliams) <sub>&#64;liightwilliams</sub> | **2** | 0 | <sub>Liberia</sub> |
 | 120 | [Abraham Morris weah](https://github.com/Weah1990) <sub>&#64;Weah1990</sub> | **2** | 0 | <sub>Liberia</sub> |
 | 121 | [Dad S. Wonkulah Jr](https://github.com/dadwonkulahjr) <sub>&#64;dadwonkulahjr</sub> | **1** | 79 | <sub>Liberia</sub> |
-| 122 | [John Dalton Gibson](https://github.com/jdaltonll02) <sub>&#64;jdaltonll02</sub> | **1** | 41 | <sub>Liberia</sub> |
+| 122 | [John Dalton Gibson](https://github.com/jdaltonll02) <sub>&#64;jdaltonll02</sub> | **1** | 42 | <sub>Liberia</sub> |
 | 123 | [William T. Johnson Jr](https://github.com/Williamgithubit) <sub>&#64;Williamgithubit</sub> | **1** | 41 | <sub>Monrovia</sub> |
 | 124 | [Alexander Umaña](https://github.com/AlexUG0104) <sub>&#64;AlexUG0104</sub> | **1** | 36 | <sub>Liberia</sub> |
 | 125 | [Fitzgerald Challar](https://github.com/FitzgeraldChallar) <sub>&#64;FitzgeraldChallar</sub> | **1** | 30 | <sub>Ontario, Canada &amp; Monrovia, Lib…</sub> |

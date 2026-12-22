@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 587</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 592</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/AmiinYuusuf87"><img src="https://avatars.githubusercontent.com/u/284099361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmiinYuusuf87"><b>Amiin Yuusuf</b></a><br><sub>&#64;AmiinYuusuf87</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">6</td>
-<td><sub>mogadishu, Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/jamadirir"><img src="https://avatars.githubusercontent.com/u/90279601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamadirir"><b>Jama Farah</b></a><br><sub>&#64;jamadirir</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">19</td>
 <td><sub>Mogadishu, Somalia</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/AmiinYuusuf87"><img src="https://avatars.githubusercontent.com/u/284099361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmiinYuusuf87"><b>Amiin Yuusuf</b></a><br><sub>&#64;AmiinYuusuf87</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">6</td>
+<td><sub>mogadishu, Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>

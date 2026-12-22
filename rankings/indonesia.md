@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;286k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ID.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;286k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/ID.json">JSON</a>
 
 </div>
 
@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/fahniazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fahniazz/shorts-studio-skills"><b>fahniazz/shorts-studio-skills</b></a><br><sub>Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and w…</sub></td>
+<td align="right"><b>1,019</b></td>
+<td align="right">138</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/MrSanZz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSanZz/KawaiiGPT"><b>MrSanZz/KawaiiGPT</b></a><br><sub>WormGPT kawaii ver</sub></td>
 <td align="right"><b>982</b></td>
 <td align="right">267</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/sunarya-thito.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunarya-thito/shadcn_flutter"><b>sunarya-thito/shadcn&#95;flutter</b></a><br><sub>A cohesive shadcn/ui ecosystem for Flutter</sub></td>
 <td align="right"><b>960</b></td>
 <td align="right">129</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/RioChndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RioChndr/jaksel-language"><b>RioChndr/jaksel-language</b></a> <sub>archived</sub><br><sub>Jaksel Script, Programming language very modern and Indonesian style</sub></td>
 <td align="right"><b>960</b></td>
 <td align="right">96</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ccrsxx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccrsxx/twitter-clone"><b>ccrsxx/twitter-clone</b></a><br><sub>Twitter clone built in Next.js + TypeScript + Tailwind CSS using Cloud Firestore and Storage</sub></td>
 <td align="right"><b>956</b></td>
 <td align="right">239</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/mansuf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mansuf/mangadex-downloader"><b>mansuf/mangadex-downloader</b></a><br><sub>A command-line tool to download manga from MangaDex, written in Python.</sub></td>
 <td align="right"><b>950</b></td>
 <td align="right">85</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/hayyaoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hayyaoe/zenities"><b>hayyaoe/zenities</b></a><br><sub>A Hyprland custom configuration</sub></td>
-<td align="right"><b>933</b></td>
+<td align="right"><b>935</b></td>
 <td align="right">32</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/lakasir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakasir/lakasir"><b>lakasir/lakasir</b></a><br><sub>POS open-source, simple things only need simple solutions</sub></td>
-<td align="right"><b>931</b></td>
-<td align="right">350</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -733,11 +733,11 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 18 | ████████ | 62k | #1 <a href="https://github.com/HunxByts/GhostTrack">HunxByts/GhostTrack</a> |
+| TypeScript | 13 | █████▊ | 43k | #2 <a href="https://github.com/rmyndharis/OpenWA">rmyndharis/OpenWA</a> |
 | JavaScript | 13 | █████▊ | 36k | #6 <a href="https://github.com/faisalman/ua-parser-js">faisalman/ua-parser-js</a> |
-| TypeScript | 12 | █████▍ | 42k | #2 <a href="https://github.com/rmyndharis/OpenWA">rmyndharis/OpenWA</a> |
 | No language detected | 10 | ████▌ | 45k | #4 <a href="https://github.com/Kristories/awesome-guidelines">Kristories/awesome-guidelines</a> |
-| PHP | 9 | ████ | 12k | #35 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
 | Go | 8 | ███▌ | 19k | #12 <a href="https://github.com/aldinokemal/go-whatsapp-web-multidevice">aldinokemal/go-whatsapp-web-multidevice</a> |
+| PHP | 8 | ███▌ | 11k | #35 <a href="https://github.com/laravolt/avatar">laravolt/avatar</a> |
 | Shell | 7 | ███▏ | 18k | #7 <a href="https://github.com/alsyundawy/Microsoft-Office-For-MacOS">alsyundawy/Microsoft-Office-For-MacOS</a> |
 | CSS | 4 | █▊ | 9.0k | #17 <a href="https://github.com/stisla/stisla">stisla/stisla</a> |
 | HTML | 3 | █▍ | 11k | #16 <a href="https://github.com/bangtutorial/bang-motion">bangtutorial/bang-motion</a> |
@@ -753,7 +753,7 @@
 | Jupyter Notebook | 1 | ▌ | 1.3k | #73 <a href="https://github.com/ardha27/AI-Song-Cover-RVC">ardha27/AI-Song-Cover-RVC</a> |
 | Scala | 1 | ▌ | 1.2k | #80 <a href="https://github.com/raymondchins/Bridgeplay">raymondchins/Bridgeplay</a> |
 | SCSS | 1 | ▌ | 1.1k | #91 <a href="https://github.com/piharpi/jekyll-klise">piharpi/jekyll-klise</a> |
-| Dart | 1 | ▌ | 960 | #95 <a href="https://github.com/sunarya-thito/shadcn_flutter">sunarya-thito/shadcn&#95;flutter</a> |
+| Dart | 1 | ▌ | 960 | #96 <a href="https://github.com/sunarya-thito/shadcn_flutter">sunarya-thito/shadcn&#95;flutter</a> |
 
 </details>
 
@@ -762,7 +762,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 931 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 935 stars; 150 attributed candidates are tracked.
 - 88 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

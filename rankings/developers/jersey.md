@@ -304,45 +304,45 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/papapitufo"><img src="https://avatars.githubusercontent.com/u/5195414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papapitufo"><b>Roberto Moller</b></a><br><sub>&#64;papapitufo</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">5</td>
+<td><sub>North Jersey</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/danielmullin"><img src="https://avatars.githubusercontent.com/u/1116873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielmullin"><b>Daniel Mullin</b></a><br><sub>&#64;danielmullin</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">18</td>
 <td><sub>Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/MattAngelakos"><img src="https://avatars.githubusercontent.com/u/93948171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MattAngelakos"><b>Matthew Angelakos</b></a><br><sub>&#64;MattAngelakos</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">15</td>
 <td><sub>North Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Journeyman1133"><img src="https://avatars.githubusercontent.com/u/60308915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Journeyman1133"><b>Journeyman1133</b></a><br><sub>&#64;Journeyman1133</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
 <td><sub>Central Jersey</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/SCCMOG"><img src="https://avatars.githubusercontent.com/u/33554591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SCCMOG"><b>SCCMOG</b></a><br><sub>&#64;SCCMOG</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">12</td>
 <td><sub>Jersey CI</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/tomtitherington"><img src="https://avatars.githubusercontent.com/u/30439911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomtitherington"><b>Tom Titherington</b></a><br><sub>&#64;tomtitherington</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">11</td>
 <td><sub>Jersey (Channel Islands)</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/papapitufo"><img src="https://avatars.githubusercontent.com/u/5195414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/papapitufo"><b>Roberto Moller</b></a><br><sub>&#64;papapitufo</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">5</td>
-<td><sub>North Jersey</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -1123,14 +1123,14 @@
 | South Jersey | 41 | ████████ | #7 <a href="https://github.com/chrisbraddock">&#64;chrisbraddock</a> |
 | Northern New Jersey | 22 | ████▎ | #24 <a href="https://github.com/Monkman06">&#64;Monkman06</a> |
 | Central New Jersey | 17 | ███▍ | #12 <a href="https://github.com/dmnapolitano">&#64;dmnapolitano</a> |
-| North Jersey | 17 | ███▍ | #42 <a href="https://github.com/MattAngelakos">&#64;MattAngelakos</a> |
+| North Jersey | 17 | ███▍ | #41 <a href="https://github.com/papapitufo">&#64;papapitufo</a> |
 | Central Jersey | 12 | ██▍ | #3 <a href="https://github.com/acjay">&#64;acjay</a> |
 | Southern New Jersey | 7 | █▍ | #27 <a href="https://github.com/cliftonbaldwin">&#64;cliftonbaldwin</a> |
 | The College of New Jersey | 6 | █▏ | #109 <a href="https://github.com/kingm8">&#64;kingm8</a> |
 | Edison New Jersey | 6 | █▏ | #132 <a href="https://github.com/AswathyMohan89">&#64;AswathyMohan89</a> |
 | Jersey (JE) | 5 | █ | #328 <a href="https://github.com/bratalexander">&#64;bratalexander</a> |
-| Jersey CI | 4 | ▊ | #44 <a href="https://github.com/SCCMOG">&#64;SCCMOG</a> |
-| Jersey (Channel Islands) | 4 | ▊ | #45 <a href="https://github.com/tomtitherington">&#64;tomtitherington</a> |
+| Jersey CI | 4 | ▊ | #45 <a href="https://github.com/SCCMOG">&#64;SCCMOG</a> |
+| Jersey (Channel Islands) | 4 | ▊ | #46 <a href="https://github.com/tomtitherington">&#64;tomtitherington</a> |
 | St Helier | 4 | ▊ | #66 <a href="https://github.com/jordanwright">&#64;jordanwright</a> |
 | Princeton New Jersey | 4 | ▊ | #73 <a href="https://github.com/Tim-gubski">&#64;Tim-gubski</a> |
 | Somewhere in New Jersey | 4 | ▊ | #111 <a href="https://github.com/robert-eby">&#64;robert-eby</a> |
