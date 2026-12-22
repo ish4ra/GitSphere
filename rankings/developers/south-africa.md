@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 746</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 752</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,14 +298,14 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/xXxTheDarkprogramerxXx"><img src="https://avatars.githubusercontent.com/u/12253240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xXxTheDarkprogramerxXx"><b>xXxTheDarkprogramerxXx</b></a><br><sub>&#64;xXxTheDarkprogramerxXx</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">98</td>
 <td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/Linf0rd"><img src="https://avatars.githubusercontent.com/u/122806756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Linf0rd"><b>𝕷𝖎𝖓𝖋𝖔𝖗𝖉 💾</b></a><br><sub>&#64;Linf0rd</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">31</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>
@@ -902,16 +902,16 @@
 | 260 | [Luca Liebenberg](https://github.com/lucaliebenberg) <sub>&#64;lucaliebenberg</sub> | **93** | 153 | <sub>Cape Town, South Africa</sub> |
 | 261 | [Zane Dunn](https://github.com/dunndeft) <sub>&#64;dunndeft</sub> | **93** | 32 | <sub>Western Cape, South Africa</sub> |
 | 262 | [Tertius Stander](https://github.com/OsirisXTLS) <sub>&#64;OsirisXTLS</sub> | **93** | 0 | <sub>Cape Town, South Africa</sub> |
-| 263 | [Wayne Munro Former Microsoft Premier Fi…](https://github.com/waynemunro) <sub>&#64;waynemunro</sub> | **92** | 590 | <sub>Cape Town, South Africa</sub> |
-| 264 | [Anele Mbabela](https://github.com/AneleMbabela) <sub>&#64;AneleMbabela</sub> | **92** | 256 | <sub>Roodepoort, Gauteng, South Afri…</sub> |
-| 265 | [Mo](https://github.com/mrmodise) <sub>&#64;mrmodise</sub> | **92** | 130 | <sub>Johannesburg, South Africa</sub> |
-| 266 | [Vesta Nassone](https://github.com/Vesta-Nassone) <sub>&#64;Vesta-Nassone</sub> | **92** | 40 | <sub>Midrand, South Africa</sub> |
-| 267 | [surfer190](https://github.com/surfer190) <sub>&#64;surfer190</sub> | **92** | 12 | <sub>South Africa</sub> |
-| 268 | [Tim Haak](https://github.com/timhaak) <sub>&#64;timhaak</sub> | **92** | 0 | <sub>South Africa</sub> |
-| 269 | [ᴀʀᴄʜɪᴇ ᴍᴀᴋᴜᴡᴀ™](https://github.com/Archie22is) <sub>&#64;Archie22is</sub> | **91** | 238 | <sub>South Africa</sub> |
-| 270 | [RTT-Dev](https://github.com/NtokozoMkhwanazi) <sub>&#64;NtokozoMkhwanazi</sub> | **91** | 36 | <sub>Johannesburg, South Africa</sub> |
-| 271 | [Josiah Thobejane](https://github.com/JosiahThobejane) <sub>&#64;JosiahThobejane</sub> | **91** | 22 | <sub>Pretoria, South Africa.</sub> |
-| 272 | [Mark Trevor Birss](https://github.com/markbirss) <sub>&#64;markbirss</sub> | **90** | 2,522 | <sub>South Africa/Johannesburg</sub> |
+| 263 | [Anele Mbabela](https://github.com/AneleMbabela) <sub>&#64;AneleMbabela</sub> | **92** | 256 | <sub>Roodepoort, Gauteng, South Afri…</sub> |
+| 264 | [Mo](https://github.com/mrmodise) <sub>&#64;mrmodise</sub> | **92** | 130 | <sub>Johannesburg, South Africa</sub> |
+| 265 | [Vesta Nassone](https://github.com/Vesta-Nassone) <sub>&#64;Vesta-Nassone</sub> | **92** | 40 | <sub>Midrand, South Africa</sub> |
+| 266 | [surfer190](https://github.com/surfer190) <sub>&#64;surfer190</sub> | **92** | 12 | <sub>South Africa</sub> |
+| 267 | [Tim Haak](https://github.com/timhaak) <sub>&#64;timhaak</sub> | **92** | 0 | <sub>South Africa</sub> |
+| 268 | [ᴀʀᴄʜɪᴇ ᴍᴀᴋᴜᴡᴀ™](https://github.com/Archie22is) <sub>&#64;Archie22is</sub> | **91** | 238 | <sub>South Africa</sub> |
+| 269 | [RTT-Dev](https://github.com/NtokozoMkhwanazi) <sub>&#64;NtokozoMkhwanazi</sub> | **91** | 36 | <sub>Johannesburg, South Africa</sub> |
+| 270 | [Josiah Thobejane](https://github.com/JosiahThobejane) <sub>&#64;JosiahThobejane</sub> | **91** | 22 | <sub>Pretoria, South Africa.</sub> |
+| 271 | [Mark Trevor Birss](https://github.com/markbirss) <sub>&#64;markbirss</sub> | **90** | 2,522 | <sub>South Africa/Johannesburg</sub> |
+| 272 | [Wayne Munro Former Microsoft Premier Fi…](https://github.com/waynemunro) <sub>&#64;waynemunro</sub> | **89** | 590 | <sub>Cape Town, South Africa</sub> |
 | 273 | [JP Meijers](https://github.com/jpmeijers) <sub>&#64;jpmeijers</sub> | **89** | 86 | <sub>Stellenbosch, South Africa</sub> |
 | 274 | [Themba The C# Prince](https://github.com/ThembaGlen) <sub>&#64;ThembaGlen</sub> | **89** | 15 | <sub>South Africa</sub> |
 | 275 | [Given Lepita](https://github.com/GhettoCole) <sub>&#64;GhettoCole</sub> | **88** | 30 | <sub>South Africa, North West</sub> |

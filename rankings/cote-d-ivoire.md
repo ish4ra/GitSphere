@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 709</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 714</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/angebagui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/angebagui/medium-textview"><b>angebagui/medium-textview</b></a><br><sub>Medium android application displays content with text, image, video etc in post detail. It can be a pain to do it with…</sub></td>
-<td align="right"><b>485</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">61</td>
 <td>Java</td>
 </tr>
@@ -735,7 +735,7 @@
 | TypeScript | 14 | ████████ | 279 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
 | PHP | 13 | ███████▍ | 397 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
 | No language detected | 9 | █████▏ | 682 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
-| Java | 8 | ████▋ | 608 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
+| Java | 8 | ████▋ | 607 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
 | JavaScript | 7 | ████ | 478 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
 | CSS | 6 | ███▍ | 133 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
 | Dart | 6 | ███▍ | 57 | #40 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |

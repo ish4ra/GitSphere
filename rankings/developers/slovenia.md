@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 750</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -830,9 +830,9 @@
 | 196 | [Yevhenii Vaskivskyi](https://github.com/Vaskivskyi) <sub>&#64;Vaskivskyi</sub> | **39** | 19 | <sub>Ljubljana, Slovenia</sub> |
 | 197 | [Artyom](https://github.com/ArutyunyanA) <sub>&#64;ArutyunyanA</sub> | **39** | 15 | <sub>Slovenia, Ljubljana</sub> |
 | 198 | [Zmago Devetak](https://github.com/ZmagoD) <sub>&#64;ZmagoD</sub> | **38** | 169 | <sub>Slovenia</sub> |
-| 199 | [Mate Bestek, PhD](https://github.com/matebestek) <sub>&#64;matebestek</sub> | **38** | 155 | <sub>Ljubljana, Slovenia</sub> |
-| 200 | [Urban Cetinski](https://github.com/urbanc) <sub>&#64;urbanc</sub> | **38** | 9 | <sub>Slovenia</sub> |
-| 201 | [Sebastien M. LAIGNEL](https://github.com/SL-Mar) <sub>&#64;SL-Mar</sub> | **38** | 3 | <sub>Slovenia</sub> |
+| 199 | [Urban Cetinski](https://github.com/urbanc) <sub>&#64;urbanc</sub> | **38** | 9 | <sub>Slovenia</sub> |
+| 200 | [Sebastien M. LAIGNEL](https://github.com/SL-Mar) <sub>&#64;SL-Mar</sub> | **38** | 3 | <sub>Slovenia</sub> |
+| 201 | [Mate Bestek, PhD](https://github.com/matebestek) <sub>&#64;matebestek</sub> | **37** | 155 | <sub>Ljubljana, Slovenia</sub> |
 | 202 | [Jan Berdajs](https://github.com/mrbrdo) <sub>&#64;mrbrdo</sub> | **37** | 115 | <sub>Ljubljana, Slovenia</sub> |
 | 203 | [Pierre Martin](https://github.com/hickscorp) <sub>&#64;hickscorp</sub> | **37** | 45 | <sub>Ljubljana, Slovenia</sub> |
 | 204 | [NANI](https://github.com/AndyTempel) <sub>&#64;AndyTempel</sub> | **37** | 37 | <sub>Slovenia</sub> |

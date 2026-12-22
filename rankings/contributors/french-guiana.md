@@ -215,15 +215,6 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/Ludoc0de"><img src="https://avatars.githubusercontent.com/u/46927766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ludoc0de"><b>Ludocode</b></a><br><sub>&#64;Ludoc0de · 2 followers</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/drainerw"><img src="https://avatars.githubusercontent.com/u/177652983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drainerw"><b>drainerw</b></a><br><sub>&#64;drainerw · 1 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
@@ -232,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/andrenajp"><img src="https://avatars.githubusercontent.com/u/11986191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrenajp"><b>andrena solution</b></a><br><sub>&#64;andrenajp · 4 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -241,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/finnpiatscheck"><img src="https://avatars.githubusercontent.com/u/6617528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/finnpiatscheck"><b>Finn Piatscheck</b></a><br><sub>&#64;finnpiatscheck · 5 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -250,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/mbwq"><img src="https://avatars.githubusercontent.com/u/126906163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbwq"><b>josaphat.mauricio</b></a><br><sub>&#64;mbwq · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -259,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/alixdet"><img src="https://avatars.githubusercontent.com/u/59036834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alixdet"><b>Alix</b></a><br><sub>&#64;alixdet · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -268,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/sminder973"><img src="https://avatars.githubusercontent.com/u/75027460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sminder973"><b>Stéphanie MINDER</b></a><br><sub>&#64;sminder973 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -277,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/vigilance973-art"><img src="https://avatars.githubusercontent.com/u/256663146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vigilance973-art"><b>Approuague</b></a><br><sub>&#64;vigilance973-art · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -286,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Equim-chan"><img src="https://avatars.githubusercontent.com/u/17795845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Equim-chan"><b>Equim</b></a><br><sub>&#64;Equim-chan · 449 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -295,10 +286,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/ymlambert"><img src="https://avatars.githubusercontent.com/u/36121952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ymlambert"><b>Yann Lambert</b></a><br><sub>&#64;ymlambert · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/Ludoc0de"><img src="https://avatars.githubusercontent.com/u/46927766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ludoc0de"><b>Ludocode</b></a><br><sub>&#64;Ludoc0de · 2 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -328,10 +328,10 @@
 | 4 | [Enzo ATTICOT](https://github.com/Nzox973) <sub>&#64;Nzox973</sub> | **16** | #8 |
 | 5 | [Atlas-00](https://github.com/Atlas-00) <sub>&#64;Atlas-00</sub> | **9** | #6 |
 | 6 | [Carlteck](https://github.com/carlteck) <sub>&#64;carlteck</sub> | **6** | #7 |
-| 7 | [drainerw](https://github.com/drainerw) <sub>&#64;drainerw</sub> | **3** | #23 |
+| 7 | [drainerw](https://github.com/drainerw) <sub>&#64;drainerw</sub> | **3** | #22 |
 | 8 | [Dawn Alexander](https://github.com/highotutorn) <sub>&#64;highotutorn</sub> | **2** | #2 |
 | 9 | [Pierre Lacombe](https://github.com/portonaute) <sub>&#64;portonaute</sub> | **2** | #12 |
-| 10 | [Alix](https://github.com/alixdet) <sub>&#64;alixdet</sub> | **2** | #27 |
+| 10 | [Alix](https://github.com/alixdet) <sub>&#64;alixdet</sub> | **2** | #26 |
 
 </details>
 

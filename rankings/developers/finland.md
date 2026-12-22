@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 890</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/PetteriAimonen"><img src="https://avatars.githubusercontent.com/u/922265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PetteriAimonen"><b>Petteri Aimonen</b></a><br><sub>&#64;PetteriAimonen</sub></td>
+<td align="right"><b>375</b></td>
+<td align="right">82</td>
+<td><sub>Jyväskylä, Finland</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/ttlappalainen"><img src="https://avatars.githubusercontent.com/u/13516389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ttlappalainen"><b>Timo Lappalainen</b></a><br><sub>&#64;ttlappalainen</sub></td>
 <td align="right"><b>375</b></td>
 <td align="right">15</td>
 <td><sub>Turku, Finland</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/PetteriAimonen"><img src="https://avatars.githubusercontent.com/u/922265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PetteriAimonen"><b>Petteri Aimonen</b></a><br><sub>&#64;PetteriAimonen</sub></td>
-<td align="right"><b>374</b></td>
-<td align="right">82</td>
-<td><sub>Jyväskylä, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/raine"><img src="https://avatars.githubusercontent.com/u/11027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raine"><b>Raine Virta</b></a><br><sub>&#64;raine</sub></td>
-<td align="right"><b>364</b></td>
+<td align="right"><b>363</b></td>
 <td align="right">282</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -1235,7 +1235,7 @@
 | 585 | [Henri Nurmi](https://github.com/Henkru) <sub>&#64;Henkru</sub> | **72** | 87 | <sub>Finland</sub> |
 | 586 | [Matti Airas](https://github.com/mairas) <sub>&#64;mairas</sub> | **72** | 87 | <sub>Finland</sub> |
 | 587 | [MickGyver](https://github.com/MickGyver) <sub>&#64;MickGyver</sub> | **72** | 66 | <sub>Finland</sub> |
-| 588 | [Eero Helenius](https://github.com/eerohele) <sub>&#64;eerohele</sub> | **72** | 57 | <sub>Finland</sub> |
+| 588 | [Eero Helenius](https://github.com/eerohele) <sub>&#64;eerohele</sub> | **72** | 58 | <sub>Finland</sub> |
 | 589 | [Aleksi Pekkala](https://github.com/epiphone) <sub>&#64;epiphone</sub> | **72** | 50 | <sub>Espoo, Finland</sub> |
 | 590 | [Alexey Nikolaev](https://github.com/BitOfUniverse) <sub>&#64;BitOfUniverse</sub> | **72** | 39 | <sub>Finland, Helsinki</sub> |
 | 591 | [Lari Hoppula](https://github.com/hoppula) <sub>&#64;hoppula</sub> | **72** | 31 | <sub>Finland</sub> |
@@ -1672,7 +1672,7 @@
 | Turku | 32 | ▋ | #49 <a href="https://github.com/mstahv">&#64;mstahv</a> |
 | Oulu | 25 | ▌ | #153 <a href="https://github.com/cadaver">&#64;cadaver</a> |
 | Vantaa | 14 | ▎ | #57 <a href="https://github.com/bungle">&#64;bungle</a> |
-| Jyväskylä | 11 | ▎ | #80 <a href="https://github.com/PetteriAimonen">&#64;PetteriAimonen</a> |
+| Jyväskylä | 11 | ▎ | #79 <a href="https://github.com/PetteriAimonen">&#64;PetteriAimonen</a> |
 | Joensuu | 4 | ▏ | #533 <a href="https://github.com/sonsoleslp">&#64;sonsoleslp</a> |
 | Helsinki Area | 3 | ▏ | #246 <a href="https://github.com/MikeTatsky">&#64;MikeTatsky</a> |
 
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,370 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,382 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

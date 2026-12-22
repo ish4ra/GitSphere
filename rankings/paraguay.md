@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 699</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 706</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/olrtg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olrtg/emmet-language-server"><b>olrtg/emmet-language-server</b></a><br><sub>A language server for emmet.io</sub></td>
 <td align="right"><b>474</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>

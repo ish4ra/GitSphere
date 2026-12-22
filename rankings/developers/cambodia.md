@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 815</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 822</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Kampotboy"><img src="https://avatars.githubusercontent.com/u/111836496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kampotboy"><b>Sothach Ly</b></a><br><sub>&#64;Kampotboy</sub></td>
-<td align="right"><b>388</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">1</td>
 <td><sub>Kampot, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/sisovin"><img src="https://avatars.githubusercontent.com/u/9347735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sisovin"><b>Chieng Sisovin</b></a><br><sub>&#64;sisovin</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>384</b></td>
 <td align="right">365</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/invisal"><img src="https://avatars.githubusercontent.com/u/4539653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/invisal"><b>Visal .In</b></a><br><sub>&#64;invisal</sub></td>
 <td align="right"><b>375</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
@@ -1683,8 +1683,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,985 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 19 of 174 in round 2.
+- Organizations are excluded. 1,994 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 22 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

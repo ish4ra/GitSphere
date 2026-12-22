@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 746</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 752</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -536,14 +536,14 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/MWR-CyberSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MWR-CyberSec/PXEThief"><b>MWR-CyberSec/PXEThief</b></a><br><sub>PXEThief is a set of tooling that can extract passwords from the Operating System Deployment functionality in Microsoft…</sub></td>
-<td align="right"><b>440</b></td>
+<td align="right"><b>441</b></td>
 <td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/ricknout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ricknout/android-mdc-theming"><b>ricknout/android-mdc-theming</b></a><br><sub>Sample code used for a series of Medium posts on Material Components for Android</sub></td>
-<td align="right"><b>433</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">80</td>
 <td>Kotlin</td>
 </tr>
@@ -754,7 +754,7 @@
 | Scala | 1 | ▍ | 670 | #47 <a href="https://github.com/AbsaOSS/spline">AbsaOSS/spline</a> |
 | Ruby | 1 | ▍ | 536 | #57 <a href="https://github.com/danini-the-panini/mittsu">danini-the-panini/mittsu</a> |
 | Vue | 1 | ▍ | 523 | #60 <a href="https://github.com/ThaumRystra/DiceCloud">ThaumRystra/DiceCloud</a> |
-| Kotlin | 1 | ▍ | 433 | #75 <a href="https://github.com/ricknout/android-mdc-theming">ricknout/android-mdc-theming</a> |
+| Kotlin | 1 | ▍ | 432 | #75 <a href="https://github.com/ricknout/android-mdc-theming">ricknout/android-mdc-theming</a> |
 | Pascal | 1 | ▍ | 373 | #85 <a href="https://github.com/Razor12911/xtool">Razor12911/xtool</a> |
 | AutoHotkey | 1 | ▍ | 340 | #100 <a href="https://github.com/schalkburger/ExplorerF11Fix">schalkburger/ExplorerF11Fix</a> |
 

@@ -867,9 +867,9 @@
 | 233 | [turki abba](https://github.com/TenoAbba) <sub>&#64;TenoAbba</sub> | **0** | 10 | <sub>Ndjamena, Chad</sub> |
 | 234 | [Mahamat Sergouno](https://github.com/mahamataliabdramanesergouno-art) <sub>&#64;mahamataliabdramanesergouno-art</sub> | **0** | 9 | <sub>Tchad</sub> |
 | 235 | [Abdelaziz Mahamat Alhafiz](https://github.com/abdelazizmahamatalhafiz-maker) <sub>&#64;abdelazizmahamatalhafiz-maker</sub> | **0** | 7 | <sub>Chad</sub> |
-| 236 | [Badré](https://github.com/Badr3dobgu3) <sub>&#64;Badr3dobgu3</sub> | **0** | 6 | <sub>Chad</sub> |
-| 237 | [TARHAINDOM MBAIRASSEM JOSUE](https://github.com/kingtarmb) <sub>&#64;kingtarmb</sub> | **0** | 6 | <sub>Tchad</sub> |
-| 238 | [L&#39;Autodidacte](https://github.com/lautodidakte) <sub>&#64;lautodidakte</sub> | **0** | 6 | <sub>N&#39;Djamena</sub> |
+| 236 | [L&#39;Autodidacte](https://github.com/lautodidakte) <sub>&#64;lautodidakte</sub> | **0** | 7 | <sub>N&#39;Djamena</sub> |
+| 237 | [Badré](https://github.com/Badr3dobgu3) <sub>&#64;Badr3dobgu3</sub> | **0** | 6 | <sub>Chad</sub> |
+| 238 | [TARHAINDOM MBAIRASSEM JOSUE](https://github.com/kingtarmb) <sub>&#64;kingtarmb</sub> | **0** | 6 | <sub>Tchad</sub> |
 | 239 | [𝑴𝑮𝑹&#95;𝑩𝑶𝑼𝑹✪☠](https://github.com/alkhaliousmane142-svg) <sub>&#64;alkhaliousmane142-svg</sub> | **0** | 4 | <sub>N&#39;djamena</sub> |
 | 240 | [Djetatoroum Daïmian sylvaire](https://github.com/djetatoroumsylvaire-del) <sub>&#64;djetatoroumsylvaire-del</sub> | **0** | 4 | <sub>Tchad</sub> |
 | 241 | [dunpagedormen](https://github.com/dunpagedormen) <sub>&#64;dunpagedormen</sub> | **0** | 4 | <sub>Chad (TD)</sub> |

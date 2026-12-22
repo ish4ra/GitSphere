@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 670</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 673</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daedalus"><b>Darío Clavijo</b></a><br><sub>&#64;daedalus</sub></td>
 <td align="right"><b>394</b></td>
-<td align="right">525</td>
+<td align="right">526</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/emiliano-go"><img src="https://avatars.githubusercontent.com/u/104856039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emiliano-go"><b>Emiliano G.O.</b></a><br><sub>&#64;emiliano-go</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>96</b></td>
 <td align="right">66</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
@@ -764,10 +764,10 @@
 | 130 | [Fernanda Díaz](https://github.com/feruzu) <sub>&#64;feruzu</sub> | **55** | 37 | <sub>Uruguay</sub> |
 | 131 | [Romina Suarez](https://github.com/rowasc) <sub>&#64;rowasc</sub> | **54** | 54 | <sub>Montevideo,Uruguay</sub> |
 | 132 | [Leti Esperón](https://github.com/letiesperon) <sub>&#64;letiesperon</sub> | **54** | 19 | <sub>Montevideo, Uruguay</sub> |
-| 133 | [Thordekk](https://github.com/Thordekk) <sub>&#64;Thordekk</sub> | **53** | 139 | <sub>Uruguay</sub> |
-| 134 | [John Nelson](https://github.com/celador) <sub>&#64;celador</sub> | **53** | 50 | <sub>Uruguay</sub> |
-| 135 | [Renan Ribeiro Moura Cimino &#124; arch.33](https://github.com/renan-prometheus-arch) <sub>&#64;renan-prometheus-arch</sub> | **53** | 25 | <sub>uruguay</sub> |
-| 136 | [Belén Matto](https://github.com/mattowsh) <sub>&#64;mattowsh</sub> | **53** | 22 | <sub>Uruguay</sub> |
+| 133 | [John Nelson](https://github.com/celador) <sub>&#64;celador</sub> | **53** | 50 | <sub>Uruguay</sub> |
+| 134 | [Renan Ribeiro Moura Cimino &#124; arch.33](https://github.com/renan-prometheus-arch) <sub>&#64;renan-prometheus-arch</sub> | **53** | 25 | <sub>uruguay</sub> |
+| 135 | [Belén Matto](https://github.com/mattowsh) <sub>&#64;mattowsh</sub> | **53** | 22 | <sub>Uruguay</sub> |
+| 136 | [Thordekk](https://github.com/Thordekk) <sub>&#64;Thordekk</sub> | **52** | 139 | <sub>Uruguay</sub> |
 | 137 | [Mariano Ruiz](https://github.com/mrsarm) <sub>&#64;mrsarm</sub> | **52** | 41 | <sub>Punta del Este, Uruguay</sub> |
 | 138 | [Rodrigo Iloro](https://github.com/rodrigoi) <sub>&#64;rodrigoi</sub> | **52** | 26 | <sub>Punta del Este, Uruguay</sub> |
 | 139 | [Andy Boedo](https://github.com/aboedo) <sub>&#64;aboedo</sub> | **52** | 14 | <sub>Uruguay</sub> |

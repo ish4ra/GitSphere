@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 730</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -313,14 +313,14 @@
 <td align="right">42</td>
 <td><img src="https://github.com/amirassov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amirassov/kaggle-imaterialist"><b>amirassov/kaggle-imaterialist</b></a><br><sub>The First Place Solution of Kaggle iMaterialist (Fashion) 2019 at FGVC6</sub></td>
 <td align="right"><b>483</b></td>
-<td align="right">117</td>
+<td align="right">116</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/interactive-courses"><b>Hexlet/interactive-courses</b></a><br><sub>Список небольших интерактивных курсов (игровых) по разным направлениям</sub></td>
 <td align="right"><b>478</b></td>
-<td align="right">74</td>
+<td align="right">75</td>
 <td>—</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 951</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 959</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/pepe"><img src="https://avatars.githubusercontent.com/u/3204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pepe"><b>Josef Pospíšil</b></a><br><sub>&#64;pepe</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>397</b></td>
 <td align="right">209</td>
 <td><sub>Liberec, Czech Republic</sub></td>
 </tr>
@@ -473,8 +473,8 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/pasky"><img src="https://avatars.githubusercontent.com/u/18439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pasky"><b>Petr Baudis</b></a><br><sub>&#64;pasky</sub></td>
-<td align="right"><b>392</b></td>
-<td align="right">89</td>
+<td align="right"><b>391</b></td>
+<td align="right">90</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>

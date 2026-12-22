@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 865</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 872</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -311,17 +311,17 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/mfcaicedo"><img src="https://avatars.githubusercontent.com/u/67482617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfcaicedo"><b>Milthon Caicedo</b></a><br><sub>&#64;mfcaicedo</sub></td>
-<td align="right"><b>367</b></td>
-<td align="right">52</td>
-<td><sub>Popayán Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/victor291201"><img src="https://avatars.githubusercontent.com/u/63429860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victor291201"><b>Victor Hugo Cervantes Anaya</b></a><br><sub>&#64;victor291201</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">124</td>
 <td><sub>santa marta (colombia)</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/mfcaicedo"><img src="https://avatars.githubusercontent.com/u/67482617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfcaicedo"><b>Milthon Caicedo</b></a><br><sub>&#64;mfcaicedo</sub></td>
+<td align="right"><b>366</b></td>
+<td align="right">52</td>
+<td><sub>Popayán Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>

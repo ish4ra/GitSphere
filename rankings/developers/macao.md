@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 546</sub></a> |
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 550</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -740,13 +740,13 @@
 | 106 | [Xiao](https://github.com/scooorpion) <sub>&#64;scooorpion</sub> | **13** | 16 | <sub>Macau</sub> |
 | 107 | [Victor Wong](https://github.com/victorwkm) <sub>&#64;victorwkm</sub> | **13** | 4 | <sub>Macau</sub> |
 | 108 | [Patrick Lai](https://github.com/PatrickLai7528) <sub>&#64;PatrickLai7528</sub> | **12** | 61 | <sub>Macau</sub> |
-| 109 | [Jason Hoi](https://github.com/jasonhoi) <sub>&#64;jasonhoi</sub> | **12** | 37 | <sub>Macau</sub> |
-| 110 | [Wei JianNan](https://github.com/weijiannan-Nikos) <sub>&#64;weijiannan-Nikos</sub> | **12** | 29 | <sub>Macau</sub> |
-| 111 | [Nick Lin](https://github.com/Nick-LCY) <sub>&#64;Nick-LCY</sub> | **12** | 12 | <sub>Macau</sub> |
-| 112 | [Franklin Yeung](https://github.com/FrayeY) <sub>&#64;FrayeY</sub> | **12** | 4 | <sub>Macao SAR</sub> |
-| 113 | [TAO WEI](https://github.com/UM-Tao) <sub>&#64;UM-Tao</sub> | **12** | 4 | <sub>Macau</sub> |
-| 114 | [Ethan Chen](https://github.com/EthanGD) <sub>&#64;EthanGD</sub> | **11** | 67 | <sub>Macao</sub> |
-| 115 | [Free Lam](https://github.com/linfei-mise) <sub>&#64;linfei-mise</sub> | **11** | 39 | <sub>Macao</sub> |
+| 109 | [Wei JianNan](https://github.com/weijiannan-Nikos) <sub>&#64;weijiannan-Nikos</sub> | **12** | 29 | <sub>Macau</sub> |
+| 110 | [Nick Lin](https://github.com/Nick-LCY) <sub>&#64;Nick-LCY</sub> | **12** | 12 | <sub>Macau</sub> |
+| 111 | [Franklin Yeung](https://github.com/FrayeY) <sub>&#64;FrayeY</sub> | **12** | 4 | <sub>Macao SAR</sub> |
+| 112 | [TAO WEI](https://github.com/UM-Tao) <sub>&#64;UM-Tao</sub> | **12** | 4 | <sub>Macau</sub> |
+| 113 | [Ethan Chen](https://github.com/EthanGD) <sub>&#64;EthanGD</sub> | **11** | 67 | <sub>Macao</sub> |
+| 114 | [Free Lam](https://github.com/linfei-mise) <sub>&#64;linfei-mise</sub> | **11** | 39 | <sub>Macao</sub> |
+| 115 | [Jason Hoi](https://github.com/jasonhoi) <sub>&#64;jasonhoi</sub> | **11** | 37 | <sub>Macau</sub> |
 | 116 | [Max Chong](https://github.com/maxium0526) <sub>&#64;maxium0526</sub> | **11** | 23 | <sub>Macau</sub> |
 | 117 | [0xTheo](https://github.com/PakHeiPoon) <sub>&#64;PakHeiPoon</sub> | **11** | 15 | <sub>Macao</sub> |
 | 118 | [JiangXiaoYu](https://github.com/NetherXiaoYu) <sub>&#64;NetherXiaoYu</sub> | **11** | 14 | <sub>Macau</sub> |
@@ -1188,8 +1188,8 @@
 | 538 | [museroom](https://github.com/museroom) <sub>&#64;museroom</sub> | **0** | 44 | <sub>Macau</sub> |
 | 539 | [WE DO NOT SOW](https://github.com/HaoDot) <sub>&#64;HaoDot</sub> | **0** | 39 | <sub>Macau</sub> |
 | 540 | [Savanna Wang](https://github.com/sunmica) <sub>&#64;sunmica</sub> | **0** | 39 | <sub>Macao</sub> |
-| 541 | [Kalman.Tse](https://github.com/kalmantse) <sub>&#64;kalmantse</sub> | **0** | 37 | <sub>中国澳门</sub> |
-| 542 | [Kwang Chen](https://github.com/MacauDoll) <sub>&#64;MacauDoll</sub> | **0** | 37 | <sub>Macau</sub> |
+| 541 | [Kwang Chen](https://github.com/MacauDoll) <sub>&#64;MacauDoll</sub> | **0** | 38 | <sub>Macau</sub> |
+| 542 | [Kalman.Tse](https://github.com/kalmantse) <sub>&#64;kalmantse</sub> | **0** | 37 | <sub>中国澳门</sub> |
 | 543 | [James Guo](https://github.com/bumpgat) <sub>&#64;bumpgat</sub> | **0** | 31 | <sub>Macau</sub> |
 | 544 | [Johnsing](https://github.com/johnsingho) <sub>&#64;johnsingho</sub> | **0** | 29 | <sub>macau</sub> |
 | 545 | [jxwang](https://github.com/volowang) <sub>&#64;volowang</sub> | **0** | 27 | <sub>Macau</sub> |

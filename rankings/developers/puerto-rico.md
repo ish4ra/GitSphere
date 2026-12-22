@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 515</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/vermouth1992"><img src="https://avatars.githubusercontent.com/u/10685560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vermouth1992"><b>Chi Zhang</b></a><br><sub>&#64;vermouth1992</sub></td>
-<td align="right"><b>389</b></td>
+<td align="right"><b>388</b></td>
 <td align="right">36</td>
 <td><sub>Los Angeles -&gt; Shanghai</sub></td>
 </tr>
@@ -1011,7 +1011,7 @@
 | 369 | [Nelian](https://github.com/nelii28o2) <sub>&#64;nelii28o2</sub> | **7** | 2 | <sub>Puerto Rico</sub> |
 | 370 | [Orlando Marty](https://github.com/orlanmarty) <sub>&#64;orlanmarty</sub> | **7** | 2 | <sub>Puerto Rico</sub> |
 | 371 | [stewey](https://github.com/steweydr) <sub>&#64;steweydr</sub> | **7** | 1 | <sub>Puerto Rico</sub> |
-| 372 | [Frankie](https://github.com/FrankieBot) <sub>&#64;FrankieBot</sub> | **6** | 159 | <sub>Puerto Rico</sub> |
+| 372 | [Frankie](https://github.com/FrankieBot) <sub>&#64;FrankieBot</sub> | **6** | 330 | <sub>Puerto Rico</sub> |
 | 373 | [Stacy Leitstein](https://github.com/stacy125) <sub>&#64;stacy125</sub> | **6** | 52 | <sub>Puerto Rico</sub> |
 | 374 | [Edwin Torres](https://github.com/edwintorres) <sub>&#64;edwintorres</sub> | **6** | 43 | <sub>Puerto Rico</sub> |
 | 375 | [Jessiecodes](https://github.com/Jessiecodes) <sub>&#64;Jessiecodes</sub> | **6** | 42 | <sub>Puerto Rico</sub> |

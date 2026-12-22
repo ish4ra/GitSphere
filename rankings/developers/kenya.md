@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../kenya.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 763</sub></a> |
+| <a href="../kenya.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 769</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Gabriel-project39"><img src="https://avatars.githubusercontent.com/u/188351308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gabriel-project39"><b>Gabriel Kimanthi</b></a><br><sub>&#64;Gabriel-project39</sub></td>
+<td><a href="https://github.com/kamaukavana-dev"><img src="https://avatars.githubusercontent.com/u/228977401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamaukavana-dev"><b>Daniel Maina</b></a><br><sub>&#64;kamaukavana-dev</sub></td>
 <td align="right"><b>388</b></td>
-<td align="right">40</td>
-<td><sub>Nairobi</sub></td>
+<td align="right">29</td>
+<td><sub>Nairobi,kenya</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/astianmuchui"><img src="https://avatars.githubusercontent.com/u/67919419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astianmuchui"><b>Seb</b></a><br><sub>&#64;astianmuchui</sub></td>
-<td align="right"><b>386</b></td>
-<td align="right">253</td>
-<td><sub>Kenya</sub></td>
+<td><a href="https://github.com/Gabriel-project39"><img src="https://avatars.githubusercontent.com/u/188351308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gabriel-project39"><b>Gabriel Kimanthi</b></a><br><sub>&#64;Gabriel-project39</sub></td>
+<td align="right"><b>387</b></td>
+<td align="right">40</td>
+<td><sub>Nairobi</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,19 +732,19 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Alvin Kiveu](https://github.com/alvin-kiveu) <sub>&#64;alvin-kiveu</sub> | **384** | 121 | <sub>NAIROBI Kenya</sub> |
-| 102 | [Daniel Maina](https://github.com/kamaukavana-dev) <sub>&#64;kamaukavana-dev</sub> | **384** | 29 | <sub>Nairobi,kenya</sub> |
-| 103 | [Mr. Wallace Karira Muraya](https://github.com/Wallace-Karira-Muraya) <sub>&#64;Wallace-Karira-Muraya</sub> | **384** | 1 | <sub>Githurai, Kiambu County, Kenya,…</sub> |
-| 104 | [Kenneth Kinyanjui](https://github.com/kenju254) <sub>&#64;kenju254</sub> | **383** | 71 | <sub>Nairobi Kenya</sub> |
+| 101 | [Seb](https://github.com/astianmuchui) <sub>&#64;astianmuchui</sub> | **386** | 253 | <sub>Kenya</sub> |
+| 102 | [Alvin Kiveu](https://github.com/alvin-kiveu) <sub>&#64;alvin-kiveu</sub> | **384** | 121 | <sub>NAIROBI Kenya</sub> |
+| 103 | [Kenneth Kinyanjui](https://github.com/kenju254) <sub>&#64;kenju254</sub> | **383** | 71 | <sub>Nairobi Kenya</sub> |
+| 104 | [Mr. Wallace Karira Muraya](https://github.com/Wallace-Karira-Muraya) <sub>&#64;Wallace-Karira-Muraya</sub> | **383** | 1 | <sub>Githurai, Kiambu County, Kenya,…</sub> |
 | 105 | [Chakin Kim](https://github.com/chankjen) <sub>&#64;chankjen</sub> | **376** | 76 | <sub>Nairobi</sub> |
 | 106 | [sir.odero](https://github.com/levos-snr) <sub>&#64;levos-snr</sub> | **368** | 149 | <sub>Nairobi,Kenya</sub> |
-| 107 | [Victor Kabata](https://github.com/VictorKabata) <sub>&#64;VictorKabata</sub> | **366** | 80 | <sub>Nairobi, Kenya</sub> |
-| 108 | [Daniel Denis](https://github.com/katungi) <sub>&#64;katungi</sub> | **365** | 235 | <sub>Nairobi, Kenya</sub> |
+| 107 | [Daniel Denis](https://github.com/katungi) <sub>&#64;katungi</sub> | **366** | 235 | <sub>Nairobi, Kenya</sub> |
+| 108 | [Victor Kabata](https://github.com/VictorKabata) <sub>&#64;VictorKabata</sub> | **366** | 80 | <sub>Nairobi, Kenya</sub> |
 | 109 | [Jerrylion](https://github.com/Jeremiahogingo) <sub>&#64;Jeremiahogingo</sub> | **364** | 27 | <sub>Kisumu</sub> |
 | 110 | [Kabiru Mwenja](https://github.com/akabiru) <sub>&#64;akabiru</sub> | **359** | 109 | <sub>Nairobi, Kenya</sub> |
 | 111 | [Felix Maiko](https://github.com/maikofelix47) <sub>&#64;maikofelix47</sub> | **357** | 79 | <sub>Nairobi</sub> |
 | 112 | [Brayan Kai Mwanyumba](https://github.com/mwanyumba7) <sub>&#64;mwanyumba7</sub> | **356** | 76 | <sub>Kenya</sub> |
-| 113 | [Faith Mutua](https://github.com/FaithMutua-code) <sub>&#64;FaithMutua-code</sub> | **354** | 51 | <sub>Nyeri</sub> |
+| 113 | [Faith Mutua](https://github.com/FaithMutua-code) <sub>&#64;FaithMutua-code</sub> | **353** | 51 | <sub>Nyeri</sub> |
 | 114 | [Irene Nafula](https://github.com/Irene-arch) <sub>&#64;Irene-arch</sub> | **350** | 19 | <sub>Kenya</sub> |
 | 115 | [Kalutu Daniel](https://github.com/Kalutu) <sub>&#64;Kalutu</sub> | **346** | 66 | <sub>Kenya</sub> |
 | 116 | [Bran Don](https://github.com/edogola4) <sub>&#64;edogola4</sub> | **335** | 82 | <sub>Kenya</sub> |
@@ -1491,7 +1491,7 @@
 | 833 | [Patrick](https://github.com/CodeLover254) <sub>&#64;CodeLover254</sub> | **89** | 29 | <sub>Kenya</sub> |
 | 834 | [john invictus](https://github.com/johninvictus) <sub>&#64;johninvictus</sub> | **89** | 22 | <sub>Nairobi, Kenya</sub> |
 | 835 | [Laban Kibet](https://github.com/laban254) <sub>&#64;laban254</sub> | **89** | 14 | <sub>Nairobi, Kenya</sub> |
-| 836 | [Tech-G](https://github.com/onyigwa) <sub>&#64;onyigwa</sub> | **88** | 350 | <sub>Nairobi, kenya</sub> |
+| 836 | [Gmatieso](https://github.com/Gmatieso) <sub>&#64;Gmatieso</sub> | **88** | 350 | <sub>Nairobi, kenya</sub> |
 | 837 | [Isaac](https://github.com/HeLaughs) <sub>&#64;HeLaughs</sub> | **88** | 102 | <sub>Nairobi, Kenya.</sub> |
 | 838 | [lyraxvincent](https://github.com/lyraxvincent) <sub>&#64;lyraxvincent</sub> | **88** | 47 | <sub>Nairobi, Kenya</sub> |
 | 839 | [Seth Kigen](https://github.com/kigen) <sub>&#64;kigen</sub> | **88** | 41 | <sub>Nairobi, Kenya</sub> |

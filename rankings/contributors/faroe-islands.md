@@ -530,7 +530,7 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/avn1694"><img src="https://avatars.githubusercontent.com/u/21276344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avn1694"><b>Andreas</b></a><br><sub>&#64;avn1694 · 0 followers</sub></td>
+<td><a href="https://github.com/OY-fo"><img src="https://avatars.githubusercontent.com/u/197067192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OY-fo"><b>J&#64;n</b></a><br><sub>&#64;OY-fo · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -539,7 +539,7 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/OY-fo"><img src="https://avatars.githubusercontent.com/u/197067192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OY-fo"><b>J&#64;n</b></a><br><sub>&#64;OY-fo · 0 followers</sub></td>
+<td><a href="https://github.com/avn1694"><img src="https://avatars.githubusercontent.com/u/21276344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avn1694"><b>Andreas</b></a><br><sub>&#64;avn1694 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td align="right">0</td>

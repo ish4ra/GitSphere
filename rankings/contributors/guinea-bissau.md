@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/USFCodes"><img src="https://avatars.githubusercontent.com/u/256746257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/USFCodes"><b>Yusuf O. Yisa</b></a><br><sub>&#64;USFCodes · 1 followers</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">96</td>
+<td align="right"><b>118</b></td>
+<td align="right">100</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

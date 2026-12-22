@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 743</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 751</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,15 +88,15 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Jeffser.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jeffser/Nocturne"><b>Jeffser/Nocturne</b></a><br><sub>🌙 The home for your music</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>471</b></td>
 <td align="right">40</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/fernando-skills"><b>Klerith/fernando-skills</b></a><br><sub>Spec-driven development skills for Claude Code, Cursor, Codex, and Antigravity. By Fernando Herrera.</sub></td>
-<td align="right"><b>453</b></td>
-<td align="right">72</td>
+<td align="right"><b>460</b></td>
+<td align="right">75</td>
 <td>Shell</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 751</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 757</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/MikeCHOKKI"><img src="https://avatars.githubusercontent.com/u/76479445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeCHOKKI"><b>&#64;Ekim&#39;s</b></a><br><sub>&#64;MikeCHOKKI</sub></td>
-<td align="right"><b>393</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">13</td>
 <td><sub>Bénin</sub></td>
 </tr>
@@ -1245,16 +1245,16 @@
 | 595 | [MJDev](https://github.com/VODOUNON-MAJORELLE) <sub>&#64;VODOUNON-MAJORELLE</sub> | **2** | 7 | <sub>Benin</sub> |
 | 596 | [Boco Charbel](https://github.com/bococharbel) <sub>&#64;bococharbel</sub> | **2** | 6 | <sub>Cotonou, Bénin</sub> |
 | 597 | [Salomon A.](https://github.com/dev-salomon) <sub>&#64;dev-salomon</sub> | **2** | 6 | <sub>BENIN</sub> |
-| 598 | [Eboun-Oluwa G.](https://github.com/ebounoluwa) <sub>&#64;ebounoluwa</sub> | **2** | 6 | <sub>Cotonou, Bénin</sub> |
-| 599 | [Biaou Satournin DIMON](https://github.com/freshbiaou) <sub>&#64;freshbiaou</sub> | **2** | 6 | <sub>Abomey-calavi, Bénin</sub> |
-| 600 | [Daniel WHANNOU](https://github.com/harissonola) <sub>&#64;harissonola</sub> | **2** | 6 | <sub>Cotonou</sub> |
-| 601 | [Harry Sègnon HOUNSOU](https://github.com/Harry06-X) <sub>&#64;Harry06-X</sub> | **2** | 6 | <sub>Cotonou, Benin</sub> |
-| 602 | [HOUNDEDJRAHOUN Joseph](https://github.com/HOUNDEDJRAHOUN) <sub>&#64;HOUNDEDJRAHOUN</sub> | **2** | 6 | <sub>Cotonou, Bénin</sub> |
-| 603 | [ABDOUL MALIK AKOGO](https://github.com/likmaa) <sub>&#64;likmaa</sub> | **2** | 6 | <sub>Benin</sub> |
-| 604 | [Patrice ASSOGBA](https://github.com/oluwayomi367) <sub>&#64;oluwayomi367</sub> | **2** | 6 | <sub>Cotonou, BENIN</sub> |
-| 605 | [Leonce OROU AWA](https://github.com/orou18) <sub>&#64;orou18</sub> | **2** | 6 | <sub>Abomey-Calavi</sub> |
-| 606 | [Senou Clovis ALIHONOU](https://github.com/senouclovis) <sub>&#64;senouclovis</sub> | **2** | 6 | <sub>Cotonou, BJ</sub> |
-| 607 | [DJOSSOU Sènankpon Rodrigue](https://github.com/Djorod1) <sub>&#64;Djorod1</sub> | **2** | 5 | <sub>Parakou</sub> |
+| 598 | [Biaou Satournin DIMON](https://github.com/freshbiaou) <sub>&#64;freshbiaou</sub> | **2** | 6 | <sub>Abomey-calavi, Bénin</sub> |
+| 599 | [Daniel WHANNOU](https://github.com/harissonola) <sub>&#64;harissonola</sub> | **2** | 6 | <sub>Cotonou</sub> |
+| 600 | [Harry Sègnon HOUNSOU](https://github.com/Harry06-X) <sub>&#64;Harry06-X</sub> | **2** | 6 | <sub>Cotonou, Benin</sub> |
+| 601 | [HOUNDEDJRAHOUN Joseph](https://github.com/HOUNDEDJRAHOUN) <sub>&#64;HOUNDEDJRAHOUN</sub> | **2** | 6 | <sub>Cotonou, Bénin</sub> |
+| 602 | [ABDOUL MALIK AKOGO](https://github.com/likmaa) <sub>&#64;likmaa</sub> | **2** | 6 | <sub>Benin</sub> |
+| 603 | [Patrice ASSOGBA](https://github.com/oluwayomi367) <sub>&#64;oluwayomi367</sub> | **2** | 6 | <sub>Cotonou, BENIN</sub> |
+| 604 | [Leonce OROU AWA](https://github.com/orou18) <sub>&#64;orou18</sub> | **2** | 6 | <sub>Abomey-Calavi</sub> |
+| 605 | [Senou Clovis ALIHONOU](https://github.com/senouclovis) <sub>&#64;senouclovis</sub> | **2** | 6 | <sub>Cotonou, BJ</sub> |
+| 606 | [DJOSSOU Sènankpon Rodrigue](https://github.com/Djorod1) <sub>&#64;Djorod1</sub> | **2** | 5 | <sub>Parakou</sub> |
+| 607 | [Eboun-Oluwa G.](https://github.com/ebounoluwa) <sub>&#64;ebounoluwa</sub> | **2** | 5 | <sub>Cotonou, Bénin</sub> |
 | 608 | [OHIN A. Landry](https://github.com/Landryohin) <sub>&#64;Landryohin</sub> | **2** | 5 | <sub>Benin</sub> |
 | 609 | [Merveille Christamour CODJO](https://github.com/merveillecodjo) <sub>&#64;merveillecodjo</sub> | **2** | 5 | <sub>Abomey-Calavi</sub> |
 | 610 | [Nicolas Humbert](https://github.com/nicolas-humbert) <sub>&#64;nicolas-humbert</sub> | **2** | 5 | <sub>Cotonou</sub> |

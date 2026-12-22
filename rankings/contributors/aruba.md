@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rendell"><img src="https://avatars.githubusercontent.com/u/10668732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rendell"><b>Rendell de Kort</b></a><br><sub>&#64;rendell · 9 followers</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">516</td>
+<td align="right"><b>541</b></td>
+<td align="right">536</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/willem4130"><img src="https://avatars.githubusercontent.com/u/138158260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willem4130"><b>Willem4130</b></a><br><sub>&#64;willem4130 · 4 followers</sub></td>
-<td align="right"><b>400</b></td>
-<td align="right">354</td>
+<td align="right"><b>346</b></td>
+<td align="right">301</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -54,10 +54,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/EstherPlomp"><img src="https://avatars.githubusercontent.com/u/46314469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EstherPlomp"><b>Esther Plomp</b></a><br><sub>&#64;EstherPlomp · 70 followers</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">242</td>
+<td align="right"><b>299</b></td>
+<td align="right">247</td>
+<td align="right">23</td>
 <td align="right">21</td>
-<td align="right">20</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -484,7 +484,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **21** | #4 |
+| 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **23** | #4 |
 | 🥈 | [Wesley Schwengle](https://github.com/waterkip) <sub>&#64;waterkip</sub> | **12** | #9 |
 | 🥉 | [Willem4130](https://github.com/willem4130) <sub>&#64;willem4130</sub> | **9** | #3 |
 | 4 | [Cristian Soto Garcia](https://github.com/cristiansotogarciaxatech) <sub>&#64;cristiansotogarciaxatech</sub> | **8** | #15 |
@@ -502,7 +502,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **20** | #4 |
+| 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **21** | #4 |
 | 🥈 | [Wesley Schwengle](https://github.com/waterkip) <sub>&#64;waterkip</sub> | **10** | #9 |
 | 🥉 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **1** | #8 |
 

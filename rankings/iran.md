@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;123k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;123k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/IR.json">JSON</a>
 
 </div>
 
@@ -458,52 +458,52 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><img src="https://github.com/a-shygun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-shygun/Terrascope"><b>a-shygun/Terrascope</b></a><br><sub>Braille-rendered terminal world map with live weather, aircraft, earthquakes, and day/night layers.</sub></td>
+<td align="right"><b>471</b></td>
+<td align="right">22</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><img src="https://github.com/mnwato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mnwato/tradingview-scraper"><b>mnwato/tradingview-scraper</b></a><br><sub>This is a tool to scrape everything on https://tradingview.com &lt;Thank to contributers&gt;</sub></td>
+<td align="right"><b>465</b></td>
+<td align="right">106</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/AzadNetCH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AzadNetCH/Clash"><b>AzadNetCH/Clash</b></a><br><sub>Free ShadowSocks &amp; V2ray Config</sub></td>
 <td align="right"><b>465</b></td>
 <td align="right">56</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><img src="https://github.com/mnwato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mnwato/tradingview-scraper"><b>mnwato/tradingview-scraper</b></a><br><sub>This is a tool to scrape everything on https://tradingview.com &lt;Thank to contributers&gt;</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">106</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><img src="https://github.com/a-shygun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a-shygun/Terrascope"><b>a-shygun/Terrascope</b></a><br><sub>Braille-rendered terminal world map with live weather, aircraft, earthquakes, and day/night layers.</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">22</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">66</td>
 <td><img src="https://github.com/ultrasecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultrasecurity/TeleKiller"><b>ultrasecurity/TeleKiller</b></a> <sub>archived</sub><br><sub>A Tools Session Hijacking And Stealer Local Passcode Telegram Windows</sub></td>
-<td align="right"><b>459</b></td>
-<td align="right">103</td>
+<td align="right"><b>461</b></td>
+<td align="right">104</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/mmnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmnaderi/antigravity-rtl"><b>mmnaderi/antigravity-rtl</b></a><br><sub>Smart RTL (Right-to-Left) UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography supp…</sub></td>
+<td align="right"><b>458</b></td>
+<td align="right">24</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/ErfanRht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ErfanRht/MovieLab"><b>ErfanRht/MovieLab</b></a><br><sub>An open source movie tracker and movie finder.</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">103</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/macan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/macan-dev/EasySNI"><b>macan-dev/EasySNI</b></a><br><sub>Bypass censorships using Go Lang</sub></td>
 <td align="right"><b>454</b></td>
 <td align="right">83</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/mmnaderi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmnaderi/antigravity-rtl"><b>mmnaderi/antigravity-rtl</b></a><br><sub>Smart RTL (Right-to-Left) UI patcher for Antigravity &amp; Antigravity IDE with Persian, Arabic, and Hebrew typography supp…</sub></td>
-<td align="right"><b>452</b></td>
-<td align="right">24</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/GoFarsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoFarsi/book"><b>GoFarsi/book</b></a><br><sub>کتاب آزاد (آنلاین/آفلاین) زبان برنامهنویسی گو فارسی</sub></td>
-<td align="right"><b>448</b></td>
+<td align="right"><b>449</b></td>
 <td align="right">113</td>
 <td>HTML</td>
 </tr>
@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/MatrixTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatrixTM/OutlookGen"><b>MatrixTM/OutlookGen</b></a><br><sub>✨ Outlook Account Generator Written in Python ✨</sub></td>
 <td align="right"><b>445</b></td>
-<td align="right">96</td>
+<td align="right">95</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 15 | ████████ | 26k | #2 <a href="https://github.com/MatrixTM/MHDDoS">MatrixTM/MHDDoS</a> |
 | C# | 11 | █████▉ | 8.7k | #8 <a href="https://github.com/bezzad/Downloader">bezzad/Downloader</a> |
-| JavaScript | 10 | █████▍ | 8.6k | #5 <a href="https://github.com/IRNova/NovaWorker">IRNova/NovaWorker</a> |
+| JavaScript | 10 | █████▍ | 8.7k | #5 <a href="https://github.com/IRNova/NovaWorker">IRNova/NovaWorker</a> |
 | TypeScript | 9 | ████▊ | 5.4k | #10 <a href="https://github.com/vfarid/v2ray-worker">vfarid/v2ray-worker</a> |
 | PHP | 9 | ████▊ | 5.0k | #21 <a href="https://github.com/shetabit/payment">shetabit/payment</a> |
 | No language detected | 8 | ████▎ | 19k | #3 <a href="https://github.com/rzashakeri/beautify-github-profile">rzashakeri/beautify-github-profile</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><a href="https://github.com/l1x"><img src="https://avatars.githubusercontent.com/u/20079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l1x"><b>Istvan</b></a><br><sub>&#64;l1x</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">75</td>
 <td><sub>Budapest</sub></td>
 </tr>
@@ -948,12 +948,12 @@
 | 306 | [Szabó Gergő](https://github.com/gergo85) <sub>&#64;gergo85</sub> | **51** | 180 | <sub>Hungary, Budapest</sub> |
 | 307 | [László Nemes](https://github.com/NemesLaszlo) <sub>&#64;NemesLaszlo</sub> | **51** | 102 | <sub>Budapest, Hungary</sub> |
 | 308 | [Tamás Gálffy](https://github.com/elementbound) <sub>&#64;elementbound</sub> | **51** | 53 | <sub>Debrecen, Hungary</sub> |
-| 309 | [Timot Tarjani](https://github.com/ttimot24) <sub>&#64;ttimot24</sub> | **51** | 37 | <sub>Budapest, Hungary</sub> |
-| 310 | [Balázs Kelemen](https://github.com/prampec) <sub>&#64;prampec</sub> | **51** | 25 | <sub>Hungary</sub> |
-| 311 | [zorg](https://github.com/zorggn) <sub>&#64;zorggn</sub> | **51** | 24 | <sub>Hungary</sub> |
-| 312 | [Gábor Berkesi](https://github.com/softwaretailoring) <sub>&#64;softwaretailoring</sub> | **51** | 16 | <sub>Hungary</sub> |
-| 313 | [Vladimir Kobal](https://github.com/vlvkobal) <sub>&#64;vlvkobal</sub> | **51** | 3 | <sub>Budapest, Hungary</sub> |
-| 314 | [Péter Major](https://github.com/axodox) <sub>&#64;axodox</sub> | **51** | 0 | <sub>Budapest</sub> |
+| 309 | [Balázs Kelemen](https://github.com/prampec) <sub>&#64;prampec</sub> | **51** | 25 | <sub>Hungary</sub> |
+| 310 | [zorg](https://github.com/zorggn) <sub>&#64;zorggn</sub> | **51** | 24 | <sub>Hungary</sub> |
+| 311 | [Gábor Berkesi](https://github.com/softwaretailoring) <sub>&#64;softwaretailoring</sub> | **51** | 16 | <sub>Hungary</sub> |
+| 312 | [Vladimir Kobal](https://github.com/vlvkobal) <sub>&#64;vlvkobal</sub> | **51** | 3 | <sub>Budapest, Hungary</sub> |
+| 313 | [Péter Major](https://github.com/axodox) <sub>&#64;axodox</sub> | **51** | 0 | <sub>Budapest</sub> |
+| 314 | [Timot Tarjani](https://github.com/ttimot24) <sub>&#64;ttimot24</sub> | **50** | 37 | <sub>Budapest, Hungary</sub> |
 | 315 | [João Sequeira](https://github.com/iquasere) <sub>&#64;iquasere</sub> | **50** | 26 | <sub>Szeged, Hungary</sub> |
 | 316 | [Ármin Csutorás](https://github.com/csutorasa) <sub>&#64;csutorasa</sub> | **50** | 17 | <sub>Hungary</sub> |
 | 317 | [6nz](https://github.com/6nz) <sub>&#64;6nz</sub> | **50** | 15 | <sub>Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,257 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,258 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

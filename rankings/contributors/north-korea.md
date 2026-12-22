@@ -80,9 +80,9 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/l0ji"><img src="https://avatars.githubusercontent.com/u/148722982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l0ji"><b>l0ji</b></a><br><sub>&#64;l0ji · 6 followers</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">408</td>
+<td><a href="https://github.com/l0ji"><img src="https://avatars.githubusercontent.com/u/148722982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l0ji"><b>l0ji</b></a><br><sub>&#64;l0ji · 7 followers</sub></td>
+<td align="right"><b>447</b></td>
+<td align="right">432</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -1109,7 +1109,7 @@
 - **Measured:** 584 of 584 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 118 of 130 in round 1.
+- **Location discovery:** term 121 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 795</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 801</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -786,18 +786,18 @@
 | 152 | [Hugo Acosta](https://github.com/nex23) <sub>&#64;nex23</sub> | **23** | 32 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 153 | [Pablo Noya](https://github.com/pablonoya) <sub>&#64;pablonoya</sub> | **23** | 22 | <sub>Sucre, Bolivia</sub> |
 | 154 | [Alex Pizarro](https://github.com/alexpizarroj) <sub>&#64;alexpizarroj</sub> | **23** | 17 | <sub>Santa Cruz, Bolivia</sub> |
-| 155 | [Andy Macias](https://github.com/xandyx2014) <sub>&#64;xandyx2014</sub> | **22** | 211 | <sub>Santa cruz Bolivia</sub> |
-| 156 | [Sergio Antonio Ochoa Martinez](https://github.com/gnujavasergio) <sub>&#64;gnujavasergio</sub> | **22** | 85 | <sub>Sucre - Bolivia</sub> |
-| 157 | [Ivan Herlan Herbas Zubieta](https://github.com/ivancidev) <sub>&#64;ivancidev</sub> | **22** | 72 | <sub>Bolivia, Cochabamba</sub> |
-| 158 | [Adriano Zambrana Marchetti](https://github.com/AZMCode) <sub>&#64;AZMCode</sub> | **22** | 51 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
-| 159 | [Ivo](https://github.com/ircube) <sub>&#64;ircube</sub> | **22** | 51 | <sub>Bolivia - Cochabamba</sub> |
-| 160 | [rodriquelali](https://github.com/rodriQuelali) <sub>&#64;rodriQuelali</sub> | **22** | 51 | <sub>Bolivia-La Paz</sub> |
-| 161 | [Jhimmy Astoraque D.](https://github.com/JHIMMY) <sub>&#64;JHIMMY</sub> | **22** | 32 | <sub>bolivia</sub> |
-| 162 | [Catriel Pereira](https://github.com/Catriel42) <sub>&#64;Catriel42</sub> | **22** | 30 | <sub>Cochabamba, Bolivia</sub> |
-| 163 | [Rensi Arteaga](https://github.com/rensi4rn) <sub>&#64;rensi4rn</sub> | **22** | 22 | <sub>Bolivia</sub> |
-| 164 | [Bianca Romero Guzman](https://github.com/BiancaRomeroG) <sub>&#64;BiancaRomeroG</sub> | **22** | 20 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
-| 165 | [Gabriel Omar Andia Alave](https://github.com/hiygabo) <sub>&#64;hiygabo</sub> | **22** | 19 | <sub>Bolivia</sub> |
-| 166 | [Mateo Andres Soto Gareca](https://github.com/Mats2208) <sub>&#64;Mats2208</sub> | **22** | 15 | <sub>Santa Cruz, Bolivia</sub> |
+| 155 | [Mateo Andres Soto Gareca](https://github.com/Mats2208) <sub>&#64;Mats2208</sub> | **23** | 15 | <sub>Santa Cruz, Bolivia</sub> |
+| 156 | [Andy Macias](https://github.com/xandyx2014) <sub>&#64;xandyx2014</sub> | **22** | 211 | <sub>Santa cruz Bolivia</sub> |
+| 157 | [Sergio Antonio Ochoa Martinez](https://github.com/gnujavasergio) <sub>&#64;gnujavasergio</sub> | **22** | 85 | <sub>Sucre - Bolivia</sub> |
+| 158 | [Ivan Herlan Herbas Zubieta](https://github.com/ivancidev) <sub>&#64;ivancidev</sub> | **22** | 72 | <sub>Bolivia, Cochabamba</sub> |
+| 159 | [Adriano Zambrana Marchetti](https://github.com/AZMCode) <sub>&#64;AZMCode</sub> | **22** | 51 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
+| 160 | [Ivo](https://github.com/ircube) <sub>&#64;ircube</sub> | **22** | 51 | <sub>Bolivia - Cochabamba</sub> |
+| 161 | [rodriquelali](https://github.com/rodriQuelali) <sub>&#64;rodriQuelali</sub> | **22** | 51 | <sub>Bolivia-La Paz</sub> |
+| 162 | [Jhimmy Astoraque D.](https://github.com/JHIMMY) <sub>&#64;JHIMMY</sub> | **22** | 32 | <sub>bolivia</sub> |
+| 163 | [Catriel Pereira](https://github.com/Catriel42) <sub>&#64;Catriel42</sub> | **22** | 30 | <sub>Cochabamba, Bolivia</sub> |
+| 164 | [Rensi Arteaga](https://github.com/rensi4rn) <sub>&#64;rensi4rn</sub> | **22** | 22 | <sub>Bolivia</sub> |
+| 165 | [Bianca Romero Guzman](https://github.com/BiancaRomeroG) <sub>&#64;BiancaRomeroG</sub> | **22** | 20 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
+| 166 | [Gabriel Omar Andia Alave](https://github.com/hiygabo) <sub>&#64;hiygabo</sub> | **22** | 19 | <sub>Bolivia</sub> |
 | 167 | [Kiev Andres Mendoza Rojas](https://github.com/KievAndres) <sub>&#64;KievAndres</sub> | **22** | 14 | <sub>La Paz, Bolivia</sub> |
 | 168 | [Esteban Lima Torricos](https://github.com/tebo) <sub>&#64;tebo</sub> | **22** | 10 | <sub>La Paz, Bolivia</sub> |
 | 169 | [David Callizaya](https://github.com/caleeli) <sub>&#64;caleeli</sub> | **21** | 162 | <sub>La Paz - Bolivia</sub> |
@@ -1675,7 +1675,7 @@
 | Cochabamba - Bolivia | 27 | █▋ | #21 <a href="https://github.com/mauudev">&#64;mauudev</a> |
 | La Paz Bolivia | 16 | █ | #75 <a href="https://github.com/dianacalizaya">&#64;dianacalizaya</a> |
 | Sucre | 15 | ▉ | #137 <a href="https://github.com/vspimentel">&#64;vspimentel</a> |
-| Santa Cruz Bolivia | 12 | ▊ | #155 <a href="https://github.com/xandyx2014">&#64;xandyx2014</a> |
+| Santa Cruz Bolivia | 12 | ▊ | #156 <a href="https://github.com/xandyx2014">&#64;xandyx2014</a> |
 | Cochabamba-Bolivia | 11 | ▋ | #110 <a href="https://github.com/tonny">&#64;tonny</a> |
 | Sucre - Bolivia | 9 | ▌ | #10 <a href="https://github.com/cwpachecol">&#64;cwpachecol</a> |
 | Tarija | 7 | ▍ | #81 <a href="https://github.com/MiguelT18">&#64;MiguelT18</a> |

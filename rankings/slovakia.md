@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 762</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/sneakyevil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sneakyevil/IL2CPP_Resolver"><b>sneakyevil/IL2CPP&#95;Resolver</b></a><br><sub>A run-time API resolver for IL2CPP Unity.</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">89</td>
 <td>C++</td>
 </tr>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/z00m128.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z00m128/sjasmplus"><b>z00m128/sjasmplus</b></a><br><sub>Command-line cross-compiler of assembly language for Z80 CPU.</sub></td>
 <td align="right"><b>475</b></td>
-<td align="right">71</td>
+<td align="right">72</td>
 <td>Assembly</td>
 </tr>
 <tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-App-Launcher"><b>SimpleMobileTools/Simple-App-Launcher</b></a><br><sub>A simple holder for favourite apps for quick &amp; easy app launcher icon management</sub></td>
 <td align="right"><b>456</b></td>
-<td align="right">162</td>
+<td align="right">161</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -564,23 +564,23 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/Electry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Electry/VitaGrafix"><b>Electry/VitaGrafix</b></a><br><sub>VitaGrafix - taiHEN plugin that allows you to change resolution and FPS cap of PS Vita games</sub></td>
-<td align="right"><b>448</b></td>
+<td align="right"><b>449</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/MartinHeinz"><b>MartinHeinz/MartinHeinz</b></a><br><sub>My GitHub Profile README. Don&#39;t just fork, star it, so others can find it too! 👀</sub></td>
+<td align="right"><b>447</b></td>
+<td align="right">987</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/examples"><b>totaljs/examples</b></a><br><sub>Total.js examples</sub></td>
 <td align="right"><b>447</b></td>
 <td align="right">290</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/MartinHeinz"><b>MartinHeinz/MartinHeinz</b></a><br><sub>My GitHub Profile README. Don&#39;t just fork, star it, so others can find it too! 👀</sub></td>
-<td align="right"><b>445</b></td>
-<td align="right">986</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>

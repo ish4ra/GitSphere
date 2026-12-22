@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ParetoSecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParetoSecurity/pareto-mac"><b>ParetoSecurity/pareto-mac</b></a><br><sub>Automatically audit your Mac for basic security hygiene.</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>470</b></td>
 <td align="right">31</td>
 <td>Swift</td>
 </tr>
@@ -741,7 +741,7 @@
 | Shell | 5 | █▉ | 369 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |
 | C++ | 5 | █▉ | 272 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
 | No language detected | 4 | █▌ | 122 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |
-| Swift | 3 | █▏ | 566 | #3 <a href="https://github.com/ParetoSecurity/pareto-mac">ParetoSecurity/pareto-mac</a> |
+| Swift | 3 | █▏ | 567 | #3 <a href="https://github.com/ParetoSecurity/pareto-mac">ParetoSecurity/pareto-mac</a> |
 | Elixir | 3 | █▏ | 260 | #9 <a href="https://github.com/aeternity/elixir-node">aeternity/elixir-node</a> |
 | Nix | 3 | █▏ | 85 | #33 <a href="https://github.com/msanft/ida-pro-overlay">msanft/ida-pro-overlay</a> |
 | Java | 3 | █▏ | 72 | #32 <a href="https://github.com/pitschr/knx-core">pitschr/knx-core</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 807</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 814</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -473,14 +473,14 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/faizwashere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faizwashere/ScanDot"><b>faizwashere/ScanDot</b></a><br><sub>Experimental Android 3D scanning and point-cloud viewer</sub></td>
-<td align="right"><b>482</b></td>
-<td align="right">8</td>
+<td align="right"><b>479</b></td>
+<td align="right">7</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/limkokhole.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limkokhole/pinterest-downloader"><b>limkokhole/pinterest-downloader</b></a><br><sub>Download all images/videos from Pinterest user/board/section.</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">62</td>
 <td>Python</td>
 </tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/parser"><b>orchestral/parser</b></a><br><sub>&#91;Package&#93; XML Document Parser for Laravel and PHP</sub></td>
 <td align="right"><b>458</b></td>
-<td align="right">53</td>
+<td align="right">52</td>
 <td>PHP</td>
 </tr>
 <tr>

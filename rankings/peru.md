@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 739</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/CoreyKaylor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoreyKaylor/Lightning.NET"><b>CoreyKaylor/Lightning.NET</b></a><br><sub>.NET library for LMDB key-value store</sub></td>
-<td align="right"><b>461</b></td>
+<td align="right"><b>462</b></td>
 <td align="right">93</td>
 <td>C</td>
 </tr>
@@ -243,14 +243,14 @@
 <td align="right">32</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openhero"><b>CristianOlivera1/openhero</b></a><br><sub>The free, open collection of cinematic video hero sections Browse, preview, copy &amp; download production-ready background…</sub></td>
 <td align="right"><b>439</b></td>
-<td align="right">39</td>
+<td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/desdelinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desdelinux/awesome-odoo"><b>desdelinux/awesome-odoo</b></a><br><sub>A curated list of awesome Odoo resources</sub></td>
 <td align="right"><b>437</b></td>
-<td align="right">123</td>
+<td align="right">126</td>
 <td>—</td>
 </tr>
 <tr>

@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/TMJ-24"><img src="https://avatars.githubusercontent.com/u/70995470?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TMJ-24"><b>tmj</b></a><br><sub>&#64;TMJ-24 · 2 followers</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">399</td>
+<td align="right"><b>420</b></td>
+<td align="right">396</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

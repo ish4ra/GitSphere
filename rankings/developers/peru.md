@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 739</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -840,8 +840,8 @@
 | 206 | [purpe](https://github.com/purpesec) <sub>&#64;purpesec</sub> | **67** | 0 | <sub>Lima-Perú</sub> |
 | 207 | [Pablo](https://github.com/pablodz) <sub>&#64;pablodz</sub> | **66** | 173 | <sub>Peru</sub> |
 | 208 | [Josue Mazco Puma](https://github.com/JossMP) <sub>&#64;JossMP</sub> | **66** | 0 | <sub>Perú</sub> |
-| 209 | [Juan-Pablo Scaletti](https://github.com/jpsca) <sub>&#64;jpsca</sub> | **66** | 0 | <sub>Lima, Perú</sub> |
-| 210 | [Bryan Alegria](https://github.com/bralegz) <sub>&#64;bralegz</sub> | **65** | 27 | <sub>Peru</sub> |
+| 209 | [Bryan Alegria](https://github.com/bralegz) <sub>&#64;bralegz</sub> | **65** | 27 | <sub>Peru</sub> |
+| 210 | [Juan-Pablo Scaletti](https://github.com/jpsca) <sub>&#64;jpsca</sub> | **65** | 0 | <sub>Lima, Perú</sub> |
 | 211 | [Xavier Alfaro](https://github.com/xavimondev) <sub>&#64;xavimondev</sub> | **64** | 65 | <sub>Peru</sub> |
 | 212 | [Raul Rodriguez](https://github.com/raul782) <sub>&#64;raul782</sub> | **63** | 58 | <sub>Lima,Peru</sub> |
 | 213 | [defunkydrummer](https://github.com/defunkydrummer) <sub>&#64;defunkydrummer</sub> | **63** | 13 | <sub>Peru</sub> |

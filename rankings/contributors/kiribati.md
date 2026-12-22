@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KI.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/bekarakaranabutae-oss"><img src="https://avatars.githubusercontent.com/u/246492569?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bekarakaranabutae-oss"><b>KEVIN TAAKE</b></a><br><sub>&#64;bekarakaranabutae-oss · 4 followers</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">138</td>
+<td align="right"><b>154</b></td>
+<td align="right">135</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

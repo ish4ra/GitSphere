@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 684</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 688</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,23 +291,23 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AShujiao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AShujiao/vscode-background-cover"><b>AShujiao/vscode-background-cover</b></a><br><sub>vscode扩展，添加一张你喜欢的图片铺满整个vscode ..</sub></td>
-<td align="right"><b>470</b></td>
+<td align="right"><b>471</b></td>
 <td align="right">45</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/DahnJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahnJ/Awesome-DEM"><b>DahnJ/Awesome-DEM</b></a><br><sub>Overview of Digital Elevation Model (DEM) datasets</sub></td>
-<td align="right"><b>456</b></td>
-<td align="right">30</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><img src="https://github.com/getsling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/getsling/flask-swagger"><b>getsling/flask-swagger</b></a><br><sub>A swagger 2.0 spec extractor for flask</sub></td>
 <td align="right"><b>455</b></td>
 <td align="right">88</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/DahnJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahnJ/Awesome-DEM"><b>DahnJ/Awesome-DEM</b></a><br><sub>Overview of Digital Elevation Model (DEM) datasets</sub></td>
+<td align="right"><b>455</b></td>
+<td align="right">30</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">42</td>

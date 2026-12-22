@@ -513,8 +513,8 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Foula34"><img src="https://avatars.githubusercontent.com/u/156424509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Foula34"><b>Foula Fofana</b></a><br><sub>&#64;Foula34 · 5 followers</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">41</td>
+<td align="right"><b>52</b></td>
+<td align="right">43</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>

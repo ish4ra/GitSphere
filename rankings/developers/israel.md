@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 849</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -785,8 +785,8 @@
 | 151 | [Raz Luvaton](https://github.com/rluvaton) <sub>&#64;rluvaton</sub> | **155** | 269 | <sub>Israel</sub> |
 | 152 | [Oren](https://github.com/orenyomtov) <sub>&#64;orenyomtov</sub> | **155** | 136 | <sub>Tel Aviv, Israel</sub> |
 | 153 | [Itay Shakury](https://github.com/itaysk) <sub>&#64;itaysk</sub> | **154** | 113 | <sub>Israel</sub> |
-| 154 | [Ohad Levy](https://github.com/ohadlevy) <sub>&#64;ohadlevy</sub> | **154** | 111 | <sub>Israel</sub> |
-| 155 | [bodaybo](https://github.com/bodaybo) <sub>&#64;bodaybo</sub> | **154** | 5 | <sub>israel</sub> |
+| 154 | [bodaybo](https://github.com/bodaybo) <sub>&#64;bodaybo</sub> | **154** | 5 | <sub>israel</sub> |
+| 155 | [Ohad Levy](https://github.com/ohadlevy) <sub>&#64;ohadlevy</sub> | **153** | 111 | <sub>Israel</sub> |
 | 156 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **153** | 30 | <sub>Haifa, Israel</sub> |
 | 157 | [Adam Kariv](https://github.com/akariv) <sub>&#64;akariv</sub> | **152** | 162 | <sub>Israel</sub> |
 | 158 | [Mika Brill](https://github.com/mikaww1) <sub>&#64;mikaww1</sub> | **152** | 3 | <sub>Israel</sub> |
@@ -955,20 +955,20 @@
 | 313 | [Raz Eini](https://github.com/RazEini) <sub>&#64;RazEini</sub> | **86** | 14 | <sub>israel</sub> |
 | 314 | [Daniel Avinoam](https://github.com/DanielAvinoam) <sub>&#64;DanielAvinoam</sub> | **86** | 5 | <sub>Israel</sub> |
 | 315 | [wusimpl](https://github.com/wusimpl) <sub>&#64;wusimpl</sub> | **86** | 0 | <sub>耶路撒冷</sub> |
-| 316 | [Maxim Veksler](https://github.com/maximveksler) <sub>&#64;maximveksler</sub> | **85** | 96 | <sub>Tel Aviv, Israel</sub> |
-| 317 | [Avichay Eyal](https://github.com/eavichay) <sub>&#64;eavichay</sub> | **85** | 85 | <sub>Israel</sub> |
-| 318 | [Mati Horowitz](https://github.com/matipojo) <sub>&#64;matipojo</sub> | **85** | 24 | <sub>Israel</sub> |
-| 319 | [Ynon Perek](https://github.com/ynonp) <sub>&#64;ynonp</sub> | **84** | 386 | <sub>Israel</sub> |
-| 320 | [Eliezer Gensburger](https://github.com/eliezergensburger) <sub>&#64;eliezergensburger</sub> | **84** | 165 | <sub>Jerusalem, ISRAEL</sub> |
-| 321 | [zvizvi](https://github.com/zvizvi) <sub>&#64;zvizvi</sub> | **84** | 131 | <sub>Jerusalem</sub> |
-| 322 | [Or Noyman](https://github.com/fullkomnun) <sub>&#64;fullkomnun</sub> | **84** | 90 | <sub>Tel-Aviv, Israel</sub> |
-| 323 | [Alex Puschinsky](https://github.com/alexpusch) <sub>&#64;alexpusch</sub> | **84** | 80 | <sub>Israel</sub> |
-| 324 | [Boris Dinkevich](https://github.com/borisd) <sub>&#64;borisd</sub> | **84** | 62 | <sub>Israel</sub> |
-| 325 | [bgauryy](https://github.com/bgauryy) <sub>&#64;bgauryy</sub> | **84** | 52 | <sub>Tel Aviv</sub> |
-| 326 | [Nadav Har&#39;El](https://github.com/nyh) <sub>&#64;nyh</sub> | **84** | 30 | <sub>Manof, Israel</sub> |
-| 327 | [Igor Eisberg](https://github.com/IgorEisberg) <sub>&#64;IgorEisberg</sub> | **84** | 9 | <sub>Israel</sub> |
-| 328 | [Doron Behar](https://github.com/doronbehar) <sub>&#64;doronbehar</sub> | **83** | 365 | <sub>Jerusalem, Israel</sub> |
-| 329 | [Moshe Immerman](https://github.com/moshloop) <sub>&#64;moshloop</sub> | **83** | 104 | <sub>Israel</sub> |
+| 316 | [Avichay Eyal](https://github.com/eavichay) <sub>&#64;eavichay</sub> | **85** | 85 | <sub>Israel</sub> |
+| 317 | [Mati Horowitz](https://github.com/matipojo) <sub>&#64;matipojo</sub> | **85** | 24 | <sub>Israel</sub> |
+| 318 | [Ynon Perek](https://github.com/ynonp) <sub>&#64;ynonp</sub> | **84** | 386 | <sub>Israel</sub> |
+| 319 | [Eliezer Gensburger](https://github.com/eliezergensburger) <sub>&#64;eliezergensburger</sub> | **84** | 165 | <sub>Jerusalem, ISRAEL</sub> |
+| 320 | [zvizvi](https://github.com/zvizvi) <sub>&#64;zvizvi</sub> | **84** | 131 | <sub>Jerusalem</sub> |
+| 321 | [Or Noyman](https://github.com/fullkomnun) <sub>&#64;fullkomnun</sub> | **84** | 90 | <sub>Tel-Aviv, Israel</sub> |
+| 322 | [Alex Puschinsky](https://github.com/alexpusch) <sub>&#64;alexpusch</sub> | **84** | 80 | <sub>Israel</sub> |
+| 323 | [Boris Dinkevich](https://github.com/borisd) <sub>&#64;borisd</sub> | **84** | 62 | <sub>Israel</sub> |
+| 324 | [bgauryy](https://github.com/bgauryy) <sub>&#64;bgauryy</sub> | **84** | 52 | <sub>Tel Aviv</sub> |
+| 325 | [Nadav Har&#39;El](https://github.com/nyh) <sub>&#64;nyh</sub> | **84** | 30 | <sub>Manof, Israel</sub> |
+| 326 | [Igor Eisberg](https://github.com/IgorEisberg) <sub>&#64;IgorEisberg</sub> | **84** | 9 | <sub>Israel</sub> |
+| 327 | [Doron Behar](https://github.com/doronbehar) <sub>&#64;doronbehar</sub> | **83** | 365 | <sub>Jerusalem, Israel</sub> |
+| 328 | [Moshe Immerman](https://github.com/moshloop) <sub>&#64;moshloop</sub> | **83** | 104 | <sub>Israel</sub> |
+| 329 | [Maxim Veksler](https://github.com/maximveksler) <sub>&#64;maximveksler</sub> | **83** | 96 | <sub>Tel Aviv, Israel</sub> |
 | 330 | [Y-Ploni](https://github.com/Y-PLONI) <sub>&#64;Y-PLONI</sub> | **83** | 81 | <sub>Israel</sub> |
 | 331 | [Vlad Tansky](https://github.com/vltansky) <sub>&#64;vltansky</sub> | **82** | 170 | <sub>Israel</sub> |
 | 332 | [Scott Rosenberg](https://github.com/vrabbi) <sub>&#64;vrabbi</sub> | **82** | 128 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,325 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,340 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

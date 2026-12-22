@@ -395,7 +395,7 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/the-divine-feminine"><img src="https://avatars.githubusercontent.com/u/190650565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-divine-feminine"><b>saiko</b></a><br><sub>&#64;the-divine-feminine · 396 followers</sub></td>
+<td><a href="https://github.com/the-divine-feminine"><img src="https://avatars.githubusercontent.com/u/190650565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-divine-feminine"><b>saiko</b></a><br><sub>&#64;the-divine-feminine · 397 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">24</td>
 <td align="right">0</td>

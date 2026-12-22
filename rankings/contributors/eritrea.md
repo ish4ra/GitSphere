@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>6</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;184 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ER.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>6</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;180 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ER.json">JSON</a>
 
 </div>
 
@@ -53,18 +53,18 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Utikeles"><img src="https://avatars.githubusercontent.com/u/142643953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Utikeles"><b>Utikeles</b></a><br><sub>&#64;Utikeles · 0 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">8</td>
+<td><a href="https://github.com/maryosu"><img src="https://avatars.githubusercontent.com/u/240302810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maryosu"><b>Mary</b></a><br><sub>&#64;maryosu · 0 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/maryosu"><img src="https://avatars.githubusercontent.com/u/240302810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maryosu"><b>Mary</b></a><br><sub>&#64;maryosu · 0 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">5</td>
+<td><a href="https://github.com/Utikeles"><img src="https://avatars.githubusercontent.com/u/142643953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Utikeles"><b>Utikeles</b></a><br><sub>&#64;Utikeles · 0 followers</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

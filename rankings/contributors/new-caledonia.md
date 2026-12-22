@@ -197,6 +197,15 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><a href="https://github.com/Humira40mg"><img src="https://avatars.githubusercontent.com/u/174679547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Humira40mg"><b>JoKSo</b></a><br><sub>&#64;Humira40mg · 1 followers</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">111</td>
+<td align="right">62</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><a href="https://github.com/olivierruineau"><img src="https://avatars.githubusercontent.com/u/16587903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olivierruineau"><b>Olivier Ruineau</b></a><br><sub>&#64;olivierruineau · 1 followers</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">159</td>
@@ -205,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/CvSi-DeV"><img src="https://avatars.githubusercontent.com/u/128376111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CvSi-DeV"><b>CvSi-DeV</b></a><br><sub>&#64;CvSi-DeV · 1 followers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">154</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/trara538"><img src="https://avatars.githubusercontent.com/u/60901974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trara538"><b>Rara Soro</b></a><br><sub>&#64;trara538 · 1 followers</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">144</td>
@@ -223,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/TooFuW"><img src="https://avatars.githubusercontent.com/u/137835885?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TooFuW"><b>Eyrian Muet</b></a><br><sub>&#64;TooFuW · 7 followers</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">144</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Julien-Fruteau"><img src="https://avatars.githubusercontent.com/u/25820123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Julien-Fruteau"><b>Julien</b></a><br><sub>&#64;Julien-Fruteau · 3 followers</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">135</td>
@@ -241,20 +250,11 @@
 <td align="right">11</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Techktr"><img src="https://avatars.githubusercontent.com/u/157088235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Techktr"><b>Kevin</b></a><br><sub>&#64;Techktr · 0 followers</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">105</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/Humira40mg"><img src="https://avatars.githubusercontent.com/u/174679547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Humira40mg"><b>JoKSo</b></a><br><sub>&#64;Humira40mg · 1 followers</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">80</td>
-<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -987,9 +987,9 @@
 | 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **234** | #7 |
 | 6 | [Camélia AMIN HANDOYO](https://github.com/ahyolia) <sub>&#64;ahyolia</sub> | **136** | #12 |
 | 7 | [Guillaume COURTOT](https://github.com/Nem0oo) <sub>&#64;Nem0oo</sub> | **106** | #11 |
-| 8 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **52** | #9 |
-| 9 | [tom333](https://github.com/tom333) <sub>&#64;tom333</sub> | **49** | #5 |
-| 10 | [Thomas Tilak](https://github.com/thhomas) <sub>&#64;thhomas</sub> | **41** | #16 |
+| 8 | [JoKSo](https://github.com/Humira40mg) <sub>&#64;Humira40mg</sub> | **62** | #20 |
+| 9 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **52** | #9 |
+| 10 | [tom333](https://github.com/tom333) <sub>&#64;tom333</sub> | **49** | #5 |
 
 </details>
 
@@ -1025,7 +1025,7 @@
 | 7 | [Laurent Dinclaux](https://github.com/loxK) <sub>&#64;loxK</sub> | **19** | #9 |
 | 8 | [Peter Ellis](https://github.com/ellisp) <sub>&#64;ellisp</sub> | **16** | #18 |
 | 9 | [Damien DALY](https://github.com/maitredede) <sub>&#64;maitredede</sub> | **14** | #38 |
-| 10 | [Julien](https://github.com/Julien-Fruteau) <sub>&#64;Julien-Fruteau</sub> | **11** | #24 |
+| 10 | [Julien](https://github.com/Julien-Fruteau) <sub>&#64;Julien-Fruteau</sub> | **11** | #25 |
 
 </details>
 

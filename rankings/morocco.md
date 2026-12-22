@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 789</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 794</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -299,14 +299,14 @@
 <td align="right">40</td>
 <td><img src="https://github.com/yassir-jeraidi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yassir-jeraidi/full-calendar"><b>yassir-jeraidi/full-calendar</b></a><br><sub>A feature-rich calendar application built with React, TypeScript, and ShadCN UI components. This project provides a cus…</sub></td>
 <td align="right"><b>488</b></td>
-<td align="right">57</td>
+<td align="right">56</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/SoIG"><b>yezz123/SoIG</b></a><br><sub>OSINT Tool gets a range of information from an Instagram account 🛠</sub></td>
 <td align="right"><b>469</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/medyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medyo/Dynamicbox"><b>medyo/Dynamicbox</b></a> <sub>archived</sub><br><sub>Android library to show Loading view when waiting for initial state</sub></td>
-<td align="right"><b>446</b></td>
+<td align="right"><b>445</b></td>
 <td align="right">85</td>
 <td>Java</td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/mouadessalim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mouadessalim/CookedGrabber"><b>mouadessalim/CookedGrabber</b></a> <sub>archived</sub><br><sub>Discord, Twitter, Instagram, Netflix cookies, token grabber and also password grabber. Grabbing from all web browsers !</sub></td>
-<td align="right"><b>442</b></td>
+<td align="right"><b>441</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>

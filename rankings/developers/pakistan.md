@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../pakistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 818</sub></a> |
+| <a href="../pakistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/dev-sire"><img src="https://avatars.githubusercontent.com/u/141841694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-sire"><b>Aman Shahid</b></a><br><sub>&#64;dev-sire</sub></td>
-<td align="right"><b>2,063</b></td>
+<td align="right"><b>2,069</b></td>
 <td align="right">53</td>
 <td><sub>Pakistan</sub></td>
 </tr>
@@ -784,9 +784,9 @@
 | 150 | [CodeWithAbdullah-007](https://github.com/CodeWIthAbdullah-007) <sub>&#64;CodeWIthAbdullah-007</sub> | **391** | 151 | <sub>Karachi</sub> |
 | 151 | [Nasir Hussain](https://github.com/aghanhussain) <sub>&#64;aghanhussain</sub> | **391** | 80 | <sub>Karachi Pakistan</sub> |
 | 152 | [Muhammad Shaheer Azam](https://github.com/ShaheerAzam) <sub>&#64;ShaheerAzam</sub> | **387** | 17 | <sub>Pakistan</sub> |
-| 153 | [Muhammad Fahad](https://github.com/dayofexploits) <sub>&#64;dayofexploits</sub> | **386** | 6 | <sub>Pakistan/Islamabad</sub> |
-| 154 | [Abdullah Atta](https://github.com/thecodrr) <sub>&#64;thecodrr</sub> | **385** | 136 | <sub>Pakistan</sub> |
-| 155 | [Saim Shafique](https://github.com/sx4im) <sub>&#64;sx4im</sub> | **385** | 118 | <sub>Pakistan</sub> |
+| 153 | [Saim Shafique](https://github.com/sx4im) <sub>&#64;sx4im</sub> | **386** | 130 | <sub>Pakistan</sub> |
+| 154 | [Muhammad Fahad](https://github.com/dayofexploits) <sub>&#64;dayofexploits</sub> | **386** | 6 | <sub>Pakistan/Islamabad</sub> |
+| 155 | [Abdullah Atta](https://github.com/thecodrr) <sub>&#64;thecodrr</sub> | **385** | 136 | <sub>Pakistan</sub> |
 | 156 | [Syed Shah Meer Ali (Sensei)](https://github.com/shahmeersensei) <sub>&#64;shahmeersensei</sub> | **384** | 66 | <sub>Karachi</sub> |
 | 157 | [Zafar Ali Khan](https://github.com/zakonweb) <sub>&#64;zakonweb</sub> | **380** | 18 | <sub>Karachi</sub> |
 | 158 | [Hassan Tahir](https://github.com/thehassantahir) <sub>&#64;thehassantahir</sub> | **377** | 37 | <sub>Lahore, Pakistan</sub> |
@@ -794,18 +794,18 @@
 | 160 | [Usama Abdul Sattar](https://github.com/usama7628674) <sub>&#64;usama7628674</sub> | **372** | 590 | <sub>Lahore,Pakistan</sub> |
 | 161 | [Fawad Qureshi](https://github.com/fawadqureshi007) <sub>&#64;fawadqureshi007</sub> | **371** | 17 | <sub>Pakistan</sub> |
 | 162 | [Aymana Tech](https://github.com/aymanatech) <sub>&#64;aymanatech</sub> | **370** | 3 | <sub>Lahore, Pakistan, 54000,Pk</sub> |
-| 163 | [Nasir Javaid](https://github.com/Nasirjavaid) <sub>&#64;Nasirjavaid</sub> | **367** | 18 | <sub>Pakistan</sub> |
-| 164 | [Tayyab Riaz](https://github.com/mrtayyabriaz) <sub>&#64;mrtayyabriaz</sub> | **365** | 15 | <sub>Pakistan</sub> |
-| 165 | [Muhammad Hassan](https://github.com/MuhammadHassanC) <sub>&#64;MuhammadHassanC</sub> | **362** | 74 | <sub>Pakistan</sub> |
+| 163 | [Nasir Javaid](https://github.com/Nasirjavaid) <sub>&#64;Nasirjavaid</sub> | **368** | 18 | <sub>Pakistan</sub> |
+| 164 | [Tayyab Riaz](https://github.com/mrtayyabriaz) <sub>&#64;mrtayyabriaz</sub> | **367** | 15 | <sub>Pakistan</sub> |
+| 165 | [Muhammad Hassan](https://github.com/MuhammadHassanC) <sub>&#64;MuhammadHassanC</sub> | **363** | 74 | <sub>Pakistan</sub> |
 | 166 | [Usman Ashraf](https://github.com/usmanashrf) <sub>&#64;usmanashrf</sub> | **360** | 86 | <sub>Pakistan</sub> |
-| 167 | [Ehtijad Ali](https://github.com/Ehtijad19) <sub>&#64;Ehtijad19</sub> | **359** | 9 | <sub>Gilgit Baltistan, Pakistan</sub> |
-| 168 | [Muhammad](https://github.com/Ovi) <sub>&#64;Ovi</sub> | **358** | 22 | <sub>Karachi, Pakistan</sub> |
+| 167 | [Muhammad](https://github.com/Ovi) <sub>&#64;Ovi</sub> | **358** | 22 | <sub>Karachi, Pakistan</sub> |
+| 168 | [Ehtijad Ali](https://github.com/Ehtijad19) <sub>&#64;Ehtijad19</sub> | **358** | 9 | <sub>Gilgit Baltistan, Pakistan</sub> |
 | 169 | [Mujeeb Ullah](https://github.com/mkcreator) <sub>&#64;mkcreator</sub> | **355** | 20 | <sub>Lower Dir Talash kpk Pakistan</sub> |
 | 170 | [Danyal Rana](https://github.com/Danyal-Rana) <sub>&#64;Danyal-Rana</sub> | **351** | 72 | <sub>Islamabad, Pakistan</sub> |
 | 171 | [Nasir Akram](https://github.com/NasirAkra) <sub>&#64;NasirAkra</sub> | **351** | 41 | <sub>Lahore , Pakistan</sub> |
 | 172 | [Fahad](https://github.com/quantumcore) <sub>&#64;quantumcore</sub> | **350** | 47 | <sub>Karachi, Pakistan.</sub> |
 | 173 | [Raja Ahmed](https://github.com/AhmedRaja1) <sub>&#64;AhmedRaja1</sub> | **349** | 251 | <sub>Islamabad, Pakistan</sub> |
-| 174 | [Isfhan Ahmed](https://github.com/Isfhan) <sub>&#64;Isfhan</sub> | **347** | 136 | <sub>karachi</sub> |
+| 174 | [Isfhan Ahmed](https://github.com/Isfhan) <sub>&#64;Isfhan</sub> | **347** | 137 | <sub>karachi</sub> |
 | 175 | [USMAN ALI](https://github.com/MUGHAL-66) <sub>&#64;MUGHAL-66</sub> | **344** | 62 | <sub>Pakistan</sub> |
 | 176 | [Muhammad Asamullah Ulfat](https://github.com/m-a-ulfat) <sub>&#64;m-a-ulfat</sub> | **343** | 8 | <sub>Pakistan ,Punjab,Lahore</sub> |
 | 177 | [Sarmad Gardezi](https://github.com/sarmadgardezi) <sub>&#64;sarmadgardezi</sub> | **341** | 31 | <sub>Islamabad Pakistan</sub> |
@@ -1678,7 +1678,7 @@
 | Islamabad Pakistan | 7 | ▎ | #30 <a href="https://github.com/RizwanMunawar">&#64;RizwanMunawar</a> |
 | Hyderabad | 5 | ▏ | #22 <a href="https://github.com/Shahzaib-D-Memon">&#64;Shahzaib-D-Memon</a> |
 | Sindh | 4 | ▏ | #100 <a href="https://github.com/AKING110">&#64;AKING110</a> |
-| Gilgit Baltistan | 4 | ▏ | #167 <a href="https://github.com/Ehtijad19">&#64;Ehtijad19</a> |
+| Gilgit Baltistan | 4 | ▏ | #168 <a href="https://github.com/Ehtijad19">&#64;Ehtijad19</a> |
 | Bahawalpur | 4 | ▏ | #606 <a href="https://github.com/asgharmalik37">&#64;asgharmalik37</a> |
 | Gujranwala | 3 | ▏ | #28 <a href="https://github.com/genabdulrehman">&#64;genabdulrehman</a> |
 

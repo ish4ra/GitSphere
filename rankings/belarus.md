@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 615</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitTemplates"><b>Nice3point/RevitTemplates</b></a><br><sub>Project templates for Revit add-ins</sub></td>
-<td align="right"><b>468</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">67</td>
 <td>C#</td>
 </tr>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><img src="https://github.com/webix-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webix-hub/webix"><b>webix-hub/webix</b></a><br><sub>Stable releases of Webix UI - JavaScript library for building mobile and desktop web apps</sub></td>
 <td align="right"><b>458</b></td>
-<td align="right">83</td>
+<td align="right">82</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/reVCDOS"><b>Lolendor/reVCDOS</b></a><br><sub>Web-based port of GTA: Vice City running in browser via WebAssembly.</sub></td>
-<td align="right"><b>433</b></td>
+<td align="right"><b>434</b></td>
 <td align="right">202</td>
 <td>Python</td>
 </tr>

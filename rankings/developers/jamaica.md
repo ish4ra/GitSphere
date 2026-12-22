@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 499</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -931,10 +931,10 @@
 | 289 | [Jovane Smith](https://github.com/chippy1kid) <sub>&#64;chippy1kid</sub> | **5** | 5 | <sub>Westmoreland, Jamaica</sub> |
 | 290 | [Gilly](https://github.com/Kurpp) <sub>&#64;Kurpp</sub> | **5** | 5 | <sub>Jamaica</sub> |
 | 291 | [Jonathan Bryce](https://github.com/brycemacchaveli) <sub>&#64;brycemacchaveli</sub> | **5** | 4 | <sub>Kingston, Jamaica</sub> |
-| 292 | [Michael Pearson](https://github.com/Michael-117) <sub>&#64;Michael-117</sub> | **5** | 4 | <sub>Jamaica</sub> |
-| 293 | [Brittany Lee Stewart](https://github.com/brittanybstewart) <sub>&#64;brittanybstewart</sub> | **5** | 3 | <sub>Jamaica</sub> |
-| 294 | [dabwsnow](https://github.com/dabwsnow) <sub>&#64;dabwsnow</sub> | **5** | 2 | <sub>Jamaica</sub> |
-| 295 | [EduFocal](https://github.com/gordonswaby) <sub>&#64;gordonswaby</sub> | **5** | 2 | <sub>Kingston, Jamaica</sub> |
+| 292 | [EduFocal](https://github.com/gordonswaby) <sub>&#64;gordonswaby</sub> | **5** | 4 | <sub>Kingston, Jamaica</sub> |
+| 293 | [Michael Pearson](https://github.com/Michael-117) <sub>&#64;Michael-117</sub> | **5** | 4 | <sub>Jamaica</sub> |
+| 294 | [Brittany Lee Stewart](https://github.com/brittanybstewart) <sub>&#64;brittanybstewart</sub> | **5** | 3 | <sub>Jamaica</sub> |
+| 295 | [dabwsnow](https://github.com/dabwsnow) <sub>&#64;dabwsnow</sub> | **5** | 2 | <sub>Jamaica</sub> |
 | 296 | [Konstantin](https://github.com/makusudi) <sub>&#64;makusudi</sub> | **5** | 2 | <sub>Jamaica</sub> |
 | 297 | [Hal Thompson](https://github.com/hbtjm) <sub>&#64;hbtjm</sub> | **5** | 1 | <sub>Jamaica</sub> |
 | 298 | [Mathew Layne](https://github.com/Mathew-Layne) <sub>&#64;Mathew-Layne</sub> | **5** | 1 | <sub>Kinston, Jamaica</sub> |

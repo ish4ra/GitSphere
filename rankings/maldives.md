@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/mobile-app"><b>seerr-team/mobile-app</b></a><br><sub>The mobile app for Seerr - An open-source media request and discovery manager for Jellyfin, Plex, and Emby.</sub></td>
-<td align="right"><b>446</b></td>
+<td align="right"><b>448</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>

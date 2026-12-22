@@ -522,9 +522,9 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/Cmackeydev"><img src="https://avatars.githubusercontent.com/u/24835210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cmackeydev"><b>Mc</b></a><br><sub>&#64;Cmackeydev · 3 followers</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">67</td>
-<td align="right">4</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>

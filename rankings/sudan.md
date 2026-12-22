@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 483</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/wadgamaraldeen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-"><b>wadgamaraldeen/My-Hunting-Methodology-</b></a><br><sub>My Private Bug Hunting Methodology</sub></td>
-<td align="right"><b>457</b></td>
+<td align="right"><b>458</b></td>
 <td align="right">83</td>
 <td>—</td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/star4droid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/star4droid/Star2D"><b>star4droid/Star2D</b></a><br><sub>Game engine for android</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | PHP | 14 | ████████ | 236 | #5 <a href="https://github.com/the94air/laravel-ajax-crud">the94air/laravel-ajax-crud</a> |
 | Python | 13 | ███████▍ | 278 | #4 <a href="https://github.com/daemon-bixia/django-api-admin">daemon-bixia/django-api-admin</a> |
-| No language detected | 12 | ██████▉ | 669 | #1 <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-">wadgamaraldeen/My-Hunting-Methodology-</a> |
+| No language detected | 12 | ██████▉ | 670 | #1 <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-">wadgamaraldeen/My-Hunting-Methodology-</a> |
 | JavaScript | 12 | ██████▉ | 217 | #13 <a href="https://github.com/HussamAdil/Ayat">HussamAdil/Ayat</a> |
 | Go | 10 | █████▊ | 496 | #3 <a href="https://github.com/harranali/authority">harranali/authority</a> |
 | TypeScript | 7 | ████ | 57 | #32 <a href="https://github.com/oovaa/bro">oovaa/bro</a> |

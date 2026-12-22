@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 865</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 872</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -347,15 +347,15 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/asanchezyali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asanchezyali/talking-avatar-with-ai"><b>asanchezyali/talking-avatar-with-ai</b></a><br><sub>This project is a digital human that can talk and listen to you. It uses OpenAI&#39;s GPT to generate responses, OpenAI&#39;s W…</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>479</b></td>
 <td align="right">113</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/JuanSeBestia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JuanSeBestia/react-native-wifi-reborn"><b>JuanSeBestia/react-native-wifi-reborn</b></a><br><sub>A react-native implementation for viewing and connecting to Wifi networks on Android and iOS devices.</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">143</td>
+<td align="right"><b>465</b></td>
+<td align="right">144</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/DragonJAR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DragonJAR/Android-Pentesting-Skill"><b>DragonJAR/Android-Pentesting-Skill</b></a><br><sub>Skill de Pentesting para Android</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>448</b></td>
 <td align="right">69</td>
 <td>JavaScript</td>
 </tr>
@@ -389,14 +389,14 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/sld-columbia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sld-columbia/esp"><b>sld-columbia/esp</b></a><br><sub>Embedded Scalable Platforms: Heterogeneous SoC architecture and IP integration made easy</sub></td>
-<td align="right"><b>442</b></td>
+<td align="right"><b>443</b></td>
 <td align="right">148</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/shontauro-zz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shontauro-zz/android-pulltorefresh-and-loadmore"><b>shontauro-zz/android-pulltorefresh-and-loadmore</b></a><br><sub>android custom listview,with interaction pattern load more and pull to refresh to load data dinamically</sub></td>
-<td align="right"><b>439</b></td>
+<td align="right"><b>438</b></td>
 <td align="right">187</td>
 <td>Java</td>
 </tr>

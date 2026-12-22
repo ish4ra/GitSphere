@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 674</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,29 +423,29 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/nicegram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicegram/Nicegram-Android"><b>nicegram/Nicegram-Android</b></a><br><sub>Nicegram for Android — an independent Telegram client with Nicegram-specific integrations.</sub></td>
+<td align="right"><b>455</b></td>
+<td align="right">95</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/justasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justasm/DragLinearLayout"><b>justasm/DragLinearLayout</b></a><br><sub>Android LinearLayout with drag and drop to reorder.</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">118</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/wialon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wialon/gmqtt"><b>wialon/gmqtt</b></a><br><sub>Python MQTT v5.0 async client</sub></td>
 <td align="right"><b>453</b></td>
 <td align="right">57</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">60</td>
-<td><img src="https://github.com/nicegram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicegram/Nicegram-Android"><b>nicegram/Nicegram-Android</b></a><br><sub>Nicegram for Android — an independent Telegram client with Nicegram-specific integrations.</sub></td>
-<td align="right"><b>452</b></td>
-<td align="right">95</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ramojus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramojus/mellifluous.nvim"><b>ramojus/mellifluous.nvim</b></a><br><sub>Pleasant and productive colorscheme for Neovim</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>453</b></td>
 <td align="right">16</td>
 <td>Lua</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 603</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Toni-d-e-v.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Toni-d-e-v/Aurora-Icloud-bypass"><b>Toni-d-e-v/Aurora-Icloud-bypass</b></a><br><sub>Free set of tools and scripts for unlocking older IOS devices using checkra1n and python</sub></td>
-<td align="right"><b>488</b></td>
+<td align="right"><b>489</b></td>
 <td align="right">141</td>
 <td>PHP</td>
 </tr>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/amerhukic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amerhukic/AHDownloadButton"><b>amerhukic/AHDownloadButton</b></a><br><sub>Customizable download button with progress and transition animations. It is based on Apple&#39;s App Store download button.</sub></td>
 <td align="right"><b>487</b></td>
-<td align="right">56</td>
+<td align="right">55</td>
 <td>Swift</td>
 </tr>
 <tr>

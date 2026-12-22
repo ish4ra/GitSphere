@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 770</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 774</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1050,7 +1050,7 @@
 | 408 | [JVLsoft LLC](https://github.com/JVLsoft) <sub>&#64;JVLsoft</sub> | **8** | 0 | <sub>Holguín, Cuba</sub> |
 | 409 | [Pablo Enmanuel Ramos Bermúdez](https://github.com/PabloEnmanuelRamos) <sub>&#64;PabloEnmanuelRamos</sub> | **8** | 0 | <sub>La Habana</sub> |
 | 410 | [RëXol](https://github.com/jorge990125) <sub>&#64;jorge990125</sub> | **7** | 116 | <sub>Holguín - Cuba</sub> |
-| 411 | [Anonimo93](https://github.com/Anonimo93) <sub>&#64;Anonimo93</sub> | **7** | 52 | <sub>Cuba</sub> |
+| 411 | [Anonimo93](https://github.com/Anonimo93) <sub>&#64;Anonimo93</sub> | **7** | 53 | <sub>Cuba</sub> |
 | 412 | [Angel Labrada Massó](https://github.com/angelitolm) <sub>&#64;angelitolm</sub> | **7** | 46 | <sub>Cuba</sub> |
 | 413 | [Danny Paula Gómez](https://github.com/danny920825) <sub>&#64;danny920825</sub> | **7** | 41 | <sub>Cuba</sub> |
 | 414 | [raul-azahares](https://github.com/Raul-Azahares) <sub>&#64;Raul-Azahares</sub> | **7** | 33 | <sub>Cuba</sub> |

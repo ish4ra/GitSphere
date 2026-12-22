@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 833</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,23 +74,23 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/NgamiBaruch"><img src="https://avatars.githubusercontent.com/u/150728460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NgamiBaruch"><b>NgamiBaruch</b></a><br><sub>&#64;NgamiBaruch</sub></td>
-<td align="right"><b>364</b></td>
+<td align="right"><b>363</b></td>
 <td align="right">24</td>
 <td><sub>Douala Cameroun</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice</sub></td>
-<td align="right"><b>354</b></td>
-<td align="right">78</td>
-<td><sub>Yaoundé, CM</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><img src="https://avatars.githubusercontent.com/u/180976800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkwenti-Severian-Ndongtsop"><b>&#64;Nkwenti &#64;Severian</b></a><br><sub>&#64;Nkwenti-Severian-Ndongtsop</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">64</td>
 <td><sub>Cameroon, Bangangte</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/sangafabrice"><img src="https://avatars.githubusercontent.com/u/69244030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangafabrice"><b>Fabrice Sanga</b></a><br><sub>&#64;sangafabrice</sub></td>
+<td align="right"><b>352</b></td>
+<td align="right">78</td>
+<td><sub>Yaoundé, CM</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1669,7 +1669,7 @@
 | Douala | 131 | ████████ | #22 <a href="https://github.com/yunweneric">&#64;yunweneric</a> |
 | Buea | 82 | █████ | #12 <a href="https://github.com/wisdom2608">&#64;wisdom2608</a> |
 | Yaounde | 80 | ████▉ | #32 <a href="https://github.com/ken-morel">&#64;ken-morel</a> |
-| Yaoundé | 54 | ███▎ | #9 <a href="https://github.com/sangafabrice">&#64;sangafabrice</a> |
+| Yaoundé | 54 | ███▎ | #10 <a href="https://github.com/sangafabrice">&#64;sangafabrice</a> |
 | Cameroun | 46 | ██▊ | #70 <a href="https://github.com/ivan-14-dev">&#64;ivan-14-dev</a> |
 | Bamenda | 32 | ██ | #11 <a href="https://github.com/donaldte">&#64;donaldte</a> |
 | Yaounde Cameroon | 16 | █ | #24 <a href="https://github.com/Clovremix">&#64;Clovremix</a> |

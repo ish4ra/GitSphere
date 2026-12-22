@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 494</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 499</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,23 +206,23 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><img src="https://github.com/zirconium-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zirconium-dev/zirconium"><b>zirconium-dev/zirconium</b></a><br><sub>Opinionated Niri bootc image</sub></td>
+<td align="right"><b>464</b></td>
+<td align="right">51</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/Alle"><b>bestruirui/Alle</b></a><br><sub>AI Powered Email Aggregation Client &#124; AI识别的邮件聚合客户端</sub></td>
 <td align="right"><b>462</b></td>
 <td align="right">156</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
-<td><img src="https://github.com/zirconium-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zirconium-dev/zirconium"><b>zirconium-dev/zirconium</b></a><br><sub>Opinionated Niri bootc image</sub></td>
-<td align="right"><b>461</b></td>
-<td align="right">51</td>
-<td>Shell</td>
-</tr>
-<tr>
 <td align="right">29</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/containers"><b>home-operations/containers</b></a><br><sub>Community project for building application containers</sub></td>
-<td align="right"><b>449</b></td>
-<td align="right">57</td>
+<td align="right"><b>450</b></td>
+<td align="right">56</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | C | 6 | ███▊ | 3.7k | #9 <a href="https://github.com/MarlinFirmware/Configurations">MarlinFirmware/Configurations</a> |
 | Java | 5 | ███▏ | 1.7k | #14 <a href="https://github.com/sedmelluq/lavaplayer">sedmelluq/lavaplayer</a> |
 | Just | 4 | ██▌ | 11k | #3 <a href="https://github.com/ublue-os/bazzite">ublue-os/bazzite</a> |
-| Dockerfile | 4 | ██▌ | 973 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
+| Dockerfile | 4 | ██▌ | 974 | #29 <a href="https://github.com/home-operations/containers">home-operations/containers</a> |
 | Rust | 3 | █▉ | 6.4k | #5 <a href="https://github.com/rustformers/llm">rustformers/llm</a> |
 | Ruby | 3 | █▉ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |

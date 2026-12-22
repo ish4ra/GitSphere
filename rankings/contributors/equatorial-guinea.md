@@ -197,15 +197,6 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/anicetondong"><img src="https://avatars.githubusercontent.com/u/213324910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anicetondong"><b>Aniceto Ndong NKOGO NNEGUE</b></a><br><sub>&#64;anicetondong · 0 followers</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/Safary-Blood"><img src="https://avatars.githubusercontent.com/u/150843923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Safary-Blood"><b>Jose Maximiliano Nzang SIMA NKENE</b></a><br><sub>&#64;Safary-Blood · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -214,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/kayring"><img src="https://avatars.githubusercontent.com/u/259879896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayring"><b>Gabriel Nfumi (Kayrin)</b></a><br><sub>&#64;kayring · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
@@ -223,10 +214,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/alterte"><img src="https://avatars.githubusercontent.com/u/217191457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alterte"><b>Jose Alejandro Nuñez Andeme</b></a><br><sub>&#64;alterte · 0 followers</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/anicetondong"><img src="https://avatars.githubusercontent.com/u/213324910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anicetondong"><b>Aniceto Ndong NKOGO NNEGUE</b></a><br><sub>&#64;anicetondong · 0 followers</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

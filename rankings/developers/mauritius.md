@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -967,7 +967,7 @@
 | 325 | [SBM&#95;MANIVANNAN](https://github.com/manivannan19121997) <sub>&#64;manivannan19121997</sub> | **5** | 0 | <sub>MAURITIUS</sub> |
 | 326 | [thiery louison](https://github.com/thieryl) <sub>&#64;thieryl</sub> | **4** | 155 | <sub>Mauritius</sub> |
 | 327 | [peacengell](https://github.com/peacengell) <sub>&#64;peacengell</sub> | **4** | 137 | <sub>Mauritius</sub> |
-| 328 | [Johan Dahlborg](https://github.com/jdahlborg) <sub>&#64;jdahlborg</sub> | **4** | 64 | <sub>Grand Baie, Mauritius</sub> |
+| 328 | [Johan Dahlborg](https://github.com/jdahlborg) <sub>&#64;jdahlborg</sub> | **4** | 63 | <sub>Grand Baie, Mauritius</sub> |
 | 329 | [Yusuf Emritte](https://github.com/ysfemritte) <sub>&#64;ysfemritte</sub> | **4** | 45 | <sub>Mauritius</sub> |
 | 330 | [Rishi](https://github.com/RishiRajGujadhur) <sub>&#64;RishiRajGujadhur</sub> | **4** | 43 | <sub>Mauritius</sub> |
 | 331 | [Lakubu Mayanda David](https://github.com/lakubuDavid) <sub>&#64;lakubuDavid</sub> | **4** | 40 | <sub>Mauritius</sub> |

@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sergiorodenas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiorodenas/stream-parser"><b>sergiorodenas/stream-parser</b></a><br><sub>⚡ PHP7 / Laravel Multi-format Streaming Parser</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">47</td>
 <td>PHP</td>
 </tr>

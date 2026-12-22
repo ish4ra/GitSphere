@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;692 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;693 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
 
 </div>
 
@@ -479,241 +479,241 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/OY-fo"><img src="https://avatars.githubusercontent.com/u/197067192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OY-fo"><b>J&#64;n</b></a><br><sub>&#64;OY-fo</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td><sub>Tórshavn</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/sigurd88"><img src="https://avatars.githubusercontent.com/u/26611354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sigurd88"><b>Sigurd Christiansen</b></a><br><sub>&#64;sigurd88</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/epicmoneystaff"><img src="https://avatars.githubusercontent.com/u/46501031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/epicmoneystaff"><b>epicmoneystaff</b></a><br><sub>&#64;epicmoneystaff</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/hallareinert"><img src="https://avatars.githubusercontent.com/u/80781037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hallareinert"><b>Halla W. Reinert</b></a><br><sub>&#64;hallareinert</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Tórshavn, Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/rhizashell"><img src="https://avatars.githubusercontent.com/u/6765838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhizashell"><b>rhizashell</b></a><br><sub>&#64;rhizashell</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>The Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/HansK-ETV"><img src="https://avatars.githubusercontent.com/u/121866367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HansK-ETV"><b>Hans Kristian Eyðunsson Hansen</b></a><br><sub>&#64;HansK-ETV</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/hedinabrahamsen"><img src="https://avatars.githubusercontent.com/u/46778074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hedinabrahamsen"><b>Heðin Abrahamsen</b></a><br><sub>&#64;hedinabrahamsen</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Føroyar</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/jogvana"><img src="https://avatars.githubusercontent.com/u/6192832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jogvana"><b>Jógvan Andersen</b></a><br><sub>&#64;jogvana</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/LouyAlsameh"><img src="https://avatars.githubusercontent.com/u/108477589?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LouyAlsameh"><b>Louy Alsameh</b></a><br><sub>&#64;LouyAlsameh</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Tórshavn</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/TheRealZekre"><img src="https://avatars.githubusercontent.com/u/84916547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheRealZekre"><b>Signar Rasmussen</b></a><br><sub>&#64;TheRealZekre</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">15</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/odinellefsen"><img src="https://avatars.githubusercontent.com/u/49004766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odinellefsen"><b>odinellefsen</b></a><br><sub>&#64;odinellefsen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Vestara Bryggja 15, Tórshavn, Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/softsock"><img src="https://avatars.githubusercontent.com/u/296958267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/softsock"><b>liac</b></a><br><sub>&#64;softsock</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/salomonvjoensen"><img src="https://avatars.githubusercontent.com/u/112072323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salomonvjoensen"><b>Salomon Vágadal Joensen</b></a><br><sub>&#64;salomonvjoensen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>Tórshavn</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/avn1694"><img src="https://avatars.githubusercontent.com/u/21276344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avn1694"><b>Andreas</b></a><br><sub>&#64;avn1694</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/lsv3255-creator"><img src="https://avatars.githubusercontent.com/u/327406878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lsv3255-creator"><b>licode</b></a><br><sub>&#64;lsv3255-creator</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Tórshavn, Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/avjacobsen"><img src="https://avatars.githubusercontent.com/u/51018443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avjacobsen"><b>Asbjørn Vang Jacobsen</b></a><br><sub>&#64;avjacobsen</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/HemmingAskodan"><img src="https://avatars.githubusercontent.com/u/54403677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HemmingAskodan"><b>Hemming</b></a><br><sub>&#64;HemmingAskodan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/outcastergetto"><img src="https://avatars.githubusercontent.com/u/182519017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/outcastergetto"><b>outcastergetto</b></a><br><sub>&#64;outcastergetto</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Faeröer (FO)</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/ermingcollins"><img src="https://avatars.githubusercontent.com/u/183438412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ermingcollins"><b>ermingcollins</b></a><br><sub>&#64;ermingcollins</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Faroe Islands (FO)</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/wentzlau"><img src="https://avatars.githubusercontent.com/u/57913070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wentzlau"><b>Tim Wentzlau</b></a><br><sub>&#64;wentzlau</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Trongisvágur, Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/daddyatlanticking"><img src="https://avatars.githubusercontent.com/u/181549012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daddyatlanticking"><b>daddyatlanticking</b></a><br><sub>&#64;daddyatlanticking</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Faeröer (FO)</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/dangjogvara"><img src="https://avatars.githubusercontent.com/u/8974718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dangjogvara"><b>Dan Poulsen</b></a><br><sub>&#64;dangjogvara</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/heinesen83"><img src="https://avatars.githubusercontent.com/u/60207625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinesen83"><b>Símun Heinesen</b></a><br><sub>&#64;heinesen83</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Tórshavn</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/HelpfulFriend"><img src="https://avatars.githubusercontent.com/u/49513832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HelpfulFriend"><b>Helpful Friend</b></a><br><sub>&#64;HelpfulFriend</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Faroe islands</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/raccoonio"><img src="https://avatars.githubusercontent.com/u/196249315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raccoonio"><b>tanuko</b></a><br><sub>&#64;raccoonio</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/silasgaard"><img src="https://avatars.githubusercontent.com/u/240328703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silasgaard"><b>Silas Gaard</b></a><br><sub>&#64;silasgaard</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/UnholyExorcist95"><img src="https://avatars.githubusercontent.com/u/143071820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UnholyExorcist95"><b>Unholy Exorcist</b></a><br><sub>&#64;UnholyExorcist95</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Faroe islands</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Viggz"><img src="https://avatars.githubusercontent.com/u/11974397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Viggz"><b>Virgar Poulsen</b></a><br><sub>&#64;Viggz</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Faroe islands</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/brobber8"><img src="https://avatars.githubusercontent.com/u/5664057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brobber8"><b>Martin Dam</b></a><br><sub>&#64;brobber8</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/hannesgislason"><img src="https://avatars.githubusercontent.com/u/37299994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hannesgislason"><b>Hannes Gislason</b></a><br><sub>&#64;hannesgislason</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/HaraldKal"><img src="https://avatars.githubusercontent.com/u/84625283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HaraldKal"><b>Harald í Kálvalíð</b></a><br><sub>&#64;HaraldKal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/jakupih"><img src="https://avatars.githubusercontent.com/u/19333337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakupih"><b>Jákup I. Hansen</b></a><br><sub>&#64;jakupih</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/magnuskjaerbo"><img src="https://avatars.githubusercontent.com/u/75674524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/magnuskjaerbo"><b>Magnus Kjærbo</b></a><br><sub>&#64;magnuskjaerbo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Tórshavn</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/martinsirko"><img src="https://avatars.githubusercontent.com/u/15832401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinsirko"><b>Martin Sirkovsky</b></a><br><sub>&#64;martinsirko</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/OY-fo"><img src="https://avatars.githubusercontent.com/u/197067192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OY-fo"><b>J&#64;n</b></a><br><sub>&#64;OY-fo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Tórshavn</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>

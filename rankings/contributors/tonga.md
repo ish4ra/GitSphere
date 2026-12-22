@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/joaquimaugusto2008"><img src="https://avatars.githubusercontent.com/u/238707471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joaquimaugusto2008"><b>JP</b></a><br><sub>&#64;joaquimaugusto2008 · 1 followers</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">47</td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">122</td>
 </tr>
@@ -379,8 +379,8 @@
 | 🥇 | [Sione Folaumoetu&#39;i Likiliki](https://github.com/JonLiki) <sub>&#64;JonLiki</sub> | **13** | #6 |
 | 🥈 | [Heber Holanda](https://github.com/heberholanda) <sub>&#64;heberholanda</sub> | **8** | #2 |
 | 🥉 | [Sione Taumoepeau](https://github.com/staumoepeau) <sub>&#64;staumoepeau</sub> | **8** | #7 |
-| 4 | [Rafael](https://github.com/rafacamppos) <sub>&#64;rafacamppos</sub> | **4** | #10 |
-| 5 | [JP](https://github.com/joaquimaugusto2008) <sub>&#64;joaquimaugusto2008</sub> | **3** | #3 |
+| 4 | [JP](https://github.com/joaquimaugusto2008) <sub>&#64;joaquimaugusto2008</sub> | **4** | #3 |
+| 5 | [Rafael](https://github.com/rafacamppos) <sub>&#64;rafacamppos</sub> | **4** | #10 |
 | 6 | [Ronova](https://github.com/ronova-nexus) <sub>&#64;ronova-nexus</sub> | **2** | #17 |
 | 7 | [Gigadigito](https://github.com/gigadigito) <sub>&#64;gigadigito</sub> | **1** | #1 |
 | 8 | [hermesacjunior](https://github.com/hermesacjunior) <sub>&#64;hermesacjunior</sub> | **1** | #8 |

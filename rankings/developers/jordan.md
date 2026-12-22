@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -734,11 +734,11 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Qusay Al Amarat](https://github.com/Qusay114) <sub>&#64;Qusay114</sub> | **61** | 52 | <sub>Jordan</sub> |
 | 102 | [Bana Tawalbeh](https://github.com/rknastenka) <sub>&#64;rknastenka</sub> | **61** | 21 | <sub>Amman, Jordan</sub> |
-| 103 | [Yahia Qous](https://github.com/yahiaqous) <sub>&#64;yahiaqous</sub> | **60** | 51 | <sub>Amman - Jordan</sub> |
-| 104 | [Abdulhakim Zatar](https://github.com/AbdulhakimZatar) <sub>&#64;AbdulhakimZatar</sub> | **60** | 48 | <sub>Jordan</sub> |
-| 105 | [Mohammad AlHindi](https://github.com/mohammadalhindi1) <sub>&#64;mohammadalhindi1</sub> | **60** | 23 | <sub>Amman, Jordan</sub> |
-| 106 | [Mohammad ALi Emran](https://github.com/maemran) <sub>&#64;maemran</sub> | **60** | 16 | <sub>Jordan</sub> |
-| 107 | [Haitham Assoli](https://github.com/haithamassoli) <sub>&#64;haithamassoli</sub> | **59** | 159 | <sub>Amman, Jordan</sub> |
+| 103 | [Haitham Assoli](https://github.com/haithamassoli) <sub>&#64;haithamassoli</sub> | **60** | 159 | <sub>Amman, Jordan</sub> |
+| 104 | [Yahia Qous](https://github.com/yahiaqous) <sub>&#64;yahiaqous</sub> | **60** | 51 | <sub>Amman - Jordan</sub> |
+| 105 | [Abdulhakim Zatar](https://github.com/AbdulhakimZatar) <sub>&#64;AbdulhakimZatar</sub> | **60** | 48 | <sub>Jordan</sub> |
+| 106 | [Mohammad AlHindi](https://github.com/mohammadalhindi1) <sub>&#64;mohammadalhindi1</sub> | **60** | 23 | <sub>Amman, Jordan</sub> |
+| 107 | [Mohammad ALi Emran](https://github.com/maemran) <sub>&#64;maemran</sub> | **60** | 16 | <sub>Jordan</sub> |
 | 108 | [nesreensada](https://github.com/nesreensada) <sub>&#64;nesreensada</sub> | **59** | 67 | <sub>Jordan</sub> |
 | 109 | [Mohammad Alsallal](https://github.com/mohasallal) <sub>&#64;mohasallal</sub> | **59** | 44 | <sub>Jordan , Amman</sub> |
 | 110 | [Ahmad K. Bawaneh](https://github.com/vegegoku) <sub>&#64;vegegoku</sub> | **58** | 97 | <sub>Amman-Jordan</sub> |
@@ -861,16 +861,16 @@
 | 227 | [Ibrahim Rahhal](https://github.com/Ibrahimrahhal) <sub>&#64;Ibrahimrahhal</sub> | **34** | 127 | <sub>Jordan,Amman</sub> |
 | 228 | [Ahmad Jubran](https://github.com/ahmadjubran) <sub>&#64;ahmadjubran</sub> | **34** | 48 | <sub>Amman-Jordan</sub> |
 | 229 | [Afnan SD](https://github.com/afnandamra) <sub>&#64;afnandamra</sub> | **34** | 36 | <sub>Amman, Jordan</sub> |
-| 230 | [Nizar Masadeh](https://github.com/NizarMasadeh) <sub>&#64;NizarMasadeh</sub> | **34** | 30 | <sub>Amman, Jordan</sub> |
-| 231 | [Mahmoud Al-Esawi](https://github.com/MahmoudEsawi) <sub>&#64;MahmoudEsawi</sub> | **34** | 21 | <sub>Amman\Jordan</sub> |
-| 232 | [maen al-khraisha](https://github.com/maen-al-khraisha) <sub>&#64;maen-al-khraisha</sub> | **33** | 76 | <sub>Jordan</sub> |
-| 233 | [Tasnim Wheebi](https://github.com/Tasnimwheebi) <sub>&#64;Tasnimwheebi</sub> | **33** | 45 | <sub>Amman - Jordan</sub> |
-| 234 | [Firass Ziedan](https://github.com/firassziedan) <sub>&#64;firassziedan</sub> | **33** | 36 | <sub>Jordan</sub> |
-| 235 | [rowaidsayyed](https://github.com/rowaidsayyed) <sub>&#64;rowaidsayyed</sub> | **33** | 29 | <sub>Amman,Jordan</sub> |
-| 236 | [Zaid Alshibi](https://github.com/zaidalshibi) <sub>&#64;zaidalshibi</sub> | **33** | 27 | <sub>Jordan</sub> |
-| 237 | [Yazan Shannak](https://github.com/YazanShannak) <sub>&#64;YazanShannak</sub> | **33** | 13 | <sub>Amman, Jordan</sub> |
-| 238 | [Khalid Alabdullah](https://github.com/khalidalabdullah) <sub>&#64;khalidalabdullah</sub> | **33** | 8 | <sub>Amman, Jordan</sub> |
-| 239 | [DinaSami](https://github.com/DinaSami) <sub>&#64;DinaSami</sub> | **32** | 50 | <sub>Jordan , Amman</sub> |
+| 230 | [Mahmoud Al-Esawi](https://github.com/MahmoudEsawi) <sub>&#64;MahmoudEsawi</sub> | **34** | 21 | <sub>Amman\Jordan</sub> |
+| 231 | [maen al-khraisha](https://github.com/maen-al-khraisha) <sub>&#64;maen-al-khraisha</sub> | **33** | 76 | <sub>Jordan</sub> |
+| 232 | [Tasnim Wheebi](https://github.com/Tasnimwheebi) <sub>&#64;Tasnimwheebi</sub> | **33** | 45 | <sub>Amman - Jordan</sub> |
+| 233 | [Firass Ziedan](https://github.com/firassziedan) <sub>&#64;firassziedan</sub> | **33** | 36 | <sub>Jordan</sub> |
+| 234 | [rowaidsayyed](https://github.com/rowaidsayyed) <sub>&#64;rowaidsayyed</sub> | **33** | 29 | <sub>Amman,Jordan</sub> |
+| 235 | [Zaid Alshibi](https://github.com/zaidalshibi) <sub>&#64;zaidalshibi</sub> | **33** | 27 | <sub>Jordan</sub> |
+| 236 | [Yazan Shannak](https://github.com/YazanShannak) <sub>&#64;YazanShannak</sub> | **33** | 13 | <sub>Amman, Jordan</sub> |
+| 237 | [Khalid Alabdullah](https://github.com/khalidalabdullah) <sub>&#64;khalidalabdullah</sub> | **33** | 8 | <sub>Amman, Jordan</sub> |
+| 238 | [DinaSami](https://github.com/DinaSami) <sub>&#64;DinaSami</sub> | **32** | 50 | <sub>Jordan , Amman</sub> |
+| 239 | [Nizar Masadeh](https://github.com/NizarMasadeh) <sub>&#64;NizarMasadeh</sub> | **32** | 30 | <sub>Amman, Jordan</sub> |
 | 240 | [Mohammad-Aljafary](https://github.com/Mohammad-Aljafary) <sub>&#64;Mohammad-Aljafary</sub> | **32** | 23 | <sub>Amman, Jordan</sub> |
 | 241 | [Mohammad Fasha](https://github.com/msfasha) <sub>&#64;msfasha</sub> | **32** | 18 | <sub>Amman - Jordan</sub> |
 | 242 | [Ahmad Taha](https://github.com/abosaiftaha) <sub>&#64;abosaiftaha</sub> | **32** | 15 | <sub>Amman - Jordan</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,134 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,147 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
