@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 742</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 748</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,10 +493,10 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/irisakellia"><img src="https://avatars.githubusercontent.com/u/149322062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irisakellia"><b>kellia</b></a><br><sub>&#64;irisakellia</sub></td>
-<td align="right"><b>110</b></td>
-<td align="right">48</td>
-<td><sub>Nyabihu</sub></td>
+<td><a href="https://github.com/sangwa-marius"><img src="https://avatars.githubusercontent.com/u/228671810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangwa-marius"><b>Marius</b></a><br><sub>&#64;sangwa-marius</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">16</td>
+<td><sub>Gatsibo-Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -507,31 +507,31 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/irisakellia"><img src="https://avatars.githubusercontent.com/u/149322062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/irisakellia"><b>kellia</b></a><br><sub>&#64;irisakellia</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">48</td>
+<td><sub>Nyabihu</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/leandreAlly"><img src="https://avatars.githubusercontent.com/u/78492995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leandreAlly"><b>LEANDRE ALLY</b></a><br><sub>&#64;leandreAlly</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">81</td>
 <td><sub>Rwanda,Kigali</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/mwafrika"><img src="https://avatars.githubusercontent.com/u/25848053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwafrika"><b>MWAFRIKA MUFUNGIZI</b></a><br><sub>&#64;mwafrika</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">115</td>
 <td><sub>Rwanda, Kigali city</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/KWIZERA-CALEB"><img src="https://avatars.githubusercontent.com/u/146452204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KWIZERA-CALEB"><b>KWIZERA-CALEB</b></a><br><sub>&#64;KWIZERA-CALEB</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">64</td>
 <td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><a href="https://github.com/sangwa-marius"><img src="https://avatars.githubusercontent.com/u/228671810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sangwa-marius"><b>Marius</b></a><br><sub>&#64;sangwa-marius</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">16</td>
-<td><sub>Gatsibo-Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1674,7 +1674,7 @@
 | Rwanda - Kigali | 7 | ▏ | #75 <a href="https://github.com/Remy1010">&#64;Remy1010</a> |
 | Kigali- Rwanda | 7 | ▏ | #189 <a href="https://github.com/Best-Verie">&#64;Best-Verie</a> |
 | Rwanda-Kigali | 6 | ▏ | #16 <a href="https://github.com/Goal651">&#64;Goal651</a> |
-| Nyabihu | 6 | ▏ | #68 <a href="https://github.com/irisakellia">&#64;irisakellia</a> |
+| Nyabihu | 6 | ▏ | #70 <a href="https://github.com/irisakellia">&#64;irisakellia</a> |
 | Rwanda Kigali | 6 | ▏ | #145 <a href="https://github.com/ZLouisMiguel">&#64;ZLouisMiguel</a> |
 | Gisenyi | 4 | ▏ | #639 <a href="https://github.com/jodrack07">&#64;jodrack07</a> |
 | Muhanga | 3 | ▏ | #316 <a href="https://github.com/UNYUZIMFURA">&#64;UNYUZIMFURA</a> |

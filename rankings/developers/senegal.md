@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 664</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/tobianakondra"><img src="https://avatars.githubusercontent.com/u/226085793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobianakondra"><b>Richard D.</b></a><br><sub>&#64;tobianakondra</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">26</td>
+<td><sub>Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/xarala221"><img src="https://avatars.githubusercontent.com/u/28984071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xarala221"><b>Ousseynou Diop</b></a><br><sub>&#64;xarala221</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">177</td>
 <td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/tobianakondra"><img src="https://avatars.githubusercontent.com/u/226085793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobianakondra"><b>Richard D.</b></a><br><sub>&#64;tobianakondra</sub></td>
-<td align="right"><b>107</b></td>
-<td align="right">25</td>
-<td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">28</td>

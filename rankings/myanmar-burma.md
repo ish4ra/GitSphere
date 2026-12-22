@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 618</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 623</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,45 +325,45 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/sethuaung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sethuaung/ITIL_V4_Materials"><b>sethuaung/ITIL&#95;V4&#95;Materials</b></a><br><sub>ITIL Foundation is for anyone who needs to understand the key concepts of IT and digital service delivery, and who is i…</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">27</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/eimg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eimg/react-book"><b>eimg/react-book</b></a><br><sub>Source code for React book written by Ei Maung</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">25</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/GUI_UAC_bypassX"><b>sailay1996/GUI&#95;UAC&#95;bypassX</b></a><br><sub>gui uac bypass (netplwiz.exe)</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/sailay1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sailay1996/HiveOracle"><b>sailay1996/HiveOracle</b></a><br><sub>Raw NTFS volume oracle: locked-file read and offline SAM hashes without LSASS</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">9</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/trhura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trhura/clojure-term-colors"><b>trhura/clojure-term-colors</b></a><br><sub>clojure ASCII color formatting for terminal output</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">7</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/thixpin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thixpin/agentic-basic"><b>thixpin/agentic-basic</b></a><br><sub>AGENTIC CODING Basic for Junior Developers</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">6</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/sethuaung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sethuaung/ITIL_V4_Materials"><b>sethuaung/ITIL&#95;V4&#95;Materials</b></a><br><sub>ITIL Foundation is for anyone who needs to understand the key concepts of IT and digital service delivery, and who is i…</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">27</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -748,8 +748,8 @@
 | Jupyter Notebook | 2 | ▉ | 107 | #54 <a href="https://github.com/Wathon/data_engineering_with_python-track-datacamp">Wathon/data&#95;engineering&#95;with&#95;python-tra…</a> |
 | Go | 1 | ▌ | 902 | #2 <a href="https://github.com/netgoat-xyz/netgoat">netgoat-xyz/netgoat</a> |
 | VBScript | 1 | ▌ | 604 | #5 <a href="https://github.com/sailay1996/awesome_windows_logical_bugs">sailay1996/awesome&#95;windows&#95;logical&#95;bugs</a> |
-| Clojure | 1 | ▌ | 65 | #47 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
-| Swift | 1 | ▌ | 64 | #49 <a href="https://github.com/sethuaung/ITIL_V4_Materials">sethuaung/ITIL&#95;V4&#95;Materials</a> |
+| Swift | 1 | ▌ | 66 | #44 <a href="https://github.com/sethuaung/ITIL_V4_Materials">sethuaung/ITIL&#95;V4&#95;Materials</a> |
+| Clojure | 1 | ▌ | 65 | #48 <a href="https://github.com/trhura/clojure-term-colors">trhura/clojure-term-colors</a> |
 | CSS | 1 | ▌ | 45 | #69 <a href="https://github.com/eimg/tinymvc">eimg/tinymvc</a> |
 | C# | 1 | ▌ | 41 | #73 <a href="https://github.com/sannlynnhtun-coding/DotNetTrainingBatch4">sannlynnhtun-coding/DotNetTrainingBatch4</a> |
 | Batchfile | 1 | ▌ | 38 | #79 <a href="https://github.com/sailay1996/SECOMN_EoP">sailay1996/SECOMN&#95;EoP</a> |

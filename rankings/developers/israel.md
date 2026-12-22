@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 786</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 795</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -861,7 +861,7 @@
 | 227 | [Naim A.](https://github.com/naim94a) <sub>&#64;naim94a</sub> | **115** | 16 | <sub>Israel</sub> |
 | 228 | [Antonio Zaitoun](https://github.com/Minitour) <sub>&#64;Minitour</sub> | **114** | 96 | <sub>Israel</sub> |
 | 229 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **112** | 169 | <sub>Israel</sub> |
-| 230 | [Arianna Method](https://github.com/ariannamethod) <sub>&#64;ariannamethod</sub> | **112** | 153 | <sub>Israel</sub> |
+| 230 | [Arianna Method](https://github.com/ariannamethod) <sub>&#64;ariannamethod</sub> | **112** | 154 | <sub>Israel</sub> |
 | 231 | [itay hubara](https://github.com/itayhubara) <sub>&#64;itayhubara</sub> | **112** | 46 | <sub>Israel</sub> |
 | 232 | [Oran Avraham](https://github.com/oranav) <sub>&#64;oranav</sub> | **112** | 24 | <sub>Israel</sub> |
 | 233 | [Samsonov Dima](https://github.com/sdima1357) <sub>&#64;sdima1357</sub> | **112** | 22 | <sub>Israel</sub> |
@@ -1311,7 +1311,7 @@
 | 661 | [Oz Tamir](https://github.com/OzTamir) <sub>&#64;OzTamir</sub> | **42** | 73 | <sub>Israel</sub> |
 | 662 | [Liran BG](https://github.com/liranbg) <sub>&#64;liranbg</sub> | **42** | 60 | <sub>Tel Aviv</sub> |
 | 663 | [Yotam Ofek](https://github.com/yotamofek) <sub>&#64;yotamofek</sub> | **42** | 56 | <sub>Israel</sub> |
-| 664 | [Amir Grozki](https://github.com/GeReV) <sub>&#64;GeReV</sub> | **42** | 52 | <sub>Tel Aviv, Israel</sub> |
+| 664 | [Amir Grozki](https://github.com/GeReV) <sub>&#64;GeReV</sub> | **42** | 54 | <sub>Tel Aviv, Israel</sub> |
 | 665 | [Yehuda](https://github.com/YehudaEi) <sub>&#64;YehudaEi</sub> | **42** | 41 | <sub>Israel</sub> |
 | 666 | [Omer Mor](https://github.com/OmerMor) <sub>&#64;OmerMor</sub> | **42** | 31 | <sub>Israel</sub> |
 | 667 | [Dan Levinson](https://github.com/MobiusM) <sub>&#64;MobiusM</sub> | **42** | 27 | <sub>Herzliya, Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,309 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,313 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

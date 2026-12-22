@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 648</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 654</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,101 +430,101 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/DaniDev-19"><img src="https://avatars.githubusercontent.com/u/167467455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaniDev-19"><b>Jesus Daniel Perdomo Ramirez</b></a><br><sub>&#64;DaniDev-19</sub></td>
+<td align="right"><b>94</b></td>
+<td align="right">41</td>
+<td><sub>Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/deimianvasquez"><img src="https://avatars.githubusercontent.com/u/45182016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deimianvasquez"><b>Deimian Vásquez</b></a><br><sub>&#64;deimianvasquez</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">5</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/araod14"><img src="https://avatars.githubusercontent.com/u/99058835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/araod14"><b>Daniel Arao</b></a><br><sub>&#64;araod14</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">67</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Pioxscorpio"><img src="https://avatars.githubusercontent.com/u/37488041?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pioxscorpio"><b>José Valerio</b></a><br><sub>&#64;Pioxscorpio</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">9</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/0x4171341"><img src="https://avatars.githubusercontent.com/u/3232654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x4171341"><b>0x4171341</b></a><br><sub>&#64;0x4171341</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">109</td>
 <td><sub>venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/ivanrlg"><img src="https://avatars.githubusercontent.com/u/21310111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanrlg"><b>Ivan Labrador</b></a><br><sub>&#64;ivanrlg</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">97</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/corderogerardo"><img src="https://avatars.githubusercontent.com/u/8060450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corderogerardo"><b>Gerardo Cordero</b></a><br><sub>&#64;corderogerardo</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">58</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Samueru-sama"><img src="https://avatars.githubusercontent.com/u/36420837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samueru-sama"><b>Samuel</b></a><br><sub>&#64;Samueru-sama</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">228</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/tommygonzaleza"><img src="https://avatars.githubusercontent.com/u/56565994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommygonzaleza"><b>Tomas Gonzalez</b></a><br><sub>&#64;tommygonzaleza</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">113</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/argenis97"><img src="https://avatars.githubusercontent.com/u/58302038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/argenis97"><b>Argenis Rodríguez</b></a><br><sub>&#64;argenis97</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">11</td>
 <td><sub>Portuguesa - Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/luisCartoGeo"><img src="https://avatars.githubusercontent.com/u/79421833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisCartoGeo"><b>luisCartoGeo</b></a><br><sub>&#64;luisCartoGeo</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">7</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Th3-822"><img src="https://avatars.githubusercontent.com/u/1194200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Th3-822"><b>Hedel Nasser</b></a><br><sub>&#64;Th3-822</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">9</td>
 <td><sub>Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/xombra"><img src="https://avatars.githubusercontent.com/u/5238066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xombra"><b>Hector A. Mantellini</b></a><br><sub>&#64;xombra</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">75</td>
 <td><sub>Valencia, Venezuela</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/edwinvrgs"><img src="https://avatars.githubusercontent.com/u/9091905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edwinvrgs"><b>Edwin Vargas</b></a><br><sub>&#64;edwinvrgs</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">45</td>
 <td><sub>Táchira, Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/DaniDev-19"><img src="https://avatars.githubusercontent.com/u/167467455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaniDev-19"><b>Jesus Daniel Perdomo Ramirez</b></a><br><sub>&#64;DaniDev-19</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">41</td>
-<td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -1678,7 +1678,7 @@
 | Zulia | 7 | ▍ | #174 <a href="https://github.com/leninnava">&#64;leninnava</a> |
 | Maracay | 6 | ▎ | #29 <a href="https://github.com/LuisAlejandro">&#64;LuisAlejandro</a> |
 | Merida | 4 | ▎ | #56 <a href="https://github.com/davidhdz">&#64;davidhdz</a> |
-| Táchira | 4 | ▎ | #71 <a href="https://github.com/edwinvrgs">&#64;edwinvrgs</a> |
+| Táchira | 4 | ▎ | #72 <a href="https://github.com/edwinvrgs">&#64;edwinvrgs</a> |
 | Nueva Esparta | 4 | ▎ | #112 <a href="https://github.com/iriojose">&#64;iriojose</a> |
 | Aragua | 4 | ▎ | #192 <a href="https://github.com/gabrielelpidio">&#64;gabrielelpidio</a> |
 

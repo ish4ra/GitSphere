@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 608</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 613</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -178,31 +178,31 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/xZAYEDx"><img src="https://avatars.githubusercontent.com/u/46198029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xZAYEDx"><b>ZAYED AL-GAWI</b></a><br><sub>&#64;xZAYEDx</sub></td>
+<td align="right"><b>109</b></td>
+<td align="right">19</td>
+<td><sub>Muscat,Oman</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/byteab"><img src="https://avatars.githubusercontent.com/u/46188784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/byteab"><b>Ehsan sarshar</b></a><br><sub>&#64;byteab</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">133</td>
 <td><sub>Muscat Oman</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/HosseinShabani"><img src="https://avatars.githubusercontent.com/u/30228861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HosseinShabani"><b>Hossein Shabani</b></a><br><sub>&#64;HosseinShabani</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">14</td>
 <td><sub>Oman</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/foxoman"><img src="https://avatars.githubusercontent.com/u/5356677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foxoman"><b>Sultan Al Isaiee</b></a><br><sub>&#64;foxoman</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">585</td>
 <td><sub>Oman</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/xZAYEDx"><img src="https://avatars.githubusercontent.com/u/46198029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xZAYEDx"><b>ZAYED AL-GAWI</b></a><br><sub>&#64;xZAYEDx</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">19</td>
-<td><sub>Muscat,Oman</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Muscat | 251 | ████████ | #3 <a href="https://github.com/pylover">&#64;pylover</a> |
 | Sultanate of Oman | 17 | ▌ | #6 <a href="https://github.com/salim3dd">&#64;salim3dd</a> |
-| Muscat Oman | 10 | ▍ | #23 <a href="https://github.com/byteab">&#64;byteab</a> |
+| Muscat Oman | 10 | ▍ | #24 <a href="https://github.com/byteab">&#64;byteab</a> |
 | Muscat - Oman | 10 | ▍ | #109 <a href="https://github.com/Raqiya-AlMoqbali">&#64;Raqiya-AlMoqbali</a> |
 | Oman Muscat | 8 | ▎ | #103 <a href="https://github.com/SultanMuqimi">&#64;SultanMuqimi</a> |
 | Sohar | 8 | ▎ | #148 <a href="https://github.com/Monther-Abu-Abedalla">&#64;Monther-Abu-Abedalla</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 718</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,10 +556,10 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/Peter-L-SVK"><img src="https://avatars.githubusercontent.com/u/64000980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peter-L-SVK"><b>Peter Leukanič</b></a><br><sub>&#64;Peter-L-SVK</sub></td>
+<td><a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChmaraX"><b>Adam Chmara</b></a><br><sub>&#64;ChmaraX</sub></td>
 <td align="right"><b>110</b></td>
-<td align="right">24</td>
-<td><sub>Košice, Slovakia</sub></td>
+<td align="right">31</td>
+<td><sub>Slovakia, Bratislava</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -570,10 +570,10 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/ChmaraX"><img src="https://avatars.githubusercontent.com/u/32128755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChmaraX"><b>Adam Chmara</b></a><br><sub>&#64;ChmaraX</sub></td>
+<td><a href="https://github.com/Peter-L-SVK"><img src="https://avatars.githubusercontent.com/u/64000980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Peter-L-SVK"><b>Peter Leukanič</b></a><br><sub>&#64;Peter-L-SVK</sub></td>
 <td align="right"><b>109</b></td>
-<td align="right">31</td>
-<td><sub>Slovakia, Bratislava</sub></td>
+<td align="right">24</td>
+<td><sub>Košice, Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
+| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/tomayac"><img src="https://avatars.githubusercontent.com/u/145676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomayac"><b>Thomas Steiner</b></a><br><sub>&#64;tomayac</sub></td>
-<td align="right"><b>2,041</b></td>
+<td align="right"><b>2,044</b></td>
 <td align="right">484</td>
 <td><sub>Barcelona, Spain</sub></td>
 </tr>
@@ -743,7 +743,7 @@
 | 109 | [Tim Perry](https://github.com/pimterry) <sub>&#64;pimterry</sub> | **791** | 242 | <sub>Barcelona, Spain</sub> |
 | 110 | [Jose Luis Blanco-Claraco](https://github.com/jlblancoc) <sub>&#64;jlblancoc</sub> | **791** | 72 | <sub>Almeria (Spain)</sub> |
 | 111 | [Ballwictb](https://github.com/Ballwictb) <sub>&#64;Ballwictb</sub> | **791** | 31 | <sub>Madrid, Spain</sub> |
-| 112 | [Matt Venn](https://github.com/mattvenn) <sub>&#64;mattvenn</sub> | **782** | 514 | <sub>Valencia, Spain</sub> |
+| 112 | [Matt Venn](https://github.com/mattvenn) <sub>&#64;mattvenn</sub> | **783** | 514 | <sub>Valencia, Spain</sub> |
 | 113 | [Konrad Iturbe](https://github.com/KonradIT) <sub>&#64;KonradIT</sub> | **777** | 80 | <sub>España</sub> |
 | 114 | [Juan Andrés Núñez](https://github.com/juanwmedia) <sub>&#64;juanwmedia</sub> | **777** | 47 | <sub>Spain</sub> |
 | 115 | [D3Ext](https://github.com/D3Ext) <sub>&#64;D3Ext</sub> | **777** | 17 | <sub>Spain</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,396 attributed developers are tracked; the cutoff is 126 followers.
+- Organizations are excluded. 2,410 attributed developers are tracked; the cutoff is 126 followers.
 - **Location discovery:** term 0 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

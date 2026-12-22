@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 895</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ducha-aiki"><img src="https://avatars.githubusercontent.com/u/4803565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ducha-aiki"><b>Dmytro Mishkin</b></a><br><sub>&#64;ducha-aiki</sub></td>
-<td align="right"><b>904</b></td>
+<td align="right"><b>905</b></td>
 <td align="right">166</td>
 <td><sub>Prague, Czechia</sub></td>
 </tr>
@@ -971,13 +971,13 @@
 | 329 | [Martin Mareš](https://github.com/gollux) <sub>&#64;gollux</sub> | **112** | 11 | <sub>Prague, Czech Republic</sub> |
 | 330 | [Valeh Asadli](https://github.com/valehasadli) <sub>&#64;valehasadli</sub> | **112** | 3 | <sub>Prague, Czech Republic</sub> |
 | 331 | [Chleba](https://github.com/Chleba) <sub>&#64;Chleba</sub> | **111** | 72 | <sub>Prague</sub> |
-| 332 | [Andrej Jurkin](https://github.com/AndrejJurkin) <sub>&#64;AndrejJurkin</sub> | **111** | 28 | <sub>Prague, Czech Republic</sub> |
-| 333 | [Alexey Ardov](https://github.com/ardov) <sub>&#64;ardov</sub> | **111** | 22 | <sub>Prague</sub> |
-| 334 | [Maxim Filatov](https://github.com/Bregor) <sub>&#64;Bregor</sub> | **111** | 14 | <sub>Czech Republic, Prague</sub> |
-| 335 | [helassmth](https://github.com/Helas1999) <sub>&#64;Helas1999</sub> | **111** | 14 | <sub>Brno. CZ</sub> |
-| 336 | [Sebastian](https://github.com/sebm253) <sub>&#64;sebm253</sub> | **111** | 12 | <sub>Prague</sub> |
-| 337 | [Burny](https://github.com/BurnyCoder) <sub>&#64;BurnyCoder</sub> | **110** | 286 | <sub>Czechia</sub> |
-| 338 | [Nikos Mavrogiannopoulos](https://github.com/nmav) <sub>&#64;nmav</sub> | **110** | 73 | <sub>Czech Republic</sub> |
+| 332 | [Alexey Ardov](https://github.com/ardov) <sub>&#64;ardov</sub> | **111** | 22 | <sub>Prague</sub> |
+| 333 | [Maxim Filatov](https://github.com/Bregor) <sub>&#64;Bregor</sub> | **111** | 14 | <sub>Czech Republic, Prague</sub> |
+| 334 | [helassmth](https://github.com/Helas1999) <sub>&#64;Helas1999</sub> | **111** | 14 | <sub>Brno. CZ</sub> |
+| 335 | [Sebastian](https://github.com/sebm253) <sub>&#64;sebm253</sub> | **111** | 12 | <sub>Prague</sub> |
+| 336 | [Burny](https://github.com/BurnyCoder) <sub>&#64;BurnyCoder</sub> | **110** | 288 | <sub>Czechia</sub> |
+| 337 | [Nikos Mavrogiannopoulos](https://github.com/nmav) <sub>&#64;nmav</sub> | **110** | 73 | <sub>Czech Republic</sub> |
+| 338 | [Andrej Jurkin](https://github.com/AndrejJurkin) <sub>&#64;AndrejJurkin</sub> | **110** | 28 | <sub>Prague, Czech Republic</sub> |
 | 339 | [Jakub Cabal](https://github.com/jakubcabal) <sub>&#64;jakubcabal</sub> | **110** | 16 | <sub>Czech Republic</sub> |
 | 340 | [Jan Procházka](https://github.com/P-R-O-C-H-Y) <sub>&#64;P-R-O-C-H-Y</sub> | **110** | 16 | <sub>Czech Republic</sub> |
 | 341 | [Michal Spicka](https://github.com/elendirx) <sub>&#64;elendirx</sub> | **110** | 4 | <sub>Prague</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,285 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,313 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 860</sub></a> |
+| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 868</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/elder-plinius"><img src="https://avatars.githubusercontent.com/u/133052465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elder-plinius"><b>pliny</b></a><br><sub>&#64;elder-plinius</sub></td>
-<td align="right"><b>25,832</b></td>
+<td align="right"><b>25,840</b></td>
 <td align="right">49</td>
 <td><sub>France</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/jedisct1"><img src="https://avatars.githubusercontent.com/u/124872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jedisct1"><b>Frank Denis</b></a><br><sub>&#64;jedisct1</sub></td>
-<td align="right"><b>4,484</b></td>
+<td align="right"><b>4,485</b></td>
 <td align="right">539</td>
 <td><sub>Antibes, France</sub></td>
 </tr>
@@ -823,7 +823,7 @@
 | 189 | [Billy](https://github.com/billythegoat356) <sub>&#64;billythegoat356</sub> | **866** | 36 | <sub>France</sub> |
 | 190 | [David Gageot](https://github.com/dgageot) <sub>&#64;dgageot</sub> | **864** | 293 | <sub>Paris, France</sub> |
 | 191 | [Guillaume Plique](https://github.com/Yomguithereal) <sub>&#64;Yomguithereal</sub> | **863** | 115 | <sub>France</sub> |
-| 192 | [Nick Kallen](https://github.com/nkallen) <sub>&#64;nkallen</sub> | **858** | 72 | <sub>Paris</sub> |
+| 192 | [Nick Kallen](https://github.com/nkallen) <sub>&#64;nkallen</sub> | **859** | 72 | <sub>Paris</sub> |
 | 193 | [Even Rouault](https://github.com/rouault) <sub>&#64;rouault</sub> | **857** | 218 | <sub>France</sub> |
 | 194 | [Tetref](https://github.com/tetref) <sub>&#64;tetref</sub> | **856** | 52 | <sub>Paris</sub> |
 | 195 | [Patrick HENG](https://github.com/patrickheng) <sub>&#64;patrickheng</sub> | **852** | 19 | <sub>Paris</sub> |

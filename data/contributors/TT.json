@@ -5,7 +5,7 @@
 "country": {"code":"TT","name":"Trinidad & Tobago","slug":"trinidad-tobago"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":854,"measuredAccounts":833,"measurementBacklog":21,"window":{"from":"2025-12-14T15:00:00Z","to":"2026-12-14T15:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":46,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":854,"measuredAccounts":842,"measurementBacklog":12,"window":{"from":"2025-12-14T15:00:00Z","to":"2026-12-14T15:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":46,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjMxOTcwMjYx","login":"jeiang","name":"Aidan Pinard","url":"https://github.com/jeiang","avatarUrl":"https://avatars.githubusercontent.com/u/31970261?s=80&v=4","followers":20,"publicRepos":67,"location":"Trinidad and Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16","contributions":{"public":13002,"commits":9304,"pullRequests":2375,"reviews":50,"issues":1240,"repositories":33,"windowFrom":"2025-12-14T15:00:00Z","windowTo":"2026-12-14T15:00:00Z","measuredOn":"2026-12-14"}},
   {"rank":2,"id":"MDQ6VXNlcjY2OTU5MTk=","login":"triniwiz","name":"Osei Fortune","url":"https://github.com/triniwiz","avatarUrl":"https://avatars.githubusercontent.com/u/6695919?s=80&v=4","followers":223,"publicRepos":312,"location":"Trinidad & Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22","contributions":{"public":3186,"commits":2557,"pullRequests":553,"reviews":38,"issues":2,"repositories":35,"windowFrom":"2025-12-13T07:00:00Z","windowTo":"2026-12-13T07:00:00Z","measuredOn":"2026-12-13"}},
@@ -333,8 +333,8 @@
   {"rank":324,"id":"U_kgDOE0YTfQ","login":"spxcorp-ltd","name":"Spxcorp Ltd","url":"https://github.com/spxcorp-ltd","avatarUrl":"https://avatars.githubusercontent.com/u/323359613?s=80&v=4","followers":0,"publicRepos":0,"location":"Trinidad & Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-22T04:00:00Z","windowTo":"2026-12-22T04:00:00Z","measuredOn":"2026-12-22"}},
   {"rank":325,"id":"U_kgDOEN8rBg","login":"sumatee-r","name":"Sumatee","url":"https://github.com/sumatee-r","avatarUrl":"https://avatars.githubusercontent.com/u/283060998?s=80&v=4","followers":0,"publicRepos":0,"location":"Trinidad & Tobago","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-22T04:00:00Z","windowTo":"2026-12-22T04:00:00Z","measuredOn":"2026-12-22"}}
 ],
-"contentHash": "71768e5b2f87a823",
-"updatedAt": "2026-12-22T05:11:59.407Z",
+"contentHash": "cfd0f0f130ddde4c",
+"updatedAt": "2026-12-22T05:52:54.146Z",
 "verifiedOn": "2026-12-08",
-"generatedAt": "2026-12-22T05:11:59.407Z"
+"generatedAt": "2026-12-22T05:52:54.146Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 753</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -904,9 +904,9 @@
 | 262 | [Atten/HS5TQA](https://github.com/nakhonthai) <sub>&#64;nakhonthai</sub> | **112** | 83 | <sub>Bangkok Thailand.</sub> |
 | 263 | [Kasidis Satangmongkol](https://github.com/toyeiei) <sub>&#64;toyeiei</sub> | **112** | 62 | <sub>Bangkok Thailand</sub> |
 | 264 | [Jirayut Nimsaeng (Dear)](https://github.com/winggundamth) <sub>&#64;winggundamth</sub> | **112** | 38 | <sub>Bangkok, Thailand</sub> |
-| 265 | [Pongsatorn](https://github.com/biigpongsatorn) <sub>&#64;biigpongsatorn</sub> | **111** | 98 | <sub>Bangkok, Thailand</sub> |
-| 266 | [Dan](https://github.com/khazifire) <sub>&#64;khazifire</sub> | **111** | 61 | <sub>Thailand</sub> |
-| 267 | [Dustin Yuchen Teng](https://github.com/danyuchn) <sub>&#64;danyuchn</sub> | **111** | 28 | <sub>Bangkok, Thailand</sub> |
+| 265 | [Dustin Yuchen Teng](https://github.com/danyuchn) <sub>&#64;danyuchn</sub> | **112** | 28 | <sub>Bangkok, Thailand</sub> |
+| 266 | [Pongsatorn](https://github.com/biigpongsatorn) <sub>&#64;biigpongsatorn</sub> | **111** | 98 | <sub>Bangkok, Thailand</sub> |
+| 267 | [Dan](https://github.com/khazifire) <sub>&#64;khazifire</sub> | **111** | 61 | <sub>Thailand</sub> |
 | 268 | [Ayuth Mangmesap](https://github.com/ayuthmang) <sub>&#64;ayuthmang</sub> | **110** | 229 | <sub>Bangkok, Thailand</sub> |
 | 269 | [Tacklezaza](https://github.com/tackleza) <sub>&#64;tackleza</sub> | **109** | 19 | <sub>Thailand, Bangkok</sub> |
 | 270 | [tumf](https://github.com/tumf) <sub>&#64;tumf</sub> | **108** | 260 | <sub>Bangkok, Thailand</sub> |

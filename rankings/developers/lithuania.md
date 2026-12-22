@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 627</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 629</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/Ghost-Rider-gu"><img src="https://avatars.githubusercontent.com/u/1051058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghost-Rider-gu"><b>Golubnichenko Iurii</b></a><br><sub>&#64;Ghost-Rider-gu</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">51</td>
-<td><sub>Vilnius, Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/mjudeikis"><img src="https://avatars.githubusercontent.com/u/3225744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjudeikis"><b>Mangirdas Judeikis</b></a><br><sub>&#64;mjudeikis</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">293</td>
 <td><sub>Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/Ghost-Rider-gu"><img src="https://avatars.githubusercontent.com/u/1051058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ghost-Rider-gu"><b>Golubnichenko Iurii</b></a><br><sub>&#64;Ghost-Rider-gu</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">51</td>
+<td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/edvinasbartkus"><img src="https://avatars.githubusercontent.com/u/202988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edvinasbartkus"><b>Edvinas Bartkus</b></a><br><sub>&#64;edvinasbartkus</sub></td>
-<td align="right"><b>76</b></td>
+<td align="right"><b>75</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius</sub></td>
 </tr>

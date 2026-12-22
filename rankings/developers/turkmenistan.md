@@ -766,7 +766,7 @@
 | 132 | [Karina](https://github.com/kbeshimova) <sub>&#64;kbeshimova</sub> | **12** | 1 | <sub>Turkmenistan</sub> |
 | 133 | [Extraordinary](https://github.com/Extraordinary01) <sub>&#64;Extraordinary01</sub> | **11** | 21 | <sub>Ashgabat, Turkmenistan</sub> |
 | 134 | [Aylar Bayramdurdyyeva](https://github.com/aylar23) <sub>&#64;aylar23</sub> | **11** | 14 | <sub>Turkmenistan</sub> |
-| 135 | [Azat Agamyradow](https://github.com/azathub) <sub>&#64;azathub</sub> | **11** | 11 | <sub>Ashgabat/Turkmenistan</sub> |
+| 135 | [Azat Agamyradow](https://github.com/azathub) <sub>&#64;azathub</sub> | **11** | 12 | <sub>Ashgabat/Turkmenistan</sub> |
 | 136 | [Vepa Gurbanov](https://github.com/vepa-gurbanov) <sub>&#64;vepa-gurbanov</sub> | **11** | 10 | <sub>Ashgabat, Turkmenistan</sub> |
 | 137 | [GuwandykA](https://github.com/GuwandykA) <sub>&#64;GuwandykA</sub> | **11** | 9 | <sub>Turkmenistan</sub> |
 | 138 | [Şyhyýew Şyhy](https://github.com/shyhyev) <sub>&#64;shyhyev</sub> | **11** | 8 | <sub>Turkmenistan, Ashgabat</sub> |

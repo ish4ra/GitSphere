@@ -29,8 +29,8 @@
   {"rank":20,"id":"MDQ6VXNlcjgzNDYwNzE1","login":"Mohammadbill","name":"Mohammad bilal","url":"https://github.com/Mohammadbill","avatarUrl":"https://avatars.githubusercontent.com/u/83460715?s=80&v=4","followers":126,"publicRepos":3,"location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":21,"id":"U_kgDOBpzKbA","login":"Eng-Hasan-Hajjar","name":"Eng Hasan Hajjar","url":"https://github.com/Eng-Hasan-Hajjar","avatarUrl":"https://avatars.githubusercontent.com/u/110938732?s=80&v=4","followers":123,"publicRepos":168,"location":"Aleppo - Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":22,"id":"U_kgDOCSJmvQ","login":"Sedraalsabagh","name":"sedra sbg","url":"https://github.com/Sedraalsabagh","avatarUrl":"https://avatars.githubusercontent.com/u/153249469?s=80&v=4","followers":118,"publicRepos":14,"location":"Damascus... Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
-  {"rank":23,"id":"MDQ6VXNlcjI0NTEwMzQ0","login":"arafajs","name":"AbdulR. Arafa","url":"https://github.com/arafajs","avatarUrl":"https://avatars.githubusercontent.com/u/24510344?s=80&v=4","followers":113,"publicRepos":32,"location":"Hama District","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-21"},
-  {"rank":24,"id":"U_kgDOCSBkWw","login":"Makihataima-Ken","name":"Ahmad Soud","url":"https://github.com/Makihataima-Ken","avatarUrl":"https://avatars.githubusercontent.com/u/153117787?s=80&v=4","followers":111,"publicRepos":39,"location":"Damascus","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-21"},
+  {"rank":23,"id":"MDQ6VXNlcjI0NTEwMzQ0","login":"arafajs","name":"AbdulR. Arafa","url":"https://github.com/arafajs","avatarUrl":"https://avatars.githubusercontent.com/u/24510344?s=80&v=4","followers":113,"publicRepos":32,"location":"Hama District","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
+  {"rank":24,"id":"U_kgDOCSBkWw","login":"Makihataima-Ken","name":"Ahmad Soud","url":"https://github.com/Makihataima-Ken","avatarUrl":"https://avatars.githubusercontent.com/u/153117787?s=80&v=4","followers":111,"publicRepos":39,"location":"Damascus","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
   {"rank":25,"id":"MDQ6VXNlcjE1MDk1NzM4","login":"nebrassy","name":"Nebrassy","url":"https://github.com/nebrassy","avatarUrl":"https://avatars.githubusercontent.com/u/15095738?s=80&v=4","followers":103,"publicRepos":96,"location":"Latakia, Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":26,"id":"MDQ6VXNlcjM1MTI1Ng==","login":"AmmarCodes","name":"Ammar Alakkad","url":"https://github.com/AmmarCodes","avatarUrl":"https://avatars.githubusercontent.com/u/351256?s=80&v=4","followers":102,"publicRepos":101,"location":"Damascus, Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":27,"id":"MDQ6VXNlcjY5MjAxODI5","login":"muhammedelsami","name":"Muhammed Elşami","url":"https://github.com/muhammedelsami","avatarUrl":"https://avatars.githubusercontent.com/u/69201829?s=80&v=4","followers":102,"publicRepos":35,"location":"Sivas, Syria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCSEx3g","login":"zetaxalhaffar","name":"Yazan Haffar","url":"https://github.com/zetaxalhaffar","avatarUrl":"https://avatars.githubusercontent.com/u/153170398?s=80&v=4","followers":2,"publicRepos":13,"location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOCBrLMA","login":"abdalahhamwi","name":"Abdalah Hamwi","url":"https://github.com/abdalahhamwi","avatarUrl":"https://avatars.githubusercontent.com/u/135973680?s=80&v=4","followers":2,"publicRepos":12,"location":"Syria,Damascus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "048c2d21a90ebe84",
-"updatedAt": "2026-12-22T05:11:59.407Z",
+"contentHash": "0fb85755b5995951",
+"updatedAt": "2026-12-22T05:52:54.146Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T05:11:59.407Z"
+"generatedAt": "2026-12-22T05:52:54.146Z"
 }

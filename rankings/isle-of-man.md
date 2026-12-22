@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/DanAnkers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanAnkers/WsprryPi"><b>DanAnkers/WsprryPi</b></a><br><sub>Bareback LF/MF WSPR transmitter using a Raspberry Pi</sub></td>
 <td align="right"><b>67</b></td>
-<td align="right">135</td>
+<td align="right">136</td>
 <td>C</td>
 </tr>
 <tr>

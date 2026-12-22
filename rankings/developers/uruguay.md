@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 626</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 632</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -353,58 +353,58 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><a href="https://github.com/carlosplanchon"><img src="https://avatars.githubusercontent.com/u/7545890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosplanchon"><b>Carlos A. Planchón</b></a><br><sub>&#64;carlosplanchon</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">73</td>
+<td><sub>Dolores, Soriano, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><a href="https://github.com/ar"><img src="https://avatars.githubusercontent.com/u/100354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ar"><b>Alejandro Revilla</b></a><br><sub>&#64;ar</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">9</td>
 <td><sub>Montevideo/Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
-<td><a href="https://github.com/carlosplanchon"><img src="https://avatars.githubusercontent.com/u/7545890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosplanchon"><b>Carlos A. Planchón</b></a><br><sub>&#64;carlosplanchon</sub></td>
+<td align="right">50</td>
+<td><a href="https://github.com/GitRepoFabi"><img src="https://avatars.githubusercontent.com/u/188477109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GitRepoFabi"><b>Fabián Larrosa</b></a><br><sub>&#64;GitRepoFabi</sub></td>
 <td align="right"><b>111</b></td>
-<td align="right">73</td>
-<td><sub>Dolores, Soriano, Uruguay</sub></td>
+<td align="right">20</td>
+<td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/henriquealbert"><img src="https://avatars.githubusercontent.com/u/59376543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/henriquealbert"><b>Henrique Schmaiske</b></a><br><sub>&#64;henriquealbert</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">61</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/devnacho"><img src="https://avatars.githubusercontent.com/u/623766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devnacho"><b>Ignacio Gutierrez</b></a><br><sub>&#64;devnacho</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">72</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/gianfrancopapa"><img src="https://avatars.githubusercontent.com/u/63058517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gianfrancopapa"><b>Gianfranco Papa</b></a><br><sub>&#64;gianfrancopapa</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">17</td>
 <td><sub>Montevideo, Uruguay.</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/baskeboler"><img src="https://avatars.githubusercontent.com/u/2041346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baskeboler"><b>Victor Gil</b></a><br><sub>&#64;baskeboler</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">216</td>
 <td><sub>Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/mollerjorge"><img src="https://avatars.githubusercontent.com/u/7807521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mollerjorge"><b>Jorge Moller</b></a><br><sub>&#64;mollerjorge</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">44</td>
-<td><sub>Montevideo, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/GitRepoFabi"><img src="https://avatars.githubusercontent.com/u/188477109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GitRepoFabi"><b>Fabián Larrosa</b></a><br><sub>&#64;GitRepoFabi</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">20</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>

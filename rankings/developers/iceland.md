@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 647</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 655</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/kookooclock"><img src="https://avatars.githubusercontent.com/u/276783893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kookooclock"><b>avery / kookoo</b></a><br><sub>&#64;kookooclock</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">1</td>
-<td><sub>ꕀ 𝘥𝘰𝘤𝘬𝘴 → 𝘱𝘢𝘳𝘵𝘺 𝘪𝘴𝘭𝘢𝘯𝘥/𝘳𝘰𝘭𝘦…</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/arnihermann"><img src="https://avatars.githubusercontent.com/u/35656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnihermann"><b>Árni Hermann Reynisson</b></a><br><sub>&#64;arnihermann</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">56</td>
 <td><sub>Reykjavik, Iceland</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/kookooclock"><img src="https://avatars.githubusercontent.com/u/276783893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kookooclock"><b>avery / kookoo</b></a><br><sub>&#64;kookooclock</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">1</td>
+<td><sub>ꕀ 𝘥𝘰𝘤𝘬𝘴 → 𝘱𝘢𝘳𝘵𝘺 𝘪𝘴𝘭𝘢𝘯𝘥/𝘳𝘰𝘭𝘦…</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -640,17 +640,17 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/GR0WLBITE"><img src="https://avatars.githubusercontent.com/u/185728358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GR0WLBITE"><b>＊✩&#42;˚ 𝑮𝑹𝑶𝑾𝑳! &lt;𝟑 .・° •</b></a><br><sub>&#64;GR0WLBITE</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">1</td>
-<td><sub>︴usually roleplaying at upper docks or party is…</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/Spiderlov3rr"><img src="https://avatars.githubusercontent.com/u/176604285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spiderlov3rr"><b>×◁~ ゞSpidey-Boiゞ ~▷×</b></a><br><sub>&#64;Spiderlov3rr</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">2</td>
 <td><sub>The Cat island!!</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/GR0WLBITE"><img src="https://avatars.githubusercontent.com/u/185728358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GR0WLBITE"><b>＊✩&#42;˚ 𝑮𝑹𝑶𝑾𝑳! &lt;𝟑 .・° •</b></a><br><sub>&#64;GR0WLBITE</sub></td>
+<td align="right"><b>111</b></td>
+<td align="right">1</td>
+<td><sub>︴usually roleplaying at upper docks or party is…</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,070 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,073 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 2 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

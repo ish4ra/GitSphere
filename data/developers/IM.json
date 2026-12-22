@@ -34,7 +34,7 @@
   {"rank":25,"id":"MDQ6VXNlcjMwOTQ1NDY=","login":"lwangenheim","name":"Lee Wangenheim","url":"https://github.com/lwangenheim","avatarUrl":"https://avatars.githubusercontent.com/u/3094546?s=80&v=4","followers":20,"publicRepos":33,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":26,"id":"MDQ6VXNlcjExNDkxMTY=","login":"stavinski","name":"Mike","url":"https://github.com/stavinski","avatarUrl":"https://avatars.githubusercontent.com/u/1149116?s=80&v=4","followers":19,"publicRepos":44,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":27,"id":"MDQ6VXNlcjY5MDUzMzg=","login":"AndrewIOM","name":"Andrew Martin","url":"https://github.com/AndrewIOM","avatarUrl":"https://avatars.githubusercontent.com/u/6905338?s=80&v=4","followers":19,"publicRepos":36,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":28,"id":"MDQ6VXNlcjEyMTMzNTM=","login":"DanAnkers","name":"Daniel Ankers","url":"https://github.com/DanAnkers","avatarUrl":"https://avatars.githubusercontent.com/u/1213353?s=80&v=4","followers":19,"publicRepos":17,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":28,"id":"MDQ6VXNlcjEyMTMzNTM=","login":"DanAnkers","name":"Daniel Ankers","url":"https://github.com/DanAnkers","avatarUrl":"https://avatars.githubusercontent.com/u/1213353?s=80&v=4","followers":19,"publicRepos":17,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":29,"id":"MDQ6VXNlcjEzNDkwMzc3","login":"Jessicaward","name":"Jessica Ward","url":"https://github.com/Jessicaward","avatarUrl":"https://avatars.githubusercontent.com/u/13490377?s=80&v=4","followers":18,"publicRepos":34,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":30,"id":"MDQ6VXNlcjk1NjcwOTg=","login":"dannmat","name":"Matt Ward","url":"https://github.com/dannmat","avatarUrl":"https://avatars.githubusercontent.com/u/9567098?s=80&v=4","followers":18,"publicRepos":13,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":31,"id":"MDQ6VXNlcjE3MjU4MTk1","login":"Danny-Scott","name":null,"url":"https://github.com/Danny-Scott","avatarUrl":"https://avatars.githubusercontent.com/u/17258195?s=80&v=4","followers":18,"publicRepos":2,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -373,8 +373,8 @@
   {"rank":364,"id":"U_kgDODhpmxg","login":"VanninStudio","name":"Vannin Studio","url":"https://github.com/VanninStudio","avatarUrl":"https://avatars.githubusercontent.com/u/236611270?s=80&v=4","followers":0,"publicRepos":0,"location":"Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":365,"id":"U_kgDOCTYAVw","login":"ybrewos","name":"Ciara Sowerby","url":"https://github.com/ybrewos","avatarUrl":"https://avatars.githubusercontent.com/u/154533975?s=80&v=4","followers":0,"publicRepos":0,"location":"London // Isle of Man","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "5d32db7dbe582f91",
-"updatedAt": "2026-12-22T04:31:13.651Z",
+"contentHash": "1b194246b6c96cd5",
+"updatedAt": "2026-12-22T05:52:54.146Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T04:31:13.651Z"
+"generatedAt": "2026-12-22T05:52:54.146Z"
 }
