@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 768</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 769</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/linuxscout"><img src="https://avatars.githubusercontent.com/u/450792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxscout"><b>Taha Zerrouki (طه زروقي )</b></a><br><sub>&#64;linuxscout</sub></td>
-<td align="right"><b>1,451</b></td>
+<td align="right"><b>1,452</b></td>
 <td align="right">116</td>
 <td><sub>Bouira, Algeria</sub></td>
 </tr>
@@ -754,15 +754,15 @@
 | 120 | [👩💻](https://github.com/nour060) <sub>&#64;nour060</sub> | **138** | 5 | <sub>Bejaia - Algeria</sub> |
 | 121 | [Amine Khelifi](https://github.com/emilywrightdev) <sub>&#64;emilywrightdev</sub> | **137** | 16 | <sub>Algiers, Algeria</sub> |
 | 122 | [Zineb Yousfi](https://github.com/Zineb-Yousfi) <sub>&#64;Zineb-Yousfi</sub> | **137** | 5 | <sub>Algeria</sub> |
-| 123 | [Ray Den](https://github.com/abdorayden) <sub>&#64;abdorayden</sub> | **136** | 44 | <sub>Algeria/Oran</sub> |
-| 124 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **135** | 14 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
+| 123 | [Ray Den](https://github.com/abdorayden) <sub>&#64;abdorayden</sub> | **136** | 45 | <sub>Algeria/Oran</sub> |
+| 124 | [Mohamed Benabdelghani](https://github.com/MOHAMEDB999) <sub>&#64;MOHAMEDB999</sub> | **136** | 14 | <sub>Bab Ezzouar, Algiers 🇩🇿</sub> |
 | 125 | [Haitham Aouati](https://github.com/haithamaouati) <sub>&#64;haithamaouati</sub> | **134** | 40 | <sub>Algeria</sub> |
 | 126 | [Mokrane Abdelmalek](https://github.com/m0kr4n3) <sub>&#64;m0kr4n3</sub> | **134** | 33 | <sub>algiers, Algeria</sub> |
-| 127 | [Mohamed Amine Griche](https://github.com/AM-77) <sub>&#64;AM-77</sub> | **131** | 24 | <sub>Algiers</sub> |
-| 128 | [Oussama Bouchikhi](https://github.com/oussamabouchikhi) <sub>&#64;oussamabouchikhi</sub> | **129** | 79 | <sub>Oran, Algeria</sub> |
-| 129 | [Lylia Nezli](https://github.com/nezlicodes) <sub>&#64;nezlicodes</sub> | **129** | 49 | <sub>Algiers, Algeria</sub> |
-| 130 | [🎀 sɪʟᴠᴇʀ ᴛᴇᴀʀs 💌](https://github.com/SW3ETRELIGI0N) <sub>&#64;SW3ETRELIGI0N</sub> | **127** | 0 | <sub>♢ Safe serv. Near or below BSD…</sub> |
-| 131 | [Mohamed Abdelhakim Hacine](https://github.com/mohamed00736) <sub>&#64;mohamed00736</sub> | **126** | 84 | <sub>Algiers</sub> |
+| 127 | [Mohamed Abdelhakim Hacine](https://github.com/mohamed00736) <sub>&#64;mohamed00736</sub> | **133** | 84 | <sub>Algiers</sub> |
+| 128 | [Mohamed Amine Griche](https://github.com/AM-77) <sub>&#64;AM-77</sub> | **131** | 24 | <sub>Algiers</sub> |
+| 129 | [Oussama Bouchikhi](https://github.com/oussamabouchikhi) <sub>&#64;oussamabouchikhi</sub> | **129** | 79 | <sub>Oran, Algeria</sub> |
+| 130 | [Lylia Nezli](https://github.com/nezlicodes) <sub>&#64;nezlicodes</sub> | **129** | 49 | <sub>Algiers, Algeria</sub> |
+| 131 | [🎀 sɪʟᴠᴇʀ ᴛᴇᴀʀs 💌](https://github.com/SW3ETRELIGI0N) <sub>&#64;SW3ETRELIGI0N</sub> | **127** | 0 | <sub>♢ Safe serv. Near or below BSD…</sub> |
 | 132 | [Abdennacer](https://github.com/Abdennacerbld) <sub>&#64;Abdennacerbld</sub> | **126** | 7 | <sub>Algerie</sub> |
 | 133 | [mouadh bali](https://github.com/balimou) <sub>&#64;balimou</sub> | **123** | 7 | <sub>EL OUED, Algeria</sub> |
 | 134 | [KHALDOUN Mohsen](https://github.com/mohsenuss91) <sub>&#64;mohsenuss91</sub> | **121** | 469 | <sub>Algeria, El tarf, El kala</sub> |

@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/NitBravoA92"><img src="https://avatars.githubusercontent.com/u/131293775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NitBravoA92"><b>Nitcelis (Carmen) Bravo A.</b></a><br><sub>&#64;NitBravoA92</sub></td>
-<td align="right"><b>136</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">57</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>

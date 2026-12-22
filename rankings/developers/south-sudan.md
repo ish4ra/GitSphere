@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/dutkulang"><img src="https://avatars.githubusercontent.com/u/69721309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dutkulang"><b>Dut Kulang</b></a><br><sub>&#64;dutkulang</sub></td>
-<td align="right"><b>134</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">88</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>

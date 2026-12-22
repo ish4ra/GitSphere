@@ -811,8 +811,8 @@
 | 177 | [Maryama Ahmed Mohamoud](https://github.com/maryaminaRuun) <sub>&#64;maryaminaRuun</sub> | **14** | 40 | <sub>Mogadishu-Somalia</sub> |
 | 178 | [abdirizak Botan Ibrahim](https://github.com/AbdirizakBotan) <sub>&#64;AbdirizakBotan</sub> | **14** | 30 | <sub>Mogadishu/Somalia</sub> |
 | 179 | [Amiin](https://github.com/mabdirizak) <sub>&#64;mabdirizak</sub> | **14** | 28 | <sub>Mogadishu, Somalia</sub> |
-| 180 | [Fahad Mohamed](https://github.com/fahadkhiladi) <sub>&#64;fahadkhiladi</sub> | **14** | 26 | <sub>Mogadishu, Somalia</sub> |
-| 181 | [Mohamud Dahir Abdi](https://github.com/MDahirAbdi) <sub>&#64;MDahirAbdi</sub> | **14** | 26 | <sub>Mogadishu, Somalia</sub> |
+| 180 | [Mohamud Dahir Abdi](https://github.com/MDahirAbdi) <sub>&#64;MDahirAbdi</sub> | **14** | 28 | <sub>Mogadishu, Somalia</sub> |
+| 181 | [Fahad Mohamed](https://github.com/fahadkhiladi) <sub>&#64;fahadkhiladi</sub> | **14** | 26 | <sub>Mogadishu, Somalia</sub> |
 | 182 | [Mubarak Abdikadir](https://github.com/Mubarak-mubra) <sub>&#64;Mubarak-mubra</sub> | **14** | 13 | <sub>Somalia</sub> |
 | 183 | [Sofia-Asad](https://github.com/Sofia-Asad) <sub>&#64;Sofia-Asad</sub> | **14** | 10 | <sub>Somalia</sub> |
 | 184 | [Abdullahi Hassan Jama](https://github.com/Abdullahi99) <sub>&#64;Abdullahi99</sub> | **14** | 0 | <sub>Mogadishu, Somalia</sub> |

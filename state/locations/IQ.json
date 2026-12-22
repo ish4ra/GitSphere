@@ -6,9 +6,9 @@
 "terms": {"count":149,"fingerprint":"149:ce77d8c1"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Iraq","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-22T00:21:26.695Z","stats":{"pages":1}},
+"active": {"term":"Iraq","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-22T00:21:26.695Z","stats":{"pages":7}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":192,"pages":160,"accounts":6680},
+"stats": {"requests":198,"pages":166,"accounts":6980},
 "updatedAt": "2026-12-22T00:21:26.695Z"
 }

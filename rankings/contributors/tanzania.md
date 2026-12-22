@@ -755,7 +755,7 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/T4z4r"><img src="https://avatars.githubusercontent.com/u/121530115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T4z4r"><b>Baltazar Christian</b></a><br><sub>&#64;T4z4r · 132 followers</sub></td>
+<td><a href="https://github.com/T4z4r"><img src="https://avatars.githubusercontent.com/u/121530115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T4z4r"><b>Baltazar Christian</b></a><br><sub>&#64;T4z4r · 133 followers</sub></td>
 <td align="right"><b>444</b></td>
 <td align="right">426</td>
 <td align="right">0</td>

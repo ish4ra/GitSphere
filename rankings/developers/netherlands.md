@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/can1357"><img src="https://avatars.githubusercontent.com/u/11807264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/can1357"><b>Can Bölük</b></a><br><sub>&#64;can1357</sub></td>
-<td align="right"><b>4,109</b></td>
+<td align="right"><b>4,110</b></td>
 <td align="right">75</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -749,7 +749,7 @@
 | 115 | [Pascal van Kooten](https://github.com/kootenpv) <sub>&#64;kootenpv</sub> | **885** | 124 | <sub>Amsterdam, Netherlands</sub> |
 | 116 | [Bram Gerritsen](https://github.com/bramstroker) <sub>&#64;bramstroker</sub> | **882** | 97 | <sub>Rhenen, The Netherlands</sub> |
 | 117 | [Jogendra](https://github.com/jogendra) <sub>&#64;jogendra</sub> | **874** | 167 | <sub>Amsterdam, Netherlands</sub> |
-| 118 | [Rob Tillaart](https://github.com/RobTillaart) <sub>&#64;RobTillaart</sub> | **871** | 394 | <sub>Gemert Netherlands</sub> |
+| 118 | [Rob Tillaart](https://github.com/RobTillaart) <sub>&#64;RobTillaart</sub> | **870** | 394 | <sub>Gemert Netherlands</sub> |
 | 119 | [Alba Silvente Fuentes](https://github.com/Dawntraoz) <sub>&#64;Dawntraoz</sub> | **864** | 59 | <sub>Amsterdam, The Netherlands</sub> |
 | 120 | [Onur](https://github.com/suyalcinkaya) <sub>&#64;suyalcinkaya</sub> | **861** | 41 | <sub>Amsterdam, The Netherlands</sub> |
 | 121 | [Gergely Orosz](https://github.com/gergelyorosz) <sub>&#64;gergelyorosz</sub> | **855** | 27 | <sub>Amsterdam, NL</sub> |

@@ -486,45 +486,45 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/luiscaputo"><img src="https://avatars.githubusercontent.com/u/51135242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luiscaputo"><b>Luís Caputo</b></a><br><sub>&#64;luiscaputo</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">108</td>
-<td><sub>Luanda Angola</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/JovanyNegocio"><img src="https://avatars.githubusercontent.com/u/25402503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JovanyNegocio"><b>Jeovany Negócio</b></a><br><sub>&#64;JovanyNegocio</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">50</td>
 <td><sub>Luanda - Angola</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/RubenManuel24"><img src="https://avatars.githubusercontent.com/u/94210781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RubenManuel24"><b>RUBEN MANUEL</b></a><br><sub>&#64;RubenManuel24</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">85</td>
 <td><sub>Luanda-Angola</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/CarlCr"><img src="https://avatars.githubusercontent.com/u/40358039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlCr"><b>Carlos Garcia</b></a><br><sub>&#64;CarlCr</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">44</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Nazaretyma"><img src="https://avatars.githubusercontent.com/u/49339254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nazaretyma"><b>Nazarétyma de Ceita</b></a><br><sub>&#64;Nazaretyma</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">14</td>
 <td><sub>Angola-Luanda</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/tandavala"><img src="https://avatars.githubusercontent.com/u/9845071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tandavala"><b>Jose Tandavala</b></a><br><sub>&#64;tandavala</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">192</td>
 <td><sub>Luanda, Angola</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/luiscaputo"><img src="https://avatars.githubusercontent.com/u/51135242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luiscaputo"><b>Luís Caputo</b></a><br><sub>&#64;luiscaputo</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">108</td>
+<td><sub>Luanda Angola</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>

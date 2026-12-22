@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/rickymunizjr"><img src="https://avatars.githubusercontent.com/u/1891780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rickymunizjr"><b>Ric</b></a><br><sub>&#64;rickymunizjr</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">12</td>
-<td><sub>Bayamon, Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/manolito94"><img src="https://avatars.githubusercontent.com/u/10547923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manolito94"><b>Manuel A Soto Cruz</b></a><br><sub>&#64;manolito94</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">1</td>
 <td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/rickymunizjr"><img src="https://avatars.githubusercontent.com/u/1891780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rickymunizjr"><b>Ric</b></a><br><sub>&#64;rickymunizjr</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">12</td>
+<td><sub>Bayamon, Puerto Rico</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1154,9 +1154,9 @@
 | 504 | [Luis Romero Sevilla](https://github.com/oremorsiul15) <sub>&#64;oremorsiul15</sub> | **4** | 16 | <sub>Puerto Rico</sub> |
 | 505 | [Geraldo Lopez](https://github.com/geraldo29) <sub>&#64;geraldo29</sub> | **4** | 15 | <sub>Puerto Rico</sub> |
 | 506 | [Jeremy Etienne](https://github.com/sequencejeg) <sub>&#64;sequencejeg</sub> | **4** | 15 | <sub>Puerto Rico</sub> |
-| 507 | [Mario Flores](https://github.com/Marito95) <sub>&#64;Marito95</sub> | **4** | 14 | <sub>Barranquitas Puerto Rico</sub> |
-| 508 | [Valeria Santiago Reyes](https://github.com/valeriadatabiz) <sub>&#64;valeriadatabiz</sub> | **4** | 14 | <sub>Puerto Rico</sub> |
-| 509 | [Kevin J. Gomez](https://github.com/kevgom018) <sub>&#64;kevgom018</sub> | **4** | 13 | <sub>Mayagüez, Puerto Rico</sub> |
+| 507 | [Kevin J. Gomez](https://github.com/kevgom018) <sub>&#64;kevgom018</sub> | **4** | 14 | <sub>Mayagüez, Puerto Rico</sub> |
+| 508 | [Mario Flores](https://github.com/Marito95) <sub>&#64;Marito95</sub> | **4** | 14 | <sub>Barranquitas Puerto Rico</sub> |
+| 509 | [Valeria Santiago Reyes](https://github.com/valeriadatabiz) <sub>&#64;valeriadatabiz</sub> | **4** | 14 | <sub>Puerto Rico</sub> |
 | 510 | [Mariana Pérez Méndez](https://github.com/MariPM2) <sub>&#64;MariPM2</sub> | **4** | 13 | <sub>Puerto Rico</sub> |
 | 511 | [Carlos M](https://github.com/cmorellh) <sub>&#64;cmorellh</sub> | **4** | 12 | <sub>Puerto Rico</sub> |
 | 512 | [Gerardo G Irizarry](https://github.com/CreatorCosmo) <sub>&#64;CreatorCosmo</sub> | **4** | 12 | <sub>Puerto Rico</sub> |
@@ -1672,7 +1672,7 @@
 | Mayaguez | 12 | ▉ | #30 <a href="https://github.com/LuisMontejo">&#64;LuisMontejo</a> |
 | Guaynabo | 11 | ▊ | #144 <a href="https://github.com/jasonco-dev">&#64;jasonco-dev</a> |
 | Aguadilla | 9 | ▋ | #12 <a href="https://github.com/FrenzyExists">&#64;FrenzyExists</a> |
-| Bayamon | 7 | ▌ | #54 <a href="https://github.com/rickymunizjr">&#64;rickymunizjr</a> |
+| Bayamon | 7 | ▌ | #55 <a href="https://github.com/rickymunizjr">&#64;rickymunizjr</a> |
 | Carolina | 7 | ▌ | #129 <a href="https://github.com/francheska-guzman">&#64;francheska-guzman</a> |
 | Ponce | 6 | ▍ | #68 <a href="https://github.com/Pachecodes">&#64;Pachecodes</a> |
 | Bayamón | 5 | ▍ | #21 <a href="https://github.com/rnegron">&#64;rnegron</a> |

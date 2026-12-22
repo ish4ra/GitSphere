@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 717</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 718</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/risenxxx"><img src="https://avatars.githubusercontent.com/u/35740512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/risenxxx"><b>Evgenii Zakharov</b></a><br><sub>&#64;risenxxx</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">57</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
@@ -668,38 +668,38 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/hurricup"><img src="https://avatars.githubusercontent.com/u/2811330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hurricup"><b>Alexandr Evstigneev</b></a><br><sub>&#64;hurricup</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">155</td>
-<td><sub>Yerevan, Armenia</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/voodik"><img src="https://avatars.githubusercontent.com/u/6307166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voodik"><b>Arman</b></a><br><sub>&#64;voodik</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">93</td>
 <td><sub>Armenia</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/AdolfMacro"><img src="https://avatars.githubusercontent.com/u/87756378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdolfMacro"><b>Adolf Macro</b></a><br><sub>&#64;AdolfMacro</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">19</td>
 <td><sub>Yerevan / Armenia</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/JaneySprings"><img src="https://avatars.githubusercontent.com/u/48021947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaneySprings"><b>Nikita Romanov</b></a><br><sub>&#64;JaneySprings</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">0</td>
 <td><sub>Yerevan</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/StefanPapp"><img src="https://avatars.githubusercontent.com/u/415264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StefanPapp"><b>Stefan Papp</b></a><br><sub>&#64;StefanPapp</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">0</td>
 <td><sub>Yerevan</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/hurricup"><img src="https://avatars.githubusercontent.com/u/2811330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hurricup"><b>Alexandr Evstigneev</b></a><br><sub>&#64;hurricup</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">155</td>
+<td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>

@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Tednoob17"><img src="https://avatars.githubusercontent.com/u/93818186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tednoob17"><b>Tedsig42</b></a><br><sub>&#64;Tednoob17</sub></td>
-<td align="right"><b>135</b></td>
+<td align="right"><b>136</b></td>
 <td align="right">289</td>
 <td><sub>Cotonou</sub></td>
 </tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/COCOUVI"><img src="https://avatars.githubusercontent.com/u/175757352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COCOUVI"><b>Alexandro Cocouvi</b></a><br><sub>&#64;COCOUVI</sub></td>
 <td align="right"><b>130</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/devalade"><img src="https://avatars.githubusercontent.com/u/74435372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devalade"><b>Alade YESSOUFOU</b></a><br><sub>&#64;devalade</sub></td>
 <td align="right"><b>98</b></td>
-<td align="right">200</td>
+<td align="right">201</td>
 <td><sub>Cotonou,Littoral, Benin</sub></td>
 </tr>
 <tr>
@@ -213,24 +213,24 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/dehboris"><img src="https://avatars.githubusercontent.com/u/8873836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dehboris"><b>Boris DEHOUMON</b></a><br><sub>&#64;dehboris</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">181</td>
-<td><sub>Cotonou, BENIN</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/romeokakpo"><img src="https://avatars.githubusercontent.com/u/72196829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romeokakpo"><b>Roméo KAKPO</b></a><br><sub>&#64;romeokakpo</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">43</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/awarris"><img src="https://avatars.githubusercontent.com/u/128860642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awarris"><b>Warris AGBANNONDE</b></a><br><sub>&#64;awarris</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">11</td>
 <td><sub>Benin, Cotonou Ganhi</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/dehboris"><img src="https://avatars.githubusercontent.com/u/8873836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dehboris"><b>Boris DEHOUMON</b></a><br><sub>&#64;dehboris</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">181</td>
+<td><sub>Cotonou, BENIN</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/ludndev"><img src="https://avatars.githubusercontent.com/u/54596310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ludndev"><b>Judicaël AHYI</b></a><br><sub>&#64;ludndev</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">198</td>
 <td><sub>Cotonou, Benin</sub></td>
 </tr>

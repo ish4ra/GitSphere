@@ -1172,10 +1172,10 @@
 | 328 | [Ali Rasouli](https://github.com/alirasouliwebdeveloper) <sub>&#64;alirasouliwebdeveloper</sub> | **35** | 35 | 0 | 0 | 0 |
 | 329 | [Hussain Al-zadjali](https://github.com/zado-os) <sub>&#64;zado-os</sub> | **35** | 32 | 0 | 0 | 0 |
 | 330 | [Zamzam Issa Al Balushi](https://github.com/zamzam14) <sub>&#64;zamzam14</sub> | **35** | 28 | 0 | 0 | 0 |
-| 331 | [hadil](https://github.com/had33lz) <sub>&#64;had33lz</sub> | **35** | 27 | 3 | 0 | 0 |
-| 332 | [Haitham AL Khamiasi](https://github.com/HaithamLeo) <sub>&#64;HaithamLeo</sub> | **35** | 18 | 15 | 0 | 1 |
-| 333 | [Safia Aljabri](https://github.com/EngSafiaAljabri) <sub>&#64;EngSafiaAljabri</sub> | **34** | 34 | 0 | 0 | 0 |
-| 334 | [Amin Babaei](https://github.com/amin-babaei) <sub>&#64;amin-babaei</sub> | **33** | 33 | 0 | 0 | 0 |
+| 331 | [Haitham AL Khamiasi](https://github.com/HaithamLeo) <sub>&#64;HaithamLeo</sub> | **35** | 18 | 15 | 0 | 1 |
+| 332 | [Safia Aljabri](https://github.com/EngSafiaAljabri) <sub>&#64;EngSafiaAljabri</sub> | **34** | 34 | 0 | 0 | 0 |
+| 333 | [Amin Babaei](https://github.com/amin-babaei) <sub>&#64;amin-babaei</sub> | **33** | 33 | 0 | 0 | 0 |
+| 334 | [hadil](https://github.com/had33lz) <sub>&#64;had33lz</sub> | **33** | 26 | 3 | 0 | 0 |
 | 335 | [SANIYA EBIN](https://github.com/saniyaebin) <sub>&#64;saniyaebin</sub> | **33** | 26 | 0 | 0 | 0 |
 | 336 | [Ahlam Yusuf](https://github.com/Lumi1717) <sub>&#64;Lumi1717</sub> | **33** | 23 | 4 | 0 | 0 |
 | 337 | [0cool](https://github.com/0cool-design) <sub>&#64;0cool-design</sub> | **33** | 21 | 2 | 0 | 0 |

@@ -978,10 +978,10 @@
 | 336 | [veva](https://github.com/veragloo) <sub>&#64;veragloo</sub> | **135** | 13 | <sub>Ukraine</sub> |
 | 337 | [Oleksandr Brezhniev](https://github.com/OBrezhniev) <sub>&#64;OBrezhniev</sub> | **133** | 19 | <sub>Ukraine</sub> |
 | 338 | [Oleh Kuchuk](https://github.com/hzlmn) <sub>&#64;hzlmn</sub> | **132** | 146 | <sub>Kyiv, Ukraine</sub> |
-| 339 | [elena](https://github.com/elenagalun) <sub>&#64;elenagalun</sub> | **132** | 15 | <sub>Ukraine</sub> |
-| 340 | [Vyacheslav Demidyuk](https://github.com/vdemydiuk) <sub>&#64;vdemydiuk</sub> | **132** | 3 | <sub>Kiev, Ukraine</sub> |
-| 341 | [Roman Marusyk](https://github.com/Marusyk) <sub>&#64;Marusyk</sub> | **131** | 63 | <sub>Lviv, Ukraine</sub> |
-| 342 | [Dmytro Manchynskyi](https://github.com/xtrafrancyz) <sub>&#64;xtrafrancyz</sub> | **131** | 31 | <sub>Ukraine, Kharkiv</sub> |
+| 339 | [Dmytro Manchynskyi](https://github.com/xtrafrancyz) <sub>&#64;xtrafrancyz</sub> | **132** | 31 | <sub>Ukraine, Kharkiv</sub> |
+| 340 | [elena](https://github.com/elenagalun) <sub>&#64;elenagalun</sub> | **132** | 15 | <sub>Ukraine</sub> |
+| 341 | [Vyacheslav Demidyuk](https://github.com/vdemydiuk) <sub>&#64;vdemydiuk</sub> | **132** | 3 | <sub>Kiev, Ukraine</sub> |
+| 342 | [Roman Marusyk](https://github.com/Marusyk) <sub>&#64;Marusyk</sub> | **131** | 63 | <sub>Lviv, Ukraine</sub> |
 | 343 | [Dmytro Denysenko](https://github.com/dmytroDenysenko) <sub>&#64;dmytroDenysenko</sub> | **131** | 8 | <sub>Kyiv</sub> |
 | 344 | [Yurii Yeskov](https://github.com/yurri-yeskov) <sub>&#64;yurri-yeskov</sub> | **130** | 35 | <sub>Ukraine</sub> |
 | 345 | [Taras Boychuk](https://github.com/tboychuk) <sub>&#64;tboychuk</sub> | **130** | 26 | <sub>Ukraine</sub> |
@@ -1575,7 +1575,7 @@
 | 917 | [Oleksandr](https://github.com/spatialhast) <sub>&#64;spatialhast</sub> | **54** | 131 | <sub>Ukraine</sub> |
 | 918 | [Emma Strienko](https://github.com/emmastrienko) <sub>&#64;emmastrienko</sub> | **54** | 98 | <sub>Ukraine</sub> |
 | 919 | [Vlad Feninets](https://github.com/fnnzzz) <sub>&#64;fnnzzz</sub> | **54** | 97 | <sub>Kyiv, Ukraine</sub> |
-| 920 | [Stanislav Korchagin](https://github.com/korchasa) <sub>&#64;korchasa</sub> | **54** | 91 | <sub>Kyiv</sub> |
+| 920 | [Stanislav Korchagin](https://github.com/korchasa) <sub>&#64;korchasa</sub> | **54** | 93 | <sub>Kyiv</sub> |
 | 921 | [Roman Malkevych](https://github.com/rmalkevy) <sub>&#64;rmalkevy</sub> | **54** | 55 | <sub>Kyiv, Ukraine</sub> |
 | 922 | [Bohdan Ruban](https://github.com/iamthewalrus67) <sub>&#64;iamthewalrus67</sub> | **54** | 52 | <sub>Lviv, Ukraine</sub> |
 | 923 | [Max Nevmerzhytskij](https://github.com/all-landing) <sub>&#64;all-landing</sub> | **54** | 36 | <sub>Ukraine</sub> |

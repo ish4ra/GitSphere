@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 461</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/JM.json">JSON</a>
 
 </div>
 
@@ -737,9 +737,9 @@
 | 103 | [Radcliffe Robinson](https://github.com/Steams) <sub>&#64;Steams</sub> | **18** | 24 | <sub>Jamaica</sub> |
 | 104 | [Khalspi](https://github.com/Khalspi) <sub>&#64;Khalspi</sub> | **18** | 0 | <sub>Jamaica</sub> |
 | 105 | [Teino Boswell](https://github.com/Teino1978-Corp) <sub>&#64;Teino1978-Corp</sub> | **17** | 686 | <sub>Ocho Rios, Jamaica</sub> |
-| 106 | [Kevin Hall](https://github.com/Kevin-Halll) <sub>&#64;Kevin-Halll</sub> | **17** | 25 | <sub>Jamaica</sub> |
-| 107 | [Kayon-Marie Douglas](https://github.com/Kayon-Marie) <sub>&#64;Kayon-Marie</sub> | **17** | 21 | <sub>Jamaica</sub> |
-| 108 | [Amar Campbell](https://github.com/Amarusinggithub) <sub>&#64;Amarusinggithub</sub> | **16** | 29 | <sub>Kingston,Jamaica</sub> |
+| 106 | [Amar Campbell](https://github.com/Amarusinggithub) <sub>&#64;Amarusinggithub</sub> | **17** | 29 | <sub>Kingston,Jamaica</sub> |
+| 107 | [Kevin Hall](https://github.com/Kevin-Halll) <sub>&#64;Kevin-Halll</sub> | **17** | 25 | <sub>Jamaica</sub> |
+| 108 | [Kayon-Marie Douglas](https://github.com/Kayon-Marie) <sub>&#64;Kayon-Marie</sub> | **17** | 21 | <sub>Jamaica</sub> |
 | 109 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **15** | 50 | <sub>Jamaica</sub> |
 | 110 | [Alex Stewart](https://github.com/alexstewartja) <sub>&#64;alexstewartja</sub> | **15** | 44 | <sub>Jamaica</sub> |
 | 111 | [Cosmos Bennett](https://github.com/iCosmosNeuroverse) <sub>&#64;iCosmosNeuroverse</sub> | **15** | 41 | <sub>Jamaica</sub> |
@@ -1685,10 +1685,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
 - Organizations are excluded. 1,330 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 69 of 70 in round 1.
+- **Location discovery:** round completed 22 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

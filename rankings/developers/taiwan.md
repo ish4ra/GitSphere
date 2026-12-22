@@ -1155,10 +1155,10 @@
 | 505 | [milkmidi](https://github.com/milkmidi) <sub>&#64;milkmidi</sub> | **135** | 83 | <sub>Taiwan</sub> |
 | 506 | [Taroballz](https://github.com/TaroballzChen) <sub>&#64;TaroballzChen</sub> | **135** | 75 | <sub>Taiwan</sub> |
 | 507 | [Davy](https://github.com/davy-tw) <sub>&#64;davy-tw</sub> | **134** | 158 | <sub>Taiwan, Taipei</sub> |
-| 508 | [Mon](https://github.com/mon-jai) <sub>&#64;mon-jai</sub> | **134** | 61 | <sub>Taiwan</sub> |
-| 509 | [Naetw](https://github.com/Naetw) <sub>&#64;Naetw</sub> | **134** | 24 | <sub>Hsinchu/Taiwan</sub> |
-| 510 | [DottedSign (eSignature)](https://github.com/DottedSign) <sub>&#64;DottedSign</sub> | **134** | 0 | <sub>Taiwan</sub> |
-| 511 | [Lin, Yong Xiang](https://github.com/r888800009) <sub>&#64;r888800009</sub> | **133** | 154 | <sub>Taiwan</sub> |
+| 508 | [Naetw](https://github.com/Naetw) <sub>&#64;Naetw</sub> | **134** | 24 | <sub>Hsinchu/Taiwan</sub> |
+| 509 | [DottedSign (eSignature)](https://github.com/DottedSign) <sub>&#64;DottedSign</sub> | **134** | 0 | <sub>Taiwan</sub> |
+| 510 | [Lin, Yong Xiang](https://github.com/r888800009) <sub>&#64;r888800009</sub> | **133** | 154 | <sub>Taiwan</sub> |
+| 511 | [Mon](https://github.com/mon-jai) <sub>&#64;mon-jai</sub> | **133** | 61 | <sub>Taiwan</sub> |
 | 512 | [Lee](https://github.com/jessy1092) <sub>&#64;jessy1092</sub> | **132** | 112 | <sub>Taipei, Taiwan</sub> |
 | 513 | [Bruce Chen](https://github.com/kkbruce) <sub>&#64;kkbruce</sub> | **132** | 105 | <sub>Taiwan</sub> |
 | 514 | [Ai-Lin Liou](https://github.com/alincode) <sub>&#64;alincode</sub> | **131** | 159 | <sub>Taiwan</sub> |

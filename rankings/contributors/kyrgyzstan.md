@@ -950,26 +950,26 @@
 | 114 | [Alisher Dzhusuev](https://github.com/D7husik) <sub>&#64;D7husik</sub> | **143** | 75 | 11 | 0 | 48 |
 | 115 | [Azizkhan Nurlanov](https://github.com/Hanchik8) <sub>&#64;Hanchik8</sub> | **139** | 112 | 16 | 0 | 0 |
 | 116 | [Daniel Kuruchbekov](https://github.com/LITinx) <sub>&#64;LITinx</sub> | **138** | 130 | 5 | 0 | 0 |
-| 117 | [Tilek](https://github.com/mansurrovv10) <sub>&#64;mansurrovv10</sub> | **135** | 99 | 6 | 0 | 0 |
-| 118 | [murat](https://github.com/jumasheff) <sub>&#64;jumasheff</sub> | **135** | 97 | 13 | 0 | 11 |
-| 119 | [Eldos Baktybekov](https://github.com/usbtypec1) <sub>&#64;usbtypec1</sub> | **134** | 124 | 5 | 1 | 0 |
-| 120 | [Azim Akmatov](https://github.com/akmatoff) <sub>&#64;akmatoff</sub> | **132** | 126 | 1 | 0 | 0 |
-| 121 | [Beknazar Uzbekov](https://github.com/TheNeoHacker07) <sub>&#64;TheNeoHacker07</sub> | **131** | 126 | 0 | 0 | 0 |
-| 122 | [Dastan Rakhmanzhanov](https://github.com/dastan0017) <sub>&#64;dastan0017</sub> | **130** | 115 | 8 | 0 | 0 |
-| 123 | [Zhaparov Baizak](https://github.com/RanQward) <sub>&#64;RanQward</sub> | **128** | 116 | 1 | 0 | 0 |
-| 124 | [It developer 😎](https://github.com/Nukesul) <sub>&#64;Nukesul</sub> | **125** | 115 | 0 | 0 | 0 |
-| 125 | [Кайрат](https://github.com/Kairat-Nobels) <sub>&#64;Kairat-Nobels</sub> | **124** | 99 | 0 | 0 | 0 |
-| 126 | [MoxForever](https://github.com/MoxForever) <sub>&#64;MoxForever</sub> | **120** | 118 | 0 | 0 | 0 |
-| 127 | [Kubanychbek Duishekeev](https://github.com/minbaevv) <sub>&#64;minbaevv</sub> | **119** | 87 | 0 | 0 | 0 |
-| 128 | [Manas](https://github.com/ManassAsylbek) <sub>&#64;ManassAsylbek</sub> | **118** | 110 | 5 | 0 | 0 |
-| 129 | [Adel](https://github.com/Abdihamitov) <sub>&#64;Abdihamitov</sub> | **118** | 77 | 9 | 0 | 0 |
-| 130 | [damilurg](https://github.com/damilurg) <sub>&#64;damilurg</sub> | **116** | 106 | 6 | 0 | 0 |
-| 131 | [Muhammaddiyor Rahmanov](https://github.com/Winston010n) <sub>&#64;Winston010n</sub> | **116** | 65 | 0 | 0 | 0 |
-| 132 | [Akunov4594](https://github.com/akunov45) <sub>&#64;akunov45</sub> | **115** | 95 | 1 | 0 | 0 |
-| 133 | [Zhoodarbek](https://github.com/aluvse) <sub>&#64;aluvse</sub> | **113** | 91 | 1 | 0 | 1 |
-| 134 | [Baibolot](https://github.com/archonveil) <sub>&#64;archonveil</sub> | **113** | 91 | 1 | 0 | 0 |
-| 135 | [Oleg Katkov](https://github.com/Lezh1k) <sub>&#64;Lezh1k</sub> | **111** | 106 | 2 | 2 | 0 |
-| 136 | [Temirlan Dzholdoshev](https://github.com/timdjol) <sub>&#64;timdjol</sub> | **110** | 82 | 10 | 0 | 1 |
+| 117 | [Temirlan Dzholdoshev](https://github.com/timdjol) <sub>&#64;timdjol</sub> | **138** | 104 | 14 | 0 | 1 |
+| 118 | [Tilek](https://github.com/mansurrovv10) <sub>&#64;mansurrovv10</sub> | **135** | 99 | 6 | 0 | 0 |
+| 119 | [murat](https://github.com/jumasheff) <sub>&#64;jumasheff</sub> | **135** | 97 | 13 | 0 | 11 |
+| 120 | [Eldos Baktybekov](https://github.com/usbtypec1) <sub>&#64;usbtypec1</sub> | **134** | 124 | 5 | 1 | 0 |
+| 121 | [Azim Akmatov](https://github.com/akmatoff) <sub>&#64;akmatoff</sub> | **132** | 126 | 1 | 0 | 0 |
+| 122 | [Beknazar Uzbekov](https://github.com/TheNeoHacker07) <sub>&#64;TheNeoHacker07</sub> | **131** | 126 | 0 | 0 | 0 |
+| 123 | [Dastan Rakhmanzhanov](https://github.com/dastan0017) <sub>&#64;dastan0017</sub> | **130** | 115 | 8 | 0 | 0 |
+| 124 | [Zhaparov Baizak](https://github.com/RanQward) <sub>&#64;RanQward</sub> | **128** | 116 | 1 | 0 | 0 |
+| 125 | [It developer 😎](https://github.com/Nukesul) <sub>&#64;Nukesul</sub> | **125** | 115 | 0 | 0 | 0 |
+| 126 | [Кайрат](https://github.com/Kairat-Nobels) <sub>&#64;Kairat-Nobels</sub> | **124** | 99 | 0 | 0 | 0 |
+| 127 | [MoxForever](https://github.com/MoxForever) <sub>&#64;MoxForever</sub> | **120** | 118 | 0 | 0 | 0 |
+| 128 | [Kubanychbek Duishekeev](https://github.com/minbaevv) <sub>&#64;minbaevv</sub> | **119** | 87 | 0 | 0 | 0 |
+| 129 | [Manas](https://github.com/ManassAsylbek) <sub>&#64;ManassAsylbek</sub> | **118** | 110 | 5 | 0 | 0 |
+| 130 | [Adel](https://github.com/Abdihamitov) <sub>&#64;Abdihamitov</sub> | **118** | 77 | 9 | 0 | 0 |
+| 131 | [damilurg](https://github.com/damilurg) <sub>&#64;damilurg</sub> | **116** | 106 | 6 | 0 | 0 |
+| 132 | [Muhammaddiyor Rahmanov](https://github.com/Winston010n) <sub>&#64;Winston010n</sub> | **116** | 65 | 0 | 0 | 0 |
+| 133 | [Akunov4594](https://github.com/akunov45) <sub>&#64;akunov45</sub> | **115** | 95 | 1 | 0 | 0 |
+| 134 | [Zhoodarbek](https://github.com/aluvse) <sub>&#64;aluvse</sub> | **113** | 91 | 1 | 0 | 1 |
+| 135 | [Baibolot](https://github.com/archonveil) <sub>&#64;archonveil</sub> | **113** | 91 | 1 | 0 | 0 |
+| 136 | [Oleg Katkov](https://github.com/Lezh1k) <sub>&#64;Lezh1k</sub> | **111** | 106 | 2 | 2 | 0 |
 | 137 | [Mika](https://github.com/Meerim22) <sub>&#64;Meerim22</sub> | **108** | 95 | 6 | 0 | 0 |
 | 138 | [Ainazik](https://github.com/zik30) <sub>&#64;zik30</sub> | **105** | 85 | 5 | 0 | 0 |
 | 139 | [Ivan Isekeev](https://github.com/vanarok) <sub>&#64;vanarok</sub> | **104** | 98 | 1 | 0 | 0 |
@@ -1439,7 +1439,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 869 of 2,063 discovered developers (1,194 awaiting measurement).
+- **Measured:** 869 of 2,094 discovered developers (1,225 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 19 of 89 in round 1.

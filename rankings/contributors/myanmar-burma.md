@@ -1316,18 +1316,18 @@
 | 472 | [May Thu Han](https://github.com/maythu-maythuhan) <sub>&#64;maythu-maythuhan</sub> | **10** | 8 | 0 | 0 | 0 |
 | 473 | [Shin Thant Phyo](https://github.com/NanGyeThote) <sub>&#64;NanGyeThote</sub> | **10** | 7 | 0 | 0 | 0 |
 | 474 | [Zin Wai Aung](https://github.com/zin-wai-aung) <sub>&#64;zin-wai-aung</sub> | **10** | 7 | 0 | 0 | 0 |
-| 475 | [G3nius&#95;Gery](https://github.com/geniusgery) <sub>&#64;geniusgery</sub> | **10** | 7 | 0 | 0 | 0 |
-| 476 | [Data Land Technology](https://github.com/datalandtechnology) <sub>&#64;datalandtechnology</sub> | **9** | 8 | 0 | 0 | 0 |
-| 477 | [Wai Hlaing Oo](https://github.com/waihlaingoo16) <sub>&#64;waihlaingoo16</sub> | **9** | 8 | 0 | 0 | 0 |
-| 478 | [Nanda Kyaw Win](https://github.com/Nandakyawwin) <sub>&#64;Nandakyawwin</sub> | **9** | 4 | 0 | 0 | 0 |
-| 479 | [Chit Ko Ko Win](https://github.com/chitkokowin) <sub>&#64;chitkokowin</sub> | **9** | 4 | 0 | 0 | 0 |
-| 480 | [Naing Naing Tun](https://github.com/developerNaingTun) <sub>&#64;developerNaingTun</sub> | **9** | 3 | 0 | 0 | 0 |
-| 481 | [Ruby Sparks](https://github.com/sparksruby) <sub>&#64;sparksruby</sub> | **9** | 0 | 0 | 0 | 0 |
-| 482 | [Ank Maw Khon](https://github.com/Nick4833) <sub>&#64;Nick4833</sub> | **8** | 7 | 0 | 0 | 0 |
-| 483 | [Pyae Phone Kyaw](https://github.com/pkphone) <sub>&#64;pkphone</sub> | **8** | 7 | 0 | 0 | 0 |
-| 484 | [Kaung Zin Lin](https://github.com/KaungZinLin) <sub>&#64;KaungZinLin</sub> | **8** | 7 | 0 | 0 | 0 |
-| 485 | [kaung-san-hein](https://github.com/kaung-san-hein) <sub>&#64;kaung-san-hein</sub> | **8** | 7 | 0 | 0 | 0 |
-| 486 | [Kyi Phyu Hnin Lwin](https://github.com/kyiphyuhninlwin) <sub>&#64;kyiphyuhninlwin</sub> | **8** | 6 | 0 | 0 | 0 |
+| 475 | [Data Land Technology](https://github.com/datalandtechnology) <sub>&#64;datalandtechnology</sub> | **9** | 8 | 0 | 0 | 0 |
+| 476 | [Wai Hlaing Oo](https://github.com/waihlaingoo16) <sub>&#64;waihlaingoo16</sub> | **9** | 8 | 0 | 0 | 0 |
+| 477 | [Nanda Kyaw Win](https://github.com/Nandakyawwin) <sub>&#64;Nandakyawwin</sub> | **9** | 4 | 0 | 0 | 0 |
+| 478 | [Chit Ko Ko Win](https://github.com/chitkokowin) <sub>&#64;chitkokowin</sub> | **9** | 4 | 0 | 0 | 0 |
+| 479 | [Naing Naing Tun](https://github.com/developerNaingTun) <sub>&#64;developerNaingTun</sub> | **9** | 3 | 0 | 0 | 0 |
+| 480 | [Ruby Sparks](https://github.com/sparksruby) <sub>&#64;sparksruby</sub> | **9** | 0 | 0 | 0 | 0 |
+| 481 | [Ank Maw Khon](https://github.com/Nick4833) <sub>&#64;Nick4833</sub> | **8** | 7 | 0 | 0 | 0 |
+| 482 | [Pyae Phone Kyaw](https://github.com/pkphone) <sub>&#64;pkphone</sub> | **8** | 7 | 0 | 0 | 0 |
+| 483 | [Kaung Zin Lin](https://github.com/KaungZinLin) <sub>&#64;KaungZinLin</sub> | **8** | 7 | 0 | 0 | 0 |
+| 484 | [kaung-san-hein](https://github.com/kaung-san-hein) <sub>&#64;kaung-san-hein</sub> | **8** | 7 | 0 | 0 | 0 |
+| 485 | [Kyi Phyu Hnin Lwin](https://github.com/kyiphyuhninlwin) <sub>&#64;kyiphyuhninlwin</sub> | **8** | 6 | 0 | 0 | 0 |
+| 486 | [G3nius&#95;Gery](https://github.com/geniusgery) <sub>&#64;geniusgery</sub> | **8** | 6 | 0 | 0 | 0 |
 | 487 | [Shane Khant Aung (roxorz)](https://github.com/shanekhantaun9) <sub>&#64;shanekhantaun9</sub> | **8** | 5 | 0 | 0 | 0 |
 | 488 | [KaungMinKhant](https://github.com/MinKhant21) <sub>&#64;MinKhant21</sub> | **8** | 5 | 1 | 0 | 0 |
 | 489 | [Linux Pinux](https://github.com/linux-pinux12) <sub>&#64;linux-pinux12</sub> | **8** | 5 | 0 | 0 | 0 |

@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/blanq"><b>Eckhardt-D/blanq</b></a><br><sub>An opinionated Nuxt starter to avoid the boilerplate work and ship faster</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>72</b></td>
 <td align="right">5</td>
 <td>Vue</td>
 </tr>
@@ -741,7 +741,7 @@
 | No language detected | 7 | ██▋ | 167 | #14 <a href="https://github.com/rigred/sandsifter-tests">rigred/sandsifter-tests</a> |
 | PHP | 4 | █▌ | 80 | #15 <a href="https://github.com/namibia/eHealth-Portal">namibia/eHealth-Portal</a> |
 | Shell | 3 | █▏ | 46 | #26 <a href="https://github.com/evertvorster/dualfisheye2equirectangular_ffmpeg_remap">evertvorster/dualfisheye2equirectangula…</a> |
-| Vue | 2 | ▊ | 90 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
+| Vue | 2 | ▊ | 89 | #6 <a href="https://github.com/Eckhardt-D/blanq">Eckhardt-D/blanq</a> |
 | C++ | 2 | ▊ | 54 | #12 <a href="https://github.com/rigred/SPD">rigred/SPD</a> |
 | Java | 2 | ▊ | 37 | #20 <a href="https://github.com/Fox520/pushyy">Fox520/pushyy</a> |
 | Vim Script | 1 | ▍ | 2.1k | #1 <a href="https://github.com/dolotech/ebook">dolotech/ebook</a> |

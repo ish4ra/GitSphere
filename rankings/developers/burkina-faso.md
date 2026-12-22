@@ -283,31 +283,31 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/astridgrace"><img src="https://avatars.githubusercontent.com/u/142365147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astridgrace"><b>astridgrace</b></a><br><sub>&#64;astridgrace</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">14</td>
-<td><sub>Ouagadougou, Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/mibienpanjoe"><img src="https://avatars.githubusercontent.com/u/221641553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mibienpanjoe"><b>PARE Mibienpan Joseph</b></a><br><sub>&#64;mibienpanjoe</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">49</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/SABF226"><img src="https://avatars.githubusercontent.com/u/208259631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SABF226"><b>SANON Ben</b></a><br><sub>&#64;SABF226</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">28</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/time-bandite"><img src="https://avatars.githubusercontent.com/u/6539924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/time-bandite"><b>André Sékou ZONGO</b></a><br><sub>&#64;time-bandite</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">21</td>
 <td><sub>Avenue de la Nation, Bobo-Dioulasso, Burkina Fa…</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/astridgrace"><img src="https://avatars.githubusercontent.com/u/142365147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astridgrace"><b>astridgrace</b></a><br><sub>&#64;astridgrace</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">14</td>
+<td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -1204,10 +1204,10 @@
 | 554 | [BAKOUAN Yipenè Jean de Dieu Eben-Ezer](https://github.com/Ebenezer-09) <sub>&#64;Ebenezer-09</sub> | **0** | 24 | <sub>Ouagadougou,Burkina Faso</sub> |
 | 555 | [NIKIEMA Kafono Armand Ramzi Archad](https://github.com/Nikara2) <sub>&#64;Nikara2</sub> | **0** | 21 | <sub>Ouagadougou</sub> |
 | 556 | [ARON VOKOUMA](https://github.com/aron733) <sub>&#64;aron733</sub> | **0** | 20 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 557 | [SEBGO ELVIS](https://github.com/DEVELVIS54) <sub>&#64;DEVELVIS54</sub> | **0** | 18 | <sub>Burkina Faso</sub> |
-| 558 | [Wend-passamde Ghislain DIPAMA](https://github.com/dipamaghislain) <sub>&#64;dipamaghislain</sub> | **0** | 18 | <sub>Burkina Faso</sub> |
-| 559 | [Pourou Tikayere Dominique](https://github.com/tikayere) <sub>&#64;tikayere</sub> | **0** | 18 | <sub>Ouagadougou</sub> |
-| 560 | [Nestor COMPAORE](https://github.com/open-tech-stack) <sub>&#64;open-tech-stack</sub> | **0** | 17 | <sub>Ouagadougou, BURKINA FASO</sub> |
+| 557 | [Nestor COMPAORE](https://github.com/open-tech-stack) <sub>&#64;open-tech-stack</sub> | **0** | 19 | <sub>Ouagadougou, BURKINA FASO</sub> |
+| 558 | [SEBGO ELVIS](https://github.com/DEVELVIS54) <sub>&#64;DEVELVIS54</sub> | **0** | 18 | <sub>Burkina Faso</sub> |
+| 559 | [Wend-passamde Ghislain DIPAMA](https://github.com/dipamaghislain) <sub>&#64;dipamaghislain</sub> | **0** | 18 | <sub>Burkina Faso</sub> |
+| 560 | [Pourou Tikayere Dominique](https://github.com/tikayere) <sub>&#64;tikayere</sub> | **0** | 18 | <sub>Ouagadougou</sub> |
 | 561 | [Kevin OUALI](https://github.com/ouali-nat) <sub>&#64;ouali-nat</sub> | **0** | 16 | <sub>Ouagadougou</sub> |
 | 562 | [Baguinébié Bazongo](https://github.com/bazongo) <sub>&#64;bazongo</sub> | **0** | 15 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 563 | [Berenger ZOUNGRANA](https://github.com/Berenger0131) <sub>&#64;Berenger0131</sub> | **0** | 15 | <sub>Burkina Faso</sub> |

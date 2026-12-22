@@ -733,11 +733,11 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **141** | 156 | <sub>Tunis, Tunisia</sub> |
-| 102 | [Atef Ben Ali](https://github.com/atefBB) <sub>&#64;atefBB</sub> | **137** | 792 | <sub>Douz, Tunisia</sub> |
+| 102 | [Atef Ben Ali](https://github.com/atefBB) <sub>&#64;atefBB</sub> | **136** | 792 | <sub>Douz, Tunisia</sub> |
 | 103 | [Mohamed Jeridi](https://github.com/amadich) <sub>&#64;amadich</sub> | **134** | 109 | <sub>Ariana, Tunisia</sub> |
 | 104 | [B0u3Zizi](https://github.com/B0u3Zizi) <sub>&#64;B0u3Zizi</sub> | **134** | 0 | <sub>Tunisia</sub> |
-| 105 | [Hadil Ben Abdallah](https://github.com/Hadil-Ben-Abdallah) <sub>&#64;Hadil-Ben-Abdallah</sub> | **131** | 36 | <sub>Tunisia</sub> |
-| 106 | [Mohamed Maatallah](https://github.com/Zephkek) <sub>&#64;Zephkek</sub> | **131** | 26 | <sub>Tunisia</sub> |
+| 105 | [Mohamed Maatallah](https://github.com/Zephkek) <sub>&#64;Zephkek</sub> | **132** | 26 | <sub>Tunisia</sub> |
+| 106 | [Hadil Ben Abdallah](https://github.com/Hadil-Ben-Abdallah) <sub>&#64;Hadil-Ben-Abdallah</sub> | **131** | 36 | <sub>Tunisia</sub> |
 | 107 | [Firas Melliti](https://github.com/firasmlt) <sub>&#64;firasmlt</sub> | **131** | 10 | <sub>Tunisia</sub> |
 | 108 | [Ons Hafi](https://github.com/onyxvail) <sub>&#64;onyxvail</sub> | **130** | 25 | <sub>Tunisia</sub> |
 | 109 | [Sahbi Bannour](https://github.com/sahbibannour) <sub>&#64;sahbibannour</sub> | **130** | 14 | <sub>tunisia</sub> |

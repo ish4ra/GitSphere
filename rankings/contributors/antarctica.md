@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 475</sub> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 476</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>475</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;73k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>476</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;73k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
 
 </div>
 
@@ -738,8 +738,8 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/53n90ku"><img src="https://avatars.githubusercontent.com/u/182217124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/53n90ku"><b>sengoku</b></a><br><sub>&#64;53n90ku · 5 followers</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">127</td>
+<td align="right"><b>154</b></td>
+<td align="right">131</td>
 <td align="right">8</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -791,6 +791,15 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/alaindemour"><img src="https://avatars.githubusercontent.com/u/208030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaindemour"><b>Alain Demour</b></a><br><sub>&#64;alaindemour · 5 followers</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">129</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/roprice"><img src="https://avatars.githubusercontent.com/u/19863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roprice"><b>Rowan</b></a><br><sub>&#64;roprice · 26 followers</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">131</td>
@@ -799,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/code-stepan"><img src="https://avatars.githubusercontent.com/u/108977209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/code-stepan"><b>StepanPEme</b></a><br><sub>&#64;code-stepan · 5 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">107</td>
@@ -808,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/Paradoxsh"><img src="https://avatars.githubusercontent.com/u/266874069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Paradoxsh"><b>paradoxsh</b></a><br><sub>&#64;Paradoxsh · 1 followers</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">121</td>
@@ -817,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/corn-snake"><img src="https://avatars.githubusercontent.com/u/39476773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/corn-snake"><b>cornsnake</b></a><br><sub>&#64;corn-snake · 0 followers</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">117</td>
@@ -826,7 +835,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Salmonlover69420"><img src="https://avatars.githubusercontent.com/u/83028073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Salmonlover69420"><b>Chimpanzee</b></a><br><sub>&#64;Salmonlover69420 · 1 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">130</td>
@@ -835,7 +844,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/nishyfishy0"><img src="https://avatars.githubusercontent.com/u/211752850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nishyfishy0"><b>nishyfishy</b></a><br><sub>&#64;nishyfishy0 · 0 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">124</td>
@@ -844,7 +853,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/justxilo"><img src="https://avatars.githubusercontent.com/u/232167622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justxilo"><b>xilo</b></a><br><sub>&#64;justxilo · 6 followers</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">127</td>
@@ -853,31 +862,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
-<td><a href="https://github.com/alaindemour"><img src="https://avatars.githubusercontent.com/u/208030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaindemour"><b>Alain Demour</b></a><br><sub>&#64;alaindemour · 5 followers</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">123</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">94</td>
-<td><a href="https://github.com/KeikoAyano"><img src="https://avatars.githubusercontent.com/u/107738723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KeikoAyano"><b>Shirika</b></a><br><sub>&#64;KeikoAyano · 4 followers</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">107</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/Antarctic-Singularity"><img src="https://avatars.githubusercontent.com/u/151589430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antarctic-Singularity"><b>Antarctic&#95;Singularity</b></a><br><sub>&#64;Antarctic-Singularity · 1 followers</sub></td>
 <td align="right"><b>123</b></td>
 <td align="right">117</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/KeikoAyano"><img src="https://avatars.githubusercontent.com/u/107738723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KeikoAyano"><b>Shirika</b></a><br><sub>&#64;KeikoAyano · 4 followers</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">103</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–475
+### Ranks 101–476
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–475</b></summary>
+<summary><b>Ranks 251–476</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1307,16 +1307,17 @@
 | 463 | [Brenticus Sanchezius](https://github.com/Brent-Sanchez) <sub>&#64;Brent-Sanchez</sub> | **1** | 0 | 0 | 0 | 1 |
 | 464 | [Bug](https://github.com/BugLandIlovebugsHELP) <sub>&#64;BugLandIlovebugsHELP</sub> | **1** | 0 | 0 | 0 | 0 |
 | 465 | [Dottie Beqiraj](https://github.com/dbeqiraj-cc) <sub>&#64;dbeqiraj-cc</sub> | **1** | 0 | 0 | 0 | 0 |
-| 466 | [EclipseFever](https://github.com/EclipseFever) <sub>&#64;EclipseFever</sub> | **1** | 0 | 0 | 0 | 0 |
-| 467 | [Ensatum](https://github.com/ensatum) <sub>&#64;ensatum</sub> | **1** | 0 | 0 | 0 | 0 |
-| 468 | [Jialin77777](https://github.com/Jialin77777) <sub>&#64;Jialin77777</sub> | **1** | 0 | 0 | 0 | 0 |
-| 469 | [moneriko](https://github.com/moneriko) <sub>&#64;moneriko</sub> | **1** | 0 | 0 | 0 | 0 |
-| 470 | [monsteroflove](https://github.com/monsteroflove) <sub>&#64;monsteroflove</sub> | **1** | 0 | 0 | 0 | 1 |
-| 471 | [VPS](https://github.com/Repoxitory) <sub>&#64;Repoxitory</sub> | **1** | 0 | 0 | 0 | 0 |
-| 472 | [Lapse](https://github.com/SekwangCity) <sub>&#64;SekwangCity</sub> | **1** | 0 | 0 | 0 | 0 |
-| 473 | [smitt](https://github.com/Smittual) <sub>&#64;Smittual</sub> | **1** | 0 | 0 | 0 | 1 |
-| 474 | [Switz](https://github.com/switz14) <sub>&#64;switz14</sub> | **1** | 0 | 0 | 0 | 0 |
-| 475 | [Zekken117](https://github.com/Zekken117) <sub>&#64;Zekken117</sub> | **1** | 0 | 0 | 0 | 0 |
+| 466 | [Dingus Maximus](https://github.com/dingus-maximus) <sub>&#64;dingus-maximus</sub> | **1** | 0 | 0 | 0 | 0 |
+| 467 | [EclipseFever](https://github.com/EclipseFever) <sub>&#64;EclipseFever</sub> | **1** | 0 | 0 | 0 | 0 |
+| 468 | [Ensatum](https://github.com/ensatum) <sub>&#64;ensatum</sub> | **1** | 0 | 0 | 0 | 0 |
+| 469 | [Jialin77777](https://github.com/Jialin77777) <sub>&#64;Jialin77777</sub> | **1** | 0 | 0 | 0 | 0 |
+| 470 | [moneriko](https://github.com/moneriko) <sub>&#64;moneriko</sub> | **1** | 0 | 0 | 0 | 0 |
+| 471 | [monsteroflove](https://github.com/monsteroflove) <sub>&#64;monsteroflove</sub> | **1** | 0 | 0 | 0 | 1 |
+| 472 | [VPS](https://github.com/Repoxitory) <sub>&#64;Repoxitory</sub> | **1** | 0 | 0 | 0 | 0 |
+| 473 | [Lapse](https://github.com/SekwangCity) <sub>&#64;SekwangCity</sub> | **1** | 0 | 0 | 0 | 0 |
+| 474 | [smitt](https://github.com/Smittual) <sub>&#64;Smittual</sub> | **1** | 0 | 0 | 0 | 1 |
+| 475 | [Switz](https://github.com/switz14) <sub>&#64;switz14</sub> | **1** | 0 | 0 | 0 | 0 |
+| 476 | [Zekken117](https://github.com/Zekken117) <sub>&#64;Zekken117</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1380,7 +1381,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 948 of 1,133 discovered developers (185 awaiting measurement).
+- **Measured:** 949 of 1,133 discovered developers (184 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

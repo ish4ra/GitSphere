@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 475</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 476</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -822,7 +822,7 @@
 | 188 | [Shaurya Verma](https://github.com/hoverdart) <sub>&#64;hoverdart</sub> | **5** | 35 | <sub>Antarctica</sub> |
 | 189 | [Alexander](https://github.com/UIBeardcore) <sub>&#64;UIBeardcore</sub> | **5** | 22 | <sub>Antarctica, DC</sub> |
 | 190 | [Paxton](https://github.com/PaxtonPenguin) <sub>&#64;PaxtonPenguin</sub> | **5** | 20 | <sub>Antarctica</sub> |
-| 191 | [Alain Demour](https://github.com/alaindemour) <sub>&#64;alaindemour</sub> | **5** | 16 | <sub>Antarctica</sub> |
+| 191 | [Alain Demour](https://github.com/alaindemour) <sub>&#64;alaindemour</sub> | **5** | 17 | <sub>Antarctica</sub> |
 | 192 | [sengoku](https://github.com/53n90ku) <sub>&#64;53n90ku</sub> | **5** | 15 | <sub>Antarctica</sub> |
 | 193 | [Michal Krzysztofowicz](https://github.com/mkrzysztofowicz) <sub>&#64;mkrzysztofowicz</sub> | **5** | 14 | <sub>Halley Research Station, Antarc…</sub> |
 | 194 | [Ankit Singh](https://github.com/ankitsinghind) <sub>&#64;ankitsinghind</sub> | **5** | 12 | <sub>Antarctica</sub> |

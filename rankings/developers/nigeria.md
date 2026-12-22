@@ -1045,87 +1045,87 @@
 | 403 | [koko&#95;codes](https://github.com/EnebeliEmmanuel) <sub>&#64;EnebeliEmmanuel</sub> | **136** | 190 | <sub>warri/Nigeria</sub> |
 | 404 | [HAKEEM GBAJABIAMILA](https://github.com/Haolag) <sub>&#64;Haolag</sub> | **136** | 151 | <sub>LAGOS-NIGERIA</sub> |
 | 405 | [Promise Nwhator](https://github.com/nwhator) <sub>&#64;nwhator</sub> | **136** | 98 | <sub>Nigeria</sub> |
-| 406 | [drsimplegraffiti](https://github.com/drsimplegraffiti) <sub>&#64;drsimplegraffiti</sub> | **136** | 97 | <sub>Nigeria</sub> |
-| 407 | [Jamiu Okanlawon](https://github.com/developerjamiu) <sub>&#64;developerjamiu</sub> | **135** | 83 | <sub>Lagos, Nigeria</sub> |
-| 408 | [Maximus](https://github.com/maxi-musz) <sub>&#64;maxi-musz</sub> | **135** | 79 | <sub>Osun State</sub> |
-| 409 | [Clinton Eromosele Akhia](https://github.com/A1clinton) <sub>&#64;A1clinton</sub> | **135** | 6 | <sub>Edo state</sub> |
-| 410 | [Fidel Agbu](https://github.com/Aldanoah) <sub>&#64;Aldanoah</sub> | **135** | 3 | <sub>Abuja, Nigeria</sub> |
-| 411 | [Marvelous Solomon](https://github.com/solomonmarvel97) <sub>&#64;solomonmarvel97</sub> | **134** | 210 | <sub>Lagos, Nigeria</sub> |
-| 412 | [Innocent Chukwuemeka](https://github.com/Innocent9712) <sub>&#64;Innocent9712</sub> | **134** | 120 | <sub>Nigeria</sub> |
-| 413 | [Hephzibah Owoma](https://github.com/hephzibahij) <sub>&#64;hephzibahij</sub> | **134** | 63 | <sub>Port-harcourt, Rivers state</sub> |
-| 414 | [SMART](https://github.com/smartcloud2023) <sub>&#64;smartcloud2023</sub> | **134** | 35 | <sub>ActivEdge Technologies, 4b Utom…</sub> |
-| 415 | [Abaz Udosen](https://github.com/abazudosen) <sub>&#64;abazudosen</sub> | **134** | 31 | <sub>Abuja, Nigeria</sub> |
-| 416 | [Ajayi Hope Oluwadunsin](https://github.com/queennihny2) <sub>&#64;queennihny2</sub> | **134** | 1 | <sub>Abuja</sub> |
-| 417 | [zhikargo](https://github.com/zhikargo) <sub>&#64;zhikargo</sub> | **134** | 1 | <sub>Osogbo,Osun,Nigeria</sub> |
-| 418 | [John Olawale](https://github.com/mojoblanco) <sub>&#64;mojoblanco</sub> | **133** | 71 | <sub>Lagos, Nigeria</sub> |
-| 419 | [Kolapo Mayowa](https://github.com/mayork230) <sub>&#64;mayork230</sub> | **133** | 44 | <sub>Nigeria</sub> |
-| 420 | [Adebayo Michael](https://github.com/mcgamma04) <sub>&#64;mcgamma04</sub> | **133** | 44 | <sub>Nigeria</sub> |
+| 406 | [Jamiu Okanlawon](https://github.com/developerjamiu) <sub>&#64;developerjamiu</sub> | **136** | 83 | <sub>Lagos, Nigeria</sub> |
+| 407 | [Maximus](https://github.com/maxi-musz) <sub>&#64;maxi-musz</sub> | **135** | 79 | <sub>Osun State</sub> |
+| 408 | [Clinton Eromosele Akhia](https://github.com/A1clinton) <sub>&#64;A1clinton</sub> | **135** | 6 | <sub>Edo state</sub> |
+| 409 | [Marvelous Solomon](https://github.com/solomonmarvel97) <sub>&#64;solomonmarvel97</sub> | **134** | 210 | <sub>Lagos, Nigeria</sub> |
+| 410 | [Innocent Chukwuemeka](https://github.com/Innocent9712) <sub>&#64;Innocent9712</sub> | **134** | 120 | <sub>Nigeria</sub> |
+| 411 | [drsimplegraffiti](https://github.com/drsimplegraffiti) <sub>&#64;drsimplegraffiti</sub> | **134** | 97 | <sub>Nigeria</sub> |
+| 412 | [Hephzibah Owoma](https://github.com/hephzibahij) <sub>&#64;hephzibahij</sub> | **134** | 63 | <sub>Port-harcourt, Rivers state</sub> |
+| 413 | [SMART](https://github.com/smartcloud2023) <sub>&#64;smartcloud2023</sub> | **134** | 35 | <sub>ActivEdge Technologies, 4b Utom…</sub> |
+| 414 | [Abaz Udosen](https://github.com/abazudosen) <sub>&#64;abazudosen</sub> | **134** | 31 | <sub>Abuja, Nigeria</sub> |
+| 415 | [Ajayi Hope Oluwadunsin](https://github.com/queennihny2) <sub>&#64;queennihny2</sub> | **134** | 1 | <sub>Abuja</sub> |
+| 416 | [zhikargo](https://github.com/zhikargo) <sub>&#64;zhikargo</sub> | **134** | 1 | <sub>Osogbo,Osun,Nigeria</sub> |
+| 417 | [John Olawale](https://github.com/mojoblanco) <sub>&#64;mojoblanco</sub> | **133** | 71 | <sub>Lagos, Nigeria</sub> |
+| 418 | [Kolapo Mayowa](https://github.com/mayork230) <sub>&#64;mayork230</sub> | **133** | 44 | <sub>Nigeria</sub> |
+| 419 | [Adebayo Michael](https://github.com/mcgamma04) <sub>&#64;mcgamma04</sub> | **133** | 44 | <sub>Nigeria</sub> |
+| 420 | [Banky](https://github.com/Nonines) <sub>&#64;Nonines</sub> | **133** | 14 | <sub>Nigeria</sub> |
 | 421 | [Otutu Anslem Onyebuchi](https://github.com/Otutu11) <sub>&#64;Otutu11</sub> | **132** | 71 | <sub>Portharcourt,Rivers State, Nige…</sub> |
-| 422 | [Abass A.](https://github.com/IbnAbass1401) <sub>&#64;IbnAbass1401</sub> | **132** | 26 | <sub>Nigeria</sub> |
-| 423 | [Ifediora Precious Chidiebere](https://github.com/nexusauth0-cloud) <sub>&#64;nexusauth0-cloud</sub> | **132** | 26 | <sub>GwaGwalada, Abuja &#124; REMOTE</sub> |
-| 424 | [Musa Ibrahim](https://github.com/darangi) <sub>&#64;darangi</sub> | **132** | 17 | <sub>Abuja, Nigeria</sub> |
-| 425 | [Idealwilliam](https://github.com/Idealwilliam) <sub>&#64;Idealwilliam</sub> | **132** | 0 | <sub>Abuja, Nigeria</sub> |
-| 426 | [Noble Osinachi](https://github.com/NobleOsinachi) <sub>&#64;NobleOsinachi</sub> | **131** | 344 | <sub>Lagos, Nigeria</sub> |
-| 427 | [Afees Lawal](https://github.com/moderateepheezy) <sub>&#64;moderateepheezy</sub> | **131** | 106 | <sub>Nigeria</sub> |
-| 428 | [Fab the Analyst](https://github.com/Fabluchy) <sub>&#64;Fabluchy</sub> | **131** | 61 | <sub>Kaduna</sub> |
-| 429 | [Samuel Olamide](https://github.com/gold-olar) <sub>&#64;gold-olar</sub> | **131** | 57 | <sub>Lagos, Nigeria</sub> |
-| 430 | [Adetokun Halimat](https://github.com/AdetokunAdenike) <sub>&#64;AdetokunAdenike</sub> | **131** | 51 | <sub>Nigeria</sub> |
-| 431 | [ABASIUBONG ESINWO](https://github.com/abasiubongesinwo) <sub>&#64;abasiubongesinwo</sub> | **131** | 10 | <sub>NIGERIA</sub> |
-| 432 | [Ejomafuvwe Matt Ofonodo](https://github.com/ofonodomatt) <sub>&#64;ofonodomatt</sub> | **131** | 5 | <sub>Warri, Delta</sub> |
-| 433 | [Treasure Ajefu](https://github.com/CyberGeni) <sub>&#64;CyberGeni</sub> | **130** | 145 | <sub>Nigeria</sub> |
-| 434 | [Nafisa Lawal Idris](https://github.com/nafisalawalidris) <sub>&#64;nafisalawalidris</sub> | **130** | 74 | <sub>Nigeria</sub> |
-| 435 | [Owolabi Pius](https://github.com/opius2017) <sub>&#64;opius2017</sub> | **130** | 60 | <sub>Abuja Nigeria</sub> |
-| 436 | [Chilezie Reginald Unachukwu](https://github.com/chilas) <sub>&#64;chilas</sub> | **130** | 34 | <sub>Lagos, Nigeria</sub> |
-| 437 | [Marvelous Anyatonwu Edwards](https://github.com/Marvyeddy) <sub>&#64;Marvyeddy</sub> | **130** | 25 | <sub>Nigeria</sub> |
-| 438 | [Sunnyx7](https://github.com/Sunnyx7) <sub>&#64;Sunnyx7</sub> | **130** | 2 | <sub>Nigeria</sub> |
-| 439 | [Blessing Krofegha](https://github.com/krofax) <sub>&#64;krofax</sub> | **129** | 193 | <sub>lagos nigeria</sub> |
-| 440 | [Peter Abahim](https://github.com/Pero4l) <sub>&#64;Pero4l</sub> | **129** | 150 | <sub>Jos Nigeria</sub> |
-| 441 | [Adeshola Adewale](https://github.com/Eshy10) <sub>&#64;Eshy10</sub> | **129** | 69 | <sub>Lagos, Nigeria</sub> |
-| 442 | [Glover Olaoluwa](https://github.com/gloverola) <sub>&#64;gloverola</sub> | **129** | 57 | <sub>Lagos, Nigeria</sub> |
-| 443 | [Taslim Oseni](https://github.com/TaslimOseni) <sub>&#64;TaslimOseni</sub> | **129** | 41 | <sub>Lagos, Nigeria</sub> |
-| 444 | [Philip Nwokedi](https://github.com/philAlgorithms) <sub>&#64;philAlgorithms</sub> | **129** | 21 | <sub>Nigeria</sub> |
-| 445 | [Amodu Timothy](https://github.com/walezy) <sub>&#64;walezy</sub> | **129** | 1 | <sub>Nigeria</sub> |
-| 446 | [Ibiang Emmanuel](https://github.com/nuelScript) <sub>&#64;nuelScript</sub> | **128** | 42 | <sub>Lagos, Nigeria</sub> |
-| 447 | [ibkdizzu](https://github.com/ibkdizzu) <sub>&#64;ibkdizzu</sub> | **128** | 34 | <sub>Lagos, Nigeria</sub> |
-| 448 | [Mary Anene](https://github.com/Oluchi5) <sub>&#64;Oluchi5</sub> | **128** | 10 | <sub>Nigeria</sub> |
-| 449 | [Stephen Oyewole](https://github.com/stephinnoyewole) <sub>&#64;stephinnoyewole</sub> | **128** | 3 | <sub>Kano,Nigeria</sub> |
-| 450 | [Daniel Olowoniyi](https://github.com/Danztee) <sub>&#64;Danztee</sub> | **127** | 209 | <sub>Kwara, Nigeria</sub> |
-| 451 | [Taiwo Amao](https://github.com/TaiwoAmao) <sub>&#64;TaiwoAmao</sub> | **127** | 197 | <sub>Lagos State, Nigeria</sub> |
-| 452 | [Kenechukwu Akubue](https://github.com/kengoon) <sub>&#64;kengoon</sub> | **127** | 166 | <sub>Lagos, Nigeria</sub> |
-| 453 | [Ilyas Rufai](https://github.com/rufilboss) <sub>&#64;rufilboss</sub> | **127** | 72 | <sub>Nigeria</sub> |
-| 454 | [Sodiq Muhammed](https://github.com/msodiq19) <sub>&#64;msodiq19</sub> | **127** | 53 | <sub>Lagos, Nigeria</sub> |
-| 455 | [Arimiyahu Muhammad-awwal](https://github.com/aremia) <sub>&#64;aremia</sub> | **127** | 6 | <sub>Nigeria</sub> |
-| 456 | [Fastolpen](https://github.com/fastolpen) <sub>&#64;fastolpen</sub> | **127** | 1 | <sub>Nigeria</sub> |
-| 457 | [BLARD](https://github.com/Blard-omu) <sub>&#64;Blard-omu</sub> | **126** | 162 | <sub>Lagos, Nigeria</sub> |
-| 458 | [Michael Kalango](https://github.com/moak13) <sub>&#64;moak13</sub> | **126** | 115 | <sub>Lagos</sub> |
-| 459 | [Taiwo &quot;Jeremy&quot; Boluwatife](https://github.com/blyncnov) <sub>&#64;blyncnov</sub> | **126** | 106 | <sub>Lagos, Nigeria</sub> |
-| 460 | [Kasiemobi Eke](https://github.com/ekekasiemobi) <sub>&#64;ekekasiemobi</sub> | **126** | 89 | <sub>Abuja</sub> |
-| 461 | [TERENCE ONYEWEKE](https://github.com/Terenceonye) <sub>&#64;Terenceonye</sub> | **126** | 76 | <sub>Obinze, Owerri, Imo State</sub> |
-| 462 | [Fatai Ayeloja](https://github.com/fayeloja) <sub>&#64;fayeloja</sub> | **126** | 44 | <sub>Nigeria</sub> |
-| 463 | [Ada Nduka Oyom](https://github.com/Kolokodess) <sub>&#64;Kolokodess</sub> | **126** | 27 | <sub>Lagos, Nigeria</sub> |
-| 464 | [Banky](https://github.com/Nonines) <sub>&#64;Nonines</sub> | **126** | 14 | <sub>Nigeria</sub> |
-| 465 | [Agi Celestial](https://github.com/agicelestial) <sub>&#64;agicelestial</sub> | **126** | 3 | <sub>Port Harcourt, Nigeria</sub> |
-| 466 | [Creator Kenzy 💙](https://github.com/kenzycodex) <sub>&#64;kenzycodex</sub> | **125** | 75 | <sub>Nigeria</sub> |
-| 467 | [Toyyib OLANREWAJU](https://github.com/braviaprime) <sub>&#64;braviaprime</sub> | **125** | 33 | <sub>Ilorin, Nigeria</sub> |
-| 468 | [Eki Victory](https://github.com/ekivictory1) <sub>&#64;ekivictory1</sub> | **125** | 26 | <sub>Delta State, Nigeria</sub> |
-| 469 | [Klassifiednero](https://github.com/Klassifiednero) <sub>&#64;Klassifiednero</sub> | **125** | 7 | <sub>NigerDelta, Nigeria</sub> |
-| 470 | [Emmanuel Oluwole Mojiboye](https://github.com/Emzzy241) <sub>&#64;Emzzy241</sub> | **124** | 298 | <sub>Lagos , Nigeria</sub> |
-| 471 | [Oladipupo Akorede](https://github.com/oladips772) <sub>&#64;oladips772</sub> | **124** | 132 | <sub>Lagos / Abuja</sub> |
-| 472 | [Tobi Adesokan](https://github.com/tobisamcode) <sub>&#64;tobisamcode</sub> | **124** | 123 | <sub>Lagos, Nigeria</sub> |
-| 473 | [Ibukun Alesinloye](https://github.com/highb33kay) <sub>&#64;highb33kay</sub> | **124** | 110 | <sub>Nigeria</sub> |
-| 474 | [Bella Oyedele](https://github.com/allebd) <sub>&#64;allebd</sub> | **124** | 94 | <sub>Lagos, Nigeria</sub> |
-| 475 | [Idongesit Ukpong](https://github.com/IdyUkpong) <sub>&#64;IdyUkpong</sub> | **124** | 16 | <sub>Nigeria</sub> |
-| 476 | [Ezekiel Imoudu Samson](https://github.com/samdurance) <sub>&#64;samdurance</sub> | **124** | 2 | <sub>Nigeria</sub> |
-| 477 | [Destiny Ed](https://github.com/Destiny-Ed) <sub>&#64;Destiny-Ed</sub> | **123** | 139 | <sub>Nigeria</sub> |
-| 478 | [Kayode](https://github.com/zt4ff) <sub>&#64;zt4ff</sub> | **123** | 38 | <sub>Lagos</sub> |
-| 479 | [Femi Falana](https://github.com/myfemi2002) <sub>&#64;myfemi2002</sub> | **123** | 34 | <sub>Lagos, Nigeria</sub> |
-| 480 | [Emmanuel Omale](https://github.com/EmmanuelOmale) <sub>&#64;EmmanuelOmale</sub> | **123** | 33 | <sub>Lagos, Nigeria.</sub> |
-| 481 | [Muideen Fatoyinbo](https://github.com/cuteman9969) <sub>&#64;cuteman9969</sub> | **123** | 4 | <sub>Lagos</sub> |
-| 482 | [Asaolu Elijah](https://github.com/AsaoluElijah) <sub>&#64;AsaoluElijah</sub> | **122** | 169 | <sub>Nigeria</sub> |
-| 483 | [Hassan Sani](https://github.com/inidaname) <sub>&#64;inidaname</sub> | **122** | 101 | <sub>Abuja, Nigeria</sub> |
-| 484 | [Obomhese Raphael](https://github.com/Obomhese-Raphael) <sub>&#64;Obomhese-Raphael</sub> | **122** | 76 | <sub>Nigeria</sub> |
-| 485 | [Kenechi Ifeanyi](https://github.com/kayprogrammer) <sub>&#64;kayprogrammer</sub> | **122** | 73 | <sub>Lagos, Nigeria</sub> |
-| 486 | [Chidera Odo](https://github.com/PrincessCS) <sub>&#64;PrincessCS</sub> | **122** | 51 | <sub>Nigeria</sub> |
+| 422 | [Chidera Odo](https://github.com/PrincessCS) <sub>&#64;PrincessCS</sub> | **132** | 51 | <sub>Nigeria</sub> |
+| 423 | [Abass A.](https://github.com/IbnAbass1401) <sub>&#64;IbnAbass1401</sub> | **132** | 26 | <sub>Nigeria</sub> |
+| 424 | [Ifediora Precious Chidiebere](https://github.com/nexusauth0-cloud) <sub>&#64;nexusauth0-cloud</sub> | **132** | 26 | <sub>GwaGwalada, Abuja &#124; REMOTE</sub> |
+| 425 | [Musa Ibrahim](https://github.com/darangi) <sub>&#64;darangi</sub> | **132** | 17 | <sub>Abuja, Nigeria</sub> |
+| 426 | [Idealwilliam](https://github.com/Idealwilliam) <sub>&#64;Idealwilliam</sub> | **132** | 0 | <sub>Abuja, Nigeria</sub> |
+| 427 | [Noble Osinachi](https://github.com/NobleOsinachi) <sub>&#64;NobleOsinachi</sub> | **131** | 344 | <sub>Lagos, Nigeria</sub> |
+| 428 | [Oladipupo Akorede](https://github.com/oladips772) <sub>&#64;oladips772</sub> | **131** | 132 | <sub>Lagos / Abuja</sub> |
+| 429 | [Afees Lawal](https://github.com/moderateepheezy) <sub>&#64;moderateepheezy</sub> | **131** | 106 | <sub>Nigeria</sub> |
+| 430 | [Fab the Analyst](https://github.com/Fabluchy) <sub>&#64;Fabluchy</sub> | **131** | 62 | <sub>Kaduna</sub> |
+| 431 | [Samuel Olamide](https://github.com/gold-olar) <sub>&#64;gold-olar</sub> | **131** | 57 | <sub>Lagos, Nigeria</sub> |
+| 432 | [Adetokun Halimat](https://github.com/AdetokunAdenike) <sub>&#64;AdetokunAdenike</sub> | **131** | 51 | <sub>Nigeria</sub> |
+| 433 | [ABASIUBONG ESINWO](https://github.com/abasiubongesinwo) <sub>&#64;abasiubongesinwo</sub> | **131** | 10 | <sub>NIGERIA</sub> |
+| 434 | [Ejomafuvwe Matt Ofonodo](https://github.com/ofonodomatt) <sub>&#64;ofonodomatt</sub> | **131** | 5 | <sub>Warri, Delta</sub> |
+| 435 | [Fidel Agbu](https://github.com/Aldanoah) <sub>&#64;Aldanoah</sub> | **131** | 3 | <sub>Abuja, Nigeria</sub> |
+| 436 | [Treasure Ajefu](https://github.com/CyberGeni) <sub>&#64;CyberGeni</sub> | **130** | 145 | <sub>Nigeria</sub> |
+| 437 | [Nafisa Lawal Idris](https://github.com/nafisalawalidris) <sub>&#64;nafisalawalidris</sub> | **130** | 74 | <sub>Nigeria</sub> |
+| 438 | [Owolabi Pius](https://github.com/opius2017) <sub>&#64;opius2017</sub> | **130** | 60 | <sub>Abuja Nigeria</sub> |
+| 439 | [Marvelous Anyatonwu Edwards](https://github.com/Marvyeddy) <sub>&#64;Marvyeddy</sub> | **130** | 24 | <sub>Nigeria</sub> |
+| 440 | [Sunnyx7](https://github.com/Sunnyx7) <sub>&#64;Sunnyx7</sub> | **130** | 2 | <sub>Nigeria</sub> |
+| 441 | [Blessing Krofegha](https://github.com/krofax) <sub>&#64;krofax</sub> | **129** | 193 | <sub>lagos nigeria</sub> |
+| 442 | [Peter Abahim](https://github.com/Pero4l) <sub>&#64;Pero4l</sub> | **129** | 150 | <sub>Jos Nigeria</sub> |
+| 443 | [Adeshola Adewale](https://github.com/Eshy10) <sub>&#64;Eshy10</sub> | **129** | 69 | <sub>Lagos, Nigeria</sub> |
+| 444 | [Glover Olaoluwa](https://github.com/gloverola) <sub>&#64;gloverola</sub> | **129** | 57 | <sub>Lagos, Nigeria</sub> |
+| 445 | [Taslim Oseni](https://github.com/TaslimOseni) <sub>&#64;TaslimOseni</sub> | **129** | 41 | <sub>Lagos, Nigeria</sub> |
+| 446 | [Chilezie Reginald Unachukwu](https://github.com/chilas) <sub>&#64;chilas</sub> | **129** | 34 | <sub>Lagos, Nigeria</sub> |
+| 447 | [Philip Nwokedi](https://github.com/philAlgorithms) <sub>&#64;philAlgorithms</sub> | **129** | 21 | <sub>Nigeria</sub> |
+| 448 | [Amodu Timothy](https://github.com/walezy) <sub>&#64;walezy</sub> | **129** | 1 | <sub>Nigeria</sub> |
+| 449 | [Ibiang Emmanuel](https://github.com/nuelScript) <sub>&#64;nuelScript</sub> | **128** | 42 | <sub>Lagos, Nigeria</sub> |
+| 450 | [ibkdizzu](https://github.com/ibkdizzu) <sub>&#64;ibkdizzu</sub> | **128** | 34 | <sub>Lagos, Nigeria</sub> |
+| 451 | [Mary Anene](https://github.com/Oluchi5) <sub>&#64;Oluchi5</sub> | **128** | 10 | <sub>Nigeria</sub> |
+| 452 | [Stephen Oyewole](https://github.com/stephinnoyewole) <sub>&#64;stephinnoyewole</sub> | **128** | 3 | <sub>Kano,Nigeria</sub> |
+| 453 | [Daniel Olowoniyi](https://github.com/Danztee) <sub>&#64;Danztee</sub> | **127** | 209 | <sub>Kwara, Nigeria</sub> |
+| 454 | [Taiwo Amao](https://github.com/TaiwoAmao) <sub>&#64;TaiwoAmao</sub> | **127** | 197 | <sub>Lagos State, Nigeria</sub> |
+| 455 | [Kenechukwu Akubue](https://github.com/kengoon) <sub>&#64;kengoon</sub> | **127** | 166 | <sub>Lagos, Nigeria</sub> |
+| 456 | [Ilyas Rufai](https://github.com/rufilboss) <sub>&#64;rufilboss</sub> | **127** | 72 | <sub>Nigeria</sub> |
+| 457 | [Sodiq Muhammed](https://github.com/msodiq19) <sub>&#64;msodiq19</sub> | **127** | 53 | <sub>Lagos, Nigeria</sub> |
+| 458 | [Arimiyahu Muhammad-awwal](https://github.com/aremia) <sub>&#64;aremia</sub> | **127** | 6 | <sub>Nigeria</sub> |
+| 459 | [Fastolpen](https://github.com/fastolpen) <sub>&#64;fastolpen</sub> | **127** | 1 | <sub>Nigeria</sub> |
+| 460 | [BLARD](https://github.com/Blard-omu) <sub>&#64;Blard-omu</sub> | **126** | 162 | <sub>Lagos, Nigeria</sub> |
+| 461 | [Michael Kalango](https://github.com/moak13) <sub>&#64;moak13</sub> | **126** | 115 | <sub>Lagos</sub> |
+| 462 | [Taiwo &quot;Jeremy&quot; Boluwatife](https://github.com/blyncnov) <sub>&#64;blyncnov</sub> | **126** | 106 | <sub>Lagos, Nigeria</sub> |
+| 463 | [Kasiemobi Eke](https://github.com/ekekasiemobi) <sub>&#64;ekekasiemobi</sub> | **126** | 89 | <sub>Abuja</sub> |
+| 464 | [TERENCE ONYEWEKE](https://github.com/Terenceonye) <sub>&#64;Terenceonye</sub> | **126** | 76 | <sub>Obinze, Owerri, Imo State</sub> |
+| 465 | [Fatai Ayeloja](https://github.com/fayeloja) <sub>&#64;fayeloja</sub> | **126** | 44 | <sub>Nigeria</sub> |
+| 466 | [Ada Nduka Oyom](https://github.com/Kolokodess) <sub>&#64;Kolokodess</sub> | **126** | 27 | <sub>Lagos, Nigeria</sub> |
+| 467 | [Agi Celestial](https://github.com/agicelestial) <sub>&#64;agicelestial</sub> | **126** | 3 | <sub>Port Harcourt, Nigeria</sub> |
+| 468 | [Creator Kenzy 💙](https://github.com/kenzycodex) <sub>&#64;kenzycodex</sub> | **125** | 75 | <sub>Nigeria</sub> |
+| 469 | [Toyyib OLANREWAJU](https://github.com/braviaprime) <sub>&#64;braviaprime</sub> | **125** | 33 | <sub>Ilorin, Nigeria</sub> |
+| 470 | [Eki Victory](https://github.com/ekivictory1) <sub>&#64;ekivictory1</sub> | **125** | 26 | <sub>Delta State, Nigeria</sub> |
+| 471 | [Klassifiednero](https://github.com/Klassifiednero) <sub>&#64;Klassifiednero</sub> | **125** | 7 | <sub>NigerDelta, Nigeria</sub> |
+| 472 | [Emmanuel Oluwole Mojiboye](https://github.com/Emzzy241) <sub>&#64;Emzzy241</sub> | **124** | 298 | <sub>Lagos , Nigeria</sub> |
+| 473 | [Tobi Adesokan](https://github.com/tobisamcode) <sub>&#64;tobisamcode</sub> | **124** | 123 | <sub>Lagos, Nigeria</sub> |
+| 474 | [Ibukun Alesinloye](https://github.com/highb33kay) <sub>&#64;highb33kay</sub> | **124** | 110 | <sub>Nigeria</sub> |
+| 475 | [Bella Oyedele](https://github.com/allebd) <sub>&#64;allebd</sub> | **124** | 94 | <sub>Lagos, Nigeria</sub> |
+| 476 | [Idongesit Ukpong](https://github.com/IdyUkpong) <sub>&#64;IdyUkpong</sub> | **124** | 16 | <sub>Nigeria</sub> |
+| 477 | [Ezekiel Imoudu Samson](https://github.com/samdurance) <sub>&#64;samdurance</sub> | **124** | 2 | <sub>Nigeria</sub> |
+| 478 | [Destiny Ed](https://github.com/Destiny-Ed) <sub>&#64;Destiny-Ed</sub> | **123** | 139 | <sub>Nigeria</sub> |
+| 479 | [Kayode](https://github.com/zt4ff) <sub>&#64;zt4ff</sub> | **123** | 38 | <sub>Lagos</sub> |
+| 480 | [Femi Falana](https://github.com/myfemi2002) <sub>&#64;myfemi2002</sub> | **123** | 34 | <sub>Lagos, Nigeria</sub> |
+| 481 | [Emmanuel Omale](https://github.com/EmmanuelOmale) <sub>&#64;EmmanuelOmale</sub> | **123** | 33 | <sub>Lagos, Nigeria.</sub> |
+| 482 | [Muideen Fatoyinbo](https://github.com/cuteman9969) <sub>&#64;cuteman9969</sub> | **123** | 4 | <sub>Lagos</sub> |
+| 483 | [Asaolu Elijah](https://github.com/AsaoluElijah) <sub>&#64;AsaoluElijah</sub> | **122** | 169 | <sub>Nigeria</sub> |
+| 484 | [Hassan Sani](https://github.com/inidaname) <sub>&#64;inidaname</sub> | **122** | 101 | <sub>Abuja, Nigeria</sub> |
+| 485 | [Obomhese Raphael](https://github.com/Obomhese-Raphael) <sub>&#64;Obomhese-Raphael</sub> | **122** | 76 | <sub>Nigeria</sub> |
+| 486 | [Kenechi Ifeanyi](https://github.com/kayprogrammer) <sub>&#64;kayprogrammer</sub> | **122** | 73 | <sub>Lagos, Nigeria</sub> |
 | 487 | [Suleiman Bashiru](https://github.com/suleimanbashiru) <sub>&#64;suleimanbashiru</sub> | **122** | 46 | <sub>Lagos, Nigeria</sub> |
 | 488 | [Nzube Uwakwe](https://github.com/Nzube-ctrl) <sub>&#64;Nzube-ctrl</sub> | **122** | 41 | <sub>Nigeria</sub> |
 | 489 | [Robert John](https://github.com/securetorobert) <sub>&#64;securetorobert</sub> | **122** | 33 | <sub>Nigeria</sub> |

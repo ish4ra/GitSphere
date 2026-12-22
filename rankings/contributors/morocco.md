@@ -1224,9 +1224,9 @@
 | 380 | [Younes Noufair](https://github.com/UNES97) <sub>&#64;UNES97</sub> | **51** | 27 | 0 | 0 | 1 |
 | 381 | [Yassine Bridi](https://github.com/yassinebridi) <sub>&#64;yassinebridi</sub> | **50** | 44 | 3 | 0 | 0 |
 | 382 | [Rachid Saadi](https://github.com/mr-kasper) <sub>&#64;mr-kasper</sub> | **50** | 40 | 2 | 0 | 0 |
-| 383 | [Achaghour zakaria](https://github.com/zakaria-achaghour) <sub>&#64;zakaria-achaghour</sub> | **49** | 45 | 4 | 0 | 0 |
-| 384 | [Mohamed Moulay](https://github.com/Medmly20208) <sub>&#64;Medmly20208</sub> | **49** | 37 | 8 | 0 | 0 |
-| 385 | [Mohamed Khaldi](https://github.com/khaldi-med) <sub>&#64;khaldi-med</sub> | **48** | 44 | 0 | 0 | 0 |
+| 383 | [Mohamed Khaldi](https://github.com/khaldi-med) <sub>&#64;khaldi-med</sub> | **49** | 45 | 0 | 0 | 0 |
+| 384 | [Achaghour zakaria](https://github.com/zakaria-achaghour) <sub>&#64;zakaria-achaghour</sub> | **49** | 45 | 4 | 0 | 0 |
+| 385 | [Mohamed Moulay](https://github.com/Medmly20208) <sub>&#64;Medmly20208</sub> | **49** | 37 | 8 | 0 | 0 |
 | 386 | [Nouhaila Elhaou](https://github.com/nihalnouha) <sub>&#64;nihalnouha</sub> | **48** | 43 | 0 | 0 | 0 |
 | 387 | [Youssef Arrassen](https://github.com/youssef02) <sub>&#64;youssef02</sub> | **48** | 36 | 0 | 1 | 1 |
 | 388 | [the lurking legend](https://github.com/Zouhair-Boulahlib) <sub>&#64;Zouhair-Boulahlib</sub> | **48** | 30 | 0 | 0 | 0 |
@@ -1629,7 +1629,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 852 of 2,387 discovered developers (1,535 awaiting measurement).
+- **Measured:** 852 of 2,392 discovered developers (1,540 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 173 in round 1.

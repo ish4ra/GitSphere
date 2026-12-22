@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist</sub></td>
-<td align="right"><b>14,204</b></td>
+<td align="right"><b>14,205</b></td>
 <td align="right">852</td>
 <td><sub>China</sub></td>
 </tr>
@@ -763,7 +763,7 @@
 | 129 | [Jimmy Song](https://github.com/rootsongjc) <sub>&#64;rootsongjc</sub> | **4,163** | 49 | <sub>Beijing, China</sub> |
 | 130 | [Shaojin Wen](https://github.com/wenshao) <sub>&#64;wenshao</sub> | **4,156** | 143 | <sub>Hangzhou, Zhejiang, China</sub> |
 | 131 | [jimmy&#95;zeng](https://github.com/jmzeng1314) <sub>&#64;jmzeng1314</sub> | **4,155** | 67 | <sub>Shanghai-China</sub> |
-| 132 | [xcatliu](https://github.com/xcatliu) <sub>&#64;xcatliu</sub> | **4,071** | 210 | <sub>Shenzhen, China</sub> |
+| 132 | [xcatliu](https://github.com/xcatliu) <sub>&#64;xcatliu</sub> | **4,070** | 210 | <sub>Shenzhen, China</sub> |
 | 133 | [vn.py](https://github.com/vnpy) <sub>&#64;vnpy</sub> | **3,970** | 95 | <sub>Shanghai</sub> |
 | 134 | [王浩](https://github.com/bingoogolapple) <sub>&#64;bingoogolapple</sub> | **3,951** | 97 | <sub>Chengdu, China</sub> |
 | 135 | [黄子毅](https://github.com/ascoders) <sub>&#64;ascoders</sub> | **3,925** | 88 | <sub>Hangzhou, China</sub> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 531</sub> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 530</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>531</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;78k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>530</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;78k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–531
+### Ranks 101–530
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -956,9 +956,9 @@
 | 120 | [Daler](https://github.com/itsisoev) <sub>&#64;itsisoev</sub> | **132** | 98 | 24 | 0 | 7 |
 | 121 | [Komron Mukhamadulloev](https://github.com/kmukhamadulloev) <sub>&#64;kmukhamadulloev</sub> | **130** | 123 | 1 | 0 | 0 |
 | 122 | [Ismatullo Mukhamedzhanov](https://github.com/Ismatik) <sub>&#64;Ismatik</sub> | **129** | 125 | 3 | 0 | 0 |
-| 123 | [Somonjon Saidov](https://github.com/farrfoor98-spec) <sub>&#64;farrfoor98-spec</sub> | **120** | 85 | 25 | 1 | 0 |
-| 124 | [Roma](https://github.com/wascrashed) <sub>&#64;wascrashed</sub> | **119** | 114 | 0 | 0 | 0 |
-| 125 | [Shohjahon](https://github.com/umarmrv) <sub>&#64;umarmrv</sub> | **118** | 105 | 3 | 0 | 0 |
+| 123 | [Shohjahon](https://github.com/umarmrv) <sub>&#64;umarmrv</sub> | **121** | 107 | 3 | 0 | 0 |
+| 124 | [Somonjon Saidov](https://github.com/farrfoor98-spec) <sub>&#64;farrfoor98-spec</sub> | **120** | 85 | 25 | 1 | 0 |
+| 125 | [Roma](https://github.com/wascrashed) <sub>&#64;wascrashed</sub> | **119** | 114 | 0 | 0 | 0 |
 | 126 | [Ehson Zokirov](https://github.com/EhsonZokirov) <sub>&#64;EhsonZokirov</sub> | **118** | 66 | 49 | 2 | 0 |
 | 127 | [Шоҳин Эшонов](https://github.com/ShohinEshonov) <sub>&#64;ShohinEshonov</sub> | **116** | 105 | 3 | 0 | 0 |
 | 128 | [Bilol Arzykulov](https://github.com/biloltj) <sub>&#64;biloltj</sub> | **115** | 98 | 4 | 0 | 0 |
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–531</b></summary>
+<summary><b>Ranks 501–530</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1368,19 +1368,18 @@
 | 516 | [Ruslan](https://github.com/isroilovruslan) <sub>&#64;isroilovruslan</sub> | **1** | 1 | 0 | 0 | 0 |
 | 517 | [Ehson](https://github.com/icoder-new) <sub>&#64;icoder-new</sub> | **1** | 0 | 0 | 1 | 0 |
 | 518 | [Sirius Sufiev](https://github.com/sc0der) <sub>&#64;sc0der</sub> | **1** | 0 | 0 | 0 | 0 |
-| 519 | [Ahliyor](https://github.com/Ahliyor25) <sub>&#64;Ahliyor25</sub> | **1** | 0 | 0 | 0 | 0 |
-| 520 | [Niyozbekov Jahongir](https://github.com/Jony-2002) <sub>&#64;Jony-2002</sub> | **1** | 0 | 0 | 0 | 0 |
-| 521 | [Abbos](https://github.com/abbossm) <sub>&#64;abbossm</sub> | **1** | 0 | 0 | 0 | 0 |
-| 522 | [alisher0594](https://github.com/alisher0594) <sub>&#64;alisher0594</sub> | **1** | 0 | 0 | 0 | 1 |
-| 523 | [Alisher](https://github.com/AlisherARI) <sub>&#64;AlisherARI</sub> | **1** | 0 | 0 | 0 | 0 |
-| 524 | [Abbos Abduqodirov](https://github.com/AbbosAbduqodirov) <sub>&#64;AbbosAbduqodirov</sub> | **1** | 0 | 0 | 0 | 0 |
-| 525 | [Firdavs Homidov](https://github.com/homidovfirdavs) <sub>&#64;homidovfirdavs</sub> | **1** | 0 | 0 | 0 | 0 |
-| 526 | [Maruf](https://github.com/Maruf981) <sub>&#64;Maruf981</sub> | **1** | 0 | 0 | 0 | 0 |
-| 527 | [Doryush Normatov](https://github.com/doryush) <sub>&#64;doryush</sub> | **1** | 0 | 0 | 0 | 0 |
-| 528 | [Ilyas Mirzaaliev](https://github.com/IlyasMirzaaliev) <sub>&#64;IlyasMirzaaliev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 529 | [Orash](https://github.com/OrashZafari) <sub>&#64;OrashZafari</sub> | **1** | 0 | 0 | 0 | 0 |
-| 530 | [Shahboz](https://github.com/shakhboboev) <sub>&#64;shakhboboev</sub> | **1** | 0 | 0 | 0 | 0 |
-| 531 | [VICTUS CODE](https://github.com/victus-code) <sub>&#64;victus-code</sub> | **1** | 0 | 0 | 0 | 0 |
+| 519 | [Niyozbekov Jahongir](https://github.com/Jony-2002) <sub>&#64;Jony-2002</sub> | **1** | 0 | 0 | 0 | 0 |
+| 520 | [Abbos](https://github.com/abbossm) <sub>&#64;abbossm</sub> | **1** | 0 | 0 | 0 | 0 |
+| 521 | [alisher0594](https://github.com/alisher0594) <sub>&#64;alisher0594</sub> | **1** | 0 | 0 | 0 | 1 |
+| 522 | [Alisher](https://github.com/AlisherARI) <sub>&#64;AlisherARI</sub> | **1** | 0 | 0 | 0 | 0 |
+| 523 | [Abbos Abduqodirov](https://github.com/AbbosAbduqodirov) <sub>&#64;AbbosAbduqodirov</sub> | **1** | 0 | 0 | 0 | 0 |
+| 524 | [Firdavs Homidov](https://github.com/homidovfirdavs) <sub>&#64;homidovfirdavs</sub> | **1** | 0 | 0 | 0 | 0 |
+| 525 | [Maruf](https://github.com/Maruf981) <sub>&#64;Maruf981</sub> | **1** | 0 | 0 | 0 | 0 |
+| 526 | [Doryush Normatov](https://github.com/doryush) <sub>&#64;doryush</sub> | **1** | 0 | 0 | 0 | 0 |
+| 527 | [Ilyas Mirzaaliev](https://github.com/IlyasMirzaaliev) <sub>&#64;IlyasMirzaaliev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 528 | [Orash](https://github.com/OrashZafari) <sub>&#64;OrashZafari</sub> | **1** | 0 | 0 | 0 | 0 |
+| 529 | [Shahboz](https://github.com/shakhboboev) <sub>&#64;shakhboboev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 530 | [VICTUS CODE](https://github.com/victus-code) <sub>&#64;victus-code</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

@@ -964,22 +964,22 @@
 | 128 | [Victor Ramirez](https://github.com/Vicra) <sub>&#64;Vicra</sub> | **170** | 162 | 0 | 0 | 0 |
 | 129 | [Serlis Maldonado](https://github.com/serlismaldonado) <sub>&#64;serlismaldonado</sub> | **167** | 142 | 11 | 0 | 0 |
 | 130 | [Diego Montoya](https://github.com/DiegoMD4) <sub>&#64;DiegoMD4</sub> | **165** | 156 | 4 | 0 | 0 |
-| 131 | [Jose Luis Flores](https://github.com/luicho9) <sub>&#64;luicho9</sub> | **165** | 144 | 6 | 0 | 2 |
-| 132 | [Gabriel S. L](https://github.com/gaboelnuevo) <sub>&#64;gaboelnuevo</sub> | **164** | 131 | 33 | 0 | 0 |
-| 133 | [Manuel Avelar](https://github.com/mavelar) <sub>&#64;mavelar</sub> | **163** | 117 | 45 | 0 | 0 |
-| 134 | [Salvatore Josue Trimarchi Pinto](https://github.com/salvatoretrimarchi) <sub>&#64;salvatoretrimarchi</sub> | **160** | 102 | 26 | 0 | 0 |
-| 135 | [Joshua V.](https://github.com/JoshuaDeveloper25) <sub>&#64;JoshuaDeveloper25</sub> | **159** | 159 | 0 | 0 | 0 |
-| 136 | [Lester Barahona](https://github.com/lbarahona) <sub>&#64;lbarahona</sub> | **158** | 100 | 51 | 1 | 0 |
-| 137 | [Keny Lopez](https://github.com/keny-lopez) <sub>&#64;keny-lopez</sub> | **157** | 141 | 2 | 0 | 0 |
-| 138 | [Ema Castellanos](https://github.com/EmaGaleas) <sub>&#64;EmaGaleas</sub> | **154** | 59 | 51 | 38 | 1 |
-| 139 | [Luis Alvarez](https://github.com/Lictro) <sub>&#64;Lictro</sub> | **152** | 142 | 2 | 0 | 0 |
-| 140 | [Dangelo Aguilar](https://github.com/djdangelo) <sub>&#64;djdangelo</sub> | **151** | 138 | 3 | 0 | 0 |
-| 141 | [Alexander Castellanos](https://github.com/Alex16leiva) <sub>&#64;Alex16leiva</sub> | **147** | 142 | 0 | 0 | 0 |
-| 142 | [Homer Mejia](https://github.com/hpalada) <sub>&#64;hpalada</sub> | **147** | 138 | 0 | 0 | 0 |
-| 143 | [Alberth Godoy](https://github.com/AlexVila0204) <sub>&#64;AlexVila0204</sub> | **145** | 112 | 3 | 0 | 5 |
-| 144 | [José Miguel](https://github.com/josemiguel28) <sub>&#64;josemiguel28</sub> | **143** | 136 | 1 | 0 | 0 |
-| 145 | [Allan Medina Ramos](https://github.com/Medinaallan) <sub>&#64;Medinaallan</sub> | **143** | 134 | 0 | 0 | 0 |
-| 146 | [Oscar Blanco](https://github.com/oscarblanco86) <sub>&#64;oscarblanco86</sub> | **143** | 127 | 0 | 0 | 0 |
+| 131 | [Gabriel S. L](https://github.com/gaboelnuevo) <sub>&#64;gaboelnuevo</sub> | **164** | 131 | 33 | 0 | 0 |
+| 132 | [Manuel Avelar](https://github.com/mavelar) <sub>&#64;mavelar</sub> | **163** | 117 | 45 | 0 | 0 |
+| 133 | [Salvatore Josue Trimarchi Pinto](https://github.com/salvatoretrimarchi) <sub>&#64;salvatoretrimarchi</sub> | **160** | 102 | 26 | 0 | 0 |
+| 134 | [Joshua V.](https://github.com/JoshuaDeveloper25) <sub>&#64;JoshuaDeveloper25</sub> | **159** | 159 | 0 | 0 | 0 |
+| 135 | [Lester Barahona](https://github.com/lbarahona) <sub>&#64;lbarahona</sub> | **158** | 100 | 51 | 1 | 0 |
+| 136 | [Keny Lopez](https://github.com/keny-lopez) <sub>&#64;keny-lopez</sub> | **157** | 141 | 2 | 0 | 0 |
+| 137 | [Ema Castellanos](https://github.com/EmaGaleas) <sub>&#64;EmaGaleas</sub> | **154** | 59 | 51 | 38 | 1 |
+| 138 | [Luis Alvarez](https://github.com/Lictro) <sub>&#64;Lictro</sub> | **152** | 142 | 2 | 0 | 0 |
+| 139 | [Dangelo Aguilar](https://github.com/djdangelo) <sub>&#64;djdangelo</sub> | **151** | 138 | 3 | 0 | 0 |
+| 140 | [Alexander Castellanos](https://github.com/Alex16leiva) <sub>&#64;Alex16leiva</sub> | **147** | 142 | 0 | 0 | 0 |
+| 141 | [Homer Mejia](https://github.com/hpalada) <sub>&#64;hpalada</sub> | **147** | 138 | 0 | 0 | 0 |
+| 142 | [Alberth Godoy](https://github.com/AlexVila0204) <sub>&#64;AlexVila0204</sub> | **145** | 112 | 3 | 0 | 5 |
+| 143 | [José Miguel](https://github.com/josemiguel28) <sub>&#64;josemiguel28</sub> | **143** | 136 | 1 | 0 | 0 |
+| 144 | [Allan Medina Ramos](https://github.com/Medinaallan) <sub>&#64;Medinaallan</sub> | **143** | 134 | 0 | 0 | 0 |
+| 145 | [Oscar Blanco](https://github.com/oscarblanco86) <sub>&#64;oscarblanco86</sub> | **143** | 127 | 0 | 0 | 0 |
+| 146 | [Jose Luis Flores](https://github.com/luicho9) <sub>&#64;luicho9</sub> | **143** | 123 | 5 | 0 | 2 |
 | 147 | [Axel Estrada](https://github.com/axelestrada) <sub>&#64;axelestrada</sub> | **142** | 133 | 0 | 0 | 0 |
 | 148 | [Andrés Meoñez](https://github.com/JoseanMeonez) <sub>&#64;JoseanMeonez</sub> | **142** | 109 | 16 | 0 | 7 |
 | 149 | [DJCC](https://github.com/DJCC006) <sub>&#64;DJCC006</sub> | **141** | 125 | 0 | 0 | 0 |
@@ -1485,7 +1485,7 @@
 | 🥉 | [ethdax](https://github.com/f1lander) <sub>&#64;f1lander</sub> | **76** | #68 |
 | 4 | [Roy Umaña](https://github.com/RoyGeova07) <sub>&#64;RoyGeova07</sub> | **47** | #104 |
 | 5 | [Anthony Miranda](https://github.com/AnthonyEMF) <sub>&#64;AnthonyEMF</sub> | **45** | #99 |
-| 6 | [Ema Castellanos](https://github.com/EmaGaleas) <sub>&#64;EmaGaleas</sub> | **38** | #138 |
+| 6 | [Ema Castellanos](https://github.com/EmaGaleas) <sub>&#64;EmaGaleas</sub> | **38** | #137 |
 | 7 | [Jose E. Martinez](https://github.com/je-martinez) <sub>&#64;je-martinez</sub> | **30** | #19 |
 | 8 | [Ricardo Chavarria](https://github.com/ricardochl) <sub>&#64;ricardochl</sub> | **28** | #78 |
 | 9 | [Gadi Orellana](https://github.com/GDriem) <sub>&#64;GDriem</sub> | **18** | #73 |
@@ -1518,7 +1518,7 @@
 - **Measured:** 888 of 1,763 discovered developers (875 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 46 of 111 in round 1.
+- **Location discovery:** term 49 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

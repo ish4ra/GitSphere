@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><a href="https://github.com/itchyny"><img src="https://avatars.githubusercontent.com/u/375258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itchyny"><b>itchyny</b></a><br><sub>&#64;itchyny</sub></td>
-<td align="right"><b>1,264</b></td>
+<td align="right"><b>1,265</b></td>
 <td align="right">265</td>
 <td><sub>Kyoto, Japan</sub></td>
 </tr>
@@ -872,7 +872,7 @@
 | 238 | [little&#95;cup](https://github.com/heruoxin) <sub>&#64;heruoxin</sub> | **709** | 31 | <sub>Tokyo, Japan</sub> |
 | 239 | [Atsushi Tadokoro](https://github.com/tado) <sub>&#64;tado</sub> | **704** | 154 | <sub>Tokyo</sub> |
 | 240 | [Takuma HANATANI](https://github.com/potato4d) <sub>&#64;potato4d</sub> | **701** | 86 | <sub>Tokyo, Japan</sub> |
-| 241 | [Kenta Murata](https://github.com/mrkn) <sub>&#64;mrkn</sub> | **697** | 320 | <sub>Tokyo, Japan</sub> |
+| 241 | [Kenta Murata](https://github.com/mrkn) <sub>&#64;mrkn</sub> | **696** | 320 | <sub>Tokyo, Japan</sub> |
 | 242 | [Kittinun Vantasin](https://github.com/kittinunf) <sub>&#64;kittinunf</sub> | **696** | 25 | <sub>Tokyo, Japan</sub> |
 | 243 | [morieeattonkatsu](https://github.com/rukamori) <sub>&#64;rukamori</sub> | **695** | 28 | <sub>Osaka Prefecture, Japan</sub> |
 | 244 | [Gerald](https://github.com/gera2ld) <sub>&#64;gera2ld</sub> | **693** | 140 | <sub>Tokyo</sub> |
@@ -1572,10 +1572,10 @@
 | 914 | [imaimai17468](https://github.com/imaimai17468) <sub>&#64;imaimai17468</sub> | **248** | 99 | <sub>Chiba</sub> |
 | 915 | [Shimba, Koji](https://github.com/shimbaco) <sub>&#64;shimbaco</sub> | **248** | 71 | <sub>Japan</sub> |
 | 916 | [Tatsuya.K](https://github.com/tatsuyakuroda) <sub>&#64;tatsuyakuroda</sub> | **248** | 60 | <sub>Japan</sub> |
-| 917 | [Naoki Akai](https://github.com/NaokiAkai) <sub>&#64;NaokiAkai</sub> | **248** | 13 | <sub>Nagoya-shi, Aichi-ken, Japan</sub> |
-| 918 | [Tatsuya Shiozawa](https://github.com/COx2) <sub>&#64;COx2</sub> | **247** | 127 | <sub>Japan</sub> |
-| 919 | [Issei Naruta](https://github.com/mirakui) <sub>&#64;mirakui</sub> | **247** | 124 | <sub>Tokyo, Japan</sub> |
-| 920 | [Hikaru Ikuta](https://github.com/woodrush) <sub>&#64;woodrush</sub> | **247** | 45 | <sub>Tokyo, Japan</sub> |
+| 917 | [Hikaru Ikuta](https://github.com/woodrush) <sub>&#64;woodrush</sub> | **248** | 45 | <sub>Tokyo, Japan</sub> |
+| 918 | [Naoki Akai](https://github.com/NaokiAkai) <sub>&#64;NaokiAkai</sub> | **248** | 13 | <sub>Nagoya-shi, Aichi-ken, Japan</sub> |
+| 919 | [Tatsuya Shiozawa](https://github.com/COx2) <sub>&#64;COx2</sub> | **247** | 127 | <sub>Japan</sub> |
+| 920 | [Issei Naruta](https://github.com/mirakui) <sub>&#64;mirakui</sub> | **247** | 124 | <sub>Tokyo, Japan</sub> |
 | 921 | [Myeongkyu](https://github.com/foreverfl) <sub>&#64;foreverfl</sub> | **247** | 22 | <sub>Tokyo</sub> |
 | 922 | [ーーー](https://github.com/nnn1590) <sub>&#64;nnn1590</sub> | **246** | 216 | <sub>Kitazawa, Setagaya-ku, Tokyo</sub> |
 | 923 | [Jun Kimura](https://github.com/bluele) <sub>&#64;bluele</sub> | **246** | 139 | <sub>Tokyo, Japan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 230 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 230 followers.
 - **Location discovery:** term 0 of 162 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><a href="https://github.com/Denilson-Semedo"><img src="https://avatars.githubusercontent.com/u/55548914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Denilson-Semedo"><b>Denilson Tavares</b></a><br><sub>&#64;Denilson-Semedo</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">31</td>
+<td><sub>Budapest, Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><a href="https://github.com/DaWe35"><img src="https://avatars.githubusercontent.com/u/10603822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaWe35"><b>DaWe</b></a><br><sub>&#64;DaWe35</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">119</td>
 <td><sub>Veszprém, Hungary</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/molnarg"><img src="https://avatars.githubusercontent.com/u/894421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/molnarg"><b>Gábor Molnár</b></a><br><sub>&#64;molnarg</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">61</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/gaborfodor"><img src="https://avatars.githubusercontent.com/u/5063584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaborfodor"><b>Gábor Fodor</b></a><br><sub>&#64;gaborfodor</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">8</td>
 <td><sub>Budapest</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/bonifaido"><img src="https://avatars.githubusercontent.com/u/23779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonifaido"><b>Nándor István Krácser</b></a><br><sub>&#64;bonifaido</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">163</td>
 <td><sub>Budapest, Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/vigoo"><img src="https://avatars.githubusercontent.com/u/2292489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vigoo"><b>Daniel Vigovszky</b></a><br><sub>&#64;vigoo</sub></td>
-<td align="right"><b>126</b></td>
-<td align="right">134</td>
-<td><sub>Hungary</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Jonatan Kaiser](https://github.com/Yxonyx) <sub>&#64;Yxonyx</sub> | **126** | 14 | <sub>Budapest</sub> |
-| 102 | [Denilson Tavares](https://github.com/Denilson-Semedo) <sub>&#64;Denilson-Semedo</sub> | **125** | 31 | <sub>Budapest, Hungary</sub> |
+| 101 | [Daniel Vigovszky](https://github.com/vigoo) <sub>&#64;vigoo</sub> | **126** | 134 | <sub>Hungary</sub> |
+| 102 | [Jonatan Kaiser](https://github.com/Yxonyx) <sub>&#64;Yxonyx</sub> | **126** | 14 | <sub>Budapest</sub> |
 | 103 | [Mark Vincze](https://github.com/markvincze) <sub>&#64;markvincze</sub> | **124** | 108 | <sub>Budapest</sub> |
 | 104 | [Siddharth Joshi](https://github.com/dr34mhacks) <sub>&#64;dr34mhacks</sub> | **124** | 47 | <sub>Desk</sub> |
 | 105 | [István Ujj-Mészáros](https://github.com/istvan-ujjmeszaros) <sub>&#64;istvan-ujjmeszaros</sub> | **124** | 26 | <sub>Hungary</sub> |

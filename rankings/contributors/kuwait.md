@@ -179,21 +179,21 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/SuFxGIT"><img src="https://avatars.githubusercontent.com/u/85013290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuFxGIT"><b>Abdullah Al-Baqer</b></a><br><sub>&#64;SuFxGIT · 3 followers</sub></td>
+<td align="right"><b>766</b></td>
+<td align="right">749</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/Mazyod"><img src="https://avatars.githubusercontent.com/u/860511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mazyod"><b>Maz</b></a><br><sub>&#64;Mazyod · 208 followers</sub></td>
 <td align="right"><b>651</b></td>
 <td align="right">548</td>
 <td align="right">77</td>
 <td align="right">0</td>
 <td align="right">11</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/SuFxGIT"><img src="https://avatars.githubusercontent.com/u/85013290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuFxGIT"><b>Abdullah Al-Baqer</b></a><br><sub>&#64;SuFxGIT · 3 followers</sub></td>
-<td align="right"><b>632</b></td>
-<td align="right">617</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">20</td>

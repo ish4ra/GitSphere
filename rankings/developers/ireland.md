@@ -1058,10 +1058,10 @@
 | 416 | [Chinmay Rane](https://github.com/Chinmayrane16) <sub>&#64;Chinmayrane16</sub> | **101** | 62 | <sub>Dublin, Ireland</sub> |
 | 417 | [Manab Kumar Biswas](https://github.com/manab-kb) <sub>&#64;manab-kb</sub> | **101** | 40 | <sub>Dublin, Ireland</sub> |
 | 418 | [Stephen Howell (MSFT)](https://github.com/stephen-howell) <sub>&#64;stephen-howell</sub> | **101** | 10 | <sub>Dublin</sub> |
-| 419 | [Marc O&#39;Morain](https://github.com/marcomorain) <sub>&#64;marcomorain</sub> | **100** | 151 | <sub>Cavan, Ireland</sub> |
-| 420 | [Conor O&#39;Neill](https://github.com/conoro) <sub>&#64;conoro</sub> | **100** | 119 | <sub>Bandon, Cork, Ireland</sub> |
-| 421 | [Jeethu Rao](https://github.com/jeethu) <sub>&#64;jeethu</sub> | **100** | 60 | <sub>Dublin, Ireland</sub> |
-| 422 | [Mel Gorman](https://github.com/gormanm) <sub>&#64;gormanm</sub> | **100** | 8 | <sub>Ireland</sub> |
+| 419 | [Conor O&#39;Neill](https://github.com/conoro) <sub>&#64;conoro</sub> | **100** | 119 | <sub>Bandon, Cork, Ireland</sub> |
+| 420 | [Jeethu Rao](https://github.com/jeethu) <sub>&#64;jeethu</sub> | **100** | 60 | <sub>Dublin, Ireland</sub> |
+| 421 | [Mel Gorman](https://github.com/gormanm) <sub>&#64;gormanm</sub> | **100** | 8 | <sub>Ireland</sub> |
+| 422 | [Marc O&#39;Morain](https://github.com/marcomorain) <sub>&#64;marcomorain</sub> | **99** | 151 | <sub>Cavan, Ireland</sub> |
 | 423 | [Lucas Oliveira](https://github.com/jucasoliveira) <sub>&#64;jucasoliveira</sub> | **99** | 144 | <sub>Irlanda</sub> |
 | 424 | [Carlos Carvallo](https://github.com/carloscarvallo) <sub>&#64;carloscarvallo</sub> | **99** | 97 | <sub>Dublin, Ireland</sub> |
 | 425 | [Adam Conway](https://github.com/Incipiens) <sub>&#64;Incipiens</sub> | **99** | 45 | <sub>Ireland</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,331 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,344 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -192,31 +192,31 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/Aseelkhanfar19"><img src="https://avatars.githubusercontent.com/u/57755284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aseelkhanfar19"><b>ASEEL</b></a><br><sub>&#64;Aseelkhanfar19</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">9</td>
-<td><sub>Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/casp3r0x0"><img src="https://avatars.githubusercontent.com/u/40432380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/casp3r0x0"><b>hassan ali</b></a><br><sub>&#64;casp3r0x0</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">23</td>
 <td><sub>Jordan, Amman</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/nawras92"><img src="https://avatars.githubusercontent.com/u/45876701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nawras92"><b>Nawras Ali</b></a><br><sub>&#64;nawras92</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">23</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/AbdalazizQA"><img src="https://avatars.githubusercontent.com/u/99193943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdalazizQA"><b>Abdalaziz (AOT)</b></a><br><sub>&#64;AbdalazizQA</sub></td>
 <td align="right"><b>131</b></td>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><sub>Jordan/Amman</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/Aseelkhanfar19"><img src="https://avatars.githubusercontent.com/u/57755284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aseelkhanfar19"><b>ASEEL</b></a><br><sub>&#64;Aseelkhanfar19</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">9</td>
+<td><sub>Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,079 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,101 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

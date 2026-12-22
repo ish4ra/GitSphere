@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":361,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":45,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjQ1NDA3MDIz","login":"yvan-ngoahitsi","name":"Yvan A. Ngoahitsi","url":"https://github.com/yvan-ngoahitsi","avatarUrl":"https://avatars.githubusercontent.com/u/45407023?s=80&v=4","followers":122,"publicRepos":38,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":1,"id":"MDQ6VXNlcjQ1NDA3MDIz","login":"yvan-ngoahitsi","name":"Yvan A. Ngoahitsi","url":"https://github.com/yvan-ngoahitsi","avatarUrl":"https://avatars.githubusercontent.com/u/45407023?s=80&v=4","followers":128,"publicRepos":38,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"MDQ6VXNlcjEzODczOTc0","login":"Mantas-2155X","name":"2155X","url":"https://github.com/Mantas-2155X","avatarUrl":"https://avatars.githubusercontent.com/u/13873974?s=80&v=4","followers":110,"publicRepos":58,"location":"ayaya?","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":3,"id":"U_kgDOCMK6nQ","login":"davcode92","name":"Davy Methe Nzeng","url":"https://github.com/davcode92","avatarUrl":"https://avatars.githubusercontent.com/u/146979485?s=80&v=4","followers":106,"publicRepos":23,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":4,"id":"MDQ6VXNlcjE5OTEyNTUx","login":"mendoc","name":"Dimitri ONGOUA","url":"https://github.com/mendoc","avatarUrl":"https://avatars.githubusercontent.com/u/19912551?s=80&v=4","followers":65,"publicRepos":83,"location":"Libreville, Gabon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
@@ -369,8 +369,8 @@
   {"rank":360,"id":"U_kgDOBlMRTQ","login":"ynous28","name":"Ynous Djida","url":"https://github.com/ynous28","avatarUrl":"https://avatars.githubusercontent.com/u/106107213?s=80&v=4","followers":0,"publicRepos":0,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":361,"id":"U_kgDOEKOqrg","login":"ZeusAmorin","name":"ZeusAmorin","url":"https://github.com/ZeusAmorin","avatarUrl":"https://avatars.githubusercontent.com/u/279161518?s=80&v=4","followers":0,"publicRepos":0,"location":"Gabon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "fba5224a69b4a830",
-"updatedAt": "2026-12-21T19:14:19.113Z",
+"contentHash": "3223080d1aaa4f6c",
+"updatedAt": "2026-12-22T03:21:39.930Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T19:14:19.113Z"
+"generatedAt": "2026-12-22T03:21:39.930Z"
 }

@@ -1261,9 +1261,9 @@
 | 417 | [MUKETE PRINCEWILL YOME](https://github.com/77PRINCE) <sub>&#64;77PRINCE</sub> | **64** | 47 | 1 | 0 | 0 |
 | 418 | [Ngala Mac](https://github.com/ngalamac) <sub>&#64;ngalamac</sub> | **64** | 35 | 5 | 20 | 0 |
 | 419 | [George Ngoh](https://github.com/Malicious-Bunny) <sub>&#64;Malicious-Bunny</sub> | **63** | 59 | 0 | 0 | 0 |
-| 420 | [Teghen Precious](https://github.com/TeghenPrecious) <sub>&#64;TeghenPrecious</sub> | **63** | 30 | 21 | 0 | 0 |
-| 421 | [MaitreWaff](https://github.com/MaitreWaff) <sub>&#64;MaitreWaff</sub> | **63** | 27 | 0 | 0 | 2 |
-| 422 | [Julius](https://github.com/wisdom2608) <sub>&#64;wisdom2608</sub> | **62** | 60 | 0 | 0 | 0 |
+| 420 | [MaitreWaff](https://github.com/MaitreWaff) <sub>&#64;MaitreWaff</sub> | **63** | 27 | 0 | 0 | 2 |
+| 421 | [Julius](https://github.com/wisdom2608) <sub>&#64;wisdom2608</sub> | **62** | 60 | 0 | 0 | 0 |
+| 422 | [Teghen Precious](https://github.com/TeghenPrecious) <sub>&#64;TeghenPrecious</sub> | **62** | 30 | 21 | 0 | 0 |
 | 423 | [Edouard Yonga](https://github.com/edouardyonga) <sub>&#64;edouardyonga</sub> | **61** | 57 | 0 | 0 | 0 |
 | 424 | [clauzan](https://github.com/sinclaireric) <sub>&#64;sinclaireric</sub> | **60** | 58 | 0 | 0 | 0 |
 | 425 | [Yvan Nguekam](https://github.com/yvan-nguekam) <sub>&#64;yvan-nguekam</sub> | **60** | 39 | 15 | 0 | 0 |
@@ -1461,10 +1461,10 @@
 | 609 | [EWOLO Jean Marie](https://github.com/EWOLO-JM) <sub>&#64;EWOLO-JM</sub> | **14** | 5 | 0 | 0 | 0 |
 | 610 | [Cyril Bandolo](https://github.com/Bandolo) <sub>&#64;Bandolo</sub> | **13** | 11 | 0 | 0 | 0 |
 | 611 | [Heudjeu Christian Steve](https://github.com/heudjeuchristian) <sub>&#64;heudjeuchristian</sub> | **13** | 9 | 0 | 0 | 0 |
-| 612 | [Abdouraman Bouba Dalil](https://github.com/abdouramandalil) <sub>&#64;abdouramandalil</sub> | **13** | 7 | 0 | 0 | 0 |
-| 613 | [TG Bellatez](https://github.com/bellatez) <sub>&#64;bellatez</sub> | **12** | 10 | 0 | 0 | 0 |
-| 614 | [Nkengafac Asongtia Fobellah Danilo](https://github.com/NengafacDanilo) <sub>&#64;NengafacDanilo</sub> | **12** | 9 | 0 | 0 | 0 |
-| 615 | [Frank-droid-pixel](https://github.com/Frank-droid-pixel) <sub>&#64;Frank-droid-pixel</sub> | **12** | 8 | 0 | 0 | 0 |
+| 612 | [Frank-droid-pixel](https://github.com/Frank-droid-pixel) <sub>&#64;Frank-droid-pixel</sub> | **13** | 8 | 0 | 0 | 0 |
+| 613 | [Abdouraman Bouba Dalil](https://github.com/abdouramandalil) <sub>&#64;abdouramandalil</sub> | **13** | 7 | 0 | 0 | 0 |
+| 614 | [TG Bellatez](https://github.com/bellatez) <sub>&#64;bellatez</sub> | **12** | 10 | 0 | 0 | 0 |
+| 615 | [Nkengafac Asongtia Fobellah Danilo](https://github.com/NengafacDanilo) <sub>&#64;NengafacDanilo</sub> | **12** | 9 | 0 | 0 | 0 |
 | 616 | [Claude Kamaha](https://github.com/Claude-Kamaha) <sub>&#64;Claude-Kamaha</sub> | **12** | 4 | 0 | 0 | 0 |
 | 617 | [E2](https://github.com/EWE-2) <sub>&#64;EWE-2</sub> | **12** | 0 | 0 | 0 | 0 |
 | 618 | [Bernard Didier BOATAGNA](https://github.com/Boatagna-bernard) <sub>&#64;Boatagna-bernard</sub> | **12** | 0 | 0 | 0 | 0 |

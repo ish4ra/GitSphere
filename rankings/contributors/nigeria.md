@@ -433,7 +433,7 @@
 <td align="right">46</td>
 <td><a href="https://github.com/zeemscript"><img src="https://avatars.githubusercontent.com/u/150973162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeemscript"><b>Sakariyah Abdulhazeem</b></a><br><sub>&#64;zeemscript · 151 followers</sub></td>
 <td align="right"><b>2,740</b></td>
-<td align="right">1,235</td>
+<td align="right">1,234</td>
 <td align="right">150</td>
 <td align="right">3</td>
 <td align="right">1,265</td>
@@ -1006,7 +1006,7 @@
 | 170 | [Timilehin Aliyu](https://github.com/TangoIndiaMango) <sub>&#64;TangoIndiaMango</sub> | **603** | 565 | 35 | 0 | 0 |
 | 171 | [legend4Tech](https://github.com/legend4tech) <sub>&#64;legend4tech</sub> | **603** | 414 | 106 | 0 | 0 |
 | 172 | [Peace Oloruntoba](https://github.com/PeaceOloruntoba) <sub>&#64;PeaceOloruntoba</sub> | **594** | 562 | 7 | 0 | 0 |
-| 173 | [Ejovwo Godbless](https://github.com/ejovwogfreeman) <sub>&#64;ejovwogfreeman</sub> | **588** | 577 | 0 | 0 | 0 |
+| 173 | [Ejovwo Godbless](https://github.com/ejovwogfreeman) <sub>&#64;ejovwogfreeman</sub> | **590** | 579 | 0 | 0 | 0 |
 | 174 | [Dahud Yusuf Ishola](https://github.com/yusfate4) <sub>&#64;yusfate4</sub> | **588** | 573 | 4 | 0 | 1 |
 | 175 | [Emmanuel Doji](https://github.com/dev-doji) <sub>&#64;dev-doji</sub> | **582** | 544 | 20 | 0 | 0 |
 | 176 | [Sixtus Miracle Agbo](https://github.com/sixtusagbo) <sub>&#64;sixtusagbo</sub> | **579** | 542 | 13 | 0 | 4 |
@@ -1070,7 +1070,7 @@
 | 234 | [Omatsola Isaac Sobotie](https://github.com/tsola2002) <sub>&#64;tsola2002</sub> | **407** | 390 | 1 | 1 | 0 |
 | 235 | [Benjamin](https://github.com/benjaminsqlserver) <sub>&#64;benjaminsqlserver</sub> | **406** | 280 | 65 | 0 | 0 |
 | 236 | [Cornelius Okeke](https://github.com/comlyboy) <sub>&#64;comlyboy</sub> | **403** | 395 | 0 | 0 | 0 |
-| 237 | [LordGhostX](https://github.com/LordGhostX) <sub>&#64;LordGhostX</sub> | **401** | 391 | 1 | 0 | 1 |
+| 237 | [LordGhostX](https://github.com/LordGhostX) <sub>&#64;LordGhostX</sub> | **402** | 392 | 1 | 0 | 1 |
 | 238 | [Shaz-DTechBro](https://github.com/shazdtechbro) <sub>&#64;shazdtechbro</sub> | **399** | 344 | 3 | 0 | 1 |
 | 239 | [Yusuf Abdulkarim](https://github.com/haywhyze) <sub>&#64;haywhyze</sub> | **397** | 391 | 1 | 0 | 0 |
 | 240 | [Christopher](https://github.com/Christopher-OOC) <sub>&#64;Christopher-OOC</sub> | **397** | 353 | 0 | 0 | 0 |
@@ -1270,9 +1270,9 @@
 | 426 | [Anas Yakubu](https://github.com/anasyakubu) <sub>&#64;anasyakubu</sub> | **137** | 108 | 0 | 0 | 0 |
 | 427 | [Pete(vortex)](https://github.com/vortex-hue) <sub>&#64;vortex-hue</sub> | **136** | 119 | 7 | 0 | 0 |
 | 428 | [Destiny Ed](https://github.com/Destiny-Ed) <sub>&#64;Destiny-Ed</sub> | **136** | 116 | 1 | 0 | 0 |
-| 429 | [Adedayo](https://github.com/pleasantvik) <sub>&#64;pleasantvik</sub> | **134** | 94 | 37 | 0 | 0 |
-| 430 | [AbdulSamii Ajala](https://github.com/jalasem) <sub>&#64;jalasem</sub> | **133** | 128 | 0 | 1 | 0 |
-| 431 | [Tobi Adesokan](https://github.com/tobisamcode) <sub>&#64;tobisamcode</sub> | **133** | 115 | 12 | 0 | 0 |
+| 429 | [Tobi Adesokan](https://github.com/tobisamcode) <sub>&#64;tobisamcode</sub> | **135** | 116 | 12 | 0 | 0 |
+| 430 | [Adedayo](https://github.com/pleasantvik) <sub>&#64;pleasantvik</sub> | **134** | 94 | 37 | 0 | 0 |
+| 431 | [AbdulSamii Ajala](https://github.com/jalasem) <sub>&#64;jalasem</sub> | **133** | 128 | 0 | 1 | 0 |
 | 432 | [Michael Ishola](https://github.com/myckhel) <sub>&#64;myckhel</sub> | **133** | 101 | 19 | 1 | 2 |
 | 433 | [Folafunmi](https://github.com/folafunmi-db) <sub>&#64;folafunmi-db</sub> | **133** | 81 | 39 | 1 | 1 |
 | 434 | [Paul Arah](https://github.com/paularah) <sub>&#64;paularah</sub> | **133** | 57 | 47 | 20 | 3 |

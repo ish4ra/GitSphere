@@ -6,9 +6,9 @@
 "terms": {"count":145,"fingerprint":"145:f56f93a7"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Croatia","kind":"users","queue":[{"metric":[0,0],"created":["2014-12-05T10:07:36Z","2017-04-27T13:30:06Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[0,0],"created":["2012-07-14T06:45:04Z","2014-12-05T10:07:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-14T06:45:03Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:00:12.714Z","stats":{"splits":35,"leaves":33,"pages":191}},
+"active": {"term":"Croatia","kind":"users","queue":[{"metric":[0,0],"created":["2012-07-14T06:45:04Z","2014-12-05T10:07:35Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2012-07-14T06:45:03Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:00:12.714Z","stats":{"splits":35,"leaves":34,"pages":197}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":226,"pages":191,"accounts":8338},
+"stats": {"requests":232,"pages":197,"accounts":8608},
 "updatedAt": "2026-11-23T03:00:12.714Z"
 }

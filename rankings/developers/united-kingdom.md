@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/samuelcolvin"><img src="https://avatars.githubusercontent.com/u/4039449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelcolvin"><b>Samuel Colvin</b></a><br><sub>&#64;samuelcolvin</sub></td>
-<td align="right"><b>6,793</b></td>
+<td align="right"><b>6,796</b></td>
 <td align="right">316</td>
 <td><sub>London, United Kingdom</sub></td>
 </tr>
@@ -766,7 +766,7 @@
 | 132 | [eva](https://github.com/xyzeva) <sub>&#64;xyzeva</sub> | **1,883** | 8 | <sub>the internet, but sometimes the…</sub> |
 | 133 | [James Reeves](https://github.com/weavejester) <sub>&#64;weavejester</sub> | **1,870** | 175 | <sub>London, UK</sub> |
 | 134 | [Robbie](https://github.com/random-robbie) <sub>&#64;random-robbie</sub> | **1,867** | 325 | <sub>UK</sub> |
-| 135 | [Phil Pluckthun](https://github.com/kitten) <sub>&#64;kitten</sub> | **1,860** | 132 | <sub>London</sub> |
+| 135 | [Phil Pluckthun](https://github.com/kitten) <sub>&#64;kitten</sub> | **1,865** | 132 | <sub>London</sub> |
 | 136 | [Derick Rethans](https://github.com/derickr) <sub>&#64;derickr</sub> | **1,855** | 174 | <sub>London, UK</sub> |
 | 137 | [Colin Eberhardt](https://github.com/ColinEberhardt) <sub>&#64;ColinEberhardt</sub> | **1,850** | 268 | <sub>Newcastle, UK</sub> |
 | 138 | [Enes Cingöz](https://github.com/enescingoz) <sub>&#64;enescingoz</sub> | **1,846** | 46 | <sub>London, UK</sub> |
@@ -839,7 +839,7 @@
 | 205 | [Arkadii Ivanov](https://github.com/arkivanov) <sub>&#64;arkivanov</sub> | **1,410** | 43 | <sub>London, UK</sub> |
 | 206 | [Robin Lovelace](https://github.com/Robinlovelace) <sub>&#64;Robinlovelace</sub> | **1,401** | 392 | <sub>UK</sub> |
 | 207 | [Chris Sainty](https://github.com/chrissainty) <sub>&#64;chrissainty</sub> | **1,387** | 73 | <sub>United Kingdom</sub> |
-| 208 | [Joshua Barretto](https://github.com/zesterer) <sub>&#64;zesterer</sub> | **1,385** | 165 | <sub>Bristol, UK</sub> |
+| 208 | [Joshua Barretto](https://github.com/zesterer) <sub>&#64;zesterer</sub> | **1,386** | 165 | <sub>Bristol, UK</sub> |
 | 209 | [云微](https://github.com/yunwei37) <sub>&#64;yunwei37</sub> | **1,382** | 193 | <sub>London</sub> |
 | 210 | [sadra soleimani](https://github.com/sadrax4) <sub>&#64;sadrax4</sub> | **1,382** | 27 | <sub>United Kingdom</sub> |
 | 211 | [Jack Franklin](https://github.com/jackfranklin) <sub>&#64;jackfranklin</sub> | **1,374** | 328 | <sub>London</sub> |
@@ -1576,10 +1576,10 @@
 | 918 | [Peter Beverloo](https://github.com/beverloo) <sub>&#64;beverloo</sub> | **415** | 21 | <sub>London, United Kingdom</sub> |
 | 919 | [Thomas Orozco](https://github.com/krallin) <sub>&#64;krallin</sub> | **414** | 227 | <sub>London, UK</sub> |
 | 920 | [Akanksha Singh](https://github.com/Akanksha1212) <sub>&#64;Akanksha1212</sub> | **414** | 153 | <sub>London, United Kingdom</sub> |
-| 921 | [Jonty Wareing](https://github.com/Jonty) <sub>&#64;Jonty</sub> | **413** | 173 | <sub>London, UK</sub> |
-| 922 | [Ash Berlin-Taylor](https://github.com/ashb) <sub>&#64;ashb</sub> | **413** | 98 | <sub>London</sub> |
-| 923 | [Stephen](https://github.com/sdw-online) <sub>&#64;sdw-online</sub> | **413** | 33 | <sub>London, United Kingdom</sub> |
-| 924 | [Cong Lu](https://github.com/conglu1997) <sub>&#64;conglu1997</sub> | **413** | 28 | <sub>London, UK</sub> |
+| 921 | [Cong Lu](https://github.com/conglu1997) <sub>&#64;conglu1997</sub> | **414** | 28 | <sub>London, UK</sub> |
+| 922 | [Jonty Wareing](https://github.com/Jonty) <sub>&#64;Jonty</sub> | **413** | 173 | <sub>London, UK</sub> |
+| 923 | [Ash Berlin-Taylor](https://github.com/ashb) <sub>&#64;ashb</sub> | **413** | 98 | <sub>London</sub> |
+| 924 | [Stephen](https://github.com/sdw-online) <sub>&#64;sdw-online</sub> | **413** | 33 | <sub>London, United Kingdom</sub> |
 | 925 | [Adam Spiers](https://github.com/aspiers) <sub>&#64;aspiers</sub> | **412** | 650 | <sub>London</sub> |
 | 926 | [Atzin Escandia](https://github.com/atzin-escandia) <sub>&#64;atzin-escandia</sub> | **412** | 15 | <sub>London, UK</sub> |
 | 927 | [Andrey Goncharov](https://github.com/fxlrnrpt) <sub>&#64;fxlrnrpt</sub> | **411** | 137 | <sub>London, UK</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 386 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 386 followers.
 - **Location discovery:** term 0 of 192 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

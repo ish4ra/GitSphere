@@ -152,6 +152,15 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/karlseguin"><img src="https://avatars.githubusercontent.com/u/206480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karlseguin"><b>Karl Seguin</b></a><br><sub>&#64;karlseguin · 2,614 followers</sub></td>
+<td align="right"><b>7,571</b></td>
+<td align="right">5,443</td>
+<td align="right">1,703</td>
+<td align="right">419</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/gxcsoccer"><img src="https://avatars.githubusercontent.com/u/1207064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gxcsoccer"><b>宗羽（zōng yǔ）</b></a><br><sub>&#64;gxcsoccer · 632 followers</sub></td>
 <td align="right"><b>7,386</b></td>
 <td align="right">5,144</td>
@@ -160,22 +169,13 @@
 <td align="right">612</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/jgyy"><img src="https://avatars.githubusercontent.com/u/36807486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgyy"><b>Jeffrey Goh</b></a><br><sub>&#64;jgyy · 41 followers</sub></td>
 <td align="right"><b>7,276</b></td>
 <td align="right">5,143</td>
 <td align="right">1,594</td>
 <td align="right">242</td>
 <td align="right">248</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/karlseguin"><img src="https://avatars.githubusercontent.com/u/206480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karlseguin"><b>Karl Seguin</b></a><br><sub>&#64;karlseguin · 2,614 followers</sub></td>
-<td align="right"><b>7,184</b></td>
-<td align="right">5,161</td>
-<td align="right">1,610</td>
-<td align="right">407</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -845,15 +845,6 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/kwannoel"><img src="https://avatars.githubusercontent.com/u/47273164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kwannoel"><b>Noel Kwan</b></a><br><sub>&#64;kwannoel · 149 followers</sub></td>
-<td align="right"><b>1,680</b></td>
-<td align="right">892</td>
-<td align="right">453</td>
-<td align="right">69</td>
-<td align="right">248</td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/fuxingloh"><img src="https://avatars.githubusercontent.com/u/4266087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fuxingloh"><b>Fuxing Loh</b></a><br><sub>&#64;fuxingloh · 162 followers</sub></td>
 <td align="right"><b>1,665</b></td>
 <td align="right">1,329</td>
@@ -862,7 +853,7 @@
 <td align="right">82</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/qin-guan"><img src="https://avatars.githubusercontent.com/u/10321883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qin-guan"><b>Qin Guan</b></a><br><sub>&#64;qin-guan · 201 followers</sub></td>
 <td align="right"><b>1,629</b></td>
 <td align="right">1,093</td>
@@ -871,13 +862,22 @@
 <td align="right">14</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/yongkangc"><img src="https://avatars.githubusercontent.com/u/46377366?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yongkangc"><b>YK</b></a><br><sub>&#64;yongkangc · 246 followers</sub></td>
 <td align="right"><b>1,627</b></td>
 <td align="right">811</td>
 <td align="right">473</td>
 <td align="right">256</td>
 <td align="right">67</td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/kwannoel"><img src="https://avatars.githubusercontent.com/u/47273164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kwannoel"><b>Noel Kwan</b></a><br><sub>&#64;kwannoel · 149 followers</sub></td>
+<td align="right"><b>1,626</b></td>
+<td align="right">879</td>
+<td align="right">440</td>
+<td align="right">44</td>
+<td align="right">245</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -909,9 +909,9 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/sinkingsugar"><img src="https://avatars.githubusercontent.com/u/7008900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sinkingsugar"><b>Giovanni Petrantoni</b></a><br><sub>&#64;sinkingsugar · 94 followers</sub></td>
-<td align="right"><b>1,592</b></td>
-<td align="right">1,330</td>
-<td align="right">166</td>
+<td align="right"><b>1,595</b></td>
+<td align="right">1,342</td>
+<td align="right">156</td>
 <td align="right">4</td>
 <td align="right">79</td>
 </tr>
@@ -1004,11 +1004,11 @@
 | 168 | [Lin Xianyi](https://github.com/iynaix) <sub>&#64;iynaix</sub> | **733** | 580 | 92 | 34 | 9 |
 | 169 | [方泓睿](https://github.com/chfanghr) <sub>&#64;chfanghr</sub> | **729** | 713 | 4 | 0 | 0 |
 | 170 | [Vinay M](https://github.com/rmdort) <sub>&#64;rmdort</sub> | **728** | 633 | 94 | 0 | 0 |
-| 171 | [Chinmay Pendharkar](https://github.com/notthetup) <sub>&#64;notthetup</sub> | **721** | 537 | 94 | 50 | 31 |
-| 172 | [Joway](https://github.com/joway) <sub>&#64;joway</sub> | **718** | 578 | 114 | 11 | 0 |
-| 173 | [ZCDC&#95;Ren](https://github.com/klren0312) <sub>&#64;klren0312</sub> | **716** | 643 | 13 | 0 | 22 |
-| 174 | [Qther](https://github.com/Vonr) <sub>&#64;Vonr</sub> | **715** | 518 | 135 | 1 | 15 |
-| 175 | [lindsey98](https://github.com/lindsey98) <sub>&#64;lindsey98</sub> | **709** | 579 | 106 | 0 | 2 |
+| 171 | [lindsey98](https://github.com/lindsey98) <sub>&#64;lindsey98</sub> | **727** | 584 | 120 | 0 | 1 |
+| 172 | [Chinmay Pendharkar](https://github.com/notthetup) <sub>&#64;notthetup</sub> | **721** | 537 | 94 | 50 | 31 |
+| 173 | [Joway](https://github.com/joway) <sub>&#64;joway</sub> | **718** | 578 | 114 | 11 | 0 |
+| 174 | [ZCDC&#95;Ren](https://github.com/klren0312) <sub>&#64;klren0312</sub> | **716** | 643 | 13 | 0 | 22 |
+| 175 | [Qther](https://github.com/Vonr) <sub>&#64;Vonr</sub> | **715** | 518 | 135 | 1 | 15 |
 | 176 | [mel](https://github.com/melvinlee) <sub>&#64;melvinlee</sub> | **703** | 386 | 146 | 2 | 156 |
 | 177 | [Jieke Choo](https://github.com/jiekechoo) <sub>&#64;jiekechoo</sub> | **697** | 545 | 134 | 9 | 7 |
 | 178 | [laixintao](https://github.com/laixintao) <sub>&#64;laixintao</sub> | **683** | 586 | 66 | 2 | 0 |
@@ -1674,7 +1674,7 @@
 | 6 | [Jimmy](https://github.com/ganjmeng) <sub>&#64;ganjmeng</sub> | **781** | #58 |
 | 7 | [Ong Yu Sheng](https://github.com/NotYuSheng) <sub>&#64;NotYuSheng</sub> | **705** | #39 |
 | 8 | [Larry Lai](https://github.com/lai3d) <sub>&#64;lai3d</sub> | **642** | #29 |
-| 9 | [宗羽（zōng yǔ）](https://github.com/gxcsoccer) <sub>&#64;gxcsoccer</sub> | **612** | #15 |
+| 9 | [宗羽（zōng yǔ）](https://github.com/gxcsoccer) <sub>&#64;gxcsoccer</sub> | **612** | #16 |
 | 10 | [Dung Duc Huynh (Kaka)](https://github.com/jellydn) <sub>&#64;jellydn</sub> | **592** | #20 |
 
 </details>

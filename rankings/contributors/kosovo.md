@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/gezibash"><img src="https://avatars.githubusercontent.com/u/14827660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gezibash"><b>Gezim Basha</b></a><br><sub>&#64;gezibash · 25 followers</sub></td>
-<td align="right"><b>1,232</b></td>
-<td align="right">650</td>
+<td align="right"><b>1,229</b></td>
+<td align="right">649</td>
 <td align="right">418</td>
 <td align="right">2</td>
 <td align="right">152</td>

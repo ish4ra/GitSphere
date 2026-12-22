@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>130</b></td>
 <td align="right">32</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -968,8 +968,8 @@
 | 326 | [Kristijan Rosandić](https://github.com/ChrisRoss5) <sub>&#64;ChrisRoss5</sub> | **30** | 29 | <sub>Croatia, Zagreb</sub> |
 | 327 | [anTONIos](https://github.com/antonioseric) <sub>&#64;antonioseric</sub> | **30** | 21 | <sub>Split, Croatia</sub> |
 | 328 | [Matej Grcić](https://github.com/matejgrcic) <sub>&#64;matejgrcic</sub> | **30** | 21 | <sub>Zagreb, Croatia</sub> |
-| 329 | [Ivan Krešo](https://github.com/ivankreso) <sub>&#64;ivankreso</sub> | **30** | 17 | <sub>Croatia</sub> |
-| 330 | [razorblade23](https://github.com/razorblade23) <sub>&#64;razorblade23</sub> | **30** | 17 | <sub>Zadar, Croatia</sub> |
+| 329 | [razorblade23](https://github.com/razorblade23) <sub>&#64;razorblade23</sub> | **30** | 18 | <sub>Zadar, Croatia</sub> |
+| 330 | [Ivan Krešo](https://github.com/ivankreso) <sub>&#64;ivankreso</sub> | **30** | 17 | <sub>Croatia</sub> |
 | 331 | [Volkan Akkuş](https://github.com/volkanakkus) <sub>&#64;volkanakkus</sub> | **30** | 14 | <sub>Zagreb, Croatia</sub> |
 | 332 | [bnadarevic](https://github.com/bnadarevic) <sub>&#64;bnadarevic</sub> | **30** | 13 | <sub>Croatia</sub> |
 | 333 | [HeyaGlitz](https://github.com/HeyaGlitz) <sub>&#64;HeyaGlitz</sub> | **30** | 9 | <sub>Croatia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,191 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,212 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

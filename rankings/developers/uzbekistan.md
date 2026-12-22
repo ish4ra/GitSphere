@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/goldendevuz"><img src="https://avatars.githubusercontent.com/u/187618518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goldendevuz"><b>Abdulmajid Yunusov</b></a><br><sub>&#64;goldendevuz</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">17</td>
 <td><sub>Chilonzor, Tashkent, Uzbekistan</sub></td>
 </tr>

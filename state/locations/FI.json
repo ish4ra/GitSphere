@@ -6,9 +6,9 @@
 "terms": {"count":176,"fingerprint":"176:d31df557"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Finland","kind":"users","queue":[{"metric":[3,3],"created":["2017-04-27T11:02:22Z","2026-11-22T22:04:43Z"],"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0},{"metric":[3,3],"created":["2007-10-01T00:00:00Z","2017-04-27T11:02:21Z"],"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:43.590Z","stats":{"splits":34,"leaves":32,"pages":198}},
+"active": {"term":"Finland","kind":"users","queue":[{"metric":[3,3],"created":["2007-10-01T00:00:00Z","2017-04-27T11:02:21Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:43.590Z","stats":{"splits":34,"leaves":33,"pages":204}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":232,"pages":198,"accounts":8649},
+"stats": {"requests":238,"pages":204,"accounts":8926},
 "updatedAt": "2026-11-22T22:04:43.590Z"
 }

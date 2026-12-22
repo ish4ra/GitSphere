@@ -147,8 +147,8 @@
   {"rank":138,"id":"U_kgDOBeOv4A","login":"TheoMKgosi","name":null,"url":"https://github.com/TheoMKgosi","avatarUrl":"https://avatars.githubusercontent.com/u/98807776?s=80&v=4","followers":6,"publicRepos":18,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
   {"rank":139,"id":"U_kgDOC9siwg","login":"LuckyKatlegoChinaye","name":"Lucky Katlego Chinaye","url":"https://github.com/LuckyKatlegoChinaye","avatarUrl":"https://avatars.githubusercontent.com/u/198910658?s=80&v=4","followers":6,"publicRepos":15,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":140,"id":"MDQ6VXNlcjc1NTEzMDg=","login":"devlesedi","name":"Lesedi Ramahobo","url":"https://github.com/devlesedi","avatarUrl":"https://avatars.githubusercontent.com/u/7551308?s=80&v=4","followers":6,"publicRepos":13,"location":"Gaborone, Botswana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
-  {"rank":141,"id":"U_kgDOB1CsOg","login":"Mandla-tech","name":"Mandla","url":"https://github.com/Mandla-tech","avatarUrl":"https://avatars.githubusercontent.com/u/122727482?s=80&v=4","followers":6,"publicRepos":12,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
-  {"rank":142,"id":"U_kgDOBcxiDQ","login":"mwalefaith2021","name":"the_awesome_fayy","url":"https://github.com/mwalefaith2021","avatarUrl":"https://avatars.githubusercontent.com/u/97280525?s=80&v=4","followers":6,"publicRepos":12,"location":"Botswana,Gaborone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
+  {"rank":141,"id":"U_kgDOB1CsOg","login":"Mandla-tech","name":"Mandla","url":"https://github.com/Mandla-tech","avatarUrl":"https://avatars.githubusercontent.com/u/122727482?s=80&v=4","followers":6,"publicRepos":12,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":142,"id":"U_kgDOBcxiDQ","login":"mwalefaith2021","name":"the_awesome_fayy","url":"https://github.com/mwalefaith2021","avatarUrl":"https://avatars.githubusercontent.com/u/97280525?s=80&v=4","followers":6,"publicRepos":12,"location":"Botswana,Gaborone","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":143,"id":"U_kgDOBj-oQw","login":"Gaone09","name":"Gaone09","url":"https://github.com/Gaone09","avatarUrl":"https://avatars.githubusercontent.com/u/104835139?s=80&v=4","followers":6,"publicRepos":11,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":144,"id":"MDQ6VXNlcjM2MzkzMjg=","login":"ratladi","name":"Kabo Ratladi","url":"https://github.com/ratladi","avatarUrl":"https://avatars.githubusercontent.com/u/3639328?s=80&v=4","followers":6,"publicRepos":11,"location":"Gaborone, Botswana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":145,"id":"U_kgDODpnh7g","login":"NjabuloJf","name":"Njabulo Jb","url":"https://github.com/NjabuloJf","avatarUrl":"https://avatars.githubusercontent.com/u/244965870?s=80&v=4","followers":6,"publicRepos":9,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBruEhA","login":"karemo151","name":"Abdelkareem Abdallah","url":"https://github.com/karemo151","avatarUrl":"https://avatars.githubusercontent.com/u/112952452?s=80&v=4","followers":0,"publicRepos":1,"location":"Botswana","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"U_kgDODXYN9g","login":"KatFrank267","name":"Katlego Frank Letota","url":"https://github.com/KatFrank267","avatarUrl":"https://avatars.githubusercontent.com/u/225840630?s=80&v=4","followers":0,"publicRepos":1,"location":"Gaborone, Botswana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "fc22794edf2dc301",
-"updatedAt": "2026-12-22T02:38:10.554Z",
+"contentHash": "b1ed624778fd7761",
+"updatedAt": "2026-12-22T03:21:39.930Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T02:38:10.554Z"
+"generatedAt": "2026-12-22T03:21:39.930Z"
 }

@@ -101,17 +101,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElijahMwambazi"><b>Elijahhhh</b></a><br><sub>&#64;ElijahMwambazi</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">26</td>
+<td><sub>Lusaka, Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">60</td>
 <td><sub>Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/ElijahMwambazi"><img src="https://avatars.githubusercontent.com/u/62639996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElijahMwambazi"><b>Elijahhhh</b></a><br><sub>&#64;ElijahMwambazi</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">26</td>
-<td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>

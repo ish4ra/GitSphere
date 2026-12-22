@@ -269,31 +269,31 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/T4z4r"><img src="https://avatars.githubusercontent.com/u/121530115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T4z4r"><b>Baltazar Christian</b></a><br><sub>&#64;T4z4r</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">103</td>
+<td><a href="https://github.com/EvilmaxSec"><img src="https://avatars.githubusercontent.com/u/190258466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvilmaxSec"><b>Evil-Maximum-Security</b></a><br><sub>&#64;EvilmaxSec</sub></td>
+<td align="right"><b>134</b></td>
+<td align="right">4</td>
 <td><sub>Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/T4z4r"><img src="https://avatars.githubusercontent.com/u/121530115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T4z4r"><b>Baltazar Christian</b></a><br><sub>&#64;T4z4r</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">103</td>
+<td><sub>Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/BaharaJr"><img src="https://avatars.githubusercontent.com/u/41388684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BaharaJr"><b>Bennett Benedict</b></a><br><sub>&#64;BaharaJr</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">176</td>
 <td><sub>Dar Es Salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Edwingudfriend"><img src="https://avatars.githubusercontent.com/u/1363934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edwingudfriend"><b>&#64;EdwinPNchia</b></a><br><sub>&#64;Edwingudfriend</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">153</td>
 <td><sub>Mbeya</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/EvilmaxSec"><img src="https://avatars.githubusercontent.com/u/190258466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EvilmaxSec"><b>Evil-Maximum-Security</b></a><br><sub>&#64;EvilmaxSec</sub></td>
-<td align="right"><b>128</b></td>
-<td align="right">4</td>
-<td><sub>Tanzania</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -1672,7 +1672,7 @@
 | Dar es salaam Tanzania | 29 | ▋ | #93 <a href="https://github.com/dbrax">&#64;dbrax</a> |
 | Dar-es-salaam | 25 | ▋ | #109 <a href="https://github.com/badger-99">&#64;badger-99</a> |
 | Dar es salaam - Tanzania | 14 | ▍ | #26 <a href="https://github.com/jackkweyunga">&#64;jackkweyunga</a> |
-| Mbeya | 14 | ▍ | #38 <a href="https://github.com/Edwingudfriend">&#64;Edwingudfriend</a> |
+| Mbeya | 14 | ▍ | #39 <a href="https://github.com/Edwingudfriend">&#64;Edwingudfriend</a> |
 | Zanzibar | 12 | ▎ | #183 <a href="https://github.com/ahmad1284">&#64;ahmad1284</a> |
 | Arusha Tanzania | 10 | ▎ | #51 <a href="https://github.com/zechtz">&#64;zechtz</a> |
 | Dodoma Tanzania | 7 | ▏ | #28 <a href="https://github.com/SamSpeedX">&#64;SamSpeedX</a> |

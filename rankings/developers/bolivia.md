@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/pazteddy"><img src="https://avatars.githubusercontent.com/u/2751139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pazteddy"><b>Teddy Paz Muñoz</b></a><br><sub>&#64;pazteddy</sub></td>
 <td align="right"><b>132</b></td>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/samuelloza"><img src="https://avatars.githubusercontent.com/u/4775012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelloza"><b>Samuel Loza Ramirez</b></a><br><sub>&#64;samuelloza</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">192</td>
-<td><sub>Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/nathalyAlarconT"><img src="https://avatars.githubusercontent.com/u/4137439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nathalyAlarconT"><b>Nathaly Alarcón</b></a><br><sub>&#64;nathalyAlarconT</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">41</td>
 <td><sub>La Paz, Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/samuelloza"><img src="https://avatars.githubusercontent.com/u/4775012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelloza"><b>Samuel Loza Ramirez</b></a><br><sub>&#64;samuelloza</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">192</td>
+<td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -416,30 +416,30 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/alxmcr"><img src="https://avatars.githubusercontent.com/u/8689897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alxmcr"><b>Alejandro M. Coca</b></a><br><sub>&#64;alxmcr</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">105</td>
-<td><sub>Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/boriscy"><img src="https://avatars.githubusercontent.com/u/38298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boriscy"><b>Boris Barroso</b></a><br><sub>&#64;boriscy</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">37</td>
 <td><sub>Cochabamba, Bolivia</sub></td>
 </tr>
 <tr>
+<td align="right">58</td>
+<td><a href="https://github.com/alxmcr"><img src="https://avatars.githubusercontent.com/u/8689897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alxmcr"><b>Alejandro M. Coca</b></a><br><sub>&#64;alxmcr</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">105</td>
+<td><sub>Bolivia</sub></td>
+</tr>
+<tr>
 <td align="right">59</td>
-<td><a href="https://github.com/carakan"><img src="https://avatars.githubusercontent.com/u/6695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carakan"><b>Carlos Ramos</b></a><br><sub>&#64;carakan</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">89</td>
+<td><a href="https://github.com/moonhuntercode"><img src="https://avatars.githubusercontent.com/u/53928868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moonhuntercode"><b>victor code</b></a><br><sub>&#64;moonhuntercode</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">143</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/moonhuntercode"><img src="https://avatars.githubusercontent.com/u/53928868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moonhuntercode"><b>victor code</b></a><br><sub>&#64;moonhuntercode</sub></td>
+<td><a href="https://github.com/carakan"><img src="https://avatars.githubusercontent.com/u/6695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carakan"><b>Carlos Ramos</b></a><br><sub>&#64;carakan</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">143</td>
+<td align="right">89</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>

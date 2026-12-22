@@ -422,6 +422,15 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><a href="https://github.com/assapir"><img src="https://avatars.githubusercontent.com/u/4030466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assapir"><b>Assaf Sapir</b></a><br><sub>&#64;assapir · 232 followers</sub></td>
+<td align="right"><b>3,286</b></td>
+<td align="right">2,612</td>
+<td align="right">407</td>
+<td align="right">13</td>
+<td align="right">239</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><a href="https://github.com/bensynapse"><img src="https://avatars.githubusercontent.com/u/118375461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bensynapse"><b>Ben Abulafia</b></a><br><sub>&#64;bensynapse · 38 followers</sub></td>
 <td align="right"><b>3,275</b></td>
 <td align="right">1,616</td>
@@ -430,7 +439,7 @@
 <td align="right">200</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/iliapolo"><img src="https://avatars.githubusercontent.com/u/1428812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iliapolo"><b>Eli Polonsky</b></a><br><sub>&#64;iliapolo · 49 followers</sub></td>
 <td align="right"><b>3,232</b></td>
 <td align="right">2,722</td>
@@ -439,22 +448,13 @@
 <td align="right">99</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/doronbehar"><img src="https://avatars.githubusercontent.com/u/10998835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doronbehar"><b>Doron Behar</b></a><br><sub>&#64;doronbehar · 83 followers</sub></td>
 <td align="right"><b>3,165</b></td>
 <td align="right">2,207</td>
 <td align="right">435</td>
 <td align="right">357</td>
 <td align="right">123</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/assapir"><img src="https://avatars.githubusercontent.com/u/4030466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/assapir"><b>Assaf Sapir</b></a><br><sub>&#64;assapir · 232 followers</sub></td>
-<td align="right"><b>3,137</b></td>
-<td align="right">2,467</td>
-<td align="right">404</td>
-<td align="right">13</td>
-<td align="right">239</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -996,7 +996,7 @@
 | 160 | [Amit Bezalel](https://github.com/amitbet) <sub>&#64;amitbet</sub> | **802** | 775 | 7 | 0 | 2 |
 | 161 | [Ron Gross](https://github.com/ripper234) <sub>&#64;ripper234</sub> | **801** | 479 | 162 | 34 | 112 |
 | 162 | [Shimon Doodkin](https://github.com/shimondoodkin) <sub>&#64;shimondoodkin</sub> | **798** | 633 | 116 | 0 | 9 |
-| 163 | [Moshe Atlow](https://github.com/MoLow) <sub>&#64;MoLow</sub> | **790** | 378 | 204 | 176 | 30 |
+| 163 | [Moshe Atlow](https://github.com/MoLow) <sub>&#64;MoLow</sub> | **793** | 380 | 206 | 175 | 30 |
 | 164 | [Vitaly E.](https://github.com/empovit) <sub>&#64;empovit</sub> | **783** | 536 | 190 | 48 | 3 |
 | 165 | [Orel Chalfon](https://github.com/Orelchalfon) <sub>&#64;Orelchalfon</sub> | **779** | 699 | 57 | 0 | 0 |
 | 166 | [Yoav Niran](https://github.com/yoavniran) <sub>&#64;yoavniran</sub> | **775** | 426 | 343 | 1 | 2 |
@@ -1694,7 +1694,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 866 of 2,299 discovered developers (1,433 awaiting measurement).
+- **Measured:** 866 of 2,309 discovered developers (1,443 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 150 in round 1.

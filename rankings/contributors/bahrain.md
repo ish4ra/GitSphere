@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>612</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;91k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>612</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;92k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BH.json">JSON</a>
 
 </div>
 
@@ -575,7 +575,7 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/iTroy0"><img src="https://avatars.githubusercontent.com/u/209343995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iTroy0"><b>iTroy</b></a><br><sub>&#64;iTroy0 · 8 followers</sub></td>
+<td><a href="https://github.com/iTroy0"><img src="https://avatars.githubusercontent.com/u/209343995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iTroy0"><b>iTroy</b></a><br><sub>&#64;iTroy0 · 9 followers</sub></td>
 <td align="right"><b>324</b></td>
 <td align="right">317</td>
 <td align="right">0</td>
@@ -979,29 +979,29 @@
 | 143 | [Fatema Althawadi](https://github.com/fatema-dev) <sub>&#64;fatema-dev</sub> | **121** | 114 | 1 | 0 | 0 |
 | 144 | [Hasan](https://github.com/dabson31) <sub>&#64;dabson31</sub> | **121** | 110 | 2 | 0 | 0 |
 | 145 | [Hussain Ali](https://github.com/hussainwork) <sub>&#64;hussainwork</sub> | **119** | 113 | 0 | 0 | 0 |
-| 146 | [Mohammed Hamood](https://github.com/justMohammed1) <sub>&#64;justMohammed1</sub> | **117** | 95 | 8 | 0 | 0 |
-| 147 | [Donil Jaison](https://github.com/doniljaison) <sub>&#64;doniljaison</sub> | **116** | 104 | 4 | 0 | 0 |
-| 148 | [Zainab A.shaheed Ali Alshaikh](https://github.com/Zainab476) <sub>&#64;Zainab476</sub> | **115** | 87 | 1 | 0 | 0 |
-| 149 | [Juan David](https://github.com/juandl) <sub>&#64;juandl</sub> | **113** | 112 | 0 | 0 | 0 |
-| 150 | [Hasan Alqbitiy](https://github.com/Edogawa-APTX4869) <sub>&#64;Edogawa-APTX4869</sub> | **113** | 112 | 0 | 0 | 0 |
-| 151 | [Ali Shirazi](https://github.com/afshirazi) <sub>&#64;afshirazi</sub> | **111** | 111 | 0 | 0 | 0 |
-| 152 | [Ali Alaa Abdulnabi Alsadadi](https://github.com/aliaalsadadi) <sub>&#64;aliaalsadadi</sub> | **109** | 97 | 4 | 0 | 1 |
-| 153 | [Ahmed Khalil Ebrahim Jasim](https://github.com/nv23005ahmedkhalil) <sub>&#64;nv23005ahmedkhalil</sub> | **108** | 88 | 13 | 0 | 0 |
-| 154 | [Mohammed Umar Asif Sayed](https://github.com/MohammedUmarAsif) <sub>&#64;MohammedUmarAsif</sub> | **107** | 90 | 0 | 0 | 0 |
-| 155 | [Hussain Ali Shamlooh](https://github.com/hshamlooh6) <sub>&#64;hshamlooh6</sub> | **107** | 76 | 0 | 0 | 0 |
-| 156 | [Code Crafter](https://github.com/codecrafter05) <sub>&#64;codecrafter05</sub> | **107** | 47 | 43 | 0 | 0 |
-| 157 | [Mansour Hussain Alnasser](https://github.com/mansourcodes) <sub>&#64;mansourcodes</sub> | **106** | 103 | 1 | 0 | 0 |
-| 158 | [Husain Ali Saleh](https://github.com/husainsaleh123) <sub>&#64;husainsaleh123</sub> | **104** | 101 | 0 | 0 | 0 |
-| 159 | [Mohamed Badawy](https://github.com/m7amd777) <sub>&#64;m7amd777</sub> | **103** | 97 | 0 | 0 | 0 |
-| 160 | [Mohamed sameer.S](https://github.com/MOHAMED-SAMEER-S) <sub>&#64;MOHAMED-SAMEER-S</sub> | **103** | 88 | 0 | 0 | 0 |
-| 161 | [Mahmood Alderazi.](https://github.com/mahmood-alderazi) <sub>&#64;mahmood-alderazi</sub> | **101** | 99 | 0 | 0 | 0 |
-| 162 | [Hussam Almahoozi](https://github.com/almahoozi) <sub>&#64;almahoozi</sub> | **101** | 84 | 14 | 0 | 0 |
-| 163 | [Abdalla Elradi](https://github.com/a-elradi) <sub>&#64;a-elradi</sub> | **101** | 82 | 11 | 0 | 0 |
-| 164 | [Ahmed Alhibshi](https://github.com/aralhibshi) <sub>&#64;aralhibshi</sub> | **99** | 64 | 3 | 0 | 29 |
-| 165 | [Roshail Tanvir](https://github.com/ROSHAIL3) <sub>&#64;ROSHAIL3</sub> | **98** | 90 | 1 | 0 | 0 |
-| 166 | [Jilu Dileep Kumar](https://github.com/jiludkumar-therealone) <sub>&#64;jiludkumar-therealone</sub> | **98** | 77 | 9 | 0 | 1 |
-| 167 | [Marwa Alhoda](https://github.com/marvalh) <sub>&#64;marvalh</sub> | **97** | 92 | 1 | 0 | 0 |
-| 168 | [Zain Mayoof](https://github.com/ZainMayoof) <sub>&#64;ZainMayoof</sub> | **97** | 86 | 3 | 0 | 0 |
+| 146 | [Zain Mayoof](https://github.com/ZainMayoof) <sub>&#64;ZainMayoof</sub> | **119** | 106 | 5 | 0 | 0 |
+| 147 | [Mohammed Hamood](https://github.com/justMohammed1) <sub>&#64;justMohammed1</sub> | **117** | 95 | 8 | 0 | 0 |
+| 148 | [Donil Jaison](https://github.com/doniljaison) <sub>&#64;doniljaison</sub> | **116** | 104 | 4 | 0 | 0 |
+| 149 | [Zainab A.shaheed Ali Alshaikh](https://github.com/Zainab476) <sub>&#64;Zainab476</sub> | **115** | 87 | 1 | 0 | 0 |
+| 150 | [Juan David](https://github.com/juandl) <sub>&#64;juandl</sub> | **113** | 112 | 0 | 0 | 0 |
+| 151 | [Hasan Alqbitiy](https://github.com/Edogawa-APTX4869) <sub>&#64;Edogawa-APTX4869</sub> | **113** | 112 | 0 | 0 | 0 |
+| 152 | [Ali Shirazi](https://github.com/afshirazi) <sub>&#64;afshirazi</sub> | **111** | 111 | 0 | 0 | 0 |
+| 153 | [Ali Alaa Abdulnabi Alsadadi](https://github.com/aliaalsadadi) <sub>&#64;aliaalsadadi</sub> | **109** | 97 | 4 | 0 | 1 |
+| 154 | [Ahmed Khalil Ebrahim Jasim](https://github.com/nv23005ahmedkhalil) <sub>&#64;nv23005ahmedkhalil</sub> | **108** | 88 | 13 | 0 | 0 |
+| 155 | [Mohammed Umar Asif Sayed](https://github.com/MohammedUmarAsif) <sub>&#64;MohammedUmarAsif</sub> | **107** | 90 | 0 | 0 | 0 |
+| 156 | [Hussain Ali Shamlooh](https://github.com/hshamlooh6) <sub>&#64;hshamlooh6</sub> | **107** | 76 | 0 | 0 | 0 |
+| 157 | [Code Crafter](https://github.com/codecrafter05) <sub>&#64;codecrafter05</sub> | **107** | 47 | 43 | 0 | 0 |
+| 158 | [Mansour Hussain Alnasser](https://github.com/mansourcodes) <sub>&#64;mansourcodes</sub> | **106** | 103 | 1 | 0 | 0 |
+| 159 | [Husain Ali Saleh](https://github.com/husainsaleh123) <sub>&#64;husainsaleh123</sub> | **104** | 101 | 0 | 0 | 0 |
+| 160 | [Mohamed Badawy](https://github.com/m7amd777) <sub>&#64;m7amd777</sub> | **103** | 97 | 0 | 0 | 0 |
+| 161 | [Mohamed sameer.S](https://github.com/MOHAMED-SAMEER-S) <sub>&#64;MOHAMED-SAMEER-S</sub> | **103** | 88 | 0 | 0 | 0 |
+| 162 | [Mahmood Alderazi.](https://github.com/mahmood-alderazi) <sub>&#64;mahmood-alderazi</sub> | **101** | 99 | 0 | 0 | 0 |
+| 163 | [Hussam Almahoozi](https://github.com/almahoozi) <sub>&#64;almahoozi</sub> | **101** | 84 | 14 | 0 | 0 |
+| 164 | [Abdalla Elradi](https://github.com/a-elradi) <sub>&#64;a-elradi</sub> | **101** | 82 | 11 | 0 | 0 |
+| 165 | [Ahmed Alhibshi](https://github.com/aralhibshi) <sub>&#64;aralhibshi</sub> | **99** | 64 | 3 | 0 | 29 |
+| 166 | [Roshail Tanvir](https://github.com/ROSHAIL3) <sub>&#64;ROSHAIL3</sub> | **98** | 90 | 1 | 0 | 0 |
+| 167 | [Jilu Dileep Kumar](https://github.com/jiludkumar-therealone) <sub>&#64;jiludkumar-therealone</sub> | **98** | 77 | 9 | 0 | 1 |
+| 168 | [Marwa Alhoda](https://github.com/marvalh) <sub>&#64;marvalh</sub> | **97** | 92 | 1 | 0 | 0 |
 | 169 | [Neethu Sanal Kumar](https://github.com/Neethusanal) <sub>&#64;Neethusanal</sub> | **96** | 83 | 0 | 0 | 0 |
 | 170 | [Mohammed Essam](https://github.com/SyntaxMo) <sub>&#64;SyntaxMo</sub> | **95** | 90 | 0 | 0 | 0 |
 | 171 | [Fatima Aqeel](https://github.com/fatimax225) <sub>&#64;fatimax225</sub> | **94** | 86 | 2 | 0 | 1 |
@@ -1525,7 +1525,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 942 of 1,302 discovered developers (360 awaiting measurement).
+- **Measured:** 943 of 1,302 discovered developers (359 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

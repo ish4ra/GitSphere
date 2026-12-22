@@ -638,6 +638,15 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/Zetvue"><img src="https://avatars.githubusercontent.com/u/87939327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zetvue"><b>Zetvue</b></a><br><sub>&#64;Zetvue · 13 followers</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">66</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/charlesrattan"><img src="https://avatars.githubusercontent.com/u/205041036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charlesrattan"><b>Charles Rattan</b></a><br><sub>&#64;charlesrattan · 0 followers</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">63</td>
@@ -646,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/Enadiz76"><img src="https://avatars.githubusercontent.com/u/91433521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Enadiz76"><b>Zidane Timothy</b></a><br><sub>&#64;Enadiz76 · 1 followers</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">56</td>
@@ -655,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/damain"><img src="https://avatars.githubusercontent.com/u/471247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damain"><b>Damain Joseph</b></a><br><sub>&#64;damain · 10 followers</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">61</td>
@@ -664,7 +673,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/uelSmall"><img src="https://avatars.githubusercontent.com/u/600903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uelSmall"><b>U&#39;el Azdrian Small</b></a><br><sub>&#64;uelSmall · 13 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">66</td>
@@ -673,7 +682,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/Stars0-0"><img src="https://avatars.githubusercontent.com/u/85362134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stars0-0"><b>Kristan Martinez</b></a><br><sub>&#64;Stars0-0 · 0 followers</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">51</td>
@@ -682,22 +691,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Josblack25"><img src="https://avatars.githubusercontent.com/u/167687813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josblack25"><b>adonis daller</b></a><br><sub>&#64;Josblack25 · 3 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">51</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/Zetvue"><img src="https://avatars.githubusercontent.com/u/87939327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zetvue"><b>Zetvue</b></a><br><sub>&#64;Zetvue · 13 followers</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">54</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -939,17 +939,17 @@
 | 103 | [arielle-code-studio](https://github.com/Arielle-code-studio) <sub>&#64;Arielle-code-studio</sub> | **37** | 31 | 0 | 0 | 0 |
 | 104 | [Nix](https://github.com/Nixh891) <sub>&#64;Nixh891</sub> | **37** | 17 | 10 | 0 | 0 |
 | 105 | [Daniel Gordon](https://github.com/YurBoiDanny) <sub>&#64;YurBoiDanny</sub> | **36** | 34 | 0 | 0 | 0 |
-| 106 | [Jon Kumar](https://github.com/badjonz) <sub>&#64;badjonz</sub> | **35** | 32 | 2 | 0 | 0 |
-| 107 | [Emille Henry](https://github.com/Emille1723) <sub>&#64;Emille1723</sub> | **34** | 26 | 2 | 0 | 0 |
-| 108 | [Chayel Sandy](https://github.com/chvy-aust) <sub>&#64;chvy-aust</sub> | **33** | 27 | 5 | 0 | 0 |
-| 109 | [Aidan Baldeosingh](https://github.com/AidanBaldeo) <sub>&#64;AidanBaldeo</sub> | **32** | 19 | 0 | 0 | 0 |
-| 110 | [anushka-dwarika](https://github.com/anushkad-code) <sub>&#64;anushkad-code</sub> | **30** | 28 | 0 | 0 | 0 |
-| 111 | [Colin B. Chin Choy](https://github.com/cchinchoy) <sub>&#64;cchinchoy</sub> | **29** | 24 | 0 | 0 | 0 |
-| 112 | [Ravi Tancoo](https://github.com/RaviTancoo) <sub>&#64;RaviTancoo</sub> | **29** | 20 | 4 | 0 | 1 |
-| 113 | [Marcus Rodriguez](https://github.com/mrodriguez20020-tech) <sub>&#64;mrodriguez20020-tech</sub> | **29** | 11 | 11 | 5 | 0 |
-| 114 | [MelissaB](https://github.com/Melissa2482) <sub>&#64;Melissa2482</sub> | **28** | 21 | 0 | 0 | 0 |
-| 115 | [Nag Medida](https://github.com/nagwww) <sub>&#64;nagwww</sub> | **27** | 14 | 13 | 0 | 0 |
-| 116 | [Mitra Kalloo](https://github.com/mitrakalloo) <sub>&#64;mitrakalloo</sub> | **26** | 22 | 1 | 0 | 0 |
+| 106 | [Mitra Kalloo](https://github.com/mitrakalloo) <sub>&#64;mitrakalloo</sub> | **36** | 32 | 1 | 0 | 0 |
+| 107 | [Jon Kumar](https://github.com/badjonz) <sub>&#64;badjonz</sub> | **35** | 32 | 2 | 0 | 0 |
+| 108 | [Emille Henry](https://github.com/Emille1723) <sub>&#64;Emille1723</sub> | **34** | 26 | 2 | 0 | 0 |
+| 109 | [Chayel Sandy](https://github.com/chvy-aust) <sub>&#64;chvy-aust</sub> | **33** | 27 | 5 | 0 | 0 |
+| 110 | [Aidan Baldeosingh](https://github.com/AidanBaldeo) <sub>&#64;AidanBaldeo</sub> | **32** | 19 | 0 | 0 | 0 |
+| 111 | [anushka-dwarika](https://github.com/anushkad-code) <sub>&#64;anushkad-code</sub> | **30** | 28 | 0 | 0 | 0 |
+| 112 | [Colin B. Chin Choy](https://github.com/cchinchoy) <sub>&#64;cchinchoy</sub> | **29** | 24 | 0 | 0 | 0 |
+| 113 | [Ravi Tancoo](https://github.com/RaviTancoo) <sub>&#64;RaviTancoo</sub> | **29** | 20 | 4 | 0 | 1 |
+| 114 | [Marcus Rodriguez](https://github.com/mrodriguez20020-tech) <sub>&#64;mrodriguez20020-tech</sub> | **29** | 11 | 11 | 5 | 0 |
+| 115 | [MelissaB](https://github.com/Melissa2482) <sub>&#64;Melissa2482</sub> | **28** | 21 | 0 | 0 | 0 |
+| 116 | [Nag Medida](https://github.com/nagwww) <sub>&#64;nagwww</sub> | **27** | 14 | 13 | 0 | 0 |
 | 117 | [Kameer Hosein](https://github.com/DarkGamer2) <sub>&#64;DarkGamer2</sub> | **26** | 22 | 0 | 0 | 0 |
 | 118 | [R. Ezra Cooper](https://github.com/EzraRC) <sub>&#64;EzraRC</sub> | **26** | 18 | 0 | 0 | 0 |
 | 119 | [Raffy](https://github.com/YahShalom) <sub>&#64;YahShalom</sub> | **26** | 16 | 0 | 0 | 0 |
@@ -1200,7 +1200,7 @@
 | 7 | [Toni de la Fuente](https://github.com/toniblyx) <sub>&#64;toniblyx</sub> | **17** | #90 |
 | 8 | [Nicholas Grimes](https://github.com/0xNick404) <sub>&#64;0xNick404</sub> | **7** | #51 |
 | 9 | [Arnold Chand](https://github.com/creativenull) <sub>&#64;creativenull</sub> | **5** | #11 |
-| 10 | [Marcus Rodriguez](https://github.com/mrodriguez20020-tech) <sub>&#64;mrodriguez20020-tech</sub> | **5** | #113 |
+| 10 | [Marcus Rodriguez](https://github.com/mrodriguez20020-tech) <sub>&#64;mrodriguez20020-tech</sub> | **5** | #114 |
 
 </details>
 
@@ -1210,7 +1210,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **1,240** | #1 |
-| 🥈 | [Zetvue](https://github.com/Zetvue) <sub>&#64;Zetvue</sub> | **54** | #75 |
+| 🥈 | [Zetvue](https://github.com/Zetvue) <sub>&#64;Zetvue</sub> | **66** | #69 |
 | 🥉 | [Kendall Arneaud](https://github.com/karneaud) <sub>&#64;karneaud</sub> | **52** | #78 |
 | 4 | [Joseph Singh](https://github.com/joes9987) <sub>&#64;joes9987</sub> | **49** | #31 |
 | 5 | [Yuvraj Manoo](https://github.com/YuvrajM108) <sub>&#64;YuvrajM108</sub> | **45** | #84 |

@@ -1423,7 +1423,7 @@
 | 765 | [Samuel DAO](https://github.com/otentikBrain) <sub>&#64;otentikBrain</sub> | **0** | 58 | <sub>Lomé, Togo</sub> |
 | 766 | [APETOGBO Ayao Christ-Joël](https://github.com/ChristJoel) <sub>&#64;ChristJoel</sub> | **0** | 49 | <sub>Lome, TOGO</sub> |
 | 767 | [Abdoulaye ridwan](https://github.com/abdoulridwan2-commits) <sub>&#64;abdoulridwan2-commits</sub> | **0** | 46 | <sub>Kara, Togo</sub> |
-| 768 | [KWAMIVI MAWUSSI N&#39;LAGNI](https://github.com/angelo-inexa) <sub>&#64;angelo-inexa</sub> | **0** | 44 | <sub>Lomé Togo</sub> |
+| 768 | [KWAMIVI MAWUSSI N&#39;LAGNI](https://github.com/angelo-inexa) <sub>&#64;angelo-inexa</sub> | **0** | 45 | <sub>Lomé Togo</sub> |
 | 769 | [KOI-SONN MANES MANA](https://github.com/Amemorte99) <sub>&#64;Amemorte99</sub> | **0** | 41 | <sub>lomé</sub> |
 | 770 | [Elzam MAMAH](https://github.com/MonsieurElzam) <sub>&#64;MonsieurElzam</sub> | **0** | 41 | <sub>Lomé, Togo</sub> |
 | 771 | [Winner AWOUNO](https://github.com/windev0) <sub>&#64;windev0</sub> | **0** | 34 | <sub>Lomé, TOGO</sub> |

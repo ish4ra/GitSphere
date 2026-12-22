@@ -276,24 +276,24 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/n1colasf"><img src="https://avatars.githubusercontent.com/u/82982815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1colasf"><b>Nicolas</b></a><br><sub>&#64;n1colasf</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">33</td>
+<td><sub>Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/d4tagirl"><img src="https://avatars.githubusercontent.com/u/13512227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d4tagirl"><b>Daniela Vazquez</b></a><br><sub>&#64;d4tagirl</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">32</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/agu-z"><img src="https://avatars.githubusercontent.com/u/1724813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agu-z"><b>Agus Zubiaga</b></a><br><sub>&#64;agu-z</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">30</td>
 <td><sub>Montevideo, Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/n1colasf"><img src="https://avatars.githubusercontent.com/u/82982815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/n1colasf"><b>Nicolas</b></a><br><sub>&#64;n1colasf</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">33</td>
-<td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>

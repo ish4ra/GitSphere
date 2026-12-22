@@ -735,7 +735,7 @@
 | 101 | [Jan Antala](https://github.com/janantala) <sub>&#64;janantala</sub> | **82** | 79 | <sub>Slovakia</sub> |
 | 102 | [Andrej Shadura](https://github.com/andrewshadura) <sub>&#64;andrewshadura</sub> | **80** | 197 | <sub>Bratislava, Slovakia</sub> |
 | 103 | [Peter Javorsky](https://github.com/tekk) <sub>&#64;tekk</sub> | **79** | 162 | <sub>Banska Bystrica, Slovakia</sub> |
-| 104 | [Boris](https://github.com/oreqizer) <sub>&#64;oreqizer</sub> | **79** | 65 | <sub>Slovakia</sub> |
+| 104 | [Boris](https://github.com/oreqizer) <sub>&#64;oreqizer</sub> | **78** | 65 | <sub>Slovakia</sub> |
 | 105 | [Ján Trenčanský](https://github.com/j91321) <sub>&#64;j91321</sub> | **78** | 37 | <sub>Slovakia</sub> |
 | 106 | [Jozef Butko](https://github.com/jbutko) <sub>&#64;jbutko</sub> | **78** | 25 | <sub>Slovakia</sub> |
 | 107 | [adrianmihalko](https://github.com/adrianmihalko) <sub>&#64;adrianmihalko</sub> | **75** | 51 | <sub>Slovakia</sub> |

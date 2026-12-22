@@ -29,7 +29,7 @@
   {"rank":20,"id":"U_kgDOBoIiVw","login":"DiaeddinTahboub","name":"Diaeddin Tahboub","url":"https://github.com/DiaeddinTahboub","avatarUrl":"https://avatars.githubusercontent.com/u/109191767?s=80&v=4","followers":149,"publicRepos":7,"location":"Palestine - Ramallah","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":21,"id":"MDQ6VXNlcjM2MzA2OTIy","login":"abasjr","name":"Abas D. Baskoro","url":"https://github.com/abasjr","avatarUrl":"https://avatars.githubusercontent.com/u/36306922?s=80&v=4","followers":146,"publicRepos":50,"location":"Al Quds, Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":22,"id":"U_kgDOC02eTQ","login":"raghad-murad","name":"Raghad Murad","url":"https://github.com/raghad-murad","avatarUrl":"https://avatars.githubusercontent.com/u/189636173?s=80&v=4","followers":141,"publicRepos":45,"location":"Salfeet, Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
-  {"rank":23,"id":"U_kgDOBc4i1w","login":"ShakerAlshurafa","name":"Shaker Yousef","url":"https://github.com/ShakerAlshurafa","avatarUrl":"https://avatars.githubusercontent.com/u/97395415?s=80&v=4","followers":135,"publicRepos":22,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":23,"id":"U_kgDOBc4i1w","login":"ShakerAlshurafa","name":"Shaker Yousef","url":"https://github.com/ShakerAlshurafa","avatarUrl":"https://avatars.githubusercontent.com/u/97395415?s=80&v=4","followers":135,"publicRepos":22,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":24,"id":"U_kgDOB2h1PQ","login":"hashimsaffarini","name":"Hashim Saffarini","url":"https://github.com/hashimsaffarini","avatarUrl":"https://avatars.githubusercontent.com/u/124286269?s=80&v=4","followers":127,"publicRepos":60,"location":"Palestine-Tulkarm","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":25,"id":"U_kgDOCSP1Xg","login":"Seraj-Omar","name":"Seraj Omar","url":"https://github.com/Seraj-Omar","avatarUrl":"https://avatars.githubusercontent.com/u/153351518?s=80&v=4","followers":126,"publicRepos":50,"location":"Tulkarem - Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":26,"id":"U_kgDOBjNvbA","login":"dalia2323","name":null,"url":"https://github.com/dalia2323","avatarUrl":"https://avatars.githubusercontent.com/u/104034156?s=80&v=4","followers":125,"publicRepos":25,"location":"Qalqilya, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBcb33w","login":"abdalrahimshabansafi","name":"AbdAlrahim Shaban Safi","url":"https://github.com/abdalrahimshabansafi","avatarUrl":"https://avatars.githubusercontent.com/u/96925663?s=80&v=4","followers":8,"publicRepos":7,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOBcfcQw","login":"ahmadjamal-1997","name":"Ahmad Jamal","url":"https://github.com/ahmadjamal-1997","avatarUrl":"https://avatars.githubusercontent.com/u/96984131?s=80&v=4","followers":8,"publicRepos":6,"location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "3a0a338e20ab1cbf",
-"updatedAt": "2026-12-22T02:38:10.554Z",
+"contentHash": "bbc1f3b1b04e33d5",
+"updatedAt": "2026-12-22T03:21:39.930Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T02:38:10.554Z"
+"generatedAt": "2026-12-22T03:21:39.930Z"
 }

@@ -283,24 +283,24 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/ArmandoDevJr258"><img src="https://avatars.githubusercontent.com/u/216496208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArmandoDevJr258"><b>ArmandoDevJr258</b></a><br><sub>&#64;ArmandoDevJr258</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">28</td>
+<td><sub>Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/fernandogomesfg"><img src="https://avatars.githubusercontent.com/u/59961857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fernandogomesfg"><b>Fernando Gomes</b></a><br><sub>&#64;fernandogomesfg</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">23</td>
 <td><sub>Mozambique, Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/HercoZauZau"><img src="https://avatars.githubusercontent.com/u/83808377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HercoZauZau"><b>Hérco Zau Zau</b></a><br><sub>&#64;HercoZauZau</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">29</td>
 <td><sub>Maputo, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/ArmandoDevJr258"><img src="https://avatars.githubusercontent.com/u/216496208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArmandoDevJr258"><b>ArmandoDevJr258</b></a><br><sub>&#64;ArmandoDevJr258</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">28</td>
-<td><sub>Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>

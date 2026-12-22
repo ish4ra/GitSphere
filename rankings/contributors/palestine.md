@@ -945,7 +945,7 @@
 | 109 | [Hadi Irshaid](https://github.com/Hadi87s) <sub>&#64;Hadi87s</sub> | **248** | 97 | 1 | 103 | 47 |
 | 110 | [Omar Khalili](https://github.com/OmarAnKh) <sub>&#64;OmarAnKh</sub> | **247** | 205 | 36 | 3 | 0 |
 | 111 | [Lara Samara](https://github.com/LaraSamara) <sub>&#64;LaraSamara</sub> | **241** | 192 | 32 | 7 | 0 |
-| 112 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **235** | 177 | 23 | 9 | 11 |
+| 112 | [Osama Qonaibe](https://github.com/Osama-Qonaibe) <sub>&#64;Osama-Qonaibe</sub> | **234** | 177 | 23 | 9 | 11 |
 | 113 | [naji sabha](https://github.com/Najisabha) <sub>&#64;Najisabha</sub> | **233** | 223 | 0 | 0 | 0 |
 | 114 | [Hasan Al-Saafin](https://github.com/HasanAlsaafen) <sub>&#64;HasanAlsaafen</sub> | **232** | 178 | 32 | 0 | 0 |
 | 115 | [Leyan Buirat](https://github.com/layanbuirat) <sub>&#64;layanbuirat</sub> | **231** | 196 | 0 | 0 | 0 |

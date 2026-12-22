@@ -763,9 +763,9 @@
 | 129 | [Rok Novosel](https://github.com/novoselrok) <sub>&#64;novoselrok</sub> | **55** | 33 | <sub>Slovenia</sub> |
 | 130 | [writemonkey](https://github.com/writemonkey) <sub>&#64;writemonkey</sub> | **55** | 3 | <sub>Ljubljana, Slovenia</sub> |
 | 131 | [Jernej Strasner](https://github.com/jernejstrasner) <sub>&#64;jernejstrasner</sub> | **54** | 51 | <sub>Ljubljana, Slovenia</sub> |
-| 132 | [Taj Tkalec](https://github.com/tfourj) <sub>&#64;tfourj</sub> | **54** | 38 | <sub>Slovenia</sub> |
-| 133 | [Luka Zakrajšek](https://github.com/bancek) <sub>&#64;bancek</sub> | **53** | 158 | <sub>Ljubljana, Slovenia</sub> |
-| 134 | [Anze Mur](https://github.com/anzemur) <sub>&#64;anzemur</sub> | **53** | 42 | <sub>Slovenia</sub> |
+| 132 | [Luka Zakrajšek](https://github.com/bancek) <sub>&#64;bancek</sub> | **53** | 158 | <sub>Ljubljana, Slovenia</sub> |
+| 133 | [Anze Mur](https://github.com/anzemur) <sub>&#64;anzemur</sub> | **53** | 42 | <sub>Slovenia</sub> |
+| 134 | [Taj Tkalec](https://github.com/tfourj) <sub>&#64;tfourj</sub> | **53** | 39 | <sub>Slovenia</sub> |
 | 135 | [Martin Domajnko](https://github.com/martines3000) <sub>&#64;martines3000</sub> | **52** | 67 | <sub>Slovenia Maribor</sub> |
 | 136 | [Marko Pavlin](https://github.com/s54mtb) <sub>&#64;s54mtb</sub> | **52** | 32 | <sub>Slovenia</sub> |
 | 137 | [Alenka Frim](https://github.com/AlenkaF) <sub>&#64;AlenkaF</sub> | **52** | 29 | <sub>Slovenia</sub> |

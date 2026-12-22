@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/boyeClaude"><img src="https://avatars.githubusercontent.com/u/25248586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boyeClaude"><b>Frederic Boye</b></a><br><sub>&#64;boyeClaude</sub></td>
-<td align="right"><b>137</b></td>
+<td align="right"><b>135</b></td>
 <td align="right">11</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>

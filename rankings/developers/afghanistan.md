@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 692</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 693</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -563,17 +563,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/setayeshazizi"><img src="https://avatars.githubusercontent.com/u/179384792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/setayeshazizi"><b>Setayesh Azizi</b></a><br><sub>&#64;setayeshazizi</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">80</td>
+<td><sub>Herat, Afghanistan</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/Sajjad-Matin"><img src="https://avatars.githubusercontent.com/u/212837336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sajjad-Matin"><b>Sajjad-Matin</b></a><br><sub>&#64;Sajjad-Matin</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">16</td>
 <td><sub>Kabul, Afghanistan</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/setayeshazizi"><img src="https://avatars.githubusercontent.com/u/179384792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/setayeshazizi"><b>Setayesh Azizi</b></a><br><sub>&#64;setayeshazizi</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">80</td>
-<td><sub>Herat, Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>

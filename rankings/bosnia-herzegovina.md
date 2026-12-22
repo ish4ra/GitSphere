@@ -696,24 +696,24 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/stefanvranjes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanvranjes/Vigilante2Unity"><b>stefanvranjes/Vigilante2Unity</b></a><br><sub>A project aimed to bring Vigilante 8: 2nd Offense to the Unity Engine. Support this project by donating! paypal.me/stef…</sub></td>
+<td align="right"><b>72</b></td>
+<td align="right">10</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/amarsahinovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amarsahinovic/django-zurb-foundation"><b>amarsahinovic/django-zurb-foundation</b></a><br><sub>Django Zurb Foundation 5 package</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">20</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/klikaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klikaba/klika-os"><b>klikaba/klika-os</b></a><br><sub>Hobbyist and educational operating system written in C</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">13</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/stefanvranjes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stefanvranjes/Vigilante2Unity"><b>stefanvranjes/Vigilante2Unity</b></a><br><sub>A project aimed to bring Vigilante 8: 2nd Offense to the Unity Engine. Support this project by donating! paypal.me/stef…</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">10</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -753,7 +753,7 @@
 | C++ | 1 | ▍ | 267 | #40 <a href="https://github.com/Nbc66/source-sdk-2013-ce">Nbc66/source-sdk-2013-ce</a> |
 | Smarty | 1 | ▍ | 151 | #57 <a href="https://github.com/komljen/helm-charts">komljen/helm-charts</a> |
 | Ruby | 1 | ▍ | 82 | #84 <a href="https://github.com/komljen/ceph-salt">komljen/ceph-salt</a> |
-| C | 1 | ▍ | 71 | #98 <a href="https://github.com/klikaba/klika-os">klikaba/klika-os</a> |
+| C | 1 | ▍ | 71 | #99 <a href="https://github.com/klikaba/klika-os">klikaba/klika-os</a> |
 
 </details>
 

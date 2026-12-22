@@ -242,21 +242,21 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/adewoleeugene"><img src="https://avatars.githubusercontent.com/u/27426703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adewoleeugene"><b>Jinjon</b></a><br><sub>&#64;adewoleeugene · 1 followers</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">278</td>
-<td align="right">31</td>
-<td align="right">0</td>
-<td align="right">15</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/SUBiango"><img src="https://avatars.githubusercontent.com/u/53955319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SUBiango"><b>UMARU SAHR BIANGO</b></a><br><sub>&#64;SUBiango · 5 followers</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">245</td>
 <td align="right">78</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/adewoleeugene"><img src="https://avatars.githubusercontent.com/u/27426703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adewoleeugene"><b>Jinjon</b></a><br><sub>&#64;adewoleeugene · 1 followers</sub></td>
+<td align="right"><b>316</b></td>
+<td align="right">258</td>
+<td align="right">29</td>
+<td align="right">0</td>
+<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -1270,7 +1270,7 @@
 | 7 | [Mohamed Lamin Walon Jalloh](https://github.com/walonCode) <sub>&#64;walonCode</sub> | **152** | #4 |
 | 8 | [Christiana Mabel Nyuma](https://github.com/Mabel007) <sub>&#64;Mabel007</sub> | **117** | #14 |
 | 9 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **95** | #7 |
-| 10 | [UMARU SAHR BIANGO](https://github.com/SUBiango) <sub>&#64;SUBiango</sub> | **78** | #26 |
+| 10 | [UMARU SAHR BIANGO](https://github.com/SUBiango) <sub>&#64;SUBiango</sub> | **78** | #25 |
 
 </details>
 
@@ -1301,7 +1301,7 @@
 | 🥈 | [Solomon kanu](https://github.com/solomonx-star) <sub>&#64;solomonx-star</sub> | **35** | #59 |
 | 🥉 | [Mitch](https://github.com/stElmitchay) <sub>&#64;stElmitchay</sub> | **30** | #10 |
 | 4 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **27** | #5 |
-| 5 | [Jinjon](https://github.com/adewoleeugene) <sub>&#64;adewoleeugene</sub> | **15** | #25 |
+| 5 | [Jinjon](https://github.com/adewoleeugene) <sub>&#64;adewoleeugene</sub> | **15** | #26 |
 | 6 | [Ben](https://github.com/bnjox) <sub>&#64;bnjox</sub> | **13** | #8 |
 | 7 | [Emmanuel Keifala](https://github.com/EmmanuelKeifala) <sub>&#64;EmmanuelKeifala</sub> | **12** | #20 |
 | 8 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **7** | #7 |

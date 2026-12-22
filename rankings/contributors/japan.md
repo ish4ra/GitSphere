@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/bokuweb"><img src="https://avatars.githubusercontent.com/u/10220449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bokuweb"><b>bokuweb</b></a><br><sub>&#64;bokuweb · 1,007 followers</sub></td>
+<td align="right"><b>15,700</b></td>
+<td align="right">10,945</td>
+<td align="right">4,567</td>
+<td align="right">19</td>
+<td align="right">130</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/rosylilly"><img src="https://avatars.githubusercontent.com/u/29084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rosylilly"><b>Sho Kusano</b></a><br><sub>&#64;rosylilly · 262 followers</sub></td>
 <td align="right"><b>15,337</b></td>
 <td align="right">10,801</td>
@@ -223,7 +232,7 @@
 <td align="right">2,280</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/atusy"><img src="https://avatars.githubusercontent.com/u/30277794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atusy"><b>atusy</b></a><br><sub>&#64;atusy · 141 followers</sub></td>
 <td align="right"><b>15,057</b></td>
 <td align="right">13,730</td>
@@ -232,22 +241,13 @@
 <td align="right">352</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/miyako"><img src="https://avatars.githubusercontent.com/u/1725068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miyako"><b>Keisuke Miyako</b></a><br><sub>&#64;miyako · 283 followers</sub></td>
 <td align="right"><b>14,100</b></td>
 <td align="right">12,041</td>
 <td align="right">1,625</td>
 <td align="right">0</td>
 <td align="right">333</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/bokuweb"><img src="https://avatars.githubusercontent.com/u/10220449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bokuweb"><b>bokuweb</b></a><br><sub>&#64;bokuweb · 1,007 followers</sub></td>
-<td align="right"><b>14,047</b></td>
-<td align="right">9,988</td>
-<td align="right">3,881</td>
-<td align="right">17</td>
-<td align="right">126</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -305,6 +305,15 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/hsbt"><img src="https://avatars.githubusercontent.com/u/12301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hsbt"><b>Hiroshi SHIBATA</b></a><br><sub>&#64;hsbt · 1,679 followers</sub></td>
+<td align="right"><b>11,401</b></td>
+<td align="right">9,337</td>
+<td align="right">1,737</td>
+<td align="right">277</td>
+<td align="right">22</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/gfx"><img src="https://avatars.githubusercontent.com/u/101800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gfx"><b>FUJI Goro</b></a><br><sub>&#64;gfx · 1,036 followers</sub></td>
 <td align="right"><b>11,344</b></td>
 <td align="right">8,224</td>
@@ -313,7 +322,7 @@
 <td align="right">279</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/susumutomita"><img src="https://avatars.githubusercontent.com/u/11481781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/susumutomita"><b>bull</b></a><br><sub>&#64;susumutomita · 37 followers</sub></td>
 <td align="right"><b>11,333</b></td>
 <td align="right">4,529</td>
@@ -322,22 +331,13 @@
 <td align="right">1,988</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/takahashim"><img src="https://avatars.githubusercontent.com/u/10401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takahashim"><b>Masayoshi Takahashi</b></a><br><sub>&#64;takahashim · 253 followers</sub></td>
 <td align="right"><b>11,231</b></td>
 <td align="right">10,034</td>
 <td align="right">1,039</td>
 <td align="right">40</td>
 <td align="right">58</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/hsbt"><img src="https://avatars.githubusercontent.com/u/12301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hsbt"><b>Hiroshi SHIBATA</b></a><br><sub>&#64;hsbt · 1,679 followers</sub></td>
-<td align="right"><b>11,145</b></td>
-<td align="right">9,122</td>
-<td align="right">1,689</td>
-<td align="right">291</td>
-<td align="right">17</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -1214,14 +1214,14 @@
 | 370 | [Yusuke Yamada](https://github.com/yamachu) <sub>&#64;yamachu</sub> | **1,158** | 943 | 126 | 15 | 43 |
 | 371 | [Naoki Ikeguchi](https://github.com/siketyan) <sub>&#64;siketyan</sub> | **1,157** | 505 | 294 | 322 | 6 |
 | 372 | [Yuki Kurihara](https://github.com/ksss) <sub>&#64;ksss</sub> | **1,156** | 703 | 270 | 159 | 10 |
-| 373 | [Hidetake Iwata](https://github.com/int128) <sub>&#64;int128</sub> | **1,155** | 599 | 486 | 47 | 7 |
-| 374 | [Sergei Meza](https://github.com/SergeiMeza) <sub>&#64;SergeiMeza</sub> | **1,154** | 1,136 | 12 | 0 | 0 |
-| 375 | [taku-o](https://github.com/taku-o) <sub>&#64;taku-o</sub> | **1,154** | 906 | 133 | 0 | 94 |
-| 376 | [Tomohiro Iida](https://github.com/suirindo) <sub>&#64;suirindo</sub> | **1,153** | 543 | 441 | 17 | 47 |
-| 377 | [Kodai Sakabe](https://github.com/koudaiii) <sub>&#64;koudaiii</sub> | **1,149** | 846 | 191 | 1 | 86 |
-| 378 | [Atsushi Tanaka](https://github.com/bgpat) <sub>&#64;bgpat</sub> | **1,149** | 713 | 271 | 7 | 154 |
-| 379 | [Aaron Madlon-Kay](https://github.com/amake) <sub>&#64;amake</sub> | **1,148** | 1,094 | 18 | 9 | 20 |
-| 380 | [Fumiaki MATSUSHIMA](https://github.com/mtsmfm) <sub>&#64;mtsmfm</sub> | **1,148** | 877 | 238 | 3 | 2 |
+| 373 | [Sergei Meza](https://github.com/SergeiMeza) <sub>&#64;SergeiMeza</sub> | **1,154** | 1,136 | 12 | 0 | 0 |
+| 374 | [taku-o](https://github.com/taku-o) <sub>&#64;taku-o</sub> | **1,154** | 906 | 133 | 0 | 94 |
+| 375 | [Tomohiro Iida](https://github.com/suirindo) <sub>&#64;suirindo</sub> | **1,153** | 543 | 441 | 17 | 47 |
+| 376 | [Kodai Sakabe](https://github.com/koudaiii) <sub>&#64;koudaiii</sub> | **1,149** | 846 | 191 | 1 | 86 |
+| 377 | [Atsushi Tanaka](https://github.com/bgpat) <sub>&#64;bgpat</sub> | **1,149** | 713 | 271 | 7 | 154 |
+| 378 | [Aaron Madlon-Kay](https://github.com/amake) <sub>&#64;amake</sub> | **1,148** | 1,094 | 18 | 9 | 20 |
+| 379 | [Fumiaki MATSUSHIMA](https://github.com/mtsmfm) <sub>&#64;mtsmfm</sub> | **1,148** | 877 | 238 | 3 | 2 |
+| 380 | [Hidetake Iwata](https://github.com/int128) <sub>&#64;int128</sub> | **1,142** | 585 | 490 | 47 | 6 |
 | 381 | [taptappun](https://github.com/TakuKobayashi) <sub>&#64;TakuKobayashi</sub> | **1,135** | 1,099 | 4 | 0 | 8 |
 | 382 | [Taro Matsuzawa aka. btm](https://github.com/smellman) <sub>&#64;smellman</sub> | **1,124** | 592 | 238 | 165 | 98 |
 | 383 | [okkez](https://github.com/okkez) <sub>&#64;okkez</sub> | **1,122** | 979 | 113 | 24 | 0 |
@@ -1530,9 +1530,9 @@
 | 678 | [Suguru Ohki](https://github.com/SuguruOoki) <sub>&#64;SuguruOoki</sub> | **127** | 107 | 10 | 0 | 2 |
 | 679 | [hokorobi](https://github.com/hokorobi) <sub>&#64;hokorobi</sub> | **125** | 99 | 10 | 0 | 0 |
 | 680 | [Hiroshi Kikuchi](https://github.com/kikuchy) <sub>&#64;kikuchy</sub> | **121** | 89 | 7 | 3 | 3 |
-| 681 | [Kensuke Nagae](https://github.com/kyanny) <sub>&#64;kyanny</sub> | **120** | 106 | 7 | 0 | 1 |
-| 682 | [KAWASHIMA Yoshiyuki](https://github.com/ykws) <sub>&#64;ykws</sub> | **116** | 68 | 28 | 12 | 0 |
-| 683 | [Kenta Murata](https://github.com/mrkn) <sub>&#64;mrkn</sub> | **114** | 87 | 8 | 7 | 7 |
+| 681 | [Kenta Murata](https://github.com/mrkn) <sub>&#64;mrkn</sub> | **121** | 87 | 12 | 10 | 7 |
+| 682 | [Kensuke Nagae](https://github.com/kyanny) <sub>&#64;kyanny</sub> | **120** | 106 | 7 | 0 | 1 |
+| 683 | [KAWASHIMA Yoshiyuki](https://github.com/ykws) <sub>&#64;ykws</sub> | **116** | 68 | 28 | 12 | 0 |
 | 684 | [Hiromi Hishida](https://github.com/77web) <sub>&#64;77web</sub> | **114** | 84 | 16 | 2 | 0 |
 | 685 | [Yesterday17](https://github.com/Yesterday17) <sub>&#64;Yesterday17</sub> | **114** | 77 | 7 | 3 | 24 |
 | 686 | [murata,katsutoshi](https://github.com/muramura) <sub>&#64;muramura</sub> | **111** | 12 | 75 | 1 | 4 |
@@ -1709,9 +1709,9 @@
 | 5 | [Kotaro Chikuba](https://github.com/mizchi) <sub>&#64;mizchi</sub> | **7,145** | #5 |
 | 6 | [Ryohei Sasaki](https://github.com/rsasaki0109) <sub>&#64;rsasaki0109</sub> | **6,124** | #2 |
 | 7 | [Takeshi Takatsudo](https://github.com/Takazudo) <sub>&#64;Takazudo</sub> | **5,396** | #3 |
-| 8 | [bull](https://github.com/susumutomita) <sub>&#64;susumutomita</sub> | **4,743** | #33 |
-| 9 | [Gosuke Miyashita](https://github.com/mizzy) <sub>&#64;mizzy</sub> | **4,144** | #15 |
-| 10 | [Shunsuke Suzuki](https://github.com/suzuki-shunsuke) <sub>&#64;suzuki-shunsuke</sub> | **3,973** | #51 |
+| 8 | [bull](https://github.com/susumutomita) <sub>&#64;susumutomita</sub> | **4,743** | #34 |
+| 9 | [bokuweb](https://github.com/bokuweb) <sub>&#64;bokuweb</sub> | **4,567** | #22 |
+| 10 | [Gosuke Miyashita](https://github.com/mizzy) <sub>&#64;mizzy</sub> | **4,144** | #15 |
 
 </details>
 
@@ -1747,7 +1747,7 @@
 | 7 | [Gosuke Miyashita](https://github.com/mizzy) <sub>&#64;mizzy</sub> | **3,542** | #15 |
 | 8 | [Kotaro Chikuba](https://github.com/mizchi) <sub>&#64;mizchi</sub> | **2,902** | #5 |
 | 9 | [Nate Berkopec](https://github.com/nateberkopec) <sub>&#64;nateberkopec</sub> | **2,606** | #61 |
-| 10 | [Sho Kusano](https://github.com/rosylilly) <sub>&#64;rosylilly</sub> | **2,280** | #22 |
+| 10 | [Sho Kusano](https://github.com/rosylilly) <sub>&#64;rosylilly</sub> | **2,280** | #23 |
 
 </details>
 
@@ -1755,7 +1755,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 872 of 2,470 discovered developers (1,598 awaiting measurement).
+- **Measured:** 872 of 2,491 discovered developers (1,619 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 162 in round 1.

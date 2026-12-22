@@ -395,24 +395,24 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/alaminediallo"><img src="https://avatars.githubusercontent.com/u/98341361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaminediallo"><b>Lamine Diallo</b></a><br><sub>&#64;alaminediallo</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">46</td>
-<td><sub>Dakar, Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/PENE18"><img src="https://avatars.githubusercontent.com/u/96478871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PENE18"><b>Mamadou PENE</b></a><br><sub>&#64;PENE18</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">37</td>
 <td><sub>Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/honorableCon"><img src="https://avatars.githubusercontent.com/u/34490054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/honorableCon"><b>Honorable Con</b></a><br><sub>&#64;honorableCon</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">162</td>
 <td><sub>Dakar, SN</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/alaminediallo"><img src="https://avatars.githubusercontent.com/u/98341361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaminediallo"><b>Lamine Diallo</b></a><br><sub>&#64;alaminediallo</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">46</td>
+<td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>

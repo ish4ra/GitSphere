@@ -262,16 +262,16 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/sqlheisenberg"><img src="https://avatars.githubusercontent.com/u/16021141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sqlheisenberg"><b>Dzenan Dzevlan</b></a><br><sub>&#64;sqlheisenberg</sub></td>
+<td><a href="https://github.com/jasminazemovic"><img src="https://avatars.githubusercontent.com/u/35277932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasminazemovic"><b>Jasmin Azemović</b></a><br><sub>&#64;jasminazemovic</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">105</td>
+<td align="right">9</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/jasminazemovic"><img src="https://avatars.githubusercontent.com/u/35277932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasminazemovic"><b>Jasmin Azemović</b></a><br><sub>&#64;jasminazemovic</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">9</td>
+<td><a href="https://github.com/sqlheisenberg"><img src="https://avatars.githubusercontent.com/u/16021141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sqlheisenberg"><b>Dzenan Dzevlan</b></a><br><sub>&#64;sqlheisenberg</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">105</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
