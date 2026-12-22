@@ -287,6 +287,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/uncave"><img src="https://avatars.githubusercontent.com/u/135662861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uncave"><b>uncave</b></a><br><sub>&#64;uncave · 2 followers</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">37</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/mortii"><img src="https://avatars.githubusercontent.com/u/15674619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortii"><b>mortii</b></a><br><sub>&#64;mortii · 13 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">27</td>
@@ -295,22 +304,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/HedgeQuantX"><img src="https://avatars.githubusercontent.com/u/62967690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HedgeQuantX"><b>HedgeQuant𝕏</b></a><br><sub>&#64;HedgeQuantX · 21 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td align="right">5</td>
 <td align="right">2</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/uncave"><img src="https://avatars.githubusercontent.com/u/135662861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uncave"><b>uncave</b></a><br><sub>&#64;uncave · 2 followers</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">33</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -1010,8 +1010,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **12** | #9 |
 | 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **10** | #4 |
-| 🥉 | [mortii](https://github.com/mortii) <sub>&#64;mortii</sub> | **3** | #30 |
-| 4 | [HedgeQuant𝕏](https://github.com/HedgeQuantX) <sub>&#64;HedgeQuantX</sub> | **2** | #31 |
+| 🥉 | [mortii](https://github.com/mortii) <sub>&#64;mortii</sub> | **3** | #31 |
+| 4 | [HedgeQuant𝕏](https://github.com/HedgeQuantX) <sub>&#64;HedgeQuantX</sub> | **2** | #32 |
 | 5 | [Aleksandr Vallejo-Sánchez](https://github.com/alekzandev) <sub>&#64;alekzandev</sub> | **2** | #76 |
 | 6 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **1** | #8 |
 | 7 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **1** | #11 |

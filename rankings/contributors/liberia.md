@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>370</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>370</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
 
 </div>
 
@@ -952,13 +952,13 @@
 | 116 | [pcodeboy](https://github.com/PcodeBoy) <sub>&#64;PcodeBoy</sub> | **28** | 27 | 0 | 0 | 0 |
 | 117 | [maxcash](https://github.com/maxcashmn) <sub>&#64;maxcashmn</sub> | **28** | 25 | 0 | 0 | 0 |
 | 118 | [Koikoi guilavogui](https://github.com/KOIKOI-GUILAVOGUI) <sub>&#64;KOIKOI-GUILAVOGUI</sub> | **27** | 21 | 0 | 0 | 0 |
-| 119 | [Samuel, Joy Kpakima](https://github.com/Kpakima) <sub>&#64;Kpakima</sub> | **27** | 18 | 0 | 0 | 0 |
-| 120 | [Wilmot](https://github.com/Wilmot2025) <sub>&#64;Wilmot2025</sub> | **26** | 21 | 0 | 0 | 0 |
-| 121 | [Joshua Smith](https://github.com/welickermah-glitch) <sub>&#64;welickermah-glitch</sub> | **25** | 24 | 0 | 0 | 0 |
-| 122 | [Randall Alexander Moore](https://github.com/randallmoore397) <sub>&#64;randallmoore397</sub> | **25** | 20 | 0 | 0 | 0 |
-| 123 | [Cornelius Brown](https://github.com/corneliusyobillebrowne1-creator) <sub>&#64;corneliusyobillebrowne1-creator</sub> | **25** | 15 | 0 | 0 | 0 |
-| 124 | [Maxwell S.B. Nimely](https://github.com/MaxwellNimely) <sub>&#64;MaxwellNimely</sub> | **24** | 21 | 0 | 0 | 0 |
-| 125 | [Gideon P. suah](https://github.com/Gideon62505) <sub>&#64;Gideon62505</sub> | **24** | 17 | 0 | 0 | 0 |
+| 119 | [Gideon P. suah](https://github.com/Gideon62505) <sub>&#64;Gideon62505</sub> | **27** | 19 | 0 | 0 | 0 |
+| 120 | [Samuel, Joy Kpakima](https://github.com/Kpakima) <sub>&#64;Kpakima</sub> | **27** | 18 | 0 | 0 | 0 |
+| 121 | [Wilmot](https://github.com/Wilmot2025) <sub>&#64;Wilmot2025</sub> | **26** | 21 | 0 | 0 | 0 |
+| 122 | [Joshua Smith](https://github.com/welickermah-glitch) <sub>&#64;welickermah-glitch</sub> | **25** | 24 | 0 | 0 | 0 |
+| 123 | [Randall Alexander Moore](https://github.com/randallmoore397) <sub>&#64;randallmoore397</sub> | **25** | 20 | 0 | 0 | 0 |
+| 124 | [Cornelius Brown](https://github.com/corneliusyobillebrowne1-creator) <sub>&#64;corneliusyobillebrowne1-creator</sub> | **25** | 15 | 0 | 0 | 0 |
+| 125 | [Maxwell S.B. Nimely](https://github.com/MaxwellNimely) <sub>&#64;MaxwellNimely</sub> | **24** | 21 | 0 | 0 | 0 |
 | 126 | [Tokpah V. Sanjue](https://github.com/tokpahsanjue) <sub>&#64;tokpahsanjue</sub> | **22** | 17 | 0 | 0 | 0 |
 | 127 | [Actz200](https://github.com/ActsArt277) <sub>&#64;ActsArt277</sub> | **22** | 16 | 0 | 0 | 0 |
 | 128 | [Christine Sweede](https://github.com/123chri) <sub>&#64;123chri</sub> | **21** | 19 | 0 | 0 | 0 |

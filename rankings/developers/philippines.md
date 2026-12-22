@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 833</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -741,12 +741,12 @@
 | 107 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **235** | 106 | <sub>Manila, Philippines</sub> |
 | 108 | [Jonel Teano](https://github.com/NelTeano) <sub>&#64;NelTeano</sub> | **235** | 52 | <sub>Philippines, Cavite</sub> |
 | 109 | [Neon-099](https://github.com/Neon-099) <sub>&#64;Neon-099</sub> | **235** | 25 | <sub>Pangasinan, Philippines</sub> |
-| 110 | [BRYL J OR HUNG](https://github.com/Krm-Revolution) <sub>&#64;Krm-Revolution</sub> | **232** | 8 | <sub>negros occidental</sub> |
+| 110 | [BRYL J OR HUNG](https://github.com/Krm-Revolution) <sub>&#64;Krm-Revolution</sub> | **233** | 8 | <sub>negros occidental</sub> |
 | 111 | [Melvin Jones Repol](https://github.com/mrepol742) <sub>&#64;mrepol742</sub> | **231** | 174 | <sub>Taytay, Philippines</sub> |
 | 112 | [Arvic S. Babol](https://github.com/kulotsystems) <sub>&#64;kulotsystems</sub> | **231** | 116 | <sub>Philippines &#124; Nabua, Cam. Sur (…</sub> |
 | 113 | [Jessan P.](https://github.com/San103) <sub>&#64;San103</sub> | **230** | 15 | <sub>Philippines</sub> |
-| 114 | [Soc Virnyl S. Estela](https://github.com/uncomfyhalomacro) <sub>&#64;uncomfyhalomacro</sub> | **228** | 260 | <sub>Philippines</sub> |
-| 115 | [Mark Joseph Potot](https://github.com/Mark20042) <sub>&#64;Mark20042</sub> | **228** | 115 | <sub>Cebu-city, Philippines</sub> |
+| 114 | [Mark Joseph Potot](https://github.com/Mark20042) <sub>&#64;Mark20042</sub> | **229** | 115 | <sub>Cebu-city, Philippines</sub> |
+| 115 | [Soc Virnyl S. Estela](https://github.com/uncomfyhalomacro) <sub>&#64;uncomfyhalomacro</sub> | **228** | 260 | <sub>Philippines</sub> |
 | 116 | [Glendon Philipp Baculio](https://github.com/gpbaculio) <sub>&#64;gpbaculio</sub> | **227** | 147 | <sub>Zone 3, Poblacion El Salvador C…</sub> |
 | 117 | [Jeferson Mari](https://github.com/JefMari) <sub>&#64;JefMari</sub> | **222** | 36 | <sub>Manila</sub> |
 | 118 | [Dezza Anne Peregrina](https://github.com/DezzaAnnePeregrina) <sub>&#64;DezzaAnnePeregrina</sub> | **221** | 69 | <sub>Cavite, Philppines</sub> |
@@ -1221,11 +1221,11 @@
 | 571 | [Andrew Abogado](https://github.com/andrewabogado) <sub>&#64;andrewabogado</sub> | **63** | 21 | <sub>Philippines</sub> |
 | 572 | [Houndzkie](https://github.com/Houndzkie) <sub>&#64;Houndzkie</sub> | **63** | 13 | <sub>Cebu City, Philippines</sub> |
 | 573 | [UP Data Science Society](https://github.com/UP-DSSoc) <sub>&#64;UP-DSSoc</sub> | **63** | 1 | <sub>Philippines</sub> |
-| 574 | [Marc Ignacio](https://github.com/padi) <sub>&#64;padi</sub> | **62** | 208 | <sub>Philippines</sub> |
-| 575 | [Mark John Buenconsejo](https://github.com/markjeee) <sub>&#64;markjeee</sub> | **62** | 112 | <sub>Cebu, Philippines</sub> |
-| 576 | [Andrian Lloyd Maagma](https://github.com/andrianllmm) <sub>&#64;andrianllmm</sub> | **62** | 57 | <sub>Aklan, Philippines</sub> |
-| 577 | [lorainecalamba](https://github.com/lorainecalamba) <sub>&#64;lorainecalamba</sub> | **62** | 12 | <sub>Philippines</sub> |
-| 578 | [Jovanie N. Daclizon](https://github.com/jdclzn) <sub>&#64;jdclzn</sub> | **62** | 11 | <sub>Manila, Philippines</sub> |
+| 574 | [Mark John Buenconsejo](https://github.com/markjeee) <sub>&#64;markjeee</sub> | **62** | 112 | <sub>Cebu, Philippines</sub> |
+| 575 | [Andrian Lloyd Maagma](https://github.com/andrianllmm) <sub>&#64;andrianllmm</sub> | **62** | 57 | <sub>Aklan, Philippines</sub> |
+| 576 | [lorainecalamba](https://github.com/lorainecalamba) <sub>&#64;lorainecalamba</sub> | **62** | 12 | <sub>Philippines</sub> |
+| 577 | [Jovanie N. Daclizon](https://github.com/jdclzn) <sub>&#64;jdclzn</sub> | **62** | 11 | <sub>Manila, Philippines</sub> |
+| 578 | [Marc Ignacio](https://github.com/padi) <sub>&#64;padi</sub> | **61** | 208 | <sub>Philippines</sub> |
 | 579 | [Sean Francis N. Ballais](https://github.com/seanballais) <sub>&#64;seanballais</sub> | **61** | 172 | <sub>Tacloban City, Philippines</sub> |
 | 580 | [BME™](https://github.com/syntaxboybe) <sub>&#64;syntaxboybe</sub> | **61** | 147 | <sub>Philippines</sub> |
 | 581 | [Jasser Mark Arioste](https://github.com/jmarioste) <sub>&#64;jmarioste</sub> | **61** | 130 | <sub>Cebu, Philippines</sub> |

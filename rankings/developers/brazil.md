@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 807</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/luizomf"><img src="https://avatars.githubusercontent.com/u/553862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luizomf"><b>Otávio Miranda</b></a><br><sub>&#64;luizomf</sub></td>
-<td align="right"><b>9,365</b></td>
+<td align="right"><b>9,363</b></td>
 <td align="right">143</td>
 <td><sub>MG, Brazil</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/VictorTaelin"><img src="https://avatars.githubusercontent.com/u/13090166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VictorTaelin"><b>Victor Taelin</b></a><br><sub>&#64;VictorTaelin</sub></td>
-<td align="right"><b>7,127</b></td>
+<td align="right"><b>7,128</b></td>
 <td align="right">263</td>
 <td><sub>Rio de Janeiro, Brazil</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/danielhe4rt"><img src="https://avatars.githubusercontent.com/u/6912596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielhe4rt"><b>Daniel Reis</b></a><br><sub>&#64;danielhe4rt</sub></td>
-<td align="right"><b>4,963</b></td>
+<td align="right"><b>4,962</b></td>
 <td align="right">242</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/birobirobiro"><img src="https://avatars.githubusercontent.com/u/22185823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/birobirobiro"><b>João Inácio Neto</b></a><br><sub>&#64;birobirobiro</sub></td>
-<td align="right"><b>2,625</b></td>
+<td align="right"><b>2,623</b></td>
 <td align="right">100</td>
 <td><sub>São Paulo, Brazil</sub></td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/lvgalvao"><img src="https://avatars.githubusercontent.com/u/20580715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lvgalvao"><b>Luciano Filho</b></a><br><sub>&#64;lvgalvao</sub></td>
-<td align="right"><b>2,193</b></td>
+<td align="right"><b>2,194</b></td>
 <td align="right">513</td>
 <td><sub>Rio de Janeiro, BR</sub></td>
 </tr>
@@ -1168,8 +1168,8 @@
 | 518 | [Isabella Leal](https://github.com/thevelvetsnow) <sub>&#64;thevelvetsnow</sub> | **616** | 76 | <sub>São Paulo, Brazil</sub> |
 | 519 | [Melissa Palhano](https://github.com/melissapalhano) <sub>&#64;melissapalhano</sub> | **616** | 14 | <sub>Maranhão, Brazil</sub> |
 | 520 | [Augusto Pascutti](https://github.com/augustohp) <sub>&#64;augustohp</sub> | **615** | 85 | <sub>São Paulo, Sp / Brazil</sub> |
-| 521 | [Leandro Ugioni](https://github.com/ugioni) <sub>&#64;ugioni</sub> | **615** | 9 | <sub>Brazil</sub> |
-| 522 | [Weslley Araújo](https://github.com/wellwelwel) <sub>&#64;wellwelwel</sub> | **614** | 61 | <sub>São Paulo, Brazil</sub> |
+| 521 | [Weslley Araújo](https://github.com/wellwelwel) <sub>&#64;wellwelwel</sub> | **614** | 61 | <sub>São Paulo, Brazil</sub> |
+| 522 | [Leandro Ugioni](https://github.com/ugioni) <sub>&#64;ugioni</sub> | **614** | 9 | <sub>Brazil</sub> |
 | 523 | [Andre](https://github.com/andredelima92) <sub>&#64;andredelima92</sub> | **613** | 61 | <sub>Marilia - SP</sub> |
 | 524 | [Arthur Fiorette](https://github.com/arthurfiorette) <sub>&#64;arthurfiorette</sub> | **612** | 80 | <sub>Santa Catarina, Brazil ✈️</sub> |
 | 525 | [Gerivan Costa](https://github.com/gerivanc) <sub>&#64;gerivanc</sub> | **612** | 12 | <sub>Brazil</sub> |

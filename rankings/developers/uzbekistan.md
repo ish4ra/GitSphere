@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 709</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/shoxa0707"><img src="https://avatars.githubusercontent.com/u/101471964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoxa0707"><b>Shaxboz Zohidov</b></a><br><sub>&#64;shoxa0707</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">25</td>
 <td><sub>Tashkent and Karshi cities, Uzbekistan</sub></td>
 </tr>
@@ -320,7 +320,7 @@
 <td align="right">43</td>
 <td><a href="https://github.com/boburmirzo-brm"><img src="https://avatars.githubusercontent.com/u/85029635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boburmirzo-brm"><b>Boburmirzo</b></a><br><sub>&#64;boburmirzo-brm</sub></td>
 <td align="right"><b>234</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Namangan. Uzbekistan</sub></td>
 </tr>
 <tr>
@@ -1082,7 +1082,7 @@
 | 440 | [Feruzbek Rakhimboyev](https://github.com/Feruzbek-Rakhimboyev) <sub>&#64;Feruzbek-Rakhimboyev</sub> | **36** | 3 | <sub>Uzbekistan Tashkent</sub> |
 | 441 | [Faxriddin Boboyev](https://github.com/faxriddin1129) <sub>&#64;faxriddin1129</sub> | **36** | 0 | <sub>Uzbekistan, Tashkent</sub> |
 | 442 | [Azizjon](https://github.com/Azizjon003) <sub>&#64;Azizjon003</sub> | **35** | 165 | <sub>Uzbekistan</sub> |
-| 443 | [Muhammad Aziz](https://github.com/Mamasodikov) <sub>&#64;Mamasodikov</sub> | **35** | 157 | <sub>Uzbekistan</sub> |
+| 443 | [Muhammad Aziz](https://github.com/Mamasodikov) <sub>&#64;Mamasodikov</sub> | **35** | 158 | <sub>Uzbekistan</sub> |
 | 444 | [Akhmadjon Abdusamadov](https://github.com/Akhmadjon-dev) <sub>&#64;Akhmadjon-dev</sub> | **35** | 90 | <sub>Jizzakh Region, Uzbekistan</sub> |
 | 445 | [Abdul Aziz](https://github.com/abdulazizsaid) <sub>&#64;abdulazizsaid</sub> | **35** | 60 | <sub>Uzbekistan</sub> |
 | 446 | [Batirov Saparboy](https://github.com/sbotirov) <sub>&#64;sbotirov</sub> | **35** | 54 | <sub>Uzbekistan</sub> |

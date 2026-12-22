@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/Htetaungkyaw71"><img src="https://avatars.githubusercontent.com/u/67407815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Htetaungkyaw71"><b>Htetaungkyaw</b></a><br><sub>&#64;Htetaungkyaw71</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">128</td>
-<td><sub>Yangon, Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/Walker-00"><img src="https://avatars.githubusercontent.com/u/85013114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Walker-00"><b>Linus Walker</b></a><br><sub>&#64;Walker-00</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">111</td>
 <td><sub>Mandalay</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/Htetaungkyaw71"><img src="https://avatars.githubusercontent.com/u/67407815?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Htetaungkyaw71"><b>Htetaungkyaw</b></a><br><sub>&#64;Htetaungkyaw71</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">128</td>
+<td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><a href="https://github.com/tingmai"><img src="https://avatars.githubusercontent.com/u/29680330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tingmai"><b>tin mai zaw</b></a><br><sub>&#64;tingmai</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">135</td>
+<td align="right">136</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><a href="https://github.com/lizzy-km"><img src="https://avatars.githubusercontent.com/u/74085442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lizzy-km"><b>Kaung Myat Soe &#124; Quix</b></a><br><sub>&#64;lizzy-km</sub></td>
 <td align="right"><b>58</b></td>
-<td align="right">129</td>
+<td align="right">128</td>
 <td><sub>Myanmar</sub></td>
 </tr>
 <tr>

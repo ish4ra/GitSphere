@@ -54,9 +54,9 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/aievolutionpl"><img src="https://avatars.githubusercontent.com/u/198483420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aievolutionpl"><b>AI Evolution Polska</b></a><br><sub>&#64;aievolutionpl · 20 followers</sub></td>
-<td align="right"><b>986</b></td>
-<td align="right">551</td>
-<td align="right">397</td>
+<td align="right"><b>1,017</b></td>
+<td align="right">574</td>
+<td align="right">405</td>
 <td align="right">2</td>
 <td align="right">3</td>
 </tr>
@@ -1053,7 +1053,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,312** | #2 |
 | 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **787** | #3 |
-| 🥉 | [AI Evolution Polska](https://github.com/aievolutionpl) <sub>&#64;aievolutionpl</sub> | **397** | #4 |
+| 🥉 | [AI Evolution Polska](https://github.com/aievolutionpl) <sub>&#64;aievolutionpl</sub> | **405** | #4 |
 | 4 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **229** | #11 |
 | 5 | [Christopher John Jackson](https://github.com/CJ-Jackson) <sub>&#64;CJ-Jackson</sub> | **220** | #10 |
 | 6 | [Nathaniel Hey](https://github.com/gnathoi) <sub>&#64;gnathoi</sub> | **93** | #22 |

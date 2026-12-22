@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 641</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 646</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -752,7 +752,7 @@
 | 118 | [George Mikros](https://github.com/gmikros) <sub>&#64;gmikros</sub> | **17** | 14 | <sub>Doha, Qatar</sub> |
 | 119 | [Hadi Swais](https://github.com/hadiswais) <sub>&#64;hadiswais</sub> | **17** | 7 | <sub>Qatar</sub> |
 | 120 | [Simeon Nnamani Ambrose](https://github.com/Simeon423) <sub>&#64;Simeon423</sub> | **17** | 4 | <sub>Doha, Qatar.</sub> |
-| 121 | [Waqar Amjad](https://github.com/waqaramjad) <sub>&#64;waqaramjad</sub> | **16** | 89 | <sub>Doha, Qatar</sub> |
+| 121 | [Waqar Amjad](https://github.com/waqaramjad) <sub>&#64;waqaramjad</sub> | **16** | 90 | <sub>Doha, Qatar</sub> |
 | 122 | [Enkhmunkh](https://github.com/Enhmunh-E) <sub>&#64;Enhmunh-E</sub> | **16** | 52 | <sub>Doha, Qatar</sub> |
 | 123 | [Alaa Hamoudah](https://github.com/AlaaHamoudah) <sub>&#64;AlaaHamoudah</sub> | **16** | 36 | <sub>Qatar</sub> |
 | 124 | [MMM-Akees](https://github.com/MMMAkees) <sub>&#64;MMMAkees</sub> | **16** | 20 | <sub>Doha, Qatar</sub> |
@@ -926,7 +926,7 @@
 | 284 | [rainn](https://github.com/christopherrainnel) <sub>&#64;christopherrainnel</sub> | **7** | 0 | <sub>Doha, Qatar</sub> |
 | 285 | [zulfikar HINDUSTANI](https://github.com/mohammadzulfikar) <sub>&#64;mohammadzulfikar</sub> | **7** | 0 | <sub>doha qatar</sub> |
 | 286 | [Rashid S. Alkaabi](https://github.com/RAlkaabi) <sub>&#64;RAlkaabi</sub> | **7** | 0 | <sub>Doha, Qatar</sub> |
-| 287 | [Muhannad khirallah](https://github.com/mohannadkhirallah) <sub>&#64;mohannadkhirallah</sub> | **6** | 100 | <sub>Doha - Qatar</sub> |
+| 287 | [Muhannad khirallah](https://github.com/mohannadkhirallah) <sub>&#64;mohannadkhirallah</sub> | **6** | 106 | <sub>Doha - Qatar</sub> |
 | 288 | [mohammed el khamisy](https://github.com/mohd1012) <sub>&#64;mohd1012</sub> | **6** | 91 | <sub>Qatar</sub> |
 | 289 | [Francis Simy Nazareth](https://github.com/francisnazareth) <sub>&#64;francisnazareth</sub> | **6** | 66 | <sub>Qatar</sub> |
 | 290 | [Sajid Khan](https://github.com/itsarisid) <sub>&#64;itsarisid</sub> | **6** | 62 | <sub>Qatar</sub> |

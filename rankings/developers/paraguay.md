@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 708</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 714</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -806,10 +806,10 @@
 | 172 | [Anibal Centurion](https://github.com/anibalc9) <sub>&#64;anibalc9</sub> | **30** | 2 | <sub>Asuncion, Paraguay</sub> |
 | 173 | [Yanina](https://github.com/yaninasanabria) <sub>&#64;yaninasanabria</sub> | **30** | 1 | <sub>Paraguay</sub> |
 | 174 | [Vito](https://github.com/vito-go) <sub>&#64;vito-go</sub> | **30** | 0 | <sub>Cosmos</sub> |
-| 175 | [Alexis Pojomovsky](https://github.com/apojomovsky) <sub>&#64;apojomovsky</sub> | **29** | 92 | <sub>Asunción - Paraguay</sub> |
-| 176 | [Sergio Fernández](https://github.com/xergiodf) <sub>&#64;xergiodf</sub> | **29** | 22 | <sub>Asuncion, PY</sub> |
-| 177 | [Samuel Urunaga](https://github.com/SamuelUru2001) <sub>&#64;SamuelUru2001</sub> | **29** | 7 | <sub>Paraguay,Cuidad Del Este</sub> |
-| 178 | [mullwar](https://github.com/mullwar) <sub>&#64;mullwar</sub> | **29** | 2 | <sub>Earth, Cosmos</sub> |
+| 175 | [Sergio Fernández](https://github.com/xergiodf) <sub>&#64;xergiodf</sub> | **29** | 22 | <sub>Asuncion, PY</sub> |
+| 176 | [Samuel Urunaga](https://github.com/SamuelUru2001) <sub>&#64;SamuelUru2001</sub> | **29** | 7 | <sub>Paraguay,Cuidad Del Este</sub> |
+| 177 | [mullwar](https://github.com/mullwar) <sub>&#64;mullwar</sub> | **29** | 2 | <sub>Earth, Cosmos</sub> |
+| 178 | [Alexis Pojomovsky](https://github.com/apojomovsky) <sub>&#64;apojomovsky</sub> | **28** | 92 | <sub>Asunción - Paraguay</sub> |
 | 179 | [CHUN WEI CHEN](https://github.com/Walker088) <sub>&#64;Walker088</sub> | **28** | 59 | <sub>Asuncion, Paraguay</sub> |
 | 180 | [Enmanuel Rodriguez](https://github.com/rodmacPy) <sub>&#64;rodmacPy</sub> | **28** | 46 | <sub>Coronel Bogado, Itapúa, Paraguay</sub> |
 | 181 | [Alejo Carballude](https://github.com/AlejoAsd) <sub>&#64;AlejoAsd</sub> | **28** | 42 | <sub>Asunción, Paraguay</sub> |
@@ -1149,7 +1149,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 501 | [DesarrolloPorta](https://github.com/DesarrolloPorta) <sub>&#64;DesarrolloPorta</sub> | **13** | 0 | <sub>Asunción Paraguay</sub> |
-| 502 | [Agustin Jimenez](https://github.com/AgustinJimenez) <sub>&#64;AgustinJimenez</sub> | **12** | 93 | <sub>Paraguay</sub> |
+| 502 | [Agustin Jimenez](https://github.com/AgustinJimenez) <sub>&#64;AgustinJimenez</sub> | **12** | 94 | <sub>Paraguay</sub> |
 | 503 | [Emanuel Lezcano](https://github.com/Equinox766) <sub>&#64;Equinox766</sub> | **12** | 71 | <sub>Asuncion, Paraguay</sub> |
 | 504 | [Carlos Benitez](https://github.com/carlobeni) <sub>&#64;carlobeni</sub> | **12** | 45 | <sub>Paraguay</sub> |
 | 505 | [Fredy Arce](https://github.com/Fredy452) <sub>&#64;Fredy452</sub> | **12** | 42 | <sub>Paraguay</sub> |
@@ -1566,7 +1566,7 @@
 | 908 | [sosa6](https://github.com/sosa6) <sub>&#64;sosa6</sub> | **6** | 0 | <sub>Asunción, Paraguay</sub> |
 | 909 | [eCLUB PARAGUAY](https://github.com/waledsa) <sub>&#64;waledsa</sub> | **6** | 0 | <sub>Asunción, Paraguay</sub> |
 | 910 | [EvergardenZzz](https://github.com/Evergardenx) <sub>&#64;Evergardenx</sub> | **5** | 115 | <sub>Asunción</sub> |
-| 911 | [Ramiro Godoy](https://github.com/MiloGodoy) <sub>&#64;MiloGodoy</sub> | **5** | 95 | <sub>Asunción - Paraguay</sub> |
+| 911 | [Ramiro Godoy](https://github.com/MiloGodoy) <sub>&#64;MiloGodoy</sub> | **5** | 96 | <sub>Asunción - Paraguay</sub> |
 | 912 | [Adrian Casco](https://github.com/AdrianCM21) <sub>&#64;AdrianCM21</sub> | **5** | 65 | <sub>Paraguay, Encarnación</sub> |
 | 913 | [Marco Encina](https://github.com/MarcoEncina) <sub>&#64;MarcoEncina</sub> | **5** | 60 | <sub>Villarrica, Paraguay</sub> |
 | 914 | [Pedro López](https://github.com/pdrok) <sub>&#64;pdrok</sub> | **5** | 60 | <sub>Ciudad del Este, Paraguay</sub> |

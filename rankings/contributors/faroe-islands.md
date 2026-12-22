@@ -108,17 +108,17 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/suuunly"><img src="https://avatars.githubusercontent.com/u/3743913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suuunly"><b>Jóhann Østerø</b></a><br><sub>&#64;suuunly · 7 followers</sub></td>
-<td align="right"><b>386</b></td>
-<td align="right">254</td>
+<td align="right"><b>381</b></td>
+<td align="right">250</td>
 <td align="right">94</td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Femfus"><img src="https://avatars.githubusercontent.com/u/165794644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Femfus"><b>Molly</b></a><br><sub>&#64;Femfus · 1 followers</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">309</td>
+<td align="right"><b>328</b></td>
+<td align="right">315</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/olavurellefsen"><img src="https://avatars.githubusercontent.com/u/2902110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olavurellefsen"><b>Olavur Ellefsen</b></a><br><sub>&#64;olavurellefsen · 7 followers</sub></td>
-<td align="right"><b>290</b></td>
-<td align="right">217</td>
+<td align="right"><b>281</b></td>
+<td align="right">208</td>
 <td align="right">69</td>
 <td align="right">3</td>
 <td align="right">0</td>
@@ -655,8 +655,8 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Jóhann Østerø](https://github.com/suuunly) <sub>&#64;suuunly</sub> | **34** | #10 |
-| 🥈 | [Julius á Rógvi Biskopstø](https://github.com/jbiskur) <sub>&#64;jbiskur</sub> | **33** | #8 |
+| 🥇 | [Julius á Rógvi Biskopstø](https://github.com/jbiskur) <sub>&#64;jbiskur</sub> | **33** | #8 |
+| 🥈 | [Jóhann Østerø](https://github.com/suuunly) <sub>&#64;suuunly</sub> | **33** | #10 |
 | 🥉 | [tanuko](https://github.com/raccoonio) <sub>&#64;raccoonio</sub> | **32** | #27 |
 | 4 | [Brian Bischoff](https://github.com/argilzar) <sub>&#64;argilzar</sub> | **31** | #20 |
 | 5 | [Brian E](https://github.com/Brian-ED) <sub>&#64;Brian-ED</sub> | **24** | #4 |

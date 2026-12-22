@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../guernsey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 149</sub> | <a href="../contributors/guernsey.md">🔥<br><sub>Contributors</sub><br><sub>🟢 49</sub></a> |
+| <a href="../guernsey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 149</sub> | <a href="../contributors/guernsey.md">🔥<br><sub>Contributors</sub><br><sub>🟢 50</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/technosight"><img src="https://avatars.githubusercontent.com/u/2080969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/technosight"><b>Ivan Petrov</b></a><br><sub>&#64;technosight</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>St Peter Port, Guernsey</sub></td>
 </tr>
 <tr>

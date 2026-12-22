@@ -215,19 +215,19 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/realyah"><img src="https://avatars.githubusercontent.com/u/216000166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realyah"><b>Yah</b></a><br><sub>&#64;realyah · 2 followers</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">149</td>
-<td align="right">9</td>
+<td><a href="https://github.com/noyphouthid"><img src="https://avatars.githubusercontent.com/u/52101338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noyphouthid"><b>JarnNoy</b></a><br><sub>&#64;noyphouthid · 3 followers</sub></td>
+<td align="right"><b>168</b></td>
+<td align="right">136</td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/noyphouthid"><img src="https://avatars.githubusercontent.com/u/52101338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noyphouthid"><b>JarnNoy</b></a><br><sub>&#64;noyphouthid · 3 followers</sub></td>
+<td><a href="https://github.com/realyah"><img src="https://avatars.githubusercontent.com/u/216000166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/realyah"><b>Yah</b></a><br><sub>&#64;realyah · 2 followers</sub></td>
 <td align="right"><b>159</b></td>
-<td align="right">130</td>
-<td align="right">26</td>
+<td align="right">149</td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1140,8 +1140,8 @@
 | 🥉 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **77** | #9 |
 | 4 | [永田彰 (Akira NAGATA)](https://github.com/hiramoto) <sub>&#64;hiramoto</sub> | **61** | #21 |
 | 5 | [Vongsi](https://github.com/Vongsi) <sub>&#64;Vongsi</sub> | **46** | #26 |
-| 6 | [Bobby Sills](https://github.com/bobby-sills) <sub>&#64;bobby-sills</sub> | **28** | #5 |
-| 7 | [JarnNoy](https://github.com/noyphouthid) <sub>&#64;noyphouthid</sub> | **26** | #23 |
+| 6 | [JarnNoy](https://github.com/noyphouthid) <sub>&#64;noyphouthid</sub> | **29** | #22 |
+| 7 | [Bobby Sills](https://github.com/bobby-sills) <sub>&#64;bobby-sills</sub> | **28** | #5 |
 | 8 | [sophaLAO](https://github.com/sophamixay2018-eng) <sub>&#64;sophamixay2018-eng</sub> | **25** | #64 |
 | 9 | [Alex Saelao](https://github.com/iamlex01) <sub>&#64;iamlex01</sub> | **24** | #10 |
 | 10 | [Lohn Xongmixay](https://github.com/lohnxongmixay) <sub>&#64;lohnxongmixay</sub> | **24** | #47 |

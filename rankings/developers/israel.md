@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 865</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -633,17 +633,17 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/hassonor"><img src="https://avatars.githubusercontent.com/u/70104184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassonor"><b>Or Hasson</b></a><br><sub>&#64;hassonor</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">56</td>
+<td><sub>Israel</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/igalklebanov"><img src="https://avatars.githubusercontent.com/u/14938291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igalklebanov"><b>Igal Klebanov</b></a><br><sub>&#64;igalklebanov</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">54</td>
 <td><sub>Tel Aviv, Israel</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><a href="https://github.com/hassonor"><img src="https://avatars.githubusercontent.com/u/70104184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassonor"><b>Or Hasson</b></a><br><sub>&#64;hassonor</sub></td>
-<td align="right"><b>244</b></td>
-<td align="right">56</td>
-<td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/rubenhassid1"><img src="https://avatars.githubusercontent.com/u/125911358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenhassid1"><b>ruben hassid</b></a><br><sub>&#64;rubenhassid1</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">18</td>
+<td><sub>tel aviv, israel</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/ran-isenberg"><img src="https://avatars.githubusercontent.com/u/60175085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ran-isenberg"><b>Ran Isenberg</b></a><br><sub>&#64;ran-isenberg</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">34</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/viler-int10h"><img src="https://avatars.githubusercontent.com/u/70486476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viler-int10h"><b>VileR</b></a><br><sub>&#64;viler-int10h</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">9</td>
 <td><sub>B800:0000, Israel</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/KingYes"><img src="https://avatars.githubusercontent.com/u/902548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingYes"><b>Yakir Sitbon</b></a><br><sub>&#64;KingYes</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">38</td>
 <td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/shahata"><img src="https://avatars.githubusercontent.com/u/1764161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahata"><b>Shahar Talmi</b></a><br><sub>&#64;shahata</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">6</td>
-<td><sub>Tel Aviv</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [BarPopko](https://github.com/BarPupko) <sub>&#64;BarPupko</sub> | **221** | 40 | <sub>Israel</sub> |
-| 102 | [ruben hassid](https://github.com/rubenhassid1) <sub>&#64;rubenhassid1</sub> | **221** | 18 | <sub>tel aviv, israel</sub> |
+| 101 | [Shahar Talmi](https://github.com/shahata) <sub>&#64;shahata</sub> | **222** | 6 | <sub>Tel Aviv</sub> |
+| 102 | [BarPopko](https://github.com/BarPupko) <sub>&#64;BarPupko</sub> | **221** | 40 | <sub>Israel</sub> |
 | 103 | [Tomer Eyzenberg](https://github.com/eLoopWoo) <sub>&#64;eLoopWoo</sub> | **220** | 37 | <sub>Israel</sub> |
 | 104 | [Yuval Hazaz](https://github.com/yuval-hazaz) <sub>&#64;yuval-hazaz</sub> | **219** | 23 | <sub>Tel Aviv</sub> |
 | 105 | [Mali](https://github.com/mali053) <sub>&#64;mali053</sub> | **216** | 11 | <sub>israel</sub> |
@@ -982,9 +982,9 @@
 | 340 | [Yizhak Ben-Shabat (Itzik)](https://github.com/sitzikbs) <sub>&#64;sitzikbs</sub> | **81** | 35 | <sub>Israel</sub> |
 | 341 | [Amir Rachum](https://github.com/Nurdok) <sub>&#64;Nurdok</sub> | **81** | 33 | <sub>Israel</sub> |
 | 342 | [Michael Shpilt](https://github.com/michaelscodingspot) <sub>&#64;michaelscodingspot</sub> | **81** | 22 | <sub>Israel</sub> |
-| 343 | [Elad Cohen](https://github.com/eladcandroid) <sub>&#64;eladcandroid</sub> | **80** | 203 | <sub>Israel</sub> |
-| 344 | [Pavel Ravvich](https://github.com/PavelRavvich) <sub>&#64;PavelRavvich</sub> | **80** | 103 | <sub>Israel, Haifa</sub> |
-| 345 | [Ory Band](https://github.com/oryband) <sub>&#64;oryband</sub> | **80** | 38 | <sub>Tel-Aviv, Israel</sub> |
+| 343 | [Pavel Ravvich](https://github.com/PavelRavvich) <sub>&#64;PavelRavvich</sub> | **80** | 103 | <sub>Israel, Haifa</sub> |
+| 344 | [Ory Band](https://github.com/oryband) <sub>&#64;oryband</sub> | **80** | 38 | <sub>Tel-Aviv, Israel</sub> |
+| 345 | [Elad Cohen](https://github.com/eladcandroid) <sub>&#64;eladcandroid</sub> | **79** | 203 | <sub>Israel</sub> |
 | 346 | [merry75](https://github.com/merry75) <sub>&#64;merry75</sub> | **77** | 84 | <sub>israel</sub> |
 | 347 | [Roman Mandeleil](https://github.com/romanman) <sub>&#64;romanman</sub> | **77** | 26 | <sub>Israel</sub> |
 | 348 | [Dan](https://github.com/DanusMinimus) <sub>&#64;DanusMinimus</sub> | **77** | 21 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,340 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,347 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

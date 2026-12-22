@@ -748,20 +748,20 @@
 | 114 | [alcindor losthelven](https://github.com/alcindorlosthelven) <sub>&#64;alcindorlosthelven</sub> | **6** | 20 | <sub>Haiti</sub> |
 | 115 | [Mars Doulens](https://github.com/itzmars) <sub>&#64;itzmars</sub> | **6** | 17 | <sub>Port-au-Prince, Haiti</sub> |
 | 116 | [Jameson Francisque](https://github.com/jamypurfic) <sub>&#64;jamypurfic</sub> | **6** | 15 | <sub>Haiti</sub> |
-| 117 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **6** | 7 | <sub>Port-au-Prince</sub> |
-| 118 | [Ruthno](https://github.com/Ruthno-7877) <sub>&#64;Ruthno-7877</sub> | **6** | 7 | <sub>Haiti</sub> |
-| 119 | [Blanc-fort Ricadson](https://github.com/Ricadson) <sub>&#64;Ricadson</sub> | **6** | 4 | <sub>Haiti</sub> |
-| 120 | [Flad](https://github.com/fladjdd55) <sub>&#64;fladjdd55</sub> | **6** | 0 | <sub>Haiti</sub> |
-| 121 | [Méide Djhymit](https://github.com/Ing-me) <sub>&#64;Ing-me</sub> | **5** | 69 | <sub>Haiti</sub> |
-| 122 | [Myderson Semeurand](https://github.com/Smeud) <sub>&#64;Smeud</sub> | **5** | 59 | <sub>Haiti</sub> |
-| 123 | [Fritz Robenson Jeune](https://github.com/fritzjeune) <sub>&#64;fritzjeune</sub> | **5** | 45 | <sub>Haiti</sub> |
-| 124 | [Wichley Valentin](https://github.com/platon777) <sub>&#64;platon777</sub> | **5** | 31 | <sub>Haiti</sub> |
-| 125 | [Ducked .&#39;.](https://github.com/ducked89) <sub>&#64;ducked89</sub> | **5** | 22 | <sub>Port-au-Prince</sub> |
-| 126 | [jhonandre](https://github.com/jhonandre) <sub>&#64;jhonandre</sub> | **5** | 17 | <sub>Haiti</sub> |
-| 127 | [Spencer Vital](https://github.com/spencervital) <sub>&#64;spencervital</sub> | **5** | 17 | <sub>Haiti</sub> |
-| 128 | [Laguerre Medgunowsky Balthazar II](https://github.com/Balthazar-02) <sub>&#64;Balthazar-02</sub> | **5** | 12 | <sub>Haiti</sub> |
-| 129 | [Beaupage Robens](https://github.com/The-coder00) <sub>&#64;The-coder00</sub> | **5** | 10 | <sub>Haiti</sub> |
-| 130 | [James De Koven Pierre](https://github.com/Dekoven97) <sub>&#64;Dekoven97</sub> | **5** | 9 | <sub>Haiti</sub> |
+| 117 | [James De Koven Pierre](https://github.com/Dekoven97) <sub>&#64;Dekoven97</sub> | **6** | 8 | <sub>Haiti</sub> |
+| 118 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **6** | 7 | <sub>Port-au-Prince</sub> |
+| 119 | [Ruthno](https://github.com/Ruthno-7877) <sub>&#64;Ruthno-7877</sub> | **6** | 7 | <sub>Haiti</sub> |
+| 120 | [Blanc-fort Ricadson](https://github.com/Ricadson) <sub>&#64;Ricadson</sub> | **6** | 4 | <sub>Haiti</sub> |
+| 121 | [Flad](https://github.com/fladjdd55) <sub>&#64;fladjdd55</sub> | **6** | 0 | <sub>Haiti</sub> |
+| 122 | [Méide Djhymit](https://github.com/Ing-me) <sub>&#64;Ing-me</sub> | **5** | 69 | <sub>Haiti</sub> |
+| 123 | [Myderson Semeurand](https://github.com/Smeud) <sub>&#64;Smeud</sub> | **5** | 59 | <sub>Haiti</sub> |
+| 124 | [Fritz Robenson Jeune](https://github.com/fritzjeune) <sub>&#64;fritzjeune</sub> | **5** | 45 | <sub>Haiti</sub> |
+| 125 | [Wichley Valentin](https://github.com/platon777) <sub>&#64;platon777</sub> | **5** | 31 | <sub>Haiti</sub> |
+| 126 | [Ducked .&#39;.](https://github.com/ducked89) <sub>&#64;ducked89</sub> | **5** | 22 | <sub>Port-au-Prince</sub> |
+| 127 | [jhonandre](https://github.com/jhonandre) <sub>&#64;jhonandre</sub> | **5** | 17 | <sub>Haiti</sub> |
+| 128 | [Spencer Vital](https://github.com/spencervital) <sub>&#64;spencervital</sub> | **5** | 17 | <sub>Haiti</sub> |
+| 129 | [Laguerre Medgunowsky Balthazar II](https://github.com/Balthazar-02) <sub>&#64;Balthazar-02</sub> | **5** | 12 | <sub>Haiti</sub> |
+| 130 | [Beaupage Robens](https://github.com/The-coder00) <sub>&#64;The-coder00</sub> | **5** | 10 | <sub>Haiti</sub> |
 | 131 | [Benini Javier PAUL](https://github.com/Benini10) <sub>&#64;Benini10</sub> | **5** | 7 | <sub>Haiti</sub> |
 | 132 | [Josiah Thomas](https://github.com/josiah-adfhaiti) <sub>&#64;josiah-adfhaiti</sub> | **5** | 6 | <sub>Haiti</sub> |
 | 133 | [Evenson Arisnord](https://github.com/evensonarisnord93) <sub>&#64;evensonarisnord93</sub> | **5** | 5 | <sub>Myriam, Port-de-Paix, Haiti</sub> |

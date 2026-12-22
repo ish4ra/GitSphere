@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 826</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -821,11 +821,11 @@
 | 187 | [Victor Eglein-Komlah](https://github.com/komlahv) <sub>&#64;komlahv</sub> | **85** | 67 | <sub>Ghana</sub> |
 | 188 | [Shadrack Ankomahene](https://github.com/Ankomahene) <sub>&#64;Ankomahene</sub> | **84** | 110 | <sub>Accra - Ghana</sub> |
 | 189 | [Matthew Oduamafu](https://github.com/Matthew-Oduamafu) <sub>&#64;Matthew-Oduamafu</sub> | **84** | 61 | <sub>Berekusu, Ghana</sub> |
-| 190 | [Kofi Ramos](https://github.com/iamkarsoft) <sub>&#64;iamkarsoft</sub> | **84** | 22 | <sub>Accra, Ghana</sub> |
-| 191 | [Silas-Asamoah](https://github.com/Silas-Asamoah) <sub>&#64;Silas-Asamoah</sub> | **83** | 195 | <sub>Ghana</sub> |
-| 192 | [Bebli](https://github.com/beblicarl) <sub>&#64;beblicarl</sub> | **83** | 91 | <sub>Ghana</sub> |
-| 193 | [Kilu Enock](https://github.com/vanderkilu) <sub>&#64;vanderkilu</sub> | **83** | 63 | <sub>Ghana</sub> |
-| 194 | [Kwesi Dadson](https://github.com/blitzblade) <sub>&#64;blitzblade</sub> | **83** | 56 | <sub>Tema - Ghana</sub> |
+| 190 | [Kwesi Dadson](https://github.com/blitzblade) <sub>&#64;blitzblade</sub> | **84** | 56 | <sub>Tema - Ghana</sub> |
+| 191 | [Kofi Ramos](https://github.com/iamkarsoft) <sub>&#64;iamkarsoft</sub> | **84** | 22 | <sub>Accra, Ghana</sub> |
+| 192 | [Silas-Asamoah](https://github.com/Silas-Asamoah) <sub>&#64;Silas-Asamoah</sub> | **83** | 195 | <sub>Ghana</sub> |
+| 193 | [Bebli](https://github.com/beblicarl) <sub>&#64;beblicarl</sub> | **83** | 91 | <sub>Ghana</sub> |
+| 194 | [Kilu Enock](https://github.com/vanderkilu) <sub>&#64;vanderkilu</sub> | **83** | 63 | <sub>Ghana</sub> |
 | 195 | [Henry Amos](https://github.com/henryamos) <sub>&#64;henryamos</sub> | **83** | 51 | <sub>Ghana</sub> |
 | 196 | [Abukari Einus](https://github.com/blackdante101) <sub>&#64;blackdante101</sub> | **83** | 47 | <sub>Tamale, Ghana</sub> |
 | 197 | [Caleb Mantey](https://github.com/Caleb-Mantey) <sub>&#64;Caleb-Mantey</sub> | **83** | 47 | <sub>Accra-Ghana</sub> |

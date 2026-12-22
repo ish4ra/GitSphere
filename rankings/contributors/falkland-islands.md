@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../falkland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 51</sub></a> | <a href="../developers/falkland-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 18</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 4</sub> |
+| <a href="../falkland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 52</sub></a> | <a href="../developers/falkland-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 19</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 5</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>4</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;346 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>5</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;509 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FK.json">JSON</a>
 
 </div>
 
@@ -35,6 +35,15 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><a href="https://github.com/C1yLco"><img src="https://avatars.githubusercontent.com/u/363851415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C1yLco"><b>Adam Crowie</b></a><br><sub>&#64;C1yLco · 0 followers</sub></td>
+<td align="right"><b>163</b></td>
+<td align="right">50</td>
+<td align="right">110</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><a href="https://github.com/martinglhf"><img src="https://avatars.githubusercontent.com/u/101656374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martinglhf"><b>Martín Villarroel Pérez</b></a><br><sub>&#64;martinglhf · 0 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">12</td>
@@ -43,7 +52,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><a href="https://github.com/toastershock"><img src="https://avatars.githubusercontent.com/u/139768839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toastershock"><b>toastershock</b></a><br><sub>&#64;toastershock · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
@@ -52,7 +61,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">4</td>
+<td align="right">5</td>
 <td><a href="https://github.com/brian-j"><img src="https://avatars.githubusercontent.com/u/1417119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brian-j"><b>Brian Jamieson</b></a><br><sub>&#64;brian-j · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -70,7 +79,8 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [trrt54999](https://github.com/trrt54999) <sub>&#64;trrt54999</sub> | **31** | #1 |
+| 🥇 | [Adam Crowie](https://github.com/C1yLco) <sub>&#64;C1yLco</sub> | **110** | #2 |
+| 🥈 | [trrt54999](https://github.com/trrt54999) <sub>&#64;trrt54999</sub> | **31** | #1 |
 
 </details>
 
@@ -80,7 +90,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [trrt54999](https://github.com/trrt54999) <sub>&#64;trrt54999</sub> | **19** | #1 |
-| 🥈 | [toastershock](https://github.com/toastershock) <sub>&#64;toastershock</sub> | **2** | #3 |
+| 🥈 | [toastershock](https://github.com/toastershock) <sub>&#64;toastershock</sub> | **2** | #4 |
 
 </details>
 
@@ -88,7 +98,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 18 of 18 discovered developers (0 awaiting measurement).
+- **Measured:** 19 of 19 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 08 Dec 2026.

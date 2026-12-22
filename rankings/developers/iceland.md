@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 693</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1036,21 +1036,21 @@
 | 394 | [Sherzod Akhmedov](https://github.com/akhmedovgg) <sub>&#64;akhmedovgg</sub> | **22** | 14 | <sub>Dynamic Island</sub> |
 | 395 | [Tryggvi Farestveit](https://github.com/tryggvi) <sub>&#64;tryggvi</sub> | **22** | 14 | <sub>Iceland</sub> |
 | 396 | [⌣💡﹒ Lightbulb !! // C+H PLEASEE!!!](https://github.com/Lightbulb-bun) <sub>&#64;Lightbulb-bun</sub> | **22** | 1 | <sub>OSC ZONE !! (safe #1) // Inanim…</sub> |
-| 397 | [Arnþór Ágústsson](https://github.com/arnthor3) <sub>&#64;arnthor3</sub> | **22** | 0 | <sub>Reykjavík</sub> |
-| 398 | [☆ Omen / Pony Name ﹒](https://github.com/TheHeartAcousticCCCC) <sub>&#64;TheHeartAcousticCCCC</sub> | **22** | 0 | <sub>📍 . # RBLX Area/s , OSC Area ,…</sub> |
-| 399 | [soida](https://github.com/soidaken) <sub>&#64;soidaken</sub> | **21** | 98 | <sub>Nemo Island</sub> |
-| 400 | [Baldur Helgason](https://github.com/baldurh) <sub>&#64;baldurh</sub> | **21** | 47 | <sub>Reykjavík, Iceland</sub> |
-| 401 | [Nauzet Hernández](https://github.com/nauzethc) <sub>&#64;nauzethc</sub> | **21** | 43 | <sub>Canary Island</sub> |
-| 402 | [Gissur](https://github.com/gzur) <sub>&#64;gzur</sub> | **21** | 39 | <sub>Reykjavík, Iceland</sub> |
-| 403 | [Yossi Rozantsev](https://github.com/Apakottur) <sub>&#64;Apakottur</sub> | **21** | 30 | <sub>Reykjavík, Iceland</sub> |
-| 404 | [Bjarki Gudlaugsson](https://github.com/codehugger) <sub>&#64;codehugger</sub> | **21** | 26 | <sub>Iceland</sub> |
-| 405 | [Hrafn Eiríksson](https://github.com/krummi) <sub>&#64;krummi</sub> | **21** | 15 | <sub>Reykjavik, Iceland</sub> |
-| 406 | [Daniel Sig](https://github.com/danielsig) <sub>&#64;danielsig</sub> | **21** | 9 | <sub>Iceland</sub> |
-| 407 | [The better Chamrouern](https://github.com/MatthiasGSM) <sub>&#64;MatthiasGSM</sub> | **21** | 7 | <sub>LAPD ISLAND</sub> |
-| 408 | [Tom Winder](https://github.com/TomWinder) <sub>&#64;TomWinder</sub> | **21** | 5 | <sub>Reykjavík, Iceland</sub> |
-| 409 | [Bæring Gunnar Steinþórsson](https://github.com/baering) <sub>&#64;baering</sub> | **21** | 4 | <sub>Iceland</sub> |
-| 410 | [grzehus](https://github.com/TVSWEBB) <sub>&#64;TVSWEBB</sub> | **21** | 3 | <sub>somewhere near spawn or island</sub> |
-| 411 | [Joey Sneddon](https://github.com/offensivelyaverage) <sub>&#64;offensivelyaverage</sub> | **21** | 1 | <sub>Yoshi&#39;s Island</sub> |
+| 397 | [☆ Omen / Pony Name ﹒](https://github.com/TheHeartAcousticCCCC) <sub>&#64;TheHeartAcousticCCCC</sub> | **22** | 0 | <sub>📍 . # RBLX Area/s , OSC Area ,…</sub> |
+| 398 | [soida](https://github.com/soidaken) <sub>&#64;soidaken</sub> | **21** | 98 | <sub>Nemo Island</sub> |
+| 399 | [Baldur Helgason](https://github.com/baldurh) <sub>&#64;baldurh</sub> | **21** | 47 | <sub>Reykjavík, Iceland</sub> |
+| 400 | [Nauzet Hernández](https://github.com/nauzethc) <sub>&#64;nauzethc</sub> | **21** | 43 | <sub>Canary Island</sub> |
+| 401 | [Gissur](https://github.com/gzur) <sub>&#64;gzur</sub> | **21** | 39 | <sub>Reykjavík, Iceland</sub> |
+| 402 | [Yossi Rozantsev](https://github.com/Apakottur) <sub>&#64;Apakottur</sub> | **21** | 30 | <sub>Reykjavík, Iceland</sub> |
+| 403 | [Bjarki Gudlaugsson](https://github.com/codehugger) <sub>&#64;codehugger</sub> | **21** | 26 | <sub>Iceland</sub> |
+| 404 | [Hrafn Eiríksson](https://github.com/krummi) <sub>&#64;krummi</sub> | **21** | 15 | <sub>Reykjavik, Iceland</sub> |
+| 405 | [Daniel Sig](https://github.com/danielsig) <sub>&#64;danielsig</sub> | **21** | 9 | <sub>Iceland</sub> |
+| 406 | [The better Chamrouern](https://github.com/MatthiasGSM) <sub>&#64;MatthiasGSM</sub> | **21** | 7 | <sub>LAPD ISLAND</sub> |
+| 407 | [Tom Winder](https://github.com/TomWinder) <sub>&#64;TomWinder</sub> | **21** | 5 | <sub>Reykjavík, Iceland</sub> |
+| 408 | [Bæring Gunnar Steinþórsson](https://github.com/baering) <sub>&#64;baering</sub> | **21** | 4 | <sub>Iceland</sub> |
+| 409 | [grzehus](https://github.com/TVSWEBB) <sub>&#64;TVSWEBB</sub> | **21** | 3 | <sub>somewhere near spawn or island</sub> |
+| 410 | [Joey Sneddon](https://github.com/offensivelyaverage) <sub>&#64;offensivelyaverage</sub> | **21** | 1 | <sub>Yoshi&#39;s Island</sub> |
+| 411 | [Arnþór Ágústsson](https://github.com/arnthor3) <sub>&#64;arnthor3</sub> | **21** | 0 | <sub>Reykjavík</sub> |
 | 412 | [rei](https://github.com/reimizi) <sub>&#64;reimizi</sub> | **21** | 0 | <sub>usually at: mafia ,, hangout ,,…</sub> |
 | 413 | [Muhammad Abass Mudasir](https://github.com/Moh-dakai) <sub>&#64;Moh-dakai</sub> | **20** | 72 | <sub>Paradise Island</sub> |
 | 414 | [bomb-on](https://github.com/bomb-on) <sub>&#64;bomb-on</sub> | **20** | 56 | <sub>Reykjavík, Iceland</sub> |

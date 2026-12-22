@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 746</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 752</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -891,12 +891,12 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 251 | [Blag](https://github.com/atejada) <sub>&#64;atejada</sub> | **51** | 53 | <sub>Lima, Peru</sub> |
-| 252 | [Francisco Rosales Marticorena](https://github.com/franciscorosales-marticorena) <sub>&#64;franciscorosales-marticorena</sub> | **51** | 3 | <sub>Peru</sub> |
-| 253 | [Bilthon](https://github.com/bilthon) <sub>&#64;bilthon</sub> | **51** | 0 | <sub>Lima</sub> |
-| 254 | [Omar Benites Alfaro](https://github.com/omarbenites) <sub>&#64;omarbenites</sub> | **50** | 164 | <sub>Lima-Peru</sub> |
-| 255 | [Luis C](https://github.com/lcajachahua) <sub>&#64;lcajachahua</sub> | **50** | 140 | <sub>Peru</sub> |
-| 256 | [Jorge Puente-Sarrín](https://github.com/puentesarrin) <sub>&#64;puentesarrin</sub> | **50** | 56 | <sub>Peru</sub> |
-| 257 | [Javier Sanchez Ayte](https://github.com/javsan77) <sub>&#64;javsan77</sub> | **50** | 42 | <sub>Peru</sub> |
+| 252 | [Javier Sanchez Ayte](https://github.com/javsan77) <sub>&#64;javsan77</sub> | **51** | 42 | <sub>Peru</sub> |
+| 253 | [Francisco Rosales Marticorena](https://github.com/franciscorosales-marticorena) <sub>&#64;franciscorosales-marticorena</sub> | **51** | 3 | <sub>Peru</sub> |
+| 254 | [Bilthon](https://github.com/bilthon) <sub>&#64;bilthon</sub> | **51** | 0 | <sub>Lima</sub> |
+| 255 | [Omar Benites Alfaro](https://github.com/omarbenites) <sub>&#64;omarbenites</sub> | **50** | 164 | <sub>Lima-Peru</sub> |
+| 256 | [Luis C](https://github.com/lcajachahua) <sub>&#64;lcajachahua</sub> | **50** | 140 | <sub>Peru</sub> |
+| 257 | [Jorge Puente-Sarrín](https://github.com/puentesarrin) <sub>&#64;puentesarrin</sub> | **50** | 56 | <sub>Peru</sub> |
 | 258 | [Carlos Meneses](https://github.com/mccarlosen) <sub>&#64;mccarlosen</sub> | **50** | 0 | <sub>Perú</sub> |
 | 259 | [Dony Cisneros](https://github.com/donycisne) <sub>&#64;donycisne</sub> | **49** | 572 | <sub>Lima, Peru</sub> |
 | 260 | [memelser](https://github.com/nglmercer) <sub>&#64;nglmercer</sub> | **49** | 289 | <sub>Peru</sub> |
@@ -1396,7 +1396,7 @@
 | 746 | [Lucero Uzuriaga](https://github.com/luuzuriaga) <sub>&#64;luuzuriaga</sub> | **14** | 8 | <sub>Peru</sub> |
 | 747 | [Patricia](https://github.com/patriciact29) <sub>&#64;patriciact29</sub> | **14** | 8 | <sub>Lima, Peru</sub> |
 | 748 | [Ernesto Rivero](https://github.com/ernestorivero) <sub>&#64;ernestorivero</sub> | **14** | 0 | <sub>Lima, Perú</sub> |
-| 749 | [Halley Rios Valenzuela](https://github.com/halleyrv) <sub>&#64;halleyrv</sub> | **13** | 190 | <sub>Lima - Peru</sub> |
+| 749 | [Halley Rios Valenzuela](https://github.com/halleyrv) <sub>&#64;halleyrv</sub> | **13** | 191 | <sub>Lima - Peru</sub> |
 | 750 | [Christopher Dongo Huarancca](https://github.com/christopherdongo) <sub>&#64;christopherdongo</sub> | **13** | 181 | <sub>lima, peru</sub> |
 
 </details>

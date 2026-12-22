@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 660</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 664</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1185,10 +1185,10 @@
 | 535 | [Matrosov Alexandr](https://github.com/THET1ME-1) <sub>&#64;THET1ME-1</sub> | **6** | 17 | <sub>Moldova</sub> |
 | 536 | [Valerii Turcan](https://github.com/ffelini) <sub>&#64;ffelini</sub> | **6** | 16 | <sub>Moldova, Chisinau</sub> |
 | 537 | [Chiril Codreanu](https://github.com/juzeppejostko) <sub>&#64;juzeppejostko</sub> | **6** | 16 | <sub>Moldova, Chisinau</sub> |
-| 538 | [Eduard Dubenco](https://github.com/EduardDubenco) <sub>&#64;EduardDubenco</sub> | **6** | 14 | <sub>Moldova</sub> |
-| 539 | [Oleg Kean](https://github.com/okean) <sub>&#64;okean</sub> | **6** | 14 | <sub>Moldova, Chisinau</sub> |
-| 540 | [Vadim Gilka](https://github.com/vadimgilka) <sub>&#64;vadimgilka</sub> | **6** | 14 | <sub>Moldova</sub> |
-| 541 | [Beșelea Dumitru](https://github.com/dimab23) <sub>&#64;dimab23</sub> | **6** | 13 | <sub>Republic of Moldova</sub> |
+| 538 | [Beșelea Dumitru](https://github.com/dimab23) <sub>&#64;dimab23</sub> | **6** | 14 | <sub>Republic of Moldova</sub> |
+| 539 | [Eduard Dubenco](https://github.com/EduardDubenco) <sub>&#64;EduardDubenco</sub> | **6** | 14 | <sub>Moldova</sub> |
+| 540 | [Oleg Kean](https://github.com/okean) <sub>&#64;okean</sub> | **6** | 14 | <sub>Moldova, Chisinau</sub> |
+| 541 | [Vadim Gilka](https://github.com/vadimgilka) <sub>&#64;vadimgilka</sub> | **6** | 14 | <sub>Moldova</sub> |
 | 542 | [Vitaly Malashevsky](https://github.com/vitaly-malashevsky) <sub>&#64;vitaly-malashevsky</sub> | **6** | 13 | <sub>Moldova</sub> |
 | 543 | [Alex Yackers](https://github.com/yackers) <sub>&#64;yackers</sub> | **6** | 13 | <sub>Chisinau, Moldova</sub> |
 | 544 | [Andrei Gliga](https://github.com/AndrewPoarch) <sub>&#64;AndrewPoarch</sub> | **6** | 12 | <sub>Chisinau, Moldova</sub> |

@@ -77,7 +77,7 @@
   {"rank":68,"id":"MDQ6VXNlcjE3NjQ1MTgy","login":"otsenguun","name":"Tsenguun","url":"https://github.com/otsenguun","avatarUrl":"https://avatars.githubusercontent.com/u/17645182?s=80&v=4","followers":25,"publicRepos":23,"location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":69,"id":"MDQ6VXNlcjI4MzkwNTE4","login":"sanchir2011","name":"Sanchir Enkhbold","url":"https://github.com/sanchir2011","avatarUrl":"https://avatars.githubusercontent.com/u/28390518?s=80&v=4","followers":25,"publicRepos":7,"location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":70,"id":"MDQ6VXNlcjg3NTQyMjEw","login":"bizocci","name":"Batzorig Tselger","url":"https://github.com/bizocci","avatarUrl":"https://avatars.githubusercontent.com/u/87542210?s=80&v=4","followers":24,"publicRepos":52,"location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
-  {"rank":71,"id":"MDQ6VXNlcjU3MjIyNTc0","login":"Delgerskhn","name":"Delgerskhn","url":"https://github.com/Delgerskhn","avatarUrl":"https://avatars.githubusercontent.com/u/57222574?s=80&v=4","followers":24,"publicRepos":52,"location":"Mongolia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
+  {"rank":71,"id":"MDQ6VXNlcjU3MjIyNTc0","login":"Delgerskhn","name":"Delgerskhn","url":"https://github.com/Delgerskhn","avatarUrl":"https://avatars.githubusercontent.com/u/57222574?s=80&v=4","followers":24,"publicRepos":52,"location":"Mongolia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":72,"id":"MDQ6VXNlcjcxOTM1MDk1","login":"memoriesadrift","name":"Sam S","url":"https://github.com/memoriesadrift","avatarUrl":"https://avatars.githubusercontent.com/u/71935095?s=80&v=4","followers":24,"publicRepos":48,"location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":73,"id":"MDQ6VXNlcjU1MDY5MTM0","login":"Narantsatsralt05","name":"narantsatsralt-bumnasan","url":"https://github.com/Narantsatsralt05","avatarUrl":"https://avatars.githubusercontent.com/u/55069134?s=80&v=4","followers":24,"publicRepos":37,"location":"Mongolia, Ulaanbaatar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":74,"id":"MDQ6VXNlcjMxOTg0NDY=","login":"munkh-altai","name":"Munkh-Altai","url":"https://github.com/munkh-altai","avatarUrl":"https://avatars.githubusercontent.com/u/3198446?s=80&v=4","followers":24,"publicRepos":31,"location":"Ulaanbaatar Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjExNDg1OTY1","login":"tvmenjargal","name":"Tvmenjargal","url":"https://github.com/tvmenjargal","avatarUrl":"https://avatars.githubusercontent.com/u/11485965?s=80&v=4","followers":1,"publicRepos":1,"location":"Mongolia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjIwODcyMDY=","login":"u1tuba","name":"Tuvshinbayar","url":"https://github.com/u1tuba","avatarUrl":"https://avatars.githubusercontent.com/u/2087206?s=80&v=4","followers":1,"publicRepos":1,"location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "5caf90db5646af4b",
-"updatedAt": "2026-12-22T14:51:48.488Z",
+"contentHash": "d6fd267a0195810c",
+"updatedAt": "2026-12-22T15:31:12.162Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T14:51:48.488Z"
+"generatedAt": "2026-12-22T15:31:12.162Z"
 }

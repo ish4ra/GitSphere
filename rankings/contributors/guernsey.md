@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../guernsey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guernsey.md">👥<br><sub>Developers</sub><br><sub>🟢 149</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 49</sub> |
+| <a href="../guernsey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/guernsey.md">👥<br><sub>Developers</sub><br><sub>🟢 149</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 50</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>49</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GG.json">JSON</a>
 
 </div>
 
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/theModrzew"><img src="https://avatars.githubusercontent.com/u/22216645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theModrzew"><b>Patryk</b></a><br><sub>&#64;theModrzew · 2 followers</sub></td>
+<td><a href="https://github.com/technosight"><img src="https://avatars.githubusercontent.com/u/2080969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/technosight"><b>Ivan Petrov</b></a><br><sub>&#64;technosight · 3 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -350,7 +350,7 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/JamesK2754"><img src="https://avatars.githubusercontent.com/u/59583277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesK2754"><b>James King</b></a><br><sub>&#64;JamesK2754 · 1 followers</sub></td>
+<td><a href="https://github.com/theModrzew"><img src="https://avatars.githubusercontent.com/u/22216645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theModrzew"><b>Patryk</b></a><br><sub>&#64;theModrzew · 2 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -359,6 +359,15 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/JamesK2754"><img src="https://avatars.githubusercontent.com/u/59583277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesK2754"><b>James King</b></a><br><sub>&#64;JamesK2754 · 1 followers</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/jligtas"><img src="https://avatars.githubusercontent.com/u/293803422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jligtas"><b>Jundie</b></a><br><sub>&#64;jligtas · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -367,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/thebutler12"><img src="https://avatars.githubusercontent.com/u/298154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thebutler12"><b>Matt Ball</b></a><br><sub>&#64;thebutler12 · 14 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -376,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/dominicnaermont"><img src="https://avatars.githubusercontent.com/u/338091840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dominicnaermont"><b>Dominic Naermont</b></a><br><sub>&#64;dominicnaermont · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/ExGeordie"><img src="https://avatars.githubusercontent.com/u/125160534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ExGeordie"><b>Simon Davey</b></a><br><sub>&#64;ExGeordie · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -394,7 +403,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/GsyBRC"><img src="https://avatars.githubusercontent.com/u/261898314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GsyBRC"><b>Jonathan</b></a><br><sub>&#64;GsyBRC · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -403,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/jrgsy"><img src="https://avatars.githubusercontent.com/u/44094998?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrgsy"><b>Joachim Rabenau</b></a><br><sub>&#64;jrgsy · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -412,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/morgs68"><img src="https://avatars.githubusercontent.com/u/20627726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morgs68"><b>Amberisk Technology</b></a><br><sub>&#64;morgs68 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -421,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/NatureCommission"><img src="https://avatars.githubusercontent.com/u/255864225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NatureCommission"><b>Jessi Jennings</b></a><br><sub>&#64;NatureCommission · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -430,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/pitanjogu8-tech"><img src="https://avatars.githubusercontent.com/u/315315821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pitanjogu8-tech"><b>pitanjogu8-tech</b></a><br><sub>&#64;pitanjogu8-tech · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -439,7 +448,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/simoncampbell-tpa"><img src="https://avatars.githubusercontent.com/u/338699102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simoncampbell-tpa"><b>simoncampbell-tpa</b></a><br><sub>&#64;simoncampbell-tpa · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -448,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/subtonefm"><img src="https://avatars.githubusercontent.com/u/257867710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/subtonefm"><b>Matt du Jardin</b></a><br><sub>&#64;subtonefm · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -457,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/xenopathie"><img src="https://avatars.githubusercontent.com/u/200348728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xenopathie"><b>Guest</b></a><br><sub>&#64;xenopathie · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

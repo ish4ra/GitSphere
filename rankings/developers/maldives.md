@@ -804,7 +804,7 @@
 | 170 | [ForeignStyle](https://github.com/foreignstyle) <sub>&#64;foreignstyle</sub> | **5** | 15 | <sub>Maldives</sub> |
 | 171 | [Yameen Rasheed](https://github.com/yameenr) <sub>&#64;yameenr</sub> | **5** | 12 | <sub>Maldives</sub> |
 | 172 | [DULARI SANDEEPANI](https://github.com/hwdsJayathissa) <sub>&#64;hwdsJayathissa</sub> | **5** | 11 | <sub>Male,Maldives</sub> |
-| 173 | [shyy](https://github.com/shybruh) <sub>&#64;shybruh</sub> | **5** | 10 | <sub>Maldives</sub> |
+| 173 | [shyy](https://github.com/shybruh) <sub>&#64;shybruh</sub> | **5** | 11 | <sub>Maldives</sub> |
 | 174 | [Yoosuf Riffath](https://github.com/yorfmeister69) <sub>&#64;yorfmeister69</sub> | **5** | 10 | <sub>Maldives</sub> |
 | 175 | [Naish](https://github.com/Usagi5677) <sub>&#64;Usagi5677</sub> | **5** | 9 | <sub>Maldives</sub> |
 | 176 | [Raaish Rasheed](https://github.com/ZeroSiks) <sub>&#64;ZeroSiks</sub> | **5** | 9 | <sub>Maldives</sub> |

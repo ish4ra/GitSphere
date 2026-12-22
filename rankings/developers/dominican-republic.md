@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 788</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1111,7 +1111,7 @@
 | 469 | [Dayrimell Tejada](https://github.com/dayrikitty) <sub>&#64;dayrikitty</sub> | **16** | 5 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 470 | [Nahil R.M.](https://github.com/iNahilC) <sub>&#64;iNahilC</sub> | **16** | 1 | <sub>Dominican Republic</sub> |
 | 471 | [Jean Pierre Ureña (JP)](https://github.com/JPGITHUB1519) <sub>&#64;JPGITHUB1519</sub> | **15** | 106 | <sub>Santiago, Dominican Republic</sub> |
-| 472 | [Dmitry Kropachev](https://github.com/dkropachev) <sub>&#64;dkropachev</sub> | **15** | 100 | <sub>Dominican Republic</sub> |
+| 472 | [Dmitry Kropachev](https://github.com/dkropachev) <sub>&#64;dkropachev</sub> | **15** | 101 | <sub>Dominican Republic</sub> |
 | 473 | [Keven Correa](https://github.com/keven-correa) <sub>&#64;keven-correa</sub> | **15** | 75 | <sub>Dominican Republic</sub> |
 | 474 | [Diego Ivan Perez Michel](https://github.com/diegomichell) <sub>&#64;diegomichell</sub> | **15** | 68 | <sub>Dominican Republic, City Santo…</sub> |
 | 475 | [Carlos E. Feliz](https://github.com/CarlosE-Feliz) <sub>&#64;CarlosE-Feliz</sub> | **15** | 66 | <sub>Dominican Republic</sub> |
@@ -1612,7 +1612,7 @@
 | 954 | [Gabriel Rodriguez Ubiera](https://github.com/gabrielroubiera) <sub>&#64;gabrielroubiera</sub> | **8** | 1 | <sub>Punta Cana, República Dominican…</sub> |
 | 955 | [Jean Abreu](https://github.com/jeanabreu) <sub>&#64;jeanabreu</sub> | **7** | 110 | <sub>Dominican Republic</sub> |
 | 956 | [José Saúl Burgos](https://github.com/Osmait) <sub>&#64;Osmait</sub> | **7** | 110 | <sub>Santiago, Dominican Republic</sub> |
-| 957 | [Jorge Augusto Rodriguez Encarnacion](https://github.com/jsalio) <sub>&#64;jsalio</sub> | **7** | 104 | <sub>Dominican Republic</sub> |
+| 957 | [Jorge Augusto Rodriguez Encarnacion](https://github.com/jsalio) <sub>&#64;jsalio</sub> | **7** | 105 | <sub>Dominican Republic</sub> |
 | 958 | [Sorraimi Rivas](https://github.com/SorraimiRivas) <sub>&#64;SorraimiRivas</sub> | **7** | 88 | <sub>Dominican Republic</sub> |
 | 959 | [Frádely Diloné](https://github.com/fradelycodes) <sub>&#64;fradelycodes</sub> | **7** | 76 | <sub>Dominican Republic</sub> |
 | 960 | [Luis Tejada](https://github.com/luistejadaa) <sub>&#64;luistejadaa</sub> | **7** | 67 | <sub>Dominican Republic</sub> |
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,032 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 15 of 134 in round 1.
+- **Location discovery:** term 18 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

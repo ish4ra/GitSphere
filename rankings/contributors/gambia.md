@@ -755,6 +755,15 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><a href="https://github.com/Ojudee"><img src="https://avatars.githubusercontent.com/u/284322121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ojudee"><b>Omar Darboe</b></a><br><sub>&#64;Ojudee · 0 followers</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">21</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><a href="https://github.com/alfu77"><img src="https://avatars.githubusercontent.com/u/127496114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alfu77"><b>Alfusainey Jawneh</b></a><br><sub>&#64;alfu77 · 1 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">20</td>
@@ -763,7 +772,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/cyberdavinci"><img src="https://avatars.githubusercontent.com/u/116584020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberdavinci"><b>CyberDavinci</b></a><br><sub>&#64;cyberdavinci · 7 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">18</td>
@@ -772,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Laminkinteh746"><img src="https://avatars.githubusercontent.com/u/79214444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Laminkinteh746"><b>Lamin kinteh</b></a><br><sub>&#64;Laminkinteh746 · 0 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">23</td>
@@ -781,7 +790,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/muhammedECham"><img src="https://avatars.githubusercontent.com/u/242219960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muhammedECham"><b>Muhammed E. cham</b></a><br><sub>&#64;muhammedECham · 0 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">20</td>
@@ -790,20 +799,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/Bosskhan"><img src="https://avatars.githubusercontent.com/u/71451611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bosskhan"><b>Dam Khan</b></a><br><sub>&#64;Bosskhan · 1 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">20</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><a href="https://github.com/Ojudee"><img src="https://avatars.githubusercontent.com/u/284322121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ojudee"><b>Omar Darboe</b></a><br><sub>&#64;Ojudee · 0 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">18</td>
-<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

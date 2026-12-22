@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -878,9 +878,9 @@
 | 244 | [Український Дата Хаб](https://github.com/uadata) <sub>&#64;uadata</sub> | **177** | 1 | <sub>Ukraine, Kyiv</sub> |
 | 245 | [Oleksandr](https://github.com/Skydev0h) <sub>&#64;Skydev0h</sub> | **176** | 64 | <sub>Kyiv, Ukraine</sub> |
 | 246 | [Emre Başkan](https://github.com/TheCoderDream) <sub>&#64;TheCoderDream</sub> | **175** | 124 | <sub>Kiev</sub> |
-| 247 | [Sasha Zmts 🇺🇦](https://github.com/zmts) <sub>&#64;zmts</sub> | **175** | 22 | <sub>Ukraine/Kyiv</sub> |
-| 248 | [Artur Termenji](https://github.com/atermenji) <sub>&#64;atermenji</sub> | **174** | 40 | <sub>Kiev, Ukraine</sub> |
-| 249 | [Sergey Podobry](https://github.com/SergiusTheBest) <sub>&#64;SergiusTheBest</sub> | **174** | 35 | <sub>Kyiv, Ukraine</sub> |
+| 247 | [Sergey Podobry](https://github.com/SergiusTheBest) <sub>&#64;SergiusTheBest</sub> | **175** | 35 | <sub>Kyiv, Ukraine</sub> |
+| 248 | [Sasha Zmts 🇺🇦](https://github.com/zmts) <sub>&#64;zmts</sub> | **175** | 22 | <sub>Ukraine/Kyiv</sub> |
+| 249 | [Artur Termenji](https://github.com/atermenji) <sub>&#64;atermenji</sub> | **174** | 40 | <sub>Kiev, Ukraine</sub> |
 | 250 | [Dmitriy Mozgovoy](https://github.com/DigitalBrainJS) <sub>&#64;DigitalBrainJS</sub> | **172** | 27 | <sub>Kyiv, Ukraine</sub> |
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 625</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 626</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/valentinaivanova1910"><img src="https://avatars.githubusercontent.com/u/125904818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valentinaivanova1910"><b>ValentinaIvanova</b></a><br><sub>&#64;valentinaivanova1910</sub></td>
-<td align="right"><b>232</b></td>
+<td align="right"><b>231</b></td>
 <td align="right">5</td>
 <td><sub>Беларусь</sub></td>
 </tr>
@@ -982,29 +982,29 @@
 | 340 | [Dmitry Tilyupo](https://github.com/tilyupo) <sub>&#64;tilyupo</sub> | **20** | 0 | <sub>Minsk</sub> |
 | 341 | [Иван Гнедько](https://github.com/FemFX) <sub>&#64;FemFX</sub> | **19** | 142 | <sub>Belarus</sub> |
 | 342 | [Yury Tatsenka](https://github.com/yurytatsenka) <sub>&#64;yurytatsenka</sub> | **19** | 87 | <sub>Minsk, Belarus</sub> |
-| 343 | [Barys Yakavita](https://github.com/borisbsu) <sub>&#64;borisbsu</sub> | **19** | 62 | <sub>Minsk, Belarus</sub> |
-| 344 | [Dzmitry Yarmoshkin](https://github.com/SpaNb4) <sub>&#64;SpaNb4</sub> | **19** | 58 | <sub>Belarus, Orsha</sub> |
-| 345 | [Katrin Novik](https://github.com/KatrinaNov) <sub>&#64;KatrinaNov</sub> | **19** | 57 | <sub>Belarus</sub> |
-| 346 | [Dima Gubin](https://github.com/dzmitryh) <sub>&#64;dzmitryh</sub> | **19** | 45 | <sub>Minsk, Belarus</sub> |
-| 347 | [Anton Vasiliuk](https://github.com/knnfmx) <sub>&#64;knnfmx</sub> | **19** | 38 | <sub>Minsk, Belarus</sub> |
-| 348 | [dzmitryNz](https://github.com/dzmitryNz) <sub>&#64;dzmitryNz</sub> | **19** | 32 | <sub>Belarus</sub> |
-| 349 | [Andrei Krutsko](https://github.com/Old-Butt-Gold) <sub>&#64;Old-Butt-Gold</sub> | **19** | 32 | <sub>Belarus</sub> |
-| 350 | [dub1401](https://github.com/dub1401) <sub>&#64;dub1401</sub> | **19** | 25 | <sub>Belarus</sub> |
-| 351 | [Pavel Shchahelski](https://github.com/PShchahelski) <sub>&#64;PShchahelski</sub> | **19** | 25 | <sub>Minsk, Belarus</sub> |
-| 352 | [DobroSun](https://github.com/DobroSun) <sub>&#64;DobroSun</sub> | **19** | 22 | <sub>Belarus, Minsk</sub> |
-| 353 | [Aleeg0](https://github.com/Aleeg0) <sub>&#64;Aleeg0</sub> | **19** | 19 | <sub>Belarus</sub> |
-| 354 | [krendelёk](https://github.com/nastuh) <sub>&#64;nastuh</sub> | **19** | 19 | <sub>Belarus</sub> |
-| 355 | [TysikGG](https://github.com/TysikGG) <sub>&#64;TysikGG</sub> | **19** | 17 | <sub>Belarus</sub> |
-| 356 | [Maxim Yastremsky](https://github.com/MaxMagazin) <sub>&#64;MaxMagazin</sub> | **19** | 16 | <sub>Minsk</sub> |
-| 357 | [Igor](https://github.com/romigo29) <sub>&#64;romigo29</sub> | **19** | 16 | <sub>Belarus</sub> |
-| 358 | [Konstantin Voytko](https://github.com/CyJay96) <sub>&#64;CyJay96</sub> | **19** | 15 | <sub>Belarus, Minsk</sub> |
-| 359 | [Kate Hubkina](https://github.com/ekaterinahubkina) <sub>&#64;ekaterinahubkina</sub> | **19** | 14 | <sub>Minsk, Belarus</sub> |
-| 360 | [glebgol](https://github.com/glebgol) <sub>&#64;glebgol</sub> | **19** | 14 | <sub>Belarus</sub> |
-| 361 | [Pavel K](https://github.com/kosmp) <sub>&#64;kosmp</sub> | **19** | 12 | <sub>Belarus</sub> |
-| 362 | [Vladislav](https://github.com/Vlatislav) <sub>&#64;Vlatislav</sub> | **19** | 11 | <sub>Vitebsk, Belarus</sub> |
-| 363 | [Alex Yagelo](https://github.com/Jagailo) <sub>&#64;Jagailo</sub> | **19** | 7 | <sub>Belarus, Minsk</sub> |
-| 364 | [Sergei Zayats](https://github.com/Sergei-Beam) <sub>&#64;Sergei-Beam</sub> | **19** | 2 | <sub>Minsk, Belarus</sub> |
-| 365 | [Muhammed](https://github.com/tmdan) <sub>&#64;tmdan</sub> | **18** | 75 | <sub>Minsk, Belarus</sub> |
+| 343 | [Muhammed](https://github.com/tmdan) <sub>&#64;tmdan</sub> | **19** | 75 | <sub>Minsk, Belarus</sub> |
+| 344 | [Barys Yakavita](https://github.com/borisbsu) <sub>&#64;borisbsu</sub> | **19** | 62 | <sub>Minsk, Belarus</sub> |
+| 345 | [Dzmitry Yarmoshkin](https://github.com/SpaNb4) <sub>&#64;SpaNb4</sub> | **19** | 58 | <sub>Belarus, Orsha</sub> |
+| 346 | [Katrin Novik](https://github.com/KatrinaNov) <sub>&#64;KatrinaNov</sub> | **19** | 57 | <sub>Belarus</sub> |
+| 347 | [Dima Gubin](https://github.com/dzmitryh) <sub>&#64;dzmitryh</sub> | **19** | 45 | <sub>Minsk, Belarus</sub> |
+| 348 | [Anton Vasiliuk](https://github.com/knnfmx) <sub>&#64;knnfmx</sub> | **19** | 38 | <sub>Minsk, Belarus</sub> |
+| 349 | [dzmitryNz](https://github.com/dzmitryNz) <sub>&#64;dzmitryNz</sub> | **19** | 32 | <sub>Belarus</sub> |
+| 350 | [Andrei Krutsko](https://github.com/Old-Butt-Gold) <sub>&#64;Old-Butt-Gold</sub> | **19** | 32 | <sub>Belarus</sub> |
+| 351 | [dub1401](https://github.com/dub1401) <sub>&#64;dub1401</sub> | **19** | 25 | <sub>Belarus</sub> |
+| 352 | [Pavel Shchahelski](https://github.com/PShchahelski) <sub>&#64;PShchahelski</sub> | **19** | 25 | <sub>Minsk, Belarus</sub> |
+| 353 | [DobroSun](https://github.com/DobroSun) <sub>&#64;DobroSun</sub> | **19** | 22 | <sub>Belarus, Minsk</sub> |
+| 354 | [Aleeg0](https://github.com/Aleeg0) <sub>&#64;Aleeg0</sub> | **19** | 19 | <sub>Belarus</sub> |
+| 355 | [krendelёk](https://github.com/nastuh) <sub>&#64;nastuh</sub> | **19** | 19 | <sub>Belarus</sub> |
+| 356 | [TysikGG](https://github.com/TysikGG) <sub>&#64;TysikGG</sub> | **19** | 17 | <sub>Belarus</sub> |
+| 357 | [Maxim Yastremsky](https://github.com/MaxMagazin) <sub>&#64;MaxMagazin</sub> | **19** | 16 | <sub>Minsk</sub> |
+| 358 | [Igor](https://github.com/romigo29) <sub>&#64;romigo29</sub> | **19** | 16 | <sub>Belarus</sub> |
+| 359 | [Konstantin Voytko](https://github.com/CyJay96) <sub>&#64;CyJay96</sub> | **19** | 15 | <sub>Belarus, Minsk</sub> |
+| 360 | [Kate Hubkina](https://github.com/ekaterinahubkina) <sub>&#64;ekaterinahubkina</sub> | **19** | 14 | <sub>Minsk, Belarus</sub> |
+| 361 | [glebgol](https://github.com/glebgol) <sub>&#64;glebgol</sub> | **19** | 14 | <sub>Belarus</sub> |
+| 362 | [Pavel K](https://github.com/kosmp) <sub>&#64;kosmp</sub> | **19** | 12 | <sub>Belarus</sub> |
+| 363 | [Vladislav](https://github.com/Vlatislav) <sub>&#64;Vlatislav</sub> | **19** | 11 | <sub>Vitebsk, Belarus</sub> |
+| 364 | [Alex Yagelo](https://github.com/Jagailo) <sub>&#64;Jagailo</sub> | **19** | 7 | <sub>Belarus, Minsk</sub> |
+| 365 | [Sergei Zayats](https://github.com/Sergei-Beam) <sub>&#64;Sergei-Beam</sub> | **19** | 2 | <sub>Minsk, Belarus</sub> |
 | 366 | [Vladislav Korbut](https://github.com/vkrbt) <sub>&#64;vkrbt</sub> | **18** | 75 | <sub>Belarus</sub> |
 | 367 | [valodzka](https://github.com/valodzka) <sub>&#64;valodzka</sub> | **18** | 60 | <sub>Minsk,Belarus</sub> |
 | 368 | [Nikolai Pavlov](https://github.com/NPavl) <sub>&#64;NPavl</sub> | **18** | 42 | <sub>Belarus-Minsk</sub> |
@@ -1054,41 +1054,41 @@
 | 412 | [Andrey Zhuk](https://github.com/corefly) <sub>&#64;corefly</sub> | **17** | 2 | <sub>Minsk, Belarus</sub> |
 | 413 | [ph4n70m570rm](https://github.com/ph4n70m570rm) <sub>&#64;ph4n70m570rm</sub> | **17** | 0 | <sub>Hrodna, Belarus</sub> |
 | 414 | [Dmitry Kurochkin](https://github.com/kudima03) <sub>&#64;kudima03</sub> | **16** | 139 | <sub>Minsk, Belarus</sub> |
-| 415 | [Uladzislau Vasilyeu](https://github.com/vasvlad) <sub>&#64;vasvlad</sub> | **16** | 77 | <sub>Belarus</sub> |
-| 416 | [FaetterP](https://github.com/FaetterP) <sub>&#64;FaetterP</sub> | **16** | 75 | <sub>Belarus</sub> |
-| 417 | [Valerii Kuzivanov](https://github.com/Valeronlol) <sub>&#64;Valeronlol</sub> | **16** | 71 | <sub>Minsk, Belarus</sub> |
-| 418 | [Kirill Mager](https://github.com/magerrrr) <sub>&#64;magerrrr</sub> | **16** | 70 | <sub>Belarus, Minsk</sub> |
-| 419 | [Mikhail Chystsiakou](https://github.com/mikhail-chystsiakou) <sub>&#64;mikhail-chystsiakou</sub> | **16** | 63 | <sub>Belarus</sub> |
-| 420 | [Alexandr](https://github.com/zankoav) <sub>&#64;zankoav</sub> | **16** | 57 | <sub>Belarus Minsk</sub> |
-| 421 | [Artem Nikolaev](https://github.com/ArtemNikolaev) <sub>&#64;ArtemNikolaev</sub> | **16** | 51 | <sub>Minsk, Belarus</sub> |
-| 422 | [Uladzimir](https://github.com/airled) <sub>&#64;airled</sub> | **16** | 49 | <sub>Minsk, Belarus</sub> |
-| 423 | [Anastasya Meleshko](https://github.com/AnastasyMeleshko) <sub>&#64;AnastasyMeleshko</sub> | **16** | 49 | <sub>Minsk, Belarus (ready for reloc…</sub> |
-| 424 | [Boris Mossounov](https://github.com/chayka) <sub>&#64;chayka</sub> | **16** | 44 | <sub>Minsk, Belarus</sub> |
-| 425 | [Ilya Suhodolets](https://github.com/ilyaaay) <sub>&#64;ilyaaay</sub> | **16** | 43 | <sub>Belarus, Minsk</sub> |
-| 426 | [Andrey Redkovskiy](https://github.com/Andrey-2310) <sub>&#64;Andrey-2310</sub> | **16** | 30 | <sub>Minsk, Belarus</sub> |
-| 427 | [Stas Butrin](https://github.com/SHtress) <sub>&#64;SHtress</sub> | **16** | 25 | <sub>Minsk, Belarus</sub> |
-| 428 | [Denis](https://github.com/adenyx) <sub>&#64;adenyx</sub> | **16** | 24 | <sub>Minsk, Belarus</sub> |
-| 429 | [Rostislav Statko](https://github.com/DenDeline) <sub>&#64;DenDeline</sub> | **16** | 24 | <sub>Minsk, Belarus</sub> |
-| 430 | [Igor Petrushenko](https://github.com/petrushenko) <sub>&#64;petrushenko</sub> | **16** | 22 | <sub>Belarus</sub> |
-| 431 | [fayzetwin](https://github.com/fayzetwin1) <sub>&#64;fayzetwin1</sub> | **16** | 20 | <sub>Minsk, Belarus</sub> |
-| 432 | [Ivan Kondrashov](https://github.com/AshRaven521) <sub>&#64;AshRaven521</sub> | **16** | 19 | <sub>Belarus, Minsk</sub> |
-| 433 | [Eugene Basharymaw](https://github.com/bshweugn) <sub>&#64;bshweugn</sub> | **16** | 18 | <sub>Minsk, Belarus</sub> |
-| 434 | [Dzmitry Herasimov](https://github.com/rootTheLure) <sub>&#64;rootTheLure</sub> | **16** | 18 | <sub>Belarus</sub> |
-| 435 | [Bararide](https://github.com/Bararide) <sub>&#64;Bararide</sub> | **16** | 17 | <sub>Belarus</sub> |
-| 436 | [achernenkov](https://github.com/achernenkov) <sub>&#64;achernenkov</sub> | **16** | 16 | <sub>Gomel, Belarus</sub> |
-| 437 | [Ilya K.](https://github.com/hurfy) <sub>&#64;hurfy</sub> | **16** | 16 | <sub>Belarus</sub> |
-| 438 | [Maxim Ambrazhey](https://github.com/OdareNNbI) <sub>&#64;OdareNNbI</sub> | **16** | 15 | <sub>Belarus</sub> |
-| 439 | [Evgeny](https://github.com/4500zenja1) <sub>&#64;4500zenja1</sub> | **16** | 13 | <sub>Belarus</sub> |
-| 440 | [Kiryl Atrakhimovich](https://github.com/KirillAtrakhimovich) <sub>&#64;KirillAtrakhimovich</sub> | **16** | 13 | <sub>Belarus, Minsk</sub> |
-| 441 | [Andrey Kukharenko](https://github.com/Digiman) <sub>&#64;Digiman</sub> | **16** | 12 | <sub>Belarus, Gomel</sub> |
-| 442 | [Дмитрий](https://github.com/Hirurg103) <sub>&#64;Hirurg103</sub> | **16** | 12 | <sub>Minsk, Belarus</sub> |
-| 443 | [Egor Leonov](https://github.com/LeonovEgorF) <sub>&#64;LeonovEgorF</sub> | **16** | 10 | <sub>Belarus/Minsk</sub> |
-| 444 | [Victor Sanikovich](https://github.com/sanikovich) <sub>&#64;sanikovich</sub> | **16** | 8 | <sub>Minsk Belarus</sub> |
-| 445 | [Dmitry](https://github.com/dimusik) <sub>&#64;dimusik</sub> | **16** | 7 | <sub>Minsk, Belarus</sub> |
-| 446 | [MIKALAI ZARAZAKA](https://github.com/Djiypyk) <sub>&#64;Djiypyk</sub> | **16** | 6 | <sub>Belarus,</sub> |
-| 447 | [Vasily Gotovko](https://github.com/gotva) <sub>&#64;gotva</sub> | **16** | 6 | <sub>Minsk, Belarus</sub> |
-| 448 | [Vladimir Tarasov](https://github.com/tarasovbert) <sub>&#64;tarasovbert</sub> | **16** | 5 | <sub>Minsk, Belarus</sub> |
-| 449 | [Dziamid Harbatsevich](https://github.com/Dziamid-Harbatsevich) <sub>&#64;Dziamid-Harbatsevich</sub> | **15** | 84 | <sub>Minsk, Belarus</sub> |
+| 415 | [FaetterP](https://github.com/FaetterP) <sub>&#64;FaetterP</sub> | **16** | 75 | <sub>Belarus</sub> |
+| 416 | [Valerii Kuzivanov](https://github.com/Valeronlol) <sub>&#64;Valeronlol</sub> | **16** | 71 | <sub>Minsk, Belarus</sub> |
+| 417 | [Kirill Mager](https://github.com/magerrrr) <sub>&#64;magerrrr</sub> | **16** | 70 | <sub>Belarus, Minsk</sub> |
+| 418 | [Mikhail Chystsiakou](https://github.com/mikhail-chystsiakou) <sub>&#64;mikhail-chystsiakou</sub> | **16** | 63 | <sub>Belarus</sub> |
+| 419 | [Alexandr](https://github.com/zankoav) <sub>&#64;zankoav</sub> | **16** | 57 | <sub>Belarus Minsk</sub> |
+| 420 | [Artem Nikolaev](https://github.com/ArtemNikolaev) <sub>&#64;ArtemNikolaev</sub> | **16** | 51 | <sub>Minsk, Belarus</sub> |
+| 421 | [Uladzimir](https://github.com/airled) <sub>&#64;airled</sub> | **16** | 49 | <sub>Minsk, Belarus</sub> |
+| 422 | [Anastasya Meleshko](https://github.com/AnastasyMeleshko) <sub>&#64;AnastasyMeleshko</sub> | **16** | 49 | <sub>Minsk, Belarus (ready for reloc…</sub> |
+| 423 | [Boris Mossounov](https://github.com/chayka) <sub>&#64;chayka</sub> | **16** | 44 | <sub>Minsk, Belarus</sub> |
+| 424 | [Ilya Suhodolets](https://github.com/ilyaaay) <sub>&#64;ilyaaay</sub> | **16** | 43 | <sub>Belarus, Minsk</sub> |
+| 425 | [Andrey Redkovskiy](https://github.com/Andrey-2310) <sub>&#64;Andrey-2310</sub> | **16** | 30 | <sub>Minsk, Belarus</sub> |
+| 426 | [Stas Butrin](https://github.com/SHtress) <sub>&#64;SHtress</sub> | **16** | 25 | <sub>Minsk, Belarus</sub> |
+| 427 | [Denis](https://github.com/adenyx) <sub>&#64;adenyx</sub> | **16** | 24 | <sub>Minsk, Belarus</sub> |
+| 428 | [Rostislav Statko](https://github.com/DenDeline) <sub>&#64;DenDeline</sub> | **16** | 24 | <sub>Minsk, Belarus</sub> |
+| 429 | [Igor Petrushenko](https://github.com/petrushenko) <sub>&#64;petrushenko</sub> | **16** | 22 | <sub>Belarus</sub> |
+| 430 | [fayzetwin](https://github.com/fayzetwin1) <sub>&#64;fayzetwin1</sub> | **16** | 20 | <sub>Minsk, Belarus</sub> |
+| 431 | [Ivan Kondrashov](https://github.com/AshRaven521) <sub>&#64;AshRaven521</sub> | **16** | 19 | <sub>Belarus, Minsk</sub> |
+| 432 | [Eugene Basharymaw](https://github.com/bshweugn) <sub>&#64;bshweugn</sub> | **16** | 18 | <sub>Minsk, Belarus</sub> |
+| 433 | [Dzmitry Herasimov](https://github.com/rootTheLure) <sub>&#64;rootTheLure</sub> | **16** | 18 | <sub>Belarus</sub> |
+| 434 | [Bararide](https://github.com/Bararide) <sub>&#64;Bararide</sub> | **16** | 17 | <sub>Belarus</sub> |
+| 435 | [achernenkov](https://github.com/achernenkov) <sub>&#64;achernenkov</sub> | **16** | 16 | <sub>Gomel, Belarus</sub> |
+| 436 | [Ilya K.](https://github.com/hurfy) <sub>&#64;hurfy</sub> | **16** | 16 | <sub>Belarus</sub> |
+| 437 | [Maxim Ambrazhey](https://github.com/OdareNNbI) <sub>&#64;OdareNNbI</sub> | **16** | 15 | <sub>Belarus</sub> |
+| 438 | [Evgeny](https://github.com/4500zenja1) <sub>&#64;4500zenja1</sub> | **16** | 13 | <sub>Belarus</sub> |
+| 439 | [Kiryl Atrakhimovich](https://github.com/KirillAtrakhimovich) <sub>&#64;KirillAtrakhimovich</sub> | **16** | 13 | <sub>Belarus, Minsk</sub> |
+| 440 | [Andrey Kukharenko](https://github.com/Digiman) <sub>&#64;Digiman</sub> | **16** | 12 | <sub>Belarus, Gomel</sub> |
+| 441 | [Дмитрий](https://github.com/Hirurg103) <sub>&#64;Hirurg103</sub> | **16** | 12 | <sub>Minsk, Belarus</sub> |
+| 442 | [Egor Leonov](https://github.com/LeonovEgorF) <sub>&#64;LeonovEgorF</sub> | **16** | 10 | <sub>Belarus/Minsk</sub> |
+| 443 | [Victor Sanikovich](https://github.com/sanikovich) <sub>&#64;sanikovich</sub> | **16** | 8 | <sub>Minsk Belarus</sub> |
+| 444 | [Dmitry](https://github.com/dimusik) <sub>&#64;dimusik</sub> | **16** | 7 | <sub>Minsk, Belarus</sub> |
+| 445 | [MIKALAI ZARAZAKA](https://github.com/Djiypyk) <sub>&#64;Djiypyk</sub> | **16** | 6 | <sub>Belarus,</sub> |
+| 446 | [Vasily Gotovko](https://github.com/gotva) <sub>&#64;gotva</sub> | **16** | 6 | <sub>Minsk, Belarus</sub> |
+| 447 | [Vladimir Tarasov](https://github.com/tarasovbert) <sub>&#64;tarasovbert</sub> | **16** | 5 | <sub>Minsk, Belarus</sub> |
+| 448 | [Dziamid Harbatsevich](https://github.com/Dziamid-Harbatsevich) <sub>&#64;Dziamid-Harbatsevich</sub> | **15** | 84 | <sub>Minsk, Belarus</sub> |
+| 449 | [Uladzislau Vasilyeu](https://github.com/vasvlad) <sub>&#64;vasvlad</sub> | **15** | 77 | <sub>Belarus</sub> |
 | 450 | [Antoni](https://github.com/microwin7) <sub>&#64;microwin7</sub> | **15** | 66 | <sub>Belarus</sub> |
 | 451 | [Mikalai](https://github.com/burymm) <sub>&#64;burymm</sub> | **15** | 60 | <sub>Minsk, Belarus</sub> |
 | 452 | [daniilsergx](https://github.com/DaniilSerga) <sub>&#64;DaniilSerga</sub> | **15** | 56 | <sub>Pinsk, Belarus</sub> |
@@ -1672,10 +1672,10 @@
 | Grodno | 9 | ▏ | #7 <a href="https://github.com/kirich1409">&#64;kirich1409</a> |
 | Hrodna | 4 | ▏ | #10 <a href="https://github.com/t3z4">&#64;t3z4</a> |
 | Vitebsk | 4 | ▏ | #183 <a href="https://github.com/Tvaroh">&#64;Tvaroh</a> |
-| Minsk Belarus | 4 | ▏ | #444 <a href="https://github.com/sanikovich">&#64;sanikovich</a> |
+| Minsk Belarus | 4 | ▏ | #443 <a href="https://github.com/sanikovich">&#64;sanikovich</a> |
 | Беларусь | 3 | ▏ | #15 <a href="https://github.com/valentinaivanova1910">&#64;valentinaivanova1910</a> |
 | Brest Belarus | 3 | ▏ | #24 <a href="https://github.com/Duff89">&#64;Duff89</a> |
-| Belarus Minsk | 3 | ▏ | #420 <a href="https://github.com/zankoav">&#64;zankoav</a> |
+| Belarus Minsk | 3 | ▏ | #419 <a href="https://github.com/zankoav">&#64;zankoav</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

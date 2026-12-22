@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 841</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/tiagofabian"><img src="https://avatars.githubusercontent.com/u/76975965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagofabian"><b>Tiago Alcázar</b></a><br><sub>&#64;tiagofabian</sub></td>
-<td align="right"><b>245</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">35</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -902,9 +902,9 @@
 | 260 | [Alejandra Díaz](https://github.com/diazalejandra) <sub>&#64;diazalejandra</sub> | **75** | 39 | <sub>Santiago, Chile</sub> |
 | 261 | [Andrés Gottlieb](https://github.com/andresgottlieb) <sub>&#64;andresgottlieb</sub> | **75** | 23 | <sub>Santiago, Chile</sub> |
 | 262 | [React Chile](https://github.com/ReactChile) <sub>&#64;ReactChile</sub> | **75** | 2 | <sub>Santiago, Chile</sub> |
-| 263 | [Jesus Urrutia](https://github.com/jesusgoku) <sub>&#64;jesusgoku</sub> | **74** | 169 | <sub>Santiago, Chile</sub> |
-| 264 | [Maria Castro](https://github.com/BlackHarpy) <sub>&#64;BlackHarpy</sub> | **74** | 18 | <sub>Santiago, Chile</sub> |
-| 265 | [Karl](https://github.com/KarlHeitmann) <sub>&#64;KarlHeitmann</sub> | **73** | 185 | <sub>Valparaiso, Chile</sub> |
+| 263 | [Maria Castro](https://github.com/BlackHarpy) <sub>&#64;BlackHarpy</sub> | **74** | 18 | <sub>Santiago, Chile</sub> |
+| 264 | [Karl](https://github.com/KarlHeitmann) <sub>&#64;KarlHeitmann</sub> | **73** | 185 | <sub>Valparaiso, Chile</sub> |
+| 265 | [Jesus Urrutia](https://github.com/jesusgoku) <sub>&#64;jesusgoku</sub> | **73** | 169 | <sub>Santiago, Chile</sub> |
 | 266 | [Juan Duran](https://github.com/JuanDuran85) <sub>&#64;JuanDuran85</sub> | **73** | 112 | <sub>Santiago de Chile, Chile</sub> |
 | 267 | [Suss Buzz](https://github.com/sushant12) <sub>&#64;sushant12</sub> | **73** | 109 | <sub>Chile</sub> |
 | 268 | [Gonzalo Moreno](https://github.com/ronzalo) <sub>&#64;ronzalo</sub> | **73** | 98 | <sub>Santiago, Chile</sub> |
@@ -1214,7 +1214,7 @@
 | 564 | [Ivan Jara Melgarejo](https://github.com/Ivan-Jara-Melgarejo) <sub>&#64;Ivan-Jara-Melgarejo</sub> | **46** | 2 | <sub>Chile</sub> |
 | 565 | [Maximiliano](https://github.com/A6GibKm) <sub>&#64;A6GibKm</sub> | **45** | 179 | <sub>Chile</sub> |
 | 566 | [Néstor Nicolás Campos Rojas](https://github.com/nescampos) <sub>&#64;nescampos</sub> | **45** | 176 | <sub>Chile</sub> |
-| 567 | [Happy7](https://github.com/Happyuky7) <sub>&#64;Happyuky7</sub> | **45** | 161 | <sub>Chile</sub> |
+| 567 | [Happy7](https://github.com/Happyuky7) <sub>&#64;Happyuky7</sub> | **45** | 162 | <sub>Chile</sub> |
 | 568 | [Feer](https://github.com/FxxMorgan) <sub>&#64;FxxMorgan</sub> | **45** | 80 | <sub>Chile</sub> |
 | 569 | [César Osses](https://github.com/CesarOssesC) <sub>&#64;CesarOssesC</sub> | **45** | 70 | <sub>Chile</sub> |
 | 570 | [Nicolas Romero](https://github.com/NicolasRomeroF) <sub>&#64;NicolasRomeroF</sub> | **45** | 40 | <sub>Santiago, Chile.</sub> |

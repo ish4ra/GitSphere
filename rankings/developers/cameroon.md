@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 849</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1034,7 +1034,7 @@
 | 392 | [Idriss Tekeudo](https://github.com/Tekyid237) <sub>&#64;Tekyid237</sub> | **17** | 11 | <sub>Douala, Cameroon</sub> |
 | 393 | [FREDH KHELYAN KAMGAING](https://github.com/FredhKhelyan) <sub>&#64;FredhKhelyan</sub> | **17** | 2 | <sub>Douala Cameroun</sub> |
 | 394 | [Ihimbru Kanyimi](https://github.com/Ihimbru-K) <sub>&#64;Ihimbru-K</sub> | **16** | 130 | <sub>Bamenda, Cameroon</sub> |
-| 395 | [Warano02](https://github.com/Warano02) <sub>&#64;Warano02</sub> | **16** | 126 | <sub>Ngaoundéré, Cameroon</sub> |
+| 395 | [Warano02](https://github.com/Warano02) <sub>&#64;Warano02</sub> | **16** | 125 | <sub>Ngaoundéré, Cameroon</sub> |
 | 396 | [Enow B. Mbi](https://github.com/enowmbi) <sub>&#64;enowmbi</sub> | **16** | 109 | <sub>Cameroon</sub> |
 | 397 | [C&#64;rick Ymele](https://github.com/sudo-001) <sub>&#64;sudo-001</sub> | **16** | 106 | <sub>Yaoundé, Cameroun</sub> |
 | 398 | [LeloKarma](https://github.com/LeloKarma) <sub>&#64;LeloKarma</sub> | **16** | 99 | <sub>Douala, Cameroon</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,047 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 7 of 115 in round 1.
+- **Location discovery:** term 10 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

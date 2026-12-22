@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 684</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,24 +535,24 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/preciousNliwasa"><img src="https://avatars.githubusercontent.com/u/56281167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/preciousNliwasa"><b>Precious Nliwasa</b></a><br><sub>&#64;preciousNliwasa</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">40</td>
-<td><sub>Zomba, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/caspater"><img src="https://avatars.githubusercontent.com/u/36881848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caspater"><b>Kapsata</b></a><br><sub>&#64;caspater</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">15</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Chzmo"><img src="https://avatars.githubusercontent.com/u/56757405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chzmo"><b>Chisomo Moyo</b></a><br><sub>&#64;Chzmo</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">10</td>
 <td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/preciousNliwasa"><img src="https://avatars.githubusercontent.com/u/56281167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/preciousNliwasa"><b>Precious Nliwasa</b></a><br><sub>&#64;preciousNliwasa</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">40</td>
+<td><sub>Zomba, Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -742,7 +742,7 @@
 | 108 | [Takondwa Makawa](https://github.com/MakawaMT) <sub>&#64;MakawaMT</sub> | **30** | 6 | <sub>Lilongwe, Malawi</sub> |
 | 109 | [Moses Msukwa](https://github.com/mozesi) <sub>&#64;mozesi</sub> | **29** | 125 | <sub>Lilongwe</sub> |
 | 110 | [winston mhango](https://github.com/winstonmhango23) <sub>&#64;winstonmhango23</sub> | **29** | 85 | <sub>Malawi</sub> |
-| 111 | [Gracious Nguwo](https://github.com/Gracious265) <sub>&#64;Gracious265</sub> | **29** | 41 | <sub>Blantyre,Malawi</sub> |
+| 111 | [Gracious Nguwo](https://github.com/Gracious265) <sub>&#64;Gracious265</sub> | **29** | 42 | <sub>Blantyre,Malawi</sub> |
 | 112 | [Louis Nyirongo](https://github.com/Loui4) <sub>&#64;Loui4</sub> | **29** | 38 | <sub>Lilongwe, Malawi</sub> |
 | 113 | [Matthews Offen](https://github.com/Javanoo) <sub>&#64;Javanoo</sub> | **29** | 8 | <sub>Lilongwe, Malawi</sub> |
 | 114 | [Lacson Imran](https://github.com/Lacsonii) <sub>&#64;Lacsonii</sub> | **29** | 8 | <sub>Lilongwe, Malawi</sub> |

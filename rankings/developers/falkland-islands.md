@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../falkland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 51</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 18</sub> | <a href="../contributors/falkland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
+| <a href="../falkland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 52</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 19</sub> | <a href="../contributors/falkland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>19</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;16 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FK.json">JSON</a>
 
 </div>
 
@@ -101,48 +101,55 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/C1yLco"><img src="https://avatars.githubusercontent.com/u/363851415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/C1yLco"><b>Adam Crowie</b></a><br><sub>&#64;C1yLco</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Falkland Islands</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/Jansen27"><img src="https://avatars.githubusercontent.com/u/26205069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jansen27"><b>Jansen Reolada</b></a><br><sub>&#64;Jansen27</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Stanley, Falkland Islands</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/MauriOfc"><img src="https://avatars.githubusercontent.com/u/82251599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MauriOfc"><b>Mauricio</b></a><br><sub>&#64;MauriOfc</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Islas Malvinas</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/Austronauticus"><img src="https://avatars.githubusercontent.com/u/194698385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Austronauticus"><b>Austronauticus le Grande</b></a><br><sub>&#64;Austronauticus</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Falkland Islands</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/fskeljo"><img src="https://avatars.githubusercontent.com/u/146250257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fskeljo"><b>Frane Skeljo</b></a><br><sub>&#64;fskeljo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Stanley, Falkland Islands</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/GlowingRain"><img src="https://avatars.githubusercontent.com/u/44713297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GlowingRain"><b>GlowingRain</b></a><br><sub>&#64;GlowingRain</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Falkland Islands</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/Hawkotron"><img src="https://avatars.githubusercontent.com/u/36612248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hawkotron"><b>Hawkotron</b></a><br><sub>&#64;Hawkotron</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Falkland Islands</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/ikaonsen20221003"><img src="https://avatars.githubusercontent.com/u/114928052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikaonsen20221003"><b>ikaonsen20221003</b></a><br><sub>&#64;ikaonsen20221003</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -156,7 +163,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 18 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 19 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

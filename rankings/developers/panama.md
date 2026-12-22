@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 602</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 605</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -844,7 +844,7 @@
 | 210 | [Karolayn Morales](https://github.com/karolaynmc) <sub>&#64;karolaynmc</sub> | **9** | 0 | <sub>Panama</sub> |
 | 211 | [Samuel Villamonte](https://github.com/Samureus) <sub>&#64;Samureus</sub> | **9** | 0 | <sub>Panama</sub> |
 | 212 | [Eugenio Cordoba](https://github.com/ecordoba24) <sub>&#64;ecordoba24</sub> | **8** | 81 | <sub>Panama</sub> |
-| 213 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **8** | 66 | <sub>Panama</sub> |
+| 213 | [Kelvin He Wu](https://github.com/kelvinhe04) <sub>&#64;kelvinhe04</sub> | **8** | 67 | <sub>Panama</sub> |
 | 214 | [Eduardo DdC](https://github.com/ryu-ed) <sub>&#64;ryu-ed</sub> | **8** | 45 | <sub>Panama, Panama city</sub> |
 | 215 | [Victor Gonzalez](https://github.com/victorsdd01) <sub>&#64;victorsdd01</sub> | **8** | 38 | <sub>Panama City, panamá</sub> |
 | 216 | [Carlos Sanchez](https://github.com/Sanchex-22) <sub>&#64;Sanchex-22</sub> | **8** | 37 | <sub>Panama</sub> |

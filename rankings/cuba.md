@@ -171,24 +171,24 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><img src="https://github.com/PushoDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PushoDev/proyecto-inventario"><b>PushoDev/proyecto-inventario</b></a><br><sub>Proyecto de Logística del Negocio (Maquetado)</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/dm"><b>matcom/dm</b></a><br><sub>Notas de conferencias, ejercicios, y exámenes, de las asignaturas Matemática Discreta I y II</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">8</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/kaelthasmanu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaelthasmanu/SquidStats"><b>kaelthasmanu/SquidStats</b></a><br><sub>SquidStats A modern tool for parsing and analyzing Squid logs, providing a user-friendly dashboard to visualize real-ti…</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">11</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">24</td>
-<td><img src="https://github.com/PushoDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PushoDev/proyecto-inventario"><b>PushoDev/proyecto-inventario</b></a><br><sub>Proyecto de Logística del Negocio (Maquetado)</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -734,8 +734,8 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 27 | ████████ | 1.1k | #4 <a href="https://github.com/gia-uh/autogoal">gia-uh/autogoal</a> |
 | Shell | 8 | ██▍ | 313 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
+| TypeScript | 7 | ██▏ | 198 | #22 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
 | JavaScript | 7 | ██▏ | 196 | #28 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
-| TypeScript | 7 | ██▏ | 195 | #24 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
 | No language detected | 6 | █▊ | 427 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
 | Dart | 6 | █▊ | 180 | #25 <a href="https://github.com/todo-devs/todo_v1">todo-devs/todo&#95;v1</a> |
 | C++ | 5 | █▌ | 788 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
@@ -745,7 +745,7 @@
 | HTML | 3 | ▉ | 381 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
 | PHP | 3 | ▉ | 104 | #15 <a href="https://github.com/stdevPavelmc/FAASGS">stdevPavelmc/FAASGS</a> |
 | CSS | 3 | ▉ | 82 | #26 <a href="https://github.com/matcom/moogle">matcom/moogle</a> |
-| TeX | 2 | ▋ | 80 | #22 <a href="https://github.com/matcom/dm">matcom/dm</a> |
+| TeX | 2 | ▋ | 80 | #23 <a href="https://github.com/matcom/dm">matcom/dm</a> |
 | Kotlin | 2 | ▋ | 57 | #31 <a href="https://github.com/orlandev/compose-image-blurhash">orlandev/compose-image-blurhash</a> |
 | C | 2 | ▋ | 41 | #51 <a href="https://github.com/plinkr/Wild9Recomp">plinkr/Wild9Recomp</a> |
 | Arduino | 1 | ▎ | 34 | #39 <a href="https://github.com/pavelmc/arduino-arcs">pavelmc/arduino-arcs</a> |
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 71 of 90 in round 1.
+- **Location discovery:** term 74 of 90 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -955,20 +955,20 @@
 | 119 | [courdier](https://github.com/courdier) <sub>&#64;courdier</sub> | **8** | 8 | 0 | 0 | 0 |
 | 120 | [Creville Loewen](https://github.com/etoilary974-ship-it) <sub>&#64;etoilary974-ship-it</sub> | **8** | 7 | 0 | 0 | 0 |
 | 121 | [Orion-974](https://github.com/Orion-974) <sub>&#64;Orion-974</sub> | **8** | 5 | 0 | 0 | 0 |
-| 122 | [Raphaël BAPTISTE](https://github.com/777-fr) <sub>&#64;777-fr</sub> | **7** | 7 | 0 | 0 | 0 |
-| 123 | [Fabien Cartron](https://github.com/fabienctr) <sub>&#64;fabienctr</sub> | **7** | 6 | 0 | 0 | 0 |
-| 124 | [jerem.re](https://github.com/jerem-point-re) <sub>&#64;jerem-point-re</sub> | **7** | 5 | 1 | 0 | 0 |
-| 125 | [Jeremy Butin](https://github.com/jeremayb) <sub>&#64;jeremayb</sub> | **6** | 5 | 0 | 0 | 0 |
-| 126 | [Loevan](https://github.com/Loevan-root) <sub>&#64;Loevan-root</sub> | **6** | 4 | 0 | 0 | 0 |
-| 127 | [aura360agency](https://github.com/aura360agency) <sub>&#64;aura360agency</sub> | **6** | 3 | 0 | 0 | 0 |
-| 128 | [LESSEGUINCE LAURENT](https://github.com/alliancedes4) <sub>&#64;alliancedes4</sub> | **6** | 0 | 0 | 0 | 6 |
-| 129 | [Stanislas Brodin](https://github.com/sbrodin) <sub>&#64;sbrodin</sub> | **5** | 5 | 0 | 0 | 0 |
-| 130 | [Idriss Bret](https://github.com/IdrissSaid) <sub>&#64;IdrissSaid</sub> | **5** | 4 | 0 | 0 | 1 |
-| 131 | [Laurent FONTAINE](https://github.com/laurentfontaine1967) <sub>&#64;laurentfontaine1967</sub> | **5** | 4 | 0 | 0 | 0 |
-| 132 | [Edern-Olivier](https://github.com/edernolivier) <sub>&#64;edernolivier</sub> | **5** | 3 | 0 | 0 | 0 |
-| 133 | [Jean VIANNAY](https://github.com/Jvia-code) <sub>&#64;Jvia-code</sub> | **5** | 3 | 0 | 0 | 0 |
-| 134 | [Severo BVP](https://github.com/severobvp) <sub>&#64;severobvp</sub> | **5** | 3 | 0 | 0 | 0 |
-| 135 | [JeroCod](https://github.com/JeroCod) <sub>&#64;JeroCod</sub> | **5** | 2 | 0 | 0 | 0 |
+| 122 | [JeroCod](https://github.com/JeroCod) <sub>&#64;JeroCod</sub> | **8** | 4 | 0 | 0 | 0 |
+| 123 | [Raphaël BAPTISTE](https://github.com/777-fr) <sub>&#64;777-fr</sub> | **7** | 7 | 0 | 0 | 0 |
+| 124 | [Fabien Cartron](https://github.com/fabienctr) <sub>&#64;fabienctr</sub> | **7** | 6 | 0 | 0 | 0 |
+| 125 | [jerem.re](https://github.com/jerem-point-re) <sub>&#64;jerem-point-re</sub> | **7** | 5 | 1 | 0 | 0 |
+| 126 | [Jeremy Butin](https://github.com/jeremayb) <sub>&#64;jeremayb</sub> | **6** | 5 | 0 | 0 | 0 |
+| 127 | [Loevan](https://github.com/Loevan-root) <sub>&#64;Loevan-root</sub> | **6** | 4 | 0 | 0 | 0 |
+| 128 | [aura360agency](https://github.com/aura360agency) <sub>&#64;aura360agency</sub> | **6** | 3 | 0 | 0 | 0 |
+| 129 | [LESSEGUINCE LAURENT](https://github.com/alliancedes4) <sub>&#64;alliancedes4</sub> | **6** | 0 | 0 | 0 | 6 |
+| 130 | [Stanislas Brodin](https://github.com/sbrodin) <sub>&#64;sbrodin</sub> | **5** | 5 | 0 | 0 | 0 |
+| 131 | [Idriss Bret](https://github.com/IdrissSaid) <sub>&#64;IdrissSaid</sub> | **5** | 4 | 0 | 0 | 1 |
+| 132 | [Laurent FONTAINE](https://github.com/laurentfontaine1967) <sub>&#64;laurentfontaine1967</sub> | **5** | 4 | 0 | 0 | 0 |
+| 133 | [Edern-Olivier](https://github.com/edernolivier) <sub>&#64;edernolivier</sub> | **5** | 3 | 0 | 0 | 0 |
+| 134 | [Jean VIANNAY](https://github.com/Jvia-code) <sub>&#64;Jvia-code</sub> | **5** | 3 | 0 | 0 | 0 |
+| 135 | [Severo BVP](https://github.com/severobvp) <sub>&#64;severobvp</sub> | **5** | 3 | 0 | 0 | 0 |
 | 136 | [Mickael](https://github.com/Billybob) <sub>&#64;Billybob</sub> | **5** | 0 | 1 | 0 | 2 |
 | 137 | [Antonin CLAUZIER](https://github.com/0x346e3730) <sub>&#64;0x346e3730</sub> | **4** | 3 | 0 | 0 | 0 |
 | 138 | [Alexis FONTAINE](https://github.com/FAlexisDev) <sub>&#64;FAlexisDev</sub> | **4** | 3 | 0 | 0 | 0 |

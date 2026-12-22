@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 610</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 613</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -747,12 +747,12 @@
 | 113 | [xhevo](https://github.com/xhevatibraimi) <sub>&#64;xhevatibraimi</sub> | **27** | 25 | <sub>Skopje(North Macedonia)</sub> |
 | 114 | [Luka Krstikj](https://github.com/lukakrstik) <sub>&#64;lukakrstik</sub> | **27** | 16 | <sub>Skopje Statistical Region, Nort…</sub> |
 | 115 | [Vladimir Conev](https://github.com/vladimirconev) <sub>&#64;vladimirconev</sub> | **27** | 10 | <sub>Skopje Macedonia</sub> |
-| 116 | [bube](https://github.com/aesbube) <sub>&#64;aesbube</sub> | **26** | 28 | <sub>Skopje, North Macedonia</sub> |
-| 117 | [Igor](https://github.com/igeto) <sub>&#64;igeto</sub> | **26** | 26 | <sub>Bitola, Macedonia</sub> |
-| 118 | [Spase Markovski](https://github.com/callmeberzerker) <sub>&#64;callmeberzerker</sub> | **26** | 16 | <sub>Skopje, Macedonia</sub> |
-| 119 | [Tvan Kurt](https://github.com/tvankurt-cloud) <sub>&#64;tvankurt-cloud</sub> | **26** | 14 | <sub>North Macedonia</sub> |
-| 120 | [Darko Kolev](https://github.com/KolevDarko) <sub>&#64;KolevDarko</sub> | **25** | 110 | <sub>Skopje, Macedonia</sub> |
-| 121 | [Bojan Gagaleski](https://github.com/gagal18) <sub>&#64;gagal18</sub> | **25** | 59 | <sub>Struga, Macedonia</sub> |
+| 116 | [Bojan Gagaleski](https://github.com/gagal18) <sub>&#64;gagal18</sub> | **26** | 59 | <sub>Struga, Macedonia</sub> |
+| 117 | [bube](https://github.com/aesbube) <sub>&#64;aesbube</sub> | **26** | 28 | <sub>Skopje, North Macedonia</sub> |
+| 118 | [Igor](https://github.com/igeto) <sub>&#64;igeto</sub> | **26** | 26 | <sub>Bitola, Macedonia</sub> |
+| 119 | [Spase Markovski](https://github.com/callmeberzerker) <sub>&#64;callmeberzerker</sub> | **26** | 16 | <sub>Skopje, Macedonia</sub> |
+| 120 | [Tvan Kurt](https://github.com/tvankurt-cloud) <sub>&#64;tvankurt-cloud</sub> | **26** | 14 | <sub>North Macedonia</sub> |
+| 121 | [Darko Kolev](https://github.com/KolevDarko) <sub>&#64;KolevDarko</sub> | **25** | 110 | <sub>Skopje, Macedonia</sub> |
 | 122 | [Simona Ristovska](https://github.com/simonanomis) <sub>&#64;simonanomis</sub> | **25** | 40 | <sub>Skopje, Macedonia</sub> |
 | 123 | [Martin](https://github.com/martinpetkovski) <sub>&#64;martinpetkovski</sub> | **25** | 12 | <sub>Bitola, Macedonia</sub> |
 | 124 | [Sasho Jadrovski](https://github.com/sasojadrovski) <sub>&#64;sasojadrovski</sub> | **25** | 9 | <sub>Skopje, Macedonia</sub> |

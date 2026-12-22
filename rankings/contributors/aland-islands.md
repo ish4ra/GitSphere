@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>62</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>62</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AX.json">JSON</a>
 
 </div>
 
@@ -81,29 +81,29 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/pheimdah"><img src="https://avatars.githubusercontent.com/u/10982192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pheimdah"><b>Patrik Heimdahl</b></a><br><sub>&#64;pheimdah · 3 followers</sub></td>
-<td align="right"><b>346</b></td>
-<td align="right">346</td>
+<td align="right"><b>347</b></td>
+<td align="right">347</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
+<td><a href="https://github.com/d-Pixie"><img src="https://avatars.githubusercontent.com/u/1247102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d-Pixie"><b>Jonas Schubert Erlandsson</b></a><br><sub>&#64;d-Pixie · 16 followers</sub></td>
+<td align="right"><b>316</b></td>
+<td align="right">275</td>
+<td align="right">32</td>
+<td align="right">7</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><a href="https://github.com/fannielf"><img src="https://avatars.githubusercontent.com/u/180291451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fannielf"><b>Fanni Vesanen</b></a><br><sub>&#64;fannielf · 9 followers</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">188</td>
 <td align="right">36</td>
 <td align="right">17</td>
 <td align="right">32</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><a href="https://github.com/d-Pixie"><img src="https://avatars.githubusercontent.com/u/1247102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d-Pixie"><b>Jonas Schubert Erlandsson</b></a><br><sub>&#64;d-Pixie · 16 followers</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">219</td>
-<td align="right">9</td>
-<td align="right">3</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -116,30 +116,30 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/karusmari"><img src="https://avatars.githubusercontent.com/u/180261400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karusmari"><b>Maris Karu</b></a><br><sub>&#64;karusmari · 9 followers</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">157</td>
-<td align="right">8</td>
-<td align="right">11</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/Dropkickx86"><img src="https://avatars.githubusercontent.com/u/104004889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dropkickx86"><b>Emil Stenström</b></a><br><sub>&#64;Dropkickx86 · 0 followers</sub></td>
-<td align="right"><b>179</b></td>
-<td align="right">165</td>
+<td align="right"><b>180</b></td>
+<td align="right">166</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">12</td>
 <td><a href="https://github.com/rahulwagh"><img src="https://avatars.githubusercontent.com/u/6808425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahulwagh"><b>Rahul Wagh</b></a><br><sub>&#64;rahulwagh · 633 followers</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">128</td>
+<td align="right"><b>180</b></td>
+<td align="right">141</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/karusmari"><img src="https://avatars.githubusercontent.com/u/180261400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karusmari"><b>Maris Karu</b></a><br><sub>&#64;karusmari · 9 followers</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">143</td>
 <td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td align="right">11</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/khalavak"><img src="https://avatars.githubusercontent.com/u/2081902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khalavak"><b>Kim Halavakoski</b></a><br><sub>&#64;khalavak · 3 followers</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">66</td>
+<td align="right"><b>110</b></td>
+<td align="right">60</td>
 <td align="right">47</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -598,10 +598,10 @@
 | 4 | [Samuel Lindblom](https://github.com/rutinerad) <sub>&#64;rutinerad</sub> | **95** | #10 |
 | 5 | [Kjell Hansen](https://github.com/kejpa) <sub>&#64;kejpa</sub> | **74** | #6 |
 | 6 | [Kim Halavakoski](https://github.com/khalavak) <sub>&#64;khalavak</sub> | **47** | #15 |
-| 7 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **36** | #8 |
-| 8 | [Sergei Budaev](https://github.com/srbudaev) <sub>&#64;srbudaev</sub> | **11** | #17 |
-| 9 | [Geraldine Addamo](https://github.com/giAddams) <sub>&#64;giAddams</sub> | **10** | #16 |
-| 10 | [Demonboat](https://github.com/demonboat) <sub>&#64;demonboat</sub> | **10** | #24 |
+| 7 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **36** | #9 |
+| 8 | [Jonas Schubert Erlandsson](https://github.com/d-Pixie) <sub>&#64;d-Pixie</sub> | **32** | #8 |
+| 9 | [Rahul Wagh](https://github.com/rahulwagh) <sub>&#64;rahulwagh</sub> | **12** | #12 |
+| 10 | [Sergei Budaev](https://github.com/srbudaev) <sub>&#64;srbudaev</sub> | **11** | #17 |
 
 </details>
 
@@ -612,14 +612,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Jerry Malmström](https://github.com/JerryMalmstrom) <sub>&#64;JerryMalmstrom</sub> | **86** | #5 |
 | 🥈 | [Thomas Danielsson](https://github.com/DanielssonThomas) <sub>&#64;DanielssonThomas</sub> | **21** | #2 |
-| 🥉 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **17** | #8 |
-| 4 | [Maris Karu](https://github.com/karusmari) <sub>&#64;karusmari</sub> | **11** | #11 |
+| 🥉 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **17** | #9 |
+| 4 | [Maris Karu](https://github.com/karusmari) <sub>&#64;karusmari</sub> | **11** | #13 |
 | 5 | [Mayuree Reunsati](https://github.com/mareerray) <sub>&#64;mareerray</sub> | **7** | #3 |
-| 6 | [Sergei Budaev](https://github.com/srbudaev) <sub>&#64;srbudaev</sub> | **7** | #17 |
-| 7 | [Fatemeh](https://github.com/fatemekh78) <sub>&#64;fatemekh78</sub> | **4** | #14 |
-| 8 | [Geraldine Addamo](https://github.com/giAddams) <sub>&#64;giAddams</sub> | **4** | #16 |
-| 9 | [Jesper Josefsson](https://github.com/jesjos) <sub>&#64;jesjos</sub> | **4** | #43 |
-| 10 | [Jonas Schubert Erlandsson](https://github.com/d-Pixie) <sub>&#64;d-Pixie</sub> | **3** | #9 |
+| 6 | [Jonas Schubert Erlandsson](https://github.com/d-Pixie) <sub>&#64;d-Pixie</sub> | **7** | #8 |
+| 7 | [Sergei Budaev](https://github.com/srbudaev) <sub>&#64;srbudaev</sub> | **7** | #17 |
+| 8 | [Fatemeh](https://github.com/fatemekh78) <sub>&#64;fatemekh78</sub> | **4** | #14 |
+| 9 | [Geraldine Addamo](https://github.com/giAddams) <sub>&#64;giAddams</sub> | **4** | #16 |
+| 10 | [Jesper Josefsson](https://github.com/jesjos) <sub>&#64;jesjos</sub> | **4** | #43 |
 
 </details>
 
@@ -630,14 +630,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Thomas Danielsson](https://github.com/DanielssonThomas) <sub>&#64;DanielssonThomas</sub> | **442** | #2 |
 | 🥈 | [Jerry Malmström](https://github.com/JerryMalmstrom) <sub>&#64;JerryMalmstrom</sub> | **134** | #5 |
-| 🥉 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **32** | #8 |
+| 🥉 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **32** | #9 |
 | 4 | [Kjell Hansen](https://github.com/kejpa) <sub>&#64;kejpa</sub> | **22** | #6 |
 | 5 | [Samuel Lindblom](https://github.com/rutinerad) <sub>&#64;rutinerad</sub> | **6** | #10 |
-| 6 | [Emil Stenström](https://github.com/Dropkickx86) <sub>&#64;Dropkickx86</sub> | **3** | #12 |
-| 7 | [Jonas Schubert Erlandsson](https://github.com/d-Pixie) <sub>&#64;d-Pixie</sub> | **2** | #9 |
+| 6 | [Emil Stenström](https://github.com/Dropkickx86) <sub>&#64;Dropkickx86</sub> | **3** | #11 |
+| 7 | [Jonas Schubert Erlandsson](https://github.com/d-Pixie) <sub>&#64;d-Pixie</sub> | **2** | #8 |
 | 8 | [Kim Halavakoski](https://github.com/khalavak) <sub>&#64;khalavak</sub> | **2** | #15 |
 | 9 | [antoneJansson](https://github.com/antoneJansson) <sub>&#64;antoneJansson</sub> | **2** | #47 |
-| 10 | [Maris Karu](https://github.com/karusmari) <sub>&#64;karusmari</sub> | **1** | #11 |
+| 10 | [Maris Karu](https://github.com/karusmari) <sub>&#64;karusmari</sub> | **1** | #13 |
 
 </details>
 

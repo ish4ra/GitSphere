@@ -782,14 +782,14 @@
 | 148 | [L1V](https://github.com/l1vstudios) <sub>&#64;l1vstudios</sub> | **1** | 7 | <sub>North Korea</sub> |
 | 149 | [PigObsessedGameDev](https://github.com/Pigatronee) <sub>&#64;Pigatronee</sub> | **1** | 7 | <sub>North Korea</sub> |
 | 150 | [Z-one Tian](https://github.com/ZuyuanTian) <sub>&#64;ZuyuanTian</sub> | **1** | 7 | <sub>North Korea</sub> |
-| 151 | [s1encio](https://github.com/s1encio) <sub>&#64;s1encio</sub> | **1** | 6 | <sub>Pyongyang</sub> |
-| 152 | [Ashot](https://github.com/Vocasyan) <sub>&#64;Vocasyan</sub> | **1** | 6 | <sub>North Korea</sub> |
-| 153 | [ff01](https://github.com/f-f-0-1) <sub>&#64;f-f-0-1</sub> | **1** | 5 | <sub>Pyongyang, North Korea</sub> |
-| 154 | [X1r0s](https://github.com/X1r0s) <sub>&#64;X1r0s</sub> | **1** | 5 | <sub>Pyongyang</sub> |
-| 155 | [Akhila](https://github.com/akhilaapspt) <sub>&#64;akhilaapspt</sub> | **1** | 4 | <sub>Pyongyang, North Korea</sub> |
-| 156 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 4 | <sub>North Korea</sub> |
-| 157 | [Christian](https://github.com/chr-asdfgh) <sub>&#64;chr-asdfgh</sub> | **1** | 4 | <sub>North Korea</sub> |
-| 158 | [HuohuoPlaysBSD](https://github.com/HuohuoPlaysOpenBSD) <sub>&#64;HuohuoPlaysOpenBSD</sub> | **1** | 4 | <sub>Pyongyang, North Korea</sub> |
+| 151 | [Ashot](https://github.com/Vocasyan) <sub>&#64;Vocasyan</sub> | **1** | 6 | <sub>North Korea</sub> |
+| 152 | [ff01](https://github.com/f-f-0-1) <sub>&#64;f-f-0-1</sub> | **1** | 5 | <sub>Pyongyang, North Korea</sub> |
+| 153 | [X1r0s](https://github.com/X1r0s) <sub>&#64;X1r0s</sub> | **1** | 5 | <sub>Pyongyang</sub> |
+| 154 | [Akhila](https://github.com/akhilaapspt) <sub>&#64;akhilaapspt</sub> | **1** | 4 | <sub>Pyongyang, North Korea</sub> |
+| 155 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 4 | <sub>North Korea</sub> |
+| 156 | [Christian](https://github.com/chr-asdfgh) <sub>&#64;chr-asdfgh</sub> | **1** | 4 | <sub>North Korea</sub> |
+| 157 | [HuohuoPlaysBSD](https://github.com/HuohuoPlaysOpenBSD) <sub>&#64;HuohuoPlaysOpenBSD</sub> | **1** | 4 | <sub>Pyongyang, North Korea</sub> |
+| 158 | [s1encio](https://github.com/s1encio) <sub>&#64;s1encio</sub> | **1** | 4 | <sub>Pyongyang</sub> |
 | 159 | [toastminer](https://github.com/toastminer) <sub>&#64;toastminer</sub> | **1** | 4 | <sub>Pyongyang General Hospital, 2QH…</sub> |
 | 160 | [Adorsa08](https://github.com/adorsa-png) <sub>&#64;adorsa-png</sub> | **1** | 3 | <sub>North Korea</sub> |
 | 161 | [Chotipat&#95;Srisawangpanyakul](https://github.com/chotipats2092002) <sub>&#64;chotipats2092002</sub> | **1** | 3 | <sub>North Korea</sub> |

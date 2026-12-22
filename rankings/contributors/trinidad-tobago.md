@@ -260,21 +260,21 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/andreasrosdalw"><img src="https://avatars.githubusercontent.com/u/41650711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreasrosdalw"><b>Andreas Røsdal</b></a><br><sub>&#64;andreasrosdalw · 40 followers</sub></td>
+<td align="right"><b>298</b></td>
+<td align="right">138</td>
+<td align="right">150</td>
+<td align="right">2</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/srix"><img src="https://avatars.githubusercontent.com/u/5801636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srix"><b>Srix</b></a><br><sub>&#64;srix · 21 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">264</td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/andreasrosdalw"><img src="https://avatars.githubusercontent.com/u/41650711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreasrosdalw"><b>Andreas Røsdal</b></a><br><sub>&#64;andreasrosdalw · 40 followers</sub></td>
-<td align="right"><b>296</b></td>
-<td align="right">134</td>
-<td align="right">151</td>
-<td align="right">2</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -1180,7 +1180,7 @@
 | 🥇 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **2,410** | #1 |
 | 🥈 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **618** | #5 |
 | 🥉 | [Osei Fortune](https://github.com/triniwiz) <sub>&#64;triniwiz</sub> | **588** | #2 |
-| 4 | [Andreas Røsdal](https://github.com/andreasrosdalw) <sub>&#64;andreasrosdalw</sub> | **151** | #28 |
+| 4 | [Andreas Røsdal](https://github.com/andreasrosdalw) <sub>&#64;andreasrosdalw</sub> | **150** | #27 |
 | 5 | [Moses](https://github.com/MosesXD) <sub>&#64;MosesXD</sub> | **111** | #18 |
 | 6 | [Somi](https://github.com/Somi-Project) <sub>&#64;Somi-Project</sub> | **90** | #22 |
 | 7 | [Anthony A.S Baptiste](https://github.com/AnthonyASBaptiste) <sub>&#64;AnthonyASBaptiste</sub> | **85** | #20 |

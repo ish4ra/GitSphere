@@ -6,9 +6,9 @@
 "terms": {"count":149,"fingerprint":"149:4575e20"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Greece","kind":"users","queue":[{"metric":[2,2],"created":["2017-04-27T13:29:25Z","2022-02-08T20:14:07Z"],"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-27T13:29:24Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:58:49.321Z","stats":{"splits":37,"leaves":35,"pages":221}},
+"active": {"term":"Greece","kind":"users","queue":[{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-27T13:29:24Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:58:49.321Z","stats":{"splits":37,"leaves":36,"pages":227}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":258,"pages":221,"accounts":9753},
+"stats": {"requests":264,"pages":227,"accounts":10032},
 "updatedAt": "2026-11-23T02:58:49.321Z"
 }

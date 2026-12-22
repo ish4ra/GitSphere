@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/cappadona"><img src="https://avatars.githubusercontent.com/u/409842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cappadona"><b>Nick Cappadona</b></a><br><sub>&#64;cappadona</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">29</td>
-<td><sub>Jersey</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/nunnsy"><img src="https://avatars.githubusercontent.com/u/762488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nunnsy"><b>Daniel Nunns</b></a><br><sub>&#64;nunnsy</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">30</td>
 <td><sub>Jersey, Channel Islands</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/cappadona"><img src="https://avatars.githubusercontent.com/u/409842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cappadona"><b>Nick Cappadona</b></a><br><sub>&#64;cappadona</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">29</td>
+<td><sub>Jersey</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

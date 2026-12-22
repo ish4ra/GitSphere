@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 677</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 680</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/maadeval"><img src="https://avatars.githubusercontent.com/u/55862658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maadeval"><b>Mateo Álvarez</b></a><br><sub>&#64;maadeval</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">93</td>
-<td><sub>Uruguay</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/emiliano-go"><img src="https://avatars.githubusercontent.com/u/104856039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emiliano-go"><b>Emiliano G.O.</b></a><br><sub>&#64;emiliano-go</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">66</td>
 <td><sub>Montevideo, Uruguay</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/maadeval"><img src="https://avatars.githubusercontent.com/u/55862658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maadeval"><b>Mateo Álvarez</b></a><br><sub>&#64;maadeval</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">93</td>
+<td><sub>Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -773,9 +773,9 @@
 | 139 | [Andy Boedo](https://github.com/aboedo) <sub>&#64;aboedo</sub> | **52** | 14 | <sub>Uruguay</sub> |
 | 140 | [Joaquin Beceiro](https://github.com/JoaquinBeceiro) <sub>&#64;JoaquinBeceiro</sub> | **51** | 34 | <sub>Montevideo, Uruguay</sub> |
 | 141 | [Diego Ernst](https://github.com/dernster) <sub>&#64;dernster</sub> | **51** | 29 | <sub>Uruguay</sub> |
-| 142 | [Martín Fernández](https://github.com/bilby91) <sub>&#64;bilby91</sub> | **50** | 95 | <sub>Montevideo, Uruguay</sub> |
-| 143 | [Francisco Kurucz](https://github.com/JuanFKurucz) <sub>&#64;JuanFKurucz</sub> | **50** | 73 | <sub>Uruguay</sub> |
-| 144 | [Eugenia Pais](https://github.com/EugeniaPais) <sub>&#64;EugeniaPais</sub> | **50** | 22 | <sub>Uruguay</sub> |
+| 142 | [Francisco Kurucz](https://github.com/JuanFKurucz) <sub>&#64;JuanFKurucz</sub> | **50** | 73 | <sub>Uruguay</sub> |
+| 143 | [Eugenia Pais](https://github.com/EugeniaPais) <sub>&#64;EugeniaPais</sub> | **50** | 22 | <sub>Uruguay</sub> |
+| 144 | [Martín Fernández](https://github.com/bilby91) <sub>&#64;bilby91</sub> | **49** | 95 | <sub>Montevideo, Uruguay</sub> |
 | 145 | [Agu Rodríguez](https://github.com/agurod42) <sub>&#64;agurod42</sub> | **49** | 46 | <sub>Montevideo, Uruguay, Earth</sub> |
 | 146 | [Federico Brubacher](https://github.com/fbrubacher) <sub>&#64;fbrubacher</sub> | **49** | 39 | <sub>Montevideo, Uruguay</sub> |
 | 147 | [Nicolás Schmidt](https://github.com/Nicolas-Schmidt) <sub>&#64;Nicolas-Schmidt</sub> | **49** | 23 | <sub>Montevideo, Uruguay</sub> |

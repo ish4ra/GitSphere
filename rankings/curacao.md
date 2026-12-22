@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;944 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;945 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/JObersi10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JObersi10/apple-music-tv"><b>JObersi10/apple-music-tv</b></a><br><sub>Native, open-source Apple Music client for Android TV, Google TV &amp; Fire TV (NVIDIA Shield, Chromecast, Fire TV Stick) —…</sub></td>
-<td align="right"><b>52</b></td>
+<td align="right"><b>53</b></td>
 <td align="right">11</td>
 <td>Kotlin</td>
 </tr>
@@ -739,7 +739,7 @@
 | PHP | 8 | ███▌ | 14 | #17 <a href="https://github.com/DevataDev/DRMUY-2.0">DevataDev/DRMUY-2.0</a> |
 | Pascal | 6 | ██▋ | 21 | #18 <a href="https://github.com/dwarfland/Browse500">dwarfland/Browse500</a> |
 | C# | 4 | █▊ | 11 | #16 <a href="https://github.com/rust-app-io/plugin">rust-app-io/plugin</a> |
-| Kotlin | 3 | █▍ | 67 | #6 <a href="https://github.com/JObersi10/apple-music-tv">JObersi10/apple-music-tv</a> |
+| Kotlin | 3 | █▍ | 68 | #6 <a href="https://github.com/JObersi10/apple-music-tv">JObersi10/apple-music-tv</a> |
 | Swift | 2 | ▉ | 123 | #2 <a href="https://github.com/spreadpaper/SpreadPaper">spreadpaper/SpreadPaper</a> |
 | CSS | 2 | ▉ | 4 | #36 <a href="https://github.com/weyert/gatsby-dokku">weyert/gatsby-dokku</a> |
 | Solidity | 2 | ▉ | 3 | #39 <a href="https://github.com/EcoLabsHQ/Ecosystem-Accounts">EcoLabsHQ/Ecosystem-Accounts</a> |

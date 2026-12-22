@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 508</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -905,42 +905,42 @@
 | 263 | [Amoy N.](https://github.com/moyanich) <sub>&#64;moyanich</sub> | **5** | 53 | <sub>Jamaica</sub> |
 | 264 | [Future Edge Pro](https://github.com/jesseframework) <sub>&#64;jesseframework</sub> | **5** | 46 | <sub>Kingston Jamaica</sub> |
 | 265 | [Lamar Shaw](https://github.com/Lamar4546) <sub>&#64;Lamar4546</sub> | **5** | 43 | <sub>Jamaica</sub> |
-| 266 | [Shamar Malcolm](https://github.com/marko-a87) <sub>&#64;marko-a87</sub> | **5** | 39 | <sub>Montego Bay, Jamaica</sub> |
-| 267 | [Raheem McDonald](https://github.com/rxheem) <sub>&#64;rxheem</sub> | **5** | 39 | <sub>Kingston, Jamaica</sub> |
-| 268 | [V](https://github.com/ceodevforce) <sub>&#64;ceodevforce</sub> | **5** | 38 | <sub>Jamaica</sub> |
-| 269 | [Armani Brown](https://github.com/ChromeMatic) <sub>&#64;ChromeMatic</sub> | **5** | 33 | <sub>Jamaica</sub> |
-| 270 | [CabTheProgrammer](https://github.com/CabTheProgrammer) <sub>&#64;CabTheProgrammer</sub> | **5** | 27 | <sub>Jamaica</sub> |
-| 271 | [Tristan Thompson](https://github.com/Tristan-Thompson876) <sub>&#64;Tristan-Thompson876</sub> | **5** | 25 | <sub>Kingston Jamaica</sub> |
-| 272 | [Jordan James](https://github.com/JordanJamesJA) <sub>&#64;JordanJamesJA</sub> | **5** | 18 | <sub>Kingston, Jamaica</sub> |
-| 273 | [Marc-Anthony Latty](https://github.com/AnthonyLatty) <sub>&#64;AnthonyLatty</sub> | **5** | 17 | <sub>Jamaica</sub> |
-| 274 | [Tyrien Gilpin](https://github.com/Th3Wol7) <sub>&#64;Th3Wol7</sub> | **5** | 17 | <sub>Jamaica</sub> |
-| 275 | [Jonathan Scott](https://github.com/lionely) <sub>&#64;lionely</sub> | **5** | 16 | <sub>Kingston,Jamaica.</sub> |
-| 276 | [Milton Edwards](https://github.com/milly-code) <sub>&#64;milly-code</sub> | **5** | 15 | <sub>Kingston, Jamaica</sub> |
-| 277 | [Clifton Lee](https://github.com/Clifton-Lee) <sub>&#64;Clifton-Lee</sub> | **5** | 12 | <sub>Kingston, Jamaica</sub> |
-| 278 | [Julian Josephs](https://github.com/jjosephs) <sub>&#64;jjosephs</sub> | **5** | 12 | <sub>Jamaica</sub> |
-| 279 | [Soleil Walker](https://github.com/sunnysoleil) <sub>&#64;sunnysoleil</sub> | **5** | 10 | <sub>Kingston, Jamaica</sub> |
-| 280 | [Shane4368](https://github.com/Shane4368) <sub>&#64;Shane4368</sub> | **5** | 9 | <sub>St. Catherine, Jamaica</sub> |
-| 281 | [Tremaine Buchanan](https://github.com/tbuchanan-vti) <sub>&#64;tbuchanan-vti</sub> | **5** | 9 | <sub>Jamaica</sub> |
-| 282 | [Duran Brooks](https://github.com/Noctis101) <sub>&#64;Noctis101</sub> | **5** | 8 | <sub>Kingston, Jamaica</sub> |
-| 283 | [Pokey8680](https://github.com/Pokey8680) <sub>&#64;Pokey8680</sub> | **5** | 8 | <sub>Jamaica</sub> |
-| 284 | [Aldon Palmer](https://github.com/aldon-cmd) <sub>&#64;aldon-cmd</sub> | **5** | 7 | <sub>Jamaica</sub> |
-| 285 | [Andrew Gray](https://github.com/Natreve) <sub>&#64;Natreve</sub> | **5** | 7 | <sub>Kingston, Jamaica</sub> |
-| 286 | [John Gordon](https://github.com/vybezi) <sub>&#64;vybezi</sub> | **5** | 7 | <sub>Jamaica</sub> |
-| 287 | [Omar Samuels](https://github.com/odsamuels) <sub>&#64;odsamuels</sub> | **5** | 6 | <sub>Jamaica</sub> |
-| 288 | [Orane Edwards](https://github.com/oraneedwards) <sub>&#64;oraneedwards</sub> | **5** | 6 | <sub>Jamaica</sub> |
-| 289 | [Jovane Smith](https://github.com/chippy1kid) <sub>&#64;chippy1kid</sub> | **5** | 5 | <sub>Westmoreland, Jamaica</sub> |
-| 290 | [Gilly](https://github.com/Kurpp) <sub>&#64;Kurpp</sub> | **5** | 5 | <sub>Jamaica</sub> |
-| 291 | [Jonathan Bryce](https://github.com/brycemacchaveli) <sub>&#64;brycemacchaveli</sub> | **5** | 4 | <sub>Kingston, Jamaica</sub> |
-| 292 | [EduFocal](https://github.com/gordonswaby) <sub>&#64;gordonswaby</sub> | **5** | 4 | <sub>Kingston, Jamaica</sub> |
-| 293 | [Michael Pearson](https://github.com/Michael-117) <sub>&#64;Michael-117</sub> | **5** | 4 | <sub>Jamaica</sub> |
-| 294 | [Brittany Lee Stewart](https://github.com/brittanybstewart) <sub>&#64;brittanybstewart</sub> | **5** | 3 | <sub>Jamaica</sub> |
-| 295 | [dabwsnow](https://github.com/dabwsnow) <sub>&#64;dabwsnow</sub> | **5** | 2 | <sub>Jamaica</sub> |
-| 296 | [Konstantin](https://github.com/makusudi) <sub>&#64;makusudi</sub> | **5** | 2 | <sub>Jamaica</sub> |
-| 297 | [Hal Thompson](https://github.com/hbtjm) <sub>&#64;hbtjm</sub> | **5** | 1 | <sub>Jamaica</sub> |
-| 298 | [Mathew Layne](https://github.com/Mathew-Layne) <sub>&#64;Mathew-Layne</sub> | **5** | 1 | <sub>Kinston, Jamaica</sub> |
-| 299 | [PatrizioTheDev](https://github.com/Patrizio-programs) <sub>&#64;Patrizio-programs</sub> | **4** | 92 | <sub>Jamaica</sub> |
-| 300 | [Desmond Bennett](https://github.com/desbenn) <sub>&#64;desbenn</sub> | **4** | 75 | <sub>Jamaica</sub> |
-| 301 | [Carridice](https://github.com/carridice123) <sub>&#64;carridice123</sub> | **4** | 41 | <sub>Jamaica</sub> |
+| 266 | [Carridice](https://github.com/carridice123) <sub>&#64;carridice123</sub> | **5** | 41 | <sub>Jamaica</sub> |
+| 267 | [Shamar Malcolm](https://github.com/marko-a87) <sub>&#64;marko-a87</sub> | **5** | 39 | <sub>Montego Bay, Jamaica</sub> |
+| 268 | [Raheem McDonald](https://github.com/rxheem) <sub>&#64;rxheem</sub> | **5** | 39 | <sub>Kingston, Jamaica</sub> |
+| 269 | [V](https://github.com/ceodevforce) <sub>&#64;ceodevforce</sub> | **5** | 38 | <sub>Jamaica</sub> |
+| 270 | [Armani Brown](https://github.com/ChromeMatic) <sub>&#64;ChromeMatic</sub> | **5** | 33 | <sub>Jamaica</sub> |
+| 271 | [CabTheProgrammer](https://github.com/CabTheProgrammer) <sub>&#64;CabTheProgrammer</sub> | **5** | 27 | <sub>Jamaica</sub> |
+| 272 | [Tristan Thompson](https://github.com/Tristan-Thompson876) <sub>&#64;Tristan-Thompson876</sub> | **5** | 25 | <sub>Kingston Jamaica</sub> |
+| 273 | [Jordan James](https://github.com/JordanJamesJA) <sub>&#64;JordanJamesJA</sub> | **5** | 18 | <sub>Kingston, Jamaica</sub> |
+| 274 | [Marc-Anthony Latty](https://github.com/AnthonyLatty) <sub>&#64;AnthonyLatty</sub> | **5** | 17 | <sub>Jamaica</sub> |
+| 275 | [Tyrien Gilpin](https://github.com/Th3Wol7) <sub>&#64;Th3Wol7</sub> | **5** | 17 | <sub>Jamaica</sub> |
+| 276 | [Jonathan Scott](https://github.com/lionely) <sub>&#64;lionely</sub> | **5** | 16 | <sub>Kingston,Jamaica.</sub> |
+| 277 | [Milton Edwards](https://github.com/milly-code) <sub>&#64;milly-code</sub> | **5** | 15 | <sub>Kingston, Jamaica</sub> |
+| 278 | [Clifton Lee](https://github.com/Clifton-Lee) <sub>&#64;Clifton-Lee</sub> | **5** | 12 | <sub>Kingston, Jamaica</sub> |
+| 279 | [Julian Josephs](https://github.com/jjosephs) <sub>&#64;jjosephs</sub> | **5** | 12 | <sub>Jamaica</sub> |
+| 280 | [Soleil Walker](https://github.com/sunnysoleil) <sub>&#64;sunnysoleil</sub> | **5** | 10 | <sub>Kingston, Jamaica</sub> |
+| 281 | [Shane4368](https://github.com/Shane4368) <sub>&#64;Shane4368</sub> | **5** | 9 | <sub>St. Catherine, Jamaica</sub> |
+| 282 | [Tremaine Buchanan](https://github.com/tbuchanan-vti) <sub>&#64;tbuchanan-vti</sub> | **5** | 9 | <sub>Jamaica</sub> |
+| 283 | [Duran Brooks](https://github.com/Noctis101) <sub>&#64;Noctis101</sub> | **5** | 8 | <sub>Kingston, Jamaica</sub> |
+| 284 | [Pokey8680](https://github.com/Pokey8680) <sub>&#64;Pokey8680</sub> | **5** | 8 | <sub>Jamaica</sub> |
+| 285 | [Aldon Palmer](https://github.com/aldon-cmd) <sub>&#64;aldon-cmd</sub> | **5** | 7 | <sub>Jamaica</sub> |
+| 286 | [Andrew Gray](https://github.com/Natreve) <sub>&#64;Natreve</sub> | **5** | 7 | <sub>Kingston, Jamaica</sub> |
+| 287 | [John Gordon](https://github.com/vybezi) <sub>&#64;vybezi</sub> | **5** | 7 | <sub>Jamaica</sub> |
+| 288 | [Omar Samuels](https://github.com/odsamuels) <sub>&#64;odsamuels</sub> | **5** | 6 | <sub>Jamaica</sub> |
+| 289 | [Orane Edwards](https://github.com/oraneedwards) <sub>&#64;oraneedwards</sub> | **5** | 6 | <sub>Jamaica</sub> |
+| 290 | [Jovane Smith](https://github.com/chippy1kid) <sub>&#64;chippy1kid</sub> | **5** | 5 | <sub>Westmoreland, Jamaica</sub> |
+| 291 | [Gilly](https://github.com/Kurpp) <sub>&#64;Kurpp</sub> | **5** | 5 | <sub>Jamaica</sub> |
+| 292 | [Jonathan Bryce](https://github.com/brycemacchaveli) <sub>&#64;brycemacchaveli</sub> | **5** | 4 | <sub>Kingston, Jamaica</sub> |
+| 293 | [EduFocal](https://github.com/gordonswaby) <sub>&#64;gordonswaby</sub> | **5** | 4 | <sub>Kingston, Jamaica</sub> |
+| 294 | [Michael Pearson](https://github.com/Michael-117) <sub>&#64;Michael-117</sub> | **5** | 4 | <sub>Jamaica</sub> |
+| 295 | [Brittany Lee Stewart](https://github.com/brittanybstewart) <sub>&#64;brittanybstewart</sub> | **5** | 3 | <sub>Jamaica</sub> |
+| 296 | [dabwsnow](https://github.com/dabwsnow) <sub>&#64;dabwsnow</sub> | **5** | 2 | <sub>Jamaica</sub> |
+| 297 | [Konstantin](https://github.com/makusudi) <sub>&#64;makusudi</sub> | **5** | 2 | <sub>Jamaica</sub> |
+| 298 | [Hal Thompson](https://github.com/hbtjm) <sub>&#64;hbtjm</sub> | **5** | 1 | <sub>Jamaica</sub> |
+| 299 | [Mathew Layne](https://github.com/Mathew-Layne) <sub>&#64;Mathew-Layne</sub> | **5** | 1 | <sub>Kinston, Jamaica</sub> |
+| 300 | [PatrizioTheDev](https://github.com/Patrizio-programs) <sub>&#64;Patrizio-programs</sub> | **4** | 92 | <sub>Jamaica</sub> |
+| 301 | [Desmond Bennett](https://github.com/desbenn) <sub>&#64;desbenn</sub> | **4** | 75 | <sub>Jamaica</sub> |
 | 302 | [Matthew Wallace](https://github.com/matthewowallace) <sub>&#64;matthewowallace</sub> | **4** | 40 | <sub>Jamaica</sub> |
 | 303 | [Roshae](https://github.com/shaecodes) <sub>&#64;shaecodes</sub> | **4** | 38 | <sub>Jamaica</sub> |
 | 304 | [Sharlmagne Henry](https://github.com/Sharlmagne) <sub>&#64;Sharlmagne</sub> | **4** | 32 | <sub>Kingston Jamaica</sub> |
@@ -1671,7 +1671,7 @@
 | Montego Bay | 13 | ▌ | #28 <a href="https://github.com/rbramwell">&#64;rbramwell</a> |
 | Portmore | 8 | ▎ | #30 <a href="https://github.com/Tajcore">&#64;Tajcore</a> |
 | Mandeville | 5 | ▏ | #176 <a href="https://github.com/darrylnoakes">&#64;darrylnoakes</a> |
-| St. Catherine | 5 | ▏ | #280 <a href="https://github.com/Shane4368">&#64;Shane4368</a> |
+| St. Catherine | 5 | ▏ | #281 <a href="https://github.com/Shane4368">&#64;Shane4368</a> |
 | Alps | 4 | ▏ | #6 <a href="https://github.com/profConradi">&#64;profConradi</a> |
 | Ocho Rios | 3 | ▏ | #105 <a href="https://github.com/Teino1978-Corp">&#64;Teino1978-Corp</a> |
 | Kinston | 3 | ▏ | #149 <a href="https://github.com/akinyele">&#64;akinyele</a> |

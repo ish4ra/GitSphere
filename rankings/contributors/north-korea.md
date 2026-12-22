@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>211</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>211</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>22 Dec 2025</b> to <b>22 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mdlsvensson"><img src="https://avatars.githubusercontent.com/u/38759823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdlsvensson"><b>Lurben Flurbenstein</b></a><br><sub>&#64;mdlsvensson · 3 followers</sub></td>
-<td align="right"><b>3,510</b></td>
-<td align="right">2,594</td>
-<td align="right">911</td>
+<td align="right"><b>4,878</b></td>
+<td align="right">3,933</td>
+<td align="right">940</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/s1encio"><img src="https://avatars.githubusercontent.com/u/338178867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s1encio"><b>s1encio</b></a><br><sub>&#64;s1encio · 1 followers</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">288</td>
+<td align="right"><b>289</b></td>
+<td align="right">284</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -395,18 +395,18 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/RedsGits"><img src="https://avatars.githubusercontent.com/u/125367329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedsGits"><b>RedsGits</b></a><br><sub>&#64;RedsGits · 1 followers</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">49</td>
+<td><a href="https://github.com/a-s-h-e-d"><img src="https://avatars.githubusercontent.com/u/298500253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-s-h-e-d"><b>a-s-h-e-d</b></a><br><sub>&#64;a-s-h-e-d · 0 followers</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">44</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/a-s-h-e-d"><img src="https://avatars.githubusercontent.com/u/298500253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-s-h-e-d"><b>a-s-h-e-d</b></a><br><sub>&#64;a-s-h-e-d · 0 followers</sub></td>
+<td><a href="https://github.com/RedsGits"><img src="https://avatars.githubusercontent.com/u/125367329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedsGits"><b>RedsGits</b></a><br><sub>&#64;RedsGits · 1 followers</sub></td>
 <td align="right"><b>50</b></td>
-<td align="right">42</td>
+<td align="right">49</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1055,7 +1055,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Lurben Flurbenstein](https://github.com/mdlsvensson) <sub>&#64;mdlsvensson</sub> | **911** | #1 |
+| 🥇 | [Lurben Flurbenstein](https://github.com/mdlsvensson) <sub>&#64;mdlsvensson</sub> | **940** | #1 |
 | 🥈 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **80** | #9 |
 | 🥉 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **68** | #14 |
 | 4 | [ShrimpScript](https://github.com/ShrimpScript) <sub>&#64;ShrimpScript</sub> | **61** | #10 |

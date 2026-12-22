@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 90</sub> | <a href="../contributors/dominica.md">🔥<br><sub>Contributors</sub><br><sub>🟢 36</sub></a> |
+| <a href="../dominica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 91</sub> | <a href="../contributors/dominica.md">🔥<br><sub>Contributors</sub><br><sub>🟢 36</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>90</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;89 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>91</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;89 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;22&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DM.json">JSON</a>
 
 </div>
 
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/Ph03nix-T3ars"><img src="https://avatars.githubusercontent.com/u/229400868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ph03nix-T3ars"><b>Ph03nix-T3ars (Ph03nix-T3ars)</b></a><br><sub>&#64;Ph03nix-T3ars</sub></td>
 <td align="right"><b>0</b></td>
-<td align="right">159</td>
+<td align="right">164</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
@@ -535,118 +535,125 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/faberacoy"><img src="https://avatars.githubusercontent.com/u/225412296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faberacoy"><b>Fabiano Rodrigues</b></a><br><sub>&#64;faberacoy</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Dominica Republic</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/feleshajack"><img src="https://avatars.githubusercontent.com/u/140465168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/feleshajack"><b>Felesha Jack</b></a><br><sub>&#64;feleshajack</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/GarinC"><img src="https://avatars.githubusercontent.com/u/79340896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GarinC"><b>Garin I Charles</b></a><br><sub>&#64;GarinC</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Commonwealth of Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/gpatrick412"><img src="https://avatars.githubusercontent.com/u/48371438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gpatrick412"><b>Patrick George</b></a><br><sub>&#64;gpatrick412</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Roseau, Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/hack970"><img src="https://avatars.githubusercontent.com/u/4590549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hack970"><b>hack970</b></a><br><sub>&#64;hack970</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/icbit"><img src="https://avatars.githubusercontent.com/u/2082311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icbit"><b>OrderBook.net</b></a><br><sub>&#64;icbit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/idkconsole"><img src="https://avatars.githubusercontent.com/u/272458055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idkconsole"><b>جیمز چارلی</b></a><br><sub>&#64;idkconsole</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/jules-attain"><img src="https://avatars.githubusercontent.com/u/328894328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jules-attain"><b>jules-attain</b></a><br><sub>&#64;jules-attain</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/kbcgroupsn22-byte"><img src="https://avatars.githubusercontent.com/u/248798587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kbcgroupsn22-byte"><b>Kebe libasse</b></a><br><sub>&#64;kbcgroupsn22-byte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>1255 rue saint Dominique</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/lennyjv"><img src="https://avatars.githubusercontent.com/u/12632615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lennyjv"><b>lennyjv</b></a><br><sub>&#64;lennyjv</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Santo Domingo (República Dominica)</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/lynn-lynn2020"><img src="https://avatars.githubusercontent.com/u/215431269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynn-lynn2020"><b>LYNN REGISTE</b></a><br><sub>&#64;lynn-lynn2020</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Miiw9790"><img src="https://avatars.githubusercontent.com/u/128283163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miiw9790"><b>Jess Turner</b></a><br><sub>&#64;Miiw9790</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>665 ,Jeffrey Station ,South Arnette ,Montana ,D…</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/Nell0732yCraigie"><img src="https://avatars.githubusercontent.com/u/142331978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nell0732yCraigie"><b>Michael Lee</b></a><br><sub>&#64;Nell0732yCraigie</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>778 Mendoza Hollow Lake Dominique / MI 09792</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/SirRealKid"><img src="https://avatars.githubusercontent.com/u/15475181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SirRealKid"><b>Sanjay Dominique</b></a><br><sub>&#64;SirRealKid</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Roseau, Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/SomeFlyChick"><img src="https://avatars.githubusercontent.com/u/19828021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SomeFlyChick"><b>SomeFlyChick</b></a><br><sub>&#64;SomeFlyChick</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Roseau, Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/thostukelazolas"><img src="https://avatars.githubusercontent.com/u/246015300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thostukelazolas"><b>Pearl Smith</b></a><br><sub>&#64;thostukelazolas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Wilson, Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/x0n3y"><img src="https://avatars.githubusercontent.com/u/247052807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x0n3y"><b>Ewing Cruz</b></a><br><sub>&#64;x0n3y</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Dominica Republic</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/zekeriyacalisir38-code"><img src="https://avatars.githubusercontent.com/u/351568670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zekeriyacalisir38-code"><b>Uney Lim</b></a><br><sub>&#64;zekeriyacalisir38-code</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -663,7 +670,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Roseau | 8 | ████████ | #16 <a href="https://github.com/jozreel">&#64;jozreel</a> |
-| Dominica Republic | 6 | ██████ | #1 <a href="https://github.com/josuejs23">&#64;josuejs23</a> |
+| Dominica Republic | 7 | ███████ | #1 <a href="https://github.com/josuejs23">&#64;josuejs23</a> |
 | Commonwealth of Dominica | 5 | █████ | #11 <a href="https://github.com/daedwards767">&#64;daedwards767</a> |
 | Republica Dominica | 5 | █████ | #12 <a href="https://github.com/PabloAlmonte">&#64;PabloAlmonte</a> |
 | Santo Domingo | 3 | ███ | #32 <a href="https://github.com/JeremyEB">&#64;JeremyEB</a> |
@@ -677,7 +684,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 90 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 91 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 08 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
