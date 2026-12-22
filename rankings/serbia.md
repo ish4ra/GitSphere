@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 728</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 732</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/shortlink-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shortlink-org/shortlink"><b>shortlink-org/shortlink</b></a><br><sub>Shortlink service (Microservice example) ⭐️ Star the repo if you like it!</sub></td>
-<td align="right"><b>767</b></td>
+<td align="right"><b>766</b></td>
 <td align="right">35</td>
 <td>TypeScript</td>
 </tr>
@@ -445,8 +445,8 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ognjengt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ognjengt/founder-skills"><b>ognjengt/founder-skills</b></a><br><sub>Claude skills for founders</sub></td>
-<td align="right"><b>734</b></td>
-<td align="right">107</td>
+<td align="right"><b>737</b></td>
+<td align="right">109</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/kornrunner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kornrunner/php-blurhash"><b>kornrunner/php-blurhash</b></a><br><sub>Pure PHP implementation of Blurhash (https://github.com/woltapp/blurhash)</sub></td>
-<td align="right"><b>712</b></td>
+<td align="right"><b>713</b></td>
 <td align="right">19</td>
 <td>PHP</td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/stojanovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stojanovic/scottyjs"><b>stojanovic/scottyjs</b></a> <sub>archived</sub><br><sub>Deploy static websites and single page apps to AWS S3 and CloudFront with a single command</sub></td>
-<td align="right"><b>703</b></td>
+<td align="right"><b>702</b></td>
 <td align="right">33</td>
 <td>JavaScript</td>
 </tr>

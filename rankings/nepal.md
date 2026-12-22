@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/ghimiresunil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing"><b>ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing</b></a><br><sub>LLM-PowerHouse: Unleash LLMs&#39; potential through curated tutorials, best practices, and ready-to-use code for custom tra…</sub></td>
 <td align="right"><b>734</b></td>
-<td align="right">126</td>
+<td align="right">125</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

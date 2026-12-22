@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 753</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 761</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -360,24 +360,24 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/Edouard144.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edouard144/StayAwake"><b>Edouard144/StayAwake</b></a><br><sub>This helps to always ping your site, mainly helping the free teer hosted sites not to sleep.</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/Open-Source-Kigali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Open-Source-Kigali/osk-backend"><b>Open-Source-Kigali/osk-backend</b></a><br><sub>Backend for the official website of Open Source Kigali</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">102</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/API-Imperfect.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/API-Imperfect/authors-haven-api-live"><b>API-Imperfect/authors-haven-api-live</b></a><br><sub>“A Detailed API built with Django, Docker,Celery,Redis, Nginx, Django Rest Framework and more...🐍🔥”</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">30</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><img src="https://github.com/Edouard144.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edouard144/StayAwake"><b>Edouard144/StayAwake</b></a><br><sub>This helps to always ping your site, mainly helping the free teer hosted sites not to sleep.</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 30 | ████████ | 2.3k | #1 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
-| JavaScript | 18 | ████▊ | 541 | #16 <a href="https://github.com/gracelungu/cosprite">gracelungu/cosprite</a> |
+| JavaScript | 18 | ████▊ | 543 | #16 <a href="https://github.com/gracelungu/cosprite">gracelungu/cosprite</a> |
 | Python | 12 | ███▎ | 494 | #19 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
 | Dart | 10 | ██▋ | 1.8k | #4 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
 | Rust | 4 | █▏ | 1.1k | #2 <a href="https://github.com/East-app-light/red-giant-keying-suite">East-app-light/red-giant-keying-suite</a> |

@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/FitzgeraldChallar"><img src="https://avatars.githubusercontent.com/u/67168506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FitzgeraldChallar"><b>Fitzgerald Challar</b></a><br><sub>&#64;FitzgeraldChallar · 1 followers</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">214</td>
+<td align="right"><b>234</b></td>
+<td align="right">210</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Deviskalo"><img src="https://avatars.githubusercontent.com/u/99690368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Deviskalo"><b>Dev Iskalo</b></a><br><sub>&#64;Deviskalo · 18 followers</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">192</td>
+<td align="right"><b>196</b></td>
+<td align="right">190</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -296,19 +296,19 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/cruso003"><img src="https://avatars.githubusercontent.com/u/79543996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cruso003"><b>Geitodyu Henrique Crusoe</b></a><br><sub>&#64;cruso003 · 13 followers</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">103</td>
-<td align="right">20</td>
+<td><a href="https://github.com/FRANCIS72351"><img src="https://avatars.githubusercontent.com/u/196055738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FRANCIS72351"><b>Francis Brownell</b></a><br><sub>&#64;FRANCIS72351 · 0 followers</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">108</td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/FRANCIS72351"><img src="https://avatars.githubusercontent.com/u/196055738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FRANCIS72351"><b>Francis Brownell</b></a><br><sub>&#64;FRANCIS72351 · 0 followers</sub></td>
-<td align="right"><b>131</b></td>
-<td align="right">108</td>
-<td align="right">16</td>
+<td><a href="https://github.com/cruso003"><img src="https://avatars.githubusercontent.com/u/79543996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cruso003"><b>Geitodyu Henrique Crusoe</b></a><br><sub>&#64;cruso003 · 13 followers</sub></td>
+<td align="right"><b>130</b></td>
+<td align="right">99</td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

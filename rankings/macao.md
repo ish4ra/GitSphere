@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 536</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 537</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Nature-Paper-Skills"><b>Boom5426/Nature-Paper-Skills</b></a><br><sub>An AI-powered Scientific Writing Workflow: Agent skills for drafting, revising, auditing, and resubmitting Nature-style…</sub></td>
-<td align="right"><b>737</b></td>
+<td align="right"><b>739</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>

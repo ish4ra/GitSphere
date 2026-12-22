@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 754</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 762</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/rodrigobranas"><img src="https://avatars.githubusercontent.com/u/7491283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigobranas"><b>Rodrigo Branas</b></a><br><sub>&#64;rodrigobranas</sub></td>
-<td align="right"><b>7,059</b></td>
+<td align="right"><b>7,061</b></td>
 <td align="right">395</td>
 <td><sub>Florianópolis, Brazil</sub></td>
 </tr>
@@ -866,9 +866,9 @@
 | 232 | [OSINT Brazuca](https://github.com/osintbrazuca) <sub>&#64;osintbrazuca</sub> | **1,123** | 9 | <sub>Brazil</sub> |
 | 233 | [Fernando Mercês](https://github.com/merces) <sub>&#64;merces</sub> | **1,119** | 26 | <sub>Brazil</sub> |
 | 234 | [Hugo Duarte](https://github.com/fhugoduarte) <sub>&#64;fhugoduarte</sub> | **1,109** | 55 | <sub>Pedra Branca-CE, Brazil</sub> |
-| 235 | [Thiago Marinho](https://github.com/tgmarinho) <sub>&#64;tgmarinho</sub> | **1,101** | 369 | <sub>Brazil</sub> |
-| 236 | [Laís Lima](https://github.com/lalizita) <sub>&#64;lalizita</sub> | **1,101** | 79 | <sub>São Paulo</sub> |
-| 237 | [Celso Henrique](https://github.com/celso-henrique) <sub>&#64;celso-henrique</sub> | **1,101** | 29 | <sub>Brazil, São Paulo</sub> |
+| 235 | [Laís Lima](https://github.com/lalizita) <sub>&#64;lalizita</sub> | **1,101** | 79 | <sub>São Paulo</sub> |
+| 236 | [Celso Henrique](https://github.com/celso-henrique) <sub>&#64;celso-henrique</sub> | **1,101** | 29 | <sub>Brazil, São Paulo</sub> |
+| 237 | [Thiago Marinho](https://github.com/tgmarinho) <sub>&#64;tgmarinho</sub> | **1,100** | 369 | <sub>Brazil</sub> |
 | 238 | [Marcus Vinicius](https://github.com/vininjr) <sub>&#64;vininjr</sub> | **1,100** | 31 | <sub>Fortaleza - CE</sub> |
 | 239 | [RafaelPrincival](https://github.com/RafaelPrincival) <sub>&#64;RafaelPrincival</sub> | **1,095** | 38 | <sub>Curitiba Brasil</sub> |
 | 240 | [Francielle Dellamora](https://github.com/dellamora) <sub>&#64;dellamora</sub> | **1,090** | 56 | <sub>Florianópolis</sub> |
@@ -1021,7 +1021,7 @@
 | 379 | [GoogleINURL](https://github.com/googleinurl) <sub>&#64;googleinurl</sub> | **766** | 21 | <sub>Brasil</sub> |
 | 380 | [Zurubabel](https://github.com/Zurubabel) <sub>&#64;Zurubabel</sub> | **765** | 37 | <sub>Brazil</sub> |
 | 381 | [Izaac Baptista](https://github.com/IzaacBaptista) <sub>&#64;IzaacBaptista</sub> | **763** | 92 | <sub>Jaragua do Sul - Santa Catarina</sub> |
-| 382 | [Camilo Cunha de Azevedo](https://github.com/Camilotk) <sub>&#64;Camilotk</sub> | **761** | 249 | <sub>Bento Gonçalves, RS, Brasil</sub> |
+| 382 | [Camilo Cunha de Azevedo](https://github.com/Camilotk) <sub>&#64;Camilotk</sub> | **759** | 249 | <sub>Bento Gonçalves, RS, Brasil</sub> |
 | 383 | [Wesley Victor](https://github.com/WV-Wesley-Victor) <sub>&#64;WV-Wesley-Victor</sub> | **758** | 36 | <sub>Itaquaquecetuba / SP - Brasil</sub> |
 | 384 | [Christopher Ribeiro](https://github.com/ChristoPy) <sub>&#64;ChristoPy</sub> | **756** | 85 | <sub>Brazil</sub> |
 | 385 | [Tomás Araújo](https://github.com/psatomas) <sub>&#64;psatomas</sub> | **756** | 78 | <sub>Recife</sub> |

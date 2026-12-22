@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 621</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 628</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;76k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;76k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
 
 </div>
 
@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/DuckDB.NET"><b>Giorgi/DuckDB.NET</b></a><br><sub>Bindings and ADO.NET Provider for DuckDB</sub></td>
-<td align="right"><b>740</b></td>
-<td align="right">101</td>
+<td align="right"><b>742</b></td>
+<td align="right">102</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/EFCore.Visualizer"><b>Giorgi/EFCore.Visualizer</b></a><br><sub>Entity Framework Core queries debugger visualizer for Visual Studio, VS Code, Rider and LINQPad.</sub></td>
 <td align="right"><b>702</b></td>
-<td align="right">23</td>
+<td align="right">24</td>
 <td>C#</td>
 </tr>
 <tr>

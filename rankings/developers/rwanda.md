@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 753</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 761</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Edouard144"><img src="https://avatars.githubusercontent.com/u/182372855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edouard144"><b>Edouard</b></a><br><sub>&#64;Edouard144</sub></td>
-<td align="right"><b>1,864</b></td>
+<td align="right"><b>1,877</b></td>
 <td align="right">94</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -39,21 +39,21 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/NailTechLtd"><img src="https://avatars.githubusercontent.com/u/117844250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NailTechLtd"><b>Nail Tech Ltd</b></a><br><sub>&#64;NailTechLtd</sub></td>
-<td align="right"><b>1,588</b></td>
+<td align="right"><b>1,587</b></td>
 <td align="right">4</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/thepiratehub"><img src="https://avatars.githubusercontent.com/u/166730728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thepiratehub"><b>home of source code</b></a><br><sub>&#64;thepiratehub</sub></td>
-<td align="right"><b>1,480</b></td>
+<td align="right"><b>1,479</b></td>
 <td align="right">54</td>
 <td><sub>kigali rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/habibundayishimiye"><img src="https://avatars.githubusercontent.com/u/108430936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibundayishimiye"><b>SPM&#95;Habibu</b></a><br><sub>&#64;habibundayishimiye</sub></td>
-<td align="right"><b>1,426</b></td>
+<td align="right"><b>1,433</b></td>
 <td align="right">48</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ProgrammerDATCH"><img src="https://avatars.githubusercontent.com/u/128073754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ProgrammerDATCH"><b>Mr. David</b></a><br><sub>&#64;ProgrammerDATCH</sub></td>
-<td align="right"><b>889</b></td>
+<td align="right"><b>890</b></td>
 <td align="right">120</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>

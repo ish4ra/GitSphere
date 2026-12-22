@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 810</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -763,16 +763,16 @@
 | 129 | [Eyob Tariku](https://github.com/eyobofficial) <sub>&#64;eyobofficial</sub> | **104** | 76 | <sub>Addis Ababa, Ethiopia</sub> |
 | 130 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **104** | 72 | <sub>Ethiopia</sub> |
 | 131 | [Aklilu Tamirat](https://github.com/ake144) <sub>&#64;ake144</sub> | **103** | 96 | <sub>Ethiopia</sub> |
-| 132 | [sintayew gashaw](https://github.com/Sintayew4) <sub>&#64;Sintayew4</sub> | **103** | 40 | <sub>ethiopia</sub> |
-| 133 | [dagne aydenfu](https://github.com/DagneMan123) <sub>&#64;DagneMan123</sub> | **103** | 27 | <sub>Ethiopia</sub> |
-| 134 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
-| 135 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **100** | 64 | <sub>Addis Ababa, Ethiopia</sub> |
-| 136 | [nahom weldemedhin](https://github.com/nahomWM) <sub>&#64;nahomWM</sub> | **99** | 19 | <sub>Ethiopia</sub> |
-| 137 | [Umar Ahmad](https://github.com/babasaraki) <sub>&#64;babasaraki</sub> | **97** | 415 | <sub>Ethiopia</sub> |
-| 138 | [Endekalu Zemenu](https://github.com/kalu-c) <sub>&#64;kalu-c</sub> | **97** | 99 | <sub>Ethiopia</sub> |
-| 139 | [Eze Din](https://github.com/Eze-Din) <sub>&#64;Eze-Din</sub> | **97** | 33 | <sub>Addis Ababa, Ethiopia</sub> |
-| 140 | [Mohamed (cakeintech) Ibrahim](https://github.com/CakeInTech) <sub>&#64;CakeInTech</sub> | **95** | 94 | <sub>Addis ababa, Ethiopia</sub> |
-| 141 | [natanim](https://github.com/natanim-kemal) <sub>&#64;natanim-kemal</sub> | **95** | 41 | <sub>Addis Ababa, Ethiopia</sub> |
+| 132 | [natanim](https://github.com/natanim-kemal) <sub>&#64;natanim-kemal</sub> | **103** | 41 | <sub>Addis Ababa, Ethiopia</sub> |
+| 133 | [sintayew gashaw](https://github.com/Sintayew4) <sub>&#64;Sintayew4</sub> | **103** | 40 | <sub>ethiopia</sub> |
+| 134 | [dagne aydenfu](https://github.com/DagneMan123) <sub>&#64;DagneMan123</sub> | **103** | 27 | <sub>Ethiopia</sub> |
+| 135 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
+| 136 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **100** | 64 | <sub>Addis Ababa, Ethiopia</sub> |
+| 137 | [nahom weldemedhin](https://github.com/nahomWM) <sub>&#64;nahomWM</sub> | **99** | 19 | <sub>Ethiopia</sub> |
+| 138 | [Umar Ahmad](https://github.com/babasaraki) <sub>&#64;babasaraki</sub> | **97** | 415 | <sub>Ethiopia</sub> |
+| 139 | [Endekalu Zemenu](https://github.com/kalu-c) <sub>&#64;kalu-c</sub> | **97** | 99 | <sub>Ethiopia</sub> |
+| 140 | [Eze Din](https://github.com/Eze-Din) <sub>&#64;Eze-Din</sub> | **97** | 33 | <sub>Addis Ababa, Ethiopia</sub> |
+| 141 | [Mohamed (cakeintech) Ibrahim](https://github.com/CakeInTech) <sub>&#64;CakeInTech</sub> | **95** | 94 | <sub>Addis ababa, Ethiopia</sub> |
 | 142 | [Madiso Melese](https://github.com/MadisoMelese) <sub>&#64;MadisoMelese</sub> | **95** | 40 | <sub>Ethiopia</sub> |
 | 143 | [YaynCheye](https://github.com/yayner2002) <sub>&#64;yayner2002</sub> | **94** | 77 | <sub>Addis Ababa, Ethiopia</sub> |
 | 144 | [Temesgen Meles](https://github.com/TemesgenMeles) <sub>&#64;TemesgenMeles</sub> | **93** | 14 | <sub>Dessie, Ethiopia</sub> |
@@ -804,8 +804,8 @@
 | 170 | [Naol Chala](https://github.com/naolchala) <sub>&#64;naolchala</sub> | **79** | 62 | <sub>Addis Ababa, Ethiopia</sub> |
 | 171 | [Dawit Beyene](https://github.com/daveragos) <sub>&#64;daveragos</sub> | **79** | 38 | <sub>Addis Ababa, Ethiopia</sub> |
 | 172 | [Nathan Hailu](https://github.com/rexder26) <sub>&#64;rexder26</sub> | **79** | 20 | <sub>Ethiopia</sub> |
-| 173 | [Yidnekachew Bantrga](https://github.com/Yidne21) <sub>&#64;Yidne21</sub> | **78** | 49 | <sub>Addis Ababa Ethiopia</sub> |
-| 174 | [&#42;&#42;Leta Kasahun&#42;&#42;](https://github.com/Leta-Kasahun) <sub>&#64;Leta-Kasahun</sub> | **77** | 72 | <sub>Debre Birhan, Ethiopia</sub> |
+| 173 | [&#42;&#42;Leta Kasahun&#42;&#42;](https://github.com/Leta-Kasahun) <sub>&#64;Leta-Kasahun</sub> | **77** | 72 | <sub>Debre Birhan, Ethiopia</sub> |
+| 174 | [Yidnekachew Bantrga](https://github.com/Yidne21) <sub>&#64;Yidne21</sub> | **77** | 49 | <sub>Addis Ababa Ethiopia</sub> |
 | 175 | [Nasifay](https://github.com/nasifayc) <sub>&#64;nasifayc</sub> | **77** | 44 | <sub>Addis Ababa, Ethiopia</sub> |
 | 176 | [Wubshet Zeleke](https://github.com/wubeZ) <sub>&#64;wubeZ</sub> | **77** | 18 | <sub>Addis Ababa, Ethiopia</sub> |
 | 177 | [Ruth Abiti](https://github.com/dot-ruth) <sub>&#64;dot-ruth</sub> | **76** | 56 | <sub>Addis Ababa, Ethiopia</sub> |
@@ -1133,13 +1133,13 @@
 | 491 | [Nathaniel](https://github.com/Nathaniel81) <sub>&#64;Nathaniel81</sub> | **33** | 63 | <sub>Addis Ababa, Ethiopia</sub> |
 | 492 | [Aklilu Mekonnen](https://github.com/akezeth) <sub>&#64;akezeth</sub> | **33** | 56 | <sub>Addis Ababa, Ethiopia</sub> |
 | 493 | [Ayne Abreham Alemayehu](https://github.com/aynuayex) <sub>&#64;aynuayex</sub> | **33** | 52 | <sub>Addis Ababa, Ethiopia</sub> |
-| 494 | [Yosef W. Alemneh](https://github.com/rasyosef) <sub>&#64;rasyosef</sub> | **33** | 45 | <sub>Addis Ababa, Ethiopia</sub> |
-| 495 | [Solomon](https://github.com/solomon-spec) <sub>&#64;solomon-spec</sub> | **33** | 44 | <sub>Addis Ababa, Ethiopia</sub> |
-| 496 | [Nathnael Wondisha](https://github.com/ghost2023) <sub>&#64;ghost2023</sub> | **33** | 43 | <sub>Addis Ababa, Ethiopia</sub> |
-| 497 | [Esrael Berhanu](https://github.com/esru13) <sub>&#64;esru13</sub> | **33** | 35 | <sub>Bishoftu , Ethiopia</sub> |
-| 498 | [Orniya](https://github.com/Orniya) <sub>&#64;Orniya</sub> | **33** | 34 | <sub>Ethiopia</sub> |
-| 499 | [kaleabm18](https://github.com/kaleabMelkamu) <sub>&#64;kaleabMelkamu</sub> | **33** | 32 | <sub>Addis Ababa,Ethiopia</sub> |
-| 500 | [Fitsum Gashaw](https://github.com/fitse-hub) <sub>&#64;fitse-hub</sub> | **33** | 21 | <sub>ETHIOPIA</sub> |
+| 494 | [Fuad Abdlemoin](https://github.com/fuadmoin) <sub>&#64;fuadmoin</sub> | **33** | 49 | <sub>Ethiopia</sub> |
+| 495 | [Yosef W. Alemneh](https://github.com/rasyosef) <sub>&#64;rasyosef</sub> | **33** | 45 | <sub>Addis Ababa, Ethiopia</sub> |
+| 496 | [Solomon](https://github.com/solomon-spec) <sub>&#64;solomon-spec</sub> | **33** | 44 | <sub>Addis Ababa, Ethiopia</sub> |
+| 497 | [Nathnael Wondisha](https://github.com/ghost2023) <sub>&#64;ghost2023</sub> | **33** | 43 | <sub>Addis Ababa, Ethiopia</sub> |
+| 498 | [Esrael Berhanu](https://github.com/esru13) <sub>&#64;esru13</sub> | **33** | 35 | <sub>Bishoftu , Ethiopia</sub> |
+| 499 | [Orniya](https://github.com/Orniya) <sub>&#64;Orniya</sub> | **33** | 34 | <sub>Ethiopia</sub> |
+| 500 | [kaleabm18](https://github.com/kaleabMelkamu) <sub>&#64;kaleabMelkamu</sub> | **33** | 32 | <sub>Addis Ababa,Ethiopia</sub> |
 
 </details>
 
@@ -1148,36 +1148,36 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Befikir Shimelis](https://github.com/squidward404) <sub>&#64;squidward404</sub> | **33** | 21 | <sub>Addis Ababa,Ethiopia.</sub> |
-| 502 | [Abdulmenan Seman](https://github.com/abdulmenan-seman) <sub>&#64;abdulmenan-seman</sub> | **33** | 18 | <sub>Ethiopia</sub> |
-| 503 | [Bikila Alemu](https://github.com/bikilaalemu) <sub>&#64;bikilaalemu</sub> | **33** | 13 | <sub>Addis Ababa, Ethiopia</sub> |
-| 504 | [Misikir Adane](https://github.com/Misikir) <sub>&#64;Misikir</sub> | **33** | 13 | <sub>Addis Ababa, Ethiopia</sub> |
-| 505 | [Kidist Zewdu](https://github.com/Estifanos-cpu) <sub>&#64;Estifanos-cpu</sub> | **33** | 7 | <sub>Bahir Dar , Ethiopia</sub> |
-| 506 | [Wondmagegn Abriham](https://github.com/wacoo) <sub>&#64;wacoo</sub> | **32** | 144 | <sub>Addis Ababa, Ethiopia</sub> |
-| 507 | [Nahom Senay](https://github.com/Nahom32) <sub>&#64;Nahom32</sub> | **32** | 129 | <sub>Addis Ababa, Ethiopia</sub> |
-| 508 | [Surafel Yimam](https://github.com/surafelx) <sub>&#64;surafelx</sub> | **32** | 121 | <sub>Ethiopia</sub> |
-| 509 | [Melos Simeneh Mulu](https://github.com/melos-simeneh) <sub>&#64;melos-simeneh</sub> | **32** | 72 | <sub>Addis Ababa, Ethiopia</sub> |
-| 510 | [Amen Abe](https://github.com/amenabe22) <sub>&#64;amenabe22</sub> | **32** | 62 | <sub>Addis Ababa, Ethiopia</sub> |
-| 511 | [Solomon Yalew](https://github.com/solomon-winner) <sub>&#64;solomon-winner</sub> | **32** | 53 | <sub>Ethiopia</sub> |
-| 512 | [Arsanyos Asrat](https://github.com/Arsanyos) <sub>&#64;Arsanyos</sub> | **32** | 52 | <sub>Addis Ababa,Ethiopia</sub> |
-| 513 | [Binyam Hailemeskel](https://github.com/bini-i) <sub>&#64;bini-i</sub> | **32** | 43 | <sub>Addis Ababa, Ethiopia</sub> |
-| 514 | [Haileamlak](https://github.com/hababisha) <sub>&#64;hababisha</sub> | **32** | 43 | <sub>Ethiopia</sub> |
-| 515 | [Petros Asegid](https://github.com/Peterase-1) <sub>&#64;Peterase-1</sub> | **32** | 41 | <sub>Addis Ababa, Ethiopia</sub> |
-| 516 | [Mohammed Ali](https://github.com/mohaali482) <sub>&#64;mohaali482</sub> | **32** | 30 | <sub>Addis Ababa, Ethiopia</sub> |
-| 517 | [Bati Jano](https://github.com/bati58) <sub>&#64;bati58</sub> | **32** | 28 | <sub>Adama, Ethiopia</sub> |
-| 518 | [chalasimon](https://github.com/chalasimon) <sub>&#64;chalasimon</sub> | **32** | 23 | <sub>Addis Ababa, Ethiopia</sub> |
-| 519 | [Frehiwot Gemechu](https://github.com/Frehiwot-G) <sub>&#64;Frehiwot-G</sub> | **32** | 19 | <sub>Addis Ababa, Ethiopia</sub> |
-| 520 | [HaniSemayat](https://github.com/HaniSemayat) <sub>&#64;HaniSemayat</sub> | **32** | 12 | <sub>Addis Ababa, Ethiopia.</sub> |
-| 521 | [Abdureshid Abdulahi](https://github.com/abdureshidabdulahi) <sub>&#64;abdureshidabdulahi</sub> | **32** | 4 | <sub>Ethiopia</sub> |
-| 522 | [Yetesfa Alemayehu](https://github.com/hanhabesha) <sub>&#64;hanhabesha</sub> | **31** | 236 | <sub>Addis Ababa,Ethiopia</sub> |
-| 523 | [bogoreh](https://github.com/bogoreh) <sub>&#64;bogoreh</sub> | **31** | 148 | <sub>Ethiopia</sub> |
-| 524 | [Melak](https://github.com/Melak12) <sub>&#64;Melak12</sub> | **31** | 89 | <sub>Addis Ababa, Ethiopia</sub> |
-| 525 | [Yonatan Afewerk Teshome](https://github.com/Yehonatal) <sub>&#64;Yehonatal</sub> | **31** | 67 | <sub>Ethiopia, Addis Ababa</sub> |
-| 526 | [Feven&#95;Mercy](https://github.com/Feven-Tolosa) <sub>&#64;Feven-Tolosa</sub> | **31** | 61 | <sub>Addis Ababa Ethiopia</sub> |
-| 527 | [Sumeya](https://github.com/isume295) <sub>&#64;isume295</sub> | **31** | 60 | <sub>Addis Ababa, Ethiopia</sub> |
-| 528 | [Tenbite Daniel](https://github.com/tenbite-daniel) <sub>&#64;tenbite-daniel</sub> | **31** | 59 | <sub>Ethiopia</sub> |
-| 529 | [Abrham Lakew](https://github.com/abrhame) <sub>&#64;abrhame</sub> | **31** | 52 | <sub>Ethiopia</sub> |
-| 530 | [Fuad Abdlemoin](https://github.com/fuadmoin) <sub>&#64;fuadmoin</sub> | **31** | 49 | <sub>Ethiopia</sub> |
+| 501 | [Fitsum Gashaw](https://github.com/fitse-hub) <sub>&#64;fitse-hub</sub> | **33** | 21 | <sub>ETHIOPIA</sub> |
+| 502 | [Befikir Shimelis](https://github.com/squidward404) <sub>&#64;squidward404</sub> | **33** | 21 | <sub>Addis Ababa,Ethiopia.</sub> |
+| 503 | [Abdulmenan Seman](https://github.com/abdulmenan-seman) <sub>&#64;abdulmenan-seman</sub> | **33** | 18 | <sub>Ethiopia</sub> |
+| 504 | [Bikila Alemu](https://github.com/bikilaalemu) <sub>&#64;bikilaalemu</sub> | **33** | 13 | <sub>Addis Ababa, Ethiopia</sub> |
+| 505 | [Misikir Adane](https://github.com/Misikir) <sub>&#64;Misikir</sub> | **33** | 13 | <sub>Addis Ababa, Ethiopia</sub> |
+| 506 | [Kidist Zewdu](https://github.com/Estifanos-cpu) <sub>&#64;Estifanos-cpu</sub> | **33** | 7 | <sub>Bahir Dar , Ethiopia</sub> |
+| 507 | [Wondmagegn Abriham](https://github.com/wacoo) <sub>&#64;wacoo</sub> | **32** | 144 | <sub>Addis Ababa, Ethiopia</sub> |
+| 508 | [Nahom Senay](https://github.com/Nahom32) <sub>&#64;Nahom32</sub> | **32** | 129 | <sub>Addis Ababa, Ethiopia</sub> |
+| 509 | [Surafel Yimam](https://github.com/surafelx) <sub>&#64;surafelx</sub> | **32** | 121 | <sub>Ethiopia</sub> |
+| 510 | [Melos Simeneh Mulu](https://github.com/melos-simeneh) <sub>&#64;melos-simeneh</sub> | **32** | 72 | <sub>Addis Ababa, Ethiopia</sub> |
+| 511 | [Amen Abe](https://github.com/amenabe22) <sub>&#64;amenabe22</sub> | **32** | 62 | <sub>Addis Ababa, Ethiopia</sub> |
+| 512 | [Solomon Yalew](https://github.com/solomon-winner) <sub>&#64;solomon-winner</sub> | **32** | 53 | <sub>Ethiopia</sub> |
+| 513 | [Arsanyos Asrat](https://github.com/Arsanyos) <sub>&#64;Arsanyos</sub> | **32** | 52 | <sub>Addis Ababa,Ethiopia</sub> |
+| 514 | [Binyam Hailemeskel](https://github.com/bini-i) <sub>&#64;bini-i</sub> | **32** | 43 | <sub>Addis Ababa, Ethiopia</sub> |
+| 515 | [Haileamlak](https://github.com/hababisha) <sub>&#64;hababisha</sub> | **32** | 43 | <sub>Ethiopia</sub> |
+| 516 | [Petros Asegid](https://github.com/Peterase-1) <sub>&#64;Peterase-1</sub> | **32** | 41 | <sub>Addis Ababa, Ethiopia</sub> |
+| 517 | [Mohammed Ali](https://github.com/mohaali482) <sub>&#64;mohaali482</sub> | **32** | 30 | <sub>Addis Ababa, Ethiopia</sub> |
+| 518 | [Bati Jano](https://github.com/bati58) <sub>&#64;bati58</sub> | **32** | 28 | <sub>Adama, Ethiopia</sub> |
+| 519 | [chalasimon](https://github.com/chalasimon) <sub>&#64;chalasimon</sub> | **32** | 23 | <sub>Addis Ababa, Ethiopia</sub> |
+| 520 | [Frehiwot Gemechu](https://github.com/Frehiwot-G) <sub>&#64;Frehiwot-G</sub> | **32** | 19 | <sub>Addis Ababa, Ethiopia</sub> |
+| 521 | [HaniSemayat](https://github.com/HaniSemayat) <sub>&#64;HaniSemayat</sub> | **32** | 12 | <sub>Addis Ababa, Ethiopia.</sub> |
+| 522 | [Abdureshid Abdulahi](https://github.com/abdureshidabdulahi) <sub>&#64;abdureshidabdulahi</sub> | **32** | 4 | <sub>Ethiopia</sub> |
+| 523 | [Yetesfa Alemayehu](https://github.com/hanhabesha) <sub>&#64;hanhabesha</sub> | **31** | 236 | <sub>Addis Ababa,Ethiopia</sub> |
+| 524 | [bogoreh](https://github.com/bogoreh) <sub>&#64;bogoreh</sub> | **31** | 148 | <sub>Ethiopia</sub> |
+| 525 | [Melak](https://github.com/Melak12) <sub>&#64;Melak12</sub> | **31** | 89 | <sub>Addis Ababa, Ethiopia</sub> |
+| 526 | [Yonatan Afewerk Teshome](https://github.com/Yehonatal) <sub>&#64;Yehonatal</sub> | **31** | 67 | <sub>Ethiopia, Addis Ababa</sub> |
+| 527 | [Feven&#95;Mercy](https://github.com/Feven-Tolosa) <sub>&#64;Feven-Tolosa</sub> | **31** | 61 | <sub>Addis Ababa Ethiopia</sub> |
+| 528 | [Sumeya](https://github.com/isume295) <sub>&#64;isume295</sub> | **31** | 60 | <sub>Addis Ababa, Ethiopia</sub> |
+| 529 | [Tenbite Daniel](https://github.com/tenbite-daniel) <sub>&#64;tenbite-daniel</sub> | **31** | 59 | <sub>Ethiopia</sub> |
+| 530 | [Abrham Lakew](https://github.com/abrhame) <sub>&#64;abrhame</sub> | **31** | 52 | <sub>Ethiopia</sub> |
 | 531 | [Natnael Getachew](https://github.com/natnaeln4d) <sub>&#64;natnaeln4d</sub> | **31** | 43 | <sub>Addis Ababa, Ethiopia</sub> |
 | 532 | [Melekte Ermias](https://github.com/arthemisz) <sub>&#64;arthemisz</sub> | **31** | 42 | <sub>Ethiopia</sub> |
 | 533 | [Eyuel Tesfaye](https://github.com/ETjoel) <sub>&#64;ETjoel</sub> | **31** | 41 | <sub>Addis Ababa, Ethiopia</sub> |
@@ -1677,7 +1677,7 @@
 | Addis Abeba Ethiopia | 3 | ▏ | #32 <a href="https://github.com/biruk1122">&#64;biruk1122</a> |
 | Mekelle | 3 | ▏ | #127 <a href="https://github.com/agmesele">&#64;agmesele</a> |
 | Dessie | 3 | ▏ | #144 <a href="https://github.com/TemesgenMeles">&#64;TemesgenMeles</a> |
-| Debre Birhan | 3 | ▏ | #174 <a href="https://github.com/Leta-Kasahun">&#64;Leta-Kasahun</a> |
+| Debre Birhan | 3 | ▏ | #173 <a href="https://github.com/Leta-Kasahun">&#64;Leta-Kasahun</a> |
 | Adama Ethiopia | 3 | ▏ | #478 <a href="https://github.com/MubarakAd">&#64;MubarakAd</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

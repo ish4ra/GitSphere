@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 612</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 619</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -805,7 +805,7 @@
 | 171 | [Zverev Konstantin](https://github.com/Object905) <sub>&#64;Object905</sub> | **17** | 23 | <sub>Moldova</sub> |
 | 172 | [Alexandru Dobrojan](https://github.com/Warek01) <sub>&#64;Warek01</sub> | **17** | 23 | <sub>Chisinau, Moldova</sub> |
 | 173 | [Frimu Dumitru](https://github.com/Dimo0-n) <sub>&#64;Dimo0-n</sub> | **17** | 21 | <sub>Moldova, Chisinau</sub> |
-| 174 | [Dmitrii Medvedev](https://github.com/batanus) <sub>&#64;batanus</sub> | **17** | 14 | <sub>Chisinau, Moldova</sub> |
+| 174 | [Dmitrii Medvedev](https://github.com/batanus) <sub>&#64;batanus</sub> | **17** | 15 | <sub>Chisinau, Moldova</sub> |
 | 175 | [Victor Varvaryuk](https://github.com/warvariuc) <sub>&#64;warvariuc</sub> | **17** | 12 | <sub>Moldova, Chisinau</sub> |
 | 176 | [Mike Cojocari](https://github.com/mikecoj) <sub>&#64;mikecoj</sub> | **17** | 9 | <sub>Moldova</sub> |
 | 177 | [Nicolai Voronin](https://github.com/nickvoronin) <sub>&#64;nickvoronin</sub> | **17** | 3 | <sub>Chisinau, Moldova</sub> |

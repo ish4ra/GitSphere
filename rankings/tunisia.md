@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 677</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,15 +109,15 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/ahmedmani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedmani/pairipfix"><b>ahmedmani/pairipfix</b></a><br><sub>A simple LSPosed module to bypass signature checks for apks installed from outside google play</sub></td>
-<td align="right"><b>749</b></td>
-<td align="right">56</td>
+<td align="right"><b>752</b></td>
+<td align="right">57</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/omarabid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarabid/rust-companies"><b>omarabid/rust-companies</b></a><br><sub>A list of companies using Rust in production.</sub></td>
-<td align="right"><b>723</b></td>
-<td align="right">81</td>
+<td align="right"><b>725</b></td>
+<td align="right">82</td>
 <td>—</td>
 </tr>
 <tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Mino260806.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mino260806/KeyboardGPT"><b>Mino260806/KeyboardGPT</b></a><br><sub>LSPosed Module to integrate Generative AI like ChatGPT in keyboard.</sub></td>
-<td align="right"><b>706</b></td>
+<td align="right"><b>705</b></td>
 <td align="right">36</td>
 <td>Java</td>
 </tr>

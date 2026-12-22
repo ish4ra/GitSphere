@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 578</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 579</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1346,13 +1346,13 @@
 | 696 | [Marija Zlatkova](https://github.com/marijazlatkova) <sub>&#64;marijazlatkova</sub> | **4** | 11 | <sub>Macedonia</sub> |
 | 697 | [Martina](https://github.com/martina-heart) <sub>&#64;martina-heart</sub> | **4** | 11 | <sub>Skopje - Macedonia</sub> |
 | 698 | [Martin Nachev](https://github.com/nachevm) <sub>&#64;nachevm</sub> | **4** | 11 | <sub>Skopje, Macedonia</sub> |
-| 699 | [Stefan Trajkovic](https://github.com/trajkovikj) <sub>&#64;trajkovikj</sub> | **4** | 11 | <sub>Skopje, Macedonia</sub> |
-| 700 | [Fidan Jovanov](https://github.com/fidanym) <sub>&#64;fidanym</sub> | **4** | 10 | <sub>Macedonia</sub> |
-| 701 | [Hristijan Micevski](https://github.com/kikomicevski) <sub>&#64;kikomicevski</sub> | **4** | 10 | <sub>Skopje, Macedonia</sub> |
-| 702 | [KonstantinP](https://github.com/konstantinpachemski) <sub>&#64;konstantinpachemski</sub> | **4** | 10 | <sub>Skopje, Macedonia</sub> |
-| 703 | [Mile Janev](https://github.com/mile-janev) <sub>&#64;mile-janev</sub> | **4** | 10 | <sub>Skopje, Macedonia</sub> |
-| 704 | [Strasho Naumov](https://github.com/naumovvvs) <sub>&#64;naumovvvs</sub> | **4** | 10 | <sub>Skopje, Macedonia</sub> |
-| 705 | [Milan Ilkov](https://github.com/raxxuy) <sub>&#64;raxxuy</sub> | **4** | 10 | <sub>Macedonia</sub> |
+| 699 | [Milan Ilkov](https://github.com/raxxuy) <sub>&#64;raxxuy</sub> | **4** | 11 | <sub>Macedonia</sub> |
+| 700 | [Stefan Trajkovic](https://github.com/trajkovikj) <sub>&#64;trajkovikj</sub> | **4** | 11 | <sub>Skopje, Macedonia</sub> |
+| 701 | [Fidan Jovanov](https://github.com/fidanym) <sub>&#64;fidanym</sub> | **4** | 10 | <sub>Macedonia</sub> |
+| 702 | [Hristijan Micevski](https://github.com/kikomicevski) <sub>&#64;kikomicevski</sub> | **4** | 10 | <sub>Skopje, Macedonia</sub> |
+| 703 | [KonstantinP](https://github.com/konstantinpachemski) <sub>&#64;konstantinpachemski</sub> | **4** | 10 | <sub>Skopje, Macedonia</sub> |
+| 704 | [Mile Janev](https://github.com/mile-janev) <sub>&#64;mile-janev</sub> | **4** | 10 | <sub>Skopje, Macedonia</sub> |
+| 705 | [Strasho Naumov](https://github.com/naumovvvs) <sub>&#64;naumovvvs</sub> | **4** | 10 | <sub>Skopje, Macedonia</sub> |
 | 706 | [Ali Veseli](https://github.com/AliVeseli) <sub>&#64;AliVeseli</sub> | **4** | 9 | <sub>Macedonia</sub> |
 | 707 | [Damjan Stojcev](https://github.com/damjanstojcev4) <sub>&#64;damjanstojcev4</sub> | **4** | 9 | <sub>Bitola, Macedonia</sub> |
 | 708 | [Natasha Stojanova](https://github.com/NatashaStojanova) <sub>&#64;NatashaStojanova</sub> | **4** | 9 | <sub>Skopje,Macedonia</sub> |

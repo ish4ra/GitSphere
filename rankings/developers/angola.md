@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 733</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 739</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/Antonio-Gabriel"><img src="https://avatars.githubusercontent.com/u/69061087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Gabriel"><b>Antonio Gabriel</b></a><br><sub>&#64;Antonio-Gabriel</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">173</td>
-<td><sub>Luanda-Angola</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/noejunior299"><img src="https://avatars.githubusercontent.com/u/153394025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noejunior299"><b>Noé Idagi</b></a><br><sub>&#64;noejunior299</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">90</td>
 <td><sub>Angola/Luanda</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/Antonio-Gabriel"><img src="https://avatars.githubusercontent.com/u/69061087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antonio-Gabriel"><b>Antonio Gabriel</b></a><br><sub>&#64;Antonio-Gabriel</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">173</td>
+<td><sub>Luanda-Angola</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/SaraTuma"><img src="https://avatars.githubusercontent.com/u/61314854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaraTuma"><b>Sara Tuma &#124; STUMA</b></a><br><sub>&#64;SaraTuma</sub></td>
-<td align="right"><b>101</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">28</td>
 <td><sub>Luanda - Angola</sub></td>
 </tr>
@@ -507,38 +507,38 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/Nazaretyma"><img src="https://avatars.githubusercontent.com/u/49339254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nazaretyma"><b>Nazarétyma de Ceita</b></a><br><sub>&#64;Nazaretyma</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">14</td>
-<td><sub>Angola-Luanda</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/tandavala"><img src="https://avatars.githubusercontent.com/u/9845071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tandavala"><b>Jose Tandavala</b></a><br><sub>&#64;tandavala</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">192</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/luiscaputo"><img src="https://avatars.githubusercontent.com/u/51135242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luiscaputo"><b>Luís Caputo</b></a><br><sub>&#64;luiscaputo</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">108</td>
 <td><sub>Luanda Angola</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/manuelbento19"><img src="https://avatars.githubusercontent.com/u/65732773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manuelbento19"><b>Manuel Bento</b></a><br><sub>&#64;manuelbento19</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">53</td>
 <td><sub>Angola, Luanda, Cazenga</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Jecilia"><img src="https://avatars.githubusercontent.com/u/111911408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jecilia"><b>Jecília Teixeira</b></a><br><sub>&#64;Jecilia</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">26</td>
 <td><sub>Luanda, Angola</sub></td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/Nazaretyma"><img src="https://avatars.githubusercontent.com/u/49339254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nazaretyma"><b>Nazarétyma de Ceita</b></a><br><sub>&#64;Nazaretyma</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">14</td>
+<td><sub>Angola-Luanda</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Luanda | 343 | ████████ | #2 <a href="https://github.com/MarcioQuimbundo">&#64;MarcioQuimbundo</a> |
-| Luanda-Angola | 40 | ▉ | #30 <a href="https://github.com/Antonio-Gabriel">&#64;Antonio-Gabriel</a> |
+| Luanda-Angola | 40 | ▉ | #31 <a href="https://github.com/Antonio-Gabriel">&#64;Antonio-Gabriel</a> |
 | Luanda - Angola | 30 | ▊ | #1 <a href="https://github.com/ismaely">&#64;ismaely</a> |
 | Angola-Luanda | 28 | ▋ | #39 <a href="https://github.com/DVS2000">&#64;DVS2000</a> |
 | Angola - Luanda | 18 | ▍ | #26 <a href="https://github.com/tavaresevaristo">&#64;tavaresevaristo</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 749</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,15 +200,15 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/s-shemmee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s-shemmee/SQL-101"><b>s-shemmee/SQL-101</b></a><br><sub>Get started with SQL database programming. This beginner&#39;s guide provides step-by-step tutorials, practical examples, e…</sub></td>
-<td align="right"><b>762</b></td>
+<td align="right"><b>763</b></td>
 <td align="right">155</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/geeksblabla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/geeksblabla/awesome-morocco"><b>geeksblabla/awesome-morocco</b></a><br><sub>👩💻 🇲🇦List of awesome Moroccan things for developers 🇲🇦👨🏻💻</sub></td>
-<td align="right"><b>756</b></td>
-<td align="right">174</td>
+<td align="right"><b>757</b></td>
+<td align="right">173</td>
 <td>TypeScript</td>
 </tr>
 <tr>

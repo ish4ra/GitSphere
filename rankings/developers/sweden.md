@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../sweden.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sweden.md">🔥<br><sub>Contributors</sub><br><sub>🟡 801</sub></a> |
+| <a href="../sweden.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sweden.md">🔥<br><sub>Contributors</sub><br><sub>🟡 809</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/bagder"><img src="https://avatars.githubusercontent.com/u/177011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bagder"><b>Daniel Stenberg</b></a><br><sub>&#64;bagder</sub></td>
-<td align="right"><b>8,155</b></td>
+<td align="right"><b>8,157</b></td>
 <td align="right">53</td>
 <td><sub>the curl factory, Sweden - close to Nebraska</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/juliusmarminge"><img src="https://avatars.githubusercontent.com/u/51714798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juliusmarminge"><b>Julius Marminge</b></a><br><sub>&#64;juliusmarminge</sub></td>
-<td align="right"><b>4,414</b></td>
+<td align="right"><b>4,423</b></td>
 <td align="right">273</td>
 <td><sub>Sweden</sub></td>
 </tr>
@@ -1592,7 +1592,7 @@
 | 934 | [Andreas Öhlund](https://github.com/andreasohlund) <sub>&#64;andreasohlund</sub> | **103** | 58 | <sub>Sweden</sub> |
 | 935 | [Antoine Lehurt](https://github.com/kewah) <sub>&#64;kewah</sub> | **103** | 55 | <sub>Stockholm, Sweden</sub> |
 | 936 | [Patrik Jansson](https://github.com/patrikja) <sub>&#64;patrikja</sub> | **103** | 55 | <sub>Göteborg, Sweden</sub> |
-| 937 | [Oskar Eriksson](https://github.com/Theodeus) <sub>&#64;Theodeus</sub> | **103** | 36 | <sub>Sweden</sub> |
+| 937 | [Numan BALIK](https://github.com/numanbalik-web) <sub>&#64;numanbalik-web</sub> | **103** | 35 | <sub>Sweden 🇸🇪</sub> |
 | 938 | [Elis Hirwing](https://github.com/etu) <sub>&#64;etu</sub> | **103** | 33 | <sub>Arvika, Sweden</sub> |
 | 939 | [Paris Carbone](https://github.com/senorcarbone) <sub>&#64;senorcarbone</sub> | **103** | 26 | <sub>Stockholm</sub> |
 | 940 | [Daniel Eklöf](https://github.com/dnkl) <sub>&#64;dnkl</sub> | **103** | 15 | <sub>Stockholm</sub> |
@@ -1605,7 +1605,7 @@
 | 947 | [Albert Örwall](https://github.com/aorwall) <sub>&#64;aorwall</sub> | **102** | 46 | <sub>Göteborg</sub> |
 | 948 | [Craig Taverner](https://github.com/craigtaverner) <sub>&#64;craigtaverner</sub> | **102** | 41 | <sub>Helsingborg, Sweden</sub> |
 | 949 | [Patrik Göthe](https://github.com/gopatrik) <sub>&#64;gopatrik</sub> | **102** | 38 | <sub>Gothenburg, Sweden</sub> |
-| 950 | [Numan BALIK](https://github.com/numanbalik-web) <sub>&#64;numanbalik-web</sub> | **102** | 35 | <sub>Sweden 🇸🇪</sub> |
+| 950 | [Oskar Eriksson](https://github.com/Theodeus) <sub>&#64;Theodeus</sub> | **102** | 36 | <sub>Sweden</sub> |
 | 951 | [Hannes Ovrén](https://github.com/hovren) <sub>&#64;hovren</sub> | **102** | 25 | <sub>Linköping, Sweden</sub> |
 | 952 | [Jacob Lauritzen](https://github.com/Jacse) <sub>&#64;Jacse</sub> | **102** | 18 | <sub>Sweden</sub> |
 | 953 | [Axel Liljencrantz](https://github.com/liljencrantz) <sub>&#64;liljencrantz</sub> | **102** | 15 | <sub>Stockholm</sub> |
@@ -1621,7 +1621,7 @@
 | 963 | [Olle Lauri Boström](https://github.com/ollelauribostrom) <sub>&#64;ollelauribostrom</sub> | **101** | 60 | <sub>Stockholm, Sweden</sub> |
 | 964 | [Pierre](https://github.com/PierreMesure) <sub>&#64;PierreMesure</sub> | **101** | 48 | <sub>Stockholm</sub> |
 | 965 | [Shubham Zanwar](https://github.com/shubhamzanwar) <sub>&#64;shubhamzanwar</sub> | **101** | 48 | <sub>Stockholm, Sweden</sub> |
-| 966 | [Vincent W](https://github.com/BullishVince) <sub>&#64;BullishVince</sub> | **101** | 42 | <sub>Stockholm, Sweden</sub> |
+| 966 | [Vincent W](https://github.com/BullishVince) <sub>&#64;BullishVince</sub> | **101** | 43 | <sub>Stockholm, Sweden</sub> |
 | 967 | [Enrico Campidoglio](https://github.com/ecampidoglio) <sub>&#64;ecampidoglio</sub> | **101** | 16 | <sub>Lund, Sweden</sub> |
 | 968 | [Johnie Hjelm](https://github.com/johnie) <sub>&#64;johnie</sub> | **100** | 197 | <sub>Sweden</sub> |
 | 969 | [Andreas Stenius](https://github.com/kaos) <sub>&#64;kaos</sub> | **100** | 147 | <sub>Visby, Gotland, Sweden</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,345 attributed developers are tracked; the cutoff is 98 followers.
+- Organizations are excluded. 2,368 attributed developers are tracked; the cutoff is 98 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

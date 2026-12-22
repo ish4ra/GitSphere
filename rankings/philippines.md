@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,14 +319,14 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/baudm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baudm/parseq"><b>baudm/parseq</b></a><br><sub>Scene Text Recognition with Permuted Autoregressive Sequence Models (ECCV 2022)</sub></td>
-<td align="right"><b>754</b></td>
+<td align="right"><b>755</b></td>
 <td align="right">162</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/seroval"><b>lxsmnsyc/seroval</b></a><br><sub>Stringify JS values</sub></td>
-<td align="right"><b>752</b></td>
+<td align="right"><b>753</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>

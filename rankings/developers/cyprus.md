@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 739</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 747</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -740,9 +740,9 @@
 | 106 | [Sergei Jeihala](https://github.com/sergejey) <sub>&#64;sergejey</sub> | **78** | 108 | <sub>Larnaca, Cyprus</sub> |
 | 107 | [Arseny Vakhrushev](https://github.com/neoxic) <sub>&#64;neoxic</sub> | **78** | 20 | <sub>Cyprus</sub> |
 | 108 | [Marcel Scherf](https://github.com/the-architect) <sub>&#64;the-architect</sub> | **78** | 16 | <sub>Larnaca, Cyprus</sub> |
-| 109 | [Michael Kuzmin](https://github.com/mkuzmin) <sub>&#64;mkuzmin</sub> | **78** | 13 | <sub>Cyprus</sub> |
-| 110 | [Alain Paul](https://github.com/apmastering) <sub>&#64;apmastering</sub> | **78** | 4 | <sub>Cyprus</sub> |
-| 111 | [Grigoriy Skobelev](https://github.com/GSkoba) <sub>&#64;GSkoba</sub> | **77** | 73 | <sub>Limassol, Cyprus</sub> |
+| 109 | [Alain Paul](https://github.com/apmastering) <sub>&#64;apmastering</sub> | **78** | 4 | <sub>Cyprus</sub> |
+| 110 | [Grigoriy Skobelev](https://github.com/GSkoba) <sub>&#64;GSkoba</sub> | **77** | 73 | <sub>Limassol, Cyprus</sub> |
+| 111 | [Michael Kuzmin](https://github.com/mkuzmin) <sub>&#64;mkuzmin</sub> | **77** | 13 | <sub>Cyprus</sub> |
 | 112 | [berpress](https://github.com/berpress) <sub>&#64;berpress</sub> | **76** | 72 | <sub>Cyprus</sub> |
 | 113 | [Oleg](https://github.com/opedge) <sub>&#64;opedge</sub> | **75** | 15 | <sub>Cyprus</sub> |
 | 114 | [Sergey Fionov](https://github.com/sfionov) <sub>&#64;sfionov</sub> | **74** | 46 | <sub>Cyprus</sub> |

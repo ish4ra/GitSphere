@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 621</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 626</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1349,11 +1349,11 @@
 | 699 | [Eliazar Melendez](https://github.com/Eliazar) <sub>&#64;Eliazar</sub> | **3** | 12 | <sub>San Pedro Sula, Honduras</sub> |
 | 700 | [Sergio Enrique Romero](https://github.com/sergio99nv) <sub>&#64;sergio99nv</sub> | **3** | 12 | <sub>honduras</sub> |
 | 701 | [Yuri Mendoza García](https://github.com/ymendozahn) <sub>&#64;ymendozahn</sub> | **3** | 12 | <sub>Tegucigalpa, Honduras</sub> |
-| 702 | [Atalia Moreno](https://github.com/21atalia) <sub>&#64;21atalia</sub> | **3** | 11 | <sub>Honduras</sub> |
-| 703 | [Agrega](https://github.com/agrega-dev) <sub>&#64;agrega-dev</sub> | **3** | 11 | <sub>Tegucigalpa</sub> |
-| 704 | [Gabriel Aguilar](https://github.com/gvarela90) <sub>&#64;gvarela90</sub> | **3** | 11 | <sub>Honduras</sub> |
-| 705 | [Moises Elvir](https://github.com/MoisesElvir) <sub>&#64;MoisesElvir</sub> | **3** | 11 | <sub>Tegucigalpa, Honduras</sub> |
-| 706 | [Cristhian Castañeda](https://github.com/ziblack96) <sub>&#64;ziblack96</sub> | **3** | 11 | <sub>San Pedro Sula, Honduras</sub> |
+| 702 | [Cristhian Castañeda](https://github.com/ziblack96) <sub>&#64;ziblack96</sub> | **3** | 12 | <sub>San Pedro Sula, Honduras</sub> |
+| 703 | [Atalia Moreno](https://github.com/21atalia) <sub>&#64;21atalia</sub> | **3** | 11 | <sub>Honduras</sub> |
+| 704 | [Agrega](https://github.com/agrega-dev) <sub>&#64;agrega-dev</sub> | **3** | 11 | <sub>Tegucigalpa</sub> |
+| 705 | [Gabriel Aguilar](https://github.com/gvarela90) <sub>&#64;gvarela90</sub> | **3** | 11 | <sub>Honduras</sub> |
+| 706 | [Moises Elvir](https://github.com/MoisesElvir) <sub>&#64;MoisesElvir</sub> | **3** | 11 | <sub>Tegucigalpa, Honduras</sub> |
 | 707 | [Chajtur-py](https://github.com/Chajtur01) <sub>&#64;Chajtur01</sub> | **3** | 10 | <sub>Honduras</sub> |
 | 708 | [joseluisjobs](https://github.com/joseluisjobs) <sub>&#64;joseluisjobs</sub> | **3** | 10 | <sub>Honduras</sub> |
 | 709 | [Ivan Castillo](https://github.com/IP-M-HND) <sub>&#64;IP-M-HND</sub> | **3** | 9 | <sub>Honduras</sub> |

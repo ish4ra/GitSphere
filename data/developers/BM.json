@@ -86,7 +86,7 @@
   {"rank":77,"id":"MDQ6VXNlcjQ5MjQxMDM=","login":"cpedro","name":"Chris Pedro","url":"https://github.com/cpedro","avatarUrl":"https://avatars.githubusercontent.com/u/4924103?s=80&v=4","followers":2,"publicRepos":24,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":78,"id":"MDQ6VXNlcjIyMTA3MDgz","login":"dotbm","name":"dot bm ltd.","url":"https://github.com/dotbm","avatarUrl":"https://avatars.githubusercontent.com/u/22107083?s=80&v=4","followers":2,"publicRepos":22,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":79,"id":"MDQ6VXNlcjcyODA5MjI0","login":"abbyex","name":"Abigail Exon","url":"https://github.com/abbyex","avatarUrl":"https://avatars.githubusercontent.com/u/72809224?s=80&v=4","followers":2,"publicRepos":10,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
-  {"rank":80,"id":"MDQ6VXNlcjEwODM0OTM1","login":"djrarky","name":null,"url":"https://github.com/djrarky","avatarUrl":"https://avatars.githubusercontent.com/u/10834935?s=80&v=4","followers":2,"publicRepos":10,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":80,"id":"MDQ6VXNlcjEwODM0OTM1","login":"djrarky","name":null,"url":"https://github.com/djrarky","avatarUrl":"https://avatars.githubusercontent.com/u/10834935?s=80&v=4","followers":2,"publicRepos":10,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":81,"id":"U_kgDODsXciw","login":"nL6767","name":"nL6767","url":"https://github.com/nL6767","avatarUrl":"https://avatars.githubusercontent.com/u/247848075?s=80&v=4","followers":2,"publicRepos":9,"location":"Bermudas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":82,"id":"MDQ6VXNlcjcwNTcyNjE1","login":"Jerkx","name":"JerkKids","url":"https://github.com/Jerkx","avatarUrl":"https://avatars.githubusercontent.com/u/70572615?s=80&v=4","followers":2,"publicRepos":8,"location":"Bermuda Triangle","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":83,"id":"U_kgDODsEgUQ","login":"reddy-eimann","name":null,"url":"https://github.com/reddy-eimann","avatarUrl":"https://avatars.githubusercontent.com/u/247537745?s=80&v=4","followers":2,"publicRepos":7,"location":"Hamilton, Bermuda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
@@ -283,8 +283,8 @@
   {"rank":274,"id":"MDQ6VXNlcjgwNDI0NTg4","login":"WarwickCapital","name":null,"url":"https://github.com/WarwickCapital","avatarUrl":"https://avatars.githubusercontent.com/u/80424588?s=80&v=4","followers":0,"publicRepos":0,"location":"The Swan Building, 26 Victoria St., Hamilton HM12, Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":275,"id":"U_kgDOCifbvQ","login":"WhimTheRaven","name":"WhimTheRaven","url":"https://github.com/WhimTheRaven","avatarUrl":"https://avatars.githubusercontent.com/u/170384317?s=80&v=4","followers":0,"publicRepos":0,"location":"bermuda triangle","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "775dba9f43229f1a",
-"updatedAt": "2026-12-22T05:52:54.146Z",
+"contentHash": "4fc8aad73daab7d4",
+"updatedAt": "2026-12-22T07:10:29.364Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T05:52:54.146Z"
+"generatedAt": "2026-12-22T07:10:29.364Z"
 }

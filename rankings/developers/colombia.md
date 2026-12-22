@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 833</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jkdevcode"><img src="https://avatars.githubusercontent.com/u/174388386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkdevcode"><b>Dario Zamora</b></a><br><sub>&#64;jkdevcode</sub></td>
-<td align="right"><b>7,795</b></td>
+<td align="right"><b>7,796</b></td>
 <td align="right">39</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -940,17 +940,17 @@
 | 298 | [DevDiego](https://github.com/Dev-Diego) <sub>&#64;Dev-Diego</sub> | **104** | 5 | <sub>Colombia</sub> |
 | 299 | [Fray Leon Osorio Rivera](https://github.com/frayosorio) <sub>&#64;frayosorio</sub> | **103** | 219 | <sub>Medellín</sub> |
 | 300 | [Carlos Marrugo](https://github.com/Carlos-Marrugo) <sub>&#64;Carlos-Marrugo</sub> | **103** | 103 | <sub>Colombia, Cartagena</sub> |
-| 301 | [Kevin Hernández](https://github.com/kevteg) <sub>&#64;kevteg</sub> | **103** | 56 | <sub>Medellin</sub> |
-| 302 | [Sebastian Rojo](https://github.com/arpagon) <sub>&#64;arpagon</sub> | **102** | 90 | <sub>medellin, colombia</sub> |
-| 303 | [Cristian Gómez](https://github.com/go-cristian) <sub>&#64;go-cristian</sub> | **102** | 78 | <sub>Medellin</sub> |
+| 301 | [Sebastian Rojo](https://github.com/arpagon) <sub>&#64;arpagon</sub> | **102** | 90 | <sub>medellin, colombia</sub> |
+| 302 | [Cristian Gómez](https://github.com/go-cristian) <sub>&#64;go-cristian</sub> | **102** | 78 | <sub>Medellin</sub> |
+| 303 | [Kevin Hernández](https://github.com/kevteg) <sub>&#64;kevteg</sub> | **102** | 56 | <sub>Medellin</sub> |
 | 304 | [Douglas Fugazi](https://github.com/fugazi) <sub>&#64;fugazi</sub> | **102** | 19 | <sub>Medellin, Colombia</sub> |
 | 305 | [Daniel Lozano Navas](https://github.com/DLozanoNavas) <sub>&#64;DLozanoNavas</sub> | **101** | 38 | <sub>Medellín, Colombia</sub> |
 | 306 | [Moisés Cantillo](https://github.com/moicanbas) <sub>&#64;moicanbas</sub> | **101** | 35 | <sub>Barranquilla</sub> |
 | 307 | [Camesenin](https://github.com/camesenin) <sub>&#64;camesenin</sub> | **101** | 22 | <sub>Colombia</sub> |
-| 308 | [Daniel Valencia](https://github.com/dafevara) <sub>&#64;dafevara</sub> | **101** | 14 | <sub>Colombia</sub> |
-| 309 | [William Held](https://github.com/Helw150) <sub>&#64;Helw150</sub> | **100** | 95 | <sub>ATL/MPK</sub> |
-| 310 | [Fabián Barrera Prieto](https://github.com/FBarreraP) <sub>&#64;FBarreraP</sub> | **100** | 21 | <sub>Bogotá, Colombia</sub> |
-| 311 | [David Arias Fuentes](https://github.com/david4tech) <sub>&#64;david4tech</sub> | **100** | 17 | <sub>Medellín</sub> |
+| 308 | [William Held](https://github.com/Helw150) <sub>&#64;Helw150</sub> | **100** | 95 | <sub>ATL/MPK</sub> |
+| 309 | [Fabián Barrera Prieto](https://github.com/FBarreraP) <sub>&#64;FBarreraP</sub> | **100** | 21 | <sub>Bogotá, Colombia</sub> |
+| 310 | [David Arias Fuentes](https://github.com/david4tech) <sub>&#64;david4tech</sub> | **100** | 17 | <sub>Medellín</sub> |
+| 311 | [Daniel Valencia](https://github.com/dafevara) <sub>&#64;dafevara</sub> | **100** | 14 | <sub>Colombia</sub> |
 | 312 | [JA&#95;DevAndGames](https://github.com/jadevandgames8518) <sub>&#64;jadevandgames8518</sub> | **100** | 13 | <sub>Bogota</sub> |
 | 313 | [Alex Ramirez](https://github.com/RamirezAlex) <sub>&#64;RamirezAlex</sub> | **99** | 78 | <sub>Medellin, Colombia</sub> |
 | 314 | [Johann Perez E](https://github.com/johannpereze) <sub>&#64;johannpereze</sub> | **99** | 59 | <sub>Medellín. Colombia</sub> |

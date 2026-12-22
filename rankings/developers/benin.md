@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 715</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><a href="https://github.com/Zchristian955"><img src="https://avatars.githubusercontent.com/u/72617790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zchristian955"><b>Kevin Christian ZANOU</b></a><br><sub>&#64;Zchristian955</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">110</td>
+<td><sub>Benin</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><a href="https://github.com/devalade"><img src="https://avatars.githubusercontent.com/u/74435372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devalade"><b>Alade YESSOUFOU</b></a><br><sub>&#64;devalade</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">201</td>
 <td><sub>Cotonou,Littoral, Benin</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><a href="https://github.com/Zchristian955"><img src="https://avatars.githubusercontent.com/u/72617790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zchristian955"><b>Kevin Christian ZANOU</b></a><br><sub>&#64;Zchristian955</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">110</td>
-<td><sub>Benin</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><a href="https://github.com/Marcellin752"><img src="https://avatars.githubusercontent.com/u/234269276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcellin752"><b>Ipamma Marcellin SAMBIENI</b></a><br><sub>&#64;Marcellin752</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Cotonou, Bénin</sub></td>
 </tr>
 <tr>

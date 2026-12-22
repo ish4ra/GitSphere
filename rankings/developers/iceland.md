@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 661</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 667</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/Sawraphlaser"><img src="https://avatars.githubusercontent.com/u/161973724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sawraphlaser"><b>⋆.˚ FRET // SAWW &lt; ! ⋆˚࿔</b></a><br><sub>&#64;Sawraphlaser</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">1</td>
-<td><sub>&#64; Island &#91; GTC , FTS ,, &#93; ,. Docks ,. JJBA Area…</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/kristjanmik"><img src="https://avatars.githubusercontent.com/u/911107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristjanmik"><b>Kristján Ingi Mikaelsson</b></a><br><sub>&#64;kristjanmik</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">40</td>
 <td><sub>Reykjavík</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/Sawraphlaser"><img src="https://avatars.githubusercontent.com/u/161973724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sawraphlaser"><b>⋆.˚ FRET // SAWW &lt; ! ⋆˚࿔</b></a><br><sub>&#64;Sawraphlaser</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">1</td>
+<td><sub>&#64; Island &#91; GTC , FTS ,, &#93; ,. Docks ,. JJBA Area…</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>

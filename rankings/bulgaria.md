@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 807</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 813</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/irusanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/irusanov/ZenTimings"><b>irusanov/ZenTimings</b></a></td>
-<td align="right"><b>757</b></td>
+<td align="right"><b>758</b></td>
 <td align="right">37</td>
 <td>C#</td>
 </tr>
@@ -669,14 +669,14 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/ivaylokenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivaylokenov/MyTested.WebApi"><b>ivaylokenov/MyTested.WebApi</b></a><br><sub>Fluent testing framework for ASP.NET Web API 2.</sub></td>
-<td align="right"><b>749</b></td>
+<td align="right"><b>748</b></td>
 <td align="right">81</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Roobyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roobyx/awesome-game-design"><b>Roobyx/awesome-game-design</b></a><br><sub>A comprehensive list of Game Design related learning materials, examples and tools.</sub></td>
-<td align="right"><b>739</b></td>
+<td align="right"><b>744</b></td>
 <td align="right">59</td>
 <td>—</td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/abdonkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdonkov/DSA"><b>abdonkov/DSA</b></a><br><sub>Data structures and algorithms in C#</sub></td>
-<td align="right"><b>711</b></td>
+<td align="right"><b>710</b></td>
 <td align="right">118</td>
 <td>C#</td>
 </tr>

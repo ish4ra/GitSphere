@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 801</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 809</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -578,23 +578,23 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
-<td align="right"><b>713</b></td>
-<td align="right">38</td>
+<td align="right"><b>722</b></td>
+<td align="right">40</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/pinterf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pinterf/xy-VSFilter"><b>pinterf/xy-VSFilter</b></a><br><sub>xy-VSFilter</sub></td>
+<td align="right"><b>705</b></td>
+<td align="right">29</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/RobertoBenjami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobertoBenjami/stm32_graphics_display_drivers"><b>RobertoBenjami/stm32&#95;graphics&#95;display&#95;drivers</b></a><br><sub>STM32 LCD drivers (currently: spi(dma), gpio, fsmc(dma), st7735, st7783, ili9325, ili9328, ili9341, ili9486, ili9488, h…</sub></td>
 <td align="right"><b>704</b></td>
 <td align="right">123</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/pinterf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pinterf/xy-VSFilter"><b>pinterf/xy-VSFilter</b></a><br><sub>xy-VSFilter</sub></td>
-<td align="right"><b>704</b></td>
-<td align="right">29</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">83</td>

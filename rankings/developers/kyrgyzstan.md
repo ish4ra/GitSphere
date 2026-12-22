@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 555</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/zoxon"><img src="https://avatars.githubusercontent.com/u/3866196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zoxon"><b>Zoxon</b></a><br><sub>&#64;zoxon</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Bishkek, KG</sub></td>
 </tr>
 <tr>
@@ -1426,9 +1426,9 @@
 | 768 | [Aziret](https://github.com/Aziret890) <sub>&#64;Aziret890</sub> | **7** | 30 | <sub>Kyrgyztan, Bishkek</sub> |
 | 769 | [Beka](https://github.com/beka009-12) <sub>&#64;beka009-12</sub> | **7** | 30 | <sub>Bishkek</sub> |
 | 770 | [Erik Sultanaliev](https://github.com/ersul4ik) <sub>&#64;ersul4ik</sub> | **7** | 30 | <sub>Bishkek</sub> |
-| 771 | [Ulan Ashirov](https://github.com/UlanAshirov) <sub>&#64;UlanAshirov</sub> | **7** | 30 | <sub>Kyrgyzstan/Bishkek</sub> |
-| 772 | [damilurg](https://github.com/damilurg) <sub>&#64;damilurg</sub> | **7** | 29 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 773 | [Shumkarbek Barpyev](https://github.com/shumkar-barpiev) <sub>&#64;shumkar-barpiev</sub> | **7** | 29 | <sub>Bishkek</sub> |
+| 771 | [Shumkarbek Barpyev](https://github.com/shumkar-barpiev) <sub>&#64;shumkar-barpiev</sub> | **7** | 30 | <sub>Bishkek</sub> |
+| 772 | [Ulan Ashirov](https://github.com/UlanAshirov) <sub>&#64;UlanAshirov</sub> | **7** | 30 | <sub>Kyrgyzstan/Bishkek</sub> |
+| 773 | [damilurg](https://github.com/damilurg) <sub>&#64;damilurg</sub> | **7** | 29 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 774 | [Руслан](https://github.com/windvenx) <sub>&#64;windvenx</sub> | **7** | 29 | <sub>Bishkek</sub> |
 | 775 | [Aliste Werner](https://github.com/aliste-werner) <sub>&#64;aliste-werner</sub> | **7** | 27 | <sub>Kyrgyzstan</sub> |
 | 776 | [Faisal Iraqi](https://github.com/faisaliraqi99) <sub>&#64;faisaliraqi99</sub> | **7** | 27 | <sub>Kyrgyzstan</sub> |

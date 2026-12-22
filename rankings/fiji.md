@@ -563,31 +563,31 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/TroveXsc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TroveXsc/grok-bot-free"><b>TroveXsc/grok-bot-free</b></a><br><sub>Use Grok Bot without sign-in, connect custom models, and run a self-hosted desktop with persistent workspaces. For lear…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/m986883511.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m986883511/KingGloryBrushCoins"><b>m986883511/KingGloryBrushCoins</b></a><br><sub>a easy scipt that can brush gold coins in king glory</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/c-Academic"><b>mucsbr/c-Academic</b></a><br><sub>啥都不是</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/SMani0547.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SMani0547/PacMan"><b>SMani0547/PacMan</b></a><br><sub>COUNTERPOINT PAC-MAN ARCADE: a Pac-Man game with ghost AI, difficulty modes and a company leaderboard.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/TroveXsc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TroveXsc/grok-bot-free"><b>TroveXsc/grok-bot-free</b></a><br><sub>Use Grok Bot without sign-in, connect custom models, and run a self-hosted desktop with persistent workspaces. For lear…</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">2</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -753,7 +753,7 @@
 | Dart | 1 | ▍ | 9 | #46 <a href="https://github.com/coderlfm/luckin-coffee">coderlfm/luckin-coffee</a> |
 | Svelte | 1 | ▍ | 9 | #45 <a href="https://github.com/anav5704/links.anav.dev">anav5704/links.anav.dev</a> |
 | Scheme | 1 | ▍ | 6 | #72 <a href="https://github.com/Geekmaxxer/GTA5NX-MG-Menu">Geekmaxxer/GTA5NX-MG-Menu</a> |
-| Go | 1 | ▍ | 5 | #79 <a href="https://github.com/mucsbr/c-Academic">mucsbr/c-Academic</a> |
+| Go | 1 | ▍ | 5 | #80 <a href="https://github.com/mucsbr/c-Academic">mucsbr/c-Academic</a> |
 | PHP | 1 | ▍ | 5 | #83 <a href="https://github.com/gurlan/dream">gurlan/dream</a> |
 | Scilab | 1 | ▍ | 5 | #75 <a href="https://github.com/anuraganands/SMOTified-GAN_release_version">anuraganands/SMOTified-GAN&#95;release&#95;vers…</a> |
 

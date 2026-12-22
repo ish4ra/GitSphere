@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -991,10 +991,10 @@
 | 349 | [Egon Willighagen](https://github.com/egonw) <sub>&#64;egonw</sub> | **330** | 676 | <sub>Maastricht, The Netherlands</sub> |
 | 350 | [Wesley Van Neck](https://github.com/WesleyVanNeck) <sub>&#64;WesleyVanNeck</sub> | **330** | 171 | <sub>The NetherLands</sub> |
 | 351 | [Miguel Sozinho Ramalho](https://github.com/msramalho) <sub>&#64;msramalho</sub> | **330** | 73 | <sub>&#64;Netherlands</sub> |
-| 352 | [Steven](https://github.com/dotnetjunkie) <sub>&#64;dotnetjunkie</sub> | **329** | 49 | <sub>The Netherlands</sub> |
-| 353 | [Ross Tuck](https://github.com/rosstuck) <sub>&#64;rosstuck</sub> | **329** | 41 | <sub>Utrecht</sub> |
-| 354 | [Alex Vasilkov](https://github.com/alexvasilkov) <sub>&#64;alexvasilkov</sub> | **329** | 16 | <sub>Netherlands</sub> |
-| 355 | [Yadagiri Reddy](https://github.com/YadaGiriReddy) <sub>&#64;YadaGiriReddy</sub> | **329** | 10 | <sub>Amsterdam, Netherlands</sub> |
+| 352 | [Yadagiri Reddy](https://github.com/YadaGiriReddy) <sub>&#64;YadaGiriReddy</sub> | **330** | 10 | <sub>Amsterdam, Netherlands</sub> |
+| 353 | [Steven](https://github.com/dotnetjunkie) <sub>&#64;dotnetjunkie</sub> | **329** | 49 | <sub>The Netherlands</sub> |
+| 354 | [Ross Tuck](https://github.com/rosstuck) <sub>&#64;rosstuck</sub> | **329** | 41 | <sub>Utrecht</sub> |
+| 355 | [Alex Vasilkov](https://github.com/alexvasilkov) <sub>&#64;alexvasilkov</sub> | **329** | 16 | <sub>Netherlands</sub> |
 | 356 | [Klaas Schoute](https://github.com/klaasnicolaas) <sub>&#64;klaasnicolaas</sub> | **328** | 88 | <sub>Amstelveen, The Netherlands</sub> |
 | 357 | [Subhaditya Mukherjee](https://github.com/SubhadityaMukherjee) <sub>&#64;SubhadityaMukherjee</sub> | **328** | 59 | <sub>Netherlands</sub> |
 | 358 | [frk1](https://github.com/frk1) <sub>&#64;frk1</sub> | **328** | 40 | <sub>Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,418 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,419 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

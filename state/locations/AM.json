@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:47:54.011Z",
 "terms": {"count":135,"fingerprint":"135:912fe589"},
-"termIndex": 17,
-"specIndex": 1,
-"active": null,
+"termIndex": 20,
+"specIndex": 0,
+"active": {"term":"Yerevan","kind":"users","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T06:51:53.587Z","stats":{"splits":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":246,"pages":214,"accounts":7827},
-"updatedAt": "2026-12-22T04:50:01.126Z"
+"stats": {"requests":252,"pages":219,"accounts":7829},
+"updatedAt": "2026-12-22T06:51:53.587Z"
 }

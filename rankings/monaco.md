@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/iho-ohi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iho-ohi/S-101_Portrayal-Catalogue"><b>iho-ohi/S-101&#95;Portrayal-Catalogue</b></a><br><sub>Space to discuss and review IHO S-101 Portrayal Catalogue</sub></td>
-<td align="right"><b>62</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">20</td>
 <td>Lua</td>
 </tr>
@@ -735,7 +735,7 @@
 | No language detected | 22 | ████████ | 347 | #8 <a href="https://github.com/openrasta/openrasta">openrasta/openrasta</a> |
 | Python | 11 | ████ | 539 | #1 <a href="https://github.com/flowkeeper-org/fk-desktop">flowkeeper-org/fk-desktop</a> |
 | JavaScript | 8 | ██▉ | 293 | #5 <a href="https://github.com/Orion98MC/node_rrd">Orion98MC/node&#95;rrd</a> |
-| Lua | 8 | ██▉ | 188 | #11 <a href="https://github.com/iho-ohi/S-101_Portrayal-Catalogue">iho-ohi/S-101&#95;Portrayal-Catalogue</a> |
+| Lua | 8 | ██▉ | 189 | #11 <a href="https://github.com/iho-ohi/S-101_Portrayal-Catalogue">iho-ohi/S-101&#95;Portrayal-Catalogue</a> |
 | HTML | 7 | ██▌ | 82 | #19 <a href="https://github.com/iho-ohi/S100Resources">iho-ohi/S100Resources</a> |
 | C# | 6 | ██▏ | 296 | #2 <a href="https://github.com/openrasta/archived-openrasta-legacy">openrasta/archived-openrasta-legacy</a> |
 | TypeScript | 6 | ██▏ | 179 | #6 <a href="https://github.com/LovelessCodes/hono-better-auth">LovelessCodes/hono-better-auth</a> |

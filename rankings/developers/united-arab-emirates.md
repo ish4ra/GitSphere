@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 715</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/echo724"><img src="https://avatars.githubusercontent.com/u/50057022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/echo724"><b>Eun-chan Cho</b></a><br><sub>&#64;echo724</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">70</td>
 <td><sub>Dubai, UAE</sub></td>
 </tr>
@@ -1001,10 +1001,10 @@
 | 359 | [Nadezhda R.](https://github.com/ladamalina) <sub>&#64;ladamalina</sub> | **102** | 50 | <sub>Dubai, United Arab Emirates</sub> |
 | 360 | [Siamak Rostami](https://github.com/siamakrostami) <sub>&#64;siamakrostami</sub> | **102** | 31 | <sub>Dubai, United Arab Emirates</sub> |
 | 361 | [Anuar Aimoldin](https://github.com/sneddy) <sub>&#64;sneddy</sub> | **102** | 23 | <sub>United Arab Emirates</sub> |
-| 362 | [Mateusz Sokola](https://github.com/mateuszsokola) <sub>&#64;mateuszsokola</sub> | **102** | 8 | <sub>Dubai</sub> |
-| 363 | [&quot;NAME&quot;](https://github.com/NAME0x0) <sub>&#64;NAME0x0</sub> | **101** | 60 | <sub>Dubai</sub> |
-| 364 | [Bashar Alhafni](https://github.com/balhafni) <sub>&#64;balhafni</sub> | **101** | 40 | <sub>Abu Dhabi</sub> |
-| 365 | [Faiz Hameed](https://github.com/faizhameed) <sub>&#64;faizhameed</sub> | **100** | 136 | <sub>Dubai, United Arab Emirates</sub> |
+| 362 | [Mateusz Sokola](https://github.com/mateuszsokola) <sub>&#64;mateuszsokola</sub> | **102** | 9 | <sub>Dubai</sub> |
+| 363 | [Bashar Alhafni](https://github.com/balhafni) <sub>&#64;balhafni</sub> | **101** | 40 | <sub>Abu Dhabi</sub> |
+| 364 | [Faiz Hameed](https://github.com/faizhameed) <sub>&#64;faizhameed</sub> | **100** | 136 | <sub>Dubai, United Arab Emirates</sub> |
+| 365 | [&quot;NAME&quot;](https://github.com/NAME0x0) <sub>&#64;NAME0x0</sub> | **100** | 60 | <sub>Dubai</sub> |
 | 366 | [Martín Bravo](https://github.com/MartinEBravo) <sub>&#64;MartinEBravo</sub> | **100** | 52 | <sub>Abu Dhabi</sub> |
 | 367 | [Ahmed Al Mansoori](https://github.com/tanalexqjdu) <sub>&#64;tanalexqjdu</sub> | **100** | 15 | <sub>Dubai, United Arab Emirates</sub> |
 | 368 | [Vany Serezhkin](https://github.com/Vany) <sub>&#64;Vany</sub> | **99** | 51 | <sub>Dubai</sub> |
@@ -1019,7 +1019,7 @@
 | 377 | [Odey Abdalrahman](https://github.com/odeyAbdulrahman) <sub>&#64;odeyAbdulrahman</sub> | **96** | 24 | <sub>UAE</sub> |
 | 378 | [Alfer Jay Salvador](https://github.com/alferjay) <sub>&#64;alferjay</sub> | **95** | 7 | <sub>United Arab Emirates</sub> |
 | 379 | [Ibrahim Konsowa](https://github.com/imkonsowa) <sub>&#64;imkonsowa</sub> | **95** | 6 | <sub>Abu Dhabi, UAE</sub> |
-| 380 | [Dr. Artem Shelmanov](https://github.com/IINemo) <sub>&#64;IINemo</sub> | **94** | 49 | <sub>United Arab Emirates</sub> |
+| 380 | [Dr. Artem Shelmanov](https://github.com/IINemo) <sub>&#64;IINemo</sub> | **93** | 49 | <sub>United Arab Emirates</sub> |
 | 381 | [Sachin Duhan](https://github.com/sachin-duhan) <sub>&#64;sachin-duhan</sub> | **93** | 0 | <sub>Abu Dhabi</sub> |
 | 382 | [Mohammed Omer](https://github.com/mhmdomer) <sub>&#64;mhmdomer</sub> | **92** | 25 | <sub>Abu Dhabi, UAE</sub> |
 | 383 | [M. Furqan Siddiqui](https://github.com/furqansiddiqui) <sub>&#64;furqansiddiqui</sub> | **91** | 35 | <sub>Dubai, UAE</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,022 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,037 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 0 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

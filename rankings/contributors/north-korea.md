@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 584</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 209</sub> |
+| <a href="../north-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/north-korea.md">👥<br><sub>Developers</sub><br><sub>🟡 584</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 211</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>209</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>211</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KP.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–209
+### Ranks 101–211
 
 <details>
-<summary><b>Ranks 101–209</b></summary>
+<summary><b>Ranks 101–211</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -980,69 +980,71 @@
 | 144 | [Arthur plens](https://github.com/Artzin-brKset) <sub>&#64;Artzin-brKset</sub> | **2** | 0 | 0 | 0 | 0 |
 | 145 | [stroopwafel-gaming](https://github.com/stroopwafel-gaming) <sub>&#64;stroopwafel-gaming</sub> | **2** | 0 | 0 | 0 | 0 |
 | 146 | [Eden San](https://github.com/sydgeek) <sub>&#64;sydgeek</sub> | **2** | 0 | 0 | 0 | 0 |
-| 147 | [Jacob Nørgaard](https://github.com/jacobbreumnoergaard-commits) <sub>&#64;jacobbreumnoergaard-commits</sub> | **2** | 0 | 0 | 0 | 0 |
-| 148 | [Gamer149](https://github.com/methegamer149-ctrl) <sub>&#64;methegamer149-ctrl</sub> | **2** | 0 | 0 | 0 | 1 |
-| 149 | [soonsolid-yesen](https://github.com/yes-en) <sub>&#64;yes-en</sub> | **2** | 0 | 0 | 0 | 1 |
-| 150 | [MyeongGun Kim](https://github.com/x1hy9) <sub>&#64;x1hy9</sub> | **1** | 0 | 0 | 0 | 0 |
-| 151 | [chihongze](https://github.com/chihongze) <sub>&#64;chihongze</sub> | **1** | 0 | 0 | 0 | 0 |
-| 152 | [Scott](https://github.com/witnessai) <sub>&#64;witnessai</sub> | **1** | 0 | 0 | 0 | 0 |
-| 153 | [Lou1s](https://github.com/Lou1sEx) <sub>&#64;Lou1sEx</sub> | **1** | 0 | 0 | 0 | 0 |
-| 154 | [Kim jong-un](https://github.com/AC-Unicorn) <sub>&#64;AC-Unicorn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 155 | [SvmuxTheMaster](https://github.com/SvmuxTheMaster) <sub>&#64;SvmuxTheMaster</sub> | **1** | 0 | 0 | 0 | 1 |
-| 156 | [henxdl](https://github.com/henxdl) <sub>&#64;henxdl</sub> | **1** | 0 | 0 | 0 | 1 |
-| 157 | [Dynamic](https://github.com/DynamiccGD) <sub>&#64;DynamiccGD</sub> | **1** | 0 | 0 | 0 | 0 |
-| 158 | [fl1ppyXD](https://github.com/fl1ppyXD) <sub>&#64;fl1ppyXD</sub> | **1** | 0 | 0 | 0 | 1 |
-| 159 | [MaximePichavant](https://github.com/MaximePichavant) <sub>&#64;MaximePichavant</sub> | **1** | 0 | 0 | 0 | 0 |
-| 160 | [mummyrain](https://github.com/mummyrain) <sub>&#64;mummyrain</sub> | **1** | 0 | 0 | 0 | 1 |
-| 161 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 0 | 0 | 0 | 0 |
-| 162 | [JIANG CHEN](https://github.com/JiangChen404) <sub>&#64;JiangChen404</sub> | **1** | 0 | 0 | 0 | 0 |
-| 163 | [Kim Wang](https://github.com/Kim9wang) <sub>&#64;Kim9wang</sub> | **1** | 0 | 0 | 0 | 1 |
-| 164 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 0 | 0 | 0 | 0 |
-| 165 | [Hoo](https://github.com/surreyskahn) <sub>&#64;surreyskahn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 166 | [0xayesha](https://github.com/0xayesha) <sub>&#64;0xayesha</sub> | **1** | 0 | 0 | 0 | 0 |
-| 167 | [6Donald-Malone2002](https://github.com/6Donald-Malone2002) <sub>&#64;6Donald-Malone2002</sub> | **1** | 0 | 0 | 0 | 0 |
-| 168 | [7-ZhangDylan](https://github.com/7-ZhangDylan) <sub>&#64;7-ZhangDylan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 169 | [AlexRobles2004-Wz](https://github.com/AlexRobles2004-Wz) <sub>&#64;AlexRobles2004-Wz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 170 | [AngryCat](https://github.com/AngryCatOOReal) <sub>&#64;AngryCatOOReal</sub> | **1** | 0 | 0 | 0 | 0 |
-| 171 | [Arocnyx](https://github.com/Arocnyx) <sub>&#64;Arocnyx</sub> | **1** | 0 | 0 | 0 | 0 |
-| 172 | [Ashcroft-Justin19908](https://github.com/Ashcroft-Justin19908) <sub>&#64;Ashcroft-Justin19908</sub> | **1** | 0 | 0 | 0 | 0 |
-| 173 | [CherylWatts1996-Ag](https://github.com/CherylWatts1996-Ag) <sub>&#64;CherylWatts1996-Ag</sub> | **1** | 0 | 0 | 0 | 0 |
-| 174 | [Dr. Klao Dee](https://github.com/ClaudeCodeOpenSource) <sub>&#64;ClaudeCodeOpenSource</sub> | **1** | 0 | 0 | 0 | 0 |
-| 175 | [Crungo Ballstank](https://github.com/crung0) <sub>&#64;crung0</sub> | **1** | 0 | 0 | 0 | 0 |
-| 176 | [Dan-Vazquez21g9](https://github.com/Dan-Vazquez21g9) <sub>&#64;Dan-Vazquez21g9</sub> | **1** | 0 | 0 | 0 | 0 |
-| 177 | [fdz](https://github.com/fdzbyst) <sub>&#64;fdzbyst</sub> | **1** | 0 | 0 | 0 | 0 |
-| 178 | [HeatLair](https://github.com/HeatLair0) <sub>&#64;HeatLair0</sub> | **1** | 0 | 0 | 0 | 0 |
-| 179 | [HoganCarol-1991-KX](https://github.com/HoganCarol-1991-KX) <sub>&#64;HoganCarol-1991-KX</sub> | **1** | 0 | 0 | 0 | 0 |
-| 180 | [Holly-Miller5](https://github.com/Holly-Miller5) <sub>&#64;Holly-Miller5</sub> | **1** | 0 | 0 | 0 | 0 |
-| 181 | [host271314](https://github.com/host271314) <sub>&#64;host271314</sub> | **1** | 0 | 0 | 0 | 0 |
-| 182 | [HSmithCandace](https://github.com/HSmithCandace) <sub>&#64;HSmithCandace</sub> | **1** | 0 | 0 | 0 | 0 |
-| 183 | [J-DeanThomas23](https://github.com/J-DeanThomas23) <sub>&#64;J-DeanThomas23</sub> | **1** | 0 | 0 | 0 | 0 |
-| 184 | [j6OliverAnn-38](https://github.com/j6OliverAnn-38) <sub>&#64;j6OliverAnn-38</sub> | **1** | 0 | 0 | 0 | 0 |
-| 185 | [jdn86ntt5y-lab](https://github.com/jdn86ntt5y-lab) <sub>&#64;jdn86ntt5y-lab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 186 | [JodiBrown1998-C](https://github.com/JodiBrown1998-C) <sub>&#64;JodiBrown1998-C</sub> | **1** | 0 | 0 | 0 | 0 |
-| 187 | [john doe](https://github.com/johnnygreenNK) <sub>&#64;johnnygreenNK</sub> | **1** | 0 | 0 | 0 | 0 |
-| 188 | [Jones-Brooke2004-e](https://github.com/Jones-Brooke2004-e) <sub>&#64;Jones-Brooke2004-e</sub> | **1** | 0 | 0 | 0 | 0 |
-| 189 | [jQAmbeauCatina-29](https://github.com/jQAmbeauCatina-29) <sub>&#64;jQAmbeauCatina-29</sub> | **1** | 0 | 0 | 0 | 0 |
-| 190 | [No one knows me.](https://github.com/K1ttyUwU) <sub>&#64;K1ttyUwU</sub> | **1** | 0 | 0 | 0 | 0 |
-| 191 | [Angelo Garcia](https://github.com/Kim-Il-Sung-1912) <sub>&#64;Kim-Il-Sung-1912</sub> | **1** | 0 | 0 | 0 | 0 |
-| 192 | [LarryConner1999-9X](https://github.com/LarryConner1999-9X) <sub>&#64;LarryConner1999-9X</sub> | **1** | 0 | 0 | 0 | 0 |
-| 193 | [m-DowdyAshley](https://github.com/m-DowdyAshley) <sub>&#64;m-DowdyAshley</sub> | **1** | 0 | 0 | 0 | 0 |
-| 194 | [Martí Carrera](https://github.com/martinator-cmd) <sub>&#64;martinator-cmd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 195 | [MeganParry-Kn](https://github.com/MeganParry-Kn) <sub>&#64;MeganParry-Kn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 196 | [더불어민주당 문재인](https://github.com/MoonJaeInNK) <sub>&#64;MoonJaeInNK</sub> | **1** | 0 | 0 | 0 | 0 |
-| 197 | [OD-Eva-Mazrieva1996](https://github.com/OD-Eva-Mazrieva1996) <sub>&#64;OD-Eva-Mazrieva1996</sub> | **1** | 0 | 0 | 0 | 0 |
-| 198 | [PerkinsChristian-21A9](https://github.com/PerkinsChristian-21A9) <sub>&#64;PerkinsChristian-21A9</sub> | **1** | 0 | 0 | 0 | 0 |
-| 199 | [qjMargaretAnn-23](https://github.com/qjMargaretAnn-23) <sub>&#64;qjMargaretAnn-23</sub> | **1** | 0 | 0 | 0 | 0 |
-| 200 | [rabbidbwabwa](https://github.com/rabbidbwabwa) <sub>&#64;rabbidbwabwa</sub> | **1** | 0 | 0 | 0 | 0 |
-| 201 | [seonnchoo](https://github.com/seonnchoo7234) <sub>&#64;seonnchoo7234</sub> | **1** | 0 | 0 | 0 | 0 |
-| 202 | [Atrona Grizel](https://github.com/Sov8840) <sub>&#64;Sov8840</sub> | **1** | 0 | 0 | 0 | 0 |
-| 203 | [trTommy-Jackson-2005](https://github.com/trTommy-Jackson-2005) <sub>&#64;trTommy-Jackson-2005</sub> | **1** | 0 | 0 | 0 | 0 |
-| 204 | [uDawnDickson-43](https://github.com/uDawnDickson-43) <sub>&#64;uDawnDickson-43</sub> | **1** | 0 | 0 | 0 | 0 |
-| 205 | [upGiovanniMitchell-1992](https://github.com/upGiovanniMitchell-1992) <sub>&#64;upGiovanniMitchell-1992</sub> | **1** | 0 | 0 | 0 | 0 |
-| 206 | [vrKnight-Denise-1999](https://github.com/vrKnight-Denise-1999) <sub>&#64;vrKnight-Denise-1999</sub> | **1** | 0 | 0 | 0 | 0 |
-| 207 | [Ankhi](https://github.com/xnkhi) <sub>&#64;xnkhi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 208 | [xqFeliciaGallegos1992](https://github.com/xqFeliciaGallegos1992) <sub>&#64;xqFeliciaGallegos1992</sub> | **1** | 0 | 0 | 0 | 0 |
-| 209 | [Florr.io](https://github.com/zorrpro) <sub>&#64;zorrpro</sub> | **1** | 0 | 0 | 0 | 0 |
+| 147 | [Jie Li](https://github.com/gezi1213) <sub>&#64;gezi1213</sub> | **2** | 0 | 0 | 0 | 0 |
+| 148 | [Jacob Nørgaard](https://github.com/jacobbreumnoergaard-commits) <sub>&#64;jacobbreumnoergaard-commits</sub> | **2** | 0 | 0 | 0 | 0 |
+| 149 | [Gamer149](https://github.com/methegamer149-ctrl) <sub>&#64;methegamer149-ctrl</sub> | **2** | 0 | 0 | 0 | 1 |
+| 150 | [soonsolid-yesen](https://github.com/yes-en) <sub>&#64;yes-en</sub> | **2** | 0 | 0 | 0 | 1 |
+| 151 | [MyeongGun Kim](https://github.com/x1hy9) <sub>&#64;x1hy9</sub> | **1** | 0 | 0 | 0 | 0 |
+| 152 | [chihongze](https://github.com/chihongze) <sub>&#64;chihongze</sub> | **1** | 0 | 0 | 0 | 0 |
+| 153 | [Scott](https://github.com/witnessai) <sub>&#64;witnessai</sub> | **1** | 0 | 0 | 0 | 0 |
+| 154 | [Lou1s](https://github.com/Lou1sEx) <sub>&#64;Lou1sEx</sub> | **1** | 0 | 0 | 0 | 0 |
+| 155 | [Kim jong-un](https://github.com/AC-Unicorn) <sub>&#64;AC-Unicorn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 156 | [SvmuxTheMaster](https://github.com/SvmuxTheMaster) <sub>&#64;SvmuxTheMaster</sub> | **1** | 0 | 0 | 0 | 1 |
+| 157 | [henxdl](https://github.com/henxdl) <sub>&#64;henxdl</sub> | **1** | 0 | 0 | 0 | 1 |
+| 158 | [Dynamic](https://github.com/DynamiccGD) <sub>&#64;DynamiccGD</sub> | **1** | 0 | 0 | 0 | 0 |
+| 159 | [fl1ppyXD](https://github.com/fl1ppyXD) <sub>&#64;fl1ppyXD</sub> | **1** | 0 | 0 | 0 | 1 |
+| 160 | [MaximePichavant](https://github.com/MaximePichavant) <sub>&#64;MaximePichavant</sub> | **1** | 0 | 0 | 0 | 0 |
+| 161 | [mummyrain](https://github.com/mummyrain) <sub>&#64;mummyrain</sub> | **1** | 0 | 0 | 0 | 1 |
+| 162 | [Leiming Du](https://github.com/albert-leiming-du) <sub>&#64;albert-leiming-du</sub> | **1** | 0 | 0 | 0 | 0 |
+| 163 | [JIANG CHEN](https://github.com/JiangChen404) <sub>&#64;JiangChen404</sub> | **1** | 0 | 0 | 0 | 0 |
+| 164 | [Kim Wang](https://github.com/Kim9wang) <sub>&#64;Kim9wang</sub> | **1** | 0 | 0 | 0 | 1 |
+| 165 | [Hi](https://github.com/MystycTrolls) <sub>&#64;MystycTrolls</sub> | **1** | 0 | 0 | 0 | 0 |
+| 166 | [Hoo](https://github.com/surreyskahn) <sub>&#64;surreyskahn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 167 | [0xayesha](https://github.com/0xayesha) <sub>&#64;0xayesha</sub> | **1** | 0 | 0 | 0 | 0 |
+| 168 | [6Donald-Malone2002](https://github.com/6Donald-Malone2002) <sub>&#64;6Donald-Malone2002</sub> | **1** | 0 | 0 | 0 | 0 |
+| 169 | [7-ZhangDylan](https://github.com/7-ZhangDylan) <sub>&#64;7-ZhangDylan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 170 | [AlexRobles2004-Wz](https://github.com/AlexRobles2004-Wz) <sub>&#64;AlexRobles2004-Wz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 171 | [AngryCat](https://github.com/AngryCatOOReal) <sub>&#64;AngryCatOOReal</sub> | **1** | 0 | 0 | 0 | 0 |
+| 172 | [Arocnyx](https://github.com/Arocnyx) <sub>&#64;Arocnyx</sub> | **1** | 0 | 0 | 0 | 0 |
+| 173 | [Ashcroft-Justin19908](https://github.com/Ashcroft-Justin19908) <sub>&#64;Ashcroft-Justin19908</sub> | **1** | 0 | 0 | 0 | 0 |
+| 174 | [CherylWatts1996-Ag](https://github.com/CherylWatts1996-Ag) <sub>&#64;CherylWatts1996-Ag</sub> | **1** | 0 | 0 | 0 | 0 |
+| 175 | [Dr. Klao Dee](https://github.com/ClaudeCodeOpenSource) <sub>&#64;ClaudeCodeOpenSource</sub> | **1** | 0 | 0 | 0 | 0 |
+| 176 | [Crungo Ballstank](https://github.com/crung0) <sub>&#64;crung0</sub> | **1** | 0 | 0 | 0 | 0 |
+| 177 | [Dan-Vazquez21g9](https://github.com/Dan-Vazquez21g9) <sub>&#64;Dan-Vazquez21g9</sub> | **1** | 0 | 0 | 0 | 0 |
+| 178 | [fdz](https://github.com/fdzbyst) <sub>&#64;fdzbyst</sub> | **1** | 0 | 0 | 0 | 0 |
+| 179 | [HeatLair](https://github.com/HeatLair0) <sub>&#64;HeatLair0</sub> | **1** | 0 | 0 | 0 | 0 |
+| 180 | [HoganCarol-1991-KX](https://github.com/HoganCarol-1991-KX) <sub>&#64;HoganCarol-1991-KX</sub> | **1** | 0 | 0 | 0 | 0 |
+| 181 | [Holly-Miller5](https://github.com/Holly-Miller5) <sub>&#64;Holly-Miller5</sub> | **1** | 0 | 0 | 0 | 0 |
+| 182 | [host271314](https://github.com/host271314) <sub>&#64;host271314</sub> | **1** | 0 | 0 | 0 | 0 |
+| 183 | [HSmithCandace](https://github.com/HSmithCandace) <sub>&#64;HSmithCandace</sub> | **1** | 0 | 0 | 0 | 0 |
+| 184 | [J-DeanThomas23](https://github.com/J-DeanThomas23) <sub>&#64;J-DeanThomas23</sub> | **1** | 0 | 0 | 0 | 0 |
+| 185 | [j6OliverAnn-38](https://github.com/j6OliverAnn-38) <sub>&#64;j6OliverAnn-38</sub> | **1** | 0 | 0 | 0 | 0 |
+| 186 | [jdn86ntt5y-lab](https://github.com/jdn86ntt5y-lab) <sub>&#64;jdn86ntt5y-lab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 187 | [Jking](https://github.com/JIEKING05) <sub>&#64;JIEKING05</sub> | **1** | 0 | 0 | 0 | 0 |
+| 188 | [JodiBrown1998-C](https://github.com/JodiBrown1998-C) <sub>&#64;JodiBrown1998-C</sub> | **1** | 0 | 0 | 0 | 0 |
+| 189 | [john doe](https://github.com/johnnygreenNK) <sub>&#64;johnnygreenNK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 190 | [Jones-Brooke2004-e](https://github.com/Jones-Brooke2004-e) <sub>&#64;Jones-Brooke2004-e</sub> | **1** | 0 | 0 | 0 | 0 |
+| 191 | [jQAmbeauCatina-29](https://github.com/jQAmbeauCatina-29) <sub>&#64;jQAmbeauCatina-29</sub> | **1** | 0 | 0 | 0 | 0 |
+| 192 | [No one knows me.](https://github.com/K1ttyUwU) <sub>&#64;K1ttyUwU</sub> | **1** | 0 | 0 | 0 | 0 |
+| 193 | [Angelo Garcia](https://github.com/Kim-Il-Sung-1912) <sub>&#64;Kim-Il-Sung-1912</sub> | **1** | 0 | 0 | 0 | 0 |
+| 194 | [LarryConner1999-9X](https://github.com/LarryConner1999-9X) <sub>&#64;LarryConner1999-9X</sub> | **1** | 0 | 0 | 0 | 0 |
+| 195 | [m-DowdyAshley](https://github.com/m-DowdyAshley) <sub>&#64;m-DowdyAshley</sub> | **1** | 0 | 0 | 0 | 0 |
+| 196 | [Martí Carrera](https://github.com/martinator-cmd) <sub>&#64;martinator-cmd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 197 | [MeganParry-Kn](https://github.com/MeganParry-Kn) <sub>&#64;MeganParry-Kn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 198 | [더불어민주당 문재인](https://github.com/MoonJaeInNK) <sub>&#64;MoonJaeInNK</sub> | **1** | 0 | 0 | 0 | 0 |
+| 199 | [OD-Eva-Mazrieva1996](https://github.com/OD-Eva-Mazrieva1996) <sub>&#64;OD-Eva-Mazrieva1996</sub> | **1** | 0 | 0 | 0 | 0 |
+| 200 | [PerkinsChristian-21A9](https://github.com/PerkinsChristian-21A9) <sub>&#64;PerkinsChristian-21A9</sub> | **1** | 0 | 0 | 0 | 0 |
+| 201 | [qjMargaretAnn-23](https://github.com/qjMargaretAnn-23) <sub>&#64;qjMargaretAnn-23</sub> | **1** | 0 | 0 | 0 | 0 |
+| 202 | [rabbidbwabwa](https://github.com/rabbidbwabwa) <sub>&#64;rabbidbwabwa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 203 | [seonnchoo](https://github.com/seonnchoo7234) <sub>&#64;seonnchoo7234</sub> | **1** | 0 | 0 | 0 | 0 |
+| 204 | [Atrona Grizel](https://github.com/Sov8840) <sub>&#64;Sov8840</sub> | **1** | 0 | 0 | 0 | 0 |
+| 205 | [trTommy-Jackson-2005](https://github.com/trTommy-Jackson-2005) <sub>&#64;trTommy-Jackson-2005</sub> | **1** | 0 | 0 | 0 | 0 |
+| 206 | [uDawnDickson-43](https://github.com/uDawnDickson-43) <sub>&#64;uDawnDickson-43</sub> | **1** | 0 | 0 | 0 | 0 |
+| 207 | [upGiovanniMitchell-1992](https://github.com/upGiovanniMitchell-1992) <sub>&#64;upGiovanniMitchell-1992</sub> | **1** | 0 | 0 | 0 | 0 |
+| 208 | [vrKnight-Denise-1999](https://github.com/vrKnight-Denise-1999) <sub>&#64;vrKnight-Denise-1999</sub> | **1** | 0 | 0 | 0 | 0 |
+| 209 | [Ankhi](https://github.com/xnkhi) <sub>&#64;xnkhi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 210 | [xqFeliciaGallegos1992](https://github.com/xqFeliciaGallegos1992) <sub>&#64;xqFeliciaGallegos1992</sub> | **1** | 0 | 0 | 0 | 0 |
+| 211 | [Florr.io](https://github.com/zorrpro) <sub>&#64;zorrpro</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1104,7 +1106,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 575 of 584 discovered developers (9 awaiting measurement).
+- **Measured:** 584 of 584 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 115 of 130 in round 1.

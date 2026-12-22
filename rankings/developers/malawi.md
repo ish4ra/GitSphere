@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 647</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 652</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,31 +206,31 @@
 </tr>
 <tr>
 <td align="right">27</td>
+<td><a href="https://github.com/DominicKingsleyNzundah"><img src="https://avatars.githubusercontent.com/u/87375637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominicKingsleyNzundah"><b>Dominic Nzundah</b></a><br><sub>&#64;DominicKingsleyNzundah</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">9</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><a href="https://github.com/Pitson3"><img src="https://avatars.githubusercontent.com/u/38654407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pitson3"><b>Pitson Mwakabila</b></a><br><sub>&#64;Pitson3</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">80</td>
 <td><sub>Lilongwe</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Cod3ddy"><img src="https://avatars.githubusercontent.com/u/97362835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cod3ddy"><b>Edward Chirwa</b></a><br><sub>&#64;Cod3ddy</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">33</td>
 <td><sub>Mzuzu Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/jmziya"><img src="https://avatars.githubusercontent.com/u/4973188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmziya"><b>Jacob Mziya</b></a><br><sub>&#64;jmziya</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">4</td>
 <td><sub>Blantyre, Malawi, Central Africa</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/DominicKingsleyNzundah"><img src="https://avatars.githubusercontent.com/u/87375637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DominicKingsleyNzundah"><b>Dominic Nzundah</b></a><br><sub>&#64;DominicKingsleyNzundah</sub></td>
-<td align="right"><b>95</b></td>
-<td align="right">9</td>
-<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1672,7 +1672,7 @@
 | Zomba | 27 | ▊ | #31 <a href="https://github.com/ntumbuka">&#64;ntumbuka</a> |
 | Lilongwe Malawi | 23 | ▋ | #17 <a href="https://github.com/melodykellys">&#64;melodykellys</a> |
 | Blantyre Malawi | 12 | ▍ | #78 <a href="https://github.com/Takondwa-tebac">&#64;Takondwa-tebac</a> |
-| Mzuzu Malawi | 5 | ▏ | #28 <a href="https://github.com/Cod3ddy">&#64;Cod3ddy</a> |
+| Mzuzu Malawi | 5 | ▏ | #29 <a href="https://github.com/Cod3ddy">&#64;Cod3ddy</a> |
 | University of Malawi | 3 | ▏ | #227 <a href="https://github.com/KondwaniChikaonda">&#64;KondwaniChikaonda</a> |
 | Rumphi | 3 | ▏ | #244 <a href="https://github.com/panjie116">&#64;panjie116</a> |
 | Kasungu | 3 | ▏ | #323 <a href="https://github.com/Chizaso">&#64;Chizaso</a> |

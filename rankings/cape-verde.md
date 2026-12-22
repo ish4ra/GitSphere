@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/arthurhenrique.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthurhenrique/cookiecutter-fastapi"><b>arthurhenrique/cookiecutter-fastapi</b></a><br><sub>Cookiecutter template for FastAPI projects using: Machine Learning, uv, Github Actions and Pytests</sub></td>
 <td align="right"><b>712</b></td>
-<td align="right">75</td>
+<td align="right">74</td>
 <td>Python</td>
 </tr>
 <tr>

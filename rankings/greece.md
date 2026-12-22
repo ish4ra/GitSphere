@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 799</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -649,21 +649,21 @@
 <td align="right">90</td>
 <td><img src="https://github.com/d3vilh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/d3vilh/openvpn-ui"><b>d3vilh/openvpn-ui</b></a><br><sub>Web User Interface for OpenVPN</sub></td>
 <td align="right"><b>756</b></td>
-<td align="right">168</td>
+<td align="right">169</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/Ilias1988.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ilias1988/Hacking-Cheatsheets"><b>Ilias1988/Hacking-Cheatsheets</b></a><br><sub>A comprehensive collection of penetration testing cheatsheets, guides, and tools.</sub></td>
-<td align="right"><b>756</b></td>
+<td align="right"><b>755</b></td>
 <td align="right">104</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/malwarepad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malwarepad/cavOS"><b>malwarepad/cavOS</b></a><br><sub>💾 Amd64 operating system in C. Trying to make a full OS, with a simple and readable codebase!</sub></td>
-<td align="right"><b>741</b></td>
-<td align="right">53</td>
+<td align="right"><b>742</b></td>
+<td align="right">54</td>
 <td>C</td>
 </tr>
 <tr>
@@ -689,38 +689,38 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/OFFTKP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OFFTKP/felix86"><b>OFFTKP/felix86</b></a><br><sub>Run x86 and x86-64 games on RISC‑V Linux</sub></td>
-<td align="right"><b>724</b></td>
-<td align="right">38</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><img src="https://github.com/iris-contrib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iris-contrib/examples"><b>iris-contrib/examples</b></a><br><sub>This repository contains small and practical examples for the Iris Web Framework.</sub></td>
-<td align="right"><b>713</b></td>
+<td align="right"><b>712</b></td>
 <td align="right">169</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/3ct0s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/3ct0s/dystopia-c2"><b>3ct0s/dystopia-c2</b></a><br><sub>Windows Remote Administration Tool that uses Discord, Telegram and GitHub as C2s</sub></td>
 <td align="right"><b>704</b></td>
 <td align="right">160</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/klipitkas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klipitkas/tunnl.gg"><b>klipitkas/tunnl.gg</b></a><br><sub>A minimal SSH tunneling service. Expose your local apps to the internet with a single command.</sub></td>
 <td align="right"><b>704</b></td>
 <td align="right">52</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/orfeasel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orfeasel/UE4-Cpp-Tutorials"><b>orfeasel/UE4-Cpp-Tutorials</b></a><br><sub>This repository contains all the code I&#39;ve written in my website tutorials regarding the implementation of Game Systems…</sub></td>
 <td align="right"><b>703</b></td>
 <td align="right">200</td>
 <td>C++</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/makdosx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/makdosx/mip22"><b>makdosx/mip22</b></a><br><sub>:computer: :iphone: mip22 is a advanced phishing tool</sub></td>
+<td align="right"><b>697</b></td>
+<td align="right">140</td>
+<td>Shell</td>
 </tr>
 </tbody>
 </table>
@@ -734,9 +734,9 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 18 | ████████ | 41k | #9 <a href="https://github.com/Chalarangelo/30-seconds-of-python">Chalarangelo/30-seconds-of-python</a> |
 | JavaScript | 13 | █████▊ | 176k | #1 <a href="https://github.com/Chalarangelo/30-seconds-of-code">Chalarangelo/30-seconds-of-code</a> |
-| C++ | 13 | █████▊ | 14k | #42 <a href="https://github.com/Swordpdf/PS5SX2">Swordpdf/PS5SX2</a> |
+| C++ | 12 | █████▍ | 13k | #42 <a href="https://github.com/Swordpdf/PS5SX2">Swordpdf/PS5SX2</a> |
+| Shell | 7 | ███▏ | 33k | #4 <a href="https://github.com/k4m4/terminals-are-sexy">k4m4/terminals-are-sexy</a> |
 | No language detected | 7 | ███▏ | 14k | #12 <a href="https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet">S1ckB0y1337/Active-Directory-Exploitati…</a> |
-| Shell | 6 | ██▋ | 32k | #4 <a href="https://github.com/k4m4/terminals-are-sexy">k4m4/terminals-are-sexy</a> |
 | Go | 5 | ██▎ | 38k | #2 <a href="https://github.com/kataras/iris">kataras/iris</a> |
 | TypeScript | 5 | ██▎ | 4.8k | #46 <a href="https://github.com/bitloops/ddd-hexagonal-cqrs-es-eda">bitloops/ddd-hexagonal-cqrs-es-eda</a> |
 | C | 5 | ██▎ | 4.5k | #52 <a href="https://github.com/anestisb/vdexExtractor">anestisb/vdexExtractor</a> |
@@ -766,7 +766,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 703 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 697 stars; 149 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

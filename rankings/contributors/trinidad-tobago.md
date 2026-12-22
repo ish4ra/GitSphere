@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 325</sub> |
+| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/trinidad-tobago.md">👥<br><sub>Developers</sub><br><sub>🟢 854</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 325</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>325</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>325</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>22 Dec 2025</b> to <b>22 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,20 +27,20 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/jeiang"><img src="https://avatars.githubusercontent.com/u/31970261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeiang"><b>Aidan Pinard</b></a><br><sub>&#64;jeiang · 20 followers</sub></td>
-<td align="right"><b>13,002</b></td>
-<td align="right">9,304</td>
-<td align="right">2,375</td>
+<td align="right"><b>13,134</b></td>
+<td align="right">9,401</td>
+<td align="right">2,410</td>
 <td align="right">50</td>
 <td align="right">1,240</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/triniwiz"><img src="https://avatars.githubusercontent.com/u/6695919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/triniwiz"><b>Osei Fortune</b></a><br><sub>&#64;triniwiz · 223 followers</sub></td>
-<td align="right"><b>3,186</b></td>
-<td align="right">2,557</td>
-<td align="right">553</td>
+<td align="right"><b>3,271</b></td>
+<td align="right">2,609</td>
+<td align="right">588</td>
 <td align="right">38</td>
-<td align="right">2</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/renniemaharaj"><img src="https://avatars.githubusercontent.com/u/13787979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/renniemaharaj"><b>Rennie Maharaj</b></a><br><sub>&#64;renniemaharaj · 4 followers</sub></td>
-<td align="right"><b>1,267</b></td>
-<td align="right">1,245</td>
+<td align="right"><b>1,260</b></td>
+<td align="right">1,238</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -81,17 +81,17 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/dwayne"><img src="https://avatars.githubusercontent.com/u/319231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwayne"><b>Dwayne Crooks</b></a><br><sub>&#64;dwayne · 137 followers</sub></td>
-<td align="right"><b>1,053</b></td>
-<td align="right">1,017</td>
+<td align="right"><b>1,032</b></td>
+<td align="right">997</td>
 <td align="right">9</td>
 <td align="right">1</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/JOSIAHTHEPROGRAMMER"><img src="https://avatars.githubusercontent.com/u/157635371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOSIAHTHEPROGRAMMER"><b>アレクシス ジョサイア</b></a><br><sub>&#64;JOSIAHTHEPROGRAMMER · 7 followers</sub></td>
-<td align="right"><b>928</b></td>
-<td align="right">838</td>
+<td align="right"><b>952</b></td>
+<td align="right">862</td>
 <td align="right">23</td>
 <td align="right">19</td>
 <td align="right">13</td>
@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/creativenull"><img src="https://avatars.githubusercontent.com/u/3767728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/creativenull"><b>Arnold Chand</b></a><br><sub>&#64;creativenull · 69 followers</sub></td>
-<td align="right"><b>750</b></td>
-<td align="right">739</td>
+<td align="right"><b>735</b></td>
+<td align="right">724</td>
 <td align="right">3</td>
 <td align="right">5</td>
 <td align="right">1</td>
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Andrews3002"><img src="https://avatars.githubusercontent.com/u/131720759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andrews3002"><b>Alexangelo Andews</b></a><br><sub>&#64;Andrews3002 · 1 followers</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">676</td>
+<td align="right"><b>683</b></td>
+<td align="right">663</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1177,9 +1177,9 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **2,375** | #1 |
+| 🥇 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **2,410** | #1 |
 | 🥈 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **618** | #5 |
-| 🥉 | [Osei Fortune](https://github.com/triniwiz) <sub>&#64;triniwiz</sub> | **553** | #2 |
+| 🥉 | [Osei Fortune](https://github.com/triniwiz) <sub>&#64;triniwiz</sub> | **588** | #2 |
 | 4 | [Andreas Røsdal](https://github.com/andreasrosdalw) <sub>&#64;andreasrosdalw</sub> | **151** | #28 |
 | 5 | [Moses](https://github.com/MosesXD) <sub>&#64;MosesXD</sub> | **111** | #18 |
 | 6 | [Somi](https://github.com/Somi-Project) <sub>&#64;Somi-Project</sub> | **90** | #22 |
@@ -1229,8 +1229,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 852 of 854 discovered developers (2 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 854 of 854 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

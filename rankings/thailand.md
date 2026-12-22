@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 766</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/ThibaultJanBeyer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThibaultJanBeyer/DragSelect"><b>ThibaultJanBeyer/DragSelect</b></a><br><sub>An easy JavaScript library for selecting and moving elements. With no dependencies. Drag-Select &amp; Drag-And-Drop. – Exam…</sub></td>
-<td align="right"><b>767</b></td>
+<td align="right"><b>766</b></td>
 <td align="right">81</td>
 <td>HTML</td>
 </tr>
@@ -535,38 +535,38 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
+<td align="right"><b>745</b></td>
+<td align="right">84</td>
+<td>Zig</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/titipata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titipata/pubmed_parser"><b>titipata/pubmed&#95;parser</b></a><br><sub>:clipboard: A Python Parser for PubMed Open-Access XML Subset and MEDLINE XML Dataset</sub></td>
 <td align="right"><b>740</b></td>
 <td align="right">181</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/zinmyoswe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zinmyoswe/Django-Ecommerce"><b>zinmyoswe/Django-Ecommerce</b></a><br><sub>Ecommerce website built with Django 2.2.3, Python 3.7.3, Stripe and AWS</sub></td>
 <td align="right"><b>738</b></td>
 <td align="right">454</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/myugan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myugan/awesome-docker-security"><b>myugan/awesome-docker-security</b></a><br><sub>📚 A curated list of awesome Docker security resources</sub></td>
 <td align="right"><b>726</b></td>
-<td align="right">118</td>
+<td align="right">119</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/DiffusionLight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiffusionLight/DiffusionLight"><b>DiffusionLight/DiffusionLight</b></a><br><sub>&#91;CVPR 2024&#93; code release for &quot;DiffusionLight: Light Probes for Free by Painting a Chrome Ball&quot;</sub></td>
 <td align="right"><b>721</b></td>
 <td align="right">44</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
-<td align="right"><b>714</b></td>
-<td align="right">77</td>
-<td>Zig</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -753,7 +753,7 @@
 | Game Maker Language | 1 | ▌ | 1.5k | #38 <a href="https://github.com/Ttanasart-pt/Pixel-Composer">Ttanasart-pt/Pixel-Composer</a> |
 | Elixir | 1 | ▌ | 1.3k | #43 <a href="https://github.com/riverrun/comeonin">riverrun/comeonin</a> |
 | Ruby | 1 | ▌ | 1.1k | #49 <a href="https://github.com/james2m/seedbank">james2m/seedbank</a> |
-| Zig | 1 | ▌ | 714 | #78 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
+| Zig | 1 | ▌ | 745 | #74 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
 | C | 1 | ▌ | 646 | #86 <a href="https://github.com/DevL0rd/SkyNX">DevL0rd/SkyNX</a> |
 
 </details>

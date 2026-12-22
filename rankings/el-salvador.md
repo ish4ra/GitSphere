@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 708</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 713</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/terrakube-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrakube-io/terrakube"><b>terrakube-io/terrakube</b></a><br><sub>Open source IaC Automation and Collaboration Software.</sub></td>
-<td align="right"><b>1,128</b></td>
-<td align="right">175</td>
+<td align="right"><b>1,132</b></td>
+<td align="right">179</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -173,13 +173,13 @@
 <td align="right">22</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/ThunderLixianExporter"><b>binux/ThunderLixianExporter</b></a><br><sub>export thunder lixian url to aria2/wget</sub></td>
 <td align="right"><b>748</b></td>
-<td align="right">140</td>
+<td align="right">139</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/liangxianzhe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liangxianzhe/oh-my-vim"><b>liangxianzhe/oh-my-vim</b></a> <sub>archived</sub><br><sub>Awesome vim config for everyone.</sub></td>
-<td align="right"><b>738</b></td>
+<td align="right"><b>737</b></td>
 <td align="right">99</td>
 <td>Vim Script</td>
 </tr>
@@ -750,7 +750,7 @@
 | CSS | 2 | █▍ | 398 | #61 <a href="https://github.com/huytd/azeroth-js">huytd/azeroth-js</a> |
 | Less | 1 | ▋ | 920 | #18 <a href="https://github.com/Androz2091/AtlantaBot">Androz2091/AtlantaBot</a> |
 | Svelte | 1 | ▋ | 867 | #20 <a href="https://github.com/Androz2091/discord-data-package-explorer">Androz2091/discord-data-package-explorer</a> |
-| Vim Script | 1 | ▋ | 738 | #23 <a href="https://github.com/liangxianzhe/oh-my-vim">liangxianzhe/oh-my-vim</a> |
+| Vim Script | 1 | ▋ | 737 | #23 <a href="https://github.com/liangxianzhe/oh-my-vim">liangxianzhe/oh-my-vim</a> |
 | Elixir | 1 | ▋ | 459 | #33 <a href="https://github.com/grempe/ex_rated">grempe/ex&#95;rated</a> |
 | Elm | 1 | ▋ | 308 | #44 <a href="https://github.com/huytd/kanelm">huytd/kanelm</a> |
 | Dart | 1 | ▋ | 211 | #62 <a href="https://github.com/liangxianzhe/creator">liangxianzhe/creator</a> |
@@ -767,7 +767,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 119 stars; 150 attributed candidates are tracked.
 - 138 multi-repository owners are queued for expansion.
-- **Location discovery:** term 33 of 71 in round 1.
+- **Location discovery:** term 36 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

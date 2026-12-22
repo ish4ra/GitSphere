@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 550</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 555</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -220,24 +220,24 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/CyreneLauncher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyreneLauncher/CyreneLauncher"><b>CyreneLauncher/CyreneLauncher</b></a><br><sub>Slopified Minecraft Java edition launcher for Orbis, PS4</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">8</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/ZeroHuntAI"><b>absholi7ly/ZeroHuntAI</b></a><br><sub>ZeroHuntAI is an advanced source code vulnerability scanner designed to detect potential vulnerabilities in your codeba…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/alifaraun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alifaraun/laravel-moamalat-pay"><b>alifaraun/laravel-moamalat-pay</b></a><br><sub>Laravel moamalat pay package</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/CyreneLauncher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyreneLauncher/CyreneLauncher"><b>CyreneLauncher/CyreneLauncher</b></a><br><sub>Slopified Minecraft Java edition launcher for Orbis, PS4</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">9</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -250,7 +250,7 @@
 <td align="right">33</td>
 <td><img src="https://github.com/falak-sh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/falak-sh/falak"><b>falak-sh/falak</b></a><br><sub>Self-hosted deployments, servers and observability — open-source Forge + Envoyer + Nightwatch on your own servers.</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -740,7 +740,7 @@
 | PHP | 7 | ██▊ | 136 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
 | TypeScript | 5 | ██ | 153 | #13 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
 | HTML | 4 | █▋ | 127 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
-| Java | 4 | █▋ | 81 | #31 <a href="https://github.com/CyreneLauncher/CyreneLauncher">CyreneLauncher/CyreneLauncher</a> |
+| Java | 4 | █▋ | 82 | #29 <a href="https://github.com/CyreneLauncher/CyreneLauncher">CyreneLauncher/CyreneLauncher</a> |
 | Shell | 3 | █▎ | 172 | #4 <a href="https://github.com/qw46478/BlackHacker">qw46478/BlackHacker</a> |
 | C# | 3 | █▎ | 124 | #7 <a href="https://github.com/omsharp/BetterComments">omsharp/BetterComments</a> |
 | Rust | 3 | █▎ | 89 | #11 <a href="https://github.com/almontasser/crust">almontasser/crust</a> |

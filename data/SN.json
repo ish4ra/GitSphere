@@ -5,7 +5,7 @@
 "country": {"code":"SN","name":"Senegal","slug":"senegal"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":83,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":24,"terms":124,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":83,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":124,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOMJIftg","name":"omni-tools","nameWithOwner":"iib0011/omni-tools","url":"https://github.com/iib0011/omni-tools","description":"Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utilities right from your browser!","stars":10974,"forks":808,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2024-06-13T23:06:42Z","pushedAt":"2026-12-07T18:54:05Z","archived":false,"owner":{"login":"iib0011","name":"Ibrahima G. Coulibaly","type":"User","url":"https://github.com/iib0011","location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDOJFm5Qw","name":"awesome-ai-papers","nameWithOwner":"aimerou/awesome-ai-papers","url":"https://github.com/aimerou/awesome-ai-papers","description":"A curated list of the most impressive AI papers","stars":1316,"forks":118,"primaryLanguage":null,"license":null,"createdAt":"2023-03-05T13:11:05Z","pushedAt":"2025-07-01T13:31:54Z","archived":false,"owner":{"login":"aimerou","name":"Aïmérou Ndiaye","type":"User","url":"https://github.com/aimerou","location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOGnp43Q","name":"OrangeSMS-API","nameWithOwner":"honorableCon/OrangeSMS-API","url":"https://github.com/honorableCon/OrangeSMS-API","description":"This gem aims to let you quickly send SMS from JavaScript and Python using the Orange SMS API.","stars":15,"forks":13,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2022-01-04T00:06:27Z","pushedAt":"2022-01-08T17:01:41Z","archived":false,"owner":{"login":"honorableCon","name":"Honorable Con","type":"User","url":"https://github.com/honorableCon","location":"Dakar, SN","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-21"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyNzk5MTYwMjk=","name":"paytech-php-client","nameWithOwner":"PapiHack/paytech-php-client","url":"https://github.com/PapiHack/paytech-php-client","description":"PHP SDK for PayTech Payment Gateway available via composer","stars":15,"forks":8,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2020-07-15T16:10:32Z","pushedAt":"2026-02-25T09:20:17Z","archived":false,"owner":{"login":"PapiHack","name":"Meissa (Papi) Mbaye","type":"User","url":"https://github.com/PapiHack","location":"Dakar, Senegal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "d78b29b27b6368ea",
-"updatedAt": "2026-12-22T04:31:13.651Z",
+"contentHash": "3939fd8941ad1ab4",
+"updatedAt": "2026-12-22T07:10:29.364Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-22T04:31:13.651Z"
+"generatedAt": "2026-12-22T07:10:29.364Z"
 }

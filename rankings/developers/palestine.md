@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 630</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 639</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -255,24 +255,24 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/ameendababat"><img src="https://avatars.githubusercontent.com/u/61556082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameendababat"><b>Ameen Dababat</b></a><br><sub>&#64;ameendababat</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">39</td>
-<td><sub>Tulkurm,Palestine</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/AsselAlAssel"><img src="https://avatars.githubusercontent.com/u/77459566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsselAlAssel"><b>AsselAlAssel</b></a><br><sub>&#64;AsselAlAssel</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">60</td>
 <td><sub>Jenin, Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/osama-maree"><img src="https://avatars.githubusercontent.com/u/108696087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osama-maree"><b>Osama Maree</b></a><br><sub>&#64;osama-maree</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">58</td>
 <td><sub>Salfit</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/ameendababat"><img src="https://avatars.githubusercontent.com/u/61556082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameendababat"><b>Ameen Dababat</b></a><br><sub>&#64;ameendababat</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">39</td>
+<td><sub>Tulkurm,Palestine</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -839,15 +839,15 @@
 | 205 | [Rebhe Ibrahim](https://github.com/rebhi-2002) <sub>&#64;rebhi-2002</sub> | **34** | 106 | <sub>Palestine - Gaza</sub> |
 | 206 | [Abd Qaddora](https://github.com/AbdQaddora) <sub>&#64;AbdQaddora</sub> | **34** | 54 | <sub>Khan Younis, Gaza, Palestine</sub> |
 | 207 | [Haitham Abu Lamdi](https://github.com/haitham-akram) <sub>&#64;haitham-akram</sub> | **34** | 43 | <sub>Palestine-Gaza</sub> |
-| 208 | [Duha](https://github.com/DuhaRabaya) <sub>&#64;DuhaRabaya</sub> | **34** | 26 | <sub>palestine-jenin</sub> |
-| 209 | [ManarShawahni](https://github.com/ManarShawahni) <sub>&#64;ManarShawahni</sub> | **34** | 23 | <sub>Palestine</sub> |
-| 210 | [Assad Anabosi](https://github.com/AssadAnabosi) <sub>&#64;AssadAnabosi</sub> | **34** | 21 | <sub>Jenin, Palestine</sub> |
-| 211 | [Layan AbuMousa](https://github.com/Layan-Abumousa) <sub>&#64;Layan-Abumousa</sub> | **34** | 8 | <sub>Palestine-Tulkarm</sub> |
-| 212 | [Moumen Alisawe](https://github.com/muisawe) <sub>&#64;muisawe</sub> | **33** | 45 | <sub>palestine</sub> |
-| 213 | [Hadi Irshaid](https://github.com/Hadi87s) <sub>&#64;Hadi87s</sub> | **33** | 34 | <sub>Nablus</sub> |
-| 214 | [Raghad Abu Samor](https://github.com/RaghadAbusamor) <sub>&#64;RaghadAbusamor</sub> | **33** | 31 | <sub>palestine</sub> |
-| 215 | [Mahmoud Hammad](https://github.com/mahmoudhammad309) <sub>&#64;mahmoudhammad309</sub> | **33** | 28 | <sub>Palestine</sub> |
-| 216 | [Abdallatif Sulaiman](https://github.com/Abdallatif) <sub>&#64;Abdallatif</sub> | **33** | 27 | <sub>Palestine</sub> |
+| 208 | [ManarShawahni](https://github.com/ManarShawahni) <sub>&#64;ManarShawahni</sub> | **34** | 23 | <sub>Palestine</sub> |
+| 209 | [Assad Anabosi](https://github.com/AssadAnabosi) <sub>&#64;AssadAnabosi</sub> | **34** | 21 | <sub>Jenin, Palestine</sub> |
+| 210 | [Layan AbuMousa](https://github.com/Layan-Abumousa) <sub>&#64;Layan-Abumousa</sub> | **34** | 8 | <sub>Palestine-Tulkarm</sub> |
+| 211 | [Moumen Alisawe](https://github.com/muisawe) <sub>&#64;muisawe</sub> | **33** | 45 | <sub>palestine</sub> |
+| 212 | [Hadi Irshaid](https://github.com/Hadi87s) <sub>&#64;Hadi87s</sub> | **33** | 34 | <sub>Nablus</sub> |
+| 213 | [Raghad Abu Samor](https://github.com/RaghadAbusamor) <sub>&#64;RaghadAbusamor</sub> | **33** | 31 | <sub>palestine</sub> |
+| 214 | [Mahmoud Hammad](https://github.com/mahmoudhammad309) <sub>&#64;mahmoudhammad309</sub> | **33** | 28 | <sub>Palestine</sub> |
+| 215 | [Abdallatif Sulaiman](https://github.com/Abdallatif) <sub>&#64;Abdallatif</sub> | **33** | 27 | <sub>Palestine</sub> |
+| 216 | [Duha](https://github.com/DuhaRabaya) <sub>&#64;DuhaRabaya</sub> | **33** | 26 | <sub>palestine-jenin</sub> |
 | 217 | [nooraldeentumeh](https://github.com/Noortumeh) <sub>&#64;Noortumeh</sub> | **33** | 23 | <sub>Palestine</sub> |
 | 218 | [Ahmad Saleh](https://github.com/AhmadSaleh2001) <sub>&#64;AhmadSaleh2001</sub> | **33** | 22 | <sub>Palestine</sub> |
 | 219 | [Ahmed Qazzaz](https://github.com/ahmedQazzaz) <sub>&#64;ahmedQazzaz</sub> | **33** | 14 | <sub>Palestine-Gaza</sub> |

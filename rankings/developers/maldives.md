@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><a href="https://github.com/athphane"><img src="https://avatars.githubusercontent.com/u/13810742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/athphane"><b>Athfan Khaleel</b></a><br><sub>&#64;athphane</sub></td>
 <td align="right"><b>66</b></td>
-<td align="right">111</td>
+<td align="right">113</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | 107 | [estk](https://github.com/estkk) <sub>&#64;estkk</sub> | **10** | 3 | <sub>Maldives</sub> |
 | 108 | [Affan](https://github.com/Affan07) <sub>&#64;Affan07</sub> | **10** | 0 | <sub>Maldives</sub> |
 | 109 | [Fahudh Haneef](https://github.com/ixzy24) <sub>&#64;ixzy24</sub> | **10** | 0 | <sub>Maldives</sub> |
-| 110 | [Mohamed Shiyam](https://github.com/siyamex) <sub>&#64;siyamex</sub> | **9** | 111 | <sub>Maldives</sub> |
+| 110 | [Mohamed Shiyam](https://github.com/siyamex) <sub>&#64;siyamex</sub> | **9** | 112 | <sub>Maldives</sub> |
 | 111 | [moonalisa1337](https://github.com/xXehub) <sub>&#64;xXehub</sub> | **9** | 50 | <sub>Maldives</sub> |
 | 112 | [baan](https://github.com/intelligenced) <sub>&#64;intelligenced</sub> | **9** | 49 | <sub>Maldives</sub> |
 | 113 | [Ahmed Shan](https://github.com/thaanu) <sub>&#64;thaanu</sub> | **9** | 37 | <sub>Male&#39;, Maldives</sub> |

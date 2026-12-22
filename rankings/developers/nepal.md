@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -813,10 +813,10 @@
 | 179 | [Aayush Adhikari](https://github.com/kripaz777) <sub>&#64;kripaz777</sub> | **104** | 244 | <sub>Bijulibazar,Kathmandu,Nepal</sub> |
 | 180 | [Jagadishwor Dulal](https://github.com/jdulal) <sub>&#64;jdulal</sub> | **104** | 98 | <sub>Kathmandu, Nepal</sub> |
 | 181 | [Binod Jung Bogati](https://github.com/bjungbogati) <sub>&#64;bjungbogati</sub> | **104** | 90 | <sub>Kathmandu, Nepal</sub> |
-| 182 | [Aashish Dhakal](https://github.com/AashishDhakal) <sub>&#64;AashishDhakal</sub> | **103** | 55 | <sub>Gorkha,Nepal</sub> |
-| 183 | [Diwash Dahal](https://github.com/diwash007) <sub>&#64;diwash007</sub> | **103** | 48 | <sub>Nepal</sub> |
-| 184 | [Laratips](https://github.com/Laratipsofficial) <sub>&#64;Laratipsofficial</sub> | **103** | 16 | <sub>Nepal</sub> |
-| 185 | [Bishwa Jung Shah](https://github.com/beesou777) <sub>&#64;beesou777</sub> | **102** | 77 | <sub>Nepal</sub> |
+| 182 | [Diwash Dahal](https://github.com/diwash007) <sub>&#64;diwash007</sub> | **103** | 48 | <sub>Nepal</sub> |
+| 183 | [Laratips](https://github.com/Laratipsofficial) <sub>&#64;Laratipsofficial</sub> | **103** | 16 | <sub>Nepal</sub> |
+| 184 | [Bishwa Jung Shah](https://github.com/beesou777) <sub>&#64;beesou777</sub> | **102** | 77 | <sub>Nepal</sub> |
+| 185 | [Aashish Dhakal](https://github.com/AashishDhakal) <sub>&#64;AashishDhakal</sub> | **102** | 55 | <sub>Gorkha,Nepal</sub> |
 | 186 | [Anita Sharma](https://github.com/anaida07) <sub>&#64;anaida07</sub> | **102** | 27 | <sub>Kathmandu, Nepal</sub> |
 | 187 | [Manoj Gautam](https://github.com/nix1947) <sub>&#64;nix1947</sub> | **101** | 199 | <sub>Kathmandu</sub> |
 | 188 | [Budh Ram Gurung (BRG)](https://github.com/brgnepal) <sub>&#64;brgnepal</sub> | **101** | 64 | <sub>Gorkha, Nepal</sub> |
@@ -1104,7 +1104,7 @@
 | 462 | [Bimal Dhital](https://github.com/833M0L3) <sub>&#64;833M0L3</sub> | **53** | 82 | <sub>Nepal</sub> |
 | 463 | [Yuba Raj Kalathoki](https://github.com/yubarajkalathoki) <sub>&#64;yubarajkalathoki</sub> | **53** | 68 | <sub>Nepal</sub> |
 | 464 | [Abhinav Pandey](https://github.com/Abhinavxox) <sub>&#64;Abhinavxox</sub> | **53** | 66 | <sub>Kathmandu, Nepal</sub> |
-| 465 | [Nabin Saud](https://github.com/Nabwinsaud) <sub>&#64;Nabwinsaud</sub> | **53** | 59 | <sub>Kathmandu Nepal</sub> |
+| 465 | [Nabin Saud](https://github.com/Nabwinsaud) <sub>&#64;Nabwinsaud</sub> | **53** | 60 | <sub>Kathmandu Nepal</sub> |
 | 466 | [Bishal Pahari](https://github.com/Bishal-Pahari) <sub>&#64;Bishal-Pahari</sub> | **53** | 56 | <sub>Kathmandu, Nepal</sub> |
 | 467 | [Prajjwal Live](https://github.com/prajjwallive) <sub>&#64;prajjwallive</sub> | **53** | 35 | <sub>Nepal</sub> |
 | 468 | [Sujal Kokh Shrestha](https://github.com/SujalKokh) <sub>&#64;SujalKokh</sub> | **53** | 34 | <sub>Nepal</sub> |
