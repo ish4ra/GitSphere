@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 974</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 980</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/catalinmiron"><img src="https://avatars.githubusercontent.com/u/2805320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/catalinmiron"><b>Catalin Miron</b></a><br><sub>&#64;catalinmiron</sub></td>
-<td align="right"><b>2,859</b></td>
+<td align="right"><b>2,858</b></td>
 <td align="right">537</td>
 <td><sub>Prague, CZ</sub></td>
 </tr>
@@ -766,8 +766,8 @@
 | 132 | [Sanqui](https://github.com/Sanqui) <sub>&#64;Sanqui</sub> | **228** | 97 | <sub>Czechia</sub> |
 | 133 | [Marian Kuziv](https://github.com/jmarkuz) <sub>&#64;jmarkuz</sub> | **228** | 24 | <sub>Prague, Czech Republic</sub> |
 | 134 | [David Vavra](https://github.com/davidvavra) <sub>&#64;davidvavra</sub> | **226** | 47 | <sub>Prague, Czech Republic</sub> |
-| 135 | [0xM4R71N](https://github.com/0xMartin) <sub>&#64;0xMartin</sub> | **218** | 38 | <sub>Czech Republic</sub> |
-| 136 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **217** | 189 | <sub>Prague</sub> |
+| 135 | [Filip Navara](https://github.com/filipnavara) <sub>&#64;filipnavara</sub> | **217** | 189 | <sub>Prague</sub> |
+| 136 | [0xM4R71N](https://github.com/0xMartin) <sub>&#64;0xMartin</sub> | **217** | 38 | <sub>Czech Republic</sub> |
 | 137 | [Jan Pochyla](https://github.com/jpochyla) <sub>&#64;jpochyla</sub> | **216** | 42 | <sub>Prague</sub> |
 | 138 | [Petr Zemek](https://github.com/s3rvac) <sub>&#64;s3rvac</sub> | **214** | 40 | <sub>Brno, Czech Republic</sub> |
 | 139 | [Honza Bittner](https://github.com/tenhobi) <sub>&#64;tenhobi</sub> | **212** | 112 | <sub>Prague, Czechia</sub> |

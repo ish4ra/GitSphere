@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/AnthonyASBaptiste"><img src="https://avatars.githubusercontent.com/u/10904930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnthonyASBaptiste"><b>Anthony A.S Baptiste</b></a><br><sub>&#64;AnthonyASBaptiste · 1 followers</sub></td>
-<td align="right"><b>364</b></td>
-<td align="right">268</td>
+<td align="right"><b>362</b></td>
+<td align="right">267</td>
 <td align="right">85</td>
 <td align="right">0</td>
 <td align="right">1</td>

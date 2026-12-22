@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/sunnyforge"><img src="https://avatars.githubusercontent.com/u/34314456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunnyforge"><b>Dillon Witcher</b></a><br><sub>&#64;sunnyforge · 222 followers</sub></td>
+<td><a href="https://github.com/sunnyforge"><img src="https://avatars.githubusercontent.com/u/34314456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunnyforge"><b>Dillon Witcher</b></a><br><sub>&#64;sunnyforge · 221 followers</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">14</td>
 <td align="right">6</td>
@@ -449,7 +449,7 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/saadou-habou"><img src="https://avatars.githubusercontent.com/u/144931043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadou-habou"><b>Saadou Habou Mousal Ach Ari</b></a><br><sub>&#64;saadou-habou · 6 followers</sub></td>
+<td><a href="https://github.com/saadou-habou"><img src="https://avatars.githubusercontent.com/u/144931043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadou-habou"><b>Saadou Habou Mousal Ach Ari</b></a><br><sub>&#64;saadou-habou · 5 followers</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">44</td>
 <td align="right">1</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 891</sub></a> |
+| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 896</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -853,13 +853,13 @@
 | 219 | [KHALED MOHAMED FATHALLAH](https://github.com/THEKINGSTAR) <sub>&#64;THEKINGSTAR</sub> | **215** | 104 | <sub>Alexandria, EGYPT</sub> |
 | 220 | [Zeyad](https://github.com/zeyadetman) <sub>&#64;zeyadetman</sub> | **214** | 48 | <sub>Egypt</sub> |
 | 221 | [Jihad Hamdy](https://github.com/JihadHamdy35) <sub>&#64;JihadHamdy35</sub> | **213** | 10 | <sub>Egypt</sub> |
-| 222 | [Mahmoud Abdulrazek Ali](https://github.com/mahmood1996) <sub>&#64;mahmood1996</sub> | **212** | 94 | <sub>Cairo / Helwan</sub> |
-| 223 | [Jackson Burns](https://github.com/JacksonBurns) <sub>&#64;JacksonBurns</sub> | **211** | 103 | <sub>MIT</sub> |
+| 222 | [Jackson Burns](https://github.com/JacksonBurns) <sub>&#64;JacksonBurns</sub> | **211** | 103 | <sub>MIT</sub> |
+| 223 | [Mahmoud Abdulrazek Ali](https://github.com/mahmood1996) <sub>&#64;mahmood1996</sub> | **211** | 94 | <sub>Cairo / Helwan</sub> |
 | 224 | [Shaza Ali](https://github.com/shazaaly) <sub>&#64;shazaaly</sub> | **211** | 93 | <sub>Egypt</sub> |
 | 225 | [Islam Mohamed Abdelaziz](https://github.com/islam28497) <sub>&#64;islam28497</sub> | **211** | 3 | <sub>Mansoura,Dakahlia,Egypt</sub> |
-| 226 | [Harry Adel](https://github.com/harryadel) <sub>&#64;harryadel</sub> | **209** | 192 | <sub>Cairo, Egypt</sub> |
-| 227 | [Mohamed Ali](https://github.com/devbn3li) <sub>&#64;devbn3li</sub> | **209** | 58 | <sub>Egypt</sub> |
-| 228 | [Abdelrahman Dwedar](https://github.com/AbdelrahmanDwedar) <sub>&#64;AbdelrahmanDwedar</sub> | **209** | 52 | <sub>Cairo, Egypt</sub> |
+| 226 | [Mohamed Ali](https://github.com/devbn3li) <sub>&#64;devbn3li</sub> | **209** | 58 | <sub>Egypt</sub> |
+| 227 | [Abdelrahman Dwedar](https://github.com/AbdelrahmanDwedar) <sub>&#64;AbdelrahmanDwedar</sub> | **209** | 52 | <sub>Cairo, Egypt</sub> |
+| 228 | [Harry Adel](https://github.com/harryadel) <sub>&#64;harryadel</sub> | **208** | 192 | <sub>Cairo, Egypt</sub> |
 | 229 | [Mahmoud Hamdy Abdelhady](https://github.com/TutTrue) <sub>&#64;TutTrue</sub> | **208** | 57 | <sub>Egypt - Cairo</sub> |
 | 230 | [Mahmoud Anwar](https://github.com/engsahaly) <sub>&#64;engsahaly</sub> | **208** | 33 | <sub>Cairo, Egypt</sub> |
 | 231 | [Mostafa Samir](https://github.com/Mostafa-Samir) <sub>&#64;Mostafa-Samir</sub> | **207** | 36 | <sub>Egypt</sub> |

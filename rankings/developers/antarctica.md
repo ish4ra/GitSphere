@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/alphaaurigae"><img src="https://avatars.githubusercontent.com/u/4327142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alphaaurigae"><b>Marian Brockerhoff</b></a><br><sub>&#64;alphaaurigae</sub></td>
-<td align="right"><b>87</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">11</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -802,32 +802,32 @@
 | 168 | [H-YWu](https://github.com/H-YWu) <sub>&#64;H-YWu</sub> | **6** | 22 | <sub>Antarctica</sub> |
 | 169 | [Alex](https://github.com/tastydata0) <sub>&#64;tastydata0</sub> | **6** | 21 | <sub>Antarctica</sub> |
 | 170 | [Par.](https://github.com/TheGuy888) <sub>&#64;TheGuy888</sub> | **6** | 13 | <sub>Antarctica</sub> |
-| 171 | [Adwait Athale](https://github.com/adwait1290) <sub>&#64;adwait1290</sub> | **6** | 11 | <sub>Antarctica</sub> |
-| 172 | [Giordano Bruno](https://github.com/hairetikos) <sub>&#64;hairetikos</sub> | **6** | 8 | <sub>Antarctica</sub> |
-| 173 | [Brokk](https://github.com/statecouncil) <sub>&#64;statecouncil</sub> | **6** | 7 | <sub>City One, Antarctica</sub> |
-| 174 | [Darren Wang](https://github.com/whydarren-6uom) <sub>&#64;whydarren-6uom</sub> | **6** | 7 | <sub>Antarctica🇦🇶</sub> |
-| 175 | [Caleb H](https://github.com/PenguinWizard) <sub>&#64;PenguinWizard</sub> | **6** | 6 | <sub>Antarctica</sub> |
-| 176 | [Yiqi](https://github.com/hncszyq) <sub>&#64;hncszyq</sub> | **6** | 5 | <sub>Amundsen Scott, Antarctica</sub> |
-| 177 | [evie](https://github.com/nitalerie) <sub>&#64;nitalerie</sub> | **6** | 4 | <sub>Antarctica</sub> |
-| 178 | [xilo](https://github.com/justxilo) <sub>&#64;justxilo</sub> | **6** | 2 | <sub>Antarctica</sub> |
-| 179 | [carlos verbelen](https://github.com/raywilliamjohnson) <sub>&#64;raywilliamjohnson</sub> | **6** | 2 | <sub>Antarctica</sub> |
-| 180 | [Afterlight](https://github.com/afterthelight) <sub>&#64;afterthelight</sub> | **6** | 1 | <sub>Arctic Research Facility, Antar…</sub> |
-| 181 | [Clark Kent](https://github.com/Clark-Kent-thereporter) <sub>&#64;Clark-Kent-thereporter</sub> | **6** | 1 | <sub>Antarctica / Near Bakery or com…</sub> |
-| 182 | [Expeleon](https://github.com/Expeleon) <sub>&#64;Expeleon</sub> | **6** | 1 | <sub>Antarctica</sub> |
-| 183 | [Alex Gute](https://github.com/Ag3169) <sub>&#64;Ag3169</sub> | **6** | 0 | <sub>antarctica</sub> |
-| 184 | [Dave Watson](https://github.com/Dave-1010) <sub>&#64;Dave-1010</sub> | **6** | 0 | <sub>Antarctica</sub> |
-| 185 | [ThaSpaceKase](https://github.com/ThaSpaceKase) <sub>&#64;ThaSpaceKase</sub> | **6** | 0 | <sub>Antarctica</sub> |
-| 186 | [Roman Kosoj](https://github.com/romankosoj) <sub>&#64;romankosoj</sub> | **5** | 268 | <sub>Antarctica</sub> |
-| 187 | [Kavish](https://github.com/kabbagepatch) <sub>&#64;kabbagepatch</sub> | **5** | 102 | <sub>Antarctica</sub> |
-| 188 | [Shaurya Verma](https://github.com/hoverdart) <sub>&#64;hoverdart</sub> | **5** | 35 | <sub>Antarctica</sub> |
-| 189 | [Alexander](https://github.com/UIBeardcore) <sub>&#64;UIBeardcore</sub> | **5** | 22 | <sub>Antarctica, DC</sub> |
-| 190 | [Paxton](https://github.com/PaxtonPenguin) <sub>&#64;PaxtonPenguin</sub> | **5** | 20 | <sub>Antarctica</sub> |
-| 191 | [Alain Demour](https://github.com/alaindemour) <sub>&#64;alaindemour</sub> | **5** | 17 | <sub>Antarctica</sub> |
-| 192 | [sengoku](https://github.com/53n90ku) <sub>&#64;53n90ku</sub> | **5** | 15 | <sub>Antarctica</sub> |
-| 193 | [Michal Krzysztofowicz](https://github.com/mkrzysztofowicz) <sub>&#64;mkrzysztofowicz</sub> | **5** | 14 | <sub>Halley Research Station, Antarc…</sub> |
-| 194 | [Ankit Singh](https://github.com/ankitsinghind) <sub>&#64;ankitsinghind</sub> | **5** | 12 | <sub>Antarctica</sub> |
-| 195 | [notion](https://github.com/git-notion) <sub>&#64;git-notion</sub> | **5** | 11 | <sub>Antarctica</sub> |
-| 196 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **5** | 11 | <sub>Antarctica</sub> |
+| 171 | [notion](https://github.com/git-notion) <sub>&#64;git-notion</sub> | **6** | 12 | <sub>Antarctica</sub> |
+| 172 | [Adwait Athale](https://github.com/adwait1290) <sub>&#64;adwait1290</sub> | **6** | 11 | <sub>Antarctica</sub> |
+| 173 | [Giordano Bruno](https://github.com/hairetikos) <sub>&#64;hairetikos</sub> | **6** | 8 | <sub>Antarctica</sub> |
+| 174 | [Brokk](https://github.com/statecouncil) <sub>&#64;statecouncil</sub> | **6** | 7 | <sub>City One, Antarctica</sub> |
+| 175 | [Darren Wang](https://github.com/whydarren-6uom) <sub>&#64;whydarren-6uom</sub> | **6** | 7 | <sub>Antarctica🇦🇶</sub> |
+| 176 | [Caleb H](https://github.com/PenguinWizard) <sub>&#64;PenguinWizard</sub> | **6** | 6 | <sub>Antarctica</sub> |
+| 177 | [Yiqi](https://github.com/hncszyq) <sub>&#64;hncszyq</sub> | **6** | 5 | <sub>Amundsen Scott, Antarctica</sub> |
+| 178 | [evie](https://github.com/nitalerie) <sub>&#64;nitalerie</sub> | **6** | 4 | <sub>Antarctica</sub> |
+| 179 | [xilo](https://github.com/justxilo) <sub>&#64;justxilo</sub> | **6** | 2 | <sub>Antarctica</sub> |
+| 180 | [carlos verbelen](https://github.com/raywilliamjohnson) <sub>&#64;raywilliamjohnson</sub> | **6** | 2 | <sub>Antarctica</sub> |
+| 181 | [Afterlight](https://github.com/afterthelight) <sub>&#64;afterthelight</sub> | **6** | 1 | <sub>Arctic Research Facility, Antar…</sub> |
+| 182 | [Clark Kent](https://github.com/Clark-Kent-thereporter) <sub>&#64;Clark-Kent-thereporter</sub> | **6** | 1 | <sub>Antarctica / Near Bakery or com…</sub> |
+| 183 | [Expeleon](https://github.com/Expeleon) <sub>&#64;Expeleon</sub> | **6** | 1 | <sub>Antarctica</sub> |
+| 184 | [Alex Gute](https://github.com/Ag3169) <sub>&#64;Ag3169</sub> | **6** | 0 | <sub>antarctica</sub> |
+| 185 | [Dave Watson](https://github.com/Dave-1010) <sub>&#64;Dave-1010</sub> | **6** | 0 | <sub>Antarctica</sub> |
+| 186 | [ThaSpaceKase](https://github.com/ThaSpaceKase) <sub>&#64;ThaSpaceKase</sub> | **6** | 0 | <sub>Antarctica</sub> |
+| 187 | [Roman Kosoj](https://github.com/romankosoj) <sub>&#64;romankosoj</sub> | **5** | 268 | <sub>Antarctica</sub> |
+| 188 | [Kavish](https://github.com/kabbagepatch) <sub>&#64;kabbagepatch</sub> | **5** | 102 | <sub>Antarctica</sub> |
+| 189 | [Shaurya Verma](https://github.com/hoverdart) <sub>&#64;hoverdart</sub> | **5** | 35 | <sub>Antarctica</sub> |
+| 190 | [Alexander](https://github.com/UIBeardcore) <sub>&#64;UIBeardcore</sub> | **5** | 22 | <sub>Antarctica, DC</sub> |
+| 191 | [Paxton](https://github.com/PaxtonPenguin) <sub>&#64;PaxtonPenguin</sub> | **5** | 20 | <sub>Antarctica</sub> |
+| 192 | [Alain Demour](https://github.com/alaindemour) <sub>&#64;alaindemour</sub> | **5** | 17 | <sub>Antarctica</sub> |
+| 193 | [sengoku](https://github.com/53n90ku) <sub>&#64;53n90ku</sub> | **5** | 15 | <sub>Antarctica</sub> |
+| 194 | [Michal Krzysztofowicz](https://github.com/mkrzysztofowicz) <sub>&#64;mkrzysztofowicz</sub> | **5** | 14 | <sub>Halley Research Station, Antarc…</sub> |
+| 195 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **5** | 13 | <sub>Antarctica</sub> |
+| 196 | [Ankit Singh](https://github.com/ankitsinghind) <sub>&#64;ankitsinghind</sub> | **5** | 12 | <sub>Antarctica</sub> |
 | 197 | [StepanPEme](https://github.com/code-stepan) <sub>&#64;code-stepan</sub> | **5** | 10 | <sub>Antarctica</sub> |
 | 198 | [Li Kaiwen](https://github.com/Yutu0k) <sub>&#64;Yutu0k</sub> | **5** | 10 | <sub>Antarctica</sub> |
 | 199 | [Sergey Boltushkin](https://github.com/bscoder) <sub>&#64;bscoder</sub> | **5** | 9 | <sub>Antarctica</sub> |

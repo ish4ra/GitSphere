@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 991</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 997</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -828,9 +828,9 @@
 | 194 | [Alexander Schuch](https://github.com/aschuch) <sub>&#64;aschuch</sub> | **226** | 19 | <sub>Vienna, Austria</sub> |
 | 195 | [Gregor Mitscha-Baude](https://github.com/mitschabaude) <sub>&#64;mitschabaude</sub> | **225** | 43 | <sub>Vienna, Austria</sub> |
 | 196 | [Andiweli](https://github.com/Andiweli) <sub>&#64;Andiweli</sub> | **225** | 39 | <sub>Austria</sub> |
-| 197 | [Alexander Musichen](https://github.com/musichen) <sub>&#64;musichen</sub> | **224** | 98 | <sub>Austria, Vienna</sub> |
-| 198 | [Dave Cottlehuber](https://github.com/dch) <sub>&#64;dch</sub> | **223** | 109 | <sub>Vienna, Austria</sub> |
-| 199 | [Sylvester Keil](https://github.com/inukshuk) <sub>&#64;inukshuk</sub> | **223** | 102 | <sub>Vienna, Austria</sub> |
+| 197 | [Dave Cottlehuber](https://github.com/dch) <sub>&#64;dch</sub> | **223** | 109 | <sub>Vienna, Austria</sub> |
+| 198 | [Sylvester Keil](https://github.com/inukshuk) <sub>&#64;inukshuk</sub> | **223** | 102 | <sub>Vienna, Austria</sub> |
+| 199 | [Alexander Musichen](https://github.com/musichen) <sub>&#64;musichen</sub> | **223** | 98 | <sub>Austria, Vienna</sub> |
 | 200 | [Manfred Moitzi](https://github.com/mozman) <sub>&#64;mozman</sub> | **221** | 13 | <sub>Austria</sub> |
 | 201 | [ㅤ ㅤ](https://github.com/pitbleh) <sub>&#64;pitbleh</sub> | **221** | 2 | <sub>Vie/Safe</sub> |
 | 202 | [Peter Kofler](https://github.com/codecop) <sub>&#64;codecop</sub> | **220** | 123 | <sub>Austria</sub> |
@@ -849,7 +849,7 @@
 | 215 | [Adrián Bolonio](https://github.com/bolonio) <sub>&#64;bolonio</sub> | **210** | 32 | <sub>Vienna, Austria</sub> |
 | 216 | [Günter Obiltschnig](https://github.com/obiltschnig) <sub>&#64;obiltschnig</sub> | **208** | 14 | <sub>Carinthia, Austria</sub> |
 | 217 | [geoHeil](https://github.com/geoHeil) <sub>&#64;geoHeil</sub> | **207** | 258 | <sub>Vienna</sub> |
-| 218 | [Julian Rubisch](https://github.com/julianrubisch) <sub>&#64;julianrubisch</sub> | **207** | 194 | <sub>Vienna, Austria</sub> |
+| 218 | [Julian Rubisch](https://github.com/julianrubisch) <sub>&#64;julianrubisch</sub> | **207** | 195 | <sub>Vienna, Austria</sub> |
 | 219 | [Arthur Ficial](https://github.com/Arthur-Ficial) <sub>&#64;Arthur-Ficial</sub> | **207** | 37 | <sub>Vienna, Austria</sub> |
 | 220 | [Roman Kuba &#124; Building Nerdwerk](https://github.com/codebryo) <sub>&#64;codebryo</sub> | **207** | 18 | <sub>Austria</sub> |
 | 221 | [Andreas Klinger](https://github.com/andreasklinger) <sub>&#64;andreasklinger</sub> | **207** | 17 | <sub>Vienna</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;693 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>135</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;692 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FO.json">JSON</a>
 
 </div>
 
@@ -192,58 +192,58 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/OddmarDam"><img src="https://avatars.githubusercontent.com/u/4441007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OddmarDam"><b>Oddmar Dam</b></a><br><sub>&#64;OddmarDam</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">10</td>
-<td><sub>Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/MaterBater"><img src="https://avatars.githubusercontent.com/u/100362062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaterBater"><b>Mater</b></a><br><sub>&#64;MaterBater</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">9</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/MiguelCard0so"><img src="https://avatars.githubusercontent.com/u/131684593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelCard0so"><b>MiguelCard0so</b></a><br><sub>&#64;MiguelCard0so</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/krvi"><img src="https://avatars.githubusercontent.com/u/27792771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krvi"><b>krvi</b></a><br><sub>&#64;krvi</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/martindidriksen"><img src="https://avatars.githubusercontent.com/u/35219056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martindidriksen"><b>Martin Didriksen</b></a><br><sub>&#64;martindidriksen</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">3</td>
 <td><sub>Klaksvík, Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/olavurmortensen"><img src="https://avatars.githubusercontent.com/u/2675757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olavurmortensen"><b>Ólavur Mortensen</b></a><br><sub>&#64;olavurmortensen</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">37</td>
 <td><sub>Tórshavn, Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/BergurDavidsen"><img src="https://avatars.githubusercontent.com/u/98157384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BergurDavidsen"><b>BergurDavidsen</b></a><br><sub>&#64;BergurDavidsen</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">28</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/slang123"><img src="https://avatars.githubusercontent.com/u/7000708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slang123"><b>Tummas Joensen</b></a><br><sub>&#64;slang123</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">23</td>
+<td><sub>Faroe Islands</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/OddmarDam"><img src="https://avatars.githubusercontent.com/u/4441007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OddmarDam"><b>Oddmar Dam</b></a><br><sub>&#64;OddmarDam</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">11</td>
 <td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>

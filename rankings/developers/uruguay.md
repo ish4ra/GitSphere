@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 680</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 683</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,16 +619,16 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/MatiasVerdier"><img src="https://avatars.githubusercontent.com/u/5176883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MatiasVerdier"><b>Matias Verdier</b></a><br><sub>&#64;MatiasVerdier</sub></td>
+<td><a href="https://github.com/jumanbar"><img src="https://avatars.githubusercontent.com/u/1039904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jumanbar"><b>Juan Manuel Barreneche</b></a><br><sub>&#64;jumanbar</sub></td>
 <td align="right"><b>77</b></td>
-<td align="right">26</td>
+<td align="right">17</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/jumanbar"><img src="https://avatars.githubusercontent.com/u/1039904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jumanbar"><b>Juan Manuel Barreneche</b></a><br><sub>&#64;jumanbar</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">17</td>
+<td><a href="https://github.com/MatiasVerdier"><img src="https://avatars.githubusercontent.com/u/5176883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MatiasVerdier"><b>Matias Verdier</b></a><br><sub>&#64;MatiasVerdier</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">26</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
@@ -740,9 +740,9 @@
 | 106 | [Lev Gorodetskii](https://github.com/droserasprout) <sub>&#64;droserasprout</sub> | **66** | 56 | <sub>Montevideo, Uruguay</sub> |
 | 107 | [Andrés Moreira](https://github.com/andrix) <sub>&#64;andrix</sub> | **66** | 38 | <sub>Montevideo, Uruguay</sub> |
 | 108 | [Gustavo Villa](https://github.com/gfvcastro) <sub>&#64;gfvcastro</sub> | **66** | 15 | <sub>Montevideo, Uruguay</sub> |
-| 109 | [Sebastián Moreno](https://github.com/kernelp4nic) <sub>&#64;kernelp4nic</sub> | **65** | 88 | <sub>Montevideo-Uruguay</sub> |
-| 110 | [Michael Cetrulo](https://github.com/git2samus) <sub>&#64;git2samus</sub> | **65** | 69 | <sub>Uruguay</sub> |
-| 111 | [Gervasio Marchand](https://github.com/g3rv4) <sub>&#64;g3rv4</sub> | **65** | 0 | <sub>Montevideo, UY</sub> |
+| 109 | [Michael Cetrulo](https://github.com/git2samus) <sub>&#64;git2samus</sub> | **65** | 69 | <sub>Uruguay</sub> |
+| 110 | [Gervasio Marchand](https://github.com/g3rv4) <sub>&#64;g3rv4</sub> | **65** | 0 | <sub>Montevideo, UY</sub> |
+| 111 | [Sebastián Moreno](https://github.com/kernelp4nic) <sub>&#64;kernelp4nic</sub> | **64** | 88 | <sub>Montevideo-Uruguay</sub> |
 | 112 | [Rodolfo M. Raya](https://github.com/rmraya) <sub>&#64;rmraya</sub> | **64** | 4 | <sub>Montevideo, Uruguay</sub> |
 | 113 | [Kenneth Belitzky](https://github.com/httpdss) <sub>&#64;httpdss</sub> | **63** | 101 | <sub>Punta del Este, Uruguay</sub> |
 | 114 | [Ismael Martínez](https://github.com/ismamz) <sub>&#64;ismamz</sub> | **63** | 17 | <sub>Montevideo, Uruguay</sub> |
@@ -758,12 +758,12 @@
 | 124 | [Pablo Tedesco](https://github.com/tedesco8) <sub>&#64;tedesco8</sub> | **56** | 51 | <sub>Montevideo, Uruguay</sub> |
 | 125 | [Diego Algorta](https://github.com/oboxodo) <sub>&#64;oboxodo</sub> | **56** | 49 | <sub>Montevideo, Uruguay.</sub> |
 | 126 | [Pablo Ricco](https://github.com/pricco) <sub>&#64;pricco</sub> | **56** | 5 | <sub>Montevideo, Uruguay</sub> |
-| 127 | [Emilio &quot;Emo&quot; Franceschini](https://github.com/EmoPorEmilio) <sub>&#64;EmoPorEmilio</sub> | **55** | 86 | <sub>Montevideo, Uruguay</sub> |
-| 128 | [Pedro Magalhães](https://github.com/pedrosgmagalhaes) <sub>&#64;pedrosgmagalhaes</sub> | **55** | 83 | <sub>Uruguay</sub> |
-| 129 | [Ignacio Pankowski](https://github.com/nachop51) <sub>&#64;nachop51</sub> | **55** | 69 | <sub>Salinas, Canelones, Uruguay</sub> |
-| 130 | [Fernanda Díaz](https://github.com/feruzu) <sub>&#64;feruzu</sub> | **55** | 37 | <sub>Uruguay</sub> |
-| 131 | [Romina Suarez](https://github.com/rowasc) <sub>&#64;rowasc</sub> | **54** | 54 | <sub>Montevideo,Uruguay</sub> |
-| 132 | [Leti Esperón](https://github.com/letiesperon) <sub>&#64;letiesperon</sub> | **54** | 19 | <sub>Montevideo, Uruguay</sub> |
+| 127 | [Pedro Magalhães](https://github.com/pedrosgmagalhaes) <sub>&#64;pedrosgmagalhaes</sub> | **55** | 83 | <sub>Uruguay</sub> |
+| 128 | [Ignacio Pankowski](https://github.com/nachop51) <sub>&#64;nachop51</sub> | **55** | 69 | <sub>Salinas, Canelones, Uruguay</sub> |
+| 129 | [Fernanda Díaz](https://github.com/feruzu) <sub>&#64;feruzu</sub> | **55** | 37 | <sub>Uruguay</sub> |
+| 130 | [Romina Suarez](https://github.com/rowasc) <sub>&#64;rowasc</sub> | **54** | 54 | <sub>Montevideo,Uruguay</sub> |
+| 131 | [Leti Esperón](https://github.com/letiesperon) <sub>&#64;letiesperon</sub> | **54** | 19 | <sub>Montevideo, Uruguay</sub> |
+| 132 | [Emilio &quot;Emo&quot; Franceschini](https://github.com/EmoPorEmilio) <sub>&#64;EmoPorEmilio</sub> | **53** | 86 | <sub>Montevideo, Uruguay</sub> |
 | 133 | [John Nelson](https://github.com/celador) <sub>&#64;celador</sub> | **53** | 50 | <sub>Uruguay</sub> |
 | 134 | [Renan Ribeiro Moura Cimino &#124; arch.33](https://github.com/renan-prometheus-arch) <sub>&#64;renan-prometheus-arch</sub> | **53** | 25 | <sub>uruguay</sub> |
 | 135 | [Belén Matto](https://github.com/mattowsh) <sub>&#64;mattowsh</sub> | **53** | 22 | <sub>Uruguay</sub> |

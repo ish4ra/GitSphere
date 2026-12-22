@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 631</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 636</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/sadaqhassan"><img src="https://avatars.githubusercontent.com/u/190603625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadaqhassan"><b>Sadak Hassan Ahmed</b></a><br><sub>&#64;sadaqhassan</sub></td>
-<td align="right"><b>224</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">49</td>
 <td><sub>mogadishu-somalia</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ShurieJr"><img src="https://avatars.githubusercontent.com/u/44861583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShurieJr"><b>Mohamed Abdullahi Mohamud</b></a><br><sub>&#64;ShurieJr</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">112</td>
 <td><sub>Somalia</sub></td>
 </tr>
@@ -241,17 +241,17 @@
 </tr>
 <tr>
 <td align="right">32</td>
+<td><a href="https://github.com/ahmedibra28"><img src="https://avatars.githubusercontent.com/u/54572773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedibra28"><b>Ahmed Ibrahim</b></a><br><sub>&#64;ahmedibra28</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">105</td>
+<td><sub>Mogadishu - Somalia</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/AflaxCade"><img src="https://avatars.githubusercontent.com/u/116007622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AflaxCade"><b>AFLAH</b></a><br><sub>&#64;AflaxCade</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">58</td>
 <td><sub>Mogadishu-Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/ahmedibra28"><img src="https://avatars.githubusercontent.com/u/54572773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedibra28"><b>Ahmed Ibrahim</b></a><br><sub>&#64;ahmedibra28</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">105</td>
-<td><sub>Mogadishu - Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -556,38 +556,38 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/CodeWithKabadhe"><img src="https://avatars.githubusercontent.com/u/99149754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeWithKabadhe"><b>Ayoubkapadhe</b></a><br><sub>&#64;CodeWithKabadhe</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">56</td>
+<td><sub>Hargeisa Somalia</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/IQRA-ABDI"><img src="https://avatars.githubusercontent.com/u/98606326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IQRA-ABDI"><b>Iqra Abdifitax Hussein</b></a><br><sub>&#64;IQRA-ABDI</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">48</td>
 <td><sub>Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/hayle01"><img src="https://avatars.githubusercontent.com/u/136359097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hayle01"><b>Mohamed Abdirahim Mohamed</b></a><br><sub>&#64;hayle01</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">35</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Mohamethassan"><img src="https://avatars.githubusercontent.com/u/74287733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamethassan"><b>Mohamed Hassan</b></a><br><sub>&#64;Mohamethassan</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">10</td>
 <td><sub>Somalia/Mogadishu</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/ENG-AMIIR-MUSE"><img src="https://avatars.githubusercontent.com/u/123984574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENG-AMIIR-MUSE"><b>EMIR</b></a><br><sub>&#64;ENG-AMIIR-MUSE</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">101</td>
 <td><sub>Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/CodeWithKabadhe"><img src="https://avatars.githubusercontent.com/u/99149754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodeWithKabadhe"><b>Ayoubkapadhe</b></a><br><sub>&#64;CodeWithKabadhe</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">56</td>
-<td><sub>Hargeisa Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1671,7 +1671,7 @@
 | Mogadishu Somalia | 36 | █ | #61 <a href="https://github.com/mhbaando">&#64;mhbaando</a> |
 | Hargeisa | 26 | ▊ | #2 <a href="https://github.com/rihhanna">&#64;rihhanna</a> |
 | Mogadisho | 20 | ▋ | #11 <a href="https://github.com/enghassan8">&#64;enghassan8</a> |
-| Mogadishu - Somalia | 18 | ▌ | #33 <a href="https://github.com/ahmedibra28">&#64;ahmedibra28</a> |
+| Mogadishu - Somalia | 18 | ▌ | #32 <a href="https://github.com/ahmedibra28">&#64;ahmedibra28</a> |
 | Somali | 15 | ▍ | #34 <a href="https://github.com/cabdiwaaxid-so">&#64;cabdiwaaxid-so</a> |
 | Borama | 14 | ▍ | #42 <a href="https://github.com/xamdoo">&#64;xamdoo</a> |
 | Garowe | 10 | ▎ | #276 <a href="https://github.com/Moharooble">&#64;Moharooble</a> |

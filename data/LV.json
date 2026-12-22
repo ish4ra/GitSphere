@@ -5,7 +5,7 @@
 "country": {"code":"LV","name":"Latvia","slug":"latvia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":261,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":5,"terms":136,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":261,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":8,"terms":136,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNTQyODQ4MA==","name":"AdminLTE","nameWithOwner":"ColorlibHQ/AdminLTE","url":"https://github.com/ColorlibHQ/AdminLTE","description":"AdminLTE - Free admin dashboard template based on Bootstrap 5","stars":45718,"forks":18050,"primaryLanguage":"Astro","license":{"spdxId":"MIT"},"createdAt":"2013-12-25T02:52:40Z","pushedAt":"2026-12-10T10:33:33Z","archived":false,"owner":{"login":"ColorlibHQ","name":"Colorlib","type":"Organization","url":"https://github.com/ColorlibHQ","location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNTY1ODg2Mw==","name":"gentelella","nameWithOwner":"ColorlibHQ/gentelella","url":"https://github.com/ColorlibHQ/gentelella","description":"Free admin dashboard template — vanilla JS, SCSS, Vite 8. No Bootstrap, no jQuery.","stars":21600,"forks":6812,"primaryLanguage":"HTML","license":{"spdxId":"MIT"},"createdAt":"2015-05-15T06:57:27Z","pushedAt":"2026-12-18T10:00:21Z","archived":false,"owner":{"login":"ColorlibHQ","name":"Colorlib","type":"Organization","url":"https://github.com/ColorlibHQ","location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk4MjQ5NjE2NA==","name":"deep-assoc-completion","nameWithOwner":"klesun/deep-assoc-completion","url":"https://github.com/klesun/deep-assoc-completion","description":"A phpstorm plugin for associative array key typing and completion","stars":266,"forks":21,"primaryLanguage":"Java","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-02-19T23:06:59Z","pushedAt":"2022-08-03T18:56:25Z","archived":false,"owner":{"login":"klesun","name":"Artur Klesun","type":"User","url":"https://github.com/klesun","location":"Riga","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-19"},
   {"rank":100,"id":"R_kgDOGpYnWA","name":"testnet_manuals","nameWithOwner":"kj89/testnet_manuals","url":"https://github.com/kj89/testnet_manuals","description":null,"stars":261,"forks":520,"primaryLanguage":"Shell","license":null,"createdAt":"2022-01-09T09:47:02Z","pushedAt":"2024-10-07T16:51:56Z","archived":false,"owner":{"login":"kj89","name":"kjnodes","type":"User","url":"https://github.com/kj89","location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-19"}
 ],
-"contentHash": "816e6f1ad669c226",
-"updatedAt": "2026-12-22T14:11:45.306Z",
+"contentHash": "12ae0b2f8387ca4d",
+"updatedAt": "2026-12-22T16:09:07.792Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-22T14:11:45.306Z"
+"generatedAt": "2026-12-22T16:09:07.792Z"
 }

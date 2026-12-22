@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/admaradmarmonteiro15-hub"><img src="https://avatars.githubusercontent.com/u/302121057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admaradmarmonteiro15-hub"><b>Admar Monteiro</b></a><br><sub>&#64;admaradmarmonteiro15-hub · 2 followers</sub></td>
+<td align="right"><b>156</b></td>
+<td align="right">152</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/kjunior-dev"><img src="https://avatars.githubusercontent.com/u/115954924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kjunior-dev"><b>Kevin Developer</b></a><br><sub>&#64;kjunior-dev · 3 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">144</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/SomosCv"><img src="https://avatars.githubusercontent.com/u/270645251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SomosCv"><b>Somos.Cv</b></a><br><sub>&#64;SomosCv · 0 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">144</td>
@@ -241,22 +250,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/Siqsuruq"><img src="https://avatars.githubusercontent.com/u/1771692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Siqsuruq"><b>Maksym Zinchenko</b></a><br><sub>&#64;Siqsuruq · 8 followers</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">142</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/admaradmarmonteiro15-hub"><img src="https://avatars.githubusercontent.com/u/302121057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/admaradmarmonteiro15-hub"><b>Admar Monteiro</b></a><br><sub>&#64;admaradmarmonteiro15-hub · 2 followers</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">146</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Shipow"><img src="https://avatars.githubusercontent.com/u/976175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shipow"><b>Kevin Granger</b></a><br><sub>&#64;Shipow · 901 followers</sub></td>
+<td><a href="https://github.com/Shipow"><img src="https://avatars.githubusercontent.com/u/976175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shipow"><b>Kevin Granger</b></a><br><sub>&#64;Shipow · 900 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">8</td>
 <td align="right">7</td>

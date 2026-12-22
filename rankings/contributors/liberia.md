@@ -737,15 +737,6 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/NeutranKhan"><img src="https://avatars.githubusercontent.com/u/137360920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeutranKhan"><b>Michael Khan</b></a><br><sub>&#64;NeutranKhan · 0 followers</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">40</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/DWS2809"><img src="https://avatars.githubusercontent.com/u/237655364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DWS2809"><b>GKDWS</b></a><br><sub>&#64;DWS2809 · 0 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">44</td>
@@ -754,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/weimufeng"><img src="https://avatars.githubusercontent.com/u/61162791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weimufeng"><b>Mufeng Wei</b></a><br><sub>&#64;weimufeng · 3 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">38</td>
@@ -763,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/melomatt"><img src="https://avatars.githubusercontent.com/u/110334297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melomatt"><b>Matthias B E Luogon</b></a><br><sub>&#64;melomatt · 0 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">38</td>
@@ -772,7 +763,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/natillaaaaa"><img src="https://avatars.githubusercontent.com/u/134990883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natillaaaaa"><b>Nathali Chacon</b></a><br><sub>&#64;natillaaaaa · 4 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">30</td>
@@ -781,7 +772,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Massaquoi716"><img src="https://avatars.githubusercontent.com/u/67973221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Massaquoi716"><b>Massaquoi L Dehmie</b></a><br><sub>&#64;Massaquoi716 · 158 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">34</td>
@@ -790,7 +781,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/davewonnah"><img src="https://avatars.githubusercontent.com/u/110246198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davewonnah"><b>Dave Wonnah</b></a><br><sub>&#64;davewonnah · 6 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">33</td>
@@ -799,11 +790,20 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/JonathanHKWilliams"><img src="https://avatars.githubusercontent.com/u/150166730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonathanHKWilliams"><b>Jonathan HK Williams</b></a><br><sub>&#64;JonathanHKWilliams · 0 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">36</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/NeutranKhan"><img src="https://avatars.githubusercontent.com/u/137360920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeutranKhan"><b>Michael Khan</b></a><br><sub>&#64;NeutranKhan · 0 followers</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">34</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1133,23 +1133,23 @@
 | 289 | [James Leviticus Kollie](https://github.com/leviticus1990) <sub>&#64;leviticus1990</sub> | **2** | 1 | 0 | 0 | 0 |
 | 290 | [mpaykai](https://github.com/mpaykai) <sub>&#64;mpaykai</sub> | **2** | 1 | 0 | 0 | 0 |
 | 291 | [Cece Nonamou](https://github.com/mygtech) <sub>&#64;mygtech</sub> | **2** | 1 | 0 | 0 | 0 |
-| 292 | [Arun P](https://github.com/arunponnappan) <sub>&#64;arunponnappan</sub> | **2** | 0 | 0 | 0 | 0 |
-| 293 | [Marvel](https://github.com/Marvel-Technologies) <sub>&#64;Marvel-Technologies</sub> | **2** | 0 | 0 | 0 | 0 |
-| 294 | [Annita LLC](https://github.com/an-nita-llc) <sub>&#64;an-nita-llc</sub> | **2** | 0 | 0 | 0 | 0 |
-| 295 | [Emmanuel Powoe](https://github.com/emmanuelpowoe1000-gi) <sub>&#64;emmanuelpowoe1000-gi</sub> | **2** | 0 | 0 | 0 | 0 |
-| 296 | [Ekatore Junior](https://github.com/handsometore2002-byte) <sub>&#64;handsometore2002-byte</sub> | **2** | 0 | 0 | 0 | 0 |
-| 297 | [J.The Designer](https://github.com/jnkarmehn-cmd) <sub>&#64;jnkarmehn-cmd</sub> | **2** | 0 | 0 | 0 | 0 |
-| 298 | [Kennedy&#95;James Leenue](https://github.com/menhue) <sub>&#64;menhue</sub> | **2** | 0 | 0 | 0 | 0 |
-| 299 | [Melton Nuah](https://github.com/mnuah2004-hue) <sub>&#64;mnuah2004-hue</sub> | **2** | 0 | 0 | 0 | 0 |
-| 300 | [Ngaima Sandiman](https://github.com/nsandiman) <sub>&#64;nsandiman</sub> | **2** | 0 | 0 | 0 | 0 |
-| 301 | [Yuwar Quaye](https://github.com/quayeyuwar8-dotcom) <sub>&#64;quayeyuwar8-dotcom</sub> | **2** | 0 | 0 | 0 | 1 |
-| 302 | [Robert Gonpou Mesleh Jr](https://github.com/robgonmes) <sub>&#64;robgonmes</sub> | **1** | 1 | 0 | 0 | 0 |
-| 303 | [cod](https://github.com/paderyl) <sub>&#64;paderyl</sub> | **1** | 1 | 0 | 0 | 0 |
-| 304 | [Kenn](https://github.com/Kengbo) <sub>&#64;Kengbo</sub> | **1** | 1 | 0 | 0 | 0 |
-| 305 | [Lucas T. Knight](https://github.com/Lucasknight) <sub>&#64;Lucasknight</sub> | **1** | 1 | 0 | 0 | 0 |
-| 306 | [Amadou J. Barry](https://github.com/TechJBarry) <sub>&#64;TechJBarry</sub> | **1** | 1 | 0 | 0 | 0 |
-| 307 | [Jimmy Liang](https://github.com/JimmyLiang-lzm) <sub>&#64;JimmyLiang-lzm</sub> | **1** | 0 | 0 | 0 | 1 |
-| 308 | [Alan Shea](https://github.com/ajshea) <sub>&#64;ajshea</sub> | **1** | 0 | 0 | 0 | 0 |
+| 292 | [Alan Shea](https://github.com/ajshea) <sub>&#64;ajshea</sub> | **2** | 0 | 0 | 0 | 1 |
+| 293 | [Arun P](https://github.com/arunponnappan) <sub>&#64;arunponnappan</sub> | **2** | 0 | 0 | 0 | 0 |
+| 294 | [Marvel](https://github.com/Marvel-Technologies) <sub>&#64;Marvel-Technologies</sub> | **2** | 0 | 0 | 0 | 0 |
+| 295 | [Annita LLC](https://github.com/an-nita-llc) <sub>&#64;an-nita-llc</sub> | **2** | 0 | 0 | 0 | 0 |
+| 296 | [Emmanuel Powoe](https://github.com/emmanuelpowoe1000-gi) <sub>&#64;emmanuelpowoe1000-gi</sub> | **2** | 0 | 0 | 0 | 0 |
+| 297 | [Ekatore Junior](https://github.com/handsometore2002-byte) <sub>&#64;handsometore2002-byte</sub> | **2** | 0 | 0 | 0 | 0 |
+| 298 | [J.The Designer](https://github.com/jnkarmehn-cmd) <sub>&#64;jnkarmehn-cmd</sub> | **2** | 0 | 0 | 0 | 0 |
+| 299 | [Kennedy&#95;James Leenue](https://github.com/menhue) <sub>&#64;menhue</sub> | **2** | 0 | 0 | 0 | 0 |
+| 300 | [Melton Nuah](https://github.com/mnuah2004-hue) <sub>&#64;mnuah2004-hue</sub> | **2** | 0 | 0 | 0 | 0 |
+| 301 | [Ngaima Sandiman](https://github.com/nsandiman) <sub>&#64;nsandiman</sub> | **2** | 0 | 0 | 0 | 0 |
+| 302 | [Yuwar Quaye](https://github.com/quayeyuwar8-dotcom) <sub>&#64;quayeyuwar8-dotcom</sub> | **2** | 0 | 0 | 0 | 1 |
+| 303 | [Robert Gonpou Mesleh Jr](https://github.com/robgonmes) <sub>&#64;robgonmes</sub> | **1** | 1 | 0 | 0 | 0 |
+| 304 | [cod](https://github.com/paderyl) <sub>&#64;paderyl</sub> | **1** | 1 | 0 | 0 | 0 |
+| 305 | [Kenn](https://github.com/Kengbo) <sub>&#64;Kengbo</sub> | **1** | 1 | 0 | 0 | 0 |
+| 306 | [Lucas T. Knight](https://github.com/Lucasknight) <sub>&#64;Lucasknight</sub> | **1** | 1 | 0 | 0 | 0 |
+| 307 | [Amadou J. Barry](https://github.com/TechJBarry) <sub>&#64;TechJBarry</sub> | **1** | 1 | 0 | 0 | 0 |
+| 308 | [Jimmy Liang](https://github.com/JimmyLiang-lzm) <sub>&#64;JimmyLiang-lzm</sub> | **1** | 0 | 0 | 0 | 1 |
 | 309 | [Abraham Morris](https://github.com/abrahammorris2015-design) <sub>&#64;abrahammorris2015-design</sub> | **1** | 0 | 0 | 0 | 0 |
 | 310 | [Allen M. Mulbah, Sr.](https://github.com/allenmulbah) <sub>&#64;allenmulbah</sub> | **1** | 0 | 0 | 0 | 0 |
 | 311 | [Stephen B. Johnson](https://github.com/blessingsjohnson) <sub>&#64;blessingsjohnson</sub> | **1** | 0 | 0 | 0 | 0 |

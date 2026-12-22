@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
+| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 899</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/schacon"><img src="https://avatars.githubusercontent.com/u/70?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schacon"><b>Scott Chacon</b></a><br><sub>&#64;schacon</sub></td>
-<td align="right"><b>14,619</b></td>
+<td align="right"><b>14,711</b></td>
 <td align="right">249</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sharkdp"><img src="https://avatars.githubusercontent.com/u/4209276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharkdp"><b>David Peter</b></a><br><sub>&#64;sharkdp</sub></td>
-<td align="right"><b>8,597</b></td>
+<td align="right"><b>8,598</b></td>
 <td align="right">124</td>
 <td><sub>Stuttgart, Germany</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/orhun"><img src="https://avatars.githubusercontent.com/u/24392180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orhun"><b>Orhun Parmaksız</b></a><br><sub>&#64;orhun</sub></td>
-<td align="right"><b>5,602</b></td>
+<td align="right"><b>5,603</b></td>
 <td align="right">549</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/mirayavandiepen"><img src="https://avatars.githubusercontent.com/u/71933266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirayavandiepen"><b>Miraya van Diepen</b></a><br><sub>&#64;mirayavandiepen</sub></td>
-<td align="right"><b>4,901</b></td>
+<td align="right"><b>4,902</b></td>
 <td align="right">123</td>
 <td><sub>Germany</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/JohannesMilke"><img src="https://avatars.githubusercontent.com/u/44921899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohannesMilke"><b>Johannes Milke</b></a><br><sub>&#64;JohannesMilke</sub></td>
-<td align="right"><b>4,885</b></td>
+<td align="right"><b>4,884</b></td>
 <td align="right">682</td>
 <td><sub>Germany - Kassel</sub></td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/horsicq"><img src="https://avatars.githubusercontent.com/u/7762949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/horsicq"><b>Hors</b></a><br><sub>&#64;horsicq</sub></td>
-<td align="right"><b>3,121</b></td>
+<td align="right"><b>3,120</b></td>
 <td align="right">185</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -994,7 +994,7 @@
 | 352 | [Henri Bergius](https://github.com/bergie) <sub>&#64;bergie</sub> | **798** | 160 | <sub>Berlin, Germany</sub> |
 | 353 | [Florian Gilcher](https://github.com/skade) <sub>&#64;skade</sub> | **794** | 445 | <sub>Berlin</sub> |
 | 354 | [Chair for Sys­tems Se­cu­ri­ty](https://github.com/RUB-SysSec) <sub>&#64;RUB-SysSec</sub> | **791** | 57 | <sub>Bochum, Germany</sub> |
-| 355 | [Sven Fuchs](https://github.com/svenfuchs) <sub>&#64;svenfuchs</sub> | **790** | 147 | <sub>Germany/Berlin</sub> |
+| 355 | [Sven Fuchs](https://github.com/svenfuchs) <sub>&#64;svenfuchs</sub> | **789** | 147 | <sub>Germany/Berlin</sub> |
 | 356 | [Bastian Allgeier](https://github.com/bastianallgeier) <sub>&#64;bastianallgeier</sub> | **789** | 41 | <sub>Neckargemünd, Germany</sub> |
 | 357 | [Andrea Palazzi](https://github.com/ndrplz) <sub>&#64;ndrplz</sub> | **788** | 23 | <sub>Berlin</sub> |
 | 358 | [Daniel](https://github.com/strengejacke) <sub>&#64;strengejacke</sub> | **785** | 27 | <sub>Hamburg, Germany</sub> |

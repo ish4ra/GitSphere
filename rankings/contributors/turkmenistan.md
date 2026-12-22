@@ -1040,13 +1040,13 @@
 | 204 | [Peacora Vivid](https://github.com/PeacoraVivid) <sub>&#64;PeacoraVivid</sub> | **16** | 13 | 1 | 0 | 0 |
 | 205 | [Guljahan Ilmedova](https://github.com/GuljahanG) <sub>&#64;GuljahanG</sub> | **15** | 13 | 1 | 0 | 0 |
 | 206 | [BerdiDev](https://github.com/NazaroVB-source) <sub>&#64;NazaroVB-source</sub> | **15** | 13 | 0 | 0 | 0 |
-| 207 | [Kakajan](https://github.com/Marshall-06) <sub>&#64;Marshall-06</sub> | **15** | 5 | 0 | 0 | 0 |
-| 208 | [Cyber X](https://github.com/CyberX1775) <sub>&#64;CyberX1775</sub> | **14** | 12 | 0 | 0 | 0 |
-| 209 | [Gulshirin Avediyeva](https://github.com/GulshirinAved) <sub>&#64;GulshirinAved</sub> | **14** | 11 | 0 | 0 | 0 |
-| 210 | [Saparmyrat](https://github.com/saparmyrat90) <sub>&#64;saparmyrat90</sub> | **14** | 11 | 0 | 0 | 0 |
-| 211 | [Nephys](https://github.com/Nephys222) <sub>&#64;Nephys222</sub> | **14** | 10 | 0 | 0 | 1 |
-| 212 | [Agadjan Annamuradov](https://github.com/Agashkaa) <sub>&#64;Agashkaa</sub> | **14** | 10 | 0 | 0 | 0 |
-| 213 | [Rahman C](https://github.com/rcaryev) <sub>&#64;rcaryev</sub> | **14** | 8 | 5 | 0 | 0 |
+| 207 | [Cyber X](https://github.com/CyberX1775) <sub>&#64;CyberX1775</sub> | **14** | 12 | 0 | 0 | 0 |
+| 208 | [Gulshirin Avediyeva](https://github.com/GulshirinAved) <sub>&#64;GulshirinAved</sub> | **14** | 11 | 0 | 0 | 0 |
+| 209 | [Saparmyrat](https://github.com/saparmyrat90) <sub>&#64;saparmyrat90</sub> | **14** | 11 | 0 | 0 | 0 |
+| 210 | [Nephys](https://github.com/Nephys222) <sub>&#64;Nephys222</sub> | **14** | 10 | 0 | 0 | 1 |
+| 211 | [Agadjan Annamuradov](https://github.com/Agashkaa) <sub>&#64;Agashkaa</sub> | **14** | 10 | 0 | 0 | 0 |
+| 212 | [Rahman C](https://github.com/rcaryev) <sub>&#64;rcaryev</sub> | **14** | 8 | 5 | 0 | 0 |
+| 213 | [Kakajan](https://github.com/Marshall-06) <sub>&#64;Marshall-06</sub> | **14** | 5 | 0 | 0 | 0 |
 | 214 | [Redemptionist](https://github.com/click-artist) <sub>&#64;click-artist</sub> | **14** | 0 | 0 | 0 | 0 |
 | 215 | [Emir Merdanov](https://github.com/Merdanov11) <sub>&#64;Merdanov11</sub> | **13** | 11 | 0 | 0 | 0 |
 | 216 | [Rahman Gurbanmuhammedow](https://github.com/kleemannn) <sub>&#64;kleemannn</sub> | **13** | 9 | 0 | 0 | 0 |

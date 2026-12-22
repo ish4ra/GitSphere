@@ -377,6 +377,15 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/YFPM"><img src="https://avatars.githubusercontent.com/u/70531254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YFPM"><b>Yochann</b></a><br><sub>&#64;YFPM · 1 followers</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">86</td>
+<td align="right">29</td>
+<td align="right">28</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/vincelhx"><img src="https://avatars.githubusercontent.com/u/38355798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincelhx"><b>v2f806</b></a><br><sub>&#64;vincelhx · 4 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">74</td>
@@ -385,22 +394,13 @@
 <td align="right">30</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/AlexandreMaillot"><img src="https://avatars.githubusercontent.com/u/46443562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexandreMaillot"><b>Alexandre Maillot</b></a><br><sub>&#64;AlexandreMaillot · 7 followers</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">91</td>
 <td align="right">43</td>
 <td align="right">0</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/YFPM"><img src="https://avatars.githubusercontent.com/u/70531254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YFPM"><b>Yochann</b></a><br><sub>&#64;YFPM · 1 followers</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">85</td>
-<td align="right">29</td>
-<td align="right">28</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -1053,7 +1053,7 @@
 | 🥈 | [Julien Ferdinand](https://github.com/ju-lit-hein) <sub>&#64;ju-lit-hein</sub> | **115** | #23 |
 | 🥉 | [Hoarau de Boisvilliers Cédric](https://github.com/Zeishy) <sub>&#64;Zeishy</sub> | **48** | #19 |
 | 4 | [Philippe L&#39;ATTENTION](https://github.com/PhilDL) <sub>&#64;PhilDL</sub> | **41** | #1 |
-| 5 | [Yochann](https://github.com/YFPM) <sub>&#64;YFPM</sub> | **28** | #42 |
+| 5 | [Yochann](https://github.com/YFPM) <sub>&#64;YFPM</sub> | **28** | #40 |
 | 6 | [Edouard CLAUDE](https://github.com/edouard-claude) <sub>&#64;edouard-claude</sub> | **20** | #2 |
 | 7 | [Romain](https://github.com/romain-amoileole) <sub>&#64;romain-amoileole</sub> | **14** | #45 |
 | 8 | [Gabriel VILLEMONTE](https://github.com/DrakoGabi) <sub>&#64;DrakoGabi</sub> | **14** | #68 |
@@ -1074,7 +1074,7 @@
 | 5 | [Théo Futol](https://github.com/theo-futol) <sub>&#64;theo-futol</sub> | **39** | #58 |
 | 6 | [Arthur Girardin--Calbe](https://github.com/arthur-girardin-calbe) <sub>&#64;arthur-girardin-calbe</sub> | **37** | #26 |
 | 7 | [John](https://github.com/John361) <sub>&#64;John361</sub> | **31** | #21 |
-| 8 | [v2f806](https://github.com/vincelhx) <sub>&#64;vincelhx</sub> | **30** | #40 |
+| 8 | [v2f806](https://github.com/vincelhx) <sub>&#64;vincelhx</sub> | **30** | #41 |
 | 9 | [Florens Verschelde](https://github.com/fvsch) <sub>&#64;fvsch</sub> | **25** | #37 |
 | 10 | [Gaël EDMOND](https://github.com/GryphusOneSeven) <sub>&#64;GryphusOneSeven</sub> | **23** | #34 |
 

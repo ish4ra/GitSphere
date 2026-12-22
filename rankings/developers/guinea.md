@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Berrystatic"><img src="https://avatars.githubusercontent.com/u/258425046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Berrystatic"><b>𝑧𝑦𝑛 🍓. ❛</b></a><br><sub>&#64;Berrystatic</sub></td>
-<td align="right"><b>212</b></td>
+<td align="right"><b>213</b></td>
 <td align="right">1</td>
 <td><sub>At spawn or with my friends/bf (灬^&#95;&#95;^灬)</sub></td>
 </tr>
@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/nlbkc2025-cell"><img src="https://avatars.githubusercontent.com/u/247511079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nlbkc2025-cell"><b>Nabybk</b></a><br><sub>&#64;nlbkc2025-cell</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">3</td>
-<td><sub>Conakry</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/TheBlackDude"><img src="https://avatars.githubusercontent.com/u/16118296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheBlackDude"><b>Ousmane Seidy Diallo</b></a><br><sub>&#64;TheBlackDude</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">61</td>
 <td><sub>Guinea, Conakry</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/nlbkc2025-cell"><img src="https://avatars.githubusercontent.com/u/247511079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nlbkc2025-cell"><b>Nabybk</b></a><br><sub>&#64;nlbkc2025-cell</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">3</td>
+<td><sub>Conakry</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>

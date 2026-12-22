@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 777</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -772,7 +772,7 @@
 | 138 | [Andy Romero](https://github.com/andyromerodev) <sub>&#64;andyromerodev</sub> | **19** | 102 | <sub>Centro Habana</sub> |
 | 139 | [Altro](https://github.com/Altro31) <sub>&#64;Altro31</sub> | **19** | 42 | <sub>La Habana, Cuba</sub> |
 | 140 | [Joan Matias](https://github.com/joanmat117) <sub>&#64;joanmat117</sub> | **19** | 41 | <sub>Matanzas, Cuba</sub> |
-| 141 | [dkysuarez](https://github.com/dkysuarez) <sub>&#64;dkysuarez</sub> | **19** | 34 | <sub>Cuba</sub> |
+| 141 | [dkysuarez](https://github.com/dkysuarez) <sub>&#64;dkysuarez</sub> | **19** | 35 | <sub>Cuba</sub> |
 | 142 | [Jorge Senjudo](https://github.com/EndYou01) <sub>&#64;EndYou01</sub> | **19** | 29 | <sub>La Habana, Cuba</sub> |
 | 143 | [Jery Rodríguez](https://github.com/jery04) <sub>&#64;jery04</sub> | **19** | 27 | <sub>La Habana, Cuba</sub> |
 | 144 | [Yoinier Hernandez Nieves](https://github.com/YnievesDotNet) <sub>&#64;YnievesDotNet</sub> | **19** | 24 | <sub>Cuba</sub> |
@@ -1496,7 +1496,7 @@
 | 838 | [Yonny Mondelo Hernández](https://github.com/ymondelo30) <sub>&#64;ymondelo30</sub> | **3** | 0 | <sub>Cuba</sub> |
 | 839 | [DenmaSoft Inc](https://github.com/denmasoft) <sub>&#64;denmasoft</sub> | **2** | 87 | <sub>Havana, Cuba</sub> |
 | 840 | [Daymar J. de G. Liza](https://github.com/sseleman95) <sub>&#64;sseleman95</sub> | **2** | 75 | <sub>Camagüey, Cuba</sub> |
-| 841 | [JuanMaDev](https://github.com/JuanMaDev98) <sub>&#64;JuanMaDev98</sub> | **2** | 35 | <sub>CUBA</sub> |
+| 841 | [JuanMaDev](https://github.com/JuanMaDev98) <sub>&#64;JuanMaDev98</sub> | **2** | 36 | <sub>CUBA</sub> |
 | 842 | [Carlos David Monier Despaigne](https://github.com/monier87) <sub>&#64;monier87</sub> | **2** | 35 | <sub>Santiago de Cuba</sub> |
 | 843 | [Claudia Alfonso Rodríguez](https://github.com/car9313) <sub>&#64;car9313</sub> | **2** | 32 | <sub>Cuba</sub> |
 | 844 | [Daniel Miller González](https://github.com/dmillerg) <sub>&#64;dmillerg</sub> | **2** | 32 | <sub>Habana, Cuba</sub> |

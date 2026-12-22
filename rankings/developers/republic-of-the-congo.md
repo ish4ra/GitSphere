@@ -360,59 +360,59 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/sefimiakanda"><img src="https://avatars.githubusercontent.com/u/207738660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sefimiakanda"><b>Fidèle Miakanda</b></a><br><sub>&#64;sefimiakanda</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">37</td>
+<td><sub>Democratic Republic of Congo</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/Codeur-Omniscient"><img src="https://avatars.githubusercontent.com/u/137302651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Codeur-Omniscient"><b>Anthony Dorian</b></a><br><sub>&#64;Codeur-Omniscient</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">35</td>
 <td><sub>Brazzaville - Congo</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/danielkatoro"><img src="https://avatars.githubusercontent.com/u/76247018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkatoro"><b>Daniel Katoro</b></a><br><sub>&#64;danielkatoro</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">31</td>
 <td><sub>Goma; Congo DR</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/mbo2olivier"><img src="https://avatars.githubusercontent.com/u/6231735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbo2olivier"><b>Olivier M. Mukadi</b></a><br><sub>&#64;mbo2olivier</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">27</td>
 <td><sub>Kinshasa - R.D.Congo</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/CapSylar"><img src="https://avatars.githubusercontent.com/u/65084960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CapSylar"><b>CapSylar</b></a><br><sub>&#64;CapSylar</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">14</td>
 <td><sub>Congo</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/destino92"><img src="https://avatars.githubusercontent.com/u/11931357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/destino92"><b>Destino Dello</b></a><br><sub>&#64;destino92</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">99</td>
 <td><sub>CONGO Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/BenCodeurr"><img src="https://avatars.githubusercontent.com/u/49113211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenCodeurr"><b>Ben Mukanirwa</b></a><br><sub>&#64;BenCodeurr</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">70</td>
 <td><sub>Bunia, Democratic Republic Of Congo</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/masangana"><img src="https://avatars.githubusercontent.com/u/40032163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masangana"><b>Alex Masangana</b></a><br><sub>&#64;masangana</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">65</td>
 <td><sub>Congo</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/sefimiakanda"><img src="https://avatars.githubusercontent.com/u/207738660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sefimiakanda"><b>Fidèle Miakanda</b></a><br><sub>&#64;sefimiakanda</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">37</td>
-<td><sub>Democratic Republic of Congo</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -1102,7 +1102,7 @@
 | 460 | [Florent Zain MALONGA](https://github.com/zainmalonga) <sub>&#64;zainmalonga</sub> | **1** | 0 | <sub>Congo</sub> |
 | 461 | [Divin BADIDI](https://github.com/badidi-divin) <sub>&#64;badidi-divin</sub> | **0** | 90 | <sub>Rép. Dém. Du Congo</sub> |
 | 462 | [alexandre lusa](https://github.com/formationWeb-Lus) <sub>&#64;formationWeb-Lus</sub> | **0** | 80 | <sub>congo</sub> |
-| 463 | [chadrackmbupiokajess](https://github.com/chadrackmbupiokajess) <sub>&#64;chadrackmbupiokajess</sub> | **0** | 38 | <sub>Congo (République démocratique…</sub> |
+| 463 | [chadrackmbupiokajess](https://github.com/chadrackmbupiokajess) <sub>&#64;chadrackmbupiokajess</sub> | **0** | 39 | <sub>Congo (République démocratique…</sub> |
 | 464 | [Marcel Nyembo Musuyu](https://github.com/MarcelMusuyu) <sub>&#64;MarcelMusuyu</sub> | **0** | 34 | <sub>Congo, DR</sub> |
 | 465 | [dany chibululanda](https://github.com/danychibox) <sub>&#64;danychibox</sub> | **0** | 28 | <sub>goma republic democratic of con…</sub> |
 | 466 | [Chekisy](https://github.com/KISUNGU) <sub>&#64;KISUNGU</sub> | **0** | 23 | <sub>Democratic Republic of Congo</sub> |

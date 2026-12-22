@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/olegamobile"><img src="https://avatars.githubusercontent.com/u/167710198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olegamobile"><b>Oleg Balandin</b></a><br><sub>&#64;olegamobile</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Mariehamn</sub></td>
 </tr>
 <tr>

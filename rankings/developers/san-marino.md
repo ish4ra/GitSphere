@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;578 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;577 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SM.json">JSON</a>
 
 </div>
 
@@ -122,24 +122,24 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Wentianlong"><img src="https://avatars.githubusercontent.com/u/19715856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wentianlong"><b>Erma O&#39;Conner</b></a><br><sub>&#64;Wentianlong</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">6</td>
-<td><sub>505 ,Gaynelle Locks ,Carleneland ,Texas ,San Ma…</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/Restoncomic"><img src="https://avatars.githubusercontent.com/u/137359500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Restoncomic"><b>Max</b></a><br><sub>&#64;Restoncomic</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/alessandrorebosio"><img src="https://avatars.githubusercontent.com/u/117686165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alessandrorebosio"><b>Rebo</b></a><br><sub>&#64;alessandrorebosio</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">27</td>
 <td><sub>San Marino</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><a href="https://github.com/Wentianlong"><img src="https://avatars.githubusercontent.com/u/19715856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wentianlong"><b>Erma O&#39;Conner</b></a><br><sub>&#64;Wentianlong</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">6</td>
+<td><sub>505 ,Gaynelle Locks ,Carleneland ,Texas ,San Ma…</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

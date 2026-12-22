@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>84</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;732 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>84</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;733 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VG.json">JSON</a>
 
 </div>
 
@@ -199,164 +199,164 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/Genchiofweb3"><img src="https://avatars.githubusercontent.com/u/161314780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Genchiofweb3"><b>Chisom Emegoakor</b></a><br><sub>&#64;Genchiofweb3</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td><sub>116 Main Street, P.O. Box 3342, Road Town, Tort…</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/RocketMonsters"><img src="https://avatars.githubusercontent.com/u/88198958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RocketMonsters"><b>Rocket Monsters Universe</b></a><br><sub>&#64;RocketMonsters</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/TexasHoldemPokerChain"><img src="https://avatars.githubusercontent.com/u/41692401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TexasHoldemPokerChain"><b>Texas Hold&#39;em Poker Chain</b></a><br><sub>&#64;TexasHoldemPokerChain</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Rhohani-H"><img src="https://avatars.githubusercontent.com/u/74636461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rhohani-H"><b>Rhohani Hypolite</b></a><br><sub>&#64;Rhohani-H</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Barzillin"><img src="https://avatars.githubusercontent.com/u/82775299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Barzillin"><b>Rick Harisson</b></a><br><sub>&#64;Barzillin</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">21</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/melbo-io"><img src="https://avatars.githubusercontent.com/u/345136656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melbo-io"><b>Melbo</b></a><br><sub>&#64;melbo-io</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">19</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/monzeroqwelcer"><img src="https://avatars.githubusercontent.com/u/182407051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monzeroqwelcer"><b>monzeroqwelcer</b></a><br><sub>&#64;monzeroqwelcer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>British Virgin Islands (VG)</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/murazorblackguard"><img src="https://avatars.githubusercontent.com/u/182675390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/murazorblackguard"><b>murazorblackguard</b></a><br><sub>&#64;murazorblackguard</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>British Virgin Islands (VG)</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/woodoodeckoficer"><img src="https://avatars.githubusercontent.com/u/181550610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/woodoodeckoficer"><b>woodoodeckoficer</b></a><br><sub>&#64;woodoodeckoficer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>British Virgin Islands (VG)</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/maximilian32541-spec"><img src="https://avatars.githubusercontent.com/u/285923185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximilian32541-spec"><b>Murni Marcus</b></a><br><sub>&#64;maximilian32541-spec</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/nighthunterlopd"><img src="https://avatars.githubusercontent.com/u/181610326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nighthunterlopd"><b>nighthunterlopd</b></a><br><sub>&#64;nighthunterlopd</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>British Virgin Islands (VG)</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Viridis-TreeStandard"><img src="https://avatars.githubusercontent.com/u/102318961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Viridis-TreeStandard"><b>Viridis -TreeStandard-</b></a><br><sub>&#64;Viridis-TreeStandard</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/bluelink-os"><img src="https://avatars.githubusercontent.com/u/345057346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bluelink-os"><b>BlueLink OS</b></a><br><sub>&#64;bluelink-os</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>1st Floor, Columbus Centre, P.O. Box 2283, Road…</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/darklightleon"><img src="https://avatars.githubusercontent.com/u/181548834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darklightleon"><b>darklightleon</b></a><br><sub>&#64;darklightleon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>British Virgin Islands (VG)</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Rocciavelli"><img src="https://avatars.githubusercontent.com/u/3719321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rocciavelli"><b>Rocciavelli</b></a><br><sub>&#64;Rocciavelli</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Virgin Islands, British</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/cdzexchange98"><img src="https://avatars.githubusercontent.com/u/86058888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdzexchange98"><b>Cdz Exchange</b></a><br><sub>&#64;cdzexchange98</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Vistra Corporate Services Centre, Wickhams Cay…</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/ciurana"><img src="https://avatars.githubusercontent.com/u/21265185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ciurana"><b>Eugene Ciurana</b></a><br><sub>&#64;ciurana</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/cryptsurf"><img src="https://avatars.githubusercontent.com/u/287033193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cryptsurf"><b>CryptSurf VPN</b></a><br><sub>&#64;cryptsurf</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/DeCash-bot"><img src="https://avatars.githubusercontent.com/u/74155308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeCash-bot"><b>DeCash Bot</b></a><br><sub>&#64;DeCash-bot</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>3rd Floor, Yamaraj Building, Market Square, P.O…</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/DeLenglobal"><img src="https://avatars.githubusercontent.com/u/273506722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeLenglobal"><b>Delen Global</b></a><br><sub>&#64;DeLenglobal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/EGToken"><img src="https://avatars.githubusercontent.com/u/119882095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EGToken"><b>EG Token</b></a><br><sub>&#64;EGToken</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/facaptain"><img src="https://avatars.githubusercontent.com/u/14078502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/facaptain"><b>Fidel Captain</b></a><br><sub>&#64;facaptain</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>British Virgin Islands</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/gabbyqueenidea"><img src="https://avatars.githubusercontent.com/u/181533519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabbyqueenidea"><b>gabbyqueenidea</b></a><br><sub>&#64;gabbyqueenidea</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Britse Maagdeneilanden (VG)</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/Genchiofweb3"><img src="https://avatars.githubusercontent.com/u/161314780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Genchiofweb3"><b>Chisom Emegoakor</b></a><br><sub>&#64;Genchiofweb3</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">1</td>
-<td><sub>116 Main Street, P.O. Box 3342, Road Town, Tort…</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -620,7 +620,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| British Virgin Islands (VG) | 5 | ████████ | #31 <a href="https://github.com/monzeroqwelcer">&#64;monzeroqwelcer</a> |
+| British Virgin Islands (VG) | 5 | ████████ | #32 <a href="https://github.com/monzeroqwelcer">&#64;monzeroqwelcer</a> |
 | Tortola | 4 | ██████▍ | #18 <a href="https://github.com/Fraodd">&#64;Fraodd</a> |
 | Road Town | 3 | ████▊ | #4 <a href="https://github.com/Dener1111">&#64;Dener1111</a> |
 | The British Virgin Islands | 3 | ████▊ | #14 <a href="https://github.com/GPTScam">&#64;GPTScam</a> |

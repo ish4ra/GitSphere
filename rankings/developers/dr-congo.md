@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 771</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/guillainbisimwa"><img src="https://avatars.githubusercontent.com/u/10418211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guillainbisimwa"><b>Guillain bisimwa</b></a><br><sub>&#64;guillainbisimwa</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">114</td>
 <td><sub>DRC</sub></td>
 </tr>
@@ -903,7 +903,7 @@
 | 261 | [Daniel Kiyiki](https://github.com/quantdev01) <sub>&#64;quantdev01</sub> | **11** | 29 | <sub>DRC</sub> |
 | 262 | [Seraphin Sk](https://github.com/Seraphin-Sk) <sub>&#64;Seraphin-Sk</sub> | **11** | 26 | <sub>RD Congo /kinshasa</sub> |
 | 263 | [Beryith Katanga](https://github.com/Beryith) <sub>&#64;Beryith</sub> | **11** | 24 | <sub>Kinshasa, DRC</sub> |
-| 264 | [EDOUARD MILABYO](https://github.com/EDMILABYO) <sub>&#64;EDMILABYO</sub> | **11** | 22 | <sub>DR CONGO, GOMA</sub> |
+| 264 | [EDOUARD MILABYO](https://github.com/EDMILABYO) <sub>&#64;EDMILABYO</sub> | **11** | 23 | <sub>DR CONGO, GOMA</sub> |
 | 265 | [donmbelembe](https://github.com/donmbelembe) <sub>&#64;donmbelembe</sub> | **11** | 20 | <sub>Kinshasa, DRC</sub> |
 | 266 | [Alain Cis](https://github.com/AlainCis) <sub>&#64;AlainCis</sub> | **11** | 18 | <sub>DRC/Bukavu</sub> |
 | 267 | [jason MOUSSA](https://github.com/jasonMOUSSA) <sub>&#64;jasonMOUSSA</sub> | **11** | 11 | <sub>lubumbashi</sub> |

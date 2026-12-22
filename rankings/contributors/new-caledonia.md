@@ -278,19 +278,19 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/timvasseur-dev"><img src="https://avatars.githubusercontent.com/u/314120519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timvasseur-dev"><b>Timothee Vasseur</b></a><br><sub>&#64;timvasseur-dev · 0 followers</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">79</td>
-<td align="right">3</td>
+<td><a href="https://github.com/tguyader"><img src="https://avatars.githubusercontent.com/u/84302977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tguyader"><b>Thomas Guyader</b></a><br><sub>&#64;tguyader · 1 followers</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">65</td>
+<td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/tguyader"><img src="https://avatars.githubusercontent.com/u/84302977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tguyader"><b>Thomas Guyader</b></a><br><sub>&#64;tguyader · 1 followers</sub></td>
+<td><a href="https://github.com/timvasseur-dev"><img src="https://avatars.githubusercontent.com/u/314120519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timvasseur-dev"><b>Timothee Vasseur</b></a><br><sub>&#64;timvasseur-dev · 0 followers</sub></td>
 <td align="right"><b>86</b></td>
-<td align="right">63</td>
-<td align="right">22</td>
+<td align="right">79</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

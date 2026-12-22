@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 745</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 752</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1102,7 +1102,7 @@
 | 460 | [Mohammad Al-Majthoub](https://github.com/MohammadMajthoub) <sub>&#64;MohammadMajthoub</sub> | **7** | 0 | <sub>Syria-Damas</sub> |
 | 461 | [QUSAY ALMADI](https://github.com/QUSAYALMADI) <sub>&#64;QUSAYALMADI</sub> | **7** | 0 | <sub>SYRIA - DAMASCUS</sub> |
 | 462 | [ola abdullah](https://github.com/olaabdullahh) <sub>&#64;olaabdullahh</sub> | **6** | 58 | <sub>aleppo - syria</sub> |
-| 463 | [Alaa](https://github.com/AlaaBashirSaijary) <sub>&#64;AlaaBashirSaijary</sub> | **6** | 55 | <sub>syria</sub> |
+| 463 | [Alaa](https://github.com/AlaaBashirSaijary) <sub>&#64;AlaaBashirSaijary</sub> | **6** | 57 | <sub>syria</sub> |
 | 464 | [Obada ibraheem](https://github.com/Opadaibra) <sub>&#64;Opadaibra</sub> | **6** | 54 | <sub>Syria - Damascus</sub> |
 | 465 | [Shafik](https://github.com/mhdshafi294) <sub>&#64;mhdshafi294</sub> | **6** | 53 | <sub>Damascus, Syria</sub> |
 | 466 | [Abdullah Altatan](https://github.com/aaltatan) <sub>&#64;aaltatan</sub> | **6** | 48 | <sub>Syria</sub> |

@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T18:18:44.445Z",
 "terms": {"count":149,"fingerprint":"149:ce77d8c1"},
-"termIndex": 5,
+"termIndex": 7,
 "specIndex": 0,
-"active": {"term":"العراق","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-22T13:08:55.575Z","stats":{"pages":2}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":216,"pages":184,"accounts":7490},
-"updatedAt": "2026-12-22T13:08:55.575Z"
+"stats": {"requests":222,"pages":190,"accounts":7654},
+"updatedAt": "2026-12-22T15:45:59.391Z"
 }

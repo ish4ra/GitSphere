@@ -162,10 +162,10 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/giAddams"><img src="https://avatars.githubusercontent.com/u/181845963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giAddams"><b>Geraldine Addamo</b></a><br><sub>&#64;giAddams · 12 followers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">42</td>
+<td align="right"><b>64</b></td>
+<td align="right">41</td>
 <td align="right">10</td>
-<td align="right">4</td>
+<td align="right">3</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/olegamobile"><img src="https://avatars.githubusercontent.com/u/167710198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olegamobile"><b>Oleg Balandin</b></a><br><sub>&#64;olegamobile · 8 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">39</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/TheKannabisKannibal"><img src="https://avatars.githubusercontent.com/u/318005507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheKannabisKannibal"><b>ra pun</b></a><br><sub>&#64;TheKannabisKannibal · 0 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">37</td>
@@ -223,11 +214,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/sagarishere"><img src="https://avatars.githubusercontent.com/u/5121817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagarishere"><b>sagarishere</b></a><br><sub>&#64;sagarishere · 60 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">41</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/olegamobile"><img src="https://avatars.githubusercontent.com/u/167710198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olegamobile"><b>Oleg Balandin</b></a><br><sub>&#64;olegamobile · 8 followers</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">37</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -618,8 +618,8 @@
 | 6 | [Jonas Schubert Erlandsson](https://github.com/d-Pixie) <sub>&#64;d-Pixie</sub> | **7** | #8 |
 | 7 | [Sergei Budaev](https://github.com/srbudaev) <sub>&#64;srbudaev</sub> | **7** | #17 |
 | 8 | [Fatemeh](https://github.com/fatemekh78) <sub>&#64;fatemekh78</sub> | **4** | #14 |
-| 9 | [Geraldine Addamo](https://github.com/giAddams) <sub>&#64;giAddams</sub> | **4** | #16 |
-| 10 | [Jesper Josefsson](https://github.com/jesjos) <sub>&#64;jesjos</sub> | **4** | #43 |
+| 9 | [Jesper Josefsson](https://github.com/jesjos) <sub>&#64;jesjos</sub> | **4** | #43 |
+| 10 | [Geraldine Addamo](https://github.com/giAddams) <sub>&#64;giAddams</sub> | **3** | #16 |
 
 </details>
 

@@ -824,8 +824,8 @@
 | 190 | [Alexis Linxsly](https://github.com/alexislinxsly) <sub>&#64;alexislinxsly</sub> | **3** | 11 | <sub>Haiti</sub> |
 | 191 | [Pierre Rubens MILORME](https://github.com/senburbens) <sub>&#64;senburbens</sub> | **3** | 11 | <sub>Haiti, Port-au-Prince</sub> |
 | 192 | [Dolcine Marc-Arthur Wolph-Kensky](https://github.com/wdolcine) <sub>&#64;wdolcine</sub> | **3** | 10 | <sub>Haiti</sub> |
-| 193 | [Enilson](https://github.com/ledidi04) <sub>&#64;ledidi04</sub> | **3** | 9 | <sub>haiti</sub> |
-| 194 | [gayetanan](https://github.com/gayetanan) <sub>&#64;gayetanan</sub> | **3** | 8 | <sub>Haiti</sub> |
+| 193 | [gayetanan](https://github.com/gayetanan) <sub>&#64;gayetanan</sub> | **3** | 9 | <sub>Haiti</sub> |
+| 194 | [Enilson](https://github.com/ledidi04) <sub>&#64;ledidi04</sub> | **3** | 9 | <sub>haiti</sub> |
 | 195 | [Prophete Wislin Herntz](https://github.com/Herntz) <sub>&#64;Herntz</sub> | **3** | 6 | <sub>Haiti</sub> |
 | 196 | [konexht](https://github.com/konexht) <sub>&#64;konexht</sub> | **3** | 6 | <sub>Haiti</sub> |
 | 197 | [Josny J. SEVERE](https://github.com/josnys) <sub>&#64;josnys</sub> | **3** | 5 | <sub>Haiti</sub> |
@@ -861,8 +861,8 @@
 | 227 | [Marceille Eventz](https://github.com/ventzDev509) <sub>&#64;ventzDev509</sub> | **2** | 11 | <sub>Haiti</sub> |
 | 228 | [Rood-Kendjino Desmarais](https://github.com/djino64) <sub>&#64;djino64</sub> | **2** | 10 | <sub>Île de la Tortue / Cap-Haïtien</sub> |
 | 229 | [Theo Shadley Valembrun](https://github.com/Theo-Valembrun) <sub>&#64;Theo-Valembrun</sub> | **2** | 10 | <sub>Haiti</sub> |
-| 230 | [fater&#95;04](https://github.com/fater04) <sub>&#64;fater04</sub> | **2** | 9 | <sub>Haiti</sub> |
-| 231 | [Dumax](https://github.com/dumax) <sub>&#64;dumax</sub> | **2** | 8 | <sub>Haiti</sub> |
+| 230 | [Dumax](https://github.com/dumax) <sub>&#64;dumax</sub> | **2** | 9 | <sub>Haiti</sub> |
+| 231 | [fater&#95;04](https://github.com/fater04) <sub>&#64;fater04</sub> | **2** | 9 | <sub>Haiti</sub> |
 | 232 | [Geneste Fredo](https://github.com/genestefredo) <sub>&#64;genestefredo</sub> | **2** | 8 | <sub>Haiti</sub> |
 | 233 | [Jameson Louis](https://github.com/PrinceLouis) <sub>&#64;PrinceLouis</sub> | **2** | 8 | <sub>Haiti</sub> |
 | 234 | [PETIT-FRERE Rodney](https://github.com/rodneyp079) <sub>&#64;rodneyp079</sub> | **2** | 8 | <sub>Haiti</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>526</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>526</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NE.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/sunnyforge"><img src="https://avatars.githubusercontent.com/u/34314456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunnyforge"><b>Dillon Witcher</b></a><br><sub>&#64;sunnyforge</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">30</td>
 <td><sub>Unite State</sub></td>
 </tr>
@@ -451,38 +451,38 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/saadou-habou"><img src="https://avatars.githubusercontent.com/u/144931043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadou-habou"><b>Saadou Habou Mousal Ach Ari</b></a><br><sub>&#64;saadou-habou</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">6</td>
-<td><sub>Niamey</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/Yacine-ai-tech"><img src="https://avatars.githubusercontent.com/u/146183381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yacine-ai-tech"><b>Seybou Siddo Yacine</b></a><br><sub>&#64;Yacine-ai-tech</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">61</td>
 <td><sub>Niamey, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/debugAyo"><img src="https://avatars.githubusercontent.com/u/209979037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/debugAyo"><b>Ayomide Olajide</b></a><br><sub>&#64;debugAyo</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">47</td>
 <td><sub>Niger</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/AbdoulRDaddy"><img src="https://avatars.githubusercontent.com/u/98594433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdoulRDaddy"><b>AbdoulRachidDady</b></a><br><sub>&#64;AbdoulRDaddy</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">25</td>
 <td><sub>Tahoua, Niger</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/MahamadouG0"><img src="https://avatars.githubusercontent.com/u/116963400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahamadouG0"><b>Mahamadou GARBA</b></a><br><sub>&#64;MahamadouG0</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">14</td>
 <td><sub>Niamey, Niger</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/saadou-habou"><img src="https://avatars.githubusercontent.com/u/144931043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadou-habou"><b>Saadou Habou Mousal Ach Ari</b></a><br><sub>&#64;saadou-habou</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">6</td>
+<td><sub>Niamey</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1188,7 +1188,7 @@
 | Niamey-Niger | 25 | █▏ | #13 <a href="https://github.com/MLMD93">&#64;MLMD93</a> |
 | Niamey Niger | 17 | ▊ | #30 <a href="https://github.com/Transega">&#64;Transega</a> |
 | Zinder | 10 | ▌ | #53 <a href="https://github.com/F3T1W">&#64;F3T1W</a> |
-| Tahoua | 8 | ▍ | #65 <a href="https://github.com/AbdoulRDaddy">&#64;AbdoulRDaddy</a> |
+| Tahoua | 8 | ▍ | #64 <a href="https://github.com/AbdoulRDaddy">&#64;AbdoulRDaddy</a> |
 | Maradi | 5 | ▎ | #4 <a href="https://github.com/sabiou">&#64;sabiou</a> |
 | Niamey - Niger | 5 | ▎ | #233 <a href="https://github.com/kylsoft">&#64;kylsoft</a> |
 | Niger (NE) | 4 | ▏ | #245 <a href="https://github.com/parkeralkach">&#64;parkeralkach</a> |

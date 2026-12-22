@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 529</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/JamesMessinger"><img src="https://avatars.githubusercontent.com/u/3453903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesMessinger"><b>James Messinger</b></a><br><sub>&#64;JamesMessinger</sub></td>
 <td align="right"><b>226</b></td>
-<td align="right">37</td>
+<td align="right">39</td>
 <td><sub>San Juan, PR</sub></td>
 </tr>
 <tr>
@@ -825,7 +825,7 @@
 | 191 | [Gabriel Huertas](https://github.com/gabrielHM) <sub>&#64;gabrielHM</sub> | **14** | 11 | <sub>Puerto Rico</sub> |
 | 192 | [Andrés Bonilla](https://github.com/andresbonilla) <sub>&#64;andresbonilla</sub> | **14** | 7 | <sub>Puerto Rico</sub> |
 | 193 | [Luis Fernando Javier Velazquez Sosa](https://github.com/l-velazquez) <sub>&#64;l-velazquez</sub> | **13** | 73 | <sub>San Juan, Puerto Rico</sub> |
-| 194 | [Jake Kalstad](https://github.com/JakeKalstad) <sub>&#64;JakeKalstad</sub> | **13** | 66 | <sub>San Juan, Puerto Rico</sub> |
+| 194 | [Jake Kalstad](https://github.com/JakeKalstad) <sub>&#64;JakeKalstad</sub> | **13** | 67 | <sub>San Juan, Puerto Rico</sub> |
 | 195 | [Bryan García](https://github.com/brvangarcia) <sub>&#64;brvangarcia</sub> | **13** | 56 | <sub>Puerto Rico</sub> |
 | 196 | [Weston Gibler](https://github.com/giblerw) <sub>&#64;giblerw</sub> | **13** | 54 | <sub>Rincon, Puerto Rico</sub> |
 | 197 | [Emmanuel Santos](https://github.com/DonQuality) <sub>&#64;DonQuality</sub> | **13** | 47 | <sub>Jayuya, Puerto Rico</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 541</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 544</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Sad3nwl"><img src="https://avatars.githubusercontent.com/u/173697427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sad3nwl"><b>Sadeen</b></a><br><sub>&#64;Sad3nwl</sub></td>
-<td align="right"><b>215</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">21</td>
 <td><sub>Amman ,Jordan</sub></td>
 </tr>
@@ -830,7 +830,7 @@
 | 196 | [Ahmad Abu Yahia 🇵🇸](https://github.com/software-ace) <sub>&#64;software-ace</sub> | **38** | 34 | <sub>Amman, Jordan</sub> |
 | 197 | [Sally Ammous](https://github.com/sallytareq) <sub>&#64;sallytareq</sub> | **38** | 12 | <sub>Amman, Jordan</sub> |
 | 198 | [Sara Alnairat](https://github.com/saraalnairat22-dev) <sub>&#64;saraalnairat22-dev</sub> | **38** | 11 | <sub>Amman, Jordan</sub> |
-| 199 | [Abelmajeed Alabedalraheem](https://github.com/abdu-zeyad) <sub>&#64;abdu-zeyad</sub> | **37** | 106 | <sub>Amman, Jordan</sub> |
+| 199 | [Abelmajeed Alabedalraheem](https://github.com/abdu-zeyad) <sub>&#64;abdu-zeyad</sub> | **37** | 107 | <sub>Amman, Jordan</sub> |
 | 200 | [Ahmad Karajah](https://github.com/Ahmad-Mtr) <sub>&#64;Ahmad-Mtr</sub> | **37** | 62 | <sub>Amman, Jordan</sub> |
 | 201 | [Osama Mustafa](https://github.com/OsamaOracle) <sub>&#64;OsamaOracle</sub> | **37** | 48 | <sub>Jordan/Amman</sub> |
 | 202 | [Saif Alkhalili](https://github.com/saifsw) <sub>&#64;saifsw</sub> | **37** | 40 | <sub>Amman, Jordan</sub> |

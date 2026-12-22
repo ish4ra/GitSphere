@@ -898,14 +898,14 @@
 | 256 | [Afras](https://github.com/afras-kc) <sub>&#64;afras-kc</sub> | **2** | 14 | <sub>Maldives</sub> |
 | 257 | [Mohamed Shuaau](https://github.com/mohamedshuaau) <sub>&#64;mohamedshuaau</sub> | **2** | 14 | <sub>Male&#39; City, Maldives</sub> |
 | 258 | [dontmindme](https://github.com/dontmindme250) <sub>&#64;dontmindme250</sub> | **2** | 13 | <sub>Maldives</sub> |
-| 259 | [Vints](https://github.com/itsyvintsyspider) <sub>&#64;itsyvintsyspider</sub> | **2** | 12 | <sub>Maldives</sub> |
-| 260 | [Mish](https://github.com/MishalAreef) <sub>&#64;MishalAreef</sub> | **2** | 12 | <sub>Maldives</sub> |
+| 259 | [Mish](https://github.com/MishalAreef) <sub>&#64;MishalAreef</sub> | **2** | 12 | <sub>Maldives</sub> |
+| 260 | [Aiman](https://github.com/IMan7736) <sub>&#64;IMan7736</sub> | **2** | 11 | <sub>Maldives</sub> |
 | 261 | [Mootss](https://github.com/Mootss) <sub>&#64;Mootss</sub> | **2** | 11 | <sub>Maldives</sub> |
-| 262 | [Aiman](https://github.com/IMan7736) <sub>&#64;IMan7736</sub> | **2** | 10 | <sub>Maldives</sub> |
-| 263 | [Hassan Salih](https://github.com/maldivian-geek) <sub>&#64;maldivian-geek</sub> | **2** | 10 | <sub>Maldives</sub> |
-| 264 | [M. Shiham Adam](https://github.com/shiham) <sub>&#64;shiham</sub> | **2** | 10 | <sub>Maldives</sub> |
-| 265 | [Aishath Shafa Saudulla](https://github.com/AishShafa) <sub>&#64;AishShafa</sub> | **2** | 9 | <sub>Maldives</sub> |
-| 266 | [Ajmal Shaheed](https://github.com/ajmals) <sub>&#64;ajmals</sub> | **2** | 9 | <sub>Maldives</sub> |
+| 262 | [Hassan Salih](https://github.com/maldivian-geek) <sub>&#64;maldivian-geek</sub> | **2** | 10 | <sub>Maldives</sub> |
+| 263 | [M. Shiham Adam](https://github.com/shiham) <sub>&#64;shiham</sub> | **2** | 10 | <sub>Maldives</sub> |
+| 264 | [Aishath Shafa Saudulla](https://github.com/AishShafa) <sub>&#64;AishShafa</sub> | **2** | 9 | <sub>Maldives</sub> |
+| 265 | [Ajmal Shaheed](https://github.com/ajmals) <sub>&#64;ajmals</sub> | **2** | 9 | <sub>Maldives</sub> |
+| 266 | [Vints](https://github.com/itsyvintsyspider) <sub>&#64;itsyvintsyspider</sub> | **2** | 9 | <sub>Maldives</sub> |
 | 267 | [عبد الرحمن جينه](https://github.com/Rahma765) <sub>&#64;Rahma765</sub> | **2** | 9 | <sub>Maldives</sub> |
 | 268 | [Hussain Rizan ( EMP)](https://github.com/hucenrixan) <sub>&#64;hucenrixan</sub> | **2** | 8 | <sub>Male, Maldives</sub> |
 | 269 | [Zainul-aabidheen](https://github.com/Zainul-aabidheen) <sub>&#64;Zainul-aabidheen</sub> | **2** | 8 | <sub>Maldives</sub> |

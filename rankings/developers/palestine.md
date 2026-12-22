@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -743,7 +743,7 @@
 | 109 | [Abdallah Al-Shaikh Ali](https://github.com/SupervisionT) <sub>&#64;SupervisionT</sub> | **50** | 24 | <sub>Palestine</sub> |
 | 110 | [ZainaSaadeddin](https://github.com/zainasaadeddin) <sub>&#64;zainasaadeddin</sub> | **50** | 24 | <sub>Palestine</sub> |
 | 111 | [Osaid Hamza](https://github.com/OsaidHamza7) <sub>&#64;OsaidHamza7</sub> | **50** | 20 | <sub>Palestine,Ramallah</sub> |
-| 112 | [Ahmad Saleh](https://github.com/AhmadSaleh22) <sub>&#64;AhmadSaleh22</sub> | **49** | 85 | <sub>palestine</sub> |
+| 112 | [Ahmad Saleh](https://github.com/AhmadSaleh22) <sub>&#64;AhmadSaleh22</sub> | **48** | 85 | <sub>palestine</sub> |
 | 113 | [Bader Idris بدر إدريس](https://github.com/Bader-Idris) <sub>&#64;Bader-Idris</sub> | **48** | 44 | <sub>Palestine, Hebron</sub> |
 | 114 | [Yahya Shqair](https://github.com/yahyashqair) <sub>&#64;yahyashqair</sub> | **48** | 36 | <sub>Palestine</sub> |
 | 115 | [Alaa Hijazi](https://github.com/Alaa-Hijazi7) <sub>&#64;Alaa-Hijazi7</sub> | **48** | 35 | <sub>Palestine</sub> |
@@ -1532,8 +1532,8 @@
 | 874 | [Dana Sobhi](https://github.com/DanaSobhi) <sub>&#64;DanaSobhi</sub> | **9** | 29 | <sub>Ramallah</sub> |
 | 875 | [Omar Khalili](https://github.com/OmarAnKh) <sub>&#64;OmarAnKh</sub> | **9** | 29 | <sub>Nablus, Palestine</sub> |
 | 876 | [Saif Battah](https://github.com/SaifBattah) <sub>&#64;SaifBattah</sub> | **9** | 29 | <sub>Ramallah - Palestine</sub> |
-| 877 | [Khaled Abu lebdeh](https://github.com/khaled-abulebdeh) <sub>&#64;khaled-abulebdeh</sub> | **9** | 26 | <sub>Ramallah, Palestine</sub> |
-| 878 | [Ahmad Diab](https://github.com/SoraFujin) <sub>&#64;SoraFujin</sub> | **9** | 25 | <sub>Palestine</sub> |
+| 877 | [Ahmad Diab](https://github.com/SoraFujin) <sub>&#64;SoraFujin</sub> | **9** | 28 | <sub>Palestine</sub> |
+| 878 | [Khaled Abu lebdeh](https://github.com/khaled-abulebdeh) <sub>&#64;khaled-abulebdeh</sub> | **9** | 26 | <sub>Ramallah, Palestine</sub> |
 | 879 | [EngineerSami](https://github.com/EngineerSami) <sub>&#64;EngineerSami</sub> | **9** | 24 | <sub>Ramallah</sub> |
 | 880 | [Hamdan Abutaima](https://github.com/phpproff) <sub>&#64;phpproff</sub> | **9** | 23 | <sub>Palestine</sub> |
 | 881 | [Saja J. Awadallah](https://github.com/Sajaawadallah) <sub>&#64;Sajaawadallah</sub> | **9** | 23 | <sub>palestine</sub> |

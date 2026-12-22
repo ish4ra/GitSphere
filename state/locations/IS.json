@@ -6,9 +6,9 @@
 "terms": {"count":107,"fingerprint":"107:727d5b93"},
 "termIndex": 2,
 "specIndex": 0,
-"active": {"term":"Island","kind":"users","queue":[{"metric":[0,0],"created":["2025-10-05T06:38:04Z","2026-12-17T21:28:35Z"],"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[0,0],"created":["2024-07-23T15:47:32Z","2025-10-05T06:38:03Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-27T10:06:27Z","2024-07-23T15:47:31Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-09T22:44:18Z","2022-02-27T10:06:26Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-09T22:44:17Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T21:28:35.594Z","stats":{"splits":31,"leaves":27,"pages":102}},
+"active": {"term":"Island","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-23T15:47:32Z","2025-10-05T06:38:03Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":["2022-02-27T10:06:27Z","2024-07-23T15:47:31Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-09T22:44:18Z","2022-02-27T10:06:26Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-09T22:44:17Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T21:28:35.594Z","stats":{"splits":31,"leaves":28,"pages":108}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":258,"pages":199,"accounts":7551},
+"stats": {"requests":264,"pages":205,"accounts":7816},
 "updatedAt": "2026-12-17T21:28:35.594Z"
 }

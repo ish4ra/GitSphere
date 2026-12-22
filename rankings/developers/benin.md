@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 769</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1015,8 +1015,8 @@
 | 373 | [OGisidore](https://github.com/OGisidore) <sub>&#64;OGisidore</sub> | **4** | 62 | <sub>Cotonou</sub> |
 | 374 | [GEORGEO AGBAHUNGBA](https://github.com/TripleCrownDiamond) <sub>&#64;TripleCrownDiamond</sub> | **4** | 61 | <sub>Cotonou</sub> |
 | 375 | [Cédric HAZOUME](https://github.com/cedric-hazoume) <sub>&#64;cedric-hazoume</sub> | **4** | 60 | <sub>Benin</sub> |
-| 376 | [Christian Kossi Placktor Hounsounou](https://github.com/kossichris) <sub>&#64;kossichris</sub> | **4** | 57 | <sub>Benin</sub> |
-| 377 | [Obed AGBOHOUN](https://github.com/Obed67) <sub>&#64;Obed67</sub> | **4** | 57 | <sub>BENIN</sub> |
+| 376 | [Obed AGBOHOUN](https://github.com/Obed67) <sub>&#64;Obed67</sub> | **4** | 60 | <sub>BENIN</sub> |
+| 377 | [Christian Kossi Placktor Hounsounou](https://github.com/kossichris) <sub>&#64;kossichris</sub> | **4** | 57 | <sub>Benin</sub> |
 | 378 | [Yao Marius SODOKIN](https://github.com/SodokinMarius) <sub>&#64;SodokinMarius</sub> | **4** | 56 | <sub>Abomey Calavi - Benin</sub> |
 | 379 | [Vivien Ogoun](https://github.com/vivienogoun1) <sub>&#64;vivienogoun1</sub> | **4** | 54 | <sub>Benin</sub> |
 | 380 | [LOKOSSOU SOTON Mario Miguel Dylane](https://github.com/Mario-sh) <sub>&#64;Mario-sh</sub> | **4** | 53 | <sub>Cotonou Bénin</sub> |

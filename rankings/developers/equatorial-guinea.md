@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;144 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>88</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;143 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GQ.json">JSON</a>
 
 </div>
 
@@ -136,276 +136,276 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/petr2rzu"><img src="https://avatars.githubusercontent.com/u/166865183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petr2rzu"><b>Javier</b></a><br><sub>&#64;petr2rzu</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">2</td>
-<td><sub>Equatorial Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/AkenatonBot"><img src="https://avatars.githubusercontent.com/u/122749007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AkenatonBot"><b>AnjeseperuraAkenaton</b></a><br><sub>&#64;AkenatonBot</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Malabo, Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">18</td>
 <td><a href="https://github.com/luisichaicoto"><img src="https://avatars.githubusercontent.com/u/4932551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisichaicoto"><b>LUIS ICHAICOTO</b></a><br><sub>&#64;luisichaicoto</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Malabo, Equatorial Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">19</td>
 <td><a href="https://github.com/Tranquilino1"><img src="https://avatars.githubusercontent.com/u/153443361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tranquilino1"><b>Tranquilino Mba ncogo Andeme</b></a><br><sub>&#64;Tranquilino1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/barsie"><img src="https://avatars.githubusercontent.com/u/62159229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barsie"><b>Sirineo Barila</b></a><br><sub>&#64;barsie</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">17</td>
 <td><sub>Equatorial Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/lajay-faith"><img src="https://avatars.githubusercontent.com/u/275560238?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lajay-faith"><b>Lajay Faith</b></a><br><sub>&#64;lajay-faith</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">14</td>
 <td><sub>Equatorial Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/Calbert-72-Git"><img src="https://avatars.githubusercontent.com/u/146240267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Calbert-72-Git"><b>Eni</b></a><br><sub>&#64;Calbert-72-Git</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Malabo, Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/rodrigobielo"><img src="https://avatars.githubusercontent.com/u/165976001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigobielo"><b>Rodrigo Boichekú Bielo</b></a><br><sub>&#64;rodrigobielo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">12</td>
 <td><sub>Guinea Ecuatorial, Djibloho, AAUCA</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/jose19889"><img src="https://avatars.githubusercontent.com/u/41426395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jose19889"><b>Jose Martin Mbomio Edu</b></a><br><sub>&#64;jose19889</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Guinea Ecuatorial , malabo</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/egtechnology1"><img src="https://avatars.githubusercontent.com/u/63594733?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egtechnology1"><b>EgTechnology1</b></a><br><sub>&#64;egtechnology1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">9</td>
 <td><sub>Equatorial Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/dataegconsulting"><img src="https://avatars.githubusercontent.com/u/68244681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dataegconsulting"><b>DATA EG CONSULTING</b></a><br><sub>&#64;dataegconsulting</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>GUINEA ECUATORIAL</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/ntutumu25"><img src="https://avatars.githubusercontent.com/u/87212590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntutumu25"><b>Fortunato Clemente Nututmu Obono</b></a><br><sub>&#64;ntutumu25</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Malabo, Equatorial guinea</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Adrian-sami"><img src="https://avatars.githubusercontent.com/u/220576636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adrian-sami"><b>Adrian Fernando</b></a><br><sub>&#64;Adrian-sami</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Equatorial Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/DavidBatton"><img src="https://avatars.githubusercontent.com/u/189167234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidBatton"><b>Francisco Ngua IWANGOU AYINGONO</b></a><br><sub>&#64;DavidBatton</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/arifbhuiyan82"><img src="https://avatars.githubusercontent.com/u/69388001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arifbhuiyan82"><b>Arif Bhuiyan</b></a><br><sub>&#64;arifbhuiyan82</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Malabo, Equatorial Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/FENA10"><img src="https://avatars.githubusercontent.com/u/79813767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FENA10"><b>FENA10</b></a><br><sub>&#64;FENA10</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Malabo, Equatorial Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/mbueule97"><img src="https://avatars.githubusercontent.com/u/148970610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbueule97"><b>Miguel A. NAT</b></a><br><sub>&#64;mbueule97</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/danielengonga"><img src="https://avatars.githubusercontent.com/u/148784709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielengonga"><b>Daniel</b></a><br><sub>&#64;danielengonga</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Djibloho</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/esomoyogabowno2018"><img src="https://avatars.githubusercontent.com/u/189357380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esomoyogabowno2018"><b>Gabino Owono</b></a><br><sub>&#64;esomoyogabowno2018</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Malabo, Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/nofreshcrisscross"><img src="https://avatars.githubusercontent.com/u/182710657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nofreshcrisscross"><b>nofreshcrisscross</b></a><br><sub>&#64;nofreshcrisscross</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Equatorial Guinea (GQ)</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/winny05"><img src="https://avatars.githubusercontent.com/u/206441160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/winny05"><b>Ignacia Bibiana Angono ONDO BENGOBESAMAN</b></a><br><sub>&#64;winny05</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Cuidad de La Paz, Djibloho</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/alterte"><img src="https://avatars.githubusercontent.com/u/217191457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alterte"><b>Jose Alejandro Nuñez Andeme</b></a><br><sub>&#64;alterte</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Malabo, Bioko Norte, Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/anicetondong"><img src="https://avatars.githubusercontent.com/u/213324910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anicetondong"><b>Aniceto Ndong NKOGO NNEGUE</b></a><br><sub>&#64;anicetondong</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/belsa"><img src="https://avatars.githubusercontent.com/u/30261590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/belsa"><b>Dorac</b></a><br><sub>&#64;belsa</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>EQUATORIAL GUINEA</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/binmrsnowman"><img src="https://avatars.githubusercontent.com/u/183290442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/binmrsnowman"><b>binmrsnowman</b></a><br><sub>&#64;binmrsnowman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Equatoriaal-Guinea (GQ)</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Jeremias-Cyborg"><img src="https://avatars.githubusercontent.com/u/159452139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeremias-Cyborg"><b>Jeremias Obiang</b></a><br><sub>&#64;Jeremias-Cyborg</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Equatorial Guinea, Malabo</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/kalmarniceratoela3-cyber"><img src="https://avatars.githubusercontent.com/u/226568945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalmarniceratoela3-cyber"><b>kalmarnicerato</b></a><br><sub>&#64;kalmarniceratoela3-cyber</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Mensa2035"><img src="https://avatars.githubusercontent.com/u/56023624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mensa2035"><b>Aquiles MENSA SITE</b></a><br><sub>&#64;Mensa2035</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Malabo, Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/millmasnono19"><img src="https://avatars.githubusercontent.com/u/167208316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/millmasnono19"><b>Javier</b></a><br><sub>&#64;millmasnono19</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Equatorial Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/ngomo2037"><img src="https://avatars.githubusercontent.com/u/172001700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngomo2037"><b>Nestor Ngomo Ngomo Nchama</b></a><br><sub>&#64;ngomo2037</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Djibloho, Ciudada de la Paz, Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/Nico-es"><img src="https://avatars.githubusercontent.com/u/210747947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nico-es"><b>Mama Grande Technologies S.L</b></a><br><sub>&#64;Nico-es</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Equatorial Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/Safary-Blood"><img src="https://avatars.githubusercontent.com/u/150843923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Safary-Blood"><b>Jose Maximiliano Nzang SIMA NKENE</b></a><br><sub>&#64;Safary-Blood</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Malabo, Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/SamuelEla"><img src="https://avatars.githubusercontent.com/u/201773957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamuelEla"><b>Samuel Ela Nsogo Nsa</b></a><br><sub>&#64;SamuelEla</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Djiloho, Ciudad de La Paz - Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/wellcomeboner"><img src="https://avatars.githubusercontent.com/u/183423614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wellcomeboner"><b>wellcomeboner</b></a><br><sub>&#64;wellcomeboner</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Equatorial Guinea (GQ)</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Astuto02"><img src="https://avatars.githubusercontent.com/u/46560308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Astuto02"><b>radeo&#95;eyene</b></a><br><sub>&#64;Astuto02</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/Asumu74"><img src="https://avatars.githubusercontent.com/u/223470746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asumu74"><b>Asumu</b></a><br><sub>&#64;Asumu74</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Malabo, Guinea Ecuatorial</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/carlota-raquel"><img src="https://avatars.githubusercontent.com/u/216228666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlota-raquel"><b>Carlota Raquel Nchama Abeso</b></a><br><sub>&#64;carlota-raquel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Djibloho, Ciudad de la Paz</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/franebee11"><img src="https://avatars.githubusercontent.com/u/142913843?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franebee11"><b>francisco ebee</b></a><br><sub>&#64;franebee11</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>guinea ecuatorial/Malabo</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/kayring"><img src="https://avatars.githubusercontent.com/u/259879896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayring"><b>Gabriel Nfumi (Kayrin)</b></a><br><sub>&#64;kayring</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Oyala, Equatorial Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/petr2rzu"><img src="https://avatars.githubusercontent.com/u/166865183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petr2rzu"><b>Javier</b></a><br><sub>&#64;petr2rzu</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">2</td>
+<td><sub>Equatorial Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -650,8 +650,8 @@
 | :-- | --: | :-- | :-- |
 | Malabo | 28 | ████████ | #1 <a href="https://github.com/gracycode">&#64;gracycode</a> |
 | Guinea Ecuatorial | 20 | █████▊ | #11 <a href="https://github.com/cdoaweb">&#64;cdoaweb</a> |
-| Djibloho | 3 | ▉ | #34 <a href="https://github.com/danielengonga">&#64;danielengonga</a> |
-| Equatorial Guinea (GQ) | 3 | ▉ | #36 <a href="https://github.com/nofreshcrisscross">&#64;nofreshcrisscross</a> |
+| Djibloho | 3 | ▉ | #33 <a href="https://github.com/danielengonga">&#64;danielengonga</a> |
+| Equatorial Guinea (GQ) | 3 | ▉ | #35 <a href="https://github.com/nofreshcrisscross">&#64;nofreshcrisscross</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

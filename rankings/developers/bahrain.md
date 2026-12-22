@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 658</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 661</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1031,8 +1031,8 @@
 | 389 | [Maryam Al-Qassab](https://github.com/Mrymhussain) <sub>&#64;Mrymhussain</sub> | **2** | 60 | <sub>Bahrain</sub> |
 | 390 | [Ali Alsaffar](https://github.com/alialsaffarcodexals) <sub>&#64;alialsaffarcodexals</sub> | **2** | 48 | <sub>Bahrain</sub> |
 | 391 | [Dana AlSaleh](https://github.com/dana12812) <sub>&#64;dana12812</sub> | **2** | 46 | <sub>Bahrain</sub> |
-| 392 | [Olainiyan Adewale](https://github.com/abdulhafeez1432) <sub>&#64;abdulhafeez1432</sub> | **2** | 39 | <sub>Bahrain</sub> |
-| 393 | [Mahmood Alturabi](https://github.com/matmood-dev) <sub>&#64;matmood-dev</sub> | **2** | 39 | <sub>Bahrain</sub> |
+| 392 | [Mahmood Alturabi](https://github.com/matmood-dev) <sub>&#64;matmood-dev</sub> | **2** | 40 | <sub>Bahrain</sub> |
+| 393 | [Olainiyan Adewale](https://github.com/abdulhafeez1432) <sub>&#64;abdulhafeez1432</sub> | **2** | 39 | <sub>Bahrain</sub> |
 | 394 | [KHALID](https://github.com/khalidprogrammer18) <sub>&#64;khalidprogrammer18</sub> | **2** | 38 | <sub>Bahrain</sub> |
 | 395 | [Mariam Abbas Ali](https://github.com/mariamqiix) <sub>&#64;mariamqiix</sub> | **2** | 38 | <sub>bahrain</sub> |
 | 396 | [May Alrowaie](https://github.com/May-alrowaie) <sub>&#64;May-alrowaie</sub> | **2** | 38 | <sub>Bahrain</sub> |

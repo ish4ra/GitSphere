@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 388</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 175</sub> |
+| <a href="../south-sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/south-sudan.md">👥<br><sub>Developers</sub><br><sub>🟢 388</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 174</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>175</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>174</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;51k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SS.json">JSON</a>
 
 </div>
 
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/ohaventura"><img src="https://avatars.githubusercontent.com/u/244531636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ohaventura"><b>Bettito</b></a><br><sub>&#64;ohaventura · 3 followers</sub></td>
+<td><a href="https://github.com/ohaventura"><img src="https://avatars.githubusercontent.com/u/244531636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ohaventura"><b>Bettito</b></a><br><sub>&#64;ohaventura · 4 followers</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td align="right">4</td>
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–175
+### Ranks 101–174
 
 <details>
-<summary><b>Ranks 101–175</b></summary>
+<summary><b>Ranks 101–174</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -983,32 +983,31 @@
 | 147 | [joseph lohure karlo](https://github.com/j947445) <sub>&#64;j947445</sub> | **1** | 1 | 0 | 0 | 0 |
 | 148 | [John JadaYpngo](https://github.com/Johnyongo) <sub>&#64;Johnyongo</sub> | **1** | 1 | 0 | 0 | 0 |
 | 149 | [Ochudho Cham](https://github.com/OchudhoCham) <sub>&#64;OchudhoCham</sub> | **1** | 0 | 0 | 0 | 0 |
-| 150 | [Richard Jacob](https://github.com/rushdee98) <sub>&#64;rushdee98</sub> | **1** | 0 | 1 | 0 | 0 |
-| 151 | [David Mayak](https://github.com/david-Coder211) <sub>&#64;david-Coder211</sub> | **1** | 0 | 0 | 0 | 0 |
-| 152 | [Wella Awet](https://github.com/wellawet) <sub>&#64;wellawet</sub> | **1** | 0 | 0 | 0 | 0 |
-| 153 | [Ronjo Technologies](https://github.com/ronjotechnologies) <sub>&#64;ronjotechnologies</sub> | **1** | 0 | 0 | 0 | 0 |
-| 154 | [Abdo \F](https://github.com/AbdoRubo) <sub>&#64;AbdoRubo</sub> | **1** | 0 | 0 | 0 | 0 |
-| 155 | [Anthony Mitebie John Taratizio](https://github.com/anthomite875-ops) <sub>&#64;anthomite875-ops</sub> | **1** | 0 | 0 | 0 | 0 |
-| 156 | [Pluto Arick](https://github.com/arick2002) <sub>&#64;arick2002</sub> | **1** | 0 | 0 | 0 | 0 |
-| 157 | [David Deng Chol Aruai](https://github.com/daviddengchol) <sub>&#64;daviddengchol</sub> | **1** | 0 | 0 | 0 | 0 |
-| 158 | [Diney Gatkuoth](https://github.com/DineyGatkuoth) <sub>&#64;DineyGatkuoth</sub> | **1** | 0 | 0 | 0 | 0 |
-| 159 | [Pajwan james](https://github.com/donp7) <sub>&#64;donp7</sub> | **1** | 0 | 0 | 0 | 0 |
-| 160 | [Gano Lual](https://github.com/ganojohn86-oss) <sub>&#64;ganojohn86-oss</sub> | **1** | 0 | 0 | 0 | 0 |
-| 161 | [Garang Dut Akol](https://github.com/garangdut257-hue) <sub>&#64;garangdut257-hue</sub> | **1** | 0 | 0 | 0 | 0 |
-| 162 | [James Aleek Majok Ameret](https://github.com/James-Aleek) <sub>&#64;James-Aleek</sub> | **1** | 0 | 0 | 0 | 0 |
-| 163 | [Jimmy](https://github.com/jimmyboii910-art) <sub>&#64;jimmyboii910-art</sub> | **1** | 0 | 0 | 0 | 0 |
-| 164 | [khamis Simon](https://github.com/khamisjames98-create) <sub>&#64;khamisjames98-create</sub> | **1** | 0 | 0 | 0 | 0 |
-| 165 | [Khor](https://github.com/khorpalboth-cell) <sub>&#64;khorpalboth-cell</sub> | **1** | 0 | 0 | 0 | 0 |
-| 166 | [Lino Manut Mayol Ring Malith](https://github.com/linomanutmayolringmalith12-netizen) <sub>&#64;linomanutmayolringmalith12-netizen</sub> | **1** | 0 | 0 | 0 | 0 |
-| 167 | [AstroByte](https://github.com/lowkeyfluxkyzyxurddk) <sub>&#64;lowkeyfluxkyzyxurddk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 168 | [Mading Anyieth Mading](https://github.com/MadingAnyiethMading) <sub>&#64;MadingAnyiethMading</sub> | **1** | 0 | 0 | 0 | 0 |
-| 169 | [مطر سبت أبان شاويش](https://github.com/matarlilcash5-commits) <sub>&#64;matarlilcash5-commits</sub> | **1** | 0 | 0 | 0 | 0 |
-| 170 | [Monylang Mading](https://github.com/monylangmading-ops) <sub>&#64;monylangmading-ops</sub> | **1** | 0 | 0 | 0 | 0 |
-| 171 | [Nhial Mawien](https://github.com/NhialMawien) <sub>&#64;NhialMawien</sub> | **1** | 0 | 0 | 0 | 0 |
-| 172 | [Pieng Bol](https://github.com/pieng-IT) <sub>&#64;pieng-IT</sub> | **1** | 0 | 0 | 0 | 0 |
-| 173 | [South Sudan People&#39;s Defense Force&#39;s](https://github.com/sspdfpaydesk) <sub>&#64;sspdfpaydesk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 174 | [Victor Tabuley Santino](https://github.com/victortabuley-eng) <sub>&#64;victortabuley-eng</sub> | **1** | 0 | 0 | 0 | 0 |
-| 175 | [William M. Deng](https://github.com/williamdengAI) <sub>&#64;williamdengAI</sub> | **1** | 0 | 0 | 0 | 0 |
+| 150 | [David Mayak](https://github.com/david-Coder211) <sub>&#64;david-Coder211</sub> | **1** | 0 | 0 | 0 | 0 |
+| 151 | [Wella Awet](https://github.com/wellawet) <sub>&#64;wellawet</sub> | **1** | 0 | 0 | 0 | 0 |
+| 152 | [Ronjo Technologies](https://github.com/ronjotechnologies) <sub>&#64;ronjotechnologies</sub> | **1** | 0 | 0 | 0 | 0 |
+| 153 | [Abdo \F](https://github.com/AbdoRubo) <sub>&#64;AbdoRubo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 154 | [Anthony Mitebie John Taratizio](https://github.com/anthomite875-ops) <sub>&#64;anthomite875-ops</sub> | **1** | 0 | 0 | 0 | 0 |
+| 155 | [Pluto Arick](https://github.com/arick2002) <sub>&#64;arick2002</sub> | **1** | 0 | 0 | 0 | 0 |
+| 156 | [David Deng Chol Aruai](https://github.com/daviddengchol) <sub>&#64;daviddengchol</sub> | **1** | 0 | 0 | 0 | 0 |
+| 157 | [Diney Gatkuoth](https://github.com/DineyGatkuoth) <sub>&#64;DineyGatkuoth</sub> | **1** | 0 | 0 | 0 | 0 |
+| 158 | [Pajwan james](https://github.com/donp7) <sub>&#64;donp7</sub> | **1** | 0 | 0 | 0 | 0 |
+| 159 | [Gano Lual](https://github.com/ganojohn86-oss) <sub>&#64;ganojohn86-oss</sub> | **1** | 0 | 0 | 0 | 0 |
+| 160 | [Garang Dut Akol](https://github.com/garangdut257-hue) <sub>&#64;garangdut257-hue</sub> | **1** | 0 | 0 | 0 | 0 |
+| 161 | [James Aleek Majok Ameret](https://github.com/James-Aleek) <sub>&#64;James-Aleek</sub> | **1** | 0 | 0 | 0 | 0 |
+| 162 | [Jimmy](https://github.com/jimmyboii910-art) <sub>&#64;jimmyboii910-art</sub> | **1** | 0 | 0 | 0 | 0 |
+| 163 | [khamis Simon](https://github.com/khamisjames98-create) <sub>&#64;khamisjames98-create</sub> | **1** | 0 | 0 | 0 | 0 |
+| 164 | [Khor](https://github.com/khorpalboth-cell) <sub>&#64;khorpalboth-cell</sub> | **1** | 0 | 0 | 0 | 0 |
+| 165 | [Lino Manut Mayol Ring Malith](https://github.com/linomanutmayolringmalith12-netizen) <sub>&#64;linomanutmayolringmalith12-netizen</sub> | **1** | 0 | 0 | 0 | 0 |
+| 166 | [AstroByte](https://github.com/lowkeyfluxkyzyxurddk) <sub>&#64;lowkeyfluxkyzyxurddk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 167 | [Mading Anyieth Mading](https://github.com/MadingAnyiethMading) <sub>&#64;MadingAnyiethMading</sub> | **1** | 0 | 0 | 0 | 0 |
+| 168 | [مطر سبت أبان شاويش](https://github.com/matarlilcash5-commits) <sub>&#64;matarlilcash5-commits</sub> | **1** | 0 | 0 | 0 | 0 |
+| 169 | [Monylang Mading](https://github.com/monylangmading-ops) <sub>&#64;monylangmading-ops</sub> | **1** | 0 | 0 | 0 | 0 |
+| 170 | [Nhial Mawien](https://github.com/NhialMawien) <sub>&#64;NhialMawien</sub> | **1** | 0 | 0 | 0 | 0 |
+| 171 | [Pieng Bol](https://github.com/pieng-IT) <sub>&#64;pieng-IT</sub> | **1** | 0 | 0 | 0 | 0 |
+| 172 | [South Sudan People&#39;s Defense Force&#39;s](https://github.com/sspdfpaydesk) <sub>&#64;sspdfpaydesk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 173 | [Victor Tabuley Santino](https://github.com/victortabuley-eng) <sub>&#64;victortabuley-eng</sub> | **1** | 0 | 0 | 0 | 0 |
+| 174 | [William M. Deng](https://github.com/williamdengAI) <sub>&#64;williamdengAI</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

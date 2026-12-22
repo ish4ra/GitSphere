@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 793</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/thomasklemm"><img src="https://avatars.githubusercontent.com/u/1100176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasklemm"><b>Thomas Klemm</b></a><br><sub>&#64;thomasklemm</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">205</td>
+<td align="right"><b>217</b></td>
+<td align="right">206</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -1046,13 +1046,13 @@
 | 404 | [Nazmul Basher](https://github.com/nazmulb) <sub>&#64;nazmulb</sub> | **30** | 42 | <sub>Tallinn, Estonia</sub> |
 | 405 | [Lauri Rooden](https://github.com/lauriro) <sub>&#64;lauriro</sub> | **30** | 41 | <sub>Tallinn, Estonia</sub> |
 | 406 | [Emilia Kond](https://github.com/rymiel) <sub>&#64;rymiel</sub> | **30** | 28 | <sub>Estonia</sub> |
-| 407 | [Miša Dunaev](https://github.com/mdunaev) <sub>&#64;mdunaev</sub> | **30** | 25 | <sub>Estonia</sub> |
-| 408 | [Karoliine Holter](https://github.com/karoliineh) <sub>&#64;karoliineh</sub> | **30** | 12 | <sub>Estonia</sub> |
-| 409 | [EspaEternals](https://github.com/EspaEternals) <sub>&#64;EspaEternals</sub> | **30** | 1 | <sub>Estonia - Tallin</sub> |
-| 410 | [Kristian Kankainen](https://github.com/kristiank) <sub>&#64;kristiank</sub> | **29** | 49 | <sub>Estonia</sub> |
-| 411 | [Evgenii Skiridov](https://github.com/QAutomatron) <sub>&#64;QAutomatron</sub> | **29** | 31 | <sub>Tallinn, Estonia</sub> |
-| 412 | [Vladimir Parfenov](https://github.com/parfenovvs) <sub>&#64;parfenovvs</sub> | **29** | 29 | <sub>Tallinn, Estonia</sub> |
-| 413 | [Jazib Sawar](https://github.com/jazibsawar) <sub>&#64;jazibsawar</sub> | **29** | 27 | <sub>Tartu, Estonia</sub> |
+| 407 | [Jazib Sawar](https://github.com/jazibsawar) <sub>&#64;jazibsawar</sub> | **30** | 27 | <sub>Tartu, Estonia</sub> |
+| 408 | [Miša Dunaev](https://github.com/mdunaev) <sub>&#64;mdunaev</sub> | **30** | 25 | <sub>Estonia</sub> |
+| 409 | [Karoliine Holter](https://github.com/karoliineh) <sub>&#64;karoliineh</sub> | **30** | 12 | <sub>Estonia</sub> |
+| 410 | [EspaEternals](https://github.com/EspaEternals) <sub>&#64;EspaEternals</sub> | **30** | 1 | <sub>Estonia - Tallin</sub> |
+| 411 | [Kristian Kankainen](https://github.com/kristiank) <sub>&#64;kristiank</sub> | **29** | 49 | <sub>Estonia</sub> |
+| 412 | [Evgenii Skiridov](https://github.com/QAutomatron) <sub>&#64;QAutomatron</sub> | **29** | 31 | <sub>Tallinn, Estonia</sub> |
+| 413 | [Vladimir Parfenov](https://github.com/parfenovvs) <sub>&#64;parfenovvs</sub> | **29** | 29 | <sub>Tallinn, Estonia</sub> |
 | 414 | [Kaspar Rosin](https://github.com/KasparRosin) <sub>&#64;KasparRosin</sub> | **29** | 21 | <sub>Estonia</sub> |
 | 415 | [Jevgeni Holodkov](https://github.com/jevgeni) <sub>&#64;jevgeni</sub> | **29** | 16 | <sub>Tallinn, Estonia</sub> |
 | 416 | [Ömer Kadir](https://github.com/Omerkdr) <sub>&#64;Omerkdr</sub> | **29** | 13 | <sub>Tallinn, Estonia</sub> |

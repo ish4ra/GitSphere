@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 537</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 539</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1069,8 +1069,8 @@
 | 427 | [Khaled Alghanim](https://github.com/devq8) <sub>&#64;devq8</sub> | **2** | 79 | <sub>Kuwait</sub> |
 | 428 | [Lubeina Ali](https://github.com/lubeina) <sub>&#64;lubeina</sub> | **2** | 65 | <sub>Kuwait</sub> |
 | 429 | [gmshaik](https://github.com/ghousekw) <sub>&#64;ghousekw</sub> | **2** | 64 | <sub>kuwait</sub> |
-| 430 | [Shakoor Ahmed](https://github.com/shakoor7882) <sub>&#64;shakoor7882</sub> | **2** | 64 | <sub>Kuwait</sub> |
-| 431 | [Hesham Al Nukhailan](https://github.com/HeshamALN) <sub>&#64;HeshamALN</sub> | **2** | 63 | <sub>Kuwait</sub> |
+| 430 | [Hesham Al Nukhailan](https://github.com/HeshamALN) <sub>&#64;HeshamALN</sub> | **2** | 64 | <sub>Kuwait</sub> |
+| 431 | [Shakoor Ahmed](https://github.com/shakoor7882) <sub>&#64;shakoor7882</sub> | **2** | 64 | <sub>Kuwait</sub> |
 | 432 | [Bekcods](https://github.com/BekRashidov) <sub>&#64;BekRashidov</sub> | **2** | 52 | <sub>Kuwait</sub> |
 | 433 | [Yahya Saqban](https://github.com/yahyasaqban-lab) <sub>&#64;yahyasaqban-lab</sub> | **2** | 52 | <sub>Kuwait</sub> |
 | 434 | [Kareem Elbayaa](https://github.com/kareemelbayaa) <sub>&#64;kareemelbayaa</sub> | **2** | 50 | <sub>Salmiya, Kuwait</sub> |
