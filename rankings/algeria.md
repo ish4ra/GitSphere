@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 805</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,30 +123,30 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/x4nth055.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x4nth055/emotion-recognition-using-speech"><b>x4nth055/emotion-recognition-using-speech</b></a><br><sub>Building and training Speech Emotion Recognizer that predicts human emotions using Python, Sci-kit learn and Keras</sub></td>
-<td align="right"><b>687</b></td>
+<td align="right"><b>688</b></td>
 <td align="right">249</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/WALID1618Y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WALID1618Y/GTA-V-android-PORT"><b>WALID1618Y/GTA-V-android-PORT</b></a></td>
+<td align="right"><b>684</b></td>
+<td align="right">110</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/YasserNull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserNull/shappky"><b>YasserNull/shappky</b></a><br><sub>A simple app to boost performance by stopping background apps, relying on Root/Shizuku permissions.</sub></td>
-<td align="right"><b>682</b></td>
+<td align="right"><b>683</b></td>
 <td align="right">20</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><img src="https://github.com/yaminncco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaminncco/vue-sidebar-menu"><b>yaminncco/vue-sidebar-menu</b></a><br><sub>A Vue.js Sidebar Menu Component</sub></td>
 <td align="right"><b>667</b></td>
 <td align="right">189</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><img src="https://github.com/WALID1618Y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WALID1618Y/GTA-V-android-PORT"><b>WALID1618Y/GTA-V-android-PORT</b></a></td>
-<td align="right"><b>664</b></td>
-<td align="right">107</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -743,7 +743,7 @@
 | PHP | 4 | █▏ | 612 | #47 <a href="https://github.com/kossa/laradminator">kossa/laradminator</a> |
 | Java | 3 | ▉ | 692 | #44 <a href="https://github.com/redouane59/twittered">redouane59/twittered</a> |
 | Jupyter Notebook | 2 | ▋ | 3.5k | #3 <a href="https://github.com/x4nth055/pythoncode-tutorials">x4nth055/pythoncode-tutorials</a> |
-| Vue | 2 | ▋ | 855 | #17 <a href="https://github.com/yaminncco/vue-sidebar-menu">yaminncco/vue-sidebar-menu</a> |
+| Vue | 2 | ▋ | 855 | #18 <a href="https://github.com/yaminncco/vue-sidebar-menu">yaminncco/vue-sidebar-menu</a> |
 | Swift | 2 | ▋ | 665 | #22 <a href="https://github.com/aimen08/noty">aimen08/noty</a> |
 | Go | 2 | ▋ | 515 | #30 <a href="https://github.com/edaywalid/undo">edaywalid/undo</a> |
 | Batchfile | 2 | ▋ | 286 | #73 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |

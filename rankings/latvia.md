@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 682</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 690</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -292,7 +292,7 @@
 <td align="right">39</td>
 <td><img src="https://github.com/evanca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanca/flutter-ai-rules"><b>evanca/flutter-ai-rules</b></a><br><sub>Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs</sub></td>
 <td align="right"><b>683</b></td>
-<td align="right">67</td>
+<td align="right">68</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -305,15 +305,15 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/yarlson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarlson/lnk"><b>yarlson/lnk</b></a><br><sub>🔗 Git-native dotfiles management that doesn&#39;t suck.</sub></td>
-<td align="right"><b>659</b></td>
+<td align="right"><b>660</b></td>
 <td align="right">17</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/SIA-IOTechnology.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SIA-IOTechnology/Kittysploit-framework"><b>SIA-IOTechnology/Kittysploit-framework</b></a><br><sub>Python Exploitation Framework, V8 Engine Debugger, Proxy interceptor, marketplace, post-exploitation, backdoor generato…</sub></td>
-<td align="right"><b>648</b></td>
-<td align="right">107</td>
+<td align="right"><b>650</b></td>
+<td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>

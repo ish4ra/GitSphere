@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 780</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/mightyiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mightyiam/dendritic"><b>mightyiam/dendritic</b></a><br><sub>A Nixpkgs module system usage pattern</sub></td>
+<td align="right"><b>697</b></td>
+<td align="right">17</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/earthchie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/earthchie/jquery.Thailand.js"><b>earthchie/jquery.Thailand.js</b></a><br><sub>ตัวช่วยกรอกที่อยู่ที่ดีที่สุดในไทย ไม่ต้องใช้ Server Side!</sub></td>
 <td align="right"><b>696</b></td>
 <td align="right">459</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/mightyiam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mightyiam/dendritic"><b>mightyiam/dendritic</b></a><br><sub>A Nixpkgs module system usage pattern</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">17</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/bongtrop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bongtrop/hbctool"><b>bongtrop/hbctool</b></a><br><sub>Hermes Bytecode Reverse Engineering Tool (Assemble/Disassemble Hermes Bytecode)</sub></td>
-<td align="right"><b>656</b></td>
+<td align="right"><b>657</b></td>
 <td align="right">103</td>
 <td>Python</td>
 </tr>

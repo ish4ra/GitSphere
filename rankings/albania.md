@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 640</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 647</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/jp7677.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jp7677/dxvk-nvapi"><b>jp7677/dxvk-nvapi</b></a><br><sub>Alternative NVAPI implementation on top of DXVK.</sub></td>
-<td align="right"><b>681</b></td>
+<td align="right"><b>682</b></td>
 <td align="right">74</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/adamyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamyi/wechrome"><b>adamyi/wechrome</b></a><br><sub>Chrome extension to unblock web wechat</sub></td>
-<td align="right"><b>651</b></td>
+<td align="right"><b>650</b></td>
 <td align="right">108</td>
 <td>JavaScript</td>
 </tr>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
+<td><img src="https://github.com/pieroboseta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pieroboseta/APOCALYPSE"><b>pieroboseta/APOCALYPSE</b></a><br><sub>A 100% free curated collection of essential books and encyclopedias covering survival, medicine, science, history, geog…</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">6</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">49</td>
 <td><img src="https://github.com/reibengu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reibengu/laravel-auto-validation"><b>reibengu/laravel-auto-validation</b></a><br><sub>This package will allow you to remove all manual validations from your controllers.</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">3</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/pieroboseta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pieroboseta/APOCALYPSE"><b>pieroboseta/APOCALYPSE</b></a><br><sub>A 100% free curated collection of essential books and encyclopedias covering survival, medicine, science, history, geog…</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">6</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -737,12 +737,12 @@
 | Python | 15 | ███████ | 1.2k | #18 <a href="https://github.com/redianmarku/Django-Twitter-Clone">redianmarku/Django-Twitter-Clone</a> |
 | PHP | 9 | ████▎ | 1.9k | #4 <a href="https://github.com/banago/PHPloy">banago/PHPloy</a> |
 | Shell | 6 | ██▉ | 2.0k | #3 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
-| No language detected | 6 | ██▉ | 387 | #30 <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs">Leeway-95/TSA-TSQA-with-LLMs</a> |
+| No language detected | 6 | ██▉ | 388 | #30 <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs">Leeway-95/TSA-TSQA-with-LLMs</a> |
 | Go | 4 | █▉ | 815 | #9 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
 | HTML | 3 | █▍ | 603 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
 | CSS | 3 | █▍ | 441 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
 | C# | 3 | █▍ | 86 | #83 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
-| C++ | 2 | █ | 709 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
+| C++ | 2 | █ | 710 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
 | C | 2 | █ | 594 | #10 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
 | Swift | 2 | █ | 541 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
 | Java | 2 | █ | 115 | #39 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |

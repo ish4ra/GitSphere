@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 805</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/bencheayoub"><img src="https://avatars.githubusercontent.com/u/147947828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bencheayoub"><b>Ayoub BenChetioui</b></a><br><sub>&#64;bencheayoub</sub></td>
-<td align="right"><b>2,281</b></td>
+<td align="right"><b>2,280</b></td>
 <td align="right">36</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/WALID1618Y"><img src="https://avatars.githubusercontent.com/u/94389801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WALID1618Y"><b>dedsec</b></a><br><sub>&#64;WALID1618Y</sub></td>
-<td align="right"><b>307</b></td>
+<td align="right"><b>308</b></td>
 <td align="right">5</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -1036,7 +1036,7 @@
 | 394 | [Рабeх Аззам](https://github.com/RabehX) <sub>&#64;RabehX</sub> | **48** | 0 | <sub>Algérie</sub> |
 | 395 | [oSethoum](https://github.com/oSethoum) <sub>&#64;oSethoum</sub> | **47** | 110 | <sub>Boumerdes, Algeria.</sub> |
 | 396 | [Bengoudifa Oussama](https://github.com/oussamabng) <sub>&#64;oussamabng</sub> | **47** | 90 | <sub>Algeria, Mostaganem</sub> |
-| 397 | [MOSTEFAI Mounir Sofiane](https://github.com/mounir19000) <sub>&#64;mounir19000</sub> | **47** | 31 | <sub>Setif, Algeria</sub> |
+| 397 | [MOSTEFAI Mounir Sofiane](https://github.com/mounir19000) <sub>&#64;mounir19000</sub> | **47** | 32 | <sub>Setif, Algeria</sub> |
 | 398 | [Mohammed Amine Bourouis](https://github.com/mohAmineBrs) <sub>&#64;mohAmineBrs</sub> | **47** | 12 | <sub>Algeria</sub> |
 | 399 | [Hichem](https://github.com/hfend) <sub>&#64;hfend</sub> | **47** | 8 | <sub>Annaba, Algeria</sub> |
 | 400 | [Lenouar Miloud](https://github.com/LenouarMiloud) <sub>&#64;LenouarMiloud</sub> | **46** | 87 | <sub>Tiaret, Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,141 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,162 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

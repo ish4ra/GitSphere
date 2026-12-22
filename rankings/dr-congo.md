@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 725</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,143 +584,143 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/Tresor-Kasenda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tresor-Kasenda/shwary-php-sdk"><b>Tresor-Kasenda/shwary-php-sdk</b></a><br><sub>Official PHP SDK for the Shwary Merchant API - Mobile Money Payments for DRC, Kenya, and Uganda.</sub></td>
+<td><img src="https://github.com/judempoyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judempoyo/JumpDataTable"><b>judempoyo/JumpDataTable</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/Tresor-Kasenda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tresor-Kasenda/shwary-php-sdk"><b>Tresor-Kasenda/shwary-php-sdk</b></a><br><sub>Official PHP SDK for the Shwary Merchant API - Mobile Money Payments for DRC, Kenya, and Uganda.</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">1</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/Likeur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Likeur/Likeur"><b>Likeur/Likeur</b></a><br><sub>my personal repo</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/ntwalibas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntwalibas/unitary-proposal"><b>ntwalibas/unitary-proposal</b></a><br><sub>My new proposal to the unitary fund &#91;Accepted&#93;.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/Nzanzu-Lwanzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nzanzu-Lwanzo/clientor"><b>Nzanzu-Lwanzo/clientor</b></a><br><sub>Lightweight MDX and RichText editor for React applications.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/sedjokas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sedjokas/PercoMCV-Code-source"><b>sedjokas/PercoMCV-Code-source</b></a><br><sub>PercoMCV is a novel approach for the community detection in social networks. This approach (called PercoMCV) is based o…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/GreyShellzone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GreyShellzone/ID-Card-Generator-Pro"><b>GreyShellzone/ID-Card-Generator-Pro</b></a><br><sub>ID Card Generator Pro allows you to create ID cards very easily. This application is ideal for large institutions, but…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/JoeM1990.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoeM1990/tensorFlow-Flutter"><b>JoeM1990/tensorFlow-Flutter</b></a><br><sub>a gesture recognition and object detection system</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/yvesdaxmaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yvesdaxmaz/google-keep-clone"><b>yvesdaxmaz/google-keep-clone</b></a><br><sub>ReactJS version of Google keep</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">5</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/bernard-ng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernard-ng/bernard-ng"><b>bernard-ng/bernard-ng</b></a><br><sub>Github Profile</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/eliendombe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliendombe/mondiali_iptv_v1"><b>eliendombe/mondiali&#95;iptv&#95;v1</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/eliendombe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliendombe/Archi_conv1_v1"><b>eliendombe/Archi&#95;conv1&#95;v1</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/eliendombe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliendombe/iptv_sport_beta_v1"><b>eliendombe/iptv&#95;sport&#95;beta&#95;v1</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/eliendombe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliendombe/wifi_analyaser_v2"><b>eliendombe/wifi&#95;analyaser&#95;v2</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/jeanluc243.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeanluc243/splashy"><b>jeanluc243/splashy</b></a><br><sub>Splash Screen is the first visual users see when an application is launched and splasy create for you easely</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/yveskalume.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yveskalume/fitness-app-template"><b>yveskalume/fitness-app-template</b></a><br><sub>Fitness app template made with jetpack compose</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/congodevelopersclub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/congodevelopersclub/open-reckon-nodejs"><b>congodevelopersclub/open-reckon-nodejs</b></a><br><sub>Population and census management software for town halls and local authorities</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/eliendombe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliendombe/pdf_charge_search"><b>eliendombe/pdf&#95;charge&#95;search</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/eliendombe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliendombe/pdf_searchIA_v0.1"><b>eliendombe/pdf&#95;searchIA&#95;v0.1</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/eliendombe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliendombe/pdfia_v0.1"><b>eliendombe/pdfia&#95;v0.1</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/eliendombe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliendombe/youtube_telechargeur-"><b>eliendombe/youtube&#95;telechargeur-</b></a></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 </tbody>
 </table>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>16 languages</b> — led by PHP (17 repositories)</summary>
+<summary><b>16 languages</b> — led by PHP (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| PHP | 17 | ████████ | 350 | #7 <a href="https://github.com/Y5neKO/qq_xml_ip">Y5neKO/qq&#95;xml&#95;ip</a> |
-| No language detected | 13 | ██████▏ | 686 | #1 <a href="https://github.com/foocker/deeplearningtheory">foocker/deeplearningtheory</a> |
-| Kotlin | 11 | █████▏ | 261 | #12 <a href="https://github.com/yveskalume/gemini-chat">yveskalume/gemini-chat</a> |
-| Dart | 10 | ████▊ | 453 | #3 <a href="https://github.com/JonathanMonga/flutter_gradients">JonathanMonga/flutter&#95;gradients</a> |
-| Python | 10 | ████▊ | 309 | #9 <a href="https://github.com/ChengenH/contract-moniter">ChengenH/contract-moniter</a> |
-| TypeScript | 10 | ████▊ | 135 | #29 <a href="https://github.com/Bienfait-ijambo/nuxt-ecommerce">Bienfait-ijambo/nuxt-ecommerce</a> |
-| CSS | 6 | ██▉ | 55 | #65 <a href="https://github.com/guillainbisimwa/electron-hpnk">guillainbisimwa/electron-hpnk</a> |
-| JavaScript | 5 | ██▍ | 133 | #21 <a href="https://github.com/Y5neKO/Suo5forNodejs">Y5neKO/Suo5forNodejs</a> |
-| HTML | 5 | ██▍ | 125 | #23 <a href="https://github.com/Likeur/windows12-concept">Likeur/windows12-concept</a> |
+| PHP | 18 | ████████ | 359 | #7 <a href="https://github.com/Y5neKO/qq_xml_ip">Y5neKO/qq&#95;xml&#95;ip</a> |
+| No language detected | 13 | █████▊ | 686 | #1 <a href="https://github.com/foocker/deeplearningtheory">foocker/deeplearningtheory</a> |
+| Kotlin | 11 | ████▉ | 261 | #12 <a href="https://github.com/yveskalume/gemini-chat">yveskalume/gemini-chat</a> |
+| Dart | 10 | ████▌ | 453 | #3 <a href="https://github.com/JonathanMonga/flutter_gradients">JonathanMonga/flutter&#95;gradients</a> |
+| TypeScript | 10 | ████▌ | 135 | #29 <a href="https://github.com/Bienfait-ijambo/nuxt-ecommerce">Bienfait-ijambo/nuxt-ecommerce</a> |
+| Python | 9 | ████ | 301 | #9 <a href="https://github.com/ChengenH/contract-moniter">ChengenH/contract-moniter</a> |
+| CSS | 6 | ██▋ | 55 | #65 <a href="https://github.com/guillainbisimwa/electron-hpnk">guillainbisimwa/electron-hpnk</a> |
+| JavaScript | 5 | ██▎ | 133 | #21 <a href="https://github.com/Y5neKO/Suo5forNodejs">Y5neKO/Suo5forNodejs</a> |
+| HTML | 5 | ██▎ | 125 | #23 <a href="https://github.com/Likeur/windows12-concept">Likeur/windows12-concept</a> |
 | TeX | 3 | █▍ | 255 | #10 <a href="https://github.com/foocker/mmdetection-code-analysis">foocker/mmdetection-code-analysis</a> |
 | Shell | 3 | █▍ | 97 | #16 <a href="https://github.com/jdodds/aif">jdodds/aif</a> |
-| Vue | 2 | █ | 339 | #2 <a href="https://github.com/donmbelembe/vue-dragscroll">donmbelembe/vue-dragscroll</a> |
-| Java | 2 | █ | 297 | #4 <a href="https://github.com/Y5neKO/ShiroEXP">Y5neKO/ShiroEXP</a> |
+| Vue | 2 | ▉ | 339 | #2 <a href="https://github.com/donmbelembe/vue-dragscroll">donmbelembe/vue-dragscroll</a> |
+| Java | 2 | ▉ | 297 | #4 <a href="https://github.com/Y5neKO/ShiroEXP">Y5neKO/ShiroEXP</a> |
 | C++ | 1 | ▌ | 22 | #32 <a href="https://github.com/ged-flod/google_gemini">ged-flod/google&#95;gemini</a> |
 | Jupyter Notebook | 1 | ▌ | 12 | #59 <a href="https://github.com/Gbelsalvador/malaria-IA">Gbelsalvador/malaria-IA</a> |
 | C | 1 | ▌ | 10 | #70 <a href="https://github.com/paisible7/UDBL_DACTYLOLOGICIEL_PROJET-C">paisible7/UDBL&#95;DACTYLOLOGICIEL&#95;PROJET-C</a> |
@@ -757,8 +757,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 8 stars; 150 attributed candidates are tracked.
-- 85 multi-repository owners are queued for expansion.
-- **Location discovery:** term 51 of 112 in round 1.
+- 84 multi-repository owners are queued for expansion.
+- **Location discovery:** term 53 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 851</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 860</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh</sub></td>
-<td align="right"><b>22,694</b></td>
+<td align="right"><b>22,696</b></td>
 <td align="right">205</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/agronholm"><img src="https://avatars.githubusercontent.com/u/130003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agronholm"><b>Alex Grönholm</b></a><br><sub>&#64;agronholm</sub></td>
-<td align="right"><b>791</b></td>
+<td align="right"><b>796</b></td>
 <td align="right">144</td>
 <td><sub>Nurmijärvi, Finland</sub></td>
 </tr>
@@ -1049,9 +1049,9 @@
 | 407 | [Dániel Szabó](https://github.com/szabodanika) <sub>&#64;szabodanika</sub> | **98** | 65 | <sub>Oulu, Finland</sub> |
 | 408 | [Wesley Moses](https://github.com/wes337) <sub>&#64;wes337</sub> | **98** | 56 | <sub>Helsinki, Finland</sub> |
 | 409 | [Ari Palo](https://github.com/aripalo) <sub>&#64;aripalo</sub> | **98** | 51 | <sub>Finland</sub> |
-| 410 | [Jon Gretar Borgthorsson](https://github.com/JonGretar) <sub>&#64;JonGretar</sub> | **98** | 45 | <sub>The woods, Finland</sub> |
-| 411 | [Jouni Helske](https://github.com/helske) <sub>&#64;helske</sub> | **97** | 61 | <sub>Finland</sub> |
-| 412 | [Okko Hakola](https://github.com/hakolao) <sub>&#64;hakolao</sub> | **97** | 46 | <sub>Helsinki, Finland</sub> |
+| 410 | [Jouni Helske](https://github.com/helske) <sub>&#64;helske</sub> | **97** | 61 | <sub>Finland</sub> |
+| 411 | [Okko Hakola](https://github.com/hakolao) <sub>&#64;hakolao</sub> | **97** | 46 | <sub>Helsinki, Finland</sub> |
+| 412 | [Jon Gretar Borgthorsson](https://github.com/JonGretar) <sub>&#64;JonGretar</sub> | **97** | 45 | <sub>The woods, Finland</sub> |
 | 413 | [Janne Sinivirta](https://github.com/vertti) <sub>&#64;vertti</sub> | **97** | 43 | <sub>Finland</sub> |
 | 414 | [Konstantinos Drossos](https://github.com/dr-costas) <sub>&#64;dr-costas</sub> | **97** | 34 | <sub>Finland</sub> |
 | 415 | [Roni Väyrynen](https://github.com/ronivay) <sub>&#64;ronivay</sub> | **97** | 17 | <sub>Järvenpää, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,361 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,370 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

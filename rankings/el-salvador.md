@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 713</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,14 +186,14 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Xithrius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xithrius/twitch-tui"><b>Xithrius/twitch-tui</b></a><br><sub>Twitch chat in the terminal.</sub></td>
-<td align="right"><b>640</b></td>
+<td align="right"><b>639</b></td>
 <td align="right">48</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-player"><b>Androz2091/discord-player</b></a><br><sub>A powerful, high-performance music framework for Discord bots, featuring seamless playback, advanced audio filters, cro…</sub></td>
-<td align="right"><b>637</b></td>
+<td align="right"><b>638</b></td>
 <td align="right">192</td>
 <td>TypeScript</td>
 </tr>

@@ -6,9 +6,9 @@
 "terms": {"count":58,"fingerprint":"58:ac17d7be"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Costa Rica","kind":"users","queue":[{"metric":[0,0],"created":["2023-04-21T17:53:36Z","2024-07-01T19:16:10Z"],"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0},{"metric":[0,0],"created":["2022-02-08T16:31:01Z","2023-04-21T17:53:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:00:41Z","2022-02-08T16:31:00Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:40Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:01:20.081Z","stats":{"splits":39,"leaves":36,"pages":207}},
+"active": {"term":"Costa Rica","kind":"users","queue":[{"metric":[0,0],"created":["2022-09-15T05:12:19Z","2023-04-21T17:53:35Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-08T16:31:01Z","2022-09-15T05:12:18Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T11:00:41Z","2022-02-08T16:31:00Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:00:40Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:01:20.081Z","stats":{"splits":40,"leaves":37,"pages":212}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":246,"pages":207,"accounts":9044},
+"stats": {"requests":252,"pages":212,"accounts":9265},
 "updatedAt": "2026-11-22T22:01:20.081Z"
 }

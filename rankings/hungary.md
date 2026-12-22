@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 809</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/akarnokd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akarnokd/RxJavaExtensions"><b>akarnokd/RxJavaExtensions</b></a><br><sub>RxJava 4.x extra sources, operators and components and ports of many 1.x companion libraries.</sub></td>
-<td align="right"><b>680</b></td>
+<td align="right"><b>679</b></td>
 <td align="right">50</td>
 <td>Java</td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/omnom"><b>asciimoo/omnom</b></a><br><sub>A web content preservation service</sub></td>
-<td align="right"><b>672</b></td>
+<td align="right"><b>673</b></td>
 <td align="right">41</td>
 <td>Go</td>
 </tr>

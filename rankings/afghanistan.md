@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 729</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Dart &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AF.json">JSON</a>
 
 </div>
 
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/meteor-rejects"><b>AntiCope/meteor-rejects</b></a><br><sub>An addon to Meteor Client with features that won&#39;t be added to Meteor. Because they were either rejected or are ports f…</sub></td>
-<td align="right"><b>698</b></td>
-<td align="right">227</td>
+<td align="right"><b>699</b></td>
+<td align="right">228</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -737,7 +737,7 @@
 | JavaScript | 12 | ███ | 936 | #15 <a href="https://github.com/ssahibsingh/React_E-Commerce">ssahibsingh/React&#95;E-Commerce</a> |
 | PHP | 10 | ██▌ | 547 | #26 <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API">afgprogrammer/PHP-MVC-REST-API</a> |
 | Python | 6 | █▌ | 368 | #28 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
-| Java | 5 | █▎ | 975 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
+| Java | 5 | █▎ | 976 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
 | Go | 5 | █▎ | 873 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
 | TypeScript | 4 | █ | 293 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |
 | CSS | 3 | ▊ | 107 | #69 <a href="https://github.com/sghr-sdqi/NIGHTRIDE">sghr-sdqi/NIGHTRIDE</a> |

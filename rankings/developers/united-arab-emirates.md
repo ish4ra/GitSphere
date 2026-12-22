@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
+| <a href="../united-arab-emirates.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 730</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/zuhairhalawa"><img src="https://avatars.githubusercontent.com/u/71436209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zuhairhalawa"><b>Zuhair Halawa</b></a><br><sub>&#64;zuhairhalawa</sub></td>
-<td align="right"><b>2,829</b></td>
+<td align="right"><b>2,844</b></td>
 <td align="right">40</td>
 <td><sub>Dubai</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/batermj"><img src="https://avatars.githubusercontent.com/u/250445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batermj"><b>Bater.Makhabel</b></a><br><sub>&#64;batermj</sub></td>
-<td align="right"><b>1,803</b></td>
+<td align="right"><b>1,804</b></td>
 <td align="right">2,390</td>
 <td><sub>Abu Dhabi, UAE</sub></td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/JinyangWang27"><img src="https://avatars.githubusercontent.com/u/42408214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JinyangWang27"><b>Jinyang</b></a><br><sub>&#64;JinyangWang27</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">42</td>
 <td><sub>UAE</sub></td>
 </tr>

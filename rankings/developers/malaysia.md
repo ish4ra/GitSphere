@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 778</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 786</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/shuvonsec"><img src="https://avatars.githubusercontent.com/u/83355567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shuvonsec"><b>Md Shariar Shanaz Shuvon</b></a><br><sub>&#64;shuvonsec</sub></td>
-<td align="right"><b>2,418</b></td>
+<td align="right"><b>2,417</b></td>
 <td align="right">86</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/rc-chuah"><img src="https://avatars.githubusercontent.com/u/44928288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rc-chuah"><b>RC Chuah</b></a><br><sub>&#64;rc-chuah</sub></td>
-<td align="right"><b>1,792</b></td>
+<td align="right"><b>1,791</b></td>
 <td align="right">744</td>
 <td><sub>Shah Alam, Selangor, Malaysia</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Shamim-Al-Mamun"><img src="https://avatars.githubusercontent.com/u/86506636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shamim-Al-Mamun"><b>Mamun</b></a><br><sub>&#64;Shamim-Al-Mamun</sub></td>
-<td align="right"><b>1,557</b></td>
+<td align="right"><b>1,558</b></td>
 <td align="right">48</td>
 <td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>

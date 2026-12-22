@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../switzerland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
+| <a href="../switzerland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 836</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/IDouble"><img src="https://avatars.githubusercontent.com/u/18186995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a><br><sub>&#64;IDouble</sub></td>
-<td align="right"><b>63,920</b></td>
+<td align="right"><b>63,922</b></td>
 <td align="right">61</td>
 <td><sub>Alpen, Schweiz</sub></td>
 </tr>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/cclauss"><img src="https://avatars.githubusercontent.com/u/3709715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cclauss"><b>Christian Clauss</b></a><br><sub>&#64;cclauss</sub></td>
-<td align="right"><b>5,568</b></td>
+<td align="right"><b>5,567</b></td>
 <td align="right">4,682</td>
 <td><sub>Switzerland</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/danistefanovic"><img src="https://avatars.githubusercontent.com/u/1736595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danistefanovic"><b>Daniel Stefanovic</b></a><br><sub>&#64;danistefanovic</sub></td>
-<td align="right"><b>5,302</b></td>
+<td align="right"><b>5,305</b></td>
 <td align="right">6</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/gavofyork"><img src="https://avatars.githubusercontent.com/u/138296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gavofyork"><b>Gavin Wood</b></a><br><sub>&#64;gavofyork</sub></td>
-<td align="right"><b>4,439</b></td>
+<td align="right"><b>4,438</b></td>
 <td align="right">38</td>
 <td><sub>Zug, Switzerland</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mrhx01"><img src="https://avatars.githubusercontent.com/u/215000810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrhx01"><b>Mr.Hosseini</b></a><br><sub>&#64;mrhx01</sub></td>
-<td align="right"><b>3,992</b></td>
+<td align="right"><b>3,996</b></td>
 <td align="right">8</td>
 <td><sub>/root/</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/JonnyBurger"><img src="https://avatars.githubusercontent.com/u/1629785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonnyBurger"><b>Jonny Burger</b></a><br><sub>&#64;JonnyBurger</sub></td>
-<td align="right"><b>3,397</b></td>
+<td align="right"><b>3,396</b></td>
 <td align="right">268</td>
 <td><sub>Zurich, Switzerland</sub></td>
 </tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/antonmedv"><img src="https://avatars.githubusercontent.com/u/141232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antonmedv"><b>Anton Medvedev</b></a><br><sub>&#64;antonmedv</sub></td>
-<td align="right"><b>3,248</b></td>
+<td align="right"><b>3,249</b></td>
 <td align="right">71</td>
 <td><sub>Switzerland</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/WerWolv"><img src="https://avatars.githubusercontent.com/u/10835354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WerWolv"><b>Nik</b></a><br><sub>&#64;WerWolv</sub></td>
-<td align="right"><b>3,210</b></td>
+<td align="right"><b>3,212</b></td>
 <td align="right">135</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -123,14 +123,14 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/bpasero"><img src="https://avatars.githubusercontent.com/u/900690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bpasero"><b>Benjamin Pasero</b></a><br><sub>&#64;bpasero</sub></td>
-<td align="right"><b>3,077</b></td>
+<td align="right"><b>3,078</b></td>
 <td align="right">137</td>
 <td><sub>Zurich, Switzerland</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/awaelchli"><img src="https://avatars.githubusercontent.com/u/5495193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awaelchli"><b>Adrian Wälchli</b></a><br><sub>&#64;awaelchli</sub></td>
-<td align="right"><b>2,787</b></td>
+<td align="right"><b>2,788</b></td>
 <td align="right">58</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/nyancrimew"><img src="https://avatars.githubusercontent.com/u/13785669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyancrimew"><b>maia arson crimew</b></a><br><sub>&#64;nyancrimew</sub></td>
-<td align="right"><b>1,867</b></td>
+<td align="right"><b>1,868</b></td>
 <td align="right">103</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,316 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,329 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

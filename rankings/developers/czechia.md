@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 914</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 925</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/HangeZoe"><img src="https://avatars.githubusercontent.com/u/60126308?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HangeZoe"><b>ハンジ・ゾエ</b></a><br><sub>&#64;HangeZoe</sub></td>
-<td align="right"><b>2,319</b></td>
+<td align="right"><b>2,326</b></td>
 <td align="right">15</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomasVotruba"><b>Tomas Votruba</b></a><br><sub>&#64;TomasVotruba</sub></td>
-<td align="right"><b>1,648</b></td>
-<td align="right">342</td>
+<td align="right"><b>1,647</b></td>
+<td align="right">343</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,313 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,337 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

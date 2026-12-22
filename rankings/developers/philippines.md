@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 797</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/rodrigogalura"><img src="https://avatars.githubusercontent.com/u/20660963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rodrigogalura"><b>Rodrigo Galura</b></a><br><sub>&#64;rodrigogalura</sub></td>
-<td align="right"><b>3,635</b></td>
+<td align="right"><b>3,636</b></td>
 <td align="right">16</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Hazy019"><img src="https://avatars.githubusercontent.com/u/171913359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hazy019"><b>Kyrell Santillan</b></a><br><sub>&#64;Hazy019</sub></td>
-<td align="right"><b>2,523</b></td>
+<td align="right"><b>2,524</b></td>
 <td align="right">17</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/xchanmolx"><img src="https://avatars.githubusercontent.com/u/16154263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xchanmolx"><b>Chiantine P. Manigos</b></a><br><sub>&#64;xchanmolx</sub></td>
-<td align="right"><b>1,988</b></td>
+<td align="right"><b>1,995</b></td>
 <td align="right">56</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/bryllim"><img src="https://avatars.githubusercontent.com/u/37092544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryllim"><b>Bryl Lim</b></a><br><sub>&#64;bryllim</sub></td>
-<td align="right"><b>1,630</b></td>
+<td align="right"><b>1,631</b></td>
 <td align="right">20</td>
 <td><sub>Manila, Philippines</sub></td>
 </tr>

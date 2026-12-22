@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 713</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/dbunt1tled"><img src="https://avatars.githubusercontent.com/u/16355486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbunt1tled"><b>deni</b></a><br><sub>&#64;dbunt1tled</sub></td>
-<td align="right"><b>13,243</b></td>
+<td align="right"><b>13,246</b></td>
 <td align="right">54</td>
 <td><sub>Kharkiv, Ukraine</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/cosmohacker"><img src="https://avatars.githubusercontent.com/u/25702402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cosmohacker"><b>Yagizcan Yevgeny Yavuz</b></a><br><sub>&#64;cosmohacker</sub></td>
-<td align="right"><b>3,375</b></td>
+<td align="right"><b>3,374</b></td>
 <td align="right">42</td>
 <td><sub>Ukraine, Lviv</sub></td>
 </tr>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/bobuk"><img src="https://avatars.githubusercontent.com/u/1919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bobuk"><b>Grigory Bakunov</b></a><br><sub>&#64;bobuk</sub></td>
 <td align="right"><b>2,463</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/stryker-project"><img src="https://avatars.githubusercontent.com/u/93190160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stryker-project"><b>Stryker</b></a><br><sub>&#64;stryker-project</sub></td>
-<td align="right"><b>1,533</b></td>
+<td align="right"><b>1,532</b></td>
 <td align="right">9</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hebasto"><img src="https://avatars.githubusercontent.com/u/32963518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hebasto"><b>Hennadii Stepanov</b></a><br><sub>&#64;hebasto</sub></td>
-<td align="right"><b>1,348</b></td>
+<td align="right"><b>1,347</b></td>
 <td align="right">85</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Magerko"><img src="https://avatars.githubusercontent.com/u/192038783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Magerko"><b>Maks</b></a><br><sub>&#64;Magerko</sub></td>
-<td align="right"><b>930</b></td>
+<td align="right"><b>931</b></td>
 <td align="right">31</td>
 <td><sub>Ukraine</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
+| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Davidevlops"><img src="https://avatars.githubusercontent.com/u/91037972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davidevlops"><b>David</b></a><br><sub>&#64;Davidevlops</sub></td>
-<td align="right"><b>5,268</b></td>
+<td align="right"><b>5,270</b></td>
 <td align="right">25</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Resolutefemi"><img src="https://avatars.githubusercontent.com/u/198766034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Resolutefemi"><b>Ariyo Oluwafemi</b></a><br><sub>&#64;Resolutefemi</sub></td>
-<td align="right"><b>2,259</b></td>
+<td align="right"><b>2,261</b></td>
 <td align="right">37</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Syipmong"><img src="https://avatars.githubusercontent.com/u/98860942?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Syipmong"><b>YIPMONG</b></a><br><sub>&#64;Syipmong</sub></td>
-<td align="right"><b>2,033</b></td>
+<td align="right"><b>2,041</b></td>
 <td align="right">172</td>
 <td><sub>FCT-Abuja, Nigeria</sub></td>
 </tr>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/jojoamanie"><img src="https://avatars.githubusercontent.com/u/241281450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jojoamanie"><b>JoJo Amanie</b></a><br><sub>&#64;jojoamanie</sub></td>
-<td align="right"><b>1,457</b></td>
+<td align="right"><b>1,459</b></td>
 <td align="right">2</td>
 <td><sub>Benin Edo State Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Brainydaps"><img src="https://avatars.githubusercontent.com/u/41041115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brainydaps"><b>Adedapo Adeniran</b></a><br><sub>&#64;Brainydaps</sub></td>
-<td align="right"><b>1,454</b></td>
+<td align="right"><b>1,455</b></td>
 <td align="right">23</td>
 <td><sub>Nigeria</sub></td>
 </tr>

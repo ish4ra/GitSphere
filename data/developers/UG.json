@@ -7,11 +7,11 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":8,"candidates":1927,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":169,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDOCTi7JA","login":"Arison99","name":"B. Arison","url":"https://github.com/Arison99","avatarUrl":"https://avatars.githubusercontent.com/u/154712868?s=80&v=4","followers":1782,"publicRepos":72,"location":"Kampala","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-21"},
+  {"rank":1,"id":"U_kgDOCTi7JA","login":"Arison99","name":"B. Arison","url":"https://github.com/Arison99","avatarUrl":"https://avatars.githubusercontent.com/u/154712868?s=80&v=4","followers":1781,"publicRepos":72,"location":"Kampala","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"U_kgDOB7x-IA","login":"uthumany","name":"Uthuman Moody","url":"https://github.com/uthumany","avatarUrl":"https://avatars.githubusercontent.com/u/129793568?s=80&v=4","followers":1051,"publicRepos":155,"location":"uthuman 7H6P+H8, Kampala","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-21"},
   {"rank":3,"id":"MDQ6VXNlcjc1NjY0MTYx","login":"judeotine","name":"Judeotine","url":"https://github.com/judeotine","avatarUrl":"https://avatars.githubusercontent.com/u/75664161?s=80&v=4","followers":920,"publicRepos":68,"location":"Uganda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":4,"id":"MDQ6VXNlcjIwNzk1NDg3","login":"CryceTruly","name":"cryce truly","url":"https://github.com/CryceTruly","avatarUrl":"https://avatars.githubusercontent.com/u/20795487?s=80&v=4","followers":757,"publicRepos":195,"location":"Kampala","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
-  {"rank":5,"id":"MDQ6VXNlcjQ3ODEyNTI5","login":"jod35","name":"Jonathan Ssali Kiggundu","url":"https://github.com/jod35","avatarUrl":"https://avatars.githubusercontent.com/u/47812529?s=80&v=4","followers":738,"publicRepos":419,"location":"Bombo Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
+  {"rank":5,"id":"MDQ6VXNlcjQ3ODEyNTI5","login":"jod35","name":"Jonathan Ssali Kiggundu","url":"https://github.com/jod35","avatarUrl":"https://avatars.githubusercontent.com/u/47812529?s=80&v=4","followers":738,"publicRepos":419,"location":"Bombo Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":6,"id":"MDQ6VXNlcjIxMjM3OTU0","login":"codebender828","name":"Jonathan Bakebwa","url":"https://github.com/codebender828","avatarUrl":"https://avatars.githubusercontent.com/u/21237954?s=80&v=4","followers":591,"publicRepos":205,"location":"Kampala, Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":7,"id":"MDQ6VXNlcjY2NTQ4NjY=","login":"ConradPB","name":"Conrad P.B","url":"https://github.com/ConradPB","avatarUrl":"https://avatars.githubusercontent.com/u/6654866?s=80&v=4","followers":551,"publicRepos":56,"location":"Kampala","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-21"},
   {"rank":8,"id":"U_kgDODDuvpA","login":"ABAASA-BYOONA","name":"ABAASA","url":"https://github.com/ABAASA-BYOONA","avatarUrl":"https://avatars.githubusercontent.com/u/205238180?s=80&v=4","followers":527,"publicRepos":17,"location":"kampala","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjI1Nzg1ODcy","login":"xtianmpimbaza","name":"Eng Christian","url":"https://github.com/xtianmpimbaza","avatarUrl":"https://avatars.githubusercontent.com/u/25785872?s=80&v=4","followers":8,"publicRepos":54,"location":"Kampala Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":1000,"id":"U_kgDOBcln5g","login":"codingxperience","name":"Fred Okorio","url":"https://github.com/codingxperience","avatarUrl":"https://avatars.githubusercontent.com/u/97085414?s=80&v=4","followers":8,"publicRepos":53,"location":"Kampala, Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "42c3918e938881a9",
-"updatedAt": "2026-12-22T07:10:29.364Z",
+"contentHash": "a5b1a1970c4a76ce",
+"updatedAt": "2026-12-22T07:50:40.035Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T07:10:29.364Z"
+"generatedAt": "2026-12-22T07:50:40.035Z"
 }

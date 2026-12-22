@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 736</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 744</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -410,14 +410,14 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/kosme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosme/arduinoFFT"><b>kosme/arduinoFFT</b></a><br><sub>Fast Fourier Transform for Arduino</sub></td>
-<td align="right"><b>667</b></td>
+<td align="right"><b>666</b></td>
 <td align="right">182</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn"><b>luisbocanegra/plasma-smart-video-wallpaper-reborn</b></a><br><sub>Plasma 6 wallpaper plugin to play videos on your Desktop/Lock Screen.</sub></td>
-<td align="right"><b>654</b></td>
+<td align="right"><b>656</b></td>
 <td align="right">47</td>
 <td>QML</td>
 </tr>

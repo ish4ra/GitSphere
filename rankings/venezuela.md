@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 667</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 676</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/mardous.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mardous/BoomingMusic"><b>mardous/BoomingMusic</b></a><br><sub>Clean, fast, and Material-driven Android music player with powerful features.</sub></td>
-<td align="right"><b>659</b></td>
-<td align="right">67</td>
+<td align="right"><b>658</b></td>
+<td align="right">68</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Java | 5 | ██▉ | 480 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
 | Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
 | CSS | 4 | ██▎ | 875 | #12 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
-| Kotlin | 2 | █▏ | 789 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
+| Kotlin | 2 | █▏ | 788 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
 | Rust | 2 | █▏ | 134 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #75 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
 | Swift | 1 | ▋ | 310 | #15 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |

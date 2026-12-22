@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
+| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 849</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mohamedelmougy"><img src="https://avatars.githubusercontent.com/u/160643822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohamedelmougy"><b>Mohamed Elmougy</b></a><br><sub>&#64;mohamedelmougy</sub></td>
-<td align="right"><b>5,727</b></td>
+<td align="right"><b>5,751</b></td>
 <td align="right">20</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Maher-Elmair"><img src="https://avatars.githubusercontent.com/u/139779947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maher-Elmair"><b>Maher</b></a><br><sub>&#64;Maher-Elmair</sub></td>
-<td align="right"><b>5,725</b></td>
+<td align="right"><b>5,723</b></td>
 <td align="right">72</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/OsamaElzero"><img src="https://avatars.githubusercontent.com/u/3822745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsamaElzero"><b>Osama</b></a><br><sub>&#64;OsamaElzero</sub></td>
-<td align="right"><b>3,495</b></td>
+<td align="right"><b>3,496</b></td>
 <td align="right">0</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/noorgx"><img src="https://avatars.githubusercontent.com/u/61813444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noorgx"><b>Noor Zakaria</b></a><br><sub>&#64;noorgx</sub></td>
-<td align="right"><b>1,989</b></td>
+<td align="right"><b>1,988</b></td>
 <td align="right">91</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/YoussefMoHlemyAlpha"><img src="https://avatars.githubusercontent.com/u/161648183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YoussefMoHlemyAlpha"><b>Youssef MO Helmy</b></a><br><sub>&#64;YoussefMoHlemyAlpha</sub></td>
-<td align="right"><b>1,910</b></td>
+<td align="right"><b>1,906</b></td>
 <td align="right">60</td>
 <td><sub>Alexandria , Egypt</sub></td>
 </tr>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Mohamed-Ahmed-SWE"><img src="https://avatars.githubusercontent.com/u/200943539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamed-Ahmed-SWE"><b>Mohamed Ahmed</b></a><br><sub>&#64;Mohamed-Ahmed-SWE</sub></td>
-<td align="right"><b>1,716</b></td>
+<td align="right"><b>1,717</b></td>
 <td align="right">19</td>
 <td><sub>Hurghada</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/QidarSarhan"><img src="https://avatars.githubusercontent.com/u/18348217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QidarSarhan"><b>Qidar Sarhan</b></a><br><sub>&#64;QidarSarhan</sub></td>
-<td align="right"><b>1,685</b></td>
+<td align="right"><b>1,687</b></td>
 <td align="right">44</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/amElnagdy"><img src="https://avatars.githubusercontent.com/u/7650147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amElnagdy"><b>Ahmed Nagdy</b></a><br><sub>&#64;amElnagdy</sub></td>
-<td align="right"><b>1,383</b></td>
+<td align="right"><b>1,385</b></td>
 <td align="right">31</td>
 <td><sub>Egypt</sub></td>
 </tr>

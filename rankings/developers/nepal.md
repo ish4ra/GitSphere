@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 792</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/pushitchaudhary"><img src="https://avatars.githubusercontent.com/u/56717453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pushitchaudhary"><b>Pushit Chaudhary</b></a><br><sub>&#64;pushitchaudhary</sub></td>
-<td align="right"><b>1,365</b></td>
+<td align="right"><b>1,366</b></td>
 <td align="right">53</td>
 <td><sub>Pokhara, Nepal</sub></td>
 </tr>

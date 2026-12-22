@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bangladesh.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bangladesh.md">🔥<br><sub>Contributors</sub><br><sub>🟡 925</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -571,14 +571,14 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/nadimtuhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadimtuhin/claude-token-optimizer"><b>nadimtuhin/claude-token-optimizer</b></a><br><sub>Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs, measures sta…</sub></td>
-<td align="right"><b>686</b></td>
+<td align="right"><b>688</b></td>
 <td align="right">92</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/hasinhayder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasinhayder/tyro"><b>hasinhayder/tyro</b></a><br><sub>Tyro is the complete authentication, roles &amp; privileges package for Laravel 12 &amp; 13: a modern RBAC/ACL solution built o…</sub></td>
-<td align="right"><b>684</b></td>
+<td align="right"><b>685</b></td>
 <td align="right">48</td>
 <td>PHP</td>
 </tr>
@@ -591,17 +591,17 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/PixelLauncherEnhanced"><b>Mahmud0808/PixelLauncherEnhanced</b></a><br><sub>An Xposed module to unleash the full potential of your launcher!</sub></td>
+<td align="right"><b>668</b></td>
+<td align="right">52</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/mdgaziur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdgaziur/findex"><b>mdgaziur/findex</b></a><br><sub>Findex is a highly customizable application finder written in Rust and uses GTK3</sub></td>
 <td align="right"><b>667</b></td>
 <td align="right">28</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/PixelLauncherEnhanced"><b>Mahmud0808/PixelLauncherEnhanced</b></a><br><sub>An Xposed module to unleash the full potential of your launcher!</sub></td>
-<td align="right"><b>666</b></td>
-<td align="right">51</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -619,31 +619,31 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/AHS12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHS12/thoth-blueprint"><b>AHS12/thoth-blueprint</b></a><br><sub>Free, unlimited, offline-first database diagram tool for SQL and NoSQL. Import a schema, edit it visually, and generate…</sub></td>
+<td><img src="https://github.com/siambhau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siambhau/FreeFireApi"><b>siambhau/FreeFireApi</b></a><br><sub>Free Fire Centralized REST API — 45 endpoints across 20 groups. Player Info, JWT, Ban Check, Guild Tools, Bind/Unbind,…</sub></td>
 <td align="right"><b>654</b></td>
-<td align="right">55</td>
+<td align="right">71</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><img src="https://github.com/mrhm-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrhm-dev/full-stack-army"><b>mrhm-dev/full-stack-army</b></a></td>
-<td align="right"><b>652</b></td>
-<td align="right">354</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/AHS12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AHS12/thoth-blueprint"><b>AHS12/thoth-blueprint</b></a><br><sub>Free, unlimited, offline-first database diagram tool for SQL and NoSQL. Import a schema, edit it visually, and generate…</sub></td>
+<td align="right"><b>654</b></td>
+<td align="right">56</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/mrhm-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrhm-dev/full-stack-army"><b>mrhm-dev/full-stack-army</b></a></td>
+<td align="right"><b>652</b></td>
+<td align="right">353</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/MBSTUPC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MBSTUPC/tech-companies-in-bangladesh"><b>MBSTUPC/tech-companies-in-bangladesh</b></a><br><sub>List of tech companies to help developers to find job.</sub></td>
 <td align="right"><b>649</b></td>
 <td align="right">397</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/siambhau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/siambhau/FreeFireApi"><b>siambhau/FreeFireApi</b></a><br><sub>Free Fire Centralized REST API — 34 endpoints across 19 groups. Player Info, JWT, Ban Check, Guild Tools, Bind/Unbind,…</sub></td>
-<td align="right"><b>646</b></td>
-<td align="right">71</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/OpenBangla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenBangla/OpenBangla-Keyboard"><b>OpenBangla/OpenBangla-Keyboard</b></a><br><sub>An OpenSource, Unicode compliant Bengali Input Method</sub></td>
 <td align="right"><b>634</b></td>
-<td align="right">95</td>
+<td align="right">96</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/manjurulhoque.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manjurulhoque/django-job-portal"><b>manjurulhoque/django-job-portal</b></a><br><sub>Job portal application using Django</sub></td>
 <td align="right"><b>623</b></td>
-<td align="right">278</td>
+<td align="right">277</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | Lua | 2 | ▊ | 3.2k | #20 <a href="https://github.com/MunifTanjim/nui.nvim">MunifTanjim/nui.nvim</a> |
 | Jupyter Notebook | 1 | ▍ | 3.2k | #11 <a href="https://github.com/darkprinx/break-the-ice-with-python">darkprinx/break-the-ice-with-python</a> |
 | Java | 1 | ▍ | 1.7k | #26 <a href="https://github.com/Agontuk/react-native-geolocation-service">Agontuk/react-native-geolocation-service</a> |
-| Rust | 1 | ▍ | 667 | #82 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |
+| Rust | 1 | ▍ | 667 | #83 <a href="https://github.com/mdgaziur/findex">mdgaziur/findex</a> |
 | C++ | 1 | ▍ | 634 | #91 <a href="https://github.com/OpenBangla/OpenBangla-Keyboard">OpenBangla/OpenBangla-Keyboard</a> |
 
 </details>

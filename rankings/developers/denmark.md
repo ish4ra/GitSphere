@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 870</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 877</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/niconielsen32"><img src="https://avatars.githubusercontent.com/u/55984156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niconielsen32"><b>Nicolai Høirup Nielsen</b></a><br><sub>&#64;niconielsen32</sub></td>
-<td align="right"><b>4,005</b></td>
+<td align="right"><b>4,006</b></td>
 <td align="right">55</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/MadsLorentzen"><img src="https://avatars.githubusercontent.com/u/50207393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MadsLorentzen"><b>Mads Lorentzen</b></a><br><sub>&#64;MadsLorentzen</sub></td>
-<td align="right"><b>1,867</b></td>
+<td align="right"><b>1,870</b></td>
 <td align="right">9</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/akien-mga"><img src="https://avatars.githubusercontent.com/u/4701338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akien-mga"><b>Rémi Verschelde</b></a><br><sub>&#64;akien-mga</sub></td>
-<td align="right"><b>1,803</b></td>
+<td align="right"><b>1,804</b></td>
 <td align="right">218</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/ErikEJ"><img src="https://avatars.githubusercontent.com/u/4169187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErikEJ"><b>Erik Ejlskov Jensen</b></a><br><sub>&#64;ErikEJ</sub></td>
 <td align="right"><b>1,650</b></td>
-<td align="right">105</td>
+<td align="right">106</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/mraleph"><img src="https://avatars.githubusercontent.com/u/131846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mraleph"><b>Slava Egorov</b></a><br><sub>&#64;mraleph</sub></td>
-<td align="right"><b>1,505</b></td>
+<td align="right"><b>1,506</b></td>
 <td align="right">80</td>
 <td><sub>Aarhus, Denmark</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,384 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,397 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

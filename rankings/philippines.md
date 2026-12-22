@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 797</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -403,14 +403,14 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/dlsucomet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dlsucomet/MLResources"><b>dlsucomet/MLResources</b></a><br><sub>Repository for Machine Learning resources, frameworks, and projects. Managed by the DLSU Machine Learning Group.</sub></td>
-<td align="right"><b>656</b></td>
-<td align="right">270</td>
+<td align="right"><b>658</b></td>
+<td align="right">271</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/glennraya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glennraya/vscode-settings-json"><b>glennraya/vscode-settings-json</b></a><br><sub>VS Code settings JSON, CSS, and JS files for IDE minimalist.</sub></td>
-<td align="right"><b>647</b></td>
+<td align="right"><b>646</b></td>
 <td align="right">181</td>
 <td>JavaScript</td>
 </tr>

@@ -1,22 +1,22 @@
 {
   "schemaVersion": 3,
-  "startedAt": "2026-12-22T06:32:08.403Z",
-  "finishedAt": "2026-12-22T07:10:40.423Z",
+  "startedAt": "2026-12-22T07:12:12.757Z",
+  "finishedAt": "2026-12-22T07:50:49.702Z",
   "stopReason": null,
   "steps": {
     "repositories": {
       "requests": 159,
       "pages": 159,
-      "splits": 18,
+      "splits": 19,
       "leaves": 19,
       "unresolved": 0,
-      "nodes": 13029,
+      "nodes": 12914,
       "failures": 0,
       "cyclesStarted": 0,
       "cycle": 3,
       "queue": 6,
       "frontierAdvanced": true,
-      "seconds": 766
+      "seconds": 767
     },
     "legacy": {
       "requests": 0,
@@ -31,38 +31,38 @@
       "requests": 240,
       "pages": 240,
       "countries": 40,
-      "pointer": 16,
+      "pointer": 89,
       "backlog": 40,
-      "seconds": 490
+      "seconds": 513
     },
     "followers": {
-      "requests": 95,
-      "pages": 93,
-      "splits": 9,
-      "leaves": 12,
+      "requests": 89,
+      "pages": 85,
+      "splits": 16,
+      "leaves": 13,
       "unresolved": 0,
-      "nodes": 7769,
+      "nodes": 6080,
       "failures": 0,
-      "cyclesStarted": 0,
-      "cycle": 10,
-      "queue": 1,
+      "cyclesStarted": 1,
+      "cycle": 11,
+      "queue": 5,
       "frontierAdvanced": true,
-      "seconds": 452
+      "seconds": 458
     },
     "owners": {
-      "requests": 0,
-      "ownersExpanded": 0,
-      "repositoriesStored": 0,
+      "requests": 1,
+      "ownersExpanded": 1,
+      "repositoriesStored": 30,
       "backlog": 0,
-      "seconds": 0
+      "seconds": 1
     },
     "revalidation": {
       "requests": 8,
-      "checked": 351,
+      "checked": 388,
       "removed": 0,
-      "moved": 1,
+      "moved": 0,
       "backlog": 0,
-      "seconds": 14
+      "seconds": 19
     },
     "accounts": {
       "requests": 0,
@@ -73,42 +73,42 @@
     },
     "contributions": {
       "requests": 80,
-      "measured": 1350,
+      "measured": 1560,
       "removed": 0,
-      "failedBatches": 1,
+      "failedBatches": 0,
       "deferredAccounts": 0,
       "window": {
         "from": "2025-12-22T07:00:00.000Z",
         "to": "2026-12-22T07:00:00.000Z"
       },
-      "backlog": 250,
-      "seconds": 576
+      "backlog": 40,
+      "seconds": 546
     }
   },
   "failures": [],
   "counters": {
-    "repositoriesSeen": 18859,
-    "repositoriesAttributed": 12345,
-    "ambiguousLocations": 456,
+    "repositoriesSeen": 19163,
+    "repositoriesAttributed": 12659,
+    "ambiguousLocations": 446,
     "unknownLocations": 6058,
-    "accountsSeen": 15722,
-    "accountsAttributed": 12538
+    "accountsSeen": 14691,
+    "accountsAttributed": 12217
   },
   "api": {
-    "requests": 582,
-    "pointsUsed": 569,
-    "retries": 12,
-    "secondaryWaitMs": 0,
-    "remaining": 4914,
+    "requests": 577,
+    "pointsUsed": 571,
+    "retries": 6,
+    "secondaryWaitMs": 120000,
+    "remaining": 4348,
     "limit": 5000,
-    "resetAt": "2026-12-22T07:56:36Z"
+    "resetAt": "2026-12-22T07:54:50Z"
   },
   "registryEvents": {
     "repositoriesMoved": 0,
-    "repositoriesRemoved": 1,
+    "repositoriesRemoved": 0,
     "accountsMoved": 0,
     "accountsRemoved": 0,
-    "renamed": 1
+    "renamed": 0
   },
   "health": {
     "ok": true,
@@ -118,17 +118,17 @@
       "repositories": {
         "cycle": 3,
         "cycleAgeDays": 3,
-        "verifiedFloor": 64,
+        "verifiedFloor": 62,
         "floor": 50,
-        "lastAdvancedAt": "2026-12-22T06:44:54.019Z",
+        "lastAdvancedAt": "2026-12-22T07:24:59.859Z",
         "budgetedRunsLogged": 48
       },
       "followers": {
-        "cycle": 10,
+        "cycle": 11,
         "cycleAgeDays": 0,
-        "verifiedFloor": 805,
+        "verifiedFloor": 1335,
         "floor": 100,
-        "lastAdvancedAt": "2026-12-22T07:00:36.581Z",
+        "lastAdvancedAt": "2026-12-22T07:41:11.945Z",
         "budgetedRunsLogged": 48
       }
     }
@@ -140,8 +140,8 @@
   "ok": true,
   "publication": {
     "changed": {
-      "data": 415,
-      "pages": 470
+      "data": 407,
+      "pages": 472
     },
     "counts": {
       "repositories": {
@@ -175,8 +175,8 @@
     "entries": {
       "repositories": 24226,
       "developers": 168089,
-      "contributors": 111749
+      "contributors": 112799
     }
   },
-  "runtimeSeconds": 2321
+  "runtimeSeconds": 2324
 }

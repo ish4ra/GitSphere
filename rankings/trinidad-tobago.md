@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/toniblyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toniblyx/aws-forensic-tools"><b>toniblyx/aws-forensic-tools</b></a><br><sub>Tools for AWS forensics</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">14</td>
 <td>Shell</td>
 </tr>

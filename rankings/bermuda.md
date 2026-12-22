@@ -31,7 +31,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/Pi-hole-for-Android"><b>DesktopECHO/Pi-hole-for-Android</b></a><br><sub>Pi-hole/Unbound Raspbian APK Installer for Android 5.0+ devices (requires root)</sub></td>
+<td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/Pi-hole-for-Android"><b>DesktopECHO/Pi-hole-for-Android</b></a> <sub>archived</sub><br><sub>Project has been superseded by Trixie.apk</sub></td>
 <td align="right"><b>676</b></td>
 <td align="right">60</td>
 <td>Shell</td>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/OwshenNetwork.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OwshenNetwork/genesis"><b>OwshenNetwork/genesis</b></a><br><sub>Owshen rewards and airdrops</sub></td>
 <td align="right"><b>664</b></td>
-<td align="right">308</td>
+<td align="right">307</td>
 <td>—</td>
 </tr>
 <tr>

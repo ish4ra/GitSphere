@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 793</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Thizh"><img src="https://avatars.githubusercontent.com/u/70251552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thizh"><b>Thizh Wick</b></a><br><sub>&#64;Thizh</sub></td>
-<td align="right"><b>3,992</b></td>
+<td align="right"><b>3,989</b></td>
 <td align="right">21</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/indrajithbandara"><img src="https://avatars.githubusercontent.com/u/22976806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/indrajithbandara"><b>Indrajith Bandara</b></a><br><sub>&#64;indrajithbandara</sub></td>
-<td align="right"><b>1,466</b></td>
+<td align="right"><b>1,467</b></td>
 <td align="right">47</td>
 <td><sub>Diyathalawa, Sri Lanka</sub></td>
 </tr>
@@ -922,7 +922,7 @@
 | 280 | [Pavindu Lakshan](https://github.com/pavinduLakshan) <sub>&#64;pavinduLakshan</sub> | **90** | 104 | <sub>Colombo, Sri Lanka</sub> |
 | 281 | [Lakshan Perera](https://github.com/0xlakshan) <sub>&#64;0xlakshan</sub> | **90** | 98 | <sub>🏝️ Colombo , Sri Lanka</sub> |
 | 282 | [Nishan Chathuranga Wickramarathna](https://github.com/nishanc) <sub>&#64;nishanc</sub> | **89** | 123 | <sub>Western Sri Lanka</sub> |
-| 283 | [Yoosuf Mohamed](https://github.com/yoosuf) <sub>&#64;yoosuf</sub> | **88** | 69 | <sub>Colombo, Sri Lanka</sub> |
+| 283 | [Yoosuf Mohamed](https://github.com/yoosuf) <sub>&#64;yoosuf</sub> | **88** | 70 | <sub>Colombo, Sri Lanka</sub> |
 | 284 | [Fathima Nufla](https://github.com/FathimaNufla2000) <sub>&#64;FathimaNufla2000</sub> | **88** | 39 | <sub>Ampara District , Eastern Provi…</sub> |
 | 285 | [Sulakmi&#95;Sadeesa004](https://github.com/Sulakmi-sadeesa) <sub>&#64;Sulakmi-sadeesa</sub> | **88** | 3 | <sub>Colombo, Sri Lanka</sub> |
 | 286 | [Pubudu Wanigasekara](https://github.com/pubuduwanigasekara) <sub>&#64;pubuduwanigasekara</sub> | **87** | 103 | <sub>Colombo, Sri Lanka</sub> |

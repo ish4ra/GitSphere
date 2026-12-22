@@ -5,7 +5,7 @@
 "country": {"code":"BQ","name":"Caribbean Netherlands","slug":"caribbean-netherlands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":48,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":3,"terms":20,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":48,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":20,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjUyMDg1NjYx","login":"UncleJ4ck","name":"Sc4r3Cr0w","url":"https://github.com/UncleJ4ck","avatarUrl":"https://avatars.githubusercontent.com/u/52085661?s=80&v=4","followers":150,"publicRepos":88,"location":"The Farm","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"MDQ6VXNlcjU0NzM2OTA=","login":"IanLKaplan","name":"Ian Kaplan","url":"https://github.com/IanLKaplan","avatarUrl":"https://avatars.githubusercontent.com/u/5473690?s=80&v=4","followers":37,"publicRepos":23,"location":"Bonaire, Caribbean Netherlands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
@@ -56,8 +56,8 @@
   {"rank":47,"id":"U_kgDOCt_TEA","login":"shulovesrebels","name":"Lord Shu X","url":"https://github.com/shulovesrebels","avatarUrl":"https://avatars.githubusercontent.com/u/182440720?s=80&v=4","followers":0,"publicRepos":0,"location":"Bonaire","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":48,"id":"MDQ6VXNlcjUwNjI0MjM2","login":"winst0gc","name":"Loubiere","url":"https://github.com/winst0gc","avatarUrl":"https://avatars.githubusercontent.com/u/50624236?s=80&v=4","followers":0,"publicRepos":0,"location":"Bonaire","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "ee760e082b5d0746",
-"updatedAt": "2026-12-22T05:11:59.407Z",
+"contentHash": "f9f43d6500360db1",
+"updatedAt": "2026-12-22T07:50:40.035Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T05:11:59.407Z"
+"generatedAt": "2026-12-22T07:50:40.035Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 801</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><img src="https://github.com/CuarzoSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CuarzoSoftware/Louvre"><b>CuarzoSoftware/Louvre</b></a><br><sub>C++ library for building Wayland compositors.</sub></td>
+<td align="right"><b>700</b></td>
+<td align="right">29</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><img src="https://github.com/RRUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RRUZ/delphi-ide-theme-editor"><b>RRUZ/delphi-ide-theme-editor</b></a><br><sub>Custom color highlighting for Object Pascal IDE&#39;s</sub></td>
 <td align="right"><b>698</b></td>
 <td align="right">90</td>
 <td>Pascal</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/CuarzoSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CuarzoSoftware/Louvre"><b>CuarzoSoftware/Louvre</b></a><br><sub>C++ library for building Wayland compositors.</sub></td>
-<td align="right"><b>697</b></td>
-<td align="right">29</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/andresgottlieb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresgottlieb/soundcast"><b>andresgottlieb/soundcast</b></a><br><sub>Cast audio from macOS to Chromecast</sub></td>
-<td align="right"><b>684</b></td>
+<td align="right"><b>683</b></td>
 <td align="right">47</td>
 <td>JavaScript</td>
 </tr>
@@ -284,8 +284,8 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/darkxex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darkxex/ProsperoStore"><b>darkxex/ProsperoStore</b></a><br><sub>Native PS5 app store for the homebrew catalog at ProsperoStore.net (title PPSA99000) https://discord.gg/Drx8tsqq3B</sub></td>
-<td align="right"><b>640</b></td>
-<td align="right">35</td>
+<td align="right"><b>644</b></td>
+<td align="right">36</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 | Ruby | 3 | █▊ | 2.2k | #14 <a href="https://github.com/michelson/lazy_high_charts">michelson/lazy&#95;high&#95;charts</a> |
 | Objective-C | 3 | █▊ | 2.0k | #21 <a href="https://github.com/matmartinez/MMNumberKeyboard">matmartinez/MMNumberKeyboard</a> |
 | Java | 2 | █▏ | 1.2k | #25 <a href="https://github.com/asystat/Final-Android-Resizer">asystat/Final-Android-Resizer</a> |
-| Pascal | 2 | █▏ | 1.1k | #33 <a href="https://github.com/RRUZ/delphi-ide-theme-editor">RRUZ/delphi-ide-theme-editor</a> |
+| Pascal | 2 | █▏ | 1.1k | #34 <a href="https://github.com/RRUZ/delphi-ide-theme-editor">RRUZ/delphi-ide-theme-editor</a> |
 | HTML | 2 | █▏ | 621 | #67 <a href="https://github.com/opensaludlab/ciencia_datos">opensaludlab/ciencia&#95;datos</a> |
 | GDScript | 1 | ▋ | 993 | #20 <a href="https://github.com/ramaureirac/godot-tactical-rpg">ramaureirac/godot-tactical-rpg</a> |
 | R | 1 | ▋ | 742 | #30 <a href="https://github.com/jbkunst/highcharter">jbkunst/highcharter</a> |

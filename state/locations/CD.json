@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:54:09.487Z",
 "terms": {"count":112,"fingerprint":"112:d2dbd9f9"},
-"termIndex": 51,
+"termIndex": 53,
 "specIndex": 0,
-"active": {"term":"Bukavu","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-22T04:53:21.200Z","stats":{"pages":3}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":246,"pages":219,"accounts":5301},
-"updatedAt": "2026-12-22T04:53:21.200Z"
+"stats": {"requests":252,"pages":225,"accounts":5435},
+"updatedAt": "2026-12-22T07:27:24.262Z"
 }

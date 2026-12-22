@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 766</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/anasfik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anasfik/openai"><b>anasfik/openai</b></a><br><sub>A typed OpenAI SDK for Dart and Flutter, with streaming and support for OpenAI-compatible providers.</sub></td>
-<td align="right"><b>667</b></td>
-<td align="right">227</td>
+<td align="right"><b>666</b></td>
+<td align="right">226</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/seuros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seuros/capistrano-puma"><b>seuros/capistrano-puma</b></a><br><sub>Puma integration for Capistrano</sub></td>
-<td align="right"><b>622</b></td>
+<td align="right"><b>623</b></td>
 <td align="right">296</td>
 <td>Ruby</td>
 </tr>
@@ -746,7 +746,7 @@
 | Svelte | 2 | █▏ | 11k | #3 <a href="https://github.com/Abdenasser/neohtop">Abdenasser/neohtop</a> |
 | Vue | 2 | █▏ | 1.4k | #21 <a href="https://github.com/Datlyfe/jira_clone">Datlyfe/jira&#95;clone</a> |
 | Ruby | 2 | █▏ | 1.2k | #32 <a href="https://github.com/seuros/capistrano-puma">seuros/capistrano-puma</a> |
-| Dart | 2 | █▏ | 975 | #31 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
+| Dart | 2 | █▏ | 974 | #31 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
 | C | 2 | █▏ | 693 | #42 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
 | PLSQL | 1 | ▋ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
 | Kotlin | 1 | ▋ | 597 | #35 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |

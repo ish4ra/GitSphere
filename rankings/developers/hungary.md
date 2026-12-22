@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 809</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Jones-6199"><img src="https://avatars.githubusercontent.com/u/225714054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jones-6199"><b>𝐘𝐨𝐮𝐧𝐞𝐬 𝐁𝐄𝐍𝐙𝐈𝐀𝐍𝐄</b></a><br><sub>&#64;Jones-6199</sub></td>
-<td align="right"><b>5,481</b></td>
+<td align="right"><b>5,480</b></td>
 <td align="right">132</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/andrasbacsai"><img src="https://avatars.githubusercontent.com/u/5845193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrasbacsai"><b>Andras Bacsai</b></a><br><sub>&#64;andrasbacsai</sub></td>
-<td align="right"><b>2,022</b></td>
+<td align="right"><b>2,025</b></td>
 <td align="right">9</td>
 <td><sub>Székesfehérvár, Hungary</sub></td>
 </tr>
@@ -1068,18 +1068,18 @@
 | 426 | [Peter Borsa](https://github.com/asrob) <sub>&#64;asrob</sub> | **39** | 7 | <sub>Nyíregyháza, Hungary</sub> |
 | 427 | [marfalkov](https://github.com/marfalkov) <sub>&#64;marfalkov</sub> | **39** | 5 | <sub>Szombathely, Vas, Hungary</sub> |
 | 428 | [pcroland](https://github.com/pcroland) <sub>&#64;pcroland</sub> | **39** | 0 | <sub>Hungary</sub> |
-| 429 | [Miklos Megyes](https://github.com/miklosme) <sub>&#64;miklosme</sub> | **38** | 87 | <sub>Budapest, Hungary</sub> |
-| 430 | [kalaposfos13](https://github.com/kalaposfos13) <sub>&#64;kalaposfos13</sub> | **38** | 27 | <sub>Hungary</sub> |
-| 431 | [Bence Golda](https://github.com/gbence) <sub>&#64;gbence</sub> | **38** | 26 | <sub>Budapest, Hungary</sub> |
-| 432 | [Martin Binder](https://github.com/bndrmrtn) <sub>&#64;bndrmrtn</sub> | **38** | 24 | <sub>Hungary</sub> |
-| 433 | [Gabor Retvari](https://github.com/rg0now) <sub>&#64;rg0now</sub> | **38** | 22 | <sub>Hungary</sub> |
-| 434 | [David Belicza](https://github.com/DavidBelicza) <sub>&#64;DavidBelicza</sub> | **38** | 20 | <sub>Budapest, EU</sub> |
-| 435 | [hatoretedlr](https://github.com/hatoretedlr) <sub>&#64;hatoretedlr</sub> | **38** | 20 | <sub>Hungary</sub> |
-| 436 | [Moraru Daniela-Andreea](https://github.com/AirinB) <sub>&#64;AirinB</sub> | **38** | 19 | <sub>Budapest, Hungary</sub> |
-| 437 | [Norbertho](https://github.com/Norbertho) <sub>&#64;Norbertho</sub> | **38** | 19 | <sub>Hungary, Debrecen</sub> |
-| 438 | [Balazs Bardocz](https://github.com/blazsmaster) <sub>&#64;blazsmaster</sub> | **38** | 7 | <sub>Szolnok, Jász-Nagykun-Szolnok,…</sub> |
-| 439 | [Emese Revfy](https://github.com/ephox-gcc-plugins) <sub>&#64;ephox-gcc-plugins</sub> | **38** | 5 | <sub>Hungary</sub> |
-| 440 | [Viktor Nagy](https://github.com/nagyv) <sub>&#64;nagyv</sub> | **37** | 166 | <sub>Hungary</sub> |
+| 429 | [kalaposfos13](https://github.com/kalaposfos13) <sub>&#64;kalaposfos13</sub> | **38** | 27 | <sub>Hungary</sub> |
+| 430 | [Bence Golda](https://github.com/gbence) <sub>&#64;gbence</sub> | **38** | 26 | <sub>Budapest, Hungary</sub> |
+| 431 | [Martin Binder](https://github.com/bndrmrtn) <sub>&#64;bndrmrtn</sub> | **38** | 24 | <sub>Hungary</sub> |
+| 432 | [Gabor Retvari](https://github.com/rg0now) <sub>&#64;rg0now</sub> | **38** | 22 | <sub>Hungary</sub> |
+| 433 | [David Belicza](https://github.com/DavidBelicza) <sub>&#64;DavidBelicza</sub> | **38** | 20 | <sub>Budapest, EU</sub> |
+| 434 | [hatoretedlr](https://github.com/hatoretedlr) <sub>&#64;hatoretedlr</sub> | **38** | 20 | <sub>Hungary</sub> |
+| 435 | [Moraru Daniela-Andreea](https://github.com/AirinB) <sub>&#64;AirinB</sub> | **38** | 19 | <sub>Budapest, Hungary</sub> |
+| 436 | [Norbertho](https://github.com/Norbertho) <sub>&#64;Norbertho</sub> | **38** | 19 | <sub>Hungary, Debrecen</sub> |
+| 437 | [Balazs Bardocz](https://github.com/blazsmaster) <sub>&#64;blazsmaster</sub> | **38** | 7 | <sub>Szolnok, Jász-Nagykun-Szolnok,…</sub> |
+| 438 | [Emese Revfy](https://github.com/ephox-gcc-plugins) <sub>&#64;ephox-gcc-plugins</sub> | **38** | 5 | <sub>Hungary</sub> |
+| 439 | [Viktor Nagy](https://github.com/nagyv) <sub>&#64;nagyv</sub> | **37** | 166 | <sub>Hungary</sub> |
+| 440 | [Miklos Megyes](https://github.com/miklosme) <sub>&#64;miklosme</sub> | **37** | 87 | <sub>Budapest, Hungary</sub> |
 | 441 | [Joshua Hegedus](https://github.com/joshika39) <sub>&#64;joshika39</sub> | **37** | 79 | <sub>Budapest, Hungary</sub> |
 | 442 | [László Vaskó](https://github.com/vlaci) <sub>&#64;vlaci</sub> | **37** | 71 | <sub>Budapest</sub> |
 | 443 | [Gruber Kristóf](https://github.com/gklka) <sub>&#64;gklka</sub> | **37** | 51 | <sub>Budapest, Hungary</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 740</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 750</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/janesmae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janesmae/awesome-drones"><b>janesmae/awesome-drones</b></a><br><sub>A curated list of Awesome Drones resources</sub></td>
 <td align="right"><b>687</b></td>
-<td align="right">113</td>
+<td align="right">115</td>
 <td>—</td>
 </tr>
 <tr>
@@ -516,50 +516,50 @@
 <td align="right">71</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia.Templates"><b>AvaloniaUI/Avalonia.Templates</b></a><br><sub>Avalonia Templates for &#96;dotnet new&#96;</sub></td>
 <td align="right"><b>676</b></td>
-<td align="right">100</td>
+<td align="right">99</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
+<td align="right"><b>674</b></td>
+<td align="right">40</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/moll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moll/vim-bbye"><b>moll/vim-bbye</b></a><br><sub>Delete buffers and close files in Vim without closing your windows or messing up your layout. Like Bclose.vim, but rewr…</sub></td>
 <td align="right"><b>674</b></td>
 <td align="right">38</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/dullgiulio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dullgiulio/pingo"><b>dullgiulio/pingo</b></a><br><sub>Plugins for Go</sub></td>
 <td align="right"><b>667</b></td>
 <td align="right">42</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/transferwise.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/transferwise/pipelinewise"><b>transferwise/pipelinewise</b></a><br><sub>Data Pipeline Framework using the singer.io spec</sub></td>
 <td align="right"><b>664</b></td>
 <td align="right">141</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/moll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moll/node-mitm"><b>moll/node-mitm</b></a><br><sub>Intercept and mock outgoing Node.js network TCP connections and HTTP requests for testing. Intercepts and gives you a N…</sub></td>
 <td align="right"><b>657</b></td>
 <td align="right">50</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/rrebase.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rrebase/knboard"><b>rrebase/knboard</b></a> <sub>archived</sub><br><sub>Kanban boards with React &amp; Django.</sub></td>
 <td align="right"><b>655</b></td>
 <td align="right">181</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
-<td align="right"><b>653</b></td>
-<td align="right">35</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -578,8 +578,8 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/itsbalamurali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsbalamurali/gpui-mobile"><b>itsbalamurali/gpui-mobile</b></a><br><sub>Mobile platform support for GPUI — iOS (wgpu/Metal) and Android (wgpu/Vulkan)</sub></td>
-<td align="right"><b>630</b></td>
-<td align="right">74</td>
+<td align="right"><b>638</b></td>
+<td align="right">75</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -592,8 +592,8 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/ali-zahedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ali-zahedi/az-iranian-bank-gateways"><b>ali-zahedi/az-iranian-bank-gateways</b></a><br><sub>درگاه اتصال به بانک های ایرانی ( درگاه پرداخت بانک ملی ایران،بانک سامان، بانک ملت، درگاه پرداخت زرین پال و ... ) با است…</sub></td>
-<td align="right"><b>622</b></td>
-<td align="right">115</td>
+<td align="right"><b>623</b></td>
+<td align="right">114</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/teeotsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teeotsa/windows-11-debloat"><b>teeotsa/windows-11-debloat</b></a><br><sub>Script to optimize your installation of Windows 11.</sub></td>
-<td align="right"><b>615</b></td>
+<td align="right"><b>614</b></td>
 <td align="right">57</td>
 <td>PowerShell</td>
 </tr>
@@ -753,8 +753,8 @@
 | Markdown | 1 | ▍ | 1.1k | #46 <a href="https://github.com/emotixco/claude-skills-founder">emotixco/claude-skills-founder</a> |
 | C | 1 | ▍ | 910 | #51 <a href="https://github.com/zendtech/ZendOptimizerPlus">zendtech/ZendOptimizerPlus</a> |
 | Swift | 1 | ▍ | 687 | #69 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
-| Vim Script | 1 | ▍ | 674 | #72 <a href="https://github.com/moll/vim-bbye">moll/vim-bbye</a> |
-| PowerShell | 1 | ▍ | 615 | #84 <a href="https://github.com/teeotsa/windows-11-debloat">teeotsa/windows-11-debloat</a> |
+| Vim Script | 1 | ▍ | 674 | #73 <a href="https://github.com/moll/vim-bbye">moll/vim-bbye</a> |
+| PowerShell | 1 | ▍ | 614 | #84 <a href="https://github.com/teeotsa/windows-11-debloat">teeotsa/windows-11-debloat</a> |
 | CSS | 1 | ▍ | 543 | #92 <a href="https://github.com/usetania/tania">usetania/tania</a> |
 
 </details>

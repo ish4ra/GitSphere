@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/benin.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 729</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/devalade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devalade/shipnode"><b>devalade/shipnode</b></a><br><sub>Deploy Node.js apps to your own server with a single command. Zero-downtime deployments, automatic rollbacks, HTTPS, an…</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">7</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/JacobGomez325.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JacobGomez325/benin-portfolio-v2"><b>JacobGomez325/benin-portfolio-v2</b></a><br><sub>&quot;Benin Portfolio&quot; is an open-source project aimed at listing all developers from Benin on a single platform. This is to…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">28</td>
 <td>Vue</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/devalade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devalade/shipnode"><b>devalade/shipnode</b></a><br><sub>Deploy Node.js apps to your own server with a single command. Zero-downtime deployments, automatic rollbacks, HTTPS, an…</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">7</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 39 of 86 in round 1.
+- **Location discovery:** term 42 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

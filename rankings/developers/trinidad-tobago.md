@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Spartanlasergun"><img src="https://avatars.githubusercontent.com/u/71204349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Spartanlasergun"><b>Narendra Singh</b></a><br><sub>&#64;Spartanlasergun</sub></td>
-<td align="right"><b>1,597</b></td>
+<td align="right"><b>1,604</b></td>
 <td align="right">11</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/msanatan"><img src="https://avatars.githubusercontent.com/u/2119378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/msanatan"><b>Marcus Sanatan</b></a><br><sub>&#64;msanatan</sub></td>
 <td align="right"><b>96</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | 110 | [Cordell Lawrence](https://github.com/cordelllawrence) <sub>&#64;cordelllawrence</sub> | **6** | 5 | <sub>Trinidad and Tobago</sub> |
 | 111 | [Christopher Joseph](https://github.com/chris15joseph) <sub>&#64;chris15joseph</sub> | **6** | 4 | <sub>Trinidad and Tobago</sub> |
 | 112 | [Jarryon Paul](https://github.com/jarryon) <sub>&#64;jarryon</sub> | **6** | 1 | <sub>Trinidad and Tobago</sub> |
-| 113 | [Allister Isaiah Harvey](https://github.com/martial-plains) <sub>&#64;martial-plains</sub> | **5** | 97 | <sub>Trinidad and Tobago</sub> |
+| 113 | [Allister Isaiah Harvey](https://github.com/martial-plains) <sub>&#64;martial-plains</sub> | **5** | 98 | <sub>Trinidad and Tobago</sub> |
 | 114 | [Zaam Hamed](https://github.com/ZamCybermage) <sub>&#64;ZamCybermage</sub> | **5** | 42 | <sub>Trinidad &amp; Tobago</sub> |
 | 115 | [Arjuna Kristophe Sankar](https://github.com/kristophesankar) <sub>&#64;kristophesankar</sub> | **5** | 41 | <sub>Trinidad and Tobago</sub> |
 | 116 | [Gilliano Agard](https://github.com/GillianoA) <sub>&#64;GillianoA</sub> | **5** | 31 | <sub>Trinidad and Tobago</sub> |

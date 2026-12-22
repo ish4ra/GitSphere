@@ -262,59 +262,59 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/TheQuist1994"><img src="https://avatars.githubusercontent.com/u/139368765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheQuist1994"><b>Kyle turnquist</b></a><br><sub>&#64;TheQuist1994</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">7</td>
-<td><sub>Western highlands</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/jsemos"><img src="https://avatars.githubusercontent.com/u/24645530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsemos"><b>JJ</b></a><br><sub>&#64;jsemos</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">6</td>
 <td><sub>Port Moresby</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/nakaology6"><img src="https://avatars.githubusercontent.com/u/76886586?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nakaology6"><b>Faiyah77</b></a><br><sub>&#64;nakaology6</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/shombiku3738"><img src="https://avatars.githubusercontent.com/u/59555284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shombiku3738"><b>Solomon Hombiku</b></a><br><sub>&#64;shombiku3738</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td><sub>Ialibu, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/melindamapo"><img src="https://avatars.githubusercontent.com/u/300679626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melindamapo"><b>Melinda Mapo</b></a><br><sub>&#64;melindamapo</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/projekt-kombil"><img src="https://avatars.githubusercontent.com/u/65207283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/projekt-kombil"><b>Alefay Kombil</b></a><br><sub>&#64;projekt-kombil</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">20</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/hoiregeno"><img src="https://avatars.githubusercontent.com/u/177592884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoiregeno"><b>Geno Hoire</b></a><br><sub>&#64;hoiregeno</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">13</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/AlexQCryptids"><img src="https://avatars.githubusercontent.com/u/59042505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexQCryptids"><b>Alex Q</b></a><br><sub>&#64;AlexQCryptids</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">8</td>
 <td><sub>Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/TheQuist1994"><img src="https://avatars.githubusercontent.com/u/139368765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheQuist1994"><b>Kyle turnquist</b></a><br><sub>&#64;TheQuist1994</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">7</td>
+<td><sub>Western highlands</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -1421,7 +1421,7 @@
 | :-- | --: | :-- | :-- |
 | Port Moresby | 248 | ████████ | #2 <a href="https://github.com/BruinGrowly">&#64;BruinGrowly</a> |
 | Lae | 42 | █▍ | #9 <a href="https://github.com/JHEK675">&#64;JHEK675</a> |
-| Ialibu | 12 | ▍ | #38 <a href="https://github.com/shombiku3738">&#64;shombiku3738</a> |
+| Ialibu | 12 | ▍ | #37 <a href="https://github.com/shombiku3738">&#64;shombiku3738</a> |
 | Madang | 8 | ▎ | #5 <a href="https://github.com/chrisaugu">&#64;chrisaugu</a> |
 | Goroka | 7 | ▎ | #133 <a href="https://github.com/shkomogi">&#64;shkomogi</a> |
 | Papua New Guinea 🇵🇬 | 5 | ▏ | #312 <a href="https://github.com/ramimaxon1234-code">&#64;ramimaxon1234-code</a> |

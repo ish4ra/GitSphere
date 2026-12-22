@@ -5,9 +5,9 @@
 "country": {"code":"CM","name":"Cameroon","slug":"cameroon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":2047,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":2,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":5,"candidates":2047,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":4,"terms":115,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"U_kgDOCsl9RA","login":"JOELNATHAN544","name":"Joel Nathan Wanko","url":"https://github.com/JOELNATHAN544","avatarUrl":"https://avatars.githubusercontent.com/u/180976964?s=80&v=4","followers":1408,"publicRepos":50,"location":"Cameroon, Bangangté","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
+  {"rank":1,"id":"U_kgDOCsl9RA","login":"JOELNATHAN544","name":"Joel Nathan Wanko","url":"https://github.com/JOELNATHAN544","avatarUrl":"https://avatars.githubusercontent.com/u/180976964?s=80&v=4","followers":1408,"publicRepos":50,"location":"Cameroon, Bangangté","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"MDQ6VXNlcjYyMjY5Njkz","login":"ln-dev7","name":"LN","url":"https://github.com/ln-dev7","avatarUrl":"https://avatars.githubusercontent.com/u/62269693?s=80&v=4","followers":1268,"publicRepos":281,"location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":3,"id":"MDQ6VXNlcjMxNDgzMTk=","login":"elliottminns","name":"Elliott Minns","url":"https://github.com/elliottminns","avatarUrl":"https://avatars.githubusercontent.com/u/3148319?s=80&v=4","followers":1195,"publicRepos":134,"location":"About","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":4,"id":"U_kgDOCsl80Q","login":"chojuninengu","name":"JU-NINE NGU CHO","url":"https://github.com/chojuninengu","avatarUrl":"https://avatars.githubusercontent.com/u/180976849?s=80&v=4","followers":711,"publicRepos":136,"location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -945,8 +945,8 @@
   {"rank":936,"id":"MDQ6VXNlcjQ0NzY3ODM4","login":"Noumba","name":"NOUMBA","url":"https://github.com/Noumba","avatarUrl":"https://avatars.githubusercontent.com/u/44767838?s=80&v=4","followers":5,"publicRepos":31,"location":"Yaounde Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
   {"rank":937,"id":"MDQ6VXNlcjczMTg2NTQx","login":"will363","name":"Willem","url":"https://github.com/will363","avatarUrl":"https://avatars.githubusercontent.com/u/73186541?s=80&v=4","followers":5,"publicRepos":31,"location":"Cameroun - Douala","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":938,"id":"MDQ6VXNlcjM5Njg2NTUz","login":"brondonnono","name":"Brondon Nono","url":"https://github.com/brondonnono","avatarUrl":"https://avatars.githubusercontent.com/u/39686553?s=80&v=4","followers":5,"publicRepos":30,"location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
-  {"rank":939,"id":"U_kgDOBcuw8g","login":"MbungaiMichael","name":"Mbungai Michael bernard","url":"https://github.com/MbungaiMichael","avatarUrl":"https://avatars.githubusercontent.com/u/97235186?s=80&v=4","followers":5,"publicRepos":30,"location":"Douala, Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
-  {"rank":940,"id":"MDQ6VXNlcjg3NzI3NTI5","login":"vector-gru","name":"Lukong Louis Yongmbong","url":"https://github.com/vector-gru","avatarUrl":"https://avatars.githubusercontent.com/u/87727529?s=80&v=4","followers":5,"publicRepos":30,"location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":939,"id":"U_kgDOBcuw8g","login":"MbungaiMichael","name":"Mbungai Michael bernard","url":"https://github.com/MbungaiMichael","avatarUrl":"https://avatars.githubusercontent.com/u/97235186?s=80&v=4","followers":5,"publicRepos":30,"location":"Douala, Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
+  {"rank":940,"id":"MDQ6VXNlcjg3NzI3NTI5","login":"vector-gru","name":"Lukong Louis Yongmbong","url":"https://github.com/vector-gru","avatarUrl":"https://avatars.githubusercontent.com/u/87727529?s=80&v=4","followers":5,"publicRepos":30,"location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":941,"id":"U_kgDOCgcbcg","login":"AshleyMekolle","name":"Mekolle Ashley","url":"https://github.com/AshleyMekolle","avatarUrl":"https://avatars.githubusercontent.com/u/168237938?s=80&v=4","followers":5,"publicRepos":29,"location":"Buea, Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":942,"id":"MDQ6VXNlcjM5MDMwNTI4","login":"chifoidriss","name":"Idriss CHIFO","url":"https://github.com/chifoidriss","avatarUrl":"https://avatars.githubusercontent.com/u/39030528?s=80&v=4","followers":5,"publicRepos":29,"location":"Douala, Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":943,"id":"U_kgDOB_VLNA","login":"LeDuc237","name":"Duchel Decarte","url":"https://github.com/LeDuc237","avatarUrl":"https://avatars.githubusercontent.com/u/133516084?s=80&v=4","followers":5,"publicRepos":29,"location":"Yaounde, Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDODmgGMQ","login":"kianharrison","name":"Kian Harrison","url":"https://github.com/kianharrison","avatarUrl":"https://avatars.githubusercontent.com/u/241698353?s=80&v=4","followers":5,"publicRepos":2,"location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjg4NTA1NTkx","login":"TshegPraise","name":null,"url":"https://github.com/TshegPraise","avatarUrl":"https://avatars.githubusercontent.com/u/88505591?s=80&v=4","followers":5,"publicRepos":2,"location":"Douala-cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "a70b746495225162",
-"updatedAt": "2026-12-22T07:10:29.364Z",
+"contentHash": "4e746a7fc5eedced",
+"updatedAt": "2026-12-22T07:50:40.035Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T07:10:29.364Z"
+"generatedAt": "2026-12-22T07:50:40.035Z"
 }
