@@ -777,11 +777,11 @@
 | 143 | [Abubakary Kowero](https://github.com/abuyako) <sub>&#64;abuyako</sub> | **50** | 63 | <sub>Dar Es Salaam, Tanzania</sub> |
 | 144 | [Benedict Steven](https://github.com/bmsteven) <sub>&#64;bmsteven</sub> | **50** | 50 | <sub>Tanzania</sub> |
 | 145 | [Gloria Robinson](https://github.com/Gloria-Robinson) <sub>&#64;Gloria-Robinson</sub> | **50** | 27 | <sub>Tanzania</sub> |
-| 146 | [Oscar Olotu](https://github.com/Olaw2jr) <sub>&#64;Olaw2jr</sub> | **49** | 202 | <sub>Tanzania</sub> |
-| 147 | [Novath Thomas](https://github.com/pro-cms) <sub>&#64;pro-cms</sub> | **49** | 171 | <sub>TANZANIA</sub> |
-| 148 | [Geofrey Kivaru](https://github.com/gxvr) <sub>&#64;gxvr</sub> | **48** | 56 | <sub>Dar es salaam, Tanzania</sub> |
-| 149 | [George Raphael](https://github.com/george-raphael) <sub>&#64;george-raphael</sub> | **48** | 43 | <sub>Mbeya, Tanzania</sub> |
-| 150 | [Emmanuel E. Tweve](https://github.com/tweve09) <sub>&#64;tweve09</sub> | **48** | 21 | <sub>Tanzania</sub> |
+| 146 | [Novath Thomas](https://github.com/pro-cms) <sub>&#64;pro-cms</sub> | **49** | 171 | <sub>TANZANIA</sub> |
+| 147 | [Geofrey Kivaru](https://github.com/gxvr) <sub>&#64;gxvr</sub> | **48** | 56 | <sub>Dar es salaam, Tanzania</sub> |
+| 148 | [George Raphael](https://github.com/george-raphael) <sub>&#64;george-raphael</sub> | **48** | 43 | <sub>Mbeya, Tanzania</sub> |
+| 149 | [Emmanuel E. Tweve](https://github.com/tweve09) <sub>&#64;tweve09</sub> | **48** | 21 | <sub>Tanzania</sub> |
+| 150 | [Oscar Olotu](https://github.com/Olaw2jr) <sub>&#64;Olaw2jr</sub> | **47** | 202 | <sub>Tanzania</sub> |
 | 151 | [Prosper Absalom](https://github.com/ProsperChihimba) <sub>&#64;ProsperChihimba</sub> | **47** | 103 | <sub>Tanzania</sub> |
 | 152 | [raksbaliwena](https://github.com/raksbaliwena) <sub>&#64;raksbaliwena</sub> | **47** | 23 | <sub>Dar es Salaam, Tanzania</sub> |
 | 153 | [Vicent Simon](https://github.com/RonnieTaz) <sub>&#64;RonnieTaz</sub> | **47** | 14 | <sub>Dar Es Salaam, Tanzania</sub> |

@@ -451,24 +451,24 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/Demahrix"><img src="https://avatars.githubusercontent.com/u/28694956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Demahrix"><b>Zougouri Ahmed</b></a><br><sub>&#64;Demahrix</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">14</td>
+<td><sub>Ouagadougou, Burkina Faso</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/Rodhackgang"><img src="https://avatars.githubusercontent.com/u/116571045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rodhackgang"><b>Rodrigue Sama</b></a><br><sub>&#64;Rodhackgang</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">44</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/avatGit"><img src="https://avatars.githubusercontent.com/u/210160304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avatGit"><b>Dan Kafando</b></a><br><sub>&#64;avatGit</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">33</td>
 <td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/Demahrix"><img src="https://avatars.githubusercontent.com/u/28694956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Demahrix"><b>Zougouri Ahmed</b></a><br><sub>&#64;Demahrix</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">14</td>
-<td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -840,10 +840,10 @@
 | 206 | [Halilou Soro](https://github.com/soro06) <sub>&#64;soro06</sub> | **3** | 19 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 207 | [Mama Fadel DIAWARA](https://github.com/delfa25) <sub>&#64;delfa25</sub> | **3** | 18 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 208 | [Abdine NIKIEMA](https://github.com/Abdine24) <sub>&#64;Abdine24</sub> | **3** | 17 | <sub>Burkina Faso, Hauts-Bassins</sub> |
-| 209 | [Yacouba Sawadogo](https://github.com/Ovoxoi) <sub>&#64;Ovoxoi</sub> | **3** | 15 | <sub>Ouagadougou</sub> |
-| 210 | [saadoukou ouedraogo](https://github.com/sidiki-codeur) <sub>&#64;sidiki-codeur</sub> | **3** | 15 | <sub>BURKINA FASO</sub> |
-| 211 | [BANOGO](https://github.com/tbanogo) <sub>&#64;tbanogo</sub> | **3** | 15 | <sub>Burkina Faso</sub> |
-| 212 | [Shadow](https://github.com/ezekielncm) <sub>&#64;ezekielncm</sub> | **3** | 14 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 209 | [Shadow](https://github.com/ezekielncm) <sub>&#64;ezekielncm</sub> | **3** | 15 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 210 | [Yacouba Sawadogo](https://github.com/Ovoxoi) <sub>&#64;Ovoxoi</sub> | **3** | 15 | <sub>Ouagadougou</sub> |
+| 211 | [saadoukou ouedraogo](https://github.com/sidiki-codeur) <sub>&#64;sidiki-codeur</sub> | **3** | 15 | <sub>BURKINA FASO</sub> |
+| 212 | [BANOGO](https://github.com/tbanogo) <sub>&#64;tbanogo</sub> | **3** | 15 | <sub>Burkina Faso</sub> |
 | 213 | [Ouedraogo Abdoul Fataze](https://github.com/fatazeouedraogo) <sub>&#64;fatazeouedraogo</sub> | **3** | 14 | <sub>Ouagadougou</sub> |
 | 214 | [Enigma](https://github.com/enigma1940) <sub>&#64;enigma1940</sub> | **3** | 12 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 215 | [Warmatrix(familly&#95;name:Warma+matrix)](https://github.com/ibonon) <sub>&#64;ibonon</sub> | **3** | 11 | <sub>Burkina Faso</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>60</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;294 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>60</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;293 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KN.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/Allisterh"><img src="https://avatars.githubusercontent.com/u/21012392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allisterh"><b>Allister Hodge</b></a><br><sub>&#64;Allisterh</sub></td>
 <td align="right"><b>66</b></td>
-<td align="right">4,414</td>
+<td align="right">4,444</td>
 <td><sub>St Kitts and Nevis</sub></td>
 </tr>
 <tr>
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/PatcharaGun"><img src="https://avatars.githubusercontent.com/u/51184745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PatcharaGun"><b>Little</b></a><br><sub>&#64;PatcharaGun</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td><sub>St. Kitts and Nevis</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/mtgranneman"><img src="https://avatars.githubusercontent.com/u/253734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mtgranneman"><b>Michael Granneman</b></a><br><sub>&#64;mtgranneman</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td><sub>Saint Kitts &amp; Nevis</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/PatcharaGun"><img src="https://avatars.githubusercontent.com/u/51184745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PatcharaGun"><b>Little</b></a><br><sub>&#64;PatcharaGun</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td><sub>St. Kitts and Nevis</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -458,7 +458,7 @@
 | St. Kitts &amp; Nevis (KN) | 6 | ████ | #24 <a href="https://github.com/boesequeenie">&#64;boesequeenie</a> |
 | St Kitts and Nevis | 5 | ███▍ | #1 <a href="https://github.com/Allisterh">&#64;Allisterh</a> |
 | Saint Kitts | 5 | ███▍ | #2 <a href="https://github.com/haydenjames">&#64;haydenjames</a> |
-| St. Kitts and Nevis | 4 | ██▋ | #10 <a href="https://github.com/PatcharaGun">&#64;PatcharaGun</a> |
+| St. Kitts and Nevis | 4 | ██▋ | #11 <a href="https://github.com/PatcharaGun">&#64;PatcharaGun</a> |
 | Saint Kitts &amp; Nevis | 3 | ██ | #7 <a href="https://github.com/VeniGroup">&#64;VeniGroup</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

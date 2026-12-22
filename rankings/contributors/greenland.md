@@ -225,11 +225,11 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/larpSTATGL"><img src="https://avatars.githubusercontent.com/u/14994906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larpSTATGL"><b>Lars Pedersen</b></a><br><sub>&#64;larpSTATGL · 12 followers</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">13</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -533,7 +533,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Johan Ejstrud](https://github.com/johan-ejstrud) <sub>&#64;johan-ejstrud</sub> | **18** | #8 |
-| 🥈 | [Lars Pedersen](https://github.com/larpSTATGL) <sub>&#64;larpSTATGL</sub> | **13** | #23 |
+| 🥈 | [Lars Pedersen](https://github.com/larpSTATGL) <sub>&#64;larpSTATGL</sub> | **12** | #23 |
 | 🥉 | [Sean P. Goggins](https://github.com/sgoggins) <sub>&#64;sgoggins</sub> | **9** | #1 |
 | 4 | [hecmec](https://github.com/hecmec) <sub>&#64;hecmec</sub> | **5** | #9 |
 | 5 | [Daniel Estévez-Barcia](https://github.com/DaniEstevezBarcia) <sub>&#64;DaniEstevezBarcia</sub> | **5** | #32 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 682</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 684</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -750,7 +750,7 @@
 | 116 | [Rawan Salem](https://github.com/rrawann) <sub>&#64;rrawann</sub> | **32** | 130 | <sub>Hadhramout - Yemen</sub> |
 | 117 | [Abdullah Alamodi](https://github.com/abdullahalamodi) <sub>&#64;abdullahalamodi</sub> | **32** | 88 | <sub>اليمن حضرموت</sub> |
 | 118 | [Zaher Thaifani](https://github.com/thaifanisalla) <sub>&#64;thaifanisalla</sub> | **32** | 8 | <sub>Yemen</sub> |
-| 119 | [Younis Dany &#124; يونس ضاعني](https://github.com/YounisDany) <sub>&#64;YounisDany</sub> | **31** | 171 | <sub>Yemen</sub> |
+| 119 | [Younis Dany &#124; يونس ضاعني](https://github.com/YounisDany) <sub>&#64;YounisDany</sub> | **31** | 172 | <sub>Yemen</sub> |
 | 120 | [Hayel Al-Faisali](https://github.com/hayelalfaisali) <sub>&#64;hayelalfaisali</sub> | **31** | 45 | <sub>Yemen</sub> |
 | 121 | [Nao](https://github.com/Nao-30) <sub>&#64;Nao-30</sub> | **31** | 20 | <sub>Yemen - Sana&#39;a</sub> |
 | 122 | [aiman abo-molik](https://github.com/Aiman20-eng) <sub>&#64;Aiman20-eng</sub> | **31** | 19 | <sub>Taiz Yemen</sub> |

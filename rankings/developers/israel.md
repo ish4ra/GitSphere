@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 858</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/bennypowers"><img src="https://avatars.githubusercontent.com/u/1466420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bennypowers"><b>Benny Powers</b></a><br><sub>&#64;bennypowers</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>334</b></td>
 <td align="right">398</td>
 <td><sub>Jerusalem</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/liady"><img src="https://avatars.githubusercontent.com/u/7003853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liady"><b>Liad Yosef</b></a><br><sub>&#64;liady</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>313</b></td>
 <td align="right">128</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/LIJI32"><img src="https://avatars.githubusercontent.com/u/2345928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LIJI32"><b>Lior Halphon</b></a><br><sub>&#64;LIJI32</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">34</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -935,10 +935,10 @@
 | 293 | [Plum Audio](https://github.com/Shayshez) <sub>&#64;Shayshez</sub> | **93** | 0 | <sub>Tel Aviv</sub> |
 | 294 | [Ori Hoch](https://github.com/OriHoch) <sub>&#64;OriHoch</sub> | **92** | 257 | <sub>Israel</sub> |
 | 295 | [Madara Uchiha](https://github.com/MadaraUchiha) <sub>&#64;MadaraUchiha</sub> | **92** | 125 | <sub>Israel</sub> |
-| 296 | [Evgeny Zislis](https://github.com/kesor) <sub>&#64;kesor</sub> | **92** | 91 | <sub>Israel</sub> |
-| 297 | [Tom Reznik](https://github.com/tomxor) <sub>&#64;tomxor</sub> | **92** | 0 | <sub>Israel</sub> |
-| 298 | [Sergey Lukin](https://github.com/sergeylukin) <sub>&#64;sergeylukin</sub> | **91** | 315 | <sub>Tel Aviv, Israel</sub> |
-| 299 | [Ron Gross](https://github.com/ripper234) <sub>&#64;ripper234</sub> | **91** | 135 | <sub>Israel</sub> |
+| 296 | [Tom Reznik](https://github.com/tomxor) <sub>&#64;tomxor</sub> | **92** | 0 | <sub>Israel</sub> |
+| 297 | [Sergey Lukin](https://github.com/sergeylukin) <sub>&#64;sergeylukin</sub> | **91** | 315 | <sub>Tel Aviv, Israel</sub> |
+| 298 | [Ron Gross](https://github.com/ripper234) <sub>&#64;ripper234</sub> | **91** | 135 | <sub>Israel</sub> |
+| 299 | [Evgeny Zislis](https://github.com/kesor) <sub>&#64;kesor</sub> | **91** | 91 | <sub>Israel</sub> |
 | 300 | [Bill Burdick](https://github.com/zot) <sub>&#64;zot</sub> | **90** | 78 | <sub>Jerusalem, Israel</sub> |
 | 301 | [Yehuda Neufeld](https://github.com/Yiddishe-Kop) <sub>&#64;Yiddishe-Kop</sub> | **90** | 68 | <sub>Bet Shemesh, Israel</sub> |
 | 302 | [ladymey](https://github.com/ladymeyy) <sub>&#64;ladymeyy</sub> | **89** | 27 | <sub>Tel Aviv,Israel</sub> |
@@ -1009,7 +1009,7 @@
 | 367 | [Dean Langsam](https://github.com/DeanLa) <sub>&#64;DeanLa</sub> | **73** | 27 | <sub>Israel</sub> |
 | 368 | [yuval-harpaz](https://github.com/yuval-harpaz) <sub>&#64;yuval-harpaz</sub> | **73** | 27 | <sub>Israel</sub> |
 | 369 | [Roee Aharoni](https://github.com/roeeaharoni) <sub>&#64;roeeaharoni</sub> | **73** | 22 | <sub>Israel</sub> |
-| 370 | [mathematician Victor Porton](https://github.com/vporton) <sub>&#64;vporton</sub> | **72** | 311 | <sub>Ashkelon, Israel</sub> |
+| 370 | [mathematician Victor Porton](https://github.com/vporton) <sub>&#64;vporton</sub> | **72** | 312 | <sub>Ashkelon, Israel</sub> |
 | 371 | [Eyal Cohen](https://github.com/eyalcohen4) <sub>&#64;eyalcohen4</sub> | **72** | 117 | <sub>Israel</sub> |
 | 372 | [Yuri Prezument](https://github.com/yprez) <sub>&#64;yprez</sub> | **72** | 60 | <sub>Israel</sub> |
 | 373 | [Olexandr Shalakhin](https://github.com/shalakhin) <sub>&#64;shalakhin</sub> | **72** | 59 | <sub>Israel, Tel Aviv Yafo</sub> |

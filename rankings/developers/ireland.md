@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 844</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 846</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/xcontcom"><img src="https://avatars.githubusercontent.com/u/209551153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xcontcom"><b>Serhii Herasymov</b></a><br><sub>&#64;xcontcom</sub></td>
-<td align="right"><b>13,353</b></td>
+<td align="right"><b>13,357</b></td>
 <td align="right">18</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><a href="https://github.com/garmeeh"><img src="https://avatars.githubusercontent.com/u/13333582?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garmeeh"><b>Gary Meehan</b></a><br><sub>&#64;garmeeh</sub></td>
 <td align="right"><b>328</b></td>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><sub>Wexford, Ireland</sub></td>
 </tr>
 <tr>
@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/Nilliam"><img src="https://avatars.githubusercontent.com/u/5928938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nilliam"><b>Nilliam Ometto</b></a><br><sub>&#64;Nilliam</sub></td>
-<td align="right"><b>314</b></td>
-<td align="right">15</td>
-<td><sub>Ireland, Cork</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/jgrossi"><img src="https://avatars.githubusercontent.com/u/1175275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgrossi"><b>Junior Grossi</b></a><br><sub>&#64;jgrossi</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">75</td>
 <td><sub>Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/Nilliam"><img src="https://avatars.githubusercontent.com/u/5928938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nilliam"><b>Nilliam Ometto</b></a><br><sub>&#64;Nilliam</sub></td>
+<td align="right"><b>312</b></td>
+<td align="right">15</td>
+<td><sub>Ireland, Cork</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -1383,7 +1383,7 @@
 | 733 | [Niamh Cahill](https://github.com/ncahill89) <sub>&#64;ncahill89</sub> | **57** | 22 | <sub>Maynooth, Ireland</sub> |
 | 734 | [Victor Hugo Nagahama](https://github.com/nagahamaVH) <sub>&#64;nagahamaVH</sub> | **57** | 19 | <sub>Maynooth, Ireland</sub> |
 | 735 | [Gerard Hynes](https://github.com/gerhynes) <sub>&#64;gerhynes</sub> | **56** | 309 | <sub>Ireland</sub> |
-| 736 | [noelo](https://github.com/noelo) <sub>&#64;noelo</sub> | **56** | 242 | <sub>Cork, Ireland</sub> |
+| 736 | [noelo](https://github.com/noelo) <sub>&#64;noelo</sub> | **56** | 243 | <sub>Cork, Ireland</sub> |
 | 737 | [Pat O&#39;Callaghan](https://github.com/patocallaghan) <sub>&#64;patocallaghan</sub> | **56** | 222 | <sub>Dublin, Ireland</sub> |
 | 738 | [Alan Maizon](https://github.com/alanmaizon) <sub>&#64;alanmaizon</sub> | **56** | 113 | <sub>Dublin, Ireland</sub> |
 | 739 | [Fernando Moraes](https://github.com/feMoraes0) <sub>&#64;feMoraes0</sub> | **56** | 86 | <sub>Dublin</sub> |

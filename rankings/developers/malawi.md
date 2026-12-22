@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 680</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 682</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/madzalo"><img src="https://avatars.githubusercontent.com/u/126821882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madzalo"><b>Resten Madzalo</b></a><br><sub>&#64;madzalo</sub></td>
-<td align="right"><b>338</b></td>
+<td align="right"><b>336</b></td>
 <td align="right">13</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -955,7 +955,7 @@
 | 313 | [Willie Kasakula](https://github.com/FreeWillie265) <sub>&#64;FreeWillie265</sub> | **9** | 3 | <sub>Lilongwe, Malawi</sub> |
 | 314 | [Shabban Dafter](https://github.com/Ayoze98) <sub>&#64;Ayoze98</sub> | **9** | 1 | <sub>Lilongwe, Malawi</sub> |
 | 315 | [Arnold Chimkomola](https://github.com/Chimkomola) <sub>&#64;Chimkomola</sub> | **9** | 1 | <sub>Lilongwe Malawi</sub> |
-| 316 | [muhibrah](https://github.com/danielndhlovu) <sub>&#64;danielndhlovu</sub> | **8** | 59 | <sub>malawi</sub> |
+| 316 | [muhibrah](https://github.com/danielndhlovu) <sub>&#64;danielndhlovu</sub> | **8** | 61 | <sub>malawi</sub> |
 | 317 | [Kondwani Nantchito](https://github.com/KhoGusher) <sub>&#64;KhoGusher</sub> | **8** | 47 | <sub>Malawi</sub> |
 | 318 | [Frank Gondwe](https://github.com/Frank5ive) <sub>&#64;Frank5ive</sub> | **8** | 32 | <sub>Malawi</sub> |
 | 319 | [Mzati Ian M&#39;boola](https://github.com/Mzati) <sub>&#64;Mzati</sub> | **8** | 25 | <sub>Blantyre, Malawi</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Lua &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Lua &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BF.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/awesome-one-person-games"><b>Yonaba/awesome-one-person-games</b></a><br><sub>:video&#95;game: A curated list of successul games, made (quite) entirely by a lone gamedev.</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>425</b></td>
 <td align="right">30</td>
 <td>—</td>
 </tr>
@@ -735,7 +735,7 @@
 | Lua | 25 | ████████ | 2.3k | #1 <a href="https://github.com/Yonaba/Jumper">Yonaba/Jumper</a> |
 | Python | 16 | █████▏ | 167 | #7 <a href="https://github.com/jomvick/design-oracle">jomvick/design-oracle</a> |
 | TypeScript | 11 | ███▌ | 111 | #16 <a href="https://github.com/bsrodrigue/buildshare">bsrodrigue/buildshare</a> |
-| No language detected | 8 | ██▌ | 470 | #4 <a href="https://github.com/Yonaba/awesome-one-person-games">Yonaba/awesome-one-person-games</a> |
+| No language detected | 8 | ██▌ | 471 | #4 <a href="https://github.com/Yonaba/awesome-one-person-games">Yonaba/awesome-one-person-games</a> |
 | JavaScript | 6 | █▉ | 156 | #5 <a href="https://github.com/Sopur/Discord-user-bots">Sopur/Discord-user-bots</a> |
 | PHP | 6 | █▉ | 60 | #13 <a href="https://github.com/faso-dev/orange-money-burkina-sdk">faso-dev/orange-money-burkina-sdk</a> |
 | HTML | 6 | █▉ | 54 | #14 <a href="https://github.com/ArielShadrac/Tigmi">ArielShadrac/Tigmi</a> |

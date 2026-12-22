@@ -964,16 +964,16 @@
 | 128 | [Jordi Cerdan](https://github.com/jcerdan) <sub>&#64;jcerdan</sub> | **7** | 0 | 0 | 0 | 6 |
 | 129 | [Daniel A. Caballero](https://github.com/cordeliasguy) <sub>&#64;cordeliasguy</sub> | **6** | 6 | 0 | 0 | 0 |
 | 130 | [Marc Ortega](https://github.com/mortegaj) <sub>&#64;mortegaj</sub> | **6** | 5 | 0 | 0 | 0 |
-| 131 | [Hugo Llata Rodriguez](https://github.com/hugollatafotografia-dot) <sub>&#64;hugollatafotografia-dot</sub> | **6** | 1 | 0 | 0 | 0 |
-| 132 | [Sergi Juanati](https://github.com/sjuanati) <sub>&#64;sjuanati</sub> | **5** | 5 | 0 | 0 | 0 |
-| 133 | [Aidan Balasch](https://github.com/AidanBalap) <sub>&#64;AidanBalap</sub> | **5** | 5 | 0 | 0 | 0 |
-| 134 | [Cristian Garcia](https://github.com/cristiancunha-ad) <sub>&#64;cristiancunha-ad</sub> | **5** | 5 | 0 | 0 | 0 |
-| 135 | [Josep M. Pujol](https://github.com/solso) <sub>&#64;solso</sub> | **5** | 4 | 0 | 0 | 0 |
-| 136 | [Allen](https://github.com/unique-cjx) <sub>&#64;unique-cjx</sub> | **5** | 4 | 0 | 0 | 0 |
-| 137 | [Virginia Mara de Almeida](https://github.com/Virginiamichavi) <sub>&#64;Virginiamichavi</sub> | **5** | 4 | 0 | 0 | 0 |
-| 138 | [xeitu](https://github.com/xeitu) <sub>&#64;xeitu</sub> | **5** | 3 | 1 | 0 | 0 |
-| 139 | [Xavi](https://github.com/XFonty) <sub>&#64;XFonty</sub> | **5** | 2 | 0 | 0 | 0 |
-| 140 | [zapherymk](https://github.com/zapherymk) <sub>&#64;zapherymk</sub> | **5** | 2 | 0 | 0 | 0 |
+| 131 | [Sergi Juanati](https://github.com/sjuanati) <sub>&#64;sjuanati</sub> | **5** | 5 | 0 | 0 | 0 |
+| 132 | [Aidan Balasch](https://github.com/AidanBalap) <sub>&#64;AidanBalap</sub> | **5** | 5 | 0 | 0 | 0 |
+| 133 | [Cristian Garcia](https://github.com/cristiancunha-ad) <sub>&#64;cristiancunha-ad</sub> | **5** | 5 | 0 | 0 | 0 |
+| 134 | [Josep M. Pujol](https://github.com/solso) <sub>&#64;solso</sub> | **5** | 4 | 0 | 0 | 0 |
+| 135 | [Allen](https://github.com/unique-cjx) <sub>&#64;unique-cjx</sub> | **5** | 4 | 0 | 0 | 0 |
+| 136 | [Virginia Mara de Almeida](https://github.com/Virginiamichavi) <sub>&#64;Virginiamichavi</sub> | **5** | 4 | 0 | 0 | 0 |
+| 137 | [xeitu](https://github.com/xeitu) <sub>&#64;xeitu</sub> | **5** | 3 | 1 | 0 | 0 |
+| 138 | [Xavi](https://github.com/XFonty) <sub>&#64;XFonty</sub> | **5** | 2 | 0 | 0 | 0 |
+| 139 | [zapherymk](https://github.com/zapherymk) <sub>&#64;zapherymk</sub> | **5** | 2 | 0 | 0 | 0 |
+| 140 | [Hugo Llata Rodriguez](https://github.com/hugollatafotografia-dot) <sub>&#64;hugollatafotografia-dot</sub> | **5** | 1 | 0 | 0 | 0 |
 | 141 | [SPCLOUD HOSTING](https://github.com/SPCL0UD) <sub>&#64;SPCL0UD</sub> | **5** | 0 | 0 | 0 | 4 |
 | 142 | [Neiro](https://github.com/neiromc) <sub>&#64;neiromc</sub> | **4** | 3 | 0 | 0 | 0 |
 | 143 | [Lucas Estevez Bejarano](https://github.com/lae1983) <sub>&#64;lae1983</sub> | **4** | 3 | 0 | 0 | 0 |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;32k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;31k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CM.json">JSON</a>
 
 </div>
 
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/wisdom2608"><img src="https://avatars.githubusercontent.com/u/166314552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisdom2608"><b>Julius</b></a><br><sub>&#64;wisdom2608</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>303</b></td>
 <td align="right">18</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><a href="https://github.com/Idadelveloper"><img src="https://avatars.githubusercontent.com/u/56026636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Idadelveloper"><b>Ida</b></a><br><sub>&#64;Idadelveloper</sub></td>
 <td align="right"><b>71</b></td>
-<td align="right">118</td>
+<td align="right">119</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/NyuydineBill"><img src="https://avatars.githubusercontent.com/u/121938133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NyuydineBill"><b>Nyuydine Bill</b></a><br><sub>&#64;NyuydineBill</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>53</b></td>
 <td align="right">121</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -803,7 +803,7 @@
 | 169 | [Lars Alexander Blumberg](https://github.com/larsblumberg) <sub>&#64;larsblumberg</sub> | **36** | 23 | <sub>Yaounde, Cameroon</sub> |
 | 170 | [ngodi albert](https://github.com/ngodi) <sub>&#64;ngodi</sub> | **36** | 17 | <sub>Douala, Cameroon</sub> |
 | 171 | [Frank kamgang](https://github.com/FrankamDev) <sub>&#64;FrankamDev</sub> | **35** | 176 | <sub>cameroon</sub> |
-| 172 | [Mihndim Julius](https://github.com/Mihndim2020) <sub>&#64;Mihndim2020</sub> | **35** | 141 | <sub>Cameroon</sub> |
+| 172 | [Mihndim Julius](https://github.com/Mihndim2020) <sub>&#64;Mihndim2020</sub> | **35** | 140 | <sub>Cameroon</sub> |
 | 173 | [Descartes Fowo](https://github.com/Descartes310) <sub>&#64;Descartes310</sub> | **35** | 6 | <sub>Douala, Cameroon</sub> |
 | 174 | [Afuh Flynn](https://github.com/afuhflynn) <sub>&#64;afuhflynn</sub> | **34** | 186 | <sub>Yaounde, Cameroon</sub> |
 | 175 | [fanyui harisu](https://github.com/fanyui) <sub>&#64;fanyui</sub> | **34** | 73 | <sub>Buea, Cameroon</sub> |

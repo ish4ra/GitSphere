@@ -239,7 +239,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 3 | 🇲🇽 [Mexico](./mexico.md) | 🟢 100 | 132k | <sub>FavioVazquez/ds-cheatsheets · ★ 16k</sub> |
 | 4 | 🇸🇻 [El Salvador](./el-salvador.md) | 🟢 100 | 92k | <sub>binux/pyspider · ★ 17k</sub> |
 | 5 | 🇹🇹 [Trinidad &amp; Tobago](./trinidad-tobago.md) | 🟡 100 | 64k | <sub>labstack/echo · ★ 33k</sub> |
-| 6 | 🇵🇷 [Puerto Rico](./puerto-rico.md) | 🟡 100 | 49k | <sub>EsotericSoftware/kryo · ★ 6.6k</sub> |
+| 6 | 🇵🇷 [Puerto Rico](./puerto-rico.md) | 🟡 100 | 50k | <sub>EsotericSoftware/kryo · ★ 6.6k</sub> |
 | 7 | 🇨🇷 [Costa Rica](./costa-rica.md) | 🟢 100 | 22k | <sub>glittercowboy/taches-cc-resources · ★ 2.0k</sub> |
 | 8 | 🇯🇲 [Jamaica](./jamaica.md) | 🟡 100 | 21k | <sub>HotCakeX/Harden-Windows-Security · ★ 4.9k</sub> |
 | 9 | 🇩🇴 [Dominican Republic](./dominican-republic.md) | 🟢 100 | 20k | <sub>KevRojo/Dulus · ★ 2.4k</sub> |

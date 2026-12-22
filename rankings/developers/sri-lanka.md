@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 818</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/MoviniGayaraa"><img src="https://avatars.githubusercontent.com/u/125722056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoviniGayaraa"><b>Movini Gayara</b></a><br><sub>&#64;MoviniGayaraa</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>333</b></td>
 <td align="right">27</td>
 <td><sub>Galle,Sri Lanka</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/machinelearningzuu"><img src="https://avatars.githubusercontent.com/u/41842488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/machinelearningzuu"><b>Isuru Alagiyawanna</b></a><br><sub>&#64;machinelearningzuu</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">239</td>
 <td><sub>colombo, srilanka</sub></td>
 </tr>
@@ -1131,7 +1131,7 @@
 | 489 | [Sashmitha Ravindu](https://github.com/Sashmitha-Ravindu) <sub>&#64;Sashmitha-Ravindu</sub> | **62** | 22 | <sub>Colombo, Sri Lanka</sub> |
 | 490 | [Yashith Chanuka](https://github.com/YashithChanuka) <sub>&#64;YashithChanuka</sub> | **62** | 17 | <sub>Ambalangoda, Sri Lanka</sub> |
 | 491 | [Chamindu Denuwan](https://github.com/ImDenuwan) <sub>&#64;ImDenuwan</sub> | **62** | 7 | <sub>Rathnapura , Sri Lanka</sub> |
-| 492 | [Gimna Katugampala](https://github.com/gimnakatugampala) <sub>&#64;gimnakatugampala</sub> | **61** | 262 | <sub>Sri Lanka</sub> |
+| 492 | [Gimna Katugampala](https://github.com/gimnakatugampala) <sub>&#64;gimnakatugampala</sub> | **61** | 263 | <sub>Sri Lanka</sub> |
 | 493 | [Piumal Rathnayake](https://github.com/Piumal1999) <sub>&#64;Piumal1999</sub> | **61** | 120 | <sub>Sri Lanka</sub> |
 | 494 | [Maryam Ziyad](https://github.com/MaryamZi) <sub>&#64;MaryamZi</sub> | **61** | 118 | <sub>Colombo, Sri Lanka</sub> |
 | 495 | [Samitha Wijesekara](https://github.com/samithawijesekara) <sub>&#64;samithawijesekara</sub> | **61** | 52 | <sub>Colombo, Sri Lanka</sub> |

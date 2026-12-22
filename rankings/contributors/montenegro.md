@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>554</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;139k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>554</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;139k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
 
 </div>
 
@@ -485,6 +485,15 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/RajanDz"><img src="https://avatars.githubusercontent.com/u/147753978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RajanDz"><b>Rajan Dzaferadzovic</b></a><br><sub>&#64;RajanDz · 2 followers</sub></td>
+<td align="right"><b>497</b></td>
+<td align="right">401</td>
+<td align="right">80</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/batuhanyardimci"><img src="https://avatars.githubusercontent.com/u/61819067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batuhanyardimci"><b>Batuhan</b></a><br><sub>&#64;batuhanyardimci · 31 followers</sub></td>
 <td align="right"><b>486</b></td>
 <td align="right">312</td>
@@ -493,22 +502,13 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/koshak01"><img src="https://avatars.githubusercontent.com/u/3466259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koshak01"><b>Koshak01</b></a><br><sub>&#64;koshak01 · 6 followers</sub></td>
 <td align="right"><b>466</b></td>
 <td align="right">442</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">11</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/RajanDz"><img src="https://avatars.githubusercontent.com/u/147753978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RajanDz"><b>Rajan Dzaferadzovic</b></a><br><sub>&#64;RajanDz · 2 followers</sub></td>
-<td align="right"><b>454</b></td>
-<td align="right">375</td>
-<td align="right">63</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -575,15 +575,6 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/ipoluianov"><img src="https://avatars.githubusercontent.com/u/5181684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ipoluianov"><b>Ivan Poluianov</b></a><br><sub>&#64;ipoluianov · 1 followers</sub></td>
-<td align="right"><b>385</b></td>
-<td align="right">369</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/ivcp"><img src="https://avatars.githubusercontent.com/u/38633663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivcp"><b>Ivan Perovic</b></a><br><sub>&#64;ivcp · 3 followers</sub></td>
 <td align="right"><b>381</b></td>
 <td align="right">296</td>
@@ -592,7 +583,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/vdombr"><img src="https://avatars.githubusercontent.com/u/22887189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vdombr"><b>Vladimir Dombrovskiy</b></a><br><sub>&#64;vdombr · 0 followers</sub></td>
 <td align="right"><b>372</b></td>
 <td align="right">303</td>
@@ -601,7 +592,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/forestjava"><img src="https://avatars.githubusercontent.com/u/4508850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forestjava"><b>Nikita Biziaev</b></a><br><sub>&#64;forestjava · 5 followers</sub></td>
 <td align="right"><b>366</b></td>
 <td align="right">312</td>
@@ -610,11 +601,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/anunnaki7"><img src="https://avatars.githubusercontent.com/u/257572817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anunnaki7"><b>Nikola</b></a><br><sub>&#64;anunnaki7 · 4 followers</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">349</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/ipoluianov"><img src="https://avatars.githubusercontent.com/u/5181684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ipoluianov"><b>Ivan Poluianov</b></a><br><sub>&#64;ipoluianov · 1 followers</sub></td>
+<td align="right"><b>345</b></td>
+<td align="right">329</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1467,7 +1467,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 947 of 1,351 discovered developers (404 awaiting measurement).
+- **Measured:** 949 of 1,351 discovered developers (402 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

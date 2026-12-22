@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 520</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 521</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -633,44 +633,44 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/agmm"><img src="https://avatars.githubusercontent.com/u/5076526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agmm"><b>Arnaldo Gabriel</b></a><br><sub>&#64;agmm</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">106</td>
-<td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/omaromp2"><img src="https://avatars.githubusercontent.com/u/3978597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/omaromp2"><b>Omar Ponce</b></a><br><sub>&#64;omaromp2</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">44</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/BraianPerez97"><img src="https://avatars.githubusercontent.com/u/124713168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BraianPerez97"><b>Braian Perez</b></a><br><sub>&#64;BraianPerez97</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">42</td>
 <td><sub>San Juan, Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/marcmaceira"><img src="https://avatars.githubusercontent.com/u/22581906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcmaceira"><b>Marc Maceira</b></a><br><sub>&#64;marcmaceira</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">30</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/MelodyHSong"><img src="https://avatars.githubusercontent.com/u/55931729?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MelodyHSong"><b>𖤐 Melody H. Song 𖤐</b></a><br><sub>&#64;MelodyHSong</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">17</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/josequinonesborrero"><img src="https://avatars.githubusercontent.com/u/4913274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josequinonesborrero"><b>JQ</b></a><br><sub>&#64;josequinonesborrero</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
+<td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/agmm"><img src="https://avatars.githubusercontent.com/u/5076526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agmm"><b>Arnaldo Gabriel</b></a><br><sub>&#64;agmm</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">106</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
@@ -1552,7 +1552,7 @@
 | 894 | [Roy F Guzmán](https://github.com/rfgr87) <sub>&#64;rfgr87</sub> | **1** | 471 | <sub>San Juan, Puerto Rico</sub> |
 | 895 | [LaYeqa](https://github.com/LaYeqa) <sub>&#64;LaYeqa</sub> | **1** | 247 | <sub>Bayamón, Puerto Rico</sub> |
 | 896 | [Arnaldo](https://github.com/arnaldoroman) <sub>&#64;arnaldoroman</sub> | **1** | 142 | <sub>San Juan, Puerto Rico</sub> |
-| 897 | [Jose Ortiz](https://github.com/jaot92) <sub>&#64;jaot92</sub> | **1** | 120 | <sub>Puerto Rico</sub> |
+| 897 | [Jose Ortiz](https://github.com/jaot92) <sub>&#64;jaot92</sub> | **1** | 122 | <sub>Puerto Rico</sub> |
 | 898 | [Alex Ortiz](https://github.com/AlexOrtiz5) <sub>&#64;AlexOrtiz5</sub> | **1** | 62 | <sub>Gurabo, Puerto Rico</sub> |
 | 899 | [Edwin A. Santiago Rodriguez](https://github.com/EdwinSanti) <sub>&#64;EdwinSanti</sub> | **1** | 52 | <sub>Puerto Rico</sub> |
 | 900 | [Robert Joseph Hagan](https://github.com/RobertHagan) <sub>&#64;RobertHagan</sub> | **1** | 49 | <sub>116 Calle Q, Ramey Base, Aguadi…</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,739 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 61 of 84 in round 1.
+- **Location discovery:** term 64 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

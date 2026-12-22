@@ -304,52 +304,52 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/EZabala1664"><img src="https://avatars.githubusercontent.com/u/213549106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EZabala1664"><b>Elias Zabala</b></a><br><sub>&#64;EZabala1664</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>Republica Dominica</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/Nadura"><img src="https://avatars.githubusercontent.com/u/17605081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nadura"><b>Nadura</b></a><br><sub>&#64;Nadura</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/ntoussaintdev"><img src="https://avatars.githubusercontent.com/u/49279507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntoussaintdev"><b>ntoussaintdev</b></a><br><sub>&#64;ntoussaintdev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Commonwealth of Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Seityl"><img src="https://avatars.githubusercontent.com/u/153787001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Seityl"><b>Jeriel Francis</b></a><br><sub>&#64;Seityl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Roseau, Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/ArSaRay"><img src="https://avatars.githubusercontent.com/u/51098251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArSaRay"><b>Reachel Andrew</b></a><br><sub>&#64;ArSaRay</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/Cypher-ProjetX"><img src="https://avatars.githubusercontent.com/u/85881683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cypher-ProjetX"><b>Cypher</b></a><br><sub>&#64;Cypher-ProjetX</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Dominique, Saint patrick</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/DeanKayodeVidal"><img src="https://avatars.githubusercontent.com/u/105881652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeanKayodeVidal"><b>Dean Kayode Vidal</b></a><br><sub>&#64;DeanKayodeVidal</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Salisbury, Dominica</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><a href="https://github.com/EZabala1664"><img src="https://avatars.githubusercontent.com/u/213549106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EZabala1664"><b>Elias Zabala</b></a><br><sub>&#64;EZabala1664</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">2</td>
-<td><sub>Republica Dominica</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>

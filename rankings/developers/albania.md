@@ -626,31 +626,31 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><a href="https://github.com/ergishasani"><img src="https://avatars.githubusercontent.com/u/93652055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ergishasani"><b>Ergis</b></a><br><sub>&#64;ergishasani</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">58</td>
+<td><sub>Tirane, Albania</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><a href="https://github.com/kristiprogri"><img src="https://avatars.githubusercontent.com/u/22702783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kristiprogri"><b>Kristi Progri</b></a><br><sub>&#64;kristiprogri</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">6</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/redjonzaci"><img src="https://avatars.githubusercontent.com/u/73707194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redjonzaci"><b>Redjon Zaci</b></a><br><sub>&#64;redjonzaci</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">2</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/yesiamrocks"><img src="https://avatars.githubusercontent.com/u/7456109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesiamrocks"><b>Pavel</b></a><br><sub>&#64;yesiamrocks</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">0</td>
 <td><sub>Planet</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/ergishasani"><img src="https://avatars.githubusercontent.com/u/93652055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ergishasani"><b>Ergis</b></a><br><sub>&#64;ergishasani</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">58</td>
-<td><sub>Tirane, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>

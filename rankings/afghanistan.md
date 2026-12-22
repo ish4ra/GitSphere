@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 766</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 769</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/olcng"><b>openlibrecommunity/olcng</b></a><br><sub>olcng - fast, simple VPN</sub></td>
-<td align="right"><b>419</b></td>
-<td align="right">22</td>
+<td align="right"><b>418</b></td>
+<td align="right">21</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Rust | 2 | ▌ | 675 | #5 <a href="https://github.com/AryanpurTech/BlueEngine">AryanpurTech/BlueEngine</a> |
 | HTML | 2 | ▌ | 167 | #31 <a href="https://github.com/shayanheidari01/rubika">shayanheidari01/rubika</a> |
 | C# | 2 | ▌ | 66 | #94 <a href="https://github.com/Nasratullah-Shafiq/Calculator">Nasratullah-Shafiq/Calculator</a> |
-| Kotlin | 1 | ▎ | 419 | #7 <a href="https://github.com/openlibrecommunity/olcng">openlibrecommunity/olcng</a> |
+| Kotlin | 1 | ▎ | 418 | #7 <a href="https://github.com/openlibrecommunity/olcng">openlibrecommunity/olcng</a> |
 | SQL | 1 | ▎ | 114 | #36 <a href="https://github.com/ssahibsingh/Social-Media-Database-Project">ssahibsingh/Social-Media-Database-Proje…</a> |
 | Cuda | 1 | ▎ | 86 | #41 <a href="https://github.com/Ph0rk0z/SageAttention2">Ph0rk0z/SageAttention2</a> |
 | Shell | 1 | ▎ | 50 | #61 <a href="https://github.com/jnorthrup/conductor2">jnorthrup/conductor2</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 818</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/wdevon99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wdevon99/Next-js-starter"><b>wdevon99/Next-js-starter</b></a><br><sub>Full-stack starter template 2024</sub></td>
-<td align="right"><b>416</b></td>
+<td align="right"><b>415</b></td>
 <td align="right">124</td>
 <td>TypeScript</td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/Lakshan-Madushanka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lakshan-Madushanka/laravel-comments"><b>Lakshan-Madushanka/laravel-comments</b></a><br><sub>Integrate seamless commenting functionality into your Laravel project</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">22</td>
 <td>PHP</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 27 | ████████ | 23k | #2 <a href="https://github.com/InukaAsith/TwinDesk">InukaAsith/TwinDesk</a> |
 | Python | 14 | ████▏ | 8.3k | #12 <a href="https://github.com/mmz-001/knowledge_gpt">mmz-001/knowledge&#95;gpt</a> |
-| TypeScript | 8 | ██▍ | 7.4k | #7 <a href="https://github.com/Worklenz/worklenz">Worklenz/worklenz</a> |
+| TypeScript | 8 | ██▍ | 7.3k | #7 <a href="https://github.com/Worklenz/worklenz">Worklenz/worklenz</a> |
 | No language detected | 8 | ██▍ | 6.6k | #6 <a href="https://github.com/chanakaudaya/solution-architecture-patterns">chanakaudaya/solution-architecture-patt…</a> |
 | C# | 6 | █▊ | 2.0k | #38 <a href="https://github.com/theRealUnd3rdog/Godot_Noshot_Controller">theRealUnd3rdog/Godot&#95;Noshot&#95;Controller</a> |
 | Shell | 4 | █▏ | 6.5k | #3 <a href="https://github.com/lakinduakash/linux-wifi-hotspot">lakinduakash/linux-wifi-hotspot</a> |

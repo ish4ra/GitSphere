@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 826</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/AbhishekBarali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbhishekBarali/SpeakoFlow"><b>AbhishekBarali/SpeakoFlow</b></a><br><sub>Free, open-source offline voice dictation for Windows, macOS, and Linux. A Wispr Flow alternative with an AI assistant…</sub></td>
-<td align="right"><b>425</b></td>
+<td align="right"><b>428</b></td>
 <td align="right">48</td>
 <td>Rust</td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/paurakhsharma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paurakhsharma/python-microservice-fastapi"><b>paurakhsharma/python-microservice-fastapi</b></a><br><sub>Learn to build your own microservice using Python and FastAPI</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">142</td>
 <td>Python</td>
 </tr>
@@ -735,7 +735,7 @@
 | Python | 18 | ████████ | 15k | #2 <a href="https://github.com/casualsnek/waydroid_script">casualsnek/waydroid&#95;script</a> |
 | JavaScript | 15 | ██████▋ | 5.1k | #8 <a href="https://github.com/Subash/Prepros">Subash/Prepros</a> |
 | Dart | 14 | ██████▎ | 12k | #1 <a href="https://github.com/lohanidamodar/flutter_ui_challenges">lohanidamodar/flutter&#95;ui&#95;challenges</a> |
-| Rust | 11 | ████▉ | 2.5k | #33 <a href="https://github.com/AbhishekBarali/SpeakoFlow">AbhishekBarali/SpeakoFlow</a> |
+| Rust | 11 | ████▉ | 2.6k | #33 <a href="https://github.com/AbhishekBarali/SpeakoFlow">AbhishekBarali/SpeakoFlow</a> |
 | No language detected | 10 | ████▌ | 4.9k | #10 <a href="https://github.com/bishwaghimire/ai-learning-roadmaps">bishwaghimire/ai-learning-roadmaps</a> |
 | TypeScript | 8 | ███▌ | 7.8k | #4 <a href="https://github.com/codse/animata">codse/animata</a> |
 | Kotlin | 4 | █▊ | 3.9k | #7 <a href="https://github.com/prajwalch/TorrentSearch">prajwalch/TorrentSearch</a> |

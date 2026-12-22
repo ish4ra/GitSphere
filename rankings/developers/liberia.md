@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mdsomah"><img src="https://avatars.githubusercontent.com/u/104660325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdsomah"><b>Mesheal D. Somah Sr.</b></a><br><sub>&#64;mdsomah</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">6</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
@@ -908,12 +908,12 @@
 | 266 | [Alieu Bockarie](https://github.com/chem-ion) <sub>&#64;chem-ion</sub> | **0** | 10 | <sub>Monrovia</sub> |
 | 267 | [Chester441](https://github.com/Chester441) <sub>&#64;Chester441</sub> | **0** | 10 | <sub>Monrovia, Liberia</sub> |
 | 268 | [Abraham Bedell](https://github.com/E-ditital1000) <sub>&#64;E-ditital1000</sub> | **0** | 10 | <sub>Monrovia, Liberia</sub> |
-| 269 | [Mohammed Kromah](https://github.com/Eyalhamork) <sub>&#64;Eyalhamork</sub> | **0** | 10 | <sub>Monrovia</sub> |
-| 270 | [Isacc S. Sayeh](https://github.com/ISACC-XTR) <sub>&#64;ISACC-XTR</sub> | **0** | 10 | <sub>ELWA, Liberia</sub> |
-| 271 | [Dominic K. Bonney](https://github.com/kwekubonney) <sub>&#64;kwekubonney</sub> | **0** | 10 | <sub>Liberia</sub> |
-| 272 | [Joseph Smith](https://github.com/Teddyrid123) <sub>&#64;Teddyrid123</sub> | **0** | 10 | <sub>Monrovia, Liberia</sub> |
-| 273 | [Cornelius Brown](https://github.com/corneliusyobillebrowne1-creator) <sub>&#64;corneliusyobillebrowne1-creator</sub> | **0** | 9 | <sub>Monrovia Liberia</sub> |
-| 274 | [Eric C Cubbina](https://github.com/ecubbina) <sub>&#64;ecubbina</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
+| 269 | [Isacc S. Sayeh](https://github.com/ISACC-XTR) <sub>&#64;ISACC-XTR</sub> | **0** | 10 | <sub>ELWA, Liberia</sub> |
+| 270 | [Dominic K. Bonney](https://github.com/kwekubonney) <sub>&#64;kwekubonney</sub> | **0** | 10 | <sub>Liberia</sub> |
+| 271 | [Joseph Smith](https://github.com/Teddyrid123) <sub>&#64;Teddyrid123</sub> | **0** | 10 | <sub>Monrovia, Liberia</sub> |
+| 272 | [Cornelius Brown](https://github.com/corneliusyobillebrowne1-creator) <sub>&#64;corneliusyobillebrowne1-creator</sub> | **0** | 9 | <sub>Monrovia Liberia</sub> |
+| 273 | [Eric C Cubbina](https://github.com/ecubbina) <sub>&#64;ecubbina</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
+| 274 | [Mohammed Kromah](https://github.com/Eyalhamork) <sub>&#64;Eyalhamork</sub> | **0** | 9 | <sub>Monrovia</sub> |
 | 275 | [Gabriel Dakinah Vincent](https://github.com/Gabriel-Dakinah-Vincent) <sub>&#64;Gabriel-Dakinah-Vincent</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
 | 276 | [H U I X - 2 0 9 9](https://github.com/HUIX-2099) <sub>&#64;HUIX-2099</sub> | **0** | 9 | <sub>Monrovia, Liberia</sub> |
 | 277 | [Julius G Doe Jr](https://github.com/Julius-7890) <sub>&#64;Julius-7890</sub> | **0** | 9 | <sub>GSA Rockhill Community, Paynesv…</sub> |

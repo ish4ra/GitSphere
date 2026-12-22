@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 532</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/yazanbaker94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazanbaker94/AntiGravity-AutoAccept"><b>yazanbaker94/AntiGravity-AutoAccept</b></a><br><sub>AntiGravity AutoAccept that actually works and safe</sub></td>
-<td align="right"><b>406</b></td>
+<td align="right"><b>405</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>

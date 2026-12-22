@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 959</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1186,15 +1186,15 @@
 | 536 | [Martin Simecek](https://github.com/msimecek) <sub>&#64;msimecek</sub> | **70** | 55 | <sub>Czech Republic</sub> |
 | 537 | [Jakub Kontra](https://github.com/JakubKontra) <sub>&#64;JakubKontra</sub> | **70** | 37 | <sub>Czech Republic</sub> |
 | 538 | [Michal Doubek](https://github.com/coofcookie) <sub>&#64;coofcookie</sub> | **70** | 2 | <sub>Czech Republic</sub> |
-| 539 | [Jan Sedivy](https://github.com/jansedivy) <sub>&#64;jansedivy</sub> | **70** | 0 | <sub>Prague</sub> |
-| 540 | [Prokop Simek](https://github.com/prokopsimek) <sub>&#64;prokopsimek</sub> | **70** | 0 | <sub>Prague</sub> |
-| 541 | [Tom Coufal](https://github.com/tumido) <sub>&#64;tumido</sub> | **69** | 206 | <sub>Czech Republic</sub> |
-| 542 | [Andrew Kvapil](https://github.com/viluon) <sub>&#64;viluon</sub> | **69** | 121 | <sub>Czech Republic</sub> |
-| 543 | [Jan Martiska](https://github.com/jmartisk) <sub>&#64;jmartisk</sub> | **69** | 118 | <sub>Brno, Czech Republic</sub> |
-| 544 | [Petr Pivoňka](https://github.com/BigBang1112) <sub>&#64;BigBang1112</sub> | **69** | 74 | <sub>Jihočeský kraj, Czech Republic</sub> |
-| 545 | [Daniel Bulant](https://github.com/danbulant) <sub>&#64;danbulant</sub> | **69** | 72 | <sub>Czech Republic</sub> |
-| 546 | [Henrich Lauko](https://github.com/xlauko) <sub>&#64;xlauko</sub> | **69** | 51 | <sub>Brno, Czech Republic</sub> |
-| 547 | [Vojtěch Jungmann](https://github.com/EETagent) <sub>&#64;EETagent</sub> | **69** | 36 | <sub>Czech Republic</sub> |
+| 539 | [Prokop Simek](https://github.com/prokopsimek) <sub>&#64;prokopsimek</sub> | **70** | 0 | <sub>Prague</sub> |
+| 540 | [Tom Coufal](https://github.com/tumido) <sub>&#64;tumido</sub> | **69** | 206 | <sub>Czech Republic</sub> |
+| 541 | [Andrew Kvapil](https://github.com/viluon) <sub>&#64;viluon</sub> | **69** | 121 | <sub>Czech Republic</sub> |
+| 542 | [Jan Martiska](https://github.com/jmartisk) <sub>&#64;jmartisk</sub> | **69** | 118 | <sub>Brno, Czech Republic</sub> |
+| 543 | [Petr Pivoňka](https://github.com/BigBang1112) <sub>&#64;BigBang1112</sub> | **69** | 74 | <sub>Jihočeský kraj, Czech Republic</sub> |
+| 544 | [Daniel Bulant](https://github.com/danbulant) <sub>&#64;danbulant</sub> | **69** | 72 | <sub>Czech Republic</sub> |
+| 545 | [Henrich Lauko](https://github.com/xlauko) <sub>&#64;xlauko</sub> | **69** | 51 | <sub>Brno, Czech Republic</sub> |
+| 546 | [Vojtěch Jungmann](https://github.com/EETagent) <sub>&#64;EETagent</sub> | **69** | 36 | <sub>Czech Republic</sub> |
+| 547 | [Jan Sedivy](https://github.com/jansedivy) <sub>&#64;jansedivy</sub> | **69** | 0 | <sub>Prague</sub> |
 | 548 | [Matěj Týč](https://github.com/matejak) <sub>&#64;matejak</sub> | **69** | 0 | <sub>Brno</sub> |
 | 549 | [Miroslav Suchý](https://github.com/xsuchy) <sub>&#64;xsuchy</sub> | **68** | 180 | <sub>Brno</sub> |
 | 550 | [Pavel Zbytovský](https://github.com/zbycz) <sub>&#64;zbycz</sub> | **68** | 127 | <sub>Prague, CZ</sub> |

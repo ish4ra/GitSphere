@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 688</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/klimeryk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klimeryk/recalendar.js"><b>klimeryk/recalendar.js</b></a><br><sub>ReCalendar - create your personalized calendar PDF for ReMarkable tablets</sub></td>
+<td align="right"><b>427</b></td>
+<td align="right">107</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/Mr-Bossman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mr-Bossman/pi-pico2-linux"><b>Mr-Bossman/pi-pico2-linux</b></a><br><sub>RISC-V linux on the raspberry pi pico 2</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">42</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/klimeryk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klimeryk/recalendar.js"><b>klimeryk/recalendar.js</b></a><br><sub>ReCalendar - create your personalized calendar PDF for ReMarkable tablets</sub></td>
-<td align="right"><b>426</b></td>
-<td align="right">107</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -728,23 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>26 languages</b> — led by JavaScript (17 repositories)</summary>
+<summary><b>26 languages</b> — led by TypeScript (16 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 17 | ████████ | 8.6k | #12 <a href="https://github.com/einaregilsson/Redirector">einaregilsson/Redirector</a> |
-| TypeScript | 15 | ███████ | 11k | #9 <a href="https://github.com/jeremybarbet/react-native-modalize">jeremybarbet/react-native-modalize</a> |
-| Python | 11 | █████▏ | 82k | #1 <a href="https://github.com/asgeirtj/system_prompts_leaks">asgeirtj/system&#95;prompts&#95;leaks</a> |
-| Go | 7 | ███▎ | 9.9k | #4 <a href="https://github.com/unidoc/unioffice">unidoc/unioffice</a> |
-| Objective-C | 5 | ██▍ | 15k | #2 <a href="https://github.com/sveinbjornt/Sloth">sveinbjornt/Sloth</a> |
-| Swift | 4 | █▉ | 2.7k | #15 <a href="https://github.com/mecid/SwiftUICharts">mecid/SwiftUICharts</a> |
-| PHP | 4 | █▉ | 2.6k | #17 <a href="https://github.com/driftingly/rector-laravel">driftingly/rector-laravel</a> |
-| Ruby | 4 | █▉ | 1.6k | #32 <a href="https://github.com/ueno-llc/react-native-starter">ueno-llc/react-native-starter</a> |
-| C++ | 4 | █▉ | 1.5k | #33 <a href="https://github.com/SuprDewd/CompetitiveProgramming">SuprDewd/CompetitiveProgramming</a> |
-| Rust | 4 | █▉ | 1.1k | #53 <a href="https://github.com/adriana-rivera/orchestral-tools-sineplayer">adriana-rivera/orchestral-tools-sinepla…</a> |
-| Clojure | 3 | █▍ | 8.2k | #3 <a href="https://github.com/technomancy/leiningen">technomancy/leiningen</a> |
-| No language detected | 3 | █▍ | 3.5k | #10 <a href="https://github.com/technomancy/emacs-starter-kit">technomancy/emacs-starter-kit</a> |
-| HTML | 3 | █▍ | 1.4k | #31 <a href="https://github.com/jh3y/driveway">jh3y/driveway</a> |
+| TypeScript | 16 | ████████ | 12k | #9 <a href="https://github.com/jeremybarbet/react-native-modalize">jeremybarbet/react-native-modalize</a> |
+| JavaScript | 16 | ████████ | 8.2k | #12 <a href="https://github.com/einaregilsson/Redirector">einaregilsson/Redirector</a> |
+| Python | 11 | █████▌ | 82k | #1 <a href="https://github.com/asgeirtj/system_prompts_leaks">asgeirtj/system&#95;prompts&#95;leaks</a> |
+| Go | 7 | ███▌ | 9.9k | #4 <a href="https://github.com/unidoc/unioffice">unidoc/unioffice</a> |
+| Objective-C | 5 | ██▌ | 15k | #2 <a href="https://github.com/sveinbjornt/Sloth">sveinbjornt/Sloth</a> |
+| Swift | 4 | ██ | 2.7k | #15 <a href="https://github.com/mecid/SwiftUICharts">mecid/SwiftUICharts</a> |
+| PHP | 4 | ██ | 2.6k | #17 <a href="https://github.com/driftingly/rector-laravel">driftingly/rector-laravel</a> |
+| Ruby | 4 | ██ | 1.6k | #32 <a href="https://github.com/ueno-llc/react-native-starter">ueno-llc/react-native-starter</a> |
+| C++ | 4 | ██ | 1.5k | #33 <a href="https://github.com/SuprDewd/CompetitiveProgramming">SuprDewd/CompetitiveProgramming</a> |
+| Rust | 4 | ██ | 1.1k | #53 <a href="https://github.com/adriana-rivera/orchestral-tools-sineplayer">adriana-rivera/orchestral-tools-sinepla…</a> |
+| Clojure | 3 | █▌ | 8.2k | #3 <a href="https://github.com/technomancy/leiningen">technomancy/leiningen</a> |
+| No language detected | 3 | █▌ | 3.5k | #10 <a href="https://github.com/technomancy/emacs-starter-kit">technomancy/emacs-starter-kit</a> |
+| HTML | 3 | █▌ | 1.4k | #31 <a href="https://github.com/jh3y/driveway">jh3y/driveway</a> |
 | Kotlin | 2 | █ | 4.3k | #5 <a href="https://github.com/EhViewer-NekoInverter/EhViewer">EhViewer-NekoInverter/EhViewer</a> |
 | C | 2 | █ | 2.9k | #11 <a href="https://github.com/HermannBjorgvin/Clawdmeter">HermannBjorgvin/Clawdmeter</a> |
 | Java | 2 | █ | 424 | #80 <a href="https://github.com/penguin-statistics/backend">penguin-statistics/backend</a> |

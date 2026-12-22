@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../french-guiana.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/french-guiana.md">👥<br><sub>Developers</sub><br><sub>🟢 81</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 32</sub> |
+| <a href="../french-guiana.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/french-guiana.md">👥<br><sub>Developers</sub><br><sub>🟢 80</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 31</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>32</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>31</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GF.json">JSON</a>
 
 </div>
 
@@ -206,15 +206,6 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/haylie28575"><img src="https://avatars.githubusercontent.com/u/26137296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haylie28575"><b>Haylie Halvorson</b></a><br><sub>&#64;haylie28575 · 0 followers</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/drainerw"><img src="https://avatars.githubusercontent.com/u/177652983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drainerw"><b>drainerw</b></a><br><sub>&#64;drainerw · 1 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
@@ -223,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/andrenajp"><img src="https://avatars.githubusercontent.com/u/11986191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrenajp"><b>andrena solution</b></a><br><sub>&#64;andrenajp · 4 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
@@ -232,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/finnpiatscheck"><img src="https://avatars.githubusercontent.com/u/6617528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/finnpiatscheck"><b>Finn Piatscheck</b></a><br><sub>&#64;finnpiatscheck · 5 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
@@ -241,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/mbwq"><img src="https://avatars.githubusercontent.com/u/126906163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbwq"><b>josaphat.mauricio</b></a><br><sub>&#64;mbwq · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
@@ -250,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/alixdet"><img src="https://avatars.githubusercontent.com/u/59036834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alixdet"><b>Alix</b></a><br><sub>&#64;alixdet · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -259,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><a href="https://github.com/sminder973"><img src="https://avatars.githubusercontent.com/u/75027460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sminder973"><b>Stéphanie MINDER</b></a><br><sub>&#64;sminder973 · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -268,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/vigilance973-art"><img src="https://avatars.githubusercontent.com/u/256663146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vigilance973-art"><b>Approuague</b></a><br><sub>&#64;vigilance973-art · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -277,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/Equim-chan"><img src="https://avatars.githubusercontent.com/u/17795845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Equim-chan"><b>Equim</b></a><br><sub>&#64;Equim-chan · 449 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -286,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/ymlambert"><img src="https://avatars.githubusercontent.com/u/36121952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ymlambert"><b>Yann Lambert</b></a><br><sub>&#64;ymlambert · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
@@ -295,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Ludoc0de"><img src="https://avatars.githubusercontent.com/u/46927766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ludoc0de"><b>Ludocode</b></a><br><sub>&#64;Ludoc0de · 2 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -304,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/aesdra83"><img src="https://avatars.githubusercontent.com/u/296563447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aesdra83"><b>Esdra ALEXIS</b></a><br><sub>&#64;aesdra83 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -328,10 +319,10 @@
 | 4 | [Enzo ATTICOT](https://github.com/Nzox973) <sub>&#64;Nzox973</sub> | **16** | #8 |
 | 5 | [Atlas-00](https://github.com/Atlas-00) <sub>&#64;Atlas-00</sub> | **9** | #6 |
 | 6 | [Carlteck](https://github.com/carlteck) <sub>&#64;carlteck</sub> | **6** | #7 |
-| 7 | [drainerw](https://github.com/drainerw) <sub>&#64;drainerw</sub> | **3** | #22 |
+| 7 | [drainerw](https://github.com/drainerw) <sub>&#64;drainerw</sub> | **3** | #21 |
 | 8 | [Dawn Alexander](https://github.com/highotutorn) <sub>&#64;highotutorn</sub> | **2** | #2 |
 | 9 | [Pierre Lacombe](https://github.com/portonaute) <sub>&#64;portonaute</sub> | **2** | #12 |
-| 10 | [Alix](https://github.com/alixdet) <sub>&#64;alixdet</sub> | **2** | #26 |
+| 10 | [Alix](https://github.com/alixdet) <sub>&#64;alixdet</sub> | **2** | #25 |
 
 </details>
 
@@ -361,7 +352,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 81 of 81 discovered developers (0 awaiting measurement).
+- **Measured:** 80 of 80 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 14 Dec 2026.

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;R &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;5.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;R &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KN.json">JSON</a>
 
 </div>
 
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/RaoFoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaoFoundation/subtensor"><b>RaoFoundation/subtensor</b></a><br><sub>Bittensor</sub></td>
 <td align="right"><b>417</b></td>
-<td align="right">367</td>
+<td align="right">369</td>
 <td>Rust</td>
 </tr>
 <tr>

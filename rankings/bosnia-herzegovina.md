@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 603</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 604</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/vladimir-cicovic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladimir-cicovic/wifi_pass"><b>vladimir-cicovic/wifi&#95;pass</b></a><br><sub>Collection of passwords from torrents/dumps/others - uniq, sorted, removed length bellow 8 for wifi cracking</sub></td>
-<td align="right"><b>425</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">57</td>
 <td>Shell</td>
 </tr>

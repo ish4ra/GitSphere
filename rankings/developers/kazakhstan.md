@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 739</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1003,7 +1003,7 @@
 | 361 | [Maxim Brashenko](https://github.com/j2h4u) <sub>&#64;j2h4u</sub> | **25** | 53 | <sub>Almaty, Kazakhstan</sub> |
 | 362 | [Rauf Yagfarov](https://github.com/RocketFlash) <sub>&#64;RocketFlash</sub> | **25** | 41 | <sub>Astana</sub> |
 | 363 | [Vladimir Glushkov](https://github.com/TrueFinch) <sub>&#64;TrueFinch</sub> | **25** | 36 | <sub>Kazakhstan, Almaty</sub> |
-| 364 | [ddaurren](https://github.com/SuWh1) <sub>&#64;SuWh1</sub> | **25** | 32 | <sub>Astana, Kazakhstan</sub> |
+| 364 | [ddaurren](https://github.com/SuWh1) <sub>&#64;SuWh1</sub> | **25** | 35 | <sub>Astana, Kazakhstan</sub> |
 | 365 | [Elzhan](https://github.com/zelzhan) <sub>&#64;zelzhan</sub> | **25** | 31 | <sub>Astana, Kazakhstan</sub> |
 | 366 | [Rustem Temirgali](https://github.com/rustem24liu) <sub>&#64;rustem24liu</sub> | **25** | 25 | <sub>Kazakhstan</sub> |
 | 367 | [Artem Anashev](https://github.com/MadMed677) <sub>&#64;MadMed677</sub> | **25** | 22 | <sub>Almaty, Kazakhstan</sub> |

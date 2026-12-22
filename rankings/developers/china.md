@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 736</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 730</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -738,7 +738,7 @@
 | 104 | [柴树杉](https://github.com/chai2010) <sub>&#64;chai2010</sub> | **4,962** | 337 | <sub>中国</sub> |
 | 105 | [wepon](https://github.com/wepe) <sub>&#64;wepe</sub> | **4,934** | 28 | <sub>China Hangzhou</sub> |
 | 106 | [BaiFu](https://github.com/666ghj) <sub>&#64;666ghj</sub> | **4,933** | 10 | <sub>Shanghai, China</sub> |
-| 107 | [lvy010](https://github.com/lvy010) <sub>&#64;lvy010</sub> | **4,925** | 493 | <sub>Beijing</sub> |
+| 107 | [lvy010](https://github.com/lvy010) <sub>&#64;lvy010</sub> | **4,924** | 494 | <sub>Beijing</sub> |
 | 108 | [TZ &#124; 天猪](https://github.com/atian25) <sub>&#64;atian25</sub> | **4,923** | 117 | <sub>GuangZhou, China</sub> |
 | 109 | [开源中国](https://github.com/oschina) <sub>&#64;oschina</sub> | **4,852** | 31 | <sub>SZ China</sub> |
 | 110 | [Blankj](https://github.com/Blankj) <sub>&#64;Blankj</sub> | **4,826** | 44 | <sub>Hangzhou</sub> |
@@ -870,7 +870,7 @@
 | 236 | [十三](https://github.com/ZHENFENG13) <sub>&#64;ZHENFENG13</sub> | **2,541** | 37 | <sub>HangZhou, China</sub> |
 | 237 | [Tim Qian](https://github.com/timqian) <sub>&#64;timqian</sub> | **2,539** | 202 | <sub>ChongQing, China</sub> |
 | 238 | [SkyKai](https://github.com/Skykai521) <sub>&#64;Skykai521</sub> | **2,533** | 31 | <sub>Shanghai, China</sub> |
-| 239 | [Su Yang](https://github.com/soulteary) <sub>&#64;soulteary</sub> | **2,529** | 437 | <sub>Beijing, China</sub> |
+| 239 | [Su Yang](https://github.com/soulteary) <sub>&#64;soulteary</sub> | **2,530** | 437 | <sub>Beijing, China</sub> |
 | 240 | [文翼](https://github.com/wenzhixin) <sub>&#64;wenzhixin</sub> | **2,520** | 90 | <sub>Guangzhou, China</sub> |
 | 241 | [tangly1024](https://github.com/tangly1024) <sub>&#64;tangly1024</sub> | **2,502** | 37 | <sub>Fujian,China</sub> |
 | 242 | [残页](https://github.com/canyie) <sub>&#64;canyie</sub> | **2,502** | 33 | <sub>China</sub> |
@@ -1622,7 +1622,7 @@
 | 964 | [JJ Ying](https://github.com/JJYing) <sub>&#64;JJYing</sub> | **808** | 38 | <sub>Shanghai, China</sub> |
 | 965 | [Tong He](https://github.com/hetong007) <sub>&#64;hetong007</sub> | **807** | 80 | <sub>Shanghai</sub> |
 | 966 | [moxiaoxi](https://github.com/mo-xiaoxi) <sub>&#64;mo-xiaoxi</sub> | **806** | 93 | <sub>China</sub> |
-| 967 | [liangdabiao](https://github.com/liangdabiao) <sub>&#64;liangdabiao</sub> | **804** | 928 | <sub>shenzhen</sub> |
+| 967 | [liangdabiao](https://github.com/liangdabiao) <sub>&#64;liangdabiao</sub> | **805** | 928 | <sub>shenzhen</sub> |
 | 968 | [kris](https://github.com/Kr1s77) <sub>&#64;Kr1s77</sub> | **804** | 12 | <sub>china</sub> |
 | 969 | [DeMinds](https://github.com/ipader) <sub>&#64;ipader</sub> | **804** | 8 | <sub>Suzhou, China</sub> |
 | 970 | [Yufeng He](https://github.com/he-yufeng) <sub>&#64;he-yufeng</sub> | **803** | 143 | <sub>Beijing</sub> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 524</sub> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 525</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>524</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;64k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>525</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;64k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CG.json">JSON</a>
 
 </div>
 
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/thierrylouppe"><img src="https://avatars.githubusercontent.com/u/29181160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thierrylouppe"><b>thierry louppe</b></a><br><sub>&#64;thierrylouppe · 2 followers</sub></td>
+<td><a href="https://github.com/thierrylouppe"><img src="https://avatars.githubusercontent.com/u/29181160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thierrylouppe"><b>thierry louppe</b></a><br><sub>&#64;thierrylouppe · 3 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">105</td>
 <td align="right">1</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–524
+### Ranks 101–525
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1156,16 +1156,16 @@
 | 312 | [Welcome Makosso](https://github.com/welcome-makosso-data) <sub>&#64;welcome-makosso-data</sub> | **9** | 7 | 0 | 0 | 0 |
 | 313 | [MOBELEZY EDEN MAITREYA](https://github.com/Mobley8888) <sub>&#64;Mobley8888</sub> | **9** | 5 | 0 | 0 | 0 |
 | 314 | [Baylon](https://github.com/Baylon752) <sub>&#64;Baylon752</sub> | **9** | 5 | 0 | 0 | 3 |
-| 315 | [Destin Olembe](https://github.com/MrOlmb) <sub>&#64;MrOlmb</sub> | **8** | 8 | 0 | 0 | 0 |
-| 316 | [Wedo Profa](https://github.com/elprofa) <sub>&#64;elprofa</sub> | **8** | 7 | 0 | 0 | 0 |
-| 317 | [OpenDev Congo](https://github.com/ecclesiaste-panda) <sub>&#64;ecclesiaste-panda</sub> | **8** | 7 | 0 | 0 | 0 |
-| 318 | [Ir MWABALI Alexandre Papy](https://github.com/alexandrepapy) <sub>&#64;alexandrepapy</sub> | **8** | 6 | 0 | 0 | 0 |
-| 319 | [Davy MOUANDZIBI](https://github.com/davyMOUANDZIBI) <sub>&#64;davyMOUANDZIBI</sub> | **8** | 6 | 0 | 0 | 0 |
-| 320 | [Esdras Dikamona](https://github.com/edikamona) <sub>&#64;edikamona</sub> | **8** | 6 | 0 | 0 | 0 |
-| 321 | [Elvis Design](https://github.com/Elvisbwakya) <sub>&#64;Elvisbwakya</sub> | **8** | 5 | 1 | 0 | 1 |
-| 322 | [Timothee Mokolo](https://github.com/timotheemokolo-eng) <sub>&#64;timotheemokolo-eng</sub> | **8** | 4 | 0 | 0 | 0 |
-| 323 | [nathan lopez](https://github.com/nathan-lopez-code) <sub>&#64;nathan-lopez-code</sub> | **8** | 3 | 0 | 0 | 0 |
-| 324 | [BOB Z NTANTU](https://github.com/bobntantu) <sub>&#64;bobntantu</sub> | **8** | 2 | 0 | 0 | 0 |
+| 315 | [BOB Z NTANTU](https://github.com/bobntantu) <sub>&#64;bobntantu</sub> | **9** | 2 | 0 | 0 | 0 |
+| 316 | [Destin Olembe](https://github.com/MrOlmb) <sub>&#64;MrOlmb</sub> | **8** | 8 | 0 | 0 | 0 |
+| 317 | [Wedo Profa](https://github.com/elprofa) <sub>&#64;elprofa</sub> | **8** | 7 | 0 | 0 | 0 |
+| 318 | [OpenDev Congo](https://github.com/ecclesiaste-panda) <sub>&#64;ecclesiaste-panda</sub> | **8** | 7 | 0 | 0 | 0 |
+| 319 | [Ir MWABALI Alexandre Papy](https://github.com/alexandrepapy) <sub>&#64;alexandrepapy</sub> | **8** | 6 | 0 | 0 | 0 |
+| 320 | [Davy MOUANDZIBI](https://github.com/davyMOUANDZIBI) <sub>&#64;davyMOUANDZIBI</sub> | **8** | 6 | 0 | 0 | 0 |
+| 321 | [Esdras Dikamona](https://github.com/edikamona) <sub>&#64;edikamona</sub> | **8** | 6 | 0 | 0 | 0 |
+| 322 | [Elvis Design](https://github.com/Elvisbwakya) <sub>&#64;Elvisbwakya</sub> | **8** | 5 | 1 | 0 | 1 |
+| 323 | [Timothee Mokolo](https://github.com/timotheemokolo-eng) <sub>&#64;timotheemokolo-eng</sub> | **8** | 4 | 0 | 0 | 0 |
+| 324 | [nathan lopez](https://github.com/nathan-lopez-code) <sub>&#64;nathan-lopez-code</sub> | **8** | 3 | 0 | 0 | 0 |
 | 325 | [Dorphy-dev](https://github.com/Dorphy-dev) <sub>&#64;Dorphy-dev</sub> | **7** | 6 | 0 | 0 | 0 |
 | 326 | [kanshe Martin](https://github.com/kanshe7) <sub>&#64;kanshe7</sub> | **7** | 6 | 0 | 0 | 0 |
 | 327 | [Eden dev](https://github.com/edentchibouela-oss) <sub>&#64;edentchibouela-oss</sub> | **7** | 5 | 0 | 0 | 0 |
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–524</b></summary>
+<summary><b>Ranks 501–525</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1370,10 +1370,11 @@
 | 518 | [NGANGA Jullya Archimède](https://github.com/Jullya-nganga) <sub>&#64;Jullya-nganga</sub> | **1** | 0 | 0 | 0 | 0 |
 | 519 | [Chadrack KEKANI MPIA](https://github.com/KEKANI-hash) <sub>&#64;KEKANI-hash</sub> | **1** | 0 | 0 | 0 | 1 |
 | 520 | [v&#95;al&#95;d&#95;es](https://github.com/kezzymassamba-eng) <sub>&#64;kezzymassamba-eng</sub> | **1** | 0 | 0 | 0 | 0 |
-| 521 | [Bonheur](https://github.com/massonamabonheur04-ctrl) <sub>&#64;massonamabonheur04-ctrl</sub> | **1** | 0 | 0 | 0 | 0 |
-| 522 | [JEAN CLAUDE MODAMBE](https://github.com/MODAMBE) <sub>&#64;MODAMBE</sub> | **1** | 0 | 0 | 0 | 0 |
-| 523 | [Mr Ai](https://github.com/MrAi002) <sub>&#64;MrAi002</sub> | **1** | 0 | 0 | 0 | 0 |
-| 524 | [Dany Romaric KOUMBA-NZASSI](https://github.com/roy1l) <sub>&#64;roy1l</sub> | **1** | 0 | 0 | 0 | 0 |
+| 521 | [MIANGUE LARA](https://github.com/laramiangue9-oss) <sub>&#64;laramiangue9-oss</sub> | **1** | 0 | 0 | 0 | 0 |
+| 522 | [Bonheur](https://github.com/massonamabonheur04-ctrl) <sub>&#64;massonamabonheur04-ctrl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 523 | [JEAN CLAUDE MODAMBE](https://github.com/MODAMBE) <sub>&#64;MODAMBE</sub> | **1** | 0 | 0 | 0 | 0 |
+| 524 | [Mr Ai](https://github.com/MrAi002) <sub>&#64;MrAi002</sub> | **1** | 0 | 0 | 0 | 0 |
+| 525 | [Dany Romaric KOUMBA-NZASSI](https://github.com/roy1l) <sub>&#64;roy1l</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1437,7 +1438,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 933 of 1,016 discovered developers (83 awaiting measurement).
+- **Measured:** 935 of 1,016 discovered developers (81 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

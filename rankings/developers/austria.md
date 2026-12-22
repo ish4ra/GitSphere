@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 975</sub></a> |
+| <a href="../austria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/austria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 978</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/michael"><img src="https://avatars.githubusercontent.com/u/2931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michael"><b>Michael Aufreiter</b></a><br><sub>&#64;michael</sub></td>
-<td align="right"><b>839</b></td>
+<td align="right"><b>838</b></td>
 <td align="right">94</td>
 <td><sub>Linz, Austria</sub></td>
 </tr>
@@ -753,9 +753,9 @@
 | 119 | [David Rutten](https://github.com/DavidRutten) <sub>&#64;DavidRutten</sub> | **332** | 7 | <sub>Tyrol, Austria</sub> |
 | 120 | [Nenad](https://github.com/nenadmarinkovic) <sub>&#64;nenadmarinkovic</sub> | **330** | 23 | <sub>Vienna, Austria</sub> |
 | 121 | [TannerGabriel](https://github.com/TannerGabriel) <sub>&#64;TannerGabriel</sub> | **329** | 23 | <sub>Austria</sub> |
-| 122 | [Martin Kaltenbrunner](https://github.com/mkalten) <sub>&#64;mkalten</sub> | **327** | 30 | <sub>Linz, Austria</sub> |
-| 123 | [Nicolas Haunold](https://github.com/westbaer) <sub>&#64;westbaer</sub> | **327** | 28 | <sub>Vienna, Austria</sub> |
-| 124 | [Alexander Tong](https://github.com/atong01) <sub>&#64;atong01</sub> | **326** | 112 | <sub>Vienna, Austria</sub> |
+| 122 | [Alexander Tong](https://github.com/atong01) <sub>&#64;atong01</sub> | **326** | 112 | <sub>Vienna, Austria</sub> |
+| 123 | [Martin Kaltenbrunner](https://github.com/mkalten) <sub>&#64;mkalten</sub> | **326** | 30 | <sub>Linz, Austria</sub> |
+| 124 | [Nicolas Haunold](https://github.com/westbaer) <sub>&#64;westbaer</sub> | **326** | 28 | <sub>Vienna, Austria</sub> |
 | 125 | [Christoph](https://github.com/ich777) <sub>&#64;ich777</sub> | **325** | 236 | <sub>Austria - Lunz</sub> |
 | 126 | [Raphael Luba](https://github.com/rluba) <sub>&#64;rluba</sub> | **325** | 90 | <sub>Vienna, Austria</sub> |
 | 127 | [Sebastian Lorenz](https://github.com/fubhy) <sub>&#64;fubhy</sub> | **323** | 39 | <sub>Vienna, Austria</sub> |
@@ -773,9 +773,9 @@
 | 139 | [Glenn Reyes](https://github.com/glennreyes) <sub>&#64;glennreyes</sub> | **293** | 124 | <sub>Vienna, Austria</sub> |
 | 140 | [Gerwin Sturm](https://github.com/Scarygami) <sub>&#64;Scarygami</sub> | **292** | 65 | <sub>Vienna, Austria</sub> |
 | 141 | [Christoph Wurst](https://github.com/ChristophWurst) <sub>&#64;ChristophWurst</sub> | **291** | 187 | <sub>Austria</sub> |
-| 142 | [Michael Fellinger](https://github.com/manveru) <sub>&#64;manveru</sub> | **290** | 202 | <sub>Austria</sub> |
-| 143 | [Laurenz Albe](https://github.com/laurenz) <sub>&#64;laurenz</sub> | **290** | 5 | <sub>Vienna, Austria</sub> |
-| 144 | [Herbert Valerio Riedel](https://github.com/hvr) <sub>&#64;hvr</sub> | **289** | 264 | <sub>Vienna, Austria, Europe, Earth,…</sub> |
+| 142 | [Laurenz Albe](https://github.com/laurenz) <sub>&#64;laurenz</sub> | **290** | 5 | <sub>Vienna, Austria</sub> |
+| 143 | [Herbert Valerio Riedel](https://github.com/hvr) <sub>&#64;hvr</sub> | **289** | 264 | <sub>Vienna, Austria, Europe, Earth,…</sub> |
+| 144 | [Michael Fellinger](https://github.com/manveru) <sub>&#64;manveru</sub> | **289** | 202 | <sub>Austria</sub> |
 | 145 | [Taher Fattahi Tabalvandan](https://github.com/taherfattahi) <sub>&#64;taherfattahi</sub> | **286** | 78 | <sub>Graz-Austria</sub> |
 | 146 | [Stefan Marr](https://github.com/smarr) <sub>&#64;smarr</sub> | **283** | 152 | <sub>Linz, Austria</sub> |
 | 147 | [Michaela Greiler](https://github.com/mgreiler) <sub>&#64;mgreiler</sub> | **283** | 28 | <sub>Austria</sub> |

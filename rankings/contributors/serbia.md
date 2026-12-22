@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>761</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;384k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>761</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;386k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RS.json">JSON</a>
 
 </div>
 
@@ -143,6 +143,15 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/dvoyni"><img src="https://avatars.githubusercontent.com/u/694908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvoyni"><b>Sergey Dvoynikov</b></a><br><sub>&#64;dvoyni · 7 followers</sub></td>
+<td align="right"><b>5,485</b></td>
+<td align="right">3,450</td>
+<td align="right">124</td>
+<td align="right">0</td>
+<td align="right">1,894</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/proffesor-for-testing"><img src="https://avatars.githubusercontent.com/u/214853444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/proffesor-for-testing"><b>Dragan Spiridonov</b></a><br><sub>&#64;proffesor-for-testing · 325 followers</sub></td>
 <td align="right"><b>5,097</b></td>
 <td align="right">3,326</td>
@@ -151,7 +160,7 @@
 <td align="right">670</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/andgineer"><img src="https://avatars.githubusercontent.com/u/1568089?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andgineer"><b>Andrey Sorokin</b></a><br><sub>&#64;andgineer · 54 followers</sub></td>
 <td align="right"><b>4,909</b></td>
 <td align="right">4,774</td>
@@ -160,7 +169,7 @@
 <td align="right">113</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/T-Damer"><img src="https://avatars.githubusercontent.com/u/49658988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T-Damer"><b>Daniil Pankov</b></a><br><sub>&#64;T-Damer · 34 followers</sub></td>
 <td align="right"><b>4,251</b></td>
 <td align="right">4,014</td>
@@ -169,7 +178,7 @@
 <td align="right">57</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/lazarevtill"><img src="https://avatars.githubusercontent.com/u/15636892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazarevtill"><b>Anatoly (Till) Lazarev</b></a><br><sub>&#64;lazarevtill · 28 followers</sub></td>
 <td align="right"><b>4,026</b></td>
 <td align="right">3,557</td>
@@ -178,7 +187,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/dreikanter"><img src="https://avatars.githubusercontent.com/u/126636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreikanter"><b>Alex Musayev</b></a><br><sub>&#64;dreikanter · 102 followers</sub></td>
 <td align="right"><b>3,986</b></td>
 <td align="right">1,756</td>
@@ -187,7 +196,7 @@
 <td align="right">597</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/itechmeat"><img src="https://avatars.githubusercontent.com/u/42838667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itechmeat"><b>Serg Eroshe</b></a><br><sub>&#64;itechmeat · 30 followers</sub></td>
 <td align="right"><b>3,953</b></td>
 <td align="right">2,889</td>
@@ -196,22 +205,13 @@
 <td align="right">138</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/fiftydinar"><img src="https://avatars.githubusercontent.com/u/65243233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiftydinar"><b>fiftydinar</b></a><br><sub>&#64;fiftydinar · 16 followers</sub></td>
 <td align="right"><b>3,937</b></td>
 <td align="right">3,627</td>
 <td align="right">142</td>
 <td align="right">27</td>
 <td align="right">84</td>
-</tr>
-<tr>
-<td align="right">21</td>
-<td><a href="https://github.com/dvoyni"><img src="https://avatars.githubusercontent.com/u/694908?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dvoyni"><b>Sergey Dvoynikov</b></a><br><sub>&#64;dvoyni · 7 followers</sub></td>
-<td align="right"><b>3,859</b></td>
-<td align="right">2,375</td>
-<td align="right">91</td>
-<td align="right">0</td>
-<td align="right">1,376</td>
 </tr>
 <tr>
 <td align="right">22</td>
@@ -845,6 +845,15 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/zeljkoX"><img src="https://avatars.githubusercontent.com/u/2046481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeljkoX"><b>Zeljko</b></a><br><sub>&#64;zeljkoX · 30 followers</sub></td>
+<td align="right"><b>926</b></td>
+<td align="right">357</td>
+<td align="right">283</td>
+<td align="right">230</td>
+<td align="right">54</td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/sengokudaikon"><img src="https://avatars.githubusercontent.com/u/50545866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sengokudaikon"><b>DZ</b></a><br><sub>&#64;sengokudaikon · 11 followers</sub></td>
 <td align="right"><b>925</b></td>
 <td align="right">863</td>
@@ -853,22 +862,13 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/pajicadvance"><img src="https://avatars.githubusercontent.com/u/32738446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pajicadvance"><b>pajic</b></a><br><sub>&#64;pajicadvance · 19 followers</sub></td>
 <td align="right"><b>912</b></td>
 <td align="right">841</td>
 <td align="right">22</td>
 <td align="right">0</td>
 <td align="right">18</td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/zeljkoX"><img src="https://avatars.githubusercontent.com/u/2046481?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zeljkoX"><b>Zeljko</b></a><br><sub>&#64;zeljkoX · 30 followers</sub></td>
-<td align="right"><b>900</b></td>
-<td align="right">348</td>
-<td align="right">273</td>
-<td align="right">222</td>
-<td align="right">55</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1630,12 +1630,12 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Anton Melnikov](https://github.com/botantony) <sub>&#64;botantony</sub> | **2,114** | #1 |
-| 🥈 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **1,608** | #18 |
+| 🥈 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **1,608** | #19 |
 | 🥉 | [Nikola Milojević](https://github.com/nklmilojevic) <sub>&#64;nklmilojevic</sub> | **1,315** | #6 |
 | 4 | [Denis Ćorić](https://github.com/dcoric) <sub>&#64;dcoric</sub> | **1,168** | #40 |
 | 5 | [Alexey Panfilov](https://github.com/dzarlax) <sub>&#64;dzarlax</sub> | **1,044** | #27 |
 | 6 | [Aleksandr Kovalko](https://github.com/gistrec) <sub>&#64;gistrec</sub> | **994** | #23 |
-| 7 | [Dragan Spiridonov](https://github.com/proffesor-for-testing) <sub>&#64;proffesor-for-testing</sub> | **886** | #14 |
+| 7 | [Dragan Spiridonov](https://github.com/proffesor-for-testing) <sub>&#64;proffesor-for-testing</sub> | **886** | #15 |
 | 8 | [Anton Nazarov](https://github.com/Antiokh) <sub>&#64;Antiokh</sub> | **822** | #12 |
 | 9 | [Daniil Shushakov](https://github.com/OldKrab) <sub>&#64;OldKrab</sub> | **774** | #36 |
 | 10 | [Goran Mekić](https://github.com/mekanix) <sub>&#64;mekanix</sub> | **664** | #45 |
@@ -1652,7 +1652,7 @@
 | 🥉 | [Marko Mudrinić](https://github.com/xmudrii) <sub>&#64;xmudrii</sub> | **558** | #74 |
 | 4 | [Nenad](https://github.com/0xNeshi) <sub>&#64;0xNeshi</sub> | **499** | #73 |
 | 5 | [Dusan Malusev](https://github.com/CodeLieutenant) <sub>&#64;CodeLieutenant</sub> | **398** | #72 |
-| 6 | [Serg Eroshe](https://github.com/itechmeat) <sub>&#64;itechmeat</sub> | **397** | #19 |
+| 6 | [Serg Eroshe](https://github.com/itechmeat) <sub>&#64;itechmeat</sub> | **397** | #20 |
 | 7 | [Milos Dzepina](https://github.com/milosh86) <sub>&#64;milosh86</sub> | **395** | #89 |
 | 8 | [Aleksandar Nikolić](https://github.com/alexandair) <sub>&#64;alexandair</sub> | **322** | #140 |
 | 9 | [Osip Fatkullin](https://github.com/osipxd) <sub>&#64;osipxd</sub> | **310** | #61 |
@@ -1665,9 +1665,9 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Sergey Dvoynikov](https://github.com/dvoyni) <sub>&#64;dvoyni</sub> | **1,376** | #21 |
-| 🥈 | [Dragan Spiridonov](https://github.com/proffesor-for-testing) <sub>&#64;proffesor-for-testing</sub> | **670** | #14 |
-| 🥉 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **597** | #18 |
+| 🥇 | [Sergey Dvoynikov](https://github.com/dvoyni) <sub>&#64;dvoyni</sub> | **1,894** | #14 |
+| 🥈 | [Dragan Spiridonov](https://github.com/proffesor-for-testing) <sub>&#64;proffesor-for-testing</sub> | **670** | #15 |
+| 🥉 | [Alex Musayev](https://github.com/dreikanter) <sub>&#64;dreikanter</sub> | **597** | #19 |
 | 4 | [maratik123](https://github.com/maratik123) <sub>&#64;maratik123</sub> | **516** | #10 |
 | 5 | [Miodrag Milić](https://github.com/majkinetor) <sub>&#64;majkinetor</sub> | **439** | #32 |
 | 6 | [Pavel Ivanov](https://github.com/pamburus) <sub>&#64;pamburus</sub> | **361** | #60 |
@@ -1682,7 +1682,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 925 of 2,335 discovered developers (1,410 awaiting measurement).
+- **Measured:** 927 of 2,361 discovered developers (1,434 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 148 in round 2.

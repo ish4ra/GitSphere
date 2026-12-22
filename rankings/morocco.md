@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 794</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 796</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/yjose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yjose/awesome-new"><b>yjose/awesome-new</b></a><br><sub>A list of &#96;.new&#96; domains to perform online actions in one quick action.</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>410</b></td>
 <td align="right">51</td>
 <td>—</td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/eddami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eddami/nuxt-material-admin"><b>eddami/nuxt-material-admin</b></a><br><sub>Vue-CLI Boilerplate based on Nuxt and vue-material-admin template.</sub></td>
 <td align="right"><b>407</b></td>
-<td align="right">146</td>
+<td align="right">145</td>
 <td>Vue</td>
 </tr>
 <tr>

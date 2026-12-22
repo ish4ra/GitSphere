@@ -73,7 +73,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/netmophus"><img src="https://avatars.githubusercontent.com/u/26196103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/netmophus"><b>NETMORPHUS</b></a><br><sub>&#64;netmophus · 1 followers</sub></td>
 <td align="right"><b>695</b></td>
-<td align="right">547</td>
+<td align="right">549</td>
 <td align="right">130</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/AbdelkaderYS"><img src="https://avatars.githubusercontent.com/u/182446553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdelkaderYS"><b>Abdel Kader Younoussi Saley</b></a><br><sub>&#64;AbdelkaderYS · 2 followers</sub></td>
-<td align="right"><b>206</b></td>
-<td align="right">180</td>
+<td align="right"><b>203</b></td>
+<td align="right">177</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">3</td>

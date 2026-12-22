@@ -768,7 +768,7 @@
 | 134 | [Adrián Halaburda](https://github.com/ahalaburda) <sub>&#64;ahalaburda</sub> | **35** | 26 | <sub>Paraguay</sub> |
 | 135 | [Guillermo Caballero](https://github.com/Guillecaba) <sub>&#64;Guillecaba</sub> | **35** | 20 | <sub>Asuncion, Paraguay</sub> |
 | 136 | [Hugo Salinas](https://github.com/salinash4) <sub>&#64;salinash4</sub> | **35** | 13 | <sub>Paraguay</sub> |
-| 137 | [Rodrigo Angeloni](https://github.com/rodrigoangeloni) <sub>&#64;rodrigoangeloni</sub> | **34** | 125 | <sub>Paraguay</sub> |
+| 137 | [Rodrigo Angeloni](https://github.com/rodrigoangeloni) <sub>&#64;rodrigoangeloni</sub> | **34** | 127 | <sub>Paraguay</sub> |
 | 138 | [Juan Gonzalez](https://github.com/gallopelado) <sub>&#64;gallopelado</sub> | **34** | 113 | <sub>Villa Elisa, Paraguay</sub> |
 | 139 | [Vitor Araujo](https://github.com/vitorgamer58) <sub>&#64;vitorgamer58</sub> | **34** | 97 | <sub>Ciudad del Este 🇵🇾</sub> |
 | 140 | [Yohanna Lisnichuk](https://github.com/yolile) <sub>&#64;yolile</sub> | **34** | 36 | <sub>Paraguay</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,820 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 45 of 113 in round 1.
+- Organizations are excluded. 1,823 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 48 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 720</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -425,13 +425,13 @@
 <td align="right">58</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/docker-onlyoffice-nextcloud"><b>ONLYOFFICE/docker-onlyoffice-nextcloud</b></a></td>
 <td align="right"><b>419</b></td>
-<td align="right">166</td>
+<td align="right">165</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/racenis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/racenis/tram-sdk"><b>racenis/tram-sdk</b></a><br><sub>Software Development Kit for creating Tramway Drifting and Dungeon Exploration Simulators</sub></td>
-<td align="right"><b>418</b></td>
+<td align="right"><b>412</b></td>
 <td align="right">7</td>
 <td>C++</td>
 </tr>
@@ -460,7 +460,7 @@
 <td align="right">63</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/web-apps"><b>ONLYOFFICE/web-apps</b></a><br><sub>The frontend for ONLYOFFICE Document Server which builds the program interface</sub></td>
 <td align="right"><b>390</b></td>
-<td align="right">448</td>
+<td align="right">449</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 261 stars; 150 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
-- **Location discovery:** term 2 of 136 in round 1.
+- **Location discovery:** term 5 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

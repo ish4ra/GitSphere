@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 621</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 622</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/MohamedAbdiaziz"><img src="https://avatars.githubusercontent.com/u/86708771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedAbdiaziz"><b>Mohamed Abdiaziz</b></a><br><sub>&#64;MohamedAbdiaziz</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>332</b></td>
 <td align="right">54</td>
 <td><sub>Somalia</sub></td>
 </tr>
@@ -227,52 +227,52 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/afnaan4"><img src="https://avatars.githubusercontent.com/u/153844372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afnaan4"><b>Afnan mustafe Mohamed</b></a><br><sub>&#64;afnaan4</sub></td>
+<td align="right"><b>83</b></td>
+<td align="right">25</td>
+<td><sub>hargeisa somalia</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/Mohamedali678"><img src="https://avatars.githubusercontent.com/u/88269367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamedali678"><b>Mohamed Ali</b></a><br><sub>&#64;Mohamedali678</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">75</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/AflaxCade"><img src="https://avatars.githubusercontent.com/u/116007622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AflaxCade"><b>AFLAH</b></a><br><sub>&#64;AflaxCade</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">58</td>
 <td><sub>Mogadishu-Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/ahmedibra28"><img src="https://avatars.githubusercontent.com/u/54572773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedibra28"><b>Ahmed Ibrahim</b></a><br><sub>&#64;ahmedibra28</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">105</td>
 <td><sub>Mogadishu - Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/cabdiwaaxid-so"><img src="https://avatars.githubusercontent.com/u/158821136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cabdiwaaxid-so"><b>Cabdi Waaxid Siciid</b></a><br><sub>&#64;cabdiwaaxid-so</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">48</td>
 <td><sub>Somali</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/mrkhaaliddev"><img src="https://avatars.githubusercontent.com/u/133030878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrkhaaliddev"><b>Khaalid Abdirahim</b></a><br><sub>&#64;mrkhaaliddev</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">22</td>
 <td><sub>Somalia</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/sidowxyz"><img src="https://avatars.githubusercontent.com/u/101264133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sidowxyz"><b>SIDOW ADAN SIDOW</b></a><br><sub>&#64;sidowxyz</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">127</td>
 <td><sub>Mogadishu-Somalia</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/afnaan4"><img src="https://avatars.githubusercontent.com/u/153844372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afnaan4"><b>Afnan mustafe Mohamed</b></a><br><sub>&#64;afnaan4</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">25</td>
-<td><sub>hargeisa somalia</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1671,8 +1671,8 @@
 | Mogadishu Somalia | 36 | █ | #60 <a href="https://github.com/mhbaando">&#64;mhbaando</a> |
 | Hargeisa | 26 | ▊ | #2 <a href="https://github.com/rihhanna">&#64;rihhanna</a> |
 | Mogadisho | 20 | ▋ | #11 <a href="https://github.com/enghassan8">&#64;enghassan8</a> |
-| Mogadishu - Somalia | 18 | ▌ | #32 <a href="https://github.com/ahmedibra28">&#64;ahmedibra28</a> |
-| Somali | 15 | ▍ | #33 <a href="https://github.com/cabdiwaaxid-so">&#64;cabdiwaaxid-so</a> |
+| Mogadishu - Somalia | 18 | ▌ | #33 <a href="https://github.com/ahmedibra28">&#64;ahmedibra28</a> |
+| Somali | 15 | ▍ | #34 <a href="https://github.com/cabdiwaaxid-so">&#64;cabdiwaaxid-so</a> |
 | Borama | 14 | ▍ | #42 <a href="https://github.com/xamdoo">&#64;xamdoo</a> |
 | Garowe | 10 | ▎ | #274 <a href="https://github.com/Moharooble">&#64;Moharooble</a> |
 | Mogadisho-Somalia | 8 | ▎ | #72 <a href="https://github.com/a4koshin">&#64;a4koshin</a> |

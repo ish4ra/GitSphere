@@ -207,37 +207,37 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/TFAGaming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TFAGaming/DiscordJS-V14-Bot-Template"><b>TFAGaming/DiscordJS-V14-Bot-Template</b></a> <sub>archived</sub><br><sub>A Discord bot with commands, components and events handler based on the latest discord.js v14 and fully written in Java…</sub></td>
-<td align="right"><b>406</b></td>
+<td align="right"><b>405</b></td>
 <td align="right">200</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
+<td align="right"><b>400</b></td>
+<td align="right">94</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/miled.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miled/wordpress-social-login"><b>miled/wordpress-social-login</b></a><br><sub>WordPress Social Login</sub></td>
 <td align="right"><b>399</b></td>
 <td align="right">220</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/GuiltyNeuron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GuiltyNeuron/ANPR"><b>GuiltyNeuron/ANPR</b></a><br><sub>license plate detection and recognition</sub></td>
 <td align="right"><b>398</b></td>
 <td align="right">144</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/omarabid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omarabid/Self-Hosted-WordPress-Plugin-repository"><b>omarabid/Self-Hosted-WordPress-Plugin-repository</b></a><br><sub>Create your own self-hosted WordPress Plugin repository for pushing automatic updates.</sub></td>
 <td align="right"><b>395</b></td>
 <td align="right">124</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/TahaHachana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TahaHachana/OpenSEO"><b>TahaHachana/OpenSEO</b></a><br><sub>Desktop SEO checker: enter a URL, get a report. Rust + Tauri.</sub></td>
-<td align="right"><b>392</b></td>
-<td align="right">93</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -740,7 +740,7 @@
 | Kotlin | 6 | ███▍ | 5.7k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
 | Rust | 6 | ███▍ | 5.5k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | Java | 6 | ███▍ | 2.8k | #13 <a href="https://github.com/ahmedmani/pairipfix">ahmedmani/pairipfix</a> |
-| PHP | 6 | ███▍ | 1.6k | #28 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
+| PHP | 6 | ███▍ | 1.6k | #29 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
 | No language detected | 4 | ██▎ | 1.2k | #14 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
 | Jupyter Notebook | 3 | █▊ | 541 | #44 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
 | Clojure | 3 | █▊ | 429 | #71 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |

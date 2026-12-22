@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/LBreda"><img src="https://avatars.githubusercontent.com/u/633783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LBreda"><b>Lorenzo Breda</b></a><br><sub>&#64;LBreda · 23 followers</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">33</td>
+<td align="right"><b>35</b></td>
+<td align="right">31</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

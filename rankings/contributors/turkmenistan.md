@@ -251,19 +251,19 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/berdimyradov"><img src="https://avatars.githubusercontent.com/u/11317096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berdimyradov"><b>Berdimyradov Kerim</b></a><br><sub>&#64;berdimyradov · 24 followers</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">229</td>
-<td align="right">3</td>
+<td><a href="https://github.com/richxcame"><img src="https://avatars.githubusercontent.com/u/76844818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richxcame"><b>Baygeldi Cholukov</b></a><br><sub>&#64;richxcame · 86 followers</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">230</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/richxcame"><img src="https://avatars.githubusercontent.com/u/76844818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/richxcame"><b>Baygeldi Cholukov</b></a><br><sub>&#64;richxcame · 86 followers</sub></td>
+<td><a href="https://github.com/berdimyradov"><img src="https://avatars.githubusercontent.com/u/11317096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/berdimyradov"><b>Berdimyradov Kerim</b></a><br><sub>&#64;berdimyradov · 24 followers</sub></td>
 <td align="right"><b>232</b></td>
-<td align="right">230</td>
-<td align="right">1</td>
+<td align="right">228</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 757</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 760</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/aploon"><img src="https://avatars.githubusercontent.com/u/69767160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aploon"><b>Arnaud</b></a><br><sub>&#64;aploon</sub></td>
 <td align="right"><b>88</b></td>
-<td align="right">101</td>
+<td align="right">102</td>
 <td><sub>COTONOU - BENIN</sub></td>
 </tr>
 <tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/david15tonon"><img src="https://avatars.githubusercontent.com/u/82893290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/david15tonon"><b>David Tonon &#124; AI engineering</b></a><br><sub>&#64;david15tonon</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">165</td>
+<td align="right">166</td>
 <td><sub>Benin, Bénin</sub></td>
 </tr>
 <tr>

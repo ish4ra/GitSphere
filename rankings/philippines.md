@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -592,8 +592,8 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/codeitlikemiley.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codeitlikemiley/DSA"><b>codeitlikemiley/DSA</b></a><br><sub>Free Premium Books For Learning Data Structure and Algorithm</sub></td>
-<td align="right"><b>429</b></td>
-<td align="right">219</td>
+<td align="right"><b>435</b></td>
+<td align="right">220</td>
 <td>—</td>
 </tr>
 <tr>
@@ -606,14 +606,14 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/Alexis12119.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alexis12119/nvim-config"><b>Alexis12119/nvim-config</b></a><br><sub>Perfect for developers seeking a single, unified environment for web development, backend systems, mobile apps, and com…</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">35</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/nedpals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nedpals/supabase-go"><b>nedpals/supabase-go</b></a><br><sub>Unofficial Supabase client library for Go.</sub></td>
-<td align="right"><b>417</b></td>
+<td align="right"><b>418</b></td>
 <td align="right">74</td>
 <td>Go</td>
 </tr>

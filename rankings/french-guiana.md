@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/french-guiana.md">👥<br><sub>Developers</sub><br><sub>🟢 81</sub></a> | <a href="./contributors/french-guiana.md">🔥<br><sub>Contributors</sub><br><sub>🟢 32</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/french-guiana.md">👥<br><sub>Developers</sub><br><sub>🟢 80</sub></a> | <a href="./contributors/french-guiana.md">🔥<br><sub>Contributors</sub><br><sub>🟢 31</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

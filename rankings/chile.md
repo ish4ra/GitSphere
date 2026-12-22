@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;68k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;68k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CL.json">JSON</a>
 
 </div>
 
@@ -410,8 +410,8 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/juribeparada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juribeparada/MMDVM_HS"><b>juribeparada/MMDVM&#95;HS</b></a><br><sub>MMDVM HotSpot: firmware for ZUMspot or MMDVM&#95;HS based boards (D-Star, DMR, YSF, P25, NXDN and POCSAG)</sub></td>
-<td align="right"><b>414</b></td>
-<td align="right">182</td>
+<td align="right"><b>415</b></td>
+<td align="right">183</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/CoffeSiberian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoffeSiberian/truck-tools"><b>CoffeSiberian/truck-tools</b></a><br><sub>Edit your saves game in Euro Truck Simulator 2 and American Truck Simulator with this simple Desktop App</sub></td>
-<td align="right"><b>389</b></td>
+<td align="right"><b>388</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
@@ -737,7 +737,7 @@
 | TypeScript | 12 | ██████▉ | 11k | #1 <a href="https://github.com/chaskiq/chaskiq">chaskiq/chaskiq</a> |
 | PHP | 10 | █████▊ | 6.6k | #4 <a href="https://github.com/nicolaslopezj/searchable">nicolaslopezj/searchable</a> |
 | No language detected | 8 | ████▋ | 8.8k | #2 <a href="https://github.com/agucova/awesome-esp">agucova/awesome-esp</a> |
-| C++ | 7 | ████ | 4.1k | #17 <a href="https://github.com/ColdGrub1384/Pyto">ColdGrub1384/Pyto</a> |
+| C++ | 7 | ████ | 4.2k | #17 <a href="https://github.com/ColdGrub1384/Pyto">ColdGrub1384/Pyto</a> |
 | Go | 4 | ██▎ | 2.5k | #18 <a href="https://github.com/eliukblau/pixterm">eliukblau/pixterm</a> |
 | Jupyter Notebook | 4 | ██▎ | 1.7k | #27 <a href="https://github.com/hollowstrawberry/kohya-colab">hollowstrawberry/kohya-colab</a> |
 | C | 4 | ██▎ | 1.2k | #65 <a href="https://github.com/jakeajames/rootlessJB3">jakeajames/rootlessJB3</a> |

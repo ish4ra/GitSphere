@@ -41,7 +41,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/developers/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>168,116 developers ranked · 250 countries with results</sub>
+<sub>168,115 developers ranked · 250 countries with results</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <a href="./rankings/contributors/README.md">
@@ -53,7 +53,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 <br>
 <a href="./rankings/contributors/README.md"><b>Browse 250 countries →</b></a>
 <br>
-<sub>116,359 contributors ranked · 250 countries with results</sub>
+<sub>116,567 contributors ranked · 250 countries with results</sub>
 </td>
 </tr>
 </table>
@@ -119,7 +119,7 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | 7 | <img src="https://avatars.githubusercontent.com/u/66577?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JakeWharton"><b>Jake Wharton</b></a> <sub>&#64;JakeWharton</sub> | <b>68,864</b> | 🇺🇸 <a href="./rankings/developers/united-states.md">United States</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/18186995?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/IDouble"><b>Alp ₿📈🚀🌕</b></a> <sub>&#64;IDouble</sub> | <b>63,926</b> | 🇨🇭 <a href="./rankings/developers/switzerland.md">Switzerland</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/11613311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/hiteshchoudhary"><b>Hitesh Choudhary</b></a> <sub>&#64;hiteshchoudhary</sub> | <b>62,028</b> | 🇮🇳 <a href="./rankings/developers/india.md">India</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>61,231</b> | 🇬🇧 <a href="./rankings/developers/united-kingdom.md">United Kingdom</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/28293365?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/mattpocock"><b>Matt Pocock</b></a> <sub>&#64;mattpocock</sub> | <b>61,248</b> | 🇬🇧 <a href="./rankings/developers/united-kingdom.md">United Kingdom</a> |
 
 <sub><a href="./rankings/global/developers.md">Top 100 →</a></sub>
 
@@ -134,8 +134,8 @@ Explore GitHub repositories and developers by country, ranked by stars, follower
 | 5 | <img src="https://avatars.githubusercontent.com/u/276020288?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Dippp10-ally"><b>DIPIKA VAMAN KANTAPPA POOJARI</b></a> <sub>&#64;Dippp10-ally</sub> | <b>228,742</b> | 🇴🇲 <a href="./rankings/contributors/oman.md">Oman</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/105989347?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/RensithUdara"><b>Rensith Udara Gonalagoda</b></a> <sub>&#64;RensithUdara</sub> | <b>193,622</b> | 🇱🇰 <a href="./rankings/contributors/sri-lanka.md">Sri Lanka</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/40143?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ptarjan"><b>Paul Tarjan</b></a> <sub>&#64;ptarjan</sub> | <b>192,586</b> | 🇨🇦 <a href="./rankings/contributors/canada.md">Canada</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/26280046?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kjuulh"><b>Kasper Juul Hermansen</b></a> <sub>&#64;kjuulh</sub> | <b>186,125</b> | 🇩🇰 <a href="./rankings/contributors/denmark.md">Denmark</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/86390213?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/0x15BA88FF"><b>Cyan.dev</b></a> <sub>&#64;0x15BA88FF</sub> | <b>174,598</b> | 🇬🇭 <a href="./rankings/contributors/ghana.md">Ghana</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/86390213?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/0x15BA88FF"><b>Cyan.dev</b></a> <sub>&#64;0x15BA88FF</sub> | <b>188,738</b> | 🇬🇭 <a href="./rankings/contributors/ghana.md">Ghana</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/26280046?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/kjuulh"><b>Kasper Juul Hermansen</b></a> <sub>&#64;kjuulh</sub> | <b>186,125</b> | 🇩🇰 <a href="./rankings/contributors/denmark.md">Denmark</a> |
 | 10 | <img src="https://avatars.githubusercontent.com/u/31034706?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/altinsoft"><b>AltinSoft Information Technologies</b></a> <sub>&#64;altinsoft</sub> | <b>165,270</b> | 🇹🇷 <a href="./rankings/contributors/turkiye.md">Türkiye</a> |
 
 <sub><a href="./rankings/global/contributors.md">Top 100 →</a> &nbsp;·&nbsp; <a href="./rankings/global/contributors-by-pull-requests.md">by pull requests</a> &nbsp;·&nbsp; <a href="./rankings/global/contributors-by-reviews.md">by code reviews</a></sub>

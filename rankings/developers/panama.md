@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 595</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -955,7 +955,7 @@
 | 313 | [Roberto Samudio](https://github.com/Mooday) <sub>&#64;Mooday</sub> | **6** | 3 | <sub>Panama</sub> |
 | 314 | [Antonio Alvarado](https://github.com/antonixp21) <sub>&#64;antonixp21</sub> | **6** | 2 | <sub>Panama</sub> |
 | 315 | [Blanca Morillo](https://github.com/BlancaMorillo) <sub>&#64;BlancaMorillo</sub> | **6** | 2 | <sub>Panama</sub> |
-| 316 | [Jorge Centeno](https://github.com/jacenteno) <sub>&#64;jacenteno</sub> | **5** | 84 | <sub>PANAMA</sub> |
+| 316 | [Jorge Centeno](https://github.com/jacenteno) <sub>&#64;jacenteno</sub> | **5** | 85 | <sub>PANAMA</sub> |
 | 317 | [Adriana F](https://github.com/adrifok) <sub>&#64;adrifok</sub> | **5** | 55 | <sub>Panama</sub> |
 | 318 | [billmcglynn](https://github.com/billmcglynnokon) <sub>&#64;billmcglynnokon</sub> | **5** | 55 | <sub>Panama</sub> |
 | 319 | [Irving Bennett](https://github.com/irvingbennett) <sub>&#64;irvingbennett</sub> | **5** | 49 | <sub>Panama</sub> |
@@ -1683,7 +1683,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,518 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 62 of 81 in round 1.
+- **Location discovery:** term 65 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

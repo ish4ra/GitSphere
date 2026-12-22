@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;392 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;393 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
 
 </div>
 
@@ -325,164 +325,164 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/PSamiator"><img src="https://avatars.githubusercontent.com/u/186179018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PSamiator"><b>PSamiator</b></a><br><sub>&#64;PSamiator</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">0</td>
+<td><sub>East Timor</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/jxfernand"><img src="https://avatars.githubusercontent.com/u/19819607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxfernand"><b>Justo Fernandes</b></a><br><sub>&#64;jxfernand</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">38</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/marobo"><img src="https://avatars.githubusercontent.com/u/12780301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marobo"><b>Onorio de Jesus Afonso</b></a><br><sub>&#64;marobo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">33</td>
 <td><sub>Dili, East Timor</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/ajito89"><img src="https://avatars.githubusercontent.com/u/107695837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajito89"><b>Ajito Nelson</b></a><br><sub>&#64;ajito89</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/jefri-web"><img src="https://avatars.githubusercontent.com/u/188697818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jefri-web"><b>Jefri Tadlon</b></a><br><sub>&#64;jefri-web</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Kicebear"><img src="https://avatars.githubusercontent.com/u/114455559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kicebear"><b>Kicebear</b></a><br><sub>&#64;Kicebear</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>东帝汶</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Dhax0311"><img src="https://avatars.githubusercontent.com/u/153279642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dhax0311"><b>Guevara Viana</b></a><br><sub>&#64;Dhax0311</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/Floren-pinto"><img src="https://avatars.githubusercontent.com/u/143197349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Floren-pinto"><b>Florentino Pinto</b></a><br><sub>&#64;Floren-pinto</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/mehara1411"><img src="https://avatars.githubusercontent.com/u/79684808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mehara1411"><b>Raul Amaral</b></a><br><sub>&#64;mehara1411</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Timor Leste</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/JtnewtrongRental"><img src="https://avatars.githubusercontent.com/u/202096090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JtnewtrongRental"><b>Jerry Tou</b></a><br><sub>&#64;JtnewtrongRental</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/raul-jamur"><img src="https://avatars.githubusercontent.com/u/4657775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raul-jamur"><b>Raul Amaral</b></a><br><sub>&#64;raul-jamur</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Timor Leste</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/MarquesJC"><img src="https://avatars.githubusercontent.com/u/32386480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarquesJC"><b>Johnny Marques</b></a><br><sub>&#64;MarquesJC</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Timor - Leste</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/borulilitimornews"><img src="https://avatars.githubusercontent.com/u/57937867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borulilitimornews"><b>Gabriel de Jesus</b></a><br><sub>&#64;borulilitimornews</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/fitun338"><img src="https://avatars.githubusercontent.com/u/129242993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fitun338"><b>Fitun Sabbatany Pereira Aniceto</b></a><br><sub>&#64;fitun338</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/borjaantonino"><img src="https://avatars.githubusercontent.com/u/23712443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/borjaantonino"><b>Borja Patrocinio Antonino</b></a><br><sub>&#64;borjaantonino</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Dili, Timor Leste</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Boscovi4"><img src="https://avatars.githubusercontent.com/u/98499520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boscovi4"><b>J. Boscovi</b></a><br><sub>&#64;Boscovi4</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/natoguterres"><img src="https://avatars.githubusercontent.com/u/54361087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/natoguterres"><b>Natalino Guterres</b></a><br><sub>&#64;natoguterres</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Venilale, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Sitechtl"><img src="https://avatars.githubusercontent.com/u/32587851?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sitechtl"><b>sitechtl</b></a><br><sub>&#64;Sitechtl</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Dili Timor Leste</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/XICANO88"><img src="https://avatars.githubusercontent.com/u/271151455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XICANO88"><b>XICANO</b></a><br><sub>&#64;XICANO88</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Manatuto, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/DanielHeads"><img src="https://avatars.githubusercontent.com/u/36751177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielHeads"><b>Daniel Cabezas</b></a><br><sub>&#64;DanielHeads</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/fdsl"><img src="https://avatars.githubusercontent.com/u/15214187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fdsl"><b>Fundasaun Dezenvolvimento Software Livre</b></a><br><sub>&#64;fdsl</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/KaraChesal"><img src="https://avatars.githubusercontent.com/u/42255831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KaraChesal"><b>Kara</b></a><br><sub>&#64;KaraChesal</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Lu7415"><img src="https://avatars.githubusercontent.com/u/321460305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lu7415"><b>Luis Martins</b></a><br><sub>&#64;Lu7415</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Timor Leste</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/PSamiator"><img src="https://avatars.githubusercontent.com/u/186179018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PSamiator"><b>PSamiator</b></a><br><sub>&#64;PSamiator</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td><sub>East Timor</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -863,9 +863,9 @@
 | :-- | --: | :-- | :-- |
 | Dili | 76 | ████████ | #6 <a href="https://github.com/RunPiBoss">&#64;RunPiBoss</a> |
 | Timor Leste | 26 | ██▊ | #2 <a href="https://github.com/Noro18">&#64;Noro18</a> |
-| Dili Timor Leste | 7 | ▊ | #60 <a href="https://github.com/Sitechtl">&#64;Sitechtl</a> |
+| Dili Timor Leste | 7 | ▊ | #61 <a href="https://github.com/Sitechtl">&#64;Sitechtl</a> |
 | Dili Timor-Leste | 5 | ▌ | #20 <a href="https://github.com/mariojdfxa0505">&#64;mariojdfxa0505</a> |
-| Timor - Leste | 5 | ▌ | #54 <a href="https://github.com/MarquesJC">&#64;MarquesJC</a> |
+| Timor - Leste | 5 | ▌ | #55 <a href="https://github.com/MarquesJC">&#64;MarquesJC</a> |
 | Oost-Timor (TL) | 4 | ▍ | #81 <a href="https://github.com/blossombuttlamb">&#64;blossombuttlamb</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

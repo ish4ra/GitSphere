@@ -243,13 +243,13 @@
 <td align="right">32</td>
 <td><img src="https://github.com/paulaime.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulaime/awesome-privacy"><b>paulaime/awesome-privacy</b></a><br><sub>A curated list of tools and services that respect your privacy.</sub></td>
 <td align="right"><b>419</b></td>
-<td align="right">102</td>
+<td align="right">107</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/tfdsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfdsoft/famidash"><b>tfdsoft/famidash</b></a><br><sub>Geometry Dash for the Nintendo Entertainment System</sub></td>
-<td align="right"><b>412</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">54</td>
 <td>Assembly</td>
 </tr>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/MarlinDocumentation"><b>MarlinFirmware/MarlinDocumentation</b></a><br><sub>Marlin Firmware Documentation Project</sub></td>
 <td align="right"><b>408</b></td>
-<td align="right">872</td>
+<td align="right">873</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | Solidity | 2 | █▎ | 355 | #49 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
 | HTML | 2 | █▎ | 295 | #67 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
-| Assembly | 1 | ▋ | 412 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
+| Assembly | 1 | ▋ | 413 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
 | Perl | 1 | ▋ | 320 | #40 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
 | Vim Snippet | 1 | ▋ | 168 | #66 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
 | CSS | 1 | ▋ | 126 | #87 <a href="https://github.com/nvk/walletsrecovery.org">nvk/walletsrecovery.org</a> |

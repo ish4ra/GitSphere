@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 762</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 764</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -500,143 +500,143 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/VlcekM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VlcekM/MeitouClient"><b>VlcekM/MeitouClient</b></a><br><sub>Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy o…</sub></td>
+<td align="right"><b>493</b></td>
+<td align="right">81</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/ocerman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocerman/zenpower"><b>ocerman/zenpower</b></a><br><sub>Zenpower is Linux kernel driver for reading temperature, voltage(SVI2), current(SVI2) and power(SVI2) for AMD Zen famil…</sub></td>
 <td align="right"><b>493</b></td>
 <td align="right">64</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/sneakyevil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sneakyevil/IL2CPP_Resolver"><b>sneakyevil/IL2CPP&#95;Resolver</b></a><br><sub>A run-time API resolver for IL2CPP Unity.</sub></td>
 <td align="right"><b>481</b></td>
 <td align="right">89</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/z00m128.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/z00m128/sjasmplus"><b>z00m128/sjasmplus</b></a><br><sub>Command-line cross-compiler of assembly language for Z80 CPU.</sub></td>
 <td align="right"><b>475</b></td>
 <td align="right">72</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/responsive-html-email-templates"><b>ckissi/responsive-html-email-templates</b></a><br><sub>Collection of Free responsive HTML templates for Startups</sub></td>
 <td align="right"><b>459</b></td>
 <td align="right">106</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/michalkvasnicak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michalkvasnicak/aws-lambda-graphql"><b>michalkvasnicak/aws-lambda-graphql</b></a><br><sub>Use AWS Lambda + AWS API Gateway v2 for GraphQL subscriptions over WebSocket and AWS API Gateway v1 for HTTP</sub></td>
 <td align="right"><b>458</b></td>
 <td align="right">92</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Stiivi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stiivi/bubbles"><b>Stiivi/bubbles</b></a><br><sub>&#91;NOT MAINTAINED&#93; Bubbles – Python ETL framework</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">80</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-App-Launcher"><b>SimpleMobileTools/Simple-App-Launcher</b></a><br><sub>A simple holder for favourite apps for quick &amp; easy app launcher icon management</sub></td>
 <td align="right"><b>456</b></td>
 <td align="right">161</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/RobiNN1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobiNN1/phpCacheAdmin"><b>RobiNN1/phpCacheAdmin</b></a><br><sub>Web GUI for managing Redis, Memcached, APCu, OPCache and Realpath with data management.</sub></td>
 <td align="right"><b>451</b></td>
 <td align="right">20</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/AndraxDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndraxDev/speak-gpt"><b>AndraxDev/speak-gpt</b></a><br><sub>Your personal voice assistant based on OpenAI ChatGPT.</sub></td>
 <td align="right"><b>449</b></td>
 <td align="right">80</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Electry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Electry/VitaGrafix"><b>Electry/VitaGrafix</b></a><br><sub>VitaGrafix - taiHEN plugin that allows you to change resolution and FPS cap of PS Vita games</sub></td>
 <td align="right"><b>449</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/MartinHeinz"><b>MartinHeinz/MartinHeinz</b></a><br><sub>My GitHub Profile README. Don&#39;t just fork, star it, so others can find it too! 👀</sub></td>
 <td align="right"><b>447</b></td>
 <td align="right">987</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/examples"><b>totaljs/examples</b></a><br><sub>Total.js examples</sub></td>
 <td align="right"><b>447</b></td>
 <td align="right">290</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/najlepsiwebdesigner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/najlepsiwebdesigner/foundation-datepicker"><b>najlepsiwebdesigner/foundation-datepicker</b></a><br><sub>Foundation datepicker jQuery plugin</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">259</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/yanokusnir-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yanokusnir-ai/one-node-flux-2-klein"><b>yanokusnir-ai/one-node-flux-2-klein</b></a><br><sub>ComfyUI custom node for Flux 2 Klein: image generation, image editing, inpainting, outpainting, faceswap and more. All…</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">32</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/araghon007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/araghon007/X1nput"><b>araghon007/X1nput</b></a><br><sub>Xinput hook for Impulse Trigger emulation</sub></td>
-<td align="right"><b>425</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">39</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
-<td align="right"><b>417</b></td>
+<td align="right"><b>422</b></td>
 <td align="right">64</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/itsgoingd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsgoingd/clockwork-chrome"><b>itsgoingd/clockwork-chrome</b></a> <sub>archived</sub><br><sub>Clockwork - php dev tools integrated to your browser - Chrome extension</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">23</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/jbutko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbutko/AngularJS-Boilerplate"><b>jbutko/AngularJS-Boilerplate</b></a><br><sub>Simple AngularJS Boilerplate to kick start your new project with SASS support and Gulp watch/build tasks</sub></td>
 <td align="right"><b>402</b></td>
-<td align="right">152</td>
+<td align="right">151</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/MatusKysel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MatusKysel/EMVemulator"><b>MatusKysel/EMVemulator</b></a><br><sub>This Android app collects Mag-Stripe data and CVC3 codes from PayPass cards and emulates that information.</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">103</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/VlcekM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VlcekM/MeitouClient"><b>VlcekM/MeitouClient</b></a><br><sub>Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy o…</sub></td>
-<td align="right"><b>399</b></td>
-<td align="right">74</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -739,19 +739,19 @@
 | C++ | 8 | ██▊ | 12k | #4 <a href="https://github.com/JakubVojvoda/design-patterns-cpp">JakubVojvoda/design-patterns-cpp</a> |
 | No language detected | 8 | ██▊ | 8.5k | #13 <a href="https://github.com/michalmalik/linux-re-101">michalmalik/linux-re-101</a> |
 | TypeScript | 5 | █▊ | 6.3k | #10 <a href="https://github.com/dorny/paths-filter">dorny/paths-filter</a> |
-| C# | 4 | █▍ | 1.8k | #50 <a href="https://github.com/jlucansky/Quartzmin">jlucansky/Quartzmin</a> |
+| C# | 4 | █▍ | 1.9k | #50 <a href="https://github.com/jlucansky/Quartzmin">jlucansky/Quartzmin</a> |
 | Go | 3 | █ | 7.5k | #2 <a href="https://github.com/ondrajz/go-callvis">ondrajz/go-callvis</a> |
 | PHP | 3 | █ | 6.9k | #3 <a href="https://github.com/itsgoingd/clockwork">itsgoingd/clockwork</a> |
 | Java | 3 | █ | 2.4k | #21 <a href="https://github.com/mauron85/react-native-background-geolocation">mauron85/react-native-background-geoloc…</a> |
 | HTML | 3 | █ | 1.7k | #45 <a href="https://github.com/ckissi/kinetics">ckissi/kinetics</a> |
 | Rust | 3 | █ | 1.7k | #36 <a href="https://github.com/obeli-sk/obelisk">obeli-sk/obelisk</a> |
 | Makefile | 2 | ▊ | 1.5k | #28 <a href="https://github.com/MartinHeinz/python-project-blueprint">MartinHeinz/python-project-blueprint</a> |
-| CSS | 2 | ▊ | 808 | #85 <a href="https://github.com/itsgoingd/clockwork-chrome">itsgoingd/clockwork-chrome</a> |
+| CSS | 2 | ▊ | 808 | #86 <a href="https://github.com/itsgoingd/clockwork-chrome">itsgoingd/clockwork-chrome</a> |
 | Lua | 1 | ▍ | 3.6k | #9 <a href="https://github.com/tomasklaen/uosc">tomasklaen/uosc</a> |
 | Ruby | 1 | ▍ | 1.6k | #16 <a href="https://github.com/adrianmihalko/ch340g-ch34g-ch34x-mac-os-x-driver">adrianmihalko/ch340g-ch34g-ch34x-mac-os…</a> |
 | Zig | 1 | ▍ | 723 | #40 <a href="https://github.com/lalinsky/zio">lalinsky/zio</a> |
 | Shell | 1 | ▍ | 553 | #55 <a href="https://github.com/bielikb/xcframeworks">bielikb/xcframeworks</a> |
-| Assembly | 1 | ▍ | 475 | #71 <a href="https://github.com/z00m128/sjasmplus">z00m128/sjasmplus</a> |
+| Assembly | 1 | ▍ | 475 | #72 <a href="https://github.com/z00m128/sjasmplus">z00m128/sjasmplus</a> |
 | Objective-C | 1 | ▍ | 396 | #89 <a href="https://github.com/peterpaulis/StaticDataTableViewController">peterpaulis/StaticDataTableViewControll…</a> |
 
 </details>

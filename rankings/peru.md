@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 739</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 741</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -234,50 +234,50 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
+<td align="right"><b>449</b></td>
+<td align="right">61</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/mccarlosen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mccarlosen/laravel-mpdf"><b>mccarlosen/laravel-mpdf</b></a><br><sub>Generate PDFs in Laravel with Mpdf.</sub></td>
 <td align="right"><b>439</b></td>
 <td align="right">111</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/openhero"><b>CristianOlivera1/openhero</b></a><br><sub>The free, open collection of cinematic video hero sections Browse, preview, copy &amp; download production-ready background…</sub></td>
 <td align="right"><b>439</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/desdelinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desdelinux/awesome-odoo"><b>desdelinux/awesome-odoo</b></a><br><sub>A curated list of awesome Odoo resources</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">126</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/flagged"><b>sergiodxa/flagged</b></a><br><sub>Feature Flags for React made easy with hooks, HOC and Render Props</sub></td>
 <td align="right"><b>434</b></td>
 <td align="right">19</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/jpsca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpsca/jinjax"><b>jpsca/jinjax</b></a><br><sub>Server-Side Components with Jinja</sub></td>
 <td align="right"><b>433</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><img src="https://github.com/leonardo-alegria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leonardo-alegria/garlic-llm"><b>leonardo-alegria/garlic-llm</b></a><br><sub>A 27-billion-parameter AI running on a PS4. Offline.</sub></td>
-<td align="right"><b>432</b></td>
-<td align="right">59</td>
-<td>C</td>
-</tr>
-<tr>
 <td align="right">37</td>
 <td><img src="https://github.com/rafaelmardojai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelmardojai/thunderbird-gnome-theme"><b>rafaelmardojai/thunderbird-gnome-theme</b></a><br><sub>A GNOME👣 theme for Thunderbird📨</sub></td>
-<td align="right"><b>426</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">19</td>
 <td>CSS</td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/impresionante-javascript"><b>sergiodxa/impresionante-javascript</b></a><br><sub>Recopilación de links en español sobre JavaScript</sub></td>
 <td align="right"><b>414</b></td>
-<td align="right">145</td>
+<td align="right">144</td>
 <td>—</td>
 </tr>
 <tr>
@@ -740,8 +740,8 @@
 | HTML | 4 | ██▏ | 2.0k | #17 <a href="https://github.com/MineiToshio/CursosPlatzi">MineiToshio/CursosPlatzi</a> |
 | C | 4 | ██▏ | 1.4k | #30 <a href="https://github.com/CoreyKaylor/Lightning.NET">CoreyKaylor/Lightning.NET</a> |
 | Swift | 4 | ██▏ | 1.3k | #24 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
-| No language detected | 4 | ██▏ | 1.2k | #33 <a href="https://github.com/desdelinux/awesome-odoo">desdelinux/awesome-odoo</a> |
-| PHP | 4 | ██▏ | 976 | #31 <a href="https://github.com/mccarlosen/laravel-mpdf">mccarlosen/laravel-mpdf</a> |
+| No language detected | 4 | ██▏ | 1.2k | #34 <a href="https://github.com/desdelinux/awesome-odoo">desdelinux/awesome-odoo</a> |
+| PHP | 4 | ██▏ | 976 | #32 <a href="https://github.com/mccarlosen/laravel-mpdf">mccarlosen/laravel-mpdf</a> |
 | Dart | 4 | ██▏ | 892 | #46 <a href="https://github.com/Frave07/Flutter-Delivery-App">Frave07/Flutter-Delivery-App</a> |
 | C++ | 3 | █▋ | 8.2k | #3 <a href="https://github.com/dcajasn/Riskfolio-Lib">dcajasn/Riskfolio-Lib</a> |
 | Kotlin | 3 | █▋ | 3.5k | #7 <a href="https://github.com/devaige/WheelPicker">devaige/WheelPicker</a> |

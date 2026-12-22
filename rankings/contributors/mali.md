@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/MFOF7310"><img src="https://avatars.githubusercontent.com/u/177466279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MFOF7310"><b>MFOFANA</b></a><br><sub>&#64;MFOF7310 · 9 followers</sub></td>
-<td align="right"><b>4,635</b></td>
-<td align="right">4,598</td>
+<td align="right"><b>4,695</b></td>
+<td align="right">4,658</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">1</td>

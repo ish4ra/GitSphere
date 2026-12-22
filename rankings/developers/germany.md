@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
+| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 890</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/mirayavandiepen"><img src="https://avatars.githubusercontent.com/u/71933266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirayavandiepen"><b>Miraya van Diepen</b></a><br><sub>&#64;mirayavandiepen</sub></td>
-<td align="right"><b>4,902</b></td>
+<td align="right"><b>4,901</b></td>
 <td align="right">123</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
-<td align="right"><b>4,129</b></td>
+<td align="right"><b>4,135</b></td>
 <td align="right">102</td>
 <td><sub>Munich</sub></td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/vas3k"><img src="https://avatars.githubusercontent.com/u/176344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vas3k"><b>Vasily Zubarev</b></a><br><sub>&#64;vas3k</sub></td>
-<td align="right"><b>2,133</b></td>
+<td align="right"><b>2,134</b></td>
 <td align="right">34</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -736,7 +736,7 @@
 | 102 | [Anna Henningsen](https://github.com/addaleax) <sub>&#64;addaleax</sub> | **2,037** | 245 | <sub>Germany</sub> |
 | 103 | [Justin M. Keyes](https://github.com/justinmk) <sub>&#64;justinmk</sub> | **2,034** | 32 | <sub>Berlin</sub> |
 | 104 | [Matthew Honnibal](https://github.com/honnibal) <sub>&#64;honnibal</sub> | **2,024** | 60 | <sub>Berlin</sub> |
-| 105 | [Hynek Schlawack](https://github.com/hynek) <sub>&#64;hynek</sub> | **2,018** | 35 | <sub>Berlin</sub> |
+| 105 | [Hynek Schlawack](https://github.com/hynek) <sub>&#64;hynek</sub> | **2,020** | 35 | <sub>Berlin</sub> |
 | 106 | [Nicole Wolf](https://github.com/joeel561) <sub>&#64;joeel561</sub> | **2,017** | 31 | <sub>Germany</sub> |
 | 107 | [Cédric Scherer](https://github.com/z3tt) <sub>&#64;z3tt</sub> | **2,002** | 55 | <sub>Berlin</sub> |
 | 108 | [Roaa](https://github.com/Roaa94) <sub>&#64;Roaa94</sub> | **2,001** | 31 | <sub>Berlin, Germany</sub> |
@@ -1112,7 +1112,7 @@
 | 470 | [Marcel Bischoff](https://github.com/herrbischoff) <sub>&#64;herrbischoff</sub> | **643** | 38 | <sub>Hamburg, Germany, Earth (Sol)</sub> |
 | 471 | [Matthias Kleine](https://github.com/klein0r) <sub>&#64;klein0r</sub> | **641** | 78 | <sub>Germany</sub> |
 | 472 | [Miao](https://github.com/lemorage) <sub>&#64;lemorage</sub> | **640** | 65 | <sub>Germany</sub> |
-| 473 | [nyk](https://github.com/0xNyk) <sub>&#64;0xNyk</sub> | **638** | 336 | <sub>Remote · Germany</sub> |
+| 473 | [nyk](https://github.com/0xNyk) <sub>&#64;0xNyk</sub> | **639** | 336 | <sub>Remote · Germany</sub> |
 | 474 | [Juan Orduz](https://github.com/juanitorduz) <sub>&#64;juanitorduz</sub> | **637** | 55 | <sub>Berlin</sub> |
 | 475 | [Sandro](https://github.com/SuperSandro2000) <sub>&#64;SuperSandro2000</sub> | **633** | 137 | <sub>Germany</sub> |
 | 476 | [Kerry C.](https://github.com/klcreech) <sub>&#64;klcreech</sub> | **633** | 2 | <sub>Stuttgart, Germany</sub> |

@@ -6,9 +6,9 @@
 "terms": {"count":161,"fingerprint":"161:151a06d9"},
 "termIndex": 27,
 "specIndex": 0,
-"active": {"term":"Yangon","kind":"users","queue":[{"metric":[25000001,50000000],"created":null,"cursor":null,"page":1},{"metric":[0,25000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T08:11:39.750Z","stats":{"splits":2,"leaves":1,"pages":1}},
+"active": {"term":"Yangon","kind":"users","queue":[{"metric":[3125001,6250000],"created":null,"cursor":null,"page":1},{"metric":[0,3125000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T08:11:39.750Z","stats":{"splits":5,"leaves":4,"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":252,"pages":219,"accounts":7322},
+"stats": {"requests":258,"pages":222,"accounts":7322},
 "updatedAt": "2026-12-22T08:11:39.750Z"
 }

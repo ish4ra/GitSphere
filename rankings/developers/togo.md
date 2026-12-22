@@ -737,7 +737,7 @@
 | 103 | [Gounténi Dambé TCHIMBIANDJA](https://github.com/syk1k) <sub>&#64;syk1k</sub> | **15** | 104 | <sub>Lomé, TOGO</sub> |
 | 104 | [Edmond](https://github.com/1Edmond) <sub>&#64;1Edmond</sub> | **15** | 46 | <sub>TOGO</sub> |
 | 105 | [jean de dieu](https://github.com/johnOfGod33) <sub>&#64;johnOfGod33</sub> | **15** | 45 | <sub>Togo</sub> |
-| 106 | [IronSide](https://github.com/Marshall-IronSide) <sub>&#64;Marshall-IronSide</sub> | **15** | 38 | <sub>Lomé-TOGO</sub> |
+| 106 | [IronSide](https://github.com/Marshall-IronSide) <sub>&#64;Marshall-IronSide</sub> | **15** | 39 | <sub>Lomé-TOGO</sub> |
 | 107 | [Dav Kotokou](https://github.com/Kotokou) <sub>&#64;Kotokou</sub> | **15** | 21 | <sub>Lomé, TOGO</sub> |
 | 108 | [ᴀʙᴅᴏᴜ-ᴊᴀʙᴀʀ MIKAILOU](https://github.com/Abdou-Jabar) <sub>&#64;Abdou-Jabar</sub> | **15** | 19 | <sub>Togo</sub> |
 | 109 | [Ørémus](https://github.com/oremuskog) <sub>&#64;oremuskog</sub> | **15** | 19 | <sub>Togo</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 708</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/barnumbirr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/barnumbirr/coinmarketcap"><b>barnumbirr/coinmarketcap</b></a> <sub>archived</sub><br><sub>A python wrapper around the https://coinmarketcap.com API.</sub></td>
 <td align="right"><b>432</b></td>
-<td align="right">104</td>
+<td align="right">103</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/onizet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onizet/html2openxml"><b>onizet/html2openxml</b></a><br><sub>Generate professional OpenXML Word documents from HTML while reusing existing styles, numbering definitions, and corpor…</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>399</b></td>
 <td align="right">131</td>
 <td>C#</td>
 </tr>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 163 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 21 of 144 in round 1.
+- **Location discovery:** term 24 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

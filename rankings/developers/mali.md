@@ -1037,9 +1037,9 @@
 | 395 | [Sourouga Coulibaly](https://github.com/CoulibalySourouga) <sub>&#64;CoulibalySourouga</sub> | **0** | 19 | <sub>Bamako, Mali</sub> |
 | 396 | [dcsambaa](https://github.com/dcsambaa) <sub>&#64;dcsambaa</sub> | **0** | 14 | <sub>Bamako/Mali, Hippodrome</sub> |
 | 397 | [Devle](https://github.com/devle-coder) <sub>&#64;devle-coder</sub> | **0** | 14 | <sub>Mali</sub> |
-| 398 | [Moussa Diakite](https://github.com/moussa2811) <sub>&#64;moussa2811</sub> | **0** | 14 | <sub>Mali</sub> |
-| 399 | [nomad](https://github.com/cepstralspike) <sub>&#64;cepstralspike</sub> | **0** | 13 | <sub>Timbuktu</sub> |
-| 400 | [el-jeff](https://github.com/kone51184a-pixel) <sub>&#64;kone51184a-pixel</sub> | **0** | 13 | <sub>Bamako</sub> |
+| 398 | [el-jeff](https://github.com/kone51184a-pixel) <sub>&#64;kone51184a-pixel</sub> | **0** | 14 | <sub>Bamako</sub> |
+| 399 | [Moussa Diakite](https://github.com/moussa2811) <sub>&#64;moussa2811</sub> | **0** | 14 | <sub>Mali</sub> |
+| 400 | [nomad](https://github.com/cepstralspike) <sub>&#64;cepstralspike</sub> | **0** | 13 | <sub>Timbuktu</sub> |
 | 401 | [Amadou Bamia](https://github.com/Amadoubamia) <sub>&#64;Amadoubamia</sub> | **0** | 12 | <sub>Bamako</sub> |
 | 402 | [Mamadou KONATE](https://github.com/geek-Konate) <sub>&#64;geek-Konate</sub> | **0** | 12 | <sub>Mali</sub> |
 | 403 | [Hamza Sanmo](https://github.com/HamzaSANMO) <sub>&#64;HamzaSANMO</sub> | **0** | 12 | <sub>Bamako-Mali</sub> |

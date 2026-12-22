@@ -782,7 +782,7 @@
 | 148 | [aismai](https://github.com/aismai) <sub>&#64;aismai</sub> | **7** | 26 | <sub>Antarctica</sub> |
 | 149 | [Troy Zhongyi Learning](https://github.com/zhang-zhongyi) <sub>&#64;zhang-zhongyi</sub> | **7** | 20 | <sub>Vinson Massif, Antarctica</sub> |
 | 150 | [Rijalou-Llah](https://github.com/Rijalou-Llah) <sub>&#64;Rijalou-Llah</sub> | **7** | 18 | <sub>Antarctica</sub> |
-| 151 | [Christopher Chang](https://github.com/George-102) <sub>&#64;George-102</sub> | **7** | 13 | <sub>Antarctica</sub> |
+| 151 | [Christopher Chang](https://github.com/George-102) <sub>&#64;George-102</sub> | **7** | 14 | <sub>Antarctica</sub> |
 | 152 | [user](https://github.com/iD-An) <sub>&#64;iD-An</sub> | **7** | 10 | <sub>Antarctica</sub> |
 | 153 | [Infinityvy](https://github.com/Infinityvy) <sub>&#64;Infinityvy</sub> | **7** | 10 | <sub>Antarctica</sub> |
 | 154 | [whystars](https://github.com/whystars) <sub>&#64;whystars</sub> | **7** | 10 | <sub>Antarctica</sub> |

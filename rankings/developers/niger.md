@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/ramanesdr"><img src="https://avatars.githubusercontent.com/u/98531797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramanesdr"><b>Abdourahamane Saley Haougui</b></a><br><sub>&#64;ramanesdr</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><sub>Niamey</sub></td>
 </tr>
 <tr>
@@ -761,8 +761,8 @@
 | 127 | [Torfik07](https://github.com/Torfik07) <sub>&#64;Torfik07</sub> | **2** | 0 | <sub>Niger</sub> |
 | 128 | [zeud](https://github.com/zeud) <sub>&#64;zeud</sub> | **1** | 61 | <sub>Niamey/Niger</sub> |
 | 129 | [Omar Farouk](https://github.com/Phnix01) <sub>&#64;Phnix01</sub> | **1** | 46 | <sub>Niger</sub> |
-| 130 | [NETMORPHUS](https://github.com/netmophus) <sub>&#64;netmophus</sub> | **1** | 45 | <sub>Niamey</sub> |
-| 131 | [Mohamed Adoungouss Ibrahim](https://github.com/Life-Is-Nothing) <sub>&#64;Life-Is-Nothing</sub> | **1** | 42 | <sub>Niamey, Niger</sub> |
+| 130 | [Mohamed Adoungouss Ibrahim](https://github.com/Life-Is-Nothing) <sub>&#64;Life-Is-Nothing</sub> | **1** | 42 | <sub>Niamey, Niger</sub> |
+| 131 | [NETMORPHUS](https://github.com/netmophus) <sub>&#64;netmophus</sub> | **1** | 42 | <sub>Niamey</sub> |
 | 132 | [Souleymane Abdou](https://github.com/ahsouleymane) <sub>&#64;ahsouleymane</sub> | **1** | 41 | <sub>Banifandou, Niamey</sub> |
 | 133 | [Aboubacar Youssif](https://github.com/youss-uiux) <sub>&#64;youss-uiux</sub> | **1** | 35 | <sub>Niamey Niger</sub> |
 | 134 | [ISSA IBRAHIM Moubarak](https://github.com/IssaIbrahimMoubarak) <sub>&#64;IssaIbrahimMoubarak</sub> | **1** | 21 | <sub>Niamey-Niger</sub> |

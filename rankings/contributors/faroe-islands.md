@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>22 Dec 2025</b> to <b>22 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/hermanwjacobsen"><img src="https://avatars.githubusercontent.com/u/12596152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hermanwjacobsen"><b>Herman W. Jacobsen</b></a><br><sub>&#64;hermanwjacobsen · 1 followers</sub></td>
-<td align="right"><b>2,246</b></td>
-<td align="right">2,238</td>
+<td align="right"><b>2,050</b></td>
+<td align="right">2,043</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/kruseio"><img src="https://avatars.githubusercontent.com/u/46799551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kruseio"><b>Ragnar Kruse</b></a><br><sub>&#64;kruseio · 189 followers</sub></td>
-<td align="right"><b>1,017</b></td>
-<td align="right">956</td>
+<td align="right"><b>1,070</b></td>
+<td align="right">1,009</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">51</td>

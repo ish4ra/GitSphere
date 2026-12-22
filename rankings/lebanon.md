@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/FouadRaheb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FouadRaheb/Regram-for-Instagram"><b>FouadRaheb/Regram-for-Instagram</b></a><br><sub>The all-in-one tweak for Instagram</sub></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>419</b></td>
 <td align="right">33</td>
 <td>—</td>
 </tr>
