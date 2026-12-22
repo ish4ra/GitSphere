@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/kechankrisna.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kechankrisna/flutter_responsive_table"><b>kechankrisna/flutter&#95;responsive&#95;table</b></a></td>
 <td align="right"><b>59</b></td>
-<td align="right">25</td>
+<td align="right">24</td>
 <td>Dart</td>
 </tr>
 <tr>

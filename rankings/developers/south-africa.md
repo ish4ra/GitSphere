@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 731</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,14 +151,14 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/ghost2468developer"><img src="https://avatars.githubusercontent.com/u/160495796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ghost2468developer"><b>Kenneth Siyabonga Ncube</b></a><br><sub>&#64;ghost2468developer</sub></td>
-<td align="right"><b>690</b></td>
+<td align="right"><b>689</b></td>
 <td align="right">64</td>
 <td><sub>Johannesburg, Gauteng, SA</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/nophora"><img src="https://avatars.githubusercontent.com/u/60358782?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nophora"><b>Siphosethu Nongwe</b></a><br><sub>&#64;nophora</sub></td>
-<td align="right"><b>665</b></td>
+<td align="right"><b>666</b></td>
 <td align="right">68</td>
 <td><sub>South Africa, Cape Town</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/QMS85"><img src="https://avatars.githubusercontent.com/u/72918619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QMS85"><b>Jonathan Peters</b></a><br><sub>&#64;QMS85</sub></td>
-<td align="right"><b>610</b></td>
+<td align="right"><b>608</b></td>
 <td align="right">153</td>
 <td><sub>Western Cape. South Africa</sub></td>
 </tr>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/morristech"><img src="https://avatars.githubusercontent.com/u/619183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morristech"><b>Wade</b></a><br><sub>&#64;morristech</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">15,270</td>
 <td><sub>Cape Town, ZA</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/bright-spark"><img src="https://avatars.githubusercontent.com/u/5949436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bright-spark"><b>Myburgh</b></a><br><sub>&#64;bright-spark</sub></td>
-<td align="right"><b>531</b></td>
+<td align="right"><b>529</b></td>
 <td align="right">1,531</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 642</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 646</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -949,8 +949,8 @@
 | 307 | [Kamal Khalaf](https://github.com/KamalKhalaf) <sub>&#64;KamalKhalaf</sub> | **3** | 47 | <sub>Bahrain</sub> |
 | 308 | [Fadhel Alsaegh](https://github.com/fadelyking) <sub>&#64;fadelyking</sub> | **3** | 45 | <sub>Bahrain</sub> |
 | 309 | [Code Crafter](https://github.com/codecrafter05) <sub>&#64;codecrafter05</sub> | **3** | 40 | <sub>Manama, Bahrain</sub> |
-| 310 | [حسن سديف &#124; Hasan Sdaif](https://github.com/hasan-sdaif) <sub>&#64;hasan-sdaif</sub> | **3** | 35 | <sub>Bahrain</sub> |
-| 311 | [Eng-Abdelhakeem Qotob](https://github.com/abdelhakiam) <sub>&#64;abdelhakiam</sub> | **3** | 34 | <sub>Bahrain</sub> |
+| 310 | [Eng-Abdelhakeem Qotob](https://github.com/abdelhakiam) <sub>&#64;abdelhakiam</sub> | **3** | 34 | <sub>Bahrain</sub> |
+| 311 | [حسن سديف &#124; Hasan Sdaif](https://github.com/hasan-sdaif) <sub>&#64;hasan-sdaif</sub> | **3** | 34 | <sub>Bahrain</sub> |
 | 312 | [Ghassan Yusuf](https://github.com/GhassanYusuf) <sub>&#64;GhassanYusuf</sub> | **3** | 31 | <sub>Kingdom Of Bahrain</sub> |
 | 313 | [Sameh El Sayed Rajab](https://github.com/sameh0el0sayed) <sub>&#64;sameh0el0sayed</sub> | **3** | 31 | <sub>Bahrain</sub> |
 | 314 | [iret33](https://github.com/iret33) <sub>&#64;iret33</sub> | **3** | 29 | <sub>Bahrain</sub> |

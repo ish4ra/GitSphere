@@ -5,7 +5,7 @@
 "country": {"code":"PS","name":"Palestine","slug":"palestine"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":73,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":141,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":73,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":141,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTkzMzc0Njg=","name":"responsive-viewer","nameWithOwner":"skmail/responsive-viewer","url":"https://github.com/skmail/responsive-viewer","description":"Responsive Viewer - chrome extension to show multiple screens in one view.","stars":848,"forks":94,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2019-07-28T21:09:40Z","pushedAt":"2025-10-12T08:46:47Z","archived":false,"owner":{"login":"skmail","name":null,"type":"User","url":"https://github.com/skmail","location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyODk1NTYyMjY=","name":"headers-css","nameWithOwner":"shadeed/headers-css","url":"https://github.com/shadeed/headers-css","description":"The blueprint HTML and CSS for 17+ website headers","stars":518,"forks":80,"primaryLanguage":"HTML","license":null,"createdAt":"2020-08-22T19:47:35Z","pushedAt":"2020-11-01T10:01:01Z","archived":false,"owner":{"login":"shadeed","name":"Ahmad Shadeed","type":"User","url":"https://github.com/shadeed","location":"Tulkarm, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOGImdCQ","name":"elancer","nameWithOwner":"msafadi/elancer","url":"https://github.com/msafadi/elancer","description":"eLancer","stars":15,"forks":3,"primaryLanguage":"PHP","license":null,"createdAt":"2021-09-29T12:48:39Z","pushedAt":"2022-05-21T17:22:57Z","archived":false,"owner":{"login":"msafadi","name":"Mohammed Safadi","type":"User","url":"https://github.com/msafadi","location":"Gaza, Palestine","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOJ4f9yg","name":"ChatSystem-FullStack","nameWithOwner":"Mo7ammadAbuSafat/ChatSystem-FullStack","url":"https://github.com/Mo7ammadAbuSafat/ChatSystem-FullStack","description":"Chat System is a modern chat application that allows users to have real-time conversations with each other. The project is built using .NET Core for the backen…","stars":15,"forks":2,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2023-07-06T20:41:01Z","pushedAt":"2023-08-11T21:27:16Z","archived":false,"owner":{"login":"Mo7ammadAbuSafat","name":"Mohammad AbuSafat","type":"User","url":"https://github.com/Mo7ammadAbuSafat","location":"Palestine","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "1ba9c72fb98ec078",
-"updatedAt": "2026-12-22T07:50:40.035Z",
+"contentHash": "cad5abfb90c01610",
+"updatedAt": "2026-12-22T12:08:54.814Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-22T07:50:40.035Z"
+"generatedAt": "2026-12-22T12:08:54.814Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 849</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jkdevcode"><img src="https://avatars.githubusercontent.com/u/174388386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jkdevcode"><b>Dario Zamora</b></a><br><sub>&#64;jkdevcode</sub></td>
-<td align="right"><b>7,796</b></td>
+<td align="right"><b>7,797</b></td>
 <td align="right">39</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/CsarGomez"><img src="https://avatars.githubusercontent.com/u/5133753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CsarGomez"><b>Cesar Gomez</b></a><br><sub>&#64;CsarGomez</sub></td>
-<td align="right"><b>558</b></td>
+<td align="right"><b>556</b></td>
 <td align="right">19</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/NietoDeveloper"><img src="https://avatars.githubusercontent.com/u/135185791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NietoDeveloper"><b>Manuel Nieto</b></a><br><sub>&#64;NietoDeveloper</sub></td>
-<td align="right"><b>505</b></td>
-<td align="right">41</td>
-<td><sub>Bogota, Colombia</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/musartedev"><img src="https://avatars.githubusercontent.com/u/22798836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musartedev"><b>Mariangélica Useche</b></a><br><sub>&#64;musartedev</sub></td>
 <td align="right"><b>504</b></td>
 <td align="right">48</td>
 <td><sub>Currently Living in Bogotá, CO.</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/NietoDeveloper"><img src="https://avatars.githubusercontent.com/u/135185791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NietoDeveloper"><b>Manuel Nieto</b></a><br><sub>&#64;NietoDeveloper</sub></td>
+<td align="right"><b>503</b></td>
+<td align="right">41</td>
+<td><sub>Bogota, Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

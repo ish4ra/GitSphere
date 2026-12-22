@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 742</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 751</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -863,8 +863,8 @@
 | 229 | [Erik Masný](https://github.com/erikgreasy) <sub>&#64;erikgreasy</sub> | **37** | 58 | <sub>Bratislava, Slovakia</sub> |
 | 230 | [Tibor Repček](https://github.com/tiborepcek) <sub>&#64;tiborepcek</sub> | **37** | 47 | <sub>Liptovský Mikuláš, Slovakia</sub> |
 | 231 | [Miroslav Pivovarsky](https://github.com/johnyHV) <sub>&#64;johnyHV</sub> | **37** | 33 | <sub>Slovakia</sub> |
-| 232 | [Samuel Molnar](https://github.com/smolnar) <sub>&#64;smolnar</sub> | **37** | 24 | <sub>Bratislava, Slovakia</sub> |
-| 233 | [Zoltán Žiak](https://github.com/ZoloZiak) <sub>&#64;ZoloZiak</sub> | **37** | 24 | <sub>Slovakia</sub> |
+| 232 | [Zoltán Žiak](https://github.com/ZoloZiak) <sub>&#64;ZoloZiak</sub> | **37** | 25 | <sub>Slovakia</sub> |
+| 233 | [Samuel Molnar](https://github.com/smolnar) <sub>&#64;smolnar</sub> | **37** | 24 | <sub>Bratislava, Slovakia</sub> |
 | 234 | [Martin Bórik](https://github.com/mborik) <sub>&#64;mborik</sub> | **37** | 19 | <sub>Slovakia</sub> |
 | 235 | [Pu](https://github.com/Puv1s) <sub>&#64;Puv1s</sub> | **37** | 19 | <sub>Slovakia</sub> |
 | 236 | [ismaresedfr](https://github.com/ismaresedfr) <sub>&#64;ismaresedfr</sub> | **37** | 16 | <sub>Slovakia</sub> |

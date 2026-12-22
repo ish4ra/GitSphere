@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 815</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,14 +179,14 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/stevsharp"><img src="https://avatars.githubusercontent.com/u/1948318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevsharp"><b>Spyros Ponaris</b></a><br><sub>&#64;stevsharp</sub></td>
-<td align="right"><b>673</b></td>
+<td align="right"><b>672</b></td>
 <td align="right">134</td>
 <td><sub>Athens Greece</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/sisyphus-dev-ai"><img src="https://avatars.githubusercontent.com/u/238992291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sisyphus-dev-ai"><b>Dori</b></a><br><sub>&#64;sisyphus-dev-ai</sub></td>
-<td align="right"><b>670</b></td>
+<td align="right"><b>671</b></td>
 <td align="right">0</td>
 <td><sub>Ephyra, Thesprotia</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/dkapt"><img src="https://avatars.githubusercontent.com/u/126360859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dkapt"><b>Dimitrios Kapetanios</b></a><br><sub>&#64;dkapt</sub></td>
-<td align="right"><b>616</b></td>
+<td align="right"><b>614</b></td>
 <td align="right">10</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/edisleka"><img src="https://avatars.githubusercontent.com/u/88153881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edisleka"><b>Edis Leka</b></a><br><sub>&#64;edisleka</sub></td>
-<td align="right"><b>542</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">42</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -256,14 +256,14 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/7uture"><img src="https://avatars.githubusercontent.com/u/187107836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7uture"><b>seven</b></a><br><sub>&#64;7uture</sub></td>
-<td align="right"><b>542</b></td>
+<td align="right"><b>541</b></td>
 <td align="right">1</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/dimikara"><img src="https://avatars.githubusercontent.com/u/8607482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dimikara"><b>Dimitra Karamperi</b></a><br><sub>&#64;dimikara</sub></td>
-<td align="right"><b>507</b></td>
+<td align="right"><b>506</b></td>
 <td align="right">156</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -921,7 +921,7 @@
 | 279 | [Eleftherios Kosmas](https://github.com/elkos) <sub>&#64;elkos</sub> | **90** | 16 | <sub>Athens, Greece</sub> |
 | 280 | [Andreas Karabetian](https://github.com/adreaskar) <sub>&#64;adreaskar</sub> | **90** | 9 | <sub>Greece</sub> |
 | 281 | [Georgios Soloupis](https://github.com/farmaker47) <sub>&#64;farmaker47</sub> | **89** | 109 | <sub>Greece</sub> |
-| 282 | [Dimosthenis Kaponis](https://github.com/cosmix) <sub>&#64;cosmix</sub> | **89** | 36 | <sub>Athens, Greece</sub> |
+| 282 | [Dimosthenis Kaponis](https://github.com/cosmix) <sub>&#64;cosmix</sub> | **89** | 37 | <sub>Athens, Greece</sub> |
 | 283 | [DaRk&#95;dOg](https://github.com/boubounokefalos) <sub>&#64;boubounokefalos</sub> | **89** | 12 | <sub>Greece</sub> |
 | 284 | [Aggis Panagiotis](https://github.com/Panos32gr) <sub>&#64;Panos32gr</sub> | **89** | 7 | <sub>Kavala, Greece</sub> |
 | 285 | [George Prokopakis](https://github.com/gprok) <sub>&#64;gprok</sub> | **88** | 44 | <sub>Athens, Greece</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,361 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,362 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

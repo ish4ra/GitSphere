@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/sarahzoulinyan"><img src="https://avatars.githubusercontent.com/u/10871389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarahzoulinyan"><b>Sarah Zou</b></a><br><sub>&#64;sarahzoulinyan</sub></td>
+<td align="right"><b>691</b></td>
+<td align="right">31</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/marksantiago290"><img src="https://avatars.githubusercontent.com/u/133281370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marksantiago290"><b>MARK</b></a><br><sub>&#64;marksantiago290</sub></td>
 <td align="right"><b>677</b></td>
 <td align="right">100</td>
 <td><sub>Angeles, Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/sarahzoulinyan"><img src="https://avatars.githubusercontent.com/u/10871389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sarahzoulinyan"><b>Sarah Zou</b></a><br><sub>&#64;sarahzoulinyan</sub></td>
-<td align="right"><b>676</b></td>
-<td align="right">31</td>
-<td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -172,15 +172,15 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Gerald200422"><img src="https://avatars.githubusercontent.com/u/177162394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gerald200422"><b>Gerald P. Balete</b></a><br><sub>&#64;Gerald200422</sub></td>
-<td align="right"><b>638</b></td>
+<td align="right"><b>637</b></td>
 <td align="right">4</td>
 <td><sub>Metro Manila Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/exezick"><img src="https://avatars.githubusercontent.com/u/32317351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/exezick"><b>Exequiel Vibar</b></a><br><sub>&#64;exezick</sub></td>
-<td align="right"><b>632</b></td>
-<td align="right">9</td>
+<td align="right"><b>635</b></td>
+<td align="right">10</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/RyannKim327"><img src="https://avatars.githubusercontent.com/u/46703268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RyannKim327"><b>あゆみ</b></a><br><sub>&#64;RyannKim327</sub></td>
-<td align="right"><b>615</b></td>
+<td align="right"><b>614</b></td>
 <td align="right">155</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -214,15 +214,15 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/ZenXen7"><img src="https://avatars.githubusercontent.com/u/119471599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZenXen7"><b>KC</b></a><br><sub>&#64;ZenXen7</sub></td>
-<td align="right"><b>575</b></td>
+<td align="right"><b>576</b></td>
 <td align="right">50</td>
 <td><sub>Cebu City, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/JohnAxel04"><img src="https://avatars.githubusercontent.com/u/224013364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnAxel04"><b>John Axel De Leon</b></a><br><sub>&#64;JohnAxel04</sub></td>
-<td align="right"><b>573</b></td>
-<td align="right">49</td>
+<td align="right"><b>575</b></td>
+<td align="right">50</td>
 <td><sub>Lucena City,Quezon</sub></td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/jgudo"><img src="https://avatars.githubusercontent.com/u/30772059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgudo"><b>Julius Guevarra</b></a><br><sub>&#64;jgudo</sub></td>
-<td align="right"><b>545</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">89</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -248,38 +248,38 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/shipcod3"><img src="https://avatars.githubusercontent.com/u/3483615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shipcod3"><b>Jay Turla</b></a><br><sub>&#64;shipcod3</sub></td>
-<td align="right"><b>518</b></td>
-<td align="right">160</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/prxncxss03"><img src="https://avatars.githubusercontent.com/u/84000523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prxncxss03"><b>Princess Pocon</b></a><br><sub>&#64;prxncxss03</sub></td>
-<td align="right"><b>517</b></td>
-<td align="right">25</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/AlizerUncaged"><img src="https://avatars.githubusercontent.com/u/86959368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlizerUncaged"><b>Alizer</b></a><br><sub>&#64;AlizerUncaged</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">87</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><a href="https://github.com/bestengineer1112"><img src="https://avatars.githubusercontent.com/u/97046933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestengineer1112"><b>Kai Morgan</b></a><br><sub>&#64;bestengineer1112</sub></td>
-<td align="right"><b>505</b></td>
-<td align="right">40</td>
-<td><sub>Phillipines</sub></td>
+<td align="right">34</td>
+<td><a href="https://github.com/shipcod3"><img src="https://avatars.githubusercontent.com/u/3483615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shipcod3"><b>Jay Turla</b></a><br><sub>&#64;shipcod3</sub></td>
+<td align="right"><b>519</b></td>
+<td align="right">160</td>
+<td><sub>Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">35</td>
+<td><a href="https://github.com/prxncxss03"><img src="https://avatars.githubusercontent.com/u/84000523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prxncxss03"><b>Princess Pocon</b></a><br><sub>&#64;prxncxss03</sub></td>
+<td align="right"><b>516</b></td>
+<td align="right">25</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/AeolusUX"><img src="https://avatars.githubusercontent.com/u/153573107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AeolusUX"><b>AeolusUX</b></a><br><sub>&#64;AeolusUX</sub></td>
 <td align="right"><b>504</b></td>
 <td align="right">43</td>
 <td><sub>Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/bestengineer1112"><img src="https://avatars.githubusercontent.com/u/97046933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestengineer1112"><b>Kai Morgan</b></a><br><sub>&#64;bestengineer1112</sub></td>
+<td align="right"><b>503</b></td>
+<td align="right">40</td>
+<td><sub>Phillipines</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,390 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,412 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

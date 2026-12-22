@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
+| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/slick-codes"><img src="https://avatars.githubusercontent.com/u/49281230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slick-codes"><b>Paul Ezekiel-Hart</b></a><br><sub>&#64;slick-codes</sub></td>
-<td align="right"><b>700</b></td>
+<td align="right"><b>699</b></td>
 <td align="right">48</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/danmaster01"><img src="https://avatars.githubusercontent.com/u/137842870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danmaster01"><b>horlar</b></a><br><sub>&#64;danmaster01</sub></td>
-<td align="right"><b>686</b></td>
+<td align="right"><b>685</b></td>
 <td align="right">16</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -277,23 +277,23 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/brianobot"><img src="https://avatars.githubusercontent.com/u/64747636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianobot"><b>Brian オボット</b></a><br><sub>&#64;brianobot</sub></td>
-<td align="right"><b>629</b></td>
+<td align="right"><b>628</b></td>
 <td align="right">158</td>
 <td><sub>Lagos</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/Ayoola-tech2024"><img src="https://avatars.githubusercontent.com/u/184630698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoola-tech2024"><b>Ayoola Damisile Ayooluwa</b></a><br><sub>&#64;Ayoola-tech2024</sub></td>
+<td align="right"><b>624</b></td>
+<td align="right">83</td>
+<td><sub>Ondo, Nigeria.</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/sammykingx"><img src="https://avatars.githubusercontent.com/u/105255167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammykingx"><b>Iyebhora Samuel E.</b></a><br><sub>&#64;sammykingx</sub></td>
 <td align="right"><b>622</b></td>
 <td align="right">38</td>
 <td><sub>Lagos, Nigeria</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/Ayoola-tech2024"><img src="https://avatars.githubusercontent.com/u/184630698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayoola-tech2024"><b>Ayoola Damisile Ayooluwa</b></a><br><sub>&#64;Ayoola-tech2024</sub></td>
-<td align="right"><b>615</b></td>
-<td align="right">82</td>
-<td><sub>Ondo, Nigeria.</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/blesinhub"><img src="https://avatars.githubusercontent.com/u/227793909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blesinhub"><b>Ibe Blessing .C.</b></a><br><sub>&#64;blesinhub</sub></td>
-<td align="right"><b>585</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">18</td>
 <td><sub>Nigeria</sub></td>
 </tr>

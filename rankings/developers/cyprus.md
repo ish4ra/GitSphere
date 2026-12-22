@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 760</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 767</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -777,11 +777,11 @@
 | 143 | [Devrim Seral](https://github.com/dseral) <sub>&#64;dseral</sub> | **60** | 5 | <sub>Cyprus</sub> |
 | 144 | [zouglas](https://github.com/zouglasteo) <sub>&#64;zouglasteo</sub> | **59** | 12 | <sub>cyprus</sub> |
 | 145 | [Andrei Zavgorodnii](https://github.com/zavgorodnii) <sub>&#64;zavgorodnii</sub> | **58** | 29 | <sub>Cyprus</sub> |
-| 146 | [Mikhail](https://github.com/Connormiha) <sub>&#64;Connormiha</sub> | **57** | 157 | <sub>Cyprus</sub> |
-| 147 | [Jesse Clark](https://github.com/jessgusclark) <sub>&#64;jessgusclark</sub> | **57** | 84 | <sub>Nicosia, Cyprus</sub> |
-| 148 | [Leonid Mamchenkov](https://github.com/mamchenkov) <sub>&#64;mamchenkov</sub> | **57** | 43 | <sub>Limassol, Cyprus</sub> |
-| 149 | [Alexander Karaev](https://github.com/Smertig) <sub>&#64;Smertig</sub> | **57** | 27 | <sub>Cyprus</sub> |
-| 150 | [Martin Schrodt](https://github.com/spheenik) <sub>&#64;spheenik</sub> | **57** | 0 | <sub>Κύπρος</sub> |
+| 146 | [Jesse Clark](https://github.com/jessgusclark) <sub>&#64;jessgusclark</sub> | **57** | 84 | <sub>Nicosia, Cyprus</sub> |
+| 147 | [Leonid Mamchenkov](https://github.com/mamchenkov) <sub>&#64;mamchenkov</sub> | **57** | 43 | <sub>Limassol, Cyprus</sub> |
+| 148 | [Alexander Karaev](https://github.com/Smertig) <sub>&#64;Smertig</sub> | **57** | 27 | <sub>Cyprus</sub> |
+| 149 | [Martin Schrodt](https://github.com/spheenik) <sub>&#64;spheenik</sub> | **57** | 0 | <sub>Κύπρος</sub> |
+| 150 | [Mikhail](https://github.com/Connormiha) <sub>&#64;Connormiha</sub> | **56** | 157 | <sub>Cyprus</sub> |
 | 151 | [Raf](https://github.com/iamraf) <sub>&#64;iamraf</sub> | **56** | 22 | <sub>Cyprus</sub> |
 | 152 | [Konstantin](https://github.com/sakost) <sub>&#64;sakost</sub> | **55** | 63 | <sub>Cyprus</sub> |
 | 153 | [Natasha Tatenda Chirombe](https://github.com/NATASHA-ct) <sub>&#64;NATASHA-ct</sub> | **54** | 61 | <sub>CYPRUS</sub> |

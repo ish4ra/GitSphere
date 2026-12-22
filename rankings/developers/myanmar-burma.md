@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 646</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 653</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/august-rainn-dev"><img src="https://avatars.githubusercontent.com/u/121974333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/august-rainn-dev"><b>august rainn</b></a><br><sub>&#64;august-rainn-dev</sub></td>
-<td align="right"><b>522</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">0</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -835,14 +835,14 @@
 | 201 | [Aung Myo Aye](https://github.com/AungMyoAyeDev) <sub>&#64;AungMyoAyeDev</sub> | **28** | 36 | <sub>Mandalay,Myanmar</sub> |
 | 202 | [duckeydev](https://github.com/duckeydev) <sub>&#64;duckeydev</sub> | **28** | 31 | <sub>Yangon, Myanmar</sub> |
 | 203 | [Oungseik](https://github.com/Oungseik) <sub>&#64;Oungseik</sub> | **28** | 21 | <sub>Mawlamyine, Mon State, Myanmar</sub> |
-| 204 | [Phone Myint Myat](https://github.com/bhonemyintmyat) <sub>&#64;bhonemyintmyat</sub> | **28** | 18 | <sub>Myanmar</sub> |
-| 205 | [Ye Andrew Htet](https://github.com/yellhtet-ux) <sub>&#64;yellhtet-ux</sub> | **28** | 18 | <sub>Maymyo/Myanmar</sub> |
-| 206 | [mm-digital-solutions](https://github.com/mm-digital-solutions) <sub>&#64;mm-digital-solutions</sub> | **28** | 0 | <sub>Yangon, Myanmar</sub> |
-| 207 | [Yan](https://github.com/mrlinnth) <sub>&#64;mrlinnth</sub> | **27** | 44 | <sub>Yangon, Myanmar</sub> |
-| 208 | [Hlaing Hpone](https://github.com/HlaingHpone1) <sub>&#64;HlaingHpone1</sub> | **27** | 31 | <sub>Yangon, Myanmar</sub> |
-| 209 | [Kyaw Zin Thant](https://github.com/KyawZin-boop) <sub>&#64;KyawZin-boop</sub> | **27** | 29 | <sub>Yangon, Myanmar</sub> |
-| 210 | [Min Thiha Aung (James)](https://github.com/MgThiha-Coding) <sub>&#64;MgThiha-Coding</sub> | **27** | 20 | <sub>Mandalay , Burma</sub> |
-| 211 | [Myat Min Aung](https://github.com/myatminag) <sub>&#64;myatminag</sub> | **27** | 20 | <sub>Yangon, Myanmar</sub> |
+| 204 | [Myat Min Aung](https://github.com/myatminag) <sub>&#64;myatminag</sub> | **28** | 20 | <sub>Yangon, Myanmar</sub> |
+| 205 | [Phone Myint Myat](https://github.com/bhonemyintmyat) <sub>&#64;bhonemyintmyat</sub> | **28** | 18 | <sub>Myanmar</sub> |
+| 206 | [Ye Andrew Htet](https://github.com/yellhtet-ux) <sub>&#64;yellhtet-ux</sub> | **28** | 18 | <sub>Maymyo/Myanmar</sub> |
+| 207 | [mm-digital-solutions](https://github.com/mm-digital-solutions) <sub>&#64;mm-digital-solutions</sub> | **28** | 0 | <sub>Yangon, Myanmar</sub> |
+| 208 | [Yan](https://github.com/mrlinnth) <sub>&#64;mrlinnth</sub> | **27** | 44 | <sub>Yangon, Myanmar</sub> |
+| 209 | [Hlaing Hpone](https://github.com/HlaingHpone1) <sub>&#64;HlaingHpone1</sub> | **27** | 31 | <sub>Yangon, Myanmar</sub> |
+| 210 | [Kyaw Zin Thant](https://github.com/KyawZin-boop) <sub>&#64;KyawZin-boop</sub> | **27** | 29 | <sub>Yangon, Myanmar</sub> |
+| 211 | [Min Thiha Aung (James)](https://github.com/MgThiha-Coding) <sub>&#64;MgThiha-Coding</sub> | **27** | 20 | <sub>Mandalay , Burma</sub> |
 | 212 | [Aung Pyae Phyo](https://github.com/AungPyae-Phyo) <sub>&#64;AungPyae-Phyo</sub> | **27** | 16 | <sub>Yangon, Myanmar</sub> |
 | 213 | [Pyae Nyein Chan](https://github.com/PyaeNyeinChan) <sub>&#64;PyaeNyeinChan</sub> | **27** | 13 | <sub>Myanmar</sub> |
 | 214 | [Vijay Kumar](https://github.com/VijayKumarKTG) <sub>&#64;VijayKumarKTG</sub> | **27** | 7 | <sub>Mandalay, Myanmar</sub> |

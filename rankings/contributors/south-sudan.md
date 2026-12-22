@@ -449,15 +449,6 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/elobijo"><img src="https://avatars.githubusercontent.com/u/56922160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elobijo"><b>elobijo</b></a><br><sub>&#64;elobijo · 5 followers</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">28</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/Ambassador14"><img src="https://avatars.githubusercontent.com/u/113186824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ambassador14"><b>Samuel Yokwe Keri</b></a><br><sub>&#64;Ambassador14 · 0 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">25</td>
@@ -466,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/mangardeng"><img src="https://avatars.githubusercontent.com/u/205652122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mangardeng"><b>Mangar William Nyok</b></a><br><sub>&#64;mangardeng · 0 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">24</td>
@@ -475,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/De-greenBird"><img src="https://avatars.githubusercontent.com/u/184330407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/De-greenBird"><b>Emmanuel khamis Victor Loya</b></a><br><sub>&#64;De-greenBird · 1 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">23</td>
@@ -484,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/Emmajoe44"><img src="https://avatars.githubusercontent.com/u/142945555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmajoe44"><b>Emmanuel Joseph</b></a><br><sub>&#64;Emmajoe44 · 1 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">22</td>
@@ -493,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/healthfocus-hub"><img src="https://avatars.githubusercontent.com/u/359305268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/healthfocus-hub"><b>Emmanuel</b></a><br><sub>&#64;healthfocus-hub · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">24</td>
@@ -502,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/williamspachuol-tech"><img src="https://avatars.githubusercontent.com/u/256601205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/williamspachuol-tech"><b>Williams Pachuol</b></a><br><sub>&#64;williamspachuol-tech · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">24</td>
@@ -511,10 +502,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/melvinocta103-cloud"><img src="https://avatars.githubusercontent.com/u/268964397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melvinocta103-cloud"><b>darklord</b></a><br><sub>&#64;melvinocta103-cloud · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">15</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/elobijo"><img src="https://avatars.githubusercontent.com/u/56922160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elobijo"><b>elobijo</b></a><br><sub>&#64;elobijo · 5 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

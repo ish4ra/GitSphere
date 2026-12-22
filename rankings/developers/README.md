@@ -75,7 +75,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 22 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 1,000 | 8.3k | <sub>&#64;DandelionSprout · 456</sub> |
 | 23 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 1,000 | 7.9k | <sub>&#64;Mardo-k12 · 700</sub> |
 | 24 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟡 444 | 7.2k | <sub>&#64;Shipow · 901</sub> |
-| 25 | 🇲🇺 [Mauritius](./mauritius.md) | 🟡 1,000 | 6.8k | <sub>&#64;Abdur-rahmaanJ · 730</sub> |
+| 25 | 🇲🇺 [Mauritius](./mauritius.md) | 🟡 1,000 | 6.8k | <sub>&#64;Abdur-rahmaanJ · 729</sub> |
 | 26 | 🇸🇩 [Sudan](./sudan.md) | 🟡 1,000 | 5.8k | <sub>&#64;sealsoro · 438</sub> |
 | 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 1,000 | 5.4k | <sub>&#64;Langageneo · 409</sub> |
 | 28 | 🇹🇬 [Togo](./togo.md) | 🟢 1,000 | 4.6k | <sub>&#64;bekmarc · 375</sub> |
@@ -245,7 +245,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 9 | 🇬🇹 [Guatemala](./guatemala.md) | 🟡 1,000 | 8.7k | <sub>&#64;ykro · 438</sub> |
 | 10 | 🇹🇹 [Trinidad &amp; Tobago](./trinidad-tobago.md) | 🟢 854 | 7.3k | <sub>&#64;Spartanlasergun · 1.6k</sub> |
 | 11 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 1,000 | 7.3k | <sub>&#64;CrisLottz · 2.1k</sub> |
-| 12 | 🇭🇳 [Honduras](./honduras.md) | 🟡 1,000 | 6.4k | <sub>&#64;Siumauricio · 631</sub> |
+| 12 | 🇭🇳 [Honduras](./honduras.md) | 🟡 1,000 | 6.4k | <sub>&#64;Siumauricio · 632</sub> |
 | 13 | 🇨🇺 [Cuba](./cuba.md) | 🟡 1,000 | 6.3k | <sub>&#64;apiad · 459</sub> |
 | 14 | 🇬🇩 [Grenada](./grenada.md) | 🟢 1,000 | 5.5k | <sub>&#64;bukosabino · 678</sub> |
 | 15 | 🇵🇦 [Panama](./panama.md) | 🟡 1,000 | 4.4k | <sub>&#64;alebeta06 · 362</sub> |
@@ -260,7 +260,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 24 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟢 84 | 732 | <sub>&#64;justmoon · 557</sub> |
 | 25 | 🇧🇿 [Belize](./belize.md) | 🟢 374 | 635 | <sub>&#64;AlexDev404 · 110</sub> |
 | 26 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 206 | 492 | <sub>&#64;johnsBeharry · 139</sub> |
-| 27 | 🇲🇶 [Martinique](./martinique.md) | 🟢 181 | 438 | <sub>&#64;diasjorge · 86</sub> |
+| 27 | 🇲🇶 [Martinique](./martinique.md) | 🟢 181 | 437 | <sub>&#64;diasjorge · 86</sub> |
 | 28 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 60 | 294 | <sub>&#64;Allisterh · 66</sub> |
 | 29 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 61 | 281 | <sub>&#64;iluvvamps · 151</sub> |
 | 30 | 🇦🇼 [Aruba](./aruba.md) | 🟢 157 | 249 | <sub>&#64;EstherPlomp · 70</sub> |

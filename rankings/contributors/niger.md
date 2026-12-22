@@ -360,8 +360,8 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/aboubacar-sadik"><img src="https://avatars.githubusercontent.com/u/80213601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aboubacar-sadik"><b>Aboubacar Sadik</b></a><br><sub>&#64;aboubacar-sadik · 2 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">62</td>
+<td align="right"><b>64</b></td>
+<td align="right">61</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

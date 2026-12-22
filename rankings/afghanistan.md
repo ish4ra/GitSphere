@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 745</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 754</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -416,311 +416,311 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/YaRTC"><b>openlibrecommunity/YaRTC</b></a><br><sub>Android VPN over a Yandex Station</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">4</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-page-transition-animation"><b>afgprogrammer/Flutter-page-transition-animation</b></a><br><sub>Flutter Page-Transition Animation, UI/UX design - day 6</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">18</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/osmanahmadxai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osmanahmadxai/SYNCLE"><b>osmanahmadxai/SYNCLE</b></a><br><sub>SYNCLE keeps multiple databases in sync, live, without kafka.</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-login-page"><b>afgprogrammer/Flutter-login-page</b></a><br><sub>Flutter dark/light mode Login Page UI design - day 24</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">9</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/jnorthrup.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnorthrup/conductor2"><b>jnorthrup/conductor2</b></a><br><sub>Conductor is a Gemini CLI extension that allows you to specify, plan, and implement software features.</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">13</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/HRMS-Project"><b>Nasratullah-Shafiq/HRMS-Project</b></a><br><sub>Human Resourse Management System in React js Django using API. this project stores detailed information .about an emplo…</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/SyncweApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SyncweApp/syncwe"><b>SyncweApp/syncwe</b></a><br><sub>Syncwe（一起看）— 跨平台异地同步观影 &#124; 三内核播放器 · 弹幕互动 · Emby 集成 · 夸克网盘 · WebDAV &#124; iOS · Android · Windows · macOS</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/noorzaie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noorzaie/vue-circular-count-down-timer"><b>noorzaie/vue-circular-count-down-timer</b></a><br><sub>a count down timer library for vue.js</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/EGP-HR-Employee"><b>Nasratullah-Shafiq/EGP-HR-Employee</b></a><br><sub>HRMIS System in Odoo ERP. This is an ERP system developed in Odoo technology. used to store all the detailed informatio…</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/React-Laravel-HRMS"><b>Nasratullah-Shafiq/React-Laravel-HRMS</b></a><br><sub>React js Laravel HRMS Project using API. this is the complete project of Human Reasource Management System. which store…</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/AntiCope.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntiCope/meteor-e621-integration"><b>AntiCope/meteor-e621-integration</b></a><br><sub>Admire great artworks from the comfort of Meteor Client</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">10</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/Avalon-Group.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Avalon-Group/Blizzard-Device-Identification-Explained"><b>Avalon-Group/Blizzard-Device-Identification-Explained</b></a><br><sub>The main purpose of this repository is to explain the internal Overwatch functions of the Blizzard-Device-Identificatio…</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Nasratullah-Shafiq"><b>Nasratullah-Shafiq/Nasratullah-Shafiq</b></a></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/sghr-sdqi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sghr-sdqi/NIGHTRIDE"><b>sghr-sdqi/NIGHTRIDE</b></a></td>
 <td align="right"><b>37</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/MERN-Stack-CRUD"><b>Nasratullah-Shafiq/MERN-Stack-CRUD</b></a></td>
 <td align="right"><b>37</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/ShafiqSadat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShafiqSadat/IPTVTelegramBot"><b>ShafiqSadat/IPTVTelegramBot</b></a><br><sub>Access channels, movies, and shows effortlessly. Watch via bot. Enjoy seamless streaming.</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/rewl"><b>openlibrecommunity/rewl</b></a><br><sub>rewl - research whitelist</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/ahmadjoya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmadjoya/generate-password-lite"><b>ahmadjoya/generate-password-lite</b></a><br><sub>generate-password-lite is usable for every javascript and typescript based project like react, vue, node, etc. it used…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/habibmhamadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibmhamadi/tailwind-admin"><b>habibmhamadi/tailwind-admin</b></a><br><sub>A simple tailwind css admin template.</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/React-Django-Student"><b>Nasratullah-Shafiq/React-Django-Student</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/e-comerce"><b>Nasratullah-Shafiq/e-comerce</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Flight-MS"><b>Nasratullah-Shafiq/Flight-MS</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Laravel-Flight-MS"><b>Nasratullah-Shafiq/Laravel-Flight-MS</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/test"><b>Nasratullah-Shafiq/test</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/fullstack-app"><b>Nasratullah-Shafiq/fullstack-app</b></a></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/MERN-Stack"><b>Nasratullah-Shafiq/MERN-Stack</b></a><br><sub>MERN Stack Using Mango DB Express.js, React.js and Node.js Full-stack app API Implementation</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/University"><b>Nasratullah-Shafiq/University</b></a></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/University_MIS"><b>Nasratullah-Shafiq/University&#95;MIS</b></a><br><sub>University MIS System in Python Django framework with React.js using API</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/shayanheidari01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayanheidari01/ormax"><b>shayanheidari01/ormax</b></a><br><sub>High-performance async ORM for all major databases</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/CMS"><b>Nasratullah-Shafiq/CMS</b></a><br><sub>CMS System in Core PHP</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Course_MIS"><b>Nasratullah-Shafiq/Course&#95;MIS</b></a><br><sub>Course MIS System in Python Django framework with React.js using API</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/e-commerce"><b>Nasratullah-Shafiq/e-commerce</b></a></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Job-Portal"><b>Nasratullah-Shafiq/Job-Portal</b></a><br><sub>Job Portal App in MERN Stack Using API</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/news_portal"><b>Nasratullah-Shafiq/news&#95;portal</b></a><br><sub>News Portal CMS System in core PHP</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Pharmacy"><b>Nasratullah-Shafiq/Pharmacy</b></a></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Real-Estate"><b>Nasratullah-Shafiq/Real-Estate</b></a><br><sub>Real Estate Property Project. in MERN Stack Using Mango db, Express.js, React.js and Node js</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Quiz"><b>Nasratullah-Shafiq/Quiz</b></a></td>
 <td align="right"><b>33</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Calculator"><b>Nasratullah-Shafiq/Calculator</b></a></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Stock-mgt"><b>Nasratullah-Shafiq/Stock-mgt</b></a></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Student"><b>Nasratullah-Shafiq/Student</b></a></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Todo-app"><b>Nasratullah-Shafiq/Todo-app</b></a><br><sub>MERN Stack To-do Simple App List</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/shayanheidari01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shayanheidari01/DariX"><b>shayanheidari01/DariX</b></a><br><sub>The DariX programming language</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Calendar"><b>Nasratullah-Shafiq/Calendar</b></a></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Course"><b>Nasratullah-Shafiq/Course</b></a></td>
 <td align="right"><b>32</b></td>
 <td align="right">0</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Javascript-Calendar"><b>Nasratullah-Shafiq/Javascript-Calendar</b></a></td>
-<td align="right"><b>32</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -733,22 +733,22 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Dart | 32 | ████████ | 6.5k | #3 <a href="https://github.com/afgprogrammer/Flutter-Complete-e-commerce">afgprogrammer/Flutter-Complete-e-commer…</a> |
-| No language detected | 12 | ███ | 2.5k | #1 <a href="https://github.com/openlibrecommunity/olcrtc">openlibrecommunity/olcrtc</a> |
 | JavaScript | 12 | ███ | 936 | #15 <a href="https://github.com/ssahibsingh/React_E-Commerce">ssahibsingh/React&#95;E-Commerce</a> |
+| No language detected | 11 | ██▊ | 2.5k | #1 <a href="https://github.com/openlibrecommunity/olcrtc">openlibrecommunity/olcrtc</a> |
 | PHP | 10 | ██▌ | 547 | #26 <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API">afgprogrammer/PHP-MVC-REST-API</a> |
+| Go | 6 | █▌ | 934 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
 | Python | 6 | █▌ | 368 | #28 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
 | Java | 5 | █▎ | 976 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
-| Go | 5 | █▎ | 875 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
 | TypeScript | 4 | █ | 293 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |
-| CSS | 3 | ▊ | 107 | #69 <a href="https://github.com/sghr-sdqi/NIGHTRIDE">sghr-sdqi/NIGHTRIDE</a> |
+| CSS | 3 | ▊ | 107 | #70 <a href="https://github.com/sghr-sdqi/NIGHTRIDE">sghr-sdqi/NIGHTRIDE</a> |
 | Rust | 2 | ▌ | 675 | #5 <a href="https://github.com/AryanpurTech/BlueEngine">AryanpurTech/BlueEngine</a> |
 | HTML | 2 | ▌ | 167 | #31 <a href="https://github.com/shayanheidari01/rubika">shayanheidari01/rubika</a> |
-| C# | 2 | ▌ | 66 | #93 <a href="https://github.com/Nasratullah-Shafiq/Calculator">Nasratullah-Shafiq/Calculator</a> |
+| C# | 2 | ▌ | 66 | #94 <a href="https://github.com/Nasratullah-Shafiq/Calculator">Nasratullah-Shafiq/Calculator</a> |
 | Kotlin | 1 | ▎ | 419 | #7 <a href="https://github.com/openlibrecommunity/olcng">openlibrecommunity/olcng</a> |
 | SQL | 1 | ▎ | 114 | #36 <a href="https://github.com/ssahibsingh/Social-Media-Database-Project">ssahibsingh/Social-Media-Database-Proje…</a> |
 | Cuda | 1 | ▎ | 86 | #41 <a href="https://github.com/Ph0rk0z/SageAttention2">Ph0rk0z/SageAttention2</a> |
-| Shell | 1 | ▎ | 50 | #60 <a href="https://github.com/jnorthrup/conductor2">jnorthrup/conductor2</a> |
-| C++ | 1 | ▎ | 32 | #97 <a href="https://github.com/shayanheidari01/DariX">shayanheidari01/DariX</a> |
+| Shell | 1 | ▎ | 50 | #61 <a href="https://github.com/jnorthrup/conductor2">jnorthrup/conductor2</a> |
+| C++ | 1 | ▎ | 32 | #98 <a href="https://github.com/shayanheidari01/DariX">shayanheidari01/DariX</a> |
 
 </details>
 

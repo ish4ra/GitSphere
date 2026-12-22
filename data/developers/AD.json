@@ -40,7 +40,7 @@
   {"rank":31,"id":"MDQ6VXNlcjMyMDc1NDA2","login":"kopenkinda","name":"Kopenkin Dmitrii","url":"https://github.com/kopenkinda","avatarUrl":"https://avatars.githubusercontent.com/u/32075406?s=80&v=4","followers":29,"publicRepos":50,"location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":32,"id":"MDQ6VXNlcjQ0MzI0MjQz","login":"prrrcl","name":"Adri Porcel","url":"https://github.com/prrrcl","avatarUrl":"https://avatars.githubusercontent.com/u/44324243?s=80&v=4","followers":29,"publicRepos":36,"location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":33,"id":"MDQ6VXNlcjgwNTQzOTQw","login":"alexenc","name":"Alex Encinas","url":"https://github.com/alexenc","avatarUrl":"https://avatars.githubusercontent.com/u/80543940?s=80&v=4","followers":28,"publicRepos":37,"location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":34,"id":"MDQ6VXNlcjY0NTA5","login":"bfcapell","name":"Bernat Foj Capell","url":"https://github.com/bfcapell","avatarUrl":"https://avatars.githubusercontent.com/u/64509?s=80&v=4","followers":28,"publicRepos":16,"location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
+  {"rank":34,"id":"MDQ6VXNlcjY0NTA5","login":"bfcapell","name":"Bernat Foj Capell","url":"https://github.com/bfcapell","avatarUrl":"https://avatars.githubusercontent.com/u/64509?s=80&v=4","followers":28,"publicRepos":16,"location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":35,"id":"MDQ6VXNlcjg5NzI3NTM=","login":"fr0zn","name":"Ferran Celades","url":"https://github.com/fr0zn","avatarUrl":"https://avatars.githubusercontent.com/u/8972753?s=80&v=4","followers":27,"publicRepos":65,"location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":36,"id":"MDQ6VXNlcjIzMzMzNjU0","login":"AdriaCarrera","name":"Adrià Carrera","url":"https://github.com/AdriaCarrera","avatarUrl":"https://avatars.githubusercontent.com/u/23333654?s=80&v=4","followers":26,"publicRepos":13,"location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":37,"id":"MDQ6VXNlcjEyOTcyNTQz","login":"markusand","name":"Marc Vilella","url":"https://github.com/markusand","avatarUrl":"https://avatars.githubusercontent.com/u/12972543?s=80&v=4","followers":24,"publicRepos":26,"location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -506,8 +506,8 @@
   {"rank":497,"id":"U_kgDOCPe4TQ","login":"ZennyFuuko","name":"PowerIsEdible","url":"https://github.com/ZennyFuuko","avatarUrl":"https://avatars.githubusercontent.com/u/150452301?s=80&v=4","followers":0,"publicRepos":0,"location":"Andorra La Vella","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-18"},
   {"rank":498,"id":"MDQ6VXNlcjgyMjI2ODk3","login":"Zerodevpro","name":"Zero","url":"https://github.com/Zerodevpro","avatarUrl":"https://avatars.githubusercontent.com/u/82226897?s=80&v=4","followers":0,"publicRepos":0,"location":"Andorra","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "e47c35cf025e0318",
-"updatedAt": "2026-12-22T07:10:29.364Z",
+"contentHash": "530a32af1e4eb500",
+"updatedAt": "2026-12-22T12:08:54.814Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T07:10:29.364Z"
+"generatedAt": "2026-12-22T12:08:54.814Z"
 }

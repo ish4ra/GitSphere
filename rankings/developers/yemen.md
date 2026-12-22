@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 661</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 669</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Asbaharoon"><img src="https://avatars.githubusercontent.com/u/98842320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asbaharoon"><b>Abdullah Baharoon</b></a><br><sub>&#64;Asbaharoon</sub></td>
-<td align="right"><b>689</b></td>
+<td align="right"><b>696</b></td>
 <td align="right">1,371</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/AbdulrhmanBashammmakh"><img src="https://avatars.githubusercontent.com/u/73081256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulrhmanBashammmakh"><b>AB238</b></a><br><sub>&#64;AbdulrhmanBashammmakh</sub></td>
-<td align="right"><b>596</b></td>
+<td align="right"><b>595</b></td>
 <td align="right">50</td>
 <td><sub>Sanaa Yemen</sub></td>
 </tr>

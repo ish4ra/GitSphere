@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1490,142 +1490,142 @@
 | 832 | [El Hadji Ousmane Diallo](https://github.com/haasjaalo) <sub>&#64;haasjaalo</sub> | **3** | 20 | <sub>Dakar Sénégal</sub> |
 | 833 | [Mariame SANGARE](https://github.com/mariame-tech) <sub>&#64;mariame-tech</sub> | **3** | 20 | <sub>Dakar,Senegal</sub> |
 | 834 | [Mame Diarra Laye Djité](https://github.com/mdltech1) <sub>&#64;mdltech1</sub> | **3** | 20 | <sub>Dakar, Sénégal</sub> |
-| 835 | [Bocar MANGASSOUBA](https://github.com/mbocardev) <sub>&#64;mbocardev</sub> | **3** | 19 | <sub>Dakar, Sénégal</sub> |
-| 836 | [Pape Seydou Ba](https://github.com/PapeSeydou) <sub>&#64;PapeSeydou</sub> | **3** | 19 | <sub>Dakar, Senegal</sub> |
-| 837 | [Abdoulaye Dieng](https://github.com/abdoulayeDieng) <sub>&#64;abdoulayeDieng</sub> | **3** | 18 | <sub>Dakar, Senegal</sub> |
-| 838 | [NDAO](https://github.com/bioinfosif) <sub>&#64;bioinfosif</sub> | **3** | 18 | <sub>Dakar/Senegal</sub> |
-| 839 | [Mohamed NIANG](https://github.com/mohamedniang) <sub>&#64;mohamedniang</sub> | **3** | 18 | <sub>Dakar, Senegal</sub> |
-| 840 | [lobe guilel dia](https://github.com/factorielle) <sub>&#64;factorielle</sub> | **3** | 17 | <sub>Dakar</sub> |
-| 841 | [amadou tidiane Kassa diallo](https://github.com/kassa96) <sub>&#64;kassa96</sub> | **3** | 17 | <sub>Dakar Sénégal</sub> |
-| 842 | [NaZiir](https://github.com/Mohamed-Nazir) <sub>&#64;Mohamed-Nazir</sub> | **3** | 17 | <sub>Dakar</sub> |
-| 843 | [Ousmane Elhadji](https://github.com/ousmane12) <sub>&#64;ousmane12</sub> | **3** | 17 | <sub>Dakar</sub> |
-| 844 | [Moustapha LO](https://github.com/taphalow) <sub>&#64;taphalow</sub> | **3** | 17 | <sub>Dakar\Senegal</sub> |
-| 845 | [El Hadji Birane Cisse Thiam](https://github.com/BiraneThiam2) <sub>&#64;BiraneThiam2</sub> | **3** | 16 | <sub>Dakar, Sénégal</sub> |
-| 846 | [josue Avuh](https://github.com/likemcode) <sub>&#64;likemcode</sub> | **3** | 16 | <sub>Dakar</sub> |
-| 847 | [Moustapha Mbaye](https://github.com/mus-ta-fah) <sub>&#64;mus-ta-fah</sub> | **3** | 16 | <sub>Dakar, Sénégal</sub> |
-| 848 | [EL HADJI SY](https://github.com/syelhadjij314) <sub>&#64;syelhadjij314</sub> | **3** | 16 | <sub>Dakar</sub> |
-| 849 | [skynesys teams](https://github.com/evilsmil) <sub>&#64;evilsmil</sub> | **3** | 15 | <sub>Dakar Senegal</sub> |
-| 850 | [Sadio Sangharé](https://github.com/sadiosandev) <sub>&#64;sadiosandev</sub> | **3** | 15 | <sub>Dakar</sub> |
-| 851 | [Seydina Cissé](https://github.com/seydinah) <sub>&#64;seydinah</sub> | **3** | 15 | <sub>Sacré Coeur 3, Dakar</sub> |
-| 852 | [Aïssatou Ba](https://github.com/aissatou2512) <sub>&#64;aissatou2512</sub> | **3** | 14 | <sub>Dakar</sub> |
-| 853 | [Serigne Mbacké Diakhaté](https://github.com/Mouhameth) <sub>&#64;Mouhameth</sub> | **3** | 14 | <sub>Dakar</sub> |
-| 854 | [VLM Tech](https://github.com/amadoulaminembengue2014) <sub>&#64;amadoulaminembengue2014</sub> | **3** | 13 | <sub>Dakar, Senegal</sub> |
-| 855 | [Idrissa&#95;le&#95;missionnaire&#95;dev221](https://github.com/le-missionnaire221) <sub>&#64;le-missionnaire221</sub> | **3** | 12 | <sub>Senegal</sub> |
-| 856 | [Massiré DIA](https://github.com/massire1) <sub>&#64;massire1</sub> | **3** | 12 | <sub>Sénégal, Dakar</sub> |
-| 857 | [Ndioba MBACKE](https://github.com/Ndiobambacke) <sub>&#64;Ndiobambacke</sub> | **3** | 12 | <sub>DAKAR</sub> |
-| 858 | [Rasool Camara](https://github.com/rasoolcamara) <sub>&#64;rasoolcamara</sub> | **3** | 12 | <sub>Nord Foire, Dakar, Sénégal</sub> |
-| 859 | [Bilal DIOP](https://github.com/Houdini16) <sub>&#64;Houdini16</sub> | **3** | 11 | <sub>Senegal</sub> |
-| 860 | [Ibrahima BAH](https://github.com/ibbah962) <sub>&#64;ibbah962</sub> | **3** | 11 | <sub>Dakar</sub> |
-| 861 | [igueye](https://github.com/igux) <sub>&#64;igux</sub> | **3** | 11 | <sub>Dakar, Senegal</sub> |
-| 862 | [Ndaraw Fall](https://github.com/NdarawFall) <sub>&#64;NdarawFall</sub> | **3** | 11 | <sub>Dakar</sub> |
-| 863 | [✨MegasterPro✨](https://github.com/MegasterPro) <sub>&#64;MegasterPro</sub> | **3** | 10 | <sub>senegal</sub> |
-| 864 | [Ndiaga Thiongane](https://github.com/thiongane-ndiaga) <sub>&#64;thiongane-ndiaga</sub> | **3** | 10 | <sub>Dakar, Senegal</sub> |
-| 865 | [tugnodev](https://github.com/tugnodev) <sub>&#64;tugnodev</sub> | **3** | 10 | <sub>senegal</sub> |
-| 866 | [Ndeye Ramatoulaye Ndoye FALL](https://github.com/Vimdie) <sub>&#64;Vimdie</sub> | **3** | 9 | <sub>Dakar</sub> |
-| 867 | [K.L](https://github.com/Darkos23) <sub>&#64;Darkos23</sub> | **3** | 8 | <sub>Dakar</sub> |
-| 868 | [Mouhameth Diop](https://github.com/momojoop84-wq) <sub>&#64;momojoop84-wq</sub> | **3** | 8 | <sub>Senegal</sub> |
-| 869 | [wpmina](https://github.com/wpmina) <sub>&#64;wpmina</sub> | **3** | 8 | <sub>Dakar from SENEGAL</sub> |
-| 870 | [Domodiaz](https://github.com/Domodiaz) <sub>&#64;Domodiaz</sub> | **3** | 7 | <sub>RUFISQUE -DAKAR-SÉNÉGAL</sub> |
-| 871 | [Elhadj Abdoulaye Barry](https://github.com/eabxrry) <sub>&#64;eabxrry</sub> | **3** | 7 | <sub>Dakar</sub> |
-| 872 | [elyjo](https://github.com/Elyjo) <sub>&#64;Elyjo</sub> | **3** | 7 | <sub>Senegal, Dakar</sub> |
-| 873 | [Aboubacar](https://github.com/scorpiomac) <sub>&#64;scorpiomac</sub> | **3** | 7 | <sub>Dakar, sénégal</sub> |
-| 874 | [Mamadou Issa Diedhiou](https://github.com/babyfacedassassinat) <sub>&#64;babyfacedassassinat</sub> | **3** | 6 | <sub>Dakar/Sénégal</sub> |
-| 875 | [Adama SOUMARE](https://github.com/Bamou05) <sub>&#64;Bamou05</sub> | **3** | 6 | <sub>Dakar</sub> |
-| 876 | [Djielani Bodian](https://github.com/djielani) <sub>&#64;djielani</sub> | **3** | 6 | <sub>Dakar, Sénégal</sub> |
-| 877 | [Mouhamed Kane Ndongo](https://github.com/gitndongo) <sub>&#64;gitndongo</sub> | **3** | 6 | <sub>Dakar</sub> |
-| 878 | [Pape Magatte Ndiaye Diene](https://github.com/MagatteDiene) <sub>&#64;MagatteDiene</sub> | **3** | 6 | <sub>Senegal, Dakar</sub> |
-| 879 | [Alioune Badara DIOP](https://github.com/badaradiop) <sub>&#64;badaradiop</sub> | **3** | 5 | <sub>Dakar, Senegal</sub> |
-| 880 | [Dieynaba Wane](https://github.com/diiey) <sub>&#64;diiey</sub> | **3** | 5 | <sub>Dakar,Sénégal</sub> |
-| 881 | [Abdou Sow](https://github.com/Mr-abdousow) <sub>&#64;Mr-abdousow</sub> | **3** | 5 | <sub>Dakar, Senegal</sub> |
-| 882 | [Abdoulaye Adrien Diagne](https://github.com/diagnadi) <sub>&#64;diagnadi</sub> | **3** | 4 | <sub>Dakar, Senegal</sub> |
-| 883 | [Pape Diaw](https://github.com/diawpape1912) <sub>&#64;diawpape1912</sub> | **3** | 4 | <sub>Senegal</sub> |
-| 884 | [Mama Amar](https://github.com/mamar93) <sub>&#64;mamar93</sub> | **3** | 4 | <sub>Dakar,Sénégal</sub> |
-| 885 | [Abdou Fatah TOURE](https://github.com/Abdou34-t) <sub>&#64;Abdou34-t</sub> | **3** | 3 | <sub>Dakar, Sénégal</sub> |
-| 886 | [Adama Ndour](https://github.com/ndouradama) <sub>&#64;ndouradama</sub> | **3** | 3 | <sub>dakar- Sénégal</sub> |
-| 887 | [Sokhna Astou Diagne](https://github.com/Sokhna-Astou) <sub>&#64;Sokhna-Astou</sub> | **3** | 3 | <sub>Dakar, SENEGAL</sub> |
-| 888 | [Adrien Ciret](https://github.com/adrienciret) <sub>&#64;adrienciret</sub> | **3** | 2 | <sub>Dakar, Sénégal</sub> |
-| 889 | [Cheikhouna FALL](https://github.com/CheikhounaFall) <sub>&#64;CheikhounaFall</sub> | **3** | 2 | <sub>senegal</sub> |
-| 890 | [Mamadou A SY](https://github.com/Mamdou95) <sub>&#64;Mamdou95</sub> | **3** | 2 | <sub>Dakar, Sénégal</sub> |
-| 891 | [Anonymous](https://github.com/Ni878787) <sub>&#64;Ni878787</sub> | **3** | 2 | <sub>Dakar</sub> |
-| 892 | [Khalifa Babacar DIOUF](https://github.com/TechwithXalifa) <sub>&#64;TechwithXalifa</sub> | **3** | 2 | <sub>DAKAR</sub> |
-| 893 | [MKD](https://github.com/anonymkana01379) <sub>&#64;anonymkana01379</sub> | **3** | 1 | <sub>Dakar/ Grand Dakar</sub> |
-| 894 | [DarkSyntax-Lab](https://github.com/DarkSyntax-Lab) <sub>&#64;DarkSyntax-Lab</sub> | **3** | 1 | <sub>Senegal</sub> |
-| 895 | [Mouhamed DIOP](https://github.com/m3dvirux) <sub>&#64;m3dvirux</sub> | **3** | 1 | <sub>SENEGAL</sub> |
-| 896 | [El Hadji Mar DIAGNE](https://github.com/mardiagne) <sub>&#64;mardiagne</sub> | **3** | 1 | <sub>Dakar</sub> |
-| 897 | [Asguiro](https://github.com/As-clmtech) <sub>&#64;As-clmtech</sub> | **3** | 0 | <sub>Dakar</sub> |
-| 898 | [Boubacar Saho Diatta](https://github.com/BoubacarSahoDiatta) <sub>&#64;BoubacarSahoDiatta</sub> | **3** | 0 | <sub>dakar</sub> |
-| 899 | [Cire SY](https://github.com/cir27) <sub>&#64;cir27</sub> | **3** | 0 | <sub>Dakar,Senegal</sub> |
-| 900 | [Ibrahima KANE](https://github.com/ikanechallenge) <sub>&#64;ikanechallenge</sub> | **3** | 0 | <sub>Dakar, Sénégal</sub> |
-| 901 | [KylonRizoki](https://github.com/kylonrizoki) <sub>&#64;kylonrizoki</sub> | **3** | 0 | <sub>Senegal</sub> |
-| 902 | [Laura Merson](https://github.com/lauramerson) <sub>&#64;lauramerson</sub> | **3** | 0 | <sub>Dakar, Senegal</sub> |
-| 903 | [malickdiallo](https://github.com/malick47k) <sub>&#64;malick47k</sub> | **3** | 0 | <sub>Dakar / Senegal</sub> |
-| 904 | [akasse](https://github.com/akasse) <sub>&#64;akasse</sub> | **2** | 97 | <sub>Senegal/Dakar</sub> |
-| 905 | [Nguirane120](https://github.com/Nguirane120) <sub>&#64;Nguirane120</sub> | **2** | 80 | <sub>Senegal</sub> |
-| 906 | [Seydina](https://github.com/crybaby050) <sub>&#64;crybaby050</sub> | **2** | 65 | <sub>Senegal</sub> |
-| 907 | [Mamadou Diouf](https://github.com/MAMADOU12-max) <sub>&#64;MAMADOU12-max</sub> | **2** | 63 | <sub>Dakar/SENEGAL</sub> |
-| 908 | [Barry Mamadou](https://github.com/barrymamadou12345) <sub>&#64;barrymamadou12345</sub> | **2** | 60 | <sub>Dakar</sub> |
-| 909 | [Mame Ngoné Diagne](https://github.com/Ngone060104) <sub>&#64;Ngone060104</sub> | **2** | 57 | <sub>Senegal</sub> |
-| 910 | [Alpha Amadou DIALLO](https://github.com/alphacpc) <sub>&#64;alphacpc</sub> | **2** | 54 | <sub>Dakar, SN</sub> |
-| 911 | [Cheikh Tidiane Diop Focus](https://github.com/cheikhatdiop00) <sub>&#64;cheikhatdiop00</sub> | **2** | 49 | <sub>Dakar - Mermoz pyrotechnie</sub> |
-| 912 | [Mohamadou Moustapha Gaye](https://github.com/tafa1618) <sub>&#64;tafa1618</sub> | **2** | 49 | <sub>Dakar, Sénéagal</sub> |
-| 913 | [Youssouf A. TRAORE](https://github.com/nzomedia) <sub>&#64;nzomedia</sub> | **2** | 48 | <sub>senegal, dakar</sub> |
-| 914 | [Abdou Aziz Kane](https://github.com/keane-kane) <sub>&#64;keane-kane</sub> | **2** | 47 | <sub>Dakar</sub> |
-| 915 | [Magueye Gueye](https://github.com/Magueye717) <sub>&#64;Magueye717</sub> | **2** | 46 | <sub>Dakar, Senegal</sub> |
-| 916 | [Pappa laity](https://github.com/PappaLaity) <sub>&#64;PappaLaity</sub> | **2** | 46 | <sub>Dakar, Senegal</sub> |
-| 917 | [Papa Seydou WANE](https://github.com/SeydouWane) <sub>&#64;SeydouWane</sub> | **2** | 46 | <sub>Dakar</sub> |
-| 918 | [MAMFOUMBI FALL Doudou](https://github.com/Doudousmyle42) <sub>&#64;Doudousmyle42</sub> | **2** | 45 | <sub>Dakar, Sénégal</sub> |
-| 919 | [Mouhamadou Moustapha DIAW](https://github.com/mustefff) <sub>&#64;mustefff</sub> | **2** | 45 | <sub>Dakar/Sénégal</sub> |
-| 920 | [Bassirou KANE](https://github.com/kanebassirou) <sub>&#64;kanebassirou</sub> | **2** | 44 | <sub>Dakar</sub> |
-| 921 | [SAS&#95;DEV](https://github.com/SalifAbdoulSow18) <sub>&#64;SalifAbdoulSow18</sub> | **2** | 43 | <sub>Senegal</sub> |
-| 922 | [Daouda Sanogo](https://github.com/dsanogo) <sub>&#64;dsanogo</sub> | **2** | 42 | <sub>Dakar, Senegal</sub> |
-| 923 | [NSANGOU Medy Lord Exaucé](https://github.com/Medy2468) <sub>&#64;Medy2468</sub> | **2** | 42 | <sub>Senegal Dakar</sub> |
-| 924 | [Mouhamed Mbaye](https://github.com/mouhamed-dev) <sub>&#64;mouhamed-dev</sub> | **2** | 39 | <sub>Sénégal, Dakar</sub> |
-| 925 | [Abdou khadre Diallo](https://github.com/AbdouKhadreDiallo) <sub>&#64;AbdouKhadreDiallo</sub> | **2** | 36 | <sub>Senegal</sub> |
-| 926 | [Boubacar Ba](https://github.com/Boubacar-Beuzy-Ba) <sub>&#64;Boubacar-Beuzy-Ba</sub> | **2** | 36 | <sub>Dakar, SN</sub> |
-| 927 | [Pape Bilaly SOW](https://github.com/8lkc) <sub>&#64;8lkc</sub> | **2** | 35 | <sub>Hann Bel-Air / Dakar</sub> |
-| 928 | [Alfousseni COULIBALY](https://github.com/Alfousseni) <sub>&#64;Alfousseni</sub> | **2** | 35 | <sub>DAKAR (sénégal)</sub> |
-| 929 | [Baye Ndemba SEYE](https://github.com/baye-ndemba) <sub>&#64;baye-ndemba</sub> | **2** | 34 | <sub>Hann Mariste, Dakar, Sénégal</sub> |
-| 930 | [Cheikh-Tijani](https://github.com/Cheikh-Tijani) <sub>&#64;Cheikh-Tijani</sub> | **2** | 34 | <sub>Dakar, Senegal</sub> |
-| 931 | [maguette](https://github.com/mafallseye) <sub>&#64;mafallseye</sub> | **2** | 34 | <sub>Dakar, Sénégal</sub> |
-| 932 | [Moustapha Senghor](https://github.com/piskoking) <sub>&#64;piskoking</sub> | **2** | 33 | <sub>Dakar - senegal</sub> |
-| 933 | [Mouhamed Al Amine Gueye](https://github.com/AlAmine-dot) <sub>&#64;AlAmine-dot</sub> | **2** | 31 | <sub>Senegal</sub> |
-| 934 | [ElhadjOmar1802](https://github.com/OmarKEITA1802) <sub>&#64;OmarKEITA1802</sub> | **2** | 31 | <sub>Dakar</sub> |
-| 935 | [Lamine NDIAYE](https://github.com/LamineOzilJr) <sub>&#64;LamineOzilJr</sub> | **2** | 30 | <sub>Dakar-Sénégal</sub> |
-| 936 | [sarrpademba](https://github.com/PaDeSa) <sub>&#64;PaDeSa</sub> | **2** | 30 | <sub>senegal</sub> |
-| 937 | [Iki Dev](https://github.com/melialog) <sub>&#64;melialog</sub> | **2** | 28 | <sub>Sénégal, Dakar</sub> |
-| 938 | [Barhama sow](https://github.com/barhamas) <sub>&#64;barhamas</sub> | **2** | 27 | <sub>dakar</sub> |
-| 939 | [Papa Diop](https://github.com/LordThiouk) <sub>&#64;LordThiouk</sub> | **2** | 27 | <sub>Dakar</sub> |
-| 940 | [Alioune Badara](https://github.com/abd-sultan) <sub>&#64;abd-sultan</sub> | **2** | 26 | <sub>Senegal</sub> |
-| 941 | [Cheikh Ibra YADE](https://github.com/cheikh-ibra-yade) <sub>&#64;cheikh-ibra-yade</sub> | **2** | 26 | <sub>Touba</sub> |
-| 942 | [M.M.Mardochée KIKIGBAGBAN](https://github.com/CHRISTMardochee) <sub>&#64;CHRISTMardochee</sub> | **2** | 26 | <sub>Dakar</sub> |
-| 943 | [coco pastell](https://github.com/cocoPastell) <sub>&#64;cocoPastell</sub> | **2** | 26 | <sub>Dakar</sub> |
-| 944 | [Daouda KA](https://github.com/DaoudaKA) <sub>&#64;DaoudaKA</sub> | **2** | 26 | <sub>Dakar</sub> |
-| 945 | [gheezy001](https://github.com/gheezy001) <sub>&#64;gheezy001</sub> | **2** | 26 | <sub>Dakar, Senegal</sub> |
-| 946 | [Herbilot MAVOUNGOU](https://github.com/Herbilot) <sub>&#64;Herbilot</sub> | **2** | 26 | <sub>Dakar, Senegal</sub> |
-| 947 | [Issakha](https://github.com/Issakha5) <sub>&#64;Issakha5</sub> | **2** | 26 | <sub>Dakar</sub> |
-| 948 | [Ndiaga Ka](https://github.com/kandiaga) <sub>&#64;kandiaga</sub> | **2** | 26 | <sub>Dakar, Senegal</sub> |
-| 949 | [Arona SOW](https://github.com/arona14) <sub>&#64;arona14</sub> | **2** | 25 | <sub>Senegal</sub> |
-| 950 | [Mamadou THIAM](https://github.com/baaratik93) <sub>&#64;baaratik93</sub> | **2** | 25 | <sub>Dakar, Sénégal, West Africa</sub> |
-| 951 | [Abdoulahi MBENGUE](https://github.com/lahi0008) <sub>&#64;lahi0008</sub> | **2** | 24 | <sub>Rufisque</sub> |
-| 952 | [Ndiawar Diop](https://github.com/ndiawar) <sub>&#64;ndiawar</sub> | **2** | 24 | <sub>Dakar,Sénégal</sub> |
-| 953 | [Razack Bouko](https://github.com/razack1) <sub>&#64;razack1</sub> | **2** | 24 | <sub>Senegal</sub> |
-| 954 | [Diom Yero SOW](https://github.com/sowdiomyero) <sub>&#64;sowdiomyero</sub> | **2** | 24 | <sub>Dakar, Senegal</sub> |
-| 955 | [GOURBAL MAHAMAT ISSAKH](https://github.com/gourbalissakh) <sub>&#64;gourbalissakh</sub> | **2** | 23 | <sub>Dakar</sub> |
-| 956 | [Paule-Marcelle](https://github.com/Paule-Marcelle) <sub>&#64;Paule-Marcelle</sub> | **2** | 23 | <sub>Senegal</sub> |
-| 957 | [Astou LO](https://github.com/Aisha20-ESP) <sub>&#64;Aisha20-ESP</sub> | **2** | 22 | <sub>Dakar, Senegal</sub> |
-| 958 | [diarraaaa](https://github.com/diarraaaa) <sub>&#64;diarraaaa</sub> | **2** | 22 | <sub>Dakar</sub> |
-| 959 | [Hanse.Roland.Parfait](https://github.com/hanseroland) <sub>&#64;hanseroland</sub> | **2** | 22 | <sub>Dakar sénégal, Ouest-foire cité…</sub> |
-| 960 | [Ndeye Penda Sarr](https://github.com/NdeyePendaSarr) <sub>&#64;NdeyePendaSarr</sub> | **2** | 22 | <sub>Dakar, Sénégal 🇸🇳</sub> |
-| 961 | [Djibril NDIAYE](https://github.com/abousalmane) <sub>&#64;abousalmane</sub> | **2** | 21 | <sub>Dakar - Sénégal</sub> |
-| 962 | [Djibril NDAW](https://github.com/Djboundaw) <sub>&#64;Djboundaw</sub> | **2** | 21 | <sub>Dakar</sub> |
-| 963 | [Omar DIASSE](https://github.com/Jah-Say10) <sub>&#64;Jah-Say10</sub> | **2** | 21 | <sub>Dakar, Senegal</sub> |
-| 964 | [Cheikh LO](https://github.com/onyxah) <sub>&#64;onyxah</sub> | **2** | 21 | <sub>Senegal</sub> |
-| 965 | [sarrside](https://github.com/sarrside) <sub>&#64;sarrside</sub> | **2** | 21 | <sub>dakar-senegal</sub> |
-| 966 | [Aliou Thiema](https://github.com/thiemaaliou) <sub>&#64;thiemaaliou</sub> | **2** | 21 | <sub>Senegal</sub> |
-| 967 | [Bakary Soumah](https://github.com/BakarySoumah) <sub>&#64;BakarySoumah</sub> | **2** | 20 | <sub>Dakar-Sénégal -SN</sub> |
-| 968 | [Caleb Djarabé](https://github.com/cdjarabe07) <sub>&#64;cdjarabe07</sub> | **2** | 20 | <sub>Dakar, Sénégal</sub> |
-| 969 | [Oumar Kane](https://github.com/KaneDev7) <sub>&#64;KaneDev7</sub> | **2** | 20 | <sub>Dakar, Sénégal</sub> |
-| 970 | [MG4Tech](https://github.com/Metata08) <sub>&#64;Metata08</sub> | **2** | 20 | <sub>Dakar</sub> |
+| 835 | [MG4Tech](https://github.com/Metata08) <sub>&#64;Metata08</sub> | **3** | 20 | <sub>Dakar</sub> |
+| 836 | [Bocar MANGASSOUBA](https://github.com/mbocardev) <sub>&#64;mbocardev</sub> | **3** | 19 | <sub>Dakar, Sénégal</sub> |
+| 837 | [Pape Seydou Ba](https://github.com/PapeSeydou) <sub>&#64;PapeSeydou</sub> | **3** | 19 | <sub>Dakar, Senegal</sub> |
+| 838 | [Abdoulaye Dieng](https://github.com/abdoulayeDieng) <sub>&#64;abdoulayeDieng</sub> | **3** | 18 | <sub>Dakar, Senegal</sub> |
+| 839 | [NDAO](https://github.com/bioinfosif) <sub>&#64;bioinfosif</sub> | **3** | 18 | <sub>Dakar/Senegal</sub> |
+| 840 | [Mohamed NIANG](https://github.com/mohamedniang) <sub>&#64;mohamedniang</sub> | **3** | 18 | <sub>Dakar, Senegal</sub> |
+| 841 | [lobe guilel dia](https://github.com/factorielle) <sub>&#64;factorielle</sub> | **3** | 17 | <sub>Dakar</sub> |
+| 842 | [amadou tidiane Kassa diallo](https://github.com/kassa96) <sub>&#64;kassa96</sub> | **3** | 17 | <sub>Dakar Sénégal</sub> |
+| 843 | [NaZiir](https://github.com/Mohamed-Nazir) <sub>&#64;Mohamed-Nazir</sub> | **3** | 17 | <sub>Dakar</sub> |
+| 844 | [Ousmane Elhadji](https://github.com/ousmane12) <sub>&#64;ousmane12</sub> | **3** | 17 | <sub>Dakar</sub> |
+| 845 | [Moustapha LO](https://github.com/taphalow) <sub>&#64;taphalow</sub> | **3** | 17 | <sub>Dakar\Senegal</sub> |
+| 846 | [El Hadji Birane Cisse Thiam](https://github.com/BiraneThiam2) <sub>&#64;BiraneThiam2</sub> | **3** | 16 | <sub>Dakar, Sénégal</sub> |
+| 847 | [josue Avuh](https://github.com/likemcode) <sub>&#64;likemcode</sub> | **3** | 16 | <sub>Dakar</sub> |
+| 848 | [Moustapha Mbaye](https://github.com/mus-ta-fah) <sub>&#64;mus-ta-fah</sub> | **3** | 16 | <sub>Dakar, Sénégal</sub> |
+| 849 | [EL HADJI SY](https://github.com/syelhadjij314) <sub>&#64;syelhadjij314</sub> | **3** | 16 | <sub>Dakar</sub> |
+| 850 | [skynesys teams](https://github.com/evilsmil) <sub>&#64;evilsmil</sub> | **3** | 15 | <sub>Dakar Senegal</sub> |
+| 851 | [Sadio Sangharé](https://github.com/sadiosandev) <sub>&#64;sadiosandev</sub> | **3** | 15 | <sub>Dakar</sub> |
+| 852 | [Seydina Cissé](https://github.com/seydinah) <sub>&#64;seydinah</sub> | **3** | 15 | <sub>Sacré Coeur 3, Dakar</sub> |
+| 853 | [Aïssatou Ba](https://github.com/aissatou2512) <sub>&#64;aissatou2512</sub> | **3** | 14 | <sub>Dakar</sub> |
+| 854 | [Serigne Mbacké Diakhaté](https://github.com/Mouhameth) <sub>&#64;Mouhameth</sub> | **3** | 14 | <sub>Dakar</sub> |
+| 855 | [VLM Tech](https://github.com/amadoulaminembengue2014) <sub>&#64;amadoulaminembengue2014</sub> | **3** | 13 | <sub>Dakar, Senegal</sub> |
+| 856 | [Idrissa&#95;le&#95;missionnaire&#95;dev221](https://github.com/le-missionnaire221) <sub>&#64;le-missionnaire221</sub> | **3** | 12 | <sub>Senegal</sub> |
+| 857 | [Massiré DIA](https://github.com/massire1) <sub>&#64;massire1</sub> | **3** | 12 | <sub>Sénégal, Dakar</sub> |
+| 858 | [Ndioba MBACKE](https://github.com/Ndiobambacke) <sub>&#64;Ndiobambacke</sub> | **3** | 12 | <sub>DAKAR</sub> |
+| 859 | [Rasool Camara](https://github.com/rasoolcamara) <sub>&#64;rasoolcamara</sub> | **3** | 12 | <sub>Nord Foire, Dakar, Sénégal</sub> |
+| 860 | [Bilal DIOP](https://github.com/Houdini16) <sub>&#64;Houdini16</sub> | **3** | 11 | <sub>Senegal</sub> |
+| 861 | [Ibrahima BAH](https://github.com/ibbah962) <sub>&#64;ibbah962</sub> | **3** | 11 | <sub>Dakar</sub> |
+| 862 | [igueye](https://github.com/igux) <sub>&#64;igux</sub> | **3** | 11 | <sub>Dakar, Senegal</sub> |
+| 863 | [Ndaraw Fall](https://github.com/NdarawFall) <sub>&#64;NdarawFall</sub> | **3** | 11 | <sub>Dakar</sub> |
+| 864 | [✨MegasterPro✨](https://github.com/MegasterPro) <sub>&#64;MegasterPro</sub> | **3** | 10 | <sub>senegal</sub> |
+| 865 | [Ndiaga Thiongane](https://github.com/thiongane-ndiaga) <sub>&#64;thiongane-ndiaga</sub> | **3** | 10 | <sub>Dakar, Senegal</sub> |
+| 866 | [tugnodev](https://github.com/tugnodev) <sub>&#64;tugnodev</sub> | **3** | 10 | <sub>senegal</sub> |
+| 867 | [Ndeye Ramatoulaye Ndoye FALL](https://github.com/Vimdie) <sub>&#64;Vimdie</sub> | **3** | 9 | <sub>Dakar</sub> |
+| 868 | [K.L](https://github.com/Darkos23) <sub>&#64;Darkos23</sub> | **3** | 8 | <sub>Dakar</sub> |
+| 869 | [Mouhameth Diop](https://github.com/momojoop84-wq) <sub>&#64;momojoop84-wq</sub> | **3** | 8 | <sub>Senegal</sub> |
+| 870 | [wpmina](https://github.com/wpmina) <sub>&#64;wpmina</sub> | **3** | 8 | <sub>Dakar from SENEGAL</sub> |
+| 871 | [Domodiaz](https://github.com/Domodiaz) <sub>&#64;Domodiaz</sub> | **3** | 7 | <sub>RUFISQUE -DAKAR-SÉNÉGAL</sub> |
+| 872 | [Elhadj Abdoulaye Barry](https://github.com/eabxrry) <sub>&#64;eabxrry</sub> | **3** | 7 | <sub>Dakar</sub> |
+| 873 | [elyjo](https://github.com/Elyjo) <sub>&#64;Elyjo</sub> | **3** | 7 | <sub>Senegal, Dakar</sub> |
+| 874 | [Aboubacar](https://github.com/scorpiomac) <sub>&#64;scorpiomac</sub> | **3** | 7 | <sub>Dakar, sénégal</sub> |
+| 875 | [Mamadou Issa Diedhiou](https://github.com/babyfacedassassinat) <sub>&#64;babyfacedassassinat</sub> | **3** | 6 | <sub>Dakar/Sénégal</sub> |
+| 876 | [Adama SOUMARE](https://github.com/Bamou05) <sub>&#64;Bamou05</sub> | **3** | 6 | <sub>Dakar</sub> |
+| 877 | [Djielani Bodian](https://github.com/djielani) <sub>&#64;djielani</sub> | **3** | 6 | <sub>Dakar, Sénégal</sub> |
+| 878 | [Mouhamed Kane Ndongo](https://github.com/gitndongo) <sub>&#64;gitndongo</sub> | **3** | 6 | <sub>Dakar</sub> |
+| 879 | [Pape Magatte Ndiaye Diene](https://github.com/MagatteDiene) <sub>&#64;MagatteDiene</sub> | **3** | 6 | <sub>Senegal, Dakar</sub> |
+| 880 | [Alioune Badara DIOP](https://github.com/badaradiop) <sub>&#64;badaradiop</sub> | **3** | 5 | <sub>Dakar, Senegal</sub> |
+| 881 | [Dieynaba Wane](https://github.com/diiey) <sub>&#64;diiey</sub> | **3** | 5 | <sub>Dakar,Sénégal</sub> |
+| 882 | [Abdou Sow](https://github.com/Mr-abdousow) <sub>&#64;Mr-abdousow</sub> | **3** | 5 | <sub>Dakar, Senegal</sub> |
+| 883 | [Abdoulaye Adrien Diagne](https://github.com/diagnadi) <sub>&#64;diagnadi</sub> | **3** | 4 | <sub>Dakar, Senegal</sub> |
+| 884 | [Pape Diaw](https://github.com/diawpape1912) <sub>&#64;diawpape1912</sub> | **3** | 4 | <sub>Senegal</sub> |
+| 885 | [Mama Amar](https://github.com/mamar93) <sub>&#64;mamar93</sub> | **3** | 4 | <sub>Dakar,Sénégal</sub> |
+| 886 | [Abdou Fatah TOURE](https://github.com/Abdou34-t) <sub>&#64;Abdou34-t</sub> | **3** | 3 | <sub>Dakar, Sénégal</sub> |
+| 887 | [Adama Ndour](https://github.com/ndouradama) <sub>&#64;ndouradama</sub> | **3** | 3 | <sub>dakar- Sénégal</sub> |
+| 888 | [Sokhna Astou Diagne](https://github.com/Sokhna-Astou) <sub>&#64;Sokhna-Astou</sub> | **3** | 3 | <sub>Dakar, SENEGAL</sub> |
+| 889 | [Adrien Ciret](https://github.com/adrienciret) <sub>&#64;adrienciret</sub> | **3** | 2 | <sub>Dakar, Sénégal</sub> |
+| 890 | [Cheikhouna FALL](https://github.com/CheikhounaFall) <sub>&#64;CheikhounaFall</sub> | **3** | 2 | <sub>senegal</sub> |
+| 891 | [Mamadou A SY](https://github.com/Mamdou95) <sub>&#64;Mamdou95</sub> | **3** | 2 | <sub>Dakar, Sénégal</sub> |
+| 892 | [Anonymous](https://github.com/Ni878787) <sub>&#64;Ni878787</sub> | **3** | 2 | <sub>Dakar</sub> |
+| 893 | [Khalifa Babacar DIOUF](https://github.com/TechwithXalifa) <sub>&#64;TechwithXalifa</sub> | **3** | 2 | <sub>DAKAR</sub> |
+| 894 | [MKD](https://github.com/anonymkana01379) <sub>&#64;anonymkana01379</sub> | **3** | 1 | <sub>Dakar/ Grand Dakar</sub> |
+| 895 | [DarkSyntax-Lab](https://github.com/DarkSyntax-Lab) <sub>&#64;DarkSyntax-Lab</sub> | **3** | 1 | <sub>Senegal</sub> |
+| 896 | [Mouhamed DIOP](https://github.com/m3dvirux) <sub>&#64;m3dvirux</sub> | **3** | 1 | <sub>SENEGAL</sub> |
+| 897 | [El Hadji Mar DIAGNE](https://github.com/mardiagne) <sub>&#64;mardiagne</sub> | **3** | 1 | <sub>Dakar</sub> |
+| 898 | [Asguiro](https://github.com/As-clmtech) <sub>&#64;As-clmtech</sub> | **3** | 0 | <sub>Dakar</sub> |
+| 899 | [Boubacar Saho Diatta](https://github.com/BoubacarSahoDiatta) <sub>&#64;BoubacarSahoDiatta</sub> | **3** | 0 | <sub>dakar</sub> |
+| 900 | [Cire SY](https://github.com/cir27) <sub>&#64;cir27</sub> | **3** | 0 | <sub>Dakar,Senegal</sub> |
+| 901 | [Ibrahima KANE](https://github.com/ikanechallenge) <sub>&#64;ikanechallenge</sub> | **3** | 0 | <sub>Dakar, Sénégal</sub> |
+| 902 | [KylonRizoki](https://github.com/kylonrizoki) <sub>&#64;kylonrizoki</sub> | **3** | 0 | <sub>Senegal</sub> |
+| 903 | [Laura Merson](https://github.com/lauramerson) <sub>&#64;lauramerson</sub> | **3** | 0 | <sub>Dakar, Senegal</sub> |
+| 904 | [malickdiallo](https://github.com/malick47k) <sub>&#64;malick47k</sub> | **3** | 0 | <sub>Dakar / Senegal</sub> |
+| 905 | [akasse](https://github.com/akasse) <sub>&#64;akasse</sub> | **2** | 97 | <sub>Senegal/Dakar</sub> |
+| 906 | [Nguirane120](https://github.com/Nguirane120) <sub>&#64;Nguirane120</sub> | **2** | 80 | <sub>Senegal</sub> |
+| 907 | [Seydina](https://github.com/crybaby050) <sub>&#64;crybaby050</sub> | **2** | 65 | <sub>Senegal</sub> |
+| 908 | [Mamadou Diouf](https://github.com/MAMADOU12-max) <sub>&#64;MAMADOU12-max</sub> | **2** | 63 | <sub>Dakar/SENEGAL</sub> |
+| 909 | [Barry Mamadou](https://github.com/barrymamadou12345) <sub>&#64;barrymamadou12345</sub> | **2** | 60 | <sub>Dakar</sub> |
+| 910 | [Mame Ngoné Diagne](https://github.com/Ngone060104) <sub>&#64;Ngone060104</sub> | **2** | 57 | <sub>Senegal</sub> |
+| 911 | [Alpha Amadou DIALLO](https://github.com/alphacpc) <sub>&#64;alphacpc</sub> | **2** | 54 | <sub>Dakar, SN</sub> |
+| 912 | [Cheikh Tidiane Diop Focus](https://github.com/cheikhatdiop00) <sub>&#64;cheikhatdiop00</sub> | **2** | 49 | <sub>Dakar - Mermoz pyrotechnie</sub> |
+| 913 | [Mohamadou Moustapha Gaye](https://github.com/tafa1618) <sub>&#64;tafa1618</sub> | **2** | 49 | <sub>Dakar, Sénéagal</sub> |
+| 914 | [Youssouf A. TRAORE](https://github.com/nzomedia) <sub>&#64;nzomedia</sub> | **2** | 48 | <sub>senegal, dakar</sub> |
+| 915 | [Abdou Aziz Kane](https://github.com/keane-kane) <sub>&#64;keane-kane</sub> | **2** | 47 | <sub>Dakar</sub> |
+| 916 | [Magueye Gueye](https://github.com/Magueye717) <sub>&#64;Magueye717</sub> | **2** | 46 | <sub>Dakar, Senegal</sub> |
+| 917 | [Pappa laity](https://github.com/PappaLaity) <sub>&#64;PappaLaity</sub> | **2** | 46 | <sub>Dakar, Senegal</sub> |
+| 918 | [Papa Seydou WANE](https://github.com/SeydouWane) <sub>&#64;SeydouWane</sub> | **2** | 46 | <sub>Dakar</sub> |
+| 919 | [MAMFOUMBI FALL Doudou](https://github.com/Doudousmyle42) <sub>&#64;Doudousmyle42</sub> | **2** | 45 | <sub>Dakar, Sénégal</sub> |
+| 920 | [Mouhamadou Moustapha DIAW](https://github.com/mustefff) <sub>&#64;mustefff</sub> | **2** | 45 | <sub>Dakar/Sénégal</sub> |
+| 921 | [Bassirou KANE](https://github.com/kanebassirou) <sub>&#64;kanebassirou</sub> | **2** | 44 | <sub>Dakar</sub> |
+| 922 | [SAS&#95;DEV](https://github.com/SalifAbdoulSow18) <sub>&#64;SalifAbdoulSow18</sub> | **2** | 43 | <sub>Senegal</sub> |
+| 923 | [Daouda Sanogo](https://github.com/dsanogo) <sub>&#64;dsanogo</sub> | **2** | 42 | <sub>Dakar, Senegal</sub> |
+| 924 | [NSANGOU Medy Lord Exaucé](https://github.com/Medy2468) <sub>&#64;Medy2468</sub> | **2** | 42 | <sub>Senegal Dakar</sub> |
+| 925 | [Mouhamed Mbaye](https://github.com/mouhamed-dev) <sub>&#64;mouhamed-dev</sub> | **2** | 39 | <sub>Sénégal, Dakar</sub> |
+| 926 | [Abdou khadre Diallo](https://github.com/AbdouKhadreDiallo) <sub>&#64;AbdouKhadreDiallo</sub> | **2** | 36 | <sub>Senegal</sub> |
+| 927 | [Boubacar Ba](https://github.com/Boubacar-Beuzy-Ba) <sub>&#64;Boubacar-Beuzy-Ba</sub> | **2** | 36 | <sub>Dakar, SN</sub> |
+| 928 | [Pape Bilaly SOW](https://github.com/8lkc) <sub>&#64;8lkc</sub> | **2** | 35 | <sub>Hann Bel-Air / Dakar</sub> |
+| 929 | [Alfousseni COULIBALY](https://github.com/Alfousseni) <sub>&#64;Alfousseni</sub> | **2** | 35 | <sub>DAKAR (sénégal)</sub> |
+| 930 | [Baye Ndemba SEYE](https://github.com/baye-ndemba) <sub>&#64;baye-ndemba</sub> | **2** | 34 | <sub>Hann Mariste, Dakar, Sénégal</sub> |
+| 931 | [Cheikh-Tijani](https://github.com/Cheikh-Tijani) <sub>&#64;Cheikh-Tijani</sub> | **2** | 34 | <sub>Dakar, Senegal</sub> |
+| 932 | [maguette](https://github.com/mafallseye) <sub>&#64;mafallseye</sub> | **2** | 34 | <sub>Dakar, Sénégal</sub> |
+| 933 | [Moustapha Senghor](https://github.com/piskoking) <sub>&#64;piskoking</sub> | **2** | 33 | <sub>Dakar - senegal</sub> |
+| 934 | [Mouhamed Al Amine Gueye](https://github.com/AlAmine-dot) <sub>&#64;AlAmine-dot</sub> | **2** | 31 | <sub>Senegal</sub> |
+| 935 | [ElhadjOmar1802](https://github.com/OmarKEITA1802) <sub>&#64;OmarKEITA1802</sub> | **2** | 31 | <sub>Dakar</sub> |
+| 936 | [Lamine NDIAYE](https://github.com/LamineOzilJr) <sub>&#64;LamineOzilJr</sub> | **2** | 30 | <sub>Dakar-Sénégal</sub> |
+| 937 | [sarrpademba](https://github.com/PaDeSa) <sub>&#64;PaDeSa</sub> | **2** | 30 | <sub>senegal</sub> |
+| 938 | [Iki Dev](https://github.com/melialog) <sub>&#64;melialog</sub> | **2** | 28 | <sub>Sénégal, Dakar</sub> |
+| 939 | [Barhama sow](https://github.com/barhamas) <sub>&#64;barhamas</sub> | **2** | 27 | <sub>dakar</sub> |
+| 940 | [Papa Diop](https://github.com/LordThiouk) <sub>&#64;LordThiouk</sub> | **2** | 27 | <sub>Dakar</sub> |
+| 941 | [Alioune Badara](https://github.com/abd-sultan) <sub>&#64;abd-sultan</sub> | **2** | 26 | <sub>Senegal</sub> |
+| 942 | [Cheikh Ibra YADE](https://github.com/cheikh-ibra-yade) <sub>&#64;cheikh-ibra-yade</sub> | **2** | 26 | <sub>Touba</sub> |
+| 943 | [M.M.Mardochée KIKIGBAGBAN](https://github.com/CHRISTMardochee) <sub>&#64;CHRISTMardochee</sub> | **2** | 26 | <sub>Dakar</sub> |
+| 944 | [coco pastell](https://github.com/cocoPastell) <sub>&#64;cocoPastell</sub> | **2** | 26 | <sub>Dakar</sub> |
+| 945 | [Daouda KA](https://github.com/DaoudaKA) <sub>&#64;DaoudaKA</sub> | **2** | 26 | <sub>Dakar</sub> |
+| 946 | [gheezy001](https://github.com/gheezy001) <sub>&#64;gheezy001</sub> | **2** | 26 | <sub>Dakar, Senegal</sub> |
+| 947 | [Herbilot MAVOUNGOU](https://github.com/Herbilot) <sub>&#64;Herbilot</sub> | **2** | 26 | <sub>Dakar, Senegal</sub> |
+| 948 | [Issakha](https://github.com/Issakha5) <sub>&#64;Issakha5</sub> | **2** | 26 | <sub>Dakar</sub> |
+| 949 | [Ndiaga Ka](https://github.com/kandiaga) <sub>&#64;kandiaga</sub> | **2** | 26 | <sub>Dakar, Senegal</sub> |
+| 950 | [Arona SOW](https://github.com/arona14) <sub>&#64;arona14</sub> | **2** | 25 | <sub>Senegal</sub> |
+| 951 | [Mamadou THIAM](https://github.com/baaratik93) <sub>&#64;baaratik93</sub> | **2** | 25 | <sub>Dakar, Sénégal, West Africa</sub> |
+| 952 | [Abdoulahi MBENGUE](https://github.com/lahi0008) <sub>&#64;lahi0008</sub> | **2** | 24 | <sub>Rufisque</sub> |
+| 953 | [Ndiawar Diop](https://github.com/ndiawar) <sub>&#64;ndiawar</sub> | **2** | 24 | <sub>Dakar,Sénégal</sub> |
+| 954 | [Razack Bouko](https://github.com/razack1) <sub>&#64;razack1</sub> | **2** | 24 | <sub>Senegal</sub> |
+| 955 | [Diom Yero SOW](https://github.com/sowdiomyero) <sub>&#64;sowdiomyero</sub> | **2** | 24 | <sub>Dakar, Senegal</sub> |
+| 956 | [GOURBAL MAHAMAT ISSAKH](https://github.com/gourbalissakh) <sub>&#64;gourbalissakh</sub> | **2** | 23 | <sub>Dakar</sub> |
+| 957 | [Paule-Marcelle](https://github.com/Paule-Marcelle) <sub>&#64;Paule-Marcelle</sub> | **2** | 23 | <sub>Senegal</sub> |
+| 958 | [Astou LO](https://github.com/Aisha20-ESP) <sub>&#64;Aisha20-ESP</sub> | **2** | 22 | <sub>Dakar, Senegal</sub> |
+| 959 | [diarraaaa](https://github.com/diarraaaa) <sub>&#64;diarraaaa</sub> | **2** | 22 | <sub>Dakar</sub> |
+| 960 | [Hanse.Roland.Parfait](https://github.com/hanseroland) <sub>&#64;hanseroland</sub> | **2** | 22 | <sub>Dakar sénégal, Ouest-foire cité…</sub> |
+| 961 | [Ndeye Penda Sarr](https://github.com/NdeyePendaSarr) <sub>&#64;NdeyePendaSarr</sub> | **2** | 22 | <sub>Dakar, Sénégal 🇸🇳</sub> |
+| 962 | [Djibril NDIAYE](https://github.com/abousalmane) <sub>&#64;abousalmane</sub> | **2** | 21 | <sub>Dakar - Sénégal</sub> |
+| 963 | [Djibril NDAW](https://github.com/Djboundaw) <sub>&#64;Djboundaw</sub> | **2** | 21 | <sub>Dakar</sub> |
+| 964 | [Omar DIASSE](https://github.com/Jah-Say10) <sub>&#64;Jah-Say10</sub> | **2** | 21 | <sub>Dakar, Senegal</sub> |
+| 965 | [Cheikh LO](https://github.com/onyxah) <sub>&#64;onyxah</sub> | **2** | 21 | <sub>Senegal</sub> |
+| 966 | [sarrside](https://github.com/sarrside) <sub>&#64;sarrside</sub> | **2** | 21 | <sub>dakar-senegal</sub> |
+| 967 | [Aliou Thiema](https://github.com/thiemaaliou) <sub>&#64;thiemaaliou</sub> | **2** | 21 | <sub>Senegal</sub> |
+| 968 | [Bakary Soumah](https://github.com/BakarySoumah) <sub>&#64;BakarySoumah</sub> | **2** | 20 | <sub>Dakar-Sénégal -SN</sub> |
+| 969 | [Caleb Djarabé](https://github.com/cdjarabe07) <sub>&#64;cdjarabe07</sub> | **2** | 20 | <sub>Dakar, Sénégal</sub> |
+| 970 | [Oumar Kane](https://github.com/KaneDev7) <sub>&#64;KaneDev7</sub> | **2** | 20 | <sub>Dakar, Sénégal</sub> |
 | 971 | [Macodou DIOUF](https://github.com/ndiao) <sub>&#64;ndiao</sub> | **2** | 20 | <sub>Dakar</sub> |
 | 972 | [Serigne Mountagha Thiam](https://github.com/Taha-git765) <sub>&#64;Taha-git765</sub> | **2** | 20 | <sub>Senegal</sub> |
 | 973 | [babacar nguirane](https://github.com/babs990) <sub>&#64;babs990</sub> | **2** | 19 | <sub>Dakar, Sénégal</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,867 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 27 of 124 in round 1.
+- Organizations are excluded. 1,870 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 30 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

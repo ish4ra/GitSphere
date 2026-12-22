@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 788</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 794</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/lebrancconvas"><img src="https://avatars.githubusercontent.com/u/33986491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lebrancconvas"><b>Poom Yimyuean</b></a><br><sub>&#64;lebrancconvas</sub></td>
-<td align="right"><b>583</b></td>
+<td align="right"><b>582</b></td>
 <td align="right">1,117</td>
 <td><sub>{&quot;Thailand&quot;: &#91;&quot;Bangkok&quot;, &quot;Surat Thani&quot;&#93;}</sub></td>
 </tr>
@@ -1019,14 +1019,14 @@
 | 377 | [Md Mahfuz RP](https://github.com/mdmahfuzrp) <sub>&#64;mdmahfuzrp</sub> | **83** | 2 | <sub>Phuket, Thailand</sub> |
 | 378 | [polv](https://github.com/patarapolw) <sub>&#64;patarapolw</sub> | **82** | 330 | <sub>Thailand</sub> |
 | 379 | [Sirawit Pratoomsuwan](https://github.com/bronystylecrazy) <sub>&#64;bronystylecrazy</sub> | **82** | 102 | <sub>Bangkok, Thailand</sub> |
-| 380 | [Matt Pruitt](https://github.com/guitsaru) <sub>&#64;guitsaru</sub> | **82** | 65 | <sub>Bangkok, Thailand</sub> |
-| 381 | [Ba Nyar Naing](https://github.com/devnyar) <sub>&#64;devnyar</sub> | **82** | 59 | <sub>Bangkok, Thailand</sub> |
-| 382 | [Ratchasak Buranapanichkit](https://github.com/ratchasak) <sub>&#64;ratchasak</sub> | **82** | 8 | <sub>Thailand</sub> |
-| 383 | [Herin Kim](https://github.com/herinkc) <sub>&#64;herinkc</sub> | **82** | 2 | <sub>Bangkok, Thailand</sub> |
-| 384 | [niawjunior](https://github.com/niawjunior) <sub>&#64;niawjunior</sub> | **81** | 187 | <sub>thailand</sub> |
-| 385 | [n0nz](https://github.com/n0nz) <sub>&#64;n0nz</sub> | **81** | 112 | <sub>Bangkok, Thailand</sub> |
-| 386 | [Vladimir Rudnykh](https://github.com/dreadatour) <sub>&#64;dreadatour</sub> | **81** | 91 | <sub>Thailand</sub> |
-| 387 | [TridentTD](https://github.com/TridentTD) <sub>&#64;TridentTD</sub> | **81** | 66 | <sub>Thailand</sub> |
+| 380 | [Ba Nyar Naing](https://github.com/devnyar) <sub>&#64;devnyar</sub> | **82** | 59 | <sub>Bangkok, Thailand</sub> |
+| 381 | [Ratchasak Buranapanichkit](https://github.com/ratchasak) <sub>&#64;ratchasak</sub> | **82** | 8 | <sub>Thailand</sub> |
+| 382 | [Herin Kim](https://github.com/herinkc) <sub>&#64;herinkc</sub> | **82** | 2 | <sub>Bangkok, Thailand</sub> |
+| 383 | [niawjunior](https://github.com/niawjunior) <sub>&#64;niawjunior</sub> | **81** | 187 | <sub>thailand</sub> |
+| 384 | [n0nz](https://github.com/n0nz) <sub>&#64;n0nz</sub> | **81** | 112 | <sub>Bangkok, Thailand</sub> |
+| 385 | [Vladimir Rudnykh](https://github.com/dreadatour) <sub>&#64;dreadatour</sub> | **81** | 91 | <sub>Thailand</sub> |
+| 386 | [TridentTD](https://github.com/TridentTD) <sub>&#64;TridentTD</sub> | **81** | 66 | <sub>Thailand</sub> |
+| 387 | [Matt Pruitt](https://github.com/guitsaru) <sub>&#64;guitsaru</sub> | **81** | 65 | <sub>Bangkok, Thailand</sub> |
 | 388 | [Alex Prokhorov](https://github.com/megahertz) <sub>&#64;megahertz</sub> | **81** | 53 | <sub>Thailand</sub> |
 | 389 | [Maxim Syabro](https://github.com/syabro) <sub>&#64;syabro</sub> | **81** | 34 | <sub>Bangkok, Thailand</sub> |
 | 390 | [NB](https://github.com/imkk000) <sub>&#64;imkk000</sub> | **80** | 315 | <sub>Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,305 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 2,331 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -767,9 +767,9 @@
 | 133 | [Christian Zippo](https://github.com/Xalei490) <sub>&#64;Xalei490</sub> | **1** | 0 | <sub>Liechtenstein</sub> |
 | 134 | [Coinetic AI Security - Windows Firewall…](https://github.com/Coinetic-AI-Security) <sub>&#64;Coinetic-AI-Security</sub> | **0** | 12 | <sub>Liechtenstein</sub> |
 | 135 | [Andreas Kafkis-Eberle](https://github.com/AndreasEberle) <sub>&#64;AndreasEberle</sub> | **0** | 11 | <sub>Balzers, Liechtenstein</sub> |
-| 136 | [Fabian Peischl](https://github.com/FabianPeischl) <sub>&#64;FabianPeischl</sub> | **0** | 9 | <sub>Vaduz, Liechtenstein</sub> |
-| 137 | [Leonidas](https://github.com/node300-net) <sub>&#64;node300-net</sub> | **0** | 9 | <sub>Liechtenstein</sub> |
-| 138 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **0** | 9 | <sub>Liechtenstein</sub> |
+| 136 | [mgdev](https://github.com/tinur5) <sub>&#64;tinur5</sub> | **0** | 10 | <sub>Liechtenstein</sub> |
+| 137 | [Fabian Peischl](https://github.com/FabianPeischl) <sub>&#64;FabianPeischl</sub> | **0** | 9 | <sub>Vaduz, Liechtenstein</sub> |
+| 138 | [Leonidas](https://github.com/node300-net) <sub>&#64;node300-net</sub> | **0** | 9 | <sub>Liechtenstein</sub> |
 | 139 | [毛毛怪](https://github.com/FurryMAO) <sub>&#64;FurryMAO</sub> | **0** | 8 | <sub>Liechtenstein</sub> |
 | 140 | [Elizabet Sanyal](https://github.com/sanyalelizabet) <sub>&#64;sanyalelizabet</sub> | **0** | 7 | <sub>Liechtenstein</sub> |
 | 141 | [Zachariah Green](https://github.com/theezachyg) <sub>&#64;theezachyg</sub> | **0** | 7 | <sub>Vaduz, Liechtenstein</sub> |

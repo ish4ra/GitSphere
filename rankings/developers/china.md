@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 742</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 745</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/michaelliao"><img src="https://avatars.githubusercontent.com/u/470058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelliao"><b>Crypto Michael</b></a><br><sub>&#64;michaelliao</sub></td>
-<td align="right"><b>38,742</b></td>
+<td align="right"><b>38,741</b></td>
 <td align="right">122</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/liyupi"><img src="https://avatars.githubusercontent.com/u/26037703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liyupi"><b>程序员鱼皮</b></a><br><sub>&#64;liyupi</sub></td>
-<td align="right"><b>25,245</b></td>
+<td align="right"><b>25,242</b></td>
 <td align="right">146</td>
 <td><sub>China Shanghai</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/cloudwu"><img src="https://avatars.githubusercontent.com/u/729648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cloudwu"><b>云风</b></a><br><sub>&#64;cloudwu</sub></td>
-<td align="right"><b>21,718</b></td>
+<td align="right"><b>21,720</b></td>
 <td align="right">141</td>
 <td><sub>China</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac</sub></td>
-<td align="right"><b>17,297</b></td>
+<td align="right"><b>17,296</b></td>
 <td align="right">460</td>
 <td><sub>Tianjin, China</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone</sub></td>
-<td align="right"><b>12,027</b></td>
+<td align="right"><b>12,028</b></td>
 <td align="right">642</td>
 <td><sub>China</sub></td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Fndroid"><img src="https://avatars.githubusercontent.com/u/16091562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fndroid"><b>Fndroid</b></a><br><sub>&#64;Fndroid</sub></td>
-<td align="right"><b>8,571</b></td>
+<td align="right"><b>8,570</b></td>
 <td align="right">65</td>
 <td><sub>China</sub></td>
 </tr>
@@ -1281,7 +1281,7 @@
 | 631 | [CRIMX](https://github.com/crimx) <sub>&#64;crimx</sub> | **1,143** | 102 | <sub>Hangzhou, China</sub> |
 | 632 | [Yu FranzKafka](https://github.com/FranzKafkaYu) <sub>&#64;FranzKafkaYu</sub> | **1,143** | 46 | <sub>China</sub> |
 | 633 | [mrpeak](https://github.com/music4kid) <sub>&#64;music4kid</sub> | **1,143** | 10 | <sub>HangZhou</sub> |
-| 634 | [Jiaqi Liu](https://github.com/0x7c13) <sub>&#64;0x7c13</sub> | **1,140** | 36 | <sub>Hangzhou</sub> |
+| 634 | [Jiaqi Liu](https://github.com/0x7c13) <sub>&#64;0x7c13</sub> | **1,141** | 36 | <sub>Hangzhou</sub> |
 | 635 | [wwj718](https://github.com/wwj718) <sub>&#64;wwj718</sub> | **1,136** | 454 | <sub>Kunming, China</sub> |
 | 636 | [Siubeng](https://github.com/fython) <sub>&#64;fython</sub> | **1,134** | 78 | <sub>Guangzhou, China</sub> |
 | 637 | [xiaxiaoao](https://github.com/xiaye13579) <sub>&#64;xiaye13579</sub> | **1,134** | 45 | <sub>Beijing</sub> |

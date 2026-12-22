@@ -173,7 +173,7 @@
   {"rank":164,"id":"MDQ6VXNlcjUwNjQ2Njc0","login":"zidajoseph","name":"ZIDA Joseph","url":"https://github.com/zidajoseph","avatarUrl":"https://avatars.githubusercontent.com/u/50646674?s=80&v=4","followers":4,"publicRepos":46,"location":"Burkina faso","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":165,"id":"U_kgDOCHV0Tw","login":"hkatoze","name":"Harouna Kinda","url":"https://github.com/hkatoze","avatarUrl":"https://avatars.githubusercontent.com/u/141915215?s=80&v=4","followers":4,"publicRepos":44,"location":"Burkina Faso , Ouagadougou","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":166,"id":"MDQ6VXNlcjc3MzIzMDg3","login":"nikiema-marius","name":"mario niki","url":"https://github.com/nikiema-marius","avatarUrl":"https://avatars.githubusercontent.com/u/77323087?s=80&v=4","followers":4,"publicRepos":34,"location":"Burkina faso","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":167,"id":"MDQ6VXNlcjYwODc1NDUy","login":"sidiki123","name":"ouedraogo","url":"https://github.com/sidiki123","avatarUrl":"https://avatars.githubusercontent.com/u/60875452?s=80&v=4","followers":4,"publicRepos":33,"location":"Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
+  {"rank":167,"id":"MDQ6VXNlcjYwODc1NDUy","login":"sidiki123","name":"ouedraogo","url":"https://github.com/sidiki123","avatarUrl":"https://avatars.githubusercontent.com/u/60875452?s=80&v=4","followers":4,"publicRepos":33,"location":"Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":168,"id":"U_kgDOBXjwUg","login":"JulesC07","name":"Béninwendé Jules ILBOUDO","url":"https://github.com/JulesC07","avatarUrl":"https://avatars.githubusercontent.com/u/91811922?s=80&v=4","followers":4,"publicRepos":20,"location":"Ouagadougou - Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":169,"id":"U_kgDOBy5yxA","login":"Abekuone","name":"Bill BECK","url":"https://github.com/Abekuone","avatarUrl":"https://avatars.githubusercontent.com/u/120484548?s=80&v=4","followers":4,"publicRepos":19,"location":"Burkina Faso, Ouagadougou","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":170,"id":"U_kgDODhiHvg","login":"johannehasley-code","name":"Johanne Hasley DIESSONGO","url":"https://github.com/johannehasley-code","avatarUrl":"https://avatars.githubusercontent.com/u/236488638?s=80&v=4","followers":4,"publicRepos":19,"location":"Ouagadougou, Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOEvfaLA","login":"nadegemillogo","name":"Nadège Millogo","url":"https://github.com/nadegemillogo","avatarUrl":"https://avatars.githubusercontent.com/u/318233132?s=80&v=4","followers":0,"publicRepos":0,"location":"Ouagadougou","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"MDQ6VXNlcjU5MTc4MjYz","login":"nascentafrica","name":null,"url":"https://github.com/nascentafrica","avatarUrl":"https://avatars.githubusercontent.com/u/59178263?s=80&v=4","followers":0,"publicRepos":0,"location":"Ouagadougou, Burkina Faso","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "fef1011e9bdcc21b",
-"updatedAt": "2026-12-22T08:32:12.509Z",
+"contentHash": "0f352a82373865fe",
+"updatedAt": "2026-12-22T12:08:54.814Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T08:32:12.509Z"
+"generatedAt": "2026-12-22T12:08:54.814Z"
 }

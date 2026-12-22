@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/ashrafmajdee"><img src="https://avatars.githubusercontent.com/u/3441250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashrafmajdee"><b>Ashraf</b></a><br><sub>&#64;ashrafmajdee</sub></td>
 <td align="right"><b>17</b></td>
-<td align="right">444</td>
+<td align="right">449</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
@@ -761,17 +761,17 @@
 | 127 | [mushfau saeed](https://github.com/mushfau) <sub>&#64;mushfau</sub> | **8** | 18 | <sub>Addu, Maldives</sub> |
 | 128 | [Mohamed Isaan](https://github.com/icernn03) <sub>&#64;icernn03</sub> | **8** | 14 | <sub>Male,Maldives</sub> |
 | 129 | [Ibrahim Shareef](https://github.com/ihshareef) <sub>&#64;ihshareef</sub> | **8** | 14 | <sub>Maldives</sub> |
-| 130 | [Yoonus Shazeel](https://github.com/y0onus) <sub>&#64;y0onus</sub> | **8** | 13 | <sub>Maldives</sub> |
-| 131 | [Laira Gabriela](https://github.com/lairafreiberger) <sub>&#64;lairafreiberger</sub> | **8** | 10 | <sub>Maldivas</sub> |
-| 132 | [n4t5u](https://github.com/n4t5ru) <sub>&#64;n4t5ru</sub> | **8** | 8 | <sub>Maldives</sub> |
-| 133 | [Sarey](https://github.com/sarfarax) <sub>&#64;sarfarax</sub> | **8** | 3 | <sub>Male&#39;, Maldives</sub> |
-| 134 | [Shafee](https://github.com/shxfee) <sub>&#64;shxfee</sub> | **8** | 2 | <sub>Maldives</sub> |
-| 135 | [Falah Abdul Sattar](https://github.com/falahwho) <sub>&#64;falahwho</sub> | **8** | 0 | <sub>Maldives</sub> |
-| 136 | [dhihacker](https://github.com/dhihacker) <sub>&#64;dhihacker</sub> | **7** | 71 | <sub>Maldives</sub> |
-| 137 | [Sam Crooz](https://github.com/Samcrooz-007) <sub>&#64;Samcrooz-007</sub> | **7** | 45 | <sub>Maldives</sub> |
-| 138 | [Ziaan](https://github.com/zxeenu) <sub>&#64;zxeenu</sub> | **7** | 34 | <sub>Maldives</sub> |
-| 139 | [Axmy](https://github.com/Axmy3) <sub>&#64;Axmy3</sub> | **7** | 17 | <sub>Maldives</sub> |
-| 140 | [Midhath Ahmed](https://github.com/mdhthahmd) <sub>&#64;mdhthahmd</sub> | **7** | 14 | <sub>Male&#39;, Maldives</sub> |
+| 130 | [Midhath Ahmed](https://github.com/mdhthahmd) <sub>&#64;mdhthahmd</sub> | **8** | 14 | <sub>Male&#39;, Maldives</sub> |
+| 131 | [Yoonus Shazeel](https://github.com/y0onus) <sub>&#64;y0onus</sub> | **8** | 13 | <sub>Maldives</sub> |
+| 132 | [Laira Gabriela](https://github.com/lairafreiberger) <sub>&#64;lairafreiberger</sub> | **8** | 10 | <sub>Maldivas</sub> |
+| 133 | [n4t5u](https://github.com/n4t5ru) <sub>&#64;n4t5ru</sub> | **8** | 8 | <sub>Maldives</sub> |
+| 134 | [Sarey](https://github.com/sarfarax) <sub>&#64;sarfarax</sub> | **8** | 3 | <sub>Male&#39;, Maldives</sub> |
+| 135 | [Shafee](https://github.com/shxfee) <sub>&#64;shxfee</sub> | **8** | 2 | <sub>Maldives</sub> |
+| 136 | [Falah Abdul Sattar](https://github.com/falahwho) <sub>&#64;falahwho</sub> | **8** | 0 | <sub>Maldives</sub> |
+| 137 | [dhihacker](https://github.com/dhihacker) <sub>&#64;dhihacker</sub> | **7** | 71 | <sub>Maldives</sub> |
+| 138 | [Sam Crooz](https://github.com/Samcrooz-007) <sub>&#64;Samcrooz-007</sub> | **7** | 45 | <sub>Maldives</sub> |
+| 139 | [Ziaan](https://github.com/zxeenu) <sub>&#64;zxeenu</sub> | **7** | 34 | <sub>Maldives</sub> |
+| 140 | [Axmy](https://github.com/Axmy3) <sub>&#64;Axmy3</sub> | **7** | 17 | <sub>Maldives</sub> |
 | 141 | [Vumacc](https://github.com/Vumacc) <sub>&#64;Vumacc</sub> | **7** | 10 | <sub>Maldives</sub> |
 | 142 | [Ahmed Sinan](https://github.com/asinan007) <sub>&#64;asinan007</sub> | **7** | 7 | <sub>Maldives</sub> |
 | 143 | [Nazwan Ali](https://github.com/QuantumByteWizard) <sub>&#64;QuantumByteWizard</sub> | **7** | 5 | <sub>Maldives</sub> |
@@ -1559,7 +1559,7 @@
 | Male&#39; Maldives | 8 | █▎ | #47 <a href="https://github.com/Anjum9694">&#64;Anjum9694</a> |
 | Male Maldives | 6 | ▉ | #290 <a href="https://github.com/Riyaislam">&#64;Riyaislam</a> |
 | Maldive | 6 | ▉ | #364 <a href="https://github.com/LOCOcostica">&#64;LOCOcostica</a> |
-| Maldivas | 5 | ▊ | #131 <a href="https://github.com/lairafreiberger">&#64;lairafreiberger</a> |
+| Maldivas | 5 | ▊ | #132 <a href="https://github.com/lairafreiberger">&#64;lairafreiberger</a> |
 | Male&#39; City | 5 | ▊ | #224 <a href="https://github.com/Yaniu09">&#64;Yaniu09</a> |
 | мальдивы | 5 | ▊ | #400 <a href="https://github.com/KONISkuni1703">&#64;KONISkuni1703</a> |
 | Maldives (MV) | 4 | ▋ | #453 <a href="https://github.com/drongoodfrag">&#64;drongoodfrag</a> |

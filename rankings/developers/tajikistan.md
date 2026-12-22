@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 556</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 560</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1395,9 +1395,9 @@
 | 745 | [Shakhnoza](https://github.com/niazovas) <sub>&#64;niazovas</sub> | **1** | 3 | <sub>Khujand, Tajikistan</sub> |
 | 746 | [Ajoibot](https://github.com/Rahmatshoh) <sub>&#64;Rahmatshoh</sub> | **1** | 3 | <sub>Tajikistan, Dushanbe</sub> |
 | 747 | [ShuhratSh](https://github.com/ShuhratSh) <sub>&#64;ShuhratSh</sub> | **1** | 3 | <sub>Tajikistan</sub> |
-| 748 | [Adiba Mirzoeva](https://github.com/adibamirzoeva) <sub>&#64;adibamirzoeva</sub> | **1** | 2 | <sub>Tajikistan</sub> |
-| 749 | [Faridun Dodarov](https://github.com/affredun) <sub>&#64;affredun</sub> | **1** | 2 | <sub>Tajikistan,Dushanbe</sub> |
-| 750 | [Akmal Azizov](https://github.com/akmal19960106) <sub>&#64;akmal19960106</sub> | **1** | 2 | <sub>Tajikistan</sub> |
+| 748 | [Vaisiddin Rahmatov](https://github.com/webtjk) <sub>&#64;webtjk</sub> | **1** | 3 | <sub>Tajikistan</sub> |
+| 749 | [Adiba Mirzoeva](https://github.com/adibamirzoeva) <sub>&#64;adibamirzoeva</sub> | **1** | 2 | <sub>Tajikistan</sub> |
+| 750 | [Faridun Dodarov](https://github.com/affredun) <sub>&#64;affredun</sub> | **1** | 2 | <sub>Tajikistan,Dushanbe</sub> |
 
 </details>
 
@@ -1406,20 +1406,20 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Safarova Omina](https://github.com/amina-0120) <sub>&#64;amina-0120</sub> | **1** | 2 | <sub>Dushanbe, Sino, 84 dist, Gissar…</sub> |
-| 752 | [Turanov A.](https://github.com/endysonendy) <sub>&#64;endysonendy</sub> | **1** | 2 | <sub>Tajikistan</sub> |
-| 753 | [Feyto](https://github.com/feyto6) <sub>&#64;feyto6</sub> | **1** | 2 | <sub>Tajikistan, Dushanbe</sub> |
-| 754 | [Firuz Jonmamadov](https://github.com/FiruzJ) <sub>&#64;FiruzJ</sub> | **1** | 2 | <sub>Dushanbe, Tajikistan</sub> |
-| 755 | [Dilshod](https://github.com/Ibrohimzoda) <sub>&#64;Ibrohimzoda</sub> | **1** | 2 | <sub>Tajikistan, Khatlon, Bokhtar</sub> |
-| 756 | [Nurullo Ismoilov](https://github.com/inismoilov) <sub>&#64;inismoilov</sub> | **1** | 2 | <sub>Tajikistan, Dushanbe</sub> |
-| 757 | [Manizha Ash](https://github.com/manizhaash) <sub>&#64;manizhaash</sub> | **1** | 2 | <sub>Tajikistan</sub> |
-| 758 | [Masventor](https://github.com/Masventor) <sub>&#64;Masventor</sub> | **1** | 2 | <sub>Tajikistan</sub> |
-| 759 | [abubakr](https://github.com/mmxvll) <sub>&#64;mmxvll</sub> | **1** | 2 | <sub>dushanbe</sub> |
-| 760 | [Mikhail Panyavin](https://github.com/mpanyavin) <sub>&#64;mpanyavin</sub> | **1** | 2 | <sub>Dushanbe, Tajikistan</sub> |
-| 761 | [Mustafoshoh](https://github.com/Mustafo-Full-Stack) <sub>&#64;Mustafo-Full-Stack</sub> | **1** | 2 | <sub>Tajikistan</sub> |
-| 762 | [Rasim](https://github.com/Rasim1013) <sub>&#64;Rasim1013</sub> | **1** | 2 | <sub>Tajikistan</sub> |
-| 763 | [Sadaf](https://github.com/Sadafqatech) <sub>&#64;Sadafqatech</sub> | **1** | 2 | <sub>Tajikistan, Khujand</sub> |
-| 764 | [Vaisiddin Rahmatov](https://github.com/webtjk) <sub>&#64;webtjk</sub> | **1** | 2 | <sub>Tajikistan</sub> |
+| 751 | [Akmal Azizov](https://github.com/akmal19960106) <sub>&#64;akmal19960106</sub> | **1** | 2 | <sub>Tajikistan</sub> |
+| 752 | [Safarova Omina](https://github.com/amina-0120) <sub>&#64;amina-0120</sub> | **1** | 2 | <sub>Dushanbe, Sino, 84 dist, Gissar…</sub> |
+| 753 | [Turanov A.](https://github.com/endysonendy) <sub>&#64;endysonendy</sub> | **1** | 2 | <sub>Tajikistan</sub> |
+| 754 | [Feyto](https://github.com/feyto6) <sub>&#64;feyto6</sub> | **1** | 2 | <sub>Tajikistan, Dushanbe</sub> |
+| 755 | [Firuz Jonmamadov](https://github.com/FiruzJ) <sub>&#64;FiruzJ</sub> | **1** | 2 | <sub>Dushanbe, Tajikistan</sub> |
+| 756 | [Dilshod](https://github.com/Ibrohimzoda) <sub>&#64;Ibrohimzoda</sub> | **1** | 2 | <sub>Tajikistan, Khatlon, Bokhtar</sub> |
+| 757 | [Nurullo Ismoilov](https://github.com/inismoilov) <sub>&#64;inismoilov</sub> | **1** | 2 | <sub>Tajikistan, Dushanbe</sub> |
+| 758 | [Manizha Ash](https://github.com/manizhaash) <sub>&#64;manizhaash</sub> | **1** | 2 | <sub>Tajikistan</sub> |
+| 759 | [Masventor](https://github.com/Masventor) <sub>&#64;Masventor</sub> | **1** | 2 | <sub>Tajikistan</sub> |
+| 760 | [abubakr](https://github.com/mmxvll) <sub>&#64;mmxvll</sub> | **1** | 2 | <sub>dushanbe</sub> |
+| 761 | [Mikhail Panyavin](https://github.com/mpanyavin) <sub>&#64;mpanyavin</sub> | **1** | 2 | <sub>Dushanbe, Tajikistan</sub> |
+| 762 | [Mustafoshoh](https://github.com/Mustafo-Full-Stack) <sub>&#64;Mustafo-Full-Stack</sub> | **1** | 2 | <sub>Tajikistan</sub> |
+| 763 | [Rasim](https://github.com/Rasim1013) <sub>&#64;Rasim1013</sub> | **1** | 2 | <sub>Tajikistan</sub> |
+| 764 | [Sadaf](https://github.com/Sadafqatech) <sub>&#64;Sadafqatech</sub> | **1** | 2 | <sub>Tajikistan, Khujand</sub> |
 | 765 | [Abdullo](https://github.com/Abdyllo) <sub>&#64;Abdyllo</sub> | **1** | 1 | <sub>Tajikistan</sub> |
 | 766 | [Faridun Dodarov](https://github.com/afniyum) <sub>&#64;afniyum</sub> | **1** | 1 | <sub>Dushanbe, Tajikistan.</sub> |
 | 767 | [Muhsin](https://github.com/c0dy-97) <sub>&#64;c0dy-97</sub> | **1** | 1 | <sub>Tajikistan, Dushanbe</sub> |
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,312 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 82 of 97 in round 1.
+- **Location discovery:** term 85 of 97 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

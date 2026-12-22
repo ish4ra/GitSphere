@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 490</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 492</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/t1st3"><img src="https://avatars.githubusercontent.com/u/1469638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t1st3"><b>t1st3</b></a><br><sub>&#64;t1st3</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">37</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/optimisticside"><img src="https://avatars.githubusercontent.com/u/47266822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/optimisticside"><b>OptimisticSide</b></a><br><sub>&#64;optimisticside</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">41</td>
 <td><sub>antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/t1st3"><img src="https://avatars.githubusercontent.com/u/1469638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t1st3"><b>t1st3</b></a><br><sub>&#64;t1st3</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">37</td>
+<td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>

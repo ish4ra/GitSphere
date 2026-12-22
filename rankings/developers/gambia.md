@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Sannabs"><img src="https://avatars.githubusercontent.com/u/141773105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sannabs"><b>Sanna BS Jammeh</b></a><br><sub>&#64;Sannabs</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">14</td>
+<td align="right"><b>33</b></td>
+<td align="right">15</td>
 <td><sub>Gambia banjul</sub></td>
 </tr>
 <tr>

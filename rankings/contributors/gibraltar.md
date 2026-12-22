@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../gibraltar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gibraltar.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 79</sub> |
+| <a href="../gibraltar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gibraltar.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 78</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GI.json">JSON</a>
 
 </div>
 
@@ -602,15 +602,6 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/CSimpiFoN"><img src="https://avatars.githubusercontent.com/u/35144906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CSimpiFoN"><b>Tamas Juhasz</b></a><br><sub>&#64;CSimpiFoN · 1 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/bangxephanguni"><img src="https://avatars.githubusercontent.com/u/327315747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bangxephanguni"><b>Bang Xep Hang Uniscore</b></a><br><sub>&#64;bangxephanguni · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -619,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/chuyennhuonguni"><img src="https://avatars.githubusercontent.com/u/332808561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chuyennhuonguni"><b>Chuyen Nhuong Uniscore</b></a><br><sub>&#64;chuyennhuonguni · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -628,7 +619,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/Gemsquest-IA"><img src="https://avatars.githubusercontent.com/u/327109514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gemsquest-IA"><b>Queste de pierres précieuses</b></a><br><sub>&#64;Gemsquest-IA · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -637,7 +628,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/gibraltarrocktours"><img src="https://avatars.githubusercontent.com/u/323168707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gibraltarrocktours"><b>Gibraltar Rock Tours</b></a><br><sub>&#64;gibraltarrocktours · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -646,7 +637,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/jcruz-edsa"><img src="https://avatars.githubusercontent.com/u/312620093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcruz-edsa"><b>Mr J Cruz</b></a><br><sub>&#64;jcruz-edsa · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -655,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/juanluisbf"><img src="https://avatars.githubusercontent.com/u/99347930?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juanluisbf"><b>Juan Luis Ramirez Garcia</b></a><br><sub>&#64;juanluisbf · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -664,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/ketquauniscore"><img src="https://avatars.githubusercontent.com/u/321696821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ketquauniscore"><b>Livescore Kết Quả Bóng Đá</b></a><br><sub>&#64;ketquauniscore · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -673,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/lichthidauuni"><img src="https://avatars.githubusercontent.com/u/317737049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lichthidauuni"><b>Lich Thi Dau Uniscore</b></a><br><sub>&#64;lichthidauuni · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -682,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/monicacoumbe"><img src="https://avatars.githubusercontent.com/u/350239628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/monicacoumbe"><b>Monica Coumbe</b></a><br><sub>&#64;monicacoumbe · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -691,7 +682,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ngoaihanganhuni"><img src="https://avatars.githubusercontent.com/u/338389255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngoaihanganhuni"><b>Ngoai Hang Anh Uniscore</b></a><br><sub>&#64;ngoaihanganhuni · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -700,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/patrickcahill-b2"><img src="https://avatars.githubusercontent.com/u/305476280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/patrickcahill-b2"><b>patrickcahill-b2</b></a><br><sub>&#64;patrickcahill-b2 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -709,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/QuantumFutureGroup"><img src="https://avatars.githubusercontent.com/u/350002100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/QuantumFutureGroup"><b>Quantum Future Ltd</b></a><br><sub>&#64;QuantumFutureGroup · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -718,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/thatsitmedia"><img src="https://avatars.githubusercontent.com/u/273838358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thatsitmedia"><b>Thats It Media</b></a><br><sub>&#64;thatsitmedia · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -727,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/tysouniscore"><img src="https://avatars.githubusercontent.com/u/309975240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tysouniscore"><b>Tỷ số trực tuyến Uniscore</b></a><br><sub>&#64;tysouniscore · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

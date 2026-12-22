@@ -111,7 +111,7 @@
   {"rank":102,"id":"MDQ6VXNlcjY2Njk2ODIx","login":"MattSWTZ","name":"Matt.","url":"https://github.com/MattSWTZ","avatarUrl":"https://avatars.githubusercontent.com/u/66696821?s=80&v=4","followers":1,"publicRepos":17,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":103,"id":"MDQ6VXNlcjE3MzY1MzY3","login":"nevreless","name":null,"url":"https://github.com/nevreless","avatarUrl":"https://avatars.githubusercontent.com/u/17365367?s=80&v=4","followers":1,"publicRepos":17,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":104,"id":"U_kgDOCLZLcg","login":"DemianOrt","name":"Demian Ortega","url":"https://github.com/DemianOrt","avatarUrl":"https://avatars.githubusercontent.com/u/146164594?s=80&v=4","followers":1,"publicRepos":12,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":105,"id":"U_kgDOCKNeaQ","login":"KristofM854","name":"Kristof Moeller","url":"https://github.com/KristofM854","avatarUrl":"https://avatars.githubusercontent.com/u/144924265?s=80&v=4","followers":1,"publicRepos":10,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
+  {"rank":105,"id":"U_kgDOCKNeaQ","login":"KristofM854","name":"Kristof Moeller","url":"https://github.com/KristofM854","avatarUrl":"https://avatars.githubusercontent.com/u/144924265?s=80&v=4","followers":1,"publicRepos":10,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":106,"id":"MDQ6VXNlcjg1NzA3ODI3","login":"ooo3","name":"Omer Eren","url":"https://github.com/ooo3","avatarUrl":"https://avatars.githubusercontent.com/u/85707827?s=80&v=4","followers":1,"publicRepos":8,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":107,"id":"U_kgDOBa1eZg","login":"shibainusolana","name":"SHIBA INU at Solana","url":"https://github.com/shibainusolana","avatarUrl":"https://avatars.githubusercontent.com/u/95247974?s=80&v=4","followers":1,"publicRepos":7,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":108,"id":"U_kgDOCNe6EQ","login":"auvents-brave","name":"Stéphane","url":"https://github.com/auvents-brave","avatarUrl":"https://avatars.githubusercontent.com/u/148355601?s=80&v=4","followers":1,"publicRepos":6,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -391,8 +391,8 @@
   {"rank":382,"id":"MDQ6VXNlcjI0OTQ1NjMz","login":"zagof","name":null,"url":"https://github.com/zagof","avatarUrl":"https://avatars.githubusercontent.com/u/24945633?s=80&v=4","followers":0,"publicRepos":0,"location":"Monaco","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":383,"id":"U_kgDODMotOw","login":"Zecimia","name":"ZECIMIA","url":"https://github.com/Zecimia","avatarUrl":"https://avatars.githubusercontent.com/u/214576443?s=80&v=4","followers":0,"publicRepos":0,"location":"MONACO","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "529837217707000e",
-"updatedAt": "2026-12-22T07:50:40.035Z",
+"contentHash": "e7af7120536228f2",
+"updatedAt": "2026-12-22T12:08:54.814Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T07:50:40.035Z"
+"generatedAt": "2026-12-22T12:08:54.814Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 793</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 418</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 793</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 419</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -764,7 +764,7 @@
 | 130 | [Ilgeldi](https://github.com/Atash03) <sub>&#64;Atash03</sub> | **12** | 3 | <sub>Ashgabat, Turkmenistan</sub> |
 | 131 | [Enza](https://github.com/enzadevs) <sub>&#64;enzadevs</sub> | **12** | 3 | <sub>Ashgabat</sub> |
 | 132 | [Karina](https://github.com/kbeshimova) <sub>&#64;kbeshimova</sub> | **12** | 1 | <sub>Turkmenistan</sub> |
-| 133 | [Extraordinary](https://github.com/Extraordinary01) <sub>&#64;Extraordinary01</sub> | **11** | 21 | <sub>Ashgabat, Turkmenistan</sub> |
+| 133 | [Extraordinary](https://github.com/Extraordinary01) <sub>&#64;Extraordinary01</sub> | **11** | 22 | <sub>Ashgabat, Turkmenistan</sub> |
 | 134 | [Aylar Bayramdurdyyeva](https://github.com/aylar23) <sub>&#64;aylar23</sub> | **11** | 14 | <sub>Turkmenistan</sub> |
 | 135 | [Azat Agamyradow](https://github.com/azathub) <sub>&#64;azathub</sub> | **11** | 12 | <sub>Ashgabat/Turkmenistan</sub> |
 | 136 | [Vepa Gurbanov](https://github.com/vepa-gurbanov) <sub>&#64;vepa-gurbanov</sub> | **11** | 10 | <sub>Ashgabat, Turkmenistan</sub> |
@@ -1482,7 +1482,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 793 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 90 of 132 in round 2.
+- **Location discovery:** term 93 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

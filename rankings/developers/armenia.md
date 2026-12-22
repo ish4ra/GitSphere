@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 776</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,38 +535,38 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/garnikharutyunian"><img src="https://avatars.githubusercontent.com/u/113852795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garnikharutyunian"><b>Garnik Harutyunyan</b></a><br><sub>&#64;garnikharutyunian</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">2</td>
+<td><sub>Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/HugaidaS"><img src="https://avatars.githubusercontent.com/u/48504377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HugaidaS"><b>Victoria</b></a><br><sub>&#64;HugaidaS</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">49</td>
 <td><sub>Armenia</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/sakhnyuk"><img src="https://avatars.githubusercontent.com/u/32235469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakhnyuk"><b>Michael Sakhniuk</b></a><br><sub>&#64;sakhnyuk</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">0</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/mfilippov"><img src="https://avatars.githubusercontent.com/u/927432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfilippov"><b>Mikhail Filippov</b></a><br><sub>&#64;mfilippov</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">155</td>
 <td><sub>Yerevan</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/vre2h"><img src="https://avatars.githubusercontent.com/u/29960909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vre2h"><b>Vrezh Oganisyan</b></a><br><sub>&#64;vre2h</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">54</td>
 <td><sub>Armenia, Yerevan</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><a href="https://github.com/garnikharutyunian"><img src="https://avatars.githubusercontent.com/u/113852795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garnikharutyunian"><b>Garnik Harutyunyan</b></a><br><sub>&#64;garnikharutyunian</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">2</td>
-<td><sub>Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/gasparyanvazgen"><img src="https://avatars.githubusercontent.com/u/89462790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gasparyanvazgen"><b>Vazgen Gasparyan</b></a><br><sub>&#64;gasparyanvazgen</sub></td>
 <td align="right"><b>83</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><sub>Armenia, Ijevan</sub></td>
 </tr>
 <tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/homayoonahmadi"><img src="https://avatars.githubusercontent.com/u/29772463?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/homayoonahmadi"><b>Homayoon Ahmadi</b></a><br><sub>&#64;homayoonahmadi</sub></td>
-<td align="right"><b>79</b></td>
+<td align="right"><b>80</b></td>
 <td align="right">5</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
@@ -633,52 +633,52 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/whoiskenshi"><img src="https://avatars.githubusercontent.com/u/80559781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/whoiskenshi"><b>Vahe</b></a><br><sub>&#64;whoiskenshi</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">1</td>
+<td><sub>Yerevan, Armenia</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/hanumanum"><img src="https://avatars.githubusercontent.com/u/3165164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hanumanum"><b>a.kolyan</b></a><br><sub>&#64;hanumanum</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">71</td>
 <td><sub>Armenia</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/dima-avdeev-jb"><img src="https://avatars.githubusercontent.com/u/99798741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dima-avdeev-jb"><b>dima.avdeev</b></a><br><sub>&#64;dima-avdeev-jb</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">139</td>
 <td><sub>Armenia</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/itrocket-team"><img src="https://avatars.githubusercontent.com/u/48280694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itrocket-team"><b>Sam</b></a><br><sub>&#64;itrocket-team</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">119</td>
 <td><sub>Armenia</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Aramxxx8691"><img src="https://avatars.githubusercontent.com/u/103204795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aramxxx8691"><b>Aram</b></a><br><sub>&#64;Aramxxx8691</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">11</td>
 <td><sub>Armenia, Yerevan</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/mistakster"><img src="https://avatars.githubusercontent.com/u/531671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mistakster"><b>Vladimir Kuznetsov</b></a><br><sub>&#64;mistakster</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">68</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/voodik"><img src="https://avatars.githubusercontent.com/u/6307166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voodik"><b>Arman</b></a><br><sub>&#64;voodik</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">93</td>
 <td><sub>Armenia</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/AdolfMacro"><img src="https://avatars.githubusercontent.com/u/87756378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdolfMacro"><b>Adolf Macro</b></a><br><sub>&#64;AdolfMacro</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">19</td>
-<td><sub>Yerevan / Armenia</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -732,31 +732,31 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Slava](https://github.com/tombouctou) <sub>&#64;tombouctou</sub> | **68** | 73 | <sub>Yerevan, Armenia</sub> |
-| 102 | [Arman Yeghiazaryan](https://github.com/otanim) <sub>&#64;otanim</sub> | **68** | 67 | <sub>Armenia, Yerevan</sub> |
-| 103 | [Sviatoslav](https://github.com/iggisv9t) <sub>&#64;iggisv9t</sub> | **68** | 25 | <sub>Yerevan, Armenia</sub> |
-| 104 | [Arsen Melikyan](https://github.com/bugron) <sub>&#64;bugron</sub> | **67** | 37 | <sub>Yerevan, Armenia</sub> |
-| 105 | [Vahe](https://github.com/whoiskenshi) <sub>&#64;whoiskenshi</sub> | **67** | 1 | <sub>Yerevan, Armenia</sub> |
+| 101 | [Adolf Macro](https://github.com/AdolfMacro) <sub>&#64;AdolfMacro</sub> | **70** | 19 | <sub>Yerevan / Armenia</sub> |
+| 102 | [Slava](https://github.com/tombouctou) <sub>&#64;tombouctou</sub> | **68** | 73 | <sub>Yerevan, Armenia</sub> |
+| 103 | [Arman Yeghiazaryan](https://github.com/otanim) <sub>&#64;otanim</sub> | **68** | 67 | <sub>Armenia, Yerevan</sub> |
+| 104 | [Sviatoslav](https://github.com/iggisv9t) <sub>&#64;iggisv9t</sub> | **68** | 25 | <sub>Yerevan, Armenia</sub> |
+| 105 | [Arsen Melikyan](https://github.com/bugron) <sub>&#64;bugron</sub> | **67** | 37 | <sub>Yerevan, Armenia</sub> |
 | 106 | [Evgeny Kochetkov](https://github.com/evgenykochetkov) <sub>&#64;evgenykochetkov</sub> | **66** | 69 | <sub>Yerevan, Armenia</sub> |
 | 107 | [Alik Aslanyan](https://github.com/In-line) <sub>&#64;In-line</sub> | **66** | 0 | <sub>Yerevan</sub> |
 | 108 | [Maxim Koretskiy](https://github.com/maximkoretskiy) <sub>&#64;maximkoretskiy</sub> | **65** | 60 | <sub>Armenia, Yerevan</sub> |
 | 109 | [Aleksandr Petrosyan](https://github.com/appetrosyan) <sub>&#64;appetrosyan</sub> | **65** | 47 | <sub>Armenia</sub> |
 | 110 | [MusNik](https://github.com/KeeVeeGames) <sub>&#64;KeeVeeGames</sub> | **65** | 39 | <sub>Armenia</sub> |
 | 111 | [Pavel Makarenko](https://github.com/m1ome) <sub>&#64;m1ome</sub> | **64** | 165 | <sub>Armenia, Yerevan</sub> |
-| 112 | [Dmitry Kurmanov](https://github.com/dmitry-kurmanov) <sub>&#64;dmitry-kurmanov</sub> | **63** | 55 | <sub>Armenia, Yerevan</sub> |
-| 113 | [Vahe Sargsyan](https://github.com/w33bvGL) <sub>&#64;w33bvGL</sub> | **63** | 9 | <sub>Armenia Ararat</sub> |
+| 112 | [Vahe Sargsyan](https://github.com/w33bvGL) <sub>&#64;w33bvGL</sub> | **64** | 9 | <sub>Armenia Ararat</sub> |
+| 113 | [Dmitry Kurmanov](https://github.com/dmitry-kurmanov) <sub>&#64;dmitry-kurmanov</sub> | **63** | 55 | <sub>Armenia, Yerevan</sub> |
 | 114 | [Sergey Volnushkin](https://github.com/sergeywave) <sub>&#64;sergeywave</sub> | **62** | 19 | <sub>Armenia, Yerevan</sub> |
 | 115 | [Denis Savitskiy](https://github.com/sadfuzzy) <sub>&#64;sadfuzzy</sub> | **59** | 112 | <sub>Yerevan, Armenia</sub> |
 | 116 | [Mikayel Grigoryan](https://github.com/mikayelgr) <sub>&#64;mikayelgr</sub> | **59** | 28 | <sub>Yerevan, Armenia</sub> |
 | 117 | [Sergey Koshelev](https://github.com/skoshelev) <sub>&#64;skoshelev</sub> | **59** | 7 | <sub>Armenia</sub> |
-| 118 | [Narek Babajanyan](https://github.com/narekb) <sub>&#64;narekb</sub> | **58** | 9 | <sub>Yerevan, Armenia</sub> |
-| 119 | [Massoud Asadi](https://github.com/massoudasadi) <sub>&#64;massoudasadi</sub> | **58** | 7 | <sub>Yerevan, Armenia</sub> |
-| 120 | [Vahe Evoyan](https://github.com/vahe-evoyan) <sub>&#64;vahe-evoyan</sub> | **58** | 0 | <sub>Yerevan, AM</sub> |
-| 121 | [Sergei Mironov](https://github.com/sergei-mironov) <sub>&#64;sergei-mironov</sub> | **57** | 129 | <sub>Yerevan, Armenia</sub> |
-| 122 | [Mahdi Javaheri](https://github.com/javaherisaber) <sub>&#64;javaherisaber</sub> | **57** | 109 | <sub>Yerevan, Armenia</sub> |
-| 123 | [Artyom Tonoyan](https://github.com/arttonoyan) <sub>&#64;arttonoyan</sub> | **57** | 22 | <sub>Yerevan, Armenia</sub> |
-| 124 | [RV](https://github.com/cricketnest) <sub>&#64;cricketnest</sub> | **56** | 86 | <sub>Armenia</sub> |
-| 125 | [Dima Pukhov](https://github.com/puhoshville) <sub>&#64;puhoshville</sub> | **56** | 18 | <sub>Armenia</sub> |
+| 118 | [Massoud Asadi](https://github.com/massoudasadi) <sub>&#64;massoudasadi</sub> | **58** | 7 | <sub>Yerevan, Armenia</sub> |
+| 119 | [Vahe Evoyan](https://github.com/vahe-evoyan) <sub>&#64;vahe-evoyan</sub> | **58** | 0 | <sub>Yerevan, AM</sub> |
+| 120 | [Sergei Mironov](https://github.com/sergei-mironov) <sub>&#64;sergei-mironov</sub> | **57** | 129 | <sub>Yerevan, Armenia</sub> |
+| 121 | [Mahdi Javaheri](https://github.com/javaherisaber) <sub>&#64;javaherisaber</sub> | **57** | 109 | <sub>Yerevan, Armenia</sub> |
+| 122 | [Artyom Tonoyan](https://github.com/arttonoyan) <sub>&#64;arttonoyan</sub> | **57** | 22 | <sub>Yerevan, Armenia</sub> |
+| 123 | [RV](https://github.com/cricketnest) <sub>&#64;cricketnest</sub> | **56** | 86 | <sub>Armenia</sub> |
+| 124 | [Dima Pukhov](https://github.com/puhoshville) <sub>&#64;puhoshville</sub> | **56** | 18 | <sub>Armenia</sub> |
+| 125 | [Narek Babajanyan](https://github.com/narekb) <sub>&#64;narekb</sub> | **56** | 9 | <sub>Yerevan, Armenia</sub> |
 | 126 | [Andrew Zaitsev-Zotov](https://github.com/andy) <sub>&#64;andy</sub> | **56** | 5 | <sub>Yerevan, Armenia</sub> |
 | 127 | [Romanov Maksim](https://github.com/RomanovM) <sub>&#64;RomanovM</sub> | **56** | 1 | <sub>Armenia</sub> |
 | 128 | [Farzin Firoozi](https://github.com/Farzin-Firoozi) <sub>&#64;Farzin-Firoozi</sub> | **55** | 46 | <sub>Yerevan, Armenia</sub> |

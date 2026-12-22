@@ -36,7 +36,7 @@
   {"rank":27,"id":"MDQ6VXNlcjc1ODgyNTg=","login":"wolf-mtwo","name":"Rolf Mtwo","url":"https://github.com/wolf-mtwo","avatarUrl":"https://avatars.githubusercontent.com/u/7588258?s=80&v=4","followers":101,"publicRepos":73,"location":"Cbba, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":28,"id":"U_kgDOB4uofg","login":"LMenesesTroche","name":"Lucas Meneses","url":"https://github.com/LMenesesTroche","avatarUrl":"https://avatars.githubusercontent.com/u/126593150?s=80&v=4","followers":95,"publicRepos":8,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
   {"rank":29,"id":"MDQ6VXNlcjExNDg0MTU=","login":"owen2345","name":"Owen Peredo Diaz","url":"https://github.com/owen2345","avatarUrl":"https://avatars.githubusercontent.com/u/1148415?s=80&v=4","followers":92,"publicRepos":52,"location":"Cochabamba - Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
-  {"rank":30,"id":"MDQ6VXNlcjc2MDM0NjM2","login":"AlexCriptomonedas","name":"Alex Criptomonedas","url":"https://github.com/AlexCriptomonedas","avatarUrl":"https://avatars.githubusercontent.com/u/76034636?s=80&v=4","followers":91,"publicRepos":1,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-15"},
+  {"rank":30,"id":"MDQ6VXNlcjc2MDM0NjM2","login":"AlexCriptomonedas","name":"Alex Criptomonedas","url":"https://github.com/AlexCriptomonedas","avatarUrl":"https://avatars.githubusercontent.com/u/76034636?s=80&v=4","followers":92,"publicRepos":1,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":31,"id":"U_kgDOBtUpFA","login":"Feliverse","name":"Felipe Haybar Valenzuela","url":"https://github.com/Feliverse","avatarUrl":"https://avatars.githubusercontent.com/u/114632980?s=80&v=4","followers":87,"publicRepos":104,"location":"Cochabamba, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":32,"id":"MDQ6VXNlcjY0NjY2NTkx","login":"QuantumCode2000","name":"Jorge Luis Tancara Nina","url":"https://github.com/QuantumCode2000","avatarUrl":"https://avatars.githubusercontent.com/u/64666591?s=80&v=4","followers":81,"publicRepos":120,"location":"Bolivia - La Paz","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":33,"id":"MDQ6VXNlcjQ4NTI1Mzk2","login":"cartory","name":"Pedro Caricari","url":"https://github.com/cartory","avatarUrl":"https://avatars.githubusercontent.com/u/48525396?s=80&v=4","followers":81,"publicRepos":94,"location":"Bolivia, Santa Cruz","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjY2NzkxNDQz","login":"Raikonif","name":"Diego Alarcón Inturias","url":"https://github.com/Raikonif","avatarUrl":"https://avatars.githubusercontent.com/u/66791443?s=80&v=4","followers":3,"publicRepos":89,"location":"La Paz, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"},
   {"rank":1000,"id":"MDQ6VXNlcjYzMTUyNTAw","login":"Mademoisellefou","name":"Melany Estevez Camata","url":"https://github.com/Mademoisellefou","avatarUrl":"https://avatars.githubusercontent.com/u/63152500?s=80&v=4","followers":3,"publicRepos":81,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "404ded9ff384f7c9",
-"updatedAt": "2026-12-22T07:50:40.035Z",
+"contentHash": "daf6c82942d51ea7",
+"updatedAt": "2026-12-22T12:08:54.814Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T07:50:40.035Z"
+"generatedAt": "2026-12-22T12:08:54.814Z"
 }

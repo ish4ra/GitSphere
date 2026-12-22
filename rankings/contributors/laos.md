@@ -935,9 +935,9 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [utechnext](https://github.com/utechnext) <sub>&#64;utechnext</sub> | **26** | 13 | 0 | 0 | 0 |
-| 102 | [Born svc](https://github.com/Bornsvc) <sub>&#64;Bornsvc</sub> | **24** | 23 | 0 | 0 | 0 |
-| 103 | [Siliphong Lathsavong](https://github.com/ramzt3) <sub>&#64;ramzt3</sub> | **24** | 22 | 0 | 0 | 0 |
-| 104 | [van0105SONE](https://github.com/van0105SONE) <sub>&#64;van0105SONE</sub> | **24** | 21 | 0 | 0 | 0 |
+| 102 | [van0105SONE](https://github.com/van0105SONE) <sub>&#64;van0105SONE</sub> | **25** | 22 | 0 | 0 | 0 |
+| 103 | [Born svc](https://github.com/Bornsvc) <sub>&#64;Bornsvc</sub> | **24** | 23 | 0 | 0 | 0 |
+| 104 | [Siliphong Lathsavong](https://github.com/ramzt3) <sub>&#64;ramzt3</sub> | **24** | 22 | 0 | 0 | 0 |
 | 105 | [ChanhSouk TONXANAXAI](https://github.com/souk1125) <sub>&#64;souk1125</sub> | **24** | 20 | 0 | 0 | 0 |
 | 106 | [kris](https://github.com/kris-lx) <sub>&#64;kris-lx</sub> | **23** | 21 | 0 | 0 | 0 |
 | 107 | [nick2001-chai](https://github.com/nick2001-chai) <sub>&#64;nick2001-chai</sub> | **23** | 17 | 0 | 0 | 0 |
