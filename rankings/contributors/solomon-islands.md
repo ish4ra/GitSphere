@@ -71,15 +71,6 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/anikwai"><img src="https://avatars.githubusercontent.com/u/15828026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anikwai"><b>Watson Cyrus Anikwai</b></a><br><sub>&#64;anikwai · 32 followers</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">29</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/masachi"><img src="https://avatars.githubusercontent.com/u/16058804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/masachi"><b>YukinoshitaKyaru</b></a><br><sub>&#64;masachi · 25 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">33</td>
@@ -88,13 +79,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/h-a-s-k"><img src="https://avatars.githubusercontent.com/u/140975143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h-a-s-k"><b>Hask</b></a><br><sub>&#64;h-a-s-k · 6 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">32</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/anikwai"><img src="https://avatars.githubusercontent.com/u/15828026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anikwai"><b>Watson Cyrus Anikwai</b></a><br><sub>&#64;anikwai · 31 followers</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">27</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -299,10 +299,10 @@
 | 🥈 | [Aziel Douglas Orihao](https://github.com/ReversalRedGarnet) <sub>&#64;ReversalRedGarnet</sub> | **25** | #2 |
 | 🥉 | [Geolynx Saemane](https://github.com/M4573RLYNX) <sub>&#64;M4573RLYNX</sub> | **17** | #4 |
 | 4 | [Brandon Ryan Tupiti](https://github.com/b-tupiti) <sub>&#64;b-tupiti</sub> | **6** | #10 |
-| 5 | [YukinoshitaKyaru](https://github.com/masachi) <sub>&#64;masachi</sub> | **3** | #7 |
-| 6 | [Hask](https://github.com/h-a-s-k) <sub>&#64;h-a-s-k</sub> | **3** | #8 |
+| 5 | [YukinoshitaKyaru](https://github.com/masachi) <sub>&#64;masachi</sub> | **3** | #6 |
+| 6 | [Hask](https://github.com/h-a-s-k) <sub>&#64;h-a-s-k</sub> | **3** | #7 |
 | 7 | [Gary Grossmith](https://github.com/MilkMeat25) <sub>&#64;MilkMeat25</sub> | **2** | #5 |
-| 8 | [Watson Cyrus Anikwai](https://github.com/anikwai) <sub>&#64;anikwai</sub> | **2** | #6 |
+| 8 | [Watson Cyrus Anikwai](https://github.com/anikwai) <sub>&#64;anikwai</sub> | **2** | #8 |
 | 9 | [laloe74](https://github.com/laloe74) <sub>&#64;laloe74</sub> | **1** | #3 |
 | 10 | [SRL LOGISTICS &amp; HOLDINGS](https://github.com/srllogisticservices) <sub>&#64;srllogisticservices</sub> | **1** | #11 |
 
@@ -315,7 +315,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Geolynx Saemane](https://github.com/M4573RLYNX) <sub>&#64;M4573RLYNX</sub> | **6** | #4 |
 | 🥈 | [Emerson Towne](https://github.com/lininn) <sub>&#64;lininn</sub> | **5** | #1 |
-| 🥉 | [Watson Cyrus Anikwai](https://github.com/anikwai) <sub>&#64;anikwai</sub> | **4** | #6 |
+| 🥉 | [Watson Cyrus Anikwai](https://github.com/anikwai) <sub>&#64;anikwai</sub> | **3** | #8 |
 | 4 | [laloe74](https://github.com/laloe74) <sub>&#64;laloe74</sub> | **1** | #3 |
 
 </details>

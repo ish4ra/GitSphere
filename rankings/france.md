@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/france.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/france.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 941</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

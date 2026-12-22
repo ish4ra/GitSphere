@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 730</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 726</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/justjavac"><img src="https://avatars.githubusercontent.com/u/359395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justjavac"><b>迷渡</b></a><br><sub>&#64;justjavac</sub></td>
-<td align="right"><b>17,296</b></td>
+<td align="right"><b>17,297</b></td>
 <td align="right">460</td>
 <td><sub>Tianjin, China</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/egoist"><img src="https://avatars.githubusercontent.com/u/8784712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egoist"><b>EGOIST</b></a><br><sub>&#64;egoist</sub></td>
-<td align="right"><b>14,207</b></td>
+<td align="right"><b>14,208</b></td>
 <td align="right">852</td>
 <td><sub>China</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone</sub></td>
-<td align="right"><b>12,028</b></td>
+<td align="right"><b>12,031</b></td>
 <td align="right">642</td>
 <td><sub>China</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/i5ting"><img src="https://avatars.githubusercontent.com/u/3118295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i5ting"><b>狼叔</b></a><br><sub>&#64;i5ting</sub></td>
-<td align="right"><b>9,206</b></td>
+<td align="right"><b>9,207</b></td>
 <td align="right">918</td>
 <td><sub>china beijing</sub></td>
 </tr>
@@ -1650,7 +1650,7 @@
 | 992 | [MichaelSun](https://github.com/zhensherlock) <sub>&#64;zhensherlock</sub> | **779** | 48 | <sub>Suzhou, China</sub> |
 | 993 | [Boninall](https://github.com/Quorafind) <sub>&#64;Quorafind</sub> | **778** | 263 | <sub>Shenzhen.China</sub> |
 | 994 | [Albert Lee](https://github.com/GeekLiB) <sub>&#64;GeekLiB</sub> | **777** | 288 | <sub>ShangHai,China</sub> |
-| 995 | [Fangjun Kuang](https://github.com/csukuangfj) <sub>&#64;csukuangfj</sub> | **777** | 173 | <sub>Peking</sub> |
+| 995 | [Fangjun Kuang](https://github.com/csukuangfj) <sub>&#64;csukuangfj</sub> | **776** | 173 | <sub>Peking</sub> |
 | 996 | [liyingxin](https://github.com/holmes1412) <sub>&#64;holmes1412</sub> | **776** | 29 | <sub>Shenzhen</sub> |
 | 997 | [Jianmin Wang](https://github.com/AspirinCode) <sub>&#64;AspirinCode</sub> | **775** | 1,372 | <sub>中国(China)</sub> |
 | 998 | [zsx](https://github.com/zsxsoft) <sub>&#64;zsxsoft</sub> | **775** | 32 | <sub>Fujian, China</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 533</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 538</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -747,9 +747,9 @@
 | 113 | [Jasser Khaled Alshaer](https://github.com/JasserAlshaer) <sub>&#64;JasserAlshaer</sub> | **58** | 6 | <sub>Amman - Jordan</sub> |
 | 114 | [Razan Srour](https://github.com/Srourrzan) <sub>&#64;Srourrzan</sub> | **57** | 46 | <sub>Amman, Jordan</sub> |
 | 115 | [Abdallah Alwarawreh](https://github.com/Abdallah-Alwarawreh) <sub>&#64;Abdallah-Alwarawreh</sub> | **57** | 27 | <sub>Amman, Jordan</sub> |
-| 116 | [Mujahed Altahleh](https://github.com/mtahle) <sub>&#64;mtahle</sub> | **56** | 136 | <sub>Amman, Jordan</sub> |
-| 117 | [Saif Alaqqad](https://github.com/SaifAqqad) <sub>&#64;SaifAqqad</sub> | **55** | 46 | <sub>Amman, Jordan</sub> |
-| 118 | [Tamer Tahamoqa](https://github.com/tamerthamoqa) <sub>&#64;tamerthamoqa</sub> | **55** | 21 | <sub>Amman, Jordan</sub> |
+| 116 | [Saif Alaqqad](https://github.com/SaifAqqad) <sub>&#64;SaifAqqad</sub> | **55** | 46 | <sub>Amman, Jordan</sub> |
+| 117 | [Tamer Tahamoqa](https://github.com/tamerthamoqa) <sub>&#64;tamerthamoqa</sub> | **55** | 21 | <sub>Amman, Jordan</sub> |
+| 118 | [Mujahed Altahleh](https://github.com/mtahle) <sub>&#64;mtahle</sub> | **54** | 136 | <sub>Amman, Jordan</sub> |
 | 119 | [Jaber-Said](https://github.com/Jaber-Saed) <sub>&#64;Jaber-Saed</sub> | **54** | 125 | <sub>Amman Jordan</sub> |
 | 120 | [Abdullah Al-Faqeir](https://github.com/AbdullahFaqeir) <sub>&#64;AbdullahFaqeir</sub> | **54** | 95 | <sub>Amman, Jordan</sub> |
 | 121 | [Amal A. Al-Dajah](https://github.com/AmalAldajah) <sub>&#64;AmalAldajah</sub> | **54** | 7 | <sub>Jordan</sub> |

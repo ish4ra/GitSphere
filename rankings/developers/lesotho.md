@@ -122,30 +122,30 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/lotesm"><img src="https://avatars.githubusercontent.com/u/34619025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lotesm"><b>Lotes Molapo</b></a><br><sub>&#64;lotesm</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">7</td>
-<td><sub>Maseru, Lesotho</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/KNkoe"><img src="https://avatars.githubusercontent.com/u/39955467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KNkoe"><b>Katleho Nkoe</b></a><br><sub>&#64;KNkoe</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">44</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/entsoereng"><img src="https://avatars.githubusercontent.com/u/147482786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/entsoereng"><b>Mokonyana Ntsoereng</b></a><br><sub>&#64;entsoereng</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">26</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/Bothata-desig"><img src="https://avatars.githubusercontent.com/u/79257367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bothata-desig"><b>Bothata Sello</b></a><br><sub>&#64;Bothata-desig</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">22</td>
+<td><sub>Maseru, Lesotho</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/lotesm"><img src="https://avatars.githubusercontent.com/u/34619025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lotesm"><b>Lotes Molapo</b></a><br><sub>&#64;lotesm</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">7</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>

@@ -54,19 +54,19 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Brian-ED"><img src="https://avatars.githubusercontent.com/u/72316548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brian-ED"><b>Brian E</b></a><br><sub>&#64;Brian-ED · 22 followers</sub></td>
-<td align="right"><b>936</b></td>
-<td align="right">795</td>
-<td align="right">40</td>
+<td align="right"><b>857</b></td>
+<td align="right">718</td>
+<td align="right">39</td>
 <td align="right">24</td>
 <td align="right">47</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/odinellefsen"><img src="https://avatars.githubusercontent.com/u/49004766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/odinellefsen"><b>odinellefsen</b></a><br><sub>&#64;odinellefsen · 0 followers</sub></td>
-<td align="right"><b>759</b></td>
-<td align="right">740</td>
-<td align="right">9</td>
-<td align="right">5</td>
+<td align="right"><b>747</b></td>
+<td align="right">732</td>
+<td align="right">7</td>
+<td align="right">3</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/krvi"><img src="https://avatars.githubusercontent.com/u/27792771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krvi"><b>krvi</b></a><br><sub>&#64;krvi · 6 followers</sub></td>
-<td align="right"><b>498</b></td>
-<td align="right">483</td>
+<td align="right"><b>500</b></td>
+<td align="right">485</td>
 <td align="right">9</td>
 <td align="right">2</td>
 <td align="right">1</td>
@@ -90,18 +90,18 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/jbiskur"><img src="https://avatars.githubusercontent.com/u/7002421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbiskur"><b>Julius á Rógvi Biskopstø</b></a><br><sub>&#64;jbiskur · 3 followers</sub></td>
-<td align="right"><b>495</b></td>
-<td align="right">279</td>
-<td align="right">177</td>
-<td align="right">35</td>
+<td align="right"><b>497</b></td>
+<td align="right">281</td>
+<td align="right">179</td>
+<td align="right">33</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/dangjogvara"><img src="https://avatars.githubusercontent.com/u/8974718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dangjogvara"><b>Dan Poulsen</b></a><br><sub>&#64;dangjogvara · 0 followers</sub></td>
-<td align="right"><b>475</b></td>
-<td align="right">149</td>
-<td align="right">148</td>
+<td align="right"><b>481</b></td>
+<td align="right">152</td>
+<td align="right">151</td>
 <td align="right">0</td>
 <td align="right">175</td>
 </tr>
@@ -637,16 +637,16 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Julius á Rógvi Biskopstø](https://github.com/jbiskur) <sub>&#64;jbiskur</sub> | **177** | #8 |
-| 🥈 | [Dan Poulsen](https://github.com/dangjogvara) <sub>&#64;dangjogvara</sub> | **148** | #9 |
+| 🥇 | [Julius á Rógvi Biskopstø](https://github.com/jbiskur) <sub>&#64;jbiskur</sub> | **179** | #8 |
+| 🥈 | [Dan Poulsen](https://github.com/dangjogvara) <sub>&#64;dangjogvara</sub> | **151** | #9 |
 | 🥉 | [Jóhann Østerø](https://github.com/suuunly) <sub>&#64;suuunly</sub> | **94** | #10 |
 | 4 | [Olavur Ellefsen](https://github.com/olavurellefsen) <sub>&#64;olavurellefsen</sub> | **69** | #13 |
 | 5 | [Alex Henning Johannessen](https://github.com/ahjohannessen) <sub>&#64;ahjohannessen</sub> | **54** | #12 |
-| 6 | [Brian E](https://github.com/Brian-ED) <sub>&#64;Brian-ED</sub> | **40** | #4 |
+| 6 | [Brian E](https://github.com/Brian-ED) <sub>&#64;Brian-ED</sub> | **39** | #4 |
 | 7 | [forkh](https://github.com/forkh) <sub>&#64;forkh</sub> | **17** | #17 |
 | 8 | [Brian Bischoff](https://github.com/argilzar) <sub>&#64;argilzar</sub> | **10** | #20 |
 | 9 | [Michael Gusti Yanu Putra](https://github.com/michaelgyp) <sub>&#64;michaelgyp</sub> | **10** | #21 |
-| 10 | [odinellefsen](https://github.com/odinellefsen) <sub>&#64;odinellefsen</sub> | **9** | #5 |
+| 10 | [krvi](https://github.com/krvi) <sub>&#64;krvi</sub> | **9** | #7 |
 
 </details>
 
@@ -655,14 +655,14 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Julius á Rógvi Biskopstø](https://github.com/jbiskur) <sub>&#64;jbiskur</sub> | **35** | #8 |
-| 🥈 | [Jóhann Østerø](https://github.com/suuunly) <sub>&#64;suuunly</sub> | **34** | #10 |
+| 🥇 | [Jóhann Østerø](https://github.com/suuunly) <sub>&#64;suuunly</sub> | **34** | #10 |
+| 🥈 | [Julius á Rógvi Biskopstø](https://github.com/jbiskur) <sub>&#64;jbiskur</sub> | **33** | #8 |
 | 🥉 | [tanuko](https://github.com/raccoonio) <sub>&#64;raccoonio</sub> | **32** | #27 |
 | 4 | [Brian Bischoff](https://github.com/argilzar) <sub>&#64;argilzar</sub> | **31** | #20 |
 | 5 | [Brian E](https://github.com/Brian-ED) <sub>&#64;Brian-ED</sub> | **24** | #4 |
 | 6 | [Halla W. Reinert](https://github.com/hallareinert) <sub>&#64;hallareinert</sub> | **10** | #30 |
 | 7 | [Alex Henning Johannessen](https://github.com/ahjohannessen) <sub>&#64;ahjohannessen</sub> | **6** | #12 |
-| 8 | [odinellefsen](https://github.com/odinellefsen) <sub>&#64;odinellefsen</sub> | **5** | #5 |
+| 8 | [odinellefsen](https://github.com/odinellefsen) <sub>&#64;odinellefsen</sub> | **3** | #5 |
 | 9 | [Olavur Ellefsen](https://github.com/olavurellefsen) <sub>&#64;olavurellefsen</sub> | **3** | #13 |
 | 10 | [krvi](https://github.com/krvi) <sub>&#64;krvi</sub> | **2** | #7 |
 

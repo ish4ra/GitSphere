@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 863</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/xautiik"><img src="https://avatars.githubusercontent.com/u/185494575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xautiik"><b>Olyad T.</b></a><br><sub>&#64;xautiik</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>273</b></td>
 <td align="right">77</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
@@ -1155,7 +1155,7 @@
 | 505 | [Misikir Adane](https://github.com/Misikir) <sub>&#64;Misikir</sub> | **33** | 13 | <sub>Addis Ababa, Ethiopia</sub> |
 | 506 | [Kidist Zewdu](https://github.com/Estifanos-cpu) <sub>&#64;Estifanos-cpu</sub> | **33** | 7 | <sub>Bahir Dar , Ethiopia</sub> |
 | 507 | [Wondmagegn Abriham](https://github.com/wacoo) <sub>&#64;wacoo</sub> | **32** | 144 | <sub>Addis Ababa, Ethiopia</sub> |
-| 508 | [Nahom Senay](https://github.com/Nahom32) <sub>&#64;Nahom32</sub> | **32** | 129 | <sub>Addis Ababa, Ethiopia</sub> |
+| 508 | [Nahom Senay](https://github.com/Nahom32) <sub>&#64;Nahom32</sub> | **32** | 130 | <sub>Addis Ababa, Ethiopia</sub> |
 | 509 | [Surafel Yimam](https://github.com/surafelx) <sub>&#64;surafelx</sub> | **32** | 121 | <sub>Ethiopia</sub> |
 | 510 | [Melos Simeneh Mulu](https://github.com/melos-simeneh) <sub>&#64;melos-simeneh</sub> | **32** | 72 | <sub>Addis Ababa, Ethiopia</sub> |
 | 511 | [Amen Abe](https://github.com/amenabe22) <sub>&#64;amenabe22</sub> | **32** | 62 | <sub>Addis Ababa, Ethiopia</sub> |

@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/marciglesias17"><img src="https://avatars.githubusercontent.com/u/11599153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marciglesias17"><b>Marc Iglesias</b></a><br><sub>&#64;marciglesias17 · 2 followers</sub></td>
+<td align="right"><b>899</b></td>
+<td align="right">860</td>
+<td align="right">36</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/AdamBaali"><img src="https://avatars.githubusercontent.com/u/45665341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AdamBaali"><b>Adam Baali</b></a><br><sub>&#64;AdamBaali · 3 followers</sub></td>
 <td align="right"><b>871</b></td>
 <td align="right">521</td>
@@ -115,7 +124,7 @@
 <td align="right">139</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/blackaichi"><img src="https://avatars.githubusercontent.com/u/29255819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackaichi"><b>Eric Casanovas</b></a><br><sub>&#64;blackaichi · 21 followers</sub></td>
 <td align="right"><b>841</b></td>
 <td align="right">708</td>
@@ -124,22 +133,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/iuriaranda"><img src="https://avatars.githubusercontent.com/u/510809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iuriaranda"><b>iuri</b></a><br><sub>&#64;iuriaranda · 33 followers</sub></td>
 <td align="right"><b>825</b></td>
 <td align="right">318</td>
 <td align="right">191</td>
 <td align="right">309</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><a href="https://github.com/marciglesias17"><img src="https://avatars.githubusercontent.com/u/11599153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marciglesias17"><b>Marc Iglesias</b></a><br><sub>&#64;marciglesias17 · 2 followers</sub></td>
-<td align="right"><b>763</b></td>
-<td align="right">724</td>
-<td align="right">36</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1071,8 +1071,8 @@
 | 4 | [Albert Castellana](https://github.com/acastellana) <sub>&#64;acastellana</sub> | **445** | #6 |
 | 5 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **276** | #5 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **221** | #8 |
-| 7 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **199** | #10 |
-| 8 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **191** | #12 |
+| 7 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **199** | #11 |
+| 8 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **191** | #13 |
 | 9 | [Elies R](https://github.com/Rokem89) <sub>&#64;Rokem89</sub> | **183** | #24 |
 | 10 | [Luke Prochazka](https://github.com/tap1r) <sub>&#64;tap1r</sub> | **141** | #7 |
 
@@ -1084,7 +1084,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **386** | #8 |
-| 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **309** | #12 |
+| 🥈 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **309** | #13 |
 | 🥉 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **190** | #3 |
 | 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #22 |
 | 5 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #39 |
@@ -1104,7 +1104,7 @@
 | 🥇 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **398** | #3 |
 | 🥈 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **231** | #5 |
 | 🥉 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **165** | #26 |
-| 4 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **139** | #10 |
+| 4 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **139** | #11 |
 | 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **44** | #4 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **40** | #8 |
 | 7 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **26** | #9 |

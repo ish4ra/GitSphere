@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 859</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 864</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -770,7 +770,7 @@
 | 136 | [Hansi](https://github.com/hansjny) <sub>&#64;hansjny</sub> | **283** | 15 | <sub>Oslo</sub> |
 | 137 | [Trygve Aaberge](https://github.com/trygveaa) <sub>&#64;trygveaa</sub> | **281** | 101 | <sub>Norway</sub> |
 | 138 | [ElementDemons](https://github.com/ellen2015) <sub>&#64;ellen2015</sub> | **277** | 674 | <sub>奥斯陆</sub> |
-| 139 | [Dag Brattli](https://github.com/dbrattli) <sub>&#64;dbrattli</sub> | **274** | 32 | <sub>Oslo, Norway</sub> |
+| 139 | [Dag Brattli](https://github.com/dbrattli) <sub>&#64;dbrattli</sub> | **274** | 33 | <sub>Oslo, Norway</sub> |
 | 140 | [Olivia (Zoe)](https://github.com/LunarWatcher) <sub>&#64;LunarWatcher</sub> | **271** | 129 | <sub>Norway</sub> |
 | 141 | [Karl Yngve Lervåg](https://github.com/lervag) <sub>&#64;lervag</sub> | **271** | 43 | <sub>Trondheim</sub> |
 | 142 | [Einar Otto Stangvik](https://github.com/einaros) <sub>&#64;einaros</sub> | **270** | 53 | <sub>Oslo, Norway</sub> |
@@ -1002,10 +1002,10 @@
 | 360 | [Johan Sørensen](https://github.com/js) <sub>&#64;js</sub> | **117** | 50 | <sub>Oslo, Norway</sub> |
 | 361 | [Diullei Gomes](https://github.com/Diullei) <sub>&#64;Diullei</sub> | **116** | 175 | <sub>Oslo, Norway</sub> |
 | 362 | [Thomas Skjølberg](https://github.com/skjolber) <sub>&#64;skjolber</sub> | **116** | 156 | <sub>Norge</sub> |
-| 363 | [PIPΞ RUNNΞR](https://github.com/Pipe-Runner) <sub>&#64;Pipe-Runner</sub> | **116** | 57 | <sub>Oslo, Norway</sub> |
-| 364 | [NRKBeta](https://github.com/nrkbeta) <sub>&#64;nrkbeta</sub> | **116** | 8 | <sub>Oslo, Norway</sub> |
-| 365 | [Per Søderlind](https://github.com/soderlind) <sub>&#64;soderlind</sub> | **115** | 237 | <sub>Risør / Oslo, Norway</sub> |
-| 366 | [Onur Gumus](https://github.com/OnurGumus) <sub>&#64;OnurGumus</sub> | **115** | 110 | <sub>Oslo, Norway</sub> |
+| 363 | [Onur Gumus](https://github.com/OnurGumus) <sub>&#64;OnurGumus</sub> | **116** | 110 | <sub>Oslo, Norway</sub> |
+| 364 | [PIPΞ RUNNΞR](https://github.com/Pipe-Runner) <sub>&#64;Pipe-Runner</sub> | **116** | 57 | <sub>Oslo, Norway</sub> |
+| 365 | [NRKBeta](https://github.com/nrkbeta) <sub>&#64;nrkbeta</sub> | **116** | 8 | <sub>Oslo, Norway</sub> |
+| 366 | [Per Søderlind](https://github.com/soderlind) <sub>&#64;soderlind</sub> | **115** | 237 | <sub>Risør / Oslo, Norway</sub> |
 | 367 | [Frode Solheim](https://github.com/FrodeSolheim) <sub>&#64;FrodeSolheim</sub> | **115** | 48 | <sub>Førde, Norway</sub> |
 | 368 | [Aleksander Heintz](https://github.com/Alxandr) <sub>&#64;Alxandr</sub> | **114** | 149 | <sub>Oslo, Norway</sub> |
 | 369 | [Eric Winther](https://github.com/erinther) <sub>&#64;erinther</sub> | **114** | 117 | <sub>Norway</sub> |

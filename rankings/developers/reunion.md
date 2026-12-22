@@ -556,66 +556,66 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/hugobaret"><img src="https://avatars.githubusercontent.com/u/72015973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugobaret"><b>Hugo BARET</b></a><br><sub>&#64;hugobaret</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">4</td>
+<td><sub>La Réunion</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/nahima170698"><img src="https://avatars.githubusercontent.com/u/45958832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nahima170698"><b>Naima</b></a><br><sub>&#64;nahima170698</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">43</td>
 <td><sub>Le-Port Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/SaadiKarim"><img src="https://avatars.githubusercontent.com/u/21263597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaadiKarim"><b>Karim Saadi</b></a><br><sub>&#64;SaadiKarim</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">29</td>
 <td><sub>Saint-Denis, Réunion, France</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/IdrissSaid"><img src="https://avatars.githubusercontent.com/u/72014154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IdrissSaid"><b>Idriss Bret</b></a><br><sub>&#64;IdrissSaid</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">20</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/vincelhx"><img src="https://avatars.githubusercontent.com/u/38355798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincelhx"><b>v2f806</b></a><br><sub>&#64;vincelhx</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">16</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/DieuOurs"><img src="https://avatars.githubusercontent.com/u/26796374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DieuOurs"><b>DieuOurs</b></a><br><sub>&#64;DieuOurs</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">14</td>
 <td><sub>Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Popwers"><img src="https://avatars.githubusercontent.com/u/57935732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Popwers"><b>Lionel Bataille</b></a><br><sub>&#64;Popwers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">13</td>
 <td><sub>La Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/John361"><img src="https://avatars.githubusercontent.com/u/20155208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/John361"><b>John</b></a><br><sub>&#64;John361</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">8</td>
 <td><sub>Réunion</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/arthur-girardin-calbe"><img src="https://avatars.githubusercontent.com/u/159119425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthur-girardin-calbe"><b>Arthur Girardin--Calbe</b></a><br><sub>&#64;arthur-girardin-calbe</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>Réunion</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/hugobaret"><img src="https://avatars.githubusercontent.com/u/72015973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugobaret"><b>Hugo BARET</b></a><br><sub>&#64;hugobaret</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">4</td>
-<td><sub>La Réunion</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>

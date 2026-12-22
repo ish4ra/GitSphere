@@ -153,10 +153,10 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/fazofazaal"><img src="https://avatars.githubusercontent.com/u/24852995?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazofazaal"><b>Hussain Fazaal</b></a><br><sub>&#64;fazofazaal · 33 followers</sub></td>
-<td align="right"><b>565</b></td>
-<td align="right">240</td>
-<td align="right">122</td>
-<td align="right">202</td>
+<td align="right"><b>578</b></td>
+<td align="right">243</td>
+<td align="right">123</td>
+<td align="right">211</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1227,7 +1227,7 @@
 | 🥉 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **141** | #3 |
 | 4 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **138** | #21 |
 | 5 | [Hussain Faruhaan](https://github.com/TheRealFaruhaan) <sub>&#64;TheRealFaruhaan</sub> | **132** | #7 |
-| 6 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **122** | #15 |
+| 6 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **123** | #15 |
 | 7 | [Asadh Shujau](https://github.com/asadhshujau) <sub>&#64;asadhshujau</sub> | **73** | #28 |
 | 8 | [Ahmed Zahir](https://github.com/xahiru) <sub>&#64;xahiru</sub> | **62** | #32 |
 | 9 | [72](https://github.com/72sevenzy2) <sub>&#64;72sevenzy2</sub> | **53** | #4 |
@@ -1241,7 +1241,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **285** | #13 |
-| 🥈 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **202** | #15 |
+| 🥈 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **211** | #15 |
 | 🥉 | [Ahmed Yaseen](https://github.com/Ghoul4500) <sub>&#64;Ghoul4500</sub> | **124** | #16 |
 | 4 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **43** | #21 |
 | 5 | [miljau](https://github.com/menixator) <sub>&#64;menixator</sub> | **9** | #97 |

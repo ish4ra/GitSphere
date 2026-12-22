@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../italy.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/italy.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
+| <a href="../italy.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/italy.md">🔥<br><sub>Contributors</sub><br><sub>🟡 899</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antirez"><img src="https://avatars.githubusercontent.com/u/65632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antirez"><b>Salvatore Sanfilippo</b></a><br><sub>&#64;antirez</sub></td>
-<td align="right"><b>33,088</b></td>
+<td align="right"><b>33,091</b></td>
 <td align="right">117</td>
 <td><sub>Catania, Sicily, Italy</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/JonnyBanana"><img src="https://avatars.githubusercontent.com/u/25494368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonnyBanana"><b>Jonny Banana</b></a><br><sub>&#64;JonnyBanana</sub></td>
-<td align="right"><b>2,102</b></td>
+<td align="right"><b>2,103</b></td>
 <td align="right">115</td>
 <td><sub>Bologna - Italy</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Rinnegatamante"><img src="https://avatars.githubusercontent.com/u/9152710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rinnegatamante"><b>Alessio Tosto</b></a><br><sub>&#64;Rinnegatamante</sub></td>
-<td align="right"><b>1,788</b></td>
+<td align="right"><b>1,789</b></td>
 <td align="right">400</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/rennf93"><img src="https://avatars.githubusercontent.com/u/45401804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rennf93"><b>Renzo Franceschini</b></a><br><sub>&#64;rennf93</sub></td>
-<td align="right"><b>1,398</b></td>
+<td align="right"><b>1,397</b></td>
 <td align="right">137</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -907,9 +907,9 @@
 | 265 | [niedev](https://github.com/niedev) <sub>&#64;niedev</sub> | **269** | 35 | <sub>Europe, Italy</sub> |
 | 266 | [Fabio Rapposelli](https://github.com/frapposelli) <sub>&#64;frapposelli</sub> | **268** | 36 | <sub>Cervia, Italy</sub> |
 | 267 | [jndok](https://github.com/jndok) <sub>&#64;jndok</sub> | **268** | 23 | <sub>Italy</sub> |
-| 268 | [Riccardo](https://github.com/rikyoz) <sub>&#64;rikyoz</sub> | **268** | 14 | <sub>Rome, Italy</sub> |
-| 269 | [Simone Salerno](https://github.com/eloquentarduino) <sub>&#64;eloquentarduino</sub> | **267** | 50 | <sub>Italy</sub> |
-| 270 | [Francesco Vito Giotta](https://github.com/LemonPower21) <sub>&#64;LemonPower21</sub> | **267** | 32 | <sub>Italy</sub> |
+| 268 | [Simone Salerno](https://github.com/eloquentarduino) <sub>&#64;eloquentarduino</sub> | **267** | 50 | <sub>Italy</sub> |
+| 269 | [Francesco Vito Giotta](https://github.com/LemonPower21) <sub>&#64;LemonPower21</sub> | **267** | 32 | <sub>Italy</sub> |
+| 270 | [Riccardo](https://github.com/rikyoz) <sub>&#64;rikyoz</sub> | **267** | 14 | <sub>Rome, Italy</sub> |
 | 271 | [Alberto](https://github.com/albertodev01) <sub>&#64;albertodev01</sub> | **265** | 7 | <sub>Italy</sub> |
 | 272 | [Ruslan Magana Vsevolodovna](https://github.com/ruslanmv) <sub>&#64;ruslanmv</sub> | **264** | 458 | <sub>Italy</sub> |
 | 273 | [Simone Basso](https://github.com/bassosimone) <sub>&#64;bassosimone</sub> | **263** | 179 | <sub>Ventimiglia, Italy</sub> |
@@ -925,7 +925,7 @@
 | 283 | [Claudio Agosti](https://github.com/vecna) <sub>&#64;vecna</sub> | **256** | 60 | <sub>Italy</sub> |
 | 284 | [Andrea Fortuna](https://github.com/andreafortuna) <sub>&#64;andreafortuna</sub> | **256** | 19 | <sub>Milano, Italy</sub> |
 | 285 | [Alessandro Zomparelli](https://github.com/alessandro-zomparelli) <sub>&#64;alessandro-zomparelli</sub> | **256** | 14 | <sub>Modena (Italy)</sub> |
-| 286 | [Hugo Saldana](https://github.com/saldanac) <sub>&#64;saldanac</sub> | **255** | 348 | <sub>Perugia, Umbria, Italy</sub> |
+| 286 | [Hugo Saldana](https://github.com/saldanac) <sub>&#64;saldanac</sub> | **254** | 348 | <sub>Perugia, Umbria, Italy</sub> |
 | 287 | [Marco Franzon](https://github.com/mfranzon) <sub>&#64;mfranzon</sub> | **254** | 114 | <sub>Verona, Italy</sub> |
 | 288 | [Roberto Ostinelli](https://github.com/ostinelli) <sub>&#64;ostinelli</sub> | **254** | 26 | <sub>Milan, Italy</sub> |
 | 289 | [enrico](https://github.com/enricobottazzi) <sub>&#64;enricobottazzi</sub> | **253** | 79 | <sub>Bergamo, Italy</sub> |

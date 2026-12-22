@@ -549,16 +549,16 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/nullptrz"><img src="https://avatars.githubusercontent.com/u/35647978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nullptrz"><b>Ali Ahsan Saeed</b></a><br><sub>&#64;nullptrz</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">11</td>
+<td><a href="https://github.com/beneyraheem"><img src="https://avatars.githubusercontent.com/u/25450228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beneyraheem"><b>Beney Raheem</b></a><br><sub>&#64;beneyraheem</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">16</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/beneyraheem"><img src="https://avatars.githubusercontent.com/u/25450228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beneyraheem"><b>Beney Raheem</b></a><br><sub>&#64;beneyraheem</sub></td>
+<td><a href="https://github.com/nullptrz"><img src="https://avatars.githubusercontent.com/u/35647978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nullptrz"><b>Ali Ahsan Saeed</b></a><br><sub>&#64;nullptrz</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">16</td>
+<td align="right">11</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"TJ","name":"Tajikistan","slug":"tajikistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":85,"terms":97,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":88,"terms":97,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOH-IAzQ","name":"VolleyVision","nameWithOwner":"shukkkur/VolleyVision","url":"https://github.com/shukkkur/VolleyVision","description":"Applying Deep Learning Approaches to Volleyball Data","stars":343,"forks":59,"primaryLanguage":"Python","license":{"spdxId":"AGPL-3.0"},"createdAt":"2022-09-10T05:47:56Z","pushedAt":"2025-06-20T04:17:07Z","archived":false,"owner":{"login":"shukkkur","name":"Shakhansho Shukur Sabzaliev","type":"User","url":"https://github.com/shukkkur","location":"Khorog, Gorno-Badakhshan","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-13"},
   {"rank":2,"id":"R_kgDORtFgOg","name":"Bookkeeping","nameWithOwner":"abdullokhonz/Bookkeeping","url":"https://github.com/abdullokhonz/Bookkeeping","description":"📊 Modern full-stack bookkeeping and financial control dashboard built with ASP.NET Core, Blazor, and PostgreSQL.","stars":83,"forks":7,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2026-03-21T16:48:35Z","pushedAt":"2026-07-31T13:33:03Z","archived":false,"owner":{"login":"abdullokhonz","name":"Abdullokhon Ghaibulloev","type":"User","url":"https://github.com/abdullokhonz","location":"Khujand, Tajikistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOHKx1uw","name":"ucaStudentStore_bot","nameWithOwner":"shukkkur/ucaStudentStore_bot","url":"https://github.com/shukkkur/ucaStudentStore_bot","description":"E-Commerce Telegram Bot for UCA Students","stars":7,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"CC0-1.0"},"createdAt":"2022-04-13T04:02:16Z","pushedAt":"2022-04-26T16:37:47Z","archived":false,"owner":{"login":"shukkkur","name":"Shakhansho Shukur Sabzaliev","type":"User","url":"https://github.com/shukkkur","location":"Khorog, Gorno-Badakhshan","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOOAVxkg","name":"monkeytype","nameWithOwner":"SuhrobKholmurodov/monkeytype","url":"https://github.com/SuhrobKholmurodov/monkeytype","description":"A minimalistic typing test site to improve your typing skills and track your progress. Inspired by https://monkeytype.com","stars":7,"forks":0,"primaryLanguage":"TypeScript","license":null,"createdAt":"2025-02-27T09:04:45Z","pushedAt":"2026-04-01T11:22:45Z","archived":false,"owner":{"login":"SuhrobKholmurodov","name":"Suhrob Kholmurodov","type":"User","url":"https://github.com/SuhrobKholmurodov","location":"Tajikistan, Dushanbe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "844644b8cba4af10",
-"updatedAt": "2026-12-22T12:08:54.814Z",
+"contentHash": "f3daf1a4f678fef9",
+"updatedAt": "2026-12-22T14:51:48.488Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-22T12:08:54.814Z"
+"generatedAt": "2026-12-22T14:51:48.488Z"
 }

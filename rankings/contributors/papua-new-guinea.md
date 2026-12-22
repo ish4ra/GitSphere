@@ -942,9 +942,9 @@
 | 106 | [Minsoft-Lab](https://github.com/LeonardWanusim) <sub>&#64;LeonardWanusim</sub> | **17** | 13 | 1 | 0 | 0 |
 | 107 | [Manus Pis na Saksak](https://github.com/pisnasaksak) <sub>&#64;pisnasaksak</sub> | **17** | 13 | 0 | 0 | 0 |
 | 108 | [Tech Rivive Freelancers](https://github.com/TechreviveDev) <sub>&#64;TechreviveDev</sub> | **17** | 13 | 3 | 0 | 0 |
-| 109 | [Angalbeth Haea](https://github.com/angalbethhaea-pixel) <sub>&#64;angalbethhaea-pixel</sub> | **17** | 4 | 0 | 0 | 10 |
-| 110 | [Morgan Avakam](https://github.com/morganavakam) <sub>&#64;morganavakam</sub> | **16** | 13 | 0 | 0 | 0 |
-| 111 | [Sutherland Nele](https://github.com/sutherlandnele) <sub>&#64;sutherlandnele</sub> | **16** | 9 | 1 | 0 | 0 |
+| 109 | [Sutherland Nele](https://github.com/sutherlandnele) <sub>&#64;sutherlandnele</sub> | **17** | 9 | 1 | 0 | 0 |
+| 110 | [Angalbeth Haea](https://github.com/angalbethhaea-pixel) <sub>&#64;angalbethhaea-pixel</sub> | **17** | 4 | 0 | 0 | 10 |
+| 111 | [Morgan Avakam](https://github.com/morganavakam) <sub>&#64;morganavakam</sub> | **16** | 13 | 0 | 0 | 0 |
 | 112 | [EasyTek675 Service](https://github.com/easytek675) <sub>&#64;easytek675</sub> | **16** | 8 | 8 | 0 | 0 |
 | 113 | [Elforgian](https://github.com/Elforgian) <sub>&#64;Elforgian</sub> | **15** | 14 | 0 | 0 | 0 |
 | 114 | [Andy kupo](https://github.com/Kupoandy) <sub>&#64;Kupoandy</sub> | **15** | 14 | 0 | 0 | 0 |
@@ -968,20 +968,20 @@
 | 132 | [Kaiva Kweb](https://github.com/jackzii0224) <sub>&#64;jackzii0224</sub> | **11** | 10 | 0 | 0 | 0 |
 | 133 | [Jonathan Patel](https://github.com/cybertais) <sub>&#64;cybertais</sub> | **11** | 9 | 0 | 0 | 0 |
 | 134 | [John Kol](https://github.com/jkol16497-rgb) <sub>&#64;jkol16497-rgb</sub> | **11** | 9 | 0 | 0 | 0 |
-| 135 | [Darren Michael KIla](https://github.com/darrenpp) <sub>&#64;darrenpp</sub> | **11** | 7 | 0 | 0 | 0 |
-| 136 | [Judith Numanggi Jackson](https://github.com/judahjaykui-maker) <sub>&#64;judahjaykui-maker</sub> | **11** | 7 | 0 | 0 | 0 |
-| 137 | [DrKaru-research projects](https://github.com/arvkar700-jpg) <sub>&#64;arvkar700-jpg</sub> | **11** | 5 | 3 | 0 | 0 |
-| 138 | [Albert Andrew](https://github.com/albertandrewson954-cmyk) <sub>&#64;albertandrewson954-cmyk</sub> | **10** | 8 | 0 | 0 | 0 |
-| 139 | [Kimberly Geita](https://github.com/kimgeita) <sub>&#64;kimgeita</sub> | **10** | 8 | 0 | 0 | 0 |
-| 140 | [Gregory Mundrau](https://github.com/Greggy06) <sub>&#64;Greggy06</sub> | **10** | 7 | 0 | 0 | 0 |
-| 141 | [Backey](https://github.com/aiposnem400-Candycruz) <sub>&#64;aiposnem400-Candycruz</sub> | **10** | 5 | 1 | 0 | 0 |
-| 142 | [Kelly Taipu](https://github.com/ktaipu) <sub>&#64;ktaipu</sub> | **9** | 8 | 0 | 0 | 0 |
-| 143 | [Omega Mosompanu](https://github.com/Mosompanu) <sub>&#64;Mosompanu</sub> | **9** | 7 | 0 | 0 | 0 |
-| 144 | [Ezrah Hudson Kasai](https://github.com/kasaiezrah-pixel) <sub>&#64;kasaiezrah-pixel</sub> | **9** | 6 | 0 | 0 | 0 |
-| 145 | [Mlaklak Charles](https://github.com/amlaklak) <sub>&#64;amlaklak</sub> | **9** | 6 | 0 | 0 | 0 |
-| 146 | [ENOCH LING JINGUO](https://github.com/Mrchinese706) <sub>&#64;Mrchinese706</sub> | **9** | 6 | 0 | 0 | 0 |
-| 147 | [Jimmy Tapis](https://github.com/JT-6757) <sub>&#64;JT-6757</sub> | **9** | 5 | 0 | 0 | 0 |
-| 148 | [Tarsisius Metio](https://github.com/tarsisiusmetio15) <sub>&#64;tarsisiusmetio15</sub> | **9** | 5 | 0 | 0 | 0 |
+| 135 | [Judith Numanggi Jackson](https://github.com/judahjaykui-maker) <sub>&#64;judahjaykui-maker</sub> | **11** | 7 | 0 | 0 | 0 |
+| 136 | [DrKaru-research projects](https://github.com/arvkar700-jpg) <sub>&#64;arvkar700-jpg</sub> | **11** | 5 | 3 | 0 | 0 |
+| 137 | [Albert Andrew](https://github.com/albertandrewson954-cmyk) <sub>&#64;albertandrewson954-cmyk</sub> | **10** | 8 | 0 | 0 | 0 |
+| 138 | [Kimberly Geita](https://github.com/kimgeita) <sub>&#64;kimgeita</sub> | **10** | 8 | 0 | 0 | 0 |
+| 139 | [Gregory Mundrau](https://github.com/Greggy06) <sub>&#64;Greggy06</sub> | **10** | 7 | 0 | 0 | 0 |
+| 140 | [Backey](https://github.com/aiposnem400-Candycruz) <sub>&#64;aiposnem400-Candycruz</sub> | **10** | 5 | 1 | 0 | 0 |
+| 141 | [Kelly Taipu](https://github.com/ktaipu) <sub>&#64;ktaipu</sub> | **9** | 8 | 0 | 0 | 0 |
+| 142 | [Omega Mosompanu](https://github.com/Mosompanu) <sub>&#64;Mosompanu</sub> | **9** | 7 | 0 | 0 | 0 |
+| 143 | [Ezrah Hudson Kasai](https://github.com/kasaiezrah-pixel) <sub>&#64;kasaiezrah-pixel</sub> | **9** | 6 | 0 | 0 | 0 |
+| 144 | [Mlaklak Charles](https://github.com/amlaklak) <sub>&#64;amlaklak</sub> | **9** | 6 | 0 | 0 | 0 |
+| 145 | [ENOCH LING JINGUO](https://github.com/Mrchinese706) <sub>&#64;Mrchinese706</sub> | **9** | 6 | 0 | 0 | 0 |
+| 146 | [Jimmy Tapis](https://github.com/JT-6757) <sub>&#64;JT-6757</sub> | **9** | 5 | 0 | 0 | 0 |
+| 147 | [Tarsisius Metio](https://github.com/tarsisiusmetio15) <sub>&#64;tarsisiusmetio15</sub> | **9** | 5 | 0 | 0 | 0 |
+| 148 | [Darren Michael KIla](https://github.com/darrenpp) <sub>&#64;darrenpp</sub> | **9** | 4 | 2 | 0 | 0 |
 | 149 | [fabian jafa](https://github.com/fabianbagofajafa) <sub>&#64;fabianbagofajafa</sub> | **9** | 2 | 0 | 0 | 0 |
 | 150 | [Gabriel Baje](https://github.com/gbajesns) <sub>&#64;gbajesns</sub> | **8** | 6 | 0 | 0 | 1 |
 | 151 | [BEN BAY](https://github.com/Bay134769) <sub>&#64;Bay134769</sub> | **8** | 6 | 0 | 0 | 0 |
@@ -1202,7 +1202,7 @@
 | 🥇 | [Victor Temokang](https://github.com/Amesi) <sub>&#64;Amesi</sub> | **51** | #30 |
 | 🥈 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **25** | #19 |
 | 🥉 | [Jonathan Kamalan](https://github.com/mrwicktheprogrammer) <sub>&#64;mrwicktheprogrammer</sub> | **10** | #54 |
-| 4 | [Angalbeth Haea](https://github.com/angalbethhaea-pixel) <sub>&#64;angalbethhaea-pixel</sub> | **10** | #109 |
+| 4 | [Angalbeth Haea](https://github.com/angalbethhaea-pixel) <sub>&#64;angalbethhaea-pixel</sub> | **10** | #110 |
 | 5 | [Neo Malesa](https://github.com/n30dyn4m1c) <sub>&#64;n30dyn4m1c</sub> | **9** | #3 |
 | 6 | [Lock](https://github.com/NotMageLock) <sub>&#64;NotMageLock</sub> | **3** | #51 |
 | 7 | [SUIIAleoP](https://github.com/limpopo1400) <sub>&#64;limpopo1400</sub> | **3** | #224 |

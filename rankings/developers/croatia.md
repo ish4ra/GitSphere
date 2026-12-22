@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 753</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -795,7 +795,7 @@
 | 161 | [Lovro Predovan](https://github.com/lpredova) <sub>&#64;lpredova</sub> | **61** | 30 | <sub>Zagreb, Croatia</sub> |
 | 162 | [Mihovil Santek](https://github.com/miha2010) <sub>&#64;miha2010</sub> | **61** | 14 | <sub>Varazdin, Croatia</sub> |
 | 163 | [Darko Kukovec](https://github.com/DarkoKukovec) <sub>&#64;DarkoKukovec</sub> | **60** | 49 | <sub>Croatia</sub> |
-| 164 | [Krunoslav Husak](https://github.com/h00s) <sub>&#64;h00s</sub> | **60** | 22 | <sub>Daruvar, Croatia</sub> |
+| 164 | [Krunoslav Husak](https://github.com/h00s) <sub>&#64;h00s</sub> | **59** | 22 | <sub>Daruvar, Croatia</sub> |
 | 165 | [Antonia](https://github.com/antoniagrabar) <sub>&#64;antoniagrabar</sub> | **59** | 5 | <sub>Croatia</sub> |
 | 166 | [Tridsat](https://github.com/tridsat) <sub>&#64;tridsat</sub> | **59** | 5 | <sub>Croatia Zagreb</sub> |
 | 167 | [Edi Modrić](https://github.com/emodric) <sub>&#64;emodric</sub> | **58** | 116 | <sub>Zagreb, Croatia</sub> |

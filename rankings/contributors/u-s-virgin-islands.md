@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VI.json">JSON</a>
 
 </div>
 
@@ -54,11 +54,11 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/axl-vg"><img src="https://avatars.githubusercontent.com/u/116607335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axl-vg"><b>Axl</b></a><br><sub>&#64;axl-vg · 2 followers</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>31</b></td>
 <td align="right">26</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">4</td>
+<td align="right">3</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -164,7 +164,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Axl](https://github.com/axl-vg) <sub>&#64;axl-vg</sub> | **4** | #4 |
+| 🥇 | [Axl](https://github.com/axl-vg) <sub>&#64;axl-vg</sub> | **3** | #4 |
 | 🥈 | [Richard Callwood III](https://github.com/CousinRicky) <sub>&#64;CousinRicky</sub> | **1** | #8 |
 
 </details>

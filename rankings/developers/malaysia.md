@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 816</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/johnlennonsjoyfulnight"><img src="https://avatars.githubusercontent.com/u/189540924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnlennonsjoyfulnight"><b>⌖</b></a><br><sub>&#64;johnlennonsjoyfulnight</sub></td>
-<td align="right"><b>275</b></td>
+<td align="right"><b>277</b></td>
 <td align="right">1</td>
 <td><sub>̣̣ 𓏫 ͜͝ &#124; ྀི ,, &#64; SS2, spawn / bakery, ;; 𓏼✚…</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/HafiziRuslan"><img src="https://avatars.githubusercontent.com/u/30207509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HafiziRuslan"><b>mdpizi ~ 9M2FZY</b></a><br><sub>&#64;HafiziRuslan</sub></td>
-<td align="right"><b>271</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">15</td>
 <td><sub>Malaysia</sub></td>
 </tr>
@@ -1000,7 +1000,7 @@
 | 358 | [Hassanin Ahmed](https://github.com/sas1ni69) <sub>&#64;sas1ni69</sub> | **58** | 35 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 359 | [TensorFlow &amp; Deep Learning Malaysia](https://github.com/tensorflowmy) <sub>&#64;tensorflowmy</sub> | **58** | 15 | <sub>Malaysia</sub> |
 | 360 | [Tee Jian Wei](https://github.com/Jian0518) <sub>&#64;Jian0518</sub> | **58** | 10 | <sub>Malaysia</sub> |
-| 361 | [Hasanuddin Abu Bakar](https://github.com/bizkut) <sub>&#64;bizkut</sub> | **57** | 282 | <sub>Selangor, Malaysia</sub> |
+| 361 | [Hasanuddin Abu Bakar](https://github.com/bizkut) <sub>&#64;bizkut</sub> | **57** | 285 | <sub>Selangor, Malaysia</sub> |
 | 362 | [Joel](https://github.com/joevo2) <sub>&#64;joevo2</sub> | **57** | 86 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 363 | [Sam Suresh](https://github.com/sam-suresh) <sub>&#64;sam-suresh</sub> | **57** | 63 | <sub>Malaysia</sub> |
 | 364 | [Alie Pratama](https://github.com/aliepratama) <sub>&#64;aliepratama</sub> | **57** | 54 | <sub>Penang, Malaysia</sub> |

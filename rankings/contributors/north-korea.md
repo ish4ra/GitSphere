@@ -243,9 +243,9 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/boyesjo"><img src="https://avatars.githubusercontent.com/u/17747990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boyesjo"><b>Boye Sjo</b></a><br><sub>&#64;boyesjo · 6 followers</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">100</td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -1059,7 +1059,7 @@
 | 🥈 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **80** | #9 |
 | 🥉 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **68** | #14 |
 | 4 | [ShrimpScript](https://github.com/ShrimpScript) <sub>&#64;ShrimpScript</sub> | **61** | #10 |
-| 5 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **30** | #25 |
+| 5 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **31** | #25 |
 | 6 | [ℙ𝕒𝕣𝕜 𝕁𝕚𝕟 ℍ𝕪𝕠𝕜 🥷 (景星勳章).](https://github.com/parkjin-hyok) <sub>&#64;parkjin-hyok</sub> | **27** | #13 |
 | 7 | [cowboy](https://github.com/youcodecowboy) <sub>&#64;youcodecowboy</sub> | **25** | #24 |
 | 8 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **22** | #22 |

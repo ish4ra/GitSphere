@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 778</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 785</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/aivarannamaa"><img src="https://avatars.githubusercontent.com/u/1802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivarannamaa"><b>Aivar Annamaa</b></a><br><sub>&#64;aivarannamaa</sub></td>
-<td align="right"><b>258</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">56</td>
 <td><sub>Tartu, Estonia</sub></td>
 </tr>
@@ -940,14 +940,14 @@
 | 298 | [Mamun Reza](https://github.com/mamunreza) <sub>&#64;mamunreza</sub> | **42** | 32 | <sub>Tallinn, Estonia</sub> |
 | 299 | [M. Hamit YANIK](https://github.com/hamityanik) <sub>&#64;hamityanik</sub> | **42** | 15 | <sub>Tallinn, Estonia</sub> |
 | 300 | [Raivo Kolde](https://github.com/raivokolde) <sub>&#64;raivokolde</sub> | **42** | 14 | <sub>Tartu, Estonia</sub> |
-| 301 | [SHA-666-NÆÜLLED](https://github.com/Fato07) <sub>&#64;Fato07</sub> | **41** | 147 | <sub>Tallinn, Estonia</sub> |
-| 302 | [Andres Jaan Tack](https://github.com/ajtack) <sub>&#64;ajtack</sub> | **41** | 33 | <sub>Tallinn, Estonia</sub> |
-| 303 | [Andrey Kamakin](https://github.com/lieroz) <sub>&#64;lieroz</sub> | **41** | 25 | <sub>Tallinn, Estonia</sub> |
-| 304 | [Sander Saarend](https://github.com/sunaurus) <sub>&#64;sunaurus</sub> | **41** | 22 | <sub>Estonia</sub> |
-| 305 | [Uku Markus Tammet](https://github.com/Tankenstein) <sub>&#64;Tankenstein</sub> | **41** | 12 | <sub>Tallinn, Estonia</sub> |
-| 306 | [Julian Wiedmann](https://github.com/julianwiedmann) <sub>&#64;julianwiedmann</sub> | **41** | 10 | <sub>Tallinn, Estonia</sub> |
-| 307 | [Filippos Malandrakis](https://github.com/filippos47) <sub>&#64;filippos47</sub> | **41** | 9 | <sub>Tallinn, Estonia</sub> |
-| 308 | [Sajjad Asefi](https://github.com/SajjadAsefi) <sub>&#64;SajjadAsefi</sub> | **41** | 6 | <sub>Tallinn, Estonia</sub> |
+| 301 | [Andres Jaan Tack](https://github.com/ajtack) <sub>&#64;ajtack</sub> | **41** | 33 | <sub>Tallinn, Estonia</sub> |
+| 302 | [Andrey Kamakin](https://github.com/lieroz) <sub>&#64;lieroz</sub> | **41** | 25 | <sub>Tallinn, Estonia</sub> |
+| 303 | [Sander Saarend](https://github.com/sunaurus) <sub>&#64;sunaurus</sub> | **41** | 22 | <sub>Estonia</sub> |
+| 304 | [Uku Markus Tammet](https://github.com/Tankenstein) <sub>&#64;Tankenstein</sub> | **41** | 12 | <sub>Tallinn, Estonia</sub> |
+| 305 | [Julian Wiedmann](https://github.com/julianwiedmann) <sub>&#64;julianwiedmann</sub> | **41** | 10 | <sub>Tallinn, Estonia</sub> |
+| 306 | [Filippos Malandrakis](https://github.com/filippos47) <sub>&#64;filippos47</sub> | **41** | 9 | <sub>Tallinn, Estonia</sub> |
+| 307 | [Sajjad Asefi](https://github.com/SajjadAsefi) <sub>&#64;SajjadAsefi</sub> | **41** | 6 | <sub>Tallinn, Estonia</sub> |
+| 308 | [SHA-666-NÆÜLLED](https://github.com/Fato07) <sub>&#64;Fato07</sub> | **40** | 151 | <sub>Tallinn, Estonia</sub> |
 | 309 | [Martin Eesmaa](https://github.com/MartinEesmaa) <sub>&#64;MartinEesmaa</sub> | **40** | 132 | <sub>From Tallinn, Estonia</sub> |
 | 310 | [Mihkel Sokk](https://github.com/msokk) <sub>&#64;msokk</sub> | **40** | 64 | <sub>Tallinn, Estonia</sub> |
 | 311 | [Onis Emem](https://github.com/oniso20) <sub>&#64;oniso20</sub> | **40** | 59 | <sub>Tallinn, Estonia</sub> |

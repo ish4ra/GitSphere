@@ -6,9 +6,9 @@
 "terms": {"count":144,"fingerprint":"144:4c3b03cb"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"South Africa","kind":"users","queue":[{"metric":[2,2],"created":["2017-04-28T10:42:57Z","2022-02-10T04:04:24Z"],"cursor":"Y3Vyc29yOjg1MA==","page":18,"retrieved":850,"attempts":0},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-28T10:42:56Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:25:52.746Z","stats":{"splits":37,"leaves":35,"pages":213}},
+"active": {"term":"South Africa","kind":"users","queue":[{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-28T10:42:56Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T21:25:52.746Z","stats":{"splits":37,"leaves":36,"pages":219}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":250,"pages":213,"accounts":9340},
+"stats": {"requests":256,"pages":219,"accounts":9601},
 "updatedAt": "2026-11-24T21:25:52.746Z"
 }

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/san-marino.md">👥<br><sub>Developers</sub><br><sub>🟢 129</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 58</sub> |
+| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/san-marino.md">👥<br><sub>Developers</sub><br><sub>🟢 129</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 57</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>57</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
 
 </div>
 
@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/simooooone"><img src="https://avatars.githubusercontent.com/u/926141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simooooone"><b>Simos</b></a><br><sub>&#64;simooooone · 6 followers</sub></td>
-<td align="right"><b>534</b></td>
-<td align="right">533</td>
+<td align="right"><b>695</b></td>
+<td align="right">694</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/gcardi"><img src="https://avatars.githubusercontent.com/u/5244348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gcardi"><b>Giuliano Cardinali</b></a><br><sub>&#64;gcardi · 16 followers</sub></td>
-<td align="right"><b>497</b></td>
-<td align="right">488</td>
+<td align="right"><b>501</b></td>
+<td align="right">492</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/elena-sarti"><img src="https://avatars.githubusercontent.com/u/233401460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elena-sarti"><b>Elena Sarti</b></a><br><sub>&#64;elena-sarti · 2 followers</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">194</td>
-<td align="right">11</td>
+<td align="right"><b>222</b></td>
+<td align="right">199</td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -440,15 +440,6 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/ematteo84-ux"><img src="https://avatars.githubusercontent.com/u/249825743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ematteo84-ux"><b>Spiragli di luce Elena Matteo</b></a><br><sub>&#64;ematteo84-ux · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/eneaextera"><img src="https://avatars.githubusercontent.com/u/4630216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eneaextera"><b>Enea</b></a><br><sub>&#64;eneaextera · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -457,7 +448,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/francoislechanoine"><img src="https://avatars.githubusercontent.com/u/323681422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francoislechanoine"><b>Francois Lechanoine</b></a><br><sub>&#64;francoislechanoine · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -466,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/gh-idb-dev"><img src="https://avatars.githubusercontent.com/u/267055307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gh-idb-dev"><b>IDB Dev</b></a><br><sub>&#64;gh-idb-dev · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -475,7 +466,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Giuseppe-lo-russo"><img src="https://avatars.githubusercontent.com/u/258239255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giuseppe-lo-russo"><b>Giuseppe-lo-russo</b></a><br><sub>&#64;Giuseppe-lo-russo · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -484,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/infinitai-srl"><img src="https://avatars.githubusercontent.com/u/278913444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infinitai-srl"><b>Infinit AI</b></a><br><sub>&#64;infinitai-srl · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -493,7 +484,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/luca-mussoni-extera"><img src="https://avatars.githubusercontent.com/u/56717120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luca-mussoni-extera"><b>Luca Mussoni</b></a><br><sub>&#64;luca-mussoni-extera · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -502,7 +493,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/lucaesposito67"><img src="https://avatars.githubusercontent.com/u/323539549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucaesposito67"><b>Luca Esposito</b></a><br><sub>&#64;lucaesposito67 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -511,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/MarcomariaTommyMiniero"><img src="https://avatars.githubusercontent.com/u/308778813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MarcomariaTommyMiniero"><b>MarcomariaTommyMiniero</b></a><br><sub>&#64;MarcomariaTommyMiniero · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -520,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/PerpetualSrl"><img src="https://avatars.githubusercontent.com/u/360198700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PerpetualSrl"><b>Perpetual Srl</b></a><br><sub>&#64;PerpetualSrl · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -529,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/TaraNico"><img src="https://avatars.githubusercontent.com/u/31731900?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaraNico"><b>Nicola Lazzari</b></a><br><sub>&#64;TaraNico · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -538,7 +529,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/Uff182"><img src="https://avatars.githubusercontent.com/u/11455502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Uff182"><b>Andrea Candini</b></a><br><sub>&#64;Uff182 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -559,7 +550,7 @@
 | 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **573** | #1 |
 | 🥈 | [Rebo](https://github.com/alessandrorebosio) <sub>&#64;alessandrorebosio</sub> | **27** | #2 |
 | 🥉 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **22** | #11 |
-| 4 | [Elena Sarti](https://github.com/elena-sarti) <sub>&#64;elena-sarti</sub> | **11** | #8 |
+| 4 | [Elena Sarti](https://github.com/elena-sarti) <sub>&#64;elena-sarti</sub> | **8** | #8 |
 | 5 | [Luca](https://github.com/lucabio) <sub>&#64;lucabio</sub> | **4** | #13 |
 | 6 | [v1r](https://github.com/v1rx) <sub>&#64;v1rx</sub> | **4** | #19 |
 | 7 | [Mirko Leardini](https://github.com/mirkoleardini) <sub>&#64;mirkoleardini</sub> | **4** | #31 |

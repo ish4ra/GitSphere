@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 780</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -614,43 +614,43 @@
 <td align="right">85</td>
 <td><a href="https://github.com/andrewtelnov"><img src="https://avatars.githubusercontent.com/u/5655108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrewtelnov"><b>Andrew</b></a><br><sub>&#64;andrewtelnov</sub></td>
 <td align="right"><b>93</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/AragonerUA"><img src="https://avatars.githubusercontent.com/u/57654715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AragonerUA"><b>Iaroslav Chelombitko</b></a><br><sub>&#64;AragonerUA</sub></td>
+<td align="right"><b>92</b></td>
+<td align="right">16</td>
+<td><sub>Paphos, Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/Kney-Delach"><img src="https://avatars.githubusercontent.com/u/36171247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kney-Delach"><b>Ori Lazar</b></a><br><sub>&#64;Kney-Delach</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">14</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/angavrilov"><img src="https://avatars.githubusercontent.com/u/42666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angavrilov"><b>Alexander Gavrilov</b></a><br><sub>&#64;angavrilov</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">56</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/bjornd"><img src="https://avatars.githubusercontent.com/u/939401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjornd"><b>Kirill Lebedev</b></a><br><sub>&#64;bjornd</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">27</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Thunder-Blaze"><img src="https://avatars.githubusercontent.com/u/68265106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thunder-Blaze"><b>ThunderBlaze</b></a><br><sub>&#64;Thunder-Blaze</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">0</td>
 <td><sub>Terra</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/AragonerUA"><img src="https://avatars.githubusercontent.com/u/57654715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AragonerUA"><b>Iaroslav Chelombitko</b></a><br><sub>&#64;AragonerUA</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">16</td>
-<td><sub>Paphos, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -739,11 +739,11 @@
 | 105 | [Thecoder001](https://github.com/thecoder-001) <sub>&#64;thecoder-001</sub> | **79** | 0 | <sub>Terra, Milky Way</sub> |
 | 106 | [Sergei Jeihala](https://github.com/sergejey) <sub>&#64;sergejey</sub> | **78** | 108 | <sub>Larnaca, Cyprus</sub> |
 | 107 | [Arseny Vakhrushev](https://github.com/neoxic) <sub>&#64;neoxic</sub> | **78** | 20 | <sub>Cyprus</sub> |
-| 108 | [Marcel Scherf](https://github.com/the-architect) <sub>&#64;the-architect</sub> | **78** | 16 | <sub>Larnaca, Cyprus</sub> |
-| 109 | [Alain Paul](https://github.com/apmastering) <sub>&#64;apmastering</sub> | **78** | 4 | <sub>Cyprus</sub> |
-| 110 | [Grigoriy Skobelev](https://github.com/GSkoba) <sub>&#64;GSkoba</sub> | **77** | 73 | <sub>Limassol, Cyprus</sub> |
-| 111 | [Michael Kuzmin](https://github.com/mkuzmin) <sub>&#64;mkuzmin</sub> | **77** | 13 | <sub>Cyprus</sub> |
-| 112 | [berpress](https://github.com/berpress) <sub>&#64;berpress</sub> | **76** | 72 | <sub>Cyprus</sub> |
+| 108 | [Alain Paul](https://github.com/apmastering) <sub>&#64;apmastering</sub> | **78** | 4 | <sub>Cyprus</sub> |
+| 109 | [Grigoriy Skobelev](https://github.com/GSkoba) <sub>&#64;GSkoba</sub> | **77** | 73 | <sub>Limassol, Cyprus</sub> |
+| 110 | [Michael Kuzmin](https://github.com/mkuzmin) <sub>&#64;mkuzmin</sub> | **77** | 13 | <sub>Cyprus</sub> |
+| 111 | [berpress](https://github.com/berpress) <sub>&#64;berpress</sub> | **76** | 72 | <sub>Cyprus</sub> |
+| 112 | [Marcel Scherf](https://github.com/the-architect) <sub>&#64;the-architect</sub> | **76** | 16 | <sub>Larnaca, Cyprus</sub> |
 | 113 | [Oleg](https://github.com/opedge) <sub>&#64;opedge</sub> | **75** | 15 | <sub>Cyprus</sub> |
 | 114 | [Sergey Fionov](https://github.com/sfionov) <sub>&#64;sfionov</sub> | **74** | 46 | <sub>Cyprus</sub> |
 | 115 | [El&#39;Castillo🐧](https://github.com/eemir2603) <sub>&#64;eemir2603</sub> | **74** | 41 | <sub>Nicosia / Cyprus</sub> |
@@ -752,7 +752,7 @@
 | 118 | [Oles](https://github.com/olesgedz) <sub>&#64;olesgedz</sub> | **72** | 82 | <sub>Cyprus</sub> |
 | 119 | [Alex](https://github.com/AlexMubarakshin) <sub>&#64;AlexMubarakshin</sub> | **71** | 77 | <sub>Cyprus</sub> |
 | 120 | [Jacek Gębal](https://github.com/jgebal) <sub>&#64;jgebal</sub> | **71** | 24 | <sub>Cyprus</sub> |
-| 121 | [Igor Chevdar](https://github.com/homuroll) <sub>&#64;homuroll</sub> | **70** | 5 | <sub>Cyprus, Paphos</sub> |
+| 121 | [Igor Chevdar](https://github.com/homuroll) <sub>&#64;homuroll</sub> | **71** | 5 | <sub>Cyprus, Paphos</sub> |
 | 122 | [Vladimir Ozersky](https://github.com/vozersky) <sub>&#64;vozersky</sub> | **70** | 5 | <sub>Cyprus</sub> |
 | 123 | [Dimitri Trofim](https://github.com/trofimander) <sub>&#64;trofimander</sub> | **69** | 55 | <sub>Limassol, Cyprus</sub> |
 | 124 | [Anton Evzhakov](https://github.com/Anber) <sub>&#64;Anber</sub> | **67** | 14 | <sub>Cyprus, Paphos</sub> |
@@ -881,7 +881,7 @@
 | 247 | [dfizzkruah93](https://github.com/dfizzkruah93) <sub>&#64;dfizzkruah93</sub> | **34** | 44 | <sub>Cyprus</sub> |
 | 248 | [Simba](https://github.com/StNz12) <sub>&#64;StNz12</sub> | **34** | 14 | <sub>Cyprus</sub> |
 | 249 | [Christian Oellers](https://github.com/ChristianOellers) <sub>&#64;ChristianOellers</sub> | **34** | 12 | <sub>Cyprus</sub> |
-| 250 | [Serg Gini](https://github.com/cyrusmsk) <sub>&#64;cyrusmsk</sub> | **33** | 116 | <sub>Cyprus</sub> |
+| 250 | [Serg Gini](https://github.com/cyrusmsk) <sub>&#64;cyrusmsk</sub> | **33** | 120 | <sub>Cyprus</sub> |
 
 </details>
 

@@ -5,7 +5,7 @@
 "country": {"code":"BQ","name":"Caribbean Netherlands","slug":"caribbean-netherlands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":48,"measuredAccounts":48,"measurementBacklog":0,"window":{"from":"2025-12-21T18:00:00Z","to":"2026-12-21T18:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":20,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":48,"measuredAccounts":48,"measurementBacklog":0,"window":{"from":"2025-12-21T18:00:00Z","to":"2026-12-21T18:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":12,"terms":20,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjEwODYzOTg4","login":"debruijn","name":"Bert de Bruijn","url":"https://github.com/debruijn","avatarUrl":"https://avatars.githubusercontent.com/u/10863988?s=80&v=4","followers":6,"publicRepos":26,"location":"Kralendijk","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21","contributions":{"public":230,"commits":214,"pullRequests":15,"reviews":0,"issues":1,"repositories":0,"windowFrom":"2025-12-21T18:00:00Z","windowTo":"2026-12-21T18:00:00Z","measuredOn":"2026-12-21"}},
   {"rank":2,"id":"MDQ6VXNlcjUyMDg1NjYx","login":"UncleJ4ck","name":"Sc4r3Cr0w","url":"https://github.com/UncleJ4ck","avatarUrl":"https://avatars.githubusercontent.com/u/52085661?s=80&v=4","followers":150,"publicRepos":88,"location":"The Farm","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22","contributions":{"public":206,"commits":63,"pullRequests":112,"reviews":0,"issues":4,"repositories":26,"windowFrom":"2025-12-18T10:00:00Z","windowTo":"2026-12-18T10:00:00Z","measuredOn":"2026-12-18"}},
@@ -19,8 +19,8 @@
   {"rank":10,"id":"U_kgDODflDLQ","login":"AugustusEngine","name":"Augustus","url":"https://github.com/AugustusEngine","avatarUrl":"https://avatars.githubusercontent.com/u/234439469?s=80&v=4","followers":0,"publicRepos":1,"location":"Bonaire","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-19T20:00:00Z","windowTo":"2026-12-19T20:00:00Z","measuredOn":"2026-12-19"}},
   {"rank":11,"id":"U_kgDOD3mYww","login":"Opdambonaire","name":"Ron Opdam","url":"https://github.com/Opdambonaire","avatarUrl":"https://avatars.githubusercontent.com/u/259627203?s=80&v=4","followers":0,"publicRepos":0,"location":"Kralendijk","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-19","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-19T07:00:00Z","windowTo":"2026-12-19T07:00:00Z","measuredOn":"2026-12-19"}}
 ],
-"contentHash": "1ea6c2948f3cb000",
-"updatedAt": "2026-12-22T12:47:53.238Z",
+"contentHash": "4ddb10056dc2f195",
+"updatedAt": "2026-12-22T14:51:48.488Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-22T12:47:53.238Z"
+"generatedAt": "2026-12-22T14:51:48.488Z"
 }

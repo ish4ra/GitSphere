@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 682</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 684</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,30 +556,30 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/Awalu-Levison"><img src="https://avatars.githubusercontent.com/u/79022742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awalu-Levison"><b>Awalu Levison</b></a><br><sub>&#64;Awalu-Levison</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">44</td>
-<td><sub>Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/Takondwa-tebac"><img src="https://avatars.githubusercontent.com/u/52909456?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Takondwa-tebac"><b>Takondwa Kapyola</b></a><br><sub>&#64;Takondwa-tebac</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">17</td>
 <td><sub>Blantyre Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/saulchelewani"><img src="https://avatars.githubusercontent.com/u/12005903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saulchelewani"><b>Saul Chelewani</b></a><br><sub>&#64;saulchelewani</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">15</td>
 <td><sub>Blantyre, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Benjamin-Manjolo"><img src="https://avatars.githubusercontent.com/u/167353098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benjamin-Manjolo"><b>Benjamin Manjolo</b></a><br><sub>&#64;Benjamin-Manjolo</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">62</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/Awalu-Levison"><img src="https://avatars.githubusercontent.com/u/79022742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Awalu-Levison"><b>Awalu Levison</b></a><br><sub>&#64;Awalu-Levison</sub></td>
+<td align="right"><b>41</b></td>
+<td align="right">44</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
@@ -1169,7 +1169,7 @@
 | 519 | [Tanthwe Mtema](https://github.com/Tanthwe77) <sub>&#64;Tanthwe77</sub> | **4** | 0 | <sub>Thyolo, Ndata</sub> |
 | 520 | [Brian Nkhata](https://github.com/briannkhata) <sub>&#64;briannkhata</sub> | **3** | 71 | <sub>Blantyre, Malawi</sub> |
 | 521 | [Cheza Dzabala](https://github.com/Cheza-Dzabala) <sub>&#64;Cheza-Dzabala</sub> | **3** | 64 | <sub>Blantyre, Malawi</sub> |
-| 522 | [EJ](https://github.com/EJyoungc) <sub>&#64;EJyoungc</sub> | **3** | 47 | <sub>Malawi</sub> |
+| 522 | [EJ](https://github.com/EJyoungc) <sub>&#64;EJyoungc</sub> | **3** | 48 | <sub>Malawi</sub> |
 | 523 | [Tmore](https://github.com/TimothyKandiado) <sub>&#64;TimothyKandiado</sub> | **3** | 42 | <sub>Malawi</sub> |
 | 524 | [Rex Jonathan](https://github.com/Rex407) <sub>&#64;Rex407</sub> | **3** | 35 | <sub>malawi</sub> |
 | 525 | [Steve Cozmic Madi](https://github.com/steve-madi) <sub>&#64;steve-madi</sub> | **3** | 28 | <sub>Malawi</sub> |
@@ -1671,7 +1671,7 @@
 | Mzuzu | 33 | █ | #12 <a href="https://github.com/i-christian">&#64;i-christian</a> |
 | Zomba | 27 | ▊ | #31 <a href="https://github.com/ntumbuka">&#64;ntumbuka</a> |
 | Lilongwe Malawi | 23 | ▋ | #17 <a href="https://github.com/melodykellys">&#64;melodykellys</a> |
-| Blantyre Malawi | 12 | ▍ | #78 <a href="https://github.com/Takondwa-tebac">&#64;Takondwa-tebac</a> |
+| Blantyre Malawi | 12 | ▍ | #77 <a href="https://github.com/Takondwa-tebac">&#64;Takondwa-tebac</a> |
 | Mzuzu Malawi | 5 | ▏ | #29 <a href="https://github.com/Cod3ddy">&#64;Cod3ddy</a> |
 | University of Malawi | 3 | ▏ | #227 <a href="https://github.com/KondwaniChikaonda">&#64;KondwaniChikaonda</a> |
 | Rumphi | 3 | ▏ | #244 <a href="https://github.com/panjie116">&#64;panjie116</a> |

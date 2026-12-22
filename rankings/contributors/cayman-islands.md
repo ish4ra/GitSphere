@@ -53,12 +53,12 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/tmancey"><img src="https://avatars.githubusercontent.com/u/1188719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmancey"><b>Terry Mancey</b></a><br><sub>&#64;tmancey · 36 followers</sub></td>
-<td align="right"><b>1,015</b></td>
-<td align="right">353</td>
-<td align="right">406</td>
-<td align="right">167</td>
-<td align="right">89</td>
+<td><a href="https://github.com/tmancey"><img src="https://avatars.githubusercontent.com/u/1188719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmancey"><b>Terry Mancey</b></a><br><sub>&#64;tmancey · 37 followers</sub></td>
+<td align="right"><b>1,028</b></td>
+<td align="right">361</td>
+<td align="right">410</td>
+<td align="right">169</td>
+<td align="right">88</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -835,7 +835,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **406** | #4 |
+| 🥇 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **410** | #4 |
 | 🥈 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **329** | #1 |
 | 🥉 | [Shannon Williams](https://github.com/RaisinBread42) <sub>&#64;RaisinBread42</sub> | **160** | #6 |
 | 4 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **99** | #2 |
@@ -853,7 +853,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **167** | #4 |
+| 🥇 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **169** | #4 |
 | 🥈 | [Pankaj Jagtap](https://github.com/pankajjagtapp) <sub>&#64;pankajjagtapp</sub> | **48** | #7 |
 | 🥉 | [Yash Saraswat](https://github.com/0xpanicError) <sub>&#64;0xpanicError</sub> | **40** | #5 |
 | 4 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **32** | #1 |
@@ -873,7 +873,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Prajjwal Chittori](https://github.com/pjdurden) <sub>&#64;pjdurden</sub> | **207** | #1 |
 | 🥈 | [Shannon Williams](https://github.com/RaisinBread42) <sub>&#64;RaisinBread42</sub> | **155** | #6 |
-| 🥉 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **89** | #4 |
+| 🥉 | [Terry Mancey](https://github.com/tmancey) <sub>&#64;tmancey</sub> | **88** | #4 |
 | 4 | [suhanovs](https://github.com/suhanovs) <sub>&#64;suhanovs</sub> | **23** | #35 |
 | 5 | [Leo Hermoso](https://github.com/lhermoso) <sub>&#64;lhermoso</sub> | **12** | #20 |
 | 6 | [Yannick Mermet](https://github.com/yannickrocks) <sub>&#64;yannickrocks</sub> | **11** | #2 |

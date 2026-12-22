@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1134,12 +1134,12 @@
 | 492 | [Gimna Katugampala](https://github.com/gimnakatugampala) <sub>&#64;gimnakatugampala</sub> | **61** | 263 | <sub>Sri Lanka</sub> |
 | 493 | [Piumal Rathnayake](https://github.com/Piumal1999) <sub>&#64;Piumal1999</sub> | **61** | 120 | <sub>Sri Lanka</sub> |
 | 494 | [Maryam Ziyad](https://github.com/MaryamZi) <sub>&#64;MaryamZi</sub> | **61** | 118 | <sub>Colombo, Sri Lanka</sub> |
-| 495 | [Samitha Wijesekara](https://github.com/samithawijesekara) <sub>&#64;samithawijesekara</sub> | **61** | 52 | <sub>Colombo, Sri Lanka</sub> |
-| 496 | [Theekshana Alahakoon](https://github.com/Theek237) <sub>&#64;Theek237</sub> | **61** | 40 | <sub>Matara, Sri Lanka</sub> |
-| 497 | [Kavindualwis](https://github.com/kavindualwis) <sub>&#64;kavindualwis</sub> | **61** | 20 | <sub>Sri Lanka</sub> |
-| 498 | [dropcodes](https://github.com/dropcreations) <sub>&#64;dropcreations</sub> | **61** | 16 | <sub>Sri Lanka</sub> |
-| 499 | [Gamonoid](https://github.com/gamonoid) <sub>&#64;gamonoid</sub> | **61** | 7 | <sub>Colombo, Sri Lanka</sub> |
-| 500 | [Dhanushka Madushan](https://github.com/madushadhanushka) <sub>&#64;madushadhanushka</sub> | **60** | 164 | <sub>Colombo, Sri Lanka</sub> |
+| 495 | [Kasun Lakshitha](https://github.com/DevKasun) <sub>&#64;DevKasun</sub> | **61** | 67 | <sub>Sri Lanka</sub> |
+| 496 | [Samitha Wijesekara](https://github.com/samithawijesekara) <sub>&#64;samithawijesekara</sub> | **61** | 52 | <sub>Colombo, Sri Lanka</sub> |
+| 497 | [Theekshana Alahakoon](https://github.com/Theek237) <sub>&#64;Theek237</sub> | **61** | 40 | <sub>Matara, Sri Lanka</sub> |
+| 498 | [Kavindualwis](https://github.com/kavindualwis) <sub>&#64;kavindualwis</sub> | **61** | 20 | <sub>Sri Lanka</sub> |
+| 499 | [dropcodes](https://github.com/dropcreations) <sub>&#64;dropcreations</sub> | **61** | 16 | <sub>Sri Lanka</sub> |
+| 500 | [Gamonoid](https://github.com/gamonoid) <sub>&#64;gamonoid</sub> | **61** | 7 | <sub>Colombo, Sri Lanka</sub> |
 
 </details>
 
@@ -1148,10 +1148,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Lakindu Kariyawasam](https://github.com/LakinduK) <sub>&#64;LakinduK</sub> | **60** | 103 | <sub>sri lanka</sub> |
-| 502 | [Somasundaram Mayooran](https://github.com/smayoorans) <sub>&#64;smayoorans</sub> | **60** | 91 | <sub>Jaffna, Sri Lanka</sub> |
-| 503 | [Imesha Dilshani](https://github.com/ImeshaDilshani) <sub>&#64;ImeshaDilshani</sub> | **60** | 68 | <sub>Colombo, Sri Lanka</sub> |
-| 504 | [Kasun Lakshitha](https://github.com/DevKasun) <sub>&#64;DevKasun</sub> | **60** | 67 | <sub>Sri Lanka</sub> |
+| 501 | [Dhanushka Madushan](https://github.com/madushadhanushka) <sub>&#64;madushadhanushka</sub> | **60** | 164 | <sub>Colombo, Sri Lanka</sub> |
+| 502 | [Lakindu Kariyawasam](https://github.com/LakinduK) <sub>&#64;LakinduK</sub> | **60** | 103 | <sub>sri lanka</sub> |
+| 503 | [Somasundaram Mayooran](https://github.com/smayoorans) <sub>&#64;smayoorans</sub> | **60** | 91 | <sub>Jaffna, Sri Lanka</sub> |
+| 504 | [Imesha Dilshani](https://github.com/ImeshaDilshani) <sub>&#64;ImeshaDilshani</sub> | **60** | 68 | <sub>Colombo, Sri Lanka</sub> |
 | 505 | [Sudaraka Senevirathne](https://github.com/sudarakas) <sub>&#64;sudarakas</sub> | **60** | 57 | <sub>Sri Lanka</sub> |
 | 506 | [Mahesh Bandara Wijerathna](https://github.com/m4heshd) <sub>&#64;m4heshd</sub> | **60** | 55 | <sub>Sri Lanka</sub> |
 | 507 | [Visal Rajapakse](https://github.com/v15a1) <sub>&#64;v15a1</sub> | **60** | 54 | <sub>Kandy, Sri Lanka</sub> |

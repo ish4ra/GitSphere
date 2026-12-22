@@ -728,6 +728,15 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><a href="https://github.com/evans-intech"><img src="https://avatars.githubusercontent.com/u/315437734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evans-intech"><b>Evans NZATI</b></a><br><sub>&#64;evans-intech · 1 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/Jeremymuk"><img src="https://avatars.githubusercontent.com/u/198904452?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeremymuk"><b>jeremy Mukeba</b></a><br><sub>&#64;Jeremymuk · 1 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">9</td>
@@ -736,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/mmylanaaa"><img src="https://avatars.githubusercontent.com/u/200111422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmylanaaa"><b>Clévie MAKOSSO</b></a><br><sub>&#64;mmylanaaa · 0 followers</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">9</td>
@@ -745,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/audreymengue"><img src="https://avatars.githubusercontent.com/u/51542962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/audreymengue"><b>Audrey Mengue</b></a><br><sub>&#64;audreymengue · 48 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
@@ -754,19 +763,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Christys44"><img src="https://avatars.githubusercontent.com/u/264802172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Christys44"><b>Christelin IVALA</b></a><br><sub>&#64;Christys44 · 0 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/evans-intech"><img src="https://avatars.githubusercontent.com/u/315437734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evans-intech"><b>Evans NZATI</b></a><br><sub>&#64;evans-intech · 1 followers</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

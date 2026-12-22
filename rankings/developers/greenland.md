@@ -304,101 +304,101 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Arko-93"><img src="https://avatars.githubusercontent.com/u/204643912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arko-93"><b>Ole Olsvig</b></a><br><sub>&#64;Arko-93</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td><sub>Greenland</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/CodingLover2000"><img src="https://avatars.githubusercontent.com/u/199096928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CodingLover2000"><b>CodingLover2000</b></a><br><sub>&#64;CodingLover2000</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>WX63+FW2, Piniartut Aqq, Narsaq, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Lorenzmeire"><img src="https://avatars.githubusercontent.com/u/36693184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lorenzmeire"><b>Lorenz</b></a><br><sub>&#64;Lorenzmeire</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/AlBasBon"><img src="https://avatars.githubusercontent.com/u/280810783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlBasBon"><b>Alfredo Basurto Bon</b></a><br><sub>&#64;AlBasBon</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Kalaallit Nunaat</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Mumbasms"><img src="https://avatars.githubusercontent.com/u/18429524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mumbasms"><b>Prashant Jr</b></a><br><sub>&#64;Mumbasms</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/hecmec"><img src="https://avatars.githubusercontent.com/u/3709827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hecmec"><b>hecmec</b></a><br><sub>&#64;hecmec</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">52</td>
 <td><sub>groenland</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/lupiic"><img src="https://avatars.githubusercontent.com/u/113922521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lupiic"><b>Takayuki Horikawa</b></a><br><sub>&#64;lupiic</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">23</td>
 <td><sub>Kangerlussuaq</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/h-crypto-z"><img src="https://avatars.githubusercontent.com/u/7062551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h-crypto-z"><b>HCryptoZ</b></a><br><sub>&#64;h-crypto-z</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">20</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/tmuncks"><img src="https://avatars.githubusercontent.com/u/9822186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tmuncks"><b>Thomas M Steenholdt</b></a><br><sub>&#64;tmuncks</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">17</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Lamtipul"><img src="https://avatars.githubusercontent.com/u/196826531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lamtipul"><b>Lâm</b></a><br><sub>&#64;Lamtipul</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">8</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/eowen007"><img src="https://avatars.githubusercontent.com/u/38041844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eowen007"><b>Eowen</b></a><br><sub>&#64;eowen007</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/Mango-pomelo-sago"><img src="https://avatars.githubusercontent.com/u/231398346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mango-pomelo-sago"><b>Mango-pomelo-sago</b></a><br><sub>&#64;Mango-pomelo-sago</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">7</td>
 <td><sub>Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/Tobivnnhm"><img src="https://avatars.githubusercontent.com/u/17063162?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tobivnnhm"><b>Tobias Vonnahme</b></a><br><sub>&#64;Tobivnnhm</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">4</td>
 <td><sub>Nuuk, Greenland</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/Angut1983"><img src="https://avatars.githubusercontent.com/u/13824609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Angut1983"><b>Angut1983</b></a><br><sub>&#64;Angut1983</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Nuuk</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/Arko-93"><img src="https://avatars.githubusercontent.com/u/204643912?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arko-93"><b>Ole Olsvig</b></a><br><sub>&#64;Arko-93</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">1</td>
+<td><sub>Greenland</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

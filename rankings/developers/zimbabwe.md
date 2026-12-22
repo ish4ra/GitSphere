@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 675</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 680</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/prjctimg"><img src="https://avatars.githubusercontent.com/u/104896135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prjctimg"><b>meraki 🐦⬛</b></a><br><sub>&#64;prjctimg</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>280</b></td>
 <td align="right">20</td>
 <td><sub>Crowhill,ZW</sub></td>
 </tr>
@@ -507,52 +507,52 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/tate2301"><img src="https://avatars.githubusercontent.com/u/16937098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tate2301"><b>Atipamara</b></a><br><sub>&#64;tate2301</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">104</td>
-<td><sub>Masvingo, Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/tyfahpundo"><img src="https://avatars.githubusercontent.com/u/63162693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tyfahpundo"><b>tyfah</b></a><br><sub>&#64;tyfahpundo</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">81</td>
 <td><sub>Harare Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/developerprince-eng"><img src="https://avatars.githubusercontent.com/u/22841256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developerprince-eng"><b>developerprince</b></a><br><sub>&#64;developerprince-eng</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">80</td>
 <td><sub>Bulawayo</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/farmhutsoftwareteam"><img src="https://avatars.githubusercontent.com/u/108745208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farmhutsoftwareteam"><b>Munyaradzi Makosa</b></a><br><sub>&#64;farmhutsoftwareteam</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">72</td>
 <td><sub>Harare</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/terencetachiona"><img src="https://avatars.githubusercontent.com/u/19327960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/terencetachiona"><b>Terence Tachiona</b></a><br><sub>&#64;terencetachiona</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">28</td>
 <td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/cliffordgama"><img src="https://avatars.githubusercontent.com/u/53076065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cliffordgama"><b>Clifford Gama</b></a><br><sub>&#64;cliffordgama</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">25</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/PraiseTechzw"><img src="https://avatars.githubusercontent.com/u/156639155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PraiseTechzw"><b>Praise Masunga</b></a><br><sub>&#64;PraiseTechzw</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">184</td>
 <td><sub>Chinhoyi, Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/tate2301"><img src="https://avatars.githubusercontent.com/u/16937098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tate2301"><b>Atipamara</b></a><br><sub>&#64;tate2301</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">104</td>
+<td><sub>Masvingo, Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -1671,7 +1671,7 @@
 | Harare Zimbabwe | 52 | ▉ | #5 <a href="https://github.com/KnowledgeSeeker101-bit">&#64;KnowledgeSeeker101-bit</a> |
 | Bulawayo Zimbabwe | 10 | ▏ | #100 <a href="https://github.com/KumaloWilson">&#64;KumaloWilson</a> |
 | Mutare | 9 | ▏ | #9 <a href="https://github.com/kculz">&#64;kculz</a> |
-| Masvingo | 7 | ▏ | #70 <a href="https://github.com/tate2301">&#64;tate2301</a> |
+| Masvingo | 7 | ▏ | #76 <a href="https://github.com/tate2301">&#64;tate2301</a> |
 | Gweru | 5 | ▏ | #286 <a href="https://github.com/mashcom">&#64;mashcom</a> |
 | Zimbabwe Harare | 4 | ▏ | #33 <a href="https://github.com/123nicky">&#64;123nicky</a> |
 | Victoria Falls | 4 | ▏ | #146 <a href="https://github.com/rileyhawk1417">&#64;rileyhawk1417</a> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,985 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 2,020 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 13 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Micronesia</sub>
 
-| <a href="../nauru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 77</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 15</sub> | <a href="../contributors/nauru.md">🔥<br><sub>Contributors</sub><br><sub>🟢 4</sub></a> |
+| <a href="../nauru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 77</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 15</sub> | <a href="../contributors/nauru.md">🔥<br><sub>Contributors</sub><br><sub>🟢 5</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><a href="https://github.com/ktpnn"><img src="https://avatars.githubusercontent.com/u/102201020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ktpnn"><b>sax</b></a><br><sub>&#64;ktpnn</sub></td>
 <td align="right"><b>1</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td><sub>Yaren district, Nauru</sub></td>
 </tr>
 <tr>

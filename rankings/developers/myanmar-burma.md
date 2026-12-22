@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 665</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -749,10 +749,10 @@
 | 115 | [Htet Pyie Phyoe Maung](https://github.com/htetpyie) <sub>&#64;htetpyie</sub> | **47** | 41 | <sub>Yangon, Myanmar</sub> |
 | 116 | [Kaung Min Htet](https://github.com/kgk-dev) <sub>&#64;kgk-dev</sub> | **47** | 18 | <sub>Yangon, Myanmar</sub> |
 | 117 | [thelapyae](https://github.com/thelapyae) <sub>&#64;thelapyae</sub> | **46** | 27 | <sub>Myanmar</sub> |
-| 118 | [Htet Wai Yan](https://github.com/gyiptgyipt) <sub>&#64;gyiptgyipt</sub> | **45** | 140 | <sub>Myanmar</sub> |
-| 119 | [thetpainghtut](https://github.com/thetpainghtut) <sub>&#64;thetpainghtut</sub> | **45** | 76 | <sub>Yangon, Myanmar</sub> |
-| 120 | [Mr.BL43K](https://github.com/RizeKishimaro) <sub>&#64;RizeKishimaro</sub> | **45** | 54 | <sub>Myanmar</sub> |
-| 121 | [Kyi Win Htin](https://github.com/kyiwinhtin) <sub>&#64;kyiwinhtin</sub> | **45** | 48 | <sub>Yangon , Myanmar</sub> |
+| 118 | [thetpainghtut](https://github.com/thetpainghtut) <sub>&#64;thetpainghtut</sub> | **45** | 76 | <sub>Yangon, Myanmar</sub> |
+| 119 | [Mr.BL43K](https://github.com/RizeKishimaro) <sub>&#64;RizeKishimaro</sub> | **45** | 54 | <sub>Myanmar</sub> |
+| 120 | [Kyi Win Htin](https://github.com/kyiwinhtin) <sub>&#64;kyiwinhtin</sub> | **45** | 48 | <sub>Yangon , Myanmar</sub> |
+| 121 | [Htet Wai Yan](https://github.com/gyiptgyipt) <sub>&#64;gyiptgyipt</sub> | **44** | 141 | <sub>Myanmar</sub> |
 | 122 | [May Zwei](https://github.com/githubzwei) <sub>&#64;githubzwei</sub> | **44** | 13 | <sub>Yangon, Myanmar</sub> |
 | 123 | [tuntun](https://github.com/rgn5075169rgn46526384174608) <sub>&#64;rgn5075169rgn46526384174608</sub> | **44** | 6 | <sub>myanmar</sub> |
 | 124 | [Aung Myat Thu](https://github.com/zenzue) <sub>&#64;zenzue</sub> | **43** | 354 | <sub>Myanmar</sub> |
@@ -1009,7 +1009,7 @@
 | 367 | [San Pyae Lin](https://github.com/sanpyaelin) <sub>&#64;sanpyaelin</sub> | **16** | 8 | <sub>Yangon, Myanmar</sub> |
 | 368 | [Aung Myint Myat](https://github.com/AungMyintMyat-30) <sub>&#64;AungMyintMyat-30</sub> | **16** | 4 | <sub>Yangon, Myanmar</sub> |
 | 369 | [KoZawMin](https://github.com/kzml2850) <sub>&#64;kzml2850</sub> | **16** | 1 | <sub>Myanmar</sub> |
-| 370 | [Htet Oo Wai Yan](https://github.com/sc3p73r-it) <sub>&#64;sc3p73r-it</sub> | **15** | 154 | <sub>Myanmar</sub> |
+| 370 | [Htet Oo Wai Yan](https://github.com/sc3p73r-it) <sub>&#64;sc3p73r-it</sub> | **15** | 155 | <sub>Myanmar</sub> |
 | 371 | [Ko Phyo](https://github.com/myohanhtet) <sub>&#64;myohanhtet</sub> | **15** | 76 | <sub>Yangon,Myanmar</sub> |
 | 372 | [Myat Thu](https://github.com/myat90thu) <sub>&#64;myat90thu</sub> | **15** | 68 | <sub>Myanmar</sub> |
 | 373 | [Khine Zin (Kai)](https://github.com/Khinexin) <sub>&#64;Khinexin</sub> | **15** | 62 | <sub>Myanmar</sub> |

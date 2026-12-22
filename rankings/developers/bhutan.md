@@ -150,38 +150,38 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/sonamtaa"><img src="https://avatars.githubusercontent.com/u/64897638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sonamtaa"><b>Sonam Tashi</b></a><br><sub>&#64;sonamtaa</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">12</td>
-<td><sub>Babesa, Thimphu</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/chimiWangchukWangdi"><img src="https://avatars.githubusercontent.com/u/104051542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chimiWangchukWangdi"><b>Chimi Wangchuk Wangdi</b></a><br><sub>&#64;chimiWangchukWangdi</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">15</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">20</td>
 <td><a href="https://github.com/cybertronbaka"><img src="https://avatars.githubusercontent.com/u/28690280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybertronbaka"><b>Dorji Gyeltshen</b></a><br><sub>&#64;cybertronbaka</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">16</td>
 <td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/KarmaCST"><img src="https://avatars.githubusercontent.com/u/43682761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KarmaCST"><b>Karma Wangchuk</b></a><br><sub>&#64;KarmaCST</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">8</td>
 <td><sub>Phuentsholing, Bhutan</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/yesheytenzin"><img src="https://avatars.githubusercontent.com/u/133156653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesheytenzin"><b>Yeshey Tenzin</b></a><br><sub>&#64;yesheytenzin</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">75</td>
 <td><sub>Thimphu, Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
+<td><a href="https://github.com/sonamtaa"><img src="https://avatars.githubusercontent.com/u/64897638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sonamtaa"><b>Sonam Tashi</b></a><br><sub>&#64;sonamtaa</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">12</td>
+<td><sub>Babesa, Thimphu</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -1458,9 +1458,9 @@
 | :-- | --: | :-- | :-- |
 | Thimphu | 342 | ████████ | #1 <a href="https://github.com/kinleyrabgay">&#64;kinleyrabgay</a> |
 | Thimphu Bhutan | 28 | ▋ | #5 <a href="https://github.com/jigmeloday">&#64;jigmeloday</a> |
-| Phuentsholing | 9 | ▎ | #22 <a href="https://github.com/KarmaCST">&#64;KarmaCST</a> |
+| Phuentsholing | 9 | ▎ | #21 <a href="https://github.com/KarmaCST">&#64;KarmaCST</a> |
 | Mongar | 9 | ▎ | #111 <a href="https://github.com/naryeen">&#64;naryeen</a> |
-| Babesa | 8 | ▏ | #19 <a href="https://github.com/sonamtaa">&#64;sonamtaa</a> |
+| Babesa | 8 | ▏ | #23 <a href="https://github.com/sonamtaa">&#64;sonamtaa</a> |
 | Phuntsholing | 8 | ▏ | #141 <a href="https://github.com/pemanamgay710">&#64;pemanamgay710</a> |
 | Samtse | 5 | ▏ | #202 <a href="https://github.com/Y0geshsharma">&#64;Y0geshsharma</a> |
 | Kabesa | 4 | ▏ | #335 <a href="https://github.com/nidupt8050-source">&#64;nidupt8050-source</a> |

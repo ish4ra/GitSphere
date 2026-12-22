@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 789</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 792</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/tavallaie"><img src="https://avatars.githubusercontent.com/u/10198108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tavallaie"><b>Ali Tavallaie</b></a><br><sub>&#64;tavallaie</sub></td>
-<td align="right"><b>269</b></td>
+<td align="right"><b>270</b></td>
 <td align="right">137</td>
 <td><sub>Armenia, Yerevan</sub></td>
 </tr>
@@ -1004,7 +1004,7 @@
 | 362 | [Armen Nikoyan](https://github.com/nikarm22) <sub>&#64;nikarm22</sub> | **21** | 21 | <sub>Yerevan, Armenia</sub> |
 | 363 | [NalbandyanHovhannes](https://github.com/NalbandyanHovhannes) <sub>&#64;NalbandyanHovhannes</sub> | **21** | 10 | <sub>Armenia</sub> |
 | 364 | [Ngene](https://github.com/ngenehub) <sub>&#64;ngenehub</sub> | **21** | 4 | <sub>Yerevan, Armenia</sub> |
-| 365 | [TheBitBrine](https://github.com/thebitbrine) <sub>&#64;thebitbrine</sub> | **20** | 87 | <sub>Yerevan, Armenia</sub> |
+| 365 | [TheBitBrine](https://github.com/thebitbrine) <sub>&#64;thebitbrine</sub> | **20** | 85 | <sub>Yerevan, Armenia</sub> |
 | 366 | [Ashot Abrahamyan](https://github.com/Ashot72) <sub>&#64;Ashot72</sub> | **20** | 83 | <sub>Armenia, Yerevan</sub> |
 | 367 | [David](https://github.com/blbulyandavbulyan) <sub>&#64;blbulyandavbulyan</sub> | **20** | 55 | <sub>Armenia</sub> |
 | 368 | [Ilia Barinov](https://github.com/ilyxabatko) <sub>&#64;ilyxabatko</sub> | **20** | 47 | <sub>Yerevan, Armenia</sub> |
@@ -1025,38 +1025,38 @@
 | 383 | [Karen Mkrtumyan](https://github.com/KARM99) <sub>&#64;KARM99</sub> | **20** | 8 | <sub>Armenia, Yerevan</sub> |
 | 384 | [Satenik Karapetyan](https://github.com/KarapetyanSatenik) <sub>&#64;KarapetyanSatenik</sub> | **20** | 3 | <sub>Yerevan Armenia</sub> |
 | 385 | [Alan](https://github.com/Ailanikir) <sub>&#64;Ailanikir</sub> | **20** | 1 | <sub>Armenia</sub> |
-| 386 | [Andrey Kupreychik](https://github.com/foxel) <sub>&#64;foxel</sub> | **19** | 91 | <sub>Armenia, Yerevan</sub> |
-| 387 | [Paruyr](https://github.com/yogurt1) <sub>&#64;yogurt1</sub> | **19** | 90 | <sub>Armenia</sub> |
-| 388 | [Vladislav Yaroshchuk](https://github.com/shchuko) <sub>&#64;shchuko</sub> | **19** | 77 | <sub>Yerevan, Armenia</sub> |
-| 389 | [Pavel Zinovev](https://github.com/zinovev-space) <sub>&#64;zinovev-space</sub> | **19** | 65 | <sub>Armenia</sub> |
-| 390 | [Arman Poghosyan](https://github.com/armpogart) <sub>&#64;armpogart</sub> | **19** | 57 | <sub>Yerevan, Armenia</sub> |
-| 391 | [Timofei Kuznetsov](https://github.com/tima1702) <sub>&#64;tima1702</sub> | **19** | 56 | <sub>Armenia, Yerevan</sub> |
-| 392 | [Narek Manukyan](https://github.com/NarekManukyan) <sub>&#64;NarekManukyan</sub> | **19** | 51 | <sub>Armenia</sub> |
-| 393 | [Alex](https://github.com/gutnikov) <sub>&#64;gutnikov</sub> | **19** | 47 | <sub>Armenia</sub> |
-| 394 | [Nail Badiullin](https://github.com/NeiruBugz) <sub>&#64;NeiruBugz</sub> | **19** | 41 | <sub>Yerevan, Armenia</sub> |
-| 395 | [Vladimir](https://github.com/Vladimir-Khlghatyan) <sub>&#64;Vladimir-Khlghatyan</sub> | **19** | 29 | <sub>Yerevan, Armenia</sub> |
-| 396 | [Voskan Voskanyan](https://github.com/Voskan) <sub>&#64;Voskan</sub> | **19** | 29 | <sub>Armenia, Yerevan</sub> |
-| 397 | [David Sargsyan](https://github.com/sargsiann) <sub>&#64;sargsiann</sub> | **19** | 22 | <sub>Armenia</sub> |
-| 398 | [HarutDokhoyan](https://github.com/HARUTDOKHOYAN) <sub>&#64;HARUTDOKHOYAN</sub> | **19** | 20 | <sub>Yerevan Armenia</sub> |
-| 399 | [Ivan](https://github.com/i-vainn) <sub>&#64;i-vainn</sub> | **19** | 20 | <sub>Yerevan, Armenia</sub> |
-| 400 | [Svetlana Khachatryan](https://github.com/svkhacha) <sub>&#64;svkhacha</sub> | **19** | 20 | <sub>Armenia, Yerevan</sub> |
-| 401 | [Mike Kolganov](https://github.com/mikekolganov) <sub>&#64;mikekolganov</sub> | **19** | 19 | <sub>Armenia</sub> |
-| 402 | [xcore995](https://github.com/xcore995) <sub>&#64;xcore995</sub> | **19** | 19 | <sub>Armenia</sub> |
-| 403 | [Elena Tamazyan](https://github.com/ETamazyan) <sub>&#64;ETamazyan</sub> | **19** | 18 | <sub>Armenia, Yerevan</sub> |
-| 404 | [Alice Harutyunyan](https://github.com/Alicebaghunts) <sub>&#64;Alicebaghunts</sub> | **19** | 15 | <sub>Yerevan, Armenia</sub> |
-| 405 | [Argishti Ayvazyan](https://github.com/ArgishtiAyvazyan) <sub>&#64;ArgishtiAyvazyan</sub> | **19** | 15 | <sub>Yerevan, Armenia</sub> |
-| 406 | [Hayk Martirosyan](https://github.com/Martirosyan-Hayk) <sub>&#64;Martirosyan-Hayk</sub> | **19** | 15 | <sub>Yerevan, Armenia</sub> |
-| 407 | [Aleksandr Nikitin](https://github.com/nikitindiz) <sub>&#64;nikitindiz</sub> | **19** | 15 | <sub>Armenia, Yerevan</sub> |
-| 408 | [Gor Grigoryan](https://github.com/x1y2z) <sub>&#64;x1y2z</sub> | **19** | 12 | <sub>Armenia</sub> |
-| 409 | [ArtemII9a](https://github.com/ArtemII9a) <sub>&#64;ArtemII9a</sub> | **19** | 9 | <sub>Armenia</sub> |
-| 410 | [Sargis Sargsyan](https://github.com/saqsun) <sub>&#64;saqsun</sub> | **19** | 7 | <sub>Yerevan, Armenia</sub> |
-| 411 | [Seva D](https://github.com/vsdudakov) <sub>&#64;vsdudakov</sub> | **19** | 7 | <sub>Armenia, Erevan</sub> |
-| 412 | [wmgcat](https://github.com/wmgcat) <sub>&#64;wmgcat</sub> | **19** | 7 | <sub>Armenia, Yerevan</sub> |
-| 413 | [Igor Alentyev](https://github.com/igoralentyev) <sub>&#64;igoralentyev</sub> | **19** | 4 | <sub>Armenia</sub> |
-| 414 | [Meysam Rezazadeh](https://github.com/MeysamRezazadeh) <sub>&#64;MeysamRezazadeh</sub> | **19** | 4 | <sub>Yerevan, Armenia</sub> |
-| 415 | [Marina Vardanyan](https://github.com/vamarina) <sub>&#64;vamarina</sub> | **19** | 4 | <sub>Yerevan, Armenia</sub> |
-| 416 | [Vardan Meliksetyan](https://github.com/Armenia-Unity-Users-Group) <sub>&#64;Armenia-Unity-Users-Group</sub> | **19** | 1 | <sub>Yerevan, Armenia</sub> |
-| 417 | [Sergei Foster](https://github.com/se-foster) <sub>&#64;se-foster</sub> | **19** | 1 | <sub>Yerevan, Armenia</sub> |
+| 386 | [Vladislav Yaroshchuk](https://github.com/shchuko) <sub>&#64;shchuko</sub> | **19** | 77 | <sub>Yerevan, Armenia</sub> |
+| 387 | [Pavel Zinovev](https://github.com/zinovev-space) <sub>&#64;zinovev-space</sub> | **19** | 65 | <sub>Armenia</sub> |
+| 388 | [Arman Poghosyan](https://github.com/armpogart) <sub>&#64;armpogart</sub> | **19** | 57 | <sub>Yerevan, Armenia</sub> |
+| 389 | [Timofei Kuznetsov](https://github.com/tima1702) <sub>&#64;tima1702</sub> | **19** | 56 | <sub>Armenia, Yerevan</sub> |
+| 390 | [Narek Manukyan](https://github.com/NarekManukyan) <sub>&#64;NarekManukyan</sub> | **19** | 51 | <sub>Armenia</sub> |
+| 391 | [Alex](https://github.com/gutnikov) <sub>&#64;gutnikov</sub> | **19** | 47 | <sub>Armenia</sub> |
+| 392 | [Nail Badiullin](https://github.com/NeiruBugz) <sub>&#64;NeiruBugz</sub> | **19** | 41 | <sub>Yerevan, Armenia</sub> |
+| 393 | [Vladimir](https://github.com/Vladimir-Khlghatyan) <sub>&#64;Vladimir-Khlghatyan</sub> | **19** | 29 | <sub>Yerevan, Armenia</sub> |
+| 394 | [Voskan Voskanyan](https://github.com/Voskan) <sub>&#64;Voskan</sub> | **19** | 29 | <sub>Armenia, Yerevan</sub> |
+| 395 | [David Sargsyan](https://github.com/sargsiann) <sub>&#64;sargsiann</sub> | **19** | 22 | <sub>Armenia</sub> |
+| 396 | [HarutDokhoyan](https://github.com/HARUTDOKHOYAN) <sub>&#64;HARUTDOKHOYAN</sub> | **19** | 20 | <sub>Yerevan Armenia</sub> |
+| 397 | [Ivan](https://github.com/i-vainn) <sub>&#64;i-vainn</sub> | **19** | 20 | <sub>Yerevan, Armenia</sub> |
+| 398 | [Svetlana Khachatryan](https://github.com/svkhacha) <sub>&#64;svkhacha</sub> | **19** | 20 | <sub>Armenia, Yerevan</sub> |
+| 399 | [Mike Kolganov](https://github.com/mikekolganov) <sub>&#64;mikekolganov</sub> | **19** | 19 | <sub>Armenia</sub> |
+| 400 | [xcore995](https://github.com/xcore995) <sub>&#64;xcore995</sub> | **19** | 19 | <sub>Armenia</sub> |
+| 401 | [Elena Tamazyan](https://github.com/ETamazyan) <sub>&#64;ETamazyan</sub> | **19** | 18 | <sub>Armenia, Yerevan</sub> |
+| 402 | [Alice Harutyunyan](https://github.com/Alicebaghunts) <sub>&#64;Alicebaghunts</sub> | **19** | 15 | <sub>Yerevan, Armenia</sub> |
+| 403 | [Argishti Ayvazyan](https://github.com/ArgishtiAyvazyan) <sub>&#64;ArgishtiAyvazyan</sub> | **19** | 15 | <sub>Yerevan, Armenia</sub> |
+| 404 | [Hayk Martirosyan](https://github.com/Martirosyan-Hayk) <sub>&#64;Martirosyan-Hayk</sub> | **19** | 15 | <sub>Yerevan, Armenia</sub> |
+| 405 | [Aleksandr Nikitin](https://github.com/nikitindiz) <sub>&#64;nikitindiz</sub> | **19** | 15 | <sub>Armenia, Yerevan</sub> |
+| 406 | [Gor Grigoryan](https://github.com/x1y2z) <sub>&#64;x1y2z</sub> | **19** | 12 | <sub>Armenia</sub> |
+| 407 | [ArtemII9a](https://github.com/ArtemII9a) <sub>&#64;ArtemII9a</sub> | **19** | 9 | <sub>Armenia</sub> |
+| 408 | [Sargis Sargsyan](https://github.com/saqsun) <sub>&#64;saqsun</sub> | **19** | 7 | <sub>Yerevan, Armenia</sub> |
+| 409 | [Seva D](https://github.com/vsdudakov) <sub>&#64;vsdudakov</sub> | **19** | 7 | <sub>Armenia, Erevan</sub> |
+| 410 | [wmgcat](https://github.com/wmgcat) <sub>&#64;wmgcat</sub> | **19** | 7 | <sub>Armenia, Yerevan</sub> |
+| 411 | [Igor Alentyev](https://github.com/igoralentyev) <sub>&#64;igoralentyev</sub> | **19** | 4 | <sub>Armenia</sub> |
+| 412 | [Meysam Rezazadeh](https://github.com/MeysamRezazadeh) <sub>&#64;MeysamRezazadeh</sub> | **19** | 4 | <sub>Yerevan, Armenia</sub> |
+| 413 | [Marina Vardanyan](https://github.com/vamarina) <sub>&#64;vamarina</sub> | **19** | 4 | <sub>Yerevan, Armenia</sub> |
+| 414 | [Vardan Meliksetyan](https://github.com/Armenia-Unity-Users-Group) <sub>&#64;Armenia-Unity-Users-Group</sub> | **19** | 1 | <sub>Yerevan, Armenia</sub> |
+| 415 | [Sergei Foster](https://github.com/se-foster) <sub>&#64;se-foster</sub> | **19** | 1 | <sub>Yerevan, Armenia</sub> |
+| 416 | [Andrey Kupreychik](https://github.com/foxel) <sub>&#64;foxel</sub> | **18** | 91 | <sub>Armenia, Yerevan</sub> |
+| 417 | [Paruyr](https://github.com/yogurt1) <sub>&#64;yogurt1</sub> | **18** | 90 | <sub>Armenia</sub> |
 | 418 | [Tigran Soghomonyan](https://github.com/tigran-sn) <sub>&#64;tigran-sn</sub> | **18** | 75 | <sub>Yerevan, Armenia</sub> |
 | 419 | [Gegham Zakaryan](https://github.com/zakaryan2004) <sub>&#64;zakaryan2004</sub> | **18** | 65 | <sub>Yerevan, Armenia</sub> |
 | 420 | [Pavel Rozhkov](https://github.com/projkov) <sub>&#64;projkov</sub> | **18** | 57 | <sub>Yerevan, Armenia</sub> |

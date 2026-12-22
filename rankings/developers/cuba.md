@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 777</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,22 +248,22 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/arley-gh-dev"><img src="https://avatars.githubusercontent.com/u/76696303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arley-gh-dev"><b>arley3317</b></a><br><sub>&#64;arley-gh-dev</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">1</td>
-<td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/orlandev"><img src="https://avatars.githubusercontent.com/u/38017009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orlandev"><b>Orlando Novas Rodriguez</b></a><br><sub>&#64;orlandev</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">371</td>
 <td><sub>Santiago de Cuba</sub></td>
 </tr>
 <tr>
+<td align="right">34</td>
+<td><a href="https://github.com/arley-gh-dev"><img src="https://avatars.githubusercontent.com/u/76696303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arley-gh-dev"><b>arley3317</b></a><br><sub>&#64;arley-gh-dev</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">1</td>
+<td><sub>Cuba</sub></td>
+</tr>
+<tr>
 <td align="right">35</td>
 <td><a href="https://github.com/z-cub"><img src="https://avatars.githubusercontent.com/u/34189450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z-cub"><b>z-cub</b></a><br><sub>&#64;z-cub</sub></td>
-<td align="right"><b>52</b></td>
+<td align="right"><b>51</b></td>
 <td align="right">30</td>
 <td><sub>Cuba</sub></td>
 </tr>
@@ -276,17 +276,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/eliogalindo92"><img src="https://avatars.githubusercontent.com/u/81708625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliogalindo92"><b>Elio Galindo Fonseca</b></a><br><sub>&#64;eliogalindo92</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">0</td>
-<td><sub>La Habana, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/lof310"><img src="https://avatars.githubusercontent.com/u/263988982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lof310"><b>Leinier Orama</b></a><br><sub>&#64;lof310</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">13</td>
 <td><sub>Havana, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/eliogalindo92"><img src="https://avatars.githubusercontent.com/u/81708625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliogalindo92"><b>Elio Galindo Fonseca</b></a><br><sub>&#64;eliogalindo92</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">0</td>
+<td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>

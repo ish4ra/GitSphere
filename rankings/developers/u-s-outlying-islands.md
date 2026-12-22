@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;101 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>16</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;102 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UM.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/IiDxmon"><img src="https://avatars.githubusercontent.com/u/134930112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IiDxmon"><b>Isolated Island Demon 𓄋</b></a><br><sub>&#64;IiDxmon</sub></td>
-<td align="right"><b>88</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">1</td>
 <td><sub>Wake Island</sub></td>
 </tr>

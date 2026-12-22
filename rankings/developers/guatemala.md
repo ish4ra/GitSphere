@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 711</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 717</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1228,7 +1228,7 @@
 | 578 | [Augusto Haeussler](https://github.com/augustohaeussler) <sub>&#64;augustohaeussler</sub> | **11** | 2 | <sub>Guatemala</sub> |
 | 579 | [Cristian Ramírez](https://github.com/CristianRP) <sub>&#64;CristianRP</sub> | **10** | 164 | <sub>Guatemala</sub> |
 | 580 | [Julio Herrera](https://github.com/jherreragt) <sub>&#64;jherreragt</sub> | **10** | 133 | <sub>Guatemala</sub> |
-| 581 | [Jaime Alejandro Armira Us](https://github.com/alexcham23) <sub>&#64;alexcham23</sub> | **10** | 128 | <sub>Guatemala</sub> |
+| 581 | [Jaime Alejandro Armira Us](https://github.com/alexcham23) <sub>&#64;alexcham23</sub> | **10** | 129 | <sub>Guatemala</sub> |
 | 582 | [Alejandro Gallardo](https://github.com/alejandrogallardo) <sub>&#64;alejandrogallardo</sub> | **10** | 125 | <sub>Guatemala City</sub> |
 | 583 | [Rodrigo Garoz](https://github.com/GDawg4) <sub>&#64;GDawg4</sub> | **10** | 108 | <sub>Guatemala, Guatemala, Guatemala</sub> |
 | 584 | [Javier Alejandro Azurdia Arrecis](https://github.com/jazurdia) <sub>&#64;jazurdia</sub> | **10** | 97 | <sub>Ciudad de Guatemala</sub> |

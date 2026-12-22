@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 778</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -626,31 +626,31 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/Zyruks"><img src="https://avatars.githubusercontent.com/u/14036522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zyruks"><b>Samuel Llibre-Pillco</b></a><br><sub>&#64;Zyruks</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">11</td>
-<td><sub>Dominican Republic</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/DiogenesPolanco"><img src="https://avatars.githubusercontent.com/u/2844235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiogenesPolanco"><b>Diógenes Polanco</b></a><br><sub>&#64;DiogenesPolanco</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">382</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/wilsonrc"><img src="https://avatars.githubusercontent.com/u/11259931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilsonrc"><b>Wilson Reyes Collado</b></a><br><sub>&#64;wilsonrc</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">41</td>
 <td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/juandiii"><img src="https://avatars.githubusercontent.com/u/15571425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juandiii"><b>Juan Diego López</b></a><br><sub>&#64;juandiii</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">27</td>
 <td><sub>Dominican Republic, Santiago</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/Zyruks"><img src="https://avatars.githubusercontent.com/u/14036522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zyruks"><b>Samuel Llibre-Pillco</b></a><br><sub>&#64;Zyruks</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">11</td>
+<td><sub>Dominican Republic</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>

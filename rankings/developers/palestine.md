@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 679</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 684</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Hadi-Badran"><img src="https://avatars.githubusercontent.com/u/188059273?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hadi-Badran"><b>Hadi Badran</b></a><br><sub>&#64;Hadi-Badran</sub></td>
-<td align="right"><b>271</b></td>
+<td align="right"><b>272</b></td>
 <td align="right">11</td>
 <td><sub>Palestine-Tulkarm</sub></td>
 </tr>
@@ -831,12 +831,12 @@
 | 197 | [Osama Rashid](https://github.com/OsamaRaed) <sub>&#64;OsamaRaed</sub> | **36** | 28 | <sub>Palestine</sub> |
 | 198 | [Ahmad Madani](https://github.com/Ahmadmadani265) <sub>&#64;Ahmadmadani265</sub> | **36** | 9 | <sub>Palestine-Tulkarm</sub> |
 | 199 | [Milli](https://github.com/qzxmilliv) <sub>&#64;qzxmilliv</sub> | **36** | 0 | <sub>Palestine.</sub> |
-| 200 | [maha&#95;mali](https://github.com/maha123m) <sub>&#64;maha123m</sub> | **35** | 37 | <sub>palestine</sub> |
-| 201 | [Aya Habeeb](https://github.com/ayahabeeb98) <sub>&#64;ayahabeeb98</sub> | **35** | 33 | <sub>Palestine, Gaza</sub> |
-| 202 | [Basel Abu Hamed](https://github.com/BaselAbuHamed) <sub>&#64;BaselAbuHamed</sub> | **35** | 30 | <sub>Palestine</sub> |
-| 203 | [Muhammed Elessi](https://github.com/muhammedelessi) <sub>&#64;muhammedelessi</sub> | **35** | 24 | <sub>Palestine - Gaza City</sub> |
-| 204 | [Dana Ismail](https://github.com/DanaIsmail19) <sub>&#64;DanaIsmail19</sub> | **35** | 14 | <sub>Palestine , Ramallah</sub> |
-| 205 | [Rebhe Ibrahim](https://github.com/rebhi-2002) <sub>&#64;rebhi-2002</sub> | **34** | 106 | <sub>Palestine - Gaza</sub> |
+| 200 | [Rebhe Ibrahim](https://github.com/rebhi-2002) <sub>&#64;rebhi-2002</sub> | **35** | 106 | <sub>Palestine - Gaza</sub> |
+| 201 | [maha&#95;mali](https://github.com/maha123m) <sub>&#64;maha123m</sub> | **35** | 37 | <sub>palestine</sub> |
+| 202 | [Aya Habeeb](https://github.com/ayahabeeb98) <sub>&#64;ayahabeeb98</sub> | **35** | 33 | <sub>Palestine, Gaza</sub> |
+| 203 | [Basel Abu Hamed](https://github.com/BaselAbuHamed) <sub>&#64;BaselAbuHamed</sub> | **35** | 30 | <sub>Palestine</sub> |
+| 204 | [Muhammed Elessi](https://github.com/muhammedelessi) <sub>&#64;muhammedelessi</sub> | **35** | 24 | <sub>Palestine - Gaza City</sub> |
+| 205 | [Dana Ismail](https://github.com/DanaIsmail19) <sub>&#64;DanaIsmail19</sub> | **35** | 14 | <sub>Palestine , Ramallah</sub> |
 | 206 | [Abd Qaddora](https://github.com/AbdQaddora) <sub>&#64;AbdQaddora</sub> | **34** | 54 | <sub>Khan Younis, Gaza, Palestine</sub> |
 | 207 | [Haitham Abu Lamdi](https://github.com/haitham-akram) <sub>&#64;haitham-akram</sub> | **34** | 43 | <sub>Palestine-Gaza</sub> |
 | 208 | [ManarShawahni](https://github.com/ManarShawahni) <sub>&#64;ManarShawahni</sub> | **34** | 23 | <sub>Palestine</sub> |
@@ -1020,7 +1020,7 @@
 | 378 | [Mustafa Jarrar](https://github.com/mustafajarrar) <sub>&#64;mustafajarrar</sub> | **21** | 3 | <sub>Palestine</sub> |
 | 379 | [Osama Wael Younis](https://github.com/Osama-you) <sub>&#64;Osama-you</sub> | **21** | 3 | <sub>Palestine</sub> |
 | 380 | [Ahmed Alawneh](https://github.com/a7mad1112) <sub>&#64;a7mad1112</sub> | **20** | 108 | <sub>Palestine, Jenin</sub> |
-| 381 | [Shadi Sbaih](https://github.com/ShadiSbaih) <sub>&#64;ShadiSbaih</sub> | **20** | 102 | <sub>Palestine Jenin</sub> |
+| 381 | [Shadi Sbaih](https://github.com/ShadiSbaih) <sub>&#64;ShadiSbaih</sub> | **20** | 103 | <sub>Palestine Jenin</sub> |
 | 382 | [Yakoob Hammouri](https://github.com/YakoobHammouri) <sub>&#64;YakoobHammouri</sub> | **20** | 101 | <sub>Hebron - West Bank - Palestine</sub> |
 | 383 | [Mohammed F.Sammour](https://github.com/Mohammed-Samour-pr) <sub>&#64;Mohammed-Samour-pr</sub> | **20** | 49 | <sub>Palestine</sub> |
 | 384 | [Malak Krayem](https://github.com/MalakKrayem) <sub>&#64;MalakKrayem</sub> | **20** | 41 | <sub>Palestine-Gaza</sub> |

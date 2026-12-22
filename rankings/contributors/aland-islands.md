@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>62</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>62</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;14k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AX.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>15 Dec 2025</b> to <b>15 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>22 Dec 2025</b> to <b>22 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/TestingWithEdd"><img src="https://avatars.githubusercontent.com/u/174048667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TestingWithEdd"><b>TestingWithEdd</b></a><br><sub>&#64;TestingWithEdd · 0 followers</sub></td>
-<td align="right"><b>6,899</b></td>
-<td align="right">6,899</td>
+<td align="right"><b>6,558</b></td>
+<td align="right">6,558</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/kejpa"><img src="https://avatars.githubusercontent.com/u/70717865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kejpa"><b>Kjell Hansen</b></a><br><sub>&#64;kejpa · 1 followers</sub></td>
-<td align="right"><b>558</b></td>
-<td align="right">461</td>
-<td align="right">73</td>
+<td align="right"><b>586</b></td>
+<td align="right">488</td>
+<td align="right">74</td>
 <td align="right">0</td>
 <td align="right">22</td>
 </tr>
@@ -596,7 +596,7 @@
 | 🥈 | [Mayuree Reunsati](https://github.com/mareerray) <sub>&#64;mareerray</sub> | **126** | #3 |
 | 🥉 | [Jerry Malmström](https://github.com/JerryMalmstrom) <sub>&#64;JerryMalmstrom</sub> | **95** | #5 |
 | 4 | [Samuel Lindblom](https://github.com/rutinerad) <sub>&#64;rutinerad</sub> | **95** | #10 |
-| 5 | [Kjell Hansen](https://github.com/kejpa) <sub>&#64;kejpa</sub> | **73** | #6 |
+| 5 | [Kjell Hansen](https://github.com/kejpa) <sub>&#64;kejpa</sub> | **74** | #6 |
 | 6 | [Kim Halavakoski](https://github.com/khalavak) <sub>&#64;khalavak</sub> | **47** | #15 |
 | 7 | [Fanni Vesanen](https://github.com/fannielf) <sub>&#64;fannielf</sub> | **36** | #8 |
 | 8 | [Sergei Budaev](https://github.com/srbudaev) <sub>&#64;srbudaev</sub> | **11** | #17 |

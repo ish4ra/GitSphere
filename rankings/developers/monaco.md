@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 383</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟢 145</sub></a> |
+| <a href="../monaco.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 383</sub> | <a href="../contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟢 146</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -409,16 +409,16 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/Pierre-Medecin-Monaco"><img src="https://avatars.githubusercontent.com/u/138591860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pierre-Medecin-Monaco"><b>Pierre Medecin</b></a><br><sub>&#64;Pierre-Medecin-Monaco</sub></td>
+<td><a href="https://github.com/Edu0x01"><img src="https://avatars.githubusercontent.com/u/92599201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edu0x01"><b>Eduardo Barbosa</b></a><br><sub>&#64;Edu0x01</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/Edu0x01"><img src="https://avatars.githubusercontent.com/u/92599201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edu0x01"><b>Eduardo Barbosa</b></a><br><sub>&#64;Edu0x01</sub></td>
+<td><a href="https://github.com/Pierre-Medecin-Monaco"><img src="https://avatars.githubusercontent.com/u/138591860?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pierre-Medecin-Monaco"><b>Pierre Medecin</b></a><br><sub>&#64;Pierre-Medecin-Monaco</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>

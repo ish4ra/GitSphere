@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 656</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 658</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -890,8 +890,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Fares Yusuf](https://github.com/Fares-Yusuf) <sub>&#64;Fares-Yusuf</sub> | **4** | 49 | <sub>Manama, Bahrain</sub> |
-| 252 | [Ali Almahoozi](https://github.com/mahoozi97) <sub>&#64;mahoozi97</sub> | **4** | 49 | <sub>Bahrain</sub> |
+| 251 | [Ali Almahoozi](https://github.com/mahoozi97) <sub>&#64;mahoozi97</sub> | **4** | 50 | <sub>Bahrain</sub> |
+| 252 | [Fares Yusuf](https://github.com/Fares-Yusuf) <sub>&#64;Fares-Yusuf</sub> | **4** | 49 | <sub>Manama, Bahrain</sub> |
 | 253 | [Pratik Chatterjee](https://github.com/pratikchatterjee88) <sub>&#64;pratikchatterjee88</sub> | **4** | 48 | <sub>Manama, Bahrain</sub> |
 | 254 | [𝐌𝐢𝐪𝐝𝐚𝐝!](https://github.com/thedelusions) <sub>&#64;thedelusions</sub> | **4** | 41 | <sub>Bahrain</sub> |
 | 255 | [Sayed Ahmed Jaafar](https://github.com/sahmedjaffer) <sub>&#64;sahmedjaffer</sub> | **4** | 39 | <sub>Bahrain</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 585</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -733,11 +733,11 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Buyandalai](https://github.com/buya13) <sub>&#64;buya13</sub> | **20** | 0 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 102 | [digz6666](https://github.com/digz6666) <sub>&#64;digz6666</sub> | **19** | 28 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 103 | [Bilguundul Bayarsaikhan](https://github.com/billduluu) <sub>&#64;billduluu</sub> | **19** | 24 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 104 | [Altanbagana](https://github.com/altanbgn) <sub>&#64;altanbgn</sub> | **19** | 17 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 105 | [MJ](https://github.com/nyamkamunhjin) <sub>&#64;nyamkamunhjin</sub> | **18** | 61 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 106 | [Belegdemberel Enkhbat](https://github.com/Belegee-Enkhbat) <sub>&#64;Belegee-Enkhbat</sub> | **18** | 53 | <sub>Mongolia</sub> |
+| 102 | [Belegdemberel Enkhbat](https://github.com/Belegee-Enkhbat) <sub>&#64;Belegee-Enkhbat</sub> | **19** | 53 | <sub>Mongolia</sub> |
+| 103 | [digz6666](https://github.com/digz6666) <sub>&#64;digz6666</sub> | **19** | 28 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 104 | [Bilguundul Bayarsaikhan](https://github.com/billduluu) <sub>&#64;billduluu</sub> | **19** | 24 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 105 | [Altanbagana](https://github.com/altanbgn) <sub>&#64;altanbgn</sub> | **19** | 17 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 106 | [MJ](https://github.com/nyamkamunhjin) <sub>&#64;nyamkamunhjin</sub> | **18** | 61 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 107 | [Baku](https://github.com/bakumn) <sub>&#64;bakumn</sub> | **18** | 30 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 108 | [LKhagvadorj {Dorjo}](https://github.com/dorjko) <sub>&#64;dorjko</sub> | **18** | 7 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 109 | [Tushigee](https://github.com/Tush1gee) <sub>&#64;Tush1gee</sub> | **18** | 1 | <sub>Ulaanbaatar</sub> |

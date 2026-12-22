@@ -260,18 +260,18 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/Abel-sangare"><img src="https://avatars.githubusercontent.com/u/184323200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abel-sangare"><b>Abel-sangare</b></a><br><sub>&#64;Abel-sangare · 1 followers</sub></td>
+<td><a href="https://github.com/Skjnior"><img src="https://avatars.githubusercontent.com/u/62359852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skjnior"><b>Rj&#95;45</b></a><br><sub>&#64;Skjnior · 3 followers</sub></td>
 <td align="right"><b>116</b></td>
-<td align="right">114</td>
+<td align="right">105</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/Skjnior"><img src="https://avatars.githubusercontent.com/u/62359852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skjnior"><b>Rj&#95;45</b></a><br><sub>&#64;Skjnior · 3 followers</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">105</td>
+<td><a href="https://github.com/Abel-sangare"><img src="https://avatars.githubusercontent.com/u/184323200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abel-sangare"><b>Abel-sangare</b></a><br><sub>&#64;Abel-sangare · 1 followers</sub></td>
+<td align="right"><b>112</b></td>
+<td align="right">110</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

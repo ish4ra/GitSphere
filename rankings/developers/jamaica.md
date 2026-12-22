@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 504</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 505</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/b3h1ndy0u"><img src="https://avatars.githubusercontent.com/u/111340893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b3h1ndy0u"><b>BehindYou™</b></a><br><sub>&#64;b3h1ndy0u</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">48</td>
-<td><sub>Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/paradoxxjm"><img src="https://avatars.githubusercontent.com/u/406181?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paradoxxjm"><b>Matthew McNaughton</b></a><br><sub>&#64;paradoxxjm</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">9</td>
 <td><sub>Kingston, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/b3h1ndy0u"><img src="https://avatars.githubusercontent.com/u/111340893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b3h1ndy0u"><b>BehindYou™</b></a><br><sub>&#64;b3h1ndy0u</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">49</td>
+<td><sub>Jamaica</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>

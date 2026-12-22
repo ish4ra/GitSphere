@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 717</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 723</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -661,66 +661,66 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/kone-issa"><img src="https://avatars.githubusercontent.com/u/167043658?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kone-issa"><b>Kone Issa</b></a><br><sub>&#64;kone-issa</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">10</td>
-<td><sub>Abidjan</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/Nevrit"><img src="https://avatars.githubusercontent.com/u/72528877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nevrit"><b>NevGhost</b></a><br><sub>&#64;Nevrit</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td><sub>Ivory Coast</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/elysee15"><img src="https://avatars.githubusercontent.com/u/54010836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elysee15"><b>Elysee Bleu</b></a><br><sub>&#64;elysee15</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">105</td>
 <td><sub>Abidjan</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/alban-okoby"><img src="https://avatars.githubusercontent.com/u/77627170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alban-okoby"><b>CerveauPlus</b></a><br><sub>&#64;alban-okoby</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">101</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/jgaman"><img src="https://avatars.githubusercontent.com/u/43534237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgaman"><b>Jean Luc GAMAN</b></a><br><sub>&#64;jgaman</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">67</td>
 <td><sub>Abidjan</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/elinguiuriel"><img src="https://avatars.githubusercontent.com/u/2127223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elinguiuriel"><b>ELINGUI Pascal Uriel</b></a><br><sub>&#64;elinguiuriel</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">66</td>
 <td><sub>Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/baudoliver7"><img src="https://avatars.githubusercontent.com/u/7813046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baudoliver7"><b>Olivier Baudouin OURA</b></a><br><sub>&#64;baudoliver7</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">81</td>
 <td><sub>Abidjan, Côte d&#39;Ivoire</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/juniorbrindou"><img src="https://avatars.githubusercontent.com/u/35270982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juniorbrindou"><b>Junior Brindou</b></a><br><sub>&#64;juniorbrindou</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">63</td>
 <td><sub>Côte d&#39;Ivoire, Abidjan</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/DevDams"><img src="https://avatars.githubusercontent.com/u/63272306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevDams"><b>Adams Aimé-Désiré</b></a><br><sub>&#64;DevDams</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">36</td>
 <td><sub>Abidjan, Cote D&#39;Ivoire</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/GreyCoderK"><img src="https://avatars.githubusercontent.com/u/46757795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GreyCoderK"><b>museigen</b></a><br><sub>&#64;GreyCoderK</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">33</td>
+<td><sub>Abidjan</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [museigen](https://github.com/GreyCoderK) <sub>&#64;GreyCoderK</sub> | **21** | 33 | <sub>Abidjan</sub> |
-| 102 | [Evilafo Emmanuel](https://github.com/Evilafo) <sub>&#64;Evilafo</sub> | **21** | 23 | <sub>Côte d&#39;Ivoire, Abidjan, Cocody,…</sub> |
+| 101 | [Evilafo Emmanuel](https://github.com/Evilafo) <sub>&#64;Evilafo</sub> | **21** | 23 | <sub>Côte d&#39;Ivoire, Abidjan, Cocody,…</sub> |
+| 102 | [Kone Issa](https://github.com/kone-issa) <sub>&#64;kone-issa</sub> | **21** | 10 | <sub>Abidjan</sub> |
 | 103 | [Eugène YOBOUE](https://github.com/eyoboue) <sub>&#64;eyoboue</sub> | **21** | 5 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 104 | [David Christian Agoua](https://github.com/davidagoua) <sub>&#64;davidagoua</sub> | **20** | 159 | <sub>Abidjan</sub> |
 | 105 | [Elisée K. N&#39;Guessan](https://github.com/eliseekn) <sub>&#64;eliseekn</sub> | **20** | 67 | <sub>Côte d&#39;Ivoire, Abidjan</sub> |
@@ -759,12 +759,12 @@
 | 125 | [YEO Soungalo](https://github.com/SoungaloYeo) <sub>&#64;SoungaloYeo</sub> | **17** | 113 | <sub>Abidjan</sub> |
 | 126 | [N&#39;guettia Atta Jean Anselme](https://github.com/Anse-dev) <sub>&#64;Anse-dev</sub> | **17** | 65 | <sub>Ivory Coast</sub> |
 | 127 | [Tosten Kouya](https://github.com/Tostenn) <sub>&#64;Tostenn</sub> | **17** | 49 | <sub>Abidjan, Ivory Coast</sub> |
-| 128 | [YAO Kossia Bénédicte](https://github.com/Cypher1305) <sub>&#64;Cypher1305</sub> | **17** | 8 | <sub>Abidjan</sub> |
-| 129 | [Juslin](https://github.com/juslin03) <sub>&#64;juslin03</sub> | **16** | 124 | <sub>Abidjan, Ivory Coast</sub> |
-| 130 | [Ehouman Evans](https://github.com/EhoumanEvans) <sub>&#64;EhoumanEvans</sub> | **16** | 85 | <sub>Abidjan, Yamoussoukro, CI</sub> |
-| 131 | [porquet jean](https://github.com/JFancis) <sub>&#64;JFancis</sub> | **16** | 85 | <sub>Côte D&#39;ivoire</sub> |
-| 132 | [Gosse Yannick Cyriaque GBAKA](https://github.com/YannickGbaka) <sub>&#64;YannickGbaka</sub> | **16** | 78 | <sub>Abidjan</sub> |
-| 133 | [Nanok](https://github.com/Nanoky) <sub>&#64;Nanoky</sub> | **16** | 40 | <sub>Côte d&#39;Ivoire</sub> |
+| 128 | [Nanok](https://github.com/Nanoky) <sub>&#64;Nanoky</sub> | **17** | 40 | <sub>Côte d&#39;Ivoire</sub> |
+| 129 | [YAO Kossia Bénédicte](https://github.com/Cypher1305) <sub>&#64;Cypher1305</sub> | **17** | 8 | <sub>Abidjan</sub> |
+| 130 | [Juslin](https://github.com/juslin03) <sub>&#64;juslin03</sub> | **16** | 124 | <sub>Abidjan, Ivory Coast</sub> |
+| 131 | [Ehouman Evans](https://github.com/EhoumanEvans) <sub>&#64;EhoumanEvans</sub> | **16** | 85 | <sub>Abidjan, Yamoussoukro, CI</sub> |
+| 132 | [porquet jean](https://github.com/JFancis) <sub>&#64;JFancis</sub> | **16** | 85 | <sub>Côte D&#39;ivoire</sub> |
+| 133 | [Gosse Yannick Cyriaque GBAKA](https://github.com/YannickGbaka) <sub>&#64;YannickGbaka</sub> | **16** | 78 | <sub>Abidjan</sub> |
 | 134 | [Symplice Boni](https://github.com/Sympol) <sub>&#64;Sympol</sub> | **16** | 33 | <sub>Abidjan / Cote d&#39;ivoire</sub> |
 | 135 | [emmadal](https://github.com/emmadal) <sub>&#64;emmadal</sub> | **16** | 28 | <sub>Abidjan , Cote d&#39;ivoire</sub> |
 | 136 | [Othniel Gnimassou](https://github.com/cheznousdevgroup) <sub>&#64;cheznousdevgroup</sub> | **16** | 24 | <sub>côte d&#39;ivoire</sub> |

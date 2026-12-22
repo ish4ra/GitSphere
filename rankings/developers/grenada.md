@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 491</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 495</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/luisbalru"><img src="https://avatars.githubusercontent.com/u/17763297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisbalru"><b>Luis Balderas Ruiz</b></a><br><sub>&#64;luisbalru</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
@@ -276,17 +276,17 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/GuilleFerres"><img src="https://avatars.githubusercontent.com/u/76900122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuilleFerres"><b>Guillermo Ferres</b></a><br><sub>&#64;GuilleFerres</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">60</td>
-<td><sub>Granada</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/Pabluwu707"><img src="https://avatars.githubusercontent.com/u/37310505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pabluwu707"><b>Pablo Vallejo</b></a><br><sub>&#64;Pabluwu707</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">24</td>
 <td><sub>UGR, Granada</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><a href="https://github.com/GuilleFerres"><img src="https://avatars.githubusercontent.com/u/76900122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GuilleFerres"><b>Guillermo Ferres</b></a><br><sub>&#64;GuilleFerres</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">60</td>
+<td><sub>Granada</sub></td>
 </tr>
 <tr>
 <td align="right">39</td>

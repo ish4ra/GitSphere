@@ -1017,7 +1017,7 @@
 | 375 | [Aidan Baldeosingh](https://github.com/AidanBaldeo) <sub>&#64;AidanBaldeo</sub> | **0** | 15 | <sub>Trinidad and Tobago</sub> |
 | 376 | [Justin Baldeosingh](https://github.com/Boldoosang) <sub>&#64;Boldoosang</sub> | **0** | 15 | <sub>Trinidad and Tobago</sub> |
 | 377 | [Nailah Lewis](https://github.com/Lewis3ai) <sub>&#64;Lewis3ai</sub> | **0** | 15 | <sub>Trinidad and Tobago</sub> |
-| 378 | [TrinTech](https://github.com/trintechdigitaldefense) <sub>&#64;trintechdigitaldefense</sub> | **0** | 14 | <sub>Trinidad and Tobago 🇹🇹</sub> |
+| 378 | [TrinTech](https://github.com/trintechdigitaldefense) <sub>&#64;trintechdigitaldefense</sub> | **0** | 15 | <sub>Trinidad and Tobago 🇹🇹</sub> |
 | 379 | [Mark Mooradan](https://github.com/Mark-Mooradan) <sub>&#64;Mark-Mooradan</sub> | **0** | 13 | <sub>Trinidad &amp; Tobago</sub> |
 | 380 | [Noveck J. Gowandan](https://github.com/noveck) <sub>&#64;noveck</sub> | **0** | 13 | <sub>Trinidad and Tobago</sub> |
 | 381 | [BilcomTT](https://github.com/BilcomTT) <sub>&#64;BilcomTT</sub> | **0** | 12 | <sub>Trinidad and Tobago</sub> |

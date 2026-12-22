@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/sutherlandnele"><img src="https://avatars.githubusercontent.com/u/51810575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sutherlandnele"><b>Sutherland Nele</b></a><br><sub>&#64;sutherlandnele</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">18</td>
+<td align="right"><b>18</b></td>
+<td align="right">19</td>
 <td><sub>Port Moresby</sub></td>
 </tr>
 <tr>
@@ -780,10 +780,10 @@
 | 146 | [Lester Martin](https://github.com/lesmart13) <sub>&#64;lesmart13</sub> | **1** | 12 | <sub>Papua New Guinea</sub> |
 | 147 | [&#64;snakecharmer](https://github.com/urukabrian) <sub>&#64;urukabrian</sub> | **1** | 12 | <sub>Port Moresby - Papua New Guinea</sub> |
 | 148 | [JAYSON NORRISH](https://github.com/norrishjayson3-arch) <sub>&#64;norrishjayson3-arch</sub> | **1** | 11 | <sub>Papua New Guinea , West Sepik p…</sub> |
-| 149 | [Darren Michael KIla](https://github.com/darrenpp) <sub>&#64;darrenpp</sub> | **1** | 10 | <sub>Port Moresby</sub> |
-| 150 | [ZINC](https://github.com/zincMeta) <sub>&#64;zincMeta</sub> | **1** | 10 | <sub>Port Moresby (NCD)</sub> |
-| 151 | [Samuel Wini Kila](https://github.com/akay47d1u82c162) <sub>&#64;akay47d1u82c162</sub> | **1** | 9 | <sub>Papua New Guinea, Port Moresby</sub> |
-| 152 | [Austin Polin](https://github.com/austinpolin) <sub>&#64;austinpolin</sub> | **1** | 9 | <sub>Alotau, 211</sub> |
+| 149 | [ZINC](https://github.com/zincMeta) <sub>&#64;zincMeta</sub> | **1** | 10 | <sub>Port Moresby (NCD)</sub> |
+| 150 | [Samuel Wini Kila](https://github.com/akay47d1u82c162) <sub>&#64;akay47d1u82c162</sub> | **1** | 9 | <sub>Papua New Guinea, Port Moresby</sub> |
+| 151 | [Austin Polin](https://github.com/austinpolin) <sub>&#64;austinpolin</sub> | **1** | 9 | <sub>Alotau, 211</sub> |
+| 152 | [Darren Michael KIla](https://github.com/darrenpp) <sub>&#64;darrenpp</sub> | **1** | 9 | <sub>Port Moresby</sub> |
 | 153 | [Kaiva Kweb](https://github.com/jackzii0224) <sub>&#64;jackzii0224</sub> | **1** | 9 | <sub>Waigani, Port Moresby</sub> |
 | 154 | [Solomon Taravaru](https://github.com/STaravaru) <sub>&#64;STaravaru</sub> | **1** | 9 | <sub>Port Moresby</sub> |
 | 155 | [Henry Gordon](https://github.com/Hgordon17) <sub>&#64;Hgordon17</sub> | **1** | 8 | <sub>Papua New Guinea</sub> |
@@ -1429,7 +1429,7 @@
 | Popondetta | 4 | ▏ | #413 <a href="https://github.com/itnorthernpha">&#64;itnorthernpha</a> |
 | Kokopo | 4 | ▏ | #508 <a href="https://github.com/ehiogai">&#64;ehiogai</a> |
 | Mt Hagen | 3 | ▏ | #45 <a href="https://github.com/mrwicktheprogrammer">&#64;mrwicktheprogrammer</a> |
-| Alotau | 3 | ▏ | #152 <a href="https://github.com/austinpolin">&#64;austinpolin</a> |
+| Alotau | 3 | ▏ | #151 <a href="https://github.com/austinpolin">&#64;austinpolin</a> |
 | Waigani | 3 | ▏ | #153 <a href="https://github.com/jackzii0224">&#64;jackzii0224</a> |
 | PNG | 3 | ▏ | #156 <a href="https://github.com/2021diru">&#64;2021diru</a> |
 | Vanimo | 3 | ▏ | #445 <a href="https://github.com/Detltaforce">&#64;Detltaforce</a> |

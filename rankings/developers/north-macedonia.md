@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 606</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 610</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -591,44 +591,44 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/emir01"><img src="https://avatars.githubusercontent.com/u/1457756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emir01"><b>Emir Osmanoski</b></a><br><sub>&#64;emir01</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">60</td>
-<td><sub>Skopje, Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/LordDeatHunter"><img src="https://avatars.githubusercontent.com/u/26803198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LordDeatHunter"><b>DH</b></a><br><sub>&#64;LordDeatHunter</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">55</td>
 <td><sub>Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/drangovski"><img src="https://avatars.githubusercontent.com/u/13369413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drangovski"><b>Bojan Drango</b></a><br><sub>&#64;drangovski</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">21</td>
 <td><sub>Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/azureskylines"><img src="https://avatars.githubusercontent.com/u/151020621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azureskylines"><b>azureskylines</b></a><br><sub>&#64;azureskylines</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">14</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/KikoTheFinker"><img src="https://avatars.githubusercontent.com/u/139155973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KikoTheFinker"><b>Kristijan Stojanovski</b></a><br><sub>&#64;KikoTheFinker</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">11</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/stormwin"><img src="https://avatars.githubusercontent.com/u/1946036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stormwin"><b>Vlado Velichkovski</b></a><br><sub>&#64;stormwin</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">11</td>
+<td><sub>Skopje, Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/emir01"><img src="https://avatars.githubusercontent.com/u/1457756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emir01"><b>Emir Osmanoski</b></a><br><sub>&#64;emir01</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">60</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>

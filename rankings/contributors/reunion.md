@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/florianm974"><img src="https://avatars.githubusercontent.com/u/123546328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florianm974"><b>Florian Marianne</b></a><br><sub>&#64;florianm974 · 0 followers</sub></td>
-<td align="right"><b>494</b></td>
-<td align="right">489</td>
+<td align="right"><b>506</b></td>
+<td align="right">501</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -737,7 +737,7 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/hugobaret"><img src="https://avatars.githubusercontent.com/u/72015973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugobaret"><b>Hugo BARET</b></a><br><sub>&#64;hugobaret · 4 followers</sub></td>
+<td><a href="https://github.com/hugobaret"><img src="https://avatars.githubusercontent.com/u/72015973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hugobaret"><b>Hugo BARET</b></a><br><sub>&#64;hugobaret · 5 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">26</td>
 <td align="right">0</td>

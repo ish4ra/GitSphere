@@ -5,7 +5,7 @@
 "country": {"code":"AL","name":"Albania","slug":"albania"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":26,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":37,"terms":141,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":26,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":104,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":40,"terms":141,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOHaGpfg","name":"ytdlnis","nameWithOwner":"deniscerri/ytdlnis","url":"https://github.com/deniscerri/ytdlnis","description":"Full-featured audio/video downloader for Android using yt-dlp","stars":11714,"forks":583,"primaryLanguage":"Kotlin","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-05-27T20:46:51Z","pushedAt":"2026-12-21T20:12:23Z","archived":false,"owner":{"login":"deniscerri","name":"Denis Çerri","type":"User","url":"https://github.com/deniscerri","location":"Albania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDOVbaVRw","name":"reanimate","nameWithOwner":"NiazMorshed2007/reanimate","url":"https://github.com/NiazMorshed2007/reanimate","description":"A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.","stars":4192,"forks":429,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2026-10-29T06:20:59Z","pushedAt":"2026-10-31T12:49:35Z","archived":false,"owner":{"login":"NiazMorshed2007","name":"Niaz Morshed","type":"User","url":"https://github.com/NiazMorshed2007","location":"Planet","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyMDAyODkzNTI=","name":"device_xiaomi_markw_twrp","nameWithOwner":"redispade/device_xiaomi_markw_twrp","url":"https://github.com/redispade/device_xiaomi_markw_twrp","description":"Treble twrp for xiaomi redmi 4 prime (markw)","stars":26,"forks":8,"primaryLanguage":"Makefile","license":null,"createdAt":"2019-08-02T19:44:54Z","pushedAt":"2021-01-01T23:55:48Z","archived":true,"owner":{"login":"redispade","name":"Redis","type":"User","url":"https://github.com/redispade","location":"Tirana, Albania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMDE1MTkzMDQ=","name":"VisualStudio-Output-Filter-Extension","nameWithOwner":"nertilpoci/VisualStudio-Output-Filter-Extension","url":"https://github.com/nertilpoci/VisualStudio-Output-Filter-Extension","description":"Provide new output windows which can be filtered by tags so you can debug on section of code at a time","stars":26,"forks":7,"primaryLanguage":"C#","license":{"spdxId":"MIT"},"createdAt":"2017-08-26T23:41:42Z","pushedAt":"2022-12-08T01:21:53Z","archived":false,"owner":{"login":"nertilpoci","name":"Nertil Poci","type":"User","url":"https://github.com/nertilpoci","location":"Albania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "026a6453329617db",
-"updatedAt": "2026-12-22T14:11:45.306Z",
+"contentHash": "9a99f1c0e2e2281a",
+"updatedAt": "2026-12-22T14:51:48.488Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-22T14:11:45.306Z"
+"generatedAt": "2026-12-22T14:51:48.488Z"
 }

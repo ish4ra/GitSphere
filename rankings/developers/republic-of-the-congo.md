@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 525</sub></a> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 527</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/herilion"><img src="https://avatars.githubusercontent.com/u/98969695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/herilion"><b>Heritier Lionge</b></a><br><sub>&#64;herilion</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">45</td>
 <td><sub>Goma, Congo</sub></td>
 </tr>
@@ -737,7 +737,7 @@
 | 103 | [Farel Ellely](https://github.com/godfather68) <sub>&#64;godfather68</sub> | **7** | 5 | <sub>Pointe-Noire, Congo</sub> |
 | 104 | [Dassin Rock Mouelet](https://github.com/mr-cozay) <sub>&#64;mr-cozay</sub> | **7** | 1 | <sub>Brazzaville, CG</sub> |
 | 105 | [KAPAY YONGOLOLO](https://github.com/yongololo) <sub>&#64;yongololo</sub> | **6** | 69 | <sub>12 Street city green Kinshasa d…</sub> |
-| 106 | [Djochrist K](https://github.com/Djochrist) <sub>&#64;Djochrist</sub> | **6** | 47 | <sub>Democratic Republic of Congo</sub> |
+| 106 | [Djochrist K](https://github.com/Djochrist) <sub>&#64;Djochrist</sub> | **6** | 46 | <sub>Democratic Republic of Congo</sub> |
 | 107 | [djo Kangoma](https://github.com/djokangoma) <sub>&#64;djokangoma</sub> | **6** | 31 | <sub>kinshasa (Democratic Republic o…</sub> |
 | 108 | [Valmy Roi Kenfack](https://github.com/royken) <sub>&#64;royken</sub> | **6** | 29 | <sub>Kinshasa, D.R. Congo</sub> |
 | 109 | [bienfait shomari](https://github.com/bienfaitshm) <sub>&#64;bienfaitshm</sub> | **6** | 27 | <sub>lubumbashi/ Republic democratiq…</sub> |

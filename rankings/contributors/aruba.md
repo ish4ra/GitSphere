@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../aruba.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 157</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 50</sub> |
+| <a href="../aruba.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 157</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 49</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>49</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AW.json">JSON</a>
 
 </div>
 
@@ -62,19 +62,19 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/alejandraco0109"><img src="https://avatars.githubusercontent.com/u/234026545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandraco0109"><b>alejandraco0109</b></a><br><sub>&#64;alejandraco0109 · 1 followers</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">62</td>
-<td align="right">0</td>
+<td><a href="https://github.com/AquaPEaches"><img src="https://avatars.githubusercontent.com/u/85019357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AquaPEaches"><b>Aqua</b></a><br><sub>&#64;AquaPEaches · 0 followers</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">61</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/AquaPEaches"><img src="https://avatars.githubusercontent.com/u/85019357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AquaPEaches"><b>Aqua</b></a><br><sub>&#64;AquaPEaches · 0 followers</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">63</td>
-<td align="right">1</td>
+<td><a href="https://github.com/alejandraco0109"><img src="https://avatars.githubusercontent.com/u/234026545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejandraco0109"><b>alejandraco0109</b></a><br><sub>&#64;alejandraco0109 · 1 followers</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">57</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/GeraldR12"><img src="https://avatars.githubusercontent.com/u/62218042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeraldR12"><b>Nathan R</b></a><br><sub>&#64;GeraldR12 · 1 followers</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">45</td>
+<td align="right"><b>57</b></td>
+<td align="right">44</td>
 <td align="right">3</td>
 <td align="right">1</td>
 <td align="right">5</td>
@@ -465,15 +465,6 @@
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/shivas-gold-gems"><img src="https://avatars.githubusercontent.com/u/250078925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shivas-gold-gems"><b>Shiva&#39;s Gold and Gems</b></a><br><sub>&#64;shivas-gold-gems · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
 </tbody>
 </table>
 
@@ -491,7 +482,7 @@
 | 5 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **3** | #8 |
 | 6 | [Brewyn Frederick Espinal Mercado](https://github.com/XBrewyn) <sub>&#64;XBrewyn</sub> | **2** | #16 |
 | 7 | [Alan A.](https://github.com/aarends) <sub>&#64;aarends</sub> | **2** | #36 |
-| 8 | [Aqua](https://github.com/AquaPEaches) <sub>&#64;AquaPEaches</sub> | **1** | #6 |
+| 8 | [Aqua](https://github.com/AquaPEaches) <sub>&#64;AquaPEaches</sub> | **1** | #5 |
 | 9 | [ahwanulm](https://github.com/ahwanulm) <sub>&#64;ahwanulm</sub> | **1** | #7 |
 | 10 | [Derwin Tromp](https://github.com/Vortex93) <sub>&#64;Vortex93</sub> | **1** | #10 |
 
