@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 826</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/zsmb13"><img src="https://avatars.githubusercontent.com/u/12054216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zsmb13"><b>Márton Braun</b></a><br><sub>&#64;zsmb13</sub></td>
-<td align="right"><b>1,032</b></td>
+<td align="right"><b>1,031</b></td>
 <td align="right">205</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Csaba79-coder"><img src="https://avatars.githubusercontent.com/u/77699103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Csaba79-coder"><b>Csaba Vadász MSc</b></a><br><sub>&#64;Csaba79-coder</sub></td>
-<td align="right"><b>784</b></td>
+<td align="right"><b>783</b></td>
 <td align="right">437</td>
 <td><sub>Budakalasz, Hungary</sub></td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/pham-tuan-binh"><img src="https://avatars.githubusercontent.com/u/60741317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pham-tuan-binh"><b>Binh Pham</b></a><br><sub>&#64;pham-tuan-binh</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">95</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,256 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,257 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

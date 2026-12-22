@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../christmas-island.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/christmas-island.md">👥<br><sub>Developers</sub><br><sub>🟢 67</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 17</sub> |
+| <a href="../christmas-island.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/christmas-island.md">👥<br><sub>Developers</sub><br><sub>🟢 68</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 18</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>17</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CX.json">JSON</a>
 
 </div>
 
@@ -177,6 +177,15 @@
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/Jehoschua"><img src="https://avatars.githubusercontent.com/u/366561938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jehoschua"><b>Jehoschua</b></a><br><sub>&#64;Jehoschua · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
 </tbody>
 </table>
 
@@ -223,7 +232,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 67 of 67 discovered developers (0 awaiting measurement).
+- **Measured:** 68 of 68 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 12 Dec 2026.

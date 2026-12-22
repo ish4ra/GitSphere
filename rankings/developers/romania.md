@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 778</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/RomulusMirauta"><img src="https://avatars.githubusercontent.com/u/181910713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomulusMirauta"><b>Romulus Mirăuță</b></a><br><sub>&#64;RomulusMirauta</sub></td>
-<td align="right"><b>1,214</b></td>
+<td align="right"><b>1,212</b></td>
 <td align="right">58</td>
 <td><sub>Iasi, Romania</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/alin23"><img src="https://avatars.githubusercontent.com/u/3819725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alin23"><b>Alin Panaitiu</b></a><br><sub>&#64;alin23</sub></td>
-<td align="right"><b>767</b></td>
+<td align="right"><b>768</b></td>
 <td align="right">184</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -1004,14 +1004,14 @@
 | 362 | [Adrian Oprea](https://github.com/oprearocks) <sub>&#64;oprearocks</sub> | **64** | 102 | <sub>Romania</sub> |
 | 363 | [Vladimir Oltean](https://github.com/vladimiroltean) <sub>&#64;vladimiroltean</sub> | **64** | 51 | <sub>Bucharest, Romania</sub> |
 | 364 | [Mihai Ciuraru](https://github.com/mihaifm) <sub>&#64;mihaifm</sub> | **64** | 26 | <sub>Bucharest, Romania</sub> |
-| 365 | [Nicolaie Constantinescu](https://github.com/kosson) <sub>&#64;kosson</sub> | **64** | 0 | <sub>Bucharest</sub> |
-| 366 | [Alex Mang](https://github.com/iamalexmang) <sub>&#64;iamalexmang</sub> | **63** | 101 | <sub>Romania</sub> |
-| 367 | [Alexandru Oancea](https://github.com/aoancea) <sub>&#64;aoancea</sub> | **63** | 87 | <sub>Oradea, Romania</sub> |
-| 368 | [Veronica Mihai](https://github.com/VeronicaM) <sub>&#64;VeronicaM</sub> | **63** | 74 | <sub>Bucharest, Romania</sub> |
-| 369 | [Péter Pandula](https://github.com/pandulapeter) <sub>&#64;pandulapeter</sub> | **63** | 18 | <sub>Cluj-Napoca</sub> |
-| 370 | [harisec](https://github.com/harisec) <sub>&#64;harisec</sub> | **63** | 12 | <sub>Romania</sub> |
-| 371 | [Ecaterina Moraru (Valica)](https://github.com/evalica) <sub>&#64;evalica</sub> | **63** | 7 | <sub>Iasi, Romania</sub> |
-| 372 | [Ioan Popovici](https://github.com/Ioan-Popovici) <sub>&#64;Ioan-Popovici</sub> | **63** | 0 | <sub>Sibiu, Romania</sub> |
+| 365 | [Alex Mang](https://github.com/iamalexmang) <sub>&#64;iamalexmang</sub> | **63** | 101 | <sub>Romania</sub> |
+| 366 | [Alexandru Oancea](https://github.com/aoancea) <sub>&#64;aoancea</sub> | **63** | 87 | <sub>Oradea, Romania</sub> |
+| 367 | [Veronica Mihai](https://github.com/VeronicaM) <sub>&#64;VeronicaM</sub> | **63** | 74 | <sub>Bucharest, Romania</sub> |
+| 368 | [Péter Pandula](https://github.com/pandulapeter) <sub>&#64;pandulapeter</sub> | **63** | 18 | <sub>Cluj-Napoca</sub> |
+| 369 | [harisec](https://github.com/harisec) <sub>&#64;harisec</sub> | **63** | 12 | <sub>Romania</sub> |
+| 370 | [Ecaterina Moraru (Valica)](https://github.com/evalica) <sub>&#64;evalica</sub> | **63** | 7 | <sub>Iasi, Romania</sub> |
+| 371 | [Ioan Popovici](https://github.com/Ioan-Popovici) <sub>&#64;Ioan-Popovici</sub> | **63** | 0 | <sub>Sibiu, Romania</sub> |
+| 372 | [Nicolaie Constantinescu](https://github.com/kosson) <sub>&#64;kosson</sub> | **63** | 0 | <sub>Bucharest</sub> |
 | 373 | [Lucian Radu Teodorescu](https://github.com/lucteo) <sub>&#64;lucteo</sub> | **63** | 0 | <sub>Cluj-Napoca</sub> |
 | 374 | [Petru Isfan](https://github.com/petruisfan) <sub>&#64;petruisfan</sub> | **63** | 0 | <sub>Timisoara, RO</sub> |
 | 375 | [Razvan Dimescu](https://github.com/razvandimescu) <sub>&#64;razvandimescu</sub> | **62** | 29 | <sub>Craiova, Romania</sub> |

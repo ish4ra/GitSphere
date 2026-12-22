@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 742</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Calculator"><b>SimpleMobileTools/Simple-Calculator</b></a><br><sub>A calculator for quick simple calculations with a nice user interface and no ads</sub></td>
 <td align="right"><b>593</b></td>
-<td align="right">408</td>
+<td align="right">407</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/mrshu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrshu/github-statuses"><b>mrshu/github-statuses</b></a><br><sub>The &quot;Missing GitHub Status Page&quot; -- a Flat Data attempt at historically documenting GitHub statuses</sub></td>
-<td align="right"><b>583</b></td>
+<td align="right"><b>584</b></td>
 <td align="right">28</td>
 <td>JavaScript</td>
 </tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/oliver-kriska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliver-kriska/claude-elixir-phoenix"><b>oliver-kriska/claude-elixir-phoenix</b></a><br><sub>Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integrat…</sub></td>
 <td align="right"><b>581</b></td>
-<td align="right">46</td>
+<td align="right">47</td>
 <td>Python</td>
 </tr>
 <tr>

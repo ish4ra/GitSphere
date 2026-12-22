@@ -593,15 +593,6 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/xXehub"><img src="https://avatars.githubusercontent.com/u/102500941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xXehub"><b>moonalisa1337</b></a><br><sub>&#64;xXehub · 9 followers</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">101</td>
-<td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/Hantu-Raya-afk"><img src="https://avatars.githubusercontent.com/u/267598339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hantu-Raya-afk"><b>Hantu Raya</b></a><br><sub>&#64;Hantu-Raya-afk · 0 followers</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">107</td>
@@ -610,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Enxyphered"><img src="https://avatars.githubusercontent.com/u/13829948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Enxyphered"><b>Ahmed Shaamil</b></a><br><sub>&#64;Enxyphered · 1 followers</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">102</td>
@@ -619,10 +610,19 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/Shaafee"><img src="https://avatars.githubusercontent.com/u/24899217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shaafee"><b>Shaafee</b></a><br><sub>&#64;Shaafee · 1 followers</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">102</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/kudadonbe"><img src="https://avatars.githubusercontent.com/u/17071222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kudadonbe"><b>Hussain Shareef</b></a><br><sub>&#64;kudadonbe · 11 followers</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">97</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -674,19 +674,19 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/yaantow"><img src="https://avatars.githubusercontent.com/u/19937602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaantow"><b>Abdulla yamin</b></a><br><sub>&#64;yaantow · 6 followers</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">82</td>
-<td align="right">1</td>
-<td align="right">2</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/KillCode2301"><img src="https://avatars.githubusercontent.com/u/71560490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KillCode2301"><b>Thalhath</b></a><br><sub>&#64;KillCode2301 · 2 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">76</td>
 <td align="right">13</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/xXehub"><img src="https://avatars.githubusercontent.com/u/102500941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xXehub"><b>moonalisa1337</b></a><br><sub>&#64;xXehub · 9 followers</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">86</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -710,15 +710,6 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/kudadonbe"><img src="https://avatars.githubusercontent.com/u/17071222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kudadonbe"><b>Hussain Shareef</b></a><br><sub>&#64;kudadonbe · 11 followers</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">82</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/mazin6341"><img src="https://avatars.githubusercontent.com/u/37661892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mazin6341"><b>Maazin Faisal</b></a><br><sub>&#64;mazin6341 · 2 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">87</td>
@@ -727,12 +718,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/musaid"><img src="https://avatars.githubusercontent.com/u/637461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/musaid"><b>musaid</b></a><br><sub>&#64;musaid · 32 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">79</td>
 <td align="right">8</td>
 <td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/yaantow"><img src="https://avatars.githubusercontent.com/u/19937602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yaantow"><b>Abdulla yamin</b></a><br><sub>&#64;yaantow · 6 followers</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">75</td>
+<td align="right">1</td>
+<td align="right">2</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1249,7 +1249,7 @@
 | 7 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **3** | #6 |
 | 8 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **3** | #24 |
 | 9 | [Mohamed Ashraaf Ibrahim](https://github.com/hadithmv) <sub>&#64;hadithmv</sub> | **2** | #5 |
-| 10 | [Abdulla yamin](https://github.com/yaantow) <sub>&#64;yaantow</sub> | **2** | #73 |
+| 10 | [Abdulla yamin](https://github.com/yaantow) <sub>&#64;yaantow</sub> | **2** | #79 |
 
 </details>
 

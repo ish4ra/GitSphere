@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/Cartus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cartus/Automated-Fact-Checking-Resources"><b>Cartus/Automated-Fact-Checking-Resources</b></a><br><sub>Links to conference/journal publications in automated fact-checking (resources for the TACL22/EMNLP23 paper).</sub></td>
 <td align="right"><b>578</b></td>
-<td align="right">62</td>
+<td align="right">63</td>
 <td>—</td>
 </tr>
 <tr>

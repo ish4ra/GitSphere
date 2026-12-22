@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 815</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skorokithakis"><b>Stavros Korokithakis</b></a><br><sub>&#64;skorokithakis</sub></td>
 <td align="right"><b>950</b></td>
-<td align="right">298</td>
+<td align="right">301</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
 <tr>

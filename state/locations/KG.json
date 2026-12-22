@@ -6,9 +6,9 @@
 "terms": {"count":89,"fingerprint":"89:d0dbd442"},
 "termIndex": 19,
 "specIndex": 0,
-"active": {"term":"Bishkek","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-10T10:43:35Z","2026-12-18T21:27:08Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-10T10:43:34Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T21:27:08.657Z","stats":{"splits":28,"leaves":27,"pages":61}},
+"active": {"term":"Bishkek","kind":"users","queue":[{"metric":[0,0],"created":["2022-02-28T04:05:22Z","2026-12-18T21:27:08Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":["2017-05-10T10:43:35Z","2022-02-28T04:05:21Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-10T10:43:34Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T21:27:08.657Z","stats":{"splits":29,"leaves":27,"pages":66}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":246,"pages":189,"accounts":5322},
+"stats": {"requests":252,"pages":194,"accounts":5572},
 "updatedAt": "2026-12-18T21:27:08.657Z"
 }

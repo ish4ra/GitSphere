@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 745</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -521,87 +521,87 @@
 </tr>
 <tr>
 <td align="right">72</td>
+<td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/rewl"><b>openlibrecommunity/rewl</b></a><br><sub>rewl - research whitelist</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">3</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">73</td>
 <td><img src="https://github.com/ahmadjoya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmadjoya/generate-password-lite"><b>ahmadjoya/generate-password-lite</b></a><br><sub>generate-password-lite is usable for every javascript and typescript based project like react, vue, node, etc. it used…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/habibmhamadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/habibmhamadi/tailwind-admin"><b>habibmhamadi/tailwind-admin</b></a><br><sub>A simple tailwind css admin template.</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">2</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/React-Django-Student"><b>Nasratullah-Shafiq/React-Django-Student</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/e-comerce"><b>Nasratullah-Shafiq/e-comerce</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Flight-MS"><b>Nasratullah-Shafiq/Flight-MS</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Laravel-Flight-MS"><b>Nasratullah-Shafiq/Laravel-Flight-MS</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/test"><b>Nasratullah-Shafiq/test</b></a></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/fullstack-app"><b>Nasratullah-Shafiq/fullstack-app</b></a></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/MERN-Stack"><b>Nasratullah-Shafiq/MERN-Stack</b></a><br><sub>MERN Stack Using Mango DB Express.js, React.js and Node.js Full-stack app API Implementation</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/University"><b>Nasratullah-Shafiq/University</b></a></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/University_MIS"><b>Nasratullah-Shafiq/University&#95;MIS</b></a><br><sub>University MIS System in Python Django framework with React.js using API</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/rewl"><b>openlibrecommunity/rewl</b></a><br><sub>rewl - research whitelist</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">3</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -738,7 +738,7 @@
 | PHP | 10 | ██▌ | 547 | #26 <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API">afgprogrammer/PHP-MVC-REST-API</a> |
 | Python | 6 | █▌ | 368 | #28 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
 | Java | 5 | █▎ | 976 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
-| Go | 5 | █▎ | 873 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
+| Go | 5 | █▎ | 875 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
 | TypeScript | 4 | █ | 293 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |
 | CSS | 3 | ▊ | 107 | #69 <a href="https://github.com/sghr-sdqi/NIGHTRIDE">sghr-sdqi/NIGHTRIDE</a> |
 | Rust | 2 | ▌ | 675 | #5 <a href="https://github.com/AryanpurTech/BlueEngine">AryanpurTech/BlueEngine</a> |

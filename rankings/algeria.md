@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 817</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -159,13 +159,13 @@
 <td align="right">20</td>
 <td><img src="https://github.com/01walid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01walid/awesome-arabic"><b>01walid/awesome-arabic</b></a><br><sub>A curated list of awesome projects and dev/design resources for supporting Arabic computational needs.</sub></td>
 <td align="right"><b>566</b></td>
-<td align="right">160</td>
+<td align="right">163</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/stackrender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stackrender/stackrender"><b>stackrender/stackrender</b></a><br><sub>StackRender is the next-gen database schema design and generation tool.</sub></td>
-<td align="right"><b>565</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>

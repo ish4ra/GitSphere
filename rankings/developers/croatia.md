@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 731</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 736</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/PCrnjak"><img src="https://avatars.githubusercontent.com/u/30388414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PCrnjak"><b>Source Robotics</b></a><br><sub>&#64;PCrnjak</sub></td>
-<td align="right"><b>983</b></td>
+<td align="right"><b>984</b></td>
 <td align="right">40</td>
 <td><sub>Croatia, Zagreb</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/josip0920-zz"><img src="https://avatars.githubusercontent.com/u/90056738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josip0920-zz"><b>Josip Neretljak</b></a><br><sub>&#64;josip0920-zz</sub></td>
-<td align="right"><b>815</b></td>
+<td align="right"><b>822</b></td>
 <td align="right">31</td>
 <td><sub>Rijeka, Croatia</sub></td>
 </tr>
@@ -755,7 +755,7 @@
 | 121 | [Ivan Ficko](https://github.com/DynamicsNinja) <sub>&#64;DynamicsNinja</sub> | **78** | 53 | <sub>Zagreb, Croatia</sub> |
 | 122 | [Aljosa Mohorovic](https://github.com/aljosa) <sub>&#64;aljosa</sub> | **77** | 15 | <sub>Zagreb, Croatia</sub> |
 | 123 | [Saša Barišić](https://github.com/sbarisic) <sub>&#64;sbarisic</sub> | **76** | 158 | <sub>Bjelovar, Croatia</sub> |
-| 124 | [Radan Skorić](https://github.com/radanskoric) <sub>&#64;radanskoric</sub> | **75** | 67 | <sub>Zagreb, Croatia</sub> |
+| 124 | [Radan Skorić](https://github.com/radanskoric) <sub>&#64;radanskoric</sub> | **76** | 67 | <sub>Zagreb, Croatia</sub> |
 | 125 | [Daniel Bratulić](https://github.com/danchyy) <sub>&#64;danchyy</sub> | **75** | 22 | <sub>Croatia</sub> |
 | 126 | [Nikola](https://github.com/jurkovic-nikola) <sub>&#64;jurkovic-nikola</sub> | **75** | 11 | <sub>Croatia</sub> |
 | 127 | [Marin Peko](https://github.com/m-peko) <sub>&#64;m-peko</sub> | **74** | 17 | <sub>Croatia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,237 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,246 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

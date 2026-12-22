@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 797</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;117k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;117k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PH.json">JSON</a>
 
 </div>
 
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/alvincrisuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alvincrisuy/clashX"><b>alvincrisuy/clashX</b></a><br><sub>A rule based shadowsocks proxy with GUI for Mac base on clash.</sub></td>
 <td align="right"><b>600</b></td>
-<td align="right">4,676</td>
+<td align="right">4,675</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/accntech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/accntech/shad-ui"><b>accntech/shad-ui</b></a><br><sub>Avalonia-based UI Library inspired by shadcn and Suki UI Library</sub></td>
-<td align="right"><b>592</b></td>
+<td align="right"><b>593</b></td>
 <td align="right">58</td>
 <td>C#</td>
 </tr>
@@ -473,8 +473,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/ndycode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ndycode/codex-multi-auth"><b>ndycode/codex-multi-auth</b></a><br><sub>Codex CLI multi-account OAuth manager with account switching, health checks, runtime rotation, diagnostics, and recover…</sub></td>
-<td align="right"><b>582</b></td>
-<td align="right">76</td>
+<td align="right"><b>584</b></td>
+<td align="right">77</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/mixxorz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixxorz/slippers"><b>mixxorz/slippers</b></a><br><sub>A UI component framework for Django. Built on top of Django Template Language.</sub></td>
 <td align="right"><b>579</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td>Python</td>
 </tr>
 <tr>

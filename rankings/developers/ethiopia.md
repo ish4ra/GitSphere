@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 821</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 828</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/bayisagit"><img src="https://avatars.githubusercontent.com/u/162313260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bayisagit"><b>Bayisa Daba</b></a><br><sub>&#64;bayisagit</sub></td>
-<td align="right"><b>1,117</b></td>
+<td align="right"><b>1,118</b></td>
 <td align="right">50</td>
 <td><sub>Addis Ababa Ethiopia</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Nathanage3"><img src="https://avatars.githubusercontent.com/u/118963179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nathanage3"><b>Nathan Hailu</b></a><br><sub>&#64;Nathanage3</sub></td>
-<td align="right"><b>1,085</b></td>
+<td align="right"><b>1,093</b></td>
 <td align="right">43</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>

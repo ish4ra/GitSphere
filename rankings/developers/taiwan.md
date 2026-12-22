@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 789</sub></a> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 797</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -202,7 +202,7 @@
 <td><a href="https://github.com/cw1997"><img src="https://avatars.githubusercontent.com/u/11588555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cw1997"><b>Chang Wei</b></a><br><sub>&#64;cw1997</sub></td>
 <td align="right"><b>1,237</b></td>
 <td align="right">204</td>
-<td><sub>No. 9, Shida Rd., Da&#39;an Dist., Taipei City 1063…</sub></td>
+<td><sub>No. 129, Sec. 1, Heping E. Rd., Da’an District,…</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/CurtisChou-51"><img src="https://avatars.githubusercontent.com/u/71554373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CurtisChou-51"><b>Curtis</b></a><br><sub>&#64;CurtisChou-51</sub></td>
-<td align="right"><b>1,165</b></td>
+<td align="right"><b>1,164</b></td>
 <td align="right">22</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/maple3142"><img src="https://avatars.githubusercontent.com/u/9370547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maple3142"><b>maple</b></a><br><sub>&#64;maple3142</sub></td>
-<td align="right"><b>1,122</b></td>
+<td align="right"><b>1,121</b></td>
 <td align="right">186</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/r97221004"><img src="https://avatars.githubusercontent.com/u/79312588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r97221004"><b>Matt Chang</b></a><br><sub>&#64;r97221004</sub></td>
-<td align="right"><b>933</b></td>
+<td align="right"><b>935</b></td>
 <td align="right">11</td>
 <td><sub>Taipei, Taichung</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/yenlung"><img src="https://avatars.githubusercontent.com/u/7669784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yenlung"><b>Yen-lung Tsai</b></a><br><sub>&#64;yenlung</sub></td>
-<td align="right"><b>889</b></td>
+<td align="right"><b>890</b></td>
 <td align="right">45</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/ywchiu"><img src="https://avatars.githubusercontent.com/u/2088096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ywchiu"><b>David Chiu</b></a><br><sub>&#64;ywchiu</sub></td>
-<td align="right"><b>705</b></td>
+<td align="right"><b>706</b></td>
 <td align="right">209</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>

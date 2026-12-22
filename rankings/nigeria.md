@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V4"><b>DavidCyrilTech/Anita-V4</b></a><br><sub>Powered by David Cyril Tech</sub></td>
 <td align="right"><b>587</b></td>
-<td align="right">1,798</td>
+<td align="right">1,799</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -277,8 +277,8 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/amirsanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amirsanni/Mini-Inventory-and-Sales-Management-System"><b>amirsanni/Mini-Inventory-and-Sales-Management-System</b></a><br><sub>An Inventory and Sales Management System written in PHP (codeIgniter) with support for MySQL and Sqlite3 databases</sub></td>
-<td align="right"><b>563</b></td>
-<td align="right">278</td>
+<td align="right"><b>562</b></td>
+<td align="right">277</td>
 <td>PHP</td>
 </tr>
 <tr>

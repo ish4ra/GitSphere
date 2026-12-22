@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"partial","cutoffFollowers":0,"candidates":444,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":120,"terms":120,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjk3NjE3NQ==","login":"Shipow","name":"Kevin Granger","url":"https://github.com/Shipow","avatarUrl":"https://avatars.githubusercontent.com/u/976175?s=80&v=4","followers":901,"publicRepos":161,"location":"Paris – SF","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-21"},
+  {"rank":1,"id":"MDQ6VXNlcjk3NjE3NQ==","login":"Shipow","name":"Kevin Granger","url":"https://github.com/Shipow","avatarUrl":"https://avatars.githubusercontent.com/u/976175?s=80&v=4","followers":901,"publicRepos":161,"location":"Paris – SF","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"U_kgDOBcBsyA","login":"tinabyte","name":"Tina Chi","url":"https://github.com/tinabyte","avatarUrl":"https://avatars.githubusercontent.com/u/96496840?s=80&v=4","followers":627,"publicRepos":34,"location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-22"},
   {"rank":3,"id":"U_kgDOBq5ewQ","login":"Andreia797","name":"Andreia Semedo","url":"https://github.com/Andreia797","avatarUrl":"https://avatars.githubusercontent.com/u/112090817?s=80&v=4","followers":453,"publicRepos":53,"location":"Cape Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":4,"id":"MDQ6VXNlcjc4ODYwNjg=","login":"amazingandyyy","name":"Andy Chen","url":"https://github.com/amazingandyyy","avatarUrl":"https://avatars.githubusercontent.com/u/7886068?s=80&v=4","followers":416,"publicRepos":368,"location":"SF, CA","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-22"},
@@ -452,8 +452,8 @@
   {"rank":443,"id":"U_kgDOBomV4A","login":"yamandoualexander","name":null,"url":"https://github.com/yamandoualexander","avatarUrl":"https://avatars.githubusercontent.com/u/109680096?s=80&v=4","followers":0,"publicRepos":0,"location":"Cape Verde","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":444,"id":"U_kgDODLoG2A","login":"YoungTAi1975","name":"Young T-Ai","url":"https://github.com/YoungTAi1975","avatarUrl":"https://avatars.githubusercontent.com/u/213518040?s=80&v=4","followers":0,"publicRepos":0,"location":"Praia - Cabo Verde","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "0689a481b4f105d7",
-"updatedAt": "2026-12-22T07:50:40.035Z",
+"contentHash": "f875a07ebf7bac54",
+"updatedAt": "2026-12-22T08:32:12.509Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T07:50:40.035Z"
+"generatedAt": "2026-12-22T08:32:12.509Z"
 }

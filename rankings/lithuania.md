@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 650</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 655</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,35 +319,35 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/if-not-nil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/if-not-nil/revo"><b>if-not-nil/revo</b></a><br><sub>a dynamic language for the joy of programming</sub></td>
-<td align="right"><b>589</b></td>
+<td align="right"><b>590</b></td>
 <td align="right">26</td>
 <td>Zig</td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/mkobuolys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkobuolys/flutter-design-challenges"><b>mkobuolys/flutter-design-challenges</b></a><br><sub>Flutter Design Challenges</sub></td>
-<td align="right"><b>573</b></td>
-<td align="right">159</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/hlsl2glslfork"><b>aras-p/hlsl2glslfork</b></a><br><sub>HLSL to GLSL language translator based on ATI&#39;s HLSL2GLSL. Used in Unity.</sub></td>
-<td align="right"><b>573</b></td>
+<td align="right"><b>574</b></td>
 <td align="right">140</td>
 <td>C++</td>
 </tr>
 <tr>
+<td align="right">45</td>
+<td><img src="https://github.com/mkobuolys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkobuolys/flutter-design-challenges"><b>mkobuolys/flutter-design-challenges</b></a><br><sub>Flutter Design Challenges</sub></td>
+<td align="right"><b>573</b></td>
+<td align="right">160</td>
+<td>Dart</td>
+</tr>
+<tr>
 <td align="right">46</td>
 <td><img src="https://github.com/olshevski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olshevski/compose-navigation-reimagined"><b>olshevski/compose-navigation-reimagined</b></a><br><sub>🌈 Type-safe navigation library for Jetpack Compose</sub></td>
-<td align="right"><b>570</b></td>
+<td align="right"><b>569</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/remrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/remrc/Self-Balancing-Cube"><b>remrc/Self-Balancing-Cube</b></a></td>
-<td align="right"><b>564</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">101</td>
 <td>C++</td>
 </tr>
@@ -752,8 +752,8 @@
 | Ruby | 2 | █▏ | 728 | #66 <a href="https://github.com/Nedomas/zapata">Nedomas/zapata</a> |
 | F# | 1 | ▋ | 1.0k | #28 <a href="https://github.com/razzmatazz/csharp-language-server">razzmatazz/csharp-language-server</a> |
 | Shell | 1 | ▋ | 628 | #37 <a href="https://github.com/schors/tgdante2">schors/tgdante2</a> |
-| Zig | 1 | ▋ | 589 | #43 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
-| Kotlin | 1 | ▋ | 570 | #46 <a href="https://github.com/olshevski/compose-navigation-reimagined">olshevski/compose-navigation-reimagined</a> |
+| Zig | 1 | ▋ | 590 | #43 <a href="https://github.com/if-not-nil/revo">if-not-nil/revo</a> |
+| Kotlin | 1 | ▋ | 569 | #46 <a href="https://github.com/olshevski/compose-navigation-reimagined">olshevski/compose-navigation-reimagined</a> |
 | CoffeeScript | 1 | ▋ | 447 | #63 <a href="https://github.com/Nedomas/databound">Nedomas/databound</a> |
 | Clojure | 1 | ▋ | 377 | #75 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |
 | Jupyter Notebook | 1 | ▋ | 368 | #79 <a href="https://github.com/Miceuz/PlantWateringAlarm">Miceuz/PlantWateringAlarm</a> |

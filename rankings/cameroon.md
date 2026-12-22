@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 811</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 817</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/dekusms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dekusms/DekuSMS-Android"><b>dekusms/DekuSMS-Android</b></a><br><sub>Android SMS app ~ Featuring E2EE, Cloud Forwarding, RMQ integrations</sub></td>
-<td align="right"><b>609</b></td>
-<td align="right">41</td>
+<td align="right"><b>611</b></td>
+<td align="right">42</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | C# | 3 | █▏ | 145 | #45 <a href="https://github.com/YBTopaz8/Dimmer-MAUI">YBTopaz8/Dimmer-MAUI</a> |
 | No language detected | 3 | █▏ | 131 | #49 <a href="https://github.com/chiche-ds/30-Day-Terraform-challenge-">chiche-ds/30-Day-Terraform-challenge-</a> |
 | Swift | 2 | ▊ | 929 | #4 <a href="https://github.com/elliottminns/blackfire">elliottminns/blackfire</a> |
-| Kotlin | 2 | ▊ | 786 | #6 <a href="https://github.com/dekusms/DekuSMS-Android">dekusms/DekuSMS-Android</a> |
+| Kotlin | 2 | ▊ | 788 | #6 <a href="https://github.com/dekusms/DekuSMS-Android">dekusms/DekuSMS-Android</a> |
 | C++ | 2 | ▊ | 549 | #8 <a href="https://github.com/yunweneric/flutter-open-ui">yunweneric/flutter-open-ui</a> |
 | C | 2 | ▊ | 117 | #37 <a href="https://github.com/douggilliland/Retro-Computers">douggilliland/Retro-Computers</a> |
 | CSS | 1 | ▍ | 372 | #10 <a href="https://github.com/djantche/site-du-zero-old-pdf">djantche/site-du-zero-old-pdf</a> |

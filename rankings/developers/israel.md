@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 829</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/meirwah"><img src="https://avatars.githubusercontent.com/u/6059211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meirwah"><b>Meir Wahnon</b></a><br><sub>&#64;meirwah</sub></td>
-<td align="right"><b>716</b></td>
+<td align="right"><b>717</b></td>
 <td align="right">59</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
@@ -998,10 +998,10 @@
 | 356 | [dviraran](https://github.com/dviraran) <sub>&#64;dviraran</sub> | **75** | 17 | <sub>Israel</sub> |
 | 357 | [Nir Hadassi](https://github.com/nirsky) <sub>&#64;nirsky</sub> | **75** | 17 | <sub>Tel-Aviv, Israel</sub> |
 | 358 | [Jeff Moskowitz](https://github.com/TheMoskowitz) <sub>&#64;TheMoskowitz</sub> | **75** | 17 | <sub>Tel Aviv</sub> |
-| 359 | [Yoav Ganbar](https://github.com/hamatoyogi) <sub>&#64;hamatoyogi</sub> | **75** | 0 | <sub>Tel Aviv-Yafo</sub> |
-| 360 | [Ben Grunfeld](https://github.com/bengrunfeld) <sub>&#64;bengrunfeld</sub> | **74** | 129 | <sub>Jerusalem, Israel</sub> |
-| 361 | [Sivan Ratson](https://github.com/Sivan22) <sub>&#64;Sivan22</sub> | **74** | 47 | <sub>Israel</sub> |
-| 362 | [Uri Shamay](https://github.com/cmpxchg16) <sub>&#64;cmpxchg16</sub> | **74** | 21 | <sub>Israel</sub> |
+| 359 | [Ben Grunfeld](https://github.com/bengrunfeld) <sub>&#64;bengrunfeld</sub> | **74** | 129 | <sub>Jerusalem, Israel</sub> |
+| 360 | [Sivan Ratson](https://github.com/Sivan22) <sub>&#64;Sivan22</sub> | **74** | 47 | <sub>Israel</sub> |
+| 361 | [Uri Shamay](https://github.com/cmpxchg16) <sub>&#64;cmpxchg16</sub> | **74** | 21 | <sub>Israel</sub> |
+| 362 | [Yoav Ganbar](https://github.com/hamatoyogi) <sub>&#64;hamatoyogi</sub> | **74** | 0 | <sub>Tel Aviv-Yafo</sub> |
 | 363 | [Shimon Doodkin](https://github.com/shimondoodkin) <sub>&#64;shimondoodkin</sub> | **73** | 253 | <sub>Haifa, Israel</sub> |
 | 364 | [Arthur Zamarin](https://github.com/arthurzam) <sub>&#64;arthurzam</sub> | **73** | 59 | <sub>Israel</sub> |
 | 365 | [Nehemiah Kivelevitz](https://github.com/NehemiahK) <sub>&#64;NehemiahK</sub> | **73** | 58 | <sub>Israel</sub> |
@@ -1675,7 +1675,7 @@
 | Ramat Gan | 4 | ▏ | #53 <a href="https://github.com/zsuraski">&#64;zsuraski</a> |
 | Herzliya | 3 | ▏ | #26 <a href="https://github.com/avikivity">&#64;avikivity</a> |
 | Raanana | 3 | ▏ | #106 <a href="https://github.com/t0mer">&#64;t0mer</a> |
-| Tel Aviv-Yafo | 3 | ▏ | #359 <a href="https://github.com/hamatoyogi">&#64;hamatoyogi</a> |
+| Tel Aviv-Yafo | 3 | ▏ | #362 <a href="https://github.com/hamatoyogi">&#64;hamatoyogi</a> |
 | Tel Aviv Israel | 3 | ▏ | #403 <a href="https://github.com/LironHazan">&#64;LironHazan</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,313 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,325 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

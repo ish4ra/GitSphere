@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 713</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 719</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,14 +186,14 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/DeluxeAlonso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeluxeAlonso/UpcomingMovies"><b>DeluxeAlonso/UpcomingMovies</b></a><br><sub>Movies app written in Swift 5 using the TMDb API and demonstrating Clean Architecture, Dependency Injection, MVVM and C…</sub></td>
-<td align="right"><b>600</b></td>
+<td align="right"><b>604</b></td>
 <td align="right">70</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/CristianOlivera1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CristianOlivera1/Aura"><b>CristianOlivera1/Aura</b></a><br><sub>Ambient UI gradients built with layered CSS blend modes. Backgrounds that feel like light.</sub></td>
-<td align="right"><b>586</b></td>
+<td align="right"><b>587</b></td>
 <td align="right">37</td>
 <td>TypeScript</td>
 </tr>
@@ -739,7 +739,7 @@
 | Java | 6 | ███▎ | 3.9k | #13 <a href="https://github.com/devaige/DatePicker">devaige/DatePicker</a> |
 | HTML | 4 | ██▏ | 2.0k | #17 <a href="https://github.com/MineiToshio/CursosPlatzi">MineiToshio/CursosPlatzi</a> |
 | C | 4 | ██▏ | 1.4k | #30 <a href="https://github.com/CoreyKaylor/Lightning.NET">CoreyKaylor/Lightning.NET</a> |
-| Swift | 4 | ██▏ | 1.2k | #24 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
+| Swift | 4 | ██▏ | 1.3k | #24 <a href="https://github.com/DeluxeAlonso/UpcomingMovies">DeluxeAlonso/UpcomingMovies</a> |
 | No language detected | 4 | ██▏ | 1.2k | #33 <a href="https://github.com/desdelinux/awesome-odoo">desdelinux/awesome-odoo</a> |
 | PHP | 4 | ██▏ | 976 | #31 <a href="https://github.com/mccarlosen/laravel-mpdf">mccarlosen/laravel-mpdf</a> |
 | Dart | 4 | ██▏ | 892 | #46 <a href="https://github.com/Frave07/Flutter-Delivery-App">Frave07/Flutter-Delivery-App</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 925</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 932</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Kubenew"><img src="https://avatars.githubusercontent.com/u/90440279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kubenew"><b>Felix</b></a><br><sub>&#64;Kubenew</sub></td>
-<td align="right"><b>1,197</b></td>
+<td align="right"><b>1,205</b></td>
 <td align="right">118</td>
 <td><sub>Prague</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/hrosicka"><img src="https://avatars.githubusercontent.com/u/121038274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hrosicka"><b>Hana Robovska</b></a><br><sub>&#64;hrosicka</sub></td>
-<td align="right"><b>733</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">62</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -1251,19 +1251,19 @@
 | 601 | [Petr Horacek](https://github.com/phoracek) <sub>&#64;phoracek</sub> | **63** | 118 | <sub>Czech Republic</sub> |
 | 602 | [Tomáš Kazda](https://github.com/TomasKazda) <sub>&#64;TomasKazda</sub> | **63** | 88 | <sub>Czech Republic, Liberec</sub> |
 | 603 | [Vojtech Pavlovsky](https://github.com/vaetas) <sub>&#64;vaetas</sub> | **63** | 81 | <sub>Czech Republic</sub> |
-| 604 | [Vladimir Iacob](https://github.com/heh9) <sub>&#64;heh9</sub> | **63** | 64 | <sub>Prague, Czech Republic</sub> |
-| 605 | [Jan Blaha](https://github.com/pofider) <sub>&#64;pofider</sub> | **63** | 63 | <sub>Prague, Czech Republic</sub> |
-| 606 | [Jindřich Mynarz](https://github.com/jindrichmynarz) <sub>&#64;jindrichmynarz</sub> | **63** | 50 | <sub>Prague, Czech Republic</sub> |
-| 607 | [1D3D4RY](https://github.com/IDEDARY) <sub>&#64;IDEDARY</sub> | **63** | 20 | <sub>Czech Republic</sub> |
+| 604 | [Jan Blaha](https://github.com/pofider) <sub>&#64;pofider</sub> | **63** | 63 | <sub>Prague, Czech Republic</sub> |
+| 605 | [Jindřich Mynarz](https://github.com/jindrichmynarz) <sub>&#64;jindrichmynarz</sub> | **63** | 50 | <sub>Prague, Czech Republic</sub> |
+| 606 | [1D3D4RY](https://github.com/IDEDARY) <sub>&#64;IDEDARY</sub> | **63** | 20 | <sub>Czech Republic</sub> |
+| 607 | [Jakub Melka](https://github.com/JakubMelka) <sub>&#64;JakubMelka</sub> | **63** | 15 | <sub>Prague, Czech Republic</sub> |
 | 608 | [Dominik Chrástecký](https://github.com/RikudouSage) <sub>&#64;RikudouSage</sub> | **62** | 150 | <sub>Prague, CZ</sub> |
 | 609 | [Marian Schubert](https://github.com/maio) <sub>&#64;maio</sub> | **62** | 128 | <sub>Prague</sub> |
 | 610 | [Artem Prokop](https://github.com/ExposedCat) <sub>&#64;ExposedCat</sub> | **62** | 124 | <sub>Czech Republic</sub> |
 | 611 | [Tomáš Konrády](https://github.com/tommmyy) <sub>&#64;tommmyy</sub> | **62** | 106 | <sub>Czech republic</sub> |
 | 612 | [Patrik Majer](https://github.com/czhujer) <sub>&#64;czhujer</sub> | **62** | 87 | <sub>Prague, Czech Republic</sub> |
-| 613 | [Pavel Snajdr](https://github.com/snajpa) <sub>&#64;snajpa</sub> | **62** | 57 | <sub>Brno, Czech Republic</sub> |
-| 614 | [Tomáš Diblík](https://github.com/TDiblik) <sub>&#64;TDiblik</sub> | **62** | 40 | <sub>Prague, Czech Republic</sub> |
-| 615 | [Selen Gora](https://github.com/SelenGora) <sub>&#64;SelenGora</sub> | **62** | 16 | <sub>Prague</sub> |
-| 616 | [Jakub Melka](https://github.com/JakubMelka) <sub>&#64;JakubMelka</sub> | **62** | 15 | <sub>Prague, Czech Republic</sub> |
+| 613 | [Vladimir Iacob](https://github.com/heh9) <sub>&#64;heh9</sub> | **62** | 64 | <sub>Prague, Czech Republic</sub> |
+| 614 | [Pavel Snajdr](https://github.com/snajpa) <sub>&#64;snajpa</sub> | **62** | 57 | <sub>Brno, Czech Republic</sub> |
+| 615 | [Tomáš Diblík](https://github.com/TDiblik) <sub>&#64;TDiblik</sub> | **62** | 40 | <sub>Prague, Czech Republic</sub> |
+| 616 | [Selen Gora](https://github.com/SelenGora) <sub>&#64;SelenGora</sub> | **62** | 16 | <sub>Prague</sub> |
 | 617 | [Petr Dlouhý](https://github.com/PetrDlouhy) <sub>&#64;PetrDlouhy</sub> | **62** | 0 | <sub>prague</sub> |
 | 618 | [Pavel Dostál](https://github.com/pdostal) <sub>&#64;pdostal</sub> | **61** | 170 | <sub>Prague, Czech Republic</sub> |
 | 619 | [Jiří Vrba](https://github.com/jirkavrba) <sub>&#64;jirkavrba</sub> | **61** | 165 | <sub>Bílý Potok, Czech Republic</sub> |
@@ -1282,11 +1282,11 @@
 | 632 | [Štěpán Bechynský](https://github.com/bechynsky) <sub>&#64;bechynsky</sub> | **60** | 49 | <sub>Prague, Czech republic</sub> |
 | 633 | [Martin Bříza](https://github.com/MartinBriza) <sub>&#64;MartinBriza</sub> | **60** | 30 | <sub>Czech Republic</sub> |
 | 634 | [Jan Smitka](https://github.com/jsmitka) <sub>&#64;jsmitka</sub> | **60** | 27 | <sub>Czech Republic</sub> |
-| 635 | [Matteo Fabbri](https://github.com/matteofabbri) <sub>&#64;matteofabbri</sub> | **60** | 13 | <sub>Prague</sub> |
-| 636 | [Tomáš Kukrál](https://github.com/tomkukral) <sub>&#64;tomkukral</sub> | **59** | 66 | <sub>Kluky, Czech Republic</sub> |
-| 637 | [Vojtěch Mareš](https://github.com/vojtechmares) <sub>&#64;vojtechmares</sub> | **59** | 48 | <sub>Prague, Czech Republic</sub> |
-| 638 | [Jan Cizmar](https://github.com/JanCizmar) <sub>&#64;JanCizmar</sub> | **59** | 37 | <sub>Brno, Czechia</sub> |
-| 639 | [Jakub Strnad](https://github.com/strnad) <sub>&#64;strnad</sub> | **59** | 26 | <sub>Czech republic, Brno</sub> |
+| 635 | [Jakub Strnad](https://github.com/strnad) <sub>&#64;strnad</sub> | **60** | 26 | <sub>Czech republic, Brno</sub> |
+| 636 | [Matteo Fabbri](https://github.com/matteofabbri) <sub>&#64;matteofabbri</sub> | **60** | 13 | <sub>Prague</sub> |
+| 637 | [Tomáš Kukrál](https://github.com/tomkukral) <sub>&#64;tomkukral</sub> | **59** | 66 | <sub>Kluky, Czech Republic</sub> |
+| 638 | [Vojtěch Mareš](https://github.com/vojtechmares) <sub>&#64;vojtechmares</sub> | **59** | 48 | <sub>Prague, Czech Republic</sub> |
+| 639 | [Jan Cizmar](https://github.com/JanCizmar) <sub>&#64;JanCizmar</sub> | **59** | 37 | <sub>Brno, Czechia</sub> |
 | 640 | [Martin Löffler](https://github.com/fatalerrorcoded) <sub>&#64;fatalerrorcoded</sub> | **59** | 14 | <sub>Czech Republic</sub> |
 | 641 | [Lukas Martinek](https://github.com/LukeMarty) <sub>&#64;LukeMarty</sub> | **59** | 7 | <sub>Czech Republic</sub> |
 | 642 | [Standa Láznička](https://github.com/stlaz) <sub>&#64;stlaz</sub> | **58** | 104 | <sub>Czech Republic</sub> |
@@ -1530,27 +1530,27 @@
 | 872 | [Stanislav Ochotnický](https://github.com/sochotnicky) <sub>&#64;sochotnicky</sub> | **43** | 78 | <sub>Czech Republic</sub> |
 | 873 | [Tadeáš Ganzwohl](https://github.com/MrLarkyy) <sub>&#64;MrLarkyy</sub> | **43** | 71 | <sub>Czechia</sub> |
 | 874 | [Jakub](https://github.com/chinese-soup) <sub>&#64;chinese-soup</sub> | **43** | 66 | <sub>Czech Republic</sub> |
-| 875 | [polakjan](https://github.com/polakjan) <sub>&#64;polakjan</sub> | **43** | 37 | <sub>Prague, Czech Republic</sub> |
-| 876 | [Přemek Vysoký](https://github.com/premun) <sub>&#64;premun</sub> | **43** | 36 | <sub>Prague, Czech Republic</sub> |
-| 877 | [Jan Malina (Horáček)](https://github.com/malinajan) <sub>&#64;malinajan</sub> | **43** | 32 | <sub>Brno, Czech Republic</sub> |
-| 878 | [Matej Simek](https://github.com/enzy) <sub>&#64;enzy</sub> | **43** | 31 | <sub>Prague, Czech Republic</sub> |
-| 879 | [JaGoTu](https://github.com/jagotu) <sub>&#64;jagotu</sub> | **43** | 30 | <sub>Prague, Czech Republic</sub> |
-| 880 | [Lukáš Nykrýn](https://github.com/lnykryn) <sub>&#64;lnykryn</sub> | **43** | 29 | <sub>Brno, Czech Republic</sub> |
-| 881 | [Ondřej Ondryáš](https://github.com/ondryaso) <sub>&#64;ondryaso</sub> | **43** | 19 | <sub>Czech Republic</sub> |
-| 882 | [Igor Vladyka](https://github.com/Igor-Vladyka) <sub>&#64;Igor-Vladyka</sub> | **43** | 17 | <sub>Prague, Czech Republic</sub> |
-| 883 | [Adam Sotona](https://github.com/asotona) <sub>&#64;asotona</sub> | **43** | 15 | <sub>Prague, Czech Republic</sub> |
-| 884 | [sakalond](https://github.com/sakalond) <sub>&#64;sakalond</sub> | **43** | 8 | <sub>Prague, Czechia</sub> |
-| 885 | [Ondrej Holy](https://github.com/ondrejholy) <sub>&#64;ondrejholy</sub> | **43** | 7 | <sub>Czech Republic</sub> |
-| 886 | [Vojtech Rylko](https://github.com/vojtarylko) <sub>&#64;vojtarylko</sub> | **43** | 4 | <sub>Czech Republic</sub> |
-| 887 | [Štěpán Vraný](https://github.com/vranystepan) <sub>&#64;vranystepan</sub> | **43** | 3 | <sub>Czech republic, Rápošov</sub> |
-| 888 | [Tomáš Fejfar](https://github.com/tomasfejfar) <sub>&#64;tomasfejfar</sub> | **42** | 130 | <sub>Jablonec nad Nisou, Czech Repub…</sub> |
-| 889 | [Jakub Bednář](https://github.com/bednar) <sub>&#64;bednar</sub> | **42** | 109 | <sub>Přerov, Czech Republic</sub> |
-| 890 | [Lukáš Kovář](https://github.com/sirluky) <sub>&#64;sirluky</sub> | **42** | 92 | <sub>Czech Republic</sub> |
-| 891 | [David Matějček](https://github.com/dmatej) <sub>&#64;dmatej</sub> | **42** | 89 | <sub>Pilsen, Czech republic</sub> |
-| 892 | [Ondrej Polesny](https://github.com/ondrabus) <sub>&#64;ondrabus</sub> | **42** | 89 | <sub>Brno, Czech Republic</sub> |
-| 893 | [serycjon](https://github.com/serycjon) <sub>&#64;serycjon</sub> | **42** | 81 | <sub>Prague, Czech Republic</sub> |
-| 894 | [Lukas Foldyna](https://github.com/augard) <sub>&#64;augard</sub> | **42** | 69 | <sub>Prague, Czech Republic</sub> |
-| 895 | [Adak Celina](https://github.com/bosdos12) <sub>&#64;bosdos12</sub> | **42** | 64 | <sub>Brno, Czech Republic</sub> |
+| 875 | [Adak Celina](https://github.com/bosdos12) <sub>&#64;bosdos12</sub> | **43** | 64 | <sub>Brno, Czech Republic</sub> |
+| 876 | [polakjan](https://github.com/polakjan) <sub>&#64;polakjan</sub> | **43** | 37 | <sub>Prague, Czech Republic</sub> |
+| 877 | [Přemek Vysoký](https://github.com/premun) <sub>&#64;premun</sub> | **43** | 36 | <sub>Prague, Czech Republic</sub> |
+| 878 | [Jan Malina (Horáček)](https://github.com/malinajan) <sub>&#64;malinajan</sub> | **43** | 32 | <sub>Brno, Czech Republic</sub> |
+| 879 | [Matej Simek](https://github.com/enzy) <sub>&#64;enzy</sub> | **43** | 31 | <sub>Prague, Czech Republic</sub> |
+| 880 | [JaGoTu](https://github.com/jagotu) <sub>&#64;jagotu</sub> | **43** | 30 | <sub>Prague, Czech Republic</sub> |
+| 881 | [Lukáš Nykrýn](https://github.com/lnykryn) <sub>&#64;lnykryn</sub> | **43** | 29 | <sub>Brno, Czech Republic</sub> |
+| 882 | [Ondřej Ondryáš](https://github.com/ondryaso) <sub>&#64;ondryaso</sub> | **43** | 19 | <sub>Czech Republic</sub> |
+| 883 | [Igor Vladyka](https://github.com/Igor-Vladyka) <sub>&#64;Igor-Vladyka</sub> | **43** | 17 | <sub>Prague, Czech Republic</sub> |
+| 884 | [Adam Sotona](https://github.com/asotona) <sub>&#64;asotona</sub> | **43** | 15 | <sub>Prague, Czech Republic</sub> |
+| 885 | [sakalond](https://github.com/sakalond) <sub>&#64;sakalond</sub> | **43** | 8 | <sub>Prague, Czechia</sub> |
+| 886 | [Ondrej Holy](https://github.com/ondrejholy) <sub>&#64;ondrejholy</sub> | **43** | 7 | <sub>Czech Republic</sub> |
+| 887 | [Vojtech Rylko](https://github.com/vojtarylko) <sub>&#64;vojtarylko</sub> | **43** | 4 | <sub>Czech Republic</sub> |
+| 888 | [Štěpán Vraný](https://github.com/vranystepan) <sub>&#64;vranystepan</sub> | **43** | 3 | <sub>Czech republic, Rápošov</sub> |
+| 889 | [Tomáš Fejfar](https://github.com/tomasfejfar) <sub>&#64;tomasfejfar</sub> | **42** | 130 | <sub>Jablonec nad Nisou, Czech Repub…</sub> |
+| 890 | [Jakub Bednář](https://github.com/bednar) <sub>&#64;bednar</sub> | **42** | 109 | <sub>Přerov, Czech Republic</sub> |
+| 891 | [Lukáš Kovář](https://github.com/sirluky) <sub>&#64;sirluky</sub> | **42** | 92 | <sub>Czech Republic</sub> |
+| 892 | [David Matějček](https://github.com/dmatej) <sub>&#64;dmatej</sub> | **42** | 89 | <sub>Pilsen, Czech republic</sub> |
+| 893 | [Ondrej Polesny](https://github.com/ondrabus) <sub>&#64;ondrabus</sub> | **42** | 89 | <sub>Brno, Czech Republic</sub> |
+| 894 | [serycjon](https://github.com/serycjon) <sub>&#64;serycjon</sub> | **42** | 81 | <sub>Prague, Czech Republic</sub> |
+| 895 | [Lukas Foldyna](https://github.com/augard) <sub>&#64;augard</sub> | **42** | 69 | <sub>Prague, Czech Republic</sub> |
 | 896 | [Michal Zelinka](https://github.com/username0x0a) <sub>&#64;username0x0a</sub> | **42** | 62 | <sub>Brno, Czech Republic</sub> |
 | 897 | [Vladimír Štill](https://github.com/vlstill) <sub>&#64;vlstill</sub> | **42** | 54 | <sub>Czech Republic</sub> |
 | 898 | [Vojtěch Vondra](https://github.com/vvondra) <sub>&#64;vvondra</sub> | **42** | 42 | <sub>Prague, Czechia</sub> |

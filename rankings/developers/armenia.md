@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Aramayis331"><img src="https://avatars.githubusercontent.com/u/86958416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aramayis331"><b>Aramayis Araqelyan</b></a><br><sub>&#64;Aramayis331</sub></td>
-<td align="right"><b>724</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">8</td>
 <td><sub>Armenia</sub></td>
 </tr>
@@ -841,18 +841,18 @@
 | 207 | [Harut Martirosyan](https://github.com/inteloid) <sub>&#64;inteloid</sub> | **36** | 27 | <sub>Yerevan, Armenia</sub> |
 | 208 | [Ismail Magomedov](https://github.com/izmaelmag) <sub>&#64;izmaelmag</sub> | **36** | 25 | <sub>Armenia</sub> |
 | 209 | [Bruno Gelb](https://github.com/bruno-gelb) <sub>&#64;bruno-gelb</sub> | **36** | 24 | <sub>Armenia, Yerevan</sub> |
-| 210 | [Arshak Khachatrian](https://github.com/dreammmr) <sub>&#64;dreammmr</sub> | **36** | 22 | <sub>Yerevan, Armenia</sub> |
-| 211 | [Mariia Korshunova](https://github.com/MariaKorshunova) <sub>&#64;MariaKorshunova</sub> | **36** | 18 | <sub>Armenia</sub> |
-| 212 | [MUSHEGH TOROSYAN](https://github.com/musheghtorosyan) <sub>&#64;musheghtorosyan</sub> | **36** | 13 | <sub>Armenia</sub> |
-| 213 | [Dmitry Shostak](https://github.com/dmitryshostak) <sub>&#64;dmitryshostak</sub> | **36** | 2 | <sub>Yerevan, Armenia</sub> |
-| 214 | [Gegham Samvelyan](https://github.com/VamOSGS) <sub>&#64;VamOSGS</sub> | **35** | 71 | <sub>Armenia, Yerevan</sub> |
-| 215 | [Stanislav](https://github.com/c01nd01r) <sub>&#64;c01nd01r</sub> | **35** | 63 | <sub>Yerevan, Armenia</sub> |
-| 216 | [Majid Mohammadian](https://github.com/MajidMohammadian) <sub>&#64;MajidMohammadian</sub> | **35** | 57 | <sub>Yerevan, Armenia</sub> |
-| 217 | [Anatoly Scherbakov](https://github.com/anatoly-scherbakov) <sub>&#64;anatoly-scherbakov</sub> | **35** | 46 | <sub>Yerevan, Armenia</sub> |
-| 218 | [տիգրան](https://github.com/tigransimonyan) <sub>&#64;tigransimonyan</sub> | **35** | 42 | <sub>Armenia, Yerevan</sub> |
-| 219 | [Daniil](https://github.com/daniilr) <sub>&#64;daniilr</sub> | **35** | 40 | <sub>Yerevan, Armenia</sub> |
-| 220 | [Ashod Nakashian](https://github.com/Ashod) <sub>&#64;Ashod</sub> | **35** | 39 | <sub>Yerevan, Armenia</sub> |
-| 221 | [Tim Ganiev](https://github.com/esceptico) <sub>&#64;esceptico</sub> | **35** | 24 | <sub>Yerevan, Armenia</sub> |
+| 210 | [Mariia Korshunova](https://github.com/MariaKorshunova) <sub>&#64;MariaKorshunova</sub> | **36** | 18 | <sub>Armenia</sub> |
+| 211 | [MUSHEGH TOROSYAN](https://github.com/musheghtorosyan) <sub>&#64;musheghtorosyan</sub> | **36** | 13 | <sub>Armenia</sub> |
+| 212 | [Dmitry Shostak](https://github.com/dmitryshostak) <sub>&#64;dmitryshostak</sub> | **36** | 2 | <sub>Yerevan, Armenia</sub> |
+| 213 | [Gegham Samvelyan](https://github.com/VamOSGS) <sub>&#64;VamOSGS</sub> | **35** | 71 | <sub>Armenia, Yerevan</sub> |
+| 214 | [Stanislav](https://github.com/c01nd01r) <sub>&#64;c01nd01r</sub> | **35** | 63 | <sub>Yerevan, Armenia</sub> |
+| 215 | [Majid Mohammadian](https://github.com/MajidMohammadian) <sub>&#64;MajidMohammadian</sub> | **35** | 57 | <sub>Yerevan, Armenia</sub> |
+| 216 | [Anatoly Scherbakov](https://github.com/anatoly-scherbakov) <sub>&#64;anatoly-scherbakov</sub> | **35** | 46 | <sub>Yerevan, Armenia</sub> |
+| 217 | [տիգրան](https://github.com/tigransimonyan) <sub>&#64;tigransimonyan</sub> | **35** | 42 | <sub>Armenia, Yerevan</sub> |
+| 218 | [Daniil](https://github.com/daniilr) <sub>&#64;daniilr</sub> | **35** | 40 | <sub>Yerevan, Armenia</sub> |
+| 219 | [Ashod Nakashian](https://github.com/Ashod) <sub>&#64;Ashod</sub> | **35** | 39 | <sub>Yerevan, Armenia</sub> |
+| 220 | [Tim Ganiev](https://github.com/esceptico) <sub>&#64;esceptico</sub> | **35** | 24 | <sub>Yerevan, Armenia</sub> |
+| 221 | [Arshak Khachatrian](https://github.com/dreammmr) <sub>&#64;dreammmr</sub> | **35** | 22 | <sub>Yerevan, Armenia</sub> |
 | 222 | [Ehsan Moradi](https://github.com/ehsanwwe) <sub>&#64;ehsanwwe</sub> | **35** | 12 | <sub>Armenia</sub> |
 | 223 | [Davit Tovmasyan](https://github.com/davitovmasyan) <sub>&#64;davitovmasyan</sub> | **35** | 3 | <sub>Armenia, Yerevan</sub> |
 | 224 | [Alexandr Cherednichenko](https://github.com/alexandr2110pro) <sub>&#64;alexandr2110pro</sub> | **34** | 88 | <sub>Armenia</sub> |

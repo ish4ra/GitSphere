@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 786</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 793</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,23 +332,23 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
+<td align="right"><b>612</b></td>
+<td align="right">68</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/bluwy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bluwy/create-vite-extra"><b>bluwy/create-vite-extra</b></a><br><sub>Extra Vite templates</sub></td>
 <td align="right"><b>603</b></td>
 <td align="right">102</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">46</td>
-<td><img src="https://github.com/WizisCool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WizisCool/oh-my-cpa"><b>WizisCool/oh-my-cpa</b></a><br><sub>Modern web console for CLIProxyAPI v8+ with provider and OAuth management, live routing, request analytics, pricing, an…</sub></td>
-<td align="right"><b>596</b></td>
-<td align="right">67</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">47</td>
 <td><img src="https://github.com/heiswayi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heiswayi/thinkspace"><b>heiswayi/thinkspace</b></a><br><sub>Just another minimalist Jekyll theme which designed for technical writing blog.</sub></td>
-<td align="right"><b>591</b></td>
-<td align="right">341</td>
+<td align="right"><b>592</b></td>
+<td align="right">340</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/tenanti"><b>orchestral/tenanti</b></a><br><sub>&#91;Package&#93; Multi-tenant Database Schema Manager for Laravel</sub></td>
-<td align="right"><b>587</b></td>
+<td align="right"><b>586</b></td>
 <td align="right">54</td>
 <td>PHP</td>
 </tr>

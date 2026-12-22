@@ -6,9 +6,9 @@
 "terms": {"count":17,"fingerprint":"17:72f92d7c"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Jersey","kind":"users","queue":[{"metric":[0,0],"created":["2023-04-21T21:58:33Z","2024-07-01T23:39:57Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,0],"created":["2022-02-08T20:17:07Z","2023-04-21T21:58:32Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T13:31:25Z","2022-02-08T20:17:06Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:24Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:02:48.417Z","stats":{"splits":39,"leaves":36,"pages":207}},
+"active": {"term":"Jersey","kind":"users","queue":[{"metric":[0,0],"created":["2023-04-21T21:58:33Z","2024-07-01T23:39:57Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":["2022-02-08T20:17:07Z","2023-04-21T21:58:32Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-27T13:31:25Z","2022-02-08T20:17:06Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:24Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:02:48.417Z","stats":{"splits":39,"leaves":36,"pages":213}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":246,"pages":207,"accounts":9062},
+"stats": {"requests":252,"pages":213,"accounts":9362},
 "updatedAt": "2026-11-23T03:02:48.417Z"
 }

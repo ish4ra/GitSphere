@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HT.json">JSON</a>
 
 </div>
 
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/creaturefeaturelarry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creaturefeaturelarry/casualties-together"><b>creaturefeaturelarry/casualties-together</b></a><br><sub>Online Multiplayer Co-op mod for game &quot;Casualties: Unknown&quot;</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">49</td>
+<td align="right"><b>590</b></td>
+<td align="right">50</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Java | 2 | ▌ | 21 | #9 <a href="https://github.com/ZOKOU-M/Zoukou">ZOKOU-M/Zoukou</a> |
 | Rust | 2 | ▌ | 15 | #28 <a href="https://github.com/KodekoStudios/trackerx">KodekoStudios/trackerx</a> |
 | PHP | 2 | ▌ | 10 | #36 <a href="https://github.com/dukenst2006/Bookkeeper">dukenst2006/Bookkeeper</a> |
-| C# | 1 | ▎ | 586 | #3 <a href="https://github.com/creaturefeaturelarry/casualties-together">creaturefeaturelarry/casualties-together</a> |
+| C# | 1 | ▎ | 590 | #3 <a href="https://github.com/creaturefeaturelarry/casualties-together">creaturefeaturelarry/casualties-together</a> |
 | Eagle | 1 | ▎ | 36 | #6 <a href="https://github.com/gpoteau/CommLinkUSB">gpoteau/CommLinkUSB</a> |
 | Kotlin | 1 | ▎ | 10 | #19 <a href="https://github.com/didierganthier/SocialEyes">didierganthier/SocialEyes</a> |
 | Jupyter Notebook | 1 | ▎ | 8 | #24 <a href="https://github.com/didierganthier/leaf_recognition">didierganthier/leaf&#95;recognition</a> |

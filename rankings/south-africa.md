@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 724</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 731</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -390,14 +390,14 @@
 <td align="right">53</td>
 <td><img src="https://github.com/Louisvdw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Louisvdw/dbus-serialbattery"><b>Louisvdw/dbus-serialbattery</b></a><br><sub>Battery Monitor driver for serial battery in VenusOS GX systems</sub></td>
 <td align="right"><b>592</b></td>
-<td align="right">143</td>
+<td align="right">142</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/williamhunter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/williamhunter/topy"><b>williamhunter/topy</b></a><br><sub>Topology Optimization using Python</sub></td>
-<td align="right"><b>586</b></td>
-<td align="right">140</td>
+<td align="right"><b>587</b></td>
+<td align="right">139</td>
 <td>Python</td>
 </tr>
 <tr>

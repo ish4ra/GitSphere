@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 642</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 646</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannlynnhtun-coding"><b>Sann Lynn Htun</b></a><br><sub>&#64;sannlynnhtun-coding</sub></td>
 <td align="right"><b>1,087</b></td>
-<td align="right">464</td>
+<td align="right">466</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
@@ -753,14 +753,14 @@
 | 119 | [thetpainghtut](https://github.com/thetpainghtut) <sub>&#64;thetpainghtut</sub> | **45** | 76 | <sub>Yangon, Myanmar</sub> |
 | 120 | [Mr.BL43K](https://github.com/RizeKishimaro) <sub>&#64;RizeKishimaro</sub> | **45** | 54 | <sub>Myanmar</sub> |
 | 121 | [Kyi Win Htin](https://github.com/kyiwinhtin) <sub>&#64;kyiwinhtin</sub> | **45** | 48 | <sub>Yangon , Myanmar</sub> |
-| 122 | [Asap Money](https://github.com/WinPhay) <sub>&#64;WinPhay</sub> | **44** | 20 | <sub>Yangon, Myanmar</sub> |
-| 123 | [May Zwei](https://github.com/githubzwei) <sub>&#64;githubzwei</sub> | **44** | 13 | <sub>Yangon, Myanmar</sub> |
-| 124 | [tuntun](https://github.com/rgn5075169rgn46526384174608) <sub>&#64;rgn5075169rgn46526384174608</sub> | **44** | 6 | <sub>myanmar</sub> |
-| 125 | [Aung Myat Thu](https://github.com/zenzue) <sub>&#64;zenzue</sub> | **43** | 354 | <sub>Myanmar</sub> |
-| 126 | [Phone Khaing Hein](https://github.com/Phone-Khaing-Hein) <sub>&#64;Phone-Khaing-Hein</sub> | **43** | 70 | <sub>Yangon, Myanmar</sub> |
-| 127 | [Thet Hmuu](https://github.com/thethmuu) <sub>&#64;thethmuu</sub> | **43** | 54 | <sub>Myanmar</sub> |
-| 128 | [Aung Min Ko](https://github.com/AungMinKo-tech) <sub>&#64;AungMinKo-tech</sub> | **43** | 23 | <sub>Yangon,Myanmar</sub> |
-| 129 | [htetwaiyan](https://github.com/htetwaiyan) <sub>&#64;htetwaiyan</sub> | **43** | 21 | <sub>Yangon,Myanmar</sub> |
+| 122 | [May Zwei](https://github.com/githubzwei) <sub>&#64;githubzwei</sub> | **44** | 13 | <sub>Yangon, Myanmar</sub> |
+| 123 | [tuntun](https://github.com/rgn5075169rgn46526384174608) <sub>&#64;rgn5075169rgn46526384174608</sub> | **44** | 6 | <sub>myanmar</sub> |
+| 124 | [Aung Myat Thu](https://github.com/zenzue) <sub>&#64;zenzue</sub> | **43** | 354 | <sub>Myanmar</sub> |
+| 125 | [Phone Khaing Hein](https://github.com/Phone-Khaing-Hein) <sub>&#64;Phone-Khaing-Hein</sub> | **43** | 70 | <sub>Yangon, Myanmar</sub> |
+| 126 | [Thet Hmuu](https://github.com/thethmuu) <sub>&#64;thethmuu</sub> | **43** | 54 | <sub>Myanmar</sub> |
+| 127 | [Aung Min Ko](https://github.com/AungMinKo-tech) <sub>&#64;AungMinKo-tech</sub> | **43** | 23 | <sub>Yangon,Myanmar</sub> |
+| 128 | [htetwaiyan](https://github.com/htetwaiyan) <sub>&#64;htetwaiyan</sub> | **43** | 21 | <sub>Yangon,Myanmar</sub> |
+| 129 | [Asap Money](https://github.com/WinPhay) <sub>&#64;WinPhay</sub> | **43** | 20 | <sub>Yangon, Myanmar</sub> |
 | 130 | [Ravi Chhabra](https://github.com/ravichhabra) <sub>&#64;ravichhabra</sub> | **43** | 7 | <sub>Yangon, Myanmar</sub> |
 | 131 | [konyan](https://github.com/konyan) <sub>&#64;konyan</sub> | **42** | 462 | <sub>Myanmar,Yangon</sub> |
 | 132 | [AXOM959](https://github.com/AXOM959) <sub>&#64;AXOM959</sub> | **42** | 63 | <sub>Myanmar</sub> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,960 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 25 of 161 in round 1.
+- Organizations are excluded. 1,961 attributed developers are tracked; the cutoff is 4 followers.
+- **Location discovery:** term 27 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

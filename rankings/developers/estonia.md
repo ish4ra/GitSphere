@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 750</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,279</b></td>
-<td align="right">232</td>
+<td align="right"><b>1,278</b></td>
+<td align="right">233</td>
 <td><sub>Tallinn</sub></td>
 </tr>
 <tr>
@@ -1326,10 +1326,10 @@
 | 676 | [Timothy Myagi](https://github.com/t1mofe1) <sub>&#64;t1mofe1</sub> | **17** | 35 | <sub>Tallinn, Estonia</sub> |
 | 677 | [Margus Niitsoo](https://github.com/velochy) <sub>&#64;velochy</sub> | **17** | 32 | <sub>Tartu, Estonia</sub> |
 | 678 | [Harry Sild](https://github.com/Kypsis) <sub>&#64;Kypsis</sub> | **17** | 31 | <sub>Estonia</sub> |
-| 679 | [Bruno Azenha Gonçalves](https://github.com/bruno-azenha) <sub>&#64;bruno-azenha</sub> | **17** | 29 | <sub>Tallinn - Estonia</sub> |
-| 680 | [David Obembe](https://github.com/dayvheed) <sub>&#64;dayvheed</sub> | **17** | 29 | <sub>Estonia</sub> |
-| 681 | [Roman Ledjajev](https://github.com/ledjajev) <sub>&#64;ledjajev</sub> | **17** | 29 | <sub>Tallinn, Estonia</sub> |
-| 682 | [Lenno Nagel](https://github.com/lnagel) <sub>&#64;lnagel</sub> | **17** | 29 | <sub>Tallinn, Estonia</sub> |
+| 679 | [Lenno Nagel](https://github.com/lnagel) <sub>&#64;lnagel</sub> | **17** | 30 | <sub>Tallinn, Estonia</sub> |
+| 680 | [Bruno Azenha Gonçalves](https://github.com/bruno-azenha) <sub>&#64;bruno-azenha</sub> | **17** | 29 | <sub>Tallinn - Estonia</sub> |
+| 681 | [David Obembe](https://github.com/dayvheed) <sub>&#64;dayvheed</sub> | **17** | 29 | <sub>Estonia</sub> |
+| 682 | [Roman Ledjajev](https://github.com/ledjajev) <sub>&#64;ledjajev</sub> | **17** | 29 | <sub>Tallinn, Estonia</sub> |
 | 683 | [Rando Hinn](https://github.com/randohinn) <sub>&#64;randohinn</sub> | **17** | 29 | <sub>Estonia</sub> |
 | 684 | [Samuel Eiche](https://github.com/samueleiche) <sub>&#64;samueleiche</sub> | **17** | 28 | <sub>Estonia</sub> |
 | 685 | [Andreas Wagner](https://github.com/whysthatso) <sub>&#64;whysthatso</sub> | **17** | 28 | <sub>Tallinn, Estonia</sub> |

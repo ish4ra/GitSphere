@@ -661,66 +661,66 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><img src="https://github.com/riteta-rimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riteta-rimon/poolkj"><b>riteta-rimon/poolkj</b></a></td>
+<td><img src="https://github.com/rakobubauro-beep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakobubauro-beep/KT-LAM-SERVICES-KIRITIMATI-"><b>rakobubauro-beep/KT-LAM-SERVICES-KIRITIMATI-</b></a><br><sub>Te tabo n bobwai ibukiia kaain Kiribati</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">93</td>
-<td><img src="https://github.com/s11189926.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s11189926/Tekiaa_s11189926"><b>s11189926/Tekiaa&#95;s11189926</b></a></td>
+<td><img src="https://github.com/riteta-rimon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riteta-rimon/poolkj"><b>riteta-rimon/poolkj</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/arduino-esp"><b>Sahur-PTU/arduino-esp</b></a><br><sub>тут будут публиковаться небольше DIY проекты на arduino и esp контроллерах</sub></td>
+<td><img src="https://github.com/s11189926.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s11189926/Tekiaa_s11189926"><b>s11189926/Tekiaa&#95;s11189926</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/arduino-esp"><b>Sahur-PTU/arduino-esp</b></a><br><sub>тут будут публиковаться небольше DIY проекты на arduino и esp контроллерах</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-analytics"><b>Sahur-PTU/sahur-analytics</b></a><br><sub>Sahur Analytics - программа отображающая актуальное время, пинг, инфо о диске и курсы валют. есть в консольном и оконно…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-chat"><b>Sahur-PTU/sahur-chat</b></a><br><sub>Консольный мессенджер, который позволяет вам: общаться, настраивать, и контролировать его как угодно. подключайте его к…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-system-1"><b>Sahur-PTU/sahur-system-1</b></a><br><sub>Автозапуск процессов с приколдесным меню, CLI управлением и записью сессий. Актуальные функции: открытие папок/файлов,…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-timer"><b>Sahur-PTU/sahur-timer</b></a><br><sub>Простой таймер считающий дни, часы, минуты и секунды. Управление CLI / Запись данных в json делается</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Sahur-PTU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sahur-PTU/sahur-ToDo"><b>Sahur-PTU/sahur-ToDo</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/tornadoluckysun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tornadoluckysun/tornadoluckysun"><b>tornadoluckysun/tornadoluckysun</b></a><br><sub>Config files for my GitHub profile.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 </tbody>
 </table>
@@ -754,7 +754,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 130 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 131 attributed candidates are tracked.
 - **Location discovery:** round completed 14 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

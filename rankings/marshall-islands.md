@@ -150,31 +150,31 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-cigar"><b>hashgraph-online/hol-cigar</b></a><br><sub>Open-source context engineering protocol for AI agents: governed retrieval, bounded multi-agent handoffs, MCP, provenan…</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">3</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hashnet-mcp-js"><b>hashgraph-online/hashnet-mcp-js</b></a><br><sub>Universal MCP Server for finding + connecting to agents anywhere on the planet. https://hol.org/mcp</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/ai-plugin-scanner-action"><b>hashgraph-online/ai-plugin-scanner-action</b></a><br><sub>HOL AI Plugin Scanner GitHub Action</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/Naville.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Naville/LLVMECS"><b>Naville/LLVMECS</b></a><br><sub>Exposing ObjC Class Structures from LLVM</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/hol-cigar"><b>hashgraph-online/hol-cigar</b></a><br><sub>Open-source context engineering protocol for AI agents: governed retrieval, bounded multi-agent handoffs, MCP, provenan…</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">3</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">23</td>

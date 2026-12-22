@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/xusenlin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xusenlin/workavera"><b>xusenlin/workavera</b></a><br><sub>🌻Workavera is a self-hosted AI team workspace that connects conversations, knowledge, relationships, projects, tasks,…</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
