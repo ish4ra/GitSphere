@@ -6,9 +6,9 @@
 "terms": {"count":83,"fingerprint":"83:f4b6730a"},
 "termIndex": 15,
 "specIndex": 0,
-"active": {"term":"Lusaka","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-10T11:22:04Z","2022-02-28T05:03:05Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-10T11:22:03Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T22:44:06.573Z","stats":{"splits":29,"leaves":28,"pages":61}},
+"active": {"term":"Lusaka","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-10T11:22:03Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T22:44:06.573Z","stats":{"splits":29,"leaves":29,"pages":67}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":244,"pages":185,"accounts":5313},
+"stats": {"requests":250,"pages":191,"accounts":5580},
 "updatedAt": "2026-12-18T19:54:46.859Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 709</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/abdoufermat5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdoufermat5/unix-and-linux-sysadmin-notes"><b>abdoufermat5/unix-and-linux-sysadmin-notes</b></a><br><sub>Unix and Linux system administration handbook by Evi Nemeth Garth Snyder Trent R. Hein Ben Whaley Dan Mackin</sub></td>
 <td align="right"><b>496</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td>Shell</td>
 </tr>
 <tr>

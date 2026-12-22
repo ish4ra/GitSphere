@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>221</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;104k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>221</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;105k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AD.json">JSON</a>
 
 </div>
 
@@ -251,21 +251,21 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/DiogoPires2003"><img src="https://avatars.githubusercontent.com/u/181859353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiogoPires2003"><b>Diogo Filipe Alves Pires</b></a><br><sub>&#64;DiogoPires2003 · 6 followers</sub></td>
+<td align="right"><b>386</b></td>
+<td align="right">124</td>
+<td align="right">54</td>
+<td align="right">32</td>
+<td align="right">165</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/akurkin"><img src="https://avatars.githubusercontent.com/u/88654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akurkin"><b>Alex Kurkin</b></a><br><sub>&#64;akurkin · 44 followers</sub></td>
 <td align="right"><b>369</b></td>
 <td align="right">341</td>
 <td align="right">27</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/DiogoPires2003"><img src="https://avatars.githubusercontent.com/u/181859353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiogoPires2003"><b>Diogo Filipe Alves Pires</b></a><br><sub>&#64;DiogoPires2003 · 6 followers</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">113</td>
-<td align="right">46</td>
-<td align="right">23</td>
-<td align="right">146</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -1088,10 +1088,10 @@
 | 🥉 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **190** | #3 |
 | 4 | [Adrià Carrera](https://github.com/AdriaCarrera) <sub>&#64;AdriaCarrera</sub> | **118** | #22 |
 | 5 | [Dani Martin Jimenez](https://github.com/damarnez) <sub>&#64;damarnez</sub> | **35** | #39 |
-| 6 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **32** | #50 |
-| 7 | [George Agapov](https://github.com/georgeee) <sub>&#64;georgeee</sub> | **29** | #29 |
-| 8 | [Salvador Gironès Gil](https://github.com/sgirones) <sub>&#64;sgirones</sub> | **24** | #49 |
-| 9 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **23** | #27 |
+| 6 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **32** | #26 |
+| 7 | [Mykola Marzhan](https://github.com/delgod) <sub>&#64;delgod</sub> | **32** | #50 |
+| 8 | [George Agapov](https://github.com/georgeee) <sub>&#64;georgeee</sub> | **29** | #29 |
+| 9 | [Salvador Gironès Gil](https://github.com/sgirones) <sub>&#64;sgirones</sub> | **24** | #49 |
 | 10 | [Jorge Arco](https://github.com/jorge07) <sub>&#64;jorge07</sub> | **18** | #41 |
 
 </details>
@@ -1103,7 +1103,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Andrey Antukh](https://github.com/niwinz) <sub>&#64;niwinz</sub> | **398** | #3 |
 | 🥈 | [Adrian Mastronardi](https://github.com/AdrianMastronardi) <sub>&#64;AdrianMastronardi</sub> | **231** | #5 |
-| 🥉 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **146** | #27 |
+| 🥉 | [Diogo Filipe Alves Pires](https://github.com/DiogoPires2003) <sub>&#64;DiogoPires2003</sub> | **165** | #26 |
 | 4 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **139** | #10 |
 | 5 | [Nathan Zylbersztejn](https://github.com/znat) <sub>&#64;znat</sub> | **44** | #4 |
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **40** | #8 |

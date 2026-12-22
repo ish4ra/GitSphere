@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>90</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;88 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>90</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;89 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DM.json">JSON</a>
 
 </div>
 
@@ -59,16 +59,16 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/xeno3dev"><img src="https://avatars.githubusercontent.com/u/247420497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeno3dev"><b>Aylon Johnson</b></a><br><sub>&#64;xeno3dev</sub></td>
+<td><a href="https://github.com/Nexxus-LMT"><img src="https://avatars.githubusercontent.com/u/64750108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nexxus-LMT"><b>WaitukuNexx</b></a><br><sub>&#64;Nexxus-LMT</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">15</td>
+<td align="right">210</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/Nexxus-LMT"><img src="https://avatars.githubusercontent.com/u/64750108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nexxus-LMT"><b>WaitukuNexx</b></a><br><sub>&#64;Nexxus-LMT</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">209</td>
+<td><a href="https://github.com/xeno3dev"><img src="https://avatars.githubusercontent.com/u/247420497?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeno3dev"><b>Aylon Johnson</b></a><br><sub>&#64;xeno3dev</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">15</td>
 <td><sub>Dominica</sub></td>
 </tr>
 <tr>

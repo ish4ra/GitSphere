@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/superhero-ui"><b>aeternity/superhero-ui</b></a><br><sub>Superhero UI</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">19</td>
+<td align="right">18</td>
 <td>Vue</td>
 </tr>
 <tr>

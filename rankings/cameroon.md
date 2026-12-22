@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 833</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/landing-pages"><b>ln-dev7/landing-pages</b></a><br><sub>Open-source landing pages with a personality of their own.</sub></td>
-<td align="right"><b>532</b></td>
-<td align="right">80</td>
+<td align="right"><b>538</b></td>
+<td align="right">79</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 23 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 4 of 115 in round 1.
+- **Location discovery:** term 7 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

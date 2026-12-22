@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 807</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 815</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/AmirulAndalib"><img src="https://avatars.githubusercontent.com/u/86344856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirulAndalib"><b>M Amirul</b></a><br><sub>&#64;AmirulAndalib</sub></td>
 <td align="right"><b>478</b></td>
-<td align="right">5,270</td>
+<td align="right">5,269</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/parndt"><img src="https://avatars.githubusercontent.com/u/10128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parndt"><b>Philip Arndt</b></a><br><sub>&#64;parndt</sub></td>
-<td align="right"><b>453</b></td>
+<td align="right"><b>452</b></td>
 <td align="right">340</td>
 <td><sub>🇳🇿 Aotearoa New Zealand</sub></td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/NZKoz"><img src="https://avatars.githubusercontent.com/u/197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NZKoz"><b>Michael Koziarski</b></a><br><sub>&#64;NZKoz</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">40</td>
 <td><sub>Wellington, New Zealand</sub></td>
 </tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/joshk"><img src="https://avatars.githubusercontent.com/u/8701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshk"><b>Josh Kalderimis</b></a><br><sub>&#64;joshk</sub></td>
-<td align="right"><b>404</b></td>
+<td align="right"><b>403</b></td>
 <td align="right">46</td>
 <td><sub>Wellington, NZ</sub></td>
 </tr>
@@ -852,9 +852,9 @@
 | 218 | [tbotnz](https://github.com/tbotnz) <sub>&#64;tbotnz</sub> | **139** | 85 | <sub>New Zealand</sub> |
 | 219 | [Emanuel Rabina](https://github.com/ultraq) <sub>&#64;ultraq</sub> | **138** | 65 | <sub>New Zealand</sub> |
 | 220 | [Simon Swain](https://github.com/simonswain) <sub>&#64;simonswain</sub> | **138** | 43 | <sub>New Zealand</sub> |
-| 221 | [Tony Li](https://github.com/crazytonyli) <sub>&#64;crazytonyli</sub> | **137** | 37 | <sub>Wellington, New Zealand</sub> |
-| 222 | [Andrew Crump](https://github.com/acrmp) <sub>&#64;acrmp</sub> | **137** | 23 | <sub>New Zealand</sub> |
-| 223 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **136** | 99 | <sub>Tauranga, New Zealand</sub> |
+| 221 | [Andrew Crump](https://github.com/acrmp) <sub>&#64;acrmp</sub> | **137** | 23 | <sub>New Zealand</sub> |
+| 222 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **136** | 99 | <sub>Tauranga, New Zealand</sub> |
+| 223 | [Tony Li](https://github.com/crazytonyli) <sub>&#64;crazytonyli</sub> | **136** | 37 | <sub>Wellington, New Zealand</sub> |
 | 224 | [Sanjay Govind](https://github.com/sanjay900) <sub>&#64;sanjay900</sub> | **135** | 217 | <sub>Wellington, New Zealand</sub> |
 | 225 | [Scott McKendry](https://github.com/scottmckendry) <sub>&#64;scottmckendry</sub> | **135** | 81 | <sub>New Zealand</sub> |
 | 226 | [David Winter](https://github.com/dwinter) <sub>&#64;dwinter</sub> | **135** | 72 | <sub>Wellington, New Zealand</sub> |

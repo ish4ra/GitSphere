@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 763</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 771</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1382,7 +1382,7 @@
 | 732 | [Valery Votintsev](https://github.com/codersclub) <sub>&#64;codersclub</sub> | **16** | 0 | <sub>Tallinn</sub> |
 | 733 | [Furkan Cabbar](https://github.com/ffcabbar) <sub>&#64;ffcabbar</sub> | **16** | 0 | <sub>Tallinn</sub> |
 | 734 | [Taavi Rehemägi](https://github.com/taavirehemagi) <sub>&#64;taavirehemagi</sub> | **16** | 0 | <sub>Talllinn, Estonia</sub> |
-| 735 | [Jensuuu](https://github.com/jensuuu) <sub>&#64;jensuuu</sub> | **15** | 201 | <sub>Estonia</sub> |
+| 735 | [Jensuuu](https://github.com/jensuuu) <sub>&#64;jensuuu</sub> | **15** | 202 | <sub>Estonia</sub> |
 | 736 | [Madis Kõosaar](https://github.com/madkoo) <sub>&#64;madkoo</sub> | **15** | 75 | <sub>Estonia</sub> |
 | 737 | [Mohamed Ragab](https://github.com/MohamedRagabAnas) <sub>&#64;MohamedRagabAnas</sub> | **15** | 65 | <sub>Estonia</sub> |
 | 738 | [Vladislav](https://github.com/baimurzin) <sub>&#64;baimurzin</sub> | **15** | 63 | <sub>Tallin, Estonia</sub> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 583</sub> |
+| <a href="../burkina-faso.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/burkina-faso.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 586</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>583</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>586</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;60k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BF.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–583
+### Ranks 101–586
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–583</b></summary>
+<summary><b>Ranks 501–586</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1431,8 +1431,11 @@
 | 579 | [Noufou Traoré](https://github.com/Noufouyoung) <sub>&#64;Noufouyoung</sub> | **1** | 0 | 0 | 0 | 0 |
 | 580 | [OUEDRAOGO Moubarak](https://github.com/omkoued) <sub>&#64;omkoued</sub> | **1** | 0 | 0 | 0 | 0 |
 | 581 | [Orynta Labs](https://github.com/oryntalabs) <sub>&#64;oryntalabs</sub> | **1** | 0 | 0 | 0 | 0 |
-| 582 | [BORO SIMON](https://github.com/simonboro-svs) <sub>&#64;simonboro-svs</sub> | **1** | 0 | 0 | 0 | 0 |
-| 583 | [THeBID](https://github.com/thebid-sarl) <sub>&#64;thebid-sarl</sub> | **1** | 0 | 0 | 0 | 0 |
+| 582 | [PCIM-INTS](https://github.com/pcimints-collab) <sub>&#64;pcimints-collab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 583 | [Pierre THIOMBIANO](https://github.com/pierrethiom-cyber) <sub>&#64;pierrethiom-cyber</sub> | **1** | 0 | 0 | 0 | 0 |
+| 584 | [anywebagency](https://github.com/romanosbambara-hub) <sub>&#64;romanosbambara-hub</sub> | **1** | 0 | 0 | 0 | 0 |
+| 585 | [BORO SIMON](https://github.com/simonboro-svs) <sub>&#64;simonboro-svs</sub> | **1** | 0 | 0 | 0 | 0 |
+| 586 | [THeBID](https://github.com/thebid-sarl) <sub>&#64;thebid-sarl</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1496,10 +1499,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,011 of 1,056 discovered developers (45 awaiting measurement).
+- **Measured:** 1,021 of 1,056 discovered developers (35 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 112 of 115 in round 1.
+- **Location discovery:** term 115 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

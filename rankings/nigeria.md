@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 870</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/BolajiAyodeji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BolajiAyodeji/technical-writing-template"><b>BolajiAyodeji/technical-writing-template</b></a><br><sub>:unicorn: A sample template with guidelines for writing technical articles.</sub></td>
 <td align="right"><b>527</b></td>
-<td align="right">115</td>
+<td align="right">116</td>
 <td>—</td>
 </tr>
 <tr>

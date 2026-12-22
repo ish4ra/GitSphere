@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 751</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Voice-Recorder"><b>SimpleMobileTools/Simple-Voice-Recorder</b></a><br><sub>An easy way of recording any discussion or sounds without ads or internet access</sub></td>
 <td align="right"><b>535</b></td>
-<td align="right">153</td>
+<td align="right">152</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Draw"><b>SimpleMobileTools/Simple-Draw</b></a><br><sub>A canvas you can draw on with different colors.</sub></td>
 <td align="right"><b>534</b></td>
-<td align="right">182</td>
+<td align="right">181</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -453,14 +453,14 @@
 <td align="right">62</td>
 <td><img src="https://github.com/JurajNyiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JurajNyiri/pytapo"><b>JurajNyiri/pytapo</b></a><br><sub>Python library for communication with Tapo Cameras</sub></td>
 <td align="right"><b>508</b></td>
-<td align="right">111</td>
+<td align="right">112</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/igm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igm/sockjs-go"><b>igm/sockjs-go</b></a><br><sub>WebSocket emulation - Go server library</sub></td>
 <td align="right"><b>505</b></td>
-<td align="right">96</td>
+<td align="right">97</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -486,24 +486,24 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
+<td align="right"><b>496</b></td>
+<td align="right">47</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/SourceCode-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SourceCode-AI/aura"><b>SourceCode-AI/aura</b></a><br><sub>Python source code auditing and static analysis on a large scale</sub></td>
 <td align="right"><b>495</b></td>
 <td align="right">29</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/ocerman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocerman/zenpower"><b>ocerman/zenpower</b></a><br><sub>Zenpower is Linux kernel driver for reading temperature, voltage(SVI2), current(SVI2) and power(SVI2) for AMD Zen famil…</sub></td>
 <td align="right"><b>493</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
-<td align="right"><b>493</b></td>
-<td align="right">46</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">70</td>

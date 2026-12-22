@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 892</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 902</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/LazarShockX"><img src="https://avatars.githubusercontent.com/u/119409854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LazarShockX"><b>LazarShockX</b></a><br><sub>&#64;LazarShockX</sub></td>
-<td align="right"><b>456</b></td>
+<td align="right"><b>455</b></td>
 <td align="right">23</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -535,22 +535,22 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/steffanjensen"><img src="https://avatars.githubusercontent.com/u/13394970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steffanjensen"><b>Steffan Jensen</b></a><br><sub>&#64;steffanjensen</sub></td>
+<td align="right"><b>419</b></td>
+<td align="right">121</td>
+<td><sub>Denmark</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/porsager"><img src="https://avatars.githubusercontent.com/u/1288405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/porsager"><b>Rasmus Porsager</b></a><br><sub>&#64;porsager</sub></td>
 <td align="right"><b>418</b></td>
 <td align="right">132</td>
 <td><sub>Copenhagen</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
-<td><a href="https://github.com/steffanjensen"><img src="https://avatars.githubusercontent.com/u/13394970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steffanjensen"><b>Steffan Jensen</b></a><br><sub>&#64;steffanjensen</sub></td>
-<td align="right"><b>418</b></td>
-<td align="right">121</td>
-<td><sub>Denmark</sub></td>
-</tr>
-<tr>
 <td align="right">76</td>
 <td><a href="https://github.com/Daniele-Cangi"><img src="https://avatars.githubusercontent.com/u/217463740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniele-Cangi"><b>DaC</b></a><br><sub>&#64;Daniele-Cangi</sub></td>
-<td align="right"><b>410</b></td>
+<td align="right"><b>409</b></td>
 <td align="right">32</td>
 <td><sub>Denmark</sub></td>
 </tr>

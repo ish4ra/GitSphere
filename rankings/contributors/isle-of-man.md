@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/PurpleSentinel"><img src="https://avatars.githubusercontent.com/u/199351535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PurpleSentinel"><b>Mark Rodman</b></a><br><sub>&#64;PurpleSentinel · 1 followers</sub></td>
-<td align="right"><b>1,515</b></td>
-<td align="right">846</td>
-<td align="right">347</td>
+<td align="right"><b>1,600</b></td>
+<td align="right">895</td>
+<td align="right">365</td>
 <td align="right">0</td>
-<td align="right">307</td>
+<td align="right">325</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -986,7 +986,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **347** | #3 |
+| 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **365** | #3 |
 | 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **207** | #8 |
 | 🥉 | [OmniChief](https://github.com/OmniChief) <sub>&#64;OmniChief</sub> | **154** | #6 |
 | 4 | [Bassem Hesham](https://github.com/sico-vibes) <sub>&#64;sico-vibes</sub> | **108** | #2 |
@@ -1022,7 +1022,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **307** | #3 |
+| 🥇 | [Mark Rodman](https://github.com/PurpleSentinel) <sub>&#64;PurpleSentinel</sub> | **325** | #3 |
 | 🥈 | [Paul Barrett](https://github.com/bazauto) <sub>&#64;bazauto</sub> | **161** | #8 |
 | 🥉 | [Kieran](https://github.com/K1erans) <sub>&#64;K1erans</sub> | **36** | #10 |
 | 4 | [Shane Wilson](https://github.com/shanewilson02) <sub>&#64;shanewilson02</sub> | **24** | #33 |

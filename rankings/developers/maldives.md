@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Mohamed Mafaaz](https://github.com/mafuth) <sub>&#64;mafuth</sub> | **10** | 50 | <sub>Maldives</sub> |
-| 102 | [Mifzaal Abdul Bari](https://github.com/islandboymv) <sub>&#64;islandboymv</sub> | **10** | 32 | <sub>Malé, Maldives</sub> |
+| 102 | [Mifzaal Abdul Bari](https://github.com/islandboymv) <sub>&#64;islandboymv</sub> | **10** | 38 | <sub>Malé, Maldives</sub> |
 | 103 | [Nauf](https://github.com/alinauf) <sub>&#64;alinauf</sub> | **10** | 23 | <sub>Maldives</sub> |
 | 104 | [OT](https://github.com/OTonGitHub) <sub>&#64;OTonGitHub</sub> | **10** | 23 | <sub>Maldives</sub> |
 | 105 | [Nauf](https://github.com/naufudge) <sub>&#64;naufudge</sub> | **10** | 22 | <sub>Maldives</sub> |
@@ -798,7 +798,7 @@
 | 164 | [Jack Smith](https://github.com/jacksmith117) <sub>&#64;jacksmith117</sub> | **6** | 1 | <sub>Maldives</sub> |
 | 165 | [JNJBBATPT](https://github.com/jnjbbatpt) <sub>&#64;jnjbbatpt</sub> | **6** | 0 | <sub>Maldives</sub> |
 | 166 | [Mohamed Shadhaan](https://github.com/byytelope) <sub>&#64;byytelope</sub> | **5** | 33 | <sub>Hithadhoo, Addu City, Maldives</sub> |
-| 167 | [Shazin](https://github.com/xSil3nt) <sub>&#64;xSil3nt</sub> | **5** | 31 | <sub>Male&#39;, Maldives</sub> |
+| 167 | [Shazin](https://github.com/xSil3nt) <sub>&#64;xSil3nt</sub> | **5** | 32 | <sub>Male&#39;, Maldives</sub> |
 | 168 | [Abdulla Musthafa](https://github.com/kolity) <sub>&#64;kolity</sub> | **5** | 22 | <sub>Maldives</sub> |
 | 169 | [IYR3775](https://github.com/IYR3775) <sub>&#64;IYR3775</sub> | **5** | 20 | <sub>Maldives</sub> |
 | 170 | [ForeignStyle](https://github.com/foreignstyle) <sub>&#64;foreignstyle</sub> | **5** | 15 | <sub>Maldives</sub> |

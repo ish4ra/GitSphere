@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 749</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 756</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;166k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RS.json">JSON</a>
 
 </div>
 
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/wiresock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wiresock/ndisapi"><b>wiresock/ndisapi</b></a><br><sub>C/C++ and .NET interfaces to Windows Packet Filter (WinpkFilter). Inspect, filter, modify, and inject network packets f…</sub></td>
-<td align="right"><b>552</b></td>
+<td align="right"><b>553</b></td>
 <td align="right">103</td>
 <td>C++</td>
 </tr>
@@ -621,7 +621,7 @@
 <td align="right">86</td>
 <td><img src="https://github.com/proffesor-for-testing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/proffesor-for-testing/agentic-qe"><b>proffesor-for-testing/agentic-qe</b></a><br><sub>Agentic QE Fleet is an open-source AI-powered QA/QE platform designed for use with Coding Agents (works best with Claud…</sub></td>
 <td align="right"><b>550</b></td>
-<td align="right">109</td>
+<td align="right">110</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/whaleyxbt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/whaleyxbt/patchright-enhanced"><b>whaleyxbt/patchright-enhanced</b></a><br><sub>Browser automation toolkit for QA, monitoring and internal workflows</sub></td>
-<td align="right"><b>519</b></td>
+<td align="right"><b>520</b></td>
 <td align="right">97</td>
 <td>TypeScript</td>
 </tr>

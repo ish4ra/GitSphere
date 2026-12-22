@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/Miernixmarnix"><img src="https://avatars.githubusercontent.com/u/166621958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miernixmarnix"><b>Marnix</b></a><br><sub>&#64;Miernixmarnix</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">7</td>
+<td><sub>pos chiquito</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/hendrytromp"><img src="https://avatars.githubusercontent.com/u/77128918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hendrytromp"><b>Hendry Tromp</b></a><br><sub>&#64;hendrytromp</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Aruba</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><a href="https://github.com/Miernixmarnix"><img src="https://avatars.githubusercontent.com/u/166621958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miernixmarnix"><b>Marnix</b></a><br><sub>&#64;Miernixmarnix</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>pos chiquito</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>

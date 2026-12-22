@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 743</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,667</b></td>
+<td align="right"><b>15,668</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -640,51 +640,51 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/jeijei4"><img src="https://avatars.githubusercontent.com/u/21228328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeijei4"><b>JeiHO</b></a><br><sub>&#64;jeijei4</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">178</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/ericksc"><img src="https://avatars.githubusercontent.com/u/20059518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericksc"><b>Erick Salas-Chaverri</b></a><br><sub>&#64;ericksc</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">121</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/jeanlescure"><img src="https://avatars.githubusercontent.com/u/3330339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeanlescure"><b>Jean Lescure</b></a><br><sub>&#64;jeanlescure</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">112</td>
 <td><sub>Heredia, Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/AlexVillegasC"><img src="https://avatars.githubusercontent.com/u/10466813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexVillegasC"><b>Alex Villegas</b></a><br><sub>&#64;AlexVillegasC</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">81</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/xavier506"><img src="https://avatars.githubusercontent.com/u/5632966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xavier506"><b>Xavier Fernandez</b></a><br><sub>&#64;xavier506</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">78</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/jeffesquivels"><img src="https://avatars.githubusercontent.com/u/4045494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeffesquivels"><b>Jeffrey Esquivel Sibaja</b></a><br><sub>&#64;jeffesquivels</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">36</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Valeria-Romero"><img src="https://avatars.githubusercontent.com/u/69942528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valeria-Romero"><b>Valeria Romero</b></a><br><sub>&#64;Valeria-Romero</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">230</td>
+<td><sub>Costa Rica</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/jeijei4"><img src="https://avatars.githubusercontent.com/u/21228328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeijei4"><b>JeiHO</b></a><br><sub>&#64;jeijei4</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">178</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,199 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,219 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -154,9 +154,9 @@
 <td align="right">15</td>
 <td><a href="https://github.com/Ulrico972"><img src="https://avatars.githubusercontent.com/u/24393953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ulrico972"><b>Ulrich Giberné</b></a><br><sub>&#64;Ulrico972 · 2 followers</sub></td>
 <td align="right"><b>169</b></td>
-<td align="right">110</td>
+<td align="right">108</td>
 <td align="right">9</td>
-<td align="right">50</td>
+<td align="right">52</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -772,7 +772,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **50** | #15 |
+| 🥇 | [Ulrich Giberné](https://github.com/Ulrico972) <sub>&#64;Ulrico972</sub> | **52** | #15 |
 | 🥈 | [void216](https://github.com/docVoid) <sub>&#64;docVoid</sub> | **18** | #6 |
 | 🥉 | [jnnkp](https://github.com/jnnkp) <sub>&#64;jnnkp</sub> | **10** | #29 |
 | 4 | [Jorge Dias](https://github.com/diasjorge) <sub>&#64;diasjorge</sub> | **9** | #3 |

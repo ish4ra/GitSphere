@@ -977,11 +977,11 @@
 | 141 | [PrestonTarlue](https://github.com/PrestonTarlue) <sub>&#64;PrestonTarlue</sub> | **19** | 13 | 0 | 0 | 0 |
 | 142 | [Emmanuel M. Peters](https://github.com/epeters2-byui) <sub>&#64;epeters2-byui</sub> | **18** | 16 | 0 | 0 | 0 |
 | 143 | [Joseph B. Hills](https://github.com/J27-git) <sub>&#64;J27-git</sub> | **18** | 16 | 0 | 0 | 0 |
-| 144 | [Jerry Keah Senapo](https://github.com/jerry-web-2025) <sub>&#64;jerry-web-2025</sub> | **17** | 15 | 0 | 0 | 0 |
-| 145 | [David Klanyon Twoe](https://github.com/Klanyon) <sub>&#64;Klanyon</sub> | **17** | 15 | 0 | 0 | 0 |
-| 146 | [Tess-Mammie Solutions](https://github.com/tessa28-bit) <sub>&#64;tessa28-bit</sub> | **17** | 14 | 0 | 0 | 0 |
-| 147 | [aboubacar8961](https://github.com/aboubacar8961) <sub>&#64;aboubacar8961</sub> | **17** | 13 | 1 | 0 | 0 |
-| 148 | [James Esil Holder](https://github.com/holderj-dev) <sub>&#64;holderj-dev</sub> | **17** | 2 | 0 | 0 | 0 |
+| 144 | [James Esil Holder](https://github.com/holderj-dev) <sub>&#64;holderj-dev</sub> | **18** | 2 | 0 | 0 | 0 |
+| 145 | [Jerry Keah Senapo](https://github.com/jerry-web-2025) <sub>&#64;jerry-web-2025</sub> | **17** | 15 | 0 | 0 | 0 |
+| 146 | [David Klanyon Twoe](https://github.com/Klanyon) <sub>&#64;Klanyon</sub> | **17** | 15 | 0 | 0 | 0 |
+| 147 | [Tess-Mammie Solutions](https://github.com/tessa28-bit) <sub>&#64;tessa28-bit</sub> | **17** | 14 | 0 | 0 | 0 |
+| 148 | [aboubacar8961](https://github.com/aboubacar8961) <sub>&#64;aboubacar8961</sub> | **17** | 13 | 1 | 0 | 0 |
 | 149 | [William T. Johnson Jr](https://github.com/Williamgithubit) <sub>&#64;Williamgithubit</sub> | **16** | 14 | 0 | 0 | 0 |
 | 150 | [Aaron Mineen](https://github.com/amineen) <sub>&#64;amineen</sub> | **16** | 14 | 0 | 0 | 0 |
 | 151 | [William H. Hallowanger Jr](https://github.com/hallo2005) <sub>&#64;hallo2005</sub> | **16** | 14 | 0 | 0 | 0 |
@@ -989,13 +989,13 @@
 | 153 | [Zanser King](https://github.com/kingzanser55-lib) <sub>&#64;kingzanser55-lib</sub> | **16** | 10 | 0 | 0 | 0 |
 | 154 | [Shadrach Saydee](https://github.com/Shadrach1329) <sub>&#64;Shadrach1329</sub> | **16** | 10 | 0 | 0 | 0 |
 | 155 | [Teage](https://github.com/Teage) <sub>&#64;Teage</sub> | **16** | 10 | 1 | 0 | 0 |
-| 156 | [Harrison Freeman](https://github.com/HarrisonLib) <sub>&#64;HarrisonLib</sub> | **16** | 0 | 0 | 0 | 0 |
-| 157 | [Favor Tour](https://github.com/FavorTour2-coder) <sub>&#64;FavorTour2-coder</sub> | **15** | 13 | 0 | 0 | 0 |
-| 158 | [BrainWise](https://github.com/BrainWise) <sub>&#64;BrainWise</sub> | **15** | 13 | 0 | 0 | 0 |
-| 159 | [Christian Emenike](https://github.com/mysterioux) <sub>&#64;mysterioux</sub> | **15** | 12 | 0 | 0 | 0 |
-| 160 | [Darius Youconto Taye](https://github.com/Darius-dev998) <sub>&#64;Darius-dev998</sub> | **15** | 12 | 0 | 0 | 0 |
-| 161 | [Tom N. Nyenneh](https://github.com/nyenneh) <sub>&#64;nyenneh</sub> | **15** | 10 | 0 | 0 | 0 |
-| 162 | [Joey Bright](https://github.com/joeybright53) <sub>&#64;joeybright53</sub> | **15** | 4 | 7 | 0 | 0 |
+| 156 | [Favor Tour](https://github.com/FavorTour2-coder) <sub>&#64;FavorTour2-coder</sub> | **15** | 13 | 0 | 0 | 0 |
+| 157 | [BrainWise](https://github.com/BrainWise) <sub>&#64;BrainWise</sub> | **15** | 13 | 0 | 0 | 0 |
+| 158 | [Christian Emenike](https://github.com/mysterioux) <sub>&#64;mysterioux</sub> | **15** | 12 | 0 | 0 | 0 |
+| 159 | [Darius Youconto Taye](https://github.com/Darius-dev998) <sub>&#64;Darius-dev998</sub> | **15** | 12 | 0 | 0 | 0 |
+| 160 | [Tom N. Nyenneh](https://github.com/nyenneh) <sub>&#64;nyenneh</sub> | **15** | 10 | 0 | 0 | 0 |
+| 161 | [Joey Bright](https://github.com/joeybright53) <sub>&#64;joeybright53</sub> | **15** | 4 | 7 | 0 | 0 |
+| 162 | [Harrison Freeman](https://github.com/HarrisonLib) <sub>&#64;HarrisonLib</sub> | **15** | 0 | 0 | 0 | 0 |
 | 163 | [Roman Yeboah](https://github.com/princeyeaboah) <sub>&#64;princeyeaboah</sub> | **14** | 13 | 0 | 0 | 0 |
 | 164 | [Augustus Wrobeh Jr.](https://github.com/augustuswrobeh75-sys) <sub>&#64;augustuswrobeh75-sys</sub> | **14** | 12 | 0 | 0 | 0 |
 | 165 | [Aaron Morris Devine](https://github.com/Aaron517162) <sub>&#64;Aaron517162</sub> | **14** | 11 | 0 | 0 | 0 |

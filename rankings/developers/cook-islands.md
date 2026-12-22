@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>34</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;43 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>34</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;41 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CK.json">JSON</a>
 
 </div>
 
@@ -38,24 +38,24 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/FriedKhan"><img src="https://avatars.githubusercontent.com/u/19413019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FriedKhan"><b>Fried</b></a><br><sub>&#64;FriedKhan</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">4</td>
-<td><sub>Cook Islands</sub></td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/batmansmaster"><img src="https://avatars.githubusercontent.com/u/25300845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batmansmaster"><b>batmansmaster</b></a><br><sub>&#64;batmansmaster</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">7</td>
 <td><sub>Cook Islands</sub></td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">4</td>
 <td><a href="https://github.com/kortizol2"><img src="https://avatars.githubusercontent.com/u/129897649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kortizol2"><b>Joshua Harris</b></a><br><sub>&#64;kortizol2</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">15</td>
 <td><sub>North Megantown, Cook Islands</sub></td>
+</tr>
+<tr>
+<td align="right">5</td>
+<td><a href="https://github.com/FriedKhan"><img src="https://avatars.githubusercontent.com/u/19413019?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FriedKhan"><b>Fried</b></a><br><sub>&#64;FriedKhan</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">4</td>
+<td><sub>Cook Islands</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>

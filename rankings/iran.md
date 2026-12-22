@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/bkhezry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bkhezry/weather"><b>bkhezry/weather</b></a><br><sub>⛈ Weather app with OpenWeatherMap API</sub></td>
-<td align="right"><b>544</b></td>
+<td align="right"><b>545</b></td>
 <td align="right">198</td>
 <td>Java</td>
 </tr>
@@ -382,21 +382,21 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/Ali-Azmoud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ali-Azmoud/flutter_xlider"><b>Ali-Azmoud/flutter&#95;xlider</b></a><br><sub>A material design slider and range slider with rtl support and lots of options and customization for flutter</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>522</b></td>
 <td align="right">181</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/majidh1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majidh1/iranianNationalCode"><b>majidh1/iranianNationalCode</b></a><br><sub>NationalCode - CodeMelli Generator &amp; Validator</sub></td>
-<td align="right"><b>514</b></td>
-<td align="right">13</td>
+<td align="right"><b>517</b></td>
+<td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/vfarid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vfarid/cf-ip-scanner"><b>vfarid/cf-ip-scanner</b></a><br><sub>Cloudflare IP Scanner</sub></td>
-<td align="right"><b>510</b></td>
+<td align="right"><b>511</b></td>
 <td align="right">233</td>
 <td>JavaScript</td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/Incognito-Coder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Incognito-Coder/tx-ui"><b>Incognito-Coder/tx-ui</b></a><br><sub>Advanced Xray Panel Support Multi Protocols and External Nodes</sub></td>
-<td align="right"><b>503</b></td>
+<td align="right"><b>504</b></td>
 <td align="right">92</td>
 <td>JavaScript</td>
 </tr>
@@ -744,7 +744,7 @@
 | Kotlin | 5 | ██▋ | 23k | #1 <a href="https://github.com/amir1376/ab-download-manager">amir1376/ab-download-manager</a> |
 | Java | 3 | █▋ | 3.3k | #7 <a href="https://github.com/The404Hacking/AndroRAT">The404Hacking/AndroRAT</a> |
 | Jupyter Notebook | 2 | █▏ | 1.1k | #42 <a href="https://github.com/irbigdata/data-dockerfiles">irbigdata/data-dockerfiles</a> |
-| Dart | 2 | █▏ | 980 | #52 <a href="https://github.com/Ali-Azmoud/flutter_xlider">Ali-Azmoud/flutter&#95;xlider</a> |
+| Dart | 2 | █▏ | 979 | #52 <a href="https://github.com/Ali-Azmoud/flutter_xlider">Ali-Azmoud/flutter&#95;xlider</a> |
 | PowerShell | 2 | █▏ | 960 | #47 <a href="https://github.com/B3hnamR/PsiphonOverMITM">B3hnamR/PsiphonOverMITM</a> |
 | C | 1 | ▌ | 1.3k | #15 <a href="https://github.com/KaisenAmin/c_std">KaisenAmin/c&#95;std</a> |
 | Lua | 1 | ▌ | 905 | #24 <a href="https://github.com/artart222/CodeArt">artart222/CodeArt</a> |

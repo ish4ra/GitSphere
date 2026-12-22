@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 786</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 795</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/alphaonex86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alphaonex86/Ultracopier"><b>alphaonex86/Ultracopier</b></a><br><sub>Ultracopier acts as a replacement for files copy dialogs. Features: play/pause, speed limitation, on-error resume, erro…</sub></td>
-<td align="right"><b>527</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">96</td>
 <td>C++</td>
 </tr>
@@ -612,73 +612,73 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><img src="https://github.com/owen2345.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owen2345/camaleon-ecommerce"><b>owen2345/camaleon-ecommerce</b></a><br><sub>This is an ecommerce plugin for CAMALEON CMS</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">21</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><img src="https://github.com/Snifer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Snifer/SniferL4bs"><b>Snifer/SniferL4bs</b></a><br><sub>Todos los scripts y locuras del Blog SniferL4bs que sean desarrollados vendran en esta pequeña sección dedicada</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">9</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><img src="https://github.com/IA-Programming.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/IA-Programming/mcp-images"><b>IA-Programming/mcp-images</b></a><br><sub>## MCP-Images Looking for a powerful image processing server? MCP Server-Image provides enterprise-grade image handling…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><img src="https://github.com/python-la-paz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/python-la-paz/100-dias-de-python"><b>python-la-paz/100-dias-de-python</b></a><br><sub>Repositorio publico del reto #100diasdepython. Retos y soluciones</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><img src="https://github.com/mauforonda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauforonda/covid19-bolivia"><b>mauforonda/covid19-bolivia</b></a> <sub>archived</sub><br><sub>Series de tiempo de casos de covid-19 en Bolivia</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><img src="https://github.com/mauriciobarroso.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauriciobarroso/button"><b>mauriciobarroso/button</b></a><br><sub>Button Driver for Tactile Switches Buttons Compatible with ESP-IDF and STM32CubeIDE</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Raxorg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Raxorg/Alejandria"><b>Raxorg/Alejandria</b></a><br><sub>Ultimate learning place for libGDX capabilities</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">4</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/luifermoron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luifermoron/ocrFireflyMobile"><b>luifermoron/ocrFireflyMobile</b></a><br><sub>Automate your Firefly transactions⚡</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/willmanduran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/willmanduran/phonedrop"><b>willmanduran/phonedrop</b></a><br><sub>Transfer files to your phone via QR over a local network. Ultra thin and fast.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/yracnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yracnet/vite-plugin-remix"><b>yracnet/vite-plugin-remix</b></a> <sub>archived</sub><br><sub>Plugin for ViteJS for RemixJS Framework</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><img src="https://github.com/owen2345.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/owen2345/camaleon-ecommerce"><b>owen2345/camaleon-ecommerce</b></a><br><sub>This is an ecommerce plugin for CAMALEON CMS</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">21</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -743,12 +743,12 @@
 | PHP | 4 | █▍ | 163 | #28 <a href="https://github.com/parkhub/envoyer-deploy">parkhub/envoyer-deploy</a> |
 | C# | 3 | █ | 128 | #27 <a href="https://github.com/jamerbi/Taskban">jamerbi/Taskban</a> |
 | Ruby | 2 | ▊ | 1.3k | #4 <a href="https://github.com/owen2345/camaleon-cms">owen2345/camaleon-cms</a> |
-| C++ | 2 | ▊ | 548 | #6 <a href="https://github.com/alphaonex86/Ultracopier">alphaonex86/Ultracopier</a> |
+| C++ | 2 | ▊ | 551 | #6 <a href="https://github.com/alphaonex86/Ultracopier">alphaonex86/Ultracopier</a> |
 | Go | 2 | ▊ | 152 | #19 <a href="https://github.com/ron86i/go-siat">ron86i/go-siat</a> |
 | Swift | 2 | ▊ | 114 | #26 <a href="https://github.com/SamuelRioTz/SimpleDisplay">SamuelRioTz/SimpleDisplay</a> |
 | Shell | 2 | ▊ | 90 | #38 <a href="https://github.com/Pericena/Doxinfo">Pericena/Doxinfo</a> |
 | CSS | 2 | ▊ | 84 | #36 <a href="https://github.com/vicsejas/fastapi-with-tailwindcss">vicsejas/fastapi-with-tailwindcss</a> |
-| HTML | 2 | ▊ | 62 | #47 <a href="https://github.com/uabarahona/blazor-tailwindcss-template">uabarahona/blazor-tailwindcss-template</a> |
+| HTML | 2 | ▊ | 61 | #47 <a href="https://github.com/uabarahona/blazor-tailwindcss-template">uabarahona/blazor-tailwindcss-template</a> |
 | Java | 2 | ▊ | 60 | #50 <a href="https://github.com/fundacionjala/enforce-sonarqube-plugin">fundacionjala/enforce-sonarqube-plugin</a> |
 | Smali | 1 | ▍ | 155 | #13 <a href="https://github.com/Pericena/Droidjack">Pericena/Droidjack</a> |
 | Typst | 1 | ▍ | 54 | #33 <a href="https://github.com/jassielof/typst-templates">jassielof/typst-templates</a> |
@@ -758,7 +758,7 @@
 | Nix | 1 | ▍ | 38 | #53 <a href="https://github.com/SergioRibera/s4rchiso-plymouth-theme">SergioRibera/s4rchiso-plymouth-theme</a> |
 | TSQL | 1 | ▍ | 33 | #62 <a href="https://github.com/asosab/esp_verbos">asosab/esp&#95;verbos</a> |
 | Component Pascal | 1 | ▍ | 30 | #68 <a href="https://github.com/alphaonex86/Supercopier">alphaonex86/Supercopier</a> |
-| Kotlin | 1 | ▍ | 22 | #92 <a href="https://github.com/luifermoron/ocrFireflyMobile">luifermoron/ocrFireflyMobile</a> |
+| Kotlin | 1 | ▍ | 22 | #91 <a href="https://github.com/luifermoron/ocrFireflyMobile">luifermoron/ocrFireflyMobile</a> |
 
 </details>
 

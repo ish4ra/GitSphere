@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;705 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>13</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;703 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AS.json">JSON</a>
 
 </div>
 
@@ -45,8 +45,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/lazzydisa"><img src="https://avatars.githubusercontent.com/u/210579037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lazzydisa"><b>DiSa</b></a><br><sub>&#64;lazzydisa · 7 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">66</td>
+<td align="right"><b>76</b></td>
+<td align="right">64</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
@@ -45,10 +45,10 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Zangetsu38"><img src="https://avatars.githubusercontent.com/u/5261759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zangetsu38"><b>Zangetsu</b></a><br><sub>&#64;Zangetsu38 · 226 followers</sub></td>
-<td align="right"><b>508</b></td>
+<td align="right"><b>528</b></td>
 <td align="right">273</td>
-<td align="right">70</td>
-<td align="right">163</td>
+<td align="right">69</td>
+<td align="right">184</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -984,7 +984,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Stan Jardani](https://github.com/stojan211287) <sub>&#64;stojan211287</sub> | **419** | #1 |
 | 🥈 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **88** | #6 |
-| 🥉 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **70** | #3 |
+| 🥉 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **69** | #3 |
 | 4 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **59** | #10 |
 | 5 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **41** | #8 |
 | 6 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #19 |
@@ -1000,7 +1000,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **163** | #3 |
+| 🥇 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **184** | #3 |
 | 🥈 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **53** | #8 |
 | 🥉 | [Thomas Heniart](https://github.com/Thomas-Heniart) <sub>&#64;Thomas-Heniart</sub> | **4** | #26 |
 | 4 | [Luke](https://github.com/intricate) <sub>&#64;intricate</sub> | **4** | #32 |

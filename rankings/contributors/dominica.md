@@ -134,19 +134,19 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/kingDebo"><img src="https://avatars.githubusercontent.com/u/58660517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingDebo"><b>Debo</b></a><br><sub>&#64;kingDebo · 6 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">8</td>
-<td align="right">4</td>
+<td><a href="https://github.com/Nexxus-LMT"><img src="https://avatars.githubusercontent.com/u/64750108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nexxus-LMT"><b>WaitukuNexx</b></a><br><sub>&#64;Nexxus-LMT · 5 followers</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Nexxus-LMT"><img src="https://avatars.githubusercontent.com/u/64750108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nexxus-LMT"><b>WaitukuNexx</b></a><br><sub>&#64;Nexxus-LMT · 4 followers</sub></td>
+<td><a href="https://github.com/kingDebo"><img src="https://avatars.githubusercontent.com/u/58660517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kingDebo"><b>Debo</b></a><br><sub>&#64;kingDebo · 6 followers</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td align="right">8</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -364,7 +364,7 @@
 | 4 | [Aylon Johnson](https://github.com/xeno3dev) <sub>&#64;xeno3dev</sub> | **17** | #4 |
 | 5 | [Clatasha](https://github.com/Clatasha) <sub>&#64;Clatasha</sub> | **11** | #2 |
 | 6 | [Courtney Warrington](https://github.com/Jumbie-Coder) <sub>&#64;Jumbie-Coder</sub> | **11** | #9 |
-| 7 | [Debo](https://github.com/kingDebo) <sub>&#64;kingDebo</sub> | **4** | #13 |
+| 7 | [Debo](https://github.com/kingDebo) <sub>&#64;kingDebo</sub> | **4** | #14 |
 | 8 | [Edmund Robinson](https://github.com/robinsonassc) <sub>&#64;robinsonassc</sub> | **1** | #17 |
 | 9 | [Elias Zabala](https://github.com/EZabala1664) <sub>&#64;EZabala1664</sub> | **1** | #20 |
 | 10 | [Esaias&#95;B](https://github.com/EsaiasBurnette) <sub>&#64;EsaiasBurnette</sub> | **1** | #24 |

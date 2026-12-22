@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -507,22 +507,22 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
+<td align="right"><b>516</b></td>
+<td align="right">97</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/mattenarle10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mattenarle10/markamd"><b>mattenarle10/markamd</b></a><br><sub>local-first markdown editor with live preview, reading mode, diagrams, themes, and context bundles.</sub></td>
 <td align="right"><b>514</b></td>
 <td align="right">39</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
-<td align="right"><b>510</b></td>
-<td align="right">88</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">72</td>
 <td><img src="https://github.com/rustaccato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustaccato/road-to-being-master-rustacean"><b>rustaccato/road-to-being-master-rustacean</b></a></td>
-<td align="right"><b>504</b></td>
+<td align="right"><b>505</b></td>
 <td align="right">130</td>
 <td>—</td>
 </tr>

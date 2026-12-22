@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ScriptKitKat"><img src="https://avatars.githubusercontent.com/u/34380354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScriptKitKat"><b>Priscilla Y</b></a><br><sub>&#64;ScriptKitKat · 14 followers</sub></td>
-<td align="right"><b>718</b></td>
-<td align="right">620</td>
-<td align="right">74</td>
+<td align="right"><b>736</b></td>
+<td align="right">631</td>
+<td align="right">80</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -197,8 +197,8 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Pxl](https://github.com/BiteTheDDDDt) <sub>&#64;BiteTheDDDDt</sub> | **174** | #2 |
-| 🥈 | [xCy](https://github.com/xcycx) <sub>&#64;xcycx</sub> | **75** | #1 |
-| 🥉 | [Priscilla Y](https://github.com/ScriptKitKat) <sub>&#64;ScriptKitKat</sub> | **74** | #3 |
+| 🥈 | [Priscilla Y](https://github.com/ScriptKitKat) <sub>&#64;ScriptKitKat</sub> | **80** | #3 |
+| 🥉 | [xCy](https://github.com/xcycx) <sub>&#64;xcycx</sub> | **75** | #1 |
 | 4 | [Jakob](https://github.com/Altidias) <sub>&#64;Altidias</sub> | **23** | #5 |
 | 5 | [j0nk0](https://github.com/j0nk0) <sub>&#64;j0nk0</sub> | **2** | #10 |
 

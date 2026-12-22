@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/android-app"><b>ivpn/android-app</b></a><br><sub>Official IVPN Android app</sub></td>
-<td align="right"><b>517</b></td>
+<td align="right"><b>519</b></td>
 <td align="right">80</td>
 <td>Kotlin</td>
 </tr>
@@ -745,7 +745,7 @@
 | C# | 2 | ▋ | 591 | #4 <a href="https://github.com/PeterKottas/DotNetCore.WindowsService">PeterKottas/DotNetCore.WindowsService</a> |
 | C | 2 | ▋ | 433 | #7 <a href="https://github.com/miohtama/python-Levenshtein">miohtama/python-Levenshtein</a> |
 | No language detected | 2 | ▋ | 162 | #19 <a href="https://github.com/gnosis/GECO">gnosis/GECO</a> |
-| Kotlin | 1 | ▎ | 517 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
+| Kotlin | 1 | ▎ | 519 | #6 <a href="https://github.com/ivpn/android-app">ivpn/android-app</a> |
 | Jupyter Notebook | 1 | ▎ | 91 | #31 <a href="https://github.com/gnosis/prediction-market-agent">gnosis/prediction-market-agent</a> |
 | TeX | 1 | ▎ | 91 | #32 <a href="https://github.com/gnosis/dex-research">gnosis/dex-research</a> |
 | Dart | 1 | ▎ | 77 | #34 <a href="https://github.com/cdharris/flutter_duration_picker">cdharris/flutter&#95;duration&#95;picker</a> |

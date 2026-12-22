@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 757</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/luiscarlosjayk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luiscarlosjayk/angular-facebook"><b>luiscarlosjayk/angular-facebook</b></a><br><sub>An Angularjs module to take approach of Facebook javascript sdk.</sub></td>
 <td align="right"><b>531</b></td>
-<td align="right">120</td>
+<td align="right">119</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/QROkes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QROkes/webinoly"><b>QROkes/webinoly</b></a><br><sub>Production NGINX made simple: secure defaults, terminal‑first, performance‑obsessed. The production standard for modern…</sub></td>
 <td align="right"><b>519</b></td>
-<td align="right">94</td>
+<td align="right">95</td>
 <td>Shell</td>
 </tr>
 <tr>

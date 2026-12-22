@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 831</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/aimen08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aimen08/noty"><b>aimen08/noty</b></a><br><sub>Sticky notes that live at the edge of your screen. Native macOS, SwiftUI + AppKit, local-only with encrypted note bodie…</sub></td>
-<td align="right"><b>536</b></td>
+<td align="right"><b>540</b></td>
 <td align="right">79</td>
 <td>Swift</td>
 </tr>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/linuxscout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxscout/pyarabic"><b>linuxscout/pyarabic</b></a><br><sub>pyarabic</sub></td>
 <td align="right"><b>506</b></td>
-<td align="right">96</td>
+<td align="right">101</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Java | 3 | ▉ | 692 | #44 <a href="https://github.com/redouane59/twittered">redouane59/twittered</a> |
 | Jupyter Notebook | 2 | ▋ | 3.5k | #3 <a href="https://github.com/x4nth055/pythoncode-tutorials">x4nth055/pythoncode-tutorials</a> |
 | Vue | 2 | ▋ | 855 | #18 <a href="https://github.com/yaminncco/vue-sidebar-menu">yaminncco/vue-sidebar-menu</a> |
-| Swift | 2 | ▋ | 665 | #22 <a href="https://github.com/aimen08/noty">aimen08/noty</a> |
+| Swift | 2 | ▋ | 669 | #22 <a href="https://github.com/aimen08/noty">aimen08/noty</a> |
 | Go | 2 | ▋ | 515 | #30 <a href="https://github.com/edaywalid/undo">edaywalid/undo</a> |
 | Batchfile | 2 | ▋ | 286 | #73 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |
 | HLSL | 1 | ▎ | 17k | #1 <a href="https://github.com/skuza-oss/vodka">skuza-oss/vodka</a> |

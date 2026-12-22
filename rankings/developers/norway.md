@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 843</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 849</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sdushantha"><img src="https://avatars.githubusercontent.com/u/27065646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sdushantha"><b>Siddharth Dushantha</b></a><br><sub>&#64;sdushantha</sub></td>
-<td align="right"><b>2,705</b></td>
+<td align="right"><b>2,704</b></td>
 <td align="right">39</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/sandsmark"><img src="https://avatars.githubusercontent.com/u/25765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandsmark"><b>martin</b></a><br><sub>&#64;sandsmark</sub></td>
-<td align="right"><b>414</b></td>
+<td align="right"><b>413</b></td>
 <td align="right">349</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -563,17 +563,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/jurchiks33"><img src="https://avatars.githubusercontent.com/u/111147249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jurchiks33"><b>Juris Slisans</b></a><br><sub>&#64;jurchiks33</sub></td>
-<td align="right"><b>408</b></td>
-<td align="right">58</td>
-<td><sub>Norway</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/naibaf7"><img src="https://avatars.githubusercontent.com/u/5577650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naibaf7"><b>Fabian Tschopp</b></a><br><sub>&#64;naibaf7</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">22</td>
 <td><sub>Oslo</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/jurchiks33"><img src="https://avatars.githubusercontent.com/u/111147249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jurchiks33"><b>Juris Slisans</b></a><br><sub>&#64;jurchiks33</sub></td>
+<td align="right"><b>406</b></td>
+<td align="right">58</td>
+<td><sub>Norway</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -584,16 +584,16 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/fredgeorge"><img src="https://avatars.githubusercontent.com/u/28405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredgeorge"><b>Fred George</b></a><br><sub>&#64;fredgeorge</sub></td>
-<td align="right"><b>404</b></td>
-<td align="right">56</td>
+<td><a href="https://github.com/tobiasvl"><img src="https://avatars.githubusercontent.com/u/80824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobiasvl"><b>Tobias V. I. Langhoff</b></a><br><sub>&#64;tobiasvl</sub></td>
+<td align="right"><b>403</b></td>
+<td align="right">108</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/tobiasvl"><img src="https://avatars.githubusercontent.com/u/80824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobiasvl"><b>Tobias V. I. Langhoff</b></a><br><sub>&#64;tobiasvl</sub></td>
+<td><a href="https://github.com/fredgeorge"><img src="https://avatars.githubusercontent.com/u/28405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fredgeorge"><b>Fred George</b></a><br><sub>&#64;fredgeorge</sub></td>
 <td align="right"><b>403</b></td>
-<td align="right">108</td>
+<td align="right">56</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
 <tr>
@@ -733,8 +733,8 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Thomas Thomassen](https://github.com/thomthom) <sub>&#64;thomthom</sub> | **348** | 149 | <sub>Trondheim, Norway</sub> |
-| 102 | [Johannes Brodwall](https://github.com/jhannes) <sub>&#64;jhannes</sub> | **344** | 67 | <sub>Oslo, Norway</sub> |
-| 103 | [Stein Magnus Jodal](https://github.com/jodal) <sub>&#64;jodal</sub> | **344** | 52 | <sub>Oslo, Norway</sub> |
+| 102 | [Stein Magnus Jodal](https://github.com/jodal) <sub>&#64;jodal</sub> | **344** | 52 | <sub>Oslo, Norway</sub> |
+| 103 | [Johannes Brodwall](https://github.com/jhannes) <sub>&#64;jhannes</sub> | **343** | 67 | <sub>Oslo, Norway</sub> |
 | 104 | [Olle Fredriksson](https://github.com/ollef) <sub>&#64;ollef</sub> | **340** | 80 | <sub>Oslo, Norway</sub> |
 | 105 | [Edvin Syse](https://github.com/edvin) <sub>&#64;edvin</sub> | **340** | 58 | <sub>Tønsberg, Norway</sub> |
 | 106 | [Radovan Bast](https://github.com/bast) <sub>&#64;bast</sub> | **339** | 212 | <sub>Tromsø, Norway</sub> |

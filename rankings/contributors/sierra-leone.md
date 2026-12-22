@@ -243,9 +243,9 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/SUBiango"><img src="https://avatars.githubusercontent.com/u/53955319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SUBiango"><b>UMARU SAHR BIANGO</b></a><br><sub>&#64;SUBiango · 5 followers</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">245</td>
-<td align="right">78</td>
+<td align="right"><b>335</b></td>
+<td align="right">251</td>
+<td align="right">81</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -530,15 +530,6 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarrieLAJ"><b>Alhaji Abubakarr Barrie</b></a><br><sub>&#64;BarrieLAJ · 20 followers</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">116</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">1</td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/micheal-tucker"><img src="https://avatars.githubusercontent.com/u/120989756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/micheal-tucker"><b>Micheal</b></a><br><sub>&#64;micheal-tucker · 3 followers</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">91</td>
@@ -547,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/solomonx-star"><img src="https://avatars.githubusercontent.com/u/105060839?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solomonx-star"><b>Solomon kanu</b></a><br><sub>&#64;solomonx-star · 18 followers</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">45</td>
@@ -556,13 +547,22 @@
 <td align="right">35</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/iamdontolo"><img src="https://avatars.githubusercontent.com/u/102341373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamdontolo"><b>Maxwell Osman Kamara</b></a><br><sub>&#64;iamdontolo · 2 followers</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">117</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/BarrieLAJ"><img src="https://avatars.githubusercontent.com/u/41100890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarrieLAJ"><b>Alhaji Abubakarr Barrie</b></a><br><sub>&#64;BarrieLAJ · 20 followers</sub></td>
+<td align="right"><b>123</b></td>
+<td align="right">113</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -1270,7 +1270,7 @@
 | 7 | [Mohamed Lamin Walon Jalloh](https://github.com/walonCode) <sub>&#64;walonCode</sub> | **152** | #4 |
 | 8 | [Christiana Mabel Nyuma](https://github.com/Mabel007) <sub>&#64;Mabel007</sub> | **117** | #14 |
 | 9 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **95** | #7 |
-| 10 | [UMARU SAHR BIANGO](https://github.com/SUBiango) <sub>&#64;SUBiango</sub> | **78** | #25 |
+| 10 | [UMARU SAHR BIANGO](https://github.com/SUBiango) <sub>&#64;SUBiango</sub> | **81** | #25 |
 
 </details>
 
@@ -1286,7 +1286,7 @@
 | 5 | [Chinedum Roland Eke](https://github.com/rolandeke) <sub>&#64;rolandeke</sub> | **3** | #121 |
 | 6 | [Mohamed Lamin Walon Jalloh](https://github.com/walonCode) <sub>&#64;walonCode</sub> | **2** | #4 |
 | 7 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **2** | #5 |
-| 8 | [Micheal](https://github.com/micheal-tucker) <sub>&#64;micheal-tucker</sub> | **2** | #58 |
+| 8 | [Micheal](https://github.com/micheal-tucker) <sub>&#64;micheal-tucker</sub> | **2** | #57 |
 | 9 | [Abdul Malik Barrie](https://github.com/Bahri232) <sub>&#64;Bahri232</sub> | **2** | #82 |
 | 10 | [Alpha Yerroh Barrie](https://github.com/Barrie20) <sub>&#64;Barrie20</sub> | **1** | #16 |
 
@@ -1298,7 +1298,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Saidu](https://github.com/saidubundukamara) <sub>&#64;saidubundukamara</sub> | **110** | #2 |
-| 🥈 | [Solomon kanu](https://github.com/solomonx-star) <sub>&#64;solomonx-star</sub> | **35** | #59 |
+| 🥈 | [Solomon kanu](https://github.com/solomonx-star) <sub>&#64;solomonx-star</sub> | **35** | #58 |
 | 🥉 | [Mitch](https://github.com/stElmitchay) <sub>&#64;stElmitchay</sub> | **30** | #10 |
 | 4 | [Alhaji C M Kallon](https://github.com/Kallon-Tech-savvy) <sub>&#64;Kallon-Tech-savvy</sub> | **27** | #5 |
 | 5 | [Jinjon](https://github.com/adewoleeugene) <sub>&#64;adewoleeugene</sub> | **15** | #26 |

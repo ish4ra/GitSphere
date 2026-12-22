@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cayman-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 308</sub> | <a href="../contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 90</sub></a> |
+| <a href="../cayman-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 307</sub> | <a href="../contributors/cayman-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 89</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>308</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>307</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;1.3k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KY.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–308
+### Ranks 101–307
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -773,181 +773,180 @@
 | 139 | [Treasure](https://github.com/ProjectTreasure) <sub>&#64;ProjectTreasure</sub> | **0** | 11 | <sub>Cayman Islands</sub> |
 | 140 | [Treasure](https://github.com/TreasureMagicAI) <sub>&#64;TreasureMagicAI</sub> | **0** | 11 | <sub>Cayman Islands</sub> |
 | 141 | [liam](https://github.com/Grumblyguy) <sub>&#64;Grumblyguy</sub> | **0** | 10 | <sub>Cayman islands</sub> |
-| 142 | [Emmanuel Onen](https://github.com/emmanuelonen) <sub>&#64;emmanuelonen</sub> | **0** | 7 | <sub>George Town, Cayman Islands</sub> |
-| 143 | [Uttar Kumar](https://github.com/nikkula) <sub>&#64;nikkula</sub> | **0** | 7 | <sub>Cayman Islands</sub> |
-| 144 | [Nuriee Cowan](https://github.com/nurieecodes) <sub>&#64;nurieecodes</sub> | **0** | 7 | <sub>Cayman Islands</sub> |
-| 145 | [Oscar Hernandez](https://github.com/OscarAHH) <sub>&#64;OscarAHH</sub> | **0** | 7 | <sub>Cayman Islands</sub> |
-| 146 | [Steven.J.K](https://github.com/icoociz) <sub>&#64;icoociz</sub> | **0** | 6 | <sub>Cayman Islands</sub> |
-| 147 | [Karma](https://github.com/Yo-Karma) <sub>&#64;Yo-Karma</sub> | **0** | 6 | <sub>Cayman Islands</sub> |
-| 148 | [atorbier](https://github.com/atorbier) <sub>&#64;atorbier</sub> | **0** | 5 | <sub>Cayman Islands</sub> |
-| 149 | [Tom](https://github.com/BillBelieve) <sub>&#64;BillBelieve</sub> | **0** | 5 | <sub>Cayman Islands</sub> |
-| 150 | [Tylor Branch](https://github.com/Island-Daoist) <sub>&#64;Island-Daoist</sub> | **0** | 5 | <sub>Grand Cayman, Cayman Islands</sub> |
-| 151 | [Jordan Walker](https://github.com/JLWProject) <sub>&#64;JLWProject</sub> | **0** | 5 | <sub>Grand Cayman</sub> |
-| 152 | [Alessandro Di Felice](https://github.com/adifelice-godaddy) <sub>&#64;adifelice-godaddy</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
-| 153 | [baboopidoras](https://github.com/baboopidoras) <sub>&#64;baboopidoras</sub> | **0** | 4 | <sub>Cayman Islands (KY)</sub> |
-| 154 | [C02 Labs](https://github.com/c02-labs) <sub>&#64;c02-labs</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
-| 155 | [Chris Hudson](https://github.com/itschrishudson) <sub>&#64;itschrishudson</sub> | **0** | 4 | <sub>Grand Cayman, Cayman Islands</sub> |
-| 156 | [JP](https://github.com/jp-belanger) <sub>&#64;jp-belanger</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
-| 157 | [Leander](https://github.com/LeanderBell) <sub>&#64;LeanderBell</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
-| 158 | [Naveen M](https://github.com/naveen-25) <sub>&#64;naveen-25</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
-| 159 | [shrewsleokarshiev](https://github.com/shrewsleokarshiev) <sub>&#64;shrewsleokarshiev</sub> | **0** | 4 | <sub>Cayman Islands (KY)</sub> |
-| 160 | [YeBoiMemerTeamer](https://github.com/YeBoiMemerTeamer) <sub>&#64;YeBoiMemerTeamer</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
-| 161 | [Serge S.](https://github.com/criticalgears) <sub>&#64;criticalgears</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
-| 162 | [FARGOCASHPAY](https://github.com/FARGOCASHPAY) <sub>&#64;FARGOCASHPAY</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
-| 163 | [GISC LoanCoin (GIS) ICO](https://github.com/GISCORP) <sub>&#64;GISCORP</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
-| 164 | [martin-saldinger](https://github.com/martin-saldinger) <sub>&#64;martin-saldinger</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
-| 165 | [Mr. Nickson](https://github.com/mrnickson-hue) <sub>&#64;mrnickson-hue</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
-| 166 | [Aleks Pausak](https://github.com/pausak) <sub>&#64;pausak</sub> | **0** | 3 | <sub>Grand Cayman</sub> |
-| 167 | [皇珠子](https://github.com/sslib) <sub>&#64;sslib</sub> | **0** | 3 | <sub>开曼群岛</sub> |
-| 168 | [David Clark](https://github.com/345dave) <sub>&#64;345dave</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 169 | [AlexMichailow](https://github.com/AlexMichailow) <sub>&#64;AlexMichailow</sub> | **0** | 2 | <sub>Cayman islands</sub> |
-| 170 | [Antony Wafula](https://github.com/antoweks) <sub>&#64;antoweks</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 171 | [Barrett Nixon](https://github.com/brnixon) <sub>&#64;brnixon</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 172 | [Mesm](https://github.com/ecobiubiu) <sub>&#64;ecobiubiu</sub> | **0** | 2 | <sub>1051 ,Elwood Manor ,East Opheli…</sub> |
-| 173 | [FMagenticL](https://github.com/FMagenticL) <sub>&#64;FMagenticL</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 174 | [Jimmy Raccoon](https://github.com/JimmyRaccoon) <sub>&#64;JimmyRaccoon</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 175 | [Jozef](https://github.com/JozefVo) <sub>&#64;JozefVo</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 176 | [Brown, Matthew Alexander](https://github.com/malexanderb) <sub>&#64;malexanderb</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 177 | [Matt Fox](https://github.com/MattDeFox) <sub>&#64;MattDeFox</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 178 | [Meegan Slattery](https://github.com/MeeganSlattery) <sub>&#64;MeeganSlattery</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 179 | [nicholas mason](https://github.com/NicholasOmason) <sub>&#64;NicholasOmason</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 180 | [Offshore Monero](https://github.com/offshoremonero) <sub>&#64;offshoremonero</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 181 | [ournetinternational](https://github.com/ournetinternational) <sub>&#64;ournetinternational</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 182 | [Woodstock Fund](https://github.com/WoodstockNodes) <sub>&#64;WoodstockNodes</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 183 | [Gregory Lynch](https://github.com/worldmed45) <sub>&#64;worldmed45</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 184 | [Stanislav Zholnin](https://github.com/zholnin) <sub>&#64;zholnin</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
-| 185 | [CypherLogic](https://github.com/0xCipherLogic) <sub>&#64;0xCipherLogic</sub> | **0** | 1 | <sub>Cayman Islands 🌴</sub> |
-| 186 | [akrjain](https://github.com/akrjain) <sub>&#64;akrjain</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 187 | [A &amp; D Immigration Services (Cayman Isla…](https://github.com/AllanEbanks) <sub>&#64;AllanEbanks</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 188 | [Rui Baptista](https://github.com/artbap34) <sub>&#64;artbap34</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 189 | [Marco Aniballi](https://github.com/BEC-Ltd-MD) <sub>&#64;BEC-Ltd-MD</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 190 | [C0RTA](https://github.com/C0RTA) <sub>&#64;C0RTA</sub> | **0** | 1 | <sub>ISLAS CAIMÁN</sub> |
-| 191 | [Matt Southgate](https://github.com/Caymanmatt) <sub>&#64;Caymanmatt</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 192 | [ColinCayman](https://github.com/ColinCayman) <sub>&#64;ColinCayman</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 193 | [David Eaves](https://github.com/DavidEaves345) <sub>&#64;DavidEaves345</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 194 | [Dreamscape Capital](https://github.com/dreamscapecapital) <sub>&#64;dreamscapecapital</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 195 | [Josh](https://github.com/ElJosh) <sub>&#64;ElJosh</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 196 | [dog](https://github.com/fhifhgkjfdghkudf749857huyr8) <sub>&#64;fhifhgkjfdghkudf749857huyr8</sub> | **0** | 1 | <sub>dog city</sub> |
-| 197 | [Formify](https://github.com/formify) <sub>&#64;formify</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 198 | [Helios at HOM DAO](https://github.com/HeliosSurf) <sub>&#64;HeliosSurf</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 199 | [Hyperborea LLC](https://github.com/hyperboreallc) <sub>&#64;hyperboreallc</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 200 | [jazeel Mitchell](https://github.com/JazeelMitchell) <sub>&#64;JazeelMitchell</sub> | **0** | 1 | <sub>Grand Cayman</sub> |
-| 201 | [Kris](https://github.com/KaimanDivelopment) <sub>&#64;KaimanDivelopment</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 202 | [Kirk Douglas Jr](https://github.com/kdouglas-godaddy) <sub>&#64;kdouglas-godaddy</sub> | **0** | 1 | <sub>The Cayman Islands</sub> |
-| 203 | [KirkISSCybersecurity](https://github.com/KirkISSCybersecurity) <sub>&#64;KirkISSCybersecurity</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 204 | [Lance](https://github.com/Lance61) <sub>&#64;Lance61</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 205 | [Wesley Ebanks](https://github.com/LETSTALKBUSINESS) <sub>&#64;LETSTALKBUSINESS</sub> | **0** | 1 | <sub>Grand Cayman</sub> |
-| 206 | [nullify](https://github.com/nullify-ing) <sub>&#64;nullify-ing</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 207 | [Lemma DAO Services](https://github.com/petrilemma) <sub>&#64;petrilemma</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 208 | [piresm11](https://github.com/piresm11) <sub>&#64;piresm11</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 209 | [pjanapl](https://github.com/pjanapl) <sub>&#64;pjanapl</sub> | **0** | 1 | <sub>Old Man Village, Grand Cayman</sub> |
-| 210 | [tlamdog](https://github.com/polopodawg) <sub>&#64;polopodawg</sub> | **0** | 1 | <sub>Hell, Cayman Islands</sub> |
-| 211 | [reefresearch](https://github.com/reefresearch) <sub>&#64;reefresearch</sub> | **0** | 1 | <sub>Little Cayman, Cayman Islands</sub> |
-| 212 | [Ruud van der Pluijm](https://github.com/Ruud48) <sub>&#64;Ruud48</sub> | **0** | 1 | <sub>Grand Cayman</sub> |
-| 213 | [Ryan M](https://github.com/ryanmacleod) <sub>&#64;ryanmacleod</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 214 | [Robert G. Zhang](https://github.com/sarvadaya) <sub>&#64;sarvadaya</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 215 | [Satyrical](https://github.com/satyrical) <sub>&#64;satyrical</sub> | **0** | 1 | <sub>Grand Cayman</sub> |
-| 216 | [.](https://github.com/steshy) <sub>&#64;steshy</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 217 | [suhanovs](https://github.com/suhanovs) <sub>&#64;suhanovs</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 218 | [Shaneé](https://github.com/TechnicallyShanee) <sub>&#64;TechnicallyShanee</sub> | **0** | 1 | <sub>Grand Cayman, Cayman Islands</sub> |
-| 219 | [Dennis Smith](https://github.com/thejewelmaker) <sub>&#64;thejewelmaker</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
-| 220 | [Antonio small](https://github.com/Tonnysmall) <sub>&#64;Tonnysmall</sub> | **0** | 1 | <sub>Cayman islands</sub> |
-| 221 | [Vishesh Gupta](https://github.com/vishesh-monoceros) <sub>&#64;vishesh-monoceros</sub> | **0** | 1 | <sub>Grand Cayman</sub> |
-| 222 | [Abishek Devaraj](https://github.com/abishek-devaraj) <sub>&#64;abishek-devaraj</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 223 | [Adam Cisek](https://github.com/AdamCisek) <sub>&#64;AdamCisek</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 224 | [Alexandru Dolghiu](https://github.com/adolghiu) <sub>&#64;adolghiu</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 225 | [Abigail Mcdonald](https://github.com/amcdonald54) <sub>&#64;amcdonald54</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 226 | [Ankur S](https://github.com/ankursolo) <sub>&#64;ankursolo</sub> | **0** | 0 | <sub>Cayman Islands, KY</sub> |
-| 227 | [Ashmore Alexander](https://github.com/ashmorealexander) <sub>&#64;ashmorealexander</sub> | **0** | 0 | <sub>Seven Mile Beach, GRAND CAYMAN…</sub> |
-| 228 | [BabyNames.Market](https://github.com/babynames-market) <sub>&#64;babynames-market</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 229 | [BetaFunds](https://github.com/betafunds) <sub>&#64;betafunds</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 230 | [big-leo895](https://github.com/big-leo895) <sub>&#64;big-leo895</sub> | **0** | 0 | <sub>cayman islands</sub> |
-| 231 | [Big Daddy&#39;s Cayman Islands](https://github.com/bigdaddyscayman) <sub>&#64;bigdaddyscayman</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 232 | [AMI Builder](https://github.com/blockmason-ami-builder) <sub>&#64;blockmason-ami-builder</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 233 | [Bob Finch](https://github.com/bobfinch) <sub>&#64;bobfinch</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 234 | [BYETECH](https://github.com/byetechs) <sub>&#64;byetechs</sub> | **0** | 0 | <sub>P.O. Box 22,Granville Avenue, G…</sub> |
-| 235 | [Things That Agents Can Write Home About](https://github.com/carlitosview) <sub>&#64;carlitosview</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 236 | [Cayman Island Villa &amp; Vacation Rentals](https://github.com/caymanislandcondorental) <sub>&#64;caymanislandcondorental</sub> | **0** | 0 | <sub>585 Water Cay Road KY1-1701 Cay…</sub> |
-| 237 | [CaymanTurtleBeach](https://github.com/CaymanTurtleBeach) <sub>&#64;CaymanTurtleBeach</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 238 | [Cliff Redfern](https://github.com/clippyclops) <sub>&#64;clippyclops</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 239 | [David Lloyd](https://github.com/cv5capital) <sub>&#64;cv5capital</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 240 | [Darren Ó Neachtain](https://github.com/DarrenCayman) <sub>&#64;DarrenCayman</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 241 | [David Dorr](https://github.com/daviddorr-dam) <sub>&#64;daviddorr-dam</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 242 | [dordle-cliffredfern](https://github.com/dordle-cliffredfern) <sub>&#64;dordle-cliffredfern</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 243 | [DYO](https://github.com/Doyoodo) <sub>&#64;Doyoodo</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 244 | [Dennis Suhanovs](https://github.com/dpsuhanovs) <sub>&#64;dpsuhanovs</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 245 | [David Ward](https://github.com/dward-meticulosity) <sub>&#64;dward-meticulosity</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 246 | [Daunté P. Bryan](https://github.com/Echevalie) <sub>&#64;Echevalie</sub> | **0** | 0 | <sub>Grand Cayman</sub> |
-| 247 | [GFA1125](https://github.com/GFA1125) <sub>&#64;GFA1125</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 248 | [Guizera24k](https://github.com/guilme500) <sub>&#64;guilme500</sub> | **0** | 0 | <sub>Ilhas Cayman</sub> |
-| 249 | [Jonathan Cunningham](https://github.com/hgar5br22iqci) <sub>&#64;hgar5br22iqci</sub> | **0** | 0 | <sub>North Georgemouth, Cayman Islan…</sub> |
-| 250 | [ICommitTaxFraud](https://github.com/ICommitTaxFraud) <sub>&#64;ICommitTaxFraud</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 142 | [Uttar Kumar](https://github.com/nikkula) <sub>&#64;nikkula</sub> | **0** | 7 | <sub>Cayman Islands</sub> |
+| 143 | [Nuriee Cowan](https://github.com/nurieecodes) <sub>&#64;nurieecodes</sub> | **0** | 7 | <sub>Cayman Islands</sub> |
+| 144 | [Oscar Hernandez](https://github.com/OscarAHH) <sub>&#64;OscarAHH</sub> | **0** | 7 | <sub>Cayman Islands</sub> |
+| 145 | [Steven.J.K](https://github.com/icoociz) <sub>&#64;icoociz</sub> | **0** | 6 | <sub>Cayman Islands</sub> |
+| 146 | [Karma](https://github.com/Yo-Karma) <sub>&#64;Yo-Karma</sub> | **0** | 6 | <sub>Cayman Islands</sub> |
+| 147 | [atorbier](https://github.com/atorbier) <sub>&#64;atorbier</sub> | **0** | 5 | <sub>Cayman Islands</sub> |
+| 148 | [Tom](https://github.com/BillBelieve) <sub>&#64;BillBelieve</sub> | **0** | 5 | <sub>Cayman Islands</sub> |
+| 149 | [Tylor Branch](https://github.com/Island-Daoist) <sub>&#64;Island-Daoist</sub> | **0** | 5 | <sub>Grand Cayman, Cayman Islands</sub> |
+| 150 | [Jordan Walker](https://github.com/JLWProject) <sub>&#64;JLWProject</sub> | **0** | 5 | <sub>Grand Cayman</sub> |
+| 151 | [Alessandro Di Felice](https://github.com/adifelice-godaddy) <sub>&#64;adifelice-godaddy</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
+| 152 | [baboopidoras](https://github.com/baboopidoras) <sub>&#64;baboopidoras</sub> | **0** | 4 | <sub>Cayman Islands (KY)</sub> |
+| 153 | [C02 Labs](https://github.com/c02-labs) <sub>&#64;c02-labs</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
+| 154 | [Chris Hudson](https://github.com/itschrishudson) <sub>&#64;itschrishudson</sub> | **0** | 4 | <sub>Grand Cayman, Cayman Islands</sub> |
+| 155 | [JP](https://github.com/jp-belanger) <sub>&#64;jp-belanger</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
+| 156 | [Leander](https://github.com/LeanderBell) <sub>&#64;LeanderBell</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
+| 157 | [Naveen M](https://github.com/naveen-25) <sub>&#64;naveen-25</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
+| 158 | [shrewsleokarshiev](https://github.com/shrewsleokarshiev) <sub>&#64;shrewsleokarshiev</sub> | **0** | 4 | <sub>Cayman Islands (KY)</sub> |
+| 159 | [YeBoiMemerTeamer](https://github.com/YeBoiMemerTeamer) <sub>&#64;YeBoiMemerTeamer</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
+| 160 | [Serge S.](https://github.com/criticalgears) <sub>&#64;criticalgears</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
+| 161 | [FARGOCASHPAY](https://github.com/FARGOCASHPAY) <sub>&#64;FARGOCASHPAY</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
+| 162 | [GISC LoanCoin (GIS) ICO](https://github.com/GISCORP) <sub>&#64;GISCORP</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
+| 163 | [martin-saldinger](https://github.com/martin-saldinger) <sub>&#64;martin-saldinger</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
+| 164 | [Mr. Nickson](https://github.com/mrnickson-hue) <sub>&#64;mrnickson-hue</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
+| 165 | [Aleks Pausak](https://github.com/pausak) <sub>&#64;pausak</sub> | **0** | 3 | <sub>Grand Cayman</sub> |
+| 166 | [皇珠子](https://github.com/sslib) <sub>&#64;sslib</sub> | **0** | 3 | <sub>开曼群岛</sub> |
+| 167 | [David Clark](https://github.com/345dave) <sub>&#64;345dave</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 168 | [AlexMichailow](https://github.com/AlexMichailow) <sub>&#64;AlexMichailow</sub> | **0** | 2 | <sub>Cayman islands</sub> |
+| 169 | [Antony Wafula](https://github.com/antoweks) <sub>&#64;antoweks</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 170 | [Barrett Nixon](https://github.com/brnixon) <sub>&#64;brnixon</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 171 | [Mesm](https://github.com/ecobiubiu) <sub>&#64;ecobiubiu</sub> | **0** | 2 | <sub>1051 ,Elwood Manor ,East Opheli…</sub> |
+| 172 | [FMagenticL](https://github.com/FMagenticL) <sub>&#64;FMagenticL</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 173 | [Jimmy Raccoon](https://github.com/JimmyRaccoon) <sub>&#64;JimmyRaccoon</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 174 | [Jozef](https://github.com/JozefVo) <sub>&#64;JozefVo</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 175 | [Brown, Matthew Alexander](https://github.com/malexanderb) <sub>&#64;malexanderb</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 176 | [Matt Fox](https://github.com/MattDeFox) <sub>&#64;MattDeFox</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 177 | [Meegan Slattery](https://github.com/MeeganSlattery) <sub>&#64;MeeganSlattery</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 178 | [nicholas mason](https://github.com/NicholasOmason) <sub>&#64;NicholasOmason</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 179 | [Offshore Monero](https://github.com/offshoremonero) <sub>&#64;offshoremonero</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 180 | [ournetinternational](https://github.com/ournetinternational) <sub>&#64;ournetinternational</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 181 | [Woodstock Fund](https://github.com/WoodstockNodes) <sub>&#64;WoodstockNodes</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 182 | [Gregory Lynch](https://github.com/worldmed45) <sub>&#64;worldmed45</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 183 | [Stanislav Zholnin](https://github.com/zholnin) <sub>&#64;zholnin</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
+| 184 | [CypherLogic](https://github.com/0xCipherLogic) <sub>&#64;0xCipherLogic</sub> | **0** | 1 | <sub>Cayman Islands 🌴</sub> |
+| 185 | [akrjain](https://github.com/akrjain) <sub>&#64;akrjain</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 186 | [A &amp; D Immigration Services (Cayman Isla…](https://github.com/AllanEbanks) <sub>&#64;AllanEbanks</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 187 | [Rui Baptista](https://github.com/artbap34) <sub>&#64;artbap34</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 188 | [Marco Aniballi](https://github.com/BEC-Ltd-MD) <sub>&#64;BEC-Ltd-MD</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 189 | [C0RTA](https://github.com/C0RTA) <sub>&#64;C0RTA</sub> | **0** | 1 | <sub>ISLAS CAIMÁN</sub> |
+| 190 | [Matt Southgate](https://github.com/Caymanmatt) <sub>&#64;Caymanmatt</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 191 | [ColinCayman](https://github.com/ColinCayman) <sub>&#64;ColinCayman</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 192 | [David Eaves](https://github.com/DavidEaves345) <sub>&#64;DavidEaves345</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 193 | [Dreamscape Capital](https://github.com/dreamscapecapital) <sub>&#64;dreamscapecapital</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 194 | [Josh](https://github.com/ElJosh) <sub>&#64;ElJosh</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 195 | [dog](https://github.com/fhifhgkjfdghkudf749857huyr8) <sub>&#64;fhifhgkjfdghkudf749857huyr8</sub> | **0** | 1 | <sub>dog city</sub> |
+| 196 | [Formify](https://github.com/formify) <sub>&#64;formify</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 197 | [Helios at HOM DAO](https://github.com/HeliosSurf) <sub>&#64;HeliosSurf</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 198 | [Hyperborea LLC](https://github.com/hyperboreallc) <sub>&#64;hyperboreallc</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 199 | [jazeel Mitchell](https://github.com/JazeelMitchell) <sub>&#64;JazeelMitchell</sub> | **0** | 1 | <sub>Grand Cayman</sub> |
+| 200 | [Kris](https://github.com/KaimanDivelopment) <sub>&#64;KaimanDivelopment</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 201 | [Kirk Douglas Jr](https://github.com/kdouglas-godaddy) <sub>&#64;kdouglas-godaddy</sub> | **0** | 1 | <sub>The Cayman Islands</sub> |
+| 202 | [KirkISSCybersecurity](https://github.com/KirkISSCybersecurity) <sub>&#64;KirkISSCybersecurity</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 203 | [Lance](https://github.com/Lance61) <sub>&#64;Lance61</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 204 | [Wesley Ebanks](https://github.com/LETSTALKBUSINESS) <sub>&#64;LETSTALKBUSINESS</sub> | **0** | 1 | <sub>Grand Cayman</sub> |
+| 205 | [nullify](https://github.com/nullify-ing) <sub>&#64;nullify-ing</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 206 | [Lemma DAO Services](https://github.com/petrilemma) <sub>&#64;petrilemma</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 207 | [piresm11](https://github.com/piresm11) <sub>&#64;piresm11</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 208 | [pjanapl](https://github.com/pjanapl) <sub>&#64;pjanapl</sub> | **0** | 1 | <sub>Old Man Village, Grand Cayman</sub> |
+| 209 | [tlamdog](https://github.com/polopodawg) <sub>&#64;polopodawg</sub> | **0** | 1 | <sub>Hell, Cayman Islands</sub> |
+| 210 | [reefresearch](https://github.com/reefresearch) <sub>&#64;reefresearch</sub> | **0** | 1 | <sub>Little Cayman, Cayman Islands</sub> |
+| 211 | [Ruud van der Pluijm](https://github.com/Ruud48) <sub>&#64;Ruud48</sub> | **0** | 1 | <sub>Grand Cayman</sub> |
+| 212 | [Ryan M](https://github.com/ryanmacleod) <sub>&#64;ryanmacleod</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 213 | [Robert G. Zhang](https://github.com/sarvadaya) <sub>&#64;sarvadaya</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 214 | [Satyrical](https://github.com/satyrical) <sub>&#64;satyrical</sub> | **0** | 1 | <sub>Grand Cayman</sub> |
+| 215 | [.](https://github.com/steshy) <sub>&#64;steshy</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 216 | [suhanovs](https://github.com/suhanovs) <sub>&#64;suhanovs</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 217 | [Shaneé](https://github.com/TechnicallyShanee) <sub>&#64;TechnicallyShanee</sub> | **0** | 1 | <sub>Grand Cayman, Cayman Islands</sub> |
+| 218 | [Dennis Smith](https://github.com/thejewelmaker) <sub>&#64;thejewelmaker</sub> | **0** | 1 | <sub>Cayman Islands</sub> |
+| 219 | [Antonio small](https://github.com/Tonnysmall) <sub>&#64;Tonnysmall</sub> | **0** | 1 | <sub>Cayman islands</sub> |
+| 220 | [Vishesh Gupta](https://github.com/vishesh-monoceros) <sub>&#64;vishesh-monoceros</sub> | **0** | 1 | <sub>Grand Cayman</sub> |
+| 221 | [Abishek Devaraj](https://github.com/abishek-devaraj) <sub>&#64;abishek-devaraj</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 222 | [Adam Cisek](https://github.com/AdamCisek) <sub>&#64;AdamCisek</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 223 | [Alexandru Dolghiu](https://github.com/adolghiu) <sub>&#64;adolghiu</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 224 | [Abigail Mcdonald](https://github.com/amcdonald54) <sub>&#64;amcdonald54</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 225 | [Ankur S](https://github.com/ankursolo) <sub>&#64;ankursolo</sub> | **0** | 0 | <sub>Cayman Islands, KY</sub> |
+| 226 | [Ashmore Alexander](https://github.com/ashmorealexander) <sub>&#64;ashmorealexander</sub> | **0** | 0 | <sub>Seven Mile Beach, GRAND CAYMAN…</sub> |
+| 227 | [BabyNames.Market](https://github.com/babynames-market) <sub>&#64;babynames-market</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 228 | [BetaFunds](https://github.com/betafunds) <sub>&#64;betafunds</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 229 | [big-leo895](https://github.com/big-leo895) <sub>&#64;big-leo895</sub> | **0** | 0 | <sub>cayman islands</sub> |
+| 230 | [Big Daddy&#39;s Cayman Islands](https://github.com/bigdaddyscayman) <sub>&#64;bigdaddyscayman</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 231 | [AMI Builder](https://github.com/blockmason-ami-builder) <sub>&#64;blockmason-ami-builder</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 232 | [Bob Finch](https://github.com/bobfinch) <sub>&#64;bobfinch</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 233 | [BYETECH](https://github.com/byetechs) <sub>&#64;byetechs</sub> | **0** | 0 | <sub>P.O. Box 22,Granville Avenue, G…</sub> |
+| 234 | [Things That Agents Can Write Home About](https://github.com/carlitosview) <sub>&#64;carlitosview</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 235 | [Cayman Island Villa &amp; Vacation Rentals](https://github.com/caymanislandcondorental) <sub>&#64;caymanislandcondorental</sub> | **0** | 0 | <sub>585 Water Cay Road KY1-1701 Cay…</sub> |
+| 236 | [CaymanTurtleBeach](https://github.com/CaymanTurtleBeach) <sub>&#64;CaymanTurtleBeach</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 237 | [Cliff Redfern](https://github.com/clippyclops) <sub>&#64;clippyclops</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 238 | [David Lloyd](https://github.com/cv5capital) <sub>&#64;cv5capital</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 239 | [Darren Ó Neachtain](https://github.com/DarrenCayman) <sub>&#64;DarrenCayman</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 240 | [David Dorr](https://github.com/daviddorr-dam) <sub>&#64;daviddorr-dam</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 241 | [dordle-cliffredfern](https://github.com/dordle-cliffredfern) <sub>&#64;dordle-cliffredfern</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 242 | [DYO](https://github.com/Doyoodo) <sub>&#64;Doyoodo</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 243 | [Dennis Suhanovs](https://github.com/dpsuhanovs) <sub>&#64;dpsuhanovs</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 244 | [David Ward](https://github.com/dward-meticulosity) <sub>&#64;dward-meticulosity</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 245 | [Daunté P. Bryan](https://github.com/Echevalie) <sub>&#64;Echevalie</sub> | **0** | 0 | <sub>Grand Cayman</sub> |
+| 246 | [GFA1125](https://github.com/GFA1125) <sub>&#64;GFA1125</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 247 | [Guizera24k](https://github.com/guilme500) <sub>&#64;guilme500</sub> | **0** | 0 | <sub>Ilhas Cayman</sub> |
+| 248 | [Jonathan Cunningham](https://github.com/hgar5br22iqci) <sub>&#64;hgar5br22iqci</sub> | **0** | 0 | <sub>North Georgemouth, Cayman Islan…</sub> |
+| 249 | [ICommitTaxFraud](https://github.com/ICommitTaxFraud) <sub>&#64;ICommitTaxFraud</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 250 | [Bertrand STERN](https://github.com/iindie2222) <sub>&#64;iindie2222</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 251–308</b></summary>
+<summary><b>Ranks 251–307</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Bertrand STERN](https://github.com/iindie2222) <sub>&#64;iindie2222</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 252 | [Interactive Media Consortium Chain](https://github.com/imccDev) <sub>&#64;imccDev</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 253 | [Jason Nehra](https://github.com/jaynehra) <sub>&#64;jaynehra</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 254 | [Jefferey Tapia](https://github.com/jeffetapia) <sub>&#64;jeffetapia</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 255 | [jenostapiak](https://github.com/jenostapiak) <sub>&#64;jenostapiak</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 256 | [Josee L. Anderson](https://github.com/JLAnderson-DTT) <sub>&#64;JLAnderson-DTT</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 257 | [Kenneth Ng](https://github.com/kennethng-ledn) <sub>&#64;kennethng-ledn</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 258 | [Ken Willer](https://github.com/KenWiller) <sub>&#64;KenWiller</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 259 | [Kevin J Ramirez Mena](https://github.com/kevinjmena) <sub>&#64;kevinjmena</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 260 | [Kieran Honey (GLRE)](https://github.com/kieranhoneyglre) <sub>&#64;kieranhoneyglre</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 261 | [Romane Blake](https://github.com/kieronmiles) <sub>&#64;kieronmiles</sub> | **0** | 0 | <sub>Cayman islands</sub> |
-| 262 | [konstantin-criticalgears](https://github.com/konstantin-criticalgears) <sub>&#64;konstantin-criticalgears</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 263 | [Seance](https://github.com/kw013) <sub>&#64;kw013</sub> | **0** | 0 | <sub>Grand Cayman</sub> |
-| 264 | [Lemma](https://github.com/Lemma-Solutions) <sub>&#64;Lemma-Solutions</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 265 | [lil bitty boo](https://github.com/lilbittyboo) <sub>&#64;lilbittyboo</sub> | **0** | 0 | <sub>Dog City</sub> |
-| 266 | [Listed.ky](https://github.com/listedky) <sub>&#64;listedky</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 267 | [mail.edu.ky](https://github.com/mailedu) <sub>&#64;mailedu</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 268 | [Mike Philbrick](https://github.com/MikePhilb) <sub>&#64;MikePhilb</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 269 | [modabot](https://github.com/modabot) <sub>&#64;modabot</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 270 | [Peter Halford](https://github.com/MrHalford) <sub>&#64;MrHalford</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 271 | [MugenDAOAdvisors User](https://github.com/MugenDAOAdvisorsUser) <sub>&#64;MugenDAOAdvisorsUser</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 272 | [Nasir javaid](https://github.com/nasirjavaid3496) <sub>&#64;nasirjavaid3496</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 273 | [Anastasia S.](https://github.com/Nasti707) <sub>&#64;Nasti707</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 274 | [Natasha White](https://github.com/NatashaNegotiates) <sub>&#64;NatashaNegotiates</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 275 | [NeroBzz](https://github.com/NeroBzz) <sub>&#64;NeroBzz</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 276 | [NotSky.ai](https://github.com/notskyai) <sub>&#64;notskyai</sub> | **0** | 0 | <sub>George Town, Cayman Islands</sub> |
-| 277 | [Noah Schofield](https://github.com/nschoey) <sub>&#64;nschoey</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 278 | [Michelle Maughn](https://github.com/NyaK26) <sub>&#64;NyaK26</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 279 | [Osmin Bello](https://github.com/osminbello) <sub>&#64;osminbello</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 280 | [Pakapoo.online](https://github.com/pakapooofficial) <sub>&#64;pakapooofficial</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 281 | [PayseraPCIDSS](https://github.com/PayseraPCIDSS) <sub>&#64;PayseraPCIDSS</sub> | **0** | 0 | <sub>CAYMAN ISLANDS</sub> |
-| 282 | [Pensum Regenerative Medicine](https://github.com/PensumRegernativeMedicine) <sub>&#64;PensumRegernativeMedicine</sub> | **0** | 0 | <sub>13 Belmont Close, off Crewe Roa…</sub> |
-| 283 | [Patrick Mevzek](https://github.com/pmevzek-godaddy) <sub>&#64;pmevzek-godaddy</sub> | **0** | 0 | <sub>Cayman Islands (UTC-5)</sub> |
-| 284 | [Andrew Baier](https://github.com/propertypalsky) <sub>&#64;propertypalsky</sub> | **0** | 0 | <sub>Grand Cayman, Cayman Islands</sub> |
-| 285 | [Rodney Alison](https://github.com/ralison) <sub>&#64;ralison</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 286 | [Nery](https://github.com/rnery-gd) <sub>&#64;rnery-gd</sub> | **0** | 0 | <sub>Grand Cayman, Cayman Islands</sub> |
-| 287 | [Sadie345](https://github.com/Sadie345) <sub>&#64;Sadie345</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 288 | [Dr. Siegfried Castell Britton](https://github.com/sigfred7) <sub>&#64;sigfred7</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 289 | [DEATHBRINGER](https://github.com/silksaint) <sub>&#64;silksaint</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 290 | [Snekbot Admin](https://github.com/snekbotAdmin) <sub>&#64;snekbotAdmin</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 291 | [stacksendowment](https://github.com/stacksendowment-admin) <sub>&#64;stacksendowment-admin</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 292 | [Sudo Abif](https://github.com/Sudo-Abif) <sub>&#64;Sudo-Abif</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 293 | [Dennis Suhanovs](https://github.com/SuhanovsILS) <sub>&#64;SuhanovsILS</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 294 | [SwishWez](https://github.com/SwishWez) <sub>&#64;SwishWez</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 295 | [AutoTC](https://github.com/tcauto) <sub>&#64;tcauto</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 296 | [Gerardo Tencio](https://github.com/template-js-git) <sub>&#64;template-js-git</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 297 | [Jack Copper](https://github.com/TurtleBeach) <sub>&#64;TurtleBeach</sub> | **0** | 0 | <sub>Grand Cayman, Cayman Islands</sub> |
-| 298 | [Unleashed Development](https://github.com/unleashedops) <sub>&#64;unleashedops</sub> | **0** | 0 | <sub>Cayman, Islands</sub> |
-| 299 | [Valimist](https://github.com/Valimist) <sub>&#64;Valimist</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 300 | [Vantage Netwrk](https://github.com/vantagenetwork) <sub>&#64;vantagenetwork</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 301 | [vercel1337](https://github.com/vercel1337) <sub>&#64;vercel1337</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 302 | [Vin](https://github.com/VinX4) <sub>&#64;VinX4</sub> | **0** | 0 | <sub>George Twon, Cayman Islands</sub> |
-| 303 | [Jeff](https://github.com/wingmanatl78) <sub>&#64;wingmanatl78</sub> | **0** | 0 | <sub>Grand Cayman</sub> |
-| 304 | [Faye Lockwood](https://github.com/Wolfie523) <sub>&#64;Wolfie523</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 305 | [Xavier McCoy](https://github.com/xavierm345) <sub>&#64;xavierm345</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 306 | [xx foundation](https://github.com/xxnetwork-foundation) <sub>&#64;xxnetwork-foundation</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
-| 307 | [yiojo](https://github.com/yiojo) <sub>&#64;yiojo</sub> | **0** | 0 | <sub>Bodden Town</sub> |
-| 308 | [YldLock Wallet](https://github.com/zcw7qgkj6p-a11y) <sub>&#64;zcw7qgkj6p-a11y</sub> | **0** | 0 | <sub>George Town, Midland, Cayman Is…</sub> |
+| 251 | [Interactive Media Consortium Chain](https://github.com/imccDev) <sub>&#64;imccDev</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 252 | [Jason Nehra](https://github.com/jaynehra) <sub>&#64;jaynehra</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 253 | [Jefferey Tapia](https://github.com/jeffetapia) <sub>&#64;jeffetapia</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 254 | [jenostapiak](https://github.com/jenostapiak) <sub>&#64;jenostapiak</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 255 | [Josee L. Anderson](https://github.com/JLAnderson-DTT) <sub>&#64;JLAnderson-DTT</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 256 | [Kenneth Ng](https://github.com/kennethng-ledn) <sub>&#64;kennethng-ledn</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 257 | [Ken Willer](https://github.com/KenWiller) <sub>&#64;KenWiller</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 258 | [Kevin J Ramirez Mena](https://github.com/kevinjmena) <sub>&#64;kevinjmena</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 259 | [Kieran Honey (GLRE)](https://github.com/kieranhoneyglre) <sub>&#64;kieranhoneyglre</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 260 | [Romane Blake](https://github.com/kieronmiles) <sub>&#64;kieronmiles</sub> | **0** | 0 | <sub>Cayman islands</sub> |
+| 261 | [konstantin-criticalgears](https://github.com/konstantin-criticalgears) <sub>&#64;konstantin-criticalgears</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 262 | [Seance](https://github.com/kw013) <sub>&#64;kw013</sub> | **0** | 0 | <sub>Grand Cayman</sub> |
+| 263 | [Lemma](https://github.com/Lemma-Solutions) <sub>&#64;Lemma-Solutions</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 264 | [lil bitty boo](https://github.com/lilbittyboo) <sub>&#64;lilbittyboo</sub> | **0** | 0 | <sub>Dog City</sub> |
+| 265 | [Listed.ky](https://github.com/listedky) <sub>&#64;listedky</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 266 | [mail.edu.ky](https://github.com/mailedu) <sub>&#64;mailedu</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 267 | [Mike Philbrick](https://github.com/MikePhilb) <sub>&#64;MikePhilb</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 268 | [modabot](https://github.com/modabot) <sub>&#64;modabot</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 269 | [Peter Halford](https://github.com/MrHalford) <sub>&#64;MrHalford</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 270 | [MugenDAOAdvisors User](https://github.com/MugenDAOAdvisorsUser) <sub>&#64;MugenDAOAdvisorsUser</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 271 | [Nasir javaid](https://github.com/nasirjavaid3496) <sub>&#64;nasirjavaid3496</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 272 | [Anastasia S.](https://github.com/Nasti707) <sub>&#64;Nasti707</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 273 | [Natasha White](https://github.com/NatashaNegotiates) <sub>&#64;NatashaNegotiates</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 274 | [NeroBzz](https://github.com/NeroBzz) <sub>&#64;NeroBzz</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 275 | [NotSky.ai](https://github.com/notskyai) <sub>&#64;notskyai</sub> | **0** | 0 | <sub>George Town, Cayman Islands</sub> |
+| 276 | [Noah Schofield](https://github.com/nschoey) <sub>&#64;nschoey</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 277 | [Michelle Maughn](https://github.com/NyaK26) <sub>&#64;NyaK26</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 278 | [Osmin Bello](https://github.com/osminbello) <sub>&#64;osminbello</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 279 | [Pakapoo.online](https://github.com/pakapooofficial) <sub>&#64;pakapooofficial</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 280 | [PayseraPCIDSS](https://github.com/PayseraPCIDSS) <sub>&#64;PayseraPCIDSS</sub> | **0** | 0 | <sub>CAYMAN ISLANDS</sub> |
+| 281 | [Pensum Regenerative Medicine](https://github.com/PensumRegernativeMedicine) <sub>&#64;PensumRegernativeMedicine</sub> | **0** | 0 | <sub>13 Belmont Close, off Crewe Roa…</sub> |
+| 282 | [Patrick Mevzek](https://github.com/pmevzek-godaddy) <sub>&#64;pmevzek-godaddy</sub> | **0** | 0 | <sub>Cayman Islands (UTC-5)</sub> |
+| 283 | [Andrew Baier](https://github.com/propertypalsky) <sub>&#64;propertypalsky</sub> | **0** | 0 | <sub>Grand Cayman, Cayman Islands</sub> |
+| 284 | [Rodney Alison](https://github.com/ralison) <sub>&#64;ralison</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 285 | [Nery](https://github.com/rnery-gd) <sub>&#64;rnery-gd</sub> | **0** | 0 | <sub>Grand Cayman, Cayman Islands</sub> |
+| 286 | [Sadie345](https://github.com/Sadie345) <sub>&#64;Sadie345</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 287 | [Dr. Siegfried Castell Britton](https://github.com/sigfred7) <sub>&#64;sigfred7</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 288 | [DEATHBRINGER](https://github.com/silksaint) <sub>&#64;silksaint</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 289 | [Snekbot Admin](https://github.com/snekbotAdmin) <sub>&#64;snekbotAdmin</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 290 | [stacksendowment](https://github.com/stacksendowment-admin) <sub>&#64;stacksendowment-admin</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 291 | [Sudo Abif](https://github.com/Sudo-Abif) <sub>&#64;Sudo-Abif</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 292 | [Dennis Suhanovs](https://github.com/SuhanovsILS) <sub>&#64;SuhanovsILS</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 293 | [SwishWez](https://github.com/SwishWez) <sub>&#64;SwishWez</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 294 | [AutoTC](https://github.com/tcauto) <sub>&#64;tcauto</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 295 | [Gerardo Tencio](https://github.com/template-js-git) <sub>&#64;template-js-git</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 296 | [Jack Copper](https://github.com/TurtleBeach) <sub>&#64;TurtleBeach</sub> | **0** | 0 | <sub>Grand Cayman, Cayman Islands</sub> |
+| 297 | [Unleashed Development](https://github.com/unleashedops) <sub>&#64;unleashedops</sub> | **0** | 0 | <sub>Cayman, Islands</sub> |
+| 298 | [Valimist](https://github.com/Valimist) <sub>&#64;Valimist</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 299 | [Vantage Netwrk](https://github.com/vantagenetwork) <sub>&#64;vantagenetwork</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 300 | [vercel1337](https://github.com/vercel1337) <sub>&#64;vercel1337</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 301 | [Vin](https://github.com/VinX4) <sub>&#64;VinX4</sub> | **0** | 0 | <sub>George Twon, Cayman Islands</sub> |
+| 302 | [Jeff](https://github.com/wingmanatl78) <sub>&#64;wingmanatl78</sub> | **0** | 0 | <sub>Grand Cayman</sub> |
+| 303 | [Faye Lockwood](https://github.com/Wolfie523) <sub>&#64;Wolfie523</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 304 | [Xavier McCoy](https://github.com/xavierm345) <sub>&#64;xavierm345</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 305 | [xx foundation](https://github.com/xxnetwork-foundation) <sub>&#64;xxnetwork-foundation</sub> | **0** | 0 | <sub>Cayman Islands</sub> |
+| 306 | [yiojo](https://github.com/yiojo) <sub>&#64;yiojo</sub> | **0** | 0 | <sub>Bodden Town</sub> |
+| 307 | [YldLock Wallet](https://github.com/zcw7qgkj6p-a11y) <sub>&#64;zcw7qgkj6p-a11y</sub> | **0** | 0 | <sub>George Town, Midland, Cayman Is…</sub> |
 
 </details>
 
@@ -959,7 +958,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Grand Cayman | 28 | ████████ | #17 <a href="https://github.com/tamebadger">&#64;tamebadger</a> |
-| George Town | 13 | ███▊ | #3 <a href="https://github.com/DelaneyM">&#64;DelaneyM</a> |
+| George Town | 12 | ███▍ | #3 <a href="https://github.com/DelaneyM">&#64;DelaneyM</a> |
 | 开曼群岛 | 4 | █▏ | #21 <a href="https://github.com/zhuangjinxin">&#64;zhuangjinxin</a> |
 | The Cayman Islands | 3 | ▉ | #39 <a href="https://github.com/kiorq">&#64;kiorq</a> |
 
@@ -972,7 +971,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 308 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 307 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 18 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

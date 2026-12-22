@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../switzerland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 854</sub></a> |
+| <a href="../switzerland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/cclauss"><img src="https://avatars.githubusercontent.com/u/3709715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cclauss"><b>Christian Clauss</b></a><br><sub>&#64;cclauss</sub></td>
-<td align="right"><b>5,567</b></td>
+<td align="right"><b>5,568</b></td>
 <td align="right">4,682</td>
 <td><sub>Switzerland</sub></td>
 </tr>
@@ -780,8 +780,8 @@
 | 146 | [Gion Kunz](https://github.com/gionkunz) <sub>&#64;gionkunz</sub> | **477** | 105 | <sub>Zurich, Switzerland</sub> |
 | 147 | [Junpeng Lao](https://github.com/junpenglao) <sub>&#64;junpenglao</sub> | **476** | 43 | <sub>Zurich, Switzerland</sub> |
 | 148 | [Erik Ekman](https://github.com/yarrick) <sub>&#64;yarrick</sub> | **474** | 17 | <sub>Zürich, Switzerland</sub> |
-| 149 | [Yves Senn](https://github.com/senny) <sub>&#64;senny</sub> | **472** | 66 | <sub>Switzerland</sub> |
-| 150 | [Fan Yang](https://github.com/MichaelFYang) <sub>&#64;MichaelFYang</sub> | **468** | 51 | <sub>Zurich, Switzerland</sub> |
+| 149 | [Yves Senn](https://github.com/senny) <sub>&#64;senny</sub> | **471** | 66 | <sub>Switzerland</sub> |
+| 150 | [Fan Yang](https://github.com/MichaelFYang) <sub>&#64;MichaelFYang</sub> | **469** | 51 | <sub>Zurich, Switzerland</sub> |
 | 151 | [Silvan Mosberger](https://github.com/infinisil) <sub>&#64;infinisil</sub> | **466** | 153 | <sub>Switzerland</sub> |
 | 152 | [David Buchmann](https://github.com/dbu) <sub>&#64;dbu</sub> | **463** | 65 | <sub>Switzerland</sub> |
 | 153 | [Erich Styger](https://github.com/ErichStyger) <sub>&#64;ErichStyger</sub> | **462** | 49 | <sub>Switzerland</sub> |
@@ -802,20 +802,20 @@
 | 168 | [Florian Bruggisser](https://github.com/cansik) <sub>&#64;cansik</sub> | **424** | 251 | <sub>Zurich, Switzerland</sub> |
 | 169 | [PierrunoYT](https://github.com/PierrunoYT) <sub>&#64;PierrunoYT</sub> | **423** | 167 | <sub>Switzerland</sub> |
 | 170 | [Minchul Shin](https://github.com/nashory) <sub>&#64;nashory</sub> | **421** | 120 | <sub>Zurich, Switzerland</sub> |
-| 171 | [Stefan Kuny](https://github.com/0n1cOn3) <sub>&#64;0n1cOn3</sub> | **419** | 153 | <sub>Switzerland</sub> |
+| 171 | [Stefan Kuny](https://github.com/0n1cOn3) <sub>&#64;0n1cOn3</sub> | **420** | 153 | <sub>Switzerland</sub> |
 | 172 | [LFY](https://github.com/LFYSec) <sub>&#64;LFYSec</sub> | **419** | 36 | <sub>Zurich, Switzerland</sub> |
 | 173 | [Yuki Okamoto](https://github.com/cordx56) <sub>&#64;cordx56</sub> | **416** | 101 | <sub>Switzerland</sub> |
 | 174 | [Francesco &#39;makevoid&#39; Canessa](https://github.com/makevoid) <sub>&#64;makevoid</sub> | **414** | 489 | <sub>Ticino, Switzerland</sub> |
 | 175 | [Laurent Bugnion](https://github.com/lbugnion) <sub>&#64;lbugnion</sub> | **413** | 125 | <sub>Switzerland</sub> |
-| 176 | [Paul](https://github.com/devnoname120) <sub>&#64;devnoname120</sub> | **411** | 286 | <sub>Zürich, Switzerland</sub> |
-| 177 | [Mihai Dusmanu](https://github.com/mihaidusmanu) <sub>&#64;mihaidusmanu</sub> | **411** | 30 | <sub>Zurich, Switzerland</sub> |
-| 178 | [Matteo Courthoud](https://github.com/matteocourthoud) <sub>&#64;matteocourthoud</sub> | **411** | 22 | <sub>Zurich, Switzerland</sub> |
+| 176 | [Matteo Courthoud](https://github.com/matteocourthoud) <sub>&#64;matteocourthoud</sub> | **412** | 22 | <sub>Zurich, Switzerland</sub> |
+| 177 | [Paul](https://github.com/devnoname120) <sub>&#64;devnoname120</sub> | **411** | 287 | <sub>Zürich, Switzerland</sub> |
+| 178 | [Mihai Dusmanu](https://github.com/mihaidusmanu) <sub>&#64;mihaidusmanu</sub> | **411** | 30 | <sub>Zurich, Switzerland</sub> |
 | 179 | [Alexander Mathis](https://github.com/AlexEMG) <sub>&#64;AlexEMG</sub> | **409** | 52 | <sub>Geneva, CH</sub> |
 | 180 | [Vincenzo Palazzo](https://github.com/vincenzopalazzo) <sub>&#64;vincenzopalazzo</sub> | **407** | 265 | <sub>Zurich, CH</sub> |
 | 181 | [Tobias Schultze](https://github.com/Tobion) <sub>&#64;Tobion</sub> | **407** | 23 | <sub>Zürich, Schweiz</sub> |
-| 182 | [Nico Martin](https://github.com/nico-martin) <sub>&#64;nico-martin</sub> | **404** | 145 | <sub>Schweiz</sub> |
-| 183 | [Oleg Lavrovsky](https://github.com/loleg) <sub>&#64;loleg</sub> | **402** | 349 | <sub>Switzerland</sub> |
-| 184 | [Stefan Küng](https://github.com/stefankueng) <sub>&#64;stefankueng</sub> | **402** | 13 | <sub>Switzerland</sub> |
+| 182 | [Nico Martin](https://github.com/nico-martin) <sub>&#64;nico-martin</sub> | **404** | 146 | <sub>Schweiz</sub> |
+| 183 | [Stefan Küng](https://github.com/stefankueng) <sub>&#64;stefankueng</sub> | **402** | 13 | <sub>Switzerland</sub> |
+| 184 | [Oleg Lavrovsky](https://github.com/loleg) <sub>&#64;loleg</sub> | **401** | 349 | <sub>Switzerland</sub> |
 | 185 | [Simon Martinelli](https://github.com/simasch) <sub>&#64;simasch</sub> | **401** | 234 | <sub>Erlach, Switzerland</sub> |
 | 186 | [Andrea Censi](https://github.com/AndreaCensi) <sub>&#64;AndreaCensi</sub> | **401** | 158 | <sub>Zürich, Switzerland</sub> |
 | 187 | [Charles Cabergs](https://github.com/cacharle) <sub>&#64;cacharle</sub> | **400** | 118 | <sub>Zug, Switzerland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,328 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,344 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

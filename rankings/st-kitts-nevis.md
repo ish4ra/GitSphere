@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/haydenjames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/haydenjames/mysqlmonitor-script"><b>haydenjames/mysqlmonitor-script</b></a><br><sub>MySQL Monitor for the Terminal: A quick tool to view MySQL runtime and performance metrics.</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td>Shell</td>
 </tr>
 <tr>

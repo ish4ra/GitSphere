@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 661</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/TitasGailius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TitasGailius/terminal"><b>TitasGailius/terminal</b></a><br><sub>An Elegent wrapper around Symfony&#39;s Process component.</sub></td>
 <td align="right"><b>511</b></td>
-<td align="right">38</td>
+<td align="right">37</td>
 <td>PHP</td>
 </tr>
 <tr>

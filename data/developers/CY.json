@@ -5,7 +5,7 @@
 "country": {"code":"CY","name":"Cyprus","slug":"cyprus"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":1833,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":2,"terms":105,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":8,"candidates":1834,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":5,"terms":105,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjIyMTM2ODI=","login":"zloirock","name":"Denis Pushkarev","url":"https://github.com/zloirock","avatarUrl":"https://avatars.githubusercontent.com/u/2213682?s=80&v=4","followers":7522,"publicRepos":10,"location":"Cyprus, Larnaca","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"U_kgDOBiEl_g","login":"beytekindavut","name":"Davut BEYTEKIN","url":"https://github.com/beytekindavut","avatarUrl":"https://avatars.githubusercontent.com/u/102835710?s=80&v=4","followers":3136,"publicRepos":9,"location":"Cyprus - Mağosa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -16,7 +16,7 @@
   {"rank":7,"id":"MDQ6VXNlcjMzNTczODM=","login":"zakirullin","name":"Artem Zakirullin","url":"https://github.com/zakirullin","avatarUrl":"https://avatars.githubusercontent.com/u/3357383?s=80&v=4","followers":575,"publicRepos":20,"location":"Limassol, Cyprus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":8,"id":"MDQ6VXNlcjI5ODUyMQ==","login":"bravit","name":"Vitaly Bragilevsky","url":"https://github.com/bravit","avatarUrl":"https://avatars.githubusercontent.com/u/298521?s=80&v=4","followers":544,"publicRepos":57,"location":"Larnaca, Cyprus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":9,"id":"MDQ6VXNlcjExOTY1NjU=","login":"FZambia","name":"Alexander Emelin","url":"https://github.com/FZambia","avatarUrl":"https://avatars.githubusercontent.com/u/1196565?s=80&v=4","followers":473,"publicRepos":95,"location":"Limassol, Cyprus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
-  {"rank":10,"id":"MDQ6VXNlcjEyMDk1NTQ=","login":"KaterinaPetrova","name":"Ekaterina Petrova","url":"https://github.com/KaterinaPetrova","avatarUrl":"https://avatars.githubusercontent.com/u/1209554?s=80&v=4","followers":436,"publicRepos":30,"location":"Nicosia, Cyprus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
+  {"rank":10,"id":"MDQ6VXNlcjEyMDk1NTQ=","login":"KaterinaPetrova","name":"Ekaterina Petrova","url":"https://github.com/KaterinaPetrova","avatarUrl":"https://avatars.githubusercontent.com/u/1209554?s=80&v=4","followers":436,"publicRepos":30,"location":"Nicosia, Cyprus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":11,"id":"MDQ6VXNlcjIwNzc0","login":"Dieterbe","name":"Dieter Plaetinck","url":"https://github.com/Dieterbe","avatarUrl":"https://avatars.githubusercontent.com/u/20774?s=80&v=4","followers":405,"publicRepos":180,"location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":12,"id":"MDQ6VXNlcjI2NzUwMTMx","login":"Sanaebadi97","name":"Sana Ebadi","url":"https://github.com/Sanaebadi97","avatarUrl":"https://avatars.githubusercontent.com/u/26750131?s=80&v=4","followers":394,"publicRepos":158,"location":"Cyprus, Nicosia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":13,"id":"MDQ6VXNlcjQyMzg2","login":"tony2001","name":"Antony Dovgal","url":"https://github.com/tony2001","avatarUrl":"https://avatars.githubusercontent.com/u/42386?s=80&v=4","followers":373,"publicRepos":124,"location":"Limassol, Cyprus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjg2Nzk1Nzg1","login":"PanayiotisCS","name":"Panayiotis Melios","url":"https://github.com/PanayiotisCS","avatarUrl":"https://avatars.githubusercontent.com/u/86795785?s=80&v=4","followers":8,"publicRepos":6,"location":"Nicosia,Cyprus","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOB-cEHg","login":"ThomasMarketImpact","name":"Thomas Byrnes","url":"https://github.com/ThomasMarketImpact","avatarUrl":"https://avatars.githubusercontent.com/u/132580382?s=80&v=4","followers":8,"publicRepos":6,"location":"Cyprus","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "5054bc615b8808fc",
-"updatedAt": "2026-12-22T12:08:54.814Z",
+"contentHash": "7d9f9312ead0cdbd",
+"updatedAt": "2026-12-22T12:47:53.238Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T12:08:54.814Z"
+"generatedAt": "2026-12-22T12:47:53.238Z"
 }

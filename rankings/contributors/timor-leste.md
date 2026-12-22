@@ -323,18 +323,18 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/25086luciomalik"><img src="https://avatars.githubusercontent.com/u/342847022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/25086luciomalik"><b>Lucio Amaral</b></a><br><sub>&#64;25086luciomalik · 0 followers</sub></td>
+<td><a href="https://github.com/jeaniniarmindo"><img src="https://avatars.githubusercontent.com/u/40534274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeaniniarmindo"><b>JEANINI ARMINDO MANEMUNA RIBEIRO SOARES</b></a><br><sub>&#64;jeaniniarmindo · 0 followers</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">8</td>
+<td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/jeaniniarmindo"><img src="https://avatars.githubusercontent.com/u/40534274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeaniniarmindo"><b>JEANINI ARMINDO MANEMUNA RIBEIRO SOARES</b></a><br><sub>&#64;jeaniniarmindo · 0 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">10</td>
+<td><a href="https://github.com/25086luciomalik"><img src="https://avatars.githubusercontent.com/u/342847022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/25086luciomalik"><b>Lucio Amaral</b></a><br><sub>&#64;25086luciomalik · 0 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

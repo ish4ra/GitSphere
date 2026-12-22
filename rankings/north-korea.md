@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/PookiePepelsss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PookiePepelsss/Vanta-Manager"><b>PookiePepelsss/Vanta-Manager</b></a><br><sub>The best open-source program that allows you to easily manage you&#39;re roblox accounts</sub></td>
+<td align="right"><b>58</b></td>
+<td align="right">4</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/SCCL"><b>VisionVerse/SCCL</b></a><br><sub>Burned area segmentation</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">1</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/PookiePepelsss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PookiePepelsss/Vanta-Manager"><b>PookiePepelsss/Vanta-Manager</b></a><br><sub>The best open-source program that allows you to easily manage you&#39;re roblox accounts</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">4</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -739,7 +739,7 @@
 | JavaScript | 4 | █▎ | 52 | #28 <a href="https://github.com/kimjongum/FuckMinZhengTong">kimjongum/FuckMinZhengTong</a> |
 | C | 4 | █▎ | 18 | #61 <a href="https://github.com/georgeglaskin/Better-DDos-Archive">georgeglaskin/Better-DDos-Archive</a> |
 | Kotlin | 3 | ▉ | 268 | #8 <a href="https://github.com/0x4f53/Wristkey">0x4f53/Wristkey</a> |
-| Rust | 3 | ▉ | 136 | #19 <a href="https://github.com/APT37/kumono">APT37/kumono</a> |
+| Rust | 3 | ▉ | 137 | #19 <a href="https://github.com/APT37/kumono">APT37/kumono</a> |
 | TypeScript | 3 | ▉ | 85 | #18 <a href="https://github.com/lijiaxing1997/AIPPT">lijiaxing1997/AIPPT</a> |
 | HTML | 3 | ▉ | 15 | #57 <a href="https://github.com/brendan-lee/SMT">brendan-lee/SMT</a> |
 | Objective-C | 2 | ▋ | 376 | #5 <a href="https://github.com/wubianxiaoxian/PureCamera-Demo">wubianxiaoxian/PureCamera-Demo</a> |

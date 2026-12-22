@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 709</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/abdoufermat5"><img src="https://avatars.githubusercontent.com/u/46114803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdoufermat5"><b>Abdou</b></a><br><sub>&#64;abdoufermat5</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">22</td>
-<td><sub>Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/BambaDiante"><img src="https://avatars.githubusercontent.com/u/205548943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BambaDiante"><b>BambaDiante</b></a><br><sub>&#64;BambaDiante</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">15</td>
 <td><sub>Senegal Dakar</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/Emmageo3"><img src="https://avatars.githubusercontent.com/u/91289841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmageo3"><b>Emma Geo</b></a><br><sub>&#64;Emmageo3</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">125</td>
+<td><sub>Dakar</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,11 +732,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Emma Geo](https://github.com/Emmageo3) <sub>&#64;Emmageo3</sub> | **43** | 125 | <sub>Dakar</sub> |
-| 102 | [Jean Gabriel Goudiaby](https://github.com/Jeanga7) <sub>&#64;Jeanga7</sub> | **42** | 110 | <sub>Dakar</sub> |
-| 103 | [Marius Vincent NIEMET](https://github.com/niemet0502) <sub>&#64;niemet0502</sub> | **42** | 91 | <sub>Senegal, Dakar</sub> |
-| 104 | [Mamadou Mb. Dione](https://github.com/mbayedione10) <sub>&#64;mbayedione10</sub> | **42** | 56 | <sub>Dakar, SN</sub> |
-| 105 | [OusmanHamit](https://github.com/OusmanHamit) <sub>&#64;OusmanHamit</sub> | **42** | 31 | <sub>Dakar</sub> |
+| 101 | [Jean Gabriel Goudiaby](https://github.com/Jeanga7) <sub>&#64;Jeanga7</sub> | **42** | 110 | <sub>Dakar</sub> |
+| 102 | [Marius Vincent NIEMET](https://github.com/niemet0502) <sub>&#64;niemet0502</sub> | **42** | 91 | <sub>Senegal, Dakar</sub> |
+| 103 | [Mamadou Mb. Dione](https://github.com/mbayedione10) <sub>&#64;mbayedione10</sub> | **42** | 56 | <sub>Dakar, SN</sub> |
+| 104 | [OusmanHamit](https://github.com/OusmanHamit) <sub>&#64;OusmanHamit</sub> | **42** | 31 | <sub>Dakar</sub> |
+| 105 | [Abdou](https://github.com/abdoufermat5) <sub>&#64;abdoufermat5</sub> | **42** | 22 | <sub>Senegal</sub> |
 | 106 | [Louis Issac Jean Samba DIOUF](https://github.com/i2sac) <sub>&#64;i2sac</sub> | **41** | 56 | <sub>Dakar, Senegal</sub> |
 | 107 | [Birame Ndoye](https://github.com/biramendoye) <sub>&#64;biramendoye</sub> | **41** | 30 | <sub>Senegal</sub> |
 | 108 | [Cheikhou DIOKOU](https://github.com/diokoutech) <sub>&#64;diokoutech</sub> | **40** | 61 | <sub>Dakar, Senegal</sub> |
@@ -1675,7 +1675,7 @@
 | Dakar - Sénégal | 7 | ▏ | #20 <a href="https://github.com/ngorseck">&#64;ngorseck</a> |
 | Dakar-Senegal | 7 | ▏ | #335 <a href="https://github.com/Bouba6">&#64;Bouba6</a> |
 | Dakar-Sénégal | 5 | ▏ | #205 <a href="https://github.com/NgallaJuke">&#64;NgallaJuke</a> |
-| Senegal Dakar | 4 | ▏ | #100 <a href="https://github.com/BambaDiante">&#64;BambaDiante</a> |
+| Senegal Dakar | 4 | ▏ | #99 <a href="https://github.com/BambaDiante">&#64;BambaDiante</a> |
 | Mbour | 4 | ▏ | #160 <a href="https://github.com/ndams55">&#64;ndams55</a> |
 | Sénégal - Dakar | 4 | ▏ | #240 <a href="https://github.com/lamine-f">&#64;lamine-f</a> |
 | Pikine | 3 | ▏ | #154 <a href="https://github.com/dev0ps221">&#64;dev0ps221</a> |

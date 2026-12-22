@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/R-Pax"><img src="https://avatars.githubusercontent.com/u/341715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R-Pax"><b>pax</b></a><br><sub>&#64;R-Pax</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td><sub>Heard &amp; McDonald Islands</sub></td>
 </tr>
 <tr>

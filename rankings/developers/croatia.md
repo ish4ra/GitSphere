@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 743</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 749</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,38 +619,38 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/astimac"><img src="https://avatars.githubusercontent.com/u/1096540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astimac"><b>Alexander Štimac</b></a><br><sub>&#64;astimac</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">16</td>
-<td><sub>Zagreb</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/infomiho"><img src="https://avatars.githubusercontent.com/u/2223680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/infomiho"><b>Mihovil Ilakovac</b></a><br><sub>&#64;infomiho</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">100</td>
 <td><sub>Croatia</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/allixsenos"><img src="https://avatars.githubusercontent.com/u/752893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allixsenos"><b>Luka Kladarić</b></a><br><sub>&#64;allixsenos</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">34</td>
 <td><sub>Zagreb</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/Vladyslavos"><img src="https://avatars.githubusercontent.com/u/67589338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vladyslavos"><b>Vladyslav</b></a><br><sub>&#64;Vladyslavos</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">28</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/InCogNiTo124"><img src="https://avatars.githubusercontent.com/u/12953598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InCogNiTo124"><b>Marijan Smetko</b></a><br><sub>&#64;InCogNiTo124</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">50</td>
 <td><sub>Zagreb, Hrvatska</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/astimac"><img src="https://avatars.githubusercontent.com/u/1096540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/astimac"><b>Alexander Štimac</b></a><br><sub>&#64;astimac</sub></td>
+<td align="right"><b>99</b></td>
+<td align="right">16</td>
+<td><sub>Zagreb</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>

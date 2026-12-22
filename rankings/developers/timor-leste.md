@@ -640,52 +640,52 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/jeaniniarmindo"><img src="https://avatars.githubusercontent.com/u/40534274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeaniniarmindo"><b>JEANINI ARMINDO MANEMUNA RIBEIRO SOARES</b></a><br><sub>&#64;jeaniniarmindo</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">6</td>
+<td><sub>Timor - Leste</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/timlex17-bit"><img src="https://avatars.githubusercontent.com/u/259362710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timlex17-bit"><b>TULA-HAU</b></a><br><sub>&#64;timlex17-bit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>30 de Agosto, Comoro, Dom Aleixo, Díli, Timor-L…</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/25086luciomalik"><img src="https://avatars.githubusercontent.com/u/342847022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/25086luciomalik"><b>Lucio Amaral</b></a><br><sub>&#64;25086luciomalik</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/bootcreepecraft"><img src="https://avatars.githubusercontent.com/u/183258785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bootcreepecraft"><b>bootcreepecraft</b></a><br><sub>&#64;bootcreepecraft</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Oost-Timor (TL)</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/dbootrego-star"><img src="https://avatars.githubusercontent.com/u/248585189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbootrego-star"><b>Julio Amaral do Rego</b></a><br><sub>&#64;dbootrego-star</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/durtrogaymar"><img src="https://avatars.githubusercontent.com/u/183277866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/durtrogaymar"><b>durtrogaymar</b></a><br><sub>&#64;durtrogaymar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Oost-Timor (TL)</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/itadseis-alt"><img src="https://avatars.githubusercontent.com/u/239285203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itadseis-alt"><b>Lybra Mendes</b></a><br><sub>&#64;itadseis-alt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/jeaniniarmindo"><img src="https://avatars.githubusercontent.com/u/40534274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeaniniarmindo"><b>JEANINI ARMINDO MANEMUNA RIBEIRO SOARES</b></a><br><sub>&#64;jeaniniarmindo</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">5</td>
-<td><sub>Timor - Leste</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>

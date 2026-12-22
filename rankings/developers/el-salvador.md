@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 731</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/atl"><img src="https://avatars.githubusercontent.com/u/12243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atl"><b>Adam Lindsay</b></a><br><sub>&#64;atl</sub></td>
-<td align="right"><b>81</b></td>
+<td align="right"><b>79</b></td>
 <td align="right">0</td>
 <td><sub>San Francisco Bay Area, California, US</sub></td>
 </tr>
@@ -817,15 +817,15 @@
 | 183 | [Gobierno Electrónico](https://github.com/egobsv) <sub>&#64;egobsv</sub> | **24** | 13 | <sub>EL Salvador</sub> |
 | 184 | [Amilcar Serrano](https://github.com/amilcar-sr) <sub>&#64;amilcar-sr</sub> | **24** | 11 | <sub>San Salvador, El Salvador</sub> |
 | 185 | [Mario Calderon](https://github.com/marcalwestf) <sub>&#64;marcalwestf</sub> | **24** | 8 | <sub>El Salvador</sub> |
-| 186 | [Erik Chacón](https://github.com/erikwco) <sub>&#64;erikwco</sub> | **23** | 177 | <sub>El Salvador</sub> |
-| 187 | [irvin pineda](https://github.com/IPineda24) <sub>&#64;IPineda24</sub> | **23** | 127 | <sub>La libertad, El Salvador</sub> |
-| 188 | [AlexDev07](https://github.com/AlexGameDev07) <sub>&#64;AlexGameDev07</sub> | **23** | 64 | <sub>San Salvador, El Salvador</sub> |
-| 189 | [Héctor Zelaya](https://github.com/nuxero) <sub>&#64;nuxero</sub> | **23** | 45 | <sub>El Salvador</sub> |
-| 190 | [Wilson Gutiérrez](https://github.com/wilsongutierrez-01) <sub>&#64;wilsongutierrez-01</sub> | **23** | 44 | <sub>El Salvador</sub> |
-| 191 | [Mauricio Martínez](https://github.com/moudev) <sub>&#64;moudev</sub> | **23** | 43 | <sub>El Salvador</sub> |
-| 192 | [Michael Rodríguez](https://github.com/xMichaelRodriguez) <sub>&#64;xMichaelRodriguez</sub> | **23** | 42 | <sub>El salvador</sub> |
-| 193 | [Fredy Martinez](https://github.com/Freduart) <sub>&#64;Freduart</sub> | **23** | 13 | <sub>San Salvador - El Salvador</sub> |
-| 194 | [Warren Bell](https://github.com/warrenbell) <sub>&#64;warrenbell</sub> | **23** | 0 | <sub>So California, US</sub> |
+| 186 | [irvin pineda](https://github.com/IPineda24) <sub>&#64;IPineda24</sub> | **23** | 127 | <sub>La libertad, El Salvador</sub> |
+| 187 | [AlexDev07](https://github.com/AlexGameDev07) <sub>&#64;AlexGameDev07</sub> | **23** | 64 | <sub>San Salvador, El Salvador</sub> |
+| 188 | [Héctor Zelaya](https://github.com/nuxero) <sub>&#64;nuxero</sub> | **23** | 45 | <sub>El Salvador</sub> |
+| 189 | [Wilson Gutiérrez](https://github.com/wilsongutierrez-01) <sub>&#64;wilsongutierrez-01</sub> | **23** | 44 | <sub>El Salvador</sub> |
+| 190 | [Mauricio Martínez](https://github.com/moudev) <sub>&#64;moudev</sub> | **23** | 43 | <sub>El Salvador</sub> |
+| 191 | [Michael Rodríguez](https://github.com/xMichaelRodriguez) <sub>&#64;xMichaelRodriguez</sub> | **23** | 42 | <sub>El salvador</sub> |
+| 192 | [Fredy Martinez](https://github.com/Freduart) <sub>&#64;Freduart</sub> | **23** | 13 | <sub>San Salvador - El Salvador</sub> |
+| 193 | [Warren Bell](https://github.com/warrenbell) <sub>&#64;warrenbell</sub> | **23** | 0 | <sub>So California, US</sub> |
+| 194 | [Erik Chacón](https://github.com/erikwco) <sub>&#64;erikwco</sub> | **22** | 177 | <sub>El Salvador</sub> |
 | 195 | [Javier Canizalez](https://github.com/jcanizalez) <sub>&#64;jcanizalez</sub> | **22** | 103 | <sub>El Salvador</sub> |
 | 196 | [Ackerize](https://github.com/Ackerize) <sub>&#64;Ackerize</sub> | **22** | 89 | <sub>El Salvador</sub> |
 | 197 | [Jaime Fernando Berrios Ortiz](https://github.com/JaimeBerrios) <sub>&#64;JaimeBerrios</sub> | **22** | 83 | <sub>El Salvador</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,951 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,953 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 39 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

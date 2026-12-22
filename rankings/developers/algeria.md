@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 831</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/moha999DJ"><img src="https://avatars.githubusercontent.com/u/69479417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moha999DJ"><b>Mohammed Djeouadi</b></a><br><sub>&#64;moha999DJ</sub></td>
-<td align="right"><b>500</b></td>
+<td align="right"><b>499</b></td>
 <td align="right">7</td>
 <td><sub>algeria</sub></td>
 </tr>
@@ -1191,7 +1191,7 @@
 | 541 | [Saddek Renane](https://github.com/SaddexRnx) <sub>&#64;SaddexRnx</sub> | **35** | 10 | <sub>Algeria</sub> |
 | 542 | [Arhab Mohamed Riad](https://github.com/arhab213) <sub>&#64;arhab213</sub> | **35** | 8 | <sub>Algiers, Algeria</sub> |
 | 543 | [Bouzid Seyfeddine](https://github.com/bouzidseyf) <sub>&#64;bouzidseyf</sub> | **34** | 312 | <sub>Algeria</sub> |
-| 544 | [Abdeldjalil Chougui](https://github.com/AbdeldjalilChougui) <sub>&#64;AbdeldjalilChougui</sub> | **34** | 232 | <sub>Algeria</sub> |
+| 544 | [Abdeldjalil Chougui](https://github.com/AbdeldjalilChougui) <sub>&#64;AbdeldjalilChougui</sub> | **34** | 272 | <sub>Algeria</sub> |
 | 545 | [Anwar Kamel Ouail](https://github.com/AnwarKamel) <sub>&#64;AnwarKamel</sub> | **34** | 56 | <sub>Algeria</sub> |
 | 546 | [Mohammed Adel (Youcef)](https://github.com/youcefbedrani) <sub>&#64;youcefbedrani</sub> | **34** | 49 | <sub>Laghouat , Algeria</sub> |
 | 547 | [Ali Abid](https://github.com/AliAbid31) <sub>&#64;AliAbid31</sub> | **34** | 43 | <sub>Bordj El Bahri, Algiers, Algeria</sub> |
@@ -1649,13 +1649,13 @@
 | 991 | [Benaliouche Zied](https://github.com/NightBringerZied) <sub>&#64;NightBringerZied</sub> | **19** | 5 | <sub>Annaba , Algeria</sub> |
 | 992 | [Dallel GAHAM](https://github.com/dallelgaham) <sub>&#64;dallelgaham</sub> | **19** | 4 | <sub>Algeria</sub> |
 | 993 | [Guefassa Haithem](https://github.com/haithemGuef) <sub>&#64;haithemGuef</sub> | **19** | 4 | <sub>souk-ahras, Algeria</sub> |
-| 994 | [Houari Aouinti](https://github.com/aouintihouari) <sub>&#64;aouintihouari</sub> | **18** | 141 | <sub>Oran, Algeria</sub> |
-| 995 | [Oussama Boumaad](https://github.com/magixus) <sub>&#64;magixus</sub> | **18** | 66 | <sub>Algeria</sub> |
-| 996 | [eD](https://github.com/eDyrr) <sub>&#64;eDyrr</sub> | **18** | 49 | <sub>Setif, Algeria</sub> |
-| 997 | [Sami Bentaleb](https://github.com/sami-29) <sub>&#64;sami-29</sub> | **18** | 43 | <sub>Annaba, Algeria</sub> |
-| 998 | [Guerras Mohamed Amine](https://github.com/mohamed-amine-guerras) <sub>&#64;mohamed-amine-guerras</sub> | **18** | 37 | <sub>Algeria</sub> |
-| 999 | [Oussama Benkortbi](https://github.com/oussamabenkortbi) <sub>&#64;oussamabenkortbi</sub> | **18** | 37 | <sub>Algeria</sub> |
-| 1000 | [wallydz](https://github.com/wallydz) <sub>&#64;wallydz</sub> | **18** | 36 | <sub>Algeria</sub> |
+| 994 | [Abderaouf .B](https://github.com/raouf-b-dev) <sub>&#64;raouf-b-dev</sub> | **19** | 0 | <sub>El Eulma</sub> |
+| 995 | [Houari Aouinti](https://github.com/aouintihouari) <sub>&#64;aouintihouari</sub> | **18** | 141 | <sub>Oran, Algeria</sub> |
+| 996 | [Oussama Boumaad](https://github.com/magixus) <sub>&#64;magixus</sub> | **18** | 66 | <sub>Algeria</sub> |
+| 997 | [eD](https://github.com/eDyrr) <sub>&#64;eDyrr</sub> | **18** | 49 | <sub>Setif, Algeria</sub> |
+| 998 | [Sami Bentaleb](https://github.com/sami-29) <sub>&#64;sami-29</sub> | **18** | 43 | <sub>Annaba, Algeria</sub> |
+| 999 | [Guerras Mohamed Amine](https://github.com/mohamed-amine-guerras) <sub>&#64;mohamed-amine-guerras</sub> | **18** | 37 | <sub>Algeria</sub> |
+| 1000 | [Oussama Benkortbi](https://github.com/oussamabenkortbi) <sub>&#64;oussamabenkortbi</sub> | **18** | 37 | <sub>Algeria</sub> |
 
 </details>
 

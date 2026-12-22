@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 523</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 526</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/NYAN-x-CAT"><img src="https://avatars.githubusercontent.com/u/32758426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NYAN-x-CAT"><b>NYAN CAT</b></a><br><sub>&#64;NYAN-x-CAT</sub></td>
-<td align="right"><b>3,187</b></td>
+<td align="right"><b>3,188</b></td>
 <td align="right">33</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -1183,14 +1183,14 @@
 | 533 | [Mohammad Alzafiri](https://github.com/mohdalzafiri) <sub>&#64;mohdalzafiri</sub> | **2** | 3 | <sub>Kuwait</sub> |
 | 534 | [Gakenia Kiniiya](https://github.com/niakiniiya) <sub>&#64;niakiniiya</sub> | **2** | 3 | <sub>Kuwait</sub> |
 | 535 | [Ali Ghareeb](https://github.com/Q8eCoin) <sub>&#64;Q8eCoin</sub> | **2** | 3 | <sub>Kuwait</sub> |
-| 536 | [Rovian.Dev](https://github.com/RovianDev) <sub>&#64;RovianDev</sub> | **2** | 3 | <sub>Kuwait</sub> |
-| 537 | [eng.mohamed.emam](https://github.com/scorpionx2file) <sub>&#64;scorpionx2file</sub> | **2** | 3 | <sub>Kuwait</sub> |
-| 538 | [Syed Hasan Shamsul Alam](https://github.com/SyedHasan123) <sub>&#64;SyedHasan123</sub> | **2** | 3 | <sub>Kuwait</sub> |
-| 539 | [Yaqoub ALshammari “](https://github.com/y3goob) <sub>&#64;y3goob</sub> | **2** | 3 | <sub>Kuwait</sub> |
-| 540 | [Abdullah](https://github.com/buayyad) <sub>&#64;buayyad</sub> | **2** | 2 | <sub>Kuwait</sub> |
-| 541 | [Darkee](https://github.com/Darkee10) <sub>&#64;Darkee10</sub> | **2** | 2 | <sub>Kuwait</sub> |
-| 542 | [Iskandar](https://github.com/Iskanda4) <sub>&#64;Iskanda4</sub> | **2** | 2 | <sub>Kuwait City, Kuwait</sub> |
-| 543 | [Barani Elangovan](https://github.com/pradhapbarani) <sub>&#64;pradhapbarani</sub> | **2** | 2 | <sub>Kuwait</sub> |
+| 536 | [eng.mohamed.emam](https://github.com/scorpionx2file) <sub>&#64;scorpionx2file</sub> | **2** | 3 | <sub>Kuwait</sub> |
+| 537 | [Syed Hasan Shamsul Alam](https://github.com/SyedHasan123) <sub>&#64;SyedHasan123</sub> | **2** | 3 | <sub>Kuwait</sub> |
+| 538 | [Yaqoub ALshammari “](https://github.com/y3goob) <sub>&#64;y3goob</sub> | **2** | 3 | <sub>Kuwait</sub> |
+| 539 | [Abdullah](https://github.com/buayyad) <sub>&#64;buayyad</sub> | **2** | 2 | <sub>Kuwait</sub> |
+| 540 | [Darkee](https://github.com/Darkee10) <sub>&#64;Darkee10</sub> | **2** | 2 | <sub>Kuwait</sub> |
+| 541 | [Iskandar](https://github.com/Iskanda4) <sub>&#64;Iskanda4</sub> | **2** | 2 | <sub>Kuwait City, Kuwait</sub> |
+| 542 | [Barani Elangovan](https://github.com/pradhapbarani) <sub>&#64;pradhapbarani</sub> | **2** | 2 | <sub>Kuwait</sub> |
+| 543 | [Rovian.Dev](https://github.com/RovianDev) <sub>&#64;RovianDev</sub> | **2** | 2 | <sub>Kuwait</sub> |
 | 544 | [Roger](https://github.com/rsullivan10) <sub>&#64;rsullivan10</sub> | **2** | 2 | <sub>Kuwait</sub> |
 | 545 | [Sajith Ali S](https://github.com/Sajith-Ali-S) <sub>&#64;Sajith-Ali-S</sub> | **2** | 2 | <sub>Kuwait</sub> |
 | 546 | [Sarath Kumar](https://github.com/sarath-tap) <sub>&#64;sarath-tap</sub> | **2** | 2 | <sub>Kuwait</sub> |

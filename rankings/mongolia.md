@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/flow-mn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flow-mn/flow"><b>flow-mn/flow</b></a><br><sub>A personal finance tracker app built with love, and Flutter</sub></td>
-<td align="right"><b>535</b></td>
-<td align="right">79</td>
+<td align="right"><b>538</b></td>
+<td align="right">80</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | Java | 14 | ████████ | 805 | #3 <a href="https://github.com/clearflask/clearflask">clearflask/clearflask</a> |
 | JavaScript | 14 | ████████ | 520 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
 | TypeScript | 13 | ███████▍ | 1.7k | #4 <a href="https://github.com/intelligo-dev/intelligo">intelligo-dev/intelligo</a> |
-| Dart | 12 | ██████▉ | 1.0k | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
+| Dart | 12 | ██████▉ | 1.1k | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
 | PHP | 6 | ███▍ | 183 | #13 <a href="https://github.com/tortuvshin/boxshop">tortuvshin/boxshop</a> |
 | No language detected | 6 | ███▍ | 78 | #52 <a href="https://github.com/DL-Circle/3D-DDPM">DL-Circle/3D-DDPM</a> |
 | Go | 4 | ██▎ | 338 | #8 <a href="https://github.com/shinebayar-g/ufw-docker-automated">shinebayar-g/ufw-docker-automated</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 371</sub></a> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 372</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -855,7 +855,7 @@
 | 221 | [Mohammed Muqtadir Ahad](https://github.com/kulahad) <sub>&#64;kulahad</sub> | **1** | 27 | <sub>Fiji</sub> |
 | 222 | [KUKHUA](https://github.com/KUKHUA) <sub>&#64;KUKHUA</sub> | **1** | 26 | <sub>Fiji</sub> |
 | 223 | [gangwei Group](https://github.com/qingclass) <sub>&#64;qingclass</sub> | **1** | 26 | <sub>0588 ,Emelia Restation ,Marcele…</sub> |
-| 224 | [csc](https://github.com/csc792463339) <sub>&#64;csc792463339</sub> | **1** | 24 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 224 | [csc](https://github.com/csc792463339) <sub>&#64;csc792463339</sub> | **1** | 25 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 225 | [xiaofeng](https://github.com/meshionwho) <sub>&#64;meshionwho</sub> | **1** | 23 | <sub>0622 ,Emelia Rest ,Marcelenepor…</sub> |
 | 226 | [WZY](https://github.com/WZY1002) <sub>&#64;WZY1002</sub> | **1** | 22 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 227 | [Wilb](https://github.com/bobodev) <sub>&#64;bobodev</sub> | **1** | 21 | <sub>Emelia Rest ,Marceleneport ,Ida…</sub> |
@@ -998,8 +998,8 @@
 | 356 | [Mike Wojcik](https://github.com/panyy0) <sub>&#64;panyy0</sub> | **0** | 66 | <sub>0588 Emelia Rest. Marceleneport…</sub> |
 | 357 | [Peng Yu Huang](https://github.com/JackSlowFucck) <sub>&#64;JackSlowFucck</sub> | **0** | 65 | <sub>0578 ,Emelia Rest ,Marcelenepor…</sub> |
 | 358 | [Awei](https://github.com/Awei2020) <sub>&#64;Awei2020</sub> | **0** | 54 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 359 | [zhen wang](https://github.com/wangzhenalex) <sub>&#64;wangzhenalex</sub> | **0** | 33 | <sub>TianJin0588 ,Emelia Rest ,Marce…</sub> |
-| 360 | [Thek28](https://github.com/Thek28) <sub>&#64;Thek28</sub> | **0** | 32 | <sub>8788 ,Emelia Rest ,Marcelenepor…</sub> |
+| 359 | [Thek28](https://github.com/Thek28) <sub>&#64;Thek28</sub> | **0** | 36 | <sub>8788 ,Emelia Rest ,Marcelenepor…</sub> |
+| 360 | [zhen wang](https://github.com/wangzhenalex) <sub>&#64;wangzhenalex</sub> | **0** | 33 | <sub>TianJin0588 ,Emelia Rest ,Marce…</sub> |
 | 361 | [Timberluo Group](https://github.com/luotimber) <sub>&#64;luotimber</sub> | **0** | 29 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 362 | [vsa wang](https://github.com/Vsa1968911450) <sub>&#64;Vsa1968911450</sub> | **0** | 29 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 363 | [Hanhaoyu](https://github.com/heziahhh) <sub>&#64;heziahhh</sub> | **0** | 27 | <sub>0233 ,Emelia Rest ,Marcelenepor…</sub> |

@@ -116,21 +116,21 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/SatriaSuriaAriffin"><img src="https://avatars.githubusercontent.com/u/57977752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SatriaSuriaAriffin"><b>Satria Suria</b></a><br><sub>&#64;SatriaSuriaAriffin · 1 followers</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">120</td>
-<td align="right">44</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">12</td>
 <td><a href="https://github.com/waznahHMS"><img src="https://avatars.githubusercontent.com/u/202608717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/waznahHMS"><b>Key</b></a><br><sub>&#64;waznahHMS · 3 followers</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">147</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><a href="https://github.com/SatriaSuriaAriffin"><img src="https://avatars.githubusercontent.com/u/57977752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SatriaSuriaAriffin"><b>Satria Suria</b></a><br><sub>&#64;SatriaSuriaAriffin · 1 followers</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">113</td>
+<td align="right">43</td>
+<td align="right">0</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -956,7 +956,7 @@
 | 🥉 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **200** | #8 |
 | 4 | [Danial Othman](https://github.com/danialothman) <sub>&#64;danialothman</sub> | **100** | #7 |
 | 5 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **58** | #5 |
-| 6 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **44** | #11 |
+| 6 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **43** | #12 |
 | 7 | [Timothy Lim](https://github.com/thewheat) <sub>&#64;thewheat</sub> | **42** | #23 |
 | 8 | [Abdul Qoyyuum](https://github.com/Qoyyuum) <sub>&#64;Qoyyuum</sub> | **38** | #6 |
 | 9 | [Daniel Ridzwan Bin Mohamad](https://github.com/DannyRidz) <sub>&#64;DannyRidz</sub> | **29** | #4 |
@@ -987,7 +987,7 @@
 | 🥈 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **23** | #5 |
 | 🥉 | [Prince Alip Robin Clinton (Mohamad Alip…](https://github.com/princealip211-sketch) <sub>&#64;princealip211-sketch</sub> | **12** | #21 |
 | 4 | [Badli Al Rashid](https://github.com/theothernighttheotherday) <sub>&#64;theothernighttheotherday</sub> | **10** | #62 |
-| 5 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **4** | #11 |
+| 5 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **5** | #12 |
 | 6 | [Nathaniel](https://github.com/nathanielcwm) <sub>&#64;nathanielcwm</sub> | **4** | #25 |
 | 7 | [Arif Salleh](https://github.com/arifdev67) <sub>&#64;arifdev67</sub> | **4** | #55 |
 | 8 | [Hazwan Mohaimin](https://github.com/HazwanMohaimin) <sub>&#64;HazwanMohaimin</sub> | **4** | #57 |

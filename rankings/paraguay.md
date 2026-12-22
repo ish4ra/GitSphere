@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 691</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 699</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/yokarakas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yokarakas/jarvis"><b>yokarakas/jarvis</b></a><br><sub>MARK LS is a real-time cross-platform voice AI built on Gemini Live API. Featuring OSINT username lookup across 400+ pl…</sub></td>
-<td align="right"><b>502</b></td>
+<td align="right"><b>501</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/matiasinsaurralde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiasinsaurralde/go-dotnet"><b>matiasinsaurralde/go-dotnet</b></a><br><sub>Go wrapper for the .NET Core Runtime.</sub></td>
-<td align="right"><b>495</b></td>
+<td align="right"><b>494</b></td>
 <td align="right">42</td>
 <td>C++</td>
 </tr>
@@ -739,7 +739,7 @@
 | TypeScript | 6 | ██▋ | 1.2k | #9 <a href="https://github.com/olrtg/emmet-language-server">olrtg/emmet-language-server</a> |
 | C | 6 | ██▋ | 356 | #21 <a href="https://github.com/replay/ngx_http_consistent_hash">replay/ngx&#95;http&#95;consistent&#95;hash</a> |
 | HTML | 4 | █▊ | 242 | #26 <a href="https://github.com/betofleitass/django_point_of_sale">betofleitass/django&#95;point&#95;of&#95;sale</a> |
-| C++ | 3 | █▍ | 568 | #8 <a href="https://github.com/matiasinsaurralde/go-dotnet">matiasinsaurralde/go-dotnet</a> |
+| C++ | 3 | █▍ | 567 | #8 <a href="https://github.com/matiasinsaurralde/go-dotnet">matiasinsaurralde/go-dotnet</a> |
 | Java | 3 | █▍ | 443 | #13 <a href="https://github.com/PavelDoGreat/Unity-Android-Live-Wallpaper">PavelDoGreat/Unity-Android-Live-Wallpap…</a> |
 | Rust | 3 | █▍ | 264 | #17 <a href="https://github.com/nemesiscodex/actix-todo">nemesiscodex/actix-todo</a> |
 | Shell | 3 | █▍ | 230 | #24 <a href="https://github.com/NodesBlocks/Haqq-Network">NodesBlocks/Haqq-Network</a> |

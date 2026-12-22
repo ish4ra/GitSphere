@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><a href="https://github.com/Arnvvch"><img src="https://avatars.githubusercontent.com/u/72463249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arnvvch"><b>Arnvvch</b></a><br><sub>&#64;Arnvvch</sub></td>
 <td align="right"><b>3</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Paramaribo, Suriname</sub></td>
 </tr>
 <tr>

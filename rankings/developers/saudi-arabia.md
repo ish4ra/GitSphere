@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 685</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 690</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Sol0420"><img src="https://avatars.githubusercontent.com/u/276679400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sol0420"><b>Senior Backend &amp; Distributed Systems Engineer &#124; Senior AI/ML Software Engineer</b></a><br><sub>&#64;Sol0420</sub></td>
-<td align="right"><b>475</b></td>
+<td align="right"><b>474</b></td>
 <td align="right">9</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/YazeedAlKhalaf"><img src="https://avatars.githubusercontent.com/u/41989385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YazeedAlKhalaf"><b>yazeed</b></a><br><sub>&#64;YazeedAlKhalaf</sub></td>
-<td align="right"><b>465</b></td>
+<td align="right"><b>464</b></td>
 <td align="right">159</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -1654,8 +1654,8 @@
 | 996 | [Shoaa Alsuhaibani](https://github.com/shoa48) <sub>&#64;shoa48</sub> | **15** | 6 | <sub>Riyadh, Saudi Arabia</sub> |
 | 997 | [ahmad al-anzi](https://github.com/0x4161) <sub>&#64;0x4161</sub> | **15** | 5 | <sub>saudi arabia</sub> |
 | 998 | [Osama Khaled](https://github.com/osama-khaled) <sub>&#64;osama-khaled</sub> | **15** | 1 | <sub>Riyadh, Saudi Arabia</sub> |
-| 999 | [MaratBektemirov](https://github.com/MaratBektemirov) <sub>&#64;MaratBektemirov</sub> | **15** | 0 | <sub>Jeddah</sub> |
-| 1000 | [Haya ALShammari](https://github.com/MissHaya) <sub>&#64;MissHaya</sub> | **15** | 0 | <sub>Saudi Arabia Riyadh</sub> |
+| 999 | [Haya ALShammari](https://github.com/MissHaya) <sub>&#64;MissHaya</sub> | **15** | 0 | <sub>Saudi Arabia Riyadh</sub> |
+| 1000 | [Muhammad Aleem Siddiqui](https://github.com/a4aleem) <sub>&#64;a4aleem</sub> | **14** | 296 | <sub>Al Kharj, Saudi Arabia</sub> |
 
 </details>
 
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Riyadh | 288 | ████████ | #1 <a href="https://github.com/Elbagoury">&#64;Elbagoury</a> |
-| Jeddah | 56 | █▌ | #8 <a href="https://github.com/drmakerr">&#64;drmakerr</a> |
+| Jeddah | 55 | █▌ | #8 <a href="https://github.com/drmakerr">&#64;drmakerr</a> |
 | Dhahran | 15 | ▍ | #14 <a href="https://github.com/zaidalyafeai">&#64;zaidalyafeai</a> |
 | Thuwal | 15 | ▍ | #22 <a href="https://github.com/davidrpugh">&#64;davidrpugh</a> |
 | Dammam | 14 | ▍ | #13 <a href="https://github.com/pr-Mais">&#64;pr-Mais</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,221 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,221 attributed developers are tracked; the cutoff is 14 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

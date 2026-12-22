@@ -117,11 +117,11 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/srdavidson"><img src="https://avatars.githubusercontent.com/u/13353897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srdavidson"><b>Stephen Davidson</b></a><br><sub>&#64;srdavidson · 10 followers</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">159</td>
 <td align="right">54</td>
 <td align="right">11</td>
-<td align="right">9</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -845,7 +845,7 @@
 | 4 | [Sondai Smith](https://github.com/sondaismith) <sub>&#64;sondaismith</sub> | **31** | #17 |
 | 5 | [James Robinson](https://github.com/etothepii) <sub>&#64;etothepii</sub> | **13** | #19 |
 | 6 | [littleblack111](https://github.com/littleblack111) <sub>&#64;littleblack111</sub> | **10** | #8 |
-| 7 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **9** | #11 |
+| 7 | [Stephen Davidson](https://github.com/srdavidson) <sub>&#64;srdavidson</sub> | **10** | #11 |
 | 8 | [Tinashe](https://github.com/tinashe404) <sub>&#64;tinashe404</sub> | **7** | #33 |
 | 9 | [Michael Fielding](https://github.com/mfielding92) <sub>&#64;mfielding92</sub> | **6** | #13 |
 | 10 | [Ludicolo](https://github.com/ludicoloxbt) <sub>&#64;ludicoloxbt</sub> | **5** | #59 |

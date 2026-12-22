@@ -548,21 +548,21 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/ooo3"><img src="https://avatars.githubusercontent.com/u/85707827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ooo3"><b>Omer Eren</b></a><br><sub>&#64;ooo3 · 1 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/linux-ur"><img src="https://avatars.githubusercontent.com/u/189643558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linux-ur"><b>Linux.user</b></a><br><sub>&#64;linux-ur · 8 followers</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/ooo3"><img src="https://avatars.githubusercontent.com/u/85707827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ooo3"><b>Omer Eren</b></a><br><sub>&#64;ooo3 · 1 followers</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">61</td>

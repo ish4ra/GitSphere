@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 653</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 660</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1467,9 +1467,9 @@
 | 809 | [KhantMinAung (Dean)](https://github.com/Khantminaung313) <sub>&#64;Khantminaung313</sub> | **6** | 23 | <sub>Yangon, Myanmar</sub> |
 | 810 | [Mi Mi](https://github.com/mimikhainglin2001) <sub>&#64;mimikhainglin2001</sub> | **6** | 23 | <sub>Yangon, Myanmar</sub> |
 | 811 | [Phyu Phyu](https://github.com/phyumarwin) <sub>&#64;phyumarwin</sub> | **6** | 23 | <sub>Kamayut, Yangon, Myanmar</sub> |
-| 812 | [pancake](https://github.com/ppzh0) <sub>&#64;ppzh0</sub> | **6** | 21 | <sub>Magway, Myanmar</sub> |
-| 813 | [Aye Nyein Thaw](https://github.com/Aye-Nyein-Thaw) <sub>&#64;Aye-Nyein-Thaw</sub> | **6** | 20 | <sub>Myanmar</sub> |
-| 814 | [Phone Thet Naing (Breezy)](https://github.com/phone-thet-naing) <sub>&#64;phone-thet-naing</sub> | **6** | 20 | <sub>Myanmar</sub> |
+| 812 | [Phone Thet Naing (Breezy)](https://github.com/phone-thet-naing) <sub>&#64;phone-thet-naing</sub> | **6** | 21 | <sub>Myanmar</sub> |
+| 813 | [pancake](https://github.com/ppzh0) <sub>&#64;ppzh0</sub> | **6** | 21 | <sub>Magway, Myanmar</sub> |
+| 814 | [Aye Nyein Thaw](https://github.com/Aye-Nyein-Thaw) <sub>&#64;Aye-Nyein-Thaw</sub> | **6** | 20 | <sub>Myanmar</sub> |
 | 815 | [zarnimaung](https://github.com/zaenimaung1) <sub>&#64;zaenimaung1</sub> | **6** | 20 | <sub>Myeik/Myanmar(Burma)</sub> |
 | 816 | [khineminhtun](https://github.com/khaingminhtun) <sub>&#64;khaingminhtun</sub> | **6** | 19 | <sub>Pyin Oo Lwin, Myanmar</sub> |
 | 817 | [May Thu Tun](https://github.com/MayThuHtun) <sub>&#64;MayThuHtun</sub> | **6** | 19 | <sub>Mandalay</sub> |

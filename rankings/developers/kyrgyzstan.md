@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 577</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1185,7 +1185,7 @@
 | 535 | [Amanchik](https://github.com/Amanch1ik) <sub>&#64;Amanch1ik</sub> | **10** | 31 | <sub>Bishkek</sub> |
 | 536 | [Eldos](https://github.com/zholbolduev) <sub>&#64;zholbolduev</sub> | **10** | 29 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 537 | [Aktan](https://github.com/aktan228) <sub>&#64;aktan228</sub> | **10** | 28 | <sub>Bishkek</sub> |
-| 538 | [Dmitrii Khristoforidi](https://github.com/DimitriosKhristoforidi) <sub>&#64;DimitriosKhristoforidi</sub> | **10** | 27 | <sub>Bishkek</sub> |
+| 538 | [Dmitrii Khristoforidi](https://github.com/DimitriosKhristoforidi) <sub>&#64;DimitriosKhristoforidi</sub> | **10** | 28 | <sub>Bishkek</sub> |
 | 539 | [Omurzak Keldibekov](https://github.com/omiaow) <sub>&#64;omiaow</sub> | **10** | 27 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 540 | [Tattybubu Talantbekova](https://github.com/TattybubuT) <sub>&#64;TattybubuT</sub> | **10** | 26 | <sub>Kyrgyzstan, Bishkek</sub> |
 | 541 | [Amirhan Ordobaev](https://github.com/Heartspell) <sub>&#64;Heartspell</sub> | **10** | 25 | <sub>Kyrgyzstan</sub> |

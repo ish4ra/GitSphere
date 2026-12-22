@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 477</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 482</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1212,7 +1212,7 @@
 | 562 | [Mustafa Elbashier](https://github.com/mahmed743) <sub>&#64;mahmed743</sub> | **1** | 73 | <sub>Sudan</sub> |
 | 563 | [Ali Abdalla](https://github.com/ali4desgin) <sub>&#64;ali4desgin</sub> | **1** | 41 | <sub>Sudan</sub> |
 | 564 | [MohamedMujtaba](https://github.com/MohamedMujtaba) <sub>&#64;MohamedMujtaba</sub> | **1** | 37 | <sub>Sudan</sub> |
-| 565 | [Awab Abdelbagi](https://github.com/27waab) <sub>&#64;27waab</sub> | **1** | 34 | <sub>Sudan</sub> |
+| 565 | [Awab Abdelbagi](https://github.com/27waab) <sub>&#64;27waab</sub> | **1** | 35 | <sub>Sudan</sub> |
 | 566 | [Abdo Ibrahim Osman](https://github.com/abdoIbr) <sub>&#64;abdoIbr</sub> | **1** | 31 | <sub>Sudan</sub> |
 | 567 | [Abdo Abdalla Abelshafie Ahmed](https://github.com/abumnasik2009) <sub>&#64;abumnasik2009</sub> | **1** | 30 | <sub>Sudan - Khartoum</sub> |
 | 568 | [Musab Mohamed](https://github.com/Musab333) <sub>&#64;Musab333</sub> | **1** | 30 | <sub>Sudan</sub> |

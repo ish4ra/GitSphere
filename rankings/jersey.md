@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/frankieramirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frankieramirez/comicarr"><b>frankieramirez/comicarr</b></a><br><sub>Automated comic book and manga downloader and library manager with a modern React UI</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/dmnapolitano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmnapolitano/stanford-thrift"><b>dmnapolitano/stanford-thrift</b></a> <sub>archived</sub><br><sub>A Stanford CoreNLP server, with example clients, using Apache Thrift.</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">7</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/frankieramirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frankieramirez/comicarr"><b>frankieramirez/comicarr</b></a><br><sub>Automated comic book and manga downloader and library manager with a modern React UI</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">11</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -734,9 +734,9 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 16 | ████████ | 1.4k | #2 <a href="https://github.com/papapitufo/atlas">papapitufo/atlas</a> |
 | Java | 15 | ███████▌ | 3.1k | #1 <a href="https://github.com/structurizr/java">structurizr/java</a> |
-| Python | 14 | ███████ | 365 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
+| Python | 14 | ███████ | 368 | #9 <a href="https://github.com/markjfine/nrsc5-dui">markjfine/nrsc5-dui</a> |
 | TypeScript | 7 | ███▌ | 207 | #11 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |
-| No language detected | 7 | ███▌ | 132 | #18 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |
+| No language detected | 7 | ███▌ | 132 | #19 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |
 | PHP | 7 | ███▌ | 61 | #39 <a href="https://github.com/PhilETaylor/Joomla3.10.999">PhilETaylor/Joomla3.10.999</a> |
 | HTML | 5 | ██▌ | 234 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
 | Kotlin | 5 | ██▌ | 189 | #20 <a href="https://github.com/digitalbuddha/Dispatcher">digitalbuddha/Dispatcher</a> |

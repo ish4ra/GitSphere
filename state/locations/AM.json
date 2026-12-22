@@ -6,9 +6,9 @@
 "terms": {"count":135,"fingerprint":"135:912fe589"},
 "termIndex": 20,
 "specIndex": 0,
-"active": {"term":"Yerevan","kind":"users","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T06:51:53.587Z","stats":{"splits":1}},
+"active": {"term":"Yerevan","kind":"users","queue":[{"metric":[6250001,12500000],"created":null,"cursor":null,"page":1},{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T06:51:53.587Z","stats":{"splits":4,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":252,"pages":219,"accounts":7829},
+"stats": {"requests":258,"pages":222,"accounts":7829},
 "updatedAt": "2026-12-22T06:51:53.587Z"
 }

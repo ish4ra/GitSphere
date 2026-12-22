@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/DiogoPires2003"><img src="https://avatars.githubusercontent.com/u/181859353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DiogoPires2003"><b>Diogo Filipe Alves Pires</b></a><br><sub>&#64;DiogoPires2003</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
