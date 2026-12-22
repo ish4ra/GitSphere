@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 687</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -612,37 +612,37 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/lekevicius"><img src="https://avatars.githubusercontent.com/u/218656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lekevicius"><b>Jonas Lekevicius</b></a><br><sub>&#64;lekevicius</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">24</td>
-<td><sub>Vilnius, Lithuania</sub></td>
-</tr>
-<tr>
-<td align="right">86</td>
 <td><a href="https://github.com/osvaldasvalutis"><img src="https://avatars.githubusercontent.com/u/900490?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osvaldasvalutis"><b>Osvaldas Valutis</b></a><br><sub>&#64;osvaldasvalutis</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">12</td>
 <td><sub>Klaipėda, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">86</td>
 <td><a href="https://github.com/todi1856"><img src="https://avatars.githubusercontent.com/u/568752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/todi1856"><b>Tomas Dirvanauskas</b></a><br><sub>&#64;todi1856</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">10</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">87</td>
 <td><a href="https://github.com/laurynas-biveinis"><img src="https://avatars.githubusercontent.com/u/58894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laurynas-biveinis"><b>Laurynas Biveinis</b></a><br><sub>&#64;laurynas-biveinis</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">0</td>
 <td><sub>Vilnius</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/emilis"><img src="https://avatars.githubusercontent.com/u/41564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emilis"><b>Emilis Dambauskas</b></a><br><sub>&#64;emilis</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">86</td>
+<td><sub>Vilnius, Lithuania</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/lekevicius"><img src="https://avatars.githubusercontent.com/u/218656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lekevicius"><b>Jonas Lekevicius</b></a><br><sub>&#64;lekevicius</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">24</td>
 <td><sub>Vilnius, Lithuania</sub></td>
 </tr>
 <tr>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Vilnius | 440 | ████████ | #1 <a href="https://github.com/PovilasKorop">&#64;PovilasKorop</a> |
 | Kaunas | 81 | █▌ | #2 <a href="https://github.com/aras-p">&#64;aras-p</a> |
-| Klaipėda | 6 | ▏ | #86 <a href="https://github.com/osvaldasvalutis">&#64;osvaldasvalutis</a> |
+| Klaipėda | 6 | ▏ | #85 <a href="https://github.com/osvaldasvalutis">&#64;osvaldasvalutis</a> |
 | Klaipeda | 6 | ▏ | #150 <a href="https://github.com/fosron">&#64;fosron</a> |
 | Šiauliai | 3 | ▏ | #8 <a href="https://github.com/rokups">&#64;rokups</a> |
 

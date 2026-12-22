@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 692</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -734,10 +734,10 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Alvaro Gil](https://github.com/zevarito) <sub>&#64;zevarito</sub> | **68** | 40 | <sub>Uruguay</sub> |
 | 102 | [Federico &#39;Larroca&#39; La Rocca](https://github.com/git-artes) <sub>&#64;git-artes</sub> | **68** | 17 | <sub>Uruguay</sub> |
-| 103 | [Cristian Encalada](https://github.com/cristian-encalada) <sub>&#64;cristian-encalada</sub> | **67** | 25 | <sub>Uruguay</sub> |
-| 104 | [José Ignacio Costa](https://github.com/joseicosta) <sub>&#64;joseicosta</sub> | **67** | 13 | <sub>Montevideo, Uruguay</sub> |
-| 105 | [Gastón Giménez](https://github.com/notsag-dev) <sub>&#64;notsag-dev</sub> | **66** | 71 | <sub>Uruguay</sub> |
-| 106 | [Lev Gorodetskii](https://github.com/droserasprout) <sub>&#64;droserasprout</sub> | **66** | 56 | <sub>Montevideo, Uruguay</sub> |
+| 103 | [Lev Gorodetskii](https://github.com/droserasprout) <sub>&#64;droserasprout</sub> | **67** | 56 | <sub>Montevideo, Uruguay</sub> |
+| 104 | [Cristian Encalada](https://github.com/cristian-encalada) <sub>&#64;cristian-encalada</sub> | **67** | 25 | <sub>Uruguay</sub> |
+| 105 | [José Ignacio Costa](https://github.com/joseicosta) <sub>&#64;joseicosta</sub> | **67** | 13 | <sub>Montevideo, Uruguay</sub> |
+| 106 | [Gastón Giménez](https://github.com/notsag-dev) <sub>&#64;notsag-dev</sub> | **66** | 71 | <sub>Uruguay</sub> |
 | 107 | [Andrés Moreira](https://github.com/andrix) <sub>&#64;andrix</sub> | **66** | 38 | <sub>Montevideo, Uruguay</sub> |
 | 108 | [Gustavo Villa](https://github.com/gfvcastro) <sub>&#64;gfvcastro</sub> | **66** | 15 | <sub>Montevideo, Uruguay</sub> |
 | 109 | [Michael Cetrulo](https://github.com/git2samus) <sub>&#64;git2samus</sub> | **65** | 69 | <sub>Uruguay</sub> |

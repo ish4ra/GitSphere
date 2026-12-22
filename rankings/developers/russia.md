@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 801</sub></a> |
+| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 809</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -947,20 +947,20 @@
 | 305 | [Aleksey Fomkin](https://github.com/fomkin) <sub>&#64;fomkin</sub> | **187** | 51 | <sub>Orel, Russia</sub> |
 | 306 | [Alexander Illarionov](https://github.com/AlexanderPro) <sub>&#64;AlexanderPro</sub> | **187** | 30 | <sub>Russia</sub> |
 | 307 | [Alexander Guryanov](https://github.com/caiiiycuk) <sub>&#64;caiiiycuk</sub> | **186** | 141 | <sub>Novokuznetsk</sub> |
-| 308 | [Ruslan Baikulov](https://github.com/lRomul) <sub>&#64;lRomul</sub> | **186** | 22 | <sub>Moscow, Russia</sub> |
-| 309 | [Gaevskiy](https://github.com/AGaevskiy) <sub>&#64;AGaevskiy</sub> | **186** | 5 | <sub>Nizhniy Novgorod, Russia</sub> |
-| 310 | [Oleg Morozenkov](https://github.com/reo7sp) <sub>&#64;reo7sp</sub> | **185** | 128 | <sub>Moscow, Russia</sub> |
-| 311 | [Igor](https://github.com/IgorFilin) <sub>&#64;IgorFilin</sub> | **185** | 78 | <sub>Tula</sub> |
-| 312 | [Комков Алексей](https://github.com/KomkovAleksey) <sub>&#64;KomkovAleksey</sub> | **185** | 12 | <sub>Krasnoyarsk</sub> |
-| 313 | [Denis](https://github.com/katursis) <sub>&#64;katursis</sub> | **185** | 9 | <sub>Saint-Petersburg</sub> |
-| 314 | [Kosyrev Serge](https://github.com/deepfire) <sub>&#64;deepfire</sub> | **184** | 163 | <sub>Moscow, RU</sub> |
-| 315 | [Ahora57](https://github.com/Ahora57) <sub>&#64;Ahora57</sub> | **184** | 43 | <sub>Russia</sub> |
-| 316 | [Dmitry Alexandrov](https://github.com/DmitryAlexandrov91) <sub>&#64;DmitryAlexandrov91</sub> | **184** | 23 | <sub>Moscow</sub> |
+| 308 | [Oleg Morozenkov](https://github.com/reo7sp) <sub>&#64;reo7sp</sub> | **186** | 128 | <sub>Moscow, Russia</sub> |
+| 309 | [Igor](https://github.com/IgorFilin) <sub>&#64;IgorFilin</sub> | **186** | 78 | <sub>Tula</sub> |
+| 310 | [Ruslan Baikulov](https://github.com/lRomul) <sub>&#64;lRomul</sub> | **186** | 22 | <sub>Moscow, Russia</sub> |
+| 311 | [Gaevskiy](https://github.com/AGaevskiy) <sub>&#64;AGaevskiy</sub> | **186** | 5 | <sub>Nizhniy Novgorod, Russia</sub> |
+| 312 | [Ahora57](https://github.com/Ahora57) <sub>&#64;Ahora57</sub> | **185** | 43 | <sub>Russia</sub> |
+| 313 | [Комков Алексей](https://github.com/KomkovAleksey) <sub>&#64;KomkovAleksey</sub> | **185** | 12 | <sub>Krasnoyarsk</sub> |
+| 314 | [Denis](https://github.com/katursis) <sub>&#64;katursis</sub> | **185** | 9 | <sub>Saint-Petersburg</sub> |
+| 315 | [Kosyrev Serge](https://github.com/deepfire) <sub>&#64;deepfire</sub> | **184** | 163 | <sub>Moscow, RU</sub> |
+| 316 | [Dmitry Alexandrov](https://github.com/DmitryAlexandrov91) <sub>&#64;DmitryAlexandrov91</sub> | **183** | 23 | <sub>Moscow</sub> |
 | 317 | [Pavel Lifanov](https://github.com/Pan4ur) <sub>&#64;Pan4ur</sub> | **183** | 17 | <sub>Russia</sub> |
 | 318 | [Leonid Laboshin](https://github.com/laboshinl) <sub>&#64;laboshinl</sub> | **182** | 121 | <sub>Saint-Petersburg, Russia</sub> |
-| 319 | [Vladimir Kutepov](https://github.com/frenzzy) <sub>&#64;frenzzy</sub> | **182** | 116 | <sub>Saint Petersburg, Russia</sub> |
-| 320 | [Andrey Moskvitin](https://github.com/archimag) <sub>&#64;archimag</sub> | **182** | 60 | <sub>Russia, Krasnodar</sub> |
-| 321 | [Vasiliy Tolstov](https://github.com/vtolstov) <sub>&#64;vtolstov</sub> | **182** | 7 | <sub>Saint-Petersburg City, Russia</sub> |
+| 319 | [Andrey Moskvitin](https://github.com/archimag) <sub>&#64;archimag</sub> | **182** | 60 | <sub>Russia, Krasnodar</sub> |
+| 320 | [Vasiliy Tolstov](https://github.com/vtolstov) <sub>&#64;vtolstov</sub> | **182** | 7 | <sub>Saint-Petersburg City, Russia</sub> |
+| 321 | [Vladimir Kutepov](https://github.com/frenzzy) <sub>&#64;frenzzy</sub> | **181** | 116 | <sub>Saint Petersburg, Russia</sub> |
 | 322 | [Sergei Marochkin](https://github.com/ziggi) <sub>&#64;ziggi</sub> | **181** | 68 | <sub>Russia</sub> |
 | 323 | [Kirill Gavrilov Tartynskih](https://github.com/gkv311) <sub>&#64;gkv311</sub> | **181** | 33 | <sub>Russia</sub> |
 | 324 | [Vladimir Bukhtoyarov](https://github.com/vladimir-bukhtoyarov) <sub>&#64;vladimir-bukhtoyarov</sub> | **181** | 10 | <sub>Saint-Petersburg, Russia</sub> |
@@ -983,9 +983,9 @@
 | 341 | [Mikhail Kobzarev](https://github.com/mihdan) <sub>&#64;mihdan</sub> | **172** | 329 | <sub>Russia</sub> |
 | 342 | [edotoday](https://github.com/edotoday) <sub>&#64;edotoday</sub> | **172** | 68 | <sub>Russia</sub> |
 | 343 | [Sergey Tikhomirov](https://github.com/TikhomirovSergey) <sub>&#64;TikhomirovSergey</sub> | **172** | 48 | <sub>Russia, Ivanovo/Saint Petersburg</sub> |
-| 344 | [Elena Kantonistova](https://github.com/Murcha1990) <sub>&#64;Murcha1990</sub> | **171** | 64 | <sub>Russia, Moscow</sub> |
-| 345 | [Jesse](https://github.com/lampochka112) <sub>&#64;lampochka112</sub> | **171** | 60 | <sub>korolev</sub> |
-| 346 | [Alexey](https://github.com/akaguny) <sub>&#64;akaguny</sub> | **171** | 41 | <sub>Russia, Saint-Petersburg</sub> |
+| 344 | [Alexey](https://github.com/akaguny) <sub>&#64;akaguny</sub> | **172** | 41 | <sub>Russia, Saint-Petersburg</sub> |
+| 345 | [Elena Kantonistova](https://github.com/Murcha1990) <sub>&#64;Murcha1990</sub> | **171** | 64 | <sub>Russia, Moscow</sub> |
+| 346 | [Jesse](https://github.com/lampochka112) <sub>&#64;lampochka112</sub> | **171** | 60 | <sub>korolev</sub> |
 | 347 | [Michail Koroteev](https://github.com/koroteevmv) <sub>&#64;koroteevmv</sub> | **171** | 16 | <sub>Moscow, Russia</sub> |
 | 348 | [Ilya Solovyov](https://github.com/user) <sub>&#64;user</sub> | **170** | 10 | <sub>Saint Petersburg, Russia</sub> |
 | 349 | [Mr Developer](https://github.com/mr-dvlpr) <sub>&#64;mr-dvlpr</sub> | **170** | 4 | <sub>russia</sub> |

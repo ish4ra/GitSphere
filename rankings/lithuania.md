@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 687</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/justinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justinas/nixos-ha-kubernetes"><b>justinas/nixos-ha-kubernetes</b></a><br><sub>Toy highly-available Kubernetes cluster on NixOS</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">10</td>
-<td>Nix</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><img src="https://github.com/mgedmin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mgedmin/profilehooks"><b>mgedmin/profilehooks</b></a><br><sub>Python decorators for profiling/tracing/timing a single function</sub></td>
 <td align="right"><b>338</b></td>
 <td align="right">29</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/justinas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/justinas/nixos-ha-kubernetes"><b>justinas/nixos-ha-kubernetes</b></a><br><sub>Toy highly-available Kubernetes cluster on NixOS</sub></td>
+<td align="right"><b>337</b></td>
+<td align="right">10</td>
+<td>Nix</td>
 </tr>
 <tr>
 <td align="right">88</td>

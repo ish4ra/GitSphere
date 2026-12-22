@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 906</sub></a> |
+| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 914</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -881,7 +881,7 @@
 | 247 | [Bami Ogunfemi](https://github.com/bamiogunfemi) <sub>&#64;bamiogunfemi</sub> | **177** | 81 | <sub>Lagos, Nigeria</sub> |
 | 248 | [Okubanjo Oluwafunsho](https://github.com/devfunsho) <sub>&#64;devfunsho</sub> | **176** | 1 | <sub>Lagos, Nigeria</sub> |
 | 249 | [Ngozi Uloka](https://github.com/Gifftybabe) <sub>&#64;Gifftybabe</sub> | **175** | 91 | <sub>Nigeria</sub> |
-| 250 | [Jay-Songz](https://github.com/Jay-Songz) <sub>&#64;Jay-Songz</sub> | **175** | 1 | <sub>Warri, Delta State, Nigeria</sub> |
+| 250 | [Hammed Oyedele](https://github.com/devhammed) <sub>&#64;devhammed</sub> | **175** | 74 | <sub>Ibadan, Nigeria</sub> |
 
 </details>
 
@@ -890,12 +890,12 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Olorunda Samuel](https://github.com/sammyalwayscode) <sub>&#64;sammyalwayscode</sub> | **174** | 288 | <sub>13 Idewu Street Olodi Apapa Lag…</sub> |
-| 252 | [Hammed Oyedele](https://github.com/devhammed) <sub>&#64;devhammed</sub> | **174** | 74 | <sub>Ibadan, Nigeria</sub> |
-| 253 | [Abdulkadir Usman](https://github.com/softClaws) <sub>&#64;softClaws</sub> | **174** | 35 | <sub>Jos, Nigeria</sub> |
-| 254 | [Tioluwani Kolawole](https://github.com/tioluwani94) <sub>&#64;tioluwani94</sub> | **174** | 1 | <sub>Lagos, Nigeria</sub> |
-| 255 | [MUHAMMAD MANNIR AHMAD](https://github.com/manniru) <sub>&#64;manniru</sub> | **173** | 1,951 | <sub>Nigeria</sub> |
-| 256 | [Usman Suleiman Babakolo](https://github.com/usmansbk) <sub>&#64;usmansbk</sub> | **173** | 78 | <sub>Kaduna, Nigeria</sub> |
+| 251 | [Jay-Songz](https://github.com/Jay-Songz) <sub>&#64;Jay-Songz</sub> | **175** | 1 | <sub>Warri, Delta State, Nigeria</sub> |
+| 252 | [Olorunda Samuel](https://github.com/sammyalwayscode) <sub>&#64;sammyalwayscode</sub> | **174** | 288 | <sub>13 Idewu Street Olodi Apapa Lag…</sub> |
+| 253 | [Tioluwani Kolawole](https://github.com/tioluwani94) <sub>&#64;tioluwani94</sub> | **174** | 1 | <sub>Lagos, Nigeria</sub> |
+| 254 | [MUHAMMAD MANNIR AHMAD](https://github.com/manniru) <sub>&#64;manniru</sub> | **173** | 1,951 | <sub>Nigeria</sub> |
+| 255 | [Usman Suleiman Babakolo](https://github.com/usmansbk) <sub>&#64;usmansbk</sub> | **173** | 78 | <sub>Kaduna, Nigeria</sub> |
+| 256 | [Abdulkadir Usman](https://github.com/softClaws) <sub>&#64;softClaws</sub> | **173** | 35 | <sub>Jos, Nigeria</sub> |
 | 257 | [Babatunde Onasanya](https://github.com/rammyblog) <sub>&#64;rammyblog</sub> | **172** | 116 | <sub>Nigeria</sub> |
 | 258 | [Perfection Loveday](https://github.com/opensaucerer) <sub>&#64;opensaucerer</sub> | **172** | 85 | <sub>Nigeria</sub> |
 | 259 | [Daniel U. Achilihu](https://github.com/Achilihudaniel07) <sub>&#64;Achilihudaniel07</sub> | **172** | 65 | <sub>Abuja</sub> |

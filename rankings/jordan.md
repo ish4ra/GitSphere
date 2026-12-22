@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack"><b>DefinetlyNotAI/Solidworks-Crack</b></a><br><sub>Guide/Cheatsheet to install Solidworks</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">24</td>
+<td align="right"><b>341</b></td>
+<td align="right">25</td>
 <td>—</td>
 </tr>
 <tr>
@@ -738,7 +738,7 @@
 | TypeScript | 10 | █████ | 3.2k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
 | C# | 9 | ████▌ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
 | Java | 6 | ███ | 1.5k | #13 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
-| No language detected | 6 | ███ | 921 | #15 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
+| No language detected | 6 | ███ | 924 | #15 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Rust | 4 | ██ | 855 | #17 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | Jupyter Notebook | 4 | ██ | 295 | #63 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
 | Go | 3 | █▌ | 455 | #30 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |

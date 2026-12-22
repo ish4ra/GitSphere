@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 596</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 601</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -297,24 +297,24 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/wagtail-metadata-mixin"><b>bashu/wagtail-metadata-mixin</b></a><br><sub>🔍 OpenGraph, Twitter Card and Schema.org snippet tags for Wagtail CMS pages</sub></td>
+<td align="right"><b>51</b></td>
+<td align="right">18</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/raimbekovm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raimbekovm/cs231n-2025-notes"><b>raimbekovm/cs231n-2025-notes</b></a><br><sub>CS231n notes, CS231n lecture notes — Stanford CS231n 2025: deep learning for computer vision notes</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">6</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/gotidy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gotidy/copy"><b>gotidy/copy</b></a><br><sub>Package for fast copying structs of different types</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">5</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/wagtail-metadata-mixin"><b>bashu/wagtail-metadata-mixin</b></a><br><sub>🔍 OpenGraph, Twitter Card and Schema.org snippet tags for Wagtail CMS pages</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">18</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -742,7 +742,7 @@
 | Java | 3 | ▊ | 1.2k | #1 <a href="https://github.com/eszdman/PhotonCamera">eszdman/PhotonCamera</a> |
 | C++ | 3 | ▊ | 416 | #5 <a href="https://github.com/buzzySmile/qBreakpad">buzzySmile/qBreakpad</a> |
 | Objective-C | 3 | ▊ | 328 | #18 <a href="https://github.com/Antol/APPaginalTableView">Antol/APPaginalTableView</a> |
-| Go | 3 | ▊ | 100 | #41 <a href="https://github.com/gotidy/copy">gotidy/copy</a> |
+| Go | 3 | ▊ | 100 | #42 <a href="https://github.com/gotidy/copy">gotidy/copy</a> |
 | Swift | 2 | ▌ | 58 | #59 <a href="https://github.com/ekamalov/EKLongPress">ekamalov/EKLongPress</a> |
 | Vim Script | 1 | ▎ | 963 | #2 <a href="https://github.com/artur-shaik/vim-javacomplete2">artur-shaik/vim-javacomplete2</a> |
 | Rust | 1 | ▎ | 362 | #4 <a href="https://github.com/teimurjan/blazediff">teimurjan/blazediff</a> |

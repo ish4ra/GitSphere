@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 793</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 802</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/iamolegga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamolegga/nestjs-pino"><b>iamolegga/nestjs-pino</b></a><br><sub>Platform agnostic logger for NestJS based on Pino with REQUEST CONTEXT IN EVERY LOG</sub></td>
-<td align="right"><b>1,551</b></td>
+<td align="right"><b>1,552</b></td>
 <td align="right">109</td>
 <td>TypeScript</td>
 </tr>
@@ -648,8 +648,8 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/VizzleTF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VizzleTF/luci-theme-footstrap"><b>VizzleTF/luci-theme-footstrap</b></a><br><sub>A faster, better-looking LuCI. Theme for OpenWrt 24.10+ with SPA navigation and real mobile layout</sub></td>
-<td align="right"><b>353</b></td>
-<td align="right">22</td>
+<td align="right"><b>355</b></td>
+<td align="right">24</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -676,8 +676,8 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/yuhenobi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuhenobi/awesome-product-manager"><b>yuhenobi/awesome-product-manager</b></a><br><sub>A curated list of awesome resources for product managers to learn and grow.</sub></td>
-<td align="right"><b>342</b></td>
-<td align="right">57</td>
+<td align="right"><b>343</b></td>
+<td align="right">58</td>
 <td>—</td>
 </tr>
 <tr>
@@ -764,8 +764,8 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 331 stars; 150 attributed candidates are tracked.
-- 98 multi-repository owners are queued for expansion.
-- **Location discovery:** term 8 of 105 in round 1.
+- 97 multi-repository owners are queued for expansion.
+- **Location discovery:** term 11 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

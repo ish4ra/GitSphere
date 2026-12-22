@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 796</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 802</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -815,7 +815,7 @@
 | 181 | [Luis Novelo](https://github.com/PhinanceScientist) <sub>&#64;PhinanceScientist</sub> | **191** | 12 | <sub>Merida, México</sub> |
 | 182 | [Luis Bocanegra](https://github.com/luisbocanegra) <sub>&#64;luisbocanegra</sub> | **190** | 74 | <sub>México</sub> |
 | 183 | [Isaac Gonzalez Gamas](https://github.com/IsaacHoreb) <sub>&#64;IsaacHoreb</sub> | **189** | 27 | <sub>Tabasco, México</sub> |
-| 184 | [Erick Camacho](https://github.com/ecamacho) <sub>&#64;ecamacho</sub> | **188** | 63 | <sub>Mexico city</sub> |
+| 184 | [Erick Camacho](https://github.com/ecamacho) <sub>&#64;ecamacho</sub> | **187** | 63 | <sub>Mexico city</sub> |
 | 185 | [Hector Benitez](https://github.com/hectorbenitez) <sub>&#64;hectorbenitez</sub> | **187** | 55 | <sub>San Luis Potosi, S.L.P. Mexico</sub> |
 | 186 | [Manuel Ortiz](https://github.com/ManuOSMx) <sub>&#64;ManuOSMx</sub> | **186** | 74 | <sub>Mexico</sub> |
 | 187 | [Adolfo De Unánue](https://github.com/nanounanue) <sub>&#64;nanounanue</sub> | **186** | 55 | <sub>Mexico City, MX</sub> |
@@ -1188,13 +1188,13 @@
 | 538 | [Katia Guzmán Martínez](https://github.com/guzmart) <sub>&#64;guzmart</sub> | **79** | 0 | <sub>CDMX</sub> |
 | 539 | [Carlos Araiza](https://github.com/iCharlieAraiza) <sub>&#64;iCharlieAraiza</sub> | **78** | 72 | <sub>Mexico City</sub> |
 | 540 | [Daniel García](https://github.com/danyparc) <sub>&#64;danyparc</sub> | **78** | 54 | <sub>Mexico</sub> |
-| 541 | [José M. Gulias Lugo](https://github.com/chepetime) <sub>&#64;chepetime</sub> | **78** | 22 | <sub>Mexico City</sub> |
-| 542 | [Kamerr Ezz](https://github.com/KamerrEzz) <sub>&#64;KamerrEzz</sub> | **78** | 21 | <sub>Mexico</sub> |
-| 543 | [vitalspace](https://github.com/vitalspace) <sub>&#64;vitalspace</sub> | **77** | 176 | <sub>Mexico</sub> |
-| 544 | [Leon Palafox](https://github.com/leonpalafox) <sub>&#64;leonpalafox</sub> | **77** | 95 | <sub>Mexico</sub> |
-| 545 | [aivrar](https://github.com/aivrar) <sub>&#64;aivrar</sub> | **77** | 69 | <sub>Sinaloa, Mexico</sub> |
-| 546 | [Guadalupe Rangel](https://github.com/Luzaks) <sub>&#64;Luzaks</sub> | **77** | 68 | <sub>Mexico City</sub> |
-| 547 | [David Malpica](https://github.com/david-malpica) <sub>&#64;david-malpica</sub> | **77** | 53 | <sub>Mexico</sub> |
+| 541 | [Kamerr Ezz](https://github.com/KamerrEzz) <sub>&#64;KamerrEzz</sub> | **78** | 21 | <sub>Mexico</sub> |
+| 542 | [vitalspace](https://github.com/vitalspace) <sub>&#64;vitalspace</sub> | **77** | 176 | <sub>Mexico</sub> |
+| 543 | [Leon Palafox](https://github.com/leonpalafox) <sub>&#64;leonpalafox</sub> | **77** | 95 | <sub>Mexico</sub> |
+| 544 | [aivrar](https://github.com/aivrar) <sub>&#64;aivrar</sub> | **77** | 69 | <sub>Sinaloa, Mexico</sub> |
+| 545 | [Guadalupe Rangel](https://github.com/Luzaks) <sub>&#64;Luzaks</sub> | **77** | 68 | <sub>Mexico City</sub> |
+| 546 | [David Malpica](https://github.com/david-malpica) <sub>&#64;david-malpica</sub> | **77** | 53 | <sub>Mexico</sub> |
+| 547 | [José M. Gulias Lugo](https://github.com/chepetime) <sub>&#64;chepetime</sub> | **77** | 22 | <sub>Mexico City</sub> |
 | 548 | [Paola Villarreal](https://github.com/pa-w) <sub>&#64;pa-w</sub> | **77** | 19 | <sub>Mexico City, MX</sub> |
 | 549 | [Alejandro Maguey](https://github.com/AlexMaguey) <sub>&#64;AlexMaguey</sub> | **77** | 14 | <sub>Mexico</sub> |
 | 550 | [Julio M](https://github.com/jmz7v) <sub>&#64;jmz7v</sub> | **77** | 9 | <sub>Mexico City, Mexico</sub> |

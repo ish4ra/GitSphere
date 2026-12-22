@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>209</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>209</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JE.json">JSON</a>
 
 </div>
 
@@ -872,15 +872,6 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/Tim-gubski"><img src="https://avatars.githubusercontent.com/u/34976482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tim-gubski"><b>Tim Gubski</b></a><br><sub>&#64;Tim-gubski · 8 followers</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/JsyPhil"><img src="https://avatars.githubusercontent.com/u/35935991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JsyPhil"><b>Phil</b></a><br><sub>&#64;JsyPhil · 5 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">15</td>
@@ -889,10 +880,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/issahabeeb1284"><img src="https://avatars.githubusercontent.com/u/300269045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/issahabeeb1284"><b>FUNSHO HABEEB ISSA</b></a><br><sub>&#64;issahabeeb1284 · 0 followers</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/Tim-gubski"><img src="https://avatars.githubusercontent.com/u/34976482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tim-gubski"><b>Tim Gubski</b></a><br><sub>&#64;Tim-gubski · 8 followers</sub></td>
+<td align="right"><b>15</b></td>
+<td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

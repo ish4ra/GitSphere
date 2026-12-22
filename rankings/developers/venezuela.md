@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Astharmin"><img src="https://avatars.githubusercontent.com/u/114181941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Astharmin"><b>Aaron Barcenas</b></a><br><sub>&#64;Astharmin</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">25</td>
 <td><sub>Venezuela</sub></td>
 </tr>
@@ -152,13 +152,13 @@
 <td align="right">19</td>
 <td><a href="https://github.com/Orliluq"><img src="https://avatars.githubusercontent.com/u/122529721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orliluq"><b>Orlibet Dun González</b></a><br><sub>&#64;Orliluq</sub></td>
 <td align="right"><b>181</b></td>
-<td align="right">184</td>
+<td align="right">185</td>
 <td><sub>Caracas</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/gutoccs"><img src="https://avatars.githubusercontent.com/u/1091742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gutoccs"><b>Gustavo Escobar Cobos</b></a><br><sub>&#64;gutoccs</sub></td>
-<td align="right"><b>174</b></td>
+<td align="right"><b>173</b></td>
 <td align="right">7</td>
 <td><sub>Caracas, Venezuela</sub></td>
 </tr>

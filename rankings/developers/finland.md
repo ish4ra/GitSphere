@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 925</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh</sub></td>
-<td align="right"><b>22,696</b></td>
+<td align="right"><b>22,698</b></td>
 <td align="right">205</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -848,8 +848,8 @@
 | 214 | [Vladyslav Moiseiev](https://github.com/vladduucckk) <sub>&#64;vladduucckk</sub> | **175** | 17 | <sub>Helsinki</sub> |
 | 215 | [Ilmari Vacklin](https://github.com/wolverian) <sub>&#64;wolverian</sub> | **174** | 109 | <sub>Helsinki, Finland</sub> |
 | 216 | [Timo Westkämper](https://github.com/timowest) <sub>&#64;timowest</sub> | **174** | 16 | <sub>Helsinki, Finland</sub> |
-| 217 | [Niklas Rämö](https://github.com/niklasramo) <sub>&#64;niklasramo</sub> | **172** | 10 | <sub>Tampere, Finland</sub> |
-| 218 | [Adi](https://github.com/adiov) <sub>&#64;adiov</sub> | **172** | 2 | <sub>Finland</sub> |
+| 217 | [Adi](https://github.com/adiov) <sub>&#64;adiov</sub> | **173** | 2 | <sub>Finland</sub> |
+| 218 | [Niklas Rämö](https://github.com/niklasramo) <sub>&#64;niklasramo</sub> | **172** | 10 | <sub>Tampere, Finland</sub> |
 | 219 | [Tapio Vierros](https://github.com/tapio) <sub>&#64;tapio</sub> | **171** | 43 | <sub>Helsinki</sub> |
 | 220 | [Fatih Karaca](https://github.com/Fathkrc) <sub>&#64;Fathkrc</sub> | **171** | 14 | <sub>Espoo</sub> |
 | 221 | [Dentosal](https://github.com/Dentosal) <sub>&#64;Dentosal</sub> | **170** | 119 | <sub>Helsinki, Finland</sub> |
@@ -1165,7 +1165,7 @@
 | 515 | [Mazhar Ahmed](https://github.com/mazhar266) <sub>&#64;mazhar266</sub> | **79** | 338 | <sub>Turku, Finland</sub> |
 | 516 | [Joonas Rautiola](https://github.com/joinemm) <sub>&#64;joinemm</sub> | **79** | 85 | <sub>Tampere, Finland</sub> |
 | 517 | [Hugo Holmqvist](https://github.com/MergHQ) <sub>&#64;MergHQ</sub> | **79** | 80 | <sub>Helsinki, Finland</sub> |
-| 518 | [Kimmo Puputti](https://github.com/kpuputti) <sub>&#64;kpuputti</sub> | **79** | 56 | <sub>Kirkkonummi, Finland</sub> |
+| 518 | [Kimmo Puputti](https://github.com/kpuputti) <sub>&#64;kpuputti</sub> | **79** | 57 | <sub>Kirkkonummi, Finland</sub> |
 | 519 | [Hadi](https://github.com/hadizz) <sub>&#64;hadizz</sub> | **79** | 53 | <sub>Helsinki, Finland</sub> |
 | 520 | [Sami Saada](https://github.com/samitheberber) <sub>&#64;samitheberber</sub> | **79** | 25 | <sub>Helsinki, Finland</sub> |
 | 521 | [Tuomo Tanskanen](https://github.com/tuminoid) <sub>&#64;tuminoid</sub> | **79** | 23 | <sub>Finland</sub> |

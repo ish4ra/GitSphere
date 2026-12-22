@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 870</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 876</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -451,23 +451,23 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/Hajer45"><img src="https://avatars.githubusercontent.com/u/38655255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hajer45"><b>Hajer Talbi</b></a><br><sub>&#64;Hajer45</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">45</td>
+<td><sub>Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/gdotdesign"><img src="https://avatars.githubusercontent.com/u/302692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdotdesign"><b>Szikszai Gusztáv</b></a><br><sub>&#64;gdotdesign</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">106</td>
 <td><sub>Budapest</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/arsekil"><img src="https://avatars.githubusercontent.com/u/20362038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsekil"><b>Ciocan Paul Andrei</b></a><br><sub>&#64;arsekil</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">53</td>
-<td><sub>Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/Hajer45"><img src="https://avatars.githubusercontent.com/u/38655255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hajer45"><b>Hajer Talbi</b></a><br><sub>&#64;Hajer45</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">45</td>
 <td><sub>Hungary</sub></td>
 </tr>
 <tr>
@@ -1192,8 +1192,8 @@
 | 542 | [Lehel Iszlai](https://github.com/iszlai) <sub>&#64;iszlai</sub> | **31** | 73 | <sub>Budapest, Hungary</sub> |
 | 543 | [Károly Kiripolszky](https://github.com/atomgomba) <sub>&#64;atomgomba</sub> | **31** | 44 | <sub>Budapest, Hungary</sub> |
 | 544 | [Nandor Biro](https://github.com/nandito) <sub>&#64;nandito</sub> | **31** | 44 | <sub>Remote from Hajduszoboszlo, Hun…</sub> |
-| 545 | [Tamás Stirling](https://github.com/stitam) <sub>&#64;stitam</sub> | **31** | 37 | <sub>Szeged, Hungary</sub> |
-| 546 | [Péter Tombor](https://github.com/Smart123s) <sub>&#64;Smart123s</sub> | **31** | 36 | <sub>Hungary</sub> |
+| 545 | [Péter Tombor](https://github.com/Smart123s) <sub>&#64;Smart123s</sub> | **31** | 37 | <sub>Hungary</sub> |
+| 546 | [Tamás Stirling](https://github.com/stitam) <sub>&#64;stitam</sub> | **31** | 37 | <sub>Szeged, Hungary</sub> |
 | 547 | [Grisha](https://github.com/grysha11) <sub>&#64;grysha11</sub> | **31** | 29 | <sub>Hungary</sub> |
 | 548 | [Nagy Tibor](https://github.com/xTibor) <sub>&#64;xTibor</sub> | **31** | 26 | <sub>Hungary</sub> |
 | 549 | [Dániel Gergely](https://github.com/danger9224) <sub>&#64;danger9224</sub> | **31** | 20 | <sub>Budapest, Hungary</sub> |

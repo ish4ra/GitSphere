@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 848</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/mynameisprem-pj"><img src="https://avatars.githubusercontent.com/u/264372241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mynameisprem-pj"><b>Prem Jha</b></a><br><sub>&#64;mynameisprem-pj</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>187</b></td>
 <td align="right">22</td>
 <td><sub>Harion-10, Sarlahi, Nepal</sub></td>
 </tr>
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/Santoshkurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Santoshkurmi"><b>Santosh kurmi</b></a><br><sub>&#64;Santoshkurmi</sub></td>
+<td align="right"><b>179</b></td>
+<td align="right">66</td>
+<td><sub>Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/pranishpaudel"><img src="https://avatars.githubusercontent.com/u/122670872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pranishpaudel"><b>Pranish Poudel</b></a><br><sub>&#64;pranishpaudel</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">34</td>
 <td><sub>Pokhara, Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/Santoshkurmi"><img src="https://avatars.githubusercontent.com/u/49045680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Santoshkurmi"><b>Santosh kurmi</b></a><br><sub>&#64;Santoshkurmi</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">66</td>
-<td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>

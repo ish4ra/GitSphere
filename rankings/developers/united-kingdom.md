@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
+| <a href="../united-kingdom.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/united-kingdom.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/nilbuild"><img src="https://avatars.githubusercontent.com/u/4921183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nilbuild"><b>Kamran Ahmed</b></a><br><sub>&#64;nilbuild</sub></td>
-<td align="right"><b>41,687</b></td>
+<td align="right"><b>41,691</b></td>
 <td align="right">125</td>
 <td><sub>United Kingdom</sub></td>
 </tr>
@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/samuelcolvin"><img src="https://avatars.githubusercontent.com/u/4039449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelcolvin"><b>Samuel Colvin</b></a><br><sub>&#64;samuelcolvin</sub></td>
+<td align="right"><b>6,799</b></td>
+<td align="right">316</td>
+<td><sub>London, United Kingdom</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/ept"><img src="https://avatars.githubusercontent.com/u/27544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ept"><b>Martin Kleppmann</b></a><br><sub>&#64;ept</sub></td>
 <td align="right"><b>6,799</b></td>
 <td align="right">102</td>
 <td><sub>Cambridge, UK</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/samuelcolvin"><img src="https://avatars.githubusercontent.com/u/4039449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelcolvin"><b>Samuel Colvin</b></a><br><sub>&#64;samuelcolvin</sub></td>
-<td align="right"><b>6,798</b></td>
-<td align="right">316</td>
-<td><sub>London, United Kingdom</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -758,8 +758,8 @@
 | 124 | [Pengly](https://github.com/NotAFlightRisk) <sub>&#64;NotAFlightRisk</sub> | **1,953** | 105 | <sub>Essex, UK</sub> |
 | 125 | [Brian Egan](https://github.com/brianegan) <sub>&#64;brianegan</sub> | **1,942** | 165 | <sub>Lake District, UK</sub> |
 | 126 | [Mark J. Price](https://github.com/markjprice) <sub>&#64;markjprice</sub> | **1,922** | 39 | <sub>Brighton, United Kingdom</sub> |
-| 127 | [Rob Allen](https://github.com/akrabat) <sub>&#64;akrabat</sub> | **1,899** | 260 | <sub>Worcester, UK</sub> |
-| 128 | [David S. Miller](https://github.com/davem330) <sub>&#64;davem330</sub> | **1,899** | 4 | <sub>London, UK</sub> |
+| 127 | [David S. Miller](https://github.com/davem330) <sub>&#64;davem330</sub> | **1,900** | 4 | <sub>London, UK</sub> |
+| 128 | [Rob Allen](https://github.com/akrabat) <sub>&#64;akrabat</sub> | **1,899** | 260 | <sub>Worcester, UK</sub> |
 | 129 | [Kieron Quinn](https://github.com/KieronQuinn) <sub>&#64;KieronQuinn</sub> | **1,898** | 38 | <sub>Salford, UK</sub> |
 | 130 | [Nicholas Jackson](https://github.com/nicholasjackson) <sub>&#64;nicholasjackson</sub> | **1,893** | 325 | <sub>London</sub> |
 | 131 | [Rachel Andrew](https://github.com/rachelandrew) <sub>&#64;rachelandrew</sub> | **1,884** | 46 | <sub>UK</sub> |
@@ -801,8 +801,8 @@
 | 167 | [Alex Kretzschmar](https://github.com/ironicbadger) <sub>&#64;ironicbadger</sub> | **1,602** | 205 | <sub>Reading, UK</sub> |
 | 168 | [Mohamed Radwan](https://github.com/MohamedRadwan-DevOps) <sub>&#64;MohamedRadwan-DevOps</sub> | **1,585** | 26 | <sub>UK</sub> |
 | 169 | [Matt Gemmell](https://github.com/mattgemmell) <sub>&#64;mattgemmell</sub> | **1,578** | 38 | <sub>Edinburgh, Scotland</sub> |
-| 170 | [Jon P Smith](https://github.com/JonPSmith) <sub>&#64;JonPSmith</sub> | **1,557** | 45 | <sub>UK</sub> |
-| 171 | [Sam Rose](https://github.com/samwho) <sub>&#64;samwho</sub> | **1,556** | 121 | <sub>United Kingdom</sub> |
+| 170 | [Sam Rose](https://github.com/samwho) <sub>&#64;samwho</sub> | **1,558** | 121 | <sub>United Kingdom</sub> |
+| 171 | [Jon P Smith](https://github.com/JonPSmith) <sub>&#64;JonPSmith</sub> | **1,557** | 45 | <sub>UK</sub> |
 | 172 | [Edan Kwan](https://github.com/edankwan) <sub>&#64;edankwan</sub> | **1,553** | 42 | <sub>Bristol UK</sub> |
 | 173 | [ultraembedded](https://github.com/ultraembedded) <sub>&#64;ultraembedded</sub> | **1,549** | 71 | <sub>UK</sub> |
 | 174 | [Craig Davison](https://github.com/davisonio) <sub>&#64;davisonio</sub> | **1,534** | 30 | <sub>London, UK</sub> |
@@ -893,7 +893,7 @@
 | 251 | [Xiaoying Riley](https://github.com/xriley) <sub>&#64;xriley</sub> | **1,202** | 18 | <sub>UK</sub> |
 | 252 | [Yasuhiro Inami](https://github.com/inamiy) <sub>&#64;inamiy</sub> | **1,201** | 157 | <sub>London, UK</sub> |
 | 253 | [Vishnu Ks](https://github.com/hackerkid) <sub>&#64;hackerkid</sub> | **1,200** | 212 | <sub>London</sub> |
-| 254 | [Patrick H. Lauke](https://github.com/patrickhlauke) <sub>&#64;patrickhlauke</sub> | **1,195** | 57 | <sub>UK</sub> |
+| 254 | [Patrick H. Lauke](https://github.com/patrickhlauke) <sub>&#64;patrickhlauke</sub> | **1,196** | 57 | <sub>UK</sub> |
 | 255 | [Joseph Burton](https://github.com/Earthcomputer) <sub>&#64;Earthcomputer</sub> | **1,189** | 221 | <sub>Nottingham, UK</sub> |
 | 256 | [Richard Warburton](https://github.com/RichardWarburton) <sub>&#64;RichardWarburton</sub> | **1,186** | 75 | <sub>London, UK.</sub> |
 | 257 | [Ryan Chandler](https://github.com/ryangjchandler) <sub>&#64;ryangjchandler</sub> | **1,186** | 67 | <sub>Essex, United Kingdom</sub> |
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | London | 498 | ████████ | #3 <a href="https://github.com/kunal-kushwaha">&#64;kunal-kushwaha</a> |
-| Cambridge | 27 | ▍ | #24 <a href="https://github.com/ept">&#64;ept</a> |
+| Cambridge | 27 | ▍ | #25 <a href="https://github.com/ept">&#64;ept</a> |
 | Edinburgh | 19 | ▎ | #27 <a href="https://github.com/danielroe">&#64;danielroe</a> |
 | Manchester | 18 | ▎ | #17 <a href="https://github.com/daneden">&#64;daneden</a> |
 | Bristol | 13 | ▎ | #39 <a href="https://github.com/surma">&#64;surma</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 754</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 758</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/kamranbekirovyz"><img src="https://avatars.githubusercontent.com/u/59581562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kamranbekirovyz"><b>Kamran Bekirov</b></a><br><sub>&#64;kamranbekirovyz</sub></td>
-<td align="right"><b>430</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">13</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/rvsul"><img src="https://avatars.githubusercontent.com/u/79022070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rvsul"><b>Rasul Agasiyev</b></a><br><sub>&#64;rvsul</sub></td>
-<td align="right"><b>178</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">36</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -1683,7 +1683,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,091 attributed developers are tracked; the cutoff is 13 followers.
-- **Location discovery:** term 24 of 185 in round 1.
+- **Location discovery:** term 27 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

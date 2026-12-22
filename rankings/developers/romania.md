@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/DavidHDev"><img src="https://avatars.githubusercontent.com/u/48634587?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidHDev"><b>David</b></a><br><sub>&#64;DavidHDev</sub></td>
-<td align="right"><b>3,351</b></td>
+<td align="right"><b>3,352</b></td>
 <td align="right">20</td>
 <td><sub>Cluj-Napoca</sub></td>
 </tr>
@@ -746,9 +746,9 @@
 | 112 | [Simon Catalin](https://github.com/kTz1) <sub>&#64;kTz1</sub> | **190** | 72 | <sub>Romania</sub> |
 | 113 | [Alex Grozav](https://github.com/alexgrozav) <sub>&#64;alexgrozav</sub> | **189** | 30 | <sub>Timisoara, Romania</sub> |
 | 114 | [Marius Ungureanu](https://github.com/Therzok) <sub>&#64;Therzok</sub> | **188** | 181 | <sub>Bucharest, Romania</sub> |
-| 115 | [Magda Miu](https://github.com/magdamiu) <sub>&#64;magdamiu</sub> | **187** | 44 | <sub>Bucharest, Romania</sub> |
-| 116 | [Bogdan Fometescu](https://github.com/BogdanMFometescu) <sub>&#64;BogdanMFometescu</sub> | **187** | 0 | <sub>Romania</sub> |
-| 117 | [Adrian Iftode](https://github.com/adrianiftode) <sub>&#64;adrianiftode</sub> | **186** | 47 | <sub>Iași, Romania</sub> |
+| 115 | [Adrian Iftode](https://github.com/adrianiftode) <sub>&#64;adrianiftode</sub> | **187** | 47 | <sub>Iași, Romania</sub> |
+| 116 | [Magda Miu](https://github.com/magdamiu) <sub>&#64;magdamiu</sub> | **187** | 44 | <sub>Bucharest, Romania</sub> |
+| 117 | [Bogdan Fometescu](https://github.com/BogdanMFometescu) <sub>&#64;BogdanMFometescu</sub> | **187** | 0 | <sub>Romania</sub> |
 | 118 | [Bogdan Dinu](https://github.com/badu) <sub>&#64;badu</sub> | **185** | 68 | <sub>Brașov, Romania</sub> |
 | 119 | [Marius Bancila](https://github.com/mariusbancila) <sub>&#64;mariusbancila</sub> | **184** | 20 | <sub>Romania</sub> |
 | 120 | [Marius Nicolae](https://github.com/bytao7mao) <sub>&#64;bytao7mao</sub> | **180** | 47 | <sub>Bucharest</sub> |

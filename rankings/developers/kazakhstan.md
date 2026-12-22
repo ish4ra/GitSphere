@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 762</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 770</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -743,10 +743,10 @@
 | 109 | [Taizhanov Nurbek](https://github.com/ntaizhan) <sub>&#64;ntaizhan</sub> | **71** | 48 | <sub>Shymkent, Kazakhstan</sub> |
 | 110 | [Abdirakhman](https://github.com/abdirakhman) <sub>&#64;abdirakhman</sub> | **71** | 24 | <sub>Kazakhstan</sub> |
 | 111 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **70** | 89 | <sub>Kazakhstan</sub> |
-| 112 | [Nurdaulet Bolatov](https://github.com/nurdabolatov) <sub>&#64;nurdabolatov</sub> | **70** | 5 | <sub>Almaty, Kazakhstan</sub> |
-| 113 | [Emil Zulufov (ezIT)](https://github.com/itsezlife) <sub>&#64;itsezlife</sub> | **70** | 0 | <sub>Kazakstan</sub> |
-| 114 | [Safar Isaev](https://github.com/SafarSoFar) <sub>&#64;SafarSoFar</sub> | **69** | 36 | <sub>Kazakhstan</sub> |
-| 115 | [Thatskriptkid](https://github.com/thatskriptkid) <sub>&#64;thatskriptkid</sub> | **69** | 24 | <sub>Kazakhstan</sub> |
+| 112 | [Thatskriptkid](https://github.com/thatskriptkid) <sub>&#64;thatskriptkid</sub> | **70** | 24 | <sub>Kazakhstan</sub> |
+| 113 | [Nurdaulet Bolatov](https://github.com/nurdabolatov) <sub>&#64;nurdabolatov</sub> | **70** | 5 | <sub>Almaty, Kazakhstan</sub> |
+| 114 | [Emil Zulufov (ezIT)](https://github.com/itsezlife) <sub>&#64;itsezlife</sub> | **70** | 0 | <sub>Kazakstan</sub> |
+| 115 | [Safar Isaev](https://github.com/SafarSoFar) <sub>&#64;SafarSoFar</sub> | **69** | 36 | <sub>Kazakhstan</sub> |
 | 116 | [4DA](https://github.com/4DA) <sub>&#64;4DA</sub> | **68** | 51 | <sub>Kazakhstan</sub> |
 | 117 | [Ulan Aitbay](https://github.com/enganese) <sub>&#64;enganese</sub> | **68** | 8 | <sub>Aktau, Kazakhstan / Almaty, Kaz…</sub> |
 | 118 | [Vladimir Fibe](https://github.com/VladimirFibe) <sub>&#64;VladimirFibe</sub> | **67** | 171 | <sub>Kazakhstan</sub> |

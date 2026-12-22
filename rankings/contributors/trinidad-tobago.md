@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>325</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>325</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;43k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TT.json">JSON</a>
 
 </div>
 
@@ -1102,8 +1102,8 @@
 | 258 | [Jared Heeralal](https://github.com/jared-ctl) <sub>&#64;jared-ctl</sub> | **2** | 1 | 0 | 0 | 0 |
 | 259 | [Termisha Hercules](https://github.com/Termisha) <sub>&#64;Termisha</sub> | **2** | 1 | 0 | 0 | 0 |
 | 260 | [Xeon](https://github.com/XeonFx1) <sub>&#64;XeonFx1</sub> | **2** | 1 | 0 | 0 | 0 |
-| 261 | [Devon Murray](https://github.com/devxlag) <sub>&#64;devxlag</sub> | **2** | 0 | 0 | 0 | 0 |
-| 262 | [Shastri Singh](https://github.com/shastri-singh) <sub>&#64;shastri-singh</sub> | **2** | 0 | 0 | 0 | 0 |
+| 261 | [Shastri Singh](https://github.com/shastri-singh) <sub>&#64;shastri-singh</sub> | **2** | 0 | 0 | 0 | 0 |
+| 262 | [Devon Murray](https://github.com/devxlag) <sub>&#64;devxlag</sub> | **2** | 0 | 0 | 0 | 0 |
 | 263 | [Kevnical](https://github.com/KevonGarcia) <sub>&#64;KevonGarcia</sub> | **2** | 0 | 0 | 0 | 0 |
 | 264 | [rvm](https://github.com/rudra-maharaj) <sub>&#64;rudra-maharaj</sub> | **2** | 0 | 0 | 0 | 0 |
 | 265 | [Shiraz](https://github.com/shiraz2k25) <sub>&#64;shiraz2k25</sub> | **2** | 0 | 0 | 0 | 0 |

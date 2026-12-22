@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 843</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 849</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -661,17 +661,17 @@
 </tr>
 <tr>
 <td align="right">92</td>
-<td><a href="https://github.com/safnimj"><img src="https://avatars.githubusercontent.com/u/141785061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safnimj"><b>SAFNI mj</b></a><br><sub>&#64;safnimj</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">21</td>
-<td><sub>Batticaloa</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
 <td><a href="https://github.com/darkalphaxteam"><img src="https://avatars.githubusercontent.com/u/106463443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darkalphaxteam"><b>DARK&#95;ALPHA&#95;XTEAM</b></a><br><sub>&#64;darkalphaxteam</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">13</td>
 <td><sub>Kurunegala / Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/jayasanka-sack"><img src="https://avatars.githubusercontent.com/u/33048395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jayasanka-sack"><b>Jayasanka Weerasinghe</b></a><br><sub>&#64;jayasanka-sack</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">135</td>
+<td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -682,10 +682,10 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/jayasanka-sack"><img src="https://avatars.githubusercontent.com/u/33048395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jayasanka-sack"><b>Jayasanka Weerasinghe</b></a><br><sub>&#64;jayasanka-sack</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">135</td>
-<td><sub>Sri Lanka</sub></td>
+<td><a href="https://github.com/safnimj"><img src="https://avatars.githubusercontent.com/u/141785061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safnimj"><b>SAFNI mj</b></a><br><sub>&#64;safnimj</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">21</td>
+<td><sub>Batticaloa</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -736,11 +736,11 @@
 | 102 | [Rukshan J. Senanayaka](https://github.com/RukshanJS) <sub>&#64;RukshanJS</sub> | **178** | 58 | <sub>Sri Lanka</sub> |
 | 103 | [Hasitha Lakshan](https://github.com/Hasitha-Lakshan404) <sub>&#64;Hasitha-Lakshan404</sub> | **178** | 32 | <sub>Bandaragama, Sri Lanka</sub> |
 | 104 | [K.Prabhasha](https://github.com/prabhasha2006) <sub>&#64;prabhasha2006</sub> | **178** | 23 | <sub>Sri Lanka</sub> |
-| 105 | [Srinesh Nisala](https://github.com/s1n7ax) <sub>&#64;s1n7ax</sub> | **177** | 159 | <sub>Sri Lanka</sub> |
-| 106 | [Vihanga Anuththara](https://github.com/vihanga-anuththara) <sub>&#64;vihanga-anuththara</sub> | **177** | 21 | <sub>Sri Lanka</sub> |
-| 107 | [Supun Lakmal Abesekara](https://github.com/supunlakmal) <sub>&#64;supunlakmal</sub> | **176** | 104 | <sub>Sri Lanka</sub> |
+| 105 | [Srinesh Nisala](https://github.com/s1n7ax) <sub>&#64;s1n7ax</sub> | **177** | 160 | <sub>Sri Lanka</sub> |
+| 106 | [Supun Lakmal Abesekara](https://github.com/supunlakmal) <sub>&#64;supunlakmal</sub> | **177** | 104 | <sub>Sri Lanka</sub> |
+| 107 | [Vihanga Anuththara](https://github.com/vihanga-anuththara) <sub>&#64;vihanga-anuththara</sub> | **176** | 21 | <sub>Sri Lanka</sub> |
 | 108 | [Theekshana Jayasinghe](https://github.com/DaVe-Smith-89) <sub>&#64;DaVe-Smith-89</sub> | **176** | 16 | <sub>Kurunegala, Sri lanka</sub> |
-| 109 | [Janindu Malshan](https://github.com/ImJanindu) <sub>&#64;ImJanindu</sub> | **173** | 33 | <sub>Matara, Sri Lanka</sub> |
+| 109 | [Janindu Malshan](https://github.com/ImJanindu) <sub>&#64;ImJanindu</sub> | **174** | 33 | <sub>Matara, Sri Lanka</sub> |
 | 110 | [Mithushan Jalangan](https://github.com/octalpixel) <sub>&#64;octalpixel</sub> | **172** | 316 | <sub>Sri Lanka</sub> |
 | 111 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **170** | 325 | <sub>Colombo, Sri Lanka</sub> |
 | 112 | [Janith Niroshan](https://github.com/neroIJN) <sub>&#64;neroIJN</sub> | **170** | 30 | <sub>Horana, Kaluthara, Sri Lanka</sub> |
@@ -1672,7 +1672,7 @@
 | Kandy | 27 | █ | #45 <a href="https://github.com/YoshithaRathnayake">&#64;YoshithaRathnayake</a> |
 | Gampaha | 17 | ▋ | #17 <a href="https://github.com/lynx7843">&#64;lynx7843</a> |
 | Jaffna | 8 | ▎ | #133 <a href="https://github.com/sahithyandev">&#64;sahithyandev</a> |
-| Kurunegala | 7 | ▎ | #93 <a href="https://github.com/darkalphaxteam">&#64;darkalphaxteam</a> |
+| Kurunegala | 7 | ▎ | #92 <a href="https://github.com/darkalphaxteam">&#64;darkalphaxteam</a> |
 | Kalutara | 6 | ▎ | #81 <a href="https://github.com/chamithgithub">&#64;chamithgithub</a> |
 | Panadura | 6 | ▎ | #174 <a href="https://github.com/hiranthaPeiris">&#64;hiranthaPeiris</a> |
 | Horana | 5 | ▏ | #19 <a href="https://github.com/chamodshehanka">&#64;chamodshehanka</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,399 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,398 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

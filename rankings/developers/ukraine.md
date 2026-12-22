@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 770</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 777</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mourner"><img src="https://avatars.githubusercontent.com/u/25395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mourner"><b>Volodymyr Agafonkin</b></a><br><sub>&#64;mourner</sub></td>
-<td align="right"><b>6,319</b></td>
+<td align="right"><b>6,320</b></td>
 <td align="right">86</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
@@ -881,7 +881,7 @@
 | 247 | [Sergey Podobry](https://github.com/SergiusTheBest) <sub>&#64;SergiusTheBest</sub> | **175** | 35 | <sub>Kyiv, Ukraine</sub> |
 | 248 | [Sasha Zmts 🇺🇦](https://github.com/zmts) <sub>&#64;zmts</sub> | **175** | 22 | <sub>Ukraine/Kyiv</sub> |
 | 249 | [Artur Termenji](https://github.com/atermenji) <sub>&#64;atermenji</sub> | **174** | 40 | <sub>Kiev, Ukraine</sub> |
-| 250 | [Dmitriy Mozgovoy](https://github.com/DigitalBrainJS) <sub>&#64;DigitalBrainJS</sub> | **172** | 27 | <sub>Kyiv, Ukraine</sub> |
+| 250 | [Artem Denysov](https://github.com/denar90) <sub>&#64;denar90</sub> | **172** | 179 | <sub>Ukraine</sub> |
 
 </details>
 
@@ -890,8 +890,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Andy Karpov](https://github.com/andykarpov) <sub>&#64;andykarpov</sub> | **171** | 200 | <sub>Ukraine</sub> |
-| 252 | [Artem Denysov](https://github.com/denar90) <sub>&#64;denar90</sub> | **171** | 179 | <sub>Ukraine</sub> |
+| 251 | [Dmitriy Mozgovoy](https://github.com/DigitalBrainJS) <sub>&#64;DigitalBrainJS</sub> | **172** | 27 | <sub>Kyiv, Ukraine</sub> |
+| 252 | [Andy Karpov](https://github.com/andykarpov) <sub>&#64;andykarpov</sub> | **171** | 200 | <sub>Ukraine</sub> |
 | 253 | [Slava](https://github.com/bacher09) <sub>&#64;bacher09</sub> | **169** | 53 | <sub>Ukraine</sub> |
 | 254 | [Volodymyr Serbulenko](https://github.com/vvv-sss) <sub>&#64;vvv-sss</sub> | **168** | 14 | <sub>Odesa, Ukraine</sub> |
 | 255 | [Vse Mozhe Buty](https://github.com/vsemozhetbyt) <sub>&#64;vsemozhetbyt</sub> | **168** | 7 | <sub>Kyiv, Ukraine</sub> |

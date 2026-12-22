@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 857</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -500,31 +500,31 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/LibTerm-Packages"><b>ColdGrub1384/LibTerm-Packages</b></a><br><sub>A repo where put Python scripts installable in LibTerm</sub></td>
+<td align="right"><b>349</b></td>
+<td align="right">88</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/vinavfx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinavfx/ComfyUI-for-Nuke"><b>vinavfx/ComfyUI-for-Nuke</b></a><br><sub>API to be able to use ComfyUI nodes within nuke, only using the ComfyUI server</sub></td>
 <td align="right"><b>349</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
-<td><img src="https://github.com/ColdGrub1384.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColdGrub1384/LibTerm-Packages"><b>ColdGrub1384/LibTerm-Packages</b></a><br><sub>A repo where put Python scripts installable in LibTerm</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">88</td>
-<td>—</td>
+<td align="right">71</td>
+<td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
+<td align="right"><b>346</b></td>
+<td align="right">59</td>
+<td>Dart</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/Mjrovai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mjrovai/XIAO-ESP32S3-Sense"><b>Mjrovai/XIAO-ESP32S3-Sense</b></a><br><sub>Seeed Studio XIAO ESP32S3 Sense integrates a camera sensor, digital microphone, and SD card support. Combining embedded…</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">61</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
-<td align="right"><b>344</b></td>
-<td align="right">60</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -752,7 +752,7 @@
 | PowerShell | 1 | ▋ | 579 | #43 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
 | Lua | 1 | ▋ | 353 | #68 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
-| Dart | 1 | ▋ | 344 | #72 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
+| Dart | 1 | ▋ | 346 | #71 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
 | Vue | 1 | ▋ | 343 | #73 <a href="https://github.com/felipeleivav/yboard">felipeleivav/yboard</a> |
 | Shell | 1 | ▋ | 291 | #85 <a href="https://github.com/diegoulloao/ioquake3-mac-install">diegoulloao/ioquake3-mac-install</a> |
 | TeX | 1 | ▋ | 272 | #94 <a href="https://github.com/dccuchile/CC6205">dccuchile/CC6205</a> |

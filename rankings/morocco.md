@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 818</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -459,14 +459,14 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/APT38-0day-Stealer"><b>ZeroMemoryEx/APT38-0day-Stealer</b></a><br><sub>APT38 Tactic PoC for Stealing 0days from security researchers</sub></td>
-<td align="right"><b>335</b></td>
+<td align="right"><b>336</b></td>
 <td align="right">52</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/ZOUHAIRFGRA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers"><b>ZOUHAIRFGRA/100-Project-Ideas-for-Full-Stack-Developers</b></a><br><sub>Welcome to the &quot;100 Project Ideas for Full Stack Developers&quot; repository. This project was created with the aim of provi…</sub></td>
-<td align="right"><b>333</b></td>
+<td align="right"><b>335</b></td>
 <td align="right">38</td>
 <td>—</td>
 </tr>

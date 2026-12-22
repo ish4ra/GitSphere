@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 719</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 725</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1178,8 +1178,8 @@
 | 528 | [Abdulaziz Komilov](https://github.com/abdulazizkomilov) <sub>&#64;abdulazizkomilov</sub> | **30** | 63 | <sub>Tashkent Uzbekistan</sub> |
 | 529 | [Turgunov Dostonbek](https://github.com/TurgunovDostonbek) <sub>&#64;TurgunovDostonbek</sub> | **30** | 62 | <sub>Uzbekistan Namangan</sub> |
 | 530 | [Esanov Otabek](https://github.com/EsanovOtabek) <sub>&#64;EsanovOtabek</sub> | **30** | 57 | <sub>city Kattakurgan, Uzbekistan</sub> |
-| 531 | [Dilshoda](https://github.com/LaraDevX) <sub>&#64;LaraDevX</sub> | **30** | 54 | <sub>Uzbekistan</sub> |
-| 532 | [Izzatbek Abdusharipov](https://github.com/IncridableAcuman) <sub>&#64;IncridableAcuman</sub> | **30** | 53 | <sub>Kharezm Uzbekistan</sub> |
+| 531 | [Izzatbek Abdusharipov](https://github.com/IncridableAcuman) <sub>&#64;IncridableAcuman</sub> | **30** | 54 | <sub>Kharezm Uzbekistan</sub> |
+| 532 | [Dilshoda](https://github.com/LaraDevX) <sub>&#64;LaraDevX</sub> | **30** | 54 | <sub>Uzbekistan</sub> |
 | 533 | [Andrei Kazarin](https://github.com/L1mPeX) <sub>&#64;L1mPeX</sub> | **30** | 48 | <sub>Uzbekistan</sub> |
 | 534 | [Abrorbek Abdulkhamidov](https://github.com/developerabrorbek) <sub>&#64;developerabrorbek</sub> | **30** | 37 | <sub>Uzbekistan, Tashkent</sub> |
 | 535 | [Jasurbek Nabijonov](https://github.com/JasurN) <sub>&#64;JasurN</sub> | **30** | 34 | <sub>Uzbekistan</sub> |

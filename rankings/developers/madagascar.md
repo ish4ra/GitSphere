@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 815</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -861,7 +861,7 @@
 | 227 | [hasina821](https://github.com/hasina821) <sub>&#64;hasina821</sub> | **22** | 19 | <sub>FIANARANTSOA Madagascar</sub> |
 | 228 | [Deborah](https://github.com/SoanavalonaD) <sub>&#64;SoanavalonaD</sub> | **22** | 19 | <sub>Antananarivo, Madagascar</sub> |
 | 229 | [Mitia Finiavana](https://github.com/mitia-Fi) <sub>&#64;mitia-Fi</sub> | **22** | 17 | <sub>Anosizato, Antananarivo, Madaga…</sub> |
-| 230 | [Hasina JY](https://github.com/hasinajy) <sub>&#64;hasinajy</sub> | **22** | 15 | <sub>Antananarivo, Madagascar</sub> |
+| 230 | [Hasina JY](https://github.com/hasinajy) <sub>&#64;hasinajy</sub> | **22** | 16 | <sub>Antananarivo, Madagascar</sub> |
 | 231 | [RAKOTONDRAJAONA Aina Fabiano](https://github.com/OmniFab30) <sub>&#64;OmniFab30</sub> | **22** | 12 | <sub>Antananarivo</sub> |
 | 232 | [FALIMANANTSOA Tanjona Pierre](https://github.com/Tanjona12) <sub>&#64;Tanjona12</sub> | **22** | 8 | <sub>Antananarivo, Madagascar</sub> |
 | 233 | [Tsihory Niaina RAKOTOSON](https://github.com/tsihoryrkt) <sub>&#64;tsihoryrkt</sub> | **22** | 6 | <sub>Antananarivo Madagascar</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"DM","name":"Dominica","slug":"dominica"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":2,"terms":18,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":5,"terms":18,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNzU0NTE2MA==","name":"socializr","nameWithOwner":"bigmountainideas/socializr","url":"https://github.com/bigmountainideas/socializr","description":"Realtime library for streaming data from social network apis.","stars":12,"forks":1,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2014-03-08T15:57:31Z","pushedAt":"2015-05-04T21:06:15Z","archived":false,"owner":{"login":"bigmountainideas","name":"Big Mountain Solutions","type":"Organization","url":"https://github.com/bigmountainideas","location":"Toronto/ Dominica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"R_kgDOUhndyA","name":"Clatasha-HUD","nameWithOwner":"Clatasha/Clatasha-HUD","url":"https://github.com/Clatasha/Clatasha-HUD","description":"Clatasha HUD is a OBS Studio Plugin that Creates a Status indication HUD that only you can see while streaming or recording. it tells how long you've been reco…","stars":9,"forks":2,"primaryLanguage":"C++","license":{"spdxId":"GPL-2.0"},"createdAt":"2026-09-19T17:16:32Z","pushedAt":"2026-12-19T15:00:43Z","archived":false,"owner":{"login":"Clatasha","name":"Clatasha","type":"User","url":"https://github.com/Clatasha","location":"Portsmouth,Dominica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNDQzMjE3OQ==","name":"express-responder","nameWithOwner":"bigmountainideas/express-responder","url":"https://github.com/bigmountainideas/express-responder","description":"Express.js middleware abstracting error vs success responses.","stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2015-04-23T03:46:41Z","pushedAt":"2015-12-16T17:53:55Z","archived":false,"owner":{"login":"bigmountainideas","name":"Big Mountain Solutions","type":"Organization","url":"https://github.com/bigmountainideas","location":"Toronto/ Dominica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNjczMjEwNw==","name":"express-warrant","nameWithOwner":"bigmountainideas/express-warrant","url":"https://github.com/bigmountainideas/express-warrant","description":"Express middleware to validate resource permissions.","stars":0,"forks":0,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2014-02-11T13:49:45Z","pushedAt":"2014-02-20T03:38:46Z","archived":false,"owner":{"login":"bigmountainideas","name":"Big Mountain Solutions","type":"Organization","url":"https://github.com/bigmountainideas","location":"Toronto/ Dominica","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "6aeacecffd910c99",
-"updatedAt": "2026-12-22T15:31:12.162Z",
+"contentHash": "729f4822f3adaa00",
+"updatedAt": "2026-12-22T20:36:48.345Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-22T15:31:12.162Z"
+"generatedAt": "2026-12-22T20:36:48.345Z"
 }

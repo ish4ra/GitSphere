@@ -6,9 +6,9 @@
 "terms": {"count":153,"fingerprint":"153:b618dc6c"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Egypt","kind":"users","queue":[{"metric":[9,9],"created":null,"cursor":null,"page":1},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:02.842Z","stats":{"splits":36,"leaves":34,"pages":219}},
+"active": {"term":"Egypt","kind":"users","queue":[{"metric":[9,9],"created":null,"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:02.842Z","stats":{"splits":36,"leaves":34,"pages":225}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":255,"pages":219,"accounts":9623},
+"stats": {"requests":261,"pages":225,"accounts":9923},
 "updatedAt": "2026-11-22T22:04:02.842Z"
 }

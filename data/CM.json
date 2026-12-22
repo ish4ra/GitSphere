@@ -5,7 +5,7 @@
 "country": {"code":"CM","name":"Cameroon","slug":"cameroon"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":23,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":10,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":23,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":115,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOODWSNw","name":"circle","nameWithOwner":"ln-dev7/circle","url":"https://github.com/ln-dev7/circle","description":"UI - Project management interface inspired by Linear. Built with Next.js and shadcn/ui, this application allows tracking of issues, projects and teams.","stars":4811,"forks":506,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-03-05T04:21:49Z","pushedAt":"2026-12-20T07:48:40Z","archived":false,"owner":{"login":"ln-dev7","name":"LN","type":"User","url":"https://github.com/ln-dev7","location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNzQ5NDA0ODk=","name":"NexoPOS","nameWithOwner":"Blair2004/NexoPOS","url":"https://github.com/Blair2004/NexoPOS","description":"Laravel-based web POS system with Vue.js, Tailwind CSS, inventory management, sales processing, customer records, reports, and modular extension support.","stars":1322,"forks":591,"primaryLanguage":"PHP","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-06-25T14:40:59Z","pushedAt":"2026-12-17T01:30:02Z","archived":false,"owner":{"login":"Blair2004","name":"Blair Jersyer","type":"User","url":"https://github.com/Blair2004","location":"Cameroon. Yaoundé","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOPDwAVg","name":"ykali-zsh","nameWithOwner":"JeffreyYAJ/ykali-zsh","url":"https://github.com/JeffreyYAJ/ykali-zsh","description":"Zsh theme built specially for kali linux users","stars":24,"forks":2,"primaryLanguage":"Shell","license":{"spdxId":"MIT"},"createdAt":"2025-06-29T10:51:05Z","pushedAt":"2025-06-29T11:27:58Z","archived":false,"owner":{"login":"JeffreyYAJ","name":"Jeffrey YAJ","type":"User","url":"https://github.com/JeffreyYAJ","location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOIzqsRg","name":"django-invoice","nameWithOwner":"donaldte/django-invoice","url":"https://github.com/donaldte/django-invoice","description":"django-invoice system","stars":23,"forks":41,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2023-01-19T20:07:26Z","pushedAt":"2024-09-21T18:46:08Z","archived":false,"owner":{"login":"donaldte","name":"donald programmeur","type":"User","url":"https://github.com/donaldte","location":"Bamenda/Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "773a2d358abd2647",
-"updatedAt": "2026-12-22T19:54:41.728Z",
+"contentHash": "42f1821695b81812",
+"updatedAt": "2026-12-22T20:36:48.345Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-22T19:54:41.728Z"
+"generatedAt": "2026-12-22T20:36:48.345Z"
 }

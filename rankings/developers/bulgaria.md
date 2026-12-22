@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 870</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><a href="https://github.com/robbdimitrov"><img src="https://avatars.githubusercontent.com/u/488891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robbdimitrov"><b>Robert Dimitrov</b></a><br><sub>&#64;robbdimitrov</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>186</b></td>
 <td align="right">10</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -734,8 +734,8 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Hristo Bogoev](https://github.com/hristo2612) <sub>&#64;hristo2612</sub> | **181** | 80 | <sub>Sofia, Bulgaria</sub> |
 | 102 | [Ayat AKINCI](https://github.com/ayatakinci) <sub>&#64;ayatakinci</sub> | **181** | 67 | <sub>Sofia, Bulgaria</sub> |
-| 103 | [Svetlozar Trifonov](https://github.com/Svetlozarko) <sub>&#64;Svetlozarko</sub> | **180** | 4 | <sub>Bulgaria</sub> |
-| 104 | [Timothy Z.](https://github.com/kKaskak) <sub>&#64;kKaskak</sub> | **178** | 59 | <sub>Bulgaria</sub> |
+| 103 | [Timothy Z.](https://github.com/kKaskak) <sub>&#64;kKaskak</sub> | **179** | 59 | <sub>Bulgaria</sub> |
+| 104 | [Svetlozar Trifonov](https://github.com/Svetlozarko) <sub>&#64;Svetlozarko</sub> | **179** | 4 | <sub>Bulgaria</sub> |
 | 105 | [Slavi Dimitrov](https://github.com/sldimitrov) <sub>&#64;sldimitrov</sub> | **177** | 68 | <sub>Bulgaria</sub> |
 | 106 | [Dimitar Dimitrov](https://github.com/MitkoVtori) <sub>&#64;MitkoVtori</sub> | **176** | 45 | <sub>Sofia, Bulgaria</sub> |
 | 107 | [Georgi Angelov](https://github.com/Wiz-IO) <sub>&#64;Wiz-IO</sub> | **174** | 62 | <sub>Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

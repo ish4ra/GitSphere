@@ -770,26 +770,26 @@
 | 136 | [Kushraj Pollard](https://github.com/KGP117) <sub>&#64;KGP117</sub> | **4** | 19 | <sub>Trinidad and Tobago, W.I</sub> |
 | 137 | [Zaakir Mungrue](https://github.com/mungruez) <sub>&#64;mungruez</sub> | **4** | 17 | <sub>Trinidad and Tobago</sub> |
 | 138 | [Chivaughn Charles](https://github.com/chivaughn) <sub>&#64;chivaughn</sub> | **4** | 16 | <sub>Trinidad and Tobago</sub> |
-| 139 | [Kion Stephen](https://github.com/snorkpete) <sub>&#64;snorkpete</sub> | **4** | 11 | <sub>Trinidad and Tobago</sub> |
-| 140 | [Tristan Leid](https://github.com/crowbar72) <sub>&#64;crowbar72</sub> | **4** | 6 | <sub>Port-of-Spain, Trinidad and Tob…</sub> |
-| 141 | [Pan Maestros](https://github.com/panmaestros) <sub>&#64;panmaestros</sub> | **4** | 5 | <sub>Delamarre Ave Trincity, Trinida…</sub> |
-| 142 | [Asmaah](https://github.com/AsmaahHAqq) <sub>&#64;AsmaahHAqq</sub> | **4** | 4 | <sub>Trinidad &amp; Tobago</sub> |
-| 143 | [Khadine Rambert](https://github.com/KhadineR) <sub>&#64;KhadineR</sub> | **4** | 4 | <sub>Trinidad &amp; Tobago</sub> |
-| 144 | [Kelsey A. Caesar](https://github.com/KelsACzr) <sub>&#64;KelsACzr</sub> | **4** | 3 | <sub>Trinidad &amp; Tobago</sub> |
-| 145 | [UpTech Inc.](https://github.com/uptech2021) <sub>&#64;uptech2021</sub> | **4** | 3 | <sub>Trinidad &amp; Tobago</sub> |
-| 146 | [Stefan Baggoo](https://github.com/arimasfinest) <sub>&#64;arimasfinest</sub> | **4** | 1 | <sub>Trinidad and Tobago</sub> |
-| 147 | [Aaron Hazzard](https://github.com/TechBliz) <sub>&#64;TechBliz</sub> | **4** | 1 | <sub>Trinidad and Tobago</sub> |
-| 148 | [DeM830](https://github.com/DeM830) <sub>&#64;DeM830</sub> | **4** | 0 | <sub>Trinidad and Tobago</sub> |
-| 149 | [adonis daller](https://github.com/Josblack25) <sub>&#64;Josblack25</sub> | **3** | 71 | <sub>Trinidad and Tobago</sub> |
-| 150 | [Shawn K. Lewis](https://github.com/shawnklewis) <sub>&#64;shawnklewis</sub> | **3** | 30 | <sub>Port of Spain, Trinidad and Tob…</sub> |
-| 151 | [Ishika&#95;Gopie](https://github.com/IshikaGopie) <sub>&#64;IshikaGopie</sub> | **3** | 28 | <sub>Trinidad and Tobago</sub> |
-| 152 | [Darnell Garcia](https://github.com/ZeroDayz77) <sub>&#64;ZeroDayz77</sub> | **3** | 22 | <sub>Trinidad and Tobago</sub> |
-| 153 | [Island Dev Guy](https://github.com/IslandDevGuy) <sub>&#64;IslandDevGuy</sub> | **3** | 21 | <sub>Trinidad &amp; Tobago</sub> |
-| 154 | [Micah Bramble](https://github.com/mbtechtt) <sub>&#64;mbtechtt</sub> | **3** | 21 | <sub>Tobago, Trinidad and Tobago</sub> |
-| 155 | [Alex Moon](https://github.com/AlexIsTerrified) <sub>&#64;AlexIsTerrified</sub> | **3** | 20 | <sub>Trinidad and Tobago</sub> |
-| 156 | [Hassan Voyeau](https://github.com/hassan-theitguy) <sub>&#64;hassan-theitguy</sub> | **3** | 18 | <sub>Trinidad and Tobago</sub> |
-| 157 | [Sergio Mathurin](https://github.com/Santius0) <sub>&#64;Santius0</sub> | **3** | 17 | <sub>Trinidad and Tobago</sub> |
-| 158 | [Shastri Singh](https://github.com/shastri-singh) <sub>&#64;shastri-singh</sub> | **3** | 16 | <sub>Trinidad &amp; Tobago</sub> |
+| 139 | [Shastri Singh](https://github.com/shastri-singh) <sub>&#64;shastri-singh</sub> | **4** | 16 | <sub>Trinidad &amp; Tobago</sub> |
+| 140 | [Kion Stephen](https://github.com/snorkpete) <sub>&#64;snorkpete</sub> | **4** | 11 | <sub>Trinidad and Tobago</sub> |
+| 141 | [Tristan Leid](https://github.com/crowbar72) <sub>&#64;crowbar72</sub> | **4** | 6 | <sub>Port-of-Spain, Trinidad and Tob…</sub> |
+| 142 | [Pan Maestros](https://github.com/panmaestros) <sub>&#64;panmaestros</sub> | **4** | 5 | <sub>Delamarre Ave Trincity, Trinida…</sub> |
+| 143 | [Asmaah](https://github.com/AsmaahHAqq) <sub>&#64;AsmaahHAqq</sub> | **4** | 4 | <sub>Trinidad &amp; Tobago</sub> |
+| 144 | [Khadine Rambert](https://github.com/KhadineR) <sub>&#64;KhadineR</sub> | **4** | 4 | <sub>Trinidad &amp; Tobago</sub> |
+| 145 | [Kelsey A. Caesar](https://github.com/KelsACzr) <sub>&#64;KelsACzr</sub> | **4** | 3 | <sub>Trinidad &amp; Tobago</sub> |
+| 146 | [UpTech Inc.](https://github.com/uptech2021) <sub>&#64;uptech2021</sub> | **4** | 3 | <sub>Trinidad &amp; Tobago</sub> |
+| 147 | [Stefan Baggoo](https://github.com/arimasfinest) <sub>&#64;arimasfinest</sub> | **4** | 1 | <sub>Trinidad and Tobago</sub> |
+| 148 | [Aaron Hazzard](https://github.com/TechBliz) <sub>&#64;TechBliz</sub> | **4** | 1 | <sub>Trinidad and Tobago</sub> |
+| 149 | [DeM830](https://github.com/DeM830) <sub>&#64;DeM830</sub> | **4** | 0 | <sub>Trinidad and Tobago</sub> |
+| 150 | [adonis daller](https://github.com/Josblack25) <sub>&#64;Josblack25</sub> | **3** | 71 | <sub>Trinidad and Tobago</sub> |
+| 151 | [Shawn K. Lewis](https://github.com/shawnklewis) <sub>&#64;shawnklewis</sub> | **3** | 30 | <sub>Port of Spain, Trinidad and Tob…</sub> |
+| 152 | [Ishika&#95;Gopie](https://github.com/IshikaGopie) <sub>&#64;IshikaGopie</sub> | **3** | 28 | <sub>Trinidad and Tobago</sub> |
+| 153 | [Darnell Garcia](https://github.com/ZeroDayz77) <sub>&#64;ZeroDayz77</sub> | **3** | 22 | <sub>Trinidad and Tobago</sub> |
+| 154 | [Island Dev Guy](https://github.com/IslandDevGuy) <sub>&#64;IslandDevGuy</sub> | **3** | 21 | <sub>Trinidad &amp; Tobago</sub> |
+| 155 | [Micah Bramble](https://github.com/mbtechtt) <sub>&#64;mbtechtt</sub> | **3** | 21 | <sub>Tobago, Trinidad and Tobago</sub> |
+| 156 | [Alex Moon](https://github.com/AlexIsTerrified) <sub>&#64;AlexIsTerrified</sub> | **3** | 20 | <sub>Trinidad and Tobago</sub> |
+| 157 | [Hassan Voyeau](https://github.com/hassan-theitguy) <sub>&#64;hassan-theitguy</sub> | **3** | 18 | <sub>Trinidad and Tobago</sub> |
+| 158 | [Sergio Mathurin](https://github.com/Santius0) <sub>&#64;Santius0</sub> | **3** | 17 | <sub>Trinidad and Tobago</sub> |
 | 159 | [arielle-code-studio](https://github.com/Arielle-code-studio) <sub>&#64;Arielle-code-studio</sub> | **3** | 15 | <sub>Trinidad and Tobago</sub> |
 | 160 | [Frostachino](https://github.com/Frostachino) <sub>&#64;Frostachino</sub> | **3** | 14 | <sub>Trinidad and Tobago</sub> |
 | 161 | [MelissaB](https://github.com/Melissa2482) <sub>&#64;Melissa2482</sub> | **3** | 12 | <sub>Trinidad and Tobago</sub> |
@@ -1524,7 +1524,7 @@
 | Port of Spain | 18 | ▎ | #28 <a href="https://github.com/andreasrosdalw">&#64;andreasrosdalw</a> |
 | SFO | 9 | ▏ | #5 <a href="https://github.com/inket">&#64;inket</a> |
 | Port-of-Spain | 6 | ▏ | #57 <a href="https://github.com/LukeBF">&#64;LukeBF</a> |
-| Tobago | 6 | ▏ | #154 <a href="https://github.com/mbtechtt">&#64;mbtechtt</a> |
+| Tobago | 6 | ▏ | #155 <a href="https://github.com/mbtechtt">&#64;mbtechtt</a> |
 | San Fernando | 4 | ▏ | #75 <a href="https://github.com/jasn-armstrng">&#64;jasn-armstrng</a> |
 | Trinidad and Tobago 🇹🇹 | 4 | ▏ | #378 <a href="https://github.com/trintechdigitaldefense">&#64;trintechdigitaldefense</a> |
 | Trinidad en Tobago (TT) | 4 | ▏ | #428 <a href="https://github.com/skipmartines">&#64;skipmartines</a> |

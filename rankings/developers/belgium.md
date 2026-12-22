@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 953</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 961</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/anthdm"><img src="https://avatars.githubusercontent.com/u/4670056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anthdm"><b>Anthony De Meulemeester</b></a><br><sub>&#64;anthdm</sub></td>
-<td align="right"><b>6,318</b></td>
+<td align="right"><b>6,317</b></td>
 <td align="right">108</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -852,10 +852,10 @@
 | 218 | [BILLXZY1215](https://github.com/BILLXZY1215) <sub>&#64;BILLXZY1215</sub> | **188** | 146 | <sub>Leuven, Belgium</sub> |
 | 219 | [Bart Jacobs](https://github.com/btj) <sub>&#64;btj</sub> | **186** | 244 | <sub>Leuven, Belgium</sub> |
 | 220 | [Filip Schouwenaars](https://github.com/filipsch) <sub>&#64;filipsch</sub> | **186** | 12 | <sub>Belgium</sub> |
-| 221 | [Renato Cavalcanti](https://github.com/octonato) <sub>&#64;octonato</sub> | **183** | 280 | <sub>Belgium</sub> |
-| 222 | [Andreas Creten](https://github.com/andreascreten) <sub>&#64;andreascreten</sub> | **183** | 55 | <sub>Belgium</sub> |
-| 223 | [Koen Vervloesem](https://github.com/koenvervloesem) <sub>&#64;koenvervloesem</sub> | **183** | 42 | <sub>Belgium</sub> |
-| 224 | [Paolo De Rosa](https://github.com/paolo-de-rosa) <sub>&#64;paolo-de-rosa</sub> | **183** | 14 | <sub>Brussels</sub> |
+| 221 | [Paolo De Rosa](https://github.com/paolo-de-rosa) <sub>&#64;paolo-de-rosa</sub> | **184** | 14 | <sub>Brussels</sub> |
+| 222 | [Renato Cavalcanti](https://github.com/octonato) <sub>&#64;octonato</sub> | **183** | 280 | <sub>Belgium</sub> |
+| 223 | [Andreas Creten](https://github.com/andreascreten) <sub>&#64;andreascreten</sub> | **183** | 55 | <sub>Belgium</sub> |
+| 224 | [Koen Vervloesem](https://github.com/koenvervloesem) <sub>&#64;koenvervloesem</sub> | **183** | 42 | <sub>Belgium</sub> |
 | 225 | [Dries Augustyns](https://github.com/driaug) <sub>&#64;driaug</sub> | **183** | 12 | <sub>Belgium</sub> |
 | 226 | [Cyber Threat Defense Lab.](https://github.com/cybersecurity-dev) <sub>&#64;cybersecurity-dev</sub> | **182** | 310 | <sub>Belgium</sub> |
 | 227 | [Yassine Fathi](https://github.com/m4tt72) <sub>&#64;m4tt72</sub> | **182** | 27 | <sub>Belgium</sub> |
@@ -1310,15 +1310,15 @@
 | 660 | [Merlijn](https://github.com/ToxicMushroom) <sub>&#64;ToxicMushroom</sub> | **69** | 125 | <sub>Mechelen, Belgium</sub> |
 | 661 | [Ilja van Sprundel](https://github.com/iljavs) <sub>&#64;iljavs</sub> | **69** | 77 | <sub>Belgium</sub> |
 | 662 | [Rien](https://github.com/rien) <sub>&#64;rien</sub> | **69** | 77 | <sub>Belgium</sub> |
-| 663 | [Bram Gotink](https://github.com/bgotink) <sub>&#64;bgotink</sub> | **69** | 71 | <sub>Leuven, Belgium</sub> |
-| 664 | [Benjamin Vertonghen](https://github.com/vertonghenb) <sub>&#64;vertonghenb</sub> | **69** | 62 | <sub>Ghent, Belgium</sub> |
-| 665 | [Tim Geyssens](https://github.com/TimGeyssens) <sub>&#64;TimGeyssens</sub> | **69** | 59 | <sub>Belgium</sub> |
-| 666 | [Manuel Sousa](https://github.com/mlrcbsousa) <sub>&#64;mlrcbsousa</sub> | **69** | 51 | <sub>Brussels, Belgium</sub> |
-| 667 | [Kris Meeusen](https://github.com/lab101) <sub>&#64;lab101</sub> | **69** | 45 | <sub>belgium</sub> |
-| 668 | [Nilo Menezes](https://github.com/lskbr) <sub>&#64;lskbr</sub> | **69** | 39 | <sub>Wasmes, Belgium</sub> |
-| 669 | [Vanessa Rivera-Quinones](https://github.com/vriveraq) <sub>&#64;vriveraq</sub> | **69** | 36 | <sub>Belgium</sub> |
-| 670 | [Willem](https://github.com/canihavesomecoffee) <sub>&#64;canihavesomecoffee</sub> | **69** | 30 | <sub>Belgium</sub> |
-| 671 | [Braza Faouzi](https://github.com/fbraza) <sub>&#64;fbraza</sub> | **69** | 29 | <sub>Brussels (Belgium)</sub> |
+| 663 | [Benjamin Vertonghen](https://github.com/vertonghenb) <sub>&#64;vertonghenb</sub> | **69** | 62 | <sub>Ghent, Belgium</sub> |
+| 664 | [Tim Geyssens](https://github.com/TimGeyssens) <sub>&#64;TimGeyssens</sub> | **69** | 59 | <sub>Belgium</sub> |
+| 665 | [Manuel Sousa](https://github.com/mlrcbsousa) <sub>&#64;mlrcbsousa</sub> | **69** | 51 | <sub>Brussels, Belgium</sub> |
+| 666 | [Kris Meeusen](https://github.com/lab101) <sub>&#64;lab101</sub> | **69** | 45 | <sub>belgium</sub> |
+| 667 | [Nilo Menezes](https://github.com/lskbr) <sub>&#64;lskbr</sub> | **69** | 39 | <sub>Wasmes, Belgium</sub> |
+| 668 | [Vanessa Rivera-Quinones](https://github.com/vriveraq) <sub>&#64;vriveraq</sub> | **69** | 36 | <sub>Belgium</sub> |
+| 669 | [Willem](https://github.com/canihavesomecoffee) <sub>&#64;canihavesomecoffee</sub> | **69** | 30 | <sub>Belgium</sub> |
+| 670 | [Braza Faouzi](https://github.com/fbraza) <sub>&#64;fbraza</sub> | **69** | 29 | <sub>Brussels (Belgium)</sub> |
+| 671 | [Bram Gotink](https://github.com/bgotink) <sub>&#64;bgotink</sub> | **68** | 71 | <sub>Leuven, Belgium</sub> |
 | 672 | [José Fresco](https://github.com/jfresco) <sub>&#64;jfresco</sub> | **68** | 56 | <sub>Brussels, Belgium</sub> |
 | 673 | [Denis Roussel (ACSONE)](https://github.com/rousseldenis) <sub>&#64;rousseldenis</sub> | **68** | 53 | <sub>Liège (Belgium)</sub> |
 | 674 | [Felipe Morales](https://github.com/fmoralesc) <sub>&#64;fmoralesc</sub> | **68** | 43 | <sub>Leuven, Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,411 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,419 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

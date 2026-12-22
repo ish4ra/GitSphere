@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 894</sub> | <a href="../contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟢 369</sub></a> |
+| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 894</sub> | <a href="../contributors/liberia.md">🔥<br><sub>Contributors</sub><br><sub>🟢 370</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -108,24 +108,24 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/weahotis"><img src="https://avatars.githubusercontent.com/u/49108808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weahotis"><b>Otis Weah</b></a><br><sub>&#64;weahotis</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">24</td>
-<td><sub>Monrovia Liberia</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/tksiakor"><img src="https://avatars.githubusercontent.com/u/736978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tksiakor"><b>Kpetermeni Siakor</b></a><br><sub>&#64;tksiakor</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">19</td>
 <td><sub>Monrovia, Liberia</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">14</td>
 <td><a href="https://github.com/boakaidorborkamara"><img src="https://avatars.githubusercontent.com/u/52508120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boakaidorborkamara"><b>Boakai Dorbor Kamara</b></a><br><sub>&#64;boakaidorborkamara</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">122</td>
 <td><sub>West Africa, Liberia</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/weahotis"><img src="https://avatars.githubusercontent.com/u/49108808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weahotis"><b>Otis Weah</b></a><br><sub>&#64;weahotis</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">24</td>
+<td><sub>Monrovia Liberia</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -1561,10 +1561,10 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Monrovia | 299 | ████████ | #1 <a href="https://github.com/mdsomah">&#64;mdsomah</a> |
-| Monrovia Liberia | 28 | ▊ | #13 <a href="https://github.com/weahotis">&#64;weahotis</a> |
+| Monrovia Liberia | 28 | ▊ | #15 <a href="https://github.com/weahotis">&#64;weahotis</a> |
 | Paynesville | 19 | ▌ | #16 <a href="https://github.com/tangaye">&#64;tangaye</a> |
 | Paynesville City | 7 | ▏ | #100 <a href="https://github.com/Rolandzogbay">&#64;Rolandzogbay</a> |
-| West Africa | 6 | ▏ | #15 <a href="https://github.com/boakaidorborkamara">&#64;boakaidorborkamara</a> |
+| West Africa | 6 | ▏ | #14 <a href="https://github.com/boakaidorborkamara">&#64;boakaidorborkamara</a> |
 | Monrovia-Liberia | 6 | ▏ | #43 <a href="https://github.com/mysterioux">&#64;mysterioux</a> |
 | Liberia (LR) | 6 | ▏ | #298 <a href="https://github.com/cjiohukbigcarl">&#64;cjiohukbigcarl</a> |
 | Montserrado | 4 | ▏ | #336 <a href="https://github.com/edwardkerkulagithub">&#64;edwardkerkulagithub</a> |

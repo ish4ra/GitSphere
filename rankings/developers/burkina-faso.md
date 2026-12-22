@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Will-create"><img src="https://avatars.githubusercontent.com/u/58294883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Will-create"><b>Louis Bertson</b></a><br><sub>&#64;Will-create</sub></td>
-<td align="right"><b>176</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">120</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/NICE-DEV226"><img src="https://avatars.githubusercontent.com/u/218308544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NICE-DEV226"><b>Azaël Wend-panga SAWADOGO</b></a><br><sub>&#64;NICE-DEV226</sub></td>
-<td align="right"><b>39</b></td>
+<td align="right"><b>38</b></td>
 <td align="right">61</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
@@ -227,38 +227,38 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/serge-eric-kalaga"><img src="https://avatars.githubusercontent.com/u/73985179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serge-eric-kalaga"><b>KALAGA Serge Eric</b></a><br><sub>&#64;serge-eric-kalaga</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">57</td>
-<td><sub>Ouagadougou, Burkina Faso 🇧🇫</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/amonmoce"><img src="https://avatars.githubusercontent.com/u/7223550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amonmoce"><b>Amon Moce Rodolphe BAZONGO</b></a><br><sub>&#64;amonmoce</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">72</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Tiama01"><img src="https://avatars.githubusercontent.com/u/82291439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tiama01"><b>Tiama Bernard</b></a><br><sub>&#64;Tiama01</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">23</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/rxzkie"><img src="https://avatars.githubusercontent.com/u/54205705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rxzkie"><b>rxzkie</b></a><br><sub>&#64;rxzkie</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">20</td>
 <td><sub>Ouagadougou, Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/TR1ST4N226"><img src="https://avatars.githubusercontent.com/u/114519466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TR1ST4N226"><b>Gnoyir Tristan Aubin Leonard DA</b></a><br><sub>&#64;TR1ST4N226</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">11</td>
 <td><sub>Ouagadougou</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/serge-eric-kalaga"><img src="https://avatars.githubusercontent.com/u/73985179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serge-eric-kalaga"><b>KALAGA Serge Eric</b></a><br><sub>&#64;serge-eric-kalaga</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">57</td>
+<td><sub>Ouagadougou, Burkina Faso 🇧🇫</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
