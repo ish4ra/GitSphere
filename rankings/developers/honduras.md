@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 592</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -80,24 +80,24 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/carlosdarioio"><img src="https://avatars.githubusercontent.com/u/28796493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosdarioio"><b>Carlos Dario Flores</b></a><br><sub>&#64;carlosdarioio</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">114</td>
+<td><sub>San Pedro Sula, Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/andriksantos"><img src="https://avatars.githubusercontent.com/u/28710616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andriksantos"><b>Andrik Santos</b></a><br><sub>&#64;andriksantos</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">18</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/FranciscoJGuz"><img src="https://avatars.githubusercontent.com/u/15372650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FranciscoJGuz"><b>Francisco Javier Guzmán Lagos</b></a><br><sub>&#64;FranciscoJGuz</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">12</td>
 <td><sub>Tegucigalpa, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/carlosdarioio"><img src="https://avatars.githubusercontent.com/u/28796493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosdarioio"><b>Carlos Dario Flores</b></a><br><sub>&#64;carlosdarioio</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">114</td>
-<td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>

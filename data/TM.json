@@ -5,7 +5,7 @@
 "country": {"code":"TM","name":"Turkmenistan","slug":"turkmenistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":82,"terms":132,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":4,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":85,"terms":132,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOWD3gPw","name":"WSM","nameWithOwner":"mxhm11cr/WSM","url":"https://github.com/mxhm11cr/WSM","description":"Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download onl…","stars":8163,"forks":521,"primaryLanguage":"C++","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-12-02T08:36:55Z","pushedAt":"2026-12-20T17:05:09Z","archived":false,"owner":{"login":"mxhm11cr","name":"Leminos","type":"User","url":"https://github.com/mxhm11cr","location":"Balkan","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk3NjQ1NTQ2Mw==","name":"mpb","nameWithOwner":"vbauerster/mpb","url":"https://github.com/vbauerster/mpb","description":"multi progress bar for Go cli applications","stars":2513,"forks":132,"primaryLanguage":"Go","license":{"spdxId":"Unlicense"},"createdAt":"2016-12-14T11:56:29Z","pushedAt":"2026-12-20T19:02:42Z","archived":false,"owner":{"login":"vbauerster","name":"Vladimir Bauer","type":"User","url":"https://github.com/vbauerster","location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOKg-skw","name":"THE-SACRED-TEXTS","nameWithOwner":"Mrdog6000/THE-SACRED-TEXTS","url":"https://github.com/Mrdog6000/THE-SACRED-TEXTS","description":"A collection of (mostly) all the UNBL0CKED game sites from github, tiktok, self-made, and many other places. They may not all work, but they are all unblocked…","stars":4,"forks":4,"primaryLanguage":null,"license":null,"createdAt":"2023-10-16T13:20:14Z","pushedAt":"2024-05-06T13:56:56Z","archived":false,"owner":{"login":"Mrdog6000","name":"Mrdog6000","type":"User","url":"https://github.com/Mrdog6000","location":"Balkan","attribution":{"confidence":"medium","evidence":"dominant-place"}},"verifiedOn":"2026-12-19"},
   {"rank":100,"id":"R_kgDOGpnxeA","name":"bellik","nameWithOwner":"mergenchik/bellik","url":"https://github.com/mergenchik/bellik","description":"note taking app tutorial","stars":4,"forks":2,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2022-01-10T05:50:01Z","pushedAt":"2022-04-18T12:15:51Z","archived":false,"owner":{"login":"mergenchik","name":"Mergen AGAYEV","type":"User","url":"https://github.com/mergenchik","location":"Ashgabat, Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "987a7f855002e633",
-"updatedAt": "2026-12-21T23:56:58.898Z",
+"contentHash": "fb115c052eefb7c2",
+"updatedAt": "2026-12-22T01:57:50.560Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-21T23:56:58.898Z"
+"generatedAt": "2026-12-22T01:57:50.560Z"
 }

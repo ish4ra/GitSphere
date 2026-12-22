@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../turkiye.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 665</sub></a> |
+| <a href="../turkiye.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1239,9 +1239,9 @@
 | 589 | [Emelinur](https://github.com/Emelinur) <sub>&#64;Emelinur</sub> | **240** | 24 | <sub>Türkiye</sub> |
 | 590 | [Mehmet Bilen](https://github.com/drmehmetbilen) <sub>&#64;drmehmetbilen</sub> | **240** | 3 | <sub>Burdur</sub> |
 | 591 | [Mert Şişmanoğlu](https://github.com/mertssmnoglu) <sub>&#64;mertssmnoglu</sub> | **239** | 78 | <sub>İstanbul / Turkey</sub> |
-| 592 | [Baysan](https://github.com/mebaysan) <sub>&#64;mebaysan</sub> | **239** | 53 | <sub>Istanbul</sub> |
-| 593 | [Aytekin Can](https://github.com/aytekincn) <sub>&#64;aytekincn</sub> | **239** | 9 | <sub>İstanbul</sub> |
-| 594 | [Mehmet KARAARSLAN](https://github.com/sabata06) <sub>&#64;sabata06</sub> | **238** | 57 | <sub>Ankara</sub> |
+| 592 | [Mehmet KARAARSLAN](https://github.com/sabata06) <sub>&#64;sabata06</sub> | **239** | 57 | <sub>Ankara</sub> |
+| 593 | [Baysan](https://github.com/mebaysan) <sub>&#64;mebaysan</sub> | **239** | 53 | <sub>Istanbul</sub> |
+| 594 | [Aytekin Can](https://github.com/aytekincn) <sub>&#64;aytekincn</sub> | **239** | 9 | <sub>İstanbul</sub> |
 | 595 | [Erol Mutlu](https://github.com/algocode2022) <sub>&#64;algocode2022</sub> | **238** | 15 | <sub>Türkiye</sub> |
 | 596 | [Aslınur Tolga](https://github.com/aslinurtolga) <sub>&#64;aslinurtolga</sub> | **237** | 75 | <sub>Istanbul, Turkiye</sub> |
 | 597 | [Ahmet Taner Atila](https://github.com/atilaahmettaner) <sub>&#64;atilaahmettaner</sub> | **237** | 20 | <sub>Turkey</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,238 attributed developers are tracked; the cutoff is 167 followers.
+- Organizations are excluded. 2,242 attributed developers are tracked; the cutoff is 167 followers.
 - **Location discovery:** term 0 of 169 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

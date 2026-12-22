@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 615</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 622</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1596,13 +1596,13 @@
 | 938 | [Joshua Alinani Chishimba](https://github.com/joshuaalinanichishimba-cmyk) <sub>&#64;joshuaalinanichishimba-cmyk</sub> | **2** | 12 | <sub>Lusaka, Zambia</sub> |
 | 939 | [Keith](https://github.com/keithcryptolord) <sub>&#64;keithcryptolord</sub> | **2** | 12 | <sub>Zambia</sub> |
 | 940 | [Zuba Kadenda](https://github.com/Kheed99) <sub>&#64;Kheed99</sub> | **2** | 12 | <sub>Lusaka, Zambia</sub> |
-| 941 | [Benaiah Lushomo Mung&#39;ambata](https://github.com/123Benaiah) <sub>&#64;123Benaiah</sub> | **2** | 11 | <sub>Lusaka, Zambia</sub> |
-| 942 | [Chishimba Chasanda](https://github.com/CCKupela) <sub>&#64;CCKupela</sub> | **2** | 11 | <sub>Zambia</sub> |
-| 943 | [chitwa Makupe](https://github.com/Chitwa-lm) <sub>&#64;Chitwa-lm</sub> | **2** | 11 | <sub>Zambia</sub> |
-| 944 | [Christopher Mushabati](https://github.com/chrismushaz) <sub>&#64;chrismushaz</sub> | **2** | 11 | <sub>Zambia</sub> |
-| 945 | [joshua kanema](https://github.com/kanema03) <sub>&#64;kanema03</sub> | **2** | 11 | <sub>lusaka, zanbia</sub> |
-| 946 | [Owen Mupeta](https://github.com/OSEITD) <sub>&#64;OSEITD</sub> | **2** | 11 | <sub>Zambia</sub> |
-| 947 | [Shekinah B Mulenga](https://github.com/ShekinahBeliaMulenga) <sub>&#64;ShekinahBeliaMulenga</sub> | **2** | 11 | <sub>Zambia</sub> |
+| 941 | [Shekinah B Mulenga](https://github.com/ShekinahBeliaMulenga) <sub>&#64;ShekinahBeliaMulenga</sub> | **2** | 12 | <sub>Zambia</sub> |
+| 942 | [Benaiah Lushomo Mung&#39;ambata](https://github.com/123Benaiah) <sub>&#64;123Benaiah</sub> | **2** | 11 | <sub>Lusaka, Zambia</sub> |
+| 943 | [Chishimba Chasanda](https://github.com/CCKupela) <sub>&#64;CCKupela</sub> | **2** | 11 | <sub>Zambia</sub> |
+| 944 | [chitwa Makupe](https://github.com/Chitwa-lm) <sub>&#64;Chitwa-lm</sub> | **2** | 11 | <sub>Zambia</sub> |
+| 945 | [Christopher Mushabati](https://github.com/chrismushaz) <sub>&#64;chrismushaz</sub> | **2** | 11 | <sub>Zambia</sub> |
+| 946 | [joshua kanema](https://github.com/kanema03) <sub>&#64;kanema03</sub> | **2** | 11 | <sub>lusaka, zanbia</sub> |
+| 947 | [Owen Mupeta](https://github.com/OSEITD) <sub>&#64;OSEITD</sub> | **2** | 11 | <sub>Zambia</sub> |
 | 948 | [Asher Mangala](https://github.com/ashmangala) <sub>&#64;ashmangala</sub> | **2** | 10 | <sub>Zambia</sub> |
 | 949 | [Bongani Ncube](https://github.com/bongani-nc) <sub>&#64;bongani-nc</sub> | **2** | 10 | <sub>Lusaka, Zambia</sub> |
 | 950 | [Brian Chanda](https://github.com/C1616) <sub>&#64;C1616</sub> | **2** | 10 | <sub>Zambia</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,729 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,786 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 15 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -58,8 +58,8 @@
   {"rank":49,"id":"MDQ6VXNlcjcwMTAxNTg0","login":"WinChester1723","name":"Pasha","url":"https://github.com/WinChester1723","avatarUrl":"https://avatars.githubusercontent.com/u/70101584?s=80&v=4","followers":162,"publicRepos":18,"location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":50,"id":"U_kgDOBbBr1g","login":"thefidanabdulla","name":"Abdulla D. Fidan","url":"https://github.com/thefidanabdulla","avatarUrl":"https://avatars.githubusercontent.com/u/95448022?s=80&v=4","followers":161,"publicRepos":56,"location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":51,"id":"MDQ6VXNlcjg0Mzg4NTY1","login":"Parvin-Gasimli","name":"Parvin-Gasimli","url":"https://github.com/Parvin-Gasimli","avatarUrl":"https://avatars.githubusercontent.com/u/84388565?s=80&v=4","followers":160,"publicRepos":61,"location":"Baku","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
-  {"rank":52,"id":"MDQ6VXNlcjg3NDk3NDY5","login":"nihatxp","name":"Nihat Aliyev","url":"https://github.com/nihatxp","avatarUrl":"https://avatars.githubusercontent.com/u/87497469?s=80&v=4","followers":157,"publicRepos":3,"location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
-  {"rank":53,"id":"MDQ6VXNlcjYxNjk0ODI2","login":"nihaddev","name":"Nihad","url":"https://github.com/nihaddev","avatarUrl":"https://avatars.githubusercontent.com/u/61694826?s=80&v=4","followers":156,"publicRepos":119,"location":"Azerbaijan, Baku","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
+  {"rank":52,"id":"MDQ6VXNlcjg3NDk3NDY5","login":"nihatxp","name":"Nihat Aliyev","url":"https://github.com/nihatxp","avatarUrl":"https://avatars.githubusercontent.com/u/87497469?s=80&v=4","followers":157,"publicRepos":3,"location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":53,"id":"MDQ6VXNlcjYxNjk0ODI2","login":"nihaddev","name":"Nihad","url":"https://github.com/nihaddev","avatarUrl":"https://avatars.githubusercontent.com/u/61694826?s=80&v=4","followers":156,"publicRepos":119,"location":"Azerbaijan, Baku","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":54,"id":"MDQ6VXNlcjQ2NTg5NTg1","login":"sabuhish","name":"Sabuhi","url":"https://github.com/sabuhish","avatarUrl":"https://avatars.githubusercontent.com/u/46589585?s=80&v=4","followers":147,"publicRepos":71,"location":"Baku Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":55,"id":"U_kgDOC4cWGw","login":"nazarli-shabnam","name":"Shabnam","url":"https://github.com/nazarli-shabnam","avatarUrl":"https://avatars.githubusercontent.com/u/193402395?s=80&v=4","followers":145,"publicRepos":94,"location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":56,"id":"MDQ6VXNlcjc2ODUyMTQ5","login":"KananAmir","name":"Amirov Kanan","url":"https://github.com/KananAmir","avatarUrl":"https://avatars.githubusercontent.com/u/76852149?s=80&v=4","followers":143,"publicRepos":121,"location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjg2NTI3MjUy","login":"GayaAsgarov","name":null,"url":"https://github.com/GayaAsgarov","avatarUrl":"https://avatars.githubusercontent.com/u/86527252?s=80&v=4","followers":13,"publicRepos":32,"location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOB9g3fQ","login":"lemankasumova","name":"Leman Kasumova","url":"https://github.com/lemankasumova","avatarUrl":"https://avatars.githubusercontent.com/u/131610493?s=80&v=4","followers":13,"publicRepos":31,"location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "9c59eb7e34df8235",
-"updatedAt": "2026-12-22T01:18:23.027Z",
+"contentHash": "e427ab4ff5c85fd6",
+"updatedAt": "2026-12-22T01:57:50.560Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T01:18:23.027Z"
+"generatedAt": "2026-12-22T01:57:50.560Z"
 }

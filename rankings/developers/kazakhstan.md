@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 657</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 662</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -311,16 +311,16 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand</sub></td>
+<td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech</sub></td>
 <td align="right"><b>151</b></td>
-<td align="right">172</td>
+<td align="right">14</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/HmnDev-Tech"><img src="https://avatars.githubusercontent.com/u/256042304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HmnDev-Tech"><b>hamondev</b></a><br><sub>&#64;HmnDev-Tech</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">14</td>
+<td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">172</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
@@ -1582,9 +1582,9 @@
 | 924 | [Alisher](https://github.com/freboy1) <sub>&#64;freboy1</sub> | **11** | 38 | <sub>Kazakhstan</sub> |
 | 925 | [Yerbol Akhmetov](https://github.com/yerbol-akhmetov) <sub>&#64;yerbol-akhmetov</sub> | **11** | 38 | <sub>Astana, Kazakhstan</sub> |
 | 926 | [Daniyar Supiyev](https://github.com/uthunderbird) <sub>&#64;uthunderbird</sub> | **11** | 37 | <sub>Almaty, Kazakhstan</sub> |
-| 927 | [Nurtay Maksat](https://github.com/nmaaax) <sub>&#64;nmaaax</sub> | **11** | 36 | <sub>Almaty, Kazakhstan</sub> |
-| 928 | [Aidos](https://github.com/aidoskz) <sub>&#64;aidoskz</sub> | **11** | 35 | <sub>Kazakhstan, Astana</sub> |
-| 929 | [Darkhan](https://github.com/idrxkn) <sub>&#64;idrxkn</sub> | **11** | 35 | <sub>Kazakhstan &#124; Astana</sub> |
+| 927 | [Darkhan](https://github.com/idrxkn) <sub>&#64;idrxkn</sub> | **11** | 36 | <sub>Kazakhstan &#124; Astana</sub> |
+| 928 | [Nurtay Maksat](https://github.com/nmaaax) <sub>&#64;nmaaax</sub> | **11** | 36 | <sub>Almaty, Kazakhstan</sub> |
+| 929 | [Aidos](https://github.com/aidoskz) <sub>&#64;aidoskz</sub> | **11** | 35 | <sub>Kazakhstan, Astana</sub> |
 | 930 | [Ilyas](https://github.com/mr-ceri-mrum) <sub>&#64;mr-ceri-mrum</sub> | **11** | 33 | <sub>Kazakhstan, Almaty</sub> |
 | 931 | [Fullstack Developer Laravel and Vue &#124; m…](https://github.com/r-dossayev) <sub>&#64;r-dossayev</sub> | **11** | 33 | <sub>Almaty, Kazakhstan</sub> |
 | 932 | [Daniyar Kalmanbetov](https://github.com/daniyarsus) <sub>&#64;daniyarsus</sub> | **11** | 32 | <sub>Kazakhstan</sub> |

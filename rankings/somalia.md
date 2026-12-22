@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 555</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 561</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -528,199 +528,199 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/saluumaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saluumaa/Regional-court"><b>saluumaa/Regional-court</b></a></td>
+<td><img src="https://github.com/rawda773.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawda773/CodeAlpha_NetworkSniffer"><b>rawda773/CodeAlpha&#95;NetworkSniffer</b></a><br><sub>A Python-based network packet sniffer built with Scapy for cybersecurity learning. Developed as part of the CodeAlpha C…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
-<td>JavaScript</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/saluumaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saluumaa/Saluma-s-Portfolio"><b>saluumaa/Saluma-s-Portfolio</b></a><br><sub>This portfolio entails my projects and works I have done, It demonstrates my ability as a software develper</sub></td>
+<td><img src="https://github.com/rawda773.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawda773/CodeAlpha_Phishing_Awareness_Training"><b>rawda773/CodeAlpha&#95;Phishing&#95;Awareness&#95;Training</b></a><br><sub>&#42;&#42;Task 2: Phishing Awareness Training&#42;&#42; This project teaches users to identify phishing emails, fake websites, and soci…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
-<td>HTML</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">75</td>
-<td><img src="https://github.com/saluumaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saluumaa/Testing-Practice"><b>saluumaa/Testing-Practice</b></a></td>
+<td><img src="https://github.com/rawda773.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawda773/CyberTips-AI"><b>rawda773/CyberTips-AI</b></a><br><sub>CyberTips-AI is an AI-powered cybersecurity awareness platform designed to educate users about cybersecurity threats, o…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/rawda773.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawda773/Hommie-Furniture"><b>rawda773/Hommie-Furniture</b></a><br><sub>Hommie is a modern furniture shopping website built with HTML and CSS, featuring a clean design and stylish furniture c…</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/saluumaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saluumaa/Regional-court"><b>saluumaa/Regional-court</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/saluumaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saluumaa/Saluma-s-Portfolio"><b>saluumaa/Saluma-s-Portfolio</b></a><br><sub>This portfolio entails my projects and works I have done, It demonstrates my ability as a software develper</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/saluumaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saluumaa/Testing-Practice"><b>saluumaa/Testing-Practice</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/soplang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soplang/soplang-interpreter"><b>soplang/soplang-interpreter</b></a><br><sub>Older Python-based Soplang interpreter, kept as a reference implementation.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">81</td>
 <td><img src="https://github.com/soplang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soplang/vsCodeLanguageSupport"><b>soplang/vsCodeLanguageSupport</b></a><br><sub>vsCode Language Support for Soplang</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">82</td>
 <td><img src="https://github.com/abdorizak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdorizak/Learn_Git_and_GitHub"><b>abdorizak/Learn&#95;Git&#95;and&#95;GitHub</b></a><br><sub>Open Repository For Learning Git Commands and How to Use GitHub</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">83</td>
 <td><img src="https://github.com/baabale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baabale/flappy_search_bar_ns"><b>baabale/flappy&#95;search&#95;bar&#95;ns</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">84</td>
 <td><img src="https://github.com/Anwar-abdi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anwar-abdi/Food-Delivery-App"><b>Anwar-abdi/Food-Delivery-App</b></a><br><sub>Your Favourite Food delivery Partner</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ahmed-moha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-moha/Upload-Images-Firebase"><b>ahmed-moha/Upload-Images-Firebase</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">86</td>
 <td><img src="https://github.com/ahmedibra28.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedibra28/MERN-Stack-Blood-Bank"><b>ahmedibra28/MERN-Stack-Blood-Bank</b></a><br><sub>Complete MERN-Stack Blood Bank APP</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">87</td>
 <td><img src="https://github.com/omartood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omartood/Gemini-Ai-Clone"><b>omartood/Gemini-Ai-Clone</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">88</td>
 <td><img src="https://github.com/ahmed-moha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-moha/Getx-StateManagement"><b>ahmed-moha/Getx-StateManagement</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">89</td>
 <td><img src="https://github.com/ahmed-moha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-moha/Mutualis-App"><b>ahmed-moha/Mutualis-App</b></a><br><sub>Mutualis-App</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">90</td>
 <td><img src="https://github.com/miirshe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miirshe/doctor-appointment_app"><b>miirshe/doctor-appointment&#95;app</b></a><br><sub>this is doctor appointment platform, dedicated to connecting healthcare professionals and patients in a convenient and…</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">91</td>
 <td><img src="https://github.com/omartood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omartood/Embedding-3D-Visualizer"><b>omartood/Embedding-3D-Visualizer</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">92</td>
 <td><img src="https://github.com/omartood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omartood/NextAuth"><b>omartood/NextAuth</b></a><br><sub>NextAuth 5 Build a full authentication using nextjs</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">93</td>
 <td><img src="https://github.com/omartood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omartood/Pandas_course"><b>omartood/Pandas&#95;course</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">94</td>
 <td><img src="https://github.com/saluumaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saluumaa/Etch-A-Sketch"><b>saluumaa/Etch-A-Sketch</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">95</td>
 <td><img src="https://github.com/saluumaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saluumaa/Landing-page"><b>saluumaa/Landing-page</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">96</td>
 <td><img src="https://github.com/saluumaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saluumaa/saluumaa"><b>saluumaa/saluumaa</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ShurieJr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShurieJr/Ds-Using-JAVA-2024"><b>ShurieJr/Ds-Using-JAVA-2024</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Cabdulahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cabdulahi/callme"><b>Cabdulahi/callme</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">7</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">99</td>
 <td><img src="https://github.com/ahmed-moha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-moha/ahmed-moha"><b>ahmed-moha/ahmed-moha</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">100</td>
 <td><img src="https://github.com/munniomer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munniomer/100-days-of-data-science"><b>munniomer/100-days-of-data-science</b></a><br><sub>This is a repository for 100 days of learning Data Science from scratch</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><img src="https://github.com/ahmed-moha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-moha/complete-ecommerce-app-flutter"><b>ahmed-moha/complete-ecommerce-app-flutter</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/ahmed-moha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-moha/quizApp"><b>ahmed-moha/quizApp</b></a></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/axmedmaxamuud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axmedmaxamuud/cleanR"><b>axmedmaxamuud/cleanR</b></a><br><sub>Harmonized Appraoch of Cleaning Data in R</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>R</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/abzalan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abzalan/Fit"><b>abzalan/Fit</b></a><br><sub>FitAI — an AI-powered fitness assistant to help you train smarter, not harder.</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,24 +728,23 @@
 ## 🧩 By language
 
 <details>
-<summary><b>14 languages</b> — led by JavaScript (18 repositories)</summary>
+<summary><b>13 languages</b> — led by JavaScript (19 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 18 | ████████ | 271 | #17 <a href="https://github.com/ahmedibra28/MERN-Stack-Boilerplate">ahmedibra28/MERN-Stack-Boilerplate</a> |
-| No language detected | 16 | ███████▏ | 567 | #5 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
-| Python | 15 | ██████▋ | 778 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
-| Dart | 13 | █████▊ | 174 | #20 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
-| TypeScript | 12 | █████▍ | 280 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
-| Rust | 9 | ████ | 561 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
-| Jupyter Notebook | 4 | █▊ | 408 | #4 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
-| PHP | 3 | █▍ | 267 | #2 <a href="https://github.com/rgranadino/mage2_vagrant">rgranadino/mage2&#95;vagrant</a> |
-| HTML | 3 | █▍ | 26 | #66 <a href="https://github.com/khalidhussein957/Header">khalidhussein957/Header</a> |
+| JavaScript | 19 | ████████ | 280 | #17 <a href="https://github.com/ahmedibra28/MERN-Stack-Boilerplate">ahmedibra28/MERN-Stack-Boilerplate</a> |
+| No language detected | 17 | ███████▏ | 576 | #5 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
+| Python | 16 | ██████▊ | 787 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
+| TypeScript | 11 | ████▋ | 273 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
+| Dart | 11 | ████▋ | 160 | #20 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
+| Rust | 9 | ███▊ | 561 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
+| Jupyter Notebook | 4 | █▋ | 408 | #4 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
+| HTML | 4 | █▋ | 35 | #66 <a href="https://github.com/khalidhussein957/Header">khalidhussein957/Header</a> |
+| PHP | 3 | █▎ | 267 | #2 <a href="https://github.com/rgranadino/mage2_vagrant">rgranadino/mage2&#95;vagrant</a> |
 | Swift | 2 | ▉ | 186 | #8 <a href="https://github.com/abdorizak/Expense-Tracker-App">abdorizak/Expense-Tracker-App</a> |
 | Java | 2 | ▉ | 17 | #68 <a href="https://github.com/khalidhussein957/java-assignment">khalidhussein957/java-assignment</a> |
-| C++ | 1 | ▌ | 133 | #9 <a href="https://github.com/NullHooks/NullHooks">NullHooks/NullHooks</a> |
-| C# | 1 | ▌ | 17 | #32 <a href="https://github.com/baaslaawe/Quasar-RAT">baaslaawe/Quasar-RAT</a> |
-| R | 1 | ▌ | 7 | #99 <a href="https://github.com/axmedmaxamuud/cleanR">axmedmaxamuud/cleanR</a> |
+| C++ | 1 | ▍ | 133 | #9 <a href="https://github.com/NullHooks/NullHooks">NullHooks/NullHooks</a> |
+| C# | 1 | ▍ | 17 | #32 <a href="https://github.com/baaslaawe/Quasar-RAT">baaslaawe/Quasar-RAT</a> |
 
 </details>
 
@@ -755,8 +754,8 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
-- 117 multi-repository owners are queued for expansion.
-- **Location discovery:** term 32 of 99 in round 1.
+- 116 multi-repository owners are queued for expansion.
+- **Location discovery:** term 35 of 99 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/mxhm11cr"><img src="https://avatars.githubusercontent.com/u/100222176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mxhm11cr"><b>Leminos</b></a><br><sub>&#64;mxhm11cr</sub></td>
 <td align="right"><b>155</b></td>
-<td align="right">3</td>
+<td align="right">4</td>
 <td><sub>Balkan</sub></td>
 </tr>
 <tr>
@@ -814,7 +814,7 @@
 | 180 | [Gurbangeldi](https://github.com/GurbanMC) <sub>&#64;GurbanMC</sub> | **8** | 3 | <sub>Turkemenistan/Ashgabat</sub> |
 | 181 | [Myrat](https://github.com/myrat1334) <sub>&#64;myrat1334</sub> | **8** | 3 | <sub>Turkmenistan</sub> |
 | 182 | [Mekan Baýlyýew](https://github.com/mekanio20) <sub>&#64;mekanio20</sub> | **7** | 36 | <sub>Turkmenistan</sub> |
-| 183 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **7** | 31 | <sub>Ashgabat, Turkmenistan</sub> |
+| 183 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **7** | 32 | <sub>Ashgabat, Turkmenistan</sub> |
 | 184 | [Mekan Agamyradov](https://github.com/Mekan-developer) <sub>&#64;Mekan-developer</sub> | **7** | 27 | <sub>Turkmenistan, Ashgabat</sub> |
 | 185 | [Merdan Kuliyev](https://github.com/KuliyevMerdan) <sub>&#64;KuliyevMerdan</sub> | **7** | 25 | <sub>Ashgabat, Turkmenistan</sub> |
 | 186 | [Muhammetali Ashyrmuhammedov](https://github.com/mali-ab) <sub>&#64;mali-ab</sub> | **7** | 17 | <sub>Turkmenistan</sub> |
@@ -1482,7 +1482,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 793 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 82 of 132 in round 2.
+- **Location discovery:** term 85 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

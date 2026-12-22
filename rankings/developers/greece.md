@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 745</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 754</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -771,18 +771,18 @@
 | 137 | [mgiannopoulos24](https://github.com/mgiannopoulos24) <sub>&#64;mgiannopoulos24</sub> | **160** | 69 | <sub>Greece</sub> |
 | 138 | [Andreas Kollaros](https://github.com/akDeveloper) <sub>&#64;akDeveloper</sub> | **159** | 22 | <sub>Athens, Greece</sub> |
 | 139 | [Panos Sakkos](https://github.com/le4ker) <sub>&#64;le4ker</sub> | **159** | 11 | <sub>Athens, Greece</sub> |
-| 140 | [Panayiotis Tzagkarakis](https://github.com/ptzagk) <sub>&#64;ptzagk</sub> | **158** | 2,617 | <sub>Athens, Greece</sub> |
-| 141 | [George Kouros](https://github.com/gkouros) <sub>&#64;gkouros</sub> | **158** | 57 | <sub>Heraklion, Greece</sub> |
-| 142 | [Spiros Economakis](https://github.com/spirosoik) <sub>&#64;spirosoik</sub> | **157** | 67 | <sub>Sparta, Greece</sub> |
-| 143 | [Angelos Orfanakos](https://github.com/angorf) <sub>&#64;angorf</sub> | **157** | 14 | <sub>Athens, Greece</sub> |
-| 144 | [Filippos Vasilakis](https://github.com/vasilakisfil) <sub>&#64;vasilakisfil</sub> | **155** | 65 | <sub>Athens, Greece</sub> |
-| 145 | [Rantouan Achmet](https://github.com/rept0id) <sub>&#64;rept0id</sub> | **155** | 45 | <sub>Pireaus, Attiki, Greece</sub> |
-| 146 | [Giorgos Sfikas](https://github.com/sfikas) <sub>&#64;sfikas</sub> | **154** | 47 | <sub>Athens, Greece</sub> |
-| 147 | [Sergios Karagiannakos](https://github.com/SergiosKar) <sub>&#64;SergiosKar</sub> | **154** | 43 | <sub>Athens, Greece</sub> |
-| 148 | [Stavros](https://github.com/steveiliop56) <sub>&#64;steveiliop56</sub> | **153** | 51 | <sub>Athens/Greece</sub> |
-| 149 | [Hlöðver Sigurðsson](https://github.com/hlolli) <sub>&#64;hlolli</sub> | **152** | 160 | <sub>Athens Greece</sub> |
-| 150 | [Panagiotis Vryonis](https://github.com/vrypan) <sub>&#64;vrypan</sub> | **151** | 113 | <sub>Athens, Greece</sub> |
-| 151 | [petrostrak](https://github.com/petrostrak) <sub>&#64;petrostrak</sub> | **150** | 230 | <sub>Athens, Greece</sub> |
+| 140 | [George Kouros](https://github.com/gkouros) <sub>&#64;gkouros</sub> | **158** | 57 | <sub>Heraklion, Greece</sub> |
+| 141 | [Panayiotis Tzagkarakis](https://github.com/ptzagk) <sub>&#64;ptzagk</sub> | **157** | 2,617 | <sub>Athens, Greece</sub> |
+| 142 | [petrostrak](https://github.com/petrostrak) <sub>&#64;petrostrak</sub> | **157** | 230 | <sub>Athens, Greece</sub> |
+| 143 | [Spiros Economakis](https://github.com/spirosoik) <sub>&#64;spirosoik</sub> | **157** | 67 | <sub>Sparta, Greece</sub> |
+| 144 | [Angelos Orfanakos](https://github.com/angorf) <sub>&#64;angorf</sub> | **157** | 14 | <sub>Athens, Greece</sub> |
+| 145 | [Filippos Vasilakis](https://github.com/vasilakisfil) <sub>&#64;vasilakisfil</sub> | **155** | 65 | <sub>Athens, Greece</sub> |
+| 146 | [Rantouan Achmet](https://github.com/rept0id) <sub>&#64;rept0id</sub> | **155** | 45 | <sub>Pireaus, Attiki, Greece</sub> |
+| 147 | [Giorgos Sfikas](https://github.com/sfikas) <sub>&#64;sfikas</sub> | **154** | 47 | <sub>Athens, Greece</sub> |
+| 148 | [Sergios Karagiannakos](https://github.com/SergiosKar) <sub>&#64;SergiosKar</sub> | **154** | 43 | <sub>Athens, Greece</sub> |
+| 149 | [Stavros](https://github.com/steveiliop56) <sub>&#64;steveiliop56</sub> | **153** | 51 | <sub>Athens/Greece</sub> |
+| 150 | [Hlöðver Sigurðsson](https://github.com/hlolli) <sub>&#64;hlolli</sub> | **152** | 160 | <sub>Athens Greece</sub> |
+| 151 | [Panagiotis Vryonis](https://github.com/vrypan) <sub>&#64;vrypan</sub> | **151** | 113 | <sub>Athens, Greece</sub> |
 | 152 | [Nick Palladinos](https://github.com/palladin) <sub>&#64;palladin</sub> | **148** | 46 | <sub>Greece</sub> |
 | 153 | [Pierros Papadeas](https://github.com/ppapadeas) <sub>&#64;ppapadeas</sub> | **147** | 94 | <sub>Athens, Greece</sub> |
 | 154 | [GFOSS Developers](https://github.com/ellakdev) <sub>&#64;ellakdev</sub> | **147** | 17 | <sub>Athens, Greece</sub> |

@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:7b9879"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Tunisia","kind":"users","queue":[{"metric":[0,0],"created":["2025-02-06T17:40:14Z","2025-09-13T07:31:15Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,0],"created":["2024-07-03T03:49:11Z","2025-02-06T17:40:13Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T20:25:01Z","2024-07-03T03:49:10Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T05:36:41Z","2022-02-09T20:25:00Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:36:40Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:13:20.722Z","stats":{"splits":39,"leaves":35,"pages":186}},
+"active": {"term":"Tunisia","kind":"users","queue":[{"metric":[0,0],"created":["2025-02-06T17:40:14Z","2025-09-13T07:31:15Z"],"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[0,0],"created":["2024-07-03T03:49:11Z","2025-02-06T17:40:13Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T20:25:01Z","2024-07-03T03:49:10Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T05:36:41Z","2022-02-09T20:25:00Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T05:36:40Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:13:20.722Z","stats":{"splits":39,"leaves":35,"pages":192}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":225,"pages":186,"accounts":8008},
+"stats": {"requests":231,"pages":192,"accounts":8308},
 "updatedAt": "2026-11-24T11:13:20.722Z"
 }

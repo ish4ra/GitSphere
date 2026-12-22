@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 817</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -985,10 +985,10 @@
 | 343 | [Anders Steen Christensen](https://github.com/andersx) <sub>&#64;andersx</sub> | **116** | 110 | <sub>🇩🇰 Denmark</sub> |
 | 344 | [Oskar Haarklou Veileborg](https://github.com/BarrensZeppelin) <sub>&#64;BarrensZeppelin</sub> | **116** | 59 | <sub>Aarhus, Denmark</sub> |
 | 345 | [Anders Rune Jensen](https://github.com/arj03) <sub>&#64;arj03</sub> | **115** | 119 | <sub>Aalborg, Denmark</sub> |
-| 346 | [Carl MM Kobel](https://github.com/cmkobel) <sub>&#64;cmkobel</sub> | **115** | 80 | <sub>Denmark</sub> |
-| 347 | [Mikael Hvidtfeldt Christensen](https://github.com/Syntopia) <sub>&#64;Syntopia</sub> | **115** | 14 | <sub>Denmark</sub> |
-| 348 | [Philip Munksgaard](https://github.com/Munksgaard) <sub>&#64;Munksgaard</sub> | **114** | 306 | <sub>Denmark</sub> |
-| 349 | [Jonas Brømsø](https://github.com/jonasbn) <sub>&#64;jonasbn</sub> | **114** | 107 | <sub>Copenhagen/Denmark</sub> |
+| 346 | [Mikael Hvidtfeldt Christensen](https://github.com/Syntopia) <sub>&#64;Syntopia</sub> | **115** | 14 | <sub>Denmark</sub> |
+| 347 | [Philip Munksgaard](https://github.com/Munksgaard) <sub>&#64;Munksgaard</sub> | **114** | 306 | <sub>Denmark</sub> |
+| 348 | [Jonas Brømsø](https://github.com/jonasbn) <sub>&#64;jonasbn</sub> | **114** | 107 | <sub>Copenhagen/Denmark</sub> |
+| 349 | [Carl MM Kobel](https://github.com/cmkobel) <sub>&#64;cmkobel</sub> | **114** | 80 | <sub>Denmark</sub> |
 | 350 | [Jan Midtgaard](https://github.com/jmid) <sub>&#64;jmid</sub> | **114** | 64 | <sub>Denmark</sub> |
 | 351 | [mortendk](https://github.com/mortendk) <sub>&#64;mortendk</sub> | **114** | 61 | <sub>copenhagen</sub> |
 | 352 | [Mathias Polligkeit](https://github.com/woylie) <sub>&#64;woylie</sub> | **114** | 49 | <sub>Denmark</sub> |

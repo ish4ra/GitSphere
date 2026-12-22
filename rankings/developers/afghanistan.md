@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 678</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 686</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/starkbaknet"><img src="https://avatars.githubusercontent.com/u/183338040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/starkbaknet"><b>StarkBak</b></a><br><sub>&#64;starkbaknet</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">24</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>
@@ -737,13 +737,13 @@
 | 103 | [Ahmadullah Mukhlis](https://github.com/ahmadullahmukhlis) <sub>&#64;ahmadullahmukhlis</sub> | **44** | 30 | <sub>Kabul, Afghanistan</sub> |
 | 104 | [A L I](https://github.com/alihussainzada) <sub>&#64;alihussainzada</sub> | **44** | 17 | <sub>Afghanistan</sub> |
 | 105 | [Ali Sajad Ahmadi](https://github.com/alisajad001) <sub>&#64;alisajad001</sub> | **44** | 12 | <sub>Kabul, Afghanistan</sub> |
-| 106 | [Abdul Basit Ahmadzai](https://github.com/basit-ahmadzai) <sub>&#64;basit-ahmadzai</sub> | **44** | 5 | <sub>Kabul,Afghanistan</sub> |
-| 107 | [Dev pro](https://github.com/devpro0313) <sub>&#64;devpro0313</sub> | **44** | 1 | <sub>Afghanistan</sub> |
-| 108 | [Ahmad Zamir Yousufi](https://github.com/ahzamir) <sub>&#64;ahzamir</sub> | **43** | 67 | <sub>Kabul/Afghanistan</sub> |
-| 109 | [Ali Baba](https://github.com/Alibaba2023) <sub>&#64;Alibaba2023</sub> | **43** | 35 | <sub>Kabul, Afghanistan</sub> |
-| 110 | [Zahra Nazari](https://github.com/Zahranazari607) <sub>&#64;Zahranazari607</sub> | **42** | 36 | <sub>Kabul, Afghanistan</sub> |
-| 111 | [Reza Merzaie](https://github.com/Gh-Reza) <sub>&#64;Gh-Reza</sub> | **42** | 34 | <sub>Kabul, Afghanistan</sub> |
-| 112 | [Rizwanullah Haidari](https://github.com/rizwan-hai) <sub>&#64;rizwan-hai</sub> | **42** | 10 | <sub>Kabul/afghanistan</sub> |
+| 106 | [Rizwanullah Haidari](https://github.com/rizwan-hai) <sub>&#64;rizwan-hai</sub> | **44** | 10 | <sub>Kabul/afghanistan</sub> |
+| 107 | [Abdul Basit Ahmadzai](https://github.com/basit-ahmadzai) <sub>&#64;basit-ahmadzai</sub> | **44** | 5 | <sub>Kabul,Afghanistan</sub> |
+| 108 | [Dev pro](https://github.com/devpro0313) <sub>&#64;devpro0313</sub> | **44** | 1 | <sub>Afghanistan</sub> |
+| 109 | [Ahmad Zamir Yousufi](https://github.com/ahzamir) <sub>&#64;ahzamir</sub> | **43** | 67 | <sub>Kabul/Afghanistan</sub> |
+| 110 | [Ali Baba](https://github.com/Alibaba2023) <sub>&#64;Alibaba2023</sub> | **43** | 35 | <sub>Kabul, Afghanistan</sub> |
+| 111 | [Zahra Nazari](https://github.com/Zahranazari607) <sub>&#64;Zahranazari607</sub> | **42** | 36 | <sub>Kabul, Afghanistan</sub> |
+| 112 | [Reza Merzaie](https://github.com/Gh-Reza) <sub>&#64;Gh-Reza</sub> | **42** | 34 | <sub>Kabul, Afghanistan</sub> |
 | 113 | [Mozamel Jawad](https://github.com/MozamelJawad) <sub>&#64;MozamelJawad</sub> | **41** | 56 | <sub>Kabul Afghanistan</sub> |
 | 114 | [Saeed Habibi](https://github.com/SaeedHabibi23) <sub>&#64;SaeedHabibi23</sub> | **41** | 55 | <sub>Afghanistan</sub> |
 | 115 | [Hafiz Rasa](https://github.com/hafiz1379) <sub>&#64;hafiz1379</sub> | **41** | 54 | <sub>Kabul, Afghanistan</sub> |

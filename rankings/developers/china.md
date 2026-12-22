@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 674</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/mercyblitz"><img src="https://avatars.githubusercontent.com/u/533114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mercyblitz"><b>Mercy Ma</b></a><br><sub>&#64;mercyblitz</sub></td>
-<td align="right"><b>8,078</b></td>
+<td align="right"><b>8,079</b></td>
 <td align="right">88</td>
 <td><sub>Hangzhou, China</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/zdaxie"><img src="https://avatars.githubusercontent.com/u/33708987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zdaxie"><b>Zhenda Xie</b></a><br><sub>&#64;zdaxie</sub></td>
-<td align="right"><b>5,962</b></td>
+<td align="right"><b>5,963</b></td>
 <td align="right">7</td>
 <td><sub>Beijing, China</sub></td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/op7418"><img src="https://avatars.githubusercontent.com/u/13505770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/op7418"><b>歸藏</b></a><br><sub>&#64;op7418</sub></td>
-<td align="right"><b>5,929</b></td>
+<td align="right"><b>5,930</b></td>
 <td align="right">44</td>
 <td><sub>beijing</sub></td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/yanhaijing"><img src="https://avatars.githubusercontent.com/u/3192087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yanhaijing"><b>颜海镜</b></a><br><sub>&#64;yanhaijing</sub></td>
-<td align="right"><b>5,524</b></td>
+<td align="right"><b>5,523</b></td>
 <td align="right">102</td>
 <td><sub>Beijing,China</sub></td>
 </tr>
@@ -778,7 +778,7 @@
 | 144 | [Wason](https://github.com/wangshub) <sub>&#64;wangshub</sub> | **3,756** | 109 | <sub>Suzhou, China</sub> |
 | 145 | [Casa Taloyum](https://github.com/casatwy) <sub>&#64;casatwy</sub> | **3,739** | 33 | <sub>shanghai, china</sub> |
 | 146 | [Feng Lele](https://github.com/candycat1992) <sub>&#64;candycat1992</sub> | **3,739** | 15 | <sub>Shanghai, China</sub> |
-| 147 | [Yiming Cui](https://github.com/ymcui) <sub>&#64;ymcui</sub> | **3,735** | 29 | <sub>Beijing, China</sub> |
+| 147 | [Yiming Cui](https://github.com/ymcui) <sub>&#64;ymcui</sub> | **3,736** | 29 | <sub>Beijing, China</sub> |
 | 148 | [codefollower](https://github.com/codefollower) <sub>&#64;codefollower</sub> | **3,670** | 6 | <sub>Gui Lin, China</sub> |
 | 149 | [markzhai](https://github.com/markzhai) <sub>&#64;markzhai</sub> | **3,557** | 64 | <sub>Shanghai China</sub> |
 | 150 | [brightmart](https://github.com/brightmart) <sub>&#64;brightmart</sub> | **3,538** | 40 | <sub>hangzhou,china</sub> |

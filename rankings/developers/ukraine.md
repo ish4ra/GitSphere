@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 664</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/dbunt1tled"><img src="https://avatars.githubusercontent.com/u/16355486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbunt1tled"><b>deni</b></a><br><sub>&#64;dbunt1tled</sub></td>
-<td align="right"><b>13,244</b></td>
+<td align="right"><b>13,243</b></td>
 <td align="right">54</td>
 <td><sub>Kharkiv, Ukraine</sub></td>
 </tr>
@@ -922,15 +922,15 @@
 | 280 | [Oleksandr Semenets](https://github.com/seemyoon) <sub>&#64;seemyoon</sub> | **155** | 71 | <sub>Ukraine</sub> |
 | 281 | [Vitaly Drogan](https://github.com/dvush) <sub>&#64;dvush</sub> | **155** | 42 | <sub>Ukraine</sub> |
 | 282 | [Mykhaylo Yali](https://github.com/michaelyali) <sub>&#64;michaelyali</sub> | **155** | 19 | <sub>Mariupol, Ukraine</sub> |
-| 283 | [Oleh](https://github.com/olehxch) <sub>&#64;olehxch</sub> | **154** | 8 | <sub>Ukraine</sub> |
-| 284 | [DIMOOON](https://github.com/reewardius) <sub>&#64;reewardius</sub> | **153** | 769 | <sub>Ukraine</sub> |
+| 283 | [DIMOOON](https://github.com/reewardius) <sub>&#64;reewardius</sub> | **153** | 769 | <sub>Ukraine</sub> |
+| 284 | [Oleh](https://github.com/olehxch) <sub>&#64;olehxch</sub> | **153** | 8 | <sub>Ukraine</sub> |
 | 285 | [Iryna V-N](https://github.com/Iryna-Vyshniak) <sub>&#64;Iryna-Vyshniak</sub> | **152** | 80 | <sub>Ukraine, Kyiv</sub> |
 | 286 | [Maxi](https://github.com/maksym-simonchuk) <sub>&#64;maksym-simonchuk</sub> | **151** | 67 | <sub>Kyiv. Ukraine</sub> |
 | 287 | [Kashchavtsev Denis](https://github.com/DenisKashchavtsev) <sub>&#64;DenisKashchavtsev</sub> | **151** | 20 | <sub>Kharkiv</sub> |
 | 288 | [DRMStuff](https://github.com/DRMStuff) <sub>&#64;DRMStuff</sub> | **150** | 36 | <sub>Ukraine</sub> |
 | 289 | [Pavlo Torhashov](https://github.com/PavelTorgashov) <sub>&#64;PavelTorgashov</sub> | **150** | 18 | <sub>Ukraine</sub> |
-| 290 | [Anıl ÜNAL](https://github.com/Aristona) <sub>&#64;Aristona</sub> | **148** | 45 | <sub>Lviv, Ukraine</sub> |
-| 291 | [Andrii Dieiev](https://github.com/IllusionMH) <sub>&#64;IllusionMH</sub> | **148** | 23 | <sub>Ukraine, Kharkiv</sub> |
+| 290 | [Andrii Dieiev](https://github.com/IllusionMH) <sub>&#64;IllusionMH</sub> | **149** | 23 | <sub>Ukraine, Kharkiv</sub> |
+| 291 | [Anıl ÜNAL](https://github.com/Aristona) <sub>&#64;Aristona</sub> | **148** | 45 | <sub>Lviv, Ukraine</sub> |
 | 292 | [Andrii Babintsev](https://github.com/Snokke) <sub>&#64;Snokke</sub> | **147** | 24 | <sub>Kyiv</sub> |
 | 293 | [neon-sunset](https://github.com/neon-sunset) <sub>&#64;neon-sunset</sub> | **146** | 68 | <sub>Kyiv, Ukraine</sub> |
 | 294 | [Dzhos Oleksii](https://github.com/Programistich) <sub>&#64;Programistich</sub> | **146** | 33 | <sub>Kyiv</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,423 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,447 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 178 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

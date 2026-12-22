@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,10 +710,10 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/PrameshKarki"><img src="https://avatars.githubusercontent.com/u/54496134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrameshKarki"><b>Pramesh Karki</b></a><br><sub>&#64;PrameshKarki</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">82</td>
-<td><sub>Kathmandu,Nepal</sub></td>
+<td><a href="https://github.com/suman-goit"><img src="https://avatars.githubusercontent.com/u/279366581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/suman-goit"><b>suman-kumar-goit</b></a><br><sub>&#64;suman-goit</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">14</td>
+<td><sub>nepal</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -733,13 +733,13 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Rehan Alam](https://github.com/mohmadalamansari) <sub>&#64;mohmadalamansari</sub> | **155** | 26 | <sub>NePal</sub> |
-| 102 | [Ankur Gajurel](https://github.com/ankurgajurel) <sub>&#64;ankurgajurel</sub> | **154** | 36 | <sub>Kathmandu, Nepal</sub> |
-| 103 | [suman-kumar-goit](https://github.com/suman-goit) <sub>&#64;suman-goit</sub> | **154** | 14 | <sub>nepal</sub> |
-| 104 | [Kakarot](https://github.com/kinahubofficial) <sub>&#64;kinahubofficial</sub> | **153** | 2 | <sub>Kathmandu,Nepal</sub> |
-| 105 | [Bibek Panthi](https://github.com/bpanthi977) <sub>&#64;bpanthi977</sub> | **152** | 76 | <sub>Nepal</sub> |
-| 106 | [Binit Acharya](https://github.com/BinitAcharya7) <sub>&#64;BinitAcharya7</sub> | **150** | 22 | <sub>Kathmandu, Nepal</sub> |
-| 107 | [Kshitij](https://github.com/kshitijrajsharma) <sub>&#64;kshitijrajsharma</sub> | **149** | 156 | <sub>Pokhara,Nepal</sub> |
-| 108 | [Prashant Subedi](https://github.com/prashantsubedii) <sub>&#64;prashantsubedii</sub> | **147** | 13 | <sub>Chitwan, Nepal</sub> |
+| 102 | [Prashant Subedi](https://github.com/prashantsubedii) <sub>&#64;prashantsubedii</sub> | **155** | 13 | <sub>Chitwan, Nepal</sub> |
+| 103 | [Pramesh Karki](https://github.com/PrameshKarki) <sub>&#64;PrameshKarki</sub> | **154** | 82 | <sub>Kathmandu,Nepal</sub> |
+| 104 | [Ankur Gajurel](https://github.com/ankurgajurel) <sub>&#64;ankurgajurel</sub> | **154** | 36 | <sub>Kathmandu, Nepal</sub> |
+| 105 | [Kakarot](https://github.com/kinahubofficial) <sub>&#64;kinahubofficial</sub> | **153** | 2 | <sub>Kathmandu,Nepal</sub> |
+| 106 | [Bibek Panthi](https://github.com/bpanthi977) <sub>&#64;bpanthi977</sub> | **152** | 76 | <sub>Nepal</sub> |
+| 107 | [Binit Acharya](https://github.com/BinitAcharya7) <sub>&#64;BinitAcharya7</sub> | **150** | 22 | <sub>Kathmandu, Nepal</sub> |
+| 108 | [Kshitij](https://github.com/kshitijrajsharma) <sub>&#64;kshitijrajsharma</sub> | **149** | 156 | <sub>Pokhara,Nepal</sub> |
 | 109 | [Nirmal Dahal - #Nittam](https://github.com/TheNittam) <sub>&#64;TheNittam</sub> | **147** | 7 | <sub>Kathmandu, Nepal</sub> |
 | 110 | [Adarsha Acharya](https://github.com/adarshaacharya) <sub>&#64;adarshaacharya</sub> | **145** | 70 | <sub>Kathmandu, Nepal</sub> |
 | 111 | [Pratish Shrestha](https://github.com/pratishshr) <sub>&#64;pratishshr</sub> | **144** | 59 | <sub>Kathmandu, Nepal</sub> |
@@ -1676,7 +1676,7 @@
 | Itahari | 8 | ▏ | #19 <a href="https://github.com/maheshbasnet089">&#64;maheshbasnet089</a> |
 | Biratnagar | 7 | ▏ | #126 <a href="https://github.com/mi5t4n">&#64;mi5t4n</a> |
 | Bharatpur | 6 | ▏ | #94 <a href="https://github.com/chdepz-dev">&#64;chdepz-dev</a> |
-| Chitwan | 5 | ▏ | #108 <a href="https://github.com/prashantsubedii">&#64;prashantsubedii</a> |
+| Chitwan | 5 | ▏ | #102 <a href="https://github.com/prashantsubedii">&#64;prashantsubedii</a> |
 | Dharan | 5 | ▏ | #269 <a href="https://github.com/achyutkneupane">&#64;achyutkneupane</a> |
 | Banepa | 4 | ▏ | #362 <a href="https://github.com/divyaswormakai">&#64;divyaswormakai</a> |
 | Birgunj | 3 | ▏ | #17 <a href="https://github.com/ritesh-chauhan0x1">&#64;ritesh-chauhan0x1</a> |

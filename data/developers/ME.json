@@ -26,7 +26,7 @@
   {"rank":17,"id":"MDQ6VXNlcjEzMjA1MTQ2","login":"StevanCakic","name":"Stevan Čakić","url":"https://github.com/StevanCakic","avatarUrl":"https://avatars.githubusercontent.com/u/13205146?s=80&v=4","followers":102,"publicRepos":40,"location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":18,"id":"MDQ6VXNlcjc5MDQ3MTgy","login":"perisicnikola37","name":"Nikola Perisic","url":"https://github.com/perisicnikola37","avatarUrl":"https://avatars.githubusercontent.com/u/79047182?s=80&v=4","followers":99,"publicRepos":12,"location":"Podgorica, Montenegro","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":19,"id":"MDQ6VXNlcjk1Mjcy","login":"vovkasm","name":"Vladimir Timofeev","url":"https://github.com/vovkasm","avatarUrl":"https://avatars.githubusercontent.com/u/95272?s=80&v=4","followers":98,"publicRepos":206,"location":"Budva, Montenegro","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
-  {"rank":20,"id":"MDQ6VXNlcjUxMzk0MA==","login":"vladignatyev","name":"Vladimir Ignatev","url":"https://github.com/vladignatyev","avatarUrl":"https://avatars.githubusercontent.com/u/513940?s=80&v=4","followers":89,"publicRepos":117,"location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":20,"id":"MDQ6VXNlcjUxMzk0MA==","login":"vladignatyev","name":"Vladimir Ignatev","url":"https://github.com/vladignatyev","avatarUrl":"https://avatars.githubusercontent.com/u/513940?s=80&v=4","followers":89,"publicRepos":117,"location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":21,"id":"MDQ6VXNlcjMzMjE5ODc=","login":"mikha-dev","name":"Mikhail at Dev4traders","url":"https://github.com/mikha-dev","avatarUrl":"https://avatars.githubusercontent.com/u/3321987?s=80&v=4","followers":88,"publicRepos":151,"location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":22,"id":"MDQ6VXNlcjE2MjU5NzQy","login":"marcoroganovic","name":"Marko Roganovic","url":"https://github.com/marcoroganovic","avatarUrl":"https://avatars.githubusercontent.com/u/16259742?s=80&v=4","followers":85,"publicRepos":52,"location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":23,"id":"MDQ6VXNlcjYyOTMxNzQ=","login":"stevyhacker","name":"Stevan Bogosavljević","url":"https://github.com/stevyhacker","avatarUrl":"https://avatars.githubusercontent.com/u/6293174?s=80&v=4","followers":83,"publicRepos":135,"location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB9qsjQ","login":"roulant","name":"roulant","url":"https://github.com/roulant","avatarUrl":"https://avatars.githubusercontent.com/u/131771533?s=80&v=4","followers":0,"publicRepos":6,"location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":1000,"id":"U_kgDOCoJ37g","login":"Skulfre","name":"Aleksandar Stanisic","url":"https://github.com/Skulfre","avatarUrl":"https://avatars.githubusercontent.com/u/176322542?s=80&v=4","followers":0,"publicRepos":6,"location":"Tivat","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "c675b844d1622a2a",
-"updatedAt": "2026-12-22T01:18:23.027Z",
+"contentHash": "567abc0ce43ef941",
+"updatedAt": "2026-12-22T01:57:50.560Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T01:18:23.027Z"
+"generatedAt": "2026-12-22T01:57:50.560Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 725</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 733</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -795,7 +795,7 @@
 | 161 | [Ye Lwin Oo](https://github.com/YeLwinOo-Steve) <sub>&#64;YeLwinOo-Steve</sub> | **157** | 68 | <sub>Thailand</sub> |
 | 162 | [Prawee Wongsa](https://github.com/prawee) <sub>&#64;prawee</sub> | **155** | 439 | <sub>LakSi , Bangkok , Thailand</sub> |
 | 163 | [Piyush Chauhan](https://github.com/piyushchauhan2011) <sub>&#64;piyushchauhan2011</sub> | **155** | 361 | <sub>Bangkok, Thailand</sub> |
-| 164 | [Vee Satayamas](https://github.com/veer66) <sub>&#64;veer66</sub> | **155** | 318 | <sub>Thailand</sub> |
+| 164 | [Vee Satayamas](https://github.com/veer66) <sub>&#64;veer66</sub> | **154** | 318 | <sub>Thailand</sub> |
 | 165 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **154** | 245 | <sub>Bangkok, Thailand</sub> |
 | 166 | [Di Warachet S.](https://github.com/zdk) <sub>&#64;zdk</sub> | **154** | 88 | <sub>Thailand</sub> |
 | 167 | [Nathachai Thongniran](https://github.com/jojoee) <sub>&#64;jojoee</sub> | **153** | 98 | <sub>Bangkok Thailand</sub> |
@@ -807,21 +807,21 @@
 | 173 | [Richard Guay](https://github.com/raguay) <sub>&#64;raguay</sub> | **149** | 57 | <sub>Tak, Thailand</sub> |
 | 174 | [Unnawut Leepaisalsuwanna](https://github.com/unnawut) <sub>&#64;unnawut</sub> | **149** | 46 | <sub>Bangkok, Thailand</sub> |
 | 175 | [Ches Martin](https://github.com/ches) <sub>&#64;ches</sub> | **148** | 101 | <sub>Bangkok, Thailand</sub> |
-| 176 | [Sudo](https://github.com/sudoingX) <sub>&#64;sudoingX</sub> | **148** | 15 | <sub>Bangkok</sub> |
-| 177 | [Jorin](https://github.com/jorinvo) <sub>&#64;jorinvo</sub> | **147** | 45 | <sub>Bangkok, Thailand</sub> |
-| 178 | [Antoine Fourmy](https://github.com/afourmy) <sub>&#64;afourmy</sub> | **147** | 27 | <sub>Bangkok, Thailand</sub> |
-| 179 | [moggieuk](https://github.com/moggieuk) <sub>&#64;moggieuk</sub> | **147** | 17 | <sub>Thailand</sub> |
-| 180 | [Kotchaphan Muangsan](https://github.com/WeRockStar) <sub>&#64;WeRockStar</sub> | **145** | 399 | <sub>Bangkok, Thailand</sub> |
-| 181 | [Monthira Chayabanjonglerd](https://github.com/mikkipastel) <sub>&#64;mikkipastel</sub> | **145** | 119 | <sub>Bangkok, Thailand</sub> |
-| 182 | [Anuchit Chalothorn](https://github.com/anoochit) <sub>&#64;anoochit</sub> | **144** | 626 | <sub>Nakhon Ratchasima, Thailand</sub> |
-| 183 | [KhunWebDevelop](https://github.com/KhunKyawTunwin) <sub>&#64;KhunKyawTunwin</sub> | **144** | 57 | <sub>Thailand</sub> |
-| 184 | [HRNPH](https://github.com/HRNPH) <sub>&#64;HRNPH</sub> | **143** | 161 | <sub>bangkok, Thailand</sub> |
-| 185 | [Erez Mazor](https://github.com/ezbz) <sub>&#64;ezbz</sub> | **143** | 51 | <sub>Thailand</sub> |
-| 186 | [1tpp](https://github.com/1tpp) <sub>&#64;1tpp</sub> | **143** | 0 | <sub>Bangkok, Thailand</sub> |
-| 187 | [Warodom Werapun](https://github.com/wwarodom) <sub>&#64;wwarodom</sub> | **142** | 160 | <sub>Phuket, Thailand</sub> |
-| 188 | [Praparn Lungpoonlap](https://github.com/praparn) <sub>&#64;praparn</sub> | **141** | 89 | <sub>Bangkok Thailand</sub> |
-| 189 | [Norapat Buppodom](https://github.com/new5558) <sub>&#64;new5558</sub> | **141** | 71 | <sub>Bangkok, Thailand</sub> |
-| 190 | [Leo Derek](https://github.com/TainYanTun) <sub>&#64;TainYanTun</sub> | **140** | 26 | <sub>Thailand / Muak Lek, Saraburi</sub> |
+| 176 | [Leo Derek](https://github.com/TainYanTun) <sub>&#64;TainYanTun</sub> | **148** | 26 | <sub>Thailand / Muak Lek, Saraburi</sub> |
+| 177 | [Sudo](https://github.com/sudoingX) <sub>&#64;sudoingX</sub> | **148** | 15 | <sub>Bangkok</sub> |
+| 178 | [Jorin](https://github.com/jorinvo) <sub>&#64;jorinvo</sub> | **147** | 45 | <sub>Bangkok, Thailand</sub> |
+| 179 | [Antoine Fourmy](https://github.com/afourmy) <sub>&#64;afourmy</sub> | **147** | 27 | <sub>Bangkok, Thailand</sub> |
+| 180 | [moggieuk](https://github.com/moggieuk) <sub>&#64;moggieuk</sub> | **147** | 17 | <sub>Thailand</sub> |
+| 181 | [Kotchaphan Muangsan](https://github.com/WeRockStar) <sub>&#64;WeRockStar</sub> | **145** | 399 | <sub>Bangkok, Thailand</sub> |
+| 182 | [Monthira Chayabanjonglerd](https://github.com/mikkipastel) <sub>&#64;mikkipastel</sub> | **145** | 119 | <sub>Bangkok, Thailand</sub> |
+| 183 | [Anuchit Chalothorn](https://github.com/anoochit) <sub>&#64;anoochit</sub> | **144** | 626 | <sub>Nakhon Ratchasima, Thailand</sub> |
+| 184 | [KhunWebDevelop](https://github.com/KhunKyawTunwin) <sub>&#64;KhunKyawTunwin</sub> | **144** | 57 | <sub>Thailand</sub> |
+| 185 | [HRNPH](https://github.com/HRNPH) <sub>&#64;HRNPH</sub> | **143** | 161 | <sub>bangkok, Thailand</sub> |
+| 186 | [Erez Mazor](https://github.com/ezbz) <sub>&#64;ezbz</sub> | **143** | 51 | <sub>Thailand</sub> |
+| 187 | [1tpp](https://github.com/1tpp) <sub>&#64;1tpp</sub> | **143** | 0 | <sub>Bangkok, Thailand</sub> |
+| 188 | [Warodom Werapun](https://github.com/wwarodom) <sub>&#64;wwarodom</sub> | **142** | 160 | <sub>Phuket, Thailand</sub> |
+| 189 | [Praparn Lungpoonlap](https://github.com/praparn) <sub>&#64;praparn</sub> | **141** | 89 | <sub>Bangkok Thailand</sub> |
+| 190 | [Norapat Buppodom](https://github.com/new5558) <sub>&#64;new5558</sub> | **141** | 71 | <sub>Bangkok, Thailand</sub> |
 | 191 | [Borworntat Dendumrongkul](https://github.com/MasterIceZ) <sub>&#64;MasterIceZ</sub> | **139** | 117 | <sub>Rayong, Thailand</sub> |
 | 192 | [LongCat](https://github.com/pich4ya) <sub>&#64;pich4ya</sub> | **139** | 51 | <sub>Bangkok, Thailand</sub> |
 | 193 | [Theeraphol Wattanavekin](https://github.com/parnurzeal) <sub>&#64;parnurzeal</sub> | **137** | 126 | <sub>Bangkok</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,249 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 2,269 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

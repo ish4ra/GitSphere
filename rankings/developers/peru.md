@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 657</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 664</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -620,23 +620,23 @@
 <tr>
 <td align="right">86</td>
 <td><a href="https://github.com/jansanchez"><img src="https://avatars.githubusercontent.com/u/2623671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jansanchez"><b>Jan Sanchez</b></a><br><sub>&#64;jansanchez</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>153</b></td>
 <td align="right">142</td>
 <td><sub>Lima, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/jhonsferg"><img src="https://avatars.githubusercontent.com/u/148557075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonsferg"><b>Jhon Samuel</b></a><br><sub>&#64;jhonsferg</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">31</td>
-<td><sub>Perú</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/jesus-canales"><img src="https://avatars.githubusercontent.com/u/177686251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesus-canales"><b>Jesús Canales</b></a><br><sub>&#64;jesus-canales</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">9</td>
 <td><sub>Lima, Perú</sub></td>
+</tr>
+<tr>
+<td align="right">88</td>
+<td><a href="https://github.com/jhonsferg"><img src="https://avatars.githubusercontent.com/u/148557075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhonsferg"><b>Jhon Samuel</b></a><br><sub>&#64;jhonsferg</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">31</td>
+<td><sub>Perú</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><a href="https://github.com/mario21ic"><img src="https://avatars.githubusercontent.com/u/737948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mario21ic"><b>Mario IC</b></a><br><sub>&#64;mario21ic</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">859</td>
 <td><sub>Lima - Peru</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,057 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,082 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

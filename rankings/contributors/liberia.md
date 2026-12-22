@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟢 894</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 361</sub> |
+| <a href="../liberia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liberia.md">👥<br><sub>Developers</sub><br><sub>🟢 894</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 365</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>361</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>365</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;23k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;08&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LR.json">JSON</a>
 
 </div>
 
@@ -116,7 +116,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 157 followers</sub></td>
+<td><a href="https://github.com/1989shack"><img src="https://avatars.githubusercontent.com/u/20357505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1989shack"><b>Martin M Sheriff</b></a><br><sub>&#64;1989shack · 156 followers</sub></td>
 <td align="right"><b>342</b></td>
 <td align="right">208</td>
 <td align="right">34</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–361
+### Ranks 101–365
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1088,7 +1088,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 251–361</b></summary>
+<summary><b>Ranks 251–365</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1202,7 +1202,11 @@
 | 358 | [pranithaRS](https://github.com/pranithaRS) <sub>&#64;pranithaRS</sub> | **1** | 0 | 0 | 0 | 0 |
 | 359 | [PrimeNova Technology Inc.](https://github.com/PrimeNovaTech) <sub>&#64;PrimeNovaTech</sub> | **1** | 0 | 0 | 0 | 0 |
 | 360 | [Rent Find Liberia](https://github.com/rentfindlib) <sub>&#64;rentfindlib</sub> | **1** | 0 | 0 | 0 | 0 |
-| 361 | [Sam B Sieh II](https://github.com/Samsong3025) <sub>&#64;Samsong3025</sub> | **1** | 0 | 0 | 0 | 0 |
+| 361 | [Robert Tech](https://github.com/robertech360) <sub>&#64;robertech360</sub> | **1** | 0 | 0 | 0 | 0 |
+| 362 | [S3CSYSTEMS LR](https://github.com/s3csystems) <sub>&#64;s3csystems</sub> | **1** | 0 | 0 | 0 | 0 |
+| 363 | [Sam B Sieh II](https://github.com/Samsong3025) <sub>&#64;Samsong3025</sub> | **1** | 0 | 0 | 0 | 0 |
+| 364 | [S. Amos L. Kpoblie Jr.](https://github.com/sayeamosluahkpobliejr-coder) <sub>&#64;sayeamosluahkpobliejr-coder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 365 | [Franklin SB Miaway](https://github.com/sbmiaway) <sub>&#64;sbmiaway</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1264,7 +1268,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 847 of 894 discovered developers (47 awaiting measurement).
+- **Measured:** 856 of 894 discovered developers (38 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

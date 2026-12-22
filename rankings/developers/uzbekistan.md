@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 612</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,45 +535,45 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/fed1k"><img src="https://avatars.githubusercontent.com/u/93676386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fed1k"><b>Firdavs Allamurotov</b></a><br><sub>&#64;fed1k</sub></td>
+<td align="right"><b>152</b></td>
+<td align="right">105</td>
+<td><sub>Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/anfixit"><img src="https://avatars.githubusercontent.com/u/15155982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anfixit"><b>Anfisa Kovganyuk</b></a><br><sub>&#64;anfixit</sub></td>
-<td align="right"><b>155</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">25</td>
 <td><sub>Tashkent</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
+<td><a href="https://github.com/phanthom335"><img src="https://avatars.githubusercontent.com/u/244536535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phanthom335"><b>phanthom</b></a><br><sub>&#64;phanthom335</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">4,201</td>
+<td><sub>Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/ramziddin"><img src="https://avatars.githubusercontent.com/u/11088609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramziddin"><b>Ramziddin Makhmudov</b></a><br><sub>&#64;ramziddin</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">21</td>
 <td><sub>Uzbekistan, Tashkent</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
-<td><a href="https://github.com/phanthom335"><img src="https://avatars.githubusercontent.com/u/244536535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phanthom335"><b>phanthom</b></a><br><sub>&#64;phanthom335</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">4,201</td>
-<td><sub>Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Qoxxoraliyev"><img src="https://avatars.githubusercontent.com/u/209769000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Qoxxoraliyev"><b>Muhammadali</b></a><br><sub>&#64;Qoxxoraliyev</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">16</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/javokhirm"><img src="https://avatars.githubusercontent.com/u/61313887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javokhirm"><b>Javokhir Meliev</b></a><br><sub>&#64;javokhirm</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">3</td>
 <td><sub>Tashkent</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/fed1k"><img src="https://avatars.githubusercontent.com/u/93676386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fed1k"><b>Firdavs Allamurotov</b></a><br><sub>&#64;fed1k</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">104</td>
-<td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,278 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,279 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

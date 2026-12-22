@@ -22,7 +22,7 @@
   {"rank":13,"id":"MDQ6VXNlcjMzMTIzODg0","login":"macneil265","name":"Mac Neil","url":"https://github.com/macneil265","avatarUrl":"https://avatars.githubusercontent.com/u/33123884?s=80&v=4","followers":203,"publicRepos":4,"location":"Lilongwe","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":14,"id":"MDQ6VXNlcjcxNzAwODY3","login":"TgkCapture","name":"tgkcapture","url":"https://github.com/TgkCapture","avatarUrl":"https://avatars.githubusercontent.com/u/71700867?s=80&v=4","followers":198,"publicRepos":42,"location":"Blantyre, Malawi.","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":15,"id":"MDQ6VXNlcjYyNzA0ODAz","login":"PreciousNyasulu","name":"Precious Nyasulu","url":"https://github.com/PreciousNyasulu","avatarUrl":"https://avatars.githubusercontent.com/u/62704803?s=80&v=4","followers":196,"publicRepos":39,"location":"Blantyre, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
-  {"rank":16,"id":"MDQ6VXNlcjY3NzExOTk1","login":"MalcolmorianVII","name":"Belson Malcolm Kutambe","url":"https://github.com/MalcolmorianVII","avatarUrl":"https://avatars.githubusercontent.com/u/67711995?s=80&v=4","followers":149,"publicRepos":32,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":16,"id":"MDQ6VXNlcjY3NzExOTk1","login":"MalcolmorianVII","name":"Belson Malcolm Kutambe","url":"https://github.com/MalcolmorianVII","avatarUrl":"https://avatars.githubusercontent.com/u/67711995?s=80&v=4","followers":156,"publicRepos":32,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":17,"id":"U_kgDOC5eIjA","login":"melodykellys","name":"Kelly","url":"https://github.com/melodykellys","avatarUrl":"https://avatars.githubusercontent.com/u/194480268?s=80&v=4","followers":147,"publicRepos":22,"location":"Lilongwe Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":18,"id":"U_kgDOCuEKfw","login":"sam-zarila","name":"sam zarila","url":"https://github.com/sam-zarila","avatarUrl":"https://avatars.githubusercontent.com/u/182520447?s=80&v=4","followers":143,"publicRepos":23,"location":"Blantyre, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":19,"id":"MDQ6VXNlcjUxOTcwMzEy","login":"RodgerCodes","name":"Rodger Kumwanje","url":"https://github.com/RodgerCodes","avatarUrl":"https://avatars.githubusercontent.com/u/51970312?s=80&v=4","followers":128,"publicRepos":53,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOEHiYjw","login":"OKasowanjete","name":"Oscar P. Kasowanjete","url":"https://github.com/OKasowanjete","avatarUrl":"https://avatars.githubusercontent.com/u/276338831?s=80&v=4","followers":1,"publicRepos":0,"location":"Blantyre, Malawi","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDODHM4cg","login":"penjani-kaluwa","name":"Penjani (Funani) Kaluwa","url":"https://github.com/penjani-kaluwa","avatarUrl":"https://avatars.githubusercontent.com/u/208877682?s=80&v=4","followers":1,"publicRepos":0,"location":"Malawi","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "2fe2080151f4c1f5",
-"updatedAt": "2026-12-22T01:18:23.027Z",
+"contentHash": "f17237b999c35a4c",
+"updatedAt": "2026-12-22T01:57:50.560Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T01:18:23.027Z"
+"generatedAt": "2026-12-22T01:57:50.560Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/LukeVassallo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeVassallo/RL_PCB"><b>LukeVassallo/RL&#95;PCB</b></a><br><sub>RL&#95;PCB is a novel learning-based method for optimising the placement of circuit components on a Printed Circuit Board (…</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">27</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/wlabatey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wlabatey/computer_networking_a_top_down_approach"><b>wlabatey/computer&#95;networking&#95;a&#95;top&#95;down&#95;approach</b></a><br><sub>Assignments and wireshark labs for Computer Networking: A Top Down Approach 7th Edition</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">25</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/LukeVassallo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukeVassallo/RL_PCB"><b>LukeVassallo/RL&#95;PCB</b></a><br><sub>RL&#95;PCB is a novel learning-based method for optimising the placement of circuit components on a Printed Circuit Board (…</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">27</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">93</td>

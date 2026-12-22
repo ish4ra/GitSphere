@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 530</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 534</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -507,30 +507,30 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/wlabatey"><img src="https://avatars.githubusercontent.com/u/12471951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wlabatey"><b>Will Batey</b></a><br><sub>&#64;wlabatey</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">19</td>
-<td><sub>Malta</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/scarlat-pereira"><img src="https://avatars.githubusercontent.com/u/108958216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scarlat-pereira"><b>Scarlat Pereira</b></a><br><sub>&#64;scarlat-pereira</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">12</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/dreasgrech"><img src="https://avatars.githubusercontent.com/u/501697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dreasgrech"><b>Andreas Grech</b></a><br><sub>&#64;dreasgrech</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">65</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/mbar0075"><img src="https://avatars.githubusercontent.com/u/103250564?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbar0075"><b>Matthias Bartolo</b></a><br><sub>&#64;mbar0075</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">39</td>
+<td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/wlabatey"><img src="https://avatars.githubusercontent.com/u/12471951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wlabatey"><b>Will Batey</b></a><br><sub>&#64;wlabatey</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">19</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>

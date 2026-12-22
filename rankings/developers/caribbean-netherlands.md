@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>48</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;216 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>48</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;215 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BQ.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/UncleJ4ck"><img src="https://avatars.githubusercontent.com/u/52085661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UncleJ4ck"><b>Sc4r3Cr0w</b></a><br><sub>&#64;UncleJ4ck</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>150</b></td>
 <td align="right">88</td>
 <td><sub>The Farm</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 746</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 752</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/ken-morel"><img src="https://avatars.githubusercontent.com/u/137279923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken-morel"><b>Engon Ken Morel</b></a><br><sub>&#64;ken-morel</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">41</td>
-<td><sub>Yaounde</sub></td>
+<td><a href="https://github.com/Gilt457"><img src="https://avatars.githubusercontent.com/u/140069948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gilt457"><b>Borel Lepatio</b></a><br><sub>&#64;Gilt457</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">39</td>
+<td><sub>Baffoussam West Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/Gilt457"><img src="https://avatars.githubusercontent.com/u/140069948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gilt457"><b>Borel Lepatio</b></a><br><sub>&#64;Gilt457</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">39</td>
-<td><sub>Baffoussam West Cameroon</sub></td>
+<td><a href="https://github.com/ken-morel"><img src="https://avatars.githubusercontent.com/u/137279923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ken-morel"><b>Engon Ken Morel</b></a><br><sub>&#64;ken-morel</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">41</td>
+<td><sub>Yaounde</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Douala | 131 | ████████ | #22 <a href="https://github.com/yunweneric">&#64;yunweneric</a> |
 | Buea | 82 | █████ | #12 <a href="https://github.com/wisdom2608">&#64;wisdom2608</a> |
-| Yaounde | 80 | ████▉ | #31 <a href="https://github.com/ken-morel">&#64;ken-morel</a> |
+| Yaounde | 80 | ████▉ | #32 <a href="https://github.com/ken-morel">&#64;ken-morel</a> |
 | Yaoundé | 54 | ███▎ | #9 <a href="https://github.com/sangafabrice">&#64;sangafabrice</a> |
 | Cameroun | 46 | ██▊ | #70 <a href="https://github.com/ivan-14-dev">&#64;ivan-14-dev</a> |
 | Bamenda | 32 | ██ | #11 <a href="https://github.com/donaldte">&#64;donaldte</a> |

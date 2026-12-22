@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 764</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -782,14 +782,14 @@
 | 148 | [Fil Sviatoslav 🇺🇦🇮🇱](https://github.com/filsv) <sub>&#64;filsv</sub> | **159** | 28 | <sub>Tel Aviv</sub> |
 | 149 | [Omri Bahumi](https://github.com/omribahumi) <sub>&#64;omribahumi</sub> | **157** | 29 | <sub>Israel</sub> |
 | 150 | [Shaked](https://github.com/shaked6540) <sub>&#64;shaked6540</sub> | **157** | 5 | <sub>Israel</sub> |
-| 151 | [bodaybo](https://github.com/bodaybo) <sub>&#64;bodaybo</sub> | **156** | 5 | <sub>israel</sub> |
-| 152 | [Raz Luvaton](https://github.com/rluvaton) <sub>&#64;rluvaton</sub> | **155** | 269 | <sub>Israel</sub> |
-| 153 | [Oren](https://github.com/orenyomtov) <sub>&#64;orenyomtov</sub> | **155** | 136 | <sub>Tel Aviv, Israel</sub> |
-| 154 | [Itay Shakury](https://github.com/itaysk) <sub>&#64;itaysk</sub> | **154** | 113 | <sub>Israel</sub> |
-| 155 | [Ohad Levy](https://github.com/ohadlevy) <sub>&#64;ohadlevy</sub> | **154** | 111 | <sub>Israel</sub> |
+| 151 | [Raz Luvaton](https://github.com/rluvaton) <sub>&#64;rluvaton</sub> | **155** | 269 | <sub>Israel</sub> |
+| 152 | [Oren](https://github.com/orenyomtov) <sub>&#64;orenyomtov</sub> | **155** | 136 | <sub>Tel Aviv, Israel</sub> |
+| 153 | [Itay Shakury](https://github.com/itaysk) <sub>&#64;itaysk</sub> | **154** | 113 | <sub>Israel</sub> |
+| 154 | [Ohad Levy](https://github.com/ohadlevy) <sub>&#64;ohadlevy</sub> | **154** | 111 | <sub>Israel</sub> |
+| 155 | [bodaybo](https://github.com/bodaybo) <sub>&#64;bodaybo</sub> | **154** | 5 | <sub>israel</sub> |
 | 156 | [Alex Chernysh](https://github.com/chernistry) <sub>&#64;chernistry</sub> | **153** | 30 | <sub>Haifa, Israel</sub> |
-| 157 | [Mika Brill](https://github.com/mikaww1) <sub>&#64;mikaww1</sub> | **153** | 3 | <sub>Israel</sub> |
-| 158 | [Adam Kariv](https://github.com/akariv) <sub>&#64;akariv</sub> | **152** | 162 | <sub>Israel</sub> |
+| 157 | [Adam Kariv](https://github.com/akariv) <sub>&#64;akariv</sub> | **152** | 162 | <sub>Israel</sub> |
+| 158 | [Mika Brill](https://github.com/mikaww1) <sub>&#64;mikaww1</sub> | **152** | 3 | <sub>Israel</sub> |
 | 159 | [Shai Alon](https://github.com/shaialon) <sub>&#64;shaialon</sub> | **151** | 106 | <sub>Israel</sub> |
 | 160 | [Tal](https://github.com/mrT23) <sub>&#64;mrT23</sub> | **151** | 37 | <sub>Tel Aviv</sub> |
 | 161 | [Arnold Robbins](https://github.com/arnoldrobbins) <sub>&#64;arnoldrobbins</sub> | **151** | 35 | <sub>Israel</sub> |

@@ -145,7 +145,7 @@
   {"rank":136,"id":"U_kgDOCnCGYA","login":"justekc24","name":"Juste Kocou","url":"https://github.com/justekc24","avatarUrl":"https://avatars.githubusercontent.com/u/175146592?s=80&v=4","followers":16,"publicRepos":25,"location":"Cotonou, Bénin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-20"},
   {"rank":137,"id":"U_kgDOBpyBgw","login":"ruffinh22","name":null,"url":"https://github.com/ruffinh22","avatarUrl":"https://avatars.githubusercontent.com/u/110920067?s=80&v=4","followers":15,"publicRepos":83,"location":"Cotonou, Benin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-19"},
   {"rank":138,"id":"MDQ6VXNlcjc4MDQ2OTg5","login":"bmsgdev","name":"Bamos","url":"https://github.com/bmsgdev","avatarUrl":"https://avatars.githubusercontent.com/u/78046989?s=80&v=4","followers":15,"publicRepos":74,"location":"Cotonou, Bénin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-19"},
-  {"rank":139,"id":"MDQ6VXNlcjU3MzY2NzM4","login":"nazifbara","name":"Nazif Barassounon","url":"https://github.com/nazifbara","avatarUrl":"https://avatars.githubusercontent.com/u/57366738?s=80&v=4","followers":15,"publicRepos":51,"location":"Benin, Abomey-Calavi","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-21"},
+  {"rank":139,"id":"MDQ6VXNlcjU3MzY2NzM4","login":"nazifbara","name":"Nazif Barassounon","url":"https://github.com/nazifbara","avatarUrl":"https://avatars.githubusercontent.com/u/57366738?s=80&v=4","followers":15,"publicRepos":51,"location":"Benin, Abomey-Calavi","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-22"},
   {"rank":140,"id":"MDQ6VXNlcjU0MjE2MDEz","login":"Goldy98","name":"SAGBO Aimé","url":"https://github.com/Goldy98","avatarUrl":"https://avatars.githubusercontent.com/u/54216013?s=80&v=4","followers":15,"publicRepos":46,"location":"Abomey-calavi, Benin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-21"},
   {"rank":141,"id":"MDQ6VXNlcjU4MTc1NDI2","login":"asiedu-kev","name":"Kévin Yéboah ASIEDU","url":"https://github.com/asiedu-kev","avatarUrl":"https://avatars.githubusercontent.com/u/58175426?s=80&v=4","followers":15,"publicRepos":38,"location":"Cotonou, Bénin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-20"},
   {"rank":142,"id":"MDQ6VXNlcjg1NDkxODI4","login":"sitsofecode","name":"sitsofecode","url":"https://github.com/sitsofecode","avatarUrl":"https://avatars.githubusercontent.com/u/85491828?s=80&v=4","followers":15,"publicRepos":35,"location":"Cotonou , Littoral , Benin","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-19"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDODF-lOQ","login":"Ternage","name":"Tobi Durant","url":"https://github.com/Ternage","avatarUrl":"https://avatars.githubusercontent.com/u/207594809?s=80&v=4","followers":0,"publicRepos":13,"location":"benin","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18"},
   {"rank":1000,"id":"U_kgDOBvsT0A","login":"thierry-Tchonkloe","name":"TCHONKLOE Thierry","url":"https://github.com/thierry-Tchonkloe","avatarUrl":"https://avatars.githubusercontent.com/u/117117904?s=80&v=4","followers":0,"publicRepos":13,"location":"Cotonou, Bénin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "ab1126aa703edbcb",
-"updatedAt": "2026-12-22T01:18:23.027Z",
+"contentHash": "b0e271481f7f88eb",
+"updatedAt": "2026-12-22T01:57:50.560Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-22T01:18:23.027Z"
+"generatedAt": "2026-12-22T01:57:50.560Z"
 }

@@ -10,8 +10,8 @@
   {"rank":1,"id":"MDQ6VXNlcjI1ODQyNjU1","login":"vjanz","name":"Valon Januzaj","url":"https://github.com/vjanz","avatarUrl":"https://avatars.githubusercontent.com/u/25842655?s=80&v=4","followers":8975,"publicRepos":20,"location":"Prishtina, Kosovo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDQ6VXNlcjE0MzExNzQz","login":"kujtimiihoxha","name":"Kujtim Hoxha","url":"https://github.com/kujtimiihoxha","avatarUrl":"https://avatars.githubusercontent.com/u/14311743?s=80&v=4","followers":599,"publicRepos":82,"location":"Prishtina, Kosovo","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":3,"id":"MDQ6VXNlcjE4NTA0Nzk4","login":"Eltion","name":"Eltion","url":"https://github.com/Eltion","avatarUrl":"https://avatars.githubusercontent.com/u/18504798?s=80&v=4","followers":562,"publicRepos":8,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":4,"id":"MDQ6VXNlcjg4NjI5ODI1","login":"arditbe","name":"ardit","url":"https://github.com/arditbe","avatarUrl":"https://avatars.githubusercontent.com/u/88629825?s=80&v=4","followers":155,"publicRepos":87,"location":"Kosovo, Ferizaj","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
-  {"rank":5,"id":"MDQ6VXNlcjM0MzE3NjI4","login":"arddluma","name":"AArdian","url":"https://github.com/arddluma","avatarUrl":"https://avatars.githubusercontent.com/u/34317628?s=80&v=4","followers":151,"publicRepos":68,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":4,"id":"MDQ6VXNlcjg4NjI5ODI1","login":"arditbe","name":"ardit","url":"https://github.com/arditbe","avatarUrl":"https://avatars.githubusercontent.com/u/88629825?s=80&v=4","followers":156,"publicRepos":87,"location":"Kosovo, Ferizaj","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
+  {"rank":5,"id":"MDQ6VXNlcjM0MzE3NjI4","login":"arddluma","name":"AArdian","url":"https://github.com/arddluma","avatarUrl":"https://avatars.githubusercontent.com/u/34317628?s=80&v=4","followers":151,"publicRepos":68,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":6,"id":"MDQ6VXNlcjE0NjE3OTk=","login":"trimkadriu","name":"Trim Kadriu","url":"https://github.com/trimkadriu","avatarUrl":"https://avatars.githubusercontent.com/u/1461799?s=80&v=4","followers":118,"publicRepos":27,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":7,"id":"MDQ6VXNlcjE3MzcxOTM=","login":"alketii","name":"Alket Rexhepi","url":"https://github.com/alketii","avatarUrl":"https://avatars.githubusercontent.com/u/1737193?s=80&v=4","followers":117,"publicRepos":42,"location":"Republika e Kosovës","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":8,"id":"MDQ6VXNlcjEyMTQ1MjY4","login":"edongashi","name":"Edon Gashi","url":"https://github.com/edongashi","avatarUrl":"https://avatars.githubusercontent.com/u/12145268?s=80&v=4","followers":115,"publicRepos":56,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjc1NzQxOTk5","login":"Majlindshalaa","name":"Twistty","url":"https://github.com/Majlindshalaa","avatarUrl":"https://avatars.githubusercontent.com/u/75741999?s=80&v=4","followers":1,"publicRepos":0,"location":"Pristina","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjUzMTkxNTE2","login":"MorinaPremtim","name":"Premtim Morina","url":"https://github.com/MorinaPremtim","avatarUrl":"https://avatars.githubusercontent.com/u/53191516?s=80&v=4","followers":1,"publicRepos":0,"location":"Kosovo","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "f9a2397ad93671e3",
-"updatedAt": "2026-12-21T23:15:17.449Z",
+"contentHash": "67aa4b6e80b8ebf4",
+"updatedAt": "2026-12-22T01:57:50.560Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-21T23:15:17.449Z"
+"generatedAt": "2026-12-22T01:57:50.560Z"
 }

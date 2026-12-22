@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 618</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 624</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,24 +430,24 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/madnessprojectnexus"><img src="https://avatars.githubusercontent.com/u/143212911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madnessprojectnexus"><b>ฺ ⠀the savior ๋</b></a><br><sub>&#64;madnessprojectnexus</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">1</td>
-<td><sub>𓆪 near bakery, w friend(s) or island.</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/thefunboosfer"><img src="https://avatars.githubusercontent.com/u/199317312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thefunboosfer"><b>lunar system , unstable collective</b></a><br><sub>&#64;thefunboosfer</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">0</td>
 <td><sub>mcyt, with friends, party island - dncrowd</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/schmmd"><img src="https://avatars.githubusercontent.com/u/954798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schmmd"><b>Michael Schmitz</b></a><br><sub>&#64;schmmd</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">66</td>
 <td><sub>Whidbey Island, WA</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/madnessprojectnexus"><img src="https://avatars.githubusercontent.com/u/143212911?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madnessprojectnexus"><b>ฺ ⠀the savior ๋</b></a><br><sub>&#64;madnessprojectnexus</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">1</td>
+<td><sub>𓆪 near bakery, w friend(s) or island.</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/farm32df1"><img src="https://avatars.githubusercontent.com/u/230605600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farm32df1"><b>limbanjang</b></a><br><sub>&#64;farm32df1</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">12</td>
+<td><sub>hippie&#39;s island</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/eirikurn"><img src="https://avatars.githubusercontent.com/u/115094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eirikurn"><b>Eiríkur Heiðar Nilsson</b></a><br><sub>&#64;eirikurn</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">75</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/MadMaxMangos"><img src="https://avatars.githubusercontent.com/u/4533993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MadMaxMangos"><b>MadMax</b></a><br><sub>&#64;MadMaxMangos</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">10</td>
 <td><sub>GM Island, Azeroth</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/IoonatheworId"><img src="https://avatars.githubusercontent.com/u/310084973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IoonatheworId"><b>˙˚ ᕱ⑅ᕱ ɞ˚˙</b></a><br><sub>&#64;IoonatheworId</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">2</td>
 <td><sub>pjsk area , enneahumans area , brawl stars area…</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/philcockfield"><img src="https://avatars.githubusercontent.com/u/185555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/philcockfield"><b>Phil Cockfield</b></a><br><sub>&#64;philcockfield</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">145</td>
-<td><sub>island( waiheke( nz ))</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,13 +732,13 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Eddie Welker](https://github.com/edwelker) <sub>&#64;edwelker</sub> | **94** | 73 | <sub>Maryland or Long Island</sub> |
-| 102 | [Haukur Páll Hallvarðsson](https://github.com/hph) <sub>&#64;hph</sub> | **93** | 76 | <sub>Reykjavík, Iceland</sub> |
-| 103 | [Zai Santillan](https://github.com/plskz) <sub>&#64;plskz</sub> | **93** | 34 | <sub>Raccoon Island</sub> |
-| 104 | [(●’∇’)](https://github.com/architectfishh) <sub>&#64;architectfishh</sub> | **93** | 1 | <sub>mostly on mcyt area , my island…</sub> |
-| 105 | [Amele](https://github.com/Amealdeal) <sub>&#64;Amealdeal</sub> | **92** | 1 | <sub>➤perpetually at the SP area or…</sub> |
-| 106 | [Emanuel Borsboom](https://github.com/borsboom) <sub>&#64;borsboom</sub> | **91** | 70 | <sub>SḴŦAḴ, unceded territory of the…</sub> |
-| 107 | [limbanjang](https://github.com/farm32df1) <sub>&#64;farm32df1</sub> | **90** | 12 | <sub>hippie&#39;s island</sub> |
+| 101 | [Phil Cockfield](https://github.com/philcockfield) <sub>&#64;philcockfield</sub> | **96** | 145 | <sub>island( waiheke( nz ))</sub> |
+| 102 | [Eddie Welker](https://github.com/edwelker) <sub>&#64;edwelker</sub> | **94** | 73 | <sub>Maryland or Long Island</sub> |
+| 103 | [Haukur Páll Hallvarðsson](https://github.com/hph) <sub>&#64;hph</sub> | **93** | 76 | <sub>Reykjavík, Iceland</sub> |
+| 104 | [Zai Santillan](https://github.com/plskz) <sub>&#64;plskz</sub> | **93** | 34 | <sub>Raccoon Island</sub> |
+| 105 | [(●’∇’)](https://github.com/architectfishh) <sub>&#64;architectfishh</sub> | **93** | 1 | <sub>mostly on mcyt area , my island…</sub> |
+| 106 | [Amele](https://github.com/Amealdeal) <sub>&#64;Amealdeal</sub> | **92** | 1 | <sub>➤perpetually at the SP area or…</sub> |
+| 107 | [Emanuel Borsboom](https://github.com/borsboom) <sub>&#64;borsboom</sub> | **91** | 70 | <sub>SḴŦAḴ, unceded territory of the…</sub> |
 | 108 | [shiey](https://github.com/sh13y) <sub>&#64;sh13y</sub> | **89** | 157 | <sub>On the byte-sized island</sub> |
 | 109 | [Stefán Jökull Sigurðarson](https://github.com/stebet) <sub>&#64;stebet</sub> | **89** | 76 | <sub>Iceland</sub> |
 | 110 | [Donna](https://github.com/naglalakk) <sub>&#64;naglalakk</sub> | **88** | 44 | <sub>Iceland</sub> |
@@ -1673,7 +1673,7 @@
 | Island | 11 | ▊ | #47 <a href="https://github.com/omg-xtao">&#64;omg-xtao</a> |
 | Dynamic Island | 10 | ▋ | #4 <a href="https://github.com/mecid">&#64;mecid</a> |
 | Akureyri | 9 | ▋ | #290 <a href="https://github.com/Magnussmari">&#64;Magnussmari</a> |
-| Whidbey Island | 7 | ▌ | #61 <a href="https://github.com/schmmd">&#64;schmmd</a> |
+| Whidbey Island | 7 | ▌ | #60 <a href="https://github.com/schmmd">&#64;schmmd</a> |
 | docks | 6 | ▍ | #6 <a href="https://github.com/eggchann">&#64;eggchann</a> |
 | Rhodes Island | 6 | ▍ | #69 <a href="https://github.com/AlvISsReimu">&#64;AlvISsReimu</a> |
 | Turtle Island | 6 | ▍ | #212 <a href="https://github.com/joshseyda">&#64;joshseyda</a> |
