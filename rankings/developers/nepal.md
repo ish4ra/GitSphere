@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 868</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 877</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -739,7 +739,7 @@
 | 105 | [Bibek Panthi](https://github.com/bpanthi977) <sub>&#64;bpanthi977</sub> | **151** | 76 | <sub>Nepal</sub> |
 | 106 | [Kakarot](https://github.com/kinahubofficial) <sub>&#64;kinahubofficial</sub> | **151** | 2 | <sub>Kathmandu,Nepal</sub> |
 | 107 | [Binit Acharya](https://github.com/BinitAcharya7) <sub>&#64;BinitAcharya7</sub> | **150** | 22 | <sub>Kathmandu, Nepal</sub> |
-| 108 | [Kshitij](https://github.com/kshitijrajsharma) <sub>&#64;kshitijrajsharma</sub> | **149** | 156 | <sub>Pokhara,Nepal</sub> |
+| 108 | [Kshitij](https://github.com/kshitijrajsharma) <sub>&#64;kshitijrajsharma</sub> | **148** | 157 | <sub>Pokhara,Nepal</sub> |
 | 109 | [Nirmal Dahal - #Nittam](https://github.com/TheNittam) <sub>&#64;TheNittam</sub> | **147** | 7 | <sub>Kathmandu, Nepal</sub> |
 | 110 | [Adarsha Acharya](https://github.com/adarshaacharya) <sub>&#64;adarshaacharya</sub> | **145** | 70 | <sub>Kathmandu, Nepal</sub> |
 | 111 | [Pratish Shrestha](https://github.com/pratishshr) <sub>&#64;pratishshr</sub> | **144** | 59 | <sub>Kathmandu, Nepal</sub> |
@@ -749,11 +749,11 @@
 | 115 | [Dev Gautam Kumar (Nikhil Anand)](https://github.com/devsdenepal) <sub>&#64;devsdenepal</sub> | **141** | 187 | <sub>Nepal</sub> |
 | 116 | [Pawan Paudel](https://github.com/pawanpaudel93) <sub>&#64;pawanpaudel93</sub> | **140** | 203 | <sub>Nepal</sub> |
 | 117 | [akasky](https://github.com/akasrai) <sub>&#64;akasrai</sub> | **140** | 59 | <sub>Kathmandu, Nepal</sub> |
-| 118 | [Rujal Acharya](https://github.com/RujalAcharya) <sub>&#64;RujalAcharya</sub> | **140** | 53 | <sub>Kathmandu, Nepal</sub> |
-| 119 | [NIranjan Lamichhane](https://github.com/NiranjanNlc) <sub>&#64;NiranjanNlc</sub> | **139** | 120 | <sub>Kathmandu, Nepal</sub> |
-| 120 | [Aayush Shrestha](https://github.com/Aayushstha1) <sub>&#64;Aayushstha1</sub> | **139** | 58 | <sub>Gauradaha - jhapa</sub> |
-| 121 | [Aadarsha Dhakal](https://github.com/aadarshadhakalg) <sub>&#64;aadarshadhakalg</sub> | **138** | 155 | <sub>Bharatpur 5, Nepal</sub> |
-| 122 | [Bipin Thapa](https://github.com/bipin0x01) <sub>&#64;bipin0x01</sub> | **138** | 130 | <sub>Nepal</sub> |
+| 118 | [NIranjan Lamichhane](https://github.com/NiranjanNlc) <sub>&#64;NiranjanNlc</sub> | **139** | 120 | <sub>Kathmandu, Nepal</sub> |
+| 119 | [Aayush Shrestha](https://github.com/Aayushstha1) <sub>&#64;Aayushstha1</sub> | **139** | 58 | <sub>Gauradaha - jhapa</sub> |
+| 120 | [Aadarsha Dhakal](https://github.com/aadarshadhakalg) <sub>&#64;aadarshadhakalg</sub> | **138** | 155 | <sub>Bharatpur 5, Nepal</sub> |
+| 121 | [Bipin Thapa](https://github.com/bipin0x01) <sub>&#64;bipin0x01</sub> | **138** | 130 | <sub>Nepal</sub> |
+| 122 | [Rujal Acharya](https://github.com/RujalAcharya) <sub>&#64;RujalAcharya</sub> | **138** | 53 | <sub>Kathmandu, Nepal</sub> |
 | 123 | [Shankar Acharya](https://github.com/ShankarXD) <sub>&#64;ShankarXD</sub> | **136** | 19 | <sub>Nepal</sub> |
 | 124 | [Roshan Chaudhary](https://github.com/Roshanchau) <sub>&#64;Roshanchau</sub> | **135** | 66 | <sub>Kathmandu/Nepal</sub> |
 | 125 | [kushal](https://github.com/kushalsubedi) <sub>&#64;kushalsubedi</sub> | **134** | 60 | <sub>Pokhara,Nepal</sub> |

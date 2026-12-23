@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 778</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/novakand"><img src="https://avatars.githubusercontent.com/u/45287302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/novakand"><b>Andrey</b></a><br><sub>&#64;novakand</sub></td>
-<td align="right"><b>148</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">172</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/uroboros-st36"><img src="https://avatars.githubusercontent.com/u/230621597?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uroboros-st36"><b>Serjik Akhmetov</b></a><br><sub>&#64;uroboros-st36</sub></td>
-<td align="right"><b>146</b></td>
+<td align="right"><b>147</b></td>
 <td align="right">25</td>
 <td><sub>Poperechnoye, Kazakhstan</sub></td>
 </tr>
@@ -1089,7 +1089,7 @@
 | 447 | [Ray Mayemir](https://github.com/raymayemir) <sub>&#64;raymayemir</sub> | **21** | 34 | <sub>Almaty, Kazakhstan</sub> |
 | 448 | [Danil](https://github.com/MrDoni98) <sub>&#64;MrDoni98</sub> | **21** | 33 | <sub>Kazakhstan</sub> |
 | 449 | [Rymbek Nazerke](https://github.com/nazek52) <sub>&#64;nazek52</sub> | **21** | 32 | <sub>Astana, Kazakhstan</sub> |
-| 450 | [nurislam](https://github.com/nurislamaibekuly) <sub>&#64;nurislamaibekuly</sub> | **21** | 31 | <sub>Kazakhstan, Kyzylorda</sub> |
+| 450 | [purrfect](https://github.com/nurislamaibekuly) <sub>&#64;nurislamaibekuly</sub> | **21** | 31 | <sub>Kazakhstan, Kyzylorda</sub> |
 | 451 | [Daniil Kalts](https://github.com/DaniilKalts) <sub>&#64;DaniilKalts</sub> | **21** | 30 | <sub>Almaty, Kazakhstan</sub> |
 | 452 | [Tolegen Izbassar](https://github.com/t-izbassar) <sub>&#64;t-izbassar</sub> | **21** | 30 | <sub>Astana, Kazakhstan</sub> |
 | 453 | [Symbat](https://github.com/sbashkeyeva) <sub>&#64;sbashkeyeva</sub> | **21** | 28 | <sub>Almaty, Kazakhstan</sub> |

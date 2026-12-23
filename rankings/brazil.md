@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/brazil.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 804</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/brazil.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -620,49 +620,49 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/imbrn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbrn/v8n"><b>imbrn/v8n</b></a><br><sub>☑️ JavaScript fluent validation library</sub></td>
-<td align="right"><b>4,139</b></td>
+<td align="right"><b>4,137</b></td>
 <td align="right">103</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/strelov1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/strelov1/freehire"><b>strelov1/freehire</b></a><br><sub>Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browse…</sub></td>
-<td align="right"><b>4,085</b></td>
-<td align="right">437</td>
+<td align="right"><b>4,097</b></td>
+<td align="right">438</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/DamascenoRafael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DamascenoRafael/reminders-menubar"><b>DamascenoRafael/reminders-menubar</b></a><br><sub>Simple macOS menu bar application to view and interact with reminders. Developed with SwiftUI and using Apple Reminders…</sub></td>
-<td align="right"><b>4,044</b></td>
+<td align="right"><b>4,043</b></td>
 <td align="right">180</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/JoasASantos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoasASantos/OSCE3-Complete-Guide"><b>JoasASantos/OSCE3-Complete-Guide</b></a><br><sub>OSWE, OSEP, OSED, OSEE</sub></td>
-<td align="right"><b>4,016</b></td>
-<td align="right">802</td>
+<td align="right"><b>4,017</b></td>
+<td align="right">803</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/ran-j.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ran-j/PS2Recomp"><b>ran-j/PS2Recomp</b></a><br><sub>Playstation 2 Static Recompiler &amp; Runtime Tool to make native PC ports</sub></td>
-<td align="right"><b>3,998</b></td>
-<td align="right">296</td>
+<td align="right"><b>4,001</b></td>
+<td align="right">298</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/daltonmenezes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daltonmenezes/aura-theme"><b>daltonmenezes/aura-theme</b></a><br><sub>✨ A beautiful dark theme for your favorite apps.</sub></td>
-<td align="right"><b>3,832</b></td>
-<td align="right">183</td>
+<td align="right"><b>3,831</b></td>
+<td align="right">182</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/leandromoreira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leandromoreira/cdn-up-and-running"><b>leandromoreira/cdn-up-and-running</b></a><br><sub>CDN Up and Running - Building a CDN from Scratch to Learn about CDN, Nginx, Lua, Prometheus, Grafana, Load balancing, a…</sub></td>
-<td align="right"><b>3,724</b></td>
+<td align="right"><b>3,723</b></td>
 <td align="right">240</td>
 <td>Lua</td>
 </tr>
@@ -670,42 +670,42 @@
 <td align="right">93</td>
 <td><img src="https://github.com/nullptrlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nullptrlabs/pgmodeler"><b>nullptrlabs/pgmodeler</b></a><br><sub>Open-source data modeling tool designed for PostgreSQL. No more typing DDL commands. Let pgModeler do the work for you!</sub></td>
 <td align="right"><b>3,675</b></td>
-<td align="right">437</td>
+<td align="right">436</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/filipecalegario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filipecalegario/awesome-generative-ai"><b>filipecalegario/awesome-generative-ai</b></a><br><sub>A curated list of Generative AI tools, works, models, and references</sub></td>
-<td align="right"><b>3,590</b></td>
-<td align="right">1,066</td>
+<td align="right"><b>3,594</b></td>
+<td align="right">1,074</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/wppconnect-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wppconnect-team/wppconnect"><b>wppconnect-team/wppconnect</b></a><br><sub>WhatsApp Web automation library for Node.js and TypeScript. Manage sessions, send and receive messages, handle media an…</sub></td>
-<td align="right"><b>3,564</b></td>
+<td align="right"><b>3,566</b></td>
 <td align="right">602</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/michelpereira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelpereira/awesome-open-source-games"><b>michelpereira/awesome-open-source-games</b></a><br><sub>Collection of Games that have the source code available on GitHub</sub></td>
-<td align="right"><b>3,503</b></td>
+<td align="right"><b>3,507</b></td>
 <td align="right">338</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/bdlukaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bdlukaa/fluent_ui"><b>bdlukaa/fluent&#95;ui</b></a><br><sub>Microsoft&#39;s WinUI3 in Flutter.</sub></td>
-<td align="right"><b>3,492</b></td>
-<td align="right">515</td>
+<td align="right"><b>3,494</b></td>
+<td align="right">516</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/dogo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dogo/SCLAlertView"><b>dogo/SCLAlertView</b></a><br><sub>Beautiful animated Alert View. Written in Objective-C</sub></td>
-<td align="right"><b>3,483</b></td>
-<td align="right">517</td>
+<td align="right"><b>3,482</b></td>
+<td align="right">516</td>
 <td>Objective-C</td>
 </tr>
 <tr>

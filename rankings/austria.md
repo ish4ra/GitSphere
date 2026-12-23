@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/lektor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lektor/lektor"><b>lektor/lektor</b></a><br><sub>The lektor static file content management system</sub></td>
-<td align="right"><b>3,956</b></td>
-<td align="right">328</td>
+<td align="right"><b>3,957</b></td>
+<td align="right">329</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/pimcore.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pimcore/pimcore"><b>pimcore/pimcore</b></a><br><sub>Core Framework for the Open Core Data &amp; Experience Management Platform (PIM, MDM, CDP, DAM, DXP/CMS &amp; Digital Commerce)</sub></td>
 <td align="right"><b>3,900</b></td>
-<td align="right">1,509</td>
+<td align="right">1,508</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -382,37 +382,37 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/MauriceNino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MauriceNino/dashdot"><b>MauriceNino/dashdot</b></a><br><sub>A simple, modern server dashboard, primarily used by smaller private servers</sub></td>
-<td align="right"><b>3,758</b></td>
+<td align="right"><b>3,759</b></td>
 <td align="right">155</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/pwmt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwmt/zathura"><b>pwmt/zathura</b></a><br><sub>Document viewer</sub></td>
-<td align="right"><b>3,447</b></td>
-<td align="right">251</td>
-<td>C</td>
+<td><img src="https://github.com/Goblinmine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goblinmine/homelab-diagram"><b>Goblinmine/homelab-diagram</b></a><br><sub>Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let a…</sub></td>
+<td align="right"><b>3,589</b></td>
+<td align="right">289</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><img src="https://github.com/tpoechtrager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tpoechtrager/osxcross"><b>tpoechtrager/osxcross</b></a><br><sub>MacOS Cross-Toolchain for Linux and &#42;BSD</sub></td>
-<td align="right"><b>3,446</b></td>
-<td align="right">372</td>
+<td><img src="https://github.com/nomacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nomacs/nomacs"><b>nomacs/nomacs</b></a><br><sub>nomacs is a free image viewer for windows, linux, and mac systems.</sub></td>
+<td align="right"><b>3,451</b></td>
+<td align="right">226</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/nomacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nomacs/nomacs"><b>nomacs/nomacs</b></a><br><sub>nomacs is a free image viewer for windows, linux, and mac systems.</sub></td>
-<td align="right"><b>3,444</b></td>
-<td align="right">223</td>
-<td>C++</td>
+<td><img src="https://github.com/pwmt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pwmt/zathura"><b>pwmt/zathura</b></a><br><sub>Document viewer</sub></td>
+<td align="right"><b>3,448</b></td>
+<td align="right">251</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/Goblinmine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goblinmine/homelab-diagram"><b>Goblinmine/homelab-diagram</b></a><br><sub>Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let a…</sub></td>
-<td align="right"><b>3,429</b></td>
-<td align="right">282</td>
-<td>C#</td>
+<td><img src="https://github.com/tpoechtrager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tpoechtrager/osxcross"><b>tpoechtrager/osxcross</b></a><br><sub>MacOS Cross-Toolchain for Linux and &#42;BSD</sub></td>
+<td align="right"><b>3,447</b></td>
+<td align="right">372</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/mitsuhiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitsuhiko/agent-stuff"><b>mitsuhiko/agent-stuff</b></a><br><sub>These are commands I use with agents, mostly Claude</sub></td>
-<td align="right"><b>3,266</b></td>
+<td align="right"><b>3,268</b></td>
 <td align="right">239</td>
 <td>TypeScript</td>
 </tr>
@@ -438,14 +438,14 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/imsnif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imsnif/diskonaut"><b>imsnif/diskonaut</b></a><br><sub>Terminal disk space navigator 🔭</sub></td>
-<td align="right"><b>3,172</b></td>
+<td align="right"><b>3,170</b></td>
 <td align="right">102</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/nefarius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nefarius/ScpToolkit"><b>nefarius/ScpToolkit</b></a> <sub>archived</sub><br><sub>Windows Driver and XInput Wrapper for Sony DualShock 3/4 Controllers</sub></td>
-<td align="right"><b>3,166</b></td>
+<td align="right"><b>3,164</b></td>
 <td align="right">527</td>
 <td>C#</td>
 </tr>
@@ -453,14 +453,14 @@
 <td align="right">62</td>
 <td><img src="https://github.com/thp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thp/urlwatch"><b>thp/urlwatch</b></a><br><sub>Watch (parts of) webpages and get notified when something changes via e-mail, on your phone or via other means. Highly…</sub></td>
 <td align="right"><b>3,152</b></td>
-<td align="right">356</td>
+<td align="right">357</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/sebhildebrandt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebhildebrandt/systeminformation"><b>sebhildebrandt/systeminformation</b></a><br><sub>System Information Library for Node.JS</sub></td>
 <td align="right"><b>3,150</b></td>
-<td align="right">351</td>
+<td align="right">352</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -473,120 +473,120 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/bitfireAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitfireAT/davx5-ose"><b>bitfireAT/davx5-ose</b></a><br><sub>DAVx⁵ is an open-source CalDAV/CardDAV suite and sync app for Android. You can also access your online files (WebDAV) w…</sub></td>
-<td align="right"><b>3,118</b></td>
+<td align="right"><b>3,123</b></td>
 <td align="right">157</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/mitsuhiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitsuhiko/insta"><b>mitsuhiko/insta</b></a><br><sub>A snapshot testing library for rust</sub></td>
-<td align="right"><b>3,006</b></td>
-<td align="right">191</td>
-<td>Rust</td>
+<td><img src="https://github.com/Dpro-at.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dpro-at/Girru"><b>Dpro-at/Girru</b></a><br><sub>Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.</sub></td>
+<td align="right"><b>3,045</b></td>
+<td align="right">138</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/mitsuhiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitsuhiko/insta"><b>mitsuhiko/insta</b></a><br><sub>A snapshot testing library for rust</sub></td>
+<td align="right"><b>3,005</b></td>
+<td align="right">192</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/splitbee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/splitbee/react-notion"><b>splitbee/react-notion</b></a><br><sub>A fast React renderer for Notion pages</sub></td>
 <td align="right"><b>2,994</b></td>
 <td align="right">161</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/bbernhard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bbernhard/signal-cli-rest-api"><b>bbernhard/signal-cli-rest-api</b></a><br><sub>Dockerized Signal Messenger REST API</sub></td>
-<td align="right"><b>2,963</b></td>
+<td align="right"><b>2,964</b></td>
 <td align="right">321</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
+<td><img src="https://github.com/open-saas-directory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-saas-directory/awesome-native-macosx-apps"><b>open-saas-directory/awesome-native-macosx-apps</b></a><br><sub>Discover the best mac apps</sub></td>
+<td align="right"><b>2,906</b></td>
+<td align="right">363</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/danielbugl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danielbugl/redux-undo"><b>danielbugl/redux-undo</b></a> <sub>archived</sub><br><sub>:recycle: higher order reducer to add undo/redo functionality to redux state containers</sub></td>
 <td align="right"><b>2,892</b></td>
 <td align="right">183</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">72</td>
 <td><img src="https://github.com/cocur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cocur/slugify"><b>cocur/slugify</b></a><br><sub>Converts a string to a slug. Includes integrations for Symfony, Silex, Laravel, Zend Framework 2, Twig, Nette and Latte.</sub></td>
 <td align="right"><b>2,891</b></td>
 <td align="right">248</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">71</td>
-<td><img src="https://github.com/open-saas-directory.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-saas-directory/awesome-native-macosx-apps"><b>open-saas-directory/awesome-native-macosx-apps</b></a><br><sub>Discover the best mac apps</sub></td>
-<td align="right"><b>2,888</b></td>
-<td align="right">356</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/LukasLechnerDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LukasLechnerDev/Kotlin-Coroutines-and-Flow-UseCases-on-Android"><b>LukasLechnerDev/Kotlin-Coroutines-and-Flow-UseCases-on-Android</b></a><br><sub>🎓 Learning Kotlin Coroutines and Flows for Android by example. 🚀 Sample implementations for real-world Android use ca…</sub></td>
 <td align="right"><b>2,884</b></td>
 <td align="right">480</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/mitsuhiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mitsuhiko/minijinja"><b>mitsuhiko/minijinja</b></a><br><sub>MiniJinja is a powerful but minimal dependency template engine for Rust compatible with Jinja/Jinja2</sub></td>
-<td align="right"><b>2,864</b></td>
-<td align="right">225</td>
+<td align="right"><b>2,867</b></td>
+<td align="right">229</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/bezhanSalleh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bezhanSalleh/filament-shield"><b>bezhanSalleh/filament-shield</b></a><br><sub>The easiest and most intuitive way to add access management to your Filament Panel; Resources, Pages &amp; Widgets through…</sub></td>
 <td align="right"><b>2,837</b></td>
 <td align="right">302</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/patrickfav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/patrickfav/uber-apk-signer"><b>patrickfav/uber-apk-signer</b></a><br><sub>A cli tool that helps signing and zip aligning single or multiple Android application packages (APKs) with either debug…</sub></td>
-<td align="right"><b>2,833</b></td>
-<td align="right">270</td>
+<td align="right"><b>2,835</b></td>
+<td align="right">271</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/authpass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/authpass/authpass"><b>authpass/authpass</b></a><br><sub>AuthPass - Password Manager based on Flutter for all platforms. Keepass 2.x (KDBX 3 and KDBX 4) compatible.</sub></td>
-<td align="right"><b>2,819</b></td>
+<td align="right"><b>2,818</b></td>
 <td align="right">298</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/tkem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkem/cachetools"><b>tkem/cachetools</b></a><br><sub>Extensible memoizing collections and decorators</sub></td>
 <td align="right"><b>2,801</b></td>
 <td align="right">264</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/mfussenegger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mfussenegger/nvim-lint"><b>mfussenegger/nvim-lint</b></a><br><sub>Mirror of: https://codeberg.org/mfussenegger/nvim-lint An asynchronous linter plugin for Neovim complementary to the bu…</sub></td>
 <td align="right"><b>2,796</b></td>
-<td align="right">309</td>
+<td align="right">310</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/Dpro-at.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dpro-at/Girru"><b>Dpro-at/Girru</b></a><br><sub>Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.</sub></td>
-<td align="right"><b>2,784</b></td>
-<td align="right">131</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/weichsel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/weichsel/ZIPFoundation"><b>weichsel/ZIPFoundation</b></a><br><sub>Effortless ZIP Handling in Swift</sub></td>
-<td align="right"><b>2,768</b></td>
-<td align="right">425</td>
+<td align="right"><b>2,769</b></td>
+<td align="right">427</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/Syslifters.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Syslifters/sysreptor"><b>Syslifters/sysreptor</b></a><br><sub>A customizable and powerful penetration testing reporting platform for offensive security professionals. Simplify, cust…</sub></td>
-<td align="right"><b>2,673</b></td>
-<td align="right">305</td>
+<td align="right"><b>2,675</b></td>
+<td align="right">306</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -600,27 +600,27 @@
 <td align="right">83</td>
 <td><img src="https://github.com/altmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/altmann/FluentResults"><b>altmann/FluentResults</b></a><br><sub>A generalised Result object implementation for .NET/C#</sub></td>
 <td align="right"><b>2,647</b></td>
-<td align="right">134</td>
+<td align="right">133</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/atong01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atong01/conditional-flow-matching"><b>atong01/conditional-flow-matching</b></a><br><sub>TorchCFM: a Conditional Flow Matching library</sub></td>
-<td align="right"><b>2,626</b></td>
+<td align="right"><b>2,627</b></td>
 <td align="right">229</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/earendil-works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/earendil-works/absurd"><b>earendil-works/absurd</b></a><br><sub>An experiment in durability</sub></td>
-<td align="right"><b>2,616</b></td>
+<td align="right"><b>2,620</b></td>
 <td align="right">129</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/earendil-works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/earendil-works/gondolin"><b>earendil-works/gondolin</b></a><br><sub>Experimental Linux microvm setup with a TypeScript Control Plane as Agent Sandbox</sub></td>
-<td align="right"><b>2,573</b></td>
+<td align="right"><b>2,591</b></td>
 <td align="right">169</td>
 <td>Rust</td>
 </tr>
@@ -634,8 +634,8 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/nikgraf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nikgraf/awesome-draft-js"><b>nikgraf/awesome-draft-js</b></a><br><sub>Awesome list of Draft.js resources</sub></td>
-<td align="right"><b>2,522</b></td>
-<td align="right">133</td>
+<td align="right"><b>2,523</b></td>
+<td align="right">134</td>
 <td>—</td>
 </tr>
 <tr>
@@ -751,7 +751,7 @@
 | Objective-C | 1 | ▌ | 4.8k | #35 <a href="https://github.com/KrauseFx/TSMessages">KrauseFx/TSMessages</a> |
 | HTML | 1 | ▌ | 4.0k | #46 <a href="https://github.com/sehmaschine/django-grappelli">sehmaschine/django-grappelli</a> |
 | ActionScript | 1 | ▌ | 3.1k | #64 <a href="https://github.com/Gamua/Starling-Framework">Gamua/Starling-Framework</a> |
-| Dart | 1 | ▌ | 2.8k | #76 <a href="https://github.com/authpass/authpass">authpass/authpass</a> |
+| Dart | 1 | ▌ | 2.8k | #77 <a href="https://github.com/authpass/authpass">authpass/authpass</a> |
 | Jupyter Notebook | 1 | ▌ | 2.5k | #87 <a href="https://github.com/cksystemsteaching/selfie">cksystemsteaching/selfie</a> |
 
 </details>

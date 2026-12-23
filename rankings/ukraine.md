@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 789</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,14 +291,14 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/hxehex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hxehex/russia-mobile-internet-whitelist"><b>hxehex/russia-mobile-internet-whitelist</b></a><br><sub>a list of domains and ips that stay live in russia when the mobile internet gets restricted</sub></td>
-<td align="right"><b>3,851</b></td>
-<td align="right">108</td>
+<td align="right"><b>3,854</b></td>
+<td align="right">107</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/AChep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AChep/keyguard-app"><b>AChep/keyguard-app</b></a><br><sub>Autofill passwords, sign in with passkeys, authenticate over SSH, and sign Git commits. Works with Bitwarden and KeePas…</sub></td>
-<td align="right"><b>3,815</b></td>
+<td align="right"><b>3,818</b></td>
 <td align="right">136</td>
 <td>Kotlin</td>
 </tr>
@@ -312,15 +312,15 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/denji.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denji/awesome-http-benchmark"><b>denji/awesome-http-benchmark</b></a><br><sub>HTTP(S) benchmark tools, testing/debugging, &amp; restAPI (RESTful)</sub></td>
-<td align="right"><b>3,794</b></td>
+<td align="right"><b>3,795</b></td>
 <td align="right">266</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/YoutubeExplode"><b>Tyrrrz/YoutubeExplode</b></a><br><sub>Abstraction layer over YouTube&#39;s internal API</sub></td>
-<td align="right"><b>3,774</b></td>
-<td align="right">605</td>
+<td align="right"><b>3,775</b></td>
+<td align="right">604</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/RevenantX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RevenantX/LiteNetLib"><b>RevenantX/LiteNetLib</b></a><br><sub>Lite reliable UDP library for Mono and .NET</sub></td>
-<td align="right"><b>3,652</b></td>
+<td align="right"><b>3,653</b></td>
 <td align="right">536</td>
 <td>C#</td>
 </tr>
@@ -361,8 +361,8 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/web-padawan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/web-padawan/awesome-web-components"><b>web-padawan/awesome-web-components</b></a><br><sub>A curated list of awesome Web Components resources.</sub></td>
-<td align="right"><b>3,640</b></td>
-<td align="right">241</td>
+<td align="right"><b>3,641</b></td>
+<td align="right">242</td>
 <td>—</td>
 </tr>
 <tr>
@@ -382,8 +382,8 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/croffasia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/croffasia/itsaplan"><b>croffasia/itsaplan</b></a><br><sub>⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and…</sub></td>
-<td align="right"><b>3,445</b></td>
-<td align="right">460</td>
+<td align="right"><b>3,455</b></td>
+<td align="right">465</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -396,14 +396,14 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/divan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divan/txqr"><b>divan/txqr</b></a><br><sub>Transfer data via animated QR codes</sub></td>
-<td align="right"><b>3,278</b></td>
+<td align="right"><b>3,277</b></td>
 <td align="right">199</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/easymodo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/easymodo/qimgv"><b>easymodo/qimgv</b></a><br><sub>Image viewer. Fast, easy to use. Optional video support.</sub></td>
-<td align="right"><b>3,182</b></td>
+<td align="right"><b>3,184</b></td>
 <td align="right">231</td>
 <td>C++</td>
 </tr>
@@ -424,14 +424,14 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/rashevskyv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rashevskyv/dbi"><b>rashevskyv/dbi</b></a><br><sub>Author is duckbill</sub></td>
-<td align="right"><b>3,027</b></td>
+<td align="right"><b>3,029</b></td>
 <td align="right">137</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/kozakdenys.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kozakdenys/qr-code-styling"><b>kozakdenys/qr-code-styling</b></a><br><sub>Automaticly generate your styled QR code in your web app.</sub></td>
-<td align="right"><b>3,005</b></td>
+<td align="right"><b>3,006</b></td>
 <td align="right">698</td>
 <td>TypeScript</td>
 </tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/MacPaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MacPaw/OpenAI"><b>MacPaw/OpenAI</b></a><br><sub>Swift community driven package for OpenAI public API</sub></td>
-<td align="right"><b>2,973</b></td>
+<td align="right"><b>2,972</b></td>
 <td align="right">524</td>
 <td>Swift</td>
 </tr>
@@ -480,8 +480,8 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/LightBulb"><b>Tyrrrz/LightBulb</b></a><br><sub>Reduces eye strain by adjusting screen gamma based on the current time</sub></td>
-<td align="right"><b>2,856</b></td>
-<td align="right">179</td>
+<td align="right"><b>2,857</b></td>
+<td align="right">180</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/le0pard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/le0pard/pgtune"><b>le0pard/pgtune</b></a><br><sub>Pgtune - tuning PostgreSQL config by your hardware</sub></td>
-<td align="right"><b>2,761</b></td>
+<td align="right"><b>2,762</b></td>
 <td align="right">248</td>
 <td>JavaScript</td>
 </tr>
@@ -551,13 +551,13 @@
 <td align="right">76</td>
 <td><img src="https://github.com/SnosMe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SnosMe/awakened-poe-trade"><b>SnosMe/awakened-poe-trade</b></a><br><sub>:heavy&#95;dollar&#95;sign: :hammer: Path of Exile app for price checking</sub></td>
 <td align="right"><b>2,652</b></td>
-<td align="right">855</td>
+<td align="right">859</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/dkrivoruchko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dkrivoruchko/ScreenStream"><b>dkrivoruchko/ScreenStream</b></a><br><sub>ScreenStream Android App</sub></td>
-<td align="right"><b>2,625</b></td>
+<td align="right"><b>2,629</b></td>
 <td align="right">523</td>
 <td>Kotlin</td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/SergiusTheBest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SergiusTheBest/plog"><b>SergiusTheBest/plog</b></a><br><sub>Portable, simple and extensible C++ logging library</sub></td>
-<td align="right"><b>2,610</b></td>
+<td align="right"><b>2,612</b></td>
 <td align="right">407</td>
 <td>C++</td>
 </tr>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/Remocn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remocn/remocn"><b>Remocn/remocn</b></a><br><sub>Production-ready animations, transitions, backgrounds, and scenes for Remotion</sub></td>
+<td align="right"><b>2,304</b></td>
+<td align="right">146</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/DisplaySwitcher"><b>Yalantis/DisplaySwitcher</b></a><br><sub>Custom transition between two collection view layouts</sub></td>
 <td align="right"><b>2,295</b></td>
 <td align="right">184</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/Remocn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Remocn/remocn"><b>Remocn/remocn</b></a><br><sub>Production-ready animations, transitions, backgrounds, and scenes for Remotion</sub></td>
-<td align="right"><b>2,295</b></td>
-<td align="right">145</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Horizon"><b>Yalantis/Horizon</b></a><br><sub>Horizon - Simple visual equaliser for Android</sub></td>
-<td align="right"><b>2,251</b></td>
+<td align="right"><b>2,252</b></td>
 <td align="right">303</td>
 <td>Java</td>
 </tr>

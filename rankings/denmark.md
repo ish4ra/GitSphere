@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 953</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,28 +214,28 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/electricitymaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/electricitymaps/electricitymaps-contrib"><b>electricitymaps/electricitymaps-contrib</b></a><br><sub>The open source repository for some of the Electricity Maps data parsers</sub></td>
-<td align="right"><b>4,060</b></td>
+<td align="right"><b>4,061</b></td>
 <td align="right">1,084</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><img src="https://github.com/release-drafter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/release-drafter/release-drafter"><b>release-drafter/release-drafter</b></a><br><sub>Drafts your next release notes as pull requests are merged into master.</sub></td>
-<td align="right"><b>3,960</b></td>
-<td align="right">390</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/Ruben2776.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruben2776/PicView"><b>Ruben2776/PicView</b></a><br><sub>Fast, free and customizable picture viewer</sub></td>
+<td align="right"><b>3,978</b></td>
+<td align="right">225</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><img src="https://github.com/Ruben2776.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ruben2776/PicView"><b>Ruben2776/PicView</b></a><br><sub>Fast, free and customizable picture viewer</sub></td>
-<td align="right"><b>3,957</b></td>
-<td align="right">221</td>
-<td>C#</td>
+<td><img src="https://github.com/release-drafter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/release-drafter/release-drafter"><b>release-drafter/release-drafter</b></a><br><sub>Drafts your next release notes as pull requests are merged into master.</sub></td>
+<td align="right"><b>3,960</b></td>
+<td align="right">391</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/ly4k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ly4k/Certipy"><b>ly4k/Certipy</b></a><br><sub>Tool for Active Directory Certificate Services enumeration and abuse</sub></td>
-<td align="right"><b>3,776</b></td>
+<td align="right"><b>3,777</b></td>
 <td align="right">510</td>
 <td>Python</td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/ramokz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ramokz/phantom-camera"><b>ramokz/phantom-camera</b></a><br><sub>A Camera addon for Godot 4. Inspired by Cinemachine.</sub></td>
-<td align="right"><b>3,730</b></td>
+<td align="right"><b>3,735</b></td>
 <td align="right">159</td>
 <td>GDScript</td>
 </tr>
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/emilbaehr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emilbaehr/automatic-app-landing-page"><b>emilbaehr/automatic-app-landing-page</b></a><br><sub>A Jekyll theme for automatically generating and deploying landing page sites for mobile apps.</sub></td>
-<td align="right"><b>3,620</b></td>
-<td align="right">1,777</td>
+<td align="right"><b>3,619</b></td>
+<td align="right">1,776</td>
 <td>SCSS</td>
 </tr>
 <tr>
@@ -292,14 +292,14 @@
 <td align="right">39</td>
 <td><img src="https://github.com/firasdib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firasdib/Regex101"><b>firasdib/Regex101</b></a><br><sub>This repository is currently only used for issue tracking for www.regex101.com</sub></td>
 <td align="right"><b>3,533</b></td>
-<td align="right">259</td>
+<td align="right">260</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/n3d1117.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n3d1117/chatgpt-telegram-bot"><b>n3d1117/chatgpt-telegram-bot</b></a><br><sub>🤖 A Telegram bot that integrates with OpenAI&#39;s official ChatGPT APIs to provide answers, written in Python</sub></td>
 <td align="right"><b>3,471</b></td>
-<td align="right">1,528</td>
+<td align="right">1,527</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/thomasahle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasahle/sunfish"><b>thomasahle/sunfish</b></a><br><sub>Sunfish: a Python Chess Engine in 111 lines of code</sub></td>
-<td align="right"><b>3,325</b></td>
+<td align="right"><b>3,327</b></td>
 <td align="right">586</td>
 <td>Python</td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/mjebrahimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mjebrahimi/Awesome-Microservices-DotNet"><b>mjebrahimi/Awesome-Microservices-DotNet</b></a><br><sub>💎 A collection of awesome training series, articles, videos, books, courses, sample projects, and tools for Microservi…</sub></td>
-<td align="right"><b>3,094</b></td>
+<td align="right"><b>3,095</b></td>
 <td align="right">388</td>
 <td>—</td>
 </tr>
@@ -347,14 +347,14 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/Graphics"><b>Unity-Technologies/Graphics</b></a><br><sub>Unity Graphics - Including Scriptable Render Pipeline</sub></td>
-<td align="right"><b>3,047</b></td>
+<td align="right"><b>3,048</b></td>
 <td align="right">886</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/watson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/watson/awesome-computer-history"><b>watson/awesome-computer-history</b></a><br><sub>An Awesome List of computer history videos, documentaries and related folklore</sub></td>
-<td align="right"><b>2,986</b></td>
+<td align="right"><b>2,987</b></td>
 <td align="right">158</td>
 <td>—</td>
 </tr>
@@ -362,14 +362,14 @@
 <td align="right">49</td>
 <td><img src="https://github.com/keleshev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keleshev/schema"><b>keleshev/schema</b></a><br><sub>Schema validation just got Pythonic</sub></td>
 <td align="right"><b>2,938</b></td>
-<td align="right">245</td>
+<td align="right">246</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/syv-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syv-ai/HyperQwen"><b>syv-ai/HyperQwen</b></a><br><sub>Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B on a single 24 GB card with vLLM: 127 tok/s sing…</sub></td>
-<td align="right"><b>2,897</b></td>
-<td align="right">369</td>
+<td align="right"><b>2,901</b></td>
+<td align="right">370</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/thisandagain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thisandagain/sentiment"><b>thisandagain/sentiment</b></a><br><sub>AFINN-based sentiment analysis for Node.js.</sub></td>
-<td align="right"><b>2,676</b></td>
+<td align="right"><b>2,675</b></td>
 <td align="right">310</td>
 <td>JavaScript</td>
 </tr>
@@ -424,8 +424,8 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/Unity-Robotics-Hub"><b>Unity-Technologies/Unity-Robotics-Hub</b></a><br><sub>Central repository for tools, tutorials, resources, and documentation for robotics simulation in Unity.</sub></td>
-<td align="right"><b>2,627</b></td>
-<td align="right">473</td>
+<td align="right"><b>2,628</b></td>
+<td align="right">474</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/sepandhaghighi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sepandhaghighi/art"><b>sepandhaghighi/art</b></a><br><sub>🎨 ASCII art library for Python</sub></td>
-<td align="right"><b>2,538</b></td>
+<td align="right"><b>2,539</b></td>
 <td align="right">179</td>
 <td>Python</td>
 </tr>
@@ -474,7 +474,7 @@
 <td align="right">65</td>
 <td><img src="https://github.com/chhoumann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chhoumann/quickadd"><b>chhoumann/quickadd</b></a><br><sub>QuickAdd for Obsidian</sub></td>
 <td align="right"><b>2,426</b></td>
-<td align="right">200</td>
+<td align="right">201</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -515,14 +515,14 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/mikker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikker/LeaderKey"><b>mikker/LeaderKey</b></a><br><sub>The &#42;faster than your launcher&#42; launcher</sub></td>
-<td align="right"><b>2,323</b></td>
+<td align="right"><b>2,322</b></td>
 <td align="right">103</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/rhummelmose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rhummelmose/BluetoothKit"><b>rhummelmose/BluetoothKit</b></a><br><sub>Easily communicate between iOS/OSX devices using BLE</sub></td>
-<td align="right"><b>2,301</b></td>
+<td align="right"><b>2,300</b></td>
 <td align="right">270</td>
 <td>Swift</td>
 </tr>

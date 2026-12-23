@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 720</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 729</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/its4nas"><img src="https://avatars.githubusercontent.com/u/77188279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/its4nas"><b>Anas Al-Dharei</b></a><br><sub>&#64;its4nas</sub></td>
-<td align="right"><b>143</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">76</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,839 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 55 of 131 in round 1.
+- **Location discovery:** term 58 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

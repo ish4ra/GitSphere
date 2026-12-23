@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/WindySha"><img src="https://avatars.githubusercontent.com/u/5637479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WindySha"><b>Windy</b></a><br><sub>&#64;WindySha</sub></td>
-<td align="right"><b>600</b></td>
+<td align="right"><b>601</b></td>
 <td align="right">77</td>
 <td><sub>US，San Jose</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/vsalguero"><img src="https://avatars.githubusercontent.com/u/9466739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vsalguero"><b>Vladimir Salguero</b></a><br><sub>&#64;vsalguero</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">38</td>
 <td><sub>Chalatenango El Salvador</sub></td>
 </tr>
@@ -689,35 +689,35 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/mvp"><img src="https://avatars.githubusercontent.com/u/17501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvp"><b>mvp</b></a><br><sub>&#64;mvp</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">0</td>
-<td><sub>California, US</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/ElvisGmz"><img src="https://avatars.githubusercontent.com/u/38594674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElvisGmz"><b>Elvis Gómez</b></a><br><sub>&#64;ElvisGmz</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">41</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/guseducampos"><img src="https://avatars.githubusercontent.com/u/12926527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guseducampos"><b>Gustavo Campos</b></a><br><sub>&#64;guseducampos</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">26</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/williamprogramer"><img src="https://avatars.githubusercontent.com/u/77081975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/williamprogramer"><b>William Amaya</b></a><br><sub>&#64;williamprogramer</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">6</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/baetheus"><img src="https://avatars.githubusercontent.com/u/751714?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baetheus"><b>Brandon Blaylock</b></a><br><sub>&#64;baetheus</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">0</td>
+<td><sub>California, US</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/mvp"><img src="https://avatars.githubusercontent.com/u/17501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvp"><b>mvp</b></a><br><sub>&#64;mvp</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">0</td>
 <td><sub>California, US</sub></td>

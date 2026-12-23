@@ -19,18 +19,18 @@ Every ranked repository grouped by its primary language.
 
 | # | Language | Repositories | | Combined ★ | Countries | Most-starred |
 | --: | :-- | --: | :-- | --: | --: | :-- |
-| 1 | **Python** | 3,377 | ████████ | 12M | 248 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
-| 2 | **JavaScript** | 3,128 | ███████▍ | 7.6M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
-| 3 | **TypeScript** | 2,377 | █████▋ | 8.9M | 242 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
+| 1 | **Python** | 3,378 | ████████ | 12M | 248 | <a href="https://github.com/donnemartin/system-design-primer">donnemartin/system-design-primer</a> |
+| 2 | **JavaScript** | 3,127 | ███████▍ | 7.6M | 248 | <a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a> |
+| 3 | **TypeScript** | 2,377 | █████▋ | 9.0M | 242 | <a href="https://github.com/freeCodeCamp/freeCodeCamp">freeCodeCamp/freeCodeCamp</a> |
 | 4 | **HTML** | 1,197 | ██▉ | 1.1M | 239 | <a href="https://github.com/ripienaar/free-for-dev">ripienaar/free-for-dev</a> |
 | 5 | **PHP** | 1,103 | ██▋ | 1.1M | 211 | <a href="https://github.com/danielmiessler/SecLists">danielmiessler/SecLists</a> |
-| 6 | **Java** | 1,008 | ██▍ | 2.1M | 220 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
+| 6 | **Java** | 1,009 | ██▍ | 2.1M | 220 | <a href="https://github.com/NationalSecurityAgency/ghidra">NationalSecurityAgency/ghidra</a> |
 | 7 | **Go** | 823 | ██ | 3.6M | 187 | <a href="https://github.com/avelino/awesome-go">avelino/awesome-go</a> |
 | 8 | **C#** | 815 | █▉ | 1.2M | 199 | <a href="https://github.com/PowerShell/PowerShell">PowerShell/PowerShell</a> |
 | 9 | **C++** | 772 | █▉ | 2.1M | 205 | <a href="https://github.com/electron/electron">electron/electron</a> |
 | 10 | **Rust** | 646 | █▌ | 3.0M | 183 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
 | 11 | **Shell** | 626 | █▌ | 2.0M | 213 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
-| 12 | **C** | 603 | █▍ | 1.7M | 196 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
+| 12 | **C** | 602 | █▍ | 1.7M | 196 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
 | 13 | **Dart** | 601 | █▍ | 397k | 135 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
 | 14 | **CSS** | 474 | █▏ | 492k | 181 | <a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> |
 | 15 | **Kotlin** | 437 | █ | 860k | 146 | <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
@@ -55,7 +55,7 @@ Every ranked repository grouped by its primary language.
 ## 🏅 Top 10 per language
 
 <details>
-<summary><b>Python</b> — 3,377 repositories · ★ 12M</summary>
+<summary><b>Python</b> — 3,378 repositories · ★ 12M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -73,7 +73,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>JavaScript</b> — 3,128 repositories · ★ 7.6M</summary>
+<summary><b>JavaScript</b> — 3,127 repositories · ★ 7.6M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -91,7 +91,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>TypeScript</b> — 2,377 repositories · ★ 8.9M</summary>
+<summary><b>TypeScript</b> — 2,377 repositories · ★ 9.0M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -145,7 +145,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Java</b> — 1,008 repositories · ★ 2.1M</summary>
+<summary><b>Java</b> — 1,009 repositories · ★ 2.1M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |
@@ -253,7 +253,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>C</b> — 603 repositories · ★ 1.7M</summary>
+<summary><b>C</b> — 602 repositories · ★ 1.7M</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

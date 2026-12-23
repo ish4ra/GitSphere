@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 741</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 747</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/selyassine"><img src="https://avatars.githubusercontent.com/u/130766898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selyassine"><b>Yassine Selmi</b></a><br><sub>&#64;selyassine</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">15</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/BenRomdhaneOmar"><img src="https://avatars.githubusercontent.com/u/10573422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenRomdhaneOmar"><b>Omar BEN ROMDHANE</b></a><br><sub>&#64;BenRomdhaneOmar</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">3</td>
-<td><sub>tunisia</sub></td>
+<td><a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anis-marrouchi"><b>Anis Marrouchi</b></a><br><sub>&#64;anis-marrouchi</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">156</td>
+<td><sub>Tunis, Tunisia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Anis Marrouchi](https://github.com/anis-marrouchi) <sub>&#64;anis-marrouchi</sub> | **141** | 156 | <sub>Tunis, Tunisia</sub> |
+| 101 | [Omar BEN ROMDHANE](https://github.com/BenRomdhaneOmar) <sub>&#64;BenRomdhaneOmar</sub> | **141** | 3 | <sub>tunisia</sub> |
 | 102 | [Atef Ben Ali](https://github.com/atefBB) <sub>&#64;atefBB</sub> | **136** | 792 | <sub>Douz, Tunisia</sub> |
 | 103 | [Mohamed Jeridi](https://github.com/amadich) <sub>&#64;amadich</sub> | **134** | 109 | <sub>Ariana, Tunisia</sub> |
 | 104 | [B0u3Zizi](https://github.com/B0u3Zizi) <sub>&#64;B0u3Zizi</sub> | **134** | 0 | <sub>Tunisia</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,172 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,187 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

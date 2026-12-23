@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/switzerland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 911</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/switzerland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 920</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -543,8 +543,8 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/thomasnordquist.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thomasnordquist/MQTT-Explorer"><b>thomasnordquist/MQTT-Explorer</b></a><br><sub>An all-round MQTT client that provides a structured topic overview</sub></td>
-<td align="right"><b>4,124</b></td>
-<td align="right">423</td>
+<td align="right"><b>4,125</b></td>
+<td align="right">424</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/yarrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yarrick/pingfs"><b>yarrick/pingfs</b></a><br><sub>Stores your data in ICMP ping packets</sub></td>
-<td align="right"><b>3,959</b></td>
+<td align="right"><b>3,958</b></td>
 <td align="right">147</td>
 <td>C</td>
 </tr>
@@ -572,13 +572,13 @@
 <td align="right">79</td>
 <td><img src="https://github.com/lightly-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lightly-ai/lightly"><b>lightly-ai/lightly</b></a><br><sub>A python library for self-supervised learning and latent world models on images.</sub></td>
 <td align="right"><b>3,849</b></td>
-<td align="right">395</td>
+<td align="right">396</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/wjakob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wjakob/nanobind"><b>wjakob/nanobind</b></a><br><sub>nanobind: tiny and efficient C++/Python bindings</sub></td>
-<td align="right"><b>3,834</b></td>
+<td align="right"><b>3,836</b></td>
 <td align="right">344</td>
 <td>C++</td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/olivia-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olivia-ai/olivia"><b>olivia-ai/olivia</b></a> <sub>archived</sub><br><sub>💁♀️Your new best friend powered by an artificial neural network</sub></td>
-<td align="right"><b>3,710</b></td>
+<td align="right"><b>3,711</b></td>
 <td align="right">342</td>
 <td>Go</td>
 </tr>
@@ -614,20 +614,20 @@
 <td align="right">85</td>
 <td><img src="https://github.com/vernemq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vernemq/vernemq"><b>vernemq/vernemq</b></a><br><sub>A distributed MQTT message broker based on Erlang/OTP. Built for high quality &amp; Industrial use cases. The VerneMQ missi…</sub></td>
 <td align="right"><b>3,669</b></td>
-<td align="right">440</td>
+<td align="right">441</td>
 <td>Erlang</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/nst.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nst/RuntimeBrowser"><b>nst/RuntimeBrowser</b></a><br><sub>Objective-C Runtime Browser, for Mac OS X and iOS</sub></td>
-<td align="right"><b>3,664</b></td>
-<td align="right">519</td>
+<td align="right"><b>3,665</b></td>
+<td align="right">518</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/antonmedv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonmedv/walk"><b>antonmedv/walk</b></a><br><sub>Terminal file manager</sub></td>
-<td align="right"><b>3,654</b></td>
+<td align="right"><b>3,653</b></td>
 <td align="right">118</td>
 <td>Go</td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/SimpleHomelab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleHomelab/Docker-Traefik"><b>SimpleHomelab/Docker-Traefik</b></a><br><sub>Docker media and home server stack with Docker Compose, Traefik, CrowdSec, Google OAuth2/Authelia, and LetsEncrypt. Bui…</sub></td>
-<td align="right"><b>3,452</b></td>
+<td align="right"><b>3,453</b></td>
 <td align="right">625</td>
 <td>Shell</td>
 </tr>
@@ -663,34 +663,34 @@
 <td align="right">92</td>
 <td><img src="https://github.com/xlwings.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xlwings/xlwings"><b>xlwings/xlwings</b></a><br><sub>xlwings is a Python library that makes it easy to call Python from Excel and vice versa. It works with Excel on Windows…</sub></td>
 <td align="right"><b>3,448</b></td>
-<td align="right">535</td>
+<td align="right">536</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/root-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/root-project/root"><b>root-project/root</b></a><br><sub>The official repository for ROOT: analyzing, storing and visualizing big data, scientifically</sub></td>
+<td align="right"><b>3,393</b></td>
+<td align="right">1,655</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/zcreativelabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zcreativelabs/react-simple-maps"><b>zcreativelabs/react-simple-maps</b></a><br><sub>Composable SVG map charts for data visualization in React</sub></td>
-<td align="right"><b>3,394</b></td>
+<td align="right"><b>3,393</b></td>
 <td align="right">462</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/root-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/root-project/root"><b>root-project/root</b></a><br><sub>The official repository for ROOT: analyzing, storing and visualizing big data, scientifically</sub></td>
-<td align="right"><b>3,392</b></td>
-<td align="right">1,654</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">95</td>
 <td><img src="https://github.com/riscv-software-src.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riscv-software-src/riscv-isa-sim"><b>riscv-software-src/riscv-isa-sim</b></a><br><sub>Spike, a RISC-V ISA Simulator</sub></td>
-<td align="right"><b>3,313</b></td>
-<td align="right">1,162</td>
+<td align="right"><b>3,314</b></td>
+<td align="right">1,165</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/prs-eth.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prs-eth/Marigold"><b>prs-eth/Marigold</b></a><br><sub>&#91;CVPR 2024 - Oral, Best Paper Award Candidate&#93; Marigold: Repurposing Diffusion-Based Image Generators for Monocular Dep…</sub></td>
-<td align="right"><b>3,279</b></td>
+<td align="right"><b>3,280</b></td>
 <td align="right">214</td>
 <td>Python</td>
 </tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/mrcjkb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrcjkb/rustaceanvim"><b>mrcjkb/rustaceanvim</b></a><br><sub>🦀 Supercharge your Rust experience in Neovim! A heavily modified fork of rust-tools.nvim</sub></td>
-<td align="right"><b>3,197</b></td>
+<td align="right"><b>3,198</b></td>
 <td align="right">136</td>
 <td>Lua</td>
 </tr>

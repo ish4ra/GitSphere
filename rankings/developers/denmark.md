@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 953</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/watson"><img src="https://avatars.githubusercontent.com/u/10602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/watson"><b>Thomas Watson</b></a><br><sub>&#64;watson</sub></td>
-<td align="right"><b>1,976</b></td>
+<td align="right"><b>1,977</b></td>
 <td align="right">399</td>
 <td><sub>Copenhagen, Denmark</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/sepandhaghighi"><img src="https://avatars.githubusercontent.com/u/7515099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sepandhaghighi"><b>Sepand Haghighi</b></a><br><sub>&#64;sepandhaghighi</sub></td>
-<td align="right"><b>929</b></td>
+<td align="right"><b>930</b></td>
 <td align="right">95</td>
 <td><sub>Aalborg, Denmark</sub></td>
 </tr>
@@ -905,19 +905,19 @@
 | 263 | [Jens Egholm Pedersen](https://github.com/Jegp) <sub>&#64;Jegp</sub> | **145** | 112 | <sub>Denmark</sub> |
 | 264 | [Nicholas Krämer](https://github.com/pnkraemer) <sub>&#64;pnkraemer</sub> | **145** | 29 | <sub>Copenhagen</sub> |
 | 265 | [Michael Bisbjerg](https://github.com/LordMike) <sub>&#64;LordMike</sub> | **144** | 128 | <sub>Denmark</sub> |
-| 266 | [Adám Brudzewsky](https://github.com/abrudz) <sub>&#64;abrudz</sub> | **144** | 106 | <sub>Denmark</sub> |
+| 266 | [Adám Brudzewsky](https://github.com/abrudz) <sub>&#64;abrudz</sub> | **144** | 107 | <sub>Denmark</sub> |
 | 267 | [Daniel Lavrushin](https://github.com/DanielLavrushin) <sub>&#64;DanielLavrushin</sub> | **144** | 38 | <sub>Denmark</sub> |
 | 268 | [Frederik Wessberg](https://github.com/wessberg) <sub>&#64;wessberg</sub> | **142** | 54 | <sub>Denmark</sub> |
 | 269 | [Martin Juhl](https://github.com/MrMEEE) <sub>&#64;MrMEEE</sub> | **140** | 248 | <sub>Denmark</sub> |
 | 270 | [Luke W. Johnston](https://github.com/lwjohnst86) <sub>&#64;lwjohnst86</sub> | **140** | 109 | <sub>Copenhagen, Denmark</sub> |
 | 271 | [Alexandre Alapetite](https://github.com/Alkarex) <sub>&#64;Alkarex</sub> | **140** | 62 | <sub>Copenhagen, Denmark</sub> |
-| 272 | [Jonas Drewsen](https://github.com/jcd) <sub>&#64;jcd</sub> | **140** | 43 | <sub>Copenhagen, Denmark</sub> |
-| 273 | [Juha Hellén](https://github.com/jshellen) <sub>&#64;jshellen</sub> | **140** | 8 | <sub>Copenhagen</sub> |
-| 274 | [Prayson Wilfred Daniel](https://github.com/Proteusiq) <sub>&#64;Proteusiq</sub> | **139** | 27 | <sub>Copenhagen, DK</sub> |
+| 272 | [Juha Hellén](https://github.com/jshellen) <sub>&#64;jshellen</sub> | **140** | 8 | <sub>Copenhagen</sub> |
+| 273 | [Martin Høst Normark](https://github.com/martinnormark) <sub>&#64;martinnormark</sub> | **139** | 121 | <sub>Denmark</sub> |
+| 274 | [Jonas Drewsen](https://github.com/jcd) <sub>&#64;jcd</sub> | **139** | 43 | <sub>Copenhagen, Denmark</sub> |
 | 275 | [Jesper Schulz-Wedde](https://github.com/JesperSchulz) <sub>&#64;JesperSchulz</sub> | **139** | 3 | <sub>MDCC, Lyngby, Denmark</sub> |
 | 276 | [Mathias Lykkegaard Lorenzen](https://github.com/ffMathy) <sub>&#64;ffMathy</sub> | **138** | 258 | <sub>Aarhus, Denmark</sub> |
-| 277 | [Martin Høst Normark](https://github.com/martinnormark) <sub>&#64;martinnormark</sub> | **138** | 121 | <sub>Denmark</sub> |
-| 278 | [Nikola Irinchev](https://github.com/nirinchev) <sub>&#64;nirinchev</sub> | **138** | 52 | <sub>Copenhagen</sub> |
+| 277 | [Nikola Irinchev](https://github.com/nirinchev) <sub>&#64;nirinchev</sub> | **138** | 52 | <sub>Copenhagen</sub> |
+| 278 | [Prayson Wilfred Daniel](https://github.com/Proteusiq) <sub>&#64;Proteusiq</sub> | **138** | 27 | <sub>Copenhagen, DK</sub> |
 | 279 | [Tommy Mikkelsen](https://github.com/ukdtom) <sub>&#64;ukdtom</sub> | **138** | 27 | <sub>Denmark</sub> |
 | 280 | [Daniel Eggert](https://github.com/danieleggert) <sub>&#64;danieleggert</sub> | **138** | 25 | <sub>Copenhagen, Denmark</sub> |
 | 281 | [Troels Mortensen](https://github.com/TroelsMortensen) <sub>&#64;TroelsMortensen</sub> | **137** | 63 | <sub>Horsens, Denmark</sub> |

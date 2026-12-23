@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ireland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 892</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/jmcnamara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmcnamara/XlsxWriter"><b>jmcnamara/XlsxWriter</b></a><br><sub>A Python module for creating Excel XLSX files.</sub></td>
-<td align="right"><b>4,004</b></td>
+<td align="right"><b>4,003</b></td>
 <td align="right">699</td>
 <td>Python</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/rcarriga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rcarriga/nvim-notify"><b>rcarriga/nvim-notify</b></a><br><sub>A fancy, configurable, notification manager for NeoVim</sub></td>
-<td align="right"><b>3,572</b></td>
+<td align="right"><b>3,571</b></td>
 <td align="right">105</td>
 <td>Lua</td>
 </tr>
@@ -221,21 +221,21 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/EntySec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EntySec/Ghost"><b>EntySec/Ghost</b></a><br><sub>Ghost Framework is an Android post-exploitation framework that exploits the Android Debug Bridge to remotely access an…</sub></td>
-<td align="right"><b>3,464</b></td>
-<td align="right">1,054</td>
+<td align="right"><b>3,465</b></td>
+<td align="right">1,055</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/joreilly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joreilly/PeopleInSpace"><b>joreilly/PeopleInSpace</b></a><br><sub>Kotlin Multiplatform sample with SwiftUI, Jetpack Compose, Compose for Wear, Compose for Desktop, and Compose for Web c…</sub></td>
-<td align="right"><b>3,447</b></td>
+<td align="right"><b>3,449</b></td>
 <td align="right">318</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/stephenfewer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenfewer/ReflectiveDLLInjection"><b>stephenfewer/ReflectiveDLLInjection</b></a><br><sub>Reflective DLL injection is a library injection technique in which the concept of reflective programming is employed to…</sub></td>
-<td align="right"><b>3,413</b></td>
+<td align="right"><b>3,414</b></td>
 <td align="right">811</td>
 <td>C</td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/boramalper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boramalper/magnetico"><b>boramalper/magnetico</b></a> <sub>archived</sub><br><sub>Autonomous (self-hosted) BitTorrent DHT search engine suite.</sub></td>
-<td align="right"><b>3,126</b></td>
+<td align="right"><b>3,125</b></td>
 <td align="right">362</td>
 <td>Go</td>
 </tr>
@@ -263,14 +263,14 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/Fido"><b>pbatard/Fido</b></a><br><sub>A PowerShell script to download Windows or UEFI Shell ISOs</sub></td>
-<td align="right"><b>2,943</b></td>
-<td align="right">254</td>
+<td align="right"><b>2,944</b></td>
+<td align="right">255</td>
 <td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/diegocard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/diegocard/awesome-html5"><b>diegocard/awesome-html5</b></a><br><sub>:memo: A curated list of awesome HTML5 resources</sub></td>
-<td align="right"><b>2,837</b></td>
+<td align="right"><b>2,838</b></td>
 <td align="right">262</td>
 <td>—</td>
 </tr>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/pbatard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbatard/libwdi"><b>pbatard/libwdi</b></a><br><sub>Windows Driver Installer library for USB devices</sub></td>
 <td align="right"><b>2,404</b></td>
-<td align="right">531</td>
+<td align="right">532</td>
 <td>C</td>
 </tr>
 <tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/jithin-sabu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jithin-sabu/purge-app"><b>jithin-sabu/purge-app</b></a><br><sub>Free up your Mac. Safely. A free, open-source native Mac app that clears the cache and junk your Mac piles up on its ow…</sub></td>
-<td align="right"><b>2,262</b></td>
+<td align="right"><b>2,265</b></td>
 <td align="right">118</td>
 <td>Swift</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 876</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -836,17 +836,17 @@
 | 202 | [Julius Leonardo](https://github.com/leonardojulius) <sub>&#64;leonardojulius</sub> | **143** | 20 | <sub>localhost/Philippines</sub> |
 | 203 | [Rix Mape](https://github.com/rixmape) <sub>&#64;rixmape</sub> | **142** | 27 | <sub>Philippines</sub> |
 | 204 | [Steven Ferrer](https://github.com/stevenferrer) <sub>&#64;stevenferrer</sub> | **140** | 144 | <sub>Manila</sub> |
-| 205 | [cr4shcod3](https://github.com/cr4shcod3) <sub>&#64;cr4shcod3</sub> | **140** | 2 | <sub>Philippines</sub> |
-| 206 | [roy cyril dosado](https://github.com/rcdosado) <sub>&#64;rcdosado</sub> | **139** | 81 | <sub>puerto princesa city, palawan</sub> |
-| 207 | [Cliff Amadeus F. Evangelio](https://github.com/cliffamadeus) <sub>&#64;cliffamadeus</sub> | **139** | 36 | <sub>Bukidnon, Philippines</sub> |
-| 208 | [Jasper C](https://github.com/japzio) <sub>&#64;japzio</sub> | **139** | 19 | <sub>Cebu, Philippines</sub> |
-| 209 | [Dale Moncayo](https://github.com/dalemoncayo) <sub>&#64;dalemoncayo</sub> | **139** | 17 | <sub>Philippines</sub> |
-| 210 | [Ronald Laz](https://github.com/lexus654) <sub>&#64;lexus654</sub> | **138** | 51 | <sub>Philippines</sub> |
-| 211 | [Glenn Raya](https://github.com/glennraya) <sub>&#64;glennraya</sub> | **138** | 42 | <sub>Philippines</sub> |
-| 212 | [Myawmyaw](https://github.com/ecoknows) <sub>&#64;ecoknows</sub> | **138** | 37 | <sub>Philippines</sub> |
-| 213 | [Roldan Montilla Jr](https://github.com/roldanjr) <sub>&#64;roldanjr</sub> | **138** | 20 | <sub>Philippines (UTC+8)</sub> |
-| 214 | [CATHIO](https://github.com/saintofdecay) <sub>&#64;saintofdecay</sub> | **138** | 1 | <sub>in the Philippines</sub> |
-| 215 | [Jeio](https://github.com/jeio-dev) <sub>&#64;jeio-dev</sub> | **137** | 5 | <sub>Philippines</sub> |
+| 205 | [Jeio](https://github.com/jeio-dev) <sub>&#64;jeio-dev</sub> | **140** | 5 | <sub>Philippines</sub> |
+| 206 | [cr4shcod3](https://github.com/cr4shcod3) <sub>&#64;cr4shcod3</sub> | **140** | 2 | <sub>Philippines</sub> |
+| 207 | [roy cyril dosado](https://github.com/rcdosado) <sub>&#64;rcdosado</sub> | **139** | 81 | <sub>puerto princesa city, palawan</sub> |
+| 208 | [Cliff Amadeus F. Evangelio](https://github.com/cliffamadeus) <sub>&#64;cliffamadeus</sub> | **139** | 36 | <sub>Bukidnon, Philippines</sub> |
+| 209 | [Jasper C](https://github.com/japzio) <sub>&#64;japzio</sub> | **139** | 19 | <sub>Cebu, Philippines</sub> |
+| 210 | [Dale Moncayo](https://github.com/dalemoncayo) <sub>&#64;dalemoncayo</sub> | **139** | 17 | <sub>Philippines</sub> |
+| 211 | [Ronald Laz](https://github.com/lexus654) <sub>&#64;lexus654</sub> | **138** | 51 | <sub>Philippines</sub> |
+| 212 | [Glenn Raya](https://github.com/glennraya) <sub>&#64;glennraya</sub> | **138** | 42 | <sub>Philippines</sub> |
+| 213 | [Myawmyaw](https://github.com/ecoknows) <sub>&#64;ecoknows</sub> | **138** | 37 | <sub>Philippines</sub> |
+| 214 | [Roldan Montilla Jr](https://github.com/roldanjr) <sub>&#64;roldanjr</sub> | **138** | 20 | <sub>Philippines (UTC+8)</sub> |
+| 215 | [CATHIO](https://github.com/saintofdecay) <sub>&#64;saintofdecay</sub> | **138** | 1 | <sub>in the Philippines</sub> |
 | 216 | [heyydelv](https://github.com/delvdeepr) <sub>&#64;delvdeepr</sub> | **136** | 5 | <sub>PH, LAG</sub> |
 | 217 | [Saya](https://github.com/Deivu) <sub>&#64;Deivu</sub> | **135** | 44 | <sub>Philippines</sub> |
 | 218 | [Paul John Santos](https://github.com/pjzpadskg) <sub>&#64;pjzpadskg</sub> | **135** | 10 | <sub>Cebu City, Philippines</sub> |

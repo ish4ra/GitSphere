@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-korea.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-korea.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 891</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -494,8 +494,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/matt1398.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matt1398/claude-devtools"><b>matt1398/claude-devtools</b></a><br><sub>The missing DevTools for Claude Code — inspect session logs, tool calls, token usage, subagents, and context window in…</sub></td>
-<td align="right"><b>4,096</b></td>
-<td align="right">317</td>
+<td align="right"><b>4,097</b></td>
+<td align="right">318</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/code-yeongyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-yeongyu/lazycodex"><b>code-yeongyu/lazycodex</b></a><br><sub>The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion insi…</sub></td>
-<td align="right"><b>4,023</b></td>
+<td align="right"><b>4,028</b></td>
 <td align="right">258</td>
 <td>TypeScript</td>
 </tr>
@@ -522,14 +522,14 @@
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/andabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andabi/deep-voice-conversion"><b>andabi/deep-voice-conversion</b></a><br><sub>Deep neural networks for voice conversion (voice style transfer) in Tensorflow</sub></td>
-<td align="right"><b>3,935</b></td>
+<td align="right"><b>3,934</b></td>
 <td align="right">815</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/graykode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/graykode/abtop"><b>graykode/abtop</b></a><br><sub>Like htop, but for AI coding agents. Monitor Claude Code &amp; Codex CLI sessions, tokens, context window, rate limits, and…</sub></td>
-<td align="right"><b>3,923</b></td>
+<td align="right"><b>3,922</b></td>
 <td align="right">354</td>
 <td>Rust</td>
 </tr>
@@ -564,14 +564,14 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/ssut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssut/payload-dumper-go"><b>ssut/payload-dumper-go</b></a><br><sub>an android OTA payload dumper written in Go</sub></td>
-<td align="right"><b>3,689</b></td>
+<td align="right"><b>3,690</b></td>
 <td align="right">302</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/rlcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rlcode/reinforcement-learning"><b>rlcode/reinforcement-learning</b></a><br><sub>Minimal and Clean Reinforcement Learning Examples</sub></td>
-<td align="right"><b>3,680</b></td>
+<td align="right"><b>3,681</b></td>
 <td align="right">735</td>
 <td>Python</td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/awesome-devblog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awesome-devblog/awesome-devblog"><b>awesome-devblog/awesome-devblog</b></a><br><sub>어썸데브블로그. 국내 개발/기술 블로그 모음(only 실명으로).</sub></td>
-<td align="right"><b>3,584</b></td>
+<td align="right"><b>3,585</b></td>
 <td align="right">739</td>
 <td>—</td>
 </tr>
@@ -613,8 +613,8 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/chrisryugj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisryugj/kordoc"><b>chrisryugj/kordoc</b></a><br><sub>📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CL…</sub></td>
-<td align="right"><b>3,369</b></td>
-<td align="right">591</td>
+<td align="right"><b>3,375</b></td>
+<td align="right">592</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/OvenMediaLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OvenMediaLabs/OvenMediaEngine"><b>OvenMediaLabs/OvenMediaEngine</b></a><br><sub>OvenMediaEngine (OME) is a Sub-Second Latency Live Streaming Server with Large-Scale and High-Definition. #WebRTC #LLHLS</sub></td>
-<td align="right"><b>3,320</b></td>
+<td align="right"><b>3,321</b></td>
 <td align="right">1,151</td>
 <td>C++</td>
 </tr>
@@ -656,20 +656,20 @@
 <td align="right">91</td>
 <td><img src="https://github.com/minar09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/minar09/awesome-virtual-try-on"><b>minar09/awesome-virtual-try-on</b></a><br><sub>A curated list of awesome research papers, projects, code, dataset, workshops etc. related to virtual try-on.</sub></td>
 <td align="right"><b>3,239</b></td>
-<td align="right">388</td>
+<td align="right">389</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/hyochan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyochan/react-native-iap"><b>hyochan/react-native-iap</b></a> <sub>archived</sub><br><sub>Moved to the OpenIAP monorepo: github.com/hyodotdev/openiap (libraries/react-native-iap). In App Purchase module for Re…</sub></td>
-<td align="right"><b>3,216</b></td>
+<td align="right"><b>3,215</b></td>
 <td align="right">681</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/naver.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naver/mast3r"><b>naver/mast3r</b></a><br><sub>Grounding Image Matching in 3D with MASt3R</sub></td>
-<td align="right"><b>3,204</b></td>
+<td align="right"><b>3,203</b></td>
 <td align="right">294</td>
 <td>Python</td>
 </tr>
@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/gajae-code"><b>Yeachan-Heo/gajae-code</b></a><br><sub>Gajae Code MVP</sub></td>
 <td align="right"><b>3,194</b></td>
-<td align="right">467</td>
+<td align="right">469</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><img src="https://github.com/kyujin-cho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyujin-cho/pixel-volte-patch"><b>kyujin-cho/pixel-volte-patch</b></a><br><sub>Pixel IMS: Rootless replacement for Tensor Pixel VoLTE patch</sub></td>
 <td align="right"><b>3,177</b></td>
-<td align="right">238</td>
+<td align="right">239</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -704,14 +704,14 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/mahlernim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahlernim/google-timeline-visualizer"><b>mahlernim/google-timeline-visualizer</b></a><br><sub>Visualize your year in travel using your Google Location History (Timeline) data</sub></td>
-<td align="right"><b>3,081</b></td>
+<td align="right"><b>3,080</b></td>
 <td align="right">416</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/dahlia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dahlia/awesome-sqlalchemy"><b>dahlia/awesome-sqlalchemy</b></a><br><sub>A curated list of awesome tools for SQLAlchemy</sub></td>
-<td align="right"><b>3,074</b></td>
+<td align="right"><b>3,075</b></td>
 <td align="right">170</td>
 <td>Python</td>
 </tr>
@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/qwopqwop200.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qwopqwop200/GPTQ-for-LLaMa"><b>qwopqwop200/GPTQ-for-LLaMa</b></a><br><sub>4 bits quantization of LLaMA using GPTQ</sub></td>
 <td align="right"><b>3,068</b></td>
-<td align="right">445</td>
+<td align="right">444</td>
 <td>Python</td>
 </tr>
 </tbody>

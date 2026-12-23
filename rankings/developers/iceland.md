@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 717</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 724</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/T00DLZ"><img src="https://avatars.githubusercontent.com/u/181496981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/T00DLZ"><b>𓆟- 𝕄𝕌𝕃𝕋𝕀𝔽𝔸ℕ𝔻𝕆𝕄 -౨ৎ</b></a><br><sub>&#64;T00DLZ</sub></td>
-<td align="right"><b>144</b></td>
+<td align="right"><b>143</b></td>
 <td align="right">0</td>
 <td><sub>𝘿𝙤𝙘𝙠𝙨 , 𝙄𝙨𝙡𝙖𝙣𝙙 , (𝘼𝙣𝙮 𝙛𝙖𝙣𝙙𝙤�…</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/AngelsCloverr"><img src="https://avatars.githubusercontent.com/u/254310511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AngelsCloverr"><b>﹒ 𐙚┆ Zιρρყ . Mιησ┆໒꒱ ⸝⸝</b></a><br><sub>&#64;AngelsCloverr</sub></td>
-<td align="right"><b>139</b></td>
+<td align="right"><b>140</b></td>
 <td align="right">6</td>
 <td><sub>✦ . Pjsk/vocaloid area • by the CRK area • isla…</sub></td>
 </tr>
@@ -764,8 +764,8 @@
 | 130 | [Sverrir Sigmundarson](https://github.com/sverrirs) <sub>&#64;sverrirs</sub> | **76** | 31 | <sub>Reykjavík, Iceland</sub> |
 | 131 | [arnorhs](https://github.com/arnorhs) <sub>&#64;arnorhs</sub> | **75** | 82 | <sub>Iceland</sub> |
 | 132 | [Regina Ragnarsdottir](https://github.com/rragnarsd) <sub>&#64;rragnarsd</sub> | **75** | 36 | <sub>Iceland</sub> |
-| 133 | [Vilhjalmur Thorsteinsson](https://github.com/vthorsteinsson) <sub>&#64;vthorsteinsson</sub> | **75** | 10 | <sub>Reykjavik, Iceland</sub> |
-| 134 | [Gudjon](https://github.com/gaui) <sub>&#64;gaui</sub> | **74** | 15 | <sub>Reykjavik, Iceland</sub> |
+| 133 | [Gudjon](https://github.com/gaui) <sub>&#64;gaui</sub> | **74** | 15 | <sub>Reykjavik, Iceland</sub> |
+| 134 | [Vilhjalmur Thorsteinsson](https://github.com/vthorsteinsson) <sub>&#64;vthorsteinsson</sub> | **74** | 10 | <sub>Reykjavik, Iceland</sub> |
 | 135 | [♡《 Nerd](https://github.com/Nerd-1plus1) <sub>&#64;Nerd-1plus1</sub> | **74** | 0 | <sub>Mostly above docks or on Island…</sub> |
 | 136 | [Arie Brainware](https://github.com/ariebrainware) <sub>&#64;ariebrainware</sub> | **73** | 149 | <sub>Riau Island</sub> |
 | 137 | [katana&#39;s left toe](https://github.com/shoto-azot-chen) <sub>&#64;shoto-azot-chen</sub> | **73** | 3 | <sub>island, docks, bakery or wherev…</sub> |
@@ -832,7 +832,7 @@
 | 198 | [Davíð Halldór Lúðvíksson](https://github.com/davidhalldor) <sub>&#64;davidhalldor</sub> | **51** | 14 | <sub>Iceland</sub> |
 | 199 | [☆ SWEEP&#95;SUN !](https://github.com/invertedp3nis) <sub>&#64;invertedp3nis</sub> | **51** | 0 | <sub>SKULL ISLAND.</sub> |
 | 200 | [Kryptonian](https://github.com/zaahidali) <sub>&#64;zaahidali</sub> | **50** | 32 | <sub>Reykjavík, Iceland</sub> |
-| 201 | [Igor Klimer](https://github.com/klimeryk) <sub>&#64;klimeryk</sub> | **50** | 10 | <sub>Reykjavík, Iceland</sub> |
+| 201 | [Igor Klimer](https://github.com/klimeryk) <sub>&#64;klimeryk</sub> | **50** | 11 | <sub>Reykjavík, Iceland</sub> |
 | 202 | [✧ Ｅｓｐｕｒｒ！! ✦](https://github.com/cuddlebhug) <sub>&#64;cuddlebhug</sub> | **50** | 0 | <sub>P! area Sonic Area . Party isla…</sub> |
 | 203 | [Stephkitti](https://github.com/Stephkitti) <sub>&#64;Stephkitti</sub> | **50** | 0 | <sub>˖ usually just sitting around b…</sub> |
 | 204 | [Sveinn Flóki Guðmundsson](https://github.com/Loknar) <sub>&#64;Loknar</sub> | **49** | 43 | <sub>Iceland</sub> |

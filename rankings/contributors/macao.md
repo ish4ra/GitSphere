@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 567</sub> |
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 570</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>567</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>570</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MO.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–567
+### Ranks 101–570
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–567</b></summary>
+<summary><b>Ranks 501–570</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1409,14 +1409,17 @@
 | 557 | [YISHUANG LIANG](https://github.com/liangyishuang23) <sub>&#64;liangyishuang23</sub> | **1** | 0 | 0 | 0 | 0 |
 | 558 | [Xeno&#95;Lin](https://github.com/LinBaihao) <sub>&#64;LinBaihao</sub> | **1** | 0 | 0 | 0 | 0 |
 | 559 | [Wu Zhejun](https://github.com/ljie8129-boop) <sub>&#64;ljie8129-boop</sub> | **1** | 0 | 0 | 0 | 0 |
-| 560 | [Huang Haohan](https://github.com/Mr-J0e) <sub>&#64;Mr-J0e</sub> | **1** | 0 | 0 | 0 | 0 |
-| 561 | [Net Kuan](https://github.com/NetKuan) <sub>&#64;NetKuan</sub> | **1** | 0 | 0 | 0 | 1 |
-| 562 | [Remi](https://github.com/Remi-On-a-Budget) <sub>&#64;Remi-On-a-Budget</sub> | **1** | 0 | 0 | 0 | 0 |
-| 563 | [Roy Chan](https://github.com/seth-macau) <sub>&#64;seth-macau</sub> | **1** | 0 | 0 | 0 | 1 |
-| 564 | [Liang HouChon](https://github.com/Sunny-Gor) <sub>&#64;Sunny-Gor</sub> | **1** | 0 | 0 | 0 | 0 |
-| 565 | [qfW](https://github.com/wangqifengworld) <sub>&#64;wangqifengworld</sub> | **1** | 0 | 0 | 0 | 0 |
-| 566 | [Sunrisenow](https://github.com/Watchingsunset) <sub>&#64;Watchingsunset</sub> | **1** | 0 | 0 | 0 | 0 |
-| 567 | [Zachary](https://github.com/yzy4ever98) <sub>&#64;yzy4ever98</sub> | **1** | 0 | 0 | 0 | 0 |
+| 560 | [Bron&#95;](https://github.com/louyiwei7-spec) <sub>&#64;louyiwei7-spec</sub> | **1** | 0 | 0 | 0 | 0 |
+| 561 | [loveIM](https://github.com/loveIM4i) <sub>&#64;loveIM4i</sub> | **1** | 0 | 0 | 0 | 0 |
+| 562 | [Mark Li](https://github.com/lxiamark266-afk) <sub>&#64;lxiamark266-afk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 563 | [Huang Haohan](https://github.com/Mr-J0e) <sub>&#64;Mr-J0e</sub> | **1** | 0 | 0 | 0 | 0 |
+| 564 | [Net Kuan](https://github.com/NetKuan) <sub>&#64;NetKuan</sub> | **1** | 0 | 0 | 0 | 1 |
+| 565 | [Remi](https://github.com/Remi-On-a-Budget) <sub>&#64;Remi-On-a-Budget</sub> | **1** | 0 | 0 | 0 | 0 |
+| 566 | [Roy Chan](https://github.com/seth-macau) <sub>&#64;seth-macau</sub> | **1** | 0 | 0 | 0 | 1 |
+| 567 | [Liang HouChon](https://github.com/Sunny-Gor) <sub>&#64;Sunny-Gor</sub> | **1** | 0 | 0 | 0 | 0 |
+| 568 | [qfW](https://github.com/wangqifengworld) <sub>&#64;wangqifengworld</sub> | **1** | 0 | 0 | 0 | 0 |
+| 569 | [Sunrisenow](https://github.com/Watchingsunset) <sub>&#64;Watchingsunset</sub> | **1** | 0 | 0 | 0 | 0 |
+| 570 | [Zachary](https://github.com/yzy4ever98) <sub>&#64;yzy4ever98</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1480,7 +1483,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,007 of 1,119 discovered developers (112 awaiting measurement).
+- **Measured:** 1,017 of 1,119 discovered developers (102 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

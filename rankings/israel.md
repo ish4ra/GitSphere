@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 895</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 903</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,8 +298,8 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/dockly"><b>lirantal/dockly</b></a><br><sub>Immersive terminal interface for managing docker containers and services</sub></td>
-<td align="right"><b>4,044</b></td>
-<td align="right">162</td>
+<td align="right"><b>4,045</b></td>
+<td align="right">163</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/jondot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jondot/awesome-devenv"><b>jondot/awesome-devenv</b></a><br><sub>A curated list of awesome tools, resources and workflow tips making an awesome development environment.</sub></td>
-<td align="right"><b>3,439</b></td>
+<td align="right"><b>3,440</b></td>
 <td align="right">213</td>
 <td>—</td>
 </tr>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/snyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snyk/agent-scan"><b>snyk/agent-scan</b></a><br><sub>Security scanner for AI agents, MCP servers and agent skills.</sub></td>
-<td align="right"><b>3,373</b></td>
-<td align="right">325</td>
+<td align="right"><b>3,380</b></td>
+<td align="right">324</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -347,36 +347,36 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/shaked6540.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shaked6540/YoutubePlaylistDownloader"><b>shaked6540/YoutubePlaylistDownloader</b></a><br><sub>A tool to download whole playlists, channels or single videos from youtube and also optionally convert them to almost a…</sub></td>
-<td align="right"><b>3,228</b></td>
-<td align="right">505</td>
+<td align="right"><b>3,234</b></td>
+<td align="right">504</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/alexei-led.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexei-led/pumba"><b>alexei-led/pumba</b></a><br><sub>Chaos testing, network emulation, and stress testing tool for containers</sub></td>
 <td align="right"><b>3,193</b></td>
-<td align="right">223</td>
+<td align="right">224</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/LeoNatan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeoNatan/LNPopupController"><b>LeoNatan/LNPopupController</b></a><br><sub>A framework for presenting view controllers as popups of other view controllers, much like the Apple Music and Podcasts…</sub></td>
-<td align="right"><b>3,148</b></td>
+<td align="right"><b>3,149</b></td>
 <td align="right">353</td>
 <td>Objective-C++</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/lirantal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lirantal/awesome-nodejs-security"><b>lirantal/awesome-nodejs-security</b></a><br><sub>Awesome Node.js Security resources</sub></td>
-<td align="right"><b>3,069</b></td>
-<td align="right">342</td>
+<td align="right"><b>3,070</b></td>
+<td align="right">345</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/tomerfiliba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomerfiliba/plumbum"><b>tomerfiliba/plumbum</b></a><br><sub>Plumbum: Shell Combinators</sub></td>
 <td align="right"><b>3,066</b></td>
-<td align="right">221</td>
+<td align="right">222</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -403,8 +403,8 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/assafdori.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/assafdori/bypass-mdm"><b>assafdori/bypass-mdm</b></a><br><sub>Bypass MDM Setup for MacOS, up to MacOS Golden Gate.</sub></td>
-<td align="right"><b>2,764</b></td>
-<td align="right">635</td>
+<td align="right"><b>2,766</b></td>
+<td align="right">638</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -417,15 +417,15 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/kuchin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kuchin/awesome-ceo"><b>kuchin/awesome-ceo</b></a><br><sub>A curated and opinionated list of resources for startup founders and leaders of high-growth companies</sub></td>
-<td align="right"><b>2,699</b></td>
-<td align="right">300</td>
+<td align="right"><b>2,698</b></td>
+<td align="right">302</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/oxsecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oxsecurity/megalinter"><b>oxsecurity/megalinter</b></a><br><sub>🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and secur…</sub></td>
-<td align="right"><b>2,681</b></td>
-<td align="right">333</td>
+<td align="right"><b>2,683</b></td>
+<td align="right">334</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/snyk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snyk/driftctl"><b>snyk/driftctl</b></a><br><sub>Detect, track and alert on infrastructure drift</sub></td>
 <td align="right"><b>2,660</b></td>
-<td align="right">189</td>
+<td align="right">188</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Lightricks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lightricks/LTX-Desktop"><b>Lightricks/LTX-Desktop</b></a><br><sub>An open-source desktop app for generating videos with LTX models</sub></td>
-<td align="right"><b>2,555</b></td>
+<td align="right"><b>2,561</b></td>
 <td align="right">494</td>
 <td>Python</td>
 </tr>
@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/sk3pp3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sk3pp3r/cheat-sheet-pdf"><b>sk3pp3r/cheat-sheet-pdf</b></a><br><sub>📜 A Cheat-Sheet Collection from the WWW</sub></td>
 <td align="right"><b>2,465</b></td>
-<td align="right">768</td>
+<td align="right">769</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -495,21 +495,21 @@
 <td align="right">68</td>
 <td><img src="https://github.com/jsverse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jsverse/transloco"><b>jsverse/transloco</b></a><br><sub>🚀 😍 The internationalization (i18n) library for Angular</sub></td>
 <td align="right"><b>2,289</b></td>
-<td align="right">234</td>
+<td align="right">235</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/wusimpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wusimpl/AntigravityQuotaWatcher"><b>wusimpl/AntigravityQuotaWatcher</b></a><br><sub>Google Antigravity AI模型配额监控插件 (Antigravity AI Model Quota Watching)</sub></td>
-<td align="right"><b>2,271</b></td>
+<td align="right"><b>2,272</b></td>
 <td align="right">108</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/LIJI32.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LIJI32/SameBoy"><b>LIJI32/SameBoy</b></a><br><sub>Game Boy and Game Boy Color emulator written in C</sub></td>
-<td align="right"><b>2,268</b></td>
-<td align="right">304</td>
+<td align="right"><b>2,269</b></td>
+<td align="right">305</td>
 <td>C</td>
 </tr>
 <tr>

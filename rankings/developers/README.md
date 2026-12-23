@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,138** developers ranked
+**250** countries and territories · **168,137** developers ranked
 
 <sub>🟢 134 published · 🟡 116 provisional</sub>
 
@@ -89,7 +89,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 36 | 🇧🇼 [Botswana](./botswana.md) | 🟡 1,000 | 2.7k | <sub>&#64;Fuzzworth · 242</sub> |
 | 37 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟢 1,000 | 2.6k | <sub>&#64;chronoss09 · 218</sub> |
 | 38 | 🇲🇱 [Mali](./mali.md) | 🟢 778 | 2.0k | <sub>&#64;ibrahimkelly · 205</sub> |
-| 39 | 🇱🇷 [Liberia](./liberia.md) | 🟢 894 | 1.9k | <sub>&#64;mdsomah · 298</sub> |
+| 39 | 🇱🇷 [Liberia](./liberia.md) | 🟢 893 | 1.9k | <sub>&#64;mdsomah · 298</sub> |
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟢 473 | 1.9k | <sub>&#64;AymanMady · 157</sub> |
 | 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 531 | 1.8k | <sub>&#64;SouleymaneSy7 · 471</sub> |
 | 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 439 | 1.6k | <sub>&#64;pquentin · 192</sub> |
@@ -259,7 +259,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟢 273 | 779 | <sub>&#64;iamcryptoki · 142</sub> |
 | 24 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟢 84 | 733 | <sub>&#64;justmoon · 557</sub> |
 | 25 | 🇧🇿 [Belize](./belize.md) | 🟢 374 | 635 | <sub>&#64;AlexDev404 · 110</sub> |
-| 26 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 206 | 492 | <sub>&#64;johnsBeharry · 139</sub> |
+| 26 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 206 | 493 | <sub>&#64;johnsBeharry · 140</sub> |
 | 27 | 🇲🇶 [Martinique](./martinique.md) | 🟢 181 | 438 | <sub>&#64;diasjorge · 86</sub> |
 | 28 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 60 | 293 | <sub>&#64;Allisterh · 66</sub> |
 | 29 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 61 | 281 | <sub>&#64;iluvvamps · 151</sub> |
@@ -314,7 +314,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 9 | 🇬🇺 [Guam](./guam.md) | 🟢 183 | 534 | <sub>&#64;cshellz · 219</sub> |
 | 10 | 🇨🇽 [Christmas Island](./christmas-island.md) | 🟢 69 | 258 | <sub>&#64;BiteTheDDDDt · 70</sub> |
 | 11 | 🇹🇴 [Tonga](./tonga.md) | 🟢 115 | 245 | <sub>&#64;Cartus · 131</sub> |
-| 12 | 🇨🇨 [Cocos (Keeling) Islands](./cocos-keeling-islands.md) | 🟢 3 | 147 | <sub>&#64;rohwid · 147</sub> |
+| 12 | 🇨🇨 [Cocos (Keeling) Islands](./cocos-keeling-islands.md) | 🟢 3 | 146 | <sub>&#64;rohwid · 146</sub> |
 | 13 | 🇳🇺 [Niue](./niue.md) | 🟢 15 | 143 | <sub>&#64;Muchiachio · 131</sub> |
 | 14 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟢 96 | 134 | <sub>&#64;anikwai · 31</sub> |
 | 15 | 🇳🇷 [Nauru](./nauru.md) | 🟢 15 | 133 | <sub>&#64;Melonbwead · 113</sub> |

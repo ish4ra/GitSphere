@@ -74,22 +74,22 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/arikchakma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arikchakma/maily.to"><b>arikchakma/maily.to</b></a><br><sub>Craft beautiful emails effortlessly with Maily, the powerful email editor that ensures impeccable communication across…</sub></td>
-<td align="right"><b>4,049</b></td>
+<td align="right"><b>4,050</b></td>
 <td align="right">248</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/htr-tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htr-tech/nexphisher"><b>htr-tech/nexphisher</b></a> <sub>archived</sub><br><sub>Advanced Phishing tool</sub></td>
-<td align="right"><b>4,039</b></td>
+<td align="right"><b>4,040</b></td>
 <td align="right">673</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/Iconify"><b>Mahmud0808/Iconify</b></a><br><sub>Iconify lets you customize your Android 12+ device easily. Change icons, colors, shapes, and even the notification pane…</sub></td>
-<td align="right"><b>3,333</b></td>
-<td align="right">161</td>
+<td align="right"><b>3,337</b></td>
+<td align="right">162</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -103,14 +103,14 @@
 <td align="right">12</td>
 <td><img src="https://github.com/palahsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/palahsu/DDoS-Ripper"><b>palahsu/DDoS-Ripper</b></a><br><sub>DDos Ripper a Distributable Denied-of-Service (DDOS) attack server that cuts off targets or surrounding infrastructure…</sub></td>
 <td align="right"><b>3,069</b></td>
-<td align="right">703</td>
+<td align="right">704</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/changeweb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/changeweb/Unifiedtransform"><b>changeweb/Unifiedtransform</b></a><br><sub>A school management Software</sub></td>
 <td align="right"><b>3,014</b></td>
-<td align="right">1,293</td>
+<td align="right">1,292</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -123,15 +123,15 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/ColorBlendr"><b>Mahmud0808/ColorBlendr</b></a><br><sub>An Android app for customizing Material You colors on devices with Android 12+. It lets you tweak accent colors, backgr…</sub></td>
-<td align="right"><b>2,727</b></td>
+<td align="right"><b>2,730</b></td>
 <td align="right">70</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/arifszn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arifszn/gitprofile"><b>arifszn/gitprofile</b></a><br><sub>🚀 Create and publish a GitHub-synced portfolio by just providing your GitHub username.</sub></td>
-<td align="right"><b>2,334</b></td>
-<td align="right">2,146</td>
+<td align="right"><b>2,335</b></td>
+<td align="right">2,148</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/italy.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/italy.md">🔥<br><sub>Contributors</sub><br><sub>🟡 937</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/italy.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/italy.md">🔥<br><sub>Contributors</sub><br><sub>🟡 946</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/jekil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekil/awesome-hacking"><b>jekil/awesome-hacking</b></a><br><sub>Awesome hacking is an awesome collection of hacking tools.</sub></td>
-<td align="right"><b>4,114</b></td>
+<td align="right"><b>4,115</b></td>
 <td align="right">646</td>
 <td>—</td>
 </tr>
@@ -585,29 +585,29 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/edoardottt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edoardottt/cariddi"><b>edoardottt/cariddi</b></a><br><sub>Take a list of domains, crawl urls and scan for endpoints, secrets, api keys, file extensions, tokens and more</sub></td>
-<td align="right"><b>3,984</b></td>
+<td align="right"><b>3,985</b></td>
 <td align="right">373</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/ZiggyCreatures.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZiggyCreatures/FusionCache"><b>ZiggyCreatures/FusionCache</b></a><br><sub>FusionCache is an easy to use, fast and robust hybrid cache with advanced resiliency features.</sub></td>
-<td align="right"><b>3,980</b></td>
+<td align="right"><b>3,981</b></td>
 <td align="right">215</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/ax.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ax/apk.sh"><b>ax/apk.sh</b></a><br><sub>Makes reverse engineering Android apps easier, automating repetitive tasks like pulling, decoding, rebuilding and patch…</sub></td>
-<td align="right"><b>3,878</b></td>
-<td align="right">234</td>
+<td align="right"><b>3,877</b></td>
+<td align="right">235</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/pichillilorenzo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pichillilorenzo/flutter_inappwebview"><b>pichillilorenzo/flutter&#95;inappwebview</b></a><br><sub>A Flutter plugin that allows you to add an inline webview, to use a headless webview, and to open an in-app browser win…</sub></td>
 <td align="right"><b>3,800</b></td>
-<td align="right">2,187</td>
+<td align="right">2,189</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -628,35 +628,35 @@
 <td align="right">87</td>
 <td><img src="https://github.com/arl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arl/statsviz"><b>arl/statsviz</b></a><br><sub>Visualise Go runtime metrics in real time</sub></td>
 <td align="right"><b>3,645</b></td>
-<td align="right">125</td>
+<td align="right">126</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/danog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danog/MadelineProto"><b>danog/MadelineProto</b></a><br><sub>Async PHP client API for the telegram MTProto protocol</sub></td>
+<td align="right"><b>3,581</b></td>
+<td align="right">953</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/mauricius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mauricius/vue-draggable-resizable"><b>mauricius/vue-draggable-resizable</b></a><br><sub>Vue3 Component for draggable and resizable elements.</sub></td>
 <td align="right"><b>3,580</b></td>
 <td align="right">566</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">89</td>
-<td><img src="https://github.com/danog.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danog/MadelineProto"><b>danog/MadelineProto</b></a><br><sub>Async PHP client API for the telegram MTProto protocol</sub></td>
-<td align="right"><b>3,579</b></td>
-<td align="right">953</td>
-<td>PHP</td>
-</tr>
-<tr>
 <td align="right">90</td>
 <td><img src="https://github.com/jnordberg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jnordberg/wintersmith"><b>jnordberg/wintersmith</b></a><br><sub>A flexible static site generator</sub></td>
-<td align="right"><b>3,472</b></td>
+<td align="right"><b>3,471</b></td>
 <td align="right">320</td>
 <td>CoffeeScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/LorenzCK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LorenzCK/OnTopReplica"><b>LorenzCK/OnTopReplica</b></a><br><sub>A real-time always-on-top “replica” of a window of your choice (on Windows).</sub></td>
-<td align="right"><b>3,428</b></td>
-<td align="right">369</td>
+<td align="right"><b>3,429</b></td>
+<td align="right">368</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -669,8 +669,8 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/shmykelsa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shmykelsa/AAAD"><b>shmykelsa/AAAD</b></a><br><sub>The original application for downloading and installing apps made specifically for Android Auto outside of Google Play…</sub></td>
-<td align="right"><b>3,396</b></td>
-<td align="right">372</td>
+<td align="right"><b>3,397</b></td>
+<td align="right">373</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/pglombardo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pglombardo/PasswordPusher"><b>pglombardo/PasswordPusher</b></a><br><sub>🔐 Securely share sensitive information with automatic expiration &amp; deletion after a set number of views or duration. T…</sub></td>
-<td align="right"><b>3,283</b></td>
+<td align="right"><b>3,284</b></td>
 <td align="right">486</td>
 <td>Ruby</td>
 </tr>
@@ -712,13 +712,13 @@
 <td align="right">99</td>
 <td><img src="https://github.com/enzomanuelmangano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzomanuelmangano/demos"><b>enzomanuelmangano/demos</b></a><br><sub>100+ animations running on the GPU, built with Exact, Rust and WebGPU</sub></td>
 <td align="right"><b>3,281</b></td>
-<td align="right">300</td>
+<td align="right">299</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/Djdefrag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Djdefrag/QualityScaler"><b>Djdefrag/QualityScaler</b></a><br><sub>QualityScaler - image/video AI upscaler app</sub></td>
-<td align="right"><b>3,271</b></td>
+<td align="right"><b>3,273</b></td>
 <td align="right">264</td>
 <td>Python</td>
 </tr>
@@ -756,7 +756,7 @@
 | OCaml | 1 | ▌ | 6.0k | #45 <a href="https://github.com/astrada/google-drive-ocamlfuse">astrada/google-drive-ocamlfuse</a> |
 | Dart | 1 | ▌ | 3.8k | #84 <a href="https://github.com/pichillilorenzo/flutter_inappwebview">pichillilorenzo/flutter&#95;inappwebview</a> |
 | CSS | 1 | ▌ | 3.7k | #86 <a href="https://github.com/FrancescoXX/free-Web3-resources">FrancescoXX/free-Web3-resources</a> |
-| Vue | 1 | ▌ | 3.6k | #88 <a href="https://github.com/mauricius/vue-draggable-resizable">mauricius/vue-draggable-resizable</a> |
+| Vue | 1 | ▌ | 3.6k | #89 <a href="https://github.com/mauricius/vue-draggable-resizable">mauricius/vue-draggable-resizable</a> |
 | CoffeeScript | 1 | ▌ | 3.5k | #90 <a href="https://github.com/jnordberg/wintersmith">jnordberg/wintersmith</a> |
 | Perl | 1 | ▌ | 3.3k | #96 <a href="https://github.com/GuidoBartoli/sherloq">GuidoBartoli/sherloq</a> |
 
@@ -767,7 +767,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,271 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,273 stars; 150 attributed candidates are tracked.
 - 86 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

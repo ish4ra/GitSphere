@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 844</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 852</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/vladmihalcea"><img src="https://avatars.githubusercontent.com/u/5571399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladmihalcea"><b>Vlad Mihalcea</b></a><br><sub>&#64;vladmihalcea</sub></td>
-<td align="right"><b>4,251</b></td>
+<td align="right"><b>4,253</b></td>
 <td align="right">48</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/SimedruF"><img src="https://avatars.githubusercontent.com/u/6348962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimedruF"><b>Automatic-House.ro</b></a><br><sub>&#64;SimedruF</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>467</b></td>
 <td align="right">41</td>
 <td><sub>Romania, Sibiu</sub></td>
 </tr>
@@ -787,8 +787,8 @@
 | 153 | [Florin Gogianu](https://github.com/floringogianu) <sub>&#64;floringogianu</sub> | **143** | 28 | <sub>Bucharest</sub> |
 | 154 | [Hatu Denis-Alexandru](https://github.com/deniz2104) <sub>&#64;deniz2104</sub> | **142** | 29 | <sub>Bucharest</sub> |
 | 155 | [Liviu Epure](https://github.com/liviuepure) <sub>&#64;liviuepure</sub> | **141** | 335 | <sub>Romania</sub> |
-| 156 | [Cosmin Apreutesei](https://github.com/capr) <sub>&#64;capr</sub> | **139** | 46 | <sub>Bucharest</sub> |
-| 157 | [Viorel Mocanu](https://github.com/ViorelMocanu) <sub>&#64;ViorelMocanu</sub> | **139** | 32 | <sub>Bucharest, Romania</sub> |
+| 156 | [Viorel Mocanu](https://github.com/ViorelMocanu) <sub>&#64;ViorelMocanu</sub> | **139** | 32 | <sub>Bucharest, Romania</sub> |
+| 157 | [Cosmin Apreutesei](https://github.com/capr) <sub>&#64;capr</sub> | **138** | 46 | <sub>Bucharest</sub> |
 | 158 | [Daniel Atitienei](https://github.com/daniatitienei) <sub>&#64;daniatitienei</sub> | **137** | 64 | <sub>Romania</sub> |
 | 159 | [Nicu FLORICA (niq&#95;ro)](https://github.com/tehniq3) <sub>&#64;tehniq3</sub> | **136** | 349 | <sub>Craiova / Romania</sub> |
 | 160 | [Bogdan Iancu](https://github.com/BogdanIancu) <sub>&#64;BogdanIancu</sub> | **136** | 31 | <sub>Bucharest, Romania</sub> |

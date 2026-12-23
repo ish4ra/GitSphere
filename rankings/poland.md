@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/poland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 917</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/poland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 926</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -599,15 +599,15 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-sieve"><b>hasherezade/pe-sieve</b></a><br><sub>Scans a given process. Recognizes and dumps a variety of potentially malicious implants (replaced/injected PEs, shellco…</sub></td>
-<td align="right"><b>3,984</b></td>
+<td align="right"><b>3,986</b></td>
 <td align="right">494</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/hasherezade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hasherezade/pe-bear"><b>hasherezade/pe-bear</b></a><br><sub>Portable Executable reversing tool with a friendly GUI</sub></td>
-<td align="right"><b>3,935</b></td>
-<td align="right">258</td>
+<td align="right"><b>3,937</b></td>
+<td align="right">259</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/the-moonwitch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-moonwitch/Cozette"><b>the-moonwitch/Cozette</b></a><br><sub>A bitmap programming font optimized for coziness 💜</sub></td>
-<td align="right"><b>3,922</b></td>
+<td align="right"><b>3,923</b></td>
 <td align="right">59</td>
 <td>Python</td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/fcambus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcambus/nginx-resources"><b>fcambus/nginx-resources</b></a><br><sub>A collection of resources covering Nginx, Nginx + Lua, OpenResty and Tengine</sub></td>
-<td align="right"><b>3,884</b></td>
+<td align="right"><b>3,887</b></td>
 <td align="right">328</td>
 <td>—</td>
 </tr>
@@ -662,35 +662,35 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/software-mansion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/software-mansion/react-native-screens"><b>software-mansion/react-native-screens</b></a><br><sub>Native navigation primitives for your React Native app.</sub></td>
-<td align="right"><b>3,763</b></td>
-<td align="right">838</td>
+<td align="right"><b>3,764</b></td>
+<td align="right">841</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/oskardudycz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oskardudycz/EventSourcing.NetCore"><b>oskardudycz/EventSourcing.NetCore</b></a><br><sub>Examples and Tutorials of Event Sourcing in .NET</sub></td>
-<td align="right"><b>3,689</b></td>
-<td align="right">545</td>
+<td align="right"><b>3,688</b></td>
+<td align="right">546</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/mciastek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mciastek/sal"><b>mciastek/sal</b></a><br><sub>🚀 Performance focused, lightweight scroll animation library 🚀</sub></td>
-<td align="right"><b>3,688</b></td>
+<td align="right"><b>3,687</b></td>
 <td align="right">169</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/krzjoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krzjoa/awesome-python-data-science"><b>krzjoa/awesome-python-data-science</b></a><br><sub>Probably the best curated list of data science software in Python.</sub></td>
-<td align="right"><b>3,675</b></td>
-<td align="right">477</td>
+<td align="right"><b>3,676</b></td>
+<td align="right">478</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/neuronetio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neuronetio/gantt-schedule-timeline-calendar"><b>neuronetio/gantt-schedule-timeline-calendar</b></a><br><sub>Gantt Gantt Gantt Timeline Schedule Calendar &#91; javascript gantt, js gantt, projects gantt, timeline, scheduler, gantt t…</sub></td>
-<td align="right"><b>3,642</b></td>
+<td align="right"><b>3,643</b></td>
 <td align="right">385</td>
 <td>TypeScript</td>
 </tr>
@@ -711,15 +711,15 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/wojciech-kulik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wojciech-kulik/FlashSpace"><b>wojciech-kulik/FlashSpace</b></a><br><sub>FlashSpace is a blazingly fast virtual workspace manager for macOS ⚡</sub></td>
-<td align="right"><b>3,578</b></td>
+<td align="right"><b>3,580</b></td>
 <td align="right">68</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/veelenga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/veelenga/awesome-crystal"><b>veelenga/awesome-crystal</b></a><br><sub>:gem: A collection of awesome Crystal libraries, tools, frameworks and software</sub></td>
-<td align="right"><b>3,577</b></td>
-<td align="right">334</td>
+<td align="right"><b>3,578</b></td>
+<td align="right">333</td>
 <td>Crystal</td>
 </tr>
 </tbody>
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 3,577 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 3,578 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

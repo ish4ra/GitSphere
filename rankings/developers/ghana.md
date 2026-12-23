@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -633,59 +633,59 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/dowusuabeyie"><img src="https://avatars.githubusercontent.com/u/83135226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dowusuabeyie"><b>Dominic Owusu Abeyie</b></a><br><sub>&#64;dowusuabeyie</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">18</td>
-<td><sub>Kumasi, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/OliverMensahDev"><img src="https://avatars.githubusercontent.com/u/10617656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OliverMensahDev"><b>Oliver Mensah</b></a><br><sub>&#64;OliverMensahDev</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">65</td>
 <td><sub>Sefwi Bekwai, Ghana</sub></td>
 </tr>
 <tr>
+<td align="right">89</td>
+<td><a href="https://github.com/dowusuabeyie"><img src="https://avatars.githubusercontent.com/u/83135226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dowusuabeyie"><b>Dominic Owusu Abeyie</b></a><br><sub>&#64;dowusuabeyie</sub></td>
+<td align="right"><b>146</b></td>
+<td align="right">18</td>
+<td><sub>Kumasi, Ghana</sub></td>
+</tr>
+<tr>
 <td align="right">90</td>
+<td><a href="https://github.com/Jojo588"><img src="https://avatars.githubusercontent.com/u/137832436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jojo588"><b>Benedict Jojo Afful</b></a><br><sub>&#64;Jojo588</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">25</td>
+<td><sub>Accra, Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/Joewus12345"><img src="https://avatars.githubusercontent.com/u/86298530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joewus12345"><b>Owusu Joseph Gyimah</b></a><br><sub>&#64;Joewus12345</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">19</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/RedHatPentester"><img src="https://avatars.githubusercontent.com/u/63568090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedHatPentester"><b>Nana Sei Anyemedu</b></a><br><sub>&#64;RedHatPentester</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">8</td>
 <td><sub>Accra Ghana</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
-<td><a href="https://github.com/Jojo588"><img src="https://avatars.githubusercontent.com/u/137832436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jojo588"><b>Benedict Jojo Afful</b></a><br><sub>&#64;Jojo588</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">25</td>
-<td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
 <td align="right">93</td>
 <td><a href="https://github.com/00xcyd"><img src="https://avatars.githubusercontent.com/u/183819322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/00xcyd"><b>00xcyd</b></a><br><sub>&#64;00xcyd</sub></td>
-<td align="right"><b>142</b></td>
-<td align="right">46</td>
+<td align="right"><b>141</b></td>
+<td align="right">47</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/DavidLivingstoneHini"><img src="https://avatars.githubusercontent.com/u/73464921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidLivingstoneHini"><b>Livingstone David Kwame Hini</b></a><br><sub>&#64;DavidLivingstoneHini</sub></td>
-<td align="right"><b>139</b></td>
-<td align="right">50</td>
-<td><sub>Accra, Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/Aristocratjnr"><img src="https://avatars.githubusercontent.com/u/102563270?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aristocratjnr"><b>Obuobi Ayim David</b></a><br><sub>&#64;Aristocratjnr</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">65</td>
 <td><sub>Accra , Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/DavidLivingstoneHini"><img src="https://avatars.githubusercontent.com/u/73464921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidLivingstoneHini"><b>Livingstone David Kwame Hini</b></a><br><sub>&#64;DavidLivingstoneHini</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">50</td>
+<td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>

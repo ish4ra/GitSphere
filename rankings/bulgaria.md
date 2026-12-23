@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 878</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 883</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,28 +130,28 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/shanalikhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanalikhan/code-settings-sync"><b>shanalikhan/code-settings-sync</b></a><br><sub>🌴💪 Synchronize your Visual Studio Code Settings Across Multiple Machines using GitHub GIST 💪🌴</sub></td>
-<td align="right"><b>4,093</b></td>
+<td align="right"><b>4,092</b></td>
 <td align="right">434</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/me-no-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/me-no-dev/ESPAsyncWebServer"><b>me-no-dev/ESPAsyncWebServer</b></a> <sub>archived</sub><br><sub>Async Web Server for ESP8266 and ESP32</sub></td>
-<td align="right"><b>4,041</b></td>
+<td align="right"><b>4,040</b></td>
 <td align="right">1,392</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/sebaxakerhtc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebaxakerhtc/rdpwrap.ini"><b>sebaxakerhtc/rdpwrap.ini</b></a><br><sub>RDPWrap.ini for RDP Wrapper Library by Stas&#39;M</sub></td>
-<td align="right"><b>4,030</b></td>
-<td align="right">880</td>
+<td align="right"><b>4,034</b></td>
+<td align="right">883</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/nakov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nakov/Practical-Cryptography-for-Developers-Book"><b>nakov/Practical-Cryptography-for-Developers-Book</b></a><br><sub>Practical Cryptography for Developers: Hashes, MAC, Key Derivation, DHKE, Symmetric and Asymmetric Ciphers, Public Key…</sub></td>
-<td align="right"><b>3,866</b></td>
+<td align="right"><b>3,867</b></td>
 <td align="right">474</td>
 <td>CSS</td>
 </tr>
@@ -179,15 +179,15 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Ivy-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ivy-Apps/ivy-wallet"><b>Ivy-Apps/ivy-wallet</b></a> <sub>archived</sub><br><sub>Ivy Wallet is an open-source money manager app for Android, no longer maintained. You can fork the code or download the…</sub></td>
-<td align="right"><b>3,187</b></td>
-<td align="right">1,058</td>
+<td align="right"><b>3,188</b></td>
+<td align="right">1,059</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/presmihaylov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/presmihaylov/booknotes"><b>presmihaylov/booknotes</b></a><br><sub>A collection of my book notes on various subjects, mainly computer science</sub></td>
-<td align="right"><b>3,108</b></td>
-<td align="right">817</td>
+<td align="right"><b>3,110</b></td>
+<td align="right">819</td>
 <td>Java</td>
 </tr>
 <tr>

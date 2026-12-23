@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hong-kong.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 895</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hong-kong.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 901</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/cshum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cshum/imagor"><b>cshum/imagor</b></a><br><sub>Fast, secure image processing server and Go library, using libvips</sub></td>
-<td align="right"><b>4,088</b></td>
+<td align="right"><b>4,090</b></td>
 <td align="right">183</td>
 <td>Go</td>
 </tr>
@@ -509,13 +509,13 @@
 <td align="right">70</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/Paper2Slides"><b>HKUDS/Paper2Slides</b></a><br><sub>&quot;Paper2Slides: From Paper to Presentation in One Click&quot;</sub></td>
 <td align="right"><b>3,881</b></td>
-<td align="right">477</td>
+<td align="right">479</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/hkust-nlp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hkust-nlp/simpleRL-reason"><b>hkust-nlp/simpleRL-reason</b></a><br><sub>Simple RL training for reasoning</sub></td>
-<td align="right"><b>3,880</b></td>
+<td align="right"><b>3,879</b></td>
 <td align="right">282</td>
 <td>Python</td>
 </tr>
@@ -536,49 +536,49 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/VideoRAG"><b>HKUDS/VideoRAG</b></a><br><sub>&#91;KDD&#39;2026&#93; &quot;VideoRAG: Chat with Your Videos&quot;</sub></td>
-<td align="right"><b>3,555</b></td>
+<td align="right"><b>3,556</b></td>
 <td align="right">498</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/wendy7756.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wendy7756/AI-Video-Transcriber"><b>wendy7756/AI-Video-Transcriber</b></a><br><sub>Transcribe and summarize videos and podcasts using AI. Open-source, multi-platform, and supports multiple languages.</sub></td>
-<td align="right"><b>3,485</b></td>
+<td align="right"><b>3,486</b></td>
 <td align="right">446</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/HKUST-Aerial-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUST-Aerial-Robotics/Fast-Planner"><b>HKUST-Aerial-Robotics/Fast-Planner</b></a><br><sub>A Robust and Efficient Trajectory Planner for Quadrotors</sub></td>
-<td align="right"><b>3,468</b></td>
+<td align="right"><b>3,469</b></td>
 <td align="right">781</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/Icalingua-plus-plus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Icalingua-plus-plus/Icalingua-plus-plus"><b>Icalingua-plus-plus/Icalingua-plus-plus</b></a><br><sub>A client for QQ and more. :electron:</sub></td>
-<td align="right"><b>3,379</b></td>
+<td align="right"><b>3,378</b></td>
 <td align="right">191</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/hbb1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hbb1/2d-gaussian-splatting"><b>hbb1/2d-gaussian-splatting</b></a><br><sub>&#91;SIGGRAPH&#39;24&#93; 2D Gaussian Splatting for Geometrically Accurate Radiance Fields</sub></td>
-<td align="right"><b>3,378</b></td>
+<td align="right"><b>3,377</b></td>
 <td align="right">339</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/PixArt-alpha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PixArt-alpha/PixArt-alpha"><b>PixArt-alpha/PixArt-alpha</b></a><br><sub>PixArt-α: Fast Training of Diffusion Transformer for Photorealistic Text-to-Image Synthesis</sub></td>
-<td align="right"><b>3,321</b></td>
+<td align="right"><b>3,320</b></td>
 <td align="right">198</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/KouriChat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KouriChat/KouriChat"><b>KouriChat/KouriChat</b></a><br><sub>【禁止接入微信、QQ等腾讯系软件】接入第三方平台。基于LLM的更逼真的情感陪伴程序。More realistic emotional companionship program based LLM, meet the characters…</sub></td>
-<td align="right"><b>3,303</b></td>
+<td align="right"><b>3,304</b></td>
 <td align="right">437</td>
 <td>Python</td>
 </tr>
@@ -586,27 +586,27 @@
 <td align="right">81</td>
 <td><img src="https://github.com/Akagi201.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akagi201/learning-cmake"><b>Akagi201/learning-cmake</b></a><br><sub>learning cmake</sub></td>
 <td align="right"><b>3,294</b></td>
-<td align="right">773</td>
+<td align="right">772</td>
 <td>CMake</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/OpenDriveLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenDriveLab/AgiBot-World"><b>OpenDriveLab/AgiBot-World</b></a><br><sub>&#91;IROS 2025 Best Paper Award Finalist &amp; IEEE TRO 2026&#93; The Large-scale Manipulation Platform for Scalable and Intelligen…</sub></td>
-<td align="right"><b>3,238</b></td>
+<td align="right"><b>3,239</b></td>
 <td align="right">224</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/ddz16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ddz16/TSFpaper"><b>ddz16/TSFpaper</b></a><br><sub>This repository contains a reading list of papers on Time Series Forecasting/Prediction (TSF) and Spatio-Temporal Forec…</sub></td>
-<td align="right"><b>3,209</b></td>
+<td align="right"><b>3,210</b></td>
 <td align="right">266</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/tiann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tiann/FreeReflection"><b>tiann/FreeReflection</b></a><br><sub>A library that lets you use reflection without any restriction above Android P</sub></td>
-<td align="right"><b>3,159</b></td>
+<td align="right"><b>3,158</b></td>
 <td align="right">562</td>
 <td>C++</td>
 </tr>
@@ -634,8 +634,8 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/dictcp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dictcp/awesome-git"><b>dictcp/awesome-git</b></a><br><sub>A curated list of amazingly awesome Git tools, resources and shiny things</sub></td>
-<td align="right"><b>2,993</b></td>
-<td align="right">542</td>
+<td align="right"><b>2,994</b></td>
+<td align="right">543</td>
 <td>—</td>
 </tr>
 <tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/1Panel-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1Panel-dev/CordysCRM"><b>1Panel-dev/CordysCRM</b></a><br><sub>🔥 Cordys 是由飞致云匠心打造的新一代的开源 AI CRM 系统，深度融合信息化、数字化与智能化能力，支持私有化部署，全面保障企业数据安全与主权。</sub></td>
-<td align="right"><b>2,909</b></td>
+<td align="right"><b>2,912</b></td>
 <td align="right">599</td>
 <td>Java</td>
 </tr>
@@ -683,15 +683,15 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/nolangz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nolangz/pixel2motion"><b>nolangz/pixel2motion</b></a><br><sub>AI logo animation skill: turn raster logos into smooth SVG animation, animated HTML demos, GIF/video previews, and moti…</sub></td>
-<td align="right"><b>2,819</b></td>
-<td align="right">231</td>
+<td align="right"><b>2,821</b></td>
+<td align="right">230</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/AutoSwarm"><b>HKUDS/AutoSwarm</b></a><br><sub>AutoSwarm: Unify All Your Agents. Break Context Barriers. Watch Them Work Together for You.</sub></td>
-<td align="right"><b>2,782</b></td>
-<td align="right">463</td>
+<td align="right"><b>2,784</b></td>
+<td align="right">461</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -712,13 +712,13 @@
 <td align="right">99</td>
 <td><img src="https://github.com/DestinyLinker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DestinyLinker/MingLi-Bench"><b>DestinyLinker/MingLi-Bench</b></a><br><sub>A benchmark for evaluating LLMs on Chinese traditional fortune telling — Bazi (八字) and Ziwei Doushu (紫微斗数).</sub></td>
 <td align="right"><b>2,678</b></td>
-<td align="right">374</td>
+<td align="right">373</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/SummerSec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SummerSec/ShiroAttack2"><b>SummerSec/ShiroAttack2</b></a><br><sub>shiro反序列化漏洞综合利用（仅限授权测试使用）</sub></td>
-<td align="right"><b>2,653</b></td>
+<td align="right"><b>2,654</b></td>
 <td align="right">292</td>
 <td>Java</td>
 </tr>
@@ -758,7 +758,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 2,653 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 2,654 stars; 150 attributed candidates are tracked.
 - 117 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

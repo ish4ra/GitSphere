@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 796</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/pamburus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pamburus/hl"><b>pamburus/hl</b></a><br><sub>A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format.</sub></td>
-<td align="right"><b>3,370</b></td>
-<td align="right">84</td>
+<td align="right"><b>3,373</b></td>
+<td align="right">85</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -95,8 +95,8 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/s3rius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/s3rius/FastAPI-template"><b>s3rius/FastAPI-template</b></a><br><sub>Feature rich robust FastAPI template.</sub></td>
-<td align="right"><b>2,840</b></td>
-<td align="right">240</td>
+<td align="right"><b>2,839</b></td>
+<td align="right">239</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><img src="https://github.com/dreikanter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreikanter/ruby-bookmarks"><b>dreikanter/ruby-bookmarks</b></a><br><sub>Ruby and Ruby on Rails bookmarks collection</sub></td>
 <td align="right"><b>2,303</b></td>
-<td align="right">340</td>
+<td align="right">339</td>
 <td>—</td>
 </tr>
 <tr>

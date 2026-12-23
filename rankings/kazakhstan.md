@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 778</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,15 +53,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/adilkhash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adilkhash/Data-Engineering-HowTo"><b>adilkhash/Data-Engineering-HowTo</b></a><br><sub>A list of useful resources to learn Data Engineering from scratch</sub></td>
-<td align="right"><b>4,056</b></td>
+<td align="right"><b>4,057</b></td>
 <td align="right">575</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/asm"><b>0xAX/asm</b></a><br><sub>Learning assembly for Linux x86&#95;64</sub></td>
-<td align="right"><b>3,691</b></td>
-<td align="right">395</td>
+<td align="right"><b>3,690</b></td>
+<td align="right">396</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/fnc12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fnc12/sqlite_orm"><b>fnc12/sqlite&#95;orm</b></a><br><sub>❤️ SQLite ORM light header only library for modern C++</sub></td>
-<td align="right"><b>2,704</b></td>
+<td align="right"><b>2,705</b></td>
 <td align="right">341</td>
 <td>C++</td>
 </tr>
@@ -737,7 +737,7 @@
 | JavaScript | 11 | █████▌ | 6.2k | #14 <a href="https://github.com/raindropio/app">raindropio/app</a> |
 | Kotlin | 9 | ████▌ | 7.2k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
 | C | 6 | ███ | 23k | #2 <a href="https://github.com/henrypp/memreduct">henrypp/memreduct</a> |
-| Shell | 6 | ███ | 8.2k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |
+| Shell | 6 | ███ | 8.1k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |
 | Swift | 5 | ██▌ | 4.5k | #7 <a href="https://github.com/artemnovichkov/iOS-11-by-Examples">artemnovichkov/iOS-11-by-Examples</a> |
 | Go | 4 | ██ | 2.9k | #10 <a href="https://github.com/0xAX/go-algorithms">0xAX/go-algorithms</a> |
 | Java | 4 | ██ | 1.6k | #36 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |

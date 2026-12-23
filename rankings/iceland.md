@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 717</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 724</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,28 +53,28 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/EhViewer-NekoInverter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EhViewer-NekoInverter/EhViewer"><b>EhViewer-NekoInverter/EhViewer</b></a><br><sub>🥥 A fork of EhViewer, feature requests are not accepted. Forked from https://gitlab.com/NekoInverter/EhViewer</sub></td>
-<td align="right"><b>3,903</b></td>
+<td align="right"><b>3,909</b></td>
 <td align="right">180</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/sveinbjornt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sveinbjornt/Platypus"><b>sveinbjornt/Platypus</b></a><br><sub>Create native macOS applications from command line scripts.</sub></td>
-<td align="right"><b>3,473</b></td>
+<td align="right"><b>3,471</b></td>
 <td align="right">200</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/imbue-bit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbue-bit/AlphaGPT"><b>imbue-bit/AlphaGPT</b></a><br><sub>基于深度强化学习的开源自动因子工厂。</sub></td>
-<td align="right"><b>3,348</b></td>
-<td align="right">3,251</td>
+<td align="right"><b>3,379</b></td>
+<td align="right">3,287</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/unidoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unidoc/unipdf"><b>unidoc/unipdf</b></a><br><sub>Golang PDF library for creating and processing PDF files (pure go)</sub></td>
-<td align="right"><b>3,137</b></td>
+<td align="right"><b>3,136</b></td>
 <td align="right">278</td>
 <td>Go</td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/HermannBjorgvin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HermannBjorgvin/Clawdmeter"><b>HermannBjorgvin/Clawdmeter</b></a><br><sub>ESP32 display that shows you your Claude Code usage</sub></td>
-<td align="right"><b>2,437</b></td>
+<td align="right"><b>2,439</b></td>
 <td align="right">435</td>
 <td>C</td>
 </tr>
@@ -745,7 +745,7 @@
 | Clojure | 3 | █▌ | 8.2k | #3 <a href="https://github.com/technomancy/leiningen">technomancy/leiningen</a> |
 | No language detected | 3 | █▌ | 3.5k | #10 <a href="https://github.com/technomancy/emacs-starter-kit">technomancy/emacs-starter-kit</a> |
 | HTML | 3 | █▌ | 1.4k | #31 <a href="https://github.com/jh3y/driveway">jh3y/driveway</a> |
-| Kotlin | 2 | █ | 4.3k | #5 <a href="https://github.com/EhViewer-NekoInverter/EhViewer">EhViewer-NekoInverter/EhViewer</a> |
+| Kotlin | 2 | █ | 4.4k | #5 <a href="https://github.com/EhViewer-NekoInverter/EhViewer">EhViewer-NekoInverter/EhViewer</a> |
 | C | 2 | █ | 2.9k | #11 <a href="https://github.com/HermannBjorgvin/Clawdmeter">HermannBjorgvin/Clawdmeter</a> |
 | Java | 2 | █ | 424 | #80 <a href="https://github.com/penguin-statistics/backend">penguin-statistics/backend</a> |
 | SCSS | 1 | ▌ | 1.8k | #13 <a href="https://github.com/jh3y/whirl">jh3y/whirl</a> |

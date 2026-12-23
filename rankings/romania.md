@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 844</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 852</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,14 +179,14 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/axnsan12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axnsan12/drf-yasg"><b>axnsan12/drf-yasg</b></a><br><sub>Automated generation of real Swagger/OpenAPI 2.0 schemas from Django REST Framework code.</sub></td>
-<td align="right"><b>3,547</b></td>
+<td align="right"><b>3,548</b></td>
 <td align="right">441</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/design-md-chrome"><b>bergside/design-md-chrome</b></a><br><sub>Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on Type…</sub></td>
-<td align="right"><b>3,286</b></td>
+<td align="right"><b>3,289</b></td>
 <td align="right">348</td>
 <td>JavaScript</td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/awesome-advent-of-code"><b>Bogdanp/awesome-advent-of-code</b></a> <sub>archived</sub><br><sub>A collection of awesome resources related to the yearly Advent of Code challenge.</sub></td>
-<td align="right"><b>3,236</b></td>
+<td align="right"><b>3,237</b></td>
 <td align="right">943</td>
 <td>Markdown</td>
 </tr>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/cretueusebiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cretueusebiu/laravel-vue-spa"><b>cretueusebiu/laravel-vue-spa</b></a><br><sub>A Laravel-Vue SPA starter kit.</sub></td>
 <td align="right"><b>3,013</b></td>
-<td align="right">921</td>
+<td align="right">920</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/vladmihalcea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vladmihalcea/hypersistence-utils"><b>vladmihalcea/hypersistence-utils</b></a><br><sub>The Hypersistence Utils library (previously known as Hibernate Types) gives you Spring and Hibernate utilities that can…</sub></td>
-<td align="right"><b>2,675</b></td>
+<td align="right"><b>2,676</b></td>
 <td align="right">398</td>
 <td>Java</td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/typeui"><b>bergside/typeui</b></a><br><sub>Build better UI with AI</sub></td>
-<td align="right"><b>2,325</b></td>
+<td align="right"><b>2,326</b></td>
 <td align="right">164</td>
 <td>TypeScript</td>
 </tr>

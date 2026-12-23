@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 875</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/agucova"><img src="https://avatars.githubusercontent.com/u/4694408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agucova"><b>Agustín Covarrubias</b></a><br><sub>&#64;agucova</sub></td>
-<td align="right"><b>432</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">158</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
@@ -744,7 +744,7 @@
 | 110 | [Esteban Miño](https://github.com/estebanmino) <sub>&#64;estebanmino</sub> | **144** | 54 | <sub>Chile</sub> |
 | 111 | [Felipe Alfonso](https://github.com/bitnenfer) <sub>&#64;bitnenfer</sub> | **144** | 44 | <sub>Chile</sub> |
 | 112 | [Alvaro Carril](https://github.com/acarril) <sub>&#64;acarril</sub> | **141** | 71 | <sub>Chile</sub> |
-| 113 | [Jaime Rehbein](https://github.com/jaimerehbein) <sub>&#64;jaimerehbein</sub> | **139** | 174 | <sub>aysen</sub> |
+| 113 | [Jaime Rehbein](https://github.com/jaimerehbein) <sub>&#64;jaimerehbein</sub> | **140** | 174 | <sub>aysen</sub> |
 | 114 | [Matias Bensan](https://github.com/mbensan) <sub>&#64;mbensan</sub> | **137** | 116 | <sub>Viña del Mar, Chile</sub> |
 | 115 | [Nicolás Gómez](https://github.com/muZk) <sub>&#64;muZk</sub> | **137** | 56 | <sub>Chile</sub> |
 | 116 | [Fabian Alexis Bravo Abarca](https://github.com/FabianBravoA) <sub>&#64;FabianBravoA</sub> | **136** | 60 | <sub>Santiago, Chile</sub> |

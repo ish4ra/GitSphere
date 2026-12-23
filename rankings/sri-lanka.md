@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 858</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 867</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ravindu644.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ravindu644/Droidspaces-OSS"><b>ravindu644/Droidspaces-OSS</b></a><br><sub>A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero perfor…</sub></td>
-<td align="right"><b>3,782</b></td>
-<td align="right">369</td>
+<td align="right"><b>3,792</b></td>
+<td align="right">367</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -67,21 +67,21 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/Worklenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Worklenz/worklenz"><b>Worklenz/worklenz</b></a><br><sub>All in one project management tool for efficient teams</sub></td>
-<td align="right"><b>3,333</b></td>
-<td align="right">407</td>
+<td align="right"><b>3,334</b></td>
+<td align="right">408</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/CutWire-Studios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CutWire-Studios/Drift"><b>CutWire-Studios/Drift</b></a><br><sub>Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.</sub></td>
-<td align="right"><b>2,655</b></td>
+<td align="right"><b>2,662</b></td>
 <td align="right">239</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/xCuri0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xCuri0/ReBarUEFI"><b>xCuri0/ReBarUEFI</b></a><br><sub>Resizable BAR for (almost) any UEFI system</sub></td>
-<td align="right"><b>2,630</b></td>
+<td align="right"><b>2,633</b></td>
 <td align="right">131</td>
 <td>C</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 27 | ████████ | 23k | #2 <a href="https://github.com/InukaAsith/TwinDesk">InukaAsith/TwinDesk</a> |
 | Python | 14 | ████▏ | 8.4k | #12 <a href="https://github.com/mmz-001/knowledge_gpt">mmz-001/knowledge&#95;gpt</a> |
-| TypeScript | 8 | ██▍ | 7.3k | #7 <a href="https://github.com/Worklenz/worklenz">Worklenz/worklenz</a> |
+| TypeScript | 8 | ██▍ | 7.4k | #7 <a href="https://github.com/Worklenz/worklenz">Worklenz/worklenz</a> |
 | No language detected | 8 | ██▍ | 6.6k | #6 <a href="https://github.com/chanakaudaya/solution-architecture-patterns">chanakaudaya/solution-architecture-patt…</a> |
 | C# | 6 | █▊ | 2.0k | #38 <a href="https://github.com/theRealUnd3rdog/Godot_Noshot_Controller">theRealUnd3rdog/Godot&#95;Noshot&#95;Controller</a> |
 | Shell | 4 | █▏ | 6.5k | #3 <a href="https://github.com/lakinduakash/linux-wifi-hotspot">lakinduakash/linux-wifi-hotspot</a> |

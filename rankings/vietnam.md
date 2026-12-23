@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,63 +158,63 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/windwp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/windwp/nvim-autopairs"><b>windwp/nvim-autopairs</b></a><br><sub>autopairs for neovim written in lua</sub></td>
-<td align="right"><b>4,116</b></td>
+<td align="right"><b>4,117</b></td>
 <td align="right">149</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/pnnbao97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pnnbao97/VieNeu-TTS"><b>pnnbao97/VieNeu-TTS</b></a><br><sub>Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản…</sub></td>
-<td align="right"><b>3,944</b></td>
-<td align="right">1,165</td>
+<td align="right"><b>3,969</b></td>
+<td align="right">1,172</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/duongductrong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/duongductrong/Snapzy"><b>duongductrong/Snapzy</b></a><br><sub>An open-source native macOS screenshot and screen recording app. A CleanShot X alternative.</sub></td>
-<td align="right"><b>3,783</b></td>
-<td align="right">227</td>
+<td align="right"><b>3,791</b></td>
+<td align="right">230</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/nextlevelbuilder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nextlevelbuilder/goclaw"><b>nextlevelbuilder/goclaw</b></a><br><sub>GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. Depl…</sub></td>
-<td align="right"><b>3,743</b></td>
+<td align="right"><b>3,744</b></td>
 <td align="right">1,118</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Elaina69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Elaina69/Yes-Steve-Model-Repo"><b>Elaina69/Yes-Steve-Model-Repo</b></a><br><sub>YSM models I collected from various sources, free to use. Please join YSM discord server if you have any question:</sub></td>
-<td align="right"><b>3,738</b></td>
+<td align="right"><b>3,737</b></td>
 <td align="right">398</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/tamnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tamnd/kage"><b>tamnd/kage</b></a><br><sub>Shadow any website for offline viewing, with the JavaScript stripped out</sub></td>
-<td align="right"><b>3,581</b></td>
-<td align="right">136</td>
-<td>Go</td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><img src="https://github.com/maxrave-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maxrave-dev/kotlin-footguns"><b>maxrave-dev/kotlin-footguns</b></a><br><sub>Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a pro…</sub></td>
-<td align="right"><b>3,575</b></td>
+<td align="right"><b>3,614</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">26</td>
+<td><img src="https://github.com/tamnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tamnd/kage"><b>tamnd/kage</b></a><br><sub>Shadow any website for offline viewing, with the JavaScript stripped out</sub></td>
+<td align="right"><b>3,582</b></td>
+<td align="right">136</td>
+<td>Go</td>
+</tr>
+<tr>
 <td align="right">27</td>
 <td><img src="https://github.com/vietanhdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vietanhdev/anylabeling"><b>vietanhdev/anylabeling</b></a><br><sub>Effortless AI-assisted data labeling with AI support from YOLO, Segment Anything (SAM+SAM2/2.1+SAM3), MobileSAM!!</sub></td>
-<td align="right"><b>3,547</b></td>
+<td align="right"><b>3,548</b></td>
 <td align="right">359</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/pass-with-high-score.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pass-with-high-score/blockads-android"><b>pass-with-high-score/blockads-android</b></a><br><sub>Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.</sub></td>
-<td align="right"><b>3,109</b></td>
+<td align="right"><b>3,117</b></td>
 <td align="right">198</td>
 <td>Kotlin</td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/khang-nd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khang-nd/7.css"><b>khang-nd/7.css</b></a><br><sub>A JS-independent, tree-shakeable CSS framework for building faithful recreations of the Windows 7 UI.</sub></td>
-<td align="right"><b>2,510</b></td>
+<td align="right"><b>2,509</b></td>
 <td align="right">127</td>
 <td>SCSS</td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/shirai91.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shirai91/nx2android"><b>shirai91/nx2android</b></a><br><sub>A compatibility layer for porting Switch games to Android, one game at a time</sub></td>
-<td align="right"><b>2,453</b></td>
+<td align="right"><b>2,458</b></td>
 <td align="right">329</td>
 <td>C</td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/mrgoonie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrgoonie/claudekit-skills"><b>mrgoonie/claudekit-skills</b></a><br><sub>All powerful skills of ClaudeKit.cc!</sub></td>
 <td align="right"><b>2,265</b></td>
-<td align="right">420</td>
+<td align="right">418</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 | HTML | 3 | █▍ | 5.7k | #29 <a href="https://github.com/anonystick/anonystick">anonystick/anonystick</a> |
 | PHP | 3 | █▍ | 4.6k | #51 <a href="https://github.com/anhskohbo/no-captcha">anhskohbo/no-captcha</a> |
 | Lua | 2 | ▉ | 6.3k | #20 <a href="https://github.com/windwp/nvim-autopairs">windwp/nvim-autopairs</a> |
-| Swift | 2 | ▉ | 4.8k | #22 <a href="https://github.com/duongductrong/Snapzy">duongductrong/Snapzy</a> |
+| Swift | 2 | ▉ | 4.9k | #22 <a href="https://github.com/duongductrong/Snapzy">duongductrong/Snapzy</a> |
 | Shell | 2 | ▉ | 2.9k | #49 <a href="https://github.com/tungbq/devops-basics">tungbq/devops-basics</a> |
 | C++ | 2 | ▉ | 2.1k | #88 <a href="https://github.com/truong-bui/AsyncLoadingScreen">truong-bui/AsyncLoadingScreen</a> |
 | TeX | 1 | ▌ | 14k | #6 <a href="https://github.com/tuhdo/os01">tuhdo/os01</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1444,9 +1444,9 @@
 | 786 | [Deiber Chacón](https://github.com/deiberchacon) <sub>&#64;deiberchacon</sub> | **9** | 33 | <sub>Costa Rica</sub> |
 | 787 | [Juanpa Quesada Caballero](https://github.com/JuanpaQC) <sub>&#64;JuanpaQC</sub> | **9** | 33 | <sub>San Carlos, Costa Rica</sub> |
 | 788 | [Glend Rojas](https://github.com/Glend-2003) <sub>&#64;Glend-2003</sub> | **9** | 32 | <sub>Costa Rica</sub> |
-| 789 | [Elías Ramírez-Hernández](https://github.com/EliPoli64) <sub>&#64;EliPoli64</sub> | **9** | 28 | <sub>Costa Rica</sub> |
-| 790 | [Isaac Solano](https://github.com/isaacSolano) <sub>&#64;isaacSolano</sub> | **9** | 28 | <sub>Heredia, Costa Rica.</sub> |
-| 791 | [Matteo Quesada](https://github.com/quesadx) <sub>&#64;quesadx</sub> | **9** | 28 | <sub>Costa Rica</sub> |
+| 789 | [Matteo Quesada](https://github.com/quesadx) <sub>&#64;quesadx</sub> | **9** | 29 | <sub>Costa Rica</sub> |
+| 790 | [Elías Ramírez-Hernández](https://github.com/EliPoli64) <sub>&#64;EliPoli64</sub> | **9** | 28 | <sub>Costa Rica</sub> |
+| 791 | [Isaac Solano](https://github.com/isaacSolano) <sub>&#64;isaacSolano</sub> | **9** | 28 | <sub>Heredia, Costa Rica.</sub> |
 | 792 | [Tayro Arce](https://github.com/tayroarce-lab) <sub>&#64;tayroarce-lab</sub> | **9** | 28 | <sub>Costa Rica</sub> |
 | 793 | [Tony Ramírez](https://github.com/RyuKing04) <sub>&#64;RyuKing04</sub> | **9** | 27 | <sub>Costa Rica</sub> |
 | 794 | [María José Cortés](https://github.com/Cortes-Maria) <sub>&#64;Cortes-Maria</sub> | **9** | 26 | <sub>Costa Rica</sub> |

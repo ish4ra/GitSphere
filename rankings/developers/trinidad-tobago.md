@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 854</sub> | <a href="../contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟢 325</sub></a> |
+| <a href="../trinidad-tobago.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 854</sub> | <a href="../contributors/trinidad-tobago.md">🔥<br><sub>Contributors</sub><br><sub>🟢 326</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,24 +332,24 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/benforeva"><img src="https://avatars.githubusercontent.com/u/1887535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benforeva"><b>Andre Dickson</b></a><br><sub>&#64;benforeva</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">27</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/TevinAchong"><img src="https://avatars.githubusercontent.com/u/29055080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TevinAchong"><b>Tevin Achong</b></a><br><sub>&#64;TevinAchong</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">43</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/fromdev"><img src="https://avatars.githubusercontent.com/u/2577962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fromdev"><b>Sachin Joshi</b></a><br><sub>&#64;fromdev</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">39</td>
 <td><sub>SFO</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/benforeva"><img src="https://avatars.githubusercontent.com/u/1887535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benforeva"><b>Andre Dickson</b></a><br><sub>&#64;benforeva</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">27</td>
+<td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -451,44 +451,44 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/s-marcelle"><img src="https://avatars.githubusercontent.com/u/8363454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s-marcelle"><b>Sherwin Marcelle</b></a><br><sub>&#64;s-marcelle</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">25</td>
-<td><sub>Trinidad and Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/DNoel26"><img src="https://avatars.githubusercontent.com/u/59779922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DNoel26"><b>Darnell Noel</b></a><br><sub>&#64;DNoel26</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">23</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/johnny-kyllah"><img src="https://avatars.githubusercontent.com/u/95767527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnny-kyllah"><b>Marlon</b></a><br><sub>&#64;johnny-kyllah</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">7</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/uelSmall"><img src="https://avatars.githubusercontent.com/u/600903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uelSmall"><b>U&#39;el Azdrian Small</b></a><br><sub>&#64;uelSmall</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">48</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/andelh"><img src="https://avatars.githubusercontent.com/u/9642862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andelh"><b>Andel Husbands</b></a><br><sub>&#64;andelh</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">34</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/cjwd"><img src="https://avatars.githubusercontent.com/u/2500771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cjwd"><b>Chinara James</b></a><br><sub>&#64;cjwd</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">32</td>
+<td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/s-marcelle"><img src="https://avatars.githubusercontent.com/u/8363454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s-marcelle"><b>Sherwin Marcelle</b></a><br><sub>&#64;s-marcelle</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">25</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>

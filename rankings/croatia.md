@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 794</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_chat_application"><b>adrianhajdin/project&#95;chat&#95;application</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real…</sub></td>
-<td align="right"><b>4,127</b></td>
+<td align="right"><b>4,128</b></td>
 <td align="right">1,854</td>
 <td>JavaScript</td>
 </tr>
@@ -94,23 +94,23 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/Source-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm"><b>Source-Robotics/PAROL6-Desktop-robot-arm</b></a><br><sub>PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions.</sub></td>
+<td align="right"><b>3,666</b></td>
+<td align="right">434</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">12</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/portfolio"><b>adrianhajdin/portfolio</b></a><br><sub>Modern &amp; Minimal JS Mastery Portfolio</sub></td>
 <td align="right"><b>3,651</b></td>
 <td align="right">785</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">12</td>
-<td><img src="https://github.com/Source-Robotics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm"><b>Source-Robotics/PAROL6-Desktop-robot-arm</b></a><br><sub>PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions.</sub></td>
-<td align="right"><b>3,599</b></td>
-<td align="right">424</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Megabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Megabit/Blazorise"><b>Megabit/Blazorise</b></a><br><sub>Blazorise is a component library built on top of Blazor with support for CSS frameworks like Bootstrap, Tailwind, Bulma…</sub></td>
 <td align="right"><b>3,538</b></td>
-<td align="right">531</td>
+<td align="right">530</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/banking"><b>adrianhajdin/banking</b></a><br><sub>Horizon is a modern banking platform for everyone.</sub></td>
-<td align="right"><b>3,244</b></td>
-<td align="right">1,013</td>
+<td align="right"><b>3,246</b></td>
+<td align="right">1,015</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_syncfusion_dashboard"><b>adrianhajdin/project&#95;syncfusion&#95;dashboard</b></a><br><sub>This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a an a…</sub></td>
 <td align="right"><b>3,118</b></td>
-<td align="right">1,057</td>
+<td align="right">1,056</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -158,21 +158,21 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/healthcare"><b>adrianhajdin/healthcare</b></a><br><sub>Build a healthcare platform that streamlines patient registration, appointment scheduling, and medical records, and lea…</sub></td>
-<td align="right"><b>2,711</b></td>
+<td align="right"><b>2,712</b></td>
 <td align="right">766</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_hoobank"><b>adrianhajdin/project&#95;hoobank</b></a><br><sub>Modern UI/UX website using React.js &amp; Tailwind CSS</sub></td>
-<td align="right"><b>2,612</b></td>
+<td align="right"><b>2,611</b></td>
 <td align="right">894</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/stamparm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stamparm/ipsum"><b>stamparm/ipsum</b></a><br><sub>Daily feed of bad IPs (with blacklist hit scores)</sub></td>
-<td align="right"><b>2,460</b></td>
+<td align="right"><b>2,462</b></td>
 <td align="right">182</td>
 <td>—</td>
 </tr>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/ecommerce_sanity_stripe"><b>adrianhajdin/ecommerce&#95;sanity&#95;stripe</b></a><br><sub>Modern Full Stack ECommerce Application with Stripe</sub></td>
 <td align="right"><b>2,320</b></td>
-<td align="right">692</td>
+<td align="right">691</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 42 | ████████ | 81k | #3 <a href="https://github.com/adrianhajdin/project_3D_developer_portfolio">adrianhajdin/project&#95;3D&#95;developer&#95;portf…</a> |
-| TypeScript | 17 | ███▎ | 28k | #11 <a href="https://github.com/adrianhajdin/portfolio">adrianhajdin/portfolio</a> |
+| TypeScript | 17 | ███▎ | 28k | #12 <a href="https://github.com/adrianhajdin/portfolio">adrianhajdin/portfolio</a> |
 | Python | 9 | █▊ | 20k | #2 <a href="https://github.com/stamparm/maltrail">stamparm/maltrail</a> |
 | PHP | 4 | ▊ | 6.3k | #17 <a href="https://github.com/teamtnt/tntsearch">teamtnt/tntsearch</a> |
 | No language detected | 3 | ▋ | 26k | #1 <a href="https://github.com/the-shop/mitnc">the-shop/mitnc</a> |

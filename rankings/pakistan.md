@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 870</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 879</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/JinaClip"><b>AhmadHassan-BTed/JinaClip</b></a><br><sub>Professional-grade, local-first browser extension that transforms any webpage into high-fidelity, LLM-friendly Markdown…</sub></td>
-<td align="right"><b>4,111</b></td>
+<td align="right"><b>4,114</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/PortfolioWebsite"><b>AhmadHassan-BTed/PortfolioWebsite</b></a><br><sub>My personal website showcasing my work in Software Engineering and Graphic Design. A simple, multi-page static site bui…</sub></td>
-<td align="right"><b>3,908</b></td>
+<td align="right"><b>3,909</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
@@ -291,21 +291,21 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/Parchment"><b>AhmadHassan-BTed/Parchment</b></a><br><sub>A soulful, production-grade PDF reader for Android featuring a &quot;Warm Paper&quot; aesthetic, gesture-driven interface, and a…</sub></td>
-<td align="right"><b>3,565</b></td>
+<td align="right"><b>3,568</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/tkarim45.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tkarim45/Beginner-Data-Science-Projects"><b>tkarim45/Beginner-Data-Science-Projects</b></a><br><sub>This repository is a curated collection of hands-on data science projects tailored for beginners. Whether you&#39;re just s…</sub></td>
-<td align="right"><b>3,433</b></td>
-<td align="right">616</td>
+<td align="right"><b>3,434</b></td>
+<td align="right">615</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Ovi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ovi/DummyJSON"><b>Ovi/DummyJSON</b></a><br><sub>DummyJSON.com provides different types of REST Endpoints filled with JSON data which you can use in developing the fron…</sub></td>
-<td align="right"><b>3,011</b></td>
+<td align="right"><b>3,010</b></td>
 <td align="right">319</td>
 <td>EJS</td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/saifyxpro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saifyxpro/HeadlessX"><b>saifyxpro/HeadlessX</b></a><br><sub>The undetected self-hosted browser automation platform. Powered by Camoufox (Firefox) for 0% detection rates. Built for…</sub></td>
-<td align="right"><b>2,379</b></td>
+<td align="right"><b>2,380</b></td>
 <td align="right">286</td>
 <td>TypeScript</td>
 </tr>

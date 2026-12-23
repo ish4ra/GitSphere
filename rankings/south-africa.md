@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 788</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 796</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/limbopro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/limbopro/Profiles4limbo"><b>limbopro/Profiles4limbo</b></a><br><sub>毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。</sub></td>
-<td align="right"><b>3,592</b></td>
+<td align="right"><b>3,593</b></td>
 <td align="right">242</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Trixarian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Trixarian/NetherSX2-patch"><b>Trixarian/NetherSX2-patch</b></a><br><sub>Continuation of NetherSX2 based on AetherSX2 4248</sub></td>
-<td align="right"><b>2,884</b></td>
+<td align="right"><b>2,892</b></td>
 <td align="right">110</td>
 <td>HTML</td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/TCNOco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TCNOco/TcNo-Acc-Switcher"><b>TCNOco/TcNo-Acc-Switcher</b></a><br><sub>A Super-fast account switcher for Steam, Battle.net, Epic Games, Origin, Riot, Ubisoft and many others!</sub></td>
-<td align="right"><b>2,427</b></td>
+<td align="right"><b>2,429</b></td>
 <td align="right">169</td>
 <td>Go</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 892</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">57</td>
-<td><sub>Dublin, Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/rougeth"><img src="https://avatars.githubusercontent.com/u/431892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rougeth"><b>Marco Rougeth</b></a><br><sub>&#64;rougeth</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">62</td>
 <td><sub>Dublin</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
+<td align="right"><b>425</b></td>
+<td align="right">57</td>
+<td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -873,11 +873,11 @@
 | 239 | [Cássio Molin](https://github.com/cassiomolin) <sub>&#64;cassiomolin</sub> | **152** | 14 | <sub>Dublin, Ireland</sub> |
 | 240 | [Massimiliano Pronesti](https://github.com/mspronesti) <sub>&#64;mspronesti</sub> | **150** | 42 | <sub>Dublin, Ireland</sub> |
 | 241 | [Andrew Maguire](https://github.com/andrewm4894) <sub>&#64;andrewm4894</sub> | **149** | 160 | <sub>Dublin, Ireland</sub> |
-| 242 | [Oguzhan](https://github.com/oguzhane) <sub>&#64;oguzhane</sub> | **148** | 77 | <sub>Dublin</sub> |
-| 243 | [Raul Portales](https://github.com/plattysoft) <sub>&#64;plattysoft</sub> | **148** | 29 | <sub>Dublin</sub> |
-| 244 | [Gustavo Pagani](https://github.com/luizgrp) <sub>&#64;luizgrp</sub> | **148** | 11 | <sub>Dublin, Ireland</sub> |
-| 245 | [Bruno Meilick](https://github.com/bnomei) <sub>&#64;bnomei</sub> | **147** | 147 | <sub>Ireland</sub> |
-| 246 | [Le-Nam Tran](https://github.com/tranlenam) <sub>&#64;tranlenam</sub> | **147** | 34 | <sub>Dublin Ireland</sub> |
+| 242 | [Raul Portales](https://github.com/plattysoft) <sub>&#64;plattysoft</sub> | **148** | 29 | <sub>Dublin</sub> |
+| 243 | [Gustavo Pagani](https://github.com/luizgrp) <sub>&#64;luizgrp</sub> | **148** | 11 | <sub>Dublin, Ireland</sub> |
+| 244 | [Bruno Meilick](https://github.com/bnomei) <sub>&#64;bnomei</sub> | **147** | 147 | <sub>Ireland</sub> |
+| 245 | [Le-Nam Tran](https://github.com/tranlenam) <sub>&#64;tranlenam</sub> | **147** | 34 | <sub>Dublin Ireland</sub> |
+| 246 | [Oguzhan](https://github.com/oguzhane) <sub>&#64;oguzhane</sub> | **146** | 77 | <sub>Dublin</sub> |
 | 247 | [Eugene Kenny](https://github.com/eugeneius) <sub>&#64;eugeneius</sub> | **146** | 74 | <sub>Dublin, Ireland</sub> |
 | 248 | [Akshay Katyal](https://github.com/MrDHat) <sub>&#64;MrDHat</sub> | **146** | 59 | <sub>Dublin, Ireland</sub> |
 | 249 | [Andressa Cabistani](https://github.com/andressadotpy) <sub>&#64;andressadotpy</sub> | **146** | 44 | <sub>Waterford, Ireland</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 932</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 941</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,21 +130,21 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/bangtutorial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bangtutorial/bang-motion"><b>bangtutorial/bang-motion</b></a><br><sub>Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that…</sub></td>
-<td align="right"><b>3,898</b></td>
-<td align="right">471</td>
+<td align="right"><b>3,909</b></td>
+<td align="right">473</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/stisla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stisla/stisla"><b>stisla/stisla</b></a><br><sub>Component library built on constraint.</sub></td>
-<td align="right"><b>3,761</b></td>
+<td align="right"><b>3,762</b></td>
 <td align="right">888</td>
 <td>CSS</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/anggrayudi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anggrayudi/android-hidden-api"><b>anggrayudi/android-hidden-api</b></a><br><sub>A library that provides access to Android hidden APIs and internal resources.</sub></td>
-<td align="right"><b>3,624</b></td>
+<td align="right"><b>3,623</b></td>
 <td align="right">647</td>
 <td>Java</td>
 </tr>
@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/tegal1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tegal1337/CiLocks"><b>tegal1337/CiLocks</b></a><br><sub>Crack Interface lockscreen, Metasploit and More Android/IOS Hacking</sub></td>
-<td align="right"><b>3,501</b></td>
-<td align="right">648</td>
+<td align="right"><b>3,504</b></td>
+<td align="right">649</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -173,13 +173,13 @@
 <td align="right">22</td>
 <td><img src="https://github.com/theodorusclarence.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theodorusclarence/ts-nextjs-tailwind-starter"><b>theodorusclarence/ts-nextjs-tailwind-starter</b></a><br><sub>🔋 Next.js + Tailwind CSS + TypeScript starter and boilerplate packed with useful development features</sub></td>
 <td align="right"><b>3,399</b></td>
-<td align="right">609</td>
+<td align="right">608</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/dwisiswant0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwisiswant0/awesome-oneliner-bugbounty"><b>dwisiswant0/awesome-oneliner-bugbounty</b></a><br><sub>A collection of awesome one-liner scripts especially for bug bounty tips.</sub></td>
-<td align="right"><b>3,225</b></td>
+<td align="right"><b>3,227</b></td>
 <td align="right">625</td>
 <td>—</td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/zuramai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuramai/mazer"><b>zuramai/mazer</b></a><br><sub>Free and Open-source Bootstrap 5 Admin Dashboard Template and Landing Page</sub></td>
-<td align="right"><b>3,113</b></td>
+<td align="right"><b>3,112</b></td>
 <td align="right">987</td>
 <td>HTML</td>
 </tr>
@@ -207,8 +207,8 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/deep-eye"><b>zakirkun/deep-eye</b></a><br><sub>Deep Eye orchestrates multiple AI providers (OpenAI, Claude, Grok, Gemini, OLLAMA, Groq, Mistral, OpenRouter, LiteLLM,…</sub></td>
-<td align="right"><b>2,976</b></td>
-<td align="right">573</td>
+<td align="right"><b>2,982</b></td>
+<td align="right">574</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rmyndharis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rmyndharis/antigravity-skills"><b>rmyndharis/antigravity-skills</b></a><br><sub>A curated collection of Agent Skills for Google Antigravity</sub></td>
-<td align="right"><b>2,370</b></td>
+<td align="right"><b>2,386</b></td>
 <td align="right">326</td>
 <td>JavaScript</td>
 </tr>

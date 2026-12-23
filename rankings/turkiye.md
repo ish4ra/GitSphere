@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 788</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 796</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/bisguzar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bisguzar/twitter-scraper"><b>bisguzar/twitter-scraper</b></a> <sub>archived</sub><br><sub>Scrape the Twitter Frontend API without authentication.</sub></td>
-<td align="right"><b>4,006</b></td>
+<td align="right"><b>4,005</b></td>
 <td align="right">592</td>
 <td>Python</td>
 </tr>
@@ -263,15 +263,15 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/TizenTubeCobalt"><b>reisxd/TizenTubeCobalt</b></a><br><sub>Experience TizenTube on other devices that are not Tizen.</sub></td>
-<td align="right"><b>3,844</b></td>
-<td align="right">235</td>
+<td align="right"><b>3,854</b></td>
+<td align="right">238</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/sarpstar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarpstar/cinecode"><b>sarpstar/cinecode</b></a><br><sub>Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the…</sub></td>
-<td align="right"><b>3,566</b></td>
-<td align="right">580</td>
+<td align="right"><b>3,589</b></td>
+<td align="right">589</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -298,14 +298,14 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/athasdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/athasdev/athas"><b>athasdev/athas</b></a><br><sub>A lightweight, cross-platform code editor, written in Rust and drawn by the GPU with GPUI, with Git support, AI agents,…</sub></td>
-<td align="right"><b>3,366</b></td>
+<td align="right"><b>3,369</b></td>
 <td align="right">281</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/yusufyilmazfr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yusufyilmazfr/tasarim-desenleri-turkce-kaynak"><b>yusufyilmazfr/tasarim-desenleri-turkce-kaynak</b></a><br><sub>Türkçe kaynağa destek olması amacıyla oluşturulmuş bir kaynaktır. Konu anlatımının yanı sıra C#, Java, Go, Python, Kotl…</sub></td>
-<td align="right"><b>3,322</b></td>
+<td align="right"><b>3,321</b></td>
 <td align="right">443</td>
 <td>HTML</td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/KhazP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhazP/vibe-coding-prompt-template"><b>KhazP/vibe-coding-prompt-template</b></a><br><sub>Templates and workflow for generating PRDs, Tech Designs, and MVP and more using LLMs for AI IDEs</sub></td>
-<td align="right"><b>3,315</b></td>
+<td align="right"><b>3,314</b></td>
 <td align="right">394</td>
 <td>TypeScript</td>
 </tr>
@@ -333,14 +333,14 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/aspnetrun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aspnetrun/run-aspnetcore-microservices"><b>aspnetrun/run-aspnetcore-microservices</b></a><br><sub>Microservices on .NET platforms used ASP.NET Web API, Docker, RabbitMQ, MassTransit, Grpc, Yarp API Gateway, PostgreSQL…</sub></td>
-<td align="right"><b>3,281</b></td>
+<td align="right"><b>3,282</b></td>
 <td align="right">1,730</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/korcankaraokcu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/korcankaraokcu/PINCE"><b>korcankaraokcu/PINCE</b></a><br><sub>Reverse engineering tool for Linux</sub></td>
-<td align="right"><b>3,176</b></td>
+<td align="right"><b>3,177</b></td>
 <td align="right">194</td>
 <td>Python</td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/FurkanGozukara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FurkanGozukara/Stable-Diffusion"><b>FurkanGozukara/Stable-Diffusion</b></a><br><sub>FLUX, Stable Diffusion, SDXL, SD3, LoRA, Fine Tuning, DreamBooth, Training, Automatic1111, Forge WebUI, SwarmUI, DeepFa…</sub></td>
-<td align="right"><b>2,800</b></td>
+<td align="right"><b>2,801</b></td>
 <td align="right">376</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -382,15 +382,15 @@
 <tr>
 <td align="right">52</td>
 <td><img src="https://github.com/reisxd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reisxd/TizenTube"><b>reisxd/TizenTube</b></a><br><sub>A TizenBrew module to remove ads and add support for SponsorBlock for your Tizen TV.</sub></td>
-<td align="right"><b>2,701</b></td>
-<td align="right">305</td>
+<td align="right"><b>2,709</b></td>
+<td align="right">307</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/sarperavci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sarperavci/CloudflareBypassForScraping"><b>sarperavci/CloudflareBypassForScraping</b></a><br><sub>A cloudflare verification bypass script for webscraping</sub></td>
-<td align="right"><b>2,685</b></td>
-<td align="right">387</td>
+<td align="right"><b>2,687</b></td>
+<td align="right">388</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/tezc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tezc/sc"><b>tezc/sc</b></a><br><sub>Common libraries and data structures for C.</sub></td>
-<td align="right"><b>2,584</b></td>
+<td align="right"><b>2,586</b></td>
 <td align="right">300</td>
 <td>C</td>
 </tr>
@@ -416,22 +416,22 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><img src="https://github.com/erkamyaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erkamyaman/sleepytoken"><b>erkamyaman/sleepytoken</b></a><br><sub>Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</sub></td>
+<td align="right"><b>2,536</b></td>
+<td align="right">237</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/gkngkc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gkngkc/UnityStandaloneFileBrowser"><b>gkngkc/UnityStandaloneFileBrowser</b></a><br><sub>A native file browser for unity standalone platforms</sub></td>
 <td align="right"><b>2,456</b></td>
 <td align="right">365</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/erkamyaman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erkamyaman/sleepytoken"><b>erkamyaman/sleepytoken</b></a><br><sub>Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</sub></td>
-<td align="right"><b>2,452</b></td>
-<td align="right">227</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">59</td>
 <td><img src="https://github.com/Taiizor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Taiizor/ReaLTaiizor"><b>Taiizor/ReaLTaiizor</b></a><br><sub>ReaLTaiizor is a .NET WinForms control library that offers a wide range of components and is user-friendly and design-f…</sub></td>
-<td align="right"><b>2,447</b></td>
+<td align="right"><b>2,449</b></td>
 <td align="right">361</td>
 <td>C#</td>
 </tr>
@@ -466,14 +466,14 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/Tasshack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tasshack/dreame-vacuum"><b>Tasshack/dreame-vacuum</b></a><br><sub>Home Assistant integration for Dreame robot vacuums with map support</sub></td>
-<td align="right"><b>2,388</b></td>
-<td align="right">349</td>
+<td align="right"><b>2,390</b></td>
+<td align="right">350</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/agmmnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agmmnn/tauri-ui"><b>agmmnn/tauri-ui</b></a><br><sub>🦀 Tauri + shadcn/ui desktop app scaffolder with desktop-ready defaults and optional batteries. Supports: Vite, Next.js…</sub></td>
-<td align="right"><b>2,371</b></td>
+<td align="right"><b>2,373</b></td>
 <td align="right">138</td>
 <td>TypeScript</td>
 </tr>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/gokayfem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokayfem/glsl-studies"><b>gokayfem/glsl-studies</b></a><br><sub>1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atm…</sub></td>
+<td align="right"><b>2,302</b></td>
+<td align="right">241</td>
+<td>GLSL</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/huseyinbabal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huseyinbabal/taws"><b>huseyinbabal/taws</b></a><br><sub>Terminal UI for AWS (taws) - A terminal-based AWS resource viewer and manager</sub></td>
 <td align="right"><b>2,271</b></td>
 <td align="right">72</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/gokayfem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gokayfem/glsl-studies"><b>gokayfem/glsl-studies</b></a><br><sub>1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atm…</sub></td>
-<td align="right"><b>2,267</b></td>
-<td align="right">240</td>
-<td>GLSL</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -752,7 +752,7 @@
 | CSS | 1 | ▍ | 8.3k | #14 <a href="https://github.com/primefaces/primereact">primefaces/primereact</a> |
 | Swift | 1 | ▍ | 4.6k | #30 <a href="https://github.com/f/textream">f/textream</a> |
 | Ruby | 1 | ▍ | 4.5k | #31 <a href="https://github.com/seyhunak/twitter-bootstrap-rails">seyhunak/twitter-bootstrap-rails</a> |
-| GLSL | 1 | ▍ | 2.3k | #68 <a href="https://github.com/gokayfem/glsl-studies">gokayfem/glsl-studies</a> |
+| GLSL | 1 | ▍ | 2.3k | #67 <a href="https://github.com/gokayfem/glsl-studies">gokayfem/glsl-studies</a> |
 | Dart | 1 | ▍ | 1.8k | #92 <a href="https://github.com/Milad-Akarie/auto_route_library">Milad-Akarie/auto&#95;route&#95;library</a> |
 
 </details>

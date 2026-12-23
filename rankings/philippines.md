@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 876</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/JefMari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JefMari/awesome-wysiwyg-editors"><b>JefMari/awesome-wysiwyg-editors</b></a><br><sub>A curated list of awesome WYSIWYG Editors.</sub></td>
-<td align="right"><b>4,010</b></td>
+<td align="right"><b>4,011</b></td>
 <td align="right">268</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Kooha"><b>SeaDve/Kooha</b></a><br><sub>Elegantly record your screen</sub></td>
-<td align="right"><b>3,588</b></td>
+<td align="right"><b>3,590</b></td>
 <td align="right">109</td>
 <td>Rust</td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/junedomingo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/junedomingo/react-native-rename"><b>junedomingo/react-native-rename</b></a><br><sub>Rename react-native app with just one command</sub></td>
-<td align="right"><b>2,772</b></td>
+<td align="right"><b>2,771</b></td>
 <td align="right">265</td>
 <td>JavaScript</td>
 </tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/tyron12233.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tyron12233/CodeAssist"><b>tyron12233/CodeAssist</b></a><br><sub>An IDE for building Android applicatons on Android.</sub></td>
-<td align="right"><b>2,358</b></td>
+<td align="right"><b>2,362</b></td>
 <td align="right">469</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/benborla.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/benborla/mcp-server-mysql"><b>benborla/mcp-server-mysql</b></a><br><sub>A Model Context Protocol server that provides read-only access to MySQL databases. This server enables LLMs to inspect…</sub></td>
-<td align="right"><b>2,249</b></td>
+<td align="right"><b>2,250</b></td>
 <td align="right">274</td>
 <td>JavaScript</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 801</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 809</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/nem0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nem0/LumixEngine"><b>nem0/LumixEngine</b></a><br><sub>3D C++ Game Engine - yet another open source game engine</sub></td>
-<td align="right"><b>3,934</b></td>
+<td align="right"><b>3,935</b></td>
 <td align="right">449</td>
 <td>C++</td>
 </tr>
@@ -75,21 +75,21 @@
 <td align="right">8</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Calendar"><b>SimpleMobileTools/Simple-Calendar</b></a><br><sub>A simple calendar with events, tasks, customizable colors, widgets and no ads.</sub></td>
 <td align="right"><b>3,646</b></td>
-<td align="right">1,159</td>
+<td align="right">1,158</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/tomasklaen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasklaen/uosc"><b>tomasklaen/uosc</b></a><br><sub>Feature-rich minimalist proximity-based UI for MPV player.</sub></td>
-<td align="right"><b>3,587</b></td>
-<td align="right">120</td>
+<td align="right"><b>3,590</b></td>
+<td align="right">122</td>
 <td>Lua</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/dorny.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dorny/paths-filter"><b>dorny/paths-filter</b></a><br><sub>Conditionally run actions based on files modified by PR, feature branch or pushed commits</sub></td>
 <td align="right"><b>3,426</b></td>
-<td align="right">394</td>
+<td align="right">392</td>
 <td>TypeScript</td>
 </tr>
 <tr>

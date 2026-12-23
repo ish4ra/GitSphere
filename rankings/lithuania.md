@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 702</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/epic-spinners"><b>epicmaxco/epic-spinners</b></a><br><sub>Easy to use css spinners collection with Vue.js integration</sub></td>
-<td align="right"><b>3,910</b></td>
+<td align="right"><b>3,911</b></td>
 <td align="right">350</td>
 <td>Vue</td>
 </tr>
@@ -60,15 +60,15 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/viliusle.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/viliusle/miniPaint"><b>viliusle/miniPaint</b></a><br><sub>miniPaint - Free Online Photo &amp; Image Editor with Layers, PSD, AI</sub></td>
-<td align="right"><b>3,528</b></td>
-<td align="right">824</td>
+<td align="right"><b>3,531</b></td>
+<td align="right">823</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/aras-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aras-p/UnityGaussianSplatting"><b>aras-p/UnityGaussianSplatting</b></a><br><sub>Gaussian Splatting visualization for Unity</sub></td>
 <td align="right"><b>3,492</b></td>
-<td align="right">488</td>
+<td align="right">489</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/supercorp-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/supercorp-ai/supergateway"><b>supercorp-ai/supergateway</b></a><br><sub>MCP gateway, proxy and bridge: run stdio MCP servers over Streamable HTTP, SSE or WebSockets, and use remote MCP server…</sub></td>
-<td align="right"><b>3,085</b></td>
-<td align="right">284</td>
+<td align="right"><b>3,090</b></td>
+<td align="right">283</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/LiveHelperChat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LiveHelperChat/livehelperchat"><b>LiveHelperChat/livehelperchat</b></a><br><sub>Live Helper Chat - live support for your website. Featuring web and mobile apps, Voice &amp; Video &amp; ScreenShare. Supports…</sub></td>
 <td align="right"><b>2,261</b></td>
-<td align="right">745</td>
+<td align="right">746</td>
 <td>PHP</td>
 </tr>
 <tr>

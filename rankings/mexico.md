@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 811</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 816</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/BoxFactura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BoxFactura/pulltorefresh.js"><b>BoxFactura/pulltorefresh.js</b></a><br><sub>A quick and powerful plugin for your pull-to-refresh needs in your webapp.</sub></td>
-<td align="right"><b>3,994</b></td>
+<td align="right"><b>3,993</b></td>
 <td align="right">272</td>
 <td>JavaScript</td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/thepirat000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thepirat000/Audit.NET"><b>thepirat000/Audit.NET</b></a><br><sub>An extensible framework to audit executing operations in .NET</sub></td>
-<td align="right"><b>2,665</b></td>
+<td align="right"><b>2,666</b></td>
 <td align="right">327</td>
 <td>C#</td>
 </tr>

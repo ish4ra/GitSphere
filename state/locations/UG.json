@@ -6,9 +6,9 @@
 "terms": {"count":169,"fingerprint":"169:a9a09a29"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Uganda","kind":"organizations","queue":[{"metric":[191,381],"created":null,"cursor":null,"page":1},{"metric":[0,190],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T23:32:20.320Z","stats":{"splits":19,"leaves":18,"pages":18}},
+"active": {"term":"Uganda","kind":"organizations","queue":[{"metric":[24,47],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T23:32:20.320Z","stats":{"splits":22,"leaves":21,"pages":21}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":259,"pages":206,"accounts":8142},
+"stats": {"requests":265,"pages":209,"accounts":8150},
 "updatedAt": "2026-12-21T23:32:20.320Z"
 }

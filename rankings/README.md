@@ -73,7 +73,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 20 | 🇿🇲 [Zambia](./zambia.md) | 🟡 100 | 7.7k | <sub>malgamves/CommunityWriterPrograms · ★ 4.2k</sub> |
 | 21 | 🇿🇼 [Zimbabwe](./zimbabwe.md) | 🟡 100 | 7.5k | <sub>MalvinTechInfo/MALVIN-XD · ★ 1.6k</sub> |
 | 22 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 100 | 7.4k | <sub>DivinPrince/quickinbox · ★ 447</sub> |
-| 23 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 100 | 5.6k | <sub>DandelionSprout/adfilt · ★ 2.3k</sub> |
+| 23 | 🇲🇿 [Mozambique](./mozambique.md) | 🟡 100 | 5.7k | <sub>DandelionSprout/adfilt · ★ 2.3k</sub> |
 | 24 | 🇳🇦 [Namibia](./namibia.md) | 🟡 100 | 4.4k | <sub>dolotech/ebook · ★ 2.1k</sub> |
 | 25 | 🇸🇴 [Somalia](./somalia.md) | 🟡 100 | 3.7k | <sub>Cabdulahi/pish · ★ 263</sub> |
 | 26 | 🇱🇾 [Libya](./libya.md) | 🟡 100 | 3.6k | <sub>mohn93/AdvancedPageControl · ★ 667</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 972</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/driesvints"><img src="https://avatars.githubusercontent.com/u/594614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/driesvints"><b>Dries Vints</b></a><br><sub>&#64;driesvints</sub></td>
-<td align="right"><b>5,497</b></td>
+<td align="right"><b>5,498</b></td>
 <td align="right">10</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -932,7 +932,7 @@
 | 290 | [Tivisse](https://github.com/tivisse) <sub>&#64;tivisse</sub> | **146** | 6 | <sub>Belgium</sub> |
 | 291 | [Geoffrey Dhuyvetters](https://github.com/geoffreydhuyvetters) <sub>&#64;geoffreydhuyvetters</sub> | **146** | 3 | <sub>Belgium</sub> |
 | 292 | [Jérôme Coupé](https://github.com/jeromecoupe) <sub>&#64;jeromecoupe</sub> | **145** | 70 | <sub>Bruxelles</sub> |
-| 293 | [Shaman](https://github.com/5jamaan) <sub>&#64;5jamaan</sub> | **144** | 1 | <sub>Brussel</sub> |
+| 293 | [Shaman](https://github.com/5jamaan) <sub>&#64;5jamaan</sub> | **145** | 1 | <sub>Brussel</sub> |
 | 294 | [Simon Menke](https://github.com/fd) <sub>&#64;fd</sub> | **143** | 191 | <sub>Belgium</sub> |
 | 295 | [Nedjima Belgacem](https://github.com/NEDJIMAbelgacem) <sub>&#64;NEDJIMAbelgacem</sub> | **143** | 32 | <sub>Belgium</sub> |
 | 296 | [Christophe Beyls](https://github.com/cbeyls) <sub>&#64;cbeyls</sub> | **143** | 27 | <sub>Belgium</sub> |
@@ -945,13 +945,13 @@
 | 303 | [Charles Moulliard](https://github.com/cmoulliard) <sub>&#64;cmoulliard</sub> | **141** | 17 | <sub>Belgium</sub> |
 | 304 | [Peter Desmet](https://github.com/peterdesmet) <sub>&#64;peterdesmet</sub> | **141** | 12 | <sub>Ghent, Belgium</sub> |
 | 305 | [Christophe Troestler](https://github.com/Chris00) <sub>&#64;Chris00</sub> | **140** | 157 | <sub>Belgium</sub> |
-| 306 | [David Delabassée](https://github.com/delabassee) <sub>&#64;delabassee</sub> | **140** | 97 | <sub>Tournai Belgium</sub> |
-| 307 | [Patrick Allaert](https://github.com/patrickallaert) <sub>&#64;patrickallaert</sub> | **140** | 62 | <sub>Brussels</sub> |
-| 308 | [Michiel De Mey](https://github.com/MichielDeMey) <sub>&#64;MichielDeMey</sub> | **139** | 158 | <sub>Ghent, Belgium</sub> |
+| 306 | [Patrick Allaert](https://github.com/patrickallaert) <sub>&#64;patrickallaert</sub> | **140** | 62 | <sub>Brussels</sub> |
+| 307 | [Michiel De Mey](https://github.com/MichielDeMey) <sub>&#64;MichielDeMey</sub> | **139** | 158 | <sub>Ghent, Belgium</sub> |
+| 308 | [David Delabassée](https://github.com/delabassee) <sub>&#64;delabassee</sub> | **139** | 97 | <sub>Tournai Belgium</sub> |
 | 309 | [Mike Kestemont](https://github.com/mikekestemont) <sub>&#64;mikekestemont</sub> | **139** | 95 | <sub>Brussels, Belgium</sub> |
 | 310 | [Pablo Huijse](https://github.com/phuijse) <sub>&#64;phuijse</sub> | **139** | 40 | <sub>Belgium</sub> |
 | 311 | [Simone Chiaretta](https://github.com/simonech) <sub>&#64;simonech</sub> | **139** | 17 | <sub>Bruxelles, Belgium</sub> |
-| 312 | [Mattias Buelens](https://github.com/MattiasBuelens) <sub>&#64;MattiasBuelens</sub> | **138** | 134 | <sub>Belgium</sub> |
+| 312 | [Mattias Buelens](https://github.com/MattiasBuelens) <sub>&#64;MattiasBuelens</sub> | **138** | 135 | <sub>Belgium</sub> |
 | 313 | [bartbutenaers](https://github.com/bartbutenaers) <sub>&#64;bartbutenaers</sub> | **138** | 123 | <sub>Belgium</sub> |
 | 314 | [Devoxx4Kids](https://github.com/devoxx4kids) <sub>&#64;devoxx4kids</sub> | **138** | 2 | <sub>Belgium</sub> |
 | 315 | [Alyx](https://github.com/ephys) <sub>&#64;ephys</sub> | **137** | 94 | <sub>Remote, Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,419 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

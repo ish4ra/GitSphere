@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/dalathegreat"><img src="https://avatars.githubusercontent.com/u/26695010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dalathegreat"><b>Daniel Öster</b></a><br><sub>&#64;dalathegreat</sub></td>
-<td align="right"><b>2,108</b></td>
+<td align="right"><b>2,109</b></td>
 <td align="right">43</td>
 <td><sub>Vaasa, Finland</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/arielsalminen"><img src="https://avatars.githubusercontent.com/u/671836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arielsalminen"><b>Ariel Salminen</b></a><br><sub>&#64;arielsalminen</sub></td>
-<td align="right"><b>1,095</b></td>
+<td align="right"><b>1,094</b></td>
 <td align="right">87</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -891,10 +891,10 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 251 | [fogfish](https://github.com/fogfish) <sub>&#64;fogfish</sub> | **148** | 199 | <sub>Finland</sub> |
-| 252 | [Jami Kettunen](https://github.com/JamiKettunen) <sub>&#64;JamiKettunen</sub> | **147** | 192 | <sub>Finland</sub> |
-| 253 | [Matsu](https://github.com/Matsuuu) <sub>&#64;Matsuuu</sub> | **147** | 156 | <sub>Finland</sub> |
-| 254 | [Jorge Esteban Quilcate Otoya](https://github.com/jeqo) <sub>&#64;jeqo</sub> | **146** | 144 | <sub>Helsinki, Finland</sub> |
-| 255 | [Sam Spilsbury](https://github.com/smspillaz) <sub>&#64;smspillaz</sub> | **145** | 206 | <sub>Helsinki, FI</sub> |
+| 252 | [Matsu](https://github.com/Matsuuu) <sub>&#64;Matsuuu</sub> | **147** | 156 | <sub>Finland</sub> |
+| 253 | [Jami Kettunen](https://github.com/JamiKettunen) <sub>&#64;JamiKettunen</sub> | **146** | 192 | <sub>Finland</sub> |
+| 254 | [Sam Spilsbury](https://github.com/smspillaz) <sub>&#64;smspillaz</sub> | **145** | 206 | <sub>Helsinki, FI</sub> |
+| 255 | [Jorge Esteban Quilcate Otoya](https://github.com/jeqo) <sub>&#64;jeqo</sub> | **145** | 144 | <sub>Helsinki, Finland</sub> |
 | 256 | [Kalle Sommer Nielsen](https://github.com/KalleZ) <sub>&#64;KalleZ</sub> | **145** | 15 | <sub>Helsinki, Finland</sub> |
 | 257 | [Daniela Guerrato](https://github.com/daniguerrato) <sub>&#64;daniguerrato</sub> | **144** | 3 | <sub>Finland</sub> |
 | 258 | [Jarmo Isotalo](https://github.com/jamo) <sub>&#64;jamo</sub> | **143** | 154 | <sub>Helsinki, Finland</sub> |

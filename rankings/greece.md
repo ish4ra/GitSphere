@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 893</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -145,14 +145,14 @@
 <td align="right">18</td>
 <td><img src="https://github.com/malihu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malihu/malihu-custom-scrollbar-plugin"><b>malihu/malihu-custom-scrollbar-plugin</b></a><br><sub>Highly customizable custom scrollbar jQuery plugin, featuring vertical/horizontal scrollbars, scrolling momentum, mouse…</sub></td>
 <td align="right"><b>4,068</b></td>
-<td align="right">1,433</td>
+<td align="right">1,432</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/kasketis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasketis/netfox"><b>kasketis/netfox</b></a><br><sub>A lightweight, one line setup, iOS / OSX network debugging library! 🦊</sub></td>
-<td align="right"><b>3,754</b></td>
-<td align="right">404</td>
+<td align="right"><b>3,753</b></td>
+<td align="right">403</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -165,14 +165,14 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/chrisvel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chrisvel/tududi"><b>chrisvel/tududi</b></a><br><sub>A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or h…</sub></td>
-<td align="right"><b>3,619</b></td>
-<td align="right">324</td>
+<td align="right"><b>3,622</b></td>
+<td align="right">326</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/trickster0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trickster0/OffensiveRust"><b>trickster0/OffensiveRust</b></a><br><sub>Rust Weaponization for Red Team Engagements.</sub></td>
-<td align="right"><b>3,044</b></td>
+<td align="right"><b>3,045</b></td>
 <td align="right">338</td>
 <td>Rust</td>
 </tr>
@@ -186,8 +186,8 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/smartHomeHub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smartHomeHub/SmartIR"><b>smartHomeHub/SmartIR</b></a><br><sub>Home Assistant integration to manage climate systems, TVs, fans and lights using IR/RF controllers. Compatible with Bro…</sub></td>
-<td align="right"><b>2,889</b></td>
-<td align="right">1,258</td>
+<td align="right"><b>2,890</b></td>
+<td align="right">1,260</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Cranot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cranot/claude-code-guide"><b>Cranot/claude-code-guide</b></a><br><sub>The Complete Claude Code CLI Guide - Live &amp; Auto-Updated Every 2 Days</sub></td>
-<td align="right"><b>2,865</b></td>
+<td align="right"><b>2,866</b></td>
 <td align="right">311</td>
 <td>Shell</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/sfikas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sfikas/medical-imaging-datasets"><b>sfikas/medical-imaging-datasets</b></a><br><sub>A list of Medical imaging datasets.</sub></td>
-<td align="right"><b>2,583</b></td>
+<td align="right"><b>2,584</b></td>
 <td align="right">445</td>
 <td>—</td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/ggozad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggozad/oterm"><b>ggozad/oterm</b></a><br><sub>the terminal client for LLMs</sub></td>
-<td align="right"><b>2,453</b></td>
+<td align="right"><b>2,452</b></td>
 <td align="right">142</td>
 <td>Python</td>
 </tr>
@@ -257,27 +257,27 @@
 <td align="right">34</td>
 <td><img src="https://github.com/Achno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Achno/gowall"><b>Achno/gowall</b></a><br><sub>A tool to convert a Wallpaper&#39;s color scheme / palette, OCR with VLM&#39;s Traditional &amp; Hybrid, Image Compression ,color p…</sub></td>
 <td align="right"><b>2,347</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AAndyProgram.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AAndyProgram/SCrawler"><b>AAndyProgram/SCrawler</b></a><br><sub>🏳️🌈 Media downloader from any sites, including Twitter, Reddit, Instagram, BlueSky, TikTok, Threads, Facebook, OnlyFa…</sub></td>
-<td align="right"><b>2,292</b></td>
+<td align="right"><b>2,295</b></td>
 <td align="right">157</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/jiawanlong.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiawanlong/Cesium-Examples"><b>jiawanlong/Cesium-Examples</b></a><br><sub>CesiumJS2026年最新Examples，200多个原生示例：自定义纹理、地形开挖、可视域分析、洪水淹没、缓冲分析、日照分析、方量分析、通透分析、剖面、单体化、视频融合、视频投射、雨雪雾、天空盒、场景出图、体积云、闪电、视锥体、雷达…</sub></td>
-<td align="right"><b>2,249</b></td>
-<td align="right">498</td>
+<td align="right"><b>2,250</b></td>
+<td align="right">497</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/brightio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brightio/penelope"><b>brightio/penelope</b></a><br><sub>Penelope Shell Handler</sub></td>
-<td align="right"><b>2,247</b></td>
+<td align="right"><b>2,248</b></td>
 <td align="right">252</td>
 <td>Python</td>
 </tr>

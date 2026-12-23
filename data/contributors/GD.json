@@ -5,7 +5,7 @@
 "country": {"code":"GD","name":"Grenada","slug":"grenada"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":1447,"measuredAccounts":982,"measurementBacklog":465,"window":{"from":"2025-12-16T17:00:00Z","to":"2026-12-16T17:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":15,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":1447,"measuredAccounts":992,"measurementBacklog":455,"window":{"from":"2025-12-16T17:00:00Z","to":"2026-12-16T17:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":15,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjcyODgxNTQz","login":"adrianoggm","name":"Adriano García-Giralda Milena","url":"https://github.com/adrianoggm","avatarUrl":"https://avatars.githubusercontent.com/u/72881543?s=80&v=4","followers":10,"publicRepos":34,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-16","contributions":{"public":5333,"commits":4679,"pullRequests":234,"reviews":15,"issues":401,"repositories":4,"windowFrom":"2025-12-16T17:00:00Z","windowTo":"2026-12-16T17:00:00Z","measuredOn":"2026-12-16"}},
   {"rank":2,"id":"MDQ6VXNlcjgyNjc2MDI4","login":"soniasalido","name":"Sonia Salido","url":"https://github.com/soniasalido","avatarUrl":"https://avatars.githubusercontent.com/u/82676028?s=80&v=4","followers":4,"publicRepos":18,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-18","contributions":{"public":4273,"commits":4270,"pullRequests":0,"reviews":0,"issues":0,"repositories":3,"windowFrom":"2025-12-18T04:00:00Z","windowTo":"2026-12-18T04:00:00Z","measuredOn":"2026-12-18"}},
@@ -521,8 +521,8 @@
   {"rank":512,"id":"U_kgDOCAXuGA","login":"smallPingu","name":"Arturo Molina","url":"https://github.com/smallPingu","avatarUrl":"https://avatars.githubusercontent.com/u/134606360?s=80&v=4","followers":0,"publicRepos":7,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-22T04:00:00Z","windowTo":"2026-12-22T04:00:00Z","measuredOn":"2026-12-22"}},
   {"rank":513,"id":"U_kgDOFMu5_Q","login":"tropiqx9-svg","name":"TropiqX","url":"https://github.com/tropiqx9-svg","avatarUrl":"https://avatars.githubusercontent.com/u/348895741?s=80&v=4","followers":0,"publicRepos":0,"location":"Grand Anse, Grenada","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-19","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-19T06:00:00Z","windowTo":"2026-12-19T06:00:00Z","measuredOn":"2026-12-19"}}
 ],
-"contentHash": "93cf5769753e5e3c",
-"updatedAt": "2026-12-23T01:47:59.635Z",
+"contentHash": "8e191e5f1e891f12",
+"updatedAt": "2026-12-23T02:27:09.026Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-23T01:47:59.635Z"
+"generatedAt": "2026-12-23T02:27:09.026Z"
 }

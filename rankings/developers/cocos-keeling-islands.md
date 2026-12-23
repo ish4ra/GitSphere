@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;147 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>3</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;146 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CC.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/rohwid"><img src="https://avatars.githubusercontent.com/u/9447439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohwid"><b>Rohman Widiyanto</b></a><br><sub>&#64;rohwid</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>146</b></td>
 <td align="right">55</td>
 <td><sub>Cocos (Keeling) Islands</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 761</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/CommunityServer"><b>ONLYOFFICE/CommunityServer</b></a><br><sub>Free open source office suite with business productivity tools: document and project management, CRM, mail aggregator.</sub></td>
-<td align="right"><b>3,191</b></td>
+<td align="right"><b>3,192</b></td>
 <td align="right">672</td>
 <td>C#</td>
 </tr>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/ssh-audit"><b>arthepsy/ssh-audit</b></a><br><sub>SSH server auditing (banner, key exchange, encryption, mac, compression, compatibility, security, etc)</sub></td>
 <td align="right"><b>2,988</b></td>
-<td align="right">260</td>
+<td align="right">259</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/Docker-DocumentServer"><b>ONLYOFFICE/Docker-DocumentServer</b></a><br><sub>ONLYOFFICE Document Server is an online office suite comprising viewers and editors for texts, spreadsheets and present…</sub></td>
 <td align="right"><b>2,597</b></td>
-<td align="right">717</td>
+<td align="right">718</td>
 <td>Shell</td>
 </tr>
 <tr>

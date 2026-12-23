@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/russia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 817</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/russia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/esokolov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/esokolov/ml-course-hse"><b>esokolov/ml-course-hse</b></a><br><sub>Машинное обучение на ФКН ВШЭ</sub></td>
-<td align="right"><b>4,074</b></td>
+<td align="right"><b>4,075</b></td>
 <td align="right">1,262</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -236,13 +236,13 @@
 <td align="right">31</td>
 <td><img src="https://github.com/olegos2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olegos2/mobox"><b>olegos2/mobox</b></a> <sub>archived</sub></td>
 <td align="right"><b>3,765</b></td>
-<td align="right">223</td>
+<td align="right">224</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/yandex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandex/YaLM-100B"><b>yandex/YaLM-100B</b></a><br><sub>Pretrained language model with 100B parameters</sub></td>
-<td align="right"><b>3,749</b></td>
+<td align="right"><b>3,748</b></td>
 <td align="right">289</td>
 <td>Python</td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/sergiomarotco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiomarotco/Network-segmentation-cheat-sheet"><b>sergiomarotco/Network-segmentation-cheat-sheet</b></a><br><sub>Best practices for segmentation of the corporate network of any company</sub></td>
-<td align="right"><b>3,506</b></td>
+<td align="right"><b>3,511</b></td>
 <td align="right">284</td>
 <td>—</td>
 </tr>
@@ -291,14 +291,14 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/AlexanderPro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexanderPro/SmartSystemMenu"><b>AlexanderPro/SmartSystemMenu</b></a><br><sub>SmartSystemMenu extends system menu of all windows in the system</sub></td>
-<td align="right"><b>3,376</b></td>
+<td align="right"><b>3,378</b></td>
 <td align="right">179</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/InoriRus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InoriRus/Kyty"><b>InoriRus/Kyty</b></a><br><sub>PS4 &amp; PS5 emulator</sub></td>
-<td align="right"><b>3,313</b></td>
+<td align="right"><b>3,316</b></td>
 <td align="right">202</td>
 <td>C++</td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/mrmlnc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrmlnc/fast-glob"><b>mrmlnc/fast-glob</b></a><br><sub>:rocket: It&#39;s a very fast and efficient glob library for Node.js</sub></td>
-<td align="right"><b>2,833</b></td>
+<td align="right"><b>2,834</b></td>
 <td align="right">158</td>
 <td>JavaScript</td>
 </tr>
@@ -340,8 +340,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/sergree.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergree/matchering"><b>sergree/matchering</b></a><br><sub>🎚️ Open Source Audio Matching and Mastering</sub></td>
-<td align="right"><b>2,787</b></td>
-<td align="right">318</td>
+<td align="right"><b>2,789</b></td>
+<td align="right">319</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/maypok86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maypok86/otter"><b>maypok86/otter</b></a><br><sub>A high performance caching library for Go</sub></td>
-<td align="right"><b>2,732</b></td>
+<td align="right"><b>2,733</b></td>
 <td align="right">74</td>
 <td>Go</td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/yeriomin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yeriomin/YalpStore"><b>yeriomin/YalpStore</b></a><br><sub>Download apks from Google Play Store</sub></td>
-<td align="right"><b>2,562</b></td>
+<td align="right"><b>2,563</b></td>
 <td align="right">267</td>
 <td>Java</td>
 </tr>
@@ -383,20 +383,20 @@
 <td align="right">52</td>
 <td><img src="https://github.com/Azoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Azoft/CarouselLayoutManager"><b>Azoft/CarouselLayoutManager</b></a><br><sub>Android Carousel LayoutManager for RecyclerView</sub></td>
 <td align="right"><b>2,560</b></td>
-<td align="right">363</td>
+<td align="right">362</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/StressOzz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StressOzz/Zapret-Manager"><b>StressOzz/Zapret-Manager</b></a><br><sub>Универсальный менеджер для обхода блокировок на OpenWrt</sub></td>
-<td align="right"><b>2,495</b></td>
-<td align="right">114</td>
+<td align="right"><b>2,502</b></td>
+<td align="right">115</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/lorien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lorien/grab"><b>lorien/grab</b></a><br><sub>Web Scraping Framework</sub></td>
-<td align="right"><b>2,460</b></td>
+<td align="right"><b>2,459</b></td>
 <td align="right">272</td>
 <td>Python</td>
 </tr>
@@ -418,34 +418,34 @@
 <td align="right">57</td>
 <td><img src="https://github.com/Smorodov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Smorodov/Multitarget-tracker"><b>Smorodov/Multitarget-tracker</b></a><br><sub>Multiple Object Tracker, Based on Hungarian algorithm + Kalman filter.</sub></td>
 <td align="right"><b>2,430</b></td>
-<td align="right">671</td>
+<td align="right">672</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/antiden.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antiden/macOS-cursors-for-Windows"><b>antiden/macOS-cursors-for-Windows</b></a><br><sub>Tested in Windows 10 &amp; 11, 4K (125%, 150%, 200%). With 2 versions, 2 types and 3 different sizes!</sub></td>
 <td align="right"><b>2,416</b></td>
-<td align="right">300</td>
+<td align="right">299</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/ktaranov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktaranov/sqlserver-kit"><b>ktaranov/sqlserver-kit</b></a><br><sub>Useful links, scripts, tools and best practice for Microsoft SQL Server Database</sub></td>
 <td align="right"><b>2,408</b></td>
-<td align="right">730</td>
+<td align="right">731</td>
 <td>TSQL</td>
 </tr>
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/developersu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/developersu/ns-usbloader"><b>developersu/ns-usbloader</b></a><br><sub>Awoo Installer and GoldLeaf uploader of the NSPs (and other files), RCM payload injector, application for split/merge f…</sub></td>
-<td align="right"><b>2,380</b></td>
+<td align="right"><b>2,381</b></td>
 <td align="right">144</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/yse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yse/easy_profiler"><b>yse/easy&#95;profiler</b></a><br><sub>Lightweight profiler library for c++</sub></td>
-<td align="right"><b>2,378</b></td>
+<td align="right"><b>2,377</b></td>
 <td align="right">203</td>
 <td>C++</td>
 </tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/ldpreload.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ldpreload/BlackLotus"><b>ldpreload/BlackLotus</b></a><br><sub>BlackLotus UEFI Windows Bootkit</sub></td>
-<td align="right"><b>2,263</b></td>
+<td align="right"><b>2,264</b></td>
 <td align="right">473</td>
 <td>C</td>
 </tr>

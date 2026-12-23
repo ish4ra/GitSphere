@@ -6,9 +6,9 @@
 "terms": {"count":178,"fingerprint":"178:cccddabb"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Ukraine","kind":"users","queue":[{"metric":[7,7],"created":["2017-05-06T09:09:30Z","2026-12-10T18:18:59Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[7,7],"created":["2007-10-01T00:00:00Z","2017-05-06T09:09:29Z"],"cursor":null,"page":1},{"metric":[6,6],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T18:18:59.511Z","stats":{"splits":34,"leaves":31,"pages":194}},
+"active": {"term":"Ukraine","kind":"users","queue":[{"metric":[7,7],"created":["2007-10-01T00:00:00Z","2017-05-06T09:09:29Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[6,6],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-10T18:18:59.511Z","stats":{"splits":34,"leaves":32,"pages":200}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":228,"pages":194,"accounts":8524},
+"stats": {"requests":234,"pages":200,"accounts":8817},
 "updatedAt": "2026-12-10T18:18:59.511Z"
 }

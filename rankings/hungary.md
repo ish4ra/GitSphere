@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 886</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kovacsv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kovacsv/Online3DViewer"><b>kovacsv/Online3DViewer</b></a><br><sub>A solution to visualize and explore 3D models in your browser.</sub></td>
-<td align="right"><b>3,811</b></td>
+<td align="right"><b>3,815</b></td>
 <td align="right">795</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/garmin-grafana"><b>arpanghosh8453/garmin-grafana</b></a><br><sub>A Dockerized python Script to fetch Garmin health data and populate that in a InfluxDB Database, for visualization long…</sub></td>
-<td align="right"><b>3,586</b></td>
+<td align="right"><b>3,587</b></td>
 <td align="right">250</td>
 <td>Python</td>
 </tr>
@@ -89,28 +89,28 @@
 <td align="right">10</td>
 <td><img src="https://github.com/guildxyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guildxyz/guild.xyz"><b>guildxyz/guild.xyz</b></a><br><sub>Guild.xyz interface (earlier version). Token-gate Discord and Telegram, run points and quests, and manage a community f…</sub></td>
 <td align="right"><b>3,476</b></td>
-<td align="right">478</td>
+<td align="right">477</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/nxrighthere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nxrighthere/UnrealCLR"><b>nxrighthere/UnrealCLR</b></a><br><sub>Unreal Engine .NET 6 integration</sub></td>
 <td align="right"><b>3,303</b></td>
-<td align="right">250</td>
+<td align="right">249</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/drawille"><b>asciimoo/drawille</b></a><br><sub>Pixel graphics in terminal with unicode braille characters</sub></td>
-<td align="right"><b>3,261</b></td>
+<td align="right"><b>3,260</b></td>
 <td align="right">135</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/Aylur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aylur/ags"><b>Aylur/ags</b></a><br><sub>Scaffolding CLI for Astal+Gnim</sub></td>
-<td align="right"><b>3,125</b></td>
-<td align="right">148</td>
+<td align="right"><b>3,126</b></td>
+<td align="right">147</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/relatedcode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/relatedcode/ProgressHUD"><b>relatedcode/ProgressHUD</b></a><br><sub>ProgressHUD is a lightweight and easy-to-use HUD for iOS. Over 5000+ animations.</sub></td>
 <td align="right"><b>2,967</b></td>
-<td align="right">506</td>
+<td align="right">505</td>
 <td>Swift</td>
 </tr>
 <tr>

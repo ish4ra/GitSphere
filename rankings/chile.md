@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 875</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/chaskiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chaskiq/chaskiq"><b>chaskiq/chaskiq</b></a><br><sub>A full featured Live Chat, Support &amp; Marketing platform, alternative to Intercom, Drift, Crisp.</sub></td>
-<td align="right"><b>3,587</b></td>
+<td align="right"><b>3,588</b></td>
 <td align="right">510</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/agucova.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agucova/awesome-esp"><b>agucova/awesome-esp</b></a><br><sub>📶 A curated list of awesome ESP8266/32 projects and code</sub></td>
-<td align="right"><b>2,877</b></td>
+<td align="right"><b>2,879</b></td>
 <td align="right">200</td>
 <td>—</td>
 </tr>
@@ -736,7 +736,7 @@
 | JavaScript | 13 | ███████▍ | 11k | #7 <a href="https://github.com/tomas/needle">tomas/needle</a> |
 | TypeScript | 12 | ██████▉ | 11k | #1 <a href="https://github.com/chaskiq/chaskiq">chaskiq/chaskiq</a> |
 | PHP | 10 | █████▊ | 6.6k | #4 <a href="https://github.com/nicolaslopezj/searchable">nicolaslopezj/searchable</a> |
-| No language detected | 8 | ████▋ | 8.8k | #2 <a href="https://github.com/agucova/awesome-esp">agucova/awesome-esp</a> |
+| No language detected | 8 | ████▋ | 8.9k | #2 <a href="https://github.com/agucova/awesome-esp">agucova/awesome-esp</a> |
 | C++ | 7 | ████ | 4.2k | #17 <a href="https://github.com/ColdGrub1384/Pyto">ColdGrub1384/Pyto</a> |
 | Go | 4 | ██▎ | 2.5k | #18 <a href="https://github.com/eliukblau/pixterm">eliukblau/pixterm</a> |
 | Jupyter Notebook | 4 | ██▎ | 1.7k | #27 <a href="https://github.com/hollowstrawberry/kohya-colab">hollowstrawberry/kohya-colab</a> |

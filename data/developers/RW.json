@@ -49,8 +49,8 @@
   {"rank":40,"id":"MDQ6VXNlcjU2MTI5ODgw","login":"Muhodari","name":"Muhodari Sage","url":"https://github.com/Muhodari","avatarUrl":"https://avatars.githubusercontent.com/u/56129880?s=80&v=4","followers":160,"publicRepos":99,"location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":41,"id":"U_kgDOBijNBQ","login":"CREDO23","name":"Thierry CH.","url":"https://github.com/CREDO23","avatarUrl":"https://avatars.githubusercontent.com/u/103337221?s=80&v=4","followers":158,"publicRepos":86,"location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":42,"id":"MDQ6VXNlcjU3MDk1NDE=","login":"kenessajr","name":"Remy Muhire","url":"https://github.com/kenessajr","avatarUrl":"https://avatars.githubusercontent.com/u/5709541?s=80&v=4","followers":151,"publicRepos":71,"location":"Kigali Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
-  {"rank":43,"id":"MDQ6VXNlcjEwNTQzNzQ0","login":"iPelino","name":"Pelin Mutanguha","url":"https://github.com/iPelino","avatarUrl":"https://avatars.githubusercontent.com/u/10543744?s=80&v=4","followers":146,"publicRepos":70,"location":"Kigali Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
-  {"rank":44,"id":"MDQ6VXNlcjUxMjY0MzA4","login":"Krasivaya","name":"Carine SEMWAGA","url":"https://github.com/Krasivaya","avatarUrl":"https://avatars.githubusercontent.com/u/51264308?s=80&v=4","followers":138,"publicRepos":123,"location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":43,"id":"MDQ6VXNlcjEwNTQzNzQ0","login":"iPelino","name":"Pelin Mutanguha","url":"https://github.com/iPelino","avatarUrl":"https://avatars.githubusercontent.com/u/10543744?s=80&v=4","followers":146,"publicRepos":70,"location":"Kigali Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
+  {"rank":44,"id":"MDQ6VXNlcjUxMjY0MzA4","login":"Krasivaya","name":"Carine SEMWAGA","url":"https://github.com/Krasivaya","avatarUrl":"https://avatars.githubusercontent.com/u/51264308?s=80&v=4","followers":138,"publicRepos":123,"location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":45,"id":"U_kgDOCARVNA","login":"ISONIC0788","name":"ITUZE Agacyo Ebed Meleck","url":"https://github.com/ISONIC0788","avatarUrl":"https://avatars.githubusercontent.com/u/134501684?s=80&v=4","followers":137,"publicRepos":78,"location":"Kigali Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":46,"id":"U_kgDOCfeELg","login":"mugisha12john","name":"Jean Baptiste Mugisha","url":"https://github.com/mugisha12john","avatarUrl":"https://avatars.githubusercontent.com/u/167216174?s=80&v=4","followers":136,"publicRepos":54,"location":"Kicukiro center, Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":47,"id":"U_kgDOBa3m8w","login":"jazzybruno","name":"Jazzy Bruno","url":"https://github.com/jazzybruno","avatarUrl":"https://avatars.githubusercontent.com/u/95282931?s=80&v=4","followers":135,"publicRepos":69,"location":"Kigali , Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCNlT7A","login":"Racine14Creator","name":"Chiruza Bisimwa Grace","url":"https://github.com/Racine14Creator","avatarUrl":"https://avatars.githubusercontent.com/u/148460524?s=80&v=4","followers":11,"publicRepos":89,"location":"Rwanda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjU0NTc3NDA1","login":"aimee-annabelle","name":"Annabelle Ineza","url":"https://github.com/aimee-annabelle","avatarUrl":"https://avatars.githubusercontent.com/u/54577405?s=80&v=4","followers":11,"publicRepos":83,"location":"Kigali, Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "69a948a8cbaeecd9",
-"updatedAt": "2026-12-23T01:47:59.635Z",
+"contentHash": "eb56fbcee79fbd46",
+"updatedAt": "2026-12-23T02:27:09.026Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T01:47:59.635Z"
+"generatedAt": "2026-12-23T02:27:09.026Z"
 }

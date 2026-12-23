@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/spain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 889</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/spain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 899</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/qustavo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qustavo/httplab"><b>qustavo/httplab</b></a><br><sub>The interactive web server</sub></td>
-<td align="right"><b>4,138</b></td>
+<td align="right"><b>4,137</b></td>
 <td align="right">122</td>
 <td>Go</td>
 </tr>
@@ -543,7 +543,7 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/a0rtega.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/a0rtega/pafish"><b>a0rtega/pafish</b></a> <sub>archived</sub><br><sub>Pafish is a testing tool that uses different techniques to detect virtual machines and malware analysis environments in…</sub></td>
-<td align="right"><b>3,948</b></td>
+<td align="right"><b>3,947</b></td>
 <td align="right">501</td>
 <td>C</td>
 </tr>
@@ -551,13 +551,13 @@
 <td align="right">76</td>
 <td><img src="https://github.com/mysticaltech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mysticaltech/terraform-hcloud-kube-hetzner"><b>mysticaltech/terraform-hcloud-kube-hetzner</b></a><br><sub>Optimized and Maintenance-free Kubernetes on Hetzner Cloud in one command!</sub></td>
 <td align="right"><b>3,945</b></td>
-<td align="right">552</td>
+<td align="right">553</td>
 <td>HCL</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/gonzalezreal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gonzalezreal/swift-markdown-ui"><b>gonzalezreal/swift-markdown-ui</b></a><br><sub>Maintenance mode — new development in Textual: https://github.com/gonzalezreal/textual</sub></td>
-<td align="right"><b>3,944</b></td>
+<td align="right"><b>3,943</b></td>
 <td align="right">559</td>
 <td>Swift</td>
 </tr>
@@ -571,8 +571,8 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/AtalayaLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AtalayaLabs/OxiCloud"><b>AtalayaLabs/OxiCloud</b></a><br><sub>☁️ Ultra-fast, secure &amp; lightweight self-hosted cloud storage — your files, photos, calendars &amp; contacts, all in one pl…</sub></td>
-<td align="right"><b>3,826</b></td>
-<td align="right">210</td>
+<td align="right"><b>3,830</b></td>
+<td align="right">211</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -598,36 +598,36 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/D3Ext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D3Ext/aesthetic-wallpapers"><b>D3Ext/aesthetic-wallpapers</b></a><br><sub>An awesome collection of aesthetic wallpapers</sub></td>
+<td align="right"><b>3,749</b></td>
+<td align="right">174</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/Ereza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ereza/CustomActivityOnCrash"><b>Ereza/CustomActivityOnCrash</b></a><br><sub>Android library that allows launching a custom activity when your app crashes, instead of showing the hated &quot;Unfortunat…</sub></td>
 <td align="right"><b>3,747</b></td>
 <td align="right">536</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">84</td>
-<td><img src="https://github.com/D3Ext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D3Ext/aesthetic-wallpapers"><b>D3Ext/aesthetic-wallpapers</b></a><br><sub>An awesome collection of aesthetic wallpapers</sub></td>
-<td align="right"><b>3,744</b></td>
-<td align="right">174</td>
-<td>—</td>
-</tr>
-<tr>
 <td align="right">85</td>
 <td><img src="https://github.com/ctubio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctubio/Krypto-trading-bot"><b>ctubio/Krypto-trading-bot</b></a><br><sub>Self-hosted crypto trading bot (automated high frequency market making) written in C++</sub></td>
-<td align="right"><b>3,735</b></td>
-<td align="right">824</td>
+<td align="right"><b>3,736</b></td>
+<td align="right">823</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/dreamingechoes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreamingechoes/awesome-mental-health"><b>dreamingechoes/awesome-mental-health</b></a><br><sub>A curated list of awesome articles, websites and resources about mental health in the software industry.</sub></td>
-<td align="right"><b>3,706</b></td>
+<td align="right"><b>3,707</b></td>
 <td align="right">227</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/httptoolkit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/httptoolkit/httptoolkit"><b>httptoolkit/httptoolkit</b></a><br><sub>HTTP Toolkit is a beautiful &amp; open-source tool for debugging, testing and building with HTTP(S) on Windows, Linux &amp; Mac…</sub></td>
-<td align="right"><b>3,688</b></td>
+<td align="right"><b>3,689</b></td>
 <td align="right">125</td>
 <td>—</td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/girafe-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/girafe-ai/ml-course"><b>girafe-ai/ml-course</b></a><br><sub>Open Machine Learning course</sub></td>
 <td align="right"><b>3,625</b></td>
-<td align="right">1,307</td>
+<td align="right">1,308</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/mrcodedev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrcodedev/frontend-developer-resources"><b>mrcodedev/frontend-developer-resources</b></a><br><sub>Recursos gratuitos para empezar a ser un Frontend Developer o ampliar conocimientos</sub></td>
 <td align="right"><b>3,526</b></td>
-<td align="right">464</td>
+<td align="right">463</td>
 <td>—</td>
 </tr>
 <tr>
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/axel-download-accelerator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axel-download-accelerator/axel"><b>axel-download-accelerator/axel</b></a><br><sub>Lightweight CLI download accelerator</sub></td>
-<td align="right"><b>3,434</b></td>
+<td align="right"><b>3,433</b></td>
 <td align="right">313</td>
 <td>C</td>
 </tr>
@@ -690,22 +690,22 @@
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/guillermolg00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guillermolg00/morphicons"><b>guillermolg00/morphicons</b></a><br><sub>Any icon morphs into any other — universal morphing for stroke-based icons with spring physics. Zero dependencies, ~7 K…</sub></td>
-<td align="right"><b>3,327</b></td>
+<td align="right"><b>3,331</b></td>
 <td align="right">107</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/six2dez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/six2dez/OneListForAll"><b>six2dez/OneListForAll</b></a><br><sub>Rockyou for web fuzzing</sub></td>
-<td align="right"><b>3,315</b></td>
+<td align="right"><b>3,317</b></td>
 <td align="right">543</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/TheCruZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheCruZ/kdmapper"><b>TheCruZ/kdmapper</b></a><br><sub>KDMapper is a simple tool that exploits iqvw64e.sys Intel driver to manually map non-signed drivers in memory</sub></td>
-<td align="right"><b>3,284</b></td>
-<td align="right">697</td>
+<td align="right"><b>3,287</b></td>
+<td align="right">698</td>
 <td>C++</td>
 </tr>
 <tr>

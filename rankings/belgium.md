@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belgium.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 972</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belgium.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,14 +249,14 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/gijsroge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gijsroge/tilt.js"><b>gijsroge/tilt.js</b></a><br><sub>A tiny 60+fps parallax tilt hover effect for jQuery.</sub></td>
-<td align="right"><b>3,845</b></td>
+<td align="right"><b>3,844</b></td>
 <td align="right">835</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/FLIF-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FLIF-hub/FLIF"><b>FLIF-hub/FLIF</b></a><br><sub>Free Lossless Image Format</sub></td>
-<td align="right"><b>3,752</b></td>
+<td align="right"><b>3,750</b></td>
 <td align="right">230</td>
 <td>C++</td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/nicoverbruggen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicoverbruggen/phpmon"><b>nicoverbruggen/phpmon</b></a><br><sub>Easily install and configure your development environment with PHP. Serve sites with Laravel Valet, switch PHP versions…</sub></td>
-<td align="right"><b>3,219</b></td>
+<td align="right"><b>3,218</b></td>
 <td align="right">59</td>
 <td>Swift</td>
 </tr>
@@ -375,8 +375,8 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/folke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/folke/sidekick.nvim"><b>folke/sidekick.nvim</b></a><br><sub>Your Neovim AI sidekick</sub></td>
-<td align="right"><b>2,848</b></td>
-<td align="right">184</td>
+<td align="right"><b>2,849</b></td>
+<td align="right">185</td>
 <td>Lua</td>
 </tr>
 <tr>
@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/crawler"><b>spatie/crawler</b></a><br><sub>https://spatie.be/docs/crawler</sub></td>
-<td align="right"><b>2,826</b></td>
-<td align="right">369</td>
+<td align="right"><b>2,825</b></td>
+<td align="right">368</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/spatie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spatie/laravel-sitemap"><b>spatie/laravel-sitemap</b></a><br><sub>Create and generate sitemaps with ease</sub></td>
-<td align="right"><b>2,619</b></td>
+<td align="right"><b>2,620</b></td>
 <td align="right">292</td>
 <td>PHP</td>
 </tr>
@@ -438,14 +438,14 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/driesvints.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/driesvints/blade-icons"><b>driesvints/blade-icons</b></a><br><sub>A package to easily make use of SVG icons in your Laravel Blade views.</sub></td>
-<td align="right"><b>2,482</b></td>
+<td align="right"><b>2,483</b></td>
 <td align="right">160</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/sodadata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sodadata/soda-core"><b>sodadata/soda-core</b></a><br><sub>Data Contracts engine for the modern data stack. https://www.soda.io</sub></td>
-<td align="right"><b>2,474</b></td>
+<td align="right"><b>2,476</b></td>
 <td align="right">307</td>
 <td>Python</td>
 </tr>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/RemiFM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RemiFM/USB-LiDAR-VL53L9"><b>RemiFM/USB-LiDAR-VL53L9</b></a><br><sub>USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) &amp; 6-axis IMU</sub></td>
+<td align="right"><b>2,329</b></td>
+<td align="right">184</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/fniessen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fniessen/org-html-themes"><b>fniessen/org-html-themes</b></a><br><sub>Transform your Org mode files into stunning HTML documents in minutes with our Org mode HTML theme. Elevate your produc…</sub></td>
 <td align="right"><b>2,319</b></td>
 <td align="right">441</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/RemiFM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RemiFM/USB-LiDAR-VL53L9"><b>RemiFM/USB-LiDAR-VL53L9</b></a><br><sub>USB accessory device with VL53L9 Time of Flight sensor (dToF 3D LiDAR) &amp; 6-axis IMU</sub></td>
-<td align="right"><b>2,309</b></td>
-<td align="right">183</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -507,17 +507,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/itext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itext/itext-java"><b>itext/itext-java</b></a><br><sub>iText for Java represents the next level of SDKs for developers that want to take advantage of the benefits PDF can bri…</sub></td>
-<td align="right"><b>2,256</b></td>
-<td align="right">476</td>
-<td>Java</td>
+<td><img src="https://github.com/dreeveapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreeveapp/dreeve"><b>dreeveapp/dreeve</b></a><br><sub>Dreeve is a self-hosted, open-source dashboard for your sports and fitness data</sub></td>
+<td align="right"><b>2,258</b></td>
+<td align="right">157</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/dreeveapp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dreeveapp/dreeve"><b>dreeveapp/dreeve</b></a><br><sub>Dreeve is a self-hosted, open-source dashboard for your sports and fitness data</sub></td>
-<td align="right"><b>2,255</b></td>
-<td align="right">157</td>
-<td>PHP</td>
+<td><img src="https://github.com/itext.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itext/itext-java"><b>itext/itext-java</b></a><br><sub>iText for Java represents the next level of SDKs for developers that want to take advantage of the benefits PDF can bri…</sub></td>
+<td align="right"><b>2,256</b></td>
+<td align="right">477</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -743,7 +743,7 @@
 | Shell | 3 | ▉ | 12k | #23 <a href="https://github.com/MichielDerhaeg/build-linux">MichielDerhaeg/build-linux</a> |
 | C# | 3 | ▉ | 7.7k | #49 <a href="https://github.com/IgnaceMaes/MaterialSkin">IgnaceMaes/MaterialSkin</a> |
 | Swift | 2 | ▋ | 5.8k | #44 <a href="https://github.com/nicoverbruggen/phpmon">nicoverbruggen/phpmon</a> |
-| C | 2 | ▋ | 4.2k | #67 <a href="https://github.com/RemiFM/USB-LiDAR-VL53L9">RemiFM/USB-LiDAR-VL53L9</a> |
+| C | 2 | ▋ | 4.2k | #66 <a href="https://github.com/RemiFM/USB-LiDAR-VL53L9">RemiFM/USB-LiDAR-VL53L9</a> |
 | Jupyter Notebook | 1 | ▎ | 12k | #6 <a href="https://github.com/NielsRogge/Transformers-Tutorials">NielsRogge/Transformers-Tutorials</a> |
 | PowerShell | 1 | ▎ | 5.2k | #22 <a href="https://github.com/JanDeDobbeleer/oh-my-posh2">JanDeDobbeleer/oh-my-posh2</a> |
 | Kotlin | 1 | ▎ | 4.3k | #27 <a href="https://github.com/jarnedemeulemeester/findroid">jarnedemeulemeester/findroid</a> |
@@ -751,7 +751,7 @@
 | Rust | 1 | ▎ | 3.7k | #35 <a href="https://github.com/Martichou/rquickshare">Martichou/rquickshare</a> |
 | Stylus | 1 | ▎ | 3.5k | #40 <a href="https://github.com/probberechts/hexo-theme-cactus">probberechts/hexo-theme-cactus</a> |
 | Ruby | 1 | ▎ | 3.1k | #48 <a href="https://github.com/nathanvda/cocoon">nathanvda/cocoon</a> |
-| CSS | 1 | ▎ | 2.3k | #66 <a href="https://github.com/fniessen/org-html-themes">fniessen/org-html-themes</a> |
+| CSS | 1 | ▎ | 2.3k | #67 <a href="https://github.com/fniessen/org-html-themes">fniessen/org-html-themes</a> |
 | Vim Script | 1 | ▎ | 2.0k | #83 <a href="https://github.com/AndrewRadev/splitjoin.vim">AndrewRadev/splitjoin.vim</a> |
 
 </details>

@@ -6,9 +6,9 @@
 "terms": {"count":102,"fingerprint":"102:b30da6ce"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Canada","kind":"users","queue":[{"metric":[24,25],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:33:16.357Z","stats":{"splits":31,"leaves":30,"pages":197}},
+"active": {"term":"Canada","kind":"users","queue":[{"metric":[24,25],"created":null,"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-11T09:33:16.357Z","stats":{"splits":31,"leaves":30,"pages":203}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":228,"pages":197,"accounts":8910},
+"stats": {"requests":234,"pages":203,"accounts":9210},
 "updatedAt": "2026-12-11T09:33:16.357Z"
 }
