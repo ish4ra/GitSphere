@@ -157,45 +157,45 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/lordgabriel98"><img src="https://avatars.githubusercontent.com/u/62271314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordgabriel98"><b>Gabriel Baje</b></a><br><sub>&#64;lordgabriel98</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">15</td>
-<td><sub>Port Moresby, Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">21</td>
 <td><a href="https://github.com/rex-makusia"><img src="https://avatars.githubusercontent.com/u/193579130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rex-makusia"><b>Rex Makusia</b></a><br><sub>&#64;rex-makusia</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">15</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">21</td>
 <td><a href="https://github.com/loiwai"><img src="https://avatars.githubusercontent.com/u/65390171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loiwai"><b>Loi Wai</b></a><br><sub>&#64;loiwai</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">22</td>
 <td><a href="https://github.com/NotMageLock"><img src="https://avatars.githubusercontent.com/u/167706567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NotMageLock"><b>Lock</b></a><br><sub>&#64;NotMageLock</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
 <td><sub>Hellas Planitia, Southern Highlands, Mars</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Dickson-Tech"><img src="https://avatars.githubusercontent.com/u/128114861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dickson-Tech"><b>Dickson NENGA</b></a><br><sub>&#64;Dickson-Tech</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">34</td>
 <td><sub>Port Moresby</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/jangap411"><img src="https://avatars.githubusercontent.com/u/77943305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jangap411"><b>JANGAP411</b></a><br><sub>&#64;jangap411</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">28</td>
 <td><sub>Lae - Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
+<td><a href="https://github.com/lordgabriel98"><img src="https://avatars.githubusercontent.com/u/62271314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordgabriel98"><b>Gabriel Baje</b></a><br><sub>&#64;lordgabriel98</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">15</td>
+<td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>

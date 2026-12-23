@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 816</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,45 +479,45 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/ZikaZaki"><img src="https://avatars.githubusercontent.com/u/101884291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZikaZaki"><b>Zakariya Al-Khamisi</b></a><br><sub>&#64;ZikaZaki</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">193</td>
-<td><sub>Berlin Street, Sana&#39;a, Yemen</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/haithmak"><img src="https://avatars.githubusercontent.com/u/55598225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haithmak"><b>HaithMak</b></a><br><sub>&#64;haithmak</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">78</td>
 <td><sub>Yemen - Sana&#39;a</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/raouf-kamel"><img src="https://avatars.githubusercontent.com/u/157847894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raouf-kamel"><b>raouf-kamel</b></a><br><sub>&#64;raouf-kamel</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">19</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/naif-sameer"><img src="https://avatars.githubusercontent.com/u/42966227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naif-sameer"><b>Naif Sameer</b></a><br><sub>&#64;naif-sameer</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">16</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/SadiqAlnaam"><img src="https://avatars.githubusercontent.com/u/122153846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SadiqAlnaam"><b>Sadiq Alnaam</b></a><br><sub>&#64;SadiqAlnaam</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">10</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/MokarmDev"><img src="https://avatars.githubusercontent.com/u/139019058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MokarmDev"><b>Mokarm Mohammed</b></a><br><sub>&#64;MokarmDev</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">6</td>
 <td><sub>Yemen</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/ZikaZaki"><img src="https://avatars.githubusercontent.com/u/101884291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZikaZaki"><b>Zakariya Al-Khamisi</b></a><br><sub>&#64;ZikaZaki</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">193</td>
+<td><sub>Berlin Street, Sana&#39;a, Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Sana&#39;a | 113 | ████████ | #2 <a href="https://github.com/OsamaAlmamri">&#64;OsamaAlmamri</a> |
 | Sana&#39;a Yemen | 22 | █▌ | #8 <a href="https://github.com/omaralalwi">&#64;omaralalwi</a> |
-| Yemen - Sana&#39;a | 21 | █▌ | #67 <a href="https://github.com/haithmak">&#64;haithmak</a> |
+| Yemen - Sana&#39;a | 21 | █▌ | #66 <a href="https://github.com/haithmak">&#64;haithmak</a> |
 | اليمن | 21 | █▌ | #211 <a href="https://github.com/sb3lr">&#64;sb3lr</a> |
 | Mukalla | 17 | █▎ | #42 <a href="https://github.com/Salimer">&#64;Salimer</a> |
 | Aden | 15 | █ | #44 <a href="https://github.com/AbdulazizMohammedK">&#64;AbdulazizMohammedK</a> |

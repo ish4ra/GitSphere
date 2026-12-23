@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 621</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 626</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td>Swift</td>
 </tr>
 <tr>

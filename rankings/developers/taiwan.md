@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 991</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/jserv"><img src="https://avatars.githubusercontent.com/u/478921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jserv"><b>Jim Huang</b></a><br><sub>&#64;jserv</sub></td>
-<td align="right"><b>4,515</b></td>
+<td align="right"><b>4,514</b></td>
 <td align="right">144</td>
 <td><sub>Taipei City, Taiwan</sub></td>
 </tr>
@@ -563,17 +563,17 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><a href="https://github.com/voidful"><img src="https://avatars.githubusercontent.com/u/10904842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voidful"><b>Eric Lam</b></a><br><sub>&#64;voidful</sub></td>
+<td align="right"><b>535</b></td>
+<td align="right">230</td>
+<td><sub>Taiwan</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><a href="https://github.com/emn178"><img src="https://avatars.githubusercontent.com/u/3477613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emn178"><b>emn178</b></a><br><sub>&#64;emn178</sub></td>
 <td align="right"><b>535</b></td>
 <td align="right">137</td>
 <td><sub>Taipei, Taiwan</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/voidful"><img src="https://avatars.githubusercontent.com/u/10904842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/voidful"><b>Eric Lam</b></a><br><sub>&#64;voidful</sub></td>
-<td align="right"><b>534</b></td>
-<td align="right">230</td>
-<td><sub>Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1066,7 +1066,7 @@
 | 424 | [念誠](https://github.com/ncchen99) <sub>&#64;ncchen99</sub> | **159** | 91 | <sub>Tainan</sub> |
 | 425 | [John Lee](https://github.com/johnteee) <sub>&#64;johnteee</sub> | **159** | 81 | <sub>Taipei</sub> |
 | 426 | [Oliver Tzeng](https://github.com/olivertzeng) <sub>&#64;olivertzeng</sub> | **158** | 190 | <sub>Taiwan</sub> |
-| 427 | [Mes](https://github.com/Mes0903) <sub>&#64;Mes0903</sub> | **158** | 67 | <sub>Taiwan</sub> |
+| 427 | [Mes](https://github.com/Mes0903) <sub>&#64;Mes0903</sub> | **158** | 69 | <sub>Taiwan</sub> |
 | 428 | [SCC](https://github.com/scc-tw) <sub>&#64;scc-tw</sub> | **157** | 130 | <sub>Chiayi Taiwan R.O.C</sub> |
 | 429 | [W. H. Wang](https://github.com/mattwang44) <sub>&#64;mattwang44</sub> | **157** | 109 | <sub>Taipei, Taiwan</sub> |
 | 430 | [菘菘](https://github.com/SiongSng) <sub>&#64;SiongSng</sub> | **157** | 81 | <sub>Kaohsiung City, Taiwan</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,432 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,456 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

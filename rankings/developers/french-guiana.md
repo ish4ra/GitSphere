@@ -122,31 +122,31 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">9</td>
-<td><sub>Guyane Française</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/PaulZer"><img src="https://avatars.githubusercontent.com/u/25075102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulZer"><b>Paul Bouchillou</b></a><br><sub>&#64;PaulZer</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">8</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/ArianeMirabel"><img src="https://avatars.githubusercontent.com/u/35772174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArianeMirabel"><b>Ariane Mirabel</b></a><br><sub>&#64;ArianeMirabel</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">6</td>
 <td><sub>French Guiana</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/tpape"><img src="https://avatars.githubusercontent.com/u/6071630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tpape"><b>Thomas Pape</b></a><br><sub>&#64;tpape</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">12</td>
 <td><sub>Saint Laurent du Maroni, French Guiana</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/Atlas-00"><img src="https://avatars.githubusercontent.com/u/121752652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atlas-00"><b>Atlas-00</b></a><br><sub>&#64;Atlas-00</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">9</td>
+<td><sub>Guyane Française</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>

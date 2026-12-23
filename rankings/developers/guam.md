@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>182</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;534 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>182</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;535 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GU.json">JSON</a>
 
 </div>
 
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/cshellz"><img src="https://avatars.githubusercontent.com/u/66917980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cshellz"><b>Antara</b></a><br><sub>&#64;cshellz</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">11</td>
 <td><sub>Marianas Trench, Guam</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ReyBan82"><img src="https://avatars.githubusercontent.com/u/91646027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReyBan82"><b>Renante B Baniaga</b></a><br><sub>&#64;ReyBan82</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>66</b></td>
 <td align="right">149</td>
 <td><sub>Guam, United, States</sub></td>
 </tr>
@@ -122,24 +122,24 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/leonshimizu"><img src="https://avatars.githubusercontent.com/u/89651523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonshimizu"><b>Leon Shimizu</b></a><br><sub>&#64;leonshimizu</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">88</td>
+<td><sub>Guam (UTC+10)</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/ChairGTables"><img src="https://avatars.githubusercontent.com/u/9557142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChairGTables"><b>Jurichii</b></a><br><sub>&#64;ChairGTables</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">8</td>
 <td><sub>Guam</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/g6"><img src="https://avatars.githubusercontent.com/u/139917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/g6"><b>George Lujan</b></a><br><sub>&#64;g6</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td><sub>Guam</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/leonshimizu"><img src="https://avatars.githubusercontent.com/u/89651523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonshimizu"><b>Leon Shimizu</b></a><br><sub>&#64;leonshimizu</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">88</td>
-<td><sub>Guam (UTC+10)</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

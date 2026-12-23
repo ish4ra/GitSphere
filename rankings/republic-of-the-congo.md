@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG"><b>chronoss09/GoldHen-Cheats-PKG</b></a><br><sub>Your cheats kingdom to use with the GoldHen Hen on PS4 Jailbreak !!!</sub></td>
-<td align="right"><b>156</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 38 | ████████ | 779 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
 | JavaScript | 13 | ██▊ | 187 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
-| No language detected | 11 | ██▍ | 363 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
+| No language detected | 11 | ██▍ | 364 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
 | CSS | 10 | ██▏ | 104 | #37 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
 | HTML | 10 | ██▏ | 99 | #51 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
 | TypeScript | 5 | █ | 59 | #32 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |

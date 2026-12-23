@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 941</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 949</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/darwin-morocho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwin-morocho/flutter-facebook-auth"><b>darwin-morocho/flutter-facebook-auth</b></a><br><sub>A flutter plugin to add login with facebook in your flutter app</sub></td>
 <td align="right"><b>209</b></td>
-<td align="right">221</td>
+<td align="right">222</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/AngeloBarzolaVillamar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AngeloBarzolaVillamar/open-api-facturacion-sri"><b>AngeloBarzolaVillamar/open-api-facturacion-sri</b></a><br><sub>API REST open source NestJS para facturacion electronica Ecuador SRI. Facturas, NC, ND, Retenciones, Guias de Remision.…</sub></td>
 <td align="right"><b>157</b></td>
-<td align="right">77</td>
+<td align="right">78</td>
 <td>TypeScript</td>
 </tr>
 <tr>

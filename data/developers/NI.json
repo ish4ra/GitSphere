@@ -5,12 +5,12 @@
 "country": {"code":"NI","name":"Nicaragua","slug":"nicaragua"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1615,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":90,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1616,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":93,"terms":112,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBlXdYA","login":"CrisLottz","name":"Cris Lottz","url":"https://github.com/CrisLottz","avatarUrl":"https://avatars.githubusercontent.com/u/106290528?s=80&v=4","followers":2053,"publicRepos":18,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDQ6VXNlcjE4MTUzMw==","login":"paulomcnally","name":"Paulo McNally","url":"https://github.com/paulomcnally","avatarUrl":"https://avatars.githubusercontent.com/u/181533?s=80&v=4","followers":211,"publicRepos":377,"location":"Mangua, Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":3,"id":"U_kgDOBnTPRw","login":"Aleejandro26","name":"Aleejandro Lagu.","url":"https://github.com/Aleejandro26","avatarUrl":"https://avatars.githubusercontent.com/u/108318535?s=80&v=4","followers":185,"publicRepos":50,"location":"[Rivas, Nicaragua]","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
-  {"rank":4,"id":"MDQ6VXNlcjEzMTI2NTc5","login":"roninJosue","name":"Reynaldo Josué Cano Bárcenas","url":"https://github.com/roninJosue","avatarUrl":"https://avatars.githubusercontent.com/u/13126579?s=80&v=4","followers":162,"publicRepos":70,"location":"León - Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
+  {"rank":4,"id":"MDQ6VXNlcjEzMTI2NTc5","login":"roninJosue","name":"Reynaldo Josué Cano Bárcenas","url":"https://github.com/roninJosue","avatarUrl":"https://avatars.githubusercontent.com/u/13126579?s=80&v=4","followers":160,"publicRepos":70,"location":"León - Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":5,"id":"U_kgDODxEk3A","login":"14BryanEspinoza","name":"Bryan Espinoza","url":"https://github.com/14BryanEspinoza","avatarUrl":"https://avatars.githubusercontent.com/u/252781788?s=80&v=4","followers":152,"publicRepos":16,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":6,"id":"U_kgDOBth0Aw","login":"QuesilloLover","name":"Adilia Moreno","url":"https://github.com/QuesilloLover","avatarUrl":"https://avatars.githubusercontent.com/u/114848771?s=80&v=4","followers":151,"publicRepos":24,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":7,"id":"MDQ6VXNlcjMzMzc4NzUw","login":"Elmnik","name":"Elmer Aguilar","url":"https://github.com/Elmnik","avatarUrl":"https://avatars.githubusercontent.com/u/33378750?s=80&v=4","followers":151,"publicRepos":10,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjY1MjAwODYy","login":"GabrielChorens","name":"GabrielChorens","url":"https://github.com/GabrielChorens","avatarUrl":"https://avatars.githubusercontent.com/u/65200862?s=80&v=4","followers":2,"publicRepos":4,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjE3OTMzNjg4","login":"jessi6692","name":"Jessica Ruiz","url":"https://github.com/jessi6692","avatarUrl":"https://avatars.githubusercontent.com/u/17933688?s=80&v=4","followers":2,"publicRepos":4,"location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "b3b4586e639cabaf",
-"updatedAt": "2026-12-23T18:58:45.786Z",
+"contentHash": "ff16770234991413",
+"updatedAt": "2026-12-23T21:18:14.488Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T18:58:45.786Z"
+"generatedAt": "2026-12-23T21:18:14.488Z"
 }

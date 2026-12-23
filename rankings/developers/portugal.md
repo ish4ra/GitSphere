@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 996</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -918,9 +918,9 @@
 | 276 | [tisantos](https://github.com/Olbrien) <sub>&#64;Olbrien</sub> | **158** | 26 | <sub>Moita, Setúbal</sub> |
 | 277 | [Bruno Antunes](https://github.com/sardaukar) <sub>&#64;sardaukar</sub> | **157** | 89 | <sub>Lisbon, PT</sub> |
 | 278 | [Ricardo Otero](https://github.com/rikas) <sub>&#64;rikas</sub> | **157** | 84 | <sub>Lisbon / Portugal</sub> |
-| 279 | [Guilherme Gomes](https://github.com/dev-ggomes) <sub>&#64;dev-ggomes</sub> | **157** | 36 | <sub>Lisbon, Portugal</sub> |
-| 280 | [Hugo Peixoto](https://github.com/hugopeixoto) <sub>&#64;hugopeixoto</sub> | **156** | 154 | <sub>Porto, Portugal</sub> |
-| 281 | [Valiantsin Zavadski](https://github.com/Saicheg) <sub>&#64;Saicheg</sub> | **156** | 76 | <sub>Lisbon, Portugal</sub> |
+| 279 | [Valiantsin Zavadski](https://github.com/Saicheg) <sub>&#64;Saicheg</sub> | **157** | 76 | <sub>Lisbon, Portugal</sub> |
+| 280 | [Guilherme Gomes](https://github.com/dev-ggomes) <sub>&#64;dev-ggomes</sub> | **157** | 36 | <sub>Lisbon, Portugal</sub> |
+| 281 | [Hugo Peixoto](https://github.com/hugopeixoto) <sub>&#64;hugopeixoto</sub> | **156** | 154 | <sub>Porto, Portugal</sub> |
 | 282 | [Matheus Rodrigues](https://github.com/Muulfz) <sub>&#64;Muulfz</sub> | **156** | 64 | <sub>Lisboa, Portugal</sub> |
 | 283 | [Martin McKeaveney](https://github.com/shogunpurple) <sub>&#64;shogunpurple</sub> | **156** | 41 | <sub>Lisbon, Portugal</sub> |
 | 284 | [Darlan Mendonça](https://github.com/darlanmendonca) <sub>&#64;darlanmendonca</sub> | **155** | 122 | <sub>Portugal</sub> |

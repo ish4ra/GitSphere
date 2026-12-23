@@ -515,15 +515,15 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Anivexa-API"><b>walterwhite-69/Anivexa-API</b></a><br><sub>Anime streaming aggregator API — episodes &amp; stream links from multiple providers via a single AniList ID.</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">205</td>
+<td align="right"><b>153</b></td>
+<td align="right">213</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/token-list"><b>pancakeswap/token-list</b></a></td>
 <td align="right"><b>149</b></td>
-<td align="right">366</td>
+<td align="right">367</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/Zena-Linux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zena-Linux/Zena"><b>Zena-Linux/Zena</b></a><br><sub>Zena is a bootc-based, immutable Linux desktop focused on performance and modern Wayland workflows. It ships with the C…</sub></td>
+<td align="right"><b>147</b></td>
+<td align="right">10</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><img src="https://github.com/bootcrew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bootcrew/mono"><b>bootcrew/mono</b></a><br><sub>Mono repository for all bootcrew images</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">23</td>
 <td>Dockerfile</td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><img src="https://github.com/Zena-Linux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zena-Linux/Zena"><b>Zena-Linux/Zena</b></a><br><sub>Zena is a bootc-based, immutable Linux desktop focused on performance and modern Wayland workflows. It ships with the C…</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">10</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">76</td>

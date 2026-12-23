@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LA.json">JSON</a>
 
 </div>
 
@@ -640,7 +640,7 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><img src="https://github.com/hippietrail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hippietrail/jQuery-Splitter"><b>hippietrail/jQuery-Splitter</b></a><br><sub>jQuery Splitter plugin</sub></td>
+<td><img src="https://github.com/hippietrail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hippietrail/jQuery-Splitter"><b>hippietrail/jQuery-Splitter</b></a> <sub>archived</sub><br><sub>jQuery Splitter plugin</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">24</td>
 <td>JavaScript</td>

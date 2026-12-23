@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Aylur"><img src="https://avatars.githubusercontent.com/u/104676705?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aylur"><b>Kristóf Demeter</b></a><br><sub>&#64;Aylur</sub></td>
-<td align="right"><b>576</b></td>
+<td align="right"><b>575</b></td>
 <td align="right">29</td>
 <td><sub>Hungary</sub></td>
 </tr>

@@ -386,7 +386,7 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/gideonzozingao"><img src="https://avatars.githubusercontent.com/u/126525621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gideonzozingao"><b>Gideon Zozingao</b></a><br><sub>&#64;gideonzozingao · 3 followers</sub></td>
+<td><a href="https://github.com/gideonzozingao"><img src="https://avatars.githubusercontent.com/u/126525621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gideonzozingao"><b>Gideon Zozingao</b></a><br><sub>&#64;gideonzozingao · 4 followers</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">43</td>
 <td align="right">15</td>

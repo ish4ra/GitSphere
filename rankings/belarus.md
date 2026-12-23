@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 695</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;135k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;135k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BY.json">JSON</a>
 
 </div>
 
@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/ableton-patcher"><b>unspok3n/ableton-patcher</b></a><br><sub>Customizable license key patcher &amp; keygen for Ableton Live with an auto installation search</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">26</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/SecondThundeR.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SecondThundeR/DokiDoki-RenPy"><b>SecondThundeR/DokiDoki-RenPy</b></a><br><sub>Decompiled and formatted code of old DDLC for RenPy Launcher (Only for modding and internal use)</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">44</td>
 <td>Ren&#39;Py</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/ableton-patcher"><b>unspok3n/ableton-patcher</b></a><br><sub>Customizable license key patcher &amp; keygen for Ableton Live with an auto installation search</sub></td>
-<td align="right"><b>209</b></td>
-<td align="right">25</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -755,7 +755,7 @@
 | C | 1 | ▋ | 254 | #55 <a href="https://github.com/sybrexsys/VersyPDF">sybrexsys/VersyPDF</a> |
 | Pawn | 1 | ▋ | 248 | #57 <a href="https://github.com/NexiusTailer/Nex-AC">NexiusTailer/Nex-AC</a> |
 | Objective-C | 1 | ▋ | 242 | #60 <a href="https://github.com/BasheerSience/BROptionsButton">BasheerSience/BROptionsButton</a> |
-| Ren&#39;Py | 1 | ▋ | 209 | #69 <a href="https://github.com/SecondThundeR/DokiDoki-RenPy">SecondThundeR/DokiDoki-RenPy</a> |
+| Ren&#39;Py | 1 | ▋ | 209 | #70 <a href="https://github.com/SecondThundeR/DokiDoki-RenPy">SecondThundeR/DokiDoki-RenPy</a> |
 | Pascal | 1 | ▋ | 202 | #73 <a href="https://github.com/Cooler2/ApusGameEngine">Cooler2/ApusGameEngine</a> |
 | Lua | 1 | ▋ | 191 | #77 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
 | Haskell | 1 | ▋ | 181 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 795</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 804</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -744,9 +744,9 @@
 | 110 | [Agga](https://github.com/HanZawNyein) <sub>&#64;HanZawNyein</sub> | **55** | 201 | <sub>Myanmar</sub> |
 | 111 | [MyoThet](https://github.com/mrmyothet) <sub>&#64;mrmyothet</sub> | **55** | 154 | <sub>Yangon, Myanmar</sub> |
 | 112 | [Kam Khan Sang](https://github.com/r1skkam) <sub>&#64;r1skkam</sub> | **55** | 134 | <sub>Yangon, Myanmar (Burma)</sub> |
-| 113 | [Sean Lin](https://github.com/seanlin) <sub>&#64;seanlin</sub> | **55** | 25 | <sub>Myanmar</sub> |
-| 114 | [Kaung Htet](https://github.com/mg-kh) <sub>&#64;mg-kh</sub> | **55** | 12 | <sub>Myanmar</sub> |
-| 115 | [i AM 404](https://github.com/nyeinkokoaung404) <sub>&#64;nyeinkokoaung404</sub> | **54** | 110 | <sub>Myanmar</sub> |
+| 113 | [i AM 404](https://github.com/nyeinkokoaung404) <sub>&#64;nyeinkokoaung404</sub> | **55** | 110 | <sub>Myanmar</sub> |
+| 114 | [Sean Lin](https://github.com/seanlin) <sub>&#64;seanlin</sub> | **55** | 25 | <sub>Myanmar</sub> |
+| 115 | [Kaung Htet](https://github.com/mg-kh) <sub>&#64;mg-kh</sub> | **55** | 12 | <sub>Myanmar</sub> |
 | 116 | [Ye Min Thu](https://github.com/mryeminthu) <sub>&#64;mryeminthu</sub> | **54** | 57 | <sub>Yangon, Myanmar</sub> |
 | 117 | [Ye Myint Soe](https://github.com/yemyintsoe) <sub>&#64;yemyintsoe</sub> | **54** | 35 | <sub>Yangon</sub> |
 | 118 | [Hein Ko Zin](https://github.com/HeinKoZin) <sub>&#64;HeinKoZin</sub> | **53** | 78 | <sub>Myanmar</sub> |

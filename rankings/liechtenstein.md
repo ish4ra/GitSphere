@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/ocore"><b>byteball/ocore</b></a><br><sub>Core library for Obyte https://obyte.org</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">122</td>
-<td>JavaScript</td>
+<td><img src="https://github.com/niklasfrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasfrick/spark-dashboard"><b>niklasfrick/spark-dashboard</b></a><br><sub>Real-time hardware and LLM inference monitoring — GPU, CPU, memory, and vLLM metrics streamed to a dashboard.</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">38</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/niklasfrick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/niklasfrick/spark-dashboard"><b>niklasfrick/spark-dashboard</b></a><br><sub>Real-time hardware and LLM inference monitoring — GPU, CPU, memory, and vLLM metrics streamed to a dashboard.</sub></td>
-<td align="right"><b>150</b></td>
-<td align="right">39</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/ocore"><b>byteball/ocore</b></a><br><sub>Core library for Obyte https://obyte.org</sub></td>
+<td align="right"><b>149</b></td>
+<td align="right">122</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -737,7 +737,7 @@
 | Erlang | 8 | ██▉ | 1.4k | #2 <a href="https://github.com/aeternity/aeternity">aeternity/aeternity</a> |
 | Go | 7 | ██▌ | 171 | #27 <a href="https://github.com/ParetoSecurity/agent">ParetoSecurity/agent</a> |
 | Vue | 7 | ██▌ | 159 | #29 <a href="https://github.com/aeternity/aepp-base">aeternity/aepp-base</a> |
-| TypeScript | 5 | █▉ | 519 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
+| TypeScript | 5 | █▉ | 520 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
 | Shell | 5 | █▉ | 369 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |
 | C++ | 5 | █▉ | 272 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
 | No language detected | 4 | █▌ | 122 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |

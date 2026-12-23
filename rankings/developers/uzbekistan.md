@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 836</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 844</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -507,17 +507,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/abuabdulloh-tech"><img src="https://avatars.githubusercontent.com/u/261748684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuabdulloh-tech"><b>CodeFather</b></a><br><sub>&#64;abuabdulloh-tech</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">16</td>
-<td><sub>Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/rustamwin"><img src="https://avatars.githubusercontent.com/u/16498265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rustamwin"><b>Rustam Mamadaminov</b></a><br><sub>&#64;rustamwin</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">82</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/abuabdulloh-tech"><img src="https://avatars.githubusercontent.com/u/261748684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abuabdulloh-tech"><b>CodeFather</b></a><br><sub>&#64;abuabdulloh-tech</sub></td>
+<td align="right"><b>158</b></td>
+<td align="right">16</td>
+<td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>

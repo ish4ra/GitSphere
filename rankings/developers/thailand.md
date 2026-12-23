@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 961</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 967</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -790,8 +790,8 @@
 | 156 | [Murat Kasimov](https://github.com/iokasimov) <sub>&#64;iokasimov</sub> | **160** | 68 | <sub>เชียงใหม่</sub> |
 | 157 | [Eak Netpanya](https://github.com/ilmsg) <sub>&#64;ilmsg</sub> | **158** | 245 | <sub>thailand</sub> |
 | 158 | [Ben](https://github.com/zfben) <sub>&#64;zfben</sub> | **158** | 101 | <sub>Bangkok, Thailand</sub> |
-| 159 | [OCR-tech](https://github.com/OCR-tech) <sub>&#64;OCR-tech</sub> | **158** | 9 | <sub>Bangkok, Thailand</sub> |
-| 160 | [Ye Lwin Oo](https://github.com/YeLwinOo-Steve) <sub>&#64;YeLwinOo-Steve</sub> | **157** | 68 | <sub>Thailand</sub> |
+| 159 | [Ye Lwin Oo](https://github.com/YeLwinOo-Steve) <sub>&#64;YeLwinOo-Steve</sub> | **157** | 68 | <sub>Thailand</sub> |
+| 160 | [OCR-tech](https://github.com/OCR-tech) <sub>&#64;OCR-tech</sub> | **156** | 9 | <sub>Bangkok, Thailand</sub> |
 | 161 | [Prawee Wongsa](https://github.com/prawee) <sub>&#64;prawee</sub> | **155** | 439 | <sub>LakSi , Bangkok , Thailand</sub> |
 | 162 | [Piyush Chauhan](https://github.com/piyushchauhan2011) <sub>&#64;piyushchauhan2011</sub> | **155** | 361 | <sub>Bangkok, Thailand</sub> |
 | 163 | [Juk - Chukkrit V.](https://github.com/jukbot) <sub>&#64;jukbot</sub> | **155** | 245 | <sub>Bangkok, Thailand</sub> |
@@ -827,11 +827,11 @@
 | 193 | [Whaletrucker Reef](https://github.com/scutuatua-crypto) <sub>&#64;scutuatua-crypto</sub> | **137** | 39 | <sub>Koh tao Thailand</sub> |
 | 194 | [Kitpipat Jaritwong](https://github.com/Gusb3ll) <sub>&#64;Gusb3ll</sub> | **136** | 82 | <sub>Thailand</sub> |
 | 195 | [Parinthapat Pengpun](https://github.com/parinzee) <sub>&#64;parinzee</sub> | **136** | 54 | <sub>Thailand</sub> |
-| 196 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **136** | 4 | <sub>bangkok</sub> |
-| 197 | [Panu](https://github.com/ppnwt) <sub>&#64;ppnwt</sub> | **135** | 173 | <sub>Bangkok, Thailand</sub> |
-| 198 | [Watchakorn Buddeewong](https://github.com/watchakorn-18k) <sub>&#64;watchakorn-18k</sub> | **135** | 169 | <sub>Pak Chong, Nakhon Ratchasima, T…</sub> |
-| 199 | [WORXKiT](https://github.com/WORXKiT) <sub>&#64;WORXKiT</sub> | **135** | 95 | <sub>Thailand</sub> |
-| 200 | [Khris Bharmmano](https://github.com/khris-xp) <sub>&#64;khris-xp</sub> | **135** | 93 | <sub>Bangkok, Thailand</sub> |
+| 196 | [Panu](https://github.com/ppnwt) <sub>&#64;ppnwt</sub> | **135** | 173 | <sub>Bangkok, Thailand</sub> |
+| 197 | [Watchakorn Buddeewong](https://github.com/watchakorn-18k) <sub>&#64;watchakorn-18k</sub> | **135** | 169 | <sub>Pak Chong, Nakhon Ratchasima, T…</sub> |
+| 198 | [WORXKiT](https://github.com/WORXKiT) <sub>&#64;WORXKiT</sub> | **135** | 95 | <sub>Thailand</sub> |
+| 199 | [Khris Bharmmano](https://github.com/khris-xp) <sub>&#64;khris-xp</sub> | **135** | 93 | <sub>Bangkok, Thailand</sub> |
+| 200 | [cody collier](https://github.com/os6) <sub>&#64;os6</sub> | **135** | 4 | <sub>bangkok</sub> |
 | 201 | [Kamolphan Lewprasert](https://github.com/fonylew) <sub>&#64;fonylew</sub> | **134** | 92 | <sub>Bangkok</sub> |
 | 202 | [Denis Gruzdev](https://github.com/codingjerk) <sub>&#64;codingjerk</sub> | **134** | 51 | <sub>Bangkok</sub> |
 | 203 | [ocodo](https://github.com/ocodo) <sub>&#64;ocodo</sub> | **133** | 291 | <sub>Thailand</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,404 attributed developers are tracked; the cutoff is 35 followers.
+- Organizations are excluded. 2,423 attributed developers are tracked; the cutoff is 35 followers.
 - **Location discovery:** term 0 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

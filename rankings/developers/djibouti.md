@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>203</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;303 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>203</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;302 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DJ.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Captain-iiro"><img src="https://avatars.githubusercontent.com/u/104092245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Captain-iiro"><b>Captain iiro (Abdourahman)</b></a><br><sub>&#64;Captain-iiro</sub></td>
-<td align="right"><b>27</b></td>
+<td align="right"><b>26</b></td>
 <td align="right">93</td>
 <td><sub>Djibouti</sub></td>
 </tr>

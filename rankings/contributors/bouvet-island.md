@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/bijaybartaula"><img src="https://avatars.githubusercontent.com/u/189458813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bijaybartaula"><b>Bijay Bartaula</b></a><br><sub>&#64;bijaybartaula · 3 followers</sub></td>
+<td><a href="https://github.com/bijaybartaula"><img src="https://avatars.githubusercontent.com/u/189458813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bijaybartaula"><b>Bijay Bartaula</b></a><br><sub>&#64;bijaybartaula · 4 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">11</td>
 <td align="right">0</td>

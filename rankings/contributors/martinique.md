@@ -170,7 +170,7 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/bolom"><img src="https://avatars.githubusercontent.com/u/72155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bolom"><b>Bolo Michelin</b></a><br><sub>&#64;bolom · 34 followers</sub></td>
+<td><a href="https://github.com/bolom"><img src="https://avatars.githubusercontent.com/u/72155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bolom"><b>Bolo Michelin</b></a><br><sub>&#64;bolom · 33 followers</sub></td>
 <td align="right"><b>152</b></td>
 <td align="right">143</td>
 <td align="right">1</td>

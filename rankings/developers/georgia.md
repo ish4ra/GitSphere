@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 802</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 811</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1397,7 +1397,7 @@
 | 747 | [rippera](https://github.com/rippera) <sub>&#64;rippera</sub> | **13** | 34 | <sub>Georgia,Tbilisi</sub> |
 | 748 | [George Kvaratskhelia](https://github.com/fulstaph) <sub>&#64;fulstaph</sub> | **13** | 32 | <sub>Tbilisi, Georgia</sub> |
 | 749 | [George](https://github.com/GeorgeGorbanev) <sub>&#64;GeorgeGorbanev</sub> | **13** | 32 | <sub>Tbilisi</sub> |
-| 750 | [kostuxa](https://github.com/psevdognom) <sub>&#64;psevdognom</sub> | **13** | 31 | <sub>Tbilisi</sub> |
+| 750 | [kostuxa](https://github.com/psevdognom) <sub>&#64;psevdognom</sub> | **13** | 32 | <sub>Tbilisi</sub> |
 
 </details>
 
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,373 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,372 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 26 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

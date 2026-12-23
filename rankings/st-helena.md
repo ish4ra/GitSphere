@@ -619,10 +619,10 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/trigo_mask"><b>fcoliveira-utfpr/trigo&#95;mask</b></a><br><sub>Document proposal for annual mapping of wheat in Brazil using SICOR plots and remote sensing time series.</sub></td>
+<td><img src="https://github.com/fcoliveira-utfpr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fcoliveira-utfpr/trigo_mask"><b>fcoliveira-utfpr/trigo&#95;mask</b></a><br><sub>Annual 10-m wheat maps for southern Brazil (2017–2025) from SICOR rural credit fields and Sentinel-2/1 time series: cod…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
-<td>—</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -728,12 +728,12 @@
 ## 🧩 By language
 
 <details>
-<summary><b>18 languages</b> — led by No language detected (20 repositories)</summary>
+<summary><b>18 languages</b> — led by Python (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 20 | ████████ | 6 | #8 <a href="https://github.com/radshiny1992/contrib-pool-3-220">radshiny1992/contrib-pool-3-220</a> |
-| Python | 19 | ███████▋ | 21 | #3 <a href="https://github.com/lamiautfpr/IC02-2019-Painel-de-Dados-Covid19">lamiautfpr/IC02-2019-Painel-de-Dados-Co…</a> |
+| Python | 20 | ████████ | 21 | #3 <a href="https://github.com/lamiautfpr/IC02-2019-Painel-de-Dados-Covid19">lamiautfpr/IC02-2019-Painel-de-Dados-Co…</a> |
+| No language detected | 19 | ███████▋ | 6 | #8 <a href="https://github.com/radshiny1992/contrib-pool-3-220">radshiny1992/contrib-pool-3-220</a> |
 | C# | 17 | ██████▊ | 66 | #1 <a href="https://github.com/Gabegi/entity-framework-core-repository-pattern-rest-api">Gabegi/entity-framework-core-repository…</a> |
 | Jupyter Notebook | 14 | █████▋ | 5 | #16 <a href="https://github.com/fcoliveira-utfpr/agrometeorologia">fcoliveira-utfpr/agrometeorologia</a> |
 | HCL | 8 | ███▎ | 7 | #10 <a href="https://github.com/Gabegi/azure-apim-terraform-module">Gabegi/azure-apim-terraform-module</a> |

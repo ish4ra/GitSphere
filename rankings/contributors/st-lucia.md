@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/cmbengue-ec-intl"><img src="https://avatars.githubusercontent.com/u/97647866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmbengue-ec-intl"><b>Cheikh Mbengue</b></a><br><sub>&#64;cmbengue-ec-intl · 13 followers</sub></td>
+<td><a href="https://github.com/cmbengue-ec-intl"><img src="https://avatars.githubusercontent.com/u/97647866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmbengue-ec-intl"><b>Cheikh Mbengue</b></a><br><sub>&#64;cmbengue-ec-intl · 12 followers</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">43</td>
 <td align="right">41</td>

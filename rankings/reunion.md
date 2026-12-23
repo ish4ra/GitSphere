@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/fvsch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fvsch/remarkdown"><b>fvsch/remarkdown</b></a><br><sub>Styling HTML as if it were raw Markdown text.</sub></td>
-<td align="right"><b>157</b></td>
+<td align="right"><b>158</b></td>
 <td align="right">13</td>
 <td>SCSS</td>
 </tr>
@@ -747,7 +747,7 @@
 | Jupyter Notebook | 3 | █▊ | 31 | #24 <a href="https://github.com/DSIMB/PoincareMSA">DSIMB/PoincareMSA</a> |
 | C | 3 | █▊ | 20 | #37 <a href="https://github.com/elmarco/coolkey">elmarco/coolkey</a> |
 | Rust | 3 | █▊ | 19 | #42 <a href="https://github.com/edouard-claude/whatsapp-mcp">edouard-claude/whatsapp-mcp</a> |
-| SCSS | 1 | ▋ | 157 | #4 <a href="https://github.com/fvsch/remarkdown">fvsch/remarkdown</a> |
+| SCSS | 1 | ▋ | 158 | #4 <a href="https://github.com/fvsch/remarkdown">fvsch/remarkdown</a> |
 | C++ | 1 | ▋ | 100 | #8 <a href="https://github.com/m1cr0lab-esp32/esp-now-network-and-wifi-gateway">m1cr0lab-esp32/esp-now-network-and-wifi…</a> |
 | Astro | 1 | ▋ | 62 | #12 <a href="https://github.com/PhilDL/astro-starter-ghost">PhilDL/astro-starter-ghost</a> |
 | TeX | 1 | ▋ | 30 | #17 <a href="https://github.com/pquentin/nnlp">pquentin/nnlp</a> |

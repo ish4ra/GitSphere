@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>206</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;494 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>206</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;493 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LC.json">JSON</a>
 
 </div>
 
@@ -73,17 +73,17 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/cmbengue-ec-intl"><img src="https://avatars.githubusercontent.com/u/97647866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmbengue-ec-intl"><b>Cheikh Mbengue</b></a><br><sub>&#64;cmbengue-ec-intl</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">2</td>
-<td><sub>Castries, Saint Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/uqleiguo"><img src="https://avatars.githubusercontent.com/u/5642943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uqleiguo"><b>Lei&#95;Guo&#95;UQ</b></a><br><sub>&#64;uqleiguo</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">8</td>
 <td><sub>St Lucia, Brisbane</sub></td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/cmbengue-ec-intl"><img src="https://avatars.githubusercontent.com/u/97647866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmbengue-ec-intl"><b>Cheikh Mbengue</b></a><br><sub>&#64;cmbengue-ec-intl</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">2</td>
+<td><sub>Castries, Saint Lucia</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -850,7 +850,7 @@
 | :-- | --: | :-- | :-- |
 | Saint Lucia | 77 | ████████ | #1 <a href="https://github.com/johnsBeharry">&#64;johnsBeharry</a> |
 | St Lucia | 47 | ████▉ | #7 <a href="https://github.com/SiyuLiu0329">&#64;SiyuLiu0329</a> |
-| Castries | 13 | █▍ | #8 <a href="https://github.com/cmbengue-ec-intl">&#64;cmbengue-ec-intl</a> |
+| Castries | 13 | █▍ | #9 <a href="https://github.com/cmbengue-ec-intl">&#64;cmbengue-ec-intl</a> |
 | Santa Lucia | 9 | ▉ | #64 <a href="https://github.com/Paganets">&#64;Paganets</a> |
 | Saint Lucia (LC) | 4 | ▍ | #76 <a href="https://github.com/pharaonrunewall">&#64;pharaonrunewall</a> |
 | Gros Islet | 4 | ▍ | #111 <a href="https://github.com/zynexbroker">&#64;zynexbroker</a> |

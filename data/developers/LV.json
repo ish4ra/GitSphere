@@ -324,7 +324,7 @@
   {"rank":315,"id":"MDQ6VXNlcjIxMTE5Nzk=","login":"kasparsz","name":"Kaspars Zuks","url":"https://github.com/kasparsz","avatarUrl":"https://avatars.githubusercontent.com/u/2111979?s=80&v=4","followers":21,"publicRepos":11,"location":"Riga, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":316,"id":"MDQ6VXNlcjU1OTMwMTI3","login":"EdnessP","name":"Edness","url":"https://github.com/EdnessP","avatarUrl":"https://avatars.githubusercontent.com/u/55930127?s=80&v=4","followers":21,"publicRepos":9,"location":"Kurzeme, Latvija","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":317,"id":"MDQ6VXNlcjM1ODk3ODUw","login":"jklusis","name":"Jānis Kristaps Lūsis","url":"https://github.com/jklusis","avatarUrl":"https://avatars.githubusercontent.com/u/35897850?s=80&v=4","followers":21,"publicRepos":7,"location":"Riga, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
-  {"rank":318,"id":"MDQ6VXNlcjUyODg3NDI0","login":"kintaro00","name":"Daniils","url":"https://github.com/kintaro00","avatarUrl":"https://avatars.githubusercontent.com/u/52887424?s=80&v=4","followers":21,"publicRepos":3,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
+  {"rank":318,"id":"MDQ6VXNlcjUyODg3NDI0","login":"kintaro00","name":"Daniils","url":"https://github.com/kintaro00","avatarUrl":"https://avatars.githubusercontent.com/u/52887424?s=80&v=4","followers":21,"publicRepos":3,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":319,"id":"U_kgDOCqkzeQ","login":"Bantik28","name":"Santa","url":"https://github.com/Bantik28","avatarUrl":"https://avatars.githubusercontent.com/u/178860921?s=80&v=4","followers":21,"publicRepos":1,"location":"Латвия Даугавпилс","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":320,"id":"MDQ6VXNlcjEyNDk0NDY=","login":"janisgitendorfs","name":"Jānis Gitendorfs","url":"https://github.com/janisgitendorfs","avatarUrl":"https://avatars.githubusercontent.com/u/1249446?s=80&v=4","followers":21,"publicRepos":1,"location":"Latvia, Rīga","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-20"},
   {"rank":321,"id":"MDQ6VXNlcjMwNTUyODU=","login":"vbarzana","name":"Victor Barzana","url":"https://github.com/vbarzana","avatarUrl":"https://avatars.githubusercontent.com/u/3055285?s=80&v=4","followers":20,"publicRepos":47,"location":"Cesis, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjg1NjQ3MTE0","login":"GGLVXD","name":null,"url":"https://github.com/GGLVXD","avatarUrl":"https://avatars.githubusercontent.com/u/85647114?s=80&v=4","followers":5,"publicRepos":87,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"MDQ6VXNlcjE3MDU3MzQ=","login":"xsysfan","name":"Akmal KADIROV","url":"https://github.com/xsysfan","avatarUrl":"https://avatars.githubusercontent.com/u/1705734?s=80&v=4","followers":5,"publicRepos":75,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "ae9c057ad9ab4c69",
-"updatedAt": "2026-12-23T19:38:20.065Z",
+"contentHash": "2ee5c41abfdc772e",
+"updatedAt": "2026-12-23T21:18:14.488Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-23T19:38:20.065Z"
+"generatedAt": "2026-12-23T21:18:14.488Z"
 }

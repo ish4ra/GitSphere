@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 566</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,24 +206,24 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/absurdprofit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absurdprofit/react-motion-router"><b>absurdprofit/react-motion-router</b></a><br><sub>Declarative client-side routing library for React ⚛ with page transitions and animations out of the box. Under Developm…</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><img src="https://github.com/trevoirwilliams.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trevoirwilliams/HR.LeaveManagement.Clean"><b>trevoirwilliams/HR.LeaveManagement.Clean</b></a><br><sub>Educational .NET Core Leave Management System built using Clean Architecture</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">103</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><img src="https://github.com/erskingardner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/erskingardner/nostr-how"><b>erskingardner/nostr-how</b></a></td>
 <td align="right"><b>150</b></td>
 <td align="right">59</td>
 <td>Svelte</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/absurdprofit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absurdprofit/react-motion-router"><b>absurdprofit/react-motion-router</b></a><br><sub>Declarative client-side routing library for React ⚛ with page transitions and animations out of the box. Under Developm…</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -748,7 +748,7 @@
 | PHP | 2 | ▉ | 264 | #18 <a href="https://github.com/michaelmior/zotero-remarkable">michaelmior/zotero-remarkable</a> |
 | Rust | 2 | ▉ | 179 | #39 <a href="https://github.com/HotCakeX/Official-IANA-IP-blocks">HotCakeX/Official-IANA-IP-blocks</a> |
 | Java | 2 | ▉ | 159 | #32 <a href="https://github.com/marchof/javabubble">marchof/javabubble</a> |
-| Svelte | 1 | ▍ | 150 | #29 <a href="https://github.com/erskingardner/nostr-how">erskingardner/nostr-how</a> |
+| Svelte | 1 | ▍ | 150 | #28 <a href="https://github.com/erskingardner/nostr-how">erskingardner/nostr-how</a> |
 | CSS | 1 | ▍ | 97 | #43 <a href="https://github.com/lab11/signpost">lab11/signpost</a> |
 | TSQL | 1 | ▍ | 73 | #58 <a href="https://github.com/CodeYourFuture/syllabus-archive">CodeYourFuture/syllabus-archive</a> |
 | Dockerfile | 1 | ▍ | 51 | #80 <a href="https://github.com/Enalean/docker-tuleap-aio">Enalean/docker-tuleap-aio</a> |

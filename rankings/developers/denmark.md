@@ -851,7 +851,7 @@
 | 217 | [Mathias Stearn](https://github.com/RedBeard0531) <sub>&#64;RedBeard0531</sub> | **174** | 77 | <sub>Copenhagen</sub> |
 | 218 | [Paris Nakita Kejser](https://github.com/parisnakitakejser) <sub>&#64;parisnakitakejser</sub> | **174** | 39 | <sub>Denmark</sub> |
 | 219 | [Manjaro](https://github.com/kalachbeg) <sub>&#64;kalachbeg</sub> | **174** | 9 | <sub>Denmark</sub> |
-| 220 | [Eduard Kyvenko](https://github.com/halfzebra) <sub>&#64;halfzebra</sub> | **170** | 193 | <sub>Copenhagen, Denmark</sub> |
+| 220 | [Eduard Kyvenko](https://github.com/halfzebra) <sub>&#64;halfzebra</sub> | **171** | 193 | <sub>Copenhagen, Denmark</sub> |
 | 221 | [Robert Larsen](https://github.com/RobertLarsen) <sub>&#64;RobertLarsen</sub> | **170** | 22 | <sub>Aalborg, Denmark</sub> |
 | 222 | [Ruben Fonseca](https://github.com/rubenfonseca) <sub>&#64;rubenfonseca</sub> | **169** | 100 | <sub>Copenhagen, Denmark</sub> |
 | 223 | [Sebastiaan Janssen](https://github.com/nul800sebastiaan) <sub>&#64;nul800sebastiaan</sub> | **169** | 65 | <sub>København, Denmark</sub> |
@@ -873,10 +873,10 @@
 | 239 | [Eduardo Sorribas](https://github.com/sorribas) <sub>&#64;sorribas</sub> | **157** | 119 | <sub>Copenhagen, Denmark</sub> |
 | 240 | [Mathias Sønderskov Schaltz](https://github.com/Sonderwoods) <sub>&#64;Sonderwoods</sub> | **157** | 34 | <sub>Copenhagen, Denmark</sub> |
 | 241 | [Mikkel Nygaard Ravn](https://github.com/mravn-google) <sub>&#64;mravn-google</sub> | **157** | 17 | <sub>Aarhus, Denmark</sub> |
-| 242 | [Kristian Høgsberg Kristensen](https://github.com/krh) <sub>&#64;krh</sub> | **156** | 25 | <sub>Aarhus, Denmark</sub> |
-| 243 | [Reynir Björnsson](https://github.com/reynir) <sub>&#64;reynir</sub> | **155** | 200 | <sub>Denmark</sub> |
-| 244 | [Kristian Øllegaard](https://github.com/KristianOellegaard) <sub>&#64;KristianOellegaard</sub> | **155** | 117 | <sub>Aarhus, Denmark</sub> |
-| 245 | [Kenneth Skovhus](https://github.com/skovhus) <sub>&#64;skovhus</sub> | **155** | 109 | <sub>Copenhagen, Denmark</sub> |
+| 242 | [Kenneth Skovhus](https://github.com/skovhus) <sub>&#64;skovhus</sub> | **156** | 109 | <sub>Copenhagen, Denmark</sub> |
+| 243 | [Kristian Høgsberg Kristensen](https://github.com/krh) <sub>&#64;krh</sub> | **156** | 25 | <sub>Aarhus, Denmark</sub> |
+| 244 | [Reynir Björnsson](https://github.com/reynir) <sub>&#64;reynir</sub> | **155** | 200 | <sub>Denmark</sub> |
+| 245 | [Kristian Øllegaard](https://github.com/KristianOellegaard) <sub>&#64;KristianOellegaard</sub> | **155** | 117 | <sub>Aarhus, Denmark</sub> |
 | 246 | [Niels Pilgaard Grøndahl](https://github.com/NielsPilgaard) <sub>&#64;NielsPilgaard</sub> | **155** | 92 | <sub>Denmark</sub> |
 | 247 | [Kevin McDonald](https://github.com/sudorandom) <sub>&#64;sudorandom</sub> | **155** | 77 | <sub>Copenhagen, Denmark</sub> |
 | 248 | [Nick Satterly](https://github.com/satterly) <sub>&#64;satterly</sub> | **155** | 38 | <sub>Copenhagen</sub> |

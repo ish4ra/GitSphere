@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/leonshimizu"><img src="https://avatars.githubusercontent.com/u/89651523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonshimizu"><b>Leon Shimizu</b></a><br><sub>&#64;leonshimizu · 4 followers</sub></td>
+<td><a href="https://github.com/leonshimizu"><img src="https://avatars.githubusercontent.com/u/89651523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonshimizu"><b>Leon Shimizu</b></a><br><sub>&#64;leonshimizu · 5 followers</sub></td>
 <td align="right"><b>28,607</b></td>
 <td align="right">22,285</td>
 <td align="right">5,375</td>
@@ -152,7 +152,7 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/ReyBan82"><img src="https://avatars.githubusercontent.com/u/91646027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReyBan82"><b>Renante B Baniaga</b></a><br><sub>&#64;ReyBan82 · 65 followers</sub></td>
+<td><a href="https://github.com/ReyBan82"><img src="https://avatars.githubusercontent.com/u/91646027?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ReyBan82"><b>Renante B Baniaga</b></a><br><sub>&#64;ReyBan82 · 66 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td align="right">3</td>

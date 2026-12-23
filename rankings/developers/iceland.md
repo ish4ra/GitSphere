@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 786</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/phayes"><img src="https://avatars.githubusercontent.com/u/207037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phayes"><b>Patrick Hayes</b></a><br><sub>&#64;phayes</sub></td>
 <td align="right"><b>160</b></td>
-<td align="right">171</td>
+<td align="right">173</td>
 <td><sub>Vancouver Island</sub></td>
 </tr>
 <tr>
@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/cruel-angelsthesis"><img src="https://avatars.githubusercontent.com/u/173479631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cruel-angelsthesis"><b>.𖥔 ݁ ˖ Shagua .</b></a><br><sub>&#64;cruel-angelsthesis</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">0</td>
+<td><sub>🎴. Nuke the Whales , The docks / P! area / Par…</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/Mr-Bossman"><img src="https://avatars.githubusercontent.com/u/53130380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-Bossman"><b>Jesse Taube</b></a><br><sub>&#64;Mr-Bossman</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">119</td>
 <td><sub>null island</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/cruel-angelsthesis"><img src="https://avatars.githubusercontent.com/u/173479631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cruel-angelsthesis"><b>.𖥔 ݁ ˖ Shagua .</b></a><br><sub>&#64;cruel-angelsthesis</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">0</td>
-<td><sub>🎴. Nuke the Whales , The docks / P! area / Par…</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>

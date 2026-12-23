@@ -6,9 +6,9 @@
 "terms": {"count":176,"fingerprint":"176:f3d292bb"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Sweden","kind":"users","queue":[{"metric":[7,7],"created":["2007-10-01T00:00:00Z","2017-04-28T00:35:00Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[6,6],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:10:01.255Z","stats":{"splits":39,"leaves":37,"pages":261}},
+"active": {"term":"Sweden","kind":"users","queue":[{"metric":[7,7],"created":["2007-10-01T00:00:00Z","2017-04-28T00:35:00Z"],"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0},{"metric":[6,6],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:10:01.255Z","stats":{"splits":39,"leaves":37,"pages":267}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":300,"pages":261,"accounts":11711},
+"stats": {"requests":306,"pages":267,"accounts":12011},
 "updatedAt": "2026-11-24T01:10:01.255Z"
 }

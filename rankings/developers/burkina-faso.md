@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/NICE-DEV226"><img src="https://avatars.githubusercontent.com/u/218308544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NICE-DEV226"><b>Azaël Wend-panga SAWADOGO</b></a><br><sub>&#64;NICE-DEV226</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">61</td>
-<td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/kulturman"><img src="https://avatars.githubusercontent.com/u/11850979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulturman"><b>Arnaud Bakyono</b></a><br><sub>&#64;kulturman</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">81</td>
 <td><sub>Ouagadougou</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/NICE-DEV226"><img src="https://avatars.githubusercontent.com/u/218308544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NICE-DEV226"><b>Azaël Wend-panga SAWADOGO</b></a><br><sub>&#64;NICE-DEV226</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">61</td>
+<td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>

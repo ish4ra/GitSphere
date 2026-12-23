@@ -465,143 +465,143 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/Xcept-Health.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xcept-Health/episia"><b>Xcept-Health/episia</b></a><br><sub>Python toolkit for epidemiological modelling and reporting. SIR/SEIR/SEIRD compartmental models, sensitivity analysis,…</sub></td>
+<td><img src="https://github.com/GO-AI-CORPORATION.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GO-AI-CORPORATION/Moore-Language-HF-Space"><b>GO-AI-CORPORATION/Moore-Language-HF-Space</b></a><br><sub>Demo Space for Mooré language TTS, ASR and translation</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/Xcept-Health.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Xcept-Health/episia"><b>Xcept-Health/episia</b></a><br><sub>Python toolkit for epidemiological modelling and reporting. SIR/SEIR/SEIRD compartmental models, sensitivity analysis,…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/adamako.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamako/expo-todo-app"><b>adamako/expo-todo-app</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/ofernand21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ofernand21/react-native-progress-stepper"><b>ofernand21/react-native-progress-stepper</b></a><br><sub>A highly customizable and modern Stepper component for React Native, built with TypeScript.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/ouedraogojudicael227-blip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedraogojudicael227-blip/AgriInfo-Bf"><b>ouedraogojudicael227-blip/AgriInfo-Bf</b></a><br><sub>AgriInfo BF — Plateforme pour les agriculteurs au Burkina Faso. Conseils, discussions entre agriculteurs et techniques…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/ouedraogojudicael227-blip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedraogojudicael227-blip/CipherScan"><b>ouedraogojudicael227-blip/CipherScan</b></a><br><sub>A modular and extensible TCP port scanner written in Python, designed for efficient network reconnaissance and security…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/ouedraogojudicael227-blip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ouedraogojudicael227-blip/StockFlow"><b>ouedraogojudicael227-blip/StockFlow</b></a><br><sub>A modern modular inventory management system in C++ with product catalog, sales tracking, secure authentication, role-b…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/rondisfrabron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rondisfrabron/contrib-pool-3-713"><b>rondisfrabron/contrib-pool-3-713</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/somkietacode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somkietacode/Auto_Gradient_Boosting"><b>somkietacode/Auto&#95;Gradient&#95;Boosting</b></a><br><sub>Implementation of an auto gradient boosting algorithm</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/somkietacode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somkietacode/Awesome_Linear_Regression"><b>somkietacode/Awesome&#95;Linear&#95;Regression</b></a><br><sub>Linear regression attempts to model the relationship between variables by fitting a linear equation to observed data.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/somkietacode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somkietacode/ModelSaver"><b>somkietacode/ModelSaver</b></a><br><sub>ModelSaver is a Python class that provides a convenient way to save and load trained machine learning models using the…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/TALLHAMADOU.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TALLHAMADOU/spring-boot-cli"><b>TALLHAMADOU/spring-boot-cli</b></a><br><sub>A fast and opinionated CLI to scaffold Spring Boot projects and generate entities, services, repositories, controllers,…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Zeh-Eox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zeh-Eox/docker-sentinel"><b>Zeh-Eox/docker-sentinel</b></a><br><sub>AI-powered Docker log monitoring daemon with Discord, Telegram, and email alerts.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/amonmoce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amonmoce/ChatRoom"><b>amonmoce/ChatRoom</b></a><br><sub>ChatRoom in C language</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/bertdelaspeed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bertdelaspeed/LetsChat_Udemy"><b>bertdelaspeed/LetsChat&#95;Udemy</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/phone-number-checker"><b>faso-dev/phone-number-checker</b></a><br><sub>This package is used to validate the telephone numbers of the countries taken into account. It also makes it possible t…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/30logclasscommons"><b>Yonaba/30logclasscommons</b></a><br><sub>Plugin for compatibility between 30log and Class-commons</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/smallpt-lua"><b>Yonaba/smallpt-lua</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/code-labs"><b>faso-dev/code-labs</b></a><br><sub>This repo contains all the code-labs I made. For more information, please follow the README of each code-lab</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/faso-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faso-dev/paginator"><b>faso-dev/paginator</b></a><br><sub>A simple helper to generate and display pagination navigation links</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/GO-AI-CORPORATION.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GO-AI-CORPORATION/Moore-Language-HF-Space"><b>GO-AI-CORPORATION/Moore-Language-HF-Space</b></a><br><sub>Demo Space for Mooré language TTS, ASR and translation</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Lua | 25 | ████████ | 2.3k | #1 <a href="https://github.com/Yonaba/Jumper">Yonaba/Jumper</a> |
-| Python | 18 | █████▊ | 197 | #7 <a href="https://github.com/jomvick/design-oracle">jomvick/design-oracle</a> |
+| Python | 18 | █████▊ | 198 | #7 <a href="https://github.com/jomvick/design-oracle">jomvick/design-oracle</a> |
 | TypeScript | 9 | ██▉ | 75 | #17 <a href="https://github.com/tky0065/springdocs-mcp">tky0065/springdocs-mcp</a> |
 | No language detected | 8 | ██▌ | 471 | #4 <a href="https://github.com/Yonaba/awesome-one-person-games">Yonaba/awesome-one-person-games</a> |
 | JavaScript | 6 | █▉ | 157 | #5 <a href="https://github.com/Sopur/Discord-user-bots">Sopur/Discord-user-bots</a> |
@@ -743,14 +743,14 @@
 | Go | 3 | █ | 25 | #22 <a href="https://github.com/bsrodrigue/dreamproxy">bsrodrigue/dreamproxy</a> |
 | Rust | 2 | ▋ | 30 | #15 <a href="https://github.com/jomvick/komet">jomvick/komet</a> |
 | Java | 2 | ▋ | 13 | #38 <a href="https://github.com/Yonaba/Java-samples">Yonaba/Java-samples</a> |
-| C++ | 2 | ▋ | 9 | #69 <a href="https://github.com/ouedraogojudicael227-blip/StockFlow">ouedraogojudicael227-blip/StockFlow</a> |
+| C++ | 2 | ▋ | 9 | #70 <a href="https://github.com/ouedraogojudicael227-blip/StockFlow">ouedraogojudicael227-blip/StockFlow</a> |
 | Pascal | 1 | ▍ | 9 | #34 <a href="https://github.com/Yonaba/pascal-exercises">Yonaba/pascal-exercises</a> |
 | CSS | 1 | ▍ | 7 | #40 <a href="https://github.com/Yonaba/yonaba.github.com">Yonaba/yonaba.github.com</a> |
 | Shell | 1 | ▍ | 7 | #41 <a href="https://github.com/faso-dev/kadi">faso-dev/kadi</a> |
 | DIGITAL Command Language | 1 | ▍ | 5 | #62 <a href="https://github.com/somkietacode/Free-Mail-list">somkietacode/Free-Mail-list</a> |
-| C | 1 | ▍ | 4 | #76 <a href="https://github.com/amonmoce/ChatRoom">amonmoce/ChatRoom</a> |
+| C | 1 | ▍ | 4 | #77 <a href="https://github.com/amonmoce/ChatRoom">amonmoce/ChatRoom</a> |
 | Move | 1 | ▍ | 4 | #84 <a href="https://github.com/ibonon/Sigui">ibonon/Sigui</a> |
-| SCSS | 1 | ▍ | 4 | #81 <a href="https://github.com/faso-dev/code-labs">faso-dev/code-labs</a> |
+| SCSS | 1 | ▍ | 4 | #82 <a href="https://github.com/faso-dev/code-labs">faso-dev/code-labs</a> |
 | Vue | 1 | ▍ | 4 | #95 <a href="https://github.com/faso-dev/vue-chat">faso-dev/vue-chat</a> |
 
 </details>

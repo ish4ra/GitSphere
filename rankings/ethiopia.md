@@ -199,17 +199,17 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/betsha1830.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/betsha1830/navispot"><b>betsha1830/navispot</b></a><br><sub>Export Spotify playlists to Navidrome.</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">15</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/yilkalargaw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yilkalargaw/org-auto-tangle"><b>yilkalargaw/org-auto-tangle</b></a><br><sub>a simple emacs package to allow org file tangling upon save</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">17</td>
 <td>Emacs Lisp</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><img src="https://github.com/betsha1830.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/betsha1830/navispot"><b>betsha1830/navispot</b></a><br><sub>Export Spotify playlists to Navidrome.</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">15</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -745,7 +745,7 @@
 | Svelte | 2 | █▏ | 192 | #36 <a href="https://github.com/dagmawibabi/ScholarXIVWeb">dagmawibabi/ScholarXIVWeb</a> |
 | Nix | 1 | ▌ | 836 | #4 <a href="https://github.com/frectonz/pglite-fusion">frectonz/pglite-fusion</a> |
 | Java | 1 | ▌ | 240 | #15 <a href="https://github.com/37214728aaa/android_key_logger">37214728aaa/android&#95;key&#95;logger</a> |
-| Emacs Lisp | 1 | ▌ | 156 | #26 <a href="https://github.com/yilkalargaw/org-auto-tangle">yilkalargaw/org-auto-tangle</a> |
+| Emacs Lisp | 1 | ▌ | 156 | #27 <a href="https://github.com/yilkalargaw/org-auto-tangle">yilkalargaw/org-auto-tangle</a> |
 | Go | 1 | ▌ | 92 | #43 <a href="https://github.com/dagimg-dot/gitsnip">dagimg-dot/gitsnip</a> |
 | Elm | 1 | ▌ | 89 | #45 <a href="https://github.com/frectonz/octopod">frectonz/octopod</a> |
 | HTML | 1 | ▌ | 77 | #55 <a href="https://github.com/Ab-Abu-21/OSSP_Project">Ab-Abu-21/OSSP&#95;Project</a> |

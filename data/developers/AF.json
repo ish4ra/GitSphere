@@ -22,7 +22,7 @@
   {"rank":13,"id":"MDQ6VXNlcjc3MDA2MjE5","login":"khalidafghanmal","name":"khalid afghanmal","url":"https://github.com/khalidafghanmal","avatarUrl":"https://avatars.githubusercontent.com/u/77006219?s=80&v=4","followers":168,"publicRepos":13,"location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":14,"id":"MDQ6VXNlcjQyNDI2MDY3","login":"WajihaNiazi","name":"Wajiha Niazi","url":"https://github.com/WajihaNiazi","avatarUrl":"https://avatars.githubusercontent.com/u/42426067?s=80&v=4","followers":163,"publicRepos":23,"location":"Herat,Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":15,"id":"MDQ6VXNlcjc1NTIzODIw","login":"ssahibsingh","name":"Sahib Singh","url":"https://github.com/ssahibsingh","avatarUrl":"https://avatars.githubusercontent.com/u/75523820?s=80&v=4","followers":159,"publicRepos":65,"location":"Panjab","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
-  {"rank":16,"id":"U_kgDOCu2EOA","login":"starkbaknet","name":"StarkBak","url":"https://github.com/starkbaknet","avatarUrl":"https://avatars.githubusercontent.com/u/183338040?s=80&v=4","followers":156,"publicRepos":24,"location":"Kabul, Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
+  {"rank":16,"id":"U_kgDOCu2EOA","login":"starkbaknet","name":"StarkBak","url":"https://github.com/starkbaknet","avatarUrl":"https://avatars.githubusercontent.com/u/183338040?s=80&v=4","followers":154,"publicRepos":24,"location":"Kabul, Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":17,"id":"U_kgDOB-XGYA","login":"MashalSarwari","name":"Mohammad Mashal Sarwari","url":"https://github.com/MashalSarwari","avatarUrl":"https://avatars.githubusercontent.com/u/132499040?s=80&v=4","followers":143,"publicRepos":2,"location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":18,"id":"U_kgDOBqB3DQ","login":"ab-noori","name":"Abdulali Noori","url":"https://github.com/ab-noori","avatarUrl":"https://avatars.githubusercontent.com/u/111179533?s=80&v=4","followers":142,"publicRepos":70,"location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":19,"id":"U_kgDOBxu_6w","login":"shayanheidari01","name":"Shayan Heidari","url":"https://github.com/shayanheidari01","avatarUrl":"https://avatars.githubusercontent.com/u/119259115?s=80&v=4","followers":130,"publicRepos":28,"location":"Afghanistan/Kabul","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCabo-w","login":"Jselyx","name":"Max AI Bot","url":"https://github.com/Jselyx","avatarUrl":"https://avatars.githubusercontent.com/u/161933563?s=80&v=4","followers":3,"publicRepos":8,"location":"Afganistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"U_kgDOCxGg7Q","login":"Saberaaria","name":"Sabera Aria","url":"https://github.com/Saberaaria","avatarUrl":"https://avatars.githubusercontent.com/u/185704685?s=80&v=4","followers":3,"publicRepos":8,"location":"Herat, Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "0612f7952e56e1fc",
-"updatedAt": "2026-12-23T19:38:20.065Z",
+"contentHash": "de792ca45675184c",
+"updatedAt": "2026-12-23T21:18:14.488Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T19:38:20.065Z"
+"generatedAt": "2026-12-23T21:18:14.488Z"
 }

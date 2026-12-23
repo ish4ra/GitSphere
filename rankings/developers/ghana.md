@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 971</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 980</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,16 +542,16 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/Joeboy77"><img src="https://avatars.githubusercontent.com/u/136011166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joeboy77"><b>Joseph Acheampong</b></a><br><sub>&#64;Joeboy77</sub></td>
+<td><a href="https://github.com/programmer-233"><img src="https://avatars.githubusercontent.com/u/158175603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/programmer-233"><b>Frank Kwizera Mugwaneza</b></a><br><sub>&#64;programmer-233</sub></td>
 <td align="right"><b>155</b></td>
-<td align="right">112</td>
+<td align="right">20</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/programmer-233"><img src="https://avatars.githubusercontent.com/u/158175603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/programmer-233"><b>Frank Kwizera Mugwaneza</b></a><br><sub>&#64;programmer-233</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">20</td>
+<td><a href="https://github.com/Joeboy77"><img src="https://avatars.githubusercontent.com/u/136011166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joeboy77"><b>Joseph Acheampong</b></a><br><sub>&#64;Joeboy77</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">112</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>

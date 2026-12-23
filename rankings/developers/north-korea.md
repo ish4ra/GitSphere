@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/brendan-lee"><img src="https://avatars.githubusercontent.com/u/10712544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendan-lee"><b>Brendan Lee</b></a><br><sub>&#64;brendan-lee</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">26</td>
-<td><sub>Pyongyang, North Korea</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><a href="https://github.com/chihongze"><img src="https://avatars.githubusercontent.com/u/1227874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chihongze"><b>chihongze</b></a><br><sub>&#64;chihongze</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">27</td>
 <td><sub>P&#39;yŏngyang, North Korea</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><a href="https://github.com/brendan-lee"><img src="https://avatars.githubusercontent.com/u/10712544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendan-lee"><b>Brendan Lee</b></a><br><sub>&#64;brendan-lee</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">26</td>
+<td><sub>Pyongyang, North Korea</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>

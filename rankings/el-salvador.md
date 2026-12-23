@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 892</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;92k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;92k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SV.json">JSON</a>
 
 </div>
 
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/leosuncin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leosuncin/nest-api-example"><b>leosuncin/nest-api-example</b></a><br><sub>Example of an Restful API with Nest.js and TypeORM</sub></td>
+<td align="right"><b>154</b></td>
+<td align="right">20</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/saulhdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saulhdev/ZimLX"><b>saulhdev/ZimLX</b></a> <sub>archived</sub><br><sub>Open Source and free launcher for Android</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">26</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/leosuncin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leosuncin/nest-api-example"><b>leosuncin/nest-api-example</b></a><br><sub>Example of an Restful API with Nest.js and TypeORM</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">20</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/TKanX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKanX/WPA-Dictionary"><b>TKanX/WPA-Dictionary</b></a> <sub>archived</sub><br><sub>Used to crack Wifi passwords (Current size: 3.1GB / Total number of passwords: 276 million)</sub></td>
+<td align="right"><b>150</b></td>
+<td align="right">15</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/binux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binux/webtorrent-share"><b>binux/webtorrent-share</b></a><br><sub>share files via webtorrent</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/TKanX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TKanX/WPA-Dictionary"><b>TKanX/WPA-Dictionary</b></a> <sub>archived</sub><br><sub>Used to crack Wifi passwords (Current size: 3.1GB / Total number of passwords: 276 million)</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">15</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -599,8 +599,8 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/vitosans.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitosans/rail"><b>vitosans/rail</b></a><br><sub>A modern terminal mail client for Gmail and Microsoft 365, with an MCP server for AI agents</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">9</td>
+<td align="right"><b>146</b></td>
+<td align="right">10</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 119 stars; 150 attributed candidates are tracked.
 - 138 multi-repository owners are queued for expansion.
-- **Location discovery:** term 63 of 71 in round 1.
+- **Location discovery:** term 66 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

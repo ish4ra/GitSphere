@@ -234,51 +234,51 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/davelee001"><img src="https://avatars.githubusercontent.com/u/209218865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davelee001"><b>David Leek</b></a><br><sub>&#64;davelee001</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">20</td>
-<td><sub>South Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/Bitnumbry"><img src="https://avatars.githubusercontent.com/u/97397022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bitnumbry"><b>Bill Ochunke</b></a><br><sub>&#64;Bitnumbry</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">19</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/jidumalith"><img src="https://avatars.githubusercontent.com/u/64606277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jidumalith"><b>Malith Dut</b></a><br><sub>&#64;jidumalith</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">17</td>
 <td><sub>Juba,South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/yasonpro211"><img src="https://avatars.githubusercontent.com/u/81685543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasonpro211"><b>Yason Pro</b></a><br><sub>&#64;yasonpro211</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">1</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/cholthi"><img src="https://avatars.githubusercontent.com/u/4463755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cholthi"><b>cholthipaul</b></a><br><sub>&#64;cholthi</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">57</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/josephakaro"><img src="https://avatars.githubusercontent.com/u/91276584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josephakaro"><b>Joseph Akaro</b></a><br><sub>&#64;josephakaro</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">44</td>
 <td><sub>Juba, South Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/puoch1of1"><img src="https://avatars.githubusercontent.com/u/136756243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puoch1of1"><b>Puoch Mabor Makuei</b></a><br><sub>&#64;puoch1of1</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">24</td>
+<td><sub>South Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/davelee001"><img src="https://avatars.githubusercontent.com/u/209218865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davelee001"><b>David Leek</b></a><br><sub>&#64;davelee001</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">20</td>
 <td><sub>South Sudan</sub></td>
 </tr>
 <tr>

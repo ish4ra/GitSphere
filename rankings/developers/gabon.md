@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/bonachylauriel"><img src="https://avatars.githubusercontent.com/u/48802867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonachylauriel"><b>Leyoussi Bonachi Lauriel</b></a><br><sub>&#64;bonachylauriel</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">12</td>
 <td><sub>Gabon</sub></td>
 </tr>

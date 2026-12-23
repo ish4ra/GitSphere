@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 580</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/grenada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 585</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/bukosabino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bukosabino/justicio"><b>bukosabino/justicio</b></a><br><sub>Building an assistant for Boletin Oficial del Estado (BOE) using Retrieval Augmented Generation (RAG)</sub></td>
-<td align="right"><b>151</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">43</td>
 <td>HTML</td>
 </tr>
@@ -743,7 +743,7 @@
 | PHP | 4 | █▌ | 90 | #23 <a href="https://github.com/Surt/Granada">Surt/Granada</a> |
 | C# | 3 | █▏ | 800 | #4 <a href="https://github.com/lupidan/apple-signin-unity">lupidan/apple-signin-unity</a> |
 | Dart | 3 | █▏ | 70 | #37 <a href="https://github.com/kerrongordon/covid19">kerrongordon/covid19</a> |
-| HTML | 2 | ▊ | 162 | #11 <a href="https://github.com/bukosabino/justicio">bukosabino/justicio</a> |
+| HTML | 2 | ▊ | 163 | #11 <a href="https://github.com/bukosabino/justicio">bukosabino/justicio</a> |
 | CSS | 2 | ▊ | 67 | #17 <a href="https://github.com/jose-016al/Hyprland">jose-016al/Hyprland</a> |
 | Objective-C | 2 | ▊ | 50 | #26 <a href="https://github.com/lupidan/UIKeyboardCoView">lupidan/UIKeyboardCoView</a> |
 | C | 2 | ▊ | 42 | #32 <a href="https://github.com/rubenlagus/Tsupport">rubenlagus/Tsupport</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 995</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -893,20 +893,20 @@
 | 251 | [Donfack Tsopfack Yves Dylane](https://github.com/yvesdylane) <sub>&#64;yvesdylane</sub> | **26** | 39 | <sub>yaounde cameroon</sub> |
 | 252 | [Tambe Tabitha Achere](https://github.com/tab1tha) <sub>&#64;tab1tha</sub> | **26** | 31 | <sub>Buea,Cameroon.</sub> |
 | 253 | [Patrick Ntiwa](https://github.com/patntiwa) <sub>&#64;patntiwa</sub> | **26** | 24 | <sub>Douala Cameroun</sub> |
-| 254 | [Ching Keziah](https://github.com/Chingkeziah) <sub>&#64;Chingkeziah</sub> | **26** | 23 | <sub>Cameroon</sub> |
-| 255 | [Nasser](https://github.com/abdounasser202) <sub>&#64;abdounasser202</sub> | **26** | 6 | <sub>Cameroon</sub> |
-| 256 | [Stephane Fadanka](https://github.com/Fadanka) <sub>&#64;Fadanka</sub> | **26** | 3 | <sub>Cameroon</sub> |
-| 257 | [Abongwa Bonalais](https://github.com/Burnleydev1) <sub>&#64;Burnleydev1</sub> | **25** | 93 | <sub>Bamenda, Cameroon</sub> |
-| 258 | [Osong Agberndifor](https://github.com/Osong-Michael) <sub>&#64;Osong-Michael</sub> | **25** | 80 | <sub>Cameroon</sub> |
-| 259 | [Hyzeah Achungha](https://github.com/HyzeahAchungha) <sub>&#64;HyzeahAchungha</sub> | **25** | 77 | <sub>Buea Cameroon</sub> |
-| 260 | [NkwaTambe](https://github.com/NkwaTambe) <sub>&#64;NkwaTambe</sub> | **25** | 73 | <sub>cameroon</sub> |
-| 261 | [Oben Desmond](https://github.com/Oben-Desmond) <sub>&#64;Oben-Desmond</sub> | **25** | 58 | <sub>Cameroon</sub> |
-| 262 | [Leonel Elimpe](https://github.com/leonelngande) <sub>&#64;leonelngande</sub> | **25** | 54 | <sub>Buea, Cameroon</sub> |
-| 263 | [COD3VIL](https://github.com/michaelnji) <sub>&#64;michaelnji</sub> | **25** | 47 | <sub>Cameroon</sub> |
-| 264 | [Karl](https://github.com/GDev-Karl) <sub>&#64;GDev-Karl</sub> | **25** | 41 | <sub>cameroun</sub> |
-| 265 | [onelrian](https://github.com/onelrian) <sub>&#64;onelrian</sub> | **25** | 34 | <sub>Bamenda, Cameroon</sub> |
-| 266 | [Mbe Mbe Mindjana Loic Henri](https://github.com/MbeHenri) <sub>&#64;MbeHenri</sub> | **25** | 32 | <sub>cameroon</sub> |
-| 267 | [Ronisia](https://github.com/ronisia-a11) <sub>&#64;ronisia-a11</sub> | **25** | 29 | <sub>Douala, Cameroun</sub> |
+| 254 | [Nasser](https://github.com/abdounasser202) <sub>&#64;abdounasser202</sub> | **26** | 6 | <sub>Cameroon</sub> |
+| 255 | [Stephane Fadanka](https://github.com/Fadanka) <sub>&#64;Fadanka</sub> | **26** | 3 | <sub>Cameroon</sub> |
+| 256 | [Abongwa Bonalais](https://github.com/Burnleydev1) <sub>&#64;Burnleydev1</sub> | **25** | 93 | <sub>Bamenda, Cameroon</sub> |
+| 257 | [Osong Agberndifor](https://github.com/Osong-Michael) <sub>&#64;Osong-Michael</sub> | **25** | 80 | <sub>Cameroon</sub> |
+| 258 | [Hyzeah Achungha](https://github.com/HyzeahAchungha) <sub>&#64;HyzeahAchungha</sub> | **25** | 77 | <sub>Buea Cameroon</sub> |
+| 259 | [NkwaTambe](https://github.com/NkwaTambe) <sub>&#64;NkwaTambe</sub> | **25** | 73 | <sub>cameroon</sub> |
+| 260 | [Oben Desmond](https://github.com/Oben-Desmond) <sub>&#64;Oben-Desmond</sub> | **25** | 58 | <sub>Cameroon</sub> |
+| 261 | [Leonel Elimpe](https://github.com/leonelngande) <sub>&#64;leonelngande</sub> | **25** | 54 | <sub>Buea, Cameroon</sub> |
+| 262 | [COD3VIL](https://github.com/michaelnji) <sub>&#64;michaelnji</sub> | **25** | 47 | <sub>Cameroon</sub> |
+| 263 | [Karl](https://github.com/GDev-Karl) <sub>&#64;GDev-Karl</sub> | **25** | 41 | <sub>cameroun</sub> |
+| 264 | [onelrian](https://github.com/onelrian) <sub>&#64;onelrian</sub> | **25** | 34 | <sub>Bamenda, Cameroon</sub> |
+| 265 | [Mbe Mbe Mindjana Loic Henri](https://github.com/MbeHenri) <sub>&#64;MbeHenri</sub> | **25** | 32 | <sub>cameroon</sub> |
+| 266 | [Ronisia](https://github.com/ronisia-a11) <sub>&#64;ronisia-a11</sub> | **25** | 29 | <sub>Douala, Cameroun</sub> |
+| 267 | [Ching Keziah](https://github.com/Chingkeziah) <sub>&#64;Chingkeziah</sub> | **25** | 23 | <sub>Cameroon</sub> |
 | 268 | [Jorel ABESSOLO](https://github.com/jorelabessolo) <sub>&#64;jorelabessolo</sub> | **25** | 21 | <sub>Cameroon</sub> |
 | 269 | [Jema](https://github.com/realJema) <sub>&#64;realJema</sub> | **24** | 125 | <sub>cameroon</sub> |
 | 270 | [Eldrige](https://github.com/eldrige) <sub>&#64;eldrige</sub> | **24** | 117 | <sub>Cameroon</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"KZ","name":"Kazakhstan","slug":"kazakhstan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":11,"candidates":2474,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":11,"candidates":2473,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":144,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOB02yxA","login":"Nai64","name":"nai","url":"https://github.com/Nai64","avatarUrl":"https://avatars.githubusercontent.com/u/122532548?s=80&v=4","followers":8569,"publicRepos":10,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDQ6VXNlcjI2OTkyMzU=","login":"0xAX","name":"Alex Kuleshov","url":"https://github.com/0xAX","avatarUrl":"https://avatars.githubusercontent.com/u/2699235?s=80&v=4","followers":3815,"publicRepos":37,"location":"Kazakhstan, Astana","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
@@ -46,9 +46,9 @@
   {"rank":37,"id":"MDQ6VXNlcjI0ODYxMzcy","login":"aitemr","name":"Islam Temirbek","url":"https://github.com/aitemr","avatarUrl":"https://avatars.githubusercontent.com/u/24861372?s=80&v=4","followers":172,"publicRepos":36,"location":"Almaty, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":38,"id":"MDQ6VXNlcjI5MzgxNjI0","login":"atlekbai","name":"Ali Tlekbai","url":"https://github.com/atlekbai","avatarUrl":"https://avatars.githubusercontent.com/u/29381624?s=80&v=4","followers":167,"publicRepos":54,"location":"Astana, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":39,"id":"MDQ6VXNlcjM2MTc0OTk=","login":"kefir500","name":"Alexander Gorishnyak","url":"https://github.com/kefir500","avatarUrl":"https://avatars.githubusercontent.com/u/3617499?s=80&v=4","followers":162,"publicRepos":13,"location":"Almaty, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
-  {"rank":40,"id":"MDQ6VXNlcjM2NDAwOTEy","login":"rodion-m","name":"Rodion Mostovoi","url":"https://github.com/rodion-m","avatarUrl":"https://avatars.githubusercontent.com/u/36400912?s=80&v=4","followers":161,"publicRepos":142,"location":"Almaty","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
-  {"rank":41,"id":"U_kgDOCPF6yg","login":"godz1llla","name":"Gubaidulla Orynbekov","url":"https://github.com/godz1llla","avatarUrl":"https://avatars.githubusercontent.com/u/150043338?s=80&v=4","followers":158,"publicRepos":3,"location":"Kazakhstan, Kyzylorda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
-  {"rank":42,"id":"U_kgDOD0LlQA","login":"HmnDev-Tech","name":"hamondev","url":"https://github.com/HmnDev-Tech","avatarUrl":"https://avatars.githubusercontent.com/u/256042304?s=80&v=4","followers":154,"publicRepos":14,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":40,"id":"MDQ6VXNlcjM2NDAwOTEy","login":"rodion-m","name":"Rodion Mostovoi","url":"https://github.com/rodion-m","avatarUrl":"https://avatars.githubusercontent.com/u/36400912?s=80&v=4","followers":161,"publicRepos":143,"location":"Almaty","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
+  {"rank":41,"id":"U_kgDOCPF6yg","login":"godz1llla","name":"Gubaidulla Orynbekov","url":"https://github.com/godz1llla","avatarUrl":"https://avatars.githubusercontent.com/u/150043338?s=80&v=4","followers":156,"publicRepos":3,"location":"Kazakhstan, Kyzylorda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
+  {"rank":42,"id":"U_kgDOD0LlQA","login":"HmnDev-Tech","name":"hamondev","url":"https://github.com/HmnDev-Tech","avatarUrl":"https://avatars.githubusercontent.com/u/256042304?s=80&v=4","followers":155,"publicRepos":14,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":43,"id":"MDQ6VXNlcjQ1Mjg3MzAy","login":"novakand","name":"Andrey","url":"https://github.com/novakand","avatarUrl":"https://avatars.githubusercontent.com/u/45287302?s=80&v=4","followers":147,"publicRepos":172,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":44,"id":"U_kgDOBvmt9g","login":"ws-jm","name":"wb-jm","url":"https://github.com/ws-jm","avatarUrl":"https://avatars.githubusercontent.com/u/117026294?s=80&v=4","followers":147,"publicRepos":33,"location":"Kostanay, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":45,"id":"U_kgDODb8BnQ","login":"uroboros-st36","name":"Serjik Akhmetov","url":"https://github.com/uroboros-st36","avatarUrl":"https://avatars.githubusercontent.com/u/230621597?s=80&v=4","followers":147,"publicRepos":25,"location":"Poperechnoye, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjU2NzI0Nzk0","login":"thaseyor","name":"thaseyor","url":"https://github.com/thaseyor","avatarUrl":"https://avatars.githubusercontent.com/u/56724794?s=80&v=4","followers":11,"publicRepos":6,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjM4MTA3ODIw","login":"BatyrSeven","name":"Batyrzhan","url":"https://github.com/BatyrSeven","avatarUrl":"https://avatars.githubusercontent.com/u/38107820?s=80&v=4","followers":11,"publicRepos":5,"location":"Almaty, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "a7a4a372e226812e",
-"updatedAt": "2026-12-23T19:38:20.065Z",
+"contentHash": "0b07dddd4105dba1",
+"updatedAt": "2026-12-23T21:18:14.488Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T19:38:20.065Z"
+"generatedAt": "2026-12-23T21:18:14.488Z"
 }

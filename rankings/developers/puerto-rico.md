@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 611</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 616</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/perazaharmonics"><img src="https://avatars.githubusercontent.com/u/141517235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/perazaharmonics"><b>J. Enrique Peraza, MEngEE</b></a><br><sub>&#64;perazaharmonics</sub></td>
-<td align="right"><b>162</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">8</td>
 <td><sub>Hatillo, Puerto Rico</sub></td>
 </tr>
@@ -409,37 +409,37 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/egmtm"><img src="https://avatars.githubusercontent.com/u/275528374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egmtm"><b>EGM™</b></a><br><sub>&#64;egmtm</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">2</td>
-<td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/rebelinux"><img src="https://avatars.githubusercontent.com/u/1002783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rebelinux"><b>Jonathan Colon</b></a><br><sub>&#64;rebelinux</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">95</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/vectorhacker"><img src="https://avatars.githubusercontent.com/u/14634765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vectorhacker"><b>vectorhacker</b></a><br><sub>&#64;vectorhacker</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">49</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/ElDominio"><img src="https://avatars.githubusercontent.com/u/5685108?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElDominio"><b>AlphaX</b></a><br><sub>&#64;ElDominio</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">27</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/drosadocastro-bit"><img src="https://avatars.githubusercontent.com/u/249345879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drosadocastro-bit"><b>Danny Rosado Castro (Drakus)</b></a><br><sub>&#64;drosadocastro-bit</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">21</td>
+<td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/egmtm"><img src="https://avatars.githubusercontent.com/u/275528374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egmtm"><b>EGM™</b></a><br><sub>&#64;egmtm</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">2</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>

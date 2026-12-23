@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -875,13 +875,13 @@
 | 241 | [Sharoz Tanveer](https://github.com/ShahrozTanveer) <sub>&#64;ShahrozTanveer</sub> | **35** | 40 | <sub>Vilnius, Lithuania</sub> |
 | 242 | [Sergey Kolosov](https://github.com/sergeykolosov) <sub>&#64;sergeykolosov</sub> | **35** | 39 | <sub>Vilnius, Lithuania</sub> |
 | 243 | [Hleb Ramniou](https://github.com/glebremniov) <sub>&#64;glebremniov</sub> | **35** | 30 | <sub>Vilnius, Lithuania</sub> |
-| 244 | [Domas Monkus](https://github.com/tasdomas) <sub>&#64;tasdomas</sub> | **35** | 23 | <sub>Vilnius, Lithuania</sub> |
-| 245 | [Aurimas Baubkus](https://github.com/aur1mas) <sub>&#64;aur1mas</sub> | **35** | 20 | <sub>Vilnius / Lithuania</sub> |
-| 246 | [Jason Baciulis](https://github.com/jasonbaciulis) <sub>&#64;jasonbaciulis</sub> | **35** | 18 | <sub>Lithuania</sub> |
-| 247 | [Arnoldas Jurkus](https://github.com/SMXaS) <sub>&#64;SMXaS</sub> | **35** | 12 | <sub>Lithuania</sub> |
-| 248 | [Tomas Moška](https://github.com/TMoska) <sub>&#64;TMoska</sub> | **35** | 12 | <sub>Vilnius, Lithuania</sub> |
-| 249 | [Alexey Kuznetsov](https://github.com/Kasheftin) <sub>&#64;Kasheftin</sub> | **35** | 0 | <sub>Vilnius, LT</sub> |
-| 250 | [Romanas](https://github.com/RomanasV) <sub>&#64;RomanasV</sub> | **34** | 47 | <sub>Lithuania</sub> |
+| 244 | [Tadas Ustinavičius](https://github.com/Seitanas) <sub>&#64;Seitanas</sub> | **35** | 30 | <sub>Vilnius, Lithuania</sub> |
+| 245 | [Domas Monkus](https://github.com/tasdomas) <sub>&#64;tasdomas</sub> | **35** | 23 | <sub>Vilnius, Lithuania</sub> |
+| 246 | [Aurimas Baubkus](https://github.com/aur1mas) <sub>&#64;aur1mas</sub> | **35** | 20 | <sub>Vilnius / Lithuania</sub> |
+| 247 | [Jason Baciulis](https://github.com/jasonbaciulis) <sub>&#64;jasonbaciulis</sub> | **35** | 18 | <sub>Lithuania</sub> |
+| 248 | [Arnoldas Jurkus](https://github.com/SMXaS) <sub>&#64;SMXaS</sub> | **35** | 12 | <sub>Lithuania</sub> |
+| 249 | [Tomas Moška](https://github.com/TMoska) <sub>&#64;TMoska</sub> | **35** | 12 | <sub>Vilnius, Lithuania</sub> |
+| 250 | [Alexey Kuznetsov](https://github.com/Kasheftin) <sub>&#64;Kasheftin</sub> | **35** | 0 | <sub>Vilnius, LT</sub> |
 
 </details>
 
@@ -890,8 +890,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Algirdas Č.](https://github.com/algirdasc) <sub>&#64;algirdasc</sub> | **34** | 37 | <sub>Lithuania</sub> |
-| 252 | [Tadas Ustinavičius](https://github.com/Seitanas) <sub>&#64;Seitanas</sub> | **34** | 30 | <sub>Vilnius, Lithuania</sub> |
+| 251 | [Romanas](https://github.com/RomanasV) <sub>&#64;RomanasV</sub> | **34** | 47 | <sub>Lithuania</sub> |
+| 252 | [Algirdas Č.](https://github.com/algirdasc) <sub>&#64;algirdasc</sub> | **34** | 37 | <sub>Lithuania</sub> |
 | 253 | [Linas A.](https://github.com/Linux123123) <sub>&#64;Linux123123</sub> | **34** | 29 | <sub>Kaunas, Lithuania</sub> |
 | 254 | [Titas Norkūnas](https://github.com/titas) <sub>&#64;titas</sub> | **34** | 15 | <sub>Vilnius, Lithuania</sub> |
 | 255 | [Mohanad Kher](https://github.com/mohndker) <sub>&#64;mohndker</sub> | **34** | 12 | <sub>Lithuania</sub> |

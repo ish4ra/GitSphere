@@ -5,7 +5,7 @@
 "country": {"code":"SA","name":"Saudi Arabia","slug":"saudi-arabia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":15,"candidates":2270,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":15,"candidates":2286,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":141,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjk2Mzk2NzM=","login":"Elbagoury","name":"Elbagoury","url":"https://github.com/Elbagoury","avatarUrl":"https://avatars.githubusercontent.com/u/9639673?s=80&v=4","followers":1511,"publicRepos":24,"location":"Riyadh, Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDQ6VXNlcjU1MzE1NDIz","login":"0xfff0800","name":"FaLaH","url":"https://github.com/0xfff0800","avatarUrl":"https://avatars.githubusercontent.com/u/55315423?s=80&v=4","followers":1469,"publicRepos":26,"location":"Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQwOTY4Mjc0","login":"osama-khaled","name":"Osama Khaled","url":"https://github.com/osama-khaled","avatarUrl":"https://avatars.githubusercontent.com/u/40968274?s=80&v=4","followers":15,"publicRepos":1,"location":"Riyadh, Saudi Arabia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjgxODgyNjQ1","login":"MissHaya","name":"Haya ALShammari","url":"https://github.com/MissHaya","avatarUrl":"https://avatars.githubusercontent.com/u/81882645?s=80&v=4","followers":15,"publicRepos":0,"location":"Saudi Arabia Riyadh","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "2fd85f3382735e38",
-"updatedAt": "2026-12-23T19:38:20.065Z",
+"contentHash": "a1e8edbac0e64406",
+"updatedAt": "2026-12-23T21:18:14.488Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T19:38:20.065Z"
+"generatedAt": "2026-12-23T21:18:14.488Z"
 }

@@ -178,7 +178,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><img src="https://github.com/Dunvii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dunvii/Projet_7_Groupomania_Nuxt3"><b>Dunvii/Projet&#95;7&#95;Groupomania&#95;Nuxt3</b></a></td>
+<td><img src="https://github.com/Dunvii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dunvii/Projet_7_Groupomania_Nuxt3"><b>Dunvii/Projet&#95;7&#95;Groupomania&#95;Nuxt3</b></a> <sub>archived</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>

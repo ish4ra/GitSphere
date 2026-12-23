@@ -5,7 +5,7 @@
 "country": {"code":"SD","name":"Sudan","slug":"sudan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1516,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":89,"terms":106,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1516,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":92,"terms":106,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOC1jisQ","login":"sealsoro","name":"kino / soro , FROGGYDUDE'S NUMBER #1 GLAZER","url":"https://github.com/sealsoro","avatarUrl":"https://avatars.githubusercontent.com/u/190374577?s=80&v=4","followers":438,"publicRepos":9,"location":"DW, FSKN, MCYT, or with oomfs °0°","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"U_kgDODn-Gzw","login":"demonbell3","name":"❤️ . 𝓒𝓱𝓪𝓻𝓵𝓸𝓽𝓽𝓮 ⸝⸝ >ᴗ<","url":"https://github.com/demonbell3","avatarUrl":"https://avatars.githubusercontent.com/u/243238607?s=80&v=4","followers":383,"publicRepos":3,"location":"Hellaverse, Forsaken/DW, CRK or Fnaf ! | 🌈","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB0g-aQ","login":"Ahmed7Omer","name":"Ahmed Omer","url":"https://github.com/Ahmed7Omer","avatarUrl":"https://avatars.githubusercontent.com/u/122175081?s=80&v=4","followers":0,"publicRepos":5,"location":"sudan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjEwNjEwODA3","login":"AlhusseinMahmoud","name":null,"url":"https://github.com/AlhusseinMahmoud","avatarUrl":"https://avatars.githubusercontent.com/u/10610807?s=80&v=4","followers":0,"publicRepos":5,"location":"Khartoum, Sudan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "61004cc6d1720a62",
-"updatedAt": "2026-12-23T18:58:45.786Z",
+"contentHash": "8fb5e25b5fa19379",
+"updatedAt": "2026-12-23T21:18:14.488Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T18:58:45.786Z"
+"generatedAt": "2026-12-23T21:18:14.488Z"
 }

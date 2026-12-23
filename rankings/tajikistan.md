@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 642</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 645</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/hitkey-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hitkey-io/medusago"><b>hitkey-io/medusago</b></a><br><sub>Go implementation of the Medusa commerce backend, API-compatible with Medusa v2</sub></td>
-<td align="right"><b>20</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/guloff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guloff/folio-firmware"><b>guloff/folio-firmware</b></a><br><sub>Folio — personal firmware for Xteink X4 Pro (CrossPoint Reader fork) with the InkLink iOS companion</sub></td>
 <td align="right"><b>16</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td>C</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 17 | ████████ | 198 | #8 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
 | Python | 13 | ██████▏ | 486 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
-| Go | 11 | █████▏ | 171 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
+| Go | 11 | █████▏ | 172 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
 | C# | 11 | █████▏ | 163 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
 | Jupyter Notebook | 11 | █████▏ | 96 | #28 <a href="https://github.com/shukkkur/John-Snows-Ghost-Map">shukkkur/John-Snows-Ghost-Map</a> |
 | TypeScript | 6 | ██▉ | 92 | #6 <a href="https://github.com/11bit/jotai-minidb">11bit/jotai-minidb</a> |
