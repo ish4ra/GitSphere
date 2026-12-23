@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Equim-chan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Equim-chan/mjai-reviewer"><b>Equim-chan/mjai-reviewer</b></a><br><sub>🔍🀄️ Review mahjong game log with mjai-compatible mahjong AI.</sub></td>
-<td align="right"><b>1,279</b></td>
+<td align="right"><b>1,277</b></td>
 <td align="right">141</td>
 <td>Rust</td>
 </tr>

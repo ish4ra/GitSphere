@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 900</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 907</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/XhmikosR"><img src="https://avatars.githubusercontent.com/u/349621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XhmikosR"><b>XhmikosR</b></a><br><sub>&#64;XhmikosR</sub></td>
-<td align="right"><b>3,477</b></td>
+<td align="right"><b>3,478</b></td>
 <td align="right">39</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -815,7 +815,7 @@
 | 181 | [Foteini Savvidou](https://github.com/sfoteini) <sub>&#64;sfoteini</sub> | **131** | 31 | <sub>Greece</sub> |
 | 182 | [Kleanthis Karamvasis](https://github.com/kleok) <sub>&#64;kleok</sub> | **131** | 23 | <sub>Athens, Greece</sub> |
 | 183 | [brightio](https://github.com/brightio) <sub>&#64;brightio</sub> | **131** | 6 | <sub>Greece</sub> |
-| 184 | [Dimitris](https://github.com/Cranot) <sub>&#64;Cranot</sub> | **129** | 60 | <sub>Greece</sub> |
+| 184 | [Dimitris](https://github.com/Cranot) <sub>&#64;Cranot</sub> | **129** | 62 | <sub>Greece</sub> |
 | 185 | [Angelos Tzotsos](https://github.com/kalxas) <sub>&#64;kalxas</sub> | **128** | 105 | <sub>Athens, Greece</sub> |
 | 186 | [Roi Peker](https://github.com/roipeker) <sub>&#64;roipeker</sub> | **128** | 63 | <sub>Buenos Aires &amp; Athens, Greece</sub> |
 | 187 | [kava4](https://github.com/Kava4) <sub>&#64;Kava4</sub> | **127** | 12 | <sub>f = open(&#39;/Greece/Thessaloniki&#39;)</sub> |

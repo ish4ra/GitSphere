@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/robjhyndman"><img src="https://avatars.githubusercontent.com/u/127518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robjhyndman"><b>Rob J Hyndman</b></a><br><sub>&#64;robjhyndman</sub></td>
-<td align="right"><b>3,144</b></td>
+<td align="right"><b>3,145</b></td>
 <td align="right">165</td>
 <td><sub>Wurundjeri country, Australia</sub></td>
 </tr>
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
-<td><a href="https://github.com/radar"><img src="https://avatars.githubusercontent.com/u/2687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radar"><b>Ryan Bigg</b></a><br><sub>&#64;radar</sub></td>
-<td align="right"><b>2,158</b></td>
-<td align="right">238</td>
-<td><sub>Warrnambool (Outer outer western Melbourne), Au…</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
 <td><a href="https://github.com/DonJayamanne"><img src="https://avatars.githubusercontent.com/u/1948812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DonJayamanne"><b>Don Jayamanne</b></a><br><sub>&#64;DonJayamanne</sub></td>
 <td align="right"><b>2,158</b></td>
 <td align="right">229</td>
 <td><sub>Australia</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
+<td><a href="https://github.com/radar"><img src="https://avatars.githubusercontent.com/u/2687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radar"><b>Ryan Bigg</b></a><br><sub>&#64;radar</sub></td>
+<td align="right"><b>2,157</b></td>
+<td align="right">238</td>
+<td><sub>Warrnambool (Outer outer western Melbourne), Au…</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -903,7 +903,7 @@
 | 261 | [Steven Shaw](https://github.com/steshaw) <sub>&#64;steshaw</sub> | **481** | 364 | <sub>Brisbane, Australia</sub> |
 | 262 | [Wesley Moore](https://github.com/wezm) <sub>&#64;wezm</sub> | **480** | 380 | <sub>Sunshine Coast, Australia</sub> |
 | 263 | [Sam](https://github.com/sammcj) <sub>&#64;sammcj</sub> | **477** | 213 | <sub>Melbourne, Australia</sub> |
-| 264 | [Fraser Xu](https://github.com/fraserxu) <sub>&#64;fraserxu</sub> | **476** | 189 | <sub>Melbourne</sub> |
+| 264 | [Fraser Xu](https://github.com/fraserxu) <sub>&#64;fraserxu</sub> | **477** | 189 | <sub>Melbourne</sub> |
 | 265 | [Tony Arnold](https://github.com/tonyarnold) <sub>&#64;tonyarnold</sub> | **474** | 264 | <sub>Newcastle, Australia</sub> |
 | 266 | [Muhammad Talha Sultan](https://github.com/muhammadtalhasultan) <sub>&#64;muhammadtalhasultan</sub> | **474** | 27 | <sub>Australia</sub> |
 | 267 | [Andre Kolodochka](https://github.com/datanerd) <sub>&#64;datanerd</sub> | **470** | 32 | <sub>Sydney, Australia</sub> |
@@ -973,8 +973,8 @@
 | 331 | [Nick Gammon](https://github.com/nickgammon) <sub>&#64;nickgammon</sub> | **394** | 26 | <sub>Melbourne, Australia</sub> |
 | 332 | [Michael Bryan](https://github.com/Michael-F-Bryan) <sub>&#64;Michael-F-Bryan</sub> | **393** | 240 | <sub>Western Australia</sub> |
 | 333 | [rayx](https://github.com/ray-x) <sub>&#64;ray-x</sub> | **392** | 56 | <sub>Sydney</sub> |
-| 334 | [Elliana May](https://github.com/Mause) <sub>&#64;Mause</sub> | **391** | 300 | <sub>Perth, Western Australia</sub> |
-| 335 | [Alexander Hude](https://github.com/alexhude) <sub>&#64;alexhude</sub> | **391** | 17 | <sub>Melbourne, Australia</sub> |
+| 334 | [Alexander Hude](https://github.com/alexhude) <sub>&#64;alexhude</sub> | **392** | 17 | <sub>Melbourne, Australia</sub> |
+| 335 | [Elliana May](https://github.com/Mause) <sub>&#64;Mause</sub> | **391** | 300 | <sub>Perth, Western Australia</sub> |
 | 336 | [Dave Glover](https://github.com/gloveboxes) <sub>&#64;gloveboxes</sub> | **390** | 260 | <sub>Sydney Australia</sub> |
 | 337 | [Evgenii Neumerzhitckii](https://github.com/evgenyneu) <sub>&#64;evgenyneu</sub> | **389** | 129 | <sub>Melbourne, Australia</sub> |
 | 338 | [Ben Corlett](https://github.com/bencorlett) <sub>&#64;bencorlett</sub> | **389** | 65 | <sub>Morisset, Australia</sub> |

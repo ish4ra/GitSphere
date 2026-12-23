@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 506</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 509</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/retroskaters"><img src="https://avatars.githubusercontent.com/u/168597690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/retroskaters"><b>kasper ノ infected</b></a><br><sub>&#64;retroskaters</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">0</td>
-<td><sub>dw, spawn, or near docks</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/Kubomu"><img src="https://avatars.githubusercontent.com/u/145732466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kubomu"><b>IdrisK</b></a><br><sub>&#64;Kubomu</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">39</td>
 <td><sub>Dunya</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/retroskaters"><img src="https://avatars.githubusercontent.com/u/168597690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/retroskaters"><b>kasper ノ infected</b></a><br><sub>&#64;retroskaters</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">0</td>
+<td><sub>dw, spawn, or near docks</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>

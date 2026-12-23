@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 963</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 972</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/KenneyNL"><img src="https://avatars.githubusercontent.com/u/6953026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KenneyNL"><b>Kenney</b></a><br><sub>&#64;KenneyNL</sub></td>
-<td align="right"><b>2,924</b></td>
+<td align="right"><b>2,925</b></td>
 <td align="right">14</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -869,8 +869,8 @@
 | 235 | [Vitaly Slobodin](https://github.com/vitallium) <sub>&#64;vitallium</sub> | **462** | 57 | <sub>The Netherlands</sub> |
 | 236 | [Sipke Schoorstra](https://github.com/sfmskywalker) <sub>&#64;sfmskywalker</sub> | **462** | 22 | <sub>Gelderland</sub> |
 | 237 | [Remco Haszing](https://github.com/remcohaszing) <sub>&#64;remcohaszing</sub> | **458** | 234 | <sub>Veldhoven, Netherlands</sub> |
-| 238 | [Joannis Orlandos](https://github.com/Joannis) <sub>&#64;Joannis</sub> | **457** | 147 | <sub>Best, the Netherlands</sub> |
-| 239 | [Terin Stock](https://github.com/terinjokes) <sub>&#64;terinjokes</sub> | **457** | 143 | <sub>Amsterdam, Netherlands</sub> |
+| 238 | [Terin Stock](https://github.com/terinjokes) <sub>&#64;terinjokes</sub> | **458** | 143 | <sub>Amsterdam, Netherlands</sub> |
+| 239 | [Joannis Orlandos](https://github.com/Joannis) <sub>&#64;Joannis</sub> | **457** | 147 | <sub>Best, the Netherlands</sub> |
 | 240 | [🎈🎉✨Florian✨🎉🎈](https://github.com/floriant3) <sub>&#64;floriant3</sub> | **456** | 51 | <sub>Rotterdam, NL</sub> |
 | 241 | [Michelle Grlicky](https://github.com/pythonchelle) <sub>&#64;pythonchelle</sub> | **456** | 16 | <sub>Den Haag, NL</sub> |
 | 242 | [Max Kovaljov](https://github.com/shirioko) <sub>&#64;shirioko</sub> | **453** | 15 | <sub>Netherlands</sub> |
@@ -1055,8 +1055,8 @@
 | 413 | [Felienne Hermans](https://github.com/Felienne) <sub>&#64;Felienne</sub> | **293** | 39 | <sub>Netherlands</sub> |
 | 414 | [Martijn Walraven](https://github.com/martijnwalraven) <sub>&#64;martijnwalraven</sub> | **293** | 38 | <sub>Amsterdam, The Netherlands</sub> |
 | 415 | [Leon van den Beukel](https://github.com/leonvandenbeukel) <sub>&#64;leonvandenbeukel</sub> | **293** | 32 | <sub>Netherlands</sub> |
-| 416 | [Evandro Leopoldino Gonçalves](https://github.com/EvandroLG) <sub>&#64;EvandroLG</sub> | **292** | 181 | <sub>Amsterdam, Netherlands</sub> |
-| 417 | [Guido Zuidhof](https://github.com/gzuidhof) <sub>&#64;gzuidhof</sub> | **292** | 129 | <sub>The Netherlands</sub> |
+| 416 | [Guido Zuidhof](https://github.com/gzuidhof) <sub>&#64;gzuidhof</sub> | **292** | 129 | <sub>The Netherlands</sub> |
+| 417 | [Evandro Leopoldino Gonçalves](https://github.com/EvandroLG) <sub>&#64;EvandroLG</sub> | **291** | 181 | <sub>Amsterdam, Netherlands</sub> |
 | 418 | [Artem Tyurin](https://github.com/agentcooper) <sub>&#64;agentcooper</sub> | **291** | 93 | <sub>Amsterdam, Netherlands</sub> |
 | 419 | [Raphael Poss](https://github.com/knz) <sub>&#64;knz</sub> | **291** | 82 | <sub>The Netherlands</sub> |
 | 420 | [Bernd Schorgers](https://github.com/bjw-s) <sub>&#64;bjw-s</sub> | **291** | 27 | <sub>Netherlands</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

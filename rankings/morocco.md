@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 861</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,15 +95,15 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/yezz123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yezz123/authx"><b>yezz123/authx</b></a><br><sub>Ready-to-use and customizable Authentications and Oauth2 management for FastAPI ✨</sub></td>
-<td align="right"><b>1,199</b></td>
+<td align="right"><b>1,200</b></td>
 <td align="right">65</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/bellaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bellaj/Blockchain"><b>bellaj/Blockchain</b></a><br><sub>Compilation of useful documents and scientific papers about Blockchain &amp; cryptocurrencies.</sub></td>
-<td align="right"><b>1,196</b></td>
-<td align="right">441</td>
+<td align="right"><b>1,195</b></td>
+<td align="right">440</td>
 <td>JavaScript</td>
 </tr>
 <tr>

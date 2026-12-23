@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 802</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 805</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -220,17 +220,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
+<td align="right"><b>1,349</b></td>
+<td align="right">206</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/xelaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xelaj/mtproto"><b>xelaj/mtproto</b></a><br><sub>🦋 Full-native go implementation of Telegram API</sub></td>
 <td align="right"><b>1,349</b></td>
 <td align="right">134</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/volotat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/volotat/mini-AGI"><b>volotat/mini-AGI</b></a><br><sub>Continual learning model trained from scratch on 8GB VRAM laptop with batch-1 stream of data.</sub></td>
-<td align="right"><b>1,348</b></td>
-<td align="right">206</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">31</td>

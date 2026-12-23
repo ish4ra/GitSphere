@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 619</sub> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 621</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>619</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/XK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>621</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/XK.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–619
+### Ranks 101–621
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–619</b></summary>
+<summary><b>Ranks 501–621</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1366,109 +1366,111 @@
 | 514 | [Aridon Krasniqi](https://github.com/aridonkrasniqii) <sub>&#64;aridonkrasniqii</sub> | **4** | 2 | 0 | 0 | 0 |
 | 515 | [Husein Kantarci](https://github.com/huseink) <sub>&#64;huseink</sub> | **4** | 2 | 0 | 0 | 1 |
 | 516 | [Ilir Beqiri](https://github.com/ilirbeqirii) <sub>&#64;ilirbeqirii</sub> | **4** | 2 | 2 | 0 | 0 |
-| 517 | [ENO](https://github.com/enismulaj) <sub>&#64;enismulaj</sub> | **4** | 2 | 0 | 0 | 0 |
-| 518 | [Rilind Pozhegu](https://github.com/rilindpozhegu) <sub>&#64;rilindpozhegu</sub> | **4** | 2 | 1 | 0 | 0 |
-| 519 | [Leonora Sherifi](https://github.com/leonorasherifi) <sub>&#64;leonorasherifi</sub> | **4** | 2 | 0 | 0 | 0 |
-| 520 | [Arlind Berisha](https://github.com/Speci01) <sub>&#64;Speci01</sub> | **4** | 2 | 0 | 0 | 0 |
-| 521 | [w2seraph](https://github.com/w2-seraph) <sub>&#64;w2-seraph</sub> | **4** | 0 | 0 | 0 | 0 |
-| 522 | [Anila Ibrahimi](https://github.com/anilaibrahimi10-ops) <sub>&#64;anilaibrahimi10-ops</sub> | **4** | 0 | 3 | 0 | 0 |
-| 523 | [Rilind Pozhegu](https://github.com/bisonxco-coder) <sub>&#64;bisonxco-coder</sub> | **4** | 0 | 0 | 0 | 0 |
-| 524 | [Burim Kuqi](https://github.com/burimikuqi) <sub>&#64;burimikuqi</sub> | **4** | 0 | 0 | 0 | 1 |
-| 525 | [Parte](https://github.com/artaperdibuka) <sub>&#64;artaperdibuka</sub> | **3** | 3 | 0 | 0 | 0 |
-| 526 | [Erëblina Zogjani](https://github.com/EreblinaZ) <sub>&#64;EreblinaZ</sub> | **3** | 3 | 0 | 0 | 0 |
-| 527 | [Gent Veseli](https://github.com/gentveseli1) <sub>&#64;gentveseli1</sub> | **3** | 3 | 0 | 0 | 0 |
-| 528 | [Lir Shala](https://github.com/godd0t) <sub>&#64;godd0t</sub> | **3** | 2 | 0 | 0 | 0 |
-| 529 | [Elvir Misini](https://github.com/elvirmisini) <sub>&#64;elvirmisini</sub> | **3** | 2 | 0 | 0 | 0 |
-| 530 | [Blerim Rexha](https://github.com/blerimrexha) <sub>&#64;blerimrexha</sub> | **3** | 2 | 0 | 0 | 0 |
-| 531 | [Arbias Gjoshi](https://github.com/arbiasgjoshi) <sub>&#64;arbiasgjoshi</sub> | **3** | 2 | 0 | 1 | 0 |
-| 532 | [Guri Sokoli](https://github.com/Guri-Sokoli) <sub>&#64;Guri-Sokoli</sub> | **3** | 2 | 0 | 0 | 0 |
-| 533 | [Adem Gashi](https://github.com/ademgashi) <sub>&#64;ademgashi</sub> | **3** | 2 | 0 | 0 | 0 |
-| 534 | [alb0z32](https://github.com/alb0z32) <sub>&#64;alb0z32</sub> | **3** | 2 | 0 | 0 | 0 |
-| 535 | [Festim Beqiri](https://github.com/festimii) <sub>&#64;festimii</sub> | **3** | 2 | 0 | 0 | 0 |
-| 536 | [Egzon Hasi](https://github.com/egzonhassi) <sub>&#64;egzonhassi</sub> | **3** | 2 | 0 | 0 | 0 |
-| 537 | [Gentian (Gex) Nuka](https://github.com/gentw) <sub>&#64;gentw</sub> | **3** | 2 | 0 | 0 | 0 |
-| 538 | [Driton Krasniqi](https://github.com/dritonkr) <sub>&#64;dritonkr</sub> | **3** | 2 | 0 | 0 | 0 |
-| 539 | [KrenareR](https://github.com/KrenareR) <sub>&#64;KrenareR</sub> | **3** | 2 | 0 | 0 | 0 |
-| 540 | [Mustafe Hyseni](https://github.com/tafhyseni) <sub>&#64;tafhyseni</sub> | **3** | 1 | 0 | 0 | 1 |
-| 541 | [OltLatifi](https://github.com/OltLatifi) <sub>&#64;OltLatifi</sub> | **3** | 1 | 0 | 0 | 0 |
-| 542 | [Erjon Zeqiri](https://github.com/Erjonnn) <sub>&#64;Erjonnn</sub> | **3** | 1 | 0 | 0 | 0 |
-| 543 | [Albi Mehmeti](https://github.com/albooo18) <sub>&#64;albooo18</sub> | **3** | 1 | 0 | 0 | 0 |
-| 544 | [m2pixel](https://github.com/m2pixel) <sub>&#64;m2pixel</sub> | **3** | 1 | 0 | 0 | 0 |
-| 545 | [albanasllani](https://github.com/albanasllani) <sub>&#64;albanasllani</sub> | **3** | 0 | 0 | 0 | 0 |
-| 546 | [Emre Kazaz](https://github.com/emrekazaz-hub) <sub>&#64;emrekazaz-hub</sub> | **3** | 0 | 0 | 0 | 1 |
-| 547 | [Adem Bacaj](https://github.com/adembacajdev) <sub>&#64;adembacajdev</sub> | **3** | 0 | 0 | 1 | 2 |
-| 548 | [Kastriot Selmani](https://github.com/kastriotselmani) <sub>&#64;kastriotselmani</sub> | **3** | 0 | 0 | 0 | 0 |
-| 549 | [KPacarizi](https://github.com/KPaccarizi) <sub>&#64;KPaccarizi</sub> | **2** | 2 | 0 | 0 | 0 |
-| 550 | [Endi Sahiti](https://github.com/endisahiti) <sub>&#64;endisahiti</sub> | **2** | 2 | 0 | 0 | 0 |
-| 551 | [Arbër Shabani](https://github.com/arbershabani97) <sub>&#64;arbershabani97</sub> | **2** | 2 | 0 | 0 | 0 |
-| 552 | [Agon Gashi](https://github.com/agonxgashi) <sub>&#64;agonxgashi</sub> | **2** | 2 | 0 | 0 | 0 |
-| 553 | [Denis Gashi](https://github.com/Denis-Gashi) <sub>&#64;Denis-Gashi</sub> | **2** | 2 | 0 | 0 | 0 |
-| 554 | [Albion Prestreshi](https://github.com/AlbionPrestreshi) <sub>&#64;AlbionPrestreshi</sub> | **2** | 2 | 0 | 0 | 0 |
-| 555 | [Arbon Derguti](https://github.com/ADerguti) <sub>&#64;ADerguti</sub> | **2** | 1 | 0 | 0 | 0 |
-| 556 | [ARushiti](https://github.com/ARushiti) <sub>&#64;ARushiti</sub> | **2** | 1 | 0 | 0 | 0 |
-| 557 | [selmanvuqiterna](https://github.com/selmanvuqiterna) <sub>&#64;selmanvuqiterna</sub> | **2** | 1 | 0 | 0 | 0 |
-| 558 | [Sokol Ꞔavdarbasha](https://github.com/Sokolcav) <sub>&#64;Sokolcav</sub> | **2** | 1 | 0 | 0 | 0 |
-| 559 | [Lirim Avdyli](https://github.com/lirimav) <sub>&#64;lirimav</sub> | **2** | 1 | 0 | 0 | 0 |
-| 560 | [Arb Rugova](https://github.com/arbrugova) <sub>&#64;arbrugova</sub> | **2** | 1 | 0 | 0 | 0 |
-| 561 | [blendiahmetaj1](https://github.com/blendiahmetaj1) <sub>&#64;blendiahmetaj1</sub> | **2** | 1 | 0 | 0 | 0 |
-| 562 | [Rexhep](https://github.com/rexhep) <sub>&#64;rexhep</sub> | **2** | 1 | 0 | 0 | 0 |
-| 563 | [Blend Halimi](https://github.com/bhalimi10) <sub>&#64;bhalimi10</sub> | **2** | 1 | 0 | 0 | 0 |
-| 564 | [Festim Bunjaku](https://github.com/festimbunjaku) <sub>&#64;festimbunjaku</sub> | **2** | 1 | 0 | 0 | 0 |
-| 565 | [Florentina Qela](https://github.com/FLORENTINA403) <sub>&#64;FLORENTINA403</sub> | **2** | 1 | 0 | 0 | 0 |
-| 566 | [Ensar Krasniqi](https://github.com/krasniqiensar) <sub>&#64;krasniqiensar</sub> | **2** | 1 | 0 | 0 | 0 |
-| 567 | [Azdren Bytyqi](https://github.com/AzdrenBytyqi) <sub>&#64;AzdrenBytyqi</sub> | **2** | 1 | 0 | 0 | 0 |
-| 568 | [J0nAbaz1](https://github.com/J0nAbaz1) <sub>&#64;J0nAbaz1</sub> | **2** | 1 | 0 | 0 | 0 |
-| 569 | [Xlorik](https://github.com/Loriku02) <sub>&#64;Loriku02</sub> | **2** | 1 | 0 | 0 | 0 |
-| 570 | [Engjëll Pireva](https://github.com/pirevaa) <sub>&#64;pirevaa</sub> | **2** | 1 | 1 | 0 | 0 |
-| 571 | [Kreshnik Gashi](https://github.com/kreshnnikgashi) <sub>&#64;kreshnnikgashi</sub> | **2** | 0 | 0 | 2 | 0 |
-| 572 | [Ardit Baloku](https://github.com/ArditBaloku) <sub>&#64;ArditBaloku</sub> | **2** | 0 | 1 | 0 | 0 |
-| 573 | [burimbb](https://github.com/burimbb) <sub>&#64;burimbb</sub> | **2** | 0 | 1 | 0 | 0 |
-| 574 | [Edonit Rexhepi](https://github.com/edoniti) <sub>&#64;edoniti</sub> | **2** | 0 | 0 | 0 | 1 |
-| 575 | [Lum Beqiri](https://github.com/LumBeqiri) <sub>&#64;LumBeqiri</sub> | **2** | 0 | 0 | 2 | 0 |
-| 576 | [Neon.](https://github.com/NeonFTP) <sub>&#64;NeonFTP</sub> | **2** | 0 | 0 | 0 | 0 |
-| 577 | [thatkidYlli](https://github.com/xYlliiX) <sub>&#64;xYlliiX</sub> | **2** | 0 | 0 | 0 | 0 |
-| 578 | [Altin Thaci](https://github.com/altinthaqi) <sub>&#64;altinthaqi</sub> | **1** | 1 | 0 | 0 | 0 |
-| 579 | [EkoF](https://github.com/Ekrem2311) <sub>&#64;Ekrem2311</sub> | **1** | 1 | 0 | 0 | 0 |
-| 580 | [Vigan](https://github.com/viganzeqiri) <sub>&#64;viganzeqiri</sub> | **1** | 1 | 0 | 0 | 0 |
-| 581 | [Ibrahim Gerbiqi](https://github.com/IbrahimGerbiqi) <sub>&#64;IbrahimGerbiqi</sub> | **1** | 1 | 0 | 0 | 0 |
-| 582 | [Partin Imeri](https://github.com/partini) <sub>&#64;partini</sub> | **1** | 1 | 0 | 0 | 0 |
-| 583 | [Drin Vitia](https://github.com/DrinVitia) <sub>&#64;DrinVitia</sub> | **1** | 1 | 0 | 0 | 0 |
-| 584 | [Fatjon Paҫarizi](https://github.com/FatjonPacarizi) <sub>&#64;FatjonPacarizi</sub> | **1** | 1 | 0 | 0 | 0 |
-| 585 | [VESA](https://github.com/vesafetahaj) <sub>&#64;vesafetahaj</sub> | **1** | 1 | 0 | 0 | 0 |
-| 586 | [Ylli](https://github.com/yllipringdev) <sub>&#64;yllipringdev</sub> | **1** | 1 | 0 | 0 | 0 |
-| 587 | [Albion Berisha](https://github.com/aberishabackend) <sub>&#64;aberishabackend</sub> | **1** | 1 | 0 | 0 | 0 |
-| 588 | [Redon Tahiri](https://github.com/RedonTahiri) <sub>&#64;RedonTahiri</sub> | **1** | 1 | 0 | 0 | 0 |
-| 589 | [Shpettimn](https://github.com/ShpetimNishefci) <sub>&#64;ShpetimNishefci</sub> | **1** | 1 | 0 | 0 | 0 |
-| 590 | [Victoria Mosby](https://github.com/victoriamosby) <sub>&#64;victoriamosby</sub> | **1** | 1 | 0 | 0 | 0 |
-| 591 | [Valon Januzaj](https://github.com/vjanz) <sub>&#64;vjanz</sub> | **1** | 0 | 0 | 0 | 0 |
-| 592 | [Alket Rexhepi](https://github.com/alketii) <sub>&#64;alketii</sub> | **1** | 0 | 0 | 0 | 0 |
-| 593 | [Fitim Bytyqi](https://github.com/fitimbytyqi) <sub>&#64;fitimbytyqi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 594 | [Denat Hoxha](https://github.com/denat) <sub>&#64;denat</sub> | **1** | 0 | 1 | 0 | 0 |
-| 595 | [Fisnik](https://github.com/fisnik97) <sub>&#64;fisnik97</sub> | **1** | 0 | 1 | 0 | 0 |
-| 596 | [Arian Ndrecaj](https://github.com/arianndrecaj) <sub>&#64;arianndrecaj</sub> | **1** | 0 | 0 | 0 | 0 |
-| 597 | [Faton Xhema](https://github.com/Fatonxhema) <sub>&#64;Fatonxhema</sub> | **1** | 0 | 0 | 0 | 0 |
-| 598 | [Majlind Avdylaj](https://github.com/majlindavdylaj) <sub>&#64;majlindavdylaj</sub> | **1** | 0 | 0 | 0 | 0 |
-| 599 | [Qaush Qestaj](https://github.com/qaushqestaj) <sub>&#64;qaushqestaj</sub> | **1** | 0 | 0 | 0 | 1 |
-| 600 | [Kristian Marku](https://github.com/Kristianmarku) <sub>&#64;Kristianmarku</sub> | **1** | 0 | 0 | 0 | 1 |
-| 601 | [Arlind](https://github.com/ArlindXh) <sub>&#64;ArlindXh</sub> | **1** | 0 | 0 | 0 | 0 |
-| 602 | [Sherif Sheremetaj](https://github.com/sherifsheremetaj) <sub>&#64;sherifsheremetaj</sub> | **1** | 0 | 0 | 0 | 0 |
-| 603 | [Memii Sahitolli](https://github.com/memii) <sub>&#64;memii</sub> | **1** | 0 | 0 | 0 | 1 |
-| 604 | [Albi Zeka](https://github.com/albizeka) <sub>&#64;albizeka</sub> | **1** | 0 | 0 | 0 | 1 |
-| 605 | [egzonmurati](https://github.com/Egzon-Murati) <sub>&#64;Egzon-Murati</sub> | **1** | 0 | 0 | 0 | 0 |
-| 606 | [Agon Hoxha](https://github.com/460N1) <sub>&#64;460N1</sub> | **1** | 0 | 0 | 0 | 1 |
-| 607 | [Adea Lluhani](https://github.com/adealluhani) <sub>&#64;adealluhani</sub> | **1** | 0 | 0 | 0 | 0 |
-| 608 | [AlmirPinduk](https://github.com/AlmirPinduk) <sub>&#64;AlmirPinduk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 609 | [Ahalimi](https://github.com/ArditHalimi) <sub>&#64;ArditHalimi</sub> | **1** | 0 | 1 | 0 | 0 |
-| 610 | [Sead Xhigoli](https://github.com/seadxhigolii) <sub>&#64;seadxhigolii</sub> | **1** | 0 | 1 | 0 | 0 |
-| 611 | [Vetonshala](https://github.com/vetonnshala) <sub>&#64;vetonnshala</sub> | **1** | 0 | 0 | 0 | 0 |
-| 612 | [Diart Bytyqi](https://github.com/diart-hdp) <sub>&#64;diart-hdp</sub> | **1** | 0 | 0 | 0 | 0 |
-| 613 | [Urimzy](https://github.com/Urimzy) <sub>&#64;Urimzy</sub> | **1** | 0 | 0 | 0 | 0 |
-| 614 | [Korab Zhuja](https://github.com/korabzhuja) <sub>&#64;korabzhuja</sub> | **1** | 0 | 0 | 0 | 0 |
-| 615 | [Arg](https://github.com/llumnica) <sub>&#64;llumnica</sub> | **1** | 0 | 1 | 0 | 0 |
-| 616 | [Musa Kadiri](https://github.com/musanss) <sub>&#64;musanss</sub> | **1** | 0 | 0 | 0 | 1 |
-| 617 | [Jeton](https://github.com/notej-k) <sub>&#64;notej-k</sub> | **1** | 0 | 0 | 0 | 1 |
-| 618 | [Agan Rrustemi](https://github.com/aganrrustemi) <sub>&#64;aganrrustemi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 619 | [Besfort Shala](https://github.com/besfort-biz) <sub>&#64;besfort-biz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 517 | [Syer Morina](https://github.com/syermorina) <sub>&#64;syermorina</sub> | **4** | 2 | 0 | 0 | 0 |
+| 518 | [ENO](https://github.com/enismulaj) <sub>&#64;enismulaj</sub> | **4** | 2 | 0 | 0 | 0 |
+| 519 | [Rilind Pozhegu](https://github.com/rilindpozhegu) <sub>&#64;rilindpozhegu</sub> | **4** | 2 | 1 | 0 | 0 |
+| 520 | [Leonora Sherifi](https://github.com/leonorasherifi) <sub>&#64;leonorasherifi</sub> | **4** | 2 | 0 | 0 | 0 |
+| 521 | [Arlind Berisha](https://github.com/Speci01) <sub>&#64;Speci01</sub> | **4** | 2 | 0 | 0 | 0 |
+| 522 | [w2seraph](https://github.com/w2-seraph) <sub>&#64;w2-seraph</sub> | **4** | 0 | 0 | 0 | 0 |
+| 523 | [Anila Ibrahimi](https://github.com/anilaibrahimi10-ops) <sub>&#64;anilaibrahimi10-ops</sub> | **4** | 0 | 3 | 0 | 0 |
+| 524 | [Rilind Pozhegu](https://github.com/bisonxco-coder) <sub>&#64;bisonxco-coder</sub> | **4** | 0 | 0 | 0 | 0 |
+| 525 | [Burim Kuqi](https://github.com/burimikuqi) <sub>&#64;burimikuqi</sub> | **4** | 0 | 0 | 0 | 1 |
+| 526 | [Parte](https://github.com/artaperdibuka) <sub>&#64;artaperdibuka</sub> | **3** | 3 | 0 | 0 | 0 |
+| 527 | [Erëblina Zogjani](https://github.com/EreblinaZ) <sub>&#64;EreblinaZ</sub> | **3** | 3 | 0 | 0 | 0 |
+| 528 | [Gent Veseli](https://github.com/gentveseli1) <sub>&#64;gentveseli1</sub> | **3** | 3 | 0 | 0 | 0 |
+| 529 | [Lir Shala](https://github.com/godd0t) <sub>&#64;godd0t</sub> | **3** | 2 | 0 | 0 | 0 |
+| 530 | [Elvir Misini](https://github.com/elvirmisini) <sub>&#64;elvirmisini</sub> | **3** | 2 | 0 | 0 | 0 |
+| 531 | [Blerim Rexha](https://github.com/blerimrexha) <sub>&#64;blerimrexha</sub> | **3** | 2 | 0 | 0 | 0 |
+| 532 | [Arbias Gjoshi](https://github.com/arbiasgjoshi) <sub>&#64;arbiasgjoshi</sub> | **3** | 2 | 0 | 1 | 0 |
+| 533 | [Guri Sokoli](https://github.com/Guri-Sokoli) <sub>&#64;Guri-Sokoli</sub> | **3** | 2 | 0 | 0 | 0 |
+| 534 | [Adem Gashi](https://github.com/ademgashi) <sub>&#64;ademgashi</sub> | **3** | 2 | 0 | 0 | 0 |
+| 535 | [alb0z32](https://github.com/alb0z32) <sub>&#64;alb0z32</sub> | **3** | 2 | 0 | 0 | 0 |
+| 536 | [Festim Beqiri](https://github.com/festimii) <sub>&#64;festimii</sub> | **3** | 2 | 0 | 0 | 0 |
+| 537 | [Egzon Hasi](https://github.com/egzonhassi) <sub>&#64;egzonhassi</sub> | **3** | 2 | 0 | 0 | 0 |
+| 538 | [Gentian (Gex) Nuka](https://github.com/gentw) <sub>&#64;gentw</sub> | **3** | 2 | 0 | 0 | 0 |
+| 539 | [Driton Krasniqi](https://github.com/dritonkr) <sub>&#64;dritonkr</sub> | **3** | 2 | 0 | 0 | 0 |
+| 540 | [KrenareR](https://github.com/KrenareR) <sub>&#64;KrenareR</sub> | **3** | 2 | 0 | 0 | 0 |
+| 541 | [Mustafe Hyseni](https://github.com/tafhyseni) <sub>&#64;tafhyseni</sub> | **3** | 1 | 0 | 0 | 1 |
+| 542 | [OltLatifi](https://github.com/OltLatifi) <sub>&#64;OltLatifi</sub> | **3** | 1 | 0 | 0 | 0 |
+| 543 | [Erjon Zeqiri](https://github.com/Erjonnn) <sub>&#64;Erjonnn</sub> | **3** | 1 | 0 | 0 | 0 |
+| 544 | [Albi Mehmeti](https://github.com/albooo18) <sub>&#64;albooo18</sub> | **3** | 1 | 0 | 0 | 0 |
+| 545 | [m2pixel](https://github.com/m2pixel) <sub>&#64;m2pixel</sub> | **3** | 1 | 0 | 0 | 0 |
+| 546 | [albanasllani](https://github.com/albanasllani) <sub>&#64;albanasllani</sub> | **3** | 0 | 0 | 0 | 0 |
+| 547 | [Emre Kazaz](https://github.com/emrekazaz-hub) <sub>&#64;emrekazaz-hub</sub> | **3** | 0 | 0 | 0 | 1 |
+| 548 | [Adem Bacaj](https://github.com/adembacajdev) <sub>&#64;adembacajdev</sub> | **3** | 0 | 0 | 1 | 2 |
+| 549 | [Kastriot Selmani](https://github.com/kastriotselmani) <sub>&#64;kastriotselmani</sub> | **3** | 0 | 0 | 0 | 0 |
+| 550 | [KPacarizi](https://github.com/KPaccarizi) <sub>&#64;KPaccarizi</sub> | **2** | 2 | 0 | 0 | 0 |
+| 551 | [Endi Sahiti](https://github.com/endisahiti) <sub>&#64;endisahiti</sub> | **2** | 2 | 0 | 0 | 0 |
+| 552 | [Arbër Shabani](https://github.com/arbershabani97) <sub>&#64;arbershabani97</sub> | **2** | 2 | 0 | 0 | 0 |
+| 553 | [Agon Gashi](https://github.com/agonxgashi) <sub>&#64;agonxgashi</sub> | **2** | 2 | 0 | 0 | 0 |
+| 554 | [Denis Gashi](https://github.com/Denis-Gashi) <sub>&#64;Denis-Gashi</sub> | **2** | 2 | 0 | 0 | 0 |
+| 555 | [Albion Prestreshi](https://github.com/AlbionPrestreshi) <sub>&#64;AlbionPrestreshi</sub> | **2** | 2 | 0 | 0 | 0 |
+| 556 | [Arbon Derguti](https://github.com/ADerguti) <sub>&#64;ADerguti</sub> | **2** | 1 | 0 | 0 | 0 |
+| 557 | [ARushiti](https://github.com/ARushiti) <sub>&#64;ARushiti</sub> | **2** | 1 | 0 | 0 | 0 |
+| 558 | [selmanvuqiterna](https://github.com/selmanvuqiterna) <sub>&#64;selmanvuqiterna</sub> | **2** | 1 | 0 | 0 | 0 |
+| 559 | [Sokol Ꞔavdarbasha](https://github.com/Sokolcav) <sub>&#64;Sokolcav</sub> | **2** | 1 | 0 | 0 | 0 |
+| 560 | [Lirim Avdyli](https://github.com/lirimav) <sub>&#64;lirimav</sub> | **2** | 1 | 0 | 0 | 0 |
+| 561 | [Arb Rugova](https://github.com/arbrugova) <sub>&#64;arbrugova</sub> | **2** | 1 | 0 | 0 | 0 |
+| 562 | [blendiahmetaj1](https://github.com/blendiahmetaj1) <sub>&#64;blendiahmetaj1</sub> | **2** | 1 | 0 | 0 | 0 |
+| 563 | [Rexhep](https://github.com/rexhep) <sub>&#64;rexhep</sub> | **2** | 1 | 0 | 0 | 0 |
+| 564 | [Blend Halimi](https://github.com/bhalimi10) <sub>&#64;bhalimi10</sub> | **2** | 1 | 0 | 0 | 0 |
+| 565 | [Festim Bunjaku](https://github.com/festimbunjaku) <sub>&#64;festimbunjaku</sub> | **2** | 1 | 0 | 0 | 0 |
+| 566 | [Florentina Qela](https://github.com/FLORENTINA403) <sub>&#64;FLORENTINA403</sub> | **2** | 1 | 0 | 0 | 0 |
+| 567 | [Ensar Krasniqi](https://github.com/krasniqiensar) <sub>&#64;krasniqiensar</sub> | **2** | 1 | 0 | 0 | 0 |
+| 568 | [Azdren Bytyqi](https://github.com/AzdrenBytyqi) <sub>&#64;AzdrenBytyqi</sub> | **2** | 1 | 0 | 0 | 0 |
+| 569 | [J0nAbaz1](https://github.com/J0nAbaz1) <sub>&#64;J0nAbaz1</sub> | **2** | 1 | 0 | 0 | 0 |
+| 570 | [Xlorik](https://github.com/Loriku02) <sub>&#64;Loriku02</sub> | **2** | 1 | 0 | 0 | 0 |
+| 571 | [Engjëll Pireva](https://github.com/pirevaa) <sub>&#64;pirevaa</sub> | **2** | 1 | 1 | 0 | 0 |
+| 572 | [Kreshnik Gashi](https://github.com/kreshnnikgashi) <sub>&#64;kreshnnikgashi</sub> | **2** | 0 | 0 | 2 | 0 |
+| 573 | [Ardit Baloku](https://github.com/ArditBaloku) <sub>&#64;ArditBaloku</sub> | **2** | 0 | 1 | 0 | 0 |
+| 574 | [burimbb](https://github.com/burimbb) <sub>&#64;burimbb</sub> | **2** | 0 | 1 | 0 | 0 |
+| 575 | [Edonit Rexhepi](https://github.com/edoniti) <sub>&#64;edoniti</sub> | **2** | 0 | 0 | 0 | 1 |
+| 576 | [Lum Beqiri](https://github.com/LumBeqiri) <sub>&#64;LumBeqiri</sub> | **2** | 0 | 0 | 2 | 0 |
+| 577 | [Neon.](https://github.com/NeonFTP) <sub>&#64;NeonFTP</sub> | **2** | 0 | 0 | 0 | 0 |
+| 578 | [thatkidYlli](https://github.com/xYlliiX) <sub>&#64;xYlliiX</sub> | **2** | 0 | 0 | 0 | 0 |
+| 579 | [Altin Thaci](https://github.com/altinthaqi) <sub>&#64;altinthaqi</sub> | **1** | 1 | 0 | 0 | 0 |
+| 580 | [EkoF](https://github.com/Ekrem2311) <sub>&#64;Ekrem2311</sub> | **1** | 1 | 0 | 0 | 0 |
+| 581 | [Vigan](https://github.com/viganzeqiri) <sub>&#64;viganzeqiri</sub> | **1** | 1 | 0 | 0 | 0 |
+| 582 | [Ibrahim Gerbiqi](https://github.com/IbrahimGerbiqi) <sub>&#64;IbrahimGerbiqi</sub> | **1** | 1 | 0 | 0 | 0 |
+| 583 | [Partin Imeri](https://github.com/partini) <sub>&#64;partini</sub> | **1** | 1 | 0 | 0 | 0 |
+| 584 | [Drin Vitia](https://github.com/DrinVitia) <sub>&#64;DrinVitia</sub> | **1** | 1 | 0 | 0 | 0 |
+| 585 | [Fatjon Paҫarizi](https://github.com/FatjonPacarizi) <sub>&#64;FatjonPacarizi</sub> | **1** | 1 | 0 | 0 | 0 |
+| 586 | [VESA](https://github.com/vesafetahaj) <sub>&#64;vesafetahaj</sub> | **1** | 1 | 0 | 0 | 0 |
+| 587 | [Ylli](https://github.com/yllipringdev) <sub>&#64;yllipringdev</sub> | **1** | 1 | 0 | 0 | 0 |
+| 588 | [Albion Berisha](https://github.com/aberishabackend) <sub>&#64;aberishabackend</sub> | **1** | 1 | 0 | 0 | 0 |
+| 589 | [Redon Tahiri](https://github.com/RedonTahiri) <sub>&#64;RedonTahiri</sub> | **1** | 1 | 0 | 0 | 0 |
+| 590 | [Shpettimn](https://github.com/ShpetimNishefci) <sub>&#64;ShpetimNishefci</sub> | **1** | 1 | 0 | 0 | 0 |
+| 591 | [Victoria Mosby](https://github.com/victoriamosby) <sub>&#64;victoriamosby</sub> | **1** | 1 | 0 | 0 | 0 |
+| 592 | [Valon Januzaj](https://github.com/vjanz) <sub>&#64;vjanz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 593 | [Alket Rexhepi](https://github.com/alketii) <sub>&#64;alketii</sub> | **1** | 0 | 0 | 0 | 0 |
+| 594 | [Fitim Bytyqi](https://github.com/fitimbytyqi) <sub>&#64;fitimbytyqi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 595 | [Denat Hoxha](https://github.com/denat) <sub>&#64;denat</sub> | **1** | 0 | 1 | 0 | 0 |
+| 596 | [Fisnik](https://github.com/fisnik97) <sub>&#64;fisnik97</sub> | **1** | 0 | 1 | 0 | 0 |
+| 597 | [Arian Ndrecaj](https://github.com/arianndrecaj) <sub>&#64;arianndrecaj</sub> | **1** | 0 | 0 | 0 | 0 |
+| 598 | [Faton Xhema](https://github.com/Fatonxhema) <sub>&#64;Fatonxhema</sub> | **1** | 0 | 0 | 0 | 0 |
+| 599 | [Majlind Avdylaj](https://github.com/majlindavdylaj) <sub>&#64;majlindavdylaj</sub> | **1** | 0 | 0 | 0 | 0 |
+| 600 | [Qaush Qestaj](https://github.com/qaushqestaj) <sub>&#64;qaushqestaj</sub> | **1** | 0 | 0 | 0 | 1 |
+| 601 | [Kristian Marku](https://github.com/Kristianmarku) <sub>&#64;Kristianmarku</sub> | **1** | 0 | 0 | 0 | 1 |
+| 602 | [Arlind](https://github.com/ArlindXh) <sub>&#64;ArlindXh</sub> | **1** | 0 | 0 | 0 | 0 |
+| 603 | [Sherif Sheremetaj](https://github.com/sherifsheremetaj) <sub>&#64;sherifsheremetaj</sub> | **1** | 0 | 0 | 0 | 0 |
+| 604 | [Memii Sahitolli](https://github.com/memii) <sub>&#64;memii</sub> | **1** | 0 | 0 | 0 | 1 |
+| 605 | [Albi Zeka](https://github.com/albizeka) <sub>&#64;albizeka</sub> | **1** | 0 | 0 | 0 | 1 |
+| 606 | [egzonmurati](https://github.com/Egzon-Murati) <sub>&#64;Egzon-Murati</sub> | **1** | 0 | 0 | 0 | 0 |
+| 607 | [Agon Hoxha](https://github.com/460N1) <sub>&#64;460N1</sub> | **1** | 0 | 0 | 0 | 1 |
+| 608 | [Adea Lluhani](https://github.com/adealluhani) <sub>&#64;adealluhani</sub> | **1** | 0 | 0 | 0 | 0 |
+| 609 | [AlmirPinduk](https://github.com/AlmirPinduk) <sub>&#64;AlmirPinduk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 610 | [Ahalimi](https://github.com/ArditHalimi) <sub>&#64;ArditHalimi</sub> | **1** | 0 | 1 | 0 | 0 |
+| 611 | [Sead Xhigoli](https://github.com/seadxhigolii) <sub>&#64;seadxhigolii</sub> | **1** | 0 | 1 | 0 | 0 |
+| 612 | [Vetonshala](https://github.com/vetonnshala) <sub>&#64;vetonnshala</sub> | **1** | 0 | 0 | 0 | 0 |
+| 613 | [Diart Bytyqi](https://github.com/diart-hdp) <sub>&#64;diart-hdp</sub> | **1** | 0 | 0 | 0 | 0 |
+| 614 | [Redon Gashi](https://github.com/redongashi) <sub>&#64;redongashi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 615 | [Urimzy](https://github.com/Urimzy) <sub>&#64;Urimzy</sub> | **1** | 0 | 0 | 0 | 0 |
+| 616 | [Korab Zhuja](https://github.com/korabzhuja) <sub>&#64;korabzhuja</sub> | **1** | 0 | 0 | 0 | 0 |
+| 617 | [Arg](https://github.com/llumnica) <sub>&#64;llumnica</sub> | **1** | 0 | 1 | 0 | 0 |
+| 618 | [Musa Kadiri](https://github.com/musanss) <sub>&#64;musanss</sub> | **1** | 0 | 0 | 0 | 1 |
+| 619 | [Jeton](https://github.com/notej-k) <sub>&#64;notej-k</sub> | **1** | 0 | 0 | 0 | 1 |
+| 620 | [Agan Rrustemi](https://github.com/aganrrustemi) <sub>&#64;aganrrustemi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 621 | [Besfort Shala](https://github.com/besfort-biz) <sub>&#64;besfort-biz</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1532,7 +1534,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,036 of 1,404 discovered developers (368 awaiting measurement).
+- **Measured:** 1,045 of 1,404 discovered developers (359 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

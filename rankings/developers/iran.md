@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../iran.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 902</sub></a> |
+| <a href="../iran.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 910</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -778,7 +778,7 @@
 | 144 | [Erfan Masoudi](https://github.com/ErfanMasoudiBA) <sub>&#64;ErfanMasoudiBA</sub> | **439** | 30 | <sub>Tehran, Tehran province, Iran</sub> |
 | 145 | [shahradhoseini](https://github.com/shahradhdev) <sub>&#64;shahradhdev</sub> | **437** | 2 | <sub>Iran-Tehran</sub> |
 | 146 | [Sadaf Amini-nia](https://github.com/sadafamininia99) <sub>&#64;sadafamininia99</sub> | **436** | 107 | <sub>Tehran</sub> |
-| 147 | [Mahdi Hosseini](https://github.com/ghost1372) <sub>&#64;ghost1372</sub> | **434** | 53 | <sub>Qeydar, Iran</sub> |
+| 147 | [Mahdi Hosseini](https://github.com/ghost1372) <sub>&#64;ghost1372</sub> | **435** | 53 | <sub>Qeydar, Iran</sub> |
 | 148 | [Abolfazl Mahdikhani](https://github.com/abolfazlmahdikhanii) <sub>&#64;abolfazlmahdikhanii</sub> | **430** | 19 | <sub>Iran</sub> |
 | 149 | [Alireza Jahanbakhsh](https://github.com/Alizjahan) <sub>&#64;Alizjahan</sub> | **430** | 9 | <sub>Tehran, Iran</sub> |
 | 150 | [Erfan Mola](https://github.com/erfanmola) <sub>&#64;erfanmola</sub> | **426** | 55 | <sub>Tabriz, Iran</sub> |
@@ -1354,50 +1354,50 @@
 | 704 | [bardia vahidi](https://github.com/bardyavahydy) <sub>&#64;bardyavahydy</sub> | **131** | 14 | <sub>Iran - Mazandarn - Babolsar</sub> |
 | 705 | [besmaili](https://github.com/B-Esmaili) <sub>&#64;B-Esmaili</sub> | **130** | 56 | <sub>Iran</sub> |
 | 706 | [Elmira Ghorbani](https://github.com/ElmiraGhorbani) <sub>&#64;ElmiraGhorbani</sub> | **130** | 31 | <sub>Tehran, Iran</sub> |
-| 707 | [sina E.sezza](https://github.com/sinasezza) <sub>&#64;sinasezza</sub> | **130** | 30 | <sub>iran,hamedan &#124; iran,tehran</sub> |
-| 708 | [Ali Pishgard](https://github.com/Pishgard) <sub>&#64;Pishgard</sub> | **130** | 22 | <sub>Tehran, Iran</sub> |
-| 709 | [saeed](https://github.com/saeed-raeisi) <sub>&#64;saeed-raeisi</sub> | **130** | 21 | <sub>yazd iran</sub> |
-| 710 | [!Beniz](https://github.com/Notbeniz) <sub>&#64;Notbeniz</sub> | **130** | 14 | <sub>Tehran</sub> |
-| 711 | [Poriya Abdollahi](https://github.com/PoriyaAbdollahi) <sub>&#64;PoriyaAbdollahi</sub> | **130** | 11 | <sub>Iran</sub> |
-| 712 | [Majid Miyankouh](https://github.com/Miyankouh) <sub>&#64;Miyankouh</sub> | **130** | 5 | <sub>iran</sub> |
-| 713 | [HanieNaseri](https://github.com/hanienaseri1586-creator) <sub>&#64;hanienaseri1586-creator</sub> | **130** | 4 | <sub>Iran</sub> |
-| 714 | [Ali Shirani](https://github.com/alishirani1384) <sub>&#64;alishirani1384</sub> | **129** | 113 | <sub>Esfahan, Iran</sub> |
-| 715 | [Morteza Bozorgzade](https://github.com/mortezabozorgzade98) <sub>&#64;mortezabozorgzade98</sub> | **129** | 66 | <sub>iran</sub> |
+| 707 | [Ali Pishgard](https://github.com/Pishgard) <sub>&#64;Pishgard</sub> | **130** | 22 | <sub>Tehran, Iran</sub> |
+| 708 | [saeed](https://github.com/saeed-raeisi) <sub>&#64;saeed-raeisi</sub> | **130** | 21 | <sub>yazd iran</sub> |
+| 709 | [!Beniz](https://github.com/Notbeniz) <sub>&#64;Notbeniz</sub> | **130** | 14 | <sub>Tehran</sub> |
+| 710 | [Poriya Abdollahi](https://github.com/PoriyaAbdollahi) <sub>&#64;PoriyaAbdollahi</sub> | **130** | 11 | <sub>Iran</sub> |
+| 711 | [Majid Miyankouh](https://github.com/Miyankouh) <sub>&#64;Miyankouh</sub> | **130** | 5 | <sub>iran</sub> |
+| 712 | [HanieNaseri](https://github.com/hanienaseri1586-creator) <sub>&#64;hanienaseri1586-creator</sub> | **130** | 4 | <sub>Iran</sub> |
+| 713 | [Ali Shirani](https://github.com/alishirani1384) <sub>&#64;alishirani1384</sub> | **129** | 113 | <sub>Esfahan, Iran</sub> |
+| 714 | [Morteza Bozorgzade](https://github.com/mortezabozorgzade98) <sub>&#64;mortezabozorgzade98</sub> | **129** | 66 | <sub>iran</sub> |
+| 715 | [Negar Honarvar Sedighian](https://github.com/negarhonarvar) <sub>&#64;negarhonarvar</sub> | **129** | 35 | <sub>Tehran , Iran</sub> |
 | 716 | [younes namipoor](https://github.com/younes-namipoor) <sub>&#64;younes-namipoor</sub> | **129** | 30 | <sub>Iran Tehran</sub> |
 | 717 | [Hamed Mahmoudkhani](https://github.com/ainyava) <sub>&#64;ainyava</sub> | **129** | 26 | <sub>Iran / Tehran</sub> |
 | 718 | [Sobhan Moaven Ghafouri](https://github.com/Edrisym) <sub>&#64;Edrisym</sub> | **129** | 24 | <sub>tehran - Iran</sub> |
 | 719 | [Mohammad Qurani](https://github.com/MmdQurani) <sub>&#64;MmdQurani</sub> | **129** | 17 | <sub>IRAN , Tabriz</sub> |
-| 720 | [Macan Developer](https://github.com/macan-dev) <sub>&#64;macan-dev</sub> | **129** | 5 | <sub>Iran</sub> |
-| 721 | [Fateme Emadi](https://github.com/Fatemeh-Emadi) <sub>&#64;Fatemeh-Emadi</sub> | **128** | 72 | <sub>Mashhad</sub> |
-| 722 | [Alireza Ayinmehr](https://github.com/DarkSuniuM) <sub>&#64;DarkSuniuM</sub> | **128** | 41 | <sub>Rasht, Iran</sub> |
-| 723 | [Negar Honarvar Sedighian](https://github.com/negarhonarvar) <sub>&#64;negarhonarvar</sub> | **128** | 35 | <sub>Tehran , Iran</sub> |
+| 720 | [Omid Jabbari](https://github.com/omidkick) <sub>&#64;omidkick</sub> | **129** | 15 | <sub>Mashhad, Khorasan Razavi, Iran</sub> |
+| 721 | [Macan Developer](https://github.com/macan-dev) <sub>&#64;macan-dev</sub> | **129** | 5 | <sub>Iran</sub> |
+| 722 | [Fateme Emadi](https://github.com/Fatemeh-Emadi) <sub>&#64;Fatemeh-Emadi</sub> | **128** | 72 | <sub>Mashhad</sub> |
+| 723 | [Alireza Ayinmehr](https://github.com/DarkSuniuM) <sub>&#64;DarkSuniuM</sub> | **128** | 41 | <sub>Rasht, Iran</sub> |
 | 724 | [Hossein Hamzeh](https://github.com/Hamzeh01) <sub>&#64;Hamzeh01</sub> | **128** | 32 | <sub>Tabriz</sub> |
-| 725 | [AmirReza Farokhy](https://github.com/AmirRezaFarokhy) <sub>&#64;AmirRezaFarokhy</sub> | **128** | 29 | <sub>Iran</sub> |
-| 726 | [Omid Jabbari](https://github.com/omidkick) <sub>&#64;omidkick</sub> | **128** | 15 | <sub>Mashhad, Khorasan Razavi, Iran</sub> |
-| 727 | [Mahsa](https://github.com/mahsa-tajari) <sub>&#64;mahsa-tajari</sub> | **128** | 5 | <sub>Tehran,Iran</sub> |
-| 728 | [sarvin nami](https://github.com/srvn-nm) <sub>&#64;srvn-nm</sub> | **127** | 84 | <sub>Tehran&#95;Iran</sub> |
-| 729 | [47](https://github.com/CAgent47) <sub>&#64;CAgent47</sub> | **127** | 29 | <sub>Iran, Karaj</sub> |
-| 730 | [Ehsan](https://github.com/ehsan-mohammadi) <sub>&#64;ehsan-mohammadi</sub> | **127** | 22 | <sub>Iran</sub> |
-| 731 | [Touba Derakhshandeh](https://github.com/ToubaDerakhshande) <sub>&#64;ToubaDerakhshande</sub> | **127** | 7 | <sub>Shiraz</sub> |
-| 732 | [Mahmoud Hosseini](https://github.com/hosseinimh) <sub>&#64;hosseinimh</sub> | **126** | 52 | <sub>Iran</sub> |
-| 733 | [ElyarDev](https://github.com/ElyarDev) <sub>&#64;ElyarDev</sub> | **126** | 38 | <sub>Tabriz</sub> |
-| 734 | [Sara](https://github.com/sa9978) <sub>&#64;sa9978</sub> | **126** | 12 | <sub>Tehran, Iran</sub> |
-| 735 | [Ghazale Nazemi](https://github.com/its-Ghzale) <sub>&#64;its-Ghzale</sub> | **126** | 6 | <sub>Tehran, Iran</sub> |
-| 736 | [AriaieBOY](https://github.com/ariaieboy) <sub>&#64;ariaieboy</sub> | **125** | 49 | <sub>Mashhad, Iran</sub> |
-| 737 | [Hossein Salehi](https://github.com/H-0-O) <sub>&#64;H-0-O</sub> | **125** | 38 | <sub>Iran</sub> |
-| 738 | [hirad sajde](https://github.com/hiradsajde) <sub>&#64;hiradsajde</sub> | **125** | 38 | <sub>Tehran</sub> |
-| 739 | [Mahoor Shams](https://github.com/mahursh) <sub>&#64;mahursh</sub> | **125** | 35 | <sub>Iran - Tehran</sub> |
-| 740 | [AmirHossein Heidari](https://github.com/MaxEdison) <sub>&#64;MaxEdison</sub> | **125** | 34 | <sub>Iran</sub> |
-| 741 | [Mohammad hassan vefgh](https://github.com/vefghmhassan) <sub>&#64;vefghmhassan</sub> | **125** | 31 | <sub>Tehran</sub> |
-| 742 | [Alaleh](https://github.com/Alaleh-Mohseni) <sub>&#64;Alaleh-Mohseni</sub> | **125** | 20 | <sub>Iran</sub> |
-| 743 | [Sina Moraddar](https://github.com/sinamoraddar) <sub>&#64;sinamoraddar</sub> | **125** | 20 | <sub>Tehran,Iran</sub> |
-| 744 | [Hamed Torabi](https://github.com/HamedTorabi39) <sub>&#64;HamedTorabi39</sub> | **125** | 13 | <sub>Tehran</sub> |
-| 745 | [Amir Salmasi](https://github.com/AmirSalmasi) <sub>&#64;AmirSalmasi</sub> | **125** | 12 | <sub>iran&#95;mashhad</sub> |
-| 746 | [Kimia Khoshnood](https://github.com/KimiyaKhoshnood) <sub>&#64;KimiyaKhoshnood</sub> | **125** | 12 | <sub>Tehran, Iran</sub> |
-| 747 | [Hosein Jamil](https://github.com/hoseinjamil) <sub>&#64;hoseinjamil</sub> | **125** | 10 | <sub>tehran</sub> |
-| 748 | [Javad](https://github.com/javadfoundry) <sub>&#64;javadfoundry</sub> | **125** | 6 | <sub>Tehran</sub> |
-| 749 | [Peyman Majidi Moein](https://github.com/peymanmajidi) <sub>&#64;peymanmajidi</sub> | **124** | 66 | <sub>Iran</sub> |
-| 750 | [Mohammed Hossein Mazandaranian](https://github.com/modos) <sub>&#64;modos</sub> | **124** | 60 | <sub>Iran, Tehran</sub> |
+| 725 | [sina E.sezza](https://github.com/sinasezza) <sub>&#64;sinasezza</sub> | **128** | 30 | <sub>iran,hamedan &#124; iran,tehran</sub> |
+| 726 | [AmirReza Farokhy](https://github.com/AmirRezaFarokhy) <sub>&#64;AmirRezaFarokhy</sub> | **128** | 29 | <sub>Iran</sub> |
+| 727 | [sarvin nami](https://github.com/srvn-nm) <sub>&#64;srvn-nm</sub> | **127** | 84 | <sub>Tehran&#95;Iran</sub> |
+| 728 | [Ehsan](https://github.com/ehsan-mohammadi) <sub>&#64;ehsan-mohammadi</sub> | **127** | 22 | <sub>Iran</sub> |
+| 729 | [Mahsa](https://github.com/mahsa-tajari) <sub>&#64;mahsa-tajari</sub> | **127** | 5 | <sub>Tehran,Iran</sub> |
+| 730 | [Mahmoud Hosseini](https://github.com/hosseinimh) <sub>&#64;hosseinimh</sub> | **126** | 52 | <sub>Iran</sub> |
+| 731 | [ElyarDev](https://github.com/ElyarDev) <sub>&#64;ElyarDev</sub> | **126** | 38 | <sub>Tabriz</sub> |
+| 732 | [Sara](https://github.com/sa9978) <sub>&#64;sa9978</sub> | **126** | 12 | <sub>Tehran, Iran</sub> |
+| 733 | [Touba Derakhshandeh](https://github.com/ToubaDerakhshande) <sub>&#64;ToubaDerakhshande</sub> | **126** | 7 | <sub>Shiraz</sub> |
+| 734 | [AriaieBOY](https://github.com/ariaieboy) <sub>&#64;ariaieboy</sub> | **125** | 49 | <sub>Mashhad, Iran</sub> |
+| 735 | [hirad sajde](https://github.com/hiradsajde) <sub>&#64;hiradsajde</sub> | **125** | 38 | <sub>Tehran</sub> |
+| 736 | [Mahoor Shams](https://github.com/mahursh) <sub>&#64;mahursh</sub> | **125** | 35 | <sub>Iran - Tehran</sub> |
+| 737 | [AmirHossein Heidari](https://github.com/MaxEdison) <sub>&#64;MaxEdison</sub> | **125** | 34 | <sub>Iran</sub> |
+| 738 | [Mohammad hassan vefgh](https://github.com/vefghmhassan) <sub>&#64;vefghmhassan</sub> | **125** | 31 | <sub>Tehran</sub> |
+| 739 | [Mohammad Baghani](https://github.com/mohammadbaghani) <sub>&#64;mohammadbaghani</sub> | **125** | 22 | <sub>Iran-Tehran</sub> |
+| 740 | [Alaleh](https://github.com/Alaleh-Mohseni) <sub>&#64;Alaleh-Mohseni</sub> | **125** | 20 | <sub>Iran</sub> |
+| 741 | [Hamed Torabi](https://github.com/HamedTorabi39) <sub>&#64;HamedTorabi39</sub> | **125** | 13 | <sub>Tehran</sub> |
+| 742 | [Amir Salmasi](https://github.com/AmirSalmasi) <sub>&#64;AmirSalmasi</sub> | **125** | 12 | <sub>iran&#95;mashhad</sub> |
+| 743 | [Hosein Jamil](https://github.com/hoseinjamil) <sub>&#64;hoseinjamil</sub> | **125** | 10 | <sub>tehran</sub> |
+| 744 | [Ghazale Nazemi](https://github.com/its-Ghzale) <sub>&#64;its-Ghzale</sub> | **125** | 6 | <sub>Tehran, Iran</sub> |
+| 745 | [Javad](https://github.com/javadfoundry) <sub>&#64;javadfoundry</sub> | **125** | 6 | <sub>Tehran</sub> |
+| 746 | [Peyman Majidi Moein](https://github.com/peymanmajidi) <sub>&#64;peymanmajidi</sub> | **124** | 66 | <sub>Iran</sub> |
+| 747 | [Farhad Aman](https://github.com/farhad-aman) <sub>&#64;farhad-aman</sub> | **124** | 50 | <sub>Tehran, Iran</sub> |
+| 748 | [Hamid Shahsavani](https://github.com/hamid-shahsavani) <sub>&#64;hamid-shahsavani</sub> | **124** | 42 | <sub>iran</sub> |
+| 749 | [Seyed Mahdi Jalali](https://github.com/seyedmahdii) <sub>&#64;seyedmahdii</sub> | **124** | 42 | <sub>Rasht, Iran</sub> |
+| 750 | [Hossein Salehi](https://github.com/H-0-O) <sub>&#64;H-0-O</sub> | **124** | 38 | <sub>Iran</sub> |
 
 </details>
 
@@ -1406,19 +1406,19 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Farhad Aman](https://github.com/farhad-aman) <sub>&#64;farhad-aman</sub> | **124** | 50 | <sub>Tehran, Iran</sub> |
-| 752 | [Hamid Shahsavani](https://github.com/hamid-shahsavani) <sub>&#64;hamid-shahsavani</sub> | **124** | 42 | <sub>iran</sub> |
-| 753 | [Seyed Mahdi Jalali](https://github.com/seyedmahdii) <sub>&#64;seyedmahdii</sub> | **124** | 42 | <sub>Rasht, Iran</sub> |
-| 754 | [Ahmadreza](https://github.com/Ahmadrezadl) <sub>&#64;Ahmadrezadl</sub> | **124** | 35 | <sub>Tehran, iran</sub> |
-| 755 | [Hossein](https://github.com/hossein-rahmati) <sub>&#64;hossein-rahmati</sub> | **124** | 34 | <sub>Iran, Qazvin</sub> |
-| 756 | [Abolfazl Haghparasti](https://github.com/AHGh1386) <sub>&#64;AHGh1386</sub> | **124** | 30 | <sub>Guilan , Iran</sub> |
-| 757 | [Mohammadali Alipanah](https://github.com/always-maap) <sub>&#64;always-maap</sub> | **124** | 29 | <sub>Tehran, Iran</sub> |
-| 758 | [Shayan Ghani](https://github.com/Shayan-Ghani) <sub>&#64;Shayan-Ghani</sub> | **124** | 29 | <sub>Iran, Tehran</sub> |
-| 759 | [Amir Ghasemian](https://github.com/amirQuf) <sub>&#64;amirQuf</sub> | **124** | 22 | <sub>Tehran, Iran</sub> |
-| 760 | [Mohammad Baghani](https://github.com/mohammadbaghani) <sub>&#64;mohammadbaghani</sub> | **124** | 22 | <sub>Iran-Tehran</sub> |
-| 761 | [Taha Bakhtari](https://github.com/TahaBakhtari) <sub>&#64;TahaBakhtari</sub> | **124** | 21 | <sub>Tehran</sub> |
-| 762 | [Morteza Shahrabi Farahani](https://github.com/morteza-shahrabi-farahani) <sub>&#64;morteza-shahrabi-farahani</sub> | **124** | 18 | <sub>Tehran, Iran</sub> |
-| 763 | [Ali kazemzadeh](https://github.com/alikazemzadeh76) <sub>&#64;alikazemzadeh76</sub> | **124** | 11 | <sub>Iran-Esfahan</sub> |
+| 751 | [Ahmadreza](https://github.com/Ahmadrezadl) <sub>&#64;Ahmadrezadl</sub> | **124** | 35 | <sub>Tehran, iran</sub> |
+| 752 | [Hossein](https://github.com/hossein-rahmati) <sub>&#64;hossein-rahmati</sub> | **124** | 34 | <sub>Iran, Qazvin</sub> |
+| 753 | [Abolfazl Haghparasti](https://github.com/AHGh1386) <sub>&#64;AHGh1386</sub> | **124** | 30 | <sub>Guilan , Iran</sub> |
+| 754 | [47](https://github.com/CAgent47) <sub>&#64;CAgent47</sub> | **124** | 30 | <sub>Iran, Karaj</sub> |
+| 755 | [Mohammadali Alipanah](https://github.com/always-maap) <sub>&#64;always-maap</sub> | **124** | 29 | <sub>Tehran, Iran</sub> |
+| 756 | [Shayan Ghani](https://github.com/Shayan-Ghani) <sub>&#64;Shayan-Ghani</sub> | **124** | 29 | <sub>Iran, Tehran</sub> |
+| 757 | [Amir Ghasemian](https://github.com/amirQuf) <sub>&#64;amirQuf</sub> | **124** | 22 | <sub>Tehran, Iran</sub> |
+| 758 | [Taha Bakhtari](https://github.com/TahaBakhtari) <sub>&#64;TahaBakhtari</sub> | **124** | 21 | <sub>Tehran</sub> |
+| 759 | [Sina Moraddar](https://github.com/sinamoraddar) <sub>&#64;sinamoraddar</sub> | **124** | 20 | <sub>Tehran,Iran</sub> |
+| 760 | [Morteza Shahrabi Farahani](https://github.com/morteza-shahrabi-farahani) <sub>&#64;morteza-shahrabi-farahani</sub> | **124** | 18 | <sub>Tehran, Iran</sub> |
+| 761 | [Kimia Khoshnood](https://github.com/KimiyaKhoshnood) <sub>&#64;KimiyaKhoshnood</sub> | **124** | 12 | <sub>Tehran, Iran</sub> |
+| 762 | [Ali kazemzadeh](https://github.com/alikazemzadeh76) <sub>&#64;alikazemzadeh76</sub> | **124** | 11 | <sub>Iran-Esfahan</sub> |
+| 763 | [Mohammed Hossein Mazandaranian](https://github.com/modos) <sub>&#64;modos</sub> | **123** | 60 | <sub>Iran, Tehran</sub> |
 | 764 | [Ali Sedaghi](https://github.com/ali-sedaghi) <sub>&#64;ali-sedaghi</sub> | **123** | 48 | <sub>Tehran, Iran</sub> |
 | 765 | [Samira Rostamizadeh](https://github.com/smircodes) <sub>&#64;smircodes</sub> | **123** | 35 | <sub>IRAN,Tehran</sub> |
 | 766 | [Ali Bagheri](https://github.com/AliBagheri2079) <sub>&#64;AliBagheri2079</sub> | **123** | 28 | <sub>Tehran</sub> |

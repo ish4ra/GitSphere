@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 911</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 920</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -828,7 +828,7 @@
 | 194 | [Bar Hofesh](https://github.com/bararchy) <sub>&#64;bararchy</sub> | **125** | 85 | <sub>Israel</sub> |
 | 195 | [Omer BenAmram](https://github.com/omerbenamram) <sub>&#64;omerbenamram</sub> | **125** | 85 | <sub>Israel</sub> |
 | 196 | [Avraham Raviv](https://github.com/AvrahamRaviv) <sub>&#64;AvrahamRaviv</sub> | **125** | 24 | <sub>Israel</sub> |
-| 197 | [Tamir Dresher](https://github.com/tamirdresher) <sub>&#64;tamirdresher</sub> | **124** | 184 | <sub>Israel</sub> |
+| 197 | [Tamir Dresher](https://github.com/tamirdresher) <sub>&#64;tamirdresher</sub> | **124** | 185 | <sub>Israel</sub> |
 | 198 | [Paul](https://github.com/tsarpaul) <sub>&#64;tsarpaul</sub> | **124** | 66 | <sub>Israel</sub> |
 | 199 | [Ran Tavory](https://github.com/rantav) <sub>&#64;rantav</sub> | **124** | 35 | <sub>Israel</sub> |
 | 200 | [RacheliWinter](https://github.com/rachelyWinter) <sub>&#64;rachelyWinter</sub> | **124** | 12 | <sub>israel</sub> |
@@ -855,10 +855,10 @@
 | 221 | [Korznikov Alexander](https://github.com/nopernik) <sub>&#64;nopernik</sub> | **117** | 37 | <sub>Israel</sub> |
 | 222 | [Morven](https://github.com/nullure) <sub>&#64;nullure</sub> | **117** | 20 | <sub>Israel</sub> |
 | 223 | [Eyal Lotem](https://github.com/Peaker) <sub>&#64;Peaker</sub> | **116** | 129 | <sub>Israel</sub> |
-| 224 | [Garry Lachman](https://github.com/garrylachman) <sub>&#64;garrylachman</sub> | **115** | 143 | <sub>Tel Aviv, Israel</sub> |
-| 225 | [Naor Peled](https://github.com/naorpeled) <sub>&#64;naorpeled</sub> | **115** | 100 | <sub>Israel</sub> |
-| 226 | [Yoav Sternberg](https://github.com/yoavst) <sub>&#64;yoavst</sub> | **115** | 28 | <sub>Israel</sub> |
-| 227 | [Naim A.](https://github.com/naim94a) <sub>&#64;naim94a</sub> | **115** | 16 | <sub>Israel</sub> |
+| 224 | [Naim A.](https://github.com/naim94a) <sub>&#64;naim94a</sub> | **116** | 16 | <sub>Israel</sub> |
+| 225 | [Garry Lachman](https://github.com/garrylachman) <sub>&#64;garrylachman</sub> | **115** | 143 | <sub>Tel Aviv, Israel</sub> |
+| 226 | [Naor Peled](https://github.com/naorpeled) <sub>&#64;naorpeled</sub> | **115** | 100 | <sub>Israel</sub> |
+| 227 | [Yoav Sternberg](https://github.com/yoavst) <sub>&#64;yoavst</sub> | **115** | 28 | <sub>Israel</sub> |
 | 228 | [Antonio Zaitoun](https://github.com/Minitour) <sub>&#64;Minitour</sub> | **114** | 96 | <sub>Israel</sub> |
 | 229 | [Omer Cohen](https://github.com/omercnet) <sub>&#64;omercnet</sub> | **112** | 169 | <sub>Israel</sub> |
 | 230 | [Arianna Method](https://github.com/ariannamethod) <sub>&#64;ariannamethod</sub> | **112** | 154 | <sub>Israel</sub> |

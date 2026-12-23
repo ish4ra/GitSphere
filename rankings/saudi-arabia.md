@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 763</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/SEAbdulbasit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEAbdulbasit/MusicApp-KMP"><b>SEAbdulbasit/MusicApp-KMP</b></a><br><sub>This is a music player app built using Compose Multiplatform UI and KMP that works on Android, iOS, Desktop, and Web pl…</sub></td>
-<td align="right"><b>1,214</b></td>
+<td align="right"><b>1,215</b></td>
 <td align="right">140</td>
 <td>Kotlin</td>
 </tr>

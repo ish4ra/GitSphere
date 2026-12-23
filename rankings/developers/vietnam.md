@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoangsvit"><b>David Nguyen</b></a><br><sub>&#64;hoangsvit</sub></td>
+<td align="right"><b>428</b></td>
+<td align="right">203</td>
+<td><sub>Ho Chi Minh, Vietnam</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/shelld3v"><img src="https://avatars.githubusercontent.com/u/59408894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shelld3v"><b>Pham Sy Minh</b></a><br><sub>&#64;shelld3v</sub></td>
 <td align="right"><b>428</b></td>
 <td align="right">64</td>
 <td><sub>Hanoi, Vietnam</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoangsvit"><b>David Nguyen</b></a><br><sub>&#64;hoangsvit</sub></td>
-<td align="right"><b>426</b></td>
-<td align="right">203</td>
-<td><sub>Ho Chi Minh, Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -741,8 +741,8 @@
 | 107 | [Vic P.](https://github.com/vic4key) <sub>&#64;vic4key</sub> | **338** | 701 | <sub>Việt Nam</sub> |
 | 108 | [Nguyễn Anh Nhân](https://github.com/monokaijs) <sub>&#64;monokaijs</sub> | **338** | 237 | <sub>Hanoi, Vietnam</sub> |
 | 109 | [Hong Phuc Nguyen](https://github.com/xnohat) <sub>&#64;xnohat</sub> | **335** | 165 | <sub>Vietnam</sub> |
-| 110 | [Andrey Ruvi (Duong Lam)](https://github.com/andreyruvi) <sub>&#64;andreyruvi</sub> | **333** | 209 | <sub>Hanoi, Vietnam</sub> |
-| 111 | [Ngô Quốc Đạt](https://github.com/datlechin) <sub>&#64;datlechin</sub> | **332** | 81 | <sub>Ho Chi Minh, Vietnam</sub> |
+| 110 | [Ngô Quốc Đạt](https://github.com/datlechin) <sub>&#64;datlechin</sub> | **334** | 81 | <sub>Ho Chi Minh, Vietnam</sub> |
+| 111 | [Andrey Ruvi (Duong Lam)](https://github.com/andreyruvi) <sub>&#64;andreyruvi</sub> | **333** | 209 | <sub>Hanoi, Vietnam</sub> |
 | 112 | [Tùng Nguyễn](https://github.com/tung1883) <sub>&#64;tung1883</sub> | **331** | 38 | <sub>Hanoi, Vietnam</sub> |
 | 113 | [Trần Ngọc Tiến](https://github.com/ngoctienTNT) <sub>&#64;ngoctienTNT</sub> | **330** | 58 | <sub>Hồ Chí Minh</sub> |
 | 114 | [Chung Nguyen Thanh](https://github.com/ChunhThanhDe) <sub>&#64;ChunhThanhDe</sub> | **326** | 111 | <sub>Vietnam</sub> |
@@ -1006,16 +1006,16 @@
 | 364 | [Tom Huynh](https://github.com/TomHuynhSG) <sub>&#64;TomHuynhSG</sub> | **127** | 129 | <sub>Saigon, Vietnam.</sub> |
 | 365 | [Đoàn Nhật Tiến](https://github.com/tien0246) <sub>&#64;tien0246</sub> | **127** | 40 | <sub>Vietnam</sub> |
 | 366 | [Hiển Đào Vinh](https://github.com/hiendv) <sub>&#64;hiendv</sub> | **127** | 26 | <sub>Vietnam</sub> |
-| 367 | [Son Tran](https://github.com/tranthaison1231) <sub>&#64;tranthaison1231</sub> | **126** | 159 | <sub>Viet Nam</sub> |
-| 368 | [Vinh](https://github.com/vinhweb) <sub>&#64;vinhweb</sub> | **126** | 90 | <sub>Ha Noi, Viet Nam</sub> |
-| 369 | [Quan Dang](https://github.com/quan-dang) <sub>&#64;quan-dang</sub> | **126** | 58 | <sub>Vietnam</sub> |
+| 367 | [Vinh](https://github.com/vinhweb) <sub>&#64;vinhweb</sub> | **126** | 90 | <sub>Ha Noi, Viet Nam</sub> |
+| 368 | [Quan Dang](https://github.com/quan-dang) <sub>&#64;quan-dang</sub> | **126** | 58 | <sub>Vietnam</sub> |
+| 369 | [Son Tran](https://github.com/tranthaison1231) <sub>&#64;tranthaison1231</sub> | **125** | 159 | <sub>Viet Nam</sub> |
 | 370 | [Truong Nguyen](https://github.com/truongnh1992) <sub>&#64;truongnh1992</sub> | **125** | 69 | <sub>Hanoi, Vietnam</sub> |
 | 371 | [Cuong Quach Chi](https://github.com/cuongquach) <sub>&#64;cuongquach</sub> | **125** | 25 | <sub>Ho Chi Minh City</sub> |
-| 372 | [messifan](https://github.com/naruto9554) <sub>&#64;naruto9554</sub> | **125** | 20 | <sub>Vietnam</sub> |
-| 373 | [Jin](https://github.com/minhhungit) <sub>&#64;minhhungit</sub> | **124** | 469 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 374 | [Ho Duc Vu](https://github.com/HODUCVU) <sub>&#64;HODUCVU</sub> | **124** | 57 | <sub>Danang, Vietnam</sub> |
-| 375 | [windwp](https://github.com/windwp) <sub>&#64;windwp</sub> | **124** | 44 | <sub>VietNam</sub> |
-| 376 | [Grosse](https://github.com/RFS-ADRENO) <sub>&#64;RFS-ADRENO</sub> | **124** | 35 | <sub>Vietnam</sub> |
+| 372 | [Jin](https://github.com/minhhungit) <sub>&#64;minhhungit</sub> | **124** | 469 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 373 | [Ho Duc Vu](https://github.com/HODUCVU) <sub>&#64;HODUCVU</sub> | **124** | 57 | <sub>Danang, Vietnam</sub> |
+| 374 | [windwp](https://github.com/windwp) <sub>&#64;windwp</sub> | **124** | 44 | <sub>VietNam</sub> |
+| 375 | [Grosse](https://github.com/RFS-ADRENO) <sub>&#64;RFS-ADRENO</sub> | **124** | 35 | <sub>Vietnam</sub> |
+| 376 | [messifan](https://github.com/naruto9554) <sub>&#64;naruto9554</sub> | **124** | 20 | <sub>Vietnam</sub> |
 | 377 | [Kyaw Zay Ya Lin Tun](https://github.com/KyawTheMonkey) <sub>&#64;KyawTheMonkey</sub> | **123** | 99 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 378 | [PhuocLe](https://github.com/phuocle) <sub>&#64;phuocle</sub> | **123** | 82 | <sub>Hồ Chí Minh</sub> |
 | 379 | [Harry Ha](https://github.com/hieuha) <sub>&#64;hieuha</sub> | **123** | 58 | <sub>Hanoi, Vietnam</sub> |

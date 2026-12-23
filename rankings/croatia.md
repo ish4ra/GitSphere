@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 802</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -312,14 +312,14 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_medical_pager_chat"><b>adrianhajdin/project&#95;medical&#95;pager&#95;chat</b></a><br><sub>Medical Pager Chat App powered by GetStream</sub></td>
-<td align="right"><b>1,508</b></td>
+<td align="right"><b>1,507</b></td>
 <td align="right">464</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/tomislav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomislav/osx-terminal.app-colors-solarized"><b>tomislav/osx-terminal.app-colors-solarized</b></a><br><sub>Solarized color theme for OS X 10.7+ Terminal.app</sub></td>
-<td align="right"><b>1,502</b></td>
+<td align="right"><b>1,503</b></td>
 <td align="right">270</td>
 <td>—</td>
 </tr>
@@ -340,8 +340,8 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_youtube_clone"><b>adrianhajdin/project&#95;youtube&#95;clone</b></a><br><sub>Build and Deploy a Modern YouTube Clone Application in React JS with Material UI 5</sub></td>
-<td align="right"><b>1,466</b></td>
-<td align="right">1,666</td>
+<td align="right"><b>1,465</b></td>
+<td align="right">1,665</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_openai_codex"><b>adrianhajdin/project&#95;openai&#95;codex</b></a><br><sub>Build and Deploy Your Own ChatGPT AI Application That Will Help You Code</sub></td>
 <td align="right"><b>1,416</b></td>
-<td align="right">719</td>
+<td align="right">718</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/ai_saas_app"><b>adrianhajdin/ai&#95;saas&#95;app</b></a><br><sub>Build a REAL Software-as-a-Service app with AI features and payments &amp; credits system that you might even turn into a s…</sub></td>
-<td align="right"><b>1,369</b></td>
+<td align="right"><b>1,370</b></td>
 <td align="right">421</td>
 <td>TypeScript</td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/project_cryptoverse"><b>adrianhajdin/project&#95;cryptoverse</b></a><br><sub>Cryptocurrency App powered by RapidAPI</sub></td>
-<td align="right"><b>1,359</b></td>
+<td align="right"><b>1,360</b></td>
 <td align="right">414</td>
 <td>JavaScript</td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/adrianhajdin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adrianhajdin/projects_realestate"><b>adrianhajdin/projects&#95;realestate</b></a><br><sub>Build and Deploy a Real Estate React &amp; Next.js Application</sub></td>
-<td align="right"><b>1,327</b></td>
+<td align="right"><b>1,328</b></td>
 <td align="right">476</td>
 <td>JavaScript</td>
 </tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/jurkovic-nikola.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jurkovic-nikola/OpenLinkHub"><b>jurkovic-nikola/OpenLinkHub</b></a><br><sub>Open source interface for iCUE LINK Hub and other Corsair AIOs, Hubs for Linux. Manage RGB lighting, fan speeds, system…</sub></td>
 <td align="right"><b>1,303</b></td>
-<td align="right">147</td>
+<td align="right">148</td>
 <td>Go</td>
 </tr>
 <tr>

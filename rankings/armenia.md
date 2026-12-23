@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/armenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 836</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><img src="https://github.com/khanamiryan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khanamiryan/php-qrcode-detector-decoder"><b>khanamiryan/php-qrcode-detector-decoder</b></a><br><sub>This is a PHP library to detect and decode QR-codes. This is first and only QR code reader that works without extension…</sub></td>
 <td align="right"><b>1,414</b></td>
-<td align="right">321</td>
+<td align="right">322</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/hyperionaidev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hyperionaidev/smolmaxxing"><b>hyperionaidev/smolmaxxing</b></a><br><sub>custom llama.cpp for maxxing the ability to run different LLMs on the smallest devices possible</sub></td>
-<td align="right"><b>1,272</b></td>
-<td align="right">91</td>
+<td align="right"><b>1,281</b></td>
+<td align="right">92</td>
 <td>C</td>
 </tr>
 <tr>

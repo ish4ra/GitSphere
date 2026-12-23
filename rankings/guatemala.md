@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 760</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 766</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/josejuanqm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejuanqm/docky"><b>josejuanqm/docky</b></a><br><sub>Docky is a Dock replacement for macOS that elegantly replaces the system one. It brings the Dock back into reach: quiet…</sub></td>
-<td align="right"><b>1,465</b></td>
+<td align="right"><b>1,466</b></td>
 <td align="right">91</td>
 <td>Swift</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 951</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 960</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/stegripe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stegripe/rawon"><b>stegripe/rawon</b></a><br><sub>A simple powerful Discord music (multi-)bot built to fulfill your production desires. Easy to use, with no coding requi…</sub></td>
-<td align="right"><b>1,535</b></td>
+<td align="right"><b>1,534</b></td>
 <td align="right">1,617</td>
 <td>TypeScript</td>
 </tr>
@@ -438,14 +438,14 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/wustho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wustho/epr"><b>wustho/epr</b></a><br><sub>CLI Epub Reader</sub></td>
-<td align="right"><b>1,423</b></td>
+<td align="right"><b>1,422</b></td>
 <td align="right">61</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/cahyadsn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cahyadsn/wilayah"><b>cahyadsn/wilayah</b></a><br><sub>Kode dan Data Wilayah Administrasi &amp; Pulau Indonesia sesuai Kepmendagri No 300.2.2-2430 Tahun 2025 dengan PHP+MySQL+AJa…</sub></td>
-<td align="right"><b>1,371</b></td>
+<td align="right"><b>1,372</b></td>
 <td align="right">433</td>
 <td>SQL</td>
 </tr>
@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><img src="https://github.com/danpros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danpros/htmly"><b>danpros/htmly</b></a><br><sub>Simple and fast databaseless PHP blogging platform, and Flat-File CMS</sub></td>
 <td align="right"><b>1,370</b></td>
-<td align="right">307</td>
+<td align="right">308</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/ardha27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardha27/AI-Song-Cover-RVC"><b>ardha27/AI-Song-Cover-RVC</b></a><br><sub>All-in-one RVC song cover toolkit for Google Colab: pull audio from YouTube, separate vocals, train a model, and run in…</sub></td>
-<td align="right"><b>1,256</b></td>
+<td align="right"><b>1,257</b></td>
 <td align="right">164</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/OpenSID.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OpenSID/OpenSID"><b>OpenSID/OpenSID</b></a><br><sub>Sistem Informasi Desa (SID) yang sengaja dibuat terbuka agar dapat dikembangkan secara bersama-sama oleh komunitas pedu…</sub></td>
-<td align="right"><b>1,243</b></td>
+<td align="right"><b>1,244</b></td>
 <td align="right">1,200</td>
 <td>PHP</td>
 </tr>
@@ -570,17 +570,17 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><img src="https://github.com/Mafifrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mafifrizi/ARES"><b>Mafifrizi/ARES</b></a><br><sub>ARES - authorized red-team engagement automation with dashboard, campaign scope, module orchestration, OPSEC controls,…</sub></td>
-<td align="right"><b>1,193</b></td>
-<td align="right">272</td>
-<td>Python</td>
+<td><img src="https://github.com/raymondchins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raymondchins/Bridgeplay"><b>raymondchins/Bridgeplay</b></a><br><sub>Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers&#39; Wine and Apple&#39;s Game Porting Toolkit</sub></td>
+<td align="right"><b>1,199</b></td>
+<td align="right">172</td>
+<td>Scala</td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/raymondchins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/raymondchins/Bridgeplay"><b>raymondchins/Bridgeplay</b></a><br><sub>Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers&#39; Wine and Apple&#39;s Game Porting Toolkit</sub></td>
-<td align="right"><b>1,190</b></td>
-<td align="right">171</td>
-<td>Scala</td>
+<td><img src="https://github.com/Mafifrizi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mafifrizi/ARES"><b>Mafifrizi/ARES</b></a><br><sub>ARES - authorized red-team engagement automation with dashboard, campaign scope, module orchestration, OPSEC controls,…</sub></td>
+<td align="right"><b>1,194</b></td>
+<td align="right">273</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">81</td>
@@ -751,7 +751,7 @@
 | SQL | 1 | ▌ | 1.4k | #61 <a href="https://github.com/cahyadsn/wilayah">cahyadsn/wilayah</a> |
 | C# | 1 | ▌ | 1.3k | #67 <a href="https://github.com/go2ismail/Asp.Net-Core-Inventory-Order-Management-System">go2ismail/Asp.Net-Core-Inventory-Order-…</a> |
 | Jupyter Notebook | 1 | ▌ | 1.3k | #73 <a href="https://github.com/ardha27/AI-Song-Cover-RVC">ardha27/AI-Song-Cover-RVC</a> |
-| Scala | 1 | ▌ | 1.2k | #80 <a href="https://github.com/raymondchins/Bridgeplay">raymondchins/Bridgeplay</a> |
+| Scala | 1 | ▌ | 1.2k | #79 <a href="https://github.com/raymondchins/Bridgeplay">raymondchins/Bridgeplay</a> |
 | SCSS | 1 | ▌ | 1.1k | #91 <a href="https://github.com/piharpi/jekyll-klise">piharpi/jekyll-klise</a> |
 | Dart | 1 | ▌ | 960 | #96 <a href="https://github.com/sunarya-thito/shadcn_flutter">sunarya-thito/shadcn&#95;flutter</a> |
 

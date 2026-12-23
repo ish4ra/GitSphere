@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 892</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bulgaria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 897</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/OLIMEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OLIMEX/OLINUXINO"><b>OLIMEX/OLINUXINO</b></a><br><sub>OLINUXINO is Open Source / Open Hardware, low cost from EUR 24 Linux Industrial grade Single Board Computer capable to…</sub></td>
 <td align="right"><b>1,510</b></td>
-<td align="right">766</td>
+<td align="right">765</td>
 <td>C</td>
 </tr>
 <tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/metacraft-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metacraft-labs/codetracer"><b>metacraft-labs/codetracer</b></a><br><sub>CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of programming languages.</sub></td>
-<td align="right"><b>1,314</b></td>
+<td align="right"><b>1,313</b></td>
 <td align="right">28</td>
 <td>Nim</td>
 </tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/DimitarPetrov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimitarPetrov/stegify"><b>DimitarPetrov/stegify</b></a><br><sub>🔍 Go tool for LSB steganography, capable of hiding any file within an image.</sub></td>
-<td align="right"><b>1,271</b></td>
+<td align="right"><b>1,270</b></td>
 <td align="right">120</td>
 <td>Go</td>
 </tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/NepipenkoIgor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NepipenkoIgor/ngx-mask"><b>NepipenkoIgor/ngx-mask</b></a><br><sub>Angular Plugin to make masks on form fields and html elements.</sub></td>
-<td align="right"><b>1,243</b></td>
+<td align="right"><b>1,241</b></td>
 <td align="right">305</td>
 <td>TypeScript</td>
 </tr>

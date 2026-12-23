@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 896</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><img src="https://github.com/hashirshoaeb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashirshoaeb/home"><b>hashirshoaeb/home</b></a><br><sub>The personal website/portfolio template by Hashir Shoaib. Built using React and Bootstrap.</sub></td>
 <td align="right"><b>1,483</b></td>
-<td align="right">1,658</td>
+<td align="right">1,657</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/htmujahid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/htmujahid/shadcn-editor"><b>htmujahid/shadcn-editor</b></a><br><sub>Lexical base rich text editor using shadcn/ui components</sub></td>
-<td align="right"><b>1,398</b></td>
+<td align="right"><b>1,399</b></td>
 <td align="right">96</td>
 <td>TypeScript</td>
 </tr>
@@ -460,14 +460,14 @@
 <td align="right">63</td>
 <td><img src="https://github.com/ossamamehmood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ossamamehmood/Hacktoberfest"><b>ossamamehmood/Hacktoberfest</b></a><br><sub>Hacktoberfest OPEN FIRST Pull Request 🎉</sub></td>
 <td align="right"><b>1,342</b></td>
-<td align="right">4,937</td>
+<td align="right">4,936</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/meerilahi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meerilahi/Books-Collection"><b>meerilahi/Books-Collection</b></a><br><sub>This repository contains a collection of books I have downloaded related to &#42;&#42;Mathematics&#42;&#42;, &#42;&#42;Artificial Intelligence…</sub></td>
-<td align="right"><b>1,235</b></td>
-<td align="right">406</td>
+<td align="right"><b>1,253</b></td>
+<td align="right">409</td>
 <td>—</td>
 </tr>
 <tr>

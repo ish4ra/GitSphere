@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/marcosnils.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marcosnils/bin"><b>marcosnils/bin</b></a><br><sub>Effortless binary manager</sub></td>
-<td align="right"><b>1,340</b></td>
+<td align="right"><b>1,342</b></td>
 <td align="right">80</td>
 <td>Go</td>
 </tr>
@@ -354,22 +354,22 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/codedgar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedgar/Puppertino"><b>codedgar/Puppertino</b></a><br><sub>A CSS framework based on Human Guidelines from apple</sub></td>
-<td align="right"><b>1,225</b></td>
+<td align="right"><b>1,226</b></td>
 <td align="right">48</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/koalazak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/koalazak/dorita980"><b>koalazak/dorita980</b></a><br><sub>Unofficial iRobot Roomba and Braava (i7/i7+, 980, 960, 900, e5, 690, 675, m6, etc) node.js library (SDK) to control you…</sub></td>
-<td align="right"><b>1,219</b></td>
+<td align="right"><b>1,220</b></td>
 <td align="right">180</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/mlomb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mlomb/chat-analytics"><b>mlomb/chat-analytics</b></a><br><sub>Generate interactive, beautiful and insightful chat analysis reports</sub></td>
-<td align="right"><b>1,206</b></td>
-<td align="right">82</td>
+<td align="right"><b>1,207</b></td>
+<td align="right">83</td>
 <td>TypeScript</td>
 </tr>
 <tr>

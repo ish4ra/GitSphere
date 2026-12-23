@@ -5,7 +5,7 @@
 "country": {"code":"MZ","name":"Mozambique","slug":"mozambique"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1883,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":40,"terms":92,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1883,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":43,"terms":92,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjIyNzgwNjgz","login":"DandelionSprout","name":"Imre Eilertsen","url":"https://github.com/DandelionSprout","avatarUrl":"https://avatars.githubusercontent.com/u/22780683?s=80&v=4","followers":458,"publicRepos":224,"location":"A chair.","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDQ6VXNlcjQwMjI0NzYy","login":"JoneBulande","name":"Jone","url":"https://github.com/JoneBulande","avatarUrl":"https://avatars.githubusercontent.com/u/40224762?s=80&v=4","followers":449,"publicRepos":14,"location":"Maputo, Mozambique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB8D9wA","login":"lucasmonjane","name":"lucasmonjane","url":"https://github.com/lucasmonjane","avatarUrl":"https://avatars.githubusercontent.com/u/130088384?s=80&v=4","followers":2,"publicRepos":2,"location":"mozambique","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjQwNTkzNjkw","login":"MalemaTauas","name":"Edgar Paulo Cadir","url":"https://github.com/MalemaTauas","avatarUrl":"https://avatars.githubusercontent.com/u/40593690?s=80&v=4","followers":2,"publicRepos":2,"location":"Nampula, Mozambique","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "54cc549d014843c0",
-"updatedAt": "2026-12-23T03:06:32.125Z",
+"contentHash": "eb72f9d7c479ab99",
+"updatedAt": "2026-12-23T03:46:29.857Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T03:06:32.125Z"
+"generatedAt": "2026-12-23T03:46:29.857Z"
 }

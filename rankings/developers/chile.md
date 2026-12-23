@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 878</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 884</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -843,7 +843,7 @@
 | 209 | [Hannele Ruiz](https://github.com/justalemon) <sub>&#64;justalemon</sub> | **87** | 97 | <sub>Santiago, Chile</sub> |
 | 210 | [Matías Muñoz Espinoza](https://github.com/MatiasVME) <sub>&#64;MatiasVME</sub> | **87** | 75 | <sub>Chile, Chillan</sub> |
 | 211 | [Luis Alejandro Salcedo](https://github.com/LuisAlejandroSalcedo) <sub>&#64;LuisAlejandroSalcedo</sub> | **87** | 68 | <sub>Chile</sub> |
-| 212 | [3ky](https://github.com/dcollaoa) <sub>&#64;dcollaoa</sub> | **87** | 52 | <sub>Chile</sub> |
+| 212 | [3ky](https://github.com/dcollaoa) <sub>&#64;dcollaoa</sub> | **87** | 54 | <sub>Chile</sub> |
 | 213 | [Ignacio Andrés Molina](https://github.com/Strocs) <sub>&#64;Strocs</sub> | **87** | 37 | <sub>Chile</sub> |
 | 214 | [Eric K.](https://github.com/Nyveon) <sub>&#64;Nyveon</sub> | **87** | 36 | <sub>Santiago, Chile</sub> |
 | 215 | [Leonardo Gatica](https://github.com/lgaticaq) <sub>&#64;lgaticaq</sub> | **86** | 96 | <sub>Chiguayante, Chile</sub> |

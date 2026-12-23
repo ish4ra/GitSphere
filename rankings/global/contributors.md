@@ -118,7 +118,7 @@ Public contributions over a rolling 12-month window, across every country GitSph
 | 97 | <img src="https://avatars.githubusercontent.com/u/13111745?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/loonghao"><b>Hal</b></a> <sub>&#64;loonghao</sub> | <b>35,265</b> | 9,523 | 76 | 🇨🇳 <a href="../contributors/china.md">China</a> |
 | 98 | <img src="https://avatars.githubusercontent.com/u/411493?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jeffersongoncalves"><b>Jefferson Gonçalves</b></a> <sub>&#64;jeffersongoncalves</sub> | <b>35,257</b> | 7,844 | 21 | 🇧🇷 <a href="../contributors/brazil.md">Brazil</a> |
 | 99 | <img src="https://avatars.githubusercontent.com/u/1394998?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/sebastienrousseau"><b>Sebastien Rousseau</b></a> <sub>&#64;sebastienrousseau</sub> | <b>35,105</b> | 8,314 | 293 | 🇬🇧 <a href="../contributors/united-kingdom.md">United Kingdom</a> |
-| 100 | <img src="https://avatars.githubusercontent.com/u/1621627?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/brett19"><b>Brett Lawson</b></a> <sub>&#64;brett19</sub> | <b>34,544</b> | 983 | 101 | 🇨🇦 <a href="../contributors/canada.md">Canada</a> |
+| 100 | <img src="https://avatars.githubusercontent.com/u/56961917?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/datlechin"><b>Ngô Quốc Đạt</b></a> <sub>&#64;datlechin</sub> | <b>35,082</b> | 6,823 | 89 | 🇻🇳 <a href="../contributors/vietnam.md">Vietnam</a> |
 
 
 ---

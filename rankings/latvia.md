@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 771</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/martinsbalodis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinsbalodis/web-scraper-chrome-extension"><b>martinsbalodis/web-scraper-chrome-extension</b></a><br><sub>Web data extraction tool implemented as chrome extension</sub></td>
 <td align="right"><b>1,362</b></td>
-<td align="right">434</td>
+<td align="right">433</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/email-templates"><b>ColorlibHQ/email-templates</b></a><br><sub>Free HTML email templates for Mailchimp and other emails services</sub></td>
-<td align="right"><b>1,251</b></td>
+<td align="right"><b>1,252</b></td>
 <td align="right">2,673</td>
 <td>HTML</td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/arthepsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arthepsy/CVE-2021-4034"><b>arthepsy/CVE-2021-4034</b></a><br><sub>PoC for PwnKit: Local Privilege Escalation Vulnerability in polkit’s pkexec (CVE-2021-4034)</sub></td>
-<td align="right"><b>1,180</b></td>
+<td align="right"><b>1,181</b></td>
 <td align="right">312</td>
 <td>C</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 261 stars; 150 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
-- **Location discovery:** term 11 of 136 in round 1.
+- **Location discovery:** term 14 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 886</sub></a> |
+| <a href="../nepal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -767,11 +767,11 @@
 | 133 | [Bibek Oli](https://github.com/bibekoli) <sub>&#64;bibekoli</sub> | **129** | 16 | <sub>Jhapa, Nepal</sub> |
 | 134 | [Shashin](https://github.com/LuluW8071) <sub>&#64;LuluW8071</sub> | **128** | 36 | <sub>Kathmandu, Nepal</sub> |
 | 135 | [Yadab Raj Ojha](https://github.com/yrojha4ever) <sub>&#64;yrojha4ever</sub> | **126** | 100 | <sub>Kathmandu, Nepal</sub> |
-| 136 | [Santosh Bhandari](https://github.com/bsantosh909) <sub>&#64;bsantosh909</sub> | **125** | 96 | <sub>Kathmandu, Nepal</sub> |
-| 137 | [Nilambar Sharma](https://github.com/ernilambar) <sub>&#64;ernilambar</sub> | **124** | 86 | <sub>Kathmandu, Nepal</sub> |
-| 138 | [Aashish KC](https://github.com/kcaashish) <sub>&#64;kcaashish</sub> | **124** | 46 | <sub>Kathmandu, Nepal</sub> |
-| 139 | [Mamata Maharjan](https://github.com/Mavis021) <sub>&#64;Mavis021</sub> | **123** | 22 | <sub>Nepal</sub> |
-| 140 | [Hemraj Adhikari](https://github.com/Hemraj-Adhikari) <sub>&#64;Hemraj-Adhikari</sub> | **123** | 15 | <sub>Kathmandu,Nepal</sub> |
+| 136 | [Hemraj Adhikari](https://github.com/Hemraj-Adhikari) <sub>&#64;Hemraj-Adhikari</sub> | **126** | 15 | <sub>Kathmandu,Nepal</sub> |
+| 137 | [Santosh Bhandari](https://github.com/bsantosh909) <sub>&#64;bsantosh909</sub> | **125** | 96 | <sub>Kathmandu, Nepal</sub> |
+| 138 | [Nilambar Sharma](https://github.com/ernilambar) <sub>&#64;ernilambar</sub> | **124** | 86 | <sub>Kathmandu, Nepal</sub> |
+| 139 | [Aashish KC](https://github.com/kcaashish) <sub>&#64;kcaashish</sub> | **124** | 46 | <sub>Kathmandu, Nepal</sub> |
+| 140 | [Mamata Maharjan](https://github.com/Mavis021) <sub>&#64;Mavis021</sub> | **123** | 22 | <sub>Nepal</sub> |
 | 141 | [Pankaj Koirala](https://github.com/koiralapankaj7) <sub>&#64;koiralapankaj7</sub> | **122** | 113 | <sub>Kathmandu Nepal</sub> |
 | 142 | [ZARA](https://github.com/Nirzarah) <sub>&#64;Nirzarah</sub> | **121** | 9 | <sub>Nepal</sub> |
 | 143 | [yāλu](https://github.com/yalu) <sub>&#64;yalu</sub> | **121** | 8 | <sub>Kathmandu</sub> |
@@ -854,7 +854,7 @@
 | 220 | [AASISH POKHREL](https://github.com/AasishPokhrel) <sub>&#64;AasishPokhrel</sub> | **90** | 26 | <sub>BUTWAL,NEPAL</sub> |
 | 221 | [Sakshyam Baral](https://github.com/SakshL) <sub>&#64;SakshL</sub> | **90** | 19 | <sub>Nepal</sub> |
 | 222 | [Roshan Bajgain](https://github.com/roshan-bajgain) <sub>&#64;roshan-bajgain</sub> | **89** | 76 | <sub>Arjundhara jhapa,Nepal</sub> |
-| 223 | [NISHAN PRADHAN](https://github.com/Nishan-Pradhan06) <sub>&#64;Nishan-Pradhan06</sub> | **89** | 55 | <sub>Morang, Nepal</sub> |
+| 223 | [NISHAN PRADHAN](https://github.com/Nishan-Pradhan06) <sub>&#64;Nishan-Pradhan06</sub> | **89** | 56 | <sub>Morang, Nepal</sub> |
 | 224 | [IshaH](https://github.com/iamisha) <sub>&#64;iamisha</sub> | **89** | 43 | <sub>Kathmandu,Nepal</sub> |
 | 225 | [FirozSama](https://github.com/Firojpaudel) <sub>&#64;Firojpaudel</sub> | **88** | 67 | <sub>Kathmandu, Nepal</sub> |
 | 226 | [Sumina Awa](https://github.com/awasumina) <sub>&#64;awasumina</sub> | **88** | 66 | <sub>Kavre, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,372 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,382 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

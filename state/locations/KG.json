@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-23T03:03:50.083Z",
 "terms": {"count":89,"fingerprint":"89:d0dbd442"},
 "termIndex": 19,
-"specIndex": 0,
-"active": {"term":"Bishkek","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-10T10:43:35Z","2022-02-28T04:05:21Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-10T10:43:34Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-18T21:27:08.657Z","stats":{"splits":29,"leaves":28,"pages":84}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":270,"pages":212,"accounts":6451},
-"updatedAt": "2026-12-18T21:27:08.657Z"
+"stats": {"requests":276,"pages":218,"accounts":6723},
+"updatedAt": "2026-12-23T03:22:27.291Z"
 }

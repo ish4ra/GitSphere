@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 883</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 889</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,14 +144,14 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/bryllim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bryllim/workout-guide"><b>bryllim/workout-guide</b></a><br><sub>302 open exercise illustrations and a framework-neutral npm package by Bryl Lim</sub></td>
-<td align="right"><b>1,467</b></td>
-<td align="right">205</td>
+<td align="right"><b>1,469</b></td>
+<td align="right">206</td>
 <td>Astro</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/mugnavo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mugnavo/cove"><b>mugnavo/cove</b></a><br><sub>The Cove Stack: 🏝️ minimal TanStack Start template with Vite+, Better Auth, Drizzle ORM, shadcn/ui</sub></td>
-<td align="right"><b>1,412</b></td>
+<td align="right"><b>1,411</b></td>
 <td align="right">90</td>
 <td>TypeScript</td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/SeaDve.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SeaDve/Mousai"><b>SeaDve/Mousai</b></a><br><sub>Identify songs in seconds</sub></td>
-<td align="right"><b>1,225</b></td>
+<td align="right"><b>1,226</b></td>
 <td align="right">57</td>
 <td>Rust</td>
 </tr>

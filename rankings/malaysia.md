@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 867</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 872</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/cayden970207.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cayden970207/nb3-pixel-character-craft"><b>cayden970207/nb3-pixel-character-craft</b></a><br><sub>Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-B…</sub></td>
-<td align="right"><b>1,363</b></td>
-<td align="right">150</td>
+<td align="right"><b>1,477</b></td>
+<td align="right">167</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -151,14 +151,14 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/asyraffff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asyraffff/Open-Source-Ruby-and-Rails-Apps"><b>asyraffff/Open-Source-Ruby-and-Rails-Apps</b></a><br><sub>Awesome Ruby and Rails Open Source applications 🌈</sub></td>
-<td align="right"><b>1,259</b></td>
-<td align="right">156</td>
+<td align="right"><b>1,260</b></td>
+<td align="right">157</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/lamarios.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lamarios/clipious"><b>lamarios/clipious</b></a> <sub>archived</sub><br><sub>Invidious client for android</sub></td>
-<td align="right"><b>1,259</b></td>
+<td align="right"><b>1,258</b></td>
 <td align="right">61</td>
 <td>Dart</td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/MoonTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MoonTechLab/Selene-TV"><b>MoonTechLab/Selene-TV</b></a><br><sub>以 MoonTV v100 版本 / Helios 为后端的 Android TV 客户端，针对遥控器设备优化</sub></td>
-<td align="right"><b>1,206</b></td>
+<td align="right"><b>1,205</b></td>
 <td align="right">159</td>
 <td>—</td>
 </tr>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><img src="https://github.com/Zeyad-Azima.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zeyad-Azima/Offensive-Resources"><b>Zeyad-Azima/Offensive-Resources</b></a><br><sub>A Huge Learning Resources with Labs For Offensive Security Players</sub></td>
 <td align="right"><b>1,191</b></td>
-<td align="right">250</td>
+<td align="right">251</td>
 <td>—</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | No language detected | 10 | ████████ | 12k | #8 <a href="https://github.com/fathulfahmy/aio-usb-drive">fathulfahmy/aio-usb-drive</a> |
 | PHP | 9 | ███████▎ | 8.2k | #7 <a href="https://github.com/kitloong/laravel-migrations-generator">kitloong/laravel-migrations-generator</a> |
 | TypeScript | 8 | ██████▍ | 20k | #1 <a href="https://github.com/MoonTechLab/LunaTV">MoonTechLab/LunaTV</a> |
-| Python | 8 | ██████▍ | 14k | #3 <a href="https://github.com/awarexone/Agentic-Bug-Hunter">awarexone/Agentic-Bug-Hunter</a> |
+| Python | 8 | ██████▍ | 15k | #3 <a href="https://github.com/awarexone/Agentic-Bug-Hunter">awarexone/Agentic-Bug-Hunter</a> |
 | Java | 7 | █████▋ | 7.1k | #10 <a href="https://github.com/EXALAB/AnLinux-App">EXALAB/AnLinux-App</a> |
 | Jupyter Notebook | 6 | ████▊ | 14k | #2 <a href="https://github.com/huseinzol05/Stock-Prediction-Models">huseinzol05/Stock-Prediction-Models</a> |
 | JavaScript | 5 | ████ | 3.7k | #13 <a href="https://github.com/shadany7824/playgta5">shadany7824/playgta5</a> |

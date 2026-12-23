@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/hashgraph-online.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hashgraph-online/awesome-ai-plugins"><b>hashgraph-online/awesome-ai-plugins</b></a><br><sub>A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini,…</sub></td>
-<td align="right"><b>1,246</b></td>
-<td align="right">1,558</td>
+<td align="right"><b>1,274</b></td>
+<td align="right">1,580</td>
 <td>Python</td>
 </tr>
 <tr>

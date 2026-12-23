@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/rng70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rng70/TryHackMe-Roadmap"><b>rng70/TryHackMe-Roadmap</b></a><br><sub>a list of 350+ Free TryHackMe rooms to start learning cybersecurity with THM</sub></td>
-<td align="right"><b>1,458</b></td>
+<td align="right"><b>1,459</b></td>
 <td align="right">554</td>
 <td>—</td>
 </tr>
@@ -270,8 +270,8 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/wasi-master.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasi-master/wmkeyboard"><b>wasi-master/wmkeyboard</b></a><br><sub>A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.</sub></td>
-<td align="right"><b>1,358</b></td>
-<td align="right">95</td>
+<td align="right"><b>1,368</b></td>
+<td align="right">98</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/TeleDrive"><b>Mahmud0808/TeleDrive</b></a><br><sub>Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optiona…</sub></td>
+<td align="right"><b>1,309</b></td>
+<td align="right">139</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/tmdh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tmdh/laravel-kit"><b>tmdh/laravel-kit</b></a><br><sub>A desktop Laravel admin panel app</sub></td>
 <td align="right"><b>1,309</b></td>
 <td align="right">133</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/Mahmud0808.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mahmud0808/TeleDrive"><b>Mahmud0808/TeleDrive</b></a><br><sub>Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optiona…</sub></td>
-<td align="right"><b>1,272</b></td>
-<td align="right">134</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/modded-ubuntu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/modded-ubuntu/modded-ubuntu"><b>modded-ubuntu/modded-ubuntu</b></a><br><sub>Run Ubuntu GUI on your termux with much features.</sub></td>
-<td align="right"><b>1,259</b></td>
+<td align="right"><b>1,260</b></td>
 <td align="right">179</td>
 <td>Shell</td>
 </tr>

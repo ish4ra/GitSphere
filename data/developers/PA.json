@@ -5,7 +5,7 @@
 "country": {"code":"PA","name":"Panama","slug":"panama"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1519,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":71,"terms":81,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1519,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":74,"terms":81,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBag1PQ","login":"alebeta06","name":"Alejandro Betancourt","url":"https://github.com/alebeta06","avatarUrl":"https://avatars.githubusercontent.com/u/94909757?s=80&v=4","followers":362,"publicRepos":65,"location":"Panamá","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"U_kgDOCAMAjQ","login":"AvaoCore","name":"Avao Foundation - Core","url":"https://github.com/AvaoCore","avatarUrl":"https://avatars.githubusercontent.com/u/134414477?s=80&v=4","followers":224,"publicRepos":7,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
@@ -857,9 +857,9 @@
   {"rank":848,"id":"MDQ6VXNlcjQ3NjEzMjAw","login":"RBlasser","name":"Rod Blasser","url":"https://github.com/RBlasser","avatarUrl":"https://avatars.githubusercontent.com/u/47613200?s=80&v=4","followers":1,"publicRepos":4,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":849,"id":"MDQ6VXNlcjM4NjYzNTA=","login":"riota","name":"Jorge Ortiz","url":"https://github.com/riota","avatarUrl":"https://avatars.githubusercontent.com/u/3866350?s=80&v=4","followers":1,"publicRepos":4,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":850,"id":"MDQ6VXNlcjM2MzMwODQx","login":"TengoMan","name":"Tengoman","url":"https://github.com/TengoMan","avatarUrl":"https://avatars.githubusercontent.com/u/36330841?s=80&v=4","followers":1,"publicRepos":4,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":851,"id":"MDQ6VXNlcjczNTI2NzM=","login":"Tobias-Conrad","name":"Tobias Conrad","url":"https://github.com/Tobias-Conrad","avatarUrl":"https://avatars.githubusercontent.com/u/7352673?s=80&v=4","followers":1,"publicRepos":4,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":852,"id":"U_kgDOEd2dpw","login":"Uzielzz","name":"Uzz","url":"https://github.com/Uzielzz","avatarUrl":"https://avatars.githubusercontent.com/u/299736487?s=80&v=4","followers":1,"publicRepos":4,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":853,"id":"MDQ6VXNlcjc4MDE3MjU=","login":"yamarata","name":null,"url":"https://github.com/yamarata","avatarUrl":"https://avatars.githubusercontent.com/u/7801725?s=80&v=4","followers":1,"publicRepos":4,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":851,"id":"MDQ6VXNlcjczNTI2NzM=","login":"Tobias-Conrad","name":"Tobias Conrad","url":"https://github.com/Tobias-Conrad","avatarUrl":"https://avatars.githubusercontent.com/u/7352673?s=80&v=4","followers":1,"publicRepos":4,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":852,"id":"U_kgDOEd2dpw","login":"Uzielzz","name":"Uzz","url":"https://github.com/Uzielzz","avatarUrl":"https://avatars.githubusercontent.com/u/299736487?s=80&v=4","followers":1,"publicRepos":4,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":853,"id":"MDQ6VXNlcjc4MDE3MjU=","login":"yamarata","name":null,"url":"https://github.com/yamarata","avatarUrl":"https://avatars.githubusercontent.com/u/7801725?s=80&v=4","followers":1,"publicRepos":4,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":854,"id":"U_kgDOCOOJeA","login":"aaaj1510","name":null,"url":"https://github.com/aaaj1510","avatarUrl":"https://avatars.githubusercontent.com/u/149129592?s=80&v=4","followers":1,"publicRepos":3,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":855,"id":"U_kgDOCmeHXA","login":"AdrianRR20","name":"Knight","url":"https://github.com/AdrianRR20","avatarUrl":"https://avatars.githubusercontent.com/u/174557020?s=80&v=4","followers":1,"publicRepos":3,"location":"Veraguas, Panama","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":856,"id":"MDQ6VXNlcjM5MTkxMjY5","login":"allsecurity","name":"Allsecurity","url":"https://github.com/allsecurity","avatarUrl":"https://avatars.githubusercontent.com/u/39191269?s=80&v=4","followers":1,"publicRepos":3,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCeBTAw","login":"lcastillo2024","name":"Luis Castillo","url":"https://github.com/lcastillo2024","avatarUrl":"https://avatars.githubusercontent.com/u/165696259?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOEPg9IQ","login":"lgefen-p","name":"Lior Gefen","url":"https://github.com/lgefen-p","avatarUrl":"https://avatars.githubusercontent.com/u/284704033?s=80&v=4","followers":1,"publicRepos":0,"location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "243ba0815e3aeca9",
-"updatedAt": "2026-12-23T03:06:32.125Z",
+"contentHash": "442e9d24314114b3",
+"updatedAt": "2026-12-23T03:46:29.857Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T03:06:32.125Z"
+"generatedAt": "2026-12-23T03:46:29.857Z"
 }

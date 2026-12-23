@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 919</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 927</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -733,11 +733,11 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Kumsa Mergia](https://github.com/kumsa-Mergia) <sub>&#64;kumsa-Mergia</sub> | **131** | 41 | <sub>Addis Ababa, Ethiopia</sub> |
-| 102 | [Anom Abebe](https://github.com/Anom-a) <sub>&#64;Anom-a</sub> | **124** | 22 | <sub>Addis Ababa</sub> |
-| 103 | [Natnael Fikadu](https://github.com/mrnpro) <sub>&#64;mrnpro</sub> | **123** | 88 | <sub>Ethiopia , Addis Ababa</sub> |
+| 102 | [Natnael Fikadu](https://github.com/mrnpro) <sub>&#64;mrnpro</sub> | **123** | 88 | <sub>Ethiopia , Addis Ababa</sub> |
+| 103 | [Anom Abebe](https://github.com/Anom-a) <sub>&#64;Anom-a</sub> | **123** | 22 | <sub>Addis Ababa</sub> |
 | 104 | [Abdulfetah Jemal](https://github.com/Abdulfetahjemal) <sub>&#64;Abdulfetahjemal</sub> | **123** | 5 | <sub>Addis Ababa, Ethiopia</sub> |
 | 105 | [KALEB DAWIT](https://github.com/kaleb2343) <sub>&#64;kaleb2343</sub> | **123** | 5 | <sub>ETHIOPIA , ADDIS ABABA</sub> |
-| 106 | [Amanuael Kebede](https://github.com/Manuel-heav) <sub>&#64;Manuel-heav</sub> | **122** | 107 | <sub>Addis Ababa, Ethiopia</sub> |
+| 106 | [Amanuael Kebede](https://github.com/Manuel-heav) <sub>&#64;Manuel-heav</sub> | **122** | 108 | <sub>Addis Ababa, Ethiopia</sub> |
 | 107 | [jemberu kassie](https://github.com/jenberu) <sub>&#64;jenberu</sub> | **122** | 32 | <sub>Bahir Dar, Ethiopia</sub> |
 | 108 | [Aysanew Yonas](https://github.com/aysi143) <sub>&#64;aysi143</sub> | **121** | 95 | <sub>Addis Ababa</sub> |
 | 109 | [Mikiyas Tibebu](https://github.com/miki-tebe) <sub>&#64;miki-tebe</sub> | **120** | 72 | <sub>Addis Abeba, Ethiopia</sub> |

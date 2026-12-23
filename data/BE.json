@@ -5,7 +5,7 @@
 "country": {"code":"BE","name":"Belgium","slug":"belgium"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":1787,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":1787,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":105,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":151,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxODg2NjA2NjM=","name":"Real-Time-Voice-Cloning","nameWithOwner":"CorentinJ/Real-Time-Voice-Cloning","url":"https://github.com/CorentinJ/Real-Time-Voice-Cloning","description":"Clone a voice in 5 seconds to generate arbitrary speech in real-time","stars":60287,"forks":9340,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2019-05-26T08:56:15Z","pushedAt":"2026-03-09T10:31:58Z","archived":false,"owner":{"login":"CorentinJ","name":"Corentin Jemine","type":"User","url":"https://github.com/CorentinJ","location":"Belgium","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxOTc0NTAwNA==","name":"odoo","nameWithOwner":"odoo/odoo","url":"https://github.com/odoo/odoo","description":"Odoo. Open Source Apps To Grow Your Business.","stars":56641,"forks":34604,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2014-05-13T15:38:58Z","pushedAt":"2026-12-23T00:39:41Z","archived":false,"owner":{"login":"odoo","name":"Odoo","type":"Organization","url":"https://github.com/odoo","location":"Belgium","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk5NzM4MDUy","name":"date","nameWithOwner":"jenssegers/date","url":"https://github.com/jenssegers/date","description":"🗓 A library to help you work with dates in multiple languages, based on Carbon.","stars":1793,"forks":248,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2013-04-28T23:48:46Z","pushedAt":"2023-12-04T07:46:11Z","archived":false,"owner":{"login":"jenssegers","name":"Jens Segers","type":"User","url":"https://github.com/jenssegers","location":"Ghent, Belgium","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxNTgxODE1MTI=","name":"Librefox","nameWithOwner":"intika/Librefox","url":"https://github.com/intika/Librefox","description":"Librefox: Firefox with privacy enhancements","stars":1787,"forks":85,"primaryLanguage":"JavaScript","license":{"spdxId":"MPL-2.0"},"createdAt":"2018-11-19T07:45:15Z","pushedAt":"2021-03-28T14:26:46Z","archived":false,"owner":{"login":"intika","name":null,"type":"User","url":"https://github.com/intika","location":"Belgium","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "0798f61190004b77",
-"updatedAt": "2026-12-23T03:06:32.125Z",
+"contentHash": "e786bc5e78e240dc",
+"updatedAt": "2026-12-23T03:46:29.857Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-23T03:06:32.125Z"
+"generatedAt": "2026-12-23T03:46:29.857Z"
 }

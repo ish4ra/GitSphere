@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:03:11.695Z",
 "terms": {"count":106,"fingerprint":"106:719e0fc9"},
-"termIndex": 0,
+"termIndex": 1,
 "specIndex": 1,
-"active": {"term":"Jordan","kind":"organizations","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-22T15:47:08.440Z","stats":{"pages":12}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":270,"pages":233,"accounts":10237},
-"updatedAt": "2026-12-22T13:10:29.683Z"
+"stats": {"requests":276,"pages":239,"accounts":10444},
+"updatedAt": "2026-12-23T03:21:35.925Z"
 }

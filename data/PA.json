@@ -5,7 +5,7 @@
 "country": {"code":"PA","name":"Panama","slug":"panama"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":71,"terms":81,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":15,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":74,"terms":81,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOU4zrqA","name":"vapi-network","nameWithOwner":"vAPI-Network/vapi-network","url":"https://github.com/vAPI-Network/vapi-network","description":"Buyer-controlled client for x402 API payments in USDC on Base.","stars":6741,"forks":245,"primaryLanguage":"TypeScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-10-02T13:05:19Z","pushedAt":"2026-12-21T14:16:01Z","archived":false,"owner":{"login":"vAPI-Network","name":"vAPI Network","type":"Organization","url":"https://github.com/vAPI-Network","location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDOSDWk8g","name":"sass-king","nameWithOwner":"florianmattana/sass-king","url":"https://github.com/florianmattana/sass-king","description":"Reverse engineering NVIDIA SASS instruction dictionary, kernel audits and pattern recognition across GPU architectures.","stars":367,"forks":20,"primaryLanguage":"Cuda","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-04-15T12:35:47Z","pushedAt":"2026-05-18T15:58:43Z","archived":false,"owner":{"login":"florianmattana","name":"Mattana Florian","type":"User","url":"https://github.com/florianmattana","location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzNjQxMDE4MTc=","name":"Scarbon","nameWithOwner":"Commandtechno/Scarbon","url":"https://github.com/Commandtechno/Scarbon","description":null,"stars":15,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2021-05-04T00:54:02Z","pushedAt":"2021-12-25T02:41:05Z","archived":false,"owner":{"login":"Commandtechno","name":"Techno","type":"User","url":"https://github.com/Commandtechno","location":"David, Panama","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOJCwzgA","name":"solid-marquee","nameWithOwner":"Jcanotorr06/solid-marquee","url":"https://github.com/Jcanotorr06/solid-marquee","description":"A lightweight Solid component that utilizes the power of CSS animations to create silky smooth marquees.","stars":15,"forks":0,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2023-02-26T20:20:27Z","pushedAt":"2023-02-27T00:41:29Z","archived":false,"owner":{"login":"Jcanotorr06","name":"Joseph Cano","type":"User","url":"https://github.com/Jcanotorr06","location":"Panama","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "aa7ebce20effc413",
-"updatedAt": "2026-12-23T01:47:59.635Z",
+"contentHash": "cf5f96f7f1c3ac2e",
+"updatedAt": "2026-12-23T03:46:29.857Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-23T01:47:59.635Z"
+"generatedAt": "2026-12-23T03:46:29.857Z"
 }

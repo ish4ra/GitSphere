@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -292,13 +292,13 @@
 <td align="right">39</td>
 <td><img src="https://github.com/FarazzShaikh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FarazzShaikh/THREE-CustomShaderMaterial"><b>FarazzShaikh/THREE-CustomShaderMaterial</b></a><br><sub>🧩 Extend Three.js standard materials with your own shaders!</sub></td>
 <td align="right"><b>1,381</b></td>
-<td align="right">80</td>
+<td align="right">81</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/garylab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/garylab/MakeMoneyWithAI"><b>garylab/MakeMoneyWithAI</b></a><br><sub>A list of open-source AI projects you can use to generate income easily.</sub></td>
-<td align="right"><b>1,359</b></td>
+<td align="right"><b>1,364</b></td>
 <td align="right">195</td>
 <td>Python</td>
 </tr>
@@ -325,31 +325,31 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/kumailht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumailht/responsive-elements"><b>kumailht/responsive-elements</b></a><br><sub>Responsive elements makes it possible for any element to adapt and respond to the area they occupy. It&#39;s a tiny javascr…</sub></td>
-<td align="right"><b>1,253</b></td>
-<td align="right">100</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><img src="https://github.com/VILA-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VILA-Lab/Awesome-DLMs"><b>VILA-Lab/Awesome-DLMs</b></a><br><sub>The official GitHub repo for the survey paper &quot;A Survey on Diffusion Language Models&quot;.</sub></td>
-<td align="right"><b>1,252</b></td>
+<td align="right"><b>1,253</b></td>
 <td align="right">67</td>
 <td>—</td>
 </tr>
 <tr>
+<td align="right">45</td>
+<td><img src="https://github.com/kumailht.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kumailht/responsive-elements"><b>kumailht/responsive-elements</b></a><br><sub>Responsive elements makes it possible for any element to adapt and respond to the area they occupy. It&#39;s a tiny javascr…</sub></td>
+<td align="right"><b>1,252</b></td>
+<td align="right">100</td>
+<td>JavaScript</td>
+</tr>
+<tr>
 <td align="right">46</td>
-<td><img src="https://github.com/Massad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Massad/gin-boilerplate"><b>Massad/gin-boilerplate</b></a><br><sub>The fastest way to deploy a RESTful API with Gin Framework — PostgreSQL, JWT auth, Redis, PDF generation, and Swagger d…</sub></td>
-<td align="right"><b>1,217</b></td>
-<td align="right">224</td>
-<td>Go</td>
+<td><img src="https://github.com/zuhairhalawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuhairhalawa/AdvisoryGuard"><b>zuhairhalawa/AdvisoryGuard</b></a><br><sub>Catch accidental data loss and risky metadata changes in security advisories before publication.</sub></td>
+<td align="right"><b>1,224</b></td>
+<td align="right">230</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><img src="https://github.com/zuhairhalawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuhairhalawa/AdvisoryGuard"><b>zuhairhalawa/AdvisoryGuard</b></a><br><sub>Catch accidental data loss and risky metadata changes in security advisories before publication.</sub></td>
-<td align="right"><b>1,214</b></td>
-<td align="right">226</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/Massad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Massad/gin-boilerplate"><b>Massad/gin-boilerplate</b></a><br><sub>The fastest way to deploy a RESTful API with Gin Framework — PostgreSQL, JWT auth, Redis, PDF generation, and Swagger d…</sub></td>
+<td align="right"><b>1,217</b></td>
+<td align="right">225</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><img src="https://github.com/leap71.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leap71/PicoGK"><b>leap71/PicoGK</b></a><br><sub>PicoGK is a compact and robust geometry kernel for Computational Engineering</sub></td>
 <td align="right"><b>1,204</b></td>
-<td align="right">202</td>
+<td align="right">204</td>
 <td>C#</td>
 </tr>
 <tr>

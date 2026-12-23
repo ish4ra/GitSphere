@@ -7,7 +7,7 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1119,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":16,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjYxNTgzMzI0","login":"ken0225","name":"Ke\"Ken\"WANG","url":"https://github.com/ken0225","avatarUrl":"https://avatars.githubusercontent.com/u/61583324?s=80&v=4","followers":428,"publicRepos":12,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":1,"id":"MDQ6VXNlcjYxNTgzMzI0","login":"ken0225","name":"Ke\"Ken\"WANG","url":"https://github.com/ken0225","avatarUrl":"https://avatars.githubusercontent.com/u/61583324?s=80&v=4","followers":428,"publicRepos":12,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"U_kgDOBimpNw","login":"spiritLHLS","name":"spiritlhl","url":"https://github.com/spiritLHLS","avatarUrl":"https://avatars.githubusercontent.com/u/103393591?s=80&v=4","followers":406,"publicRepos":65,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":3,"id":"MDQ6VXNlcjUzNzgwNDI=","login":"yangfengzzz","name":"yangfengzzz","url":"https://github.com/yangfengzzz","avatarUrl":"https://avatars.githubusercontent.com/u/5378042?s=80&v=4","followers":209,"publicRepos":92,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":4,"id":"MDQ6VXNlcjY2MjM0Ng==","login":"RyanKung","name":"Elder Ryan","url":"https://github.com/RyanKung","avatarUrl":"https://avatars.githubusercontent.com/u/662346?s=80&v=4","followers":203,"publicRepos":293,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
@@ -16,8 +16,8 @@
   {"rank":7,"id":"MDQ6VXNlcjY3NzQxOTU1","login":"IMRL","name":null,"url":"https://github.com/IMRL","avatarUrl":"https://avatars.githubusercontent.com/u/67741955?s=80&v=4","followers":171,"publicRepos":55,"location":"Taipa, Macau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":8,"id":"MDQ6VXNlcjQ3NjUyMDUw","login":"clinplayer","name":"Cheng Lin","url":"https://github.com/clinplayer","avatarUrl":"https://avatars.githubusercontent.com/u/47652050?s=80&v=4","followers":167,"publicRepos":13,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":9,"id":"MDQ6VXNlcjEwOTY2NTQ4","login":"QingbiaoLi","name":"Qingbiao Li","url":"https://github.com/QingbiaoLi","avatarUrl":"https://avatars.githubusercontent.com/u/10966548?s=80&v=4","followers":131,"publicRepos":31,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":10,"id":"MDQ6VXNlcjQ1NDcyMzc=","login":"iefuzzer","name":"iefuzzer","url":"https://github.com/iefuzzer","avatarUrl":"https://avatars.githubusercontent.com/u/4547237?s=80&v=4","followers":127,"publicRepos":3,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
-  {"rank":11,"id":"MDQ6VXNlcjQyMDcyOTk3","login":"manesec","name":"Mane","url":"https://github.com/manesec","avatarUrl":"https://avatars.githubusercontent.com/u/42072997?s=80&v=4","followers":126,"publicRepos":47,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":10,"id":"MDQ6VXNlcjQ1NDcyMzc=","login":"iefuzzer","name":"iefuzzer","url":"https://github.com/iefuzzer","avatarUrl":"https://avatars.githubusercontent.com/u/4547237?s=80&v=4","followers":127,"publicRepos":3,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":11,"id":"MDQ6VXNlcjQyMDcyOTk3","login":"manesec","name":"Mane","url":"https://github.com/manesec","avatarUrl":"https://avatars.githubusercontent.com/u/42072997?s=80&v=4","followers":126,"publicRepos":47,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":12,"id":"MDQ6VXNlcjE4NDYzMQ==","login":"makzan","name":"Thomas Seng Hin Mak","url":"https://github.com/makzan","avatarUrl":"https://avatars.githubusercontent.com/u/184631?s=80&v=4","followers":113,"publicRepos":155,"location":"Macao","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":13,"id":"MDQ6VXNlcjczNzg4MDYz","login":"mengguyi","name":"孟古一","url":"https://github.com/mengguyi","avatarUrl":"https://avatars.githubusercontent.com/u/73788063?s=80&v=4","followers":106,"publicRepos":34,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":14,"id":"MDQ6VXNlcjE0Mjk3MzEw","login":"laochonlam","name":"Chon Lam Lao","url":"https://github.com/laochonlam","avatarUrl":"https://avatars.githubusercontent.com/u/14297310?s=80&v=4","followers":105,"publicRepos":75,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOEAes5w","login":"Lexieovo","name":"Ruoyi Li","url":"https://github.com/Lexieovo","avatarUrl":"https://avatars.githubusercontent.com/u/268938471?s=80&v=4","followers":0,"publicRepos":0,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"U_kgDOELFzUQ","login":"Lian12921","name":"Jianing Nie","url":"https://github.com/Lian12921","avatarUrl":"https://avatars.githubusercontent.com/u/280064849?s=80&v=4","followers":0,"publicRepos":0,"location":"Macau","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "1b3ea8d6eb3fcf72",
-"updatedAt": "2026-12-23T03:06:32.125Z",
+"contentHash": "d239d56c11f5de71",
+"updatedAt": "2026-12-23T03:46:29.857Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T03:06:32.125Z"
+"generatedAt": "2026-12-23T03:46:29.857Z"
 }

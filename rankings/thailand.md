@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,14 +270,14 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/NotPrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NotPrab/.NET-Deobfuscator"><b>NotPrab/.NET-Deobfuscator</b></a><br><sub>Lists of .NET Deobfuscator and Unpacker (Open Source)</sub></td>
-<td align="right"><b>1,534</b></td>
+<td align="right"><b>1,532</b></td>
 <td align="right">297</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/NotPrab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NotPrab/.NET-Obfuscator"><b>NotPrab/.NET-Obfuscator</b></a><br><sub>Lists of .NET Obfuscator (Free, Freemium, Paid and Open Source )</sub></td>
-<td align="right"><b>1,506</b></td>
+<td align="right"><b>1,505</b></td>
 <td align="right">222</td>
 <td>Python</td>
 </tr>
@@ -305,8 +305,8 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/gohugo-ananke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gohugo-ananke/ananke"><b>gohugo-ananke/ananke</b></a><br><sub>Ananke: A theme for Hugo Sites</sub></td>
-<td align="right"><b>1,398</b></td>
-<td align="right">1,224</td>
+<td align="right"><b>1,399</b></td>
+<td align="right">1,223</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -326,14 +326,14 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/thClaws.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thClaws/thClaws"><b>thClaws/thClaws</b></a><br><sub>Open-source AI agent harness in native Rust — GUI, CLI, headless, and webapp from one binary. Multi-provider, MCP, skil…</sub></td>
-<td align="right"><b>1,286</b></td>
-<td align="right">197</td>
+<td align="right"><b>1,287</b></td>
+<td align="right">196</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/jiangqizheng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jiangqizheng/BlueSea"><b>jiangqizheng/BlueSea</b></a><br><sub>BlueSea，一个有趣的英语学习扩展，支持划词翻译、单词高亮、单词弹幕、记忆曲线复习、词频统计...</sub></td>
-<td align="right"><b>1,238</b></td>
+<td align="right"><b>1,237</b></td>
 <td align="right">109</td>
 <td>JavaScript</td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/PyThaiNLP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PyThaiNLP/pythainlp"><b>PyThaiNLP/pythainlp</b></a><br><sub>Thai natural language processing in Python</sub></td>
 <td align="right"><b>1,180</b></td>
-<td align="right">310</td>
+<td align="right">311</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -5,7 +5,7 @@
 "country": {"code":"MG","name":"Madagascar","slug":"madagascar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2099,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2099,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":29,"terms":174,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODKgDIw","login":"Kenainy-aizen","name":"RAVELOMANANA Mahasoa Kelly","url":"https://github.com/Kenainy-aizen","avatarUrl":"https://avatars.githubusercontent.com/u/212337443?s=80&v=4","followers":1194,"publicRepos":44,"location":"Madagascar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"U_kgDOCsutuA","login":"Angellatoky","name":"Harilanto Angella","url":"https://github.com/Angellatoky","avatarUrl":"https://avatars.githubusercontent.com/u/181120440?s=80&v=4","followers":863,"publicRepos":7,"location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOC5FLUg","login":"JulioRanaivoson01","name":"Julio Ranaivoson","url":"https://github.com/JulioRanaivoson01","avatarUrl":"https://avatars.githubusercontent.com/u/194071378?s=80&v=4","followers":4,"publicRepos":13,"location":"Antananarivo-Ankaraobato","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjUzODMwNzA4","login":"Mbola-Fanantenana","name":"Mbola Fanantenana","url":"https://github.com/Mbola-Fanantenana","avatarUrl":"https://avatars.githubusercontent.com/u/53830708?s=80&v=4","followers":4,"publicRepos":13,"location":"Antananarivo","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "d5b57911377bbba6",
-"updatedAt": "2026-12-23T03:06:32.125Z",
+"contentHash": "58fff35c7904efda",
+"updatedAt": "2026-12-23T03:46:29.857Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T03:06:32.125Z"
+"generatedAt": "2026-12-23T03:46:29.857Z"
 }

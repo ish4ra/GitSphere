@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 892</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 897</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -942,9 +942,9 @@
 | 300 | [Simeon Emanuilov](https://github.com/s-emanuilov) <sub>&#64;s-emanuilov</sub> | **75** | 18 | <sub>Bulgaria</sub> |
 | 301 | [Elena Gancheva](https://github.com/elena-gancheva) <sub>&#64;elena-gancheva</sub> | **75** | 8 | <sub>Sofia, Bulgaria</sub> |
 | 302 | [Nikola Andreev](https://github.com/Nikola-Andreev) <sub>&#64;Nikola-Andreev</sub> | **74** | 34 | <sub>Sofia, Bulgaria</sub> |
-| 303 | [Dimitar Petrov](https://github.com/DimitarPetrov) <sub>&#64;DimitarPetrov</sub> | **73** | 26 | <sub>Sofia, Bulgaria</sub> |
-| 304 | [Andrei Izrantcev](https://github.com/bdancer) <sub>&#64;bdancer</sub> | **73** | 6 | <sub>Sofia, Bulgaria</sub> |
-| 305 | [Pieter Frenssen](https://github.com/pfrenssen) <sub>&#64;pfrenssen</sub> | **72** | 190 | <sub>Sofia, Bulgaria</sub> |
+| 303 | [Andrei Izrantcev](https://github.com/bdancer) <sub>&#64;bdancer</sub> | **73** | 6 | <sub>Sofia, Bulgaria</sub> |
+| 304 | [Pieter Frenssen](https://github.com/pfrenssen) <sub>&#64;pfrenssen</sub> | **72** | 190 | <sub>Sofia, Bulgaria</sub> |
+| 305 | [Dimitar Petrov](https://github.com/DimitarPetrov) <sub>&#64;DimitarPetrov</sub> | **72** | 26 | <sub>Sofia, Bulgaria</sub> |
 | 306 | [Stanislav Vasilev](https://github.com/Madman10K) <sub>&#64;Madman10K</sub> | **72** | 18 | <sub>Sofia, Bulgaria</sub> |
 | 307 | [Danail Hadjiatanasov](https://github.com/DanailH) <sub>&#64;DanailH</sub> | **71** | 25 | <sub>Bulgaria</sub> |
 | 308 | [Filip Slavov](https://github.com/NibbleByte) <sub>&#64;NibbleByte</sub> | **71** | 17 | <sub>Bulgaria, Sofia</sub> |

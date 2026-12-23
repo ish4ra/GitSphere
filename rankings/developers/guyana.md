@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/pt-of-forsaken"><img src="https://avatars.githubusercontent.com/u/230443973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pt-of-forsaken"><b>(=^&#95;^=)</b></a><br><sub>&#64;pt-of-forsaken</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">2</td>
+<td><sub>Nominate yourself, friends, anyone :3</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/Knucklesfangirl"><img src="https://avatars.githubusercontent.com/u/195807884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Knucklesfangirl"><b>𝘚𝘵𝘳𝘢𝘸𝘣𝘦𝘳𝘳𝘺 𝘔𝘦𝘵𝘢𝘭 (𐰁.ᐟ)</b></a><br><sub>&#64;Knucklesfangirl</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">1</td>
 <td><sub>⭑ sth - tadc - crk areas , &#91;sometimes on the is…</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/pt-of-forsaken"><img src="https://avatars.githubusercontent.com/u/230443973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pt-of-forsaken"><b>(=^&#95;^=)</b></a><br><sub>&#64;pt-of-forsaken</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">2</td>
-<td><sub>Nominate yourself, friends, anyone :3</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

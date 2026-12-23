@@ -3,9 +3,9 @@
 "mode": "developers",
 "methodologyVersion": "1.0.0",
 "country": {"code":"KP","name":"North Korea","slug":"north-korea"},
-"status": "provisional",
+"status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":584,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":127,"terms":130,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":584,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":130,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM0OTE4NjUy","login":"lijiaxing1997","name":null,"url":"https://github.com/lijiaxing1997","avatarUrl":"https://avatars.githubusercontent.com/u/34918652?s=80&v=4","followers":218,"publicRepos":53,"location":"shan dong","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"MDQ6VXNlcjYwODQ0MTQy","login":"panchenko-maxim","name":"Max Pnch","url":"https://github.com/panchenko-maxim","avatarUrl":"https://avatars.githubusercontent.com/u/60844142?s=80&v=4","followers":153,"publicRepos":30,"location":"North Korea","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -592,8 +592,8 @@
   {"rank":583,"id":"U_kgDOEWaWtA","login":"zorrpro","name":"Florr.io","url":"https://github.com/zorrpro","avatarUrl":"https://avatars.githubusercontent.com/u/291935924?s=80&v=4","followers":0,"publicRepos":0,"location":"Pyongyang, North Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":584,"id":"MDQ6VXNlcjE2MTY3MDY5","login":"zxc789d","name":"zxc789d","url":"https://github.com/zxc789d","avatarUrl":"https://avatars.githubusercontent.com/u/16167069?s=80&v=4","followers":0,"publicRepos":0,"location":"Pyongyang, North Korea","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "908f203c043cd9fb",
-"updatedAt": "2026-12-23T03:06:32.125Z",
+"contentHash": "21f4f8cce78afc0c",
+"updatedAt": "2026-12-23T03:46:29.857Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T03:06:32.125Z"
+"generatedAt": "2026-12-23T03:46:29.857Z"
 }

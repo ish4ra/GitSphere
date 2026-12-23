@@ -6,9 +6,9 @@
 "terms": {"count":91,"fingerprint":"91:751d3550"},
 "termIndex": 86,
 "specIndex": 0,
-"active": {"term":"Aus","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-22T15:51:54.370Z","stats":{"pages":12}},
+"active": {"term":"Aus","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjkwMA==","page":19,"retrieved":900,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-22T15:51:54.370Z","stats":{"pages":18}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":270,"pages":246,"accounts":2802},
+"stats": {"requests":276,"pages":252,"accounts":3102},
 "updatedAt": "2026-12-22T13:45:57.385Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 802</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,22 +479,22 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">32</td>
-<td><sub>Croatia</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/retro"><img src="https://avatars.githubusercontent.com/u/20320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/retro"><b>Mihael Konjević</b></a><br><sub>&#64;retro</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">109</td>
 <td><sub>Zagreb</sub></td>
 </tr>
 <tr>
+<td align="right">67</td>
+<td><a href="https://github.com/dottyboy"><img src="https://avatars.githubusercontent.com/u/15633926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dottyboy"><b>Dottyboy</b></a><br><sub>&#64;dottyboy</sub></td>
+<td align="right"><b>129</b></td>
+<td align="right">32</td>
+<td><sub>Croatia</sub></td>
+</tr>
+<tr>
 <td align="right">68</td>
 <td><a href="https://github.com/mpetrunic"><img src="https://avatars.githubusercontent.com/u/8836210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mpetrunic"><b>Marin Petrunić</b></a><br><sub>&#64;mpetrunic</sub></td>
-<td align="right"><b>129</b></td>
+<td align="right"><b>128</b></td>
 <td align="right">104</td>
 <td><sub>Zagreb, CRO</sub></td>
 </tr>
@@ -821,13 +821,13 @@
 | 187 | [Marin Oršić](https://github.com/orsic) <sub>&#64;orsic</sub> | **52** | 13 | <sub>Zagreb</sub> |
 | 188 | [Matej Baćo](https://github.com/matejb) <sub>&#64;matejb</sub> | **51** | 21 | <sub>Croatia</sub> |
 | 189 | [Luka Vidaković](https://github.com/apisurfer) <sub>&#64;apisurfer</sub> | **51** | 14 | <sub>Zagreb, Croatia</sub> |
-| 190 | [Tomislav Filipcic](https://github.com/tomislav) <sub>&#64;tomislav</sub> | **51** | 12 | <sub>Croatia</sub> |
-| 191 | [TMC](https://github.com/mariosemes) <sub>&#64;mariosemes</sub> | **51** | 0 | <sub>Zagreb</sub> |
-| 192 | [Nufflee](https://github.com/Nufflee) <sub>&#64;Nufflee</sub> | **50** | 93 | <sub>Croatia</sub> |
-| 193 | [Damir Pristav](https://github.com/damirpristav) <sub>&#64;damirpristav</sub> | **50** | 90 | <sub>Croatia</sub> |
-| 194 | [Adrian Smijulj](https://github.com/adrians5j) <sub>&#64;adrians5j</sub> | **50** | 49 | <sub>Rijeka, Croatia</sub> |
-| 195 | [Nikola Tanković](https://github.com/ntankovic) <sub>&#64;ntankovic</sub> | **50** | 30 | <sub>Pula, Croatia</sub> |
-| 196 | [Marko Petrlić](https://github.com/markopoloparadox) <sub>&#64;markopoloparadox</sub> | **50** | 28 | <sub>Croatia</sub> |
+| 190 | [TMC](https://github.com/mariosemes) <sub>&#64;mariosemes</sub> | **51** | 0 | <sub>Zagreb</sub> |
+| 191 | [Nufflee](https://github.com/Nufflee) <sub>&#64;Nufflee</sub> | **50** | 93 | <sub>Croatia</sub> |
+| 192 | [Damir Pristav](https://github.com/damirpristav) <sub>&#64;damirpristav</sub> | **50** | 90 | <sub>Croatia</sub> |
+| 193 | [Adrian Smijulj](https://github.com/adrians5j) <sub>&#64;adrians5j</sub> | **50** | 49 | <sub>Rijeka, Croatia</sub> |
+| 194 | [Nikola Tanković](https://github.com/ntankovic) <sub>&#64;ntankovic</sub> | **50** | 30 | <sub>Pula, Croatia</sub> |
+| 195 | [Marko Petrlić](https://github.com/markopoloparadox) <sub>&#64;markopoloparadox</sub> | **50** | 28 | <sub>Croatia</sub> |
+| 196 | [Tomislav Filipcic](https://github.com/tomislav) <sub>&#64;tomislav</sub> | **50** | 12 | <sub>Croatia</sub> |
 | 197 | [Ivica Batinić](https://github.com/isBatak) <sub>&#64;isBatak</sub> | **49** | 93 | <sub>Croatia</sub> |
 | 198 | [Luka Perkov](https://github.com/lperkov) <sub>&#64;lperkov</sub> | **49** | 42 | <sub>Croatia</sub> |
 | 199 | [Udovicic](https://github.com/udovicic) <sub>&#64;udovicic</sub> | **49** | 31 | <sub>Croatia</sub> |

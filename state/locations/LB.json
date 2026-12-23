@@ -6,9 +6,9 @@
 "terms": {"count":61,"fingerprint":"61:676a4599"},
 "termIndex": 14,
 "specIndex": 0,
-"active": {"term":"Beirut","kind":"users","queue":[{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T09:23:34.153Z","stats":{"splits":25,"leaves":25,"pages":32}},
+"active": {"term":"Beirut","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T09:23:34.153Z","stats":{"splits":27,"leaves":26,"pages":36}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":270,"pages":214,"accounts":7155},
+"stats": {"requests":276,"pages":218,"accounts":7317},
 "updatedAt": "2026-12-21T09:23:34.153Z"
 }

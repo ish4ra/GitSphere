@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/lorant-one"><img src="https://avatars.githubusercontent.com/u/34750239?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lorant-one"><b>Lorant</b></a><br><sub>&#64;lorant-one</sub></td>
 <td align="right"><b>128</b></td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td><sub>Bp</sub></td>
 </tr>
 <tr>

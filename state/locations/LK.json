@@ -6,9 +6,9 @@
 "terms": {"count":95,"fingerprint":"95:51c896dc"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Sri Lanka","kind":"users","queue":[{"metric":[3,3],"created":["2007-10-01T00:00:00Z","2017-04-27T18:22:31Z"],"cursor":null,"page":1},{"metric":[0,2],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:45:02.165Z","stats":{"splits":37,"leaves":36,"pages":233}},
+"active": {"term":"Sri Lanka","kind":"users","queue":[{"metric":[2,2],"created":["2017-04-27T18:22:32Z","2026-11-23T12:45:02Z"],"cursor":null,"page":1},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-04-27T18:22:31Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:45:02.165Z","stats":{"splits":39,"leaves":37,"pages":237}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":270,"pages":233,"accounts":10359},
+"stats": {"requests":276,"pages":237,"accounts":10539},
 "updatedAt": "2026-11-23T12:45:02.165Z"
 }

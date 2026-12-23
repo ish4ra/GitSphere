@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/tris203.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tris203/precognition.nvim"><b>tris203/precognition.nvim</b></a><br><sub>💭👀precognition.nvim - Precognition uses virtual text and gutter signs to show available motions.</sub></td>
-<td align="right"><b>1,394</b></td>
+<td align="right"><b>1,393</b></td>
 <td align="right">19</td>
 <td>Lua</td>
 </tr>

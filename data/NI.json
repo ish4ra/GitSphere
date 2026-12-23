@@ -5,7 +5,7 @@
 "country": {"code":"NI","name":"Nicaragua","slug":"nicaragua"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":11,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":87,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":75,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":11,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":87,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":78,"terms":112,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1MDY3MDU1OA==","name":"FacebookBot","nameWithOwner":"miaru3d/FacebookBot","url":"https://github.com/miaru3d/FacebookBot","description":"A facebook bot to scrap, post, spam and more without the facebook API","stars":413,"forks":123,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2016-01-29T15:20:09Z","pushedAt":"2024-03-19T12:08:36Z","archived":false,"owner":{"login":"miaru3d","name":"Miaru3d","type":"User","url":"https://github.com/miaru3d","location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTA0OTU2MTM=","name":"getaltname","nameWithOwner":"franccesco/getaltname","url":"https://github.com/franccesco/getaltname","description":"Extract subdomains from SSL certificates in HTTPS sites.","stars":391,"forks":70,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2017-11-13T03:28:10Z","pushedAt":"2026-09-01T06:58:34Z","archived":false,"owner":{"login":"franccesco","name":"Franccesco Orozco","type":"User","url":"https://github.com/franccesco","location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOTlrUjA","name":"synapse","nameWithOwner":"antonygiomarxdev/synapse","url":"https://github.com/antonygiomarxdev/synapse","description":"Distributed inference infrastructure for Mixture-of-Experts models. Run large MoE models on consumer GPUs.","stars":11,"forks":1,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-07-28T05:30:03Z","pushedAt":"2026-10-03T02:39:33Z","archived":false,"owner":{"login":"antonygiomarxdev","name":"Antony Giomar Hernández","type":"User","url":"https://github.com/antonygiomarxdev","location":"Managua, Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOHIQTtA","name":"Thesis","nameWithOwner":"derian-cordoba/Thesis","url":"https://github.com/derian-cordoba/Thesis","description":"Development of a multiplatform application with the aim of streamlining and clarifying all medical issues that occur between a doctor and a patient, keeping wi…","stars":11,"forks":1,"primaryLanguage":"JavaScript","license":null,"createdAt":"2022-04-06T05:38:08Z","pushedAt":"2023-12-11T01:44:11Z","archived":false,"owner":{"login":"derian-cordoba","name":"Derian Córdoba","type":"User","url":"https://github.com/derian-cordoba","location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "a94880d2a1d57264",
-"updatedAt": "2026-12-23T01:47:59.635Z",
+"contentHash": "af23433ff48a428b",
+"updatedAt": "2026-12-23T03:46:29.857Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T01:47:59.635Z"
+"generatedAt": "2026-12-23T03:46:29.857Z"
 }

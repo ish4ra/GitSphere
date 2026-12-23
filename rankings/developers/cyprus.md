@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -395,24 +395,24 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/Suvitruf"><img src="https://avatars.githubusercontent.com/u/1946939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suvitruf"><b>Andrei Apanasik</b></a><br><sub>&#64;Suvitruf</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">87</td>
+<td><sub>Cyprus</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/megabytesofrem"><img src="https://avatars.githubusercontent.com/u/42418500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/megabytesofrem"><b>lotte</b></a><br><sub>&#64;megabytesofrem</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">28</td>
 <td><sub>Terra</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/coldfumonkeh"><img src="https://avatars.githubusercontent.com/u/362251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/coldfumonkeh"><b>Matt Gifford</b></a><br><sub>&#64;coldfumonkeh</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">113</td>
 <td><sub>Nicosia, Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/Suvitruf"><img src="https://avatars.githubusercontent.com/u/1946939?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Suvitruf"><b>Andrei Apanasik</b></a><br><sub>&#64;Suvitruf</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">87</td>
-<td><sub>Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
