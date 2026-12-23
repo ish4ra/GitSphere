@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 924</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/Manzi-Elvis"><img src="https://avatars.githubusercontent.com/u/141098290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manzi-Elvis"><b>Elvis Manzi Rurangirwa</b></a><br><sub>&#64;Manzi-Elvis</sub></td>
-<td align="right"><b>301</b></td>
-<td align="right">100</td>
-<td><sub>Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">22</td>
 <td><a href="https://github.com/NTAGOZERAKevin"><img src="https://avatars.githubusercontent.com/u/186942371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NTAGOZERAKevin"><b>NTAGOZERA Kevin</b></a><br><sub>&#64;NTAGOZERAKevin</sub></td>
 <td align="right"><b>300</b></td>
 <td align="right">36</td>
 <td><sub>Kigali ,Rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">22</td>
+<td><a href="https://github.com/Manzi-Elvis"><img src="https://avatars.githubusercontent.com/u/141098290?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manzi-Elvis"><b>Elvis Manzi Rurangirwa</b></a><br><sub>&#64;Manzi-Elvis</sub></td>
+<td align="right"><b>297</b></td>
+<td align="right">100</td>
+<td><sub>Rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/ABDUSALIMSUBAHIELBASHI"><img src="https://avatars.githubusercontent.com/u/217039418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ABDUSALIMSUBAHIELBASHI"><b>Abdu Salim &#91; Mr push &#93;</b></a><br><sub>&#64;ABDUSALIMSUBAHIELBASHI</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>263</b></td>
 <td align="right">74</td>
 <td><sub>Rwanda 🇷🇼 Kigali</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,113 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,169 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 8 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 861</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 863</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/dz0ny"><img src="https://avatars.githubusercontent.com/u/239513?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dz0ny"><b>Janez Troha</b></a><br><sub>&#64;dz0ny</sub></td>
-<td align="right"><b>287</b></td>
+<td align="right"><b>288</b></td>
 <td align="right">431</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/otobrglez"><img src="https://avatars.githubusercontent.com/u/225946?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/otobrglez"><b>Oto Brglez</b></a><br><sub>&#64;otobrglez</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>280</b></td>
 <td align="right">218</td>
 <td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
@@ -1685,8 +1685,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,946 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 29 of 220 in round 1.
+- Organizations are excluded. 1,950 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 32 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

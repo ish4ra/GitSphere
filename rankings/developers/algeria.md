@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 952</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,22 +325,22 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Kadacheahmedrami"><img src="https://avatars.githubusercontent.com/u/147886553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kadacheahmedrami"><b>Kadache ahmed rami</b></a><br><sub>&#64;Kadacheahmedrami</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">81</td>
-<td><sub>algeria</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/aladin002dz"><img src="https://avatars.githubusercontent.com/u/26669835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aladin002dz"><b>Mahfoudh Arous</b></a><br><sub>&#64;aladin002dz</sub></td>
 <td align="right"><b>281</b></td>
 <td align="right">240</td>
 <td><sub>Chlef, Algeria</sub></td>
 </tr>
 <tr>
+<td align="right">45</td>
+<td><a href="https://github.com/Kadacheahmedrami"><img src="https://avatars.githubusercontent.com/u/147886553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kadacheahmedrami"><b>Kadache ahmed rami</b></a><br><sub>&#64;Kadacheahmedrami</sub></td>
+<td align="right"><b>281</b></td>
+<td align="right">81</td>
+<td><sub>algeria</sub></td>
+</tr>
+<tr>
 <td align="right">46</td>
 <td><a href="https://github.com/neon-x-hub"><img src="https://avatars.githubusercontent.com/u/146082188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neon-x-hub"><b>Abderrahmane MEMMOU</b></a><br><sub>&#64;neon-x-hub</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">30</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -360,16 +360,16 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/Bendz07"><img src="https://avatars.githubusercontent.com/u/138626004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bendz07"><b>Bennadji Abdelali</b></a><br><sub>&#64;Bendz07</sub></td>
-<td align="right"><b>265</b></td>
-<td align="right">13</td>
+<td><a href="https://github.com/aissat"><img src="https://avatars.githubusercontent.com/u/4768203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aissat"><b>Aye7</b></a><br><sub>&#64;aissat</sub></td>
+<td align="right"><b>263</b></td>
+<td align="right">173</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/aissat"><img src="https://avatars.githubusercontent.com/u/4768203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aissat"><b>Aye7</b></a><br><sub>&#64;aissat</sub></td>
+<td><a href="https://github.com/Bendz07"><img src="https://avatars.githubusercontent.com/u/138626004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bendz07"><b>Bennadji Abdelali</b></a><br><sub>&#64;Bendz07</sub></td>
 <td align="right"><b>263</b></td>
-<td align="right">173</td>
+<td align="right">13</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
@@ -1677,7 +1677,7 @@
 | Jijel | 6 | ▍ | #9 <a href="https://github.com/yasserbdj96">&#64;yasserbdj96</a> |
 | Blida | 6 | ▍ | #138 <a href="https://github.com/akramex-dz">&#64;akramex-dz</a> |
 | Mostaganem | 5 | ▍ | #24 <a href="https://github.com/WissalManseri">&#64;WissalManseri</a> |
-| Chlef | 5 | ▍ | #45 <a href="https://github.com/aladin002dz">&#64;aladin002dz</a> |
+| Chlef | 5 | ▍ | #44 <a href="https://github.com/aladin002dz">&#64;aladin002dz</a> |
 | Sétif | 5 | ▍ | #136 <a href="https://github.com/yassermessahli">&#64;yassermessahli</a> |
 | Bouira | 4 | ▎ | #5 <a href="https://github.com/linuxscout">&#64;linuxscout</a> |
 | Algiers - Algeria | 4 | ▎ | #87 <a href="https://github.com/BrouthenKamel">&#64;BrouthenKamel</a> |

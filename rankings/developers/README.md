@@ -192,7 +192,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 15 | 🇺🇦 [Ukraine](./ukraine.md) | 🟡 1,000 | 115k | <sub>&#64;dbunt1tled · 13k</sub> |
 | 16 | 🇧🇪 [Belgium](./belgium.md) | 🟡 1,000 | 109k | <sub>&#64;folke · 11k</sub> |
 | 17 | 🇳🇴 [Norway](./norway.md) | 🟡 1,000 | 104k | <sub>&#64;jonhoo · 14k</sub> |
-| 18 | 🇮🇪 [Ireland](./ireland.md) | 🟡 1,000 | 99k | <sub>&#64;xcontcom · 13k</sub> |
+| 18 | 🇮🇪 [Ireland](./ireland.md) | 🟡 1,000 | 98k | <sub>&#64;xcontcom · 13k</sub> |
 | 19 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟡 1,000 | 88k | <sub>&#64;ggerganov · 22k</sub> |
 | 20 | 🇷🇴 [Romania](./romania.md) | 🟡 1,000 | 85k | <sub>&#64;florinpop17 · 16k</sub> |
 | 21 | 🇨🇿 [Czechia](./czechia.md) | 🟡 1,000 | 82k | <sub>&#64;george0st · 14k</sub> |

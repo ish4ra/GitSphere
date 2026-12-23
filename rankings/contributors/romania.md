@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 914</sub> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 916</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>914</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;468k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>916</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;468k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RO.json">JSON</a>
 
 </div>
 
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/cristicretu"><img src="https://avatars.githubusercontent.com/u/45521157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristicretu"><b>Cristian Crețu</b></a><br><sub>&#64;cristicretu · 290 followers</sub></td>
+<td><a href="https://github.com/cristicretu"><img src="https://avatars.githubusercontent.com/u/45521157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristicretu"><b>Cristian Crețu</b></a><br><sub>&#64;cristicretu · 289 followers</sub></td>
 <td align="right"><b>3,170</b></td>
 <td align="right">1,807</td>
 <td align="right">1,187</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–914
+### Ranks 101–916
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1507,271 +1507,273 @@
 | 655 | [Mihnea-Andrei Blotiu](https://github.com/mihneablotiu) <sub>&#64;mihneablotiu</sub> | **21** | 18 | 0 | 0 | 0 |
 | 656 | [Bogdan Bărbulescu](https://github.com/bogdanbarbulescu) <sub>&#64;bogdanbarbulescu</sub> | **21** | 18 | 0 | 0 | 0 |
 | 657 | [Drăghici Andreea-Maria](https://github.com/AndreeaDraghici) <sub>&#64;AndreeaDraghici</sub> | **21** | 12 | 2 | 0 | 0 |
-| 658 | [EasyNet](https://github.com/EasyNetDev) <sub>&#64;EasyNetDev</sub> | **21** | 5 | 5 | 2 | 9 |
-| 659 | [Cornel Viorel](https://github.com/c-Viorel) <sub>&#64;c-Viorel</sub> | **21** | 3 | 7 | 0 | 0 |
-| 660 | [Mahmoud Mohasseb](https://github.com/mahmoud-mohasseb) <sub>&#64;mahmoud-mohasseb</sub> | **21** | 2 | 0 | 0 | 0 |
-| 661 | [Ihabov Marlov](https://github.com/THEBOSS619) <sub>&#64;THEBOSS619</sub> | **20** | 20 | 0 | 0 | 0 |
-| 662 | [Elena Conache](https://github.com/elenaconache) <sub>&#64;elenaconache</sub> | **20** | 20 | 0 | 0 | 0 |
-| 663 | [Mihai Balint](https://github.com/MihaiBalint) <sub>&#64;MihaiBalint</sub> | **20** | 18 | 0 | 0 | 0 |
-| 664 | [Adrian Cirstea](https://github.com/ShadowsAdi) <sub>&#64;ShadowsAdi</sub> | **20** | 17 | 3 | 0 | 0 |
-| 665 | [Victor Dodon](https://github.com/printesoi) <sub>&#64;printesoi</sub> | **20** | 17 | 1 | 0 | 0 |
-| 666 | [Butiu Victor Teodor](https://github.com/tbutiu) <sub>&#64;tbutiu</sub> | **20** | 2 | 1 | 0 | 0 |
-| 667 | [Dan Langas](https://github.com/DanLangas) <sub>&#64;DanLangas</sub> | **20** | 0 | 0 | 0 | 0 |
-| 668 | [luntras daniel](https://github.com/DANIELluntras) <sub>&#64;DANIELluntras</sub> | **19** | 14 | 0 | 0 | 0 |
-| 669 | [Maria-Minerva Vonica](https://github.com/BabyCakes13) <sub>&#64;BabyCakes13</sub> | **19** | 10 | 4 | 4 | 0 |
-| 670 | [Stefan Neculai](https://github.com/stefanneculai) <sub>&#64;stefanneculai</sub> | **19** | 4 | 5 | 0 | 2 |
-| 671 | [Doru Budai](https://github.com/codingiam) <sub>&#64;codingiam</sub> | **18** | 16 | 0 | 0 | 0 |
-| 672 | [Mircea Dobreanu](https://github.com/mcdobr) <sub>&#64;mcdobr</sub> | **18** | 16 | 0 | 0 | 0 |
-| 673 | [Mihai Vilcu](https://github.com/mihai-vlc) <sub>&#64;mihai-vlc</sub> | **18** | 15 | 0 | 0 | 1 |
-| 674 | [Timotei Dolean](https://github.com/timotei) <sub>&#64;timotei</sub> | **18** | 15 | 1 | 1 | 0 |
-| 675 | [Robert-Nicolae Șolcă](https://github.com/q1e123) <sub>&#64;q1e123</sub> | **18** | 15 | 0 | 0 | 0 |
-| 676 | [TudorDan](https://github.com/TudorDan) <sub>&#64;TudorDan</sub> | **18** | 15 | 0 | 0 | 0 |
-| 677 | [Andrei](https://github.com/andreynho2006) <sub>&#64;andreynho2006</sub> | **18** | 12 | 0 | 0 | 0 |
-| 678 | [Emanuel Miron](https://github.com/EmanuelMiron) <sub>&#64;EmanuelMiron</sub> | **18** | 12 | 1 | 0 | 0 |
-| 679 | [Munteanu Elvis](https://github.com/entirelymagic) <sub>&#64;entirelymagic</sub> | **18** | 0 | 1 | 0 | 1 |
-| 680 | [Emil Chirilă](https://github.com/EmilCreatePro) <sub>&#64;EmilCreatePro</sub> | **17** | 16 | 0 | 0 | 0 |
-| 681 | [Dr. Emanuel-Attila Kőkővics](https://github.com/Professor-Emanuel) <sub>&#64;Professor-Emanuel</sub> | **17** | 15 | 0 | 0 | 0 |
-| 682 | [Dragos-Mihai Rachieru](https://github.com/dragossusi) <sub>&#64;dragossusi</sub> | **17** | 14 | 2 | 0 | 0 |
-| 683 | [Ismayyl Atagarryyev](https://github.com/ismayy1) <sub>&#64;ismayy1</sub> | **17** | 13 | 1 | 0 | 0 |
-| 684 | [Laurentiu Soica](https://github.com/lsoica) <sub>&#64;lsoica</sub> | **17** | 12 | 2 | 0 | 3 |
-| 685 | [Marius Popescu](https://github.com/Marius22Popescu) <sub>&#64;Marius22Popescu</sub> | **17** | 11 | 4 | 0 | 0 |
-| 686 | [Indries Andrei](https://github.com/IndriesAndrei) <sub>&#64;IndriesAndrei</sub> | **17** | 10 | 0 | 0 | 0 |
-| 687 | [Nashwan Azhari](https://github.com/aznashwan) <sub>&#64;aznashwan</sub> | **17** | 7 | 5 | 0 | 1 |
-| 688 | [Gosa Bogdan](https://github.com/bogdangosa) <sub>&#64;bogdangosa</sub> | **17** | 6 | 9 | 0 | 0 |
-| 689 | [Daniel Jipa](https://github.com/danjee) <sub>&#64;danjee</sub> | **17** | 3 | 5 | 0 | 6 |
-| 690 | [Focus3D](https://github.com/Focus3D) <sub>&#64;Focus3D</sub> | **17** | 0 | 0 | 0 | 2 |
-| 691 | [Lucian Nitescu](https://github.com/NitescuLucian) <sub>&#64;NitescuLucian</sub> | **16** | 14 | 0 | 0 | 0 |
-| 692 | [Serhii Ocheretenko](https://github.com/socheretenko) <sub>&#64;socheretenko</sub> | **16** | 14 | 0 | 0 | 0 |
-| 693 | [Stempora](https://github.com/stempora) <sub>&#64;stempora</sub> | **16** | 11 | 4 | 0 | 0 |
-| 694 | [Andrei-David Nan](https://github.com/davidandw190) <sub>&#64;davidandw190</sub> | **16** | 6 | 5 | 0 | 3 |
-| 695 | [FeDEX](https://github.com/Fineas) <sub>&#64;Fineas</sub> | **16** | 2 | 2 | 0 | 2 |
-| 696 | [Valeriu Ionut Iocsa](https://github.com/ValeriuIonutIocsa) <sub>&#64;ValeriuIonutIocsa</sub> | **15** | 14 | 0 | 0 | 0 |
-| 697 | [Gabriel Valentin](https://github.com/mecheresvalentin) <sub>&#64;mecheresvalentin</sub> | **15** | 13 | 0 | 0 | 0 |
-| 698 | [Eugen Covaci](https://github.com/ecovaci) <sub>&#64;ecovaci</sub> | **15** | 12 | 0 | 0 | 0 |
-| 699 | [David Bors](https://github.com/davidxbors) <sub>&#64;davidxbors</sub> | **15** | 10 | 0 | 0 | 0 |
-| 700 | [Bogdan-Cristian Crisan](https://github.com/bccrisan) <sub>&#64;bccrisan</sub> | **15** | 10 | 0 | 0 | 0 |
-| 701 | [Mihnea Buzatu](https://github.com/mihneabuz) <sub>&#64;mihneabuz</sub> | **15** | 10 | 0 | 0 | 0 |
-| 702 | [Cristi Sandu](https://github.com/CristiSandu) <sub>&#64;CristiSandu</sub> | **15** | 8 | 7 | 0 | 0 |
-| 703 | [Roland Szabo](https://github.com/rolisz) <sub>&#64;rolisz</sub> | **15** | 5 | 2 | 0 | 2 |
-| 704 | [Mihai](https://github.com/mihaisavezi) <sub>&#64;mihaisavezi</sub> | **15** | 0 | 3 | 0 | 9 |
-| 705 | [Alexandru Oancea](https://github.com/aoancea) <sub>&#64;aoancea</sub> | **14** | 11 | 0 | 0 | 0 |
-| 706 | [Barbu Bujor](https://github.com/bbsoft0) <sub>&#64;bbsoft0</sub> | **14** | 11 | 0 | 0 | 0 |
-| 707 | [Radu Petre Tarean](https://github.com/2XG-DEV) <sub>&#64;2XG-DEV</sub> | **14** | 11 | 0 | 0 | 0 |
-| 708 | [Gabriel Dumitru](https://github.com/iGabyTM) <sub>&#64;iGabyTM</sub> | **14** | 10 | 0 | 0 | 2 |
-| 709 | [Radu Milici](https://github.com/RaduMilici) <sub>&#64;RaduMilici</sub> | **14** | 9 | 2 | 0 | 0 |
-| 710 | [Serban Constantin](https://github.com/fuzzmz) <sub>&#64;fuzzmz</sub> | **14** | 9 | 0 | 0 | 1 |
-| 711 | [Vlad-Andrei Loghin](https://github.com/LoghinVladDev) <sub>&#64;LoghinVladDev</sub> | **14** | 7 | 7 | 0 | 0 |
-| 712 | [Ciprian Ciubotariu](https://github.com/CMoH) <sub>&#64;CMoH</sub> | **14** | 5 | 4 | 0 | 1 |
-| 713 | [Adrian Castravete](https://github.com/adrian-castravete) <sub>&#64;adrian-castravete</sub> | **14** | 5 | 4 | 0 | 1 |
-| 714 | [Iulian Popa](https://github.com/iulyanp) <sub>&#64;iulyanp</sub> | **13** | 13 | 0 | 0 | 0 |
-| 715 | [Radu Martin](https://github.com/radumro) <sub>&#64;radumro</sub> | **13** | 12 | 1 | 0 | 0 |
-| 716 | [Alexandru Calciu](https://github.com/calex257) <sub>&#64;calex257</sub> | **13** | 11 | 0 | 0 | 0 |
-| 717 | [Tufan Ionut-Petrisor](https://github.com/TufanIonut) <sub>&#64;TufanIonut</sub> | **13** | 11 | 0 | 0 | 0 |
-| 718 | [Palfalvi Laszlo Lorand](https://github.com/LorandP) <sub>&#64;LorandP</sub> | **13** | 11 | 1 | 0 | 0 |
-| 719 | [Dani Gorbaciov](https://github.com/danigorbaciov) <sub>&#64;danigorbaciov</sub> | **13** | 9 | 0 | 0 | 0 |
-| 720 | [Alex Benchea](https://github.com/Aquaryus01) <sub>&#64;Aquaryus01</sub> | **13** | 9 | 1 | 0 | 0 |
-| 721 | [Luca Sas](https://github.com/SasLuca) <sub>&#64;SasLuca</sub> | **13** | 6 | 2 | 0 | 0 |
-| 722 | [Stefan](https://github.com/StefanSelfTaught) <sub>&#64;StefanSelfTaught</sub> | **12** | 9 | 2 | 0 | 0 |
-| 723 | [David Petric](https://github.com/davidpetric) <sub>&#64;davidpetric</sub> | **12** | 8 | 1 | 0 | 0 |
-| 724 | [Ciprian Ursulean](https://github.com/ciprian123) <sub>&#64;ciprian123</sub> | **12** | 8 | 4 | 0 | 0 |
-| 725 | [Simon Catalin](https://github.com/kTz1) <sub>&#64;kTz1</sub> | **12** | 7 | 3 | 0 | 0 |
-| 726 | [Ioan Festeu](https://github.com/ioanfesteu) <sub>&#64;ioanfesteu</sub> | **12** | 6 | 2 | 0 | 1 |
-| 727 | [Andrei Filip](https://github.com/andreifilip123) <sub>&#64;andreifilip123</sub> | **12** | 2 | 3 | 0 | 3 |
-| 728 | [Horatiu Dan](https://github.com/horatiucd) <sub>&#64;horatiucd</sub> | **12** | 2 | 0 | 2 | 0 |
-| 729 | [Muad&#39;Abi](https://github.com/muadabi) <sub>&#64;muadabi</sub> | **12** | 0 | 0 | 0 | 0 |
-| 730 | [Maierescu Marius](https://github.com/MariusDK) <sub>&#64;MariusDK</sub> | **11** | 10 | 0 | 0 | 0 |
-| 731 | [Adrian Ispas](https://github.com/adiIspas) <sub>&#64;adiIspas</sub> | **11** | 6 | 2 | 0 | 0 |
-| 732 | [Liviu Costea](https://github.com/lcostea) <sub>&#64;lcostea</sub> | **11** | 6 | 3 | 0 | 0 |
-| 733 | [Ionut Achim](https://github.com/monojack) <sub>&#64;monojack</sub> | **11** | 6 | 4 | 0 | 0 |
-| 734 | [Alexandru Carmici](https://github.com/Aleandro2000) <sub>&#64;Aleandro2000</sub> | **11** | 5 | 0 | 0 | 0 |
-| 735 | [N. Rares Ailincai](https://github.com/RaresAil) <sub>&#64;RaresAil</sub> | **11** | 3 | 0 | 1 | 6 |
-| 736 | [boyfromhell](https://github.com/boyfromhell) <sub>&#64;boyfromhell</sub> | **11** | 3 | 1 | 0 | 0 |
-| 737 | [Viorel Hirjoghi](https://github.com/ViorelH) <sub>&#64;ViorelH</sub> | **11** | 0 | 0 | 0 | 0 |
-| 738 | [Dumiy](https://github.com/Dumiy) <sub>&#64;Dumiy</sub> | **10** | 9 | 0 | 0 | 0 |
-| 739 | [Alex](https://github.com/Moldytzu) <sub>&#64;Moldytzu</sub> | **10** | 8 | 0 | 0 | 1 |
-| 740 | [Nicu](https://github.com/surdu) <sub>&#64;surdu</sub> | **10** | 7 | 1 | 0 | 2 |
-| 741 | [Alexandru Sisu](https://github.com/alexsisu) <sub>&#64;alexsisu</sub> | **10** | 6 | 0 | 0 | 0 |
-| 742 | [Haja Florin-Gabriel](https://github.com/haja-fgabriel) <sub>&#64;haja-fgabriel</sub> | **10** | 5 | 0 | 0 | 0 |
-| 743 | [Chiorean Andrei](https://github.com/CAndrei1601) <sub>&#64;CAndrei1601</sub> | **10** | 4 | 0 | 0 | 0 |
-| 744 | [Armino Popp](https://github.com/armino-dev) <sub>&#64;armino-dev</sub> | **10** | 2 | 2 | 3 | 0 |
-| 745 | [alinradut](https://github.com/alinradut) <sub>&#64;alinradut</sub> | **10** | 1 | 2 | 0 | 2 |
-| 746 | [Alin CALINCIUC](https://github.com/alincalinciuc) <sub>&#64;alincalinciuc</sub> | **10** | 0 | 1 | 0 | 0 |
-| 747 | [Patrick Vitoga](https://github.com/patrickgeorge1) <sub>&#64;patrickgeorge1</sub> | **9** | 8 | 1 | 0 | 0 |
-| 748 | [Alexandru Kullman](https://github.com/alexk1923) <sub>&#64;alexk1923</sub> | **9** | 7 | 0 | 0 | 0 |
-| 749 | [Mihai Childesco](https://github.com/mihaichildesco) <sub>&#64;mihaichildesco</sub> | **9** | 7 | 0 | 0 | 0 |
-| 750 | [Alexandru Ionut Bujdei](https://github.com/ionutab) <sub>&#64;ionutab</sub> | **9** | 6 | 0 | 0 | 0 |
+| 658 | [Tripoli80](https://github.com/Tripoli80) <sub>&#64;Tripoli80</sub> | **21** | 10 | 0 | 0 | 0 |
+| 659 | [EasyNet](https://github.com/EasyNetDev) <sub>&#64;EasyNetDev</sub> | **21** | 5 | 5 | 2 | 9 |
+| 660 | [Cornel Viorel](https://github.com/c-Viorel) <sub>&#64;c-Viorel</sub> | **21** | 3 | 7 | 0 | 0 |
+| 661 | [Mahmoud Mohasseb](https://github.com/mahmoud-mohasseb) <sub>&#64;mahmoud-mohasseb</sub> | **21** | 2 | 0 | 0 | 0 |
+| 662 | [Ihabov Marlov](https://github.com/THEBOSS619) <sub>&#64;THEBOSS619</sub> | **20** | 20 | 0 | 0 | 0 |
+| 663 | [Elena Conache](https://github.com/elenaconache) <sub>&#64;elenaconache</sub> | **20** | 20 | 0 | 0 | 0 |
+| 664 | [Mihai Balint](https://github.com/MihaiBalint) <sub>&#64;MihaiBalint</sub> | **20** | 18 | 0 | 0 | 0 |
+| 665 | [Adrian Cirstea](https://github.com/ShadowsAdi) <sub>&#64;ShadowsAdi</sub> | **20** | 17 | 3 | 0 | 0 |
+| 666 | [Victor Dodon](https://github.com/printesoi) <sub>&#64;printesoi</sub> | **20** | 17 | 1 | 0 | 0 |
+| 667 | [Butiu Victor Teodor](https://github.com/tbutiu) <sub>&#64;tbutiu</sub> | **20** | 2 | 1 | 0 | 0 |
+| 668 | [Dan Langas](https://github.com/DanLangas) <sub>&#64;DanLangas</sub> | **20** | 0 | 0 | 0 | 0 |
+| 669 | [luntras daniel](https://github.com/DANIELluntras) <sub>&#64;DANIELluntras</sub> | **19** | 14 | 0 | 0 | 0 |
+| 670 | [Maria-Minerva Vonica](https://github.com/BabyCakes13) <sub>&#64;BabyCakes13</sub> | **19** | 10 | 4 | 4 | 0 |
+| 671 | [Stefan Neculai](https://github.com/stefanneculai) <sub>&#64;stefanneculai</sub> | **19** | 4 | 5 | 0 | 2 |
+| 672 | [Doru Budai](https://github.com/codingiam) <sub>&#64;codingiam</sub> | **18** | 16 | 0 | 0 | 0 |
+| 673 | [Mircea Dobreanu](https://github.com/mcdobr) <sub>&#64;mcdobr</sub> | **18** | 16 | 0 | 0 | 0 |
+| 674 | [Mihai Vilcu](https://github.com/mihai-vlc) <sub>&#64;mihai-vlc</sub> | **18** | 15 | 0 | 0 | 1 |
+| 675 | [Timotei Dolean](https://github.com/timotei) <sub>&#64;timotei</sub> | **18** | 15 | 1 | 1 | 0 |
+| 676 | [Robert-Nicolae Șolcă](https://github.com/q1e123) <sub>&#64;q1e123</sub> | **18** | 15 | 0 | 0 | 0 |
+| 677 | [TudorDan](https://github.com/TudorDan) <sub>&#64;TudorDan</sub> | **18** | 15 | 0 | 0 | 0 |
+| 678 | [Andrei](https://github.com/andreynho2006) <sub>&#64;andreynho2006</sub> | **18** | 12 | 0 | 0 | 0 |
+| 679 | [Emanuel Miron](https://github.com/EmanuelMiron) <sub>&#64;EmanuelMiron</sub> | **18** | 12 | 1 | 0 | 0 |
+| 680 | [Munteanu Elvis](https://github.com/entirelymagic) <sub>&#64;entirelymagic</sub> | **18** | 0 | 1 | 0 | 1 |
+| 681 | [Emil Chirilă](https://github.com/EmilCreatePro) <sub>&#64;EmilCreatePro</sub> | **17** | 16 | 0 | 0 | 0 |
+| 682 | [Dr. Emanuel-Attila Kőkővics](https://github.com/Professor-Emanuel) <sub>&#64;Professor-Emanuel</sub> | **17** | 15 | 0 | 0 | 0 |
+| 683 | [Dragos-Mihai Rachieru](https://github.com/dragossusi) <sub>&#64;dragossusi</sub> | **17** | 14 | 2 | 0 | 0 |
+| 684 | [Ismayyl Atagarryyev](https://github.com/ismayy1) <sub>&#64;ismayy1</sub> | **17** | 13 | 1 | 0 | 0 |
+| 685 | [Laurentiu Soica](https://github.com/lsoica) <sub>&#64;lsoica</sub> | **17** | 12 | 2 | 0 | 3 |
+| 686 | [Marius Popescu](https://github.com/Marius22Popescu) <sub>&#64;Marius22Popescu</sub> | **17** | 11 | 4 | 0 | 0 |
+| 687 | [Indries Andrei](https://github.com/IndriesAndrei) <sub>&#64;IndriesAndrei</sub> | **17** | 10 | 0 | 0 | 0 |
+| 688 | [Nashwan Azhari](https://github.com/aznashwan) <sub>&#64;aznashwan</sub> | **17** | 7 | 5 | 0 | 1 |
+| 689 | [Gosa Bogdan](https://github.com/bogdangosa) <sub>&#64;bogdangosa</sub> | **17** | 6 | 9 | 0 | 0 |
+| 690 | [Daniel Jipa](https://github.com/danjee) <sub>&#64;danjee</sub> | **17** | 3 | 5 | 0 | 6 |
+| 691 | [Focus3D](https://github.com/Focus3D) <sub>&#64;Focus3D</sub> | **17** | 0 | 0 | 0 | 2 |
+| 692 | [Lucian Nitescu](https://github.com/NitescuLucian) <sub>&#64;NitescuLucian</sub> | **16** | 14 | 0 | 0 | 0 |
+| 693 | [Serhii Ocheretenko](https://github.com/socheretenko) <sub>&#64;socheretenko</sub> | **16** | 14 | 0 | 0 | 0 |
+| 694 | [Stempora](https://github.com/stempora) <sub>&#64;stempora</sub> | **16** | 11 | 4 | 0 | 0 |
+| 695 | [Andrei-David Nan](https://github.com/davidandw190) <sub>&#64;davidandw190</sub> | **16** | 6 | 5 | 0 | 3 |
+| 696 | [FeDEX](https://github.com/Fineas) <sub>&#64;Fineas</sub> | **16** | 2 | 2 | 0 | 2 |
+| 697 | [Valeriu Ionut Iocsa](https://github.com/ValeriuIonutIocsa) <sub>&#64;ValeriuIonutIocsa</sub> | **15** | 14 | 0 | 0 | 0 |
+| 698 | [Gabriel Valentin](https://github.com/mecheresvalentin) <sub>&#64;mecheresvalentin</sub> | **15** | 13 | 0 | 0 | 0 |
+| 699 | [Eugen Covaci](https://github.com/ecovaci) <sub>&#64;ecovaci</sub> | **15** | 12 | 0 | 0 | 0 |
+| 700 | [David Bors](https://github.com/davidxbors) <sub>&#64;davidxbors</sub> | **15** | 10 | 0 | 0 | 0 |
+| 701 | [Bogdan-Cristian Crisan](https://github.com/bccrisan) <sub>&#64;bccrisan</sub> | **15** | 10 | 0 | 0 | 0 |
+| 702 | [Mihnea Buzatu](https://github.com/mihneabuz) <sub>&#64;mihneabuz</sub> | **15** | 10 | 0 | 0 | 0 |
+| 703 | [Cristi Sandu](https://github.com/CristiSandu) <sub>&#64;CristiSandu</sub> | **15** | 8 | 7 | 0 | 0 |
+| 704 | [Roland Szabo](https://github.com/rolisz) <sub>&#64;rolisz</sub> | **15** | 5 | 2 | 0 | 2 |
+| 705 | [Mihai](https://github.com/mihaisavezi) <sub>&#64;mihaisavezi</sub> | **15** | 0 | 3 | 0 | 9 |
+| 706 | [Alexandru Oancea](https://github.com/aoancea) <sub>&#64;aoancea</sub> | **14** | 11 | 0 | 0 | 0 |
+| 707 | [Barbu Bujor](https://github.com/bbsoft0) <sub>&#64;bbsoft0</sub> | **14** | 11 | 0 | 0 | 0 |
+| 708 | [Radu Petre Tarean](https://github.com/2XG-DEV) <sub>&#64;2XG-DEV</sub> | **14** | 11 | 0 | 0 | 0 |
+| 709 | [Gabriel Dumitru](https://github.com/iGabyTM) <sub>&#64;iGabyTM</sub> | **14** | 10 | 0 | 0 | 2 |
+| 710 | [Radu Milici](https://github.com/RaduMilici) <sub>&#64;RaduMilici</sub> | **14** | 9 | 2 | 0 | 0 |
+| 711 | [Serban Constantin](https://github.com/fuzzmz) <sub>&#64;fuzzmz</sub> | **14** | 9 | 0 | 0 | 1 |
+| 712 | [Vlad-Andrei Loghin](https://github.com/LoghinVladDev) <sub>&#64;LoghinVladDev</sub> | **14** | 7 | 7 | 0 | 0 |
+| 713 | [Ciprian Ciubotariu](https://github.com/CMoH) <sub>&#64;CMoH</sub> | **14** | 5 | 4 | 0 | 1 |
+| 714 | [Adrian Castravete](https://github.com/adrian-castravete) <sub>&#64;adrian-castravete</sub> | **14** | 5 | 4 | 0 | 1 |
+| 715 | [Iulian Popa](https://github.com/iulyanp) <sub>&#64;iulyanp</sub> | **13** | 13 | 0 | 0 | 0 |
+| 716 | [Radu Martin](https://github.com/radumro) <sub>&#64;radumro</sub> | **13** | 12 | 1 | 0 | 0 |
+| 717 | [Alexandru Calciu](https://github.com/calex257) <sub>&#64;calex257</sub> | **13** | 11 | 0 | 0 | 0 |
+| 718 | [Tufan Ionut-Petrisor](https://github.com/TufanIonut) <sub>&#64;TufanIonut</sub> | **13** | 11 | 0 | 0 | 0 |
+| 719 | [Palfalvi Laszlo Lorand](https://github.com/LorandP) <sub>&#64;LorandP</sub> | **13** | 11 | 1 | 0 | 0 |
+| 720 | [Dani Gorbaciov](https://github.com/danigorbaciov) <sub>&#64;danigorbaciov</sub> | **13** | 9 | 0 | 0 | 0 |
+| 721 | [Alex Benchea](https://github.com/Aquaryus01) <sub>&#64;Aquaryus01</sub> | **13** | 9 | 1 | 0 | 0 |
+| 722 | [Luca Sas](https://github.com/SasLuca) <sub>&#64;SasLuca</sub> | **13** | 6 | 2 | 0 | 0 |
+| 723 | [Stefan](https://github.com/StefanSelfTaught) <sub>&#64;StefanSelfTaught</sub> | **12** | 9 | 2 | 0 | 0 |
+| 724 | [David Petric](https://github.com/davidpetric) <sub>&#64;davidpetric</sub> | **12** | 8 | 1 | 0 | 0 |
+| 725 | [Ciprian Ursulean](https://github.com/ciprian123) <sub>&#64;ciprian123</sub> | **12** | 8 | 4 | 0 | 0 |
+| 726 | [Simon Catalin](https://github.com/kTz1) <sub>&#64;kTz1</sub> | **12** | 7 | 3 | 0 | 0 |
+| 727 | [Ioan Festeu](https://github.com/ioanfesteu) <sub>&#64;ioanfesteu</sub> | **12** | 6 | 2 | 0 | 1 |
+| 728 | [Andrei Filip](https://github.com/andreifilip123) <sub>&#64;andreifilip123</sub> | **12** | 2 | 3 | 0 | 3 |
+| 729 | [Horatiu Dan](https://github.com/horatiucd) <sub>&#64;horatiucd</sub> | **12** | 2 | 0 | 2 | 0 |
+| 730 | [Muad&#39;Abi](https://github.com/muadabi) <sub>&#64;muadabi</sub> | **12** | 0 | 0 | 0 | 0 |
+| 731 | [Maierescu Marius](https://github.com/MariusDK) <sub>&#64;MariusDK</sub> | **11** | 10 | 0 | 0 | 0 |
+| 732 | [Adrian Ispas](https://github.com/adiIspas) <sub>&#64;adiIspas</sub> | **11** | 6 | 2 | 0 | 0 |
+| 733 | [Liviu Costea](https://github.com/lcostea) <sub>&#64;lcostea</sub> | **11** | 6 | 3 | 0 | 0 |
+| 734 | [Ionut Achim](https://github.com/monojack) <sub>&#64;monojack</sub> | **11** | 6 | 4 | 0 | 0 |
+| 735 | [Alexandru Carmici](https://github.com/Aleandro2000) <sub>&#64;Aleandro2000</sub> | **11** | 5 | 0 | 0 | 0 |
+| 736 | [N. Rares Ailincai](https://github.com/RaresAil) <sub>&#64;RaresAil</sub> | **11** | 3 | 0 | 1 | 6 |
+| 737 | [boyfromhell](https://github.com/boyfromhell) <sub>&#64;boyfromhell</sub> | **11** | 3 | 1 | 0 | 0 |
+| 738 | [Viorel Hirjoghi](https://github.com/ViorelH) <sub>&#64;ViorelH</sub> | **11** | 0 | 0 | 0 | 0 |
+| 739 | [Dumiy](https://github.com/Dumiy) <sub>&#64;Dumiy</sub> | **10** | 9 | 0 | 0 | 0 |
+| 740 | [Alex](https://github.com/Moldytzu) <sub>&#64;Moldytzu</sub> | **10** | 8 | 0 | 0 | 1 |
+| 741 | [Nicu](https://github.com/surdu) <sub>&#64;surdu</sub> | **10** | 7 | 1 | 0 | 2 |
+| 742 | [Alexandru Sisu](https://github.com/alexsisu) <sub>&#64;alexsisu</sub> | **10** | 6 | 0 | 0 | 0 |
+| 743 | [Haja Florin-Gabriel](https://github.com/haja-fgabriel) <sub>&#64;haja-fgabriel</sub> | **10** | 5 | 0 | 0 | 0 |
+| 744 | [Chiorean Andrei](https://github.com/CAndrei1601) <sub>&#64;CAndrei1601</sub> | **10** | 4 | 0 | 0 | 0 |
+| 745 | [Armino Popp](https://github.com/armino-dev) <sub>&#64;armino-dev</sub> | **10** | 2 | 2 | 3 | 0 |
+| 746 | [alinradut](https://github.com/alinradut) <sub>&#64;alinradut</sub> | **10** | 1 | 2 | 0 | 2 |
+| 747 | [Alin CALINCIUC](https://github.com/alincalinciuc) <sub>&#64;alincalinciuc</sub> | **10** | 0 | 1 | 0 | 0 |
+| 748 | [Patrick Vitoga](https://github.com/patrickgeorge1) <sub>&#64;patrickgeorge1</sub> | **9** | 8 | 1 | 0 | 0 |
+| 749 | [Alexandru Kullman](https://github.com/alexk1923) <sub>&#64;alexk1923</sub> | **9** | 7 | 0 | 0 | 0 |
+| 750 | [Mihai Childesco](https://github.com/mihaichildesco) <sub>&#64;mihaichildesco</sub> | **9** | 7 | 0 | 0 | 0 |
 
 </details>
 
 <details>
-<summary><b>Ranks 751–914</b></summary>
+<summary><b>Ranks 751–916</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 751 | [Andrei Nitescu](https://github.com/andreinitescu) <sub>&#64;andreinitescu</sub> | **9** | 3 | 0 | 0 | 0 |
-| 752 | [Navid](https://github.com/navid59) <sub>&#64;navid59</sub> | **9** | 2 | 2 | 0 | 0 |
-| 753 | [Alex Szasz](https://github.com/alexxed) <sub>&#64;alexxed</sub> | **9** | 1 | 0 | 5 | 1 |
-| 754 | [Nicusor Iorga](https://github.com/IoghiStudio) <sub>&#64;IoghiStudio</sub> | **8** | 8 | 0 | 0 | 0 |
-| 755 | [Tudor Avram](https://github.com/a96tudor) <sub>&#64;a96tudor</sub> | **8** | 7 | 0 | 0 | 0 |
-| 756 | [Alin Capitanescu](https://github.com/alincc) <sub>&#64;alincc</sub> | **8** | 6 | 0 | 0 | 0 |
-| 757 | [Florian-Luis Micu](https://github.com/luis6156) <sub>&#64;luis6156</sub> | **8** | 6 | 1 | 0 | 0 |
-| 758 | [Vlad Puscaru](https://github.com/vladpuscaru) <sub>&#64;vladpuscaru</sub> | **8** | 6 | 0 | 0 | 0 |
-| 759 | [Eduard](https://github.com/MrAugu) <sub>&#64;MrAugu</sub> | **8** | 5 | 0 | 0 | 0 |
-| 760 | [Iona Hrapșa](https://github.com/ihrapsa) <sub>&#64;ihrapsa</sub> | **8** | 4 | 1 | 0 | 1 |
-| 761 | [Barosandu](https://github.com/Barosandu) <sub>&#64;Barosandu</sub> | **8** | 4 | 1 | 0 | 2 |
-| 762 | [Catalin Zmole](https://github.com/czmole) <sub>&#64;czmole</sub> | **8** | 3 | 2 | 0 | 0 |
-| 763 | [Andrei Hrs](https://github.com/andreihrs) <sub>&#64;andreihrs</sub> | **8** | 1 | 1 | 5 | 0 |
-| 764 | [Catalin Moldovan](https://github.com/heretique) <sub>&#64;heretique</sub> | **8** | 0 | 0 | 0 | 0 |
-| 765 | [Bogdan Bivolaru](https://github.com/bogdanbiv) <sub>&#64;bogdanbiv</sub> | **8** | 0 | 0 | 0 | 1 |
-| 766 | [Daniel Ionescu](https://github.com/kriketti) <sub>&#64;kriketti</sub> | **8** | 0 | 0 | 0 | 0 |
-| 767 | [Marin Florin](https://github.com/marinflorin) <sub>&#64;marinflorin</sub> | **8** | 0 | 1 | 0 | 0 |
-| 768 | [Roman Tudor](https://github.com/romantudorofficial) <sub>&#64;romantudorofficial</sub> | **7** | 6 | 0 | 0 | 0 |
-| 769 | [Grigore-Gabriel Trifan](https://github.com/GregTrifan) <sub>&#64;GregTrifan</sub> | **7** | 6 | 0 | 0 | 0 |
-| 770 | [Mihai-Alexandru](https://github.com/mihaicodes) <sub>&#64;mihaicodes</sub> | **7** | 5 | 0 | 0 | 0 |
-| 771 | [Andrei Ciobanu](https://github.com/nomemory) <sub>&#64;nomemory</sub> | **7** | 3 | 0 | 1 | 1 |
-| 772 | [Dragoș Tiselice](https://github.com/dragostis) <sub>&#64;dragostis</sub> | **7** | 3 | 3 | 0 | 0 |
-| 773 | [Marius-Sorin Stratulat](https://github.com/smariussorin) <sub>&#64;smariussorin</sub> | **7** | 3 | 2 | 0 | 0 |
-| 774 | [Adrian Roland Clepcea](https://github.com/adiclepcea) <sub>&#64;adiclepcea</sub> | **7** | 1 | 1 | 2 | 1 |
-| 775 | [Teodor Filp](https://github.com/teofilp) <sub>&#64;teofilp</sub> | **7** | 0 | 7 | 0 | 0 |
-| 776 | [Hreniuc Cristian-Alexandru](https://github.com/chreniuc) <sub>&#64;chreniuc</sub> | **7** | 0 | 0 | 0 | 5 |
-| 777 | [Paul](https://github.com/paulenuta) <sub>&#64;paulenuta</sub> | **7** | 0 | 0 | 0 | 0 |
-| 778 | [Mohamed Ali](https://github.com/mohamedali12317) <sub>&#64;mohamedali12317</sub> | **6** | 6 | 0 | 0 | 0 |
-| 779 | [Bogdan Budaca](https://github.com/BudacaB) <sub>&#64;BudacaB</sub> | **6** | 4 | 0 | 0 | 0 |
-| 780 | [Remus Bunduc](https://github.com/remusb) <sub>&#64;remusb</sub> | **6** | 4 | 0 | 0 | 0 |
-| 781 | [Marius Nicolae](https://github.com/bytao7mao) <sub>&#64;bytao7mao</sub> | **6** | 3 | 0 | 0 | 0 |
-| 782 | [Bogdan Macovei](https://github.com/bogdanmacovei) <sub>&#64;bogdanmacovei</sub> | **6** | 3 | 1 | 0 | 0 |
-| 783 | [Florin Relea](https://github.com/florinrelea) <sub>&#64;florinrelea</sub> | **6** | 3 | 0 | 0 | 0 |
-| 784 | [Hak](https://github.com/mostlyhak) <sub>&#64;mostlyhak</sub> | **6** | 2 | 0 | 0 | 0 |
-| 785 | [Emil](https://github.com/EmilMarian) <sub>&#64;EmilMarian</sub> | **6** | 2 | 0 | 0 | 0 |
-| 786 | [Clain](https://github.com/racoltacalin) <sub>&#64;racoltacalin</sub> | **6** | 1 | 0 | 0 | 0 |
-| 787 | [Liviu-Ionut Gheorghe](https://github.com/liviu-gheorghe) <sub>&#64;liviu-gheorghe</sub> | **6** | 1 | 1 | 1 | 2 |
-| 788 | [vasilevladilie](https://github.com/vasilevladilie) <sub>&#64;vasilevladilie</sub> | **6** | 1 | 1 | 0 | 0 |
-| 789 | [Goiceanu Ciprian](https://github.com/cipas) <sub>&#64;cipas</sub> | **6** | 1 | 3 | 0 | 1 |
-| 790 | [Robert Lucian Chiriac](https://github.com/RobertLucian) <sub>&#64;RobertLucian</sub> | **6** | 0 | 3 | 0 | 1 |
-| 791 | [Andrei Tenescu](https://github.com/Tzeny) <sub>&#64;Tzeny</sub> | **6** | 0 | 0 | 0 | 0 |
-| 792 | [Liviu](https://github.com/nliviu) <sub>&#64;nliviu</sub> | **5** | 4 | 0 | 0 | 1 |
-| 793 | [Cristian Ioanin](https://github.com/cristianioanin) <sub>&#64;cristianioanin</sub> | **5** | 4 | 0 | 0 | 0 |
-| 794 | [Ioan Albescu](https://github.com/ialbescu) <sub>&#64;ialbescu</sub> | **5** | 4 | 0 | 0 | 0 |
-| 795 | [Andrei Bucur](https://github.com/tabask0) <sub>&#64;tabask0</sub> | **5** | 4 | 0 | 0 | 0 |
-| 796 | [Adrian-Claudiu Adam](https://github.com/Seras3) <sub>&#64;Seras3</sub> | **5** | 3 | 0 | 2 | 0 |
-| 797 | [George Suveti](https://github.com/gsuveti) <sub>&#64;gsuveti</sub> | **5** | 3 | 0 | 0 | 0 |
-| 798 | [Ionuț G. Stan](https://github.com/igstan) <sub>&#64;igstan</sub> | **5** | 2 | 1 | 0 | 1 |
-| 799 | [Adrian Popa](https://github.com/mad-ady) <sub>&#64;mad-ady</sub> | **5** | 2 | 0 | 0 | 3 |
-| 800 | [Remus Samoila](https://github.com/Garfield74) <sub>&#64;Garfield74</sub> | **5** | 2 | 1 | 0 | 1 |
-| 801 | [Daniel Turuș](https://github.com/danielturus) <sub>&#64;danielturus</sub> | **5** | 1 | 0 | 0 | 0 |
-| 802 | [Iulia Zidaru](https://github.com/iuliazidaru) <sub>&#64;iuliazidaru</sub> | **5** | 1 | 1 | 0 | 0 |
-| 803 | [Samuel Chiriluta](https://github.com/samuel4x4) <sub>&#64;samuel4x4</sub> | **5** | 0 | 1 | 0 | 1 |
-| 804 | [Adry](https://github.com/adriiiiiix) <sub>&#64;adriiiiiix</sub> | **4** | 4 | 0 | 0 | 0 |
-| 805 | [Iuga Marian Silviu](https://github.com/iugamarian) <sub>&#64;iugamarian</sub> | **4** | 4 | 0 | 0 | 0 |
-| 806 | [Mihailescu Eduard-Florin](https://github.com/Starnox) <sub>&#64;Starnox</sub> | **4** | 3 | 0 | 0 | 0 |
-| 807 | [Ian Bog&#39;Ste](https://github.com/bogste) <sub>&#64;bogste</sub> | **4** | 3 | 0 | 0 | 0 |
-| 808 | [David Rosu](https://github.com/rosudavidg) <sub>&#64;rosudavidg</sub> | **4** | 3 | 0 | 0 | 0 |
-| 809 | [Mihai Stanciu](https://github.com/mstanciu552) <sub>&#64;mstanciu552</sub> | **4** | 3 | 0 | 0 | 0 |
-| 810 | [RobicaCodeaza](https://github.com/RobicaCodeaza) <sub>&#64;RobicaCodeaza</sub> | **4** | 3 | 0 | 0 | 0 |
-| 811 | [Victor220](https://github.com/Victor220291) <sub>&#64;Victor220291</sub> | **4** | 3 | 0 | 0 | 0 |
-| 812 | [Bogdan Dinu](https://github.com/badu) <sub>&#64;badu</sub> | **4** | 2 | 0 | 0 | 0 |
-| 813 | [Sorin Miroiu](https://github.com/sorinmiroiu97) <sub>&#64;sorinmiroiu97</sub> | **4** | 2 | 0 | 0 | 0 |
-| 814 | [Cristian Stoica](https://github.com/cristianst85) <sub>&#64;cristianst85</sub> | **4** | 2 | 1 | 0 | 0 |
-| 815 | [Pavel Palancica](https://github.com/ppalancica) <sub>&#64;ppalancica</sub> | **4** | 2 | 0 | 0 | 0 |
-| 816 | [Stef Eduard](https://github.com/eduardstef926) <sub>&#64;eduardstef926</sub> | **4** | 2 | 0 | 0 | 0 |
-| 817 | [Octavian Nicu Șulic](https://github.com/octavian-sn) <sub>&#64;octavian-sn</sub> | **4** | 2 | 1 | 0 | 0 |
-| 818 | [Petronel MALUTAN (p.m)](https://github.com/malutanpetronel) <sub>&#64;malutanpetronel</sub> | **4** | 2 | 0 | 0 | 0 |
-| 819 | [Cosmin Ioniță](https://github.com/cosmin-ionita) <sub>&#64;cosmin-ionita</sub> | **4** | 1 | 1 | 0 | 0 |
-| 820 | [Gabriel Croitoru](https://github.com/GabrielCC) <sub>&#64;GabrielCC</sub> | **4** | 1 | 0 | 0 | 0 |
-| 821 | [Valentin Padurean (Ogg)](https://github.com/padurean) <sub>&#64;padurean</sub> | **4** | 0 | 0 | 0 | 1 |
-| 822 | [Gabriel Imre](https://github.com/gimre) <sub>&#64;gimre</sub> | **4** | 0 | 1 | 0 | 1 |
-| 823 | [Vladimir Gorea](https://github.com/smileservices) <sub>&#64;smileservices</sub> | **4** | 0 | 0 | 0 | 0 |
-| 824 | [Nazar Lipkovskyy](https://github.com/Nazjara) <sub>&#64;Nazjara</sub> | **4** | 0 | 0 | 0 | 0 |
-| 825 | [Narcis Lazăr](https://github.com/lazarnarcis) <sub>&#64;lazarnarcis</sub> | **3** | 3 | 0 | 0 | 0 |
-| 826 | [Constantin Dumitrescu](https://github.com/dumconstantin) <sub>&#64;dumconstantin</sub> | **3** | 3 | 0 | 0 | 0 |
-| 827 | [Gabriel Ciuloaica 🦀](https://github.com/devsprint) <sub>&#64;devsprint</sub> | **3** | 3 | 0 | 0 | 0 |
-| 828 | [Dragos Niculai](https://github.com/dragos-niculai) <sub>&#64;dragos-niculai</sub> | **3** | 3 | 0 | 0 | 0 |
-| 829 | [Ștefan Neacșu-Miclea](https://github.com/stefnmUBB) <sub>&#64;stefnmUBB</sub> | **3** | 3 | 0 | 0 | 0 |
-| 830 | [Octav Țeculescu](https://github.com/KennyTheBard) <sub>&#64;KennyTheBard</sub> | **3** | 3 | 0 | 0 | 0 |
-| 831 | [Ciprian Olaru](https://github.com/xovest) <sub>&#64;xovest</sub> | **3** | 3 | 0 | 0 | 0 |
-| 832 | [Cristi Jora](https://github.com/cristijora) <sub>&#64;cristijora</sub> | **3** | 2 | 1 | 0 | 0 |
-| 833 | [Narcis Iulian Paun](https://github.com/alpenzoo) <sub>&#64;alpenzoo</sub> | **3** | 2 | 0 | 0 | 0 |
-| 834 | [Andrei-Cristian Rad](https://github.com/radandreicristian) <sub>&#64;radandreicristian</sub> | **3** | 2 | 0 | 0 | 0 |
-| 835 | [Razvan Rujoiu](https://github.com/razvanrujoiu) <sub>&#64;razvanrujoiu</sub> | **3** | 2 | 0 | 0 | 0 |
-| 836 | [Calincan Mircea Ioan](https://github.com/calincan2000) <sub>&#64;calincan2000</sub> | **3** | 2 | 0 | 0 | 0 |
-| 837 | [Daniel Artenie](https://github.com/dartenie) <sub>&#64;dartenie</sub> | **3** | 2 | 0 | 0 | 0 |
-| 838 | [Aris Buzachis](https://github.com/arisro) <sub>&#64;arisro</sub> | **3** | 2 | 0 | 0 | 0 |
-| 839 | [Sergiu Iacob](https://github.com/sergiuiacob1) <sub>&#64;sergiuiacob1</sub> | **3** | 2 | 0 | 0 | 0 |
-| 840 | [Alex Enache](https://github.com/aenache99) <sub>&#64;aenache99</sub> | **3** | 2 | 0 | 0 | 0 |
-| 841 | [Alex Mang](https://github.com/iamalexmang) <sub>&#64;iamalexmang</sub> | **3** | 1 | 0 | 0 | 0 |
-| 842 | [Attila Tőkés](https://github.com/bluetiger9) <sub>&#64;bluetiger9</sub> | **3** | 1 | 0 | 0 | 0 |
-| 843 | [Hetmann W. Iohan](https://github.com/hetmann) <sub>&#64;hetmann</sub> | **3** | 0 | 0 | 0 | 0 |
-| 844 | [Artur Grigor](https://github.com/arturgrigor) <sub>&#64;arturgrigor</sub> | **3** | 0 | 3 | 0 | 0 |
-| 845 | [Codrin Iftimie](https://github.com/codrin-iftimie) <sub>&#64;codrin-iftimie</sub> | **3** | 0 | 0 | 0 | 2 |
-| 846 | [Vlad](https://github.com/yattsu) <sub>&#64;yattsu</sub> | **3** | 0 | 0 | 0 | 0 |
-| 847 | [Baciu Vlad-Eusebiu](https://github.com/vladBaciu) <sub>&#64;vladBaciu</sub> | **3** | 0 | 1 | 0 | 0 |
-| 848 | [Cris M](https://github.com/f3rno64) <sub>&#64;f3rno64</sub> | **3** | 0 | 3 | 0 | 0 |
-| 849 | [Lucian Pantea](https://github.com/TheMasterR) <sub>&#64;TheMasterR</sub> | **3** | 0 | 0 | 0 | 1 |
-| 850 | [Ionut Moldoveanu](https://github.com/tachyean) <sub>&#64;tachyean</sub> | **3** | 0 | 0 | 0 | 0 |
-| 851 | [Radu Marinoiu](https://github.com/radumarinoiu) <sub>&#64;radumarinoiu</sub> | **3** | 0 | 0 | 0 | 2 |
-| 852 | [Tigru36](https://github.com/Tigru36) <sub>&#64;Tigru36</sub> | **3** | 0 | 3 | 0 | 0 |
-| 853 | [l0rd0fs1n](https://github.com/l0rd0fs1n) <sub>&#64;l0rd0fs1n</sub> | **3** | 0 | 0 | 0 | 0 |
-| 854 | [Adrian Oprea](https://github.com/oprearocks) <sub>&#64;oprearocks</sub> | **2** | 2 | 0 | 0 | 0 |
-| 855 | [Eva Lavinia Bucur](https://github.com/BucurEva87) <sub>&#64;BucurEva87</sub> | **2** | 2 | 0 | 0 | 0 |
-| 856 | [GhostNear](https://github.com/ghostnear) <sub>&#64;ghostnear</sub> | **2** | 2 | 0 | 0 | 0 |
-| 857 | [David Banu](https://github.com/davidbanu) <sub>&#64;davidbanu</sub> | **2** | 2 | 0 | 0 | 0 |
-| 858 | [Franciska Török](https://github.com/fanimator12) <sub>&#64;fanimator12</sub> | **2** | 2 | 0 | 0 | 0 |
-| 859 | [Kuran Kaname](https://github.com/celtare21) <sub>&#64;celtare21</sub> | **2** | 1 | 0 | 0 | 0 |
-| 860 | [Alin Pisica](https://github.com/alinpisica) <sub>&#64;alinpisica</sub> | **2** | 1 | 0 | 0 | 0 |
-| 861 | [Andrei Coman](https://github.com/comandrei) <sub>&#64;comandrei</sub> | **2** | 1 | 0 | 0 | 0 |
-| 862 | [Robert Docan](https://github.com/robertdluigi) <sub>&#64;robertdluigi</sub> | **2** | 1 | 0 | 0 | 0 |
-| 863 | [Ana-Maria Mîrza](https://github.com/Ana-Mirza) <sub>&#64;Ana-Mirza</sub> | **2** | 1 | 0 | 0 | 0 |
-| 864 | [Liviu Vladutu](https://github.com/vliviu) <sub>&#64;vliviu</sub> | **2** | 1 | 0 | 0 | 0 |
-| 865 | [Ioana Mihaela Curelusa](https://github.com/curelusaioana29) <sub>&#64;curelusaioana29</sub> | **2** | 1 | 0 | 0 | 0 |
-| 866 | [Adelin Gabriel Chiș](https://github.com/adelingabriel08) <sub>&#64;adelingabriel08</sub> | **2** | 1 | 0 | 0 | 0 |
-| 867 | [Adrian Croitoru](https://github.com/adriancroitoru97) <sub>&#64;adriancroitoru97</sub> | **2** | 1 | 0 | 0 | 0 |
-| 868 | [Cristian Florin Gabor](https://github.com/cristiangabor) <sub>&#64;cristiangabor</sub> | **2** | 1 | 0 | 0 | 0 |
-| 869 | [Ovidiu Postoiu](https://github.com/Postoiu) <sub>&#64;Postoiu</sub> | **2** | 1 | 0 | 0 | 0 |
-| 870 | [Alexandru Stroia](https://github.com/AlexStroia) <sub>&#64;AlexStroia</sub> | **2** | 1 | 0 | 0 | 0 |
-| 871 | [Baciu Tudor Stefan](https://github.com/baciutudorstefan) <sub>&#64;baciutudorstefan</sub> | **2** | 1 | 0 | 0 | 0 |
-| 872 | [Radu](https://github.com/CodeRadu) <sub>&#64;CodeRadu</sub> | **2** | 1 | 0 | 0 | 0 |
-| 873 | [Marius Ungureanu](https://github.com/Therzok) <sub>&#64;Therzok</sub> | **2** | 0 | 0 | 0 | 1 |
-| 874 | [Andrei Stoicescu](https://github.com/andrei4002) <sub>&#64;andrei4002</sub> | **2** | 0 | 1 | 0 | 1 |
-| 875 | [Stern Cristian David](https://github.com/crstern) <sub>&#64;crstern</sub> | **2** | 0 | 0 | 0 | 0 |
-| 876 | [Catalin Onofrei](https://github.com/cathalin) <sub>&#64;cathalin</sub> | **2** | 0 | 0 | 0 | 0 |
-| 877 | [Mihai Voicescu](https://github.com/mihai1voicescu) <sub>&#64;mihai1voicescu</sub> | **2** | 0 | 0 | 0 | 2 |
-| 878 | [Razvan](https://github.com/prazvan) <sub>&#64;prazvan</sub> | **2** | 0 | 0 | 0 | 0 |
-| 879 | [Beniamin Marcu](https://github.com/marqbeniamin) <sub>&#64;marqbeniamin</sub> | **1** | 1 | 0 | 0 | 0 |
-| 880 | [Kevin Scannell](https://github.com/kscanne) <sub>&#64;kscanne</sub> | **1** | 1 | 0 | 0 | 0 |
-| 881 | [Ina Tsetsova](https://github.com/tsetsova) <sub>&#64;tsetsova</sub> | **1** | 1 | 0 | 0 | 0 |
-| 882 | [Adrian Nuta](https://github.com/adriannuta) <sub>&#64;adriannuta</sub> | **1** | 1 | 0 | 0 | 0 |
-| 883 | [Crăciun Petrișor](https://github.com/petrisorcraciun) <sub>&#64;petrisorcraciun</sub> | **1** | 1 | 0 | 0 | 0 |
-| 884 | [Radu Pașparugă](https://github.com/radupasparuga) <sub>&#64;radupasparuga</sub> | **1** | 1 | 0 | 0 | 0 |
-| 885 | [Marius Adam](https://github.com/mariusadam) <sub>&#64;mariusadam</sub> | **1** | 1 | 0 | 0 | 0 |
-| 886 | [Dragos Neata](https://github.com/caprioara) <sub>&#64;caprioara</sub> | **1** | 1 | 0 | 0 | 0 |
-| 887 | [Adrian Voicu](https://github.com/avenirer) <sub>&#64;avenirer</sub> | **1** | 0 | 0 | 0 | 0 |
-| 888 | [Alexandra Iordache](https://github.com/alxiord) <sub>&#64;alxiord</sub> | **1** | 0 | 0 | 1 | 0 |
-| 889 | [Michael Spieler](https://github.com/msplr) <sub>&#64;msplr</sub> | **1** | 0 | 0 | 0 | 1 |
-| 890 | [Miky](https://github.com/MikyPopescu) <sub>&#64;MikyPopescu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 891 | [Alina Mihai](https://github.com/alinaMihai) <sub>&#64;alinaMihai</sub> | **1** | 0 | 0 | 0 | 1 |
-| 892 | [Horațiu Udrea](https://github.com/horatiu-udrea) <sub>&#64;horatiu-udrea</sub> | **1** | 0 | 0 | 1 | 0 |
-| 893 | [George Șut](https://github.com/sutgeorge) <sub>&#64;sutgeorge</sub> | **1** | 0 | 0 | 0 | 1 |
-| 894 | [Constantin Gabriel](https://github.com/gabrielconstantin02) <sub>&#64;gabrielconstantin02</sub> | **1** | 0 | 0 | 0 | 0 |
-| 895 | [Ionut Andonescu](https://github.com/andonescu) <sub>&#64;andonescu</sub> | **1** | 0 | 1 | 0 | 0 |
-| 896 | [Mihai Costea](https://github.com/macostea) <sub>&#64;macostea</sub> | **1** | 0 | 1 | 0 | 0 |
-| 897 | [Dan Constantinescu](https://github.com/aircraft721) <sub>&#64;aircraft721</sub> | **1** | 0 | 0 | 0 | 0 |
-| 898 | [Petrică Martinescu](https://github.com/petrica) <sub>&#64;petrica</sub> | **1** | 0 | 0 | 0 | 0 |
-| 899 | [Lucian Iliescu](https://github.com/lucian606) <sub>&#64;lucian606</sub> | **1** | 0 | 0 | 0 | 0 |
-| 900 | [Vlad Bulimac](https://github.com/bulivlad) <sub>&#64;bulivlad</sub> | **1** | 0 | 0 | 0 | 0 |
-| 901 | [Lucian Rotaru](https://github.com/lucianrotaru) <sub>&#64;lucianrotaru</sub> | **1** | 0 | 0 | 0 | 0 |
-| 902 | [Catalin Dumitru](https://github.com/colin-dumitru) <sub>&#64;colin-dumitru</sub> | **1** | 0 | 0 | 0 | 0 |
-| 903 | [Sami Gabor](https://github.com/samigabor) <sub>&#64;samigabor</sub> | **1** | 0 | 0 | 0 | 0 |
-| 904 | [Paul Serghie](https://github.com/sefulretelei) <sub>&#64;sefulretelei</sub> | **1** | 0 | 0 | 0 | 0 |
-| 905 | [Ciprian Platica](https://github.com/cipick) <sub>&#64;cipick</sub> | **1** | 0 | 0 | 0 | 0 |
-| 906 | [Remus Buzatu](https://github.com/rbuzatu90) <sub>&#64;rbuzatu90</sub> | **1** | 0 | 0 | 0 | 0 |
-| 907 | [Cosmin-Romeo TANASE](https://github.com/tanasecosminromeo) <sub>&#64;tanasecosminromeo</sub> | **1** | 0 | 0 | 0 | 0 |
-| 908 | [Elena Calcan](https://github.com/elenacalcan26) <sub>&#64;elenacalcan26</sub> | **1** | 0 | 0 | 1 | 0 |
-| 909 | [Fulop Alex-Dominic](https://github.com/alex-fulop) <sub>&#64;alex-fulop</sub> | **1** | 0 | 0 | 0 | 1 |
-| 910 | [Șerban Robu](https://github.com/serbanrobu) <sub>&#64;serbanrobu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 911 | [Claudiu RAVEICA](https://github.com/craveica) <sub>&#64;craveica</sub> | **1** | 0 | 0 | 0 | 0 |
-| 912 | [Alex M](https://github.com/alexmanoliu) <sub>&#64;alexmanoliu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 913 | [Codrut TG](https://github.com/codrut) <sub>&#64;codrut</sub> | **1** | 0 | 0 | 0 | 0 |
-| 914 | [Ionut Margarint](https://github.com/ionut-09) <sub>&#64;ionut-09</sub> | **1** | 0 | 0 | 0 | 0 |
+| 751 | [Alexandru Ionut Bujdei](https://github.com/ionutab) <sub>&#64;ionutab</sub> | **9** | 6 | 0 | 0 | 0 |
+| 752 | [Andrei Nitescu](https://github.com/andreinitescu) <sub>&#64;andreinitescu</sub> | **9** | 3 | 0 | 0 | 0 |
+| 753 | [Navid](https://github.com/navid59) <sub>&#64;navid59</sub> | **9** | 2 | 2 | 0 | 0 |
+| 754 | [Alex Szasz](https://github.com/alexxed) <sub>&#64;alexxed</sub> | **9** | 1 | 0 | 5 | 1 |
+| 755 | [Nicusor Iorga](https://github.com/IoghiStudio) <sub>&#64;IoghiStudio</sub> | **8** | 8 | 0 | 0 | 0 |
+| 756 | [Tudor Avram](https://github.com/a96tudor) <sub>&#64;a96tudor</sub> | **8** | 7 | 0 | 0 | 0 |
+| 757 | [Alin Capitanescu](https://github.com/alincc) <sub>&#64;alincc</sub> | **8** | 6 | 0 | 0 | 0 |
+| 758 | [Florian-Luis Micu](https://github.com/luis6156) <sub>&#64;luis6156</sub> | **8** | 6 | 1 | 0 | 0 |
+| 759 | [Vlad Puscaru](https://github.com/vladpuscaru) <sub>&#64;vladpuscaru</sub> | **8** | 6 | 0 | 0 | 0 |
+| 760 | [Eduard](https://github.com/MrAugu) <sub>&#64;MrAugu</sub> | **8** | 5 | 0 | 0 | 0 |
+| 761 | [Iona Hrapșa](https://github.com/ihrapsa) <sub>&#64;ihrapsa</sub> | **8** | 4 | 1 | 0 | 1 |
+| 762 | [Barosandu](https://github.com/Barosandu) <sub>&#64;Barosandu</sub> | **8** | 4 | 1 | 0 | 2 |
+| 763 | [Catalin Zmole](https://github.com/czmole) <sub>&#64;czmole</sub> | **8** | 3 | 2 | 0 | 0 |
+| 764 | [Andrei Hrs](https://github.com/andreihrs) <sub>&#64;andreihrs</sub> | **8** | 1 | 1 | 5 | 0 |
+| 765 | [Catalin Moldovan](https://github.com/heretique) <sub>&#64;heretique</sub> | **8** | 0 | 0 | 0 | 0 |
+| 766 | [Bogdan Bivolaru](https://github.com/bogdanbiv) <sub>&#64;bogdanbiv</sub> | **8** | 0 | 0 | 0 | 1 |
+| 767 | [Daniel Ionescu](https://github.com/kriketti) <sub>&#64;kriketti</sub> | **8** | 0 | 0 | 0 | 0 |
+| 768 | [Marin Florin](https://github.com/marinflorin) <sub>&#64;marinflorin</sub> | **8** | 0 | 1 | 0 | 0 |
+| 769 | [Roman Tudor](https://github.com/romantudorofficial) <sub>&#64;romantudorofficial</sub> | **7** | 6 | 0 | 0 | 0 |
+| 770 | [Grigore-Gabriel Trifan](https://github.com/GregTrifan) <sub>&#64;GregTrifan</sub> | **7** | 6 | 0 | 0 | 0 |
+| 771 | [Mihai-Alexandru](https://github.com/mihaicodes) <sub>&#64;mihaicodes</sub> | **7** | 5 | 0 | 0 | 0 |
+| 772 | [Andrei Ciobanu](https://github.com/nomemory) <sub>&#64;nomemory</sub> | **7** | 3 | 0 | 1 | 1 |
+| 773 | [Dragoș Tiselice](https://github.com/dragostis) <sub>&#64;dragostis</sub> | **7** | 3 | 3 | 0 | 0 |
+| 774 | [Marius-Sorin Stratulat](https://github.com/smariussorin) <sub>&#64;smariussorin</sub> | **7** | 3 | 2 | 0 | 0 |
+| 775 | [Adrian Roland Clepcea](https://github.com/adiclepcea) <sub>&#64;adiclepcea</sub> | **7** | 1 | 1 | 2 | 1 |
+| 776 | [Teodor Filp](https://github.com/teofilp) <sub>&#64;teofilp</sub> | **7** | 0 | 7 | 0 | 0 |
+| 777 | [Hreniuc Cristian-Alexandru](https://github.com/chreniuc) <sub>&#64;chreniuc</sub> | **7** | 0 | 0 | 0 | 5 |
+| 778 | [Paul](https://github.com/paulenuta) <sub>&#64;paulenuta</sub> | **7** | 0 | 0 | 0 | 0 |
+| 779 | [Mohamed Ali](https://github.com/mohamedali12317) <sub>&#64;mohamedali12317</sub> | **6** | 6 | 0 | 0 | 0 |
+| 780 | [Bogdan Budaca](https://github.com/BudacaB) <sub>&#64;BudacaB</sub> | **6** | 4 | 0 | 0 | 0 |
+| 781 | [Remus Bunduc](https://github.com/remusb) <sub>&#64;remusb</sub> | **6** | 4 | 0 | 0 | 0 |
+| 782 | [Marius Nicolae](https://github.com/bytao7mao) <sub>&#64;bytao7mao</sub> | **6** | 3 | 0 | 0 | 0 |
+| 783 | [Bogdan Macovei](https://github.com/bogdanmacovei) <sub>&#64;bogdanmacovei</sub> | **6** | 3 | 1 | 0 | 0 |
+| 784 | [Florin Relea](https://github.com/florinrelea) <sub>&#64;florinrelea</sub> | **6** | 3 | 0 | 0 | 0 |
+| 785 | [Hak](https://github.com/mostlyhak) <sub>&#64;mostlyhak</sub> | **6** | 2 | 0 | 0 | 0 |
+| 786 | [Emil](https://github.com/EmilMarian) <sub>&#64;EmilMarian</sub> | **6** | 2 | 0 | 0 | 0 |
+| 787 | [Clain](https://github.com/racoltacalin) <sub>&#64;racoltacalin</sub> | **6** | 1 | 0 | 0 | 0 |
+| 788 | [Liviu-Ionut Gheorghe](https://github.com/liviu-gheorghe) <sub>&#64;liviu-gheorghe</sub> | **6** | 1 | 1 | 1 | 2 |
+| 789 | [vasilevladilie](https://github.com/vasilevladilie) <sub>&#64;vasilevladilie</sub> | **6** | 1 | 1 | 0 | 0 |
+| 790 | [Goiceanu Ciprian](https://github.com/cipas) <sub>&#64;cipas</sub> | **6** | 1 | 3 | 0 | 1 |
+| 791 | [Robert Lucian Chiriac](https://github.com/RobertLucian) <sub>&#64;RobertLucian</sub> | **6** | 0 | 3 | 0 | 1 |
+| 792 | [Andrei Tenescu](https://github.com/Tzeny) <sub>&#64;Tzeny</sub> | **6** | 0 | 0 | 0 | 0 |
+| 793 | [Liviu](https://github.com/nliviu) <sub>&#64;nliviu</sub> | **5** | 4 | 0 | 0 | 1 |
+| 794 | [Cristian Ioanin](https://github.com/cristianioanin) <sub>&#64;cristianioanin</sub> | **5** | 4 | 0 | 0 | 0 |
+| 795 | [Ioan Albescu](https://github.com/ialbescu) <sub>&#64;ialbescu</sub> | **5** | 4 | 0 | 0 | 0 |
+| 796 | [Andrei Bucur](https://github.com/tabask0) <sub>&#64;tabask0</sub> | **5** | 4 | 0 | 0 | 0 |
+| 797 | [Adrian-Claudiu Adam](https://github.com/Seras3) <sub>&#64;Seras3</sub> | **5** | 3 | 0 | 2 | 0 |
+| 798 | [George Suveti](https://github.com/gsuveti) <sub>&#64;gsuveti</sub> | **5** | 3 | 0 | 0 | 0 |
+| 799 | [Ionuț G. Stan](https://github.com/igstan) <sub>&#64;igstan</sub> | **5** | 2 | 1 | 0 | 1 |
+| 800 | [Adrian Popa](https://github.com/mad-ady) <sub>&#64;mad-ady</sub> | **5** | 2 | 0 | 0 | 3 |
+| 801 | [Remus Samoila](https://github.com/Garfield74) <sub>&#64;Garfield74</sub> | **5** | 2 | 1 | 0 | 1 |
+| 802 | [Daniel Turuș](https://github.com/danielturus) <sub>&#64;danielturus</sub> | **5** | 1 | 0 | 0 | 0 |
+| 803 | [Iulia Zidaru](https://github.com/iuliazidaru) <sub>&#64;iuliazidaru</sub> | **5** | 1 | 1 | 0 | 0 |
+| 804 | [Samuel Chiriluta](https://github.com/samuel4x4) <sub>&#64;samuel4x4</sub> | **5** | 0 | 1 | 0 | 1 |
+| 805 | [Adry](https://github.com/adriiiiiix) <sub>&#64;adriiiiiix</sub> | **4** | 4 | 0 | 0 | 0 |
+| 806 | [Iuga Marian Silviu](https://github.com/iugamarian) <sub>&#64;iugamarian</sub> | **4** | 4 | 0 | 0 | 0 |
+| 807 | [Mihailescu Eduard-Florin](https://github.com/Starnox) <sub>&#64;Starnox</sub> | **4** | 3 | 0 | 0 | 0 |
+| 808 | [Ian Bog&#39;Ste](https://github.com/bogste) <sub>&#64;bogste</sub> | **4** | 3 | 0 | 0 | 0 |
+| 809 | [David Rosu](https://github.com/rosudavidg) <sub>&#64;rosudavidg</sub> | **4** | 3 | 0 | 0 | 0 |
+| 810 | [Mihai Stanciu](https://github.com/mstanciu552) <sub>&#64;mstanciu552</sub> | **4** | 3 | 0 | 0 | 0 |
+| 811 | [RobicaCodeaza](https://github.com/RobicaCodeaza) <sub>&#64;RobicaCodeaza</sub> | **4** | 3 | 0 | 0 | 0 |
+| 812 | [Victor220](https://github.com/Victor220291) <sub>&#64;Victor220291</sub> | **4** | 3 | 0 | 0 | 0 |
+| 813 | [Bogdan Dinu](https://github.com/badu) <sub>&#64;badu</sub> | **4** | 2 | 0 | 0 | 0 |
+| 814 | [Sorin Miroiu](https://github.com/sorinmiroiu97) <sub>&#64;sorinmiroiu97</sub> | **4** | 2 | 0 | 0 | 0 |
+| 815 | [Cristian Stoica](https://github.com/cristianst85) <sub>&#64;cristianst85</sub> | **4** | 2 | 1 | 0 | 0 |
+| 816 | [Pavel Palancica](https://github.com/ppalancica) <sub>&#64;ppalancica</sub> | **4** | 2 | 0 | 0 | 0 |
+| 817 | [Stef Eduard](https://github.com/eduardstef926) <sub>&#64;eduardstef926</sub> | **4** | 2 | 0 | 0 | 0 |
+| 818 | [Octavian Nicu Șulic](https://github.com/octavian-sn) <sub>&#64;octavian-sn</sub> | **4** | 2 | 1 | 0 | 0 |
+| 819 | [Petronel MALUTAN (p.m)](https://github.com/malutanpetronel) <sub>&#64;malutanpetronel</sub> | **4** | 2 | 0 | 0 | 0 |
+| 820 | [Cosmin Ioniță](https://github.com/cosmin-ionita) <sub>&#64;cosmin-ionita</sub> | **4** | 1 | 1 | 0 | 0 |
+| 821 | [Gabriel Croitoru](https://github.com/GabrielCC) <sub>&#64;GabrielCC</sub> | **4** | 1 | 0 | 0 | 0 |
+| 822 | [Valentin Padurean (Ogg)](https://github.com/padurean) <sub>&#64;padurean</sub> | **4** | 0 | 0 | 0 | 1 |
+| 823 | [Gabriel Imre](https://github.com/gimre) <sub>&#64;gimre</sub> | **4** | 0 | 1 | 0 | 1 |
+| 824 | [Vladimir Gorea](https://github.com/smileservices) <sub>&#64;smileservices</sub> | **4** | 0 | 0 | 0 | 0 |
+| 825 | [Nazar Lipkovskyy](https://github.com/Nazjara) <sub>&#64;Nazjara</sub> | **4** | 0 | 0 | 0 | 0 |
+| 826 | [Narcis Lazăr](https://github.com/lazarnarcis) <sub>&#64;lazarnarcis</sub> | **3** | 3 | 0 | 0 | 0 |
+| 827 | [Constantin Dumitrescu](https://github.com/dumconstantin) <sub>&#64;dumconstantin</sub> | **3** | 3 | 0 | 0 | 0 |
+| 828 | [Gabriel Ciuloaica 🦀](https://github.com/devsprint) <sub>&#64;devsprint</sub> | **3** | 3 | 0 | 0 | 0 |
+| 829 | [Dragos Niculai](https://github.com/dragos-niculai) <sub>&#64;dragos-niculai</sub> | **3** | 3 | 0 | 0 | 0 |
+| 830 | [Ștefan Neacșu-Miclea](https://github.com/stefnmUBB) <sub>&#64;stefnmUBB</sub> | **3** | 3 | 0 | 0 | 0 |
+| 831 | [Octav Țeculescu](https://github.com/KennyTheBard) <sub>&#64;KennyTheBard</sub> | **3** | 3 | 0 | 0 | 0 |
+| 832 | [Ciprian Olaru](https://github.com/xovest) <sub>&#64;xovest</sub> | **3** | 3 | 0 | 0 | 0 |
+| 833 | [Cristi Jora](https://github.com/cristijora) <sub>&#64;cristijora</sub> | **3** | 2 | 1 | 0 | 0 |
+| 834 | [Narcis Iulian Paun](https://github.com/alpenzoo) <sub>&#64;alpenzoo</sub> | **3** | 2 | 0 | 0 | 0 |
+| 835 | [Andrei-Cristian Rad](https://github.com/radandreicristian) <sub>&#64;radandreicristian</sub> | **3** | 2 | 0 | 0 | 0 |
+| 836 | [Razvan Rujoiu](https://github.com/razvanrujoiu) <sub>&#64;razvanrujoiu</sub> | **3** | 2 | 0 | 0 | 0 |
+| 837 | [Calincan Mircea Ioan](https://github.com/calincan2000) <sub>&#64;calincan2000</sub> | **3** | 2 | 0 | 0 | 0 |
+| 838 | [Daniel Artenie](https://github.com/dartenie) <sub>&#64;dartenie</sub> | **3** | 2 | 0 | 0 | 0 |
+| 839 | [Aris Buzachis](https://github.com/arisro) <sub>&#64;arisro</sub> | **3** | 2 | 0 | 0 | 0 |
+| 840 | [Sergiu Iacob](https://github.com/sergiuiacob1) <sub>&#64;sergiuiacob1</sub> | **3** | 2 | 0 | 0 | 0 |
+| 841 | [Alex Enache](https://github.com/aenache99) <sub>&#64;aenache99</sub> | **3** | 2 | 0 | 0 | 0 |
+| 842 | [Alex Mang](https://github.com/iamalexmang) <sub>&#64;iamalexmang</sub> | **3** | 1 | 0 | 0 | 0 |
+| 843 | [Attila Tőkés](https://github.com/bluetiger9) <sub>&#64;bluetiger9</sub> | **3** | 1 | 0 | 0 | 0 |
+| 844 | [Hetmann W. Iohan](https://github.com/hetmann) <sub>&#64;hetmann</sub> | **3** | 0 | 0 | 0 | 0 |
+| 845 | [Artur Grigor](https://github.com/arturgrigor) <sub>&#64;arturgrigor</sub> | **3** | 0 | 3 | 0 | 0 |
+| 846 | [Codrin Iftimie](https://github.com/codrin-iftimie) <sub>&#64;codrin-iftimie</sub> | **3** | 0 | 0 | 0 | 2 |
+| 847 | [Vlad](https://github.com/yattsu) <sub>&#64;yattsu</sub> | **3** | 0 | 0 | 0 | 0 |
+| 848 | [Baciu Vlad-Eusebiu](https://github.com/vladBaciu) <sub>&#64;vladBaciu</sub> | **3** | 0 | 1 | 0 | 0 |
+| 849 | [Cris M](https://github.com/f3rno64) <sub>&#64;f3rno64</sub> | **3** | 0 | 3 | 0 | 0 |
+| 850 | [Lucian Pantea](https://github.com/TheMasterR) <sub>&#64;TheMasterR</sub> | **3** | 0 | 0 | 0 | 1 |
+| 851 | [Ionut Moldoveanu](https://github.com/tachyean) <sub>&#64;tachyean</sub> | **3** | 0 | 0 | 0 | 0 |
+| 852 | [Radu Marinoiu](https://github.com/radumarinoiu) <sub>&#64;radumarinoiu</sub> | **3** | 0 | 0 | 0 | 2 |
+| 853 | [Tigru36](https://github.com/Tigru36) <sub>&#64;Tigru36</sub> | **3** | 0 | 3 | 0 | 0 |
+| 854 | [l0rd0fs1n](https://github.com/l0rd0fs1n) <sub>&#64;l0rd0fs1n</sub> | **3** | 0 | 0 | 0 | 0 |
+| 855 | [Adrian Oprea](https://github.com/oprearocks) <sub>&#64;oprearocks</sub> | **2** | 2 | 0 | 0 | 0 |
+| 856 | [Eva Lavinia Bucur](https://github.com/BucurEva87) <sub>&#64;BucurEva87</sub> | **2** | 2 | 0 | 0 | 0 |
+| 857 | [GhostNear](https://github.com/ghostnear) <sub>&#64;ghostnear</sub> | **2** | 2 | 0 | 0 | 0 |
+| 858 | [David Banu](https://github.com/davidbanu) <sub>&#64;davidbanu</sub> | **2** | 2 | 0 | 0 | 0 |
+| 859 | [Franciska Török](https://github.com/fanimator12) <sub>&#64;fanimator12</sub> | **2** | 2 | 0 | 0 | 0 |
+| 860 | [Kuran Kaname](https://github.com/celtare21) <sub>&#64;celtare21</sub> | **2** | 1 | 0 | 0 | 0 |
+| 861 | [Alin Pisica](https://github.com/alinpisica) <sub>&#64;alinpisica</sub> | **2** | 1 | 0 | 0 | 0 |
+| 862 | [Andrei Coman](https://github.com/comandrei) <sub>&#64;comandrei</sub> | **2** | 1 | 0 | 0 | 0 |
+| 863 | [Robert Docan](https://github.com/robertdluigi) <sub>&#64;robertdluigi</sub> | **2** | 1 | 0 | 0 | 0 |
+| 864 | [Ana-Maria Mîrza](https://github.com/Ana-Mirza) <sub>&#64;Ana-Mirza</sub> | **2** | 1 | 0 | 0 | 0 |
+| 865 | [Liviu Vladutu](https://github.com/vliviu) <sub>&#64;vliviu</sub> | **2** | 1 | 0 | 0 | 0 |
+| 866 | [Ioana Mihaela Curelusa](https://github.com/curelusaioana29) <sub>&#64;curelusaioana29</sub> | **2** | 1 | 0 | 0 | 0 |
+| 867 | [Adelin Gabriel Chiș](https://github.com/adelingabriel08) <sub>&#64;adelingabriel08</sub> | **2** | 1 | 0 | 0 | 0 |
+| 868 | [Adrian Croitoru](https://github.com/adriancroitoru97) <sub>&#64;adriancroitoru97</sub> | **2** | 1 | 0 | 0 | 0 |
+| 869 | [Cristian Florin Gabor](https://github.com/cristiangabor) <sub>&#64;cristiangabor</sub> | **2** | 1 | 0 | 0 | 0 |
+| 870 | [Ovidiu Postoiu](https://github.com/Postoiu) <sub>&#64;Postoiu</sub> | **2** | 1 | 0 | 0 | 0 |
+| 871 | [Alexandru Stroia](https://github.com/AlexStroia) <sub>&#64;AlexStroia</sub> | **2** | 1 | 0 | 0 | 0 |
+| 872 | [Baciu Tudor Stefan](https://github.com/baciutudorstefan) <sub>&#64;baciutudorstefan</sub> | **2** | 1 | 0 | 0 | 0 |
+| 873 | [Radu](https://github.com/CodeRadu) <sub>&#64;CodeRadu</sub> | **2** | 1 | 0 | 0 | 0 |
+| 874 | [Marius Ungureanu](https://github.com/Therzok) <sub>&#64;Therzok</sub> | **2** | 0 | 0 | 0 | 1 |
+| 875 | [Andrei Stoicescu](https://github.com/andrei4002) <sub>&#64;andrei4002</sub> | **2** | 0 | 1 | 0 | 1 |
+| 876 | [Stern Cristian David](https://github.com/crstern) <sub>&#64;crstern</sub> | **2** | 0 | 0 | 0 | 0 |
+| 877 | [Catalin Onofrei](https://github.com/cathalin) <sub>&#64;cathalin</sub> | **2** | 0 | 0 | 0 | 0 |
+| 878 | [Mihai Voicescu](https://github.com/mihai1voicescu) <sub>&#64;mihai1voicescu</sub> | **2** | 0 | 0 | 0 | 2 |
+| 879 | [Razvan](https://github.com/prazvan) <sub>&#64;prazvan</sub> | **2** | 0 | 0 | 0 | 0 |
+| 880 | [Beniamin Marcu](https://github.com/marqbeniamin) <sub>&#64;marqbeniamin</sub> | **1** | 1 | 0 | 0 | 0 |
+| 881 | [Kevin Scannell](https://github.com/kscanne) <sub>&#64;kscanne</sub> | **1** | 1 | 0 | 0 | 0 |
+| 882 | [Ina Tsetsova](https://github.com/tsetsova) <sub>&#64;tsetsova</sub> | **1** | 1 | 0 | 0 | 0 |
+| 883 | [Adrian Nuta](https://github.com/adriannuta) <sub>&#64;adriannuta</sub> | **1** | 1 | 0 | 0 | 0 |
+| 884 | [Crăciun Petrișor](https://github.com/petrisorcraciun) <sub>&#64;petrisorcraciun</sub> | **1** | 1 | 0 | 0 | 0 |
+| 885 | [Radu Pașparugă](https://github.com/radupasparuga) <sub>&#64;radupasparuga</sub> | **1** | 1 | 0 | 0 | 0 |
+| 886 | [Marius Adam](https://github.com/mariusadam) <sub>&#64;mariusadam</sub> | **1** | 1 | 0 | 0 | 0 |
+| 887 | [Dragos Neata](https://github.com/caprioara) <sub>&#64;caprioara</sub> | **1** | 1 | 0 | 0 | 0 |
+| 888 | [Adrian Voicu](https://github.com/avenirer) <sub>&#64;avenirer</sub> | **1** | 0 | 0 | 0 | 0 |
+| 889 | [Alexandra Iordache](https://github.com/alxiord) <sub>&#64;alxiord</sub> | **1** | 0 | 0 | 1 | 0 |
+| 890 | [Michael Spieler](https://github.com/msplr) <sub>&#64;msplr</sub> | **1** | 0 | 0 | 0 | 1 |
+| 891 | [Miky](https://github.com/MikyPopescu) <sub>&#64;MikyPopescu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 892 | [Alina Mihai](https://github.com/alinaMihai) <sub>&#64;alinaMihai</sub> | **1** | 0 | 0 | 0 | 1 |
+| 893 | [Horațiu Udrea](https://github.com/horatiu-udrea) <sub>&#64;horatiu-udrea</sub> | **1** | 0 | 0 | 1 | 0 |
+| 894 | [George Șut](https://github.com/sutgeorge) <sub>&#64;sutgeorge</sub> | **1** | 0 | 0 | 0 | 1 |
+| 895 | [Constantin Gabriel](https://github.com/gabrielconstantin02) <sub>&#64;gabrielconstantin02</sub> | **1** | 0 | 0 | 0 | 0 |
+| 896 | [Ionut Andonescu](https://github.com/andonescu) <sub>&#64;andonescu</sub> | **1** | 0 | 1 | 0 | 0 |
+| 897 | [Mihai Costea](https://github.com/macostea) <sub>&#64;macostea</sub> | **1** | 0 | 1 | 0 | 0 |
+| 898 | [Dan Constantinescu](https://github.com/aircraft721) <sub>&#64;aircraft721</sub> | **1** | 0 | 0 | 0 | 0 |
+| 899 | [Petrică Martinescu](https://github.com/petrica) <sub>&#64;petrica</sub> | **1** | 0 | 0 | 0 | 0 |
+| 900 | [Lucian Iliescu](https://github.com/lucian606) <sub>&#64;lucian606</sub> | **1** | 0 | 0 | 0 | 0 |
+| 901 | [Vlad Bulimac](https://github.com/bulivlad) <sub>&#64;bulivlad</sub> | **1** | 0 | 0 | 0 | 0 |
+| 902 | [Lucian Rotaru](https://github.com/lucianrotaru) <sub>&#64;lucianrotaru</sub> | **1** | 0 | 0 | 0 | 0 |
+| 903 | [Catalin Dumitru](https://github.com/colin-dumitru) <sub>&#64;colin-dumitru</sub> | **1** | 0 | 0 | 0 | 0 |
+| 904 | [Sami Gabor](https://github.com/samigabor) <sub>&#64;samigabor</sub> | **1** | 0 | 0 | 0 | 0 |
+| 905 | [Paul Serghie](https://github.com/sefulretelei) <sub>&#64;sefulretelei</sub> | **1** | 0 | 0 | 0 | 0 |
+| 906 | [Ciprian Platica](https://github.com/cipick) <sub>&#64;cipick</sub> | **1** | 0 | 0 | 0 | 0 |
+| 907 | [Remus Buzatu](https://github.com/rbuzatu90) <sub>&#64;rbuzatu90</sub> | **1** | 0 | 0 | 0 | 0 |
+| 908 | [Cosmin-Romeo TANASE](https://github.com/tanasecosminromeo) <sub>&#64;tanasecosminromeo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 909 | [Elena Calcan](https://github.com/elenacalcan26) <sub>&#64;elenacalcan26</sub> | **1** | 0 | 0 | 1 | 0 |
+| 910 | [Fulop Alex-Dominic](https://github.com/alex-fulop) <sub>&#64;alex-fulop</sub> | **1** | 0 | 0 | 0 | 1 |
+| 911 | [Șerban Robu](https://github.com/serbanrobu) <sub>&#64;serbanrobu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 912 | [Claudiu RAVEICA](https://github.com/craveica) <sub>&#64;craveica</sub> | **1** | 0 | 0 | 0 | 0 |
+| 913 | [Alex M](https://github.com/alexmanoliu) <sub>&#64;alexmanoliu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 914 | [Codrut TG](https://github.com/codrut) <sub>&#64;codrut</sub> | **1** | 0 | 0 | 0 | 0 |
+| 915 | [Ionut Margarint](https://github.com/ionut-09) <sub>&#64;ionut-09</sub> | **1** | 0 | 0 | 0 | 0 |
+| 916 | [Andrei Mateescu](https://github.com/AndreiMateescu) <sub>&#64;AndreiMateescu</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1835,7 +1837,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,070 of 2,435 discovered developers (1,365 awaiting measurement).
+- **Measured:** 1,074 of 2,442 discovered developers (1,368 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 154 in round 1.

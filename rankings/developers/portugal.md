@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 951</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 953</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/rcarmo"><img src="https://avatars.githubusercontent.com/u/392683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rcarmo"><b>Rui Carmo</b></a><br><sub>&#64;rcarmo</sub></td>
-<td align="right"><b>727</b></td>
+<td align="right"><b>732</b></td>
 <td align="right">443</td>
 <td><sub>Lisbon, Portugal</sub></td>
 </tr>
@@ -770,10 +770,10 @@
 | 136 | [Rui Marinho](https://github.com/ruimarinho) <sub>&#64;ruimarinho</sub> | **292** | 81 | <sub>Portugal</sub> |
 | 137 | [José Mota](https://github.com/josemotanet) <sub>&#64;josemotanet</sub> | **292** | 1 | <sub>Aveiro, Portugal</sub> |
 | 138 | [Sofia Santos](https://github.com/RisingFisan) <sub>&#64;RisingFisan</sub> | **286** | 39 | <sub>Braga, Portugal</sub> |
-| 139 | [Paulo Ribeiro](https://github.com/paulinho-16) <sub>&#64;paulinho-16</sub> | **283** | 48 | <sub>Portugal</sub> |
+| 139 | [Paulo Ribeiro](https://github.com/paulinho-16) <sub>&#64;paulinho-16</sub> | **281** | 48 | <sub>Portugal</sub> |
 | 140 | [Alix Axel](https://github.com/alixaxel) <sub>&#64;alixaxel</sub> | **279** | 21 | <sub>Portugal</sub> |
 | 141 | [Kevin Chappell](https://github.com/kevinchappell) <sub>&#64;kevinchappell</sub> | **278** | 55 | <sub>Madeira, PT</sub> |
-| 142 | [Kaio Silveira](https://github.com/kaiosilveira) <sub>&#64;kaiosilveira</sub> | **277** | 136 | <sub>Lisbon, Portugal</sub> |
+| 142 | [Kaio Silveira](https://github.com/kaiosilveira) <sub>&#64;kaiosilveira</sub> | **275** | 136 | <sub>Lisbon, Portugal</sub> |
 | 143 | [Paula Santana](https://github.com/psanrosa13) <sub>&#64;psanrosa13</sub> | **275** | 26 | <sub>Lisbon, PT</sub> |
 | 144 | [JP Dias](https://github.com/jpdias) <sub>&#64;jpdias</sub> | **271** | 58 | <sub>Porto, Portugal</sub> |
 | 145 | [João Pina](https://github.com/tomahock) <sub>&#64;tomahock</sub> | **271** | 47 | <sub>Portugal</sub> |

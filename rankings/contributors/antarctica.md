@@ -961,23 +961,23 @@
 | 125 | [Friday](https://github.com/synttx) <sub>&#64;synttx</sub> | **80** | 36 | 1 | 0 | 19 |
 | 126 | [R4SAS](https://github.com/r4sas) <sub>&#64;r4sas</sub> | **79** | 76 | 3 | 0 | 0 |
 | 127 | [Bran](https://github.com/wubran) <sub>&#64;wubran</sub> | **79** | 76 | 0 | 0 | 0 |
-| 128 | [Ruadhan](https://github.com/RU4DH4N) <sub>&#64;RU4DH4N</sub> | **79** | 70 | 6 | 0 | 0 |
-| 129 | [NeoDoggy](https://github.com/NeoDoggy) <sub>&#64;NeoDoggy</sub> | **79** | 60 | 9 | 1 | 1 |
-| 130 | [Pancake2021](https://github.com/Pancake2021) <sub>&#64;Pancake2021</sub> | **79** | 52 | 10 | 0 | 0 |
-| 131 | [Kit](https://github.com/ritkit) <sub>&#64;ritkit</sub> | **78** | 50 | 27 | 1 | 0 |
-| 132 | [FLUSIKS](https://github.com/FLUSIKS) <sub>&#64;FLUSIKS</sub> | **78** | 49 | 0 | 0 | 28 |
-| 133 | [Giordano Bruno](https://github.com/hairetikos) <sub>&#64;hairetikos</sub> | **78** | 38 | 33 | 0 | 1 |
-| 134 | [Vorapol Rinsatitnon](https://github.com/thongtech) <sub>&#64;thongtech</sub> | **77** | 73 | 4 | 0 | 0 |
-| 135 | [dave&#95;](https://github.com/Desyntax) <sub>&#64;Desyntax</sub> | **77** | 73 | 0 | 0 | 0 |
-| 136 | [whystars](https://github.com/whystars) <sub>&#64;whystars</sub> | **77** | 70 | 0 | 0 | 0 |
+| 128 | [whystars](https://github.com/whystars) <sub>&#64;whystars</sub> | **79** | 71 | 0 | 0 | 0 |
+| 129 | [Ruadhan](https://github.com/RU4DH4N) <sub>&#64;RU4DH4N</sub> | **79** | 70 | 6 | 0 | 0 |
+| 130 | [NeoDoggy](https://github.com/NeoDoggy) <sub>&#64;NeoDoggy</sub> | **79** | 60 | 9 | 1 | 1 |
+| 131 | [Pancake2021](https://github.com/Pancake2021) <sub>&#64;Pancake2021</sub> | **79** | 52 | 10 | 0 | 0 |
+| 132 | [Kit](https://github.com/ritkit) <sub>&#64;ritkit</sub> | **78** | 50 | 27 | 1 | 0 |
+| 133 | [FLUSIKS](https://github.com/FLUSIKS) <sub>&#64;FLUSIKS</sub> | **78** | 49 | 0 | 0 | 28 |
+| 134 | [Giordano Bruno](https://github.com/hairetikos) <sub>&#64;hairetikos</sub> | **78** | 38 | 33 | 0 | 1 |
+| 135 | [Vorapol Rinsatitnon](https://github.com/thongtech) <sub>&#64;thongtech</sub> | **77** | 73 | 4 | 0 | 0 |
+| 136 | [dave&#95;](https://github.com/Desyntax) <sub>&#64;Desyntax</sub> | **77** | 73 | 0 | 0 | 0 |
 | 137 | [Chirag Goswami](https://github.com/chiraggosswami-cmd) <sub>&#64;chiraggosswami-cmd</sub> | **77** | 67 | 0 | 0 | 0 |
-| 138 | [Sapin5](https://github.com/Sapin5) <sub>&#64;Sapin5</sub> | **75** | 70 | 0 | 0 | 0 |
-| 139 | [SuFl](https://github.com/SuFl3770) <sub>&#64;SuFl3770</sub> | **75** | 57 | 10 | 0 | 3 |
+| 138 | [SuFl](https://github.com/SuFl3770) <sub>&#64;SuFl3770</sub> | **76** | 57 | 11 | 0 | 3 |
+| 139 | [Sapin5](https://github.com/Sapin5) <sub>&#64;Sapin5</sub> | **75** | 70 | 0 | 0 | 0 |
 | 140 | [BlueMystic](https://github.com/BlueMystical) <sub>&#64;BlueMystical</sub> | **72** | 70 | 0 | 0 | 0 |
 | 141 | [bayzzzzy](https://github.com/bayuxxd) <sub>&#64;bayuxxd</sub> | **72** | 69 | 0 | 0 | 0 |
 | 142 | [Nebu Kadnezar](https://github.com/nebukadnezar) <sub>&#64;nebukadnezar</sub> | **72** | 60 | 5 | 0 | 1 |
-| 143 | [EnLithia](https://github.com/EnLithia) <sub>&#64;EnLithia</sub> | **71** | 68 | 1 | 0 | 0 |
-| 144 | [haxdo](https://github.com/haxdo1) <sub>&#64;haxdo1</sub> | **71** | 66 | 0 | 0 | 0 |
+| 143 | [haxdo](https://github.com/haxdo1) <sub>&#64;haxdo1</sub> | **71** | 66 | 0 | 0 | 0 |
+| 144 | [EnLithia](https://github.com/EnLithia) <sub>&#64;EnLithia</sub> | **69** | 66 | 1 | 0 | 0 |
 | 145 | [Dean&#95;05](https://github.com/deanAirre) <sub>&#64;deanAirre</sub> | **69** | 66 | 0 | 0 | 0 |
 | 146 | [redd](https://github.com/redd-rl) <sub>&#64;redd-rl</sub> | **69** | 46 | 8 | 0 | 1 |
 | 147 | [RectumRaider666](https://github.com/RectumRaider666) <sub>&#64;RectumRaider666</sub> | **68** | 68 | 0 | 0 | 0 |

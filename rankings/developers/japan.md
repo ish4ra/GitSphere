@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,372</b></td>
+<td align="right"><b>41,373</b></td>
 <td align="right">392</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/craftzdog"><img src="https://avatars.githubusercontent.com/u/1332805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craftzdog"><b>Takuya Matsuyama</b></a><br><sub>&#64;craftzdog</sub></td>
-<td align="right"><b>11,860</b></td>
+<td align="right"><b>11,856</b></td>
 <td align="right">172</td>
 <td><sub>Osaka, Japan</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/dai-shi"><img src="https://avatars.githubusercontent.com/u/490574?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dai-shi"><b>Daishi Kato</b></a><br><sub>&#64;dai-shi</sub></td>
-<td align="right"><b>8,244</b></td>
+<td align="right"><b>8,242</b></td>
 <td align="right">130</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/hardmaru"><img src="https://avatars.githubusercontent.com/u/6318110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hardmaru"><b>hardmaru</b></a><br><sub>&#64;hardmaru</sub></td>
-<td align="right"><b>5,328</b></td>
+<td align="right"><b>5,330</b></td>
 <td align="right">75</td>
 <td><sub>Tokyo</sub></td>
 </tr>
@@ -940,7 +940,7 @@
 | 298 | [shaoanlu](https://github.com/shaoanlu) <sub>&#64;shaoanlu</sub> | **595** | 57 | <sub>Tokyo, Japan</sub> |
 | 299 | [Johan Euphrosine](https://github.com/proppy) <sub>&#64;proppy</sub> | **593** | 292 | <sub>Tokyo</sub> |
 | 300 | [Gosuke Miyashita](https://github.com/mizzy) <sub>&#64;mizzy</sub> | **593** | 253 | <sub>Kanagawa, Japan</sub> |
-| 301 | [Akihiro Oyamada](https://github.com/yomotsu) <sub>&#64;yomotsu</sub> | **592** | 138 | <sub>Tokyo, Japan</sub> |
+| 301 | [Akihiro Oyamada](https://github.com/yomotsu) <sub>&#64;yomotsu</sub> | **593** | 138 | <sub>Tokyo, Japan</sub> |
 | 302 | [Asahi](https://github.com/qingfeng) <sub>&#64;qingfeng</sub> | **586** | 71 | <sub>Japan, Okinawan</sub> |
 | 303 | [Mehran Kamalifard](https://github.com/mehrankmlf) <sub>&#64;mehrankmlf</sub> | **586** | 27 | <sub>Tokyo</sub> |
 | 304 | [mpyw](https://github.com/mpyw) <sub>&#64;mpyw</sub> | **585** | 110 | <sub>Osaka, Japan</sub> |
@@ -1007,7 +1007,7 @@
 | 365 | [KN](https://github.com/KotaroNakashima) <sub>&#64;KotaroNakashima</sub> | **513** | 11 | <sub>Tokyo, Japan</sub> |
 | 366 | [Hideyuki Tanaka](https://github.com/tanakh) <sub>&#64;tanakh</sub> | **512** | 126 | <sub>Tokyo</sub> |
 | 367 | [Kota Mizushima](https://github.com/kmizu) <sub>&#64;kmizu</sub> | **510** | 393 | <sub>Osaka, Japan</sub> |
-| 368 | [Kaz Sato](https://github.com/kazunori279) <sub>&#64;kazunori279</sub> | **507** | 46 | <sub>Tokyo, Japan</sub> |
+| 368 | [Kaz Sato](https://github.com/kazunori279) <sub>&#64;kazunori279</sub> | **508** | 46 | <sub>Tokyo, Japan</sub> |
 | 369 | [Junrou Nishida](https://github.com/homuler) <sub>&#64;homuler</sub> | **507** | 45 | <sub>Japan</sub> |
 | 370 | [Masataka Yoneda](https://github.com/E869120) <sub>&#64;E869120</sub> | **507** | 14 | <sub>Tokyo, Japan</sub> |
 | 371 | [Kang-min Liu](https://github.com/gugod) <sub>&#64;gugod</sub> | **506** | 302 | <sub>Fukuoka, Japan</sub> |
@@ -1378,18 +1378,18 @@
 | 728 | [ryohey](https://github.com/ryohey) <sub>&#64;ryohey</sub> | **294** | 152 | <sub>Japan</sub> |
 | 729 | [Takefumi Yoshii](https://github.com/takefumi-yoshii) <sub>&#64;takefumi-yoshii</sub> | **294** | 102 | <sub>Tokyo, Japan</sub> |
 | 730 | [Kensei Nakada](https://github.com/sanposhiho) <sub>&#64;sanposhiho</sub> | **294** | 92 | <sub>Kyoto, Japan</sub> |
-| 731 | [Akira Ajisaka](https://github.com/aajisaka) <sub>&#64;aajisaka</sub> | **294** | 36 | <sub>Tokyo, Japan</sub> |
-| 732 | [lab8-tomofi](https://github.com/lab8-tomofi) <sub>&#64;lab8-tomofi</sub> | **294** | 0 | <sub>Osaka, Japan</sub> |
-| 733 | [Nao Yonashiro](https://github.com/orisano) <sub>&#64;orisano</sub> | **293** | 267 | <sub>Tokyo, Japan</sub> |
-| 734 | [akameco](https://github.com/akameco) <sub>&#64;akameco</sub> | **293** | 244 | <sub>Japan, Tokyo</sub> |
-| 735 | [motikan2010](https://github.com/motikan2010) <sub>&#64;motikan2010</sub> | **293** | 73 | <sub>Japan</sub> |
-| 736 | [Ovidijus Parsiunas](https://github.com/OvidijusParsiunas) <sub>&#64;OvidijusParsiunas</sub> | **293** | 42 | <sub>Tsukuba, Japan</sub> |
+| 731 | [lab8-tomofi](https://github.com/lab8-tomofi) <sub>&#64;lab8-tomofi</sub> | **294** | 0 | <sub>Osaka, Japan</sub> |
+| 732 | [Nao Yonashiro](https://github.com/orisano) <sub>&#64;orisano</sub> | **293** | 267 | <sub>Tokyo, Japan</sub> |
+| 733 | [akameco](https://github.com/akameco) <sub>&#64;akameco</sub> | **293** | 245 | <sub>Japan, Tokyo</sub> |
+| 734 | [motikan2010](https://github.com/motikan2010) <sub>&#64;motikan2010</sub> | **293** | 73 | <sub>Japan</sub> |
+| 735 | [Ovidijus Parsiunas](https://github.com/OvidijusParsiunas) <sub>&#64;OvidijusParsiunas</sub> | **293** | 42 | <sub>Tsukuba, Japan</sub> |
+| 736 | [Akira Ajisaka](https://github.com/aajisaka) <sub>&#64;aajisaka</sub> | **293** | 36 | <sub>Tokyo, Japan</sub> |
 | 737 | [Nobuyuki Umetani](https://github.com/nobuyuki83) <sub>&#64;nobuyuki83</sub> | **292** | 58 | <sub>Tokyo</sub> |
 | 738 | [Tatsuya Hirose](https://github.com/lotz84) <sub>&#64;lotz84</sub> | **291** | 85 | <sub>Hanzomon, Tokyo, JAPAN</sub> |
 | 739 | [Nathan Vegdahl](https://github.com/cessen) <sub>&#64;cessen</sub> | **291** | 59 | <sub>Yamagata, Japan</sub> |
-| 740 | [Chang Kejun](https://github.com/changkejun) <sub>&#64;changkejun</sub> | **291** | 23 | <sub>Tokyo Japan</sub> |
-| 741 | [Norio NOMURA](https://github.com/norio-nomura) <sub>&#64;norio-nomura</sub> | **290** | 138 | <sub>Anjo, Japan</sub> |
-| 742 | [g200kg](https://github.com/g200kg) <sub>&#64;g200kg</sub> | **290** | 72 | <sub>Yokohama, JAPAN</sub> |
+| 740 | [Norio NOMURA](https://github.com/norio-nomura) <sub>&#64;norio-nomura</sub> | **290** | 138 | <sub>Anjo, Japan</sub> |
+| 741 | [g200kg](https://github.com/g200kg) <sub>&#64;g200kg</sub> | **290** | 72 | <sub>Yokohama, JAPAN</sub> |
+| 742 | [Chang Kejun](https://github.com/changkejun) <sub>&#64;changkejun</sub> | **290** | 23 | <sub>Tokyo Japan</sub> |
 | 743 | [Aitik Gupta](https://github.com/aitikgupta) <sub>&#64;aitikgupta</sub> | **289** | 60 | <sub>Tokyo, Japan</sub> |
 | 744 | [Hayaki Saito](https://github.com/saitoha) <sub>&#64;saitoha</sub> | **288** | 86 | <sub>Asia/Tokyo</sub> |
 | 745 | [Shinichi Tomita](https://github.com/stomita) <sub>&#64;stomita</sub> | **287** | 83 | <sub>Tokyo, Japan</sub> |
@@ -1406,90 +1406,90 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Mohammad Taha Fakharian](https://github.com/tahafkh) <sub>&#64;tahafkh</sub> | **286** | 27 | <sub>Okinawa, Japan</sub> |
-| 752 | [Fumiaki Kinoshita](https://github.com/fumieval) <sub>&#64;fumieval</sub> | **285** | 224 | <sub>Tokyo</sub> |
-| 753 | [Toshiki Teramura](https://github.com/termoshtt) <sub>&#64;termoshtt</sub> | **285** | 160 | <sub>Japan</sub> |
-| 754 | [ktr](https://github.com/ktr0731) <sub>&#64;ktr0731</sub> | **285** | 136 | <sub>Tokyo, Japan</sub> |
-| 755 | [Masashi Sakurai](https://github.com/kiwanami) <sub>&#64;kiwanami</sub> | **285** | 47 | <sub>Fukuoka, Japan</sub> |
+| 751 | [Fumiaki Kinoshita](https://github.com/fumieval) <sub>&#64;fumieval</sub> | **285** | 224 | <sub>Tokyo</sub> |
+| 752 | [Toshiki Teramura](https://github.com/termoshtt) <sub>&#64;termoshtt</sub> | **285** | 160 | <sub>Japan</sub> |
+| 753 | [ktr](https://github.com/ktr0731) <sub>&#64;ktr0731</sub> | **285** | 136 | <sub>Tokyo, Japan</sub> |
+| 754 | [Masashi Sakurai](https://github.com/kiwanami) <sub>&#64;kiwanami</sub> | **285** | 47 | <sub>Fukuoka, Japan</sub> |
+| 755 | [Mohammad Taha Fakharian](https://github.com/tahafkh) <sub>&#64;tahafkh</sub> | **285** | 27 | <sub>Okinawa, Japan</sub> |
 | 756 | [Michael Paquier](https://github.com/michaelpq) <sub>&#64;michaelpq</sub> | **285** | 5 | <sub>Japan</sub> |
 | 757 | [tuian](https://github.com/tuian) <sub>&#64;tuian</sub> | **284** | 1,663 | <sub>tokyo</sub> |
 | 758 | [OKURA Masafumi](https://github.com/okuramasafumi) <sub>&#64;okuramasafumi</sub> | **284** | 386 | <sub>Tokyo, Japan</sub> |
 | 759 | [Shizuo Fujita](https://github.com/Watson1978) <sub>&#64;Watson1978</sub> | **284** | 292 | <sub>Japan</sub> |
 | 760 | [yvt](https://github.com/yvt) <sub>&#64;yvt</sub> | **284** | 115 | <sub>Japan</sub> |
-| 761 | [sakai taigo](https://github.com/sakai1250) <sub>&#64;sakai1250</sub> | **284** | 31 | <sub>Japan-Aichi</sub> |
-| 762 | [Keisuke Miyako](https://github.com/miyako) <sub>&#64;miyako</sub> | **283** | 1,155 | <sub>Tokyo, Japan</sub> |
-| 763 | [Hiroki Tani](https://github.com/hiloki) <sub>&#64;hiloki</sub> | **283** | 122 | <sub>Tokyo, Japan.</sub> |
-| 764 | [Tatsuya Kawano](https://github.com/tatsuya6502) <sub>&#64;tatsuya6502</sub> | **283** | 110 | <sub>Japan</sub> |
+| 761 | [Keisuke Miyako](https://github.com/miyako) <sub>&#64;miyako</sub> | **283** | 1,157 | <sub>Tokyo, Japan</sub> |
+| 762 | [Hiroki Tani](https://github.com/hiloki) <sub>&#64;hiloki</sub> | **283** | 122 | <sub>Tokyo, Japan.</sub> |
+| 763 | [Tatsuya Kawano](https://github.com/tatsuya6502) <sub>&#64;tatsuya6502</sub> | **283** | 110 | <sub>Japan</sub> |
+| 764 | [sakai taigo](https://github.com/sakai1250) <sub>&#64;sakai1250</sub> | **283** | 31 | <sub>Japan-Aichi</sub> |
 | 765 | [huok](https://github.com/vraestoren) <sub>&#64;vraestoren</sub> | **282** | 474 | <sub>Fukuoka</sub> |
 | 766 | [karupanerura](https://github.com/karupanerura) <sub>&#64;karupanerura</sub> | **282** | 312 | <sub>Tokyo, Japan</sub> |
-| 767 | [Ayumu Sato](https://github.com/ahomu) <sub>&#64;ahomu</sub> | **282** | 61 | <sub>Tokyo, Japan</sub> |
-| 768 | [Asada Shinsaku](https://github.com/tccpro) <sub>&#64;tccpro</sub> | **282** | 59 | <sub>Japan</sub> |
-| 769 | [Taichi FURUHASHI](https://github.com/mapconcierge) <sub>&#64;mapconcierge</sub> | **281** | 371 | <sub>Tokyo</sub> |
-| 770 | [snake](https://github.com/viasnake) <sub>&#64;viasnake</sub> | **281** | 160 | <sub>Japan</sub> |
-| 771 | [namusyaka](https://github.com/namusyaka) <sub>&#64;namusyaka</sub> | **281** | 112 | <sub>Japan</sub> |
+| 767 | [namusyaka](https://github.com/namusyaka) <sub>&#64;namusyaka</sub> | **282** | 112 | <sub>Japan</sub> |
+| 768 | [Ayumu Sato](https://github.com/ahomu) <sub>&#64;ahomu</sub> | **282** | 61 | <sub>Tokyo, Japan</sub> |
+| 769 | [Asada Shinsaku](https://github.com/tccpro) <sub>&#64;tccpro</sub> | **282** | 59 | <sub>Japan</sub> |
+| 770 | [Taichi FURUHASHI](https://github.com/mapconcierge) <sub>&#64;mapconcierge</sub> | **281** | 371 | <sub>Tokyo</sub> |
+| 771 | [snake](https://github.com/viasnake) <sub>&#64;viasnake</sub> | **281** | 160 | <sub>Japan</sub> |
 | 772 | [Hidenori](https://github.com/HidenoriMatsubayashi) <sub>&#64;HidenoriMatsubayashi</sub> | **281** | 30 | <sub>Japan</sub> |
 | 773 | [Ryo Hasegawa](https://github.com/ryo8000) <sub>&#64;ryo8000</sub> | **281** | 19 | <sub>Japan</sub> |
 | 774 | [GitHub30](https://github.com/GitHub30) <sub>&#64;GitHub30</sub> | **280** | 564 | <sub>Osaka, Japan</sub> |
 | 775 | [Yuichiroh Arai](https://github.com/yuichiroharai) <sub>&#64;yuichiroharai</sub> | **280** | 24 | <sub>Kanagawa, Japan</sub> |
-| 776 | [Ostinate](https://github.com/Malicieuse) <sub>&#64;Malicieuse</sub> | **280** | 0 | <sub>Japan</sub> |
-| 777 | [Yusuke Shinyama](https://github.com/euske) <sub>&#64;euske</sub> | **279** | 126 | <sub>Nagano, Japan</sub> |
+| 776 | [Yusuke Shinyama](https://github.com/euske) <sub>&#64;euske</sub> | **279** | 126 | <sub>Nagano, Japan</sub> |
+| 777 | [Joe Zou](https://github.com/zouyx) <sub>&#64;zouyx</sub> | **279** | 64 | <sub>Japan</sub> |
 | 778 | [Mutsuha Asada](https://github.com/momeemt) <sub>&#64;momeemt</sub> | **279** | 54 | <sub>Tokyo, Japan</sub> |
 | 779 | [hata](https://github.com/tatsuyah) <sub>&#64;tatsuyah</sub> | **279** | 35 | <sub>Tokyo, Japan</sub> |
 | 780 | [sakikomikado](https://github.com/komietty) <sub>&#64;komietty</sub> | **279** | 15 | <sub>Tokyo</sub> |
 | 781 | [xor](https://github.com/xororz) <sub>&#64;xororz</sub> | **279** | 15 | <sub>秋葉原</sub> |
 | 782 | [Yii](https://github.com/forehalo) <sub>&#64;forehalo</sub> | **279** | 3 | <sub>Tokyo</sub> |
 | 783 | [melpon](https://github.com/melpon) <sub>&#64;melpon</sub> | **278** | 65 | <sub>Tokyo, Japan</sub> |
-| 784 | [Joe Zou](https://github.com/zouyx) <sub>&#64;zouyx</sub> | **278** | 64 | <sub>Japan</sub> |
-| 785 | [Hibariya](https://github.com/hibariya) <sub>&#64;hibariya</sub> | **277** | 120 | <sub>Tokyo, Japan</sub> |
-| 786 | [kaizen&#95;nagoya](https://github.com/kaizen-nagoya) <sub>&#64;kaizen-nagoya</sub> | **277** | 82 | <sub>Nagoya, Japan</sub> |
-| 787 | [Masayuki Iwai](https://github.com/miyabi) <sub>&#64;miyabi</sub> | **277** | 68 | <sub>Tokyo</sub> |
-| 788 | [Suresh Murali](https://github.com/sureshmurali) <sub>&#64;sureshmurali</sub> | **277** | 16 | <sub>Tokyo, Japan</sub> |
-| 789 | [inori](https://github.com/lnkiai) <sub>&#64;lnkiai</sub> | **277** | 5 | <sub>Japan</sub> |
-| 790 | [dai](https://github.com/dai) <sub>&#64;dai</sub> | **276** | 315 | <sub>IKEBUKURO tokyo</sub> |
-| 791 | [Hiroyuki Sato](https://github.com/shspage) <sub>&#64;shspage</sub> | **276** | 13 | <sub>Tokyo</sub> |
+| 784 | [kaizen&#95;nagoya](https://github.com/kaizen-nagoya) <sub>&#64;kaizen-nagoya</sub> | **277** | 82 | <sub>Nagoya, Japan</sub> |
+| 785 | [Masayuki Iwai](https://github.com/miyabi) <sub>&#64;miyabi</sub> | **277** | 68 | <sub>Tokyo</sub> |
+| 786 | [Suresh Murali](https://github.com/sureshmurali) <sub>&#64;sureshmurali</sub> | **277** | 16 | <sub>Tokyo, Japan</sub> |
+| 787 | [Ostinate](https://github.com/Malicieuse) <sub>&#64;Malicieuse</sub> | **277** | 0 | <sub>Japan</sub> |
+| 788 | [dai](https://github.com/dai) <sub>&#64;dai</sub> | **276** | 315 | <sub>IKEBUKURO tokyo</sub> |
+| 789 | [Hibariya](https://github.com/hibariya) <sub>&#64;hibariya</sub> | **276** | 120 | <sub>Tokyo, Japan</sub> |
+| 790 | [Hiroyuki Sato](https://github.com/shspage) <sub>&#64;shspage</sub> | **276** | 13 | <sub>Tokyo</sub> |
+| 791 | [inori](https://github.com/lnkiai) <sub>&#64;lnkiai</sub> | **276** | 5 | <sub>Japan</sub> |
 | 792 | [Kenji Urushima](https://github.com/kjur) <sub>&#64;kjur</sub> | **275** | 41 | <sub>Tokyo, Japan</sub> |
 | 793 | [Tadashi Amano](https://github.com/shinobi8894) <sub>&#64;shinobi8894</sub> | **275** | 16 | <sub>Japan</sub> |
 | 794 | [Yuya Tanaka](https://github.com/ypresto) <sub>&#64;ypresto</sub> | **274** | 220 | <sub>Osaka, Japan</sub> |
 | 795 | [Takeshi Yamamuro](https://github.com/maropu) <sub>&#64;maropu</sub> | **274** | 76 | <sub>Tokyo/Japan</sub> |
-| 796 | [Matthew Mongeau](https://github.com/halogenandtoast) <sub>&#64;halogenandtoast</sub> | **273** | 129 | <sub>Tokyo, JP</sub> |
+| 796 | [Matthew Mongeau](https://github.com/halogenandtoast) <sub>&#64;halogenandtoast</sub> | **273** | 128 | <sub>Tokyo, JP</sub> |
 | 797 | [Takuma Mori](https://github.com/takuma104) <sub>&#64;takuma104</sub> | **273** | 38 | <sub>Tokyo</sub> |
 | 798 | [Satoki](https://github.com/satoki) <sub>&#64;satoki</sub> | **273** | 29 | <sub>Japan</sub> |
 | 799 | [shogo4405](https://github.com/shogo4405) <sub>&#64;shogo4405</sub> | **273** | 15 | <sub>Tokyo, Japan</sub> |
-| 800 | [Yuki MIZUNO](https://github.com/mzyy94) <sub>&#64;mzyy94</sub> | **272** | 67 | <sub>Japan</sub> |
-| 801 | [Sora Suegami](https://github.com/SoraSuegami) <sub>&#64;SoraSuegami</sub> | **272** | 66 | <sub>Tokyo, Japan</sub> |
-| 802 | [Mat Schaffer](https://github.com/matschaffer) <sub>&#64;matschaffer</sub> | **271** | 252 | <sub>Yamanashi, Japan</sub> |
-| 803 | [Teppei Sato](https://github.com/teppeis) <sub>&#64;teppeis</sub> | **271** | 183 | <sub>Tokyo</sub> |
-| 804 | [kuu(Fumiya Kume)](https://github.com/fumiya-kume) <sub>&#64;fumiya-kume</sub> | **271** | 145 | <sub>Japan</sub> |
-| 805 | [vaaaaanquish](https://github.com/vaaaaanquish) <sub>&#64;vaaaaanquish</sub> | **271** | 73 | <sub>Tokyo, Japan</sub> |
+| 800 | [Sora Suegami](https://github.com/SoraSuegami) <sub>&#64;SoraSuegami</sub> | **272** | 66 | <sub>Tokyo, Japan</sub> |
+| 801 | [Mat Schaffer](https://github.com/matschaffer) <sub>&#64;matschaffer</sub> | **271** | 252 | <sub>Yamanashi, Japan</sub> |
+| 802 | [Teppei Sato](https://github.com/teppeis) <sub>&#64;teppeis</sub> | **271** | 183 | <sub>Tokyo</sub> |
+| 803 | [kuu(Fumiya Kume)](https://github.com/fumiya-kume) <sub>&#64;fumiya-kume</sub> | **271** | 145 | <sub>Japan</sub> |
+| 804 | [vaaaaanquish](https://github.com/vaaaaanquish) <sub>&#64;vaaaaanquish</sub> | **271** | 73 | <sub>Tokyo, Japan</sub> |
+| 805 | [Yuki MIZUNO](https://github.com/mzyy94) <sub>&#64;mzyy94</sub> | **271** | 67 | <sub>Japan</sub> |
 | 806 | [Takaya Saeki](https://github.com/nullpo-head) <sub>&#64;nullpo-head</sub> | **271** | 60 | <sub>Tokyo, Japan (UTC+0900)</sub> |
 | 807 | [Yu Watanabe](https://github.com/yuwata) <sub>&#64;yuwata</sub> | **271** | 58 | <sub>Tokyo, Japan</sub> |
 | 808 | [Shigeki Ohtsu](https://github.com/shigeki) <sub>&#64;shigeki</sub> | **271** | 52 | <sub>Tokyo, Japan</sub> |
 | 809 | [Takayuki Fukatsu](https://github.com/fladdict) <sub>&#64;fladdict</sub> | **271** | 23 | <sub>Japan</sub> |
-| 810 | [SATO Mitsuhide](https://github.com/mitchan0321) <sub>&#64;mitchan0321</sub> | **270** | 5 | <sub>Tokyo, Japan</sub> |
-| 811 | [Anuraag (Rag) Agrawal](https://github.com/anuraaga) <sub>&#64;anuraaga</sub> | **269** | 511 | <sub>Yokohama, Japan</sub> |
-| 812 | [Daiyu Hatakeyama](https://github.com/dahatake) <sub>&#64;dahatake</sub> | **269** | 46 | <sub>Tokyo</sub> |
-| 813 | [Mateusz Kowalczyk](https://github.com/Fuuzetsu) <sub>&#64;Fuuzetsu</sub> | **268** | 207 | <sub>福井県坂井市, Japan</sub> |
-| 814 | [n622](https://github.com/OsawaKousei) <sub>&#64;OsawaKousei</sub> | **268** | 68 | <sub>Kyoto, Japan</sub> |
+| 810 | [Anuraag (Rag) Agrawal](https://github.com/anuraaga) <sub>&#64;anuraaga</sub> | **269** | 511 | <sub>Yokohama, Japan</sub> |
+| 811 | [Daiyu Hatakeyama](https://github.com/dahatake) <sub>&#64;dahatake</sub> | **269** | 46 | <sub>Tokyo</sub> |
+| 812 | [Yuze Jiang](https://github.com/uiryuu) <sub>&#64;uiryuu</sub> | **269** | 17 | <sub>Tokyo, Japan</sub> |
+| 813 | [SATO Mitsuhide](https://github.com/mitchan0321) <sub>&#64;mitchan0321</sub> | **269** | 5 | <sub>Tokyo, Japan</sub> |
+| 814 | [Mateusz Kowalczyk](https://github.com/Fuuzetsu) <sub>&#64;Fuuzetsu</sub> | **268** | 207 | <sub>福井県坂井市, Japan</sub> |
 | 815 | [bb-qq](https://github.com/bb-qq) <sub>&#64;bb-qq</sub> | **268** | 29 | <sub>Osaka, Japan</sub> |
 | 816 | [Hiroki Taniai](https://github.com/nyoki-mtl) <sub>&#64;nyoki-mtl</sub> | **268** | 26 | <sub>Tokyo</sub> |
-| 817 | [Adarsh J](https://github.com/adarshaj) <sub>&#64;adarshaj</sub> | **267** | 66 | <sub>Japan</sub> |
-| 818 | [tinyzqh](https://github.com/tinyzqh) <sub>&#64;tinyzqh</sub> | **267** | 34 | <sub>Japan</sub> |
-| 819 | [ryosukenkimo](https://github.com/engkimo) <sub>&#64;engkimo</sub> | **267** | 33 | <sub>Saitama, Japan</sub> |
+| 817 | [n622](https://github.com/OsawaKousei) <sub>&#64;OsawaKousei</sub> | **267** | 68 | <sub>Kyoto, Japan</sub> |
+| 818 | [Adarsh J](https://github.com/adarshaj) <sub>&#64;adarshaj</sub> | **267** | 66 | <sub>Japan</sub> |
+| 819 | [tinyzqh](https://github.com/tinyzqh) <sub>&#64;tinyzqh</sub> | **267** | 34 | <sub>Japan</sub> |
 | 820 | [Naruhito Takei](https://github.com/naruhitotakei) <sub>&#64;naruhitotakei</sub> | **267** | 23 | <sub>Chiyoda City Tokyo, Japan</sub> |
 | 821 | [Derrick](https://github.com/kokopi-dev) <sub>&#64;kokopi-dev</sub> | **267** | 18 | <sub>東京</sub> |
-| 822 | [Yuze Jiang](https://github.com/uiryuu) <sub>&#64;uiryuu</sub> | **267** | 17 | <sub>Tokyo, Japan</sub> |
-| 823 | [suin](https://github.com/suin) <sub>&#64;suin</sub> | **266** | 226 | <sub>Japan Tokyo</sub> |
-| 824 | [securas](https://github.com/securas) <sub>&#64;securas</sub> | **266** | 23 | <sub>tokyo, Japan</sub> |
-| 825 | [supermomonga](https://github.com/supermomonga) <sub>&#64;supermomonga</sub> | **265** | 283 | <sub>Tokyo</sub> |
-| 826 | [Yoshinori Isogai](https://github.com/shiraji) <sub>&#64;shiraji</sub> | **265** | 138 | <sub>Tokyo, Japan</sub> |
-| 827 | [guregu](https://github.com/guregu) <sub>&#64;guregu</sub> | **265** | 89 | <sub>Tokyo</sub> |
-| 828 | [bea4dev](https://github.com/bea4dev) <sub>&#64;bea4dev</sub> | **265** | 87 | <sub>Japan</sub> |
-| 829 | [Hyunsung Lee](https://github.com/ita9naiwa) <sub>&#64;ita9naiwa</sub> | **265** | 53 | <sub>Tokyo, Japan</sub> |
-| 830 | [Hiraku NAKANO](https://github.com/hirak) <sub>&#64;hirak</sub> | **265** | 48 | <sub>Japan</sub> |
-| 831 | [Linh Tran Tuan](https://github.com/linxGnu) <sub>&#64;linxGnu</sub> | **265** | 40 | <sub>Tokyo</sub> |
-| 832 | [r-plus](https://github.com/r-plus) <sub>&#64;r-plus</sub> | **264** | 172 | <sub>Tokyo, Japan</sub> |
-| 833 | [Kentaro Takiguchi](https://github.com/rejasupotaro) <sub>&#64;rejasupotaro</sub> | **264** | 88 | <sub>Tokyo, Japan</sub> |
-| 834 | [Muhammad Garebaldhie Er Rahman](https://github.com/IloveNooodles) <sub>&#64;IloveNooodles</sub> | **264** | 86 | <sub>Tokyo</sub> |
+| 822 | [suin](https://github.com/suin) <sub>&#64;suin</sub> | **266** | 226 | <sub>Japan Tokyo</sub> |
+| 823 | [securas](https://github.com/securas) <sub>&#64;securas</sub> | **266** | 23 | <sub>tokyo, Japan</sub> |
+| 824 | [supermomonga](https://github.com/supermomonga) <sub>&#64;supermomonga</sub> | **265** | 283 | <sub>Tokyo</sub> |
+| 825 | [Yoshinori Isogai](https://github.com/shiraji) <sub>&#64;shiraji</sub> | **265** | 138 | <sub>Tokyo, Japan</sub> |
+| 826 | [guregu](https://github.com/guregu) <sub>&#64;guregu</sub> | **265** | 89 | <sub>Tokyo</sub> |
+| 827 | [bea4dev](https://github.com/bea4dev) <sub>&#64;bea4dev</sub> | **265** | 87 | <sub>Japan</sub> |
+| 828 | [Hyunsung Lee](https://github.com/ita9naiwa) <sub>&#64;ita9naiwa</sub> | **265** | 53 | <sub>Tokyo, Japan</sub> |
+| 829 | [Hiraku NAKANO](https://github.com/hirak) <sub>&#64;hirak</sub> | **265** | 48 | <sub>Japan</sub> |
+| 830 | [Linh Tran Tuan](https://github.com/linxGnu) <sub>&#64;linxGnu</sub> | **265** | 40 | <sub>Tokyo</sub> |
+| 831 | [r-plus](https://github.com/r-plus) <sub>&#64;r-plus</sub> | **264** | 172 | <sub>Tokyo, Japan</sub> |
+| 832 | [Kentaro Takiguchi](https://github.com/rejasupotaro) <sub>&#64;rejasupotaro</sub> | **264** | 88 | <sub>Tokyo, Japan</sub> |
+| 833 | [Muhammad Garebaldhie Er Rahman](https://github.com/IloveNooodles) <sub>&#64;IloveNooodles</sub> | **264** | 86 | <sub>Tokyo</sub> |
+| 834 | [ryosukenkimo](https://github.com/engkimo) <sub>&#64;engkimo</sub> | **264** | 33 | <sub>Saitama, Japan</sub> |
 | 835 | [Syuugo](https://github.com/s1204IT) <sub>&#64;s1204IT</sub> | **263** | 97 | <sub>Japan</sub> |
 | 836 | [Andri Ginting](https://github.com/andriiginting) <sub>&#64;andriiginting</sub> | **263** | 89 | <sub>Tokyo, Japan</sub> |
 | 837 | [sienori](https://github.com/sienori) <sub>&#64;sienori</sub> | **263** | 20 | <sub>Tokyo, Japan</sub> |

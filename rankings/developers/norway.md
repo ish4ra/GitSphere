@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 980</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 984</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -769,7 +769,7 @@
 | 135 | [Martin Othamar](https://github.com/martinothamar) <sub>&#64;martinothamar</sub> | **285** | 81 | <sub>Oslo, Norway</sub> |
 | 136 | [Hansi](https://github.com/hansjny) <sub>&#64;hansjny</sub> | **283** | 15 | <sub>Oslo</sub> |
 | 137 | [Trygve Aaberge](https://github.com/trygveaa) <sub>&#64;trygveaa</sub> | **281** | 101 | <sub>Norway</sub> |
-| 138 | [ElementDemons](https://github.com/ellen2015) <sub>&#64;ellen2015</sub> | **277** | 674 | <sub>奥斯陆</sub> |
+| 138 | [ElementDemons](https://github.com/ellen2015) <sub>&#64;ellen2015</sub> | **274** | 674 | <sub>奥斯陆</sub> |
 | 139 | [Dag Brattli](https://github.com/dbrattli) <sub>&#64;dbrattli</sub> | **274** | 33 | <sub>Oslo, Norway</sub> |
 | 140 | [Olivia (Zoe)](https://github.com/LunarWatcher) <sub>&#64;LunarWatcher</sub> | **271** | 129 | <sub>Norway</sub> |
 | 141 | [Karl Yngve Lervåg](https://github.com/lervag) <sub>&#64;lervag</sub> | **271** | 43 | <sub>Trondheim</sub> |

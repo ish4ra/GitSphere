@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 861</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 863</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/xtruder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xtruder/nix-devcontainer"><b>xtruder/nix-devcontainer</b></a> <sub>archived</sub><br><sub>Swiss army knife container for vscode development environments</sub></td>
-<td align="right"><b>314</b></td>
+<td align="right"><b>313</b></td>
 <td align="right">34</td>
 <td>Go</td>
 </tr>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><img src="https://github.com/rokbenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rokbenko/roboglot"><b>rokbenko/roboglot</b></a><br><sub>The communication layer between people and robots, and between robots. Talk to any robot in your own words, with an LLM…</sub></td>
 <td align="right"><b>304</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 232 stars; 150 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
-- **Location discovery:** term 29 of 220 in round 1.
+- **Location discovery:** term 32 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

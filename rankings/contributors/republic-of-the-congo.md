@@ -954,15 +954,15 @@
 | 118 | [Gradi Nandoy](https://github.com/nandoys) <sub>&#64;nandoys</sub> | **68** | 66 | 0 | 0 | 0 |
 | 119 | [Boum Mpoyo](https://github.com/boum-mpoyo) <sub>&#64;boum-mpoyo</sub> | **68** | 64 | 0 | 0 | 0 |
 | 120 | [BAKALUBA EDWARD](https://github.com/EDIBAKS) <sub>&#64;EDIBAKS</sub> | **66** | 63 | 0 | 0 | 0 |
-| 121 | [JFK Foster Mbayi](https://github.com/mbayi-foster) <sub>&#64;mbayi-foster</sub> | **65** | 55 | 0 | 0 | 0 |
-| 122 | [PACOME ISSA](https://github.com/pacomeissa) <sub>&#64;pacomeissa</sub> | **65** | 54 | 5 | 1 | 0 |
-| 123 | [Soleil Ultra](https://github.com/elengamessisoleil-hash) <sub>&#64;elengamessisoleil-hash</sub> | **65** | 45 | 6 | 4 | 0 |
-| 124 | [Daniel Katoro](https://github.com/danielkatoro) <sub>&#64;danielkatoro</sub> | **64** | 59 | 4 | 0 | 0 |
-| 125 | [Tiif](https://github.com/Aldy150) <sub>&#64;Aldy150</sub> | **64** | 58 | 0 | 0 | 0 |
-| 126 | [Dyesse YUMBA](https://github.com/dyesseyumba) <sub>&#64;dyesseyumba</sub> | **62** | 59 | 2 | 0 | 0 |
-| 127 | [André Kabemba Tambwe](https://github.com/andrekabemba) <sub>&#64;andrekabemba</sub> | **62** | 45 | 3 | 0 | 0 |
-| 128 | [destinykasigwa](https://github.com/destinykasigwa) <sub>&#64;destinykasigwa</sub> | **60** | 57 | 0 | 0 | 0 |
-| 129 | [Steven Thierry Ngouala](https://github.com/Steven23-Ngouala) <sub>&#64;Steven23-Ngouala</sub> | **58** | 57 | 0 | 0 | 0 |
+| 121 | [PACOME ISSA](https://github.com/pacomeissa) <sub>&#64;pacomeissa</sub> | **65** | 54 | 5 | 1 | 0 |
+| 122 | [Soleil Ultra](https://github.com/elengamessisoleil-hash) <sub>&#64;elengamessisoleil-hash</sub> | **65** | 45 | 6 | 4 | 0 |
+| 123 | [Daniel Katoro](https://github.com/danielkatoro) <sub>&#64;danielkatoro</sub> | **64** | 59 | 4 | 0 | 0 |
+| 124 | [Tiif](https://github.com/Aldy150) <sub>&#64;Aldy150</sub> | **64** | 58 | 0 | 0 | 0 |
+| 125 | [Dyesse YUMBA](https://github.com/dyesseyumba) <sub>&#64;dyesseyumba</sub> | **62** | 59 | 2 | 0 | 0 |
+| 126 | [André Kabemba Tambwe](https://github.com/andrekabemba) <sub>&#64;andrekabemba</sub> | **62** | 45 | 3 | 0 | 0 |
+| 127 | [destinykasigwa](https://github.com/destinykasigwa) <sub>&#64;destinykasigwa</sub> | **60** | 57 | 0 | 0 | 0 |
+| 128 | [Steven Thierry Ngouala](https://github.com/Steven23-Ngouala) <sub>&#64;Steven23-Ngouala</sub> | **58** | 57 | 0 | 0 | 0 |
+| 129 | [JFK Foster Mbayi](https://github.com/mbayi-foster) <sub>&#64;mbayi-foster</sub> | **58** | 48 | 0 | 0 | 0 |
 | 130 | [Cabinet de conseil stratégique et techn…](https://github.com/vertex-strategy) <sub>&#64;vertex-strategy</sub> | **57** | 55 | 1 | 0 | 0 |
 | 131 | [Crist](https://github.com/ryah001) <sub>&#64;ryah001</sub> | **57** | 46 | 8 | 0 | 0 |
 | 132 | [femom](https://github.com/femom) <sub>&#64;femom</sub> | **55** | 21 | 19 | 0 | 0 |

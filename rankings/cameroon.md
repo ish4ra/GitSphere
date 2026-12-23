@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 956</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 958</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/logos-apps"><b>ln-dev7/logos-apps</b></a><br><sub>🎨 A free, open collection of 15,000+ clean SVG logos for apps, tools &amp; tech brands.</sub></td>
-<td align="right"><b>299</b></td>
+<td align="right"><b>300</b></td>
 <td align="right">32</td>
 <td>HTML</td>
 </tr>
@@ -737,7 +737,7 @@
 | Python | 13 | ████▊ | 1.4k | #5 <a href="https://github.com/RMPR/atbswp">RMPR/atbswp</a> |
 | Dart | 9 | ███▎ | 626 | #24 <a href="https://github.com/yunweneric/flutter-widgethub">yunweneric/flutter-widgethub</a> |
 | PHP | 6 | ██▏ | 1.8k | #2 <a href="https://github.com/Blair2004/NexoPOS">Blair2004/NexoPOS</a> |
-| HTML | 5 | █▉ | 646 | #12 <a href="https://github.com/ln-dev7/logos-apps">ln-dev7/logos-apps</a> |
+| HTML | 5 | █▉ | 647 | #12 <a href="https://github.com/ln-dev7/logos-apps">ln-dev7/logos-apps</a> |
 | Java | 3 | █▏ | 358 | #29 <a href="https://github.com/CodeBoy722/ViewPager2_Transformers">CodeBoy722/ViewPager2&#95;Transformers</a> |
 | C# | 3 | █▏ | 145 | #45 <a href="https://github.com/YBTopaz8/Dimmer-MAUI">YBTopaz8/Dimmer-MAUI</a> |
 | No language detected | 3 | █▏ | 131 | #49 <a href="https://github.com/chiche-ds/30-Day-Terraform-challenge-">chiche-ds/30-Day-Terraform-challenge-</a> |

@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/toddmotto"><img src="https://avatars.githubusercontent.com/u/1655968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/toddmotto"><b>Todd Motto</b></a><br><sub>&#64;toddmotto</sub></td>
-<td align="right"><b>9,731</b></td>
+<td align="right"><b>9,728</b></td>
 <td align="right">74</td>
 <td><sub>England, UK</sub></td>
 </tr>
@@ -144,14 +144,14 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/rohitg00"><img src="https://avatars.githubusercontent.com/u/48523873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rohitg00"><b>Rohit Ghumare</b></a><br><sub>&#64;rohitg00</sub></td>
-<td align="right"><b>8,019</b></td>
+<td align="right"><b>8,023</b></td>
 <td align="right">356</td>
 <td><sub>UK</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/remy"><img src="https://avatars.githubusercontent.com/u/13700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/remy"><b>Remy Sharp</b></a><br><sub>&#64;remy</sub></td>
-<td align="right"><b>7,901</b></td>
+<td align="right"><b>7,899</b></td>
 <td align="right">384</td>
 <td><sub>Brighton, UK</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/mattdesl"><img src="https://avatars.githubusercontent.com/u/1383811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattdesl"><b>Matt DesLauriers</b></a><br><sub>&#64;mattdesl</sub></td>
-<td align="right"><b>7,427</b></td>
+<td align="right"><b>7,426</b></td>
 <td align="right">641</td>
 <td><sub>London, UK</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/bizz84"><img src="https://avatars.githubusercontent.com/u/153167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bizz84"><b>Andrea Bizzotto</b></a><br><sub>&#64;bizz84</sub></td>
-<td align="right"><b>6,097</b></td>
+<td align="right"><b>6,096</b></td>
 <td align="right">135</td>
 <td><sub>London</sub></td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/riggaroo"><img src="https://avatars.githubusercontent.com/u/9973046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/riggaroo"><b>Rebecca Franks</b></a><br><sub>&#64;riggaroo</sub></td>
-<td align="right"><b>2,937</b></td>
+<td align="right"><b>2,938</b></td>
 <td align="right">37</td>
 <td><sub>London, United Kingdom</sub></td>
 </tr>
@@ -878,8 +878,8 @@
 | 244 | [Billy Ellis](https://github.com/Billy-Ellis) <sub>&#64;Billy-Ellis</sub> | **1,223** | 23 | <sub>London</sub> |
 | 245 | [Jon Kuperman](https://github.com/jkup) <sub>&#64;jkup</sub> | **1,221** | 223 | <sub>London</sub> |
 | 246 | [Christian S. Perone](https://github.com/perone) <sub>&#64;perone</sub> | **1,216** | 49 | <sub>London, United Kingdom</sub> |
-| 247 | [Loris Leiva](https://github.com/lorisleiva) <sub>&#64;lorisleiva</sub> | **1,214** | 84 | <sub>United Kingdom</sub> |
-| 248 | [Sam Hillier](https://github.com/SamHillierDev) <sub>&#64;SamHillierDev</sub> | **1,214** | 11 | <sub>United Kingdom</sub> |
+| 247 | [Sam Hillier](https://github.com/SamHillierDev) <sub>&#64;SamHillierDev</sub> | **1,214** | 11 | <sub>United Kingdom</sub> |
+| 248 | [Loris Leiva](https://github.com/lorisleiva) <sub>&#64;lorisleiva</sub> | **1,213** | 84 | <sub>United Kingdom</sub> |
 | 249 | [Diator](https://github.com/DiatorAI0) <sub>&#64;DiatorAI0</sub> | **1,213** | 65 | <sub>United Kingdom</sub> |
 | 250 | [Almas Baim](https://github.com/AlmasB) <sub>&#64;AlmasB</sub> | **1,202** | 72 | <sub>UK</sub> |
 
@@ -1329,10 +1329,10 @@
 | 679 | [Barnaby Keene](https://github.com/Southclaws) <sub>&#64;Southclaws</sub> | **535** | 178 | <sub>London</sub> |
 | 680 | [Saeid Bostandoust](https://github.com/ssbostan) <sub>&#64;ssbostan</sub> | **534** | 55 | <sub>London</sub> |
 | 681 | [OpenSceneGraph git repository](https://github.com/openscenegraph) <sub>&#64;openscenegraph</sub> | **534** | 8 | <sub>Scotland</sub> |
-| 682 | [David Carr](https://github.com/dcblogdev) <sub>&#64;dcblogdev</sub> | **533** | 80 | <sub>Hull, UK</sub> |
-| 683 | [Richard Knop](https://github.com/RichardKnop) <sub>&#64;RichardKnop</sub> | **532** | 196 | <sub>London</sub> |
-| 684 | [Mehdi Cheracher](https://github.com/chermehdi) <sub>&#64;chermehdi</sub> | **532** | 62 | <sub>London</sub> |
-| 685 | [Peter Cock](https://github.com/peterjc) <sub>&#64;peterjc</sub> | **531** | 256 | <sub>Dundee, Scotland, UK</sub> |
+| 682 | [Richard Knop](https://github.com/RichardKnop) <sub>&#64;RichardKnop</sub> | **532** | 196 | <sub>London</sub> |
+| 683 | [Mehdi Cheracher](https://github.com/chermehdi) <sub>&#64;chermehdi</sub> | **532** | 62 | <sub>London</sub> |
+| 684 | [Peter Cock](https://github.com/peterjc) <sub>&#64;peterjc</sub> | **531** | 256 | <sub>Dundee, Scotland, UK</sub> |
+| 685 | [David Carr](https://github.com/dcblogdev) <sub>&#64;dcblogdev</sub> | **531** | 80 | <sub>Hull, UK</sub> |
 | 686 | [David Nii Armah](https://github.com/victoryandfavour247) <sub>&#64;victoryandfavour247</sub> | **530** | 190 | <sub>United Kingdom</sub> |
 | 687 | [Phil Jones](https://github.com/pgjones) <sub>&#64;pgjones</sub> | **530** | 106 | <sub>London</sub> |
 | 688 | [Omar AL Zabir](https://github.com/oazabir) <sub>&#64;oazabir</sub> | **528** | 54 | <sub>London, UK</sub> |

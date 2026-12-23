@@ -5,7 +5,7 @@
 "country": {"code":"SV","name":"El Salvador","slug":"el-salvador"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":1979,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":57,"terms":71,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":1980,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":60,"terms":71,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjY0NjQ1MQ==","login":"binux","name":"Roy Binux","url":"https://github.com/binux","avatarUrl":"https://avatars.githubusercontent.com/u/646451?s=80&v=4","followers":2796,"publicRepos":26,"location":"San Jose, US","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDQ6VXNlcjYxMzk0Mw==","login":"huytd","name":"Huy","url":"https://github.com/huytd","avatarUrl":"https://avatars.githubusercontent.com/u/613943?s=80&v=4","followers":1887,"publicRepos":444,"location":"California, US","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjEzMTc1NjE=","login":"kr0nicas","name":"Jorge Ochoa","url":"https://github.com/kr0nicas","avatarUrl":"https://avatars.githubusercontent.com/u/1317561?s=80&v=4","followers":4,"publicRepos":31,"location":"El Salvador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":1000,"id":"MDQ6VXNlcjI0MjEzMjU5","login":"AraDevs","name":"Oscar Argueta","url":"https://github.com/AraDevs","avatarUrl":"https://avatars.githubusercontent.com/u/24213259?s=80&v=4","followers":4,"publicRepos":30,"location":"El Salvador","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "66122f656b02ac6d",
-"updatedAt": "2026-12-23T11:55:53.555Z",
+"contentHash": "2c1ac9ff0baca469",
+"updatedAt": "2026-12-23T16:17:21.050Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T11:55:53.555Z"
+"generatedAt": "2026-12-23T16:17:21.050Z"
 }

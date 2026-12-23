@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 810</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/engeldlgado.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/engeldlgado/toshllm"><b>engeldlgado/toshllm</b></a><br><sub>Run large language models locally on Intel Macs with AMD GPUs - native macOS app with Metal acceleration</sub></td>
-<td align="right"><b>315</b></td>
-<td align="right">35</td>
+<td align="right"><b>317</b></td>
+<td align="right">36</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | Kotlin | 2 | █▏ | 788 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
 | Rust | 2 | █▏ | 134 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #75 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
-| Swift | 1 | ▋ | 315 | #16 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
+| Swift | 1 | ▋ | 317 | #16 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
 | Nix | 1 | ▋ | 140 | #36 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
 | Pascal | 1 | ▋ | 120 | #45 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
 | Go | 1 | ▋ | 115 | #47 <a href="https://github.com/phanorcoll/muxie">phanorcoll/muxie</a> |

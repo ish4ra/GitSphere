@@ -79,7 +79,7 @@
   {"rank":70,"id":"MDQ6VXNlcjM4NTEwNTg3","login":"ambroisehdn","name":"Ambroise","url":"https://github.com/ambroisehdn","avatarUrl":"https://avatars.githubusercontent.com/u/38510587?s=80&v=4","followers":31,"publicRepos":149,"location":"Cotonou-Bénin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-19"},
   {"rank":71,"id":"MDQ6VXNlcjc0NTAwNTE0","login":"Khaliq12345","name":"Khaliq Salawou","url":"https://github.com/Khaliq12345","avatarUrl":"https://avatars.githubusercontent.com/u/74500514?s=80&v=4","followers":31,"publicRepos":139,"location":"Cotonou","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-19"},
   {"rank":72,"id":"MDQ6VXNlcjg3OTExNTQ3","login":"Patzi275","name":"Patrick Zocli","url":"https://github.com/Patzi275","avatarUrl":"https://avatars.githubusercontent.com/u/87911547?s=80&v=4","followers":30,"publicRepos":55,"location":"Cotonou","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-19"},
-  {"rank":73,"id":"MDQ6VXNlcjI2NDA3ODY2","login":"KurtzL","name":"Zegue Kurt","url":"https://github.com/KurtzL","avatarUrl":"https://avatars.githubusercontent.com/u/26407866?s=80&v=4","followers":30,"publicRepos":11,"location":"Cotonou, Benin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-20"},
+  {"rank":73,"id":"MDQ6VXNlcjI2NDA3ODY2","login":"KurtzL","name":"Zegue Kurt","url":"https://github.com/KurtzL","avatarUrl":"https://avatars.githubusercontent.com/u/26407866?s=80&v=4","followers":30,"publicRepos":11,"location":"Cotonou, Benin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-23"},
   {"rank":74,"id":"MDQ6VXNlcjI4NDkyMTA2","login":"sancelisso","name":"Sancelisso","url":"https://github.com/sancelisso","avatarUrl":"https://avatars.githubusercontent.com/u/28492106?s=80&v=4","followers":29,"publicRepos":148,"location":"Abomey-calavi","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":75,"id":"U_kgDOBtfKxw","login":"Oswald-Faust","name":"Faust Oswald","url":"https://github.com/Oswald-Faust","avatarUrl":"https://avatars.githubusercontent.com/u/114805447?s=80&v=4","followers":29,"publicRepos":78,"location":"Benin, Cotonou","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-19"},
   {"rank":76,"id":"MDQ6VXNlcjI5OTI0NjQw","login":"olivsinz","name":"OLIVIER Z.","url":"https://github.com/olivsinz","avatarUrl":"https://avatars.githubusercontent.com/u/29924640?s=80&v=4","followers":29,"publicRepos":70,"location":"Cotonou, Benin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOEYI4lA","login":"Marc-Edmond","name":"Marc-Edmond","url":"https://github.com/Marc-Edmond","avatarUrl":"https://avatars.githubusercontent.com/u/293746836?s=80&v=4","followers":0,"publicRepos":13,"location":"Cotonou , Benin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-20"},
   {"rank":1000,"id":"U_kgDOBoirmw","login":"Mystol","name":"Marc-Aurel","url":"https://github.com/Mystol","avatarUrl":"https://avatars.githubusercontent.com/u/109620123?s=80&v=4","followers":0,"publicRepos":13,"location":"Benin, Abomey-Calavi, Djadjo","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "49b684e2a42e36da",
-"updatedAt": "2026-12-23T15:37:31.735Z",
+"contentHash": "fe678e1e139cfe26",
+"updatedAt": "2026-12-23T16:17:21.050Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T15:37:31.735Z"
+"generatedAt": "2026-12-23T16:17:21.050Z"
 }

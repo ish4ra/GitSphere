@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 705</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 707</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Cabdulahi"><img src="https://avatars.githubusercontent.com/u/33965166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cabdulahi"><b>Cabdulahi Sharif</b></a><br><sub>&#64;Cabdulahi</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">14</td>
 <td><sub>Mogadishu</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/LibanMoo"><img src="https://avatars.githubusercontent.com/u/189236186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LibanMoo"><b>Liban Hussein</b></a><br><sub>&#64;LibanMoo</sub></td>
-<td align="right"><b>281</b></td>
+<td align="right"><b>277</b></td>
 <td align="right">11</td>
 <td><sub>Somalia</sub></td>
 </tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,761 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 62 of 99 in round 1.
+- **Location discovery:** term 65 of 99 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

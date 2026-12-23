@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 923</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 926</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,73 +654,73 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/cayden970207.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cayden970207/nb3-pixel-scene-craft"><b>cayden970207/nb3-pixel-scene-craft</b></a><br><sub>🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled…</sub></td>
+<td align="right"><b>300</b></td>
+<td align="right">30</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/fahidattique55.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fahidattique55/FAPaginationLayout"><b>fahidattique55/FAPaginationLayout</b></a><br><sub>Collection view pagination layout</sub></td>
 <td align="right"><b>299</b></td>
 <td align="right">40</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/drshahizan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drshahizan/software-engineering"><b>drshahizan/software-engineering</b></a><br><sub>This course is designed to give students an introduction to an engineering approach in the development of high-quality…</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">83</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/rklyz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rklyz/MyRice"><b>rklyz/MyRice</b></a><br><sub>:rice: Beras</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">24</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/kenfai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kenfai/KavSoft-Tutorials-iOS"><b>kenfai/KavSoft-Tutorials-iOS</b></a><br><sub>iOS SwiftUI Tutorials by Kavsoft</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">77</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/jimmy54.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jimmy54/iRime"><b>jimmy54/iRime</b></a><br><sub>iRime</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">55</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/zernonia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zernonia/madewithsupabase"><b>zernonia/madewithsupabase</b></a><br><sub>A collection of projects made with Supabase – Websites, Mobile Apps, SaaS, Plugins and more!</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">28</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/hecongqing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hecongqing/2018-daguan-competition"><b>hecongqing/2018-daguan-competition</b></a><br><sub>2018年&quot;达观杯&quot;文本智能处理挑战赛-长文本分类-rank4</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">73</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/asyraf9.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asyraf9/bootstrap-sidebar"><b>asyraf9/bootstrap-sidebar</b></a><br><sub>A responsive sidebar plugin for bootstrap 3. if your menus are too big to fit into a horizontal menubar, or you need to…</sub></td>
 <td align="right"><b>275</b></td>
 <td align="right">69</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/orchestral.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orchestral/testbench-core"><b>orchestral/testbench-core</b></a><br><sub>The Testing Framework for Laravel Development</sub></td>
 <td align="right"><b>273</b></td>
 <td align="right">49</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/eman1000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eman1000/TaxiApp"><b>eman1000/TaxiApp</b></a></td>
-<td align="right"><b>271</b></td>
-<td align="right">216</td>
-<td>Objective-C</td>
 </tr>
 </tbody>
 </table>
@@ -733,9 +733,9 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 10 | ████████ | 12k | #8 <a href="https://github.com/fathulfahmy/aio-usb-drive">fathulfahmy/aio-usb-drive</a> |
+| Python | 9 | ███████▎ | 15k | #3 <a href="https://github.com/awarexone/Agentic-Bug-Hunter">awarexone/Agentic-Bug-Hunter</a> |
 | PHP | 9 | ███████▎ | 8.2k | #7 <a href="https://github.com/kitloong/laravel-migrations-generator">kitloong/laravel-migrations-generator</a> |
 | TypeScript | 8 | ██████▍ | 20k | #1 <a href="https://github.com/MoonTechLab/LunaTV">MoonTechLab/LunaTV</a> |
-| Python | 8 | ██████▍ | 15k | #3 <a href="https://github.com/awarexone/Agentic-Bug-Hunter">awarexone/Agentic-Bug-Hunter</a> |
 | Java | 7 | █████▋ | 7.1k | #10 <a href="https://github.com/EXALAB/AnLinux-App">EXALAB/AnLinux-App</a> |
 | Jupyter Notebook | 6 | ████▊ | 14k | #2 <a href="https://github.com/huseinzol05/Stock-Prediction-Models">huseinzol05/Stock-Prediction-Models</a> |
 | JavaScript | 5 | ████ | 3.7k | #13 <a href="https://github.com/shadany7824/playgta5">shadany7824/playgta5</a> |
@@ -749,12 +749,12 @@
 | Vue | 3 | ██▍ | 2.0k | #31 <a href="https://github.com/zernonia/supabase-schema">zernonia/supabase-schema</a> |
 | C# | 3 | ██▍ | 1.6k | #33 <a href="https://github.com/pearlxcore/PS4PKGTool">pearlxcore/PS4PKGTool</a> |
 | MATLAB | 2 | █▋ | 1.4k | #39 <a href="https://github.com/cs-chan/Total-Text-Dataset">cs-chan/Total-Text-Dataset</a> |
-| Objective-C | 2 | █▋ | 1.4k | #26 <a href="https://github.com/jefferyleo/f.lux">jefferyleo/f.lux</a> |
 | Ruby | 2 | █▋ | 1.1k | #36 <a href="https://github.com/mkhairi/materialize-sass">mkhairi/materialize-sass</a> |
 | Rust | 2 | █▋ | 981 | #49 <a href="https://github.com/Amjad50/plastic">Amjad50/plastic</a> |
 | C | 2 | █▋ | 837 | #54 <a href="https://github.com/kaiserfarrell/malware">kaiserfarrell/malware</a> |
 | Lua | 2 | █▋ | 714 | #70 <a href="https://github.com/Blacksuan19/init.nvim">Blacksuan19/init.nvim</a> |
 | Odin | 1 | ▊ | 3.2k | #6 <a href="https://github.com/pluk-inc/markdown-preview">pluk-inc/markdown-preview</a> |
+| Objective-C | 1 | ▊ | 1.1k | #26 <a href="https://github.com/jefferyleo/f.lux">jefferyleo/f.lux</a> |
 | Go | 1 | ▊ | 874 | #30 <a href="https://github.com/kha7iq/pingme">kha7iq/pingme</a> |
 | SCSS | 1 | ▊ | 527 | #56 <a href="https://github.com/heiswayi/the-plain">heiswayi/the-plain</a> |
 
@@ -765,7 +765,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 271 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 273 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

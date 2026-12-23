@@ -5,7 +5,7 @@
 "country": {"code":"KG","name":"Kyrgyzstan","slug":"kyrgyzstan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":2301,"measuredAccounts":1109,"measurementBacklog":1192,"window":{"from":"2025-12-13T21:00:00Z","to":"2026-12-13T21:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":89,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":2301,"measuredAccounts":1113,"measurementBacklog":1188,"window":{"from":"2025-12-13T21:00:00Z","to":"2026-12-13T21:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":89,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjk3Mjcy","login":"toksaitov","name":"Toksaitov Dmitrii Alexandrovich","url":"https://github.com/toksaitov","avatarUrl":"https://avatars.githubusercontent.com/u/97272?s=80&v=4","followers":180,"publicRepos":142,"location":"Bishkek","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22","contributions":{"public":15009,"commits":9515,"pullRequests":10,"reviews":0,"issues":5473,"repositories":11,"windowFrom":"2025-12-13T21:00:00Z","windowTo":"2026-12-13T21:00:00Z","measuredOn":"2026-12-13"}},
   {"rank":2,"id":"U_kgDOCE7ESw","login":"bekishh","name":"Zh Beknazar","url":"https://github.com/bekishh","avatarUrl":"https://avatars.githubusercontent.com/u/139379787?s=80&v=4","followers":25,"publicRepos":49,"location":"Kyrgystan, Bishkek","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21","contributions":{"public":5919,"commits":5919,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-21T00:00:00Z","windowTo":"2026-12-21T00:00:00Z","measuredOn":"2026-12-21"}},
@@ -665,8 +665,8 @@
   {"rank":656,"id":"MDQ6VXNlcjcyMzk1OTkx","login":"Aibekkoikelov","name":"Aibek Koikelov","url":"https://github.com/Aibekkoikelov","avatarUrl":"https://avatars.githubusercontent.com/u/72395991?s=80&v=4","followers":0,"publicRepos":51,"location":"BIshkek, Kyrgyzstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-17T10:00:00Z","windowTo":"2026-12-17T10:00:00Z","measuredOn":"2026-12-17"}},
   {"rank":657,"id":"U_kgDOBsniSQ","login":"Dragoverlord","name":"Dragoverlord","url":"https://github.com/Dragoverlord","avatarUrl":"https://avatars.githubusercontent.com/u/113893961?s=80&v=4","followers":0,"publicRepos":24,"location":"BIshkek","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":1,"repositories":0,"windowFrom":"2025-12-23T04:00:00Z","windowTo":"2026-12-23T04:00:00Z","measuredOn":"2026-12-23"}}
 ],
-"contentHash": "12ca012f18aed2cb",
-"updatedAt": "2026-12-23T15:37:31.735Z",
+"contentHash": "6fae45f092ccfe96",
+"updatedAt": "2026-12-23T16:17:21.050Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-23T15:37:31.735Z"
+"generatedAt": "2026-12-23T16:17:21.050Z"
 }

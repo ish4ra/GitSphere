@@ -12,8 +12,8 @@
   {"rank":3,"id":"MDQ6VXNlcjE2MzQyMTM=","login":"ospfranco","name":"Oscar Franco","url":"https://github.com/ospfranco","avatarUrl":"https://avatars.githubusercontent.com/u/1634213?s=80&v=4","followers":582,"publicRepos":58,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":4,"id":"MDQ6VXNlcjE5MjQzOTA=","login":"lizarragadev","name":"Gustavo Lizárraga","url":"https://github.com/lizarragadev","avatarUrl":"https://avatars.githubusercontent.com/u/1924390?s=80&v=4","followers":428,"publicRepos":146,"location":"La Paz, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":5,"id":"MDQ6VXNlcjE1NTgzNzk=","login":"Snifer","name":"Snifer","url":"https://github.com/Snifer","avatarUrl":"https://avatars.githubusercontent.com/u/1558379?s=80&v=4","followers":299,"publicRepos":75,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":6,"id":"MDQ6VXNlcjI3NzU3Mg==","login":"kapit4n","name":"Luis Arce","url":"https://github.com/kapit4n","avatarUrl":"https://avatars.githubusercontent.com/u/277572?s=80&v=4","followers":286,"publicRepos":278,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
-  {"rank":7,"id":"U_kgDOBwirGQ","login":"antonelladev","name":"Linda Antonella","url":"https://github.com/antonelladev","avatarUrl":"https://avatars.githubusercontent.com/u/118008601?s=80&v=4","followers":275,"publicRepos":36,"location":"Santa Cruz de la Sierra","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
+  {"rank":6,"id":"MDQ6VXNlcjI3NzU3Mg==","login":"kapit4n","name":"Luis Arce","url":"https://github.com/kapit4n","avatarUrl":"https://avatars.githubusercontent.com/u/277572?s=80&v=4","followers":287,"publicRepos":278,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":7,"id":"U_kgDOBwirGQ","login":"antonelladev","name":"Linda Antonella","url":"https://github.com/antonelladev","avatarUrl":"https://avatars.githubusercontent.com/u/118008601?s=80&v=4","followers":275,"publicRepos":36,"location":"Santa Cruz de la Sierra","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"},
   {"rank":8,"id":"MDQ6VXNlcjU2Mjc4Nzk2","login":"SergioRibera","name":"Sergio Alejandro Ribera Costa","url":"https://github.com/SergioRibera","avatarUrl":"https://avatars.githubusercontent.com/u/56278796?s=80&v=4","followers":262,"publicRepos":184,"location":"Santa Cruz de la Sierra, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":9,"id":"U_kgDOB480TA","login":"CrisBelDev","name":"Cristian Abel","url":"https://github.com/CrisBelDev","avatarUrl":"https://avatars.githubusercontent.com/u/126825548?s=80&v=4","followers":241,"publicRepos":63,"location":"La Paz, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":10,"id":"MDQ6VXNlcjIwMDIyNDEz","login":"cwpachecol","name":"Carlos Walter Pacheco Lora","url":"https://github.com/cwpachecol","avatarUrl":"https://avatars.githubusercontent.com/u/20022413?s=80&v=4","followers":220,"publicRepos":16,"location":"Sucre - Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE0ODU1Nw==","login":"rolihq","name":"Rolando Huarachi Quispe","url":"https://github.com/rolihq","avatarUrl":"https://avatars.githubusercontent.com/u/148557?s=80&v=4","followers":4,"publicRepos":2,"location":"La Paz - Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjY1NTA5NTU3","login":"A7bertus","name":"Alberto Choque","url":"https://github.com/A7bertus","avatarUrl":"https://avatars.githubusercontent.com/u/65509557?s=80&v=4","followers":4,"publicRepos":1,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "2e04497cd47782a9",
-"updatedAt": "2026-12-23T11:55:53.555Z",
+"contentHash": "e7146ebef2a00c7e",
+"updatedAt": "2026-12-23T16:17:21.050Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T11:55:53.555Z"
+"generatedAt": "2026-12-23T16:17:21.050Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 796</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 799</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/SelimHorri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SelimHorri/ecommerce-microservice-backend-app"><b>SelimHorri/ecommerce-microservice-backend-app</b></a><br><sub>Spring Boot microservices app with Spring Cloud, Robust and resilient backend managing e-Commerce app</sub></td>
 <td align="right"><b>315</b></td>
-<td align="right">284</td>
+<td align="right">283</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/TheJustRun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheJustRun/PiraChest"><b>TheJustRun/PiraChest</b></a><br><sub>An all-in-one desktop app for discovering, downloading, and managing games, ROMs, music, anime, books, TV, YouTube vide…</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>

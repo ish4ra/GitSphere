@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 818</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/atiselsts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atiselsts/uniswap-v3-liquidity-math"><b>atiselsts/uniswap-v3-liquidity-math</b></a><br><sub>Code examples for the technical note &quot;Liquidity Math in Uniswap v3&quot;</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">74</td>
 <td>Python</td>
 </tr>
@@ -578,15 +578,15 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/mbrock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbrock/wisp"><b>mbrock/wisp</b></a><br><sub>Lisp in WebAssembly</sub></td>
-<td align="right"><b>310</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/desktop-commander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/desktop-commander/remote-desktop-commander"><b>desktop-commander/remote-desktop-commander</b></a><br><sub>Official remote MCP server for Desktop Commander — connect claude.ai, ChatGPT, Cursor and more to your own computer ove…</sub></td>
-<td align="right"><b>304</b></td>
-<td align="right">49</td>
+<td align="right"><b>307</b></td>
+<td align="right">50</td>
 <td>—</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 796</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 799</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/amineleghouil"><img src="https://avatars.githubusercontent.com/u/184314359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amineleghouil"><b>amine leghouil</b></a><br><sub>&#64;amineleghouil</sub></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>293</b></td>
 <td align="right">0</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -311,29 +311,29 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/hamdi4-beep"><img src="https://avatars.githubusercontent.com/u/75071205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamdi4-beep"><b>Hamdi Kamel</b></a><br><sub>&#64;hamdi4-beep</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">42</td>
-<td><sub>Tunisia, Bizert</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/ayarii"><img src="https://avatars.githubusercontent.com/u/10113644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayarii"><b>asmayarii</b></a><br><sub>&#64;ayarii</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">61</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
+<td align="right">43</td>
+<td><a href="https://github.com/hamdi4-beep"><img src="https://avatars.githubusercontent.com/u/75071205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hamdi4-beep"><b>Hamdi Kamel</b></a><br><sub>&#64;hamdi4-beep</sub></td>
+<td align="right"><b>284</b></td>
+<td align="right">42</td>
+<td><sub>Tunisia, Bizert</sub></td>
+</tr>
+<tr>
 <td align="right">44</td>
 <td><a href="https://github.com/jaballah-dorsaf"><img src="https://avatars.githubusercontent.com/u/55697769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaballah-dorsaf"><b>jaballah dorsaf</b></a><br><sub>&#64;jaballah-dorsaf</sub></td>
-<td align="right"><b>276</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">45</td>
 <td><sub>Tunis/Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/adem-hosni"><img src="https://avatars.githubusercontent.com/u/132200124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adem-hosni"><b>Adem Hosni</b></a><br><sub>&#64;adem-hosni</sub></td>
-<td align="right"><b>273</b></td>
+<td align="right"><b>274</b></td>
 <td align="right">17</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -347,14 +347,14 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/eminemahjoub"><img src="https://avatars.githubusercontent.com/u/31483078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eminemahjoub"><b>Amine Mahjoub</b></a><br><sub>&#64;eminemahjoub</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">88</td>
+<td align="right"><b>267</b></td>
+<td align="right">89</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/anas1412"><img src="https://avatars.githubusercontent.com/u/29773651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anas1412"><b>Anas B.</b></a><br><sub>&#64;anas1412</sub></td>
-<td align="right"><b>262</b></td>
+<td align="right"><b>264</b></td>
 <td align="right">110</td>
 <td><sub>Tunisia</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,251 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,279 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

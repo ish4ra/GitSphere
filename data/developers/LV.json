@@ -935,8 +935,8 @@
   {"rank":926,"id":"MDQ6VXNlcjIyMDkxNTU4","login":"AElkenawy","name":"Amr Elkenawy","url":"https://github.com/AElkenawy","avatarUrl":"https://avatars.githubusercontent.com/u/22091558?s=80&v=4","followers":6,"publicRepos":16,"location":"Riga, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":927,"id":"MDQ6VXNlcjQ3MjQxMTYx","login":"nxsmtech","name":null,"url":"https://github.com/nxsmtech","avatarUrl":"https://avatars.githubusercontent.com/u/47241161?s=80&v=4","followers":6,"publicRepos":16,"location":"Riga, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":928,"id":"MDQ6VXNlcjM4MTgyNDY0","login":"silvav","name":"Vitor Silva","url":"https://github.com/silvav","avatarUrl":"https://avatars.githubusercontent.com/u/38182464?s=80&v=4","followers":6,"publicRepos":16,"location":"Riga, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
-  {"rank":929,"id":"MDQ6VXNlcjYxMDc5NTA=","login":"viktor-gusev","name":"Victor Gusev","url":"https://github.com/viktor-gusev","avatarUrl":"https://avatars.githubusercontent.com/u/6107950?s=80&v=4","followers":6,"publicRepos":16,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
-  {"rank":930,"id":"MDQ6VXNlcjQ4MTQ1Mw==","login":"x-f","name":"x-f","url":"https://github.com/x-f","avatarUrl":"https://avatars.githubusercontent.com/u/481453?s=80&v=4","followers":6,"publicRepos":16,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
+  {"rank":929,"id":"MDQ6VXNlcjYxMDc5NTA=","login":"viktor-gusev","name":"Victor Gusev","url":"https://github.com/viktor-gusev","avatarUrl":"https://avatars.githubusercontent.com/u/6107950?s=80&v=4","followers":6,"publicRepos":16,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":930,"id":"MDQ6VXNlcjQ4MTQ1Mw==","login":"x-f","name":"x-f","url":"https://github.com/x-f","avatarUrl":"https://avatars.githubusercontent.com/u/481453?s=80&v=4","followers":6,"publicRepos":16,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":931,"id":"MDQ6VXNlcjc2MzgzNw==","login":"raitisg","name":"Raitis G","url":"https://github.com/raitisg","avatarUrl":"https://avatars.githubusercontent.com/u/763837?s=80&v=4","followers":6,"publicRepos":15,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":932,"id":"MDQ6VXNlcjE1MzY2NTE0","login":"chuvikovd","name":"Dmitrijs Čuvikovs","url":"https://github.com/chuvikovd","avatarUrl":"https://avatars.githubusercontent.com/u/15366514?s=80&v=4","followers":6,"publicRepos":14,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":933,"id":"MDQ6VXNlcjI0MTE3NjQ=","login":"j1and1","name":"Emils","url":"https://github.com/j1and1","avatarUrl":"https://avatars.githubusercontent.com/u/2411764?s=80&v=4","followers":6,"publicRepos":14,"location":"Riga, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE3MDU3MzQ=","login":"xsysfan","name":"Akmal KADIROV","url":"https://github.com/xsysfan","avatarUrl":"https://avatars.githubusercontent.com/u/1705734?s=80&v=4","followers":5,"publicRepos":75,"location":"Latvia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"U_kgDOBhyNSQ","login":"vdeksne","name":"Viktorija Deksne","url":"https://github.com/vdeksne","avatarUrl":"https://avatars.githubusercontent.com/u/102534473?s=80&v=4","followers":5,"publicRepos":64,"location":"Riga, Latvia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-16"}
 ],
-"contentHash": "d5ced7e56fe2c53c",
-"updatedAt": "2026-12-23T15:37:31.735Z",
+"contentHash": "1767248209dc5eb4",
+"updatedAt": "2026-12-23T16:17:21.050Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T15:37:31.735Z"
+"generatedAt": "2026-12-23T16:17:21.050Z"
 }

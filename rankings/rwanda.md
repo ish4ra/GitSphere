@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 924</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -472,45 +472,45 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/rogerndutiye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogerndutiye/redux-toolkit-contact-card"><b>rogerndutiye/redux-toolkit-contact-card</b></a><br><sub>A sample React TypeScript Redux Toolkit CRUD app https://happy-albattani-e6d08a.netlify.app</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">13</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/WoComtoQC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WoComtoQC/wocomtoqc.github.io"><b>WoComtoQC/wocomtoqc.github.io</b></a><br><sub>Code for the website of the Workshop on &#39;Workshop on Computational Topology &amp; Quantum Computing&#39; (WoComToQC).</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">2</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Edouard144.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Edouard144/12X-Chat"><b>Edouard144/12X-Chat</b></a><br><sub>this is a chatting app for a group of 12 people max, secure, fast and flexible!</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/divinecharlotte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/divinecharlotte/divnecharlotte.github.io"><b>divinecharlotte/divnecharlotte.github.io</b></a><br><sub>This is project to make a website that displays information about the event such as event description, time &amp; dates the…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/iAmNsengi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iAmNsengi/regexcraft"><b>iAmNsengi/regexcraft</b></a><br><sub>npm package as a utility class for building regular expressions.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/elpacificmb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elpacificmb/alx-low_level_programming"><b>elpacificmb/alx-low&#95;level&#95;programming</b></a><br><sub>0x00. C - Hello, World</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">38</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/rogerndutiye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rogerndutiye/redux-toolkit-contact-card"><b>rogerndutiye/redux-toolkit-contact-card</b></a><br><sub>A sample React TypeScript Redux Toolkit CRUD app https://happy-albattani-e6d08a.netlify.app</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">13</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -743,9 +743,9 @@
 | No language detected | 2 | ▌ | 217 | #11 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
 | Go | 2 | ▌ | 99 | #25 <a href="https://github.com/pacifiquem/awesome-go">pacifiquem/awesome-go</a> |
 | C++ | 2 | ▌ | 85 | #28 <a href="https://github.com/pacifiquem/awesome-algorithms">pacifiquem/awesome-algorithms</a> |
-| C | 2 | ▌ | 44 | #69 <a href="https://github.com/elpacificmb/alx-low_level_programming">elpacificmb/alx-low&#95;level&#95;programming</a> |
+| C | 2 | ▌ | 44 | #70 <a href="https://github.com/elpacificmb/alx-low_level_programming">elpacificmb/alx-low&#95;level&#95;programming</a> |
 | Jupyter Notebook | 1 | ▎ | 23 | #64 <a href="https://github.com/heyaudace/ml-bias-fairness">heyaudace/ml-bias-fairness</a> |
-| SCSS | 1 | ▎ | 23 | #65 <a href="https://github.com/WoComtoQC/wocomtoqc.github.io">WoComtoQC/wocomtoqc.github.io</a> |
+| SCSS | 1 | ▎ | 23 | #66 <a href="https://github.com/WoComtoQC/wocomtoqc.github.io">WoComtoQC/wocomtoqc.github.io</a> |
 | CSS | 1 | ▎ | 22 | #79 <a href="https://github.com/divinecharlotte/portifolio-setup">divinecharlotte/portifolio-setup</a> |
 | Java | 1 | ▎ | 20 | #86 <a href="https://github.com/jazzybruno/Spring-Boot-Template">jazzybruno/Spring-Boot-Template</a> |
 | Swift | 1 | ▎ | 20 | #89 <a href="https://github.com/heloise-dot/waterapi">heloise-dot/waterapi</a> |

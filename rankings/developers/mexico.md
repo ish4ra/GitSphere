@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 880</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 883</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -743,7 +743,7 @@
 | 109 | [Gareth Paul Jones (GPJ)](https://github.com/garethpaul) <sub>&#64;garethpaul</sub> | **285** | 248 | <sub>Marin, California</sub> |
 | 110 | [Joel Humberto Gómez Paredes](https://github.com/dezkareid) <sub>&#64;dezkareid</sub> | **282** | 174 | <sub>México</sub> |
 | 111 | [Héctor Iván Patricio Moreno](https://github.com/hectorip) <sub>&#64;hectorip</sub> | **281** | 391 | <sub>Mexico City</sub> |
-| 112 | [Ed Roberto Brizuela](https://github.com/eggr7) <sub>&#64;eggr7</sub> | **281** | 44 | <sub>México</sub> |
+| 112 | [Ed Roberto Brizuela](https://github.com/eggr7) <sub>&#64;eggr7</sub> | **279** | 44 | <sub>México</sub> |
 | 113 | [Mario Alberto Chávez](https://github.com/mariochavez) <sub>&#64;mariochavez</sub> | **276** | 194 | <sub>Colima, Mexico</sub> |
 | 114 | [David Padilla](https://github.com/dabit) <sub>&#64;dabit</sub> | **273** | 121 | <sub>Colima, Mexico</sub> |
 | 115 | [Ricardo Mirón](https://github.com/ricardomiron) <sub>&#64;ricardomiron</sub> | **271** | 96 | <sub>Mexico</sub> |
@@ -1106,10 +1106,10 @@
 | 464 | [Luis Medina](https://github.com/luism3861) <sub>&#64;luism3861</sub> | **95** | 2 | <sub>Guadalajara, Mexico</sub> |
 | 465 | [Abraham Arce](https://github.com/xe1gyq) <sub>&#64;xe1gyq</sub> | **94** | 216 | <sub>Mexico</sub> |
 | 466 | [Juan Luis Rojas León](https://github.com/rojasleon) <sub>&#64;rojasleon</sub> | **94** | 129 | <sub>Mexico</sub> |
-| 467 | [Diego Abdo](https://github.com/Diegoav87) <sub>&#64;Diegoav87</sub> | **93** | 54 | <sub>Mexico</sub> |
-| 468 | [Aaron De la Rosa](https://github.com/XtremeQuantLeap) <sub>&#64;XtremeQuantLeap</sub> | **93** | 45 | <sub>Mexico City. Mexico</sub> |
-| 469 | [Isaac Ruiz Guerra](https://github.com/rugi) <sub>&#64;rugi</sub> | **93** | 42 | <sub>Mexico City</sub> |
-| 470 | [Max E.](https://github.com/navaismo) <sub>&#64;navaismo</sub> | **93** | 18 | <sub>Mexico</sub> |
+| 467 | [Max E.](https://github.com/navaismo) <sub>&#64;navaismo</sub> | **94** | 18 | <sub>Mexico</sub> |
+| 468 | [Diego Abdo](https://github.com/Diegoav87) <sub>&#64;Diegoav87</sub> | **93** | 54 | <sub>Mexico</sub> |
+| 469 | [Aaron De la Rosa](https://github.com/XtremeQuantLeap) <sub>&#64;XtremeQuantLeap</sub> | **93** | 45 | <sub>Mexico City. Mexico</sub> |
+| 470 | [Isaac Ruiz Guerra](https://github.com/rugi) <sub>&#64;rugi</sub> | **93** | 42 | <sub>Mexico City</sub> |
 | 471 | [Guillermo Barrios del Valle](https://github.com/AltamarMx) <sub>&#64;AltamarMx</sub> | **92** | 203 | <sub>Temixco, Morelos, Mexico</sub> |
 | 472 | [sebastian tellez](https://github.com/gorrotowi) <sub>&#64;gorrotowi</sub> | **92** | 81 | <sub>Mexico City</sub> |
 | 473 | [Francisco Soto](https://github.com/ebobby) <sub>&#64;ebobby</sub> | **92** | 33 | <sub>Mexico</sub> |

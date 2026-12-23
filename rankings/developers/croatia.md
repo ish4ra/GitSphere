@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 852</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -812,11 +812,11 @@
 | 178 | [Nenad Ticaric](https://github.com/nticaric) <sub>&#64;nticaric</sub> | **55** | 45 | <sub>Zagreb, Croatia</sub> |
 | 179 | [Nikola Plejic](https://github.com/nikolaplejic) <sub>&#64;nikolaplejic</sub> | **55** | 31 | <sub>Zagreb, Croatia</sub> |
 | 180 | [Frano Sincic](https://github.com/mandryllo) <sub>&#64;mandryllo</sub> | **55** | 11 | <sub>Split, Croatia</sub> |
-| 181 | [Vlado Cingel](https://github.com/vlado) <sub>&#64;vlado</sub> | **54** | 62 | <sub>Croatia</sub> |
-| 182 | [Bruno Jurković](https://github.com/BrunoJurkovic) <sub>&#64;BrunoJurkovic</sub> | **54** | 27 | <sub>Karlovac, Croatia</sub> |
-| 183 | [Josip Ćavar](https://github.com/jcavar) <sub>&#64;jcavar</sub> | **53** | 79 | <sub>Dubrovnik, Croatia</sub> |
-| 184 | [Davor Grubelić](https://github.com/dgrubelic) <sub>&#64;dgrubelic</sub> | **53** | 36 | <sub>Osijek, Croatia</sub> |
-| 185 | [Dmitry Tsarkov](https://github.com/czarkoff) <sub>&#64;czarkoff</sub> | **53** | 11 | <sub>Zagreb, Croatia</sub> |
+| 181 | [Bruno Jurković](https://github.com/BrunoJurkovic) <sub>&#64;BrunoJurkovic</sub> | **54** | 27 | <sub>Karlovac, Croatia</sub> |
+| 182 | [Josip Ćavar](https://github.com/jcavar) <sub>&#64;jcavar</sub> | **53** | 79 | <sub>Dubrovnik, Croatia</sub> |
+| 183 | [Davor Grubelić](https://github.com/dgrubelic) <sub>&#64;dgrubelic</sub> | **53** | 36 | <sub>Osijek, Croatia</sub> |
+| 184 | [Dmitry Tsarkov](https://github.com/czarkoff) <sub>&#64;czarkoff</sub> | **53** | 11 | <sub>Zagreb, Croatia</sub> |
+| 185 | [Vlado Cingel](https://github.com/vlado) <sub>&#64;vlado</sub> | **52** | 62 | <sub>Croatia</sub> |
 | 186 | [Karlo Mikus](https://github.com/karlomikus) <sub>&#64;karlomikus</sub> | **52** | 51 | <sub>Zagreb, Croatia</sub> |
 | 187 | [Marin Oršić](https://github.com/orsic) <sub>&#64;orsic</sub> | **52** | 13 | <sub>Zagreb</sub> |
 | 188 | [Matej Baćo](https://github.com/matejb) <sub>&#64;matejb</sub> | **51** | 21 | <sub>Croatia</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 942</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 946</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/princedev-toptal"><img src="https://avatars.githubusercontent.com/u/179485206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/princedev-toptal"><b>PrinceDev</b></a><br><sub>&#64;princedev-toptal</sub></td>
-<td align="right"><b>297</b></td>
+<td align="right"><b>298</b></td>
 <td align="right">17</td>
 <td><sub>Angeles, Central Luzon, Philippines</sub></td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><a href="https://github.com/markneilcordero"><img src="https://avatars.githubusercontent.com/u/61368246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markneilcordero"><b>Mark Neil</b></a><br><sub>&#64;markneilcordero</sub></td>
-<td align="right"><b>282</b></td>
+<td align="right"><b>280</b></td>
 <td align="right">40</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -682,17 +682,17 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/johnasblasco"><img src="https://avatars.githubusercontent.com/u/147505768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnasblasco"><b>Johnas Blasco</b></a><br><sub>&#64;johnasblasco</sub></td>
+<td><a href="https://github.com/PinoyFreeCoder"><img src="https://avatars.githubusercontent.com/u/56300842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PinoyFreeCoder"><b>PinoyFreeCoder</b></a><br><sub>&#64;PinoyFreeCoder</sub></td>
 <td align="right"><b>269</b></td>
-<td align="right">67</td>
-<td><sub>Bulacan, Philippines</sub></td>
+<td align="right">57</td>
+<td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/PinoyFreeCoder"><img src="https://avatars.githubusercontent.com/u/56300842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PinoyFreeCoder"><b>PinoyFreeCoder</b></a><br><sub>&#64;PinoyFreeCoder</sub></td>
-<td align="right"><b>269</b></td>
-<td align="right">58</td>
-<td><sub>Philippines</sub></td>
+<td><a href="https://github.com/johnasblasco"><img src="https://avatars.githubusercontent.com/u/147505768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnasblasco"><b>Johnas Blasco</b></a><br><sub>&#64;johnasblasco</sub></td>
+<td align="right"><b>267</b></td>
+<td align="right">67</td>
+<td><sub>Bulacan, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
@@ -1052,13 +1052,13 @@
 | 410 | [Ferdz](https://github.com/bryanferd23) <sub>&#64;bryanferd23</sub> | **82** | 23 | <sub>Philippines</sub> |
 | 411 | [Jesper B. Martinez](https://github.com/jespermartinez) <sub>&#64;jespermartinez</sub> | **82** | 5 | <sub>Philippines - Davao City</sub> |
 | 412 | [Bos Eriko Reyes](https://github.com/BosEriko) <sub>&#64;BosEriko</sub> | **81** | 205 | <sub>Philippines</sub> |
-| 413 | [Evan](https://github.com/eevan7a9) <sub>&#64;eevan7a9</sub> | **81** | 41 | <sub>Philippines</sub> |
-| 414 | [Lei](https://github.com/leixdd) <sub>&#64;leixdd</sub> | **81** | 41 | <sub>Philippines</sub> |
-| 415 | [Niko](https://github.com/kaizenics) <sub>&#64;kaizenics</sub> | **81** | 31 | <sub>Davao City, Philippines</sub> |
-| 416 | [philly](https://github.com/phillytan) <sub>&#64;phillytan</sub> | **81** | 4 | <sub>Vancouver, Canada &amp; Manila, Phi…</sub> |
-| 417 | [Aldrin Navarro](https://github.com/aldnav) <sub>&#64;aldnav</sub> | **80** | 135 | <sub>Cebu, Philippines</sub> |
-| 418 | [John Aerial J. Azcune](https://github.com/STICKnoLOGIC) <sub>&#64;STICKnoLOGIC</sub> | **80** | 78 | <sub>philippines/</sub> |
-| 419 | [Gram Liu](https://github.com/gramliu) <sub>&#64;gramliu</sub> | **80** | 57 | <sub>San Francisco, USA; Cebu, Phili…</sub> |
+| 413 | [Lei](https://github.com/leixdd) <sub>&#64;leixdd</sub> | **81** | 41 | <sub>Philippines</sub> |
+| 414 | [Niko](https://github.com/kaizenics) <sub>&#64;kaizenics</sub> | **81** | 31 | <sub>Davao City, Philippines</sub> |
+| 415 | [philly](https://github.com/phillytan) <sub>&#64;phillytan</sub> | **81** | 4 | <sub>Vancouver, Canada &amp; Manila, Phi…</sub> |
+| 416 | [Aldrin Navarro](https://github.com/aldnav) <sub>&#64;aldnav</sub> | **80** | 135 | <sub>Cebu, Philippines</sub> |
+| 417 | [John Aerial J. Azcune](https://github.com/STICKnoLOGIC) <sub>&#64;STICKnoLOGIC</sub> | **80** | 78 | <sub>philippines/</sub> |
+| 418 | [Gram Liu](https://github.com/gramliu) <sub>&#64;gramliu</sub> | **80** | 57 | <sub>San Francisco, USA; Cebu, Phili…</sub> |
+| 419 | [Evan](https://github.com/eevan7a9) <sub>&#64;eevan7a9</sub> | **80** | 41 | <sub>Philippines</sub> |
 | 420 | [ranelpadon](https://github.com/ranelpadon) <sub>&#64;ranelpadon</sub> | **80** | 33 | <sub>Philippines</sub> |
 | 421 | [e-Gizmo Mechatronix Central](https://github.com/e-Gizmo) <sub>&#64;e-Gizmo</sub> | **79** | 154 | <sub>2/F VSC Building, 2313 Corner C…</sub> |
 | 422 | [Nathaniel Ramos](https://github.com/nathaniel-ramos-dev) <sub>&#64;nathaniel-ramos-dev</sub> | **79** | 95 | <sub>Baggao, Cagayan, Philippines</sub> |
@@ -1677,7 +1677,7 @@
 | Makati | 6 | ▌ | #82 <a href="https://github.com/zakame">&#64;zakame</a> |
 | Baguio City | 6 | ▌ | #102 <a href="https://github.com/TonYacapin">&#64;TonYacapin</a> |
 | Laguna | 6 | ▌ | #391 <a href="https://github.com/Erol">&#64;Erol</a> |
-| Bulacan | 5 | ▍ | #95 <a href="https://github.com/johnasblasco">&#64;johnasblasco</a> |
+| Bulacan | 5 | ▍ | #96 <a href="https://github.com/johnasblasco">&#64;johnasblasco</a> |
 | Lucena City | 4 | ▎ | #29 <a href="https://github.com/JohnAxel04">&#64;JohnAxel04</a> |
 | Bohol | 3 | ▎ | #51 <a href="https://github.com/maxangelo987">&#64;maxangelo987</a> |
 | Cagayan de Oro City | 3 | ▎ | #121 <a href="https://github.com/GinoongFlores">&#64;GinoongFlores</a> |

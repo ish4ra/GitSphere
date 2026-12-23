@@ -5,7 +5,7 @@
 "country": {"code":"BA","name":"Bosnia & Herzegovina","slug":"bosnia-herzegovina"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":1889,"measuredAccounts":1185,"measurementBacklog":704,"window":{"from":"2025-12-21T19:00:00Z","to":"2026-12-21T19:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":123,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":1889,"measuredAccounts":1189,"measurementBacklog":700,"window":{"from":"2025-12-21T19:00:00Z","to":"2026-12-21T19:00:00Z"},"exhaustive":false,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":19,"terms":123,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI1NjcxMTQy","login":"MaidCorbic","name":"Maid Čorbić","url":"https://github.com/MaidCorbic","avatarUrl":"https://avatars.githubusercontent.com/u/25671142?s=80&v=4","followers":1,"publicRepos":8,"location":"Tuzla, Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21","contributions":{"public":8427,"commits":7021,"pullRequests":1382,"reviews":3,"issues":13,"repositories":8,"windowFrom":"2025-12-21T19:00:00Z","windowTo":"2026-12-21T19:00:00Z","measuredOn":"2026-12-21"}},
   {"rank":2,"id":"U_kgDOCXH-7g","login":"JokerHin","name":"Cho Kar Hin","url":"https://github.com/JokerHin","avatarUrl":"https://avatars.githubusercontent.com/u/158465774?s=80&v=4","followers":15,"publicRepos":56,"location":"Bosnia and Herzegovina","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18","contributions":{"public":4643,"commits":4631,"pullRequests":4,"reviews":0,"issues":0,"repositories":8,"windowFrom":"2025-12-11T09:00:00Z","windowTo":"2026-12-11T09:00:00Z","measuredOn":"2026-12-11"}},
@@ -677,8 +677,8 @@
   {"rank":668,"id":"MDQ6VXNlcjY0NzI5ODg4","login":"Sejo22","name":"Sead Šijerkić","url":"https://github.com/Sejo22","avatarUrl":"https://avatars.githubusercontent.com/u/64729888?s=80&v=4","followers":0,"publicRepos":5,"location":"Bosnia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-23T11:00:00Z","windowTo":"2026-12-23T11:00:00Z","measuredOn":"2026-12-23"}},
   {"rank":669,"id":"MDQ6VXNlcjYyNjQyNTU=","login":"vu4rac0d3","name":"Nedim Curt","url":"https://github.com/vu4rac0d3","avatarUrl":"https://avatars.githubusercontent.com/u/6264255?s=80&v=4","followers":0,"publicRepos":17,"location":"Bosnia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-21T06:00:00Z","windowTo":"2026-12-21T06:00:00Z","measuredOn":"2026-12-21"}}
 ],
-"contentHash": "fa5e34eb4faae905",
-"updatedAt": "2026-12-23T15:37:31.735Z",
+"contentHash": "0b37deb4760172d3",
+"updatedAt": "2026-12-23T16:17:21.050Z",
 "verifiedOn": "2026-12-10",
-"generatedAt": "2026-12-23T15:37:31.735Z"
+"generatedAt": "2026-12-23T16:17:21.050Z"
 }

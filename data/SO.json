@@ -5,7 +5,7 @@
 "country": {"code":"SO","name":"Somalia","slug":"somalia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":115,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":62,"terms":99,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":7,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":115,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":65,"terms":99,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxOTI5MzA3Njk=","name":"pish","nameWithOwner":"Cabdulahi/pish","url":"https://github.com/Cabdulahi/pish","description":null,"stars":263,"forks":76,"primaryLanguage":"Python","license":null,"createdAt":"2019-06-20T14:04:07Z","pushedAt":"2023-11-17T03:21:58Z","archived":false,"owner":{"login":"Cabdulahi","name":"Cabdulahi Sharif","type":"User","url":"https://github.com/Cabdulahi","location":"Mogadishu","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-19"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMzM4ODE1Nw==","name":"mage2_vagrant","nameWithOwner":"rgranadino/mage2_vagrant","url":"https://github.com/rgranadino/mage2_vagrant","description":"Simple Magento 2 Vagrant Box","stars":249,"forks":68,"primaryLanguage":"PHP","license":null,"createdAt":"2013-10-07T15:53:39Z","pushedAt":"2017-05-31T23:16:12Z","archived":false,"owner":{"login":"rgranadino","name":"beeplogic","type":"User","url":"https://github.com/rgranadino","location":"So. Cal","attribution":{"confidence":"medium","evidence":"consistent-places"}},"verifiedOn":"2026-12-23"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxODM0MzgzNTc=","name":"callme","nameWithOwner":"Cabdulahi/callme","url":"https://github.com/Cabdulahi/callme","description":null,"stars":7,"forks":7,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2019-04-25T13:18:41Z","pushedAt":"2020-10-08T12:33:52Z","archived":false,"owner":{"login":"Cabdulahi","name":"Cabdulahi Sharif","type":"User","url":"https://github.com/Cabdulahi","location":"Mogadishu","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-21"},
   {"rank":100,"id":"R_kgDOJTAd6A","name":"ahmed-moha","nameWithOwner":"ahmed-moha/ahmed-moha","url":"https://github.com/ahmed-moha/ahmed-moha","description":null,"stars":7,"forks":3,"primaryLanguage":null,"license":null,"createdAt":"2023-04-05T10:52:12Z","pushedAt":"2023-05-02T16:19:47Z","archived":false,"owner":{"login":"ahmed-moha","name":"Ahmed Mohamed Abdulkadir","type":"User","url":"https://github.com/ahmed-moha","location":"Mogadishu, Somalia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "1b42424afa22126e",
-"updatedAt": "2026-12-23T15:37:31.735Z",
+"contentHash": "091d3ddf66e17305",
+"updatedAt": "2026-12-23T16:17:21.050Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-23T15:37:31.735Z"
+"generatedAt": "2026-12-23T16:17:21.050Z"
 }

@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/ravensev"><img src="https://avatars.githubusercontent.com/u/271373026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravensev"><b>♡﹑＋﹐ravensev ﹑🍨</b></a><br><sub>&#64;ravensev</sub></td>
+<td align="right"><b>267</b></td>
+<td align="right">2</td>
+<td><sub>always in safe serv #1, normally at island, for…</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/avibryant"><img src="https://avatars.githubusercontent.com/u/9892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avibryant"><b>Avi Bryant</b></a><br><sub>&#64;avibryant</sub></td>
 <td align="right"><b>266</b></td>
 <td align="right">46</td>
 <td><sub>Galiano Island, BC</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/ravensev"><img src="https://avatars.githubusercontent.com/u/271373026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravensev"><b>♡﹑＋﹐ravensev ﹑🍨</b></a><br><sub>&#64;ravensev</sub></td>
-<td align="right"><b>266</b></td>
-<td align="right">2</td>
-<td><sub>always in safe serv #1, normally at island, for…</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
