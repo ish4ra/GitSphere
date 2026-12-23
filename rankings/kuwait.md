@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 565</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 567</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,13 +61,13 @@
 <td align="right">6</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/Lime-RAT"><b>NYAN-x-CAT/Lime-RAT</b></a> <sub>archived</sub><br><sub>LimeRAT &#124; Simple, yet powerful remote administration tool for Windows (RAT)</sub></td>
 <td align="right"><b>1,132</b></td>
-<td align="right">409</td>
+<td align="right">408</td>
 <td>Visual Basic</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/arabcoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arabcoders/ytptube"><b>arabcoders/ytptube</b></a><br><sub>Media downloader, automation, and library manager for yt-dlp.</sub></td>
-<td align="right"><b>1,097</b></td>
+<td align="right"><b>1,100</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>

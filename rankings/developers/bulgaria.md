@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 897</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 904</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -793,11 +793,11 @@
 | 159 | [Stoycho Kyosev](https://github.com/stoychoX) <sub>&#64;stoychoX</sub> | **125** | 21 | <sub>Sofia, Bulgaria</sub> |
 | 160 | [Nikola Dimitroff](https://github.com/nikoladimitroff) <sub>&#64;nikoladimitroff</sub> | **124** | 40 | <sub>Sofia, Bulgaria</sub> |
 | 161 | [Rostislav Hristov](https://github.com/asual) <sub>&#64;asual</sub> | **124** | 11 | <sub>Sofia, Bulgaria</sub> |
-| 162 | [Bojidar Marinov](https://github.com/bojidar-bg) <sub>&#64;bojidar-bg</sub> | **123** | 56 | <sub>Bulgaria</sub> |
-| 163 | [Ilian Iliev](https://github.com/IlianIliev) <sub>&#64;IlianIliev</sub> | **123** | 54 | <sub>Sofia, Bulgaria</sub> |
-| 164 | [Nikolay Iliev](https://github.com/NickIliev) <sub>&#64;NickIliev</sub> | **123** | 51 | <sub>Sofia, Bulgaria</sub> |
-| 165 | [Josh Harvey](https://github.com/joshmh) <sub>&#64;joshmh</sub> | **123** | 39 | <sub>Sofia, Bulgaria</sub> |
-| 166 | [VITALII HORNOSTAIEV](https://github.com/gvsx741) <sub>&#64;gvsx741</sub> | **123** | 9 | <sub>Varna, Bulgaria</sub> |
+| 162 | [Ilian Iliev](https://github.com/IlianIliev) <sub>&#64;IlianIliev</sub> | **123** | 54 | <sub>Sofia, Bulgaria</sub> |
+| 163 | [Nikolay Iliev](https://github.com/NickIliev) <sub>&#64;NickIliev</sub> | **123** | 51 | <sub>Sofia, Bulgaria</sub> |
+| 164 | [VITALII HORNOSTAIEV](https://github.com/gvsx741) <sub>&#64;gvsx741</sub> | **123** | 9 | <sub>Varna, Bulgaria</sub> |
+| 165 | [Bojidar Marinov](https://github.com/bojidar-bg) <sub>&#64;bojidar-bg</sub> | **122** | 56 | <sub>Bulgaria</sub> |
+| 166 | [Josh Harvey](https://github.com/joshmh) <sub>&#64;joshmh</sub> | **122** | 39 | <sub>Sofia, Bulgaria</sub> |
 | 167 | [Yulia Tenincheva](https://github.com/Y-LyN-10) <sub>&#64;Y-LyN-10</sub> | **122** | 33 | <sub>Kyustendil, Bulgaria</sub> |
 | 168 | [Lilyana Klecharova](https://github.com/lyklecharova) <sub>&#64;lyklecharova</sub> | **121** | 54 | <sub>Plovdiv,Bulgaria</sub> |
 | 169 | [Jordan Stanchev](https://github.com/JordanStanchev) <sub>&#64;JordanStanchev</sub> | **121** | 24 | <sub>Sofia, Bulgaria</sub> |

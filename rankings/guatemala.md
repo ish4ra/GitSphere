@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 766</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/JPaulMora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JPaulMora/Pyrit"><b>JPaulMora/Pyrit</b></a><br><sub>The famous WPA precomputed cracker, Migrated from Google.</sub></td>
 <td align="right"><b>1,138</b></td>
-<td align="right">269</td>
+<td align="right">268</td>
 <td>Python</td>
 </tr>
 <tr>

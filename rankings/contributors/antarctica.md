@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 510</sub> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 510</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>510</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;73k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>510</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;77k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>23 Dec 2025</b> to <b>23 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ethicnology"><img src="https://avatars.githubusercontent.com/u/25751709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethicnology"><b>Azad</b></a><br><sub>&#64;ethicnology · 105 followers</sub></td>
-<td align="right"><b>8,761</b></td>
-<td align="right">8,037</td>
-<td align="right">526</td>
-<td align="right">126</td>
-<td align="right">39</td>
+<td align="right"><b>10,593</b></td>
+<td align="right">9,885</td>
+<td align="right">516</td>
+<td align="right">122</td>
+<td align="right">37</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -45,14 +45,23 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Sup2point0"><img src="https://avatars.githubusercontent.com/u/102817779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a><br><sub>&#64;Sup2point0 · 29 followers</sub></td>
-<td align="right"><b>4,817</b></td>
-<td align="right">4,796</td>
+<td align="right"><b>4,841</b></td>
+<td align="right">4,820</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">4</td>
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/FreezingSnail"><img src="https://avatars.githubusercontent.com/u/36997863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreezingSnail"><b>Freezing Snail</b></a><br><sub>&#64;FreezingSnail · 21 followers</sub></td>
+<td align="right"><b>4,123</b></td>
+<td align="right">4,088</td>
+<td align="right">4</td>
+<td align="right">1</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/morgaesis"><img src="https://avatars.githubusercontent.com/u/91963632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morgaesis"><b>Mörgæsis</b></a><br><sub>&#64;morgaesis · 8 followers</sub></td>
 <td align="right"><b>3,624</b></td>
 <td align="right">2,462</td>
@@ -61,16 +70,16 @@
 <td align="right">8</td>
 </tr>
 <tr>
-<td align="right">5</td>
+<td align="right">6</td>
 <td><a href="https://github.com/MntRushmore"><img src="https://avatars.githubusercontent.com/u/83889502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MntRushmore"><b>Rushil</b></a><br><sub>&#64;MntRushmore · 26 followers</sub></td>
-<td align="right"><b>2,951</b></td>
-<td align="right">2,438</td>
-<td align="right">230</td>
-<td align="right">177</td>
-<td align="right">63</td>
+<td align="right"><b>2,953</b></td>
+<td align="right">2,441</td>
+<td align="right">232</td>
+<td align="right">172</td>
+<td align="right">64</td>
 </tr>
 <tr>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><a href="https://github.com/shangyian"><img src="https://avatars.githubusercontent.com/u/9524628?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shangyian"><b>Yian</b></a><br><sub>&#64;shangyian · 8 followers</sub></td>
 <td align="right"><b>2,358</b></td>
 <td align="right">1,227</td>
@@ -79,31 +88,22 @@
 <td align="right">73</td>
 </tr>
 <tr>
-<td align="right">7</td>
-<td><a href="https://github.com/FreezingSnail"><img src="https://avatars.githubusercontent.com/u/36997863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreezingSnail"><b>Freezing Snail</b></a><br><sub>&#64;FreezingSnail · 21 followers</sub></td>
-<td align="right"><b>2,281</b></td>
-<td align="right">2,249</td>
-<td align="right">4</td>
-<td align="right">1</td>
-<td align="right">2</td>
-</tr>
-<tr>
 <td align="right">8</td>
 <td><a href="https://github.com/enriquephl"><img src="https://avatars.githubusercontent.com/u/70942788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enriquephl"><b>enriquephl</b></a><br><sub>&#64;enriquephl · 32 followers</sub></td>
-<td align="right"><b>2,037</b></td>
-<td align="right">1,244</td>
-<td align="right">669</td>
+<td align="right"><b>2,157</b></td>
+<td align="right">1,295</td>
+<td align="right">727</td>
 <td align="right">0</td>
-<td align="right">99</td>
+<td align="right">108</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/krwg"><img src="https://avatars.githubusercontent.com/u/176070311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krwg"><b>アイダ ミール</b></a><br><sub>&#64;krwg · 10 followers</sub></td>
-<td align="right"><b>1,850</b></td>
-<td align="right">1,205</td>
+<td align="right"><b>1,929</b></td>
+<td align="right">1,280</td>
 <td align="right">112</td>
 <td align="right">20</td>
-<td align="right">471</td>
+<td align="right">473</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -116,12 +116,12 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee · 18 followers</sub></td>
-<td align="right"><b>1,125</b></td>
-<td align="right">717</td>
-<td align="right">172</td>
+<td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee · 19 followers</sub></td>
+<td align="right"><b>1,120</b></td>
+<td align="right">718</td>
+<td align="right">168</td>
 <td align="right">0</td>
-<td align="right">177</td>
+<td align="right">175</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -1370,13 +1370,13 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mörgæsis](https://github.com/morgaesis) <sub>&#64;morgaesis</sub> | **1,135** | #4 |
-| 🥈 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **965** | #6 |
-| 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **669** | #8 |
-| 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **526** | #1 |
+| 🥇 | [Mörgæsis](https://github.com/morgaesis) <sub>&#64;morgaesis</sub> | **1,135** | #5 |
+| 🥈 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **965** | #7 |
+| 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **727** | #8 |
+| 4 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **516** | #1 |
 | 5 | [John Christian Domingo](https://github.com/JohnChristianD) <sub>&#64;JohnChristianD</sub> | **381** | #2 |
-| 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **230** | #5 |
-| 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **172** | #11 |
+| 6 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **232** | #6 |
+| 7 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **168** | #11 |
 | 8 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **132** | #18 |
 | 9 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **128** | #23 |
 | 10 | [Ethan Campomanes](https://github.com/Ennius5) <sub>&#64;Ennius5</sub> | **114** | #17 |
@@ -1388,9 +1388,9 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **177** | #5 |
-| 🥈 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **126** | #1 |
-| 🥉 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **91** | #6 |
+| 🥇 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **172** | #6 |
+| 🥈 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **122** | #1 |
+| 🥉 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **91** | #7 |
 | 4 | [DenzelPenzel](https://github.com/DenzelPenzel) <sub>&#64;DenzelPenzel</sub> | **82** | #23 |
 | 5 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **44** | #18 |
 | 6 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **20** | #9 |
@@ -1406,24 +1406,24 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **471** | #9 |
-| 🥈 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **177** | #11 |
-| 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **99** | #8 |
-| 4 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **73** | #6 |
-| 5 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **63** | #5 |
+| 🥇 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **473** | #9 |
+| 🥈 | [ky505](https://github.com/antedotee) <sub>&#64;antedotee</sub> | **175** | #11 |
+| 🥉 | [enriquephl](https://github.com/enriquephl) <sub>&#64;enriquephl</sub> | **108** | #8 |
+| 4 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **73** | #7 |
+| 5 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **64** | #6 |
 | 6 | [Joel Cato](https://github.com/joelcato) <sub>&#64;joelcato</sub> | **62** | #82 |
 | 7 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **49** | #59 |
 | 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **48** | #66 |
 | 9 | [Penguin](https://github.com/PenguinDOOM) <sub>&#64;PenguinDOOM</sub> | **47** | #24 |
-| 10 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **39** | #1 |
+| 10 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **37** | #1 |
 
 </details>
 
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,132 of 1,133 discovered developers (1 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 1,133 of 1,133 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

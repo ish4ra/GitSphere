@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 814</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/BojanJurca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BojanJurca/Esp32_oscilloscope"><b>BojanJurca/Esp32&#95;oscilloscope</b></a><br><sub>ESP32 oscilloscope - see the signals through Web browser the way ESP32 sees them</sub></td>
 <td align="right"><b>1,104</b></td>
-<td align="right">138</td>
+<td align="right">137</td>
 <td>C</td>
 </tr>
 <tr>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 232 stars; 150 attributed candidates are tracked.
 - 82 multi-repository owners are queued for expansion.
-- **Location discovery:** term 21 of 220 in round 1.
+- **Location discovery:** term 24 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

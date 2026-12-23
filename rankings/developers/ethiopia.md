@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 927</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 935</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -740,8 +740,8 @@
 | 106 | [Amanuael Kebede](https://github.com/Manuel-heav) <sub>&#64;Manuel-heav</sub> | **122** | 108 | <sub>Addis Ababa, Ethiopia</sub> |
 | 107 | [jemberu kassie](https://github.com/jenberu) <sub>&#64;jenberu</sub> | **122** | 32 | <sub>Bahir Dar, Ethiopia</sub> |
 | 108 | [Aysanew Yonas](https://github.com/aysi143) <sub>&#64;aysi143</sub> | **121** | 95 | <sub>Addis Ababa</sub> |
-| 109 | [Mikiyas Tibebu](https://github.com/miki-tebe) <sub>&#64;miki-tebe</sub> | **120** | 72 | <sub>Addis Abeba, Ethiopia</sub> |
-| 110 | [Abrham Wendmeneh](https://github.com/AbrhamWendmeneh) <sub>&#64;AbrhamWendmeneh</sub> | **120** | 54 | <sub>Addis Ababa, Ethiopia</sub> |
+| 109 | [Abrham Wendmeneh](https://github.com/AbrhamWendmeneh) <sub>&#64;AbrhamWendmeneh</sub> | **121** | 54 | <sub>Addis Ababa, Ethiopia</sub> |
+| 110 | [Mikiyas Tibebu](https://github.com/miki-tebe) <sub>&#64;miki-tebe</sub> | **120** | 72 | <sub>Addis Abeba, Ethiopia</sub> |
 | 111 | [Abdella Solomon](https://github.com/Abdesol) <sub>&#64;Abdesol</sub> | **117** | 53 | <sub>Addis Ababa, Ethiopia</sub> |
 | 112 | [Nabil Mohammed](https://github.com/nabiloo19) <sub>&#64;nabiloo19</sub> | **116** | 102 | <sub>Ethiopia, Addis Ababa</sub> |
 | 113 | [Tarikwa Tesfa](https://github.com/tariktesfa) <sub>&#64;tariktesfa</sub> | **116** | 59 | <sub>Addis Ababa, Ethiopia</sub> |

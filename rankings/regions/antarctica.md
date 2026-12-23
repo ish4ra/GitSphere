@@ -53,15 +53,15 @@
 
 | # | Developer | Contributions | Country |
 | --: | :-- | --: | :-- |
-| 🥇 | <img src="https://avatars.githubusercontent.com/u/25751709?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ethicnology"><b>Azad</b></a> <sub>&#64;ethicnology</sub> | <b>8,761</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 🥇 | <img src="https://avatars.githubusercontent.com/u/25751709?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ethicnology"><b>Azad</b></a> <sub>&#64;ethicnology</sub> | <b>10,593</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/26460879?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/JohnChristianD"><b>John Christian Domingo</b></a> <sub>&#64;JohnChristianD</sub> | <b>6,006</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
-| 🥉 | <img src="https://avatars.githubusercontent.com/u/102817779?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a> <sub>&#64;Sup2point0</sub> | <b>4,817</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
-| 4 | <img src="https://avatars.githubusercontent.com/u/91963632?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/morgaesis"><b>Mörgæsis</b></a> <sub>&#64;morgaesis</sub> | <b>3,624</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/83889502?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/MntRushmore"><b>Rushil</b></a> <sub>&#64;MntRushmore</sub> | <b>2,951</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
-| 6 | <img src="https://avatars.githubusercontent.com/u/9524628?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/shangyian"><b>Yian</b></a> <sub>&#64;shangyian</sub> | <b>2,358</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
-| 7 | <img src="https://avatars.githubusercontent.com/u/36997863?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/FreezingSnail"><b>Freezing Snail</b></a> <sub>&#64;FreezingSnail</sub> | <b>2,281</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
-| 8 | <img src="https://avatars.githubusercontent.com/u/70942788?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/enriquephl"><b>enriquephl</b></a> <sub>&#64;enriquephl</sub> | <b>2,037</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
-| 9 | <img src="https://avatars.githubusercontent.com/u/176070311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/krwg"><b>アイダ ミール</b></a> <sub>&#64;krwg</sub> | <b>1,850</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 🥉 | <img src="https://avatars.githubusercontent.com/u/102817779?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a> <sub>&#64;Sup2point0</sub> | <b>4,841</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 4 | <img src="https://avatars.githubusercontent.com/u/36997863?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/FreezingSnail"><b>Freezing Snail</b></a> <sub>&#64;FreezingSnail</sub> | <b>4,123</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/91963632?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/morgaesis"><b>Mörgæsis</b></a> <sub>&#64;morgaesis</sub> | <b>3,624</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 6 | <img src="https://avatars.githubusercontent.com/u/83889502?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/MntRushmore"><b>Rushil</b></a> <sub>&#64;MntRushmore</sub> | <b>2,953</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 7 | <img src="https://avatars.githubusercontent.com/u/9524628?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/shangyian"><b>Yian</b></a> <sub>&#64;shangyian</sub> | <b>2,358</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 8 | <img src="https://avatars.githubusercontent.com/u/70942788?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/enriquephl"><b>enriquephl</b></a> <sub>&#64;enriquephl</sub> | <b>2,157</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 9 | <img src="https://avatars.githubusercontent.com/u/176070311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/krwg"><b>アイダ ミール</b></a> <sub>&#64;krwg</sub> | <b>1,929</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 10 | <img src="https://avatars.githubusercontent.com/u/85729145?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/PicasoTheDeal"><b>Tetstack</b></a> <sub>&#64;PicasoTheDeal</sub> | <b>1,237</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 
 ## 📋 Compare countries
@@ -70,7 +70,7 @@ Every country of Antarctica side by side. Select a count to open that ranking; t
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇦🇶 <a href="../antarctica.md">Antarctica</a> | 🟢 <a href="../antarctica.md">100</a> | 94k | 🟢 <a href="../developers/antarctica.md">1,000</a> | 🟡 <a href="../contributors/antarctica.md">510</a> |
+| 🇦🇶 <a href="../antarctica.md">Antarctica</a> | 🟢 <a href="../antarctica.md">100</a> | 94k | 🟢 <a href="../developers/antarctica.md">1,000</a> | 🟢 <a href="../contributors/antarctica.md">510</a> |
 | 🇬🇸 <a href="../south-georgia-south-sandwich-islands.md">South Georgia &amp; South Sandwich Islands</a> | 🟢 <a href="../south-georgia-south-sandwich-islands.md">97</a> | 1.1k | 🟢 <a href="../developers/south-georgia-south-sandwich-islands.md">15</a> | 🟢 <a href="../contributors/south-georgia-south-sandwich-islands.md">3</a> |
 | 🇭🇲 <a href="../heard-mcdonald-islands.md">Heard &amp; McDonald Islands</a> | 🟢 <a href="../heard-mcdonald-islands.md">100</a> | 295 | 🟢 <a href="../developers/heard-mcdonald-islands.md">13</a> | 🟢 <a href="../contributors/heard-mcdonald-islands.md">8</a> |
 | 🇧🇻 <a href="../bouvet-island.md">Bouvet Island</a> | 🟢 <a href="../bouvet-island.md">73</a> | 159 | 🟢 <a href="../developers/bouvet-island.md">18</a> | 🟢 <a href="../contributors/bouvet-island.md">5</a> |

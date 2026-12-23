@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 882</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 890</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/MediaFusion"><b>mhdzumair/MediaFusion</b></a><br><sub>The ultimate open-source streaming platform</sub></td>
-<td align="right"><b>994</b></td>
+<td align="right"><b>993</b></td>
 <td align="right">147</td>
 <td>Rust</td>
 </tr>
@@ -151,14 +151,14 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/airsync-mac"><b>sameerasw/airsync-mac</b></a><br><sub>AirSync macOS - Bring the forbidden macOS continuity to Android</sub></td>
-<td align="right"><b>927</b></td>
-<td align="right">110</td>
+<td align="right"><b>928</b></td>
+<td align="right">112</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/folder-icons"><b>sameerasw/folder-icons</b></a><br><sub>Folder icons I made in Windows 11 style.</sub></td>
-<td align="right"><b>922</b></td>
+<td align="right"><b>923</b></td>
 <td align="right">48</td>
 <td>Python</td>
 </tr>
@@ -749,7 +749,7 @@
 | HTML | 2 | ▋ | 570 | #69 <a href="https://github.com/team-watchdog/colombo-skylines">team-watchdog/colombo-skylines</a> |
 | Jupyter Notebook | 2 | ▋ | 551 | #78 <a href="https://github.com/menukaonline/Mega-to-Google-Drive">menukaonline/Mega-to-Google-Drive</a> |
 | C++ | 1 | ▎ | 2.7k | #8 <a href="https://github.com/CutWire-Studios/Drift">CutWire-Studios/Drift</a> |
-| Rust | 1 | ▎ | 994 | #16 <a href="https://github.com/mhdzumair/MediaFusion">mhdzumair/MediaFusion</a> |
+| Rust | 1 | ▎ | 993 | #16 <a href="https://github.com/mhdzumair/MediaFusion">mhdzumair/MediaFusion</a> |
 | Objective-C++ | 1 | ▎ | 979 | #17 <a href="https://github.com/thusvill/LiveWallpaperMacOS">thusvill/LiveWallpaperMacOS</a> |
 | Verilog | 1 | ▎ | 378 | #61 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |
 | Astro | 1 | ▎ | 347 | #67 <a href="https://github.com/manulthanura/Positivus">manulthanura/Positivus</a> |

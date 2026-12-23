@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 867</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><img src="https://github.com/bitdefender.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bitdefender/bddisasm"><b>bitdefender/bddisasm</b></a><br><sub>bddisasm is a fast, lightweight, x86/x64 instruction decoder. The project also features a fast, basic, x86/x64 instruct…</sub></td>
 <td align="right"><b>1,099</b></td>
-<td align="right">126</td>
+<td align="right">127</td>
 <td>C</td>
 </tr>
 <tr>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/valinet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valinet/Win11DisableRoundedCorners"><b>valinet/Win11DisableRoundedCorners</b></a><br><sub>A simple utility that cold patches dwm (uDWM.dll) in order to disable window rounded corners in Windows 11</sub></td>
+<td align="right"><b>1,067</b></td>
+<td align="right">46</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/carcabot.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/carcabot/tiktok-signature"><b>carcabot/tiktok-signature</b></a><br><sub>Generate tiktok signature token using node</sub></td>
 <td align="right"><b>1,066</b></td>
 <td align="right">345</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/valinet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valinet/Win11DisableRoundedCorners"><b>valinet/Win11DisableRoundedCorners</b></a><br><sub>A simple utility that cold patches dwm (uDWM.dll) in order to disable window rounded corners in Windows 11</sub></td>
-<td align="right"><b>1,066</b></td>
-<td align="right">46</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/haiku"><b>DavidHDev/haiku</b></a><br><sub>A clean &amp; lightweight collection of React Hooks &amp; Utilities!</sub></td>
-<td align="right"><b>1,012</b></td>
+<td align="right"><b>1,011</b></td>
 <td align="right">114</td>
 <td>TypeScript</td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/icebreaker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icebreaker/floppybird"><b>icebreaker/floppybird</b></a><br><sub>Floppy Bird (OS)</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>936</b></td>
 <td align="right">62</td>
 <td>Assembly</td>
 </tr>
@@ -752,7 +752,7 @@
 | Markdown | 1 | ▎ | 3.2k | #26 <a href="https://github.com/Bogdanp/awesome-advent-of-code">Bogdanp/awesome-advent-of-code</a> |
 | Lua | 1 | ▎ | 2.1k | #36 <a href="https://github.com/3rd/image.nvim">3rd/image.nvim</a> |
 | CMake | 1 | ▎ | 1.9k | #39 <a href="https://github.com/filipdutescu/modern-cpp-template">filipdutescu/modern-cpp-template</a> |
-| Assembly | 1 | ▎ | 935 | #83 <a href="https://github.com/icebreaker/floppybird">icebreaker/floppybird</a> |
+| Assembly | 1 | ▎ | 936 | #83 <a href="https://github.com/icebreaker/floppybird">icebreaker/floppybird</a> |
 | Shell | 1 | ▎ | 789 | #98 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
 
 </details>

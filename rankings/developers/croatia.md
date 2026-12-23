@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 815</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sasa1977"><img src="https://avatars.githubusercontent.com/u/202498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sasa1977"><b>Saša Jurić</b></a><br><sub>&#64;sasa1977</sub></td>
-<td align="right"><b>1,862</b></td>
+<td align="right"><b>1,861</b></td>
 <td align="right">56</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
@@ -507,17 +507,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/mgrubisic"><img src="https://avatars.githubusercontent.com/u/10792254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgrubisic"><b>Marin Grubišić</b></a><br><sub>&#64;mgrubisic</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">410</td>
-<td><sub>Osijek, Croatia</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/lukagabric"><img src="https://avatars.githubusercontent.com/u/2492235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukagabric"><b>Luka Gabrić</b></a><br><sub>&#64;lukagabric</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">61</td>
 <td><sub>Croatia</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/mgrubisic"><img src="https://avatars.githubusercontent.com/u/10792254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mgrubisic"><b>Marin Grubišić</b></a><br><sub>&#64;mgrubisic</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">414</td>
+<td><sub>Osijek, Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/niksy"><img src="https://avatars.githubusercontent.com/u/389286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niksy"><b>Ivan Nikolić</b></a><br><sub>&#64;niksy</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">293</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
@@ -815,9 +815,9 @@
 | 181 | [Vlado Cingel](https://github.com/vlado) <sub>&#64;vlado</sub> | **54** | 62 | <sub>Croatia</sub> |
 | 182 | [Bruno Jurković](https://github.com/BrunoJurkovic) <sub>&#64;BrunoJurkovic</sub> | **54** | 27 | <sub>Karlovac, Croatia</sub> |
 | 183 | [Josip Ćavar](https://github.com/jcavar) <sub>&#64;jcavar</sub> | **53** | 79 | <sub>Dubrovnik, Croatia</sub> |
-| 184 | [Karlo Mikus](https://github.com/karlomikus) <sub>&#64;karlomikus</sub> | **53** | 51 | <sub>Zagreb, Croatia</sub> |
-| 185 | [Davor Grubelić](https://github.com/dgrubelic) <sub>&#64;dgrubelic</sub> | **53** | 36 | <sub>Osijek, Croatia</sub> |
-| 186 | [Dmitry Tsarkov](https://github.com/czarkoff) <sub>&#64;czarkoff</sub> | **53** | 11 | <sub>Zagreb, Croatia</sub> |
+| 184 | [Davor Grubelić](https://github.com/dgrubelic) <sub>&#64;dgrubelic</sub> | **53** | 36 | <sub>Osijek, Croatia</sub> |
+| 185 | [Dmitry Tsarkov](https://github.com/czarkoff) <sub>&#64;czarkoff</sub> | **53** | 11 | <sub>Zagreb, Croatia</sub> |
+| 186 | [Karlo Mikus](https://github.com/karlomikus) <sub>&#64;karlomikus</sub> | **52** | 51 | <sub>Zagreb, Croatia</sub> |
 | 187 | [Marin Oršić](https://github.com/orsic) <sub>&#64;orsic</sub> | **52** | 13 | <sub>Zagreb</sub> |
 | 188 | [Matej Baćo](https://github.com/matejb) <sub>&#64;matejb</sub> | **51** | 21 | <sub>Croatia</sub> |
 | 189 | [Luka Vidaković](https://github.com/apisurfer) <sub>&#64;apisurfer</sub> | **51** | 14 | <sub>Zagreb, Croatia</sub> |

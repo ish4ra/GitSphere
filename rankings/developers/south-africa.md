@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 811</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 818</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -811,9 +811,9 @@
 | 177 | [Thabang Mposula](https://github.com/iarxii) <sub>&#64;iarxii</sub> | **124** | 116 | <sub>Johannesburg, South Africa</sub> |
 | 178 | [Adrian Moisey](https://github.com/adrianmoisey) <sub>&#64;adrianmoisey</sub> | **123** | 162 | <sub>Cape Town, South Africa</sub> |
 | 179 | [Saul van der Walt](https://github.com/SaulDoesCode) <sub>&#64;SaulDoesCode</sub> | **123** | 67 | <sub>South Africa</sub> |
-| 180 | [Margaret Thomas](https://github.com/MargaretThomas) <sub>&#64;MargaretThomas</sub> | **123** | 16 | <sub>Cape Town</sub> |
-| 181 | [ashley](https://github.com/ashley-code01) <sub>&#64;ashley-code01</sub> | **123** | 11 | <sub>South Africa, Rustenburg</sub> |
-| 182 | [Jason Smythe](https://github.com/JasoonS) <sub>&#64;JasoonS</sub> | **122** | 215 | <sub>Cape Town</sub> |
+| 180 | [ashley](https://github.com/ashley-code01) <sub>&#64;ashley-code01</sub> | **123** | 11 | <sub>South Africa, Rustenburg</sub> |
+| 181 | [Jason Smythe](https://github.com/JasoonS) <sub>&#64;JasoonS</sub> | **122** | 215 | <sub>Cape Town</sub> |
+| 182 | [Margaret Thomas](https://github.com/MargaretThomas) <sub>&#64;MargaretThomas</sub> | **122** | 16 | <sub>Cape Town</sub> |
 | 183 | [Andre Vermeulen](https://github.com/avermeulen) <sub>&#64;avermeulen</sub> | **121** | 199 | <sub>Cape Town, South Africa</sub> |
 | 184 | [Rehno Lindeque](https://github.com/rehno-lindeque) <sub>&#64;rehno-lindeque</sub> | **121** | 189 | <sub>Pretoria, South Africa</sub> |
 | 185 | [Tim Jenkin](https://github.com/Vulacode) <sub>&#64;Vulacode</sub> | **121** | 8 | <sub>Cape Town, South Africa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 27 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 27 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

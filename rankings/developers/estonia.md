@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,30 +542,30 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/yigitsadic"><img src="https://avatars.githubusercontent.com/u/727840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yigitsadic"><b>Yiğit Sadıç</b></a><br><sub>&#64;yigitsadic</sub></td>
-<td align="right"><b>122</b></td>
-<td align="right">43</td>
-<td><sub>Tallinn</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/saadismail"><img src="https://avatars.githubusercontent.com/u/11972404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadismail"><b>Saad Ismail</b></a><br><sub>&#64;saadismail</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">36</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/sim642"><img src="https://avatars.githubusercontent.com/u/378740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sim642"><b>Simmo Saan</b></a><br><sub>&#64;sim642</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">159</td>
 <td><sub>Estonia</sub></td>
 </tr>
 <tr>
+<td align="right">77</td>
+<td><a href="https://github.com/yigitsadic"><img src="https://avatars.githubusercontent.com/u/727840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yigitsadic"><b>Yiğit Sadıç</b></a><br><sub>&#64;yigitsadic</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">43</td>
+<td><sub>Tallinn</sub></td>
+</tr>
+<tr>
 <td align="right">78</td>
 <td><a href="https://github.com/dmitry"><img src="https://avatars.githubusercontent.com/u/5091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmitry"><b>Dmitry Polushkin</b></a><br><sub>&#64;dmitry</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">128</td>
+<td align="right"><b>118</b></td>
+<td align="right">125</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>

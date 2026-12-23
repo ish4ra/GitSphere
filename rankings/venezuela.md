@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/rofi-themes-collection"><b>newmanls/rofi-themes-collection</b></a><br><sub>Themes Collection for Rofi Launcher</sub></td>
 <td align="right"><b>1,052</b></td>
-<td align="right">64</td>
+<td align="right">65</td>
 <td>—</td>
 </tr>
 <tr>

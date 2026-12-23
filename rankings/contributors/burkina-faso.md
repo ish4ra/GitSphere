@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y4NN777"><b>Ragnang-Newende Yanis Axel DABO</b></a><br><sub>&#64;Y4NN777 · 118 followers</sub></td>
+<td><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y4NN777"><b>Ragnang-Newende Yanis Axel DABO</b></a><br><sub>&#64;Y4NN777 · 117 followers</sub></td>
 <td align="right"><b>4,080</b></td>
 <td align="right">3,574</td>
 <td align="right">345</td>
@@ -979,34 +979,34 @@
 | 143 | [NIKIEMA Kafono Armand Ramzi Archad](https://github.com/Nikara2) <sub>&#64;Nikara2</sub> | **63** | 49 | 1 | 0 | 0 |
 | 144 | [Christian](https://github.com/forolo) <sub>&#64;forolo</sub> | **62** | 59 | 0 | 0 | 0 |
 | 145 | [Ammar Salahi](https://github.com/ammarsalahi) <sub>&#64;ammarsalahi</sub> | **62** | 56 | 0 | 0 | 0 |
-| 146 | [Moustapha COMPAORE](https://github.com/moustacompa) <sub>&#64;moustacompa</sub> | **62** | 55 | 0 | 0 | 0 |
-| 147 | [Ouedraogo Ibrahim](https://github.com/OuedraogoIbrahim) <sub>&#64;OuedraogoIbrahim</sub> | **61** | 53 | 0 | 0 | 0 |
-| 148 | [Sougrinooma Jean De Dieu KAFANDO](https://github.com/noomakafando) <sub>&#64;noomakafando</sub> | **61** | 53 | 2 | 0 | 0 |
-| 149 | [Hasmed](https://github.com/hasmeds-ai) <sub>&#64;hasmeds-ai</sub> | **60** | 55 | 0 | 0 | 0 |
-| 150 | [KOMBASSERE](https://github.com/kkombassere) <sub>&#64;kkombassere</sub> | **59** | 57 | 0 | 0 | 0 |
-| 151 | [Laurent NIKIEMA](https://github.com/Laurentzo1992) <sub>&#64;Laurentzo1992</sub> | **59** | 56 | 0 | 0 | 0 |
-| 152 | [Johanne Hasley DIESSONGO](https://github.com/johannehasley-code) <sub>&#64;johannehasley-code</sub> | **59** | 31 | 5 | 1 | 6 |
-| 153 | [DOAMBA Lory Hesdrie](https://github.com/Lory578) <sub>&#64;Lory578</sub> | **58** | 44 | 12 | 0 | 0 |
-| 154 | [YODA Adaman](https://github.com/YODAdam) <sub>&#64;YODAdam</sub> | **58** | 34 | 3 | 1 | 0 |
+| 146 | [Ouedraogo Ibrahim](https://github.com/OuedraogoIbrahim) <sub>&#64;OuedraogoIbrahim</sub> | **61** | 53 | 0 | 0 | 0 |
+| 147 | [Sougrinooma Jean De Dieu KAFANDO](https://github.com/noomakafando) <sub>&#64;noomakafando</sub> | **61** | 53 | 2 | 0 | 0 |
+| 148 | [Hasmed](https://github.com/hasmeds-ai) <sub>&#64;hasmeds-ai</sub> | **60** | 55 | 0 | 0 | 0 |
+| 149 | [KOMBASSERE](https://github.com/kkombassere) <sub>&#64;kkombassere</sub> | **59** | 57 | 0 | 0 | 0 |
+| 150 | [Laurent NIKIEMA](https://github.com/Laurentzo1992) <sub>&#64;Laurentzo1992</sub> | **59** | 56 | 0 | 0 | 0 |
+| 151 | [Johanne Hasley DIESSONGO](https://github.com/johannehasley-code) <sub>&#64;johannehasley-code</sub> | **59** | 31 | 5 | 1 | 6 |
+| 152 | [DOAMBA Lory Hesdrie](https://github.com/Lory578) <sub>&#64;Lory578</sub> | **58** | 44 | 12 | 0 | 0 |
+| 153 | [YODA Adaman](https://github.com/YODAdam) <sub>&#64;YODAdam</sub> | **58** | 34 | 3 | 1 | 0 |
+| 154 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **57** | 14 | 1 | 40 | 0 |
 | 155 | [lougoudoro](https://github.com/Lougoudoro) <sub>&#64;Lougoudoro</sub> | **55** | 46 | 3 | 0 | 0 |
 | 156 | [Landry Ouarma](https://github.com/Killmonger27) <sub>&#64;Killmonger27</sub> | **55** | 39 | 9 | 1 | 0 |
 | 157 | [Kenneth&#95;Jacob&#95;Sissima&#95;KY](https://github.com/Kenneth-KY) <sub>&#64;Kenneth-KY</sub> | **55** | 37 | 0 | 0 | 0 |
 | 158 | [ZIOUBOU Pierre](https://github.com/pierre74az) <sub>&#64;pierre74az</sub> | **54** | 50 | 2 | 0 | 0 |
 | 159 | [Betsaleel Dakuyo](https://github.com/DevBlock777) <sub>&#64;DevBlock777</sub> | **54** | 40 | 0 | 0 | 0 |
-| 160 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **54** | 14 | 1 | 37 | 0 |
-| 161 | [Ouedraogo Issaka](https://github.com/ouedraogoissaka00956) <sub>&#64;ouedraogoissaka00956</sub> | **53** | 44 | 0 | 0 | 0 |
+| 160 | [Ouedraogo Issaka](https://github.com/ouedraogoissaka00956) <sub>&#64;ouedraogoissaka00956</sub> | **53** | 44 | 0 | 0 | 0 |
+| 161 | [Arnold Jonas CONVOLBO](https://github.com/Zeh-Eox) <sub>&#64;Zeh-Eox</sub> | **53** | 39 | 2 | 0 | 0 |
 | 162 | [Wilfried Bertrand](https://github.com/bertdelaspeed) <sub>&#64;bertdelaspeed</sub> | **53** | 25 | 26 | 0 | 0 |
 | 163 | [KABORE Ismaël Yves](https://github.com/Yves2110) <sub>&#64;Yves2110</sub> | **51** | 49 | 1 | 0 | 0 |
 | 164 | [Ludovic Moyenga](https://github.com/villeg300) <sub>&#64;villeg300</sub> | **51** | 48 | 0 | 0 | 0 |
-| 165 | [Abdramane NACANABO](https://github.com/bool-kev) <sub>&#64;bool-kev</sub> | **51** | 48 | 1 | 0 | 0 |
-| 166 | [Arnold Jonas CONVOLBO](https://github.com/Zeh-Eox) <sub>&#64;Zeh-Eox</sub> | **51** | 37 | 2 | 0 | 0 |
-| 167 | [Mannsin Komba Cyprien SAWADOGO](https://github.com/mannsinkomba) <sub>&#64;mannsinkomba</sub> | **50** | 50 | 0 | 0 | 0 |
-| 168 | [Carlos KY](https://github.com/carlos-ky) <sub>&#64;carlos-ky</sub> | **50** | 45 | 0 | 0 | 0 |
-| 169 | [Nourdine&#95;OUEDRAOGO](https://github.com/nouroudine-collab) <sub>&#64;nouroudine-collab</sub> | **50** | 29 | 1 | 0 | 0 |
-| 170 | [Smith](https://github.com/Ikemga) <sub>&#64;Ikemga</sub> | **49** | 40 | 0 | 0 | 0 |
-| 171 | [KASSANDE Judicaël](https://github.com/kassandejdk) <sub>&#64;kassandejdk</sub> | **49** | 38 | 0 | 0 | 0 |
-| 172 | [Malgadibkieta Paul Ouedraogo](https://github.com/Ouedraogo-Tech) <sub>&#64;Ouedraogo-Tech</sub> | **49** | 38 | 0 | 0 | 0 |
-| 173 | [OUEDRAOGO Amed](https://github.com/saki313) <sub>&#64;saki313</sub> | **49** | 33 | 2 | 0 | 5 |
+| 165 | [Moustapha COMPAORE](https://github.com/moustacompa) <sub>&#64;moustacompa</sub> | **51** | 44 | 0 | 0 | 0 |
+| 166 | [Mannsin Komba Cyprien SAWADOGO](https://github.com/mannsinkomba) <sub>&#64;mannsinkomba</sub> | **50** | 50 | 0 | 0 | 0 |
+| 167 | [Carlos KY](https://github.com/carlos-ky) <sub>&#64;carlos-ky</sub> | **50** | 45 | 0 | 0 | 0 |
+| 168 | [Nourdine&#95;OUEDRAOGO](https://github.com/nouroudine-collab) <sub>&#64;nouroudine-collab</sub> | **50** | 29 | 1 | 0 | 0 |
+| 169 | [Smith](https://github.com/Ikemga) <sub>&#64;Ikemga</sub> | **49** | 40 | 0 | 0 | 0 |
+| 170 | [KASSANDE Judicaël](https://github.com/kassandejdk) <sub>&#64;kassandejdk</sub> | **49** | 38 | 0 | 0 | 0 |
+| 171 | [Malgadibkieta Paul Ouedraogo](https://github.com/Ouedraogo-Tech) <sub>&#64;Ouedraogo-Tech</sub> | **49** | 38 | 0 | 0 | 0 |
+| 172 | [OUEDRAOGO Amed](https://github.com/saki313) <sub>&#64;saki313</sub> | **49** | 33 | 2 | 0 | 5 |
+| 173 | [Abdramane NACANABO](https://github.com/bool-kev) <sub>&#64;bool-kev</sub> | **48** | 45 | 1 | 0 | 0 |
 | 174 | [Lemiyi](https://github.com/lemiyi) <sub>&#64;lemiyi</sub> | **48** | 31 | 3 | 1 | 7 |
 | 175 | [DARA Dieudonné Goumba](https://github.com/donnikurosaki) <sub>&#64;donnikurosaki</sub> | **48** | 24 | 1 | 0 | 0 |
 | 176 | [DOMINIQUE OUEDRAOGO](https://github.com/dominiqueouedraogo) <sub>&#64;dominiqueouedraogo</sub> | **47** | 44 | 0 | 0 | 0 |
@@ -1479,7 +1479,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **185** | #3 |
-| 🥈 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **37** | #160 |
+| 🥈 | [Dalyo Sid Ousmane OURBA](https://github.com/dalyo) <sub>&#64;dalyo</sub> | **40** | #154 |
 | 🥉 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **21** | #9 |
 | 4 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **15** | #2 |
 | 5 | [Wendtoin Filomène Tania ZABRE](https://github.com/TaniaW777) <sub>&#64;TaniaW777</sub> | **15** | #24 |

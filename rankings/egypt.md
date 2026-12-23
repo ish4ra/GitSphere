@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 940</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 947</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/photoguard"><b>MadryLab/photoguard</b></a><br><sub>Raising the Cost of Malicious AI-Powered Image Editing</sub></td>
-<td align="right"><b>1,045</b></td>
+<td align="right"><b>1,049</b></td>
 <td align="right">96</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/mit-han-lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-han-lab/tinyengine"><b>mit-han-lab/tinyengine</b></a><br><sub>&#91;NeurIPS 2020&#93; MCUNet: Tiny Deep Learning on IoT Devices; &#91;NeurIPS 2021&#93; MCUNetV2: Memory-Efficient Patch-based Inferen…</sub></td>
-<td align="right"><b>973</b></td>
+<td align="right"><b>974</b></td>
 <td align="right">164</td>
 <td>C</td>
 </tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/MadryLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MadryLab/robustness"><b>MadryLab/robustness</b></a><br><sub>A library for experimenting with, training and evaluating neural networks, with a focus on adversarial robustness.</sub></td>
-<td align="right"><b>951</b></td>
+<td align="right"><b>950</b></td>
 <td align="right">179</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -431,8 +431,8 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/EslaMx7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EslaMx7/ScreenTask"><b>EslaMx7/ScreenTask</b></a><br><sub>🔥 v2 is here - Screen sharing made easy! Share your screen across local devices without internet.</sub></td>
-<td align="right"><b>941</b></td>
-<td align="right">248</td>
+<td align="right"><b>942</b></td>
+<td align="right">249</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | Go | 3 | ▋ | 4.1k | #23 <a href="https://github.com/alash3al/sqler">alash3al/sqler</a> |
 | Kotlin | 1 | ▎ | 2.3k | #19 <a href="https://github.com/mhss1/MyBrain">mhss1/MyBrain</a> |
 | Cuda | 1 | ▎ | 1.5k | #35 <a href="https://github.com/mit-han-lab/torchsparse">mit-han-lab/torchsparse</a> |
-| C | 1 | ▎ | 973 | #54 <a href="https://github.com/mit-han-lab/tinyengine">mit-han-lab/tinyengine</a> |
+| C | 1 | ▎ | 974 | #54 <a href="https://github.com/mit-han-lab/tinyengine">mit-han-lab/tinyengine</a> |
 | PHP | 1 | ▎ | 944 | #58 <a href="https://github.com/laramint/laravel-brain">laramint/laravel-brain</a> |
 | Dart | 1 | ▎ | 736 | #74 <a href="https://github.com/AhmedLSayed9/deliverzler">AhmedLSayed9/deliverzler</a> |
 | Rust | 1 | ▎ | 684 | #86 <a href="https://github.com/MindPatch/scant3r">MindPatch/scant3r</a> |

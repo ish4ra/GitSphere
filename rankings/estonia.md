@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><img src="https://github.com/toggl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/toggl/track-extension"><b>toggl/track-extension</b></a><br><sub>Toggl Track browser extension for Chrome and Firefox</sub></td>
 <td align="right"><b>1,153</b></td>
-<td align="right">557</td>
+<td align="right">558</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/MayGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MayGo/tockler"><b>MayGo/tockler</b></a><br><sub>An application that tracks your time by monitoring your active window title and idle time.</sub></td>
-<td align="right"><b>1,081</b></td>
-<td align="right">123</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
+<td align="right"><b>1,086</b></td>
+<td align="right">96</td>
+<td>Markdown</td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/emotixco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emotixco/claude-skills-founder"><b>emotixco/claude-skills-founder</b></a><br><sub>Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM p…</sub></td>
-<td align="right"><b>1,076</b></td>
-<td align="right">96</td>
-<td>Markdown</td>
+<td><img src="https://github.com/MayGo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MayGo/tockler"><b>MayGo/tockler</b></a><br><sub>An application that tracks your time by monitoring your active window title and idle time.</sub></td>
+<td align="right"><b>1,082</b></td>
+<td align="right">123</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -750,7 +750,7 @@
 | PHP | 1 | ▍ | 2.2k | #19 <a href="https://github.com/rebing/graphql-laravel">rebing/graphql-laravel</a> |
 | Kotlin | 1 | ▍ | 1.9k | #24 <a href="https://github.com/carlrobertoh/ProxyAI">carlrobertoh/ProxyAI</a> |
 | Lua | 1 | ▍ | 1.3k | #37 <a href="https://github.com/JoosepAlviste/nvim-ts-context-commentstring">JoosepAlviste/nvim-ts-context-commentst…</a> |
-| Markdown | 1 | ▍ | 1.1k | #46 <a href="https://github.com/emotixco/claude-skills-founder">emotixco/claude-skills-founder</a> |
+| Markdown | 1 | ▍ | 1.1k | #45 <a href="https://github.com/emotixco/claude-skills-founder">emotixco/claude-skills-founder</a> |
 | C | 1 | ▍ | 910 | #51 <a href="https://github.com/zendtech/ZendOptimizerPlus">zendtech/ZendOptimizerPlus</a> |
 | Swift | 1 | ▍ | 687 | #69 <a href="https://github.com/rubygarage/collection-view-layouts">rubygarage/collection-view-layouts</a> |
 | Vim Script | 1 | ▍ | 674 | #73 <a href="https://github.com/moll/vim-bbye">moll/vim-bbye</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 907</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 913</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -829,10 +829,10 @@
 | 195 | [chrispetrou](https://github.com/chrispetrou) <sub>&#64;chrispetrou</sub> | **122** | 28 | <sub>Greece</sub> |
 | 196 | [Chris](https://github.com/chrisvel) <sub>&#64;chrisvel</sub> | **121** | 140 | <sub>Athens, Greece</sub> |
 | 197 | [Evan Yfantis](https://github.com/octoper) <sub>&#64;octoper</sub> | **121** | 71 | <sub>Heraklion, Crete, Greece</sub> |
-| 198 | [Mponos George](https://github.com/gmponos) <sub>&#64;gmponos</sub> | **120** | 88 | <sub>Athens, Greece</sub> |
-| 199 | [Paschalis Tsilias](https://github.com/tpaschalis) <sub>&#64;tpaschalis</sub> | **120** | 84 | <sub>Athens, Greece</sub> |
-| 200 | [Inception](https://github.com/0xInception) <sub>&#64;0xInception</sub> | **120** | 13 | <sub>Greece</sub> |
-| 201 | [Chris Sid](https://github.com/Chris-Sid) <sub>&#64;Chris-Sid</sub> | **120** | 6 | <sub>Athens , Greece</sub> |
+| 198 | [Paschalis Tsilias](https://github.com/tpaschalis) <sub>&#64;tpaschalis</sub> | **120** | 84 | <sub>Athens, Greece</sub> |
+| 199 | [Inception](https://github.com/0xInception) <sub>&#64;0xInception</sub> | **120** | 13 | <sub>Greece</sub> |
+| 200 | [Chris Sid](https://github.com/Chris-Sid) <sub>&#64;Chris-Sid</sub> | **120** | 6 | <sub>Athens , Greece</sub> |
+| 201 | [Mponos George](https://github.com/gmponos) <sub>&#64;gmponos</sub> | **119** | 88 | <sub>Athens, Greece</sub> |
 | 202 | [Spiros Kabasakalis](https://github.com/kabasakalis) <sub>&#64;kabasakalis</sub> | **119** | 59 | <sub>Athens,Greece</sub> |
 | 203 | [Konstantinos Kanavouras](https://github.com/kongr45gpen) <sub>&#64;kongr45gpen</sub> | **118** | 155 | <sub>Greece</sub> |
 | 204 | [George Simos](https://github.com/georgesimos) <sub>&#64;georgesimos</sub> | **118** | 135 | <sub>Greece</sub> |

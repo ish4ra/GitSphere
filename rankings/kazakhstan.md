@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 800</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-mvvm"><b>icerockdev/moko-mvvm</b></a><br><sub>Model-View-ViewModel architecture components for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
-<td align="right"><b>1,091</b></td>
+<td align="right"><b>1,090</b></td>
 <td align="right">97</td>
 <td>Kotlin</td>
 </tr>
@@ -164,17 +164,17 @@
 </tr>
 <tr>
 <td align="right">21</td>
+<td><img src="https://github.com/QymIs-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QymIs-Tech/QymCAD"><b>QymIs-Tech/QymCAD</b></a><br><sub>Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)</sub></td>
+<td align="right"><b>991</b></td>
+<td align="right">75</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">22</td>
 <td><img src="https://github.com/aitemr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aitemr/awesome-git-hooks"><b>aitemr/awesome-git-hooks</b></a><br><sub>😎 A collection of awesome Git Hooks</sub></td>
 <td align="right"><b>990</b></td>
 <td align="right">70</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/QymIs-Tech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QymIs-Tech/QymCAD"><b>QymIs-Tech/QymCAD</b></a><br><sub>Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)</sub></td>
-<td align="right"><b>988</b></td>
-<td align="right">75</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -743,7 +743,7 @@
 | Java | 4 | ██ | 1.6k | #36 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
 | PHP | 4 | ██ | 1.1k | #45 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
 | C++ | 3 | █▌ | 5.0k | #8 <a href="https://github.com/fnc12/sqlite_orm">fnc12/sqlite&#95;orm</a> |
-| Rust | 3 | █▌ | 1.8k | #22 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
+| Rust | 3 | █▌ | 1.8k | #21 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
 | TypeScript | 3 | █▌ | 1.8k | #17 <a href="https://github.com/millida/launcher">millida/launcher</a> |
 | C# | 3 | █▌ | 1.6k | #25 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |
 | Dart | 3 | █▌ | 870 | #61 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |

@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/hrshadhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hrshadhin/school-management-system"><b>hrshadhin/school-management-system</b></a><br><sub>Another School Management System</sub></td>
 <td align="right"><b>1,163</b></td>
-<td align="right">1,004</td>
+<td align="right">1,005</td>
 <td>Blade</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/LordAmit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LordAmit/Brightness"><b>LordAmit/Brightness</b></a><br><sub>Using Brightness Controller, you can control brightness of both primary and external displays in Linux. Check it out!</sub></td>
-<td align="right"><b>1,140</b></td>
+<td align="right"><b>1,141</b></td>
 <td align="right">91</td>
 <td>Python</td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/famiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/famiu/feline.nvim"><b>famiu/feline.nvim</b></a> <sub>archived</sub><br><sub>A minimal, stylish and customizable statusline for Neovim written in Lua</sub></td>
-<td align="right"><b>1,045</b></td>
+<td align="right"><b>1,044</b></td>
 <td align="right">70</td>
 <td>Lua</td>
 </tr>
@@ -396,14 +396,14 @@
 <tr>
 <td align="right">54</td>
 <td><img src="https://github.com/thedevsaddam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedevsaddam/docgen"><b>thedevsaddam/docgen</b></a><br><sub>Transform your postman collection to HTML/Markdown documentation</sub></td>
-<td align="right"><b>993</b></td>
+<td align="right"><b>992</b></td>
 <td align="right">132</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/cracker911181.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cracker911181/Cracker-Tool"><b>cracker911181/Cracker-Tool</b></a><br><sub>All in One CRACKER911181&#39;s Tool. This Tool For Hacking and Pentesting. 🎭</sub></td>
-<td align="right"><b>983</b></td>
+<td align="right"><b>984</b></td>
 <td align="right">131</td>
 <td>Python</td>
 </tr>

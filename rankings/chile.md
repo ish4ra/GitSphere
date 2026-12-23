@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 884</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 892</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/michelson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michelson/lazy_high_charts"><b>michelson/lazy&#95;high&#95;charts</b></a><br><sub>Make highcharts a la ruby , works in rails 5.X / 4.X / 3.X, and other ruby web frameworks</sub></td>
 <td align="right"><b>1,043</b></td>
-<td align="right">236</td>
+<td align="right">235</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/juanbrujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbrujo/listado-apis-publicas-en-chile"><b>juanbrujo/listado-apis-publicas-en-chile</b></a><br><sub>Listado de API&#39;s Públicas para distintos tipos de servicios digitales nacionales</sub></td>
-<td align="right"><b>1,037</b></td>
+<td align="right"><b>1,038</b></td>
 <td align="right">195</td>
 <td>—</td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/eliukblau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eliukblau/pixterm"><b>eliukblau/pixterm</b></a><br><sub>Draw images in your ANSI terminal with true color</sub></td>
-<td align="right"><b>1,022</b></td>
+<td align="right"><b>1,023</b></td>
 <td align="right">57</td>
 <td>Go</td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/matmartinez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matmartinez/MMNumberKeyboard"><b>matmartinez/MMNumberKeyboard</b></a><br><sub>A simple keyboard to use with numbers and, optionally, a decimal point.</sub></td>
-<td align="right"><b>954</b></td>
+<td align="right"><b>953</b></td>
 <td align="right">114</td>
 <td>Objective-C</td>
 </tr>

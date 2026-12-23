@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/terrakube-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/terrakube-io/terrakube"><b>terrakube-io/terrakube</b></a><br><sub>Open source IaC Automation and Collaboration Software.</sub></td>
-<td align="right"><b>1,132</b></td>
-<td align="right">179</td>
+<td align="right"><b>1,134</b></td>
+<td align="right">181</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/deltaphc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deltaphc/raylib-rs"><b>deltaphc/raylib-rs</b></a><br><sub>Rust bindings for raylib</sub></td>
 <td align="right"><b>942</b></td>
-<td align="right">180</td>
+<td align="right">181</td>
 <td>C</td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 119 stars; 150 attributed candidates are tracked.
 - 138 multi-repository owners are queued for expansion.
-- **Location discovery:** term 48 of 71 in round 1.
+- **Location discovery:** term 51 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

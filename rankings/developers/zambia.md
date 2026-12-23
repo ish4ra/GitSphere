@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 743</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 749</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi</sub></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">60</td>
 <td><sub>Zambia</sub></td>
 </tr>
@@ -820,19 +820,19 @@
 | 186 | [Pollard Samba](https://github.com/POLLARD1145) <sub>&#64;POLLARD1145</sub> | **21** | 14 | <sub>Lusaka</sub> |
 | 187 | [thomasmunguya](https://github.com/thomasmunguya) <sub>&#64;thomasmunguya</sub> | **21** | 6 | <sub>Zambia</sub> |
 | 188 | [Paul Kunda](https://github.com/paulouskunda) <sub>&#64;paulouskunda</sub> | **20** | 52 | <sub>Ndola, Zambia</sub> |
-| 189 | [Mwala Zechariah Mulenga](https://github.com/mwala-zm) <sub>&#64;mwala-zm</sub> | **20** | 45 | <sub>Chililabombwe, Copperbelt, Zamb…</sub> |
-| 190 | [Kennedy Kalaluka](https://github.com/Kenmind) <sub>&#64;Kenmind</sub> | **20** | 34 | <sub>Kafue, Lusaka Zambia</sub> |
-| 191 | [DalitsoBanda](https://github.com/Dalliso-banda) <sub>&#64;Dalliso-banda</sub> | **20** | 32 | <sub>Lusaka, zambia</sub> |
-| 192 | [Michael Phiri](https://github.com/michael-codesjs) <sub>&#64;michael-codesjs</sub> | **20** | 25 | <sub>Lusaka, Zambia</sub> |
-| 193 | [Shihab](https://github.com/fish-afk) <sub>&#64;fish-afk</sub> | **20** | 15 | <sub>Lusaka,Zambia</sub> |
-| 194 | [Patson Tembo](https://github.com/Pateh-mj) <sub>&#64;Pateh-mj</sub> | **20** | 14 | <sub>Zambia</sub> |
-| 195 | [Mundia Mwala](https://github.com/glidematrix) <sub>&#64;glidematrix</sub> | **20** | 13 | <sub>Lusaka, Zambia</sub> |
-| 196 | [Ebeliel Kimya](https://github.com/Ebelielk) <sub>&#64;Ebelielk</sub> | **20** | 10 | <sub>Lusaka, Lusaka, Zambia</sub> |
-| 197 | [Hugh Chileshe](https://github.com/hughchileshe) <sub>&#64;hughchileshe</sub> | **20** | 3 | <sub>Lusaka, Zambia</sub> |
-| 198 | [PATIENCE JOHN MUKUPA](https://github.com/Patiencejohnmukupa) <sub>&#64;Patiencejohnmukupa</sub> | **20** | 2 | <sub>Kabwe Zambia</sub> |
-| 199 | [Patrick Mwila](https://github.com/patrickmwila) <sub>&#64;patrickmwila</sub> | **19** | 69 | <sub>Lusaka</sub> |
-| 200 | [Gilbert Ng’andu](https://github.com/ngandugilbert) <sub>&#64;ngandugilbert</sub> | **19** | 60 | <sub>Lusaka</sub> |
-| 201 | [namycodes](https://github.com/namycodes) <sub>&#64;namycodes</sub> | **19** | 52 | <sub>Zambia</sub> |
+| 189 | [Kennedy Kalaluka](https://github.com/Kenmind) <sub>&#64;Kenmind</sub> | **20** | 34 | <sub>Kafue, Lusaka Zambia</sub> |
+| 190 | [DalitsoBanda](https://github.com/Dalliso-banda) <sub>&#64;Dalliso-banda</sub> | **20** | 32 | <sub>Lusaka, zambia</sub> |
+| 191 | [Michael Phiri](https://github.com/michael-codesjs) <sub>&#64;michael-codesjs</sub> | **20** | 25 | <sub>Lusaka, Zambia</sub> |
+| 192 | [Shihab](https://github.com/fish-afk) <sub>&#64;fish-afk</sub> | **20** | 15 | <sub>Lusaka,Zambia</sub> |
+| 193 | [Patson Tembo](https://github.com/Pateh-mj) <sub>&#64;Pateh-mj</sub> | **20** | 14 | <sub>Zambia</sub> |
+| 194 | [Mundia Mwala](https://github.com/glidematrix) <sub>&#64;glidematrix</sub> | **20** | 13 | <sub>Lusaka, Zambia</sub> |
+| 195 | [Ebeliel Kimya](https://github.com/Ebelielk) <sub>&#64;Ebelielk</sub> | **20** | 10 | <sub>Lusaka, Lusaka, Zambia</sub> |
+| 196 | [Hugh Chileshe](https://github.com/hughchileshe) <sub>&#64;hughchileshe</sub> | **20** | 3 | <sub>Lusaka, Zambia</sub> |
+| 197 | [PATIENCE JOHN MUKUPA](https://github.com/Patiencejohnmukupa) <sub>&#64;Patiencejohnmukupa</sub> | **20** | 2 | <sub>Kabwe Zambia</sub> |
+| 198 | [Patrick Mwila](https://github.com/patrickmwila) <sub>&#64;patrickmwila</sub> | **19** | 69 | <sub>Lusaka</sub> |
+| 199 | [Gilbert Ng’andu](https://github.com/ngandugilbert) <sub>&#64;ngandugilbert</sub> | **19** | 60 | <sub>Lusaka</sub> |
+| 200 | [namycodes](https://github.com/namycodes) <sub>&#64;namycodes</sub> | **19** | 52 | <sub>Zambia</sub> |
+| 201 | [Mwala Zechariah Mulenga](https://github.com/mwala-zm) <sub>&#64;mwala-zm</sub> | **19** | 45 | <sub>Chililabombwe, Copperbelt, Zamb…</sub> |
 | 202 | [Lwando Kasuba](https://github.com/lwandokasuba) <sub>&#64;lwandokasuba</sub> | **19** | 39 | <sub>Lusaka, Zambia</sub> |
 | 203 | [Dabwitso Mweemba](https://github.com/dvbwitso) <sub>&#64;dvbwitso</sub> | **19** | 21 | <sub>Lusaka, Zambia</sub> |
 | 204 | [Alinuswe Mwandobo](https://github.com/prototype1496) <sub>&#64;prototype1496</sub> | **19** | 19 | <sub>Lusaka</sub> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,931 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 20 of 83 in round 1.
+- Organizations are excluded. 1,936 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 23 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

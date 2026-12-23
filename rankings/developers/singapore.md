@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../singapore.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/singapore.md">🔥<br><sub>Contributors</sub><br><sub>🟡 906</sub></a> |
+| <a href="../singapore.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/singapore.md">🔥<br><sub>Contributors</sub><br><sub>🟡 912</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -795,7 +795,7 @@
 | 161 | [lazymio](https://github.com/wtdcode) <sub>&#64;wtdcode</sub> | **480** | 181 | <sub>Singapore</sub> |
 | 162 | [Fangzhou Hong](https://github.com/hongfz16) <sub>&#64;hongfz16</sub> | **480** | 44 | <sub>Singapore</sub> |
 | 163 | [Benjamin Tan Wei Hao](https://github.com/benjamintanweihao) <sub>&#64;benjamintanweihao</sub> | **478** | 288 | <sub>Singapore</sub> |
-| 164 | [Amio Jin](https://github.com/amio) <sub>&#64;amio</sub> | **470** | 209 | <sub>Singapore</sub> |
+| 164 | [Amio Jin](https://github.com/amio) <sub>&#64;amio</sub> | **471** | 209 | <sub>Singapore</sub> |
 | 165 | [El Zhang](https://github.com/2BAB) <sub>&#64;2BAB</sub> | **469** | 58 | <sub>Singapore</sub> |
 | 166 | [06wj](https://github.com/06wj) <sub>&#64;06wj</sub> | **469** | 54 | <sub>Singapore, Singapore</sub> |
 | 167 | [Zok](https://github.com/wkunzhi) <sub>&#64;wkunzhi</sub> | **459** | 38 | <sub>Singapore</sub> |
@@ -954,8 +954,8 @@
 | 312 | [hasufell](https://github.com/hasufell) <sub>&#64;hasufell</sub> | **274** | 268 | <sub>Singapore</sub> |
 | 313 | [Long Hoang](https://github.com/loong) <sub>&#64;loong</sub> | **273** | 71 | <sub>Singapore</sub> |
 | 314 | [Estee Tey](https://github.com/lyqht) <sub>&#64;lyqht</sub> | **273** | 70 | <sub>Singapore</sub> |
-| 315 | [wubx](https://github.com/wubx) <sub>&#64;wubx</sub> | **273** | 63 | <sub>Singapore</sub> |
-| 316 | [Manuel Rigger](https://github.com/mrigger) <sub>&#64;mrigger</sub> | **272** | 103 | <sub>Singapore</sub> |
+| 315 | [Manuel Rigger](https://github.com/mrigger) <sub>&#64;mrigger</sub> | **272** | 103 | <sub>Singapore</sub> |
+| 316 | [wubx](https://github.com/wubx) <sub>&#64;wubx</sub> | **272** | 63 | <sub>Singapore</sub> |
 | 317 | [Longda](https://github.com/longdafeng) <sub>&#64;longdafeng</sub> | **271** | 86 | <sub>Singapore</sub> |
 | 318 | [Tu Huynh](https://github.com/tuhuynh27) <sub>&#64;tuhuynh27</sub> | **270** | 114 | <sub>Singapore</sub> |
 | 319 | [Zhaoxi Chen](https://github.com/FrozenBurning) <sub>&#64;FrozenBurning</sub> | **270** | 18 | <sub>Singapore</sub> |
@@ -1389,9 +1389,9 @@
 | 739 | [Faruq Rasid](https://github.com/ruqqq) <sub>&#64;ruqqq</sub> | **121** | 85 | <sub>Singapore</sub> |
 | 740 | [Xiao Zhang](https://github.com/wawa0210) <sub>&#64;wawa0210</sub> | **121** | 84 | <sub>Singapore</sub> |
 | 741 | [Thomas Gorissen](https://github.com/serrynaimo) <sub>&#64;serrynaimo</sub> | **121** | 49 | <sub>Singapore</sub> |
-| 742 | [Sicheng Feng](https://github.com/fscdc) <sub>&#64;fscdc</sub> | **121** | 40 | <sub>Singapore</sub> |
-| 743 | [Danny Postma](https://github.com/dannypostma) <sub>&#64;dannypostma</sub> | **121** | 19 | <sub>Singapore</sub> |
-| 744 | [Rene Modery](https://github.com/modery) <sub>&#64;modery</sub> | **120** | 26 | <sub>Singapore</sub> |
+| 742 | [Sicheng Feng](https://github.com/fscdc) <sub>&#64;fscdc</sub> | **121** | 41 | <sub>Singapore</sub> |
+| 743 | [Rene Modery](https://github.com/modery) <sub>&#64;modery</sub> | **121** | 26 | <sub>Singapore</sub> |
+| 744 | [Danny Postma](https://github.com/dannypostma) <sub>&#64;dannypostma</sub> | **121** | 19 | <sub>Singapore</sub> |
 | 745 | [Qiyuan Zhao](https://github.com/zqy1018) <sub>&#64;zqy1018</sub> | **120** | 20 | <sub>Singapore</sub> |
 | 746 | [Many Xu](https://github.com/Shengfeng233) <sub>&#64;Shengfeng233</sub> | **120** | 18 | <sub>Singapore</sub> |
 | 747 | [Julius Putra Tanu Setiaji](https://github.com/indocomsoft) <sub>&#64;indocomsoft</sub> | **119** | 102 | <sub>Singapore</sub> |

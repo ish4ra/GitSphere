@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 763</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 770</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -745,7 +745,7 @@
 | 111 | [Ibraheam Alkhalifah](https://github.com/ibraheeamm) <sub>&#64;ibraheeamm</sub> | **118** | 59 | <sub>Saudi Arabia - Riyadh</sub> |
 | 112 | [Bassam](https://github.com/ibaame) <sub>&#64;ibaame</sub> | **118** | 34 | <sub>Saudi Arabia</sub> |
 | 113 | [Omar Ashraf](https://github.com/omarashrafwagih) <sub>&#64;omarashrafwagih</sub> | **118** | 20 | <sub>Saudi Arabia, Riyadh</sub> |
-| 114 | [Yousuf Omer](https://github.com/JoDeveloper) <sub>&#64;JoDeveloper</sub> | **117** | 148 | <sub>Riyadh SA</sub> |
+| 114 | [Yousuf Omer](https://github.com/JoDeveloper) <sub>&#64;JoDeveloper</sub> | **117** | 149 | <sub>Riyadh SA</sub> |
 | 115 | [Heba Omar](https://github.com/Heba-WebDev) <sub>&#64;Heba-WebDev</sub> | **117** | 109 | <sub>Saudi Arabia</sub> |
 | 116 | [Abdullah Almehmadi](https://github.com/abdullaheid) <sub>&#64;abdullaheid</sub> | **117** | 0 | <sub>KSA</sub> |
 | 117 | [Saif Al-Harthi](https://github.com/saifalharthi) <sub>&#64;saifalharthi</sub> | **116** | 23 | <sub>Jeddah</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,235 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,238 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

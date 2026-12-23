@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vietnam.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 833</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -606,8 +606,8 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/vndee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vndee/llm-sandbox"><b>vndee/llm-sandbox</b></a><br><sub>Lightweight and portable LLM sandbox runtime (code interpreter) Python library.</sub></td>
-<td align="right"><b>1,155</b></td>
-<td align="right">110</td>
+<td align="right"><b>1,157</b></td>
+<td align="right">111</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -620,8 +620,8 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/blogminhquy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blogminhquy/javis-os"><b>blogminhquy/javis-os</b></a></td>
-<td align="right"><b>1,133</b></td>
-<td align="right">343</td>
+<td align="right"><b>1,142</b></td>
+<td align="right">342</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -655,8 +655,8 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/YangJiiii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YangJiiii/3105"><b>YangJiiii/3105</b></a><br><sub>Native iOS app-data browser, portable patch manager, limited cleaner, and PosterBoard wallpaper lab.</sub></td>
-<td align="right"><b>1,063</b></td>
-<td align="right">234</td>
+<td align="right"><b>1,065</b></td>
+<td align="right">235</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -712,14 +712,14 @@
 <td align="right">99</td>
 <td><img src="https://github.com/tuyenvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tuyenvm/OpenKey"><b>tuyenvm/OpenKey</b></a><br><sub>Vietnamese Input for macOS, Windows and Linux - Bộ gõ Tiếng Việt nguồn mở đa nền tảng</sub></td>
 <td align="right"><b>990</b></td>
-<td align="right">399</td>
+<td align="right">400</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/lumtekvn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lumtekvn/lumreels"><b>lumtekvn/lumreels</b></a><br><sub>Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/…</sub></td>
-<td align="right"><b>978</b></td>
-<td align="right">292</td>
+<td align="right"><b>984</b></td>
+<td align="right">294</td>
 <td>JavaScript</td>
 </tr>
 </tbody>
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 978 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 984 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

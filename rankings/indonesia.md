@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 960</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 964</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,31 +584,31 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/jipraks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jipraks/yt-short-clipper"><b>jipraks/yt-short-clipper</b></a><br><sub>Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-track…</sub></td>
+<td align="right"><b>1,148</b></td>
+<td align="right">323</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/tokotype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokotype/PlusJakartaSans"><b>tokotype/PlusJakartaSans</b></a><br><sub>+Jakarta Sans is a open-source fonts. Designed for Jakarta &quot;City of collaboration&quot; program in 2020.</sub></td>
 <td align="right"><b>1,148</b></td>
 <td align="right">57</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/parlay96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/parlay96/pl-table"><b>parlay96/pl-table</b></a><br><sub>A table based on element, Perfectly solve the problem of lag in rendering data of tens of thousands of levels</sub></td>
 <td align="right"><b>1,147</b></td>
 <td align="right">231</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/mdmsoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mdmsoft/yii2-admin"><b>mdmsoft/yii2-admin</b></a><br><sub>Auth manager for Yii2 (RBAC Manager)</sub></td>
 <td align="right"><b>1,146</b></td>
 <td align="right">580</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/jipraks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jipraks/yt-short-clipper"><b>jipraks/yt-short-clipper</b></a><br><sub>Windows desktop app that turns long-form YouTube videos into 9:16 short-form clips — AI highlight detection, face-track…</sub></td>
-<td align="right"><b>1,145</b></td>
-<td align="right">323</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -627,15 +627,15 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ardha27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ardha27/AI-Waifu-Vtuber"><b>ardha27/AI-Waifu-Vtuber</b></a><br><sub>AI Vtuber for Streaming on Youtube/Twitch</sub></td>
-<td align="right"><b>1,131</b></td>
+<td align="right"><b>1,132</b></td>
 <td align="right">179</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/Zyrexnn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Zyrexnn/Cybermes"><b>Zyrexnn/Cybermes</b></a><br><sub>Autonomous Offensive Security, Bug Bounty &amp; Red Teaming Agent Framework powered by Hermes Agent, specialized reasoning…</sub></td>
-<td align="right"><b>1,122</b></td>
-<td align="right">192</td>
+<td align="right"><b>1,123</b></td>
+<td align="right">193</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/khannedy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khannedy/golang-clean-architecture"><b>khannedy/golang-clean-architecture</b></a><br><sub>Go-Lang Clean Architecture</sub></td>
 <td align="right"><b>1,108</b></td>
-<td align="right">279</td>
+<td align="right">278</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -668,22 +668,22 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><img src="https://github.com/fahniazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fahniazz/shorts-studio-skills"><b>fahniazz/shorts-studio-skills</b></a><br><sub>Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and w…</sub></td>
+<td align="right"><b>1,043</b></td>
+<td align="right">140</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><img src="https://github.com/Wikidepia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Wikidepia/InstaFix"><b>Wikidepia/InstaFix</b></a> <sub>archived</sub><br><sub>Fix Instagram embeds in Discord (and Telegram!)</sub></td>
 <td align="right"><b>1,027</b></td>
 <td align="right">68</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><img src="https://github.com/fahniazz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fahniazz/shorts-studio-skills"><b>fahniazz/shorts-studio-skills</b></a><br><sub>Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and w…</sub></td>
-<td align="right"><b>1,019</b></td>
-<td align="right">138</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">95</td>
 <td><img src="https://github.com/MrSanZz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrSanZz/KawaiiGPT"><b>MrSanZz/KawaiiGPT</b></a><br><sub>WormGPT kawaii ver</sub></td>
-<td align="right"><b>982</b></td>
+<td align="right"><b>983</b></td>
 <td align="right">267</td>
 <td>Python</td>
 </tr>
@@ -704,21 +704,21 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/ccrsxx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ccrsxx/twitter-clone"><b>ccrsxx/twitter-clone</b></a><br><sub>Twitter clone built in Next.js + TypeScript + Tailwind CSS using Cloud Firestore and Storage</sub></td>
-<td align="right"><b>956</b></td>
+<td align="right"><b>957</b></td>
 <td align="right">239</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/mansuf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mansuf/mangadex-downloader"><b>mansuf/mangadex-downloader</b></a><br><sub>A command-line tool to download manga from MangaDex, written in Python.</sub></td>
-<td align="right"><b>950</b></td>
-<td align="right">85</td>
+<td align="right"><b>951</b></td>
+<td align="right">86</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">100</td>
 <td><img src="https://github.com/hayyaoe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hayyaoe/zenities"><b>hayyaoe/zenities</b></a><br><sub>A Hyprland custom configuration</sub></td>
-<td align="right"><b>935</b></td>
+<td align="right"><b>934</b></td>
 <td align="right">32</td>
 <td>Shell</td>
 </tr>
@@ -762,7 +762,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 935 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 934 stars; 150 attributed candidates are tracked.
 - 88 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 183 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

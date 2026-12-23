@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 976</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 984</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -993,10 +993,10 @@
 | 351 | [mortendk](https://github.com/mortendk) <sub>&#64;mortendk</sub> | **114** | 61 | <sub>copenhagen</sub> |
 | 352 | [Mathias Polligkeit](https://github.com/woylie) <sub>&#64;woylie</sub> | **114** | 49 | <sub>Denmark</sub> |
 | 353 | [Kresten Laust](https://github.com/krestenlaust) <sub>&#64;krestenlaust</sub> | **113** | 93 | <sub>Denmark, Aalborg</sub> |
-| 354 | [Sebastian Paaske Tørholm](https://github.com/Eckankar) <sub>&#64;Eckankar</sub> | **113** | 56 | <sub>Copenhagen, Denmark</sub> |
-| 355 | [Daniel Gruno](https://github.com/Humbedooh) <sub>&#64;Humbedooh</sub> | **113** | 44 | <sub>Copenhagen, Denmark</sub> |
-| 356 | [Simon Gray](https://github.com/simongray) <sub>&#64;simongray</sub> | **112** | 65 | <sub>Copenhagen, Denmark</sub> |
-| 357 | [Henrik Enquist](https://github.com/HEnquist) <sub>&#64;HEnquist</sub> | **112** | 64 | <sub>Denmark</sub> |
+| 354 | [Henrik Enquist](https://github.com/HEnquist) <sub>&#64;HEnquist</sub> | **113** | 64 | <sub>Denmark</sub> |
+| 355 | [Sebastian Paaske Tørholm](https://github.com/Eckankar) <sub>&#64;Eckankar</sub> | **113** | 56 | <sub>Copenhagen, Denmark</sub> |
+| 356 | [Daniel Gruno](https://github.com/Humbedooh) <sub>&#64;Humbedooh</sub> | **113** | 44 | <sub>Copenhagen, Denmark</sub> |
+| 357 | [Simon Gray](https://github.com/simongray) <sub>&#64;simongray</sub> | **112** | 65 | <sub>Copenhagen, Denmark</sub> |
 | 358 | [Alexander G. Nielsen](https://github.com/4lgn) <sub>&#64;4lgn</sub> | **112** | 13 | <sub>Copenhagen, Denmark</sub> |
 | 359 | [Kasper Lund](https://github.com/kasperl) <sub>&#64;kasperl</sub> | **112** | 10 | <sub>Aarhus, Denmark</sub> |
 | 360 | [Andri Óskarsson](https://github.com/andrioid) <sub>&#64;andrioid</sub> | **111** | 65 | <sub>Aalborg, Denmark</sub> |

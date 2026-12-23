@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/darwiin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwiin/yaac-another-awesome-cv"><b>darwiin/yaac-another-awesome-cv</b></a><br><sub>YAAC: Another Awesome CV is a template using Font Awesome and Adobe Source Font.</sub></td>
 <td align="right"><b>1,057</b></td>
-<td align="right">286</td>
+<td align="right">287</td>
 <td>TeX</td>
 </tr>
 <tr>

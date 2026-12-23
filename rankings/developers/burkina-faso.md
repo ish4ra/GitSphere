@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Y4NN777"><img src="https://avatars.githubusercontent.com/u/171065166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y4NN777"><b>Ragnang-Newende Yanis Axel DABO</b></a><br><sub>&#64;Y4NN777</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">66</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
@@ -807,10 +807,10 @@
 | 173 | [Yaro Bekassoe Emmanuel](https://github.com/YaroEmmanuel) <sub>&#64;YaroEmmanuel</sub> | **4** | 15 | <sub>Ouagadougou / Koudougou</sub> |
 | 174 | [Alix Carine VEBAMBA](https://github.com/ALIX6S) <sub>&#64;ALIX6S</sub> | **4** | 12 | <sub>Burkina Faso</sub> |
 | 175 | [ILBOUDO S Charles Magloire](https://github.com/Magou226) <sub>&#64;Magou226</sub> | **4** | 12 | <sub>Ouagadougou Burkina Faso</sub> |
-| 176 | [Nicaise ibrahim Ouedraogo](https://github.com/RIMIBRA) <sub>&#64;RIMIBRA</sub> | **4** | 11 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 177 | [Gbabou Adolphe Farma](https://github.com/Ado226) <sub>&#64;Ado226</sub> | **4** | 10 | <sub>Ouagadougou, Burkina Faso · Rem…</sub> |
-| 178 | [SoftMade](https://github.com/masrane1) <sub>&#64;masrane1</sub> | **4** | 10 | <sub>burkina-faso</sub> |
-| 179 | [Moustapha COMPAORE](https://github.com/moustacompa) <sub>&#64;moustacompa</sub> | **4** | 10 | <sub>Afrique, Burkina Faso, Ouagadou…</sub> |
+| 176 | [Moustapha COMPAORE](https://github.com/moustacompa) <sub>&#64;moustacompa</sub> | **4** | 11 | <sub>Afrique, Burkina Faso, Ouagadou…</sub> |
+| 177 | [Nicaise ibrahim Ouedraogo](https://github.com/RIMIBRA) <sub>&#64;RIMIBRA</sub> | **4** | 11 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 178 | [Gbabou Adolphe Farma](https://github.com/Ado226) <sub>&#64;Ado226</sub> | **4** | 10 | <sub>Ouagadougou, Burkina Faso · Rem…</sub> |
+| 179 | [SoftMade](https://github.com/masrane1) <sub>&#64;masrane1</sub> | **4** | 10 | <sub>burkina-faso</sub> |
 | 180 | [J0su3Code](https://github.com/J0su3Code) <sub>&#64;J0su3Code</sub> | **4** | 9 | <sub>Burkina Faso</sub> |
 | 181 | [lougoudoro](https://github.com/Lougoudoro) <sub>&#64;Lougoudoro</sub> | **4** | 9 | <sub>Burkina Faso, Ouagadougou</sub> |
 | 182 | [Chaabane D.S Nacro](https://github.com/Chaabane4Paranaway) <sub>&#64;Chaabane4Paranaway</sub> | **4** | 7 | <sub>Burkina Faso</sub> |

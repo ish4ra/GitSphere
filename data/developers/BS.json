@@ -8,7 +8,7 @@
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":416,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":61,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM0NzUwMjM5","login":"lorant-one","name":"Lorant","url":"https://github.com/lorant-one","avatarUrl":"https://avatars.githubusercontent.com/u/34750239?s=80&v=4","followers":128,"publicRepos":3,"location":"Bp","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
-  {"rank":2,"id":"MDQ6VXNlcjgxNjM1ODM5","login":"steveWDamesJr","name":"Steve","url":"https://github.com/steveWDamesJr","avatarUrl":"https://avatars.githubusercontent.com/u/81635839?s=80&v=4","followers":119,"publicRepos":77,"location":"The Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":2,"id":"MDQ6VXNlcjgxNjM1ODM5","login":"steveWDamesJr","name":"Steve","url":"https://github.com/steveWDamesJr","avatarUrl":"https://avatars.githubusercontent.com/u/81635839?s=80&v=4","followers":119,"publicRepos":77,"location":"The Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":3,"id":"MDQ6VXNlcjM2NjY4NjM3","login":"PingPaid","name":"PingPaid","url":"https://github.com/PingPaid","avatarUrl":"https://avatars.githubusercontent.com/u/36668637?s=80&v=4","followers":104,"publicRepos":1,"location":"Nassau, Bahamas","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":4,"id":"MDQ6VXNlcjY0NTU5NDA0","login":"brandanpratt","name":"Brandan Pratt","url":"https://github.com/brandanpratt","avatarUrl":"https://avatars.githubusercontent.com/u/64559404?s=80&v=4","followers":98,"publicRepos":28,"location":"The Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":5,"id":"MDQ6VXNlcjExMTQ0MTEw","login":"Clearwood","name":null,"url":"https://github.com/Clearwood","avatarUrl":"https://avatars.githubusercontent.com/u/11144110?s=80&v=4","followers":87,"publicRepos":40,"location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
@@ -424,8 +424,8 @@
   {"rank":415,"id":"U_kgDOC2xNuA","login":"zebraTesterAI","name":"Juan M Zatarain","url":"https://github.com/zebraTesterAI","avatarUrl":"https://avatars.githubusercontent.com/u/191647160?s=80&v=4","followers":0,"publicRepos":0,"location":"Bahamas","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":416,"id":"U_kgDODrUs6Q","login":"ZYoung-CBL","name":"Zhivon M Young","url":"https://github.com/ZYoung-CBL","avatarUrl":"https://avatars.githubusercontent.com/u/246754537?s=80&v=4","followers":0,"publicRepos":0,"location":"Nassau, The Bahamas","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "91ce0d1d991533a3",
-"updatedAt": "2026-12-23T03:46:29.857Z",
+"contentHash": "d8a8e3c9cbf1fcfa",
+"updatedAt": "2026-12-23T04:28:03.090Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T03:46:29.857Z"
+"generatedAt": "2026-12-23T04:28:03.090Z"
 }

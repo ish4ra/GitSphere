@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/papapitufo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/papapitufo/atlas"><b>papapitufo/atlas</b></a><br><sub>Claude Code plugin: see a codebase as nested boxes, and what changed</sub></td>
-<td align="right"><b>957</b></td>
+<td align="right"><b>966</b></td>
 <td align="right">71</td>
 <td>JavaScript</td>
 </tr>

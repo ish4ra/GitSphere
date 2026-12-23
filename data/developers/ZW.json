@@ -5,7 +5,7 @@
 "country": {"code":"ZW","name":"Zimbabwe","slug":"zimbabwe"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":2101,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":66,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":2128,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":13,"terms":66,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCCSyhg","login":"sehmaluva","name":"Malvin T. Machingura","url":"https://github.com/sehmaluva","avatarUrl":"https://avatars.githubusercontent.com/u/136622726?s=80&v=4","followers":1304,"publicRepos":39,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"U_kgDODElJQQ","login":"mrfr8nk","name":"𝐃𝐀𝐑𝐑𝐄𝐋𝐋 𝐌𝐔𝐂𝐇𝐄𝐑𝐈 ⚡","url":"https://github.com/mrfr8nk","avatarUrl":"https://avatars.githubusercontent.com/u/206129473?s=80&v=4","followers":625,"publicRepos":106,"location":"Zimbabwe, Harare","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOC8WAgA","login":"0786559552karl","name":"Karl Al","url":"https://github.com/0786559552karl","avatarUrl":"https://avatars.githubusercontent.com/u/197492864?s=80&v=4","followers":2,"publicRepos":53,"location":"Harare","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"MDQ6VXNlcjI1OTIzNTkw","login":"muchallen","name":"allen.muchini17","url":"https://github.com/muchallen","avatarUrl":"https://avatars.githubusercontent.com/u/25923590?s=80&v=4","followers":2,"publicRepos":50,"location":"Harare, Zimbabwe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "9376a561f782b05f",
-"updatedAt": "2026-12-23T03:46:29.857Z",
+"contentHash": "971a9aeb7e7f02d0",
+"updatedAt": "2026-12-23T04:28:03.090Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T03:46:29.857Z"
+"generatedAt": "2026-12-23T04:28:03.090Z"
 }

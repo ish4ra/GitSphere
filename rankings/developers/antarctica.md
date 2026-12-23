@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 510</sub></a> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/antarctica.md">🔥<br><sub>Contributors</sub><br><sub>🟢 510</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/enriquephl"><img src="https://avatars.githubusercontent.com/u/70942788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/enriquephl"><b>enriquephl</b></a><br><sub>&#64;enriquephl</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">247</td>
+<td align="right">249</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/Sup2point0"><img src="https://avatars.githubusercontent.com/u/102817779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sup2point0"><b>Sup#2.0</b></a><br><sub>&#64;Sup2point0</sub></td>
 <td align="right"><b>29</b></td>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><a href="https://github.com/FreezingSnail"><img src="https://avatars.githubusercontent.com/u/36997863?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreezingSnail"><b>Freezing Snail</b></a><br><sub>&#64;FreezingSnail</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -556,37 +556,37 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">137</td>
+<td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/TakashiNord"><img src="https://avatars.githubusercontent.com/u/2316430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TakashiNord"><b>Evgeny</b></a><br><sub>&#64;TakashiNord</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">61</td>
 <td><sub>antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/SeqSEE"><img src="https://avatars.githubusercontent.com/u/15011102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeqSEE"><b>Sarah</b></a><br><sub>&#64;SeqSEE</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">58</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/simoncpu"><img src="https://avatars.githubusercontent.com/u/128593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simoncpu"><b>Simon Cornelius P. Umacob</b></a><br><sub>&#64;simoncpu</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">10</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/rpxgit"><img src="https://avatars.githubusercontent.com/u/59430183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rpxgit"><b>ExcaliBeaR</b></a><br><sub>&#64;rpxgit</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">9</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/antedotee"><img src="https://avatars.githubusercontent.com/u/151192805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antedotee"><b>ky505</b></a><br><sub>&#64;antedotee</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">137</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -750,7 +750,7 @@
 | 116 | [FOLLOW ME ON GITHUB LUL](https://github.com/yolo360swagscope) <sub>&#64;yolo360swagscope</sub> | **11** | 3 | <sub>Penguin Village, Antarctica</sub> |
 | 117 | [v0g3lSec](https://github.com/v0g3lSec) <sub>&#64;v0g3lSec</sub> | **11** | 1 | <sub>Antarctica</sub> |
 | 118 | [CodexSec](https://github.com/CodexTech0X) <sub>&#64;CodexTech0X</sub> | **10** | 52 | <sub>antarctica</sub> |
-| 119 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **10** | 39 | <sub>Antarctica</sub> |
+| 119 | [アイダ ミール](https://github.com/krwg) <sub>&#64;krwg</sub> | **10** | 40 | <sub>Antarctica</sub> |
 | 120 | [Zerogoki00](https://github.com/Zerogoki00) <sub>&#64;Zerogoki00</sub> | **10** | 18 | <sub>Antarctica</sub> |
 | 121 | [Samir Shahid](https://github.com/Sam772) <sub>&#64;Sam772</sub> | **10** | 15 | <sub>Antarctica</sub> |
 | 122 | [Chef Penguin](https://github.com/thechefpenguin) <sub>&#64;thechefpenguin</sub> | **10** | 1 | <sub>Antarctica</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 766</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -848,23 +848,23 @@
 | 214 | [Mario Guerra](https://github.com/MarioGuerra21008) <sub>&#64;MarioGuerra21008</sub> | **22** | 81 | <sub>Guatemala City, Guatemala</sub> |
 | 215 | [Daniel Hernández](https://github.com/danihrndzld) <sub>&#64;danihrndzld</sub> | **22** | 74 | <sub>Guatemala</sub> |
 | 216 | [kevin-Illu](https://github.com/Kevin-Illu) <sub>&#64;Kevin-Illu</sub> | **22** | 42 | <sub>Guatemala</sub> |
-| 217 | [Alfonso Rodríguez Ongay](https://github.com/Chapi15) <sub>&#64;Chapi15</sub> | **22** | 33 | <sub>Guatemala, Guatemala</sub> |
-| 218 | [Fernando Barrios](https://github.com/jfernandogt) <sub>&#64;jfernandogt</sub> | **22** | 17 | <sub>Guatemala</sub> |
-| 219 | [William Corado](https://github.com/coradowilly) <sub>&#64;coradowilly</sub> | **22** | 14 | <sub>Guatemala</sub> |
-| 220 | [John Candlebury](https://github.com/John-Candlebury) <sub>&#64;John-Candlebury</sub> | **22** | 8 | <sub>Guatemala</sub> |
-| 221 | [Daniel Tobar](https://github.com/Dannyel) <sub>&#64;Dannyel</sub> | **22** | 1 | <sub>Jutiapa, Guatemala</sub> |
-| 222 | [Javier Sebastián Valle](https://github.com/Javier19-cmd) <sub>&#64;Javier19-cmd</sub> | **21** | 109 | <sub>Guatemala</sub> |
-| 223 | [gus](https://github.com/gusanitor8) <sub>&#64;gusanitor8</sub> | **21** | 105 | <sub>Guatemala</sub> |
-| 224 | [Nahomy Castro](https://github.com/lemoonchild) <sub>&#64;lemoonchild</sub> | **21** | 95 | <sub>Guatemala, Guatemala</sub> |
-| 225 | [Sebastian Huertas](https://github.com/xtsebas) <sub>&#64;xtsebas</sub> | **21** | 86 | <sub>Guatemala</sub> |
-| 226 | [Gabriel Brolo Tobar](https://github.com/gbrolo) <sub>&#64;gbrolo</sub> | **21** | 63 | <sub>Guatemala</sub> |
-| 227 | [David Hsieh](https://github.com/deivuh) <sub>&#64;deivuh</sub> | **21** | 54 | <sub>Guatemala</sub> |
-| 228 | [Bryan Alvarado](https://github.com/foobraco) <sub>&#64;foobraco</sub> | **21** | 45 | <sub>Guatemala</sub> |
-| 229 | [carlos](https://github.com/chzelada) <sub>&#64;chzelada</sub> | **21** | 42 | <sub>Guatemala</sub> |
-| 230 | [Daniel Dubón](https://github.com/DanielDubonDR) <sub>&#64;DanielDubonDR</sub> | **21** | 40 | <sub>Guatemala</sub> |
-| 231 | [José Góngora](https://github.com/josed-go) <sub>&#64;josed-go</sub> | **21** | 38 | <sub>Guatemala</sub> |
-| 232 | [Ater](https://github.com/Ater97) <sub>&#64;Ater97</sub> | **21** | 36 | <sub>Guatemala</sub> |
-| 233 | [Juan Pablo Carranza Hurtado](https://github.com/jpcarranza94) <sub>&#64;jpcarranza94</sub> | **21** | 35 | <sub>Guatemala</sub> |
+| 217 | [Fernando Barrios](https://github.com/jfernandogt) <sub>&#64;jfernandogt</sub> | **22** | 17 | <sub>Guatemala</sub> |
+| 218 | [William Corado](https://github.com/coradowilly) <sub>&#64;coradowilly</sub> | **22** | 14 | <sub>Guatemala</sub> |
+| 219 | [John Candlebury](https://github.com/John-Candlebury) <sub>&#64;John-Candlebury</sub> | **22** | 8 | <sub>Guatemala</sub> |
+| 220 | [Daniel Tobar](https://github.com/Dannyel) <sub>&#64;Dannyel</sub> | **22** | 1 | <sub>Jutiapa, Guatemala</sub> |
+| 221 | [Javier Sebastián Valle](https://github.com/Javier19-cmd) <sub>&#64;Javier19-cmd</sub> | **21** | 109 | <sub>Guatemala</sub> |
+| 222 | [gus](https://github.com/gusanitor8) <sub>&#64;gusanitor8</sub> | **21** | 105 | <sub>Guatemala</sub> |
+| 223 | [Nahomy Castro](https://github.com/lemoonchild) <sub>&#64;lemoonchild</sub> | **21** | 95 | <sub>Guatemala, Guatemala</sub> |
+| 224 | [Sebastian Huertas](https://github.com/xtsebas) <sub>&#64;xtsebas</sub> | **21** | 86 | <sub>Guatemala</sub> |
+| 225 | [Gabriel Brolo Tobar](https://github.com/gbrolo) <sub>&#64;gbrolo</sub> | **21** | 63 | <sub>Guatemala</sub> |
+| 226 | [David Hsieh](https://github.com/deivuh) <sub>&#64;deivuh</sub> | **21** | 54 | <sub>Guatemala</sub> |
+| 227 | [Bryan Alvarado](https://github.com/foobraco) <sub>&#64;foobraco</sub> | **21** | 45 | <sub>Guatemala</sub> |
+| 228 | [carlos](https://github.com/chzelada) <sub>&#64;chzelada</sub> | **21** | 42 | <sub>Guatemala</sub> |
+| 229 | [Daniel Dubón](https://github.com/DanielDubonDR) <sub>&#64;DanielDubonDR</sub> | **21** | 40 | <sub>Guatemala</sub> |
+| 230 | [José Góngora](https://github.com/josed-go) <sub>&#64;josed-go</sub> | **21** | 38 | <sub>Guatemala</sub> |
+| 231 | [Ater](https://github.com/Ater97) <sub>&#64;Ater97</sub> | **21** | 36 | <sub>Guatemala</sub> |
+| 232 | [Juan Pablo Carranza Hurtado](https://github.com/jpcarranza94) <sub>&#64;jpcarranza94</sub> | **21** | 35 | <sub>Guatemala</sub> |
+| 233 | [Alfonso Rodríguez Ongay](https://github.com/Chapi15) <sub>&#64;Chapi15</sub> | **21** | 33 | <sub>Guatemala, Guatemala</sub> |
 | 234 | [Alan González](https://github.com/alanfzf) <sub>&#64;alanfzf</sub> | **21** | 30 | <sub>Guatemala</sub> |
 | 235 | [Fernanda González](https://github.com/armi3) <sub>&#64;armi3</sub> | **21** | 29 | <sub>Guatemala</sub> |
 | 236 | [Alexander Mateo](https://github.com/silexcorp) <sub>&#64;silexcorp</sub> | **21** | 29 | <sub>Guatemala</sub> |
