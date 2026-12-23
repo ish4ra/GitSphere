@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 879</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1436,16 +1436,16 @@
 | 778 | [Daniel Glez](https://github.com/daniel-glez-ntsprint) <sub>&#64;daniel-glez-ntsprint</sub> | **3** | 5 | <sub>Havana, Cuba</sub> |
 | 779 | [Daniel Cintra](https://github.com/danielcintra10) <sub>&#64;danielcintra10</sub> | **3** | 5 | <sub>Havana, Cuba</sub> |
 | 780 | [Dayelin Alayo](https://github.com/Daye-03) <sub>&#64;Daye-03</sub> | **3** | 5 | <sub>Havana</sub> |
-| 781 | [Carlos Alejandro Remón Ortiz](https://github.com/Greedent020706) <sub>&#64;Greedent020706</sub> | **3** | 5 | <sub>Cuba</sub> |
-| 782 | [Javier Fernández Vaca](https://github.com/javierfernandezvaca) <sub>&#64;javierfernandezvaca</sub> | **3** | 5 | <sub>Guantanamo, Cuba</sub> |
-| 783 | [Emanuel Nuviola Gómez](https://github.com/JustEMAKILLER) <sub>&#64;JustEMAKILLER</sub> | **3** | 5 | <sub>Cuba</sub> |
-| 784 | [Reinaldo Oviedo Linares](https://github.com/reinaldoviedo94) <sub>&#64;reinaldoviedo94</sub> | **3** | 5 | <sub>Cuba</sub> |
-| 785 | [Rubén Sánchez Rivero](https://github.com/rubensanchezrivero) <sub>&#64;rubensanchezrivero</sub> | **3** | 5 | <sub>La Habana, Cuba</sub> |
-| 786 | [Anthony Perdomo González](https://github.com/zerefnat) <sub>&#64;zerefnat</sub> | **3** | 5 | <sub>Havana/Cuba</sub> |
-| 787 | [Dailyn García Domínguez](https://github.com/apokaliptolesamale) <sub>&#64;apokaliptolesamale</sub> | **3** | 4 | <sub>La Habana, Cuba</sub> |
-| 788 | [Dayron](https://github.com/damederos) <sub>&#64;damederos</sub> | **3** | 4 | <sub>Havana</sub> |
-| 789 | [Dariem Lázaro García López](https://github.com/dariemlazaro) <sub>&#64;dariemlazaro</sub> | **3** | 4 | <sub>Havana, Cuba</sub> |
-| 790 | [Fer Coopat](https://github.com/fercoopat) <sub>&#64;fercoopat</sub> | **3** | 4 | <sub>Havana, Cuba</sub> |
+| 781 | [Fer Coopat](https://github.com/fercoopat) <sub>&#64;fercoopat</sub> | **3** | 5 | <sub>Havana, Cuba</sub> |
+| 782 | [Carlos Alejandro Remón Ortiz](https://github.com/Greedent020706) <sub>&#64;Greedent020706</sub> | **3** | 5 | <sub>Cuba</sub> |
+| 783 | [Javier Fernández Vaca](https://github.com/javierfernandezvaca) <sub>&#64;javierfernandezvaca</sub> | **3** | 5 | <sub>Guantanamo, Cuba</sub> |
+| 784 | [Emanuel Nuviola Gómez](https://github.com/JustEMAKILLER) <sub>&#64;JustEMAKILLER</sub> | **3** | 5 | <sub>Cuba</sub> |
+| 785 | [Reinaldo Oviedo Linares](https://github.com/reinaldoviedo94) <sub>&#64;reinaldoviedo94</sub> | **3** | 5 | <sub>Cuba</sub> |
+| 786 | [Rubén Sánchez Rivero](https://github.com/rubensanchezrivero) <sub>&#64;rubensanchezrivero</sub> | **3** | 5 | <sub>La Habana, Cuba</sub> |
+| 787 | [Anthony Perdomo González](https://github.com/zerefnat) <sub>&#64;zerefnat</sub> | **3** | 5 | <sub>Havana/Cuba</sub> |
+| 788 | [Dailyn García Domínguez](https://github.com/apokaliptolesamale) <sub>&#64;apokaliptolesamale</sub> | **3** | 4 | <sub>La Habana, Cuba</sub> |
+| 789 | [Dayron](https://github.com/damederos) <sub>&#64;damederos</sub> | **3** | 4 | <sub>Havana</sub> |
+| 790 | [Dariem Lázaro García López](https://github.com/dariemlazaro) <sub>&#64;dariemlazaro</sub> | **3** | 4 | <sub>Havana, Cuba</sub> |
 | 791 | [Adrián Martínez Alba](https://github.com/Hohemhein03) <sub>&#64;Hohemhein03</sub> | **3** | 4 | <sub>Cuba</sub> |
 | 792 | [Diana Gabriela Rodríguez Rivas](https://github.com/lupitadev) <sub>&#64;lupitadev</sub> | **3** | 4 | <sub>Cuba</sub> |
 | 793 | [Jota Jota](https://github.com/MyXelf) <sub>&#64;MyXelf</sub> | **3** | 4 | <sub>Havana, Cuba</sub> |

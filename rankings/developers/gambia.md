@@ -825,9 +825,9 @@
 | 191 | [Muhammed lamin Saidykhan](https://github.com/Amel-saidy) <sub>&#64;Amel-saidy</sub> | **0** | 14 | <sub>Gambia</sub> |
 | 192 | [Essu Fonny](https://github.com/Essu4u) <sub>&#64;Essu4u</sub> | **0** | 13 | <sub>The Gambia</sub> |
 | 193 | [Lax](https://github.com/laxtechs) <sub>&#64;laxtechs</sub> | **0** | 13 | <sub>Banjul , The Gambia</sub> |
-| 194 | [Bachie I Sissoko](https://github.com/bachie-star) <sub>&#64;bachie-star</sub> | **0** | 12 | <sub>Kanifing</sub> |
-| 195 | [Alhagie Kebba Nyass](https://github.com/Kebba-Nyass) <sub>&#64;Kebba-Nyass</sub> | **0** | 12 | <sub>The Gambia, Banjul</sub> |
-| 196 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **0** | 12 | <sub>Fajara, The Gambia</sub> |
+| 194 | [Alhagie Kebba Nyass](https://github.com/Kebba-Nyass) <sub>&#64;Kebba-Nyass</sub> | **0** | 12 | <sub>The Gambia, Banjul</sub> |
+| 195 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **0** | 12 | <sub>Fajara, The Gambia</sub> |
+| 196 | [Bachie I Sissoko](https://github.com/bachie-star) <sub>&#64;bachie-star</sub> | **0** | 11 | <sub>Kanifing</sub> |
 | 197 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **0** | 10 | <sub>Gambia</sub> |
 | 198 | [sulayman kinteh](https://github.com/Kinterious69) <sub>&#64;Kinterious69</sub> | **0** | 10 | <sub>The Gambia</sub> |
 | 199 | [Sarah Shuman](https://github.com/SarahShumann) <sub>&#64;SarahShumann</sub> | **0** | 10 | <sub>The Gambia</sub> |

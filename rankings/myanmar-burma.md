@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 779</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 787</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/channyeintun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/channyeintun/next-editor"><b>channyeintun/next-editor</b></a><br><sub>Coding tutorials you can pause, edit, and run. Record a real project as you build it; learners replay it inside a live…</sub></td>
-<td align="right"><b>238</b></td>
+<td align="right"><b>239</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>

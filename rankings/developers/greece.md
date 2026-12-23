@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gakonst"><b>Georgios Konstantopoulos</b></a><br><sub>&#64;gakonst</sub></td>
-<td align="right"><b>5,740</b></td>
+<td align="right"><b>5,737</b></td>
 <td align="right">328</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
@@ -747,11 +747,11 @@
 | 113 | [Katerina Kouneta](https://github.com/KaterinaK06) <sub>&#64;KaterinaK06</sub> | **189** | 4 | <sub>Greece</sub> |
 | 114 | [Chariton Karamitas](https://github.com/huku-) <sub>&#64;huku-</sub> | **187** | 13 | <sub>Thessaloniki, Greece</sub> |
 | 115 | [Ioannis Kakavas](https://github.com/jkakavas) <sub>&#64;jkakavas</sub> | **186** | 50 | <sub>Athens, Greece</sub> |
-| 116 | [ObserverOfTime](https://github.com/ObserverOfTime) <sub>&#64;ObserverOfTime</sub> | **183** | 47 | <sub>Athens, Greece</sub> |
+| 116 | [ObserverOfTime](https://github.com/ObserverOfTime) <sub>&#64;ObserverOfTime</sub> | **182** | 47 | <sub>Athens, Greece</sub> |
 | 117 | [Manos Pitsidianakis](https://github.com/epilys) <sub>&#64;epilys</sub> | **178** | 96 | <sub>Athens, Greece</sub> |
 | 118 | [Giorgos Logiotatidis](https://github.com/glogiotatidis) <sub>&#64;glogiotatidis</sub> | **177** | 338 | <sub>Athens, Greece</sub> |
 | 119 | [Thodoris Greasidis](https://github.com/thgreasi) <sub>&#64;thgreasi</sub> | **176** | 73 | <sub>Greece</sub> |
-| 120 | [Serafeim Papastefanos](https://github.com/spapas) <sub>&#64;spapas</sub> | **175** | 215 | <sub>Athens, Greece</sub> |
+| 120 | [Serafeim Papastefanos](https://github.com/spapas) <sub>&#64;spapas</sub> | **175** | 216 | <sub>Athens, Greece</sub> |
 | 121 | [John Torakis](https://github.com/operatorequals) <sub>&#64;operatorequals</sub> | **175** | 53 | <sub>Greece</sub> |
 | 122 | [Mathieu Boespflug](https://github.com/mboes) <sub>&#64;mboes</sub> | **173** | 27 | <sub>Athens, Greece</sub> |
 | 123 | [Iannis Zannos](https://github.com/iani) <sub>&#64;iani</sub> | **172** | 250 | <sub>Corfu, Greece</sub> |

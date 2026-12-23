@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 764</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1287,8 +1287,8 @@
 | 637 | [Lizzie Mwanandi](https://github.com/LizzieMwanandi) <sub>&#64;LizzieMwanandi</sub> | **2** | 23 | <sub>Malawi</sub> |
 | 638 | [wisdom Mlambia](https://github.com/mellow012) <sub>&#64;mellow012</sub> | **2** | 22 | <sub>malawi</sub> |
 | 639 | [Sichile Malonje](https://github.com/Gingaichi) <sub>&#64;Gingaichi</sub> | **2** | 21 | <sub>Malawi</sub> |
-| 640 | [Samuel Kariuki](https://github.com/karispapa) <sub>&#64;karispapa</sub> | **2** | 20 | <sub>Lilongwe, Malawi</sub> |
-| 641 | [Alfred Banda](https://github.com/ALFREDBANDA-303) <sub>&#64;ALFREDBANDA-303</sub> | **2** | 19 | <sub>Malawi</sub> |
+| 640 | [Alfred Banda](https://github.com/ALFREDBANDA-303) <sub>&#64;ALFREDBANDA-303</sub> | **2** | 20 | <sub>Malawi</sub> |
+| 641 | [Samuel Kariuki](https://github.com/karispapa) <sub>&#64;karispapa</sub> | **2** | 20 | <sub>Lilongwe, Malawi</sub> |
 | 642 | [Yohane Maluwa](https://github.com/hanieyo1407) <sub>&#64;hanieyo1407</sub> | **2** | 19 | <sub>Blantyre, Malawi.</sub> |
 | 643 | [Temwa James Sanga](https://github.com/sangajames909) <sub>&#64;sangajames909</sub> | **2** | 18 | <sub>Mzuzu, Malawi</sub> |
 | 644 | [dandamiano](https://github.com/dandamiano) <sub>&#64;dandamiano</sub> | **2** | 17 | <sub>Blantyre, Malawi</sub> |

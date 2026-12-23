@@ -324,7 +324,7 @@
   {"rank":315,"id":"MDQ6VXNlcjMyMTEyNjk2","login":"sokogfb","name":"SOKO GIFT","url":"https://github.com/sokogfb","avatarUrl":"https://avatars.githubusercontent.com/u/32112696?s=80&v=4","followers":11,"publicRepos":366,"location":"Zambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":316,"id":"MDQ6VXNlcjI2MjUzNjg4","login":"chimukaC7","name":"Chimuka Moonde","url":"https://github.com/chimukaC7","avatarUrl":"https://avatars.githubusercontent.com/u/26253688?s=80&v=4","followers":11,"publicRepos":243,"location":"Lusaka, Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":317,"id":"MDQ6VXNlcjc2MTI0Nzk=","login":"williemwewa","name":"Willie Mwewa","url":"https://github.com/williemwewa","avatarUrl":"https://avatars.githubusercontent.com/u/7612479?s=80&v=4","followers":11,"publicRepos":99,"location":"Ndola, Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
-  {"rank":318,"id":"U_kgDOBozPEw","login":"mukwende2000","name":"Mukwende","url":"https://github.com/mukwende2000","avatarUrl":"https://avatars.githubusercontent.com/u/109891347?s=80&v=4","followers":11,"publicRepos":59,"location":"Zambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
+  {"rank":318,"id":"U_kgDOBozPEw","login":"mukwende2000","name":"Mukwende","url":"https://github.com/mukwende2000","avatarUrl":"https://avatars.githubusercontent.com/u/109891347?s=80&v=4","followers":11,"publicRepos":59,"location":"Zambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":319,"id":"U_kgDOBelLbQ","login":"LYANGEND","name":"David Lyangenda","url":"https://github.com/LYANGEND","avatarUrl":"https://avatars.githubusercontent.com/u/99175277?s=80&v=4","followers":11,"publicRepos":44,"location":"Lusaka Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":320,"id":"MDQ6VXNlcjE1MTY5NzAw","login":"chileshemartin","name":"Martin","url":"https://github.com/chileshemartin","avatarUrl":"https://avatars.githubusercontent.com/u/15169700?s=80&v=4","followers":11,"publicRepos":40,"location":"Lusaka Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":321,"id":"MDQ6VXNlcjE3NDE4NTc2","login":"Par9890","name":"Patrick Chibale","url":"https://github.com/Par9890","avatarUrl":"https://avatars.githubusercontent.com/u/17418576?s=80&v=4","followers":11,"publicRepos":39,"location":"Lusaka","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-21"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjgwMTYxNzU=","login":"CrazyRazy","name":"Twabe Mwambazi","url":"https://github.com/CrazyRazy","avatarUrl":"https://avatars.githubusercontent.com/u/8016175?s=80&v=4","followers":2,"publicRepos":5,"location":"Lusaka, Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjgyNDk3Nzcw","login":"DavidMwewa96","name":"David Mwewa","url":"https://github.com/DavidMwewa96","avatarUrl":"https://avatars.githubusercontent.com/u/82497770?s=80&v=4","followers":2,"publicRepos":5,"location":"Zambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "10e956b2d01c9507",
-"updatedAt": "2026-12-23T18:19:01.000Z",
-"verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T18:19:01.000Z"
+"contentHash": "82196892ba5e4fa4",
+"updatedAt": "2026-12-23T18:58:45.786Z",
+"verifiedOn": "2026-12-17",
+"generatedAt": "2026-12-23T18:58:45.786Z"
 }

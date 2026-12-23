@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 883</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 892</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;41k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SI.json">JSON</a>
 
 </div>
 
@@ -220,17 +220,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/itechdom"><img src="https://avatars.githubusercontent.com/u/12499719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itechdom"><b>Osama Alghanmi</b></a><br><sub>&#64;itechdom</sub></td>
+<td align="right"><b>186</b></td>
+<td align="right">67</td>
+<td><sub>Ljubljana, Slovenia</sub></td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/offlinehacker"><img src="https://avatars.githubusercontent.com/u/585547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/offlinehacker"><b>Jaka Hudoklin</b></a><br><sub>&#64;offlinehacker</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">185</td>
 <td><sub>Slovenia</sub></td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/itechdom"><img src="https://avatars.githubusercontent.com/u/12499719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itechdom"><b>Osama Alghanmi</b></a><br><sub>&#64;itechdom</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">67</td>
-<td><sub>Ljubljana, Slovenia</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>

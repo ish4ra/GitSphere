@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 968</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 972</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Hamza5"><img src="https://avatars.githubusercontent.com/u/7011111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamza5"><b>Hamza Abbad</b></a><br><sub>&#64;Hamza5</sub></td>
-<td align="right"><b>743</b></td>
+<td align="right"><b>744</b></td>
 <td align="right">42</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/Noufel-sf"><img src="https://avatars.githubusercontent.com/u/202407807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noufel-sf"><b>Noufel seif el islam</b></a><br><sub>&#64;Noufel-sf</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">43</td>
 <td><sub>Algeria (mila)</sub></td>
 </tr>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/Zinoujoker"><img src="https://avatars.githubusercontent.com/u/96150190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zinoujoker"><b>Zine Eddine</b></a><br><sub>&#64;Zinoujoker</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">41</td>
+<td><sub>Algerie</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/bboysidou"><img src="https://avatars.githubusercontent.com/u/10978947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bboysidou"><b>SidouXP3</b></a><br><sub>&#64;bboysidou</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">41</td>
 <td><sub>Algeria</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/Zinoujoker"><img src="https://avatars.githubusercontent.com/u/96150190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zinoujoker"><b>Zine Eddine</b></a><br><sub>&#64;Zinoujoker</sub></td>
-<td align="right"><b>176</b></td>
-<td align="right">41</td>
-<td><sub>Algerie</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>

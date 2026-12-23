@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 978</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 986</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -990,7 +990,7 @@
 | 348 | [Tantoh Telmah](https://github.com/tantohtelmah) <sub>&#64;tantohtelmah</sub> | **18** | 93 | <sub>Cameroon</sub> |
 | 349 | [Miguel Bruce Fouenang](https://github.com/FMB237) <sub>&#64;FMB237</sub> | **18** | 89 | <sub>Cameroun</sub> |
 | 350 | [jagoum](https://github.com/Jagoum) <sub>&#64;Jagoum</sub> | **18** | 85 | <sub>Bangangte-Cameroon</sub> |
-| 351 | [Wilfried DJOPA](https://github.com/wdjopa) <sub>&#64;wdjopa</sub> | **18** | 81 | <sub>Cameroon</sub> |
+| 351 | [Wilfried DJOPA](https://github.com/wdjopa) <sub>&#64;wdjopa</sub> | **18** | 82 | <sub>Cameroon</sub> |
 | 352 | [Fred Tchiadeu](https://github.com/CamCoder337) <sub>&#64;CamCoder337</sub> | **18** | 80 | <sub>Cameroon</sub> |
 | 353 | [Kefeh](https://github.com/kefeh) <sub>&#64;kefeh</sub> | **18** | 74 | <sub>Cameroon</sub> |
 | 354 | [Nkoa Christophe](https://github.com/Christophenkoa) <sub>&#64;Christophenkoa</sub> | **18** | 68 | <sub>Buea , Cameroon</sub> |

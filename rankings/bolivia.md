@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 944</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/vitiko98.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitiko98/kinobot"><b>vitiko98/kinobot</b></a><br><sub>World&#39;s sharpest frame generator for cinephiles</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>242</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>
@@ -769,7 +769,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
 - 85 multi-repository owners are queued for expansion.
-- **Location discovery:** term 18 of 125 in round 1.
+- **Location discovery:** term 19 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

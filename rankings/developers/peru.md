@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 863</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 871</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1271,7 +1271,7 @@
 | 621 | [Marco Aquije](https://github.com/hachikujimayoi11) <sub>&#64;hachikujimayoi11</sub> | **18** | 1 | <sub>Lima, Peru</sub> |
 | 622 | [Paul Frank](https://github.com/misaki1301) <sub>&#64;misaki1301</sub> | **17** | 156 | <sub>Lima, Peru</sub> |
 | 623 | [Luis Eduardo Farfan Melgar](https://github.com/luisfarfan) <sub>&#64;luisfarfan</sub> | **17** | 147 | <sub>Peru, Lima</sub> |
-| 624 | [Henry Keniding Tarazona Lazaro](https://github.com/Keniding) <sub>&#64;Keniding</sub> | **17** | 121 | <sub>Peru</sub> |
+| 624 | [Henry Keniding Tarazona Lazaro](https://github.com/Keniding) <sub>&#64;Keniding</sub> | **17** | 125 | <sub>Peru</sub> |
 | 625 | [Jhonnatan](https://github.com/jjhoncv) <sub>&#64;jjhoncv</sub> | **17** | 107 | <sub>Peru</sub> |
 | 626 | [RoyAndresDev](https://github.com/RoyHuamanAvila) <sub>&#64;RoyHuamanAvila</sub> | **17** | 71 | <sub>Lima, Peru</sub> |
 | 627 | [Gonzalo Galvez Cortez](https://github.com/Duvet05) <sub>&#64;Duvet05</sub> | **17** | 67 | <sub>Lima, Peru</sub> |

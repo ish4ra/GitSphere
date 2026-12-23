@@ -908,9 +908,9 @@
 | 266 | [Ajmal Shaheed](https://github.com/ajmals) <sub>&#64;ajmals</sub> | **2** | 9 | <sub>Maldives</sub> |
 | 267 | [Vints](https://github.com/itsyvintsyspider) <sub>&#64;itsyvintsyspider</sub> | **2** | 9 | <sub>Maldives</sub> |
 | 268 | [عبد الرحمن جينه](https://github.com/Rahma765) <sub>&#64;Rahma765</sub> | **2** | 9 | <sub>Maldives</sub> |
-| 269 | [Zainul-aabidheen](https://github.com/Zainul-aabidheen) <sub>&#64;Zainul-aabidheen</sub> | **2** | 8 | <sub>Maldives</sub> |
-| 270 | [Mohamed Haisham Hamid](https://github.com/mhaisham) <sub>&#64;mhaisham</sub> | **2** | 7 | <sub>Male, Maldives</sub> |
-| 271 | [saaiqSAS](https://github.com/saaiqSAS) <sub>&#64;saaiqSAS</sub> | **2** | 7 | <sub>Maldives</sub> |
+| 269 | [saaiqSAS](https://github.com/saaiqSAS) <sub>&#64;saaiqSAS</sub> | **2** | 8 | <sub>Maldives</sub> |
+| 270 | [Zainul-aabidheen](https://github.com/Zainul-aabidheen) <sub>&#64;Zainul-aabidheen</sub> | **2** | 8 | <sub>Maldives</sub> |
+| 271 | [Mohamed Haisham Hamid](https://github.com/mhaisham) <sub>&#64;mhaisham</sub> | **2** | 7 | <sub>Male, Maldives</sub> |
 | 272 | [Joshua Corda](https://github.com/cordzyy) <sub>&#64;cordzyy</sub> | **2** | 6 | <sub>Maldives</sub> |
 | 273 | [Munchy](https://github.com/munchy5132) <sub>&#64;munchy5132</sub> | **2** | 6 | <sub>Maldives</sub> |
 | 274 | [Adam Haneef](https://github.com/aadham5790) <sub>&#64;aadham5790</sub> | **2** | 5 | <sub>Maldives</sub> |

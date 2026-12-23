@@ -839,8 +839,8 @@
 | 205 | [Berkan Kütük](https://github.com/Berkanktk) <sub>&#64;Berkanktk</sub> | **186** | 42 | <sub>Copenhagen, Denmark</sub> |
 | 206 | [Martin Bengtsson](https://github.com/imabdk) <sub>&#64;imabdk</sub> | **186** | 21 | <sub>Denmark</sub> |
 | 207 | [Henrik Hauge Bjørnskov](https://github.com/henrikbjorn) <sub>&#64;henrikbjorn</sub> | **185** | 22 | <sub>Copenhagen, Denmark</sub> |
-| 208 | [Daniel Tran](https://github.com/0xdanieltran) <sub>&#64;0xdanieltran</sub> | **182** | 91 | <sub>Copenhagen, Denmark</sub> |
-| 209 | [Mads Ynddal](https://github.com/Baekalfen) <sub>&#64;Baekalfen</sub> | **182** | 60 | <sub>Denmark</sub> |
+| 208 | [Mads Ynddal](https://github.com/Baekalfen) <sub>&#64;Baekalfen</sub> | **182** | 60 | <sub>Denmark</sub> |
+| 209 | [Daniel Tran](https://github.com/0xdanieltran) <sub>&#64;0xdanieltran</sub> | **181** | 91 | <sub>Copenhagen, Denmark</sub> |
 | 210 | [Vinicius Rossado](https://github.com/vinirossado) <sub>&#64;vinirossado</sub> | **181** | 61 | <sub>Aarhus</sub> |
 | 211 | [Kræn Hansen](https://github.com/kraenhansen) <sub>&#64;kraenhansen</sub> | **180** | 149 | <sub>Roskilde, Denmark</sub> |
 | 212 | [nietras](https://github.com/nietras) <sub>&#64;nietras</sub> | **178** | 87 | <sub>Denmark</sub> |
@@ -923,8 +923,8 @@
 | 281 | [Troels Mortensen](https://github.com/TroelsMortensen) <sub>&#64;TroelsMortensen</sub> | **137** | 63 | <sub>Horsens, Denmark</sub> |
 | 282 | [Nynne Just Christoffersen](https://github.com/nynnejc) <sub>&#64;nynnejc</sub> | **137** | 50 | <sub>Copenhagen, Denmark</sub> |
 | 283 | [Jakob Miland](https://github.com/saebekassebil) <sub>&#64;saebekassebil</sub> | **137** | 45 | <sub>Copenhagen, Denmark</sub> |
-| 284 | [Ilias Chalkidis](https://github.com/iliaschalkidis) <sub>&#64;iliaschalkidis</sub> | **137** | 20 | <sub>Copenhagen</sub> |
-| 285 | [Peder Holdgaard Pedersen](https://github.com/PederHP) <sub>&#64;PederHP</sub> | **136** | 21 | <sub>Copenhagen</sub> |
+| 284 | [Peder Holdgaard Pedersen](https://github.com/PederHP) <sub>&#64;PederHP</sub> | **137** | 21 | <sub>Copenhagen</sub> |
+| 285 | [Ilias Chalkidis](https://github.com/iliaschalkidis) <sub>&#64;iliaschalkidis</sub> | **137** | 20 | <sub>Copenhagen</sub> |
 | 286 | [Thomas Mejer Hansen](https://github.com/cultpenguin) <sub>&#64;cultpenguin</sub> | **134** | 21 | <sub>Denmark</sub> |
 | 287 | [Andreas Lind](https://github.com/papandreou) <sub>&#64;papandreou</sub> | **133** | 267 | <sub>Copenhagen, Denmark</sub> |
 | 288 | [András Sándor Ács Pedersen](https://github.com/andracs) <sub>&#64;andracs</sub> | **133** | 122 | <sub>Næstved, Denmark</sub> |
@@ -1074,10 +1074,10 @@
 | 432 | [Christian Heider Lindbjerg](https://github.com/cnheider) <sub>&#64;cnheider</sub> | **94** | 944 | <sub>Denmark</sub> |
 | 433 | [Gert Goet](https://github.com/eval) <sub>&#64;eval</sub> | **94** | 133 | <sub>Aarhus</sub> |
 | 434 | [Alexander Matzen](https://github.com/amatzen) <sub>&#64;amatzen</sub> | **94** | 76 | <sub>Copenhagen, Denmark</sub> |
-| 435 | [Chris Kjær](https://github.com/chriskjaer) <sub>&#64;chriskjaer</sub> | **94** | 50 | <sub>Denmark</sub> |
-| 436 | [Martin Lund](https://github.com/lundmar) <sub>&#64;lundmar</sub> | **94** | 14 | <sub>Denmark</sub> |
-| 437 | [uStepper ApS](https://github.com/uStepperOld) <sub>&#64;uStepperOld</sub> | **94** | 0 | <sub>Denmark</sub> |
-| 438 | [Peter Theill](https://github.com/theill) <sub>&#64;theill</sub> | **93** | 77 | <sub>Copenhagen, Denmark</sub> |
+| 435 | [Martin Lund](https://github.com/lundmar) <sub>&#64;lundmar</sub> | **94** | 14 | <sub>Denmark</sub> |
+| 436 | [uStepper ApS](https://github.com/uStepperOld) <sub>&#64;uStepperOld</sub> | **94** | 0 | <sub>Denmark</sub> |
+| 437 | [Peter Theill](https://github.com/theill) <sub>&#64;theill</sub> | **93** | 77 | <sub>Copenhagen, Denmark</sub> |
+| 438 | [Chris Kjær](https://github.com/chriskjaer) <sub>&#64;chriskjaer</sub> | **93** | 50 | <sub>Denmark</sub> |
 | 439 | [Peter Štibraný](https://github.com/pstibrany) <sub>&#64;pstibrany</sub> | **93** | 37 | <sub>Denmark</sub> |
 | 440 | [Kasper Marstal](https://github.com/kaspermarstal) <sub>&#64;kaspermarstal</sub> | **93** | 14 | <sub>Copenhagen</sub> |
 | 441 | [emilbaehr](https://github.com/emilbaehr) <sub>&#64;emilbaehr</sub> | **93** | 0 | <sub>Copenhagen</sub> |

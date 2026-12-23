@@ -98,8 +98,8 @@
   {"rank":89,"id":"MDQ6VXNlcjc3ODk3MDI4","login":"BargelliSamuel","name":"Samuel Bargelli","url":"https://github.com/BargelliSamuel","avatarUrl":"https://avatars.githubusercontent.com/u/77897028?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino (RSM)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":90,"id":"MDQ6VXNlcjU3NDgxNDM4","login":"bio71","name":"Marco Biordi","url":"https://github.com/bio71","avatarUrl":"https://avatars.githubusercontent.com/u/57481438?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":91,"id":"U_kgDOBYjeVA","login":"Cetrapay","name":"CetraPay","url":"https://github.com/Cetrapay","avatarUrl":"https://avatars.githubusercontent.com/u/92855892?s=80&v=4","followers":0,"publicRepos":0,"location":"San-Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":92,"id":"U_kgDODlzmeA","login":"christian-ratiozero","name":null,"url":"https://github.com/christian-ratiozero","avatarUrl":"https://avatars.githubusercontent.com/u/240969336?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
-  {"rank":93,"id":"U_kgDOC9hWUQ","login":"danilo-jlggroup-net","name":"Danilo Ercoli","url":"https://github.com/danilo-jlggroup-net","avatarUrl":"https://avatars.githubusercontent.com/u/198727249?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
+  {"rank":92,"id":"U_kgDODlzmeA","login":"christian-ratiozero","name":null,"url":"https://github.com/christian-ratiozero","avatarUrl":"https://avatars.githubusercontent.com/u/240969336?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":93,"id":"U_kgDOC9hWUQ","login":"danilo-jlggroup-net","name":"Danilo Ercoli","url":"https://github.com/danilo-jlggroup-net","avatarUrl":"https://avatars.githubusercontent.com/u/198727249?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":94,"id":"MDQ6VXNlcjE5NTM0MTMw","login":"dbagnai","name":"Daniele Bagnai","url":"https://github.com/dbagnai","avatarUrl":"https://avatars.githubusercontent.com/u/19534130?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":95,"id":"U_kgDOD7t9lQ","login":"dercoli-robopac","name":"Dercoli","url":"https://github.com/dercoli-robopac","avatarUrl":"https://avatars.githubusercontent.com/u/263945621?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
   {"rank":96,"id":"MDQ6VXNlcjMwMzAzMDc1","login":"dribelab","name":"DRIBE SRL","url":"https://github.com/dribelab","avatarUrl":"https://avatars.githubusercontent.com/u/30303075?s=80&v=4","followers":0,"publicRepos":0,"location":"SAN MARINO","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
@@ -137,8 +137,8 @@
   {"rank":128,"id":"MDQ6VXNlcjMxNzMxOTAw","login":"TaraNico","name":"Nicola Lazzari","url":"https://github.com/TaraNico","avatarUrl":"https://avatars.githubusercontent.com/u/31731900?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":129,"id":"MDQ6VXNlcjEzODg0MDQ5","login":"willysm","name":"William","url":"https://github.com/willysm","avatarUrl":"https://avatars.githubusercontent.com/u/13884049?s=80&v=4","followers":0,"publicRepos":0,"location":"San Marino","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "dd381ce2d8fa3658",
-"updatedAt": "2026-12-23T18:19:01.000Z",
+"contentHash": "8caaa58be28324fa",
+"updatedAt": "2026-12-23T18:58:45.786Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T18:19:01.000Z"
+"generatedAt": "2026-12-23T18:58:45.786Z"
 }

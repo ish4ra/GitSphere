@@ -5,7 +5,7 @@
 "country": {"code":"AF","name":"Afghanistan","slug":"afghanistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":32,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":126,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":25,"terms":171,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":32,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":126,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":171,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOR558jA","name":"olcrtc","nameWithOwner":"openlibrecommunity/olcrtc","url":"https://github.com/openlibrecommunity/olcrtc","description":"using meet services to access web","stars":2001,"forks":179,"primaryLanguage":null,"license":null,"createdAt":"2026-04-04T21:18:39Z","pushedAt":"2026-12-13T22:38:38Z","archived":true,"owner":{"login":"openlibrecommunity","name":"openlibrecommunity","type":"Organization","url":"https://github.com/openlibrecommunity","location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNDY2NDE1NDM=","name":"meteor-rejects","nameWithOwner":"AntiCope/meteor-rejects","url":"https://github.com/AntiCope/meteor-rejects","description":"An addon to Meteor Client with features that won't be added to Meteor. Because they were either rejected or are ports from other clients.","stars":700,"forks":229,"primaryLanguage":"Java","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-03-11T09:08:21Z","pushedAt":"2026-11-29T13:12:28Z","archived":false,"owner":{"login":"AntiCope","name":"Anti Cope","type":"Organization","url":"https://github.com/AntiCope","location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDONBkJaw","name":"Calendar","nameWithOwner":"Nasratullah-Shafiq/Calendar","url":"https://github.com/Nasratullah-Shafiq/Calendar","description":null,"stars":32,"forks":0,"primaryLanguage":null,"license":{"spdxId":"GPL-3.0"},"createdAt":"2024-10-17T07:18:17Z","pushedAt":"2024-10-17T07:18:18Z","archived":false,"owner":{"login":"Nasratullah-Shafiq","name":"Nasratullah Shafiq","type":"User","url":"https://github.com/Nasratullah-Shafiq","location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOM2PHuw","name":"Course","nameWithOwner":"Nasratullah-Shafiq/Course","url":"https://github.com/Nasratullah-Shafiq/Course","description":null,"stars":32,"forks":0,"primaryLanguage":"PHP","license":{"spdxId":"GPL-3.0"},"createdAt":"2024-09-24T07:03:47Z","pushedAt":"2026-11-29T10:31:29Z","archived":false,"owner":{"login":"Nasratullah-Shafiq","name":"Nasratullah Shafiq","type":"User","url":"https://github.com/Nasratullah-Shafiq","location":"Afghanistan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "8cb4e2470d998be1",
-"updatedAt": "2026-12-23T18:19:01.000Z",
+"contentHash": "1dfb814f6953ac40",
+"updatedAt": "2026-12-23T18:58:45.786Z",
 "verifiedOn": "2026-12-15",
-"generatedAt": "2026-12-23T18:19:01.000Z"
+"generatedAt": "2026-12-23T18:58:45.786Z"
 }

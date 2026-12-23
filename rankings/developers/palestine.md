@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 801</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1312,7 +1312,7 @@
 | 662 | [khalil shreateh](https://github.com/shreateh) <sub>&#64;shreateh</sub> | **12** | 80 | <sub>Ramallah</sub> |
 | 663 | [Eng. Mohammed Mashharawi](https://github.com/Mashharawi) <sub>&#64;Mashharawi</sub> | **12** | 68 | <sub>Gaza - Palestine - No Border wi…</sub> |
 | 664 | [Ibrahim&#95;Mrq](https://github.com/ibrahim-mrq) <sub>&#64;ibrahim-mrq</sub> | **12** | 61 | <sub>Palestine - Gaza</sub> |
-| 665 | [Sobhi Ashraf](https://github.com/xsobhi) <sub>&#64;xsobhi</sub> | **12** | 59 | <sub>Palestine - Gaza</sub> |
+| 665 | [Sobhi Ashraf](https://github.com/xsobhi) <sub>&#64;xsobhi</sub> | **12** | 60 | <sub>Palestine - Gaza</sub> |
 | 666 | [Shadi Ammer Mohammed Sobhy Almohtas](https://github.com/Shadi-Almohtaseb) <sub>&#64;Shadi-Almohtaseb</sub> | **12** | 51 | <sub>Palestine</sub> |
 | 667 | [Mahmoud Ouda](https://github.com/mahmoud20212) <sub>&#64;mahmoud20212</sub> | **12** | 47 | <sub>Gaza/Palestine</sub> |
 | 668 | [Jamal Al-Kelani](https://github.com/Jamal-Alkelani) <sub>&#64;Jamal-Alkelani</sub> | **12** | 39 | <sub>Palestine</sub> |

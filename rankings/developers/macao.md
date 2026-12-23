@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><a href="https://github.com/wahengchang"><img src="https://avatars.githubusercontent.com/u/5538753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wahengchang"><b>peterchang</b></a><br><sub>&#64;wahengchang</sub></td>
 <td align="right"><b>96</b></td>
-<td align="right">323</td>
+<td align="right">326</td>
 <td><sub>macau</sub></td>
 </tr>
 <tr>

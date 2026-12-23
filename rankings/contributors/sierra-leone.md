@@ -1013,25 +1013,25 @@
 | 177 | [Nematulai Barrie](https://github.com/Christex323) <sub>&#64;Christex323</sub> | **19** | 7 | 7 | 0 | 0 |
 | 178 | [MOHAMED TIMOTHY KABBA](https://github.com/Timothy93MK) <sub>&#64;Timothy93MK</sub> | **18** | 17 | 0 | 0 | 0 |
 | 179 | [Code Mate Africa](https://github.com/CodeMateAfrica) <sub>&#64;CodeMateAfrica</sub> | **18** | 14 | 2 | 0 | 0 |
-| 180 | [NOAH](https://github.com/noahtarawallie) <sub>&#64;noahtarawallie</sub> | **18** | 13 | 0 | 0 | 0 |
-| 181 | [Ibrahim F Mansaray](https://github.com/Rahimfodmans) <sub>&#64;Rahimfodmans</sub> | **18** | 13 | 0 | 0 | 0 |
-| 182 | [Alieu Sulaiman Bangura](https://github.com/alieusbangura055-coder) <sub>&#64;alieusbangura055-coder</sub> | **18** | 10 | 0 | 0 | 0 |
-| 183 | [Gilbert Fullah](https://github.com/gilbertfullah) <sub>&#64;gilbertfullah</sub> | **17** | 17 | 0 | 0 | 0 |
-| 184 | [Abu Bakarr Samura](https://github.com/sidiksam) <sub>&#64;sidiksam</sub> | **17** | 15 | 0 | 0 | 0 |
-| 185 | [Bob Davies](https://github.com/bobdavies) <sub>&#64;bobdavies</sub> | **17** | 14 | 1 | 0 | 0 |
-| 186 | [Wisdom Femi Kayode](https://github.com/Wisdom-Kayode) <sub>&#64;Wisdom-Kayode</sub> | **17** | 14 | 0 | 0 | 0 |
-| 187 | [Alhaji Sedek Sawaneh](https://github.com/sawanehsedek) <sub>&#64;sawanehsedek</sub> | **17** | 13 | 0 | 0 | 0 |
-| 188 | [PROSPER](https://github.com/Alfredprosper) <sub>&#64;Alfredprosper</sub> | **17** | 11 | 0 | 0 | 0 |
-| 189 | [Christian Lalugba](https://github.com/christianlalugba) <sub>&#64;christianlalugba</sub> | **17** | 11 | 0 | 0 | 0 |
-| 190 | [Dazai](https://github.com/naiahcom-regent-news-team) <sub>&#64;naiahcom-regent-news-team</sub> | **16** | 16 | 0 | 0 | 0 |
-| 191 | [Bobson D Tech Savvy](https://github.com/BobsonDTechSavvy) <sub>&#64;BobsonDTechSavvy</sub> | **16** | 14 | 0 | 0 | 0 |
-| 192 | [Emmanuel Lahai](https://github.com/lemmani) <sub>&#64;lemmani</sub> | **15** | 12 | 0 | 0 | 0 |
-| 193 | [Alfred Simeon Bockarie](https://github.com/alfredsimeon) <sub>&#64;alfredsimeon</sub> | **15** | 11 | 0 | 0 | 0 |
-| 194 | [Sheku Isaac koroma](https://github.com/Sheku001) <sub>&#64;Sheku001</sub> | **15** | 10 | 0 | 0 | 0 |
-| 195 | [Victor Walker](https://github.com/victorwalker-builds) <sub>&#64;victorwalker-builds</sub> | **15** | 9 | 0 | 0 | 0 |
-| 196 | [Emm Forster](https://github.com/Emmie05) <sub>&#64;Emmie05</sub> | **14** | 14 | 0 | 0 | 0 |
-| 197 | [MOMOH KARGBO](https://github.com/MAK1026) <sub>&#64;MAK1026</sub> | **14** | 13 | 0 | 0 | 0 |
-| 198 | [Eka Ponkratova](https://github.com/eponkratova) <sub>&#64;eponkratova</sub> | **14** | 12 | 0 | 0 | 0 |
+| 180 | [Ibrahim F Mansaray](https://github.com/Rahimfodmans) <sub>&#64;Rahimfodmans</sub> | **18** | 13 | 0 | 0 | 0 |
+| 181 | [Alieu Sulaiman Bangura](https://github.com/alieusbangura055-coder) <sub>&#64;alieusbangura055-coder</sub> | **18** | 10 | 0 | 0 | 0 |
+| 182 | [Gilbert Fullah](https://github.com/gilbertfullah) <sub>&#64;gilbertfullah</sub> | **17** | 17 | 0 | 0 | 0 |
+| 183 | [Abu Bakarr Samura](https://github.com/sidiksam) <sub>&#64;sidiksam</sub> | **17** | 15 | 0 | 0 | 0 |
+| 184 | [Bob Davies](https://github.com/bobdavies) <sub>&#64;bobdavies</sub> | **17** | 14 | 1 | 0 | 0 |
+| 185 | [Wisdom Femi Kayode](https://github.com/Wisdom-Kayode) <sub>&#64;Wisdom-Kayode</sub> | **17** | 14 | 0 | 0 | 0 |
+| 186 | [Alhaji Sedek Sawaneh](https://github.com/sawanehsedek) <sub>&#64;sawanehsedek</sub> | **17** | 13 | 0 | 0 | 0 |
+| 187 | [PROSPER](https://github.com/Alfredprosper) <sub>&#64;Alfredprosper</sub> | **17** | 11 | 0 | 0 | 0 |
+| 188 | [Christian Lalugba](https://github.com/christianlalugba) <sub>&#64;christianlalugba</sub> | **17** | 11 | 0 | 0 | 0 |
+| 189 | [Dazai](https://github.com/naiahcom-regent-news-team) <sub>&#64;naiahcom-regent-news-team</sub> | **16** | 16 | 0 | 0 | 0 |
+| 190 | [Bobson D Tech Savvy](https://github.com/BobsonDTechSavvy) <sub>&#64;BobsonDTechSavvy</sub> | **16** | 14 | 0 | 0 | 0 |
+| 191 | [Emmanuel Lahai](https://github.com/lemmani) <sub>&#64;lemmani</sub> | **15** | 12 | 0 | 0 | 0 |
+| 192 | [Alfred Simeon Bockarie](https://github.com/alfredsimeon) <sub>&#64;alfredsimeon</sub> | **15** | 11 | 0 | 0 | 0 |
+| 193 | [Sheku Isaac koroma](https://github.com/Sheku001) <sub>&#64;Sheku001</sub> | **15** | 10 | 0 | 0 | 0 |
+| 194 | [Victor Walker](https://github.com/victorwalker-builds) <sub>&#64;victorwalker-builds</sub> | **15** | 9 | 0 | 0 | 0 |
+| 195 | [Emm Forster](https://github.com/Emmie05) <sub>&#64;Emmie05</sub> | **14** | 14 | 0 | 0 | 0 |
+| 196 | [MOMOH KARGBO](https://github.com/MAK1026) <sub>&#64;MAK1026</sub> | **14** | 13 | 0 | 0 | 0 |
+| 197 | [Eka Ponkratova](https://github.com/eponkratova) <sub>&#64;eponkratova</sub> | **14** | 12 | 0 | 0 | 0 |
+| 198 | [NOAH](https://github.com/noahtarawallie) <sub>&#64;noahtarawallie</sub> | **14** | 10 | 0 | 0 | 0 |
 | 199 | [Simeon Michael](https://github.com/simeonmichael) <sub>&#64;simeonmichael</sub> | **14** | 8 | 2 | 0 | 0 |
 | 200 | [Francis Bangura](https://github.com/butagreeza) <sub>&#64;butagreeza</sub> | **14** | 0 | 0 | 0 | 1 |
 | 201 | [James Foday Conteh](https://github.com/JamesJamie007) <sub>&#64;JamesJamie007</sub> | **13** | 11 | 0 | 0 | 0 |

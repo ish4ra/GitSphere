@@ -192,59 +192,59 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><a href="https://github.com/kourouma1"><img src="https://avatars.githubusercontent.com/u/155449430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kourouma1"><b>K0URX&#95;Technologue</b></a><br><sub>&#64;kourouma1</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">26</td>
+<td><sub>Guinée Conakry</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><a href="https://github.com/seriadiallo"><img src="https://avatars.githubusercontent.com/u/46747970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seriadiallo"><b>Sadialiou Diallo</b></a><br><sub>&#64;seriadiallo</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">26</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/ouryhub"><img src="https://avatars.githubusercontent.com/u/102315283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouryhub"><b>OURY BARRY</b></a><br><sub>&#64;ouryhub</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">11</td>
 <td><sub>Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/mohdiarra"><img src="https://avatars.githubusercontent.com/u/2895123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohdiarra"><b>Mohamed Diarra</b></a><br><sub>&#64;mohdiarra</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td><sub>Conakry, Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Zakui"><img src="https://avatars.githubusercontent.com/u/17543818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zakui"><b>Jules Thea</b></a><br><sub>&#64;Zakui</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">50</td>
 <td><sub>Guinea, Conakry</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/baldehalfa"><img src="https://avatars.githubusercontent.com/u/60265937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baldehalfa"><b>Mamadou Alpha Hawa Balde</b></a><br><sub>&#64;baldehalfa</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">37</td>
 <td><sub>Conakry, Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Morymirco"><img src="https://avatars.githubusercontent.com/u/141506529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morymirco"><b>Mory Mirco Koulibaly</b></a><br><sub>&#64;Morymirco</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">83</td>
 <td><sub>Conakry,Guinéé</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/GYOM15"><img src="https://avatars.githubusercontent.com/u/116668599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GYOM15"><b>Guy Olivier Millimouno</b></a><br><sub>&#64;GYOM15</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">34</td>
 <td><sub>Guinea/Conakry</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/kourouma1"><img src="https://avatars.githubusercontent.com/u/155449430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kourouma1"><b>K0URX&#95;Technologue</b></a><br><sub>&#64;kourouma1</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">25</td>
-<td><sub>Guinée Conakry</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/DialloDBA"><img src="https://avatars.githubusercontent.com/u/101409767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DialloDBA"><b>DialloDBA</b></a><br><sub>&#64;DialloDBA</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><sub>Guinée Conakry</sub></td>
 </tr>
 <tr>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Pricemou Cece Djibril](https://github.com/Cecedjibrilpricemou) <sub>&#64;Cecedjibrilpricemou</sub> | **2** | 30 | <sub>Conakry Kipe</sub> |
-| 102 | [BEAVOGUI](https://github.com/Alfredveve) <sub>&#64;Alfredveve</sub> | **2** | 29 | <sub>Conakry, Kagbélen</sub> |
-| 103 | [Ousmane Keira](https://github.com/Keira224) <sub>&#64;Keira224</sub> | **2** | 27 | <sub>Guinée, Conakry</sub> |
+| 101 | [BEAVOGUI](https://github.com/Alfredveve) <sub>&#64;Alfredveve</sub> | **2** | 29 | <sub>Conakry, Kagbélen</sub> |
+| 102 | [Ousmane Keira](https://github.com/Keira224) <sub>&#64;Keira224</sub> | **2** | 27 | <sub>Guinée, Conakry</sub> |
+| 103 | [Pricemou Cece Djibril](https://github.com/Cecedjibrilpricemou) <sub>&#64;Cecedjibrilpricemou</sub> | **2** | 26 | <sub>Conakry Kipe</sub> |
 | 104 | [aqiang](https://github.com/salvzi) <sub>&#64;salvzi</sub> | **2** | 24 | <sub>Guinea</sub> |
 | 105 | [MAMADI FOFANA](https://github.com/mfofanagn) <sub>&#64;mfofanagn</sub> | **2** | 22 | <sub>Guinee/Conakry</sub> |
 | 106 | [Amadou Kourahoye](https://github.com/Kourahoye) <sub>&#64;Kourahoye</sub> | **2** | 20 | <sub>Conakry</sub> |
@@ -1190,7 +1190,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Conakry | 189 | ████████ | #3 <a href="https://github.com/camara94">&#64;camara94</a> |
-| Guinée Conakry | 33 | █▍ | #32 <a href="https://github.com/kourouma1">&#64;kourouma1</a> |
+| Guinée Conakry | 33 | █▍ | #25 <a href="https://github.com/kourouma1">&#64;kourouma1</a> |
 | Guinée | 32 | █▍ | #1 <a href="https://github.com/SouleymaneSy7">&#64;SouleymaneSy7</a> |
 | Guinee | 24 | █ | #78 <a href="https://github.com/elhadjmamadou">&#64;elhadjmamadou</a> |
 | Guinea Conakry | 11 | ▌ | #46 <a href="https://github.com/EORBAH">&#64;EORBAH</a> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>186</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>186</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GM.json">JSON</a>
 
 </div>
 
@@ -701,15 +701,6 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/bachie-star"><img src="https://avatars.githubusercontent.com/u/219581888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bachie-star"><b>Bachie I Sissoko</b></a><br><sub>&#64;bachie-star · 0 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">19</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/lamal-debug"><img src="https://avatars.githubusercontent.com/u/270674333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lamal-debug"><b>Lamin Saidy</b></a><br><sub>&#64;lamal-debug · 1 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">8</td>
@@ -718,7 +709,7 @@
 <td align="right">19</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/ModouLaminJoof"><img src="https://avatars.githubusercontent.com/u/207341285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ModouLaminJoof"><b>Modou Lamin Joof</b></a><br><sub>&#64;ModouLaminJoof · 3 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">23</td>
@@ -727,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/westbrookDomz"><img src="https://avatars.githubusercontent.com/u/102415140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/westbrookDomz"><b>Dominion</b></a><br><sub>&#64;westbrookDomz · 1 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">20</td>
@@ -736,12 +727,21 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/utg-itca"><img src="https://avatars.githubusercontent.com/u/224470596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utg-itca"><b>Information Technology Communication Association (ITCA)</b></a><br><sub>&#64;utg-itca · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">20</td>
 <td align="right">7</td>
 <td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">80</td>
+<td><a href="https://github.com/bachie-star"><img src="https://avatars.githubusercontent.com/u/219581888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bachie-star"><b>Bachie I Sissoko</b></a><br><sub>&#64;bachie-star · 0 followers</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -1067,7 +1067,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Joofy JOOF](https://github.com/sansa) <sub>&#64;sansa</sub> | **57** | #16 |
-| 🥈 | [Lamin Saidy](https://github.com/lamal-debug) <sub>&#64;lamal-debug</sub> | **19** | #77 |
+| 🥈 | [Lamin Saidy](https://github.com/lamal-debug) <sub>&#64;lamal-debug</sub> | **19** | #76 |
 | 🥉 | [Karamo](https://github.com/pabicamz) <sub>&#64;pabicamz</sub> | **8** | #14 |
 | 4 | [Abdoelnaser M Degoot](https://github.com/Degoot-AM) <sub>&#64;Degoot-AM</sub> | **8** | #24 |
 | 5 | [Touray Mahammed](https://github.com/medmaha) <sub>&#64;medmaha</sub> | **5** | #9 |

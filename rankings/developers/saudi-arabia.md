@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><a href="https://github.com/sja-thedude"><img src="https://avatars.githubusercontent.com/u/70269507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sja-thedude"><b>Syeda Juveria Afreen</b></a><br><sub>&#64;sja-thedude</sub></td>
 <td align="right"><b>183</b></td>
-<td align="right">135</td>
+<td align="right">136</td>
 <td><sub>Jeddah, Saudi Arabia</sub></td>
 </tr>
 <tr>
@@ -857,7 +857,7 @@
 | 223 | [Dev-Salem](https://github.com/Dev-Salem) <sub>&#64;Dev-Salem</sub> | **66** | 30 | <sub>Saudi Arabia</sub> |
 | 224 | [Ph33r](https://github.com/Ph33rr) <sub>&#64;Ph33rr</sub> | **66** | 14 | <sub>Jeddah, Saudi Arabia</sub> |
 | 225 | [Raed A](https://github.com/cenrak) <sub>&#64;cenrak</sub> | **66** | 7 | <sub>Riyadh, Saudi Arabia</sub> |
-| 226 | [Dilsher Balouch](https://github.com/DilsherB) <sub>&#64;DilsherB</sub> | **65** | 91 | <sub>A Pakistani living at Al-Khobar…</sub> |
+| 226 | [Dilsher Balouch](https://github.com/DilsherB) <sub>&#64;DilsherB</sub> | **65** | 92 | <sub>A Pakistani living at Al-Khobar…</sub> |
 | 227 | [Mohamed Sabil](https://github.com/mohamedsabil83) <sub>&#64;mohamedsabil83</sub> | **65** | 81 | <sub>Saudi Arabia</sub> |
 | 228 | [Sumer Ahmed](https://github.com/sumer5020) <sub>&#64;sumer5020</sub> | **65** | 34 | <sub>Jeddah, Saudi Arabia</sub> |
 | 229 | [Temesgen Gebregorgis](https://github.com/TEMESGEN-G25) <sub>&#64;TEMESGEN-G25</sub> | **64** | 64 | <sub>Jeddah, Saudi Arabia</sub> |

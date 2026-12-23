@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/EricNyongolo"><img src="https://avatars.githubusercontent.com/u/138389427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EricNyongolo"><b>Eric Nyongolo</b></a><br><sub>&#64;EricNyongolo</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">5</td>
-<td><sub>Bujumbura</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/KennyChrisUmurundi"><img src="https://avatars.githubusercontent.com/u/47476612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KennyChrisUmurundi"><b>Kenny Chris Ndayikengurukiye</b></a><br><sub>&#64;KennyChrisUmurundi</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/ngchrbn"><img src="https://avatars.githubusercontent.com/u/62961025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ngchrbn"><b>Guy Cherubin</b></a><br><sub>&#64;ngchrbn</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">61</td>
 <td><sub>Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/sopranoelfuego"><img src="https://avatars.githubusercontent.com/u/57959419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sopranoelfuego"><b>aubinishimwe</b></a><br><sub>&#64;sopranoelfuego</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">44</td>
 <td><sub>burundi,bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/ricaNga"><img src="https://avatars.githubusercontent.com/u/27896099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ricaNga"><b>Erica NGABIRE</b></a><br><sub>&#64;ricaNga</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">24</td>
 <td><sub>Bujumbura</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/ahmadwarren"><img src="https://avatars.githubusercontent.com/u/98389879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmadwarren"><b>Ahmad</b></a><br><sub>&#64;ahmadwarren</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">13</td>
 <td><sub>Bujumura,Burundi</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/ndayealain123"><img src="https://avatars.githubusercontent.com/u/98638975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ndayealain123"><b>alainndaye</b></a><br><sub>&#64;ndayealain123</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
 <td><sub>Bujumbura, Burundi</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/abrahamuller"><img src="https://avatars.githubusercontent.com/u/97728660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abrahamuller"><b>Abraham Muller</b></a><br><sub>&#64;abrahamuller</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">5</td>
+<td><sub>Bujumbura</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Abraham Muller](https://github.com/abrahamuller) <sub>&#64;abrahamuller</sub> | **8** | 5 | <sub>Bujumbura</sub> |
+| 101 | [Eric Nyongolo](https://github.com/EricNyongolo) <sub>&#64;EricNyongolo</sub> | **8** | 5 | <sub>Bujumbura</sub> |
 | 102 | [Gatare](https://github.com/gatareleo) <sub>&#64;gatareleo</sub> | **8** | 5 | <sub>Burundi</sub> |
 | 103 | [MUGISHA Pacifique](https://github.com/Pacifique257) <sub>&#64;Pacifique257</sub> | **8** | 5 | <sub>GITEGA, BURUNDI</sub> |
 | 104 | [benny ikona](https://github.com/bennywiz) <sub>&#64;bennywiz</sub> | **8** | 4 | <sub>Bujumbura - Burundi</sub> |

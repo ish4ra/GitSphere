@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 665</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 666</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><img src="https://github.com/biantsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biantsh/mesa"><b>biantsh/mesa</b></a><br><sub>Local semantic file search. Find documents, images, audio and videos by meaning.</sub></td>
 <td align="right"><b>242</b></td>
-<td align="right">15</td>
+<td align="right">16</td>
 <td>Rust</td>
 </tr>
 <tr>

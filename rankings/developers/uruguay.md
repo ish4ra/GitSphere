@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 768</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;38k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UY.json">JSON</a>
 
 </div>
 
@@ -980,38 +980,38 @@
 | 338 | [Facu](https://github.com/Facundoblanco10) <sub>&#64;Facundoblanco10</sub> | **27** | 32 | <sub>Uruguay</sub> |
 | 339 | [Estéfano Bargas](https://github.com/xqft) <sub>&#64;xqft</sub> | **27** | 31 | <sub>Uruguay</sub> |
 | 340 | [Gustavo Sequeira](https://github.com/tavofigse) <sub>&#64;tavofigse</sub> | **27** | 29 | <sub>Montevideo, Uruguay</sub> |
-| 341 | [Lautaro Illa](https://github.com/Lautaro1387) <sub>&#64;Lautaro1387</sub> | **27** | 22 | <sub>Canelones, Uruguay</sub> |
-| 342 | [Eduardo Veiga](https://github.com/cinemascop89) <sub>&#64;cinemascop89</sub> | **27** | 20 | <sub>montevideo, Uruguay</sub> |
-| 343 | [Iván Baldo](https://github.com/ivanbaldo) <sub>&#64;ivanbaldo</sub> | **27** | 11 | <sub>Montevideo, Uruguay</sub> |
-| 344 | [Richard Pias](https://github.com/rpias) <sub>&#64;rpias</sub> | **27** | 11 | <sub>Montevideo - Uruguay</sub> |
-| 345 | [Mauricio](https://github.com/MauriMiguez) <sub>&#64;MauriMiguez</sub> | **27** | 9 | <sub>Uruguay</sub> |
-| 346 | [Nicolas Orefice](https://github.com/norefice) <sub>&#64;norefice</sub> | **27** | 9 | <sub>Montevideo, Uruguay</sub> |
-| 347 | [Pablo Soto](https://github.com/psoto) <sub>&#64;psoto</sub> | **27** | 7 | <sub>Montevideo, Uruguay</sub> |
-| 348 | [Santiago Góngora](https://github.com/sgongora27) <sub>&#64;sgongora27</sub> | **27** | 7 | <sub>Montevideo, Uruguay</sub> |
-| 349 | [Alejandro Fernández](https://github.com/fernandez-alejandro) <sub>&#64;fernandez-alejandro</sub> | **27** | 1 | <sub>Montevideo, Uruguay</sub> |
-| 350 | [Alejamdro](https://github.com/devstromo) <sub>&#64;devstromo</sub> | **26** | 45 | <sub>Montevideo, Uruguay</sub> |
-| 351 | [Berna Gonzalez](https://github.com/bernabe9) <sub>&#64;bernabe9</sub> | **26** | 44 | <sub>Montevideo, Uruguay</sub> |
-| 352 | [Ismael Ambrosi](https://github.com/iambrosi) <sub>&#64;iambrosi</sub> | **26** | 43 | <sub>Montevideo, Uruguay</sub> |
-| 353 | [Mauricio Cousillas](https://github.com/mcousillas6) <sub>&#64;mcousillas6</sub> | **26** | 35 | <sub>Uruguay</sub> |
-| 354 | [Pablo Vilas](https://github.com/pablovilas) <sub>&#64;pablovilas</sub> | **26** | 33 | <sub>Montevideo, Uruguay</sub> |
-| 355 | [Martin](https://github.com/martinrios-dev) <sub>&#64;martinrios-dev</sub> | **26** | 23 | <sub>Montevideo, Uruguay</sub> |
-| 356 | [Victor Stone](https://github.com/victor-stone) <sub>&#64;victor-stone</sub> | **26** | 21 | <sub>Uruguay</sub> |
-| 357 | [Mati](https://github.com/matieme) <sub>&#64;matieme</sub> | **26** | 20 | <sub>Uruguay, Montevideo</sub> |
-| 358 | [Tomas Amado](https://github.com/tomasamado97) <sub>&#64;tomasamado97</sub> | **26** | 8 | <sub>Uruguay, Montevideo</sub> |
-| 359 | [F121Live](https://github.com/F121Live) <sub>&#64;F121Live</sub> | **26** | 7 | <sub>Uruguay</sub> |
-| 360 | [Felipe Cabezudo](https://github.com/felipekb) <sub>&#64;felipekb</sub> | **26** | 7 | <sub>Montevideo, Uruguay</sub> |
-| 361 | [Jorge Ferreira](https://github.com/Porotof) <sub>&#64;Porotof</sub> | **26** | 7 | <sub>Uruguay</sub> |
-| 362 | [Franco Bottero](https://github.com/francobottero) <sub>&#64;francobottero</sub> | **26** | 2 | <sub>Montevideo, Uruguay</sub> |
-| 363 | [Bruno Cattáneo](https://github.com/bcattaneo) <sub>&#64;bcattaneo</sub> | **25** | 133 | <sub>Uruguay</sub> |
-| 364 | [Max Techera](https://github.com/maxtechera) <sub>&#64;maxtechera</sub> | **25** | 74 | <sub>Montevideo, Uruguay</sub> |
-| 365 | [Wuilliam Lacruz](https://github.com/wuilliam321) <sub>&#64;wuilliam321</sub> | **25** | 74 | <sub>Montevideo, Uruguay</sub> |
-| 366 | [Santiago](https://github.com/sanei1509) <sub>&#64;sanei1509</sub> | **25** | 69 | <sub>Montevideo, Uruguay</sub> |
-| 367 | [Sebastian Borrazas](https://github.com/sborrazas) <sub>&#64;sborrazas</sub> | **25** | 42 | <sub>Montevideo, Uruguay</sub> |
-| 368 | [Fabián Delgado](https://github.com/fabdelgado) <sub>&#64;fabdelgado</sub> | **25** | 31 | <sub>Uruguay</sub> |
-| 369 | [Mauro Loprete](https://github.com/mauroloprete) <sub>&#64;mauroloprete</sub> | **25** | 28 | <sub>Montevideo, Uruguay</sub> |
-| 370 | [Juan Oliú](https://github.com/jmoliugp) <sub>&#64;jmoliugp</sub> | **25** | 26 | <sub>Uruguay</sub> |
-| 371 | [Sol Puente](https://github.com/solp22) <sub>&#64;solp22</sub> | **25** | 25 | <sub>Montevideo, Uruguay</sub> |
-| 372 | [Wilmer Blanco](https://github.com/wilmer2000) <sub>&#64;wilmer2000</sub> | **25** | 24 | <sub>Montevideo, Uruguay</sub> |
+| 341 | [Wilmer Blanco](https://github.com/wilmer2000) <sub>&#64;wilmer2000</sub> | **27** | 24 | <sub>Montevideo, Uruguay</sub> |
+| 342 | [Lautaro Illa](https://github.com/Lautaro1387) <sub>&#64;Lautaro1387</sub> | **27** | 22 | <sub>Canelones, Uruguay</sub> |
+| 343 | [Eduardo Veiga](https://github.com/cinemascop89) <sub>&#64;cinemascop89</sub> | **27** | 20 | <sub>montevideo, Uruguay</sub> |
+| 344 | [Iván Baldo](https://github.com/ivanbaldo) <sub>&#64;ivanbaldo</sub> | **27** | 11 | <sub>Montevideo, Uruguay</sub> |
+| 345 | [Richard Pias](https://github.com/rpias) <sub>&#64;rpias</sub> | **27** | 11 | <sub>Montevideo - Uruguay</sub> |
+| 346 | [Mauricio](https://github.com/MauriMiguez) <sub>&#64;MauriMiguez</sub> | **27** | 9 | <sub>Uruguay</sub> |
+| 347 | [Nicolas Orefice](https://github.com/norefice) <sub>&#64;norefice</sub> | **27** | 9 | <sub>Montevideo, Uruguay</sub> |
+| 348 | [Pablo Soto](https://github.com/psoto) <sub>&#64;psoto</sub> | **27** | 7 | <sub>Montevideo, Uruguay</sub> |
+| 349 | [Santiago Góngora](https://github.com/sgongora27) <sub>&#64;sgongora27</sub> | **27** | 7 | <sub>Montevideo, Uruguay</sub> |
+| 350 | [Alejandro Fernández](https://github.com/fernandez-alejandro) <sub>&#64;fernandez-alejandro</sub> | **27** | 1 | <sub>Montevideo, Uruguay</sub> |
+| 351 | [Alejamdro](https://github.com/devstromo) <sub>&#64;devstromo</sub> | **26** | 45 | <sub>Montevideo, Uruguay</sub> |
+| 352 | [Berna Gonzalez](https://github.com/bernabe9) <sub>&#64;bernabe9</sub> | **26** | 44 | <sub>Montevideo, Uruguay</sub> |
+| 353 | [Ismael Ambrosi](https://github.com/iambrosi) <sub>&#64;iambrosi</sub> | **26** | 43 | <sub>Montevideo, Uruguay</sub> |
+| 354 | [Mauricio Cousillas](https://github.com/mcousillas6) <sub>&#64;mcousillas6</sub> | **26** | 35 | <sub>Uruguay</sub> |
+| 355 | [Pablo Vilas](https://github.com/pablovilas) <sub>&#64;pablovilas</sub> | **26** | 33 | <sub>Montevideo, Uruguay</sub> |
+| 356 | [Martin](https://github.com/martinrios-dev) <sub>&#64;martinrios-dev</sub> | **26** | 23 | <sub>Montevideo, Uruguay</sub> |
+| 357 | [Victor Stone](https://github.com/victor-stone) <sub>&#64;victor-stone</sub> | **26** | 21 | <sub>Uruguay</sub> |
+| 358 | [Mati](https://github.com/matieme) <sub>&#64;matieme</sub> | **26** | 20 | <sub>Uruguay, Montevideo</sub> |
+| 359 | [Tomas Amado](https://github.com/tomasamado97) <sub>&#64;tomasamado97</sub> | **26** | 8 | <sub>Uruguay, Montevideo</sub> |
+| 360 | [F121Live](https://github.com/F121Live) <sub>&#64;F121Live</sub> | **26** | 7 | <sub>Uruguay</sub> |
+| 361 | [Felipe Cabezudo](https://github.com/felipekb) <sub>&#64;felipekb</sub> | **26** | 7 | <sub>Montevideo, Uruguay</sub> |
+| 362 | [Jorge Ferreira](https://github.com/Porotof) <sub>&#64;Porotof</sub> | **26** | 7 | <sub>Uruguay</sub> |
+| 363 | [Franco Bottero](https://github.com/francobottero) <sub>&#64;francobottero</sub> | **26** | 2 | <sub>Montevideo, Uruguay</sub> |
+| 364 | [Bruno Cattáneo](https://github.com/bcattaneo) <sub>&#64;bcattaneo</sub> | **25** | 133 | <sub>Uruguay</sub> |
+| 365 | [Max Techera](https://github.com/maxtechera) <sub>&#64;maxtechera</sub> | **25** | 74 | <sub>Montevideo, Uruguay</sub> |
+| 366 | [Wuilliam Lacruz](https://github.com/wuilliam321) <sub>&#64;wuilliam321</sub> | **25** | 74 | <sub>Montevideo, Uruguay</sub> |
+| 367 | [Santiago](https://github.com/sanei1509) <sub>&#64;sanei1509</sub> | **25** | 69 | <sub>Montevideo, Uruguay</sub> |
+| 368 | [Sebastian Borrazas](https://github.com/sborrazas) <sub>&#64;sborrazas</sub> | **25** | 42 | <sub>Montevideo, Uruguay</sub> |
+| 369 | [Fabián Delgado](https://github.com/fabdelgado) <sub>&#64;fabdelgado</sub> | **25** | 31 | <sub>Uruguay</sub> |
+| 370 | [Mauro Loprete](https://github.com/mauroloprete) <sub>&#64;mauroloprete</sub> | **25** | 28 | <sub>Montevideo, Uruguay</sub> |
+| 371 | [Juan Oliú](https://github.com/jmoliugp) <sub>&#64;jmoliugp</sub> | **25** | 26 | <sub>Uruguay</sub> |
+| 372 | [Sol Puente](https://github.com/solp22) <sub>&#64;solp22</sub> | **25** | 25 | <sub>Montevideo, Uruguay</sub> |
 | 373 | [Agustin](https://github.com/AgustinH09) <sub>&#64;AgustinH09</sub> | **25** | 14 | <sub>Montevideo, Uruguay</sub> |
 | 374 | [Facundo Arancet Iza](https://github.com/cantuccis) <sub>&#64;cantuccis</sub> | **25** | 13 | <sub>Uruguay</sub> |
 | 375 | [Pi0h1](https://github.com/Pi0h1) <sub>&#64;Pi0h1</sub> | **25** | 10 | <sub>Uruguay</sub> |

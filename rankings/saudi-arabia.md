@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><img src="https://github.com/xsoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsoh/moment-hijri"><b>xsoh/moment-hijri</b></a><br><sub>A Hijri calendar (Based on Umm al-Qura calculations) plugin for moment.js</sub></td>
 <td align="right"><b>231</b></td>
-<td align="right">88</td>
+<td align="right">87</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -6,9 +6,9 @@
 "terms": {"count":154,"fingerprint":"154:d51c2bc5"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Algeria","kind":"organizations","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T16:37:52.377Z","stats":{"splits":1}},
+"active": {"term":"Algeria","kind":"organizations","queue":[{"metric":[6250001,12500000],"created":null,"cursor":null,"page":1},{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T16:37:52.377Z","stats":{"splits":4,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":295,"pages":256,"accounts":11431},
+"stats": {"requests":301,"pages":259,"accounts":11431},
 "updatedAt": "2026-12-23T16:37:52.377Z"
 }

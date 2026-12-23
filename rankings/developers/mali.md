@@ -199,23 +199,23 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/dmbaye"><img src="https://avatars.githubusercontent.com/u/6240798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmbaye"><b>Djibril M&#39;Baye</b></a><br><sub>&#64;dmbaye</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">6</td>
-<td><sub>Mali</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/koneke55"><img src="https://avatars.githubusercontent.com/u/139575233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koneke55"><b>कोनेके</b></a><br><sub>&#64;koneke55</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">33</td>
 <td><sub>Bamako, Mali</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/FatouDev02"><img src="https://avatars.githubusercontent.com/u/104140386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FatouDev02"><b>FatouDev02</b></a><br><sub>&#64;FatouDev02</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">27</td>
+<td><sub>Mali</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/dmbaye"><img src="https://avatars.githubusercontent.com/u/6240798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dmbaye"><b>Djibril M&#39;Baye</b></a><br><sub>&#64;dmbaye</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">6</td>
 <td><sub>Mali</sub></td>
 </tr>
 <tr>

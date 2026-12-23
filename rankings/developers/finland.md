@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Asabeneh"><img src="https://avatars.githubusercontent.com/u/9008063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asabeneh"><b>Asabeneh</b></a><br><sub>&#64;Asabeneh</sub></td>
-<td align="right"><b>22,700</b></td>
+<td align="right"><b>22,704</b></td>
 <td align="right">205</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/youssefHosni"><img src="https://avatars.githubusercontent.com/u/72076328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/youssefHosni"><b>Youssef Hosni</b></a><br><sub>&#64;youssefHosni</sub></td>
-<td align="right"><b>4,096</b></td>
+<td align="right"><b>4,095</b></td>
 <td align="right">80</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/teropa"><img src="https://avatars.githubusercontent.com/u/47968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teropa"><b>Tero Parviainen</b></a><br><sub>&#64;teropa</sub></td>
-<td align="right"><b>1,362</b></td>
+<td align="right"><b>1,361</b></td>
 <td align="right">120</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -833,11 +833,11 @@
 | 199 | [Artur Signell](https://github.com/Artur-) <sub>&#64;Artur-</sub> | **186** | 448 | <sub>Turku, Finland</sub> |
 | 200 | [Dmitry Kan](https://github.com/DmitryKey) <sub>&#64;DmitryKey</sub> | **186** | 53 | <sub>Espoo, Finland</sub> |
 | 201 | [Ari Arnbjörnsson](https://github.com/Flassari) <sub>&#64;Flassari</sub> | **186** | 22 | <sub>Helsinki, Finland</sub> |
-| 202 | [Jani Anttonen](https://github.com/JaniAnttonen) <sub>&#64;JaniAnttonen</sub> | **185** | 59 | <sub>Turku, Finland</sub> |
+| 202 | [GQ](https://github.com/gq23401) <sub>&#64;gq23401</sub> | **186** | 22 | <sub>Helsinki</sub> |
 | 203 | [Andy Shevchenko](https://github.com/andy-shev) <sub>&#64;andy-shev</sub> | **185** | 19 | <sub>Espoo, Finland</sub> |
-| 204 | [Jari Oksanen](https://github.com/jarioksa) <sub>&#64;jarioksa</sub> | **184** | 44 | <sub>Helsinki, Finland</sub> |
-| 205 | [Inan Evin](https://github.com/inanevin) <sub>&#64;inanevin</sub> | **184** | 32 | <sub>Helsinki, Finland</sub> |
-| 206 | [GQ](https://github.com/gq23401) <sub>&#64;gq23401</sub> | **184** | 22 | <sub>Helsinki</sub> |
+| 204 | [Jani Anttonen](https://github.com/JaniAnttonen) <sub>&#64;JaniAnttonen</sub> | **184** | 59 | <sub>Turku, Finland</sub> |
+| 205 | [Jari Oksanen](https://github.com/jarioksa) <sub>&#64;jarioksa</sub> | **184** | 44 | <sub>Helsinki, Finland</sub> |
+| 206 | [Inan Evin](https://github.com/inanevin) <sub>&#64;inanevin</sub> | **184** | 32 | <sub>Helsinki, Finland</sub> |
 | 207 | [Vincent Cantin](https://github.com/green-coder) <sub>&#64;green-coder</sub> | **183** | 29 | <sub>Tampere, Finland</sub> |
 | 208 | [Mikael Sand](https://github.com/msand) <sub>&#64;msand</sub> | **182** | 174 | <sub>Finland</sub> |
 | 209 | [Leo Lahti](https://github.com/antagomir) <sub>&#64;antagomir</sub> | **181** | 23 | <sub>Finland</sub> |
@@ -1049,15 +1049,15 @@
 | 407 | [Dániel Szabó](https://github.com/szabodanika) <sub>&#64;szabodanika</sub> | **98** | 65 | <sub>Oulu, Finland</sub> |
 | 408 | [Wesley Moses](https://github.com/wes337) <sub>&#64;wes337</sub> | **98** | 56 | <sub>Helsinki, Finland</sub> |
 | 409 | [Ari Palo](https://github.com/aripalo) <sub>&#64;aripalo</sub> | **98** | 51 | <sub>Finland</sub> |
-| 410 | [Jouni Helske](https://github.com/helske) <sub>&#64;helske</sub> | **97** | 61 | <sub>Finland</sub> |
-| 411 | [Okko Hakola](https://github.com/hakolao) <sub>&#64;hakolao</sub> | **97** | 46 | <sub>Helsinki, Finland</sub> |
-| 412 | [Janne Sinivirta](https://github.com/vertti) <sub>&#64;vertti</sub> | **97** | 43 | <sub>Finland</sub> |
-| 413 | [Konstantinos Drossos](https://github.com/dr-costas) <sub>&#64;dr-costas</sub> | **97** | 34 | <sub>Finland</sub> |
-| 414 | [Roni Väyrynen](https://github.com/ronivay) <sub>&#64;ronivay</sub> | **97** | 17 | <sub>Järvenpää, Finland</sub> |
-| 415 | [Pauli Ojala](https://github.com/pojala) <sub>&#64;pojala</sub> | **97** | 10 | <sub>Helsinki, Finland</sub> |
-| 416 | [Tatu Tarvainen](https://github.com/tatut) <sub>&#64;tatut</sub> | **96** | 122 | <sub>Oulu, Finland</sub> |
-| 417 | [Denis Demchenko](https://github.com/lancedikson) <sub>&#64;lancedikson</sub> | **96** | 94 | <sub>Helsinki, Finland</sub> |
-| 418 | [Andrew Quinn](https://github.com/hiAndrewQuinn) <sub>&#64;hiAndrewQuinn</sub> | **96** | 87 | <sub>Finland</sub> |
+| 410 | [Andrew Quinn](https://github.com/hiAndrewQuinn) <sub>&#64;hiAndrewQuinn</sub> | **97** | 87 | <sub>Finland</sub> |
+| 411 | [Jouni Helske](https://github.com/helske) <sub>&#64;helske</sub> | **97** | 61 | <sub>Finland</sub> |
+| 412 | [Okko Hakola](https://github.com/hakolao) <sub>&#64;hakolao</sub> | **97** | 46 | <sub>Helsinki, Finland</sub> |
+| 413 | [Janne Sinivirta](https://github.com/vertti) <sub>&#64;vertti</sub> | **97** | 43 | <sub>Finland</sub> |
+| 414 | [Konstantinos Drossos](https://github.com/dr-costas) <sub>&#64;dr-costas</sub> | **97** | 34 | <sub>Finland</sub> |
+| 415 | [Roni Väyrynen](https://github.com/ronivay) <sub>&#64;ronivay</sub> | **97** | 17 | <sub>Järvenpää, Finland</sub> |
+| 416 | [Pauli Ojala](https://github.com/pojala) <sub>&#64;pojala</sub> | **97** | 10 | <sub>Helsinki, Finland</sub> |
+| 417 | [Tatu Tarvainen](https://github.com/tatut) <sub>&#64;tatut</sub> | **96** | 122 | <sub>Oulu, Finland</sub> |
+| 418 | [Denis Demchenko](https://github.com/lancedikson) <sub>&#64;lancedikson</sub> | **96** | 94 | <sub>Helsinki, Finland</sub> |
 | 419 | [Jon Gretar Borgthorsson](https://github.com/JonGretar) <sub>&#64;JonGretar</sub> | **96** | 45 | <sub>The woods, Finland</sub> |
 | 420 | [Julia Persidskaia](https://github.com/ipersids) <sub>&#64;ipersids</sub> | **96** | 16 | <sub>Helsinki, Finland</sub> |
 | 421 | [Quoc-Anh Nguyen](https://github.com/imcvampire) <sub>&#64;imcvampire</sub> | **95** | 182 | <sub>Helsinki, Finland</sub> |

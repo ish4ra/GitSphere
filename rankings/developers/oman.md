@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 742</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1096,14 +1096,14 @@
 | 454 | [Shahad Al Habsi](https://github.com/Shahad-Alhabsi) <sub>&#64;Shahad-Alhabsi</sub> | **4** | 6 | <sub>Muscat, Oman</sub> |
 | 455 | [Abdulrahman Afify](https://github.com/Abdulrahman3fify) <sub>&#64;Abdulrahman3fify</sub> | **4** | 5 | <sub>Muscat, Oman</sub> |
 | 456 | [Omar Faroque](https://github.com/FaroqueTech0) <sub>&#64;FaroqueTech0</sub> | **4** | 5 | <sub>Oman, Muscat</sub> |
-| 457 | [Mahmood Al-Abri](https://github.com/mahmoodoom) <sub>&#64;mahmoodoom</sub> | **4** | 5 | <sub>Oman</sub> |
-| 458 | [Ministry Of Manpower Open Data Portal](https://github.com/manpowerinnovations) <sub>&#64;manpowerinnovations</sub> | **4** | 4 | <sub>Oman - Muscat</sub> |
-| 459 | [Noof .&#95;.](https://github.com/noof29) <sub>&#64;noof29</sub> | **4** | 4 | <sub>Oman</sub> |
-| 460 | [Mohammed Altoubi](https://github.com/Altoubi) <sub>&#64;Altoubi</sub> | **4** | 3 | <sub>Oman</sub> |
-| 461 | [Fatemeh Arabi](https://github.com/FatemehArabi860303) <sub>&#64;FatemehArabi860303</sub> | **4** | 3 | <sub>Muscat,Oman</sub> |
-| 462 | [Hamed Alzarai](https://github.com/Hamedzarai) <sub>&#64;Hamedzarai</sub> | **4** | 3 | <sub>Oman</sub> |
-| 463 | [Mansoor Qurishi](https://github.com/manqur) <sub>&#64;manqur</sub> | **4** | 3 | <sub>Oman</sub> |
-| 464 | [Sultan Al Habsi](https://github.com/sultanAlhabsi) <sub>&#64;sultanAlhabsi</sub> | **4** | 3 | <sub>OMAN</sub> |
+| 457 | [Hamed Alzarai](https://github.com/Hamedzarai) <sub>&#64;Hamedzarai</sub> | **4** | 5 | <sub>Oman</sub> |
+| 458 | [Mahmood Al-Abri](https://github.com/mahmoodoom) <sub>&#64;mahmoodoom</sub> | **4** | 5 | <sub>Oman</sub> |
+| 459 | [Ministry Of Manpower Open Data Portal](https://github.com/manpowerinnovations) <sub>&#64;manpowerinnovations</sub> | **4** | 4 | <sub>Oman - Muscat</sub> |
+| 460 | [Noof .&#95;.](https://github.com/noof29) <sub>&#64;noof29</sub> | **4** | 4 | <sub>Oman</sub> |
+| 461 | [Sultan Al Habsi](https://github.com/sultanAlhabsi) <sub>&#64;sultanAlhabsi</sub> | **4** | 4 | <sub>OMAN</sub> |
+| 462 | [Mohammed Altoubi](https://github.com/Altoubi) <sub>&#64;Altoubi</sub> | **4** | 3 | <sub>Oman</sub> |
+| 463 | [Fatemeh Arabi](https://github.com/FatemehArabi860303) <sub>&#64;FatemehArabi860303</sub> | **4** | 3 | <sub>Muscat,Oman</sub> |
+| 464 | [Mansoor Qurishi](https://github.com/manqur) <sub>&#64;manqur</sub> | **4** | 3 | <sub>Oman</sub> |
 | 465 | [Hamed](https://github.com/HamedHumaid) <sub>&#64;HamedHumaid</sub> | **4** | 2 | <sub>Oman</sub> |
 | 466 | [Heydar Dasoomi](https://github.com/heydardsm) <sub>&#64;heydardsm</sub> | **4** | 2 | <sub>Oman</sub> |
 | 467 | [Saber Al Habsi](https://github.com/mrwheelz) <sub>&#64;mrwheelz</sub> | **4** | 2 | <sub>Oman, Muscat.</sub> |
@@ -1672,7 +1672,7 @@
 | Muscat - Oman | 10 | ▍ | #109 <a href="https://github.com/Raqiya-AlMoqbali">&#64;Raqiya-AlMoqbali</a> |
 | Oman Muscat | 8 | ▎ | #103 <a href="https://github.com/SultanMuqimi">&#64;SultanMuqimi</a> |
 | Sohar | 8 | ▎ | #148 <a href="https://github.com/Monther-Abu-Abedalla">&#64;Monther-Abu-Abedalla</a> |
-| Oman - Muscat | 6 | ▎ | #458 <a href="https://github.com/manpowerinnovations">&#64;manpowerinnovations</a> |
+| Oman - Muscat | 6 | ▎ | #459 <a href="https://github.com/manpowerinnovations">&#64;manpowerinnovations</a> |
 | Salalah | 5 | ▏ | #17 <a href="https://github.com/Fahad-Al-Maashani">&#64;Fahad-Al-Maashani</a> |
 | عمان | 4 | ▏ | #706 <a href="https://github.com/0792842584">&#64;0792842584</a> |
 | Muscat-Oman | 3 | ▏ | #140 <a href="https://github.com/ferial29">&#64;ferial29</a> |

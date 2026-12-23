@@ -5,7 +5,7 @@
 "country": {"code":"AZ","name":"Azerbaijan","slug":"azerbaijan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":41,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":42,"terms":185,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":41,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":45,"terms":185,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKUt_Hg","name":"invoify","nameWithOwner":"al1abb/invoify","url":"https://github.com/al1abb/invoify","description":"An invoice generator app built using Next.js, Typescript, and Shadcn","stars":6414,"forks":761,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2023-09-17T16:56:48Z","pushedAt":"2026-08-24T02:55:34Z","archived":false,"owner":{"login":"al1abb","name":"Ali Abbasov","type":"User","url":"https://github.com/al1abb","location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDOLQWt4Q","name":"ScrewFast","nameWithOwner":"mearashadowfax/ScrewFast","url":"https://github.com/mearashadowfax/ScrewFast","description":"Open-source Astro website template with sleek, customizable TailwindCSS components","stars":1459,"forks":393,"primaryLanguage":"Astro","license":{"spdxId":"MIT"},"createdAt":"2024-02-09T23:52:17Z","pushedAt":"2026-12-21T10:21:01Z","archived":false,"owner":{"login":"mearashadowfax","name":"Emil Gulamov","type":"User","url":"https://github.com/mearashadowfax","location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMjI2NTk2NzQ=","name":"stemmer","nameWithOwner":"aznlp/stemmer","url":"https://github.com/aznlp/stemmer","description":"Stemmer for Azerbaijani Language","stars":41,"forks":10,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2018-02-23T18:45:48Z","pushedAt":"2020-09-27T13:49:49Z","archived":false,"owner":{"login":"aznlp","name":"Azerbaijani NLP","type":"Organization","url":"https://github.com/aznlp","location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOQkKD8Q","name":"Cinemax-CMP","nameWithOwner":"AfigAliyev/Cinemax-CMP","url":"https://github.com/AfigAliyev/Cinemax-CMP","description":"Cinemax is a Movies & TV Shows application for Android and iOS, built with Compose Multiplatform.","stars":41,"forks":9,"primaryLanguage":"Kotlin","license":{"spdxId":"Apache-2.0"},"createdAt":"2025-12-07T11:42:51Z","pushedAt":"2026-12-20T21:53:20Z","archived":false,"owner":{"login":"AfigAliyev","name":"Afig Aliyev","type":"User","url":"https://github.com/AfigAliyev","location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "4ee08469d3bb1d7c",
-"updatedAt": "2026-12-23T17:01:22.540Z",
+"contentHash": "a71bd2eea2271165",
+"updatedAt": "2026-12-23T18:58:45.786Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T17:01:22.540Z"
+"generatedAt": "2026-12-23T18:58:45.786Z"
 }

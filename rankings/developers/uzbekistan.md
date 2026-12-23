@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 821</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 828</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -416,17 +416,17 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/unbrokencivilization"><img src="https://avatars.githubusercontent.com/u/51368522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unbrokencivilization"><b>Ibrohim</b></a><br><sub>&#64;unbrokencivilization</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">50</td>
-<td><sub>Tashkent, Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">58</td>
 <td><a href="https://github.com/Dostonjon21"><img src="https://avatars.githubusercontent.com/u/191857958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dostonjon21"><b>Doston12</b></a><br><sub>&#64;Dostonjon21</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">30</td>
 <td><sub>Karshi,Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><a href="https://github.com/unbrokencivilization"><img src="https://avatars.githubusercontent.com/u/51368522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unbrokencivilization"><b>Ibrohim</b></a><br><sub>&#64;unbrokencivilization</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">50</td>
+<td><sub>Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/Mrprogrammer201"><img src="https://avatars.githubusercontent.com/u/158126630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mrprogrammer201"><b>Samvel Mirzoyants</b></a><br><sub>&#64;Mrprogrammer201</sub></td>
-<td align="right"><b>181</b></td>
+<td align="right"><b>179</b></td>
 <td align="right">0</td>
 <td><sub>Uzbekistan/Tashkent</sub></td>
 </tr>

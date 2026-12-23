@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
+| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 578</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/mrdiin"><img src="https://avatars.githubusercontent.com/u/57068426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdiin"><b>Botshelo Brandon Tidimalo</b></a><br><sub>&#64;mrdiin</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">32</td>
-<td><sub>Gaborone</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/Laomoalosi"><img src="https://avatars.githubusercontent.com/u/36770604?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Laomoalosi"><b>Laone Moalosi</b></a><br><sub>&#64;Laomoalosi</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">27</td>
 <td><sub>Gaborone, Botswana</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/mrdiin"><img src="https://avatars.githubusercontent.com/u/57068426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrdiin"><b>Botshelo Brandon Tidimalo</b></a><br><sub>&#64;mrdiin</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">32</td>
+<td><sub>Gaborone</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><a href="https://github.com/Batoli19"><img src="https://avatars.githubusercontent.com/u/166249151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Batoli19"><b>future</b></a><br><sub>&#64;Batoli19</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><sub>Gaborone</sub></td>
 </tr>
 <tr>
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,346 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 107 of 118 in round 1.
+- **Location discovery:** term 110 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

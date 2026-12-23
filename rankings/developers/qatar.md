@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 736</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 739</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -759,13 +759,13 @@
 | 125 | [Wafa Waheeda Syed](https://github.com/WafaWaheedaS) <sub>&#64;WafaWaheedaS</sub> | **16** | 17 | <sub>Doha, Qatar</sub> |
 | 126 | [Muhammad Imran](https://github.com/imran15) <sub>&#64;imran15</sub> | **16** | 11 | <sub>Qatar</sub> |
 | 127 | [Karim&#95;Itani](https://github.com/karimitanii) <sub>&#64;karimitanii</sub> | **16** | 5 | <sub>Doha,Qatar</sub> |
-| 128 | [Amine Khaldi](https://github.com/aminecodes) <sub>&#64;aminecodes</sub> | **16** | 4 | <sub>Qatar</sub> |
-| 129 | [Aadhil](https://github.com/aadhilpm) <sub>&#64;aadhilpm</sub> | **15** | 172 | <sub>Qatar</sub> |
-| 130 | [Vinayak Sable](https://github.com/vinayaksable2399) <sub>&#64;vinayaksable2399</sub> | **15** | 33 | <sub>Doha, Qatar</sub> |
-| 131 | [Waleed Aamer](https://github.com/drmaly) <sub>&#64;drmaly</sub> | **15** | 30 | <sub>Qatar</sub> |
-| 132 | [Muhammad Tanweer](https://github.com/tanweerdev) <sub>&#64;tanweerdev</sub> | **15** | 26 | <sub>Doha, Qatar</sub> |
-| 133 | [Omar Shafie](https://github.com/OmarShafie) <sub>&#64;OmarShafie</sub> | **15** | 15 | <sub>Doha, Qatar</sub> |
-| 134 | [Luca Bondi](https://github.com/luca-bondi) <sub>&#64;luca-bondi</sub> | **15** | 7 | <sub>Doha, Qatar</sub> |
+| 128 | [Aadhil](https://github.com/aadhilpm) <sub>&#64;aadhilpm</sub> | **15** | 172 | <sub>Qatar</sub> |
+| 129 | [Vinayak Sable](https://github.com/vinayaksable2399) <sub>&#64;vinayaksable2399</sub> | **15** | 33 | <sub>Doha, Qatar</sub> |
+| 130 | [Waleed Aamer](https://github.com/drmaly) <sub>&#64;drmaly</sub> | **15** | 30 | <sub>Qatar</sub> |
+| 131 | [Muhammad Tanweer](https://github.com/tanweerdev) <sub>&#64;tanweerdev</sub> | **15** | 26 | <sub>Doha, Qatar</sub> |
+| 132 | [Omar Shafie](https://github.com/OmarShafie) <sub>&#64;OmarShafie</sub> | **15** | 15 | <sub>Doha, Qatar</sub> |
+| 133 | [Luca Bondi](https://github.com/luca-bondi) <sub>&#64;luca-bondi</sub> | **15** | 7 | <sub>Doha, Qatar</sub> |
+| 134 | [Amine Khaldi](https://github.com/aminecodes) <sub>&#64;aminecodes</sub> | **15** | 4 | <sub>Qatar</sub> |
 | 135 | [Ashhad](https://github.com/ashhadulislam) <sub>&#64;ashhadulislam</sub> | **14** | 129 | <sub>Doha, Qatar</sub> |
 | 136 | [Hussain Aminu](https://github.com/hussain4real) <sub>&#64;hussain4real</sub> | **14** | 62 | <sub>Doha, Qatar</sub> |
 | 137 | [Motasim Emad](https://github.com/MotasimEmad) <sub>&#64;MotasimEmad</sub> | **14** | 62 | <sub>Doha, Qatar</sub> |

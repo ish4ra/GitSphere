@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 849</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 857</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/hassansaker"><img src="https://avatars.githubusercontent.com/u/156579985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassansaker"><b>hassansaker</b></a><br><sub>&#64;hassansaker</sub></td>
-<td align="right"><b>188</b></td>
+<td align="right"><b>185</b></td>
 <td align="right">27</td>
 <td><sub>Damascus</sub></td>
 </tr>
@@ -1388,7 +1388,7 @@
 | 738 | [Ammar Alibrahim](https://github.com/Ammaralibrahim) <sub>&#64;Ammaralibrahim</sub> | **3** | 50 | <sub>Damascus, Syria</sub> |
 | 739 | [إياد الفواز](https://github.com/iyadfawwaz) <sub>&#64;iyadfawwaz</sub> | **3** | 50 | <sub>سوريا</sub> |
 | 740 | [Riyad Al-Ali](https://github.com/Riyadhalali) <sub>&#64;Riyadhalali</sub> | **3** | 46 | <sub>HAMA</sub> |
-| 741 | [Yazan-Alsamman](https://github.com/yazan-alsamman) <sub>&#64;yazan-alsamman</sub> | **3** | 40 | <sub>Syria</sub> |
+| 741 | [Yazan-Alsamman](https://github.com/yazan-alsamman) <sub>&#64;yazan-alsamman</sub> | **3** | 41 | <sub>Syria</sub> |
 | 742 | [aaref shami](https://github.com/aaref-sh) <sub>&#64;aaref-sh</sub> | **3** | 39 | <sub>Syria - Hama</sub> |
 | 743 | [Mohammad Ismaeel](https://github.com/ab3adel) <sub>&#64;ab3adel</sub> | **3** | 36 | <sub>Syria/Tartous/ Banias</sub> |
 | 744 | [Ahmad Darwesh](https://github.com/ahmaddarwesh) <sub>&#64;ahmaddarwesh</sub> | **3** | 36 | <sub>Damascus - Syria</sub> |

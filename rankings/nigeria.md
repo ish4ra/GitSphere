@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><img src="https://github.com/Bennykillua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bennykillua/Getting-started-in-Technical-Writing"><b>Bennykillua/Getting-started-in-Technical-Writing</b></a><br><sub>A compilation of useful resources for anyone who wants to get started in technical writing.</sub></td>
 <td align="right"><b>238</b></td>
-<td align="right">71</td>
+<td align="right">72</td>
 <td>—</td>
 </tr>
 <tr>

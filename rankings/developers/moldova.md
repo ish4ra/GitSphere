@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 757</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 764</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -101,31 +101,31 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/MihaiCulbida"><img src="https://avatars.githubusercontent.com/u/206561296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MihaiCulbida"><b>Michael</b></a><br><sub>&#64;MihaiCulbida</sub></td>
+<td align="right"><b>189</b></td>
+<td align="right">28</td>
+<td><sub>Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/steevehook"><img src="https://avatars.githubusercontent.com/u/16312516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steevehook"><b>Steve Hook</b></a><br><sub>&#64;steevehook</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">38</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/Ywxig"><img src="https://avatars.githubusercontent.com/u/82500877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ywxig"><b>Ywxig</b></a><br><sub>&#64;Ywxig</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">23</td>
 <td><sub>Moldova Chisinau</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/vova07"><img src="https://avatars.githubusercontent.com/u/2714082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vova07"><b>Vasile C.</b></a><br><sub>&#64;vova07</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">23</td>
 <td><sub>Chișinău, Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/MihaiCulbida"><img src="https://avatars.githubusercontent.com/u/206561296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MihaiCulbida"><b>Michael</b></a><br><sub>&#64;MihaiCulbida</sub></td>
-<td align="right"><b>170</b></td>
-<td align="right">28</td>
-<td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -1667,10 +1667,10 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Chisinau | 250 | ████████ | #5 <a href="https://github.com/nickmessing">&#64;nickmessing</a> |
-| Chișinău | 96 | ███▏ | #14 <a href="https://github.com/vova07">&#64;vova07</a> |
+| Chișinău | 96 | ███▏ | #15 <a href="https://github.com/vova07">&#64;vova07</a> |
 | Tiraspol | 25 | ▊ | #9 <a href="https://github.com/Eclips4">&#64;Eclips4</a> |
 | Balti | 9 | ▎ | #104 <a href="https://github.com/evgeniycheban">&#64;evgeniycheban</a> |
-| Moldova Chisinau | 5 | ▏ | #13 <a href="https://github.com/Ywxig">&#64;Ywxig</a> |
+| Moldova Chisinau | 5 | ▏ | #14 <a href="https://github.com/Ywxig">&#64;Ywxig</a> |
 | Chisinau Moldova | 5 | ▏ | #23 <a href="https://github.com/Ernest96">&#64;Ernest96</a> |
 | Cahul | 5 | ▏ | #88 <a href="https://github.com/padure">&#64;padure</a> |
 | Republica Moldova | 4 | ▏ | #7 <a href="https://github.com/mgutu">&#64;mgutu</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 740</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 743</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/salvatoretrimarchi"><img src="https://avatars.githubusercontent.com/u/7822884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salvatoretrimarchi"><b>Salvatore Josue Trimarchi Pinto</b></a><br><sub>&#64;salvatoretrimarchi</sub></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>183</b></td>
 <td align="right">235</td>
 <td><sub>Honduras</sub></td>
 </tr>
@@ -514,23 +514,23 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/JoshuaMc1"><img src="https://avatars.githubusercontent.com/u/86990609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshuaMc1"><b>Joshua David Mclean Escaleras</b></a><br><sub>&#64;JoshuaMc1</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">52</td>
-<td><sub>Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/jufergom"><img src="https://avatars.githubusercontent.com/u/25398656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jufergom"><b>Julio Gomez</b></a><br><sub>&#64;jufergom</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">31</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/edygg"><img src="https://avatars.githubusercontent.com/u/1943459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edygg"><b>Edilson Fernando Gonzalez</b></a><br><sub>&#64;edygg</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">88</td>
+<td><sub>Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/JoshuaMc1"><img src="https://avatars.githubusercontent.com/u/86990609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoshuaMc1"><b>Joshua David Mclean Escaleras</b></a><br><sub>&#64;JoshuaMc1</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">52</td>
 <td><sub>Honduras</sub></td>
 </tr>
 <tr>

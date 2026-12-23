@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -959,7 +959,7 @@
 | 317 | [Marlen Ormonbaev](https://github.com/Marrlenns) <sub>&#64;Marrlenns</sub> | **15** | 25 | <sub>Bishkek</sub> |
 | 318 | [Kunduz](https://github.com/KunduzNbkva) <sub>&#64;KunduzNbkva</sub> | **15** | 22 | <sub>Bishkek</sub> |
 | 319 | [Shaiyrgul](https://github.com/ShaiyrgulManapova) <sub>&#64;ShaiyrgulManapova</sub> | **15** | 22 | <sub>Bishkek/Kyrgyzstan</sub> |
-| 320 | [Adilet Batyrov](https://github.com/adiletbtrv) <sub>&#64;adiletbtrv</sub> | **15** | 20 | <sub>Kyrgyzstan</sub> |
+| 320 | [Adilet Batyrov](https://github.com/adiletbtrv) <sub>&#64;adiletbtrv</sub> | **15** | 21 | <sub>Kyrgyzstan</sub> |
 | 321 | [Aidana Akimova](https://github.com/adnakimova) <sub>&#64;adnakimova</sub> | **15** | 19 | <sub>Kyrgyzstan/Bishkek</sub> |
 | 322 | [Kirill Efimov](https://github.com/efimovx) <sub>&#64;efimovx</sub> | **15** | 17 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 323 | [Saadat Orozova](https://github.com/kysaadatlie) <sub>&#64;kysaadatlie</sub> | **15** | 16 | <sub>Bishkek</sub> |

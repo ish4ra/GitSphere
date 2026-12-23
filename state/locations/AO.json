@@ -6,9 +6,9 @@
 "terms": {"count":134,"fingerprint":"134:8ed7d82e"},
 "termIndex": 19,
 "specIndex": 0,
-"active": {"term":"Luanda","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T08:35:12.309Z","stats":{"splits":27,"leaves":26,"pages":58}},
+"active": {"term":"Luanda","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-02T00:26:25Z","2026-12-21T08:35:12Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-11T16:17:37Z","2022-03-02T00:26:24Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-11T16:17:36Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T08:35:12.309Z","stats":{"splits":29,"leaves":27,"pages":62}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":300,"pages":242,"accounts":8042},
+"stats": {"requests":306,"pages":246,"accounts":8197},
 "updatedAt": "2026-12-21T08:35:12.309Z"
 }

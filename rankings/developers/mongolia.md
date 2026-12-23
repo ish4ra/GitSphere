@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 660</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 666</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1019,8 +1019,8 @@
 | 377 | [Dorjnyam](https://github.com/Dorjnyam) <sub>&#64;Dorjnyam</sub> | **4** | 43 | <sub>Mongolia</sub> |
 | 378 | [Ganzorig](https://github.com/Ganzorig2022) <sub>&#64;Ganzorig2022</sub> | **4** | 42 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 379 | [Myagmarsuren](https://github.com/Miigaarino) <sub>&#64;Miigaarino</sub> | **4** | 42 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 380 | [Usukhbayar Idertsog](https://github.com/atuuuuuuu) <sub>&#64;atuuuuuuu</sub> | **4** | 34 | <sub>Ulaanbaatar</sub> |
-| 381 | [Hugo](https://github.com/Orgilsaikhan) <sub>&#64;Orgilsaikhan</sub> | **4** | 33 | <sub>Ulanbator, Mongolia</sub> |
+| 380 | [Hugo](https://github.com/Orgilsaikhan) <sub>&#64;Orgilsaikhan</sub> | **4** | 35 | <sub>Ulanbator, Mongolia</sub> |
+| 381 | [Usukhbayar Idertsog](https://github.com/atuuuuuuu) <sub>&#64;atuuuuuuu</sub> | **4** | 34 | <sub>Ulaanbaatar</sub> |
 | 382 | [Delgermurun](https://github.com/Deegiimurun) <sub>&#64;Deegiimurun</sub> | **4** | 32 | <sub>Mongolia</sub> |
 | 383 | [mnkhbldd](https://github.com/mnkhbldd) <sub>&#64;mnkhbldd</sub> | **4** | 26 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 384 | [Monho12](https://github.com/Monho12) <sub>&#64;Monho12</sub> | **4** | 26 | <sub>Ulaanbaatar, Mongolia</sub> |
@@ -1672,7 +1672,7 @@
 | UB | 13 | ▎ | #252 <a href="https://github.com/gantulgats">&#64;gantulgats</a> |
 | Ulan-Bator | 5 | ▏ | #77 <a href="https://github.com/Zolboo21">&#64;Zolboo21</a> |
 | Erdenet | 5 | ▏ | #83 <a href="https://github.com/atuvshinjargal">&#64;atuvshinjargal</a> |
-| Ulanbator | 4 | ▏ | #381 <a href="https://github.com/Orgilsaikhan">&#64;Orgilsaikhan</a> |
+| Ulanbator | 4 | ▏ | #380 <a href="https://github.com/Orgilsaikhan">&#64;Orgilsaikhan</a> |
 | UB Mongolia | 3 | ▏ | #49 <a href="https://github.com/nyamba">&#64;nyamba</a> |
 | Ulan Bator | 3 | ▏ | #251 <a href="https://github.com/idax-exchange">&#64;idax-exchange</a> |
 
