@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 711</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/asgeirtj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asgeirtj/system_prompts_leaks"><b>asgeirtj/system&#95;prompts&#95;leaks</b></a><br><sub>Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full,…</sub></td>
-<td align="right"><b>75,000</b></td>
-<td align="right">12,213</td>
+<td align="right"><b>75,058</b></td>
+<td align="right">12,216</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/unidoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unidoc/unipdf-examples"><b>unidoc/unipdf-examples</b></a><br><sub>Examples for creating and processing PDF files with UniPDF https://github.com/unidoc/unipdf</sub></td>
 <td align="right"><b>306</b></td>
-<td align="right">105</td>
+<td align="right">104</td>
 <td>Go</td>
 </tr>
 <tr>

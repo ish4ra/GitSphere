@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 692</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/ignaciogarcia-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ignaciogarcia-dev/walty"><b>ignaciogarcia-dev/walty</b></a><br><sub>On-chain crypto payment platform for individuals and businesses.</sub></td>
-<td align="right"><b>328</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/linus-torvalds-skills"><b>leopiney/linus-torvalds-skills</b></a><br><sub>A single CLAUDE.md file to improve Claude Code behavior, derived from Linus Torvalds&#39; observations on coding pitfalls.</sub></td>
-<td align="right"><b>306</b></td>
+<td align="right"><b>305</b></td>
 <td align="right">12</td>
 <td>—</td>
 </tr>

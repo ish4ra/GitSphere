@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 910</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 912</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/D4Vinci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/D4Vinci/Scrapling"><b>D4Vinci/Scrapling</b></a><br><sub>🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don&#39;t be shy,…</sub></td>
-<td align="right"><b>110,182</b></td>
-<td align="right">11,630</td>
+<td align="right"><b>110,278</b></td>
+<td align="right">11,642</td>
 <td>Python</td>
 </tr>
 <tr>

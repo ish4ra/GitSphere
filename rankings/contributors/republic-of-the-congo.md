@@ -1122,15 +1122,15 @@
 | 278 | [Aristide Ngoma](https://github.com/Fischer9624) <sub>&#64;Fischer9624</sub> | **13** | 9 | 0 | 0 | 0 |
 | 279 | [Salemond Rodel Bakouma](https://github.com/salemonrodelbakouma-commits) <sub>&#64;salemonrodelbakouma-commits</sub> | **13** | 9 | 0 | 0 | 0 |
 | 280 | [Arsene Maloba](https://github.com/Setpars) <sub>&#64;Setpars</sub> | **13** | 8 | 1 | 0 | 0 |
-| 281 | [MESSI MBOLA](https://github.com/messimbola54-collab) <sub>&#64;messimbola54-collab</sub> | **13** | 7 | 0 | 0 | 0 |
-| 282 | [chanaapp](https://github.com/schanazemmanuelbondo-arch) <sub>&#64;schanazemmanuelbondo-arch</sub> | **13** | 7 | 0 | 0 | 0 |
-| 283 | [jack l&#39;éventreur](https://github.com/skinuchiwa-star) <sub>&#64;skinuchiwa-star</sub> | **13** | 5 | 1 | 0 | 0 |
-| 284 | [Richard Sumuni](https://github.com/RichardSUMUNI) <sub>&#64;RichardSUMUNI</sub> | **12** | 11 | 0 | 0 | 0 |
-| 285 | [Dieuveil Mikengue](https://github.com/dieuveilmikengue) <sub>&#64;dieuveilmikengue</sub> | **12** | 10 | 0 | 0 | 0 |
-| 286 | [BM VXS](https://github.com/bryan-vxs) <sub>&#64;bryan-vxs</sub> | **12** | 10 | 0 | 0 | 0 |
-| 287 | [Rabby Boussa](https://github.com/rabbyboussa) <sub>&#64;rabbyboussa</sub> | **12** | 9 | 1 | 0 | 0 |
-| 288 | [dany chibululanda](https://github.com/danychibox) <sub>&#64;danychibox</sub> | **12** | 9 | 0 | 0 | 0 |
-| 289 | [Réel Rodelvi BAKISSI](https://github.com/bakissireel-source) <sub>&#64;bakissireel-source</sub> | **12** | 8 | 1 | 0 | 0 |
+| 281 | [chanaapp](https://github.com/schanazemmanuelbondo-arch) <sub>&#64;schanazemmanuelbondo-arch</sub> | **13** | 7 | 0 | 0 | 0 |
+| 282 | [jack l&#39;éventreur](https://github.com/skinuchiwa-star) <sub>&#64;skinuchiwa-star</sub> | **13** | 5 | 1 | 0 | 0 |
+| 283 | [Richard Sumuni](https://github.com/RichardSUMUNI) <sub>&#64;RichardSUMUNI</sub> | **12** | 11 | 0 | 0 | 0 |
+| 284 | [Dieuveil Mikengue](https://github.com/dieuveilmikengue) <sub>&#64;dieuveilmikengue</sub> | **12** | 10 | 0 | 0 | 0 |
+| 285 | [BM VXS](https://github.com/bryan-vxs) <sub>&#64;bryan-vxs</sub> | **12** | 10 | 0 | 0 | 0 |
+| 286 | [Rabby Boussa](https://github.com/rabbyboussa) <sub>&#64;rabbyboussa</sub> | **12** | 9 | 1 | 0 | 0 |
+| 287 | [dany chibululanda](https://github.com/danychibox) <sub>&#64;danychibox</sub> | **12** | 9 | 0 | 0 | 0 |
+| 288 | [Réel Rodelvi BAKISSI](https://github.com/bakissireel-source) <sub>&#64;bakissireel-source</sub> | **12** | 8 | 1 | 0 | 0 |
+| 289 | [MESSI MBOLA](https://github.com/messimbola54-collab) <sub>&#64;messimbola54-collab</sub> | **12** | 7 | 0 | 0 | 0 |
 | 290 | [PRAKASH BISHT](https://github.com/prakashbisht1641993-byte) <sub>&#64;prakashbisht1641993-byte</sub> | **12** | 3 | 0 | 0 | 0 |
 | 291 | [seleshabani](https://github.com/seleshabani) <sub>&#64;seleshabani</sub> | **11** | 9 | 0 | 0 | 0 |
 | 292 | [Samuel](https://github.com/official-samiko) <sub>&#64;official-samiko</sub> | **11** | 9 | 0 | 0 | 0 |
@@ -1452,7 +1452,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 972 of 1,016 discovered developers (44 awaiting measurement).
+- **Measured:** 974 of 1,016 discovered developers (42 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

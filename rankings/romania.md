@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 837</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;480k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;481k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RO.json">JSON</a>
 
 </div>
 
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/florinpop17.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/florinpop17/app-ideas"><b>florinpop17/app-ideas</b></a><br><sub>A Collection of application ideas which can be used to improve your coding skills.</sub></td>
-<td align="right"><b>98,966</b></td>
-<td align="right">10,659</td>
+<td align="right"><b>99,022</b></td>
+<td align="right">10,667</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/react-bits"><b>DavidHDev/react-bits</b></a><br><sub>The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building stan…</sub></td>
-<td align="right"><b>54,744</b></td>
-<td align="right">2,808</td>
+<td align="right"><b>54,857</b></td>
+<td align="right">2,816</td>
 <td>JavaScript</td>
 </tr>
 <tr>

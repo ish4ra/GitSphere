@@ -6,9 +6,9 @@
 "terms": {"count":135,"fingerprint":"135:1400dde9"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Lithuania","kind":"organizations","queue":[{"metric":[48829,97656],"created":null,"cursor":null,"page":1},{"metric":[0,48828],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T06:09:25.180Z","stats":{"splits":11,"leaves":10,"pages":10}},
+"active": {"term":"Lithuania","kind":"organizations","queue":[{"metric":[6104,12207],"created":null,"cursor":null,"page":1},{"metric":[0,6103],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T06:09:25.180Z","stats":{"splits":14,"leaves":13,"pages":13}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":256,"pages":211,"accounts":8815},
+"stats": {"requests":262,"pages":214,"accounts":8815},
 "updatedAt": "2026-12-22T06:09:25.180Z"
 }

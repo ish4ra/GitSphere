@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 914</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;136k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;136k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NG.json">JSON</a>
 
 </div>
 
@@ -473,23 +473,23 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/xt42io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xt42io/aeroplane"><b>xt42io/aeroplane</b></a><br><sub>Deploy apps and databases on your own server.</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">50</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/gazuntype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gazuntype/graphQL-client-unity"><b>gazuntype/graphQL-client-unity</b></a><br><sub>This repository houses a unitypackage that can be included in your Unity Project to enable it communicate with a graphQ…</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">50</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><img src="https://github.com/coderatio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/coderatio/phpconsole"><b>coderatio/phpconsole</b></a><br><sub>An elegant PHP code writer, reader and executor.</sub></td>
 <td align="right"><b>295</b></td>
 <td align="right">15</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><img src="https://github.com/gazuntype.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gazuntype/graphQL-client-unity"><b>gazuntype/graphQL-client-unity</b></a><br><sub>This repository houses a unitypackage that can be included in your Unity Project to enable it communicate with a graphQ…</sub></td>
+<td align="right"><b>294</b></td>
+<td align="right">50</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -530,7 +530,7 @@
 <td align="right">73</td>
 <td><img src="https://github.com/omnirexflora-labs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omnirexflora-labs/omnicoreagent"><b>omnirexflora-labs/omnicoreagent</b></a><br><sub>The Python runtime for unattended, governed agents—policy-checked before every action, idempotency-safe across crashes,…</sub></td>
 <td align="right"><b>255</b></td>
-<td align="right">58</td>
+<td align="right">61</td>
 <td>Python</td>
 </tr>
 <tr>

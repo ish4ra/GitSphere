@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 907</sub></a> |
+| <a href="../colombia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 909</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><a href="https://github.com/esbanarango"><img src="https://avatars.githubusercontent.com/u/1156865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esbanarango"><b>Esteban</b></a><br><sub>&#64;esbanarango</sub></td>
-<td align="right"><b>231</b></td>
+<td align="right"><b>232</b></td>
 <td align="right">173</td>
 <td><sub>Envigado, Colombia</sub></td>
 </tr>
@@ -772,9 +772,9 @@
 | 138 | [Angie Matiz](https://github.com/MinAnnie) <sub>&#64;MinAnnie</sub> | **164** | 13 | <sub>Colombia</sub> |
 | 139 | [Brayan Diaz C](https://github.com/brayandiazc) <sub>&#64;brayandiazc</sub> | **163** | 33 | <sub>Barranquilla, Colombia</sub> |
 | 140 | [Jaime Zapata](https://github.com/jaimezzapata) <sub>&#64;jaimezzapata</sub> | **163** | 19 | <sub>Medellin</sub> |
-| 141 | [Jose Felipe Duarte Coronado](https://github.com/josefdc) <sub>&#64;josefdc</sub> | **162** | 80 | <sub>Pereira, Colombia</sub> |
-| 142 | [Miguel Useche](https://github.com/Skatox) <sub>&#64;Skatox</sub> | **161** | 21 | <sub>Medellin, Colombia</sub> |
-| 143 | [Christian W.](https://github.com/CWCorrea) <sub>&#64;CWCorrea</sub> | **161** | 13 | <sub>Medellin, Colombia</sub> |
+| 141 | [Christian W.](https://github.com/CWCorrea) <sub>&#64;CWCorrea</sub> | **163** | 13 | <sub>Medellin, Colombia</sub> |
+| 142 | [Jose Felipe Duarte Coronado](https://github.com/josefdc) <sub>&#64;josefdc</sub> | **162** | 80 | <sub>Pereira, Colombia</sub> |
+| 143 | [Miguel Useche](https://github.com/Skatox) <sub>&#64;Skatox</sub> | **162** | 21 | <sub>Medellin, Colombia</sub> |
 | 144 | [Javier Ortegon](https://github.com/javierortegon) <sub>&#64;javierortegon</sub> | **161** | 4 | <sub>Bogotá - Colombia</sub> |
 | 145 | [Gustavo Ramirez](https://github.com/Areshkew) <sub>&#64;Areshkew</sub> | **159** | 38 | <sub>Colombia</sub> |
 | 146 | [Cristiam Diaz](https://github.com/cdiaz) <sub>&#64;cdiaz</sub> | **157** | 36 | <sub>Florencia, Caquetá, Colombia</sub> |
@@ -1652,10 +1652,10 @@
 | 994 | [Juan S. Escobar](https://github.com/escobar5) <sub>&#64;escobar5</sub> | **39** | 0 | <sub>Medellin, CO</sub> |
 | 995 | [Luis Santiago Raigoso Pinzón](https://github.com/luisraigoso) <sub>&#64;luisraigoso</sub> | **39** | 0 | <sub>Colombia</sub> |
 | 996 | [Ricardo Rojas](https://github.com/ricardorojass) <sub>&#64;ricardorojass</sub> | **38** | 116 | <sub>Medellín, Colombia</sub> |
-| 997 | [Johan Mosquera](https://github.com/jocode) <sub>&#64;jocode</sub> | **38** | 103 | <sub>Colombia</sub> |
-| 998 | [Sergio](https://github.com/smonsalve) <sub>&#64;smonsalve</sub> | **38** | 94 | <sub>Medellín, Antioquia, Colombia</sub> |
-| 999 | [Dayana Romero](https://github.com/Daroso-96) <sub>&#64;Daroso-96</sub> | **38** | 70 | <sub>Sincelejo,Colombia</sub> |
-| 1000 | [Mateo Vidal](https://github.com/jvidalba1) <sub>&#64;jvidalba1</sub> | **38** | 59 | <sub>Medellín - Colombia</sub> |
+| 997 | [Sergio](https://github.com/smonsalve) <sub>&#64;smonsalve</sub> | **38** | 94 | <sub>Medellín, Antioquia, Colombia</sub> |
+| 998 | [Dayana Romero](https://github.com/Daroso-96) <sub>&#64;Daroso-96</sub> | **38** | 70 | <sub>Sincelejo,Colombia</sub> |
+| 999 | [Mateo Vidal](https://github.com/jvidalba1) <sub>&#64;jvidalba1</sub> | **38** | 59 | <sub>Medellín - Colombia</sub> |
+| 1000 | [Jesus Paz](https://github.com/JesusPaz) <sub>&#64;JesusPaz</sub> | **38** | 54 | <sub>Colombia</sub> |
 
 </details>
 
@@ -1676,7 +1676,7 @@
 | Bogotá - Colombia | 15 | █▏ | #17 <a href="https://github.com/Fhernd">&#64;Fhernd</a> |
 | Bucaramanga | 12 | ▉ | #40 <a href="https://github.com/judlup">&#64;judlup</a> |
 | Manizales | 10 | ▊ | #27 <a href="https://github.com/DragonJAR">&#64;DragonJAR</a> |
-| Pereira | 8 | ▋ | #141 <a href="https://github.com/josefdc">&#64;josefdc</a> |
+| Pereira | 8 | ▋ | #142 <a href="https://github.com/josefdc">&#64;josefdc</a> |
 | Cartagena | 6 | ▌ | #262 <a href="https://github.com/jairoserrano">&#64;jairoserrano</a> |
 | Cali - Colombia | 6 | ▌ | #281 <a href="https://github.com/agzsoftsi">&#64;agzsoftsi</a> |
 | ATL | 5 | ▍ | #80 <a href="https://github.com/gpadak">&#64;gpadak</a> |

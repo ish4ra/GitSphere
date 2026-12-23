@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.1k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BW.json">JSON</a>
 
 </div>
 
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/mwmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwmiller/ed25519_ex"><b>mwmiller/ed25519&#95;ex</b></a><br><sub>Ed25519 digital signatures in Elixir</sub></td>
-<td align="right"><b>21</b></td>
+<td align="right"><b>22</b></td>
 <td align="right">10</td>
 <td>Elixir</td>
 </tr>
@@ -682,42 +682,42 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><img src="https://github.com/MooketsiMagwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MooketsiMagwaza/GlassHID"><b>MooketsiMagwaza/GlassHID</b></a><br><sub>Turn an Android phone into an offline Bluetooth keyboard, trackpad, media remote, and gamepad.</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">2</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><img src="https://github.com/NjabuloJf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NjabuloJf/Njabulo-Jb"><b>NjabuloJf/Njabulo-Jb</b></a><br><sub>Njabulo! That&#39;s a beautiful name. What&#39;s the bot&#39;s purpose? Customer support, entertainment, or something else? To get…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/Abel-Moremi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abel-Moremi/abel-moremi-portfolio"><b>Abel-Moremi/abel-moremi-portfolio</b></a><br><sub>This is my profile, read up on me</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/anothermorena.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anothermorena/COVID-19-CDD"><b>anothermorena/COVID-19-CDD</b></a><br><sub>This an attempt to find an FDA approved compound or molecule that will inhibit the function of SARS-CoV2.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/botswana-harvard.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/botswana-harvard/dmis-astm"><b>botswana-harvard/dmis-astm</b></a><br><sub>Export result data from the DMIS LIS as ASTM.</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><img src="https://github.com/DippsDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DippsDev/dipps-dev"><b>DippsDev/dipps-dev</b></a><br><sub>Personal portfolio of Dipako Thupayatlase, a full-stack software engineer. Next.js site with bio, selected projects, se…</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><img src="https://github.com/gitwork-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitwork-oss/memgrep"><b>gitwork-oss/memgrep</b></a><br><sub>Local memory + cron scheduling for Cursor agents. Recall past sessions, schedule playbooks, MCP-native.</sub></td>
+<td><img src="https://github.com/DippsDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DippsDev/dipps-dev"><b>DippsDev/dipps-dev</b></a><br><sub>Personal portfolio of Dipako Thupayatlase, a full-stack software engineer. Next.js site with bio, selected projects, se…</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
@@ -733,13 +733,13 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 17 | ████████ | 216 | #5 <a href="https://github.com/NjabuloJ/Njabulo-Jb">NjabuloJ/Njabulo-Jb</a> |
-| Elixir | 16 | ███████▌ | 109 | #10 <a href="https://github.com/mwmiller/ed25519_ex">mwmiller/ed25519&#95;ex</a> |
-| TypeScript | 14 | ██████▋ | 1.3k | #1 <a href="https://github.com/darula-hpp/shimmer-from-structure">darula-hpp/shimmer-from-structure</a> |
+| Elixir | 16 | ███████▌ | 110 | #10 <a href="https://github.com/mwmiller/ed25519_ex">mwmiller/ed25519&#95;ex</a> |
+| TypeScript | 13 | ██████▏ | 1.3k | #1 <a href="https://github.com/darula-hpp/shimmer-from-structure">darula-hpp/shimmer-from-structure</a> |
 | No language detected | 11 | █████▏ | 75 | #11 <a href="https://github.com/kalungia/How-to-Install-ERPNext-on-Ubuntu-22.04-LTS">kalungia/How-to-Install-ERPNext-on-Ubun…</a> |
 | Jupyter Notebook | 9 | ████▎ | 66 | #8 <a href="https://github.com/Modingwa/Data-Engineering-Capstone-Project">Modingwa/Data-Engineering-Capstone-Proj…</a> |
 | Python | 9 | ████▎ | 49 | #12 <a href="https://github.com/whoiskay404/Recon_Security_v2">whoiskay404/Recon&#95;Security&#95;v2</a> |
 | HTML | 5 | ██▍ | 29 | #14 <a href="https://github.com/Developers-Circle-Gaborone/bwjobsforgraduates">Developers-Circle-Gaborone/bwjobsforgra…</a> |
-| Java | 4 | █▉ | 20 | #27 <a href="https://github.com/mrmotsumi/Java-Algorithms-AND-Data-Structures">mrmotsumi/Java-Algorithms-AND-Data-Stru…</a> |
+| Java | 5 | ██▍ | 22 | #27 <a href="https://github.com/mrmotsumi/Java-Algorithms-AND-Data-Structures">mrmotsumi/Java-Algorithms-AND-Data-Stru…</a> |
 | Dart | 4 | █▉ | 13 | #54 <a href="https://github.com/DreuDavids/Fade">DreuDavids/Fade</a> |
 | Rust | 2 | █ | 81 | #4 <a href="https://github.com/lemonxah/zestbay">lemonxah/zestbay</a> |
 | Ruby | 2 | █ | 6 | #85 <a href="https://github.com/Timbar09/Blogister">Timbar09/Blogister</a> |

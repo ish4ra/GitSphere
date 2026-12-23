@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/OM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/OM.json">JSON</a>
 
 </div>
 
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc"><b>shihabal3amri/tekken-tag-tournament-2-pc</b></a><br><sub>Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data…</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">33</td>
 <td>C++</td>
 </tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/Aslemammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aslemammad/vite-plugin-cloudflare"><b>Aslemammad/vite-plugin-cloudflare</b></a> <sub>archived</sub><br><sub>🔥 Easier and better experience writing Cloudflare workers in Vite</sub></td>
 <td align="right"><b>283</b></td>
-<td align="right">9</td>
+<td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -746,7 +746,7 @@
 | Lua | 2 | ▋ | 52 | #56 <a href="https://github.com/zidhuss/neotest-minitest">zidhuss/neotest-minitest</a> |
 | Rust | 2 | ▋ | 52 | #43 <a href="https://github.com/asad-albadi/PixelCraft">asad-albadi/PixelCraft</a> |
 | PHP | 2 | ▋ | 50 | #41 <a href="https://github.com/PhazeRoOman/thawani-for-woocommerce">PhazeRoOman/thawani-for-woocommerce</a> |
-| C++ | 1 | ▍ | 322 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
+| C++ | 1 | ▍ | 324 | #9 <a href="https://github.com/shihabal3amri/tekken-tag-tournament-2-pc">shihabal3amri/tekken-tag-tournament-2-pc</a> |
 | Go | 1 | ▍ | 157 | #12 <a href="https://github.com/Zerx0r/dvenom">Zerx0r/dvenom</a> |
 | C | 1 | ▍ | 100 | #17 <a href="https://github.com/truthofmatthew/ronevis">truthofmatthew/ronevis</a> |
 | Svelte | 1 | ▍ | 76 | #22 <a href="https://github.com/HosseinShabani/svelte-checkbox">HosseinShabani/svelte-checkbox</a> |

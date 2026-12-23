@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/goldbergyoni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goldbergyoni/nodebestpractices"><b>goldbergyoni/nodebestpractices</b></a><br><sub>✅ The Node.js best practices list (July 2026)</sub></td>
-<td align="right"><b>105,817</b></td>
-<td align="right">10,696</td>
+<td align="right"><b>105,818</b></td>
+<td align="right">10,693</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/DovAmir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DovAmir/awesome-design-patterns"><b>DovAmir/awesome-design-patterns</b></a><br><sub>A curated list of software and architecture related design patterns.</sub></td>
-<td align="right"><b>50,204</b></td>
-<td align="right">3,312</td>
+<td align="right"><b>50,219</b></td>
+<td align="right">3,314</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/gitroomhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitroomhq/postiz-app"><b>gitroomhq/postiz-app</b></a><br><sub>📨 The ultimate agentic social media scheduling tool 🤖</sub></td>
-<td align="right"><b>44,293</b></td>
-<td align="right">8,599</td>
+<td align="right"><b>44,351</b></td>
+<td align="right">8,618</td>
 <td>TypeScript</td>
 </tr>
 <tr>

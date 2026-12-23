@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 695</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/tornikegomareli"><img src="https://avatars.githubusercontent.com/u/24585160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tornikegomareli"><b>Tornike Gomareli</b></a><br><sub>&#64;tornikegomareli</sub></td>
-<td align="right"><b>342</b></td>
+<td align="right"><b>343</b></td>
 <td align="right">163</td>
 <td><sub>Tbilisi</sub></td>
 </tr>
@@ -746,9 +746,9 @@
 | 112 | [Aleksandr Smyshliaev](https://github.com/asmyshlyaev177) <sub>&#64;asmyshlyaev177</sub> | **74** | 41 | <sub>Tbilisi</sub> |
 | 113 | [Sergey Saiyan](https://github.com/sergey-sw) <sub>&#64;sergey-sw</sub> | **74** | 11 | <sub>Tbilisi</sub> |
 | 114 | [Nikoloz Chitashvili](https://github.com/NikolozCh) <sub>&#64;NikolozCh</sub> | **73** | 37 | <sub>Tbilisi, Georgia</sub> |
-| 115 | [Guseyn Ismayylov](https://github.com/Guseyn) <sub>&#64;Guseyn</sub> | **72** | 193 | <sub>Tbilisi, Georgia</sub> |
-| 116 | [Giga](https://github.com/Gkhundadze) <sub>&#64;Gkhundadze</sub> | **72** | 154 | <sub>Georgia, Tbilisi</sub> |
-| 117 | [Aleksey Cheusov](https://github.com/cheusov) <sub>&#64;cheusov</sub> | **72** | 38 | <sub>Kutaisi</sub> |
+| 115 | [Giga](https://github.com/Gkhundadze) <sub>&#64;Gkhundadze</sub> | **72** | 154 | <sub>Georgia, Tbilisi</sub> |
+| 116 | [Aleksey Cheusov](https://github.com/cheusov) <sub>&#64;cheusov</sub> | **72** | 38 | <sub>Kutaisi</sub> |
+| 117 | [Guseyn Ismayylov](https://github.com/Guseyn) <sub>&#64;Guseyn</sub> | **71** | 193 | <sub>Tbilisi, Georgia</sub> |
 | 118 | [PowMowWow](https://github.com/sepivip) <sub>&#64;sepivip</sub> | **71** | 59 | <sub>Tbilisi</sub> |
 | 119 | [0xMushow](https://github.com/0xMushow) <sub>&#64;0xMushow</sub> | **71** | 57 | <sub>Tbilisi, Georgia</sub> |
 | 120 | [Demur Nodia](https://github.com/demonno) <sub>&#64;demonno</sub> | **71** | 42 | <sub>Tbilisi, Georgia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,308 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,328 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 25 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

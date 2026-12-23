@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 618</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/calvinfroedge"><img src="https://avatars.githubusercontent.com/u/632938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calvinfroedge"><b>Calvin Froedge</b></a><br><sub>&#64;calvinfroedge</sub></td>
-<td align="right"><b>97</b></td>
+<td align="right"><b>96</b></td>
 <td align="right">84</td>
 <td><sub>Panama</sub></td>
 </tr>

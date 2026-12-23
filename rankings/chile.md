@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 863</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;68k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;68k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CL.json">JSON</a>
 
 </div>
 
@@ -563,23 +563,23 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/grisuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grisuno/LazyOwn"><b>grisuno/LazyOwn</b></a><br><sub>1101 CLI commands. Multi-operator C2. 838 MCP tools for AI agents. The First OSS C2 with Linux native c BOF support + b…</sub></td>
+<td align="right"><b>315</b></td>
+<td align="right">67</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/dinorip"><b>maria-rcks/dinorip</b></a><br><sub>Free &amp; Open Source Texture Ripper</sub></td>
 <td align="right"><b>313</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/jgpavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jgpavez/LSTM---Stock-prediction"><b>jgpavez/LSTM---Stock-prediction</b></a><br><sub>A long term short term memory recurrent neural network to predict forex data time series</sub></td>
 <td align="right"><b>312</b></td>
 <td align="right">151</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><img src="https://github.com/grisuno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grisuno/LazyOwn"><b>grisuno/LazyOwn</b></a><br><sub>1101 CLI commands. Multi-operator C2. 838 MCP tools for AI agents. The First OSS C2 with Linux native c BOF support + b…</sub></td>
-<td align="right"><b>312</b></td>
-<td align="right">66</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -626,22 +626,22 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
+<td align="right"><b>285</b></td>
+<td align="right">67</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/nicolasparada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicolasparada/nakama"><b>nicolasparada/nakama</b></a><br><sub>The next social network for anime fans uwu</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">88</td>
-<td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
-<td align="right"><b>284</b></td>
-<td align="right">66</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">89</td>
 <td><img src="https://github.com/pb3lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pb3lab/ibm3202"><b>pb3lab/ibm3202</b></a><br><sub>Google Colab Tutorials for IBM3202</sub></td>
-<td align="right"><b>282</b></td>
+<td align="right"><b>283</b></td>
 <td align="right">92</td>
 <td>Jupyter Notebook</td>
 </tr>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/bidah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bidah/skill-set"><b>bidah/skill-set</b></a><br><sub>Collection of Claude Code skills</sub></td>
-<td align="right"><b>279</b></td>
+<td align="right"><b>278</b></td>
 <td align="right">33</td>
 <td>Python</td>
 </tr>
@@ -670,7 +670,7 @@
 <td align="right">93</td>
 <td><img src="https://github.com/freshworkstudio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freshworkstudio/gps-tracking-nodejs"><b>freshworkstudio/gps-tracking-nodejs</b></a><br><sub>Let you work with some GPS trackers that connects through tcp.</sub></td>
 <td align="right"><b>272</b></td>
-<td align="right">162</td>
+<td align="right">161</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/juanbrujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanbrujo/jQuery-Timelinr"><b>juanbrujo/jQuery-Timelinr</b></a><br><sub>Dando vida al tiempo / Giving life to time</sub></td>
 <td align="right"><b>261</b></td>
-<td align="right">102</td>
+<td align="right">100</td>
 <td>HTML</td>
 </tr>
 <tr>

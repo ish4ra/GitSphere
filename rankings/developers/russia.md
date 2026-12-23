@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 809</sub></a> |
+| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 811</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/K1rsN7"><img src="https://avatars.githubusercontent.com/u/123446875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/K1rsN7"><b>Kirill Sukhorukov</b></a><br><sub>&#64;K1rsN7</sub></td>
-<td align="right"><b>9,128</b></td>
+<td align="right"><b>9,126</b></td>
 <td align="right">22</td>
 <td><sub>Russia, Nizhny Novgorod</sub></td>
 </tr>
@@ -1010,9 +1010,9 @@
 | 368 | [Ivan Arkhipov](https://github.com/IvanArkhipov1999) <sub>&#64;IvanArkhipov1999</sub> | **164** | 33 | <sub>St. Petersburg, Russia</sub> |
 | 369 | [Ilya Dedinsky](https://github.com/ded32) <sub>&#64;ded32</sub> | **164** | 15 | <sub>Moscow, Russia</sub> |
 | 370 | [Vladislav Atamanov](https://github.com/Ciremun) <sub>&#64;Ciremun</sub> | **162** | 52 | <sub>Moscow, Russia</sub> |
-| 371 | [Alexander Ereshkin](https://github.com/AlexEreh) <sub>&#64;AlexEreh</sub> | **162** | 46 | <sub>Voronezh, Russia</sub> |
-| 372 | [TheAirBlow](https://github.com/TheAirBlow) <sub>&#64;TheAirBlow</sub> | **161** | 54 | <sub>Russia</sub> |
-| 373 | [Alexander V. Wolf](https://github.com/alex-w) <sub>&#64;alex-w</sub> | **160** | 219 | <sub>Barnaul, Siberia, Russia</sub> |
+| 371 | [TheAirBlow](https://github.com/TheAirBlow) <sub>&#64;TheAirBlow</sub> | **161** | 54 | <sub>Russia</sub> |
+| 372 | [Alexander V. Wolf](https://github.com/alex-w) <sub>&#64;alex-w</sub> | **160** | 219 | <sub>Barnaul, Siberia, Russia</sub> |
+| 373 | [Alexander Ereshkin](https://github.com/AlexEreh) <sub>&#64;AlexEreh</sub> | **160** | 46 | <sub>Voronezh, Russia</sub> |
 | 374 | [Artur Vasilov](https://github.com/ArturVasilov) <sub>&#64;ArturVasilov</sub> | **160** | 37 | <sub>St. Petersburg</sub> |
 | 375 | [Alexander Legotin](https://github.com/a-legotin) <sub>&#64;a-legotin</sub> | **160** | 22 | <sub>Saint-Petersburg, Russia</sub> |
 | 376 | [Yulia](https://github.com/mharriso) <sub>&#64;mharriso</sub> | **160** | 21 | <sub>Moscow</sub> |

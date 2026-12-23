@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 787</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 788</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Niko1221"><img src="https://avatars.githubusercontent.com/u/86886444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Niko1221"><b>Niko Veit</b></a><br><sub>&#64;Niko1221</sub></td>
-<td align="right"><b>1,647</b></td>
+<td align="right"><b>1,661</b></td>
 <td align="right">2</td>
 <td><sub>Slovenia</sub></td>
 </tr>
@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/bmihelac"><img src="https://avatars.githubusercontent.com/u/13813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmihelac"><b>Bojan Mihelac</b></a><br><sub>&#64;bmihelac</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">176</td>
-<td><sub>Ljubljana, Slovenija</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/KrofDrakula"><img src="https://avatars.githubusercontent.com/u/112161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KrofDrakula"><b>Klemen Slavič</b></a><br><sub>&#64;KrofDrakula</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">32</td>
 <td><sub>Ljubljana, SI</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
+<td><a href="https://github.com/bmihelac"><img src="https://avatars.githubusercontent.com/u/13813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmihelac"><b>Bojan Mihelac</b></a><br><sub>&#64;bmihelac</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">176</td>
+<td><sub>Ljubljana, Slovenija</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/blaz-r"><img src="https://avatars.githubusercontent.com/u/61357777?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blaz-r"><b>Blaž Rolih</b></a><br><sub>&#64;blaz-r</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">35</td>
 <td><sub>Slovenia</sub></td>
 </tr>

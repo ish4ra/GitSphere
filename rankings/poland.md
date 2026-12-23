@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/poland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 906</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/poland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/poland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 908</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/trimstray.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/trimstray/the-book-of-secret-knowledge"><b>trimstray/the-book-of-secret-knowledge</b></a><br><sub>A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.</sub></td>
-<td align="right"><b>267,793</b></td>
-<td align="right">15,181</td>
+<td align="right"><b>268,053</b></td>
+<td align="right">15,184</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/exelban.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/exelban/stats"><b>exelban/stats</b></a><br><sub>macOS system monitor in your menu bar</sub></td>
-<td align="right"><b>44,166</b></td>
-<td align="right">1,716</td>
+<td align="right"><b>44,181</b></td>
+<td align="right">1,718</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/tabler.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tabler/tabler"><b>tabler/tabler</b></a><br><sub>Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 7000+ icons, dark mode, RTL.</sub></td>
-<td align="right"><b>42,288</b></td>
-<td align="right">4,463</td>
+<td align="right"><b>42,297</b></td>
+<td align="right">4,462</td>
 <td>TypeScript</td>
 </tr>
 <tr>

@@ -500,66 +500,66 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/CoVaL"><b>VisionVerse/CoVaL</b></a><br><sub>Commonality–Variation Learning for Remote Sensing Change Detection</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">0</td>
+<td>Cuda</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/PIIscout"><b>0x4f53/PIIscout</b></a><br><sub>Continuous PII classification and reporting on the internet, powered by AI!</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/dddqmmx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dddqmmx/so-vits-svc-cover"><b>dddqmmx/so-vits-svc-cover</b></a><br><sub>这是一个使用so-vits-svc进行ai翻唱的mirai插件</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/sunyuchentrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sunyuchentrx/v2board-admin"><b>sunyuchentrx/v2board-admin</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/aMiscreant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aMiscreant/Sanitizr"><b>aMiscreant/Sanitizr</b></a><br><sub>Sanitizr is a powerful Android utility app for cleaning metadata and timestamps from various file types including image…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/LessThread.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LessThread/tju-tcp"><b>LessThread/tju-tcp</b></a> <sub>archived</sub><br><sub>天津大学计算机网络实践</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/COD-Survey"><b>VisionVerse/COD-Survey</b></a><br><sub>Camouflaged Object Detection</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/0x4f53.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0x4f53/0x4f53"><b>0x4f53/0x4f53</b></a><br><sub>my cringe github profile page</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/pplokijuhyg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pplokijuhyg/emby-register-service"><b>pplokijuhyg/emby-register-service</b></a><br><sub>A Tool helps you to share your emby service to friends.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/CoVaL"><b>VisionVerse/CoVaL</b></a><br><sub>Commonality–Variation Learning for Remote Sensing Change Detection</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">0</td>
-<td>Cuda</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -753,7 +753,7 @@
 | GDScript | 1 | ▎ | 11 | #43 <a href="https://github.com/l0ji/hwtycoon">l0ji/hwtycoon</a> |
 | Inno Setup | 1 | ▎ | 10 | #46 <a href="https://github.com/DespairParadise/DCP-BuildScript">DespairParadise/DCP-BuildScript</a> |
 | Batchfile | 1 | ▎ | 7 | #52 <a href="https://github.com/SleekZ/Fortnite-EAC-Forcer">SleekZ/Fortnite-EAC-Forcer</a> |
-| Cuda | 1 | ▎ | 5 | #77 <a href="https://github.com/VisionVerse/CoVaL">VisionVerse/CoVaL</a> |
+| Cuda | 1 | ▎ | 6 | #69 <a href="https://github.com/VisionVerse/CoVaL">VisionVerse/CoVaL</a> |
 | Groovy | 1 | ▎ | 3 | #86 <a href="https://github.com/chihongze/restgaga">chihongze/restgaga</a> |
 | Perl | 1 | ▎ | 3 | #99 <a href="https://github.com/mche/Mojolicious-Plugin-RoutesAuthDBI">mche/Mojolicious-Plugin-RoutesAuthDBI</a> |
 | Zig | 1 | ▎ | 3 | #93 <a href="https://github.com/blurryrect/zig-editor">blurryrect/zig-editor</a> |
@@ -767,7 +767,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 2 stars; 150 attributed candidates are tracked.
 - 83 multi-repository owners are queued for expansion.
-- **Location discovery:** term 124 of 130 in round 1.
+- **Location discovery:** term 127 of 130 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

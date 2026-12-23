@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/switzerland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 901</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/switzerland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/switzerland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 903</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/docling-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/docling-project/docling"><b>docling-project/docling</b></a><br><sub>Get your documents ready for gen AI</sub></td>
-<td align="right"><b>72,260</b></td>
-<td align="right">5,679</td>
+<td align="right"><b>72,310</b></td>
+<td align="right">5,698</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/WerWolv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WerWolv/ImHex"><b>WerWolv/ImHex</b></a><br><sub>🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.</sub></td>
-<td align="right"><b>56,404</b></td>
-<td align="right">2,677</td>
+<td align="right"><b>56,417</b></td>
+<td align="right">2,679</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/romkatv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/romkatv/powerlevel10k"><b>romkatv/powerlevel10k</b></a><br><sub>A Zsh theme</sub></td>
-<td align="right"><b>55,473</b></td>
+<td align="right"><b>55,478</b></td>
 <td align="right">2,442</td>
 <td>Shell</td>
 </tr>

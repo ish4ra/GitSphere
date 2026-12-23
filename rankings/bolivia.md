@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 833</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;16k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BO.json">JSON</a>
 
 </div>
 
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/alphaonex86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alphaonex86/Supercopier"><b>alphaonex86/Supercopier</b></a><br><sub>Deprecated, replaced by Ultracopier</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">16</td>
+<td>Component Pascal</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/Alba070503.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Alba070503/YotsubaBot-MD"><b>Alba070503/YotsubaBot-MD</b></a><br><sub>𝙷𝚎𝚢!! 𝙷𝚘𝚕𝚊 👋, 𝚎𝚜 𝚞𝚗 𝚐𝚞𝚜𝚝𝚘 𝚝𝚎𝚗𝚎𝚛𝚝𝚎 𝚊𝚚𝚞𝚒́ 𝚎𝚗 𝚎𝚜𝚝𝚎 𝚛𝚎𝚙𝚘𝚜𝚒𝚝𝚘𝚛𝚒𝚘 ¿𝙼𝚎 𝚛𝚎𝚐𝚊…</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">20</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/alphaonex86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alphaonex86/Supercopier"><b>alphaonex86/Supercopier</b></a><br><sub>Deprecated, replaced by Ultracopier</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">16</td>
-<td>Component Pascal</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -757,7 +757,7 @@
 | Haskell | 1 | ▍ | 38 | #54 <a href="https://github.com/carliros/Simple-San-Simon-Functional-Web-Browser">carliros/Simple-San-Simon-Functional-We…</a> |
 | Nix | 1 | ▍ | 38 | #53 <a href="https://github.com/SergioRibera/s4rchiso-plymouth-theme">SergioRibera/s4rchiso-plymouth-theme</a> |
 | TSQL | 1 | ▍ | 33 | #62 <a href="https://github.com/asosab/esp_verbos">asosab/esp&#95;verbos</a> |
-| Component Pascal | 1 | ▍ | 30 | #68 <a href="https://github.com/alphaonex86/Supercopier">alphaonex86/Supercopier</a> |
+| Component Pascal | 1 | ▍ | 31 | #67 <a href="https://github.com/alphaonex86/Supercopier">alphaonex86/Supercopier</a> |
 | Kotlin | 1 | ▍ | 22 | #91 <a href="https://github.com/luifermoron/ocrFireflyMobile">luifermoron/ocrFireflyMobile</a> |
 
 </details>

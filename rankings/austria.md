@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;686k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;687k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AT.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/earendil-works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/earendil-works/pi"><b>earendil-works/pi</b></a><br><sub>AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</sub></td>
-<td align="right"><b>128,075</b></td>
-<td align="right">16,663</td>
+<td align="right"><b>128,529</b></td>
+<td align="right">16,714</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 15 | ████████ | 216k | #1 <a href="https://github.com/earendil-works/pi">earendil-works/pi</a> |
+| TypeScript | 15 | ████████ | 217k | #1 <a href="https://github.com/earendil-works/pi">earendil-works/pi</a> |
 | Python | 13 | ██████▉ | 61k | #11 <a href="https://github.com/alexjc/neural-enhance">alexjc/neural-enhance</a> |
 | Kotlin | 7 | ███▊ | 70k | #2 <a href="https://github.com/PhilJay/MPAndroidChart">PhilJay/MPAndroidChart</a> |
 | No language detected | 7 | ███▊ | 25k | #28 <a href="https://github.com/chassing/linux-sysadmin-interview-questions">chassing/linux-sysadmin-interview-quest…</a> |

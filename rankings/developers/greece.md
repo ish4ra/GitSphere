@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 875</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 877</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/gakonst"><img src="https://avatars.githubusercontent.com/u/17802178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gakonst"><b>Georgios Konstantopoulos</b></a><br><sub>&#64;gakonst</sub></td>
-<td align="right"><b>5,736</b></td>
+<td align="right"><b>5,738</b></td>
 <td align="right">328</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Chalarangelo"><img src="https://avatars.githubusercontent.com/u/8281875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Chalarangelo"><b>Angelos Chalaris</b></a><br><sub>&#64;Chalarangelo</sub></td>
-<td align="right"><b>3,374</b></td>
+<td align="right"><b>3,375</b></td>
 <td align="right">92</td>
 <td><sub>Athens, Greece</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/kataras"><img src="https://avatars.githubusercontent.com/u/22900943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kataras"><b>Gerasimos (Makis) Maropoulos</b></a><br><sub>&#64;kataras</sub></td>
-<td align="right"><b>1,725</b></td>
+<td align="right"><b>1,726</b></td>
 <td align="right">63</td>
 <td><sub>Greece/Athens</sub></td>
 </tr>
@@ -753,14 +753,14 @@
 | 119 | [Thodoris Greasidis](https://github.com/thgreasi) <sub>&#64;thgreasi</sub> | **176** | 73 | <sub>Greece</sub> |
 | 120 | [Serafeim Papastefanos](https://github.com/spapas) <sub>&#64;spapas</sub> | **175** | 215 | <sub>Athens, Greece</sub> |
 | 121 | [John Torakis](https://github.com/operatorequals) <sub>&#64;operatorequals</sub> | **175** | 53 | <sub>Greece</sub> |
-| 122 | [Thanos Psaridis](https://github.com/ThanosFisherman) <sub>&#64;ThanosFisherman</sub> | **173** | 44 | <sub>Thessaloniki, Greece</sub> |
-| 123 | [Mathieu Boespflug](https://github.com/mboes) <sub>&#64;mboes</sub> | **173** | 27 | <sub>Athens, Greece</sub> |
-| 124 | [Iannis Zannos](https://github.com/iani) <sub>&#64;iani</sub> | **172** | 250 | <sub>Corfu, Greece</sub> |
+| 122 | [Mathieu Boespflug](https://github.com/mboes) <sub>&#64;mboes</sub> | **173** | 27 | <sub>Athens, Greece</sub> |
+| 123 | [Iannis Zannos](https://github.com/iani) <sub>&#64;iani</sub> | **172** | 250 | <sub>Corfu, Greece</sub> |
+| 124 | [Thanos Psaridis](https://github.com/ThanosFisherman) <sub>&#64;ThanosFisherman</sub> | **172** | 44 | <sub>Thessaloniki, Greece</sub> |
 | 125 | [Anyx](https://github.com/4yx) <sub>&#64;4yx</sub> | **171** | 34 | <sub>Greece</sub> |
 | 126 | [profanis](https://github.com/profanis) <sub>&#64;profanis</sub> | **169** | 59 | <sub>Athens, Greece</sub> |
 | 127 | [stellamarma](https://github.com/stellamarma) <sub>&#64;stellamarma</sub> | **169** | 15 | <sub>Thessaloniki</sub> |
-| 128 | [Theodore Vorillas](https://github.com/vorillaz) <sub>&#64;vorillaz</sub> | **168** | 14 | <sub>Athens, Greece</sub> |
-| 129 | [George Arvanitis](https://github.com/georgerv85) <sub>&#64;georgerv85</sub> | **167** | 21 | <sub>Greece - Athens</sub> |
+| 128 | [George Arvanitis](https://github.com/georgerv85) <sub>&#64;georgerv85</sub> | **168** | 21 | <sub>Greece - Athens</sub> |
+| 129 | [Theodore Vorillas](https://github.com/vorillaz) <sub>&#64;vorillaz</sub> | **168** | 14 | <sub>Athens, Greece</sub> |
 | 130 | [Joshua Manley](https://github.com/verymanley) <sub>&#64;verymanley</sub> | **165** | 12 | <sub>Greece</sub> |
 | 131 | [Nikos M.](https://github.com/foo123) <sub>&#64;foo123</sub> | **163** | 348 | <sub>Athens, Greece</sub> |
 | 132 | [Twilight0](https://github.com/Twilight0) <sub>&#64;Twilight0</sub> | **163** | 98 | <sub>Greece</sub> |
@@ -842,9 +842,9 @@
 | 208 | [Ioannis Kokkinidis](https://github.com/SudoPlz) <sub>&#64;SudoPlz</sub> | **117** | 113 | <sub>Thessaloniki, Greece</sub> |
 | 209 | [Dimitris Zervas](https://github.com/dzervas) <sub>&#64;dzervas</sub> | **117** | 87 | <sub>Larissa, Greece</sub> |
 | 210 | [Anargyros Tsadimas](https://github.com/tsadimas) <sub>&#64;tsadimas</sub> | **117** | 76 | <sub>Athens, Greece</sub> |
-| 211 | [Nikitas I/O](https://github.com/Nikitas-io) <sub>&#64;Nikitas-io</sub> | **117** | 37 | <sub>Greece</sub> |
-| 212 | [Andy](https://github.com/AAndyProgram) <sub>&#64;AAndyProgram</sub> | **117** | 6 | <sub>Greece</sub> |
-| 213 | [George Kargiotakis](https://github.com/kargig) <sub>&#64;kargig</sub> | **116** | 43 | <sub>Athens, Greece</sub> |
+| 211 | [George Kargiotakis](https://github.com/kargig) <sub>&#64;kargig</sub> | **117** | 43 | <sub>Athens, Greece</sub> |
+| 212 | [Nikitas I/O](https://github.com/Nikitas-io) <sub>&#64;Nikitas-io</sub> | **117** | 37 | <sub>Greece</sub> |
+| 213 | [Andy](https://github.com/AAndyProgram) <sub>&#64;AAndyProgram</sub> | **117** | 6 | <sub>Greece</sub> |
 | 214 | [Kirouane Ayoub](https://github.com/Kirouane-Ayoub) <sub>&#64;Kirouane-Ayoub</sub> | **115** | 143 | <sub>Greece</sub> |
 | 215 | [Orfeas Zafeiris](https://github.com/OrfeasZ) <sub>&#64;OrfeasZ</sub> | **115** | 100 | <sub>Greece</sub> |
 | 216 | [Papapetrou Patroklos](https://github.com/ppapapetrou76) <sub>&#64;ppapapetrou76</sub> | **115** | 70 | <sub>Thessaloniki, Greece</sub> |
@@ -1136,7 +1136,7 @@
 | 494 | [Robert Kristian Alm](https://github.com/RKALM) <sub>&#64;RKALM</sub> | **55** | 245 | <sub>Greece</sub> |
 | 495 | [Konstantinos Vantas](https://github.com/kvantas) <sub>&#64;kvantas</sub> | **55** | 134 | <sub>Greece</sub> |
 | 496 | [Athanasios Eleftheriadis](https://github.com/aeleftheriadis) <sub>&#64;aeleftheriadis</sub> | **55** | 113 | <sub>Thessaloniki, Greece</sub> |
-| 497 | [Michael Loukeris](https://github.com/milouk) <sub>&#64;milouk</sub> | **55** | 72 | <sub>Athens, Greece</sub> |
+| 497 | [Michael Loukeris](https://github.com/milouk) <sub>&#64;milouk</sub> | **55** | 73 | <sub>Athens, Greece</sub> |
 | 498 | [Panagiotis Atmatzidis](https://github.com/atmosx) <sub>&#64;atmosx</sub> | **55** | 38 | <sub>Drama, Greece</sub> |
 | 499 | [Panos K.](https://github.com/Devnol) <sub>&#64;Devnol</sub> | **55** | 30 | <sub>Greece</sub> |
 | 500 | [Vasilis Tsiligiannis](https://github.com/acinonyx) <sub>&#64;acinonyx</sub> | **55** | 29 | <sub>Athens, Greece</sub> |
@@ -1671,7 +1671,7 @@
 | Heraklion | 15 | ▎ | #107 <a href="https://github.com/AmmarkoV">&#64;AmmarkoV</a> |
 | Patras | 14 | ▎ | #36 <a href="https://github.com/GeorgeGkolfis">&#64;GeorgeGkolfis</a> |
 | Athens Greece | 8 | ▏ | #23 <a href="https://github.com/stevsharp">&#64;stevsharp</a> |
-| Corfu | 7 | ▏ | #124 <a href="https://github.com/iani">&#64;iani</a> |
+| Corfu | 7 | ▏ | #123 <a href="https://github.com/iani">&#64;iani</a> |
 | Ioannina | 7 | ▏ | #268 <a href="https://github.com/lianastavrou">&#64;lianastavrou</a> |
 | Crete | 6 | ▏ | #237 <a href="https://github.com/markpapadakis">&#64;markpapadakis</a> |
 | Larissa | 5 | ▏ | #209 <a href="https://github.com/dzervas">&#64;dzervas</a> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,404 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,433 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 149 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

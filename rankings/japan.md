@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/japan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/japan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 955</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/TapXWorld.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TapXWorld/ChinaTextbook"><b>TapXWorld/ChinaTextbook</b></a><br><sub>所有小初高、大学PDF教材。</sub></td>
-<td align="right"><b>86,076</b></td>
-<td align="right">19,570</td>
+<td align="right"><b>86,093</b></td>
+<td align="right">19,572</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/wasabeef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wasabeef/awesome-android-ui"><b>wasabeef/awesome-android-ui</b></a><br><sub>A curated list of awesome Android UI/UX libraries</sub></td>
-<td align="right"><b>59,068</b></td>
+<td align="right"><b>59,079</b></td>
 <td align="right">10,225</td>
 <td>—</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 748</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/latvia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 749</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/ColorlibHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ColorlibHQ/AdminLTE"><b>ColorlibHQ/AdminLTE</b></a><br><sub>AdminLTE - Free admin dashboard template based on Bootstrap 5</sub></td>
 <td align="right"><b>45,718</b></td>
-<td align="right">18,050</td>
+<td align="right">18,052</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/mbrock.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbrock/wisp"><b>mbrock/wisp</b></a><br><sub>Lisp in WebAssembly</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">15</td>
 <td>JavaScript</td>
 </tr>
@@ -600,14 +600,14 @@
 <td align="right">83</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/desktop-apps"><b>ONLYOFFICE/desktop-apps</b></a><br><sub>The frontend for ONLYOFFICE Desktop Editors which builds the program interface</sub></td>
 <td align="right"><b>297</b></td>
-<td align="right">109</td>
+<td align="right">111</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/agrism.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agrism/books"><b>agrism/books</b></a><br><sub>must read</sub></td>
 <td align="right"><b>296</b></td>
-<td align="right">75</td>
+<td align="right">76</td>
 <td>—</td>
 </tr>
 <tr>
@@ -620,30 +620,30 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/DeveloperMaris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeveloperMaris/ToolReleases"><b>DeveloperMaris/ToolReleases</b></a><br><sub>macOS application, which reads the public RSS feed from Apple and shows the latest Apple tool releases in a formatted l…</sub></td>
-<td align="right"><b>291</b></td>
+<td align="right"><b>290</b></td>
 <td align="right">6</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/ONLYOFFICE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ONLYOFFICE/DocSpace"><b>ONLYOFFICE/DocSpace</b></a><br><sub>ONLYOFFICE Apps are modular building blocks that extend ONLYOFFICE Docs: AI agents, Forms, Rooms, and Files. Apps and e…</sub></td>
-<td align="right"><b>286</b></td>
+<td align="right"><b>287</b></td>
 <td align="right">123</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
+<td align="right"><b>284</b></td>
+<td align="right">44</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/Marcisbee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Marcisbee/exome"><b>Marcisbee/exome</b></a><br><sub>🔅 State manager for deeply nested states</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">11</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">89</td>
-<td><img src="https://github.com/sorokin-vladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sorokin-vladimir/tele"><b>sorokin-vladimir/tele</b></a><br><sub>Telegram client for the terminal: a keyboard-first TUI, background daemon and a CLI, written in Go</sub></td>
-<td align="right"><b>282</b></td>
-<td align="right">42</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">90</td>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 261 stars; 150 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
-- **Location discovery:** term 8 of 136 in round 1.
+- **Location discovery:** term 11 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

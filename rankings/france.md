@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/france.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 965</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/france.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,70 +25,70 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/rtk-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rtk-ai/rtk"><b>rtk-ai/rtk</b></a><br><sub>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</sub></td>
-<td align="right"><b>90,636</b></td>
-<td align="right">5,900</td>
+<td align="right"><b>90,811</b></td>
+<td align="right">5,907</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ocornut.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ocornut/imgui"><b>ocornut/imgui</b></a><br><sub>Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies</sub></td>
-<td align="right"><b>77,574</b></td>
-<td align="right">12,095</td>
+<td align="right"><b>77,582</b></td>
+<td align="right">12,089</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/juliangarnier.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juliangarnier/anime"><b>juliangarnier/anime</b></a><br><sub>JavaScript animation engine</sub></td>
-<td align="right"><b>76,263</b></td>
-<td align="right">5,210</td>
+<td align="right"><b>76,335</b></td>
+<td align="right">5,215</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/Solido.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Solido/awesome-flutter"><b>Solido/awesome-flutter</b></a><br><sub>An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.</sub></td>
-<td align="right"><b>62,287</b></td>
+<td align="right"><b>62,293</b></td>
 <td align="right">6,957</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/elder-plinius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elder-plinius/CL4R1T4S"><b>elder-plinius/CL4R1T4S</b></a><br><sub>LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TR…</sub></td>
-<td align="right"><b>54,158</b></td>
-<td align="right">11,244</td>
+<td align="right"><b>54,413</b></td>
+<td align="right">11,291</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/luongnv89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luongnv89/claude-howto"><b>luongnv89/claude-howto</b></a><br><sub>A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that…</sub></td>
-<td align="right"><b>48,086</b></td>
-<td align="right">5,816</td>
+<td align="right"><b>48,092</b></td>
+<td align="right">5,815</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/LeCoupa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeCoupa/awesome-cheatsheets"><b>LeCoupa/awesome-cheatsheets</b></a><br><sub>👩💻👨💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everythi…</sub></td>
-<td align="right"><b>46,798</b></td>
+<td align="right"><b>46,797</b></td>
 <td align="right">6,667</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/GitSquared.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GitSquared/edex-ui"><b>GitSquared/edex-ui</b></a> <sub>archived</sub><br><sub>A cross-platform, customizable science fiction terminal emulator with advanced monitoring &amp; touchscreen support.</sub></td>
-<td align="right"><b>45,025</b></td>
+<td align="right"><b>45,021</b></td>
 <td align="right">3,242</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Unitech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unitech/pm2"><b>Unitech/pm2</b></a><br><sub>Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer.</sub></td>
-<td align="right"><b>43,343</b></td>
-<td align="right">2,737</td>
+<td align="right"><b>43,344</b></td>
+<td align="right">2,736</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/CorentinTh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CorentinTh/it-tools"><b>CorentinTh/it-tools</b></a><br><sub>Collection of handy online tools for developers, with great UX.</sub></td>
-<td align="right"><b>41,538</b></td>
+<td align="right"><b>41,553</b></td>
 <td align="right">5,652</td>
 <td>Vue</td>
 </tr>
@@ -736,7 +736,7 @@
 | JavaScript | 12 | ███▊ | 345k | #3 <a href="https://github.com/juliangarnier/anime">juliangarnier/anime</a> |
 | TypeScript | 11 | ███▍ | 154k | #20 <a href="https://github.com/marmelab/react-admin">marmelab/react-admin</a> |
 | Rust | 9 | ██▊ | 212k | #1 <a href="https://github.com/rtk-ai/rtk">rtk-ai/rtk</a> |
-| No language detected | 8 | ██▌ | 160k | #5 <a href="https://github.com/elder-plinius/CL4R1T4S">elder-plinius/CL4R1T4S</a> |
+| No language detected | 8 | ██▌ | 161k | #5 <a href="https://github.com/elder-plinius/CL4R1T4S">elder-plinius/CL4R1T4S</a> |
 | Go | 7 | ██▏ | 127k | #11 <a href="https://github.com/The-Vibe-Company/quivr">The-Vibe-Company/quivr</a> |
 | PHP | 5 | █▌ | 79k | #21 <a href="https://github.com/fzaninotto/Faker">fzaninotto/Faker</a> |
 | C++ | 4 | █▎ | 131k | #2 <a href="https://github.com/ocornut/imgui">ocornut/imgui</a> |

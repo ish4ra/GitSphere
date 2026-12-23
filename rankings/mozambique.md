@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 666</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/PauloPhagula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PauloPhagula/awesome-mpesa"><b>PauloPhagula/awesome-mpesa</b></a><br><sub>Uma seleção de artigos, bibliotecas, e recursos úteis sobre a Open API do M-Pesa em Moçambique</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
@@ -738,7 +738,7 @@
 | Go | 10 | ███████▎ | 227 | #10 <a href="https://github.com/GraHms/govinci">GraHms/govinci</a> |
 | JavaScript | 9 | ██████▌ | 194 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |
 | Python | 8 | █████▉ | 679 | #3 <a href="https://github.com/americo/sqlifinder">americo/sqlifinder</a> |
-| No language detected | 8 | █████▉ | 170 | #20 <a href="https://github.com/PauloPhagula/awesome-mpesa">PauloPhagula/awesome-mpesa</a> |
+| No language detected | 8 | █████▉ | 171 | #20 <a href="https://github.com/PauloPhagula/awesome-mpesa">PauloPhagula/awesome-mpesa</a> |
 | Java | 8 | █████▉ | 143 | #26 <a href="https://github.com/paymentsds/mpesa-java-sdk">paymentsds/mpesa-java-sdk</a> |
 | Rust | 4 | ██▉ | 475 | #2 <a href="https://github.com/KevenGoncalves/lig">KevenGoncalves/lig</a> |
 | C# | 3 | ██▏ | 192 | #5 <a href="https://github.com/kezerocom/Netly">kezerocom/Netly</a> |

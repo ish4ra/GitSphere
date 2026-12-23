@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 549</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,58 +542,58 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/danshilm"><img src="https://avatars.githubusercontent.com/u/20923978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danshilm"><b>Danshil Kokil Mungur</b></a><br><sub>&#64;danshilm</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">26</td>
+<td><sub>Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/tanoojoy"><img src="https://avatars.githubusercontent.com/u/43057493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanoojoy"><b>Tanoo Joyekurun</b></a><br><sub>&#64;tanoojoy</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">22</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/vnsnippets"><img src="https://avatars.githubusercontent.com/u/16542151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vnsnippets"><b>Vidush H. Namah</b></a><br><sub>&#64;vnsnippets</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">12</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/yvann"><img src="https://avatars.githubusercontent.com/u/463129?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvann"><b>Yvann Boucher</b></a><br><sub>&#64;yvann</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/nirmal-k-r"><img src="https://avatars.githubusercontent.com/u/45707150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirmal-k-r"><b>Nirmal Rampersand</b></a><br><sub>&#64;nirmal-k-r</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">110</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/xeonnux"><img src="https://avatars.githubusercontent.com/u/80192120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xeonnux"><b>Fabrice Madre</b></a><br><sub>&#64;xeonnux</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">86</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/legenie1"><img src="https://avatars.githubusercontent.com/u/72471055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/legenie1"><b>Moffo Sergeo</b></a><br><sub>&#64;legenie1</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">59</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/MisterValiant"><img src="https://avatars.githubusercontent.com/u/81043907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MisterValiant"><b>MisterValiant</b></a><br><sub>&#64;MisterValiant</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">37</td>
-<td><sub>Mauritius</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/danshilm"><img src="https://avatars.githubusercontent.com/u/20923978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danshilm"><b>Danshil Kokil Mungur</b></a><br><sub>&#64;danshilm</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">26</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -1470,9 +1470,9 @@
 | 812 | [s2prod](https://github.com/s2prod) <sub>&#64;s2prod</sub> | **0** | 30 | <sub>Mauritius</sub> |
 | 813 | [Bilal](https://github.com/BilalMP) <sub>&#64;BilalMP</sub> | **0** | 29 | <sub>Mauritius</sub> |
 | 814 | [Hamza Shoukat](https://github.com/hamzashoukat94) <sub>&#64;hamzashoukat94</sub> | **0** | 29 | <sub>Port Louis, Mauritius</sub> |
-| 815 | [altruisticode22amyaaz.au](https://github.com/amyaaz22) <sub>&#64;amyaaz22</sub> | **0** | 27 | <sub>Port-Louis, Mauritius</sub> |
-| 816 | [Guillaume Juste](https://github.com/GuiPro0408) <sub>&#64;GuiPro0408</sub> | **0** | 27 | <sub>Cap Malheureux, Mauritius</sub> |
-| 817 | [sarvam seetohul](https://github.com/sasatee) <sub>&#64;sasatee</sub> | **0** | 27 | <sub>Mauritius</sub> |
+| 815 | [sarvam seetohul](https://github.com/sasatee) <sub>&#64;sasatee</sub> | **0** | 28 | <sub>Mauritius</sub> |
+| 816 | [altruisticode22amyaaz.au](https://github.com/amyaaz22) <sub>&#64;amyaaz22</sub> | **0** | 27 | <sub>Port-Louis, Mauritius</sub> |
+| 817 | [Guillaume Juste](https://github.com/GuiPro0408) <sub>&#64;GuiPro0408</sub> | **0** | 27 | <sub>Cap Malheureux, Mauritius</sub> |
 | 818 | [Chibuzor Moses Uzowuru](https://github.com/uzowurumauritius-rgb) <sub>&#64;uzowurumauritius-rgb</sub> | **0** | 27 | <sub>Pamplemousses, Mauritius</sub> |
 | 819 | [Valery Ambroise](https://github.com/vambroise) <sub>&#64;vambroise</sub> | **0** | 27 | <sub>Mauritius</sub> |
 | 820 | [NGUIDJOI BELL Alain Roger](https://github.com/nguidjoi) <sub>&#64;nguidjoi</sub> | **0** | 26 | <sub>Mauritius</sub> |

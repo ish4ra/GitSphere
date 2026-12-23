@@ -9,7 +9,7 @@ Discover the most-starred GitHub repositories by country.
 | ⭐<br><sub><b>Repositories</b></sub> | <a href="./developers/README.md">👥<br><sub>Developers</sub></a> | <a href="./contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **24,227** repositories ranked
+**250** countries and territories · **24,239** repositories ranked
 
 <sub>🟢 141 published · 🟡 109 provisional</sub>
 
@@ -25,7 +25,7 @@ Ranked by the combined stars of each country’s top 100 repositories. <a href="
 
 | # | Country | Combined ★ | | Leader |
 | --: | :-- | --: | :-- | :-- |
-| 🥇 | 🇺🇸 <a href="./united-states.md">United States</a> | **12M** | ██████████ | <sub>codecrafters-io/build-your-own-x · ★ 570k</sub> |
+| 🥇 | 🇺🇸 <a href="./united-states.md">United States</a> | **12M** | ██████████ | <sub>codecrafters-io/build-your-own-x · ★ 571k</sub> |
 | 🥈 | 🇨🇳 <a href="./china.md">China</a> | **5.4M** | ████▌ | <sub>521xueweihan/HelloGitHub · ★ 197k</sub> |
 | 🥉 | 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a> | **3.2M** | ██▋ | <sub>nilbuild/developer-roadmap · ★ 374k</sub> |
 | 4 | 🇩🇪 <a href="./germany.md">Germany</a> | **2.9M** | ██▍ | <sub>n8n-io/n8n · ★ 215k</sub> |
@@ -93,7 +93,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟡 100 | 1.0k | <sub>Ziyadsk/scc · ★ 123</sub> |
 | 41 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 100 | 891 | <sub>gokoururi/homepage · ★ 132</sub> |
 | 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 758 | <sub>kodjodevf/d4rt · ★ 77</sub> |
-| 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 669 | <sub>ntu-aris/MMAUD · ★ 302</sub> |
+| 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 670 | <sub>ntu-aris/MMAUD · ★ 303</sub> |
 | 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 626 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
 | 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 511 | <sub>alidi-hassani/IMEI-Tracker · ★ 16</sub> |
@@ -125,15 +125,15 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 6 | 🇰🇷 [South Korea](./south-korea.md) | 🟢 100 | 976k | <sub>code-yeongyu/oh-my-openagent · ★ 72k</sub> |
 | 7 | 🇹🇼 [Taiwan](./taiwan.md) | 🟢 100 | 887k | <sub>vinta/awesome-python · ★ 342k</sub> |
 | 8 | 🇮🇱 [Israel](./israel.md) | 🟢 100 | 823k | <sub>goldbergyoni/nodebestpractices · ★ 106k</sub> |
-| 9 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 100 | 703k | <sub>f/prompts.chat · ★ 180k</sub> |
-| 10 | 🇻🇳 [Vietnam](./vietnam.md) | 🟢 100 | 497k | <sub>nextlevelbuilder/ui-ux-pro-max-skill · ★ 166k</sub> |
-| 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟢 100 | 393k | <sub>shanraisshan/claude-code-best-pract… · ★ 75k</sub> |
+| 9 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 100 | 703k | <sub>f/prompts.chat · ★ 181k</sub> |
+| 10 | 🇻🇳 [Vietnam](./vietnam.md) | 🟢 100 | 498k | <sub>nextlevelbuilder/ui-ux-pro-max-skill · ★ 167k</sub> |
+| 11 | 🇵🇰 [Pakistan](./pakistan.md) | 🟢 100 | 394k | <sub>shanraisshan/claude-code-best-pract… · ★ 75k</sub> |
 | 12 | 🇮🇩 [Indonesia](./indonesia.md) | 🟢 100 | 286k | <sub>HunxByts/GhostTrack · ★ 21k</sub> |
 | 13 | 🇦🇪 [United Arab Emirates](./united-arab-emirates.md) | 🟢 100 | 262k | <sub>vxcontrol/pentagi · ★ 37k</sub> |
 | 14 | 🇹🇭 [Thailand](./thailand.md) | 🟢 100 | 199k | <sub>elysiajs/elysia · ★ 20k</sub> |
 | 15 | 🇨🇾 [Cyprus](./cyprus.md) | 🟢 100 | 197k | <sub>AdguardTeam/AdGuardHome · ★ 39k</sub> |
 | 16 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟢 100 | 169k | <sub>htr-tech/zphisher · ★ 18k</sub> |
-| 17 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟢 100 | 125k | <sub>0xAX/linux-insides · ★ 34k</sub> |
+| 17 | 🇰🇿 [Kazakhstan](./kazakhstan.md) | 🟢 100 | 126k | <sub>0xAX/linux-insides · ★ 34k</sub> |
 | 18 | 🇮🇷 [Iran](./iran.md) | 🟢 100 | 123k | <sub>amir1376/ab-download-manager · ★ 20k</sub> |
 | 19 | 🇵🇭 [Philippines](./philippines.md) | 🟢 100 | 118k | <sub>audreyfeldroy/favicon-cheat-sheet · ★ 9.9k</sub> |
 | 20 | 🇲🇾 [Malaysia](./malaysia.md) | 🟢 100 | 111k | <sub>MoonTechLab/LunaTV · ★ 11k</sub> |
@@ -182,15 +182,15 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 5 | 🇪🇸 [Spain](./spain.md) | 🟢 100 | 1.2M | <sub>x1xhlol/system-prompts-and-models-o… · ★ 145k</sub> |
 | 6 | 🇸🇪 [Sweden](./sweden.md) | 🟢 100 | 1.1M | <sub>grafana/grafana · ★ 79k</sub> |
 | 7 | 🇵🇱 [Poland](./poland.md) | 🟢 100 | 1.1M | <sub>trimstray/the-book-of-secret-knowle… · ★ 268k</sub> |
-| 8 | 🇮🇹 [Italy](./italy.md) | 🟢 100 | 935k | <sub>FiloSottile/mkcert · ★ 60k</sub> |
+| 8 | 🇮🇹 [Italy](./italy.md) | 🟢 100 | 936k | <sub>FiloSottile/mkcert · ★ 60k</sub> |
 | 9 | 🇨🇭 [Switzerland](./switzerland.md) | 🟢 100 | 837k | <sub>docling-project/docling · ★ 72k</sub> |
-| 10 | 🇫🇮 [Finland](./finland.md) | 🟢 100 | 691k | <sub>iluwatar/java-design-patterns · ★ 95k</sub> |
-| 11 | 🇦🇹 [Austria](./austria.md) | 🟢 100 | 686k | <sub>earendil-works/pi · ★ 128k</sub> |
+| 10 | 🇫🇮 [Finland](./finland.md) | 🟢 100 | 692k | <sub>iluwatar/java-design-patterns · ★ 95k</sub> |
+| 11 | 🇦🇹 [Austria](./austria.md) | 🟢 100 | 687k | <sub>earendil-works/pi · ★ 129k</sub> |
 | 12 | 🇳🇴 [Norway](./norway.md) | 🟢 100 | 607k | <sub>sherlock-project/sherlock · ★ 124k</sub> |
 | 13 | 🇺🇦 [Ukraine](./ukraine.md) | 🟢 100 | 601k | <sub>serhii-londar/open-source-mac-os-ap… · ★ 52k</sub> |
 | 14 | 🇮🇪 [Ireland](./ireland.md) | 🟢 100 | 522k | <sub>MunGell/awesome-for-beginners · ★ 93k</sub> |
 | 15 | 🇧🇪 [Belgium](./belgium.md) | 🟢 100 | 508k | <sub>CorentinJ/Real-Time-Voice-Cloning · ★ 60k</sub> |
-| 16 | 🇷🇴 [Romania](./romania.md) | 🟢 100 | 480k | <sub>florinpop17/app-ideas · ★ 99k</sub> |
+| 16 | 🇷🇴 [Romania](./romania.md) | 🟢 100 | 481k | <sub>florinpop17/app-ideas · ★ 99k</sub> |
 | 17 | 🇬🇷 [Greece](./greece.md) | 🟢 100 | 413k | <sub>Chalarangelo/30-seconds-of-code · ★ 130k</sub> |
 | 18 | 🇨🇿 [Czechia](./czechia.md) | 🟢 100 | 394k | <sub>agent0ai/agent-zero · ★ 20k</sub> |
 | 19 | 🇩🇰 [Denmark](./denmark.md) | 🟢 100 | 390k | <sub>Unity-Technologies/ml-agents · ★ 20k</sub> |
@@ -198,7 +198,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 21 | 🇵🇹 [Portugal](./portugal.md) | 🟢 100 | 311k | <sub>jonasschmedtmann/complete-javascrip… · ★ 17k</sub> |
 | 22 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟢 100 | 251k | <sub>bobeff/open-source-games · ★ 19k</sub> |
 | 23 | 🇪🇪 [Estonia](./estonia.md) | 🟢 100 | 227k | <sub>AvaloniaUI/Avalonia · ★ 32k</sub> |
-| 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 215k | <sub>Niko1221/Strata · ★ 67k</sub> |
+| 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 216k | <sub>Niko1221/Strata · ★ 68k</sub> |
 | 25 | 🇭🇷 [Croatia](./croatia.md) | 🟢 100 | 191k | <sub>stamparm/maltrail · ★ 8.7k</sub> |
 | 26 | 🇱🇻 [Latvia](./latvia.md) | 🟢 100 | 185k | <sub>ColorlibHQ/AdminLTE · ★ 46k</sub> |
 | 27 | 🇭🇺 [Hungary](./hungary.md) | 🟢 100 | 184k | <sub>HelloZeroNet/ZeroNet · ★ 19k</sub> |
@@ -222,7 +222,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 45 | 🇯🇪 [Jersey](./jersey.md) | 🟡 100 | 6.6k | <sub>structurizr/java · ★ 1.1k</sub> |
 | 46 | 🇬🇬 [Guernsey](./guernsey.md) | 🟡 100 | 3.2k | <sub>tris203/precognition.nvim · ★ 1.4k</sub> |
 | 47 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟡 100 | 2.8k | <sub>mayabot/mynlp · ★ 683</sub> |
-| 48 | 🇲🇨 [Monaco](./monaco.md) | 🟡 100 | 2.4k | <sub>flowkeeper-org/fk-desktop · ★ 275</sub> |
+| 48 | 🇲🇨 [Monaco](./monaco.md) | 🟡 100 | 2.4k | <sub>flowkeeper-org/fk-desktop · ★ 277</sub> |
 | 49 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟡 100 | 1.7k | <sub>PrinsFrank/standards · ★ 489</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟡 100 | 1.0k | <sub>Llandy3d/pytheus · ★ 96</sub> |
 | 51 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟡 100 | 1.0k | <sub>kruseio/hygg · ★ 365</sub> |
@@ -234,7 +234,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 
 | # | Country | Repositories | Combined ★ | Leader |
 | --: | :-- | --: | --: | :-- |
-| 1 | 🇺🇸 [United States](./united-states.md) | 🟢 100 | 12M | <sub>codecrafters-io/build-your-own-x · ★ 570k</sub> |
+| 1 | 🇺🇸 [United States](./united-states.md) | 🟢 100 | 12M | <sub>codecrafters-io/build-your-own-x · ★ 571k</sub> |
 | 2 | 🇨🇦 [Canada](./canada.md) | 🟢 100 | 2.1M | <sub>ultraworkers/claw-code · ★ 194k</sub> |
 | 3 | 🇲🇽 [Mexico](./mexico.md) | 🟢 100 | 132k | <sub>FavioVazquez/ds-cheatsheets · ★ 16k</sub> |
 | 4 | 🇸🇻 [El Salvador](./el-salvador.md) | 🟢 100 | 92k | <sub>binux/pyspider · ★ 17k</sub> |
@@ -340,7 +340,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇦🇶 [Antarctica](./antarctica.md) | 🟢 100 | 93k | <sub>MarlinFirmware/Marlin · ★ 18k</sub> |
 | 2 | 🇬🇸 [South Georgia &amp; South Sandwich Islands](./south-georgia-south-sandwich-islands.md) | 🟢 97 | 1.1k | <sub>Autossh/autossh · ★ 635</sub> |
-| 3 | 🇭🇲 [Heard &amp; McDonald Islands](./heard-mcdonald-islands.md) | 🟢 88 | 294 | <sub>WildChickenUniversity/WildChickenUn… · ★ 127</sub> |
+| 3 | 🇭🇲 [Heard &amp; McDonald Islands](./heard-mcdonald-islands.md) | 🟢 100 | 295 | <sub>WildChickenUniversity/WildChickenUn… · ★ 127</sub> |
 | 4 | 🇧🇻 [Bouvet Island](./bouvet-island.md) | 🟢 73 | 159 | <sub>KirarinSnow/Google-Code-Jam · ★ 82</sub> |
 | 5 | 🇹🇫 [French Southern Territories](./french-southern-territories.md) | 🟢 48 | 75 | <sub>seeschloss/jus · ★ 17</sub> |
 

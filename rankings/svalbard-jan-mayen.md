@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/transliteration"><b>PrinsFrank/transliteration</b></a><br><sub>A typed wrapper for the native PHP transliterator offering typed and documented arguments instead of an arbitrary string</sub></td>
-<td align="right"><b>9</b></td>
+<td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 21 | ████████ | 151 | #7 <a href="https://github.com/loathers/garbage-collector">loathers/garbage-collector</a> |
-| PHP | 14 | █████▍ | 912 | #1 <a href="https://github.com/PrinsFrank/standards">PrinsFrank/standards</a> |
+| PHP | 14 | █████▍ | 911 | #1 <a href="https://github.com/PrinsFrank/standards">PrinsFrank/standards</a> |
 | Python | 9 | ███▍ | 76 | #9 <a href="https://github.com/sunnyerteit/crackDesignStudy">sunnyerteit/crackDesignStudy</a> |
 | No language detected | 8 | ███ | 49 | #14 <a href="https://github.com/adventure-js/about">adventure-js/about</a> |
 | JavaScript | 8 | ███ | 28 | #49 <a href="https://github.com/loathers/locket-ui">loathers/locket-ui</a> |

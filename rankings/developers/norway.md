@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 889</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -786,8 +786,8 @@
 | 152 | [Terje Io](https://github.com/terjeio) <sub>&#64;terjeio</sub> | **248** | 38 | <sub>Norway</sub> |
 | 153 | [tebl](https://github.com/tebl) <sub>&#64;tebl</sub> | **245** | 62 | <sub>Norway</sub> |
 | 154 | [Fred](https://github.com/daster79) <sub>&#64;daster79</sub> | **243** | 140 | <sub>Norway</sub> |
-| 155 | [Glenn Slotte](https://github.com/glennsl) <sub>&#64;glennsl</sub> | **240** | 214 | <sub>Oslo, Norway</sub> |
-| 156 | [Andreas Nilsen](https://github.com/adde88) <sub>&#64;adde88</sub> | **239** | 256 | <sub>Norway</sub> |
+| 155 | [Andreas Nilsen](https://github.com/adde88) <sub>&#64;adde88</sub> | **239** | 256 | <sub>Norway</sub> |
+| 156 | [Glenn Slotte](https://github.com/glennsl) <sub>&#64;glennsl</sub> | **239** | 214 | <sub>Oslo, Norway</sub> |
 | 157 | [Vasiliy Ermolovich](https://github.com/nashby) <sub>&#64;nashby</sub> | **235** | 152 | <sub>Norway, Oslo</sub> |
 | 158 | [Erik Faye-Lund](https://github.com/kusma) <sub>&#64;kusma</sub> | **235** | 109 | <sub>Oslo, Norway</sub> |
 | 159 | [Thomas Johansen](https://github.com/thomasjo) <sub>&#64;thomasjo</sub> | **234** | 62 | <sub>Tromsø, Norway</sub> |
@@ -870,8 +870,8 @@
 | 236 | [Rolf Haug](https://github.com/rahaug) <sub>&#64;rahaug</sub> | **170** | 26 | <sub>Oslo, Norway</sub> |
 | 237 | [Fredrik Strand Oseberg](https://github.com/FredrikOseberg) <sub>&#64;FredrikOseberg</sub> | **169** | 76 | <sub>Norway</sub> |
 | 238 | [Fatih Giriş](https://github.com/fgiris) <sub>&#64;fgiris</sub> | **169** | 19 | <sub>Oslo</sub> |
-| 239 | [Gisle Aas](https://github.com/gisle) <sub>&#64;gisle</sub> | **168** | 68 | <sub>Bergen, Norway</sub> |
-| 240 | [Ole Eskild Steensen](https://github.com/oleeskild) <sub>&#64;oleeskild</sub> | **167** | 97 | <sub>Norway</sub> |
+| 239 | [Ole Eskild Steensen](https://github.com/oleeskild) <sub>&#64;oleeskild</sub> | **167** | 97 | <sub>Norway</sub> |
+| 240 | [Gisle Aas](https://github.com/gisle) <sub>&#64;gisle</sub> | **167** | 68 | <sub>Bergen, Norway</sub> |
 | 241 | [UVVM](https://github.com/UVVM) <sub>&#64;UVVM</sub> | **167** | 7 | <sub>Norway</sub> |
 | 242 | [Christopher](https://github.com/skllcrn) <sub>&#64;skllcrn</sub> | **167** | 6 | <sub>Norway</sub> |
 | 243 | [Lars Ivar Hatledal](https://github.com/markaren) <sub>&#64;markaren</sub> | **166** | 51 | <sub>Norway</sub> |
@@ -890,11 +890,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Marius Gripsgard](https://github.com/mariogrip) <sub>&#64;mariogrip</sub> | **161** | 163 | <sub>Bergen, Norway</sub> |
-| 252 | [Christopher](https://github.com/itschip) <sub>&#64;itschip</sub> | **161** | 154 | <sub>Norway</sub> |
-| 253 | [Lukasz Mentel](https://github.com/lmmentel) <sub>&#64;lmmentel</sub> | **161** | 64 | <sub>Oslo</sub> |
-| 254 | [Lars Tveito](https://github.com/larstvei) <sub>&#64;larstvei</sub> | **161** | 62 | <sub>Oslo</sub> |
-| 255 | [Adrian](https://github.com/hypervisor) <sub>&#64;hypervisor</sub> | **161** | 32 | <sub>Bergen, Norway</sub> |
+| 251 | [Adrian](https://github.com/hypervisor) <sub>&#64;hypervisor</sub> | **162** | 32 | <sub>Bergen, Norway</sub> |
+| 252 | [Marius Gripsgard](https://github.com/mariogrip) <sub>&#64;mariogrip</sub> | **161** | 163 | <sub>Bergen, Norway</sub> |
+| 253 | [Christopher](https://github.com/itschip) <sub>&#64;itschip</sub> | **161** | 154 | <sub>Norway</sub> |
+| 254 | [Lukasz Mentel](https://github.com/lmmentel) <sub>&#64;lmmentel</sub> | **161** | 64 | <sub>Oslo</sub> |
+| 255 | [Lars Tveito](https://github.com/larstvei) <sub>&#64;larstvei</sub> | **161** | 62 | <sub>Oslo</sub> |
 | 256 | [Sander Land](https://github.com/sanderland) <sub>&#64;sanderland</sub> | **160** | 56 | <sub>Oslo, Norway</sub> |
 | 257 | [Ronny Bergmann](https://github.com/kellertuer) <sub>&#64;kellertuer</sub> | **160** | 32 | <sub>Trondheim</sub> |
 | 258 | [Alfred Bratterud](https://github.com/alfreb) <sub>&#64;alfreb</sub> | **160** | 28 | <sub>Oslo, Norway</sub> |

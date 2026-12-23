@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Java &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CX.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dee-dee-catorce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dee-dee-catorce/desksaw"><b>dee-dee-catorce/desksaw</b></a><br><sub>An interactable desktop pet based on the Expie from Casualties Unknown, a neat little game by Orsoniks/Moffee.</sub></td>
-<td align="right"><b>265</b></td>
+<td align="right"><b>269</b></td>
 <td align="right">34</td>
 <td>GDScript</td>
 </tr>
@@ -746,7 +746,7 @@
 | C# | 2 | ▉ | 3 | #33 <a href="https://github.com/BiteTheDDDDt/Putransfer">BiteTheDDDDt/Putransfer</a> |
 | Astro | 2 | ▉ | 2 | #35 <a href="https://github.com/IFREADLI/Astro-Ownio-blogs">IFREADLI/Astro-Ownio-blogs</a> |
 | HTML | 2 | ▉ | 2 | #40 <a href="https://github.com/teamhackme/teamhackme.github.io">teamhackme/teamhackme.github.io</a> |
-| GDScript | 1 | ▌ | 265 | #3 <a href="https://github.com/dee-dee-catorce/desksaw">dee-dee-catorce/desksaw</a> |
+| GDScript | 1 | ▌ | 269 | #3 <a href="https://github.com/dee-dee-catorce/desksaw">dee-dee-catorce/desksaw</a> |
 | C | 1 | ▌ | 4 | #21 <a href="https://github.com/Tango-Club/Sometime">Tango-Club/Sometime</a> |
 | Dart | 1 | ▌ | 1 | #52 <a href="https://github.com/ECE-366-Final-Project/front_end">ECE-366-Final-Project/front&#95;end</a> |
 | PLpgSQL | 1 | ▌ | 1 | #65 <a href="https://github.com/ScriptKitKat/inci-database">ScriptKitKat/inci-database</a> |

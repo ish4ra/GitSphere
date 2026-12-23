@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
+| <a href="../japan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/japan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 955</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/keijiro"><img src="https://avatars.githubusercontent.com/u/343936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keijiro"><b>Keijiro Takahashi</b></a><br><sub>&#64;keijiro</sub></td>
-<td align="right"><b>24,011</b></td>
+<td align="right"><b>24,012</b></td>
 <td align="right">965</td>
 <td><sub>Japan</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/guo-yu"><img src="https://avatars.githubusercontent.com/u/1269537?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guo-yu"><b>Guo Yu</b></a><br><sub>&#64;guo-yu</sub></td>
-<td align="right"><b>6,733</b></td>
+<td align="right"><b>6,735</b></td>
 <td align="right">217</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/baku89"><img src="https://avatars.githubusercontent.com/u/2124392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baku89"><b>Baku Hashimoto</b></a><br><sub>&#64;baku89</sub></td>
-<td align="right"><b>1,353</b></td>
+<td align="right"><b>1,354</b></td>
 <td align="right">119</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -747,7 +747,7 @@
 | 113 | [James K Nelson](https://github.com/jamesknelson) <sub>&#64;jamesknelson</sub> | **1,116** | 138 | <sub>Tokyo, Japan</sub> |
 | 114 | [ラムダ](https://github.com/yoidea) <sub>&#64;yoidea</sub> | **1,104** | 38 | <sub>Nagano, Japan</sub> |
 | 115 | [sureJiang](https://github.com/sureJiang) <sub>&#64;sureJiang</sub> | **1,099** | 7 | <sub>Tokyo</sub> |
-| 116 | [湊大典](https://github.com/ab25cq) <sub>&#64;ab25cq</sub> | **1,096** | 59 | <sub>Kyoto, Japan</sub> |
+| 116 | [湊大典](https://github.com/ab25cq) <sub>&#64;ab25cq</sub> | **1,095** | 59 | <sub>Kyoto, Japan</sub> |
 | 117 | [KallyDev](https://github.com/kallydev) <sub>&#64;kallydev</sub> | **1,091** | 66 | <sub>Tokyo</sub> |
 | 118 | [Hiroshi Kimura](https://github.com/muukii) <sub>&#64;muukii</sub> | **1,086** | 323 | <sub>Tokyo, Japan</sub> |
 | 119 | [Takayama Fumihiko](https://github.com/tekezo) <sub>&#64;tekezo</sub> | **1,086** | 18 | <sub>Japan</sub> |
@@ -816,9 +816,9 @@
 | 182 | [Mirone](https://github.com/Saul-Mirone) <sub>&#64;Saul-Mirone</sub> | **827** | 22 | <sub>Tokyo</sub> |
 | 183 | [Haruki Kondo](https://github.com/mashharuki) <sub>&#64;mashharuki</sub> | **825** | 1,055 | <sub>Japan</sub> |
 | 184 | [Misaki Taesu (Nakano)](https://github.com/mnmxmx) <sub>&#64;mnmxmx</sub> | **815** | 15 | <sub>tokyo</sub> |
-| 185 | [Shintaro Katafuchi](https://github.com/hotchemi) <sub>&#64;hotchemi</sub> | **810** | 100 | <sub>Japan</sub> |
-| 186 | [Toshiki Maekawa](https://github.com/maekawatoshiki) <sub>&#64;maekawatoshiki</sub> | **809** | 298 | <sub>Tokyo, Japan</sub> |
-| 187 | [Kanshi TANAIKE](https://github.com/tanaikech) <sub>&#64;tanaikech</sub> | **809** | 156 | <sub>Japan</sub> |
+| 185 | [Kanshi TANAIKE](https://github.com/tanaikech) <sub>&#64;tanaikech</sub> | **810** | 156 | <sub>Japan</sub> |
+| 186 | [Shintaro Katafuchi](https://github.com/hotchemi) <sub>&#64;hotchemi</sub> | **810** | 100 | <sub>Japan</sub> |
+| 187 | [Toshiki Maekawa](https://github.com/maekawatoshiki) <sub>&#64;maekawatoshiki</sub> | **809** | 298 | <sub>Tokyo, Japan</sub> |
 | 188 | [Akihiko Kusanagi](https://github.com/nagix) <sub>&#64;nagix</sub> | **807** | 60 | <sub>Tokyo</sub> |
 | 189 | [Chris Bracken](https://github.com/cbracken) <sub>&#64;cbracken</sub> | **804** | 33 | <sub>Tokyo, Japan</sub> |
 | 190 | [minsle](https://github.com/minsle) <sub>&#64;minsle</sub> | **802** | 2 | <sub>Japan</sub> |

@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazygit"><b>jesseduffield/lazygit</b></a><br><sub>simple terminal UI for git commands</sub></td>
-<td align="right"><b>84,591</b></td>
-<td align="right">3,267</td>
+<td align="right"><b>84,614</b></td>
+<td align="right">3,264</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/jesseduffield.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield/lazydocker"><b>jesseduffield/lazydocker</b></a><br><sub>The lazier way to manage everything docker</sub></td>
-<td align="right"><b>53,634</b></td>
-<td align="right">1,807</td>
+<td align="right"><b>53,643</b></td>
+<td align="right">1,805</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Donchitos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Donchitos/Claude-Code-Game-Studios"><b>Donchitos/Claude-Code-Game-Studios</b></a><br><sub>Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mir…</sub></td>
-<td align="right"><b>43,950</b></td>
-<td align="right">5,839</td>
+<td align="right"><b>44,069</b></td>
+<td align="right">5,861</td>
 <td>Shell</td>
 </tr>
 <tr>

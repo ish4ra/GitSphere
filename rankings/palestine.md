@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 705</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/abozanona.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abozanona/pacman-contribution-graph"><b>abozanona/pacman-contribution-graph</b></a><br><sub>👻🧱🚀 Turn your GitHub contribution graph into an arcade game SVG animation! Easy to integrate into your profile with…</sub></td>
 <td align="right"><b>272</b></td>
-<td align="right">94</td>
+<td align="right">96</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/MrM8BRH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrM8BRH/Defensive-Security-Hub"><b>MrM8BRH/Defensive-Security-Hub</b></a><br><sub>A curated collection of essential resources, tools, and references for Security Operations Center (SOC) analysts.</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">4</td>
+<td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-korea.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 877</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-korea.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 879</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/code-yeongyu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-yeongyu/oh-my-openagent"><b>code-yeongyu/oh-my-openagent</b></a><br><sub>OmO: Just type &quot;mass ulw&quot; keyword with your prompt. Now you are the master of graph engineering.</sub></td>
-<td align="right"><b>71,622</b></td>
-<td align="right">5,857</td>
+<td align="right"><b>71,625</b></td>
+<td align="right">5,860</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/mingrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mingrammer/diagrams"><b>mingrammer/diagrams</b></a><br><sub>:art: Diagram as Code for prototyping cloud system architectures</sub></td>
 <td align="right"><b>42,862</b></td>
-<td align="right">2,739</td>
+<td align="right">2,738</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Yeachan-Heo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yeachan-Heo/oh-my-claudecode"><b>Yeachan-Heo/oh-my-claudecode</b></a><br><sub>Teams-first Multi-agent orchestration for Claude Code</sub></td>
-<td align="right"><b>41,410</b></td>
-<td align="right">3,681</td>
+<td align="right"><b>41,411</b></td>
+<td align="right">3,684</td>
 <td>TypeScript</td>
 </tr>
 <tr>

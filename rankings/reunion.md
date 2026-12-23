@@ -311,73 +311,73 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/whatsapp-mcp"><b>edouard-claude/whatsapp-mcp</b></a><br><sub>Full-featured WhatsApp MCP server: Rust MCP server + Go whatsmeow bridge. 39 tools, resources, prompts, live notificati…</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">2</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/DSIMB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSIMB/ARID-sf"><b>DSIMB/ARID-sf</b></a><br><sub>Scoring function specific for Antibody-Antigen models.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/pquentin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pquentin/wiktionary-translations"><b>pquentin/wiktionary-translations</b></a><br><sub>Extracts the french-to-english translations from the French Wiktionary</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/theo-futol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/theo-futol/xAdminV2"><b>theo-futol/xAdminV2</b></a> <sub>archived</sub><br><sub>Admin menu RUI V2 opti 0.01ms.</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/fvsch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fvsch/servitsy"><b>fvsch/servitsy</b></a><br><sub>Small, local HTTP server for static files</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Yato97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yato97/XmlParseur"><b>Yato97/XmlParseur</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/elmarco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elmarco/freerdp-rs"><b>elmarco/freerdp-rs</b></a><br><sub>FreeRDP</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">17</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/ludochane.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ludochane/docker-atlas-hbase-solr-zookeeper"><b>ludochane/docker-atlas-hbase-solr-zookeeper</b></a><br><sub>Docker containers for Apache Atlas, HBase, Solr and Zookeeper</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/SimplonReunion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimplonReunion/developpeur-web"><b>SimplonReunion/developpeur-web</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/jeromejaglale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jeromejaglale/laravel-github-webhook"><b>jeromejaglale/laravel-github-webhook</b></a><br><sub>Using a GitHub webhook with Laravel</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">51</td>
-<td><img src="https://github.com/edouard-claude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edouard-claude/whatsapp-mcp"><b>edouard-claude/whatsapp-mcp</b></a><br><sub>Full-featured WhatsApp MCP server: Rust MCP server + Go whatsmeow bridge. 39 tools, resources, prompts, live notificati…</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">2</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -741,12 +741,12 @@
 | Go | 4 | ██▎ | 512 | #1 <a href="https://github.com/edouard-claude/snip">edouard-claude/snip</a> |
 | Haskell | 4 | ██▎ | 106 | #10 <a href="https://github.com/guibou/PyF">guibou/PyF</a> |
 | CSS | 4 | ██▎ | 24 | #65 <a href="https://github.com/fvsch/sass-mq-build">fvsch/sass-mq-build</a> |
-| Lua | 4 | ██▎ | 24 | #44 <a href="https://github.com/theo-futol/xAdminV2">theo-futol/xAdminV2</a> |
+| Lua | 4 | ██▎ | 24 | #45 <a href="https://github.com/theo-futol/xAdminV2">theo-futol/xAdminV2</a> |
 | HTML | 3 | █▊ | 118 | #9 <a href="https://github.com/jonathan-pyt/pepite">jonathan-pyt/pepite</a> |
 | Perl | 3 | █▊ | 44 | #18 <a href="https://github.com/DSIMB/SWORD2">DSIMB/SWORD2</a> |
 | Jupyter Notebook | 3 | █▊ | 31 | #24 <a href="https://github.com/DSIMB/PoincareMSA">DSIMB/PoincareMSA</a> |
 | C | 3 | █▊ | 20 | #37 <a href="https://github.com/elmarco/coolkey">elmarco/coolkey</a> |
-| Rust | 3 | █▊ | 18 | #47 <a href="https://github.com/elmarco/freerdp-rs">elmarco/freerdp-rs</a> |
+| Rust | 3 | █▊ | 19 | #42 <a href="https://github.com/edouard-claude/whatsapp-mcp">edouard-claude/whatsapp-mcp</a> |
 | SCSS | 1 | ▋ | 157 | #4 <a href="https://github.com/fvsch/remarkdown">fvsch/remarkdown</a> |
 | C++ | 1 | ▋ | 100 | #8 <a href="https://github.com/m1cr0lab-esp32/esp-now-network-and-wifi-gateway">m1cr0lab-esp32/esp-now-network-and-wifi…</a> |
 | Astro | 1 | ▋ | 62 | #12 <a href="https://github.com/PhilDL/astro-starter-ghost">PhilDL/astro-starter-ghost</a> |

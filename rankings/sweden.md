@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sweden.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sweden.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sweden.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sweden.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/grafana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grafana/grafana"><b>grafana/grafana</b></a><br><sub>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multipl…</sub></td>
-<td align="right"><b>78,651</b></td>
-<td align="right">15,108</td>
+<td align="right"><b>78,691</b></td>
+<td align="right">15,134</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/hakimel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hakimel/reveal.js"><b>hakimel/reveal.js</b></a><br><sub>The HTML Presentation Framework</sub></td>
-<td align="right"><b>72,810</b></td>
-<td align="right">17,001</td>
+<td align="right"><b>72,817</b></td>
+<td align="right">16,999</td>
 <td>JavaScript</td>
 </tr>
 <tr>

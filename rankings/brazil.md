@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/brazil.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 809</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/brazil.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 800</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,22 +25,22 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/avelino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avelino/awesome-go"><b>avelino/awesome-go</b></a><br><sub>A curated list of awesome Go frameworks, libraries and software</sub></td>
-<td align="right"><b>200,990</b></td>
-<td align="right">13,882</td>
+<td align="right"><b>201,218</b></td>
+<td align="right">13,897</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/vsouza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vsouza/awesome-ios"><b>vsouza/awesome-ios</b></a><br><sub>A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects</sub></td>
-<td align="right"><b>54,379</b></td>
+<td align="right"><b>54,391</b></td>
 <td align="right">7,030</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/lfnovo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lfnovo/open-notebook"><b>lfnovo/open-notebook</b></a><br><sub>An Open Source implementation of Notebook LM with more flexibility and features</sub></td>
-<td align="right"><b>43,063</b></td>
-<td align="right">4,964</td>
+<td align="right"><b>43,111</b></td>
+<td align="right">4,971</td>
 <td>TypeScript</td>
 </tr>
 <tr>

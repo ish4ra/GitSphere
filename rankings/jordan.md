@@ -80,71 +80,71 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><img src="https://github.com/shadijhade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadijhade/glint"><b>shadijhade/glint</b></a><br><sub>A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any driv…</sub></td>
+<td align="right"><b>544</b></td>
+<td align="right">40</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><img src="https://github.com/hussc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hussc/PTCardTabBar"><b>hussc/PTCardTabBar</b></a> <sub>archived</sub><br><sub>Card-Style TabBarController for iOS</sub></td>
 <td align="right"><b>486</b></td>
 <td align="right">62</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/AspNetIdentity.WebApi"><b>tjoudeh/AspNetIdentity.WebApi</b></a><br><sub>Tutorial for Building Simple Membership System using ASP.NET Identity 2.1, ASP.NET Web API, and AngularJS</sub></td>
 <td align="right"><b>445</b></td>
 <td align="right">270</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Samra"><b>NSAntoine/Samra</b></a><br><sub>Proper, full-fledged native Asset Catalog explorer &amp; editor for macOS.</sub></td>
 <td align="right"><b>429</b></td>
 <td align="right">34</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><img src="https://github.com/yazanbaker94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazanbaker94/AntiGravity-AutoAccept"><b>yazanbaker94/AntiGravity-AutoAccept</b></a><br><sub>AntiGravity AutoAccept that actually works and safe</sub></td>
 <td align="right"><b>405</b></td>
 <td align="right">43</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><img src="https://github.com/Revxrsal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Revxrsal/Lamp"><b>Revxrsal/Lamp</b></a><br><sub>A modern annotations-driven commands framework for Java and Kotlin</sub></td>
 <td align="right"><b>362</b></td>
 <td align="right">63</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><img src="https://github.com/hani-momanii.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hani-momanii/SuperNova-Emoji"><b>hani-momanii/SuperNova-Emoji</b></a><br><sub>library to implement and render emojis For Android</sub></td>
 <td align="right"><b>358</b></td>
 <td align="right">109</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack"><b>DefinetlyNotAI/Solidworks-Crack</b></a><br><sub>Guide/Cheatsheet to install Solidworks</sub></td>
 <td align="right"><b>341</b></td>
 <td align="right">25</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/JWTAspNetWebApi"><b>tjoudeh/JWTAspNetWebApi</b></a><br><sub>Tutorial shows how to Issue JSON Web Token in ASP.NET Web API 2 and Owin middleware, then build list of Resource Server…</sub></td>
-<td align="right"><b>321</b></td>
-<td align="right">156</td>
+<td align="right"><b>320</b></td>
+<td align="right">153</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">17</td>
-<td><img src="https://github.com/shadijhade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadijhade/glint"><b>shadijhade/glint</b></a><br><sub>A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any driv…</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">24</td>
-<td>Rust</td>
-</tr>
-<tr>
 <td align="right">18</td>
-<td><img src="https://github.com/SaifAqqad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaifAqqad/AHK_MicMute"><b>SaifAqqad/AHK&#95;MicMute</b></a><br><sub>Super simple mic control with all the tweaks you could ever want</sub></td>
-<td align="right"><b>289</b></td>
+<td><img src="https://github.com/SaifAqqad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SaifAqqad/AHK_MicMute"><b>SaifAqqad/AHK&#95;MicMute</b></a> <sub>archived</sub><br><sub>Super simple mic control with all the tweaks you could ever want</sub></td>
+<td align="right"><b>290</b></td>
 <td align="right">24</td>
 <td>AutoHotkey</td>
 </tr>
@@ -737,16 +737,16 @@
 | JavaScript | 11 | █████▌ | 1.8k | #8 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
 | TypeScript | 10 | █████ | 3.2k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
 | C# | 9 | ████▌ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
-| Java | 6 | ███ | 1.5k | #13 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
-| No language detected | 6 | ███ | 924 | #15 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
-| Rust | 4 | ██ | 855 | #17 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
+| Java | 6 | ███ | 1.5k | #14 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
+| No language detected | 6 | ███ | 924 | #16 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
+| Rust | 4 | ██ | 1.1k | #9 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | Jupyter Notebook | 4 | ██ | 295 | #63 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
 | Go | 3 | █▌ | 455 | #30 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
 | C++ | 2 | █ | 273 | #49 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
 | Kotlin | 2 | █ | 267 | #45 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 199 | #55 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
 | C | 2 | █ | 168 | #71 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
-| AutoHotkey | 1 | ▌ | 289 | #18 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
+| AutoHotkey | 1 | ▌ | 290 | #18 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
 | PHP | 1 | ▌ | 254 | #22 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
 | PowerShell | 1 | ▌ | 127 | #52 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
 | Vue | 1 | ▌ | 100 | #62 <a href="https://github.com/z3by/vuepress-theme-modern-blog">z3by/vuepress-theme-modern-blog</a> |

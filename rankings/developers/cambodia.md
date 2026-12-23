@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 849</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/sublimator"><img src="https://avatars.githubusercontent.com/u/525211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sublimator"><b>Niq Dudfield</b></a><br><sub>&#64;sublimator</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>166</b></td>
 <td align="right">126</td>
 <td><sub>Phnom Penh</sub></td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/lykheang1"><img src="https://avatars.githubusercontent.com/u/38646804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lykheang1"><b>MOEURN Lykheang</b></a><br><sub>&#64;lykheang1</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">108</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -451,44 +451,44 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/PheaSoy"><img src="https://avatars.githubusercontent.com/u/16829392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PheaSoy"><b>Phea Soy</b></a><br><sub>&#64;PheaSoy</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">100</td>
-<td><sub>Phnom Penh, Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/SarinHem"><img src="https://avatars.githubusercontent.com/u/12506280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SarinHem"><b>Sarin</b></a><br><sub>&#64;SarinHem</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">23</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/khavoudom"><img src="https://avatars.githubusercontent.com/u/127710222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khavoudom"><b>Dom</b></a><br><sub>&#64;khavoudom</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">12</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/samreachyan"><img src="https://avatars.githubusercontent.com/u/32268364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samreachyan"><b>Yan Samreach</b></a><br><sub>&#64;samreachyan</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">75</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/amosjyng"><img src="https://avatars.githubusercontent.com/u/1863868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosjyng"><b>Amos Ng</b></a><br><sub>&#64;amosjyng</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">60</td>
 <td><sub>Siem Reap, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/viirak"><img src="https://avatars.githubusercontent.com/u/14965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viirak"><b>Virak</b></a><br><sub>&#64;viirak</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">43</td>
+<td><sub>Phnom Penh, Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/PheaSoy"><img src="https://avatars.githubusercontent.com/u/16829392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PheaSoy"><b>Phea Soy</b></a><br><sub>&#64;PheaSoy</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">100</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
@@ -536,7 +536,7 @@
 <tr>
 <td align="right">74</td>
 <td><a href="https://github.com/radinreth"><img src="https://avatars.githubusercontent.com/u/5484758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/radinreth"><b>Radin Reth</b></a><br><sub>&#64;radinreth</sub></td>
-<td align="right"><b>49</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">126</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
@@ -1683,8 +1683,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,004 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 25 of 174 in round 2.
+- Organizations are excluded. 2,005 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 28 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

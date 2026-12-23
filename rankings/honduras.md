@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 670</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -521,56 +521,56 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/ShellAppTemplate"><b>dansiegel/ShellAppTemplate</b></a><br><sub>This is an experimental app template for creating Prism Modules for Xamarin Forms apps. This is in no way related to Xa…</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">0</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><img src="https://github.com/TheXDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheXDS/Vivianne"><b>TheXDS/Vivianne</b></a><br><sub>Need For Speed 3/4 modding tool</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/daywalkerhn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daywalkerhn/platzi-games-pug-publico"><b>daywalkerhn/platzi-games-pug-publico</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">11</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/obetancourthunicah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/obetancourthunicah/SimplePHPMvcOPP"><b>obetancourthunicah/SimplePHPMvcOPP</b></a><br><sub>Versión de SimplePHPMvc portada a OOP</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/ajomuch92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajomuch92/simple-fontelico-progress-dialog-flutter"><b>ajomuch92/simple-fontelico-progress-dialog-flutter</b></a><br><sub>Flutter project to show a small dialog modal with a loading indicator and text.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><img src="https://github.com/EthereumHN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EthereumHN/AngularMaterialDapp"><b>EthereumHN/AngularMaterialDapp</b></a></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><img src="https://github.com/guitartsword.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guitartsword/vscode-hanaSQL"><b>guitartsword/vscode-hanaSQL</b></a><br><sub>Sap hana query extension for visual studio code (vscode)</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/christiansc96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christiansc96/firebase-storage-net"><b>christiansc96/firebase-storage-net</b></a></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/ShellAppTemplate"><b>dansiegel/ShellAppTemplate</b></a><br><sub>This is an experimental app template for creating Prism Modules for Xamarin Forms apps. This is in no way related to Xa…</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">0</td>
 <td>C#</td>
@@ -746,7 +746,7 @@
 | Solidity | 2 | ▊ | 23 | #51 <a href="https://github.com/Turupawn/EcrecoverInclusionProof">Turupawn/EcrecoverInclusionProof</a> |
 | Ruby | 2 | ▊ | 16 | #90 <a href="https://github.com/Gdiazdiaz/My-Budget">Gdiazdiaz/My-Budget</a> |
 | Swift | 1 | ▍ | 15 | #42 <a href="https://github.com/estampworld/ios-toast-alerts">estampworld/ios-toast-alerts</a> |
-| PHP | 1 | ▍ | 9 | #75 <a href="https://github.com/obetancourthunicah/SimplePHPMvcOPP">obetancourthunicah/SimplePHPMvcOPP</a> |
+| PHP | 1 | ▍ | 9 | #74 <a href="https://github.com/obetancourthunicah/SimplePHPMvcOPP">obetancourthunicah/SimplePHPMvcOPP</a> |
 | Lua | 1 | ▍ | 8 | #89 <a href="https://github.com/EFZR/nvim-configs">EFZR/nvim-configs</a> |
 | Vue | 1 | ▍ | 8 | #85 <a href="https://github.com/ajomuch92/vue-tailwind-elements">ajomuch92/vue-tailwind-elements</a> |
 | C | 1 | ▍ | 7 | #98 <a href="https://github.com/ideras/EasyASM">ideras/EasyASM</a> |
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
 - 77 multi-repository owners are queued for expansion.
-- **Location discovery:** term 61 of 111 in round 1.
+- **Location discovery:** term 64 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

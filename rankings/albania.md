@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 686</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 688</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,8 +123,8 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/banago.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/banago/simple-php-website"><b>banago/simple-php-website</b></a><br><sub>An introductory example of how to build a simple and minimal website built with PHP.</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">805</td>
+<td align="right"><b>325</b></td>
+<td align="right">803</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/NiazMorshed2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiazMorshed2007/shadcn-tour"><b>NiazMorshed2007/shadcn-tour</b></a></td>
-<td align="right"><b>294</b></td>
+<td align="right"><b>293</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
@@ -739,7 +739,7 @@
 | Shell | 6 | ██▉ | 2.0k | #3 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
 | No language detected | 6 | ██▉ | 388 | #30 <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs">Leeway-95/TSA-TSQA-with-LLMs</a> |
 | Go | 4 | █▉ | 815 | #9 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
-| HTML | 3 | █▍ | 603 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
+| HTML | 3 | █▍ | 604 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
 | CSS | 3 | █▍ | 441 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
 | C# | 3 | █▍ | 86 | #83 <a href="https://github.com/nertilpoci/PeopleCounter">nertilpoci/PeopleCounter</a> |
 | C++ | 2 | █ | 710 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |

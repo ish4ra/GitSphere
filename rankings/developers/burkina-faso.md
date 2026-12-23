@@ -38,17 +38,17 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Heathclifffs"><img src="https://avatars.githubusercontent.com/u/105719415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heathclifffs"><b>Yipene Harold BASSOLE</b></a><br><sub>&#64;Heathclifffs</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">25</td>
-<td><sub>BURKINA FASO</sub></td>
-</tr>
-<tr>
-<td align="right">4</td>
 <td><a href="https://github.com/amirrezahaqi"><img src="https://avatars.githubusercontent.com/u/88787993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amirrezahaqi"><b>amirrezahaqi</b></a><br><sub>&#64;amirrezahaqi</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">15</td>
 <td><sub>Guilan Province</sub></td>
+</tr>
+<tr>
+<td align="right">4</td>
+<td><a href="https://github.com/Heathclifffs"><img src="https://avatars.githubusercontent.com/u/105719415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Heathclifffs"><b>Yipene Harold BASSOLE</b></a><br><sub>&#64;Heathclifffs</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">25</td>
+<td><sub>BURKINA FASO</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -521,94 +521,94 @@
 </tr>
 <tr>
 <td align="right">72</td>
-<td><a href="https://github.com/gosse123"><img src="https://avatars.githubusercontent.com/u/139598947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gosse123"><b>Nahounou gosse</b></a><br><sub>&#64;gosse123</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">45</td>
-<td><sub>Burkina Faso</sub></td>
-</tr>
-<tr>
-<td align="right">73</td>
 <td><a href="https://github.com/ouedraogo-ousmane"><img src="https://avatars.githubusercontent.com/u/79582881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouedraogo-ousmane"><b>Ousmane OUEDRAOGO</b></a><br><sub>&#64;ouedraogo-ousmane</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">33</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><a href="https://github.com/yamsaid"><img src="https://avatars.githubusercontent.com/u/166255316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yamsaid"><b>Saïdou YAMEOGO</b></a><br><sub>&#64;yamsaid</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">20</td>
 <td><sub>Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/jomvick"><img src="https://avatars.githubusercontent.com/u/217502378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jomvick"><b>koanda chekib</b></a><br><sub>&#64;jomvick</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">16</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Rafik226"><img src="https://avatars.githubusercontent.com/u/130479987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rafik226"><b>Oumar Abdoul Rafik Sawadogo</b></a><br><sub>&#64;Rafik226</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">16</td>
 <td><sub>Burkina Faso, Kadiogo, Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/mouhyib27"><img src="https://avatars.githubusercontent.com/u/56672820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouhyib27"><b>Mouhyidine OUEDRAOGO</b></a><br><sub>&#64;mouhyib27</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">15</td>
 <td><sub>Ouagadougou, Burkina FASO</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/wendkuni90"><img src="https://avatars.githubusercontent.com/u/174182489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wendkuni90"><b>Wendkuni</b></a><br><sub>&#64;wendkuni90</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">11</td>
 <td><sub>Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/MathisN3x"><img src="https://avatars.githubusercontent.com/u/209634335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MathisN3x"><b>Wozouba Fahd Mathis BILLA</b></a><br><sub>&#64;MathisN3x</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td><sub>Ouagadougou</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/scaf-cheick"><img src="https://avatars.githubusercontent.com/u/55203536?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scaf-cheick"><b>Franck</b></a><br><sub>&#64;scaf-cheick</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/syounoussa"><img src="https://avatars.githubusercontent.com/u/70523872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syounoussa"><b>SIDIBE YOUNOUSSA</b></a><br><sub>&#64;syounoussa</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">5</td>
 <td><sub>Bobo Dioulasso</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/SoryRonald"><img src="https://avatars.githubusercontent.com/u/165383634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoryRonald"><b>Sory Ronald</b></a><br><sub>&#64;SoryRonald</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td><sub>Burkina Faso 🇧🇫</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/Miracle-Zidouemba"><img src="https://avatars.githubusercontent.com/u/92691730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Miracle-Zidouemba"><b>Miracle Zidouemba</b></a><br><sub>&#64;Miracle-Zidouemba</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td><sub>Ouagadougou Burkina Faso</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/konsame"><img src="https://avatars.githubusercontent.com/u/92488972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konsame"><b>Dieudonné Zongo</b></a><br><sub>&#64;konsame</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td><sub>ouagadougou</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/gosse123"><img src="https://avatars.githubusercontent.com/u/139598947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gosse123"><b>Nahounou gosse</b></a><br><sub>&#64;gosse123</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">45</td>
+<td><sub>Burkina Faso</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -1024,9 +1024,9 @@
 | 382 | [Sogo Armel Emmanuel](https://github.com/Sogo95) <sub>&#64;Sogo95</sub> | **1** | 16 | <sub>Burkina Faso</sub> |
 | 383 | [Alimatou Héma](https://github.com/ahema-88) <sub>&#64;ahema-88</sub> | **1** | 15 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 384 | [Ido Elisée](https://github.com/elidpremier) <sub>&#64;elidpremier</sub> | **1** | 15 | <sub>Ouagadougou</sub> |
-| 385 | [GARANE Farida Anne Kevine](https://github.com/farida-garane) <sub>&#64;farida-garane</sub> | **1** | 15 | <sub>Burkina Faso</sub> |
-| 386 | [Massogona COULIBALY](https://github.com/MassogonaCoulibaly) <sub>&#64;MassogonaCoulibaly</sub> | **1** | 15 | <sub>Ouagadougou</sub> |
-| 387 | [MANO Yenouhanma](https://github.com/yenouhanma) <sub>&#64;yenouhanma</sub> | **1** | 15 | <sub>Burkina Faso, Ouagadougou</sub> |
+| 385 | [Massogona COULIBALY](https://github.com/MassogonaCoulibaly) <sub>&#64;MassogonaCoulibaly</sub> | **1** | 15 | <sub>Ouagadougou</sub> |
+| 386 | [MANO Yenouhanma](https://github.com/yenouhanma) <sub>&#64;yenouhanma</sub> | **1** | 15 | <sub>Burkina Faso, Ouagadougou</sub> |
+| 387 | [GARANE Farida Anne Kevine](https://github.com/farida-garane) <sub>&#64;farida-garane</sub> | **1** | 14 | <sub>Burkina Faso</sub> |
 | 388 | [Dimitri KABORE](https://github.com/irtimid-crypt) <sub>&#64;irtimid-crypt</sub> | **1** | 14 | <sub>ouagadougou</sub> |
 | 389 | [Khalil Bechir Kotoko OUATTARA](https://github.com/kb-ouattara) <sub>&#64;kb-ouattara</sub> | **1** | 14 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 390 | [Abdramane NACANABO](https://github.com/bool-kev) <sub>&#64;bool-kev</sub> | **1** | 13 | <sub>Burkina FASO</sub> |
@@ -1668,13 +1668,13 @@
 | :-- | --: | :-- | :-- |
 | Ouagadougou | 436 | ████████ | #14 <a href="https://github.com/spwoodcock">&#64;spwoodcock</a> |
 | Bobo-Dioulasso | 19 | ▍ | #146 <a href="https://github.com/SergeAlain96">&#64;SergeAlain96</a> |
-| Bobo Dioulasso | 12 | ▎ | #81 <a href="https://github.com/syounoussa">&#64;syounoussa</a> |
-| Ouagadougou Burkina Faso | 11 | ▎ | #83 <a href="https://github.com/Miracle-Zidouemba">&#64;Miracle-Zidouemba</a> |
+| Bobo Dioulasso | 12 | ▎ | #80 <a href="https://github.com/syounoussa">&#64;syounoussa</a> |
+| Ouagadougou Burkina Faso | 11 | ▎ | #82 <a href="https://github.com/Miracle-Zidouemba">&#64;Miracle-Zidouemba</a> |
 | Koudougou | 10 | ▏ | #18 <a href="https://github.com/Zangafigue">&#64;Zangafigue</a> |
 | Burkina-Faso | 7 | ▏ | #10 <a href="https://github.com/faso-dev">&#64;faso-dev</a> |
 | Ouagadougou (Burkina Faso) | 5 | ▏ | #1 <a href="https://github.com/Yonaba">&#64;Yonaba</a> |
 | Burkina Faso - Ouagadougou | 4 | ▏ | #12 <a href="https://github.com/bsrodrigue">&#64;bsrodrigue</a> |
-| Burkina Faso 🇧🇫 | 4 | ▏ | #82 <a href="https://github.com/SoryRonald">&#64;SoryRonald</a> |
+| Burkina Faso 🇧🇫 | 4 | ▏ | #81 <a href="https://github.com/SoryRonald">&#64;SoryRonald</a> |
 | Ouagadougou - Burkina Faso | 4 | ▏ | #168 <a href="https://github.com/JulesC07">&#64;JulesC07</a> |
 | Banfora | 4 | ▏ | #364 <a href="https://github.com/omzakrevo">&#64;omzakrevo</a> |
 | Ouagadougou-Burkina Faso | 3 | ▏ | #112 <a href="https://github.com/DaoudaMare">&#64;DaoudaMare</a> |

@@ -287,7 +287,7 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/kostafey"><img src="https://avatars.githubusercontent.com/u/1282079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kostafey"><b>kostafey</b></a><br><sub>&#64;kostafey · 67 followers</sub></td>
+<td><a href="https://github.com/kostafey"><img src="https://avatars.githubusercontent.com/u/1282079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kostafey"><b>kostafey</b></a><br><sub>&#64;kostafey · 66 followers</sub></td>
 <td align="right"><b>848</b></td>
 <td align="right">812</td>
 <td align="right">21</td>
@@ -630,8 +630,8 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/kayamuskas"><img src="https://avatars.githubusercontent.com/u/8166535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayamuskas"><b>Alexandr Logvinov</b></a><br><sub>&#64;kayamuskas · 2 followers</sub></td>
-<td align="right"><b>329</b></td>
-<td align="right">325</td>
+<td align="right"><b>340</b></td>
+<td align="right">335</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1032,16 +1032,16 @@
 | 196 | [Albert Khamidullin](https://github.com/f0ks) <sub>&#64;f0ks</sub> | **61** | 59 | 1 | 0 | 0 |
 | 197 | [Andrey Kapustin](https://github.com/progmult) <sub>&#64;progmult</sub> | **60** | 59 | 0 | 0 | 0 |
 | 198 | [Ognjen](https://github.com/ogi122) <sub>&#64;ogi122</sub> | **60** | 55 | 0 | 0 | 0 |
-| 199 | [urosgluscevic](https://github.com/urosgluscevic) <sub>&#64;urosgluscevic</sub> | **60** | 14 | 44 | 0 | 0 |
-| 200 | [Vojislav Vukotic](https://github.com/VoxMne) <sub>&#64;VoxMne</sub> | **59** | 57 | 0 | 0 | 0 |
-| 201 | [Denis Dmitrienko](https://github.com/castasat) <sub>&#64;castasat</sub> | **58** | 57 | 0 | 0 | 0 |
-| 202 | [Boris](https://github.com/chmaka) <sub>&#64;chmaka</sub> | **58** | 55 | 1 | 0 | 0 |
-| 203 | [Ilija Loncarevic](https://github.com/idoliki) <sub>&#64;idoliki</sub> | **57** | 56 | 0 | 0 | 0 |
-| 204 | [Viktor Lakcevic](https://github.com/WiksonCode) <sub>&#64;WiksonCode</sub> | **57** | 53 | 0 | 0 | 0 |
-| 205 | [Danilo Mugoša](https://github.com/MugosaDanilo) <sub>&#64;MugosaDanilo</sub> | **57** | 51 | 4 | 0 | 0 |
-| 206 | [Ivan Diachkov](https://github.com/Ticha888) <sub>&#64;Ticha888</sub> | **56** | 54 | 0 | 0 | 0 |
-| 207 | [Luka Lučić](https://github.com/lucic88) <sub>&#64;lucic88</sub> | **56** | 53 | 0 | 0 | 0 |
-| 208 | [Konstantin Kovalev](https://github.com/Constantiner) <sub>&#64;Constantiner</sub> | **55** | 49 | 5 | 0 | 0 |
+| 199 | [Konstantin Kovalev](https://github.com/Constantiner) <sub>&#64;Constantiner</sub> | **60** | 54 | 5 | 0 | 0 |
+| 200 | [urosgluscevic](https://github.com/urosgluscevic) <sub>&#64;urosgluscevic</sub> | **60** | 14 | 44 | 0 | 0 |
+| 201 | [Vojislav Vukotic](https://github.com/VoxMne) <sub>&#64;VoxMne</sub> | **59** | 57 | 0 | 0 | 0 |
+| 202 | [Denis Dmitrienko](https://github.com/castasat) <sub>&#64;castasat</sub> | **58** | 57 | 0 | 0 | 0 |
+| 203 | [Boris](https://github.com/chmaka) <sub>&#64;chmaka</sub> | **58** | 55 | 1 | 0 | 0 |
+| 204 | [Ilija Loncarevic](https://github.com/idoliki) <sub>&#64;idoliki</sub> | **57** | 56 | 0 | 0 | 0 |
+| 205 | [Viktor Lakcevic](https://github.com/WiksonCode) <sub>&#64;WiksonCode</sub> | **57** | 53 | 0 | 0 | 0 |
+| 206 | [Danilo Mugoša](https://github.com/MugosaDanilo) <sub>&#64;MugosaDanilo</sub> | **57** | 51 | 4 | 0 | 0 |
+| 207 | [Ivan Diachkov](https://github.com/Ticha888) <sub>&#64;Ticha888</sub> | **56** | 54 | 0 | 0 | 0 |
+| 208 | [Luka Lučić](https://github.com/lucic88) <sub>&#64;lucic88</sub> | **56** | 53 | 0 | 0 | 0 |
 | 209 | [Balsa Asanovic](https://github.com/balsa-asanovic) <sub>&#64;balsa-asanovic</sub> | **55** | 47 | 6 | 0 | 0 |
 | 210 | [Anton Kulyk](https://github.com/anton-kulyk) <sub>&#64;anton-kulyk</sub> | **55** | 20 | 8 | 0 | 0 |
 | 211 | [Ivan Obraztsov](https://github.com/i-obraztsov) <sub>&#64;i-obraztsov</sub> | **54** | 52 | 0 | 0 | 0 |
@@ -1473,7 +1473,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 986 of 1,351 discovered developers (365 awaiting measurement).
+- **Measured:** 988 of 1,351 discovered developers (363 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 20 Dec 2026.

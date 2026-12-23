@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 818</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,23 +228,23 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/shoniisrael.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shoniisrael/Platzi-Tests"><b>shoniisrael/Platzi-Tests</b></a><br><sub>Evaluación de cuestionarios de habilidades en Platzi, respuestas y preguntas.</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">158</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/TaurusOmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaurusOmar/psobf"><b>TaurusOmar/psobf</b></a><br><sub>PowerShell Obfuscator</sub></td>
-<td align="right"><b>259</b></td>
-<td align="right">37</td>
-<td>Go</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
+<td align="right"><b>267</b></td>
+<td align="right">13</td>
+<td>C</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/lineageos-echo-kiosk-satellite"><b>jxlarrea/lineageos-echo-kiosk-satellite</b></a><br><sub>LineageOS 18.1 (Android 11) images for Amazon Echo devices, tuned to run the full Kiosk Satellite experience out of the…</sub></td>
-<td align="right"><b>257</b></td>
-<td align="right">12</td>
-<td>C</td>
+<td><img src="https://github.com/TaurusOmar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaurusOmar/psobf"><b>TaurusOmar/psobf</b></a><br><sub>PowerShell Obfuscator</sub></td>
+<td align="right"><b>259</b></td>
+<td align="right">36</td>
+<td>Go</td>
 </tr>
 <tr>
 <td align="right">33</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hong-kong.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 884</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hong-kong.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 886</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,50 +25,50 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Anduin2017.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Anduin2017/HowToCook"><b>Anduin2017/HowToCook</b></a><br><sub>Programmer&#39;s guide about how to cook at home.</sub></td>
-<td align="right"><b>104,976</b></td>
-<td align="right">11,247</td>
+<td align="right"><b>105,003</b></td>
+<td align="right">11,246</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/louislam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/louislam/uptime-kuma"><b>louislam/uptime-kuma</b></a><br><sub>A fancy self-hosted monitoring tool</sub></td>
-<td align="right"><b>95,787</b></td>
-<td align="right">8,976</td>
+<td align="right"><b>95,849</b></td>
+<td align="right">8,986</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/CLI-Anything"><b>HKUDS/CLI-Anything</b></a><br><sub>&quot;CLI-Anything: Making ALL Software Agent-Native&quot; -- CLI-Hub: https://clianything.cc/</sub></td>
-<td align="right"><b>75,176</b></td>
-<td align="right">6,791</td>
+<td align="right"><b>75,361</b></td>
+<td align="right">6,811</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/byoungd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byoungd/up"><b>byoungd/up</b></a><br><sub>人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。</sub></td>
-<td align="right"><b>71,612</b></td>
-<td align="right">7,090</td>
+<td align="right"><b>71,639</b></td>
+<td align="right">7,086</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/DeepTutor"><b>HKUDS/DeepTutor</b></a><br><sub>DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info</sub></td>
-<td align="right"><b>68,595</b></td>
-<td align="right">8,312</td>
+<td align="right"><b>68,776</b></td>
+<td align="right">8,344</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/nanobot"><b>HKUDS/nanobot</b></a><br><sub>Your lightweight open-source personal agent.</sub></td>
-<td align="right"><b>50,917</b></td>
+<td align="right"><b>50,935</b></td>
 <td align="right">8,841</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/HKUDS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HKUDS/Vibe-Trading"><b>HKUDS/Vibe-Trading</b></a><br><sub>&quot;Vibe-Trading: Your Personal Trading Agent&quot;</sub></td>
-<td align="right"><b>41,659</b></td>
-<td align="right">6,698</td>
+<td align="right"><b>42,413</b></td>
+<td align="right">6,749</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 39 | ████████ | 586k | #3 <a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a> |
+| Python | 39 | ████████ | 587k | #3 <a href="https://github.com/HKUDS/CLI-Anything">HKUDS/CLI-Anything</a> |
 | No language detected | 10 | ██ | 162k | #1 <a href="https://github.com/Anduin2017/HowToCook">Anduin2017/HowToCook</a> |
 | JavaScript | 9 | █▉ | 212k | #2 <a href="https://github.com/louislam/uptime-kuma">louislam/uptime-kuma</a> |
 | Go | 7 | █▍ | 63k | #9 <a href="https://github.com/1Panel-dev/1Panel">1Panel-dev/1Panel</a> |

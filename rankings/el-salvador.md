@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 776</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,17 +339,17 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/ascii-d"><b>huytd/ascii-d</b></a><br><sub>A cross-platform ASCII diagram drawing app https://web.ascii-draw.com</sub></td>
-<td align="right"><b>292</b></td>
-<td align="right">13</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><img src="https://github.com/ewilderj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ewilderj/doap"><b>ewilderj/doap</b></a><br><sub>RDF schema for describing software projects</sub></td>
 <td align="right"><b>291</b></td>
 <td align="right">63</td>
 <td>C#</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/huytd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huytd/ascii-d"><b>huytd/ascii-d</b></a><br><sub>A cross-platform ASCII diagram drawing app https://web.ascii-draw.com</sub></td>
+<td align="right"><b>291</b></td>
+<td align="right">13</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">48</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 715</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 717</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ritchiemwewa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ritchiemwewa/thedevilseye"><b>ritchiemwewa/thedevilseye</b></a><br><sub>An osint tool that uses Ahmia.fi to get hidden services and descriptions that match with the users query.</sub></td>
-<td align="right"><b>270</b></td>
+<td align="right"><b>269</b></td>
 <td align="right">34</td>
 <td>—</td>
 </tr>

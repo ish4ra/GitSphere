@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 849</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 851</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;89k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;89k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LK.json">JSON</a>
 
 </div>
 
@@ -523,7 +523,7 @@
 <td align="right">72</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/grpc-demo"><b>poorna-soysa/grpc-demo</b></a><br><sub>This repository contains a sample application built with .NET 8, demonstrating the use of gRPC for high-performance rem…</sub></td>
 <td align="right"><b>306</b></td>
-<td align="right">157</td>
+<td align="right">156</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -537,14 +537,14 @@
 <td align="right">74</td>
 <td><img src="https://github.com/harshq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/harshq/react-native-mentions"><b>harshq/react-native-mentions</b></a> <sub>archived</sub><br><sub>Mentions textbox for React Native. Works on both ios and android. :whale:</sub></td>
 <td align="right"><b>302</b></td>
-<td align="right">80</td>
+<td align="right">79</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/vertical-slice-architecture-template"><b>poorna-soysa/vertical-slice-architecture-template</b></a><br><sub>Vertical Slice Architecture Template for .NET 10</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">135</td>
+<td align="right">134</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -577,17 +577,17 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/books-api-docker-compose-postgresql-redis"><b>poorna-soysa/books-api-docker-compose-postgresql-redis</b></a><br><sub>This repository showcases a sample API built with .NET 10, designed to demonstrate the integration of Docker Compose fo…</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">179</td>
-<td>C#</td>
+<td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/awesome-telegram"><b>kalanakt/awesome-telegram</b></a><br><sub>A curated list of awesome telegram groups, channels, bots, open source projects And Libraries</sub></td>
+<td align="right"><b>291</b></td>
+<td align="right">198</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">81</td>
-<td><img src="https://github.com/kalanakt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kalanakt/awesome-telegram"><b>kalanakt/awesome-telegram</b></a><br><sub>A curated list of awesome telegram groups, channels, bots, open source projects And Libraries</sub></td>
-<td align="right"><b>287</b></td>
-<td align="right">181</td>
-<td>—</td>
+<td><img src="https://github.com/poorna-soysa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/poorna-soysa/books-api-docker-compose-postgresql-redis"><b>poorna-soysa/books-api-docker-compose-postgresql-redis</b></a><br><sub>This repository showcases a sample API built with .NET 10, designed to demonstrate the integration of Docker Compose fo…</sub></td>
+<td align="right"><b>288</b></td>
+<td align="right">178</td>
+<td>C#</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><img src="https://github.com/NavodPeiris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NavodPeiris/speechlib"><b>NavodPeiris/speechlib</b></a><br><sub>Speechlib is a library that unifies speaker diarization, transcription and speaker recognition in a single pipeline to…</sub></td>
-<td align="right"><b>268</b></td>
+<td align="right"><b>271</b></td>
 <td align="right">26</td>
 <td>Python</td>
 </tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/upekshaip.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/upekshaip/tg-ytdlp-bot"><b>upekshaip/tg-ytdlp-bot</b></a><br><sub>This is a telegram deployable bot for downloading any private video files from any site (Intergrated with yt-dlp). Also…</sub></td>
-<td align="right"><b>260</b></td>
+<td align="right"><b>261</b></td>
 <td align="right">128</td>
 <td>Python</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 27 | ████████ | 23k | #2 <a href="https://github.com/InukaAsith/TwinDesk">InukaAsith/TwinDesk</a> |
-| Python | 14 | ████▏ | 8.3k | #12 <a href="https://github.com/mmz-001/knowledge_gpt">mmz-001/knowledge&#95;gpt</a> |
+| Python | 14 | ████▏ | 8.4k | #12 <a href="https://github.com/mmz-001/knowledge_gpt">mmz-001/knowledge&#95;gpt</a> |
 | TypeScript | 8 | ██▍ | 7.3k | #7 <a href="https://github.com/Worklenz/worklenz">Worklenz/worklenz</a> |
 | No language detected | 8 | ██▍ | 6.6k | #6 <a href="https://github.com/chanakaudaya/solution-architecture-patterns">chanakaudaya/solution-architecture-patt…</a> |
 | C# | 6 | █▊ | 2.0k | #38 <a href="https://github.com/theRealUnd3rdog/Godot_Noshot_Controller">theRealUnd3rdog/Godot&#95;Noshot&#95;Controller</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/taiwan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/taiwan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 857</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/vinta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinta/awesome-python"><b>vinta/awesome-python</b></a><br><sub>The definitive list that answers &quot;I want to do X in Python, which tool should I use?&quot;</sub></td>
-<td align="right"><b>341,562</b></td>
-<td align="right">29,269</td>
+<td align="right"><b>341,825</b></td>
+<td align="right">29,289</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/topjohnwu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/topjohnwu/Magisk"><b>topjohnwu/Magisk</b></a><br><sub>The Magic Mask for Android</sub></td>
-<td align="right"><b>64,991</b></td>
-<td align="right">19,913</td>
+<td align="right"><b>65,023</b></td>
+<td align="right">19,927</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 16 | ████████ | 413k | #1 <a href="https://github.com/vinta/awesome-python">vinta/awesome-python</a> |
+| Python | 16 | ████████ | 414k | #1 <a href="https://github.com/vinta/awesome-python">vinta/awesome-python</a> |
 | JavaScript | 15 | ███████▌ | 64k | #11 <a href="https://github.com/jhen0409/react-native-debugger">jhen0409/react-native-debugger</a> |
 | No language detected | 13 | ██████▌ | 70k | #5 <a href="https://github.com/chentsulin/awesome-graphql">chentsulin/awesome-graphql</a> |
 | TypeScript | 10 | █████ | 43k | #7 <a href="https://github.com/ikatyang/emoji-cheat-sheet">ikatyang/emoji-cheat-sheet</a> |

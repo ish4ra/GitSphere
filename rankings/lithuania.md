@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;107k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;107k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LT.json">JSON</a>
 
 </div>
 
@@ -662,7 +662,7 @@
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/bring-shrubbery.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bring-shrubbery/squircle-js"><b>bring-shrubbery/squircle-js</b></a><br><sub>A squircle element for your favourite frontend framework!</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>325</b></td>
 <td align="right">17</td>
 <td>MDX</td>
 </tr>
@@ -719,7 +719,7 @@
 <td align="right">100</td>
 <td><img src="https://github.com/walmis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walmis/blackmagic-espidf"><b>walmis/blackmagic-espidf</b></a><br><sub>Blackmagic Wireless SWD Debug probe hosted on esp-idf SDK (for ESP8266) with UART on Telnet port and HTTP using xterm.js</sub></td>
 <td align="right"><b>301</b></td>
-<td align="right">62</td>
+<td align="right">60</td>
 <td>C</td>
 </tr>
 </tbody>
@@ -757,7 +757,7 @@
 | CoffeeScript | 1 | ▋ | 447 | #63 <a href="https://github.com/Nedomas/databound">Nedomas/databound</a> |
 | Clojure | 1 | ▋ | 377 | #76 <a href="https://github.com/zmedelis/bosquet">zmedelis/bosquet</a> |
 | Jupyter Notebook | 1 | ▋ | 368 | #80 <a href="https://github.com/Miceuz/PlantWateringAlarm">Miceuz/PlantWateringAlarm</a> |
-| MDX | 1 | ▋ | 326 | #92 <a href="https://github.com/bring-shrubbery/squircle-js">bring-shrubbery/squircle-js</a> |
+| MDX | 1 | ▋ | 325 | #92 <a href="https://github.com/bring-shrubbery/squircle-js">bring-shrubbery/squircle-js</a> |
 
 </details>
 

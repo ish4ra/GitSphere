@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/antarctica.md">🧊 Antarctica</a> › Antarctica and sub-Antarctic islands</sub>
 
-| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 503</sub> |
+| <a href="../antarctica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/antarctica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 504</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>503</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;73k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>504</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;73k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AQ.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–503
+### Ranks 101–504
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -964,14 +964,14 @@
 | 128 | [Bran](https://github.com/wubran) <sub>&#64;wubran</sub> | **79** | 76 | 0 | 0 | 0 |
 | 129 | [Ruadhan](https://github.com/RU4DH4N) <sub>&#64;RU4DH4N</sub> | **79** | 70 | 6 | 0 | 0 |
 | 130 | [NeoDoggy](https://github.com/NeoDoggy) <sub>&#64;NeoDoggy</sub> | **79** | 60 | 9 | 1 | 1 |
-| 131 | [Sapin5](https://github.com/Sapin5) <sub>&#64;Sapin5</sub> | **78** | 72 | 0 | 0 | 0 |
-| 132 | [Kit](https://github.com/ritkit) <sub>&#64;ritkit</sub> | **78** | 50 | 27 | 1 | 0 |
-| 133 | [FLUSIKS](https://github.com/FLUSIKS) <sub>&#64;FLUSIKS</sub> | **78** | 49 | 0 | 0 | 28 |
-| 134 | [Giordano Bruno](https://github.com/hairetikos) <sub>&#64;hairetikos</sub> | **78** | 38 | 33 | 0 | 1 |
-| 135 | [Vorapol Rinsatitnon](https://github.com/thongtech) <sub>&#64;thongtech</sub> | **77** | 73 | 4 | 0 | 0 |
-| 136 | [dave&#95;](https://github.com/Desyntax) <sub>&#64;Desyntax</sub> | **77** | 73 | 0 | 0 | 0 |
-| 137 | [whystars](https://github.com/whystars) <sub>&#64;whystars</sub> | **77** | 70 | 0 | 0 | 0 |
-| 138 | [Chirag Goswami](https://github.com/chiraggosswami-cmd) <sub>&#64;chiraggosswami-cmd</sub> | **77** | 67 | 0 | 0 | 0 |
+| 131 | [Kit](https://github.com/ritkit) <sub>&#64;ritkit</sub> | **78** | 50 | 27 | 1 | 0 |
+| 132 | [FLUSIKS](https://github.com/FLUSIKS) <sub>&#64;FLUSIKS</sub> | **78** | 49 | 0 | 0 | 28 |
+| 133 | [Giordano Bruno](https://github.com/hairetikos) <sub>&#64;hairetikos</sub> | **78** | 38 | 33 | 0 | 1 |
+| 134 | [Vorapol Rinsatitnon](https://github.com/thongtech) <sub>&#64;thongtech</sub> | **77** | 73 | 4 | 0 | 0 |
+| 135 | [dave&#95;](https://github.com/Desyntax) <sub>&#64;Desyntax</sub> | **77** | 73 | 0 | 0 | 0 |
+| 136 | [whystars](https://github.com/whystars) <sub>&#64;whystars</sub> | **77** | 70 | 0 | 0 | 0 |
+| 137 | [Chirag Goswami](https://github.com/chiraggosswami-cmd) <sub>&#64;chiraggosswami-cmd</sub> | **77** | 67 | 0 | 0 | 0 |
+| 138 | [Sapin5](https://github.com/Sapin5) <sub>&#64;Sapin5</sub> | **75** | 70 | 0 | 0 | 0 |
 | 139 | [SuFl](https://github.com/SuFl3770) <sub>&#64;SuFl3770</sub> | **75** | 57 | 10 | 0 | 3 |
 | 140 | [BlueMystic](https://github.com/BlueMystical) <sub>&#64;BlueMystical</sub> | **72** | 70 | 0 | 0 | 0 |
 | 141 | [bayzzzzy](https://github.com/bayuxxd) <sub>&#64;bayuxxd</sub> | **72** | 69 | 0 | 0 | 0 |
@@ -1346,13 +1346,14 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–503</b></summary>
+<summary><b>Ranks 501–504</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 501 | [Sovmey](https://github.com/Sovmey) <sub>&#64;Sovmey</sub> | **1** | 0 | 0 | 0 | 0 |
-| 502 | [Switz](https://github.com/switz14) <sub>&#64;switz14</sub> | **1** | 0 | 0 | 0 | 0 |
-| 503 | [Zekken117](https://github.com/Zekken117) <sub>&#64;Zekken117</sub> | **1** | 0 | 0 | 0 | 0 |
+| 502 | [420](https://github.com/SubVir420) <sub>&#64;SubVir420</sub> | **1** | 0 | 0 | 0 | 0 |
+| 503 | [Switz](https://github.com/switz14) <sub>&#64;switz14</sub> | **1** | 0 | 0 | 0 | 0 |
+| 504 | [Zekken117](https://github.com/Zekken117) <sub>&#64;Zekken117</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1416,7 +1417,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,089 of 1,133 discovered developers (44 awaiting measurement).
+- **Measured:** 1,092 of 1,133 discovered developers (41 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 18 Dec 2026.

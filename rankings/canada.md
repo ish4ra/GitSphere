@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Northern America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 954</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/canada.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/canada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 953</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,57 +25,57 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ultraworkers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ultraworkers/claw-code"><b>ultraworkers/claw-code</b></a><br><sub>An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human int…</sub></td>
-<td align="right"><b>194,203</b></td>
-<td align="right">106,530</td>
+<td align="right"><b>194,173</b></td>
+<td align="right">106,495</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/thedaviddias.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedaviddias/Front-End-Checklist"><b>thedaviddias/Front-End-Checklist</b></a><br><sub>🗂 The essential checklist for modern web development, for humans and AI agents</sub></td>
-<td align="right"><b>75,064</b></td>
-<td align="right">6,775</td>
+<td align="right"><b>75,069</b></td>
+<td align="right">6,773</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/gorhill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gorhill/uBlock"><b>gorhill/uBlock</b></a><br><sub>uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.</sub></td>
-<td align="right"><b>70,427</b></td>
-<td align="right">4,501</td>
+<td align="right"><b>70,460</b></td>
+<td align="right">4,500</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/adam-p.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adam-p/markdown-here"><b>adam-p/markdown-here</b></a><br><sub>Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending.</sub></td>
-<td align="right"><b>60,230</b></td>
-<td align="right">10,930</td>
+<td align="right"><b>60,229</b></td>
+<td align="right">10,927</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ziishaned.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ziishaned/learn-regex"><b>ziishaned/learn-regex</b></a><br><sub>Learn regex the easy way</sub></td>
-<td align="right"><b>46,014</b></td>
+<td align="right"><b>46,012</b></td>
 <td align="right">6,067</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/meteor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/meteor/meteor"><b>meteor/meteor</b></a><br><sub>Meteor, the JavaScript App Platform</sub></td>
-<td align="right"><b>44,777</b></td>
-<td align="right">5,286</td>
+<td align="right"><b>44,779</b></td>
+<td align="right">5,287</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/k88hudson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k88hudson/git-flight-rules"><b>k88hudson/git-flight-rules</b></a><br><sub>Flight rules for git</sub></td>
 <td align="right"><b>42,567</b></td>
-<td align="right">3,181</td>
+<td align="right">3,182</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/tailscale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tailscale/tailscale"><b>tailscale/tailscale</b></a><br><sub>The easiest, most secure way to use WireGuard and 2FA.</sub></td>
-<td align="right"><b>41,351</b></td>
-<td align="right">3,723</td>
+<td align="right"><b>41,432</b></td>
+<td align="right">3,738</td>
 <td>Go</td>
 </tr>
 <tr>

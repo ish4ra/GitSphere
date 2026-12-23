@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/norway.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/norway.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 889</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,15 +25,15 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/sherlock-project.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sherlock-project/sherlock"><b>sherlock-project/sherlock</b></a><br><sub>Hunt down social media accounts by username across social networks</sub></td>
-<td align="right"><b>123,796</b></td>
-<td align="right">13,977</td>
+<td align="right"><b>123,930</b></td>
+<td align="right">13,986</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/lossless-cut"><b>mifi/lossless-cut</b></a><br><sub>The swiss army knife of lossless video/audio editing</sub></td>
-<td align="right"><b>47,390</b></td>
-<td align="right">2,461</td>
+<td align="right"><b>47,441</b></td>
+<td align="right">2,466</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 12 | ████████ | 154k | #1 <a href="https://github.com/sherlock-project/sherlock">sherlock-project/sherlock</a> |
+| Python | 12 | ████████ | 155k | #1 <a href="https://github.com/sherlock-project/sherlock">sherlock-project/sherlock</a> |
 | JavaScript | 12 | ████████ | 56k | #7 <a href="https://github.com/gnab/remark">gnab/remark</a> |
 | Swift | 12 | ████████ | 35k | #27 <a href="https://github.com/hyperoslo/ImagePicker">hyperoslo/ImagePicker</a> |
 | TypeScript | 11 | ███████▍ | 112k | #2 <a href="https://github.com/mifi/lossless-cut">mifi/lossless-cut</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 619</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/ribice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ribice/kiss"><b>ribice/kiss</b></a><br><sub>Stupidly simple Hugo blogging theme</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">119</td>
 <td>CSS</td>
 </tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/Nbc66.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nbc66/source-sdk-2013-ce"><b>Nbc66/source-sdk-2013-ce</b></a><br><sub>Source SDK 2013 Community Edition is a fork of the 2013 sdk repo of the source engine which fixes most of the things th…</sub></td>
 <td align="right"><b>267</b></td>
-<td align="right">93</td>
+<td align="right">94</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | Scala | 2 | ▊ | 190 | #70 <a href="https://github.com/sake92/hepek">sake92/hepek</a> |
 | PowerShell | 1 | ▍ | 612 | #18 <a href="https://github.com/AleksaMCode/WiFi-password-stealer">AleksaMCode/WiFi-password-stealer</a> |
 | Kotlin | 1 | ▍ | 558 | #21 <a href="https://github.com/xiprox/ErrorView">xiprox/ErrorView</a> |
-| CSS | 1 | ▍ | 304 | #37 <a href="https://github.com/ribice/kiss">ribice/kiss</a> |
+| CSS | 1 | ▍ | 302 | #37 <a href="https://github.com/ribice/kiss">ribice/kiss</a> |
 | C++ | 1 | ▍ | 267 | #40 <a href="https://github.com/Nbc66/source-sdk-2013-ce">Nbc66/source-sdk-2013-ce</a> |
 | Smarty | 1 | ▍ | 151 | #57 <a href="https://github.com/komljen/helm-charts">komljen/helm-charts</a> |
 | Ruby | 1 | ▍ | 82 | #84 <a href="https://github.com/komljen/ceph-salt">komljen/ceph-salt</a> |

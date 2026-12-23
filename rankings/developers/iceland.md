@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 711</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/asgeirtj"><img src="https://avatars.githubusercontent.com/u/27446620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asgeirtj"><b>Ásgeir Thor Johnson</b></a><br><sub>&#64;asgeirtj</sub></td>
-<td align="right"><b>2,480</b></td>
+<td align="right"><b>2,482</b></td>
 <td align="right">8</td>
 <td><sub>Iceland</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/gaiabulous"><img src="https://avatars.githubusercontent.com/u/188392206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gaiabulous"><b>˚⟡🔮 ◞ gaia / elly / earth</b></a><br><sub>&#64;gaiabulous</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">0</td>
 <td><sub>📍﹒ you will usually see me in the solarballs a…</sub></td>
 </tr>
@@ -395,24 +395,24 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/theheartbreaking"><img src="https://avatars.githubusercontent.com/u/204607250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theheartbreaking"><b>‿◞ heath / netzach ֪ ♡</b></a><br><sub>&#64;theheartbreaking</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">1</td>
+<td><sub>﹒⌗ . home island, limbus, dtlr/ut, hoyo areas !…</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/CrystalsFalling"><img src="https://avatars.githubusercontent.com/u/210673694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CrystalsFalling"><b>⋆. 𐙚 ˚𝓓𝓲𝓶𝓸𝓻𝓲𝓶ꭿ⁀➴𝓲𝓼𝓼𝔂 ₊ ⊹ּ ֶָ֢.𖹭𓍲﹋﹋ֶָ֢⊹𐙚 ꒱</b></a><br><sub>&#64;CrystalsFalling</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">0</td>
 <td><sub>☆ . safe serv 1 ..~ ch area ..~ sometimesss isl…</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/phayes"><img src="https://avatars.githubusercontent.com/u/207037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phayes"><b>Patrick Hayes</b></a><br><sub>&#64;phayes</sub></td>
 <td align="right"><b>160</b></td>
-<td align="right">170</td>
+<td align="right">171</td>
 <td><sub>Vancouver Island</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/theheartbreaking"><img src="https://avatars.githubusercontent.com/u/204607250?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theheartbreaking"><b>‿◞ heath / netzach ֪ ♡</b></a><br><sub>&#64;theheartbreaking</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">1</td>
-<td><sub>﹒⌗ . home island, limbus, dtlr/ut, hoyo areas !…</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -793,7 +793,7 @@
 | 159 | [ANTHONY](https://github.com/samthitivoranan) <sub>&#64;samthitivoranan</sub> | **66** | 2 | <sub>PTRPs, docks, party island, etc.</sub> |
 | 160 | [Dal𝗂a](https://github.com/ribbonwingz) <sub>&#64;ribbonwingz</sub> | **66** | 1 | <sub>angel island</sub> |
 | 161 | [⌇ 𝙨alt 𝙘ellar ﹕](https://github.com/nightlymasquerade) <sub>&#64;nightlymasquerade</sub> | **65** | 1 | <sub>⌖ island , bakery ◞</sub> |
-| 162 | [Páll Haraldsson](https://github.com/PallHaraldsson) <sub>&#64;PallHaraldsson</sub> | **64** | 340 | <sub>Iceland</sub> |
+| 162 | [Páll Haraldsson](https://github.com/PallHaraldsson) <sub>&#64;PallHaraldsson</sub> | **63** | 340 | <sub>Iceland</sub> |
 | 163 | [Max](https://github.com/max-privatevoid) <sub>&#64;max-privatevoid</sub> | **63** | 40 | <sub>Bunker Island</sub> |
 | 164 | [MS / mudz &#96; 🫀. 🧠 .🎗](https://github.com/ireallyhatemurdoc) <sub>&#64;ireallyhatemurdoc</sub> | **63** | 3 | <sub>dandysworld/island/osc</sub> |
 | 165 | [Alston Fernandes](https://github.com/05Alston) <sub>&#64;05Alston</sub> | **62** | 50 | <sub>Mirage Island</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,120 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,143 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 2 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/rahulwagh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rahulwagh/k8s-jenkins-aws"><b>rahulwagh/k8s-jenkins-aws</b></a></td>
 <td align="right"><b>7</b></td>
-<td align="right">349</td>
+<td align="right">348</td>
 <td>Java</td>
 </tr>
 <tr>

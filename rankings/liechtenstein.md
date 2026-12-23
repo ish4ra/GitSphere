@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/ParetoSecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParetoSecurity/agent"><b>ParetoSecurity/agent</b></a><br><sub>Automatically audit your Linux or Windows machine for basic security hygiene.</sub></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">5</td>
 <td>Go</td>
 </tr>
@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/headless-obyte"><b>byteball/headless-obyte</b></a><br><sub>Headless Obyte wallet</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">41</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/ae_mdw"><b>aeternity/ae&#95;mdw</b></a><br><sub>Aeternity Middleware in Elixir</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">9</td>
 <td>Elixir</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/headless-obyte"><b>byteball/headless-obyte</b></a><br><sub>Headless Obyte wallet</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">41</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/ParetoSecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParetoSecurity/pareto-updater-mac"><b>ParetoSecurity/pareto-updater-mac</b></a> <sub>archived</sub><br><sub>App that montiors for updates and updates apps on the fly.</sub></td>
-<td align="right"><b>25</b></td>
+<td align="right"><b>26</b></td>
 <td align="right">2</td>
 <td>Swift</td>
 </tr>
@@ -360,38 +360,38 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/Hilti-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hilti-Research/hilti-trimble-localization-challenge-2027"><b>Hilti-Research/hilti-trimble-localization-challenge-2027</b></a><br><sub>Hilti x Trimble Localization Challenge 2027: Benchmark for Phone-to-360 Re-localization</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/aepp-sophia-examples"><b>aeternity/aepp-sophia-examples</b></a><br><sub>Sophia Smart Contract examples using AEproject.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/aeternity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aeternity/infrastructure"><b>aeternity/infrastructure</b></a></td>
 <td align="right"><b>23</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/ParetoSecurity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ParetoSecurity/passlet"><b>ParetoSecurity/passlet</b></a><br><sub>Short-lived credentials for your agents.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/teamniteo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/teamniteo/nix-docker-base"><b>teamniteo/nix-docker-base</b></a> <sub>archived</sub><br><sub>Nix Docker base images for fast and minimal builds.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>Nix</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/Hilti-Research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hilti-Research/hilti-trimble-localization-challenge-2027"><b>Hilti-Research/hilti-trimble-localization-challenge-2027</b></a><br><sub>Hilti x Trimble Localization Challenge 2027: Benchmark for Phone-to-360 Re-localization</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -735,13 +735,13 @@
 | JavaScript | 22 | ████████ | 1.1k | #4 <a href="https://github.com/byteball/obyte-gui-wallet">byteball/obyte-gui-wallet</a> |
 | Python | 13 | ████▊ | 2.2k | #1 <a href="https://github.com/msanft/CVE-2025-55182">msanft/CVE-2025-55182</a> |
 | Erlang | 8 | ██▉ | 1.4k | #2 <a href="https://github.com/aeternity/aeternity">aeternity/aeternity</a> |
-| Go | 7 | ██▌ | 170 | #27 <a href="https://github.com/ParetoSecurity/agent">ParetoSecurity/agent</a> |
+| Go | 7 | ██▌ | 171 | #27 <a href="https://github.com/ParetoSecurity/agent">ParetoSecurity/agent</a> |
 | Vue | 7 | ██▌ | 159 | #29 <a href="https://github.com/aeternity/aepp-base">aeternity/aepp-base</a> |
 | TypeScript | 5 | █▉ | 520 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
 | Shell | 5 | █▉ | 369 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |
 | C++ | 5 | █▉ | 272 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
 | No language detected | 4 | █▌ | 122 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |
-| Swift | 3 | █▏ | 567 | #3 <a href="https://github.com/ParetoSecurity/pareto-mac">ParetoSecurity/pareto-mac</a> |
+| Swift | 3 | █▏ | 568 | #3 <a href="https://github.com/ParetoSecurity/pareto-mac">ParetoSecurity/pareto-mac</a> |
 | Elixir | 3 | █▏ | 260 | #9 <a href="https://github.com/aeternity/elixir-node">aeternity/elixir-node</a> |
 | Nix | 3 | █▏ | 85 | #33 <a href="https://github.com/msanft/ida-pro-overlay">msanft/ida-pro-overlay</a> |
 | Java | 3 | █▏ | 72 | #32 <a href="https://github.com/pitschr/knx-core">pitschr/knx-core</a> |

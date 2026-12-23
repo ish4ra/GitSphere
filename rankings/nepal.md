@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 858</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;59k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;59k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NP.json">JSON</a>
 
 </div>
 
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/AkkalDhami.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AkkalDhami/servercn"><b>AkkalDhami/servercn</b></a><br><sub>Servercn , the backend component registry for Node.js inspired by shadcn/ui. The shadcn philosophy for Node.js backend.</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">34</td>
 <td>TypeScript</td>
 </tr>
@@ -381,31 +381,31 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><img src="https://github.com/bimsina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bimsina/Matinee-Flutter"><b>bimsina/Matinee-Flutter</b></a><br><sub>This is an app that displays you details of movies that you can search for , or browse.</sub></td>
-<td align="right"><b>291</b></td>
-<td align="right">80</td>
-<td>Dart</td>
+<td><img src="https://github.com/rajendra7169.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajendra7169/blazify"><b>rajendra7169/blazify</b></a><br><sub>Blazify. A free, open-source music player and YouTube Music client for Android: millions of songs, offline downloads, w…</sub></td>
+<td align="right"><b>297</b></td>
+<td align="right">23</td>
+<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/bimsina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bimsina/Matinee-Flutter"><b>bimsina/Matinee-Flutter</b></a><br><sub>This is an app that displays you details of movies that you can search for , or browse.</sub></td>
+<td align="right"><b>291</b></td>
+<td align="right">81</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/SajidAnTechie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SajidAnTechie/ShopPoint"><b>SajidAnTechie/ShopPoint</b></a><br><sub>:loudspeaker: A mern stack e-commerce app</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">93</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/mesaugat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesaugat/express-api-es6-starter"><b>mesaugat/express-api-es6-starter</b></a> <sub>archived</sub><br><sub>Build APIs with Express.js in no time using ES6/ES7/ESNext goodness.</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">87</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/rajendra7169.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rajendra7169/blazify"><b>rajendra7169/blazify</b></a><br><sub>Blazify. A free, open-source music player and YouTube Music client for Android: millions of songs, offline downloads, w…</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">20</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/vijaydwivedi75.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vijaydwivedi75/gnn-lspe"><b>vijaydwivedi75/gnn-lspe</b></a><br><sub>Source code for GNN-LSPE (Graph Neural Networks with Learnable Structural and Positional Representations), ICLR 2022</sub></td>
-<td align="right"><b>266</b></td>
+<td align="right"><b>265</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>

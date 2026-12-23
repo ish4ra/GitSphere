@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 736</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/ArielMejiaDev"><img src="https://avatars.githubusercontent.com/u/31971074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielMejiaDev"><b>ArielMejiaDev</b></a><br><sub>&#64;ArielMejiaDev</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>98</b></td>
 <td align="right">315</td>
 <td><sub>Guatemala</sub></td>
 </tr>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/oschrenk"><img src="https://avatars.githubusercontent.com/u/52898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oschrenk"><b>Oliver Schrenk</b></a><br><sub>&#64;oschrenk</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">162</td>
+<td align="right">165</td>
 <td><sub>Guatemala, Guatemala</sub></td>
 </tr>
 <tr>
@@ -800,13 +800,13 @@
 | 166 | [Diego Hernández ☝️](https://github.com/Dahernandezsilve) <sub>&#64;Dahernandezsilve</sub> | **27** | 108 | <sub>Santa Rosa, Guatemala</sub> |
 | 167 | [Braulio Echeverria](https://github.com/Jbraulio85) <sub>&#64;Jbraulio85</sub> | **27** | 73 | <sub>Guatemala</sub> |
 | 168 | [Alex Mejicanos](https://github.com/alexmeji) <sub>&#64;alexmeji</sub> | **27** | 48 | <sub>Guatemala</sub> |
-| 169 | [Kevin Curruchich](https://github.com/Kevin-Curruchich) <sub>&#64;Kevin-Curruchich</sub> | **27** | 47 | <sub>Chimaltenango, Guatemala</sub> |
-| 170 | [Jennifer Sandoval](https://github.com/JennsiS) <sub>&#64;JennsiS</sub> | **27** | 38 | <sub>Guatemala,Guatemala</sub> |
-| 171 | [Diego Cali](https://github.com/DiegoCali) <sub>&#64;DiegoCali</sub> | **27** | 29 | <sub>Guatemala, Chimaltenango.</sub> |
-| 172 | [Luis Locon](https://github.com/loconluis) <sub>&#64;loconluis</sub> | **26** | 168 | <sub>Guatemala</sub> |
-| 173 | [Daniel Armando Valdez Reyes](https://github.com/Danval-003) <sub>&#64;Danval-003</sub> | **26** | 93 | <sub>Guatemala city</sub> |
-| 174 | [carrillo21108](https://github.com/carrillo21108) <sub>&#64;carrillo21108</sub> | **26** | 81 | <sub>Guatemala</sub> |
-| 175 | [ISRAEL DE LEÓN](https://github.com/Alterlapsus) <sub>&#64;Alterlapsus</sub> | **26** | 49 | <sub>Guatemala</sub> |
+| 169 | [Jennifer Sandoval](https://github.com/JennsiS) <sub>&#64;JennsiS</sub> | **27** | 38 | <sub>Guatemala,Guatemala</sub> |
+| 170 | [Diego Cali](https://github.com/DiegoCali) <sub>&#64;DiegoCali</sub> | **27** | 31 | <sub>Guatemala, Chimaltenango.</sub> |
+| 171 | [Luis Locon](https://github.com/loconluis) <sub>&#64;loconluis</sub> | **26** | 168 | <sub>Guatemala</sub> |
+| 172 | [Daniel Armando Valdez Reyes](https://github.com/Danval-003) <sub>&#64;Danval-003</sub> | **26** | 93 | <sub>Guatemala city</sub> |
+| 173 | [carrillo21108](https://github.com/carrillo21108) <sub>&#64;carrillo21108</sub> | **26** | 81 | <sub>Guatemala</sub> |
+| 174 | [ISRAEL DE LEÓN](https://github.com/Alterlapsus) <sub>&#64;Alterlapsus</sub> | **26** | 49 | <sub>Guatemala</sub> |
+| 175 | [Kevin Curruchich](https://github.com/Kevin-Curruchich) <sub>&#64;Kevin-Curruchich</sub> | **26** | 47 | <sub>Chimaltenango, Guatemala</sub> |
 | 176 | [Ozmar Escobar](https://github.com/ZantetsukenGT) <sub>&#64;ZantetsukenGT</sub> | **26** | 41 | <sub>Guatemala</sub> |
 | 177 | [Ronald Romero](https://github.com/ronald1512) <sub>&#64;ronald1512</sub> | **26** | 37 | <sub>Guatemala</sub> |
 | 178 | [Alesandro Gonzalez](https://github.com/alesandrog) <sub>&#64;alesandrog</sub> | **26** | 27 | <sub>Guatemala</sub> |
@@ -824,13 +824,13 @@
 | 190 | [Adrián Fúnez](https://github.com/Adriianh) <sub>&#64;Adriianh</sub> | **25** | 13 | <sub>Guatemala</sub> |
 | 191 | [David Vargas](https://github.com/daviddevgt) <sub>&#64;daviddevgt</sub> | **24** | 233 | <sub>Guatemala</sub> |
 | 192 | [Bayron Carranza](https://github.com/bcarranza) <sub>&#64;bcarranza</sub> | **24** | 103 | <sub>Guatemala</sub> |
-| 193 | [Andrés Alonzo](https://github.com/aalonzolu) <sub>&#64;aalonzolu</sub> | **24** | 72 | <sub>Huehuetenango, Guatemala</sub> |
-| 194 | [Andre Lopez](https://github.com/anndreloopez012) <sub>&#64;anndreloopez012</sub> | **24** | 51 | <sub>Guatemala</sub> |
-| 195 | [Yasmin Elisa Monterroso](https://github.com/iiiasminx) <sub>&#64;iiiasminx</sub> | **24** | 27 | <sub>Guatemala</sub> |
-| 196 | [Jeferson Argueta](https://github.com/srjefers) <sub>&#64;srjefers</sub> | **24** | 22 | <sub>Guatemala</sub> |
-| 197 | [Kimberly Elias](https://github.com/KimEd05) <sub>&#64;KimEd05</sub> | **24** | 20 | <sub>Guatemala</sub> |
-| 198 | [Sofia Castillo](https://github.com/sofiacastillo) <sub>&#64;sofiacastillo</sub> | **24** | 2 | <sub>Guatemala</sub> |
-| 199 | [Francisco Castillo](https://github.com/FranzCastillo) <sub>&#64;FranzCastillo</sub> | **23** | 80 | <sub>Guatemala</sub> |
+| 193 | [Andre Lopez](https://github.com/anndreloopez012) <sub>&#64;anndreloopez012</sub> | **24** | 51 | <sub>Guatemala</sub> |
+| 194 | [Yasmin Elisa Monterroso](https://github.com/iiiasminx) <sub>&#64;iiiasminx</sub> | **24** | 27 | <sub>Guatemala</sub> |
+| 195 | [Jeferson Argueta](https://github.com/srjefers) <sub>&#64;srjefers</sub> | **24** | 22 | <sub>Guatemala</sub> |
+| 196 | [Kimberly Elias](https://github.com/KimEd05) <sub>&#64;KimEd05</sub> | **24** | 20 | <sub>Guatemala</sub> |
+| 197 | [Sofia Castillo](https://github.com/sofiacastillo) <sub>&#64;sofiacastillo</sub> | **24** | 2 | <sub>Guatemala</sub> |
+| 198 | [Francisco Castillo](https://github.com/FranzCastillo) <sub>&#64;FranzCastillo</sub> | **23** | 80 | <sub>Guatemala</sub> |
+| 199 | [Andrés Alonzo](https://github.com/aalonzolu) <sub>&#64;aalonzolu</sub> | **23** | 72 | <sub>Huehuetenango, Guatemala</sub> |
 | 200 | [Fernando Martínez](https://github.com/Frnn4268) <sub>&#64;Frnn4268</sub> | **23** | 64 | <sub>Guatemala (GT)</sub> |
 | 201 | [AlvaroGarcia1318](https://github.com/AlvaroG13191704) <sub>&#64;AlvaroG13191704</sub> | **23** | 52 | <sub>Guatemala</sub> |
 | 202 | [Emilio Solano Orozco](https://github.com/emiliosolanoo21) <sub>&#64;emiliosolanoo21</sub> | **23** | 52 | <sub>Guatemala</sub> |
@@ -1670,7 +1670,7 @@
 | Quetzaltenango | 24 | ██▎ | #20 <a href="https://github.com/elmergustavo">&#64;elmergustavo</a> |
 | Ciudad de Guatemala | 15 | █▍ | #164 <a href="https://github.com/estuardodev">&#64;estuardodev</a> |
 | Antigua Guatemala | 5 | ▌ | #264 <a href="https://github.com/roboli">&#64;roboli</a> |
-| Huehuetenango | 4 | ▍ | #193 <a href="https://github.com/aalonzolu">&#64;aalonzolu</a> |
+| Huehuetenango | 4 | ▍ | #199 <a href="https://github.com/aalonzolu">&#64;aalonzolu</a> |
 | Ciudad Guatemala | 3 | ▎ | #319 <a href="https://github.com/KevinPozuelos">&#64;KevinPozuelos</a> |
 | San Marcos | 3 | ▎ | #410 <a href="https://github.com/gilvardperez">&#64;gilvardperez</a> |
 | Mixco | 3 | ▎ | #453 <a href="https://github.com/AndresRodas">&#64;AndresRodas</a> |
@@ -1684,8 +1684,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,139 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 12 of 115 in round 1.
+- Organizations are excluded. 2,152 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 15 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

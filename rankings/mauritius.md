@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 548</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 549</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Whisper"><b>yuvraj108c/ComfyUI-Whisper</b></a><br><sub>Transcribe audio and add subtitles to videos using Whisper in ComfyUI</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>285</b></td>
 <td align="right">43</td>
 <td>Python</td>
 </tr>
@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><img src="https://github.com/Abdur-rahmaanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdur-rahmaanJ/shopcube"><b>Abdur-rahmaanJ/shopcube</b></a><br><sub>🛒 POS &amp; ecommerce solution for Shops. (Woo-commerce for Python) Complete with cart and wishlist.</sub></td>
 <td align="right"><b>277</b></td>
-<td align="right">131</td>
+<td align="right">130</td>
 <td>HTML</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 728</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,14 +354,14 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/Mosaibah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mosaibah/oreilly-ingest"><b>Mosaibah/oreilly-ingest</b></a><br><sub>Oreilly Downloader (PDF, EPUB, Markdown, JSON, Text)</sub></td>
-<td align="right"><b>303</b></td>
-<td align="right">74</td>
+<td align="right"><b>306</b></td>
+<td align="right">73</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/drmakerr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/drmakerr/DrPasswords"><b>drmakerr/DrPasswords</b></a><br><sub>Open-source physical password manager built with ESP32-S3 with HID typing and TOTP support.</sub></td>
-<td align="right"><b>298</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">48</td>
 <td>C++</td>
 </tr>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/rn0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rn0x/altaqwaa-desktop"><b>rn0x/altaqwaa-desktop</b></a><br><sub>التقوى &#124; تطبيق إسلامي لسطح المكتب يعمل على انظمة التشغيل ويندوز ولينكس</sub></td>
 <td align="right"><b>278</b></td>
-<td align="right">35</td>
+<td align="right">36</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/Hamed-Hasan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hamed-Hasan/Online-Booking-Management"><b>Hamed-Hasan/Online-Booking-Management</b></a><br><sub>🏠🗺️ Chisfis: A Next.js template for all your booking needs! 🎉 Features 30+ pages, 🌓 Dark/Light modes, 🗺️ Google Ma…</sub></td>
-<td align="right"><b>274</b></td>
+<td align="right"><b>275</b></td>
 <td align="right">132</td>
 <td>TypeScript</td>
 </tr>
@@ -745,7 +745,7 @@
 | Go | 3 | █▍ | 1.5k | #19 <a href="https://github.com/cc1a2b/JShunter">cc1a2b/JShunter</a> |
 | Shell | 3 | █▍ | 1.1k | #25 <a href="https://github.com/orangci/walls">orangci/walls</a> |
 | Dart | 3 | █▍ | 849 | #28 <a href="https://github.com/YazeedAlKhalaf/Flutter_Installer">YazeedAlKhalaf/Flutter&#95;Installer</a> |
-| C++ | 3 | █▍ | 823 | #46 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
+| C++ | 3 | █▍ | 827 | #46 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
 | HTML | 3 | █▍ | 493 | #96 <a href="https://github.com/HossamGouda/company-website">HossamGouda/company-website</a> |
 | Objective-C | 2 | █ | 934 | #18 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
 | Swift | 2 | █ | 751 | #17 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |

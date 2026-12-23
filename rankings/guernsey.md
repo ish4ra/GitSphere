@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/damieng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damieng/silk-companion"><b>damieng/silk-companion</b></a><br><sub>Silk-Companion icon set, made available in various package managers, shipped with CSS spritesheet</sub></td>
-<td align="right"><b>40</b></td>
+<td align="right"><b>41</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
@@ -738,7 +738,7 @@
 | No language detected | 8 | ██▉ | 318 | #4 <a href="https://github.com/patsytau/anki_german_a1_vocab">patsytau/anki&#95;german&#95;a1&#95;vocab</a> |
 | Python | 8 | ██▉ | 16 | #28 <a href="https://github.com/damieng/font-creation-tools">damieng/font-creation-tools</a> |
 | HTML | 7 | ██▌ | 30 | #13 <a href="https://github.com/damieng/jekyll-blog-comments">damieng/jekyll-blog-comments</a> |
-| JavaScript | 5 | █▉ | 50 | #11 <a href="https://github.com/damieng/silk-companion">damieng/silk-companion</a> |
+| JavaScript | 5 | █▉ | 51 | #11 <a href="https://github.com/damieng/silk-companion">damieng/silk-companion</a> |
 | Lua | 4 | █▌ | 1.9k | #1 <a href="https://github.com/tris203/precognition.nvim">tris203/precognition.nvim</a> |
 | C | 3 | █▏ | 193 | #6 <a href="https://github.com/damieng/setledsmac">damieng/setledsmac</a> |
 | C++ | 3 | █▏ | 7 | #30 <a href="https://github.com/ormermodular/shoal">ormermodular/shoal</a> |

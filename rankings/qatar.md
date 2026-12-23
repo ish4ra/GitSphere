@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 658</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 660</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/yusuf-musleh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yusuf-musleh/mmar"><b>yusuf-musleh/mmar</b></a><br><sub>mmar is a zero-dependency, self-hostable, cross-platform HTTP tunnel that exposes your localhost to the world on a publ…</sub></td>
-<td align="right"><b>311</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">12</td>
 <td>Go</td>
 </tr>
@@ -744,7 +744,7 @@
 | C# | 4 | █▍ | 184 | #60 <a href="https://github.com/nirzaf/merconiq">nirzaf/merconiq</a> |
 | Kotlin | 3 | █ | 603 | #7 <a href="https://github.com/myofficework000/Jetpack-Compose-All-in-one-Guide">myofficework000/Jetpack-Compose-All-in-…</a> |
 | PHP | 3 | █ | 147 | #52 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
-| Go | 1 | ▍ | 311 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
+| Go | 1 | ▍ | 310 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
 | Typst | 1 | ▍ | 293 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |
 | PowerShell | 1 | ▍ | 112 | #26 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |
 | Dart | 1 | ▍ | 74 | #42 <a href="https://github.com/aadilkhalifa/virtual-try-on">aadilkhalifa/virtual-try-on</a> |

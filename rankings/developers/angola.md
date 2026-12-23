@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/nazarepiedady"><img src="https://avatars.githubusercontent.com/u/31008635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nazarepiedady"><b>Nazaré da Piedade</b></a><br><sub>&#64;nazarepiedady</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">307</td>
 <td><sub>Angola</sub></td>
 </tr>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/Keybachira"><img src="https://avatars.githubusercontent.com/u/189608125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keybachira"><b>Aquiles&#95;Bachira</b></a><br><sub>&#64;Keybachira</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>
@@ -642,7 +642,7 @@
 <td align="right">89</td>
 <td><a href="https://github.com/jedin01"><img src="https://avatars.githubusercontent.com/u/147453866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jedin01"><b>Abner Lourenço</b></a><br><sub>&#64;jedin01</sub></td>
 <td align="right"><b>55</b></td>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><sub>Angola</sub></td>
 </tr>
 <tr>

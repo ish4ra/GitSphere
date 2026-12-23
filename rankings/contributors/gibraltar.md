@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../gibraltar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gibraltar.md">👥<br><sub>Developers</sub><br><sub>🟢 272</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 78</sub> |
+| <a href="../gibraltar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/gibraltar.md">👥<br><sub>Developers</sub><br><sub>🟢 273</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 78</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -35,7 +35,7 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/Industrial"><img src="https://avatars.githubusercontent.com/u/3317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Industrial"><b>Tom Wieland</b></a><br><sub>&#64;Industrial · 70 followers</sub></td>
+<td><a href="https://github.com/Industrial"><img src="https://avatars.githubusercontent.com/u/3317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Industrial"><b>Tom Wieland</b></a><br><sub>&#64;Industrial · 69 followers</sub></td>
 <td align="right"><b>4,550</b></td>
 <td align="right">2,979</td>
 <td align="right">807</td>
@@ -332,7 +332,7 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/Asadeduddin"><img src="https://avatars.githubusercontent.com/u/255888841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asadeduddin"><b>Asadeduddin</b></a><br><sub>&#64;Asadeduddin · 2 followers</sub></td>
+<td><a href="https://github.com/Asadeduddin"><img src="https://avatars.githubusercontent.com/u/255888841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Asadeduddin"><b>Asadeduddin</b></a><br><sub>&#64;Asadeduddin · 1 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">9</td>
 <td align="right">0</td>
@@ -458,7 +458,7 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/sTevoFort"><img src="https://avatars.githubusercontent.com/u/73440050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sTevoFort"><b>Stephen Fortunato</b></a><br><sub>&#64;sTevoFort · 9 followers</sub></td>
+<td><a href="https://github.com/sTevoFort"><img src="https://avatars.githubusercontent.com/u/73440050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sTevoFort"><b>Stephen Fortunato</b></a><br><sub>&#64;sTevoFort · 8 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td align="right">0</td>
@@ -784,7 +784,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 272 of 272 discovered developers (0 awaiting measurement).
+- **Measured:** 273 of 273 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 09 Dec 2026.

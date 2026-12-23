@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/shihabal3amri"><img src="https://avatars.githubusercontent.com/u/42039842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabal3amri"><b>Shihab</b></a><br><sub>&#64;shihabal3amri</sub></td>
-<td align="right"><b>750</b></td>
+<td align="right"><b>751</b></td>
 <td align="right">17</td>
 <td><sub>Oman</sub></td>
 </tr>
@@ -1406,11 +1406,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 751 | [Ghassan Mansi](https://github.com/IoTGates) <sub>&#64;IoTGates</sub> | **1** | 17 | <sub>Oman</sub> |
-| 752 | [Jamail](https://github.com/Jamailalfarsi) <sub>&#64;Jamailalfarsi</sub> | **1** | 17 | <sub>Oman</sub> |
-| 753 | [Abdulmajeed Albalushi](https://github.com/abdulmajeedalbalushi) <sub>&#64;abdulmajeedalbalushi</sub> | **1** | 16 | <sub>Muscat, Oman</sub> |
-| 754 | [The Unknown](https://github.com/DeVxMe) <sub>&#64;DeVxMe</sub> | **1** | 16 | <sub>OMAN</sub> |
-| 755 | [Ahmed Almalki](https://github.com/almalkydev) <sub>&#64;almalkydev</sub> | **1** | 15 | <sub>Oman</sub> |
+| 751 | [Ahmed Almalki](https://github.com/almalkydev) <sub>&#64;almalkydev</sub> | **1** | 17 | <sub>Oman</sub> |
+| 752 | [Ghassan Mansi](https://github.com/IoTGates) <sub>&#64;IoTGates</sub> | **1** | 17 | <sub>Oman</sub> |
+| 753 | [Jamail](https://github.com/Jamailalfarsi) <sub>&#64;Jamailalfarsi</sub> | **1** | 17 | <sub>Oman</sub> |
+| 754 | [Abdulmajeed Albalushi](https://github.com/abdulmajeedalbalushi) <sub>&#64;abdulmajeedalbalushi</sub> | **1** | 16 | <sub>Muscat, Oman</sub> |
+| 755 | [The Unknown](https://github.com/DeVxMe) <sub>&#64;DeVxMe</sub> | **1** | 16 | <sub>OMAN</sub> |
 | 756 | [Asif Raza](https://github.com/asif-rabbani) <sub>&#64;asif-rabbani</sub> | **1** | 15 | <sub>Oman</sub> |
 | 757 | [Asma Borghan](https://github.com/Asmaborghan) <sub>&#64;Asmaborghan</sub> | **1** | 15 | <sub>oman</sub> |
 | 758 | [Mohamed Ibrahim](https://github.com/madyzxc) <sub>&#64;madyzxc</sub> | **1** | 15 | <sub>Oman</sub> |

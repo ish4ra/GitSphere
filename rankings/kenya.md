@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 805</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;72k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;72k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KE.json">JSON</a>
 
 </div>
 
@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/CHEGEBB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CHEGEBB/IMEI-TRACKER"><b>CHEGEBB/IMEI-TRACKER</b></a></td>
-<td align="right"><b>306</b></td>
-<td align="right">188</td>
+<td align="right"><b>307</b></td>
+<td align="right">189</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/JohnMwendwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMwendwa/JohnMwendwa"><b>JohnMwendwa/JohnMwendwa</b></a><br><sub>A self-updating github profile</sub></td>
-<td align="right"><b>296</b></td>
+<td align="right"><b>295</b></td>
 <td align="right">65</td>
 <td>—</td>
 </tr>
@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/waiyaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waiyaki/postgres-express-node-tutorial"><b>waiyaki/postgres-express-node-tutorial</b></a> <sub>archived</sub><br><sub>Repository hosting code for the &quot;Getting Started With NodeJS, Express and Postgres Using Sequelize&quot; blogpost.</sub></td>
-<td align="right"><b>273</b></td>
-<td align="right">100</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><img src="https://github.com/TralahM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TralahM/blackhat-go"><b>TralahM/blackhat-go</b></a><br><sub>As hackers, we put a premium on function over elegance as time is always scarce. When you need to quickly create a solu…</sub></td>
 <td align="right"><b>273</b></td>
 <td align="right">46</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><img src="https://github.com/waiyaki.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/waiyaki/postgres-express-node-tutorial"><b>waiyaki/postgres-express-node-tutorial</b></a> <sub>archived</sub><br><sub>Repository hosting code for the &quot;Getting Started With NodeJS, Express and Postgres Using Sequelize&quot; blogpost.</sub></td>
+<td align="right"><b>272</b></td>
+<td align="right">100</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -508,8 +508,8 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/Dark-Xploit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dark-Xploit/CypherX-Ultra"><b>Dark-Xploit/CypherX-Ultra</b></a><br><sub>Mini Version of CypherX which is very lightweight and has multi-session support</sub></td>
-<td align="right"><b>256</b></td>
-<td align="right">943</td>
+<td align="right"><b>257</b></td>
+<td align="right">944</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -752,7 +752,7 @@
 | Swift | 1 | ▋ | 726 | #17 <a href="https://github.com/merlos/iOS-Open-GPX-Tracker">merlos/iOS-Open-GPX-Tracker</a> |
 | C | 1 | ▋ | 564 | #24 <a href="https://github.com/fbiego/esp32-c3-mini">fbiego/esp32-c3-mini</a> |
 | AutoIt | 1 | ▋ | 449 | #29 <a href="https://github.com/V1V1/OffensiveAutoIt">V1V1/OffensiveAutoIt</a> |
-| Go | 1 | ▋ | 273 | #65 <a href="https://github.com/TralahM/blackhat-go">TralahM/blackhat-go</a> |
+| Go | 1 | ▋ | 273 | #64 <a href="https://github.com/TralahM/blackhat-go">TralahM/blackhat-go</a> |
 | Java | 1 | ▋ | 230 | #79 <a href="https://github.com/jama5262/CarouselView">jama5262/CarouselView</a> |
 | Blade | 1 | ▋ | 210 | #88 <a href="https://github.com/sammymwangangi/TALL-Dashboard">sammymwangangi/TALL-Dashboard</a> |
 | Ruby | 1 | ▋ | 199 | #92 <a href="https://github.com/akabiru/faker-bot">akabiru/faker-bot</a> |

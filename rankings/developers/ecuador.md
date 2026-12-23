@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 818</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/cristofima"><img src="https://avatars.githubusercontent.com/u/19628355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristofima"><b>Cristopher Coronado</b></a><br><sub>&#64;cristofima</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">105</td>
+<td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/gpbonillas"><img src="https://avatars.githubusercontent.com/u/1267208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gpbonillas"><b>Patricio Bonilla</b></a><br><sub>&#64;gpbonillas</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">77</td>
 <td><sub>Santo Domingo, Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/cristofima"><img src="https://avatars.githubusercontent.com/u/19628355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristofima"><b>Cristopher Coronado</b></a><br><sub>&#64;cristofima</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">105</td>
-<td><sub>Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -1677,7 +1677,7 @@
 | Cuenca - Ecuador | 7 | ▍ | #82 <a href="https://github.com/vperilla">&#64;vperilla</a> |
 | Ambato | 6 | ▎ | #87 <a href="https://github.com/Patogol35">&#64;Patogol35</a> |
 | Loja - Ecuador | 5 | ▎ | #246 <a href="https://github.com/lsantiago">&#64;lsantiago</a> |
-| Santo Domingo | 4 | ▎ | #54 <a href="https://github.com/gpbonillas">&#64;gpbonillas</a> |
+| Santo Domingo | 4 | ▎ | #55 <a href="https://github.com/gpbonillas">&#64;gpbonillas</a> |
 | Loja-Ecuador | 4 | ▎ | #238 <a href="https://github.com/miltonlab">&#64;miltonlab</a> |
 | Ecuador-Milagro | 3 | ▏ | #97 <a href="https://github.com/denises99">&#64;denises99</a> |
 | Ibarra | 3 | ▏ | #239 <a href="https://github.com/JuanGuevara90">&#64;JuanGuevara90</a> |

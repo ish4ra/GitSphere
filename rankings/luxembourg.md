@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 732</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/phcollignon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phcollignon/helm3"><b>phcollignon/helm3</b></a><br><sub>Ressources for &quot;Packaging Applications with Helm for Kubernetes&quot; &#64; Pluralsight (Helm version 3)</sub></td>
 <td align="right"><b>306</b></td>
-<td align="right">531</td>
+<td align="right">530</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -438,8 +438,8 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/eurostat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eurostat/searoute"><b>eurostat/searoute</b></a><br><sub>Compute shortest maritime routes between ports</sub></td>
-<td align="right"><b>256</b></td>
-<td align="right">47</td>
+<td align="right"><b>257</b></td>
+<td align="right">48</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -744,7 +744,7 @@
 | C# | 4 | █▌ | 1.9k | #19 <a href="https://github.com/paillave/Etl.Net">paillave/Etl.Net</a> |
 | C | 4 | █▌ | 1.2k | #27 <a href="https://github.com/andreafabrizi/prism">andreafabrizi/prism</a> |
 | Swift | 3 | █▏ | 2.8k | #8 <a href="https://github.com/keepassium/KeePassium">keepassium/KeePassium</a> |
-| HTML | 3 | █▏ | 650 | #60 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
+| HTML | 3 | █▏ | 651 | #60 <a href="https://github.com/eurostat/searoute">eurostat/searoute</a> |
 | Shell | 2 | ▊ | 7.6k | #5 <a href="https://github.com/andreafabrizi/Dropbox-Uploader">andreafabrizi/Dropbox-Uploader</a> |
 | CSS | 2 | ▊ | 1.3k | #17 <a href="https://github.com/morteza/bootstrap-rtl">morteza/bootstrap-rtl</a> |
 | Pascal | 2 | ▊ | 634 | #43 <a href="https://github.com/hgourvest/superobject">hgourvest/superobject</a> |
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 163 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 27 of 144 in round 1.
+- **Location discovery:** term 30 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

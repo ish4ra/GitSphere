@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 778</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 779</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -745,10 +745,10 @@
 | 111 | [Adrian Hope-Bailie](https://github.com/adrianhopebailie) <sub>&#64;adrianhopebailie</sub> | **173** | 120 | <sub>South Africa</sub> |
 | 112 | [Jade Abbott](https://github.com/jaderabbit) <sub>&#64;jaderabbit</sub> | **171** | 47 | <sub>Gauteng, South Africa</sub> |
 | 113 | [NjabuloT.dev](https://github.com/PyBack-end) <sub>&#64;PyBack-end</sub> | **170** | 25 | <sub>South Africa</sub> |
-| 114 | [Nametsego&#39;](https://github.com/nametsego) <sub>&#64;nametsego</sub> | **167** | 100 | <sub>South Africa</sub> |
+| 114 | [Kundai Muchemwa](https://github.com/datlearner) <sub>&#64;datlearner</sub> | **166** | 55 | <sub>South Africa, Capetown</sub> |
 | 115 | [Ubikron](https://github.com/ubikron) <sub>&#64;ubikron</sub> | **166** | 12 | <sub>South Africa</sub> |
-| 116 | [tumi.jane](https://github.com/Boitumelo29) <sub>&#64;Boitumelo29</sub> | **165** | 63 | <sub>Gauteng</sub> |
-| 117 | [Kundai Muchemwa](https://github.com/datlearner) <sub>&#64;datlearner</sub> | **165** | 55 | <sub>South Africa, Capetown</sub> |
+| 116 | [Nametsego&#39;](https://github.com/nametsego) <sub>&#64;nametsego</sub> | **165** | 100 | <sub>South Africa</sub> |
+| 117 | [tumi.jane](https://github.com/Boitumelo29) <sub>&#64;Boitumelo29</sub> | **165** | 63 | <sub>Gauteng</sub> |
 | 118 | [Razor12911](https://github.com/Razor12911) <sub>&#64;Razor12911</sub> | **164** | 5 | <sub>South Africa</sub> |
 | 119 | [Papi](https://github.com/itsayopapi) <sub>&#64;itsayopapi</sub> | **163** | 84 | <sub>Pretoria</sub> |
 | 120 | [Jessel Sookha](https://github.com/jesselsookha) <sub>&#64;jesselsookha</sub> | **162** | 92 | <sub>Johannesburg</sub> |
@@ -933,7 +933,7 @@
 | 291 | [░▒▓█│【Walkman】│█▓▒░](https://github.com/Walkman100) <sub>&#64;Walkman100</sub> | **83** | 78 | <sub>░▒▓█│🇿🇦South Africa🇿🇦│█▓▒░</sub> |
 | 292 | [Naveera Ashraf](https://github.com/nqcm) <sub>&#64;nqcm</sub> | **83** | 58 | <sub>South Africa</sub> |
 | 293 | [Martins Gouveia](https://github.com/martygo) <sub>&#64;martygo</sub> | **83** | 9 | <sub>Cape Town, South Africa</sub> |
-| 294 | [Rouan van der Ende](https://github.com/rvdende) <sub>&#64;rvdende</sub> | **82** | 152 | <sub>South Africa</sub> |
+| 294 | [Rouan van der Ende](https://github.com/rvdende) <sub>&#64;rvdende</sub> | **82** | 155 | <sub>South Africa</sub> |
 | 295 | [Denham Preen](https://github.com/DenhamPreen) <sub>&#64;DenhamPreen</sub> | **82** | 75 | <sub>Cape Town, South Africa</sub> |
 | 296 | [Sphiwe Molala](https://github.com/Sphiwe-Molala) <sub>&#64;Sphiwe-Molala</sub> | **82** | 6 | <sub>South Africa, Mpumalanga</sub> |
 | 297 | [Tholumuzi Kuboni](https://github.com/tholumuzikhuboni) <sub>&#64;tholumuzikhuboni</sub> | **82** | 4 | <sub>South Africa</sub> |

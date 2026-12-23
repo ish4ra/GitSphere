@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 624</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 625</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>28,944</b></td>
+<td align="right"><b>28,946</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/YauhenKavalchuk"><img src="https://avatars.githubusercontent.com/u/13219936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YauhenKavalchuk"><b>Yauhen Kavalchuk</b></a><br><sub>&#64;YauhenKavalchuk</sub></td>
-<td align="right"><b>1,930</b></td>
+<td align="right"><b>1,929</b></td>
 <td align="right">29</td>
 <td><sub>Belarus, Minsk</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/burakovski"><img src="https://avatars.githubusercontent.com/u/70508132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/burakovski"><b>Siarhei Burakouski</b></a><br><sub>&#64;burakovski</sub></td>
-<td align="right"><b>166</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">6</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -481,7 +481,7 @@
 <td align="right">66</td>
 <td><a href="https://github.com/kana-sama"><img src="https://avatars.githubusercontent.com/u/7101648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kana-sama"><b>kana</b></a><br><sub>&#64;kana-sama</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/pavelpikta"><img src="https://avatars.githubusercontent.com/u/9392033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavelpikta"><b>Pavel Pikta</b></a><br><sub>&#64;pavelpikta</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">31</td>
+<td><sub>Grodno, Belarus</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/miksask"><img src="https://avatars.githubusercontent.com/u/2353345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miksask"><b>Mikalai Saskavets</b></a><br><sub>&#64;miksask</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">14</td>
 <td><sub>Poland, Lodz / Belarus, Minsk</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/nevack"><img src="https://avatars.githubusercontent.com/u/8330119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nevack"><b>Dzmitry Neviadomski</b></a><br><sub>&#64;nevack</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">42</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/andrei-punko"><img src="https://avatars.githubusercontent.com/u/45385883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrei-punko"><b>Andrei Punko</b></a><br><sub>&#64;andrei-punko</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">39</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Dr-Logvinovich"><img src="https://avatars.githubusercontent.com/u/352966918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dr-Logvinovich"><b>Dr Logvinovich</b></a><br><sub>&#64;Dr-Logvinovich</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">16</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/ShunkevichDV"><img src="https://avatars.githubusercontent.com/u/1109638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShunkevichDV"><b>Daniil Shunkevich</b></a><br><sub>&#64;ShunkevichDV</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">14</td>
 <td><sub>Belarus</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/pavelpikta"><img src="https://avatars.githubusercontent.com/u/9392033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pavelpikta"><b>Pavel Pikta</b></a><br><sub>&#64;pavelpikta</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">30</td>
-<td><sub>Grodno, Belarus</sub></td>
 </tr>
 </tbody>
 </table>

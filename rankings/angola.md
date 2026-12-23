@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/angola.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/angola.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/SenchoPens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SenchoPens/base16.nix"><b>SenchoPens/base16.nix</b></a><br><sub>Theme applications with your favourite base16 colorschemes in Nix</sub></td>
-<td align="right"><b>292</b></td>
-<td align="right">11</td>
+<td align="right"><b>293</b></td>
+<td align="right">10</td>
 <td>Nix</td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 | PHP | 3 | ▉ | 65 | #55 <a href="https://github.com/amaralsalgado/angola-provincias-api">amaralsalgado/angola-provincias-api</a> |
 | VBA | 2 | ▌ | 53 | #39 <a href="https://github.com/ricardocamisa/clsTextBox">ricardocamisa/clsTextBox</a> |
 | CSS | 2 | ▌ | 49 | #52 <a href="https://github.com/matheus-x91q/site-simples-com-html-e-css-">matheus-x91q/site-simples-com-html-e-cs…</a> |
-| Nix | 1 | ▎ | 292 | #5 <a href="https://github.com/SenchoPens/base16.nix">SenchoPens/base16.nix</a> |
+| Nix | 1 | ▎ | 293 | #5 <a href="https://github.com/SenchoPens/base16.nix">SenchoPens/base16.nix</a> |
 | C | 1 | ▎ | 23 | #59 <a href="https://github.com/Creuma-Kuzola/Biblioteca-de-provas-e-materiais">Creuma-Kuzola/Biblioteca-de-provas-e-ma…</a> |
 | SCSS | 1 | ▎ | 20 | #71 <a href="https://github.com/BaziotaBeans/game-landing-page-react">BaziotaBeans/game-landing-page-react</a> |
 | Rust | 1 | ▎ | 18 | #80 <a href="https://github.com/noejunior299/biblia-sagrada">noejunior299/biblia-sagrada</a> |

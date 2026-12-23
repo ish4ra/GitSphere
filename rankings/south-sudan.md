@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;11k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SS.json">JSON</a>
 
 </div>
 
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/RshaCuDeVidro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RshaCuDeVidro/larperCord"><b>RshaCuDeVidro/larperCord</b></a><br><sub>A native Discord client of about 100~ MB RAM, whose entire interface is a theme file.</sub></td>
 <td align="right"><b>328</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td>Zig</td>
 </tr>
 <tr>

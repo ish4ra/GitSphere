@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 792</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -790,13 +790,13 @@
 | 156 | [Michal Dorner](https://github.com/dorny) <sub>&#64;dorny</sub> | **52** | 42 | <sub>Bratislava, Slovakia</sub> |
 | 157 | [Milan Pikula](https://github.com/milankowww) <sub>&#64;milankowww</sub> | **52** | 38 | <sub>Bratislava, Slovakia</sub> |
 | 158 | [Fero Volar](https://github.com/FeroVolar) <sub>&#64;FeroVolar</sub> | **52** | 32 | <sub>Slovakia</sub> |
-| 159 | [Andrej Mihaliak](https://github.com/mihaliak) <sub>&#64;mihaliak</sub> | **52** | 13 | <sub>Slovakia, Trnava</sub> |
-| 160 | [nitrajka](https://github.com/nitrajka) <sub>&#64;nitrajka</sub> | **52** | 10 | <sub>Bratislava, Slovakia</sub> |
-| 161 | [Martin Bazik](https://github.com/bazo) <sub>&#64;bazo</sub> | **51** | 125 | <sub>Slovakia/Bratislava</sub> |
-| 162 | [Randy Bias](https://github.com/randybias) <sub>&#64;randybias</sub> | **51** | 66 | <sub>Slovakia</sub> |
-| 163 | [Boris Bielik](https://github.com/bielikb) <sub>&#64;bielikb</sub> | **51** | 39 | <sub>Bratislava, Slovakia</sub> |
-| 164 | [Roman Sisik](https://github.com/sixo) <sub>&#64;sixo</sub> | **51** | 18 | <sub>Bratislava, Slovakia</sub> |
-| 165 | [Lukáš Poláček](https://github.com/lukipuki) <sub>&#64;lukipuki</sub> | **51** | 14 | <sub>Pezinok, Slovakia</sub> |
+| 159 | [Lukáš Poláček](https://github.com/lukipuki) <sub>&#64;lukipuki</sub> | **52** | 14 | <sub>Pezinok, Slovakia</sub> |
+| 160 | [Andrej Mihaliak](https://github.com/mihaliak) <sub>&#64;mihaliak</sub> | **52** | 13 | <sub>Slovakia, Trnava</sub> |
+| 161 | [nitrajka](https://github.com/nitrajka) <sub>&#64;nitrajka</sub> | **52** | 10 | <sub>Bratislava, Slovakia</sub> |
+| 162 | [Martin Bazik](https://github.com/bazo) <sub>&#64;bazo</sub> | **51** | 125 | <sub>Slovakia/Bratislava</sub> |
+| 163 | [Randy Bias](https://github.com/randybias) <sub>&#64;randybias</sub> | **51** | 66 | <sub>Slovakia</sub> |
+| 164 | [Boris Bielik](https://github.com/bielikb) <sub>&#64;bielikb</sub> | **51** | 39 | <sub>Bratislava, Slovakia</sub> |
+| 165 | [Roman Sisik](https://github.com/sixo) <sub>&#64;sixo</sub> | **51** | 18 | <sub>Bratislava, Slovakia</sub> |
 | 166 | [Ján Kušnír](https://github.com/yanokusnir-ai) <sub>&#64;yanokusnir-ai</sub> | **51** | 2 | <sub>Slovakia, Bratislava</sub> |
 | 167 | [Patrik Bóna](https://github.com/mrhead) <sub>&#64;mrhead</sub> | **50** | 58 | <sub>Slovakia</sub> |
 | 168 | [miroslava ka](https://github.com/miroslavaka) <sub>&#64;miroslavaka</sub> | **50** | 56 | <sub>Bratislava, Slovakia</sub> |

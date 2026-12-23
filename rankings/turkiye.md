@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 779</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/turkiye.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/turkiye.md">🔥<br><sub>Contributors</sub><br><sub>🟡 780</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/f.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/f/prompts.chat"><b>f/prompts.chat</b></a><br><sub>f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-ho…</sub></td>
-<td align="right"><b>180,487</b></td>
+<td align="right"><b>180,579</b></td>
 <td align="right">22,891</td>
 <td>MDX</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/AykutSarac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AykutSarac/jsoncrack.com"><b>AykutSarac/jsoncrack.com</b></a><br><sub>✨ Innovative and open-source visualization application that transforms various data formats, such as JSON, YAML, XML an…</sub></td>
-<td align="right"><b>44,728</b></td>
+<td align="right"><b>44,730</b></td>
 <td align="right">3,585</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/saadeghi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saadeghi/daisyui"><b>saadeghi/daisyui</b></a><br><sub>🌼 🌼 🌼 🌼 🌼 The most popular, free and open-source Tailwind CSS component library</sub></td>
-<td align="right"><b>43,233</b></td>
+<td align="right"><b>43,235</b></td>
 <td align="right">1,758</td>
 <td>JavaScript</td>
 </tr>
@@ -747,7 +747,7 @@
 | Jupyter Notebook | 2 | ▊ | 4.8k | #50 <a href="https://github.com/FurkanGozukara/Stable-Diffusion">FurkanGozukara/Stable-Diffusion</a> |
 | PHP | 2 | ▊ | 4.6k | #54 <a href="https://github.com/mewebstudio/captcha">mewebstudio/captcha</a> |
 | C | 2 | ▊ | 4.2k | #55 <a href="https://github.com/tezc/sc">tezc/sc</a> |
-| MDX | 1 | ▍ | 180k | #1 <a href="https://github.com/f/prompts.chat">f/prompts.chat</a> |
+| MDX | 1 | ▍ | 181k | #1 <a href="https://github.com/f/prompts.chat">f/prompts.chat</a> |
 | Vue | 1 | ▍ | 14k | #8 <a href="https://github.com/primefaces/primevue">primefaces/primevue</a> |
 | CSS | 1 | ▍ | 8.3k | #14 <a href="https://github.com/primefaces/primereact">primefaces/primereact</a> |
 | Swift | 1 | ▍ | 4.6k | #30 <a href="https://github.com/f/textream">f/textream</a> |

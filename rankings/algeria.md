@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 871</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -255,31 +255,31 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/skuza-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skuza-oss/downhill-revived"><b>skuza-oss/downhill-revived</b></a><br><sub>A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.</sub></td>
+<td align="right"><b>341</b></td>
+<td align="right">49</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/linuxscout.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linuxscout/mishkal"><b>linuxscout/mishkal</b></a><br><sub>Mishkal is an arabic text vocalization software</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">78</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/removeif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/removeif/hexo-theme-amazing"><b>removeif/hexo-theme-amazing</b></a><br><sub>Demo: https://removeif.github.io/removeif-demo hexo-theme</sub></td>
 <td align="right"><b>321</b></td>
 <td align="right">82</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/sb53systems.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller"><b>sb53systems/G-Code-Flow-Temperature-Controller</b></a><br><sub>A post processing script for OrcaSlicer that demonstrates how automatically adjusting Nozzle Temperature and Flow rate…</sub></td>
 <td align="right"><b>319</b></td>
 <td align="right">13</td>
 <td>Pascal</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/skuza-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skuza-oss/downhill-revived"><b>skuza-oss/downhill-revived</b></a><br><sub>A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.</sub></td>
-<td align="right"><b>316</b></td>
-<td align="right">47</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/syvixor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syvixor/skills-icons"><b>syvixor/skills-icons</b></a><br><sub>showcase skills in projects or profiles effortlessly.</sub></td>
-<td align="right"><b>292</b></td>
+<td align="right"><b>294</b></td>
 <td align="right">45</td>
 <td>TypeScript</td>
 </tr>
@@ -749,8 +749,8 @@
 | Batchfile | 2 | ▋ | 286 | #73 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |
 | HLSL | 1 | ▎ | 17k | #1 <a href="https://github.com/skuza-oss/vodka">skuza-oss/vodka</a> |
 | GDScript | 1 | ▎ | 368 | #32 <a href="https://github.com/OBKF/Godot-Trail-System">OBKF/Godot-Trail-System</a> |
-| Pascal | 1 | ▎ | 319 | #36 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |
-| C | 1 | ▎ | 316 | #37 <a href="https://github.com/skuza-oss/downhill-revived">skuza-oss/downhill-revived</a> |
+| C | 1 | ▎ | 341 | #34 <a href="https://github.com/skuza-oss/downhill-revived">skuza-oss/downhill-revived</a> |
+| Pascal | 1 | ▎ | 319 | #37 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |
 | Rust | 1 | ▎ | 287 | #42 <a href="https://github.com/nferhat/fht-compositor">nferhat/fht-compositor</a> |
 | C# | 1 | ▎ | 248 | #45 <a href="https://github.com/Khiro95/Awqat-Salaat">Khiro95/Awqat-Salaat</a> |
 | C++ | 1 | ▎ | 195 | #56 <a href="https://github.com/svoboda18/magiskboot">svoboda18/magiskboot</a> |

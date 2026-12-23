@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 683</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 684</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/McDaived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/McDaived/Sea-of-Gods"><b>McDaived/Sea-of-Gods</b></a><br><sub>Internal hack for sea of thieves based on minhook</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">12</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/TheAIDojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheAIDojo/Machine_Learning_Bootcamp"><b>TheAIDojo/Machine&#95;Learning&#95;Bootcamp</b></a></td>
 <td align="right"><b>49</b></td>
 <td align="right">21</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/McDaived.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/McDaived/Sea-of-Gods"><b>McDaived/Sea-of-Gods</b></a><br><sub>Internal hack for sea of thieves based on minhook</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">11</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/pageton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pageton/tui-design-skill"><b>pageton/tui-design-skill</b></a><br><sub>Production-grade AI skill for designing and building polished terminal UIs — Bubble Tea, Textual, Ratatui, and Ink. Wor…</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">3</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/hussainhumam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hussainhumam/CurvioEQ"><b>hussainhumam/CurvioEQ</b></a><br><sub>Per-app equalizer for Windows (Qt/C++, WASAPI loopback)</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">1</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/pageton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pageton/tui-design-skill"><b>pageton/tui-design-skill</b></a><br><sub>Production-grade AI skill for designing and building polished terminal UIs — Bubble Tea, Textual, Ratatui, and Ink. Wor…</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">3</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -740,7 +740,7 @@
 | C# | 6 | ██▎ | 963 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
 | No language detected | 6 | ██▎ | 560 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | Dart | 5 | █▉ | 833 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
-| C++ | 5 | █▉ | 444 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
+| C++ | 5 | █▉ | 445 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 4 | █▌ | 333 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
 | Java | 4 | █▌ | 249 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
 | Swift | 3 | █▏ | 298 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
@@ -750,7 +750,7 @@
 | Objective-C | 1 | ▍ | 717 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
 | AutoHotkey | 1 | ▍ | 72 | #44 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
 | PowerShell | 1 | ▍ | 70 | #47 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
-| Jupyter Notebook | 1 | ▍ | 49 | #67 <a href="https://github.com/TheAIDojo/Machine_Learning_Bootcamp">TheAIDojo/Machine&#95;Learning&#95;Bootcamp</a> |
+| Jupyter Notebook | 1 | ▍ | 49 | #68 <a href="https://github.com/TheAIDojo/Machine_Learning_Bootcamp">TheAIDojo/Machine&#95;Learning&#95;Bootcamp</a> |
 | Hack | 1 | ▍ | 48 | #69 <a href="https://github.com/JUSTSAIF/SNAPCHAT-SPAM">JUSTSAIF/SNAPCHAT-SPAM</a> |
 | HTML | 1 | ▍ | 37 | #83 <a href="https://github.com/DevAloshe/BlockChain-Based-Document-Verfication-With-IPFS">DevAloshe/BlockChain-Based-Document-Ver…</a> |
 | Go | 1 | ▍ | 36 | #88 <a href="https://github.com/ahsifer/goxdp">ahsifer/goxdp</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 33 stars; 150 attributed candidates are tracked.
 - 88 multi-repository owners are queued for expansion.
-- **Location discovery:** term 7 of 149 in round 2.
+- **Location discovery:** term 10 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 769</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 771</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/rodyuzuriaga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark"><b>rodyuzuriaga/Get-full-version-of-StarUML-7.0.0-Pro-Remove-Watermark</b></a><br><sub>StarUML Full License &amp; Exporting Diagrams in High Resolution</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>324</b></td>
 <td align="right">31</td>
 <td>JavaScript</td>
 </tr>
@@ -375,8 +375,8 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/Ender-Wang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ender-Wang/EdgeMark"><b>Ender-Wang/EdgeMark</b></a><br><sub>A native macOS side-panel Markdown notes app. Always one edge away.</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">30</td>
+<td align="right"><b>302</b></td>
+<td align="right">31</td>
 <td>Swift</td>
 </tr>
 <tr>

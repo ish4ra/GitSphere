@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 787</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 789</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -131,7 +131,7 @@
 <td align="right">16</td>
 <td><a href="https://github.com/GeneralTradingSarl"><img src="https://avatars.githubusercontent.com/u/217506897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeneralTradingSarl"><b>Ismaël Ladjohounlou</b></a><br><sub>&#64;GeneralTradingSarl</sub></td>
 <td align="right"><b>107</b></td>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><sub>Benin</sub></td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/jackjosias"><img src="https://avatars.githubusercontent.com/u/85123055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jackjosias"><b>Jack-Josias</b></a><br><sub>&#64;jackjosias</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">35</td>
 <td><sub>Cotonou, Benin</sub></td>
 </tr>
@@ -213,38 +213,38 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/romeokakpo"><img src="https://avatars.githubusercontent.com/u/72196829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romeokakpo"><b>Roméo KAKPO</b></a><br><sub>&#64;romeokakpo</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">43</td>
-<td><sub>Benin</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><a href="https://github.com/awarris"><img src="https://avatars.githubusercontent.com/u/128860642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/awarris"><b>Warris AGBANNONDE</b></a><br><sub>&#64;awarris</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">11</td>
 <td><sub>Benin, Cotonou Ganhi</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/dehboris"><img src="https://avatars.githubusercontent.com/u/8873836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dehboris"><b>Boris DEHOUMON</b></a><br><sub>&#64;dehboris</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">181</td>
 <td><sub>Cotonou, BENIN</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/brexis"><img src="https://avatars.githubusercontent.com/u/3931753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brexis"><b>Boris KOUMONDJI</b></a><br><sub>&#64;brexis</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">79</td>
 <td><sub>Bénin</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/baba-mandef"><img src="https://avatars.githubusercontent.com/u/50630643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baba-mandef"><b>Abiodoun Paraïso</b></a><br><sub>&#64;baba-mandef</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">32</td>
 <td><sub>Adjarra, Benin</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/romeokakpo"><img src="https://avatars.githubusercontent.com/u/72196829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romeokakpo"><b>Roméo KAKPO</b></a><br><sub>&#64;romeokakpo</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">43</td>
+<td><sub>Benin</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>

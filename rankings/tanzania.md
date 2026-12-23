@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 724</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/vinceanalytics.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vinceanalytics/vince"><b>vinceanalytics/vince</b></a><br><sub>Self Hosted Alternative To Google Analytics</sub></td>
-<td align="right"><b>2,010</b></td>
+<td align="right"><b>2,008</b></td>
 <td align="right">79</td>
 <td>Go</td>
 </tr>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/spidersuite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spidersuite/SpiderSuite"><b>spidersuite/SpiderSuite</b></a><br><sub>SpiderSuite (web security crawler) releases, wiki and roadmap</sub></td>
 <td align="right"><b>992</b></td>
-<td align="right">126</td>
+<td align="right">127</td>
 <td>—</td>
 </tr>
 <tr>
@@ -123,14 +123,14 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Fred1e.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Fred1e/FEE-XMD"><b>Fred1e/FEE-XMD</b></a><br><sub>FEE-XMD is a modern, fast, and AI-powered WhatsApp Multi Device bot by FrediAI / Fee&#95;Tech. Built for 2026 with over 150…</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>327</b></td>
 <td align="right">1,189</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/MaarifaMaarifa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaarifaMaarifa/series-troxide"><b>MaarifaMaarifa/series-troxide</b></a><br><sub>A Simple and Modern Series Tracker</sub></td>
-<td align="right"><b>284</b></td>
+<td align="right"><b>283</b></td>
 <td align="right">9</td>
 <td>Rust</td>
 </tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Digital-clock-in-Python"><b>Kalebu/Digital-clock-in-Python</b></a><br><sub>A digital clock application made with python and tkinter</sub></td>
 <td align="right"><b>37</b></td>
-<td align="right">40</td>
+<td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 | CSS | 2 | ▋ | 186 | #41 <a href="https://github.com/lykmapipo/themify-icons">lykmapipo/themify-icons</a> |
 | TypeScript | 2 | ▋ | 174 | #33 <a href="https://github.com/yezyilomo/state-pool">yezyilomo/state-pool</a> |
 | Vue | 2 | ▋ | 125 | #59 <a href="https://github.com/ospic/webapp">ospic/webapp</a> |
-| Rust | 1 | ▎ | 284 | #16 <a href="https://github.com/MaarifaMaarifa/series-troxide">MaarifaMaarifa/series-troxide</a> |
+| Rust | 1 | ▎ | 283 | #16 <a href="https://github.com/MaarifaMaarifa/series-troxide">MaarifaMaarifa/series-troxide</a> |
 | C# | 1 | ▎ | 253 | #18 <a href="https://github.com/NASA-AMMOS/Unity3DTiles">NASA-AMMOS/Unity3DTiles</a> |
 | Shell | 1 | ▎ | 75 | #53 <a href="https://github.com/yusuphwickama/wickerscripts">yusuphwickama/wickerscripts</a> |
 | Dart | 1 | ▎ | 70 | #55 <a href="https://github.com/ebrahimHakimuddin/aniview">ebrahimHakimuddin/aniview</a> |

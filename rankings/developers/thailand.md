@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 842</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 844</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -780,12 +780,12 @@
 | 146 | [Benjamin Benda Gates](https://github.com/Saramagrean) <sub>&#64;Saramagrean</sub> | **170** | 21 | <sub>Thailand</sub> |
 | 147 | [Nattee Niparnan](https://github.com/nattee) <sub>&#64;nattee</sub> | **170** | 20 | <sub>Bangkok, THAILAND</sub> |
 | 148 | [Kongpon Charanwattanakit](https://github.com/kykungz) <sub>&#64;kykungz</sub> | **169** | 120 | <sub>Bangkok, Thailand</sub> |
-| 149 | [Putta Khunchalee](https://github.com/ultimaweapon) <sub>&#64;ultimaweapon</sub> | **167** | 41 | <sub>Thailand</sub> |
-| 150 | [Chanin Nantasenamat](https://github.com/chaninn) <sub>&#64;chaninn</sub> | **167** | 26 | <sub>Thailand</sub> |
-| 151 | [Dmitry Katson](https://github.com/DmitryKatson) <sub>&#64;DmitryKatson</sub> | **166** | 62 | <sub>Thailand</sub> |
+| 149 | [Chanin Nantasenamat](https://github.com/chaninn) <sub>&#64;chaninn</sub> | **167** | 26 | <sub>Thailand</sub> |
+| 150 | [Dmitry Katson](https://github.com/DmitryKatson) <sub>&#64;DmitryKatson</sub> | **166** | 62 | <sub>Thailand</sub> |
+| 151 | [Putta Khunchalee](https://github.com/ultimaweapon) <sub>&#64;ultimaweapon</sub> | **166** | 41 | <sub>Thailand</sub> |
 | 152 | [Wasinthorn Suksri](https://github.com/SteveKunG) <sub>&#64;SteveKunG</sub> | **164** | 83 | <sub>Bangkok, Thailand</sub> |
 | 153 | [Suthep Chanchuphol](https://github.com/rootEnginear) <sub>&#64;rootEnginear</sub> | **164** | 60 | <sub>Thailand</sub> |
-| 154 | [David Whitlock](https://github.com/riverrun) <sub>&#64;riverrun</sub> | **164** | 32 | <sub>Chiang Mai, Thailand</sub> |
+| 154 | [David Whitlock](https://github.com/riverrun) <sub>&#64;riverrun</sub> | **163** | 32 | <sub>Chiang Mai, Thailand</sub> |
 | 155 | [TatyanaSD](https://github.com/AlpacaLayer2) <sub>&#64;AlpacaLayer2</sub> | **162** | 44 | <sub>Bangkok</sub> |
 | 156 | [Murat Kasimov](https://github.com/iokasimov) <sub>&#64;iokasimov</sub> | **161** | 68 | <sub>เชียงใหม่</sub> |
 | 157 | [Eak Netpanya](https://github.com/ilmsg) <sub>&#64;ilmsg</sub> | **158** | 245 | <sub>thailand</sub> |
@@ -1454,7 +1454,7 @@
 | 796 | [Warun C. ⚡](https://github.com/ubinix-warun) <sub>&#64;ubinix-warun</sub> | **43** | 273 | <sub>Bangkok, Thailand</sub> |
 | 797 | [Shahidul Islam](https://github.com/zeromsi) <sub>&#64;zeromsi</sub> | **43** | 231 | <sub>Bangkok,Thailand</sub> |
 | 798 | [boon4681](https://github.com/boon4681) <sub>&#64;boon4681</sub> | **43** | 106 | <sub>Thailand</sub> |
-| 799 | [Shane Liesegang](https://github.com/sjml) <sub>&#64;sjml</sub> | **43** | 103 | <sub>Bangkok, Thailand</sub> |
+| 799 | [Shane Liesegang](https://github.com/sjml) <sub>&#64;sjml</sub> | **43** | 105 | <sub>Bangkok, Thailand</sub> |
 | 800 | [Krit Kasemtewin](https://github.com/Fakepng) <sub>&#64;Fakepng</sub> | **43** | 99 | <sub>Bangkok, Thailand</sub> |
 | 801 | [Phawin Khongkhasawan](https://github.com/lifez) <sub>&#64;lifez</sub> | **43** | 81 | <sub>Thailand</sub> |
 | 802 | [pp3times](https://github.com/pp3times) <sub>&#64;pp3times</sub> | **43** | 70 | <sub>Thailand</sub> |

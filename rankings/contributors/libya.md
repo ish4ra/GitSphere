@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/Tellesy"><img src="https://avatars.githubusercontent.com/u/34318926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tellesy"><b>blueMu</b></a><br><sub>&#64;Tellesy · 23 followers</sub></td>
+<td align="right"><b>392</b></td>
+<td align="right">358</td>
+<td align="right">32</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/arwaa3493-lang"><img src="https://avatars.githubusercontent.com/u/254090834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arwaa3493-lang"><b>arwaa arebee</b></a><br><sub>&#64;arwaa3493-lang · 0 followers</sub></td>
 <td align="right"><b>386</b></td>
 <td align="right">377</td>
@@ -277,22 +286,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Ramadan-Swedik"><img src="https://avatars.githubusercontent.com/u/236112820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ramadan-Swedik"><b>Ramadan Osama Swedik</b></a><br><sub>&#64;Ramadan-Swedik · 19 followers</sub></td>
 <td align="right"><b>382</b></td>
 <td align="right">278</td>
 <td align="right">69</td>
 <td align="right">1</td>
 <td align="right">24</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><a href="https://github.com/Tellesy"><img src="https://avatars.githubusercontent.com/u/34318926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tellesy"><b>blueMu</b></a><br><sub>&#64;Tellesy · 23 followers</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">346</td>
-<td align="right">32</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1491,7 +1491,7 @@
 | 6 | [Abdul Rahman Rushdi](https://github.com/ABD2005LY) <sub>&#64;ABD2005LY</sub> | **35** | #79 |
 | 7 | [Abdullah Ishtiwy](https://github.com/alslimany) <sub>&#64;alslimany</sub> | **34** | #45 |
 | 8 | [Marwan Elamami](https://github.com/marwanelamami) <sub>&#64;marwanelamami</sub> | **33** | #47 |
-| 9 | [Ramadan Osama Swedik](https://github.com/Ramadan-Swedik) <sub>&#64;Ramadan-Swedik</sub> | **24** | #29 |
+| 9 | [Ramadan Osama Swedik](https://github.com/Ramadan-Swedik) <sub>&#64;Ramadan-Swedik</sub> | **24** | #30 |
 | 10 | [Ahmed](https://github.com/elaybe) <sub>&#64;elaybe</sub> | **24** | #118 |
 
 </details>
@@ -1500,10 +1500,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 999 of 1,352 discovered developers (353 awaiting measurement).
+- **Measured:** 1,001 of 1,352 discovered developers (351 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 84 of 108 in round 1.
+- **Location discovery:** term 87 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

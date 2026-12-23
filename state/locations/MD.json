@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-13T04:01:49.190Z",
 "terms": {"count":126,"fingerprint":"126:363186cc"},
-"termIndex": 40,
+"termIndex": 42,
 "specIndex": 0,
-"active": null,
+"active": {"term":"Tiraspol","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T00:48:40.191Z","stats":{"pages":2}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":222,"pages":193,"accounts":4654},
-"updatedAt": "2026-12-22T15:50:25.666Z"
+"stats": {"requests":228,"pages":199,"accounts":4768},
+"updatedAt": "2026-12-23T00:48:40.191Z"
 }

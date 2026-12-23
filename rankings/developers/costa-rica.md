@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 780</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,668</b></td>
+<td align="right"><b>15,669</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -395,17 +395,17 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/jetm"><img src="https://avatars.githubusercontent.com/u/474838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jetm"><b>Javier Tia</b></a><br><sub>&#64;jetm</sub></td>
-<td align="right"><b>75</b></td>
-<td align="right">106</td>
-<td><sub>Costa Rica</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/JaumeGelabert"><img src="https://avatars.githubusercontent.com/u/63152493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JaumeGelabert"><b>Jaume Gelabert</b></a><br><sub>&#64;JaumeGelabert</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">19</td>
 <td><sub>Mallorca, Spain 🏝️</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/jetm"><img src="https://avatars.githubusercontent.com/u/474838?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jetm"><b>Javier Tia</b></a><br><sub>&#64;jetm</sub></td>
+<td align="right"><b>74</b></td>
+<td align="right">106</td>
+<td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -486,10 +486,10 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/g3ortega"><img src="https://avatars.githubusercontent.com/u/3050965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/g3ortega"><b>Gerardo Ortega</b></a><br><sub>&#64;g3ortega</sub></td>
+<td><a href="https://github.com/ErickOF"><img src="https://avatars.githubusercontent.com/u/22231306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickOF"><b>Erick Andrés Obregón Fonseca</b></a><br><sub>&#64;ErickOF</sub></td>
 <td align="right"><b>65</b></td>
-<td align="right">76</td>
-<td><sub>Costa Rica</sub></td>
+<td align="right">103</td>
+<td><sub>Cartago, Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -507,10 +507,10 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/ErickOF"><img src="https://avatars.githubusercontent.com/u/22231306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickOF"><b>Erick Andrés Obregón Fonseca</b></a><br><sub>&#64;ErickOF</sub></td>
+<td><a href="https://github.com/g3ortega"><img src="https://avatars.githubusercontent.com/u/3050965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/g3ortega"><b>Gerardo Ortega</b></a><br><sub>&#64;g3ortega</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">103</td>
-<td><sub>Cartago, Costa Rica</sub></td>
+<td align="right">76</td>
+<td><sub>Costa Rica</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
