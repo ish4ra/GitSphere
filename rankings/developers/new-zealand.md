@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 873</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/RichardLitt"><img src="https://avatars.githubusercontent.com/u/910753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichardLitt"><b>Richard Littauer</b></a><br><sub>&#64;RichardLitt</sub></td>
-<td align="right"><b>3,554</b></td>
+<td align="right"><b>3,553</b></td>
 <td align="right">817</td>
 <td><sub>Pōneke Wellington, Aotearoa New Zealand</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/lukemurraynz"><img src="https://avatars.githubusercontent.com/u/24467442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lukemurraynz"><b>Luke Murray</b></a><br><sub>&#64;lukemurraynz</sub></td>
-<td align="right"><b>500</b></td>
+<td align="right"><b>499</b></td>
 <td align="right">255</td>
 <td><sub>Hamilton, New Zealand</sub></td>
 </tr>
@@ -853,9 +853,9 @@
 | 219 | [Emanuel Rabina](https://github.com/ultraq) <sub>&#64;ultraq</sub> | **138** | 65 | <sub>New Zealand</sub> |
 | 220 | [Simon Swain](https://github.com/simonswain) <sub>&#64;simonswain</sub> | **138** | 43 | <sub>New Zealand</sub> |
 | 221 | [Andrew Crump](https://github.com/acrmp) <sub>&#64;acrmp</sub> | **137** | 23 | <sub>New Zealand</sub> |
-| 222 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **136** | 99 | <sub>Tauranga, New Zealand</sub> |
-| 223 | [Tony Li](https://github.com/crazytonyli) <sub>&#64;crazytonyli</sub> | **136** | 37 | <sub>Wellington, New Zealand</sub> |
-| 224 | [Sanjay Govind](https://github.com/sanjay900) <sub>&#64;sanjay900</sub> | **135** | 217 | <sub>Wellington, New Zealand</sub> |
+| 222 | [Sanjay Govind](https://github.com/sanjay900) <sub>&#64;sanjay900</sub> | **136** | 217 | <sub>Wellington, New Zealand</sub> |
+| 223 | [Jake Barnby](https://github.com/abnegate) <sub>&#64;abnegate</sub> | **136** | 99 | <sub>Tauranga, New Zealand</sub> |
+| 224 | [Tony Li](https://github.com/crazytonyli) <sub>&#64;crazytonyli</sub> | **136** | 37 | <sub>Wellington, New Zealand</sub> |
 | 225 | [Scott McKendry](https://github.com/scottmckendry) <sub>&#64;scottmckendry</sub> | **135** | 81 | <sub>New Zealand</sub> |
 | 226 | [David Winter](https://github.com/dwinter) <sub>&#64;dwinter</sub> | **135** | 72 | <sub>Wellington, New Zealand</sub> |
 | 227 | [Hady Osman](https://github.com/hadynz) <sub>&#64;hadynz</sub> | **135** | 67 | <sub>Auckland, New Zealand</sub> |
@@ -867,7 +867,7 @@
 | 233 | [Jerry Peng](https://github.com/jerrypnz) <sub>&#64;jerrypnz</sub> | **133** | 53 | <sub>Auckland, New Zealand</sub> |
 | 234 | [Caleb Woodbine](https://github.com/BobyMCbobs) <sub>&#64;BobyMCbobs</sub> | **131** | 124 | <sub>Wellington, New Zealand</sub> |
 | 235 | [Fu Cheng](https://github.com/alexcheng1982) <sub>&#64;alexcheng1982</sub> | **131** | 97 | <sub>Auckland, New Zealand</sub> |
-| 236 | [Charles F. Munat](https://github.com/chasm) <sub>&#64;chasm</sub> | **131** | 3 | <sub>New Zealand</sub> |
+| 236 | [Charles F. Munat](https://github.com/chasm) <sub>&#64;chasm</sub> | **130** | 3 | <sub>New Zealand</sub> |
 | 237 | [AJ Christensen](https://github.com/fujin) <sub>&#64;fujin</sub> | **129** | 143 | <sub>Rotorua, New Zealand</sub> |
 | 238 | [Pasindu Vidunitha](https://github.com/AlgorithmicPV) <sub>&#64;AlgorithmicPV</sub> | **129** | 7 | <sub>New Zealand</sub> |
 | 239 | [Gardner Bickford](https://github.com/gardner) <sub>&#64;gardner</sub> | **128** | 433 | <sub>New Zealand</sub> |

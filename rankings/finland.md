@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/finland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/finland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -577,29 +577,29 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/marzer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marzer/tomlplusplus"><b>marzer/tomlplusplus</b></a><br><sub>Header-only TOML config file parser and serializer for C++17.</sub></td>
+<td align="right"><b>2,215</b></td>
+<td align="right">234</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-LivePortraitKJ"><b>kijai/ComfyUI-LivePortraitKJ</b></a><br><sub>ComfyUI nodes for LivePortrait</sub></td>
-<td align="right"><b>2,216</b></td>
+<td align="right"><b>2,215</b></td>
 <td align="right">179</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/jarikomppa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jarikomppa/soloud"><b>jarikomppa/soloud</b></a><br><sub>Free, easy, portable audio engine for games</sub></td>
-<td align="right"><b>2,212</b></td>
+<td align="right"><b>2,211</b></td>
 <td align="right">359</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">82</td>
-<td><img src="https://github.com/marzer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marzer/tomlplusplus"><b>marzer/tomlplusplus</b></a><br><sub>Header-only TOML config file parser and serializer for C++17.</sub></td>
-<td align="right"><b>2,211</b></td>
-<td align="right">231</td>
-<td>C++</td>
-</tr>
-<tr>
 <td align="right">83</td>
 <td><img src="https://github.com/andrumak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrumak/MyBox"><b>andrumak/MyBox</b></a><br><sub>MyBox is a set of attributes, tools and extensions for Unity</sub></td>
-<td align="right"><b>2,193</b></td>
+<td align="right"><b>2,192</b></td>
 <td align="right">245</td>
 <td>C#</td>
 </tr>
@@ -620,7 +620,7 @@
 <tr>
 <td align="right">86</td>
 <td><img src="https://github.com/CoderGamester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CoderGamester/mcp-unity"><b>CoderGamester/mcp-unity</b></a><br><sub>Model Context Protocol (MCP) plugin to connect with Unity Editor — designed for Cursor, Claude Code, Codex, Windsurf an…</sub></td>
-<td align="right"><b>2,023</b></td>
+<td align="right"><b>2,024</b></td>
 <td align="right">251</td>
 <td>C#</td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/vhakulinen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vhakulinen/gnvim"><b>vhakulinen/gnvim</b></a><br><sub>GUI for neovim, without any web bloat</sub></td>
-<td align="right"><b>1,964</b></td>
+<td align="right"><b>1,963</b></td>
 <td align="right">73</td>
 <td>Rust</td>
 </tr>
@@ -656,20 +656,20 @@
 <td align="right">91</td>
 <td><img src="https://github.com/Vexu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vexu/arocc"><b>Vexu/arocc</b></a><br><sub>A modern fully featured C compiler.</sub></td>
 <td align="right"><b>1,882</b></td>
-<td align="right">125</td>
+<td align="right">126</td>
 <td>Zig</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/sebbbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sebbbi/NoGraphicsAPI"><b>sebbbi/NoGraphicsAPI</b></a><br><sub>Minimal graphics API. Built on top of latest Vulkan extensions. As close as possibly to my &quot;No Graphics API&quot; blog post…</sub></td>
-<td align="right"><b>1,832</b></td>
+<td align="right"><b>1,837</b></td>
 <td align="right">68</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/vergoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vergoh/vnstat"><b>vergoh/vnstat</b></a><br><sub>vnStat - a network traffic monitor for Linux and BSD</sub></td>
-<td align="right"><b>1,830</b></td>
+<td align="right"><b>1,831</b></td>
 <td align="right">144</td>
 <td>C</td>
 </tr>
@@ -684,7 +684,7 @@
 <td align="right">95</td>
 <td><img src="https://github.com/agronholm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/agronholm/typeguard"><b>agronholm/typeguard</b></a><br><sub>Run-time type checker for Python</sub></td>
 <td align="right"><b>1,800</b></td>
-<td align="right">167</td>
+<td align="right">168</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><img src="https://github.com/metosin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/metosin/malli"><b>metosin/malli</b></a><br><sub>High-performance data-driven data specification library for Clojure/Script.</sub></td>
 <td align="right"><b>1,783</b></td>
-<td align="right">250</td>
+<td align="right">251</td>
 <td>Clojure</td>
 </tr>
 <tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/kijai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kijai/ComfyUI-Florence2"><b>kijai/ComfyUI-Florence2</b></a><br><sub>Inference Microsoft Florence2 VLM</sub></td>
-<td align="right"><b>1,771</b></td>
+<td align="right"><b>1,772</b></td>
 <td align="right">139</td>
 <td>Python</td>
 </tr>

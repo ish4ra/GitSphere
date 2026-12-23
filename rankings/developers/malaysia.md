@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 860</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 867</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -744,18 +744,18 @@
 | 110 | [Tan Yu Xuan](https://github.com/weareblahs) <sub>&#64;weareblahs</sub> | **140** | 35 | <sub>Penang / Kuala Lumpur, Malaysia</sub> |
 | 111 | [Subba Rayudu](https://github.com/subbarayudu-j) <sub>&#64;subbarayudu-j</sub> | **140** | 11 | <sub>Malaysia</sub> |
 | 112 | [❄️ festive soup / saturn](https://github.com/saturn-ess) <sub>&#64;saturn-ess</sub> | **140** | 2 | <sub>mostly in ss2 , docks / OSC are…</sub> |
-| 113 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **139** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 114 | [Yan Cheng Cheok](https://github.com/yccheok) <sub>&#64;yccheok</sub> | **139** | 180 | <sub>Malaysia</sub> |
-| 115 | [Rex Low](https://github.com/rexlow) <sub>&#64;rexlow</sub> | **139** | 76 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 116 | [Mr Hery](https://github.com/mrhery) <sub>&#64;mrhery</sub> | **139** | 61 | <sub>Johor, Malaysia</sub> |
-| 117 | [Zulh](https://github.com/zulh-civo) <sub>&#64;zulh-civo</sub> | **139** | 17 | <sub>Kuala Lumpur</sub> |
-| 118 | [TM Lee](https://github.com/tmlee) <sub>&#64;tmlee</sub> | **138** | 81 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 119 | [&#91;email&#93;](https://github.com/X601169957911) <sub>&#64;X601169957911</sub> | **138** | 10 | <sub>Malaysia</sub> |
-| 120 | [ORCHORDS.COM](https://github.com/ORCHORDS) <sub>&#64;ORCHORDS</sub> | **138** | 2 | <sub>Malaysia</sub> |
+| 113 | [Yan Cheng Cheok](https://github.com/yccheok) <sub>&#64;yccheok</sub> | **139** | 180 | <sub>Malaysia</sub> |
+| 114 | [Rex Low](https://github.com/rexlow) <sub>&#64;rexlow</sub> | **139** | 76 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 115 | [Mr Hery](https://github.com/mrhery) <sub>&#64;mrhery</sub> | **139** | 61 | <sub>Johor, Malaysia</sub> |
+| 116 | [Zulh](https://github.com/zulh-civo) <sub>&#64;zulh-civo</sub> | **139** | 17 | <sub>Kuala Lumpur</sub> |
+| 117 | [TM Lee](https://github.com/tmlee) <sub>&#64;tmlee</sub> | **138** | 81 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 118 | [&#91;email&#93;](https://github.com/X601169957911) <sub>&#64;X601169957911</sub> | **138** | 10 | <sub>Malaysia</sub> |
+| 119 | [ORCHORDS.COM](https://github.com/ORCHORDS) <sub>&#64;ORCHORDS</sub> | **138** | 2 | <sub>Malaysia</sub> |
+| 120 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **137** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 121 | [Yong Shean](https://github.com/yshean) <sub>&#64;yshean</sub> | **137** | 60 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 122 | [Farhan Syah](https://github.com/farhan-syah) <sub>&#64;farhan-syah</sub> | **137** | 41 | <sub>Malaysia</sub> |
 | 123 | [Thevesh Theva](https://github.com/Thevesh) <sub>&#64;Thevesh</sub> | **137** | 18 | <sub>Kuala Lumpur</sub> |
-| 124 | [Zakria Al murissi](https://github.com/zakriaalmorissi) <sub>&#64;zakriaalmorissi</sub> | **136** | 7 | <sub>malaysia</sub> |
+| 124 | [Zakria Al murissi](https://github.com/zakriaalmorissi) <sub>&#64;zakriaalmorissi</sub> | **135** | 7 | <sub>malaysia</sub> |
 | 125 | [Pendakwah Teknologi](https://github.com/pendakwahteknologi) <sub>&#64;pendakwahteknologi</sub> | **134** | 24 | <sub>Malaysia</sub> |
 | 126 | [Gajenes](https://github.com/Gajeee) <sub>&#64;Gajeee</sub> | **133** | 35 | <sub>Malaysia</sub> |
 | 127 | [rocketscream](https://github.com/rocketscream) <sub>&#64;rocketscream</sub> | **133** | 29 | <sub>Malaysia</sub> |
@@ -1671,7 +1671,7 @@
 | Selangor | 28 | ▉ | #10 <a href="https://github.com/bittensorrider">&#64;bittensorrider</a> |
 | Cyberjaya | 22 | ▋ | #11 <a href="https://github.com/mahmudahsan">&#64;mahmudahsan</a> |
 | Johor Bahru | 17 | ▌ | #8 <a href="https://github.com/drshahizan">&#64;drshahizan</a> |
-| Johor | 10 | ▎ | #116 <a href="https://github.com/mrhery">&#64;mrhery</a> |
+| Johor | 10 | ▎ | #115 <a href="https://github.com/mrhery">&#64;mrhery</a> |
 | Shah Alam | 9 | ▎ | #4 <a href="https://github.com/rc-chuah">&#64;rc-chuah</a> |
 | Petaling Jaya | 7 | ▎ | #53 <a href="https://github.com/Darkguyaiman">&#64;Darkguyaiman</a> |
 | Kota Kinabalu | 7 | ▎ | #65 <a href="https://github.com/hamzahjamad">&#64;hamzahjamad</a> |

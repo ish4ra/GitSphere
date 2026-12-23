@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 879</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/pakistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/pakistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,22 +354,22 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/mrsaeeddev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrsaeeddev/free-ai-resources"><b>mrsaeeddev/free-ai-resources</b></a><br><sub>🚀 FREE AI Resources - 🎓 Courses, 👷 Jobs, 📝 Blogs, 🔬 AI Research, and many more - for everyone!</sub></td>
-<td align="right"><b>2,045</b></td>
+<td align="right"><b>2,046</b></td>
 <td align="right">334</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/FareedKhan-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FareedKhan-dev/all-rl-algorithms"><b>FareedKhan-dev/all-rl-algorithms</b></a><br><sub>Implementation of all RL algorithms in a simpler way</sub></td>
-<td align="right"><b>2,014</b></td>
+<td align="right"><b>2,016</b></td>
 <td align="right">382</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/evildevill.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evildevill/instahack"><b>evildevill/instahack</b></a><br><sub>instahack is a bash &amp; python based script which is officially made to test password strength of Instagram account from…</sub></td>
-<td align="right"><b>1,976</b></td>
-<td align="right">382</td>
+<td align="right"><b>1,977</b></td>
+<td align="right">383</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/AhmadHassan-BTed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AhmadHassan-BTed/RainGen-RainGenerator"><b>AhmadHassan-BTed/RainGen-RainGenerator</b></a><br><sub>This repository will be used to develop a rain generator, actually it use white noises to simulate wind and have an int…</sub></td>
-<td align="right"><b>1,637</b></td>
+<td align="right"><b>1,636</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>

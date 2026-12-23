@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
+| <a href="../finland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/finland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -367,16 +367,16 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/yuiamoroll"><img src="https://avatars.githubusercontent.com/u/47031392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuiamoroll"><b>Yui</b></a><br><sub>&#64;yuiamoroll</sub></td>
-<td align="right"><b>629</b></td>
-<td align="right">21</td>
+<td><a href="https://github.com/pakastin"><img src="https://avatars.githubusercontent.com/u/1475902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pakastin"><b>Juha Lindstedt</b></a><br><sub>&#64;pakastin</sub></td>
+<td align="right"><b>628</b></td>
+<td align="right">124</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/pakastin"><img src="https://avatars.githubusercontent.com/u/1475902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pakastin"><b>Juha Lindstedt</b></a><br><sub>&#64;pakastin</sub></td>
+<td><a href="https://github.com/yuiamoroll"><img src="https://avatars.githubusercontent.com/u/47031392?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuiamoroll"><b>Yui</b></a><br><sub>&#64;yuiamoroll</sub></td>
 <td align="right"><b>628</b></td>
-<td align="right">124</td>
+<td align="right">21</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/eemeli"><img src="https://avatars.githubusercontent.com/u/617000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eemeli"><b>Eemeli Aro</b></a><br><sub>&#64;eemeli</sub></td>
-<td align="right"><b>472</b></td>
+<td align="right"><b>473</b></td>
 <td align="right">145</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -914,13 +914,13 @@
 | 272 | [Aaro Larjo](https://github.com/aapelix) <sub>&#64;aapelix</sub> | **137** | 52 | <sub>Finland</sub> |
 | 273 | [Jouni Koivuviita](https://github.com/jouni) <sub>&#64;jouni</sub> | **137** | 29 | <sub>Turku, Finland</sub> |
 | 274 | [Teemu Hakala](https://github.com/teemu-hakala) <sub>&#64;teemu-hakala</sub> | **137** | 20 | <sub>Helsinki, Finland</sub> |
-| 275 | [Jan Wikholm](https://github.com/unfo) <sub>&#64;unfo</sub> | **136** | 68 | <sub>Helsinki</sub> |
+| 275 | [Vesa Laakso](https://github.com/valscion) <sub>&#64;valscion</sub> | **136** | 136 | <sub>Finland</sub> |
 | 276 | [Rasmus Rask](https://github.com/RushMaverick) <sub>&#64;RushMaverick</sub> | **136** | 45 | <sub>Helsinki</sub> |
 | 277 | [Otto Seiskari](https://github.com/oseiskar) <sub>&#64;oseiskar</sub> | **136** | 44 | <sub>Finland</sub> |
 | 278 | [Matias Griese](https://github.com/mahagr) <sub>&#64;mahagr</sub> | **136** | 20 | <sub>Finland</sub> |
 | 279 | [Bahadır Kandemir](https://github.com/bahadir) <sub>&#64;bahadir</sub> | **136** | 1 | <sub>Finland</sub> |
 | 280 | [Eralp Karaduman](https://github.com/eralpkaraduman) <sub>&#64;eralpkaraduman</sub> | **135** | 143 | <sub>Helsinki</sub> |
-| 281 | [Vesa Laakso](https://github.com/valscion) <sub>&#64;valscion</sub> | **135** | 136 | <sub>Finland</sub> |
+| 281 | [Jan Wikholm](https://github.com/unfo) <sub>&#64;unfo</sub> | **135** | 68 | <sub>Helsinki</sub> |
 | 282 | [Martin Björkström](https://github.com/bjorkstromm) <sub>&#64;bjorkstromm</sub> | **134** | 131 | <sub>Pietarsaari, Finland</sub> |
 | 283 | [kassq](https://github.com/KasperiP) <sub>&#64;KasperiP</sub> | **134** | 38 | <sub>Tampere, Finland</sub> |
 | 284 | [Ari Hartikainen](https://github.com/ahartikainen) <sub>&#64;ahartikainen</sub> | **133** | 93 | <sub>Espoo, Finland</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,422 attributed developers are tracked; the cutoff is 46 followers.
+- Organizations are excluded. 2,448 attributed developers are tracked; the cutoff is 46 followers.
 - **Location discovery:** term 0 of 176 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

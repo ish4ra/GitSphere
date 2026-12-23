@@ -18,8 +18,8 @@
   {"rank":9,"id":"MDQ6VXNlcjIxMDcwNzU5","login":"zakazaka95","name":"Zaksans","url":"https://github.com/zakazaka95","avatarUrl":"https://avatars.githubusercontent.com/u/21070759?s=80&v=4","followers":162,"publicRepos":242,"location":"Podgorica, Montenegro","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":10,"id":"MDQ6VXNlcjMwOTkzOA==","login":"sondreb","name":"SondreB","url":"https://github.com/sondreb","avatarUrl":"https://avatars.githubusercontent.com/u/309938?s=80&v=4","followers":146,"publicRepos":248,"location":"Bar, Montenegro","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":11,"id":"MDQ6VXNlcjYzNDk1","login":"cblp","name":"Yury Syrovetsky","url":"https://github.com/cblp","avatarUrl":"https://avatars.githubusercontent.com/u/63495?s=80&v=4","followers":141,"publicRepos":194,"location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":12,"id":"MDQ6VXNlcjE2MDA1Ng==","login":"lockie","name":"Andrew Kravchuk","url":"https://github.com/lockie","avatarUrl":"https://avatars.githubusercontent.com/u/160056?s=80&v=4","followers":135,"publicRepos":126,"location":"Montenegro, Podgorica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
-  {"rank":13,"id":"MDQ6VXNlcjc1MjQ3","login":"arikon","name":"Sergey Belov","url":"https://github.com/arikon","avatarUrl":"https://avatars.githubusercontent.com/u/75247?s=80&v=4","followers":132,"publicRepos":81,"location":"Tivat, Montenegro","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
+  {"rank":12,"id":"MDQ6VXNlcjE2MDA1Ng==","login":"lockie","name":"Andrew Kravchuk","url":"https://github.com/lockie","avatarUrl":"https://avatars.githubusercontent.com/u/160056?s=80&v=4","followers":134,"publicRepos":126,"location":"Montenegro, Podgorica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
+  {"rank":13,"id":"MDQ6VXNlcjc1MjQ3","login":"arikon","name":"Sergey Belov","url":"https://github.com/arikon","avatarUrl":"https://avatars.githubusercontent.com/u/75247?s=80&v=4","followers":132,"publicRepos":82,"location":"Tivat, Montenegro","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":14,"id":"MDQ6VXNlcjIyNTEyOTg=","login":"mifth","name":"mifth","url":"https://github.com/mifth","avatarUrl":"https://avatars.githubusercontent.com/u/2251298?s=80&v=4","followers":129,"publicRepos":17,"location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":15,"id":"U_kgDOCUcAkw","login":"ESA1979","name":"Emrah Süleyman Atalay","url":"https://github.com/ESA1979","avatarUrl":"https://avatars.githubusercontent.com/u/155648147?s=80&v=4","followers":123,"publicRepos":8,"location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":16,"id":"MDQ6VXNlcjc5NDM2Njg=","login":"hedza06","name":"Heril Muratovic","url":"https://github.com/hedza06","avatarUrl":"https://avatars.githubusercontent.com/u/7943668?s=80&v=4","followers":107,"publicRepos":142,"location":"Montenegro, Podgorica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB9qsjQ","login":"roulant","name":"roulant","url":"https://github.com/roulant","avatarUrl":"https://avatars.githubusercontent.com/u/131771533?s=80&v=4","followers":0,"publicRepos":6,"location":"Montenegro","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20"},
   {"rank":1000,"id":"U_kgDOCoJ37g","login":"Skulfre","name":"Aleksandar Stanisic","url":"https://github.com/Skulfre","avatarUrl":"https://avatars.githubusercontent.com/u/176322542?s=80&v=4","followers":0,"publicRepos":6,"location":"Tivat","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "3b33a608e7314a9c",
-"updatedAt": "2026-12-23T02:27:09.026Z",
+"contentHash": "81c3109e1db279e6",
+"updatedAt": "2026-12-23T03:06:32.125Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T02:27:09.026Z"
+"generatedAt": "2026-12-23T03:06:32.125Z"
 }

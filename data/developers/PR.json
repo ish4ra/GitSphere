@@ -24,7 +24,7 @@
   {"rank":15,"id":"U_kgDOCG9hsw","login":"perazaharmonics","name":"J. Enrique Peraza, MEngEE","url":"https://github.com/perazaharmonics","avatarUrl":"https://avatars.githubusercontent.com/u/141517235?s=80&v=4","followers":162,"publicRepos":8,"location":"Hatillo, Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":16,"id":"MDQ6VXNlcjUyODMzOTk5","login":"aryxns","name":"Aryan Sharma","url":"https://github.com/aryxns","avatarUrl":"https://avatars.githubusercontent.com/u/52833999?s=80&v=4","followers":158,"publicRepos":108,"location":"puerto rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":17,"id":"MDQ6VXNlcjE4NDQ5OTU=","login":"danysantiago","name":"Daniel Santiago","url":"https://github.com/danysantiago","avatarUrl":"https://avatars.githubusercontent.com/u/1844995?s=80&v=4","followers":146,"publicRepos":60,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":18,"id":"MDQ6VXNlcjM0NDk3MjQ=","login":"Xiomara7","name":"Xiomara Figueroa","url":"https://github.com/Xiomara7","avatarUrl":"https://avatars.githubusercontent.com/u/3449724?s=80&v=4","followers":137,"publicRepos":30,"location":"San Juan, PR","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-22"},
+  {"rank":18,"id":"MDQ6VXNlcjM0NDk3MjQ=","login":"Xiomara7","name":"Xiomara Figueroa","url":"https://github.com/Xiomara7","avatarUrl":"https://avatars.githubusercontent.com/u/3449724?s=80&v=4","followers":137,"publicRepos":30,"location":"San Juan, PR","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-23"},
   {"rank":19,"id":"MDQ6VXNlcjQ5MjkzMDEx","login":"thdelmas","name":"Théophile Delmas","url":"https://github.com/thdelmas","avatarUrl":"https://avatars.githubusercontent.com/u/49293011?s=80&v=4","followers":124,"publicRepos":69,"location":"Paris / Barcelona","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-22"},
   {"rank":20,"id":"MDQ6VXNlcjE3ODM3Mzg=","login":"jonahoffline","name":"Jonah Ruiz","url":"https://github.com/jonahoffline","avatarUrl":"https://avatars.githubusercontent.com/u/1783738?s=80&v=4","followers":121,"publicRepos":23,"location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":21,"id":"MDQ6VXNlcjQxNTMxMDM=","login":"rnegron","name":"Raúl Negrón-Otero","url":"https://github.com/rnegron","avatarUrl":"https://avatars.githubusercontent.com/u/4153103?s=80&v=4","followers":114,"publicRepos":44,"location":"Bayamón, Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBaVNKQ","login":"Noel-0","name":"Noel De Jesús Rosado","url":"https://github.com/Noel-0","avatarUrl":"https://avatars.githubusercontent.com/u/94719273?s=80&v=4","followers":1,"publicRepos":8,"location":"Carolina, Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjE0MzY3MDI2","login":"renieldt","name":"Reniel Irizarry-DelToro","url":"https://github.com/renieldt","avatarUrl":"https://avatars.githubusercontent.com/u/14367026?s=80&v=4","followers":1,"publicRepos":8,"location":"Mayagüez, Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "e56b12fd60252894",
-"updatedAt": "2026-12-23T02:27:09.026Z",
+"contentHash": "6a4dbeef20b2b28e",
+"updatedAt": "2026-12-23T03:06:32.125Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T02:27:09.026Z"
+"generatedAt": "2026-12-23T03:06:32.125Z"
 }

@@ -152,9 +152,9 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 33 | 🇱🇧 [Lebanon](./lebanon.md) | 🟡 100 | 19k | <sub>anasty17/mirror-leech-telegram-bot · ★ 4.4k</sub> |
 | 34 | 🇲🇻 [Maldives](./maldives.md) | 🟡 100 | 18k | <sub>seerr-team/seerr · ★ 14k</sub> |
 | 35 | 🇦🇫 [Afghanistan](./afghanistan.md) | 🟡 100 | 15k | <sub>openlibrecommunity/olcrtc · ★ 2.0k</sub> |
-| 36 | 🇰🇭 [Cambodia](./cambodia.md) | 🟡 100 | 13k | <sub>nysamnang/react-native-raw-bottom-s… · ★ 1.2k</sub> |
-| 37 | 🇧🇭 [Bahrain](./bahrain.md) | 🟡 100 | 13k | <sub>walidshaari/Kubernetes-Certified-Ad… · ★ 4.5k</sub> |
-| 38 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 100 | 13k | <sub>mxhm11cr/WSM · ★ 8.3k</sub> |
+| 36 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 100 | 14k | <sub>mxhm11cr/WSM · ★ 8.3k</sub> |
+| 37 | 🇰🇭 [Cambodia](./cambodia.md) | 🟡 100 | 13k | <sub>nysamnang/react-native-raw-bottom-s… · ★ 1.2k</sub> |
+| 38 | 🇧🇭 [Bahrain](./bahrain.md) | 🟡 100 | 13k | <sub>walidshaari/Kubernetes-Certified-Ad… · ★ 4.5k</sub> |
 | 39 | 🇲🇲 [Myanmar (Burma)](./myanmar-burma.md) | 🟡 100 | 12k | <sub>KhunHtetzNaing/ADB-OTG · ★ 1.0k</sub> |
 | 40 | 🇸🇾 [Syria](./syria.md) | 🟡 100 | 11k | <sub>evoiz/Agentic-Design-Patterns · ★ 4.3k</sub> |
 | 41 | 🇰🇵 [North Korea](./north-korea.md) | 🟡 100 | 11k | <sub>EwingYangs/awesome-open-gpt · ★ 6.1k</sub> |
@@ -196,7 +196,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 19 | 🇩🇰 [Denmark](./denmark.md) | 🟢 100 | 391k | <sub>Unity-Technologies/ml-agents · ★ 20k</sub> |
 | 20 | 🇷🇺 [Russia](./russia.md) | 🟢 100 | 390k | <sub>ValdikSS/GoodbyeDPI · ★ 29k</sub> |
 | 21 | 🇵🇹 [Portugal](./portugal.md) | 🟢 100 | 311k | <sub>jonasschmedtmann/complete-javascrip… · ★ 17k</sub> |
-| 22 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟢 100 | 251k | <sub>bobeff/open-source-games · ★ 19k</sub> |
+| 22 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟢 100 | 252k | <sub>bobeff/open-source-games · ★ 19k</sub> |
 | 23 | 🇪🇪 [Estonia](./estonia.md) | 🟢 100 | 227k | <sub>AvaloniaUI/Avalonia · ★ 32k</sub> |
 | 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 216k | <sub>Niko1221/Strata · ★ 68k</sub> |
 | 25 | 🇭🇷 [Croatia](./croatia.md) | 🟢 100 | 213k | <sub>the-shop/mitnc · ★ 22k</sub> |

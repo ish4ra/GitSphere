@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <b>🌏 Oceania</b> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>2,404 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>5,160 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>3,003 ranked · 28 countries</sub></a> |
+| <a href="./oceania.md#-top-repositories-in-oceania">⭐<br><sub>Repositories</sub><br><sub>2,404 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-developers-in-oceania">👥<br><sub>Developers</sub><br><sub>5,160 ranked · 28 countries</sub></a> | <a href="./oceania.md#-top-contributors-in-oceania">🔥<br><sub>Contributors</sub><br><sub>3,007 ranked · 28 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -42,7 +42,7 @@
 | 🥈 | <img src="https://avatars.githubusercontent.com/u/5948934?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/nicknochnack"><b>Nicholas Renotte</b></a> <sub>&#64;nicknochnack</sub> | <b>13,158</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 🥉 | <img src="https://avatars.githubusercontent.com/u/1475290?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/TheCherno"><b>Yan Chernikov</b></a> <sub>&#64;TheCherno</sub> | <b>13,133</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 4 | <img src="https://avatars.githubusercontent.com/u/179065?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/haileys"><b>Hailey Somerville</b></a> <sub>&#64;haileys</sub> | <b>9,490</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
-| 5 | <img src="https://avatars.githubusercontent.com/u/1101211?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/brendangregg"><b>Brendan Gregg</b></a> <sub>&#64;brendangregg</sub> | <b>9,034</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
+| 5 | <img src="https://avatars.githubusercontent.com/u/1101211?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/brendangregg"><b>Brendan Gregg</b></a> <sub>&#64;brendangregg</sub> | <b>9,033</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 6 | <img src="https://avatars.githubusercontent.com/u/2911921?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ChenYilong"><b>ChenYilong</b></a> <sub>&#64;ChenYilong</sub> | <b>8,560</b> | 🇳🇿 <a href="../developers/new-zealand.md">New Zealand</a> |
 | 7 | <img src="https://avatars.githubusercontent.com/u/346999?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jph00"><b>Jeremy Howard</b></a> <sub>&#64;jph00</sub> | <b>7,810</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/8456633?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield"><b>Jesse Duffield</b></a> <sub>&#64;jesseduffield</sub> | <b>7,116</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
@@ -73,7 +73,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
 | 🇦🇺 <a href="../australia.md">Australia</a> | 🟢 <a href="../australia.md">100</a> | 1.4M | 🟢 <a href="../developers/australia.md">1,000</a> | 🟡 <a href="../contributors/australia.md">1,000</a> |
-| 🇳🇿 <a href="../new-zealand.md">New Zealand</a> | 🟢 <a href="../new-zealand.md">100</a> | 391k | 🟡 <a href="../developers/new-zealand.md">1,000</a> | 🟡 <a href="../contributors/new-zealand.md">869</a> |
+| 🇳🇿 <a href="../new-zealand.md">New Zealand</a> | 🟢 <a href="../new-zealand.md">100</a> | 391k | 🟡 <a href="../developers/new-zealand.md">1,000</a> | 🟡 <a href="../contributors/new-zealand.md">873</a> |
 | 🇨🇽 <a href="../christmas-island.md">Christmas Island</a> | 🟢 <a href="../christmas-island.md">100</a> | 3.0k | 🟢 <a href="../developers/christmas-island.md">69</a> | 🟢 <a href="../contributors/christmas-island.md">19</a> |
 | 🇨🇨 <a href="../cocos-keeling-islands.md">Cocos (Keeling) Islands</a> | 🟢 <a href="../cocos-keeling-islands.md">66</a> | 33 | 🟢 <a href="../developers/cocos-keeling-islands.md">3</a> | 🟢 <a href="../contributors/cocos-keeling-islands.md">1</a> |
 | 🇳🇫 <a href="../norfolk-island.md">Norfolk Island</a> | 🟢 <a href="../norfolk-island.md">23</a> | 10 | 🟢 <a href="../developers/norfolk-island.md">6</a> | 🟢 <a href="../contributors/norfolk-island.md">2</a> |

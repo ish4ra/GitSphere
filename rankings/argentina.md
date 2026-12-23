@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 994</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/argentina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -192,15 +192,15 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><img src="https://github.com/snowarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snowarch/iNiR"><b>snowarch/iNiR</b></a><br><sub>// A Shell // now with less bloat and more stuff!</sub></td>
-<td align="right"><b>2,082</b></td>
-<td align="right">129</td>
+<td><img src="https://github.com/snowarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/snowarch/iNiR"><b>snowarch/iNiR</b></a><br><sub>A complete desktop shell for Linux.</sub></td>
+<td align="right"><b>2,087</b></td>
+<td align="right">131</td>
 <td>QML</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Axenide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Axenide/Ambxst"><b>Axenide/Ambxst</b></a><br><sub>An Axtremely customizable shell.</sub></td>
-<td align="right"><b>1,927</b></td>
+<td align="right"><b>1,930</b></td>
 <td align="right">134</td>
 <td>QML</td>
 </tr>
@@ -221,14 +221,14 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/goncy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/goncy/interview-challenges"><b>goncy/interview-challenges</b></a><br><sub>A set of interview challenges excercises</sub></td>
-<td align="right"><b>1,761</b></td>
+<td align="right"><b>1,760</b></td>
 <td align="right">449</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/SpartanJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SpartanJ/ecode"><b>SpartanJ/ecode</b></a><br><sub>Lightweight multi-platform code editor designed for modern hardware with a focus on responsiveness and performance.</sub></td>
-<td align="right"><b>1,720</b></td>
+<td align="right"><b>1,721</b></td>
 <td align="right">34</td>
 <td>Lua</td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/facundoolano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/facundoolano/rpg-cli"><b>facundoolano/rpg-cli</b></a><br><sub>Your filesystem as a dungeon!</sub></td>
-<td align="right"><b>1,679</b></td>
+<td align="right"><b>1,678</b></td>
 <td align="right">41</td>
 <td>Rust</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 747</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 754</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -808,8 +808,8 @@
 | 174 | [NourKaroui](https://github.com/nour-karoui) <sub>&#64;nour-karoui</sub> | **81** | 47 | <sub>Tunisia</sub> |
 | 175 | [Oussema Aroua](https://github.com/oussemaAr) <sub>&#64;oussemaAr</sub> | **79** | 75 | <sub>Tunisia</sub> |
 | 176 | [Ghassen Naouar](https://github.com/ghassenov) <sub>&#64;ghassenov</sub> | **79** | 52 | <sub>Tunisia</sub> |
-| 177 | [Fedi Abdouli](https://github.com/cs-fedy) <sub>&#64;cs-fedy</sub> | **79** | 38 | <sub>Tunisia</sub> |
-| 178 | [Imen Benamar](https://github.com/ImenBenAmar) <sub>&#64;ImenBenAmar</sub> | **79** | 28 | <sub>Tunisia</sub> |
+| 177 | [Imen Benamar](https://github.com/ImenBenAmar) <sub>&#64;ImenBenAmar</sub> | **79** | 28 | <sub>Tunisia</sub> |
+| 178 | [Fedi Abdouli](https://github.com/cs-fedy) <sub>&#64;cs-fedy</sub> | **78** | 38 | <sub>Tunisia</sub> |
 | 179 | [Anas Limem](https://github.com/anaslimem) <sub>&#64;anaslimem</sub> | **78** | 0 | <sub>Tunis</sub> |
 | 180 | [Majdi Mokhtar](https://github.com/majdimokhtar) <sub>&#64;majdimokhtar</sub> | **77** | 299 | <sub>Tunisia</sub> |
 | 181 | [amine harrabi](https://github.com/Amineharrabi) <sub>&#64;Amineharrabi</sub> | **77** | 50 | <sub>tunisia , sfax</sub> |

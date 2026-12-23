@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 742</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 751</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><a href="https://github.com/mirjr"><img src="https://avatars.githubusercontent.com/u/89385660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirjr"><b>Mirsoli Mirsultonov</b></a><br><sub>&#64;mirjr</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">19</td>
-<td><sub>Fergana, Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><a href="https://github.com/Nasibali144"><img src="https://avatars.githubusercontent.com/u/72644180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nasibali144"><b>Nasibali</b></a><br><sub>&#64;Nasibali144</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">115</td>
 <td><sub>Uzbekistan Tashkent</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><a href="https://github.com/mirjr"><img src="https://avatars.githubusercontent.com/u/89385660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mirjr"><b>Mirsoli Mirsultonov</b></a><br><sub>&#64;mirjr</sub></td>
+<td align="right"><b>132</b></td>
+<td align="right">19</td>
+<td><sub>Fergana, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -801,10 +801,10 @@
 | 167 | [Jamshid Maruf](https://github.com/JamshidMaruf) <sub>&#64;JamshidMaruf</sub> | **78** | 11 | <sub>Uzbekistan</sub> |
 | 168 | [Nurmuhammad](https://github.com/mukhammadyn) <sub>&#64;mukhammadyn</sub> | **77** | 12 | <sub>Tashken,Uzbekistan</sub> |
 | 169 | [Dr. Otajonov](https://github.com/otajonogli) <sub>&#64;otajonogli</sub> | **76** | 68 | <sub>Fergana, Uzbekistan</sub> |
-| 170 | [Dilshod Temirkhodja](https://github.com/dilshod) <sub>&#64;dilshod</sub> | **75** | 28 | <sub>Tashkent, Uzbekistan</sub> |
-| 171 | [Sardor Narziyev](https://github.com/Sardorbekcyber) <sub>&#64;Sardorbekcyber</sub> | **74** | 48 | <sub>Tashkent, Uzbekistan</sub> |
-| 172 | [Orzibekov Yusufbek](https://github.com/yusuforzibekov) <sub>&#64;yusuforzibekov</sub> | **74** | 34 | <sub>Uzbekistan, Tashkent</sub> |
-| 173 | [Abu Zair](https://github.com/CodeX-SKY) <sub>&#64;CodeX-SKY</sub> | **74** | 7 | <sub>Uzbekistan</sub> |
+| 170 | [Sardor Narziyev](https://github.com/Sardorbekcyber) <sub>&#64;Sardorbekcyber</sub> | **74** | 48 | <sub>Tashkent, Uzbekistan</sub> |
+| 171 | [Orzibekov Yusufbek](https://github.com/yusuforzibekov) <sub>&#64;yusuforzibekov</sub> | **74** | 34 | <sub>Uzbekistan, Tashkent</sub> |
+| 172 | [Abu Zair](https://github.com/CodeX-SKY) <sub>&#64;CodeX-SKY</sub> | **74** | 7 | <sub>Uzbekistan</sub> |
+| 173 | [Dilshod Temirkhodja](https://github.com/dilshod) <sub>&#64;dilshod</sub> | **73** | 28 | <sub>Tashkent, Uzbekistan</sub> |
 | 174 | [Abduaziz](https://github.com/AbduazizZiyodov) <sub>&#64;AbduazizZiyodov</sub> | **73** | 11 | <sub>Uzbekistan, Karshi, Kashkadarya</sub> |
 | 175 | [bahrom04](https://github.com/bahrom04) <sub>&#64;bahrom04</sub> | **73** | 9 | <sub>Uzbekistan</sub> |
 | 176 | [Eshkhuvvatofff](https://github.com/Grarthure) <sub>&#64;Grarthure</sub> | **73** | 9 | <sub>Uzbekistan</sub> |
@@ -1383,7 +1383,7 @@
 | 733 | [Abdulqosim](https://github.com/AbdulqosimAzizovich) <sub>&#64;AbdulqosimAzizovich</sub> | **23** | 67 | <sub>Tashkent, Uzbekistan</sub> |
 | 734 | [Alisher Abdimuminov](https://github.com/alisherabdimuminov) <sub>&#64;alisherabdimuminov</sub> | **23** | 58 | <sub>Uzbekistan/Samarkand</sub> |
 | 735 | [HunterDev](https://github.com/Xayrulloh) <sub>&#64;Xayrulloh</sub> | **23** | 58 | <sub>Uzbekistan</sub> |
-| 736 | [Jahongir Murodboyev](https://github.com/jahongirdev) <sub>&#64;jahongirdev</sub> | **23** | 52 | <sub>Uzbekistan</sub> |
+| 736 | [Jahongir Murodboyev](https://github.com/jahongirdev) <sub>&#64;jahongirdev</sub> | **23** | 50 | <sub>Uzbekistan</sub> |
 | 737 | [Elyor Tukhtamuratov](https://github.com/elyor04) <sub>&#64;elyor04</sub> | **23** | 40 | <sub>Tashkent, Uzbekistan</sub> |
 | 738 | [Jo&#39;rayev Rustambek](https://github.com/Jurayevkh) <sub>&#64;Jurayevkh</sub> | **23** | 40 | <sub>Uzbekistan ,Tashkent region</sub> |
 | 739 | [Umidjon](https://github.com/umkh) <sub>&#64;umkh</sub> | **23** | 36 | <sub>Tashkent, Uzbekistan</sub> |
@@ -1527,54 +1527,54 @@
 | 869 | [Abdurohman Karim](https://github.com/abdurohman-karim) <sub>&#64;abdurohman-karim</sub> | **20** | 53 | <sub>Uzbekistan, Fergana</sub> |
 | 870 | [Otabek Nabijonov](https://github.com/Nabijonov-Otabek-19) <sub>&#64;Nabijonov-Otabek-19</sub> | **20** | 53 | <sub>Uzbekistan</sub> |
 | 871 | [afzalbe](https://github.com/itsafzalbe) <sub>&#64;itsafzalbe</sub> | **20** | 52 | <sub>Tashkent, Uzbekistan</sub> |
-| 872 | [Ixtiyor Xaitov](https://github.com/IxtiyorXaitov) <sub>&#64;IxtiyorXaitov</sub> | **20** | 51 | <sub>Tashkent, Uzbekistan</sub> |
-| 873 | [Salavat](https://github.com/zef26) <sub>&#64;zef26</sub> | **20** | 44 | <sub>Uzbekistan, Samarkand</sub> |
-| 874 | [Abdulaziz Fakhriddinov](https://github.com/AFakhriddinov) <sub>&#64;AFakhriddinov</sub> | **20** | 43 | <sub>Namangan, Uzbekistan</sub> |
-| 875 | [Shaxzod Aliyorov](https://github.com/shaxzodaliyorov) <sub>&#64;shaxzodaliyorov</sub> | **20** | 41 | <sub>Uzbekistan</sub> |
-| 876 | [Akobir Usmonov](https://github.com/AkobirCoder) <sub>&#64;AkobirCoder</sub> | **20** | 39 | <sub>Uzbekistan, Tashkent</sub> |
-| 877 | [Azamat Omonkeldiyev](https://github.com/azamat-omonkeldiyev) <sub>&#64;azamat-omonkeldiyev</sub> | **20** | 39 | <sub>Tashkent,Uzbekistan</sub> |
-| 878 | [Ravshan Giyosov](https://github.com/ravshandev1) <sub>&#64;ravshandev1</sub> | **20** | 39 | <sub>Uzbekistan Tashkent</sub> |
-| 879 | [Zafar](https://github.com/zsaidov1988) <sub>&#64;zsaidov1988</sub> | **20** | 38 | <sub>Uzbekistan</sub> |
-| 880 | [Mardonbek Khamidov](https://github.com/silvante) <sub>&#64;silvante</sub> | **20** | 36 | <sub>Uzbekistan, Andijan</sub> |
-| 881 | [Akrom](https://github.com/AkromDev) <sub>&#64;AkromDev</sub> | **20** | 34 | <sub>Uzbekistan</sub> |
-| 882 | [Abdulloh Asronov](https://github.com/kerakmas) <sub>&#64;kerakmas</sub> | **20** | 32 | <sub>Uzbekistan</sub> |
-| 883 | [Shodiyor Ergashev](https://github.com/Shodiyor-Ergashev) <sub>&#64;Shodiyor-Ergashev</sub> | **20** | 32 | <sub>Tashkent, Uzbekistan</sub> |
-| 884 | [Baydjayev Mulkomon](https://github.com/Baydjayev) <sub>&#64;Baydjayev</sub> | **20** | 29 | <sub>khorezm region, uzbekistan</sub> |
-| 885 | [Otabek](https://github.com/OlimjonovOtabek) <sub>&#64;OlimjonovOtabek</sub> | **20** | 28 | <sub>Uzbekistan Tashkent</sub> |
-| 886 | [Resolve](https://github.com/r3so1ve) <sub>&#64;r3so1ve</sub> | **20** | 24 | <sub>Uzbekistan, Tashkent</sub> |
-| 887 | [Sodiqov](https://github.com/BackendPython) <sub>&#64;BackendPython</sub> | **20** | 23 | <sub>Uzbekistan</sub> |
-| 888 | [Javokhir Rakhimov](https://github.com/JRakhimov) <sub>&#64;JRakhimov</sub> | **20** | 23 | <sub>Tashkent / Uzbekistan</sub> |
-| 889 | [Samandar](https://github.com/khodjiyev2o) <sub>&#64;khodjiyev2o</sub> | **20** | 23 | <sub>Tashkent,Uzbekistan</sub> |
-| 890 | [Zohidbek Mengliboyev](https://github.com/dotnetai) <sub>&#64;dotnetai</sub> | **20** | 19 | <sub>Tashkent, Uzbekistan</sub> |
-| 891 | [Akbar Iskanderov](https://github.com/iskanderovv) <sub>&#64;iskanderovv</sub> | **20** | 17 | <sub>Tashkent, Uzbekistan</sub> |
-| 892 | [Asliddin Tojaliyev](https://github.com/uz-java) <sub>&#64;uz-java</sub> | **20** | 17 | <sub>Tashkent,Uzbekistan</sub> |
-| 893 | [Saidkamol Saidjamolov](https://github.com/saidkamolxon) <sub>&#64;saidkamolxon</sub> | **20** | 16 | <sub>Tashkent, Uzbekistan</sub> |
-| 894 | [kriptogenic](https://github.com/kriptogenic) <sub>&#64;kriptogenic</sub> | **20** | 14 | <sub>Tashkent, Uzbekistan</sub> |
-| 895 | [Feruza Urinbayeva](https://github.com/urinbayeeva) <sub>&#64;urinbayeeva</sub> | **20** | 14 | <sub>Uzbekistan</sub> |
-| 896 | [Storm](https://github.com/mr-st0rm) <sub>&#64;mr-st0rm</sub> | **20** | 12 | <sub>Uzbekistan</sub> |
-| 897 | [Izzatillo Khazratov](https://github.com/khazratoff) <sub>&#64;khazratoff</sub> | **20** | 11 | <sub>Uzbekistan Tashkent</sub> |
-| 898 | [Abdulloh Muhamedov](https://github.com/abdullohmuhamedov) <sub>&#64;abdullohmuhamedov</sub> | **20** | 10 | <sub>Tashkent (Uzbekistan)</sub> |
-| 899 | [Abdulhafiz Davlatov](https://github.com/auzcoder) <sub>&#64;auzcoder</sub> | **20** | 10 | <sub>Uzbekistan</sub> |
-| 900 | [Elchin Toyirov](https://github.com/elchintoyirov) <sub>&#64;elchintoyirov</sub> | **20** | 9 | <sub>Tashkent, Uzbekistan</sub> |
-| 901 | [Muhammaddiyor Tohirov](https://github.com/mtakhirov) <sub>&#64;mtakhirov</sub> | **20** | 9 | <sub>Tashkent, Uzbekistan</sub> |
-| 902 | [Utkirbek Qutfiddinov](https://github.com/utkirbekQutfiddinov) <sub>&#64;utkirbekQutfiddinov</sub> | **20** | 7 | <sub>Tashkent, Uzbekistan</sub> |
-| 903 | [Alisher Satimov](https://github.com/AlisherSatimov) <sub>&#64;AlisherSatimov</sub> | **20** | 6 | <sub>Uzbekistan</sub> |
-| 904 | [Ibroxim Ergashov](https://github.com/ibrokhimweb) <sub>&#64;ibrokhimweb</sub> | **20** | 6 | <sub>Uzbekistan, Tashkent</sub> |
-| 905 | [Said](https://github.com/RozmamatovSaid) <sub>&#64;RozmamatovSaid</sub> | **20** | 6 | <sub>Uzbekistan Tashkent</sub> |
-| 906 | [Niyozbek Mirzayev](https://github.com/niyozbekmirzayev) <sub>&#64;niyozbekmirzayev</sub> | **20** | 5 | <sub>Tashkent, Uzbekistan</sub> |
-| 907 | [Nurulloh](https://github.com/nurullohabduvohidov) <sub>&#64;nurullohabduvohidov</sub> | **20** | 4 | <sub>Tashkent,Uzbekistan</sub> |
-| 908 | [Samandar Nosirov](https://github.com/nosirov02) <sub>&#64;nosirov02</sub> | **20** | 3 | <sub>Tashkent, Uzbekistan</sub> |
-| 909 | [Nurmuhammad Sharobiddinov](https://github.com/sharobiddinovuz) <sub>&#64;sharobiddinovuz</sub> | **20** | 3 | <sub>Fergana, Uzbekistan</sub> |
-| 910 | [Egamov Jo&#39;rabek](https://github.com/egamovj) <sub>&#64;egamovj</sub> | **19** | 138 | <sub>Khorezm region, Uzbekistan</sub> |
-| 911 | [Doniyor Musayev](https://github.com/MusayevDoniyor) <sub>&#64;MusayevDoniyor</sub> | **19** | 136 | <sub>Tashkent, Uzbekistan</sub> |
-| 912 | [Mirmuhsin](https://github.com/DiabloDraco) <sub>&#64;DiabloDraco</sub> | **19** | 100 | <sub>Uzbekistan , Tashkent</sub> |
-| 913 | [Khojiakbar Abdulakhatov](https://github.com/khojiakbar63) <sub>&#64;khojiakbar63</sub> | **19** | 92 | <sub>Uzbekistan, Tashkent region</sub> |
-| 914 | [Nurmuhammad](https://github.com/nurmuhammad) <sub>&#64;nurmuhammad</sub> | **19** | 87 | <sub>Tashkent, Uzbekistan</sub> |
-| 915 | [Tukhtayeva Robiya](https://github.com/Robiyaxon) <sub>&#64;Robiyaxon</sub> | **19** | 82 | <sub>Uzbekistan</sub> |
-| 916 | [Muhammad Komilov](https://github.com/komilovmDev) <sub>&#64;komilovmDev</sub> | **19** | 71 | <sub>Uzbekistan ,Khorezm</sub> |
-| 917 | [Oybek Coder](https://github.com/ibrohimovich884) <sub>&#64;ibrohimovich884</sub> | **19** | 55 | <sub>Uzbekistan</sub> |
-| 918 | [Davron](https://github.com/Dawroun) <sub>&#64;Dawroun</sub> | **19** | 53 | <sub>Tashkent,Uzbekistan</sub> |
-| 919 | [Rajabov Shoxruxbek](https://github.com/oddiyinsondev) <sub>&#64;oddiyinsondev</sub> | **19** | 52 | <sub>Khorezm, Uzbekistan 🇺🇿</sub> |
+| 872 | [Rajabov Shoxruxbek](https://github.com/oddiyinsondev) <sub>&#64;oddiyinsondev</sub> | **20** | 52 | <sub>Khorezm, Uzbekistan 🇺🇿</sub> |
+| 873 | [Ixtiyor Xaitov](https://github.com/IxtiyorXaitov) <sub>&#64;IxtiyorXaitov</sub> | **20** | 51 | <sub>Tashkent, Uzbekistan</sub> |
+| 874 | [Salavat](https://github.com/zef26) <sub>&#64;zef26</sub> | **20** | 44 | <sub>Uzbekistan, Samarkand</sub> |
+| 875 | [Abdulaziz Fakhriddinov](https://github.com/AFakhriddinov) <sub>&#64;AFakhriddinov</sub> | **20** | 43 | <sub>Namangan, Uzbekistan</sub> |
+| 876 | [Shaxzod Aliyorov](https://github.com/shaxzodaliyorov) <sub>&#64;shaxzodaliyorov</sub> | **20** | 41 | <sub>Uzbekistan</sub> |
+| 877 | [Akobir Usmonov](https://github.com/AkobirCoder) <sub>&#64;AkobirCoder</sub> | **20** | 39 | <sub>Uzbekistan, Tashkent</sub> |
+| 878 | [Azamat Omonkeldiyev](https://github.com/azamat-omonkeldiyev) <sub>&#64;azamat-omonkeldiyev</sub> | **20** | 39 | <sub>Tashkent,Uzbekistan</sub> |
+| 879 | [Ravshan Giyosov](https://github.com/ravshandev1) <sub>&#64;ravshandev1</sub> | **20** | 39 | <sub>Uzbekistan Tashkent</sub> |
+| 880 | [Zafar](https://github.com/zsaidov1988) <sub>&#64;zsaidov1988</sub> | **20** | 38 | <sub>Uzbekistan</sub> |
+| 881 | [Mardonbek Khamidov](https://github.com/silvante) <sub>&#64;silvante</sub> | **20** | 36 | <sub>Uzbekistan, Andijan</sub> |
+| 882 | [Akrom](https://github.com/AkromDev) <sub>&#64;AkromDev</sub> | **20** | 34 | <sub>Uzbekistan</sub> |
+| 883 | [Abdulloh Asronov](https://github.com/kerakmas) <sub>&#64;kerakmas</sub> | **20** | 32 | <sub>Uzbekistan</sub> |
+| 884 | [Shodiyor Ergashev](https://github.com/Shodiyor-Ergashev) <sub>&#64;Shodiyor-Ergashev</sub> | **20** | 32 | <sub>Tashkent, Uzbekistan</sub> |
+| 885 | [Baydjayev Mulkomon](https://github.com/Baydjayev) <sub>&#64;Baydjayev</sub> | **20** | 29 | <sub>khorezm region, uzbekistan</sub> |
+| 886 | [Otabek](https://github.com/OlimjonovOtabek) <sub>&#64;OlimjonovOtabek</sub> | **20** | 28 | <sub>Uzbekistan Tashkent</sub> |
+| 887 | [Resolve](https://github.com/r3so1ve) <sub>&#64;r3so1ve</sub> | **20** | 24 | <sub>Uzbekistan, Tashkent</sub> |
+| 888 | [Sodiqov](https://github.com/BackendPython) <sub>&#64;BackendPython</sub> | **20** | 23 | <sub>Uzbekistan</sub> |
+| 889 | [Javokhir Rakhimov](https://github.com/JRakhimov) <sub>&#64;JRakhimov</sub> | **20** | 23 | <sub>Tashkent / Uzbekistan</sub> |
+| 890 | [Samandar](https://github.com/khodjiyev2o) <sub>&#64;khodjiyev2o</sub> | **20** | 23 | <sub>Tashkent,Uzbekistan</sub> |
+| 891 | [Zohidbek Mengliboyev](https://github.com/dotnetai) <sub>&#64;dotnetai</sub> | **20** | 19 | <sub>Tashkent, Uzbekistan</sub> |
+| 892 | [Akbar Iskanderov](https://github.com/iskanderovv) <sub>&#64;iskanderovv</sub> | **20** | 17 | <sub>Tashkent, Uzbekistan</sub> |
+| 893 | [Asliddin Tojaliyev](https://github.com/uz-java) <sub>&#64;uz-java</sub> | **20** | 17 | <sub>Tashkent,Uzbekistan</sub> |
+| 894 | [Saidkamol Saidjamolov](https://github.com/saidkamolxon) <sub>&#64;saidkamolxon</sub> | **20** | 16 | <sub>Tashkent, Uzbekistan</sub> |
+| 895 | [kriptogenic](https://github.com/kriptogenic) <sub>&#64;kriptogenic</sub> | **20** | 14 | <sub>Tashkent, Uzbekistan</sub> |
+| 896 | [Feruza Urinbayeva](https://github.com/urinbayeeva) <sub>&#64;urinbayeeva</sub> | **20** | 14 | <sub>Uzbekistan</sub> |
+| 897 | [Storm](https://github.com/mr-st0rm) <sub>&#64;mr-st0rm</sub> | **20** | 12 | <sub>Uzbekistan</sub> |
+| 898 | [Izzatillo Khazratov](https://github.com/khazratoff) <sub>&#64;khazratoff</sub> | **20** | 11 | <sub>Uzbekistan Tashkent</sub> |
+| 899 | [Abdulloh Muhamedov](https://github.com/abdullohmuhamedov) <sub>&#64;abdullohmuhamedov</sub> | **20** | 10 | <sub>Tashkent (Uzbekistan)</sub> |
+| 900 | [Abdulhafiz Davlatov](https://github.com/auzcoder) <sub>&#64;auzcoder</sub> | **20** | 10 | <sub>Uzbekistan</sub> |
+| 901 | [Elchin Toyirov](https://github.com/elchintoyirov) <sub>&#64;elchintoyirov</sub> | **20** | 9 | <sub>Tashkent, Uzbekistan</sub> |
+| 902 | [Muhammaddiyor Tohirov](https://github.com/mtakhirov) <sub>&#64;mtakhirov</sub> | **20** | 9 | <sub>Tashkent, Uzbekistan</sub> |
+| 903 | [Utkirbek Qutfiddinov](https://github.com/utkirbekQutfiddinov) <sub>&#64;utkirbekQutfiddinov</sub> | **20** | 7 | <sub>Tashkent, Uzbekistan</sub> |
+| 904 | [Alisher Satimov](https://github.com/AlisherSatimov) <sub>&#64;AlisherSatimov</sub> | **20** | 6 | <sub>Uzbekistan</sub> |
+| 905 | [Ibroxim Ergashov](https://github.com/ibrokhimweb) <sub>&#64;ibrokhimweb</sub> | **20** | 6 | <sub>Uzbekistan, Tashkent</sub> |
+| 906 | [Said](https://github.com/RozmamatovSaid) <sub>&#64;RozmamatovSaid</sub> | **20** | 6 | <sub>Uzbekistan Tashkent</sub> |
+| 907 | [Niyozbek Mirzayev](https://github.com/niyozbekmirzayev) <sub>&#64;niyozbekmirzayev</sub> | **20** | 5 | <sub>Tashkent, Uzbekistan</sub> |
+| 908 | [Nurulloh](https://github.com/nurullohabduvohidov) <sub>&#64;nurullohabduvohidov</sub> | **20** | 4 | <sub>Tashkent,Uzbekistan</sub> |
+| 909 | [Samandar Nosirov](https://github.com/nosirov02) <sub>&#64;nosirov02</sub> | **20** | 3 | <sub>Tashkent, Uzbekistan</sub> |
+| 910 | [Nurmuhammad Sharobiddinov](https://github.com/sharobiddinovuz) <sub>&#64;sharobiddinovuz</sub> | **20** | 3 | <sub>Fergana, Uzbekistan</sub> |
+| 911 | [Egamov Jo&#39;rabek](https://github.com/egamovj) <sub>&#64;egamovj</sub> | **19** | 138 | <sub>Khorezm region, Uzbekistan</sub> |
+| 912 | [Doniyor Musayev](https://github.com/MusayevDoniyor) <sub>&#64;MusayevDoniyor</sub> | **19** | 136 | <sub>Tashkent, Uzbekistan</sub> |
+| 913 | [Mirmuhsin](https://github.com/DiabloDraco) <sub>&#64;DiabloDraco</sub> | **19** | 100 | <sub>Uzbekistan , Tashkent</sub> |
+| 914 | [Khojiakbar Abdulakhatov](https://github.com/khojiakbar63) <sub>&#64;khojiakbar63</sub> | **19** | 92 | <sub>Uzbekistan, Tashkent region</sub> |
+| 915 | [Nurmuhammad](https://github.com/nurmuhammad) <sub>&#64;nurmuhammad</sub> | **19** | 87 | <sub>Tashkent, Uzbekistan</sub> |
+| 916 | [Tukhtayeva Robiya](https://github.com/Robiyaxon) <sub>&#64;Robiyaxon</sub> | **19** | 82 | <sub>Uzbekistan</sub> |
+| 917 | [Muhammad Komilov](https://github.com/komilovmDev) <sub>&#64;komilovmDev</sub> | **19** | 71 | <sub>Uzbekistan ,Khorezm</sub> |
+| 918 | [Oybek Coder](https://github.com/ibrohimovich884) <sub>&#64;ibrohimovich884</sub> | **19** | 55 | <sub>Uzbekistan</sub> |
+| 919 | [Davron](https://github.com/Dawroun) <sub>&#64;Dawroun</sub> | **19** | 53 | <sub>Tashkent,Uzbekistan</sub> |
 | 920 | [Abdulkhay Payziev](https://github.com/apayziev) <sub>&#64;apayziev</sub> | **19** | 50 | <sub>Tashkent, Uzbekistan</sub> |
 | 921 | [Saidkamol Jurakulov &#124; Журакулов Саидкам…](https://github.com/saidkamoldev) <sub>&#64;saidkamoldev</sub> | **19** | 50 | <sub>Samarqand Uzbekistan</sub> |
 | 922 | [Azizbek Fayziyev](https://github.com/AzizbekFayziyev) <sub>&#64;AzizbekFayziyev</sub> | **19** | 48 | <sub>Tashkent, Uzbekistan</sub> |
@@ -1624,38 +1624,38 @@
 | 966 | [Umid Raufov](https://github.com/UmidRaufov) <sub>&#64;UmidRaufov</sub> | **18** | 57 | <sub>Urgench, Uzbekistan</sub> |
 | 967 | [G&#39;ulomjon Bakirov](https://github.com/GulomjonBakirov) <sub>&#64;GulomjonBakirov</sub> | **18** | 56 | <sub>Tashkent, Uzbekistan</sub> |
 | 968 | [BlackArcher](https://github.com/BlackArcheruz) <sub>&#64;BlackArcheruz</sub> | **18** | 55 | <sub>Uzbekistan</sub> |
-| 969 | [Javohirbek Asqarov (Jasper)](https://github.com/jaskarov) <sub>&#64;jaskarov</sub> | **18** | 52 | <sub>Uzbekistan</sub> |
-| 970 | [Ulug&#39;bek](https://github.com/ulugbekmahammadjonov) <sub>&#64;ulugbekmahammadjonov</sub> | **18** | 46 | <sub>Uzbekistan, Fergana</sub> |
-| 971 | [Dilshodbek](https://github.com/AbdullayevDilshodbek) <sub>&#64;AbdullayevDilshodbek</sub> | **18** | 43 | <sub>Uzbekistan</sub> |
-| 972 | [Dilshod Fayzullayev](https://github.com/cto-mindset) <sub>&#64;cto-mindset</sub> | **18** | 40 | <sub>Uzbekistan</sub> |
-| 973 | [Diyor Olimov](https://github.com/diorsolutions) <sub>&#64;diorsolutions</sub> | **18** | 39 | <sub>Uzbekistan</sub> |
-| 974 | [Inna Akhmedova](https://github.com/Inklementia) <sub>&#64;Inklementia</sub> | **18** | 39 | <sub>Tashkent, Uzbekistan</sub> |
-| 975 | [Sattorov Sharofiddin](https://github.com/SattorovSharofiddin) <sub>&#64;SattorovSharofiddin</sub> | **18** | 37 | <sub>Uzbekistan</sub> |
-| 976 | [Farrux Ismoilov](https://github.com/FarrukhibnAkbar) <sub>&#64;FarrukhibnAkbar</sub> | **18** | 34 | <sub>Bukhara&amp;&amp;Tashkent, Uzbekistan</sub> |
-| 977 | [Otabek Tohirov](https://github.com/OtabekTohirovich) <sub>&#64;OtabekTohirovich</sub> | **18** | 34 | <sub>Jizzakh Uzbekistan</sub> |
-| 978 | [Khamidkhanov Muhammadzohid](https://github.com/khamidkhanov-7) <sub>&#64;khamidkhanov-7</sub> | **18** | 33 | <sub>Uzbekistan , Namangan</sub> |
-| 979 | [ItzToms](https://github.com/TomsLiderUZ) <sub>&#64;TomsLiderUZ</sub> | **18** | 32 | <sub>Uzbekistan / Toshkent / Parkent</sub> |
-| 980 | [Anton Kashcheev](https://github.com/kachsheev) <sub>&#64;kachsheev</sub> | **18** | 31 | <sub>Tashkent, Uzbekistan</sub> |
-| 981 | [Shukhratullo](https://github.com/Nurmakhammatov) <sub>&#64;Nurmakhammatov</sub> | **18** | 29 | <sub>Tashkent, Uzbekistan</sub> |
-| 982 | [Asrorbek Öktamjonov](https://github.com/fidoiy) <sub>&#64;fidoiy</sub> | **18** | 27 | <sub>Tashkent Uzbekistan</sub> |
-| 983 | [Zaripov Shohruh](https://github.com/Shohruh88) <sub>&#64;Shohruh88</sub> | **18** | 27 | <sub>Uzbekistan, Tashkent</sub> |
-| 984 | [Majidov Diyorbek](https://github.com/diyorbekmajidov) <sub>&#64;diyorbekmajidov</sub> | **18** | 25 | <sub>Uzbekistan Samarkand</sub> |
-| 985 | [Muhammed](https://github.com/muhammad-space21) <sub>&#64;muhammad-space21</sub> | **18** | 25 | <sub>Uzbekistan, Tashkent</sub> |
-| 986 | [Alisherjon Nurmamatov](https://github.com/alinurmamatov) <sub>&#64;alinurmamatov</sub> | **18** | 24 | <sub>Tashkent, Uzbekistan</sub> |
-| 987 | [Gleb](https://github.com/Creep7er) <sub>&#64;Creep7er</sub> | **18** | 24 | <sub>Uzbekistan</sub> |
-| 988 | [Behruz Avezmatov](https://github.com/tgKishikaisei) <sub>&#64;tgKishikaisei</sub> | **18** | 24 | <sub>Tashkent, Uzbekistan</sub> |
-| 989 | [Nizomiddin Najmiddinov](https://github.com/nizom333) <sub>&#64;nizom333</sub> | **18** | 23 | <sub>Uzbekistan, Tashkent</sub> |
-| 990 | [Mansurbek Madirimov](https://github.com/Madirimov411) <sub>&#64;Madirimov411</sub> | **18** | 22 | <sub>Uzbekistan, Xiva</sub> |
-| 991 | [Shukurali](https://github.com/ShukurDev) <sub>&#64;ShukurDev</sub> | **18** | 22 | <sub>Oltinsoy region Surxondaryo of…</sub> |
-| 992 | [Omonjonov Firdavs](https://github.com/FirdavsOmonjonov) <sub>&#64;FirdavsOmonjonov</sub> | **18** | 19 | <sub>Fergana Uzbekistan</sub> |
-| 993 | [yago](https://github.com/msftyago) <sub>&#64;msftyago</sub> | **18** | 18 | <sub>Tashkent</sub> |
-| 994 | [Ravshan](https://github.com/Ravshanbe) <sub>&#64;Ravshanbe</sub> | **18** | 18 | <sub>Tashkent, Uzbekistan</sub> |
-| 995 | [AbrusDev](https://github.com/abrusdev) <sub>&#64;abrusdev</sub> | **18** | 16 | <sub>Tashkent, Uzbekistan</sub> |
-| 996 | [Komila](https://github.com/komilazarifboyeva) <sub>&#64;komilazarifboyeva</sub> | **18** | 16 | <sub>Khorezm,Uzbekistan</sub> |
-| 997 | [Umidjon Esirgapov](https://github.com/UmidjonEsirgapov) <sub>&#64;UmidjonEsirgapov</sub> | **18** | 16 | <sub>Uzbekistan/Jizzax</sub> |
-| 998 | [Bunyod Kh](https://github.com/bunyodkh) <sub>&#64;bunyodkh</sub> | **18** | 14 | <sub>Tashkent, Uzbekistan</sub> |
-| 999 | [SHOKIROV JAVOXIR OTABEK O‘G‘LI](https://github.com/devzfy) <sub>&#64;devzfy</sub> | **18** | 13 | <sub>Tashkent, (Uzbekistan)</sub> |
-| 1000 | [Shahruz](https://github.com/kalidzo) <sub>&#64;kalidzo</sub> | **18** | 12 | <sub>Tashkent, Uzbekistan</sub> |
+| 969 | [Ulug&#39;bek](https://github.com/ulugbekmahammadjonov) <sub>&#64;ulugbekmahammadjonov</sub> | **18** | 46 | <sub>Uzbekistan, Fergana</sub> |
+| 970 | [Dilshodbek](https://github.com/AbdullayevDilshodbek) <sub>&#64;AbdullayevDilshodbek</sub> | **18** | 43 | <sub>Uzbekistan</sub> |
+| 971 | [Dilshod Fayzullayev](https://github.com/cto-mindset) <sub>&#64;cto-mindset</sub> | **18** | 40 | <sub>Uzbekistan</sub> |
+| 972 | [Diyor Olimov](https://github.com/diorsolutions) <sub>&#64;diorsolutions</sub> | **18** | 39 | <sub>Uzbekistan</sub> |
+| 973 | [Inna Akhmedova](https://github.com/Inklementia) <sub>&#64;Inklementia</sub> | **18** | 39 | <sub>Tashkent, Uzbekistan</sub> |
+| 974 | [Sattorov Sharofiddin](https://github.com/SattorovSharofiddin) <sub>&#64;SattorovSharofiddin</sub> | **18** | 37 | <sub>Uzbekistan</sub> |
+| 975 | [Farrux Ismoilov](https://github.com/FarrukhibnAkbar) <sub>&#64;FarrukhibnAkbar</sub> | **18** | 34 | <sub>Bukhara&amp;&amp;Tashkent, Uzbekistan</sub> |
+| 976 | [Otabek Tohirov](https://github.com/OtabekTohirovich) <sub>&#64;OtabekTohirovich</sub> | **18** | 34 | <sub>Jizzakh Uzbekistan</sub> |
+| 977 | [Khamidkhanov Muhammadzohid](https://github.com/khamidkhanov-7) <sub>&#64;khamidkhanov-7</sub> | **18** | 33 | <sub>Uzbekistan , Namangan</sub> |
+| 978 | [ItzToms](https://github.com/TomsLiderUZ) <sub>&#64;TomsLiderUZ</sub> | **18** | 32 | <sub>Uzbekistan / Toshkent / Parkent</sub> |
+| 979 | [Anton Kashcheev](https://github.com/kachsheev) <sub>&#64;kachsheev</sub> | **18** | 31 | <sub>Tashkent, Uzbekistan</sub> |
+| 980 | [Shukhratullo](https://github.com/Nurmakhammatov) <sub>&#64;Nurmakhammatov</sub> | **18** | 29 | <sub>Tashkent, Uzbekistan</sub> |
+| 981 | [Asrorbek Öktamjonov](https://github.com/fidoiy) <sub>&#64;fidoiy</sub> | **18** | 27 | <sub>Tashkent Uzbekistan</sub> |
+| 982 | [Zaripov Shohruh](https://github.com/Shohruh88) <sub>&#64;Shohruh88</sub> | **18** | 27 | <sub>Uzbekistan, Tashkent</sub> |
+| 983 | [Majidov Diyorbek](https://github.com/diyorbekmajidov) <sub>&#64;diyorbekmajidov</sub> | **18** | 25 | <sub>Uzbekistan Samarkand</sub> |
+| 984 | [Muhammed](https://github.com/muhammad-space21) <sub>&#64;muhammad-space21</sub> | **18** | 25 | <sub>Uzbekistan, Tashkent</sub> |
+| 985 | [Alisherjon Nurmamatov](https://github.com/alinurmamatov) <sub>&#64;alinurmamatov</sub> | **18** | 24 | <sub>Tashkent, Uzbekistan</sub> |
+| 986 | [Gleb](https://github.com/Creep7er) <sub>&#64;Creep7er</sub> | **18** | 24 | <sub>Uzbekistan</sub> |
+| 987 | [Behruz Avezmatov](https://github.com/tgKishikaisei) <sub>&#64;tgKishikaisei</sub> | **18** | 24 | <sub>Tashkent, Uzbekistan</sub> |
+| 988 | [Nizomiddin Najmiddinov](https://github.com/nizom333) <sub>&#64;nizom333</sub> | **18** | 23 | <sub>Uzbekistan, Tashkent</sub> |
+| 989 | [Mansurbek Madirimov](https://github.com/Madirimov411) <sub>&#64;Madirimov411</sub> | **18** | 22 | <sub>Uzbekistan, Xiva</sub> |
+| 990 | [Shukurali](https://github.com/ShukurDev) <sub>&#64;ShukurDev</sub> | **18** | 22 | <sub>Oltinsoy region Surxondaryo of…</sub> |
+| 991 | [Omonjonov Firdavs](https://github.com/FirdavsOmonjonov) <sub>&#64;FirdavsOmonjonov</sub> | **18** | 19 | <sub>Fergana Uzbekistan</sub> |
+| 992 | [yago](https://github.com/msftyago) <sub>&#64;msftyago</sub> | **18** | 18 | <sub>Tashkent</sub> |
+| 993 | [Ravshan](https://github.com/Ravshanbe) <sub>&#64;Ravshanbe</sub> | **18** | 18 | <sub>Tashkent, Uzbekistan</sub> |
+| 994 | [AbrusDev](https://github.com/abrusdev) <sub>&#64;abrusdev</sub> | **18** | 16 | <sub>Tashkent, Uzbekistan</sub> |
+| 995 | [Komila](https://github.com/komilazarifboyeva) <sub>&#64;komilazarifboyeva</sub> | **18** | 16 | <sub>Khorezm,Uzbekistan</sub> |
+| 996 | [Umidjon Esirgapov](https://github.com/UmidjonEsirgapov) <sub>&#64;UmidjonEsirgapov</sub> | **18** | 16 | <sub>Uzbekistan/Jizzax</sub> |
+| 997 | [Bunyod Kh](https://github.com/bunyodkh) <sub>&#64;bunyodkh</sub> | **18** | 14 | <sub>Tashkent, Uzbekistan</sub> |
+| 998 | [SHOKIROV JAVOXIR OTABEK O‘G‘LI](https://github.com/devzfy) <sub>&#64;devzfy</sub> | **18** | 13 | <sub>Tashkent, (Uzbekistan)</sub> |
+| 999 | [Shahruz](https://github.com/kalidzo) <sub>&#64;kalidzo</sub> | **18** | 12 | <sub>Tashkent, Uzbekistan</sub> |
+| 1000 | [Jasurbek Yuldoshev](https://github.com/laziest-coder) <sub>&#64;laziest-coder</sub> | **18** | 11 | <sub>Uzbekistan, Tashkent</sub> |
 
 </details>
 
@@ -1667,8 +1667,8 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Tashkent | 324 | ████████ | #1 <a href="https://github.com/anvarnarz">&#64;anvarnarz</a> |
-| Uzbekistan Tashkent | 29 | ▊ | #87 <a href="https://github.com/Nasibali144">&#64;Nasibali144</a> |
-| Fergana | 16 | ▍ | #86 <a href="https://github.com/mirjr">&#64;mirjr</a> |
+| Uzbekistan Tashkent | 29 | ▊ | #86 <a href="https://github.com/Nasibali144">&#64;Nasibali144</a> |
+| Fergana | 16 | ▍ | #87 <a href="https://github.com/mirjr">&#64;mirjr</a> |
 | Tashkent Uzbekistan | 13 | ▍ | #211 <a href="https://github.com/xam1dullo">&#64;xam1dullo</a> |
 | Samarkand | 8 | ▎ | #10 <a href="https://github.com/KhasanMeliev">&#64;KhasanMeliev</a> |
 | Karshi | 6 | ▏ | #53 <a href="https://github.com/aslbekDev07">&#64;aslbekDev07</a> |

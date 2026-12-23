@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 724</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 726</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/einaregilsson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/einaregilsson/Redirector"><b>einaregilsson/Redirector</b></a><br><sub>Browser extension (Firefox, Chrome, Opera, Edge) to redirect urls based on regex patterns, like a client side mod&#95;rewri…</sub></td>
-<td align="right"><b>2,118</b></td>
+<td align="right"><b>2,119</b></td>
 <td align="right">200</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/jh3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jh3y/whirl"><b>jh3y/whirl</b></a><br><sub>CSS loading animations with minimal effort!</sub></td>
-<td align="right"><b>1,838</b></td>
+<td align="right"><b>1,839</b></td>
 <td align="right">248</td>
 <td>SCSS</td>
 </tr>

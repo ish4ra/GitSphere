@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 794</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 802</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -851,10 +851,10 @@
 | 217 | [Jakov Glavina](https://github.com/fobos531) <sub>&#64;fobos531</sub> | **45** | 91 | <sub>Prelog, Croatia</sub> |
 | 218 | [Mihael Francekovic](https://github.com/0ximDigital) <sub>&#64;0ximDigital</sub> | **45** | 26 | <sub>Croatia</sub> |
 | 219 | [Tomislav Plavcic](https://github.com/tplavcic) <sub>&#64;tplavcic</sub> | **45** | 23 | <sub>Croatia</sub> |
-| 220 | [Karlo Knezevic](https://github.com/KarloKnezevic) <sub>&#64;KarloKnezevic</sub> | **45** | 21 | <sub>Zagreb, Croatia</sub> |
-| 221 | [Dorijan Covran](https://github.com/chorijan) <sub>&#64;chorijan</sub> | **45** | 19 | <sub>Croatia</sub> |
-| 222 | [Benjamin Alijagić](https://github.com/benpixel) <sub>&#64;benpixel</sub> | **45** | 9 | <sub>Rijeka, Croatia</sub> |
-| 223 | [Ive Botunac](https://github.com/ivebotunac) <sub>&#64;ivebotunac</sub> | **45** | 7 | <sub>Croatia</sub> |
+| 220 | [Dorijan Covran](https://github.com/chorijan) <sub>&#64;chorijan</sub> | **45** | 19 | <sub>Croatia</sub> |
+| 221 | [Benjamin Alijagić](https://github.com/benpixel) <sub>&#64;benpixel</sub> | **45** | 9 | <sub>Rijeka, Croatia</sub> |
+| 222 | [Ive Botunac](https://github.com/ivebotunac) <sub>&#64;ivebotunac</sub> | **45** | 7 | <sub>Croatia</sub> |
+| 223 | [Karlo Knezevic](https://github.com/KarloKnezevic) <sub>&#64;KarloKnezevic</sub> | **44** | 21 | <sub>Zagreb, Croatia</sub> |
 | 224 | [Miro Svrtan](https://github.com/msvrtan) <sub>&#64;msvrtan</sub> | **44** | 12 | <sub>Zagreb, Croatia</sub> |
 | 225 | [Lovro](https://github.com/Lovrom8) <sub>&#64;Lovrom8</sub> | **44** | 10 | <sub>Croatia</sub> |
 | 226 | [Josip Krnjic](https://github.com/itsJoKr) <sub>&#64;itsJoKr</sub> | **43** | 56 | <sub>Croatia</sub> |

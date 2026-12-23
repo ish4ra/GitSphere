@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 742</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 746</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1080,7 +1080,7 @@
 | 438 | [Efrain Ortiz](https://github.com/Efraor) <sub>&#64;Efraor</sub> | **14** | 15 | <sub>Paraguay</sub> |
 | 439 | [KSEltar](https://github.com/kseltar) <sub>&#64;kseltar</sub> | **14** | 15 | <sub>Aauncion, Paraguay, South Ameri…</sub> |
 | 440 | [Carlos Segovia](https://github.com/carlossegovia) <sub>&#64;carlossegovia</sub> | **14** | 13 | <sub>Paraguay</sub> |
-| 441 | [Vitor Benosse](https://github.com/Vitor-Benosse) <sub>&#64;Vitor-Benosse</sub> | **14** | 13 | <sub>Ciudad Del Este - Paraguay</sub> |
+| 441 | [Vitor Benosse dos Prazeres](https://github.com/Vitor-Benosse) <sub>&#64;Vitor-Benosse</sub> | **14** | 13 | <sub>Ciudad Del Este - Paraguay</sub> |
 | 442 | [Carlos Augusto Osuna](https://github.com/carlososuna86) <sub>&#64;carlososuna86</sub> | **14** | 12 | <sub>Paraguay</sub> |
 | 443 | [soll](https://github.com/sunn02) <sub>&#64;sunn02</sub> | **14** | 12 | <sub>Luque, Paraguay</sub> |
 | 444 | [Cesar Espinola](https://github.com/Cesahz) <sub>&#64;Cesahz</sub> | **14** | 11 | <sub>Paraguay</sub> |

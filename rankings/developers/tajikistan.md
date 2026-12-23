@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 591</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 592</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/Amsurur"><img src="https://avatars.githubusercontent.com/u/138652787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amsurur"><b>Muhammadsurur Abdulloev</b></a><br><sub>&#64;Amsurur</sub></td>
 <td align="right"><b>133</b></td>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><sub>Dushanbe</sub></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 695</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 702</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1201,10 +1201,10 @@
 | 551 | [Eduard Dubenco](https://github.com/EduardDubenco) <sub>&#64;EduardDubenco</sub> | **6** | 14 | <sub>Moldova</sub> |
 | 552 | [Oleg Kean](https://github.com/okean) <sub>&#64;okean</sub> | **6** | 14 | <sub>Moldova, Chisinau</sub> |
 | 553 | [Vadim Gilka](https://github.com/vadimgilka) <sub>&#64;vadimgilka</sub> | **6** | 14 | <sub>Moldova</sub> |
-| 554 | [Vitaly Malashevsky](https://github.com/vitaly-malashevsky) <sub>&#64;vitaly-malashevsky</sub> | **6** | 13 | <sub>Moldova</sub> |
-| 555 | [Alex Yackers](https://github.com/yackers) <sub>&#64;yackers</sub> | **6** | 13 | <sub>Chisinau, Moldova</sub> |
-| 556 | [Andrei Gliga](https://github.com/AndrewPoarch) <sub>&#64;AndrewPoarch</sub> | **6** | 12 | <sub>Chisinau, Moldova</sub> |
-| 557 | [Gleb Botez](https://github.com/botezgleb) <sub>&#64;botezgleb</sub> | **6** | 12 | <sub>Moldova Republic, Chișinău</sub> |
+| 554 | [Gleb Botez](https://github.com/botezgleb) <sub>&#64;botezgleb</sub> | **6** | 13 | <sub>Moldova Republic, Chișinău</sub> |
+| 555 | [Vitaly Malashevsky](https://github.com/vitaly-malashevsky) <sub>&#64;vitaly-malashevsky</sub> | **6** | 13 | <sub>Moldova</sub> |
+| 556 | [Alex Yackers](https://github.com/yackers) <sub>&#64;yackers</sub> | **6** | 13 | <sub>Chisinau, Moldova</sub> |
+| 557 | [Andrei Gliga](https://github.com/AndrewPoarch) <sub>&#64;AndrewPoarch</sub> | **6** | 12 | <sub>Chisinau, Moldova</sub> |
 | 558 | [Zhdanov Viktor](https://github.com/NoManEXE) <sub>&#64;NoManEXE</sub> | **6** | 12 | <sub>Moldova, Chisinau</sub> |
 | 559 | [Carnavschi Serghei](https://github.com/rlwq) <sub>&#64;rlwq</sub> | **6** | 12 | <sub>Chișinău, Moldova</sub> |
 | 560 | [Lasco Daniil](https://github.com/lascodaniil) <sub>&#64;lascodaniil</sub> | **6** | 11 | <sub>Chișinău, Moldova</sub> |

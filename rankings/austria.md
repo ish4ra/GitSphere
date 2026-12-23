@@ -683,15 +683,15 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/fr3ts0n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fr3ts0n/AndrOBD"><b>fr3ts0n/AndrOBD</b></a><br><sub>Android OBD diagnostics with any ELM327 adapter</sub></td>
-<td align="right"><b>2,233</b></td>
-<td align="right">436</td>
+<td align="right"><b>2,238</b></td>
+<td align="right">437</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">96</td>
 <td><img src="https://github.com/NX-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NX-AI/xlstm"><b>NX-AI/xlstm</b></a><br><sub>Official repository of the xLSTM.</sub></td>
 <td align="right"><b>2,223</b></td>
-<td align="right">188</td>
+<td align="right">189</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -717,7 +717,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/glennreyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glennreyes/react-countup"><b>glennreyes/react-countup</b></a><br><sub>💫 A configurable React component wrapper around CountUp.js</sub></td>
+<td><img src="https://github.com/glennreyes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glennreyes/react-countup"><b>glennreyes/react-countup</b></a> <sub>archived</sub><br><sub>Deprecated. Use NumberFlow instead: https://number-flow.barvian.me</sub></td>
 <td align="right"><b>2,066</b></td>
 <td align="right">137</td>
 <td>JavaScript</td>

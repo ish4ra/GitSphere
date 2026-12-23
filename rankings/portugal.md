@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 880</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 890</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -403,14 +403,14 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/franciscoBSalgueiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franciscoBSalgueiro/en-croissant"><b>franciscoBSalgueiro/en-croissant</b></a><br><sub>The Ultimate Chess Toolkit</sub></td>
-<td align="right"><b>2,164</b></td>
-<td align="right">418</td>
+<td align="right"><b>2,167</b></td>
+<td align="right">420</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/rochacbruno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rochacbruno/py2rs"><b>rochacbruno/py2rs</b></a><br><sub>A quick reference guide for the Pythonista in the process of becoming a Rustacean</sub></td>
-<td align="right"><b>2,094</b></td>
+<td align="right"><b>2,093</b></td>
 <td align="right">75</td>
 <td>CSS</td>
 </tr>
@@ -446,20 +446,20 @@
 <td align="right">61</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/start-here"><b>dwyl/start-here</b></a><br><sub>:bulb: A Quick-start Guide for People who want to dwyl :heart: :white&#95;check&#95;mark:</sub></td>
 <td align="right"><b>1,852</b></td>
-<td align="right">110</td>
+<td align="right">111</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/rafaelvcaetano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rafaelvcaetano/melonDS-android"><b>rafaelvcaetano/melonDS-android</b></a><br><sub>Android port of melonDS</sub></td>
-<td align="right"><b>1,838</b></td>
-<td align="right">232</td>
+<td align="right"><b>1,843</b></td>
+<td align="right">233</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/almeidapaulopt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almeidapaulopt/tsdproxy"><b>almeidapaulopt/tsdproxy</b></a><br><sub>Automatic Tailscale reverse proxy for Docker containers. Zero sidecars. Label-based config. Automatic HTTPS.</sub></td>
-<td align="right"><b>1,829</b></td>
+<td align="right"><b>1,830</b></td>
 <td align="right">96</td>
 <td>Go</td>
 </tr>
@@ -494,30 +494,30 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/marmottajr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marmottajr/habblaud"><b>marmottajr/habblaud</b></a></td>
-<td align="right"><b>1,779</b></td>
-<td align="right">457</td>
+<td align="right"><b>1,788</b></td>
+<td align="right">459</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/feremabraz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/feremabraz/bloomberg-terminal"><b>feremabraz/bloomberg-terminal</b></a><br><sub>Bloomberg-like terminal with AI. It uses Redis with AlphaVantage data and local simulations to avoid hitting the API to…</sub></td>
-<td align="right"><b>1,762</b></td>
-<td align="right">297</td>
+<td align="right"><b>1,764</b></td>
+<td align="right">298</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/TubeLabHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TubeLabHQ/youtube-research-skills"><b>TubeLabHQ/youtube-research-skills</b></a><br><sub>AI agent skills for YouTube research. Outlier videos, niche finding &amp; validation, competitor research, comment mining,…</sub></td>
+<td align="right"><b>1,726</b></td>
+<td align="right">211</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/tomaspinho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomaspinho/rtl8821ce"><b>tomaspinho/rtl8821ce</b></a> <sub>archived</sub></td>
 <td align="right"><b>1,707</b></td>
 <td align="right">441</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">71</td>
-<td><img src="https://github.com/TubeLabHQ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TubeLabHQ/youtube-research-skills"><b>TubeLabHQ/youtube-research-skills</b></a><br><sub>AI agent skills for YouTube research. Outlier videos, niche finding &amp; validation, competitor research, comment mining,…</sub></td>
-<td align="right"><b>1,705</b></td>
-<td align="right">207</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -543,14 +543,14 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/sn4k3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sn4k3/UVtools"><b>sn4k3/UVtools</b></a><br><sub>MSLA/DLP, file analysis, calibration, repair, conversion and manipulation</sub></td>
-<td align="right"><b>1,678</b></td>
+<td align="right"><b>1,679</b></td>
 <td align="right">146</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/three-globe"><b>vasturiano/three-globe</b></a><br><sub>WebGL Globe Data Visualization as a ThreeJS reusable 3D object</sub></td>
-<td align="right"><b>1,672</b></td>
+<td align="right"><b>1,674</b></td>
 <td align="right">188</td>
 <td>JavaScript</td>
 </tr>
@@ -578,8 +578,8 @@
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/Sharkord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sharkord/sharkord"><b>Sharkord/sharkord</b></a><br><sub>Lightweight, self-hosted, open-source chat server with voice, video, text, and screen sharing. Built for small groups w…</sub></td>
-<td align="right"><b>1,643</b></td>
-<td align="right">170</td>
+<td align="right"><b>1,646</b></td>
+<td align="right">169</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -612,24 +612,24 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/voxivoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voxivoid/recipe-lab-sony-pmca"><b>voxivoid/recipe-lab-sony-pmca</b></a></td>
+<td align="right"><b>1,555</b></td>
+<td align="right">103</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/anfreire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anfreire/updateMe-Mobile"><b>anfreire/updateMe-Mobile</b></a> <sub>archived</sub></td>
 <td align="right"><b>1,549</b></td>
 <td align="right">71</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/codrops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codrops/Animocons"><b>codrops/Animocons</b></a><br><sub>Animated icons powered by the motion graphics library mo.js by Oleg Solomka. Inspiration comes from the Dribbble shot &#91;…</sub></td>
 <td align="right"><b>1,548</b></td>
 <td align="right">170</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/voxivoid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/voxivoid/recipe-lab-sony-pmca"><b>voxivoid/recipe-lab-sony-pmca</b></a></td>
-<td align="right"><b>1,548</b></td>
-<td align="right">102</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -742,7 +742,7 @@
 | Emacs Lisp | 5 | █▉ | 12k | #33 <a href="https://github.com/joaotavora/yasnippet">joaotavora/yasnippet</a> |
 | Go | 4 | █▌ | 13k | #8 <a href="https://github.com/filhodanuvem/gitql">filhodanuvem/gitql</a> |
 | Swift | 3 | █▏ | 9.5k | #10 <a href="https://github.com/pedrommcarrasco/Brooklyn">pedrommcarrasco/Brooklyn</a> |
-| Java | 3 | █▏ | 6.6k | #24 <a href="https://github.com/andremion/Music-Player">andremion/Music-Player</a> |
+| Java | 3 | █▏ | 6.7k | #24 <a href="https://github.com/andremion/Music-Player">andremion/Music-Player</a> |
 | C# | 3 | █▏ | 4.9k | #75 <a href="https://github.com/sn4k3/UVtools">sn4k3/UVtools</a> |
 | Shell | 2 | ▊ | 6.8k | #13 <a href="https://github.com/rawfilejson/awesome-osint-arsenal">rawfilejson/awesome-osint-arsenal</a> |
 | Kotlin | 2 | ▊ | 5.2k | #26 <a href="https://github.com/raamcosta/compose-destinations">raamcosta/compose-destinations</a> |

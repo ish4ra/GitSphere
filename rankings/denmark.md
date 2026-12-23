@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 969</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -550,14 +550,14 @@
 <tr>
 <td align="right">76</td>
 <td><img src="https://github.com/andsens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andsens/homeshick"><b>andsens/homeshick</b></a><br><sub>git dotfiles synchronizer written in bash</sub></td>
-<td align="right"><b>2,202</b></td>
+<td align="right"><b>2,201</b></td>
 <td align="right">146</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/andersbll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersbll/neural_artistic_style"><b>andersbll/neural&#95;artistic&#95;style</b></a><br><sub>Neural Artistic Style in Python</sub></td>
-<td align="right"><b>2,167</b></td>
+<td align="right"><b>2,166</b></td>
 <td align="right">469</td>
 <td>Python</td>
 </tr>
@@ -585,7 +585,7 @@
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/rosenbjerg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rosenbjerg/FFMpegCore"><b>rosenbjerg/FFMpegCore</b></a><br><sub>A .NET FFMpeg/FFProbe wrapper for easily integrating media analysis and conversion into your C# applications</sub></td>
-<td align="right"><b>2,111</b></td>
+<td align="right"><b>2,113</b></td>
 <td align="right">347</td>
 <td>C#</td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop"><b>Unity-Technologies/com.unity.multiplayer.samples.coop</b></a><br><sub>A small-scale cooperative game sample built on the new, Unity networking framework to teach developers about creating a…</sub></td>
-<td align="right"><b>2,017</b></td>
+<td align="right"><b>2,018</b></td>
 <td align="right">608</td>
 <td>C#</td>
 </tr>
@@ -648,8 +648,8 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/DanielLavrushin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DanielLavrushin/b4"><b>DanielLavrushin/b4</b></a><br><sub>Network packet processor with a friendly UI for circumventing Deep Packet Inspection (DPI) systems.</sub></td>
-<td align="right"><b>1,958</b></td>
-<td align="right">88</td>
+<td align="right"><b>1,966</b></td>
+<td align="right">89</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -676,14 +676,14 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/Inochi2D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Inochi2D/inochi2d"><b>Inochi2D/inochi2d</b></a><br><sub>Inochi2D SDK - Bring your characters to life</sub></td>
-<td align="right"><b>1,919</b></td>
+<td align="right"><b>1,926</b></td>
 <td align="right">84</td>
 <td>D</td>
 </tr>
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/mikependon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikependon/RepoDB"><b>mikependon/RepoDB</b></a><br><sub>A production-ready data access platform for .NET applications.</sub></td>
-<td align="right"><b>1,913</b></td>
+<td align="right"><b>1,914</b></td>
 <td align="right">139</td>
 <td>C#</td>
 </tr>
@@ -704,14 +704,14 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/playdeadgames.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/playdeadgames/temporal"><b>playdeadgames/temporal</b></a><br><sub>Temporal Reprojection Anti-Aliasing for Unity 5.0+</sub></td>
-<td align="right"><b>1,876</b></td>
+<td align="right"><b>1,877</b></td>
 <td align="right">190</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/pixop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pixop/video-compare"><b>pixop/video-compare</b></a><br><sub>Split-screen video comparison tool using FFmpeg and SDL2</sub></td>
-<td align="right"><b>1,854</b></td>
+<td align="right"><b>1,857</b></td>
 <td align="right">81</td>
 <td>C++</td>
 </tr>

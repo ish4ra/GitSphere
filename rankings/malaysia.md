@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 860</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malaysia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 867</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,15 +102,15 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/slapperwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slapperwan/gh4a"><b>slapperwan/gh4a</b></a><br><sub>Github client for Android</sub></td>
-<td align="right"><b>2,018</b></td>
-<td align="right">252</td>
+<td align="right"><b>2,020</b></td>
+<td align="right">254</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/shadany7824.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadany7824/playgta5"><b>shadany7824/playgta5</b></a><br><sub>A source code for playgta5.com.</sub></td>
 <td align="right"><b>1,860</b></td>
-<td align="right">866</td>
+<td align="right">867</td>
 <td>JavaScript</td>
 </tr>
 <tr>

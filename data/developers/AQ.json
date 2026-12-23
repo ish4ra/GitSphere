@@ -8,13 +8,13 @@
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1133,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":14,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM2MTM0NDk=","login":"Washi1337","name":"Washi","url":"https://github.com/Washi1337","avatarUrl":"https://avatars.githubusercontent.com/u/3613449?s=80&v=4","followers":622,"publicRepos":29,"location":"McMurdo Station, Antarctica","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
-  {"rank":2,"id":"MDQ6VXNlcjc5NzE5Mw==","login":"nvk","name":null,"url":"https://github.com/nvk","avatarUrl":"https://avatars.githubusercontent.com/u/797193?s=80&v=4","followers":533,"publicRepos":137,"location":"🇦🇶","attribution":{"confidence":"high","evidence":"flag-emoji"},"verifiedOn":"2026-12-22"},
+  {"rank":2,"id":"MDQ6VXNlcjc5NzE5Mw==","login":"nvk","name":null,"url":"https://github.com/nvk","avatarUrl":"https://avatars.githubusercontent.com/u/797193?s=80&v=4","followers":533,"publicRepos":137,"location":"🇦🇶","attribution":{"confidence":"high","evidence":"flag-emoji"},"verifiedOn":"2026-12-23"},
   {"rank":3,"id":"MDQ6VXNlcjM1NDAyMjQ4","login":"r-lyeh","name":null,"url":"https://github.com/r-lyeh","avatarUrl":"https://avatars.githubusercontent.com/u/35402248?s=80&v=4","followers":461,"publicRepos":31,"location":"Vostok, Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":4,"id":"MDQ6VXNlcjEzNDI0Nzgx","login":"josephpoon","name":"Joseph Poon","url":"https://github.com/josephpoon","avatarUrl":"https://avatars.githubusercontent.com/u/13424781?s=80&v=4","followers":342,"publicRepos":1,"location":"Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":5,"id":"U_kgDOBxHxRA","login":"walterwhite-69","name":"Walter","url":"https://github.com/walterwhite-69","avatarUrl":"https://avatars.githubusercontent.com/u/118616388?s=80&v=4","followers":257,"publicRepos":39,"location":"Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":6,"id":"MDQ6VXNlcjEwOTUwNw==","login":"kura","name":"Kura","url":"https://github.com/kura","avatarUrl":"https://avatars.githubusercontent.com/u/109507?s=80&v=4","followers":200,"publicRepos":91,"location":"Halley Research Station, Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":7,"id":"MDQ6VXNlcjE1Mzg4OTI4","login":"DenzelPenzel","name":null,"url":"https://github.com/DenzelPenzel","avatarUrl":"https://avatars.githubusercontent.com/u/15388928?s=80&v=4","followers":174,"publicRepos":64,"location":"Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
-  {"rank":8,"id":"MDQ6VXNlcjQxODE3NTI=","login":"ifarbod","name":"iFarbod","url":"https://github.com/ifarbod","avatarUrl":"https://avatars.githubusercontent.com/u/4181752?s=80&v=4","followers":133,"publicRepos":38,"location":"Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":8,"id":"MDQ6VXNlcjQxODE3NTI=","login":"ifarbod","name":"iFarbod","url":"https://github.com/ifarbod","avatarUrl":"https://avatars.githubusercontent.com/u/4181752?s=80&v=4","followers":133,"publicRepos":38,"location":"Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":9,"id":"MDQ6VXNlcjg5Nzk2Mzkz","login":"bestruirui","name":"BESTRUI","url":"https://github.com/bestruirui","avatarUrl":"https://avatars.githubusercontent.com/u/89796393?s=80&v=4","followers":128,"publicRepos":25,"location":"Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":10,"id":"MDQ6VXNlcjY4MTc5NzM1","login":"KrLite","name":"KrLite","url":"https://github.com/KrLite","avatarUrl":"https://avatars.githubusercontent.com/u/68179735?s=80&v=4","followers":122,"publicRepos":26,"location":"Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":11,"id":"MDQ6VXNlcjU4NzA5MQ==","login":"examachine","name":"Eray Özkural","url":"https://github.com/examachine","avatarUrl":"https://avatars.githubusercontent.com/u/587091?s=80&v=4","followers":120,"publicRepos":28,"location":"Dead City, Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOCk0knw","login":"kevinnhub","name":"k_vin","url":"https://github.com/kevinnhub","avatarUrl":"https://avatars.githubusercontent.com/u/172827807?s=80&v=4","followers":0,"publicRepos":0,"location":"Antártida","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"U_kgDOEpdiJg","login":"KOFINIX","name":"KOFINIX","url":"https://github.com/KOFINIX","avatarUrl":"https://avatars.githubusercontent.com/u/311910950?s=80&v=4","followers":0,"publicRepos":0,"location":"Central Antarctica","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "57cca24dc26ed81d",
-"updatedAt": "2026-12-23T02:27:09.026Z",
+"contentHash": "75e0d2d1740f6da5",
+"updatedAt": "2026-12-23T03:06:32.125Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T02:27:09.026Z"
+"generatedAt": "2026-12-23T03:06:32.125Z"
 }

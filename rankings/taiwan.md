@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/taiwan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 872</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/taiwan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 882</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -536,15 +536,15 @@
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/shanliuling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shanliuling/dsh-image-gen"><b>shanliuling/dsh-image-gen</b></a><br><sub>可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generate, edit &amp; compare image…</sub></td>
-<td align="right"><b>2,186</b></td>
-<td align="right">205</td>
+<td align="right"><b>2,193</b></td>
+<td align="right">206</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/ButTaiwan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ButTaiwan/iansui"><b>ButTaiwan/iansui</b></a><br><sub>芫荽，基於 Klee One 改造的學習用台灣繁體字型</sub></td>
-<td align="right"><b>2,184</b></td>
-<td align="right">74</td>
+<td align="right"><b>2,188</b></td>
+<td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/AWeirdDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AWeirdDev/flights"><b>AWeirdDev/flights</b></a><br><sub>Fast, robust Google Flights scraper (API) for Python. (Probably)</sub></td>
-<td align="right"><b>2,150</b></td>
+<td align="right"><b>2,149</b></td>
 <td align="right">264</td>
 <td>Python</td>
 </tr>
@@ -572,27 +572,27 @@
 <td align="right">79</td>
 <td><img src="https://github.com/jhen0409.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jhen0409/react-chrome-extension-boilerplate"><b>jhen0409/react-chrome-extension-boilerplate</b></a><br><sub>Boilerplate for Chrome Extension React.js project</sub></td>
 <td align="right"><b>2,136</b></td>
-<td align="right">376</td>
+<td align="right">375</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/edenfunf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edenfunf/reelmimic"><b>edenfunf/reelmimic</b></a><br><sub>Open-source AI video style cloning for 2D animation. Give it a reference video or YouTube link; Claude Code or Codex ag…</sub></td>
-<td align="right"><b>2,116</b></td>
-<td align="right">143</td>
+<td align="right"><b>2,123</b></td>
+<td align="right">145</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">81</td>
 <td><img src="https://github.com/riddleling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/riddleling/iOS-OCR-Server"><b>riddleling/iOS-OCR-Server</b></a><br><sub>An iOS OCR Server Using Apple’s Vision Framework</sub></td>
-<td align="right"><b>2,109</b></td>
+<td align="right"><b>2,110</b></td>
 <td align="right">191</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/plateaukao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/plateaukao/einkbro"><b>plateaukao/einkbro</b></a><br><sub>A small, fast web browser based on Android WebView. It&#39;s tailored for E-Ink devices but also works great on normal andr…</sub></td>
-<td align="right"><b>2,104</b></td>
+<td align="right"><b>2,106</b></td>
 <td align="right">139</td>
 <td>Kotlin</td>
 </tr>
@@ -627,15 +627,15 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/Music-and-Culture-Technology-Lab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Music-and-Culture-Technology-Lab/omnizart"><b>Music-and-Culture-Technology-Lab/omnizart</b></a><br><sub>Omniscient Mozart, being able to transcribe everything in the music, including vocal, drum, chord, beat, instruments, a…</sub></td>
-<td align="right"><b>2,010</b></td>
+<td align="right"><b>2,009</b></td>
 <td align="right">137</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/ranile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ranile/gloo"><b>ranile/gloo</b></a><br><sub>A modular toolkit for building fast, reliable Web applications and libraries with Rust and WASM</sub></td>
-<td align="right"><b>2,005</b></td>
-<td align="right">167</td>
+<td align="right"><b>2,007</b></td>
+<td align="right">168</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -649,27 +649,27 @@
 <td align="right">90</td>
 <td><img src="https://github.com/master-co.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/master-co/css"><b>master-co/css</b></a><br><sub>A markup-driven CSS orchestration language for developers and AI agents.</sub></td>
 <td align="right"><b>1,959</b></td>
-<td align="right">45</td>
+<td align="right">46</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/bhnddowinf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhnddowinf/vuejs-learn"><b>bhnddowinf/vuejs-learn</b></a><br><sub>(vue.js official website tutorials ，contains video , codes, baudi yun, youtube) 网路上有很多 VUE 综合应用的视频，但大部份的视频 ，都当你已经了解官网 所…</sub></td>
 <td align="right"><b>1,954</b></td>
-<td align="right">461</td>
+<td align="right">460</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">92</td>
 <td><img src="https://github.com/hsuanyi-chou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hsuanyi-chou/shadcn-ui-expansions"><b>hsuanyi-chou/shadcn-ui-expansions</b></a><br><sub>More components built on top of shadcn-ui.</sub></td>
-<td align="right"><b>1,945</b></td>
+<td align="right"><b>1,944</b></td>
 <td align="right">85</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/miaomiaosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miaomiaosoft/PandaOCR.Pro"><b>miaomiaosoft/PandaOCR.Pro</b></a><br><sub>多功能多引擎OCR文字识别、翻译、朗读、语音合成、日漫游戏机翻汉化、验证码识别、图床上传、以图搜图、扫码工具</sub></td>
-<td align="right"><b>1,938</b></td>
+<td align="right"><b>1,937</b></td>
 <td align="right">131</td>
 <td>—</td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/twtrubiks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twtrubiks/docker-tutorial"><b>twtrubiks/docker-tutorial</b></a><br><sub>Docker 基本教學 - 從無到有 Docker-Beginners-Guide 教你用 Docker 建立 Django + PostgreSQL 📝</sub></td>
-<td align="right"><b>1,894</b></td>
+<td align="right"><b>1,895</b></td>
 <td align="right">300</td>
 <td>Python</td>
 </tr>
@@ -704,8 +704,8 @@
 <tr>
 <td align="right">98</td>
 <td><img src="https://github.com/realdennis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realdennis/md2pdf"><b>realdennis/md2pdf</b></a><br><sub>Privacy-first, offline Markdown to PDF converter running entirely in the browser.</sub></td>
-<td align="right"><b>1,854</b></td>
-<td align="right">195</td>
+<td align="right"><b>1,855</b></td>
+<td align="right">196</td>
 <td>JavaScript</td>
 </tr>
 <tr>

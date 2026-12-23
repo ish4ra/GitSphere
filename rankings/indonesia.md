@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 941</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/indonesia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/indonesia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 951</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,8 +242,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/Ranginang67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ranginang67/DarkFly-Tool"><b>Ranginang67/DarkFly-Tool</b></a><br><sub>DarkFly tool V.4.0</sub></td>
-<td align="right"><b>2,038</b></td>
-<td align="right">416</td>
+<td align="right"><b>2,039</b></td>
+<td align="right">417</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/hilmanski.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hilmanski/freeStuffDev"><b>hilmanski/freeStuffDev</b></a><br><sub>Complete list of free stuff for developer</sub></td>
 <td align="right"><b>1,985</b></td>
-<td align="right">1,425</td>
+<td align="right">1,428</td>
 <td>Astro</td>
 </tr>
 <tr>
@@ -277,15 +277,15 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/tickernelz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tickernelz/opencode-mem"><b>tickernelz/opencode-mem</b></a><br><sub>OpenCode plugin that gives coding agents persistent memory using local vector database</sub></td>
-<td align="right"><b>1,961</b></td>
-<td align="right">216</td>
+<td align="right"><b>1,967</b></td>
+<td align="right">218</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/zakirkun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zakirkun/guardian-cli"><b>zakirkun/guardian-cli</b></a><br><sub>Guardian is a production-ready AI-powered penetration testing automation CLI tool that leverages Google Gemini and Lang…</sub></td>
-<td align="right"><b>1,956</b></td>
-<td align="right">380</td>
+<td align="right"><b>1,955</b></td>
+<td align="right">379</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/Linaqruf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Linaqruf/kohya-trainer"><b>Linaqruf/kohya-trainer</b></a><br><sub>Train LoRAs on Google Colab in one click: Illustrious/NoobAI, Anima and MOSS-Image, over kohya-ss/sd-scripts.</sub></td>
-<td align="right"><b>1,907</b></td>
+<td align="right"><b>1,908</b></td>
 <td align="right">329</td>
 <td>Python</td>
 </tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/sumodirjo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sumodirjo/engineering-blogs"><b>sumodirjo/engineering-blogs</b></a><br><sub>A curated list of engineering blogs of startup and enterprise companies</sub></td>
 <td align="right"><b>1,674</b></td>
-<td align="right">240</td>
+<td align="right">242</td>
 <td>—</td>
 </tr>
 <tr>

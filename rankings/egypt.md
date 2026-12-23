@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 925</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 932</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/abanoub-asaad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abanoub-asaad/Java-Backend"><b>abanoub-asaad/Java-Backend</b></a><br><sub>These are resources, roadmaps, links to learn Java Backend :)</sub></td>
-<td align="right"><b>2,238</b></td>
+<td align="right"><b>2,243</b></td>
 <td align="right">320</td>
 <td>—</td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/Abdelrhman-AK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdelrhman-AK/WinPaletter"><b>Abdelrhman-AK/WinPaletter</b></a><br><sub>Advanced Windows Appearance Editor</sub></td>
-<td align="right"><b>1,935</b></td>
+<td align="right"><b>1,937</b></td>
 <td align="right">71</td>
 <td>C#</td>
 </tr>
@@ -228,8 +228,8 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/mit-cml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mit-cml/appinventor-sources"><b>mit-cml/appinventor-sources</b></a><br><sub>MIT App Inventor Public Open Source</sub></td>
-<td align="right"><b>1,768</b></td>
-<td align="right">2,381</td>
+<td align="right"><b>1,770</b></td>
+<td align="right">2,382</td>
 <td>Java</td>
 </tr>
 <tr>

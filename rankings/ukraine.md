@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 789</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 797</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -648,14 +648,14 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/dedoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dedoc/scramble"><b>dedoc/scramble</b></a><br><sub>Modern Laravel OpenAPI (Swagger) documentation generator. No PHPDoc annotations required.</sub></td>
-<td align="right"><b>2,242</b></td>
-<td align="right">227</td>
+<td align="right"><b>2,244</b></td>
+<td align="right">228</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/vshymanskyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vshymanskyy/TinyGSM"><b>vshymanskyy/TinyGSM</b></a><br><sub>A small Arduino library for GSM modules, that just works</sub></td>
-<td align="right"><b>2,237</b></td>
+<td align="right"><b>2,238</b></td>
 <td align="right">793</td>
 <td>C++</td>
 </tr>
@@ -676,7 +676,7 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/MasterDevX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MasterDevX/Termux-ADB"><b>MasterDevX/Termux-ADB</b></a><br><sub>Install ADB &amp; FastBoot Tools in Termux!</sub></td>
-<td align="right"><b>2,205</b></td>
+<td align="right"><b>2,206</b></td>
 <td align="right">336</td>
 <td>Shell</td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><img src="https://github.com/Mak5er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mak5er/AirCard-iOS"><b>Mak5er/AirCard-iOS</b></a><br><sub>Apple Wallet card skins and lock screen passcode themes on iOS 27.</sub></td>
-<td align="right"><b>2,196</b></td>
+<td align="right"><b>2,200</b></td>
 <td align="right">287</td>
 <td>Swift</td>
 </tr>
@@ -711,8 +711,8 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/VolodymyrBaydalka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VolodymyrBaydalka/docxjs"><b>VolodymyrBaydalka/docxjs</b></a><br><sub>Docx rendering library</sub></td>
-<td align="right"><b>2,173</b></td>
-<td align="right">307</td>
+<td align="right"><b>2,174</b></td>
+<td align="right">308</td>
 <td>TypeScript</td>
 </tr>
 <tr>

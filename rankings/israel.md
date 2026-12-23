@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 903</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/israel.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 911</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/szabgab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/szabgab/awesome-for-non-programmers"><b>szabgab/awesome-for-non-programmers</b></a></td>
-<td align="right"><b>2,059</b></td>
+<td align="right"><b>2,061</b></td>
 <td align="right">193</td>
 <td>—</td>
 </tr>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><img src="https://github.com/amantinband.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amantinband/clean-architecture"><b>amantinband/clean-architecture</b></a><br><sub>The ultimate clean architecture template for .NET applications 💪</sub></td>
 <td align="right"><b>1,932</b></td>
-<td align="right">330</td>
+<td align="right">329</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/configu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/configu/configu"><b>configu/configu</b></a><br><sub>Open-source ConfigOps infrastructure ⚙️</sub></td>
-<td align="right"><b>1,695</b></td>
+<td align="right"><b>1,694</b></td>
 <td align="right">133</td>
 <td>TypeScript</td>
 </tr>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><img src="https://github.com/cyberark.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cyberark/FuzzyAI"><b>cyberark/FuzzyAI</b></a><br><sub>A powerful tool for automated LLM fuzzing. It is designed to help developers and security researchers identify and miti…</sub></td>
 <td align="right"><b>1,653</b></td>
-<td align="right">227</td>
+<td align="right">228</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -648,14 +648,14 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/tontinton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tontinton/maki"><b>tontinton/maki</b></a><br><sub>An efficient AI coding agent extendable by neovim-like Lua plugins</sub></td>
-<td align="right"><b>1,600</b></td>
-<td align="right">257</td>
+<td align="right"><b>1,608</b></td>
+<td align="right">261</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/iddan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iddan/react-spreadsheet"><b>iddan/react-spreadsheet</b></a><br><sub>Simple, customizable yet performant spreadsheet for React</sub></td>
-<td align="right"><b>1,599</b></td>
+<td align="right"><b>1,598</b></td>
 <td align="right">182</td>
 <td>TypeScript</td>
 </tr>
@@ -735,7 +735,7 @@
 | TypeScript | 18 | ████████ | 159k | #3 <a href="https://github.com/gitroomhq/postiz-app">gitroomhq/postiz-app</a> |
 | Python | 18 | ████████ | 122k | #11 <a href="https://github.com/cool-RR/PySnooper">cool-RR/PySnooper</a> |
 | JavaScript | 15 | ██████▋ | 74k | #8 <a href="https://github.com/goldbergyoni/javascript-testing-best-practices">goldbergyoni/javascript-testing-best-pr…</a> |
-| No language detected | 12 | █████▍ | 183k | #2 <a href="https://github.com/DovAmir/awesome-design-patterns">DovAmir/awesome-design-patterns</a> |
+| No language detected | 12 | █████▍ | 184k | #2 <a href="https://github.com/DovAmir/awesome-design-patterns">DovAmir/awesome-design-patterns</a> |
 | Go | 9 | ████ | 25k | #33 <a href="https://github.com/omriharel/deej">omriharel/deej</a> |
 | Rust | 6 | ██▋ | 24k | #25 <a href="https://github.com/FalkorDB/FalkorDB">FalkorDB/FalkorDB</a> |
 | C++ | 3 | █▍ | 64k | #6 <a href="https://github.com/dragonflydb/dragonfly">dragonflydb/dragonfly</a> |

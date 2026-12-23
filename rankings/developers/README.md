@@ -33,7 +33,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 | 6 | 🇨🇦 <a href="./canada.md">Canada</a> | **457k** | █▉ | <sub>&#64;wesbos · 37k</sub> |
 | 7 | 🇩🇪 <a href="./germany.md">Germany</a> | **435k** | █▉ | <sub>&#64;schacon · 15k</sub> |
 | 8 | 🇯🇵 <a href="./japan.md">Japan</a> | **412k** | █▊ | <sub>&#64;antfu · 41k</sub> |
-| 9 | 🇸🇬 <a href="./singapore.md">Singapore</a> | **344k** | █▌ | <sub>&#64;yyx990803 · 111k</sub> |
+| 9 | 🇸🇬 <a href="./singapore.md">Singapore</a> | **345k** | █▌ | <sub>&#64;yyx990803 · 111k</sub> |
 | 10 | 🇫🇷 <a href="./france.md">France</a> | **337k** | █▍ | <sub>&#64;elder-plinius · 26k</sub> |
 | 11 | 🇹🇷 <a href="./turkiye.md">Türkiye</a> | **278k** | █▏ | <sub>&#64;metatimeofficial · 18k</sub> |
 | 12 | 🇦🇺 <a href="./australia.md">Australia</a> | **255k** | █▏ | <sub>&#64;nicknochnack · 13k</sub> |
@@ -120,7 +120,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 1 | 🇨🇳 [China](./china.md) | 🟢 1,000 | 1.2M | <sub>&#64;ruanyf · 88k</sub> |
 | 2 | 🇮🇳 [India](./india.md) | 🟢 1,000 | 602k | <sub>&#64;hiteshchoudhary · 62k</sub> |
 | 3 | 🇯🇵 [Japan](./japan.md) | 🟢 1,000 | 412k | <sub>&#64;antfu · 41k</sub> |
-| 4 | 🇸🇬 [Singapore](./singapore.md) | 🟡 1,000 | 344k | <sub>&#64;yyx990803 · 111k</sub> |
+| 4 | 🇸🇬 [Singapore](./singapore.md) | 🟡 1,000 | 345k | <sub>&#64;yyx990803 · 111k</sub> |
 | 5 | 🇹🇷 [Türkiye](./turkiye.md) | 🟢 1,000 | 278k | <sub>&#64;metatimeofficial · 18k</sub> |
 | 6 | 🇧🇩 [Bangladesh](./bangladesh.md) | 🟡 1,000 | 184k | <sub>&#64;htr-tech · 13k</sub> |
 | 7 | 🇰🇷 [South Korea](./south-korea.md) | 🟢 1,000 | 151k | <sub>&#64;jojoldu · 6.7k</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 857</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 867</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -346,24 +346,24 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">16</td>
+<td><sub>rwanda</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/jazzybruno"><img src="https://avatars.githubusercontent.com/u/95282931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jazzybruno"><b>Jazzy Bruno</b></a><br><sub>&#64;jazzybruno</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">69</td>
 <td><sub>Kigali , Rwanda</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/gabayae"><img src="https://avatars.githubusercontent.com/u/18553208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabayae"><b>Yaé Ulrich Gaba</b></a><br><sub>&#64;gabayae</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">42</td>
 <td><sub>Kigali, Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><a href="https://github.com/iragena25egide"><img src="https://avatars.githubusercontent.com/u/81806241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iragena25egide"><b>egide iragena</b></a><br><sub>&#64;iragena25egide</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">16</td>
-<td><sub>rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>

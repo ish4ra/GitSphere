@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 632</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 636</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1221,10 +1221,10 @@
 | 571 | [Sega](https://github.com/Sega123-dev) <sub>&#64;Sega123-dev</sub> | **5** | 7 | <sub>Bosnia and Herzegovina</sub> |
 | 572 | [Adis](https://github.com/Adiis) <sub>&#64;Adiis</sub> | **5** | 6 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 573 | [Arman-Ra187](https://github.com/Arman-R) <sub>&#64;Arman-R</sub> | **5** | 6 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 574 | [Muhamed Hadziabdic](https://github.com/mhadziabdic) <sub>&#64;mhadziabdic</sub> | **5** | 6 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 575 | [Aladin Hadzic](https://github.com/DSOTMN) <sub>&#64;DSOTMN</sub> | **5** | 5 | <sub>Bosnia and Herzegovina</sub> |
-| 576 | [Eldar Bajric](https://github.com/EkydoByrek) <sub>&#64;EkydoByrek</sub> | **5** | 5 | <sub>Brcko, Bosnia and Herzegovina</sub> |
-| 577 | [Ilham Krhan](https://github.com/ilhamkr) <sub>&#64;ilhamkr</sub> | **5** | 5 | <sub>Mostar, Bosnia and Herzegovina</sub> |
+| 574 | [Ilham Krhan](https://github.com/ilhamkr) <sub>&#64;ilhamkr</sub> | **5** | 6 | <sub>Mostar, Bosnia and Herzegovina</sub> |
+| 575 | [Muhamed Hadziabdic](https://github.com/mhadziabdic) <sub>&#64;mhadziabdic</sub> | **5** | 6 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 576 | [Aladin Hadzic](https://github.com/DSOTMN) <sub>&#64;DSOTMN</sub> | **5** | 5 | <sub>Bosnia and Herzegovina</sub> |
+| 577 | [Eldar Bajric](https://github.com/EkydoByrek) <sub>&#64;EkydoByrek</sub> | **5** | 5 | <sub>Brcko, Bosnia and Herzegovina</sub> |
 | 578 | [Eniz Dajić](https://github.com/Ennyzny) <sub>&#64;Ennyzny</sub> | **5** | 4 | <sub>VItez, Bosnia and Herzegovinia</sub> |
 | 579 | [Goran Simic](https://github.com/goransimic) <sub>&#64;goransimic</sub> | **5** | 4 | <sub>Bosnia and Herzegovina</sub> |
 | 580 | [Necko](https://github.com/nedzadhamzicabh) <sub>&#64;nedzadhamzicabh</sub> | **5** | 4 | <sub>Sarajevo, Bosnia &amp; Herzegovina</sub> |

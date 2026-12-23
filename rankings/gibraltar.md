@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/ios-app"><b>ivpn/ios-app</b></a><br><sub>Official IVPN iOS app</sub></td>
 <td align="right"><b>580</b></td>
-<td align="right">115</td>
+<td align="right">116</td>
 <td>Swift</td>
 </tr>
 <tr>

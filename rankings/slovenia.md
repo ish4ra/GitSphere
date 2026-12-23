@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 799</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -117,14 +117,14 @@
 <td align="right">14</td>
 <td><img src="https://github.com/luksa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luksa/kubernetes-in-action"><b>luksa/kubernetes-in-action</b></a><br><sub>Code from the Kubernetes in Action book</sub></td>
 <td align="right"><b>1,984</b></td>
-<td align="right">1,480</td>
+<td align="right">1,479</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/ambrop72.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ambrop72/badvpn"><b>ambrop72/badvpn</b></a> <sub>archived</sub><br><sub>NCD scripting language, tun2socks proxifier, P2P VPN</sub></td>
 <td align="right"><b>1,924</b></td>
-<td align="right">652</td>
+<td align="right">653</td>
 <td>C</td>
 </tr>
 <tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><img src="https://github.com/pavlin-policar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pavlin-policar/openTSNE"><b>pavlin-policar/openTSNE</b></a><br><sub>Extensible, parallel implementations of t-SNE</sub></td>
 <td align="right"><b>1,626</b></td>
-<td align="right">185</td>
+<td align="right">187</td>
 <td>Python</td>
 </tr>
 <tr>

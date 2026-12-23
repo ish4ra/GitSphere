@@ -5,7 +5,7 @@
 "country": {"code":"DO","name":"Dominican Republic","slug":"dominican-republic"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":55,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":98,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":21,"terms":134,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":55,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":98,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":24,"terms":134,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOSUiPUQ","name":"Dulus","nameWithOwner":"KevRojo/Dulus","url":"https://github.com/KevRojo/Dulus","description":"Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Round Tables, and cache-optimized inference…","stars":2386,"forks":19,"primaryLanguage":"Python","license":{"spdxId":"GPL-3.0"},"createdAt":"2026-05-05T05:13:43Z","pushedAt":"2026-12-16T23:29:29Z","archived":false,"owner":{"login":"KevRojo","name":"Kevin Rojo","type":"User","url":"https://github.com/KevRojo","location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTU0NzA4OTU=","name":"33-js-conceptos","nameWithOwner":"adonismendozaperez/33-js-conceptos","url":"https://github.com/adonismendozaperez/33-js-conceptos","description":"📜 33 Conceptos que todo desarrollador de JavaScript debería saber.","stars":1448,"forks":346,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2018-10-30T23:41:47Z","pushedAt":"2022-10-19T03:10:42Z","archived":false,"owner":{"login":"adonismendozaperez","name":"Adonis Mendoza","type":"User","url":"https://github.com/adonismendozaperez","location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMjUyNjE5Mg==","name":"php-bootstrap-form","nameWithOwner":"avbdr/php-bootstrap-form","url":"https://github.com/avbdr/php-bootstrap-form","description":"Continuation of php-form-builder-class (PFBC) development as a fork. Docs (http://smarttechdo.com/~avb/pfbc/)","stars":55,"forks":34,"primaryLanguage":"PHP","license":null,"createdAt":"2013-09-01T20:14:12Z","pushedAt":"2016-05-21T07:17:04Z","archived":false,"owner":{"login":"avbdr","name":"Alexander Butenko","type":"User","url":"https://github.com/avbdr","location":"Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxOTQ2ODk2NDc=","name":"savycart-app","nameWithOwner":"itsalb3rt/savycart-app","url":"https://github.com/itsalb3rt/savycart-app","description":"Track personal purchases, No more paper and pencil to go to the supermarket 🏬","stars":55,"forks":14,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2019-07-01T14:33:34Z","pushedAt":"2026-11-13T18:11:45Z","archived":false,"owner":{"login":"itsalb3rt","name":"Albert E. Hidalgo Taveras","type":"User","url":"https://github.com/itsalb3rt","location":"Santiago,Dominican Republic","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "6a04d8a89d6411d2",
-"updatedAt": "2026-12-23T01:09:22.267Z",
+"contentHash": "b3390f549fcd98c4",
+"updatedAt": "2026-12-23T03:06:32.125Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T01:09:22.267Z"
+"generatedAt": "2026-12-23T03:06:32.125Z"
 }

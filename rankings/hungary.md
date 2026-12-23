@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 902</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mmatyas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mmatyas/pegasus-frontend"><b>mmatyas/pegasus-frontend</b></a><br><sub>A cross platform, customizable graphical frontend for launching emulators and managing your game collection.</sub></td>
-<td align="right"><b>1,957</b></td>
+<td align="right"><b>1,958</b></td>
 <td align="right">184</td>
 <td>C++</td>
 </tr>
@@ -193,15 +193,15 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/dyrector-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dyrector-io/dyrectorio"><b>dyrector-io/dyrectorio</b></a><br><sub>dyrector.io is a self-hosted continuous delivery &amp; deployment platform with version management.</sub></td>
-<td align="right"><b>1,844</b></td>
+<td align="right"><b>1,845</b></td>
 <td align="right">130</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/akosbalasko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akosbalasko/yarle"><b>akosbalasko/yarle</b></a><br><sub>Yarle - The ultimate converter of Evernote notes to Markdown</sub></td>
-<td align="right"><b>1,816</b></td>
-<td align="right">111</td>
+<td align="right"><b>1,815</b></td>
+<td align="right">110</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -214,22 +214,22 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/Hiflylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hiflylabs/awesome-dbt"><b>Hiflylabs/awesome-dbt</b></a><br><sub>A curated list of awesome dbt resources</sub></td>
-<td align="right"><b>1,762</b></td>
-<td align="right">211</td>
+<td align="right"><b>1,763</b></td>
+<td align="right">212</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/gs00s.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gs00s/awesome-vue-3"><b>gs00s/awesome-vue-3</b></a><br><sub>A curated list of awesome things related to Vue 3</sub></td>
 <td align="right"><b>1,644</b></td>
-<td align="right">197</td>
+<td align="right">198</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/arpanghosh8453.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arpanghosh8453/open-dronelog"><b>arpanghosh8453/open-dronelog</b></a><br><sub>Drone Log analyzer: A high-performance universal dashboard application for organizing and analyzing DJI/Litchi flight l…</sub></td>
-<td align="right"><b>1,627</b></td>
-<td align="right">229</td>
+<td align="right"><b>1,628</b></td>
+<td align="right">228</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/keraf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/keraf/NoCoin"><b>keraf/NoCoin</b></a> <sub>archived</sub><br><sub>No Coin is a tiny browser extension aiming to block coin miners such as Coinhive.</sub></td>
-<td align="right"><b>1,570</b></td>
+<td align="right"><b>1,569</b></td>
 <td align="right">142</td>
 <td>JavaScript</td>
 </tr>

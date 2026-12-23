@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Equim-chan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Equim-chan/Mortal"><b>Equim-chan/Mortal</b></a><br><sub>🚀🀄️ A fast and strong AI for riichi mahjong, powered by Rust and deep reinforcement learning.</sub></td>
-<td align="right"><b>1,652</b></td>
+<td align="right"><b>1,653</b></td>
 <td align="right">239</td>
 <td>Rust</td>
 </tr>

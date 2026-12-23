@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/viettranx"><img src="https://avatars.githubusercontent.com/u/3197896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viettranx"><b>Viet Tran</b></a><br><sub>&#64;viettranx</sub></td>
-<td align="right"><b>1,002</b></td>
+<td align="right"><b>1,006</b></td>
 <td align="right">72</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
@@ -549,23 +549,23 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/duytq94"><img src="https://avatars.githubusercontent.com/u/24253421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duytq94"><b>Duy Tran</b></a><br><sub>&#64;duytq94</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">28</td>
-<td><sub>Vietnam</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/hoangsvit"><img src="https://avatars.githubusercontent.com/u/11882322?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoangsvit"><b>David Nguyen</b></a><br><sub>&#64;hoangsvit</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">203</td>
 <td><sub>Ho Chi Minh, Vietnam</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/tanbaycu"><img src="https://avatars.githubusercontent.com/u/166855109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tanbaycu"><b>Tran Minh Tan</b></a><br><sub>&#64;tanbaycu</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">60</td>
+<td><sub>Vietnam</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/duytq94"><img src="https://avatars.githubusercontent.com/u/24253421?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duytq94"><b>Duy Tran</b></a><br><sub>&#64;duytq94</sub></td>
+<td align="right"><b>426</b></td>
+<td align="right">28</td>
 <td><sub>Vietnam</sub></td>
 </tr>
 <tr>
@@ -991,8 +991,8 @@
 | 349 | [Trần Hữu Thiện](https://github.com/thienth) <sub>&#64;thienth</sub> | **133** | 96 | <sub>Hanoi, Vietnam</sub> |
 | 350 | [loizenai](https://github.com/loizenai) <sub>&#64;loizenai</sub> | **133** | 77 | <sub>VietNam</sub> |
 | 351 | [Duc Nguyen Huu](https://github.com/ducnh279) <sub>&#64;ducnh279</sub> | **133** | 20 | <sub>Ha Noi</sub> |
-| 352 | [BOLD](https://github.com/boldvn) <sub>&#64;boldvn</sub> | **133** | 1 | <sub>Vietnam</sub> |
-| 353 | [Trong Duong](https://github.com/duongductrong) <sub>&#64;duongductrong</sub> | **132** | 30 | <sub>Ho Chi Minh City</sub> |
+| 352 | [Trong Duong](https://github.com/duongductrong) <sub>&#64;duongductrong</sub> | **132** | 30 | <sub>Ho Chi Minh City</sub> |
+| 353 | [BOLD](https://github.com/boldvn) <sub>&#64;boldvn</sub> | **132** | 1 | <sub>Vietnam</sub> |
 | 354 | [Thinh Tran](https://github.com/duythinht) <sub>&#64;duythinht</sub> | **131** | 71 | <sub>Vietnam</sub> |
 | 355 | [Linh Vu](https://github.com/Linh777GKOG) <sub>&#64;Linh777GKOG</sub> | **130** | 168 | <sub>Vietnam</sub> |
 | 356 | [Pham Cong Dinh](https://github.com/pcdinh) <sub>&#64;pcdinh</sub> | **130** | 154 | <sub>Ho Chi Minh City, Vietnam</sub> |

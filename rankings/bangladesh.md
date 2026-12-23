@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/ZhFahim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhFahim/anchor"><b>ZhFahim/anchor</b></a><br><sub>Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.</sub></td>
-<td align="right"><b>1,917</b></td>
-<td align="right">81</td>
+<td align="right"><b>1,954</b></td>
+<td align="right">82</td>
 <td>Dart</td>
 </tr>
 <tr>

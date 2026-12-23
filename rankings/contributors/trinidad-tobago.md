@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/dwayne"><img src="https://avatars.githubusercontent.com/u/319231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwayne"><b>Dwayne Crooks</b></a><br><sub>&#64;dwayne · 137 followers</sub></td>
+<td><a href="https://github.com/dwayne"><img src="https://avatars.githubusercontent.com/u/319231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwayne"><b>Dwayne Crooks</b></a><br><sub>&#64;dwayne · 136 followers</sub></td>
 <td align="right"><b>1,032</b></td>
 <td align="right">997</td>
 <td align="right">9</td>

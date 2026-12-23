@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 720</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -52,17 +52,17 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/Agadafrancis"><img src="https://avatars.githubusercontent.com/u/57049528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agadafrancis"><b>Agada Francis Louis N.</b></a><br><sub>&#64;Agadafrancis</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">17</td>
-<td><sub>Togo</sub></td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/Docteur-Parfait"><img src="https://avatars.githubusercontent.com/u/77333941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Docteur-Parfait"><b>Tech Pastor</b></a><br><sub>&#64;Docteur-Parfait</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">129</td>
 <td><sub>Lomé, Togo</sub></td>
+</tr>
+<tr>
+<td align="right">6</td>
+<td><a href="https://github.com/Agadafrancis"><img src="https://avatars.githubusercontent.com/u/57049528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Agadafrancis"><b>Agada Francis Louis N.</b></a><br><sub>&#64;Agadafrancis</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">17</td>
+<td><sub>Togo</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>

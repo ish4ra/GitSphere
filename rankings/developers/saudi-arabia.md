@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 747</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -675,17 +675,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Yomna-J"><img src="https://avatars.githubusercontent.com/u/61107570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yomna-J"><b>Youmna Jaza</b></a><br><sub>&#64;Yomna-J</sub></td>
-<td align="right"><b>136</b></td>
-<td align="right">15</td>
-<td><sub>Riyadh</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/Nullbyte0x"><img src="https://avatars.githubusercontent.com/u/31991857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nullbyte0x"><b>Ammar Jokhadar</b></a><br><sub>&#64;Nullbyte0x</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">5</td>
 <td><sub>Jeddah, Saudi Arabia</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/Yomna-J"><img src="https://avatars.githubusercontent.com/u/61107570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yomna-J"><b>Youmna Jaza</b></a><br><sub>&#64;Yomna-J</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">15</td>
+<td><sub>Riyadh</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>

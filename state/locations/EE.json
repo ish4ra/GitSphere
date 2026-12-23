@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:37791054"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Estonia","kind":"organizations","queue":[{"metric":[12,23],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T16:49:52.209Z","stats":{"splits":23,"leaves":22,"pages":26}},
+"active": {"term":"Estonia","kind":"organizations","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T16:49:52.209Z","stats":{"splits":24,"leaves":23,"pages":31}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":270,"pages":215,"accounts":8504},
+"stats": {"requests":276,"pages":220,"accounts":8746},
 "updatedAt": "2026-12-21T16:49:52.209Z"
 }

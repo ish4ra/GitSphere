@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 799</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -101,17 +101,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/AfricanboyKiima"><img src="https://avatars.githubusercontent.com/u/67546749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AfricanboyKiima"><b>Africanboy Kiima</b></a><br><sub>&#64;AfricanboyKiima</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">3</td>
-<td><sub>Kinshasa/DRC</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/Y5neKO"><img src="https://avatars.githubusercontent.com/u/41314905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Y5neKO"><b>Y5ねこ</b></a><br><sub>&#64;Y5neKO</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">80</td>
 <td><sub>CD</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><a href="https://github.com/AfricanboyKiima"><img src="https://avatars.githubusercontent.com/u/67546749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AfricanboyKiima"><b>Africanboy Kiima</b></a><br><sub>&#64;AfricanboyKiima</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">3</td>
+<td><sub>Kinshasa/DRC</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -1680,7 +1680,7 @@
 | Kinshasa - DRC | 8 | ▏ | #63 <a href="https://github.com/Joelfioti">&#64;Joelfioti</a> |
 | Kisangani | 6 | ▏ | #118 <a href="https://github.com/JeMaMokuma">&#64;JeMaMokuma</a> |
 | Goma DRC | 6 | ▏ | #171 <a href="https://github.com/alvinBM">&#64;alvinBM</a> |
-| CD | 5 | ▏ | #13 <a href="https://github.com/Y5neKO">&#64;Y5neKO</a> |
+| CD | 5 | ▏ | #12 <a href="https://github.com/Y5neKO">&#64;Y5neKO</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
