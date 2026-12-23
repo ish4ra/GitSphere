@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 851</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 858</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,27 +26,27 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/neutralinojs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neutralinojs/neutralinojs"><b>neutralinojs/neutralinojs</b></a><br><sub>Portable and lightweight cross-platform desktop application development framework</sub></td>
 <td align="right"><b>8,726</b></td>
-<td align="right">565</td>
+<td align="right">567</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/InukaAsith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/InukaAsith/TwinDesk"><b>InukaAsith/TwinDesk</b></a><br><sub>All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notificat…</sub></td>
-<td align="right"><b>7,424</b></td>
-<td align="right">638</td>
+<td align="right"><b>7,563</b></td>
+<td align="right">648</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/lakinduakash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakinduakash/linux-wifi-hotspot"><b>lakinduakash/linux-wifi-hotspot</b></a><br><sub>Feature-rich wifi hotspot creator for Linux which provides both GUI and command-line interface. It is also able to crea…</sub></td>
-<td align="right"><b>4,486</b></td>
-<td align="right">402</td>
+<td align="right"><b>4,488</b></td>
+<td align="right">403</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sameerasw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sameerasw/essentials"><b>sameerasw/essentials</b></a><br><sub>Essential tools and mods for Android nerds</sub></td>
-<td align="right"><b>4,316</b></td>
+<td align="right"><b>4,325</b></td>
 <td align="right">137</td>
 <td>Kotlin</td>
 </tr>

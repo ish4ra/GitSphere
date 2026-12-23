@@ -22,7 +22,7 @@
   {"rank":13,"id":"MDQ6VXNlcjgyNTAwODc3","login":"Ywxig","name":"Ywxig","url":"https://github.com/Ywxig","avatarUrl":"https://avatars.githubusercontent.com/u/82500877?s=80&v=4","followers":183,"publicRepos":23,"location":"Moldova Chisinau","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":14,"id":"MDQ6VXNlcjI3MTQwODI=","login":"vova07","name":"Vasile C.","url":"https://github.com/vova07","avatarUrl":"https://avatars.githubusercontent.com/u/2714082?s=80&v=4","followers":171,"publicRepos":23,"location":"Chișinău, Moldova","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":15,"id":"U_kgDODE_gEA","login":"MihaiCulbida","name":"Michael","url":"https://github.com/MihaiCulbida","avatarUrl":"https://avatars.githubusercontent.com/u/206561296?s=80&v=4","followers":170,"publicRepos":28,"location":"Moldova","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":16,"id":"MDQ6VXNlcjg3NjI4NTUx","login":"bearanatolie","name":"Anatolie Ursu","url":"https://github.com/bearanatolie","avatarUrl":"https://avatars.githubusercontent.com/u/87628551?s=80&v=4","followers":154,"publicRepos":69,"location":"ulmu, laloveni, Moldova","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
+  {"rank":16,"id":"MDQ6VXNlcjg3NjI4NTUx","login":"bearanatolie","name":"Anatolie Ursu","url":"https://github.com/bearanatolie","avatarUrl":"https://avatars.githubusercontent.com/u/87628551?s=80&v=4","followers":154,"publicRepos":69,"location":"ulmu, laloveni, Moldova","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":17,"id":"MDQ6VXNlcjMzMDUyMjg=","login":"CRIK0VA","name":"Alexandr Sochirca","url":"https://github.com/CRIK0VA","avatarUrl":"https://avatars.githubusercontent.com/u/3305228?s=80&v=4","followers":144,"publicRepos":10,"location":"Chisinau","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":18,"id":"MDQ6VXNlcjEyMDIxMTU=","login":"AddictedCS","name":"Sergiu Ciumac","url":"https://github.com/AddictedCS","avatarUrl":"https://avatars.githubusercontent.com/u/1202115?s=80&v=4","followers":141,"publicRepos":19,"location":"Chisinau, Moldova","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":19,"id":"MDQ6VXNlcjE2ODQzNTk=","login":"ygorigor","name":"Igor","url":"https://github.com/ygorigor","avatarUrl":"https://avatars.githubusercontent.com/u/1684359?s=80&v=4","followers":130,"publicRepos":15,"location":"Chisinau, Moldova","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE0MTY3MTk2","login":"augustin32","name":"Augustin Ursu","url":"https://github.com/augustin32","avatarUrl":"https://avatars.githubusercontent.com/u/14167196?s=80&v=4","followers":3,"publicRepos":2,"location":"Moldova","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjU4OTcyMDY3","login":"basilic-pikabu","name":"basilic","url":"https://github.com/basilic-pikabu","avatarUrl":"https://avatars.githubusercontent.com/u/58972067?s=80&v=4","followers":3,"publicRepos":2,"location":"Moldova","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "e5115b6f11774f80",
-"updatedAt": "2026-12-23T01:09:22.267Z",
+"contentHash": "c173d8a414d196b2",
+"updatedAt": "2026-12-23T01:47:59.635Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T01:09:22.267Z"
+"generatedAt": "2026-12-23T01:47:59.635Z"
 }

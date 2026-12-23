@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,278</b></td>
+<td align="right"><b>1,282</b></td>
 <td align="right">233</td>
 <td><sub>Tallinn</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/rla"><img src="https://avatars.githubusercontent.com/u/1105347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rla"><b>Raivo Laanemets</b></a><br><sub>&#64;rla</sub></td>
-<td align="right"><b>160</b></td>
+<td align="right"><b>159</b></td>
 <td align="right">61</td>
 <td><sub>Estonia</sub></td>
 </tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><a href="https://github.com/ly0va"><img src="https://avatars.githubusercontent.com/u/44246068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ly0va"><b>Lyova Potyomkin</b></a><br><sub>&#64;ly0va</sub></td>
 <td align="right"><b>153</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>

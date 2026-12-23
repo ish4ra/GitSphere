@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 731</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/WebGL-Fluid-Simulation"><b>PavelDoGreat/WebGL-Fluid-Simulation</b></a><br><sub>Play with fluids in your browser (works even on mobile)</sub></td>
-<td align="right"><b>17,062</b></td>
+<td align="right"><b>17,065</b></td>
 <td align="right">1,947</td>
 <td>JavaScript</td>
 </tr>
@@ -769,7 +769,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 51 of 113 in round 1.
+- **Location discovery:** term 54 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/abbosch1k"><img src="https://avatars.githubusercontent.com/u/205307435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abbosch1k"><b>tasher</b></a><br><sub>&#64;abbosch1k</sub></td>
-<td align="right"><b>161</b></td>
+<td align="right"><b>160</b></td>
 <td align="right">2,798</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/BlogCASH"><img src="https://avatars.githubusercontent.com/u/221124618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlogCASH"><b>Axmedov Sulaymon</b></a><br><sub>&#64;BlogCASH</sub></td>
-<td align="right"><b>158</b></td>
+<td align="right"><b>157</b></td>
 <td align="right">21</td>
 <td><sub>UZBEKISTAN &#124; KHOREZM &#124; PITNAK</sub></td>
 </tr>

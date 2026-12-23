@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 861</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,15 +32,15 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/pageman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pageman/sutskever-30-implementations"><b>pageman/sutskever-30-implementations</b></a><br><sub>Sutskever 30 implementations inspired by https://papercode.vercel.app/ &#124; For Agents, use https://github.com/pageman/Sut…</sub></td>
-<td align="right"><b>5,282</b></td>
-<td align="right">675</td>
+<td align="right"><b>5,281</b></td>
+<td align="right">676</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/yajra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yajra/laravel-datatables"><b>yajra/laravel-datatables</b></a><br><sub>jQuery DataTables API for Laravel</sub></td>
 <td align="right"><b>4,861</b></td>
-<td align="right">845</td>
+<td align="right">844</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ivanceras.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivanceras/svgbob"><b>ivanceras/svgbob</b></a><br><sub>Convert your ascii diagram scribbles into happy little SVG</sub></td>
-<td align="right"><b>4,238</b></td>
+<td align="right"><b>4,240</b></td>
 <td align="right">131</td>
 <td>Rust</td>
 </tr>

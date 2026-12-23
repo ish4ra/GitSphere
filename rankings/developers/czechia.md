@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 997</sub></a> |
+| <a href="../czechia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/czechia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -835,8 +835,8 @@
 | 201 | [Michal Krenek (Mikos)](https://github.com/xmikos) <sub>&#64;xmikos</sub> | **163** | 24 | <sub>Prague, Czech Republic</sub> |
 | 202 | [Alban Crequy](https://github.com/alban) <sub>&#64;alban</sub> | **161** | 90 | <sub>Brno, Czech Republic</sub> |
 | 203 | [Lukáš Huvar](https://github.com/huv1k) <sub>&#64;huv1k</sub> | **161** | 25 | <sub>Czech Republic</sub> |
-| 204 | [Yasan Glass](https://github.com/yasanglass) <sub>&#64;yasanglass</sub> | **160** | 26 | <sub>Prague, Czechia</sub> |
-| 205 | [martinrotter](https://github.com/martinrotter) <sub>&#64;martinrotter</sub> | **159** | 50 | <sub>Svésedlice, Czech Republic</sub> |
+| 204 | [martinrotter](https://github.com/martinrotter) <sub>&#64;martinrotter</sub> | **159** | 50 | <sub>Svésedlice, Czech Republic</sub> |
+| 205 | [Yasan Glass](https://github.com/yasanglass) <sub>&#64;yasanglass</sub> | **159** | 26 | <sub>Prague, Czechia</sub> |
 | 206 | [Patrik Votoček](https://github.com/Vrtak-CZ) <sub>&#64;Vrtak-CZ</sub> | **159** | 22 | <sub>Prague, Czech Republic</sub> |
 | 207 | [Jiri Pechanec](https://github.com/jpechane) <sub>&#64;jpechane</sub> | **156** | 93 | <sub>Brno, Czech Republic</sub> |
 | 208 | [Luboš Doležel](https://github.com/LubosD) <sub>&#64;LubosD</sub> | **156** | 52 | <sub>Czech Republic</sub> |
@@ -939,7 +939,7 @@
 | 297 | [Evgeny](https://github.com/Evalle) <sub>&#64;Evalle</sub> | **120** | 230 | <sub>Prague, Czechia</sub> |
 | 298 | [Sergei Silnov](https://github.com/kumekay) <sub>&#64;kumekay</sub> | **120** | 201 | <sub>Brno, CZ</sub> |
 | 299 | [Eduard Tsech](https://github.com/edtsech) <sub>&#64;edtsech</sub> | **120** | 88 | <sub>Prague, Czech Republic</sub> |
-| 300 | [Daniel Milde](https://github.com/dundee) <sub>&#64;dundee</sub> | **120** | 87 | <sub>Prague</sub> |
+| 300 | [Daniel Milde](https://github.com/dundee) <sub>&#64;dundee</sub> | **119** | 87 | <sub>Prague</sub> |
 | 301 | [matejcik](https://github.com/matejcik) <sub>&#64;matejcik</sub> | **119** | 52 | <sub>Prague, Czech Republic</sub> |
 | 302 | [Ondra Urban](https://github.com/mnmkng) <sub>&#64;mnmkng</sub> | **119** | 24 | <sub>Czech Republic</sub> |
 | 303 | [Vojtěch Dobeš](https://github.com/vojtech-dobes) <sub>&#64;vojtech-dobes</sub> | **119** | 24 | <sub>Czech Republic/Brno</sub> |

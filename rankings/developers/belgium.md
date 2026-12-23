@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 963</sub></a> |
+| <a href="../belgium.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belgium.md">🔥<br><sub>Contributors</sub><br><sub>🟡 972</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/NielsRogge"><img src="https://avatars.githubusercontent.com/u/48327001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NielsRogge"><b>NielsRogge</b></a><br><sub>&#64;NielsRogge</sub></td>
-<td align="right"><b>4,791</b></td>
+<td align="right"><b>4,793</b></td>
 <td align="right">284</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/bendc"><img src="https://avatars.githubusercontent.com/u/51664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bendc"><b>Benjamin De Cock</b></a><br><sub>&#64;bendc</sub></td>
-<td align="right"><b>1,871</b></td>
+<td align="right"><b>1,872</b></td>
 <td align="right">12</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -904,7 +904,7 @@
 | 262 | [Elias Meire](https://github.com/elsmr) <sub>&#64;elsmr</sub> | **160** | 98 | <sub>Ghent, Belgium</sub> |
 | 263 | [Luc Tielen](https://github.com/luc-tielen) <sub>&#64;luc-tielen</sub> | **159** | 119 | <sub>Belgium</sub> |
 | 264 | [Sebastiaan Luca](https://github.com/sebastiaanluca) <sub>&#64;sebastiaanluca</sub> | **159** | 48 | <sub>Antwerp, Belgium</sub> |
-| 265 | [Glenn Versweyveld](https://github.com/Depechie) <sub>&#64;Depechie</sub> | **158** | 125 | <sub>Duffel, Belgium</sub> |
+| 265 | [Glenn Versweyveld](https://github.com/Depechie) <sub>&#64;Depechie</sub> | **158** | 126 | <sub>Duffel, Belgium</sub> |
 | 266 | [Liqian Ma](https://github.com/charliememory) <sub>&#64;charliememory</sub> | **158** | 36 | <sub>Belgium</sub> |
 | 267 | [Benjamin Henrion](https://github.com/zoobab) <sub>&#64;zoobab</sub> | **156** | 364 | <sub>Brussels, Belgium</sub> |
 | 268 | [ibalbaert](https://github.com/Ivo-Balbaert) <sub>&#64;Ivo-Balbaert</sub> | **156** | 88 | <sub>Belgium - Antwerp</sub> |
@@ -916,10 +916,10 @@
 | 274 | [NicolasBouzin](https://github.com/NicolasBZN) <sub>&#64;NicolasBZN</sub> | **153** | 25 | <sub>Belgium</sub> |
 | 275 | [Ben Lauwens](https://github.com/BenLauwens) <sub>&#64;BenLauwens</sub> | **152** | 28 | <sub>Brussels</sub> |
 | 276 | [Baptiste Grosjean](https://github.com/grosjeanbaptiste) <sub>&#64;grosjeanbaptiste</sub> | **151** | 18 | <sub>Bruxelles</sub> |
-| 277 | [Aad Versteden](https://github.com/madnificent) <sub>&#64;madnificent</sub> | **150** | 126 | <sub>Belgium</sub> |
-| 278 | [Kinho](https://github.com/kinhosz) <sub>&#64;kinhosz</sub> | **150** | 60 | <sub>Louvain-la-Neuve Belgium</sub> |
-| 279 | [Christophe Vandeplas](https://github.com/cvandeplas) <sub>&#64;cvandeplas</sub> | **150** | 34 | <sub>Belgium</sub> |
-| 280 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **150** | 29 | <sub>Belgium</sub> |
+| 277 | [Kinho](https://github.com/kinhosz) <sub>&#64;kinhosz</sub> | **150** | 60 | <sub>Louvain-la-Neuve Belgium</sub> |
+| 278 | [Christophe Vandeplas](https://github.com/cvandeplas) <sub>&#64;cvandeplas</sub> | **150** | 34 | <sub>Belgium</sub> |
+| 279 | [Achraf Boutat](https://github.com/achrafbou1) <sub>&#64;achrafbou1</sub> | **150** | 29 | <sub>Belgium</sub> |
+| 280 | [Aad Versteden](https://github.com/madnificent) <sub>&#64;madnificent</sub> | **149** | 126 | <sub>Belgium</sub> |
 | 281 | [Thijs Feryn](https://github.com/ThijsFeryn) <sub>&#64;ThijsFeryn</sub> | **149** | 74 | <sub>Diksmuide, Belgium</sub> |
 | 282 | [Timo Beckers](https://github.com/ti-mo) <sub>&#64;ti-mo</sub> | **149** | 47 | <sub>Belgium</sub> |
 | 283 | [David Lenaerts](https://github.com/DerSchmale) <sub>&#64;DerSchmale</sub> | **149** | 19 | <sub>Belgium</sub> |

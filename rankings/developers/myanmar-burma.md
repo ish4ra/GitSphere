@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 686</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 694</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -264,7 +264,7 @@
 <td align="right">35</td>
 <td><a href="https://github.com/ROM-robotics"><img src="https://avatars.githubusercontent.com/u/26279204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ROM-robotics"><b>ROM Robotics</b></a><br><sub>&#64;ROM-robotics</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">460</td>
+<td align="right">462</td>
 <td><sub>Yangon , Myanmar</sub></td>
 </tr>
 <tr>

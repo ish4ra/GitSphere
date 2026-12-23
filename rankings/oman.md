@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 672</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/oman.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 678</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/shihabal3amri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shihabal3amri/DiPlay"><b>shihabal3amri/DiPlay</b></a><br><sub>Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview.</sub></td>
-<td align="right"><b>14,847</b></td>
-<td align="right">1,904</td>
+<td align="right"><b>14,878</b></td>
+<td align="right">1,910</td>
 <td>Kotlin</td>
 </tr>
 <tr>

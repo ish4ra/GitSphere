@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 681</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 687</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,13 +26,13 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/bun"><b>uptrace/bun</b></a><br><sub>SQL-first Golang ORM</sub></td>
 <td align="right"><b>5,020</b></td>
-<td align="right">329</td>
+<td align="right">330</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/uptrace"><b>uptrace/uptrace</b></a><br><sub>Open source APM: OpenTelemetry traces, metrics, and logs</sub></td>
-<td align="right"><b>4,323</b></td>
+<td align="right"><b>4,322</b></td>
 <td align="right">222</td>
 <td>Go</td>
 </tr>

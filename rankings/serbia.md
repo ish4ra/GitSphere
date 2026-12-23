@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/serbia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/milanm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/milanm/DevOps-Roadmap"><b>milanm/DevOps-Roadmap</b></a><br><sub>DevOps Roadmap for 2026. with learning resources</sub></td>
-<td align="right"><b>21,134</b></td>
+<td align="right"><b>21,133</b></td>
 <td align="right">3,590</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/morhetz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/morhetz/gruvbox"><b>morhetz/gruvbox</b></a><br><sub>Retro groove color scheme for Vim</sub></td>
-<td align="right"><b>15,879</b></td>
+<td align="right"><b>15,875</b></td>
 <td align="right">1,119</td>
 <td>Vim Script</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/semaphoreui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/semaphoreui/semaphore"><b>semaphoreui/semaphore</b></a><br><sub>Modern UI and powerful API for Ansible, Terraform/OpenTofu/Terragrunt, PowerShell and other DevOps tools.</sub></td>
-<td align="right"><b>14,599</b></td>
+<td align="right"><b>14,609</b></td>
 <td align="right">1,370</td>
 <td>Go</td>
 </tr>

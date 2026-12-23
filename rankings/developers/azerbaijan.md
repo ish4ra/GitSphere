@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 760</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 767</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/nihatxp"><img src="https://avatars.githubusercontent.com/u/87497469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihatxp"><b>Nihat Aliyev</b></a><br><sub>&#64;nihatxp</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">3</td>
-<td><sub>Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/nihaddev"><img src="https://avatars.githubusercontent.com/u/61694826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihaddev"><b>Nihad</b></a><br><sub>&#64;nihaddev</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">119</td>
 <td><sub>Azerbaijan, Baku</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
+<td><a href="https://github.com/nihatxp"><img src="https://avatars.githubusercontent.com/u/87497469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nihatxp"><b>Nihat Aliyev</b></a><br><sub>&#64;nihatxp</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">3</td>
+<td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -689,16 +689,16 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/Elorucov"><img src="https://avatars.githubusercontent.com/u/22731185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elorucov"><b>Elchin Orujov</b></a><br><sub>&#64;Elorucov</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">68</td>
+<td><a href="https://github.com/Sadykhzadeh"><img src="https://avatars.githubusercontent.com/u/51178055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sadykhzadeh"><b>Azer Sadykhzadeh</b></a><br><sub>&#64;Sadykhzadeh</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">29</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/Sadykhzadeh"><img src="https://avatars.githubusercontent.com/u/51178055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sadykhzadeh"><b>Azer Sadykhzadeh</b></a><br><sub>&#64;Sadykhzadeh</sub></td>
+<td><a href="https://github.com/Elorucov"><img src="https://avatars.githubusercontent.com/u/22731185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elorucov"><b>Elchin Orujov</b></a><br><sub>&#64;Elorucov</sub></td>
 <td align="right"><b>84</b></td>
-<td align="right">29</td>
+<td align="right">68</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
 <tr>

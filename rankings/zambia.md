@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 717</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 725</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/malgamves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malgamves/CommunityWriterPrograms"><b>malgamves/CommunityWriterPrograms</b></a><br><sub>A list of Developer Community Writer Programs</sub></td>
-<td align="right"><b>4,215</b></td>
+<td align="right"><b>4,217</b></td>
 <td align="right">747</td>
 <td>—</td>
 </tr>

@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/seerr-team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seerr-team/seerr"><b>seerr-team/seerr</b></a><br><sub>Open-source media request and discovery manager for Jellyfin, Plex, and Emby.</sub></td>
-<td align="right"><b>13,597</b></td>
-<td align="right">1,195</td>
+<td align="right"><b>13,606</b></td>
+<td align="right">1,197</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/eyaadh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyaadh/confessionmvbot"><b>eyaadh/confessionmvbot</b></a><br><sub>A telegram bot intended for confession channels, the users confess to the bot and for approval the bot forwards the con…</sub></td>
 <td align="right"><b>12</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>

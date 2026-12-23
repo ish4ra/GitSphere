@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:11:10.608Z",
 "terms": {"count":136,"fingerprint":"136:cca53f1b"},
-"termIndex": 18,
-"specIndex": 0,
-"active": {"term":"Damascus","kind":"users","queue":[{"metric":[0,0],"created":null,"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-20T11:07:16.653Z","stats":{"splits":27,"leaves":27,"pages":51}},
+"termIndex": 19,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":264,"pages":206,"accounts":6268},
-"updatedAt": "2026-12-20T05:52:06.302Z"
+"stats": {"requests":270,"pages":212,"accounts":6462},
+"updatedAt": "2026-12-23T01:30:51.240Z"
 }

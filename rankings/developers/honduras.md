@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 671</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 674</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -741,21 +741,21 @@
 | 107 | [Daniel Le&#39;Sage](https://github.com/DLesage25) <sub>&#64;DLesage25</sub> | **18** | 36 | <sub>San Pedro Sula, Honduras</sub> |
 | 108 | [Alex Daniel Galo Soto](https://github.com/AlexGalo0) <sub>&#64;AlexGalo0</sub> | **18** | 20 | <sub>Honduras</sub> |
 | 109 | [Claudia Cortés.](https://github.com/hikarisaotom) <sub>&#64;hikarisaotom</sub> | **18** | 12 | <sub>Honduras</sub> |
-| 110 | [Denzell Griffith](https://github.com/denzellgh) <sub>&#64;denzellgh</sub> | **18** | 9 | <sub>Tegucigalpa, Honduras</sub> |
-| 111 | [Eduardo Flores](https://github.com/efloresm99) <sub>&#64;efloresm99</sub> | **18** | 4 | <sub>Honduras</sub> |
-| 112 | [Naut](https://github.com/naut21) <sub>&#64;naut21</sub> | **18** | 3 | <sub>🇭🇳 Honduras</sub> |
-| 113 | [Carlos Antonio Flores](https://github.com/IngCaf) <sub>&#64;IngCaf</sub> | **18** | 1 | <sub>Siguatepeque, Comayagua, Hondur…</sub> |
-| 114 | [Ramón Solís Núñez](https://github.com/ramonsolis11) <sub>&#64;ramonsolis11</sub> | **17** | 86 | <sub>Tegucigalpa, Honduras</sub> |
-| 115 | [Jose Eduardo Perdomo](https://github.com/jepz20) <sub>&#64;jepz20</sub> | **17** | 61 | <sub>Tegucigalpa, Honduras</sub> |
-| 116 | [Mainor Aguilar](https://github.com/Nor01) <sub>&#64;Nor01</sub> | **17** | 54 | <sub>San Pedro Sula, Honduras</sub> |
-| 117 | [Misael Landero](https://github.com/Misael1998) <sub>&#64;Misael1998</sub> | **17** | 32 | <sub>Tegucigalpa, Honduras</sub> |
-| 118 | [Jose Antonio Aguilar](https://github.com/jaguilar992) <sub>&#64;jaguilar992</sub> | **17** | 30 | <sub>Honduras</sub> |
-| 119 | [Marcelo Martínez](https://github.com/marcelomrtnz) <sub>&#64;marcelomrtnz</sub> | **17** | 20 | <sub>San Pedro Sula, Honduras</sub> |
-| 120 | [Esdras Clother](https://github.com/esdrasclth) <sub>&#64;esdrasclth</sub> | **17** | 15 | <sub>San Pedro Sula, Honduras</sub> |
-| 121 | [Denzell Griffith](https://github.com/EnriqueDll) <sub>&#64;EnriqueDll</sub> | **17** | 0 | <sub>Tegucigalpa, Honduras</sub> |
-| 122 | [Walter Velasquez](https://github.com/Sirvelasque) <sub>&#64;Sirvelasque</sub> | **16** | 41 | <sub>Honduras, Francisco Morazan, Te…</sub> |
-| 123 | [Francisco Pagoaga](https://github.com/FranciscoPagoaga) <sub>&#64;FranciscoPagoaga</sub> | **16** | 22 | <sub>Honduras</sub> |
-| 124 | [Daniel Carias](https://github.com/danic95) <sub>&#64;danic95</sub> | **16** | 18 | <sub>Honduras</sub> |
+| 110 | [Eduardo Flores](https://github.com/efloresm99) <sub>&#64;efloresm99</sub> | **18** | 4 | <sub>Honduras</sub> |
+| 111 | [Naut](https://github.com/naut21) <sub>&#64;naut21</sub> | **18** | 3 | <sub>🇭🇳 Honduras</sub> |
+| 112 | [Carlos Antonio Flores](https://github.com/IngCaf) <sub>&#64;IngCaf</sub> | **18** | 1 | <sub>Siguatepeque, Comayagua, Hondur…</sub> |
+| 113 | [Ramón Solís Núñez](https://github.com/ramonsolis11) <sub>&#64;ramonsolis11</sub> | **17** | 86 | <sub>Tegucigalpa, Honduras</sub> |
+| 114 | [Jose Eduardo Perdomo](https://github.com/jepz20) <sub>&#64;jepz20</sub> | **17** | 61 | <sub>Tegucigalpa, Honduras</sub> |
+| 115 | [Mainor Aguilar](https://github.com/Nor01) <sub>&#64;Nor01</sub> | **17** | 54 | <sub>San Pedro Sula, Honduras</sub> |
+| 116 | [Misael Landero](https://github.com/Misael1998) <sub>&#64;Misael1998</sub> | **17** | 32 | <sub>Tegucigalpa, Honduras</sub> |
+| 117 | [Jose Antonio Aguilar](https://github.com/jaguilar992) <sub>&#64;jaguilar992</sub> | **17** | 30 | <sub>Honduras</sub> |
+| 118 | [Marcelo Martínez](https://github.com/marcelomrtnz) <sub>&#64;marcelomrtnz</sub> | **17** | 20 | <sub>San Pedro Sula, Honduras</sub> |
+| 119 | [Esdras Clother](https://github.com/esdrasclth) <sub>&#64;esdrasclth</sub> | **17** | 15 | <sub>San Pedro Sula, Honduras</sub> |
+| 120 | [Denzell Griffith](https://github.com/EnriqueDll) <sub>&#64;EnriqueDll</sub> | **17** | 0 | <sub>Tegucigalpa, Honduras</sub> |
+| 121 | [Walter Velasquez](https://github.com/Sirvelasque) <sub>&#64;Sirvelasque</sub> | **16** | 41 | <sub>Honduras, Francisco Morazan, Te…</sub> |
+| 122 | [Francisco Pagoaga](https://github.com/FranciscoPagoaga) <sub>&#64;FranciscoPagoaga</sub> | **16** | 22 | <sub>Honduras</sub> |
+| 123 | [Daniel Carias](https://github.com/danic95) <sub>&#64;danic95</sub> | **16** | 18 | <sub>Honduras</sub> |
+| 124 | [Denzell Griffith](https://github.com/denzellgh) <sub>&#64;denzellgh</sub> | **16** | 9 | <sub>Tegucigalpa, Honduras</sub> |
 | 125 | [Cindy Euceda](https://github.com/ciloeweb) <sub>&#64;ciloeweb</sub> | **16** | 7 | <sub>Tegucigalpa, Honduras</sub> |
 | 126 | [Martín Fernández](https://github.com/martinbfhn) <sub>&#64;martinbfhn</sub> | **16** | 5 | <sub>San Pedro Sula, Honduras, C.A.</sub> |
 | 127 | [Alejandro Brizo](https://github.com/brizoalejandro) <sub>&#64;brizoalejandro</sub> | **16** | 3 | <sub>Tegucigalpa</sub> |
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Tegucigalpa | 198 | ████████ | #8 <a href="https://github.com/DavidBrionesFF">&#64;DavidBrionesFF</a> |
 | San Pedro Sula | 120 | ████▉ | #5 <a href="https://github.com/Turupawn">&#64;Turupawn</a> |
-| Siguatepeque | 12 | ▌ | #113 <a href="https://github.com/IngCaf">&#64;IngCaf</a> |
+| Siguatepeque | 12 | ▌ | #112 <a href="https://github.com/IngCaf">&#64;IngCaf</a> |
 | Comayagua | 11 | ▌ | #29 <a href="https://github.com/ajomuch92">&#64;ajomuch92</a> |
 | Tegucigalpa Honduras | 7 | ▎ | #6 <a href="https://github.com/obetancourthunicah">&#64;obetancourthunicah</a> |
 | La Ceiba | 7 | ▎ | #163 <a href="https://github.com/amoradel">&#64;amoradel</a> |

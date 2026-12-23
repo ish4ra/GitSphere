@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 837</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 844</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ntdevlabs"><img src="https://avatars.githubusercontent.com/u/38796849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ntdevlabs"><b>NTDEV</b></a><br><sub>&#64;ntdevlabs</sub></td>
-<td align="right"><b>2,534</b></td>
+<td align="right"><b>2,535</b></td>
 <td align="right">5</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/valinet"><img src="https://avatars.githubusercontent.com/u/6503598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/valinet"><b>Valentin Radu</b></a><br><sub>&#64;valinet</sub></td>
-<td align="right"><b>1,720</b></td>
+<td align="right"><b>1,721</b></td>
 <td align="right">62</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/ionuttbara"><img src="https://avatars.githubusercontent.com/u/76656855?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ionuttbara"><b>Ionuț Bara</b></a><br><sub>&#64;ionuttbara</sub></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">87</td>
 <td><sub>Damuc, Romania</sub></td>
 </tr>
@@ -768,7 +768,7 @@
 | 134 | [Nicoleta Ciaușu](https://github.com/mehanix) <sub>&#64;mehanix</sub> | **163** | 46 | <sub>Romania</sub> |
 | 135 | [Sergiu Nisioi](https://github.com/senisioi) <sub>&#64;senisioi</sub> | **162** | 69 | <sub>Bucharest</sub> |
 | 136 | [Diana Popa](https://github.com/dianpopa) <sub>&#64;dianpopa</sub> | **162** | 12 | <sub>Bucharest</sub> |
-| 137 | [Popa Marius Adrian](https://github.com/mariuz) <sub>&#64;mariuz</sub> | **160** | 284 | <sub>Romania</sub> |
+| 137 | [Popa Marius Adrian](https://github.com/mariuz) <sub>&#64;mariuz</sub> | **159** | 284 | <sub>Romania</sub> |
 | 138 | [Iulian Onofrei](https://github.com/revolter) <sub>&#64;revolter</sub> | **158** | 385 | <sub>Brasov, Romania</sub> |
 | 139 | [Irina Dominte(Scurtu)](https://github.com/irinascurtu) <sub>&#64;irinascurtu</sub> | **158** | 81 | <sub>Romania</sub> |
 | 140 | [Dorin Hongu](https://github.com/dhongu) <sub>&#64;dhongu</sub> | **158** | 42 | <sub>Bacau, România</sub> |
@@ -779,7 +779,7 @@
 | 145 | [Richard Vencu](https://github.com/rvencu) <sub>&#64;rvencu</sub> | **153** | 29 | <sub>Sibiu, Romania</sub> |
 | 146 | [Andrei Cioban](https://github.com/andreicioban) <sub>&#64;andreicioban</sub> | **152** | 47 | <sub>Romania</sub> |
 | 147 | [Roland Bogosi](https://github.com/RoliSoft) <sub>&#64;RoliSoft</sub> | **152** | 32 | <sub>Târgu Mureș, Romania</sub> |
-| 148 | [Constantin Câmpean](https://github.com/costinEEST) <sub>&#64;costinEEST</sub> | **149** | 146 | <sub>Bucharest</sub> |
+| 148 | [Constantin Câmpean](https://github.com/costinEEST) <sub>&#64;costinEEST</sub> | **149** | 147 | <sub>Bucharest</sub> |
 | 149 | [Decebal Suiu](https://github.com/decebals) <sub>&#64;decebals</sub> | **147** | 37 | <sub>Bucharest</sub> |
 | 150 | [Ihuoma NKechi Bridget](https://github.com/bridgetthnkechi87-cloud) <sub>&#64;bridgetthnkechi87-cloud</sub> | **146** | 32 | <sub>Cluj-Napoca Romania</sub> |
 | 151 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **145** | 72 | <sub>Bucharest</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,358 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,380 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

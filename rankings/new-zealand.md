@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/new-zealand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/new-zealand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 861</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,56 +25,56 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/portainer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portainer/portainer"><b>portainer/portainer</b></a><br><sub>Making Docker and Kubernetes management easy.</sub></td>
-<td align="right"><b>39,027</b></td>
-<td align="right">2,965</td>
+<td align="right"><b>39,062</b></td>
+<td align="right">2,984</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml2"><b>ageron/handson-ml2</b></a><br><sub>⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.</sub></td>
-<td align="right"><b>29,942</b></td>
-<td align="right">13,089</td>
+<td align="right"><b>29,944</b></td>
+<td align="right">13,087</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml"><b>ageron/handson-ml</b></a><br><sub>⛔️ DEPRECATED – See https://github.com/ageron/handson-ml3 or handson-mlp instead.</sub></td>
 <td align="right"><b>25,592</b></td>
-<td align="right">12,625</td>
+<td align="right">12,624</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/deviantony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deviantony/docker-elk"><b>deviantony/docker-elk</b></a><br><sub>The Elastic stack (ELK) powered by Docker and Compose.</sub></td>
-<td align="right"><b>18,385</b></td>
-<td align="right">6,794</td>
+<td align="right"><b>18,384</b></td>
+<td align="right">6,793</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ageron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ageron/handson-ml3"><b>ageron/handson-ml3</b></a><br><sub>A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python us…</sub></td>
-<td align="right"><b>14,718</b></td>
-<td align="right">5,446</td>
+<td align="right"><b>14,723</b></td>
+<td align="right">5,445</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/acaudwell.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/acaudwell/Gource"><b>acaudwell/Gource</b></a><br><sub>software version control visualization</sub></td>
-<td align="right"><b>13,257</b></td>
-<td align="right">801</td>
+<td align="right"><b>13,254</b></td>
+<td align="right">802</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/axllent.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/axllent/mailpit"><b>axllent/mailpit</b></a><br><sub>An email and SMTP testing tool with API for developers</sub></td>
-<td align="right"><b>11,254</b></td>
+<td align="right"><b>11,261</b></td>
 <td align="right">408</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/kyrolabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kyrolabs/awesome-langchain"><b>kyrolabs/awesome-langchain</b></a><br><sub>😎 Awesome list of tools and projects with the awesome LangChain framework</sub></td>
-<td align="right"><b>9,618</b></td>
+<td align="right"><b>9,620</b></td>
 <td align="right">1,034</td>
 <td>—</td>
 </tr>
@@ -89,14 +89,14 @@
 <td align="right">10</td>
 <td><img src="https://github.com/Mooophy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mooophy/Cpp-Primer"><b>Mooophy/Cpp-Primer</b></a><br><sub>C++ Primer 5 answers</sub></td>
 <td align="right"><b>8,287</b></td>
-<td align="right">2,938</td>
+<td align="right">2,937</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/WhatWeb"><b>urbanadventurer/WhatWeb</b></a><br><sub>Next generation web scanner</sub></td>
-<td align="right"><b>7,091</b></td>
-<td align="right">1,029</td>
+<td align="right"><b>7,096</b></td>
+<td align="right">1,028</td>
 <td>Ruby</td>
 </tr>
 <tr>
@@ -110,13 +110,13 @@
 <td align="right">13</td>
 <td><img src="https://github.com/VeNoMouS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VeNoMouS/cloudscraper"><b>VeNoMouS/cloudscraper</b></a><br><sub>A Python module to bypass Cloudflare&#39;s anti-bot page.</sub></td>
 <td align="right"><b>6,847</b></td>
-<td align="right">635</td>
+<td align="right">634</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/RichardLitt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RichardLitt/standard-readme"><b>RichardLitt/standard-readme</b></a><br><sub>A standard style for README files</sub></td>
-<td align="right"><b>6,412</b></td>
+<td align="right"><b>6,411</b></td>
 <td align="right">2,492</td>
 <td>JavaScript</td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/urbanadventurer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urbanadventurer/Android-PIN-Bruteforce"><b>urbanadventurer/Android-PIN-Bruteforce</b></a><br><sub>Unlock an Android phone (or device) by bruteforcing the lockscreen PIN. Turn your Kali Nethunter phone into a bruteforc…</sub></td>
-<td align="right"><b>4,937</b></td>
+<td align="right"><b>4,939</b></td>
 <td align="right">861</td>
 <td>Shell</td>
 </tr>

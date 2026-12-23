@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/vodtv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vodtv/LunaTV"><b>vodtv/LunaTV</b></a></td>
-<td align="right"><b>16</b></td>
-<td align="right">8</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><img src="https://github.com/byteball.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/byteball/stablecoin-t1-arbitrage"><b>byteball/stablecoin-t1-arbitrage</b></a><br><sub>Arbitrage bot for trading between T1 and the reserve currency on bonded stablecoins</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">7</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><img src="https://github.com/vodtv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vodtv/LunaTV"><b>vodtv/LunaTV</b></a></td>
+<td align="right"><b>15</b></td>
+<td align="right">8</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -737,7 +737,7 @@
 | Erlang | 8 | ██▉ | 1.4k | #2 <a href="https://github.com/aeternity/aeternity">aeternity/aeternity</a> |
 | Go | 7 | ██▌ | 171 | #27 <a href="https://github.com/ParetoSecurity/agent">ParetoSecurity/agent</a> |
 | Vue | 7 | ██▌ | 159 | #29 <a href="https://github.com/aeternity/aepp-base">aeternity/aepp-base</a> |
-| TypeScript | 5 | █▉ | 520 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
+| TypeScript | 5 | █▉ | 519 | #7 <a href="https://github.com/aeternity/aepp-sdk-js">aeternity/aepp-sdk-js</a> |
 | Shell | 5 | █▉ | 369 | #6 <a href="https://github.com/TOLDOTECHNIK/buildroot-webkit">TOLDOTECHNIK/buildroot-webkit</a> |
 | C++ | 5 | █▉ | 272 | #15 <a href="https://github.com/IDNI/TML">IDNI/TML</a> |
 | No language detected | 4 | █▌ | 122 | #18 <a href="https://github.com/anondotli/awesome-privacy-tools">anondotli/awesome-privacy-tools</a> |

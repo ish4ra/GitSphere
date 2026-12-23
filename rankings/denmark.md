@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 944</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/denmark.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 953</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;390k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;391k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DK.json">JSON</a>
 
 </div>
 
@@ -25,36 +25,36 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/ml-agents"><b>Unity-Technologies/ml-agents</b></a><br><sub>The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to s…</sub></td>
-<td align="right"><b>19,967</b></td>
+<td align="right"><b>19,968</b></td>
 <td align="right">4,525</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/SubtitleEdit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SubtitleEdit/subtitleedit"><b>SubtitleEdit/subtitleedit</b></a><br><sub>the subtitle editor :)</sub></td>
-<td align="right"><b>15,411</b></td>
-<td align="right">1,447</td>
+<td align="right"><b>15,421</b></td>
+<td align="right">1,450</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/UnityCsReference"><b>Unity-Technologies/UnityCsReference</b></a><br><sub>Unity C# reference source code.</sub></td>
-<td align="right"><b>13,117</b></td>
+<td align="right"><b>13,118</b></td>
 <td align="right">2,539</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/hadolint.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadolint/hadolint"><b>hadolint/hadolint</b></a><br><sub>Dockerfile linter, validate inline bash, written in Haskell</sub></td>
-<td align="right"><b>12,597</b></td>
+<td align="right"><b>12,600</b></td>
 <td align="right">522</td>
 <td>Haskell</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/porsager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/porsager/postgres"><b>porsager/postgres</b></a><br><sub>Postgres.js - The Fastest full featured PostgreSQL client</sub></td>
-<td align="right"><b>8,777</b></td>
-<td align="right">422</td>
+<td align="right"><b>8,778</b></td>
+<td align="right">423</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ilyamiro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyamiro/serpantinum"><b>ilyamiro/serpantinum</b></a><br><sub>A shell for wayland compositors</sub></td>
-<td align="right"><b>8,112</b></td>
-<td align="right">408</td>
+<td align="right"><b>8,123</b></td>
+<td align="right">411</td>
 <td>QML</td>
 </tr>
 <tr>
@@ -88,15 +88,15 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/andreasbm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreasbm/web-skills"><b>andreasbm/web-skills</b></a><br><sub>A visual overview of useful skills to learn as a web developer</sub></td>
-<td align="right"><b>7,693</b></td>
+<td align="right"><b>7,694</b></td>
 <td align="right">729</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/webhooksite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webhooksite/webhook.site"><b>webhooksite/webhook.site</b></a><br><sub>⚓️ Easily test HTTP webhooks with this handy tool that displays requests instantly.</sub></td>
-<td align="right"><b>6,838</b></td>
-<td align="right">542</td>
+<td align="right"><b>6,837</b></td>
+<td align="right">543</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -117,14 +117,14 @@
 <td align="right">14</td>
 <td><img src="https://github.com/michenriksen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michenriksen/aquatone"><b>michenriksen/aquatone</b></a> <sub>archived</sub><br><sub>A Tool for Domain Flyovers</sub></td>
 <td align="right"><b>5,956</b></td>
-<td align="right">900</td>
+<td align="right">899</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/klauspost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klauspost/compress"><b>klauspost/compress</b></a><br><sub>Optimized Go Compression Packages</sub></td>
-<td align="right"><b>5,759</b></td>
-<td align="right">464</td>
+<td align="right"><b>5,758</b></td>
+<td align="right">465</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -137,28 +137,28 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/umbraco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/umbraco/Umbraco-CMS"><b>umbraco/Umbraco-CMS</b></a><br><sub>Umbraco is a free and open source .NET content management system helping you deliver delightful digital experiences.</sub></td>
-<td align="right"><b>5,314</b></td>
-<td align="right">2,961</td>
+<td align="right"><b>5,317</b></td>
+<td align="right">2,963</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/Baekalfen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Baekalfen/PyBoy"><b>Baekalfen/PyBoy</b></a><br><sub>Game Boy emulator written in Python</sub></td>
-<td align="right"><b>5,247</b></td>
+<td align="right"><b>5,246</b></td>
 <td align="right">545</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Unity-Technologies.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unity-Technologies/FPSSample"><b>Unity-Technologies/FPSSample</b></a><br><sub>A first person multiplayer shooter example project in Unity</sub></td>
-<td align="right"><b>5,142</b></td>
+<td align="right"><b>5,141</b></td>
 <td align="right">1,865</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/SebLague.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SebLague/Digital-Logic-Sim"><b>SebLague/Digital-Logic-Sim</b></a></td>
-<td align="right"><b>4,769</b></td>
+<td align="right"><b>4,770</b></td>
 <td align="right">592</td>
 <td>C#</td>
 </tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/code-charity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/code-charity/youtube"><b>code-charity/youtube</b></a><br><sub>YouTube (Video) Browser-Extension. &#91;Top1 FOSS.&#93; Enrich your experience &amp; choice! 🧰Smart features📌set &amp; forget📌100s o…</sub></td>
 <td align="right"><b>4,733</b></td>
-<td align="right">1,072</td>
+<td align="right">1,073</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -193,15 +193,15 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/cavi-au.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cavi-au/Consent-O-Matic"><b>cavi-au/Consent-O-Matic</b></a><br><sub>Browser extension that automatically fills out cookie popups based on your preferences</sub></td>
-<td align="right"><b>4,374</b></td>
+<td align="right"><b>4,376</b></td>
 <td align="right">230</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/firecow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firecow/gitlab-ci-local"><b>firecow/gitlab-ci-local</b></a><br><sub>Tired of pushing to test your .gitlab-ci.yml?</sub></td>
-<td align="right"><b>4,193</b></td>
-<td align="right">226</td>
+<td align="right"><b>4,194</b></td>
+<td align="right">227</td>
 <td>TypeScript</td>
 </tr>
 <tr>

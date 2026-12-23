@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 811</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -871,17 +871,17 @@
 | 237 | [Salvador Martínez](https://github.com/SALVADORPOETA) <sub>&#64;SALVADORPOETA</sub> | **158** | 85 | <sub>Veracruz, Mexico</sub> |
 | 238 | [Juan Carlos Garcia Esquivel](https://github.com/jcmexdev) <sub>&#64;jcmexdev</sub> | **157** | 83 | <sub>Toluca, México</sub> |
 | 239 | [Absa Garcia](https://github.com/absagarcia) <sub>&#64;absagarcia</sub> | **157** | 18 | <sub>guadalajara, Jalisco, Mexico</sub> |
-| 240 | [Miguel Lopez-Montiel](https://github.com/mmontielpz) <sub>&#64;mmontielpz</sub> | **157** | 14 | <sub>Tijuana, Baja California</sub> |
-| 241 | [Daniel Armas Ramírez](https://github.com/daniel692a) <sub>&#64;daniel692a</sub> | **156** | 166 | <sub>CDMX</sub> |
-| 242 | [Oswaldo M. Anaya](https://github.com/Oswaldinho24k) <sub>&#64;Oswaldinho24k</sub> | **156** | 166 | <sub>Pachuca, Hidalgo, México</sub> |
-| 243 | [Maxime Chambreuil](https://github.com/max3903) <sub>&#64;max3903</sub> | **155** | 30 | <sub>Querétaro, México</sub> |
-| 244 | [Carlos Flores](https://github.com/carlos-ssh) <sub>&#64;carlos-ssh</sub> | **154** | 176 | <sub>Querétaro, Mx.</sub> |
+| 240 | [Daniel Armas Ramírez](https://github.com/daniel692a) <sub>&#64;daniel692a</sub> | **156** | 166 | <sub>CDMX</sub> |
+| 241 | [Oswaldo M. Anaya](https://github.com/Oswaldinho24k) <sub>&#64;Oswaldinho24k</sub> | **156** | 166 | <sub>Pachuca, Hidalgo, México</sub> |
+| 242 | [Maxime Chambreuil](https://github.com/max3903) <sub>&#64;max3903</sub> | **155** | 30 | <sub>Querétaro, México</sub> |
+| 243 | [Miguel Lopez-Montiel](https://github.com/mmontielpz) <sub>&#64;mmontielpz</sub> | **155** | 14 | <sub>Tijuana, Baja California</sub> |
+| 244 | [Jesús Vélez Santiago](https://github.com/jvelezmagic) <sub>&#64;jvelezmagic</sub> | **154** | 36 | <sub>Mexico</sub> |
 | 245 | [Jovanny](https://github.com/jovsz) <sub>&#64;jovsz</sub> | **154** | 9 | <sub>Tijuana</sub> |
-| 246 | [Pedro Flores Palmeros](https://github.com/pedropalmeros) <sub>&#64;pedropalmeros</sub> | **153** | 95 | <sub>México</sub> |
-| 247 | [Jesús Vélez Santiago](https://github.com/jvelezmagic) <sub>&#64;jvelezmagic</sub> | **153** | 36 | <sub>Mexico</sub> |
-| 248 | [Jonathan Eduardo García García](https://github.com/Jon2G) <sub>&#64;Jon2G</sub> | **151** | 171 | <sub>México - CDMX</sub> |
-| 249 | [Berenice Medel](https://github.com/bemesa21) <sub>&#64;bemesa21</sub> | **151** | 25 | <sub>Mexico City</sub> |
-| 250 | [David Gonzalez](https://github.com/byDagor) <sub>&#64;byDagor</sub> | **151** | 8 | <sub>Mexico</sub> |
+| 246 | [Carlos Flores](https://github.com/carlos-ssh) <sub>&#64;carlos-ssh</sub> | **153** | 176 | <sub>Querétaro, Mx.</sub> |
+| 247 | [Pedro Flores Palmeros](https://github.com/pedropalmeros) <sub>&#64;pedropalmeros</sub> | **153** | 95 | <sub>México</sub> |
+| 248 | [Berenice Medel](https://github.com/bemesa21) <sub>&#64;bemesa21</sub> | **151** | 25 | <sub>Mexico City</sub> |
+| 249 | [David Gonzalez](https://github.com/byDagor) <sub>&#64;byDagor</sub> | **151** | 8 | <sub>Mexico</sub> |
+| 250 | [Jonathan Eduardo García García](https://github.com/Jon2G) <sub>&#64;Jon2G</sub> | **150** | 171 | <sub>México - CDMX</sub> |
 
 </details>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,432 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

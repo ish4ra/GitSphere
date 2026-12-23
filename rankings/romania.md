@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 837</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 844</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -40,21 +40,21 @@
 <td align="right">🥉</td>
 <td><img src="https://github.com/eugenp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eugenp/tutorials"><b>eugenp/tutorials</b></a><br><sub>Getting Started with Spring Boot 3:</sub></td>
 <td align="right"><b>37,295</b></td>
-<td align="right">52,918</td>
+<td align="right">52,913</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/valinet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valinet/ExplorerPatcher"><b>valinet/ExplorerPatcher</b></a><br><sub>This project aims to enhance the working environment on Windows</sub></td>
-<td align="right"><b>34,604</b></td>
+<td align="right"><b>34,611</b></td>
 <td align="right">1,405</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ntdevlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntdevlabs/tiny11builder"><b>ntdevlabs/tiny11builder</b></a><br><sub>WinUI app for building smaller, customized Windows 11 images.</sub></td>
-<td align="right"><b>23,127</b></td>
-<td align="right">1,747</td>
+<td align="right"><b>23,145</b></td>
+<td align="right">1,749</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -74,14 +74,14 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/serbanghita.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serbanghita/Mobile-Detect"><b>serbanghita/Mobile-Detect</b></a><br><sub>Mobile&#95;Detect is a lightweight PHP class for detecting mobile devices (including tablets). It uses the User-Agent strin…</sub></td>
-<td align="right"><b>10,684</b></td>
+<td align="right"><b>10,686</b></td>
 <td align="right">2,577</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/ionuttbara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionuttbara/windows-defender-remover"><b>ionuttbara/windows-defender-remover</b></a><br><sub>A tool which is uses to remove Windows Defender in Windows 8.x, Windows 10 (every version) and Windows 11.</sub></td>
-<td align="right"><b>8,889</b></td>
+<td align="right"><b>8,892</b></td>
 <td align="right">554</td>
 <td>Batchfile</td>
 </tr>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/canvas-ui"><b>DavidHDev/canvas-ui</b></a><br><sub>A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.</sub></td>
-<td align="right"><b>6,027</b></td>
+<td align="right"><b>6,064</b></td>
 <td align="right">305</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/alin23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alin23/Lunar"><b>alin23/Lunar</b></a><br><sub>Intelligent adaptive brightness for your external monitors</sub></td>
-<td align="right"><b>5,751</b></td>
+<td align="right"><b>5,748</b></td>
 <td align="right">151</td>
 <td>Swift</td>
 </tr>
@@ -123,14 +123,14 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Bogdanp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bogdanp/dramatiq"><b>Bogdanp/dramatiq</b></a><br><sub>A fast and reliable background task processing library for Python 3.</sub></td>
-<td align="right"><b>5,345</b></td>
-<td align="right">391</td>
+<td align="right"><b>5,346</b></td>
+<td align="right">392</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/DavidHDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidHDev/vue-bits"><b>DavidHDev/vue-bits</b></a><br><sub>An open source collection of animated, interactive &amp; fully customizable Vue components for building stunning, memorable…</sub></td>
-<td align="right"><b>4,731</b></td>
+<td align="right"><b>4,735</b></td>
 <td align="right">189</td>
 <td>Vue</td>
 </tr>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/wmariuss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wmariuss/awesome-devops"><b>wmariuss/awesome-devops</b></a><br><sub>A curated list of awesome DevOps platforms, tools, practices and resources</sub></td>
-<td align="right"><b>4,495</b></td>
-<td align="right">1,120</td>
+<td align="right"><b>4,497</b></td>
+<td align="right">1,124</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -158,8 +158,8 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/bergside.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bergside/awesome-design-skills"><b>bergside/awesome-design-skills</b></a><br><sub>List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex…</sub></td>
-<td align="right"><b>4,133</b></td>
-<td align="right">394</td>
+<td align="right"><b>4,146</b></td>
+<td align="right">396</td>
 <td>—</td>
 </tr>
 <tr>
@@ -743,7 +743,7 @@
 | PowerShell | 3 | ▉ | 4.0k | #41 <a href="https://github.com/ntdevlabs/nano11">ntdevlabs/nano11</a> |
 | HTML | 3 | ▉ | 3.1k | #51 <a href="https://github.com/zalog/placeholder-loading">zalog/placeholder-loading</a> |
 | C++ | 3 | ▉ | 3.0k | #67 <a href="https://github.com/NytroRST/ShellcodeCompiler">NytroRST/ShellcodeCompiler</a> |
-| C# | 2 | ▋ | 24k | #5 <a href="https://github.com/ntdevlabs/tiny11builder">ntdevlabs/tiny11builder</a> |
+| C# | 2 | ▋ | 25k | #5 <a href="https://github.com/ntdevlabs/tiny11builder">ntdevlabs/tiny11builder</a> |
 | Vue | 2 | ▋ | 5.8k | #16 <a href="https://github.com/DavidHDev/vue-bits">DavidHDev/vue-bits</a> |
 | Rust | 2 | ▋ | 3.2k | #37 <a href="https://github.com/razvandimescu/numa">razvandimescu/numa</a> |
 | Go | 2 | ▋ | 2.1k | #74 <a href="https://github.com/bitpoke/mysql-operator">bitpoke/mysql-operator</a> |

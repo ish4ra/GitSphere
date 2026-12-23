@@ -30,7 +30,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 | 🥉 | 🇧🇷 <a href="./brazil.md">Brazil</a> | **733k** | ███▏ | <sub>&#64;gustavoguanabara · 119k</sub> |
 | 4 | 🇬🇧 <a href="./united-kingdom.md">United Kingdom</a> | **673k** | ██▉ | <sub>&#64;mattpocock · 61k</sub> |
 | 5 | 🇮🇳 <a href="./india.md">India</a> | **602k** | ██▌ | <sub>&#64;hiteshchoudhary · 62k</sub> |
-| 6 | 🇨🇦 <a href="./canada.md">Canada</a> | **457k** | ██ | <sub>&#64;wesbos · 37k</sub> |
+| 6 | 🇨🇦 <a href="./canada.md">Canada</a> | **457k** | █▉ | <sub>&#64;wesbos · 37k</sub> |
 | 7 | 🇩🇪 <a href="./germany.md">Germany</a> | **435k** | █▉ | <sub>&#64;schacon · 15k</sub> |
 | 8 | 🇯🇵 <a href="./japan.md">Japan</a> | **412k** | █▊ | <sub>&#64;antfu · 41k</sub> |
 | 9 | 🇸🇬 <a href="./singapore.md">Singapore</a> | **344k** | █▌ | <sub>&#64;yyx990803 · 111k</sub> |
@@ -155,7 +155,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 36 | 🇰🇭 [Cambodia](./cambodia.md) | 🟡 1,000 | 12k | <sub>&#64;DJ-Raven · 1.2k</sub> |
 | 37 | 🇰🇬 [Kyrgyzstan](./kyrgyzstan.md) | 🟡 1,000 | 10k | <sub>&#64;temirovazat · 2.2k</sub> |
 | 38 | 🇰🇼 [Kuwait](./kuwait.md) | 🟢 1,000 | 9.3k | <sub>&#64;NYAN-x-CAT · 3.2k</sub> |
-| 39 | 🇴🇲 [Oman](./oman.md) | 🟢 1,000 | 9.0k | <sub>&#64;Aslemammad · 894</sub> |
+| 39 | 🇴🇲 [Oman](./oman.md) | 🟢 1,000 | 8.8k | <sub>&#64;Aslemammad · 894</sub> |
 | 40 | 🇸🇾 [Syria](./syria.md) | 🟡 1,000 | 8.6k | <sub>&#64;meory101 · 727</sub> |
 | 41 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 1,000 | 7.5k | <sub>&#64;tortuvshin · 1.7k</sub> |
 | 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 5.3k | <sub>&#64;ken0225 · 428</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 559</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/mohammed-b-hassan"><img src="https://avatars.githubusercontent.com/u/49347700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammed-b-hassan"><b>Mohammed Hassan</b></a><br><sub>&#64;mohammed-b-hassan</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>152</b></td>
 <td align="right">28</td>
 <td><sub>Jordan</sub></td>
 </tr>
@@ -1609,7 +1609,7 @@
 | 951 | [Fuad Abuawad](https://github.com/fuad-bassam) <sub>&#64;fuad-bassam</sub> | **9** | 33 | <sub>Jordan - Amman</sub> |
 | 952 | [Muna](https://github.com/munaalshorman) <sub>&#64;munaalshorman</sub> | **9** | 32 | <sub>Amman-Jordan</sub> |
 | 953 | [Abd Al-Rahman Odeh](https://github.com/Abd-Mohammed) <sub>&#64;Abd-Mohammed</sub> | **9** | 31 | <sub>Jordan, Amman</sub> |
-| 954 | [abdalla](https://github.com/brullee) <sub>&#64;brullee</sub> | **9** | 29 | <sub>Amman, Jordan</sub> |
+| 954 | [abdalla](https://github.com/brullee) <sub>&#64;brullee</sub> | **9** | 30 | <sub>Amman, Jordan</sub> |
 | 955 | [Khadijah Saleh](https://github.com/k02s) <sub>&#64;k02s</sub> | **9** | 29 | <sub>Jordan</sub> |
 | 956 | [DaoudNazek](https://github.com/daoudnazek) <sub>&#64;daoudnazek</sub> | **9** | 27 | <sub>Amman-Jordan</sub> |
 | 957 | [Ibraheem Abuhadba](https://github.com/abuhadbaibraheem) <sub>&#64;abuhadbaibraheem</sub> | **9** | 24 | <sub>Amman, Jordan</sub> |

@@ -33,27 +33,27 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/PhilJay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilJay/MPAndroidChart"><b>PhilJay/MPAndroidChart</b></a><br><sub>A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts…</sub></td>
 <td align="right"><b>38,173</b></td>
-<td align="right">8,950</td>
+<td align="right">8,949</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/m1k1o.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m1k1o/neko"><b>m1k1o/neko</b></a><br><sub>A self hosted virtual browser that runs in docker and uses WebRTC.</sub></td>
-<td align="right"><b>22,841</b></td>
-<td align="right">1,685</td>
+<td align="right"><b>22,847</b></td>
+<td align="right">1,684</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/sandboxie-plus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sandboxie-plus/Sandboxie"><b>sandboxie-plus/Sandboxie</b></a><br><sub>Sandboxie Plus &amp; Classic</sub></td>
-<td align="right"><b>20,374</b></td>
+<td align="right"><b>20,390</b></td>
 <td align="right">2,137</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/enyo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enyo/dropzone"><b>enyo/dropzone</b></a><br><sub>Dropzone is an easy to use drag&#39;n&#39;drop library. It supports image previews and shows nice progress bars.</sub></td>
-<td align="right"><b>18,406</b></td>
+<td align="right"><b>18,405</b></td>
 <td align="right">3,217</td>
 <td>JavaScript</td>
 </tr>
@@ -67,15 +67,15 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/janpaepke.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janpaepke/ScrollMagic"><b>janpaepke/ScrollMagic</b></a><br><sub>The javascript library for magical scroll interactions.</sub></td>
-<td align="right"><b>14,965</b></td>
+<td align="right"><b>14,966</b></td>
 <td align="right">2,101</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/safing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/safing/portmaster"><b>safing/portmaster</b></a><br><sub>🏔 Love Freedom - ❌ Block Mass Surveillance</sub></td>
-<td align="right"><b>14,513</b></td>
-<td align="right">647</td>
+<td align="right"><b>14,524</b></td>
+<td align="right">648</td>
 <td>Go</td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/imsnif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imsnif/bandwhich"><b>imsnif/bandwhich</b></a><br><sub>Terminal bandwidth utilization tool</sub></td>
-<td align="right"><b>12,184</b></td>
+<td align="right"><b>12,189</b></td>
 <td align="right">354</td>
 <td>Rust</td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/MaterialDrawer"><b>mikepenz/MaterialDrawer</b></a><br><sub>The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design.</sub></td>
-<td align="right"><b>11,648</b></td>
+<td align="right"><b>11,649</b></td>
 <td align="right">2,005</td>
 <td>Kotlin</td>
 </tr>
@@ -123,36 +123,36 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/litedb-org.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/litedb-org/LiteDB"><b>litedb-org/LiteDB</b></a><br><sub>LiteDB - A .NET NoSQL Document Store in a single data file</sub></td>
-<td align="right"><b>9,498</b></td>
+<td align="right"><b>9,499</b></td>
 <td align="right">1,326</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/AppHouseKitchen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring"><b>AppHouseKitchen/AlDente-Battery&#95;Care&#95;and&#95;Monitoring</b></a><br><sub>Menu bar Tool to set Charge Limits and Prolong Battery Lifespan</sub></td>
-<td align="right"><b>9,268</b></td>
+<td align="right"><b>9,267</b></td>
 <td align="right">335</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/vendurehq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vendurehq/vendure"><b>vendurehq/vendure</b></a><br><sub>Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL</sub></td>
-<td align="right"><b>8,662</b></td>
-<td align="right">1,592</td>
+<td align="right"><b>8,664</b></td>
+<td align="right">1,595</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/mherrmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mherrmann/helium"><b>mherrmann/helium</b></a><br><sub>Lighter web automation with Python</sub></td>
-<td align="right"><b>8,340</b></td>
+<td align="right"><b>8,341</b></td>
 <td align="right">505</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/MrLesk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrLesk/Backlog.md"><b>MrLesk/Backlog.md</b></a><br><sub>Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem</sub></td>
-<td align="right"><b>7,820</b></td>
-<td align="right">528</td>
+<td align="right"><b>7,848</b></td>
+<td align="right">532</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -172,21 +172,21 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/Arthur-Ficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Arthur-Ficial/apfel"><b>Arthur-Ficial/apfel</b></a><br><sub>The free AI already on your Mac. CLI tool, OpenAI-compatible server, and interactive chat — all on-device via Apple Int…</sub></td>
-<td align="right"><b>6,678</b></td>
-<td align="right">255</td>
+<td align="right"><b>6,676</b></td>
+<td align="right">254</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/gsantner.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gsantner/markor"><b>gsantner/markor</b></a><br><sub>Text editor - Notes, ToDo &amp; Filemanager (for Android) - Markdown, todo.txt, plaintext, math, ..</sub></td>
-<td align="right"><b>6,613</b></td>
-<td align="right">592</td>
+<td align="right"><b>6,618</b></td>
+<td align="right">593</td>
 <td>Java</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/dehydrated-io.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dehydrated-io/dehydrated"><b>dehydrated-io/dehydrated</b></a><br><sub>ACME client implemented as a simple shell-script – just add water</sub></td>
-<td align="right"><b>6,265</b></td>
+<td align="right"><b>6,266</b></td>
 <td align="right">720</td>
 <td>Shell</td>
 </tr>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/pbek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pbek/QOwnNotes"><b>pbek/QOwnNotes</b></a><br><sub>QOwnNotes is a plain-text file notepad and todo-list manager with Markdown support and Nextcloud / ownCloud integration.</sub></td>
-<td align="right"><b>6,009</b></td>
+<td align="right"><b>6,013</b></td>
 <td align="right">492</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/win-acme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/win-acme/win-acme"><b>win-acme/win-acme</b></a><br><sub>Automate SSL/TLS certificates on Windows with ease</sub></td>
-<td align="right"><b>5,854</b></td>
+<td align="right"><b>5,855</b></td>
 <td align="right">870</td>
 <td>C#</td>
 </tr>
@@ -235,15 +235,15 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/kimai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kimai/kimai"><b>kimai/kimai</b></a><br><sub>Kimai is the #1 open-source time-tracking application. From freelancers to companies and organisations - everyone can m…</sub></td>
-<td align="right"><b>5,225</b></td>
-<td align="right">906</td>
+<td align="right"><b>5,226</b></td>
+<td align="right">908</td>
 <td>PHP</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/serratus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serratus/quaggaJS"><b>serratus/quaggaJS</b></a><br><sub>An advanced barcode-scanner written in JavaScript</sub></td>
 <td align="right"><b>5,202</b></td>
-<td align="right">960</td>
+<td align="right">961</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/rfjakob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rfjakob/gocryptfs"><b>rfjakob/gocryptfs</b></a><br><sub>Encrypted overlay filesystem written in Go</sub></td>
-<td align="right"><b>4,850</b></td>
+<td align="right"><b>4,853</b></td>
 <td align="right">311</td>
 <td>Go</td>
 </tr>
@@ -270,56 +270,56 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/markusschanta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/markusschanta/awesome-jupyter"><b>markusschanta/awesome-jupyter</b></a><br><sub>A curated list of awesome Jupyter projects, libraries and resources</sub></td>
-<td align="right"><b>4,710</b></td>
-<td align="right">480</td>
+<td align="right"><b>4,712</b></td>
+<td align="right">481</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/amantus-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amantus-ai/vibetunnel"><b>amantus-ai/vibetunnel</b></a><br><sub>Turn any browser into your terminal &amp; command your agents on the go.</sub></td>
-<td align="right"><b>4,709</b></td>
+<td align="right"><b>4,711</b></td>
 <td align="right">333</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/r0f1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r0f1/datascience"><b>r0f1/datascience</b></a><br><sub>Curated list of Python resources for data science.</sub></td>
-<td align="right"><b>4,703</b></td>
-<td align="right">731</td>
+<td align="right"><b>4,704</b></td>
+<td align="right">732</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/Dav1dde.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dav1dde/glad"><b>Dav1dde/glad</b></a><br><sub>Multi-Language Vulkan/GL/GLES/EGL/GLX/WGL Loader-Generator based on the official specs.</sub></td>
-<td align="right"><b>4,645</b></td>
+<td align="right"><b>4,646</b></td>
 <td align="right">515</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/mikepenz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikepenz/AboutLibraries"><b>mikepenz/AboutLibraries</b></a><br><sub>AboutLibraries automatically collects all dependencies and licenses of any gradle project (Kotlin MultiPlatform), and p…</sub></td>
-<td align="right"><b>4,533</b></td>
-<td align="right">621</td>
+<td align="right"><b>4,535</b></td>
+<td align="right">623</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/rfjakob.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rfjakob/earlyoom"><b>rfjakob/earlyoom</b></a><br><sub>earlyoom - Early OOM Daemon for Linux</sub></td>
-<td align="right"><b>4,462</b></td>
+<td align="right"><b>4,464</b></td>
 <td align="right">223</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/amannn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amannn/next-intl"><b>amannn/next-intl</b></a><br><sub>🌐 Internationalization (i18n) for Next.js</sub></td>
-<td align="right"><b>4,408</b></td>
-<td align="right">404</td>
+<td align="right"><b>4,409</b></td>
+<td align="right">405</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/nefarius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nefarius/ViGEmBus"><b>nefarius/ViGEmBus</b></a> <sub>archived</sub><br><sub>Windows kernel-mode driver emulating well-known USB game controllers.</sub></td>
-<td align="right"><b>4,217</b></td>
+<td align="right"><b>4,218</b></td>
 <td align="right">433</td>
 <td>C++</td>
 </tr>

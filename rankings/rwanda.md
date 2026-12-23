@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,8 +130,8 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/gracelungu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gracelungu/cosprite"><b>gracelungu/cosprite</b></a><br><sub>Cooperative sprite making with AI</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">17</td>
+<td align="right"><b>136</b></td>
+<td align="right">16</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/CyizereDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyizereDev/DAB_Solution"><b>CyizereDev/DAB&#95;Solution</b></a></td>
+<td align="right"><b>19</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/Divine-ui-009.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Divine-ui-009/Agaciro_web"><b>Divine-ui-009/Agaciro&#95;web</b></a><br><sub>Agaciro Ventures Shob web</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/EuniceAtete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EuniceAtete/Fashion-Page"><b>EuniceAtete/Fashion-Page</b></a><br><sub>A simple HTML + CSS website about fashion trends and some outfits...</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">0</td>
-<td>CSS</td>
 </tr>
 </tbody>
 </table>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 31 | ████████ | 2.4k | #1 <a href="https://github.com/DivinPrince/quickinbox">DivinPrince/quickinbox</a> |
-| JavaScript | 18 | ████▋ | 543 | #16 <a href="https://github.com/gracelungu/cosprite">gracelungu/cosprite</a> |
+| JavaScript | 19 | ████▉ | 564 | #16 <a href="https://github.com/gracelungu/cosprite">gracelungu/cosprite</a> |
 | Python | 11 | ██▉ | 475 | #19 <a href="https://github.com/API-Imperfect/django-real-estate">API-Imperfect/django-real-estate</a> |
 | Dart | 10 | ██▋ | 1.8k | #4 <a href="https://github.com/david-legend/foodybite">david-legend/foodybite</a> |
 | Rust | 4 | █ | 1.2k | #2 <a href="https://github.com/Gardner-zeynep06/telestream-wirecast-gear">Gardner-zeynep06/telestream-wirecast-ge…</a> |
@@ -744,9 +744,9 @@
 | Go | 2 | ▌ | 99 | #25 <a href="https://github.com/pacifiquem/awesome-go">pacifiquem/awesome-go</a> |
 | C++ | 2 | ▌ | 85 | #28 <a href="https://github.com/pacifiquem/awesome-algorithms">pacifiquem/awesome-algorithms</a> |
 | C | 2 | ▌ | 44 | #67 <a href="https://github.com/elpacificmb/alx-low_level_programming">elpacificmb/alx-low&#95;level&#95;programming</a> |
-| CSS | 2 | ▌ | 41 | #76 <a href="https://github.com/divinecharlotte/portifolio-setup">divinecharlotte/portifolio-setup</a> |
 | Jupyter Notebook | 1 | ▎ | 23 | #63 <a href="https://github.com/heyaudace/ml-bias-fairness">heyaudace/ml-bias-fairness</a> |
 | SCSS | 1 | ▎ | 23 | #64 <a href="https://github.com/WoComtoQC/wocomtoqc.github.io">WoComtoQC/wocomtoqc.github.io</a> |
+| CSS | 1 | ▎ | 22 | #76 <a href="https://github.com/divinecharlotte/portifolio-setup">divinecharlotte/portifolio-setup</a> |
 | Java | 1 | ▎ | 20 | #85 <a href="https://github.com/jazzybruno/Spring-Boot-Template">jazzybruno/Spring-Boot-Template</a> |
 | Swift | 1 | ▎ | 20 | #89 <a href="https://github.com/heloise-dot/waterapi">heloise-dot/waterapi</a> |
 | Shell | 1 | ▎ | 19 | #96 <a href="https://github.com/Alicade123/Linux---Shell---Scripting">Alicade123/Linux---Shell---Scripting</a> |
@@ -759,7 +759,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
-- 77 multi-repository owners are queued for expansion.
+- 75 multi-repository owners are queued for expansion.
 - **Location discovery:** term 8 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

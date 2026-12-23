@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/portugal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 871</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/complete-javascript-course"><b>jonasschmedtmann/complete-javascript-course</b></a><br><sub>Starter files, final projects, and FAQ for my Complete JavaScript course</sub></td>
-<td align="right"><b>17,292</b></td>
-<td align="right">17,370</td>
+<td align="right"><b>17,290</b></td>
+<td align="right">17,371</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/dwyl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dwyl/english-words"><b>dwyl/english-words</b></a><br><sub>:memo: A text file containing 479k English words for all your dictionary/word-based projects e.g: auto-completion / aut…</sub></td>
-<td align="right"><b>12,370</b></td>
+<td align="right"><b>12,368</b></td>
 <td align="right">2,007</td>
 <td>Python</td>
 </tr>
@@ -60,28 +60,28 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/jbaysolutions.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jbaysolutions/vue-grid-layout"><b>jbaysolutions/vue-grid-layout</b></a><br><sub>A draggable and resizable grid layout, for Vue.js.</sub></td>
-<td align="right"><b>7,395</b></td>
+<td align="right"><b>7,394</b></td>
 <td align="right">1,524</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/vasturiano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vasturiano/3d-force-graph"><b>vasturiano/3d-force-graph</b></a><br><sub>3D force-directed graph component using ThreeJS/WebGL</sub></td>
-<td align="right"><b>6,677</b></td>
-<td align="right">1,045</td>
+<td align="right"><b>6,702</b></td>
+<td align="right">1,048</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/filhodanuvem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/filhodanuvem/gitql"><b>filhodanuvem/gitql</b></a><br><sub>💊 A git query language</sub></td>
-<td align="right"><b>6,282</b></td>
-<td align="right">159</td>
+<td align="right"><b>6,281</b></td>
+<td align="right">160</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/nunomaduro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nunomaduro/phpinsights"><b>nunomaduro/phpinsights</b></a><br><sub>🔰 Instant PHP quality checks from your console</sub></td>
-<td align="right"><b>5,652</b></td>
+<td align="right"><b>5,653</b></td>
 <td align="right">298</td>
 <td>PHP</td>
 </tr>
@@ -96,28 +96,28 @@
 <td align="right">11</td>
 <td><img src="https://github.com/dpgaspar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dpgaspar/Flask-AppBuilder"><b>dpgaspar/Flask-AppBuilder</b></a><br><sub>Simple and rapid application development framework, built on top of Flask. includes detailed security, auto CRUD genera…</sub></td>
 <td align="right"><b>4,963</b></td>
-<td align="right">1,441</td>
+<td align="right">1,440</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/apocas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/apocas/dockerode"><b>apocas/dockerode</b></a><br><sub>Docker + Node = Dockerode (Node.js module for Docker&#39;s Remote API)</sub></td>
 <td align="right"><b>4,953</b></td>
-<td align="right">487</td>
+<td align="right">488</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/rawfilejson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rawfilejson/awesome-osint-arsenal"><b>rawfilejson/awesome-osint-arsenal</b></a><br><sub>OSINT &amp; recon toolkit // 100+ tools, one-command installer, SOCMINT, GEOINT, network recon, dark web, forensics &amp; more.</sub></td>
-<td align="right"><b>4,793</b></td>
-<td align="right">782</td>
+<td align="right"><b>4,809</b></td>
+<td align="right">783</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/jonasschmedtmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jonasschmedtmann/advanced-css-course"><b>jonasschmedtmann/advanced-css-course</b></a><br><sub>Starter files, final projects and FAQ for my Advanced CSS course</sub></td>
-<td align="right"><b>4,728</b></td>
-<td align="right">5,174</td>
+<td align="right"><b>4,727</b></td>
+<td align="right">5,172</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/andrew--r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrew--r/channels"><b>andrew--r/channels</b></a><br><sub>📺 A collection of useful YouTube channels for javascript developers and web designers</sub></td>
-<td align="right"><b>4,481</b></td>
+<td align="right"><b>4,482</b></td>
 <td align="right">420</td>
 <td>—</td>
 </tr>

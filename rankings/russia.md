@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/russia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 811</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/russia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 817</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,29 +25,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/ValdikSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ValdikSS/GoodbyeDPI"><b>ValdikSS/GoodbyeDPI</b></a><br><sub>GoodbyeDPI — Deep Packet Inspection circumvention utility (for Windows)</sub></td>
-<td align="right"><b>28,938</b></td>
+<td align="right"><b>28,936</b></td>
 <td align="right">2,277</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/stascorp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stascorp/rdpwrap"><b>stascorp/rdpwrap</b></a><br><sub>RDP Wrapper Library</sub></td>
-<td align="right"><b>17,083</b></td>
+<td align="right"><b>17,087</b></td>
 <td align="right">4,073</td>
 <td>Pascal</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/T8RIN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/T8RIN/ImageToolbox"><b>T8RIN/ImageToolbox</b></a><br><sub>🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools lik…</sub></td>
-<td align="right"><b>16,194</b></td>
-<td align="right">718</td>
+<td align="right"><b>16,207</b></td>
+<td align="right">720</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/yandexdataschool.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yandexdataschool/nlp_course"><b>yandexdataschool/nlp&#95;course</b></a><br><sub>YSDA course in Natural Language Processing</sub></td>
 <td align="right"><b>10,826</b></td>
-<td align="right">2,789</td>
+<td align="right">2,788</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/lorien.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lorien/awesome-web-scraping"><b>lorien/awesome-web-scraping</b></a><br><sub>List of libraries, tools and APIs for web scraping and data processing.</sub></td>
-<td align="right"><b>8,291</b></td>
+<td align="right"><b>8,294</b></td>
 <td align="right">1,001</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/ilyhalight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilyhalight/voice-over-translation"><b>ilyhalight/voice-over-translation</b></a><br><sub>Смотрите видео на другом языке с закадровым переводом и субтитрами в любом браузере</sub></td>
-<td align="right"><b>7,888</b></td>
+<td align="right"><b>7,891</b></td>
 <td align="right">470</td>
 <td>TypeScript</td>
 </tr>
@@ -95,21 +95,21 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/grishka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/grishka/NearDrop"><b>grishka/NearDrop</b></a><br><sub>An unofficial Google Nearby Share/Quick Share app for macOS</sub></td>
-<td align="right"><b>6,384</b></td>
+<td align="right"><b>6,385</b></td>
 <td align="right">251</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/enhorse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enhorse/java-interview"><b>enhorse/java-interview</b></a><br><sub>Вопросы и ответы к интервью Java разработчика</sub></td>
-<td align="right"><b>6,238</b></td>
+<td align="right"><b>6,239</b></td>
 <td align="right">2,035</td>
 <td>Batchfile</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/foxcpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foxcpp/maddy"><b>foxcpp/maddy</b></a><br><sub>✉️ Composable all-in-one mail server.</sub></td>
-<td align="right"><b>6,148</b></td>
+<td align="right"><b>6,150</b></td>
 <td align="right">349</td>
 <td>Go</td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/antonkomarev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonkomarev/github-profile-views-counter"><b>antonkomarev/github-profile-views-counter</b></a><br><sub>It counts how many times your GitHub profile has been viewed. Free cloud micro-service.</sub></td>
-<td align="right"><b>5,094</b></td>
+<td align="right"><b>5,093</b></td>
 <td align="right">428</td>
 <td>PHP</td>
 </tr>
@@ -179,15 +179,15 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/Aleksoid1978.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aleksoid1978/MPC-BE"><b>Aleksoid1978/MPC-BE</b></a><br><sub>MPC-BE – универсальный проигрыватель аудио и видеофайлов для операционной системы Windows.</sub></td>
-<td align="right"><b>4,863</b></td>
-<td align="right">231</td>
+<td align="right"><b>4,868</b></td>
+<td align="right">232</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/nsf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nsf/termbox-go"><b>nsf/termbox-go</b></a><br><sub>Pure Go termbox implementation</sub></td>
 <td align="right"><b>4,785</b></td>
-<td align="right">372</td>
+<td align="right">371</td>
 <td>Go</td>
 </tr>
 <tr>

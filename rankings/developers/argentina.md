@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 979</sub></a> |
+| <a href="../argentina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/argentina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/sammwyy"><img src="https://avatars.githubusercontent.com/u/44925968?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sammwyy"><b>Sammwy</b></a><br><sub>&#64;sammwyy</sub></td>
-<td align="right"><b>2,753</b></td>
+<td align="right"><b>2,752</b></td>
 <td align="right">294</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/maurosoria"><img src="https://avatars.githubusercontent.com/u/1757675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maurosoria"><b>Mauro Soria</b></a><br><sub>&#64;maurosoria</sub></td>
-<td align="right"><b>1,293</b></td>
+<td align="right"><b>1,294</b></td>
 <td align="right">4</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -911,10 +911,10 @@
 | 269 | [Flavia Daniela Reisenauer](https://github.com/flaviadanielareisenauer) <sub>&#64;flaviadanielareisenauer</sub> | **160** | 50 | <sub>Entre Rios, Argentina</sub> |
 | 270 | [Jordan Iralde](https://github.com/Jordan-Iralde) <sub>&#64;Jordan-Iralde</sub> | **160** | 28 | <sub>Cordoba, Argentina</sub> |
 | 271 | [Ernesto A. Cevasco](https://github.com/Not1Kairos) <sub>&#64;Not1Kairos</sub> | **159** | 25 | <sub>Argentina</sub> |
-| 272 | [Nicolás Díaz](https://github.com/N1CKWEB) <sub>&#64;N1CKWEB</sub> | **158** | 28 | <sub>Mendoza/Argentina</sub> |
-| 273 | [Lucas Zarandón](https://github.com/lucaszhh) <sub>&#64;lucaszhh</sub> | **158** | 12 | <sub>Mendoza, Argentina</sub> |
-| 274 | [Niv Sardi](https://github.com/xaiki) <sub>&#64;xaiki</sub> | **157** | 195 | <sub>Argentina</sub> |
-| 275 | [Felipe Sodré M. Barros](https://github.com/FelipeSBarros) <sub>&#64;FelipeSBarros</sub> | **157** | 91 | <sub>Posadas, Argentina</sub> |
+| 272 | [Lucas Zarandón](https://github.com/lucaszhh) <sub>&#64;lucaszhh</sub> | **158** | 12 | <sub>Mendoza, Argentina</sub> |
+| 273 | [Niv Sardi](https://github.com/xaiki) <sub>&#64;xaiki</sub> | **157** | 195 | <sub>Argentina</sub> |
+| 274 | [Felipe Sodré M. Barros](https://github.com/FelipeSBarros) <sub>&#64;FelipeSBarros</sub> | **157** | 91 | <sub>Posadas, Argentina</sub> |
+| 275 | [Nicolás Díaz](https://github.com/N1CKWEB) <sub>&#64;N1CKWEB</sub> | **157** | 28 | <sub>Mendoza/Argentina</sub> |
 | 276 | [Ignacio Fernandez](https://github.com/IgnacioFernandez1311) <sub>&#64;IgnacioFernandez1311</sub> | **157** | 14 | <sub>Argentina</sub> |
 | 277 | [Eugenia Inzaugarat](https://github.com/ugis22) <sub>&#64;ugis22</sub> | **157** | 3 | <sub>Argentina</sub> |
 | 278 | [IoTicos](https://github.com/ioticos) <sub>&#64;ioticos</sub> | **156** | 26 | <sub>Argentina</sub> |
@@ -923,10 +923,10 @@
 | 281 | [Ezequiel Alejandro Becerra](https://github.com/betzerra) <sub>&#64;betzerra</sub> | **154** | 41 | <sub>Buenos Aires</sub> |
 | 282 | [Leandro López](https://github.com/inkel) <sub>&#64;inkel</sub> | **152** | 144 | <sub>Buenos Aires, Argentina</sub> |
 | 283 | [Anto](https://github.com/xplshn) <sub>&#64;xplshn</sub> | **152** | 112 | <sub>Argentina</sub> |
-| 284 | [Flavio Coscarella](https://github.com/flaviocoscarella) <sub>&#64;flaviocoscarella</sub> | **151** | 76 | <sub>Buenos Aires, Argentina</sub> |
-| 285 | [Jesus Alz](https://github.com/Jesusalz) <sub>&#64;Jesusalz</sub> | **151** | 29 | <sub>Argentina</sub> |
-| 286 | [0xAN](https://github.com/kinrokinro) <sub>&#64;kinrokinro</sub> | **150** | 186 | <sub>Argentina</sub> |
-| 287 | [Juan Manuel Pérez](https://github.com/finiteautomata) <sub>&#64;finiteautomata</sub> | **150** | 84 | <sub>Argentina</sub> |
+| 284 | [Juan Manuel Pérez](https://github.com/finiteautomata) <sub>&#64;finiteautomata</sub> | **151** | 84 | <sub>Argentina</sub> |
+| 285 | [Flavio Coscarella](https://github.com/flaviocoscarella) <sub>&#64;flaviocoscarella</sub> | **151** | 76 | <sub>Buenos Aires, Argentina</sub> |
+| 286 | [Jesus Alz](https://github.com/Jesusalz) <sub>&#64;Jesusalz</sub> | **151** | 29 | <sub>Argentina</sub> |
+| 287 | [0xAN](https://github.com/kinrokinro) <sub>&#64;kinrokinro</sub> | **150** | 186 | <sub>Argentina</sub> |
 | 288 | [Mauricio Cerizza](https://github.com/mauricioCerizza) <sub>&#64;mauricioCerizza</sub> | **150** | 8 | <sub>Buenos Aires</sub> |
 | 289 | [Juan Pablo Ruiz Nicolini](https://github.com/TuQmano) <sub>&#64;TuQmano</sub> | **149** | 103 | <sub>Buenos Aires, Argentina</sub> |
 | 290 | [Mati Lopez](https://github.com/Nicolopez603) <sub>&#64;Nicolopez603</sub> | **149** | 49 | <sub>Argentina</sub> |

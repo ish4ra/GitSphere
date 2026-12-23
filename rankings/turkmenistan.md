@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TM.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/mxhm11cr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mxhm11cr/WSM"><b>mxhm11cr/WSM</b></a><br><sub>Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; mac…</sub></td>
-<td align="right"><b>8,163</b></td>
-<td align="right">521</td>
+<td align="right"><b>8,279</b></td>
+<td align="right">533</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 | Vue | 2 | █▎ | 28 | #22 <a href="https://github.com/orazchollaev/nuxt-feature-starter">orazchollaev/nuxt-feature-starter</a> |
 | Rust | 2 | █▎ | 23 | #30 <a href="https://github.com/vbauerster/kamp">vbauerster/kamp</a> |
 | Shell | 2 | █▎ | 18 | #28 <a href="https://github.com/c10udburst-discord/discord-rn-patcher">c10udburst-discord/discord-rn-patcher</a> |
-| C++ | 1 | ▋ | 8.2k | #1 <a href="https://github.com/mxhm11cr/WSM">mxhm11cr/WSM</a> |
+| C++ | 1 | ▋ | 8.3k | #1 <a href="https://github.com/mxhm11cr/WSM">mxhm11cr/WSM</a> |
 | Kotlin | 1 | ▋ | 26 | #15 <a href="https://github.com/c10udburst-discord/aliucord-plugins">c10udburst-discord/aliucord-plugins</a> |
 | C# | 1 | ▋ | 19 | #18 <a href="https://github.com/Dragon-0609/Yuki-Theme">Dragon-0609/Yuki-Theme</a> |
 | Vim Script | 1 | ▋ | 19 | #19 <a href="https://github.com/vbauerster/dotfiles">vbauerster/dotfiles</a> |

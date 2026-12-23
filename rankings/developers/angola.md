@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 815</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1002,7 +1002,7 @@
 | 360 | [Angolarti Lda](https://github.com/angolarti) <sub>&#64;angolarti</sub> | **19** | 106 | <sub>Luanda - Angola</sub> |
 | 361 | [Xavier Cabeto](https://github.com/XavierCabeto) <sub>&#64;XavierCabeto</sub> | **19** | 60 | <sub>Luanda</sub> |
 | 362 | [RookieToNinja](https://github.com/iamcelestino) <sub>&#64;iamcelestino</sub> | **19** | 57 | <sub>Angola</sub> |
-| 363 | [Claúdio Henriques](https://github.com/claudioafonsohenriques) <sub>&#64;claudioafonsohenriques</sub> | **19** | 28 | <sub>Luanda</sub> |
+| 363 | [Claúdio Henriques](https://github.com/claudioafonsohenriques) <sub>&#64;claudioafonsohenriques</sub> | **19** | 29 | <sub>Luanda</sub> |
 | 364 | [Dissoloquele Morais Bengui](https://github.com/Dissoloquele-Bengui) <sub>&#64;Dissoloquele-Bengui</sub> | **19** | 24 | <sub>Luanda, Angola</sub> |
 | 365 | [Ser Superior (SS)](https://github.com/marcioeduine) <sub>&#64;marcioeduine</sub> | **19** | 23 | <sub>Luanda, Angola</sub> |
 | 366 | [himori](https://github.com/himori123) <sub>&#64;himori123</sub> | **19** | 19 | <sub>Luanda/Angola</sub> |

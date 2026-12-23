@@ -9,8 +9,8 @@
 "users": [
   {"rank":1,"id":"U_kgDOCnc4rQ","login":"Kemalstudio","name":"Kemal Atayev","url":"https://github.com/Kemalstudio","avatarUrl":"https://avatars.githubusercontent.com/u/175585453?s=80&v=4","followers":253,"publicRepos":27,"location":"Turkmenistan / Ashgabat","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"MDQ6VXNlcjU3MTc1NDU2","login":"evgeniy-dammer","name":"Evgeniy Dammer","url":"https://github.com/evgeniy-dammer","avatarUrl":"https://avatars.githubusercontent.com/u/57175456?s=80&v=4","followers":161,"publicRepos":46,"location":"Ashgabat, Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
-  {"rank":3,"id":"U_kgDOBflE4A","login":"mxhm11cr","name":"Leminos","url":"https://github.com/mxhm11cr","avatarUrl":"https://avatars.githubusercontent.com/u/100222176?s=80&v=4","followers":155,"publicRepos":4,"location":"Balkan","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
-  {"rank":4,"id":"U_kgDOCVQ3Bg","login":"MaysaShad","name":null,"url":"https://github.com/MaysaShad","avatarUrl":"https://avatars.githubusercontent.com/u/156514054?s=80&v=4","followers":148,"publicRepos":16,"location":"Ashgabat","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
+  {"rank":3,"id":"U_kgDOBflE4A","login":"mxhm11cr","name":"Leminos","url":"https://github.com/mxhm11cr","avatarUrl":"https://avatars.githubusercontent.com/u/100222176?s=80&v=4","followers":157,"publicRepos":4,"location":"Balkan","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"},
+  {"rank":4,"id":"U_kgDOCVQ3Bg","login":"MaysaShad","name":null,"url":"https://github.com/MaysaShad","avatarUrl":"https://avatars.githubusercontent.com/u/156514054?s=80&v=4","followers":148,"publicRepos":16,"location":"Ashgabat","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
   {"rank":5,"id":"MDQ6VXNlcjY0NzQzNzE4","login":"saggeldi","name":"Shageldi Alyyew","url":"https://github.com/saggeldi","avatarUrl":"https://avatars.githubusercontent.com/u/64743718?s=80&v=4","followers":140,"publicRepos":208,"location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":6,"id":"U_kgDODhRPFg","login":"bridgecoresystems-cmd","name":"BridgeCore SYSTEMS","url":"https://github.com/bridgecoresystems-cmd","avatarUrl":"https://avatars.githubusercontent.com/u/236211990?s=80&v=4","followers":120,"publicRepos":2,"location":"Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":7,"id":"U_kgDOCblT8Q","login":"orazchollaev","name":"Oraznyýaz Çollaýew","url":"https://github.com/orazchollaev","avatarUrl":"https://avatars.githubusercontent.com/u/163140593?s=80&v=4","followers":104,"publicRepos":18,"location":"Turkmenistan, Ashgabat","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -801,8 +801,8 @@
   {"rank":792,"id":"U_kgDOCyuPGw","login":"yakynyol","name":"YakynYol","url":"https://github.com/yakynyol","avatarUrl":"https://avatars.githubusercontent.com/u/187404059?s=80&v=4","followers":0,"publicRepos":0,"location":"Ashgabat","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":793,"id":"MDQ6VXNlcjY4MTUxMDQx","login":"yazgeldi95","name":"Yazgeldi","url":"https://github.com/yazgeldi95","avatarUrl":"https://avatars.githubusercontent.com/u/68151041?s=80&v=4","followers":0,"publicRepos":0,"location":"Turkmenistan, Mary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "eb794e8589c8f896",
-"updatedAt": "2026-12-23T01:09:22.267Z",
+"contentHash": "1fa5d1483dc617b3",
+"updatedAt": "2026-12-23T01:47:59.635Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T01:09:22.267Z"
+"generatedAt": "2026-12-23T01:47:59.635Z"
 }

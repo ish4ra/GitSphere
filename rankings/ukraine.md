@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 778</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ukraine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/vadimdemedes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vadimdemedes/ink"><b>vadimdemedes/ink</b></a><br><sub>🌈 React for interactive command-line apps</sub></td>
-<td align="right"><b>40,412</b></td>
-<td align="right">1,080</td>
+<td align="right"><b>40,414</b></td>
+<td align="right">1,082</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/denysdovhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denysdovhan/wtfjs"><b>denysdovhan/wtfjs</b></a><br><sub>🤪 A list of funny and tricky JavaScript examples</sub></td>
-<td align="right"><b>37,684</b></td>
+<td align="right"><b>37,683</b></td>
 <td align="right">2,662</td>
 <td>JavaScript</td>
 </tr>
@@ -60,28 +60,28 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/YoutubeDownloader"><b>Tyrrrz/YoutubeDownloader</b></a><br><sub>Downloads videos and playlists from YouTube</sub></td>
-<td align="right"><b>16,951</b></td>
+<td align="right"><b>16,954</b></td>
 <td align="right">2,129</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/openchamber.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openchamber/openchamber"><b>openchamber/openchamber</b></a><br><sub>Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your o…</sub></td>
-<td align="right"><b>13,939</b></td>
-<td align="right">1,675</td>
+<td align="right"><b>13,973</b></td>
+<td align="right">1,685</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/Tyrrrz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tyrrrz/DiscordChatExporter"><b>Tyrrrz/DiscordChatExporter</b></a><br><sub>Saves Discord chat logs to a file</sub></td>
-<td align="right"><b>12,586</b></td>
-<td align="right">1,056</td>
+<td align="right"><b>12,589</b></td>
+<td align="right">1,055</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/retejs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/retejs/rete"><b>retejs/rete</b></a><br><sub>JavaScript framework for visual programming</sub></td>
-<td align="right"><b>12,339</b></td>
+<td align="right"><b>12,337</b></td>
 <td align="right">763</td>
 <td>TypeScript</td>
 </tr>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/platformio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/platformio/platformio-core"><b>platformio/platformio-core</b></a><br><sub>Your Gateway to Embedded Software Development Excellence :alien:</sub></td>
-<td align="right"><b>9,717</b></td>
-<td align="right">931</td>
+<td align="right"><b>9,718</b></td>
+<td align="right">932</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/vitalik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vitalik/django-ninja"><b>vitalik/django-ninja</b></a><br><sub>💨 Fast, Async-ready, Openapi, type hints based framework for building APIs</sub></td>
-<td align="right"><b>9,268</b></td>
+<td align="right"><b>9,269</b></td>
 <td align="right">632</td>
 <td>Python</td>
 </tr>
@@ -130,15 +130,15 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/glushchenko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glushchenko/fsnotes"><b>glushchenko/fsnotes</b></a><br><sub>Fast Markdown note-taking app for Mac and iPhone</sub></td>
-<td align="right"><b>7,649</b></td>
-<td align="right">598</td>
+<td align="right"><b>7,650</b></td>
+<td align="right">597</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/Mak5er.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mak5er/AirCard"><b>Mak5er/AirCard</b></a><br><sub>Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required)</sub></td>
-<td align="right"><b>7,403</b></td>
-<td align="right">541</td>
+<td align="right"><b>7,411</b></td>
+<td align="right">542</td>
 <td>Swift</td>
 </tr>
 <tr>
@@ -158,35 +158,35 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/werman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/werman/noise-suppression-for-voice"><b>werman/noise-suppression-for-voice</b></a><br><sub>Noise suppression plugin based on Xiph&#39;s RNNoise</sub></td>
-<td align="right"><b>7,045</b></td>
-<td align="right">315</td>
+<td align="right"><b>7,049</b></td>
+<td align="right">316</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/mishakorzik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mishakorzik/AllHackingTools"><b>mishakorzik/AllHackingTools</b></a><br><sub>All-in-One Hacking Tools For Hackers! And more hacking tools! For termux.</sub></td>
-<td align="right"><b>6,708</b></td>
-<td align="right">1,085</td>
+<td align="right"><b>6,713</b></td>
+<td align="right">1,086</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/denysdovhan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/denysdovhan/bash-handbook"><b>denysdovhan/bash-handbook</b></a><br><sub>:book: For those who wanna learn Bash</sub></td>
-<td align="right"><b>6,095</b></td>
+<td align="right"><b>6,096</b></td>
 <td align="right">756</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/olexale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olexale/flutter_roadmap"><b>olexale/flutter&#95;roadmap</b></a><br><sub>Highly Subjective Roadmap to Flutter Development</sub></td>
-<td align="right"><b>5,936</b></td>
+<td align="right"><b>5,935</b></td>
 <td align="right">773</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/Devlight.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devlight/InfiniteCycleViewPager"><b>Devlight/InfiniteCycleViewPager</b></a><br><sub>Infinite cycle ViewPager with two-way orientation and interactive effect.</sub></td>
-<td align="right"><b>5,667</b></td>
+<td align="right"><b>5,666</b></td>
 <td align="right">815</td>
 <td>Java</td>
 </tr>
@@ -194,13 +194,13 @@
 <td align="right">25</td>
 <td><img src="https://github.com/leits.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leits/MeetingBar"><b>leits/MeetingBar</b></a><br><sub>🇺🇦 Your meetings at your fingertips in the macOS menu bar</sub></td>
 <td align="right"><b>5,434</b></td>
-<td align="right">320</td>
+<td align="right">321</td>
 <td>Swift</td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/Yalantis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yalantis/Koloda"><b>Yalantis/Koloda</b></a><br><sub>KolodaView is a class designed to simplify the implementation of Tinder like cards on iOS.</sub></td>
-<td align="right"><b>5,382</b></td>
+<td align="right"><b>5,380</b></td>
 <td align="right">800</td>
 <td>Swift</td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/foobnix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foobnix/LibreraReader"><b>foobnix/LibreraReader</b></a><br><sub>Book Reader for Android</sub></td>
-<td align="right"><b>5,175</b></td>
+<td align="right"><b>5,181</b></td>
 <td align="right">492</td>
 <td>C</td>
 </tr>
@@ -235,28 +235,28 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/slvDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/slvDev/esp32-ai"><b>slvDev/esp32-ai</b></a></td>
-<td align="right"><b>4,785</b></td>
+<td align="right"><b>4,787</b></td>
 <td align="right">650</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/graphql-apis"><b>APIs-guru/graphql-apis</b></a><br><sub>📜 A collective list of public GraphQL APIs</sub></td>
-<td align="right"><b>4,707</b></td>
+<td align="right"><b>4,706</b></td>
 <td align="right">351</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/tucnak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tucnak/telebot"><b>tucnak/telebot</b></a><br><sub>Telebot is a Telegram bot framework in Go.</sub></td>
-<td align="right"><b>4,656</b></td>
+<td align="right"><b>4,657</b></td>
 <td align="right">522</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/APIs-guru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/APIs-guru/openapi-directory"><b>APIs-guru/openapi-directory</b></a><br><sub>🌐 Wikipedia for Web APIs. Directory of REST API definitions in OpenAPI 2.0/3.x format</sub></td>
-<td align="right"><b>4,642</b></td>
+<td align="right"><b>4,643</b></td>
 <td align="right">782</td>
 <td>—</td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/brocoders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brocoders/nestjs-boilerplate"><b>brocoders/nestjs-boilerplate</b></a><br><sub>NestJS boilerplate. Auth, TypeORM, Mongoose, Postgres, MongoDB, Mailing, I18N, Docker.</sub></td>
-<td align="right"><b>4,436</b></td>
+<td align="right"><b>4,437</b></td>
 <td align="right">959</td>
 <td>TypeScript</td>
 </tr>

@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <a href="./south-america.md">🌎 South America</a> · <a href="./oceania.md">🌏 Oceania</a> · <b>🧊 Antarctica</b></sub>
 
-| <a href="./antarctica.md#-top-repositories-in-antarctica">⭐<br><sub>Repositories</sub><br><sub>418 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-developers-in-antarctica">👥<br><sub>Developers</sub><br><sub>1,063 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-contributors-in-antarctica">🔥<br><sub>Contributors</sub><br><sub>524 ranked · 5 countries</sub></a> |
+| <a href="./antarctica.md#-top-repositories-in-antarctica">⭐<br><sub>Repositories</sub><br><sub>418 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-developers-in-antarctica">👥<br><sub>Developers</sub><br><sub>1,063 ranked · 5 countries</sub></a> | <a href="./antarctica.md#-top-contributors-in-antarctica">🔥<br><sub>Contributors</sub><br><sub>525 ranked · 5 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -23,10 +23,10 @@
 
 | # | Repository | ★ Stars | Language | Country |
 | --: | :-- | --: | :-- | :-- |
-| 🥇 | <img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a> | <b>17,714</b> | C++ | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 🥇 | <img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/Marlin"><b>MarlinFirmware/Marlin</b></a> | <b>17,715</b> | C++ | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 🥈 | <img src="https://github.com/r-lyeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/r-lyeh/single_file_libs"><b>r-lyeh/single&#95;file&#95;libs</b></a> | <b>10,049</b> | — | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 🥉 | <img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite"><b>ublue-os/bazzite</b></a> | <b>9,516</b> | Just | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
-| 4 | <img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a> | <b>6,336</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 🥉 | <img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite"><b>ublue-os/bazzite</b></a> | <b>9,522</b> | Just | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
+| 4 | <img src="https://github.com/FxEmbed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FxEmbed/FxEmbed"><b>FxEmbed/FxEmbed</b></a> | <b>6,415</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 5 | <img src="https://github.com/rustformers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rustformers/llm"><b>rustformers/llm</b></a> <sub>archived</sub> | <b>6,138</b> | Rust | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 6 | <img src="https://github.com/lingdojo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lingdojo/kana-dojo"><b>lingdojo/kana-dojo</b></a> | <b>4,041</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
 | 7 | <img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/octopus"><b>bestruirui/octopus</b></a> | <b>2,769</b> | TypeScript | 🇦🇶 <a href="../antarctica.md">Antarctica</a> |
@@ -70,7 +70,7 @@ Every country of Antarctica side by side. Select a count to open that ranking; t
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇦🇶 <a href="../antarctica.md">Antarctica</a> | 🟢 <a href="../antarctica.md">100</a> | 93k | 🟢 <a href="../developers/antarctica.md">1,000</a> | 🟡 <a href="../contributors/antarctica.md">504</a> |
+| 🇦🇶 <a href="../antarctica.md">Antarctica</a> | 🟢 <a href="../antarctica.md">100</a> | 94k | 🟢 <a href="../developers/antarctica.md">1,000</a> | 🟡 <a href="../contributors/antarctica.md">505</a> |
 | 🇬🇸 <a href="../south-georgia-south-sandwich-islands.md">South Georgia &amp; South Sandwich Islands</a> | 🟢 <a href="../south-georgia-south-sandwich-islands.md">97</a> | 1.1k | 🟢 <a href="../developers/south-georgia-south-sandwich-islands.md">15</a> | 🟢 <a href="../contributors/south-georgia-south-sandwich-islands.md">3</a> |
 | 🇭🇲 <a href="../heard-mcdonald-islands.md">Heard &amp; McDonald Islands</a> | 🟢 <a href="../heard-mcdonald-islands.md">100</a> | 295 | 🟢 <a href="../developers/heard-mcdonald-islands.md">13</a> | 🟢 <a href="../contributors/heard-mcdonald-islands.md">8</a> |
 | 🇧🇻 <a href="../bouvet-island.md">Bouvet Island</a> | 🟢 <a href="../bouvet-island.md">73</a> | 159 | 🟢 <a href="../developers/bouvet-island.md">18</a> | 🟢 <a href="../contributors/bouvet-island.md">5</a> |

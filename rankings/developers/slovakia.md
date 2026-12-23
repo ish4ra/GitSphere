@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 792</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 801</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -339,30 +339,30 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/miroslav-reiter"><img src="https://avatars.githubusercontent.com/u/24510943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslav-reiter"><b>Miroslav Reiter</b></a><br><sub>&#64;miroslav-reiter</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">128</td>
+<td><sub>Bratislava</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/amosbastian"><img src="https://avatars.githubusercontent.com/u/9199433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amosbastian"><b>Amos Bastian</b></a><br><sub>&#64;amosbastian</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">59</td>
 <td><sub>Banska Bystrica, Slovakia</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
-<td><a href="https://github.com/miroslav-reiter"><img src="https://avatars.githubusercontent.com/u/24510943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miroslav-reiter"><b>Miroslav Reiter</b></a><br><sub>&#64;miroslav-reiter</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">128</td>
-<td><sub>Bratislava</sub></td>
-</tr>
-<tr>
 <td align="right">48</td>
-<td><a href="https://github.com/JakeBrakes1"><img src="https://avatars.githubusercontent.com/u/133702652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JakeBrakes1"><b>JakeBrakes</b></a><br><sub>&#64;JakeBrakes1</sub></td>
-<td align="right"><b>154</b></td>
-<td align="right">4</td>
+<td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">0</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/z4palovac1"><img src="https://avatars.githubusercontent.com/u/207080217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/z4palovac1"><b>Dante Basilio</b></a><br><sub>&#64;z4palovac1</sub></td>
+<td><a href="https://github.com/JakeBrakes1"><img src="https://avatars.githubusercontent.com/u/133702652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JakeBrakes1"><b>JakeBrakes</b></a><br><sub>&#64;JakeBrakes1</sub></td>
 <td align="right"><b>154</b></td>
-<td align="right">0</td>
+<td align="right">4</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -1677,7 +1677,7 @@
 | Poprad | 4 | ▏ | #88 <a href="https://github.com/mireq">&#64;mireq</a> |
 | Martin | 4 | ▏ | #366 <a href="https://github.com/martinkrcho">&#64;martinkrcho</a> |
 | Bratislava Slovakia | 3 | ▏ | #20 <a href="https://github.com/haad">&#64;haad</a> |
-| Banska Bystrica | 3 | ▏ | #46 <a href="https://github.com/amosbastian">&#64;amosbastian</a> |
+| Banska Bystrica | 3 | ▏ | #47 <a href="https://github.com/amosbastian">&#64;amosbastian</a> |
 | Prešov | 3 | ▏ | #220 <a href="https://github.com/vzahradnik">&#64;vzahradnik</a> |
 | Presov | 3 | ▏ | #287 <a href="https://github.com/ptrstovka">&#64;ptrstovka</a> |
 | Bratislava - Slovakia | 3 | ▏ | #883 <a href="https://github.com/chungngoops">&#64;chungngoops</a> |

@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/jailctf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jailctf/challenges-2026"><b>jailctf/challenges-2026</b></a><br><sub>challenges-2026</sub></td>
-<td align="right"><b>8</b></td>
+<td align="right"><b>7</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
@@ -713,7 +713,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 36 | ████████ | 15 | #11 <a href="https://github.com/zukijourney/api-docs">zukijourney/api-docs</a> |
 | HTML | 23 | █████▏ | 12 | #13 <a href="https://github.com/jailctf/dependency-map">jailctf/dependency-map</a> |
-| Python | 10 | ██▎ | 408 | #2 <a href="https://github.com/jailctf/pyjailbreaker">jailctf/pyjailbreaker</a> |
+| Python | 10 | ██▎ | 407 | #2 <a href="https://github.com/jailctf/pyjailbreaker">jailctf/pyjailbreaker</a> |
 | PHP | 7 | █▌ | 4 | #14 <a href="https://github.com/CGHMN/Signup">CGHMN/Signup</a> |
 | TypeScript | 2 | ▌ | 3 | #16 <a href="https://github.com/zukijourney/archives">zukijourney/archives</a> |
 | JavaScript | 2 | ▌ | 2 | #20 <a href="https://github.com/Voblit/Population_weatherscan">Voblit/Population&#95;weatherscan</a> |

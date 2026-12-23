@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 539</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/republic-of-the-congo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 542</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -59,17 +59,17 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Licence-SXOS-GRATUITE"><b>chronoss09/Licence-SXOS-GRATUITE</b></a><br><sub>Cette page sera consacrée aux licences SXOS Gratuite que tout le monde voudra partagé avec tout le monde !!!</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">18</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><img src="https://github.com/Josephbakulikira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Josephbakulikira/Cloth-Simulation-With-python---Verlet-Integration"><b>Josephbakulikira/Cloth-Simulation-With-python---Verlet-Integration</b></a></td>
 <td align="right"><b>45</b></td>
 <td align="right">4</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/chronoss09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chronoss09/Licence-SXOS-GRATUITE"><b>chronoss09/Licence-SXOS-GRATUITE</b></a><br><sub>Cette page sera consacrée aux licences SXOS Gratuite que tout le monde voudra partagé avec tout le monde !!!</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">18</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">8</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 38 | ████████ | 779 | #2 <a href="https://github.com/sufeidechabei/gluon-mobilenet-yolov3">sufeidechabei/gluon-mobilenet-yolov3</a> |
 | JavaScript | 13 | ██▊ | 187 | #8 <a href="https://github.com/Osiris-Balonga/wobbi">Osiris-Balonga/wobbi</a> |
-| No language detected | 11 | ██▍ | 364 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
+| No language detected | 11 | ██▍ | 363 | #1 <a href="https://github.com/chronoss09/GoldHen-Cheats-PKG">chronoss09/GoldHen-Cheats-PKG</a> |
 | CSS | 10 | ██▏ | 104 | #37 <a href="https://github.com/Osiris-Balonga/meteo-brazzaville">Osiris-Balonga/meteo-brazzaville</a> |
 | HTML | 10 | ██▏ | 99 | #51 <a href="https://github.com/IMA-WorldHealth/bhima-1.X">IMA-WorldHealth/bhima-1.X</a> |
 | TypeScript | 5 | █ | 59 | #32 <a href="https://github.com/Osiris-Balonga/docn-ui">Osiris-Balonga/docn-ui</a> |

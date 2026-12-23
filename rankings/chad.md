@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><img src="https://github.com/0xIntuition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xIntuition/intuition-ts"><b>0xIntuition/intuition-ts</b></a><br><sub>Intuition Typescript monorepo.</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">13</td>
+<td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>

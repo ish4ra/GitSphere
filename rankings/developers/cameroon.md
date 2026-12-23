@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 872</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 880</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -793,7 +793,7 @@
 | 159 | [Frunwi](https://github.com/mugri-ndeh) <sub>&#64;mugri-ndeh</sub> | **38** | 45 | <sub>Cameroon</sub> |
 | 160 | [Mael FOSSO](https://github.com/maelfosso) <sub>&#64;maelfosso</sub> | **37** | 171 | <sub>Yaounde, Cameroon</sub> |
 | 161 | [Tafang Joshua](https://github.com/tafodinho) <sub>&#64;tafodinho</sub> | **37** | 113 | <sub>Buea, Cameroon</sub> |
-| 162 | [glennfaison](https://github.com/glennfaison) <sub>&#64;glennfaison</sub> | **37** | 27 | <sub>Douala, Cameroon</sub> |
+| 162 | [glennfaison](https://github.com/glennfaison) <sub>&#64;glennfaison</sub> | **37** | 28 | <sub>Douala, Cameroon</sub> |
 | 163 | [Mr Isaac](https://github.com/M-Isaac-lab) <sub>&#64;M-Isaac-lab</sub> | **37** | 26 | <sub>Cameroon</sub> |
 | 164 | [Tata Brian David Kongnyuy](https://github.com/kongnyuy) <sub>&#64;kongnyuy</sub> | **37** | 4 | <sub>Yaounde, Cameroon</sub> |
 | 165 | [Fitz Gerald](https://github.com/fitz95) <sub>&#64;fitz95</sub> | **36** | 63 | <sub>Yaoundé Cameroon</sub> |

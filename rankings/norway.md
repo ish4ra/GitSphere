@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/norway.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 889</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/norway.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 898</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/yabai"><b>asmvik/yabai</b></a><br><sub>A tiling window manager for macOS based on binary space partitioning</sub></td>
-<td align="right"><b>29,923</b></td>
+<td align="right"><b>29,925</b></td>
 <td align="right">852</td>
 <td>C</td>
 </tr>
@@ -53,15 +53,15 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/AndyMik90.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyMik90/Aperant"><b>AndyMik90/Aperant</b></a><br><sub>Autonomous multi-session AI coding</sub></td>
-<td align="right"><b>14,633</b></td>
-<td align="right">1,866</td>
+<td align="right"><b>14,635</b></td>
+<td align="right">1,864</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/Unleash.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Unleash/unleash"><b>Unleash/unleash</b></a><br><sub>Open-source feature management platform</sub></td>
-<td align="right"><b>14,404</b></td>
-<td align="right">937</td>
+<td align="right"><b>14,406</b></td>
+<td align="right">938</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -75,14 +75,14 @@
 <td align="right">8</td>
 <td><img src="https://github.com/highcharts.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/highcharts/highcharts"><b>highcharts/highcharts</b></a><br><sub>Highcharts JS, the JavaScript charting framework</sub></td>
 <td align="right"><b>12,508</b></td>
-<td align="right">3,876</td>
+<td align="right">3,878</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/kmaasrud.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmaasrud/awesome-obsidian"><b>kmaasrud/awesome-obsidian</b></a><br><sub>🕶️ Awesome stuff for Obsidian</sub></td>
-<td align="right"><b>9,607</b></td>
-<td align="right">439</td>
+<td align="right"><b>9,608</b></td>
+<td align="right">440</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -95,15 +95,15 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/asmvik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asmvik/skhd"><b>asmvik/skhd</b></a><br><sub>Simple hotkey daemon for macOS</sub></td>
-<td align="right"><b>8,182</b></td>
-<td align="right">240</td>
+<td align="right"><b>8,181</b></td>
+<td align="right">238</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/bensadeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bensadeh/tailspin"><b>bensadeh/tailspin</b></a><br><sub>🌀 A log file highlighter</sub></td>
-<td align="right"><b>8,134</b></td>
-<td align="right">151</td>
+<td align="right"><b>8,133</b></td>
+<td align="right">152</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/karlstav.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/karlstav/cava"><b>karlstav/cava</b></a><br><sub>Cross-platform Audio Visualizer</sub></td>
-<td align="right"><b>6,600</b></td>
+<td align="right"><b>6,602</b></td>
 <td align="right">307</td>
 <td>C</td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/lervag.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lervag/vimtex"><b>lervag/vimtex</b></a><br><sub>VimTeX: A modern Vim and neovim filetype plugin for LaTeX files.</sub></td>
-<td align="right"><b>6,427</b></td>
+<td align="right"><b>6,426</b></td>
 <td align="right">423</td>
 <td>TeX</td>
 </tr>
@@ -172,21 +172,21 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/mifi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mifi/editly"><b>mifi/editly</b></a><br><sub>Slick, declarative command line video editing &amp; API</sub></td>
-<td align="right"><b>5,686</b></td>
+<td align="right"><b>5,687</b></td>
 <td align="right">404</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/onmyway133.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onmyway133/awesome-ios-animation"><b>onmyway133/awesome-ios-animation</b></a><br><sub>:umbrella: A collection of iOS animation repos</sub></td>
-<td align="right"><b>5,454</b></td>
+<td align="right"><b>5,453</b></td>
 <td align="right">557</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/onmyway133.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onmyway133/awesome-ios-architecture"><b>onmyway133/awesome-ios-architecture</b></a><br><sub>:japanese&#95;castle: Better ways to structure iOS apps</sub></td>
-<td align="right"><b>5,270</b></td>
+<td align="right"><b>5,269</b></td>
 <td align="right">518</td>
 <td>—</td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/rakshasa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rakshasa/rtorrent"><b>rakshasa/rtorrent</b></a><br><sub>rTorrent BitTorrent client</sub></td>
-<td align="right"><b>4,907</b></td>
+<td align="right"><b>4,908</b></td>
 <td align="right">488</td>
 <td>C++</td>
 </tr>
@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><img src="https://github.com/atlemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atlemo/SubtlePatterns"><b>atlemo/SubtlePatterns</b></a><br><sub>All the patterns</sub></td>
-<td align="right"><b>4,812</b></td>
+<td align="right"><b>4,811</b></td>
 <td align="right">427</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/mikke89.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikke89/RmlUi"><b>mikke89/RmlUi</b></a><br><sub>RmlUi - The HTML/CSS User Interface library evolved</sub></td>
-<td align="right"><b>4,756</b></td>
+<td align="right"><b>4,759</b></td>
 <td align="right">532</td>
 <td>C++</td>
 </tr>
@@ -249,21 +249,21 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/khellang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khellang/Scrutor"><b>khellang/Scrutor</b></a><br><sub>Assembly scanning and decoration extensions for Microsoft.Extensions.DependencyInjection</sub></td>
-<td align="right"><b>4,359</b></td>
+<td align="right"><b>4,360</b></td>
 <td align="right">281</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/arnegiacomo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arnegiacomo/fugleramme"><b>arnegiacomo/fugleramme</b></a><br><sub>Bird frame for Raspberry Pi or your homelab - real-time bird detection by audio, fully local AI, rendered as real, hand…</sub></td>
-<td align="right"><b>4,226</b></td>
-<td align="right">191</td>
+<td align="right"><b>4,229</b></td>
+<td align="right">194</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/sdushantha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdushantha/tmpmail"><b>sdushantha/tmpmail</b></a><br><sub>A temporary email right from your terminal written in POSIX sh</sub></td>
-<td align="right"><b>4,197</b></td>
+<td align="right"><b>4,196</b></td>
 <td align="right">166</td>
 <td>Shell</td>
 </tr>
@@ -744,7 +744,7 @@
 | Go | 4 | ██▋ | 18k | #10 <a href="https://github.com/prasmussen/gdrive">prasmussen/gdrive</a> |
 | C++ | 4 | ██▋ | 14k | #26 <a href="https://github.com/rakshasa/rtorrent">rakshasa/rtorrent</a> |
 | C# | 3 | ██ | 11k | #33 <a href="https://github.com/khellang/Scrutor">khellang/Scrutor</a> |
-| TeX | 2 | █▍ | 9.2k | #20 <a href="https://github.com/lervag/vimtex">lervag/vimtex</a> |
+| TeX | 2 | █▍ | 9.1k | #20 <a href="https://github.com/lervag/vimtex">lervag/vimtex</a> |
 | Emacs Lisp | 2 | █▍ | 4.3k | #66 <a href="https://github.com/magnars/multiple-cursors.el">magnars/multiple-cursors.el</a> |
 | Vue | 1 | ▋ | 20k | #4 <a href="https://github.com/tipsy/profile-summary-for-github">tipsy/profile-summary-for-github</a> |
 | CSS | 1 | ▋ | 9.6k | #9 <a href="https://github.com/kmaasrud/awesome-obsidian">kmaasrud/awesome-obsidian</a> |
