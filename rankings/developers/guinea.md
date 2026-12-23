@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/moudjames23"><img src="https://avatars.githubusercontent.com/u/14292246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moudjames23"><b>Mamoudou Diallo</b></a><br><sub>&#64;moudjames23</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>27</b></td>
 <td align="right">13</td>
 <td><sub>Guinea</sub></td>
 </tr>

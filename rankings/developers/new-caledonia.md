@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/a-thomas"><img src="https://avatars.githubusercontent.com/u/524769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/a-thomas"><b>Alexandre THOMAS</b></a><br><sub>&#64;a-thomas</sub></td>
-<td align="right"><b>99</b></td>
+<td align="right"><b>98</b></td>
 <td align="right">29</td>
 <td><sub>Nouvelle-Calédonie</sub></td>
 </tr>

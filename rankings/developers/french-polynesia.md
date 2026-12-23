@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;780 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PF.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>173</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;779 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PF.json">JSON</a>
 
 </div>
 
@@ -171,16 +171,16 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/MartinBINARD"><img src="https://avatars.githubusercontent.com/u/78610464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MartinBINARD"><b>Martin Binard</b></a><br><sub>&#64;MartinBINARD</sub></td>
+<td><a href="https://github.com/lauramikula"><img src="https://avatars.githubusercontent.com/u/42273914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauramikula"><b>Laura Mikula</b></a><br><sub>&#64;lauramikula</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">59</td>
+<td align="right">7</td>
 <td><sub>Tahiti, French Polynesia</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/lauramikula"><img src="https://avatars.githubusercontent.com/u/42273914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauramikula"><b>Laura Mikula</b></a><br><sub>&#64;lauramikula</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">7</td>
+<td><a href="https://github.com/MartinBINARD"><img src="https://avatars.githubusercontent.com/u/78610464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MartinBINARD"><b>Martin Binard</b></a><br><sub>&#64;MartinBINARD</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">59</td>
 <td><sub>Tahiti, French Polynesia</sub></td>
 </tr>
 <tr>

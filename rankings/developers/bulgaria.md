@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 951</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 957</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/krasimir"><img src="https://avatars.githubusercontent.com/u/528677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krasimir"><b>Krasimir Tsonev</b></a><br><sub>&#64;krasimir</sub></td>
-<td align="right"><b>2,049</b></td>
+<td align="right"><b>2,048</b></td>
 <td align="right">228</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
@@ -466,14 +466,14 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/wqweto"><img src="https://avatars.githubusercontent.com/u/987963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wqweto"><b>Vladimir Vissoultchev</b></a><br><sub>&#64;wqweto</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>256</b></td>
 <td align="right">84</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/Stradivario"><img src="https://avatars.githubusercontent.com/u/19847933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stradivario"><b>Kristiqn Tachev</b></a><br><sub>&#64;Stradivario</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>251</b></td>
 <td align="right">153</td>
 <td><sub>Sofia/Bulgaria</sub></td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/ivan-karaivanov"><img src="https://avatars.githubusercontent.com/u/121175066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivan-karaivanov"><b>Ivan Karaivanov</b></a><br><sub>&#64;ivan-karaivanov</sub></td>
-<td align="right"><b>243</b></td>
+<td align="right"><b>241</b></td>
 <td align="right">64</td>
 <td><sub>Sofia,Bulgaria</sub></td>
 </tr>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/inodentry"><img src="https://avatars.githubusercontent.com/u/40234599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inodentry"><b>Ida Iyes</b></a><br><sub>&#64;inodentry</sub></td>
+<td align="right"><b>234</b></td>
+<td align="right">20</td>
+<td><sub>Bulgaria</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/hammer4"><img src="https://avatars.githubusercontent.com/u/14360644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hammer4"><b>Kiril Georgiev</b></a><br><sub>&#64;hammer4</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">2</td>
 <td><sub>Varna, Bulgaria</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/inodentry"><img src="https://avatars.githubusercontent.com/u/40234599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inodentry"><b>Ida Iyes</b></a><br><sub>&#64;inodentry</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">20</td>
-<td><sub>Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>

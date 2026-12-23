@@ -171,80 +171,80 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><img src="https://github.com/tshewang-rinzin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tshewang-rinzin/turbo-nestjs-boilerplate"><b>tshewang-rinzin/turbo-nestjs-boilerplate</b></a><br><sub>This is a fork of Awesome NestJS Boilerplate to support TypeORM with MySQL.</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><img src="https://github.com/Joi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Joi/jilog"><b>Joi/jilog</b></a><br><sub>Pluggable session-log review and append-only event ledger</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><img src="https://github.com/bhutanio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bhutanio/nettime"><b>bhutanio/nettime</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Pascal</td>
 </tr>
 <tr>
+<td align="right">24</td>
+<td><img src="https://github.com/tshewang-rinzin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tshewang-rinzin/turbo-nestjs-boilerplate"><b>tshewang-rinzin/turbo-nestjs-boilerplate</b></a><br><sub>This is a fork of Awesome NestJS Boilerplate to support TypeORM with MySQL.</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
 <td align="right">25</td>
+<td><img src="https://github.com/kinleyrabgay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kinleyrabgay/coxswain"><b>kinleyrabgay/coxswain</b></a><br><sub>Local control room for AI coding agents. Run a team of Claude bots in your repo, watch every tool call live, approve ri…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/lakikishorsubba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lakikishorsubba/rails_api"><b>lakikishorsubba/rails&#95;api</b></a><br><sub>This project have all the basic Rails --api and Postman.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/jigmeloday.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jigmeloday/library"><b>jigmeloday/library</b></a><br><sub>this is online library app. I made this app to learn nodejs with React ts. For now this app is mainly for showing books…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/sumukus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sumukus/gcitCert"><b>sumukus/gcitCert</b></a><br><sub>This is a simple implementation of dApp in react native using the MetaMask wallet and ethersjs</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/yesheytenzin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yesheytenzin/auto-workspace"><b>yesheytenzin/auto-workspace</b></a><br><sub>Auto-launch apps on workspaces at boot for Omarchy — assign YouTube to ws1. Multiple apps per workspace, silent launch.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>QML</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/Joi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Joi/obs-dailynotes"><b>Joi/obs-dailynotes</b></a><br><sub>Obsidian automation toolkit: Google Calendar → daily notes, Apple Reminders ↔ GTD, smart person page linking</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/KarmaCST.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KarmaCST/dzoseg"><b>KarmaCST/dzoseg</b></a><br><sub>Dzongkha Tokenizer trained using SentencePiece Unigram with ~900K Dzongkha sentences. Dzoseg support Dzongkha syllable,…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/kinley2-glitch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kinley2-glitch/face-detection"><b>kinley2-glitch/face-detection</b></a><br><sub>Face detection, commonly referred to as facial detection, is a computer program that searches through digital images to…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><img src="https://github.com/kinleyrabgay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kinleyrabgay/coxswain"><b>kinleyrabgay/coxswain</b></a><br><sub>Local control room for AI coding agents. Run a team of Claude bots in your repo, watch every tool call live, approve ri…</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -738,18 +738,18 @@
 | Dart | 7 | ██▊ | 23 | #12 <a href="https://github.com/cybertronbaka/loki">cybertronbaka/loki</a> |
 | PHP | 6 | ██▍ | 70 | #5 <a href="https://github.com/bhutanio/torrent-bencode">bhutanio/torrent-bencode</a> |
 | HTML | 5 | ██ | 50 | #3 <a href="https://github.com/bhutanio/videostream">bhutanio/videostream</a> |
-| Jupyter Notebook | 5 | ██ | 17 | #31 <a href="https://github.com/kinley2-glitch/face-detection">kinley2-glitch/face-detection</a> |
-| Ruby | 5 | ██ | 15 | #25 <a href="https://github.com/lakikishorsubba/rails_api">lakikishorsubba/rails&#95;api</a> |
-| Python | 5 | ██ | 13 | #30 <a href="https://github.com/KarmaCST/dzoseg">KarmaCST/dzoseg</a> |
+| Jupyter Notebook | 5 | ██ | 17 | #32 <a href="https://github.com/kinley2-glitch/face-detection">kinley2-glitch/face-detection</a> |
+| Ruby | 5 | ██ | 15 | #26 <a href="https://github.com/lakikishorsubba/rails_api">lakikishorsubba/rails&#95;api</a> |
+| Python | 5 | ██ | 13 | #31 <a href="https://github.com/KarmaCST/dzoseg">KarmaCST/dzoseg</a> |
 | C++ | 3 | █▎ | 7 | #42 <a href="https://github.com/buildyourownstuff/VeloxDB">buildyourownstuff/VeloxDB</a> |
 | Shell | 2 | ▊ | 29 | #8 <a href="https://github.com/yesheytenzin/live-wallpaper">yesheytenzin/live-wallpaper</a> |
-| Rust | 2 | ▊ | 8 | #23 <a href="https://github.com/Joi/jilog">Joi/jilog</a> |
+| Rust | 2 | ▊ | 8 | #22 <a href="https://github.com/Joi/jilog">Joi/jilog</a> |
 | Java | 2 | ▊ | 5 | #47 <a href="https://github.com/sonam-yoezer/movie-ticketing-system">sonam-yoezer/movie-ticketing-system</a> |
 | Blade | 1 | ▍ | 119 | #1 <a href="https://github.com/bhutanio/anon.to">bhutanio/anon.to</a> |
 | TeX | 1 | ▍ | 48 | #2 <a href="https://github.com/Joi/phd-dissertation">Joi/phd-dissertation</a> |
 | D2 | 1 | ▍ | 9 | #11 <a href="https://github.com/Joi/ai-agent-learnings">Joi/ai-agent-learnings</a> |
-| Pascal | 1 | ▍ | 5 | #24 <a href="https://github.com/bhutanio/nettime">bhutanio/nettime</a> |
-| QML | 1 | ▍ | 4 | #28 <a href="https://github.com/yesheytenzin/auto-workspace">yesheytenzin/auto-workspace</a> |
+| Pascal | 1 | ▍ | 5 | #23 <a href="https://github.com/bhutanio/nettime">bhutanio/nettime</a> |
+| QML | 1 | ▍ | 4 | #29 <a href="https://github.com/yesheytenzin/auto-workspace">yesheytenzin/auto-workspace</a> |
 | C# | 1 | ▍ | 2 | #76 <a href="https://github.com/CoderKiLe/KMusiKPlayer-Cli">CoderKiLe/KMusiKPlayer-Cli</a> |
 | CSS | 1 | ▍ | 2 | #59 <a href="https://github.com/Bomjan/groupwork2_s1">Bomjan/groupwork2&#95;s1</a> |
 | Lua | 1 | ▍ | 2 | #73 <a href="https://github.com/bugloper/nvim">bugloper/nvim</a> |

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kemalstudio"><img src="https://avatars.githubusercontent.com/u/175585453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kemalstudio"><b>Kemal Atayev</b></a><br><sub>&#64;Kemalstudio</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>251</b></td>
 <td align="right">27</td>
 <td><sub>Turkmenistan / Ashgabat</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/romanamangeldiev"><img src="https://avatars.githubusercontent.com/u/101743798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romanamangeldiev"><b>Roman Amangeldiev</b></a><br><sub>&#64;romanamangeldiev</sub></td>
-<td align="right"><b>82</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">2</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/ArthurAtamuradov"><img src="https://avatars.githubusercontent.com/u/59565277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArthurAtamuradov"><b>Artur Atamuradov</b></a><br><sub>&#64;ArthurAtamuradov</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>71</b></td>
 <td align="right">25</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>

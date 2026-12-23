@@ -234,31 +234,31 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/ktappdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktappdev/pi-trajectory"><b>ktappdev/pi-trajectory</b></a><br><sub>Trajectory For All — a browser-based inspection surface for pi coding agent sessions. Local-first, read-only, replay-on…</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/V75inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V75inc/Guyana-News-Dataset"><b>V75inc/Guyana-News-Dataset</b></a><br><sub>A public repository of the Guyana News content processed and formatted for digital use.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/codedbychavez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codedbychavez/configcat-vue"><b>codedbychavez/configcat-vue</b></a><br><sub>Vue.js SDK for ConfigCat Feature Flags (community maintained)</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/JoshuaKissoon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoshuaKissoon/Likir"><b>JoshuaKissoon/Likir</b></a><br><sub>Likir is a DHT designed and initially developed by some university students. More info found here http://likir.di.unito…</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>Java</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/ktappdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ktappdev/pi-trajectory"><b>ktappdev/pi-trajectory</b></a><br><sub>Trajectory For All — a browser-based inspection surface for pi coding agent sessions. Local-first, read-only, replay-on…</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -736,7 +736,7 @@
 | JavaScript | 13 | ██████▌ | 40 | #15 <a href="https://github.com/Alien-nick/UtilityTracker">Alien-nick/UtilityTracker</a> |
 | Python | 11 | █████▌ | 38 | #20 <a href="https://github.com/rob-miller/rFold">rob-miller/rFold</a> |
 | Java | 10 | █████ | 235 | #2 <a href="https://github.com/JoshuaKissoon/Kademlia">JoshuaKissoon/Kademlia</a> |
-| TypeScript | 8 | ████ | 350 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
+| TypeScript | 8 | ████ | 351 | #3 <a href="https://github.com/panoply/vscode-liquid">panoply/vscode-liquid</a> |
 | PHP | 5 | ██▌ | 41 | #11 <a href="https://github.com/MichaelATang/CSE2102">MichaelATang/CSE2102</a> |
 | HTML | 5 | ██▌ | 12 | #30 <a href="https://github.com/codedbychavez/react-docker-live-reload">codedbychavez/react-docker-live-reload</a> |
 | Dart | 4 | ██ | 12 | #38 <a href="https://github.com/racMart00/patch_d2lod_1-14d">racMart00/patch&#95;d2lod&#95;1-14d</a> |

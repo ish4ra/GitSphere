@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;428 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;429 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GM.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/turkbull.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turkbull/FutureClient-v3.1"><b>turkbull/FutureClient-v3.1</b></a></td>
-<td align="right"><b>27</b></td>
+<td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td>GLSL</td>
 </tr>
@@ -740,7 +740,7 @@
 | Java | 5 | █▉ | 17 | #20 <a href="https://github.com/Michael-Jalloh/Vibrate">Michael-Jalloh/Vibrate</a> |
 | CSS | 4 | █▌ | 9 | #37 <a href="https://github.com/jassehomar/phonebook-app">jassehomar/phonebook-app</a> |
 | PHP | 3 | █▏ | 23 | #4 <a href="https://github.com/mathewharb/SCHOOL-MANAGEMENT-System">mathewharb/SCHOOL-MANAGEMENT-System</a> |
-| GLSL | 2 | ▊ | 33 | #1 <a href="https://github.com/turkbull/FutureClient-v3.1">turkbull/FutureClient-v3.1</a> |
+| GLSL | 2 | ▊ | 34 | #1 <a href="https://github.com/turkbull/FutureClient-v3.1">turkbull/FutureClient-v3.1</a> |
 | GDScript | 2 | ▊ | 26 | #6 <a href="https://github.com/Michael-Jalloh/SyncDeck">Michael-Jalloh/SyncDeck</a> |
 | Shell | 2 | ▊ | 21 | #2 <a href="https://github.com/jattanjie21/plan-and-build">jattanjie21/plan-and-build</a> |
 | C | 2 | ▊ | 18 | #5 <a href="https://github.com/geniuskidkanyi/aic8800">geniuskidkanyi/aic8800</a> |

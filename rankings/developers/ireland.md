@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 959</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 964</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -753,7 +753,7 @@
 | 119 | [Barak A. Pearlmutter](https://github.com/barak) <sub>&#64;barak</sub> | **259** | 254 | <sub>Ireland</sub> |
 | 120 | [Yuefeng Zhu](https://github.com/import-yuefeng) <sub>&#64;import-yuefeng</sub> | **259** | 55 | <sub>Ireland</sub> |
 | 121 | [Michele Cattafesta](https://github.com/mesta1) <sub>&#64;mesta1</sub> | **257** | 48 | <sub>Dublin (Ireland)</sub> |
-| 122 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **251** | 118 | <sub>Limerick, Ireland</sub> |
+| 122 | [Chirag Aggarwal](https://github.com/ChiragAgg5k) <sub>&#64;ChiragAgg5k</sub> | **253** | 118 | <sub>Limerick, Ireland</sub> |
 | 123 | [Greg Chapple](https://github.com/gchp) <sub>&#64;gchp</sub> | **249** | 55 | <sub>Dublin, Ireland</sub> |
 | 124 | [Stíofán ♔ Ó Conchubhair](https://github.com/theWhiteFox) <sub>&#64;theWhiteFox</sub> | **248** | 96 | <sub>Dublin</sub> |
 | 125 | [Kevin Mattheus Moerman](https://github.com/Kevin-Mattheus-Moerman) <sub>&#64;Kevin-Mattheus-Moerman</sub> | **246** | 99 | <sub>Galway, Ireland</sub> |
@@ -766,7 +766,7 @@
 | 132 | [Mehmet Kose](https://github.com/mehmetkose) <sub>&#64;mehmetkose</sub> | **238** | 169 | <sub>Dublin, Ireland</sub> |
 | 133 | [Mike Brady](https://github.com/mikebrady) <sub>&#64;mikebrady</sub> | **237** | 16 | <sub>Dublin, Ireland</sub> |
 | 134 | [Tom Moroney](https://github.com/tmoroney) <sub>&#64;tmoroney</sub> | **236** | 25 | <sub>Dublin</sub> |
-| 135 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **235** | 436 | <sub>Kilkenny, Ireland</sub> |
+| 135 | [PJ Fanning](https://github.com/pjfanning) <sub>&#64;pjfanning</sub> | **235** | 437 | <sub>Kilkenny, Ireland</sub> |
 | 136 | [Paul Campbell](https://github.com/paulca) <sub>&#64;paulca</sub> | **235** | 109 | <sub>Dublin, Ireland</sub> |
 | 137 | [Ciara McGuire](https://github.com/ciaramcguire) <sub>&#64;ciaramcguire</sub> | **233** | 11 | <sub>Dublin</sub> |
 | 138 | [David Coallier](https://github.com/davidcoallier) <sub>&#64;davidcoallier</sub> | **231** | 149 | <sub>Cork, Ireland</sub> |

@@ -465,73 +465,73 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/brianerdelyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianerdelyi/ChessPGN"><b>brianerdelyi/ChessPGN</b></a><br><sub>Collection of select chess games in PGN format</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">4</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/DaedalusLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DaedalusLabs/Fuente"><b>DaedalusLabs/Fuente</b></a><br><sub>The Source for Everything</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/augustoproiete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augustoproiete/dotnet-args"><b>augustoproiete/dotnet-args</b></a><br><sub>Cross-platform .NET CLI Tool that prints the command-line arguments it receives, to help debug scripts and apps.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/colinbate.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/colinbate/for-sale"><b>colinbate/for-sale</b></a><br><sub>Static site template for selling items in a Airtable base.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/amypeniston.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amypeniston/game-of-life"><b>amypeniston/game-of-life</b></a><br><sub>A command line interface to generate universes. Based on Conway&#39;s Game of Life and implemented in Python.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/PirateTok.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PirateTok/live-js"><b>PirateTok/live-js</b></a><br><sub>TikTok Live WebSocket connector for JavaScript — real-time chat, gifts, likes, viewer events. No API keys required.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/ttrpgtools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ttrpgtools/nimblesheet"><b>ttrpgtools/nimblesheet</b></a><br><sub>A character sheet / lightweight encounter manager for Nimble 2 TTRPG.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/augustoproiete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augustoproiete/exceldna-diagnostics-serilog"><b>augustoproiete/exceldna-diagnostics-serilog</b></a><br><sub>Integrate Excel-DNA Diagnostic Logging with your Serilog logging pipeling within your Excel-DNA add-in</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/reddy-eimann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reddy-eimann/quotex-python-candle-prediction-bot"><b>reddy-eimann/quotex-python-candle-prediction-bot</b></a><br><sub>quotex python candle prediction trading signals</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/augustoproiete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/augustoproiete/ExcelDnaPack-NuGet"><b>augustoproiete/ExcelDnaPack-NuGet</b></a><br><sub>ExcelDnaPack distributed as a NuGet package for use as a tool in build scenarios</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/brianerdelyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianerdelyi/ChessPGN"><b>brianerdelyi/ChessPGN</b></a><br><sub>Collection of select chess games in PGN format</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">4</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | C# | 13 | ████████ | 339 | #16 <a href="https://github.com/augustoproiete/EmptyLicensesLicx">augustoproiete/EmptyLicensesLicx</a> |
 | Ruby | 12 | ███████▍ | 695 | #6 <a href="https://github.com/raggi/async_sinatra">raggi/async&#95;sinatra</a> |
-| No language detected | 11 | ██████▊ | 840 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
+| No language detected | 11 | ██████▊ | 842 | #3 <a href="https://github.com/OwshenNetwork/genesis">OwshenNetwork/genesis</a> |
 | Shell | 8 | ████▉ | 1.0k | #2 <a href="https://github.com/DesktopECHO/Pi-hole-for-Android">DesktopECHO/Pi-hole-for-Android</a> |
 | Python | 7 | ████▎ | 287 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
 | Java | 6 | ███▊ | 560 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |

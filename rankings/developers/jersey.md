@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 549</sub> | <a href="../contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
+| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 549</sub> | <a href="../contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 217</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/CJ-Jackson"><img src="https://avatars.githubusercontent.com/u/638378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CJ-Jackson"><b>Christopher John Jackson</b></a><br><sub>&#64;CJ-Jackson</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">61</td>
 <td><sub>St. Helier, Jersey</sub></td>
 </tr>

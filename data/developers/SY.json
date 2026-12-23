@@ -5,7 +5,7 @@
 "country": {"code":"SY","name":"Syria","slug":"syria"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":2111,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":30,"terms":136,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":2112,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":30,"terms":136,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBsjJDA","login":"meory101","name":"Nour Othman","url":"https://github.com/meory101","avatarUrl":"https://avatars.githubusercontent.com/u/113821964?s=80&v=4","followers":728,"publicRepos":49,"location":"Damascus Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"U_kgDODkIebg","login":"jamilhelal37","name":"Jamil Helal","url":"https://github.com/jamilhelal37","avatarUrl":"https://avatars.githubusercontent.com/u/239214190?s=80&v=4","followers":372,"publicRepos":8,"location":"SYRIA - ALEPPO","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB4bt_Q","login":"abdallahsafi14","name":"Abdallah Safi","url":"https://github.com/abdallahsafi14","avatarUrl":"https://avatars.githubusercontent.com/u/126283261?s=80&v=4","followers":2,"publicRepos":15,"location":"Syria/Homs","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOBpeeYw","login":"Abdo-Houry","name":"Abdulaziz","url":"https://github.com/Abdo-Houry","avatarUrl":"https://avatars.githubusercontent.com/u/110599779?s=80&v=4","followers":2,"publicRepos":15,"location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "f416b068611036d0",
-"updatedAt": "2026-12-23T16:17:21.050Z",
+"contentHash": "a9a3b1cdc306a9cf",
+"updatedAt": "2026-12-23T17:01:22.540Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T16:17:21.050Z"
+"generatedAt": "2026-12-23T17:01:22.540Z"
 }

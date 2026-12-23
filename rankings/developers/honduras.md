@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 731</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -591,31 +591,31 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/GDriem"><img src="https://avatars.githubusercontent.com/u/34953083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GDriem"><b>Gadi Orellana</b></a><br><sub>&#64;GDriem</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">29</td>
-<td><sub>Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/tommysvs"><img src="https://avatars.githubusercontent.com/u/13562412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tommysvs"><b>Tommy Vega</b></a><br><sub>&#64;tommysvs</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">28</td>
 <td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/yybalam"><img src="https://avatars.githubusercontent.com/u/579563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yybalam"><b>Yeye Balam</b></a><br><sub>&#64;yybalam</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">23</td>
 <td><sub>Tegucigalpa, MDC, FM, Honduras</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/danielzelayadev"><img src="https://avatars.githubusercontent.com/u/7264984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielzelayadev"><b>Daniel Zelaya</b></a><br><sub>&#64;danielzelayadev</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">53</td>
 <td><sub>San Pedro Sula, Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/GDriem"><img src="https://avatars.githubusercontent.com/u/34953083?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GDriem"><b>Gadi Orellana</b></a><br><sub>&#64;GDriem</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">29</td>
+<td><sub>Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>

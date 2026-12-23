@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 984</sub></a> |
+| <a href="../norway.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/norway.md">🔥<br><sub>Contributors</sub><br><sub>🟡 991</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/jonhoo"><img src="https://avatars.githubusercontent.com/u/176295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonhoo"><b>Jon Gjengset</b></a><br><sub>&#64;jonhoo</sub></td>
-<td align="right"><b>14,122</b></td>
+<td align="right"><b>14,123</b></td>
 <td align="right">270</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/mifi"><img src="https://avatars.githubusercontent.com/u/402547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mifi"><b>Mikael Finstad</b></a><br><sub>&#64;mifi</sub></td>
-<td align="right"><b>2,118</b></td>
+<td align="right"><b>2,119</b></td>
 <td align="right">199</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -778,7 +778,7 @@
 | 144 | [Muhammad Kamran Azeem](https://github.com/KamranAzeem) <sub>&#64;KamranAzeem</sub> | **266** | 42 | <sub>Asker, Norway</sub> |
 | 145 | [Ole Christian Eidheim](https://github.com/eidheim) <sub>&#64;eidheim</sub> | **264** | 14 | <sub>Trondheim, Norway</sub> |
 | 146 | [Andrei Rusu](https://github.com/beatfactor) <sub>&#64;beatfactor</sub> | **263** | 61 | <sub>Oslo, Norway</sub> |
-| 147 | [BuggerBag Team](https://github.com/BuggerBag) <sub>&#64;BuggerBag</sub> | **256** | 59 | <sub>Norway (softgroup) &#91;remote&#93; &amp; I…</sub> |
+| 147 | [BuggerBag Team](https://github.com/BuggerBag) <sub>&#64;BuggerBag</sub> | **254** | 59 | <sub>Norway (softgroup) &#91;remote&#93; &amp; I…</sub> |
 | 148 | [Ole Petter Bang](https://github.com/gnab) <sub>&#64;gnab</sub> | **254** | 29 | <sub>Tønsberg, Norway</sub> |
 | 149 | [Adam Obolen](https://github.com/adamobolen) <sub>&#64;adamobolen</sub> | **254** | 2 | <sub>Oslo</sub> |
 | 150 | [Filippo Maria Bianchi](https://github.com/FilippoMB) <sub>&#64;FilippoMB</sub> | **251** | 41 | <sub>Tromsø</sub> |
@@ -788,8 +788,8 @@
 | 154 | [Fred](https://github.com/daster79) <sub>&#64;daster79</sub> | **243** | 140 | <sub>Norway</sub> |
 | 155 | [Andreas Nilsen](https://github.com/adde88) <sub>&#64;adde88</sub> | **239** | 256 | <sub>Norway</sub> |
 | 156 | [Glenn Slotte](https://github.com/glennsl) <sub>&#64;glennsl</sub> | **239** | 214 | <sub>Oslo, Norway</sub> |
-| 157 | [Vasiliy Ermolovich](https://github.com/nashby) <sub>&#64;nashby</sub> | **235** | 152 | <sub>Norway, Oslo</sub> |
-| 158 | [Erik Faye-Lund](https://github.com/kusma) <sub>&#64;kusma</sub> | **235** | 109 | <sub>Oslo, Norway</sub> |
+| 157 | [Erik Faye-Lund](https://github.com/kusma) <sub>&#64;kusma</sub> | **235** | 109 | <sub>Oslo, Norway</sub> |
+| 158 | [Vasiliy Ermolovich](https://github.com/nashby) <sub>&#64;nashby</sub> | **234** | 152 | <sub>Norway, Oslo</sub> |
 | 159 | [Thomas Johansen](https://github.com/thomasjo) <sub>&#64;thomasjo</sub> | **234** | 62 | <sub>Tromsø, Norway</sub> |
 | 160 | [Domenico Solazzo](https://github.com/domenicosolazzo) <sub>&#64;domenicosolazzo</sub> | **233** | 426 | <sub>Oslo</sub> |
 | 161 | [Trond Norbye](https://github.com/trondn) <sub>&#64;trondn</sub> | **233** | 76 | <sub>Norway</sub> |

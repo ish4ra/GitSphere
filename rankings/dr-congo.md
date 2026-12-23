@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 860</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 866</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -24,7 +24,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><img src="https://github.com/foocker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foocker/deeplearningtheory"><b>foocker/deeplearningtheory</b></a></td>
+<td><img src="https://github.com/foocker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foocker/deeplearningtheory"><b>foocker/deeplearningtheory</b></a><br><sub>AI理论</sub></td>
 <td align="right"><b>279</b></td>
 <td align="right">27</td>
 <td>—</td>
@@ -758,7 +758,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 8 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 74 of 112 in round 1.
+- **Location discovery:** term 77 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

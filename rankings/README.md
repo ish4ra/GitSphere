@@ -94,11 +94,11 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 41 | 🇸🇱 [Sierra Leone](./sierra-leone.md) | 🟡 100 | 891 | <sub>gokoururi/homepage · ★ 132</sub> |
 | 42 | 🇳🇪 [Niger](./niger.md) | 🟡 100 | 758 | <sub>kodjodevf/d4rt · ★ 77</sub> |
 | 43 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 100 | 670 | <sub>ntu-aris/MMAUD · ★ 303</sub> |
-| 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 626 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
+| 44 | 🇬🇳 [Guinea](./guinea.md) | 🟡 100 | 627 | <sub>sitatec/Taluxi-Open-Source · ★ 100</sub> |
 | 45 | 🇱🇸 [Lesotho](./lesotho.md) | 🟡 100 | 584 | <sub>tshakalekholoane/bat · ★ 379</sub> |
 | 46 | 🇧🇮 [Burundi](./burundi.md) | 🟡 100 | 512 | <sub>alidi-hassani/IMEI-Tracker · ★ 17</sub> |
-| 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 503 | <sub>mkantem/tikzedt · ★ 26</sub> |
-| 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 428 | <sub>turkbull/FutureClient-v3.1 · ★ 27</sub> |
+| 47 | 🇲🇱 [Mali](./mali.md) | 🟡 100 | 506 | <sub>mkantem/tikzedt · ★ 26</sub> |
+| 48 | 🇬🇲 [Gambia](./gambia.md) | 🟡 100 | 429 | <sub>turkbull/FutureClient-v3.1 · ★ 28</sub> |
 | 49 | 🇮🇴 [British Indian Ocean Territory](./british-indian-ocean-territory.md) | 🟢 92 | 343 | <sub>silkjs/tedis · ★ 147</sub> |
 | 50 | 🇬🇦 [Gabon](./gabon.md) | 🟡 100 | 292 | <sub>Mantas-2155X/illusion-wine-guide · ★ 58</sub> |
 | 51 | 🇸🇿 [Eswatini](./eswatini.md) | 🟡 100 | 277 | <sub>Njabulo240/InventorySystem · ★ 39</sub> |
@@ -313,10 +313,10 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 8 | 🇵🇫 [French Polynesia](./french-polynesia.md) | 🟡 100 | 1.8k | <sub>ch4mpy/spring-addons · ★ 673</sub> |
 | 9 | 🇹🇴 [Tonga](./tonga.md) | 🟢 100 | 1.2k | <sub>Cartus/Automated-Fact-Checking-Reso… · ★ 578</sub> |
 | 10 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟢 100 | 489 | <sub>h-a-s-k/clewd · ★ 127</sub> |
-| 11 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟡 100 | 304 | <sub>n30dyn4m1c/gold-pro-scalper · ★ 39</sub> |
+| 11 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟡 100 | 303 | <sub>n30dyn4m1c/gold-pro-scalper · ★ 39</sub> |
 | 12 | 🇹🇰 [Tokelau](./tokelau.md) | 🟢 43 | 249 | <sub>duboviy/minicache · ★ 79</sub> |
-| 13 | 🇬🇺 [Guam](./guam.md) | 🟢 100 | 125 | <sub>ThaumX/Accidental-Woman-Public · ★ 13</sub> |
-| 14 | 🇫🇲 [Micronesia](./micronesia.md) | 🟢 100 | 125 | <sub>MotherSphere/NIKKE-Launcher-Check · ★ 120</sub> |
+| 13 | 🇫🇲 [Micronesia](./micronesia.md) | 🟢 100 | 125 | <sub>MotherSphere/NIKKE-Launcher-Check · ★ 120</sub> |
+| 14 | 🇬🇺 [Guam](./guam.md) | 🟢 100 | 122 | <sub>ThaumX/Accidental-Woman-Public · ★ 13</sub> |
 | 15 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟢 100 | 103 | <sub>realjarvis69/NintenDeck · ★ 24</sub> |
 | 16 | 🇵🇳 [Pitcairn Islands](./pitcairn-islands.md) | 🟢 62 | 99 | <sub>gsouf/google-url · ★ 57</sub> |
 | 17 | 🇼🇸 [Samoa](./samoa.md) | 🟢 100 | 79 | <sub>njustup70/Reactor70 · ★ 8</sub> |

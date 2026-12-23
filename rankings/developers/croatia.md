@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Ss1107S"><img src="https://avatars.githubusercontent.com/u/152962158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ss1107S"><b>Svetlana</b></a><br><sub>&#64;Ss1107S</sub></td>
-<td align="right"><b>240</b></td>
+<td align="right"><b>238</b></td>
 <td align="right">30</td>
 <td><sub>Croatia, Zagreb</sub></td>
 </tr>
@@ -763,8 +763,8 @@
 | 129 | [Ivan Voras](https://github.com/ivoras) <sub>&#64;ivoras</sub> | **73** | 116 | <sub>Croatia</sub> |
 | 130 | [Kosta Korenkov](https://github.com/troggy) <sub>&#64;troggy</sub> | **73** | 105 | <sub>Croatia</sub> |
 | 131 | [Sven Skender](https://github.com/sskender) <sub>&#64;sskender</sub> | **73** | 87 | <sub>Croatia</sub> |
-| 132 | [Željko Prša](https://github.com/zeljkoprsa) <sub>&#64;zeljkoprsa</sub> | **73** | 77 | <sub>Osijek, Croatia</sub> |
-| 133 | [Tomislav Grospić](https://github.com/tgrospic) <sub>&#64;tgrospic</sub> | **72** | 127 | <sub>Zagreb, Croatia</sub> |
+| 132 | [Tomislav Grospić](https://github.com/tgrospic) <sub>&#64;tgrospic</sub> | **72** | 127 | <sub>Zagreb, Croatia</sub> |
+| 133 | [Željko Prša](https://github.com/zeljkoprsa) <sub>&#64;zeljkoprsa</sub> | **72** | 77 | <sub>Osijek, Croatia</sub> |
 | 134 | [Dorian Urem](https://github.com/dodoburner) <sub>&#64;dodoburner</sub> | **71** | 65 | <sub>Croatia</sub> |
 | 135 | [Bartol Deak](https://github.com/bdeak4) <sub>&#64;bdeak4</sub> | **71** | 60 | <sub>Split, Croatia</sub> |
 | 136 | [Marko](https://github.com/aussieboi) <sub>&#64;aussieboi</sub> | **71** | 48 | <sub>Croatia</sub> |

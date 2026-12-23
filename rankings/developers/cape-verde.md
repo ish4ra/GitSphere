@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/cdfortes"><img src="https://avatars.githubusercontent.com/u/8411016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cdfortes"><b>Carlos Fortes</b></a><br><sub>&#64;cdfortes</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>87</b></td>
 <td align="right">33</td>
 <td><sub>Praia - Cabo Verde</sub></td>
 </tr>

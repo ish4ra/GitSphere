@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 946</sub></a> |
+| <a href="../taiwan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/taiwan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 953</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/topjohnwu"><img src="https://avatars.githubusercontent.com/u/7337301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/topjohnwu"><b>John Wu</b></a><br><sub>&#64;topjohnwu</sub></td>
-<td align="right"><b>12,474</b></td>
+<td align="right"><b>12,471</b></td>
 <td align="right">51</td>
 <td><sub>US / Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinta"><b>Vinta Chen</b></a><br><sub>&#64;vinta</sub></td>
-<td align="right"><b>10,006</b></td>
+<td align="right"><b>10,001</b></td>
 <td align="right">29</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/doggy8088"><img src="https://avatars.githubusercontent.com/u/88981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doggy8088"><b>Will 保哥</b></a><br><sub>&#64;doggy8088</sub></td>
-<td align="right"><b>4,643</b></td>
+<td align="right"><b>4,642</b></td>
 <td align="right">871</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
@@ -896,12 +896,12 @@
 | 254 | [程式人雜誌](https://github.com/programmermagazine) <sub>&#64;programmermagazine</sub> | **250** | 35 | <sub>Taiwan + Kinmen</sub> |
 | 255 | [Cheton Wu](https://github.com/cheton) <sub>&#64;cheton</sub> | **249** | 151 | <sub>Taiwan</sub> |
 | 256 | [limbo](https://github.com/limboinf) <sub>&#64;limboinf</sub> | **249** | 53 | <sub>Taipei, Taiwan</sub> |
-| 257 | [BlueT - Matthew Lien - 練喆明](https://github.com/bluet) <sub>&#64;bluet</sub> | **248** | 95 | <sub>Nantou county, Taiwan</sub> |
-| 258 | [雨蒼](https://github.com/billy3321) <sub>&#64;billy3321</sub> | **244** | 131 | <sub>Taiwan Taipei</sub> |
+| 257 | [BlueT - Matthew Lien - 練喆明](https://github.com/bluet) <sub>&#64;bluet</sub> | **245** | 95 | <sub>Nantou county, Taiwan</sub> |
+| 258 | [雨蒼](https://github.com/billy3321) <sub>&#64;billy3321</sub> | **243** | 131 | <sub>Taiwan Taipei</sub> |
 | 259 | [Johann CHANG (JAHNG)](https://github.com/johannjahng) <sub>&#64;johannjahng</sub> | **241** | 204 | <sub>Taipei</sub> |
 | 260 | [Chia-An Lee](https://github.com/calee0219) <sub>&#64;calee0219</sub> | **241** | 175 | <sub>Taiwan</sub> |
 | 261 | [Gergely Imreh](https://github.com/imrehg) <sub>&#64;imrehg</sub> | **239** | 529 | <sub>Taiwan</sub> |
-| 262 | [gnehs](https://github.com/gnehs) <sub>&#64;gnehs</sub> | **239** | 125 | <sub>Taiwan</sub> |
+| 262 | [gnehs](https://github.com/gnehs) <sub>&#64;gnehs</sub> | **239** | 126 | <sub>Taiwan</sub> |
 | 263 | [Samina Fu](https://github.com/sufuf3) <sub>&#64;sufuf3</sub> | **238** | 244 | <sub>Hsinchu, Taiwan</sub> |
 | 264 | [Li-Wen Hsu](https://github.com/lwhsu) <sub>&#64;lwhsu</sub> | **237** | 280 | <sub>Taipei, Taiwan</sub> |
 | 265 | [戴均民](https://github.com/taichunmin) <sub>&#64;taichunmin</sub> | **237** | 217 | <sub>Taiwan</sub> |

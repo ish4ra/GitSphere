@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/george0st"><img src="https://avatars.githubusercontent.com/u/95856749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/george0st"><b>jist</b></a><br><sub>&#64;george0st</sub></td>
-<td align="right"><b>13,658</b></td>
+<td align="right"><b>13,659</b></td>
 <td align="right">29</td>
 <td><sub>Europe, Czech Republic, Prague</sub></td>
 </tr>
@@ -745,23 +745,23 @@
 | 111 | [Martin Povišer](https://github.com/povik) <sub>&#64;povik</sub> | **264** | 45 | <sub>Prague, Czechia</sub> |
 | 112 | [Ladislav Zezula](https://github.com/ladislav-zezula) <sub>&#64;ladislav-zezula</sub> | **263** | 9 | <sub>Czech Republic</sub> |
 | 113 | [Zdenek Kalal](https://github.com/zk00006) <sub>&#64;zk00006</sub> | **263** | 6 | <sub>Czech Republic</sub> |
-| 114 | [Vijay Jaisankar](https://github.com/vijay-jaisankar) <sub>&#64;vijay-jaisankar</sub> | **260** | 172 | <sub>Prague, Czech Republic</sub> |
-| 115 | [Farkhod Sadykov](https://github.com/TheR1D) <sub>&#64;TheR1D</sub> | **260** | 5 | <sub>Prague, Czech Republic</sub> |
+| 114 | [Farkhod Sadykov](https://github.com/TheR1D) <sub>&#64;TheR1D</sub> | **261** | 5 | <sub>Prague, Czech Republic</sub> |
+| 115 | [Vijay Jaisankar](https://github.com/vijay-jaisankar) <sub>&#64;vijay-jaisankar</sub> | **260** | 172 | <sub>Prague, Czech Republic</sub> |
 | 116 | [Roman Parak](https://github.com/rparak) <sub>&#64;rparak</sub> | **259** | 64 | <sub>Brno, Czech Republic</sub> |
 | 117 | [Sergey Iryupin](https://github.com/biblelamp) <sub>&#64;biblelamp</sub> | **258** | 35 | <sub>Czech Republic</sub> |
 | 118 | [Michal Danilák](https://github.com/Mimino666) <sub>&#64;Mimino666</sub> | **258** | 17 | <sub>Czechia</sub> |
 | 119 | [Jan Vlnas](https://github.com/jnv) <sub>&#64;jnv</sub> | **255** | 181 | <sub>Prague, Czech Republic</sub> |
-| 120 | [SeshatCZ](https://github.com/SeshatCZ) <sub>&#64;SeshatCZ</sub> | **252** | 1 | <sub>Czech republic</sub> |
+| 120 | [SeshatCZ](https://github.com/SeshatCZ) <sub>&#64;SeshatCZ</sub> | **253** | 1 | <sub>Czech republic</sub> |
 | 121 | [Hynek Petrak](https://github.com/HynekPetrak) <sub>&#64;HynekPetrak</sub> | **250** | 41 | <sub>Czech Republic</sub> |
 | 122 | [Jirka Pinkas](https://github.com/jirkapinkas) <sub>&#64;jirkapinkas</sub> | **249** | 98 | <sub>Czech Republic</sub> |
 | 123 | [Bandwidth](https://github.com/CloudMracek) <sub>&#64;CloudMracek</sub> | **246** | 20 | <sub>Czech Republic</sub> |
-| 124 | [Vadim Rutkovsky](https://github.com/vrutkovs) <sub>&#64;vrutkovs</sub> | **244** | 557 | <sub>Brno, CZ</sub> |
+| 124 | [Vadim Rutkovsky](https://github.com/vrutkovs) <sub>&#64;vrutkovs</sub> | **244** | 558 | <sub>Brno, CZ</sub> |
 | 125 | [Miha Zupan](https://github.com/MihaZupan) <sub>&#64;MihaZupan</sub> | **242** | 84 | <sub>Prague, Czech Republic</sub> |
-| 126 | [jakubtomsu](https://github.com/jakubtomsu) <sub>&#64;jakubtomsu</sub> | **241** | 58 | <sub>Prague</sub> |
-| 127 | [Denys](https://github.com/LysenkoDenys) <sub>&#64;LysenkoDenys</sub> | **239** | 92 | <sub>Czech Republic</sub> |
-| 128 | [Jiri Spac](https://github.com/capaj) <sub>&#64;capaj</sub> | **238** | 538 | <sub>Brno, Czech republic</sub> |
-| 129 | [Josef Pihrt](https://github.com/josefpihrt) <sub>&#64;josefpihrt</sub> | **234** | 17 | <sub>Prague, Czech Republic</sub> |
-| 130 | [Vojtech Vitek (golang.cz)](https://github.com/VojtechVitek) <sub>&#64;VojtechVitek</sub> | **233** | 83 | <sub>Prague</sub> |
+| 126 | [jakubtomsu](https://github.com/jakubtomsu) <sub>&#64;jakubtomsu</sub> | **240** | 58 | <sub>Prague</sub> |
+| 127 | [Jiri Spac](https://github.com/capaj) <sub>&#64;capaj</sub> | **238** | 538 | <sub>Brno, Czech republic</sub> |
+| 128 | [Denys](https://github.com/LysenkoDenys) <sub>&#64;LysenkoDenys</sub> | **237** | 92 | <sub>Czech Republic</sub> |
+| 129 | [Vojtech Vitek (golang.cz)](https://github.com/VojtechVitek) <sub>&#64;VojtechVitek</sub> | **234** | 83 | <sub>Prague</sub> |
+| 130 | [Josef Pihrt](https://github.com/josefpihrt) <sub>&#64;josefpihrt</sub> | **234** | 17 | <sub>Prague, Czech Republic</sub> |
 | 131 | [Vaclav](https://github.com/bruxy70) <sub>&#64;bruxy70</sub> | **230** | 22 | <sub>Czech Republic</sub> |
 | 132 | [Sanqui](https://github.com/Sanqui) <sub>&#64;Sanqui</sub> | **228** | 97 | <sub>Czechia</sub> |
 | 133 | [Marian Kuziv](https://github.com/jmarkuz) <sub>&#64;jmarkuz</sub> | **228** | 24 | <sub>Prague, Czech Republic</sub> |

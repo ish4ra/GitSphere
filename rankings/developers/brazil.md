@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 854</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 861</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/JoasASantos"><img src="https://avatars.githubusercontent.com/u/34966120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoasASantos"><b>Joas A Santos</b></a><br><sub>&#64;JoasASantos</sub></td>
-<td align="right"><b>5,867</b></td>
+<td align="right"><b>5,868</b></td>
 <td align="right">330</td>
 <td><sub>Brasil</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/vaamonde"><img src="https://avatars.githubusercontent.com/u/21218780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vaamonde"><b>Robson Vaamonde</b></a><br><sub>&#64;vaamonde</sub></td>
-<td align="right"><b>3,808</b></td>
+<td align="right"><b>3,807</b></td>
 <td align="right">89</td>
 <td><sub>São Paulo/SP</sub></td>
 </tr>
@@ -1068,8 +1068,8 @@
 | 426 | [César Canal](https://github.com/cesarvcanal) <sub>&#64;cesarvcanal</sub> | **705** | 8 | <sub>Minas Gerais, Brasil</sub> |
 | 427 | [Arnaldo Cícero Bezerra](https://github.com/arnaldotecadm) <sub>&#64;arnaldotecadm</sub> | **704** | 43 | <sub>Brasil</sub> |
 | 428 | [Násser Yousef Ali](https://github.com/nyousefali) <sub>&#64;nyousefali</sub> | **703** | 4 | <sub>Brasília, Brazil</sub> |
-| 429 | [Hallison Paz](https://github.com/hallpaz) <sub>&#64;hallpaz</sub> | **700** | 65 | <sub>Brazil</sub> |
-| 430 | [Virgilio Junior](https://github.com/virgiliojr94) <sub>&#64;virgiliojr94</sub> | **700** | 59 | <sub>Boa Vista, Roraima.</sub> |
+| 429 | [Virgilio Junior](https://github.com/virgiliojr94) <sub>&#64;virgiliojr94</sub> | **701** | 59 | <sub>Boa Vista, Roraima.</sub> |
+| 430 | [Hallison Paz](https://github.com/hallpaz) <sub>&#64;hallpaz</sub> | **700** | 65 | <sub>Brazil</sub> |
 | 431 | [Quenedi Santos](https://github.com/Quenedi) <sub>&#64;Quenedi</sub> | **699** | 25 | <sub>Betim-MG</sub> |
 | 432 | [Diogo Cezar](https://github.com/diogocezar) <sub>&#64;diogocezar</sub> | **698** | 282 | <sub>Londrina, Paraná - Brazil</sub> |
 | 433 | [Thiago Nascimento](https://github.com/Thiago-Nascimento) <sub>&#64;Thiago-Nascimento</sub> | **698** | 102 | <sub>Suzano, SP</sub> |

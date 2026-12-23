@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 969</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 976</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -318,24 +318,24 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/nomiveritas"><img src="https://avatars.githubusercontent.com/u/217231639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nomiveritas"><b>MI-ÖNTUDAT: Meta Cognitive Supervisory Architecture</b></a><br><sub>&#64;nomiveritas</sub></td>
+<td align="right"><b>236</b></td>
+<td align="right">6</td>
+<td><sub>Hungary-Budapest</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/kszucs"><img src="https://avatars.githubusercontent.com/u/961747?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kszucs"><b>Krisztián Szűcs</b></a><br><sub>&#64;kszucs</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">121</td>
 <td><sub>Budapest</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/erdos"><img src="https://avatars.githubusercontent.com/u/5559823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdos"><b>Janos Erdos</b></a><br><sub>&#64;erdos</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">76</td>
 <td><sub>Budapest</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/nomiveritas"><img src="https://avatars.githubusercontent.com/u/217231639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nomiveritas"><b>MI-ÖNTUDAT: Meta Cognitive Supervisory Architecture</b></a><br><sub>&#64;nomiveritas</sub></td>
-<td align="right"><b>234</b></td>
-<td align="right">6</td>
-<td><sub>Hungary-Budapest</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -458,24 +458,24 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/oroszgy"><img src="https://avatars.githubusercontent.com/u/145334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oroszgy"><b>György Orosz</b></a><br><sub>&#64;oroszgy</sub></td>
+<td align="right"><b>183</b></td>
+<td align="right">144</td>
+<td><sub>Budapest, Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/gdotdesign"><img src="https://avatars.githubusercontent.com/u/302692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gdotdesign"><b>Szikszai Gusztáv</b></a><br><sub>&#64;gdotdesign</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">106</td>
 <td><sub>Budapest</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/arsekil"><img src="https://avatars.githubusercontent.com/u/20362038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arsekil"><b>Ciocan Paul Andrei</b></a><br><sub>&#64;arsekil</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">53</td>
 <td><sub>Hungary</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/oroszgy"><img src="https://avatars.githubusercontent.com/u/145334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oroszgy"><b>György Orosz</b></a><br><sub>&#64;oroszgy</sub></td>
-<td align="right"><b>182</b></td>
-<td align="right">144</td>
-<td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

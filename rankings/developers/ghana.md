@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 935</sub></a> |
+| <a href="../ghana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 940</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/doetotime"><img src="https://avatars.githubusercontent.com/u/43518001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doetotime"><b>Eden</b></a><br><sub>&#64;doetotime</sub></td>
-<td align="right"><b>259</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">19</td>
 <td><sub>Accra</sub></td>
 </tr>
@@ -221,23 +221,23 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/kennydop"><img src="https://avatars.githubusercontent.com/u/66583052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kennydop"><b>Patrick Offei Danso</b></a><br><sub>&#64;kennydop</sub></td>
-<td align="right"><b>245</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">44</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/adjeibernardmarfo"><img src="https://avatars.githubusercontent.com/u/141770969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adjeibernardmarfo"><b>Bernard Marfo Adjei</b></a><br><sub>&#64;adjeibernardmarfo</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">10</td>
-<td><sub>Accra, Ghana</sub></td>
+<td><a href="https://github.com/kobbyprincee"><img src="https://avatars.githubusercontent.com/u/130059867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobbyprincee"><b>William Kwabena Akoto</b></a><br><sub>&#64;kobbyprincee</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">27</td>
+<td><sub>Accra,Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/kobbyprincee"><img src="https://avatars.githubusercontent.com/u/130059867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kobbyprincee"><b>William Kwabena Akoto</b></a><br><sub>&#64;kobbyprincee</sub></td>
-<td align="right"><b>236</b></td>
-<td align="right">26</td>
-<td><sub>Accra,Ghana</sub></td>
+<td><a href="https://github.com/adjeibernardmarfo"><img src="https://avatars.githubusercontent.com/u/141770969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adjeibernardmarfo"><b>Bernard Marfo Adjei</b></a><br><sub>&#64;adjeibernardmarfo</sub></td>
+<td align="right"><b>237</b></td>
+<td align="right">10</td>
+<td><sub>Accra, Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,273 attributed developers are tracked; the cutoff is 22 followers.
+- Organizations are excluded. 2,282 attributed developers are tracked; the cutoff is 22 followers.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -213,31 +213,31 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/Mamadou8bah"><img src="https://avatars.githubusercontent.com/u/167534888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamadou8bah"><b>Mamadou Bah</b></a><br><sub>&#64;Mamadou8bah</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">29</td>
+<td><sub>Lamin Kerewan, Western Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/Baboucar"><img src="https://avatars.githubusercontent.com/u/20600766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Baboucar"><b>Baboucarr</b></a><br><sub>&#64;Baboucar</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">12</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Sjallow"><img src="https://avatars.githubusercontent.com/u/34775682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sjallow"><b>Sering jallow</b></a><br><sub>&#64;Sjallow</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">50</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/Juniorbarry26"><img src="https://avatars.githubusercontent.com/u/165874341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Juniorbarry26"><b>Alsainey Barry</b></a><br><sub>&#64;Juniorbarry26</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">32</td>
 <td><sub>Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/Mamadou8bah"><img src="https://avatars.githubusercontent.com/u/167534888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mamadou8bah"><b>Mamadou Bah</b></a><br><sub>&#64;Mamadou8bah</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">29</td>
-<td><sub>Lamin Kerewan, Western Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -255,66 +255,66 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/thanos14million605"><img src="https://avatars.githubusercontent.com/u/217688750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thanos14million605"><b>Ebrima Gajaga</b></a><br><sub>&#64;thanos14million605</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">12</td>
+<td><sub>Brikama, Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/Sirhino"><img src="https://avatars.githubusercontent.com/u/129794175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sirhino"><b>Imwealthman</b></a><br><sub>&#64;Sirhino</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">8</td>
 <td><sub>United State,Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Massay"><img src="https://avatars.githubusercontent.com/u/6600405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Massay"><b>Massay Bah</b></a><br><sub>&#64;Massay</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">55</td>
 <td><sub>The Gambia, Banjul</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Degoot-AM"><img src="https://avatars.githubusercontent.com/u/19929487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Degoot-AM"><b>Abdoelnaser M Degoot</b></a><br><sub>&#64;Degoot-AM</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">8</td>
 <td><sub>Banjul, Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/nyassian"><img src="https://avatars.githubusercontent.com/u/56849017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nyassian"><b>EBRIMA NYASSI</b></a><br><sub>&#64;nyassian</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td><sub>Banjul,THE GAMBIA</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/gambiaplay"><img src="https://avatars.githubusercontent.com/u/197351583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gambiaplay"><b>Gambia Play</b></a><br><sub>&#64;gambiaplay</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td><sub>Banjulinding, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/FrancisMario"><img src="https://avatars.githubusercontent.com/u/23318448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrancisMario"><b>Marxlo</b></a><br><sub>&#64;FrancisMario</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">75</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/cyberdavinci"><img src="https://avatars.githubusercontent.com/u/116584020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cyberdavinci"><b>CyberDavinci</b></a><br><sub>&#64;cyberdavinci</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">30</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Dion-verse"><img src="https://avatars.githubusercontent.com/u/246143059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dion-verse"><b>Dawda Mbowe</b></a><br><sub>&#64;Dion-verse</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">26</td>
 <td><sub>gambia</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/thanos14million605"><img src="https://avatars.githubusercontent.com/u/217688750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thanos14million605"><b>Ebrima Gajaga</b></a><br><sub>&#64;thanos14million605</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">12</td>
-<td><sub>Brikama, Gambia</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -374,30 +374,30 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/turkbull"><img src="https://avatars.githubusercontent.com/u/217206167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turkbull"><b>RingoTheBeatle</b></a><br><sub>&#64;turkbull</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">7</td>
-<td><sub>Gambia</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/ebrimasamba"><img src="https://avatars.githubusercontent.com/u/54450380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebrimasamba"><b>Ebrima Samba</b></a><br><sub>&#64;ebrimasamba</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">31</td>
 <td><sub>Manjai Kunda, The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/sansa"><img src="https://avatars.githubusercontent.com/u/1250114?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sansa"><b>Joofy JOOF</b></a><br><sub>&#64;sansa</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">23</td>
 <td><sub>The Gambia</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/mustaphaDarbo"><img src="https://avatars.githubusercontent.com/u/167697460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustaphaDarbo"><b>Mustapha&#95;Darboe</b></a><br><sub>&#64;mustaphaDarbo</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">9</td>
+<td><sub>Gambia</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/turkbull"><img src="https://avatars.githubusercontent.com/u/217206167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/turkbull"><b>RingoTheBeatle</b></a><br><sub>&#64;turkbull</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">7</td>
 <td><sub>Gambia</sub></td>
 </tr>
 <tr>

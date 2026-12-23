@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/mohameden19961"><img src="https://avatars.githubusercontent.com/u/205305118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohameden19961"><b>abdy mohameden</b></a><br><sub>&#64;mohameden19961 · 11 followers</sub></td>
+<td><a href="https://github.com/mohameden19961"><img src="https://avatars.githubusercontent.com/u/205305118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohameden19961"><b>abdy mohameden</b></a><br><sub>&#64;mohameden19961 · 10 followers</sub></td>
 <td align="right"><b>4,179</b></td>
 <td align="right">3,945</td>
 <td align="right">161</td>
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-abdat"><b>Ahmed Abdellahi Abdat</b></a><br><sub>&#64;ahmed-abdat · 34 followers</sub></td>
+<td><a href="https://github.com/ahmed-abdat"><img src="https://avatars.githubusercontent.com/u/102254583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-abdat"><b>Ahmed Abdellahi Abdat</b></a><br><sub>&#64;ahmed-abdat · 33 followers</sub></td>
 <td align="right"><b>1,282</b></td>
 <td align="right">1,249</td>
 <td align="right">7</td>
@@ -683,7 +683,7 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/MamadouAlySy"><img src="https://avatars.githubusercontent.com/u/80212571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamadouAlySy"><b>Mamadou Aly Sy</b></a><br><sub>&#64;MamadouAlySy · 79 followers</sub></td>
+<td><a href="https://github.com/MamadouAlySy"><img src="https://avatars.githubusercontent.com/u/80212571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamadouAlySy"><b>Mamadou Aly Sy</b></a><br><sub>&#64;MamadouAlySy · 78 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">34</td>
 <td align="right">3</td>

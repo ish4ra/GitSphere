@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/codedbychavez"><img src="https://avatars.githubusercontent.com/u/74829200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codedbychavez"><b>Chavez Harris</b></a><br><sub>&#64;codedbychavez</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>33</b></td>
 <td align="right">152</td>
 <td><sub>Guyana</sub></td>
 </tr>

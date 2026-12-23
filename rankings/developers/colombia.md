@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/lucas-barake"><img src="https://avatars.githubusercontent.com/u/86905052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucas-barake"><b>Lucas Patron</b></a><br><sub>&#64;lucas-barake</sub></td>
-<td align="right"><b>250</b></td>
+<td align="right"><b>251</b></td>
 <td align="right">66</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -550,8 +550,8 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/ema28pro"><img src="https://avatars.githubusercontent.com/u/183181665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ema28pro"><b>Emanuel López Franco</b></a><br><sub>&#64;ema28pro</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">42</td>
+<td align="right"><b>240</b></td>
+<td align="right">43</td>
 <td><sub>Colombia</sub></td>
 </tr>
 <tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/san99tiago"><img src="https://avatars.githubusercontent.com/u/23286431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/san99tiago"><b>Santiago Garcia Arango</b></a><br><sub>&#64;san99tiago</sub></td>
-<td align="right"><b>234</b></td>
+<td align="right"><b>235</b></td>
 <td align="right">120</td>
 <td><sub>Medellín, Colombia</sub></td>
 </tr>

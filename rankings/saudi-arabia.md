@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 816</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 821</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;44k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;44k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SA.json">JSON</a>
 
 </div>
 
@@ -696,31 +696,31 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/company-website"><b>HossamGouda/company-website</b></a></td>
-<td align="right"><b>165</b></td>
-<td align="right">2</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><img src="https://github.com/REVENGE977.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/REVENGE977/Discord-Bots-Hack"><b>REVENGE977/Discord-Bots-Hack</b></a><br><sub>Discord Bots Hacking</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">122</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Shoogn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shoogn/OAuth20Server"><b>Shoogn/OAuth20Server</b></a><br><sub>This is OAtuh 2.0 Server and OpenId Connect Provider, implemented by ASP.NET Core</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">74</td>
 <td>SCSS</td>
 </tr>
 <tr>
-<td align="right">100</td>
-<td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/control-panel"><b>HossamGouda/control-panel</b></a></td>
+<td align="right">99</td>
+<td><img src="https://github.com/HossamGouda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HossamGouda/company-website"><b>HossamGouda/company-website</b></a></td>
 <td align="right"><b>164</b></td>
-<td align="right">0</td>
+<td align="right">2</td>
 <td>HTML</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/aniskoubaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aniskoubaa/ros_essentials_cpp"><b>aniskoubaa/ros&#95;essentials&#95;cpp</b></a></td>
+<td align="right"><b>163</b></td>
+<td align="right">148</td>
+<td>Jupyter Notebook</td>
 </tr>
 </tbody>
 </table>
@@ -737,7 +737,7 @@
 | No language detected | 8 | ███▊ | 5.4k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
 | TypeScript | 8 | ███▊ | 2.9k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
 | JavaScript | 8 | ███▊ | 2.4k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |
-| Jupyter Notebook | 6 | ██▉ | 3.2k | #4 <a href="https://github.com/ialhashim/DenseDepth">ialhashim/DenseDepth</a> |
+| Jupyter Notebook | 7 | ███▎ | 3.3k | #4 <a href="https://github.com/ialhashim/DenseDepth">ialhashim/DenseDepth</a> |
 | Kotlin | 6 | ██▉ | 3.0k | #5 <a href="https://github.com/SEAbdulbasit/MusicApp-KMP">SEAbdulbasit/MusicApp-KMP</a> |
 | PHP | 4 | █▉ | 2.5k | #6 <a href="https://github.com/awssat/tailwindo">awssat/tailwindo</a> |
 | Java | 4 | █▉ | 1.4k | #21 <a href="https://github.com/qapqap/TimelineView">qapqap/TimelineView</a> |
@@ -748,14 +748,14 @@
 | C++ | 3 | █▍ | 827 | #47 <a href="https://github.com/OthmanAba/TeamFortress2">OthmanAba/TeamFortress2</a> |
 | Objective-C | 2 | █ | 935 | #18 <a href="https://github.com/BandarHL/BHInstagram">BandarHL/BHInstagram</a> |
 | Swift | 2 | █ | 751 | #17 <a href="https://github.com/KarimEbrahemAbdelaziz/SwiftyMenu">KarimEbrahemAbdelaziz/SwiftyMenu</a> |
-| HTML | 2 | █ | 329 | #97 <a href="https://github.com/HossamGouda/company-website">HossamGouda/company-website</a> |
 | Ruby | 1 | ▌ | 503 | #22 <a href="https://github.com/usmanbashir/haikunator">usmanbashir/haikunator</a> |
 | Objective-C++ | 1 | ▌ | 420 | #31 <a href="https://github.com/WadhahEssam/react-native-theme-switch-animation">WadhahEssam/react-native-theme-switch-a…</a> |
 | Astro | 1 | ▌ | 345 | #44 <a href="https://github.com/SaudiOpenSourceCommunity/SaudiOSS">SaudiOpenSourceCommunity/SaudiOSS</a> |
 | Fortran | 1 | ▌ | 224 | #67 <a href="https://github.com/davidrpugh/pyeconomics">davidrpugh/pyeconomics</a> |
 | Makefile | 1 | ▌ | 181 | #87 <a href="https://github.com/vectozavr/pseudo3DEngine">vectozavr/pseudo3DEngine</a> |
 | C# | 1 | ▌ | 169 | #93 <a href="https://github.com/Touseefelahi/GigeVision">Touseefelahi/GigeVision</a> |
-| SCSS | 1 | ▌ | 164 | #99 <a href="https://github.com/Shoogn/OAuth20Server">Shoogn/OAuth20Server</a> |
+| HTML | 1 | ▌ | 164 | #99 <a href="https://github.com/HossamGouda/company-website">HossamGouda/company-website</a> |
+| SCSS | 1 | ▌ | 164 | #98 <a href="https://github.com/Shoogn/OAuth20Server">Shoogn/OAuth20Server</a> |
 
 </details>
 
@@ -764,7 +764,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 164 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 163 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 618</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tajikistan.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 623</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -290,101 +290,101 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/aminyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aminyx/Cybersec"><b>aminyx/Cybersec</b></a><br><sub>Бесплатный курс кибербезопасности с нуля до Junior: 270 дней на русском и таджикском, сайт с проверкой знаний, CTF, экз…</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/burhon97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/burhon97/Telegramm-App"><b>burhon97/Telegramm-App</b></a><br><sub>clone telegram</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/dev-muhammad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dev-muhammad/Django-course"><b>dev-muhammad/Django-course</b></a><br><sub>Django course notes and projects</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/AbduBook"><b>Abdughafur/AbduBook</b></a><br><sub>The landing page for AbduBook Demo link: https://abdughafur.github.io/AbduBook/</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/AbduGallery"><b>Abdughafur/AbduGallery</b></a><br><sub>Modern macOS-Style Gallery</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/AMP"><b>Abdughafur/AMP</b></a><br><sub>Abdu Music Player the Open-Source project. Clean UI. See from https://abdughafur.github.io/AMP</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/class-9"><b>Abdughafur/class-9</b></a><br><sub>Created by Abdughafur Khujzoda</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/TaskMaster"><b>Abdughafur/TaskMaster</b></a><br><sub>A beautiful, modern, Apple-style task management web app built with pure HTML, CSS, and JavaScript. Designed for smooth…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/WebClones"><b>Abdughafur/WebClones</b></a><br><sub>WebClones</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Abdughafur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdughafur/Win11-wallpapers"><b>Abdughafur/Win11-wallpapers</b></a><br><sub>A curated collection of Windows 11 wallpapers for desktop customization.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/shukkkur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukkkur/Exploring-Cryptocurrency-Market"><b>shukkkur/Exploring-Cryptocurrency-Market</b></a><br><sub>To better understand the growth and impact of Bitcoin and other cryptocurrencies I explore the market capitalization of…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/veyxov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/veyxov/mvc.nvim"><b>veyxov/mvc.nvim</b></a><br><sub>A plugin for flying inside a .NET MVC project 🕸️</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/shukkkur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shukkkur/Classify-Song-Genres-from-Audio-Data"><b>shukkkur/Classify-Song-Genres-from-Audio-Data</b></a><br><sub>Python ML Methods to classify songs into genres.</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">4</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/alifpay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alifpay/qs"><b>alifpay/qs</b></a><br><sub>nats delay message</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">52</td>
-<td><img src="https://github.com/aminyx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aminyx/Cybersec"><b>aminyx/Cybersec</b></a><br><sub>Бесплатный курс кибербезопасности с нуля до Junior: 270 дней на русском и таджикском, сайт с проверкой знаний, CTF, экз…</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -733,13 +733,13 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 17 | ████████ | 198 | #8 <a href="https://github.com/n1k02/three-js-projects">n1k02/three-js-projects</a> |
-| Python | 13 | ██████▏ | 485 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
+| Python | 13 | ██████▏ | 486 | #1 <a href="https://github.com/shukkkur/VolleyVision">shukkkur/VolleyVision</a> |
 | Go | 11 | █████▏ | 171 | #4 <a href="https://github.com/alifpay/clean">alifpay/clean</a> |
 | C# | 11 | █████▏ | 163 | #2 <a href="https://github.com/abdullokhonz/Bookkeeping">abdullokhonz/Bookkeeping</a> |
 | Jupyter Notebook | 11 | █████▏ | 96 | #28 <a href="https://github.com/shukkkur/John-Snows-Ghost-Map">shukkkur/John-Snows-Ghost-Map</a> |
 | TypeScript | 6 | ██▉ | 92 | #6 <a href="https://github.com/11bit/jotai-minidb">11bit/jotai-minidb</a> |
 | No language detected | 4 | █▉ | 42 | #26 <a href="https://github.com/abdullokhonz/abdullokhonz">abdullokhonz/abdullokhonz</a> |
-| CSS | 4 | █▉ | 39 | #41 <a href="https://github.com/Abdughafur/AbduBook">Abdughafur/AbduBook</a> |
+| CSS | 4 | █▉ | 39 | #42 <a href="https://github.com/Abdughafur/AbduBook">Abdughafur/AbduBook</a> |
 | Java | 4 | █▉ | 28 | #91 <a href="https://github.com/kurushqosimi/calculator">kurushqosimi/calculator</a> |
 | Kotlin | 3 | █▍ | 27 | #33 <a href="https://github.com/Abdughafur/ChessTime">Abdughafur/ChessTime</a> |
 | C++ | 3 | █▍ | 25 | #53 <a href="https://github.com/awtb/Rita">awtb/Rita</a> |
@@ -747,7 +747,7 @@
 | PHP | 2 | █ | 82 | #3 <a href="https://github.com/bakhtiyor/leetcode-challenge">bakhtiyor/leetcode-challenge</a> |
 | C | 2 | █ | 29 | #16 <a href="https://github.com/guloff/folio-firmware">guloff/folio-firmware</a> |
 | Lua | 2 | █ | 21 | #36 <a href="https://github.com/veyxov/nvim">veyxov/nvim</a> |
-| HTML | 2 | █ | 18 | #46 <a href="https://github.com/Abdughafur/WebClones">Abdughafur/WebClones</a> |
+| HTML | 2 | █ | 18 | #47 <a href="https://github.com/Abdughafur/WebClones">Abdughafur/WebClones</a> |
 | Swift | 1 | ▌ | 17 | #14 <a href="https://github.com/behruzinho/MacSense">behruzinho/MacSense</a> |
 | Shell | 1 | ▌ | 13 | #22 <a href="https://github.com/sr-44/dots">sr-44/dots</a> |
 | SQL | 1 | ▌ | 8 | #74 <a href="https://github.com/shukkkur/International-Debt-Statistics">shukkkur/International-Debt-Statistics</a> |

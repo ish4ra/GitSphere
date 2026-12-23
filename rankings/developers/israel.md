@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 971</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 978</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -614,7 +614,7 @@
 <td align="right">85</td>
 <td><a href="https://github.com/shaypal5"><img src="https://avatars.githubusercontent.com/u/917954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaypal5"><b>Shay Palachy-Affek</b></a><br><sub>&#64;shaypal5</sub></td>
 <td align="right"><b>249</b></td>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -626,24 +626,24 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/oranagra"><img src="https://avatars.githubusercontent.com/u/7045099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oranagra"><b>Oran Agra</b></a><br><sub>&#64;oranagra</sub></td>
-<td align="right"><b>246</b></td>
-<td align="right">12</td>
-<td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/hassonor"><img src="https://avatars.githubusercontent.com/u/70104184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassonor"><b>Or Hasson</b></a><br><sub>&#64;hassonor</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">56</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/igalklebanov"><img src="https://avatars.githubusercontent.com/u/14938291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igalklebanov"><b>Igal Klebanov</b></a><br><sub>&#64;igalklebanov</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">54</td>
 <td><sub>Tel Aviv, Israel</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
+<td><a href="https://github.com/oranagra"><img src="https://avatars.githubusercontent.com/u/7045099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oranagra"><b>Oran Agra</b></a><br><sub>&#64;oranagra</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">12</td>
+<td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>

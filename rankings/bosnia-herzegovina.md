@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 669</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/bosnia-herzegovina.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 675</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -152,7 +152,7 @@
 <td align="right">19</td>
 <td><img src="https://github.com/nadirbad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nadirbad/VerticalSliceArchitecture"><b>nadirbad/VerticalSliceArchitecture</b></a><br><sub>Vertical Slice Architecture solution template in .NET 10</sub></td>
 <td align="right"><b>607</b></td>
-<td align="right">101</td>
+<td align="right">100</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/Nbc66.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nbc66/source-sdk-2013-ce"><b>Nbc66/source-sdk-2013-ce</b></a><br><sub>Source SDK 2013 Community Edition is a fork of the 2013 sdk repo of the source engine which fixes most of the things th…</sub></td>
 <td align="right"><b>267</b></td>
-<td align="right">94</td>
+<td align="right">93</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -763,7 +763,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 70 stars; 150 attributed candidates are tracked.
-- 113 multi-repository owners are queued for expansion.
+- 103 multi-repository owners are queued for expansion.
 - **Location discovery:** term 19 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

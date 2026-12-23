@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Helionux"><img src="https://avatars.githubusercontent.com/u/161780751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Helionux"><b>Deoule-Allah Madjitoloum Heliodore</b></a><br><sub>&#64;Helionux</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">62</td>
 <td><sub>Tchad</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Abdelkerim516"><img src="https://avatars.githubusercontent.com/u/165716982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdelkerim516"><b>ABDEL&#95;ABBO</b></a><br><sub>&#64;Abdelkerim516</sub></td>
-<td align="right"><b>126</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">51</td>
 <td><sub>N&#39;djamena</sub></td>
 </tr>

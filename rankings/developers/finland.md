@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ekknod"><img src="https://avatars.githubusercontent.com/u/17956079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ekknod"><b>ekknod</b></a><br><sub>&#64;ekknod</sub></td>
-<td align="right"><b>1,569</b></td>
+<td align="right"><b>1,570</b></td>
 <td align="right">32</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -763,8 +763,8 @@
 | 129 | [Ari Perkkiö](https://github.com/AriPerkkio) <sub>&#64;AriPerkkio</sub> | **258** | 144 | <sub>Finland, Oulu</sub> |
 | 130 | [Margit Tennosaar](https://github.com/margittennosaar) <sub>&#64;margittennosaar</sub> | **258** | 3 | <sub>Helsinki</sub> |
 | 131 | [Alejandro Duarte](https://github.com/alejandro-du) <sub>&#64;alejandro-du</sub> | **256** | 151 | <sub>Turku, Finland</sub> |
-| 132 | [Else, Someone](https://github.com/SomeoneSerge) <sub>&#64;SomeoneSerge</sub> | **255** | 154 | <sub>Helsinki, FI</sub> |
-| 133 | [Mathias Fredriksson](https://github.com/mafredri) <sub>&#64;mafredri</sub> | **255** | 132 | <sub>Finland</sub> |
+| 132 | [Mathias Fredriksson](https://github.com/mafredri) <sub>&#64;mafredri</sub> | **255** | 132 | <sub>Finland</sub> |
+| 133 | [Else, Someone](https://github.com/SomeoneSerge) <sub>&#64;SomeoneSerge</sub> | **254** | 154 | <sub>Helsinki, FI</sub> |
 | 134 | [celeron55](https://github.com/celeron55) <sub>&#64;celeron55</sub> | **253** | 40 | <sub>Finland</sub> |
 | 135 | [aturtur](https://github.com/aturtur) <sub>&#64;aturtur</sub> | **252** | 9 | <sub>Finland</sub> |
 | 136 | [Lauri Ojansivu](https://github.com/xet7) <sub>&#64;xet7</sub> | **251** | 575 | <sub>Finland</sub> |
@@ -776,10 +776,10 @@
 | 142 | [Hannes Juutilainen](https://github.com/hjuutilainen) <sub>&#64;hjuutilainen</sub> | **248** | 35 | <sub>Jyväskylä, Finland</sub> |
 | 143 | [Misha Sannikov](https://github.com/Atarity) <sub>&#64;Atarity</sub> | **246** | 55 | <sub>Helsinki</sub> |
 | 144 | [Antti Rössi](https://github.com/appelsiini) <sub>&#64;appelsiini</sub> | **246** | 7 | <sub>Helsinki, Finland</sub> |
-| 145 | [Thu Nghiem](https://github.com/nghiemthu) <sub>&#64;nghiemthu</sub> | **244** | 55 | <sub>Helsinki</sub> |
+| 145 | [Thu Nghiem](https://github.com/nghiemthu) <sub>&#64;nghiemthu</sub> | **245** | 55 | <sub>Helsinki</sub> |
 | 146 | [Ossi Hanhinen](https://github.com/ohanhi) <sub>&#64;ohanhi</sub> | **243** | 87 | <sub>Finland</sub> |
-| 147 | [Aminda Suomalainen ⚧](https://github.com/Mikaela) <sub>&#64;Mikaela</sub> | **241** | 98 | <sub>Helsinki, Finland</sub> |
-| 148 | [First Sutham](https://github.com/heyfirst) <sub>&#64;heyfirst</sub> | **240** | 104 | <sub>Helsinki, Finland</sub> |
+| 147 | [First Sutham](https://github.com/heyfirst) <sub>&#64;heyfirst</sub> | **240** | 104 | <sub>Helsinki, Finland</sub> |
+| 148 | [Aminda Suomalainen ⚧](https://github.com/Mikaela) <sub>&#64;Mikaela</sub> | **240** | 98 | <sub>Helsinki, Finland</sub> |
 | 149 | [Mofei Zhu](https://github.com/zmofei) <sub>&#64;zmofei</sub> | **239** | 37 | <sub>Finland</sub> |
 | 150 | [Jussi Hietanen](https://github.com/jussihi) <sub>&#64;jussihi</sub> | **239** | 36 | <sub>Seinäjoki, Finland</sub> |
 | 151 | [Petri Paavola](https://github.com/petripaavola) <sub>&#64;petripaavola</sub> | **239** | 14 | <sub>Finland</sub> |

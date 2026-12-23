@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 917</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 924</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1630,32 +1630,32 @@
 | 972 | [Adriana Cabrera Escobar](https://github.com/AdriCabrera) <sub>&#64;AdriCabrera</sub> | **4** | 8 | <sub>Bolivia</sub> |
 | 973 | [Erwin Paredez](https://github.com/erwinparedez) <sub>&#64;erwinparedez</sub> | **4** | 8 | <sub>Cochabamba - Bolivia</sub> |
 | 974 | [Ofelia Villca Villanueva](https://github.com/ofevivi) <sub>&#64;ofevivi</sub> | **4** | 8 | <sub>Sucre, Bolivia</sub> |
-| 975 | [SebastianNegrete](https://github.com/sebastiannegreteprado78-sys) <sub>&#64;sebastiannegreteprado78-sys</sub> | **4** | 7 | <sub>santa cruz - Bolivia</sub> |
-| 976 | [jhessika-zarate](https://github.com/jhessika-zarate) <sub>&#64;jhessika-zarate</sub> | **4** | 6 | <sub>La Paz, Bolivia</sub> |
-| 977 | [Jorge Luis Medina Torrez](https://github.com/jorgeluismedina) <sub>&#64;jorgeluismedina</sub> | **4** | 6 | <sub>La Paz, Bolivia</sub> |
-| 978 | [Miguel](https://github.com/mikiDino) <sub>&#64;mikiDino</sub> | **4** | 6 | <sub>Cochabamba - Bolivia</sub> |
-| 979 | [Nicoo](https://github.com/n5i9c0l) <sub>&#64;n5i9c0l</sub> | **4** | 6 | <sub>Bolivia</sub> |
-| 980 | [Núcleo Gnu/Linux](https://github.com/nucleognulinux) <sub>&#64;nucleognulinux</sub> | **4** | 6 | <sub>Bolivia</sub> |
-| 981 | [Rommy Barriga](https://github.com/RomitaDinda) <sub>&#64;RomitaDinda</sub> | **4** | 6 | <sub>Bolivia</sub> |
-| 982 | [Satoshi Chibana](https://github.com/Smau5) <sub>&#64;Smau5</sub> | **4** | 6 | <sub>Bolivia</sub> |
-| 983 | [Eduardo Oliva Sandoval](https://github.com/edolivasan) <sub>&#64;edolivasan</sub> | **4** | 5 | <sub>La Paz, Bolivia</sub> |
-| 984 | [fer](https://github.com/ferkira) <sub>&#64;ferkira</sub> | **4** | 5 | <sub>la paz bolivia</sub> |
-| 985 | [Juan Pablo Villazon (JuanPi)](https://github.com/jpvillazon) <sub>&#64;jpvillazon</sub> | **4** | 5 | <sub>Santa Cruz Bolivia.</sub> |
-| 986 | [Pedro Teran](https://github.com/KetanoLab) <sub>&#64;KetanoLab</sub> | **4** | 5 | <sub>La Paz, Bolivia</sub> |
-| 987 | [Marcelo Oros](https://github.com/marclo077) <sub>&#64;marclo077</sub> | **4** | 5 | <sub>Oruro - Bolivia</sub> |
-| 988 | [Jorge Villafuerte](https://github.com/villaxd123) <sub>&#64;villaxd123</sub> | **4** | 5 | <sub>Bolivia</sub> |
-| 989 | [The Weed Doctor](https://github.com/AdrianJAM) <sub>&#64;AdrianJAM</sub> | **4** | 4 | <sub>Santa Cruz, Bolivia</sub> |
-| 990 | [Daniel](https://github.com/dorellanah) <sub>&#64;dorellanah</sub> | **4** | 4 | <sub>Bolivia</sub> |
-| 991 | [Marcel Barrero](https://github.com/lmbarrero) <sub>&#64;lmbarrero</sub> | **4** | 4 | <sub>Cochabamba, Bolivia</sub> |
-| 992 | [Michaell Alavedra](https://github.com/michael-eficientis) <sub>&#64;michael-eficientis</sub> | **4** | 4 | <sub>Santa Cruz - Bolivia</sub> |
-| 993 | [Sebastian Andree Lopera Quevedo](https://github.com/SebitaQL) <sub>&#64;SebitaQL</sub> | **4** | 4 | <sub>Bolivia</sub> |
-| 994 | [Alex Huarina](https://github.com/alexhuarina) <sub>&#64;alexhuarina</sub> | **4** | 3 | <sub>La Paz - Bolivia</sub> |
-| 995 | [Maria Fernanda Maciel Rojas](https://github.com/MacielRojas) <sub>&#64;MacielRojas</sub> | **4** | 3 | <sub>Santa Cruz, Bolivia</sub> |
-| 996 | [Mariana Camacho](https://github.com/MarianaCO7) <sub>&#64;MarianaCO7</sub> | **4** | 3 | <sub>Bolivia</sub> |
-| 997 | [Brenda Garcia](https://github.com/brengg4) <sub>&#64;brengg4</sub> | **4** | 2 | <sub>Cochabamba-Bolivia</sub> |
-| 998 | [Luis Fernando Choque Arana](https://github.com/luisfernandoch) <sub>&#64;luisfernandoch</sub> | **4** | 2 | <sub>La Paz, Bolivia</sub> |
-| 999 | [Rolando Huarachi Quispe](https://github.com/rolihq) <sub>&#64;rolihq</sub> | **4** | 2 | <sub>La Paz - Bolivia</sub> |
-| 1000 | [Alberto Choque](https://github.com/A7bertus) <sub>&#64;A7bertus</sub> | **4** | 1 | <sub>Bolivia</sub> |
+| 975 | [Roberto Carlos Romay Medina](https://github.com/Roccouu) <sub>&#64;Roccouu</sub> | **4** | 8 | <sub>Potosí, Bolivia</sub> |
+| 976 | [SebastianNegrete](https://github.com/sebastiannegreteprado78-sys) <sub>&#64;sebastiannegreteprado78-sys</sub> | **4** | 7 | <sub>santa cruz - Bolivia</sub> |
+| 977 | [jhessika-zarate](https://github.com/jhessika-zarate) <sub>&#64;jhessika-zarate</sub> | **4** | 6 | <sub>La Paz, Bolivia</sub> |
+| 978 | [Jorge Luis Medina Torrez](https://github.com/jorgeluismedina) <sub>&#64;jorgeluismedina</sub> | **4** | 6 | <sub>La Paz, Bolivia</sub> |
+| 979 | [Miguel](https://github.com/mikiDino) <sub>&#64;mikiDino</sub> | **4** | 6 | <sub>Cochabamba - Bolivia</sub> |
+| 980 | [Nicoo](https://github.com/n5i9c0l) <sub>&#64;n5i9c0l</sub> | **4** | 6 | <sub>Bolivia</sub> |
+| 981 | [Núcleo Gnu/Linux](https://github.com/nucleognulinux) <sub>&#64;nucleognulinux</sub> | **4** | 6 | <sub>Bolivia</sub> |
+| 982 | [Rommy Barriga](https://github.com/RomitaDinda) <sub>&#64;RomitaDinda</sub> | **4** | 6 | <sub>Bolivia</sub> |
+| 983 | [Satoshi Chibana](https://github.com/Smau5) <sub>&#64;Smau5</sub> | **4** | 6 | <sub>Bolivia</sub> |
+| 984 | [Eduardo Oliva Sandoval](https://github.com/edolivasan) <sub>&#64;edolivasan</sub> | **4** | 5 | <sub>La Paz, Bolivia</sub> |
+| 985 | [fer](https://github.com/ferkira) <sub>&#64;ferkira</sub> | **4** | 5 | <sub>la paz bolivia</sub> |
+| 986 | [Juan Pablo Villazon (JuanPi)](https://github.com/jpvillazon) <sub>&#64;jpvillazon</sub> | **4** | 5 | <sub>Santa Cruz Bolivia.</sub> |
+| 987 | [Pedro Teran](https://github.com/KetanoLab) <sub>&#64;KetanoLab</sub> | **4** | 5 | <sub>La Paz, Bolivia</sub> |
+| 988 | [Marcelo Oros](https://github.com/marclo077) <sub>&#64;marclo077</sub> | **4** | 5 | <sub>Oruro - Bolivia</sub> |
+| 989 | [Jorge Villafuerte](https://github.com/villaxd123) <sub>&#64;villaxd123</sub> | **4** | 5 | <sub>Bolivia</sub> |
+| 990 | [The Weed Doctor](https://github.com/AdrianJAM) <sub>&#64;AdrianJAM</sub> | **4** | 4 | <sub>Santa Cruz, Bolivia</sub> |
+| 991 | [Daniel](https://github.com/dorellanah) <sub>&#64;dorellanah</sub> | **4** | 4 | <sub>Bolivia</sub> |
+| 992 | [Marcel Barrero](https://github.com/lmbarrero) <sub>&#64;lmbarrero</sub> | **4** | 4 | <sub>Cochabamba, Bolivia</sub> |
+| 993 | [Michaell Alavedra](https://github.com/michael-eficientis) <sub>&#64;michael-eficientis</sub> | **4** | 4 | <sub>Santa Cruz - Bolivia</sub> |
+| 994 | [Sebastian Andree Lopera Quevedo](https://github.com/SebitaQL) <sub>&#64;SebitaQL</sub> | **4** | 4 | <sub>Bolivia</sub> |
+| 995 | [Alex Huarina](https://github.com/alexhuarina) <sub>&#64;alexhuarina</sub> | **4** | 3 | <sub>La Paz - Bolivia</sub> |
+| 996 | [Maria Fernanda Maciel Rojas](https://github.com/MacielRojas) <sub>&#64;MacielRojas</sub> | **4** | 3 | <sub>Santa Cruz, Bolivia</sub> |
+| 997 | [Mariana Camacho](https://github.com/MarianaCO7) <sub>&#64;MarianaCO7</sub> | **4** | 3 | <sub>Bolivia</sub> |
+| 998 | [Brenda Garcia](https://github.com/brengg4) <sub>&#64;brengg4</sub> | **4** | 2 | <sub>Cochabamba-Bolivia</sub> |
+| 999 | [Luis Fernando Choque Arana](https://github.com/luisfernandoch) <sub>&#64;luisfernandoch</sub> | **4** | 2 | <sub>La Paz, Bolivia</sub> |
+| 1000 | [Rolando Huarachi Quispe](https://github.com/rolihq) <sub>&#64;rolihq</sub> | **4** | 2 | <sub>La Paz - Bolivia</sub> |
 
 </details>
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,255 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,259 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 18 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

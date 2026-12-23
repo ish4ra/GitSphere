@@ -32,8 +32,8 @@
   {"rank":23,"id":"U_kgDOBvi8cA","login":"PATRICKNDIZEYE","name":null,"url":"https://github.com/PATRICKNDIZEYE","avatarUrl":"https://avatars.githubusercontent.com/u/116964464?s=80&v=4","followers":276,"publicRepos":80,"location":"rwanda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":24,"id":"U_kgDODO_COg","login":"ABDUSALIMSUBAHIELBASHI","name":"Abdu Salim [ Mr push ]","url":"https://github.com/ABDUSALIMSUBAHIELBASHI","avatarUrl":"https://avatars.githubusercontent.com/u/217039418?s=80&v=4","followers":263,"publicRepos":74,"location":"Rwanda 🇷🇼 Kigali","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":25,"id":"MDQ6VXNlcjExMjU2NDgx","login":"Timtech4u","name":"Timothy Olaleke","url":"https://github.com/Timtech4u","avatarUrl":"https://avatars.githubusercontent.com/u/11256481?s=80&v=4","followers":250,"publicRepos":165,"location":"Kigali, Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
-  {"rank":26,"id":"U_kgDOC7EmwQ","login":"12ELICHA34","name":"Ishema Elicha promesse","url":"https://github.com/12ELICHA34","avatarUrl":"https://avatars.githubusercontent.com/u/196159169?s=80&v=4","followers":249,"publicRepos":2,"location":"kicukiro","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
-  {"rank":27,"id":"U_kgDOC8QtNQ","login":"IMENAKING","name":"IMENA KING","url":"https://github.com/IMENAKING","avatarUrl":"https://avatars.githubusercontent.com/u/197406005?s=80&v=4","followers":234,"publicRepos":3,"location":"rwanda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":26,"id":"U_kgDOC7EmwQ","login":"12ELICHA34","name":"Ishema Elicha promesse","url":"https://github.com/12ELICHA34","avatarUrl":"https://avatars.githubusercontent.com/u/196159169?s=80&v=4","followers":249,"publicRepos":2,"location":"kicukiro","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
+  {"rank":27,"id":"U_kgDOC8QtNQ","login":"IMENAKING","name":"IMENA KING","url":"https://github.com/IMENAKING","avatarUrl":"https://avatars.githubusercontent.com/u/197406005?s=80&v=4","followers":234,"publicRepos":3,"location":"rwanda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":28,"id":"MDQ6VXNlcjg2MTIxMTMw","login":"Jadoiconic","name":"NIZEYIMANA Jean de Dieu","url":"https://github.com/Jadoiconic","avatarUrl":"https://avatars.githubusercontent.com/u/86121130?s=80&v=4","followers":224,"publicRepos":28,"location":"Kigali","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":29,"id":"MDQ6VXNlcjM4NjM0OTc=","login":"API-Imperfect","name":"Alpha Omondi Ogilo","url":"https://github.com/API-Imperfect","avatarUrl":"https://avatars.githubusercontent.com/u/3863497?s=80&v=4","followers":222,"publicRepos":44,"location":"Kigali,Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":30,"id":"U_kgDOCUv4Sg","login":"Mathias-Kabango3","name":"Mathias Kabango","url":"https://github.com/Mathias-Kabango3","avatarUrl":"https://avatars.githubusercontent.com/u/155973706?s=80&v=4","followers":219,"publicRepos":57,"location":"Kigali","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBhzk1A","login":"kent250","name":"SHUMBUSHO Irumva","url":"https://github.com/kent250","avatarUrl":"https://avatars.githubusercontent.com/u/102556884?s=80&v=4","followers":12,"publicRepos":19,"location":"Kigali, Rwanda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"U_kgDOCvB5BA","login":"MagnifiqueUwizeye01","name":"Uwizeye Magnifique","url":"https://github.com/MagnifiqueUwizeye01","avatarUrl":"https://avatars.githubusercontent.com/u/183531780?s=80&v=4","followers":12,"publicRepos":16,"location":"Kigali,Gasabo","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "6344f42fc3a3bbc6",
-"updatedAt": "2026-12-23T16:17:21.050Z",
+"contentHash": "5a04953321eec3a3",
+"updatedAt": "2026-12-23T17:01:22.540Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T16:17:21.050Z"
+"generatedAt": "2026-12-23T17:01:22.540Z"
 }

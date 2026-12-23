@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/timtjoe"><img src="https://avatars.githubusercontent.com/u/106974662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timtjoe"><b>Timothy</b></a><br><sub>&#64;timtjoe</sub></td>
-<td align="right"><b>62</b></td>
+<td align="right"><b>63</b></td>
 <td align="right">83</td>
 <td><sub>Liberia, West Africa</sub></td>
 </tr>

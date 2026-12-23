@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 383</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/fiji.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 386</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,115 +605,115 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><img src="https://github.com/OneManJS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OneManJS/Lumora-WiKi"><b>OneManJS/Lumora-WiKi</b></a><br><sub>NextMediaHub使用说明</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><img src="https://github.com/RaySharing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaySharing/GetHanziBihuaGIF"><b>RaySharing/GetHanziBihuaGIF</b></a><br><sub>Python获取百度汉语的汉字笔顺GIF动图</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/shadowzey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadowzey/MySite"><b>shadowzey/MySite</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/huangyao110.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/huangyao110/Petal_diseasa"><b>huangyao110/Petal&#95;diseasa</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/JonGates.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JonGates/DesktopLife"><b>JonGates/DesktopLife</b></a><br><sub>Windows 10/11 insect screensaver &amp; desktop pets. Native .scr with dark/light themes, multi-monitor insects, and a mouse…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/m986883511.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m986883511/cc-aio"><b>m986883511/cc-aio</b></a><br><sub>PVE all in one快速部署</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/open-source-force.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-source-force/SaVaGe"><b>open-source-force/SaVaGe</b></a><br><sub>A repo for the Open Source Force logo</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/xutianq999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xutianq999/simon"><b>xutianq999/simon</b></a><br><sub>real&#95;time&#95;ai&#95;console</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/zhenttang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhenttang/yunkebaiban"><b>zhenttang/yunkebaiban</b></a></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/mengfanjie95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mengfanjie95/Documents"><b>mengfanjie95/Documents</b></a><br><sub>知识图谱相关论文分类汇总</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/lei1996.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lei1996/py-trader"><b>lei1996/py-trader</b></a><br><sub>马丁格尔币本位策略</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/SkylerSkr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SkylerSkr/Skr3D"><b>SkylerSkr/Skr3D</b></a><br><sub>DDD+CQRS+Event</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/evesgf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evesgf/LarkBot"><b>evesgf/LarkBot</b></a><br><sub>练手用家用型机器人</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/open-source-force.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/open-source-force/osf-blog"><b>open-source-force/osf-blog</b></a><br><sub>A place for members of the Open Source Force community to publish articles.</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/zionchao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zionchao/AutoPublish"><b>zionchao/AutoPublish</b></a><br><sub>互联网平台自动发布评论并截图</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/anav5704.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anav5704/websocket-live-cursors"><b>anav5704/websocket-live-cursors</b></a><br><sub>Real-time cursor sharing app - trying out web sockets</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/OneManJS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OneManJS/Lumora-WiKi"><b>OneManJS/Lumora-WiKi</b></a><br><sub>NextMediaHub使用说明</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">1</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -735,7 +735,7 @@
 | Python | 23 | ████████ | 599 | #4 <a href="https://github.com/mucsbr/amq2api">mucsbr/amq2api</a> |
 | C# | 16 | █████▋ | 250 | #9 <a href="https://github.com/188867052/MatrixAdmin">188867052/MatrixAdmin</a> |
 | TypeScript | 9 | ███▏ | 82 | #22 <a href="https://github.com/rht-fsang/ai-blog-public">rht-fsang/ai-blog-public</a> |
-| No language detected | 9 | ███▏ | 64 | #33 <a href="https://github.com/JonGates/infobright">JonGates/infobright</a> |
+| No language detected | 9 | ███▏ | 65 | #33 <a href="https://github.com/JonGates/infobright">JonGates/infobright</a> |
 | Java | 7 | ██▍ | 201 | #7 <a href="https://github.com/LPTim/Stop-master">LPTim/Stop-master</a> |
 | JavaScript | 6 | ██▏ | 690 | #1 <a href="https://github.com/mucsbr/ppt-agent-workflow-san">mucsbr/ppt-agent-workflow-san</a> |
 | C | 3 | █ | 270 | #3 <a href="https://github.com/JonGates/jon">JonGates/jon</a> |

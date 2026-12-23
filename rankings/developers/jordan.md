@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 606</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 613</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -605,24 +605,24 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/hsen-dev"><img src="https://avatars.githubusercontent.com/u/838769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hsen-dev"><b>Ria</b></a><br><sub>&#64;hsen-dev</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">0</td>
-<td><sub>ir</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/malkouz"><img src="https://avatars.githubusercontent.com/u/4737440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malkouz"><b>Moayad Al Kouz</b></a><br><sub>&#64;malkouz</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">43</td>
 <td><sub>Amman - Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Updatelap"><img src="https://avatars.githubusercontent.com/u/49656896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Updatelap"><b>Jafar Abo Nada</b></a><br><sub>&#64;Updatelap</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">11</td>
 <td><sub>Jordan, amman</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/hsen-dev"><img src="https://avatars.githubusercontent.com/u/838769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hsen-dev"><b>Ria</b></a><br><sub>&#64;hsen-dev</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">0</td>
+<td><sub>ir</sub></td>
 </tr>
 <tr>
 <td align="right">87</td>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,151 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,150 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 10 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

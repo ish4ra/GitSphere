@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 657</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 660</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/AlexanderBagel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexanderBagel/ProcessMemoryMap"><b>AlexanderBagel/ProcessMemoryMap</b></a><br><sub>Deep memory analysis for Windows processes — the tool that saves you hours of debugging</sub></td>
-<td align="right"><b>177</b></td>
+<td align="right"><b>178</b></td>
 <td align="right">30</td>
 <td>Pascal</td>
 </tr>
@@ -737,7 +737,7 @@
 | JavaScript | 9 | ██▍ | 606 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
 | PHP | 6 | █▌ | 479 | #6 <a href="https://github.com/intelliants/subrion">intelliants/subrion</a> |
 | Dart | 5 | █▎ | 166 | #33 <a href="https://github.com/delletenebre/Yamus">delletenebre/Yamus</a> |
-| Pascal | 4 | █ | 367 | #16 <a href="https://github.com/AlexanderBagel/ProcessMemoryMap">AlexanderBagel/ProcessMemoryMap</a> |
+| Pascal | 4 | █ | 368 | #16 <a href="https://github.com/AlexanderBagel/ProcessMemoryMap">AlexanderBagel/ProcessMemoryMap</a> |
 | Kotlin | 4 | █ | 148 | #26 <a href="https://github.com/4inodev/Neomorphic-FrameLayout-Android">4inodev/Neomorphic-FrameLayout-Android</a> |
 | Java | 3 | ▊ | 1.2k | #1 <a href="https://github.com/eszdman/PhotonCamera">eszdman/PhotonCamera</a> |
 | C++ | 3 | ▊ | 416 | #5 <a href="https://github.com/buzzySmile/qBreakpad">buzzySmile/qBreakpad</a> |

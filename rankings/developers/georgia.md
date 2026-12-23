@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 780</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman</sub></td>
-<td align="right"><b>261</b></td>
-<td align="right">139</td>
-<td><sub>Georgia, Tbilisi</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/tatocaster"><img src="https://avatars.githubusercontent.com/u/5938893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tatocaster"><b>Merab Tato Kutalia</b></a><br><sub>&#64;tatocaster</sub></td>
 <td align="right"><b>261</b></td>
 <td align="right">56</td>
 <td><sub>Tbilisi</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/akalongman"><img src="https://avatars.githubusercontent.com/u/423050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akalongman"><b>Avtandil Kikabidze</b></a><br><sub>&#64;akalongman</sub></td>
+<td align="right"><b>260</b></td>
+<td align="right">139</td>
+<td><sub>Georgia, Tbilisi</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -818,7 +818,7 @@
 | 184 | [Zak](https://github.com/LogicaldataCo) <sub>&#64;LogicaldataCo</sub> | **46** | 279 | <sub>Tbilisi</sub> |
 | 185 | [Vadim Smirnov](https://github.com/ukint-vs) <sub>&#64;ukint-vs</sub> | **46** | 70 | <sub>Tbilisi</sub> |
 | 186 | [Irakli Salia](https://github.com/Isalia20) <sub>&#64;Isalia20</sub> | **46** | 39 | <sub>Tbilisi, Georgia</sub> |
-| 187 | [Dimitri Kurashvili](https://github.com/dimakura) <sub>&#64;dimakura</sub> | **46** | 32 | <sub>Tbilisi, Georgia</sub> |
+| 187 | [Dimitri Kurashvili](https://github.com/dimakura) <sub>&#64;dimakura</sub> | **46** | 33 | <sub>Tbilisi, Georgia</sub> |
 | 188 | [Ivane Tvildiani](https://github.com/Vanoo123) <sub>&#64;Vanoo123</sub> | **46** | 22 | <sub>Tbilisi/თბილისი</sub> |
 | 189 | [Jennet Hemrayeva](https://github.com/Jennetiero) <sub>&#64;Jennetiero</sub> | **46** | 14 | <sub>Georgia, Tbilisi</sub> |
 | 190 | [Bloodcrane](https://github.com/Bloodcrane) <sub>&#64;Bloodcrane</sub> | **46** | 13 | <sub>Tbilisi, Georgia</sub> |

@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/thongtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thongtech/go-legacy-win7"><b>thongtech/go-legacy-win7</b></a><br><sub>Go programming language with Windows 7/8/8.1, early Windows 10 and Server 2008 R2/2012/2012 R2/2016/2019 support, plus…</sub></td>
+<td align="right"><b>292</b></td>
+<td align="right">32</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/BlueMystical.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlueMystical/EDHM_UI"><b>BlueMystical/EDHM&#95;UI</b></a><br><sub>User Interface for EDHM mod (Elite Dangerous)</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">25</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/thongtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thongtech/go-legacy-win7"><b>thongtech/go-legacy-win7</b></a><br><sub>Go programming language with Windows 7/8/8.1, early Windows 10 and Server 2008 R2/2012/2012 R2/2016/2019 support, plus…</sub></td>
-<td align="right"><b>288</b></td>
-<td align="right">32</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -493,23 +493,23 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/flate"><b>home-operations/flate</b></a><br><sub>Inflate, validate, and diff Flux resources ⇄</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">29</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kromgo"><b>home-operations/kromgo</b></a><br><sub>Build badges and graphs from PromQL and share them in your READMEs</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">8</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/flate"><b>home-operations/flate</b></a><br><sub>Inflate, validate, and diff Flux resources ⇄</sub></td>
-<td align="right"><b>164</b></td>
-<td align="right">29</td>
-<td>Go</td>
-</tr>
-<tr>
 <td align="right">70</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/kopiur"><b>home-operations/kopiur</b></a><br><sub>A Kopia-native Kubernetes backup operator written in Rust</sub></td>
-<td align="right"><b>159</b></td>
-<td align="right">15</td>
+<td align="right"><b>162</b></td>
+<td align="right">16</td>
 <td>Rust</td>
 </tr>
 <tr>

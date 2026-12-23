@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/tshewang-rinzin"><img src="https://avatars.githubusercontent.com/u/6223163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tshewang-rinzin"><b>Tshewang Rinzin</b></a><br><sub>&#64;tshewang-rinzin</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">19</td>
-<td><sub>Thimphu, Bhutan</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
 <td><a href="https://github.com/lakikishorsubba"><img src="https://avatars.githubusercontent.com/u/162299802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakikishorsubba"><b>Laki Kishor Subba</b></a><br><sub>&#64;lakikishorsubba</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">26</td>
 <td><sub>Thimphu,Bhutan</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><a href="https://github.com/tshewang-rinzin"><img src="https://avatars.githubusercontent.com/u/6223163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tshewang-rinzin"><b>Tshewang Rinzin</b></a><br><sub>&#64;tshewang-rinzin</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">19</td>
+<td><sub>Thimphu, Bhutan</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>

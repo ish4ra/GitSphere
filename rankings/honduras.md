@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 731</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/Crew-Awesome.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Crew-Awesome/Weekbox"><b>Crew-Awesome/Weekbox</b></a><br><sub>A Re-Imagined Original FNF Mod Launcher</sub></td>
-<td align="right"><b>43</b></td>
+<td align="right"><b>44</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
@@ -736,7 +736,7 @@
 | TypeScript | 12 | ████▋ | 1.5k | #2 <a href="https://github.com/Siumauricio/nextui-dashboard-template">Siumauricio/nextui-dashboard-template</a> |
 | Python | 10 | ███▊ | 294 | #9 <a href="https://github.com/notasnek/roblox-autojoiner">notasnek/roblox-autojoiner</a> |
 | No language detected | 9 | ███▍ | 191 | #16 <a href="https://github.com/antoniolocandro/aeronautical_charting">antoniolocandro/aeronautical&#95;charting</a> |
-| JavaScript | 9 | ███▍ | 156 | #15 <a href="https://github.com/Crew-Awesome/Weekbox">Crew-Awesome/Weekbox</a> |
+| JavaScript | 9 | ███▍ | 157 | #15 <a href="https://github.com/Crew-Awesome/Weekbox">Crew-Awesome/Weekbox</a> |
 | HTML | 8 | ███ | 97 | #29 <a href="https://github.com/serpel/Opengradebook">serpel/Opengradebook</a> |
 | CSS | 6 | ██▎ | 1.1k | #1 <a href="https://github.com/Siumauricio/rippleui">Siumauricio/rippleui</a> |
 | Java | 6 | ██▎ | 69 | #26 <a href="https://github.com/DavidBrionesFF/TrastCMS">DavidBrionesFF/TrastCMS</a> |

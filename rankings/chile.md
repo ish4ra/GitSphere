@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 929</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/mfuentesg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mfuentesg/SyncSettings"><b>mfuentesg/SyncSettings</b></a> <sub>archived</sub><br><sub>Sync Settings - The cross-platform solution to keep Sublime Text configuration synchronized</sub></td>
-<td align="right"><b>286</b></td>
-<td align="right">43</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><img src="https://github.com/GNSB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"><b>GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS</b></a><br><sub>EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">67</td>
 <td>C++</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/mfuentesg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mfuentesg/SyncSettings"><b>mfuentesg/SyncSettings</b></a> <sub>archived</sub><br><sub>Sync Settings - The cross-platform solution to keep Sublime Text configuration synchronized</sub></td>
+<td align="right"><b>285</b></td>
+<td align="right">43</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>

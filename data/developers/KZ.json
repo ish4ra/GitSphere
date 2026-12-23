@@ -36,8 +36,8 @@
   {"rank":27,"id":"U_kgDOBmWIkA","login":"danialtrehan","name":"DANIIL","url":"https://github.com/danialtrehan","avatarUrl":"https://avatars.githubusercontent.com/u/107317392?s=80&v=4","followers":267,"publicRepos":2,"location":"Astana","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"},
   {"rank":28,"id":"MDQ6VXNlcjI4MjUyOQ==","login":"kmmbvnr","name":"Mikhail Podgurskiy","url":"https://github.com/kmmbvnr","avatarUrl":"https://avatars.githubusercontent.com/u/282529?s=80&v=4","followers":262,"publicRepos":75,"location":"Qazaqstan, Astana","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-23"},
   {"rank":29,"id":"MDQ6VXNlcjgwODc1NDk=","login":"bobur554396","name":"Bobur","url":"https://github.com/bobur554396","avatarUrl":"https://avatars.githubusercontent.com/u/8087549?s=80&v=4","followers":262,"publicRepos":74,"location":"Kazakhstan, Almaty","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
-  {"rank":30,"id":"U_kgDOBs17_Q","login":"Saveliy113","name":"Saveliy Dmitriyev","url":"https://github.com/Saveliy113","avatarUrl":"https://avatars.githubusercontent.com/u/114129917?s=80&v=4","followers":240,"publicRepos":28,"location":"Kazakhstan, Almaty","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
-  {"rank":31,"id":"U_kgDOBv34GQ","login":"sergejsulepov","name":"Shulep","url":"https://github.com/sergejsulepov","avatarUrl":"https://avatars.githubusercontent.com/u/117307417?s=80&v=4","followers":238,"publicRepos":10,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":30,"id":"U_kgDOBs17_Q","login":"Saveliy113","name":"Saveliy Dmitriyev","url":"https://github.com/Saveliy113","avatarUrl":"https://avatars.githubusercontent.com/u/114129917?s=80&v=4","followers":240,"publicRepos":28,"location":"Kazakhstan, Almaty","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
+  {"rank":31,"id":"U_kgDOBv34GQ","login":"sergejsulepov","name":"Shulep","url":"https://github.com/sergejsulepov","avatarUrl":"https://avatars.githubusercontent.com/u/117307417?s=80&v=4","followers":236,"publicRepos":10,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":32,"id":"MDQ6VXNlcjE0Mjc3NDMw","login":"amirassov","name":"Miras Amir","url":"https://github.com/amirassov","avatarUrl":"https://avatars.githubusercontent.com/u/14277430?s=80&v=4","followers":226,"publicRepos":18,"location":"Astana","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"},
   {"rank":33,"id":"MDQ6VXNlcjI1NjM1MjI3","login":"dtuchs","name":"Dmitrii Tuchs","url":"https://github.com/dtuchs","avatarUrl":"https://avatars.githubusercontent.com/u/25635227?s=80&v=4","followers":225,"publicRepos":44,"location":"Almaty","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":34,"id":"U_kgDOCjC_jQ","login":"paulpogoda","name":"Pavel Bannikov","url":"https://github.com/paulpogoda","avatarUrl":"https://avatars.githubusercontent.com/u/170966925?s=80&v=4","followers":186,"publicRepos":68,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjU2NzI0Nzk0","login":"thaseyor","name":"thaseyor","url":"https://github.com/thaseyor","avatarUrl":"https://avatars.githubusercontent.com/u/56724794?s=80&v=4","followers":11,"publicRepos":6,"location":"Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":1000,"id":"MDQ6VXNlcjM4MTA3ODIw","login":"BatyrSeven","name":"Batyrzhan","url":"https://github.com/BatyrSeven","avatarUrl":"https://avatars.githubusercontent.com/u/38107820?s=80&v=4","followers":11,"publicRepos":5,"location":"Almaty, Kazakhstan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"}
 ],
-"contentHash": "3da50f3a7c6f604e",
-"updatedAt": "2026-12-23T16:17:21.050Z",
+"contentHash": "276b32e456c78525",
+"updatedAt": "2026-12-23T17:01:22.540Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T16:17:21.050Z"
+"generatedAt": "2026-12-23T17:01:22.540Z"
 }

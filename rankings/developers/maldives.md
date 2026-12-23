@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/boring-dragon"><img src="https://avatars.githubusercontent.com/u/28459081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boring-dragon"><b>Boring Dragon</b></a><br><sub>&#64;boring-dragon</sub></td>
-<td align="right"><b>122</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">114</td>
 <td><sub>Maldives</sub></td>
 </tr>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/inash"><img src="https://avatars.githubusercontent.com/u/15630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inash"><b>Inash Zubair</b></a><br><sub>&#64;inash</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">6</td>
-<td><sub>Male&#39;, Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/ayarse"><img src="https://avatars.githubusercontent.com/u/1739113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayarse"><b>ayaz</b></a><br><sub>&#64;ayarse</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">50</td>
 <td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/inash"><img src="https://avatars.githubusercontent.com/u/15630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inash"><b>Inash Zubair</b></a><br><sub>&#64;inash</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">6</td>
+<td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -1553,7 +1553,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Male&#39; | 53 | ████████ | #23 <a href="https://github.com/inash">&#64;inash</a> |
+| Male&#39; | 53 | ████████ | #24 <a href="https://github.com/inash">&#64;inash</a> |
 | Male | 33 | █████ | #1 <a href="https://github.com/CustomIcon">&#64;CustomIcon</a> |
 | Malé | 19 | ██▉ | #9 <a href="https://github.com/aharen">&#64;aharen</a> |
 | Male&#39; Maldives | 8 | █▎ | #47 <a href="https://github.com/Anjum9694">&#64;Anjum9694</a> |

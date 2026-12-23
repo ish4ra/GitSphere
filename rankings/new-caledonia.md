@@ -234,31 +234,31 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/Gecka-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gecka-Apps/roundcube-ident_switch"><b>Gecka-Apps/roundcube-ident&#95;switch</b></a><br><sub>Switch between multiple IMAP accounts within a single Roundcube session.</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">0</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/digitalearthpacific.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalearthpacific/depal"><b>digitalearthpacific/depal</b></a><br><sub>Digital Earth Pacific Abstraction Library</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Gecka-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gecka-Apps/Gecka-Terms-Ordering"><b>Gecka-Apps/Gecka-Terms-Ordering</b></a><br><sub>Allow to order any taxonomy term in Wordpress</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/loxK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loxK/kernel-hero"><b>loxK/kernel-hero</b></a> <sub>archived</sub><br><sub>Hero kernel</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/Gecka-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gecka-Apps/roundcube-ident_switch"><b>Gecka-Apps/roundcube-ident&#95;switch</b></a><br><sub>Switch between multiple IMAP accounts within a single Roundcube session.</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">0</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -472,136 +472,136 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/Gecka-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gecka-Apps/NextBridge"><b>Gecka-Apps/NextBridge</b></a><br><sub>Roundcube plugin for seamless Nextcloud integration - attach files, save attachments, insert share links, and add calen…</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/aNaoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aNaoy/HacKagou2023-WriteUps"><b>aNaoy/HacKagou2023-WriteUps</b></a><br><sub>Les write-ups officiels du HacKagou 2023</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/ellisp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellisp/shiny-multi-demo"><b>ellisp/shiny-multi-demo</b></a><br><sub>Demo Shiny app in various stages of creation</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/maitredede.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maitredede/Peachpie.Extensions"><b>maitredede/Peachpie.Extensions</b></a><br><sub>Peachpie extension libraries</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/PacificCommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PacificCommunity/ofp-sam-git-workshop"><b>PacificCommunity/ofp-sam-git-workshop</b></a><br><sub>Git/GitHub workshop</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">12</td>
 <td>TeX</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/digitalearthpacific.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalearthpacific/dep-tools"><b>digitalearthpacific/dep-tools</b></a><br><sub>Processing tools for Digital Earth Pacific</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/ellisp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellisp/graphics-taster"><b>ellisp/graphics-taster</b></a><br><sub>Presentation on graphics in June 2016</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/ellisp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ellisp/Rrobot"><b>ellisp/Rrobot</b></a><br><sub>A twitterbot that tweets about #rstats</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/HakumenNC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HakumenNC/docker-schemacrawler-reporting"><b>HakumenNC/docker-schemacrawler-reporting</b></a><br><sub>Use schemacrawler on docker environment</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/tom333.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tom333/mycamerai"><b>tom333/mycamerai</b></a><br><sub>An android camera with AI inside. Made with love in Python</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/aNaoy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aNaoy/HacKagou2024-WU"><b>aNaoy/HacKagou2024-WU</b></a><br><sub>Write-ups officiels du HacKagou 2024 - Contes et légendes d&#39;Océanie</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/dirlligafu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dirlligafu/X4Companion"><b>dirlligafu/X4Companion</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/sidneywm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sidneywm/iconic-dropdown"><b>sidneywm/iconic-dropdown</b></a><br><sub>:star2: A dropdown component written in pure JavaScript - IE11+ compatible</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/AnthonySigogne.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnthonySigogne/entity-extraction"><b>AnthonySigogne/entity-extraction</b></a><br><sub>API to extract entities from a text (Company, Place,...).</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/jchable.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jchable/okf4net"><b>jchable/okf4net</b></a><br><sub>Zero-dependency .NET implementation of the Open Knowledge Format (OKF) v0.2: knowledge bundles as directories of markdo…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/120dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/120dev/ElasticSearch-postgres"><b>120dev/ElasticSearch-postgres</b></a><br><sub>PostGres To ElasticSearch in Go</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/adriens.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adriens/schemacrawler-snapcraft"><b>adriens/schemacrawler-snapcraft</b></a><br><sub>A first attempt to create a java snap package</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/alexistoulotte.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexistoulotte/association_callbacks"><b>alexistoulotte/association&#95;callbacks</b></a><br><sub>Callbacks for ActiveRecord associations</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/digitalearthpacific.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalearthpacific/dep-analytics-lab-image"><b>digitalearthpacific/dep-analytics-lab-image</b></a></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Dockerfile</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/Gecka-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gecka-Apps/NextBridge"><b>Gecka-Apps/NextBridge</b></a><br><sub>Roundcube plugin for seamless Nextcloud integration - attach files, save attachments, insert share links, and add calen…</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -733,26 +733,26 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | R | 19 | ████████ | 341 | #3 <a href="https://github.com/ellisp/forecastHybrid">ellisp/forecastHybrid</a> |
-| JavaScript | 13 | █████▌ | 117 | #10 <a href="https://github.com/magis-nc/esri-webappbuilder-widget-eDraw">magis-nc/esri-webappbuilder-widget-eDraw</a> |
+| JavaScript | 13 | █████▌ | 118 | #10 <a href="https://github.com/magis-nc/esri-webappbuilder-widget-eDraw">magis-nc/esri-webappbuilder-widget-eDraw</a> |
 | Python | 10 | ████▎ | 177 | #5 <a href="https://github.com/opt-nc/yamlfixer">opt-nc/yamlfixer</a> |
 | HTML | 7 | ███ | 250 | #2 <a href="https://github.com/ellisp/forecastxgb-r-package">ellisp/forecastxgb-r-package</a> |
 | Shell | 7 | ███ | 62 | #12 <a href="https://github.com/pmietlicki/docker-rustdesk-web-client">pmietlicki/docker-rustdesk-web-client</a> |
-| C | 6 | ██▌ | 41 | #33 <a href="https://github.com/loxK/kernel-hero">loxK/kernel-hero</a> |
+| C | 6 | ██▌ | 41 | #34 <a href="https://github.com/loxK/kernel-hero">loxK/kernel-hero</a> |
 | No language detected | 5 | ██▏ | 58 | #19 <a href="https://github.com/adriens/ollama-models">adriens/ollama-models</a> |
 | C++ | 4 | █▋ | 29 | #22 <a href="https://github.com/loxK/android_device_htc_hero">loxK/android&#95;device&#95;htc&#95;hero</a> |
 | Java | 4 | █▋ | 25 | #35 <a href="https://github.com/adriens/schemacrawler-plugin-neo4j">adriens/schemacrawler-plugin-neo4j</a> |
 | Ruby | 4 | █▋ | 24 | #29 <a href="https://github.com/alexistoulotte/bundler_bash_completion">alexistoulotte/bundler&#95;bash&#95;completion</a> |
-| Jupyter Notebook | 3 | █▎ | 21 | #31 <a href="https://github.com/digitalearthpacific/depal">digitalearthpacific/depal</a> |
-| PHP | 3 | █▎ | 21 | #32 <a href="https://github.com/Gecka-Apps/Gecka-Terms-Ordering">Gecka-Apps/Gecka-Terms-Ordering</a> |
+| PHP | 3 | █▎ | 22 | #31 <a href="https://github.com/Gecka-Apps/roundcube-ident_switch">Gecka-Apps/roundcube-ident&#95;switch</a> |
+| Jupyter Notebook | 3 | █▎ | 21 | #32 <a href="https://github.com/digitalearthpacific/depal">digitalearthpacific/depal</a> |
 | TypeScript | 3 | █▎ | 13 | #61 <a href="https://github.com/Jorire/homebridge-myfoxhc2">Jorire/homebridge-myfoxhc2</a> |
 | TeX | 2 | ▉ | 1.1k | #1 <a href="https://github.com/darwiin/yaac-another-awesome-cv">darwiin/yaac-another-awesome-cv</a> |
 | Dart | 2 | ▉ | 10 | #44 <a href="https://github.com/lschaeffer313/domaine-nc-mobile">lschaeffer313/domaine-nc-mobile</a> |
-| C# | 2 | ▉ | 9 | #67 <a href="https://github.com/maitredede/Peachpie.Extensions">maitredede/Peachpie.Extensions</a> |
-| Dockerfile | 2 | ▉ | 7 | #82 <a href="https://github.com/digitalearthpacific/dep-analytics-lab-image">digitalearthpacific/dep-analytics-lab-i…</a> |
+| C# | 2 | ▉ | 9 | #68 <a href="https://github.com/maitredede/Peachpie.Extensions">maitredede/Peachpie.Extensions</a> |
+| Dockerfile | 2 | ▉ | 7 | #83 <a href="https://github.com/digitalearthpacific/dep-analytics-lab-image">digitalearthpacific/dep-analytics-lab-i…</a> |
 | PowerShell | 1 | ▍ | 12 | #24 <a href="https://github.com/sschorgen/PowerShell">sschorgen/PowerShell</a> |
 | Julia | 1 | ▍ | 7 | #48 <a href="https://github.com/gvdr/DotProductGraphs.jl">gvdr/DotProductGraphs.jl</a> |
 | Objective-C | 1 | ▍ | 5 | #64 <a href="https://github.com/a-thomas/SimpleGridView">a-thomas/SimpleGridView</a> |
-| Go | 1 | ▍ | 4 | #79 <a href="https://github.com/120dev/ElasticSearch-postgres">120dev/ElasticSearch-postgres</a> |
+| Go | 1 | ▍ | 4 | #80 <a href="https://github.com/120dev/ElasticSearch-postgres">120dev/ElasticSearch-postgres</a> |
 
 </details>
 

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;626 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Jupyter&nbsp;Notebook &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;627 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Jupyter&nbsp;Notebook &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GN.json">JSON</a>
 
 </div>
 
@@ -269,101 +269,101 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/NoxCoreDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoxCoreDev/NoxCoreDev"><b>NoxCoreDev/NoxCoreDev</b></a></td>
+<td align="right"><b>4</b></td>
+<td align="right">2</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/SouleymaneSy7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SouleymaneSy7/terminal-portfolio-website"><b>SouleymaneSy7/terminal-portfolio-website</b></a><br><sub>A portfolio website you actually use like a terminal. 46 commands that do real things — weather, crypto, curl, a quiz,…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/baldehalfa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baldehalfa/DS-ML-DL-NLP-G3_IASN-2026"><b>baldehalfa/DS-ML-DL-NLP-G3&#95;IASN-2026</b></a><br><sub>This course is designed for Centrale Lille Engineering students</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/bagging_boosting_stacking"><b>camara94/bagging&#95;boosting&#95;stacking</b></a><br><sub>Python Machine Learning en français vous enseigne les techniques d&#39;Ensemble Learning : Bagging Boosting et Stacking, qu…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/computer_vision_lab"><b>camara94/computer&#95;vision&#95;lab</b></a><br><sub>my all lab in computer vision</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/convolutional-neural-networks"><b>camara94/convolutional-neural-networks</b></a><br><sub>Implement the foundational layers of CNNs (pooling, convolutions) and stack them properly in a deep network to solve mu…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/camara94.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/camara94/reseau-neurone-tensorflow-2"><b>camara94/reseau-neurone-tensorflow-2</b></a><br><sub>TensorFlow est une bibliothèque open source de Machine Learning, créée par Google, permettant de développer et d’exécut…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/evanxg852000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanxg852000/clack"><b>evanxg852000/clack</b></a><br><sub>A command line parser for Zig ⚡</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Zig</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/evanxg852000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evanxg852000/lsmdb"><b>evanxg852000/lsmdb</b></a><br><sub>Building a relational SQL database from scratch for learning and experimenting in Rust</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/massazoum.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/massazoum/Portfolio-setup-and-mobile-first"><b>massazoum/Portfolio-setup-and-mobile-first</b></a><br><sub>My portfolio to demonstrate my specialization in designing visually beautiful and responsive websites utilizing HTML, C…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Nimba-Algo-Trading.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nimba-Algo-Trading/SOLANA-CROSS-DEX-SDK"><b>Nimba-Algo-Trading/SOLANA-CROSS-DEX-SDK</b></a><br><sub>Solana Cross-Dex SDK Un SDK en développement pour interagir avec plusieurs DEX sur Solana (Raydium, Jupiter, Meteora).…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/NoxCoreDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoxCoreDev/Noxhostingtheme"><b>NoxCoreDev/Noxhostingtheme</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">4</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/hadpro24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadpro24/Model-regression-linear-from-scratch"><b>hadpro24/Model-regression-linear-from-scratch</b></a><br><sub>Implement model regression linear simple and multiple form scratch and compare it the sklearn model</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">3</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/hadpro24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hadpro24/nimba-framework"><b>hadpro24/nimba-framework</b></a><br><sub>Nimba is a python web framework for lazy developers, just focus on your codes.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/NoxCoreDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NoxCoreDev/NoxCoreDev"><b>NoxCoreDev/NoxCoreDev</b></a></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -738,7 +738,7 @@
 | Python | 11 | █████▉ | 69 | #3 <a href="https://github.com/sudomarc/NETWATCH">sudomarc/NETWATCH</a> |
 | Java | 9 | ████▊ | 46 | #13 <a href="https://github.com/sitatec/RealEstateManager">sitatec/RealEstateManager</a> |
 | HTML | 7 | ███▊ | 27 | #18 <a href="https://github.com/aradradev/abdulsportfolio">aradradev/abdulsportfolio</a> |
-| No language detected | 6 | ███▎ | 42 | #4 <a href="https://github.com/camara94/ms-power-bi">camara94/ms-power-bi</a> |
+| No language detected | 6 | ███▎ | 43 | #4 <a href="https://github.com/camara94/ms-power-bi">camara94/ms-power-bi</a> |
 | TypeScript | 5 | ██▋ | 18 | #32 <a href="https://github.com/SouleymaneSy7/fyrre-magazine-website">SouleymaneSy7/fyrre-magazine-website</a> |
 | CSS | 3 | █▋ | 21 | #8 <a href="https://github.com/hadpro24/django-forms-fieldset">hadpro24/django-forms-fieldset</a> |
 | C++ | 3 | █▋ | 12 | #20 <a href="https://github.com/evanxg852000/cppmonkey">evanxg852000/cppmonkey</a> |
@@ -746,10 +746,10 @@
 | PHP | 3 | █▋ | 10 | #31 <a href="https://github.com/gideonzozingao/laravel-anvil">gideonzozingao/laravel-anvil</a> |
 | Kotlin | 2 | █▏ | 43 | #2 <a href="https://github.com/sitatec/GameRes">sitatec/GameRes</a> |
 | Ruby | 2 | █▏ | 6 | #35 <a href="https://github.com/Zakui/ChatGem">Zakui/ChatGem</a> |
-| Zig | 2 | █▏ | 6 | #42 <a href="https://github.com/evanxg852000/clack">evanxg852000/clack</a> |
+| Zig | 2 | █▏ | 6 | #43 <a href="https://github.com/evanxg852000/clack">evanxg852000/clack</a> |
 | Go | 1 | ▌ | 22 | #5 <a href="https://github.com/evanxg852000/simpledb-go">evanxg852000/simpledb-go</a> |
 | CMake | 1 | ▌ | 5 | #24 <a href="https://github.com/evanxg852000/cpp-conan-docker-starter">evanxg852000/cpp-conan-docker-starter</a> |
-| Rust | 1 | ▌ | 4 | #43 <a href="https://github.com/evanxg852000/lsmdb">evanxg852000/lsmdb</a> |
+| Rust | 1 | ▌ | 4 | #44 <a href="https://github.com/evanxg852000/lsmdb">evanxg852000/lsmdb</a> |
 | Blade | 1 | ▌ | 2 | #78 <a href="https://github.com/fiicode/fiifoods">fiicode/fiifoods</a> |
 
 </details>

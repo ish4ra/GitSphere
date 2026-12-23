@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 836</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/ramintaghizada"><img src="https://avatars.githubusercontent.com/u/231239809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramintaghizada"><b>Ramin Taghizada</b></a><br><sub>&#64;ramintaghizada</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>251</b></td>
 <td align="right">14</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/GulsenZalova"><img src="https://avatars.githubusercontent.com/u/95272056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GulsenZalova"><b>Gülşən Zalova</b></a><br><sub>&#64;GulsenZalova</sub></td>
-<td align="right"><b>244</b></td>
+<td align="right"><b>243</b></td>
 <td align="right">71</td>
 <td><sub>Baku,Azerbaijan</sub></td>
 </tr>
@@ -1603,7 +1603,7 @@
 | 945 | [Anar SAMADOV](https://github.com/anarsamadov) <sub>&#64;anarsamadov</sub> | **14** | 30 | <sub>Azerbaijan / Baku</sub> |
 | 946 | [Hakim Aliyev](https://github.com/hakim-cyber) <sub>&#64;hakim-cyber</sub> | **14** | 30 | <sub>Azerbaijan</sub> |
 | 947 | [faxrijafarov](https://github.com/faxrij) <sub>&#64;faxrij</sub> | **14** | 29 | <sub>Baku, Azerbaijan</sub> |
-| 948 | [senotron](https://github.com/senotron) <sub>&#64;senotron</sub> | **14** | 27 | <sub>Baku/Azerbaijan</sub> |
+| 948 | [senotron](https://github.com/senotron) <sub>&#64;senotron</sub> | **14** | 28 | <sub>Baku/Azerbaijan</sub> |
 | 949 | [Orkhan Bayramli](https://github.com/orxan77) <sub>&#64;orxan77</sub> | **14** | 26 | <sub>Baku, Azerbaijan</sub> |
 | 950 | [Mirabbas Aghalarov](https://github.com/1mirabbas) <sub>&#64;1mirabbas</sub> | **14** | 23 | <sub>azerbaijan</sub> |
 | 951 | [nargiz](https://github.com/nar0va) <sub>&#64;nar0va</sub> | **14** | 23 | <sub>baku, azerbaijan</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,095 attributed developers are tracked; the cutoff is 13 followers.
-- **Location discovery:** term 39 of 185 in round 1.
+- Organizations are excluded. 2,096 attributed developers are tracked; the cutoff is 13 followers.
+- **Location discovery:** term 42 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

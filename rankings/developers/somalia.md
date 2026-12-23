@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 707</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/halac"><img src="https://avatars.githubusercontent.com/u/5058076?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halac"><b>Abdirisak Mohamed</b></a><br><sub>&#64;halac</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">18</td>
 <td><sub>Hargeisa, Somaliland</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ShurieJr"><img src="https://avatars.githubusercontent.com/u/44861583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShurieJr"><b>Mohamed Abdullahi Mohamud</b></a><br><sub>&#64;ShurieJr</sub></td>
-<td align="right"><b>210</b></td>
+<td align="right"><b>211</b></td>
 <td align="right">112</td>
 <td><sub>Somalia</sub></td>
 </tr>
@@ -598,17 +598,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/axmedmaxamuud"><img src="https://avatars.githubusercontent.com/u/52702274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axmedmaxamuud"><b>Ahmed Mohamoud</b></a><br><sub>&#64;axmedmaxamuud</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">91</td>
+<td><sub>Somalia</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/Somali-Developer"><img src="https://avatars.githubusercontent.com/u/38513898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Somali-Developer"><b>Somali-Developer</b></a><br><sub>&#64;Somali-Developer</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">0</td>
 <td><sub>Mogadishu Somali</sub></td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><a href="https://github.com/axmedmaxamuud"><img src="https://avatars.githubusercontent.com/u/52702274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axmedmaxamuud"><b>Ahmed Mohamoud</b></a><br><sub>&#64;axmedmaxamuud</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">91</td>
-<td><sub>Somalia</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>

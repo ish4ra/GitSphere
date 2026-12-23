@@ -549,66 +549,66 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/davidovg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidovg/Programming-Books"><b>davidovg/Programming-Books</b></a></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/jz222.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jz222/svelte-lazy-image-loader"><b>jz222/svelte-lazy-image-loader</b></a><br><sub>Shows a loading animation while loading an image.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/FSM"><b>Orion98MC/FSM</b></a><br><sub>A very lightweight Finite State Machine in ObjC using blocks</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">1</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/iho-ohi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iho-ohi/DQWG"><b>iho-ohi/DQWG</b></a><br><sub>ENC Validation Checks</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/linux-ur.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linux-ur/discord-script"><b>linux-ur/discord-script</b></a><br><sub>Discord Quest Scirpt for make infinite quest</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/NicoBocq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NicoBocq/prisma-searchparams-mapper"><b>NicoBocq/prisma-searchparams-mapper</b></a><br><sub>Convert your URLSearchParams Prisma queries (where, orderBy, pagination) — perfect for Next.js or any app bridging the…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Nikodeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nikodeam/Gematria"><b>Nikodeam/Gematria</b></a><br><sub>Gematria is an environment to locally run multiple LLMs capable of chatting with multiple other and users on Discord, w…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Orion98MC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orion98MC/Trout"><b>Orion98MC/Trout</b></a><br><sub>TROUT is a Tiny ROUTer in PHP (php router)</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/monacocoin-net.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/monacocoin-net/masternode-script-monoeci"><b>monacocoin-net/masternode-script-monoeci</b></a><br><sub>Monoeci Masternode Scripts</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">84</td>
-<td><img src="https://github.com/davidovg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/davidovg/Programming-Books"><b>davidovg/Programming-Books</b></a></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| No language detected | 22 | ████████ | 347 | #8 <a href="https://github.com/openrasta/openrasta">openrasta/openrasta</a> |
+| No language detected | 22 | ████████ | 348 | #8 <a href="https://github.com/openrasta/openrasta">openrasta/openrasta</a> |
 | Python | 11 | ████ | 541 | #1 <a href="https://github.com/flowkeeper-org/fk-desktop">flowkeeper-org/fk-desktop</a> |
 | JavaScript | 8 | ██▉ | 293 | #5 <a href="https://github.com/Orion98MC/node_rrd">Orion98MC/node&#95;rrd</a> |
 | HTML | 8 | ██▉ | 104 | #19 <a href="https://github.com/iho-ohi/S100Resources">iho-ohi/S100Resources</a> |
@@ -744,7 +744,7 @@
 | Go | 3 | █▏ | 171 | #3 <a href="https://github.com/jz222/logowl">jz222/logowl</a> |
 | Shell | 3 | █▏ | 29 | #36 <a href="https://github.com/JohannWojciech/Prolog">JohannWojciech/Prolog</a> |
 | C++ | 3 | █▏ | 20 | #46 <a href="https://github.com/RouquinBlanc/ArduinOregon">RouquinBlanc/ArduinOregon</a> |
-| Objective-C | 3 | █▏ | 13 | #77 <a href="https://github.com/Orion98MC/FSM">Orion98MC/FSM</a> |
+| Objective-C | 3 | █▏ | 13 | #78 <a href="https://github.com/Orion98MC/FSM">Orion98MC/FSM</a> |
 | CSS | 2 | ▊ | 22 | #38 <a href="https://github.com/axgmc/formalize.css">axgmc/formalize.css</a> |
 | Standard ML | 1 | ▍ | 39 | #16 <a href="https://github.com/iho-ohi/S-101-Test-Datasets">iho-ohi/S-101-Test-Datasets</a> |
 | MATLAB | 1 | ▍ | 22 | #25 <a href="https://github.com/iho-ohi/98-interoperability">iho-ohi/98-interoperability</a> |

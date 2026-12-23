@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
+| <a href="../morocco.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -732,11 +732,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [adil alouan](https://github.com/vedil17) <sub>&#64;vedil17</sub> | **252** | 21 | <sub>Casablanca</sub> |
+| 101 | [adil alouan](https://github.com/vedil17) <sub>&#64;vedil17</sub> | **250** | 21 | <sub>Casablanca</sub> |
 | 102 | [Amine Ait Ouazghour](https://github.com/amaitou) <sub>&#64;amaitou</sub> | **246** | 35 | <sub>Morocco - Casablaca</sub> |
-| 103 | [YassiNe](https://github.com/badriyassine) <sub>&#64;badriyassine</sub> | **246** | 25 | <sub>Morocco</sub> |
+| 103 | [YassiNe](https://github.com/badriyassine) <sub>&#64;badriyassine</sub> | **244** | 25 | <sub>Morocco</sub> |
 | 104 | [Hamza El Maarouf](https://github.com/itsmaarouf) <sub>&#64;itsmaarouf</sub> | **242** | 7 | <sub>Morocco, Tangier</sub> |
-| 105 | [Youssef](https://github.com/Luffixos) <sub>&#64;Luffixos</sub> | **240** | 7 | <sub>Morocco</sub> |
+| 105 | [Youssef](https://github.com/Luffixos) <sub>&#64;Luffixos</sub> | **241** | 7 | <sub>Morocco</sub> |
 | 106 | [Bennacer Douirat](https://github.com/Douirat) <sub>&#64;Douirat</sub> | **233** | 64 | <sub>Oujda</sub> |
 | 107 | [Abdelhadi Sabani](https://github.com/awbx) <sub>&#64;awbx</sub> | **233** | 38 | <sub>Morocco</sub> |
 | 108 | [!лубна](https://github.com/Loubna-ALFIDI) <sub>&#64;Loubna-ALFIDI</sub> | **233** | 35 | <sub>Morocco</sub> |
