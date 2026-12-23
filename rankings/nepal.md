@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 921</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/NischalDawadi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NischalDawadi/Hyprlust"><b>NischalDawadi/Hyprlust</b></a><br><sub>Hyprlust: Minimal hyprland setup</sub></td>
-<td align="right"><b>528</b></td>
+<td align="right"><b>529</b></td>
 <td align="right">24</td>
 <td>HTML</td>
 </tr>

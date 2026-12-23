@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 915</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/jskherman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jskherman/imprecv"><b>jskherman/imprecv</b></a><br><sub>A no-frills curriculum vitae (CV) template using Typst and YAML to version control CV data.</sub></td>
-<td align="right"><b>519</b></td>
-<td align="right">80</td>
-<td>Typst</td>
+<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
+<td align="right"><b>518</b></td>
+<td align="right">97</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">70</td>
-<td><img src="https://github.com/XHYN-PH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/XHYN-PH/XHYN-V-reborn"><b>XHYN-PH/XHYN-V-reborn</b></a> <sub>archived</sub><br><sub>An unofficial native GTA V port for Android, based on the Chinese Android port. Maintained by XHYN-PH. Requires your ow…</sub></td>
-<td align="right"><b>516</b></td>
-<td align="right">97</td>
-<td>Java</td>
+<td><img src="https://github.com/jskherman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jskherman/imprecv"><b>jskherman/imprecv</b></a><br><sub>A no-frills curriculum vitae (CV) template using Typst and YAML to version control CV data.</sub></td>
+<td align="right"><b>518</b></td>
+<td align="right">80</td>
+<td>Typst</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -755,7 +755,7 @@
 | QML | 1 | ▌ | 803 | #40 <a href="https://github.com/Blapples/SekaiPop">Blapples/SekaiPop</a> |
 | Visual Basic .NET | 1 | ▌ | 631 | #58 <a href="https://github.com/FN-FAL113/cs2-server-picker">FN-FAL113/cs2-server-picker</a> |
 | Swift | 1 | ▌ | 600 | #61 <a href="https://github.com/alvincrisuy/clashX">alvincrisuy/clashX</a> |
-| Typst | 1 | ▌ | 519 | #69 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
+| Typst | 1 | ▌ | 518 | #70 <a href="https://github.com/jskherman/imprecv">jskherman/imprecv</a> |
 | Verilog | 1 | ▌ | 498 | #74 <a href="https://github.com/AngeloJacobo/UberDDR3">AngeloJacobo/UberDDR3</a> |
 
 </details>

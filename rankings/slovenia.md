@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/gabr42.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gabr42/OmniThreadLibrary"><b>gabr42/OmniThreadLibrary</b></a><br><sub>A simple and powerful multithreading library for Delphi</sub></td>
-<td align="right"><b>515</b></td>
+<td align="right"><b>516</b></td>
 <td align="right">149</td>
 <td>Pascal</td>
 </tr>
@@ -751,7 +751,7 @@
 | Kotlin | 1 | ▍ | 873 | #28 <a href="https://github.com/Blarc/ai-commits-intellij-plugin">Blarc/ai-commits-intellij-plugin</a> |
 | Cuda | 1 | ▍ | 729 | #34 <a href="https://github.com/jzbontar/mc-cnn">jzbontar/mc-cnn</a> |
 | CoffeeScript | 1 | ▍ | 712 | #38 <a href="https://github.com/alekseykulikov/backbone-offline">alekseykulikov/backbone-offline</a> |
-| Pascal | 1 | ▍ | 515 | #49 <a href="https://github.com/gabr42/OmniThreadLibrary">gabr42/OmniThreadLibrary</a> |
+| Pascal | 1 | ▍ | 516 | #49 <a href="https://github.com/gabr42/OmniThreadLibrary">gabr42/OmniThreadLibrary</a> |
 | TeX | 1 | ▍ | 318 | #69 <a href="https://github.com/andrejbauer/homotopy-type-theory-course">andrejbauer/homotopy-type-theory-course</a> |
 | Nix | 1 | ▍ | 295 | #75 <a href="https://github.com/xtruder/kubenix">xtruder/kubenix</a> |
 | Vim Script | 1 | ▍ | 238 | #94 <a href="https://github.com/cufarvid/lazy-idea">cufarvid/lazy-idea</a> |

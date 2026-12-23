@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 968</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 974</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/tomasr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tomasr/viasfora"><b>tomasr/viasfora</b></a><br><sub>A Visual Studio Extension containing miscellaneous improvements to the editor.</sub></td>
-<td align="right"><b>569</b></td>
+<td align="right"><b>570</b></td>
 <td align="right">99</td>
 <td>C#</td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><img src="https://github.com/prevalentWare.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/prevalentWare/opencode-goal-plugin"><b>prevalentWare/opencode-goal-plugin</b></a><br><sub>OpenCode goal plugin for Codex-style goal mode, /goal slash commands, persistent objectives, and AI coding agent focus.</sub></td>
-<td align="right"><b>536</b></td>
+<td align="right"><b>535</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><img src="https://github.com/bancolombia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bancolombia/scaffold-clean-architecture"><b>bancolombia/scaffold-clean-architecture</b></a><br><sub>Gradle plugin to create a clean application in Java that already works, It follows our best practices!</sub></td>
 <td align="right"><b>531</b></td>
-<td align="right">198</td>
+<td align="right">199</td>
 <td>Java</td>
 </tr>
 <tr>

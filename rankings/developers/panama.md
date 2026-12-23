@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 659</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 661</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><a href="https://github.com/hp3icc"><img src="https://avatars.githubusercontent.com/u/49044505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hp3icc"><b>Esteban Mackay Q.</b></a><br><sub>&#64;hp3icc</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 | 133 | [David Flores](https://github.com/davidddfm) <sub>&#64;davidddfm</sub> | **14** | 2 | <sub>Panama</sub> |
 | 134 | [Ulises Gonzalez](https://github.com/gonzalezulises) <sub>&#64;gonzalezulises</sub> | **13** | 209 | <sub>Panama</sub> |
 | 135 | [Omar Sosa](https://github.com/omar1779) <sub>&#64;omar1779</sub> | **13** | 57 | <sub>Panama</sub> |
-| 136 | [Luciano Zavala](https://github.com/luccianozz) <sub>&#64;luccianozz</sub> | **13** | 44 | <sub>Panama City, Panama.</sub> |
+| 136 | [Luciano Zavala](https://github.com/luccianozz) <sub>&#64;luccianozz</sub> | **13** | 43 | <sub>Panama City, Panama.</sub> |
 | 137 | [Eddy Cedeño](https://github.com/Migue28) <sub>&#64;Migue28</sub> | **13** | 32 | <sub>Panama</sub> |
 | 138 | [Roberto Andres Rafael Gutiérrez Suárez](https://github.com/robertoargs) <sub>&#64;robertoargs</sub> | **13** | 31 | <sub>Panama</sub> |
 | 139 | [Leon](https://github.com/leonyarov) <sub>&#64;leonyarov</sub> | **13** | 25 | <sub>Yeruham, Panama</sub> |

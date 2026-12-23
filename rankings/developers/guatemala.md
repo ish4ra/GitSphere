@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -843,7 +843,7 @@
 | 209 | [Alexander Ramos](https://github.com/alxndrdiaz) <sub>&#64;alxndrdiaz</sub> | **23** | 14 | <sub>Guatemala</sub> |
 | 210 | [Régimen FEL SAT](https://github.com/fel-sat-gob-gt) <sub>&#64;fel-sat-gob-gt</sub> | **23** | 1 | <sub>Ciudad de Guatemala</sub> |
 | 211 | [ElrohirGT](https://github.com/ElrohirGT) <sub>&#64;ElrohirGT</sub> | **22** | 171 | <sub>Guatemala</sub> |
-| 212 | [Josue Marroquin](https://github.com/josuemj) <sub>&#64;josuemj</sub> | **22** | 98 | <sub>Guatemala</sub> |
+| 212 | [Josue Marroquin](https://github.com/josuemj) <sub>&#64;josuemj</sub> | **22** | 99 | <sub>Guatemala</sub> |
 | 213 | [Sara Zavala](https://github.com/saritazavala) <sub>&#64;saritazavala</sub> | **22** | 83 | <sub>Guatemala</sub> |
 | 214 | [Mario Guerra](https://github.com/MarioGuerra21008) <sub>&#64;MarioGuerra21008</sub> | **22** | 81 | <sub>Guatemala City, Guatemala</sub> |
 | 215 | [Daniel Hernández](https://github.com/danihrndzld) <sub>&#64;danihrndzld</sub> | **22** | 74 | <sub>Guatemala</sub> |

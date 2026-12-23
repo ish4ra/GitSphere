@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 635</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 637</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/begatimi"><img src="https://avatars.githubusercontent.com/u/27728731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/begatimi"><b>Begatim Lekaj</b></a><br><sub>&#64;begatimi</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">22</td>
-<td><sub>Kodra e Diellit, p.n. 10000 - Prishtinë, Kosova.</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/BlendArifaj"><img src="https://avatars.githubusercontent.com/u/26986651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlendArifaj"><b>Blend Arifaj</b></a><br><sub>&#64;BlendArifaj</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">32</td>
 <td><sub>Prishtinë, Republika e Kosovës</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/begatimi"><img src="https://avatars.githubusercontent.com/u/27728731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/begatimi"><b>Begatim Lekaj</b></a><br><sub>&#64;begatimi</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">22</td>
+<td><sub>Kodra e Diellit, p.n. 10000 - Prishtinë, Kosova.</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -922,7 +922,7 @@
 | 280 | [SarandaSadiku](https://github.com/SarandaSadiku) <sub>&#64;SarandaSadiku</sub> | **7** | 54 | <sub>Kosovo</sub> |
 | 281 | [Aulona](https://github.com/aulonahaliti) <sub>&#64;aulonahaliti</sub> | **7** | 47 | <sub>Pristina, Kosovo</sub> |
 | 282 | [Melos Shabi](https://github.com/melosshabi) <sub>&#64;melosshabi</sub> | **7** | 30 | <sub>Kosovo</sub> |
-| 283 | [Erblin Hiseni](https://github.com/bini-x) <sub>&#64;bini-x</sub> | **7** | 27 | <sub>Kamenica, Kosova</sub> |
+| 283 | [Erblin Hiseni](https://github.com/bini-x) <sub>&#64;bini-x</sub> | **7** | 28 | <sub>Kamenica, Kosova</sub> |
 | 284 | [R.paco](https://github.com/hylianfin) <sub>&#64;hylianfin</sub> | **7** | 27 | <sub>Kosovo</sub> |
 | 285 | [Drinor Berisha](https://github.com/drinorberisha) <sub>&#64;drinorberisha</sub> | **7** | 23 | <sub>Pristina, Kosovo</sub> |
 | 286 | [Arbias Gjoshi](https://github.com/arbiasgjoshi) <sub>&#64;arbiasgjoshi</sub> | **7** | 20 | <sub>Kosovo</sub> |
@@ -1673,7 +1673,7 @@
 | Gjilan | 27 | █▋ | #42 <a href="https://github.com/albeniskerqeli10">&#64;albeniskerqeli10</a> |
 | Prizren | 26 | █▋ | #9 <a href="https://github.com/sallmin">&#64;sallmin</a> |
 | Ferizaj | 20 | █▎ | #70 <a href="https://github.com/prolazydev">&#64;prolazydev</a> |
-| Prishtinë | 17 | █ | #19 <a href="https://github.com/BlendArifaj">&#64;BlendArifaj</a> |
+| Prishtinë | 17 | █ | #18 <a href="https://github.com/BlendArifaj">&#64;BlendArifaj</a> |
 | Vushtrri | 11 | ▋ | #435 <a href="https://github.com/LaurentMaxhuni">&#64;LaurentMaxhuni</a> |
 | Mitrovica | 10 | ▋ | #35 <a href="https://github.com/vedatapuk">&#64;vedatapuk</a> |
 | Mitrovicë | 5 | ▎ | #69 <a href="https://github.com/eneshamzaj328">&#64;eneshamzaj328</a> |

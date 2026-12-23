@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 780</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 787</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -103,13 +103,13 @@
 <td align="right">12</td>
 <td><img src="https://github.com/Davronov-Alimardon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Davronov-Alimardon/canva-clone"><b>Davronov-Alimardon/canva-clone</b></a><br><sub>A production-ready graphic design SaaS platform with an intuitive drag-and-drop editor, AI-powered features, and comple…</sub></td>
 <td align="right"><b>548</b></td>
-<td align="right">267</td>
+<td align="right">268</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/agent-second-brain"><b>smixs/agent-second-brain</b></a><br><sub>An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 2…</sub></td>
-<td align="right"><b>541</b></td>
+<td align="right"><b>543</b></td>
 <td align="right">243</td>
 <td>Python</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 711</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -982,7 +982,7 @@
 | 340 | [Miguel C](https://github.com/Immac) <sub>&#64;Immac</sub> | **7** | 95 | <sub>Honduras</sub> |
 | 341 | [Cristian Delcid](https://github.com/cristiandelcidd) <sub>&#64;cristiandelcidd</sub> | **7** | 86 | <sub>Honduras</sub> |
 | 342 | [Jose Enrique Peraza Santamaria](https://github.com/jperaza1) <sub>&#64;jperaza1</sub> | **7** | 71 | <sub>Honduras</sub> |
-| 343 | [Allan Castro](https://github.com/fr4nkastro) <sub>&#64;fr4nkastro</sub> | **7** | 58 | <sub>Honduras</sub> |
+| 343 | [Allan Castro](https://github.com/fr4nkastro) <sub>&#64;fr4nkastro</sub> | **7** | 59 | <sub>Honduras</sub> |
 | 344 | [Jared Garcia](https://github.com/DjGarcia4) <sub>&#64;DjGarcia4</sub> | **7** | 57 | <sub>Honduras</sub> |
 | 345 | [Fabian Medina](https://github.com/7medina) <sub>&#64;7medina</sub> | **7** | 55 | <sub>Tegucigalpa, Honduras</sub> |
 | 346 | [Richardson Alejandro Laínez Cárcamo](https://github.com/RALC365) <sub>&#64;RALC365</sub> | **7** | 55 | <sub>Honduras</sub> |

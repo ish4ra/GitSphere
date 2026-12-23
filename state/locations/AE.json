@@ -6,9 +6,9 @@
 "terms": {"count":98,"fingerprint":"98:a1ab058f"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"United Arab Emirates","kind":"organizations","queue":[{"metric":[763,1525],"created":null,"cursor":null,"page":1},{"metric":[0,762],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T06:51:27.949Z","stats":{"splits":17,"leaves":16,"pages":16}},
+"active": {"term":"United Arab Emirates","kind":"organizations","queue":[{"metric":[96,190],"created":null,"cursor":null,"page":1},{"metric":[0,95],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T06:51:27.949Z","stats":{"splits":20,"leaves":19,"pages":19}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":282,"pages":228,"accounts":9336},
+"stats": {"requests":288,"pages":231,"accounts":9340},
 "updatedAt": "2026-12-22T06:51:27.949Z"
 }

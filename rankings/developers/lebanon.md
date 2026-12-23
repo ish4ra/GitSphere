@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 754</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1340,11 +1340,11 @@
 | 690 | [Lama Mahmoud](https://github.com/Lama-Mahmoud) <sub>&#64;Lama-Mahmoud</sub> | **7** | 19 | <sub>Lebanon</sub> |
 | 691 | [Mohamad Lakkis](https://github.com/mohamadlakkis) <sub>&#64;mohamadlakkis</sub> | **7** | 19 | <sub>Lebanon</sub> |
 | 692 | [Hussein Jaber](https://github.com/hujaber) <sub>&#64;hujaber</sub> | **7** | 18 | <sub>Beirut - Lebanon</sub> |
-| 693 | [Omar El Abed](https://github.com/Slotleet) <sub>&#64;Slotleet</sub> | **7** | 18 | <sub>Lebanon</sub> |
-| 694 | [Ahmad Harb](https://github.com/AhmadHrb) <sub>&#64;AhmadHrb</sub> | **7** | 17 | <sub>Lebanon</sub> |
-| 695 | [Majed-Habli](https://github.com/Majed-Habli) <sub>&#64;Majed-Habli</sub> | **7** | 17 | <sub>lebanon</sub> |
-| 696 | [Ali Mohsen](https://github.com/amoh909) <sub>&#64;amoh909</sub> | **7** | 16 | <sub>Beirut, Lebanon</sub> |
-| 697 | [Joe Nassar](https://github.com/joe-nassar-tech) <sub>&#64;joe-nassar-tech</sub> | **7** | 16 | <sub>Beirut, Lebanon</sub> |
+| 693 | [Joe Nassar](https://github.com/joe-nassar-tech) <sub>&#64;joe-nassar-tech</sub> | **7** | 18 | <sub>Beirut, Lebanon</sub> |
+| 694 | [Omar El Abed](https://github.com/Slotleet) <sub>&#64;Slotleet</sub> | **7** | 18 | <sub>Lebanon</sub> |
+| 695 | [Ahmad Harb](https://github.com/AhmadHrb) <sub>&#64;AhmadHrb</sub> | **7** | 17 | <sub>Lebanon</sub> |
+| 696 | [Majed-Habli](https://github.com/Majed-Habli) <sub>&#64;Majed-Habli</sub> | **7** | 17 | <sub>lebanon</sub> |
+| 697 | [Ali Mohsen](https://github.com/amoh909) <sub>&#64;amoh909</sub> | **7** | 16 | <sub>Beirut, Lebanon</sub> |
 | 698 | [Mahdi Kak](https://github.com/mahdi-alkak-1) <sub>&#64;mahdi-alkak-1</sub> | **7** | 16 | <sub>Lebanon,Beirut</sub> |
 | 699 | [Mahmoud Basma](https://github.com/MahmoudBasma) <sub>&#64;MahmoudBasma</sub> | **7** | 15 | <sub>Beirut, Lebanon</sub> |
 | 700 | [Zeina Saleh](https://github.com/zeina-saleh) <sub>&#64;zeina-saleh</sub> | **7** | 15 | <sub>Tyre, Lebanon</sub> |

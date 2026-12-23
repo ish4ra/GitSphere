@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 876</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 883</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/SETSMS"><b>Darkmux/SETSMS</b></a><br><sub>Es una herramienta de automatización de spam de mensajes de texto a un número telefónico de manera gratuita y anónima.…</sub></td>
-<td align="right"><b>545</b></td>
+<td align="right"><b>544</b></td>
 <td align="right">71</td>
 <td>Shell</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/DevCoreXOfficial.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevCoreXOfficial/core-termux"><b>DevCoreXOfficial/core-termux</b></a><br><sub>Turn Termux into a complete development workstation with AI coding agents, a modern code editor, databases, automation,…</sub></td>
-<td align="right"><b>541</b></td>
+<td align="right"><b>542</b></td>
 <td align="right">71</td>
 <td>Shell</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 837</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 843</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><img src="https://github.com/ruanbekker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ruanbekker/cheatsheets"><b>ruanbekker/cheatsheets</b></a><br><sub>My Cheatsheet Repository</sub></td>
-<td align="right"><b>534</b></td>
+<td align="right"><b>535</b></td>
 <td align="right">154</td>
 <td>Python</td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/ThaumRystra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThaumRystra/DiceCloud"><b>ThaumRystra/DiceCloud</b></a><br><sub>D&amp;D 5e digital character manager</sub></td>
-<td align="right"><b>523</b></td>
+<td align="right"><b>524</b></td>
 <td align="right">139</td>
 <td>Vue</td>
 </tr>
@@ -753,7 +753,7 @@
 | Swift | 1 | ▍ | 799 | #34 <a href="https://github.com/fluffypony/yojam">fluffypony/yojam</a> |
 | Scala | 1 | ▍ | 670 | #47 <a href="https://github.com/AbsaOSS/spline">AbsaOSS/spline</a> |
 | Ruby | 1 | ▍ | 536 | #57 <a href="https://github.com/danini-the-panini/mittsu">danini-the-panini/mittsu</a> |
-| Vue | 1 | ▍ | 523 | #60 <a href="https://github.com/ThaumRystra/DiceCloud">ThaumRystra/DiceCloud</a> |
+| Vue | 1 | ▍ | 524 | #60 <a href="https://github.com/ThaumRystra/DiceCloud">ThaumRystra/DiceCloud</a> |
 | Kotlin | 1 | ▍ | 432 | #75 <a href="https://github.com/ricknout/android-mdc-theming">ricknout/android-mdc-theming</a> |
 | Pascal | 1 | ▍ | 373 | #87 <a href="https://github.com/Razor12911/xtool">Razor12911/xtool</a> |
 | AutoHotkey | 1 | ▍ | 340 | #100 <a href="https://github.com/schalkburger/ExplorerF11Fix">schalkburger/ExplorerF11Fix</a> |

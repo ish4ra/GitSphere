@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 930</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/01walid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01walid/awesome-arabic"><b>01walid/awesome-arabic</b></a><br><sub>A curated list of awesome projects and dev/design resources for supporting Arabic computational needs.</sub></td>
 <td align="right"><b>566</b></td>
-<td align="right">163</td>
+<td align="right">164</td>
 <td>—</td>
 </tr>
 <tr>
@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><img src="https://github.com/aimen08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aimen08/noty"><b>aimen08/noty</b></a><br><sub>Sticky notes that live at the edge of your screen. Native macOS, SwiftUI + AppKit, local-only with encrypted note bodie…</sub></td>
 <td align="right"><b>540</b></td>
-<td align="right">79</td>
+<td align="right">80</td>
 <td>Swift</td>
 </tr>
 <tr>

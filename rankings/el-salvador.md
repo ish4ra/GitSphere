@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 831</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/JCarterJohnson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JCarterJohnson/vibecoded-design-tells"><b>JCarterJohnson/vibecoded-design-tells</b></a><br><sub>Reddit-mined data ranking the visual tells of vibe-coded (AI-built) sites: 3.2M posts scanned across 47 subreddits, wit…</sub></td>
 <td align="right"><b>564</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>

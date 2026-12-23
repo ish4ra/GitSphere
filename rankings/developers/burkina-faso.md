@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><a href="https://github.com/Yonaba"><img src="https://avatars.githubusercontent.com/u/884058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yonaba"><b>Roland</b></a><br><sub>&#64;Yonaba</sub></td>
 <td align="right"><b>375</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><sub>Ouagadougou (Burkina Faso)</sub></td>
 </tr>
 <tr>

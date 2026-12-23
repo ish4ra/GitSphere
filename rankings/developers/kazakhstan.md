@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64</sub></td>
-<td align="right"><b>8,567</b></td>
+<td align="right"><b>8,569</b></td>
 <td align="right">10</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Kairatzh"><img src="https://avatars.githubusercontent.com/u/148870880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kairatzh"><b>kirtzh</b></a><br><sub>&#64;Kairatzh</sub></td>
-<td align="right"><b>2,806</b></td>
+<td align="right"><b>2,808</b></td>
 <td align="right">72</td>
 <td><sub>Aktobe, Kazakhstan</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mikonyaa"><img src="https://avatars.githubusercontent.com/u/227049489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikonyaa"><b>miko</b></a><br><sub>&#64;mikonyaa</sub></td>
-<td align="right"><b>1,553</b></td>
+<td align="right"><b>1,557</b></td>
 <td align="right">23</td>
 <td><sub>Astana, Kazakhstan</sub></td>
 </tr>
@@ -605,17 +605,17 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/DigitalGl"><img src="https://avatars.githubusercontent.com/u/94446801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DigitalGl"><b>Daniil</b></a><br><sub>&#64;DigitalGl</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">5</td>
-<td><sub>Almaty, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
 <td><a href="https://github.com/DanyMint"><img src="https://avatars.githubusercontent.com/u/64588549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanyMint"><b>Danil Tormin</b></a><br><sub>&#64;DanyMint</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">13</td>
 <td><sub>Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/DigitalGl"><img src="https://avatars.githubusercontent.com/u/94446801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DigitalGl"><b>Daniil</b></a><br><sub>&#64;DigitalGl</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">5</td>
+<td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -741,10 +741,10 @@
 | 107 | [Akylzhan Sauranbay](https://github.com/Akylzhan) <sub>&#64;Akylzhan</sub> | **72** | 27 | <sub>Kazakhstan</sub> |
 | 108 | [Ilyas Bakirov (aka eRIC)](https://github.com/ibakirov) <sub>&#64;ibakirov</sub> | **71** | 63 | <sub>Kazakhstan</sub> |
 | 109 | [Abdirakhman](https://github.com/abdirakhman) <sub>&#64;abdirakhman</sub> | **71** | 24 | <sub>Kazakhstan</sub> |
-| 110 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **70** | 89 | <sub>Kazakhstan</sub> |
-| 111 | [Taizhanov Nurbek](https://github.com/ntaizhan) <sub>&#64;ntaizhan</sub> | **70** | 48 | <sub>Shymkent, Kazakhstan</sub> |
-| 112 | [Thatskriptkid](https://github.com/thatskriptkid) <sub>&#64;thatskriptkid</sub> | **70** | 24 | <sub>Kazakhstan</sub> |
-| 113 | [Nurdaulet Bolatov](https://github.com/nurdabolatov) <sub>&#64;nurdabolatov</sub> | **70** | 5 | <sub>Almaty, Kazakhstan</sub> |
+| 110 | [Nurdaulet Bolatov](https://github.com/nurdabolatov) <sub>&#64;nurdabolatov</sub> | **71** | 5 | <sub>Almaty, Kazakhstan</sub> |
+| 111 | [Artur Dumchev](https://github.com/D00mch) <sub>&#64;D00mch</sub> | **70** | 89 | <sub>Kazakhstan</sub> |
+| 112 | [Taizhanov Nurbek](https://github.com/ntaizhan) <sub>&#64;ntaizhan</sub> | **70** | 48 | <sub>Shymkent, Kazakhstan</sub> |
+| 113 | [Thatskriptkid](https://github.com/thatskriptkid) <sub>&#64;thatskriptkid</sub> | **70** | 24 | <sub>Kazakhstan</sub> |
 | 114 | [Emil Zulufov (ezIT)](https://github.com/itsezlife) <sub>&#64;itsezlife</sub> | **70** | 0 | <sub>Kazakstan</sub> |
 | 115 | [Safar Isaev](https://github.com/SafarSoFar) <sub>&#64;SafarSoFar</sub> | **69** | 36 | <sub>Kazakhstan</sub> |
 | 116 | [Kory](https://github.com/Koryandr) <sub>&#64;Koryandr</sub> | **68** | 8 | <sub>Kazakhstan</sub> |

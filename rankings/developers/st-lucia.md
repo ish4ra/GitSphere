@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>206</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;493 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>206</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;494 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LC.json">JSON</a>
 
 </div>
 
@@ -255,80 +255,80 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><a href="https://github.com/Pendu1699"><img src="https://avatars.githubusercontent.com/u/122589312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pendu1699"><b>Angad Singh</b></a><br><sub>&#64;Pendu1699</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">5</td>
+<td><sub>St Lucia</sub></td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><a href="https://github.com/easykingdom"><img src="https://avatars.githubusercontent.com/u/109136541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/easykingdom"><b>Yi Rong</b></a><br><sub>&#64;easykingdom</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">4</td>
 <td><sub>St Lucia, Brisbane</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/McKayWhight"><img src="https://avatars.githubusercontent.com/u/23203438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/McKayWhight"><b>McKay Whight</b></a><br><sub>&#64;McKayWhight</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">3</td>
 <td><sub>St Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Thousandths"><img src="https://avatars.githubusercontent.com/u/90880467?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thousandths"><b>Aj</b></a><br><sub>&#64;Thousandths</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td><sub>St. Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/xavier-1-tech"><img src="https://avatars.githubusercontent.com/u/53019832?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xavier-1-tech"><b>Xavier Henry</b></a><br><sub>&#64;xavier-1-tech</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">52</td>
 <td><sub>Saint Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/jamalss"><img src="https://avatars.githubusercontent.com/u/24252609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamalss"><b>Jamal Samuel</b></a><br><sub>&#64;jamalss</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">25</td>
 <td><sub>St Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/jamalinks758"><img src="https://avatars.githubusercontent.com/u/270175113?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jamalinks758"><b>Jamal</b></a><br><sub>&#64;jamalinks758</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">23</td>
 <td><sub>Vieux-Fort, St Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/marcelpamphile"><img src="https://avatars.githubusercontent.com/u/5272395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelpamphile"><b>Marcel Pamphile</b></a><br><sub>&#64;marcelpamphile</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">18</td>
 <td><sub>St Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/Pierre-D-G"><img src="https://avatars.githubusercontent.com/u/26191179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pierre-D-G"><b>Gamil Pierre</b></a><br><sub>&#64;Pierre-D-G</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">16</td>
 <td><sub>Saint Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/leadegroot"><img src="https://avatars.githubusercontent.com/u/18671341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leadegroot"><b>Lea de Groot</b></a><br><sub>&#64;leadegroot</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">12</td>
 <td><sub>Saint Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Ad-vaith13"><img src="https://avatars.githubusercontent.com/u/64787057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ad-vaith13"><b>Advaith Das Maharana</b></a><br><sub>&#64;Ad-vaith13</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>St. Lucia, Brisbane</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/Pendu1699"><img src="https://avatars.githubusercontent.com/u/122589312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pendu1699"><b>Angad Singh</b></a><br><sub>&#64;Pendu1699</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>St Lucia</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>

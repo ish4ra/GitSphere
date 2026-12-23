@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/desktop-app"><b>ivpn/desktop-app</b></a><br><sub>Official IVPN Desktop app</sub></td>
-<td align="right"><b>563</b></td>
+<td align="right"><b>564</b></td>
 <td align="right">71</td>
 <td>Go</td>
 </tr>
@@ -737,7 +737,7 @@
 | Rust | 12 | ███▊ | 443 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
 | Python | 10 | ███▏ | 1.7k | #1 <a href="https://github.com/TokenMarketNet/smart-contracts">TokenMarketNet/smart-contracts</a> |
 | Vue | 6 | █▉ | 315 | #16 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
-| Go | 4 | █▎ | 742 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
+| Go | 4 | █▎ | 743 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
 | Solidity | 4 | █▎ | 600 | #8 <a href="https://github.com/gnosis/conditional-tokens-contracts">gnosis/conditional-tokens-contracts</a> |
 | Swift | 3 | ▉ | 680 | #3 <a href="https://github.com/ivpn/ios-app">ivpn/ios-app</a> |
 | Shell | 3 | ▉ | 417 | #9 <a href="https://github.com/miohtama/ztanesh">miohtama/ztanesh</a> |

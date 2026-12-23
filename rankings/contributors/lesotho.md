@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Joseph-ZAR"><img src="https://avatars.githubusercontent.com/u/322064486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Joseph-ZAR"><b>Joseph Mnyele</b></a><br><sub>&#64;Joseph-ZAR · 0 followers</sub></td>
-<td align="right"><b>297</b></td>
-<td align="right">289</td>
+<td align="right"><b>302</b></td>
+<td align="right">294</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -1091,12 +1091,12 @@
 | 449 | [Kobamelo Johnson](https://github.com/kobamelo-johnson) <sub>&#64;kobamelo-johnson</sub> | **1** | 13 | <sub>Gaborone</sub> |
 | 450 | [AW3 CODES](https://github.com/Matlala99) <sub>&#64;Matlala99</sub> | **1** | 13 | <sub>Botswana</sub> |
 | 451 | [Polite Masego Molatlhegi](https://github.com/molatlhegipolitemasego-cyber) <sub>&#64;molatlhegipolitemasego-cyber</sub> | **1** | 13 | <sub>Botswana</sub> |
-| 452 | [Batho](https://github.com/BNM-sun) <sub>&#64;BNM-sun</sub> | **1** | 12 | <sub>Gaborone,Botswana</sub> |
-| 453 | [Janki Mochampi](https://github.com/Janki-Mochampi) <sub>&#64;Janki-Mochampi</sub> | **1** | 12 | <sub>Botswana</sub> |
-| 454 | [Loeto Nkukubane](https://github.com/LordVaiider) <sub>&#64;LordVaiider</sub> | **1** | 11 | <sub>Gaborone,Botswana</sub> |
-| 455 | [motheomoshageng](https://github.com/motheomoshageng) <sub>&#64;motheomoshageng</sub> | **1** | 11 | <sub>Botswana</sub> |
-| 456 | [Tshenolo Thakadu](https://github.com/Rev-I) <sub>&#64;Rev-I</sub> | **1** | 11 | <sub>Mochudi, Botswana</sub> |
-| 457 | [Trent Daka](https://github.com/trenttprescott) <sub>&#64;trenttprescott</sub> | **1** | 11 | <sub>Botswana</sub> |
+| 452 | [Trent Daka](https://github.com/trenttprescott) <sub>&#64;trenttprescott</sub> | **1** | 13 | <sub>Botswana</sub> |
+| 453 | [Batho](https://github.com/BNM-sun) <sub>&#64;BNM-sun</sub> | **1** | 12 | <sub>Gaborone,Botswana</sub> |
+| 454 | [Janki Mochampi](https://github.com/Janki-Mochampi) <sub>&#64;Janki-Mochampi</sub> | **1** | 12 | <sub>Botswana</sub> |
+| 455 | [Loeto Nkukubane](https://github.com/LordVaiider) <sub>&#64;LordVaiider</sub> | **1** | 11 | <sub>Gaborone,Botswana</sub> |
+| 456 | [motheomoshageng](https://github.com/motheomoshageng) <sub>&#64;motheomoshageng</sub> | **1** | 11 | <sub>Botswana</sub> |
+| 457 | [Tshenolo Thakadu](https://github.com/Rev-I) <sub>&#64;Rev-I</sub> | **1** | 11 | <sub>Mochudi, Botswana</sub> |
 | 458 | [Thabiso Kolojane](https://github.com/yunghit) <sub>&#64;yunghit</sub> | **1** | 11 | <sub>BOTSWANA, PALAPYE</sub> |
 | 459 | [Mildred Nwonye](https://github.com/Chinemerem) <sub>&#64;Chinemerem</sub> | **1** | 10 | <sub>Gaborone,Botswana</sub> |
 | 460 | [Bogolo Balapi](https://github.com/LordBOB72) <sub>&#64;LordBOB72</sub> | **1** | 10 | <sub>Gaborone, Botswana</sub> |
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,345 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 98 of 118 in round 1.
+- **Location discovery:** term 101 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

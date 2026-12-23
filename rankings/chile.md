@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 902</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 906</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/maria-rcks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maria-rcks/t1code"><b>maria-rcks/t1code</b></a><br><sub>T3Code, but in your terminal</sub></td>
-<td align="right"><b>572</b></td>
+<td align="right"><b>571</b></td>
 <td align="right">48</td>
 <td>TypeScript</td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/DashAISoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DashAISoftware/dashAI"><b>DashAISoftware/dashAI</b></a><br><sub>dashAI: an interactive platform for training, evaluating and deploying AI models</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">65</td>
 <td>Python</td>
 </tr>

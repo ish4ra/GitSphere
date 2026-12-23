@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 701</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 705</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -930,7 +930,7 @@
 | 288 | [mohammed el khamisy](https://github.com/mohd1012) <sub>&#64;mohd1012</sub> | **6** | 91 | <sub>Qatar</sub> |
 | 289 | [Francis Simy Nazareth](https://github.com/francisnazareth) <sub>&#64;francisnazareth</sub> | **6** | 66 | <sub>Qatar</sub> |
 | 290 | [Sajid Khan](https://github.com/itsarisid) <sub>&#64;itsarisid</sub> | **6** | 62 | <sub>Qatar</sub> |
-| 291 | [Saad Mahmood](https://github.com/saadmsft) <sub>&#64;saadmsft</sub> | **6** | 53 | <sub>Qatar</sub> |
+| 291 | [Saad Mahmood](https://github.com/saadmsft) <sub>&#64;saadmsft</sub> | **6** | 54 | <sub>Qatar</sub> |
 | 292 | [ABDULRAHMAN ZAKARYA](https://github.com/zicoovic) <sub>&#64;zicoovic</sub> | **6** | 41 | <sub>Doha, Qatar</sub> |
 | 293 | [Saiful Islam](https://github.com/saiftamin) <sub>&#64;saiftamin</sub> | **6** | 36 | <sub>Doha Qatar</sub> |
 | 294 | [mohamed](https://github.com/soueip) <sub>&#64;soueip</sub> | **6** | 36 | <sub>Qatar</sub> |

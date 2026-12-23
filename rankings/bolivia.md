@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 884</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 891</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/alphaonex86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alphaonex86/Ultracopier"><b>alphaonex86/Ultracopier</b></a><br><sub>Ultracopier acts as a replacement for files copy dialogs. Features: play/pause, speed limitation, on-error resume, erro…</sub></td>
-<td align="right"><b>530</b></td>
-<td align="right">96</td>
+<td align="right"><b>531</b></td>
+<td align="right">97</td>
 <td>C++</td>
 </tr>
 <tr>
@@ -743,7 +743,7 @@
 | PHP | 4 | █▍ | 163 | #28 <a href="https://github.com/parkhub/envoyer-deploy">parkhub/envoyer-deploy</a> |
 | C# | 3 | █ | 128 | #27 <a href="https://github.com/jamerbi/Taskban">jamerbi/Taskban</a> |
 | Ruby | 2 | ▊ | 1.3k | #4 <a href="https://github.com/owen2345/camaleon-cms">owen2345/camaleon-cms</a> |
-| C++ | 2 | ▊ | 551 | #6 <a href="https://github.com/alphaonex86/Ultracopier">alphaonex86/Ultracopier</a> |
+| C++ | 2 | ▊ | 552 | #6 <a href="https://github.com/alphaonex86/Ultracopier">alphaonex86/Ultracopier</a> |
 | Go | 2 | ▊ | 152 | #19 <a href="https://github.com/ron86i/go-siat">ron86i/go-siat</a> |
 | Swift | 2 | ▊ | 114 | #26 <a href="https://github.com/SamuelRioTz/SimpleDisplay">SamuelRioTz/SimpleDisplay</a> |
 | Shell | 2 | ▊ | 90 | #38 <a href="https://github.com/Pericena/Doxinfo">Pericena/Doxinfo</a> |
@@ -769,7 +769,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
 - 85 multi-repository owners are queued for expansion.
-- **Location discovery:** term 15 of 125 in round 1.
+- **Location discovery:** term 16 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

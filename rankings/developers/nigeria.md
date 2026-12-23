@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 975</sub></a> |
+| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/OnyedikaBenjamin"><img src="https://avatars.githubusercontent.com/u/107368386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OnyedikaBenjamin"><b>Udegbunam Benjamin (Ben Billion)</b></a><br><sub>&#64;OnyedikaBenjamin</sub></td>
-<td align="right"><b>6,647</b></td>
+<td align="right"><b>6,646</b></td>
 <td align="right">51</td>
 <td><sub>Lagos</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Davidevlops"><img src="https://avatars.githubusercontent.com/u/91037972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Davidevlops"><b>David</b></a><br><sub>&#64;Davidevlops</sub></td>
-<td align="right"><b>5,270</b></td>
+<td align="right"><b>5,268</b></td>
 <td align="right">25</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Resolutefemi"><img src="https://avatars.githubusercontent.com/u/198766034?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Resolutefemi"><b>Ariyo Oluwafemi</b></a><br><sub>&#64;Resolutefemi</sub></td>
-<td align="right"><b>2,261</b></td>
-<td align="right">37</td>
+<td align="right"><b>2,281</b></td>
+<td align="right">35</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/ogunsoladebayo"><img src="https://avatars.githubusercontent.com/u/57511444?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ogunsoladebayo"><b>Usman Ogunsola</b></a><br><sub>&#64;ogunsoladebayo</sub></td>
-<td align="right"><b>1,696</b></td>
+<td align="right"><b>1,697</b></td>
 <td align="right">47</td>
 <td><sub>Lagos</sub></td>
 </tr>
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AhmadTigress"><img src="https://avatars.githubusercontent.com/u/139285648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadTigress"><b>AhmadTigress</b></a><br><sub>&#64;AhmadTigress</sub></td>
-<td align="right"><b>1,564</b></td>
+<td align="right"><b>1,567</b></td>
 <td align="right">34</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Ayokanmi-Adejola"><img src="https://avatars.githubusercontent.com/u/191106326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayokanmi-Adejola"><b>Ayokanmi Adejola</b></a><br><sub>&#64;Ayokanmi-Adejola</sub></td>
-<td align="right"><b>1,537</b></td>
+<td align="right"><b>1,538</b></td>
 <td align="right">129</td>
 <td><sub>Ikeja, Lagos, Nigeria</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/Youngestdev"><img src="https://avatars.githubusercontent.com/u/31009679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Youngestdev"><b>Abdulazeez Abdulazeez Adeshina</b></a><br><sub>&#64;Youngestdev</sub></td>
-<td align="right"><b>351</b></td>
+<td align="right"><b>350</b></td>
 <td align="right">146</td>
 <td><sub>Lagos, Nigeria.</sub></td>
 </tr>

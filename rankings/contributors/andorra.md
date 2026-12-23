@@ -575,15 +575,6 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/yunasch"><img src="https://avatars.githubusercontent.com/u/131686241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunasch"><b>Yuna</b></a><br><sub>&#64;yunasch · 1 followers</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">50</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">63</td>
 <td><a href="https://github.com/albertolruizz"><img src="https://avatars.githubusercontent.com/u/282313927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/albertolruizz"><b>Alberto Luján Ruiz</b></a><br><sub>&#64;albertolruizz · 1 followers</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">42</td>
@@ -592,7 +583,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/pathrom"><img src="https://avatars.githubusercontent.com/u/24878554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pathrom"><b>Daniel Patón La Rosa - Pathrøm</b></a><br><sub>&#64;pathrom · 9 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">36</td>
@@ -601,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/joor0x"><img src="https://avatars.githubusercontent.com/u/95317818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joor0x"><b>Josep Oriol Carné</b></a><br><sub>&#64;joor0x · 16 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">6</td>
@@ -610,7 +601,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/kenopk"><img src="https://avatars.githubusercontent.com/u/87307385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenopk"><b>kenopk</b></a><br><sub>&#64;kenopk · 0 followers</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">36</td>
@@ -619,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/BeNexeAndorra"><img src="https://avatars.githubusercontent.com/u/152173806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeNexeAndorra"><b>Marcel Tomas</b></a><br><sub>&#64;BeNexeAndorra · 0 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">40</td>
@@ -628,7 +619,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/throuch"><img src="https://avatars.githubusercontent.com/u/13960386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/throuch"><b>Thomas</b></a><br><sub>&#64;throuch · 1 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">32</td>
@@ -637,13 +628,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/RemyMachado"><img src="https://avatars.githubusercontent.com/u/30229752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RemyMachado"><b>Rémy Machado</b></a><br><sub>&#64;RemyMachado · 23 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">3</td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/yunasch"><img src="https://avatars.githubusercontent.com/u/131686241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunasch"><b>Yuna</b></a><br><sub>&#64;yunasch · 1 followers</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">38</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">70</td>
@@ -1110,7 +1110,7 @@
 | 7 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **26** | #9 |
 | 8 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #14 |
 | 9 | [ManuStik](https://github.com/manustik) <sub>&#64;manustik</sub> | **13** | #23 |
-| 10 | [Josep Oriol Carné](https://github.com/joor0x) <sub>&#64;joor0x</sub> | **13** | #65 |
+| 10 | [Josep Oriol Carné](https://github.com/joor0x) <sub>&#64;joor0x</sub> | **13** | #64 |
 
 </details>
 

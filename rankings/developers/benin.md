@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -900,9 +900,9 @@
 | 258 | [ISMAEL CHRISTIAN DAOUDA ABASSI](https://github.com/Hop-Syder) <sub>&#64;Hop-Syder</sub> | **7** | 85 | <sub>Benin</sub> |
 | 259 | [Roph PAD](https://github.com/rophpad) <sub>&#64;rophpad</sub> | **7** | 62 | <sub>Benin</sub> |
 | 260 | [Faithy.dev](https://github.com/Faithy-dev) <sub>&#64;Faithy-dev</sub> | **7** | 58 | <sub>Cotonou, Benin.</sub> |
-| 261 | [Mourchid FOLARIN](https://github.com/MourchidFOLARIN) <sub>&#64;MourchidFOLARIN</sub> | **7** | 52 | <sub>Lokossa, Bénin</sub> |
-| 262 | [Cédric HOUNNOU](https://github.com/sessihounnou) <sub>&#64;sessihounnou</sub> | **7** | 52 | <sub>Cotonou</sub> |
-| 263 | [Blooz Angus](https://github.com/Blooz231) <sub>&#64;Blooz231</sub> | **7** | 50 | <sub>Benin</sub> |
+| 261 | [Blooz Angus](https://github.com/Blooz231) <sub>&#64;Blooz231</sub> | **7** | 55 | <sub>Benin</sub> |
+| 262 | [Mourchid FOLARIN](https://github.com/MourchidFOLARIN) <sub>&#64;MourchidFOLARIN</sub> | **7** | 52 | <sub>Lokossa, Bénin</sub> |
+| 263 | [Cédric HOUNNOU](https://github.com/sessihounnou) <sub>&#64;sessihounnou</sub> | **7** | 52 | <sub>Cotonou</sub> |
 | 264 | [Venance SOVI-GUIDI](https://github.com/zetsu01) <sub>&#64;zetsu01</sub> | **7** | 47 | <sub>Cotonou, Benin</sub> |
 | 265 | [Maximilien COMLAN](https://github.com/theophane05) <sub>&#64;theophane05</sub> | **7** | 46 | <sub>Cotonou, Bénin</sub> |
 | 266 | [Matinou BELLO](https://github.com/Bellox1) <sub>&#64;Bellox1</sub> | **7** | 41 | <sub>Cotonou,Littoral, Benin</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,647 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 57 of 86 in round 1.
+- Organizations are excluded. 1,648 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 60 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

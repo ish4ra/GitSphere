@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 939</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 947</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Jones-6199"><img src="https://avatars.githubusercontent.com/u/225714054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jones-6199"><b>𝐘𝐨𝐮𝐧𝐞𝐬 𝐁𝐄𝐍𝐙𝐈𝐀𝐍𝐄</b></a><br><sub>&#64;Jones-6199</sub></td>
-<td align="right"><b>5,480</b></td>
+<td align="right"><b>5,479</b></td>
 <td align="right">132</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/andrasbacsai"><img src="https://avatars.githubusercontent.com/u/5845193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrasbacsai"><b>Andras Bacsai</b></a><br><sub>&#64;andrasbacsai</sub></td>
-<td align="right"><b>2,025</b></td>
+<td align="right"><b>2,026</b></td>
 <td align="right">9</td>
 <td><sub>Székesfehérvár, Hungary</sub></td>
 </tr>
@@ -868,10 +868,10 @@
 | 234 | [Ruzsinszki Gábor](https://github.com/webmaster442) <sub>&#64;webmaster442</sub> | **63** | 77 | <sub>Szeged, Hungary</sub> |
 | 235 | [Zsolt Toth](https://github.com/ZsoltToth) <sub>&#64;ZsoltToth</sub> | **63** | 56 | <sub>Hungary</sub> |
 | 236 | [Krisztián Szabó](https://github.com/thenonameguy) <sub>&#64;thenonameguy</sub> | **62** | 134 | <sub>Budapest, Hungary</sub> |
-| 237 | [Robin Palotai](https://github.com/robinp) <sub>&#64;robinp</sub> | **62** | 111 | <sub>Budapest, Hungary</sub> |
-| 238 | [Victoria Nadasdi](https://github.com/yitsushi) <sub>&#64;yitsushi</sub> | **61** | 172 | <sub>Budapest, HU</sub> |
-| 239 | [KARASZI István](https://github.com/raszi) <sub>&#64;raszi</sub> | **61** | 171 | <sub>Budapest, Hungary, Europe</sub> |
-| 240 | [László Nits](https://github.com/nitslaszlo) <sub>&#64;nitslaszlo</sub> | **61** | 128 | <sub>Hungary, Győr</sub> |
+| 237 | [Victoria Nadasdi](https://github.com/yitsushi) <sub>&#64;yitsushi</sub> | **61** | 172 | <sub>Budapest, HU</sub> |
+| 238 | [KARASZI István](https://github.com/raszi) <sub>&#64;raszi</sub> | **61** | 171 | <sub>Budapest, Hungary, Europe</sub> |
+| 239 | [László Nits](https://github.com/nitslaszlo) <sub>&#64;nitslaszlo</sub> | **61** | 128 | <sub>Hungary, Győr</sub> |
+| 240 | [Robin Palotai](https://github.com/robinp) <sub>&#64;robinp</sub> | **61** | 111 | <sub>Budapest, Hungary</sub> |
 | 241 | [Daniel Gorbe](https://github.com/g0rbe) <sub>&#64;g0rbe</sub> | **61** | 59 | <sub>Hungary</sub> |
 | 242 | [István Bozsó](https://github.com/bozso) <sub>&#64;bozso</sub> | **61** | 32 | <sub>Budapest and Sopron, Hungary</sub> |
 | 243 | [Zoltán Bedi](https://github.com/zoltanbedi) <sub>&#64;zoltanbedi</sub> | **61** | 31 | <sub>Budapest, Hungary</sub> |

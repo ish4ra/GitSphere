@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 833</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/dbunt1tled"><img src="https://avatars.githubusercontent.com/u/16355486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbunt1tled"><b>deni</b></a><br><sub>&#64;dbunt1tled</sub></td>
-<td align="right"><b>13,246</b></td>
+<td align="right"><b>13,254</b></td>
 <td align="right">54</td>
 <td><sub>Kharkiv, Ukraine</sub></td>
 </tr>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/luxplanjay"><img src="https://avatars.githubusercontent.com/u/17479434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luxplanjay"><b>Alexander Repeta</b></a><br><sub>&#64;luxplanjay</sub></td>
-<td align="right"><b>5,107</b></td>
+<td align="right"><b>5,108</b></td>
 <td align="right">131</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/cosmohacker"><img src="https://avatars.githubusercontent.com/u/25702402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cosmohacker"><b>Yagizcan Yevgeny Yavuz</b></a><br><sub>&#64;cosmohacker</sub></td>
-<td align="right"><b>3,374</b></td>
+<td align="right"><b>3,375</b></td>
 <td align="right">42</td>
 <td><sub>Ukraine, Lviv</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/filedonkey"><img src="https://avatars.githubusercontent.com/u/206841003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filedonkey"><b>FileDonkey</b></a><br><sub>&#64;filedonkey</sub></td>
-<td align="right"><b>2,382</b></td>
+<td align="right"><b>2,383</b></td>
 <td align="right">1</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/javadev"><img src="https://avatars.githubusercontent.com/u/348496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javadev"><b>Valentyn Kolesnikov</b></a><br><sub>&#64;javadev</sub></td>
-<td align="right"><b>702</b></td>
+<td align="right"><b>703</b></td>
 <td align="right">12</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -754,7 +754,7 @@
 | 120 | [Daniel Yarmolenko](https://github.com/YarmolenkoD) <sub>&#64;YarmolenkoD</sub> | **331** | 22 | <sub>Ukraine</sub> |
 | 121 | [Dina Muravska](https://github.com/dina-muravska) <sub>&#64;dina-muravska</sub> | **327** | 49 | <sub>Ukraine, Vinnytsia</sub> |
 | 122 | [glushchenko](https://github.com/glushchenko) <sub>&#64;glushchenko</sub> | **326** | 31 | <sub>Ukraine, Kharkiv</sub> |
-| 123 | [Dmytro Karaush](https://github.com/dkaraush) <sub>&#64;dkaraush</sub> | **320** | 63 | <sub>Ukraine</sub> |
+| 123 | [Dmytro Karaush](https://github.com/dkaraush) <sub>&#64;dkaraush</sub> | **321** | 63 | <sub>Ukraine</sub> |
 | 124 | [Artem Chystiakov](https://github.com/Arvolear) <sub>&#64;Arvolear</sub> | **319** | 42 | <sub>Ukraine</sub> |
 | 125 | [Victor Bocharsky](https://github.com/bocharsky-bw) <sub>&#64;bocharsky-bw</sub> | **318** | 246 | <sub>new \DateTimeZone(&#39;Europe/Kiev&#39;…</sub> |
 | 126 | [Vladislav Antonyuk](https://github.com/VladislavAntonyuk) <sub>&#64;VladislavAntonyuk</sub> | **318** | 30 | <sub>Ukraine</sub> |

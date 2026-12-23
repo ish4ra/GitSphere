@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 930</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/bencheayoub"><img src="https://avatars.githubusercontent.com/u/147947828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bencheayoub"><b>Ayoub BenChetioui</b></a><br><sub>&#64;bencheayoub</sub></td>
-<td align="right"><b>2,280</b></td>
+<td align="right"><b>2,278</b></td>
 <td align="right">36</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/NOUHABL"><img src="https://avatars.githubusercontent.com/u/213374654?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NOUHABL"><b>NOUHA</b></a><br><sub>&#64;NOUHABL</sub></td>
-<td align="right"><b>1,536</b></td>
+<td align="right"><b>1,540</b></td>
 <td align="right">34</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -799,7 +799,7 @@
 | 165 | [Aicha Aid](https://github.com/GitTeaching) <sub>&#64;GitTeaching</sub> | **102** | 62 | <sub>Algiers, Algeria</sub> |
 | 166 | [Mohamed El Mehdi Khalfoun](https://github.com/useCallback) <sub>&#64;useCallback</sub> | **101** | 47 | <sub>Algeria</sub> |
 | 167 | [Mohamed Yamani](https://github.com/yamanidev) <sub>&#64;yamanidev</sub> | **100** | 51 | <sub>Algeria</sub> |
-| 168 | [Bechar Walid](https://github.com/edaywalid) <sub>&#64;edaywalid</sub> | **100** | 10 | <sub>Algeria</sub> |
+| 168 | [Bechar Walid](https://github.com/edaywalid) <sub>&#64;edaywalid</sub> | **100** | 11 | <sub>Algeria</sub> |
 | 169 | [Hanene Maafi](https://github.com/MaafiHanene) <sub>&#64;MaafiHanene</sub> | **99** | 71 | <sub>Algeria</sub> |
 | 170 | [KamelTouati](https://github.com/KamelTouati) <sub>&#64;KamelTouati</sub> | **99** | 48 | <sub>Sétif, Algeria</sub> |
 | 171 | [Zakaria Harrane](https://github.com/zharrane) <sub>&#64;zharrane</sub> | **99** | 27 | <sub>Algeria</sub> |

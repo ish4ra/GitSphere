@@ -179,20 +179,20 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><a href="https://github.com/s7d11"><img src="https://avatars.githubusercontent.com/u/26676922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s7d11"><b>Sebastien.</b></a><br><sub>&#64;s7d11 · 14 followers</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">216</td>
+<td align="right">3</td>
+<td align="right">2</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><a href="https://github.com/lilpacy"><img src="https://avatars.githubusercontent.com/u/26163436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lilpacy"><b>pacy</b></a><br><sub>&#64;lilpacy · 68 followers</sub></td>
 <td align="right"><b>231</b></td>
 <td align="right">167</td>
 <td align="right">43</td>
 <td align="right">0</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><a href="https://github.com/s7d11"><img src="https://avatars.githubusercontent.com/u/26676922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/s7d11"><b>Sebastien.</b></a><br><sub>&#64;s7d11 · 14 followers</sub></td>
-<td align="right"><b>230</b></td>
-<td align="right">214</td>
-<td align="right">3</td>
-<td align="right">2</td>
 <td align="right">6</td>
 </tr>
 <tr>
@@ -314,21 +314,21 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/ozoboy-tech"><img src="https://avatars.githubusercontent.com/u/129167022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozoboy-tech"><b>ozo&#95;code</b></a><br><sub>&#64;ozoboy-tech · 0 followers</sub></td>
+<td align="right"><b>162</b></td>
+<td align="right">122</td>
+<td align="right">34</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/mymunah-07lmtc"><img src="https://avatars.githubusercontent.com/u/284047354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mymunah-07lmtc"><b>Maimouna T. Coulibaly</b></a><br><sub>&#64;mymunah-07lmtc · 1 followers</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">142</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><a href="https://github.com/ozoboy-tech"><img src="https://avatars.githubusercontent.com/u/129167022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ozoboy-tech"><b>ozo&#95;code</b></a><br><sub>&#64;ozoboy-tech · 0 followers</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">117</td>
-<td align="right">34</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -1239,7 +1239,7 @@
 | 7 | [Yattus](https://github.com/Yatt-us) <sub>&#64;Yatt-us</sub> | **57** | #41 |
 | 8 | [Souleymane Guindo](https://github.com/GUIND0) <sub>&#64;GUIND0</sub> | **56** | #24 |
 | 9 | [Leader Maiga](https://github.com/maigasoumaguel1-tech) <sub>&#64;maigasoumaguel1-tech</sub> | **44** | #21 |
-| 10 | [pacy](https://github.com/lilpacy) <sub>&#64;lilpacy</sub> | **43** | #18 |
+| 10 | [pacy](https://github.com/lilpacy) <sub>&#64;lilpacy</sub> | **43** | #19 |
 
 </details>
 

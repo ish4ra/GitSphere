@@ -440,6 +440,15 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/smirnovrv"><img src="https://avatars.githubusercontent.com/u/100464986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smirnovrv"><b>Смирнов Роман</b></a><br><sub>&#64;smirnovrv · 1 followers</sub></td>
+<td align="right"><b>90</b></td>
+<td align="right">64</td>
+<td align="right">25</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/MorganTheTechEthusiast"><img src="https://avatars.githubusercontent.com/u/125667119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MorganTheTechEthusiast"><b>James Anointed Morgan Jr.</b></a><br><sub>&#64;MorganTheTechEthusiast · 23 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">86</td>
@@ -448,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/Linchords"><img src="https://avatars.githubusercontent.com/u/130674765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Linchords"><b>Lincoln M. Bayusie</b></a><br><sub>&#64;Linchords · 0 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">83</td>
@@ -457,20 +466,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/BKWeah"><img src="https://avatars.githubusercontent.com/u/216943663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BKWeah"><b>B. K. Weah</b></a><br><sub>&#64;BKWeah · 0 followers</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">65</td>
 <td align="right">17</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/smirnovrv"><img src="https://avatars.githubusercontent.com/u/100464986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smirnovrv"><b>Смирнов Роман</b></a><br><sub>&#64;smirnovrv · 1 followers</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">59</td>
-<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

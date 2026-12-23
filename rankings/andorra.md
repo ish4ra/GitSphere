@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/jmpsec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jmpsec/osctrl"><b>jmpsec/osctrl</b></a><br><sub>Fast and efficient osquery management</sub></td>
-<td align="right"><b>556</b></td>
+<td align="right"><b>557</b></td>
 <td align="right">79</td>
 <td>Go</td>
 </tr>
@@ -748,7 +748,7 @@
 | Groovy | 2 | ▉ | 108 | #43 <a href="https://github.com/ysb33r/groovy-vfs">ysb33r/groovy-vfs</a> |
 | Pascal | 2 | ▉ | 60 | #71 <a href="https://github.com/cadetill/gmlib_v1">cadetill/gmlib&#95;v1</a> |
 | Shell | 2 | ▉ | 51 | #70 <a href="https://github.com/trebormc/ddev-ai-workspace">trebormc/ddev-ai-workspace</a> |
-| Go | 1 | ▍ | 556 | #8 <a href="https://github.com/jmpsec/osctrl">jmpsec/osctrl</a> |
+| Go | 1 | ▍ | 557 | #8 <a href="https://github.com/jmpsec/osctrl">jmpsec/osctrl</a> |
 | CSS | 1 | ▍ | 302 | #15 <a href="https://github.com/Cinderella-Man/hands-on-elixir-and-otp-cryptocurrency-trading-bot">Cinderella-Man/hands-on-elixir-and-otp-…</a> |
 | Rust | 1 | ▍ | 140 | #23 <a href="https://github.com/AlexAltea/milli-py">AlexAltea/milli-py</a> |
 | Arduino | 1 | ▍ | 118 | #26 <a href="https://github.com/XaviTorello/mifare-classic-toolkit">XaviTorello/mifare-classic-toolkit</a> |

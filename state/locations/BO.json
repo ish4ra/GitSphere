@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T10:52:14.714Z",
 "terms": {"count":125,"fingerprint":"125:f70ae0bb"},
-"termIndex": 15,
+"termIndex": 16,
 "specIndex": 0,
-"active": {"term":"Cochabamba","kind":"users","queue":[{"metric":[0,23],"created":null,"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T18:53:16.276Z","stats":{"splits":22,"leaves":22,"pages":37}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":282,"pages":228,"accounts":7612},
-"updatedAt": "2026-12-21T18:53:16.276Z"
+"stats": {"requests":288,"pages":234,"accounts":7887},
+"updatedAt": "2026-12-23T08:50:48.522Z"
 }

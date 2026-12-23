@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-11-24T21:26:17.458Z",
 "terms": {"count":66,"fingerprint":"66:9a0f41f1"},
 "termIndex": 13,
-"specIndex": 0,
-"active": {"term":"Harare","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-10T18:48:34Z","2022-02-28T16:12:50Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-10T18:48:33Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-19T13:37:07.339Z","stats":{"splits":29,"leaves":28,"pages":71}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":271,"pages":212,"accounts":6999},
-"updatedAt": "2026-12-19T13:37:07.339Z"
+"stats": {"requests":277,"pages":218,"accounts":7239},
+"updatedAt": "2026-12-23T08:47:24.590Z"
 }

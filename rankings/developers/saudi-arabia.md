@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 787</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 793</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Elbagoury"><img src="https://avatars.githubusercontent.com/u/9639673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elbagoury"><b>Elbagoury</b></a><br><sub>&#64;Elbagoury</sub></td>
-<td align="right"><b>1,512</b></td>
+<td align="right"><b>1,511</b></td>
 <td align="right">24</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
@@ -964,7 +964,7 @@
 | 322 | [Mohamed Radwan](https://github.com/MohamedBnRadwan) <sub>&#64;MohamedBnRadwan</sub> | **45** | 13 | <sub>Al Khobar, Saudi Arabia · Open…</sub> |
 | 323 | [Syed Abdul Waheed](https://github.com/abdulwaheedsyed) <sub>&#64;abdulwaheedsyed</sub> | **45** | 10 | <sub>Al Khobar, Saudi Arabia</sub> |
 | 324 | [yousef](https://github.com/J0eBinary) <sub>&#64;J0eBinary</sub> | **45** | 6 | <sub>Saudi Arabia</sub> |
-| 325 | [Mohammad Al-Safadi](https://github.com/mPhpMaster) <sub>&#64;mPhpMaster</sub> | **44** | 100 | <sub>Saudi Arabia</sub> |
+| 325 | [Mohammad Al-Safadi](https://github.com/mPhpMaster) <sub>&#64;mPhpMaster</sub> | **44** | 103 | <sub>Saudi Arabia</sub> |
 | 326 | [ayoub cherguelaine](https://github.com/AyoubCherguelaine) <sub>&#64;AyoubCherguelaine</sub> | **44** | 50 | <sub>Saudi Arabia, Riyadh</sub> |
 | 327 | [Abdullah Al-taheri](https://github.com/KernelCode) <sub>&#64;KernelCode</sub> | **44** | 45 | <sub>Riyadh, Saudi Arabia</sub> |
 | 328 | [Mohammed Ayed Alnuaimi](https://github.com/Mohammed-800) <sub>&#64;Mohammed-800</sub> | **44** | 26 | <sub>Riyadh - Saudi Arabia</sub> |
@@ -1605,7 +1605,7 @@
 | 947 | [Muhamed Mamdouh](https://github.com/muhamed87) <sub>&#64;muhamed87</sub> | **16** | 1 | <sub>Saudi Arabia</sub> |
 | 948 | [kururu](https://github.com/kururu-abdo) <sub>&#64;kururu-abdo</sub> | **15** | 261 | <sub>Saudi Arabia</sub> |
 | 949 | [Wijdan Kuddah](https://github.com/wijdan1995) <sub>&#64;wijdan1995</sub> | **15** | 114 | <sub>Jeddah, Saudi Arabia</sub> |
-| 950 | [Yaseen](https://github.com/yaseeen96) <sub>&#64;yaseeen96</sub> | **15** | 99 | <sub>Saudi Arabia</sub> |
+| 950 | [Yaseen](https://github.com/yaseeen96) <sub>&#64;yaseeen96</sub> | **15** | 102 | <sub>Saudi Arabia</sub> |
 | 951 | [Fisal Assubaieye](https://github.com/fisal77) <sub>&#64;fisal77</sub> | **15** | 82 | <sub>Saudi Arabia</sub> |
 | 952 | [Ahmad Einieh](https://github.com/ahmad-einieh) <sub>&#64;ahmad-einieh</sub> | **15** | 62 | <sub>Saudi Arabia</sub> |
 | 953 | [Turky Mohammed](https://github.com/DelinWorks) <sub>&#64;DelinWorks</sub> | **15** | 59 | <sub>Abha, Saudi Arabia</sub> |

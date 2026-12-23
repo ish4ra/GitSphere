@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/HACKER2025998.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HACKER2025998/cvedeck"><b>HACKER2025998/cvedeck</b></a><br><sub>Every public vulnerability, exploit and patch in one offline desktop library for CTF players and pentesters: NVD, KEV,…</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">119</td>
 <td>Rust</td>
 </tr>
@@ -742,7 +742,7 @@
 | HTML | 4 | █▉ | 99 | #10 <a href="https://github.com/tchagau/Introduction-to-Data-Science-in-Python">tchagau/Introduction-to-Data-Science-in…</a> |
 | Kotlin | 4 | █▉ | 60 | #14 <a href="https://github.com/Godark14/coroutine-leak-detector">Godark14/coroutine-leak-detector</a> |
 | Go | 4 | █▉ | 47 | #44 <a href="https://github.com/Godwinh19/gotorch">Godwinh19/gotorch</a> |
-| Rust | 3 | █▍ | 546 | #1 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
+| Rust | 3 | █▍ | 547 | #1 <a href="https://github.com/HACKER2025998/cvedeck">HACKER2025998/cvedeck</a> |
 | PHP | 3 | █▍ | 28 | #57 <a href="https://github.com/maxolex/Facemash">maxolex/Facemash</a> |
 | CSS | 3 | █▍ | 27 | #69 <a href="https://github.com/kosher9/portfolio">kosher9/portfolio</a> |
 | C | 2 | █ | 249 | #2 <a href="https://github.com/Is-Daouda/is-Engine">Is-Daouda/is-Engine</a> |

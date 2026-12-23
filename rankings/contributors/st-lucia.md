@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>79</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;9.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LC.json">JSON</a>
 
 </div>
 
@@ -72,10 +72,10 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/k-alphonse"><img src="https://avatars.githubusercontent.com/u/236825907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/k-alphonse"><b>Kaitlyn Alphonse</b></a><br><sub>&#64;k-alphonse · 1 followers</sub></td>
-<td align="right"><b>457</b></td>
-<td align="right">177</td>
-<td align="right">165</td>
-<td align="right">4</td>
+<td align="right"><b>453</b></td>
+<td align="right">176</td>
+<td align="right">163</td>
+<td align="right">3</td>
 <td align="right">111</td>
 </tr>
 <tr>
@@ -90,11 +90,11 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/cmbengue-ec-intl"><img src="https://avatars.githubusercontent.com/u/97647866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cmbengue-ec-intl"><b>Cheikh Mbengue</b></a><br><sub>&#64;cmbengue-ec-intl · 13 followers</sub></td>
-<td align="right"><b>267</b></td>
+<td align="right"><b>285</b></td>
+<td align="right">43</td>
 <td align="right">41</td>
-<td align="right">39</td>
-<td align="right">161</td>
-<td align="right">26</td>
+<td align="right">174</td>
+<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -134,10 +134,10 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Pendu1699"><img src="https://avatars.githubusercontent.com/u/122589312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pendu1699"><b>Angad Singh</b></a><br><sub>&#64;Pendu1699 · 1 followers</sub></td>
-<td align="right"><b>74</b></td>
+<td><a href="https://github.com/Pendu1699"><img src="https://avatars.githubusercontent.com/u/122589312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pendu1699"><b>Angad Singh</b></a><br><sub>&#64;Pendu1699 · 2 followers</sub></td>
+<td align="right"><b>75</b></td>
 <td align="right">59</td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -746,10 +746,10 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **559** | #1 |
-| 🥈 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **165** | #6 |
+| 🥈 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **163** | #6 |
 | 🥉 | [fontius](https://github.com/fontius) <sub>&#64;fontius</sub> | **62** | #10 |
-| 4 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **39** | #8 |
-| 5 | [Angad Singh](https://github.com/Pendu1699) <sub>&#64;Pendu1699</sub> | **9** | #13 |
+| 4 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **41** | #8 |
+| 5 | [Angad Singh](https://github.com/Pendu1699) <sub>&#64;Pendu1699</sub> | **10** | #13 |
 | 6 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **9** | #14 |
 | 7 | [Calixte](https://github.com/Calixte-Williams) <sub>&#64;Calixte-Williams</sub> | **8** | #18 |
 | 8 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **4** | #17 |
@@ -763,10 +763,10 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **161** | #8 |
+| 🥇 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **174** | #8 |
 | 🥈 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **9** | #1 |
-| 🥉 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **4** | #6 |
-| 4 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **4** | #14 |
+| 🥉 | [Johns Beharry](https://github.com/johnsBeharry) <sub>&#64;johnsBeharry</sub> | **4** | #14 |
+| 4 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **3** | #6 |
 
 </details>
 
@@ -777,7 +777,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Kaitlyn Alphonse](https://github.com/k-alphonse) <sub>&#64;k-alphonse</sub> | **111** | #6 |
 | 🥈 | [Vision79](https://github.com/MrFixITslu) <sub>&#64;MrFixITslu</sub> | **45** | #1 |
-| 🥉 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **26** | #8 |
+| 🥉 | [Cheikh Mbengue](https://github.com/cmbengue-ec-intl) <sub>&#64;cmbengue-ec-intl</sub> | **27** | #8 |
 | 4 | [Uriahs Victor](https://github.com/UVLabs) <sub>&#64;UVLabs</sub> | **8** | #17 |
 | 5 | [H](https://github.com/n0dal) <sub>&#64;n0dal</sub> | **2** | #7 |
 | 6 | [Angad Singh](https://github.com/Pendu1699) <sub>&#64;Pendu1699</sub> | **1** | #13 |

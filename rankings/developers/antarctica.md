@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/lujason01"><img src="https://avatars.githubusercontent.com/u/129862498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lujason01"><b>ИOƧAႱ•U⅃◄</b></a><br><sub>&#64;lujason01</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>27</b></td>
 <td align="right">9</td>
 <td><sub>Antarctica</sub></td>
 </tr>

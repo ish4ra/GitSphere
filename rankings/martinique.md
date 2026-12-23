@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/blazux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blazux/qwen3.8-Flash-DGX"><b>blazux/qwen3.8-Flash-DGX</b></a><br><sub>recipe for running Qwen3.8-Flash-Next on a single DGX Spark</sub></td>
 <td align="right"><b>564</b></td>
-<td align="right">74</td>
+<td align="right">75</td>
 <td>Python</td>
 </tr>
 <tr>
