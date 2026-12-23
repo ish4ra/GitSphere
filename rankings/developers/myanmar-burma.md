@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 736</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 741</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -40,7 +40,7 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannlynnhtun-coding"><b>Sann Lynn Htun</b></a><br><sub>&#64;sannlynnhtun-coding</sub></td>
 <td align="right"><b>1,089</b></td>
-<td align="right">466</td>
+<td align="right">468</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
@@ -1432,7 +1432,7 @@
 | 774 | [Win Htet](https://github.com/S5Dujn089) <sub>&#64;S5Dujn089</sub> | **7** | 0 | <sub>Myat Pan Thazin St, Naypyidaw,…</sub> |
 | 775 | [Linn Min Htet](https://github.com/linnminhtet23) <sub>&#64;linnminhtet23</sub> | **6** | 98 | <sub>Mandalay Myanmar</sub> |
 | 776 | [Sai Main](https://github.com/saimain-primary) <sub>&#64;saimain-primary</sub> | **6** | 84 | <sub>Yangon, Myanmar</sub> |
-| 777 | [Si Thu Htet](https://github.com/kosi2109) <sub>&#64;kosi2109</sub> | **6** | 78 | <sub>Myanmar</sub> |
+| 777 | [Si Thu Htet](https://github.com/kosi2109) <sub>&#64;kosi2109</sub> | **6** | 79 | <sub>Myanmar</sub> |
 | 778 | [Ye Yint Kyaw](https://github.com/Y2theK) <sub>&#64;Y2theK</sub> | **6** | 71 | <sub>Mandalay , Myanmar</sub> |
 | 779 | [Tsan Aung](https://github.com/tsanaung) <sub>&#64;tsanaung</sub> | **6** | 58 | <sub>Myanmar</sub> |
 | 780 | [WinnMyoAung](https://github.com/Aung662001) <sub>&#64;Aung662001</sub> | **6** | 57 | <sub>Myanmar</sub> |

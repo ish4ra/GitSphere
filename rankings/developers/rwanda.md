@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 904</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 910</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/thepiratehub"><img src="https://avatars.githubusercontent.com/u/166730728?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thepiratehub"><b>home of source code</b></a><br><sub>&#64;thepiratehub</sub></td>
-<td align="right"><b>1,479</b></td>
+<td align="right"><b>1,478</b></td>
 <td align="right">54</td>
 <td><sub>kigali rwanda</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/habibundayishimiye"><img src="https://avatars.githubusercontent.com/u/108430936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibundayishimiye"><b>SPM&#95;Habibu</b></a><br><sub>&#64;habibundayishimiye</sub></td>
-<td align="right"><b>1,433</b></td>
+<td align="right"><b>1,430</b></td>
 <td align="right">48</td>
 <td><sub>Kigali Rwanda</sub></td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/nguwenezapchristian"><img src="https://avatars.githubusercontent.com/u/82439746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nguwenezapchristian"><b>Nguweneza P Christian</b></a><br><sub>&#64;nguwenezapchristian</sub></td>
-<td align="right"><b>91</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">47</td>
 <td><sub>Rwanda</sub></td>
 </tr>

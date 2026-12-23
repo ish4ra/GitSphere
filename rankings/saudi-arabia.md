@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 793</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 799</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/az7rb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/az7rb/crt.sh"><b>az7rb/crt.sh</b></a><br><sub>A fast, parallel subdomain enumeration tool that queries 4 Certificate Transparency log sources simultaneously.</sub></td>
-<td align="right"><b>497</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">53</td>
 <td>Go</td>
 </tr>

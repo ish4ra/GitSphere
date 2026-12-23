@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 580</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -937,7 +937,7 @@
 | 295 | [Fad OURO AGORO](https://github.com/fadoul1) <sub>&#64;fadoul1</sub> | **5** | 30 | <sub>Quatres Bornes- Mauritius</sub> |
 | 296 | [Jeevesh R. Dindyal](https://github.com/ryndia) <sub>&#64;ryndia</sub> | **5** | 29 | <sub>Mauritius</sub> |
 | 297 | [Abdurraheem Joomye](https://github.com/ajoomye) <sub>&#64;ajoomye</sub> | **5** | 24 | <sub>Mauritius</sub> |
-| 298 | [Hirvesh](https://github.com/hirvesh) <sub>&#64;hirvesh</sub> | **5** | 22 | <sub>Mauritius</sub> |
+| 298 | [Hirvesh](https://github.com/hirvesh) <sub>&#64;hirvesh</sub> | **5** | 24 | <sub>Mauritius</sub> |
 | 299 | [Sorjen T.Rungiah](https://github.com/SorjenTR) <sub>&#64;SorjenTR</sub> | **5** | 21 | <sub>Mauritius</sub> |
 | 300 | [Humairah Emambakus](https://github.com/Humairah1108) <sub>&#64;Humairah1108</sub> | **5** | 17 | <sub>Mauritius</sub> |
 | 301 | [Tej](https://github.com/tejlibre) <sub>&#64;tejlibre</sub> | **5** | 17 | <sub>Mauritius</sub> |
@@ -1100,9 +1100,9 @@
 | 458 | [kesaven](https://github.com/kesaven8) <sub>&#64;kesaven8</sub> | **2** | 27 | <sub>Mauritius</sub> |
 | 459 | [Ashfaaq Dulloo](https://github.com/Ashfaaq-cmd) <sub>&#64;Ashfaaq-cmd</sub> | **2** | 26 | <sub>Mauritius</sub> |
 | 460 | [Uteehacks](https://github.com/Utee) <sub>&#64;Utee</sub> | **2** | 26 | <sub>mauritius</sub> |
-| 461 | [Taurah Sai Prithvisingh](https://github.com/TaurahSP) <sub>&#64;TaurahSP</sub> | **2** | 24 | <sub>Mauritius</sub> |
-| 462 | [Yvette Tuyambaze](https://github.com/Yvettetuyambaze) <sub>&#64;Yvettetuyambaze</sub> | **2** | 24 | <sub>Mauritius</sub> |
-| 463 | [David Kinnes](https://github.com/davidkinnes) <sub>&#64;davidkinnes</sub> | **2** | 22 | <sub>Mauritius</sub> |
+| 461 | [David Kinnes](https://github.com/davidkinnes) <sub>&#64;davidkinnes</sub> | **2** | 25 | <sub>Mauritius</sub> |
+| 462 | [Taurah Sai Prithvisingh](https://github.com/TaurahSP) <sub>&#64;TaurahSP</sub> | **2** | 24 | <sub>Mauritius</sub> |
+| 463 | [Yvette Tuyambaze](https://github.com/Yvettetuyambaze) <sub>&#64;Yvettetuyambaze</sub> | **2** | 24 | <sub>Mauritius</sub> |
 | 464 | [Manish Chumun](https://github.com/manishchumun) <sub>&#64;manishchumun</sub> | **2** | 21 | <sub>Mauritius</sub> |
 | 465 | [serialcoder-io](https://github.com/serialcoder-io) <sub>&#64;serialcoder-io</sub> | **2** | 21 | <sub>Port louis, Mauritius</sub> |
 | 466 | [shane plasebo](https://github.com/plasebo) <sub>&#64;plasebo</sub> | **2** | 20 | <sub>Gentilly, Moka, mauritius</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 655</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 659</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/webix-hub.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/webix-hub/webix"><b>webix-hub/webix</b></a><br><sub>Stable releases of Webix UI - JavaScript library for building mobile and desktop web apps</sub></td>
-<td align="right"><b>458</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">82</td>
 <td>JavaScript</td>
 </tr>

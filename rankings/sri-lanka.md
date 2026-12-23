@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 915</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 921</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><img src="https://github.com/Suvink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Suvink/cut-it-out"><b>Suvink/cut-it-out</b></a><br><sub>A browser based background removal tool for images.</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>490</b></td>
 <td align="right">61</td>
 <td>TypeScript</td>
 </tr>

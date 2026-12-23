@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 863</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 866</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/PopupBlocker"><b>AdguardTeam/PopupBlocker</b></a><br><sub>Popup blocking userscript</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">42</td>
 <td>TypeScript</td>
 </tr>
@@ -438,8 +438,8 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/alexanderskulikov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts"><b>alexanderskulikov/discrete-math-python-scripts</b></a><br><sub>Python code snippets from Discrete Mathematics for Computer Science specialization at Coursera</sub></td>
-<td align="right"><b>467</b></td>
-<td align="right">175</td>
+<td align="right"><b>468</b></td>
+<td align="right">174</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | Rust | 2 | █▎ | 4.4k | #11 <a href="https://github.com/TrustTunnel/TrustTunnel">TrustTunnel/TrustTunnel</a> |
 | HTML | 2 | █▎ | 1.3k | #33 <a href="https://github.com/paracycle/slackthemes">paracycle/slackthemes</a> |
 | Java | 2 | █▎ | 1.2k | #35 <a href="https://github.com/AdguardTeam/ContentBlocker">AdguardTeam/ContentBlocker</a> |
-| Jupyter Notebook | 2 | █▎ | 923 | #60 <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts">alexanderskulikov/discrete-math-python-…</a> |
+| Jupyter Notebook | 2 | █▎ | 924 | #60 <a href="https://github.com/alexanderskulikov/discrete-math-python-scripts">alexanderskulikov/discrete-math-python-…</a> |
 | Shell | 2 | █▎ | 769 | #69 <a href="https://github.com/AdguardTeam/adguardcert">AdguardTeam/adguardcert</a> |
 | Vue | 1 | ▋ | 697 | #40 <a href="https://github.com/arkntools/arknights-toolbox">arkntools/arknights-toolbox</a> |
 | SCSS | 1 | ▋ | 579 | #50 <a href="https://github.com/semver/semver.org">semver/semver.org</a> |

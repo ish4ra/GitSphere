@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 939</sub></a> |
+| <a href="../ireland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ireland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/snrazavi"><img src="https://avatars.githubusercontent.com/u/10772188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snrazavi"><b>Seyed Naser RAZAVI</b></a><br><sub>&#64;snrazavi</sub></td>
-<td align="right"><b>1,275</b></td>
+<td align="right"><b>1,274</b></td>
 <td align="right">12</td>
 <td><sub>Optum, Dublin, Ireland</sub></td>
 </tr>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/ematipico"><img src="https://avatars.githubusercontent.com/u/602478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ematipico"><b>Emanuele Stoppa</b></a><br><sub>&#64;ematipico</sub></td>
-<td align="right"><b>932</b></td>
+<td align="right"><b>933</b></td>
 <td align="right">107</td>
 <td><sub>Ireland</sub></td>
 </tr>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/Prdsilva80"><img src="https://avatars.githubusercontent.com/u/110048042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prdsilva80"><b>Paulo Roberto</b></a><br><sub>&#64;Prdsilva80</sub></td>
-<td align="right"><b>868</b></td>
-<td align="right">15</td>
-<td><sub>Dublin - Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/cpq"><img src="https://avatars.githubusercontent.com/u/601816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cpq"><b>Sergey Lyubka</b></a><br><sub>&#64;cpq</sub></td>
 <td align="right"><b>867</b></td>
 <td align="right">12</td>
 <td><sub>Galway, Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/Prdsilva80"><img src="https://avatars.githubusercontent.com/u/110048042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Prdsilva80"><b>Paulo Roberto</b></a><br><sub>&#64;Prdsilva80</sub></td>
+<td align="right"><b>864</b></td>
+<td align="right">15</td>
+<td><sub>Dublin - Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -1670,7 +1670,7 @@
 | Cork | 45 | ▋ | #24 <a href="https://github.com/mp3guy">&#64;mp3guy</a> |
 | Galway | 19 | ▎ | #6 <a href="https://github.com/joreilly">&#64;joreilly</a> |
 | Waterford | 12 | ▏ | #249 <a href="https://github.com/andressadotpy">&#64;andressadotpy</a> |
-| Dublin - Ireland | 10 | ▏ | #25 <a href="https://github.com/Prdsilva80">&#64;Prdsilva80</a> |
+| Dublin - Ireland | 10 | ▏ | #26 <a href="https://github.com/Prdsilva80">&#64;Prdsilva80</a> |
 | Limerick | 7 | ▏ | #122 <a href="https://github.com/ChiragAgg5k">&#64;ChiragAgg5k</a> |
 | Dublin Ireland | 6 | ▏ | #64 <a href="https://github.com/soub4i">&#64;soub4i</a> |
 | Maynooth | 6 | ▏ | #65 <a href="https://github.com/brunaw">&#64;brunaw</a> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,469 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

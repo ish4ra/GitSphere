@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 852</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 854</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -465,45 +465,45 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><img src="https://github.com/VlcekM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VlcekM/MeitouClient"><b>VlcekM/MeitouClient</b></a><br><sub>Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy o…</sub></td>
+<td align="right"><b>502</b></td>
+<td align="right">85</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><img src="https://github.com/MartinHeinz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MartinHeinz/go-project-blueprint"><b>MartinHeinz/go-project-blueprint</b></a><br><sub>Blueprint/Boilerplate For Golang Projects</sub></td>
 <td align="right"><b>500</b></td>
 <td align="right">103</td>
 <td>Makefile</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/skiselkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skiselkov/BetterPushbackC"><b>skiselkov/BetterPushbackC</b></a> <sub>archived</sub><br><sub>This is the BetterPushback plugin for X-Plane 11 and X-Plane 12</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">140</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/matus-chochlik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matus-chochlik/oglplus"><b>matus-chochlik/oglplus</b></a><br><sub>OGLplus is a collection of open-source, cross-platform libraries which implement an object-oriented facade over the Ope…</sub></td>
 <td align="right"><b>497</b></td>
 <td align="right">70</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/xhyrom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhyrom/zed-discord-presence"><b>xhyrom/zed-discord-presence</b></a><br><sub>extension for zed that adds support for discord rich presence using lsp</sub></td>
 <td align="right"><b>496</b></td>
 <td align="right">47</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/SourceCode-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SourceCode-AI/aura"><b>SourceCode-AI/aura</b></a><br><sub>Python source code auditing and static analysis on a large scale</sub></td>
 <td align="right"><b>495</b></td>
 <td align="right">29</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><img src="https://github.com/VlcekM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VlcekM/MeitouClient"><b>VlcekM/MeitouClient</b></a><br><sub>Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy o…</sub></td>
-<td align="right"><b>493</b></td>
-<td align="right">81</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">70</td>

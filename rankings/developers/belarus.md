@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 655</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 659</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Azimka228"><img src="https://avatars.githubusercontent.com/u/71658005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Azimka228"><b>Dmitriy&#95;Andreevich</b></a><br><sub>&#64;Azimka228</sub></td>
-<td align="right"><b>1,209</b></td>
+<td align="right"><b>1,208</b></td>
 <td align="right">26</td>
 <td><sub>Belarus, Minsk</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Nice3point"><img src="https://avatars.githubusercontent.com/u/20504884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nice3point"><b>Roman</b></a><br><sub>&#64;Nice3point</sub></td>
-<td align="right"><b>659</b></td>
+<td align="right"><b>660</b></td>
 <td align="right">16</td>
 <td><sub>Minsk</sub></td>
 </tr>
@@ -1336,7 +1336,7 @@
 | 686 | [Aleksandr Auchynnikau](https://github.com/Germesych) <sub>&#64;Germesych</sub> | **11** | 96 | <sub>Belarus Minsk</sub> |
 | 687 | [Диана Ковалева](https://github.com/Dianakove32) <sub>&#64;Dianakove32</sub> | **11** | 70 | <sub>Gomel, Belarus</sub> |
 | 688 | [Nikita Gorkavchuk](https://github.com/Exage) <sub>&#64;Exage</sub> | **11** | 68 | <sub>Brest, Belarus</sub> |
-| 689 | [Alexander Pitkin](https://github.com/peleccom) <sub>&#64;peleccom</sub> | **11** | 63 | <sub>Belarus, Minsk</sub> |
+| 689 | [Alexander Pitkin](https://github.com/peleccom) <sub>&#64;peleccom</sub> | **11** | 64 | <sub>Belarus, Minsk</sub> |
 | 690 | [asyan4ik](https://github.com/asyan4ik) <sub>&#64;asyan4ik</sub> | **11** | 60 | <sub>Belarus/Minsk</sub> |
 | 691 | [hotrush](https://github.com/hotrush) <sub>&#64;hotrush</sub> | **11** | 60 | <sub>Minsk, Belarus</sub> |
 | 692 | [Misha Bireta](https://github.com/BeWoler) <sub>&#64;BeWoler</sub> | **11** | 52 | <sub>Belarus</sub> |

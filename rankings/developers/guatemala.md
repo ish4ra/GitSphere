@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1543,8 +1543,8 @@
 | 885 | [Jose Block](https://github.com/joseblock) <sub>&#64;joseblock</sub> | **7** | 34 | <sub>Guatemala City</sub> |
 | 886 | [Sergio Ariel Ramírez Castro](https://github.com/SergioUnix) <sub>&#64;SergioUnix</sub> | **7** | 34 | <sub>Ciudad Guatemala</sub> |
 | 887 | [Derek Coronado](https://github.com/dcoronado91) <sub>&#64;dcoronado91</sub> | **7** | 32 | <sub>Guatemala</sub> |
-| 888 | [Josué Hurtarte](https://github.com/Josue013) <sub>&#64;Josue013</sub> | **7** | 32 | <sub>Guatemala</sub> |
-| 889 | [Luis Eduardo Sotoj](https://github.com/lsotoj) <sub>&#64;lsotoj</sub> | **7** | 32 | <sub>Guatemala</sub> |
+| 888 | [Luis Eduardo Sotoj](https://github.com/lsotoj) <sub>&#64;lsotoj</sub> | **7** | 32 | <sub>Guatemala</sub> |
+| 889 | [Josué Hurtarte](https://github.com/Josue013) <sub>&#64;Josue013</sub> | **7** | 31 | <sub>Guatemala</sub> |
 | 890 | [Sandy Merida](https://github.com/sandymerida) <sub>&#64;sandymerida</sub> | **7** | 29 | <sub>Guatemala</sub> |
 | 891 | [Diego Hernández](https://github.com/Diego090200) <sub>&#64;Diego090200</sub> | **7** | 28 | <sub>Quetzaltenango, Guatemala</sub> |
 | 892 | [Miguel Porras](https://github.com/Magmarx) <sub>&#64;Magmarx</sub> | **7** | 28 | <sub>Guatemala</sub> |
@@ -1684,8 +1684,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,203 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 19 of 115 in round 1.
+- Organizations are excluded. 2,215 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 22 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

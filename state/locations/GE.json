@@ -4,11 +4,11 @@
 "round": 2,
 "roundStartedAt": "2026-12-12T02:51:43.224Z",
 "terms": {"count":166,"fingerprint":"166:adb45f74"},
-"termIndex": 25,
-"specIndex": 1,
-"active": null,
+"termIndex": 26,
+"specIndex": 0,
+"active": {"term":"Batumi","kind":"users","queue":[{"metric":[25000001,50000000],"created":null,"cursor":null,"page":1},{"metric":[0,25000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T09:27:49.814Z","stats":{"splits":2,"leaves":1,"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":240,"pages":210,"accounts":6935},
-"updatedAt": "2026-12-23T04:50:32.944Z"
+"stats": {"requests":246,"pages":214,"accounts":7073},
+"updatedAt": "2026-12-23T09:27:49.814Z"
 }

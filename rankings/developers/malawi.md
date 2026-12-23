@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 739</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 742</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/StevenKamwaza"><img src="https://avatars.githubusercontent.com/u/48084787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StevenKamwaza"><b>Steven Kamwaza</b></a><br><sub>&#64;StevenKamwaza</sub></td>
-<td align="right"><b>1,449</b></td>
+<td align="right"><b>1,447</b></td>
 <td align="right">51</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -841,7 +841,7 @@
 | 207 | [Emmanuel Mkambankhani](https://github.com/Mkambankhani) <sub>&#64;Mkambankhani</sub> | **16** | 7 | <sub>Area 3, Lilongwe Malawi</sub> |
 | 208 | [Chiku Phiri](https://github.com/cfphiri) <sub>&#64;cfphiri</sub> | **16** | 4 | <sub>Blantyre, Malawi</sub> |
 | 209 | [Amisi Jospin Hassan](https://github.com/AmisiJospin) <sub>&#64;AmisiJospin</sub> | **15** | 38 | <sub>Lilongwe, Malawi</sub> |
-| 210 | [Cysime Moflu](https://github.com/Cysime) <sub>&#64;Cysime</sub> | **15** | 21 | <sub>Blantyre Malawi</sub> |
+| 210 | [Cysime Moflu](https://github.com/Cysime) <sub>&#64;Cysime</sub> | **15** | 22 | <sub>Blantyre Malawi</sub> |
 | 211 | [Alexinard Simbeye](https://github.com/Gas-Liom) <sub>&#64;Gas-Liom</sub> | **15** | 18 | <sub>Lilongwe</sub> |
 | 212 | [Ben Malunga](https://github.com/ben041) <sub>&#64;ben041</sub> | **15** | 15 | <sub>Malawi</sub> |
 | 213 | [Davie Munthali](https://github.com/davemunthali) <sub>&#64;davemunthali</sub> | **15** | 14 | <sub>Blantyre, Malawi</sub> |

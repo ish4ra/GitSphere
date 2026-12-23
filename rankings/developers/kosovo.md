@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 637</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 640</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1138,8 +1138,8 @@
 | 496 | [Sead Xhigoli](https://github.com/seadxhigolii) <sub>&#64;seadxhigolii</sub> | **3** | 24 | <sub>Kosovo</sub> |
 | 497 | [Albion Berisha](https://github.com/aberishabackend) <sub>&#64;aberishabackend</sub> | **3** | 23 | <sub>Kosovo, Prishtine</sub> |
 | 498 | [Fatlum Gjinofci](https://github.com/FatlumGjinofci) <sub>&#64;FatlumGjinofci</sub> | **3** | 23 | <sub>Kosovo</sub> |
-| 499 | [Emre Kazaz](https://github.com/emrekazaz-hub) <sub>&#64;emrekazaz-hub</sub> | **3** | 20 | <sub>Kosovo/Prizren</sub> |
-| 500 | [Ilaz Gashi](https://github.com/iligashi) <sub>&#64;iligashi</sub> | **3** | 20 | <sub>Kosova , Prishtine</sub> |
+| 499 | [Ilaz Gashi](https://github.com/iligashi) <sub>&#64;iligashi</sub> | **3** | 21 | <sub>Kosova , Prishtine</sub> |
+| 500 | [Emre Kazaz](https://github.com/emrekazaz-hub) <sub>&#64;emrekazaz-hub</sub> | **3** | 20 | <sub>Kosovo/Prizren</sub> |
 
 </details>
 

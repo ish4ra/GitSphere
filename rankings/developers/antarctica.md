@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/DrBrad"><img src="https://avatars.githubusercontent.com/u/20123198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DrBrad"><b>Brad</b></a><br><sub>&#64;DrBrad</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -826,8 +826,8 @@
 | 192 | [Alain Demour](https://github.com/alaindemour) <sub>&#64;alaindemour</sub> | **5** | 17 | <sub>Antarctica</sub> |
 | 193 | [sengoku](https://github.com/53n90ku) <sub>&#64;53n90ku</sub> | **5** | 15 | <sub>Antarctica</sub> |
 | 194 | [Michal Krzysztofowicz](https://github.com/mkrzysztofowicz) <sub>&#64;mkrzysztofowicz</sub> | **5** | 14 | <sub>Halley Research Station, Antarc…</sub> |
-| 195 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **5** | 13 | <sub>Antarctica</sub> |
-| 196 | [Ankit Singh](https://github.com/ankitsinghind) <sub>&#64;ankitsinghind</sub> | **5** | 12 | <sub>Antarctica</sub> |
+| 195 | [Ankit Singh](https://github.com/ankitsinghind) <sub>&#64;ankitsinghind</sub> | **5** | 13 | <sub>Antarctica</sub> |
+| 196 | [RolandThsive](https://github.com/RolandThsive) <sub>&#64;RolandThsive</sub> | **5** | 13 | <sub>Antarctica</sub> |
 | 197 | [Li Kaiwen](https://github.com/Yutu0k) <sub>&#64;Yutu0k</sub> | **5** | 10 | <sub>Antarctica</sub> |
 | 198 | [Sergey Boltushkin](https://github.com/bscoder) <sub>&#64;bscoder</sub> | **5** | 9 | <sub>Antarctica</sub> |
 | 199 | [StepanPEme](https://github.com/code-stepan) <sub>&#64;code-stepan</sub> | **5** | 9 | <sub>Antarctica</sub> |

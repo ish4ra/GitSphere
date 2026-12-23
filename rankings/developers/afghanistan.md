@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 849</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1548,11 +1548,11 @@
 | 890 | [Sharifullah Amin](https://github.com/SharifullahCS) <sub>&#64;SharifullahCS</sub> | **4** | 10 | <sub>Kandahar, Afghanistan</sub> |
 | 891 | [Yaqoob Tasal](https://github.com/tasal9) <sub>&#64;tasal9</sub> | **4** | 10 | <sub>Kabul Afghanistan</sub> |
 | 892 | [Emal Hamza](https://github.com/EmalHamza) <sub>&#64;EmalHamza</sub> | **4** | 9 | <sub>Kabul</sub> |
-| 893 | [Hasibullah Hamidi](https://github.com/hasibullahh) <sub>&#64;hasibullahh</sub> | **4** | 9 | <sub>Kabul, Afghanistan</sub> |
-| 894 | [MatinHossainpour](https://github.com/Matinhoseinpour) <sub>&#64;Matinhoseinpour</sub> | **4** | 9 | <sub>Balkh</sub> |
-| 895 | [Topo Comunista](https://github.com/omarine12) <sub>&#64;omarine12</sub> | **4** | 9 | <sub>Afganistan</sub> |
-| 896 | [Abdulbasit Omar](https://github.com/AB-Omar) <sub>&#64;AB-Omar</sub> | **4** | 8 | <sub>Afghanistan</sub> |
-| 897 | [Farooq Ahmad Ahmadi](https://github.com/farooqahmadahmadi) <sub>&#64;farooqahmadahmadi</sub> | **4** | 8 | <sub>Ghazni - Afghanistan</sub> |
+| 893 | [Farooq Ahmad Ahmadi](https://github.com/farooqahmadahmadi) <sub>&#64;farooqahmadahmadi</sub> | **4** | 9 | <sub>Ghazni - Afghanistan</sub> |
+| 894 | [Hasibullah Hamidi](https://github.com/hasibullahh) <sub>&#64;hasibullahh</sub> | **4** | 9 | <sub>Kabul, Afghanistan</sub> |
+| 895 | [MatinHossainpour](https://github.com/Matinhoseinpour) <sub>&#64;Matinhoseinpour</sub> | **4** | 9 | <sub>Balkh</sub> |
+| 896 | [Topo Comunista](https://github.com/omarine12) <sub>&#64;omarine12</sub> | **4** | 9 | <sub>Afganistan</sub> |
+| 897 | [Abdulbasit Omar](https://github.com/AB-Omar) <sub>&#64;AB-Omar</sub> | **4** | 8 | <sub>Afghanistan</sub> |
 | 898 | [Safiullah](https://github.com/SafiullahMahmoodi) <sub>&#64;SafiullahMahmoodi</sub> | **4** | 8 | <sub>Kabul Afghanistan</sub> |
 | 899 | [Ahmad Zia Seyar](https://github.com/AhmadZiaSeyar) <sub>&#64;AhmadZiaSeyar</sub> | **4** | 7 | <sub>Kabul Afghanistan</sub> |
 | 900 | [Ehsan Pazhman](https://github.com/EhsanPazhman) <sub>&#64;EhsanPazhman</sub> | **4** | 7 | <sub>Herat</sub> |

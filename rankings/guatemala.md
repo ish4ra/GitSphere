@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><img src="https://github.com/jcardama.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jcardama/LeopardWM"><b>jcardama/LeopardWM</b></a><br><sub>A tiling window manager for Windows</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">26</td>
 <td>Rust</td>
 </tr>
@@ -747,7 +747,7 @@
 | Astro | 3 | █▌ | 328 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
 | HTML | 3 | █▌ | 208 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
 | Vim Script | 2 | █ | 570 | #13 <a href="https://github.com/wuelnerdotexe/vim-enfocado">wuelnerdotexe/vim-enfocado</a> |
-| Rust | 2 | █ | 518 | #10 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
+| Rust | 2 | █ | 520 | #10 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |
 | CSS | 2 | █ | 482 | #11 <a href="https://github.com/Guerra24/Firefox-UWP-Style">Guerra24/Firefox-UWP-Style</a> |
 | Jupyter Notebook | 2 | █ | 140 | #25 <a href="https://github.com/jinchuika/ai-22">jinchuika/ai-22</a> |
 | Pascal | 2 | █ | 87 | #41 <a href="https://github.com/jachguate/jachLogMgr">jachguate/jachLogMgr</a> |
@@ -771,7 +771,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
-- **Location discovery:** term 19 of 115 in round 1.
+- **Location discovery:** term 22 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

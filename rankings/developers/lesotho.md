@@ -900,20 +900,20 @@
 | 258 | [Mosiuoa Mohobane](https://github.com/Ardyn951107) <sub>&#64;Ardyn951107</sub> | **0** | 6 | <sub>Lesotho</sub> |
 | 259 | [Thabo Maqelepo](https://github.com/boocha34) <sub>&#64;boocha34</sub> | **0** | 6 | <sub>Lesotho</sub> |
 | 260 | [Mothomang Elias Mafaesa](https://github.com/fyizozo) <sub>&#64;fyizozo</sub> | **0** | 6 | <sub>Maseru, Lesotho, Southern Africa</sub> |
-| 261 | [Maitset](https://github.com/Maitset) <sub>&#64;Maitset</sub> | **0** | 6 | <sub>Lesotho</sub> |
-| 262 | [MOSIUOA LIEFO](https://github.com/Mosiuoaliefo) <sub>&#64;Mosiuoaliefo</sub> | **0** | 6 | <sub>Maseru Lesotho</sub> |
-| 263 | [Bokang Sephelane](https://github.com/Sphily) <sub>&#64;Sphily</sub> | **0** | 6 | <sub>Maseru, Lesotho</sub> |
-| 264 | [396Bluecrocodilestandard](https://github.com/396Bluecrocodilestandard) <sub>&#64;396Bluecrocodilestandard</sub> | **0** | 5 | <sub>Maseru</sub> |
-| 265 | [Tanki Tsibela](https://github.com/archi-studio-tech) <sub>&#64;archi-studio-tech</sub> | **0** | 5 | <sub>Maseru, mazenod, Lesotho</sub> |
-| 266 | [Dalitso Chomey](https://github.com/chomeyd) <sub>&#64;chomeyd</sub> | **0** | 5 | <sub>Lesotho</sub> |
-| 267 | [DjKingman](https://github.com/DjKingMan) <sub>&#64;DjKingMan</sub> | **0** | 5 | <sub>Maseru, Lesotho</sub> |
-| 268 | [Ts&#39;elisehang Khits&#39;ane](https://github.com/DonScartel) <sub>&#64;DonScartel</sub> | **0** | 5 | <sub>Maseru,Lesotho</sub> |
-| 269 | [Joseph Mnyele](https://github.com/Joseph-ZAR) <sub>&#64;Joseph-ZAR</sub> | **0** | 5 | <sub>Maseru, Lesotho</sub> |
-| 270 | [Katleho Lefuma](https://github.com/katleholefuma) <sub>&#64;katleholefuma</sub> | **0** | 5 | <sub>Lesotho</sub> |
-| 271 | [Katleho Seoane](https://github.com/Katlehoone01) <sub>&#64;Katlehoone01</sub> | **0** | 5 | <sub>Maseru, Lesotho</sub> |
-| 272 | [Retselisitsoe khatleli](https://github.com/khatleli) <sub>&#64;khatleli</sub> | **0** | 5 | <sub>Maseru, Lesotho</sub> |
-| 273 | [SOLOMON PHASUMANE](https://github.com/Khuli-Khuli) <sub>&#64;Khuli-Khuli</sub> | **0** | 5 | <sub>Lesotho</sub> |
-| 274 | [Kori Leronti](https://github.com/KoriLeronti) <sub>&#64;KoriLeronti</sub> | **0** | 5 | <sub>Lesotho</sub> |
+| 261 | [Kori Leronti](https://github.com/KoriLeronti) <sub>&#64;KoriLeronti</sub> | **0** | 6 | <sub>Lesotho</sub> |
+| 262 | [Maitset](https://github.com/Maitset) <sub>&#64;Maitset</sub> | **0** | 6 | <sub>Lesotho</sub> |
+| 263 | [MOSIUOA LIEFO](https://github.com/Mosiuoaliefo) <sub>&#64;Mosiuoaliefo</sub> | **0** | 6 | <sub>Maseru Lesotho</sub> |
+| 264 | [Bokang Sephelane](https://github.com/Sphily) <sub>&#64;Sphily</sub> | **0** | 6 | <sub>Maseru, Lesotho</sub> |
+| 265 | [396Bluecrocodilestandard](https://github.com/396Bluecrocodilestandard) <sub>&#64;396Bluecrocodilestandard</sub> | **0** | 5 | <sub>Maseru</sub> |
+| 266 | [Tanki Tsibela](https://github.com/archi-studio-tech) <sub>&#64;archi-studio-tech</sub> | **0** | 5 | <sub>Maseru, mazenod, Lesotho</sub> |
+| 267 | [Dalitso Chomey](https://github.com/chomeyd) <sub>&#64;chomeyd</sub> | **0** | 5 | <sub>Lesotho</sub> |
+| 268 | [DjKingman](https://github.com/DjKingMan) <sub>&#64;DjKingMan</sub> | **0** | 5 | <sub>Maseru, Lesotho</sub> |
+| 269 | [Ts&#39;elisehang Khits&#39;ane](https://github.com/DonScartel) <sub>&#64;DonScartel</sub> | **0** | 5 | <sub>Maseru,Lesotho</sub> |
+| 270 | [Joseph Mnyele](https://github.com/Joseph-ZAR) <sub>&#64;Joseph-ZAR</sub> | **0** | 5 | <sub>Maseru, Lesotho</sub> |
+| 271 | [Katleho Lefuma](https://github.com/katleholefuma) <sub>&#64;katleholefuma</sub> | **0** | 5 | <sub>Lesotho</sub> |
+| 272 | [Katleho Seoane](https://github.com/Katlehoone01) <sub>&#64;Katlehoone01</sub> | **0** | 5 | <sub>Maseru, Lesotho</sub> |
+| 273 | [Retselisitsoe khatleli](https://github.com/khatleli) <sub>&#64;khatleli</sub> | **0** | 5 | <sub>Maseru, Lesotho</sub> |
+| 274 | [SOLOMON PHASUMANE](https://github.com/Khuli-Khuli) <sub>&#64;Khuli-Khuli</sub> | **0** | 5 | <sub>Lesotho</sub> |
 | 275 | [Tleleng Makhakhe](https://github.com/Lydia-Makhakhe) <sub>&#64;Lydia-Makhakhe</sub> | **0** | 5 | <sub>Lesotho</sub> |
 | 276 | [Masupha Mojela](https://github.com/Masupha321) <sub>&#64;Masupha321</sub> | **0** | 5 | <sub>Lesotho</sub> |
 | 277 | [Tsepo Mphongoa](https://github.com/mphongoa) <sub>&#64;mphongoa</sub> | **0** | 5 | <sub>Lesotho</sub> |

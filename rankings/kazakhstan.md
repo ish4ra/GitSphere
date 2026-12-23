@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 829</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/interactive-courses"><b>Hexlet/interactive-courses</b></a><br><sub>Список небольших интерактивных курсов (игровых) по разным направлениям</sub></td>
-<td align="right"><b>478</b></td>
+<td align="right"><b>479</b></td>
 <td align="right">75</td>
 <td>—</td>
 </tr>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/mduisenov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mduisenov/GrokkingAlgorithms"><b>mduisenov/GrokkingAlgorithms</b></a><br><sub>java samples of Grokking Algorithm book by Aditya Y. Bhargava</sub></td>
 <td align="right"><b>463</b></td>
-<td align="right">168</td>
+<td align="right">167</td>
 <td>Java</td>
 </tr>
 <tr>

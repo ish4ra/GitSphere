@@ -893,9 +893,9 @@
 | 251 | [Mclarenlife](https://github.com/Mclarenlife) <sub>&#64;Mclarenlife</sub> | **4** | 19 | <sub>Macau</sub> |
 | 252 | [Silvera](https://github.com/Silvera0218) <sub>&#64;Silvera0218</sub> | **4** | 18 | <sub>Macau</sub> |
 | 253 | [Ruibin Liu](https://github.com/ruibinliu) <sub>&#64;ruibinliu</sub> | **4** | 17 | <sub>Macau</sub> |
-| 254 | [希曼](https://github.com/lens077) <sub>&#64;lens077</sub> | **4** | 16 | <sub>Avenida da Universidade Taipa,…</sub> |
-| 255 | [liam](https://github.com/liam-pat) <sub>&#64;liam-pat</sub> | **4** | 15 | <sub>Macao</sub> |
-| 256 | [Warrior Xu](https://github.com/WarriorXu0302) <sub>&#64;WarriorXu0302</sub> | **4** | 14 | <sub>Macau</sub> |
+| 254 | [Warrior Xu](https://github.com/WarriorXu0302) <sub>&#64;WarriorXu0302</sub> | **4** | 17 | <sub>Macau</sub> |
+| 255 | [希曼](https://github.com/lens077) <sub>&#64;lens077</sub> | **4** | 16 | <sub>Avenida da Universidade Taipa,…</sub> |
+| 256 | [liam](https://github.com/liam-pat) <sub>&#64;liam-pat</sub> | **4** | 15 | <sub>Macao</sub> |
 | 257 | [Hejin Yan](https://github.com/yanhejin) <sub>&#64;yanhejin</sub> | **4** | 14 | <sub>Macau</sub> |
 | 258 | [Yulei Wang](https://github.com/wang-yulei) <sub>&#64;wang-yulei</sub> | **4** | 11 | <sub>Macao, Taipa</sub> |
 | 259 | [zzlkk0](https://github.com/zzlkk0) <sub>&#64;zzlkk0</sub> | **4** | 11 | <sub>Macau</sub> |

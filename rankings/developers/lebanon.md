@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 762</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Danyseifedine"><img src="https://avatars.githubusercontent.com/u/137558448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danyseifedine"><b>Dany Seifeddine</b></a><br><sub>&#64;Danyseifedine</sub></td>
-<td align="right"><b>1,163</b></td>
+<td align="right"><b>1,162</b></td>
 <td align="right">43</td>
 <td><sub>lebanon</sub></td>
 </tr>
@@ -777,7 +777,7 @@
 | 143 | [Mohammad Atwi](https://github.com/moh85) <sub>&#64;moh85</sub> | **26** | 5 | <sub>Lebanon</sub> |
 | 144 | [Jana Zrayka](https://github.com/JanaZR9) <sub>&#64;JanaZR9</sub> | **25** | 105 | <sub>Lebanon</sub> |
 | 145 | [Saad Ardati](https://github.com/SaadArdati) <sub>&#64;SaadArdati</sub> | **25** | 77 | <sub>Beirut, Lebanon</sub> |
-| 146 | [Anas El Husseini](https://github.com/linostar) <sub>&#64;linostar</sub> | **25** | 62 | <sub>Lebanon</sub> |
+| 146 | [Anas El Husseini](https://github.com/linostar) <sub>&#64;linostar</sub> | **25** | 63 | <sub>Lebanon</sub> |
 | 147 | [Ahmad Farachi](https://github.com/ahmadfa-lb) <sub>&#64;ahmadfa-lb</sub> | **25** | 36 | <sub>Lebanon</sub> |
 | 148 | [Elias Maalouf](https://github.com/emaalouf) <sub>&#64;emaalouf</sub> | **25** | 36 | <sub>Beirut,Lebanon</sub> |
 | 149 | [Ghady](https://github.com/Ghaadyy) <sub>&#64;Ghaadyy</sub> | **25** | 33 | <sub>Lebanon</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,141 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,170 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 14 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

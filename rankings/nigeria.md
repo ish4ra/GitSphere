@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 987</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/cscoderr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cscoderr/flutter_advanced"><b>cscoderr/flutter&#95;advanced</b></a><br><sub>A collection of custom/advanced Flutter design, animations and UI</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">68</td>
 <td>Dart</td>
 </tr>
@@ -744,7 +744,7 @@
 | Shell | 3 | █▍ | 1.4k | #26 <a href="https://github.com/abiosoft/caddy-docker">abiosoft/caddy-docker</a> |
 | C | 2 | █ | 519 | #64 <a href="https://github.com/4g3nt47/Striker">4g3nt47/Striker</a> |
 | Kotlin | 2 | █ | 390 | #90 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
-| Dart | 1 | ▌ | 482 | #43 <a href="https://github.com/cscoderr/flutter_advanced">cscoderr/flutter&#95;advanced</a> |
+| Dart | 1 | ▌ | 481 | #43 <a href="https://github.com/cscoderr/flutter_advanced">cscoderr/flutter&#95;advanced</a> |
 | Vue | 1 | ▌ | 346 | #57 <a href="https://github.com/Godofbrowser/vuejs-dialog">Godofbrowser/vuejs-dialog</a> |
 | Assembly | 1 | ▌ | 275 | #69 <a href="https://github.com/Xor-el/HashLib4Pascal">Xor-el/HashLib4Pascal</a> |
 | Pascal | 1 | ▌ | 269 | #71 <a href="https://github.com/Xor-el/CryptoLib4Pascal">Xor-el/CryptoLib4Pascal</a> |

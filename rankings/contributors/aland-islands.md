@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/aland-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 135</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 62</sub> |
+| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/aland-islands.md">👥<br><sub>Developers</sub><br><sub>🟢 135</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 61</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>62</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;15k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AX.json">JSON</a>
 
 </div>
 
@@ -521,15 +521,6 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/CiceronData"><img src="https://avatars.githubusercontent.com/u/250131599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CiceronData"><b>Ciceron Data AB</b></a><br><sub>&#64;CiceronData · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><a href="https://github.com/flundberg81"><img src="https://avatars.githubusercontent.com/u/33448061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flundberg81"><b>Fredrik Lundberg</b></a><br><sub>&#64;flundberg81 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -538,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/GritYassine"><img src="https://avatars.githubusercontent.com/u/324364566?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GritYassine"><b>Yassine Lafkih</b></a><br><sub>&#64;GritYassine · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -547,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/jedi-paf"><img src="https://avatars.githubusercontent.com/u/263371022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jedi-paf"><b>Jedi</b></a><br><sub>&#64;jedi-paf · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -556,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/kodeowork"><img src="https://avatars.githubusercontent.com/u/308724665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kodeowork"><b>Kodeo Work</b></a><br><sub>&#64;kodeowork · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -565,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/nauticaautomarinheaven-max"><img src="https://avatars.githubusercontent.com/u/293417803?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nauticaautomarinheaven-max"><b>Kim Herlin</b></a><br><sub>&#64;nauticaautomarinheaven-max · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -574,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/seyedmohammadhosseinmostafavi-dotcom"><img src="https://avatars.githubusercontent.com/u/276920037?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seyedmohammadhosseinmostafavi-dotcom"><b>Mohammad Mostafavi</b></a><br><sub>&#64;seyedmohammadhosseinmostafavi-dotcom · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

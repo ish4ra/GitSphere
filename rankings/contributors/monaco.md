@@ -818,8 +818,8 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/ShreejitSen11"><img src="https://avatars.githubusercontent.com/u/251051647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShreejitSen11"><b>Shreejit Sen</b></a><br><sub>&#64;ShreejitSen11 · 0 followers</sub></td>
-<td align="right"><b>4</b></td>
+<td><a href="https://github.com/Vik-tec"><img src="https://avatars.githubusercontent.com/u/271997307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vik-tec"><b>Vik</b></a><br><sub>&#64;Vik-tec · 1 followers</sub></td>
+<td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/Vik-tec"><img src="https://avatars.githubusercontent.com/u/271997307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vik-tec"><b>Vik</b></a><br><sub>&#64;Vik-tec · 1 followers</sub></td>
+<td><a href="https://github.com/ShreejitSen11"><img src="https://avatars.githubusercontent.com/u/251051647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ShreejitSen11"><b>Shreejit Sen</b></a><br><sub>&#64;ShreejitSen11 · 0 followers</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td align="right">0</td>

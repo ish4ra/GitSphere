@@ -165,8 +165,8 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/nWidart"><img src="https://avatars.githubusercontent.com/u/882397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nWidart"><b>Nicolas Widart</b></a><br><sub>&#64;nWidart</sub></td>
-<td align="right"><b>1,161</b></td>
-<td align="right">159</td>
+<td align="right"><b>1,162</b></td>
+<td align="right">158</td>
 <td><sub>Namur, Belgium</sub></td>
 </tr>
 <tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/fpodoo"><img src="https://avatars.githubusercontent.com/u/6844179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fpodoo"><b>Fabien Pinckaers</b></a><br><sub>&#64;fpodoo</sub></td>
-<td align="right"><b>1,076</b></td>
+<td align="right"><b>1,079</b></td>
 <td align="right">8</td>
 <td><sub>Grand-Rosière, Belgium</sub></td>
 </tr>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/GillCleeren"><img src="https://avatars.githubusercontent.com/u/3843413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GillCleeren"><b>Gill Cleeren</b></a><br><sub>&#64;GillCleeren</sub></td>
 <td align="right"><b>1,054</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/elifbilgep"><img src="https://avatars.githubusercontent.com/u/58171409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elifbilgep"><b>Elif Bilge Parlak</b></a><br><sub>&#64;elifbilgep</sub></td>
-<td align="right"><b>947</b></td>
+<td align="right"><b>948</b></td>
 <td align="right">48</td>
 <td><sub>Antwerp, Belgium</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/JiaoXianjun"><img src="https://avatars.githubusercontent.com/u/5212105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JiaoXianjun"><b>Jiao Xianjun</b></a><br><sub>&#64;JiaoXianjun</sub></td>
-<td align="right"><b>946</b></td>
+<td align="right"><b>947</b></td>
 <td align="right">72</td>
 <td><sub>Gent, Belgium</sub></td>
 </tr>

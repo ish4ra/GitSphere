@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 135</sub> | <a href="../contributors/aland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 62</sub></a> |
+| <a href="../aland-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 135</sub> | <a href="../contributors/aland-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 61</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/tomsun"><img src="https://avatars.githubusercontent.com/u/442510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomsun"><b>Tom Sundstrom</b></a><br><sub>&#64;tomsun</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>33</b></td>
 <td align="right">42</td>
 <td><sub>Åland</sub></td>
 </tr>

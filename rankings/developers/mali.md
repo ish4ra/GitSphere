@@ -1054,11 +1054,11 @@
 | 412 | [Lassana DIARRA](https://github.com/familyalasko7-lang) <sub>&#64;familyalasko7-lang</sub> | **0** | 10 | <sub>Mali</sub> |
 | 413 | [ozo&#95;code](https://github.com/ozoboy-tech) <sub>&#64;ozoboy-tech</sub> | **0** | 10 | <sub>Mali,Bamako</sub> |
 | 414 | [Tiemoko Sissoko](https://github.com/alloocenter) <sub>&#64;alloocenter</sub> | **0** | 9 | <sub>Mali</sub> |
-| 415 | [foussztogola](https://github.com/fousscience) <sub>&#64;fousscience</sub> | **0** | 9 | <sub>Mali</sub> |
-| 416 | [Sidi&#95;Consulting](https://github.com/KONECONSULTANCE) <sub>&#64;KONECONSULTANCE</sub> | **0** | 9 | <sub>MOPTI</sub> |
-| 417 | [Yter&#95;R](https://github.com/Yter03) <sub>&#64;Yter03</sub> | **0** | 9 | <sub>Bamako</sub> |
-| 418 | [Boubacar Gadiaga](https://github.com/BoubaGadiaga) <sub>&#64;BoubaGadiaga</sub> | **0** | 8 | <sub>Mali</sub> |
-| 419 | [Crabmites](https://github.com/crabmites-dev) <sub>&#64;crabmites-dev</sub> | **0** | 8 | <sub>Bamako</sub> |
+| 415 | [Crabmites](https://github.com/crabmites-dev) <sub>&#64;crabmites-dev</sub> | **0** | 9 | <sub>Bamako</sub> |
+| 416 | [foussztogola](https://github.com/fousscience) <sub>&#64;fousscience</sub> | **0** | 9 | <sub>Mali</sub> |
+| 417 | [Sidi&#95;Consulting](https://github.com/KONECONSULTANCE) <sub>&#64;KONECONSULTANCE</sub> | **0** | 9 | <sub>MOPTI</sub> |
+| 418 | [Yter&#95;R](https://github.com/Yter03) <sub>&#64;Yter03</sub> | **0** | 9 | <sub>Bamako</sub> |
+| 419 | [Boubacar Gadiaga](https://github.com/BoubaGadiaga) <sub>&#64;BoubaGadiaga</sub> | **0** | 8 | <sub>Mali</sub> |
 | 420 | [ASIKA](https://github.com/Ibrahimakeita517) <sub>&#64;Ibrahimakeita517</sub> | **0** | 8 | <sub>Bamako</sub> |
 | 421 | [Aboubacar Togola](https://github.com/Aboubakrh) <sub>&#64;Aboubakrh</sub> | **0** | 7 | <sub>Bamako Mali</sub> |
 | 422 | [Aminata Touré](https://github.com/AminataToure) <sub>&#64;AminataToure</sub> | **0** | 7 | <sub>Bamako,Mali</sub> |

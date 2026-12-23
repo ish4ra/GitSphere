@@ -5,7 +5,7 @@
 "country": {"code":"IQ","name":"Iraq","slug":"iraq"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":33,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":88,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":16,"terms":149,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":33,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":88,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":18,"terms":149,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOIkaVVw","name":"OpenCursor","nameWithOwner":"PawanOsman/OpenCursor","url":"https://github.com/PawanOsman/OpenCursor","description":"Open-source Cursor-like AI coding agent for VS Code - agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), semantic search, and MCP support","stars":6055,"forks":1036,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2022-12-06T16:39:11Z","pushedAt":"2026-12-16T11:53:34Z","archived":false,"owner":{"login":"PawanOsman","name":"Pawan Osman","type":"User","url":"https://github.com/PawanOsman","location":"As Sulaymaniyah, Iraq","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMzA4OTU4ODM=","name":"chatify","nameWithOwner":"munafio/chatify","url":"https://github.com/munafio/chatify","description":"Laravel’s #1 real-time chat package. Direct messages, groups, voice notes, and much more, with a full messenger UI — plus a headless API. Install in one comman…","stars":2465,"forks":480,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2019-12-30T10:28:55Z","pushedAt":"2026-12-09T11:47:39Z","archived":false,"owner":{"login":"munafio","name":"Munaf A. Mahdi","type":"User","url":"https://github.com/munafio","location":"Iraq","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxMjU1NzYyNTQ=","name":"Top10REMOTEACCES","nameWithOwner":"Ha3MrX/Top10REMOTEACCES","url":"https://github.com/Ha3MrX/Top10REMOTEACCES","description":"Top10REMOTEACCES FOR KALI LINUX 2018.1 Windows+Android","stars":33,"forks":16,"primaryLanguage":"Shell","license":null,"createdAt":"2018-03-16T22:29:36Z","pushedAt":"2018-04-15T16:22:05Z","archived":false,"owner":{"login":"Ha3MrX","name":"Ha3MrX","type":"User","url":"https://github.com/Ha3MrX","location":"Iraq","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
   {"rank":100,"id":"R_kgDOGpAExQ","name":"laravel_ku_lang","nameWithOwner":"Rstacode/laravel_ku_lang","url":"https://github.com/Rstacode/laravel_ku_lang","description":"زمانی کوردی بۆ لاڕاڤێل kurdish laravel localization","stars":33,"forks":3,"primaryLanguage":"PHP","license":null,"createdAt":"2022-01-07T20:35:50Z","pushedAt":"2025-12-09T19:16:54Z","archived":false,"owner":{"login":"Rstacode","name":"Rstacode","type":"Organization","url":"https://github.com/Rstacode","location":"Iraq","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "d7212feccfb21cef",
-"updatedAt": "2026-12-23T08:31:11.694Z",
+"contentHash": "2dca363af21f31db",
+"updatedAt": "2026-12-23T09:51:05.034Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-23T08:31:11.694Z"
+"generatedAt": "2026-12-23T09:51:05.034Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 793</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 799</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/shakiliitju"><img src="https://avatars.githubusercontent.com/u/84621547?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shakiliitju"><b>Md. Shakil Hossain</b></a><br><sub>&#64;shakiliitju</sub></td>
-<td align="right"><b>1,387</b></td>
+<td align="right"><b>1,385</b></td>
 <td align="right">77</td>
 <td><sub>Buraydah, Kingdom of Saudi Arabia (KSA)</sub></td>
 </tr>
@@ -1554,58 +1554,58 @@
 | 896 | [Mohammed A.](https://github.com/SudoSuu) <sub>&#64;SudoSuu</sub> | **17** | 4 | <sub>Riyadh/Medina, Saudi Arabia</sub> |
 | 897 | [Ali Busaleh](https://github.com/alibslh) <sub>&#64;alibslh</sub> | **17** | 1 | <sub>Saudi Arabia</sub> |
 | 898 | [Haboob Lab](https://github.com/HaboobLab) <sub>&#64;HaboobLab</sub> | **17** | 1 | <sub>Kingdom of Saudi Arabia</sub> |
-| 899 | [Hilal Ahmad Khan](https://github.com/ihilalahmad) <sub>&#64;ihilalahmad</sub> | **16** | 98 | <sub>Riyadh, Saudi Arabia</sub> |
-| 900 | [Ali Jawish](https://github.com/Jawish-a) <sub>&#64;Jawish-a</sub> | **16** | 96 | <sub>Saudi Arabia, Riyadh</sub> |
-| 901 | [Ibrahim Abdlrazik](https://github.com/DashTX707) <sub>&#64;DashTX707</sub> | **16** | 91 | <sub>Saudi Arabia</sub> |
-| 902 | [yonan](https://github.com/MrOsta) <sub>&#64;MrOsta</sub> | **16** | 81 | <sub>Saudi Arabia</sub> |
-| 903 | [Mohammed A.](https://github.com/mohdlatif) <sub>&#64;mohdlatif</sub> | **16** | 76 | <sub>Saudi Arabia</sub> |
-| 904 | [Adil Rehman](https://github.com/adilwahla) <sub>&#64;adilwahla</sub> | **16** | 68 | <sub>Saudi Arabia</sub> |
-| 905 | [Marwa Alsubhi](https://github.com/mrwa94) <sub>&#64;mrwa94</sub> | **16** | 65 | <sub>Saudi Arabia - Madina</sub> |
-| 906 | [damian san roman alerigi](https://github.com/sanromd) <sub>&#64;sanromd</sub> | **16** | 60 | <sub>Dhahran, Saudi Arabia</sub> |
-| 907 | [Ali Abdulfatah Haij](https://github.com/alihaij) <sub>&#64;alihaij</sub> | **16** | 56 | <sub>Saudi Arabia</sub> |
-| 908 | [Obada Alzidi](https://github.com/OpadaAlzaiede) <sub>&#64;OpadaAlzaiede</sub> | **16** | 53 | <sub>Riyadh, Saudi Arabia</sub> |
-| 909 | [Yazeed Alahmad](https://github.com/upsilun) <sub>&#64;upsilun</sub> | **16** | 49 | <sub>Saudi Arabia</sub> |
-| 910 | [expert / Faisal](https://github.com/soexperttt) <sub>&#64;soexperttt</sub> | **16** | 43 | <sub>Saudi Arabia</sub> |
-| 911 | [Mohammed Aljahdali](https://github.com/MohammedAljahdali) <sub>&#64;MohammedAljahdali</sub> | **16** | 42 | <sub>Saudi Arabia, Thuwal, Jeddah</sub> |
-| 912 | [Majd Al-Mutairi](https://github.com/mutairimjd) <sub>&#64;mutairimjd</sub> | **16** | 39 | <sub>Saudi Arabia</sub> |
-| 913 | [abdullahtariq](https://github.com/abdullahtariq) <sub>&#64;abdullahtariq</sub> | **16** | 37 | <sub>Saudi Arabia</sub> |
-| 914 | [Omar Alghamdi](https://github.com/OmarAlghamdi) <sub>&#64;OmarAlghamdi</sub> | **16** | 37 | <sub>Saudi Arabia</sub> |
-| 915 | [Ali Al-Abdullah](https://github.com/iallawi50) <sub>&#64;iallawi50</sub> | **16** | 36 | <sub>Saudi Arabia</sub> |
-| 916 | [Mohammed Fahad](https://github.com/H4ck3r-x0) <sub>&#64;H4ck3r-x0</sub> | **16** | 34 | <sub>Saudi Arabia</sub> |
-| 917 | [Ali Almatrafi](https://github.com/Almatrafi-Ali) <sub>&#64;Almatrafi-Ali</sub> | **16** | 28 | <sub>Saudi Arabia - Riyadh</sub> |
-| 918 | [Husien adel](https://github.com/HusienAdel) <sub>&#64;HusienAdel</sub> | **16** | 28 | <sub>Saudi Arabia</sub> |
-| 919 | [Parwaz Khan](https://github.com/khanparwaz) <sub>&#64;khanparwaz</sub> | **16** | 27 | <sub>Saudi Arabia</sub> |
-| 920 | [Afrah](https://github.com/Afrah-saleh) <sub>&#64;Afrah-saleh</sub> | **16** | 24 | <sub>Saudi Arabia, Riyadh</sub> |
-| 921 | [Abdulrahman Al-Sallum](https://github.com/Dalsallum) <sub>&#64;Dalsallum</sub> | **16** | 24 | <sub>Saudi Arabia , Riyadh</sub> |
-| 922 | [Mohamed Ismail](https://github.com/mohamedisamil2) <sub>&#64;mohamedisamil2</sub> | **16** | 24 | <sub>Saudi Arabia</sub> |
-| 923 | [Taher Alblowe](https://github.com/alblowe) <sub>&#64;alblowe</sub> | **16** | 22 | <sub>Jeddah,Saudi Arabia</sub> |
-| 924 | [LINA ALHURI](https://github.com/alhuri) <sub>&#64;alhuri</sub> | **16** | 22 | <sub>Saudi Arabia</sub> |
-| 925 | [Younes Reguieg](https://github.com/reguiegyounes) <sub>&#64;reguiegyounes</sub> | **16** | 22 | <sub>Riyadh ,Saudi Arabia</sub> |
-| 926 | [Atif Bakhsh](https://github.com/Atif-Bakhsh) <sub>&#64;Atif-Bakhsh</sub> | **16** | 17 | <sub>Riyadh, Saudi Arabia</sub> |
-| 927 | [Moaath Alattas](https://github.com/MoaathAlattas) <sub>&#64;MoaathAlattas</sub> | **16** | 17 | <sub>Jeddah, Saudi Arabia</sub> |
-| 928 | [Moayad Alsariya](https://github.com/moayadalsariya) <sub>&#64;moayadalsariya</sub> | **16** | 16 | <sub>Riyadh, Saudi Arabia</sub> |
-| 929 | [Michael Birsak](https://github.com/birsakm) <sub>&#64;birsakm</sub> | **16** | 15 | <sub>Thuwal, Saudi Arabia</sub> |
-| 930 | [Micheal&#95;Sujan](https://github.com/michealsujan14-spec) <sub>&#64;michealsujan14-spec</sub> | **16** | 15 | <sub>Riyadh ,Saudi Arabia</sub> |
-| 931 | [Baber Jan](https://github.com/Baber-Jan) <sub>&#64;Baber-Jan</sub> | **16** | 14 | <sub>Dhahran, Saudi Arabia</sub> |
-| 932 | [Omar](https://github.com/omarg-dev) <sub>&#64;omarg-dev</sub> | **16** | 13 | <sub>Saudi Arabia</sub> |
-| 933 | [Anwar Safy](https://github.com/anwarsafy) <sub>&#64;anwarsafy</sub> | **16** | 12 | <sub>Saudi Arabia</sub> |
-| 934 | [Atheer Abdullatif](https://github.com/athlatif) <sub>&#64;athlatif</sub> | **16** | 12 | <sub>Riyadh, Saudi Arabia</sub> |
-| 935 | [Turki Alshuaibi](https://github.com/Turki-Sh) <sub>&#64;Turki-Sh</sub> | **16** | 12 | <sub>Saudi Arabia</sub> |
-| 936 | [Ahmed Osama Sawah](https://github.com/ahmedosamasawah) <sub>&#64;ahmedosamasawah</sub> | **16** | 11 | <sub>Saudi Arabia</sub> |
-| 937 | [Sara Althubaiti](https://github.com/SaraAlthubaiti) <sub>&#64;SaraAlthubaiti</sub> | **16** | 11 | <sub>Saudi Arabia</sub> |
-| 938 | [HardSoftCode Team](https://github.com/HardSoftCode) <sub>&#64;HardSoftCode</sub> | **16** | 9 | <sub>Saudi Arabia</sub> |
-| 939 | [Sultan Alaieere](https://github.com/sultanse) <sub>&#64;sultanse</sub> | **16** | 9 | <sub>Saudi Arabia</sub> |
-| 940 | [Yousef Alharbi](https://github.com/yuosaf01) <sub>&#64;yuosaf01</sub> | **16** | 9 | <sub>Saudi Arabia</sub> |
-| 941 | [Safwan](https://github.com/safwanx) <sub>&#64;safwanx</sub> | **16** | 8 | <sub>Dhahran, Saudi Arabia</sub> |
-| 942 | [Ghala Albishri](https://github.com/GhalaMalbishri) <sub>&#64;GhalaMalbishri</sub> | **16** | 6 | <sub>Saudi Arabia</sub> |
-| 943 | [Saad Alrefaei](https://github.com/listentosaad) <sub>&#64;listentosaad</sub> | **16** | 6 | <sub>Saudi Arabia</sub> |
-| 944 | [Faisal AlDossary](https://github.com/2B-4G10) <sub>&#64;2B-4G10</sub> | **16** | 4 | <sub>Saudi Arabia</sub> |
-| 945 | [Abady0x1](https://github.com/Abady0x1) <sub>&#64;Abady0x1</sub> | **16** | 3 | <sub>Saudi Arabia</sub> |
-| 946 | [JackoLeeno JL](https://github.com/lovely1day) <sub>&#64;lovely1day</sub> | **16** | 1 | <sub>Saudi Arabia</sub> |
-| 947 | [Muhamed Mamdouh](https://github.com/muhamed87) <sub>&#64;muhamed87</sub> | **16** | 1 | <sub>Saudi Arabia</sub> |
-| 948 | [kururu](https://github.com/kururu-abdo) <sub>&#64;kururu-abdo</sub> | **15** | 261 | <sub>Saudi Arabia</sub> |
-| 949 | [Wijdan Kuddah](https://github.com/wijdan1995) <sub>&#64;wijdan1995</sub> | **15** | 114 | <sub>Jeddah, Saudi Arabia</sub> |
-| 950 | [Yaseen](https://github.com/yaseeen96) <sub>&#64;yaseeen96</sub> | **15** | 102 | <sub>Saudi Arabia</sub> |
+| 899 | [Ali Jawish](https://github.com/Jawish-a) <sub>&#64;Jawish-a</sub> | **16** | 96 | <sub>Saudi Arabia, Riyadh</sub> |
+| 900 | [Ibrahim Abdlrazik](https://github.com/DashTX707) <sub>&#64;DashTX707</sub> | **16** | 91 | <sub>Saudi Arabia</sub> |
+| 901 | [yonan](https://github.com/MrOsta) <sub>&#64;MrOsta</sub> | **16** | 81 | <sub>Saudi Arabia</sub> |
+| 902 | [Mohammed A.](https://github.com/mohdlatif) <sub>&#64;mohdlatif</sub> | **16** | 76 | <sub>Saudi Arabia</sub> |
+| 903 | [Adil Rehman](https://github.com/adilwahla) <sub>&#64;adilwahla</sub> | **16** | 68 | <sub>Saudi Arabia</sub> |
+| 904 | [Marwa Alsubhi](https://github.com/mrwa94) <sub>&#64;mrwa94</sub> | **16** | 65 | <sub>Saudi Arabia - Madina</sub> |
+| 905 | [damian san roman alerigi](https://github.com/sanromd) <sub>&#64;sanromd</sub> | **16** | 60 | <sub>Dhahran, Saudi Arabia</sub> |
+| 906 | [Ali Abdulfatah Haij](https://github.com/alihaij) <sub>&#64;alihaij</sub> | **16** | 56 | <sub>Saudi Arabia</sub> |
+| 907 | [Obada Alzidi](https://github.com/OpadaAlzaiede) <sub>&#64;OpadaAlzaiede</sub> | **16** | 53 | <sub>Riyadh, Saudi Arabia</sub> |
+| 908 | [Yazeed Alahmad](https://github.com/upsilun) <sub>&#64;upsilun</sub> | **16** | 49 | <sub>Saudi Arabia</sub> |
+| 909 | [expert / Faisal](https://github.com/soexperttt) <sub>&#64;soexperttt</sub> | **16** | 43 | <sub>Saudi Arabia</sub> |
+| 910 | [Mohammed Aljahdali](https://github.com/MohammedAljahdali) <sub>&#64;MohammedAljahdali</sub> | **16** | 42 | <sub>Saudi Arabia, Thuwal, Jeddah</sub> |
+| 911 | [Majd Al-Mutairi](https://github.com/mutairimjd) <sub>&#64;mutairimjd</sub> | **16** | 39 | <sub>Saudi Arabia</sub> |
+| 912 | [abdullahtariq](https://github.com/abdullahtariq) <sub>&#64;abdullahtariq</sub> | **16** | 37 | <sub>Saudi Arabia</sub> |
+| 913 | [Omar Alghamdi](https://github.com/OmarAlghamdi) <sub>&#64;OmarAlghamdi</sub> | **16** | 37 | <sub>Saudi Arabia</sub> |
+| 914 | [Ali Al-Abdullah](https://github.com/iallawi50) <sub>&#64;iallawi50</sub> | **16** | 36 | <sub>Saudi Arabia</sub> |
+| 915 | [Mohammed Fahad](https://github.com/H4ck3r-x0) <sub>&#64;H4ck3r-x0</sub> | **16** | 34 | <sub>Saudi Arabia</sub> |
+| 916 | [Ali Almatrafi](https://github.com/Almatrafi-Ali) <sub>&#64;Almatrafi-Ali</sub> | **16** | 28 | <sub>Saudi Arabia - Riyadh</sub> |
+| 917 | [Husien adel](https://github.com/HusienAdel) <sub>&#64;HusienAdel</sub> | **16** | 28 | <sub>Saudi Arabia</sub> |
+| 918 | [Parwaz Khan](https://github.com/khanparwaz) <sub>&#64;khanparwaz</sub> | **16** | 27 | <sub>Saudi Arabia</sub> |
+| 919 | [Afrah](https://github.com/Afrah-saleh) <sub>&#64;Afrah-saleh</sub> | **16** | 24 | <sub>Saudi Arabia, Riyadh</sub> |
+| 920 | [Abdulrahman Al-Sallum](https://github.com/Dalsallum) <sub>&#64;Dalsallum</sub> | **16** | 24 | <sub>Saudi Arabia , Riyadh</sub> |
+| 921 | [Mohamed Ismail](https://github.com/mohamedisamil2) <sub>&#64;mohamedisamil2</sub> | **16** | 24 | <sub>Saudi Arabia</sub> |
+| 922 | [Taher Alblowe](https://github.com/alblowe) <sub>&#64;alblowe</sub> | **16** | 22 | <sub>Jeddah,Saudi Arabia</sub> |
+| 923 | [LINA ALHURI](https://github.com/alhuri) <sub>&#64;alhuri</sub> | **16** | 22 | <sub>Saudi Arabia</sub> |
+| 924 | [Younes Reguieg](https://github.com/reguiegyounes) <sub>&#64;reguiegyounes</sub> | **16** | 22 | <sub>Riyadh ,Saudi Arabia</sub> |
+| 925 | [Atif Bakhsh](https://github.com/Atif-Bakhsh) <sub>&#64;Atif-Bakhsh</sub> | **16** | 17 | <sub>Riyadh, Saudi Arabia</sub> |
+| 926 | [Moaath Alattas](https://github.com/MoaathAlattas) <sub>&#64;MoaathAlattas</sub> | **16** | 17 | <sub>Jeddah, Saudi Arabia</sub> |
+| 927 | [Moayad Alsariya](https://github.com/moayadalsariya) <sub>&#64;moayadalsariya</sub> | **16** | 16 | <sub>Riyadh, Saudi Arabia</sub> |
+| 928 | [Michael Birsak](https://github.com/birsakm) <sub>&#64;birsakm</sub> | **16** | 15 | <sub>Thuwal, Saudi Arabia</sub> |
+| 929 | [Micheal&#95;Sujan](https://github.com/michealsujan14-spec) <sub>&#64;michealsujan14-spec</sub> | **16** | 15 | <sub>Riyadh ,Saudi Arabia</sub> |
+| 930 | [Baber Jan](https://github.com/Baber-Jan) <sub>&#64;Baber-Jan</sub> | **16** | 14 | <sub>Dhahran, Saudi Arabia</sub> |
+| 931 | [Omar](https://github.com/omarg-dev) <sub>&#64;omarg-dev</sub> | **16** | 13 | <sub>Saudi Arabia</sub> |
+| 932 | [Anwar Safy](https://github.com/anwarsafy) <sub>&#64;anwarsafy</sub> | **16** | 12 | <sub>Saudi Arabia</sub> |
+| 933 | [Atheer Abdullatif](https://github.com/athlatif) <sub>&#64;athlatif</sub> | **16** | 12 | <sub>Riyadh, Saudi Arabia</sub> |
+| 934 | [Turki Alshuaibi](https://github.com/Turki-Sh) <sub>&#64;Turki-Sh</sub> | **16** | 12 | <sub>Saudi Arabia</sub> |
+| 935 | [Ahmed Osama Sawah](https://github.com/ahmedosamasawah) <sub>&#64;ahmedosamasawah</sub> | **16** | 11 | <sub>Saudi Arabia</sub> |
+| 936 | [Sara Althubaiti](https://github.com/SaraAlthubaiti) <sub>&#64;SaraAlthubaiti</sub> | **16** | 11 | <sub>Saudi Arabia</sub> |
+| 937 | [HardSoftCode Team](https://github.com/HardSoftCode) <sub>&#64;HardSoftCode</sub> | **16** | 9 | <sub>Saudi Arabia</sub> |
+| 938 | [Sultan Alaieere](https://github.com/sultanse) <sub>&#64;sultanse</sub> | **16** | 9 | <sub>Saudi Arabia</sub> |
+| 939 | [Yousef Alharbi](https://github.com/yuosaf01) <sub>&#64;yuosaf01</sub> | **16** | 9 | <sub>Saudi Arabia</sub> |
+| 940 | [Safwan](https://github.com/safwanx) <sub>&#64;safwanx</sub> | **16** | 8 | <sub>Dhahran, Saudi Arabia</sub> |
+| 941 | [Ghala Albishri](https://github.com/GhalaMalbishri) <sub>&#64;GhalaMalbishri</sub> | **16** | 6 | <sub>Saudi Arabia</sub> |
+| 942 | [Saad Alrefaei](https://github.com/listentosaad) <sub>&#64;listentosaad</sub> | **16** | 6 | <sub>Saudi Arabia</sub> |
+| 943 | [Faisal AlDossary](https://github.com/2B-4G10) <sub>&#64;2B-4G10</sub> | **16** | 4 | <sub>Saudi Arabia</sub> |
+| 944 | [Abady0x1](https://github.com/Abady0x1) <sub>&#64;Abady0x1</sub> | **16** | 3 | <sub>Saudi Arabia</sub> |
+| 945 | [JackoLeeno JL](https://github.com/lovely1day) <sub>&#64;lovely1day</sub> | **16** | 1 | <sub>Saudi Arabia</sub> |
+| 946 | [Muhamed Mamdouh](https://github.com/muhamed87) <sub>&#64;muhamed87</sub> | **16** | 1 | <sub>Saudi Arabia</sub> |
+| 947 | [kururu](https://github.com/kururu-abdo) <sub>&#64;kururu-abdo</sub> | **15** | 261 | <sub>Saudi Arabia</sub> |
+| 948 | [Wijdan Kuddah](https://github.com/wijdan1995) <sub>&#64;wijdan1995</sub> | **15** | 114 | <sub>Jeddah, Saudi Arabia</sub> |
+| 949 | [Yaseen](https://github.com/yaseeen96) <sub>&#64;yaseeen96</sub> | **15** | 102 | <sub>Saudi Arabia</sub> |
+| 950 | [Hilal Ahmad Khan](https://github.com/ihilalahmad) <sub>&#64;ihilalahmad</sub> | **15** | 98 | <sub>Riyadh, Saudi Arabia</sub> |
 | 951 | [Fisal Assubaieye](https://github.com/fisal77) <sub>&#64;fisal77</sub> | **15** | 82 | <sub>Saudi Arabia</sub> |
 | 952 | [Ahmad Einieh](https://github.com/ahmad-einieh) <sub>&#64;ahmad-einieh</sub> | **15** | 62 | <sub>Saudi Arabia</sub> |
 | 953 | [Turky Mohammed](https://github.com/DelinWorks) <sub>&#64;DelinWorks</sub> | **15** | 59 | <sub>Abha, Saudi Arabia</sub> |

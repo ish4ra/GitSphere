@@ -261,8 +261,8 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/crabmites-dev"><img src="https://avatars.githubusercontent.com/u/199932664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crabmites-dev"><b>Crabmites</b></a><br><sub>&#64;crabmites-dev · 0 followers</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">173</td>
+<td align="right"><b>194</b></td>
+<td align="right">175</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -359,18 +359,18 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/BoubaGadiaga"><img src="https://avatars.githubusercontent.com/u/93353787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoubaGadiaga"><b>Boubacar Gadiaga</b></a><br><sub>&#64;BoubaGadiaga · 0 followers</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">137</td>
-<td align="right">1</td>
+<td><a href="https://github.com/kalifa4y"><img src="https://avatars.githubusercontent.com/u/163609519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalifa4y"><b>kalifa4y</b></a><br><sub>&#64;kalifa4y · 4 followers</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">134</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/kalifa4y"><img src="https://avatars.githubusercontent.com/u/163609519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kalifa4y"><b>kalifa4y</b></a><br><sub>&#64;kalifa4y · 4 followers</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">134</td>
+<td><a href="https://github.com/BoubaGadiaga"><img src="https://avatars.githubusercontent.com/u/93353787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BoubaGadiaga"><b>Boubacar Gadiaga</b></a><br><sub>&#64;BoubaGadiaga · 0 followers</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">133</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

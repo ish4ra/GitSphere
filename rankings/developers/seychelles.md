@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>195</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;469 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>195</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;470 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SC.json">JSON</a>
 
 </div>
 
@@ -101,24 +101,24 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/xmm-7"><img src="https://avatars.githubusercontent.com/u/21696022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xmm-7"><b>MM</b></a><br><sub>&#64;xmm-7</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">7</td>
+<td><sub>Victoria, Seychelles</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/SeychellesDev"><img src="https://avatars.githubusercontent.com/u/70610958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SeychellesDev"><b>Seychelles</b></a><br><sub>&#64;SeychellesDev</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">30</td>
 <td><sub>seychelles</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/AnonymousGhost-SC"><img src="https://avatars.githubusercontent.com/u/87562583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnonymousGhost-SC"><b>Adrian Noel</b></a><br><sub>&#64;AnonymousGhost-SC</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
 <td><sub>Seychelles</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><a href="https://github.com/xmm-7"><img src="https://avatars.githubusercontent.com/u/21696022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xmm-7"><b>MM</b></a><br><sub>&#64;xmm-7</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">7</td>
-<td><sub>Victoria, Seychelles</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>

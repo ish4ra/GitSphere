@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 530</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 214</sub> |
+| <a href="../jersey.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 536</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 214</sub> |
 | :---: | :---: | :---: |
 
 </div>
@@ -197,19 +197,19 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/wajidmanzoor"><img src="https://avatars.githubusercontent.com/u/59826773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wajidmanzoor"><b>wajid manzoor</b></a><br><sub>&#64;wajidmanzoor · 6 followers</sub></td>
-<td align="right"><b>308</b></td>
-<td align="right">259</td>
-<td align="right">43</td>
+<td><a href="https://github.com/akhrizman"><img src="https://avatars.githubusercontent.com/u/31161888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akhrizman"><b>Alex Khrizman</b></a><br><sub>&#64;akhrizman · 1 followers</sub></td>
+<td align="right"><b>306</b></td>
+<td align="right">299</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">21</td>
-<td><a href="https://github.com/akhrizman"><img src="https://avatars.githubusercontent.com/u/31161888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akhrizman"><b>Alex Khrizman</b></a><br><sub>&#64;akhrizman · 1 followers</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">299</td>
-<td align="right">0</td>
+<td><a href="https://github.com/wajidmanzoor"><img src="https://avatars.githubusercontent.com/u/59826773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wajidmanzoor"><b>wajid manzoor</b></a><br><sub>&#64;wajidmanzoor · 6 followers</sub></td>
+<td align="right"><b>302</b></td>
+<td align="right">253</td>
+<td align="right">43</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
@@ -1111,7 +1111,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 530 of 530 discovered developers (0 awaiting measurement).
+- **Measured:** 536 of 536 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 17 in round 1.

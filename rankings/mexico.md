@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 858</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 865</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><img src="https://github.com/dgox16.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dgox16/oldworld.nvim"><b>dgox16/oldworld.nvim</b></a><br><sub>Dark theme with relaxing and no-saturated colors</sub></td>
-<td align="right"><b>482</b></td>
+<td align="right"><b>483</b></td>
 <td align="right">31</td>
 <td>Lua</td>
 </tr>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/gb-recompiled"><b>arcanite24/gb-recompiled</b></a><br><sub>Static recompiler for Game Boy and Game Boy Color ROMs that emits portable C projects with an SDL2 runtime.</sub></td>
+<td align="right"><b>470</b></td>
+<td align="right">42</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/josejesusguzman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/josejesusguzman/acordeon-az900-innovaccion"><b>josejesusguzman/acordeon-az900-innovaccion</b></a><br><sub>Aquí podrás encontrar recursos clave y adicionales para tu paso por la certificación Microsoft Azure Fundamentals AZ-900</sub></td>
 <td align="right"><b>469</b></td>
 <td align="right">276</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/arcanite24.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arcanite24/gb-recompiled"><b>arcanite24/gb-recompiled</b></a><br><sub>Static recompiler for Game Boy and Game Boy Color ROMs that emits portable C projects with an SDL2 runtime.</sub></td>
-<td align="right"><b>469</b></td>
-<td align="right">42</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>

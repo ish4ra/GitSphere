@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:28ed5228"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Hong Kong","kind":"users","queue":[{"metric":[1,1],"created":["2017-04-27T13:29:53Z","2019-09-18T16:52:21Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T13:29:52Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:59:45.746Z","stats":{"splits":39,"leaves":37,"pages":243}},
+"active": {"term":"Hong Kong","kind":"users","queue":[{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T13:29:52Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T02:59:45.746Z","stats":{"splits":39,"leaves":38,"pages":249}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":282,"pages":243,"accounts":10822},
+"stats": {"requests":288,"pages":249,"accounts":11116},
 "updatedAt": "2026-11-23T02:59:45.746Z"
 }

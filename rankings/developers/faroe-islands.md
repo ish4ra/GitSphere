@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 135</sub> | <a href="../contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 67</sub></a> |
+| <a href="../faroe-islands.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 135</sub> | <a href="../contributors/faroe-islands.md">🔥<br><sub>Contributors</sub><br><sub>🟢 68</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -437,24 +437,24 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><a href="https://github.com/Nudel"><img src="https://avatars.githubusercontent.com/u/1179251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nudel"><b>Peter Hertel</b></a><br><sub>&#64;Nudel</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">6</td>
+<td><sub>Faroe Islands</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><a href="https://github.com/simunherm"><img src="https://avatars.githubusercontent.com/u/48226950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simunherm"><b>Símun Hermundarson</b></a><br><sub>&#64;simunherm</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">6</td>
 <td><sub>faroe islands</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/folk-api"><img src="https://avatars.githubusercontent.com/u/51128493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/folk-api"><b>Folk API</b></a><br><sub>&#64;folk-api</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">5</td>
 <td><sub>Tórshavn, Faroe Islands</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/Nudel"><img src="https://avatars.githubusercontent.com/u/1179251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nudel"><b>Peter Hertel</b></a><br><sub>&#64;Nudel</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">5</td>
-<td><sub>Faroe Islands</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>

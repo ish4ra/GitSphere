@@ -877,7 +877,7 @@
 | 243 | [Aleksei](https://github.com/b0rdra1) <sub>&#64;b0rdra1</sub> | **3** | 0 | <sub>Burkina Faso</sub> |
 | 244 | [Kelly Adediha](https://github.com/KellyAdediha) <sub>&#64;KellyAdediha</sub> | **3** | 0 | <sub>Ouagadougou, BURKINA FASO</sub> |
 | 245 | [BriscoPeas](https://github.com/BriscoPeas93) <sub>&#64;BriscoPeas93</sub> | **2** | 56 | <sub>Ouagadougou</sub> |
-| 246 | [Salam Ouedraogo](https://github.com/ouedraogo-salam) <sub>&#64;ouedraogo-salam</sub> | **2** | 54 | <sub>Burkina Faso</sub> |
+| 246 | [Salam Ouedraogo](https://github.com/ouedraogo-salam) <sub>&#64;ouedraogo-salam</sub> | **2** | 55 | <sub>Burkina Faso</sub> |
 | 247 | [Bethel Ngakoutou](https://github.com/Bethel226) <sub>&#64;Bethel226</sub> | **2** | 50 | <sub>Ouagadougou</sub> |
 | 248 | [Sigmales](https://github.com/Sigmales) <sub>&#64;Sigmales</sub> | **2** | 41 | <sub>Burkina-Faso</sub> |
 | 249 | [TOUGMA](https://github.com/TOUGMA) <sub>&#64;TOUGMA</sub> | **2** | 41 | <sub>Ouagadougou</sub> |

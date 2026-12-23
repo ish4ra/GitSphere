@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><img src="https://github.com/zirconium-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zirconium-dev/zirconium"><b>zirconium-dev/zirconium</b></a><br><sub>Opinionated Niri bootc image</sub></td>
-<td align="right"><b>464</b></td>
-<td align="right">51</td>
-<td>Shell</td>
+<td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/Alle"><b>bestruirui/Alle</b></a><br><sub>AI Powered Email Aggregation Client &#124; AI识别的邮件聚合客户端</sub></td>
+<td align="right"><b>463</b></td>
+<td align="right">156</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/bestruirui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bestruirui/Alle"><b>bestruirui/Alle</b></a><br><sub>AI Powered Email Aggregation Client &#124; AI识别的邮件聚合客户端</sub></td>
-<td align="right"><b>462</b></td>
-<td align="right">156</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/zirconium-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zirconium-dev/zirconium"><b>zirconium-dev/zirconium</b></a><br><sub>Opinionated Niri bootc image</sub></td>
+<td align="right"><b>463</b></td>
+<td align="right">51</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">29</td>

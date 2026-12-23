@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 540</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 543</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -805,7 +805,7 @@
 | 171 | [Nacho Cabrero](https://github.com/nachocabrero) <sub>&#64;nachocabrero</sub> | **14** | 7 | <sub>Granada</sub> |
 | 172 | [Funcio](https://github.com/CaptainFuncio) <sub>&#64;CaptainFuncio</sub> | **14** | 1 | <sub>Granada</sub> |
 | 173 | [Pablo](https://github.com/psaenzguerrero) <sub>&#64;psaenzguerrero</sub> | **13** | 50 | <sub>Granada</sub> |
-| 174 | [Jaime Torres](https://github.com/torresj) <sub>&#64;torresj</sub> | **13** | 37 | <sub>Granada</sub> |
+| 174 | [Jaime Torres](https://github.com/torresj) <sub>&#64;torresj</sub> | **13** | 33 | <sub>Granada</sub> |
 | 175 | [Jose Almirón López](https://github.com/jose-016al) <sub>&#64;jose-016al</sub> | **13** | 27 | <sub>Granada</sub> |
 | 176 | [Fernando Fernández Aguiló](https://github.com/FernanDezlo92) <sub>&#64;FernanDezlo92</sub> | **13** | 26 | <sub>Granada</sub> |
 | 177 | [FisRuRadJohn](https://github.com/FisRuRadJohn) <sub>&#64;FisRuRadJohn</sub> | **13** | 14 | <sub>Granada</sub> |

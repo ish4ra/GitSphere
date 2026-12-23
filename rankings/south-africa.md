@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 843</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/fluffypony.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fluffypony/nsh"><b>fluffypony/nsh</b></a><br><sub>your terminal, but it talks back</sub></td>
 <td align="right"><b>499</b></td>
-<td align="right">187</td>
+<td align="right">188</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><img src="https://github.com/andrewtimberlake.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewtimberlake/elixir-mail"><b>andrewtimberlake/elixir-mail</b></a><br><sub>Build composable mail messages</sub></td>
 <td align="right"><b>497</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td>Elixir</td>
 </tr>
 <tr>

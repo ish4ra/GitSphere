@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 732</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,38 +423,38 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><a href="https://github.com/Luis-Palacios"><img src="https://avatars.githubusercontent.com/u/4844997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Luis-Palacios"><b>Luis Palacios</b></a><br><sub>&#64;Luis-Palacios</sub></td>
+<td align="right"><b>34</b></td>
+<td align="right">60</td>
+<td><sub>Managua, Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><a href="https://github.com/luisanuneze"><img src="https://avatars.githubusercontent.com/u/48412671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/luisanuneze"><b>Luisa Núñez</b></a><br><sub>&#64;luisanuneze</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">22</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/mvalladaresmembreno"><img src="https://avatars.githubusercontent.com/u/52300360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mvalladaresmembreno"><b>Margarita Valladares</b></a><br><sub>&#64;mvalladaresmembreno</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">14</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/anamayelacampos"><img src="https://avatars.githubusercontent.com/u/1058731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anamayelacampos"><b>Ana Mayela</b></a><br><sub>&#64;anamayelacampos</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">7</td>
 <td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/DeybisMelendez"><img src="https://avatars.githubusercontent.com/u/40205683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeybisMelendez"><b>Deybis Melendez</b></a><br><sub>&#64;DeybisMelendez</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">97</td>
 <td><sub>Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><a href="https://github.com/Luis-Palacios"><img src="https://avatars.githubusercontent.com/u/4844997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Luis-Palacios"><b>Luis Palacios</b></a><br><sub>&#64;Luis-Palacios</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">60</td>
-<td><sub>Managua, Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>

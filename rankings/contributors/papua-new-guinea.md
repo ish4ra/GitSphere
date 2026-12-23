@@ -728,7 +728,7 @@
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/Kem120075"><img src="https://avatars.githubusercontent.com/u/214060640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kem120075"><b>Victor Osinke</b></a><br><sub>&#64;Kem120075 · 1 followers</sub></td>
+<td><a href="https://github.com/Kem120075"><img src="https://avatars.githubusercontent.com/u/214060640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kem120075"><b>Victor Osinke</b></a><br><sub>&#64;Kem120075 · 0 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">21</td>
 <td align="right">2</td>
@@ -947,33 +947,33 @@
 | 111 | [Morgan Avakam](https://github.com/morganavakam) <sub>&#64;morganavakam</sub> | **16** | 13 | 0 | 0 | 0 |
 | 112 | [EasyTek675 Service](https://github.com/easytek675) <sub>&#64;easytek675</sub> | **16** | 8 | 8 | 0 | 0 |
 | 113 | [Elforgian](https://github.com/Elforgian) <sub>&#64;Elforgian</sub> | **15** | 14 | 0 | 0 | 0 |
-| 114 | [Andy kupo](https://github.com/Kupoandy) <sub>&#64;Kupoandy</sub> | **15** | 14 | 0 | 0 | 0 |
-| 115 | [Thimeaus J Vevera](https://github.com/jubalhot) <sub>&#64;jubalhot</sub> | **15** | 14 | 0 | 0 | 0 |
-| 116 | [Raphael Anea](https://github.com/RaphAneaYilan) <sub>&#64;RaphAneaYilan</sub> | **15** | 3 | 0 | 0 | 0 |
-| 117 | [Parison Nupirir](https://github.com/pari176) <sub>&#64;pari176</sub> | **14** | 12 | 0 | 0 | 0 |
-| 118 | [George Tuges](https://github.com/gtuges) <sub>&#64;gtuges</sub> | **14** | 11 | 0 | 0 | 0 |
-| 119 | [Alexey Ivanov](https://github.com/alexey-ivanov-official) <sub>&#64;alexey-ivanov-official</sub> | **14** | 9 | 1 | 0 | 0 |
-| 120 | [Sylver Yagi](https://github.com/sylvery) <sub>&#64;sylvery</sub> | **14** | 7 | 2 | 0 | 0 |
-| 121 | [Raynold Bobola](https://github.com/Ray743) <sub>&#64;Ray743</sub> | **14** | 6 | 0 | 0 | 0 |
-| 122 | [Mark Johnnah](https://github.com/markjohnnah) <sub>&#64;markjohnnah</sub> | **14** | 0 | 0 | 0 | 0 |
-| 123 | [Victoria Metta](https://github.com/vime-glitch) <sub>&#64;vime-glitch</sub> | **13** | 12 | 0 | 0 | 0 |
-| 124 | [Nixon Misiel Agregum](https://github.com/nxnmsl0) <sub>&#64;nxnmsl0</sub> | **13** | 5 | 0 | 0 | 0 |
-| 125 | [Cornelius Toti](https://github.com/ctoti) <sub>&#64;ctoti</sub> | **13** | 5 | 1 | 0 | 1 |
-| 126 | [Emmanuel Jnr Asa](https://github.com/maimaexpress-max) <sub>&#64;maimaexpress-max</sub> | **12** | 8 | 0 | 0 | 2 |
-| 127 | [Joe Mencindimi](https://github.com/josefem247) <sub>&#64;josefem247</sub> | **12** | 7 | 1 | 0 | 1 |
-| 128 | [littleideasbigimpact](https://github.com/harrietwarren) <sub>&#64;harrietwarren</sub> | **12** | 6 | 0 | 0 | 0 |
-| 129 | [Daniel Tau](https://github.com/danieltau2020) <sub>&#64;danieltau2020</sub> | **12** | 3 | 0 | 0 | 0 |
-| 130 | [DIRUWO OROGE](https://github.com/ggi20244966-web) <sub>&#64;ggi20244966-web</sub> | **12** | 2 | 0 | 0 | 0 |
-| 131 | [Kyle turnquist](https://github.com/TheQuist1994) <sub>&#64;TheQuist1994</sub> | **12** | 0 | 0 | 6 | 0 |
-| 132 | [Kaiva Kweb](https://github.com/jackzii0224) <sub>&#64;jackzii0224</sub> | **11** | 10 | 0 | 0 | 0 |
-| 133 | [Jonathan Patel](https://github.com/cybertais) <sub>&#64;cybertais</sub> | **11** | 9 | 0 | 0 | 0 |
-| 134 | [John Kol](https://github.com/jkol16497-rgb) <sub>&#64;jkol16497-rgb</sub> | **11** | 9 | 0 | 0 | 0 |
-| 135 | [Judith Numanggi Jackson](https://github.com/judahjaykui-maker) <sub>&#64;judahjaykui-maker</sub> | **11** | 7 | 0 | 0 | 0 |
-| 136 | [DrKaru-research projects](https://github.com/arvkar700-jpg) <sub>&#64;arvkar700-jpg</sub> | **11** | 5 | 3 | 0 | 0 |
-| 137 | [Albert Andrew](https://github.com/albertandrewson954-cmyk) <sub>&#64;albertandrewson954-cmyk</sub> | **10** | 8 | 0 | 0 | 0 |
-| 138 | [Kimberly Geita](https://github.com/kimgeita) <sub>&#64;kimgeita</sub> | **10** | 8 | 0 | 0 | 0 |
-| 139 | [Gregory Mundrau](https://github.com/Greggy06) <sub>&#64;Greggy06</sub> | **10** | 7 | 0 | 0 | 0 |
-| 140 | [Backey](https://github.com/aiposnem400-Candycruz) <sub>&#64;aiposnem400-Candycruz</sub> | **10** | 5 | 1 | 0 | 0 |
+| 114 | [Thimeaus J Vevera](https://github.com/jubalhot) <sub>&#64;jubalhot</sub> | **15** | 14 | 0 | 0 | 0 |
+| 115 | [Raphael Anea](https://github.com/RaphAneaYilan) <sub>&#64;RaphAneaYilan</sub> | **15** | 3 | 0 | 0 | 0 |
+| 116 | [Parison Nupirir](https://github.com/pari176) <sub>&#64;pari176</sub> | **14** | 12 | 0 | 0 | 0 |
+| 117 | [George Tuges](https://github.com/gtuges) <sub>&#64;gtuges</sub> | **14** | 11 | 0 | 0 | 0 |
+| 118 | [Alexey Ivanov](https://github.com/alexey-ivanov-official) <sub>&#64;alexey-ivanov-official</sub> | **14** | 9 | 1 | 0 | 0 |
+| 119 | [Sylver Yagi](https://github.com/sylvery) <sub>&#64;sylvery</sub> | **14** | 7 | 2 | 0 | 0 |
+| 120 | [Raynold Bobola](https://github.com/Ray743) <sub>&#64;Ray743</sub> | **14** | 6 | 0 | 0 | 0 |
+| 121 | [Mark Johnnah](https://github.com/markjohnnah) <sub>&#64;markjohnnah</sub> | **14** | 0 | 0 | 0 | 0 |
+| 122 | [Victoria Metta](https://github.com/vime-glitch) <sub>&#64;vime-glitch</sub> | **13** | 12 | 0 | 0 | 0 |
+| 123 | [Nixon Misiel Agregum](https://github.com/nxnmsl0) <sub>&#64;nxnmsl0</sub> | **13** | 5 | 0 | 0 | 0 |
+| 124 | [Cornelius Toti](https://github.com/ctoti) <sub>&#64;ctoti</sub> | **13** | 5 | 1 | 0 | 1 |
+| 125 | [Emmanuel Jnr Asa](https://github.com/maimaexpress-max) <sub>&#64;maimaexpress-max</sub> | **12** | 8 | 0 | 0 | 2 |
+| 126 | [Joe Mencindimi](https://github.com/josefem247) <sub>&#64;josefem247</sub> | **12** | 7 | 1 | 0 | 1 |
+| 127 | [littleideasbigimpact](https://github.com/harrietwarren) <sub>&#64;harrietwarren</sub> | **12** | 6 | 0 | 0 | 0 |
+| 128 | [Daniel Tau](https://github.com/danieltau2020) <sub>&#64;danieltau2020</sub> | **12** | 3 | 0 | 0 | 0 |
+| 129 | [DIRUWO OROGE](https://github.com/ggi20244966-web) <sub>&#64;ggi20244966-web</sub> | **12** | 2 | 0 | 0 | 0 |
+| 130 | [Kyle turnquist](https://github.com/TheQuist1994) <sub>&#64;TheQuist1994</sub> | **12** | 0 | 0 | 6 | 0 |
+| 131 | [Kaiva Kweb](https://github.com/jackzii0224) <sub>&#64;jackzii0224</sub> | **11** | 10 | 0 | 0 | 0 |
+| 132 | [Jonathan Patel](https://github.com/cybertais) <sub>&#64;cybertais</sub> | **11** | 9 | 0 | 0 | 0 |
+| 133 | [John Kol](https://github.com/jkol16497-rgb) <sub>&#64;jkol16497-rgb</sub> | **11** | 9 | 0 | 0 | 0 |
+| 134 | [Judith Numanggi Jackson](https://github.com/judahjaykui-maker) <sub>&#64;judahjaykui-maker</sub> | **11** | 7 | 0 | 0 | 0 |
+| 135 | [DrKaru-research projects](https://github.com/arvkar700-jpg) <sub>&#64;arvkar700-jpg</sub> | **11** | 5 | 3 | 0 | 0 |
+| 136 | [Albert Andrew](https://github.com/albertandrewson954-cmyk) <sub>&#64;albertandrewson954-cmyk</sub> | **10** | 8 | 0 | 0 | 0 |
+| 137 | [Kimberly Geita](https://github.com/kimgeita) <sub>&#64;kimgeita</sub> | **10** | 8 | 0 | 0 | 0 |
+| 138 | [Gregory Mundrau](https://github.com/Greggy06) <sub>&#64;Greggy06</sub> | **10** | 7 | 0 | 0 | 0 |
+| 139 | [Backey](https://github.com/aiposnem400-Candycruz) <sub>&#64;aiposnem400-Candycruz</sub> | **10** | 5 | 1 | 0 | 0 |
+| 140 | [Andy kupo](https://github.com/Kupoandy) <sub>&#64;Kupoandy</sub> | **9** | 8 | 0 | 0 | 0 |
 | 141 | [Kelly Taipu](https://github.com/ktaipu) <sub>&#64;ktaipu</sub> | **9** | 8 | 0 | 0 | 0 |
 | 142 | [Omega Mosompanu](https://github.com/Mosompanu) <sub>&#64;Mosompanu</sub> | **9** | 7 | 0 | 0 | 0 |
 | 143 | [Ezrah Hudson Kasai](https://github.com/kasaiezrah-pixel) <sub>&#64;kasaiezrah-pixel</sub> | **9** | 6 | 0 | 0 | 0 |
@@ -1186,7 +1186,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Ezra Mulaga](https://github.com/EzraMulaga) <sub>&#64;EzraMulaga</sub> | **24** | #16 |
 | 🥈 | [Melky Warinak](https://github.com/myitsolutionspg) <sub>&#64;myitsolutionspg</sub> | **19** | #2 |
-| 🥉 | [Kyle turnquist](https://github.com/TheQuist1994) <sub>&#64;TheQuist1994</sub> | **6** | #131 |
+| 🥉 | [Kyle turnquist](https://github.com/TheQuist1994) <sub>&#64;TheQuist1994</sub> | **6** | #130 |
 | 4 | [MohsinAli](https://github.com/mohsinalimat) <sub>&#64;mohsinalimat</sub> | **4** | #19 |
 | 5 | [stk-tech](https://github.com/ml-stk) <sub>&#64;ml-stk</sub> | **1** | #9 |
 | 6 | [Christian Augustyn](https://github.com/chrisaugu) <sub>&#64;chrisaugu</sub> | **1** | #29 |

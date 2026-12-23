@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 711</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 716</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Hondunauta](https://github.com/klauswiese) <sub>&#64;klauswiese</sub> | **19** | 30 | <sub>Tegucigalpa, Honduras</sub> |
-| 102 | [Enrique Avila](https://github.com/senquevila) <sub>&#64;senquevila</sub> | **19** | 8 | <sub>Tegucigalpa, Honduras</sub> |
+| 102 | [Enrique Avila](https://github.com/senquevila) <sub>&#64;senquevila</sub> | **19** | 10 | <sub>Tegucigalpa, Honduras</sub> |
 | 103 | [Isaias Valle](https://github.com/guitartsword) <sub>&#64;guitartsword</sub> | **18** | 65 | <sub>Honduras</sub> |
 | 104 | [Wilfredo Paiz](https://github.com/wpayze) <sub>&#64;wpayze</sub> | **18** | 57 | <sub>San Pedro Sula, Honduras.</sub> |
 | 105 | [Andre Ponce](https://github.com/andrepg-dev) <sub>&#64;andrepg-dev</sub> | **18** | 48 | <sub>Honduras</sub> |
@@ -1689,7 +1689,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,763 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 70 of 111 in round 1.
+- **Location discovery:** term 73 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -504,8 +504,8 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/lombardata"><img src="https://avatars.githubusercontent.com/u/39915110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lombardata"><b>Matteo Contini</b></a><br><sub>&#64;lombardata · 14 followers</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">83</td>
+<td align="right"><b>82</b></td>
+<td align="right">82</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

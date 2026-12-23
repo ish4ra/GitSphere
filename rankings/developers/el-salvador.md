@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 831</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -798,12 +798,12 @@
 | 164 | [Andrea Turcios](https://github.com/AndreaTurcios) <sub>&#64;AndreaTurcios</sub> | **27** | 15 | <sub>El Salvador</sub> |
 | 165 | [René Mayorga](https://github.com/rmayorga) <sub>&#64;rmayorga</sub> | **27** | 2 | <sub>El Salvador</sub> |
 | 166 | [Adrian Gomez](https://github.com/adriangomezme) <sub>&#64;adriangomezme</sub> | **27** | 1 | <sub>El Salvador</sub> |
-| 167 | [Ronald Tejada](https://github.com/ronaldris21) <sub>&#64;ronaldris21</sub> | **26** | 82 | <sub>El Salvador</sub> |
-| 168 | [Fernando González](https://github.com/ferjgm98) <sub>&#64;ferjgm98</sub> | **26** | 53 | <sub>El Salvador</sub> |
-| 169 | [Juan Navarro](https://github.com/navnelson7) <sub>&#64;navnelson7</sub> | **26** | 44 | <sub>El Salvador</sub> |
-| 170 | [Douglas Cabrera](https://github.com/cabrera-evil) <sub>&#64;cabrera-evil</sub> | **26** | 29 | <sub>El Salvador</sub> |
-| 171 | [Thomas Le](https://github.com/duythongle) <sub>&#64;duythongle</sub> | **26** | 4 | <sub>California, US</sub> |
-| 172 | [Douglas Cerna](https://github.com/replaceafill) <sub>&#64;replaceafill</sub> | **26** | 1 | <sub>San Salvador, El Salvador</sub> |
+| 167 | [Fernando González](https://github.com/ferjgm98) <sub>&#64;ferjgm98</sub> | **26** | 53 | <sub>El Salvador</sub> |
+| 168 | [Juan Navarro](https://github.com/navnelson7) <sub>&#64;navnelson7</sub> | **26** | 44 | <sub>El Salvador</sub> |
+| 169 | [Douglas Cabrera](https://github.com/cabrera-evil) <sub>&#64;cabrera-evil</sub> | **26** | 29 | <sub>El Salvador</sub> |
+| 170 | [Thomas Le](https://github.com/duythongle) <sub>&#64;duythongle</sub> | **26** | 4 | <sub>California, US</sub> |
+| 171 | [Douglas Cerna](https://github.com/replaceafill) <sub>&#64;replaceafill</sub> | **26** | 1 | <sub>San Salvador, El Salvador</sub> |
+| 172 | [Ronald Tejada](https://github.com/ronaldris21) <sub>&#64;ronaldris21</sub> | **25** | 82 | <sub>El Salvador</sub> |
 | 173 | [Jesús Avelar](https://github.com/wisusdev) <sub>&#64;wisusdev</sub> | **25** | 47 | <sub>El Salvador</sub> |
 | 174 | [JESUS A LOPEZ](https://github.com/jlopvi) <sub>&#64;jlopvi</sub> | **25** | 39 | <sub>El Salvador</sub> |
 | 175 | [William Díaz](https://github.com/wdiazux) <sub>&#64;wdiazux</sub> | **25** | 22 | <sub>El Salvador</sub> |
