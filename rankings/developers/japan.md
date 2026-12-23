@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/antfu"><img src="https://avatars.githubusercontent.com/u/11247099?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antfu"><b>Anthony Fu</b></a><br><sub>&#64;antfu</sub></td>
-<td align="right"><b>41,375</b></td>
+<td align="right"><b>41,376</b></td>
 <td align="right">392</td>
 <td><sub>Gifu, Japan</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/craftzdog"><img src="https://avatars.githubusercontent.com/u/1332805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craftzdog"><b>Takuya Matsuyama</b></a><br><sub>&#64;craftzdog</sub></td>
-<td align="right"><b>11,845</b></td>
+<td align="right"><b>11,846</b></td>
 <td align="right">172</td>
 <td><sub>Osaka, Japan</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/yusukebe"><img src="https://avatars.githubusercontent.com/u/10682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yusukebe"><b>Yusuke Wada</b></a><br><sub>&#64;yusukebe</sub></td>
-<td align="right"><b>4,146</b></td>
+<td align="right"><b>4,147</b></td>
 <td align="right">383</td>
 <td><sub>Yokohama, Japan</sub></td>
 </tr>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/kevinzhow"><img src="https://avatars.githubusercontent.com/u/1156192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevinzhow"><b>Kevin</b></a><br><sub>&#64;kevinzhow</sub></td>
-<td align="right"><b>3,917</b></td>
+<td align="right"><b>3,916</b></td>
 <td align="right">121</td>
 <td><sub>Koshigaya, Japan</sub></td>
 </tr>

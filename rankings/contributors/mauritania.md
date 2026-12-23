@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/gayealiassaikou-dev"><img src="https://avatars.githubusercontent.com/u/234645000?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gayealiassaikou-dev"><b>Gaye saikou</b></a><br><sub>&#64;gayealiassaikou-dev · 0 followers</sub></td>
-<td align="right"><b>295</b></td>
-<td align="right">289</td>
+<td align="right"><b>296</b></td>
+<td align="right">290</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -440,19 +440,19 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Hamoud-md"><img src="https://avatars.githubusercontent.com/u/211356644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamoud-md"><b>hamoud-md</b></a><br><sub>&#64;Hamoud-md · 2 followers</sub></td>
+<td><a href="https://github.com/scriptssniper"><img src="https://avatars.githubusercontent.com/u/5280150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scriptssniper"><b>scripts sniper</b></a><br><sub>&#64;scriptssniper · 1 followers</sub></td>
 <td align="right"><b>78</b></td>
-<td align="right">61</td>
-<td align="right">1</td>
+<td align="right">73</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/scriptssniper"><img src="https://avatars.githubusercontent.com/u/5280150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scriptssniper"><b>scripts sniper</b></a><br><sub>&#64;scriptssniper · 1 followers</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">71</td>
-<td align="right">0</td>
+<td><a href="https://github.com/Hamoud-md"><img src="https://avatars.githubusercontent.com/u/211356644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamoud-md"><b>hamoud-md</b></a><br><sub>&#64;Hamoud-md · 2 followers</sub></td>
+<td align="right"><b>78</b></td>
+<td align="right">61</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

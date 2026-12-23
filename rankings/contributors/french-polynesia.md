@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/aneopsy"><img src="https://avatars.githubusercontent.com/u/1937813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aneopsy"><b>AneoPsy</b></a><br><sub>&#64;aneopsy · 27 followers</sub></td>
+<td align="right"><b>325</b></td>
+<td align="right">274</td>
+<td align="right">22</td>
+<td align="right">1</td>
+<td align="right">25</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/jaffadog"><img src="https://avatars.githubusercontent.com/u/5514342?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaffadog"><b>Jeremy Waters</b></a><br><sub>&#64;jaffadog · 2 followers</sub></td>
 <td align="right"><b>304</b></td>
 <td align="right">277</td>
@@ -115,7 +124,7 @@
 <td align="right">13</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/chinmayrelkar"><img src="https://avatars.githubusercontent.com/u/78363244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chinmayrelkar"><b>Chinmay Relkar</b></a><br><sub>&#64;chinmayrelkar · 26 followers</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">190</td>
@@ -124,7 +133,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/cvinh"><img src="https://avatars.githubusercontent.com/u/7600872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cvinh"><b>Cyril VINH-TUNG</b></a><br><sub>&#64;cvinh · 11 followers</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">65</td>
@@ -133,7 +142,7 @@
 <td align="right">26</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/ArnaudZeh"><img src="https://avatars.githubusercontent.com/u/271862511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArnaudZeh"><b>Arnaud Seven</b></a><br><sub>&#64;ArnaudZeh · 0 followers</sub></td>
 <td align="right"><b>229</b></td>
 <td align="right">225</td>
@@ -142,31 +151,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">14</td>
-<td><a href="https://github.com/sitle"><img src="https://avatars.githubusercontent.com/u/1747750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitle"><b>Léonard TAVAE</b></a><br><sub>&#64;sitle · 19 followers</sub></td>
-<td align="right"><b>216</b></td>
-<td align="right">121</td>
-<td align="right">86</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
 <td align="right">15</td>
 <td><a href="https://github.com/syllebra"><img src="https://avatars.githubusercontent.com/u/15978413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syllebra"><b>BilboX</b></a><br><sub>&#64;syllebra · 5 followers</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">188</td>
+<td align="right"><b>216</b></td>
+<td align="right">190</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/aneopsy"><img src="https://avatars.githubusercontent.com/u/1937813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aneopsy"><b>AneoPsy</b></a><br><sub>&#64;aneopsy · 27 followers</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">138</td>
-<td align="right">22</td>
-<td align="right">1</td>
-<td align="right">25</td>
+<td><a href="https://github.com/sitle"><img src="https://avatars.githubusercontent.com/u/1747750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitle"><b>Léonard TAVAE</b></a><br><sub>&#64;sitle · 19 followers</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">121</td>
+<td align="right">86</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/jalik"><img src="https://avatars.githubusercontent.com/u/1948429?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jalik"><b>Karl Stein</b></a><br><sub>&#64;jalik · 27 followers</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">117</td>
+<td align="right"><b>123</b></td>
+<td align="right">120</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -569,12 +569,12 @@
 | 🥈 | [Chelsea Murgia](https://github.com/Chelsea486MHz) <sub>&#64;Chelsea486MHz</sub> | **704** | #3 |
 | 🥉 | [jburckel](https://github.com/jburckel) <sub>&#64;jburckel</sub> | **221** | #5 |
 | 4 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **216** | #4 |
-| 5 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **149** | #12 |
-| 6 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **86** | #14 |
-| 7 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **71** | #11 |
+| 5 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **149** | #13 |
+| 6 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **86** | #16 |
+| 7 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **71** | #12 |
 | 8 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **31** | #7 |
 | 9 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **23** | #18 |
-| 10 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **22** | #16 |
+| 10 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **22** | #10 |
 
 </details>
 
@@ -585,11 +585,11 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **143** | #4 |
 | 🥈 | [Jeremie](https://github.com/jpcweb) <sub>&#64;jpcweb</sub> | **22** | #25 |
-| 🥉 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **20** | #12 |
-| 4 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **15** | #11 |
+| 🥉 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **20** | #13 |
+| 4 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **15** | #12 |
 | 5 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **2** | #7 |
-| 6 | [Jeremy Waters](https://github.com/jaffadog) <sub>&#64;jaffadog</sub> | **1** | #10 |
-| 7 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **1** | #16 |
+| 6 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **1** | #10 |
+| 7 | [Jeremy Waters](https://github.com/jaffadog) <sub>&#64;jaffadog</sub> | **1** | #11 |
 | 8 | [Olivier Sallenave](https://github.com/desvige) <sub>&#64;desvige</sub> | **1** | #28 |
 | 9 | [Jade MS Delevaux](https://github.com/jade-md) <sub>&#64;jade-md</sub> | **1** | #50 |
 
@@ -602,14 +602,14 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Franco N. Ferrucci](https://github.com/ferrucci-franco) <sub>&#64;ferrucci-franco</sub> | **96** | #1 |
 | 🥈 | [Didier Corbière](https://github.com/marsender) <sub>&#64;marsender</sub> | **27** | #8 |
-| 🥉 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **26** | #12 |
-| 4 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **25** | #16 |
+| 🥉 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **26** | #13 |
+| 4 | [AneoPsy](https://github.com/aneopsy) <sub>&#64;aneopsy</sub> | **25** | #10 |
 | 5 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **23** | #7 |
 | 6 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **20** | #18 |
 | 7 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **15** | #4 |
-| 8 | [Jeremy Waters](https://github.com/jaffadog) <sub>&#64;jaffadog</sub> | **13** | #10 |
+| 8 | [Jeremy Waters](https://github.com/jaffadog) <sub>&#64;jaffadog</sub> | **13** | #11 |
 | 9 | [Christophe Raffalli](https://github.com/craff) <sub>&#64;craff</sub> | **7** | #6 |
-| 10 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **5** | #11 |
+| 10 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **5** | #12 |
 
 </details>
 

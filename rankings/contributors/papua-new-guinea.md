@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/onechrisjones"><img src="https://avatars.githubusercontent.com/u/4848043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onechrisjones"><b>Christopher Jones</b></a><br><sub>&#64;onechrisjones · 6 followers</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">142</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/BraenovaITSolutionsPNG"><img src="https://avatars.githubusercontent.com/u/326767529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BraenovaITSolutionsPNG"><b>Joel Namuri</b></a><br><sub>&#64;BraenovaITSolutionsPNG · 0 followers</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">129</td>
@@ -232,20 +241,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Danny-Sombe"><img src="https://avatars.githubusercontent.com/u/205555462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danny-Sombe"><b>Danny Sombe</b></a><br><sub>&#64;Danny-Sombe · 0 followers</sub></td>
 <td align="right"><b>143</b></td>
 <td align="right">128</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/onechrisjones"><img src="https://avatars.githubusercontent.com/u/4848043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onechrisjones"><b>Christopher Jones</b></a><br><sub>&#64;onechrisjones · 6 followers</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">139</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

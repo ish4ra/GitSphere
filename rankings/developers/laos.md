@@ -171,38 +171,38 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/xuemoua-dev"><img src="https://avatars.githubusercontent.com/u/70460701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xuemoua-dev"><b>DAVID</b></a><br><sub>&#64;xuemoua-dev</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">23</td>
-<td><sub>Vientiane, Laos PDR</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/jvongxay0308"><img src="https://avatars.githubusercontent.com/u/88074695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jvongxay0308"><b>Jalana Vongxay</b></a><br><sub>&#64;jvongxay0308</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">19</td>
 <td><sub>Vientiane Capital 01010, Laos.</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">23</td>
 <td><a href="https://github.com/Sengkue"><img src="https://avatars.githubusercontent.com/u/82859778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sengkue"><b>SengKueVang</b></a><br><sub>&#64;Sengkue</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">143</td>
 <td><sub>Laos, Vientiane capital</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">24</td>
 <td><a href="https://github.com/JarnKet"><img src="https://avatars.githubusercontent.com/u/100824073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JarnKet"><b>Ketsadaphone BOUTPANYDA</b></a><br><sub>&#64;JarnKet</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">77</td>
 <td><sub>Savannakhet, Laos</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/utechnext"><img src="https://avatars.githubusercontent.com/u/143824161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/utechnext"><b>utechnext</b></a><br><sub>&#64;utechnext</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">59</td>
 <td><sub>Laos</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/xuemoua-dev"><img src="https://avatars.githubusercontent.com/u/70460701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xuemoua-dev"><b>DAVID</b></a><br><sub>&#64;xuemoua-dev</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">23</td>
+<td><sub>Vientiane, Laos PDR</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -1358,7 +1358,7 @@
 | Vientiane Laos | 14 | ▌ | #81 <a href="https://github.com/kris-lx">&#64;kris-lx</a> |
 | Luang Prabang | 7 | ▎ | #221 <a href="https://github.com/tommyvone">&#64;tommyvone</a> |
 | Vientaine | 6 | ▎ | #47 <a href="https://github.com/Yingyony0097">&#64;Yingyony0097</a> |
-| Savannakhet | 5 | ▏ | #25 <a href="https://github.com/JarnKet">&#64;JarnKet</a> |
+| Savannakhet | 5 | ▏ | #24 <a href="https://github.com/JarnKet">&#64;JarnKet</a> |
 | East Laos | 4 | ▏ | #120 <a href="https://github.com/panasoniclam">&#64;panasoniclam</a> |
 | Champasak | 3 | ▏ | #29 <a href="https://github.com/MANEEDAENG5168">&#64;MANEEDAENG5168</a> |
 | Eastern Laos | 3 | ▏ | #68 <a href="https://github.com/minhars">&#64;minhars</a> |

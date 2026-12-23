@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>58</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SM.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>16 Dec 2025</b> to <b>16 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>23 Dec 2025</b> to <b>23 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,11 +27,11 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/agustingianni"><img src="https://avatars.githubusercontent.com/u/102623?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agustingianni"><b>Agustin Gianni</b></a><br><sub>&#64;agustingianni · 216 followers</sub></td>
-<td align="right"><b>1,796</b></td>
-<td align="right">737</td>
-<td align="right">573</td>
+<td align="right"><b>2,264</b></td>
+<td align="right">870</td>
+<td align="right">708</td>
 <td align="right">1</td>
-<td align="right">482</td>
+<td align="right">682</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/clagenna"><img src="https://avatars.githubusercontent.com/u/3160018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clagenna"><b>Claudio Gennari</b></a><br><sub>&#64;clagenna · 0 followers</sub></td>
-<td align="right"><b>78</b></td>
-<td align="right">77</td>
+<td align="right"><b>88</b></td>
+<td align="right">87</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -556,7 +556,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **573** | #1 |
+| 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **708** | #1 |
 | 🥈 | [Rebo](https://github.com/alessandrorebosio) <sub>&#64;alessandrorebosio</sub> | **27** | #2 |
 | 🥉 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **22** | #11 |
 | 4 | [Elena Sarti](https://github.com/elena-sarti) <sub>&#64;elena-sarti</sub> | **8** | #8 |
@@ -586,7 +586,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **482** | #1 |
+| 🥇 | [Agustin Gianni](https://github.com/agustingianni) <sub>&#64;agustingianni</sub> | **682** | #1 |
 | 🥈 | [Marco Biordi](https://github.com/bio71) <sub>&#64;bio71</sub> | **8** | #26 |
 | 🥉 | [Llandy Riveron Del Risco](https://github.com/Llandy3d) <sub>&#64;Llandy3d</sub> | **5** | #11 |
 | 4 | [Rebo](https://github.com/alessandrorebosio) <sub>&#64;alessandrorebosio</sub> | **4** | #2 |

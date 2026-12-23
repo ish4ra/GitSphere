@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 603</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 605</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/Mazyod"><img src="https://avatars.githubusercontent.com/u/860511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mazyod"><b>Maz</b></a><br><sub>&#64;Mazyod</sub></td>
 <td align="right"><b>208</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -444,38 +444,38 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/uusa35"><img src="https://avatars.githubusercontent.com/u/3815504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uusa35"><b>Usama.Ahmed</b></a><br><sub>&#64;uusa35</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">40</td>
+<td><sub>kuwait</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/Retajalotaibi"><img src="https://avatars.githubusercontent.com/u/63907341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Retajalotaibi"><b>Retaj Alotaibi</b></a><br><sub>&#64;Retajalotaibi</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">35</td>
 <td><sub>kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Yasirres"><img src="https://avatars.githubusercontent.com/u/302602742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yasirres"><b>Yasir Batran</b></a><br><sub>&#64;Yasirres</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">1</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/ralenezi"><img src="https://avatars.githubusercontent.com/u/45825101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ralenezi"><b>Rahaf Alenezi</b></a><br><sub>&#64;ralenezi</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">54</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/Noura-Alquran"><img src="https://avatars.githubusercontent.com/u/77915209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Noura-Alquran"><b>Noura Alquran</b></a><br><sub>&#64;Noura-Alquran</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">52</td>
 <td><sub>Kuwait</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/uusa35"><img src="https://avatars.githubusercontent.com/u/3815504?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uusa35"><b>Usama.Ahmed</b></a><br><sub>&#64;uusa35</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">40</td>
-<td><sub>kuwait</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>

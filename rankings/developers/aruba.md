@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/XBrewyn"><img src="https://avatars.githubusercontent.com/u/42366713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XBrewyn"><b>Brewyn Frederick Espinal Mercado</b></a><br><sub>&#64;XBrewyn</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
@@ -402,56 +402,56 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/cristiansotogarciaxatech"><img src="https://avatars.githubusercontent.com/u/292857994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristiansotogarciaxatech"><b>Cristian Soto Garcia</b></a><br><sub>&#64;cristiansotogarciaxatech</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">4</td>
+<td><sub>Oranjestad, Aruba</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/febrij"><img src="https://avatars.githubusercontent.com/u/111466766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/febrij"><b>Fabianjc</b></a><br><sub>&#64;febrij</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/iaposner"><img src="https://avatars.githubusercontent.com/u/7218140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iaposner"><b>Israel Posner</b></a><br><sub>&#64;iaposner</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/IsabelleLDV"><img src="https://avatars.githubusercontent.com/u/199631011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IsabelleLDV"><b>Isabelle de Vries</b></a><br><sub>&#64;IsabelleLDV</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/johnhodgearuba"><img src="https://avatars.githubusercontent.com/u/242648167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnhodgearuba"><b>John F Hodge</b></a><br><sub>&#64;johnhodgearuba</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Richiwer"><img src="https://avatars.githubusercontent.com/u/113530319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richiwer"><b>Richard wernet</b></a><br><sub>&#64;Richiwer</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>ARUBA</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/sergiomoreta"><img src="https://avatars.githubusercontent.com/u/16885032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sergiomoreta"><b>Sergio Moreta</b></a><br><sub>&#64;sergiomoreta</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Aruba</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
-<td><a href="https://github.com/BrandonFister"><img src="https://avatars.githubusercontent.com/u/29107007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrandonFister"><b>Brandon Fister</b></a><br><sub>&#64;BrandonFister</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Oranjestad, Aruba</sub></td>
-</tr>
-<tr>
 <td align="right">62</td>
-<td><a href="https://github.com/cristiansotogarciaxatech"><img src="https://avatars.githubusercontent.com/u/292857994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristiansotogarciaxatech"><b>Cristian Soto Garcia</b></a><br><sub>&#64;cristiansotogarciaxatech</sub></td>
+<td><a href="https://github.com/BrandonFister"><img src="https://avatars.githubusercontent.com/u/29107007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrandonFister"><b>Brandon Fister</b></a><br><sub>&#64;BrandonFister</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Oranjestad, Aruba</sub></td>

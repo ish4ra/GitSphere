@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 772</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 779</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -675,31 +675,31 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/GmGniap"><img src="https://avatars.githubusercontent.com/u/20846286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GmGniap"><b>GmGniap</b></a><br><sub>&#64;GmGniap</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">76</td>
+<td><sub>Myanmar</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/sithuaung"><img src="https://avatars.githubusercontent.com/u/5352704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sithuaung"><b>Si Thu Aung</b></a><br><sub>&#64;sithuaung</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">40</td>
 <td><sub>Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Thant998"><img src="https://avatars.githubusercontent.com/u/95152361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thant998"><b>Minn Thant</b></a><br><sub>&#64;Thant998</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">28</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/tingmai"><img src="https://avatars.githubusercontent.com/u/29680330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tingmai"><b>tin mai zaw</b></a><br><sub>&#64;tingmai</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">136</td>
 <td><sub>Yangon, Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/GmGniap"><img src="https://avatars.githubusercontent.com/u/20846286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GmGniap"><b>GmGniap</b></a><br><sub>&#64;GmGniap</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">76</td>
-<td><sub>Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>

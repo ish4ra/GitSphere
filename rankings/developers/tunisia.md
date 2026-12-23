@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 814</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/allalakhayri"><img src="https://avatars.githubusercontent.com/u/90345147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allalakhayri"><b>ALLALA Mohamed Khayri</b></a><br><sub>&#64;allalakhayri</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">11</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/jihedkdiss"><img src="https://avatars.githubusercontent.com/u/57290059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jihedkdiss"><b>Jihed Kdiss</b></a><br><sub>&#64;jihedkdiss</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">21</td>
 <td><sub>Tunis, Tunisia</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><a href="https://github.com/allalakhayri"><img src="https://avatars.githubusercontent.com/u/90345147?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allalakhayri"><b>ALLALA Mohamed Khayri</b></a><br><sub>&#64;allalakhayri</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">11</td>
+<td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -802,7 +802,7 @@
 | 168 | [Ahmed Amine Doudech](https://github.com/JustPowerful) <sub>&#64;JustPowerful</sub> | **86** | 69 | <sub>Tunisia, Sousse</sub> |
 | 169 | [Oussama Hamdi](https://github.com/Oussama-hamdi) <sub>&#64;Oussama-hamdi</sub> | **86** | 45 | <sub>Tunisia</sub> |
 | 170 | [Hamza Souidi](https://github.com/imohag9) <sub>&#64;imohag9</sub> | **85** | 31 | <sub>Tunis,Tunisia</sub> |
-| 171 | [Ayoub Amer](https://github.com/ayoubbuoya) <sub>&#64;ayoubbuoya</sub> | **84** | 99 | <sub>Tunisia</sub> |
+| 171 | [Ayoub Amer](https://github.com/ayoubbuoya) <sub>&#64;ayoubbuoya</sub> | **83** | 99 | <sub>Tunisia</sub> |
 | 172 | [Mohamed Aymen](https://github.com/kernel64) <sub>&#64;kernel64</sub> | **82** | 50 | <sub>Tunisia</sub> |
 | 173 | [Oussema Sahbeni](https://github.com/Oussemasahbeni) <sub>&#64;Oussemasahbeni</sub> | **81** | 73 | <sub>Tunis, Tunisia</sub> |
 | 174 | [NourKaroui](https://github.com/nour-karoui) <sub>&#64;nour-karoui</sub> | **81** | 47 | <sub>Tunisia</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,279 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,307 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

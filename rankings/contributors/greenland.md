@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GL.json">JSON</a>
 
 </div>
 
@@ -26,7 +26,7 @@
 <tbody>
 <tr>
 <td align="right">🥇</td>
-<td><a href="https://github.com/sgoggins"><img src="https://avatars.githubusercontent.com/u/379847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgoggins"><b>Sean P. Goggins</b></a><br><sub>&#64;sgoggins · 201 followers</sub></td>
+<td><a href="https://github.com/sgoggins"><img src="https://avatars.githubusercontent.com/u/379847?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sgoggins"><b>Sean P. Goggins</b></a><br><sub>&#64;sgoggins · 202 followers</sub></td>
 <td align="right"><b>2,079</b></td>
 <td align="right">1,735</td>
 <td align="right">209</td>

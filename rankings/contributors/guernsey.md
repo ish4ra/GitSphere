@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GG.json">JSON</a>
 
 </div>
 
@@ -72,15 +72,15 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/AimeeJATDev"><img src="https://avatars.githubusercontent.com/u/114760316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AimeeJATDev"><b>Aimee Taylor</b></a><br><sub>&#64;AimeeJATDev · 0 followers</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">31</td>
+<td align="right"><b>109</b></td>
+<td align="right">34</td>
 <td align="right">73</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/RicLeP"><img src="https://avatars.githubusercontent.com/u/19726976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicLeP"><b>Ric Le Poidevin</b></a><br><sub>&#64;RicLeP · 16 followers</sub></td>
+<td><a href="https://github.com/RicLeP"><img src="https://avatars.githubusercontent.com/u/19726976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RicLeP"><b>Ric Le Poidevin</b></a><br><sub>&#64;RicLeP · 17 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">62</td>
 <td align="right">33</td>
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/DigeratiDesign"><img src="https://avatars.githubusercontent.com/u/127671144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DigeratiDesign"><b>Digerati</b></a><br><sub>&#64;DigeratiDesign · 0 followers</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">66</td>
+<td align="right"><b>70</b></td>
+<td align="right">67</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>

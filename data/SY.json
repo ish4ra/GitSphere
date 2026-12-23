@@ -5,7 +5,7 @@
 "country": {"code":"SY","name":"Syria","slug":"syria"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":24,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":102,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":30,"terms":136,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":24,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":102,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":33,"terms":136,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOPz62BQ","name":"Agentic-Design-Patterns","nameWithOwner":"evoiz/Agentic-Design-Patterns","url":"https://github.com/evoiz/Agentic-Design-Patterns","description":null,"stars":4270,"forks":655,"primaryLanguage":"Jupyter Notebook","license":null,"createdAt":"2025-09-21T07:22:50Z","pushedAt":"2026-07-24T14:23:04Z","archived":false,"owner":{"login":"evoiz","name":"Elias Al-bittar","type":"User","url":"https://github.com/evoiz","location":"Homs, Syria","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkzNjE3NTA1MDg=","name":"mkv-muxing-batch-gui","nameWithOwner":"yaser01/mkv-muxing-batch-gui","url":"https://github.com/yaser01/mkv-muxing-batch-gui","description":"App to muxing videos with audios/subtitles with so many options!","stars":668,"forks":46,"primaryLanguage":"Python","license":{"spdxId":"GPL-2.0"},"createdAt":"2021-04-26T12:57:26Z","pushedAt":"2024-01-17T09:20:10Z","archived":false,"owner":{"login":"yaser01","name":"Yasser Milato","type":"User","url":"https://github.com/yaser01","location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOJ-G-7w","name":"SchoolMate-Dashboard","nameWithOwner":"Yassin522/SchoolMate-Dashboard","url":"https://github.com/Yassin522/SchoolMate-Dashboard","description":"School Management System, The project is an Flutter application for the student, teacher and parents and also admin panel for the administration to control all…","stars":24,"forks":10,"primaryLanguage":"Dart","license":null,"createdAt":"2023-07-21T10:59:35Z","pushedAt":"2023-07-22T05:52:43Z","archived":false,"owner":{"login":"Yassin522","name":"Yassin Abdulmahdi","type":"User","url":"https://github.com/Yassin522","location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOGr4tPQ","name":"Hotel-Management-System","nameWithOwner":"Syrian-Open-Source/Hotel-Management-System","url":"https://github.com/Syrian-Open-Source/Hotel-Management-System","description":"Our online Hotel Management System is a web application. This system was developed to automate day to day activity of a Hotel. It will help you to have more te…","stars":24,"forks":6,"primaryLanguage":"PHP","license":null,"createdAt":"2022-01-16T20:56:23Z","pushedAt":"2022-03-15T20:21:31Z","archived":false,"owner":{"login":"Syrian-Open-Source","name":"Syrian Open Source","type":"Organization","url":"https://github.com/Syrian-Open-Source","location":"Syria","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "cda476794793f39d",
-"updatedAt": "2026-12-23T16:17:21.050Z",
+"contentHash": "d6316060d8bdd89c",
+"updatedAt": "2026-12-23T18:19:01.000Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-23T16:17:21.050Z"
+"generatedAt": "2026-12-23T18:19:01.000Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"ZM","name":"Zambia","slug":"zambia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":10,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":32,"terms":83,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":10,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":90,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":34,"terms":83,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyMTUzOTA4NzY=","name":"CommunityWriterPrograms","nameWithOwner":"malgamves/CommunityWriterPrograms","url":"https://github.com/malgamves/CommunityWriterPrograms","description":"A list of Developer Community Writer Programs","stars":4217,"forks":747,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2019-10-15T20:30:34Z","pushedAt":"2026-07-31T10:02:13Z","archived":false,"owner":{"login":"malgamves","name":"Daniel Madalitso Phiri","type":"User","url":"https://github.com/malgamves","location":"Lusaka, Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOMSrmPQ","name":"ui","nameWithOwner":"kampsy/ui","url":"https://github.com/kampsy/ui","description":"A Svelte 5 UI component library, inspired by Vercel's Geist, thoughtfully designed to deliver consistent and cohesive web experiences.","stars":292,"forks":8,"primaryLanguage":"Svelte","license":{"spdxId":"MIT"},"createdAt":"2024-07-06T08:43:45Z","pushedAt":"2026-12-11T02:42:49Z","archived":false,"owner":{"login":"kampsy","name":"kampsy","type":"User","url":"https://github.com/kampsy","location":"Zambia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOGmlSkA","name":"JacobChikwanda","nameWithOwner":"JacobChikwanda/JacobChikwanda","url":"https://github.com/JacobChikwanda/JacobChikwanda","description":"Config files for my GitHub profile.","stars":10,"forks":1,"primaryLanguage":null,"license":null,"createdAt":"2021-12-30T15:15:37Z","pushedAt":"2024-02-13T15:18:53Z","archived":false,"owner":{"login":"JacobChikwanda","name":"Jacob Chikwanda","type":"User","url":"https://github.com/JacobChikwanda","location":"Zambia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOGF4i3Q","name":"toDoList","nameWithOwner":"chaw-bot/toDoList","url":"https://github.com/chaw-bot/toDoList","description":"A to-do list app, enables users to add tasks, edit tasks, cross out tasks and delete tasks","stars":10,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2021-09-21T13:03:04Z","pushedAt":"2021-10-01T00:37:19Z","archived":false,"owner":{"login":"chaw-bot","name":"Chawanzi Ng'uni","type":"User","url":"https://github.com/chaw-bot","location":"Lusaka, Zambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "0b1c89d5ab1b874b",
-"updatedAt": "2026-12-23T17:01:22.540Z",
+"contentHash": "f3075db7e892cad9",
+"updatedAt": "2026-12-23T18:19:01.000Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-23T17:01:22.540Z"
+"generatedAt": "2026-12-23T18:19:01.000Z"
 }

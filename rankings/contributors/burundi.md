@@ -522,9 +522,9 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/Dahl23"><img src="https://avatars.githubusercontent.com/u/140157630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dahl23"><b>Dahl NDAYISENGA</b></a><br><sub>&#64;Dahl23 · 5 followers</sub></td>
-<td align="right"><b>75</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">59</td>
-<td align="right">3</td>
+<td align="right">2</td>
 <td align="right">4</td>
 <td align="right">0</td>
 </tr>

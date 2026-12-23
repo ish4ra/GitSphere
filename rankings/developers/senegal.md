@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -73,24 +73,24 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takanome-dev"><b>El Hadji Malick Seck</b></a><br><sub>&#64;takanome-dev</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">140</td>
-<td><sub>Dakar, Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/PapiHack"><img src="https://avatars.githubusercontent.com/u/26209571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PapiHack"><b>Meissa (Papi) Mbaye</b></a><br><sub>&#64;PapiHack</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">110</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">9</td>
 <td><a href="https://github.com/MedouneSGB"><img src="https://avatars.githubusercontent.com/u/40875400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MedouneSGB"><b>Médoune Siby Georges Baldé</b></a><br><sub>&#64;MedouneSGB</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">84</td>
 <td><sub>Dakar</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takanome-dev"><b>El Hadji Malick Seck</b></a><br><sub>&#64;takanome-dev</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">141</td>
+<td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,884 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 50 of 124 in round 1.
+- Organizations are excluded. 1,885 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 53 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

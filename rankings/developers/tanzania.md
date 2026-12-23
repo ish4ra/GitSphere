@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -811,12 +811,12 @@
 | 177 | [Nancy Victor](https://github.com/navish) <sub>&#64;navish</sub> | **43** | 46 | <sub>Dar es Salaam Tanzania</sub> |
 | 178 | [trm](https://github.com/tr1ms) <sub>&#64;tr1ms</sub> | **43** | 13 | <sub>Dar es Salaam, Tanzania</sub> |
 | 179 | [Eliah Mbwilo](https://github.com/Eliah7) <sub>&#64;Eliah7</sub> | **42** | 103 | <sub>Dar es salaam, Tanzania</sub> |
-| 180 | [BernardMasika](https://github.com/BernardMasika) <sub>&#64;BernardMasika</sub> | **42** | 82 | <sub>Tanzania</sub> |
-| 181 | [Isaya Mollel](https://github.com/issyzac) <sub>&#64;issyzac</sub> | **42** | 67 | <sub>Dar es Salaam</sub> |
-| 182 | [Joseph Daudi](https://github.com/josedaudi) <sub>&#64;josedaudi</sub> | **42** | 56 | <sub>Tanzania</sub> |
-| 183 | [James Mushi](https://github.com/itsmushi) <sub>&#64;itsmushi</sub> | **42** | 52 | <sub>Dar es Salaam, Tanzania</sub> |
-| 184 | [Adam Beleko](https://github.com/BossBele) <sub>&#64;BossBele</sub> | **42** | 48 | <sub>Tanzania</sub> |
-| 185 | [ajmaljs](https://github.com/Ajmalleonard) <sub>&#64;Ajmalleonard</sub> | **41** | 86 | <sub>Dar es salaam</sub> |
+| 180 | [Isaya Mollel](https://github.com/issyzac) <sub>&#64;issyzac</sub> | **42** | 67 | <sub>Dar es Salaam</sub> |
+| 181 | [Joseph Daudi](https://github.com/josedaudi) <sub>&#64;josedaudi</sub> | **42** | 56 | <sub>Tanzania</sub> |
+| 182 | [James Mushi](https://github.com/itsmushi) <sub>&#64;itsmushi</sub> | **42** | 52 | <sub>Dar es Salaam, Tanzania</sub> |
+| 183 | [Adam Beleko](https://github.com/BossBele) <sub>&#64;BossBele</sub> | **42** | 48 | <sub>Tanzania</sub> |
+| 184 | [ajmaljs](https://github.com/Ajmalleonard) <sub>&#64;Ajmalleonard</sub> | **41** | 86 | <sub>Dar es salaam</sub> |
+| 185 | [BernardMasika](https://github.com/BernardMasika) <sub>&#64;BernardMasika</sub> | **41** | 82 | <sub>Tanzania</sub> |
 | 186 | [&#95;running&#95;program](https://github.com/KaReeeeeeeeEM) <sub>&#64;KaReeeeeeeeEM</sub> | **41** | 73 | <sub>Dar-es-salaam, Tanzania</sub> |
 | 187 | [Michael Hudson Nkotagu](https://github.com/m453h) <sub>&#64;m453h</sub> | **41** | 46 | <sub>Tanzania</sub> |
 | 188 | [Medson Naftali](https://github.com/devmedtz) <sub>&#64;devmedtz</sub> | **41** | 45 | <sub>Tanzania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,073 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,138 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 14 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/jigmeloday"><img src="https://avatars.githubusercontent.com/u/90403145?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jigmeloday"><b>Jigme Lodey</b></a><br><sub>&#64;jigmeloday · 45 followers</sub></td>
-<td align="right"><b>338</b></td>
-<td align="right">319</td>
+<td align="right"><b>323</b></td>
+<td align="right">304</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/ChimiGit"><img src="https://avatars.githubusercontent.com/u/86051257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChimiGit"><b>Chimi Tshering</b></a><br><sub>&#64;ChimiGit · 1 followers</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">185</td>
+<td align="right"><b>184</b></td>
+<td align="right">181</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

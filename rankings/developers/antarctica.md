@@ -388,24 +388,24 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/BackMountainDevil"><img src="https://avatars.githubusercontent.com/u/59185302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BackMountainDevil"><b>Kearney</b></a><br><sub>&#64;BackMountainDevil</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">75</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/BlueMystical"><img src="https://avatars.githubusercontent.com/u/10116951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlueMystical"><b>BlueMystic</b></a><br><sub>&#64;BlueMystical</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">21</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/jspaleta"><img src="https://avatars.githubusercontent.com/u/39937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jspaleta"><b>Jef Spaleta</b></a><br><sub>&#64;jspaleta</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">134</td>
 <td><sub>Somewhere in Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/BackMountainDevil"><img src="https://avatars.githubusercontent.com/u/59185302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BackMountainDevil"><b>Kearney</b></a><br><sub>&#64;BackMountainDevil</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">75</td>
+<td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -771,21 +771,21 @@
 | 137 | [Lukas Pavlicek](https://github.com/Lukasisnot) <sub>&#64;Lukasisnot</sub> | **8** | 21 | <sub>Antarctica</sub> |
 | 138 | [Mörgæsis](https://github.com/morgaesis) <sub>&#64;morgaesis</sub> | **8** | 19 | <sub>Antarctica</sub> |
 | 139 | [Direnta](https://github.com/Direnta) <sub>&#64;Direnta</sub> | **8** | 13 | <sub>Antarctica</sub> |
-| 140 | [SuFl](https://github.com/SuFl3770) <sub>&#64;SuFl3770</sub> | **8** | 8 | <sub>Antarctica</sub> |
-| 141 | [Git Leaked](https://github.com/GitLeaked) <sub>&#64;GitLeaked</sub> | **8** | 2 | <sub>Antarctica</sub> |
-| 142 | [Garrick M. Affe Hochmann](https://github.com/M1chaelpH) <sub>&#64;M1chaelpH</sub> | **8** | 0 | <sub>Antarctica</sub> |
-| 143 | [Mario Tamargo Sanz](https://github.com/MarioTamargo) <sub>&#64;MarioTamargo</sub> | **8** | 0 | <sub>Antártida</sub> |
-| 144 | [Allen Chrisso Dhas](https://github.com/allencdhas) <sub>&#64;allencdhas</sub> | **7** | 51 | <sub>Antarctica</sub> |
-| 145 | [Hendursaga](https://github.com/hendursaga) <sub>&#64;hendursaga</sub> | **7** | 47 | <sub>Antarctica</sub> |
-| 146 | [Narogong Guy](https://github.com/cilegordev) <sub>&#64;cilegordev</sub> | **7** | 27 | <sub>Davis Station</sub> |
-| 147 | [Mr04](https://github.com/DrgxByteZone) <sub>&#64;DrgxByteZone</sub> | **7** | 27 | <sub>Antarctica</sub> |
-| 148 | [aismai](https://github.com/aismai) <sub>&#64;aismai</sub> | **7** | 26 | <sub>Antarctica</sub> |
-| 149 | [Troy Zhongyi Learning](https://github.com/zhang-zhongyi) <sub>&#64;zhang-zhongyi</sub> | **7** | 20 | <sub>Vinson Massif, Antarctica</sub> |
-| 150 | [Rijalou-Llah](https://github.com/Rijalou-Llah) <sub>&#64;Rijalou-Llah</sub> | **7** | 18 | <sub>Antarctica</sub> |
-| 151 | [Christopher Chang](https://github.com/George-102) <sub>&#64;George-102</sub> | **7** | 14 | <sub>Antarctica</sub> |
-| 152 | [whystars](https://github.com/whystars) <sub>&#64;whystars</sub> | **7** | 11 | <sub>Antarctica</sub> |
-| 153 | [Infinityvy](https://github.com/Infinityvy) <sub>&#64;Infinityvy</sub> | **7** | 10 | <sub>Antarctica</sub> |
-| 154 | [Davide Scheriani](https://github.com/DigitalVanilla) <sub>&#64;DigitalVanilla</sub> | **7** | 9 | <sub>Antarctica</sub> |
+| 140 | [Davide Scheriani](https://github.com/DigitalVanilla) <sub>&#64;DigitalVanilla</sub> | **8** | 9 | <sub>Antarctica</sub> |
+| 141 | [SuFl](https://github.com/SuFl3770) <sub>&#64;SuFl3770</sub> | **8** | 8 | <sub>Antarctica</sub> |
+| 142 | [Git Leaked](https://github.com/GitLeaked) <sub>&#64;GitLeaked</sub> | **8** | 2 | <sub>Antarctica</sub> |
+| 143 | [Garrick M. Affe Hochmann](https://github.com/M1chaelpH) <sub>&#64;M1chaelpH</sub> | **8** | 0 | <sub>Antarctica</sub> |
+| 144 | [Mario Tamargo Sanz](https://github.com/MarioTamargo) <sub>&#64;MarioTamargo</sub> | **8** | 0 | <sub>Antártida</sub> |
+| 145 | [Allen Chrisso Dhas](https://github.com/allencdhas) <sub>&#64;allencdhas</sub> | **7** | 51 | <sub>Antarctica</sub> |
+| 146 | [Hendursaga](https://github.com/hendursaga) <sub>&#64;hendursaga</sub> | **7** | 47 | <sub>Antarctica</sub> |
+| 147 | [Narogong Guy](https://github.com/cilegordev) <sub>&#64;cilegordev</sub> | **7** | 27 | <sub>Davis Station</sub> |
+| 148 | [Mr04](https://github.com/DrgxByteZone) <sub>&#64;DrgxByteZone</sub> | **7** | 27 | <sub>Antarctica</sub> |
+| 149 | [aismai](https://github.com/aismai) <sub>&#64;aismai</sub> | **7** | 26 | <sub>Antarctica</sub> |
+| 150 | [Troy Zhongyi Learning](https://github.com/zhang-zhongyi) <sub>&#64;zhang-zhongyi</sub> | **7** | 20 | <sub>Vinson Massif, Antarctica</sub> |
+| 151 | [Rijalou-Llah](https://github.com/Rijalou-Llah) <sub>&#64;Rijalou-Llah</sub> | **7** | 18 | <sub>Antarctica</sub> |
+| 152 | [Christopher Chang](https://github.com/George-102) <sub>&#64;George-102</sub> | **7** | 14 | <sub>Antarctica</sub> |
+| 153 | [whystars](https://github.com/whystars) <sub>&#64;whystars</sub> | **7** | 11 | <sub>Antarctica</sub> |
+| 154 | [Infinityvy](https://github.com/Infinityvy) <sub>&#64;Infinityvy</sub> | **7** | 10 | <sub>Antarctica</sub> |
 | 155 | [Carlos Verbelen](https://github.com/Atrahasis369) <sub>&#64;Atrahasis369</sub> | **7** | 7 | <sub>Antarctica</sub> |
 | 156 | [Yi Wang](https://github.com/qwertyuyl) <sub>&#64;qwertyuyl</sub> | **7** | 7 | <sub>南极洲</sub> |
 | 157 | [biodag](https://github.com/biodag) <sub>&#64;biodag</sub> | **7** | 5 | <sub>The People&#39;s Technocracy of Ant…</sub> |
@@ -857,31 +857,31 @@
 | 223 | [Shirika](https://github.com/KeikoAyano) <sub>&#64;KeikoAyano</sub> | **4** | 15 | <sub>Antarctica</sub> |
 | 224 | [𝗩𝗸𝗿𝗺 · 𝗨𝗻𝗸𝗻𝗼𝘄𝗻](https://github.com/sirvkrm) <sub>&#64;sirvkrm</sub> | **4** | 11 | <sub>Penguin 🐧 valley, Antarctica</sub> |
 | 225 | [chimmus](https://github.com/chimmus) <sub>&#64;chimmus</sub> | **4** | 8 | <sub>antarctica</sub> |
-| 226 | [Yinuo](https://github.com/guoyinuo2012) <sub>&#64;guoyinuo2012</sub> | **4** | 8 | <sub>Antarctica</sub> |
-| 227 | [BackOnTruck](https://github.com/BackOnTruck) <sub>&#64;BackOnTruck</sub> | **4** | 7 | <sub>Antarctica</sub> |
-| 228 | [CookingCanadian](https://github.com/CookingCanadian) <sub>&#64;CookingCanadian</sub> | **4** | 6 | <sub>North of Antarctica</sub> |
-| 229 | [сензи](https://github.com/senzifox) <sub>&#64;senzifox</sub> | **4** | 6 | <sub>Antarctica</sub> |
-| 230 | [0xDDoS](https://github.com/ddos-revenge) <sub>&#64;ddos-revenge</sub> | **4** | 5 | <sub>Antarctica</sub> |
-| 231 | [Optiplex](https://github.com/Dell4life) <sub>&#64;Dell4life</sub> | **4** | 5 | <sub>Antarctica!</sub> |
-| 232 | [Serg](https://github.com/serjgama) <sub>&#64;serjgama</sub> | **4** | 5 | <sub>Antarctica</sub> |
-| 233 | [Yushum](https://github.com/yushum) <sub>&#64;yushum</sub> | **4** | 5 | <sub>Antarctica</sub> |
-| 234 | [João Victor Martins Deamo](https://github.com/BatataRaiz) <sub>&#64;BatataRaiz</sub> | **4** | 3 | <sub>Antarctica</sub> |
-| 235 | [MinionDLC](https://github.com/MinionDLC) <sub>&#64;MinionDLC</sub> | **4** | 3 | <sub>Antarctica, Earth</sub> |
-| 236 | [Seagram](https://github.com/0xseagram) <sub>&#64;0xseagram</sub> | **4** | 2 | <sub>Antarctica</sub> |
-| 237 | [asvira](https://github.com/hjannu) <sub>&#64;hjannu</sub> | **4** | 2 | <sub>Antarctica</sub> |
-| 238 | [Aiguo Zhao](https://github.com/AiguoZhao-Tongji) <sub>&#64;AiguoZhao-Tongji</sub> | **4** | 1 | <sub>Antarctica</sub> |
-| 239 | [ml4cryo](https://github.com/ml4cryo) <sub>&#64;ml4cryo</sub> | **4** | 1 | <sub>Antarctica</sub> |
-| 240 | [Yu1412](https://github.com/Yu1412) <sub>&#64;Yu1412</sub> | **4** | 1 | <sub>Antarctica</sub> |
-| 241 | [Luther](https://github.com/blockswords-luther) <sub>&#64;blockswords-luther</sub> | **4** | 0 | <sub>Antarctica</sub> |
-| 242 | [FantaX1911](https://github.com/FantaX1911) <sub>&#64;FantaX1911</sub> | **4** | 0 | <sub>Antarctica</sub> |
-| 243 | [Simon](https://github.com/imjiangjun) <sub>&#64;imjiangjun</sub> | **4** | 0 | <sub>Antarctica</sub> |
-| 244 | [JayneMudder](https://github.com/JayneMudder) <sub>&#64;JayneMudder</sub> | **4** | 0 | <sub>Antarctica</sub> |
-| 245 | [keysyy](https://github.com/Keysyy) <sub>&#64;Keysyy</sub> | **4** | 0 | <sub>Antarctica</sub> |
-| 246 | [lasczki](https://github.com/lasczki) <sub>&#64;lasczki</sub> | **4** | 0 | <sub>Antarctica</sub> |
-| 247 | [Stephen Barrack](https://github.com/sbarrack2) <sub>&#64;sbarrack2</sub> | **4** | 0 | <sub>Antarctica</sub> |
-| 248 | [Noah](https://github.com/fengxiaocan) <sub>&#64;fengxiaocan</sub> | **3** | 86 | <sub>Antarctica</sub> |
-| 249 | [Mike](https://github.com/libxmike) <sub>&#64;libxmike</sub> | **3** | 79 | <sub>Antarctica</sub> |
-| 250 | [Penguin](https://github.com/PenguinDOOM) <sub>&#64;PenguinDOOM</sub> | **3** | 46 | <sub>Antarctica, Discord, VRChat</sub> |
+| 226 | [BackOnTruck](https://github.com/BackOnTruck) <sub>&#64;BackOnTruck</sub> | **4** | 7 | <sub>Antarctica</sub> |
+| 227 | [CookingCanadian](https://github.com/CookingCanadian) <sub>&#64;CookingCanadian</sub> | **4** | 6 | <sub>North of Antarctica</sub> |
+| 228 | [сензи](https://github.com/senzifox) <sub>&#64;senzifox</sub> | **4** | 6 | <sub>Antarctica</sub> |
+| 229 | [0xDDoS](https://github.com/ddos-revenge) <sub>&#64;ddos-revenge</sub> | **4** | 5 | <sub>Antarctica</sub> |
+| 230 | [Optiplex](https://github.com/Dell4life) <sub>&#64;Dell4life</sub> | **4** | 5 | <sub>Antarctica!</sub> |
+| 231 | [Serg](https://github.com/serjgama) <sub>&#64;serjgama</sub> | **4** | 5 | <sub>Antarctica</sub> |
+| 232 | [Yushum](https://github.com/yushum) <sub>&#64;yushum</sub> | **4** | 5 | <sub>Antarctica</sub> |
+| 233 | [João Victor Martins Deamo](https://github.com/BatataRaiz) <sub>&#64;BatataRaiz</sub> | **4** | 3 | <sub>Antarctica</sub> |
+| 234 | [MinionDLC](https://github.com/MinionDLC) <sub>&#64;MinionDLC</sub> | **4** | 3 | <sub>Antarctica, Earth</sub> |
+| 235 | [Seagram](https://github.com/0xseagram) <sub>&#64;0xseagram</sub> | **4** | 2 | <sub>Antarctica</sub> |
+| 236 | [asvira](https://github.com/hjannu) <sub>&#64;hjannu</sub> | **4** | 2 | <sub>Antarctica</sub> |
+| 237 | [Aiguo Zhao](https://github.com/AiguoZhao-Tongji) <sub>&#64;AiguoZhao-Tongji</sub> | **4** | 1 | <sub>Antarctica</sub> |
+| 238 | [ml4cryo](https://github.com/ml4cryo) <sub>&#64;ml4cryo</sub> | **4** | 1 | <sub>Antarctica</sub> |
+| 239 | [Yu1412](https://github.com/Yu1412) <sub>&#64;Yu1412</sub> | **4** | 1 | <sub>Antarctica</sub> |
+| 240 | [Luther](https://github.com/blockswords-luther) <sub>&#64;blockswords-luther</sub> | **4** | 0 | <sub>Antarctica</sub> |
+| 241 | [FantaX1911](https://github.com/FantaX1911) <sub>&#64;FantaX1911</sub> | **4** | 0 | <sub>Antarctica</sub> |
+| 242 | [Simon](https://github.com/imjiangjun) <sub>&#64;imjiangjun</sub> | **4** | 0 | <sub>Antarctica</sub> |
+| 243 | [JayneMudder](https://github.com/JayneMudder) <sub>&#64;JayneMudder</sub> | **4** | 0 | <sub>Antarctica</sub> |
+| 244 | [keysyy](https://github.com/Keysyy) <sub>&#64;Keysyy</sub> | **4** | 0 | <sub>Antarctica</sub> |
+| 245 | [lasczki](https://github.com/lasczki) <sub>&#64;lasczki</sub> | **4** | 0 | <sub>Antarctica</sub> |
+| 246 | [Stephen Barrack](https://github.com/sbarrack2) <sub>&#64;sbarrack2</sub> | **4** | 0 | <sub>Antarctica</sub> |
+| 247 | [Noah](https://github.com/fengxiaocan) <sub>&#64;fengxiaocan</sub> | **3** | 86 | <sub>Antarctica</sub> |
+| 248 | [Mike](https://github.com/libxmike) <sub>&#64;libxmike</sub> | **3** | 79 | <sub>Antarctica</sub> |
+| 249 | [Penguin](https://github.com/PenguinDOOM) <sub>&#64;PenguinDOOM</sub> | **3** | 46 | <sub>Antarctica, Discord, VRChat</sub> |
+| 250 | [Joel Cato](https://github.com/joelcato) <sub>&#64;joelcato</sub> | **3** | 23 | <sub>Northern Antarctica</sub> |
 
 </details>
 
@@ -890,27 +890,27 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Joel Cato](https://github.com/joelcato) <sub>&#64;joelcato</sub> | **3** | 23 | <sub>Northern Antarctica</sub> |
-| 252 | [Mister Wonderfulness](https://github.com/mrwonderfulness) <sub>&#64;mrwonderfulness</sub> | **3** | 23 | <sub>Antarctica</sub> |
-| 253 | [Friday](https://github.com/synttx) <sub>&#64;synttx</sub> | **3** | 23 | <sub>Antarctica</sub> |
-| 254 | [beginner137](https://github.com/beginner137) <sub>&#64;beginner137</sub> | **3** | 22 | <sub>Antarctica</sub> |
-| 255 | [Tejas Acharya](https://github.com/tej-88) <sub>&#64;tej-88</sub> | **3** | 22 | <sub>Antarctica</sub> |
-| 256 | [4PiR2](https://github.com/4PiR2) <sub>&#64;4PiR2</sub> | **3** | 20 | <sub>Antarctica</sub> |
-| 257 | [Anatoly](https://github.com/pan7ae) <sub>&#64;pan7ae</sub> | **3** | 20 | <sub>Antarctica</sub> |
-| 258 | [Zachary Hobbs](https://github.com/Zachnad0) <sub>&#64;Zachnad0</sub> | **3** | 20 | <sub>Antarctica</sub> |
-| 259 | [Gabe Fernando](https://github.com/Campones76) <sub>&#64;Campones76</sub> | **3** | 18 | <sub>Antarctica</sub> |
-| 260 | [GeonoTRON2000](https://github.com/GeonoTRON2000) <sub>&#64;GeonoTRON2000</sub> | **3** | 16 | <sub>Skillage Village, Antarctica</sub> |
-| 261 | [alvin](https://github.com/blahblahson) <sub>&#64;blahblahson</sub> | **3** | 15 | <sub>Antarctica</sub> |
-| 262 | [Leonel Unknown](https://github.com/leonel11) <sub>&#64;leonel11</sub> | **3** | 15 | <sub>Earth, Antarctica</sub> |
-| 263 | [Ruadhan](https://github.com/RU4DH4N) <sub>&#64;RU4DH4N</sub> | **3** | 15 | <sub>Antarctica</sub> |
-| 264 | [Shigure](https://github.com/Chrise2024) <sub>&#64;Chrise2024</sub> | **3** | 14 | <sub>Antarctica</sub> |
-| 265 | [CuteTux](https://github.com/cutetux) <sub>&#64;cutetux</sub> | **3** | 13 | <sub>Antarctica ;)</sub> |
-| 266 | [Jin Haoxian](https://github.com/jackjinhx) <sub>&#64;jackjinhx</sub> | **3** | 13 | <sub>Antarctica</sub> |
-| 267 | [Raphael](https://github.com/Schlaumra) <sub>&#64;Schlaumra</sub> | **3** | 11 | <sub>Antarctica</sub> |
-| 268 | [Multyply](https://github.com/bloker0000) <sub>&#64;bloker0000</sub> | **3** | 10 | <sub>Antarctica</sub> |
-| 269 | [CJ-Cate](https://github.com/CJ-Cate) <sub>&#64;CJ-Cate</sub> | **3** | 10 | <sub>Antarctica</sub> |
-| 270 | [ShinanSky](https://github.com/ShinanSky) <sub>&#64;ShinanSky</sub> | **3** | 9 | <sub>Antarctica</sub> |
-| 271 | [Daedalus-code](https://github.com/Daedalus-code) <sub>&#64;Daedalus-code</sub> | **3** | 8 | <sub>Antarctica</sub> |
+| 251 | [Mister Wonderfulness](https://github.com/mrwonderfulness) <sub>&#64;mrwonderfulness</sub> | **3** | 23 | <sub>Antarctica</sub> |
+| 252 | [Friday](https://github.com/synttx) <sub>&#64;synttx</sub> | **3** | 23 | <sub>Antarctica</sub> |
+| 253 | [beginner137](https://github.com/beginner137) <sub>&#64;beginner137</sub> | **3** | 22 | <sub>Antarctica</sub> |
+| 254 | [Tejas Acharya](https://github.com/tej-88) <sub>&#64;tej-88</sub> | **3** | 22 | <sub>Antarctica</sub> |
+| 255 | [4PiR2](https://github.com/4PiR2) <sub>&#64;4PiR2</sub> | **3** | 20 | <sub>Antarctica</sub> |
+| 256 | [Anatoly](https://github.com/pan7ae) <sub>&#64;pan7ae</sub> | **3** | 20 | <sub>Antarctica</sub> |
+| 257 | [Zachary Hobbs](https://github.com/Zachnad0) <sub>&#64;Zachnad0</sub> | **3** | 20 | <sub>Antarctica</sub> |
+| 258 | [Gabe Fernando](https://github.com/Campones76) <sub>&#64;Campones76</sub> | **3** | 18 | <sub>Antarctica</sub> |
+| 259 | [GeonoTRON2000](https://github.com/GeonoTRON2000) <sub>&#64;GeonoTRON2000</sub> | **3** | 16 | <sub>Skillage Village, Antarctica</sub> |
+| 260 | [alvin](https://github.com/blahblahson) <sub>&#64;blahblahson</sub> | **3** | 15 | <sub>Antarctica</sub> |
+| 261 | [Leonel Unknown](https://github.com/leonel11) <sub>&#64;leonel11</sub> | **3** | 15 | <sub>Earth, Antarctica</sub> |
+| 262 | [Ruadhan](https://github.com/RU4DH4N) <sub>&#64;RU4DH4N</sub> | **3** | 15 | <sub>Antarctica</sub> |
+| 263 | [Shigure](https://github.com/Chrise2024) <sub>&#64;Chrise2024</sub> | **3** | 14 | <sub>Antarctica</sub> |
+| 264 | [CuteTux](https://github.com/cutetux) <sub>&#64;cutetux</sub> | **3** | 13 | <sub>Antarctica ;)</sub> |
+| 265 | [Jin Haoxian](https://github.com/jackjinhx) <sub>&#64;jackjinhx</sub> | **3** | 13 | <sub>Antarctica</sub> |
+| 266 | [Raphael](https://github.com/Schlaumra) <sub>&#64;Schlaumra</sub> | **3** | 11 | <sub>Antarctica</sub> |
+| 267 | [Multyply](https://github.com/bloker0000) <sub>&#64;bloker0000</sub> | **3** | 10 | <sub>Antarctica</sub> |
+| 268 | [CJ-Cate](https://github.com/CJ-Cate) <sub>&#64;CJ-Cate</sub> | **3** | 10 | <sub>Antarctica</sub> |
+| 269 | [ShinanSky](https://github.com/ShinanSky) <sub>&#64;ShinanSky</sub> | **3** | 9 | <sub>Antarctica</sub> |
+| 270 | [Daedalus-code](https://github.com/Daedalus-code) <sub>&#64;Daedalus-code</sub> | **3** | 8 | <sub>Antarctica</sub> |
+| 271 | [Yinuo](https://github.com/guoyinuo2012) <sub>&#64;guoyinuo2012</sub> | **3** | 8 | <sub>Antarctica</sub> |
 | 272 | [Final](https://github.com/yourfinalmemory) <sub>&#64;yourfinalmemory</sub> | **3** | 8 | <sub>Antarctica</sub> |
 | 273 | [AxeOne](https://github.com/axeonee) <sub>&#64;axeonee</sub> | **3** | 7 | <sub>Antarctica</sub> |
 | 274 | [YOUSEFX13](https://github.com/YOUSEFX13) <sub>&#64;YOUSEFX13</sub> | **3** | 7 | <sub>Antarctica</sub> |
@@ -1668,10 +1668,10 @@
 | :-- | --: | :-- | :-- |
 | 南极洲 | 8 | ████████ | #156 <a href="https://github.com/qwertyuyl">&#64;qwertyuyl</a> |
 | Antartika | 7 | ███████ | #21 <a href="https://github.com/Amriez">&#64;Amriez</a> |
-| Antártida | 5 | █████ | #143 <a href="https://github.com/MarioTamargo">&#64;MarioTamargo</a> |
+| Antártida | 5 | █████ | #144 <a href="https://github.com/MarioTamargo">&#64;MarioTamargo</a> |
 | Antarktika | 5 | █████ | #574 <a href="https://github.com/novexiusone">&#64;novexiusone</a> |
 | McMurdo Station | 4 | ████ | #1 <a href="https://github.com/Washi1337">&#64;Washi1337</a> |
-| Somewhere in Antarctica | 4 | ████ | #55 <a href="https://github.com/jspaleta">&#64;jspaleta</a> |
+| Somewhere in Antarctica | 4 | ████ | #54 <a href="https://github.com/jspaleta">&#64;jspaleta</a> |
 | Antartide | 4 | ████ | #128 <a href="https://github.com/NextrackFrozen">&#64;NextrackFrozen</a> |
 | Antarctique | 3 | ███ | #462 <a href="https://github.com/Saw6">&#64;Saw6</a> |
 | Antarctica (AQ) | 3 | ███ | #546 <a href="https://github.com/mussocherly">&#64;mussocherly</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 807</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/VincentMardon"><img src="https://avatars.githubusercontent.com/u/14007483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentMardon"><b>Vincent Mardon</b></a><br><sub>&#64;VincentMardon</sub></td>
-<td align="right"><b>193</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">16</td>
 <td><sub>Cosmos</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/skyvanguard"><img src="https://avatars.githubusercontent.com/u/237478962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyvanguard"><b>skyvanguard</b></a><br><sub>&#64;skyvanguard</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">27</td>
 <td><sub>Paraguay</sub></td>
 </tr>
@@ -1324,8 +1324,8 @@
 | 674 | [Alejandro Enríquez](https://github.com/Alejandroem) <sub>&#64;Alejandroem</sub> | **8** | 71 | <sub>Paraguay</sub> |
 | 675 | [Bernardino Villagra](https://github.com/villagrabaez) <sub>&#64;villagrabaez</sub> | **8** | 70 | <sub>San Estanislao - Paraguay</sub> |
 | 676 | [Ron Schneider](https://github.com/skarious) <sub>&#64;skarious</sub> | **8** | 66 | <sub>Paraguay</sub> |
-| 677 | [Luis Bobadilla Dias](https://github.com/luisbobadilladias) <sub>&#64;luisbobadilladias</sub> | **8** | 58 | <sub>Asuncion, Paraguay</sub> |
-| 678 | [Dino René Caballero Marquez](https://github.com/Renetrox) <sub>&#64;Renetrox</sub> | **8** | 58 | <sub>Paraguay</sub> |
+| 677 | [Dino René Caballero Marquez](https://github.com/Renetrox) <sub>&#64;Renetrox</sub> | **8** | 59 | <sub>Paraguay</sub> |
+| 678 | [Luis Bobadilla Dias](https://github.com/luisbobadilladias) <sub>&#64;luisbobadilladias</sub> | **8** | 58 | <sub>Asuncion, Paraguay</sub> |
 | 679 | [Cristhian Recalde](https://github.com/xthian82) <sub>&#64;xthian82</sub> | **8** | 57 | <sub>Asuncion</sub> |
 | 680 | [Adel Ismagilov](https://github.com/chickenfoot88) <sub>&#64;chickenfoot88</sub> | **8** | 49 | <sub>Paraguay, Hohenau</sub> |
 | 681 | [Florencio Britez](https://github.com/britez13) <sub>&#64;britez13</sub> | **8** | 48 | <sub>Paraguay</sub> |
@@ -1518,10 +1518,10 @@
 | 860 | [Matias Medina](https://github.com/MatiasMedina02) <sub>&#64;MatiasMedina02</sub> | **6** | 13 | <sub>Encarnación, Paraguay</sub> |
 | 861 | [Diego Samaniego](https://github.com/ogaip) <sub>&#64;ogaip</sub> | **6** | 13 | <sub>Paraguay</sub> |
 | 862 | [Rodrigo](https://github.com/romagal13) <sub>&#64;romagal13</sub> | **6** | 13 | <sub>Paraguay</sub> |
-| 863 | [Jaqueline Probst](https://github.com/jprobst) <sub>&#64;jprobst</sub> | **6** | 12 | <sub>Paraguay</sub> |
-| 864 | [Mansitoh](https://github.com/Mansitoh) <sub>&#64;Mansitoh</sub> | **6** | 12 | <sub>Paraguay</sub> |
-| 865 | [Paulino Rolon](https://github.com/paurolon) <sub>&#64;paurolon</sub> | **6** | 12 | <sub>Asunción, Paraguay</sub> |
-| 866 | [ArielBG1](https://github.com/ArielBG1) <sub>&#64;ArielBG1</sub> | **6** | 11 | <sub>Paraguay</sub> |
+| 863 | [ArielBG1](https://github.com/ArielBG1) <sub>&#64;ArielBG1</sub> | **6** | 12 | <sub>Paraguay</sub> |
+| 864 | [Jaqueline Probst](https://github.com/jprobst) <sub>&#64;jprobst</sub> | **6** | 12 | <sub>Paraguay</sub> |
+| 865 | [Mansitoh](https://github.com/Mansitoh) <sub>&#64;Mansitoh</sub> | **6** | 12 | <sub>Paraguay</sub> |
+| 866 | [Paulino Rolon](https://github.com/paurolon) <sub>&#64;paurolon</sub> | **6** | 12 | <sub>Asunción, Paraguay</sub> |
 | 867 | [Jara Network](https://github.com/jaranetwork) <sub>&#64;jaranetwork</sub> | **6** | 11 | <sub>Paraguay</sub> |
 | 868 | [Alexis Fernández](https://github.com/Alexfernan98) <sub>&#64;Alexfernan98</sub> | **6** | 10 | <sub>Paraguay</sub> |
 | 869 | [Daniel Velázquez](https://github.com/dvelazquezl) <sub>&#64;dvelazquezl</sub> | **6** | 9 | <sub>Encarnación - Paraguay</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,825 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 66 of 113 in round 1.
+- **Location discovery:** term 69 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

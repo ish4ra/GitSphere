@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 768</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 771</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,23 +81,23 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/kculz"><img src="https://avatars.githubusercontent.com/u/52626263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kculz"><b>Kudzai Munyama</b></a><br><sub>&#64;kculz</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>206</b></td>
 <td align="right">66</td>
 <td><sub>Mutare, Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/skyridertk"><img src="https://avatars.githubusercontent.com/u/18192375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyridertk"><b>Tanaka I Kahwai</b></a><br><sub>&#64;skyridertk</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">46</td>
-<td><sub>Harare, Zimbabwe</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/who0sy"><img src="https://avatars.githubusercontent.com/u/40428449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/who0sy"><b>小二</b></a><br><sub>&#64;who0sy</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">312</td>
 <td><sub>Arcturus</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/skyridertk"><img src="https://avatars.githubusercontent.com/u/18192375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyridertk"><b>Tanaka I Kahwai</b></a><br><sub>&#64;skyridertk</sub></td>
+<td align="right"><b>197</b></td>
+<td align="right">46</td>
+<td><sub>Harare, Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -785,13 +785,13 @@
 | 151 | [Takudzwa Ronald Chingono](https://github.com/Tkzee293) <sub>&#64;Tkzee293</sub> | **26** | 23 | <sub>Harare, Zimbabwe</sub> |
 | 152 | [Osi](https://github.com/OsirumijiIhude) <sub>&#64;OsirumijiIhude</sub> | **26** | 4 | <sub>Zimbabwe</sub> |
 | 153 | [Faraimunashe](https://github.com/Faraimunashe) <sub>&#64;Faraimunashe</sub> | **25** | 113 | <sub>Zimbabwe</sub> |
-| 154 | [Tinashe Mahwenda](https://github.com/tinashemahwenda) <sub>&#64;tinashemahwenda</sub> | **25** | 64 | <sub>Zimbabwe</sub> |
-| 155 | [Thandolwethu Mpofu](https://github.com/elandamor) <sub>&#64;elandamor</sub> | **25** | 48 | <sub>Bulawayo, Zimbabwe</sub> |
-| 156 | [Brian Musakwa](https://github.com/digreatbrian) <sub>&#64;digreatbrian</sub> | **25** | 45 | <sub>Zimbabwe</sub> |
-| 157 | [Stanley Makazhe](https://github.com/devt3000) <sub>&#64;devt3000</sub> | **25** | 28 | <sub>Masvingo, Zimbabwe</sub> |
-| 158 | [David Mudiwa](https://github.com/DavidMudiwa) <sub>&#64;DavidMudiwa</sub> | **25** | 12 | <sub>Harare</sub> |
-| 159 | [Makura Tapiwa](https://github.com/tapiwanigel07) <sub>&#64;tapiwanigel07</sub> | **25** | 11 | <sub>Harare,Zimbabwe</sub> |
-| 160 | [Tawanda Chiteshe](https://github.com/tawandachiteshe) <sub>&#64;tawandachiteshe</sub> | **24** | 130 | <sub>Harare</sub> |
+| 154 | [Thandolwethu Mpofu](https://github.com/elandamor) <sub>&#64;elandamor</sub> | **25** | 48 | <sub>Bulawayo, Zimbabwe</sub> |
+| 155 | [Brian Musakwa](https://github.com/digreatbrian) <sub>&#64;digreatbrian</sub> | **25** | 45 | <sub>Zimbabwe</sub> |
+| 156 | [Stanley Makazhe](https://github.com/devt3000) <sub>&#64;devt3000</sub> | **25** | 28 | <sub>Masvingo, Zimbabwe</sub> |
+| 157 | [David Mudiwa](https://github.com/DavidMudiwa) <sub>&#64;DavidMudiwa</sub> | **25** | 12 | <sub>Harare</sub> |
+| 158 | [Makura Tapiwa](https://github.com/tapiwanigel07) <sub>&#64;tapiwanigel07</sub> | **25** | 11 | <sub>Harare,Zimbabwe</sub> |
+| 159 | [Tawanda Chiteshe](https://github.com/tawandachiteshe) <sub>&#64;tawandachiteshe</sub> | **24** | 130 | <sub>Harare</sub> |
+| 160 | [Tinashe Mahwenda](https://github.com/tinashemahwenda) <sub>&#64;tinashemahwenda</sub> | **24** | 64 | <sub>Zimbabwe</sub> |
 | 161 | [Achim Munene](https://github.com/Kayt) <sub>&#64;Kayt</sub> | **24** | 45 | <sub>Harare, Zimbabwe</sub> |
 | 162 | [Sicelo Sitsha](https://github.com/sicelo17) <sub>&#64;sicelo17</sub> | **24** | 40 | <sub>Zimbabwe</sub> |
 | 163 | [Kuda Masangomai](https://github.com/Kudamasangomai) <sub>&#64;Kudamasangomai</sub> | **24** | 34 | <sub>Zimbabwe</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 943</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 948</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Moremi Vannak](https://github.com/rinn7e) <sub>&#64;rinn7e</sub> | **39** | 77 | <sub>Phnom Penh, Cambodia</sub> |
-| 102 | [LEAT Sophat](https://github.com/pphatdev) <sub>&#64;pphatdev</sub> | **38** | 102 | <sub>Cambodia</sub> |
+| 101 | [LEAT Sophat](https://github.com/pphatdev) <sub>&#64;pphatdev</sub> | **39** | 104 | <sub>Cambodia</sub> |
+| 102 | [Moremi Vannak](https://github.com/rinn7e) <sub>&#64;rinn7e</sub> | **39** | 77 | <sub>Phnom Penh, Cambodia</sub> |
 | 103 | [Chamrouen](https://github.com/chamrouensann) <sub>&#64;chamrouensann</sub> | **38** | 36 | <sub>Cambodia</sub> |
 | 104 | [MUTHBoravy](https://github.com/muthboravy007) <sub>&#64;muthboravy007</sub> | **38** | 12 | <sub>Phnom Penh, Cambodia</sub> |
 | 105 | [Luhen&#95;9](https://github.com/hoeurnghen) <sub>&#64;hoeurnghen</sub> | **38** | 5 | <sub>Cambodia</sub> |
@@ -759,7 +759,7 @@
 | 125 | [Rambo SORN](https://github.com/rambosorn) <sub>&#64;rambosorn</sub> | **31** | 15 | <sub>Cambodia</sub> |
 | 126 | [Singhtararaksmey (Joe) Chea](https://github.com/joechea-aupp) <sub>&#64;joechea-aupp</sub> | **30** | 138 | <sub>Phnom Penh, Cambodia</sub> |
 | 127 | [Hy Chhayrith](https://github.com/Hychhayrith) <sub>&#64;Hychhayrith</sub> | **30** | 29 | <sub>Cambodia</sub> |
-| 128 | [Sengthai Te](https://github.com/sengthaite) <sub>&#64;sengthaite</sub> | **29** | 110 | <sub>Cambodia, Phnom Penh</sub> |
+| 128 | [Sengthai Te](https://github.com/sengthaite) <sub>&#64;sengthaite</sub> | **29** | 111 | <sub>Cambodia, Phnom Penh</sub> |
 | 129 | [TOUCH Nguonchhay](https://github.com/Nguonchhay) <sub>&#64;Nguonchhay</sub> | **29** | 29 | <sub>Cambodia</sub> |
 | 130 | [Samnang Deoun](https://github.com/samnangdeoun) <sub>&#64;samnangdeoun</sub> | **29** | 17 | <sub>Phnom Penh, Cambodia</sub> |
 | 131 | [Vathanak Sol](https://github.com/VathanakSol) <sub>&#64;VathanakSol</sub> | **28** | 93 | <sub>Phnom Penh, Cambodia</sub> |

@@ -189,8 +189,8 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/KamiKitsune420"><img src="https://avatars.githubusercontent.com/u/66650605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KamiKitsune420"><b>Adel Spence</b></a><br><sub>&#64;KamiKitsune420 · 29 followers</sub></td>
-<td align="right"><b>375</b></td>
-<td align="right">351</td>
+<td align="right"><b>377</b></td>
+<td align="right">353</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 594</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 596</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,24 +122,24 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><a href="https://github.com/rahul-thakoor"><img src="https://avatars.githubusercontent.com/u/13220877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahul-thakoor"><b>Rahul Thakoor</b></a><br><sub>&#64;rahul-thakoor</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">80</td>
+<td><sub>Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><a href="https://github.com/SharCodin"><img src="https://avatars.githubusercontent.com/u/66864721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharCodin"><b>Code Crafters Corner</b></a><br><sub>&#64;SharCodin</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">61</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/SwiftArchitect"><img src="https://avatars.githubusercontent.com/u/4073988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SwiftArchitect"><b>Xavier Schott</b></a><br><sub>&#64;SwiftArchitect</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">53</td>
 <td><sub>Paris - Tahiti - Maurice - Cupertino - Montreal</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/rahul-thakoor"><img src="https://avatars.githubusercontent.com/u/13220877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahul-thakoor"><b>Rahul Thakoor</b></a><br><sub>&#64;rahul-thakoor</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">80</td>
-<td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/Andriamahay11master"><img src="https://avatars.githubusercontent.com/u/48830551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andriamahay11master"><b>Andriamahay Henikaja IRIMANANA</b></a><br><sub>&#64;Andriamahay11master</sub></td>
-<td align="right"><b>50</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">43</td>
 <td><sub>Trianon, Mauritius</sub></td>
 </tr>
@@ -600,7 +600,7 @@
 <td align="right">83</td>
 <td><a href="https://github.com/raj"><img src="https://avatars.githubusercontent.com/u/22039?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raj"><b>raj deenoo</b></a><br><sub>&#64;raj</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">21</td>
+<td align="right">24</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>

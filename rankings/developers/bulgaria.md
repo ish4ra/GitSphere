@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 964</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 970</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/NikolayIT"><img src="https://avatars.githubusercontent.com/u/3106986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikolayIT"><b>Nikolay Kostov</b></a><br><sub>&#64;NikolayIT</sub></td>
-<td align="right"><b>2,071</b></td>
+<td align="right"><b>2,070</b></td>
 <td align="right">28</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -951,13 +951,13 @@
 | 309 | [Elena Yankova](https://github.com/ElenaGYankova) <sub>&#64;ElenaGYankova</sub> | **71** | 10 | <sub>Bulgaria</sub> |
 | 310 | [Red](https://github.com/RedTTG) <sub>&#64;RedTTG</sub> | **70** | 76 | <sub>Sofia Bulgaria</sub> |
 | 311 | [djokcho](https://github.com/djokcho) <sub>&#64;djokcho</sub> | **70** | 27 | <sub>Bulgaria</sub> |
-| 312 | [Petya Naumova](https://github.com/Petya-Naumova) <sub>&#64;Petya-Naumova</sub> | **70** | 19 | <sub>Sofia, Bulgaria</sub> |
-| 313 | [Rumen Nikiforov](https://github.com/UnAfraid) <sub>&#64;UnAfraid</sub> | **70** | 19 | <sub>Bulgaria</sub> |
-| 314 | [Veselin Georgiev](https://github.com/anrieff) <sub>&#64;anrieff</sub> | **70** | 13 | <sub>Sofia, Bulgaria</sub> |
-| 315 | [Mihaela Encheva](https://github.com/dentia) <sub>&#64;dentia</sub> | **70** | 9 | <sub>Sofia, Bulgaria</sub> |
-| 316 | [Georgi Mitrev](https://github.com/gmitrev) <sub>&#64;gmitrev</sub> | **69** | 51 | <sub>Sofia, Bulgaria</sub> |
-| 317 | [Dimitar Panayotov](https://github.com/dimitarvp) <sub>&#64;dimitarvp</sub> | **69** | 26 | <sub>Sofia, Bulgaria</sub> |
-| 318 | [MixaDoD](https://github.com/MixaDoDs) <sub>&#64;MixaDoDs</sub> | **69** | 24 | <sub>Bulgaria</sub> |
+| 312 | [MixaDoD](https://github.com/MixaDoDs) <sub>&#64;MixaDoDs</sub> | **70** | 24 | <sub>Bulgaria</sub> |
+| 313 | [Petya Naumova](https://github.com/Petya-Naumova) <sub>&#64;Petya-Naumova</sub> | **70** | 19 | <sub>Sofia, Bulgaria</sub> |
+| 314 | [Rumen Nikiforov](https://github.com/UnAfraid) <sub>&#64;UnAfraid</sub> | **70** | 19 | <sub>Bulgaria</sub> |
+| 315 | [Veselin Georgiev](https://github.com/anrieff) <sub>&#64;anrieff</sub> | **70** | 13 | <sub>Sofia, Bulgaria</sub> |
+| 316 | [Mihaela Encheva](https://github.com/dentia) <sub>&#64;dentia</sub> | **70** | 9 | <sub>Sofia, Bulgaria</sub> |
+| 317 | [Georgi Mitrev](https://github.com/gmitrev) <sub>&#64;gmitrev</sub> | **69** | 51 | <sub>Sofia, Bulgaria</sub> |
+| 318 | [Dimitar Panayotov](https://github.com/dimitarvp) <sub>&#64;dimitarvp</sub> | **69** | 26 | <sub>Sofia, Bulgaria</sub> |
 | 319 | [Jordan](https://github.com/jdichev) <sub>&#64;jdichev</sub> | **69** | 22 | <sub>Sofia, Bulgaria</sub> |
 | 320 | [Radoslav Dimchev](https://github.com/RadoslavDimchev) <sub>&#64;RadoslavDimchev</sub> | **69** | 8 | <sub>Bulgaria</sub> |
 | 321 | [Boris Uvarov](https://github.com/borisuvarov) <sub>&#64;borisuvarov</sub> | **68** | 26 | <sub>Sofia, Bulgaria</sub> |

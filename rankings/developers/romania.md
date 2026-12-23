@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/florinpop17"><img src="https://avatars.githubusercontent.com/u/6692364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/florinpop17"><b>Florin Pop</b></a><br><sub>&#64;florinpop17</sub></td>
-<td align="right"><b>16,000</b></td>
+<td align="right"><b>16,001</b></td>
 <td align="right">100</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/vladmihalcea"><img src="https://avatars.githubusercontent.com/u/5571399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladmihalcea"><b>Vlad Mihalcea</b></a><br><sub>&#64;vladmihalcea</sub></td>
-<td align="right"><b>4,253</b></td>
+<td align="right"><b>4,252</b></td>
 <td align="right">48</td>
 <td><sub>Cluj-Napoca, Romania</sub></td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/igstan"><img src="https://avatars.githubusercontent.com/u/49002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igstan"><b>Ionuț G. Stan</b></a><br><sub>&#64;igstan</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>208</b></td>
 <td align="right">79</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
@@ -739,7 +739,7 @@
 | 105 | [Hetmann W. Iohan](https://github.com/hetmann) <sub>&#64;hetmann</sub> | **195** | 71 | <sub>Cluj-Napoca, Romania</sub> |
 | 106 | [Octavian Dima](https://github.com/wopss) <sub>&#64;wopss</sub> | **194** | 49 | <sub>Romania</sub> |
 | 107 | [Todor Casian Nicolae](https://github.com/lighthousand) <sub>&#64;lighthousand</sub> | **194** | 12 | <sub>Romania</sub> |
-| 108 | [Vlad Temian](https://github.com/vtemian) <sub>&#64;vtemian</sub> | **193** | 189 | <sub>Timisoara</sub> |
+| 108 | [Vlad Temian](https://github.com/vtemian) <sub>&#64;vtemian</sub> | **193** | 191 | <sub>Timisoara</sub> |
 | 109 | [Tiberiu Ichim](https://github.com/tiberiuichim) <sub>&#64;tiberiuichim</sub> | **193** | 149 | <sub>Romania</sub> |
 | 110 | [Dragoș Tiselice](https://github.com/dragostis) <sub>&#64;dragostis</sub> | **193** | 42 | <sub>Timișoara</sub> |
 | 111 | [Cosmin Popovici](https://github.com/cossssmin) <sub>&#64;cossssmin</sub> | **192** | 54 | <sub>Bucharest, Romania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,442 attributed developers are tracked; the cutoff is 26 followers.
+- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 26 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

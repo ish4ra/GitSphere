@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 609</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 612</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1066,7 +1066,7 @@
 | 424 | [khavronsky](https://github.com/Khavronsky) <sub>&#64;Khavronsky</sub> | **3** | 28 | <sub>Montenegro</sub> |
 | 425 | [Jair Domingues](https://github.com/jairdomingues) <sub>&#64;jairdomingues</sub> | **3** | 23 | <sub>Montenegro</sub> |
 | 426 | [Marina Makarova](https://github.com/mmarakesh) <sub>&#64;mmarakesh</sub> | **3** | 22 | <sub>Herceg Novi, Montenegro</sub> |
-| 427 | [Lidia Mokevnina](https://github.com/moklidia) <sub>&#64;moklidia</sub> | **3** | 20 | <sub>Montenegro</sub> |
+| 427 | [Lidia Mokevnina](https://github.com/moklidia) <sub>&#64;moklidia</sub> | **3** | 21 | <sub>Montenegro</sub> |
 | 428 | [Sulejman Hoxha](https://github.com/sulejmanhoxha) <sub>&#64;sulejmanhoxha</sub> | **3** | 20 | <sub>Ulcinj, Montenegro</sub> |
 | 429 | [Sergei Anisimov](https://github.com/2x1010011010) <sub>&#64;2x1010011010</sub> | **3** | 19 | <sub>Budva, Montenegro</sub> |
 | 430 | [Andrija Oreskovic](https://github.com/doktormacak) <sub>&#64;doktormacak</sub> | **3** | 19 | <sub>Podgorica, Montenegro</sub> |

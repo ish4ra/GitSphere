@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 828</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,16 +402,16 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/ecleel"><img src="https://avatars.githubusercontent.com/u/25447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecleel"><b>Abdulaziz Alshetwi</b></a><br><sub>&#64;ecleel</sub></td>
+<td><a href="https://github.com/PYTHON01100100"><img src="https://avatars.githubusercontent.com/u/66333040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PYTHON01100100"><b>ABDULRAHMAN ALMYMAN</b></a><br><sub>&#64;PYTHON01100100</sub></td>
 <td align="right"><b>191</b></td>
-<td align="right">52</td>
+<td align="right">240</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/PYTHON01100100"><img src="https://avatars.githubusercontent.com/u/66333040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PYTHON01100100"><b>ABDULRAHMAN ALMYMAN</b></a><br><sub>&#64;PYTHON01100100</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">240</td>
+<td><a href="https://github.com/ecleel"><img src="https://avatars.githubusercontent.com/u/25447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ecleel"><b>Abdulaziz Alshetwi</b></a><br><sub>&#64;ecleel</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">52</td>
 <td><sub>Riyadh, Saudi Arabia</sub></td>
 </tr>
 <tr>
@@ -786,12 +786,12 @@
 | 152 | [Khalid77](https://github.com/KhalidAlEssa) <sub>&#64;KhalidAlEssa</sub> | **92** | 7 | <sub>Saudi Arabia</sub> |
 | 153 | [Marco Canini](https://github.com/mcanini) <sub>&#64;mcanini</sub> | **92** | 0 | <sub>KSA</sub> |
 | 154 | [Feras Aloudah](https://github.com/FerasAloudah) <sub>&#64;FerasAloudah</sub> | **91** | 23 | <sub>Saudi Arabia, Riyadh</sub> |
-| 155 | [Ramadan Essam](https://github.com/RamadanEssam) <sub>&#64;RamadanEssam</sub> | **90** | 92 | <sub>Riyadh, Saudi Arabia</sub> |
-| 156 | [May Al Sanea](https://github.com/mayals) <sub>&#64;mayals</sub> | **90** | 66 | <sub>Saudi Arabia</sub> |
-| 157 | [abdulrahman](https://github.com/abdumu) <sub>&#64;abdumu</sub> | **90** | 24 | <sub>Dammam, Saudi Arabia</sub> |
-| 158 | [Ehsan Zumrut](https://github.com/EhsanZ) <sub>&#64;EhsanZ</sub> | **90** | 24 | <sub>Riyadh, Saudi Arabia</sub> |
-| 159 | [Umair bin Waheed](https://github.com/umairbinwaheed) <sub>&#64;umairbinwaheed</sub> | **90** | 12 | <sub>Saudi Arabia</sub> |
-| 160 | [Ali Alohali](https://github.com/alioh) <sub>&#64;alioh</sub> | **89** | 60 | <sub>Al Khobar, Saudi Arabia</sub> |
+| 155 | [May Al Sanea](https://github.com/mayals) <sub>&#64;mayals</sub> | **90** | 66 | <sub>Saudi Arabia</sub> |
+| 156 | [abdulrahman](https://github.com/abdumu) <sub>&#64;abdumu</sub> | **90** | 24 | <sub>Dammam, Saudi Arabia</sub> |
+| 157 | [Ehsan Zumrut](https://github.com/EhsanZ) <sub>&#64;EhsanZ</sub> | **90** | 24 | <sub>Riyadh, Saudi Arabia</sub> |
+| 158 | [Umair bin Waheed](https://github.com/umairbinwaheed) <sub>&#64;umairbinwaheed</sub> | **90** | 12 | <sub>Saudi Arabia</sub> |
+| 159 | [Ali Alohali](https://github.com/alioh) <sub>&#64;alioh</sub> | **89** | 60 | <sub>Al Khobar, Saudi Arabia</sub> |
+| 160 | [Ramadan Essam](https://github.com/RamadanEssam) <sub>&#64;RamadanEssam</sub> | **88** | 92 | <sub>Riyadh, Saudi Arabia</sub> |
 | 161 | [Hassan Algoz](https://github.com/HassanAlgoz) <sub>&#64;HassanAlgoz</sub> | **88** | 52 | <sub>Saudi Arabia</sub> |
 | 162 | [Abdulellah Alsaheel](https://github.com/cssaheel) <sub>&#64;cssaheel</sub> | **88** | 7 | <sub>Riyadh, Saudi Arabia</sub> |
 | 163 | [Rashed Sharahili](https://github.com/RashedSharahili) <sub>&#64;RashedSharahili</sub> | **87** | 78 | <sub>Saudi Arabia - Riyadh</sub> |
@@ -1673,7 +1673,7 @@
 | Dammam | 14 | ▍ | #13 <a href="https://github.com/pr-Mais">&#64;pr-Mais</a> |
 | Saudi Arabia - Riyadh | 9 | ▎ | #116 <a href="https://github.com/ibraheeamm">&#64;ibraheeamm</a> |
 | Riyadh - Saudi Arabia | 8 | ▎ | #67 <a href="https://github.com/musabkhunaijir">&#64;musabkhunaijir</a> |
-| Al Khobar | 7 | ▎ | #160 <a href="https://github.com/alioh">&#64;alioh</a> |
+| Al Khobar | 7 | ▎ | #159 <a href="https://github.com/alioh">&#64;alioh</a> |
 | Saudi Arabia - Jeddah | 7 | ▎ | #171 <a href="https://github.com/emran-alhaddad">&#64;emran-alhaddad</a> |
 | Khobar | 6 | ▏ | #33 <a href="https://github.com/vinayakumarr">&#64;vinayakumarr</a> |
 | Riyadh Saudi Arabia | 6 | ▏ | #104 <a href="https://github.com/rayed">&#64;rayed</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,255 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,270 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

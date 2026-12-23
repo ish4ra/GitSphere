@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;326 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;325 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VA.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/DMMCA"><img src="https://avatars.githubusercontent.com/u/3780166?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DMMCA"><b>Ninj4Pri3st</b></a><br><sub>&#64;DMMCA</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>23</b></td>
 <td align="right">75</td>
 <td><sub>Vatican City</sub></td>
 </tr>

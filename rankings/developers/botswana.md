@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 574</sub></a> |
+| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 575</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -870,7 +870,7 @@
 | 236 | [KULL KATT](https://github.com/KullKatt) <sub>&#64;KullKatt</sub> | **4** | 1 | <sub>Phase 4 Gaborone, Botswana</sub> |
 | 237 | [Pako](https://github.com/PakoMoatshe2036) <sub>&#64;PakoMoatshe2036</sub> | **4** | 0 | <sub>Gaborone, Botswana</sub> |
 | 238 | [Tlhalefang Ntshilane](https://github.com/ThalefangN) <sub>&#64;ThalefangN</sub> | **3** | 63 | <sub>Gaborone</sub> |
-| 239 | [Thabang Teddy](https://github.com/GreggIsGreat) <sub>&#64;GreggIsGreat</sub> | **3** | 47 | <sub>Gaborone</sub> |
+| 239 | [Thabang Teddy](https://github.com/GreggIsGreat) <sub>&#64;GreggIsGreat</sub> | **3** | 48 | <sub>Gaborone</sub> |
 | 240 | [Eugene](https://github.com/TheDonCipher) <sub>&#64;TheDonCipher</sub> | **3** | 28 | <sub>Botswana</sub> |
 | 241 | [Jakida](https://github.com/jak-ida) <sub>&#64;jak-ida</sub> | **3** | 24 | <sub>Gaborone,Botswana</sub> |
 | 242 | [Lefika Andrew Setuke](https://github.com/DR5Y) <sub>&#64;DR5Y</sub> | **3** | 22 | <sub>Gaborone, Botswana</sub> |

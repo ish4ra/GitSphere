@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 930</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathieu-bot"><b>Tafita Mathieu</b></a><br><sub>&#64;Mathieu-bot</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">84</td>
 <td><sub>Madagascar</sub></td>
 </tr>
@@ -493,24 +493,24 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/raphaelbenja"><img src="https://avatars.githubusercontent.com/u/16636299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelbenja"><b>Raphaël Benja</b></a><br><sub>&#64;raphaelbenja</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">10</td>
-<td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/fetrafaneva"><img src="https://avatars.githubusercontent.com/u/114089063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fetrafaneva"><b>Fetra Faneva</b></a><br><sub>&#64;fetrafaneva</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">23</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/rivo2302"><img src="https://avatars.githubusercontent.com/u/59861055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rivo2302"><b>Rivo Lalaina</b></a><br><sub>&#64;rivo2302</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">16</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><a href="https://github.com/raphaelbenja"><img src="https://avatars.githubusercontent.com/u/16636299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raphaelbenja"><b>Raphaël Benja</b></a><br><sub>&#64;raphaelbenja</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">10</td>
+<td><sub>Madagascar</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -654,23 +654,23 @@
 </tr>
 <tr>
 <td align="right">91</td>
-<td><a href="https://github.com/Odon2266"><img src="https://avatars.githubusercontent.com/u/148008232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Odon2266"><b>Odon.Fidinjanaharisoa</b></a><br><sub>&#64;Odon2266</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">10</td>
-<td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/safidy1863"><img src="https://avatars.githubusercontent.com/u/93115585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safidy1863"><b>Manohisafidy ROBUSTE</b></a><br><sub>&#64;safidy1863</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">10</td>
 <td><sub>Fianarantsoa</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/rhahao"><img src="https://avatars.githubusercontent.com/u/26148770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhahao"><b>Rasamoelina, Haja Onjatiana</b></a><br><sub>&#64;rhahao</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">22</td>
+<td><sub>Madagascar</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
+<td><a href="https://github.com/Odon2266"><img src="https://avatars.githubusercontent.com/u/148008232?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Odon2266"><b>Odon.Fidinjanaharisoa</b></a><br><sub>&#64;Odon2266</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">10</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>

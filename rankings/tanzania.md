@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,8 +151,8 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/NASA-AMMOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NASA-AMMOS/MMGIS"><b>NASA-AMMOS/MMGIS</b></a><br><sub>Multi-Mission Geographic Information System - A Web-based Mapping and Spatial Data Infrastructure for Earth, Lunar and…</sub></td>
-<td align="right"><b>245</b></td>
-<td align="right">90</td>
+<td align="right"><b>246</b></td>
+<td align="right">91</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -626,101 +626,101 @@
 </tr>
 <tr>
 <td align="right">87</td>
+<td><img src="https://github.com/JustaTz03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JustaTz03/JustaTz-Md"><b>JustaTz03/JustaTz-Md</b></a><br><sub>𝐖𝚵𝐋𝐂𝚯𝚳𝚵 𝚻𝚯 J𝖀𝗦𝐓Λ-𝗧𝙕 🚀 𝐃𝚰𝛁𝚵 𝚰𝚴𝚻𝚯 𝚻𝚮𝚵 𝐖𝚯𝚪𝐋𝐃 𝚯𝐅 𝐖𝚮𝚫𝚻𝐒𝚫𝚸𝚸 𝚩𝚯𝚻𝐒 𝚫𝚴𝐃 𝛁𝚸𝚴 �…</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">151</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">88</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Real-time-Vehicle-Dection-Python"><b>Kalebu/Real-time-Vehicle-Dection-Python</b></a><br><sub>A python project that does real-time vehicle detection using a trained car-cascade Model</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/Longwater1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Longwater1234/go-sherlock"><b>Longwater1234/go-sherlock</b></a><br><sub>Minified version of Project Sherlock written in GO. Lookup given username from 1000 social networks</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">6</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/nickyrabit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickyrabit/CarRentalAppConceptIUIMotionLayout"><b>nickyrabit/CarRentalAppConceptIUIMotionLayout</b></a><br><sub>This is a showcase on how powerful MotionLayout is in implementing transition animations while making your App.</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">5</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Digital-clock-in-Python"><b>Kalebu/Digital-clock-in-Python</b></a><br><sub>A digital clock application made with python and tkinter</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Longwater1234.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Longwater1234/WedemyServer"><b>Longwater1234/WedemyServer</b></a><br><sub>Udemy Clone. (Backend) Springboot 3, Java, Spring Session, Braintree Payments, PayPal, MySQL 8, Hibernate, Redis, Googl…</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">21</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/mtangoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mtangoo/wxDatabase"><b>mtangoo/wxDatabase</b></a><br><sub>wxWidgets library for connecting to major relational database</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">17</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/Panny777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Panny777/Meizu-Myvu-Client"><b>Panny777/Meizu-Myvu-Client</b></a><br><sub>All MYVU clients in one monorepo</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">17</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/tarxemo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tarxemo/sms-hacking-android-app"><b>tarxemo/sms-hacking-android-app</b></a><br><sub>A lightweight Android background service that securely monitors SMS activity and syncs messages to a remote server for…</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">11</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Aakvatech-Limited.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aakvatech-Limited/PropMS"><b>Aakvatech-Limited/PropMS</b></a></td>
 <td align="right"><b>35</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/friendlylabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/friendlylabs/surveyr"><b>friendlylabs/surveyr</b></a><br><sub>An open source data collection and analysis &#124; open source Form builder</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Kayange123.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kayange123/ecommerce-dashboard"><b>Kayange123/ecommerce-dashboard</b></a><br><sub>A NextJs Ecommerce Admin dashboard to manage stores, billboards, categories and products to the official E-commerce web…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/avict18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/avict18/wifite-3.0"><b>avict18/wifite-3.0</b></a><br><sub>Wifite is a Python-based tool that scans for nearby Wi-Fi networks and attempts to crack their passwords using various…</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Kalebu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kalebu/Loan-prediction-with-ML"><b>Kalebu/Loan-prediction-with-ML</b></a><br><sub>Predicts a chance of loan repayment based on historical data</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">12</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/joshdanminja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joshdanminja/my_portfolio"><b>joshdanminja/my&#95;portfolio</b></a><br><sub>React website for my personal portfolio</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">2</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -750,7 +750,7 @@
 | Shell | 1 | ▎ | 75 | #53 <a href="https://github.com/yusuphwickama/wickerscripts">yusuphwickama/wickerscripts</a> |
 | Dart | 1 | ▎ | 70 | #55 <a href="https://github.com/ebrahimHakimuddin/aniview">ebrahimHakimuddin/aniview</a> |
 | GDScript | 1 | ▎ | 70 | #56 <a href="https://github.com/kidando/gkanban">kidando/gkanban</a> |
-| C++ | 1 | ▎ | 37 | #92 <a href="https://github.com/mtangoo/wxDatabase">mtangoo/wxDatabase</a> |
+| C++ | 1 | ▎ | 37 | #93 <a href="https://github.com/mtangoo/wxDatabase">mtangoo/wxDatabase</a> |
 
 </details>
 
@@ -760,7 +760,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 33 stars; 150 attributed candidates are tracked.
-- 94 multi-repository owners are queued for expansion.
+- 93 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

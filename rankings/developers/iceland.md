@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 769</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jh3y"><img src="https://avatars.githubusercontent.com/u/842246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jh3y"><b>Jhey Tompkins</b></a><br><sub>&#64;jh3y</sub></td>
-<td align="right"><b>3,465</b></td>
+<td align="right"><b>3,463</b></td>
 <td align="right">145</td>
 <td><sub>Null Island</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/xooshi"><img src="https://avatars.githubusercontent.com/u/254213510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xooshi"><b>Xyl ‹𝟹</b></a><br><sub>&#64;xooshi</sub></td>
-<td align="right"><b>190</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">1</td>
 <td><sub>⤷ Always at 𝙃𝙮𝙫 area! Occasionally at 𝙝𝙖𝙧…</sub></td>
 </tr>
@@ -925,10 +925,10 @@
 | 283 | [Nia Catlin](https://github.com/ncatlin) <sub>&#64;ncatlin</sub> | **33** | 25 | <sub>Cake-filled grey old island</sub> |
 | 284 | [Hjalti Magnússon](https://github.com/hjalti) <sub>&#64;hjalti</sub> | **33** | 24 | <sub>Iceland</sub> |
 | 285 | [B](https://github.com/b13302) <sub>&#64;b13302</sub> | **33** | 13 | <sub>Null Island</sub> |
-| 286 | [Nishitha Jayawardana](https://github.com/Nishitha-Jay) <sub>&#64;Nishitha-Jay</sub> | **33** | 9 | <sub>Lost island</sub> |
-| 287 | [mason](https://github.com/stitchesinstalled) <sub>&#64;stitchesinstalled</sub> | **33** | 2 | <sub>docks, party island</sub> |
-| 288 | [vvzvlad](https://github.com/vvzvlad) <sub>&#64;vvzvlad</sub> | **32** | 134 | <sub>Iceland</sub> |
-| 289 | [Egill Anton Hlöðversson](https://github.com/egillanton) <sub>&#64;egillanton</sub> | **32** | 51 | <sub>Reykjavik, Iceland</sub> |
+| 286 | [mason](https://github.com/stitchesinstalled) <sub>&#64;stitchesinstalled</sub> | **33** | 2 | <sub>docks, party island</sub> |
+| 287 | [vvzvlad](https://github.com/vvzvlad) <sub>&#64;vvzvlad</sub> | **32** | 134 | <sub>Iceland</sub> |
+| 288 | [Egill Anton Hlöðversson](https://github.com/egillanton) <sub>&#64;egillanton</sub> | **32** | 51 | <sub>Reykjavik, Iceland</sub> |
+| 289 | [Nishitha Jayawardana](https://github.com/Nishitha-Jay) <sub>&#64;Nishitha-Jay</sub> | **32** | 9 | <sub>Lost island</sub> |
 | 290 | [Steven Foncken](https://github.com/stevenfoncken) <sub>&#64;stevenfoncken</sub> | **32** | 4 | <sub>Cookie-Banner Island</sub> |
 | 291 | [miché (= ⩊ =)೨](https://github.com/hetamyu) <sub>&#64;hetamyu</sub> | **32** | 1 | <sub>hetalia, roblox, party island</sub> |
 | 292 | [Juan Reyero](https://github.com/juanre) <sub>&#64;juanre</sub> | **32** | 0 | <sub>Akureyri</sub> |
@@ -995,14 +995,14 @@
 | 353 | [Jeck LolKadot](https://github.com/zkNata) <sub>&#64;zkNata</sub> | **25** | 19 | <sub>Kadot Island</sub> |
 | 354 | [Awesomerly](https://github.com/Awesomerly) <sub>&#64;Awesomerly</sub> | **25** | 18 | <sub>Mirage Island</sub> |
 | 355 | [BowTiedHeron](https://github.com/BowTiedHeron) <sub>&#64;BowTiedHeron</sub> | **25** | 13 | <sub>Degen Island</sub> |
-| 356 | [Jónas Tryggvi Jóhannsson](https://github.com/jonastryggvi) <sub>&#64;jonastryggvi</sub> | **25** | 9 | <sub>Reykjavík, Iceland</sub> |
-| 357 | [The Linux Ninja](https://github.com/linux-ninja) <sub>&#64;linux-ninja</sub> | **25** | 2 | <sub>Iceland</sub> |
-| 358 | [Catsarecute152314](https://github.com/mentos-lair) <sub>&#64;mentos-lair</sub> | **25** | 1 | <sub>‧₊˚ ⋅ Dw area, Cave (comf spot)…</sub> |
-| 359 | [M. Z Mustofa](https://github.com/zendzo) <sub>&#64;zendzo</sub> | **24** | 96 | <sub>Bintan Island</sub> |
-| 360 | [Alex Plekhanov](https://github.com/aplekhanov) <sub>&#64;aplekhanov</sub> | **24** | 88 | <sub>Dynamic Island</sub> |
-| 361 | [Ægir Örn Símonarson](https://github.com/agirorn) <sub>&#64;agirorn</sub> | **24** | 67 | <sub>Iceland</sub> |
-| 362 | [Sergio Acosta Quintana](https://github.com/SergioAcostaTer) <sub>&#64;SergioAcostaTer</sub> | **24** | 24 | <sub>Canary Island</sub> |
-| 363 | [Gudmundur Adalsteinsson](https://github.com/gummif) <sub>&#64;gummif</sub> | **24** | 22 | <sub>Iceland</sub> |
+| 356 | [The Linux Ninja](https://github.com/linux-ninja) <sub>&#64;linux-ninja</sub> | **25** | 2 | <sub>Iceland</sub> |
+| 357 | [Catsarecute152314](https://github.com/mentos-lair) <sub>&#64;mentos-lair</sub> | **25** | 1 | <sub>‧₊˚ ⋅ Dw area, Cave (comf spot)…</sub> |
+| 358 | [M. Z Mustofa](https://github.com/zendzo) <sub>&#64;zendzo</sub> | **24** | 96 | <sub>Bintan Island</sub> |
+| 359 | [Alex Plekhanov](https://github.com/aplekhanov) <sub>&#64;aplekhanov</sub> | **24** | 88 | <sub>Dynamic Island</sub> |
+| 360 | [Ægir Örn Símonarson](https://github.com/agirorn) <sub>&#64;agirorn</sub> | **24** | 67 | <sub>Iceland</sub> |
+| 361 | [Sergio Acosta Quintana](https://github.com/SergioAcostaTer) <sub>&#64;SergioAcostaTer</sub> | **24** | 24 | <sub>Canary Island</sub> |
+| 362 | [Gudmundur Adalsteinsson](https://github.com/gummif) <sub>&#64;gummif</sub> | **24** | 22 | <sub>Iceland</sub> |
+| 363 | [Jónas Tryggvi Jóhannsson](https://github.com/jonastryggvi) <sub>&#64;jonastryggvi</sub> | **24** | 9 | <sub>Reykjavík, Iceland</sub> |
 | 364 | [Michael P. Gerlek](https://github.com/mpgerlek) <sub>&#64;mpgerlek</sub> | **24** | 1 | <sub>A US Minor Outlying Island</sub> |
 | 365 | [𐔌𐔌 𐂯 :: ꔫ ,, kiri )) ,, ᭡](https://github.com/vkirieshka) <sub>&#64;vkirieshka</sub> | **24** | 1 | <sub>🌸 bakery / party island (ss2 o…</sub> |
 | 366 | [em ᯓ ✩](https://github.com/Fiddledford) <sub>&#64;Fiddledford</sub> | **24** | 0 | <sub>mostly at docks , dw / sprunki…</sub> |

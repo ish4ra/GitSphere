@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 760</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 767</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -838,7 +838,7 @@
 | 204 | [Aron Bazini](https://github.com/numbhill) <sub>&#64;numbhill</sub> | **13** | 11 | <sub>Vlorë</sub> |
 | 205 | [ronadabasha](https://github.com/ronadabasha) <sub>&#64;ronadabasha</sub> | **13** | 10 | <sub>Tirana, Albania</sub> |
 | 206 | [Belisar Hoxholli](https://github.com/belisarh) <sub>&#64;belisarh</sub> | **13** | 7 | <sub>Tirana, Albania</sub> |
-| 207 | [Silver Turku](https://github.com/itsSilver) <sub>&#64;itsSilver</sub> | **13** | 3 | <sub>Tirana</sub> |
+| 207 | [Silver Turku](https://github.com/itsSilver) <sub>&#64;itsSilver</sub> | **13** | 4 | <sub>Tirana</sub> |
 | 208 | [Ergin](https://github.com/ErginDapaj) <sub>&#64;ErginDapaj</sub> | **13** | 0 | <sub>Albania</sub> |
 | 209 | [Joana Karanxha](https://github.com/karanxhajoana) <sub>&#64;karanxhajoana</sub> | **13** | 0 | <sub>Tirana, Albania</sub> |
 | 210 | [Kostaq Cipo](https://github.com/KostaCipo) <sub>&#64;KostaCipo</sub> | **12** | 204 | <sub>Tirana, Albania</sub> |

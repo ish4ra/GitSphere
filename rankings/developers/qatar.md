@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 732</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 736</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1097,8 +1097,8 @@
 | 455 | [mohamed ayman yeddes](https://github.com/ayyans) <sub>&#64;ayyans</sub> | **3** | 51 | <sub>Doha, Qatar</sub> |
 | 456 | [Moussa Mokhtari](https://github.com/Moussa-M) <sub>&#64;Moussa-M</sub> | **3** | 51 | <sub>Doha, Qatar.</sub> |
 | 457 | [Muhammad Bilal](https://github.com/beelalamin) <sub>&#64;beelalamin</sub> | **3** | 48 | <sub>Doha, Qatar</sub> |
-| 458 | [Samsutheen](https://github.com/aepcsam) <sub>&#64;aepcsam</sub> | **3** | 44 | <sub>Qatar</sub> |
-| 459 | [Amos kipkirui](https://github.com/Amoskipkirui) <sub>&#64;Amoskipkirui</sub> | **3** | 44 | <sub>Doha, Qatar</sub> |
+| 458 | [Amos kipkirui](https://github.com/Amoskipkirui) <sub>&#64;Amoskipkirui</sub> | **3** | 45 | <sub>Doha, Qatar</sub> |
+| 459 | [Samsutheen](https://github.com/aepcsam) <sub>&#64;aepcsam</sub> | **3** | 44 | <sub>Qatar</sub> |
 | 460 | [Ranvir Rana](https://github.com/ranvir-rana) <sub>&#64;ranvir-rana</sub> | **3** | 44 | <sub>Doha, Qatar</sub> |
 | 461 | [Muhammad Hamza Khalid](https://github.com/m-hamzak) <sub>&#64;m-hamzak</sub> | **3** | 43 | <sub>Doha, Qatar</sub> |
 | 462 | [Idriss](https://github.com/Idris7umed) <sub>&#64;Idris7umed</sub> | **3** | 41 | <sub>Qatar</sub> |
@@ -1116,7 +1116,7 @@
 | 474 | [Muhammad Danyial Khan](https://github.com/danyialkhan) <sub>&#64;danyialkhan</sub> | **3** | 30 | <sub>Lusail, Qatar</sub> |
 | 475 | [Muhammad Ejaz](https://github.com/ejazmustafavi-DataAnalyst) <sub>&#64;ejazmustafavi-DataAnalyst</sub> | **3** | 30 | <sub>Qatar</sub> |
 | 476 | [Opeoluwa Lanre](https://github.com/horpschenzy) <sub>&#64;horpschenzy</sub> | **3** | 30 | <sub>Doha, Qatar</sub> |
-| 477 | [Md Rakibul Islam Rocky](https://github.com/rakibulrocky14) <sub>&#64;rakibulrocky14</sub> | **3** | 29 | <sub>Qatar</sub> |
+| 477 | [Md Rakibul Islam Rocky](https://github.com/rakibulrocky14) <sub>&#64;rakibulrocky14</sub> | **3** | 30 | <sub>Qatar</sub> |
 | 478 | [Zaryab Shahzaib](https://github.com/zaryabshahzaib) <sub>&#64;zaryabshahzaib</sub> | **3** | 29 | <sub>Doha, Qatar</sub> |
 | 479 | [Yaseen Abou&#39;asy](https://github.com/yaseenabouasy) <sub>&#64;yaseenabouasy</sub> | **3** | 28 | <sub>Based in Al Meshaf, Qatar</sub> |
 | 480 | [liton-das](https://github.com/liton-das) <sub>&#64;liton-das</sub> | **3** | 27 | <sub>qatar</sub> |

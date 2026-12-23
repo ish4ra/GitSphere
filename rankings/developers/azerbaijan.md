@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 852</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><a href="https://github.com/thisisyusub"><img src="https://avatars.githubusercontent.com/u/44983544?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisisyusub"><b>Kanan Yusubov</b></a><br><sub>&#64;thisisyusub</sub></td>
 <td align="right"><b>207</b></td>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/capwan"><img src="https://avatars.githubusercontent.com/u/56510976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/capwan"><b>Rahman Samadzada</b></a><br><sub>&#64;capwan</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">36</td>
-<td><sub>Baku,Azerbaijan</sub></td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><a href="https://github.com/raminorujov"><img src="https://avatars.githubusercontent.com/u/973347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raminorujov"><b>Ramin Orujov</b></a><br><sub>&#64;raminorujov</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">20</td>
 <td><sub>Baku, Azerbaijan</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><a href="https://github.com/capwan"><img src="https://avatars.githubusercontent.com/u/56510976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/capwan"><b>Rahman Samadzada</b></a><br><sub>&#64;capwan</sub></td>
+<td align="right"><b>190</b></td>
+<td align="right">36</td>
+<td><sub>Baku,Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">38</td>

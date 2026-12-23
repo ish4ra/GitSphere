@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 793</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 421</sub></a> |
+| <a href="../turkmenistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 793</sub> | <a href="../contributors/turkmenistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 422</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -740,7 +740,7 @@
 | 106 | [Merdan Ahmetovich](https://github.com/merdiano) <sub>&#64;merdiano</sub> | **16** | 53 | <sub>Turkmenistan</sub> |
 | 107 | [Sohbet Gurbanov](https://github.com/Sohbetbackend) <sub>&#64;Sohbetbackend</sub> | **16** | 20 | <sub>Ashgabat Turkmenistan</sub> |
 | 108 | [Arslan](https://github.com/arslanAta) <sub>&#64;arslanAta</sub> | **16** | 15 | <sub>Turkmenistan</sub> |
-| 109 | [Kerem Charyyef](https://github.com/keremcharyyef) <sub>&#64;keremcharyyef</sub> | **16** | 9 | <sub>Turkmenistan,Ashgabat</sub> |
+| 109 | [Kerem Charyyef](https://github.com/keremcharyyef) <sub>&#64;keremcharyyef</sub> | **16** | 10 | <sub>Turkmenistan,Ashgabat</sub> |
 | 110 | [Mekan Hojaberdiev](https://github.com/merri23) <sub>&#64;merri23</sub> | **16** | 7 | <sub>Ashgabat, Turkmenistan</sub> |
 | 111 | [Begench Muhammetberdiyew](https://github.com/mbegench) <sub>&#64;mbegench</sub> | **15** | 7 | <sub>Turkmenistan</sub> |
 | 112 | [Maksat Orazsahedow](https://github.com/mak0sh) <sub>&#64;mak0sh</sub> | **15** | 1 | <sub>Turkmenistan</sub> |
@@ -815,8 +815,8 @@
 | 181 | [Myrat](https://github.com/myrat1334) <sub>&#64;myrat1334</sub> | **8** | 3 | <sub>Turkmenistan</sub> |
 | 182 | [Mekan Baýlyýew](https://github.com/mekanio20) <sub>&#64;mekanio20</sub> | **7** | 36 | <sub>Turkmenistan</sub> |
 | 183 | [Yusup](https://github.com/yusup-rd) <sub>&#64;yusup-rd</sub> | **7** | 32 | <sub>Ashgabat, Turkmenistan</sub> |
-| 184 | [Mekan Agamyradov](https://github.com/Mekan-developer) <sub>&#64;Mekan-developer</sub> | **7** | 27 | <sub>Turkmenistan, Ashgabat</sub> |
-| 185 | [Merdan Kuliyev](https://github.com/KuliyevMerdan) <sub>&#64;KuliyevMerdan</sub> | **7** | 25 | <sub>Ashgabat, Turkmenistan</sub> |
+| 184 | [Merdan Kuliyev](https://github.com/KuliyevMerdan) <sub>&#64;KuliyevMerdan</sub> | **7** | 28 | <sub>Ashgabat, Turkmenistan</sub> |
+| 185 | [Mekan Agamyradov](https://github.com/Mekan-developer) <sub>&#64;Mekan-developer</sub> | **7** | 27 | <sub>Turkmenistan, Ashgabat</sub> |
 | 186 | [Muhammetali Ashyrmuhammedov](https://github.com/mali-ab) <sub>&#64;mali-ab</sub> | **7** | 17 | <sub>Turkmenistan</sub> |
 | 187 | [Jasur Babajanow](https://github.com/jasurbabajanow) <sub>&#64;jasurbabajanow</sub> | **7** | 15 | <sub>Ashgabat</sub> |
 | 188 | [Allaberdi Yazkhanov](https://github.com/yazkhanov93) <sub>&#64;yazkhanov93</sub> | **7** | 15 | <sub>Mary, Turkmenistan</sub> |
@@ -1482,7 +1482,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 793 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 114 of 132 in round 2.
+- **Location discovery:** term 117 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

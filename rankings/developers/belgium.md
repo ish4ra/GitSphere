@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/Yenthe666"><img src="https://avatars.githubusercontent.com/u/6352350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yenthe666"><b>Yenthe Van Ginneken</b></a><br><sub>&#64;Yenthe666</sub></td>
-<td align="right"><b>1,594</b></td>
+<td align="right"><b>1,593</b></td>
 <td align="right">24</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -825,7 +825,7 @@
 | 191 | [Wouter Verweirder](https://github.com/wouterverweirder) <sub>&#64;wouterverweirder</sub> | **210** | 62 | <sub>Kortrijk, Belgium</sub> |
 | 192 | [Brecht Van Lommel](https://github.com/brechtvl) <sub>&#64;brechtvl</sub> | **209** | 11 | <sub>Belgium</sub> |
 | 193 | [Quentin Hocdé](https://github.com/quentinhocde) <sub>&#64;quentinhocde</sub> | **209** | 5 | <sub>Brussels</sub> |
-| 194 | [Alexis Paques](https://github.com/AlexisTM) <sub>&#64;AlexisTM</sub> | **207** | 146 | <sub>Brussels, Belgium</sub> |
+| 194 | [Alexis Paques](https://github.com/AlexisTM) <sub>&#64;AlexisTM</sub> | **207** | 148 | <sub>Brussels, Belgium</sub> |
 | 195 | [markakash](https://github.com/markakash) <sub>&#64;markakash</sub> | **207** | 98 | <sub>Belgium</sub> |
 | 196 | [Alexander Matern](https://github.com/Sn0wfreezeDev) <sub>&#64;Sn0wfreezeDev</sub> | **206** | 40 | <sub>Brussels, Belgium</sub> |
 | 197 | [Brecht Sanders](https://github.com/brechtsanders) <sub>&#64;brechtsanders</sub> | **206** | 35 | <sub>Belgium</sub> |
@@ -839,13 +839,13 @@
 | 205 | [Hadi Ahmadi](https://github.com/H-Ahmadi) <sub>&#64;H-Ahmadi</sub> | **198** | 8 | <sub>Belgium</sub> |
 | 206 | [Joris Gillis](https://github.com/jgillis) <sub>&#64;jgillis</sub> | **197** | 160 | <sub>Leuven</sub> |
 | 207 | [Robin Marx](https://github.com/rmarx) <sub>&#64;rmarx</sub> | **197** | 48 | <sub>Belgium</sub> |
-| 208 | [Steve Vandenbossche](https://github.com/ecomdesignbe) <sub>&#64;ecomdesignbe</sub> | **197** | 24 | <sub>Brussels</sub> |
-| 209 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **196** | 179 | <sub>Belgium</sub> |
-| 210 | [Laura Durieux](https://github.com/Lauwed) <sub>&#64;Lauwed</sub> | **196** | 52 | <sub>Brussels</sub> |
-| 211 | [Sacha Hennaut](https://github.com/Pomdapis) <sub>&#64;Pomdapis</sub> | **196** | 19 | <sub>Belgium</sub> |
-| 212 | [Wouter](https://github.com/wouterds) <sub>&#64;wouterds</sub> | **194** | 147 | <sub>Ghent, Belgium</sub> |
-| 213 | [Jan Vandepitte](https://github.com/yenwel) <sub>&#64;yenwel</sub> | **194** | 94 | <sub>Evergem</sub> |
-| 214 | [Stephan Janssen](https://github.com/stephanj) <sub>&#64;stephanj</sub> | **194** | 62 | <sub>Belgium</sub> |
+| 208 | [Thomas Coopman](https://github.com/tcoopman) <sub>&#64;tcoopman</sub> | **196** | 179 | <sub>Belgium</sub> |
+| 209 | [Laura Durieux](https://github.com/Lauwed) <sub>&#64;Lauwed</sub> | **196** | 52 | <sub>Brussels</sub> |
+| 210 | [Steve Vandenbossche](https://github.com/ecomdesignbe) <sub>&#64;ecomdesignbe</sub> | **195** | 24 | <sub>Brussels</sub> |
+| 211 | [Wouter](https://github.com/wouterds) <sub>&#64;wouterds</sub> | **194** | 147 | <sub>Ghent, Belgium</sub> |
+| 212 | [Jan Vandepitte](https://github.com/yenwel) <sub>&#64;yenwel</sub> | **194** | 94 | <sub>Evergem</sub> |
+| 213 | [Stephan Janssen](https://github.com/stephanj) <sub>&#64;stephanj</sub> | **194** | 62 | <sub>Belgium</sub> |
+| 214 | [Sacha Hennaut](https://github.com/Pomdapis) <sub>&#64;Pomdapis</sub> | **194** | 19 | <sub>Belgium</sub> |
 | 215 | [Stéphan Tulkens](https://github.com/stephantul) <sub>&#64;stephantul</sub> | **193** | 43 | <sub>Antwerp, Belgium</sub> |
 | 216 | [Frank Delporte](https://github.com/FDelporte) <sub>&#64;FDelporte</sub> | **189** | 91 | <sub>Belgium</sub> |
 | 217 | [Karim Omrane (kaom)](https://github.com/karygauss03) <sub>&#64;karygauss03</sub> | **189** | 22 | <sub>Belgium</sub> |

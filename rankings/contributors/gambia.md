@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/tamsirdev"><img src="https://avatars.githubusercontent.com/u/176211507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamsirdev"><b>Tamsir Njie</b></a><br><sub>&#64;tamsirdev · 83 followers</sub></td>
+<td><a href="https://github.com/tamsirdev"><img src="https://avatars.githubusercontent.com/u/176211507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamsirdev"><b>Tamsir Njie</b></a><br><sub>&#64;tamsirdev · 89 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">67</td>
 <td align="right">0</td>
@@ -485,6 +485,15 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/jattanjie21"><img src="https://avatars.githubusercontent.com/u/47167960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jattanjie21"><b>Modou Lamin</b></a><br><sub>&#64;jattanjie21 · 50 followers</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">49</td>
+<td align="right">5</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/ebrimasamba"><img src="https://avatars.githubusercontent.com/u/54450380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebrimasamba"><b>Ebrima Samba</b></a><br><sub>&#64;ebrimasamba · 5 followers</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">50</td>
@@ -493,21 +502,12 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/mustapha-jaiteh"><img src="https://avatars.githubusercontent.com/u/164028178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mustapha-jaiteh"><b>Mustapha Jaiteh</b></a><br><sub>&#64;mustapha-jaiteh · 1 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">54</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/jattanjie21"><img src="https://avatars.githubusercontent.com/u/47167960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jattanjie21"><b>Modou Lamin</b></a><br><sub>&#64;jattanjie21 · 50 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">45</td>
-<td align="right">5</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -937,9 +937,9 @@
 | 101 | [Mutarr jallow](https://github.com/mutarrj493-byte) <sub>&#64;mutarrj493-byte</sub> | **15** | 9 | 0 | 0 | 0 |
 | 102 | [Mustafa Ibn Abdullah](https://github.com/LRMConsortium) <sub>&#64;LRMConsortium</sub> | **14** | 10 | 1 | 0 | 0 |
 | 103 | [njie lamin](https://github.com/njielam555) <sub>&#64;njielam555</sub> | **14** | 8 | 1 | 0 | 0 |
-| 104 | [RingoTheBeatle](https://github.com/turkbull) <sub>&#64;turkbull</sub> | **13** | 8 | 0 | 0 | 0 |
-| 105 | [Abdoulie Gaye](https://github.com/ab10gaye96-debug) <sub>&#64;ab10gaye96-debug</sub> | **12** | 11 | 0 | 0 | 0 |
-| 106 | [Fatoumata Sanyang](https://github.com/FatoumataSanyang) <sub>&#64;FatoumataSanyang</sub> | **12** | 9 | 0 | 0 | 0 |
+| 104 | [Fatoumata Sanyang](https://github.com/FatoumataSanyang) <sub>&#64;FatoumataSanyang</sub> | **13** | 9 | 0 | 0 | 1 |
+| 105 | [RingoTheBeatle](https://github.com/turkbull) <sub>&#64;turkbull</sub> | **13** | 8 | 0 | 0 | 0 |
+| 106 | [Abdoulie Gaye](https://github.com/ab10gaye96-debug) <sub>&#64;ab10gaye96-debug</sub> | **12** | 11 | 0 | 0 | 0 |
 | 107 | [Muhammed Lahai](https://github.com/muhammedlahai28260-code) <sub>&#64;muhammedlahai28260-code</sub> | **12** | 9 | 0 | 0 | 0 |
 | 108 | [Sang Marie Colley](https://github.com/sang105) <sub>&#64;sang105</sub> | **11** | 11 | 0 | 0 | 0 |
 | 109 | [David Ladipo](https://github.com/deedevs) <sub>&#64;deedevs</sub> | **11** | 10 | 0 | 0 | 0 |
@@ -1056,7 +1056,7 @@
 | 6 | [Mamadou Bah](https://github.com/Mamadou8bah) <sub>&#64;Mamadou8bah</sub> | **1** | #4 |
 | 7 | [Touray Mahammed](https://github.com/medmaha) <sub>&#64;medmaha</sub> | **1** | #9 |
 | 8 | [YUSUPHA JAMMEH](https://github.com/yusuphajammeh) <sub>&#64;yusuphajammeh</sub> | **1** | #43 |
-| 9 | [Modou Lamin](https://github.com/jattanjie21) <sub>&#64;jattanjie21</sub> | **1** | #54 |
+| 9 | [Modou Lamin](https://github.com/jattanjie21) <sub>&#64;jattanjie21</sub> | **1** | #52 |
 | 10 | [Momodou Jarju](https://github.com/asembereng) <sub>&#64;asembereng</sub> | **1** | #67 |
 
 </details>
@@ -1074,7 +1074,7 @@
 | 6 | [Papatrawally](https://github.com/papadambelly524-cloud) <sub>&#64;papadambelly524-cloud</sub> | **3** | #145 |
 | 7 | [Ansu](https://github.com/ansuofficial) <sub>&#64;ansuofficial</sub> | **2** | #38 |
 | 8 | [Mouhamadou Fadel DIOP](https://github.com/mfdiop) <sub>&#64;mfdiop</sub> | **2** | #42 |
-| 9 | [Ebrima Samba](https://github.com/ebrimasamba) <sub>&#64;ebrimasamba</sub> | **2** | #52 |
+| 9 | [Ebrima Samba](https://github.com/ebrimasamba) <sub>&#64;ebrimasamba</sub> | **2** | #53 |
 | 10 | [Saul Zayn](https://github.com/ZaynSaul) <sub>&#64;ZaynSaul</sub> | **1** | #2 |
 
 </details>

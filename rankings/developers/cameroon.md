@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 974</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 978</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1519,8 +1519,8 @@
 | 861 | [Danti Tech](https://github.com/AJECK88) <sub>&#64;AJECK88</sub> | **6** | 24 | <sub>Cameroon</sub> |
 | 862 | [Divina Mbel](https://github.com/Divina-s) <sub>&#64;Divina-s</sub> | **6** | 24 | <sub>Bamenda, Cameroon</sub> |
 | 863 | [Brice Ndev](https://github.com/MelongNde) <sub>&#64;MelongNde</sub> | **6** | 24 | <sub>Douala, Cameroon</sub> |
-| 864 | [DaniloWaffis](https://github.com/WaffoKom) <sub>&#64;WaffoKom</sub> | **6** | 24 | <sub>Africa / Cameroon / West / Bafo…</sub> |
-| 865 | [Avrel OWONA](https://github.com/Avrel-Owona) <sub>&#64;Avrel-Owona</sub> | **6** | 23 | <sub>Yaoundé, Cameroun</sub> |
+| 864 | [Avrel OWONA](https://github.com/Avrel-Owona) <sub>&#64;Avrel-Owona</sub> | **6** | 23 | <sub>Yaoundé, Cameroun</sub> |
+| 865 | [DaniloWaffis](https://github.com/WaffoKom) <sub>&#64;WaffoKom</sub> | **6** | 23 | <sub>Africa / Cameroon / West / Bafo…</sub> |
 | 866 | [NWAWEL A IROUME](https://github.com/NwawelAIroume) <sub>&#64;NwawelAIroume</sub> | **6** | 22 | <sub>Cameroon</sub> |
 | 867 | [Bondo Guy](https://github.com/BondoGuy) <sub>&#64;BondoGuy</sub> | **6** | 20 | <sub>Douala, Cameroun</sub> |
 | 868 | [Roy Esibe](https://github.com/Echo2roy) <sub>&#64;Echo2roy</sub> | **6** | 20 | <sub>Cameroon</sub> |

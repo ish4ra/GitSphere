@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/tamsirdev"><img src="https://avatars.githubusercontent.com/u/176211507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tamsirdev"><b>Tamsir Njie</b></a><br><sub>&#64;tamsirdev</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>89</b></td>
 <td align="right">12</td>
 <td><sub>The Gambia</sub></td>
 </tr>

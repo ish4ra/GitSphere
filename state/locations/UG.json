@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T11:14:57.937Z",
 "terms": {"count":169,"fingerprint":"169:a9a09a29"},
-"termIndex": 0,
-"specIndex": 1,
-"active": {"term":"Uganda","kind":"organizations","queue":[{"metric":[0,2],"created":null,"cursor":"Y3Vyc29yOjcwMA==","page":15,"retrieved":700,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-21T23:32:20.320Z","stats":{"splits":25,"leaves":25,"pages":42}},
+"termIndex": 2,
+"specIndex": 0,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":289,"pages":230,"accounts":9118},
-"updatedAt": "2026-12-21T23:32:20.320Z"
+"stats": {"requests":295,"pages":236,"accounts":9310},
+"updatedAt": "2026-12-23T18:01:58.255Z"
 }

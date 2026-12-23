@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/giannisanni.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/giannisanni/pulsar"><b>giannisanni/pulsar</b></a><br><sub>SSD-streaming inference engine for giant MoE models (Rust + CUDA). GLM 5.2 743B at 2 tok/s and Hy3 295B at 7 tok/s on t…</sub></td>
-<td align="right"><b>245</b></td>
+<td align="right"><b>244</b></td>
 <td align="right">32</td>
 <td>Rust</td>
 </tr>
@@ -745,7 +745,7 @@
 | Lua | 2 | ▌ | 26 | #10 <a href="https://github.com/ragnarok22/whereami.nvim">ragnarok22/whereami.nvim</a> |
 | Java | 2 | ▌ | 15 | #14 <a href="https://github.com/nerkarso/self-order-kiosk">nerkarso/self-order-kiosk</a> |
 | C# | 2 | ▌ | 8 | #50 <a href="https://github.com/JhonatanJavierDev/SampLauncher">JhonatanJavierDev/SampLauncher</a> |
-| Rust | 1 | ▎ | 245 | #1 <a href="https://github.com/giannisanni/pulsar">giannisanni/pulsar</a> |
+| Rust | 1 | ▎ | 244 | #1 <a href="https://github.com/giannisanni/pulsar">giannisanni/pulsar</a> |
 | Pawn | 1 | ▎ | 9 | #22 <a href="https://github.com/JhonatanJavierDev/SampDixRP">JhonatanJavierDev/SampDixRP</a> |
 | CSS | 1 | ▎ | 8 | #25 <a href="https://github.com/pawiromitchel/codecourse-authentication-with-slim">pawiromitchel/codecourse-authentication…</a> |
 | Swift | 1 | ▎ | 5 | #45 <a href="https://github.com/ragnarok22/ChimeDock">ragnarok22/ChimeDock</a> |

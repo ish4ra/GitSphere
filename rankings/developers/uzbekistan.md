@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 817</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 821</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Samirjon018"><img src="https://avatars.githubusercontent.com/u/315224858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Samirjon018"><b>Sᴀᴍɪʀᴊᴏɴ</b></a><br><sub>&#64;Samirjon018</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">17</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
@@ -1415,7 +1415,7 @@
 | 757 | [Husniddin](https://github.com/HusniddinMavloniy) <sub>&#64;HusniddinMavloniy</sub> | **23** | 4 | <sub>Uzbekistan</sub> |
 | 758 | [Sergey K](https://github.com/unix3dgforce) <sub>&#64;unix3dgforce</sub> | **23** | 0 | <sub>Tashkent</sub> |
 | 759 | [Asilbek Karomatov](https://github.com/asilbek2706) <sub>&#64;asilbek2706</sub> | **22** | 119 | <sub>Alat, Bukhara, Uzbekistan</sub> |
-| 760 | [Otamurod Safarov](https://github.com/otamurod) <sub>&#64;otamurod</sub> | **22** | 115 | <sub>Tashkent, Uzbekistan</sub> |
+| 760 | [Otamurod Safarov](https://github.com/otamurod) <sub>&#64;otamurod</sub> | **22** | 114 | <sub>Tashkent, Uzbekistan</sub> |
 | 761 | [Sardorbek](https://github.com/sardorbek-jurakulov) <sub>&#64;sardorbek-jurakulov</sub> | **22** | 94 | <sub>Tashkent, Uzbekistan</sub> |
 | 762 | [Bunyodbek](https://github.com/BunyodbekNasriddinov) <sub>&#64;BunyodbekNasriddinov</sub> | **22** | 76 | <sub>Andijan Uzbekistan</sub> |
 | 763 | [Rahmiddin Asiydinov](https://github.com/rahmiddinasiydinov) <sub>&#64;rahmiddinasiydinov</sub> | **22** | 75 | <sub>Tashkent, Uzbekistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,381 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,400 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

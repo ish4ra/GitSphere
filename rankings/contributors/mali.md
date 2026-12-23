@@ -968,16 +968,16 @@
 | 132 | [fantome](https://github.com/fantome2025) <sub>&#64;fantome2025</sub> | **25** | 1 | 0 | 0 | 21 |
 | 133 | [Kassim KÉÏTA](https://github.com/Peaplekeita) <sub>&#64;Peaplekeita</sub> | **24** | 15 | 3 | 0 | 0 |
 | 134 | [Ali Timbo](https://github.com/alitimbo) <sub>&#64;alitimbo</sub> | **23** | 21 | 0 | 0 | 0 |
-| 135 | [Lamine Diarra](https://github.com/minato223) <sub>&#64;minato223</sub> | **23** | 18 | 0 | 0 | 0 |
-| 136 | [KalansoFac](https://github.com/KalansoFac) <sub>&#64;KalansoFac</sub> | **23** | 15 | 2 | 0 | 0 |
-| 137 | [Souleymane FOMBA](https://github.com/Overhaul2) <sub>&#64;Overhaul2</sub> | **23** | 11 | 6 | 0 | 0 |
-| 138 | [Abderhamane Traore](https://github.com/Abderhamane) <sub>&#64;Abderhamane</sub> | **22** | 21 | 0 | 0 | 0 |
-| 139 | [Jedéon COULIBALY](https://github.com/coulibajedeon-sys) <sub>&#64;coulibajedeon-sys</sub> | **22** | 18 | 0 | 0 | 0 |
-| 140 | [You Know Me!](https://github.com/OptimisticImpulse) <sub>&#64;OptimisticImpulse</sub> | **21** | 17 | 3 | 0 | 0 |
-| 141 | [Moussa0082](https://github.com/Moussa0082) <sub>&#64;Moussa0082</sub> | **21** | 16 | 0 | 0 | 0 |
-| 142 | [Alassane Diallo](https://github.com/Alassane-Diallo) <sub>&#64;Alassane-Diallo</sub> | **21** | 15 | 0 | 0 | 0 |
-| 143 | [bobmaiga](https://github.com/MIM223otaku) <sub>&#64;MIM223otaku</sub> | **20** | 17 | 0 | 0 | 0 |
-| 144 | [Aïssata TRAORE](https://github.com/Yaishaa) <sub>&#64;Yaishaa</sub> | **20** | 17 | 2 | 0 | 0 |
+| 135 | [KalansoFac](https://github.com/KalansoFac) <sub>&#64;KalansoFac</sub> | **23** | 15 | 2 | 0 | 0 |
+| 136 | [Souleymane FOMBA](https://github.com/Overhaul2) <sub>&#64;Overhaul2</sub> | **23** | 11 | 6 | 0 | 0 |
+| 137 | [Abderhamane Traore](https://github.com/Abderhamane) <sub>&#64;Abderhamane</sub> | **22** | 21 | 0 | 0 | 0 |
+| 138 | [Jedéon COULIBALY](https://github.com/coulibajedeon-sys) <sub>&#64;coulibajedeon-sys</sub> | **22** | 18 | 0 | 0 | 0 |
+| 139 | [You Know Me!](https://github.com/OptimisticImpulse) <sub>&#64;OptimisticImpulse</sub> | **21** | 17 | 3 | 0 | 0 |
+| 140 | [Moussa0082](https://github.com/Moussa0082) <sub>&#64;Moussa0082</sub> | **21** | 16 | 0 | 0 | 0 |
+| 141 | [Alassane Diallo](https://github.com/Alassane-Diallo) <sub>&#64;Alassane-Diallo</sub> | **21** | 15 | 0 | 0 | 0 |
+| 142 | [bobmaiga](https://github.com/MIM223otaku) <sub>&#64;MIM223otaku</sub> | **20** | 17 | 0 | 0 | 0 |
+| 143 | [Aïssata TRAORE](https://github.com/Yaishaa) <sub>&#64;Yaishaa</sub> | **20** | 17 | 2 | 0 | 0 |
+| 144 | [Lamine Diarra](https://github.com/minato223) <sub>&#64;minato223</sub> | **19** | 15 | 0 | 0 | 0 |
 | 145 | [Blendgenious](https://github.com/user0000111222sey) <sub>&#64;user0000111222sey</sub> | **19** | 15 | 0 | 0 | 0 |
 | 146 | [Abdoulaye Mahamadou Touré](https://github.com/abdoulaye1403) <sub>&#64;abdoulaye1403</sub> | **19** | 12 | 1 | 0 | 0 |
 | 147 | [Isby](https://github.com/isbydem9) <sub>&#64;isbydem9</sub> | **18** | 16 | 0 | 0 | 0 |

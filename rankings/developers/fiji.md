@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 387</sub></a> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 388</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -800,8 +800,8 @@
 | 166 | [David Anderson](https://github.com/DavidAndersonZhao) <sub>&#64;DavidAndersonZhao</sub> | **2** | 35 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 167 | [Digitaki Tuberi](https://github.com/diuz2beri) <sub>&#64;diuz2beri</sub> | **2** | 28 | <sub>Fiji</sub> |
 | 168 | [mi yang](https://github.com/yangmigh) <sub>&#64;yangmigh</sub> | **2** | 25 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 169 | [leo liu](https://github.com/bjlnly) <sub>&#64;bjlnly</sub> | **2** | 24 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 170 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **2** | 23 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 169 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **2** | 24 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
+| 170 | [leo liu](https://github.com/bjlnly) <sub>&#64;bjlnly</sub> | **2** | 24 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 171 | [Code9xs](https://github.com/Code9xs) <sub>&#64;Code9xs</sub> | **2** | 20 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 172 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **2** | 19 | <sub>0588,Emelia Rest,Marrceleneport…</sub> |
 | 173 | [TRooY Dan David](https://github.com/TRooYY) <sub>&#64;TRooYY</sub> | **2** | 16 | <sub>1688 ,Emelia Rest ,Marcelenepor…</sub> |

@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Yennego"><img src="https://avatars.githubusercontent.com/u/78429947?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yennego"><b>Zayzay J. Yennego</b></a><br><sub>&#64;Yennego · 0 followers</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">226</td>
+<td align="right"><b>256</b></td>
+<td align="right">220</td>
 <td align="right">34</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 878</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 883</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -591,24 +591,24 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
-<td align="right"><b>211</b></td>
-<td align="right">18</td>
-<td><sub>Johannesburg</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/tobykurien"><img src="https://avatars.githubusercontent.com/u/972315?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tobykurien"><b>Toby Kurien</b></a><br><sub>&#64;tobykurien</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">62</td>
 <td><sub>Johannesburg, South Africa</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/garrensmith"><img src="https://avatars.githubusercontent.com/u/179458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garrensmith"><b>Garren</b></a><br><sub>&#64;garrensmith</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">26</td>
 <td><sub>Johannesburg. South Africa</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/OlefileMamorare"><img src="https://avatars.githubusercontent.com/u/115598807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OlefileMamorare"><b>Olefile Mamorare</b></a><br><sub>&#64;OlefileMamorare</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">18</td>
+<td><sub>Johannesburg</sub></td>
 </tr>
 <tr>
 <td align="right">85</td>
@@ -635,22 +635,22 @@
 <td align="right">88</td>
 <td><a href="https://github.com/nogesiyasanga"><img src="https://avatars.githubusercontent.com/u/136093300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nogesiyasanga"><b>Siyasanga Noge</b></a><br><sub>&#64;nogesiyasanga</sub></td>
 <td align="right"><b>202</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td><sub>Cape Town</sub></td>
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/Philani56"><img src="https://avatars.githubusercontent.com/u/101722952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Philani56"><b>Nhlakanipho Philani Khumalo</b></a><br><sub>&#64;Philani56</sub></td>
-<td align="right"><b>200</b></td>
-<td align="right">91</td>
-<td><sub>South Africa</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/khanyicode"><img src="https://avatars.githubusercontent.com/u/141396685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khanyicode"><b>khanyisile</b></a><br><sub>&#64;khanyicode</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">22</td>
 <td><sub>south africa</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/Philani56"><img src="https://avatars.githubusercontent.com/u/101722952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Philani56"><b>Nhlakanipho Philani Khumalo</b></a><br><sub>&#64;Philani56</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">91</td>
+<td><sub>South Africa</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>
@@ -704,7 +704,7 @@
 <tr>
 <td align="right">98</td>
 <td><a href="https://github.com/mathew-jones-za"><img src="https://avatars.githubusercontent.com/u/92756446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mathew-jones-za"><b>Mathew Jones</b></a><br><sub>&#64;mathew-jones-za</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">6</td>
 <td><sub>South Africa</sub></td>
 </tr>

@@ -339,38 +339,38 @@
 </tr>
 <tr>
 <td align="right">46</td>
+<td><a href="https://github.com/mrsolo404"><img src="https://avatars.githubusercontent.com/u/131768385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrsolo404"><b>mrsolo404</b></a><br><sub>&#64;mrsolo404</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">5</td>
+<td><sub>Deceiver Cave, Bermuda Triangle, North Atlantic…</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
 <td><a href="https://github.com/uhasan1"><img src="https://avatars.githubusercontent.com/u/22601480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uhasan1"><b>Umar Hasan</b></a><br><sub>&#64;uhasan1</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">230</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Coder-God2901"><img src="https://avatars.githubusercontent.com/u/159409199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Coder-God2901"><b>Akshat Jain</b></a><br><sub>&#64;Coder-God2901</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">25</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/brianerdelyi"><img src="https://avatars.githubusercontent.com/u/10991944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brianerdelyi"><b>Brian Erdelyi</b></a><br><sub>&#64;brianerdelyi</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">21</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/emmatrain"><img src="https://avatars.githubusercontent.com/u/74253143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmatrain"><b>Emma Train</b></a><br><sub>&#64;emmatrain</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>Bermuda</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/mrsolo404"><img src="https://avatars.githubusercontent.com/u/131768385?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrsolo404"><b>mrsolo404</b></a><br><sub>&#64;mrsolo404</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">5</td>
-<td><sub>Deceiver Cave, Bermuda Triangle, North Atlantic…</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>

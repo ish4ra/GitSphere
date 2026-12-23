@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/AW.json">JSON</a>
 
 </div>
 
@@ -153,17 +153,17 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/cristiansotogarciaxatech"><img src="https://avatars.githubusercontent.com/u/292857994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cristiansotogarciaxatech"><b>Cristian Soto Garcia</b></a><br><sub>&#64;cristiansotogarciaxatech · 0 followers</sub></td>
-<td align="right"><b>19</b></td>
+<td align="right"><b>22</b></td>
 <td align="right">1</td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td align="right">0</td>
-<td align="right">6</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/XBrewyn"><img src="https://avatars.githubusercontent.com/u/42366713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XBrewyn"><b>Brewyn Frederick Espinal Mercado</b></a><br><sub>&#64;XBrewyn · 5 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">13</td>
+<td align="right"><b>19</b></td>
+<td align="right">14</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -487,7 +487,7 @@
 | 🥇 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **23** | #4 |
 | 🥈 | [Wesley Schwengle](https://github.com/waterkip) <sub>&#64;waterkip</sub> | **12** | #9 |
 | 🥉 | [Willem4130](https://github.com/willem4130) <sub>&#64;willem4130</sub> | **9** | #3 |
-| 4 | [Cristian Soto Garcia](https://github.com/cristiansotogarciaxatech) <sub>&#64;cristiansotogarciaxatech</sub> | **8** | #15 |
+| 4 | [Cristian Soto Garcia](https://github.com/cristiansotogarciaxatech) <sub>&#64;cristiansotogarciaxatech</sub> | **9** | #15 |
 | 5 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **3** | #8 |
 | 6 | [Brewyn Frederick Espinal Mercado](https://github.com/XBrewyn) <sub>&#64;XBrewyn</sub> | **2** | #16 |
 | 7 | [Alan A.](https://github.com/aarends) <sub>&#64;aarends</sub> | **2** | #36 |
@@ -514,8 +514,8 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Wesley Schwengle](https://github.com/waterkip) <sub>&#64;waterkip</sub> | **15** | #9 |
-| 🥈 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **6** | #4 |
-| 🥉 | [Cristian Soto Garcia](https://github.com/cristiansotogarciaxatech) <sub>&#64;cristiansotogarciaxatech</sub> | **6** | #15 |
+| 🥈 | [Cristian Soto Garcia](https://github.com/cristiansotogarciaxatech) <sub>&#64;cristiansotogarciaxatech</sub> | **7** | #15 |
+| 🥉 | [Esther Plomp](https://github.com/EstherPlomp) <sub>&#64;EstherPlomp</sub> | **6** | #4 |
 | 4 | [Nathan R](https://github.com/GeraldR12) <sub>&#64;GeraldR12</sub> | **5** | #8 |
 | 5 | [Stephan Zaat](https://github.com/StephanZaat) <sub>&#64;StephanZaat</sub> | **3** | #31 |
 | 6 | [N21](https://github.com/Antoine0823) <sub>&#64;Antoine0823</sub> | **3** | #32 |

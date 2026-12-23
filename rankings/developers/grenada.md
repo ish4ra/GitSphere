@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 570</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 573</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -860,7 +860,7 @@
 | 226 | [José Casal Fernández](https://github.com/Joseca18) <sub>&#64;Joseca18</sub> | **11** | 0 | <sub>Granada</sub> |
 | 227 | [Mario Ortega](https://github.com/Mariortega83) <sub>&#64;Mariortega83</sub> | **10** | 39 | <sub>Granada</sub> |
 | 228 | [Juan E. GM](https://github.com/juane619) <sub>&#64;juane619</sub> | **10** | 38 | <sub>Granada</sub> |
-| 229 | [Adriano García-Giralda Milena](https://github.com/adrianoggm) <sub>&#64;adrianoggm</sub> | **10** | 34 | <sub>Granada</sub> |
+| 229 | [Adriano García-Giralda Milena](https://github.com/adrianoggm) <sub>&#64;adrianoggm</sub> | **10** | 33 | <sub>Granada</sub> |
 | 230 | [rlopc](https://github.com/rlopc) <sub>&#64;rlopc</sub> | **10** | 23 | <sub>Granada</sub> |
 | 231 | [Nicole Yranzo Ghisolfi](https://github.com/niyranzo) <sub>&#64;niyranzo</sub> | **10** | 22 | <sub>Granada</sub> |
 | 232 | [Bianca Mesa](https://github.com/BiancaMesa) <sub>&#64;BiancaMesa</sub> | **10** | 18 | <sub>Granada</sub> |

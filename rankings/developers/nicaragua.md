@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 763</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/l3onte"><img src="https://avatars.githubusercontent.com/u/125931324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3onte"><b>Leonte</b></a><br><sub>&#64;l3onte</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">6</td>
-<td><sub>Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/DavidGDA"><img src="https://avatars.githubusercontent.com/u/138391657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavidGDA"><b>David Gabriel Álvarez Delgadillo</b></a><br><sub>&#64;DavidGDA</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">3</td>
 <td><sub>Managua, Managua, Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/l3onte"><img src="https://avatars.githubusercontent.com/u/125931324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/l3onte"><b>Leonte</b></a><br><sub>&#64;l3onte</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">6</td>
+<td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>

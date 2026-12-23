@@ -5,7 +5,7 @@
 "country": {"code":"PR","name":"Puerto Rico","slug":"puerto-rico"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":48,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":116,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":82,"terms":84,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":48,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":116,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":84,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNDE3MzE3Ng==","name":"kryo","nameWithOwner":"EsotericSoftware/kryo","url":"https://github.com/EsotericSoftware/kryo","description":"Java binary serialization and cloning: fast, efficient, automatic","stars":6552,"forks":850,"primaryLanguage":"HTML","license":{"spdxId":"BSD-3-Clause"},"createdAt":"2013-11-06T13:24:03Z","pushedAt":"2026-12-22T12:44:40Z","archived":false,"owner":{"login":"EsotericSoftware","name":"Esoteric Software","type":"Organization","url":"https://github.com/EsotericSoftware","location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk4MzAyMTgx","name":"spine-runtimes","nameWithOwner":"EsotericSoftware/spine-runtimes","url":"https://github.com/EsotericSoftware/spine-runtimes","description":"2D skeletal animation runtimes for Spine.","stars":5413,"forks":3166,"primaryLanguage":"C++","license":{"spdxId":"NOASSERTION"},"createdAt":"2013-02-19T23:49:37Z","pushedAt":"2026-12-22T14:02:01Z","archived":false,"owner":{"login":"EsotericSoftware","name":"Esoteric Software","type":"Organization","url":"https://github.com/EsotericSoftware","location":"Puerto Rico","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOQ9zZ_A","name":"Carto","nameWithOwner":"derek-diaz/Carto","url":"https://github.com/derek-diaz/Carto","description":"Carto is a lightweight inspector for exploring, publishing, and observing Zenoh data streams.","stars":51,"forks":1,"primaryLanguage":"TypeScript","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-01-20T20:16:24Z","pushedAt":"2026-09-07T23:52:28Z","archived":false,"owner":{"login":"derek-diaz","name":"Derek Diaz Correa","type":"User","url":"https://github.com/derek-diaz","location":"Caguas, PR","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-21"},
   {"rank":100,"id":"R_kgDOJrH2Eg","name":"EasyInstallerV2","nameWithOwner":"n6617x/EasyInstallerV2","url":"https://github.com/n6617x/EasyInstallerV2","description":"EasyInstallerV2","stars":48,"forks":38,"primaryLanguage":"C#","license":null,"createdAt":"2023-06-04T05:08:57Z","pushedAt":"2024-10-08T12:59:01Z","archived":false,"owner":{"login":"n6617x","name":"blk","type":"User","url":"https://github.com/n6617x","location":"Yabucoa, Puerto Rico, United States","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "88fe6a42a80ad7f3",
-"updatedAt": "2026-12-23T15:37:31.735Z",
+"contentHash": "7d0ba579fc9a38ec",
+"updatedAt": "2026-12-23T18:19:01.000Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-23T15:37:31.735Z"
+"generatedAt": "2026-12-23T18:19:01.000Z"
 }
