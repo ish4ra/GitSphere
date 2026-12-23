@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/jio-serca"><img src="https://avatars.githubusercontent.com/u/88724365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jio-serca"><b>Sergio Soares</b></a><br><sub>&#64;jio-serca · 0 followers</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">69</td>
+<td align="right"><b>90</b></td>
+<td align="right">83</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/XICANO88"><img src="https://avatars.githubusercontent.com/u/271151455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XICANO88"><b>XICANO</b></a><br><sub>&#64;XICANO88 · 1 followers</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">63</td>
+<td align="right"><b>69</b></td>
+<td align="right">65</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/gabriel-de-jesus"><img src="https://avatars.githubusercontent.com/u/96556577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-de-jesus"><b>Gabriel de Jesus</b></a><br><sub>&#64;gabriel-de-jesus · 4 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">34</td>
+<td align="right"><b>38</b></td>
+<td align="right">37</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

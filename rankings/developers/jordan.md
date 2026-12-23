@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 603</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/jaberjaber23"><img src="https://avatars.githubusercontent.com/u/103749727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaberjaber23"><b>Jaber Jaber</b></a><br><sub>&#64;jaberjaber23</sub></td>
-<td align="right"><b>468</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">39</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
@@ -792,18 +792,18 @@
 | 158 | [Khalid Tarazi](https://github.com/Khalid-Tarazi) <sub>&#64;Khalid-Tarazi</sub> | **44** | 33 | <sub>Amman, Jordan</sub> |
 | 159 | [Ayat Khrisat](https://github.com/AyatKhraisat) <sub>&#64;AyatKhraisat</sub> | **44** | 32 | <sub>Jordan</sub> |
 | 160 | [Ala&#39;a Mezian](https://github.com/AlaaMezian) <sub>&#64;AlaaMezian</sub> | **44** | 12 | <sub>Amman, Jordan</sub> |
-| 161 | [Kareem Deek](https://github.com/kareem-aldeek) <sub>&#64;kareem-aldeek</sub> | **43** | 81 | <sub>Amman, Jordan</sub> |
-| 162 | [Mohammed Zarifeh](https://github.com/mzarifeh05) <sub>&#64;mzarifeh05</sub> | **43** | 33 | <sub>Amman, Jordan</sub> |
-| 163 | [Mo Mansour](https://github.com/itsmohmans) <sub>&#64;itsmohmans</sub> | **43** | 32 | <sub>Amman, Jordan</sub> |
-| 164 | [Mohammad Abu Musa](https://github.com/mabumusa1) <sub>&#64;mabumusa1</sub> | **43** | 15 | <sub>Amman,Jordan</sub> |
-| 165 | [Mohammad AL-Moghrabi](https://github.com/moghrabi1996) <sub>&#64;moghrabi1996</sub> | **43** | 8 | <sub>Amman-Jordan</sub> |
-| 166 | [Ali Baker Sartawi](https://github.com/AliBakerSartawi) <sub>&#64;AliBakerSartawi</sub> | **43** | 5 | <sub>Amman, Jordan</sub> |
-| 167 | [Yaser Al-Ananbeh](https://github.com/yaserananbeh) <sub>&#64;yaserananbeh</sub> | **42** | 103 | <sub>Jordan</sub> |
-| 168 | [Abdallah Zakaria](https://github.com/Abdallah-Zakaria) <sub>&#64;Abdallah-Zakaria</sub> | **42** | 50 | <sub>Amman, Jordan</sub> |
-| 169 | [Bisharah Estephan](https://github.com/estephanbe) <sub>&#64;estephanbe</sub> | **42** | 29 | <sub>Jordan</sub> |
-| 170 | [Dana Kiswani](https://github.com/Dana-Kiswani) <sub>&#64;Dana-Kiswani</sub> | **42** | 19 | <sub>Amman-Jordan</sub> |
-| 171 | [Sahil H. Mobaidin](https://github.com/sahilmob) <sub>&#64;sahilmob</sub> | **41** | 231 | <sub>Amman, Jordan</sub> |
-| 172 | [Majd Alkilany](https://github.com/majdalkilany) <sub>&#64;majdalkilany</sub> | **41** | 94 | <sub>Amman, Jordan</sub> |
+| 161 | [Mohammed Zarifeh](https://github.com/mzarifeh05) <sub>&#64;mzarifeh05</sub> | **43** | 33 | <sub>Amman, Jordan</sub> |
+| 162 | [Mo Mansour](https://github.com/itsmohmans) <sub>&#64;itsmohmans</sub> | **43** | 32 | <sub>Amman, Jordan</sub> |
+| 163 | [Mohammad Abu Musa](https://github.com/mabumusa1) <sub>&#64;mabumusa1</sub> | **43** | 15 | <sub>Amman,Jordan</sub> |
+| 164 | [Mohammad AL-Moghrabi](https://github.com/moghrabi1996) <sub>&#64;moghrabi1996</sub> | **43** | 8 | <sub>Amman-Jordan</sub> |
+| 165 | [Ali Baker Sartawi](https://github.com/AliBakerSartawi) <sub>&#64;AliBakerSartawi</sub> | **43** | 5 | <sub>Amman, Jordan</sub> |
+| 166 | [Yaser Al-Ananbeh](https://github.com/yaserananbeh) <sub>&#64;yaserananbeh</sub> | **42** | 103 | <sub>Jordan</sub> |
+| 167 | [Abdallah Zakaria](https://github.com/Abdallah-Zakaria) <sub>&#64;Abdallah-Zakaria</sub> | **42** | 50 | <sub>Amman, Jordan</sub> |
+| 168 | [Bisharah Estephan](https://github.com/estephanbe) <sub>&#64;estephanbe</sub> | **42** | 29 | <sub>Jordan</sub> |
+| 169 | [Dana Kiswani](https://github.com/Dana-Kiswani) <sub>&#64;Dana-Kiswani</sub> | **42** | 19 | <sub>Amman-Jordan</sub> |
+| 170 | [Sahil H. Mobaidin](https://github.com/sahilmob) <sub>&#64;sahilmob</sub> | **41** | 231 | <sub>Amman, Jordan</sub> |
+| 171 | [Majd Alkilany](https://github.com/majdalkilany) <sub>&#64;majdalkilany</sub> | **41** | 94 | <sub>Amman, Jordan</sub> |
+| 172 | [Kareem Deek](https://github.com/kareem-aldeek) <sub>&#64;kareem-aldeek</sub> | **41** | 81 | <sub>Amman, Jordan</sub> |
 | 173 | [Shaker AbuDrais](https://github.com/shakerAbuDrais) <sub>&#64;shakerAbuDrais</sub> | **41** | 52 | <sub>Jordan - Amman</sub> |
 | 174 | [Ahmad Aldabouqi²](https://github.com/ahmadaldabouqii) <sub>&#64;ahmadaldabouqii</sub> | **41** | 47 | <sub>Amman, Jordan</sub> |
 | 175 | [Maher](https://github.com/abaza738) <sub>&#64;abaza738</sub> | **41** | 46 | <sub>Amman, Jordan</sub> |

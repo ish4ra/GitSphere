@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 583</sub></a> |
+| <a href="../macao.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 586</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/ny-shao"><img src="https://avatars.githubusercontent.com/u/1092137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ny-shao"><b>Ning-Yi SHAO</b></a><br><sub>&#64;ny-shao</sub></td>
-<td align="right"><b>58</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">13</td>
 <td><sub>Macau</sub></td>
 </tr>
@@ -757,7 +757,7 @@
 | 123 | [Dan Chen](https://github.com/chenyunda218) <sub>&#64;chenyunda218</sub> | **10** | 30 | <sub>Macau</sub> |
 | 124 | [LIU HAOCHEN](https://github.com/LHappyCureall) <sub>&#64;LHappyCureall</sub> | **10** | 22 | <sub>Macau</sub> |
 | 125 | [Tony Huiquan Zhang](https://github.com/huiquanR) <sub>&#64;huiquanR</sub> | **10** | 15 | <sub>Macao</sub> |
-| 126 | [Zeongit J.](https://github.com/JipZeonGit) <sub>&#64;JipZeonGit</sub> | **10** | 13 | <sub>Macao SAR</sub> |
+| 126 | [Zeongit J.](https://github.com/JipZeonGit) <sub>&#64;JipZeonGit</sub> | **10** | 14 | <sub>Macao SAR</sub> |
 | 127 | [Victor](https://github.com/mrvictoru) <sub>&#64;mrvictoru</sub> | **10** | 13 | <sub>Macau</sub> |
 | 128 | [Bevis Leong](https://github.com/bottleleong) <sub>&#64;bottleleong</sub> | **10** | 12 | <sub>Macau</sub> |
 | 129 | [XIE JIEFENG](https://github.com/vitem98) <sub>&#64;vitem98</sub> | **10** | 10 | <sub>Macao</sub> |

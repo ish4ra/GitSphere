@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 837</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -529,7 +529,7 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/jaime-olivares.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaime-olivares/zipstorer"><b>jaime-olivares/zipstorer</b></a><br><sub>A Pure C# Class to Store Files in Zip</sub></td>
-<td align="right"><b>191</b></td>
+<td align="right"><b>192</b></td>
 <td align="right">65</td>
 <td>C#</td>
 </tr>

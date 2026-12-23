@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 982</sub></a> |
+| <a href="../egypt.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -424,15 +424,15 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/amrbashir"><img src="https://avatars.githubusercontent.com/u/48618675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amrbashir"><b>Amr Bashir</b></a><br><sub>&#64;amrbashir</sub></td>
-<td align="right"><b>537</b></td>
+<td align="right"><b>538</b></td>
 <td align="right">46</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/SamDozer"><img src="https://avatars.githubusercontent.com/u/77494584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SamDozer"><b>Hossam</b></a><br><sub>&#64;SamDozer</sub></td>
-<td align="right"><b>532</b></td>
-<td align="right">22</td>
+<td align="right"><b>534</b></td>
+<td align="right">28</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/SoftEng-Islam"><img src="https://avatars.githubusercontent.com/u/142545372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoftEng-Islam"><b>Islam Ahmed</b></a><br><sub>&#64;SoftEng-Islam</sub></td>
-<td align="right"><b>489</b></td>
-<td align="right">84</td>
-<td><sub>Egypt</sub></td>
+<td><a href="https://github.com/MennaSayed46"><img src="https://avatars.githubusercontent.com/u/167047195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MennaSayed46"><b>Menna Sayed</b></a><br><sub>&#64;MennaSayed46</sub></td>
+<td align="right"><b>487</b></td>
+<td align="right">29</td>
+<td><sub>Giza,Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/MennaSayed46"><img src="https://avatars.githubusercontent.com/u/167047195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MennaSayed46"><b>Menna Sayed</b></a><br><sub>&#64;MennaSayed46</sub></td>
-<td align="right"><b>488</b></td>
-<td align="right">29</td>
-<td><sub>Giza,Egypt</sub></td>
+<td><a href="https://github.com/SoftEng-Islam"><img src="https://avatars.githubusercontent.com/u/142545372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SoftEng-Islam"><b>Islam Ahmed</b></a><br><sub>&#64;SoftEng-Islam</sub></td>
+<td align="right"><b>486</b></td>
+<td align="right">84</td>
+<td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/moelzanaty3"><img src="https://avatars.githubusercontent.com/u/16934778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moelzanaty3"><b>Mohammed Elzanaty</b></a><br><sub>&#64;moelzanaty3</sub></td>
-<td align="right"><b>451</b></td>
+<td align="right"><b>450</b></td>
 <td align="right">131</td>
 <td><sub>Cairo, Egypt</sub></td>
 </tr>
@@ -528,17 +528,17 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/malak-sisar"><img src="https://avatars.githubusercontent.com/u/213843759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malak-sisar"><b>malak abu al roos 🇵🇸</b></a><br><sub>&#64;malak-sisar</sub></td>
-<td align="right"><b>443</b></td>
-<td align="right">7</td>
-<td><sub>Gaza ,PalestineI currently live in Cairo, Egypt</sub></td>
+<td><a href="https://github.com/MahmoudReda11"><img src="https://avatars.githubusercontent.com/u/115508120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahmoudReda11"><b>Mahmoud Reda</b></a><br><sub>&#64;MahmoudReda11</sub></td>
+<td align="right"><b>441</b></td>
+<td align="right">46</td>
+<td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/MahmoudReda11"><img src="https://avatars.githubusercontent.com/u/115508120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahmoudReda11"><b>Mahmoud Reda</b></a><br><sub>&#64;MahmoudReda11</sub></td>
-<td align="right"><b>442</b></td>
-<td align="right">46</td>
-<td><sub>Egypt</sub></td>
+<td><a href="https://github.com/malak-sisar"><img src="https://avatars.githubusercontent.com/u/213843759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malak-sisar"><b>malak abu al roos 🇵🇸</b></a><br><sub>&#64;malak-sisar</sub></td>
+<td align="right"><b>441</b></td>
+<td align="right">7</td>
+<td><sub>Gaza ,PalestineI currently live in Cairo, Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -798,8 +798,8 @@
 | 164 | [ahmed khalifa](https://github.com/Ahm7dKhalifa) <sub>&#64;Ahm7dKhalifa</sub> | **258** | 82 | <sub>Egypt</sub> |
 | 165 | [Mohamed Hossam](https://github.com/mo-hossam-stack) <sub>&#64;mo-hossam-stack</sub> | **257** | 50 | <sub>Egypt</sub> |
 | 166 | [Omar Fathy](https://github.com/omarmfathy219) <sub>&#64;omarmfathy219</sub> | **256** | 78 | <sub>Egypt</sub> |
-| 167 | [Salah Elhossiny](https://github.com/Salah856) <sub>&#64;Salah856</sub> | **255** | 470 | <sub>EGYPT</sub> |
-| 168 | [0x88](https://github.com/h0tak88r) <sub>&#64;h0tak88r</sub> | **255** | 52 | <sub>CAIRO-EGYPT</sub> |
+| 167 | [0x88](https://github.com/h0tak88r) <sub>&#64;h0tak88r</sub> | **256** | 52 | <sub>CAIRO-EGYPT</sub> |
+| 168 | [Salah Elhossiny](https://github.com/Salah856) <sub>&#64;Salah856</sub> | **255** | 470 | <sub>EGYPT</sub> |
 | 169 | [Moataz Mohammady](https://github.com/MoatazAbdAlmageed) <sub>&#64;MoatazAbdAlmageed</sub> | **254** | 194 | <sub>Egypt</sub> |
 | 170 | [waleedassar](https://github.com/waleedassar) <sub>&#64;waleedassar</sub> | **254** | 61 | <sub>Egypt</sub> |
 | 171 | [Amr Abdellatif](https://github.com/Amr-Abdellatif) <sub>&#64;Amr-Abdellatif</sub> | **254** | 52 | <sub>egypt</sub> |

@@ -142,7 +142,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 23 | 🇬🇪 [Georgia](./georgia.md) | 🟢 100 | 76k | <sub>databasus/databasus · ★ 9.5k</sub> |
 | 24 | 🇳🇵 [Nepal](./nepal.md) | 🟢 100 | 59k | <sub>lohanidamodar/flutter&#95;ui&#95;challenges · ★ 4.7k</sub> |
 | 25 | 🇸🇦 [Saudi Arabia](./saudi-arabia.md) | 🟢 100 | 44k | <sub>orangci/walls-catppuccin-mocha · ★ 3.0k</sub> |
-| 26 | 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟢 100 | 34k | <sub>keylase/nvidia-patch · ★ 4.9k</sub> |
+| 26 | 🇺🇿 [Uzbekistan](./uzbekistan.md) | 🟢 100 | 35k | <sub>keylase/nvidia-patch · ★ 4.9k</sub> |
 | 27 | 🇴🇲 [Oman](./oman.md) | 🟡 100 | 27k | <sub>shihabal3amri/DiPlay · ★ 15k</sub> |
 | 28 | 🇰🇼 [Kuwait](./kuwait.md) | 🟡 100 | 27k | <sub>obytes/react-native-template-obytes · ★ 4.4k</sub> |
 | 29 | 🇮🇶 [Iraq](./iraq.md) | 🟡 100 | 27k | <sub>PawanOsman/OpenCursor · ★ 6.1k</sub> |
@@ -284,9 +284,9 @@ Countries are grouped by region and sorted by the combined stars of each country
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇧🇷 [Brazil](./brazil.md) | 🟢 100 | 1.2M | <sub>avelino/awesome-go · ★ 201k</sub> |
 | 2 | 🇦🇷 [Argentina](./argentina.md) | 🟢 100 | 266k | <sub>aseprite/aseprite · ★ 42k</sub> |
-| 3 | 🇨🇴 [Colombia](./colombia.md) | 🟢 100 | 79k | <sub>nodesource/distributions · ★ 14k</sub> |
+| 3 | 🇨🇴 [Colombia](./colombia.md) | 🟢 100 | 80k | <sub>nodesource/distributions · ★ 14k</sub> |
 | 4 | 🇵🇪 [Peru](./peru.md) | 🟢 100 | 73k | <sub>hpneo/gmaps · ★ 7.0k</sub> |
-| 5 | 🇺🇾 [Uruguay](./uruguay.md) | 🟢 100 | 69k | <sub>diegomura/react-pdf · ★ 17k</sub> |
+| 5 | 🇺🇾 [Uruguay](./uruguay.md) | 🟢 100 | 70k | <sub>diegomura/react-pdf · ★ 17k</sub> |
 | 6 | 🇨🇱 [Chile](./chile.md) | 🟢 100 | 68k | <sub>chaskiq/chaskiq · ★ 3.6k</sub> |
 | 7 | 🇪🇨 [Ecuador](./ecuador.md) | 🟢 100 | 53k | <sub>eythaann/Seelen-UI · ★ 19k</sub> |
 | 8 | 🇵🇾 [Paraguay](./paraguay.md) | 🟡 100 | 32k | <sub>PavelDoGreat/WebGL-Fluid-Simulation · ★ 17k</sub> |

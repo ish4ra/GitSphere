@@ -940,24 +940,24 @@
 | 104 | [Abdoul Razak Moubarak](https://github.com/Mounba-j) <sub>&#64;Mounba-j</sub> | **12** | 8 | 1 | 0 | 0 |
 | 105 | [Dodzi AHNERT](https://github.com/dodziahnert) <sub>&#64;dodziahnert</sub> | **12** | 7 | 1 | 0 | 0 |
 | 106 | [Zaneidou Liman Abdoul Razak](https://github.com/Danliman12) <sub>&#64;Danliman12</sub> | **11** | 8 | 0 | 0 | 0 |
-| 107 | [Issoufa](https://github.com/issoufaao) <sub>&#64;issoufaao</sub> | **10** | 8 | 1 | 0 | 0 |
-| 108 | [Nura jibrin](https://github.com/jibzmx1) <sub>&#64;jibzmx1</sub> | **10** | 7 | 0 | 0 | 0 |
-| 109 | [Ibrahim Boubacar](https://github.com/ibkhall) <sub>&#64;ibkhall</sub> | **10** | 6 | 0 | 0 | 1 |
-| 110 | [PVI](https://github.com/pvizinder) <sub>&#64;pvizinder</sub> | **10** | 4 | 0 | 0 | 0 |
-| 111 | [Siradji Ali Musa Officiall](https://github.com/airadjialimusa) <sub>&#64;airadjialimusa</sub> | **10** | 3 | 2 | 0 | 1 |
-| 112 | [Mahamadou Aminou Abdou Illa](https://github.com/Mahamadou-Aminou) <sub>&#64;Mahamadou-Aminou</sub> | **10** | 0 | 0 | 0 | 0 |
-| 113 | [Ismael](https://github.com/IsmaelSalifouAdamou) <sub>&#64;IsmaelSalifouAdamou</sub> | **9** | 8 | 0 | 0 | 0 |
-| 114 | [Tchiffamed](https://github.com/tchiffaMed) <sub>&#64;tchiffaMed</sub> | **9** | 7 | 0 | 0 | 0 |
-| 115 | [kylsoft](https://github.com/kylsoft) <sub>&#64;kylsoft</sub> | **9** | 7 | 1 | 0 | 0 |
-| 116 | [Moulaye Omar](https://github.com/moulaye-omar) <sub>&#64;moulaye-omar</sub> | **9** | 6 | 0 | 0 | 0 |
-| 117 | [Souleymane Abdou](https://github.com/ahsouleymane) <sub>&#64;ahsouleymane</sub> | **9** | 5 | 1 | 0 | 0 |
-| 118 | [Mounkaila Abdoulaye](https://github.com/jmasto-dev) <sub>&#64;jmasto-dev</sub> | **9** | 3 | 0 | 0 | 0 |
-| 119 | [Khalid](https://github.com/haliloumamanekhalid) <sub>&#64;haliloumamanekhalid</sub> | **8** | 7 | 0 | 0 | 0 |
-| 120 | [Manba](https://github.com/sani165344-eng) <sub>&#64;sani165344-eng</sub> | **8** | 5 | 0 | 0 | 0 |
-| 121 | [MAHAMANE MOUSTAPHA Lawali](https://github.com/MAHAMANEMOUSTAPHA) <sub>&#64;MAHAMANEMOUSTAPHA</sub> | **8** | 4 | 0 | 0 | 1 |
-| 122 | [Nalokoyo Tassaou Mahamadou Massour](https://github.com/mnalokoyotassaou-lang) <sub>&#64;mnalokoyotassaou-lang</sub> | **8** | 4 | 0 | 0 | 0 |
-| 123 | [NigExpert Consulting](https://github.com/nigexpertcnsltg) <sub>&#64;nigexpertcnsltg</sub> | **8** | 4 | 0 | 0 | 0 |
-| 124 | [Ibrahim Boubacar](https://github.com/sinediss) <sub>&#64;sinediss</sub> | **8** | 4 | 0 | 0 | 0 |
+| 107 | [Ibrahim Boubacar](https://github.com/sinediss) <sub>&#64;sinediss</sub> | **11** | 4 | 0 | 0 | 0 |
+| 108 | [Issoufa](https://github.com/issoufaao) <sub>&#64;issoufaao</sub> | **10** | 8 | 1 | 0 | 0 |
+| 109 | [Nura jibrin](https://github.com/jibzmx1) <sub>&#64;jibzmx1</sub> | **10** | 7 | 0 | 0 | 0 |
+| 110 | [Ibrahim Boubacar](https://github.com/ibkhall) <sub>&#64;ibkhall</sub> | **10** | 6 | 0 | 0 | 1 |
+| 111 | [PVI](https://github.com/pvizinder) <sub>&#64;pvizinder</sub> | **10** | 4 | 0 | 0 | 0 |
+| 112 | [Siradji Ali Musa Officiall](https://github.com/airadjialimusa) <sub>&#64;airadjialimusa</sub> | **10** | 3 | 2 | 0 | 1 |
+| 113 | [Mahamadou Aminou Abdou Illa](https://github.com/Mahamadou-Aminou) <sub>&#64;Mahamadou-Aminou</sub> | **10** | 0 | 0 | 0 | 0 |
+| 114 | [Ismael](https://github.com/IsmaelSalifouAdamou) <sub>&#64;IsmaelSalifouAdamou</sub> | **9** | 8 | 0 | 0 | 0 |
+| 115 | [Tchiffamed](https://github.com/tchiffaMed) <sub>&#64;tchiffaMed</sub> | **9** | 7 | 0 | 0 | 0 |
+| 116 | [kylsoft](https://github.com/kylsoft) <sub>&#64;kylsoft</sub> | **9** | 7 | 1 | 0 | 0 |
+| 117 | [Moulaye Omar](https://github.com/moulaye-omar) <sub>&#64;moulaye-omar</sub> | **9** | 6 | 0 | 0 | 0 |
+| 118 | [Souleymane Abdou](https://github.com/ahsouleymane) <sub>&#64;ahsouleymane</sub> | **9** | 5 | 1 | 0 | 0 |
+| 119 | [Mounkaila Abdoulaye](https://github.com/jmasto-dev) <sub>&#64;jmasto-dev</sub> | **9** | 3 | 0 | 0 | 0 |
+| 120 | [Khalid](https://github.com/haliloumamanekhalid) <sub>&#64;haliloumamanekhalid</sub> | **8** | 7 | 0 | 0 | 0 |
+| 121 | [Manba](https://github.com/sani165344-eng) <sub>&#64;sani165344-eng</sub> | **8** | 5 | 0 | 0 | 0 |
+| 122 | [MAHAMANE MOUSTAPHA Lawali](https://github.com/MAHAMANEMOUSTAPHA) <sub>&#64;MAHAMANEMOUSTAPHA</sub> | **8** | 4 | 0 | 0 | 1 |
+| 123 | [Nalokoyo Tassaou Mahamadou Massour](https://github.com/mnalokoyotassaou-lang) <sub>&#64;mnalokoyotassaou-lang</sub> | **8** | 4 | 0 | 0 | 0 |
+| 124 | [NigExpert Consulting](https://github.com/nigexpertcnsltg) <sub>&#64;nigexpertcnsltg</sub> | **8** | 4 | 0 | 0 | 0 |
 | 125 | [Amadou Moussa Ibrahim](https://github.com/ibrahimcheik) <sub>&#64;ibrahimcheik</sub> | **8** | 3 | 0 | 0 | 0 |
 | 126 | [AbdoulM](https://github.com/Abdoulm227) <sub>&#64;Abdoulm227</sub> | **7** | 5 | 0 | 0 | 0 |
 | 127 | [nasserzossou](https://github.com/nasserzossou) <sub>&#64;nasserzossou</sub> | **7** | 4 | 1 | 0 | 0 |

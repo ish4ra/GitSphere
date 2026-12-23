@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 942</sub></a> |
+| <a href="../portugal.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/portugal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 948</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;253k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;252k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PT.json">JSON</a>
 
 </div>
 
@@ -459,14 +459,14 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/EDGI9"><img src="https://avatars.githubusercontent.com/u/24766085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EDGI9"><b>Edgar Dias</b></a><br><sub>&#64;EDGI9</sub></td>
-<td align="right"><b>557</b></td>
+<td align="right"><b>555</b></td>
 <td align="right">18</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/RuiRomano"><img src="https://avatars.githubusercontent.com/u/10808715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RuiRomano"><b>Rui Romano</b></a><br><sub>&#64;RuiRomano</sub></td>
-<td align="right"><b>548</b></td>
+<td align="right"><b>547</b></td>
 <td align="right">51</td>
 <td><sub>Portugal</sub></td>
 </tr>
@@ -543,8 +543,8 @@
 <tr>
 <td align="right">75</td>
 <td><a href="https://github.com/FFY00"><img src="https://avatars.githubusercontent.com/u/11718923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FFY00"><b>Filipe Laíns</b></a><br><sub>&#64;FFY00</sub></td>
-<td align="right"><b>492</b></td>
-<td align="right">302</td>
+<td align="right"><b>491</b></td>
+<td align="right">303</td>
 <td><sub>Portugal</sub></td>
 </tr>
 <tr>

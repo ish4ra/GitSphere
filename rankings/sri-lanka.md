@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 927</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/VehanRajintha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VehanRajintha/Free-Unlimited-Google-Cloud-Backup-Magisk-Module"><b>VehanRajintha/Free-Unlimited-Google-Cloud-Backup-Magisk-Module</b></a><br><sub>This is a Magisk module and from this you can get Unlimited Google Cloud Storage to backup Photos and Videos on your de…</sub></td>
-<td align="right"><b>390</b></td>
+<td align="right"><b>391</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/PehanIn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PehanIn/ISO-27001-2022-Toolkit"><b>PehanIn/ISO-27001-2022-Toolkit</b></a><br><sub>This repository provides an ISO 27001:2022 Toolkit, including templates, checklists, and policies to help organizations…</sub></td>
-<td align="right"><b>380</b></td>
+<td align="right"><b>381</b></td>
 <td align="right">162</td>
 <td>—</td>
 </tr>

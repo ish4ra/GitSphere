@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 664</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 667</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/ahmedrangel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedrangel/instagram-media-scraper"><b>ahmedrangel/instagram-media-scraper</b></a><br><sub>A simple Node.js code to get public information and media from every Instagram post or reel URL without API. Working 20…</sub></td>
 <td align="right"><b>187</b></td>
-<td align="right">24</td>
+<td align="right">23</td>
 <td>JavaScript</td>
 </tr>
 <tr>

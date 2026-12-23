@@ -185,17 +185,17 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/gabriel-de-jesus"><img src="https://avatars.githubusercontent.com/u/96556577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-de-jesus"><b>Gabriel de Jesus</b></a><br><sub>&#64;gabriel-de-jesus</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">4</td>
+<td><sub>Dili, Timor-Leste</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/thomasloy"><img src="https://avatars.githubusercontent.com/u/3941052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasloy"><b>Thomas Loy</b></a><br><sub>&#64;thomasloy</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">4</td>
 <td><sub>East Timor</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/gabriel-de-jesus"><img src="https://avatars.githubusercontent.com/u/96556577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-de-jesus"><b>Gabriel de Jesus</b></a><br><sub>&#64;gabriel-de-jesus</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/jio-serca"><img src="https://avatars.githubusercontent.com/u/88724365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jio-serca"><b>Sergio Soares</b></a><br><sub>&#64;jio-serca</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">7</td>
+<td><sub>Dili, Timor Leste</sub></td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/fabiza"><img src="https://avatars.githubusercontent.com/u/20694258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabiza"><b>Fabio Rosano</b></a><br><sub>&#64;fabiza</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/jeaniniarmindo"><img src="https://avatars.githubusercontent.com/u/40534274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeaniniarmindo"><b>JEANINI ARMINDO MANEMUNA RIBEIRO SOARES</b></a><br><sub>&#64;jeaniniarmindo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Timor - Leste</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/timlex17-bit"><img src="https://avatars.githubusercontent.com/u/259362710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timlex17-bit"><b>TULA-HAU</b></a><br><sub>&#64;timlex17-bit</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>30 de Agosto, Comoro, Dom Aleixo, Díli, Timor-L…</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/25086luciomalik"><img src="https://avatars.githubusercontent.com/u/342847022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/25086luciomalik"><b>Lucio Amaral</b></a><br><sub>&#64;25086luciomalik</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/bootcreepecraft"><img src="https://avatars.githubusercontent.com/u/183258785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bootcreepecraft"><b>bootcreepecraft</b></a><br><sub>&#64;bootcreepecraft</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Oost-Timor (TL)</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/dbootrego-star"><img src="https://avatars.githubusercontent.com/u/248585189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dbootrego-star"><b>Julio Amaral do Rego</b></a><br><sub>&#64;dbootrego-star</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Dili, Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/durtrogaymar"><img src="https://avatars.githubusercontent.com/u/183277866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/durtrogaymar"><b>durtrogaymar</b></a><br><sub>&#64;durtrogaymar</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Oost-Timor (TL)</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/itadseis-alt"><img src="https://avatars.githubusercontent.com/u/239285203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itadseis-alt"><b>Lybra Mendes</b></a><br><sub>&#64;itadseis-alt</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/NickyNoodlePaws"><img src="https://avatars.githubusercontent.com/u/154278940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NickyNoodlePaws"><b>NickyNoodlePaws</b></a><br><sub>&#64;NickyNoodlePaws</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>East Timor</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/sportsmendeadasted"><img src="https://avatars.githubusercontent.com/u/181563059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sportsmendeadasted"><b>sportsmendeadasted</b></a><br><sub>&#64;sportsmendeadasted</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste (TL)</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/TetonsKafe"><img src="https://avatars.githubusercontent.com/u/140372816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TetonsKafe"><b>TETONSKafe</b></a><br><sub>&#64;TetonsKafe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor Leste</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/blackstarevergirl"><img src="https://avatars.githubusercontent.com/u/182451650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackstarevergirl"><b>blackstarevergirl</b></a><br><sub>&#64;blackstarevergirl</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Oost-Timor (TL)</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/Delvio12345"><img src="https://avatars.githubusercontent.com/u/105532862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Delvio12345"><b>Delvio Soares De Sales, S.kom</b></a><br><sub>&#64;Delvio12345</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Dili/Becora</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,55 +732,55 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Disty Aparicio D&#39;Sousa](https://github.com/distysousa-1996) <sub>&#64;distysousa-1996</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
-| 102 | [FDSL-Collab](https://github.com/FDSL-Collab) <sub>&#64;FDSL-Collab</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
-| 103 | [Igildo Soares Brito](https://github.com/Gio030393) <sub>&#64;Gio030393</sub> | **0** | 4 | <sub>dili,timor-leste</sub> |
-| 104 | [Inacio da Costa Ximenes](https://github.com/inacioximenes2022) <sub>&#64;inacioximenes2022</sub> | **0** | 4 | <sub>Dili/Timor-Leste</sub> |
-| 105 | [mundosbarreto](https://github.com/mundosbarreto) <sub>&#64;mundosbarreto</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
-| 106 | [Rivaldo Pedro Assis de Deus](https://github.com/Rival130) <sub>&#64;Rival130</sub> | **0** | 4 | <sub>Timor-Leste, Dili, Dom-Aleixo,…</sub> |
-| 107 | [Makerek](https://github.com/Samthreemakerek) <sub>&#64;Samthreemakerek</sub> | **0** | 4 | <sub>East Timor</sub> |
-| 108 | [Abrao Glorito DC](https://github.com/abraog) <sub>&#64;abraog</sub> | **0** | 3 | <sub>Timor-Leste</sub> |
-| 109 | [Adriano Elu](https://github.com/AdrianoBlog038) <sub>&#64;AdrianoBlog038</sub> | **0** | 3 | <sub>Dili,Timor-Leste</sub> |
-| 110 | [Antonio Sarmento](https://github.com/antoniosarmento093-rgb) <sub>&#64;antoniosarmento093-rgb</sub> | **0** | 3 | <sub>Dili Timor Leste</sub> |
-| 111 | [David Gomes de Araujo](https://github.com/davidgomesdearaujo25) <sub>&#64;davidgomesdearaujo25</sub> | **0** | 3 | <sub>Timor-Leste</sub> |
-| 112 | [Gio](https://github.com/giobelo) <sub>&#64;giobelo</sub> | **0** | 3 | <sub>Dili, Timor-Leste</sub> |
-| 113 | [Horacio Abilio](https://github.com/horacioabilio) <sub>&#64;horacioabilio</sub> | **0** | 3 | <sub>Dili, Timor-Leste</sub> |
-| 114 | [Joao Correia Freitas](https://github.com/joaocf87510) <sub>&#64;joaocf87510</sub> | **0** | 3 | <sub>Dili, Timor-Leste</sub> |
-| 115 | [Welca Aman](https://github.com/welcaaman) <sub>&#64;welcaaman</sub> | **0** | 3 | <sub>Kaikoli, Dili, Timor-Leste</sub> |
-| 116 | [Marcos Ximenes](https://github.com/ximenes-oss) <sub>&#64;ximenes-oss</sub> | **0** | 3 | <sub>Dili Timor-Leste</sub> |
-| 117 | [Aquelino](https://github.com/aquelino-netizen) <sub>&#64;aquelino-netizen</sub> | **0** | 2 | <sub>Timor-Leste</sub> |
-| 118 | [bdccloud.&#95;.08](https://github.com/binda321) <sub>&#64;binda321</sub> | **0** | 2 | <sub>Timor-Leste</sub> |
-| 119 | [bintang efendi](https://github.com/bramefendi15-ai) <sub>&#64;bramefendi15-ai</sub> | **0** | 2 | <sub>Dili, Timor-Leste</sub> |
-| 120 | [Dionisio De Jesus Martins](https://github.com/dionisiodjm) <sub>&#64;dionisiodjm</sub> | **0** | 2 | <sub>Dili Timor Leste</sub> |
-| 121 | [Hope Channel Timor-Leste](https://github.com/hopechanneltimorleste) <sub>&#64;hopechanneltimorleste</sub> | **0** | 2 | <sub>Dili, Timor-Leste</sub> |
-| 122 | [maDn laube](https://github.com/maDnlaube) <sub>&#64;maDnlaube</sub> | **0** | 2 | <sub>Timor-Leste</sub> |
-| 123 | [Joao Antonio Martins, S.Kom., M.Kom](https://github.com/Martins021187) <sub>&#64;Martins021187</sub> | **0** | 2 | <sub>Dili Timor-Leste</sub> |
-| 124 | [Octavio Rosario Costa Mendonca](https://github.com/octaviorosario1997) <sub>&#64;octaviorosario1997</sub> | **0** | 2 | <sub>Metinaro</sub> |
-| 125 | [Roman Foun](https://github.com/romanfounfuturu-ship-it) <sub>&#64;romanfounfuturu-ship-it</sub> | **0** | 2 | <sub>Timor Leste</sub> |
-| 126 | [Tech Scriber](https://github.com/scribedtech) <sub>&#64;scribedtech</sub> | **0** | 2 | <sub>Timor Leste</sub> |
-| 127 | [Valet Andry](https://github.com/valetgkl) <sub>&#64;valetgkl</sub> | **0** | 2 | <sub>East Timor</sub> |
-| 128 | [Zavcky](https://github.com/Zavcky) <sub>&#64;Zavcky</sub> | **0** | 2 | <sub>Dili, Timor-Leste</sub> |
-| 129 | [1492](https://github.com/141992) <sub>&#64;141992</sub> | **0** | 1 | <sub>Buruma,Baucau,Timor-Leste</sub> |
-| 130 | [Liliana AC Rodrigues](https://github.com/99lilianarodrigues) <sub>&#64;99lilianarodrigues</sub> | **0** | 1 | <sub>Hera,KristuRei,Dili,Timor Leste</sub> |
-| 131 | [Augusto Mario Gonzaga Sarmento](https://github.com/agonzagasarmento-creator) <sub>&#64;agonzagasarmento-creator</sub> | **0** | 1 | <sub>Timor-Leste</sub> |
-| 132 | [Aje Santos](https://github.com/ajesantos) <sub>&#64;ajesantos</sub> | **0** | 1 | <sub>Aileu, Aitoin-Mantane</sub> |
-| 133 | [Bonstom](https://github.com/bonstomdev) <sub>&#64;bonstomdev</sub> | **0** | 1 | <sub>Timor-leste</sub> |
-| 134 | [Cancio Monteiro](https://github.com/CancioM) <sub>&#64;CancioM</sub> | **0** | 1 | <sub>Dili, Timor-Leste</sub> |
-| 135 | [cani anjos](https://github.com/canitimorense-cmyk) <sub>&#64;canitimorense-cmyk</sub> | **0** | 1 | <sub>Timor Leste</sub> |
-| 136 | [Celes Amaral](https://github.com/celesamaral) <sub>&#64;celesamaral</sub> | **0** | 1 | <sub>Dili, Timor-Leste</sub> |
-| 137 | [Auxilio de J. S. da Costa](https://github.com/ChilloCosta) <sub>&#64;ChilloCosta</sub> | **0** | 1 | <sub>Timor-Leste</sub> |
-| 138 | [Jhay](https://github.com/engolaheu82-web) <sub>&#64;engolaheu82-web</sub> | **0** | 1 | <sub>Dili,Timor-leste</sub> |
-| 139 | [ESTEVAO MARCAL CAETANO](https://github.com/estevao26) <sub>&#64;estevao26</sub> | **0** | 1 | <sub>TIMOR-LESTE</sub> |
-| 140 | [Faustino Filipe](https://github.com/FausFilipe) <sub>&#64;FausFilipe</sub> | **0** | 1 | <sub>East Timor</sub> |
-| 141 | [Riso](https://github.com/florindosoares) <sub>&#64;florindosoares</sub> | **0** | 1 | <sub>Timor-Leste</sub> |
-| 142 | [Jorgito dos santos Guimaraes](https://github.com/Gima26) <sub>&#64;Gima26</sub> | **0** | 1 | <sub>Dili, Timor-Leste</sub> |
-| 143 | [Sergio Martins da Rosa](https://github.com/gio-93) <sub>&#64;gio-93</sub> | **0** | 1 | <sub>Timor Leste</sub> |
-| 144 | [Eligio dos Santos](https://github.com/Giosantos91) <sub>&#64;Giosantos91</sub> | **0** | 1 | <sub>Dili, Timor Leste</sub> |
-| 145 | [QC](https://github.com/guterresm) <sub>&#64;guterresm</sub> | **0** | 1 | <sub>DILI, TIMOR-LESTE</sub> |
-| 146 | [H O Z I E Q U E L S A B I N O C I R I L…](https://github.com/hoziequelsabinocirilodesousa-cpu) <sub>&#64;hoziequelsabinocirilodesousa-cpu</sub> | **0** | 1 | <sub>Baucau/Venilale/Uma-Ana-Ico/Cau…</sub> |
-| 147 | [Inacio Fernandes Quintao](https://github.com/inaciofquintao) <sub>&#64;inaciofquintao</sub> | **0** | 1 | <sub>Dili, Timor-Leste</sub> |
-| 148 | [Jaimito Xavier Guterres da Silva](https://github.com/jaimitoxavierguterresdasilva) <sub>&#64;jaimitoxavierguterresdasilva</sub> | **0** | 1 | <sub>Dili, East Timor</sub> |
-| 149 | [Sergio Soares](https://github.com/jio-serca) <sub>&#64;jio-serca</sub> | **0** | 1 | <sub>Dili, Timor Leste</sub> |
+| 101 | [Delvio Soares De Sales, S.kom](https://github.com/Delvio12345) <sub>&#64;Delvio12345</sub> | **0** | 4 | <sub>Dili/Becora</sub> |
+| 102 | [Disty Aparicio D&#39;Sousa](https://github.com/distysousa-1996) <sub>&#64;distysousa-1996</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
+| 103 | [FDSL-Collab](https://github.com/FDSL-Collab) <sub>&#64;FDSL-Collab</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
+| 104 | [Igildo Soares Brito](https://github.com/Gio030393) <sub>&#64;Gio030393</sub> | **0** | 4 | <sub>dili,timor-leste</sub> |
+| 105 | [Inacio da Costa Ximenes](https://github.com/inacioximenes2022) <sub>&#64;inacioximenes2022</sub> | **0** | 4 | <sub>Dili/Timor-Leste</sub> |
+| 106 | [mundosbarreto](https://github.com/mundosbarreto) <sub>&#64;mundosbarreto</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
+| 107 | [Rivaldo Pedro Assis de Deus](https://github.com/Rival130) <sub>&#64;Rival130</sub> | **0** | 4 | <sub>Timor-Leste, Dili, Dom-Aleixo,…</sub> |
+| 108 | [Makerek](https://github.com/Samthreemakerek) <sub>&#64;Samthreemakerek</sub> | **0** | 4 | <sub>East Timor</sub> |
+| 109 | [Abrao Glorito DC](https://github.com/abraog) <sub>&#64;abraog</sub> | **0** | 3 | <sub>Timor-Leste</sub> |
+| 110 | [Adriano Elu](https://github.com/AdrianoBlog038) <sub>&#64;AdrianoBlog038</sub> | **0** | 3 | <sub>Dili,Timor-Leste</sub> |
+| 111 | [Antonio Sarmento](https://github.com/antoniosarmento093-rgb) <sub>&#64;antoniosarmento093-rgb</sub> | **0** | 3 | <sub>Dili Timor Leste</sub> |
+| 112 | [David Gomes de Araujo](https://github.com/davidgomesdearaujo25) <sub>&#64;davidgomesdearaujo25</sub> | **0** | 3 | <sub>Timor-Leste</sub> |
+| 113 | [Gio](https://github.com/giobelo) <sub>&#64;giobelo</sub> | **0** | 3 | <sub>Dili, Timor-Leste</sub> |
+| 114 | [Horacio Abilio](https://github.com/horacioabilio) <sub>&#64;horacioabilio</sub> | **0** | 3 | <sub>Dili, Timor-Leste</sub> |
+| 115 | [Joao Correia Freitas](https://github.com/joaocf87510) <sub>&#64;joaocf87510</sub> | **0** | 3 | <sub>Dili, Timor-Leste</sub> |
+| 116 | [Welca Aman](https://github.com/welcaaman) <sub>&#64;welcaaman</sub> | **0** | 3 | <sub>Kaikoli, Dili, Timor-Leste</sub> |
+| 117 | [Marcos Ximenes](https://github.com/ximenes-oss) <sub>&#64;ximenes-oss</sub> | **0** | 3 | <sub>Dili Timor-Leste</sub> |
+| 118 | [Aquelino](https://github.com/aquelino-netizen) <sub>&#64;aquelino-netizen</sub> | **0** | 2 | <sub>Timor-Leste</sub> |
+| 119 | [bdccloud.&#95;.08](https://github.com/binda321) <sub>&#64;binda321</sub> | **0** | 2 | <sub>Timor-Leste</sub> |
+| 120 | [bintang efendi](https://github.com/bramefendi15-ai) <sub>&#64;bramefendi15-ai</sub> | **0** | 2 | <sub>Dili, Timor-Leste</sub> |
+| 121 | [Dionisio De Jesus Martins](https://github.com/dionisiodjm) <sub>&#64;dionisiodjm</sub> | **0** | 2 | <sub>Dili Timor Leste</sub> |
+| 122 | [Hope Channel Timor-Leste](https://github.com/hopechanneltimorleste) <sub>&#64;hopechanneltimorleste</sub> | **0** | 2 | <sub>Dili, Timor-Leste</sub> |
+| 123 | [maDn laube](https://github.com/maDnlaube) <sub>&#64;maDnlaube</sub> | **0** | 2 | <sub>Timor-Leste</sub> |
+| 124 | [Joao Antonio Martins, S.Kom., M.Kom](https://github.com/Martins021187) <sub>&#64;Martins021187</sub> | **0** | 2 | <sub>Dili Timor-Leste</sub> |
+| 125 | [Octavio Rosario Costa Mendonca](https://github.com/octaviorosario1997) <sub>&#64;octaviorosario1997</sub> | **0** | 2 | <sub>Metinaro</sub> |
+| 126 | [Roman Foun](https://github.com/romanfounfuturu-ship-it) <sub>&#64;romanfounfuturu-ship-it</sub> | **0** | 2 | <sub>Timor Leste</sub> |
+| 127 | [Tech Scriber](https://github.com/scribedtech) <sub>&#64;scribedtech</sub> | **0** | 2 | <sub>Timor Leste</sub> |
+| 128 | [Valet Andry](https://github.com/valetgkl) <sub>&#64;valetgkl</sub> | **0** | 2 | <sub>East Timor</sub> |
+| 129 | [Zavcky](https://github.com/Zavcky) <sub>&#64;Zavcky</sub> | **0** | 2 | <sub>Dili, Timor-Leste</sub> |
+| 130 | [1492](https://github.com/141992) <sub>&#64;141992</sub> | **0** | 1 | <sub>Buruma,Baucau,Timor-Leste</sub> |
+| 131 | [Liliana AC Rodrigues](https://github.com/99lilianarodrigues) <sub>&#64;99lilianarodrigues</sub> | **0** | 1 | <sub>Hera,KristuRei,Dili,Timor Leste</sub> |
+| 132 | [Augusto Mario Gonzaga Sarmento](https://github.com/agonzagasarmento-creator) <sub>&#64;agonzagasarmento-creator</sub> | **0** | 1 | <sub>Timor-Leste</sub> |
+| 133 | [Aje Santos](https://github.com/ajesantos) <sub>&#64;ajesantos</sub> | **0** | 1 | <sub>Aileu, Aitoin-Mantane</sub> |
+| 134 | [Bonstom](https://github.com/bonstomdev) <sub>&#64;bonstomdev</sub> | **0** | 1 | <sub>Timor-leste</sub> |
+| 135 | [Cancio Monteiro](https://github.com/CancioM) <sub>&#64;CancioM</sub> | **0** | 1 | <sub>Dili, Timor-Leste</sub> |
+| 136 | [cani anjos](https://github.com/canitimorense-cmyk) <sub>&#64;canitimorense-cmyk</sub> | **0** | 1 | <sub>Timor Leste</sub> |
+| 137 | [Celes Amaral](https://github.com/celesamaral) <sub>&#64;celesamaral</sub> | **0** | 1 | <sub>Dili, Timor-Leste</sub> |
+| 138 | [Auxilio de J. S. da Costa](https://github.com/ChilloCosta) <sub>&#64;ChilloCosta</sub> | **0** | 1 | <sub>Timor-Leste</sub> |
+| 139 | [Jhay](https://github.com/engolaheu82-web) <sub>&#64;engolaheu82-web</sub> | **0** | 1 | <sub>Dili,Timor-leste</sub> |
+| 140 | [ESTEVAO MARCAL CAETANO](https://github.com/estevao26) <sub>&#64;estevao26</sub> | **0** | 1 | <sub>TIMOR-LESTE</sub> |
+| 141 | [Faustino Filipe](https://github.com/FausFilipe) <sub>&#64;FausFilipe</sub> | **0** | 1 | <sub>East Timor</sub> |
+| 142 | [Riso](https://github.com/florindosoares) <sub>&#64;florindosoares</sub> | **0** | 1 | <sub>Timor-Leste</sub> |
+| 143 | [Jorgito dos santos Guimaraes](https://github.com/Gima26) <sub>&#64;Gima26</sub> | **0** | 1 | <sub>Dili, Timor-Leste</sub> |
+| 144 | [Sergio Martins da Rosa](https://github.com/gio-93) <sub>&#64;gio-93</sub> | **0** | 1 | <sub>Timor Leste</sub> |
+| 145 | [Eligio dos Santos](https://github.com/Giosantos91) <sub>&#64;Giosantos91</sub> | **0** | 1 | <sub>Dili, Timor Leste</sub> |
+| 146 | [QC](https://github.com/guterresm) <sub>&#64;guterresm</sub> | **0** | 1 | <sub>DILI, TIMOR-LESTE</sub> |
+| 147 | [H O Z I E Q U E L S A B I N O C I R I L…](https://github.com/hoziequelsabinocirilodesousa-cpu) <sub>&#64;hoziequelsabinocirilodesousa-cpu</sub> | **0** | 1 | <sub>Baucau/Venilale/Uma-Ana-Ico/Cau…</sub> |
+| 148 | [Inacio Fernandes Quintao](https://github.com/inaciofquintao) <sub>&#64;inaciofquintao</sub> | **0** | 1 | <sub>Dili, Timor-Leste</sub> |
+| 149 | [Jaimito Xavier Guterres da Silva](https://github.com/jaimitoxavierguterresdasilva) <sub>&#64;jaimitoxavierguterresdasilva</sub> | **0** | 1 | <sub>Dili, East Timor</sub> |
 | 150 | [joaoassis](https://github.com/joaoassis15) <sub>&#64;joaoassis15</sub> | **0** | 1 | <sub>Dili, Timor Leste</sub> |
 | 151 | [Joel Gomes](https://github.com/JoelGomesTavares) <sub>&#64;JoelGomesTavares</sub> | **0** | 1 | <sub>Dili, East Timor</sub> |
 | 152 | [Lourenco Freibel&#95;27](https://github.com/Lourenco-Freibel) <sub>&#64;Lourenco-Freibel</sub> | **0** | 1 | <sub>Dili, Timor-Leste</sub> |

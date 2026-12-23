@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/Danziger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Danziger/slotjs"><b>Danziger/slotjs</b></a><br><sub>🎰 Circular slot machine mobile-first SPA built using JavaScript, CSS variables and Emojis!</sub></td>
-<td align="right"><b>378</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">106</td>
 <td>JavaScript</td>
 </tr>

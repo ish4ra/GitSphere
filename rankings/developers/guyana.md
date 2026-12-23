@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC</sub></td>
-<td align="right"><b>533</b></td>
+<td align="right"><b>534</b></td>
 <td align="right">1</td>
 <td><sub>( ୨୧ ) southpark area or homestuck area but mos…</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Valmpyre"><img src="https://avatars.githubusercontent.com/u/105160904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valmpyre"><b>🎴 Val/ Vix</b></a><br><sub>&#64;Valmpyre</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>521</b></td>
 <td align="right">0</td>
 <td><sub>Safe: Move around atm ✛ 18+: W/ friends!</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/sp2ke"><img src="https://avatars.githubusercontent.com/u/292654603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sp2ke"><b>sp2ke</b></a><br><sub>&#64;sp2ke</sub></td>
-<td align="right"><b>435</b></td>
+<td align="right"><b>434</b></td>
 <td align="right">1</td>
 <td><sub>⠀⠀⠀⠀⠀⠀⠀iweeec ⠀bro lowk been a ⠀⠀⠀⠀⠀⠀⠀total dic…</sub></td>
 </tr>

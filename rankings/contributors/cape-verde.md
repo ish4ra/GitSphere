@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Andreia797"><img src="https://avatars.githubusercontent.com/u/112090817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andreia797"><b>Andreia Semedo</b></a><br><sub>&#64;Andreia797 · 453 followers</sub></td>
+<td><a href="https://github.com/Andreia797"><img src="https://avatars.githubusercontent.com/u/112090817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Andreia797"><b>Andreia Semedo</b></a><br><sub>&#64;Andreia797 · 450 followers</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">86</td>
 <td align="right">0</td>
@@ -954,12 +954,12 @@
 | 118 | [Rolando Sanches](https://github.com/blimundo) <sub>&#64;blimundo</sub> | **13** | 7 | 6 | 0 | 0 |
 | 119 | [Keven Andrade](https://github.com/KevenAndrade) <sub>&#64;KevenAndrade</sub> | **12** | 11 | 0 | 0 | 1 |
 | 120 | [Kevin Andrade](https://github.com/mindelo-code) <sub>&#64;mindelo-code</sub> | **12** | 10 | 0 | 0 | 0 |
-| 121 | [IBS - Ilhas Business Software](https://github.com/IBScv) <sub>&#64;IBScv</sub> | **12** | 9 | 0 | 0 | 0 |
-| 122 | [Ricardo Oliveira](https://github.com/ricard0dev) <sub>&#64;ricard0dev</sub> | **10** | 10 | 0 | 0 | 0 |
-| 123 | [Edmilson](https://github.com/Edmilson-999) <sub>&#64;Edmilson-999</sub> | **10** | 10 | 0 | 0 | 0 |
-| 124 | [Elton Moreno](https://github.com/SilvaMoreno) <sub>&#64;SilvaMoreno</sub> | **10** | 8 | 0 | 0 | 0 |
-| 125 | [&#64;alexgeogis](https://github.com/alexgeogis) <sub>&#64;alexgeogis</sub> | **10** | 8 | 0 | 0 | 0 |
-| 126 | [Edson Lopes](https://github.com/edsonlopes-dev) <sub>&#64;edsonlopes-dev</sub> | **10** | 8 | 0 | 0 | 0 |
+| 121 | [Edson Lopes](https://github.com/edsonlopes-dev) <sub>&#64;edsonlopes-dev</sub> | **12** | 9 | 0 | 0 | 0 |
+| 122 | [IBS - Ilhas Business Software](https://github.com/IBScv) <sub>&#64;IBScv</sub> | **12** | 9 | 0 | 0 | 0 |
+| 123 | [Ricardo Oliveira](https://github.com/ricard0dev) <sub>&#64;ricard0dev</sub> | **10** | 10 | 0 | 0 | 0 |
+| 124 | [Edmilson](https://github.com/Edmilson-999) <sub>&#64;Edmilson-999</sub> | **10** | 10 | 0 | 0 | 0 |
+| 125 | [Elton Moreno](https://github.com/SilvaMoreno) <sub>&#64;SilvaMoreno</sub> | **10** | 8 | 0 | 0 | 0 |
+| 126 | [&#64;alexgeogis](https://github.com/alexgeogis) <sub>&#64;alexgeogis</sub> | **10** | 8 | 0 | 0 | 0 |
 | 127 | [Adilson Fernandes Monteiro](https://github.com/AdilsonRTB) <sub>&#64;AdilsonRTB</sub> | **10** | 6 | 2 | 0 | 0 |
 | 128 | [Esmael Cardoso](https://github.com/esmaelcardoso) <sub>&#64;esmaelcardoso</sub> | **10** | 6 | 0 | 0 | 1 |
 | 129 | [tequ8](https://github.com/tequ8) <sub>&#64;tequ8</sub> | **9** | 8 | 0 | 0 | 0 |

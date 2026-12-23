@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 546</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1346,7 +1346,7 @@
 | 696 | [Carlos](https://github.com/CarlosGiil97) <sub>&#64;CarlosGiil97</sub> | **2** | 43 | <sub>Granada</sub> |
 | 697 | [Julio](https://github.com/rom3ox) <sub>&#64;rom3ox</sub> | **2** | 43 | <sub>granada</sub> |
 | 698 | [Eulalia Carrasco](https://github.com/dev-ecg) <sub>&#64;dev-ecg</sub> | **2** | 40 | <sub>Granada</sub> |
-| 699 | [Agustín Jiménez Fernández](https://github.com/ajifernandez) <sub>&#64;ajifernandez</sub> | **2** | 35 | <sub>Granada</sub> |
+| 699 | [Agustín Jiménez Fernández](https://github.com/ajifernandez) <sub>&#64;ajifernandez</sub> | **2** | 36 | <sub>Granada</sub> |
 | 700 | [David Reverter Valeiras](https://github.com/valeiras) <sub>&#64;valeiras</sub> | **2** | 34 | <sub>Granada</sub> |
 | 701 | [Julio Rodríguez Martínez](https://github.com/Jick9536) <sub>&#64;Jick9536</sub> | **2** | 33 | <sub>Granada</sub> |
 | 702 | [Jorge Herrero](https://github.com/jorgeherrero00) <sub>&#64;jorgeherrero00</sub> | **2** | 33 | <sub>Granada</sub> |

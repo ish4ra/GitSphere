@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 993</sub></a> |
+| <a href="../nigeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 999</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/ikwerre-dev"><img src="https://avatars.githubusercontent.com/u/117399956?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ikwerre-dev"><b>Robinson Honour</b></a><br><sub>&#64;ikwerre-dev</sub></td>
-<td align="right"><b>529</b></td>
+<td align="right"><b>530</b></td>
 <td align="right">42</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/AbasThomas"><img src="https://avatars.githubusercontent.com/u/126991828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbasThomas"><b>ThomasTheGuy</b></a><br><sub>&#64;AbasThomas</sub></td>
-<td align="right"><b>503</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">86</td>
 <td><sub>Nigeria</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 742</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1294,8 +1294,8 @@
 | 644 | [Soni Lamkaj](https://github.com/Soni-L) <sub>&#64;Soni-L</sub> | **3** | 33 | <sub>Tirana, Albania</sub> |
 | 645 | [s.p](https://github.com/SatlihanaPetriti) <sub>&#64;SatlihanaPetriti</sub> | **3** | 31 | <sub>Tirana</sub> |
 | 646 | [Klerina](https://github.com/klerinaa) <sub>&#64;klerinaa</sub> | **3** | 26 | <sub>Tirana,Albania</sub> |
-| 647 | [Albina Demaj](https://github.com/AlbinaDemaj) <sub>&#64;AlbinaDemaj</sub> | **3** | 25 | <sub>Albania</sub> |
-| 648 | [Lorent Hasanllari](https://github.com/lorent23) <sub>&#64;lorent23</sub> | **3** | 25 | <sub>Tirana</sub> |
+| 647 | [Lorent Hasanllari](https://github.com/lorent23) <sub>&#64;lorent23</sub> | **3** | 25 | <sub>Tirana</sub> |
+| 648 | [Albina Demaj](https://github.com/AlbinaDemaj) <sub>&#64;AlbinaDemaj</sub> | **3** | 24 | <sub>Albania</sub> |
 | 649 | [IsliBasha](https://github.com/IsliBasha) <sub>&#64;IsliBasha</sub> | **3** | 23 | <sub>Tirane, Albania</sub> |
 | 650 | [Ermal Vrapi](https://github.com/ermal96) <sub>&#64;ermal96</sub> | **3** | 22 | <sub>Tirane Albania</sub> |
 | 651 | [Arbri Hamzallari](https://github.com/ArbriHamzallari) <sub>&#64;ArbriHamzallari</sub> | **3** | 20 | <sub>Tirana, Albania</sub> |
@@ -1691,7 +1691,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,946 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 52 of 141 in round 1.
+- **Location discovery:** term 55 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

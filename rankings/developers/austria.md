@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><a href="https://github.com/HazAT"><img src="https://avatars.githubusercontent.com/u/363802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HazAT"><b>Daniel Griesser</b></a><br><sub>&#64;HazAT</sub></td>
 <td align="right"><b>489</b></td>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><sub>Vienna</sub></td>
 </tr>
 <tr>
@@ -501,14 +501,14 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/HedonisticOpportunist"><img src="https://avatars.githubusercontent.com/u/11170254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HedonisticOpportunist"><b>HedonisticOpportunist</b></a><br><sub>&#64;HedonisticOpportunist</sub></td>
-<td align="right"><b>488</b></td>
+<td align="right"><b>486</b></td>
 <td align="right">27</td>
 <td><sub>Port Talbot, Neath &amp; Vienna, Austria</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/Swatinem"><img src="https://avatars.githubusercontent.com/u/580492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Swatinem"><b>Arpad Borsos</b></a><br><sub>&#64;Swatinem</sub></td>
-<td align="right"><b>484</b></td>
+<td align="right"><b>485</b></td>
 <td align="right">171</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/amannn"><img src="https://avatars.githubusercontent.com/u/4038316?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amannn"><b>Jan Amann</b></a><br><sub>&#64;amannn</sub></td>
-<td align="right"><b>431</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">200</td>
 <td><sub>Dornbirn, Austria</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 50 followers.
+- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 50 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

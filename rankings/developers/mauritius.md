@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 584</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 587</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1480,9 +1480,9 @@
 | 822 | [Valery Ambroise](https://github.com/vambroise) <sub>&#64;vambroise</sub> | **0** | 27 | <sub>Mauritius</sub> |
 | 823 | [NGUIDJOI BELL Alain Roger](https://github.com/nguidjoi) <sub>&#64;nguidjoi</sub> | **0** | 26 | <sub>Mauritius</sub> |
 | 824 | [yso&#42;](https://github.com/yso81) <sub>&#64;yso81</sub> | **0** | 26 | <sub>Mauritius</sub> |
-| 825 | [Previn K Appadu](https://github.com/previnus) <sub>&#64;previnus</sub> | **0** | 25 | <sub>Grand Gaube, Mauritius</sub> |
-| 826 | [Tandava Appadoo](https://github.com/Tandava060) <sub>&#64;Tandava060</sub> | **0** | 25 | <sub>Mauritius</sub> |
-| 827 | [ibocus](https://github.com/ibocus) <sub>&#64;ibocus</sub> | **0** | 24 | <sub>Mauritius</sub> |
+| 825 | [ibocus](https://github.com/ibocus) <sub>&#64;ibocus</sub> | **0** | 25 | <sub>Mauritius</sub> |
+| 826 | [Previn K Appadu](https://github.com/previnus) <sub>&#64;previnus</sub> | **0** | 25 | <sub>Grand Gaube, Mauritius</sub> |
+| 827 | [Tandava Appadoo](https://github.com/Tandava060) <sub>&#64;Tandava060</sub> | **0** | 25 | <sub>Mauritius</sub> |
 | 828 | [Juan](https://github.com/juanmnl07) <sub>&#64;juanmnl07</sub> | **0** | 23 | <sub>Mauritius</sub> |
 | 829 | [Anwar Buchoo](https://github.com/luckyhuss) <sub>&#64;luckyhuss</sub> | **0** | 23 | <sub>Mauritius</sub> |
 | 830 | [Nelson Appolus](https://github.com/ateenX) <sub>&#64;ateenX</sub> | **0** | 22 | <sub>Mauritius</sub> |

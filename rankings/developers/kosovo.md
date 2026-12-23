@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 645</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 650</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/demetgas"><img src="https://avatars.githubusercontent.com/u/77278951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demetgas"><b>Demet Gaş</b></a><br><sub>&#64;demetgas</sub></td>
+<td align="right"><b>97</b></td>
+<td align="right">18</td>
+<td><sub>Prishtina / Kosova</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/sallmin"><img src="https://avatars.githubusercontent.com/u/20702820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sallmin"><b>Sallmin Rexha</b></a><br><sub>&#64;sallmin</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">17</td>
 <td><sub>Prizren, Kosovo</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/demetgas"><img src="https://avatars.githubusercontent.com/u/77278951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demetgas"><b>Demet Gaş</b></a><br><sub>&#64;demetgas</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">18</td>
-<td><sub>Prishtina / Kosova</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1671,7 +1671,7 @@
 | Kosova | 53 | ███▎ | #45 <a href="https://github.com/ValmirHazeri">&#64;ValmirHazeri</a> |
 | Prishtine | 35 | ██▏ | #58 <a href="https://github.com/partini">&#64;partini</a> |
 | Gjilan | 27 | █▋ | #42 <a href="https://github.com/albeniskerqeli10">&#64;albeniskerqeli10</a> |
-| Prizren | 26 | █▋ | #9 <a href="https://github.com/sallmin">&#64;sallmin</a> |
+| Prizren | 26 | █▋ | #10 <a href="https://github.com/sallmin">&#64;sallmin</a> |
 | Ferizaj | 20 | █▎ | #70 <a href="https://github.com/prolazydev">&#64;prolazydev</a> |
 | Prishtinë | 17 | █ | #18 <a href="https://github.com/BlendArifaj">&#64;BlendArifaj</a> |
 | Vushtrri | 11 | ▋ | #435 <a href="https://github.com/LaurentMaxhuni">&#64;LaurentMaxhuni</a> |

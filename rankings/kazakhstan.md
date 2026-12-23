@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 842</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,17 +402,17 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS"><b>QazSmartVision-AI/FaceSDK-Android-iOS</b></a><br><sub>Face recognition SDK for Android, iOS, Flutter, React-Native, MAUI, Ionic Cordova. NIST FRTE top-ranked. On-device and…</sub></td>
+<td align="right"><b>387</b></td>
+<td align="right">380</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-widgets"><b>icerockdev/moko-widgets</b></a> <sub>archived</sub><br><sub>Multiplatform UI DSL with screen management in common code for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
 <td align="right"><b>385</b></td>
 <td align="right">31</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Android-iOS"><b>QazSmartVision-AI/FaceSDK-Android-iOS</b></a><br><sub>Face recognition SDK for Android, iOS, Flutter, React-Native, MAUI, Ionic Cordova. NIST FRTE top-ranked. On-device and…</sub></td>
-<td align="right"><b>383</b></td>
-<td align="right">377</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">57</td>

@@ -227,45 +227,45 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/Rihizz"><img src="https://avatars.githubusercontent.com/u/113586767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rihizz"><b>Santeri Riihelä</b></a><br><sub>&#64;Rihizz</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">3</td>
+<td><sub>Åland</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/viktor-sarge"><img src="https://avatars.githubusercontent.com/u/3371823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viktor-sarge"><b>Viktor Sarge</b></a><br><sub>&#64;viktor-sarge</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">31</td>
 <td><sub>Mariehamn</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/DanielssonThomas"><img src="https://avatars.githubusercontent.com/u/69715206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanielssonThomas"><b>Thomas Danielsson</b></a><br><sub>&#64;DanielssonThomas</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">28</td>
 <td><sub>Åland</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/BeornG"><img src="https://avatars.githubusercontent.com/u/102183676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeornG"><b>Björn Granholm</b></a><br><sub>&#64;BeornG</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">9</td>
 <td><sub>Mariehamn, Åland</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/demonboat"><img src="https://avatars.githubusercontent.com/u/121142305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demonboat"><b>Demonboat</b></a><br><sub>&#64;demonboat</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td><sub>Mariehamn</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/hkarlstrom"><img src="https://avatars.githubusercontent.com/u/793063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hkarlstrom"><b>Henrik Karlström</b></a><br><sub>&#64;hkarlstrom</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">4</td>
 <td><sub>Åland Islands</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/Rihizz"><img src="https://avatars.githubusercontent.com/u/113586767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rihizz"><b>Santeri Riihelä</b></a><br><sub>&#64;Rihizz</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">3</td>
-<td><sub>Åland</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>

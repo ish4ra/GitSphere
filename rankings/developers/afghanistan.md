@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 857</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 859</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1129,8 +1129,8 @@
 | 487 | [Rahimullah&#95;Satary](https://github.com/rahimullahsatary01) <sub>&#64;rahimullahsatary01</sub> | **10** | 1 | <sub>Kabul, Afghanistan</sub> |
 | 488 | [SAYED KAMAL EQBALY](https://github.com/SAYEDKAMALEQBALY) <sub>&#64;SAYEDKAMALEQBALY</sub> | **10** | 0 | <sub>Mazar-sharif-Afghanistan</sub> |
 | 489 | [Nasrat Nasrati](https://github.com/Nasrat-Nasrati) <sub>&#64;Nasrat-Nasrati</sub> | **9** | 85 | <sub>Afghanistan</sub> |
-| 490 | [Sulaiman Qasimi](https://github.com/sulaimanQasimi) <sub>&#64;sulaimanQasimi</sub> | **9** | 46 | <sub>Kabul, Afghanistan</sub> |
-| 491 | [Sayed Farhad Nabizda](https://github.com/nzfarhad) <sub>&#64;nzfarhad</sub> | **9** | 45 | <sub>Mazar-e-sharif, Afghanistan</sub> |
+| 490 | [Sayed Farhad Nabizda](https://github.com/nzfarhad) <sub>&#64;nzfarhad</sub> | **9** | 46 | <sub>Mazar-e-sharif, Afghanistan</sub> |
+| 491 | [Sulaiman Qasimi](https://github.com/sulaimanQasimi) <sub>&#64;sulaimanQasimi</sub> | **9** | 46 | <sub>Kabul, Afghanistan</sub> |
 | 492 | [Ali Aref](https://github.com/Ali-Aref) <sub>&#64;Ali-Aref</sub> | **9** | 39 | <sub>Kabul Afghanistan</sub> |
 | 493 | [Amin Rasooli](https://github.com/aminrasooli2007-svg) <sub>&#64;aminrasooli2007-svg</sub> | **9** | 27 | <sub>Herat, Afghanistan</sub> |
 | 494 | [Sareh](https://github.com/Sarehraofian) <sub>&#64;Sarehraofian</sub> | **9** | 26 | <sub>Herat, Afghanistan</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,173 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 25 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

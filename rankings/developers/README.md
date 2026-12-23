@@ -91,7 +91,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 38 | 🇲🇱 [Mali](./mali.md) | 🟢 777 | 2.0k | <sub>&#64;ibrahimkelly · 205</sub> |
 | 39 | 🇱🇷 [Liberia](./liberia.md) | 🟢 893 | 1.9k | <sub>&#64;mdsomah · 298</sub> |
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟢 473 | 1.9k | <sub>&#64;AymanMady · 157</sub> |
-| 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 531 | 1.8k | <sub>&#64;SouleymaneSy7 · 471</sub> |
+| 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 531 | 1.8k | <sub>&#64;SouleymaneSy7 · 469</sub> |
 | 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 439 | 1.6k | <sub>&#64;pquentin · 192</sub> |
 | 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 361 | 1.4k | <sub>&#64;yvan-ngoahitsi · 128</sub> |
 | 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 567 | 1.4k | <sub>&#64;KamoheloKoali · 258</sub> |
@@ -160,7 +160,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 41 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 1,000 | 7.5k | <sub>&#64;tortuvshin · 1.7k</sub> |
 | 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 5.3k | <sub>&#64;ken0225 · 428</sub> |
 | 43 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟡 793 | 4.6k | <sub>&#64;Kemalstudio · 253</sub> |
-| 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.6k | <sub>&#64;abdullokhonz · 434</sub> |
+| 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.5k | <sub>&#64;abdullokhonz · 432</sub> |
 | 45 | 🇧🇭 [Bahrain](./bahrain.md) | 🟢 1,000 | 3.8k | <sub>&#64;walidshaari · 720</sub> |
 | 46 | 🇲🇻 [Maldives](./maldives.md) | 🟢 887 | 3.5k | <sub>&#64;CustomIcon · 208</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟢 695 | 2.0k | <sub>&#64;esticrayon · 616</sub> |
@@ -292,7 +292,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 8 | 🇵🇾 [Paraguay](./paraguay.md) | 🟡 1,000 | 14k | <sub>&#64;matiasinsaurralde · 2.1k</sub> |
 | 9 | 🇻🇪 [Venezuela](./venezuela.md) | 🟡 1,000 | 13k | <sub>&#64;luisdgd07 · 573</sub> |
 | 10 | 🇧🇴 [Bolivia](./bolivia.md) | 🟡 1,000 | 13k | <sub>&#64;Frosmin · 2.5k</sub> |
-| 11 | 🇬🇾 [Guyana](./guyana.md) | 🟢 282 | 5.5k | <sub>&#64;evboMC · 533</sub> |
+| 11 | 🇬🇾 [Guyana](./guyana.md) | 🟢 282 | 5.5k | <sub>&#64;evboMC · 534</sub> |
 | 12 | 🇸🇷 [Suriname](./suriname.md) | 🟢 267 | 1.2k | <sub>&#64;ragnarok22 · 117</sub> |
 | 13 | 🇬🇫 [French Guiana](./french-guiana.md) | 🟢 80 | 1.0k | <sub>&#64;Equim-chan · 449</sub> |
 | 14 | 🇫🇰 [Falkland Islands](./falkland-islands.md) | 🟢 19 | 16 | <sub>&#64;trrt54999 · 6</sub> |

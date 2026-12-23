@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/george0st"><img src="https://avatars.githubusercontent.com/u/95856749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/george0st"><b>jist</b></a><br><sub>&#64;george0st</sub></td>
-<td align="right"><b>13,660</b></td>
+<td align="right"><b>13,658</b></td>
 <td align="right">29</td>
 <td><sub>Europe, Czech Republic, Prague</sub></td>
 </tr>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Borda"><img src="https://avatars.githubusercontent.com/u/6035284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Borda"><b>Jirka Borovec</b></a><br><sub>&#64;Borda</sub></td>
-<td align="right"><b>4,107</b></td>
+<td align="right"><b>4,106</b></td>
 <td align="right">140</td>
 <td><sub>Prague</sub></td>
 </tr>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/knopp"><img src="https://avatars.githubusercontent.com/u/96958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knopp"><b>Matej Knopp</b></a><br><sub>&#64;knopp</sub></td>
-<td align="right"><b>479</b></td>
-<td align="right">61</td>
-<td><sub>Prague</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/nijel"><img src="https://avatars.githubusercontent.com/u/212189?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nijel"><b>Michal Čihař</b></a><br><sub>&#64;nijel</sub></td>
 <td align="right"><b>478</b></td>
 <td align="right">118</td>
 <td><sub>Czechia</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/knopp"><img src="https://avatars.githubusercontent.com/u/96958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knopp"><b>Matej Knopp</b></a><br><sub>&#64;knopp</sub></td>
+<td align="right"><b>478</b></td>
+<td align="right">61</td>
+<td><sub>Prague</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>

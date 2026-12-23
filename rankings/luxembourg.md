@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 804</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/onizet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onizet/html2openxml"><b>onizet/html2openxml</b></a><br><sub>Generate professional OpenXML Word documents from HTML while reusing existing styles, numbering definitions, and corpor…</sub></td>
-<td align="right"><b>399</b></td>
+<td align="right"><b>400</b></td>
 <td align="right">131</td>
 <td>C#</td>
 </tr>
@@ -591,31 +591,31 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/building-a-poor-mans-supercomputer"><b>l4rz/building-a-poor-mans-supercomputer</b></a><br><sub>I&#39;ve built a 4x V100 box for less than $5,500.</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">19</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><img src="https://github.com/MathisHammel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MathisHammel/CroixPharmacie"><b>MathisHammel/CroixPharmacie</b></a><br><sub>Build apps and run Doom on a pharmacy cross!</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">17</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/running-nvidia-sxm-gpus-in-consumer-pcs"><b>l4rz/running-nvidia-sxm-gpus-in-consumer-pcs</b></a><br><sub>Running SXM2/SXM3/SXM4 NVidia data center GPUs in consumer PCs</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">83</td>
+<td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/building-a-poor-mans-supercomputer"><b>l4rz/building-a-poor-mans-supercomputer</b></a><br><sub>I&#39;ve built a 4x V100 box for less than $5,500.</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">19</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/0xastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xastro/fmcw-RADAR"><b>0xastro/fmcw-RADAR</b></a><br><sub>&#91;mmWave based fmcw radar design files&#93; based on AWR1843 chip operating at 76-GHz to 81-GHz.</sub></td>
-<td align="right"><b>193</b></td>
+<td align="right"><b>194</b></td>
 <td align="right">48</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/MathisHammel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MathisHammel/CroixPharmacie"><b>MathisHammel/CroixPharmacie</b></a><br><sub>Build apps and run Doom on a pharmacy cross!</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">17</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>

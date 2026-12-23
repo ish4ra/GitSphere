@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 745</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 746</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1027,7 +1027,7 @@
 | 385 | [Dambé SANWOGOU](https://github.com/ansthaanselme) <sub>&#64;ansthaanselme</sub> | **3** | 31 | <sub>Lomé</sub> |
 | 386 | [Anthelme2606](https://github.com/Anthelme2606) <sub>&#64;Anthelme2606</sub> | **3** | 31 | <sub>Lomé Togo</sub> |
 | 387 | [Honoré Adjago](https://github.com/honoredev7) <sub>&#64;honoredev7</sub> | **3** | 31 | <sub>Lomé, Togo</sub> |
-| 388 | [Rahim ALI](https://github.com/Rahim10020) <sub>&#64;Rahim10020</sub> | **3** | 28 | <sub>Lome -TOGO</sub> |
+| 388 | [Rahim ALI](https://github.com/Rahim10020) <sub>&#64;Rahim10020</sub> | **3** | 29 | <sub>Lome -TOGO</sub> |
 | 389 | [Hanna](https://github.com/HannaBaba2) <sub>&#64;HannaBaba2</sub> | **3** | 25 | <sub>Sokode,Togo</sub> |
 | 390 | [ADJEBADJA Abdoul-Chakour](https://github.com/adjebadjashakur) <sub>&#64;adjebadjashakur</sub> | **3** | 23 | <sub>Sokode,Togo</sub> |
 | 391 | [Tine Antonio ETCHE](https://github.com/Hodler-maker) <sub>&#64;Hodler-maker</sub> | **3** | 23 | <sub>TOGO</sub> |

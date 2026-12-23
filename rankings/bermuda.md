@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/ika"><b>DesktopECHO/ika</b></a><br><sub>Android 16 Desktop/TV with GPU acceleration for x86-64 and Apple Silicon. Ika-build creates a LineageOS VM from source…</sub></td>
-<td align="right"><b>187</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">7</td>
 <td>C++</td>
 </tr>
@@ -739,7 +739,7 @@
 | Python | 7 | ████▎ | 287 | #12 <a href="https://github.com/Pear1y/CVE-2022-26133">Pear1y/CVE-2022-26133</a> |
 | Java | 6 | ███▊ | 560 | #8 <a href="https://github.com/DesktopECHO/T95-H616-Malware">DesktopECHO/T95-H616-Malware</a> |
 | Batchfile | 5 | ███▏ | 1.1k | #5 <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1">DesktopECHO/Pi-Hole-for-WSL1</a> |
-| C++ | 5 | ███▏ | 314 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
+| C++ | 5 | ███▏ | 317 | #11 <a href="https://github.com/DesktopECHO/ika">DesktopECHO/ika</a> |
 | R | 5 | ███▏ | 222 | #14 <a href="https://github.com/nvelden/geneviewer">nvelden/geneviewer</a> |
 | HTML | 5 | ███▏ | 82 | #34 <a href="https://github.com/OwshenNetwork/OwshenNetwork.github.io">OwshenNetwork/OwshenNetwork.github.io</a> |
 | C | 4 | ██▌ | 506 | #4 <a href="https://github.com/404name/winter">404name/winter</a> |

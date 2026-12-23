@@ -452,7 +452,7 @@
 <tr>
 <td align="right">62</td>
 <td><a href="https://github.com/lindulamaratunga"><img src="https://avatars.githubusercontent.com/u/174279553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lindulamaratunga"><b>Lindul Amaratunga</b></a><br><sub>&#64;lindulamaratunga</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">7</td>
 <td><sub>Finland</sub></td>
 </tr>

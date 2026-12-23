@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 649</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 653</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -45,17 +45,17 @@
 </tr>
 <tr>
 <td align="right">4</td>
+<td><a href="https://github.com/PaulKabyn"><img src="https://avatars.githubusercontent.com/u/239605457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulKabyn"><b>Paul Kabyn</b></a><br><sub>&#64;PaulKabyn</sub></td>
+<td align="right"><b>553</b></td>
+<td align="right">0</td>
+<td><sub>Frankfurt am Main, Malta</sub></td>
+</tr>
+<tr>
+<td align="right">5</td>
 <td><a href="https://github.com/ChintanTrivedi"><img src="https://avatars.githubusercontent.com/u/15974320?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChintanTrivedi"><b>Chintan Trivedi</b></a><br><sub>&#64;ChintanTrivedi</sub></td>
 <td align="right"><b>549</b></td>
 <td align="right">12</td>
 <td><sub>University of Malta</sub></td>
-</tr>
-<tr>
-<td align="right">5</td>
-<td><a href="https://github.com/PaulKabyn"><img src="https://avatars.githubusercontent.com/u/239605457?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulKabyn"><b>Paul Kabyn</b></a><br><sub>&#64;PaulKabyn</sub></td>
-<td align="right"><b>548</b></td>
-<td align="right">0</td>
-<td><sub>Frankfurt am Main, Malta</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
@@ -898,7 +898,7 @@
 | 256 | [Andrew Buttigieg](https://github.com/andrewbuttigieg) <sub>&#64;andrewbuttigieg</sub> | **12** | 71 | <sub>Malta</sub> |
 | 257 | [Francesco Cremona](https://github.com/franono) <sub>&#64;franono</sub> | **12** | 63 | <sub>Malta</sub> |
 | 258 | [Ryan Vel Bon](https://github.com/ryanvelbon) <sub>&#64;ryanvelbon</sub> | **12** | 56 | <sub>Malta, EU</sub> |
-| 259 | [Nikita Tulenev](https://github.com/ntulenev) <sub>&#64;ntulenev</sub> | **12** | 49 | <sub>Malta</sub> |
+| 259 | [Nikita Tulenev](https://github.com/ntulenev) <sub>&#64;ntulenev</sub> | **12** | 51 | <sub>Malta</sub> |
 | 260 | [Dylan Zammit](https://github.com/DylanZammit) <sub>&#64;DylanZammit</sub> | **12** | 28 | <sub>Malta</sub> |
 | 261 | [JonathanCauchi](https://github.com/JonathanCauchi) <sub>&#64;JonathanCauchi</sub> | **12** | 27 | <sub>Valletta, Malta</sub> |
 | 262 | [George Saliba](https://github.com/salitronic) <sub>&#64;salitronic</sub> | **12** | 27 | <sub>Malta</sub> |

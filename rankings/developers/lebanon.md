@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 766</sub></a> |
+| <a href="../lebanon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 772</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1636,7 +1636,7 @@
 | 978 | [Mohammad Anouti](https://github.com/manouti1) <sub>&#64;manouti1</sub> | **4** | 69 | <sub>Lebanon</sub> |
 | 979 | [HB](https://github.com/xcodeBn) <sub>&#64;xcodeBn</sub> | **4** | 62 | <sub>Lebanon</sub> |
 | 980 | [christian oulikian](https://github.com/cowebsLB) <sub>&#64;cowebsLB</sub> | **4** | 60 | <sub>Lebanon</sub> |
-| 981 | [Rabih Mahmoud](https://github.com/rabihmh) <sub>&#64;rabihmh</sub> | **4** | 58 | <sub>Lebanon</sub> |
+| 981 | [Rabih Mahmoud](https://github.com/rabihmh) <sub>&#64;rabihmh</sub> | **4** | 59 | <sub>Lebanon</sub> |
 | 982 | [Jean Marc BOULOS](https://github.com/JMBoulos12) <sub>&#64;JMBoulos12</sub> | **4** | 52 | <sub>Lebanon</sub> |
 | 983 | [Jamil Shehab](https://github.com/jamilshehab) <sub>&#64;jamilshehab</sub> | **4** | 40 | <sub>Beirut Lebanon</sub> |
 | 984 | [Joseph Jabbour](https://github.com/ZouZou) <sub>&#64;ZouZou</sub> | **4** | 40 | <sub>Lebanon</sub> |

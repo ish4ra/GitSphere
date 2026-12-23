@@ -987,13 +987,13 @@
 | 151 | [John Togo75](https://github.com/togo75) <sub>&#64;togo75</sub> | **17** | 13 | 0 | 0 | 0 |
 | 152 | [Christian Pavlov Elom Nouboukpo](https://github.com/Pelpav) <sub>&#64;Pelpav</sub> | **17** | 12 | 2 | 0 | 0 |
 | 153 | [Bourama Sangaré](https://github.com/BouramaSang) <sub>&#64;BouramaSang</sub> | **17** | 12 | 0 | 0 | 0 |
-| 154 | [Ibrahim Diabate](https://github.com/ibrahimdibate7070-create) <sub>&#64;ibrahimdibate7070-create</sub> | **17** | 9 | 0 | 0 | 0 |
-| 155 | [I-K(&#42;&#42;&#42;)Y](https://github.com/ibrahimkelly) <sub>&#64;ibrahimkelly</sub> | **17** | 5 | 1 | 0 | 1 |
-| 156 | [Ousmane Mahamane Maïga](https://github.com/djounnoureyni) <sub>&#64;djounnoureyni</sub> | **16** | 14 | 0 | 0 | 0 |
-| 157 | [Greenfad](https://github.com/Green-fad) <sub>&#64;Green-fad</sub> | **16** | 13 | 0 | 0 | 0 |
-| 158 | [Cheickna Omar DIAKITE](https://github.com/Cheikh-T) <sub>&#64;Cheikh-T</sub> | **16** | 12 | 0 | 0 | 1 |
-| 159 | [Alassane Samaké](https://github.com/alasstech) <sub>&#64;alasstech</sub> | **16** | 12 | 0 | 0 | 0 |
-| 160 | [Tandjigora Mohamed](https://github.com/Mohva-kira) <sub>&#64;Mohva-kira</sub> | **16** | 10 | 0 | 0 | 0 |
+| 154 | [I-K(&#42;&#42;&#42;)Y](https://github.com/ibrahimkelly) <sub>&#64;ibrahimkelly</sub> | **17** | 5 | 1 | 0 | 1 |
+| 155 | [Ousmane Mahamane Maïga](https://github.com/djounnoureyni) <sub>&#64;djounnoureyni</sub> | **16** | 14 | 0 | 0 | 0 |
+| 156 | [Greenfad](https://github.com/Green-fad) <sub>&#64;Green-fad</sub> | **16** | 13 | 0 | 0 | 0 |
+| 157 | [Cheickna Omar DIAKITE](https://github.com/Cheikh-T) <sub>&#64;Cheikh-T</sub> | **16** | 12 | 0 | 0 | 1 |
+| 158 | [Alassane Samaké](https://github.com/alasstech) <sub>&#64;alasstech</sub> | **16** | 12 | 0 | 0 | 0 |
+| 159 | [Tandjigora Mohamed](https://github.com/Mohva-kira) <sub>&#64;Mohva-kira</sub> | **16** | 10 | 0 | 0 | 0 |
+| 160 | [Ibrahim Diabate](https://github.com/ibrahimdibate7070-create) <sub>&#64;ibrahimdibate7070-create</sub> | **16** | 9 | 0 | 0 | 0 |
 | 161 | [Panga Azazia](https://github.com/Panga-az) <sub>&#64;Panga-az</sub> | **15** | 14 | 0 | 0 | 0 |
 | 162 | [YayaDev](https://github.com/Yt027) <sub>&#64;Yt027</sub> | **15** | 13 | 0 | 0 | 0 |
 | 163 | [Doumbia Mahamadou](https://github.com/molobala) <sub>&#64;molobala</sub> | **15** | 12 | 0 | 0 | 0 |

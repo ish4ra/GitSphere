@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 747</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 750</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -822,17 +822,17 @@
 | 188 | [Ignacio Aguirrezabal](https://github.com/iaguirre88) <sub>&#64;iaguirre88</sub> | **42** | 18 | <sub>Montevideo, Uruguay</sub> |
 | 189 | [valen](https://github.com/vatbq) <sub>&#64;vatbq</sub> | **42** | 15 | <sub>Montevideo, Uruguay.</sub> |
 | 190 | [Plan Ceibal - JAP - Development](https://github.com/japdevdep) <sub>&#64;japdevdep</sub> | **42** | 3 | <sub>LATU - Montevideo, Uruguay</sub> |
-| 191 | [Fernando Ipar](https://github.com/fipar) <sub>&#64;fipar</sub> | **41** | 69 | <sub>Montevideo, uruguay</sub> |
-| 192 | [Sergio Cabrera](https://github.com/nekros1xx) <sub>&#64;nekros1xx</sub> | **41** | 41 | <sub>Uruguay</sub> |
-| 193 | [César Reyes](https://github.com/creyesp) <sub>&#64;creyesp</sub> | **41** | 35 | <sub>Montevideo, Uruguay</sub> |
-| 194 | [Diego Caraballo](https://github.com/DiegoCaraballo) <sub>&#64;DiegoCaraballo</sub> | **41** | 26 | <sub>Uruguay</sub> |
-| 195 | [Joaquín Cuitiño](https://github.com/Vextil) <sub>&#64;Vextil</sub> | **41** | 24 | <sub>Montevideo, Uruguay</sub> |
-| 196 | [Santiago Salinas](https://github.com/santiago-salinas) <sub>&#64;santiago-salinas</sub> | **41** | 21 | <sub>Montevideo, Uruguay</sub> |
-| 197 | [Toni Cabrera](https://github.com/acabreragnz) <sub>&#64;acabreragnz</sub> | **41** | 16 | <sub>Montevideo, Uruguay</sub> |
-| 198 | [Elina Gómez](https://github.com/elinagomez) <sub>&#64;elinagomez</sub> | **41** | 9 | <sub>Montevideo, Uruguay</sub> |
-| 199 | [LizzyFox-code](https://github.com/LizzyFox-code) <sub>&#64;LizzyFox-code</sub> | **41** | 7 | <sub>Uruguay, Montevideo</sub> |
-| 200 | [Enrique Galindo](https://github.com/enrigalmig) <sub>&#64;enrigalmig</sub> | **41** | 0 | <sub>Uruguay</sub> |
-| 201 | [Matias Pierobon](https://github.com/kerbaras) <sub>&#64;kerbaras</sub> | **40** | 72 | <sub>Uruguay</sub> |
+| 191 | [Sergio Cabrera](https://github.com/nekros1xx) <sub>&#64;nekros1xx</sub> | **41** | 41 | <sub>Uruguay</sub> |
+| 192 | [César Reyes](https://github.com/creyesp) <sub>&#64;creyesp</sub> | **41** | 35 | <sub>Montevideo, Uruguay</sub> |
+| 193 | [Diego Caraballo](https://github.com/DiegoCaraballo) <sub>&#64;DiegoCaraballo</sub> | **41** | 26 | <sub>Uruguay</sub> |
+| 194 | [Joaquín Cuitiño](https://github.com/Vextil) <sub>&#64;Vextil</sub> | **41** | 24 | <sub>Montevideo, Uruguay</sub> |
+| 195 | [Santiago Salinas](https://github.com/santiago-salinas) <sub>&#64;santiago-salinas</sub> | **41** | 21 | <sub>Montevideo, Uruguay</sub> |
+| 196 | [Toni Cabrera](https://github.com/acabreragnz) <sub>&#64;acabreragnz</sub> | **41** | 16 | <sub>Montevideo, Uruguay</sub> |
+| 197 | [Elina Gómez](https://github.com/elinagomez) <sub>&#64;elinagomez</sub> | **41** | 9 | <sub>Montevideo, Uruguay</sub> |
+| 198 | [LizzyFox-code](https://github.com/LizzyFox-code) <sub>&#64;LizzyFox-code</sub> | **41** | 7 | <sub>Uruguay, Montevideo</sub> |
+| 199 | [Enrique Galindo](https://github.com/enrigalmig) <sub>&#64;enrigalmig</sub> | **41** | 0 | <sub>Uruguay</sub> |
+| 200 | [Matias Pierobon](https://github.com/kerbaras) <sub>&#64;kerbaras</sub> | **40** | 72 | <sub>Uruguay</sub> |
+| 201 | [Fernando Ipar](https://github.com/fipar) <sub>&#64;fipar</sub> | **40** | 69 | <sub>Montevideo, uruguay</sub> |
 | 202 | [Graziano Bolla](https://github.com/grazianobolla) <sub>&#64;grazianobolla</sub> | **40** | 30 | <sub>Uruguay</sub> |
 | 203 | [Andrés Montañez](https://github.com/andres-montanez) <sub>&#64;andres-montanez</sub> | **40** | 13 | <sub>Montevideo, Uruguay</sub> |
 | 204 | [Ismael Carnales](https://github.com/void) <sub>&#64;void</sub> | **40** | 11 | <sub>Montevideo, Uruguay</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,306 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,317 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 80 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

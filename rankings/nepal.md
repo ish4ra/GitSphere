@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 941</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nepal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nepal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 949</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/dearhive.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dearhive/dearflip-js-flipbook"><b>dearhive/dearflip-js-flipbook</b></a><br><sub>DearFlip - 3D FlipBook JS/jQuery Plugin. Create 3D Flipbook or PDF Flipbook using JavaScript / jQuery</sub></td>
-<td align="right"><b>411</b></td>
+<td align="right"><b>412</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><img src="https://github.com/paurakhsharma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paurakhsharma/python-microservice-fastapi"><b>paurakhsharma/python-microservice-fastapi</b></a><br><sub>Learn to build your own microservice using Python and FastAPI</sub></td>
-<td align="right"><b>391</b></td>
+<td align="right"><b>392</b></td>
 <td align="right">142</td>
 <td>Python</td>
 </tr>
@@ -563,59 +563,59 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
+<td align="right"><b>193</b></td>
+<td align="right">11</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/nicholasn63.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicholasn63/embarcadero-rapid-sql-2024"><b>nicholasn63/embarcadero-rapid-sql-2024</b></a><br><sub>For database developers, Embarcadero Rapid SQL 2024 is the Windows IDE that writes and debugs SQL across major database…</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/RaymondHenderson04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaymondHenderson04/videocopilot-element-3d"><b>RaymondHenderson04/videocopilot-element-3d</b></a><br><sub>Element 3D; 3D animation plugin for the Windows desktop; extruded text, 3D models, material presets. Motion graphics an…</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ThinamXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThinamXx/66Days__NaturalLanguageProcessing"><b>ThinamXx/66Days&#95;&#95;NaturalLanguageProcessing</b></a><br><sub>I am sharing my Journey of 66DaysofData in Natural Language Processing.</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">61</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/jing-carvalho110.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jing-carvalho110/pulseview-sigrok"><b>jing-carvalho110/pulseview-sigrok</b></a><br><sub>Pulseview is a sigrok signal analyzer GUI that displays and decodes logic analyzer captures from oscilloscopes and othe…</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/MaheshRibeiro65.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MaheshRibeiro65/audiobro-modern-scoring-strings"><b>MaheshRibeiro65/audiobro-modern-scoring-strings</b></a><br><sub>Audiobro Modern Scoring Strings; sampled string library for the Windows desktop; divisi sections, legato articulation a…</sub></td>
 <td align="right"><b>190</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/ThinamXx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ThinamXx/ML..Interview..Preparation"><b>ThinamXx/ML..Interview..Preparation</b></a><br><sub>Preparation for Machine Learning Interview</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">50</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/freerockbranch40.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/freerockbranch40/araxis-merge"><b>freerockbranch40/araxis-merge</b></a><br><sub>Araxis Merge; file comparison and merge tool for the Windows desktop; three-way merge, folder sync and byte-level diff.…</sub></td>
 <td align="right"><b>189</b></td>
 <td align="right">0</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/aashish254.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aashish254/Aniflow"><b>aashish254/Aniflow</b></a><br><sub>🎬 Autonomous AI Studio for Manhwa &amp; Webtoon Recaps — Vision Pipeline (YOLOv8 + Magi v2), Multi-Voice TTS &amp; Video Synth…</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">11</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">86</td>

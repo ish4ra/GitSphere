@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 944</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,14 +60,14 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Arielpetit"><img src="https://avatars.githubusercontent.com/u/111531313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arielpetit"><b>arielpetit</b></a><br><sub>&#64;Arielpetit</sub></td>
-<td align="right"><b>534</b></td>
+<td align="right"><b>532</b></td>
 <td align="right">71</td>
 <td><sub>cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/djonmaila"><img src="https://avatars.githubusercontent.com/u/165961723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djonmaila"><b>DJONMAILA PYTHAGORE</b></a><br><sub>&#64;djonmaila</sub></td>
-<td align="right"><b>507</b></td>
+<td align="right"><b>505</b></td>
 <td align="right">14</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -962,7 +962,7 @@
 | 320 | [Mahamat Legrand](https://github.com/black-code1) <sub>&#64;black-code1</sub> | **20** | 163 | <sub>Douala, Cameroon</sub> |
 | 321 | [Mbiarrambang Alain](https://github.com/mbengchan) <sub>&#64;mbengchan</sub> | **20** | 156 | <sub>Cameroon</sub> |
 | 322 | [kengnidoriane](https://github.com/kengnidoriane) <sub>&#64;kengnidoriane</sub> | **20** | 95 | <sub>Yaounde, Cameroun</sub> |
-| 323 | [bachdev](https://github.com/mohamedelbachir) <sub>&#64;mohamedelbachir</sub> | **20** | 91 | <sub>Cameroon</sub> |
+| 323 | [bachdev](https://github.com/mohamedelbachir) <sub>&#64;mohamedelbachir</sub> | **20** | 90 | <sub>Cameroon</sub> |
 | 324 | [MVONDO Yannick](https://github.com/mvondoyannick) <sub>&#64;mvondoyannick</sub> | **20** | 87 | <sub>Cameroun</sub> |
 | 325 | [DYLANE BENGONO](https://github.com/bengo237) <sub>&#64;bengo237</sub> | **20** | 63 | <sub>Cameroon</sub> |
 | 326 | [Patient Assontia](https://github.com/pollux1er) <sub>&#64;pollux1er</sub> | **20** | 59 | <sub>Douala Cameroon</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 993</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 999</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -341,7 +341,7 @@
 <td align="right">46</td>
 <td><img src="https://github.com/adigunsherif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adigunsherif/Django-School-Management-System"><b>adigunsherif/Django-School-Management-System</b></a><br><sub>School Management System based on Django framework.</sub></td>
 <td align="right"><b>398</b></td>
-<td align="right">214</td>
+<td align="right">215</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/flexcomng.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/flexcomng/erpnext_quick_install"><b>flexcomng/erpnext&#95;quick&#95;install</b></a><br><sub>Unattended install script for ERPNext Versions, 13 to 16</sub></td>
-<td align="right"><b>384</b></td>
+<td align="right"><b>385</b></td>
 <td align="right">245</td>
 <td>Shell</td>
 </tr>
@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/GoodyOG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoodyOG/Iceraven-OLED"><b>GoodyOG/Iceraven-OLED</b></a><br><sub>CI script that builds patched apks of Iceraven browser to have OLED dark mode support.</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>193</b></td>
 <td align="right">15</td>
 <td>Shell</td>
 </tr>

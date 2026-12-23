@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/sp2ke"><img src="https://avatars.githubusercontent.com/u/292654603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sp2ke"><b>sp2ke</b></a><br><sub>&#64;sp2ke · 435 followers</sub></td>
+<td><a href="https://github.com/sp2ke"><img src="https://avatars.githubusercontent.com/u/292654603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sp2ke"><b>sp2ke</b></a><br><sub>&#64;sp2ke · 434 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">91</td>
 <td align="right">0</td>
@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC · 533 followers</sub></td>
+<td><a href="https://github.com/evboMC"><img src="https://avatars.githubusercontent.com/u/169575735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evboMC"><b>𝔃ach / 𝓿ice</b></a><br><sub>&#64;evboMC · 534 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">58</td>
 <td align="right">0</td>

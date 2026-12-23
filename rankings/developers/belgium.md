@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/DeMoorJasper"><img src="https://avatars.githubusercontent.com/u/2175521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DeMoorJasper"><b>Jasper De Moor</b></a><br><sub>&#64;DeMoorJasper</sub></td>
-<td align="right"><b>450</b></td>
+<td align="right"><b>449</b></td>
 <td align="right">125</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -903,8 +903,8 @@
 | 261 | [Stéphane Moureau](https://github.com/TraderStf) <sub>&#64;TraderStf</sub> | **162** | 4 | <sub>Belgium</sub> |
 | 262 | [Elias Meire](https://github.com/elsmr) <sub>&#64;elsmr</sub> | **160** | 98 | <sub>Ghent, Belgium</sub> |
 | 263 | [Luc Tielen](https://github.com/luc-tielen) <sub>&#64;luc-tielen</sub> | **159** | 119 | <sub>Belgium</sub> |
-| 264 | [Sebastiaan Luca](https://github.com/sebastiaanluca) <sub>&#64;sebastiaanluca</sub> | **159** | 48 | <sub>Antwerp, Belgium</sub> |
-| 265 | [Glenn Versweyveld](https://github.com/Depechie) <sub>&#64;Depechie</sub> | **158** | 126 | <sub>Duffel, Belgium</sub> |
+| 264 | [Glenn Versweyveld](https://github.com/Depechie) <sub>&#64;Depechie</sub> | **158** | 126 | <sub>Duffel, Belgium</sub> |
+| 265 | [Sebastiaan Luca](https://github.com/sebastiaanluca) <sub>&#64;sebastiaanluca</sub> | **158** | 48 | <sub>Antwerp, Belgium</sub> |
 | 266 | [Liqian Ma](https://github.com/charliememory) <sub>&#64;charliememory</sub> | **158** | 36 | <sub>Belgium</sub> |
 | 267 | [Benjamin Henrion](https://github.com/zoobab) <sub>&#64;zoobab</sub> | **156** | 364 | <sub>Brussels, Belgium</sub> |
 | 268 | [ibalbaert](https://github.com/Ivo-Balbaert) <sub>&#64;Ivo-Balbaert</sub> | **156** | 88 | <sub>Belgium - Antwerp</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,466 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

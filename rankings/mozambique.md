@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 728</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -444,73 +444,73 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><img src="https://github.com/ayancodex503.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayancodex503/QUEEN-NAZUMA-MINI"><b>ayancodex503/QUEEN-NAZUMA-MINI</b></a><br><sub>✨A powerful multifunctional WhatsApp bot with a unique visual style🌟.</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">16</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><img src="https://github.com/themisterpaps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/themisterpaps/colpal"><b>themisterpaps/colpal</b></a><br><sub>🖼🎨 Color recommendation, color pallets, Modern Gradients, FlatUI colors and Monochromatic Palettes</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">7</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/Rubalaine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rubalaine/howto-dark-mode"><b>Rubalaine/howto-dark-mode</b></a><br><sub>como implementar o dark mode, com apenas html css e javascript</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/osvaldoM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/osvaldoM/data-studio-rest-api-connector"><b>osvaldoM/data-studio-rest-api-connector</b></a><br><sub>Google data studio connector that fetches data from api endpoint</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/EdNgulele.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EdNgulele/Speak-To-Me"><b>EdNgulele/Speak-To-Me</b></a><br><sub>Simple android app written in Kotlin that converts Speech to Text using the Google speech input dialog.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/emagombe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emagombe/mpesa-api-node"><b>emagombe/mpesa-api-node</b></a><br><sub>API em NodeJS para M-PESA (Moçambique)</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/JefferMarcelino.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JefferMarcelino/sml-frontend"><b>JefferMarcelino/sml-frontend</b></a><br><sub>The frontend for the online playground for Samora-lang</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/GraHms.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GraHms/mpesa-rust-sdk"><b>GraHms/mpesa-rust-sdk</b></a><br><sub>A Rust library to interact with the MPesa API, simplifying B2C payment integrations and more.</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/Quirson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quirson/Algoritmos"><b>Quirson/Algoritmos</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Quirson.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Quirson/Quirson"><b>Quirson/Quirson</b></a><br><sub>Desenvolvedor Profissional especializado em mais de 4 linguagens de programação</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">0</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/ayancodex503.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayancodex503/QUEEN-NAZUMA-MINI"><b>ayancodex503/QUEEN-NAZUMA-MINI</b></a><br><sub>✨A powerful multifunctional WhatsApp bot with a unique visual style🌟.</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">16</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -736,7 +736,7 @@
 | TypeScript | 11 | ████████ | 293 | #7 <a href="https://github.com/Uanela/arkos">Uanela/arkos</a> |
 | HTML | 11 | ████████ | 208 | #8 <a href="https://github.com/isneezy/open-weather-icons">isneezy/open-weather-icons</a> |
 | Go | 10 | ███████▎ | 227 | #10 <a href="https://github.com/GraHms/govinci">GraHms/govinci</a> |
-| JavaScript | 9 | ██████▌ | 194 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |
+| JavaScript | 9 | ██████▌ | 195 | #12 <a href="https://github.com/paymentsds/mpesa-js-sdk">paymentsds/mpesa-js-sdk</a> |
 | Python | 8 | █████▉ | 679 | #3 <a href="https://github.com/americo/sqlifinder">americo/sqlifinder</a> |
 | No language detected | 8 | █████▉ | 171 | #20 <a href="https://github.com/PauloPhagula/awesome-mpesa">PauloPhagula/awesome-mpesa</a> |
 | Java | 8 | █████▉ | 143 | #26 <a href="https://github.com/paymentsds/mpesa-java-sdk">paymentsds/mpesa-java-sdk</a> |

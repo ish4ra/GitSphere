@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 940</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,50 +248,50 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/AlizerUncaged"><img src="https://avatars.githubusercontent.com/u/86959368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlizerUncaged"><b>Alizer</b></a><br><sub>&#64;AlizerUncaged</sub></td>
-<td align="right"><b>521</b></td>
-<td align="right">87</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/shipcod3"><img src="https://avatars.githubusercontent.com/u/3483615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shipcod3"><b>Jay Turla</b></a><br><sub>&#64;shipcod3</sub></td>
 <td align="right"><b>519</b></td>
 <td align="right">160</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
+<td align="right">34</td>
+<td><a href="https://github.com/AlizerUncaged"><img src="https://avatars.githubusercontent.com/u/86959368?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlizerUncaged"><b>Alizer</b></a><br><sub>&#64;AlizerUncaged</sub></td>
+<td align="right"><b>518</b></td>
+<td align="right">87</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
 <td align="right">35</td>
 <td><a href="https://github.com/prxncxss03"><img src="https://avatars.githubusercontent.com/u/84000523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prxncxss03"><b>Princess Pocon</b></a><br><sub>&#64;prxncxss03</sub></td>
-<td align="right"><b>516</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">25</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/PrinceSanguan"><img src="https://avatars.githubusercontent.com/u/132465461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinceSanguan"><b>Prince Sanguan</b></a><br><sub>&#64;PrinceSanguan</sub></td>
+<td align="right"><b>505</b></td>
+<td align="right">102</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/AeolusUX"><img src="https://avatars.githubusercontent.com/u/153573107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AeolusUX"><b>AeolusUX</b></a><br><sub>&#64;AeolusUX</sub></td>
 <td align="right"><b>505</b></td>
 <td align="right">43</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/bestengineer1112"><img src="https://avatars.githubusercontent.com/u/97046933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestengineer1112"><b>Kai Morgan</b></a><br><sub>&#64;bestengineer1112</sub></td>
 <td align="right"><b>503</b></td>
 <td align="right">40</td>
 <td><sub>Phillipines</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
-<td><a href="https://github.com/PrinceSanguan"><img src="https://avatars.githubusercontent.com/u/132465461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinceSanguan"><b>Prince Sanguan</b></a><br><sub>&#64;PrinceSanguan</sub></td>
-<td align="right"><b>501</b></td>
-<td align="right">102</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
 <td align="right">39</td>
 <td><a href="https://github.com/yapsharlene"><img src="https://avatars.githubusercontent.com/u/71448190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yapsharlene"><b>Sharlene Yap</b></a><br><sub>&#64;yapsharlene</sub></td>
-<td align="right"><b>497</b></td>
+<td align="right"><b>496</b></td>
 <td align="right">1</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/devDacs"><img src="https://avatars.githubusercontent.com/u/341454856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devDacs"><b>Joshua Dacasin</b></a><br><sub>&#64;devDacs</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">5</td>
 <td><sub>Dagupan City, PH</sub></td>
 </tr>
@@ -326,21 +326,21 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/Etriii"><img src="https://avatars.githubusercontent.com/u/167134474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Etriii"><b>Etriii</b></a><br><sub>&#64;Etriii</sub></td>
-<td align="right"><b>472</b></td>
+<td align="right"><b>470</b></td>
 <td align="right">54</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/marcuwynu23"><img src="https://avatars.githubusercontent.com/u/61897063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcuwynu23"><b>Mark Wayne Menorca</b></a><br><sub>&#64;marcuwynu23</sub></td>
-<td align="right"><b>471</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">332</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/DaryllCulas"><img src="https://avatars.githubusercontent.com/u/129874425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DaryllCulas"><b>Daryll Culas</b></a><br><sub>&#64;DaryllCulas</sub></td>
-<td align="right"><b>467</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">55</td>
 <td><sub>Las Pinas, Metro Manila, Philippines</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/Danncode10"><img src="https://avatars.githubusercontent.com/u/146545698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danncode10"><b>Lester Dann Lopez</b></a><br><sub>&#64;Danncode10</sub></td>
-<td align="right"><b>442</b></td>
+<td align="right"><b>440</b></td>
 <td align="right">130</td>
 <td><sub>Bayombong Nueva Vizcaya</sub></td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 661</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 665</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb</sub></td>
-<td align="right"><b>28,950</b></td>
+<td align="right"><b>28,947</b></td>
 <td align="right">43</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -1006,25 +1006,25 @@
 | 364 | [Alex Yagelo](https://github.com/Jagailo) <sub>&#64;Jagailo</sub> | **19** | 7 | <sub>Belarus, Minsk</sub> |
 | 365 | [Sergei Zayats](https://github.com/Sergei-Beam) <sub>&#64;Sergei-Beam</sub> | **19** | 2 | <sub>Minsk, Belarus</sub> |
 | 366 | [Vladislav Korbut](https://github.com/vkrbt) <sub>&#64;vkrbt</sub> | **18** | 75 | <sub>Belarus</sub> |
-| 367 | [valodzka](https://github.com/valodzka) <sub>&#64;valodzka</sub> | **18** | 60 | <sub>Minsk,Belarus</sub> |
-| 368 | [Nikolai Pavlov](https://github.com/NPavl) <sub>&#64;NPavl</sub> | **18** | 42 | <sub>Belarus-Minsk</sub> |
-| 369 | [Sergey Meowter](https://github.com/KatzuoOgust) <sub>&#64;KatzuoOgust</sub> | **18** | 31 | <sub>Belarus, MInsk</sub> |
-| 370 | [Artёm Sinicyn](https://github.com/cardamo) <sub>&#64;cardamo</sub> | **18** | 24 | <sub>Minsk, Belarus</sub> |
-| 371 | [Illa Łukašonak](https://github.com/ItLisBy) <sub>&#64;ItLisBy</sub> | **18** | 22 | <sub>Belarus, Miensk</sub> |
-| 372 | [Dzmitry B.](https://github.com/elliolir) <sub>&#64;elliolir</sub> | **18** | 20 | <sub>Minsk, Belarus</sub> |
-| 373 | [Alexander Pateenok](https://github.com/alex-pat) <sub>&#64;alex-pat</sub> | **18** | 18 | <sub>Belarus</sub> |
-| 374 | [Alik&#95;Avizha](https://github.com/alik-avizha) <sub>&#64;alik-avizha</sub> | **18** | 16 | <sub>Minsk, Belarus</sub> |
-| 375 | [Zakhar Statkevich](https://github.com/GabellaJhonson) <sub>&#64;GabellaJhonson</sub> | **18** | 14 | <sub>Minsk, Belarus</sub> |
-| 376 | [Daniil Krischik](https://github.com/Fatonndev) <sub>&#64;Fatonndev</sub> | **18** | 13 | <sub>Belarus, Grodno</sub> |
-| 377 | [Dmitry](https://github.com/Dimmitriy33) <sub>&#64;Dimmitriy33</sub> | **18** | 10 | <sub>MInsk, Belarus</sub> |
-| 378 | [Shader](https://github.com/shaderw0lf) <sub>&#64;shaderw0lf</sub> | **18** | 10 | <sub>Belarus</sub> |
-| 379 | [Daniil](https://github.com/dankvul) <sub>&#64;dankvul</sub> | **18** | 9 | <sub>Brest, Belarus</sub> |
-| 380 | [Siarhei Hlasouski](https://github.com/shlasouski) <sub>&#64;shlasouski</sub> | **18** | 9 | <sub>Belarus, Minsk</sub> |
-| 381 | [Uladzislau Sakalou](https://github.com/UladzislauSakalou) <sub>&#64;UladzislauSakalou</sub> | **18** | 7 | <sub>Minsk, Belarus</sub> |
-| 382 | [Pavel Sakun](https://github.com/pavel-sakun) <sub>&#64;pavel-sakun</sub> | **18** | 1 | <sub>Laniakea Galactic Supercluster,…</sub> |
-| 383 | [Maksim Shchamialeu](https://github.com/MaximPshonka) <sub>&#64;MaximPshonka</sub> | **18** | 0 | <sub>Minsk, Belarus</sub> |
-| 384 | [Valerii Kuzivanov](https://github.com/Valeronlol) <sub>&#64;Valeronlol</sub> | **17** | 71 | <sub>Minsk, Belarus</sub> |
-| 385 | [Vitaly V. Chuyakov](https://github.com/tcse) <sub>&#64;tcse</sub> | **17** | 62 | <sub>Russian/SPb - Belarus/Mstislavl</sub> |
+| 367 | [Nikolai Pavlov](https://github.com/NPavl) <sub>&#64;NPavl</sub> | **18** | 42 | <sub>Belarus-Minsk</sub> |
+| 368 | [Sergey Meowter](https://github.com/KatzuoOgust) <sub>&#64;KatzuoOgust</sub> | **18** | 31 | <sub>Belarus, MInsk</sub> |
+| 369 | [Artёm Sinicyn](https://github.com/cardamo) <sub>&#64;cardamo</sub> | **18** | 24 | <sub>Minsk, Belarus</sub> |
+| 370 | [Illa Łukašonak](https://github.com/ItLisBy) <sub>&#64;ItLisBy</sub> | **18** | 22 | <sub>Belarus, Miensk</sub> |
+| 371 | [Dzmitry B.](https://github.com/elliolir) <sub>&#64;elliolir</sub> | **18** | 20 | <sub>Minsk, Belarus</sub> |
+| 372 | [Alexander Pateenok](https://github.com/alex-pat) <sub>&#64;alex-pat</sub> | **18** | 18 | <sub>Belarus</sub> |
+| 373 | [Alik&#95;Avizha](https://github.com/alik-avizha) <sub>&#64;alik-avizha</sub> | **18** | 16 | <sub>Minsk, Belarus</sub> |
+| 374 | [Zakhar Statkevich](https://github.com/GabellaJhonson) <sub>&#64;GabellaJhonson</sub> | **18** | 14 | <sub>Minsk, Belarus</sub> |
+| 375 | [Daniil Krischik](https://github.com/Fatonndev) <sub>&#64;Fatonndev</sub> | **18** | 13 | <sub>Belarus, Grodno</sub> |
+| 376 | [Dmitry](https://github.com/Dimmitriy33) <sub>&#64;Dimmitriy33</sub> | **18** | 10 | <sub>MInsk, Belarus</sub> |
+| 377 | [Shader](https://github.com/shaderw0lf) <sub>&#64;shaderw0lf</sub> | **18** | 10 | <sub>Belarus</sub> |
+| 378 | [Daniil](https://github.com/dankvul) <sub>&#64;dankvul</sub> | **18** | 9 | <sub>Brest, Belarus</sub> |
+| 379 | [Siarhei Hlasouski](https://github.com/shlasouski) <sub>&#64;shlasouski</sub> | **18** | 9 | <sub>Belarus, Minsk</sub> |
+| 380 | [Uladzislau Sakalou](https://github.com/UladzislauSakalou) <sub>&#64;UladzislauSakalou</sub> | **18** | 7 | <sub>Minsk, Belarus</sub> |
+| 381 | [Pavel Sakun](https://github.com/pavel-sakun) <sub>&#64;pavel-sakun</sub> | **18** | 1 | <sub>Laniakea Galactic Supercluster,…</sub> |
+| 382 | [Maksim Shchamialeu](https://github.com/MaximPshonka) <sub>&#64;MaximPshonka</sub> | **18** | 0 | <sub>Minsk, Belarus</sub> |
+| 383 | [Valerii Kuzivanov](https://github.com/Valeronlol) <sub>&#64;Valeronlol</sub> | **17** | 71 | <sub>Minsk, Belarus</sub> |
+| 384 | [Vitaly V. Chuyakov](https://github.com/tcse) <sub>&#64;tcse</sub> | **17** | 62 | <sub>Russian/SPb - Belarus/Mstislavl</sub> |
+| 385 | [valodzka](https://github.com/valodzka) <sub>&#64;valodzka</sub> | **17** | 60 | <sub>Minsk,Belarus</sub> |
 | 386 | [Alexey](https://github.com/FyodorovAleksej) <sub>&#64;FyodorovAleksej</sub> | **17** | 58 | <sub>Belarus</sub> |
 | 387 | [sergey yakushonak](https://github.com/cerxun) <sub>&#64;cerxun</sub> | **17** | 32 | <sub>Belarus</sub> |
 | 388 | [Petr Mikhailau](https://github.com/musakius) <sub>&#64;musakius</sub> | **17** | 32 | <sub>Minsk, Belarus</sub> |

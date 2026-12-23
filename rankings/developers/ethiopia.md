@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 973</sub></a> |
+| <a href="../ethiopia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 980</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/Yohannes90"><img src="https://avatars.githubusercontent.com/u/116464283?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yohannes90"><b>Yohannes Mekonnen</b></a><br><sub>&#64;Yohannes90</sub></td>
-<td align="right"><b>554</b></td>
+<td align="right"><b>552</b></td>
 <td align="right">91</td>
 <td><sub>Ethiopia</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/eyobiabebe"><img src="https://avatars.githubusercontent.com/u/130441555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eyobiabebe"><b>Eyobi Abebe</b></a><br><sub>&#64;eyobiabebe</sub></td>
-<td align="right"><b>520</b></td>
+<td align="right"><b>517</b></td>
 <td align="right">13</td>
 <td><sub>Addis Ababa, Ethiopia</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/bwakjira"><img src="https://avatars.githubusercontent.com/u/122601548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bwakjira"><b>Bariii</b></a><br><sub>&#64;bwakjira</sub></td>
-<td align="right"><b>508</b></td>
+<td align="right"><b>509</b></td>
 <td align="right">2</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
@@ -193,8 +193,8 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/ezadin2"><img src="https://avatars.githubusercontent.com/u/149968485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezadin2"><b>Ezadin Badiru</b></a><br><sub>&#64;ezadin2</sub></td>
-<td align="right"><b>455</b></td>
-<td align="right">48</td>
+<td align="right"><b>456</b></td>
+<td align="right">50</td>
 <td><sub>Ethiopia,Addis Ababa, walatte</sub></td>
 </tr>
 <tr>
@@ -859,11 +859,11 @@
 | 225 | [Aklilu Tesfay](https://github.com/aklilut40-code) <sub>&#64;aklilut40-code</sub> | **63** | 29 | <sub>Mekelle, Ethiopia</sub> |
 | 226 | [Yisacor Dereje](https://github.com/Issachar01) <sub>&#64;Issachar01</sub> | **63** | 8 | <sub>Ethiopia</sub> |
 | 227 | [Yemisirach](https://github.com/Yemisirach) <sub>&#64;Yemisirach</sub> | **62** | 116 | <sub>Hossaena, South Ethiopia</sub> |
-| 228 | [Tamirat Kebede](https://github.com/kika1s1) <sub>&#64;kika1s1</sub> | **62** | 92 | <sub>Adama, Ethiopia</sub> |
-| 229 | [Noah Abe](https://github.com/noahabe) <sub>&#64;noahabe</sub> | **62** | 60 | <sub>Addis Ababa, Ethiopia</sub> |
-| 230 | [Kalkidan Demes](https://github.com/kalkidan999) <sub>&#64;kalkidan999</sub> | **62** | 56 | <sub>Ethiopia, Addis Ababa</sub> |
-| 231 | [Heyeman Urgessa](https://github.com/Heyeman) <sub>&#64;Heyeman</sub> | **62** | 49 | <sub>Ethiopia</sub> |
-| 232 | [Yesuf Fenta](https://github.com/yusufyusie) <sub>&#64;yusufyusie</sub> | **61** | 122 | <sub>Addis Ababa, Ethiopia</sub> |
+| 228 | [Noah Abe](https://github.com/noahabe) <sub>&#64;noahabe</sub> | **62** | 60 | <sub>Addis Ababa, Ethiopia</sub> |
+| 229 | [Kalkidan Demes](https://github.com/kalkidan999) <sub>&#64;kalkidan999</sub> | **62** | 56 | <sub>Ethiopia, Addis Ababa</sub> |
+| 230 | [Heyeman Urgessa](https://github.com/Heyeman) <sub>&#64;Heyeman</sub> | **62** | 49 | <sub>Ethiopia</sub> |
+| 231 | [Yesuf Fenta](https://github.com/yusufyusie) <sub>&#64;yusufyusie</sub> | **61** | 122 | <sub>Addis Ababa, Ethiopia</sub> |
+| 232 | [Tamirat Kebede](https://github.com/kika1s1) <sub>&#64;kika1s1</sub> | **61** | 92 | <sub>Adama, Ethiopia</sub> |
 | 233 | [Anaol Atinafu](https://github.com/anaol216) <sub>&#64;anaol216</sub> | **61** | 65 | <sub>Addis Ababa, Ethiopia</sub> |
 | 234 | [Betelhem Demsis](https://github.com/Betelhem-Demsis) <sub>&#64;Betelhem-Demsis</sub> | **61** | 62 | <sub>Ethiopia</sub> |
 | 235 | [Tesfamichael](https://github.com/enariyah) <sub>&#64;enariyah</sub> | **61** | 15 | <sub>Ethiopia</sub> |

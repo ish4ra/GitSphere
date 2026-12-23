@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 848</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/geniruphin-junior"><img src="https://avatars.githubusercontent.com/u/285590520?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geniruphin-junior"><b>Ruphin Developer</b></a><br><sub>&#64;geniruphin-junior</sub></td>
-<td align="right"><b>522</b></td>
+<td align="right"><b>520</b></td>
 <td align="right">22</td>
 <td><sub>DRC,goma</sub></td>
 </tr>
@@ -1282,14 +1282,14 @@
 | 632 | [Ruben Mwanza](https://github.com/Ruben-the-dev) <sub>&#64;Ruben-the-dev</sub> | **3** | 6 | <sub>Kinshasa, DRC 🇨🇩</sub> |
 | 633 | [Theophile M.](https://github.com/THEOPHILEACHIZA) <sub>&#64;THEOPHILEACHIZA</sub> | **3** | 6 | <sub>Bukavu</sub> |
 | 634 | [YazzBongoy](https://github.com/YazzBongoy) <sub>&#64;YazzBongoy</sub> | **3** | 6 | <sub>Kinshasa, Limete</sub> |
-| 635 | [Henock Tshibanda](https://github.com/henochit) <sub>&#64;henochit</sub> | **3** | 5 | <sub>Kinshasa, RDC</sub> |
-| 636 | [J. Nzoyoum](https://github.com/N1to08) <sub>&#64;N1to08</sub> | **3** | 5 | <sub>Kinshasa</sub> |
-| 637 | [RAHEL LUKUNKU](https://github.com/R2G5-neverbeafraid) <sub>&#64;R2G5-neverbeafraid</sub> | **3** | 5 | <sub>Kinshasa</sub> |
-| 638 | [Mr&#95;CALEB](https://github.com/TokoClb) <sub>&#64;TokoClb</sub> | **3** | 5 | <sub>République Démocratique du Cong…</sub> |
-| 639 | [Élie Amani Ntanama](https://github.com/Airmanix) <sub>&#64;Airmanix</sub> | **3** | 4 | <sub>Bukavu, Sud-Kivu, RDC</sub> |
-| 640 | [PG Imani](https://github.com/gabykit) <sub>&#64;gabykit</sub> | **3** | 4 | <sub>Kinshasa, RDC</sub> |
-| 641 | [Mukendi](https://github.com/ghostcodelover) <sub>&#64;ghostcodelover</sub> | **3** | 4 | <sub>lubumbashi DRC</sub> |
-| 642 | [james balungidi baniakina](https://github.com/hardware007) <sub>&#64;hardware007</sub> | **3** | 4 | <sub>congo kinshasa</sub> |
+| 635 | [james balungidi baniakina](https://github.com/hardware007) <sub>&#64;hardware007</sub> | **3** | 5 | <sub>congo kinshasa</sub> |
+| 636 | [Henock Tshibanda](https://github.com/henochit) <sub>&#64;henochit</sub> | **3** | 5 | <sub>Kinshasa, RDC</sub> |
+| 637 | [J. Nzoyoum](https://github.com/N1to08) <sub>&#64;N1to08</sub> | **3** | 5 | <sub>Kinshasa</sub> |
+| 638 | [RAHEL LUKUNKU](https://github.com/R2G5-neverbeafraid) <sub>&#64;R2G5-neverbeafraid</sub> | **3** | 5 | <sub>Kinshasa</sub> |
+| 639 | [Mr&#95;CALEB](https://github.com/TokoClb) <sub>&#64;TokoClb</sub> | **3** | 5 | <sub>République Démocratique du Cong…</sub> |
+| 640 | [Élie Amani Ntanama](https://github.com/Airmanix) <sub>&#64;Airmanix</sub> | **3** | 4 | <sub>Bukavu, Sud-Kivu, RDC</sub> |
+| 641 | [PG Imani](https://github.com/gabykit) <sub>&#64;gabykit</sub> | **3** | 4 | <sub>Kinshasa, RDC</sub> |
+| 642 | [Mukendi](https://github.com/ghostcodelover) <sub>&#64;ghostcodelover</sub> | **3** | 4 | <sub>lubumbashi DRC</sub> |
 | 643 | [josué kazenga](https://github.com/joezak-outta) <sub>&#64;joezak-outta</sub> | **3** | 4 | <sub>kinshasa</sub> |
 | 644 | [karl Kamavu](https://github.com/KarlKamavu) <sub>&#64;KarlKamavu</sub> | **3** | 4 | <sub>Goma, DRC</sub> |
 | 645 | [yan.lupundu](https://github.com/Lupunduyan) <sub>&#64;Lupunduyan</sub> | **3** | 4 | <sub>Lubumbashi</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,984 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 71 of 112 in round 1.
+- Organizations are excluded. 1,985 attributed developers are tracked; the cutoff is 1 followers.
+- **Location discovery:** term 74 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

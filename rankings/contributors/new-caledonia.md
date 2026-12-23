@@ -35,12 +35,12 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/NAVIGUIDE-for-Berry-Mappemonde"><img src="https://avatars.githubusercontent.com/u/263828773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NAVIGUIDE-for-Berry-Mappemonde"><b>Clément Filisetti</b></a><br><sub>&#64;NAVIGUIDE-for-Berry-Mappemonde · 2 followers</sub></td>
-<td align="right"><b>4,909</b></td>
-<td align="right">4,113</td>
-<td align="right">634</td>
+<td><a href="https://github.com/NAVIGUIDE-for-Berry-Mappemonde"><img src="https://avatars.githubusercontent.com/u/263828773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NAVIGUIDE-for-Berry-Mappemonde"><b>Berry-Mappemonde</b></a><br><sub>&#64;NAVIGUIDE-for-Berry-Mappemonde · 3 followers</sub></td>
+<td align="right"><b>4,956</b></td>
+<td align="right">4,143</td>
+<td align="right">650</td>
 <td align="right">160</td>
-<td align="right">1</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -981,7 +981,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mélanie](https://github.com/MelanieGault) <sub>&#64;MelanieGault</sub> | **2,697** | #1 |
-| 🥈 | [Clément Filisetti](https://github.com/NAVIGUIDE-for-Berry-Mappemonde) <sub>&#64;NAVIGUIDE-for-Berry-Mappemonde</sub> | **634** | #2 |
+| 🥈 | [Berry-Mappemonde](https://github.com/NAVIGUIDE-for-Berry-Mappemonde) <sub>&#64;NAVIGUIDE-for-Berry-Mappemonde</sub> | **650** | #2 |
 | 🥉 | [Giulio Valentino Dalla Riva](https://github.com/gvdr) <sub>&#64;gvdr</sub> | **359** | #6 |
 | 4 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **302** | #3 |
 | 5 | [Julien CHABLE](https://github.com/jchable) <sub>&#64;jchable</sub> | **234** | #7 |
@@ -998,7 +998,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Clément Filisetti](https://github.com/NAVIGUIDE-for-Berry-Mappemonde) <sub>&#64;NAVIGUIDE-for-Berry-Mappemonde</sub> | **160** | #2 |
+| 🥇 | [Berry-Mappemonde](https://github.com/NAVIGUIDE-for-Berry-Mappemonde) <sub>&#64;NAVIGUIDE-for-Berry-Mappemonde</sub> | **160** | #2 |
 | 🥈 | [Nevi](https://github.com/nevizsh) <sub>&#64;nevizsh</sub> | **50** | #17 |
 | 🥉 | [Thomas Tilak](https://github.com/thhomas) <sub>&#64;thhomas</sub> | **20** | #16 |
 | 4 | [SALES](https://github.com/adriens) <sub>&#64;adriens</sub> | **15** | #3 |

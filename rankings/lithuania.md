@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 749</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 753</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/jvitkauskas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvitkauskas/m-flasher"><b>jvitkauskas/m-flasher</b></a></td>
+<td align="right"><b>407</b></td>
+<td align="right">20</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/kasteckis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kasteckis/TempFastMail"><b>kasteckis/TempFastMail</b></a><br><sub>Self Hosted Temporary Fast Email Box</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">50</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/jvitkauskas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jvitkauskas/m-flasher"><b>jvitkauskas/m-flasher</b></a></td>
-<td align="right"><b>404</b></td>
-<td align="right">19</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -515,22 +515,22 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/gytis-ivaskevicius.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gytis-ivaskevicius/high-quality-nix-content"><b>gytis-ivaskevicius/high-quality-nix-content</b></a><br><sub>GitHub repository containing highest quality Nix/NixOS content</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">26</td>
 <td>Nix</td>
 </tr>
 <tr>
 <td align="right">72</td>
-<td><img src="https://github.com/Nercury.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nercury/rust-and-opengl-lessons"><b>Nercury/rust-and-opengl-lessons</b></a><br><sub>Collection of example code for learning OpenGL in Rust</sub></td>
-<td align="right"><b>394</b></td>
-<td align="right">49</td>
+<td><img src="https://github.com/TriRamirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TriRamirez/distrokid-desktop"><b>TriRamirez/distrokid-desktop</b></a><br><sub>Distrokid Desktop is a music distribution app for releasing tracks to streaming platforms from Windows. Includes releas…</sub></td>
+<td align="right"><b>395</b></td>
+<td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><img src="https://github.com/TriRamirez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TriRamirez/distrokid-desktop"><b>TriRamirez/distrokid-desktop</b></a><br><sub>Distrokid Desktop is a music distribution app for releasing tracks to streaming platforms from Windows. Includes releas…</sub></td>
+<td><img src="https://github.com/Nercury.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nercury/rust-and-opengl-lessons"><b>Nercury/rust-and-opengl-lessons</b></a><br><sub>Collection of example code for learning OpenGL in Rust</sub></td>
 <td align="right"><b>394</b></td>
-<td align="right">0</td>
+<td align="right">49</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -741,7 +741,7 @@
 | JavaScript | 5 | ██▉ | 4.9k | #6 <a href="https://github.com/viliusle/miniPaint">viliusle/miniPaint</a> |
 | No language detected | 5 | ██▉ | 2.1k | #40 <a href="https://github.com/podo/awesome-framer">podo/awesome-framer</a> |
 | Vue | 4 | ██▎ | 19k | #1 <a href="https://github.com/epicmaxco/vuestic-admin">epicmaxco/vuestic-admin</a> |
-| Rust | 4 | ██▎ | 1.5k | #68 <a href="https://github.com/jvitkauskas/m-flasher">jvitkauskas/m-flasher</a> |
+| Rust | 4 | ██▎ | 1.5k | #67 <a href="https://github.com/jvitkauskas/m-flasher">jvitkauskas/m-flasher</a> |
 | C# | 3 | █▊ | 5.5k | #7 <a href="https://github.com/aras-p/UnityGaussianSplatting">aras-p/UnityGaussianSplatting</a> |
 | C | 3 | █▊ | 2.9k | #14 <a href="https://github.com/aras-p/glsl-optimizer">aras-p/glsl-optimizer</a> |
 | HTML | 3 | █▊ | 1.5k | #33 <a href="https://github.com/CreativeIT/material-dashboard-lite">CreativeIT/material-dashboard-lite</a> |

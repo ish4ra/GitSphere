@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 860</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -794,12 +794,12 @@
 | 160 | [David Pastor](https://github.com/Davidcreador) <sub>&#64;Davidcreador</sub> | **33** | 114 | <sub>Costa Rica</sub> |
 | 161 | [Jose](https://github.com/jleiva) <sub>&#64;jleiva</sub> | **33** | 100 | <sub>SJO, Costa Rica</sub> |
 | 162 | [Fabian Sanchez](https://github.com/FabianSanchezD) <sub>&#64;FabianSanchezD</sub> | **33** | 99 | <sub>Costa Rica</sub> |
-| 163 | [David Guevara](https://github.com/datwaft) <sub>&#64;datwaft</sub> | **33** | 58 | <sub>Costa Rica</sub> |
-| 164 | [Ale Mostajo](https://github.com/amostajo) <sub>&#64;amostajo</sub> | **33** | 34 | <sub>Costa Rica</sub> |
-| 165 | [Isaac Ramírez](https://github.com/iZackk26) <sub>&#64;iZackk26</sub> | **33** | 33 | <sub>Costa Rica</sub> |
-| 166 | [Anouk Rímola](https://github.com/AnoukRImola) <sub>&#64;AnoukRImola</sub> | **32** | 105 | <sub>Costa Rica</sub> |
-| 167 | [adr!an](https://github.com/adrianvrj) <sub>&#64;adrianvrj</sub> | **32** | 90 | <sub>Costa Rica</sub> |
-| 168 | [Mario Arias Badila](https://github.com/TheCloneMaster) <sub>&#64;TheCloneMaster</sub> | **32** | 86 | <sub>Costa Rica</sub> |
+| 163 | [Mario Arias Badila](https://github.com/TheCloneMaster) <sub>&#64;TheCloneMaster</sub> | **33** | 86 | <sub>Costa Rica</sub> |
+| 164 | [David Guevara](https://github.com/datwaft) <sub>&#64;datwaft</sub> | **33** | 58 | <sub>Costa Rica</sub> |
+| 165 | [Ale Mostajo](https://github.com/amostajo) <sub>&#64;amostajo</sub> | **33** | 34 | <sub>Costa Rica</sub> |
+| 166 | [Isaac Ramírez](https://github.com/iZackk26) <sub>&#64;iZackk26</sub> | **33** | 33 | <sub>Costa Rica</sub> |
+| 167 | [Anouk Rímola](https://github.com/AnoukRImola) <sub>&#64;AnoukRImola</sub> | **32** | 105 | <sub>Costa Rica</sub> |
+| 168 | [adr!an](https://github.com/adrianvrj) <sub>&#64;adrianvrj</sub> | **32** | 90 | <sub>Costa Rica</sub> |
 | 169 | [Snow!!](https://github.com/KatIsCoding) <sub>&#64;KatIsCoding</sub> | **32** | 61 | <sub>Costa Rica</sub> |
 | 170 | [Alejandro Sánchez](https://github.com/asanchez19) <sub>&#64;asanchez19</sub> | **32** | 42 | <sub>Costa Rica</sub> |
 | 171 | [Jonatan Chaverri](https://github.com/Jonatan-Chaverri) <sub>&#64;Jonatan-Chaverri</sub> | **32** | 29 | <sub>San Jose, Costa Rica</sub> |
@@ -807,12 +807,12 @@
 | 173 | [Angelo Ortiz Vega](https://github.com/angelortizv) <sub>&#64;angelortizv</sub> | **32** | 16 | <sub>Costa Rica</sub> |
 | 174 | [Daniel Ortiz](https://github.com/daniorca) <sub>&#64;daniorca</sub> | **32** | 15 | <sub>Costa Rica</sub> |
 | 175 | [Andrés Mateos](https://github.com/amgxv) <sub>&#64;amgxv</sub> | **32** | 0 | <sub>Mallorca</sub> |
-| 176 | [Kesymaru](https://github.com/Kesymaru) <sub>&#64;Kesymaru</sub> | **31** | 87 | <sub>Costa Rica</sub> |
-| 177 | [Diego Dompe](https://github.com/ddompe) <sub>&#64;ddompe</sub> | **31** | 46 | <sub>Costa Rica</sub> |
-| 178 | [Giancarlo Dumani](https://github.com/gdumani) <sub>&#64;gdumani</sub> | **31** | 45 | <sub>Costa Rica</sub> |
-| 179 | [Alejandro Bermúdez Vargas](https://github.com/mejorandro) <sub>&#64;mejorandro</sub> | **31** | 20 | <sub>Costa Rica</sub> |
-| 180 | [Diego Hurtado](https://github.com/ocelotl) <sub>&#64;ocelotl</sub> | **31** | 17 | <sub>San José, Costa Rica</sub> |
-| 181 | [Alemar](https://github.com/darkguy2008) <sub>&#64;darkguy2008</sub> | **30** | 99 | <sub>Costa Rica</sub> |
+| 176 | [Diego Dompe](https://github.com/ddompe) <sub>&#64;ddompe</sub> | **31** | 46 | <sub>Costa Rica</sub> |
+| 177 | [Giancarlo Dumani](https://github.com/gdumani) <sub>&#64;gdumani</sub> | **31** | 45 | <sub>Costa Rica</sub> |
+| 178 | [Alejandro Bermúdez Vargas](https://github.com/mejorandro) <sub>&#64;mejorandro</sub> | **31** | 20 | <sub>Costa Rica</sub> |
+| 179 | [Diego Hurtado](https://github.com/ocelotl) <sub>&#64;ocelotl</sub> | **31** | 17 | <sub>San José, Costa Rica</sub> |
+| 180 | [Alemar](https://github.com/darkguy2008) <sub>&#64;darkguy2008</sub> | **30** | 99 | <sub>Costa Rica</sub> |
+| 181 | [Kesymaru](https://github.com/Kesymaru) <sub>&#64;Kesymaru</sub> | **30** | 87 | <sub>Costa Rica</sub> |
 | 182 | [Tyler Gannon](https://github.com/tylergannon) <sub>&#64;tylergannon</sub> | **30** | 85 | <sub>Santa Ana, Costa Rica</sub> |
 | 183 | [Michael Soro Zúñiga](https://github.com/MaikolSoro) <sub>&#64;MaikolSoro</sub> | **30** | 80 | <sub>San Carlos, Costa Rica</sub> |
 | 184 | [ravazquez](https://github.com/ravazquez) <sub>&#64;ravazquez</sub> | **30** | 14 | <sub>Costa Rica</sub> |

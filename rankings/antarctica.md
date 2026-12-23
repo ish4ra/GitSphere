@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Shell &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Shell &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AQ.json">JSON</a>
 
 </div>
 
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/tuppr"><b>home-operations/tuppr</b></a><br><sub>Kubernetes controller to upgrade Talos and Kubernetes</sub></td>
-<td align="right"><b>381</b></td>
+<td align="right"><b>382</b></td>
 <td align="right">31</td>
 <td>Go</td>
 </tr>
@@ -439,14 +439,14 @@
 <td align="right">60</td>
 <td><img src="https://github.com/StoreDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StoreDev/StoreLib"><b>StoreDev/StoreLib</b></a> <sub>archived</sub><br><sub>Storelib is a DotNet library that provides APIs to interact with the various Microsoft Store endpoints.</sub></td>
 <td align="right"><b>191</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td>C#</td>
 </tr>
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/hwe"><b>ublue-os/hwe</b></a> <sub>archived</sub><br><sub>Fedora variants with support for ASUS devices, Nvidia devices, and Surface laptops</sub></td>
 <td align="right"><b>189</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td>Shell</td>
 </tr>
 <tr>

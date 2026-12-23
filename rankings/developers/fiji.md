@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Melanesia</sub>
 
-| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 379</sub></a> |
+| <a href="../fiji.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/fiji.md">🔥<br><sub>Contributors</sub><br><sub>🟡 380</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -283,87 +283,87 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/yangxiangyu"><img src="https://avatars.githubusercontent.com/u/3307333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yangxiangyu"><b>YangXiangYu</b></a><br><sub>&#64;yangxiangyu</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">8</td>
-<td><sub>Republic of Fiji</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/gwennatly01"><img src="https://avatars.githubusercontent.com/u/145940303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gwennatly01"><b>Gwen Natalie</b></a><br><sub>&#64;gwennatly01</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td><sub>Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Supercca"><img src="https://avatars.githubusercontent.com/u/24471677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Supercca"><b>Aaron</b></a><br><sub>&#64;Supercca</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/TimothyFiji"><img src="https://avatars.githubusercontent.com/u/9707405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TimothyFiji"><b>Timothy Ah Koy</b></a><br><sub>&#64;TimothyFiji</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td><sub>Suva, Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/traseable-solutions"><img src="https://avatars.githubusercontent.com/u/36933131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/traseable-solutions"><b>Kenneth Katafono</b></a><br><sub>&#64;traseable-solutions</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td><sub>Suva, Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/heyyyss"><img src="https://avatars.githubusercontent.com/u/29031715?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heyyyss"><b>heyyy</b></a><br><sub>&#64;heyyyss</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">147</td>
 <td><sub>588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/lei1996"><img src="https://avatars.githubusercontent.com/u/19546371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lei1996"><b>lei1996</b></a><br><sub>&#64;lei1996</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">141</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/pzypxh"><img src="https://avatars.githubusercontent.com/u/35051409?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pzypxh"><b>James Pang</b></a><br><sub>&#64;pzypxh</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">67</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Boxser567"><img src="https://avatars.githubusercontent.com/u/22487962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Boxser567"><b>Boxser567</b></a><br><sub>&#64;Boxser567</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">37</td>
 <td><sub>0578,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/PARISHAPPYTIME"><img src="https://avatars.githubusercontent.com/u/40844077?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PARISHAPPYTIME"><b>Yang dongping</b></a><br><sub>&#64;PARISHAPPYTIME</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">25</td>
 <td><sub>0588, Emelia Rest, Marceleneport, Idaho,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/m986883511"><img src="https://avatars.githubusercontent.com/u/34444109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m986883511"><b>wangwang</b></a><br><sub>&#64;m986883511</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">24</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/birdkyle7918"><img src="https://avatars.githubusercontent.com/u/48005478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/birdkyle7918"><b>Kyle</b></a><br><sub>&#64;birdkyle7918</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">13</td>
 <td><sub>Fiji</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/yangxiangyu"><img src="https://avatars.githubusercontent.com/u/3307333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yangxiangyu"><b>YangXiangYu</b></a><br><sub>&#64;yangxiangyu</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">8</td>
+<td><sub>Republic of Fiji</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -1677,8 +1677,8 @@
 | Suva Fiji | 6 | ▏ | #111 <a href="https://github.com/amenavadei">&#64;amenavadei</a> |
 | 0599 | 5 | ▏ | #285 <a href="https://github.com/GoMaL">&#64;GoMaL</a> |
 | Fiji (FJ) | 5 | ▏ | #489 <a href="https://github.com/volshebreekrush">&#64;volshebreekrush</a> |
-| 588 | 4 | ▏ | #43 <a href="https://github.com/heyyyss">&#64;heyyyss</a> |
-| 0578 | 4 | ▏ | #46 <a href="https://github.com/Boxser567">&#64;Boxser567</a> |
+| 588 | 4 | ▏ | #42 <a href="https://github.com/heyyyss">&#64;heyyyss</a> |
+| 0578 | 4 | ▏ | #45 <a href="https://github.com/Boxser567">&#64;Boxser567</a> |
 | 0587 | 4 | ▏ | #214 <a href="https://github.com/zld1005">&#64;zld1005</a> |
 | 0598 | 3 | ▏ | #135 <a href="https://github.com/lb290">&#64;lb290</a> |
 

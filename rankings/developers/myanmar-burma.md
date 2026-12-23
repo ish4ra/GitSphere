@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 746</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 749</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/august-rainn-dev"><img src="https://avatars.githubusercontent.com/u/121974333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/august-rainn-dev"><b>august rainn</b></a><br><sub>&#64;august-rainn-dev</sub></td>
-<td align="right"><b>521</b></td>
+<td align="right"><b>524</b></td>
 <td align="right">0</td>
 <td><sub>Myanmar</sub></td>
 </tr>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/Kaung-Pyae-Min-Thein"><img src="https://avatars.githubusercontent.com/u/66595692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaung-Pyae-Min-Thein"><b>Kaung Pyae Min Thein</b></a><br><sub>&#64;Kaung-Pyae-Min-Thein</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">76</td>
-<td><sub>Yangon,Myanmar</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/win-than-htike"><img src="https://avatars.githubusercontent.com/u/13495028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/win-than-htike"><b>Win Than Htike</b></a><br><sub>&#64;win-than-htike</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">122</td>
 <td><sub>Yangon, Myanmar(Burma)</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><a href="https://github.com/Kaung-Pyae-Min-Thein"><img src="https://avatars.githubusercontent.com/u/66595692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaung-Pyae-Min-Thein"><b>Kaung Pyae Min Thein</b></a><br><sub>&#64;Kaung-Pyae-Min-Thein</sub></td>
+<td align="right"><b>69</b></td>
+<td align="right">76</td>
+<td><sub>Yangon,Myanmar</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -811,10 +811,10 @@
 | 177 | [Chit Hmue Than Thar](https://github.com/chit-hmue-than-thar) <sub>&#64;chit-hmue-than-thar</sub> | **32** | 21 | <sub>Mandalay, Myanmar</sub> |
 | 178 | [PYAE PHYO](https://github.com/Pyae-Phyo-Lin) <sub>&#64;Pyae-Phyo-Lin</sub> | **32** | 8 | <sub>Myanmar, Yangon.</sub> |
 | 179 | [NCK](https://github.com/Trion) <sub>&#64;Trion</sub> | **31** | 155 | <sub>Myanmar/Yangon</sub> |
-| 180 | [Thura Aung](https://github.com/thura-aung-dev) <sub>&#64;thura-aung-dev</sub> | **31** | 18 | <sub>Yangon, Myanmar</sub> |
-| 181 | [Aung Kyaw Nyunt (Alex)](https://github.com/thisisakn) <sub>&#64;thisisakn</sub> | **31** | 17 | <sub>Myanmar</sub> |
-| 182 | [Min Khant Thu](https://github.com/minkhantthu-developer) <sub>&#64;minkhantthu-developer</sub> | **31** | 14 | <sub>Yangon,Myanmar</sub> |
-| 183 | [Ashmoon](https://github.com/Ashmoon32) <sub>&#64;Ashmoon32</sub> | **30** | 77 | <sub>Yangon, Myanmar</sub> |
+| 180 | [Ashmoon](https://github.com/Ashmoon32) <sub>&#64;Ashmoon32</sub> | **31** | 79 | <sub>Yangon, Myanmar</sub> |
+| 181 | [Thura Aung](https://github.com/thura-aung-dev) <sub>&#64;thura-aung-dev</sub> | **31** | 18 | <sub>Yangon, Myanmar</sub> |
+| 182 | [Aung Kyaw Nyunt (Alex)](https://github.com/thisisakn) <sub>&#64;thisisakn</sub> | **31** | 17 | <sub>Myanmar</sub> |
+| 183 | [Min Khant Thu](https://github.com/minkhantthu-developer) <sub>&#64;minkhantthu-developer</sub> | **31** | 14 | <sub>Yangon,Myanmar</sub> |
 | 184 | [Naing Htet Linn](https://github.com/nainghtetlinn) <sub>&#64;nainghtetlinn</sub> | **30** | 67 | <sub>Taunggyi, Shan State, Myanmar</sub> |
 | 185 | [Thura Lin Htut](https://github.com/empiretylh) <sub>&#64;empiretylh</sub> | **30** | 53 | <sub>Yangon, Myanmar</sub> |
 | 186 | [Aung Naing Oo](https://github.com/aungaung99) <sub>&#64;aungaung99</sub> | **30** | 50 | <sub>Yangon, Myanmar</sub> |

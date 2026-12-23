@@ -949,11 +949,11 @@
 | 113 | [Shaddai Myddyne Pierre](https://github.com/shameli2003) <sub>&#64;shameli2003</sub> | **24** | 9 | 2 | 0 | 0 |
 | 114 | [Jacques (Jax) Wainright](https://github.com/acejrafael) <sub>&#64;acejrafael</sub> | **23** | 21 | 1 | 0 | 0 |
 | 115 | [&#64;kervens](https://github.com/kervensorima) <sub>&#64;kervensorima</sub> | **23** | 20 | 2 | 0 | 0 |
-| 116 | [Smide ALEXIS](https://github.com/Smithy-22) <sub>&#64;Smithy-22</sub> | **22** | 22 | 0 | 0 | 0 |
-| 117 | [Virlus Jeanty](https://github.com/vjeanty02) <sub>&#64;vjeanty02</sub> | **22** | 19 | 0 | 0 | 0 |
-| 118 | [Frantzdy DORILUS](https://github.com/frantzdydorilus) <sub>&#64;frantzdydorilus</sub> | **22** | 19 | 0 | 0 | 0 |
-| 119 | [CeloHT](https://github.com/CeloHTTeam) <sub>&#64;CeloHTTeam</sub> | **22** | 18 | 0 | 0 | 0 |
-| 120 | [Roodkenley Terveus](https://github.com/roodterveus-dev) <sub>&#64;roodterveus-dev</sub> | **22** | 16 | 0 | 0 | 0 |
+| 116 | [Roodkenley Terveus](https://github.com/roodterveus-dev) <sub>&#64;roodterveus-dev</sub> | **23** | 17 | 0 | 0 | 0 |
+| 117 | [Smide ALEXIS](https://github.com/Smithy-22) <sub>&#64;Smithy-22</sub> | **22** | 22 | 0 | 0 | 0 |
+| 118 | [Virlus Jeanty](https://github.com/vjeanty02) <sub>&#64;vjeanty02</sub> | **22** | 19 | 0 | 0 | 0 |
+| 119 | [Frantzdy DORILUS](https://github.com/frantzdydorilus) <sub>&#64;frantzdydorilus</sub> | **22** | 19 | 0 | 0 | 0 |
+| 120 | [CeloHT](https://github.com/CeloHTTeam) <sub>&#64;CeloHTTeam</sub> | **22** | 18 | 0 | 0 | 0 |
 | 121 | [plagtech](https://github.com/Plag-509-5) <sub>&#64;Plag-509-5</sub> | **22** | 11 | 2 | 0 | 0 |
 | 122 | [Ermano Nicolas Joseph](https://github.com/jnermano) <sub>&#64;jnermano</sub> | **21** | 20 | 0 | 0 | 0 |
 | 123 | [Clivens Renevil](https://github.com/clivensrenevil-cell) <sub>&#64;clivensrenevil-cell</sub> | **21** | 14 | 2 | 0 | 0 |

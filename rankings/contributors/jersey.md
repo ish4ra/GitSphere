@@ -36,9 +36,9 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/frankieramirez"><img src="https://avatars.githubusercontent.com/u/915310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankieramirez"><b>Frankie Ramirez</b></a><br><sub>&#64;frankieramirez · 7 followers</sub></td>
-<td align="right"><b>4,686</b></td>
+<td align="right"><b>4,687</b></td>
 <td align="right">2,226</td>
-<td align="right">1,312</td>
+<td align="right">1,313</td>
 <td align="right">39</td>
 <td align="right">1,098</td>
 </tr>
@@ -1058,7 +1058,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,312** | #2 |
+| 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,313** | #2 |
 | 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **787** | #3 |
 | 🥉 | [AI Evolution Polska](https://github.com/aievolutionpl) <sub>&#64;aievolutionpl</sub> | **405** | #4 |
 | 4 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **229** | #11 |

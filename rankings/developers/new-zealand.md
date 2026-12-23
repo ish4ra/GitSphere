@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 918</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 924</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,22 +340,22 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/boydm"><img src="https://avatars.githubusercontent.com/u/176561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boydm"><b>Boyd Multerer</b></a><br><sub>&#64;boydm</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>479</b></td>
 <td align="right">35</td>
 <td><sub>Wellington, New Zealand</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/AmirulAndalib"><img src="https://avatars.githubusercontent.com/u/86344856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirulAndalib"><b>M Amirul</b></a><br><sub>&#64;AmirulAndalib</sub></td>
-<td align="right"><b>478</b></td>
-<td align="right">5,269</td>
+<td><a href="https://github.com/thomasmansencal"><img src="https://avatars.githubusercontent.com/u/99779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasmansencal"><b>Thomas Mansencal</b></a><br><sub>&#64;thomasmansencal</sub></td>
+<td align="right"><b>476</b></td>
+<td align="right">49</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/thomasmansencal"><img src="https://avatars.githubusercontent.com/u/99779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasmansencal"><b>Thomas Mansencal</b></a><br><sub>&#64;thomasmansencal</sub></td>
-<td align="right"><b>476</b></td>
-<td align="right">49</td>
+<td><a href="https://github.com/AmirulAndalib"><img src="https://avatars.githubusercontent.com/u/86344856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirulAndalib"><b>M Amirul</b></a><br><sub>&#64;AmirulAndalib</sub></td>
+<td align="right"><b>475</b></td>
+<td align="right">5,269</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>

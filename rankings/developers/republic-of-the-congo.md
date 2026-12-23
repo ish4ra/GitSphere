@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/kayembejos"><img src="https://avatars.githubusercontent.com/u/130916560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayembejos"><b>Kayembe</b></a><br><sub>&#64;kayembejos</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">12</td>
-<td><sub>Democratic Republic of Congo</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/OrionWambert"><img src="https://avatars.githubusercontent.com/u/31405783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OrionWambert"><b>Orion WAMBERT</b></a><br><sub>&#64;OrionWambert</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">121</td>
 <td><sub>Brazzaville - Congo</sub></td>
+</tr>
+<tr>
+<td align="right">31</td>
+<td><a href="https://github.com/kayembejos"><img src="https://avatars.githubusercontent.com/u/130916560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayembejos"><b>Kayembe</b></a><br><sub>&#64;kayembejos</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">12</td>
+<td><sub>Democratic Republic of Congo</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -753,19 +753,19 @@
 | 119 | [Extravaganza](https://github.com/denniskoech457) <sub>&#64;denniskoech457</sub> | **5** | 49 | <sub>Congo</sub> |
 | 120 | [Mukinayi Kasalu Seth](https://github.com/Mukinayi) <sub>&#64;Mukinayi</sub> | **5** | 44 | <sub>Brazzaville</sub> |
 | 121 | [Olivier Mwatsimulamo](https://github.com/mwatsimulamo) <sub>&#64;mwatsimulamo</sub> | **5** | 40 | <sub>Goma, Democratic Republic of Co…</sub> |
-| 122 | [Berenis MASSAMBA](https://github.com/dzeko003) <sub>&#64;dzeko003</sub> | **5** | 16 | <sub>Brazzaville</sub> |
-| 123 | [Nyv](https://github.com/supernyv) <sub>&#64;supernyv</sub> | **5** | 14 | <sub>Brazzaville</sub> |
-| 124 | [Béal&#95;NG](https://github.com/bealngoma) <sub>&#64;bealngoma</sub> | **5** | 9 | <sub>Pointe-Noire, Congo</sub> |
-| 125 | [Yassine Ndaye](https://github.com/djasu) <sub>&#64;djasu</sub> | **5** | 9 | <sub>Democratic Republic of Congo</sub> |
-| 126 | [Makdev](https://github.com/makdev95) <sub>&#64;makdev95</sub> | **5** | 7 | <sub>Republic of the Congo</sub> |
-| 127 | [Arnaud Mez](https://github.com/theunclemez) <sub>&#64;theunclemez</sub> | **5** | 5 | <sub>Pointe Noire (Rep of Congo)</sub> |
-| 128 | [Christ Gloire Kouka](https://github.com/1blessoff) <sub>&#64;1blessoff</sub> | **5** | 4 | <sub>Pointe-noire, Congo</sub> |
-| 129 | [Kashindi Pierre](https://github.com/kashindipierre) <sub>&#64;kashindipierre</sub> | **5** | 3 | <sub>Goma, Democratic Republic of Co…</sub> |
-| 130 | [Le Quach](https://github.com/lequach) <sub>&#64;lequach</sub> | **5** | 0 | <sub>Brazzaville, Congo</sub> |
-| 131 | [nathan lopez](https://github.com/nathan-lopez-code) <sub>&#64;nathan-lopez-code</sub> | **4** | 57 | <sub>Congo DR</sub> |
-| 132 | [MakVieSAinte](https://github.com/MakVieSAinte) <sub>&#64;MakVieSAinte</sub> | **4** | 44 | <sub>Congo Brazzaville</sub> |
-| 133 | [Mounka](https://github.com/Agb242) <sub>&#64;Agb242</sub> | **4** | 28 | <sub>congo brazzaville</sub> |
-| 134 | [lys de sharon MEURIC DE NDOSSA](https://github.com/lysdesharon) <sub>&#64;lysdesharon</sub> | **4** | 27 | <sub>Brazzaville, République du congo</sub> |
+| 122 | [lys de sharon MEURIC DE NDOSSA](https://github.com/lysdesharon) <sub>&#64;lysdesharon</sub> | **5** | 27 | <sub>Brazzaville, République du congo</sub> |
+| 123 | [Berenis MASSAMBA](https://github.com/dzeko003) <sub>&#64;dzeko003</sub> | **5** | 16 | <sub>Brazzaville</sub> |
+| 124 | [Nyv](https://github.com/supernyv) <sub>&#64;supernyv</sub> | **5** | 14 | <sub>Brazzaville</sub> |
+| 125 | [Béal&#95;NG](https://github.com/bealngoma) <sub>&#64;bealngoma</sub> | **5** | 9 | <sub>Pointe-Noire, Congo</sub> |
+| 126 | [Yassine Ndaye](https://github.com/djasu) <sub>&#64;djasu</sub> | **5** | 9 | <sub>Democratic Republic of Congo</sub> |
+| 127 | [Makdev](https://github.com/makdev95) <sub>&#64;makdev95</sub> | **5** | 7 | <sub>Republic of the Congo</sub> |
+| 128 | [Arnaud Mez](https://github.com/theunclemez) <sub>&#64;theunclemez</sub> | **5** | 5 | <sub>Pointe Noire (Rep of Congo)</sub> |
+| 129 | [Christ Gloire Kouka](https://github.com/1blessoff) <sub>&#64;1blessoff</sub> | **5** | 4 | <sub>Pointe-noire, Congo</sub> |
+| 130 | [Kashindi Pierre](https://github.com/kashindipierre) <sub>&#64;kashindipierre</sub> | **5** | 3 | <sub>Goma, Democratic Republic of Co…</sub> |
+| 131 | [Le Quach](https://github.com/lequach) <sub>&#64;lequach</sub> | **5** | 0 | <sub>Brazzaville, Congo</sub> |
+| 132 | [nathan lopez](https://github.com/nathan-lopez-code) <sub>&#64;nathan-lopez-code</sub> | **4** | 57 | <sub>Congo DR</sub> |
+| 133 | [MakVieSAinte](https://github.com/MakVieSAinte) <sub>&#64;MakVieSAinte</sub> | **4** | 44 | <sub>Congo Brazzaville</sub> |
+| 134 | [Mounka](https://github.com/Agb242) <sub>&#64;Agb242</sub> | **4** | 28 | <sub>congo brazzaville</sub> |
 | 135 | [Pierre MFOUNDOU](https://github.com/petenet001) <sub>&#64;petenet001</sub> | **4** | 26 | <sub>Brazzaville, Republic of the Co…</sub> |
 | 136 | [Dorcasse Benicia MOUSSANA](https://github.com/Benicia264) <sub>&#64;Benicia264</sub> | **4** | 25 | <sub>Brazzaville</sub> |
 | 137 | [André Kabemba Tambwe](https://github.com/andrekabemba) <sub>&#64;andrekabemba</sub> | **4** | 24 | <sub>Bunia, Democratic Republic Of C…</sub> |
@@ -1678,7 +1678,7 @@
 | Pointe Noire | 15 | ▌ | #224 <a href="https://github.com/placide242">&#64;placide242</a> |
 | Lubumbashi | 12 | ▍ | #33 <a href="https://github.com/nathanbangwa243">&#64;nathanbangwa243</a> |
 | Brazzaville Congo | 10 | ▍ | #89 <a href="https://github.com/SedeoLeos">&#64;SedeoLeos</a> |
-| Brazzaville - Congo | 8 | ▎ | #31 <a href="https://github.com/OrionWambert">&#64;OrionWambert</a> |
+| Brazzaville - Congo | 8 | ▎ | #30 <a href="https://github.com/OrionWambert">&#64;OrionWambert</a> |
 | Congo DR | 7 | ▎ | #88 <a href="https://github.com/elikyalk">&#64;elikyalk</a> |
 | D.R Congo | 4 | ▏ | #34 <a href="https://github.com/mbulamboma">&#64;mbulamboma</a> |
 

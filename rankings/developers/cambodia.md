@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 919</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 923</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -932,8 +932,8 @@
 | 290 | [Mengly CHENG](https://github.com/menglycheng) <sub>&#64;menglycheng</sub> | **15** | 29 | <sub>Cambodia</sub> |
 | 291 | [SREYNAJ KEB](https://github.com/Sreynaj) <sub>&#64;Sreynaj</sub> | **15** | 28 | <sub>Phnom Penh Cambodia</sub> |
 | 292 | [Yuniit](https://github.com/yuniit) <sub>&#64;yuniit</sub> | **15** | 23 | <sub>Cambodia</sub> |
-| 293 | [Tithsambath](https://github.com/TithSambath) <sub>&#64;TithSambath</sub> | **15** | 19 | <sub>Cambodia</sub> |
-| 294 | [Putdararith KIM](https://github.com/DararithJ369) <sub>&#64;DararithJ369</sub> | **15** | 18 | <sub>Phnom Penh, Cambodia</sub> |
+| 293 | [Putdararith KIM](https://github.com/DararithJ369) <sub>&#64;DararithJ369</sub> | **15** | 19 | <sub>Phnom Penh, Cambodia</sub> |
+| 294 | [Tithsambath](https://github.com/TithSambath) <sub>&#64;TithSambath</sub> | **15** | 19 | <sub>Cambodia</sub> |
 | 295 | [KOEK Sovannarong](https://github.com/namae101) <sub>&#64;namae101</sub> | **15** | 16 | <sub>Cambodia</sub> |
 | 296 | [Sela Monysathya](https://github.com/selamonysathya) <sub>&#64;selamonysathya</sub> | **15** | 9 | <sub>Phnom Penh/Cambodia</sub> |
 | 297 | [Chanrithy Thim](https://github.com/12rithy) <sub>&#64;12rithy</sub> | **15** | 7 | <sub>Cambodia</sub> |

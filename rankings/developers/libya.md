@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 617</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 618</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1242,9 +1242,9 @@
 | 592 | [Mohammed Alshyakh](https://github.com/mohmedmm) <sub>&#64;mohmedmm</sub> | **1** | 23 | <sub>Libya</sub> |
 | 593 | [ALI ALFAYTOURI](https://github.com/AliHertz701) <sub>&#64;AliHertz701</sub> | **1** | 20 | <sub>tripoli, libya</sub> |
 | 594 | [Alaa Shetwan](https://github.com/AalaAli) <sub>&#64;AalaAli</sub> | **1** | 18 | <sub>Libya</sub> |
-| 595 | [Nahla Nagib](https://github.com/nahnagib) <sub>&#64;nahnagib</sub> | **1** | 18 | <sub>Libya Benghazi</sub> |
-| 596 | [Ahmed Nasrat](https://github.com/ahmednasratx) <sub>&#64;ahmednasratx</sub> | **1** | 16 | <sub>Libya</sub> |
-| 597 | [Bashir](https://github.com/BashirAbu) <sub>&#64;BashirAbu</sub> | **1** | 16 | <sub>Misurata, Libya</sub> |
+| 595 | [Bashir](https://github.com/BashirAbu) <sub>&#64;BashirAbu</sub> | **1** | 18 | <sub>Misurata, Libya</sub> |
+| 596 | [Nahla Nagib](https://github.com/nahnagib) <sub>&#64;nahnagib</sub> | **1** | 18 | <sub>Libya Benghazi</sub> |
+| 597 | [Ahmed Nasrat](https://github.com/ahmednasratx) <sub>&#64;ahmednasratx</sub> | **1** | 16 | <sub>Libya</sub> |
 | 598 | [dunia hraga](https://github.com/duniahraga) <sub>&#64;duniahraga</sub> | **1** | 16 | <sub>libya-tripoli</sub> |
 | 599 | [Esmail Abumahlola](https://github.com/ESMAILMH) <sub>&#64;ESMAILMH</sub> | **1** | 16 | <sub>Tripoli, Libya</sub> |
 | 600 | [Maram Manita](https://github.com/maram-manita) <sub>&#64;maram-manita</sub> | **1** | 16 | <sub>Libya</sub> |

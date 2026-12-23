@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 781</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -928,7 +928,7 @@
 | 286 | [Zed Coder](https://github.com/makandok) <sub>&#64;makandok</sub> | **12** | 124 | <sub>Lusaka</sub> |
 | 287 | [Atupele Mboya](https://github.com/Atupele4) <sub>&#64;Atupele4</sub> | **12** | 75 | <sub>Zambia</sub> |
 | 288 | [Kasweka Michael Mukoko](https://github.com/wababaDev) <sub>&#64;wababaDev</sub> | **12** | 68 | <sub>Lusaka Zambia</sub> |
-| 289 | [James Njovu](https://github.com/jamesnjovu) <sub>&#64;jamesnjovu</sub> | **12** | 64 | <sub>Zambia</sub> |
+| 289 | [James Njovu](https://github.com/jamesnjovu) <sub>&#64;jamesnjovu</sub> | **12** | 67 | <sub>Zambia</sub> |
 | 290 | [John Mataa](https://github.com/mataa019) <sub>&#64;mataa019</sub> | **12** | 51 | <sub>Zambia, Lusaka Province</sub> |
 | 291 | [Mike Nyambe](https://github.com/Mike-Nyambe) <sub>&#64;Mike-Nyambe</sub> | **12** | 50 | <sub>Lusaka Zambia</sub> |
 | 292 | [Tafara takaiza](https://github.com/tafarathedev) <sub>&#64;tafarathedev</sub> | **12** | 44 | <sub>Zambia, Lusaka</sub> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,940 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 26 of 83 in round 1.
+- Organizations are excluded. 1,942 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 29 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,45 +619,45 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/mcroitor"><img src="https://avatars.githubusercontent.com/u/1931103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcroitor"><b>Mihail Croitor</b></a><br><sub>&#64;mcroitor</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">105</td>
+<td><sub>Chisinau, Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/Doileo"><img src="https://avatars.githubusercontent.com/u/81412543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Doileo"><b>Doina</b></a><br><sub>&#64;Doileo</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">49</td>
 <td><sub>Chișinău, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/padure"><img src="https://avatars.githubusercontent.com/u/16031509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/padure"><b>Pădure Gheorghe</b></a><br><sub>&#64;padure</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">43</td>
 <td><sub>Cahul</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/CatalinPlesu"><img src="https://avatars.githubusercontent.com/u/61386759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CatalinPlesu"><b>Catalin Plesu</b></a><br><sub>&#64;CatalinPlesu</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">41</td>
 <td><sub>Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/tfarras"><img src="https://avatars.githubusercontent.com/u/29577762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfarras"><b>Taimoor Farras</b></a><br><sub>&#64;tfarras</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">15</td>
 <td><sub>Chișinău, Moldova</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/argatu"><img src="https://avatars.githubusercontent.com/u/43135224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/argatu"><b>Nicolae</b></a><br><sub>&#64;argatu</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">11</td>
 <td><sub>Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/mcroitor"><img src="https://avatars.githubusercontent.com/u/1931103?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcroitor"><b>Mihail Croitor</b></a><br><sub>&#64;mcroitor</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">105</td>
-<td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -703,17 +703,17 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/icaliman"><img src="https://avatars.githubusercontent.com/u/4498933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icaliman"><b>Ion Căliman</b></a><br><sub>&#64;icaliman</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">110</td>
-<td><sub>Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/Marcel-MD"><img src="https://avatars.githubusercontent.com/u/70024859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcel-MD"><b>Marcel Vlasenco</b></a><br><sub>&#64;Marcel-MD</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">30</td>
 <td><sub>Chișinău, Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/icaliman"><img src="https://avatars.githubusercontent.com/u/4498933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/icaliman"><b>Ion Căliman</b></a><br><sub>&#64;icaliman</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">110</td>
+<td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -1672,7 +1672,7 @@
 | Balti | 9 | ▎ | #104 <a href="https://github.com/evgeniycheban">&#64;evgeniycheban</a> |
 | Moldova Chisinau | 5 | ▏ | #13 <a href="https://github.com/Ywxig">&#64;Ywxig</a> |
 | Chisinau Moldova | 5 | ▏ | #23 <a href="https://github.com/Ernest96">&#64;Ernest96</a> |
-| Cahul | 5 | ▏ | #87 <a href="https://github.com/padure">&#64;padure</a> |
+| Cahul | 5 | ▏ | #88 <a href="https://github.com/padure">&#64;padure</a> |
 | Republica Moldova | 4 | ▏ | #7 <a href="https://github.com/mgutu">&#64;mgutu</a> |
 | Bălți | 4 | ▏ | #378 <a href="https://github.com/Linkinex1">&#64;Linkinex1</a> |
 | Kishinev | 3 | ▏ | #29 <a href="https://github.com/chorny">&#64;chorny</a> |
