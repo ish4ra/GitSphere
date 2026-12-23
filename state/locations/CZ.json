@@ -6,9 +6,9 @@
 "terms": {"count":178,"fingerprint":"178:21bebcf3"},
 "termIndex": 1,
 "specIndex": 0,
-"active": {"term":"Czech Republic","kind":"users","queue":[{"metric":[2,2],"created":["2017-05-09T22:23:45Z","2026-12-17T20:47:29Z"],"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-05-09T22:23:44Z"],"cursor":null,"page":1},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T20:47:29.735Z","stats":{"splits":32,"leaves":30,"pages":153}},
+"active": {"term":"Czech Republic","kind":"users","queue":[{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-05-09T22:23:44Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T20:47:29.735Z","stats":{"splits":32,"leaves":31,"pages":159}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":306,"pages":245,"accounts":9854},
+"stats": {"requests":312,"pages":251,"accounts":10107},
 "updatedAt": "2026-12-17T20:47:29.735Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 753</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 761</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/carlosdarioio"><img src="https://avatars.githubusercontent.com/u/28796493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosdarioio"><b>Carlos Dario Flores</b></a><br><sub>&#64;carlosdarioio</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">114</td>
-<td><sub>San Pedro Sula, Honduras</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><a href="https://github.com/andriksantos"><img src="https://avatars.githubusercontent.com/u/28710616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andriksantos"><b>Andrik Santos</b></a><br><sub>&#64;andriksantos</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">18</td>
 <td><sub>Honduras</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><a href="https://github.com/carlosdarioio"><img src="https://avatars.githubusercontent.com/u/28796493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosdarioio"><b>Carlos Dario Flores</b></a><br><sub>&#64;carlosdarioio</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">114</td>
+<td><sub>San Pedro Sula, Honduras</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -779,7 +779,7 @@
 | 145 | [Ana Evelin Hernández Martínez](https://github.com/its-anaehm) <sub>&#64;its-anaehm</sub> | **14** | 14 | <sub>Tegucigalpa - Honduras</sub> |
 | 146 | [Daniel Arteaga](https://github.com/itsdddaniel) <sub>&#64;itsdddaniel</sub> | **14** | 13 | <sub>Tegucigalpa, Honduras</sub> |
 | 147 | [Jorge Francisco Paz](https://github.com/jorgefranciscopaz) <sub>&#64;jorgefranciscopaz</sub> | **14** | 10 | <sub>San Pedro Sula</sub> |
-| 148 | [Hernan Reyes](https://github.com/hernanhrm) <sub>&#64;hernanhrm</sub> | **14** | 7 | <sub>Honduras</sub> |
+| 148 | [Hernan Reyes](https://github.com/hernanhrm) <sub>&#64;hernanhrm</sub> | **14** | 8 | <sub>Honduras</sub> |
 | 149 | [Roberto Melara](https://github.com/roberto-627) <sub>&#64;roberto-627</sub> | **14** | 4 | <sub>San Pedro Sula, Honduras</sub> |
 | 150 | [Samuel Nehemías Morales Chávez](https://github.com/chavez-113) <sub>&#64;chavez-113</sub> | **14** | 1 | <sub>San Pedro Sula</sub> |
 | 151 | [Selvin](https://github.com/selvinmedina) <sub>&#64;selvinmedina</sub> | **13** | 118 | <sub>Honduras, San Pedro Sula</sub> |

@@ -6,9 +6,9 @@
 "terms": {"count":137,"fingerprint":"137:35b3b1cb"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Germany","kind":"users","queue":[{"metric":[33,34],"created":null,"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[30,32],"created":null,"cursor":null,"page":1},{"metric":[24,29],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:34.890Z","stats":{"splits":36,"leaves":33,"pages":270}},
+"active": {"term":"Germany","kind":"users","queue":[{"metric":[30,32],"created":null,"cursor":null,"page":1},{"metric":[24,29],"created":null,"cursor":null,"page":1},{"metric":[0,23],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:02:34.890Z","stats":{"splits":36,"leaves":34,"pages":276}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":306,"pages":270,"accounts":12332},
+"stats": {"requests":312,"pages":276,"accounts":12589},
 "updatedAt": "2026-11-22T22:02:34.890Z"
 }

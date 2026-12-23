@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,197** developers ranked
+**250** countries and territories · **168,198** developers ranked
 
 <sub>🟢 141 published · 🟡 109 provisional</sub>
 
@@ -100,7 +100,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 47 | 🇸🇿 [Eswatini](./eswatini.md) | 🟢 368 | 816 | <sub>&#64;wandilemawelela · 197</sub> |
 | 48 | 🇸🇨 [Seychelles](./seychelles.md) | 🟢 195 | 470 | <sub>&#64;PandaVPN · 129</sub> |
 | 49 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 203 | 302 | <sub>&#64;bassim18ramad · 37</sub> |
-| 50 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 59 | 146 | <sub>&#64;snrpato · 103</sub> |
+| 50 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 60 | 146 | <sub>&#64;snrpato · 103</sub> |
 | 51 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 88 | 143 | <sub>&#64;gracycode · 55</sub> |
 | 52 | 🇨🇫 [Central African Republic](./central-african-republic.md) | 🟢 33 | 139 | <sub>&#64;xusenlin · 129</sub> |
 | 53 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 22 | 132 | <sub>&#64;benildebonfim · 45</sub> |
@@ -220,7 +220,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 43 | 🇯🇪 [Jersey](./jersey.md) | 🟡 575 | 3.4k | <sub>&#64;digitalbuddha · 790</sub> |
 | 44 | 🇱🇮 [Liechtenstein](./liechtenstein.md) | 🟢 288 | 1.4k | <sub>&#64;mrmotchy · 334</sub> |
 | 45 | 🇬🇮 [Gibraltar](./gibraltar.md) | 🟢 273 | 1.3k | <sub>&#64;miohtama · 571</sub> |
-| 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 135 | 1.3k | <sub>&#64;rahulwagh · 633</sub> |
+| 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 135 | 1.3k | <sub>&#64;rahulwagh · 634</sub> |
 | 47 | 🇬🇬 [Guernsey](./guernsey.md) | 🟢 149 | 1.0k | <sub>&#64;damieng · 776</sub> |
 | 48 | 🇲🇨 [Monaco](./monaco.md) | 🟢 383 | 949 | <sub>&#64;aplatoff · 131</sub> |
 | 49 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 135 | 693 | <sub>&#64;kruseio · 189</sub> |
@@ -244,7 +244,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 8 | 🇯🇲 [Jamaica](./jamaica.md) | 🟢 1,000 | 10k | <sub>&#64;trevoirwilliams · 1.5k</sub> |
 | 9 | 🇬🇹 [Guatemala](./guatemala.md) | 🟡 1,000 | 8.7k | <sub>&#64;ykro · 438</sub> |
 | 10 | 🇹🇹 [Trinidad &amp; Tobago](./trinidad-tobago.md) | 🟢 854 | 7.3k | <sub>&#64;Spartanlasergun · 1.6k</sub> |
-| 11 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 1,000 | 7.3k | <sub>&#64;CrisLottz · 2.1k</sub> |
+| 11 | 🇳🇮 [Nicaragua](./nicaragua.md) | 🟡 1,000 | 7.2k | <sub>&#64;CrisLottz · 2.1k</sub> |
 | 12 | 🇭🇳 [Honduras](./honduras.md) | 🟡 1,000 | 6.4k | <sub>&#64;Siumauricio · 632</sub> |
 | 13 | 🇨🇺 [Cuba](./cuba.md) | 🟢 1,000 | 6.3k | <sub>&#64;apiad · 459</sub> |
 | 14 | 🇬🇩 [Grenada](./grenada.md) | 🟢 1,000 | 5.5k | <sub>&#64;bukosabino · 678</sub> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea-bissau.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 59</sub> | <a href="../contributors/guinea-bissau.md">🔥<br><sub>Contributors</sub><br><sub>🟢 24</sub></a> |
+| <a href="../guinea-bissau.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 60</sub> | <a href="../contributors/guinea-bissau.md">🔥<br><sub>Contributors</sub><br><sub>🟢 25</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>59</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;146 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>60</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;146 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GW.json">JSON</a>
 
 </div>
 
@@ -402,34 +402,41 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/fcdprestacao"><img src="https://avatars.githubusercontent.com/u/318645813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcdprestacao"><b>FCD</b></a><br><sub>&#64;fcdprestacao</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td><sub>Luanda Sul</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/izequielnanque"><img src="https://avatars.githubusercontent.com/u/11791732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izequielnanque"><b>nizequiel</b></a><br><sub>&#64;izequielnanque</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>canchungo</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/lopesdarlene334-rgb"><img src="https://avatars.githubusercontent.com/u/245624112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lopesdarlene334-rgb"><b>Darlene</b></a><br><sub>&#64;lopesdarlene334-rgb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Marcio966-boop"><img src="https://avatars.githubusercontent.com/u/215594319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcio966-boop"><b>Marcio</b></a><br><sub>&#64;Marcio966-boop</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guinea-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/MDjaloTech"><img src="https://avatars.githubusercontent.com/u/110613138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MDjaloTech"><b>Mamadu Mutar S Djalo</b></a><br><sub>&#64;MDjaloTech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Bissau, Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/quintinoramalho"><img src="https://avatars.githubusercontent.com/u/201829791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quintinoramalho"><b>quintinoramalho</b></a><br><sub>&#64;quintinoramalho</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -460,7 +467,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 59 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 60 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

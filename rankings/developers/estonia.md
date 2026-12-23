@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -783,9 +783,9 @@
 | 149 | [Marcelo Barbosa](https://github.com/firemanxbr) <sub>&#64;firemanxbr</sub> | **71** | 108 | <sub>Järveküla - Estonia</sub> |
 | 150 | [Mike Hoolehan](https://github.com/ilikerobots) <sub>&#64;ilikerobots</sub> | **71** | 81 | <sub>Tallinn, Estonia</sub> |
 | 151 | [Harry Kodua](https://github.com/n1md7) <sub>&#64;n1md7</sub> | **71** | 78 | <sub>Estonia</sub> |
-| 152 | [Martin Abelson Sahlen](https://github.com/MartinSahlen) <sub>&#64;MartinSahlen</sub> | **71** | 47 | <sub>Tallinn</sub> |
-| 153 | [Manpreet Singh](https://github.com/designviacode) <sub>&#64;designviacode</sub> | **71** | 46 | <sub>Tallinn, Estonia</sub> |
-| 154 | [Godwin Asuquo](https://github.com/godilite) <sub>&#64;godilite</sub> | **70** | 59 | <sub>Tallinn, Estonia</sub> |
+| 152 | [Manpreet Singh](https://github.com/designviacode) <sub>&#64;designviacode</sub> | **71** | 46 | <sub>Tallinn, Estonia</sub> |
+| 153 | [Godwin Asuquo](https://github.com/godilite) <sub>&#64;godilite</sub> | **70** | 59 | <sub>Tallinn, Estonia</sub> |
+| 154 | [Martin Abelson Sahlen](https://github.com/MartinSahlen) <sub>&#64;MartinSahlen</sub> | **69** | 47 | <sub>Tallinn</sub> |
 | 155 | [Nicolai Antiferov](https://github.com/Nklya) <sub>&#64;Nklya</sub> | **69** | 32 | <sub>Tallinn, Estonia</sub> |
 | 156 | [Pavel Grigorenko](https://github.com/MastaP) <sub>&#64;MastaP</sub> | **69** | 30 | <sub>Tallinn, Estonia</sub> |
 | 157 | [Priit Kallas](https://github.com/kallaspriit) <sub>&#64;kallaspriit</sub> | **68** | 111 | <sub>Tartu, Estonia</sub> |

@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/hunslater"><img src="https://avatars.githubusercontent.com/u/951476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hunslater"><b>hunslater</b></a><br><sub>&#64;hunslater</sub></td>
-<td align="right"><b>145</b></td>
+<td align="right"><b>144</b></td>
 <td align="right">296</td>
 <td><sub>Budapest</sub></td>
 </tr>

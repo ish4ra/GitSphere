@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea-bissau.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/guinea-bissau.md">👥<br><sub>Developers</sub><br><sub>🟢 59</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 24</sub> |
+| <a href="../guinea-bissau.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/guinea-bissau.md">👥<br><sub>Developers</sub><br><sub>🟢 60</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 25</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>24</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>25</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GW.json">JSON</a>
 
 </div>
 
@@ -224,7 +224,7 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/ItchonDev"><img src="https://avatars.githubusercontent.com/u/214507122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItchonDev"><b>Itchon Cardoso</b></a><br><sub>&#64;ItchonDev · 0 followers</sub></td>
+<td><a href="https://github.com/fcdprestacao"><img src="https://avatars.githubusercontent.com/u/318645813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcdprestacao"><b>FCD</b></a><br><sub>&#64;fcdprestacao · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -233,6 +233,15 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/ItchonDev"><img src="https://avatars.githubusercontent.com/u/214507122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItchonDev"><b>Itchon Cardoso</b></a><br><sub>&#64;ItchonDev · 0 followers</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/jailsonpeti"><img src="https://avatars.githubusercontent.com/u/163205800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jailsonpeti"><b>jailsonpeti</b></a><br><sub>&#64;jailsonpeti · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -269,7 +278,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 59 of 59 discovered developers (0 awaiting measurement).
+- **Measured:** 60 of 60 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

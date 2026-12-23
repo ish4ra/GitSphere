@@ -5,7 +5,7 @@
 "country": {"code":"TR","name":"Türkiye","slug":"turkiye"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"global-follower-scan","cutoffFollowers":166,"candidates":2416,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":169,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-follower-scan","cutoffFollowers":166,"candidates":2417,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":0,"terms":169,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBo3kmA","login":"metatimeofficial","name":"Metatime","url":"https://github.com/metatimeofficial","avatarUrl":"https://avatars.githubusercontent.com/u/109962392?s=80&v=4","followers":17848,"publicRepos":2,"location":"İstanbul, Turkey","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDQ6VXNlcjc4NjU2MDAz","login":"helallao","name":"Ali Yaşar","url":"https://github.com/helallao","avatarUrl":"https://avatars.githubusercontent.com/u/78656003?s=80&v=4","followers":17333,"publicRepos":4,"location":"Adana, Turkey","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE2ODk5MDIx","login":"mcganiz","name":"Murat Can Ganiz","url":"https://github.com/mcganiz","avatarUrl":"https://avatars.githubusercontent.com/u/16899021?s=80&v=4","followers":167,"publicRepos":2,"location":"Göztepe, İstanbul","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"MDQ6VXNlcjY0MzE4ODA1","login":"gizemgizg","name":"Gizem Malçok","url":"https://github.com/gizemgizg","avatarUrl":"https://avatars.githubusercontent.com/u/64318805?s=80&v=4","followers":166,"publicRepos":84,"location":"İstanbul, Türkiye","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "c8c4a6f2f1786a1f",
-"updatedAt": "2026-12-23T21:18:14.488Z",
+"contentHash": "d411421c6a9105a4",
+"updatedAt": "2026-12-23T21:58:41.410Z",
 "verifiedOn": "2026-12-22",
-"generatedAt": "2026-12-23T21:18:14.488Z"
+"generatedAt": "2026-12-23T21:58:41.410Z"
 }

@@ -876,10 +876,10 @@
 | 242 | [Richard](https://github.com/ricccrd) <sub>&#64;ricccrd</sub> | **143** | 23 | <sub>Czech Republic</sub> |
 | 243 | [Ivan Kaloyanov](https://github.com/IvanKaloyanov) <sub>&#64;IvanKaloyanov</sub> | **143** | 11 | <sub>Prague</sub> |
 | 244 | [Josef](https://github.com/vacekj) <sub>&#64;vacekj</sub> | **142** | 186 | <sub>Czech Republic</sub> |
-| 245 | [Vojta Stavik](https://github.com/VojtaStavik) <sub>&#64;VojtaStavik</sub> | **142** | 49 | <sub>Prague</sub> |
-| 246 | [Michal Šimek](https://github.com/michalsimek) <sub>&#64;michalsimek</sub> | **142** | 44 | <sub>Czech Republic</sub> |
-| 247 | [Oleksandr Balan](https://github.com/oleksandrbalan) <sub>&#64;oleksandrbalan</sub> | **142** | 14 | <sub>Prague</sub> |
-| 248 | [Jiří Polášek](https://github.com/jiripolasek) <sub>&#64;jiripolasek</sub> | **141** | 73 | <sub>Brno, Czech Republic</sub> |
+| 245 | [Jiří Polášek](https://github.com/jiripolasek) <sub>&#64;jiripolasek</sub> | **142** | 73 | <sub>Brno, Czech Republic</sub> |
+| 246 | [Vojta Stavik](https://github.com/VojtaStavik) <sub>&#64;VojtaStavik</sub> | **142** | 49 | <sub>Prague</sub> |
+| 247 | [Michal Šimek](https://github.com/michalsimek) <sub>&#64;michalsimek</sub> | **142** | 44 | <sub>Czech Republic</sub> |
+| 248 | [Oleksandr Balan](https://github.com/oleksandrbalan) <sub>&#64;oleksandrbalan</sub> | **142** | 14 | <sub>Prague</sub> |
 | 249 | [Pavel Lang](https://github.com/langpavel) <sub>&#64;langpavel</sub> | **139** | 209 | <sub>Hradec Králové, Czech Republic</sub> |
 | 250 | [Martin Malý](https://github.com/maly) <sub>&#64;maly</sub> | **139** | 75 | <sub>Prague</sub> |
 

@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/brendangregg"><img src="https://avatars.githubusercontent.com/u/1101211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brendangregg"><b>Brendan Gregg</b></a><br><sub>&#64;brendangregg</sub></td>
-<td align="right"><b>9,025</b></td>
+<td align="right"><b>9,028</b></td>
 <td align="right">42</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/tonybaloney"><img src="https://avatars.githubusercontent.com/u/1532417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tonybaloney"><b>Anthony Shaw</b></a><br><sub>&#64;tonybaloney</sub></td>
-<td align="right"><b>2,363</b></td>
+<td align="right"><b>2,364</b></td>
 <td align="right">393</td>
 <td><sub>Sydney, Australia</sub></td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/aussieBIMguru"><img src="https://avatars.githubusercontent.com/u/58870499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aussieBIMguru"><b>Gavin Nicholls</b></a><br><sub>&#64;aussieBIMguru</sub></td>
-<td align="right"><b>1,248</b></td>
+<td align="right"><b>1,247</b></td>
 <td align="right">26</td>
 <td><sub>Adelaide, Australia</sub></td>
 </tr>
@@ -757,8 +757,8 @@
 | 123 | [Asherah Connor](https://github.com/kivikakk) <sub>&#64;kivikakk</sub> | **849** | 67 | <sub>Melbourne, Australia</sub> |
 | 124 | [琴梨梨OvO](https://github.com/qinlili23333) <sub>&#64;qinlili23333</sub> | **848** | 107 | <sub>Brisbane</sub> |
 | 125 | [Adam Lyttle](https://github.com/adamlyttleapps) <sub>&#64;adamlyttleapps</sub> | **835** | 13 | <sub>Melbourne, Australia</sub> |
-| 126 | [Michael Hart](https://github.com/mhart) <sub>&#64;mhart</sub> | **831** | 75 | <sub>Melbourne</sub> |
-| 127 | [Lea Anthony](https://github.com/leaanthony) <sub>&#64;leaanthony</sub> | **829** | 203 | <sub>Sydney, Australia</sub> |
+| 126 | [Lea Anthony](https://github.com/leaanthony) <sub>&#64;leaanthony</sub> | **831** | 203 | <sub>Sydney, Australia</sub> |
+| 127 | [Michael Hart](https://github.com/mhart) <sub>&#64;mhart</sub> | **831** | 75 | <sub>Melbourne</sub> |
 | 128 | [Wilson Chen](https://github.com/unruledboy) <sub>&#64;unruledboy</sub> | **829** | 19 | <sub>Sydney, Australia</sub> |
 | 129 | [Damien George](https://github.com/dpgeorge) <sub>&#64;dpgeorge</sub> | **825** | 24 | <sub>Melbourne, AU</sub> |
 | 130 | [milord.eth earthangel.eth &quot;wakethefucku…](https://github.com/bokkypoobah) <sub>&#64;bokkypoobah</sub> | **824** | 222 | <sub>Sydney, Australia</sub> |
@@ -836,7 +836,7 @@
 | 202 | [Paul Cunningham](https://github.com/cunninghamp) <sub>&#64;cunninghamp</sub> | **587** | 46 | <sub>Brisbane, Australia</sub> |
 | 203 | [Miles McBain](https://github.com/MilesMcBain) <sub>&#64;MilesMcBain</sub> | **585** | 230 | <sub>Brisbane, Queensland</sub> |
 | 204 | [Xin Wu](https://github.com/SaitoWu) <sub>&#64;SaitoWu</sub> | **582** | 40 | <sub>Sydney</sub> |
-| 205 | [Raathi Kugarajan](https://github.com/Raathigesh) <sub>&#64;Raathigesh</sub> | **577** | 54 | <sub>Sydney, Australia</sub> |
+| 205 | [Raathi Kugarajan](https://github.com/Raathigesh) <sub>&#64;Raathigesh</sub> | **578** | 54 | <sub>Sydney, Australia</sub> |
 | 206 | [Elliot Condon](https://github.com/elliotcondon) <sub>&#64;elliotcondon</sub> | **575** | 0 | <sub>Melbourne, Australia</sub> |
 | 207 | [Ginsu](https://github.com/ginsudev) <sub>&#64;ginsudev</sub> | **574** | 35 | <sub>Australia</sub> |
 | 208 | [Eldar Marcussen](https://github.com/wireghoul) <sub>&#64;wireghoul</sub> | **571** | 63 | <sub>Melbourne, Australia</sub> |
@@ -1054,8 +1054,8 @@
 | 412 | [Conrad Pankoff](https://github.com/deoxxa) <sub>&#64;deoxxa</sub> | **339** | 356 | <sub>Melbourne, Australia</sub> |
 | 413 | [Rose O&#39;Neill](https://github.com/risetothetop2127) <sub>&#64;risetothetop2127</sub> | **339** | 14 | <sub>Australia</sub> |
 | 414 | [Arjun Araneta](https://github.com/ArjunAranetaCodes) <sub>&#64;ArjunAranetaCodes</sub> | **338** | 172 | <sub>Sydney, Australia</sub> |
-| 415 | [Chris Angelico](https://github.com/Rosuav) <sub>&#64;Rosuav</sub> | **337** | 233 | <sub>Melbourne, AU</sub> |
-| 416 | [Binh Le](https://github.com/lebinh) <sub>&#64;lebinh</sub> | **337** | 46 | <sub>Sydney</sub> |
+| 415 | [Binh Le](https://github.com/lebinh) <sub>&#64;lebinh</sub> | **338** | 46 | <sub>Sydney</sub> |
+| 416 | [Chris Angelico](https://github.com/Rosuav) <sub>&#64;Rosuav</sub> | **337** | 233 | <sub>Melbourne, AU</sub> |
 | 417 | [Ryzee119](https://github.com/Ryzee119) <sub>&#64;Ryzee119</sub> | **336** | 95 | <sub>Adelaide, Australia</sub> |
 | 418 | [Jess Telford](https://github.com/jesstelford) <sub>&#64;jesstelford</sub> | **334** | 340 | <sub>Sydney, Australia</sub> |
 | 419 | [Adam](https://github.com/adamped) <sub>&#64;adamped</sub> | **334** | 35 | <sub>Australia</sub> |

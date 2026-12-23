@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 833</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -675,37 +675,37 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/mouna0404"><img src="https://avatars.githubusercontent.com/u/72932545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouna0404"><b>Mouna TABARKI</b></a><br><sub>&#64;mouna0404</sub></td>
-<td align="right"><b>147</b></td>
-<td align="right">16</td>
-<td><sub>Tunisia</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/x3omdax"><img src="https://avatars.githubusercontent.com/u/13315603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x3omdax"><b>Fedy Wesleti</b></a><br><sub>&#64;x3omdax</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">7</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
+<td align="right">95</td>
+<td><a href="https://github.com/mouna0404"><img src="https://avatars.githubusercontent.com/u/72932545?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouna0404"><b>Mouna TABARKI</b></a><br><sub>&#64;mouna0404</sub></td>
+<td align="right"><b>145</b></td>
+<td align="right">16</td>
+<td><sub>Tunisia</sub></td>
+</tr>
+<tr>
 <td align="right">96</td>
-<td><a href="https://github.com/jaafar-harabi"><img src="https://avatars.githubusercontent.com/u/112388036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaafar-harabi"><b>Jaafar Harabi</b></a><br><sub>&#64;jaafar-harabi</sub></td>
-<td align="right"><b>146</b></td>
-<td align="right">54</td>
+<td><a href="https://github.com/asyrm"><img src="https://avatars.githubusercontent.com/u/39007717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asyrm"><b>ERRRAAA</b></a><br><sub>&#64;asyrm</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">1</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/selyassine"><img src="https://avatars.githubusercontent.com/u/130766898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selyassine"><b>Yassine Selmi</b></a><br><sub>&#64;selyassine</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">15</td>
+<td><a href="https://github.com/jaafar-harabi"><img src="https://avatars.githubusercontent.com/u/112388036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaafar-harabi"><b>Jaafar Harabi</b></a><br><sub>&#64;jaafar-harabi</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">54</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/asyrm"><img src="https://avatars.githubusercontent.com/u/39007717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asyrm"><b>ERRRAAA</b></a><br><sub>&#64;asyrm</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">1</td>
+<td><a href="https://github.com/selyassine"><img src="https://avatars.githubusercontent.com/u/130766898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/selyassine"><b>Yassine Selmi</b></a><br><sub>&#64;selyassine</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">15</td>
 <td><sub>Tunisia</sub></td>
 </tr>
 <tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><a href="https://github.com/anis-marrouchi"><img src="https://avatars.githubusercontent.com/u/3036133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anis-marrouchi"><b>Anis Marrouchi</b></a><br><sub>&#64;anis-marrouchi</sub></td>
-<td align="right"><b>141</b></td>
+<td align="right"><b>142</b></td>
 <td align="right">156</td>
 <td><sub>Tunis, Tunisia</sub></td>
 </tr>

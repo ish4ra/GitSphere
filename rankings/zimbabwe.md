@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zimbabwe.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><img src="https://github.com/iconic05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconic05/Space-XMD"><b>iconic05/Space-XMD</b></a><br><sub>Free Whatsapp mult device coded by iconic tech enjoy</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">35</td>
+<td><img src="https://github.com/tonyduanesmith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tonyduanesmith/react-apple-mapkitjs"><b>tonyduanesmith/react-apple-mapkitjs</b></a><br><sub>React wrapper for Apple MapkitJS</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/jaggerjack61.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jaggerjack61/OpenCodeMobile"><b>jaggerjack61/OpenCodeMobile</b></a><br><sub>Native Android client for OpenCode Go. Chat with GLM, Kimi, DeepSeek, Qwen and more, with streaming Markdown, web searc…</sub></td>
+<td><img src="https://github.com/iconic05.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iconic05/Space-XMD"><b>iconic05/Space-XMD</b></a><br><sub>Free Whatsapp mult device coded by iconic tech enjoy</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">1</td>
-<td>Kotlin</td>
+<td align="right">35</td>
+<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>14 languages</b> — led by JavaScript (29 repositories)</summary>
+<summary><b>14 languages</b> — led by JavaScript (30 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 29 | ████████ | 3.4k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
-| TypeScript | 28 | ███████▊ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
+| JavaScript | 30 | ████████ | 3.4k | #1 <a href="https://github.com/MalvinTechInfo/MALVIN-XD">MalvinTechInfo/MALVIN-XD</a> |
+| TypeScript | 28 | ███████▌ | 1.1k | #9 <a href="https://github.com/Ju99ernaut/grapesjs-tailwind">Ju99ernaut/grapesjs-tailwind</a> |
 | Python | 12 | ███▎ | 1.1k | #2 <a href="https://github.com/mrxdking/star-xd">mrxdking/star-xd</a> |
-| No language detected | 9 | ██▌ | 919 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
+| No language detected | 9 | ██▍ | 919 | #3 <a href="https://github.com/AyuGram/AyuGramDocs">AyuGram/AyuGramDocs</a> |
 | HTML | 7 | █▉ | 270 | #19 <a href="https://github.com/mrxdking/malvin-pair">mrxdking/malvin-pair</a> |
 | Dart | 5 | █▍ | 193 | #26 <a href="https://github.com/DonnC/log_book">DonnC/log&#95;book</a> |
 | PHP | 2 | ▌ | 245 | #4 <a href="https://github.com/Loydtafireyi/ZimCart-Laravel-Ecommerce">Loydtafireyi/ZimCart-Laravel-Ecommerce</a> |
-| Kotlin | 2 | ▌ | 49 | #53 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
 | 1C Enterprise | 1 | ▎ | 116 | #14 <a href="https://github.com/ivanov660/TestingTool-3">ivanov660/TestingTool-3</a> |
 | Shell | 1 | ▎ | 60 | #25 <a href="https://github.com/phoscoder/uncle-spufus">phoscoder/uncle-spufus</a> |
 | C# | 1 | ▎ | 48 | #31 <a href="https://github.com/dubezOniner/Deep-QLearning-Demo-csharp">dubezOniner/Deep-QLearning-Demo-csharp</a> |
+| Kotlin | 1 | ▎ | 28 | #53 <a href="https://github.com/DonnC/kinetiframe">DonnC/kinetiframe</a> |
 | CSS | 1 | ▎ | 27 | #69 <a href="https://github.com/tonderaikawere/shaldeen-portfolio">tonderaikawere/shaldeen-portfolio</a> |
 | Jupyter Notebook | 1 | ▎ | 27 | #61 <a href="https://github.com/kudzaiprichard/passport-verification-api">kudzaiprichard/passport-verification-api</a> |
 | Java | 1 | ▎ | 23 | #94 <a href="https://github.com/paynow/Paynow-Java-SDK">paynow/Paynow-Java-SDK</a> |
@@ -755,7 +755,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 21 stars; 150 attributed candidates are tracked.
-- 111 multi-repository owners are queued for expansion.
+- 110 multi-repository owners are queued for expansion.
 - **Location discovery:** term 21 of 66 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

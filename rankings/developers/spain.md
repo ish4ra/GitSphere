@@ -736,7 +736,7 @@
 | 102 | [Kirill Zhuravlev](https://github.com/kazhuravlev) <sub>&#64;kazhuravlev</sub> | **900** | 131 | <sub>Spain</sub> |
 | 103 | [Sabi Soltani](https://github.com/sabber-slt) <sub>&#64;sabber-slt</sub> | **861** | 17 | <sub>Spain</sub> |
 | 104 | [Juanpe Catalán](https://github.com/Juanpe) <sub>&#64;Juanpe</sub> | **858** | 62 | <sub>Sevilla, Spain</sub> |
-| 105 | [Keyvan Akbary](https://github.com/keyvanakbary) <sub>&#64;keyvanakbary</sub> | **835** | 55 | <sub>Madrid</sub> |
+| 105 | [Keyvan Akbary](https://github.com/keyvanakbary) <sub>&#64;keyvanakbary</sub> | **834** | 55 | <sub>Madrid</sub> |
 | 106 | [Miriam Gonzalez](https://github.com/miriamgonp) <sub>&#64;miriamgonp</sub> | **819** | 7 | <sub>Murcia, Spain</sub> |
 | 107 | [Angela Hempkmeier](https://github.com/angelahempkmeier) <sub>&#64;angelahempkmeier</sub> | **805** | 53 | <sub>Spain</sub> |
 | 108 | [Ballwictb](https://github.com/Ballwictb) <sub>&#64;Ballwictb</sub> | **805** | 31 | <sub>Madrid, Spain</sub> |
@@ -1478,15 +1478,15 @@
 | 820 | [Manuel Rego](https://github.com/mrego) <sub>&#64;mrego</sub> | **148** | 41 | <sub>Baiona (Spain)</sub> |
 | 821 | [JuanjoRuiz](https://github.com/JJRuizDeveloper) <sub>&#64;JJRuizDeveloper</sub> | **148** | 35 | <sub>Spain</sub> |
 | 822 | [Eliza](https://github.com/elizasj) <sub>&#64;elizasj</sub> | **148** | 22 | <sub>Barcelona, Spain</sub> |
-| 823 | [Arturo Rodrigo](https://github.com/ArturRod) <sub>&#64;ArturRod</sub> | **148** | 8 | <sub>Spain</sub> |
-| 824 | [TxFoL](https://github.com/txfol) <sub>&#64;txfol</sub> | **148** | 0 | <sub>Seville, Spain</sub> |
-| 825 | [Microck](https://github.com/Microck) <sub>&#64;Microck</sub> | **147** | 225 | <sub>Spain</sub> |
-| 826 | [Rene Argento](https://github.com/reneargento) <sub>&#64;reneargento</sub> | **147** | 17 | <sub>Barcelona, Spain</sub> |
-| 827 | [Maksym Bilan](https://github.com/maximbilan) <sub>&#64;maximbilan</sub> | **146** | 113 | <sub>Spain</sub> |
-| 828 | [Víctor Gallego](https://github.com/vicgalle) <sub>&#64;vicgalle</sub> | **146** | 78 | <sub>Madrid</sub> |
-| 829 | [Eduard Carreras](https://github.com/ecarreras) <sub>&#64;ecarreras</sub> | **146** | 67 | <sub>Girona</sub> |
-| 830 | [Francisco Pereira Alvarado](https://github.com/gammafp) <sub>&#64;gammafp</sub> | **146** | 38 | <sub>España</sub> |
-| 831 | [Apple Coding](https://github.com/applecoding) <sub>&#64;applecoding</sub> | **146** | 13 | <sub>Spain</sub> |
+| 823 | [TxFoL](https://github.com/txfol) <sub>&#64;txfol</sub> | **148** | 0 | <sub>Seville, Spain</sub> |
+| 824 | [Microck](https://github.com/Microck) <sub>&#64;Microck</sub> | **147** | 225 | <sub>Spain</sub> |
+| 825 | [Rene Argento](https://github.com/reneargento) <sub>&#64;reneargento</sub> | **147** | 17 | <sub>Barcelona, Spain</sub> |
+| 826 | [Maksym Bilan](https://github.com/maximbilan) <sub>&#64;maximbilan</sub> | **146** | 113 | <sub>Spain</sub> |
+| 827 | [Víctor Gallego](https://github.com/vicgalle) <sub>&#64;vicgalle</sub> | **146** | 78 | <sub>Madrid</sub> |
+| 828 | [Eduard Carreras](https://github.com/ecarreras) <sub>&#64;ecarreras</sub> | **146** | 67 | <sub>Girona</sub> |
+| 829 | [Francisco Pereira Alvarado](https://github.com/gammafp) <sub>&#64;gammafp</sub> | **146** | 38 | <sub>España</sub> |
+| 830 | [Apple Coding](https://github.com/applecoding) <sub>&#64;applecoding</sub> | **146** | 13 | <sub>Spain</sub> |
+| 831 | [Arturo Rodrigo](https://github.com/ArturRod) <sub>&#64;ArturRod</sub> | **146** | 8 | <sub>Spain</sub> |
 | 832 | [IagoLast](https://github.com/IagoLast) <sub>&#64;IagoLast</sub> | **145** | 152 | <sub>Barcelona, Spain</sub> |
 | 833 | [Guillem DB](https://github.com/Guillemdb) <sub>&#64;Guillemdb</sub> | **145** | 105 | <sub>Spain</sub> |
 | 834 | [Alejandro Pérez](https://github.com/madebypixel02) <sub>&#64;madebypixel02</sub> | **145** | 63 | <sub>Madrid, Spain</sub> |
@@ -1505,12 +1505,12 @@
 | 847 | [Luismi Cavallé](https://github.com/cavalle) <sub>&#64;cavalle</sub> | **143** | 20 | <sub>Madrid</sub> |
 | 848 | [Rubén](https://github.com/GNURub) <sub>&#64;GNURub</sub> | **142** | 136 | <sub>España, Madrid, Ibiza</sub> |
 | 849 | [Jose Celano](https://github.com/josecelano) <sub>&#64;josecelano</sub> | **142** | 134 | <sub>Spain</sub> |
-| 850 | [Pedro J. Molina](https://github.com/pjmolina) <sub>&#64;pjmolina</sub> | **142** | 93 | <sub>Sevilla, Andalucia, Spain, EU</sub> |
-| 851 | [Christian López Espínola](https://github.com/penyaskito) <sub>&#64;penyaskito</sub> | **142** | 90 | <sub>Sevilla, Spain</sub> |
-| 852 | [Rafael Muñoz Salinas](https://github.com/rmsalinas) <sub>&#64;rmsalinas</sub> | **142** | 27 | <sub>Córdoba (Spain)</sub> |
-| 853 | [Álvaro Franco](https://github.com/AlvaroFranco) <sub>&#64;AlvaroFranco</sub> | **142** | 22 | <sub>Spain</sub> |
-| 854 | [Jeremy Narváez Lobato](https://github.com/JeremyN05) <sub>&#64;JeremyN05</sub> | **142** | 12 | <sub>Madrid, Spain</sub> |
-| 855 | [Jorge Garrido](https://github.com/FireZenk) <sub>&#64;FireZenk</sub> | **141** | 110 | <sub>Ciudad Quesada, Spain</sub> |
+| 850 | [Jorge Garrido](https://github.com/FireZenk) <sub>&#64;FireZenk</sub> | **142** | 110 | <sub>Ciudad Quesada, Spain</sub> |
+| 851 | [Pedro J. Molina](https://github.com/pjmolina) <sub>&#64;pjmolina</sub> | **142** | 93 | <sub>Sevilla, Andalucia, Spain, EU</sub> |
+| 852 | [Christian López Espínola](https://github.com/penyaskito) <sub>&#64;penyaskito</sub> | **142** | 90 | <sub>Sevilla, Spain</sub> |
+| 853 | [Rafael Muñoz Salinas](https://github.com/rmsalinas) <sub>&#64;rmsalinas</sub> | **142** | 27 | <sub>Córdoba (Spain)</sub> |
+| 854 | [Álvaro Franco](https://github.com/AlvaroFranco) <sub>&#64;AlvaroFranco</sub> | **142** | 22 | <sub>Spain</sub> |
+| 855 | [Jeremy Narváez Lobato](https://github.com/JeremyN05) <sub>&#64;JeremyN05</sub> | **142** | 12 | <sub>Madrid, Spain</sub> |
 | 856 | [Jorge Morales Pou](https://github.com/jorgemoralespou) <sub>&#64;jorgemoralespou</sub> | **141** | 110 | <sub>Madrid, Spain</sub> |
 | 857 | [Pablo Iranzo Gómez](https://github.com/iranzo) <sub>&#64;iranzo</sub> | **141** | 73 | <sub>Spain</sub> |
 | 858 | [Tito Ciuro](https://github.com/tciuro) <sub>&#64;tciuro</sub> | **141** | 70 | <sub>Barcelona, Spain</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 984</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -822,13 +822,13 @@
 | 188 | [Zech Bron](https://github.com/ZechBron) <sub>&#64;ZechBron</sub> | **152** | 26 | <sub>Philippines</sub> |
 | 189 | [David Yu](https://github.com/dyu) <sub>&#64;dyu</sub> | **151** | 420 | <sub>Cebu, Philippines</sub> |
 | 190 | [Joenell Canlas Alonzo](https://github.com/alonzojoe) <sub>&#64;alonzojoe</sub> | **151** | 119 | <sub>Pampanga, Philippines 2020</sub> |
-| 191 | [Zarex Alvin Daria](https://github.com/zarexalvindaria) <sub>&#64;zarexalvindaria</sub> | **151** | 39 | <sub>Philippines</sub> |
-| 192 | [Jovanni Lo](https://github.com/lodev09) <sub>&#64;lodev09</sub> | **150** | 102 | <sub>Philippines</sub> |
+| 191 | [Jovanni Lo](https://github.com/lodev09) <sub>&#64;lodev09</sub> | **150** | 102 | <sub>Philippines</sub> |
+| 192 | [Zarex Alvin Daria](https://github.com/zarexalvindaria) <sub>&#64;zarexalvindaria</sub> | **149** | 39 | <sub>Philippines</sub> |
 | 193 | [R4TKN](https://github.com/rusyln) <sub>&#64;rusyln</sub> | **149** | 36 | <sub>Philippines</sub> |
-| 194 | [John Micheal Acera](https://github.com/johnmichealacera) <sub>&#64;johnmichealacera</sub> | **148** | 101 | <sub>Philippines</sub> |
-| 195 | [rindoo](https://github.com/Polqt) <sub>&#64;Polqt</sub> | **148** | 41 | <sub>Philippines</sub> |
-| 196 | [Gene Diaz](https://github.com/genediazjr) <sub>&#64;genediazjr</sub> | **148** | 24 | <sub>Philippines</sub> |
-| 197 | [Jan Leigh Muñoz](https://github.com/janleigh) <sub>&#64;janleigh</sub> | **147** | 28 | <sub>Aklan, Philippines</sub> |
+| 194 | [rindoo](https://github.com/Polqt) <sub>&#64;Polqt</sub> | **148** | 42 | <sub>Philippines</sub> |
+| 195 | [Gene Diaz](https://github.com/genediazjr) <sub>&#64;genediazjr</sub> | **148** | 24 | <sub>Philippines</sub> |
+| 196 | [Jan Leigh Muñoz](https://github.com/janleigh) <sub>&#64;janleigh</sub> | **147** | 29 | <sub>Aklan, Philippines</sub> |
+| 197 | [John Micheal Acera](https://github.com/johnmichealacera) <sub>&#64;johnmichealacera</sub> | **146** | 101 | <sub>Philippines</sub> |
 | 198 | [Wilfred V. Pine](https://github.com/wilfredpine) <sub>&#64;wilfredpine</sub> | **146** | 33 | <sub>Calapan City, Oriental Mindoro,…</sub> |
 | 199 | [Kristian Quirapas](https://github.com/kquirapas) <sub>&#64;kquirapas</sub> | **145** | 210 | <sub>Philippines</sub> |
 | 200 | [Jaggy](https://github.com/jaggy) <sub>&#64;jaggy</sub> | **145** | 63 | <sub>Philippines</sub> |
@@ -990,8 +990,8 @@
 | 348 | [John Paul Curada](https://github.com/JpCurada) <sub>&#64;JpCurada</sub> | **93** | 97 | <sub>Quezon, Metro Manila, Philippin…</sub> |
 | 349 | [Karlo Espiritu](https://github.com/karloespiritu) <sub>&#64;karloespiritu</sub> | **93** | 80 | <sub>Manila, Philippines</sub> |
 | 350 | [Mitchel Cabuloy](https://github.com/mixxorz) <sub>&#64;mixxorz</sub> | **93** | 57 | <sub>Metro Manila, Philippines</sub> |
-| 351 | [Val Mandantes](https://github.com/veez21) <sub>&#64;veez21</sub> | **92** | 35 | <sub>Somewhere in the Philippines</sub> |
-| 352 | [Evan Aromin](https://github.com/avendael) <sub>&#64;avendael</sub> | **92** | 30 | <sub>Philippines</sub> |
+| 351 | [Evan Aromin](https://github.com/avendael) <sub>&#64;avendael</sub> | **93** | 30 | <sub>Philippines</sub> |
+| 352 | [Val Mandantes](https://github.com/veez21) <sub>&#64;veez21</sub> | **92** | 35 | <sub>Somewhere in the Philippines</sub> |
 | 353 | [pauldavid23](https://github.com/pauldavid23) <sub>&#64;pauldavid23</sub> | **91** | 131 | <sub>Philippines</sub> |
 | 354 | [Marlon](https://github.com/lonmarsDev) <sub>&#64;lonmarsDev</sub> | **91** | 37 | <sub>Philippines</sub> |
 | 355 | [Alex Julian](https://github.com/lexjulian) <sub>&#64;lexjulian</sub> | **91** | 2 | <sub>Philippines</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 970</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 978</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -737,7 +737,7 @@
 | 103 | [Muhammad Rahiman (Ray)](https://github.com/mdrhmn) <sub>&#64;mdrhmn</sub> | **148** | 53 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 104 | [kerol](https://github.com/k11q) <sub>&#64;k11q</sub> | **148** | 38 | <sub>Malaysia</sub> |
 | 105 | [Saad](https://github.com/Saad-Bashar) <sub>&#64;Saad-Bashar</sub> | **147** | 65 | <sub>Malaysia</sub> |
-| 106 | [Shravan](https://github.com/macvsrpro) <sub>&#64;macvsrpro</sub> | **146** | 12 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 106 | [Shravan](https://github.com/macvsrpro) <sub>&#64;macvsrpro</sub> | **144** | 12 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 107 | [yllvar](https://github.com/yllvar) <sub>&#64;yllvar</sub> | **143** | 301 | <sub>Kuala Lumpur</sub> |
 | 108 | [Faiz Mokhtar](https://github.com/faizmokh) <sub>&#64;faizmokh</sub> | **141** | 71 | <sub>Malaysia</sub> |
 | 109 | [Leonardo Losoviz](https://github.com/leoloso) <sub>&#64;leoloso</sub> | **140** | 59 | <sub>Kuala Lumpur, Malaysia</sub> |

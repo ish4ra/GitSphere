@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 954</sub></a> |
+| <a href="../romania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 959</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -781,8 +781,8 @@
 | 147 | [Roland Bogosi](https://github.com/RoliSoft) <sub>&#64;RoliSoft</sub> | **152** | 32 | <sub>Târgu Mureș, Romania</sub> |
 | 148 | [Constantin Câmpean](https://github.com/costinEEST) <sub>&#64;costinEEST</sub> | **149** | 147 | <sub>Bucharest</sub> |
 | 149 | [Decebal Suiu](https://github.com/decebals) <sub>&#64;decebals</sub> | **147** | 37 | <sub>Bucharest</sub> |
-| 150 | [Ihuoma NKechi Bridget](https://github.com/bridgetthnkechi87-cloud) <sub>&#64;bridgetthnkechi87-cloud</sub> | **146** | 32 | <sub>Cluj-Napoca Romania</sub> |
-| 151 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **145** | 72 | <sub>Bucharest</sub> |
+| 150 | [Daniel Gafni](https://github.com/danielgafni) <sub>&#64;danielgafni</sub> | **145** | 72 | <sub>Bucharest</sub> |
+| 151 | [Ihuoma NKechi Bridget](https://github.com/bridgetthnkechi87-cloud) <sub>&#64;bridgetthnkechi87-cloud</sub> | **145** | 32 | <sub>Cluj-Napoca Romania</sub> |
 | 152 | [CRISTIAN CIUREA](https://github.com/cristianciurea) <sub>&#64;cristianciurea</sub> | **144** | 3 | <sub>Bucharest, Romania</sub> |
 | 153 | [Florin Gogianu](https://github.com/floringogianu) <sub>&#64;floringogianu</sub> | **143** | 28 | <sub>Bucharest</sub> |
 | 154 | [Hatu Denis-Alexandru](https://github.com/deniz2104) <sub>&#64;deniz2104</sub> | **142** | 29 | <sub>Bucharest</sub> |
@@ -954,13 +954,13 @@
 | 312 | [Sabina](https://github.com/Lorelei89) <sub>&#64;Lorelei89</sub> | **72** | 88 | <sub>Romania</sub> |
 | 313 | [The Brain](https://github.com/cthackers) <sub>&#64;cthackers</sub> | **72** | 19 | <sub>Cluj-Napoca, Romania</sub> |
 | 314 | [Lucian Sasu](https://github.com/lmsasu) <sub>&#64;lmsasu</sub> | **72** | 19 | <sub>Brasov/Romania</sub> |
-| 315 | [Tudor](https://github.com/TudorMurariu) <sub>&#64;TudorMurariu</sub> | **71** | 97 | <sub>Cluj-Napoca, Romania &#124; Targu Ne…</sub> |
-| 316 | [Mihai Chirculescu](https://github.com/Mihaiii) <sub>&#64;Mihaiii</sub> | **71** | 58 | <sub>Romania</sub> |
-| 317 | [Cătălin George Feștilă](https://github.com/catafest) <sub>&#64;catafest</sub> | **71** | 44 | <sub>Fălticeni , Romania</sub> |
-| 318 | [Eduard-Constantin Ibinceanu](https://github.com/eduardconstantin) <sub>&#64;eduardconstantin</sub> | **71** | 34 | <sub>Targoviste, Romania</sub> |
-| 319 | [Cornel Stefanache](https://github.com/cstefanache) <sub>&#64;cstefanache</sub> | **71** | 20 | <sub>Cluj Napoca</sub> |
-| 320 | [Ciprian Dorin Craciun](https://github.com/cipriancraciun) <sub>&#64;cipriancraciun</sub> | **71** | 14 | <sub>Timisoara, Romania</sub> |
-| 321 | [Costin Raiu](https://github.com/craiu) <sub>&#64;craiu</sub> | **71** | 6 | <sub>Bucharest, Romania</sub> |
+| 315 | [Costin Raiu](https://github.com/craiu) <sub>&#64;craiu</sub> | **72** | 6 | <sub>Bucharest, Romania</sub> |
+| 316 | [Tudor](https://github.com/TudorMurariu) <sub>&#64;TudorMurariu</sub> | **71** | 97 | <sub>Cluj-Napoca, Romania &#124; Targu Ne…</sub> |
+| 317 | [Mihai Chirculescu](https://github.com/Mihaiii) <sub>&#64;Mihaiii</sub> | **71** | 58 | <sub>Romania</sub> |
+| 318 | [Cătălin George Feștilă](https://github.com/catafest) <sub>&#64;catafest</sub> | **71** | 44 | <sub>Fălticeni , Romania</sub> |
+| 319 | [Eduard-Constantin Ibinceanu](https://github.com/eduardconstantin) <sub>&#64;eduardconstantin</sub> | **71** | 34 | <sub>Targoviste, Romania</sub> |
+| 320 | [Cornel Stefanache](https://github.com/cstefanache) <sub>&#64;cstefanache</sub> | **71** | 20 | <sub>Cluj Napoca</sub> |
+| 321 | [Ciprian Dorin Craciun](https://github.com/cipriancraciun) <sub>&#64;cipriancraciun</sub> | **71** | 14 | <sub>Timisoara, Romania</sub> |
 | 322 | [Marius TIVADAR](https://github.com/mtivadar) <sub>&#64;mtivadar</sub> | **71** | 6 | <sub>Romania</sub> |
 | 323 | [Andrei Tatar](https://github.com/andrei-tatar) <sub>&#64;andrei-tatar</sub> | **71** | 0 | <sub>Timișoara, RO</sub> |
 | 324 | [Focus3D](https://github.com/Focus3D) <sub>&#64;Focus3D</sub> | **70** | 425 | <sub>Constanta, Romania</sub> |

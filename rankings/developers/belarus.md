@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 695</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 698</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/Cooler2"><img src="https://avatars.githubusercontent.com/u/10284020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cooler2"><b>Ivan Polyacov</b></a><br><sub>&#64;Cooler2</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">13</td>
+<td><sub>Belarus</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/artem-shimanski"><img src="https://avatars.githubusercontent.com/u/1401242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artem-shimanski"><b>Artem Shimanski</b></a><br><sub>&#64;artem-shimanski</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">36</td>
 <td><sub>Minsk, Belarus</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/Cooler2"><img src="https://avatars.githubusercontent.com/u/10284020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cooler2"><b>Ivan Polyacov</b></a><br><sub>&#64;Cooler2</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">13</td>
-<td><sub>Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>

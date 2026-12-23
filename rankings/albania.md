@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 792</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,38 +556,38 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/kevingabeci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevingabeci/ComfyUI-AWESOME-Workflows"><b>kevingabeci/ComfyUI-AWESOME-Workflows</b></a><br><sub>Free and ready to use ComfyUI workflows that I talk about in my blog apatero.com/blog, enjoy!</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">5</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><img src="https://github.com/redjanym.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redjanym/awesome-made-by-albanians"><b>redjanym/awesome-made-by-albanians</b></a><br><sub>🇦🇱 The best open source projects that were made and mainly contributed by Albanian developers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><img src="https://github.com/ilirhushi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ilirhushi/laravel5.5-angular5"><b>ilirhushi/laravel5.5-angular5</b></a> <sub>archived</sub><br><sub>Laravel 5.5 + Angular 5 + AdminLTE single page application</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">22</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><img src="https://github.com/eneajaho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eneajaho/dating-client"><b>eneajaho/dating-client</b></a><br><sub>A dating application built on top of Angular, NGRX, Bootstrap and RxJS.</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/tiktok-comment-liker"><b>redianmarku/tiktok-comment-liker</b></a><br><sub>A bot that likes comments on Tiktok videos.</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">6</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><img src="https://github.com/kevingabeci.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kevingabeci/ComfyUI-AWESOME-Workflows"><b>kevingabeci/ComfyUI-AWESOME-Workflows</b></a><br><sub>Free and ready to use ComfyUI workflows that I talk about in my blog apatero.com/blog, enjoy!</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">5</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -737,7 +737,7 @@
 | Python | 15 | ███████ | 1.2k | #18 <a href="https://github.com/redianmarku/Django-Twitter-Clone">redianmarku/Django-Twitter-Clone</a> |
 | PHP | 9 | ████▎ | 1.9k | #4 <a href="https://github.com/banago/PHPloy">banago/PHPloy</a> |
 | Shell | 6 | ██▉ | 2.0k | #3 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
-| No language detected | 6 | ██▉ | 388 | #30 <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs">Leeway-95/TSA-TSQA-with-LLMs</a> |
+| No language detected | 6 | ██▉ | 387 | #30 <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs">Leeway-95/TSA-TSQA-with-LLMs</a> |
 | Go | 4 | █▉ | 815 | #9 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
 | HTML | 3 | █▍ | 604 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
 | CSS | 3 | █▍ | 441 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 26 stars; 150 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
-- **Location discovery:** term 61 of 141 in round 1.
+- **Location discovery:** term 64 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 996</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/wqweto"><img src="https://avatars.githubusercontent.com/u/987963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wqweto"><b>Vladimir Vissoultchev</b></a><br><sub>&#64;wqweto</sub></td>
-<td align="right"><b>256</b></td>
+<td align="right"><b>257</b></td>
 <td align="right">84</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
@@ -764,9 +764,9 @@
 | 130 | [sahwar](https://github.com/sahwar) <sub>&#64;sahwar</sub> | **146** | 4,037 | <sub>Bulgaria/Mr. worldwide</sub> |
 | 131 | [mrvux](https://github.com/mrvux) <sub>&#64;mrvux</sub> | **146** | 90 | <sub>Sofia, Bulgaria</sub> |
 | 132 | [Atanas Atanasov](https://github.com/scriptex) <sub>&#64;scriptex</sub> | **146** | 89 | <sub>Varna, Bulgaria</sub> |
-| 133 | [Ivan Zorin](https://github.com/ia) <sub>&#64;ia</sub> | **145** | 62 | <sub>Sofia, Bulgaria</sub> |
-| 134 | [Dimitar D. Mitov](https://github.com/ddmitov) <sub>&#64;ddmitov</sub> | **145** | 39 | <sub>Sofia, Bulgaria</sub> |
-| 135 | [Tony Tomov](https://github.com/tonytomov) <sub>&#64;tonytomov</sub> | **145** | 4 | <sub>Sofia, Bulgaria</sub> |
+| 133 | [Dimitar D. Mitov](https://github.com/ddmitov) <sub>&#64;ddmitov</sub> | **146** | 39 | <sub>Sofia, Bulgaria</sub> |
+| 134 | [Tony Tomov](https://github.com/tonytomov) <sub>&#64;tonytomov</sub> | **145** | 4 | <sub>Sofia, Bulgaria</sub> |
+| 135 | [Ivan Zorin](https://github.com/ia) <sub>&#64;ia</sub> | **144** | 62 | <sub>Sofia, Bulgaria</sub> |
 | 136 | [Radoslav Astardzhiev](https://github.com/RAstardzhiev) <sub>&#64;RAstardzhiev</sub> | **144** | 7 | <sub>Stara Zagora, Bulgaria</sub> |
 | 137 | [Mihail Petrov](https://github.com/mihail-petrov) <sub>&#64;mihail-petrov</sub> | **143** | 12 | <sub>Bulgaria</sub> |
 | 138 | [Vasil Kolev](https://github.com/krokodilerian) <sub>&#64;krokodilerian</sub> | **140** | 39 | <sub>Sofia, Bulgaria</sub> |

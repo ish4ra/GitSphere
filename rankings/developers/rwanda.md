@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 972</sub></a> |
+| <a href="../rwanda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 980</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -802,9 +802,9 @@
 | 168 | [VALENTIN](https://github.com/val-dio) <sub>&#64;val-dio</sub> | **62** | 14 | <sub>KIGALI</sub> |
 | 169 | [zinilla-uwimpuhwe](https://github.com/nasiira) <sub>&#64;nasiira</sub> | **62** | 6 | <sub>kigali</sub> |
 | 170 | [Ivad Yves HABIMANA](https://github.com/Yvad60) <sub>&#64;Yvad60</sub> | **61** | 94 | <sub>Kigali, Rwanda</sub> |
-| 171 | [Nancy teta kwizera (ZERA)](https://github.com/nancyzera) <sub>&#64;nancyzera</sub> | **61** | 45 | <sub>Rwanda</sub> |
-| 172 | [Major vargas](https://github.com/Uwihanganyeobed) <sub>&#64;Uwihanganyeobed</sub> | **60** | 148 | <sub>Rwanda</sub> |
-| 173 | [Victor KARANGWA](https://github.com/victkarangwa) <sub>&#64;victkarangwa</sub> | **60** | 67 | <sub>Kigali</sub> |
+| 171 | [Major vargas](https://github.com/Uwihanganyeobed) <sub>&#64;Uwihanganyeobed</sub> | **60** | 148 | <sub>Rwanda</sub> |
+| 172 | [Victor KARANGWA](https://github.com/victkarangwa) <sub>&#64;victkarangwa</sub> | **60** | 67 | <sub>Kigali</sub> |
+| 173 | [Nancy teta kwizera (ZERA)](https://github.com/nancyzera) <sub>&#64;nancyzera</sub> | **60** | 45 | <sub>Rwanda</sub> |
 | 174 | [Felix DUSENGIMANA](https://github.com/felixdusengimana) <sub>&#64;felixdusengimana</sub> | **60** | 13 | <sub>Kigali</sub> |
 | 175 | [Mutoni Denyse](https://github.com/dmutoni) <sub>&#64;dmutoni</sub> | **59** | 109 | <sub>Kigali</sub> |
 | 176 | [Albert NIYONSENGA](https://github.com/albertniyo) <sub>&#64;albertniyo</sub> | **59** | 94 | <sub>Kigali, Rwanda</sub> |

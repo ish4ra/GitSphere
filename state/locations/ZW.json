@@ -6,9 +6,9 @@
 "terms": {"count":66,"fingerprint":"66:9a0f41f1"},
 "termIndex": 21,
 "specIndex": 0,
-"active": {"term":"Midlands","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T18:33:38.601Z","stats":{"pages":1}},
+"active": {"term":"Midlands","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T18:33:38.601Z","stats":{"pages":7}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":295,"pages":236,"accounts":7451},
+"stats": {"requests":301,"pages":242,"accounts":7751},
 "updatedAt": "2026-12-23T18:33:38.601Z"
 }

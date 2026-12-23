@@ -325,16 +325,16 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/igarashikenshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igarashikenshin/Hackintosh-MSI-Z690-EDGE-TWD4_i7-12700K_RX6800XT"><b>igarashikenshin/Hackintosh-MSI-Z690-EDGE-TWD4&#95;i7-12700K&#95;RX6800XT</b></a><br><sub>Hackintosh on MSI-Z690-EDGE-TWD4 i7-12700K and RX6800XT</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">19</td>
+<td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/ICRA2026-Paper-List"><b>DoongLi/ICRA2026-Paper-List</b></a><br><sub>ICRA2025 Paper List</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/ICRA2026-Paper-List"><b>DoongLi/ICRA2026-Paper-List</b></a><br><sub>ICRA2025 Paper List</sub></td>
+<td><img src="https://github.com/igarashikenshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/igarashikenshin/Hackintosh-MSI-Z690-EDGE-TWD4_i7-12700K_RX6800XT"><b>igarashikenshin/Hackintosh-MSI-Z690-EDGE-TWD4&#95;i7-12700K&#95;RX6800XT</b></a><br><sub>Hackintosh on MSI-Z690-EDGE-TWD4 i7-12700K and RX6800XT</sub></td>
 <td align="right"><b>87</b></td>
-<td align="right">5</td>
+<td align="right">19</td>
 <td>—</td>
 </tr>
 <tr>
