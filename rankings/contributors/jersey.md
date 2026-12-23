@@ -766,8 +766,8 @@
 <td align="right">83</td>
 <td><a href="https://github.com/samjamead"><img src="https://avatars.githubusercontent.com/u/3154415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samjamead"><b>Sam Mead</b></a><br><sub>&#64;samjamead · 6 followers</sub></td>
 <td align="right"><b>28</b></td>
-<td align="right">22</td>
-<td align="right">3</td>
+<td align="right">23</td>
+<td align="right">2</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>

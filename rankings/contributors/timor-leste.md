@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/codeferrel"><img src="https://avatars.githubusercontent.com/u/206855415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codeferrel"><b>Noe Ferreira</b></a><br><sub>&#64;codeferrel · 15 followers</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">319</td>
+<td align="right"><b>340</b></td>
+<td align="right">335</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

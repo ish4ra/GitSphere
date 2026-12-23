@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 947</sub></a> |
+| <a href="../hong-kong.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hong-kong.md">🔥<br><sub>Contributors</sub><br><sub>🟡 953</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/maxvint"><img src="https://avatars.githubusercontent.com/u/1715211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxvint"><b>Max</b></a><br><sub>&#64;maxvint</sub></td>
-<td align="right"><b>742</b></td>
+<td align="right"><b>741</b></td>
 <td align="right">219</td>
 <td><sub>HongKong</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/cain2"><img src="https://avatars.githubusercontent.com/u/4524003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cain2"><b>Cain</b></a><br><sub>&#64;cain2</sub></td>
-<td align="right"><b>734</b></td>
+<td align="right"><b>732</b></td>
 <td align="right">2</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><a href="https://github.com/Timothyxxx"><img src="https://avatars.githubusercontent.com/u/47296835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Timothyxxx"><b>Tianbao Xie</b></a><br><sub>&#64;Timothyxxx</sub></td>
 <td align="right"><b>717</b></td>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><sub>Hong Kong, SAR</sub></td>
 </tr>
 <tr>
@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/mayuelala"><img src="https://avatars.githubusercontent.com/u/38033523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mayuelala"><b>mayuema</b></a><br><sub>&#64;mayuelala</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>607</b></td>
 <td align="right">35</td>
 <td><sub>HongKong</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/aofei"><img src="https://avatars.githubusercontent.com/u/5037285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aofei"><b>Aofei Sheng</b></a><br><sub>&#64;aofei</sub></td>
-<td align="right"><b>591</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">50</td>
 <td><sub>Hong Kong</sub></td>
 </tr>
@@ -1235,15 +1235,15 @@
 | 585 | [Shuyu Zhang](https://github.com/Lionelsy) <sub>&#64;Lionelsy</sub> | **78** | 19 | <sub>Hong Kong</sub> |
 | 586 | [Xiangyue Liu](https://github.com/Lxiangyue) <sub>&#64;Lxiangyue</sub> | **78** | 8 | <sub>Hong Kong</sub> |
 | 587 | [Alan Yip](https://github.com/a1anyip) <sub>&#64;a1anyip</sub> | **78** | 6 | <sub>Hong Kong</sub> |
-| 588 | [Tsuki](https://github.com/Tsuki) <sub>&#64;Tsuki</sub> | **77** | 125 | <sub>Hong Kong</sub> |
-| 589 | [Eason Lai](https://github.com/easonlai) <sub>&#64;easonlai</sub> | **77** | 120 | <sub>Hong Kong</sub> |
-| 590 | [SPC](https://github.com/specialpointcentral) <sub>&#64;specialpointcentral</sub> | **77** | 86 | <sub>Hong Kong</sub> |
-| 591 | [Edwin Cheng](https://github.com/edwin0cheng) <sub>&#64;edwin0cheng</sub> | **77** | 75 | <sub>Hong Kong</sub> |
-| 592 | [William Wu](https://github.com/justwillim) <sub>&#64;justwillim</sub> | **77** | 21 | <sub>Hong Kong</sub> |
-| 593 | [Kai Chen](https://github.com/KaiChen1998) <sub>&#64;KaiChen1998</sub> | **77** | 19 | <sub>Hong Kong</sub> |
-| 594 | [Diplodocus](https://github.com/DarlingHang) <sub>&#64;DarlingHang</sub> | **77** | 18 | <sub>Clear Water Bay, Hong Kong</sub> |
-| 595 | [Donghao Zhou](https://github.com/Correr-Zhou) <sub>&#64;Correr-Zhou</sub> | **77** | 16 | <sub>Sha Tin, Hong Kong</sub> |
-| 596 | [shihao wang](https://github.com/exiawsh) <sub>&#64;exiawsh</sub> | **77** | 4 | <sub>Hong Kong</sub> |
+| 588 | [Eason Lai](https://github.com/easonlai) <sub>&#64;easonlai</sub> | **77** | 120 | <sub>Hong Kong</sub> |
+| 589 | [SPC](https://github.com/specialpointcentral) <sub>&#64;specialpointcentral</sub> | **77** | 86 | <sub>Hong Kong</sub> |
+| 590 | [Edwin Cheng](https://github.com/edwin0cheng) <sub>&#64;edwin0cheng</sub> | **77** | 75 | <sub>Hong Kong</sub> |
+| 591 | [William Wu](https://github.com/justwillim) <sub>&#64;justwillim</sub> | **77** | 21 | <sub>Hong Kong</sub> |
+| 592 | [Kai Chen](https://github.com/KaiChen1998) <sub>&#64;KaiChen1998</sub> | **77** | 19 | <sub>Hong Kong</sub> |
+| 593 | [Diplodocus](https://github.com/DarlingHang) <sub>&#64;DarlingHang</sub> | **77** | 18 | <sub>Clear Water Bay, Hong Kong</sub> |
+| 594 | [Donghao Zhou](https://github.com/Correr-Zhou) <sub>&#64;Correr-Zhou</sub> | **77** | 16 | <sub>Sha Tin, Hong Kong</sub> |
+| 595 | [shihao wang](https://github.com/exiawsh) <sub>&#64;exiawsh</sub> | **77** | 4 | <sub>Hong Kong</sub> |
+| 596 | [Tsuki](https://github.com/Tsuki) <sub>&#64;Tsuki</sub> | **76** | 125 | <sub>Hong Kong</sub> |
 | 597 | [Lin Fu 傅林](https://github.com/LMNS3d) <sub>&#64;LMNS3d</sub> | **76** | 113 | <sub>Hong Kong</sub> |
 | 598 | [Tamas Herman](https://github.com/onetom) <sub>&#64;onetom</sub> | **76** | 100 | <sub>Hong Kong</sub> |
 | 599 | [JosephChen](https://github.com/JosephChenHub) <sub>&#64;JosephChenHub</sub> | **76** | 56 | <sub>Hong Kong</sub> |
@@ -1672,7 +1672,7 @@
 | Shatin | 5 | ▌ | #64 <a href="https://github.com/lixin4ever">&#64;lixin4ever</a> |
 | London | 4 | ▌ | #28 <a href="https://github.com/poyea">&#64;poyea</a> |
 | Shenzhen | 3 | ▍ | #108 <a href="https://github.com/mpolinowski">&#64;mpolinowski</a> |
-| Sha Tin | 3 | ▍ | #595 <a href="https://github.com/Correr-Zhou">&#64;Correr-Zhou</a> |
+| Sha Tin | 3 | ▍ | #594 <a href="https://github.com/Correr-Zhou">&#64;Correr-Zhou</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

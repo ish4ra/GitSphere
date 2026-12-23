@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 659</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 661</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><img src="https://github.com/Lolendor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lolendor/reVCDOS"><b>Lolendor/reVCDOS</b></a><br><sub>Web-based port of GTA: Vice City running in browser via WebAssembly.</sub></td>
-<td align="right"><b>434</b></td>
+<td align="right"><b>435</b></td>
 <td align="right">202</td>
 <td>Python</td>
 </tr>

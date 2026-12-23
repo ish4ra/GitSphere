@@ -101,45 +101,45 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/adrian-lui"><img src="https://avatars.githubusercontent.com/u/113538395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrian-lui"><b>Adrian Lui</b></a><br><sub>&#64;adrian-lui</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">14</td>
+<td><sub>Åland</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/danielkert-dev"><img src="https://avatars.githubusercontent.com/u/72834950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielkert-dev"><b>Daniel Kert - Danke</b></a><br><sub>&#64;danielkert-dev</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">11</td>
 <td><sub>Åland</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/janlindblom"><img src="https://avatars.githubusercontent.com/u/154438?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janlindblom"><b>Jan Lindblom</b></a><br><sub>&#64;janlindblom</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">120</td>
 <td><sub>Åland</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/mareerray"><img src="https://avatars.githubusercontent.com/u/61106679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mareerray"><b>Mayuree Reunsati</b></a><br><sub>&#64;mareerray</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">36</td>
 <td><sub>Mariehamn, Åland</sub></td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/d-Pixie"><img src="https://avatars.githubusercontent.com/u/1247102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/d-Pixie"><b>Jonas Schubert Erlandsson</b></a><br><sub>&#64;d-Pixie</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">32</td>
 <td><sub>Åland</sub></td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/fatemekh78"><img src="https://avatars.githubusercontent.com/u/169391217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fatemekh78"><b>Fatemeh</b></a><br><sub>&#64;fatemekh78</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">20</td>
 <td><sub>Mariehamn, Åland islands</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/adrian-lui"><img src="https://avatars.githubusercontent.com/u/113538395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrian-lui"><b>Adrian Lui</b></a><br><sub>&#64;adrian-lui</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">14</td>
-<td><sub>Åland</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>

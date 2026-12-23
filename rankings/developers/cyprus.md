@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 866</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 872</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/mozafarimanesh"><img src="https://avatars.githubusercontent.com/u/16508150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mozafarimanesh"><b>Reza Mozafari Manesh</b></a><br><sub>&#64;mozafarimanesh</sub></td>
-<td align="right"><b>689</b></td>
+<td align="right"><b>690</b></td>
 <td align="right">0</td>
 <td><sub>Republic Of Cyprus</sub></td>
 </tr>
@@ -768,11 +768,11 @@
 | 134 | [Artem Vorobev](https://github.com/artall64) <sub>&#64;artall64</sub> | **63** | 65 | <sub>Cyprus, Limassol</sub> |
 | 135 | [Rafael Papallas](https://github.com/rpapallas) <sub>&#64;rpapallas</sub> | **63** | 37 | <sub>Pafos, Cyprus</sub> |
 | 136 | [Anton Sukhachev](https://github.com/mrsuh) <sub>&#64;mrsuh</sub> | **62** | 77 | <sub>Cyprus</sub> |
-| 137 | [Görkem Alyağut](https://github.com/gorkemalyagut) <sub>&#64;gorkemalyagut</sub> | **62** | 71 | <sub>Cyprus</sub> |
-| 138 | [alepop](https://github.com/alepop) <sub>&#64;alepop</sub> | **62** | 61 | <sub>Cyprus</sub> |
-| 139 | [Ivan Agarkov](https://github.com/annmuor) <sub>&#64;annmuor</sub> | **62** | 44 | <sub>Nicosia, Cyprus</sub> |
-| 140 | [Timur Nurlygayanov](https://github.com/TimurNurlygayanov) <sub>&#64;TimurNurlygayanov</sub> | **61** | 77 | <sub>Cyprus</sub> |
-| 141 | [Stavros Nicolaou](https://github.com/stavros82) <sub>&#64;stavros82</sub> | **61** | 27 | <sub>Cyprus</sub> |
+| 137 | [alepop](https://github.com/alepop) <sub>&#64;alepop</sub> | **62** | 61 | <sub>Cyprus</sub> |
+| 138 | [Ivan Agarkov](https://github.com/annmuor) <sub>&#64;annmuor</sub> | **62** | 44 | <sub>Nicosia, Cyprus</sub> |
+| 139 | [Timur Nurlygayanov](https://github.com/TimurNurlygayanov) <sub>&#64;TimurNurlygayanov</sub> | **61** | 77 | <sub>Cyprus</sub> |
+| 140 | [Stavros Nicolaou](https://github.com/stavros82) <sub>&#64;stavros82</sub> | **61** | 27 | <sub>Cyprus</sub> |
+| 141 | [Görkem Alyağut](https://github.com/gorkemalyagut) <sub>&#64;gorkemalyagut</sub> | **60** | 71 | <sub>Cyprus</sub> |
 | 142 | [Pavel Tupitsyn](https://github.com/ptupitsyn) <sub>&#64;ptupitsyn</sub> | **60** | 58 | <sub>Cyprus</sub> |
 | 143 | [Devrim Seral](https://github.com/dseral) <sub>&#64;dseral</sub> | **60** | 5 | <sub>Cyprus</sub> |
 | 144 | [zouglas](https://github.com/zouglasteo) <sub>&#64;zouglasteo</sub> | **59** | 12 | <sub>cyprus</sub> |
@@ -894,16 +894,16 @@
 | 252 | [Nicolas Rudas](https://github.com/rudasn) <sub>&#64;rudasn</sub> | **33** | 57 | <sub>Nicosia, Cyprus</sub> |
 | 253 | [Valeriy Dmitriev](https://github.com/valmat) <sub>&#64;valmat</sub> | **33** | 38 | <sub>Cyprus</sub> |
 | 254 | [Shahob](https://github.com/shahob) <sub>&#64;shahob</sub> | **33** | 37 | <sub>Cyprus</sub> |
-| 255 | [Alexandros Magos](https://github.com/alexandrosmagos) <sub>&#64;alexandrosmagos</sub> | **33** | 16 | <sub>Larnaca, Cyprus</sub> |
-| 256 | [Artёm Lapko](https://github.com/lapkoshka) <sub>&#64;lapkoshka</sub> | **33** | 15 | <sub>Cyprus, Limassol</sub> |
-| 257 | [Aleksey Pleshkov](https://github.com/AlekseyPleshkov) <sub>&#64;AlekseyPleshkov</sub> | **33** | 14 | <sub>Cyprus</sub> |
-| 258 | [Patrick Dipumba](https://github.com/patrickdip) <sub>&#64;patrickdip</sub> | **33** | 5 | <sub>Nicosia, Cyprus</sub> |
-| 259 | [Veniamin Albaev](https://github.com/albenik) <sub>&#64;albenik</sub> | **32** | 105 | <sub>Cyprus</sub> |
-| 260 | [Mert Özbolat](https://github.com/Mert-Ozbolat) <sub>&#64;Mert-Ozbolat</sub> | **32** | 85 | <sub>Cyprus</sub> |
-| 261 | [ali](https://github.com/ali01b) <sub>&#64;ali01b</sub> | **32** | 61 | <sub>cyprus</sub> |
-| 262 | [Ahmad Jawabreh](https://github.com/Jawabreh0) <sub>&#64;Jawabreh0</sub> | **32** | 58 | <sub>Nicosia, Cyprus</sub> |
-| 263 | [Evgenii Alekseev](https://github.com/arcan1s) <sub>&#64;arcan1s</sub> | **32** | 47 | <sub>Cyprus</sub> |
-| 264 | [Victor Yenokh](https://github.com/VKTRenokh) <sub>&#64;VKTRenokh</sub> | **32** | 33 | <sub>Cyprus, Paphos</sub> |
+| 255 | [Artёm Lapko](https://github.com/lapkoshka) <sub>&#64;lapkoshka</sub> | **33** | 15 | <sub>Cyprus, Limassol</sub> |
+| 256 | [Aleksey Pleshkov](https://github.com/AlekseyPleshkov) <sub>&#64;AlekseyPleshkov</sub> | **33** | 14 | <sub>Cyprus</sub> |
+| 257 | [Patrick Dipumba](https://github.com/patrickdip) <sub>&#64;patrickdip</sub> | **33** | 5 | <sub>Nicosia, Cyprus</sub> |
+| 258 | [Veniamin Albaev](https://github.com/albenik) <sub>&#64;albenik</sub> | **32** | 105 | <sub>Cyprus</sub> |
+| 259 | [Mert Özbolat](https://github.com/Mert-Ozbolat) <sub>&#64;Mert-Ozbolat</sub> | **32** | 85 | <sub>Cyprus</sub> |
+| 260 | [ali](https://github.com/ali01b) <sub>&#64;ali01b</sub> | **32** | 61 | <sub>cyprus</sub> |
+| 261 | [Ahmad Jawabreh](https://github.com/Jawabreh0) <sub>&#64;Jawabreh0</sub> | **32** | 58 | <sub>Nicosia, Cyprus</sub> |
+| 262 | [Evgenii Alekseev](https://github.com/arcan1s) <sub>&#64;arcan1s</sub> | **32** | 47 | <sub>Cyprus</sub> |
+| 263 | [Victor Yenokh](https://github.com/VKTRenokh) <sub>&#64;VKTRenokh</sub> | **32** | 33 | <sub>Cyprus, Paphos</sub> |
+| 264 | [Alexandros Magos](https://github.com/alexandrosmagos) <sub>&#64;alexandrosmagos</sub> | **32** | 16 | <sub>Larnaca, Cyprus</sub> |
 | 265 | [LimaYes](https://github.com/LimaYes) <sub>&#64;LimaYes</sub> | **32** | 15 | <sub>Limassol, Cyprus</sub> |
 | 266 | [Denis Ivanov](https://github.com/denis-ivanov) <sub>&#64;denis-ivanov</sub> | **32** | 7 | <sub>Limassol, Cyprus</sub> |
 | 267 | [Konstantin Gretskyi](https://github.com/Chinaski1) <sub>&#64;Chinaski1</sub> | **32** | 6 | <sub>Cyprus</sub> |

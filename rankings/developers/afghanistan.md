@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 857</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/imranmalakzai"><img src="https://avatars.githubusercontent.com/u/207894927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imranmalakzai"><b>Imran Malakzai</b></a><br><sub>&#64;imranmalakzai</sub></td>
-<td align="right"><b>698</b></td>
+<td align="right"><b>696</b></td>
 <td align="right">10</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/sghr-sdqi"><img src="https://avatars.githubusercontent.com/u/345816476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sghr-sdqi"><b>Saghar Sadeqi</b></a><br><sub>&#64;sghr-sdqi</sub></td>
-<td align="right"><b>649</b></td>
+<td align="right"><b>656</b></td>
 <td align="right">4</td>
 <td><sub>Afghanistan-Herat</sub></td>
 </tr>

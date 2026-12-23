@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/leodido"><img src="https://avatars.githubusercontent.com/u/120051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leodido"><b>Leo Di Donato</b></a><br><sub>&#64;leodido</sub></td>
-<td align="right"><b>799</b></td>
+<td align="right"><b>800</b></td>
 <td align="right">103</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/89luca89"><img src="https://avatars.githubusercontent.com/u/598882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/89luca89"><b>Luca Di Maio</b></a><br><sub>&#64;89luca89</sub></td>
-<td align="right"><b>793</b></td>
+<td align="right"><b>792</b></td>
 <td align="right">48</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/ezimuel"><img src="https://avatars.githubusercontent.com/u/475967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezimuel"><b>Enrico Zimuel</b></a><br><sub>&#64;ezimuel</sub></td>
-<td align="right"><b>771</b></td>
+<td align="right"><b>770</b></td>
 <td align="right">219</td>
 <td><sub>Torino (Italy)</sub></td>
 </tr>
@@ -605,50 +605,50 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/viames"><img src="https://avatars.githubusercontent.com/u/15028802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viames"><b>Viames Marino</b></a><br><sub>&#64;viames</sub></td>
+<td align="right"><b>757</b></td>
+<td align="right">16</td>
+<td><sub>Crotone</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/fabnicolas"><img src="https://avatars.githubusercontent.com/u/22908301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fabnicolas"><b>Fabio Crispino</b></a><br><sub>&#64;fabnicolas</sub></td>
 <td align="right"><b>754</b></td>
 <td align="right">56</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/elek80s"><img src="https://avatars.githubusercontent.com/u/216082151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elek80s"><b>elek80s</b></a><br><sub>&#64;elek80s</sub></td>
-<td align="right"><b>750</b></td>
+<td align="right"><b>752</b></td>
 <td align="right">21</td>
 <td><sub>Italy</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/CastagnaIT"><img src="https://avatars.githubusercontent.com/u/3257156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CastagnaIT"><b>Stefano Gottardo</b></a><br><sub>&#64;CastagnaIT</sub></td>
 <td align="right"><b>739</b></td>
 <td align="right">43</td>
 <td><sub>Venice, Italy</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
-<td><a href="https://github.com/viames"><img src="https://avatars.githubusercontent.com/u/15028802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viames"><b>Viames Marino</b></a><br><sub>&#64;viames</sub></td>
-<td align="right"><b>728</b></td>
-<td align="right">16</td>
-<td><sub>Crotone</sub></td>
-</tr>
-<tr>
 <td align="right">88</td>
-<td><a href="https://github.com/togisoft"><img src="https://avatars.githubusercontent.com/u/60444557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/togisoft"><b>Tolga Caglayan</b></a><br><sub>&#64;togisoft</sub></td>
-<td align="right"><b>726</b></td>
-<td align="right">26</td>
-<td><sub>italy</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/cerlymarco"><img src="https://avatars.githubusercontent.com/u/36955807?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cerlymarco"><b>Marco Cerliani</b></a><br><sub>&#64;cerlymarco</sub></td>
 <td align="right"><b>724</b></td>
 <td align="right">6</td>
 <td><sub>Milan, Italy</sub></td>
 </tr>
 <tr>
+<td align="right">89</td>
+<td><a href="https://github.com/togisoft"><img src="https://avatars.githubusercontent.com/u/60444557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/togisoft"><b>Tolga Caglayan</b></a><br><sub>&#64;togisoft</sub></td>
+<td align="right"><b>722</b></td>
+<td align="right">26</td>
+<td><sub>italy</sub></td>
+</tr>
+<tr>
 <td align="right">90</td>
 <td><a href="https://github.com/andrebuilds"><img src="https://avatars.githubusercontent.com/u/191748583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrebuilds"><b>Andrea D&#39;Ambrosio</b></a><br><sub>&#64;andrebuilds</sub></td>
-<td align="right"><b>721</b></td>
+<td align="right"><b>718</b></td>
 <td align="right">9</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/shmykelsa"><img src="https://avatars.githubusercontent.com/u/9965637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shmykelsa"><b>Gabriele Rizzo</b></a><br><sub>&#64;shmykelsa</sub></td>
-<td align="right"><b>680</b></td>
+<td align="right"><b>681</b></td>
 <td align="right">15</td>
 <td><sub>Italy</sub></td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><a href="https://github.com/segemun"><img src="https://avatars.githubusercontent.com/u/5180788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/segemun"><b>Serhii Mukhin</b></a><br><sub>&#64;segemun</sub></td>
-<td align="right"><b>666</b></td>
+<td align="right"><b>662</b></td>
 <td align="right">16</td>
 <td><sub>Italy, Sicily, Catania</sub></td>
 </tr>
@@ -732,14 +732,14 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Sebastiano Poggi](https://github.com/rock3r) <sub>&#64;rock3r</sub> | **645** | 149 | <sub>Italy</sub> |
+| 101 | [Sebastiano Poggi](https://github.com/rock3r) <sub>&#64;rock3r</sub> | **645** | 150 | <sub>Italy</sub> |
 | 102 | [Simone Carletti](https://github.com/weppos) <sub>&#64;weppos</sub> | **642** | 94 | <sub>Rome, Italy</sub> |
 | 103 | [Johan Nordberg](https://github.com/jnordberg) <sub>&#64;jnordberg</sub> | **634** | 172 | <sub>Italy</sub> |
 | 104 | [Luigi Pinca](https://github.com/lpinca) <sub>&#64;lpinca</sub> | **628** | 169 | <sub>Foligno (PG), Italy</sub> |
 | 105 | [Ivan Fioravanti](https://github.com/ivanfioravanti) <sub>&#64;ivanfioravanti</sub> | **625** | 159 | <sub>Italy</sub> |
 | 106 | [Stypox](https://github.com/Stypox) <sub>&#64;Stypox</sub> | **614** | 59 | <sub>Italy, European Union</sub> |
 | 107 | [Fabrizio Bianchi](https://github.com/fabrizio-bianchi) <sub>&#64;fabrizio-bianchi</sub> | **609** | 0 | <sub>Rome, Italy</sub> |
-| 108 | [Emanuele Ballarin](https://github.com/emaballarin) <sub>&#64;emaballarin</sub> | **607** | 124 | <sub>Genova, IT</sub> |
+| 108 | [Emanuele Ballarin](https://github.com/emaballarin) <sub>&#64;emaballarin</sub> | **606** | 124 | <sub>Genova, IT</sub> |
 | 109 | [Paolo Bonzini](https://github.com/bonzini) <sub>&#64;bonzini</sub> | **590** | 102 | <sub>Milan, Italy</sub> |
 | 110 | [Eduard Ursu](https://github.com/d3ward) <sub>&#64;d3ward</sub> | **590** | 30 | <sub>Rome , Italy</sub> |
 | 111 | [Fabio Caccamo](https://github.com/fabiocaccamo) <sub>&#64;fabiocaccamo</sub> | **585** | 36 | <sub>Torino, Italy</sub> |
@@ -754,7 +754,7 @@
 | 120 | [Giuseppe Scrivano](https://github.com/giuseppe) <sub>&#64;giuseppe</sub> | **537** | 179 | <sub>Rome, Italy</sub> |
 | 121 | [Fabio Biondi](https://github.com/fabiobiondi) <sub>&#64;fabiobiondi</sub> | **536** | 64 | <sub>Trieste - Italy</sub> |
 | 122 | [Michele Saba](https://github.com/pymike00) <sub>&#64;pymike00</sub> | **534** | 21 | <sub>Italy</sub> |
-| 123 | [Federico Viticci](https://github.com/viticci) <sub>&#64;viticci</sub> | **521** | 13 | <sub>Rome, Italy</sub> |
+| 123 | [Federico Viticci](https://github.com/viticci) <sub>&#64;viticci</sub> | **522** | 13 | <sub>Rome, Italy</sub> |
 | 124 | [Valentino Gagliardi](https://github.com/valentinogagliardi) <sub>&#64;valentinogagliardi</sub> | **516** | 43 | <sub>Firenze (Italy)</sub> |
 | 125 | [Alessandro Corradini](https://github.com/AlessandroCorradini) <sub>&#64;AlessandroCorradini</sub> | **516** | 20 | <sub>Modena, Italy</sub> |
 | 126 | [Vittorio Minacori](https://github.com/vittominacori) <sub>&#64;vittominacori</sub> | **515** | 51 | <sub>Italy</sub> |
@@ -769,9 +769,9 @@
 | 135 | [Sina Tavakoli](https://github.com/sntk-76) <sub>&#64;sntk-76</sub> | **487** | 19 | <sub>Padua, Veneto, Italy</sub> |
 | 136 | [Saajan Saini](https://github.com/saajann) <sub>&#64;saajann</sub> | **486** | 29 | <sub>Italy</sub> |
 | 137 | [Luca Lullo](https://github.com/lucalullo) <sub>&#64;lucalullo</sub> | **477** | 19 | <sub>Italy</sub> |
-| 138 | [Loreto Parisi](https://github.com/loretoparisi) <sub>&#64;loretoparisi</sub> | **473** | 745 | <sub>Italy, Bologna</sub> |
-| 139 | [Arturo Filastò](https://github.com/hellais) <sub>&#64;hellais</sub> | **473** | 206 | <sub>Rome, Italy</sub> |
-| 140 | [Dan](https://github.com/delivrance) <sub>&#64;delivrance</sub> | **473** | 5 | <sub>Italy</sub> |
+| 138 | [Arturo Filastò](https://github.com/hellais) <sub>&#64;hellais</sub> | **473** | 206 | <sub>Rome, Italy</sub> |
+| 139 | [Dan](https://github.com/delivrance) <sub>&#64;delivrance</sub> | **473** | 5 | <sub>Italy</sub> |
+| 140 | [Loreto Parisi](https://github.com/loretoparisi) <sub>&#64;loretoparisi</sub> | **471** | 745 | <sub>Italy, Bologna</sub> |
 | 141 | [ADeltaX](https://github.com/ADeltaX) <sub>&#64;ADeltaX</sub> | **471** | 29 | <sub>Italy</sub> |
 | 142 | [Marco Fugaro](https://github.com/marcofugaro) <sub>&#64;marcofugaro</sub> | **469** | 121 | <sub>Lecce, Italy</sub> |
 | 143 | [Manuel Spigolon](https://github.com/Eomm) <sub>&#64;Eomm</sub> | **468** | 300 | <sub>Italy</sub> |
@@ -782,8 +782,8 @@
 | 148 | [Andrea Draghetti](https://github.com/drego85) <sub>&#64;drego85</sub> | **458** | 118 | <sub>Bologna, Italy</sub> |
 | 149 | [sw33tLie](https://github.com/sw33tLie) <sub>&#64;sw33tLie</sub> | **457** | 27 | <sub>Lisboa, from Italy</sub> |
 | 150 | [Marco Ieni](https://github.com/marcoieni) <sub>&#64;marcoieni</sub> | **456** | 190 | <sub>Messina, Italy</sub> |
-| 151 | [Annunziata Gianluca](https://github.com/Djdefrag) <sub>&#64;Djdefrag</sub> | **456** | 11 | <sub>Castel San Giorgio (Salerno)</sub> |
-| 152 | [Geremia Taglialatela](https://github.com/tagliala) <sub>&#64;tagliala</sub> | **454** | 284 | <sub>Italy</sub> |
+| 151 | [Geremia Taglialatela](https://github.com/tagliala) <sub>&#64;tagliala</sub> | **454** | 284 | <sub>Italy</sub> |
+| 152 | [Annunziata Gianluca](https://github.com/Djdefrag) <sub>&#64;Djdefrag</sub> | **454** | 11 | <sub>Castel San Giorgio (Salerno)</sub> |
 | 153 | [europa](https://github.com/eur0pa) <sub>&#64;eur0pa</sub> | **453** | 26 | <sub>Rome, Italy</sub> |
 | 154 | [Nicolò Boschi](https://github.com/nicoloboschi) <sub>&#64;nicoloboschi</sub> | **447** | 250 | <sub>Italy</sub> |
 | 155 | [Santiago Basulto](https://github.com/santiagobasulto) <sub>&#64;santiagobasulto</sub> | **447** | 195 | <sub>Turin, Italy</sub> |
@@ -891,8 +891,8 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 251 | [Riccardo Cardin](https://github.com/rcardin) <sub>&#64;rcardin</sub> | **288** | 118 | <sub>Padova, Italy</sub> |
-| 252 | [Luca Stefani](https://github.com/luca020400) <sub>&#64;luca020400</sub> | **285** | 174 | <sub>Genoa, Italy</sub> |
-| 253 | [Giulio Rossetti](https://github.com/GiulioRossetti) <sub>&#64;GiulioRossetti</sub> | **285** | 90 | <sub>Italy</sub> |
+| 252 | [Giulio Rossetti](https://github.com/GiulioRossetti) <sub>&#64;GiulioRossetti</sub> | **286** | 90 | <sub>Italy</sub> |
+| 253 | [Luca Stefani](https://github.com/luca020400) <sub>&#64;luca020400</sub> | **285** | 174 | <sub>Genoa, Italy</sub> |
 | 254 | [Gabriele Gristina](https://github.com/matrix) <sub>&#64;matrix</sub> | **285** | 49 | <sub>Italy</sub> |
 | 255 | [Nicola Corna](https://github.com/corna) <sub>&#64;corna</sub> | **282** | 50 | <sub>Bergamo, Italy</sub> |
 | 256 | [Federico Grandi](https://github.com/EndBug) <sub>&#64;EndBug</sub> | **281** | 87 | <sub>Milan, IT</sub> |
@@ -1057,9 +1057,9 @@
 | 415 | [Hany Hamed](https://github.com/hany606) <sub>&#64;hany606</sub> | **200** | 87 | <sub>Italy</sub> |
 | 416 | [Shy Alter](https://github.com/puemos) <sub>&#64;puemos</sub> | **199** | 60 | <sub>Italy</sub> |
 | 417 | [chris](https://github.com/padovah4ck) <sub>&#64;padovah4ck</sub> | **199** | 11 | <sub>Padua - Italy &#124;&#124; c:\users\chris</sub> |
-| 418 | [Andrea Debernardi](https://github.com/debba) <sub>&#64;debba</sub> | **198** | 108 | <sub>Celle Ligure</sub> |
-| 419 | [Davide Barranca](https://github.com/undavide) <sub>&#64;undavide</sub> | **198** | 27 | <sub>Bologna (countryside), Italy</sub> |
-| 420 | [♯ 𝗠𝗢𝗜𝗬𝗔 ┆✦](https://github.com/moiyaa) <sub>&#64;moiyaa</sub> | **198** | 1 | <sub>en/tr &#124; pjsk area</sub> |
+| 418 | [Davide Barranca](https://github.com/undavide) <sub>&#64;undavide</sub> | **198** | 27 | <sub>Bologna (countryside), Italy</sub> |
+| 419 | [♯ 𝗠𝗢𝗜𝗬𝗔 ┆✦](https://github.com/moiyaa) <sub>&#64;moiyaa</sub> | **198** | 1 | <sub>en/tr &#124; pjsk area</sub> |
+| 420 | [Andrea Debernardi](https://github.com/debba) <sub>&#64;debba</sub> | **197** | 108 | <sub>Celle Ligure</sub> |
 | 421 | [spicyjpeg](https://github.com/spicyjpeg) <sub>&#64;spicyjpeg</sub> | **197** | 17 | <sub>Italy</sub> |
 | 422 | [𝑟eign](https://github.com/beautifultale) <sub>&#64;beautifultale</sub> | **197** | 2 | <sub>⠀⠀ ⠀⠀⠀⠀safe server 1 w oomfs /…</sub> |
 | 423 | [Rigel Di Scala](https://github.com/zedr) <sub>&#64;zedr</sub> | **196** | 131 | <sub>Milan, IT</sub> |
@@ -1503,18 +1503,18 @@
 | 845 | [Federico Matteoni](https://github.com/fexed) <sub>&#64;fexed</sub> | **113** | 53 | <sub>Altopascio, Lucca, Italy</sub> |
 | 846 | [Matteo Beccati](https://github.com/mbeccati) <sub>&#64;mbeccati</sub> | **113** | 30 | <sub>Ferrara, Italy</sub> |
 | 847 | [Luca Florio](https://github.com/elleFlorio) <sub>&#64;elleFlorio</sub> | **113** | 21 | <sub>Italy</sub> |
-| 848 | [Davide Giacometti](https://github.com/davidegiacometti) <sub>&#64;davidegiacometti</sub> | **113** | 20 | <sub>Italy</sub> |
-| 849 | [Gabriele](https://github.com/AppendixPi) <sub>&#64;AppendixPi</sub> | **113** | 8 | <sub>Italy</sub> |
-| 850 | [Matteo Giachino](https://github.com/matteosister) <sub>&#64;matteosister</sub> | **112** | 205 | <sub>Italy</sub> |
-| 851 | [raffaele messuti](https://github.com/atomotic) <sub>&#64;atomotic</sub> | **112** | 127 | <sub>Bologna, Italy</sub> |
-| 852 | [Foglio](https://github.com/foglio1024) <sub>&#64;foglio1024</sub> | **112** | 71 | <sub>Italy</sub> |
-| 853 | [Donald Shtjefni](https://github.com/dnldsht) <sub>&#64;dnldsht</sub> | **112** | 44 | <sub>Italy</sub> |
-| 854 | [Alfredo Serafini](https://github.com/seralf) <sub>&#64;seralf</sub> | **112** | 40 | <sub>Rome, Italy</sub> |
-| 855 | [Naviganet](https://github.com/dadegi) <sub>&#64;dadegi</sub> | **112** | 37 | <sub>Italy</sub> |
-| 856 | [Mattia Dal Ben](https://github.com/mattdibi) <sub>&#64;mattdibi</sub> | **112** | 36 | <sub>Udine Italy</sub> |
-| 857 | [Marco Arena](https://github.com/ilpropheta) <sub>&#64;ilpropheta</sub> | **112** | 24 | <sub>Italy</sub> |
-| 858 | [Luca Zulian](https://github.com/lucazulian) <sub>&#64;lucazulian</sub> | **112** | 22 | <sub>Milan, Italy</sub> |
-| 859 | [Giuseppe Corti](https://github.com/r3vn) <sub>&#64;r3vn</sub> | **112** | 21 | <sub>Italy</sub> |
+| 848 | [Giuseppe Corti](https://github.com/r3vn) <sub>&#64;r3vn</sub> | **113** | 21 | <sub>Italy</sub> |
+| 849 | [Davide Giacometti](https://github.com/davidegiacometti) <sub>&#64;davidegiacometti</sub> | **113** | 20 | <sub>Italy</sub> |
+| 850 | [Gabriele](https://github.com/AppendixPi) <sub>&#64;AppendixPi</sub> | **113** | 8 | <sub>Italy</sub> |
+| 851 | [Matteo Giachino](https://github.com/matteosister) <sub>&#64;matteosister</sub> | **112** | 205 | <sub>Italy</sub> |
+| 852 | [raffaele messuti](https://github.com/atomotic) <sub>&#64;atomotic</sub> | **112** | 127 | <sub>Bologna, Italy</sub> |
+| 853 | [Foglio](https://github.com/foglio1024) <sub>&#64;foglio1024</sub> | **112** | 71 | <sub>Italy</sub> |
+| 854 | [Donald Shtjefni](https://github.com/dnldsht) <sub>&#64;dnldsht</sub> | **112** | 44 | <sub>Italy</sub> |
+| 855 | [Alfredo Serafini](https://github.com/seralf) <sub>&#64;seralf</sub> | **112** | 40 | <sub>Rome, Italy</sub> |
+| 856 | [Naviganet](https://github.com/dadegi) <sub>&#64;dadegi</sub> | **112** | 37 | <sub>Italy</sub> |
+| 857 | [Mattia Dal Ben](https://github.com/mattdibi) <sub>&#64;mattdibi</sub> | **112** | 36 | <sub>Udine Italy</sub> |
+| 858 | [Marco Arena](https://github.com/ilpropheta) <sub>&#64;ilpropheta</sub> | **112** | 24 | <sub>Italy</sub> |
+| 859 | [Luca Zulian](https://github.com/lucazulian) <sub>&#64;lucazulian</sub> | **112** | 22 | <sub>Milan, Italy</sub> |
 | 860 | [Matteo Guadrini aka GU](https://github.com/MatteoGuadrini) <sub>&#64;MatteoGuadrini</sub> | **112** | 20 | <sub>Italy, Milan</sub> |
 | 861 | [Marco Nenciarini](https://github.com/mnencia) <sub>&#64;mnencia</sub> | **112** | 13 | <sub>Prato, Italy</sub> |
 | 862 | [Andrea Dal Ponte](https://github.com/dalpo) <sub>&#64;dalpo</sub> | **111** | 133 | <sub>Vicenza, Italy</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"SN","name":"Senegal","slug":"senegal"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1882,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":45,"terms":124,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1882,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":47,"terms":124,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI5MDI2ODg3","login":"ManuSquall","name":"Charles Emmanuel S. Ndiaye","url":"https://github.com/ManuSquall","avatarUrl":"https://avatars.githubusercontent.com/u/29026887?s=80&v=4","followers":528,"publicRepos":134,"location":"Dakar, Senegal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"MDQ6VXNlcjMyMjA5Mzk5","login":"ibrahima92","name":"Ibrahima Ndaw","url":"https://github.com/ibrahima92","avatarUrl":"https://avatars.githubusercontent.com/u/32209399?s=80&v=4","followers":317,"publicRepos":42,"location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -232,7 +232,7 @@
   {"rank":223,"id":"MDQ6VXNlcjIwMDQxNTg4","login":"lionnelpat","name":"Lionnel Patrick","url":"https://github.com/lionnelpat","avatarUrl":"https://avatars.githubusercontent.com/u/20041588?s=80&v=4","followers":21,"publicRepos":97,"location":"Dakar - Senegal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":224,"id":"U_kgDOBqKwyg","login":"sosthene14","name":"Sosthene","url":"https://github.com/sosthene14","avatarUrl":"https://avatars.githubusercontent.com/u/111325386?s=80&v=4","followers":21,"publicRepos":91,"location":"Senegal, Dakar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
   {"rank":225,"id":"MDQ6VXNlcjg2MDIzMzMy","login":"id-dev3","name":"Idrissa Diallo","url":"https://github.com/id-dev3","avatarUrl":"https://avatars.githubusercontent.com/u/86023332?s=80&v=4","followers":21,"publicRepos":41,"location":"Dakar, Senegal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
-  {"rank":226,"id":"MDQ6VXNlcjM5NjMyMzkw","login":"saliouseck2009","name":"ckroot","url":"https://github.com/saliouseck2009","avatarUrl":"https://avatars.githubusercontent.com/u/39632390?s=80&v=4","followers":21,"publicRepos":37,"location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-16"},
+  {"rank":226,"id":"MDQ6VXNlcjM5NjMyMzkw","login":"saliouseck2009","name":"ckroot","url":"https://github.com/saliouseck2009","avatarUrl":"https://avatars.githubusercontent.com/u/39632390?s=80&v=4","followers":21,"publicRepos":37,"location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":227,"id":"MDQ6VXNlcjQ1NTYwOTU2","login":"AishaAlaagib","name":"Aisha Alaagib","url":"https://github.com/AishaAlaagib","avatarUrl":"https://avatars.githubusercontent.com/u/45560956?s=80&v=4","followers":21,"publicRepos":29,"location":"Mbour, Senegal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":228,"id":"MDQ6VXNlcjY0NzE4NTM2","login":"moustaphakachab","name":"Moustapha Kachab","url":"https://github.com/moustaphakachab","avatarUrl":"https://avatars.githubusercontent.com/u/64718536?s=80&v=4","followers":21,"publicRepos":19,"location":"Dakar","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
   {"rank":229,"id":"MDQ6VXNlcjEzODc1ODY=","login":"coundia","name":"coundia","url":"https://github.com/coundia","avatarUrl":"https://avatars.githubusercontent.com/u/1387586?s=80&v=4","followers":21,"publicRepos":16,"location":"THIES","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBfPQmg","login":"Alteza22","name":null,"url":"https://github.com/Alteza22","avatarUrl":"https://avatars.githubusercontent.com/u/99864730?s=80&v=4","followers":2,"publicRepos":14,"location":"senegal","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjc0NDM5NTAx","login":"dib-ops","name":"dib-ops","url":"https://github.com/dib-ops","avatarUrl":"https://avatars.githubusercontent.com/u/74439501?s=80&v=4","followers":2,"publicRepos":14,"location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "066262e50cb3f60e",
-"updatedAt": "2026-12-23T09:51:05.034Z",
+"contentHash": "47117e55da36ba32",
+"updatedAt": "2026-12-23T10:31:19.023Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T09:51:05.034Z"
+"generatedAt": "2026-12-23T10:31:19.023Z"
 }

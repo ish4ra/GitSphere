@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 913</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 918</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,8 +214,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/timClicks"><img src="https://avatars.githubusercontent.com/u/27889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/timClicks"><b>Tim McNamara</b></a><br><sub>&#64;timClicks</sub></td>
-<td align="right"><b>794</b></td>
-<td align="right">245</td>
+<td align="right"><b>793</b></td>
+<td align="right">246</td>
 <td><sub>Wellington, New Zealand</sub></td>
 </tr>
 <tr>
@@ -235,8 +235,8 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/oieduardorabelo"><img src="https://avatars.githubusercontent.com/u/829902?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oieduardorabelo"><b>Eduardo Rabelo</b></a><br><sub>&#64;oieduardorabelo</sub></td>
-<td align="right"><b>682</b></td>
-<td align="right">189</td>
+<td align="right"><b>683</b></td>
+<td align="right">191</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
 <tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/ryanbr"><img src="https://avatars.githubusercontent.com/u/1659004?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryanbr"><b>Fanboynz</b></a><br><sub>&#64;ryanbr</sub></td>
-<td align="right"><b>583</b></td>
+<td align="right"><b>584</b></td>
 <td align="right">43</td>
 <td><sub>New Zealand</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,313 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,335 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

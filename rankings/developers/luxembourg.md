@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 794</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/rihp"><img src="https://avatars.githubusercontent.com/u/12145726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rihp"><b>Media</b></a><br><sub>&#64;rihp</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">116</td>
+<td><sub>Schengen</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/zhiqiangzhongddu"><img src="https://avatars.githubusercontent.com/u/17181332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhiqiangzhongddu"><b>Zhiqiang ZHONG</b></a><br><sub>&#64;zhiqiangzhongddu</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">26</td>
 <td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><a href="https://github.com/rihp"><img src="https://avatars.githubusercontent.com/u/12145726?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rihp"><b>Media</b></a><br><sub>&#64;rihp</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">0</td>
-<td><sub>Schengen</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -821,7 +821,7 @@
 | 187 | [Pierre Cholhot](https://github.com/pierrecholhot) <sub>&#64;pierrecholhot</sub> | **33** | 21 | <sub>Luxembourg</sub> |
 | 188 | [seryuroot](https://github.com/Seryu-Ub) <sub>&#64;Seryu-Ub</sub> | **33** | 5 | <sub>Luxembourg</sub> |
 | 189 | [Artur Carvalho](https://github.com/arturcarvalho) <sub>&#64;arturcarvalho</sub> | **32** | 79 | <sub>Luxembourg</sub> |
-| 190 | [Andrey Gerasimov](https://github.com/geri4) <sub>&#64;geri4</sub> | **32** | 62 | <sub>Luxembourg</sub> |
+| 190 | [Andrey Gerasimov](https://github.com/geri4) <sub>&#64;geri4</sub> | **32** | 63 | <sub>Luxembourg</sub> |
 | 191 | [Francois Planque](https://github.com/fplanque) <sub>&#64;fplanque</sub> | **32** | 13 | <sub>Luxembourg</sub> |
 | 192 | [Shishir Agrawal](https://github.com/Agrawal-31) <sub>&#64;Agrawal-31</sub> | **32** | 10 | <sub>Luxembourg</sub> |
 | 193 | [Halil Erdoğan](https://github.com/halil-erdogan) <sub>&#64;halil-erdogan</sub> | **32** | 9 | <sub>Luxembourg</sub> |
@@ -1680,8 +1680,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,843 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 36 of 144 in round 1.
+- Organizations are excluded. 1,854 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 39 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

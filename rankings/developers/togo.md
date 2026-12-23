@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 741</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 745</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1422,8 +1422,8 @@
 | 764 | [Komla Apétam YILALEBA](https://github.com/yilaleba123) <sub>&#64;yilaleba123</sub> | **1** | 0 | <sub>Lomé, Togo</sub> |
 | 765 | [Prodige KOSSIGAN](https://github.com/lilprod) <sub>&#64;lilprod</sub> | **0** | 61 | <sub>Lomé, Togo</sub> |
 | 766 | [Samuel DAO](https://github.com/otentikBrain) <sub>&#64;otentikBrain</sub> | **0** | 58 | <sub>Lomé, Togo</sub> |
-| 767 | [APETOGBO Ayao Christ-Joël](https://github.com/ChristJoel) <sub>&#64;ChristJoel</sub> | **0** | 49 | <sub>Lome, TOGO</sub> |
-| 768 | [Abdoulaye ridwan](https://github.com/abdoulridwan2-commits) <sub>&#64;abdoulridwan2-commits</sub> | **0** | 46 | <sub>Kara, Togo</sub> |
+| 767 | [Abdoulaye ridwan](https://github.com/abdoulridwan2-commits) <sub>&#64;abdoulridwan2-commits</sub> | **0** | 49 | <sub>Kara, Togo</sub> |
+| 768 | [APETOGBO Ayao Christ-Joël](https://github.com/ChristJoel) <sub>&#64;ChristJoel</sub> | **0** | 49 | <sub>Lome, TOGO</sub> |
 | 769 | [KWAMIVI MAWUSSI N&#39;LAGNI](https://github.com/angelo-inexa) <sub>&#64;angelo-inexa</sub> | **0** | 45 | <sub>Lomé Togo</sub> |
 | 770 | [KOI-SONN MANES MANA](https://github.com/Amemorte99) <sub>&#64;Amemorte99</sub> | **0** | 41 | <sub>lomé</sub> |
 | 771 | [Elzam MAMAH](https://github.com/MonsieurElzam) <sub>&#64;MonsieurElzam</sub> | **0** | 41 | <sub>Lomé, Togo</sub> |

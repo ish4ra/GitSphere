@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 779</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/biagiola"><img src="https://avatars.githubusercontent.com/u/41311088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/biagiola"><b>David Biagiola</b></a><br><sub>&#64;biagiola</sub></td>
-<td align="right"><b>591</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">104</td>
 <td><sub>Asunción</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/lexzer42"><img src="https://avatars.githubusercontent.com/u/134535937?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lexzer42"><b>Oscar Rojas</b></a><br><sub>&#64;lexzer42</sub></td>
-<td align="right"><b>575</b></td>
+<td align="right"><b>571</b></td>
 <td align="right">42</td>
 <td><sub>Asunción, Paraguay</sub></td>
 </tr>
@@ -797,7 +797,7 @@
 | 163 | [David Hofmann](https://github.com/hofmanndavid) <sub>&#64;hofmanndavid</sub> | **31** | 4 | <sub>Asuncion, Paraguay</sub> |
 | 164 | [Rodrigo Villalba Zayas](https://github.com/rodrigovz) <sub>&#64;rodrigovz</sub> | **31** | 0 | <sub>Paraguay</sub> |
 | 165 | [Daniel Bernal](https://github.com/bernaldani) <sub>&#64;bernaldani</sub> | **30** | 76 | <sub>Paraguay</sub> |
-| 166 | [Jesús Oviedo Riquelme](https://github.com/jesusoviedo) <sub>&#64;jesusoviedo</sub> | **30** | 59 | <sub>Paraguay</sub> |
+| 166 | [Jesús Oviedo Riquelme](https://github.com/jesusoviedo) <sub>&#64;jesusoviedo</sub> | **30** | 61 | <sub>Paraguay</sub> |
 | 167 | [Juan Andres Escobar Vega](https://github.com/juanesscobar) <sub>&#64;juanesscobar</sub> | **30** | 31 | <sub>Paraguay</sub> |
 | 168 | [Gustavo Vera Scuderi](https://github.com/gvescu) <sub>&#64;gvescu</sub> | **30** | 17 | <sub>Ñemby, Paraguay</sub> |
 | 169 | [Cerecita](https://github.com/The-DiosBot-MD) <sub>&#64;The-DiosBot-MD</sub> | **30** | 17 | <sub>Paraguay -Carapegua</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,824 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 60 of 113 in round 1.
+- **Location discovery:** term 63 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

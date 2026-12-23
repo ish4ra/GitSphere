@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 614</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 617</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1132,9 +1132,9 @@
 | 490 | [Muetaz-balllah](https://github.com/Muetaz-Balllah) <sub>&#64;Muetaz-Balllah</sub> | **2** | 29 | <sub>Libya</sub> |
 | 491 | [ahmed alhrary](https://github.com/alhraryahmed) <sub>&#64;alhraryahmed</sub> | **2** | 26 | <sub>Libya</sub> |
 | 492 | [samurai.dev-&#95;-](https://github.com/samurai-dev-pokemon) <sub>&#64;samurai-dev-pokemon</sub> | **2** | 25 | <sub>Tripoli, Libya</sub> |
-| 493 | [Dante.24](https://github.com/Mohamed-Ly) <sub>&#64;Mohamed-Ly</sub> | **2** | 22 | <sub>Libya</sub> |
-| 494 | [Taha Fathallah](https://github.com/dRz3r00t) <sub>&#64;dRz3r00t</sub> | **2** | 21 | <sub>Tripoli-Libya</sub> |
-| 495 | [هاشم محمد](https://github.com/hashmmohmed466-wq) <sub>&#64;hashmmohmed466-wq</sub> | **2** | 21 | <sub>Libia</sub> |
+| 493 | [هاشم محمد](https://github.com/hashmmohmed466-wq) <sub>&#64;hashmmohmed466-wq</sub> | **2** | 22 | <sub>Libia</sub> |
+| 494 | [Dante.24](https://github.com/Mohamed-Ly) <sub>&#64;Mohamed-Ly</sub> | **2** | 22 | <sub>Libya</sub> |
+| 495 | [Taha Fathallah](https://github.com/dRz3r00t) <sub>&#64;dRz3r00t</sub> | **2** | 21 | <sub>Tripoli-Libya</sub> |
 | 496 | [Saif Walid](https://github.com/saif-w) <sub>&#64;saif-w</sub> | **2** | 18 | <sub>Libya</sub> |
 | 497 | [Hasan](https://github.com/hasan21AP) <sub>&#64;hasan21AP</sub> | **2** | 16 | <sub>Libya, Misrataue</sub> |
 | 498 | [Abduarahman Bazena](https://github.com/abazena) <sub>&#64;abazena</sub> | **2** | 15 | <sub>Libya</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,352 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 93 of 108 in round 1.
+- **Location discovery:** term 96 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

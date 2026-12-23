@@ -1129,27 +1129,27 @@
 | 285 | [Ousmane Tomota](https://github.com/ousmanetomota) <sub>&#64;ousmanetomota</sub> | **16** | 14 | 0 | 0 | 0 |
 | 286 | [Youssef SAWADOGO](https://github.com/Youssef-Amine) <sub>&#64;Youssef-Amine</sub> | **16** | 12 | 0 | 0 | 0 |
 | 287 | [elrabtwine](https://github.com/GandemaAR) <sub>&#64;GandemaAR</sub> | **16** | 10 | 0 | 0 | 0 |
-| 288 | [Mr.Lassy](https://github.com/MrLassy) <sub>&#64;MrLassy</sub> | **15** | 14 | 0 | 0 | 0 |
-| 289 | [Mr SIMPORE](https://github.com/simporekhaled23) <sub>&#64;simporekhaled23</sub> | **15** | 14 | 0 | 0 | 0 |
-| 290 | [IDO Paul](https://github.com/paulido) <sub>&#64;paulido</sub> | **15** | 13 | 0 | 0 | 0 |
-| 291 | [zanre-hawa](https://github.com/zanrehawa7-commits) <sub>&#64;zanrehawa7-commits</sub> | **15** | 13 | 0 | 0 | 0 |
-| 292 | [Theodore DAMA](https://github.com/TheodoreDama) <sub>&#64;TheodoreDama</sub> | **15** | 12 | 0 | 0 | 0 |
-| 293 | [Thierry OUEDRAOGO](https://github.com/ThierryODG) <sub>&#64;ThierryODG</sub> | **15** | 12 | 0 | 0 | 0 |
+| 288 | [M. Kabir Koné](https://github.com/enokby) <sub>&#64;enokby</sub> | **16** | 1 | 0 | 0 | 0 |
+| 289 | [Mr.Lassy](https://github.com/MrLassy) <sub>&#64;MrLassy</sub> | **15** | 14 | 0 | 0 | 0 |
+| 290 | [Mr SIMPORE](https://github.com/simporekhaled23) <sub>&#64;simporekhaled23</sub> | **15** | 14 | 0 | 0 | 0 |
+| 291 | [IDO Paul](https://github.com/paulido) <sub>&#64;paulido</sub> | **15** | 13 | 0 | 0 | 0 |
+| 292 | [zanre-hawa](https://github.com/zanrehawa7-commits) <sub>&#64;zanrehawa7-commits</sub> | **15** | 13 | 0 | 0 | 0 |
+| 293 | [Theodore DAMA](https://github.com/TheodoreDama) <sub>&#64;TheodoreDama</sub> | **15** | 12 | 0 | 0 | 0 |
 | 294 | [Ibrahim](https://github.com/Ibrahim-tng) <sub>&#64;Ibrahim-tng</sub> | **15** | 12 | 0 | 0 | 0 |
 | 295 | [hilairesanou](https://github.com/hilairesanou) <sub>&#64;hilairesanou</sub> | **15** | 11 | 0 | 0 | 0 |
 | 296 | [Marcus Ouedraogo](https://github.com/Marcus7466) <sub>&#64;Marcus7466</sub> | **14** | 12 | 0 | 0 | 0 |
 | 297 | [Lassan Kabore](https://github.com/Klass2024) <sub>&#64;Klass2024</sub> | **14** | 11 | 0 | 0 | 0 |
 | 298 | [Kondaga Jean Christian 2e Jumeau](https://github.com/MrJeanChristian) <sub>&#64;MrJeanChristian</sub> | **14** | 10 | 0 | 0 | 0 |
 | 299 | [Nssourni Karwara](https://github.com/fasomotog2020-coder) <sub>&#64;fasomotog2020-coder</sub> | **14** | 8 | 1 | 0 | 0 |
-| 300 | [M. Kabir Koné](https://github.com/enokby) <sub>&#64;enokby</sub> | **14** | 0 | 0 | 0 | 0 |
-| 301 | [Sâaviel SOMDA](https://github.com/saavielsomda) <sub>&#64;saavielsomda</sub> | **13** | 12 | 0 | 0 | 0 |
-| 302 | [Sanguisso Kaled](https://github.com/KaledDev) <sub>&#64;KaledDev</sub> | **13** | 10 | 0 | 0 | 0 |
-| 303 | [CodeLord](https://github.com/johansedogo2) <sub>&#64;johansedogo2</sub> | **13** | 9 | 0 | 0 | 0 |
-| 304 | [RELWENDE JUSTIN OUEDRAOGO](https://github.com/rjustino14) <sub>&#64;rjustino14</sub> | **13** | 9 | 0 | 0 | 2 |
-| 305 | [Adama KO](https://github.com/adamako) <sub>&#64;adamako</sub> | **13** | 8 | 0 | 1 | 0 |
-| 306 | [BAZIE BENOIT](https://github.com/benbazie) <sub>&#64;benbazie</sub> | **13** | 8 | 0 | 0 | 0 |
-| 307 | [Infinity WAB](https://github.com/InfinityWAB) <sub>&#64;InfinityWAB</sub> | **13** | 6 | 0 | 0 | 0 |
-| 308 | [Kombassere isi la flamme](https://github.com/ScrApErxeb) <sub>&#64;ScrApErxeb</sub> | **13** | 5 | 1 | 0 | 0 |
+| 300 | [Sâaviel SOMDA](https://github.com/saavielsomda) <sub>&#64;saavielsomda</sub> | **13** | 12 | 0 | 0 | 0 |
+| 301 | [Sanguisso Kaled](https://github.com/KaledDev) <sub>&#64;KaledDev</sub> | **13** | 10 | 0 | 0 | 0 |
+| 302 | [CodeLord](https://github.com/johansedogo2) <sub>&#64;johansedogo2</sub> | **13** | 9 | 0 | 0 | 0 |
+| 303 | [RELWENDE JUSTIN OUEDRAOGO](https://github.com/rjustino14) <sub>&#64;rjustino14</sub> | **13** | 9 | 0 | 0 | 2 |
+| 304 | [Adama KO](https://github.com/adamako) <sub>&#64;adamako</sub> | **13** | 8 | 0 | 1 | 0 |
+| 305 | [BAZIE BENOIT](https://github.com/benbazie) <sub>&#64;benbazie</sub> | **13** | 8 | 0 | 0 | 0 |
+| 306 | [Infinity WAB](https://github.com/InfinityWAB) <sub>&#64;InfinityWAB</sub> | **13** | 6 | 0 | 0 | 0 |
+| 307 | [Kombassere isi la flamme](https://github.com/ScrApErxeb) <sub>&#64;ScrApErxeb</sub> | **13** | 5 | 1 | 0 | 0 |
+| 308 | [Thierry OUEDRAOGO](https://github.com/ThierryODG) <sub>&#64;ThierryODG</sub> | **12** | 9 | 0 | 0 | 0 |
 | 309 | [Diyaodine OUEDRAOGO](https://github.com/diyaodg) <sub>&#64;diyaodg</sub> | **12** | 9 | 0 | 0 | 0 |
 | 310 | [Faisale](https://github.com/Litlewiz) <sub>&#64;Litlewiz</sub> | **12** | 9 | 0 | 0 | 0 |
 | 311 | [mahamanwarsoulaoualizeinab-svg](https://github.com/mahamanwarsoulaoualizeinab-svg) <sub>&#64;mahamanwarsoulaoualizeinab-svg</sub> | **12** | 9 | 0 | 0 | 0 |

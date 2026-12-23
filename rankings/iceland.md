@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 750</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/island-is.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/island-is/island.is"><b>island-is/island.is</b></a><br><sub>Monorepo for Iceland&#39;s digital services.</sub></td>
 <td align="right"><b>445</b></td>
-<td align="right">76</td>
+<td align="right">77</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/klimeryk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klimeryk/recalendar.js"><b>klimeryk/recalendar.js</b></a><br><sub>ReCalendar - create your personalized calendar PDF for ReMarkable tablets</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">107</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><img src="https://github.com/Mr-Bossman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mr-Bossman/pi-pico2-linux"><b>Mr-Bossman/pi-pico2-linux</b></a><br><sub>RISC-V linux on the raspberry pi pico 2</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">42</td>
 <td>C</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><img src="https://github.com/klimeryk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/klimeryk/recalendar.js"><b>klimeryk/recalendar.js</b></a><br><sub>ReCalendar - create your personalized calendar PDF for ReMarkable tablets</sub></td>
+<td align="right"><b>426</b></td>
+<td align="right">107</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">46</td>

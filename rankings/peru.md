@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 829</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -271,7 +271,7 @@
 <td align="right">36</td>
 <td><img src="https://github.com/jpsca.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jpsca/jinjax"><b>jpsca/jinjax</b></a><br><sub>Server-Side Components with Jinja</sub></td>
 <td align="right"><b>433</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 854</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 859</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,24 +556,24 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/Electry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Electry/VitaGrafix"><b>Electry/VitaGrafix</b></a><br><sub>VitaGrafix - taiHEN plugin that allows you to change resolution and FPS cap of PS Vita games</sub></td>
+<td align="right"><b>450</b></td>
+<td align="right">25</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/RobiNN1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RobiNN1/phpCacheAdmin"><b>RobiNN1/phpCacheAdmin</b></a><br><sub>Web GUI for managing Redis, Memcached, APCu, OPCache and Realpath with data management.</sub></td>
-<td align="right"><b>451</b></td>
+<td align="right"><b>450</b></td>
 <td align="right">20</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/AndraxDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndraxDev/speak-gpt"><b>AndraxDev/speak-gpt</b></a><br><sub>Your personal voice assistant based on OpenAI ChatGPT.</sub></td>
 <td align="right"><b>449</b></td>
 <td align="right">80</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/Electry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Electry/VitaGrafix"><b>Electry/VitaGrafix</b></a><br><sub>VitaGrafix - taiHEN plugin that allows you to change resolution and FPS cap of PS Vita games</sub></td>
-<td align="right"><b>449</b></td>
-<td align="right">25</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><img src="https://github.com/ChmaraX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChmaraX/herdr-nvim"><b>ChmaraX/herdr-nvim</b></a><br><sub>Neovim, fully integrated into your herdr workspace</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>424</b></td>
 <td align="right">64</td>
 <td>Rust</td>
 </tr>

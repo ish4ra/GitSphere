@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/Lomien007"><img src="https://avatars.githubusercontent.com/u/64428641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lomien007"><b>Roman Hudec</b></a><br><sub>&#64;Lomien007</sub></td>
-<td align="right"><b>687</b></td>
+<td align="right"><b>685</b></td>
 <td align="right">30</td>
 <td><sub>Brno, Czech Republic</sub></td>
 </tr>

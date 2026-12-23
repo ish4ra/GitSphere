@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 875</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kenya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 879</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/SilvaTechB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SilvaTechB/silva-md-bot"><b>SilvaTechB/silva-md-bot</b></a><br><sub>Silva MD Bot is a smart tool that enhances your WhatsApp experience by automating interactions and offering useful feat…</sub></td>
 <td align="right"><b>435</b></td>
-<td align="right">1,937</td>
+<td align="right">1,939</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 794</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/lalabuy948.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lalabuy948/PhoenixAnalytics"><b>lalabuy948/PhoenixAnalytics</b></a><br><sub>📊 Plug and play analytics for Phoenix applications.</sub></td>
-<td align="right"><b>456</b></td>
+<td align="right"><b>455</b></td>
 <td align="right">26</td>
 <td>Elixir</td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/SvenGDK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvenGDK/PS-Multi-Tools"><b>SvenGDK/PS-Multi-Tools</b></a><br><sub>Backup manager with utilities for PS1, PS2, PSX (DVR), PS3, PS4, PS5, PSP &amp; PS Vita, containing downloads for homebrew,…</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>437</b></td>
 <td align="right">29</td>
 <td>C#</td>
 </tr>
@@ -750,7 +750,7 @@
 | Pascal | 2 | ▊ | 634 | #43 <a href="https://github.com/hgourvest/superobject">hgourvest/superobject</a> |
 | Dockerfile | 2 | ▊ | 515 | #53 <a href="https://github.com/qdm12/godevcontainer">qdm12/godevcontainer</a> |
 | PowerShell | 1 | ▍ | 593 | #24 <a href="https://github.com/kmkz/Pentesting">kmkz/Pentesting</a> |
-| Elixir | 1 | ▍ | 456 | #29 <a href="https://github.com/lalabuy948/PhoenixAnalytics">lalabuy948/PhoenixAnalytics</a> |
+| Elixir | 1 | ▍ | 455 | #29 <a href="https://github.com/lalabuy948/PhoenixAnalytics">lalabuy948/PhoenixAnalytics</a> |
 | Solidity | 1 | ▍ | 269 | #58 <a href="https://github.com/TokenySolutions/T-REX">TokenySolutions/T-REX</a> |
 | Visual Basic .NET | 1 | ▍ | 216 | #75 <a href="https://github.com/SvenGDK/XboxMediaUSB">SvenGDK/XboxMediaUSB</a> |
 | Svelte | 1 | ▍ | 214 | #78 <a href="https://github.com/ticruz38/svelte-sheets">ticruz38/svelte-sheets</a> |
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 163 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 36 of 144 in round 1.
+- **Location discovery:** term 39 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

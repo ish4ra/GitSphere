@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 795</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/the-coder-o"><img src="https://avatars.githubusercontent.com/u/115723431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-coder-o"><b>The Coder 🧑🏼💻</b></a><br><sub>&#64;the-coder-o</sub></td>
-<td align="right"><b>830</b></td>
+<td align="right"><b>827</b></td>
 <td align="right">59</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
@@ -830,7 +830,7 @@
 | 196 | [Shaykhnazar](https://github.com/Shaykhnazar) <sub>&#64;Shaykhnazar</sub> | **65** | 55 | <sub>Uzbekistan</sub> |
 | 197 | [Abdulatifkon](https://github.com/abdulatifkhan) <sub>&#64;abdulatifkhan</sub> | **65** | 54 | <sub>Tashkent, Uzbekistan</sub> |
 | 198 | [Behzod Halil](https://github.com/behzodhalil) <sub>&#64;behzodhalil</sub> | **65** | 31 | <sub>Uzbekistan</sub> |
-| 199 | [Tohirjon](https://github.com/Tohirjon-Odilov) <sub>&#64;Tohirjon-Odilov</sub> | **64** | 118 | <sub>Uzbekistan, Andijon, Shahrixon</sub> |
+| 199 | [Tohirjon](https://github.com/Tohirjon-Odilov) <sub>&#64;Tohirjon-Odilov</sub> | **64** | 120 | <sub>Uzbekistan, Andijon, Shahrixon</sub> |
 | 200 | [Shakhruz Ashot Ashirov](https://github.com/shakhruz) <sub>&#64;shakhruz</sub> | **64** | 98 | <sub>Tashkent, Uzbekistan</sub> |
 | 201 | [Muhammadxon Najimov](https://github.com/najimovs) <sub>&#64;najimovs</sub> | **64** | 69 | <sub>Tashkent, Uzbekistan</sub> |
 | 202 | [Muhammad Siddiq](https://github.com/Muhammadsiddiq-code) <sub>&#64;Muhammadsiddiq-code</sub> | **63** | 49 | <sub>Uzbekistan, Namangan</sub> |

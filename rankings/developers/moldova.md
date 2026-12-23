@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 733</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 737</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -778,7 +778,7 @@
 | 144 | [Alex Culeva](https://github.com/S2dentik) <sub>&#64;S2dentik</sub> | **20** | 35 | <sub>Chisinau, Moldova</sub> |
 | 145 | [jackfreeman8754](https://github.com/jackfreeman8754) <sub>&#64;jackfreeman8754</sub> | **20** | 22 | <sub>Moldova</sub> |
 | 146 | [Oleg Gheorghita](https://github.com/ogheo) <sub>&#64;ogheo</sub> | **20** | 2 | <sub>Moldova, Chisinau</sub> |
-| 147 | [Sorin Gore](https://github.com/soringoredev) <sub>&#64;soringoredev</sub> | **19** | 440 | <sub>Moldova, Chisinau</sub> |
+| 147 | [Sorin Gore](https://github.com/soringoredev) <sub>&#64;soringoredev</sub> | **19** | 442 | <sub>Moldova, Chisinau</sub> |
 | 148 | [Xenilae](https://github.com/costiucigor) <sub>&#64;costiucigor</sub> | **19** | 68 | <sub>Chișinău</sub> |
 | 149 | [Alexandr Ivanov](https://github.com/ardabada) <sub>&#64;ardabada</sub> | **19** | 26 | <sub>Moldova, Chisinau</sub> |
 | 150 | [MrCrowley21](https://github.com/MrCrowley21) <sub>&#64;MrCrowley21</sub> | **19** | 24 | <sub>Chişinău, Moldova</sub> |
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,959 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 48 of 126 in round 2.
+- **Location discovery:** term 51 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

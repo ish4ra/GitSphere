@@ -243,9 +243,9 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Mitchell-Travis"><img src="https://avatars.githubusercontent.com/u/56160381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mitchell-Travis"><b>Mitchell Sherman</b></a><br><sub>&#64;Mitchell-Travis · 0 followers</sub></td>
-<td align="right"><b>183</b></td>
+<td align="right"><b>184</b></td>
 <td align="right">179</td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -404,15 +404,6 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/liberianastronomicalsociety-prog"><img src="https://avatars.githubusercontent.com/u/228699167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liberianastronomicalsociety-prog"><b>Liberian Astronomical Society</b></a><br><sub>&#64;liberianastronomicalsociety-prog · 0 followers</sub></td>
-<td align="right"><b>101</b></td>
-<td align="right">99</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/Stephenparteh"><img src="https://avatars.githubusercontent.com/u/138071179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stephenparteh"><b>Stephen Parteh</b></a><br><sub>&#64;Stephenparteh · 3 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">96</td>
@@ -421,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Philip-Bargin"><img src="https://avatars.githubusercontent.com/u/18030541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Philip-Bargin"><b>Philip Bargin Jr.</b></a><br><sub>&#64;Philip-Bargin · 1 followers</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">85</td>
@@ -430,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><a href="https://github.com/Big-Logic"><img src="https://avatars.githubusercontent.com/u/96799441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Big-Logic"><b>Alfred Ngwayah</b></a><br><sub>&#64;Big-Logic · 2 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">50</td>
@@ -439,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/smirnovrv"><img src="https://avatars.githubusercontent.com/u/100464986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smirnovrv"><b>Смирнов Роман</b></a><br><sub>&#64;smirnovrv · 1 followers</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">64</td>
@@ -448,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/MorganTheTechEthusiast"><img src="https://avatars.githubusercontent.com/u/125667119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MorganTheTechEthusiast"><b>James Anointed Morgan Jr.</b></a><br><sub>&#64;MorganTheTechEthusiast · 23 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">86</td>
@@ -457,11 +448,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Linchords"><img src="https://avatars.githubusercontent.com/u/130674765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Linchords"><b>Lincoln M. Bayusie</b></a><br><sub>&#64;Linchords · 0 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">83</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/liberianastronomicalsociety-prog"><img src="https://avatars.githubusercontent.com/u/228699167?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/liberianastronomicalsociety-prog"><b>Liberian Astronomical Society</b></a><br><sub>&#64;liberianastronomicalsociety-prog · 0 followers</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">83</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1232,7 +1232,7 @@
 | 7 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **65** | #7 |
 | 8 | [Carlos Talavera](https://github.com/Carlostala04) <sub>&#64;Carlostala04</sub> | **52** | #3 |
 | 9 | [Armando José Solís Villegas](https://github.com/armandosolisvillegas-max) <sub>&#64;armandosolisvillegas-max</sub> | **41** | #22 |
-| 10 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **36** | #46 |
+| 10 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **36** | #45 |
 
 </details>
 
@@ -1247,7 +1247,7 @@
 | 4 | [Liberia AI](https://github.com/Sellpayliberia) <sub>&#64;Sellpayliberia</sub> | **4** | #169 |
 | 5 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **3** | #10 |
 | 6 | [Prince M Gbolon](https://github.com/princegbolon3-debu) <sub>&#64;princegbolon3-debu</sub> | **2** | #75 |
-| 7 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **1** | #46 |
+| 7 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **1** | #45 |
 | 8 | [Samuel Y. Kieh](https://github.com/kieh570) <sub>&#64;kieh570</sub> | **1** | #114 |
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 716</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,31 +682,31 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenGoncalves"><b>Keven Gonçalves</b></a><br><sub>&#64;KevenGoncalves</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">84</td>
-<td><sub>Beira, Sofala, Mozambique</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><a href="https://github.com/Mirona-96"><img src="https://avatars.githubusercontent.com/u/99737578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirona-96"><b>Elton Mirona</b></a><br><sub>&#64;Mirona-96</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">33</td>
 <td><sub>Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/emjunior258"><img src="https://avatars.githubusercontent.com/u/7803333?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emjunior258"><b>Mário Júnior</b></a><br><sub>&#64;emjunior258</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">22</td>
 <td><sub>Maputo</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/RichaldoElias"><img src="https://avatars.githubusercontent.com/u/33977992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichaldoElias"><b>Richaldo Elias</b></a><br><sub>&#64;RichaldoElias</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">4</td>
 <td><sub>Mozambique</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/KevenGoncalves"><img src="https://avatars.githubusercontent.com/u/80492657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KevenGoncalves"><b>Keven Gonçalves</b></a><br><sub>&#64;KevenGoncalves</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">84</td>
+<td><sub>Beira, Sofala, Mozambique</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,890 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 46 of 92 in round 1.
+- Organizations are excluded. 1,892 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 49 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

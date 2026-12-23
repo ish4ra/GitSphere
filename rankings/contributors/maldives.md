@@ -881,7 +881,7 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/hucenrixan"><img src="https://avatars.githubusercontent.com/u/87127523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hucenrixan"><b>Hussain Rizan ( EMP)</b></a><br><sub>&#64;hucenrixan · 2 followers</sub></td>
+<td><a href="https://github.com/hucenrixan"><img src="https://avatars.githubusercontent.com/u/87127523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hucenrixan"><b>Hussain Rizan ( EMP)</b></a><br><sub>&#64;hucenrixan · 3 followers</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">59</td>
 <td align="right">0</td>

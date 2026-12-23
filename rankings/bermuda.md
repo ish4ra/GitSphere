@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/DesktopECHO.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DesktopECHO/Pi-Hole-for-WSL1"><b>DesktopECHO/Pi-Hole-for-WSL1</b></a><br><sub>Ad-blocking DNS server for Windows • Unbound pre-configured • Deploy in minutes • Does not require hypervisor or docker</sub></td>
-<td align="right"><b>442</b></td>
+<td align="right"><b>443</b></td>
 <td align="right">64</td>
 <td>Batchfile</td>
 </tr>

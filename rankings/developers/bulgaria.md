@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 931</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 938</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/mitkox"><img src="https://avatars.githubusercontent.com/u/43349905?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitkox"><b>Mitko Vasilev</b></a><br><sub>&#64;mitkox</sub></td>
 <td align="right"><b>608</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
 <tr>
@@ -1369,7 +1369,7 @@
 | 719 | [Nataliya Bogdanova](https://github.com/nataliyabogdanova) <sub>&#64;nataliyabogdanova</sub> | **33** | 8 | <sub>Varna, Bulgaria</sub> |
 | 720 | [H. Nikolova](https://github.com/helavolokin) <sub>&#64;helavolokin</sub> | **33** | 0 | <sub>Sofia, Bulgaria</sub> |
 | 721 | [Dmitri Livotov](https://github.com/livotov) <sub>&#64;livotov</sub> | **32** | 126 | <sub>Varna, Bulgaria</sub> |
-| 722 | [Manol.](https://github.com/man0l) <sub>&#64;man0l</sub> | **32** | 86 | <sub>Bulgaria, Sofia</sub> |
+| 722 | [Manol.](https://github.com/man0l) <sub>&#64;man0l</sub> | **32** | 87 | <sub>Bulgaria, Sofia</sub> |
 | 723 | [Tsvetelin Petkov](https://github.com/cnpdev) <sub>&#64;cnpdev</sub> | **32** | 82 | <sub>Sofia, Bulgaria</sub> |
 | 724 | [Harry G](https://github.com/harrygg) <sub>&#64;harrygg</sub> | **32** | 63 | <sub>Bulgaria</sub> |
 | 725 | [Nedko Hristov](https://github.com/NedkoHristov) <sub>&#64;NedkoHristov</sub> | **32** | 53 | <sub>Varna, Bulgaria</sub> |

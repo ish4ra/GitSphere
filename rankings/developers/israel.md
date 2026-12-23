@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 956</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 959</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/szabgab"><img src="https://avatars.githubusercontent.com/u/48833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szabgab"><b>Gábor Szabó</b></a><br><sub>&#64;szabgab</sub></td>
-<td align="right"><b>740</b></td>
+<td align="right"><b>741</b></td>
 <td align="right">1,158</td>
 <td><sub>Modiin, Israel</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/avikivity"><img src="https://avatars.githubusercontent.com/u/1017210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avikivity"><b>Avi Kivity</b></a><br><sub>&#64;avikivity</sub></td>
-<td align="right"><b>618</b></td>
+<td align="right"><b>619</b></td>
 <td align="right">69</td>
 <td><sub>Herzliya</sub></td>
 </tr>
@@ -682,24 +682,24 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/rubenhassid1"><img src="https://avatars.githubusercontent.com/u/125911358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenhassid1"><b>ruben hassid</b></a><br><sub>&#64;rubenhassid1</sub></td>
+<td align="right"><b>231</b></td>
+<td align="right">18</td>
+<td><sub>tel aviv, israel</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/eranif"><img src="https://avatars.githubusercontent.com/u/3677711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eranif"><b>Eran Ifrah</b></a><br><sub>&#64;eranif</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">45</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/AliAsadi"><img src="https://avatars.githubusercontent.com/u/20803775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AliAsadi"><b>Ali Asadi</b></a><br><sub>&#64;AliAsadi</sub></td>
 <td align="right"><b>228</b></td>
 <td align="right">14</td>
 <td><sub>Tel Aviv, Israel</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
-<td><a href="https://github.com/rubenhassid1"><img src="https://avatars.githubusercontent.com/u/125911358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenhassid1"><b>ruben hassid</b></a><br><sub>&#64;rubenhassid1</sub></td>
-<td align="right"><b>227</b></td>
-<td align="right">18</td>
-<td><sub>tel aviv, israel</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -1538,7 +1538,7 @@
 | 880 | [Boaz Bechar](https://github.com/boazeb) <sub>&#64;boazeb</sub> | **32** | 0 | <sub>Tel Aviv</sub> |
 | 881 | [Guy Kahlon](https://github.com/GuyKahlon) <sub>&#64;GuyKahlon</sub> | **32** | 0 | <sub>Tel Aviv</sub> |
 | 882 | [yuvallanger](https://github.com/yuvallanger) <sub>&#64;yuvallanger</sub> | **31** | 147 | <sub>Israel</sub> |
-| 883 | [Israel Fruchter](https://github.com/fruch) <sub>&#64;fruch</sub> | **31** | 139 | <sub>Zufim, Israel</sub> |
+| 883 | [Israel Fruchter](https://github.com/fruch) <sub>&#64;fruch</sub> | **31** | 140 | <sub>Zufim, Israel</sub> |
 | 884 | [Noa Yarin Levi](https://github.com/noaYarin) <sub>&#64;noaYarin</sub> | **31** | 93 | <sub>Israel</sub> |
 | 885 | [Roy Asraf](https://github.com/roy-asraf1) <sub>&#64;roy-asraf1</sub> | **31** | 78 | <sub>Ness Building, 7 HaPnina St., R…</sub> |
 | 886 | [Jonathan Geiger](https://github.com/geiger01) <sub>&#64;geiger01</sub> | **31** | 72 | <sub>Israel</sub> |

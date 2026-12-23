@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 889</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 895</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -925,7 +925,7 @@
 | 283 | [Walter Rosero](https://github.com/walterroseroec) <sub>&#64;walterroseroec</sub> | **26** | 14 | <sub>Ecuador, Guayaquil</sub> |
 | 284 | [José Luis Tanicuchí Cadena](https://github.com/Josluistanic) <sub>&#64;Josluistanic</sub> | **26** | 10 | <sub>Ecuador</sub> |
 | 285 | [Michael Moncayo](https://github.com/Moncayo1329) <sub>&#64;Moncayo1329</sub> | **25** | 117 | <sub>Ecuador</sub> |
-| 286 | [Kevin David](https://github.com/Asuskf) <sub>&#64;Asuskf</sub> | **25** | 106 | <sub>Ecuador</sub> |
+| 286 | [Kevin David](https://github.com/Asuskf) <sub>&#64;Asuskf</sub> | **25** | 107 | <sub>Ecuador</sub> |
 | 287 | [Cristian Pisco](https://github.com/metacris93) <sub>&#64;metacris93</sub> | **25** | 103 | <sub>Guayaquil, Ecuador</sub> |
 | 288 | [José Miguel](https://github.com/Zezenta) <sub>&#64;Zezenta</sub> | **25** | 58 | <sub>Ecuador</sub> |
 | 289 | [Andres Coello Goyes](https://github.com/GandresCoello18) <sub>&#64;GandresCoello18</sub> | **25** | 43 | <sub>Ambato, Ecuador</sub> |

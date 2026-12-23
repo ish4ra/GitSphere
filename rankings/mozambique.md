@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 716</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mozambique.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/KevenGoncalves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KevenGoncalves/lig"><b>KevenGoncalves/lig</b></a><br><sub>IDE-style autocomplete for your terminal on macOS, Linux and Windows.</sub></td>
-<td align="right"><b>433</b></td>
+<td align="right"><b>434</b></td>
 <td align="right">25</td>
 <td>Rust</td>
 </tr>
@@ -740,7 +740,7 @@
 | Python | 8 | █████▉ | 679 | #3 <a href="https://github.com/americo/sqlifinder">americo/sqlifinder</a> |
 | No language detected | 8 | █████▉ | 171 | #20 <a href="https://github.com/PauloPhagula/awesome-mpesa">PauloPhagula/awesome-mpesa</a> |
 | Java | 8 | █████▉ | 143 | #26 <a href="https://github.com/paymentsds/mpesa-java-sdk">paymentsds/mpesa-java-sdk</a> |
-| Rust | 4 | ██▉ | 475 | #2 <a href="https://github.com/KevenGoncalves/lig">KevenGoncalves/lig</a> |
+| Rust | 4 | ██▉ | 476 | #2 <a href="https://github.com/KevenGoncalves/lig">KevenGoncalves/lig</a> |
 | C# | 3 | ██▏ | 192 | #5 <a href="https://github.com/kezerocom/Netly">kezerocom/Netly</a> |
 | Kotlin | 3 | ██▏ | 67 | #27 <a href="https://github.com/doilio/Dowy">doilio/Dowy</a> |
 | Dart | 3 | ██▏ | 48 | #48 <a href="https://github.com/realrgt/mpesa_sdk_dart">realrgt/mpesa&#95;sdk&#95;dart</a> |
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
 - 71 multi-repository owners are queued for expansion.
-- **Location discovery:** term 46 of 92 in round 1.
+- **Location discovery:** term 49 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

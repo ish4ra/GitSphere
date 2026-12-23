@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/redianmarku"><img src="https://avatars.githubusercontent.com/u/42848358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/redianmarku"><b>Redian</b></a><br><sub>&#64;redianmarku</sub></td>
-<td align="right"><b>781</b></td>
+<td align="right"><b>780</b></td>
 <td align="right">108</td>
 <td><sub>Albania</sub></td>
 </tr>
@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/Zatvobor"><img src="https://avatars.githubusercontent.com/u/69053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zatvobor"><b>O.Z11I</b></a><br><sub>&#64;Zatvobor</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">0</td>
-<td><sub>CET</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/EndiMimini"><img src="https://avatars.githubusercontent.com/u/80917936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EndiMimini"><b>Endi Mimini</b></a><br><sub>&#64;EndiMimini</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">54</td>
 <td><sub>Tirana, Albania</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
+<td><a href="https://github.com/Zatvobor"><img src="https://avatars.githubusercontent.com/u/69053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zatvobor"><b>O.Z11I</b></a><br><sub>&#64;Zatvobor</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">0</td>
+<td><sub>CET</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>

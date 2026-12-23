@@ -270,29 +270,29 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/iDigitalFlame"><img src="https://avatars.githubusercontent.com/u/12568617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iDigitalFlame"><b>iDigitalFlame</b></a><br><sub>&#64;iDigitalFlame · 86 followers</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">163</td>
-<td align="right">1</td>
+<td align="right"><b>141</b></td>
+<td align="right">139</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/agniv-the-marker"><img src="https://avatars.githubusercontent.com/u/54725025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agniv-the-marker"><b>agniv sarkar</b></a><br><sub>&#64;agniv-the-marker · 37 followers</sub></td>
-<td align="right"><b>144</b></td>
-<td align="right">110</td>
-<td align="right">26</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">30</td>
 <td><a href="https://github.com/aquacash5"><img src="https://avatars.githubusercontent.com/u/10753165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aquacash5"><b>Kyle Bloom</b></a><br><sub>&#64;aquacash5 · 40 followers</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">95</td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">6</td>
+</tr>
+<tr>
+<td align="right">30</td>
+<td><a href="https://github.com/agniv-the-marker"><img src="https://avatars.githubusercontent.com/u/54725025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agniv-the-marker"><b>agniv sarkar</b></a><br><sub>&#64;agniv-the-marker · 37 followers</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">95</td>
+<td align="right">26</td>
+<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">31</td>
@@ -1012,7 +1012,7 @@
 | 6 | [Maycon Douglas](https://github.com/mayconht) <sub>&#64;mayconht</sub> | **2** | #46 |
 | 7 | [Artem Loenko](https://github.com/dive) <sub>&#64;dive</sub> | **1** | #16 |
 | 8 | [Dominic Hubble](https://github.com/dominichubble) <sub>&#64;dominichubble</sub> | **1** | #19 |
-| 9 | [agniv sarkar](https://github.com/agniv-the-marker) <sub>&#64;agniv-the-marker</sub> | **1** | #29 |
+| 9 | [agniv sarkar](https://github.com/agniv-the-marker) <sub>&#64;agniv-the-marker</sub> | **1** | #30 |
 | 10 | [Stephen Armstrong](https://github.com/industrian) <sub>&#64;industrian</sub> | **1** | #67 |
 
 </details>

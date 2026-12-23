@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/imthatgin"><img src="https://avatars.githubusercontent.com/u/4886476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imthatgin"><b>gin</b></a><br><sub>&#64;imthatgin</sub></td>
 <td align="right"><b>14</b></td>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><sub>Bhutan</sub></td>
 </tr>
 <tr>
@@ -752,8 +752,8 @@
 | 118 | [Sonam Wangchuk](https://github.com/SonamWangchuk77jr) <sub>&#64;SonamWangchuk77jr</sub> | **4** | 9 | <sub>Thimphu</sub> |
 | 119 | [Budha Kumar Rai](https://github.com/Buddhaa97) <sub>&#64;Buddhaa97</sub> | **4** | 8 | <sub>Bhutan</sub> |
 | 120 | [B+DeePee](https://github.com/DorjiPhuntsho) <sub>&#64;DorjiPhuntsho</sub> | **4** | 8 | <sub>Bhutan</sub> |
-| 121 | [Ngawang Dorji](https://github.com/NovaIsCoding) <sub>&#64;NovaIsCoding</sub> | **4** | 7 | <sub>Thimphu, Bhutan</sub> |
-| 122 | [Singye Dorji](https://github.com/singye3) <sub>&#64;singye3</sub> | **4** | 7 | <sub>Thimphu, Bhutan</sub> |
+| 121 | [Singye Dorji](https://github.com/singye3) <sub>&#64;singye3</sub> | **4** | 8 | <sub>Thimphu, Bhutan</sub> |
+| 122 | [Ngawang Dorji](https://github.com/NovaIsCoding) <sub>&#64;NovaIsCoding</sub> | **4** | 7 | <sub>Thimphu, Bhutan</sub> |
 | 123 | [Dawa Tshering](https://github.com/DawaT) <sub>&#64;DawaT</sub> | **4** | 4 | <sub>Thimphu, Bhutan</sub> |
 | 124 | [PemaNamgay](https://github.com/PemaNam) <sub>&#64;PemaNam</sub> | **4** | 2 | <sub>Thimphu, Bhutan</sub> |
 | 125 | [Karma Chhoning Pelmo](https://github.com/karmaPelmo) <sub>&#64;karmaPelmo</sub> | **4** | 1 | <sub>Thimphu</sub> |

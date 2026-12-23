@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 750</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 755</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/eggchann"><img src="https://avatars.githubusercontent.com/u/228252054?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eggchann"><b>eggchann</b></a><br><sub>&#64;eggchann</sub></td>
-<td align="right"><b>812</b></td>
+<td align="right"><b>811</b></td>
 <td align="right">0</td>
 <td><sub>docks / party island / pmoon area</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/cola-addict"><img src="https://avatars.githubusercontent.com/u/231642402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cola-addict"><b>‧₊˚ ᕼᗩᑎᗩKO-Kᑌᑎ ˚₊‧ ౨ৎ ˚₊‧꒰ა❤︎໒꒱ ‧₊˚ ౨ৎ</b></a><br><sub>&#64;cola-addict</sub></td>
-<td align="right"><b>615</b></td>
+<td align="right"><b>614</b></td>
 <td align="right">1</td>
 <td><sub>➟ Im mostly on my island, though every now and…</sub></td>
 </tr>
@@ -1612,7 +1612,7 @@
 | 954 | [di](https://github.com/diwang01) <sub>&#64;diwang01</sub> | **6** | 118 | <sub>Iceland</sub> |
 | 955 | [Bjarki Rafn Gudmundsson](https://github.com/bjarkirafn) <sub>&#64;bjarkirafn</sub> | **6** | 86 | <sub>Iceland</sub> |
 | 956 | [Guðmundur Óli](https://github.com/gudmunduro) <sub>&#64;gudmunduro</sub> | **6** | 82 | <sub>Iceland</sub> |
-| 957 | [Throstur](https://github.com/ThrosturX) <sub>&#64;ThrosturX</sub> | **6** | 45 | <sub>Iceland</sub> |
+| 957 | [Throstur](https://github.com/ThrosturX) <sub>&#64;ThrosturX</sub> | **6** | 46 | <sub>Iceland</sub> |
 | 958 | [Fuad Poroshtica](https://github.com/FuadPoroshtica) <sub>&#64;FuadPoroshtica</sub> | **6** | 44 | <sub>Iceland</sub> |
 | 959 | [Kristján O. Ragnarsson](https://github.com/Kristjan-O-Ragnarsson) <sub>&#64;Kristjan-O-Ragnarsson</sub> | **6** | 43 | <sub>Iceland</sub> |
 | 960 | [Holmar Karl](https://github.com/holmar18) <sub>&#64;holmar18</sub> | **6** | 40 | <sub>Iceland</sub> |

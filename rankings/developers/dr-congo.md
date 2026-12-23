@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 848</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1188,13 +1188,13 @@
 | 538 | [emma panza](https://github.com/emma-panza45) <sub>&#64;emma-panza45</sub> | **4** | 5 | <sub>DRC, goma</sub> |
 | 539 | [hackux](https://github.com/HACKUX) <sub>&#64;HACKUX</sub> | **4** | 5 | <sub>Kinshasa</sub> |
 | 540 | [Ray-kambandje](https://github.com/Raykambandje) <sub>&#64;Raykambandje</sub> | **4** | 5 | <sub>République démocratique du Cong…</sub> |
-| 541 | [Benjamin Huruma](https://github.com/BenHuruma) <sub>&#64;BenHuruma</sub> | **4** | 4 | <sub>Goma, République démocratique d…</sub> |
-| 542 | [Espace-Esis](https://github.com/Espace-Esis) <sub>&#64;Espace-Esis</sub> | **4** | 4 | <sub>Ecole Supérieure d&#39;Informatique…</sub> |
-| 543 | [Wanabiso.](https://github.com/glonaldo70) <sub>&#64;glonaldo70</sub> | **4** | 4 | <sub>kinshasa, Rdc</sub> |
-| 544 | [Jeremy Siviholya](https://github.com/JeremySiviholya) <sub>&#64;JeremySiviholya</sub> | **4** | 4 | <sub>Goma Drc</sub> |
-| 545 | [mickngandu](https://github.com/mickngandu) <sub>&#64;mickngandu</sub> | **4** | 4 | <sub>KOLWEZI,lualaba</sub> |
-| 546 | [mukendi&#95;david](https://github.com/mukendi-david) <sub>&#64;mukendi-david</sub> | **4** | 4 | <sub>RD Congo, Kinshasa</sub> |
-| 547 | [robohie](https://github.com/robohie) <sub>&#64;robohie</sub> | **4** | 4 | <sub>Kinshasa</sub> |
+| 541 | [robohie](https://github.com/robohie) <sub>&#64;robohie</sub> | **4** | 5 | <sub>Kinshasa</sub> |
+| 542 | [Benjamin Huruma](https://github.com/BenHuruma) <sub>&#64;BenHuruma</sub> | **4** | 4 | <sub>Goma, République démocratique d…</sub> |
+| 543 | [Espace-Esis](https://github.com/Espace-Esis) <sub>&#64;Espace-Esis</sub> | **4** | 4 | <sub>Ecole Supérieure d&#39;Informatique…</sub> |
+| 544 | [Wanabiso.](https://github.com/glonaldo70) <sub>&#64;glonaldo70</sub> | **4** | 4 | <sub>kinshasa, Rdc</sub> |
+| 545 | [Jeremy Siviholya](https://github.com/JeremySiviholya) <sub>&#64;JeremySiviholya</sub> | **4** | 4 | <sub>Goma Drc</sub> |
+| 546 | [mickngandu](https://github.com/mickngandu) <sub>&#64;mickngandu</sub> | **4** | 4 | <sub>KOLWEZI,lualaba</sub> |
+| 547 | [mukendi&#95;david](https://github.com/mukendi-david) <sub>&#64;mukendi-david</sub> | **4** | 4 | <sub>RD Congo, Kinshasa</sub> |
 | 548 | [MESSENGER LORD BAMBA](https://github.com/Triplebourgeois) <sub>&#64;Triplebourgeois</sub> | **4** | 4 | <sub>Kinshasa, Congo Democratic Repu…</sub> |
 | 549 | [Marc KABEMBA](https://github.com/velis913) <sub>&#64;velis913</sub> | **4** | 4 | <sub>Kisangani, RDCongo</sub> |
 | 550 | [hero&#39;s ileko](https://github.com/chainz515) <sub>&#64;chainz515</sub> | **4** | 3 | <sub>kinshasa</sub> |

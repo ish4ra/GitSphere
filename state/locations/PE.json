@@ -6,9 +6,9 @@
 "terms": {"count":118,"fingerprint":"118:20a0d4d2"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Peru","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-28T00:33:00Z","2019-09-19T06:41:14Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:59Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:59.493Z","stats":{"splits":38,"leaves":37,"pages":244}},
+"active": {"term":"Peru","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-28T00:33:00Z","2019-09-19T06:41:14Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:59Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:59.493Z","stats":{"splits":38,"leaves":37,"pages":250}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":282,"pages":244,"accounts":10763},
+"stats": {"requests":288,"pages":250,"accounts":11063},
 "updatedAt": "2026-11-24T01:05:59.493Z"
 }

@@ -6,9 +6,9 @@
 "terms": {"count":123,"fingerprint":"123:9abca5fb"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"New Zealand","kind":"users","queue":[{"metric":[1,1],"created":["2014-12-05T18:24:33Z","2017-04-28T00:32:42Z"],"cursor":"Y3Vyc29yOjUwMA==","page":11,"retrieved":500,"attempts":0},{"metric":[1,1],"created":["2012-07-14T12:16:22Z","2014-12-05T18:24:32Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2012-07-14T12:16:21Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:24.407Z","stats":{"splits":39,"leaves":36,"pages":243}},
+"active": {"term":"New Zealand","kind":"users","queue":[{"metric":[1,1],"created":["2012-07-14T12:16:22Z","2014-12-05T18:24:32Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2012-07-14T12:16:21Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:24.407Z","stats":{"splits":39,"leaves":37,"pages":249}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":282,"pages":243,"accounts":10808},
+"stats": {"requests":288,"pages":249,"accounts":11066},
 "updatedAt": "2026-11-24T01:05:24.407Z"
 }

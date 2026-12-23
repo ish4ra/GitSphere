@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/maleadt"><img src="https://avatars.githubusercontent.com/u/383068?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maleadt"><b>Tim Besard</b></a><br><sub>&#64;maleadt</sub></td>
 <td align="right"><b>700</b></td>
-<td align="right">276</td>
+<td align="right">277</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/doegox"><img src="https://avatars.githubusercontent.com/u/60773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doegox"><b>Philippe Teuwen</b></a><br><sub>&#64;doegox</sub></td>
-<td align="right"><b>640</b></td>
+<td align="right"><b>639</b></td>
 <td align="right">53</td>
 <td><sub>Brussels</sub></td>
 </tr>

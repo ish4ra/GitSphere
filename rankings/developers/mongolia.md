@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 644</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 647</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -844,7 +844,7 @@
 | 210 | [Пүрэвсүрэн](https://github.com/purevsurento) <sub>&#64;purevsurento</sub> | **9** | 9 | <sub>Монгол Улс, Улаанбаатар хот</sub> |
 | 211 | [dashdemberel](https://github.com/dashdemberel-mubis) <sub>&#64;dashdemberel-mubis</sub> | **9** | 6 | <sub>Ulaanbaatar</sub> |
 | 212 | [Batmunkh Erdenesaikhan](https://github.com/Batmunkh) <sub>&#64;Batmunkh</sub> | **9** | 4 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 213 | [etuka](https://github.com/theTulgaa) <sub>&#64;theTulgaa</sub> | **9** | 3 | <sub>mongolia</sub> |
+| 213 | [etuka](https://github.com/theTulgaa) <sub>&#64;theTulgaa</sub> | **9** | 2 | <sub>mongolia</sub> |
 | 214 | [Mend-Amar Badral](https://github.com/MendeBadra) <sub>&#64;MendeBadra</sub> | **8** | 34 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 215 | [Unnbt](https://github.com/unenbat623) <sub>&#64;unenbat623</sub> | **8** | 26 | <sub>Ulaanbaatar</sub> |
 | 216 | [Tuvshinbat Gansukh](https://github.com/tuvshinbatgeru) <sub>&#64;tuvshinbatgeru</sub> | **8** | 24 | <sub>Ulaanbaatar, Mongolia</sub> |
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,942 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 48 of 152 in round 1.
+- **Location discovery:** term 51 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
