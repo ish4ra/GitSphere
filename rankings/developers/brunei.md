@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/PandaWarrior63"><img src="https://avatars.githubusercontent.com/u/177336029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PandaWarrior63"><b>PandaWarrior63</b></a><br><sub>&#64;PandaWarrior63</sub></td>
-<td align="right"><b>40</b></td>
+<td align="right"><b>39</b></td>
 <td align="right">10</td>
 <td><sub>Brunei</sub></td>
 </tr>

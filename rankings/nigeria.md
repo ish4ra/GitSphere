@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 968</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/nigeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nigeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 975</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/DavidCyrilTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DavidCyrilTech/Anita-V4"><b>DavidCyrilTech/Anita-V4</b></a><br><sub>Powered by David Cyril Tech</sub></td>
 <td align="right"><b>587</b></td>
-<td align="right">1,799</td>
+<td align="right">1,800</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -647,24 +647,24 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">5</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/abiosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abiosoft/caddy-git"><b>abiosoft/caddy-git</b></a><br><sub>git middleware for Caddy</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">41</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/stephenjude.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stephenjude/filament-blog"><b>stephenjude/filament-blog</b></a><br><sub>A faceless blog content manager with configurable richtext and markdown support for filament admin panel</sub></td>
-<td align="right"><b>205</b></td>
+<td align="right"><b>206</b></td>
 <td align="right">44</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/cicerothoma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cicerothoma/memhogs-android"><b>cicerothoma/memhogs-android</b></a><br><sub>Which apps are eating your phone&#39;s memory. Per-app breakdown via Shizuku, helpers grouped under the app that owns them.</sub></td>
-<td align="right"><b>205</b></td>
-<td align="right">5</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">93</td>
@@ -743,7 +743,7 @@
 | C# | 5 | ██▍ | 1.9k | #25 <a href="https://github.com/IzyPro/WatchDog">IzyPro/WatchDog</a> |
 | Shell | 3 | █▍ | 1.4k | #26 <a href="https://github.com/abiosoft/caddy-docker">abiosoft/caddy-docker</a> |
 | C | 2 | █ | 519 | #64 <a href="https://github.com/4g3nt47/Striker">4g3nt47/Striker</a> |
-| Kotlin | 2 | █ | 386 | #92 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
+| Kotlin | 2 | █ | 390 | #90 <a href="https://github.com/cicerothoma/memhogs-android">cicerothoma/memhogs-android</a> |
 | Dart | 1 | ▌ | 482 | #43 <a href="https://github.com/cscoderr/flutter_advanced">cscoderr/flutter&#95;advanced</a> |
 | Vue | 1 | ▌ | 346 | #57 <a href="https://github.com/Godofbrowser/vuejs-dialog">Godofbrowser/vuejs-dialog</a> |
 | Assembly | 1 | ▌ | 275 | #69 <a href="https://github.com/Xor-el/HashLib4Pascal">Xor-el/HashLib4Pascal</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1417,8 +1417,8 @@
 | 759 | [Oscar Quesada Avalos](https://github.com/quesadaao) <sub>&#64;quesadaao</sub> | **9** | 155 | <sub>Costa Rica</sub> |
 | 760 | [Rafael Alfaro](https://github.com/rafalfaro18) <sub>&#64;rafalfaro18</sub> | **9** | 123 | <sub>Costa Rica</sub> |
 | 761 | [Carlos Castro Brenes](https://github.com/ccasbre27) <sub>&#64;ccasbre27</sub> | **9** | 113 | <sub>Costa Rica</sub> |
-| 762 | [Luis Alberto Sandoval Monestel](https://github.com/LuisiitoDev) <sub>&#64;LuisiitoDev</sub> | **9** | 96 | <sub>Cartago, Costa Rica</sub> |
-| 763 | [Lerry Alexander Elizondo Villalobos (LA…](https://github.com/byLAEV) <sub>&#64;byLAEV</sub> | **9** | 95 | <sub>Costa Rica</sub> |
+| 762 | [Lerry Alexander Elizondo Villalobos (LA…](https://github.com/byLAEV) <sub>&#64;byLAEV</sub> | **9** | 95 | <sub>Costa Rica</sub> |
+| 763 | [Luis Alberto Sandoval Monestel](https://github.com/LuisiitoDev) <sub>&#64;LuisiitoDev</sub> | **9** | 95 | <sub>Cartago, Costa Rica</sub> |
 | 764 | [Christian](https://github.com/cquirosj) <sub>&#64;cquirosj</sub> | **9** | 91 | <sub>Costa Rica</sub> |
 | 765 | [Alejandro Perez H](https://github.com/LionSolutions) <sub>&#64;LionSolutions</sub> | **9** | 78 | <sub>Guanacaste Costa Rica</sub> |
 | 766 | [Carlos Morales](https://github.com/carlosmls1) <sub>&#64;carlosmls1</sub> | **9** | 73 | <sub>Costa Rica</sub> |
@@ -1552,9 +1552,9 @@
 | 894 | [Di Carlo Martínez](https://github.com/thebit2byte) <sub>&#64;thebit2byte</sub> | **8** | 31 | <sub>Costa Rica</sub> |
 | 895 | [Rodolfo Villarreal Rivera](https://github.com/rodriveracr) <sub>&#64;rodriveracr</sub> | **8** | 30 | <sub>Costa Rica</sub> |
 | 896 | [Jeremy Elizondo](https://github.com/seth0992) <sub>&#64;seth0992</sub> | **8** | 29 | <sub>Costa Rica</sub> |
-| 897 | [Haneen Ahemed A](https://github.com/ahemed-haneen) <sub>&#64;ahemed-haneen</sub> | **8** | 27 | <sub>Heredia, Costa Rica</sub> |
-| 898 | [Daniel Serrano Cañas](https://github.com/dansecan25) <sub>&#64;dansecan25</sub> | **8** | 27 | <sub>Costa Rica</sub> |
-| 899 | [Jorge Rojas](https://github.com/jr0jas) <sub>&#64;jr0jas</sub> | **8** | 27 | <sub>Costa Rica</sub> |
+| 897 | [Jorge Rojas](https://github.com/jr0jas) <sub>&#64;jr0jas</sub> | **8** | 28 | <sub>Costa Rica</sub> |
+| 898 | [Haneen Ahemed A](https://github.com/ahemed-haneen) <sub>&#64;ahemed-haneen</sub> | **8** | 27 | <sub>Heredia, Costa Rica</sub> |
+| 899 | [Daniel Serrano Cañas](https://github.com/dansecan25) <sub>&#64;dansecan25</sub> | **8** | 27 | <sub>Costa Rica</sub> |
 | 900 | [Daniel Mora](https://github.com/crantodev) <sub>&#64;crantodev</sub> | **8** | 26 | <sub>Costa Rica</sub> |
 | 901 | [Sammy Arburola](https://github.com/vainillaGlasses) <sub>&#64;vainillaGlasses</sub> | **8** | 26 | <sub>Costa Rica</sub> |
 | 902 | [Fabian A. Solano Madriz](https://github.com/dutsuwak) <sub>&#64;dutsuwak</sub> | **8** | 25 | <sub>Costa Rica</sub> |

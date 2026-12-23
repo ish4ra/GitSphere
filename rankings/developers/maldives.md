@@ -199,30 +199,30 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/Maxsy"><img src="https://avatars.githubusercontent.com/u/138834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maxsy"><b>Maxsy</b></a><br><sub>&#64;Maxsy</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">8</td>
-<td><sub>Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/ahmedsajidh"><img src="https://avatars.githubusercontent.com/u/48081410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedsajidh"><b>Sajidh</b></a><br><sub>&#64;ahmedsajidh</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">24</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/Ifah"><img src="https://avatars.githubusercontent.com/u/10301844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ifah"><b>Mohamed Ifah</b></a><br><sub>&#64;Ifah</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">86</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/thewhiteharlot"><img src="https://avatars.githubusercontent.com/u/49533379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thewhiteharlot"><b>Purple</b></a><br><sub>&#64;thewhiteharlot</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">14</td>
+<td><sub>Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/Maxsy"><img src="https://avatars.githubusercontent.com/u/138834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maxsy"><b>Maxsy</b></a><br><sub>&#64;Maxsy</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">8</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>

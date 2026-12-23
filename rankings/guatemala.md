@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 785</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GT.json">JSON</a>
 
 </div>
 
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><img src="https://github.com/0xdres.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xdres/astro-devosfera"><b>0xdres/astro-devosfera</b></a><br><sub>Astro v7 theme built on AstroPaper. global search, image galleries with lightbox, custom typography, cursor glow effect…</sub></td>
-<td align="right"><b>195</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">34</td>
 <td>Astro</td>
 </tr>
@@ -744,7 +744,7 @@
 | Shell | 4 | ██ | 134 | #47 <a href="https://github.com/JoseLorenzana272/fortress-in-a-box">JoseLorenzana272/fortress-in-a-box</a> |
 | Dart | 3 | █▌ | 1.7k | #1 <a href="https://github.com/robertodevs/flutter_ecommerce_template">robertodevs/flutter&#95;ecommerce&#95;template</a> |
 | Objective-C | 3 | █▌ | 567 | #9 <a href="https://github.com/deivuh/DODropletManager-OSX">deivuh/DODropletManager-OSX</a> |
-| Astro | 3 | █▌ | 327 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
+| Astro | 3 | █▌ | 328 | #18 <a href="https://github.com/0xdres/astro-devosfera">0xdres/astro-devosfera</a> |
 | HTML | 3 | █▌ | 208 | #24 <a href="https://github.com/victornjp-oss/mangakatana-ripper-zenith">victornjp-oss/mangakatana-ripper-zenith</a> |
 | Vim Script | 2 | █ | 570 | #13 <a href="https://github.com/wuelnerdotexe/vim-enfocado">wuelnerdotexe/vim-enfocado</a> |
 | Rust | 2 | █ | 518 | #10 <a href="https://github.com/jcardama/LeopardWM">jcardama/LeopardWM</a> |

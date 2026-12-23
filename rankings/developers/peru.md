@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 814</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1215,7 +1215,7 @@
 | 565 | [Accel Maeshiro](https://github.com/accel33) <sub>&#64;accel33</sub> | **20** | 2 | <sub>Lima, Peru</sub> |
 | 566 | [Grace Mejia](https://github.com/gmejial) <sub>&#64;gmejial</sub> | **20** | 2 | <sub>Lima, Peru</sub> |
 | 567 | [Carlos Saavedra](https://github.com/Carsaavedrapa) <sub>&#64;Carsaavedrapa</sub> | **20** | 1 | <sub>Piura,Peru</sub> |
-| 568 | [Wilmer Gulcochia](https://github.com/wigsdev) <sub>&#64;wigsdev</sub> | **19** | 149 | <sub>Peru</sub> |
+| 568 | [Wilmer Gulcochia](https://github.com/wigsdev) <sub>&#64;wigsdev</sub> | **19** | 150 | <sub>Peru</sub> |
 | 569 | [Jair Francesco](https://github.com/JairFrancesco) <sub>&#64;JairFrancesco</sub> | **19** | 122 | <sub>Arequipa - Peru</sub> |
 | 570 | [Giampieer Mariscal](https://github.com/giampieer) <sub>&#64;giampieer</sub> | **19** | 114 | <sub>Peru Lima</sub> |
 | 571 | [Luis Sanchez](https://github.com/dceluis) <sub>&#64;dceluis</sub> | **19** | 68 | <sub>Peru</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,260 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,278 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

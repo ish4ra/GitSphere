@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 559</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 561</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,45 +325,45 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/mwmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwmiller/baby_ex"><b>mwmiller/baby&#95;ex</b></a><br><sub>Reference Elixir Bushbaby Node</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">1</td>
-<td>Elixir</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><img src="https://github.com/LuckyKatlegoChinaye.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuckyKatlegoChinaye/atom-expansion-engine"><b>LuckyKatlegoChinaye/atom-expansion-engine</b></a><br><sub>A high-performance gaming engine built with Vulkan and C++ for advanced graphics rendering and game development</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><img src="https://github.com/mstoun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mstoun/contrib-pool-3-498"><b>mstoun/contrib-pool-3-498</b></a><br><sub>Auto-generated repo for contributions</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Timbar09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Timbar09/Awesome-books-vol-2"><b>Timbar09/Awesome-books-vol-2</b></a><br><sub>This is a dynamic single page web app that displays a list of books and allows you to add and remove books from that li…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Timbar09.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Timbar09/My-Portfolio"><b>Timbar09/My-Portfolio</b></a><br><sub>This project showcases and demonstrates my software development skills and my creativity. It was built with JavaScript,…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Modingwa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Modingwa/Disaster-Response-ML-Model"><b>Modingwa/Disaster-Response-ML-Model</b></a><br><sub>This project is part of the Data Scientist Nanodegree Program by Udacity. The project analyses disaster data from Figur…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><img src="https://github.com/mwmiller.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwmiller/baby_ex"><b>mwmiller/baby&#95;ex</b></a><br><sub>Reference Elixir Bushbaby Node</sub></td>
+<td align="right"><b>4</b></td>
+<td align="right">1</td>
+<td>Elixir</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 17 | ████████ | 216 | #5 <a href="https://github.com/NjabuloJ/Njabulo-Jb">NjabuloJ/Njabulo-Jb</a> |
-| Elixir | 16 | ███████▌ | 110 | #10 <a href="https://github.com/mwmiller/ed25519_ex">mwmiller/ed25519&#95;ex</a> |
+| Elixir | 16 | ███████▌ | 109 | #10 <a href="https://github.com/mwmiller/ed25519_ex">mwmiller/ed25519&#95;ex</a> |
 | TypeScript | 13 | ██████▏ | 1.3k | #1 <a href="https://github.com/darula-hpp/shimmer-from-structure">darula-hpp/shimmer-from-structure</a> |
 | No language detected | 11 | █████▏ | 75 | #11 <a href="https://github.com/kalungia/How-to-Install-ERPNext-on-Ubuntu-22.04-LTS">kalungia/How-to-Install-ERPNext-on-Ubun…</a> |
 | Jupyter Notebook | 9 | ████▎ | 66 | #8 <a href="https://github.com/Modingwa/Data-Engineering-Capstone-Project">Modingwa/Data-Engineering-Capstone-Proj…</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/CrisLottz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CrisLottz/workforce-management"><b>CrisLottz/workforce-management</b></a><br><sub>Timetracking application</sub></td>
 <td align="right"><b>15</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 11 stars; 150 attributed candidates are tracked.
 - 87 multi-repository owners are queued for expansion.
-- **Location discovery:** term 78 of 112 in round 1.
+- **Location discovery:** term 81 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

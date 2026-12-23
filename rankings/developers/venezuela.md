@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 777</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 784</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/akrista"><img src="https://avatars.githubusercontent.com/u/23145794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akrista"><b>Jorge Thomas - Akrista</b></a><br><sub>&#64;akrista</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">152</td>
-<td><sub>Venezuela</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
 <td><a href="https://github.com/rich-97"><img src="https://avatars.githubusercontent.com/u/19614614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rich-97"><b>Ricardo Moreno</b></a><br><sub>&#64;rich-97</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">45</td>
 <td><sub>Maracaibo, Venezuela</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/akrista"><img src="https://avatars.githubusercontent.com/u/23145794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akrista"><b>Jorge Thomas - Akrista</b></a><br><sub>&#64;akrista</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">152</td>
+<td><sub>Venezuela</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -1372,9 +1372,9 @@
 | 722 | [Raúl Alvarez](https://github.com/rjalvarez27) <sub>&#64;rjalvarez27</sub> | **14** | 37 | <sub>Caracas, Venezuela</sub> |
 | 723 | [Luis Agreda](https://github.com/AgredaLuis) <sub>&#64;AgredaLuis</sub> | **14** | 36 | <sub>Anzoategui , Venezuela</sub> |
 | 724 | [Sebastian Figueroa](https://github.com/asuntx) <sub>&#64;asuntx</sub> | **14** | 36 | <sub>Barquisimeto (Venezuela)</sub> |
-| 725 | [Hecdin Farias](https://github.com/farias-hecdin) <sub>&#64;farias-hecdin</sub> | **14** | 36 | <sub>Sucre, Venezuela</sub> |
-| 726 | [Moises Aguirre](https://github.com/TDRRmk2) <sub>&#64;TDRRmk2</sub> | **14** | 35 | <sub>Venezuela</sub> |
-| 727 | [Jose Portillo](https://github.com/Yu13ppe) <sub>&#64;Yu13ppe</sub> | **14** | 35 | <sub>Zulia, Venezuela</sub> |
+| 725 | [Moises Aguirre](https://github.com/TDRRmk2) <sub>&#64;TDRRmk2</sub> | **14** | 35 | <sub>Venezuela</sub> |
+| 726 | [Jose Portillo](https://github.com/Yu13ppe) <sub>&#64;Yu13ppe</sub> | **14** | 35 | <sub>Zulia, Venezuela</sub> |
+| 727 | [Hecdin Farias](https://github.com/farias-hecdin) <sub>&#64;farias-hecdin</sub> | **14** | 34 | <sub>Sucre, Venezuela</sub> |
 | 728 | [Maga Giorgianni](https://github.com/magajh) <sub>&#64;magajh</sub> | **14** | 34 | <sub>Caracas, Venezuela.</sub> |
 | 729 | [ZeusPod](https://github.com/ZeusPod) <sub>&#64;ZeusPod</sub> | **14** | 34 | <sub>Venezuela</sub> |
 | 730 | [Daniel](https://github.com/Feinzer) <sub>&#64;Feinzer</sub> | **14** | 31 | <sub>Venezuela</sub> |

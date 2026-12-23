@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 932</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 939</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -766,8 +766,8 @@
 | 132 | [Csaba Kozák](https://github.com/WonderCsabo) <sub>&#64;WonderCsabo</sub> | **105** | 66 | <sub>Budapest, Hungary</sub> |
 | 133 | [JS](https://github.com/Suleyman001) <sub>&#64;Suleyman001</sub> | **105** | 19 | <sub>Hungary</sub> |
 | 134 | [Marton Tasnadi](https://github.com/kistasi) <sub>&#64;kistasi</sub> | **104** | 31 | <sub>Budapest, Hungary</sub> |
-| 135 | [Soma Szelpal](https://github.com/shakahl) <sub>&#64;shakahl</sub> | **103** | 3,337 | <sub>Budapest, Hungary</sub> |
-| 136 | [Sono](https://github.com/SonoSooS) <sub>&#64;SonoSooS</sub> | **103** | 21 | <sub>Hungary</sub> |
+| 135 | [Sono](https://github.com/SonoSooS) <sub>&#64;SonoSooS</sub> | **103** | 21 | <sub>Hungary</sub> |
+| 136 | [Soma Szelpal](https://github.com/shakahl) <sub>&#64;shakahl</sub> | **102** | 3,339 | <sub>Budapest, Hungary</sub> |
 | 137 | [T](https://github.com/valamidev) <sub>&#64;valamidev</sub> | **102** | 57 | <sub>Hungary</sub> |
 | 138 | [Martin Joo](https://github.com/mmartinjoo) <sub>&#64;mmartinjoo</sub> | **102** | 36 | <sub>Hungary</sub> |
 | 139 | [Attila Magyar](https://github.com/attilammagyar) <sub>&#64;attilammagyar</sub> | **101** | 25 | <sub>Hungary, Budapest</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 772</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 777</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/shamiraty.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shamiraty/Streamlit-Dashboard-Descriptive-Analytics-with-MYSQL"><b>shamiraty/Streamlit-Dashboard-Descriptive-Analytics-with-MYSQL</b></a><br><sub>Streamlit Dashboard Descriptive Analytics with MYSQL</sub></td>
 <td align="right"><b>202</b></td>
-<td align="right">125</td>
+<td align="right">123</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -761,7 +761,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 32 stars; 150 attributed candidates are tracked.
-- 97 multi-repository owners are queued for expansion.
+- 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

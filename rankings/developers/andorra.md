@@ -835,13 +835,13 @@
 | 201 | [xavi](https://github.com/xavipro21) <sub>&#64;xavipro21</sub> | **1** | 5 | <sub>andorra</sub> |
 | 202 | [Mauro Lombardi](https://github.com/malombardi) <sub>&#64;malombardi</sub> | **1** | 4 | <sub>Andorra</sub> |
 | 203 | [Alexander Gasnikov](https://github.com/agasnikov) <sub>&#64;agasnikov</sub> | **1** | 3 | <sub>Andorra</sub> |
-| 204 | [Adriana Sendino](https://github.com/alipsia) <sub>&#64;alipsia</sub> | **1** | 3 | <sub>Andorra</sub> |
-| 205 | [Aplicart](https://github.com/Aplicart-ad) <sub>&#64;Aplicart-ad</sub> | **1** | 3 | <sub>Andorra</sub> |
-| 206 | [DaPeyCo](https://github.com/Dapeyco) <sub>&#64;Dapeyco</sub> | **1** | 3 | <sub>Andorra</sub> |
-| 207 | [Erik](https://github.com/erikconk) <sub>&#64;erikconk</sub> | **1** | 3 | <sub>Andorra</sub> |
-| 208 | [ikerblac](https://github.com/ikerblac) <sub>&#64;ikerblac</sub> | **1** | 3 | <sub>Andorra</sub> |
-| 209 | [Tanya](https://github.com/TKuzmenko-EPS) <sub>&#64;TKuzmenko-EPS</sub> | **1** | 3 | <sub>Andorra</sub> |
-| 210 | [Alberto Luján Ruiz](https://github.com/albertolruizz) <sub>&#64;albertolruizz</sub> | **1** | 2 | <sub>Andorra</sub> |
+| 204 | [Alberto Luján Ruiz](https://github.com/albertolruizz) <sub>&#64;albertolruizz</sub> | **1** | 3 | <sub>Andorra</sub> |
+| 205 | [Adriana Sendino](https://github.com/alipsia) <sub>&#64;alipsia</sub> | **1** | 3 | <sub>Andorra</sub> |
+| 206 | [Aplicart](https://github.com/Aplicart-ad) <sub>&#64;Aplicart-ad</sub> | **1** | 3 | <sub>Andorra</sub> |
+| 207 | [DaPeyCo](https://github.com/Dapeyco) <sub>&#64;Dapeyco</sub> | **1** | 3 | <sub>Andorra</sub> |
+| 208 | [Erik](https://github.com/erikconk) <sub>&#64;erikconk</sub> | **1** | 3 | <sub>Andorra</sub> |
+| 209 | [ikerblac](https://github.com/ikerblac) <sub>&#64;ikerblac</sub> | **1** | 3 | <sub>Andorra</sub> |
+| 210 | [Tanya](https://github.com/TKuzmenko-EPS) <sub>&#64;TKuzmenko-EPS</sub> | **1** | 3 | <sub>Andorra</sub> |
 | 211 | [AnnaTramun](https://github.com/AnnaTramun) <sub>&#64;AnnaTramun</sub> | **1** | 2 | <sub>Andorra</sub> |
 | 212 | [Boris Herrera](https://github.com/bbecker88) <sub>&#64;bbecker88</sub> | **1** | 2 | <sub>Principality of Andorra</sub> |
 | 213 | [Julieta Fernandez Queiro](https://github.com/julietafq) <sub>&#64;julietafq</sub> | **1** | 2 | <sub>Andorra</sub> |

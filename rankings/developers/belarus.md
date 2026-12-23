@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 656</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 663</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1569,8 +1569,8 @@
 | 911 | [EkaterinaYurchyk2022](https://github.com/EkaterinaYurchyk2022) <sub>&#64;EkaterinaYurchyk2022</sub> | **9** | 29 | <sub>Belarus, Lida</sub> |
 | 912 | [Irina](https://github.com/lrina7) <sub>&#64;lrina7</sub> | **9** | 29 | <sub>Belarus/Mogilev</sub> |
 | 913 | [Ullian Yunakh](https://github.com/UlyanYunakh) <sub>&#64;UlyanYunakh</sub> | **9** | 29 | <sub>Batumi, Georgia \ Minsk, Belarus</sub> |
-| 914 | [Uladzimir&#95;Paliukhovich](https://github.com/Vovanella95) <sub>&#64;Vovanella95</sub> | **9** | 28 | <sub>Brest, Belarus</sub> |
-| 915 | [Anastasia Stepuk](https://github.com/yuyuu-8) <sub>&#64;yuyuu-8</sub> | **9** | 28 | <sub>Minsk, Belarus</sub> |
+| 914 | [Anastasia Stepuk](https://github.com/yuyuu-8) <sub>&#64;yuyuu-8</sub> | **9** | 29 | <sub>Minsk, Belarus</sub> |
+| 915 | [Uladzimir&#95;Paliukhovich](https://github.com/Vovanella95) <sub>&#64;Vovanella95</sub> | **9** | 28 | <sub>Brest, Belarus</sub> |
 | 916 | [Vladislav Nevinsky](https://github.com/newvlad2001) <sub>&#64;newvlad2001</sub> | **9** | 27 | <sub>Minsk, Belarus</sub> |
 | 917 | [Daniel Freak](https://github.com/freakdaniel) <sub>&#64;freakdaniel</sub> | **9** | 26 | <sub>Minsk, Belarus</sub> |
 | 918 | [TungusSs](https://github.com/TungusSs) <sub>&#64;TungusSs</sub> | **9** | 26 | <sub>Belarus</sub> |

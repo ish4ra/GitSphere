@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 814</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;126k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;126k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KZ.json">JSON</a>
 
 </div>
 
@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/Nai64.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nai64/Nai64Patches"><b>Nai64/Nai64Patches</b></a><br><sub>A curated collection of Morphe patches that tune, unlock and declutter Android games. Skip ads, bypass license checks,…</sub></td>
-<td align="right"><b>649</b></td>
+<td align="right"><b>651</b></td>
 <td align="right">18</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/it-projects-llc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/it-projects-llc/odoo-saas-tools"><b>it-projects-llc/odoo-saas-tools</b></a><br><sub>Odoo SaaS Tools — tools for SaaS Businesses. Sale and manage Odoo databases.</sub></td>
-<td align="right"><b>637</b></td>
+<td align="right"><b>638</b></td>
 <td align="right">599</td>
 <td>Python</td>
 </tr>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 726</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 729</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/kyawswarthwin"><img src="https://avatars.githubusercontent.com/u/15923165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kyawswarthwin"><b>Kyaw Swar Thwin</b></a><br><sub>&#64;kyawswarthwin</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">87</td>
 <td><sub>Minbu, Myanmar</sub></td>
 </tr>
@@ -767,9 +767,9 @@
 | 133 | [Kaung San Kyaw](https://github.com/kskthedeveloper) <sub>&#64;kskthedeveloper</sub> | **42** | 48 | <sub>Myanmar</sub> |
 | 134 | [Khant Min Thu](https://github.com/khant-min) <sub>&#64;khant-min</sub> | **42** | 43 | <sub>Mandalay</sub> |
 | 135 | [brainseedcodelab](https://github.com/brainseedcodelab) <sub>&#64;brainseedcodelab</sub> | **42** | 14 | <sub>No.38A, 6th floor, Nga Pyaw Taw…</sub> |
-| 136 | [Hein Tay Zar](https://github.com/heintayzar-hm) <sub>&#64;heintayzar-hm</sub> | **41** | 71 | <sub>Myanmar</sub> |
-| 137 | [Yan Kyaw Moe](https://github.com/yankyaw-moe) <sub>&#64;yankyaw-moe</sub> | **41** | 50 | <sub>Yangon, Myanmar</sub> |
-| 138 | [Pyae Phyo Hein(Ou)](https://github.com/pyaephyohein) <sub>&#64;pyaephyohein</sub> | **40** | 88 | <sub>Myanmar</sub> |
+| 136 | [Pyae Phyo Hein(Ou)](https://github.com/pyaephyohein) <sub>&#64;pyaephyohein</sub> | **41** | 88 | <sub>Myanmar</sub> |
+| 137 | [Hein Tay Zar](https://github.com/heintayzar-hm) <sub>&#64;heintayzar-hm</sub> | **41** | 71 | <sub>Myanmar</sub> |
+| 138 | [Yan Kyaw Moe](https://github.com/yankyaw-moe) <sub>&#64;yankyaw-moe</sub> | **41** | 50 | <sub>Yangon, Myanmar</sub> |
 | 139 | [Ingcheon](https://github.com/Fontzs) <sub>&#64;Fontzs</sub> | **40** | 73 | <sub>Northern Myanmar</sub> |
 | 140 | [Thant Sin Tun](https://github.com/ThantSinTun009) <sub>&#64;ThantSinTun009</sub> | **39** | 25 | <sub>Mandalay, Myanmar</sub> |
 | 141 | [Kyaw Soe](https://github.com/kyawsoe-dev) <sub>&#64;kyawsoe-dev</sub> | **38** | 84 | <sub>Yangon, Myanmar</sub> |

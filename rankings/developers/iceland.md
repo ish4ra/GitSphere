@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 742</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -696,24 +696,24 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/IoonatheworId"><img src="https://avatars.githubusercontent.com/u/310084973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IoonatheworId"><b>˙˚ ᕱ⑅ᕱ ɞ˚˙</b></a><br><sub>&#64;IoonatheworId</sub></td>
+<td align="right"><b>100</b></td>
+<td align="right">2</td>
+<td><sub>pjsk area , enneahumans area , brawl stars area…</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/eirikurn"><img src="https://avatars.githubusercontent.com/u/115094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eirikurn"><b>Eiríkur Heiðar Nilsson</b></a><br><sub>&#64;eirikurn</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">75</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/MadMaxMangos"><img src="https://avatars.githubusercontent.com/u/4533993?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MadMaxMangos"><b>MadMax</b></a><br><sub>&#64;MadMaxMangos</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">10</td>
 <td><sub>GM Island, Azeroth</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/IoonatheworId"><img src="https://avatars.githubusercontent.com/u/310084973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IoonatheworId"><b>˙˚ ᕱ⑅ᕱ ɞ˚˙</b></a><br><sub>&#64;IoonatheworId</sub></td>
-<td align="right"><b>98</b></td>
-<td align="right">2</td>
-<td><sub>pjsk area , enneahumans area , brawl stars area…</sub></td>
 </tr>
 <tr>
 <td align="right">100</td>

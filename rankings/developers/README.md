@@ -9,7 +9,7 @@ Discover GitHub users ranked by followers.
 | <a href="../README.md">⭐<br><sub>Repositories</sub></a> | 👥<br><sub><b>Developers</b></sub> | <a href="../contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **168,153** developers ranked
+**250** countries and territories · **168,152** developers ranked
 
 <sub>🟢 136 published · 🟡 114 provisional</sub>
 
@@ -88,7 +88,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 35 | 🇳🇦 [Namibia](./namibia.md) | 🟡 1,000 | 3.0k | <sub>&#64;dolotech · 185</sub> |
 | 36 | 🇧🇼 [Botswana](./botswana.md) | 🟡 1,000 | 2.7k | <sub>&#64;Fuzzworth · 242</sub> |
 | 37 | 🇨🇬 [Republic of the Congo](./republic-of-the-congo.md) | 🟢 1,000 | 2.6k | <sub>&#64;chronoss09 · 218</sub> |
-| 38 | 🇲🇱 [Mali](./mali.md) | 🟢 778 | 2.0k | <sub>&#64;ibrahimkelly · 205</sub> |
+| 38 | 🇲🇱 [Mali](./mali.md) | 🟢 777 | 2.0k | <sub>&#64;ibrahimkelly · 205</sub> |
 | 39 | 🇱🇷 [Liberia](./liberia.md) | 🟢 893 | 1.9k | <sub>&#64;mdsomah · 298</sub> |
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟢 473 | 1.9k | <sub>&#64;AymanMady · 157</sub> |
 | 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 531 | 1.8k | <sub>&#64;SouleymaneSy7 · 471</sub> |
@@ -99,7 +99,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 46 | 🇹🇩 [Chad](./chad.md) | 🟢 338 | 945 | <sub>&#64;Helionux · 226</sub> |
 | 47 | 🇸🇿 [Eswatini](./eswatini.md) | 🟢 368 | 818 | <sub>&#64;wandilemawelela · 199</sub> |
 | 48 | 🇸🇨 [Seychelles](./seychelles.md) | 🟢 195 | 469 | <sub>&#64;PandaVPN · 129</sub> |
-| 49 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 203 | 302 | <sub>&#64;bassim18ramad · 37</sub> |
+| 49 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 203 | 303 | <sub>&#64;bassim18ramad · 37</sub> |
 | 50 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 59 | 146 | <sub>&#64;snrpato · 103</sub> |
 | 51 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 88 | 143 | <sub>&#64;gracycode · 55</sub> |
 | 52 | 🇨🇫 [Central African Republic](./central-african-republic.md) | 🟢 33 | 139 | <sub>&#64;xusenlin · 129</sub> |

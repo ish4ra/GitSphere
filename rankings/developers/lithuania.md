@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 730</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/schors"><img src="https://avatars.githubusercontent.com/u/3613666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schors"><b>Filipp Kulin</b></a><br><sub>&#64;schors</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">32</td>
-<td><sub>Vilnius, Lithuania</sub></td>
+<td><a href="https://github.com/anjmao"><img src="https://avatars.githubusercontent.com/u/3028012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anjmao"><b>Andžej Maciusovič</b></a><br><sub>&#64;anjmao</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">155</td>
+<td><sub>Lithuania, Vilnius</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Andžej Maciusovič](https://github.com/anjmao) <sub>&#64;anjmao</sub> | **70** | 155 | <sub>Lithuania, Vilnius</sub> |
+| 101 | [Filipp Kulin](https://github.com/schors) <sub>&#64;schors</sub> | **70** | 32 | <sub>Vilnius, Lithuania</sub> |
 | 102 | [Tomas Zigmantavičius](https://github.com/tomzig16) <sub>&#64;tomzig16</sub> | **70** | 22 | <sub>Lithuania</sub> |
 | 103 | [Laimonas Mileska](https://github.com/LM-loleris) <sub>&#64;LM-loleris</sub> | **70** | 2 | <sub>Lithuania</sub> |
 | 104 | [Vidmantas Kabošis](https://github.com/vidmantas) <sub>&#64;vidmantas</sub> | **69** | 15 | <sub>Vilnius, Lithuania</sub> |
@@ -854,7 +854,7 @@
 | 220 | [Justas](https://github.com/TheJustas228) <sub>&#64;TheJustas228</sub> | **38** | 15 | <sub>Lithuania</sub> |
 | 221 | [Paulius Friedt](https://github.com/pauliusef) <sub>&#64;pauliusef</sub> | **38** | 4 | <sub>Vilnius, Lithuania</sub> |
 | 222 | [Evgeny Lupanov](https://github.com/elupanov) <sub>&#64;elupanov</sub> | **38** | 0 | <sub>Vilnius, Lithuania</sub> |
-| 223 | [rokasandreikenas](https://github.com/rokasandreikenas) <sub>&#64;rokasandreikenas</sub> | **37** | 82 | <sub>Vilnius, Lithuania</sub> |
+| 223 | [rokasandreikenas](https://github.com/rokasandreikenas) <sub>&#64;rokasandreikenas</sub> | **37** | 84 | <sub>Vilnius, Lithuania</sub> |
 | 224 | [Raimundas Banevicius](https://github.com/MindScriptAct) <sub>&#64;MindScriptAct</sub> | **37** | 56 | <sub>Vilnius, Lithuania</sub> |
 | 225 | [epranka](https://github.com/epranka) <sub>&#64;epranka</sub> | **37** | 45 | <sub>Lithuania</sub> |
 | 226 | [Edvinas Danevičius](https://github.com/Edvinas01) <sub>&#64;Edvinas01</sub> | **37** | 34 | <sub>Lithuania</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,238 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,237 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

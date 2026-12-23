@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 586</sub></a> |
+| <a href="../montenegro.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/mladenrakonjac"><img src="https://avatars.githubusercontent.com/u/7437403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mladenrakonjac"><b>Mladen Rakonjac</b></a><br><sub>&#64;mladenrakonjac</sub></td>
-<td align="right"><b>65</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">29</td>
 <td><sub>Montenegro</sub></td>
 </tr>
@@ -381,24 +381,24 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/recursion128"><img src="https://avatars.githubusercontent.com/u/19411771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/recursion128"><b>DDDDOGE</b></a><br><sub>&#64;recursion128</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">1</td>
-<td><sub>Crna Gora</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/batuhanyardimci"><img src="https://avatars.githubusercontent.com/u/61819067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/batuhanyardimci"><b>Batuhan</b></a><br><sub>&#64;batuhanyardimci</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">40</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/petarvujovic98"><img src="https://avatars.githubusercontent.com/u/36507050?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petarvujovic98"><b>Petar Vujović</b></a><br><sub>&#64;petarvujovic98</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">39</td>
 <td><sub>Podgorica, Montenegro</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/recursion128"><img src="https://avatars.githubusercontent.com/u/19411771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/recursion128"><b>DDDDOGE</b></a><br><sub>&#64;recursion128</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">1</td>
+<td><sub>Crna Gora</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

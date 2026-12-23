@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 991</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/can1357"><img src="https://avatars.githubusercontent.com/u/11807264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/can1357"><b>Can Bölük</b></a><br><sub>&#64;can1357</sub></td>
-<td align="right"><b>4,133</b></td>
+<td align="right"><b>4,134</b></td>
 <td align="right">75</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/JerBouma"><img src="https://avatars.githubusercontent.com/u/46355364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JerBouma"><b>Jeroen Bouma</b></a><br><sub>&#64;JerBouma</sub></td>
-<td align="right"><b>1,597</b></td>
+<td align="right"><b>1,598</b></td>
 <td align="right">15</td>
 <td><sub>Utrecht, The Netherlands</sub></td>
 </tr>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/francisrstokes"><img src="https://avatars.githubusercontent.com/u/26871492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francisrstokes"><b>Francis Stokes</b></a><br><sub>&#64;francisrstokes</sub></td>
-<td align="right"><b>1,097</b></td>
+<td align="right"><b>1,096</b></td>
 <td align="right">107</td>
 <td><sub>Utrecht</sub></td>
 </tr>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Orson Peters](https://github.com/orlp) <sub>&#64;orlp</sub> | **963** | 122 | <sub>Leiden, Netherlands</sub> |
+| 101 | [Orson Peters](https://github.com/orlp) <sub>&#64;orlp</sub> | **962** | 122 | <sub>Leiden, Netherlands</sub> |
 | 102 | [Alexander Overvoorde](https://github.com/Overv) <sub>&#64;Overv</sub> | **950** | 38 | <sub>Delft, The Netherlands</sub> |
 | 103 | [Hein Rutjes](https://github.com/IjzerenHein) <sub>&#64;IjzerenHein</sub> | **944** | 171 | <sub>The Netherlands</sub> |
 | 104 | [Adewale Abati](https://github.com/acekyd) <sub>&#64;acekyd</sub> | **935** | 166 | <sub>Amsterdam, Netherlands</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/Zchristian955"><img src="https://avatars.githubusercontent.com/u/72617790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zchristian955"><b>Kevin Christian ZANOU</b></a><br><sub>&#64;Zchristian955</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>102</b></td>
 <td align="right">110</td>
 <td><sub>Benin</sub></td>
 </tr>
@@ -747,21 +747,21 @@
 | 113 | [Mike Houngbadji](https://github.com/mikekenneth) <sub>&#64;mikekenneth</sub> | **19** | 57 | <sub>Cotonou, Benin</sub> |
 | 114 | [Alphonse Mehounme](https://github.com/AlphonseMehounme) <sub>&#64;AlphonseMehounme</sub> | **19** | 56 | <sub>Cotonou Benin</sub> |
 | 115 | [Simon AVOSSE](https://github.com/Simonaks) <sub>&#64;Simonaks</sub> | **19** | 5 | <sub>Benin</sub> |
-| 116 | [Dxryan](https://github.com/Dxryan01) <sub>&#64;Dxryan01</sub> | **19** | 4 | <sub>Abomey-Calavi, Benin</sub> |
-| 117 | [Beninese Developers](https://github.com/comwebe) <sub>&#64;comwebe</sub> | **19** | 2 | <sub>Benin</sub> |
-| 118 | [Iso-Doss](https://github.com/Iso-Doss) <sub>&#64;Iso-Doss</sub> | **18** | 82 | <sub>Cotonou-BENIN</sub> |
-| 119 | [Hervé Zossou](https://github.com/hervezossou) <sub>&#64;hervezossou</sub> | **18** | 24 | <sub>Cotonou, Bénin</sub> |
-| 120 | [GBADENON Desnos](https://github.com/GDESNOS) <sub>&#64;GDESNOS</sub> | **18** | 10 | <sub>Abomey-calavi, Benin</sub> |
-| 121 | [KOBA David](https://github.com/KOBA2008) <sub>&#64;KOBA2008</sub> | **18** | 10 | <sub>Cotonou</sub> |
-| 122 | [Fadel DAFIA](https://github.com/XSpectrum) <sub>&#64;XSpectrum</sub> | **18** | 6 | <sub>Abomey-Calavi, Benin</sub> |
-| 123 | [Octave BAHOUN-HOUTOUKPE](https://github.com/octavebahoun) <sub>&#64;octavebahoun</sub> | **17** | 97 | <sub>Benin</sub> |
-| 124 | [ATTOLOU](https://github.com/regisatl) <sub>&#64;regisatl</sub> | **17** | 79 | <sub>Cotonou / BENIN</sub> |
-| 125 | [Ronel KPOSSOU](https://github.com/th3f0r3ign3r) <sub>&#64;th3f0r3ign3r</sub> | **17** | 41 | <sub>Benin, Cotonou</sub> |
-| 126 | [Steven H-A](https://github.com/mrstev3n) <sub>&#64;mrstev3n</sub> | **17** | 35 | <sub>Cotonou, Benin</sub> |
-| 127 | [Ariel AHOGNISSE](https://github.com/arielcarmen) <sub>&#64;arielcarmen</sub> | **17** | 32 | <sub>Benin</sub> |
-| 128 | [Stéphane AHOLOU-BAH](https://github.com/StephaneBah) <sub>&#64;StephaneBah</sub> | **17** | 27 | <sub>Benin</sub> |
-| 129 | [Pavlove BIOKOU](https://github.com/Pavlovich4) <sub>&#64;Pavlovich4</sub> | **17** | 20 | <sub>Benin</sub> |
-| 130 | [Jean-Eudes CODO](https://github.com/Eudoo) <sub>&#64;Eudoo</sub> | **17** | 14 | <sub>Abomey-Calavi, Benin</sub> |
+| 116 | [Beninese Developers](https://github.com/comwebe) <sub>&#64;comwebe</sub> | **19** | 2 | <sub>Benin</sub> |
+| 117 | [Iso-Doss](https://github.com/Iso-Doss) <sub>&#64;Iso-Doss</sub> | **18** | 82 | <sub>Cotonou-BENIN</sub> |
+| 118 | [Hervé Zossou](https://github.com/hervezossou) <sub>&#64;hervezossou</sub> | **18** | 24 | <sub>Cotonou, Bénin</sub> |
+| 119 | [GBADENON Desnos](https://github.com/GDESNOS) <sub>&#64;GDESNOS</sub> | **18** | 10 | <sub>Abomey-calavi, Benin</sub> |
+| 120 | [KOBA David](https://github.com/KOBA2008) <sub>&#64;KOBA2008</sub> | **18** | 10 | <sub>Cotonou</sub> |
+| 121 | [Fadel DAFIA](https://github.com/XSpectrum) <sub>&#64;XSpectrum</sub> | **18** | 6 | <sub>Abomey-Calavi, Benin</sub> |
+| 122 | [Octave BAHOUN-HOUTOUKPE](https://github.com/octavebahoun) <sub>&#64;octavebahoun</sub> | **17** | 97 | <sub>Benin</sub> |
+| 123 | [ATTOLOU](https://github.com/regisatl) <sub>&#64;regisatl</sub> | **17** | 79 | <sub>Cotonou / BENIN</sub> |
+| 124 | [Ronel KPOSSOU](https://github.com/th3f0r3ign3r) <sub>&#64;th3f0r3ign3r</sub> | **17** | 41 | <sub>Benin, Cotonou</sub> |
+| 125 | [Steven H-A](https://github.com/mrstev3n) <sub>&#64;mrstev3n</sub> | **17** | 35 | <sub>Cotonou, Benin</sub> |
+| 126 | [Ariel AHOGNISSE](https://github.com/arielcarmen) <sub>&#64;arielcarmen</sub> | **17** | 32 | <sub>Benin</sub> |
+| 127 | [Stéphane AHOLOU-BAH](https://github.com/StephaneBah) <sub>&#64;StephaneBah</sub> | **17** | 27 | <sub>Benin</sub> |
+| 128 | [Pavlove BIOKOU](https://github.com/Pavlovich4) <sub>&#64;Pavlovich4</sub> | **17** | 20 | <sub>Benin</sub> |
+| 129 | [Jean-Eudes CODO](https://github.com/Eudoo) <sub>&#64;Eudoo</sub> | **17** | 14 | <sub>Abomey-Calavi, Benin</sub> |
+| 130 | [Dxryan](https://github.com/Dxryan01) <sub>&#64;Dxryan01</sub> | **17** | 4 | <sub>Abomey-Calavi, Benin</sub> |
 | 131 | [Linson DMT](https://github.com/Valeryio) <sub>&#64;Valeryio</sub> | **16** | 73 | <sub>Benin</sub> |
 | 132 | [Kelly HANTAN](https://github.com/6fried) <sub>&#64;6fried</sub> | **16** | 57 | <sub>Akassato, Benin</sub> |
 | 133 | [Romuald DANSOU](https://github.com/inromualdo) <sub>&#64;inromualdo</sub> | **16** | 55 | <sub>Cotonou BENIN</sub> |
@@ -1679,7 +1679,7 @@
 | Porto-Novo | 4 | ▏ | #278 <a href="https://github.com/silassare">&#64;silassare</a> |
 | Benin-Cotonou | 3 | ▏ | #10 <a href="https://github.com/underscoDe">&#64;underscoDe</a> |
 | Akassato | 3 | ▏ | #60 <a href="https://github.com/Barnab1">&#64;Barnab1</a> |
-| Cotonou-Benin | 3 | ▏ | #118 <a href="https://github.com/Iso-Doss">&#64;Iso-Doss</a> |
+| Cotonou-Benin | 3 | ▏ | #117 <a href="https://github.com/Iso-Doss">&#64;Iso-Doss</a> |
 | Bénin Cotonou | 3 | ▏ | #493 <a href="https://github.com/Digoss1">&#64;Digoss1</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/structurizr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/structurizr/structurizr"><b>structurizr/structurizr</b></a><br><sub>Structurizr is a &quot;models as code&quot; tool designed for the C4 model.</sub></td>
-<td align="right"><b>624</b></td>
-<td align="right">87</td>
+<td align="right"><b>626</b></td>
+<td align="right">88</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/elhajahmadj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elhajahmadj/offline-emergency-library"><b>elhajahmadj/offline-emergency-library</b></a><br><sub>One command downloads a complete offline, no-internet emergency library: local AI (CPU/GPU), document Q&amp;A, full Wikiped…</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>205</b></td>
 <td align="right">26</td>
 <td>HTML</td>
 </tr>
@@ -738,7 +738,7 @@
 | TypeScript | 7 | ███▌ | 207 | #11 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |
 | No language detected | 7 | ███▌ | 132 | #19 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |
 | PHP | 7 | ███▌ | 61 | #39 <a href="https://github.com/PhilETaylor/Joomla3.10.999">PhilETaylor/Joomla3.10.999</a> |
-| HTML | 5 | ██▌ | 236 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
+| HTML | 5 | ██▌ | 239 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
 | Kotlin | 5 | ██▌ | 189 | #20 <a href="https://github.com/digitalbuddha/Dispatcher">digitalbuddha/Dispatcher</a> |
 | Rust | 3 | █▌ | 202 | #10 <a href="https://github.com/rhoopr/kei">rhoopr/kei</a> |
 | Go | 3 | █▌ | 104 | #13 <a href="https://github.com/brianmoran/mockify">brianmoran/mockify</a> |

@@ -318,31 +318,31 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/DrRoot85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DrRoot85/TikTokMod"><b>DrRoot85/TikTokMod</b></a><br><sub>TikTok外置插件版</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">2</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><img src="https://github.com/amolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amolood/Universal-Remote"><b>amolood/Universal-Remote</b></a><br><sub>A phone-based universal TV remote built with Flutter. Discover, pair, and control TVs and streaming devices on your loc…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><img src="https://github.com/amolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amolood/Log-Tracker-Module-Perfex-crm"><b>amolood/Log-Tracker-Module-Perfex-crm</b></a><br><sub>A powerful log management module for Perfex CRM with live dashboard, log filtering, Telegram alerts, and multi-language…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Tayeb-Ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tayeb-Ali/Larazoul"><b>Tayeb-Ali/Larazoul</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/DrRoot85.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DrRoot85/TikTokMod"><b>DrRoot85/TikTokMod</b></a><br><sub>TikTok外置插件版</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">2</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | PHP | 14 | ████████ | 236 | #5 <a href="https://github.com/the94air/laravel-ajax-crud">the94air/laravel-ajax-crud</a> |
 | Python | 13 | ███████▍ | 278 | #4 <a href="https://github.com/daemon-bixia/django-api-admin">daemon-bixia/django-api-admin</a> |
-| No language detected | 12 | ██████▉ | 670 | #1 <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-">wadgamaraldeen/My-Hunting-Methodology-</a> |
+| No language detected | 12 | ██████▉ | 669 | #1 <a href="https://github.com/wadgamaraldeen/My-Hunting-Methodology-">wadgamaraldeen/My-Hunting-Methodology-</a> |
 | JavaScript | 12 | ██████▉ | 217 | #13 <a href="https://github.com/HussamAdil/Ayat">HussamAdil/Ayat</a> |
 | Go | 10 | █████▊ | 496 | #3 <a href="https://github.com/harranali/authority">harranali/authority</a> |
 | TypeScript | 7 | ████ | 57 | #32 <a href="https://github.com/oovaa/bro">oovaa/bro</a> |
@@ -762,7 +762,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 5 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
-- **Location discovery:** term 77 of 106 in round 1.
+- **Location discovery:** term 80 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

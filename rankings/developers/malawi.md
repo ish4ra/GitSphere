@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 733</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/VincentBanda010"><img src="https://avatars.githubusercontent.com/u/97193036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VincentBanda010"><b>Vincent Banda</b></a><br><sub>&#64;VincentBanda010</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>103</b></td>
 <td align="right">11</td>
 <td><sub>Malawi</sub></td>
 </tr>
@@ -248,31 +248,31 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/Cyber-prince-k"><img src="https://avatars.githubusercontent.com/u/174652779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cyber-prince-k"><b>Prince Adams Kamanga</b></a><br><sub>&#64;Cyber-prince-k</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">17</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/zikani"><img src="https://avatars.githubusercontent.com/u/46520540?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zikani"><b>Zikani singini</b></a><br><sub>&#64;zikani</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">20</td>
 <td><sub>Malawi, Mzuzu</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/sevenreup"><img src="https://avatars.githubusercontent.com/u/17128598?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sevenreup"><b>Christopher Seven Phiri</b></a><br><sub>&#64;sevenreup</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">75</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Victor-M16"><img src="https://avatars.githubusercontent.com/u/128779558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Victor-M16"><b>Victor Mjimapemba</b></a><br><sub>&#64;Victor-M16</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">18</td>
 <td><sub>Malawi, Blantyre</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/Cyber-prince-k"><img src="https://avatars.githubusercontent.com/u/174652779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cyber-prince-k"><b>Prince Adams Kamanga</b></a><br><sub>&#64;Cyber-prince-k</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">17</td>
-<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>

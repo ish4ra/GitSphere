@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 749</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 754</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LB.json">JSON</a>
 
 </div>
 
@@ -123,14 +123,14 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/1homsi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1homsi/thehumanbox"><b>1homsi/thehumanbox</b></a><br><sub>Civilization sandbox. Tribes invent their own languages, cultures and wars, from the stone age to computers. Built in R…</sub></td>
-<td align="right"><b>204</b></td>
-<td align="right">21</td>
+<td align="right"><b>207</b></td>
+<td align="right">23</td>
 <td>Rust</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/munchy-bytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/munchy-bytes/FreeDevCertifications"><b>munchy-bytes/FreeDevCertifications</b></a><br><sub>A list of professional certifications provided at no cost.</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>201</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
@@ -740,7 +740,7 @@
 | PHP | 6 | ███▎ | 850 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▋ | 335 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▏ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
-| Rust | 4 | ██▏ | 411 | #15 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
+| Rust | 4 | ██▏ | 414 | #15 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
 | C | 4 | ██▏ | 310 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
 | Swift | 3 | █▋ | 745 | #6 <a href="https://github.com/RaffiKian/RKCalendar">RaffiKian/RKCalendar</a> |
 | Jupyter Notebook | 3 | █▋ | 176 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |

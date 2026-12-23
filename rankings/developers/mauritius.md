@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 574</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 576</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -416,16 +416,16 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/shaan1337"><img src="https://avatars.githubusercontent.com/u/14981676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaan1337"><b>Shaan Nobee</b></a><br><sub>&#64;shaan1337</sub></td>
+<td><a href="https://github.com/xelab04"><img src="https://avatars.githubusercontent.com/u/61658620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xelab04"><b>Alex Bissessur</b></a><br><sub>&#64;xelab04</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">41</td>
+<td align="right">47</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/xelab04"><img src="https://avatars.githubusercontent.com/u/61658620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xelab04"><b>Alex Bissessur</b></a><br><sub>&#64;xelab04</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">47</td>
+<td><a href="https://github.com/shaan1337"><img src="https://avatars.githubusercontent.com/u/14981676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaan1337"><b>Shaan Nobee</b></a><br><sub>&#64;shaan1337</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">41</td>
 <td><sub>Mauritius</sub></td>
 </tr>
 <tr>
@@ -744,16 +744,16 @@
 | 110 | [Dubs](https://github.com/masterdubs) <sub>&#64;masterdubs</sub> | **17** | 148 | <sub>Mauritius</sub> |
 | 111 | [YourFavouriteOreo](https://github.com/YourFavouriteOreo) <sub>&#64;YourFavouriteOreo</sub> | **17** | 38 | <sub>Mauritius</sub> |
 | 112 | [Fei](https://github.com/argonemyth) <sub>&#64;argonemyth</sub> | **17** | 37 | <sub>Mauritius</sub> |
-| 113 | [krishnen chedambarum](https://github.com/krishnenc) <sub>&#64;krishnenc</sub> | **17** | 36 | <sub>Mauritius</sub> |
-| 114 | [Nytiennzo Madooray](https://github.com/Nythiennzo) <sub>&#64;Nythiennzo</sub> | **17** | 29 | <sub>Mauritius</sub> |
-| 115 | [Raza Pirbhai](https://github.com/lazyrayza) <sub>&#64;lazyrayza</sub> | **17** | 22 | <sub>Mauritius, Dubai, London &amp; Dar-…</sub> |
-| 116 | [Hyder B](https://github.com/youhackme) <sub>&#64;youhackme</sub> | **17** | 21 | <sub>Mauritius</sub> |
-| 117 | [Duksh Koonjoobeeharry](https://github.com/duksh) <sub>&#64;duksh</sub> | **16** | 186 | <sub>Mauritius</sub> |
-| 118 | [Francis Kikulwe](https://github.com/Franc15) <sub>&#64;Franc15</sub> | **16** | 116 | <sub>Pamplemousses, Mauritius</sub> |
-| 119 | [Anubhavsingh Sawdagur](https://github.com/Anu-bhav) <sub>&#64;Anu-bhav</sub> | **16** | 59 | <sub>Mauritius</sub> |
-| 120 | [Kheshav Sewnundun](https://github.com/kheshav) <sub>&#64;kheshav</sub> | **16** | 45 | <sub>Mauritius</sub> |
-| 121 | [Ivan Joël Tchatchoua Bayon](https://github.com/Geekers-Joel237) <sub>&#64;Geekers-Joel237</sub> | **16** | 44 | <sub>Mauritius</sub> |
-| 122 | [Kavish Punchoo](https://github.com/kavish-p) <sub>&#64;kavish-p</sub> | **16** | 41 | <sub>Mauritius</sub> |
+| 113 | [Nytiennzo Madooray](https://github.com/Nythiennzo) <sub>&#64;Nythiennzo</sub> | **17** | 29 | <sub>Mauritius</sub> |
+| 114 | [Raza Pirbhai](https://github.com/lazyrayza) <sub>&#64;lazyrayza</sub> | **17** | 22 | <sub>Mauritius, Dubai, London &amp; Dar-…</sub> |
+| 115 | [Hyder B](https://github.com/youhackme) <sub>&#64;youhackme</sub> | **17** | 21 | <sub>Mauritius</sub> |
+| 116 | [Duksh Koonjoobeeharry](https://github.com/duksh) <sub>&#64;duksh</sub> | **16** | 186 | <sub>Mauritius</sub> |
+| 117 | [Francis Kikulwe](https://github.com/Franc15) <sub>&#64;Franc15</sub> | **16** | 116 | <sub>Pamplemousses, Mauritius</sub> |
+| 118 | [Anubhavsingh Sawdagur](https://github.com/Anu-bhav) <sub>&#64;Anu-bhav</sub> | **16** | 59 | <sub>Mauritius</sub> |
+| 119 | [Kheshav Sewnundun](https://github.com/kheshav) <sub>&#64;kheshav</sub> | **16** | 45 | <sub>Mauritius</sub> |
+| 120 | [Ivan Joël Tchatchoua Bayon](https://github.com/Geekers-Joel237) <sub>&#64;Geekers-Joel237</sub> | **16** | 44 | <sub>Mauritius</sub> |
+| 121 | [Kavish Punchoo](https://github.com/kavish-p) <sub>&#64;kavish-p</sub> | **16** | 41 | <sub>Mauritius</sub> |
+| 122 | [krishnen chedambarum](https://github.com/krishnenc) <sub>&#64;krishnenc</sub> | **16** | 36 | <sub>Mauritius</sub> |
 | 123 | [Jon](https://github.com/pakmee) <sub>&#64;pakmee</sub> | **16** | 25 | <sub>Mauritius</sub> |
 | 124 | [Bilkiss Dulloo](https://github.com/Bilkiss) <sub>&#64;Bilkiss</sub> | **16** | 21 | <sub>Mauritius</sub> |
 | 125 | [Muhammad Yusuf](https://github.com/fluxynet) <sub>&#64;fluxynet</sub> | **16** | 14 | <sub>Mauritius</sub> |
@@ -1669,7 +1669,7 @@
 | Port Louis | 15 | ████████ | #44 <a href="https://github.com/nyashaChiza">&#64;nyashaChiza</a> |
 | Maurice | 11 | █████▉ | #39 <a href="https://github.com/JBDesigner">&#64;JBDesigner</a> |
 | Republic of Mauritius | 10 | █████▍ | #32 <a href="https://github.com/avinash">&#64;avinash</a> |
-| Pamplemousses | 8 | ████▎ | #118 <a href="https://github.com/Franc15">&#64;Franc15</a> |
+| Pamplemousses | 8 | ████▎ | #117 <a href="https://github.com/Franc15">&#64;Franc15</a> |
 | Curepipe | 8 | ████▎ | #290 <a href="https://github.com/Mobee33">&#64;Mobee33</a> |
 | Grand Baie | 7 | ███▊ | #4 <a href="https://github.com/alcaeus">&#64;alcaeus</a> |
 | Flic en Flac | 6 | ███▎ | #65 <a href="https://github.com/Dilane-Kamga">&#64;Dilane-Kamga</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 858</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/Goreth-Manuel"><img src="https://avatars.githubusercontent.com/u/70892358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Goreth-Manuel"><b>Goreth-Manuel</b></a><br><sub>&#64;Goreth-Manuel</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">31</td>
 <td><sub>Luanda, Angola</sub></td>
 </tr>
@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/AldairAvelino"><img src="https://avatars.githubusercontent.com/u/71715517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AldairAvelino"><b>Aldair Avelino</b></a><br><sub>&#64;AldairAvelino</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">4</td>
-<td><sub>Angola</sub></td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><a href="https://github.com/Antoniopedromuteka"><img src="https://avatars.githubusercontent.com/u/90418160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Antoniopedromuteka"><b>Pedro Muteka</b></a><br><sub>&#64;Antoniopedromuteka</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">74</td>
 <td><sub>Luanda/Angola</sub></td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><a href="https://github.com/AldairAvelino"><img src="https://avatars.githubusercontent.com/u/71715517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AldairAvelino"><b>Aldair Avelino</b></a><br><sub>&#64;AldairAvelino</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">4</td>
+<td><sub>Angola</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>

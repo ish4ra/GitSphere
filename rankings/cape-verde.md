@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/NunoLima10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NunoLima10/hubdigital"><b>NunoLima10/hubdigital</b></a><br><sub>🎉Um Hub digital de código aberto para impulsionar a inovação em Cabo Verde, descobrir, partilhar e apoiar projetos e p…</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>33</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 22 | ████████ | 1.9k | #4 <a href="https://github.com/amazingandyyy/mern">amazingandyyy/mern</a> |
 | Python | 15 | █████▌ | 2.7k | #1 <a href="https://github.com/blockcypher/explorer">blockcypher/explorer</a> |
-| TypeScript | 14 | █████▏ | 545 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
+| TypeScript | 14 | █████▏ | 546 | #6 <a href="https://github.com/tinabyte/birthday-cake-from-crush">tinabyte/birthday-cake-from-crush</a> |
 | No language detected | 8 | ██▉ | 98 | #38 <a href="https://github.com/gplasky/gemini-cli-blueprint-extension">gplasky/gemini-cli-blueprint-extension</a> |
 | Go | 6 | ██▏ | 513 | #10 <a href="https://github.com/sclasen/event-shuttle">sclasen/event-shuttle</a> |
 | Rust | 4 | █▌ | 239 | #23 <a href="https://github.com/Gonzih/crabler">Gonzih/crabler</a> |

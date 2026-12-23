@@ -423,7 +423,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/Smilex"><img src="https://avatars.githubusercontent.com/u/887918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Smilex"><b>Ian T. Jacobsen</b></a><br><sub>&#64;Smilex · 17 followers</sub></td>
-<td align="right"><b>6</b></td>
+<td align="right"><b>7</b></td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>

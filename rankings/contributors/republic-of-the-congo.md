@@ -377,6 +377,15 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/babacleven"><img src="https://avatars.githubusercontent.com/u/162316044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babacleven"><b>BABA Aristote Cleven</b></a><br><sub>&#64;babacleven · 9 followers</sub></td>
+<td align="right"><b>306</b></td>
+<td align="right">261</td>
+<td align="right">9</td>
+<td align="right">5</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/lafondcodeur"><img src="https://avatars.githubusercontent.com/u/209613762?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lafondcodeur"><b>MACK LAFOND De Boumas</b></a><br><sub>&#64;lafondcodeur · 2 followers</sub></td>
 <td align="right"><b>303</b></td>
 <td align="right">217</td>
@@ -385,20 +394,11 @@
 <td align="right">30</td>
 </tr>
 <tr>
-<td align="right">41</td>
-<td><a href="https://github.com/babacleven"><img src="https://avatars.githubusercontent.com/u/162316044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/babacleven"><b>BABA Aristote Cleven</b></a><br><sub>&#64;babacleven · 10 followers</sub></td>
-<td align="right"><b>300</b></td>
-<td align="right">255</td>
-<td align="right">9</td>
-<td align="right">5</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">42</td>
 <td><a href="https://github.com/leloeduk"><img src="https://avatars.githubusercontent.com/u/201268529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leloeduk"><b>Lelo</b></a><br><sub>&#64;leloeduk · 10 followers</sub></td>
-<td align="right"><b>293</b></td>
-<td align="right">252</td>
-<td align="right">8</td>
+<td align="right"><b>300</b></td>
+<td align="right">258</td>
+<td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -413,9 +413,9 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/KingJr7"><img src="https://avatars.githubusercontent.com/u/96733764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingJr7"><b>Imbou Yvon Junior Emmanuel</b></a><br><sub>&#64;KingJr7 · 1 followers</sub></td>
-<td align="right"><b>262</b></td>
-<td align="right">252</td>
+<td><a href="https://github.com/KingJr7"><img src="https://avatars.githubusercontent.com/u/96733764?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingJr7"><b>Imbou Yvon Junior Emmanuel</b></a><br><sub>&#64;KingJr7 · 2 followers</sub></td>
+<td align="right"><b>282</b></td>
+<td align="right">272</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -440,6 +440,15 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/chronoss09"><img src="https://avatars.githubusercontent.com/u/17669980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chronoss09"><b>Chronoss</b></a><br><sub>&#64;chronoss09 · 218 followers</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">200</td>
+<td align="right">7</td>
+<td align="right">1</td>
+<td align="right">25</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/Christ-Moungabio"><img src="https://avatars.githubusercontent.com/u/168725546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Christ-Moungabio"><b>Christ-Henoc MOUNGABIO</b></a><br><sub>&#64;Christ-Moungabio · 1 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">150</td>
@@ -448,22 +457,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><a href="https://github.com/KISUNGU"><img src="https://avatars.githubusercontent.com/u/33449703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KISUNGU"><b>Chekisy</b></a><br><sub>&#64;KISUNGU · 0 followers</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">212</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">49</td>
-<td><a href="https://github.com/chronoss09"><img src="https://avatars.githubusercontent.com/u/17669980?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chronoss09"><b>Chronoss</b></a><br><sub>&#64;chronoss09 · 218 followers</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">181</td>
-<td align="right">7</td>
-<td align="right">1</td>
-<td align="right">25</td>
+<td><a href="https://github.com/KISUNGU"><img src="https://avatars.githubusercontent.com/u/33449703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KISUNGU"><b>Chekisy</b></a><br><sub>&#64;KISUNGU · 0 followers</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">214</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -917,7 +917,7 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Jppsystem"><img src="https://avatars.githubusercontent.com/u/213181378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jppsystem"><b>Jean petit polepole tshomba</b></a><br><sub>&#64;Jppsystem · 13 followers</sub></td>
+<td><a href="https://github.com/Jppsystem"><img src="https://avatars.githubusercontent.com/u/213181378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jppsystem"><b>Jean petit polepole tshomba</b></a><br><sub>&#64;Jppsystem · 16 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">76</td>
 <td align="right">0</td>
@@ -1431,7 +1431,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **265** | #6 |
-| 🥈 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **48** | #47 |
+| 🥈 | [Christ-Henoc MOUNGABIO](https://github.com/Christ-Moungabio) <sub>&#64;Christ-Moungabio</sub> | **48** | #48 |
 | 🥉 | [Espoir LOEMBA](https://github.com/Espoir-Loem) <sub>&#64;Espoir-Loem</sub> | **45** | #1 |
 | 4 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **31** | #4 |
 | 5 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **30** | #15 |
@@ -1454,9 +1454,9 @@
 | 4 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **253** | #6 |
 | 5 | [Hervé Kyle MUTOMBO MATANDA](https://github.com/hervinhio) <sub>&#64;hervinhio</sub> | **44** | #21 |
 | 6 | [Chalbhery MALONGA](https://github.com/Chal-B) <sub>&#64;Chal-B</sub> | **42** | #28 |
-| 7 | [MACK LAFOND De Boumas](https://github.com/lafondcodeur) <sub>&#64;lafondcodeur</sub> | **30** | #40 |
+| 7 | [MACK LAFOND De Boumas](https://github.com/lafondcodeur) <sub>&#64;lafondcodeur</sub> | **30** | #41 |
 | 8 | [Flamme Du Ciel WASS](https://github.com/Flammeduciel) <sub>&#64;Flammeduciel</sub> | **28** | #16 |
-| 9 | [Chronoss](https://github.com/chronoss09) <sub>&#64;chronoss09</sub> | **25** | #49 |
+| 9 | [Chronoss](https://github.com/chronoss09) <sub>&#64;chronoss09</sub> | **25** | #47 |
 | 10 | [Aleck Yann](https://github.com/aleck2209) <sub>&#64;aleck2209</sub> | **19** | #15 |
 
 </details>

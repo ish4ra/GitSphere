@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -374,24 +374,24 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/reinismx"><img src="https://avatars.githubusercontent.com/u/11248241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reinismx"><b>Reinis</b></a><br><sub>&#64;reinismx</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">10</td>
+<td><sub>Riga</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/Marcisbee"><img src="https://avatars.githubusercontent.com/u/16621507?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcisbee"><b>Marcis Bergmanis</b></a><br><sub>&#64;Marcisbee</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">92</td>
 <td><sub>Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/DEgITx"><img src="https://avatars.githubusercontent.com/u/207785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEgITx"><b>Alexey Kasyanchuk</b></a><br><sub>&#64;DEgITx</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">33</td>
 <td><sub>Riga, Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/reinismx"><img src="https://avatars.githubusercontent.com/u/11248241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reinismx"><b>Reinis</b></a><br><sub>&#64;reinismx</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">10</td>
-<td><sub>Riga</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -754,7 +754,7 @@
 | 120 | [Toms Tumshais](https://github.com/tomstumshais) <sub>&#64;tomstumshais</sub> | **45** | 9 | <sub>Latvia</sub> |
 | 121 | [Oleg Oshmyan](https://github.com/astiob) <sub>&#64;astiob</sub> | **44** | 73 | <sub>Rīga, Latvia</sub> |
 | 122 | [Jānis Erdmanis](https://github.com/JanisErdmanis) <sub>&#64;JanisErdmanis</sub> | **44** | 44 | <sub>Latvia</sub> |
-| 123 | [Roberts Pumpurs](https://github.com/roberts-pumpurs) <sub>&#64;roberts-pumpurs</sub> | **43** | 71 | <sub>Latvia</sub> |
+| 123 | [Roberts Pumpurs](https://github.com/roberts-pumpurs) <sub>&#64;roberts-pumpurs</sub> | **43** | 72 | <sub>Latvia</sub> |
 | 124 | [Kristiāns Mūrmanis](https://github.com/Hiype) <sub>&#64;Hiype</sub> | **43** | 13 | <sub>Latvia</sub> |
 | 125 | [Kristaps](https://github.com/skakri) <sub>&#64;skakri</sub> | **43** | 13 | <sub>Latvia</sub> |
 | 126 | [IOTechnology](https://github.com/SIA-IOTechnology) <sub>&#64;SIA-IOTechnology</sub> | **42** | 9 | <sub>Latvia</sub> |
@@ -1654,7 +1654,7 @@
 | 996 | [Gints](https://github.com/gintsgints) <sub>&#64;gintsgints</sub> | **5** | 114 | <sub>Riga, Latvia.</sub> |
 | 997 | [Dmitrijs Zaharovs](https://github.com/divlv) <sub>&#64;divlv</sub> | **5** | 94 | <sub>Riga, Latvia</sub> |
 | 998 | [GGLVXD](https://github.com/GGLVXD) <sub>&#64;GGLVXD</sub> | **5** | 87 | <sub>Latvia</sub> |
-| 999 | [Akmal KADIROV](https://github.com/xsysfan) <sub>&#64;xsysfan</sub> | **5** | 73 | <sub>Latvia</sub> |
+| 999 | [Akmal KADIROV](https://github.com/xsysfan) <sub>&#64;xsysfan</sub> | **5** | 75 | <sub>Latvia</sub> |
 | 1000 | [Viktorija Deksne](https://github.com/vdeksne) <sub>&#64;vdeksne</sub> | **5** | 64 | <sub>Riga, Latvia</sub> |
 
 </details>

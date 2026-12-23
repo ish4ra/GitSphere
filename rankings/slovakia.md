@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 843</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><img src="https://github.com/totaljs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/totaljs/flow"><b>totaljs/flow</b></a><br><sub>Visual Programming Interface</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>605</b></td>
 <td align="right">137</td>
 <td>HTML</td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Calculator"><b>SimpleMobileTools/Simple-Calculator</b></a><br><sub>A calculator for quick simple calculations with a nice user interface and no ads</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">407</td>
 <td>Kotlin</td>
 </tr>
@@ -389,8 +389,8 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/oliver-kriska.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oliver-kriska/claude-elixir-phoenix"><b>oliver-kriska/claude-elixir-phoenix</b></a><br><sub>Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integrat…</sub></td>
-<td align="right"><b>581</b></td>
-<td align="right">47</td>
+<td align="right"><b>582</b></td>
+<td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>

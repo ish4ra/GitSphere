@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 830</sub></a> |
+| <a href="../south-africa.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 837</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -853,20 +853,20 @@
 | 219 | [trentpark8800](https://github.com/trentpark8800) <sub>&#64;trentpark8800</sub> | **105** | 29 | <sub>Johannesburg, South Africa</sub> |
 | 220 | [Alexander Chemeris](https://github.com/chemeris) <sub>&#64;chemeris</sub> | **105** | 24 | <sub>Cape Town, South Africa</sub> |
 | 221 | [King&#39;ori Maina](https://github.com/itskingori) <sub>&#64;itskingori</sub> | **105** | 8 | <sub>Cape Town, South Africa</sub> |
-| 222 | [Mandelbroccoli (Greg Thomas)](https://github.com/Mandelbroccoli-digital) <sub>&#64;Mandelbroccoli-digital</sub> | **104** | 33 | <sub>South Africa</sub> |
-| 223 | [Nyasha Hama](https://github.com/nyashahama) <sub>&#64;nyashahama</sub> | **104** | 30 | <sub>South Africa</sub> |
-| 224 | [Smangaliso Mahlwani](https://github.com/mahlwanismangaliso67-art) <sub>&#64;mahlwanismangaliso67-art</sub> | **104** | 13 | <sub>Pretoria, South Africa</sub> |
-| 225 | [Johannes Meyer](https://github.com/JohannesMeyerYC) <sub>&#64;JohannesMeyerYC</sub> | **104** | 12 | <sub>Cape Town</sub> |
-| 226 | [Kadijah](https://github.com/Kayciegh) <sub>&#64;Kayciegh</sub> | **104** | 7 | <sub>Johannesburg, South Africa</sub> |
-| 227 | [Jon AlphaIdea](https://github.com/tombqin) <sub>&#64;tombqin</sub> | **104** | 5 | <sub>South Africa</sub> |
-| 228 | [Lawrence Rabasotho](https://github.com/LawrenceTheAnalyst) <sub>&#64;LawrenceTheAnalyst</sub> | **103** | 74 | <sub>Johannesburg, South Africa</sub> |
-| 229 | [Sabur Olamilekan Yinus](https://github.com/LincolnX2) <sub>&#64;LincolnX2</sub> | **103** | 71 | <sub>Johanessburg - South Africa</sub> |
-| 230 | [Binder Tronics](https://github.com/Devilbinder) <sub>&#64;Devilbinder</sub> | **103** | 70 | <sub>South Africa</sub> |
-| 231 | [Boitumelo Rakobeloa](https://github.com/Boitumellow012) <sub>&#64;Boitumellow012</sub> | **103** | 47 | <sub>South Africa</sub> |
-| 232 | [Spike](https://github.com/looxonline) <sub>&#64;looxonline</sub> | **103** | 24 | <sub>South Africa</sub> |
-| 233 | [matdelusion](https://github.com/MasemeneMatlakanaBenny) <sub>&#64;MasemeneMatlakanaBenny</sub> | **103** | 7 | <sub>Polokwane, South Africa</sub> |
-| 234 | [WJeanSmith](https://github.com/WJeanSmith) <sub>&#64;WJeanSmith</sub> | **102** | 135 | <sub>South Africa</sub> |
-| 235 | [Mlungisi Ndlela](https://github.com/MlungisiN) <sub>&#64;MlungisiN</sub> | **102** | 11 | <sub>South Africa</sub> |
+| 222 | [Nyasha Hama](https://github.com/nyashahama) <sub>&#64;nyashahama</sub> | **104** | 30 | <sub>South Africa</sub> |
+| 223 | [Smangaliso Mahlwani](https://github.com/mahlwanismangaliso67-art) <sub>&#64;mahlwanismangaliso67-art</sub> | **104** | 13 | <sub>Pretoria, South Africa</sub> |
+| 224 | [Johannes Meyer](https://github.com/JohannesMeyerYC) <sub>&#64;JohannesMeyerYC</sub> | **104** | 12 | <sub>Cape Town</sub> |
+| 225 | [Kadijah](https://github.com/Kayciegh) <sub>&#64;Kayciegh</sub> | **104** | 7 | <sub>Johannesburg, South Africa</sub> |
+| 226 | [Jon AlphaIdea](https://github.com/tombqin) <sub>&#64;tombqin</sub> | **104** | 5 | <sub>South Africa</sub> |
+| 227 | [Lawrence Rabasotho](https://github.com/LawrenceTheAnalyst) <sub>&#64;LawrenceTheAnalyst</sub> | **103** | 74 | <sub>Johannesburg, South Africa</sub> |
+| 228 | [Sabur Olamilekan Yinus](https://github.com/LincolnX2) <sub>&#64;LincolnX2</sub> | **103** | 71 | <sub>Johanessburg - South Africa</sub> |
+| 229 | [Binder Tronics](https://github.com/Devilbinder) <sub>&#64;Devilbinder</sub> | **103** | 70 | <sub>South Africa</sub> |
+| 230 | [Boitumelo Rakobeloa](https://github.com/Boitumellow012) <sub>&#64;Boitumellow012</sub> | **103** | 47 | <sub>South Africa</sub> |
+| 231 | [Spike](https://github.com/looxonline) <sub>&#64;looxonline</sub> | **103** | 24 | <sub>South Africa</sub> |
+| 232 | [WJeanSmith](https://github.com/WJeanSmith) <sub>&#64;WJeanSmith</sub> | **102** | 135 | <sub>South Africa</sub> |
+| 233 | [Mandelbroccoli (Greg Thomas)](https://github.com/Mandelbroccoli-digital) <sub>&#64;Mandelbroccoli-digital</sub> | **102** | 33 | <sub>South Africa</sub> |
+| 234 | [Mlungisi Ndlela](https://github.com/MlungisiN) <sub>&#64;MlungisiN</sub> | **102** | 11 | <sub>South Africa</sub> |
+| 235 | [matdelusion](https://github.com/MasemeneMatlakanaBenny) <sub>&#64;MasemeneMatlakanaBenny</sub> | **102** | 7 | <sub>Polokwane, South Africa</sub> |
 | 236 | [Ernest Bhekizwe Shongwe](https://github.com/bshongwe) <sub>&#64;bshongwe</sub> | **101** | 320 | <sub>Johannesburg, South Africa</sub> |
 | 237 | [Git It Bunny](https://github.com/gititbunny) <sub>&#64;gititbunny</sub> | **101** | 40 | <sub>South Africa</sub> |
 | 238 | [Arnold](https://github.com/ArnoldT01) <sub>&#64;ArnoldT01</sub> | **101** | 22 | <sub>Pretoria, Gauteng, South Africa</sub> |

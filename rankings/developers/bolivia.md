@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 881</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 884</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -647,38 +647,38 @@
 </tr>
 <tr>
 <td align="right">90</td>
+<td><a href="https://github.com/LuisaMora"><img src="https://avatars.githubusercontent.com/u/79343096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisaMora"><b>Luisa Mora</b></a><br><sub>&#64;LuisaMora</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">25</td>
+<td><sub>Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><a href="https://github.com/yamir84"><img src="https://avatars.githubusercontent.com/u/47259596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yamir84"><b>IOTHOST</b></a><br><sub>&#64;yamir84</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">19</td>
 <td><sub>La Paz/Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/tecnocrata"><img src="https://avatars.githubusercontent.com/u/709446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tecnocrata"><b>Enrique Ortuño</b></a><br><sub>&#64;tecnocrata</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">93</td>
 <td><sub>Cochabamba, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/oliverSCZ"><img src="https://avatars.githubusercontent.com/u/87836464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oliverSCZ"><b>J. Oliver Coimbra</b></a><br><sub>&#64;oliverSCZ</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">65</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/Mirandaaca"><img src="https://avatars.githubusercontent.com/u/113213195?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mirandaaca"><b>Cristopher Miranda Aramayo</b></a><br><sub>&#64;Mirandaaca</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">42</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/LuisaMora"><img src="https://avatars.githubusercontent.com/u/79343096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuisaMora"><b>Luisa Mora</b></a><br><sub>&#64;LuisaMora</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">25</td>
-<td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>

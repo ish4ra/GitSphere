@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><img src="https://github.com/beihaili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beihaili/Get-Started-with-Web3"><b>beihaili/Get-Started-with-Web3</b></a><br><sub>Open-source bilingual AI-native Web3 curriculum: wallets, Bitcoin, Ethereum, DeFi, L2, DAO, smart accounts, llms.txt an…</sub></td>
 <td align="right"><b>614</b></td>
-<td align="right">64</td>
+<td align="right">66</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-giveaways-bot"><b>Androz2091/discord-giveaways-bot</b></a><br><sub>🎁Giveways Bot using the discord-giveaways package</sub></td>
-<td align="right"><b>207</b></td>
+<td align="right"><b>206</b></td>
 <td align="right">163</td>
 <td>JavaScript</td>
 </tr>
@@ -767,7 +767,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 119 stars; 150 attributed candidates are tracked.
 - 138 multi-repository owners are queued for expansion.
-- **Location discovery:** term 51 of 71 in round 1.
+- **Location discovery:** term 54 of 71 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

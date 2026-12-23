@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 933</sub></a> |
+| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 938</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/vmg"><img src="https://avatars.githubusercontent.com/u/42793?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmg"><b>Vicent Martí</b></a><br><sub>&#64;vmg</sub></td>
-<td align="right"><b>2,068</b></td>
+<td align="right"><b>2,067</b></td>
 <td align="right">115</td>
 <td><sub>Madrid</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/R0rt1z2"><img src="https://avatars.githubusercontent.com/u/39171306?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R0rt1z2"><b>Roger Ortiz</b></a><br><sub>&#64;R0rt1z2</sub></td>
-<td align="right"><b>1,176</b></td>
+<td align="right"><b>1,178</b></td>
 <td align="right">100</td>
 <td><sub>Barcelona, Spain</sub></td>
 </tr>
@@ -803,7 +803,7 @@
 | 169 | [Jesús Espino](https://github.com/jespino) <sub>&#64;jespino</sub> | **574** | 317 | <sub>Madrid, Spain</sub> |
 | 170 | [Joaquín Sánchez](https://github.com/userquin) <sub>&#64;userquin</sub> | **573** | 502 | <sub>Madrid, Spain</sub> |
 | 171 | [Miguel Otero Pedrido](https://github.com/MichaelisTrofficus) <sub>&#64;MichaelisTrofficus</sub> | **572** | 59 | <sub>Almería, Spain</sub> |
-| 172 | [Adil Moujahid](https://github.com/adilmoujahid) <sub>&#64;adilmoujahid</sub> | **568** | 44 | <sub>Barcelona, Spain</sub> |
+| 172 | [Adil Moujahid](https://github.com/adilmoujahid) <sub>&#64;adilmoujahid</sub> | **566** | 44 | <sub>Barcelona, Spain</sub> |
 | 173 | [José Antonio Jiménez Campos](https://github.com/RavenSystem) <sub>&#64;RavenSystem</sub> | **564** | 31 | <sub>Spain</sub> |
 | 174 | [Carlos Sanchez](https://github.com/carlossg) <sub>&#64;carlossg</sub> | **560** | 266 | <sub>Spain</sub> |
 | 175 | [Andy Dawson](https://github.com/AD7six) <sub>&#64;AD7six</sub> | **560** | 15 | <sub>Spain</sub> |
@@ -1212,10 +1212,10 @@
 | 562 | [Nacho García Fernández](https://github.com/0xNacho) <sub>&#64;0xNacho</sub> | **203** | 55 | <sub>Spain</sub> |
 | 563 | [Eduardo Macarron](https://github.com/emacarron) <sub>&#64;emacarron</sub> | **203** | 43 | <sub>Spain</sub> |
 | 564 | [Daniel Espinosa](https://github.com/D4NYED) <sub>&#64;D4NYED</sub> | **203** | 24 | <sub>Jerez de la Frontera</sub> |
-| 565 | [Pablo González Rubio](https://github.com/pagoru) <sub>&#64;pagoru</sub> | **202** | 157 | <sub>Madrid, Spain</sub> |
-| 566 | [Adrian Salceanu](https://github.com/essenciary) <sub>&#64;essenciary</sub> | **202** | 63 | <sub>Sitges, Barcelona, Spain</sub> |
-| 567 | [Rafaell Lycan](https://github.com/rafaell-lycan) <sub>&#64;rafaell-lycan</sub> | **202** | 28 | <sub>Barcelona, Spain</sub> |
-| 568 | [Stevens](https://github.com/StevensND) <sub>&#64;StevensND</sub> | **202** | 18 | <sub>Spain / España</sub> |
+| 565 | [Stevens](https://github.com/StevensND) <sub>&#64;StevensND</sub> | **203** | 18 | <sub>Spain / España</sub> |
+| 566 | [Pablo González Rubio](https://github.com/pagoru) <sub>&#64;pagoru</sub> | **202** | 157 | <sub>Madrid, Spain</sub> |
+| 567 | [Adrian Salceanu](https://github.com/essenciary) <sub>&#64;essenciary</sub> | **202** | 63 | <sub>Sitges, Barcelona, Spain</sub> |
+| 568 | [Rafaell Lycan](https://github.com/rafaell-lycan) <sub>&#64;rafaell-lycan</sub> | **202** | 28 | <sub>Barcelona, Spain</sub> |
 | 569 | [Mario Girón Martín](https://github.com/mariogiron) <sub>&#64;mariogiron</sub> | **200** | 47 | <sub>Madrid</sub> |
 | 570 | [Jaime Marquínez Ferrándiz](https://github.com/jaimeMF) <sub>&#64;jaimeMF</sub> | **200** | 40 | <sub>Spain</sub> |
 | 571 | [Álvaro Sánchez-Mariscal](https://github.com/alvarosanchez) <sub>&#64;alvarosanchez</sub> | **199** | 116 | <sub>Madrid</sub> |

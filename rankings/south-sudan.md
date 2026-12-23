@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/Maiz27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maiz27/stale-mates"><b>Maiz27/stale-mates</b></a><br><sub>A full-stack chess platform using SvelteKit, WebSockets, and the Stockfish engine, featuring adjustable AI difficulty,…</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/in0finite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/in0finite/ALPC"><b>in0finite/ALPC</b></a><br><sub>Slightly modified version of SandboxEscaper&#39;s ALPC-TaskSched-LPE exploit</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/Maiz27.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Maiz27/stale-mates"><b>Maiz27/stale-mates</b></a><br><sub>A full-stack chess platform using SvelteKit, WebSockets, and the Stockfish engine, featuring adjustable AI difficulty,…</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">38</td>

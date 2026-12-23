@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 690</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -500,38 +500,38 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/AliYusuf95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliYusuf95/manager.io"><b>AliYusuf95/manager.io</b></a><br><sub>Containerized Manager.io Server. Manager is accounting software. Updated daily with GitHub actions with versions tag</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">1</td>
+<td>Dockerfile</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/FnrDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FnrDev/role-components"><b>FnrDev/role-components</b></a><br><sub>An easy bot to create discord buttons &amp; select menu components.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/sayed3li97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sayed3li97/Chat-Gemini-Native-Android"><b>sayed3li97/Chat-Gemini-Native-Android</b></a><br><sub>Open-source Android chat app for the Gemini API via Google AI Studio. Send messages, upload and remove images, built wi…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/fairbird.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fairbird/KeyAdder"><b>fairbird/KeyAdder</b></a></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Muzzy73.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muzzy73/rclone_integration"><b>Muzzy73/rclone&#95;integration</b></a><br><sub>Frappe integration with Rclone</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">73</td>
-<td><img src="https://github.com/AliYusuf95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliYusuf95/manager.io"><b>AliYusuf95/manager.io</b></a><br><sub>Containerized Manager.io Server. Manager is accounting software. Updated daily with GitHub actions with versions tag</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">1</td>
-<td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -752,9 +752,9 @@
 | Perl | 1 | ▍ | 16 | #42 <a href="https://github.com/sayedather/bootimg_tools">sayedather/bootimg&#95;tools</a> |
 | Go | 1 | ▍ | 12 | #59 <a href="https://github.com/eslam-allam/spring-initializer-go">eslam-allam/spring-initializer-go</a> |
 | BitBake | 1 | ▍ | 11 | #62 <a href="https://github.com/fairbird/openpli-dreambox-oe-core">fairbird/openpli-dreambox-oe-core</a> |
+| Dockerfile | 1 | ▍ | 11 | #69 <a href="https://github.com/AliYusuf95/manager.io">AliYusuf95/manager.io</a> |
 | EJS | 1 | ▍ | 11 | #63 <a href="https://github.com/FnrDev/dashboard">FnrDev/dashboard</a> |
-| Dockerfile | 1 | ▍ | 10 | #73 <a href="https://github.com/AliYusuf95/manager.io">AliYusuf95/manager.io</a> |
-| Kotlin | 1 | ▍ | 10 | #70 <a href="https://github.com/sayed3li97/Chat-Gemini-Native-Android">sayed3li97/Chat-Gemini-Native-Android</a> |
+| Kotlin | 1 | ▍ | 10 | #71 <a href="https://github.com/sayed3li97/Chat-Gemini-Native-Android">sayed3li97/Chat-Gemini-Native-Android</a> |
 | AutoHotkey | 1 | ▍ | 8 | #88 <a href="https://github.com/a7md0/InstagramDMCleaner">a7md0/InstagramDMCleaner</a> |
 | Vue | 1 | ▍ | 7 | #95 <a href="https://github.com/alinoaimi/v-minusplusinput">alinoaimi/v-minusplusinput</a> |
 

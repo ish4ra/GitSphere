@@ -1244,16 +1244,16 @@
 | 594 | [Cédric De Craim](https://github.com/cedec1985) <sub>&#64;cedec1985</sub> | **77** | 12 | <sub>Belgium</sub> |
 | 595 | [Maxim Van de Wynckel](https://github.com/Maximvdw) <sub>&#64;Maximvdw</sub> | **76** | 157 | <sub>Aalst, Belgium</sub> |
 | 596 | [Stefaan Lippens](https://github.com/soxofaan) <sub>&#64;soxofaan</sub> | **76** | 138 | <sub>Belgium</sub> |
-| 597 | [Ryan M.](https://github.com/nightwolfz) <sub>&#64;nightwolfz</sub> | **76** | 112 | <sub>Belgium</sub> |
-| 598 | [Simon Schoeters](https://github.com/cimm) <sub>&#64;cimm</sub> | **76** | 57 | <sub>Belgium</sub> |
-| 599 | [Matthias Van Parijs](https://github.com/matvp91) <sub>&#64;matvp91</sub> | **76** | 42 | <sub>Belgium</sub> |
-| 600 | [Omar Sherif Ali](https://github.com/omar-sherif9992) <sub>&#64;omar-sherif9992</sub> | **76** | 30 | <sub>namur, Belgium</sub> |
-| 601 | [Jérôme KUNEGIS](https://github.com/kunegis) <sub>&#64;kunegis</sub> | **76** | 20 | <sub>Bruxelles, Belgium</sub> |
-| 602 | [Zunaira](https://github.com/zzunairaa) <sub>&#64;zzunairaa</sub> | **76** | 20 | <sub>Ghent, Belgium</sub> |
-| 603 | [Muhamad Awad](https://github.com/muhamadazmy) <sub>&#64;muhamadazmy</sub> | **76** | 16 | <sub>Ghent/Belgium</sub> |
-| 604 | [IDEAS LAB](https://github.com/ciortanmadalina) <sub>&#64;ciortanmadalina</sub> | **76** | 0 | <sub>Brussels</sub> |
-| 605 | [Dylan Van Assche](https://github.com/DylanVanAssche) <sub>&#64;DylanVanAssche</sub> | **75** | 131 | <sub>Belgium</sub> |
-| 606 | [Jos Dehaes](https://github.com/joske) <sub>&#64;joske</sub> | **75** | 117 | <sub>Belgium</sub> |
+| 597 | [Jos Dehaes](https://github.com/joske) <sub>&#64;joske</sub> | **76** | 117 | <sub>Belgium</sub> |
+| 598 | [Ryan M.](https://github.com/nightwolfz) <sub>&#64;nightwolfz</sub> | **76** | 112 | <sub>Belgium</sub> |
+| 599 | [Simon Schoeters](https://github.com/cimm) <sub>&#64;cimm</sub> | **76** | 57 | <sub>Belgium</sub> |
+| 600 | [Matthias Van Parijs](https://github.com/matvp91) <sub>&#64;matvp91</sub> | **76** | 42 | <sub>Belgium</sub> |
+| 601 | [Omar Sherif Ali](https://github.com/omar-sherif9992) <sub>&#64;omar-sherif9992</sub> | **76** | 30 | <sub>namur, Belgium</sub> |
+| 602 | [Jérôme KUNEGIS](https://github.com/kunegis) <sub>&#64;kunegis</sub> | **76** | 20 | <sub>Bruxelles, Belgium</sub> |
+| 603 | [Zunaira](https://github.com/zzunairaa) <sub>&#64;zzunairaa</sub> | **76** | 20 | <sub>Ghent, Belgium</sub> |
+| 604 | [Muhamad Awad](https://github.com/muhamadazmy) <sub>&#64;muhamadazmy</sub> | **76** | 16 | <sub>Ghent/Belgium</sub> |
+| 605 | [IDEAS LAB](https://github.com/ciortanmadalina) <sub>&#64;ciortanmadalina</sub> | **76** | 0 | <sub>Brussels</sub> |
+| 606 | [Dylan Van Assche](https://github.com/DylanVanAssche) <sub>&#64;DylanVanAssche</sub> | **75** | 131 | <sub>Belgium</sub> |
 | 607 | [Patrick Hochstenbach](https://github.com/phochste) <sub>&#64;phochste</sub> | **75** | 102 | <sub>Ghent, Belgium</sub> |
 | 608 | [Vincent Claes](https://github.com/vincentclaes) <sub>&#64;vincentclaes</sub> | **75** | 94 | <sub>Belgium</sub> |
 | 609 | [Emeric Beaufays](https://github.com/ebeaufay) <sub>&#64;ebeaufay</sub> | **75** | 9 | <sub>Belgium</sub> |
@@ -1584,7 +1584,7 @@
 | 926 | [Bob Thiry](https://github.com/thygate) <sub>&#64;thygate</sub> | **51** | 3 | <sub>Belgium</sub> |
 | 927 | [Daan Raman](https://github.com/daanraman) <sub>&#64;daanraman</sub> | **51** | 0 | <sub>Belgium</sub> |
 | 928 | [Siful Islam](https://github.com/sifulbd) <sub>&#64;sifulbd</sub> | **50** | 163 | <sub>Ghent, Belgium</sub> |
-| 929 | [Jérémie](https://github.com/lp1dev) <sub>&#64;lp1dev</sub> | **50** | 147 | <sub>Belgium</sub> |
+| 929 | [Jérémie](https://github.com/lp1dev) <sub>&#64;lp1dev</sub> | **50** | 148 | <sub>Belgium</sub> |
 | 930 | [Christophe VG](https://github.com/christophevg) <sub>&#64;christophevg</sub> | **50** | 93 | <sub>Baal, Belgium</sub> |
 | 931 | [Markus Magnuson](https://github.com/alimony) <sub>&#64;alimony</sub> | **50** | 68 | <sub>Brussels, Belgium</sub> |
 | 932 | [XingyuZhang](https://github.com/XingyuZhang2018) <sub>&#64;XingyuZhang2018</sub> | **50** | 52 | <sub>Belgium</sub> |

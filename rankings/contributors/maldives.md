@@ -1057,17 +1057,17 @@
 | 221 | [Razna Ali Mohamed](https://github.com/a293546-maker) <sub>&#64;a293546-maker</sub> | **8** | 5 | 0 | 0 | 0 |
 | 222 | [Grey Worm](https://github.com/greworm) <sub>&#64;greworm</sub> | **8** | 5 | 0 | 0 | 0 |
 | 223 | [Mohamed Aiham](https://github.com/pabotikinvestment) <sub>&#64;pabotikinvestment</sub> | **8** | 4 | 0 | 0 | 0 |
-| 224 | [عبد الرحمن جينه](https://github.com/Rahma765) <sub>&#64;Rahma765</sub> | **8** | 2 | 0 | 0 | 1 |
-| 225 | [Aboobakuru Suhail](https://github.com/aboobakurusuheyl) <sub>&#64;aboobakurusuheyl</sub> | **8** | 1 | 0 | 0 | 0 |
-| 226 | [Hassan Iyan Abdul Raheem](https://github.com/HassanIyan) <sub>&#64;HassanIyan</sub> | **7** | 7 | 0 | 0 | 0 |
-| 227 | [Mahjoom Hussain](https://github.com/mahujoomhussain-alt) <sub>&#64;mahujoomhussain-alt</sub> | **7** | 7 | 0 | 0 | 0 |
-| 228 | [Mohamed Wishan](https://github.com/wuksoy) <sub>&#64;wuksoy</sub> | **7** | 7 | 0 | 0 | 0 |
-| 229 | [Hussain Nazan Naeem](https://github.com/nazan) <sub>&#64;nazan</sub> | **7** | 6 | 0 | 0 | 0 |
-| 230 | [Mish](https://github.com/MishalAreef) <sub>&#64;MishalAreef</sub> | **7** | 6 | 0 | 0 | 0 |
-| 231 | [Lysha Ahmed Jaufar](https://github.com/LyshaJaufar) <sub>&#64;LyshaJaufar</sub> | **7** | 5 | 0 | 0 | 0 |
-| 232 | [Nimesh Pehesara Ekanayake](https://github.com/muse2k21) <sub>&#64;muse2k21</sub> | **7** | 5 | 0 | 0 | 0 |
-| 233 | [Nihaz Ali Zahir](https://github.com/nihax) <sub>&#64;nihax</sub> | **7** | 5 | 0 | 0 | 0 |
-| 234 | [Mohamed Haneef](https://github.com/hanyfu) <sub>&#64;hanyfu</sub> | **7** | 4 | 0 | 0 | 0 |
+| 224 | [Aboobakuru Suhail](https://github.com/aboobakurusuheyl) <sub>&#64;aboobakurusuheyl</sub> | **8** | 1 | 0 | 0 | 0 |
+| 225 | [Hassan Iyan Abdul Raheem](https://github.com/HassanIyan) <sub>&#64;HassanIyan</sub> | **7** | 7 | 0 | 0 | 0 |
+| 226 | [Mahjoom Hussain](https://github.com/mahujoomhussain-alt) <sub>&#64;mahujoomhussain-alt</sub> | **7** | 7 | 0 | 0 | 0 |
+| 227 | [Mohamed Wishan](https://github.com/wuksoy) <sub>&#64;wuksoy</sub> | **7** | 7 | 0 | 0 | 0 |
+| 228 | [Hussain Nazan Naeem](https://github.com/nazan) <sub>&#64;nazan</sub> | **7** | 6 | 0 | 0 | 0 |
+| 229 | [Mish](https://github.com/MishalAreef) <sub>&#64;MishalAreef</sub> | **7** | 6 | 0 | 0 | 0 |
+| 230 | [Lysha Ahmed Jaufar](https://github.com/LyshaJaufar) <sub>&#64;LyshaJaufar</sub> | **7** | 5 | 0 | 0 | 0 |
+| 231 | [Nimesh Pehesara Ekanayake](https://github.com/muse2k21) <sub>&#64;muse2k21</sub> | **7** | 5 | 0 | 0 | 0 |
+| 232 | [Nihaz Ali Zahir](https://github.com/nihax) <sub>&#64;nihax</sub> | **7** | 5 | 0 | 0 | 0 |
+| 233 | [Mohamed Haneef](https://github.com/hanyfu) <sub>&#64;hanyfu</sub> | **7** | 4 | 0 | 0 | 0 |
+| 234 | [عبد الرحمن جينه](https://github.com/Rahma765) <sub>&#64;Rahma765</sub> | **7** | 2 | 0 | 0 | 1 |
 | 235 | [Rafahath Ibrahim](https://github.com/rafahath-ibrahim) <sub>&#64;rafahath-ibrahim</sub> | **6** | 5 | 0 | 0 | 0 |
 | 236 | [msheeraz](https://github.com/msheeraz) <sub>&#64;msheeraz</sub> | **6** | 5 | 0 | 0 | 0 |
 | 237 | [Mootss](https://github.com/Mootss) <sub>&#64;Mootss</sub> | **6** | 4 | 0 | 0 | 0 |

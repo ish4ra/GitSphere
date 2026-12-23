@@ -962,18 +962,18 @@
 | 320 | [Nuclear weapon](https://github.com/dankriva) <sub>&#64;dankriva</sub> | **0** | 1 | <sub>cat island</sub> |
 | 321 | [Demetri1388](https://github.com/Demetri1388) <sub>&#64;Demetri1388</sub> | **0** | 1 | <sub>Nassau, Bahamas</sub> |
 | 322 | [EduLearn Connect](https://github.com/edulearnconnect) <sub>&#64;edulearnconnect</sub> | **0** | 1 | <sub>The Bahamas</sub> |
-| 323 | [Jaycee Sochi](https://github.com/emokiiii) <sub>&#64;emokiiii</sub> | **0** | 1 | <sub>Bahamas</sub> |
-| 324 | [Filomena Bozhidar](https://github.com/Filomena-Bozhidar) <sub>&#64;Filomena-Bozhidar</sub> | **0** | 1 | <sub>Bahamas</sub> |
-| 325 | [globalsunintegration](https://github.com/globalsunintegration) <sub>&#64;globalsunintegration</sub> | **0** | 1 | <sub>The Bahamas</sub> |
-| 326 | [Greg](https://github.com/gmr0780) <sub>&#64;gmr0780</sub> | **0** | 1 | <sub>Bahamas</sub> |
-| 327 | [:p](https://github.com/ishedbloodtears) <sub>&#64;ishedbloodtears</sub> | **0** | 1 | <sub>bahamas</sub> |
-| 328 | [Jahid Giobbe](https://github.com/Jahid-Giobbe) <sub>&#64;Jahid-Giobbe</sub> | **0** | 1 | <sub>Bahamas</sub> |
-| 329 | [Tecknocure](https://github.com/jasonleach9) <sub>&#64;jasonleach9</sub> | **0** | 1 | <sub>Bahamas</sub> |
-| 330 | [Jimmy](https://github.com/JayUnreal) <sub>&#64;JayUnreal</sub> | **0** | 1 | <sub>Nassau, Bahamas</sub> |
-| 331 | [Kovsky Webb Etienne](https://github.com/kovsky28) <sub>&#64;kovsky28</sub> | **0** | 1 | <sub>Bahamas</sub> |
-| 332 | [Marcus C. Collins](https://github.com/MarcusCollin) <sub>&#64;MarcusCollin</sub> | **0** | 1 | <sub>Bahamas</sub> |
-| 333 | [mars](https://github.com/marsipann) <sub>&#64;marsipann</sub> | **0** | 1 | <sub>The Bahamas</sub> |
-| 334 | [Marchello Burnside](https://github.com/mbproductions242-svg) <sub>&#64;mbproductions242-svg</sub> | **0** | 1 | <sub>Nassau, Bahamas,NP</sub> |
+| 323 | [Filomena Bozhidar](https://github.com/Filomena-Bozhidar) <sub>&#64;Filomena-Bozhidar</sub> | **0** | 1 | <sub>Bahamas</sub> |
+| 324 | [globalsunintegration](https://github.com/globalsunintegration) <sub>&#64;globalsunintegration</sub> | **0** | 1 | <sub>The Bahamas</sub> |
+| 325 | [Greg](https://github.com/gmr0780) <sub>&#64;gmr0780</sub> | **0** | 1 | <sub>Bahamas</sub> |
+| 326 | [:p](https://github.com/ishedbloodtears) <sub>&#64;ishedbloodtears</sub> | **0** | 1 | <sub>bahamas</sub> |
+| 327 | [Jahid Giobbe](https://github.com/Jahid-Giobbe) <sub>&#64;Jahid-Giobbe</sub> | **0** | 1 | <sub>Bahamas</sub> |
+| 328 | [Tecknocure](https://github.com/jasonleach9) <sub>&#64;jasonleach9</sub> | **0** | 1 | <sub>Bahamas</sub> |
+| 329 | [Jimmy](https://github.com/JayUnreal) <sub>&#64;JayUnreal</sub> | **0** | 1 | <sub>Nassau, Bahamas</sub> |
+| 330 | [Kovsky Webb Etienne](https://github.com/kovsky28) <sub>&#64;kovsky28</sub> | **0** | 1 | <sub>Bahamas</sub> |
+| 331 | [Marcus C. Collins](https://github.com/MarcusCollin) <sub>&#64;MarcusCollin</sub> | **0** | 1 | <sub>Bahamas</sub> |
+| 332 | [mars](https://github.com/marsipann) <sub>&#64;marsipann</sub> | **0** | 1 | <sub>The Bahamas</sub> |
+| 333 | [Marchello Burnside](https://github.com/mbproductions242-svg) <sub>&#64;mbproductions242-svg</sub> | **0** | 1 | <sub>Nassau, Bahamas,NP</sub> |
+| 334 | [Jaycee Sochi](https://github.com/Pyxlette) <sub>&#64;Pyxlette</sub> | **0** | 1 | <sub>Bahamas</sub> |
 | 335 | [Rojay L Arinze](https://github.com/RLA-Dev23) <sub>&#64;RLA-Dev23</sub> | **0** | 1 | <sub>The Bahamas</sub> |
 | 336 | [TsarMario](https://github.com/TsarMario-bot) <sub>&#64;TsarMario-bot</sub> | **0** | 1 | <sub>Nassau,The Bahamas</sub> |
 | 337 | [Vincent](https://github.com/VJones417) <sub>&#64;VJones417</sub> | **0** | 1 | <sub>New York &amp; Bahamas</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 848</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 854</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/digitros.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitros/nextjs-fastapi"><b>digitros/nextjs-fastapi</b></a></td>
 <td align="right"><b>608</b></td>
-<td align="right">159</td>
+<td align="right">158</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -460,14 +460,14 @@
 <td align="right">63</td>
 <td><img src="https://github.com/Tmeister.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tmeister/wp-api-jwt-auth"><b>Tmeister/wp-api-jwt-auth</b></a><br><sub>A simple plugin to add JSON Web Token (JWT) Authentication to WP REST API</sub></td>
 <td align="right"><b>589</b></td>
-<td align="right">156</td>
+<td align="right">155</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">64</td>
 <td><img src="https://github.com/samacs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samacs/simple_html_dom"><b>samacs/simple&#95;html&#95;dom</b></a><br><sub>Just a Simple HTML DOM library fork. (http://simplehtmldom.sourceforge.net/)</sub></td>
 <td align="right"><b>581</b></td>
-<td align="right">520</td>
+<td align="right">519</td>
 <td>HTML</td>
 </tr>
 <tr>

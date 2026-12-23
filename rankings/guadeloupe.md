@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.3k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GP.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/GwadaLUG.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GwadaLUG/pico-read-speaker"><b>GwadaLUG/pico-read-speaker</b></a><br><sub>Using Pico2wave to ease from the recovery text to the clipboard or a file so unlimited.</sub></td>
-<td align="right"><b>22</b></td>
+<td align="right"><b>21</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 17 | ████████ | 81 | #6 <a href="https://github.com/GwadaLUG/pico-read-speaker">GwadaLUG/pico-read-speaker</a> |
+| Python | 17 | ████████ | 80 | #6 <a href="https://github.com/GwadaLUG/pico-read-speaker">GwadaLUG/pico-read-speaker</a> |
 | JavaScript | 13 | ██████▏ | 21 | #19 <a href="https://github.com/D0wzy/ViteMonPrenom">D0wzy/ViteMonPrenom</a> |
 | TypeScript | 11 | █████▏ | 16 | #36 <a href="https://github.com/macojaune/marvinldotcom">macojaune/marvinldotcom</a> |
 | Ruby | 11 | █████▏ | 12 | #27 <a href="https://github.com/gillesmathurin/location">gillesmathurin/location</a> |

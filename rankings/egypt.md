@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 958</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 964</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -655,7 +655,7 @@
 <tr>
 <td align="right">91</td>
 <td><img src="https://github.com/ywmaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot"><b>ywmaa/Advanced-Movement-System-Godot</b></a><br><sub>This project is a template for creating advanced Third/First Person movement in GODOT</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>631</b></td>
 <td align="right">50</td>
 <td>GDScript</td>
 </tr>
@@ -705,13 +705,13 @@
 <td align="right">98</td>
 <td><img src="https://github.com/linkeddata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/linkeddata/rdflib.js"><b>linkeddata/rdflib.js</b></a><br><sub>Linked Data API for JavaScript</sub></td>
 <td align="right"><b>599</b></td>
-<td align="right">147</td>
+<td align="right">148</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/mkassm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mkassm/References_Books"><b>mkassm/References&#95;Books</b></a><br><sub>My awseome reference books library</sub></td>
-<td align="right"><b>591</b></td>
+<td align="right"><b>592</b></td>
 <td align="right">28</td>
 <td>HTML</td>
 </tr>
@@ -749,7 +749,7 @@
 | Dart | 1 | ▎ | 736 | #74 <a href="https://github.com/AhmedLSayed9/deliverzler">AhmedLSayed9/deliverzler</a> |
 | Rust | 1 | ▎ | 684 | #86 <a href="https://github.com/MindPatch/scant3r">MindPatch/scant3r</a> |
 | ShaderLab | 1 | ▎ | 655 | #88 <a href="https://github.com/marcozakaria/URP-LWRP-Shaders">marcozakaria/URP-LWRP-Shaders</a> |
-| GDScript | 1 | ▎ | 630 | #91 <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot">ywmaa/Advanced-Movement-System-Godot</a> |
+| GDScript | 1 | ▎ | 631 | #91 <a href="https://github.com/ywmaa/Advanced-Movement-System-Godot">ywmaa/Advanced-Movement-System-Godot</a> |
 
 </details>
 

@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BruinGrowly"><b>Wellington Taureka</b></a><br><sub>&#64;BruinGrowly · 260 followers</sub></td>
+<td><a href="https://github.com/BruinGrowly"><img src="https://avatars.githubusercontent.com/u/217932072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BruinGrowly"><b>Wellington Taureka</b></a><br><sub>&#64;BruinGrowly · 258 followers</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">96</td>
 <td align="right">13</td>
@@ -602,6 +602,15 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/Sammy511-2026"><img src="https://avatars.githubusercontent.com/u/319834449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sammy511-2026"><b>Samuel Wini Kila</b></a><br><sub>&#64;Sammy511-2026 · 0 followers</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">37</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/syapeinudugeig58-coder"><img src="https://avatars.githubusercontent.com/u/348096692?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syapeinudugeig58-coder"><b>Serah Yapein Udugeig</b></a><br><sub>&#64;syapeinudugeig58-coder · 0 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">38</td>
@@ -610,7 +619,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/elizatrk02-lgtm"><img src="https://avatars.githubusercontent.com/u/224416879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elizatrk02-lgtm"><b>Elizabeth Taureka</b></a><br><sub>&#64;elizatrk02-lgtm · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">38</td>
@@ -619,7 +628,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/mlaveil"><img src="https://avatars.githubusercontent.com/u/79574767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mlaveil"><b>mlaveil</b></a><br><sub>&#64;mlaveil · 0 followers</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">36</td>
@@ -628,19 +637,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/ezekieltambure"><img src="https://avatars.githubusercontent.com/u/282726769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezekieltambure"><b>JOSEPH TAMBURE EZEKIEL</b></a><br><sub>&#64;ezekieltambure · 0 followers</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">32</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">69</td>
-<td><a href="https://github.com/Sammy511-2026"><img src="https://avatars.githubusercontent.com/u/319834449?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sammy511-2026"><b>Samuel Wini Kila</b></a><br><sub>&#64;Sammy511-2026 · 0 followers</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">30</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

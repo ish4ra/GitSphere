@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 654</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 659</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -767,16 +767,16 @@
 | 133 | [David Flores](https://github.com/davidddfm) <sub>&#64;davidddfm</sub> | **14** | 2 | <sub>Panama</sub> |
 | 134 | [Ulises Gonzalez](https://github.com/gonzalezulises) <sub>&#64;gonzalezulises</sub> | **13** | 209 | <sub>Panama</sub> |
 | 135 | [Omar Sosa](https://github.com/omar1779) <sub>&#64;omar1779</sub> | **13** | 57 | <sub>Panama</sub> |
-| 136 | [Ernesto Reinaldo Barreiro](https://github.com/reiern70) <sub>&#64;reiern70</sub> | **13** | 46 | <sub>Panama</sub> |
-| 137 | [Luciano Zavala](https://github.com/luccianozz) <sub>&#64;luccianozz</sub> | **13** | 44 | <sub>Panama City, Panama.</sub> |
-| 138 | [Eddy Cedeño](https://github.com/Migue28) <sub>&#64;Migue28</sub> | **13** | 32 | <sub>Panama</sub> |
-| 139 | [Roberto Andres Rafael Gutiérrez Suárez](https://github.com/robertoargs) <sub>&#64;robertoargs</sub> | **13** | 31 | <sub>Panama</sub> |
-| 140 | [Leon](https://github.com/leonyarov) <sub>&#64;leonyarov</sub> | **13** | 25 | <sub>Yeruham, Panama</sub> |
-| 141 | [szir](https://github.com/szircj) <sub>&#64;szircj</sub> | **13** | 4 | <sub>Panama,City</sub> |
-| 142 | [Karina Diaz](https://github.com/KariD13) <sub>&#64;KariD13</sub> | **13** | 2 | <sub>Panama</sub> |
-| 143 | [Bruno Carbone](https://github.com/brunocarbone3000) <sub>&#64;brunocarbone3000</sub> | **13** | 1 | <sub>Panama</sub> |
-| 144 | [Javier Acosta Tullock](https://github.com/captainsparrow10) <sub>&#64;captainsparrow10</sub> | **13** | 1 | <sub>Panama</sub> |
-| 145 | [Francisco Quintero](https://github.com/HunterX-7) <sub>&#64;HunterX-7</sub> | **12** | 52 | <sub>Panama, Panama</sub> |
+| 136 | [Luciano Zavala](https://github.com/luccianozz) <sub>&#64;luccianozz</sub> | **13** | 44 | <sub>Panama City, Panama.</sub> |
+| 137 | [Eddy Cedeño](https://github.com/Migue28) <sub>&#64;Migue28</sub> | **13** | 32 | <sub>Panama</sub> |
+| 138 | [Roberto Andres Rafael Gutiérrez Suárez](https://github.com/robertoargs) <sub>&#64;robertoargs</sub> | **13** | 31 | <sub>Panama</sub> |
+| 139 | [Leon](https://github.com/leonyarov) <sub>&#64;leonyarov</sub> | **13** | 25 | <sub>Yeruham, Panama</sub> |
+| 140 | [szir](https://github.com/szircj) <sub>&#64;szircj</sub> | **13** | 4 | <sub>Panama,City</sub> |
+| 141 | [Karina Diaz](https://github.com/KariD13) <sub>&#64;KariD13</sub> | **13** | 2 | <sub>Panama</sub> |
+| 142 | [Bruno Carbone](https://github.com/brunocarbone3000) <sub>&#64;brunocarbone3000</sub> | **13** | 1 | <sub>Panama</sub> |
+| 143 | [Javier Acosta Tullock](https://github.com/captainsparrow10) <sub>&#64;captainsparrow10</sub> | **13** | 1 | <sub>Panama</sub> |
+| 144 | [Francisco Quintero](https://github.com/HunterX-7) <sub>&#64;HunterX-7</sub> | **12** | 52 | <sub>Panama, Panama</sub> |
+| 145 | [Ernesto Reinaldo Barreiro](https://github.com/reiern70) <sub>&#64;reiern70</sub> | **12** | 46 | <sub>Panama</sub> |
 | 146 | [Carlos Iván Solís Donoso](https://github.com/solisdonoso19) <sub>&#64;solisdonoso19</sub> | **12** | 25 | <sub>Panama, Panama City</sub> |
 | 147 | [Rey](https://github.com/kingg22) <sub>&#64;kingg22</sub> | **12** | 20 | <sub>Panama</sub> |
 | 148 | [Denis Issoupov](https://github.com/dissoupov) <sub>&#64;dissoupov</sub> | **12** | 18 | <sub>Panama</sub> |
@@ -1683,7 +1683,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,519 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 74 of 81 in round 1.
+- **Location discovery:** term 77 of 81 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 776</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/sourcentis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sourcentis/mercator"><b>sourcentis/mercator</b></a><br><sub>Mapping the information system / Cartographie du système d&#39;information</sub></td>
-<td align="right"><b>566</b></td>
+<td align="right"><b>568</b></td>
 <td align="right">83</td>
 <td>PHP</td>
 </tr>
@@ -556,17 +556,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
+<td><img src="https://github.com/onchain-id.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onchain-id/solidity"><b>onchain-id/solidity</b></a><br><sub>Smart Contracts for secure Blockchain Identities, implementation of the ERC734 and ERC735 proposal standards.</sub></td>
+<td align="right"><b>214</b></td>
+<td align="right">70</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/ticruz38.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ticruz38/svelte-sheets"><b>ticruz38/svelte-sheets</b></a><br><sub>Blazing fast excel sheets in the browser, hugely inspired by JExcel, built with Svelte and XLSX.</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">16</td>
 <td>Svelte</td>
-</tr>
-<tr>
-<td align="right">78</td>
-<td><img src="https://github.com/onchain-id.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onchain-id/solidity"><b>onchain-id/solidity</b></a><br><sub>Smart Contracts for secure Blockchain Identities, implementation of the ERC734 and ERC735 proposal standards.</sub></td>
-<td align="right"><b>211</b></td>
-<td align="right">69</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -753,7 +753,7 @@
 | Elixir | 1 | ▍ | 456 | #29 <a href="https://github.com/lalabuy948/PhoenixAnalytics">lalabuy948/PhoenixAnalytics</a> |
 | Solidity | 1 | ▍ | 269 | #58 <a href="https://github.com/TokenySolutions/T-REX">TokenySolutions/T-REX</a> |
 | Visual Basic .NET | 1 | ▍ | 216 | #75 <a href="https://github.com/SvenGDK/XboxMediaUSB">SvenGDK/XboxMediaUSB</a> |
-| Svelte | 1 | ▍ | 214 | #77 <a href="https://github.com/ticruz38/svelte-sheets">ticruz38/svelte-sheets</a> |
+| Svelte | 1 | ▍ | 214 | #78 <a href="https://github.com/ticruz38/svelte-sheets">ticruz38/svelte-sheets</a> |
 | Prolog | 1 | ▍ | 211 | #80 <a href="https://github.com/dtonhofer/prolog_notes">dtonhofer/prolog&#95;notes</a> |
 | Scala | 1 | ▍ | 176 | #93 <a href="https://github.com/leobenkel/ZparkIO">leobenkel/ZparkIO</a> |
 

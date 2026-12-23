@@ -172,8 +172,8 @@
 <tr>
 <td align="right">22</td>
 <td><img src="https://github.com/TerraFirmaGreg-Team.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TerraFirmaGreg-Team/Modpack-Modern"><b>TerraFirmaGreg-Team/Modpack-Modern</b></a><br><sub>An innovative modpack that contains GregTech and TerraFirmaCraft on 1.20.x.</sub></td>
-<td align="right"><b>574</b></td>
-<td align="right">271</td>
+<td align="right"><b>575</b></td>
+<td align="right">269</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/cryptostorm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cryptostorm/cryptostorm_client_configuration_files"><b>cryptostorm/cryptostorm&#95;client&#95;configuration&#95;files</b></a><br><sub>cryptostorm client configs</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>200</b></td>
 <td align="right">55</td>
 <td>—</td>
 </tr>

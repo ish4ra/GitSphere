@@ -360,94 +360,94 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/spring-boot-starter-auth"><b>tky0065/spring-boot-starter-auth</b></a><br><sub>dependance d&#39;authentication et d&#39;autorisation dependance spring boot</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">3</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/compa"><b>jomvick/compa</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/kulturman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kulturman/Prestashop-orange-money-payment-module"><b>kulturman/Prestashop-orange-money-payment-module</b></a><br><sub>This is a prestashop payment module for Orange money, this repo only works for Orange money Burkina Faso for now</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/luigi-world"><b>Yonaba/luigi-world</b></a><br><sub>An old and minimalist platformer game with Luigi written in Lua for PSP</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/Starz-Puzzle"><b>Yonaba/Starz-Puzzle</b></a><br><sub>A small Lua puzzle game written for the sake of LÖVE</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Lua</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/bsrodrigue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bsrodrigue/vidyalog"><b>bsrodrigue/vidyalog</b></a><br><sub>Simple CLI-based videogame backlog app</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/christopharus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/christopharus/-fix-Kali-linux-repository"><b>christopharus/-fix-Kali-linux-repository</b></a><br><sub>Just installing kali linux and the apt-get comand does not work</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/codebadolo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/codebadolo/codebadolo"><b>codebadolo/codebadolo</b></a></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/somkietacode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/somkietacode/PredatorX-Text-to-Image-Model"><b>somkietacode/PredatorX-Text-to-Image-Model</b></a><br><sub>Text-to-image synthesis with CGANs.</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/TaniaW777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TaniaW777/LibTrack-Relational-DB"><b>TaniaW777/LibTrack-Relational-DB</b></a><br><sub>Official database schema and implementation for the CS27 End-of-Semester Project (Scenario 4: Library Management System…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/SoryRonald.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SoryRonald/Telegram-Bot-V1"><b>SoryRonald/Telegram-Bot-V1</b></a><br><sub>Simple bot telegram en JS créer par Ronald Sory</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/kulturman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kulturman/Juma"><b>kulturman/Juma</b></a><br><sub>A web application to download torrents on a remote server, like seedr.cc</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">6</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/Yonaba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yonaba/PiL3"><b>Yonaba/PiL3</b></a><br><sub>Going through the exercices of the book Programming in Lua, Third Ed.</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">5</td>
 <td>Lua</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/tky0065.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tky0065/spring-boot-starter-auth"><b>tky0065/spring-boot-starter-auth</b></a><br><sub>dependance d&#39;authentication et d&#39;autorisation dependance spring boot</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -742,7 +742,7 @@
 | Dart | 5 | █▋ | 71 | #9 <a href="https://github.com/ouedyan/flutter-mobile-app-template">ouedyan/flutter-mobile-app-template</a> |
 | Go | 3 | █ | 25 | #22 <a href="https://github.com/bsrodrigue/dreamproxy">bsrodrigue/dreamproxy</a> |
 | Rust | 2 | ▋ | 30 | #15 <a href="https://github.com/jomvick/komet">jomvick/komet</a> |
-| Java | 2 | ▋ | 12 | #38 <a href="https://github.com/Yonaba/Java-samples">Yonaba/Java-samples</a> |
+| Java | 2 | ▋ | 13 | #38 <a href="https://github.com/Yonaba/Java-samples">Yonaba/Java-samples</a> |
 | C++ | 2 | ▋ | 9 | #70 <a href="https://github.com/ouedraogojudicael227-blip/StockFlow">ouedraogojudicael227-blip/StockFlow</a> |
 | Pascal | 1 | ▍ | 9 | #35 <a href="https://github.com/Yonaba/pascal-exercises">Yonaba/pascal-exercises</a> |
 | CSS | 1 | ▍ | 7 | #41 <a href="https://github.com/Yonaba/yonaba.github.com">Yonaba/yonaba.github.com</a> |

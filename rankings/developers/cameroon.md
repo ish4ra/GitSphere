@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 918</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 925</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><a href="https://github.com/CarlTeclancing"><img src="https://avatars.githubusercontent.com/u/89694441?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlTeclancing"><b>Yuven Carlson D</b></a><br><sub>&#64;CarlTeclancing</sub></td>
 <td align="right"><b>103</b></td>
-<td align="right">180</td>
+<td align="right">181</td>
 <td><sub>Yaounde cameroon</sub></td>
 </tr>
 <tr>
@@ -911,16 +911,16 @@
 | 269 | [Jema](https://github.com/realJema) <sub>&#64;realJema</sub> | **24** | 125 | <sub>cameroon</sub> |
 | 270 | [Eldrige](https://github.com/eldrige) <sub>&#64;eldrige</sub> | **24** | 117 | <sub>Cameroon</sub> |
 | 271 | [Nembot Jules](https://github.com/NembotJules) <sub>&#64;NembotJules</sub> | **24** | 113 | <sub>Douala, Cameroun</sub> |
-| 272 | [Developer&#64;Miles](https://github.com/zenith-noble01) <sub>&#64;zenith-noble01</sub> | **24** | 84 | <sub>Yaounde, Cameroon</sub> |
-| 273 | [Ntunyu Serge](https://github.com/Serge-NSN) <sub>&#64;Serge-NSN</sub> | **24** | 52 | <sub>Cameroon</sub> |
-| 274 | [TUMBU BARTHOLOMEW ELAD](https://github.com/elad237) <sub>&#64;elad237</sub> | **24** | 51 | <sub>Cameroon, Bepanda bonabo</sub> |
-| 275 | [Nshanji Hilary Ndzi](https://github.com/dazehinn) <sub>&#64;dazehinn</sub> | **24** | 50 | <sub>Cameroon</sub> |
-| 276 | [Mangi Elijah](https://github.com/Mangielijah) <sub>&#64;Mangielijah</sub> | **24** | 37 | <sub>Buea Cameroon</sub> |
-| 277 | [lovelie kana](https://github.com/lovelyalma) <sub>&#64;lovelyalma</sub> | **24** | 35 | <sub>logpom Douala Cameroun</sub> |
-| 278 | [Fru Kerick](https://github.com/kerick-jeff) <sub>&#64;kerick-jeff</sub> | **24** | 30 | <sub>Douala, Cameroon</sub> |
-| 279 | [Tankwa Prince Jordan Yongheu](https://github.com/Tankiste) <sub>&#64;Tankiste</sub> | **24** | 11 | <sub>Cameroon</sub> |
-| 280 | [Walkao Adamou](https://github.com/w-alkao) <sub>&#64;w-alkao</sub> | **24** | 11 | <sub>Cameroon</sub> |
-| 281 | [Yopa Nelly](https://github.com/YopaNelly) <sub>&#64;YopaNelly</sub> | **23** | 99 | <sub>Bamenda,Cameroon</sub> |
+| 272 | [Yopa Nelly](https://github.com/YopaNelly) <sub>&#64;YopaNelly</sub> | **24** | 99 | <sub>Bamenda,Cameroon</sub> |
+| 273 | [Developer&#64;Miles](https://github.com/zenith-noble01) <sub>&#64;zenith-noble01</sub> | **24** | 84 | <sub>Yaounde, Cameroon</sub> |
+| 274 | [Ntunyu Serge](https://github.com/Serge-NSN) <sub>&#64;Serge-NSN</sub> | **24** | 52 | <sub>Cameroon</sub> |
+| 275 | [TUMBU BARTHOLOMEW ELAD](https://github.com/elad237) <sub>&#64;elad237</sub> | **24** | 51 | <sub>Cameroon, Bepanda bonabo</sub> |
+| 276 | [Nshanji Hilary Ndzi](https://github.com/dazehinn) <sub>&#64;dazehinn</sub> | **24** | 50 | <sub>Cameroon</sub> |
+| 277 | [Mangi Elijah](https://github.com/Mangielijah) <sub>&#64;Mangielijah</sub> | **24** | 37 | <sub>Buea Cameroon</sub> |
+| 278 | [lovelie kana](https://github.com/lovelyalma) <sub>&#64;lovelyalma</sub> | **24** | 35 | <sub>logpom Douala Cameroun</sub> |
+| 279 | [Fru Kerick](https://github.com/kerick-jeff) <sub>&#64;kerick-jeff</sub> | **24** | 30 | <sub>Douala, Cameroon</sub> |
+| 280 | [Tankwa Prince Jordan Yongheu](https://github.com/Tankiste) <sub>&#64;Tankiste</sub> | **24** | 11 | <sub>Cameroon</sub> |
+| 281 | [Walkao Adamou](https://github.com/w-alkao) <sub>&#64;w-alkao</sub> | **24** | 11 | <sub>Cameroon</sub> |
 | 282 | [N&#39;nouka Stephen](https://github.com/Nnouka) <sub>&#64;Nnouka</sub> | **23** | 98 | <sub>Cameroon</sub> |
 | 283 | [Gleen Nkar](https://github.com/Gleennkar) <sub>&#64;Gleennkar</sub> | **23** | 80 | <sub>Yaounde, Cameroon</sub> |
 | 284 | [Mr NJIFANDA](https://github.com/mrnjifanda) <sub>&#64;mrnjifanda</sub> | **23** | 67 | <sub>Douala, Cameroon</sub> |

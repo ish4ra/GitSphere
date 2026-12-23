@@ -235,23 +235,23 @@
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/SquirrelMobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SquirrelMobile/pdfview"><b>SquirrelMobile/pdfview</b></a><br><sub>A module to display a PDF in a view on Android</sub></td>
-<td align="right"><b>11</b></td>
+<td align="right"><b>10</b></td>
 <td align="right">3</td>
 <td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><img src="https://github.com/SquirrelMobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SquirrelMobile/fr.squirrel.tutorial"><b>SquirrelMobile/fr.squirrel.tutorial</b></a><br><sub>Appcelerator widget for display a tutorial</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">33</td>
 <td><img src="https://github.com/DSIMB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSIMB/anabag-handler"><b>DSIMB/anabag-handler</b></a><br><sub>Scripts to select antibody-antigen complexes from the ANABAG dataset.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><img src="https://github.com/SquirrelMobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SquirrelMobile/fr.squirrel.tutorial"><b>SquirrelMobile/fr.squirrel.tutorial</b></a><br><sub>Appcelerator widget for display a tutorial</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -409,52 +409,52 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/SquirrelMobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SquirrelMobile/generator-titpl"><b>SquirrelMobile/generator-titpl</b></a><br><sub>Template Application Axway Appcelerator Titanium Mobile SDK</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><img src="https://github.com/PhilDL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PhilDL/epic-stack-monorepo"><b>PhilDL/epic-stack-monorepo</b></a><br><sub>Epic Stack Monorepo (pnpm)</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Yato97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yato97/Yato97"><b>Yato97/Yato97</b></a></td>
 <td align="right"><b>7</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><img src="https://github.com/frozar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frozar/gdrive-tree"><b>frozar/gdrive-tree</b></a><br><sub>Tree structure interface for Google Drive</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><img src="https://github.com/DSIMB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DSIMB/ICARUS"><b>DSIMB/ICARUS</b></a><br><sub>Flexible protein structural alignment based on Protein Units</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><img src="https://github.com/elmarco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elmarco/gcoroutine"><b>elmarco/gcoroutine</b></a><br><sub>A GLib friendly coroutine library</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">2</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><img src="https://github.com/guibou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/guibou/streamray"><b>guibou/streamray</b></a><br><sub>StreamRay is a raytracing engine written in Haskell. Its developement happen live, on twitch, at https://www.twitch.tv/…</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">1</td>
 <td>Haskell</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><img src="https://github.com/SquirrelMobile.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SquirrelMobile/generator-titpl"><b>SquirrelMobile/generator-titpl</b></a><br><sub>Template Application Axway Appcelerator Titanium Mobile SDK</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 14 | ████████ | 161 | #15 <a href="https://github.com/USM-CHU-FGuyon/BlendedICU">USM-CHU-FGuyon/BlendedICU</a> |
-| JavaScript | 13 | ███████▍ | 102 | #23 <a href="https://github.com/pixelhumain/pixelhumain">pixelhumain/pixelhumain</a> |
+| JavaScript | 13 | ███████▍ | 100 | #23 <a href="https://github.com/pixelhumain/pixelhumain">pixelhumain/pixelhumain</a> |
 | TypeScript | 9 | █████▏ | 323 | #2 <a href="https://github.com/PhilDL/react-router-gospel-stack">PhilDL/react-router-gospel-stack</a> |
 | PHP | 8 | ████▋ | 333 | #6 <a href="https://github.com/fvsch/kirby-staticbuilder">fvsch/kirby-staticbuilder</a> |
 | Java | 7 | ████ | 137 | #7 <a href="https://github.com/alwyn974/MinecraftBOT">alwyn974/MinecraftBOT</a> |
@@ -752,7 +752,7 @@
 | Astro | 1 | ▋ | 62 | #12 <a href="https://github.com/PhilDL/astro-starter-ghost">PhilDL/astro-starter-ghost</a> |
 | TeX | 1 | ▋ | 30 | #17 <a href="https://github.com/pquentin/nnlp">pquentin/nnlp</a> |
 | Ruby | 1 | ▋ | 19 | #22 <a href="https://github.com/D3nX/raylib-ruby-ffi">D3nX/raylib-ruby-ffi</a> |
-| Objective-C | 1 | ▋ | 11 | #31 <a href="https://github.com/SquirrelMobile/pdfview">SquirrelMobile/pdfview</a> |
+| Objective-C | 1 | ▋ | 10 | #31 <a href="https://github.com/SquirrelMobile/pdfview">SquirrelMobile/pdfview</a> |
 | Shell | 1 | ▋ | 10 | #34 <a href="https://github.com/edouard-claude/ironloop">edouard-claude/ironloop</a> |
 | QML | 1 | ▋ | 6 | #64 <a href="https://github.com/AntoinePetit95/qgis_style_files_extractor">AntoinePetit95/qgis&#95;style&#95;files&#95;extract…</a> |
 | ShaderLab | 1 | ▋ | 6 | #66 <a href="https://github.com/N3ur0sis/JumpBall">N3ur0sis/JumpBall</a> |

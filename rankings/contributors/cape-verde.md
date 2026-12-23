@@ -513,8 +513,8 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/danilooliveiradev"><img src="https://avatars.githubusercontent.com/u/116356588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danilooliveiradev"><b>Danilo Oliveira</b></a><br><sub>&#64;danilooliveiradev · 5 followers</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">61</td>
+<td align="right"><b>61</b></td>
+<td align="right">59</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

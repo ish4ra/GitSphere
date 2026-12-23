@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;660 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;661 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BT.json">JSON</a>
 
 </div>
 
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/yesheytenzin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yesheytenzin/live-wallpaper"><b>yesheytenzin/live-wallpaper</b></a><br><sub>Omarchy shell plugin: live video wallpapers alongside static images in the background picker</sub></td>
-<td align="right"><b>19</b></td>
+<td align="right"><b>20</b></td>
 <td align="right">0</td>
 <td>Shell</td>
 </tr>
@@ -742,7 +742,7 @@
 | Ruby | 5 | ██ | 15 | #25 <a href="https://github.com/lakikishorsubba/rails_api">lakikishorsubba/rails&#95;api</a> |
 | Python | 5 | ██ | 13 | #30 <a href="https://github.com/KarmaCST/dzoseg">KarmaCST/dzoseg</a> |
 | C++ | 3 | █▎ | 7 | #42 <a href="https://github.com/buildyourownstuff/VeloxDB">buildyourownstuff/VeloxDB</a> |
-| Shell | 2 | ▊ | 28 | #8 <a href="https://github.com/yesheytenzin/live-wallpaper">yesheytenzin/live-wallpaper</a> |
+| Shell | 2 | ▊ | 29 | #8 <a href="https://github.com/yesheytenzin/live-wallpaper">yesheytenzin/live-wallpaper</a> |
 | Rust | 2 | ▊ | 8 | #23 <a href="https://github.com/Joi/jilog">Joi/jilog</a> |
 | Java | 2 | ▊ | 5 | #47 <a href="https://github.com/sonam-yoezer/movie-ticketing-system">sonam-yoezer/movie-ticketing-system</a> |
 | Blade | 1 | ▍ | 119 | #1 <a href="https://github.com/bhutanio/anon.to">bhutanio/anon.to</a> |

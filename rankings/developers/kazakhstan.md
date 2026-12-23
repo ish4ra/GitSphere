@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 814</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Nai64"><img src="https://avatars.githubusercontent.com/u/122532548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nai64"><b>nai</b></a><br><sub>&#64;Nai64</sub></td>
-<td align="right"><b>8,554</b></td>
+<td align="right"><b>8,567</b></td>
 <td align="right">10</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
@@ -500,24 +500,24 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/ce0th"><img src="https://avatars.githubusercontent.com/u/45222492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ce0th"><b>Serik Serikbay</b></a><br><sub>&#64;ce0th</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">17</td>
-<td><sub>Almaty, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/Shevchik"><img src="https://avatars.githubusercontent.com/u/1553020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shevchik"><b>Denis Shevchenko</b></a><br><sub>&#64;Shevchik</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">15</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Kirill8805"><img src="https://avatars.githubusercontent.com/u/126455983?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kirill8805"><b>WebStudioPvl</b></a><br><sub>&#64;Kirill8805</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">21</td>
 <td><sub>Kazakstan</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/ce0th"><img src="https://avatars.githubusercontent.com/u/45222492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ce0th"><b>Serik Serikbay</b></a><br><sub>&#64;ce0th</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">17</td>
+<td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -577,23 +577,23 @@
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/vladmar60"><img src="https://avatars.githubusercontent.com/u/136619091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladmar60"><b>Vladimir</b></a><br><sub>&#64;vladmar60</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">8</td>
-<td><sub>Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/franzose"><img src="https://avatars.githubusercontent.com/u/708158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franzose"><b>Yan Ivanov</b></a><br><sub>&#64;franzose</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">27</td>
 <td><sub>Astana, Kazakhstan</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/evgenyigumnov"><img src="https://avatars.githubusercontent.com/u/10693931?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evgenyigumnov"><b>Evgeny Igumnov</b></a><br><sub>&#64;evgenyigumnov</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">16</td>
+<td><sub>Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
+<td><a href="https://github.com/vladmar60"><img src="https://avatars.githubusercontent.com/u/136619091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladmar60"><b>Vladimir</b></a><br><sub>&#64;vladmar60</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">8</td>
 <td><sub>Kazakhstan</sub></td>
 </tr>
 <tr>
@@ -747,7 +747,7 @@
 | 113 | [Nurdaulet Bolatov](https://github.com/nurdabolatov) <sub>&#64;nurdabolatov</sub> | **70** | 5 | <sub>Almaty, Kazakhstan</sub> |
 | 114 | [Emil Zulufov (ezIT)](https://github.com/itsezlife) <sub>&#64;itsezlife</sub> | **70** | 0 | <sub>Kazakstan</sub> |
 | 115 | [Safar Isaev](https://github.com/SafarSoFar) <sub>&#64;SafarSoFar</sub> | **69** | 36 | <sub>Kazakhstan</sub> |
-| 116 | [Ulan Aitbay](https://github.com/enganese) <sub>&#64;enganese</sub> | **68** | 8 | <sub>Aktau, Kazakhstan / Almaty, Kaz…</sub> |
+| 116 | [Kory](https://github.com/Koryandr) <sub>&#64;Koryandr</sub> | **68** | 8 | <sub>Kazakhstan</sub> |
 | 117 | [Vladimir Fibe](https://github.com/VladimirFibe) <sub>&#64;VladimirFibe</sub> | **67** | 171 | <sub>Kazakhstan</sub> |
 | 118 | [4DA](https://github.com/4DA) <sub>&#64;4DA</sub> | **67** | 51 | <sub>Kazakhstan</sub> |
 | 119 | [Almas Adilbek](https://github.com/mixdesign) <sub>&#64;mixdesign</sub> | **67** | 0 | <sub>Qazaqstan, Almaty</sub> |
@@ -756,7 +756,7 @@
 | 122 | [Zhansen](https://github.com/alerrad) <sub>&#64;alerrad</sub> | **66** | 20 | <sub>Kazakhstan, Astana</sub> |
 | 123 | [Alex](https://github.com/wsehl) <sub>&#64;wsehl</sub> | **66** | 19 | <sub>Astana, Kazakhstan</sub> |
 | 124 | [Danil Silantyev](https://github.com/rldyourmnd) <sub>&#64;rldyourmnd</sub> | **65** | 14 | <sub>Kazakhstan / Worldwide</sub> |
-| 125 | [Kory](https://github.com/Koryandr) <sub>&#64;Koryandr</sub> | **65** | 8 | <sub>Kazakhstan</sub> |
+| 125 | [Ulan Aitbay](https://github.com/enganese) <sub>&#64;enganese</sub> | **65** | 8 | <sub>Aktau, Kazakhstan / Almaty, Kaz…</sub> |
 | 126 | [乂 𝖄𝖚𝖐𝖎 乂](https://github.com/Lokki16) <sub>&#64;Lokki16</sub> | **65** | 0 | <sub>Almaty, Kazakhstan</sub> |
 | 127 | [Mikhail Menshikov](https://github.com/ixth) <sub>&#64;ixth</sub> | **64** | 44 | <sub>Almaty, Kazakhstan</sub> |
 | 128 | [Seitbekov Sanzhar](https://github.com/diable201) <sub>&#64;diable201</sub> | **64** | 43 | <sub>Kazakhstan, Almaty</sub> |
@@ -1675,7 +1675,7 @@
 | Atyrau | 4 | ▏ | #58 <a href="https://github.com/Rocknrostov">&#64;Rocknrostov</a> |
 | Kazakhstan Astana | 4 | ▏ | #303 <a href="https://github.com/maratbekovaidar">&#64;maratbekovaidar</a> |
 | Aktobe | 3 | ▏ | #3 <a href="https://github.com/Kairatzh">&#64;Kairatzh</a> |
-| Aktau | 3 | ▏ | #116 <a href="https://github.com/enganese">&#64;enganese</a> |
+| Aktau | 3 | ▏ | #125 <a href="https://github.com/enganese">&#64;enganese</a> |
 | Kazakhstan Almaty | 3 | ▏ | #219 <a href="https://github.com/aianov">&#64;aianov</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

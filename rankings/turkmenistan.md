@@ -395,52 +395,52 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><img src="https://github.com/orazchollaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orazchollaev/vue-shortcut-manager"><b>orazchollaev/vue-shortcut-manager</b></a><br><sub>Zero-config keyboard shortcut manager for Vue 3. No plugin, no main.ts setup.</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><img src="https://github.com/evgeniy-dammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evgeniy-dammer/marketplace-api"><b>evgeniy-dammer/marketplace-api</b></a><br><sub>Marketplace API</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">3</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Atamyrat2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atamyrat2005/Blog-app-with-flutter-and-laravel"><b>Atamyrat2005/Blog-app-with-flutter-and-laravel</b></a><br><sub>Blog app with flutter and laravel by &#64;Atamyrat2005</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Atamyrat2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atamyrat2005/hytayharyt"><b>Atamyrat2005/hytayharyt</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Atamyrat2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atamyrat2005/Node"><b>Atamyrat2005/Node</b></a><br><sub>First node js app</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/MerlinEmris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MerlinEmris/django-file-update"><b>MerlinEmris/django-file-update</b></a><br><sub>Image auto delete when model obj changes</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/northernwolf00.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/northernwolf00/ivi_tv"><b>northernwolf00/ivi&#95;tv</b></a></td>
 <td align="right"><b>8</b></td>
 <td align="right">0</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><img src="https://github.com/orazchollaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orazchollaev/vue-shortcut-manager"><b>orazchollaev/vue-shortcut-manager</b></a><br><sub>Zero-config keyboard shortcut manager for Vue 3. No plugin, no main.ts setup.</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 13 | ████████ | 298 | #5 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
+| TypeScript | 13 | ████████ | 299 | #5 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
 | Go | 12 | ███████▍ | 2.8k | #2 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
 | Python | 12 | ███████▍ | 198 | #9 <a href="https://github.com/zeenode/selfbot">zeenode/selfbot</a> |
 | JavaScript | 12 | ███████▍ | 159 | #8 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 149 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
-- **Location discovery:** term 105 of 132 in round 2.
+- **Location discovery:** term 108 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

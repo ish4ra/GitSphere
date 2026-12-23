@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 705</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 710</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,37 +276,37 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/kosail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosail/Aria"><b>kosail/Aria</b></a><br><sub>An ambient sounds app. Nature’s silent symphony.</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">1</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/edsantoshn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edsantoshn/Fibonacci"><b>edsantoshn/Fibonacci</b></a><br><sub>Algoritmos Fibonacci</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/ajomuch92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ajomuch92/ejercicios-c-sharp-40930"><b>ajomuch92/ejercicios-c-sharp-40930</b></a><br><sub>Proyecto con ejercicios resueltos para el curso de C#</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">10</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/dansiegel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dansiegel/AzureMobileClient.Helpers"><b>dansiegel/AzureMobileClient.Helpers</b></a> <sub>archived</sub><br><sub>Provides a wrapper for the Microsoft.Azure.Mobile.Client library</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/EDUARDJ1001.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EDUARDJ1001/car-radio-launcher"><b>EDUARDJ1001/car-radio-launcher</b></a></td>
 <td align="right"><b>16</b></td>
 <td align="right">4</td>
-<td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/kosail.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosail/Aria"><b>kosail/Aria</b></a><br><sub>An ambient sounds app. Nature’s silent symphony.</sub></td>
-<td align="right"><b>16</b></td>
-<td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | Java | 6 | ██▎ | 69 | #26 <a href="https://github.com/DavidBrionesFF/TrastCMS">DavidBrionesFF/TrastCMS</a> |
 | C++ | 5 | █▉ | 53 | #46 <a href="https://github.com/aeljandro2/esp32-psram-stl">aeljandro2/esp32-psram-stl</a> |
 | Go | 2 | ▊ | 37 | #28 <a href="https://github.com/disturb16/go_examples">disturb16/go&#95;examples</a> |
-| Kotlin | 2 | ▊ | 32 | #40 <a href="https://github.com/EDUARDJ1001/car-radio-launcher">EDUARDJ1001/car-radio-launcher</a> |
+| Kotlin | 2 | ▊ | 33 | #37 <a href="https://github.com/kosail/Aria">kosail/Aria</a> |
 | Solidity | 2 | ▊ | 23 | #51 <a href="https://github.com/Turupawn/EcrecoverInclusionProof">Turupawn/EcrecoverInclusionProof</a> |
 | Ruby | 2 | ▊ | 16 | #90 <a href="https://github.com/Gdiazdiaz/My-Budget">Gdiazdiaz/My-Budget</a> |
 | Swift | 1 | ▍ | 15 | #42 <a href="https://github.com/estampworld/ios-toast-alerts">estampworld/ios-toast-alerts</a> |

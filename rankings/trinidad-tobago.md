@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/pitot"><b>labstack/pitot</b></a><br><sub>Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB.</sub></td>
-<td align="right"><b>201</b></td>
+<td align="right"><b>202</b></td>
 <td align="right">4</td>
 <td>Go</td>
 </tr>

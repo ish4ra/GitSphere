@@ -640,52 +640,52 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><img src="https://github.com/0xaander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xaander/iphone-usb-reverse-tethering-windows"><b>0xaander/iphone-usb-reverse-tethering-windows</b></a><br><sub>Share your Windows PC&#39;s internet with an iPhone over a USB cable (reverse tethering). No hotspot, no extra hardware: th…</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">2</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><img src="https://github.com/xxfoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xxfoundation/elixxir-Encrypted-KV-Store"><b>xxfoundation/elixxir-Encrypted-KV-Store</b></a><br><sub>This repo is a mirror of https://git.xx.network/elixxir/ekv.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/xxfoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xxfoundation/elixxir-grpc-web-go-client"><b>xxfoundation/elixxir-grpc-web-go-client</b></a><br><sub>This repo is a mirror of https://git.xx.network/elixxir/grpc-web-go-client.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/TreasureProject.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TreasureProject/treasure-project-contracts"><b>TreasureProject/treasure-project-contracts</b></a> <sub>archived</sub><br><sub>Treasure Project</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/xxfoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xxfoundation/elixxir-gpumathsgo"><b>xxfoundation/elixxir-gpumathsgo</b></a><br><sub>This repo is a mirror of https://git.xx.network/elixxir/gpumathsgo.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/gitcoinco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gitcoinco/python-api-client"><b>gitcoinco/python-api-client</b></a> <sub>archived</sub><br><sub>Python API Client</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/xxfoundation.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xxfoundation/sleeve"><b>xxfoundation/sleeve</b></a><br><sub>Sleeve is a novel way of embedding a quantum secure key in the generation of curve based, non quantum secure keys.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">10</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/0xaander.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xaander/iphone-usb-reverse-tethering-windows"><b>0xaander/iphone-usb-reverse-tethering-windows</b></a><br><sub>Share your Windows PC&#39;s internet with an iPhone over a USB cable (reverse tethering). No hotspot, no extra hardware: th…</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">2</td>
-<td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -748,7 +748,7 @@
 | MDX | 1 | ▍ | 32 | #60 <a href="https://github.com/Abstract-Foundation/abstract-docs">Abstract-Foundation/abstract-docs</a> |
 | Go Template | 1 | ▍ | 30 | #64 <a href="https://github.com/Abstract-Foundation/abstract-node">Abstract-Foundation/abstract-node</a> |
 | Swift | 1 | ▍ | 24 | #86 <a href="https://github.com/gitcoinco/ios">gitcoinco/ios</a> |
-| PowerShell | 1 | ▍ | 21 | #95 <a href="https://github.com/0xaander/iphone-usb-reverse-tethering-windows">0xaander/iphone-usb-reverse-tethering-w…</a> |
+| PowerShell | 1 | ▍ | 23 | #89 <a href="https://github.com/0xaander/iphone-usb-reverse-tethering-windows">0xaander/iphone-usb-reverse-tethering-w…</a> |
 
 </details>
 

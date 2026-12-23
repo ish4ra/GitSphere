@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 571</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 576</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -598,38 +598,38 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><img src="https://github.com/RovianDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RovianDev/PixelSuite"><b>RovianDev/PixelSuite</b></a><br><sub>Pixel Suite: LSPosed customization for Pixel, with Super Dark-Mode, drawer folders, live app names and icons, gestures,…</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">5</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/DesktopGrabber"><b>NYAN-x-CAT/DesktopGrabber</b></a><br><sub>Simple class to search and upload files</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">15</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/smokeme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smokeme/PDFator"><b>smokeme/PDFator</b></a></td>
 <td align="right"><b>27</b></td>
 <td align="right">7</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/dmakwt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dmakwt/flutter_foundation_models_framework"><b>dmakwt/flutter&#95;foundation&#95;models&#95;framework</b></a><br><sub>A Flutter package for integrating with Apple&#39;s Foundation Models framework on iOS devices.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">9</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/Color-Way"><b>mshll/Color-Way</b></a><br><sub>2D game built using Swift and SpriteKit. Color match barriers with your rocket.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">4</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/RovianDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RovianDev/PixelSuite"><b>RovianDev/PixelSuite</b></a><br><sub>Pixel Suite: LSPosed customization for Pixel, with Super Dark-Mode, drawer folders, live app names and icons, gestures,…</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">4</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">88</td>

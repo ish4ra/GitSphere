@@ -542,38 +542,38 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/facelessSudan"><img src="https://avatars.githubusercontent.com/u/104755875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/facelessSudan"><b>Faceless Sudan</b></a><br><sub>&#64;facelessSudan</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">32</td>
-<td><sub>Sudan</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/claythe3ed"><img src="https://avatars.githubusercontent.com/u/28596886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/claythe3ed"><b>Muhammad Ali (Clay)</b></a><br><sub>&#64;claythe3ed</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">26</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/pato-code"><img src="https://avatars.githubusercontent.com/u/29265675?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pato-code"><b>Albraa Hesham</b></a><br><sub>&#64;pato-code</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">23</td>
 <td><sub>Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/gatchang-stephen"><img src="https://avatars.githubusercontent.com/u/64915155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatchang-stephen"><b>Gatchang Stephen</b></a><br><sub>&#64;gatchang-stephen</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">18</td>
 <td><sub>Khartoum, Sudan</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/Mohamad-Isam"><img src="https://avatars.githubusercontent.com/u/116897631?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohamad-Isam"><b>Mohamed Isam</b></a><br><sub>&#64;Mohamad-Isam</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">8</td>
 <td><sub>Khartoum / Sudan</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/facelessSudan"><img src="https://avatars.githubusercontent.com/u/104755875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/facelessSudan"><b>Faceless Sudan</b></a><br><sub>&#64;facelessSudan</sub></td>
+<td align="right"><b>22</b></td>
+<td align="right">32</td>
+<td><sub>Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,516 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 77 of 106 in round 1.
+- **Location discovery:** term 80 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

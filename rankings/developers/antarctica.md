@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/walterwhite-69"><img src="https://avatars.githubusercontent.com/u/118616388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walterwhite-69"><b>Walter</b></a><br><sub>&#64;walterwhite-69</sub></td>
-<td align="right"><b>257</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">39</td>
 <td><sub>Antarctica</sub></td>
 </tr>
@@ -306,7 +306,7 @@
 <td align="right">41</td>
 <td><a href="https://github.com/Rayrsn"><img src="https://avatars.githubusercontent.com/u/25773909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayrsn"><b>Rayr</b></a><br><sub>&#64;Rayrsn</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
@@ -1208,10 +1208,10 @@
 | 558 | [penguin06329](https://github.com/penguin06329) <sub>&#64;penguin06329</sub> | **0** | 12 | <sub>Antarctica</sub> |
 | 559 | [White Bear](https://github.com/prorit) <sub>&#64;prorit</sub> | **0** | 12 | <sub>antarctica</sub> |
 | 560 | [Shizuku Kamisato](https://github.com/SeeleKamisato) <sub>&#64;SeeleKamisato</sub> | **0** | 12 | <sub>Antarctica</sub> |
-| 561 | [cornsnake](https://github.com/corn-snake) <sub>&#64;corn-snake</sub> | **0** | 11 | <sub>Antarctica</sub> |
-| 562 | [Eli](https://github.com/EliTheHacker) <sub>&#64;EliTheHacker</sub> | **0** | 11 | <sub>Antarctica</sub> |
-| 563 | [WMC S3-015](https://github.com/zero-fifteen) <sub>&#64;zero-fifteen</sub> | **0** | 11 | <sub>Antarctica</sub> |
-| 564 | [Kunal Sharma](https://github.com/0xKunalsharma) <sub>&#64;0xKunalsharma</sub> | **0** | 10 | <sub>Antarctica (with Tux)</sub> |
+| 561 | [Kunal Sharma](https://github.com/0xKunalsharma) <sub>&#64;0xKunalsharma</sub> | **0** | 11 | <sub>Antarctica (with Tux)</sub> |
+| 562 | [cornsnake](https://github.com/corn-snake) <sub>&#64;corn-snake</sub> | **0** | 11 | <sub>Antarctica</sub> |
+| 563 | [Eli](https://github.com/EliTheHacker) <sub>&#64;EliTheHacker</sub> | **0** | 11 | <sub>Antarctica</sub> |
+| 564 | [WMC S3-015](https://github.com/zero-fifteen) <sub>&#64;zero-fifteen</sub> | **0** | 11 | <sub>Antarctica</sub> |
 | 565 | [MachiRC](https://github.com/MachiRC) <sub>&#64;MachiRC</sub> | **0** | 10 | <sub>Antarctica</sub> |
 | 566 | [Vijay Pushparaj](https://github.com/PreciseNavigator) <sub>&#64;PreciseNavigator</sub> | **0** | 10 | <sub>Dumont d&#39;Urville Station, Antar…</sub> |
 | 567 | [Thomas Westhead](https://github.com/th0mas-w) <sub>&#64;th0mas-w</sub> | **0** | 10 | <sub>Antarctica</sub> |

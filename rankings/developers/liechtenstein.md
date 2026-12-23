@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/vad-babushkin"><img src="https://avatars.githubusercontent.com/u/9576572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vad-babushkin"><b>vad babushkin</b></a><br><sub>&#64;vad-babushkin</sub></td>
-<td align="right"><b>56</b></td>
+<td align="right"><b>54</b></td>
 <td align="right">158</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
