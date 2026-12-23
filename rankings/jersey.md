@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 523</sub></a> | <a href="./contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 212</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 530</sub></a> | <a href="./contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 214</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -262,31 +262,31 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><img src="https://github.com/aievolutionpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aievolutionpl/agent-design-taste"><b>aievolutionpl/agent-design-taste</b></a><br><sub>Design Taste skill for AI agents — 17 style DNA folders, live gallery, decision engine, anti-slop rules, taste scoring.…</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">7</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><img src="https://github.com/martinblampied.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/martinblampied/AdminLTE_MVC"><b>martinblampied/AdminLTE&#95;MVC</b></a><br><sub>AdminLTE template converted into ASP.net MCV</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/JsyPhil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JsyPhil/paper-2-data"><b>JsyPhil/paper-2-data</b></a></td>
 <td align="right"><b>19</b></td>
 <td align="right">12</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/brianokeefe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brianokeefe/ghost-export"><b>brianokeefe/ghost-export</b></a><br><sub>Export Ghost blog entries as Markdown files</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/aievolutionpl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aievolutionpl/agent-design-taste"><b>aievolutionpl/agent-design-taste</b></a><br><sub>Design Taste skill for AI agents — 17 style DNA folders, live gallery, decision engine, anti-slop rules, taste scoring.…</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">7</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">39</td>
@@ -738,7 +738,7 @@
 | TypeScript | 7 | ███▌ | 207 | #11 <a href="https://github.com/TafadzwaD/artistaa-whatsapp-chatbot">TafadzwaD/artistaa-whatsapp-chatbot</a> |
 | No language detected | 7 | ███▌ | 132 | #19 <a href="https://github.com/dmnapolitano/stanford-thrift">dmnapolitano/stanford-thrift</a> |
 | PHP | 7 | ███▌ | 61 | #39 <a href="https://github.com/PhilETaylor/Joomla3.10.999">PhilETaylor/Joomla3.10.999</a> |
-| HTML | 5 | ██▌ | 234 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
+| HTML | 5 | ██▌ | 236 | #8 <a href="https://github.com/elhajahmadj/offline-emergency-library">elhajahmadj/offline-emergency-library</a> |
 | Kotlin | 5 | ██▌ | 189 | #20 <a href="https://github.com/digitalbuddha/Dispatcher">digitalbuddha/Dispatcher</a> |
 | Rust | 3 | █▌ | 202 | #10 <a href="https://github.com/rhoopr/kei">rhoopr/kei</a> |
 | Go | 3 | █▌ | 104 | #13 <a href="https://github.com/brianmoran/mockify">brianmoran/mockify</a> |
@@ -748,7 +748,7 @@
 | Shell | 2 | █ | 10 | #83 <a href="https://github.com/brianokeefe/Movuploader">brianokeefe/Movuploader</a> |
 | Objective-C | 1 | ▌ | 415 | #5 <a href="https://github.com/martinblampied/MBTwitterScroll">martinblampied/MBTwitterScroll</a> |
 | ASL | 1 | ▌ | 39 | #24 <a href="https://github.com/structurizr/structurizr.github.io">structurizr/structurizr.github.io</a> |
-| Jupyter Notebook | 1 | ▌ | 19 | #36 <a href="https://github.com/JsyPhil/paper-2-data">JsyPhil/paper-2-data</a> |
+| Jupyter Notebook | 1 | ▌ | 19 | #37 <a href="https://github.com/JsyPhil/paper-2-data">JsyPhil/paper-2-data</a> |
 | CSS | 1 | ▌ | 17 | #41 <a href="https://github.com/brianokeefe/sheet">brianokeefe/sheet</a> |
 | Scala | 1 | ▌ | 17 | #43 <a href="https://github.com/acjay/taggy">acjay/taggy</a> |
 | Vim Script | 1 | ▌ | 14 | #46 <a href="https://github.com/oidz1234/vimrc">oidz1234/vimrc</a> |

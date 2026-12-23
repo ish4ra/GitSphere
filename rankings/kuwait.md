@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 571</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;27k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C# &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KW.json">JSON</a>
 
 </div>
 
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><img src="https://github.com/asjrx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asjrx/ASJTube"><b>asjrx/ASJTube</b></a><br><sub>Downloads, background audio and an ad-free YouTube, in 79 languages. Add the source: https://apt.ahmadrashed.com</sub></td>
-<td align="right"><b>44</b></td>
+<td align="right"><b>45</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
@@ -542,17 +542,17 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/Abdulkader-Safi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdulkader-Safi/AI-Writing-Rules"><b>Abdulkader-Safi/AI-Writing-Rules</b></a><br><sub>Claude Code plugin that stops Claude writing like an AI. 29 researched patterns, loaded every session and checked on ev…</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">10</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/NYAN-x-CAT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NYAN-x-CAT/DesktopUploader"><b>NYAN-x-CAT/DesktopUploader</b></a><br><sub>The payload will search for specific files in desktop then upload them as &#42;zip to your web server</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">18</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">76</td>
-<td><img src="https://github.com/Abdulkader-Safi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdulkader-Safi/AI-Writing-Rules"><b>Abdulkader-Safi/AI-Writing-Rules</b></a><br><sub>Claude Code plugin that stops Claude writing like an AI. 29 researched patterns, loaded every session and checked on ev…</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">10</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><img src="https://github.com/Abdulkader-Safi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdulkader-Safi/filament-atelier"><b>Abdulkader-Safi/filament-atelier</b></a><br><sub>A visual page builder for Laravel and Filament. Code-defined blocks, a live preview that is the real page, bilingual ou…</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
@@ -738,7 +738,7 @@
 | Swift | 7 | ██▏ | 432 | #28 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
 | TypeScript | 6 | █▉ | 5.3k | #1 <a href="https://github.com/obytes/react-native-template-obytes">obytes/react-native-template-obytes</a> |
 | JavaScript | 6 | █▉ | 679 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
-| No language detected | 4 | █▎ | 304 | #30 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
+| No language detected | 4 | █▎ | 305 | #30 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
 | C | 4 | █▎ | 226 | #44 <a href="https://github.com/MaaSTaaR/SSFS">MaaSTaaR/SSFS</a> |
 | Visual Basic | 3 | ▉ | 1.4k | #6 <a href="https://github.com/NYAN-x-CAT/Lime-RAT">NYAN-x-CAT/Lime-RAT</a> |
 | Kotlin | 3 | ▉ | 647 | #10 <a href="https://github.com/geniusforapp/fancyDialog">geniusforapp/fancyDialog</a> |

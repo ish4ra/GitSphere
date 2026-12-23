@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 748</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 752</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/blshaer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blshaer/python-by-example"><b>blshaer/python-by-example</b></a><br><sub>A complete, folder-based guide to the Python language, from basics to advanced concepts, explained through clear, runna…</sub></td>
-<td align="right"><b>214</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">36</td>
 <td>Python</td>
 </tr>
@@ -285,7 +285,7 @@
 <td align="right">38</td>
 <td><img src="https://github.com/mohammedelkarsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohammedelkarsh/laravel-tenant-kit"><b>mohammedelkarsh/laravel-tenant-kit</b></a><br><sub>Production-ready Laravel multi-tenant SaaS starter with Stripe billing, teams, roles, and Filament admin panel.</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">12</td>
+<td align="right">11</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/Bader-Idris.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bader-Idris/nuxt4-fullstack-portfolio"><b>Bader-Idris/nuxt4-fullstack-portfolio</b></a><br><sub>Nuxt 4 SSR portfolio: WebRTC video/audio calls, Socket.io chat, Redis pub/sub, MongoDB CMS blog, PostgreSQL + Prisma po…</sub></td>
-<td align="right"><b>28</b></td>
+<td align="right"><b>29</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 14 | ████████ | 541 | #21 <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar">Nazeh-Taha/react-responsive-animate-nav…</a> |
+| JavaScript | 14 | ████████ | 542 | #21 <a href="https://github.com/Nazeh-Taha/react-responsive-animate-navbar">Nazeh-Taha/react-responsive-animate-nav…</a> |
 | TypeScript | 13 | ███████▍ | 1.7k | #1 <a href="https://github.com/skmail/responsive-viewer">skmail/responsive-viewer</a> |
 | Python | 13 | ███████▍ | 1.0k | #5 <a href="https://github.com/blshaer/python-by-example">blshaer/python-by-example</a> |
 | No language detected | 9 | █████▏ | 409 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 790</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 794</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/catchain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catchain/tonscan"><b>catchain/tonscan</b></a><br><sub>The Open Network explorer</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">68</td>
+<td align="right"><b>216</b></td>
+<td align="right">69</td>
 <td>Vue</td>
 </tr>
 <tr>
@@ -746,7 +746,7 @@
 | Kotlin | 3 | █▊ | 59 | #20 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
 | C++ | 3 | █▊ | 37 | #29 <a href="https://github.com/kingcortex/pic_in_pic">kingcortex/pic&#95;in&#95;pic</a> |
 | Shell | 3 | █▊ | 29 | #46 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
-| Vue | 2 | █▏ | 280 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
+| Vue | 2 | █▏ | 281 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
 | C | 2 | █▏ | 217 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
 | V | 2 | █▏ | 22 | #42 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
 | SCSS | 1 | ▋ | 15 | #36 <a href="https://github.com/andreatchori/Fendee">andreatchori/Fendee</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 923</sub></a> |
+| <a href="../south-korea.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/south-korea.md">🔥<br><sub>Contributors</sub><br><sub>🟡 929</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -878,7 +878,7 @@
 | 244 | [madvirus](https://github.com/madvirus) <sub>&#64;madvirus</sub> | **363** | 58 | <sub>Seoul</sub> |
 | 245 | [Song Chiwon](https://github.com/iamchiwon) <sub>&#64;iamchiwon</sub> | **361** | 154 | <sub>Seoul, Republic of Korea</sub> |
 | 246 | [Namjun Kim](https://github.com/namjunemy) <sub>&#64;namjunemy</sub> | **360** | 58 | <sub>Seoul, Korea</sub> |
-| 247 | [seokju-na](https://github.com/seokju-na) <sub>&#64;seokju-na</sub> | **359** | 49 | <sub>Seoul, South Korea</sub> |
+| 247 | [seokju-na](https://github.com/seokju-na) <sub>&#64;seokju-na</sub> | **360** | 49 | <sub>Seoul, South Korea</sub> |
 | 248 | [Myungjoo Jang](https://github.com/myungjuice) <sub>&#64;myungjuice</sub> | **356** | 23 | <sub>Seoul, Republic of Korea</sub> |
 | 249 | [Hancheol Cho](https://github.com/chcbaram) <sub>&#64;chcbaram</sub> | **354** | 328 | <sub>Seoul, Korea</sub> |
 | 250 | [Gyunny](https://github.com/wjdrbs96) <sub>&#64;wjdrbs96</sub> | **353** | 84 | <sub>South Korea</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,450 attributed developers are tracked; the cutoff is 149 followers.
+- Organizations are excluded. 2,466 attributed developers are tracked; the cutoff is 149 followers.
 - **Location discovery:** term 0 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

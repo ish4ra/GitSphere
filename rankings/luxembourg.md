@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 772</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 776</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/kmkz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kmkz/Exploits"><b>kmkz/Exploits</b></a><br><sub>Exploits and advisories</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>230</b></td>
 <td align="right">68</td>
 <td>Python</td>
 </tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><img src="https://github.com/ticruz38.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ticruz38/svelte-sheets"><b>ticruz38/svelte-sheets</b></a><br><sub>Blazing fast excel sheets in the browser, hugely inspired by JExcel, built with Svelte and XLSX.</sub></td>
-<td align="right"><b>213</b></td>
+<td align="right"><b>214</b></td>
 <td align="right">16</td>
 <td>Svelte</td>
 </tr>
@@ -753,7 +753,7 @@
 | Elixir | 1 | ▍ | 456 | #29 <a href="https://github.com/lalabuy948/PhoenixAnalytics">lalabuy948/PhoenixAnalytics</a> |
 | Solidity | 1 | ▍ | 269 | #58 <a href="https://github.com/TokenySolutions/T-REX">TokenySolutions/T-REX</a> |
 | Visual Basic .NET | 1 | ▍ | 216 | #75 <a href="https://github.com/SvenGDK/XboxMediaUSB">SvenGDK/XboxMediaUSB</a> |
-| Svelte | 1 | ▍ | 213 | #77 <a href="https://github.com/ticruz38/svelte-sheets">ticruz38/svelte-sheets</a> |
+| Svelte | 1 | ▍ | 214 | #77 <a href="https://github.com/ticruz38/svelte-sheets">ticruz38/svelte-sheets</a> |
 | Prolog | 1 | ▍ | 211 | #80 <a href="https://github.com/dtonhofer/prolog_notes">dtonhofer/prolog&#95;notes</a> |
 | Scala | 1 | ▍ | 176 | #93 <a href="https://github.com/leobenkel/ZparkIO">leobenkel/ZparkIO</a> |
 
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 163 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 33 of 144 in round 1.
+- **Location discovery:** term 36 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

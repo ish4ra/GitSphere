@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><img src="https://github.com/Lexington-Themes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lexington-Themes/astro-image-inspector"><b>Lexington-Themes/astro-image-inspector</b></a></td>
-<td align="right"><b>14</b></td>
+<td align="right"><b>15</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
@@ -738,7 +738,7 @@
 | HCL | 9 | ████ | 355 | #4 <a href="https://github.com/rahulwagh/Terraform-Topics">rahulwagh/Terraform-Topics</a> |
 | HTML | 6 | ██▋ | 30 | #24 <a href="https://github.com/rahulwagh/ansible-zero-to-expert-masterclass">rahulwagh/ansible-zero-to-expert-master…</a> |
 | JavaScript | 6 | ██▋ | 26 | #18 <a href="https://github.com/October45/piscine-js">October45/piscine-js</a> |
-| TypeScript | 5 | ██▎ | 73 | #15 <a href="https://github.com/AiForecast/aiforecast">AiForecast/aiforecast</a> |
+| TypeScript | 5 | ██▎ | 74 | #15 <a href="https://github.com/AiForecast/aiforecast">AiForecast/aiforecast</a> |
 | Ruby | 4 | █▊ | 219 | #3 <a href="https://github.com/jesjos/active_record_upsert">jesjos/active&#95;record&#95;upsert</a> |
 | Go | 4 | █▊ | 50 | #14 <a href="https://github.com/sagarishere/cloneAllGitea">sagarishere/cloneAllGitea</a> |
 | PHP | 3 | █▍ | 114 | #9 <a href="https://github.com/hkarlstrom/openapi-validation-middleware">hkarlstrom/openapi-validation-middleware</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 937</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/elie222"><img src="https://avatars.githubusercontent.com/u/3090527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elie222"><b>Elie Steinbock</b></a><br><sub>&#64;elie222</sub></td>
-<td align="right"><b>3,253</b></td>
+<td align="right"><b>3,257</b></td>
 <td align="right">166</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/bennypowers"><img src="https://avatars.githubusercontent.com/u/1466420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bennypowers"><b>Benny Powers</b></a><br><sub>&#64;bennypowers</sub></td>
-<td align="right"><b>334</b></td>
+<td align="right"><b>333</b></td>
 <td align="right">398</td>
 <td><sub>Jerusalem</sub></td>
 </tr>
@@ -967,10 +967,10 @@
 | 325 | [Nadav Har&#39;El](https://github.com/nyh) <sub>&#64;nyh</sub> | **84** | 30 | <sub>Manof, Israel</sub> |
 | 326 | [Igor Eisberg](https://github.com/IgorEisberg) <sub>&#64;IgorEisberg</sub> | **84** | 9 | <sub>Israel</sub> |
 | 327 | [Doron Behar](https://github.com/doronbehar) <sub>&#64;doronbehar</sub> | **83** | 365 | <sub>Jerusalem, Israel</sub> |
-| 328 | [Moshe Immerman](https://github.com/moshloop) <sub>&#64;moshloop</sub> | **83** | 104 | <sub>Israel</sub> |
-| 329 | [Maxim Veksler](https://github.com/maximveksler) <sub>&#64;maximveksler</sub> | **83** | 96 | <sub>Tel Aviv, Israel</sub> |
-| 330 | [Y-Ploni](https://github.com/Y-PLONI) <sub>&#64;Y-PLONI</sub> | **83** | 81 | <sub>Israel</sub> |
-| 331 | [Vlad Tansky](https://github.com/vltansky) <sub>&#64;vltansky</sub> | **82** | 170 | <sub>Israel</sub> |
+| 328 | [Vlad Tansky](https://github.com/vltansky) <sub>&#64;vltansky</sub> | **83** | 171 | <sub>Israel</sub> |
+| 329 | [Moshe Immerman](https://github.com/moshloop) <sub>&#64;moshloop</sub> | **83** | 104 | <sub>Israel</sub> |
+| 330 | [Maxim Veksler](https://github.com/maximveksler) <sub>&#64;maximveksler</sub> | **83** | 96 | <sub>Tel Aviv, Israel</sub> |
+| 331 | [Y-Ploni](https://github.com/Y-PLONI) <sub>&#64;Y-PLONI</sub> | **83** | 81 | <sub>Israel</sub> |
 | 332 | [Scott Rosenberg](https://github.com/vrabbi) <sub>&#64;vrabbi</sub> | **82** | 128 | <sub>Israel</sub> |
 | 333 | [Idan Arye](https://github.com/idanarye) <sub>&#64;idanarye</sub> | **82** | 122 | <sub>Israel</sub> |
 | 334 | [Avishay Bar](https://github.com/avishayil) <sub>&#64;avishayil</sub> | **82** | 90 | <sub>Israel</sub> |
@@ -1624,7 +1624,7 @@
 | 966 | [Noaa Barki](https://github.com/noaabarki) <sub>&#64;noaabarki</sub> | **29** | 12 | <sub>Tel Aviv, Israel</sub> |
 | 967 | [Roman Gelman](https://github.com/rgel) <sub>&#64;rgel</sub> | **29** | 11 | <sub>Israel</sub> |
 | 968 | [Eli Aloni](https://github.com/elix22) <sub>&#64;elix22</sub> | **28** | 775 | <sub>Israel</sub> |
-| 969 | [Arik Alexandrov](https://github.com/arikxl) <sub>&#64;arikxl</sub> | **28** | 170 | <sub>Beer Sheva, Israel</sub> |
+| 969 | [Arik Alexandrov](https://github.com/arikxl) <sub>&#64;arikxl</sub> | **28** | 171 | <sub>Beer Sheva, Israel</sub> |
 | 970 | [Roey Zalta](https://github.com/roy2392) <sub>&#64;roy2392</sub> | **28** | 141 | <sub>Israel</sub> |
 | 971 | [Matan Yemini](https://github.com/MatanYemini) <sub>&#64;MatanYemini</sub> | **28** | 128 | <sub>Israel</sub> |
 | 972 | [Yuval Aboulafia](https://github.com/yuvalabou) <sub>&#64;yuvalabou</sub> | **28** | 109 | <sub>Talmon, Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,393 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,422 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

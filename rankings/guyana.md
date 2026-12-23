@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GY.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/LUCKYS1NGHH.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell"><b>LUCKYS1NGHH/ChillPill-Shell</b></a><br><sub>A Lightweight and feature-rich dynamic pill bar made for No Dedicated GPU machines for Hyprland</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>248</b></td>
 <td align="right">27</td>
 <td>QML</td>
 </tr>
@@ -743,7 +743,7 @@
 | C++ | 3 | █▌ | 6 | #70 <a href="https://github.com/racMart00/flutter-toktik">racMart00/flutter-toktik</a> |
 | CSS | 3 | █▌ | 6 | #43 <a href="https://github.com/ClintonYounge/portfolio">ClintonYounge/portfolio</a> |
 | Ruby | 3 | █▌ | 3 | #84 <a href="https://github.com/ClintonYounge/Catalog-Of-Things-Ruby-Capstone">ClintonYounge/Catalog-Of-Things-Ruby-Ca…</a> |
-| QML | 2 | █ | 265 | #1 <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell">LUCKYS1NGHH/ChillPill-Shell</a> |
+| QML | 2 | █ | 267 | #1 <a href="https://github.com/LUCKYS1NGHH/ChillPill-Shell">LUCKYS1NGHH/ChillPill-Shell</a> |
 | C | 2 | █ | 68 | #8 <a href="https://github.com/WebPlatformForEmbedded/libwpe">WebPlatformForEmbedded/libwpe</a> |
 | Shell | 2 | █ | 65 | #9 <a href="https://github.com/LUCKYS1NGHH/dotfiles">LUCKYS1NGHH/dotfiles</a> |
 | C# | 2 | █ | 4 | #54 <a href="https://github.com/aG00Dtime/Jellyfin.Plugin.NtfyNotifier">aG00Dtime/Jellyfin.Plugin.NtfyNotifier</a> |

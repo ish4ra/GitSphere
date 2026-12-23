@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 601</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 603</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/LY.json">JSON</a>
 
 </div>
 
@@ -213,31 +213,31 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/alifaraun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alifaraun/laravel-moamalat-pay"><b>alifaraun/laravel-moamalat-pay</b></a><br><sub>Laravel moamalat pay package</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">3</td>
+<td>PHP</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/tahaak67.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tahaak67/KMP-Flavorizr"><b>tahaak67/KMP-Flavorizr</b></a><br><sub>A Gradle plugin for configuring build flavors (variants) across Android and iOS in Kotlin Multiplatform projects.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">1</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/CyreneLauncher.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CyreneLauncher/CyreneLauncher"><b>CyreneLauncher/CyreneLauncher</b></a><br><sub>Slopified Minecraft Java edition launcher for Orbis, PS4</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">8</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/absholi7ly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/absholi7ly/ZeroHuntAI"><b>absholi7ly/ZeroHuntAI</b></a><br><sub>ZeroHuntAI is an advanced source code vulnerability scanner designed to detect potential vulnerabilities in your codeba…</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">7</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/alifaraun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alifaraun/laravel-moamalat-pay"><b>alifaraun/laravel-moamalat-pay</b></a><br><sub>Laravel moamalat pay package</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">3</td>
-<td>PHP</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -360,52 +360,52 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><img src="https://github.com/AldeabAhmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AldeabAhmed/Filza-27"><b>AldeabAhmed/Filza-27</b></a><br><sub>Modified Filza Jailed for iOS 27.x using the hotd0g / blobswap sandbox escape for mobile-owned /private/var access with…</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">7</td>
+<td>Objective-C</td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Portfolio"><b>Nojaid-Ad/Portfolio</b></a></td>
 <td align="right"><b>18</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/moatazHajres.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moatazHajres/morph-cascade-delete"><b>moatazHajres/morph-cascade-delete</b></a><br><sub>A simple laravel package to enable cascade deleting on polymorphic relations.</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Calorie"><b>Nojaid-Ad/Calorie</b></a><br><sub>Calorie app source code developed by Nojaid-Ad</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/Nojaid-Ad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nojaid-Ad/Perfect-Day-GitHub"><b>Nojaid-Ad/Perfect-Day-GitHub</b></a><br><sub>Perfect Day Website is created by Information Technology Ajmeel Students&gt;</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/devjustly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devjustly/en_ar_dict"><b>devjustly/en&#95;ar&#95;dict</b></a><br><sub>English Arabic dictionary written in python and Qt4 (pyside)</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Flutter-Libya.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Flutter-Libya/Full_Functional_Chess_Game"><b>Flutter-Libya/Full&#95;Functional&#95;Chess&#95;Game</b></a><br><sub>it is a full funcional chess game with all the rules set up</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">8</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><img src="https://github.com/AldeabAhmed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AldeabAhmed/Filza-27"><b>AldeabAhmed/Filza-27</b></a><br><sub>Modified Filza Jailed for iOS 27.x using the hotd0g / blobswap sandbox escape for mobile-owned /private/var access with…</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">7</td>
-<td>Objective-C</td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -737,20 +737,20 @@
 | Kotlin | 8 | ███▎ | 535 | #2 <a href="https://github.com/tahaak67/Farhan">tahaak67/Farhan</a> |
 | Dart | 8 | ███▎ | 136 | #41 <a href="https://github.com/Nojaid-Ad/Nojaid-Ad-Calorie">Nojaid-Ad/Nojaid-Ad-Calorie</a> |
 | JavaScript | 7 | ██▊ | 153 | #15 <a href="https://github.com/torgodly/Html2Media">torgodly/Html2Media</a> |
-| PHP | 7 | ██▊ | 136 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
+| PHP | 7 | ██▊ | 137 | #25 <a href="https://github.com/KhawlahElshah/dynamic-relations-includes">KhawlahElshah/dynamic-relations-includes</a> |
 | TypeScript | 5 | ██ | 153 | #13 <a href="https://github.com/Mahamed-Belkheir/qufl">Mahamed-Belkheir/qufl</a> |
 | HTML | 4 | █▋ | 127 | #8 <a href="https://github.com/mared4reall/Floating-Context-Panels">mared4reall/Floating-Context-Panels</a> |
-| Java | 4 | █▋ | 82 | #29 <a href="https://github.com/CyreneLauncher/CyreneLauncher">CyreneLauncher/CyreneLauncher</a> |
+| Java | 4 | █▋ | 82 | #30 <a href="https://github.com/CyreneLauncher/CyreneLauncher">CyreneLauncher/CyreneLauncher</a> |
 | Shell | 3 | █▎ | 172 | #4 <a href="https://github.com/qw46478/BlackHacker">qw46478/BlackHacker</a> |
 | C# | 3 | █▎ | 124 | #7 <a href="https://github.com/omsharp/BetterComments">omsharp/BetterComments</a> |
 | Rust | 3 | █▎ | 89 | #11 <a href="https://github.com/almontasser/crust">almontasser/crust</a> |
 | C++ | 2 | ▊ | 31 | #58 <a href="https://github.com/FaisalFaraj/screentasia">FaisalFaraj/screentasia</a> |
-| CSS | 2 | ▊ | 30 | #49 <a href="https://github.com/Nojaid-Ad/Portfolio">Nojaid-Ad/Portfolio</a> |
+| CSS | 2 | ▊ | 30 | #50 <a href="https://github.com/Nojaid-Ad/Portfolio">Nojaid-Ad/Portfolio</a> |
 | Swift | 1 | ▍ | 667 | #1 <a href="https://github.com/mohn93/AdvancedPageControl">mohn93/AdvancedPageControl</a> |
 | GLSL | 1 | ▍ | 63 | #10 <a href="https://github.com/IMYdev/OpenFPS">IMYdev/OpenFPS</a> |
 | Go | 1 | ▍ | 46 | #17 <a href="https://github.com/iskaa02/qalam">iskaa02/qalam</a> |
 | Dockerfile | 1 | ▍ | 22 | #35 <a href="https://github.com/sdekna/sveltekit-dockerfiles">sdekna/sveltekit-dockerfiles</a> |
-| Objective-C | 1 | ▍ | 17 | #55 <a href="https://github.com/AldeabAhmed/Filza-27">AldeabAhmed/Filza-27</a> |
+| Objective-C | 1 | ▍ | 18 | #49 <a href="https://github.com/AldeabAhmed/Filza-27">AldeabAhmed/Filza-27</a> |
 | Batchfile | 1 | ▍ | 16 | #71 <a href="https://github.com/K4PS3/ps4-dlc-unlocker-maker">K4PS3/ps4-dlc-unlocker-maker</a> |
 | MQL4 | 1 | ▍ | 14 | #76 <a href="https://github.com/ehabyahia/MT4-Martingale-Bot-With-Reinforcement-Learning">ehabyahia/MT4-Martingale-Bot-With-Reinf…</a> |
 | Jupyter Notebook | 1 | ▍ | 12 | #87 <a href="https://github.com/rema17/Python-For-Petroleum-Engineering">rema17/Python-For-Petroleum-Engineering</a> |
@@ -766,7 +766,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 11 stars; 150 attributed candidates are tracked.
 - 93 multi-repository owners are queued for expansion.
-- **Location discovery:** term 90 of 108 in round 1.
+- **Location discovery:** term 93 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

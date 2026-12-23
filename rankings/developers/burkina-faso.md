@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Yonaba"><img src="https://avatars.githubusercontent.com/u/884058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yonaba"><b>Roland</b></a><br><sub>&#64;Yonaba</sub></td>
-<td align="right"><b>376</b></td>
+<td align="right"><b>375</b></td>
 <td align="right">76</td>
 <td><sub>Ouagadougou (Burkina Faso)</sub></td>
 </tr>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/wendtoinissaka"><img src="https://avatars.githubusercontent.com/u/150938876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wendtoinissaka"><b>wendtoinissaka</b></a><br><sub>&#64;wendtoinissaka</sub></td>
-<td align="right"><b>56</b></td>
+<td align="right"><b>57</b></td>
 <td align="right">36</td>
 <td><sub>Ouagadougou, BURKINA FASO 🇧🇫❤️</sub></td>
 </tr>

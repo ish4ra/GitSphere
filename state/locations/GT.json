@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T02:59:04.702Z",
 "terms": {"count":115,"fingerprint":"115:cd3195a0"},
-"termIndex": 17,
+"termIndex": 19,
 "specIndex": 0,
-"active": {"term":"Quetzaltenango","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T02:47:35.621Z","stats":{"pages":2}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":276,"pages":241,"accounts":9201},
-"updatedAt": "2026-12-23T02:47:35.621Z"
+"stats": {"requests":282,"pages":247,"accounts":9356},
+"updatedAt": "2026-12-23T07:26:16.458Z"
 }

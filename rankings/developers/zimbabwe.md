@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 734</sub></a> |
+| <a href="../zimbabwe.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zimbabwe.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/zinyando"><img src="https://avatars.githubusercontent.com/u/806774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zinyando"><b>Lennex Zinyando</b></a><br><sub>&#64;zinyando</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">101</td>
 <td><sub>Harare, Zimbabwe</sub></td>
 </tr>
@@ -402,17 +402,17 @@
 </tr>
 <tr>
 <td align="right">55</td>
+<td><a href="https://github.com/phoscoder"><img src="https://avatars.githubusercontent.com/u/42911769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phoscoder"><b>Victor Phos</b></a><br><sub>&#64;phoscoder</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">46</td>
+<td><sub>Zimbabwe</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
 <td><a href="https://github.com/bzmp125"><img src="https://avatars.githubusercontent.com/u/7888243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bzmp125"><b>Bakani ZM Pilime</b></a><br><sub>&#64;bzmp125</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">29</td>
 <td><sub>Harare, ZW</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/phoscoder"><img src="https://avatars.githubusercontent.com/u/42911769?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phoscoder"><b>Victor Phos</b></a><br><sub>&#64;phoscoder</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">46</td>
-<td><sub>Zimbabwe</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -698,7 +698,7 @@
 <td align="right">97</td>
 <td><a href="https://github.com/gitnyasha"><img src="https://avatars.githubusercontent.com/u/45620987?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gitnyasha"><b>Marshall Nyasha Chikari</b></a><br><sub>&#64;gitnyasha</sub></td>
 <td align="right"><b>38</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><sub>zimbabwe</sub></td>
 </tr>
 <tr>

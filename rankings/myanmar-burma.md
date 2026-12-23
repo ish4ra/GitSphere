@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 723</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 726</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/MrZXN777.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MrZXN777/WormGPT-"><b>MrZXN777/WormGPT-</b></a><br><sub>🔥 The WormGPT Ollama UI is complete with: • All 70+ features implemented • 3 revolutionary features (Context Visualize…</sub></td>
-<td align="right"><b>247</b></td>
+<td align="right"><b>246</b></td>
 <td align="right">68</td>
 <td>—</td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/nyeinkokoaung404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nyeinkokoaung404/V2ray-Configs"><b>nyeinkokoaung404/V2ray-Configs</b></a><br><sub>https://subscription.mmvpn.ggff.net</sub></td>
-<td align="right"><b>208</b></td>
+<td align="right"><b>209</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
@@ -488,7 +488,7 @@
 <td align="right">67</td>
 <td><img src="https://github.com/sannlynnhtun-coding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannlynnhtun-coding/csharp-course"><b>sannlynnhtun-coding/csharp-course</b></a><br><sub>C# .NET 8 ASP.NET Core Developer</sub></td>
 <td align="right"><b>47</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
@@ -551,7 +551,7 @@
 <td align="right">76</td>
 <td><img src="https://github.com/sannlynnhtun-coding.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sannlynnhtun-coding/junior-dotnet-developer-roadmap"><b>sannlynnhtun-coding/junior-dotnet-developer-roadmap</b></a><br><sub>A learning roadmap and hands-on guide for junior .NET developers, covering .NET fundamentals, console apps, ASP.NET Cor…</sub></td>
 <td align="right"><b>40</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td>—</td>
 </tr>
 <tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 18 | ████████ | 1.4k | #7 <a href="https://github.com/eimg/Books-by-Ei-Maung">eimg/Books-by-Ei-Maung</a> |
 | TypeScript | 13 | █████▊ | 1.1k | #13 <a href="https://github.com/channyeintun/next-editor">channyeintun/next-editor</a> |
-| Python | 12 | █████▍ | 802 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
+| Python | 12 | █████▍ | 803 | #15 <a href="https://github.com/nyeinkokoaung404/V2ray-Configs">nyeinkokoaung404/V2ray-Configs</a> |
 | JavaScript | 9 | ████ | 1.5k | #3 <a href="https://github.com/ronaldaug/gramateria">ronaldaug/gramateria</a> |
 | C | 7 | ███▏ | 1.5k | #4 <a href="https://github.com/sailay1996/UAC_Bypass_In_The_Wild">sailay1996/UAC&#95;Bypass&#95;In&#95;The&#95;Wild</a> |
 | PHP | 7 | ███▏ | 726 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |

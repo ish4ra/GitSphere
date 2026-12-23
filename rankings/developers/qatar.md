@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 690</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -213,16 +213,16 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><a href="https://github.com/atick-faisal"><img src="https://avatars.githubusercontent.com/u/38709932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atick-faisal"><b>Atick Faisal</b></a><br><sub>&#64;atick-faisal</sub></td>
-<td align="right"><b>87</b></td>
-<td align="right">116</td>
+<td><a href="https://github.com/Behram-Khattak"><img src="https://avatars.githubusercontent.com/u/81041662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Behram-Khattak"><b>Behram Khattak</b></a><br><sub>&#64;Behram-Khattak</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">31</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Behram-Khattak"><img src="https://avatars.githubusercontent.com/u/81041662?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Behram-Khattak"><b>Behram Khattak</b></a><br><sub>&#64;Behram-Khattak</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">31</td>
+<td><a href="https://github.com/atick-faisal"><img src="https://avatars.githubusercontent.com/u/38709932?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atick-faisal"><b>Atick Faisal</b></a><br><sub>&#64;atick-faisal</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">116</td>
 <td><sub>Doha, Qatar</sub></td>
 </tr>
 <tr>
@@ -1092,7 +1092,7 @@
 | 450 | [Iyad Mousa](https://github.com/Bomussa) <sub>&#64;Bomussa</sub> | **4** | 0 | <sub>Qatar</sub> |
 | 451 | [Abdulla Al Naemi](https://github.com/Parkviewvets) <sub>&#64;Parkviewvets</sub> | **4** | 0 | <sub>Doha, Qatar</sub> |
 | 452 | [onjiz](https://github.com/onjiz) <sub>&#64;onjiz</sub> | **3** | 85 | <sub>Qatar</sub> |
-| 453 | [Hasmodin Ansari](https://github.com/hasmodin) <sub>&#64;hasmodin</sub> | **3** | 66 | <sub>Doha Qatar</sub> |
+| 453 | [Hasmodin Ansari](https://github.com/hasmodin) <sub>&#64;hasmodin</sub> | **3** | 67 | <sub>Doha Qatar</sub> |
 | 454 | [Joffy Jose](https://github.com/joffymaths) <sub>&#64;joffymaths</sub> | **3** | 52 | <sub>Qatar</sub> |
 | 455 | [mohamed ayman yeddes](https://github.com/ayyans) <sub>&#64;ayyans</sub> | **3** | 51 | <sub>Doha, Qatar</sub> |
 | 456 | [Moussa Mokhtari](https://github.com/Moussa-M) <sub>&#64;Moussa-M</sub> | **3** | 51 | <sub>Doha, Qatar.</sub> |

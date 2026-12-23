@@ -98,19 +98,19 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/dorson755"><img src="https://avatars.githubusercontent.com/u/68614535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorson755"><b>Dorson Williams</b></a><br><sub>&#64;dorson755 · 7 followers</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">184</td>
-<td align="right">0</td>
+<td><a href="https://github.com/meruw"><img src="https://avatars.githubusercontent.com/u/118006985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meruw"><b>mer</b></a><br><sub>&#64;meruw · 70 followers</sub></td>
+<td align="right"><b>207</b></td>
+<td align="right">194</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/meruw"><img src="https://avatars.githubusercontent.com/u/118006985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meruw"><b>mer</b></a><br><sub>&#64;meruw · 70 followers</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">173</td>
-<td align="right">1</td>
+<td><a href="https://github.com/dorson755"><img src="https://avatars.githubusercontent.com/u/68614535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dorson755"><b>Dorson Williams</b></a><br><sub>&#64;dorson755 · 7 followers</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">184</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

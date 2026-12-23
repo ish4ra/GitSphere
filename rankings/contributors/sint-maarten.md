@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>6</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;371 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>6</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;376 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SX.json">JSON</a>
 
 </div>
 
@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/repro-code"><img src="https://avatars.githubusercontent.com/u/114733774?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/repro-code"><b>Maarten Plonk</b></a><br><sub>&#64;repro-code · 3 followers</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">46</td>
+<td align="right"><b>130</b></td>
+<td align="right">50</td>
 <td align="right">60</td>
 <td align="right">0</td>
 <td align="right">1</td>

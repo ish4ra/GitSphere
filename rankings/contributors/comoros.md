@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>21</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/KM.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/slashedk"><img src="https://avatars.githubusercontent.com/u/106795603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slashedk"><b>katchan</b></a><br><sub>&#64;slashedk · 3 followers</sub></td>
+<td><a href="https://github.com/slashedk"><img src="https://avatars.githubusercontent.com/u/106795603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slashedk"><b>katchan</b></a><br><sub>&#64;slashedk · 2 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">71</td>
 <td align="right">0</td>
@@ -134,18 +134,18 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/MoneyXGG"><img src="https://avatars.githubusercontent.com/u/320956642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoneyXGG"><b>Alex</b></a><br><sub>&#64;MoneyXGG · 1 followers</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">3</td>
+<td><a href="https://github.com/Yssoufa"><img src="https://avatars.githubusercontent.com/u/42383007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yssoufa"><b>THABITI YSSOUFA</b></a><br><sub>&#64;Yssoufa · 2 followers</sub></td>
+<td align="right"><b>6</b></td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Yssoufa"><img src="https://avatars.githubusercontent.com/u/42383007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yssoufa"><b>THABITI YSSOUFA</b></a><br><sub>&#64;Yssoufa · 2 followers</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">2</td>
+<td><a href="https://github.com/MoneyXGG"><img src="https://avatars.githubusercontent.com/u/320956642?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoneyXGG"><b>Alex</b></a><br><sub>&#64;MoneyXGG · 1 followers</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

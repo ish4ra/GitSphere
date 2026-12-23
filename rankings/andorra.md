@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;20k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;20k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AD.json">JSON</a>
 
 </div>
 
@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/ericrisco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericrisco/rsc-harness"><b>ericrisco/rsc-harness</b></a><br><sub>Your agent invents things because it has no memory, and can&#39;t touch your database because it has no arms. rsc is the me…</sub></td>
-<td align="right"><b>747</b></td>
-<td align="right">108</td>
+<td align="right"><b>748</b></td>
+<td align="right">107</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -473,8 +473,8 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/ollama-admin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ollama-admin/ollama-admin"><b>ollama-admin/ollama-admin</b></a><br><sub>Ollama Admin gives you visibility and control over what&#39;s actually happening on your GPUs: which models are loaded, how…</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">6</td>
+<td align="right"><b>35</b></td>
+<td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -570,24 +570,24 @@
 </tr>
 <tr>
 <td align="right">79</td>
+<td><img src="https://github.com/AdrianMastronardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrianMastronardi/bookwright"><b>AdrianMastronardi/bookwright</b></a><br><sub>A six-phase pipeline for long-form nonfiction writing, packaged as a Claude Code skill</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">2</td>
+<td>TeX</td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><img src="https://github.com/AlexAltea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexAltea/libelf.js"><b>AlexAltea/libelf.js</b></a><br><sub>LibELF port for JavaScript</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/jorge07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jorge07/hollywood"><b>jorge07/hollywood</b></a><br><sub>Hollywood-js is a Framework for building very modular and high scalable server side applications following CQRS (Comman…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/AdrianMastronardi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdrianMastronardi/bookwright"><b>AdrianMastronardi/bookwright</b></a><br><sub>A six-phase pipeline for long-form nonfiction writing, packaged as a Claude Code skill</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">2</td>
-<td>TeX</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 2.6k | #4 <a href="https://github.com/ericrisco/rsc-harness">ericrisco/rsc-harness</a> |
 | Python | 19 | ████████ | 1.7k | #12 <a href="https://github.com/niwinz/django-jinja">niwinz/django-jinja</a> |
-| TypeScript | 9 | ███▊ | 595 | #17 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
+| TypeScript | 9 | ███▊ | 596 | #17 <a href="https://github.com/loixlab/gstore-node">loixlab/gstore-node</a> |
 | C++ | 6 | ██▌ | 1.3k | #5 <a href="https://github.com/niwinz/phantompy">niwinz/phantompy</a> |
 | Elixir | 6 | ██▌ | 429 | #28 <a href="https://github.com/Cinderella-Man/igthorn">Cinderella-Man/igthorn</a> |
 | C | 4 | █▋ | 3.8k | #2 <a href="https://github.com/AlexAltea/orbital">AlexAltea/orbital</a> |
@@ -756,7 +756,7 @@
 | C# | 1 | ▍ | 44 | #55 <a href="https://github.com/alpine-sec/SPECTR3">alpine-sec/SPECTR3</a> |
 | Astro | 1 | ▍ | 36 | #64 <a href="https://github.com/ericrisco/astro-cloudinary-image">ericrisco/astro-cloudinary-image</a> |
 | Swift | 1 | ▍ | 27 | #77 <a href="https://github.com/2stable/Meow">2stable/Meow</a> |
-| TeX | 1 | ▍ | 26 | #81 <a href="https://github.com/AdrianMastronardi/bookwright">AdrianMastronardi/bookwright</a> |
+| TeX | 1 | ▍ | 27 | #79 <a href="https://github.com/AdrianMastronardi/bookwright">AdrianMastronardi/bookwright</a> |
 | Smarty | 1 | ▍ | 20 | #96 <a href="https://github.com/madeden/charts">madeden/charts</a> |
 
 </details>

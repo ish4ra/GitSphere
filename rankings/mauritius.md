@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 571</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 574</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/asvinb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asvinb/pixidou"><b>asvinb/pixidou</b></a><br><sub>Open source AJAX image editor</sub></td>
-<td align="right"><b>44</b></td>
+<td align="right"><b>43</b></td>
 <td align="right">22</td>
 <td>PHP</td>
 </tr>
@@ -738,7 +738,7 @@
 | JavaScript | 8 | ██ | 777 | #4 <a href="https://github.com/SiZapPaaiGwat/inhuman-cpc.github.io">SiZapPaaiGwat/inhuman-cpc.github.io</a> |
 | C# | 7 | █▊ | 538 | #16 <a href="https://github.com/mscraftsman/generative-ai">mscraftsman/generative-ai</a> |
 | Rust | 7 | █▊ | 413 | #13 <a href="https://github.com/rahul-thakoor/rust_gpiozero">rahul-thakoor/rust&#95;gpiozero</a> |
-| PHP | 6 | █▌ | 662 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |
+| PHP | 6 | █▌ | 661 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |
 | Go | 4 | █ | 420 | #11 <a href="https://github.com/eznix86/docker-registry-ui">eznix86/docker-registry-ui</a> |
 | TypeScript | 3 | ▊ | 97 | #40 <a href="https://github.com/yuvraj108c/instagram-publisher">yuvraj108c/instagram-publisher</a> |
 | Swift | 2 | ▌ | 389 | #5 <a href="https://github.com/SwiftArchitect/TGPControls">SwiftArchitect/TGPControls</a> |
@@ -763,7 +763,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
 - 109 multi-repository owners are queued for expansion.
-- **Location discovery:** term 90 of 94 in round 1.
+- **Location discovery:** term 93 of 94 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

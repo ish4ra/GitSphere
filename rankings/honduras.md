@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 700</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/honduras.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 705</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -145,7 +145,7 @@
 <td align="right">18</td>
 <td><img src="https://github.com/LuisValladaresC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LuisValladaresC/animaciones-css"><b>LuisValladaresC/animaciones-css</b></a><br><sub>Guia para realizar animaciones con CSS con proyecto demostrativo que incluye una gran variedad de elementos animados.</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">20</td>
+<td align="right">19</td>
 <td>CSS</td>
 </tr>
 <tr>
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 7 stars; 150 attributed candidates are tracked.
 - 77 multi-repository owners are queued for expansion.
-- **Location discovery:** term 67 of 111 in round 1.
+- **Location discovery:** term 70 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

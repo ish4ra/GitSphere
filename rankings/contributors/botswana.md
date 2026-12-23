@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 556</sub> |
+| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 559</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>556</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>559</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BW.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–556
+### Ranks 101–559
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–556</b></summary>
+<summary><b>Ranks 501–559</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1394,18 +1394,21 @@
 | 542 | [Penni Swift](https://github.com/AKAgoudan) <sub>&#64;AKAgoudan</sub> | **1** | 0 | 0 | 0 | 1 |
 | 543 | [alfred K pone](https://github.com/akpone88-ai) <sub>&#64;akpone88-ai</sub> | **1** | 0 | 0 | 0 | 0 |
 | 544 | [Kitso Nexus](https://github.com/amugume-ops) <sub>&#64;amugume-ops</sub> | **1** | 0 | 0 | 0 | 0 |
-| 545 | [BoneEfex](https://github.com/Bone365) <sub>&#64;Bone365</sub> | **1** | 0 | 0 | 0 | 0 |
-| 546 | [Maverick Kraken Aries](https://github.com/Cooding-Toast) <sub>&#64;Cooding-Toast</sub> | **1** | 0 | 0 | 0 | 0 |
-| 547 | [Kgotla Mokgaotsane](https://github.com/KgotlaBathoMokgaotsane) <sub>&#64;KgotlaBathoMokgaotsane</sub> | **1** | 0 | 0 | 0 | 0 |
-| 548 | [Dubitans Thomas](https://github.com/KOaitse) <sub>&#64;KOaitse</sub> | **1** | 0 | 0 | 0 | 0 |
-| 549 | [Lyden Wame Sebinyane](https://github.com/lwse-1) <sub>&#64;lwse-1</sub> | **1** | 0 | 0 | 0 | 0 |
-| 550 | [Neo Megan Nthebolang](https://github.com/Nthebolang) <sub>&#64;Nthebolang</sub> | **1** | 0 | 0 | 0 | 0 |
-| 551 | [Oneh Martha Lebogang](https://github.com/OnehML) <sub>&#64;OnehML</sub> | **1** | 0 | 0 | 0 | 0 |
-| 552 | [Patlo Seretse](https://github.com/PatloSeretse) <sub>&#64;PatloSeretse</sub> | **1** | 0 | 0 | 0 | 0 |
-| 553 | [Oreneetse Ripley Wadikonyana](https://github.com/RipleyDesignsStuff) <sub>&#64;RipleyDesignsStuff</sub> | **1** | 0 | 0 | 0 | 0 |
-| 554 | [Shawn Austin](https://github.com/Shawn720-debug) <sub>&#64;Shawn720-debug</sub> | **1** | 0 | 0 | 0 | 0 |
-| 555 | [Chemelani Solomon](https://github.com/solly267) <sub>&#64;solly267</sub> | **1** | 0 | 0 | 0 | 0 |
-| 556 | [Edward Zimudzi](https://github.com/zimudzie) <sub>&#64;zimudzie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 545 | [Brian Kagiso April](https://github.com/AprilBrian) <sub>&#64;AprilBrian</sub> | **1** | 0 | 0 | 0 | 0 |
+| 546 | [Ashley Motheo Boitumelo](https://github.com/ashleymotheoboitumelo) <sub>&#64;ashleymotheoboitumelo</sub> | **1** | 0 | 0 | 0 | 0 |
+| 547 | [Audrey](https://github.com/audreypule-png) <sub>&#64;audreypule-png</sub> | **1** | 0 | 0 | 0 | 0 |
+| 548 | [BoneEfex](https://github.com/Bone365) <sub>&#64;Bone365</sub> | **1** | 0 | 0 | 0 | 0 |
+| 549 | [Maverick Kraken Aries](https://github.com/Cooding-Toast) <sub>&#64;Cooding-Toast</sub> | **1** | 0 | 0 | 0 | 0 |
+| 550 | [Kgotla Mokgaotsane](https://github.com/KgotlaBathoMokgaotsane) <sub>&#64;KgotlaBathoMokgaotsane</sub> | **1** | 0 | 0 | 0 | 0 |
+| 551 | [Dubitans Thomas](https://github.com/KOaitse) <sub>&#64;KOaitse</sub> | **1** | 0 | 0 | 0 | 0 |
+| 552 | [Lyden Wame Sebinyane](https://github.com/lwse-1) <sub>&#64;lwse-1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 553 | [Neo Megan Nthebolang](https://github.com/Nthebolang) <sub>&#64;Nthebolang</sub> | **1** | 0 | 0 | 0 | 0 |
+| 554 | [Oneh Martha Lebogang](https://github.com/OnehML) <sub>&#64;OnehML</sub> | **1** | 0 | 0 | 0 | 0 |
+| 555 | [Patlo Seretse](https://github.com/PatloSeretse) <sub>&#64;PatloSeretse</sub> | **1** | 0 | 0 | 0 | 0 |
+| 556 | [Oreneetse Ripley Wadikonyana](https://github.com/RipleyDesignsStuff) <sub>&#64;RipleyDesignsStuff</sub> | **1** | 0 | 0 | 0 | 0 |
+| 557 | [Shawn Austin](https://github.com/Shawn720-debug) <sub>&#64;Shawn720-debug</sub> | **1** | 0 | 0 | 0 | 0 |
+| 558 | [Chemelani Solomon](https://github.com/solly267) <sub>&#64;solly267</sub> | **1** | 0 | 0 | 0 | 0 |
+| 559 | [Edward Zimudzi](https://github.com/zimudzie) <sub>&#64;zimudzie</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1469,7 +1472,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,134 of 1,345 discovered developers (211 awaiting measurement).
+- **Measured:** 1,141 of 1,345 discovered developers (204 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 98 of 118 in round 1.

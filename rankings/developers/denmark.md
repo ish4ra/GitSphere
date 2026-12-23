@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 991</sub></a> |
+| <a href="../denmark.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/denmark.md">🔥<br><sub>Contributors</sub><br><sub>🟡 996</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/SebLague"><img src="https://avatars.githubusercontent.com/u/4266663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SebLague"><b>Sebastian Lague</b></a><br><sub>&#64;SebLague</sub></td>
-<td align="right"><b>24,683</b></td>
+<td align="right"><b>24,682</b></td>
 <td align="right">93</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -1005,17 +1005,17 @@
 | 363 | [Aemiii91](https://github.com/Aemiii91) <sub>&#64;Aemiii91</sub> | **111** | 12 | <sub>Denmark</sub> |
 | 364 | [Dmytro Pasko](https://github.com/dimapasko) <sub>&#64;dimapasko</sub> | **111** | 12 | <sub>Copenhagen, Denmark</sub> |
 | 365 | [Jody Phelan](https://github.com/jodyphelan) <sub>&#64;jodyphelan</sub> | **110** | 143 | <sub>København, Danmark</sub> |
-| 366 | [WORLDofPEACE](https://github.com/worldofpeace) <sub>&#64;worldofpeace</sub> | **110** | 133 | <sub>they/them</sub> |
-| 367 | [Jan Aagaard Meier](https://github.com/janmeier) <sub>&#64;janmeier</sub> | **110** | 34 | <sub>Denmark</sub> |
-| 368 | [Asger Nyman Christiansen](https://github.com/asny) <sub>&#64;asny</sub> | **110** | 25 | <sub>Denmark</sub> |
-| 369 | [Mikkel T. Høgh](https://github.com/mikl) <sub>&#64;mikl</sub> | **109** | 153 | <sub>Møn, Denmark</sub> |
-| 370 | [Carsten Kragelund Jørgensen](https://github.com/nyxkrage) <sub>&#64;nyxkrage</sub> | **109** | 102 | <sub>Denmark</sub> |
-| 371 | [Jonas Rudloff](https://github.com/kokjo) <sub>&#64;kokjo</sub> | **109** | 49 | <sub>Denmark</sub> |
-| 372 | [Malthe Borch](https://github.com/malthe) <sub>&#64;malthe</sub> | **108** | 185 | <sub>Copenhagen</sub> |
-| 373 | [Ron Cohen](https://github.com/roncohen) <sub>&#64;roncohen</sub> | **108** | 68 | <sub>Copenhagen</sub> |
-| 374 | [Pierre Bresson](https://github.com/PierreBresson) <sub>&#64;PierreBresson</sub> | **108** | 16 | <sub>Copenhagen</sub> |
-| 375 | [Eva Dupont](https://github.com/edupont04) <sub>&#64;edupont04</sub> | **108** | 1 | <sub>Copenhagen, Denmark</sub> |
-| 376 | [Martin Høgh](https://github.com/mapcentia) <sub>&#64;mapcentia</sub> | **107** | 114 | <sub>Aalborg, Denmark</sub> |
+| 366 | [Jan Aagaard Meier](https://github.com/janmeier) <sub>&#64;janmeier</sub> | **110** | 34 | <sub>Denmark</sub> |
+| 367 | [Asger Nyman Christiansen](https://github.com/asny) <sub>&#64;asny</sub> | **110** | 25 | <sub>Denmark</sub> |
+| 368 | [WORLDofPEACE](https://github.com/worldofpeace) <sub>&#64;worldofpeace</sub> | **109** | 133 | <sub>they/them</sub> |
+| 369 | [Carsten Kragelund Jørgensen](https://github.com/nyxkrage) <sub>&#64;nyxkrage</sub> | **109** | 102 | <sub>Denmark</sub> |
+| 370 | [Jonas Rudloff](https://github.com/kokjo) <sub>&#64;kokjo</sub> | **109** | 49 | <sub>Denmark</sub> |
+| 371 | [Malthe Borch](https://github.com/malthe) <sub>&#64;malthe</sub> | **108** | 185 | <sub>Copenhagen</sub> |
+| 372 | [Mikkel T. Høgh](https://github.com/mikl) <sub>&#64;mikl</sub> | **108** | 153 | <sub>Møn, Denmark</sub> |
+| 373 | [Pierre Bresson](https://github.com/PierreBresson) <sub>&#64;PierreBresson</sub> | **108** | 16 | <sub>Copenhagen</sub> |
+| 374 | [Eva Dupont](https://github.com/edupont04) <sub>&#64;edupont04</sub> | **108** | 1 | <sub>Copenhagen, Denmark</sub> |
+| 375 | [Martin Høgh](https://github.com/mapcentia) <sub>&#64;mapcentia</sub> | **107** | 114 | <sub>Aalborg, Denmark</sub> |
+| 376 | [Ron Cohen](https://github.com/roncohen) <sub>&#64;roncohen</sub> | **107** | 68 | <sub>Copenhagen</sub> |
 | 377 | [Ahmad Foroughi](https://github.com/pyhp2017) <sub>&#64;pyhp2017</sub> | **107** | 50 | <sub>Copenhagen, Denmark</sub> |
 | 378 | [Jakob Truelsen](https://github.com/antialize) <sub>&#64;antialize</sub> | **107** | 30 | <sub>Denmark</sub> |
 | 379 | [Rune Mehlsen](https://github.com/runem) <sub>&#64;runem</sub> | **107** | 5 | <sub>Denmark</sub> |

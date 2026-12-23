@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 780</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/lodjim"><img src="https://avatars.githubusercontent.com/u/60322462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lodjim"><b>Djim Momar Lo</b></a><br><sub>&#64;lodjim</sub></td>
-<td align="right"><b>73</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">68</td>
 <td><sub>senegal</sub></td>
 </tr>
@@ -640,45 +640,45 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/cheikhshift"><img src="https://avatars.githubusercontent.com/u/5007086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheikhshift"><b>Cheikh Seck</b></a><br><sub>&#64;cheikhshift</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">75</td>
-<td><sub>Dakar, Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/Sidibedev"><img src="https://avatars.githubusercontent.com/u/22649096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sidibedev"><b>Mohamed Aly Sidibe</b></a><br><sub>&#64;Sidibedev</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">59</td>
 <td><sub>Keur Massar , Dakar , Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/CharlesFaye"><img src="https://avatars.githubusercontent.com/u/160646013?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CharlesFaye"><b>Charles Faye</b></a><br><sub>&#64;CharlesFaye</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">30</td>
 <td><sub>Dakar</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Arahmane1007"><img src="https://avatars.githubusercontent.com/u/154461324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arahmane1007"><b>Abdourahmane FAYE</b></a><br><sub>&#64;Arahmane1007</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">21</td>
 <td><sub>Dakar, Sénégal</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/bngesp"><img src="https://avatars.githubusercontent.com/u/12564865?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bngesp"><b>bassirou ngom</b></a><br><sub>&#64;bngesp</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">105</td>
 <td><sub>Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/thiareMohamed"><img src="https://avatars.githubusercontent.com/u/92308305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thiareMohamed"><b>THIARE</b></a><br><sub>&#64;thiareMohamed</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">100</td>
 <td><sub>Dakar - SENEGAL</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/cheikhshift"><img src="https://avatars.githubusercontent.com/u/5007086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cheikhshift"><b>Cheikh Seck</b></a><br><sub>&#64;cheikhshift</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">75</td>
+<td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1200,7 +1200,7 @@
 | 550 | [Elwan Ndiaye](https://github.com/elwan) <sub>&#64;elwan</sub> | **6** | 55 | <sub>Dakar,Senegal</sub> |
 | 551 | [Amadou Korka DIALLO](https://github.com/korka-dev) <sub>&#64;korka-dev</sub> | **6** | 44 | <sub>Dakar, Sénégal</sub> |
 | 552 | [S4L10U](https://github.com/s4l10u) <sub>&#64;s4l10u</sub> | **6** | 44 | <sub>Dakar</sub> |
-| 553 | [Skonteye](https://github.com/SKonteye) <sub>&#64;SKonteye</sub> | **6** | 43 | <sub>Senegal</sub> |
+| 553 | [Skonteye](https://github.com/SKonteye) <sub>&#64;SKonteye</sub> | **6** | 44 | <sub>Senegal</sub> |
 | 554 | [Adama Traore](https://github.com/adamstra) <sub>&#64;adamstra</sub> | **6** | 42 | <sub>dakar/senegal</sub> |
 | 555 | [&#64;devopsenginner](https://github.com/Anida-Assane) <sub>&#64;Anida-Assane</sub> | **6** | 42 | <sub>Dakar Sénégal</sub> |
 | 556 | [Mar Ndiaye](https://github.com/marndiaye21) <sub>&#64;marndiaye21</sub> | **6** | 42 | <sub>Dakar, Sénégal, Parcelles Assai…</sub> |

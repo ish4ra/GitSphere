@@ -994,17 +994,17 @@
 | 158 | [Christian Emenike](https://github.com/mysterioux) <sub>&#64;mysterioux</sub> | **15** | 12 | 0 | 0 | 0 |
 | 159 | [Darius Youconto Taye](https://github.com/Darius-dev998) <sub>&#64;Darius-dev998</sub> | **15** | 12 | 0 | 0 | 0 |
 | 160 | [Tom N. Nyenneh](https://github.com/nyenneh) <sub>&#64;nyenneh</sub> | **15** | 10 | 0 | 0 | 0 |
-| 161 | [Joey Bright](https://github.com/joeybright53) <sub>&#64;joeybright53</sub> | **15** | 4 | 7 | 0 | 0 |
-| 162 | [Harrison Freeman](https://github.com/HarrisonLib) <sub>&#64;HarrisonLib</sub> | **15** | 0 | 0 | 0 | 0 |
-| 163 | [Roman Yeboah](https://github.com/princeyeaboah) <sub>&#64;princeyeaboah</sub> | **14** | 13 | 0 | 0 | 0 |
-| 164 | [Augustus Wrobeh Jr.](https://github.com/augustuswrobeh75-sys) <sub>&#64;augustuswrobeh75-sys</sub> | **14** | 12 | 0 | 0 | 0 |
-| 165 | [Aaron Morris Devine](https://github.com/Aaron517162) <sub>&#64;Aaron517162</sub> | **14** | 11 | 0 | 0 | 0 |
-| 166 | [Eric A. Beyslow](https://github.com/Beyslow) <sub>&#64;Beyslow</sub> | **14** | 10 | 0 | 0 | 0 |
-| 167 | [Angela Diahkah](https://github.com/angeladiahkah9-prog) <sub>&#64;angeladiahkah9-prog</sub> | **14** | 9 | 2 | 0 | 0 |
-| 168 | [OBED A. DOLO, JR](https://github.com/DOLOJROBED) <sub>&#64;DOLOJROBED</sub> | **13** | 11 | 0 | 0 | 0 |
-| 169 | [Jamel Acquah](https://github.com/acquahSon) <sub>&#64;acquahSon</sub> | **13** | 10 | 0 | 0 | 0 |
-| 170 | [Liberia AI](https://github.com/Sellpayliberia) <sub>&#64;Sellpayliberia</sub> | **13** | 8 | 0 | 4 | 0 |
-| 171 | [J. Morgan Jallah](https://github.com/morganjallah87) <sub>&#64;morganjallah87</sub> | **13** | 6 | 0 | 0 | 0 |
+| 161 | [Harrison Freeman](https://github.com/HarrisonLib) <sub>&#64;HarrisonLib</sub> | **15** | 0 | 0 | 0 | 0 |
+| 162 | [Roman Yeboah](https://github.com/princeyeaboah) <sub>&#64;princeyeaboah</sub> | **14** | 13 | 0 | 0 | 0 |
+| 163 | [Augustus Wrobeh Jr.](https://github.com/augustuswrobeh75-sys) <sub>&#64;augustuswrobeh75-sys</sub> | **14** | 12 | 0 | 0 | 0 |
+| 164 | [Aaron Morris Devine](https://github.com/Aaron517162) <sub>&#64;Aaron517162</sub> | **14** | 11 | 0 | 0 | 0 |
+| 165 | [Eric A. Beyslow](https://github.com/Beyslow) <sub>&#64;Beyslow</sub> | **14** | 10 | 0 | 0 | 0 |
+| 166 | [Angela Diahkah](https://github.com/angeladiahkah9-prog) <sub>&#64;angeladiahkah9-prog</sub> | **14** | 9 | 2 | 0 | 0 |
+| 167 | [OBED A. DOLO, JR](https://github.com/DOLOJROBED) <sub>&#64;DOLOJROBED</sub> | **13** | 11 | 0 | 0 | 0 |
+| 168 | [Jamel Acquah](https://github.com/acquahSon) <sub>&#64;acquahSon</sub> | **13** | 10 | 0 | 0 | 0 |
+| 169 | [Liberia AI](https://github.com/Sellpayliberia) <sub>&#64;Sellpayliberia</sub> | **13** | 8 | 0 | 4 | 0 |
+| 170 | [J. Morgan Jallah](https://github.com/morganjallah87) <sub>&#64;morganjallah87</sub> | **13** | 6 | 0 | 0 | 0 |
+| 171 | [Joey Bright](https://github.com/joeybright53) <sub>&#64;joeybright53</sub> | **13** | 4 | 6 | 0 | 0 |
 | 172 | [SharpPoint Corp](https://github.com/SharpPoint-Corp) <sub>&#64;SharpPoint-Corp</sub> | **12** | 11 | 0 | 0 | 0 |
 | 173 | [Sylvester McDaniel Kollie](https://github.com/Sylvester995) <sub>&#64;Sylvester995</sub> | **12** | 10 | 0 | 0 | 0 |
 | 174 | [Jacob Palay Kpehe](https://github.com/JuicyCodes) <sub>&#64;JuicyCodes</sub> | **11** | 9 | 0 | 0 | 0 |
@@ -1244,7 +1244,7 @@
 | 🥇 | [Ryan Sartor](https://github.com/ryanmsartor) <sub>&#64;ryanmsartor</sub> | **28** | #1 |
 | 🥈 | [ENSSAH FAYIA MOMOH](https://github.com/efmomoh) <sub>&#64;efmomoh</sub> | **12** | #7 |
 | 🥉 | [FrApps](https://github.com/FranklinD10) <sub>&#64;FranklinD10</sub> | **7** | #13 |
-| 4 | [Liberia AI](https://github.com/Sellpayliberia) <sub>&#64;Sellpayliberia</sub> | **4** | #170 |
+| 4 | [Liberia AI](https://github.com/Sellpayliberia) <sub>&#64;Sellpayliberia</sub> | **4** | #169 |
 | 5 | [Carlos S. Nah](https://github.com/RA9) <sub>&#64;RA9</sub> | **3** | #10 |
 | 6 | [Prince M Gbolon](https://github.com/princegbolon3-debu) <sub>&#64;princegbolon3-debu</sub> | **2** | #75 |
 | 7 | [Alfred Ngwayah](https://github.com/Big-Logic) <sub>&#64;Big-Logic</sub> | **1** | #46 |

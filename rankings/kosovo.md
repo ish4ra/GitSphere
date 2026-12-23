@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 629</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 631</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/XK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;7.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/XK.json">JSON</a>
 
 </div>
 
@@ -67,8 +67,8 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/biantsh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/biantsh/mesa"><b>biantsh/mesa</b></a><br><sub>Local semantic file search. Find documents, images, audio and videos by meaning.</sub></td>
-<td align="right"><b>240</b></td>
-<td align="right">16</td>
+<td align="right"><b>242</b></td>
+<td align="right">15</td>
 <td>Rust</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | Dart | 2 | ▉ | 39 | #65 <a href="https://github.com/majlindavdylaj/lindi_sticker_widget">majlindavdylaj/lindi&#95;sticker&#95;widget</a> |
 | C | 2 | ▉ | 36 | #71 <a href="https://github.com/hylianfin/Aliro-homekey">hylianfin/Aliro-homekey</a> |
 | Lua | 2 | ▉ | 36 | #69 <a href="https://github.com/grapefizz/dotfiles">grapefizz/dotfiles</a> |
-| Rust | 1 | ▍ | 240 | #7 <a href="https://github.com/biantsh/mesa">biantsh/mesa</a> |
+| Rust | 1 | ▍ | 242 | #7 <a href="https://github.com/biantsh/mesa">biantsh/mesa</a> |
 | Verilog | 1 | ▍ | 23 | #59 <a href="https://github.com/lorentsinani/16bitCPU-Verilog">lorentsinani/16bitCPU-Verilog</a> |
 | Shell | 1 | ▍ | 22 | #64 <a href="https://github.com/dionmulaj/EnumVolcano">dionmulaj/EnumVolcano</a> |
 | PLpgSQL | 1 | ▍ | 17 | #80 <a href="https://github.com/Donard97/vet-clinic-database">Donard97/vet-clinic-database</a> |

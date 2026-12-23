@@ -332,6 +332,15 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/silasgaard"><img src="https://avatars.githubusercontent.com/u/240328703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silasgaard"><b>Silas Gaard</b></a><br><sub>&#64;silasgaard · 0 followers</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">11</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/martindidriksen"><img src="https://avatars.githubusercontent.com/u/35219056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/martindidriksen"><b>Martin Didriksen</b></a><br><sub>&#64;martindidriksen · 6 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">9</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/barbaroo"><img src="https://avatars.githubusercontent.com/u/65554901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/barbaroo"><b>Barbara Scalvini</b></a><br><sub>&#64;barbaroo · 9 followers</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">6</td>
@@ -349,19 +358,10 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/UnholyExorcist95"><img src="https://avatars.githubusercontent.com/u/143071820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UnholyExorcist95"><b>Unholy Exorcist</b></a><br><sub>&#64;UnholyExorcist95 · 0 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><a href="https://github.com/silasgaard"><img src="https://avatars.githubusercontent.com/u/240328703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/silasgaard"><b>Silas Gaard</b></a><br><sub>&#64;silasgaard · 0 followers</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -680,7 +680,7 @@
 | 5 | [Oddmar Dam](https://github.com/OddmarDam) <sub>&#64;OddmarDam</sub> | **10** | #16 |
 | 6 | [Alex Henning Johannessen](https://github.com/ahjohannessen) <sub>&#64;ahjohannessen</sub> | **6** | #12 |
 | 7 | [Hans Jákup Danielsen](https://github.com/hansjd) <sub>&#64;hansjd</sub> | **2** | #28 |
-| 8 | [Barbara Scalvini](https://github.com/barbaroo) <sub>&#64;barbaroo</sub> | **2** | #36 |
+| 8 | [Barbara Scalvini](https://github.com/barbaroo) <sub>&#64;barbaroo</sub> | **2** | #37 |
 | 9 | [Timon Peng](https://github.com/TimonPeng) <sub>&#64;TimonPeng</sub> | **2** | #39 |
 | 10 | [Sigmundur Mørkøre](https://github.com/SigmundurMorkore) <sub>&#64;SigmundurMorkore</sub> | **2** | #53 |
 

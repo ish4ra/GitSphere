@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>104</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>104</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
 
 </div>
 
@@ -234,8 +234,8 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/xenok69"><img src="https://avatars.githubusercontent.com/u/97119602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xenok69"><b>xenok1</b></a><br><sub>&#64;xenok69 · 4 followers</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">89</td>
+<td align="right"><b>98</b></td>
+<td align="right">91</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>

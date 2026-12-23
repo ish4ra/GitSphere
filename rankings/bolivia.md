@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 877</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bolivia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 881</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -103,7 +103,7 @@
 <td align="right">12</td>
 <td><img src="https://github.com/VictorRancesCode.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VictorRancesCode/flutter_dialogflow"><b>VictorRancesCode/flutter&#95;dialogflow</b></a><br><sub>Flutter package for makes it easy to integrate dialogflow and support dialogflow v2</sub></td>
 <td align="right"><b>211</b></td>
-<td align="right">74</td>
+<td align="right">73</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -297,38 +297,38 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/yracnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yracnet/vite-plugin-api-routes"><b>yracnet/vite-plugin-api-routes</b></a><br><sub>Create API routes from path directory like to Nextjs</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">4</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><img src="https://github.com/mariocesar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mariocesar/django-rocket"><b>mariocesar/django-rocket</b></a><br><sub>Create your landing page with all the common features: A release date counter, email subscribers, social integration, s…</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><img src="https://github.com/ospfranco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ospfranco/react-native-bump-version"><b>ospfranco/react-native-bump-version</b></a><br><sub>Small script I use to bump my react-native releases (&#96;yarn bump&#96;)</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">2</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><img src="https://github.com/nicobytes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nicobytes/todo-app-ngrx"><b>nicobytes/todo-app-ngrx</b></a> <sub>archived</sub><br><sub>TodoMV&#42; - Angular + Redux (ngrx)</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><img src="https://github.com/AndyIbanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyIbanez/modern-concurrency-on-apple-platforms-book-code"><b>AndyIbanez/modern-concurrency-on-apple-platforms-book-code</b></a></td>
 <td align="right"><b>42</b></td>
 <td align="right">11</td>
 <td>Swift</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/yracnet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yracnet/vite-plugin-api-routes"><b>yracnet/vite-plugin-api-routes</b></a><br><sub>Create API routes from path directory like to Nextjs</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">4</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -738,7 +738,7 @@
 | TypeScript | 7 | ██▍ | 3.5k | #1 <a href="https://github.com/ospfranco/sol">ospfranco/sol</a> |
 | Lua | 6 | ██▏ | 340 | #15 <a href="https://github.com/pablonoya/awesomewm-configuration">pablonoya/awesomewm-configuration</a> |
 | Dart | 5 | █▊ | 389 | #12 <a href="https://github.com/VictorRancesCode/flutter_dialogflow">VictorRancesCode/flutter&#95;dialogflow</a> |
-| JavaScript | 5 | █▊ | 158 | #40 <a href="https://github.com/yracnet/vite-plugin-api-routes">yracnet/vite-plugin-api-routes</a> |
+| JavaScript | 5 | █▊ | 155 | #44 <a href="https://github.com/yracnet/vite-plugin-api-routes">yracnet/vite-plugin-api-routes</a> |
 | C | 5 | █▊ | 153 | #31 <a href="https://github.com/alphaonex86/CatchChallenger">alphaonex86/CatchChallenger</a> |
 | PHP | 4 | █▍ | 163 | #28 <a href="https://github.com/parkhub/envoyer-deploy">parkhub/envoyer-deploy</a> |
 | C# | 3 | █ | 128 | #27 <a href="https://github.com/jamerbi/Taskban">jamerbi/Taskban</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 776</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 781</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/Dream1Works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dream1Works/Re-TeleVIP"><b>Dream1Works/Re-TeleVIP</b></a><br><sub>Revived: TeleVIP. Module that adds Premium and Ad-Blocking features to Telegram. Educational.</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">5</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/alhazmy13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/alhazmy13/Synology-NAS-monitoring"><b>alhazmy13/Synology-NAS-monitoring</b></a><br><sub>influxDB, Grafana, snmp and telegraf</sub></td>
 <td align="right"><b>239</b></td>
 <td align="right">29</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/Dream1Works.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dream1Works/Re-TeleVIP"><b>Dream1Works/Re-TeleVIP</b></a><br><sub>Revived: TeleVIP. Module that adds Premium and Ad-Blocking features to Telegram. Educational.</sub></td>
-<td align="right"><b>239</b></td>
-<td align="right">5</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><img src="https://github.com/zefr0x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zefr0x/ianny"><b>zefr0x/ianny</b></a><br><sub>Desktop utility that helps preventing repetitive strain injuries by keeping track of usage patterns and periodically in…</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 17 | ████████ | 8.2k | #3 <a href="https://github.com/Matrix07ksa/Brute_Force">Matrix07ksa/Brute&#95;Force</a> |
-| Rust | 10 | ████▊ | 3.2k | #16 <a href="https://github.com/xlmnxp/blue-recorder">xlmnxp/blue-recorder</a> |
+| Rust | 10 | ████▊ | 3.1k | #16 <a href="https://github.com/xlmnxp/blue-recorder">xlmnxp/blue-recorder</a> |
 | No language detected | 8 | ███▊ | 5.4k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
 | TypeScript | 8 | ███▊ | 2.9k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
 | JavaScript | 8 | ███▊ | 2.4k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |

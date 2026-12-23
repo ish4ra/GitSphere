@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 779</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 785</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -682,24 +682,24 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/LaynezCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaynezCoder/ElectronicStoreToolFX"><b>LaynezCoder/ElectronicStoreToolFX</b></a><br><sub>Management tool for an electronics store JavaFx + MySQL</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">14</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">96</td>
 <td><img src="https://github.com/ArielMejiaDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArielMejiaDev/json-api-auth"><b>ArielMejiaDev/json-api-auth</b></a><br><sub>Laravel package to add authentication scaffold for Json APIs.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">11</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/lvasquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lvasquez/Dynamic-Menu-CodeIgniter"><b>lvasquez/Dynamic-Menu-CodeIgniter</b></a><br><sub>CodeIgniter Tools</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">31</td>
 <td>PHP</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><img src="https://github.com/LaynezCoder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LaynezCoder/ElectronicStoreToolFX"><b>LaynezCoder/ElectronicStoreToolFX</b></a><br><sub>Management tool for an electronics store JavaFx + MySQL</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">14</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -735,7 +735,7 @@
 | Python | 16 | ████████ | 4.0k | #3 <a href="https://github.com/JPaulMora/Pyrit">JPaulMora/Pyrit</a> |
 | JavaScript | 10 | █████ | 971 | #12 <a href="https://github.com/andrescv/jupiter">andrescv/jupiter</a> |
 | No language detected | 9 | ████▌ | 771 | #16 <a href="https://github.com/dxnst/nord-backgrounds">dxnst/nord-backgrounds</a> |
-| Java | 6 | ███ | 241 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
+| Java | 6 | ███ | 240 | #27 <a href="https://github.com/siidney/Java-How-To-Program-9E">siidney/Java-How-To-Program-9E</a> |
 | PHP | 5 | ██▌ | 436 | #15 <a href="https://github.com/ArielMejiaDev/larapex-charts">ArielMejiaDev/larapex-charts</a> |
 | C# | 5 | ██▌ | 291 | #23 <a href="https://github.com/Guerra24/LRReader">Guerra24/LRReader</a> |
 | Swift | 4 | ██ | 2.4k | #2 <a href="https://github.com/josejuanqm/docky">josejuanqm/docky</a> |
@@ -771,7 +771,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 24 stars; 150 attributed candidates are tracked.
 - 81 multi-repository owners are queued for expansion.
-- **Location discovery:** term 17 of 115 in round 1.
+- **Location discovery:** term 19 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

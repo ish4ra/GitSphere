@@ -80,24 +80,24 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/simple_httpd"><b>craff/simple&#95;httpd</b></a><br><sub>A library to write web server and site</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">2</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">10</td>
 <td><img src="https://github.com/aneopsy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aneopsy/LibraryOfBabel"><b>aneopsy/LibraryOfBabel</b></a><br><sub>Python Library Of Babel implementation.</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">10</td>
 <td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/pacomb"><b>craff/pacomb</b></a><br><sub>A parsing library that compiles grammars to combinators using elimination of left recursion</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">3</td>
 <td>OCaml</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/craff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craff/simple_httpd"><b>craff/simple&#95;httpd</b></a><br><sub>A library to write web server and site</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">2</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 17 | ████████ | 324 | #2 <a href="https://github.com/syllebra/bilbox-comfyui">syllebra/bilbox-comfyui</a> |
 | Python | 12 | █████▋ | 206 | #5 <a href="https://github.com/guybedo/minos">guybedo/minos</a> |
-| OCaml | 11 | █████▏ | 70 | #11 <a href="https://github.com/craff/pacomb">craff/pacomb</a> |
+| OCaml | 11 | █████▏ | 70 | #10 <a href="https://github.com/craff/pacomb">craff/pacomb</a> |
 | No language detected | 10 | ████▊ | 39 | #23 <a href="https://github.com/paraita/docker-compose-traefik-odoo-postgres">paraita/docker-compose-traefik-odoo-pos…</a> |
 | Java | 7 | ███▎ | 727 | #1 <a href="https://github.com/ch4mpy/spring-addons">ch4mpy/spring-addons</a> |
 | Shell | 7 | ███▎ | 103 | #7 <a href="https://github.com/Chelsea486MHz/compose-homelab">Chelsea486MHz/compose-homelab</a> |
@@ -743,7 +743,7 @@
 | C++ | 4 | █▉ | 36 | #8 <a href="https://github.com/paraita/hft-sim">paraita/hft-sim</a> |
 | Ruby | 3 | █▍ | 23 | #25 <a href="https://github.com/smortex/puppet-add-cli-auth-to-certificate">smortex/puppet-add-cli-auth-to-certific…</a> |
 | Dockerfile | 3 | █▍ | 8 | #48 <a href="https://github.com/govpf/docker-debian">govpf/docker-debian</a> |
-| HTML | 2 | █ | 33 | #9 <a href="https://github.com/craff/simple_httpd">craff/simple&#95;httpd</a> |
+| HTML | 2 | █ | 31 | #11 <a href="https://github.com/craff/simple_httpd">craff/simple&#95;httpd</a> |
 | Go | 2 | █ | 7 | #42 <a href="https://github.com/chinmayrelkar/bawarchi">chinmayrelkar/bawarchi</a> |
 | PHP | 2 | █ | 5 | #55 <a href="https://github.com/sitle/squirrelmail-src">sitle/squirrelmail-src</a> |
 | Swift | 2 | █ | 4 | #79 <a href="https://github.com/adriencanterot/blog">adriencanterot/blog</a> |

@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/sitatec"><img src="https://avatars.githubusercontent.com/u/62622509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitatec"><b>Sita Bérété</b></a><br><sub>&#64;sitatec · 44 followers</sub></td>
+<td><a href="https://github.com/sitatec"><img src="https://avatars.githubusercontent.com/u/62622509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitatec"><b>Sita Bérété</b></a><br><sub>&#64;sitatec · 43 followers</sub></td>
 <td align="right"><b>1,002</b></td>
 <td align="right">973</td>
 <td align="right">8</td>
@@ -72,9 +72,9 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/moribac27-netizen"><img src="https://avatars.githubusercontent.com/u/274276938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moribac27-netizen"><b>Condé Moriba</b></a><br><sub>&#64;moribac27-netizen · 1 followers</sub></td>
-<td align="right"><b>678</b></td>
-<td align="right">560</td>
-<td align="right">114</td>
+<td align="right"><b>686</b></td>
+<td align="right">564</td>
+<td align="right">118</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/armel001"><img src="https://avatars.githubusercontent.com/u/80711695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armel001"><b>Thibaut Armel Chérif GNIMADI</b></a><br><sub>&#64;armel001 · 2 followers</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">83</td>
+<td align="right"><b>92</b></td>
+<td align="right">85</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1094,7 +1094,7 @@
 | 🥈 | [Pricemou Cece Djibril](https://github.com/Cecedjibrilpricemou) <sub>&#64;Cecedjibrilpricemou</sub> | **395** | #4 |
 | 🥉 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **257** | #3 |
 | 4 | [Ibrahima Sory Soumah](https://github.com/IbrahimaSS) <sub>&#64;IbrahimaSS</sub> | **125** | #8 |
-| 5 | [Condé Moriba](https://github.com/moribac27-netizen) <sub>&#64;moribac27-netizen</sub> | **114** | #6 |
+| 5 | [Condé Moriba](https://github.com/moribac27-netizen) <sub>&#64;moribac27-netizen</sub> | **118** | #6 |
 | 6 | [MARX](https://github.com/Mrmara32) <sub>&#64;Mrmara32</sub> | **104** | #12 |
 | 7 | [Amadou Doumbouya](https://github.com/amadou11doumbouya10-lgtm) <sub>&#64;amadou11doumbouya10-lgtm</sub> | **40** | #13 |
 | 8 | [CelKa](https://github.com/kantecellou70-hub) <sub>&#64;kantecellou70-hub</sub> | **21** | #22 |

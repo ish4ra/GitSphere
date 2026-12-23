@@ -6,9 +6,9 @@
 "terms": {"count":145,"fingerprint":"145:f56f93a7"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Croatia","kind":"organizations","queue":[{"metric":[6104,12207],"created":null,"cursor":null,"page":1},{"metric":[0,6103],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T08:05:35.879Z","stats":{"splits":14,"leaves":13,"pages":13}},
+"active": {"term":"Croatia","kind":"organizations","queue":[{"metric":[763,1525],"created":null,"cursor":null,"page":1},{"metric":[0,762],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T08:05:35.879Z","stats":{"splits":17,"leaves":16,"pages":16}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":268,"pages":219,"accounts":8995},
+"stats": {"requests":274,"pages":222,"accounts":8995},
 "updatedAt": "2026-12-22T08:05:35.879Z"
 }

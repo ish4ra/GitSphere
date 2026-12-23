@@ -732,11 +732,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [USM-CHU-FGUYON](https://github.com/USM-CHU-FGuyon) <sub>&#64;USM-CHU-FGuyon</sub> | **3** | 4 | <sub>La Réunion</sub> |
-| 102 | [deepcookie](https://github.com/deepcookie) <sub>&#64;deepcookie</sub> | **3** | 3 | <sub>Réunion</sub> |
-| 103 | [Frederic Labbe](https://github.com/fredericlabbe) <sub>&#64;fredericlabbe</sub> | **3** | 3 | <sub>Plant Protection Platform (3P),…</sub> |
-| 104 | [Matthieu Viel](https://github.com/matthieu-viel) <sub>&#64;matthieu-viel</sub> | **3** | 3 | <sub>Saint-Pierre (Reunion Island)</sub> |
-| 105 | [TristanPy](https://github.com/TristanPy) <sub>&#64;TristanPy</sub> | **3** | 3 | <sub>La Réunion</sub> |
+| 101 | [TristanPy](https://github.com/TristanPy) <sub>&#64;TristanPy</sub> | **3** | 4 | <sub>La Réunion</sub> |
+| 102 | [USM-CHU-FGUYON](https://github.com/USM-CHU-FGuyon) <sub>&#64;USM-CHU-FGuyon</sub> | **3** | 4 | <sub>La Réunion</sub> |
+| 103 | [deepcookie](https://github.com/deepcookie) <sub>&#64;deepcookie</sub> | **3** | 3 | <sub>Réunion</sub> |
+| 104 | [Frederic Labbe](https://github.com/fredericlabbe) <sub>&#64;fredericlabbe</sub> | **3** | 3 | <sub>Plant Protection Platform (3P),…</sub> |
+| 105 | [Matthieu Viel](https://github.com/matthieu-viel) <sub>&#64;matthieu-viel</sub> | **3** | 3 | <sub>Saint-Pierre (Reunion Island)</sub> |
 | 106 | [Holsteing Andy](https://github.com/FlaZSelo) <sub>&#64;FlaZSelo</sub> | **3** | 2 | <sub>Réunion</sub> |
 | 107 | [Arthur](https://github.com/arthurqqq) <sub>&#64;arthurqqq</sub> | **3** | 1 | <sub>La Réunion</sub> |
 | 108 | [Mickael Mahabot](https://github.com/mahabot) <sub>&#64;mahabot</sub> | **3** | 1 | <sub>La Réunion</sub> |

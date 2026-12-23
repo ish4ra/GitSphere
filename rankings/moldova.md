@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 718</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 720</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/vova07.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vova07/yii2-imperavi-widget"><b>vova07/yii2-imperavi-widget</b></a><br><sub>Imperavi Redactor widget for Yii 2</sub></td>
 <td align="right"><b>237</b></td>
-<td align="right">94</td>
+<td align="right">93</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/bruh"><b>face-hh/bruh</b></a><br><sub>An unconventional Image Format, that stores pixel data as plain-text hexadecimal values with &quot;.bruh&quot; extension.</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">36</td>
 <td>Rust</td>
 </tr>
@@ -770,7 +770,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 60 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 45 of 126 in round 2.
+- **Location discovery:** term 48 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

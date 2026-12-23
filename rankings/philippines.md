@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 905</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/philippines.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 910</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/lxsmnsyc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lxsmnsyc/seroval"><b>lxsmnsyc/seroval</b></a><br><sub>Stringify JS values</sub></td>
 <td align="right"><b>753</b></td>
-<td align="right">19</td>
+<td align="right">20</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/dominicstop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dominicstop/react-native-ios-context-menu"><b>dominicstop/react-native-ios-context-menu</b></a><br><sub>A react-native component to use context menu&#39;s (UIMenu) on iOS 13/14+</sub></td>
 <td align="right"><b>698</b></td>
-<td align="right">46</td>
+<td align="right">45</td>
 <td>TypeScript</td>
 </tr>
 <tr>

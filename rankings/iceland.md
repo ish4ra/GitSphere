@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iceland.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><img src="https://github.com/RoiArthurB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoiArthurB/Side-Auto_Sci-Hub"><b>RoiArthurB/Side-Auto&#95;Sci-Hub</b></a><br><sub>Cross-Browser Plugin to open Sci-Hub 🗝 page with the article from your current tab</sub></td>
-<td align="right"><b>246</b></td>
-<td align="right">15</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><img src="https://github.com/application-research.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/application-research/estuary"><b>application-research/estuary</b></a><br><sub>A custom IPFS/Filecoin node that makes it easy to pin IPFS content and make Filecoin deals.</sub></td>
 <td align="right"><b>245</b></td>
 <td align="right">64</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/RoiArthurB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RoiArthurB/Side-Auto_Sci-Hub"><b>RoiArthurB/Side-Auto&#95;Sci-Hub</b></a><br><sub>Cross-Browser Plugin to open Sci-Hub 🗝 page with the article from your current tab</sub></td>
+<td align="right"><b>244</b></td>
+<td align="right">15</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -598,24 +598,24 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><img src="https://github.com/DahnJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahnJ/H3-Pandas"><b>DahnJ/H3-Pandas</b></a><br><sub>Integration of H3 with GeoPandas and Pandas</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">20</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">84</td>
 <td><img src="https://github.com/jh3y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jh3y/meanderer"><b>jh3y/meanderer</b></a><br><sub>A JavaScript micro-library for responsive CSS motion paths! :sparkles:</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">6</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><img src="https://github.com/domitry.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/domitry/nyaplot"><b>domitry/nyaplot</b></a><br><sub>interactive plots generator for Ruby</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">25</td>
 <td>Ruby</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><img src="https://github.com/DahnJ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahnJ/H3-Pandas"><b>DahnJ/H3-Pandas</b></a><br><sub>Integration of H3 with GeoPandas and Pandas</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">20</td>
+<td>Jupyter Notebook</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -627,7 +627,7 @@
 <tr>
 <td align="right">87</td>
 <td><img src="https://github.com/darrikonn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darrikonn/td-cli"><b>darrikonn/td-cli</b></a><br><sub>A todo command line todo manager ✔️</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>217</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
@@ -755,7 +755,7 @@
 | C# | 1 | ▌ | 371 | #51 <a href="https://github.com/ncatlin/rgat">ncatlin/rgat</a> |
 | Shell | 1 | ▌ | 331 | #56 <a href="https://github.com/phunterlau/wangfeng-rnn">phunterlau/wangfeng-rnn</a> |
 | Solidity | 1 | ▌ | 243 | #77 <a href="https://github.com/imbue-bit/no_JIT">imbue-bit/no&#95;JIT</a> |
-| Jupyter Notebook | 1 | ▌ | 223 | #83 <a href="https://github.com/DahnJ/H3-Pandas">DahnJ/H3-Pandas</a> |
+| Jupyter Notebook | 1 | ▌ | 222 | #85 <a href="https://github.com/DahnJ/H3-Pandas">DahnJ/H3-Pandas</a> |
 | OCaml | 1 | ▌ | 215 | #89 <a href="https://github.com/technomancy/grenchman">technomancy/grenchman</a> |
 | Perl | 1 | ▌ | 201 | #97 <a href="https://github.com/linenoise/asemica">linenoise/asemica</a> |
 

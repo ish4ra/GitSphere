@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
+| <a href="../france.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/france.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/rougier"><img src="https://avatars.githubusercontent.com/u/327203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rougier"><b>Nicolas P. Rougier</b></a><br><sub>&#64;rougier</sub></td>
-<td align="right"><b>8,031</b></td>
+<td align="right"><b>8,032</b></td>
 <td align="right">301</td>
 <td><sub>Bordeaux, France</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Akryum"><img src="https://avatars.githubusercontent.com/u/2798204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akryum"><b>Guillaume Chau</b></a><br><sub>&#64;Akryum</sub></td>
-<td align="right"><b>5,328</b></td>
+<td align="right"><b>5,329</b></td>
 <td align="right">223</td>
 <td><sub>France</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/holtzy"><img src="https://avatars.githubusercontent.com/u/10254401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holtzy"><b>Holtz Yan</b></a><br><sub>&#64;holtzy</sub></td>
-<td align="right"><b>4,756</b></td>
+<td align="right"><b>4,757</b></td>
 <td align="right">81</td>
 <td><sub>Montpellier, France</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/angristan"><img src="https://avatars.githubusercontent.com/u/11699655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angristan"><b>Stanislas</b></a><br><sub>&#64;angristan</sub></td>
-<td align="right"><b>2,288</b></td>
+<td align="right"><b>2,287</b></td>
 <td align="right">294</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -1653,9 +1653,9 @@
 | 995 | [Mathieu Carbou](https://github.com/mathieucarbou) <sub>&#64;mathieucarbou</sub> | **220** | 78 | <sub>France, 64 (remote)</sub> |
 | 996 | [Adrien Gibrat](https://github.com/adriengibrat) <sub>&#64;adriengibrat</sub> | **220** | 64 | <sub>Toulouse, France</sub> |
 | 997 | [Romain Gautier](https://github.com/mykiwi) <sub>&#64;mykiwi</sub> | **220** | 57 | <sub>Nantes, France</sub> |
-| 998 | [BeardedBear](https://github.com/BeardedBear) <sub>&#64;BeardedBear</sub> | **220** | 14 | <sub>Paris</sub> |
-| 999 | [Thomas Dimnet](https://github.com/tdimnet) <sub>&#64;tdimnet</sub> | **219** | 133 | <sub>Paris, France</sub> |
-| 1000 | [Alec Lloyd Probert](https://github.com/graphieros) <sub>&#64;graphieros</sub> | **219** | 57 | <sub>France</sub> |
+| 998 | [Thomas Dimnet](https://github.com/tdimnet) <sub>&#64;tdimnet</sub> | **219** | 133 | <sub>Paris, France</sub> |
+| 999 | [Alec Lloyd Probert](https://github.com/graphieros) <sub>&#64;graphieros</sub> | **219** | 57 | <sub>France</sub> |
+| 1000 | [BeardedBear](https://github.com/BeardedBear) <sub>&#64;BeardedBear</sub> | **219** | 14 | <sub>Paris</sub> |
 
 </details>
 

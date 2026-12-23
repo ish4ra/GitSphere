@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/manustik"><img src="https://avatars.githubusercontent.com/u/129407032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manustik"><b>ManuStik</b></a><br><sub>&#64;manustik · 3 followers</sub></td>
+<td align="right"><b>489</b></td>
+<td align="right">419</td>
+<td align="right">45</td>
+<td align="right">4</td>
+<td align="right">13</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/markusand"><img src="https://avatars.githubusercontent.com/u/12972543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markusand"><b>Marc Vilella</b></a><br><sub>&#64;markusand · 24 followers</sub></td>
 <td align="right"><b>474</b></td>
 <td align="right">444</td>
@@ -232,22 +241,13 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/Rokem89"><img src="https://avatars.githubusercontent.com/u/177929744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rokem89"><b>Elies R</b></a><br><sub>&#64;Rokem89 · 4 followers</sub></td>
 <td align="right"><b>410</b></td>
 <td align="right">227</td>
 <td align="right">183</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/manustik"><img src="https://avatars.githubusercontent.com/u/129407032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manustik"><b>Manu Valle</b></a><br><sub>&#64;manustik · 3 followers</sub></td>
-<td align="right"><b>399</b></td>
-<td align="right">382</td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1073,7 +1073,7 @@
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **221** | #8 |
 | 7 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **199** | #11 |
 | 8 | [iuri](https://github.com/iuriaranda) <sub>&#64;iuriaranda</sub> | **191** | #13 |
-| 9 | [Elies R](https://github.com/Rokem89) <sub>&#64;Rokem89</sub> | **183** | #24 |
+| 9 | [Elies R](https://github.com/Rokem89) <sub>&#64;Rokem89</sub> | **183** | #25 |
 | 10 | [Luke Prochazka](https://github.com/tap1r) <sub>&#64;tap1r</sub> | **141** | #7 |
 
 </details>
@@ -1109,8 +1109,8 @@
 | 6 | [Dani Gámez Franco](https://github.com/Danziger) <sub>&#64;Danziger</sub> | **40** | #8 |
 | 7 | [estemobs](https://github.com/Estemobs) <sub>&#64;Estemobs</sub> | **26** | #9 |
 | 8 | [Kopenkin Dmitrii](https://github.com/kopenkinda) <sub>&#64;kopenkinda</sub> | **15** | #14 |
-| 9 | [Josep Oriol Carné](https://github.com/joor0x) <sub>&#64;joor0x</sub> | **13** | #65 |
-| 10 | [aseques](https://github.com/aseques) <sub>&#64;aseques</sub> | **11** | #91 |
+| 9 | [ManuStik](https://github.com/manustik) <sub>&#64;manustik</sub> | **13** | #23 |
+| 10 | [Josep Oriol Carné](https://github.com/joor0x) <sub>&#64;joor0x</sub> | **13** | #65 |
 
 </details>
 

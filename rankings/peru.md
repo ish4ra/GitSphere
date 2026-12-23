@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 809</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 814</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><img src="https://github.com/sergiodxa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sergiodxa/remix-i18next"><b>sergiodxa/remix-i18next</b></a><br><sub>The easiest way to translate your React Router framework mode apps</sub></td>
 <td align="right"><b>711</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/Enriquefft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Enriquefft/openclaw-kapso-whatsapp"><b>Enriquefft/openclaw-kapso-whatsapp</b></a><br><sub>Give your OpenClaw AI agent a WhatsApp number. Official Meta Cloud API via Kapso. No ban risk.</sub></td>
-<td align="right"><b>212</b></td>
+<td align="right"><b>213</b></td>
 <td align="right">24</td>
 <td>Go</td>
 </tr>
@@ -747,7 +747,7 @@
 | Kotlin | 3 | █▋ | 3.5k | #7 <a href="https://github.com/devaige/WheelPicker">devaige/WheelPicker</a> |
 | Jupyter Notebook | 3 | █▋ | 1.3k | #18 <a href="https://github.com/DataScienceResearchPeru/OpenSource-RoadMap-DataScience">DataScienceResearchPeru/OpenSource-Road…</a> |
 | C# | 3 | █▋ | 1.3k | #19 <a href="https://github.com/PieroCastillo/Aura.UI">PieroCastillo/Aura.UI</a> |
-| Go | 3 | █▋ | 602 | #60 <a href="https://github.com/bregydoc/gtranslate">bregydoc/gtranslate</a> |
+| Go | 3 | █▋ | 603 | #60 <a href="https://github.com/bregydoc/gtranslate">bregydoc/gtranslate</a> |
 | Handlebars | 2 | █▏ | 1.3k | #21 <a href="https://github.com/godofredoninja/simply">godofredoninja/simply</a> |
 | Rust | 2 | █▏ | 577 | #39 <a href="https://github.com/gunesmohamed/heavyocity-symphonic-destruction">gunesmohamed/heavyocity-symphonic-destr…</a> |
 | Vala | 1 | ▌ | 5.9k | #2 <a href="https://github.com/alainm23/planify">alainm23/planify</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/issotina"><img src="https://avatars.githubusercontent.com/u/14887303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/issotina"><b>Shadaï ALI</b></a><br><sub>&#64;issotina</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">110</td>
-<td><sub>Benin</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/tigamadou"><img src="https://avatars.githubusercontent.com/u/9143650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tigamadou"><b>Amadou IBRAHIM</b></a><br><sub>&#64;tigamadou</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">134</td>
 <td><sub>Cotonou</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/issotina"><img src="https://avatars.githubusercontent.com/u/14887303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/issotina"><b>Shadaï ALI</b></a><br><sub>&#64;issotina</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">110</td>
+<td><sub>Benin</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -844,7 +844,7 @@
 | 210 | [Kokou Loko](https://github.com/igorloko1) <sub>&#64;igorloko1</sub> | **10** | 2 | <sub>Cotonou, Benin</sub> |
 | 211 | [Emile Saidou Agbantou](https://github.com/emilesaidouagbantou) <sub>&#64;emilesaidouagbantou</sub> | **10** | 0 | <sub>Benin</sub> |
 | 212 | [Marcos](https://github.com/Marcos-MEDENOU) <sub>&#64;Marcos-MEDENOU</sub> | **9** | 137 | <sub>Cadjehoun, Aupiais, BENIN</sub> |
-| 213 | [Kimmyungetouh](https://github.com/Kimmyungetouh) <sub>&#64;Kimmyungetouh</sub> | **9** | 53 | <sub>Godomey, Benin</sub> |
+| 213 | [Kimmyungetouh](https://github.com/Kimmyungetouh) <sub>&#64;Kimmyungetouh</sub> | **9** | 55 | <sub>Godomey, Benin</sub> |
 | 214 | [SAID BIO WEDE](https://github.com/saidwede) <sub>&#64;saidwede</sub> | **9** | 50 | <sub>Parakou, BENIN</sub> |
 | 215 | [Norman DONOU-SEKPE](https://github.com/Normento) <sub>&#64;Normento</sub> | **9** | 40 | <sub>Cotonou</sub> |
 | 216 | [Samir Maoude](https://github.com/SamirMaoude) <sub>&#64;SamirMaoude</sub> | **9** | 39 | <sub>Benin</sub> |

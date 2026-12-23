@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 650</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 656</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/jackson-storm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jackson-storm/DynamicNotch"><b>jackson-storm/DynamicNotch</b></a><br><sub>The native Dynamic Island and notch experience for macOS.</sub></td>
-<td align="right"><b>744</b></td>
+<td align="right"><b>748</b></td>
 <td align="right">69</td>
 <td>Swift</td>
 </tr>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/image_to_ascii"><b>BEPb/image&#95;to&#95;ascii</b></a><br><sub>Everything is very simple: you either download a picture file or specify its link when running a python script, and out…</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>237</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
@@ -459,8 +459,8 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/Derfirm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Derfirm/pornhub-api"><b>Derfirm/pornhub-api</b></a><br><sub>pornhub Unofficial api</sub></td>
-<td align="right"><b>232</b></td>
-<td align="right">40</td>
+<td align="right"><b>233</b></td>
+<td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><img src="https://github.com/Sinomor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sinomor/delta-shell"><b>Sinomor/delta-shell</b></a><br><sub>A shell for for niri and hyprland</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">19</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><img src="https://github.com/nezaboodka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nezaboodka/nevod"><b>nezaboodka/nevod</b></a><br><sub>Nevod is a language and technology for pattern-based text search.</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">5</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><img src="https://github.com/Sinomor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sinomor/delta-shell"><b>Sinomor/delta-shell</b></a><br><sub>A shell for for niri and hyprland</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">19</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -508,8 +508,8 @@
 <tr>
 <td align="right">70</td>
 <td><img src="https://github.com/unspok3n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unspok3n/ableton-patcher"><b>unspok3n/ableton-patcher</b></a><br><sub>Customizable license key patcher &amp; keygen for Ableton Live with an auto installation search</sub></td>
-<td align="right"><b>208</b></td>
-<td align="right">26</td>
+<td align="right"><b>209</b></td>
+<td align="right">25</td>
 <td>Go</td>
 </tr>
 <tr>

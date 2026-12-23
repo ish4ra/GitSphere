@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 753</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 758</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WatheqAlshowaiter"><b>Watheq Alshowaiter</b></a><br><sub>&#64;WatheqAlshowaiter</sub></td>
-<td align="right"><b>407</b></td>
+<td align="right"><b>408</b></td>
 <td align="right">507</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -451,23 +451,23 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/Ammar-1993"><img src="https://avatars.githubusercontent.com/u/91396720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ammar-1993"><b>Ammar Al-Najjar</b></a><br><sub>&#64;Ammar-1993</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">29</td>
+<td><sub>Yemen</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/kmutahar"><img src="https://avatars.githubusercontent.com/u/18140052?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kmutahar"><b>Khaldoon Mutahar</b></a><br><sub>&#64;kmutahar</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">10</td>
 <td><sub>Sana&#39;a, Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Brosfeer"><img src="https://avatars.githubusercontent.com/u/128252823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brosfeer"><b>Sharafaldain Al-Sheikh</b></a><br><sub>&#64;Brosfeer</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">4</td>
-<td><sub>Yemen</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/Ammar-1993"><img src="https://avatars.githubusercontent.com/u/91396720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ammar-1993"><b>Ammar Al-Najjar</b></a><br><sub>&#64;Ammar-1993</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">29</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -514,38 +514,38 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/MokarmDev"><img src="https://avatars.githubusercontent.com/u/139019058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MokarmDev"><b>Mokarm Mohammed</b></a><br><sub>&#64;MokarmDev</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">6</td>
+<td><sub>Yemen</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/morghim"><img src="https://avatars.githubusercontent.com/u/73578021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morghim"><b>Ibrahim Morghim</b></a><br><sub>&#64;morghim</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">128</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/SalemNabeelSalem"><img src="https://avatars.githubusercontent.com/u/50844007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SalemNabeelSalem"><b>Salem Nabeel Salem</b></a><br><sub>&#64;SalemNabeelSalem</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">27</td>
 <td><sub>Aden, Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ahmedsalah-tech"><img src="https://avatars.githubusercontent.com/u/219439781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmedsalah-tech"><b>Ahmed Salah</b></a><br><sub>&#64;ahmedsalah-tech</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">15</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/Bahraq"><img src="https://avatars.githubusercontent.com/u/34341704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bahraq"><b>Mohammad A. Bahraq</b></a><br><sub>&#64;Bahraq</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">6</td>
 <td><sub>Yemen - Hadramout - Mukalla</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/MokarmDev"><img src="https://avatars.githubusercontent.com/u/139019058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MokarmDev"><b>Mokarm Mohammed</b></a><br><sub>&#64;MokarmDev</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">6</td>
-<td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>

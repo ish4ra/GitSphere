@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Vpay-Collection.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Vpay-Collection/VPay"><b>Vpay-Collection/VPay</b></a><br><sub>个人第四方收款方案</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">72</td>
 <td>JavaScript</td>
 </tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/neoclide.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/neoclide/coc-html"><b>neoclide/coc-html</b></a><br><sub>Html language server extension for coc.nvim.</sub></td>
 <td align="right"><b>207</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -735,7 +735,7 @@
 | TypeScript | 35 | ████████ | 36k | #1 <a href="https://github.com/neoclide/coc.nvim">neoclide/coc.nvim</a> |
 | Java | 14 | ███▎ | 1.4k | #4 <a href="https://github.com/devlive-community/metaforge">devlive-community/metaforge</a> |
 | Python | 10 | ██▎ | 156 | #36 <a href="https://github.com/neoclide/denite-git">neoclide/denite-git</a> |
-| JavaScript | 8 | █▉ | 644 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
+| JavaScript | 8 | █▉ | 643 | #21 <a href="https://github.com/Vpay-Collection/VPay">Vpay-Collection/VPay</a> |
 | No language detected | 8 | █▉ | 48 | #53 <a href="https://github.com/EchoAPI-Team/echoapi-for-vscode-support">EchoAPI-Team/echoapi-for-vscode-support</a> |
 | Go | 4 | ▉ | 886 | #6 <a href="https://github.com/gowvp/owl">gowvp/owl</a> |
 | Rust | 4 | ▉ | 81 | #47 <a href="https://github.com/sockrockets/sockrocket">sockrockets/sockrocket</a> |

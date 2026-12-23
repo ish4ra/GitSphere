@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;799 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;800 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BZ.json">JSON</a>
 
 </div>
 
@@ -185,38 +185,38 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><img src="https://github.com/AlexDev404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexDev404/Aurora-v2"><b>AlexDev404/Aurora-v2</b></a><br><sub>Aurora v2 Launcher Code</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">3</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><img src="https://github.com/roock3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/roock3r/eshop-mobile"><b>roock3r/eshop-mobile</b></a><br><sub>Bigshop is a shopping pickup application where small business sellers can post items and users can view items, get in t…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/hellcat443.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellcat443/Hellcat-v2"><b>hellcat443/Hellcat-v2</b></a><br><sub>Hellcat is a simple, reliable Go-based traffic generator for benchmarking and testing proxy infrastructure. It supports…</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/nova-explorer"><b>nova-network-inc/nova-explorer</b></a><br><sub>Nova Explorer is a multi-chain EVM block explorer, forked from Expedition &#64; https://github.com/xops/expedition. It is u…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">9</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/nova-network-inc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nova-network-inc/nova-dex-interface"><b>nova-network-inc/nova-dex-interface</b></a><br><sub>Nova DEX is a decentralised exchange, automated market maker (AMM), compatible with Nova Network, Fantom Opera, Ethereu…</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/AlexDev404.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlexDev404/Aurora-v2"><b>AlexDev404/Aurora-v2</b></a><br><sub>Aurora v2 Launcher Code</sub></td>
-<td align="right"><b>4</b></td>
-<td align="right">3</td>
-<td>C#</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -739,16 +739,16 @@
 | Shell | 6 | █▉ | 59 | #5 <a href="https://github.com/Privex/shell-core">Privex/shell-core</a> |
 | HTML | 6 | █▉ | 28 | #16 <a href="https://github.com/Prufio/PRUF">Prufio/PRUF</a> |
 | C++ | 5 | █▋ | 77 | #2 <a href="https://github.com/wagerr/wagerr">wagerr/wagerr</a> |
-| TypeScript | 5 | █▋ | 14 | #26 <a href="https://github.com/nova-network-inc/nova-explorer">nova-network-inc/nova-explorer</a> |
+| TypeScript | 5 | █▋ | 14 | #27 <a href="https://github.com/nova-network-inc/nova-explorer">nova-network-inc/nova-explorer</a> |
 | C | 4 | █▎ | 17 | #14 <a href="https://github.com/AlexDev404/SquirrelOS">AlexDev404/SquirrelOS</a> |
 | Rust | 2 | ▋ | 62 | #4 <a href="https://github.com/DrianeDiojanPerez/lazyssh">DrianeDiojanPerez/lazyssh</a> |
 | PHP | 2 | ▋ | 39 | #6 <a href="https://github.com/AlexDev404/4chan-main">AlexDev404/4chan-main</a> |
-| Dart | 2 | ▋ | 9 | #24 <a href="https://github.com/roock3r/eshop-mobile">roock3r/eshop-mobile</a> |
+| Dart | 2 | ▋ | 9 | #25 <a href="https://github.com/roock3r/eshop-mobile">roock3r/eshop-mobile</a> |
 | CSS | 2 | ▋ | 5 | #48 <a href="https://github.com/BenjaminBenitez-cmd/deliverypro">BenjaminBenitez-cmd/deliverypro</a> |
 | Solidity | 2 | ▋ | 4 | #60 <a href="https://github.com/nova-network-inc/nova-token">nova-network-inc/nova-token</a> |
 | R | 1 | ▍ | 22 | #9 <a href="https://github.com/donaldtmcknight/microDecon">donaldtmcknight/microDecon</a> |
 | Vue | 1 | ▍ | 17 | #10 <a href="https://github.com/wagerr/wagerr-electron-app">wagerr/wagerr-electron-app</a> |
-| C# | 1 | ▍ | 4 | #28 <a href="https://github.com/AlexDev404/Aurora-v2">AlexDev404/Aurora-v2</a> |
+| C# | 1 | ▍ | 5 | #24 <a href="https://github.com/AlexDev404/Aurora-v2">AlexDev404/Aurora-v2</a> |
 | Nix | 1 | ▍ | 4 | #34 <a href="https://github.com/andreshungbz/nixconfig">andreshungbz/nixconfig</a> |
 | Swift | 1 | ▍ | 3 | #42 <a href="https://github.com/wagerr/WagerrWalletIOS">wagerr/WagerrWalletIOS</a> |
 | Haskell | 1 | ▍ | 2 | #58 <a href="https://github.com/happyherp/lazyset">happyherp/lazyset</a> |

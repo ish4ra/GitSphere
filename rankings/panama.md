@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 650</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 654</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PA.json">JSON</a>
 
 </div>
 
@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/havok-2013-v1.0r1"><b>sigmaco/havok-2013-v1.0r1</b></a><br><sub>Havok Physics &amp; Animation 2013 SDK v1.0r1 — PC-Windows</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">24</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><img src="https://github.com/ericdsw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ericdsw/bullet_spawner_test"><b>ericdsw/bullet&#95;spawner&#95;test</b></a><br><sub>A simple demonstration on how to implement a bullet hell system in Godot 3</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">4</td>
 <td>GDScript</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/sigmaco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sigmaco/havok-2013-v1.0r1"><b>sigmaco/havok-2013-v1.0r1</b></a><br><sub>Havok Physics &amp; Animation 2013 SDK v1.0r1 — PC-Windows</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">26</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -451,17 +451,17 @@
 </tr>
 <tr>
 <td align="right">62</td>
+<td><img src="https://github.com/ArkoSammy12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArkoSammy12/jemu"><b>ArkoSammy12/jemu</b></a><br><sub>Multi-system emulator written in Java</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">3</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><img src="https://github.com/cfHxqA.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cfHxqA/Mission-Chief.Bot"><b>cfHxqA/Mission-Chief.Bot</b></a><br><sub>It is a software to automate the actions - checkout the README.md! ALL game servers are supported.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">63</td>
-<td><img src="https://github.com/ArkoSammy12.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArkoSammy12/jemu"><b>ArkoSammy12/jemu</b></a><br><sub>Multi-system emulator written in Java</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">3</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -735,15 +735,15 @@
 | JavaScript | 21 | ████████ | 1.1k | #6 <a href="https://github.com/ahmedrangel/instagram-media-scraper">ahmedrangel/instagram-media-scraper</a> |
 | TypeScript | 14 | █████▍ | 7.4k | #1 <a href="https://github.com/vAPI-Network/vapi-network">vAPI-Network/vapi-network</a> |
 | No language detected | 9 | ███▍ | 703 | #3 <a href="https://github.com/migueesc123/PowerBIRESTAPI">migueesc123/PowerBIRESTAPI</a> |
-| C++ | 8 | ███ | 250 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
-| Java | 8 | ███ | 217 | #28 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
+| C++ | 8 | ███ | 251 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
+| Java | 8 | ███ | 218 | #28 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
 | PHP | 7 | ██▋ | 602 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
 | C | 6 | ██▎ | 301 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
 | Python | 4 | █▌ | 210 | #18 <a href="https://github.com/muniter/halinuxcompanion">muniter/halinuxcompanion</a> |
 | Rust | 3 | █▏ | 114 | #24 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |
 | Swift | 2 | ▊ | 358 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |
 | Ruby | 2 | ▊ | 138 | #13 <a href="https://github.com/Dandush03/pg_rls">Dandush03/pg&#95;rls</a> |
-| GDScript | 2 | ▊ | 79 | #41 <a href="https://github.com/ericdsw/bullet_spawner_test">ericdsw/bullet&#95;spawner&#95;test</a> |
+| GDScript | 2 | ▊ | 79 | #42 <a href="https://github.com/ericdsw/bullet_spawner_test">ericdsw/bullet&#95;spawner&#95;test</a> |
 | Cuda | 1 | ▍ | 367 | #2 <a href="https://github.com/florianmattana/sass-king">florianmattana/sass-king</a> |
 | Perl | 1 | ▍ | 115 | #14 <a href="https://github.com/Digital-Naturalism-Laboratories/Mothbox">Digital-Naturalism-Laboratories/Mothbox</a> |
 | CMake | 1 | ▍ | 96 | #17 <a href="https://github.com/issaiass/realsense2_description">issaiass/realsense2&#95;description</a> |

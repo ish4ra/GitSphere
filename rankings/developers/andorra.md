@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/solso"><img src="https://avatars.githubusercontent.com/u/534518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solso"><b>Josep M. Pujol</b></a><br><sub>&#64;solso</sub></td>
-<td align="right"><b>35</b></td>
+<td align="right"><b>36</b></td>
 <td align="right">23</td>
 <td><sub>Andorra</sub></td>
 </tr>
@@ -765,8 +765,8 @@
 | 131 | [Franco Lobos](https://github.com/Franco-Lobos) <sub>&#64;Franco-Lobos</sub> | **3** | 13 | <sub>Andorra</sub> |
 | 132 | [alvarofraguas](https://github.com/alvarofraguas) <sub>&#64;alvarofraguas</sub> | **3** | 11 | <sub>Andorra</sub> |
 | 133 | [Dylan Da Costa](https://github.com/DylanDaCosta23) <sub>&#64;DylanDaCosta23</sub> | **3** | 8 | <sub>Andorra la Vella, Andorra</sub> |
-| 134 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **3** | 6 | <sub>Ordino, Andorra</sub> |
-| 135 | [Manu Valle](https://github.com/manustik) <sub>&#64;manustik</sub> | **3** | 5 | <sub>Andorra</sub> |
+| 134 | [ManuStik](https://github.com/manustik) <sub>&#64;manustik</sub> | **3** | 7 | <sub>Andorra</sub> |
+| 135 | [Adam Baali](https://github.com/AdamBaali) <sub>&#64;AdamBaali</sub> | **3** | 6 | <sub>Ordino, Andorra</sub> |
 | 136 | [Gerard Sentís](https://github.com/sitnesTIC) <sub>&#64;sitnesTIC</sub> | **3** | 5 | <sub>Andorra</sub> |
 | 137 | [alex-pauer](https://github.com/alex-pauer) <sub>&#64;alex-pauer</sub> | **3** | 4 | <sub>andorra</sub> |
 | 138 | [grxnd3r](https://github.com/grxnd3r) <sub>&#64;grxnd3r</sub> | **3** | 2 | <sub>Andorra la Vella</sub> |

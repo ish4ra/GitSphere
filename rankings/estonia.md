@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 842</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><img src="https://github.com/janesmae.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/janesmae/awesome-drones"><b>janesmae/awesome-drones</b></a><br><sub>A curated list of Awesome Drones resources</sub></td>
 <td align="right"><b>687</b></td>
-<td align="right">115</td>
+<td align="right">116</td>
 <td>—</td>
 </tr>
 <tr>
@@ -507,24 +507,24 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
+<td align="right"><b>681</b></td>
+<td align="right">42</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><img src="https://github.com/zone-eu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zone-eu/zone-mta"><b>zone-eu/zone-mta</b></a><br><sub>📤 Modern outbound MTA cross platform and extendable server application</sub></td>
 <td align="right"><b>677</b></td>
 <td align="right">112</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/AvaloniaUI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AvaloniaUI/Avalonia.Templates"><b>AvaloniaUI/Avalonia.Templates</b></a><br><sub>Avalonia Templates for &#96;dotnet new&#96;</sub></td>
-<td align="right"><b>676</b></td>
+<td align="right"><b>675</b></td>
 <td align="right">99</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><img src="https://github.com/RustWTM.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RustWTM/RustWTM"><b>RustWTM/RustWTM</b></a><br><sub>Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC…</sub></td>
-<td align="right"><b>674</b></td>
-<td align="right">40</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">73</td>

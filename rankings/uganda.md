@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 753</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 758</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><img src="https://github.com/godanaemiru.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/godanaemiru/receipes-app"><b>godanaemiru/receipes-app</b></a></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>48</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><img src="https://github.com/wkambale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wkambale/pymomo"><b>wkambale/pymomo</b></a><br><sub>Strictly typed Python SDK for MTN Mobile Money, Airtel Money, Wave, Safaricom M-Pesa, Paystack, Flutterwave, and Orange…</sub></td>
 <td align="right"><b>36</b></td>
-<td align="right">10</td>
+<td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -549,30 +549,30 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/KNehe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KNehe/aero_bound_ventures-public"><b>KNehe/aero&#95;bound&#95;ventures-public</b></a><br><sub>The code for the flight booking engine project being built on youtube</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><img src="https://github.com/NatumanyaGuy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NatumanyaGuy/ug-locations"><b>NatumanyaGuy/ug-locations</b></a></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/KNehe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KNehe/liveup_api"><b>KNehe/liveup&#95;api</b></a><br><sub>An API that powers a web application that enables doctors to track patient prescriptions, avoid redundancy and manual p…</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/jod35.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jod35/FastAPI-SQLModel-crash-course"><b>jod35/FastAPI-SQLModel-crash-course</b></a> <sub>archived</sub><br><sub>This is code for a video for a crash course on FastAPI and SQLModel.</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">7</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/KNehe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KNehe/aero_bound_ventures-public"><b>KNehe/aero&#95;bound&#95;ventures-public</b></a><br><sub>The code for the flight booking engine project being built on youtube</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/peterbamuhigire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterbamuhigire/linux-skills"><b>peterbamuhigire/linux-skills</b></a><br><sub>A two-family Linux server management engine — 25 specialist skills, cross-distro shell library, and interactive sk-&#42; sc…</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">3</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/Ronlin1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ronlin1/2026"><b>Ronlin1/2026</b></a><br><sub>2026 Opportunities</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">8</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><img src="https://github.com/peterbamuhigire.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterbamuhigire/linux-skills"><b>peterbamuhigire/linux-skills</b></a><br><sub>A two-family Linux server management engine — 25 specialist skills, cross-distro shell library, and interactive sk-&#42; sc…</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">3</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 33 | ████████ | 8.1k | #1 <a href="https://github.com/has2k1/plotnine">has2k1/plotnine</a> |
-| JavaScript | 14 | ███▍ | 818 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
+| JavaScript | 14 | ███▍ | 819 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
 | PHP | 11 | ██▋ | 931 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
 | TypeScript | 9 | ██▏ | 327 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
 | HTML | 5 | █▎ | 299 | #16 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
@@ -741,7 +741,7 @@
 | Go | 3 | ▊ | 325 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
 | C | 3 | ▊ | 274 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | C# | 3 | ▊ | 241 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
-| Shell | 3 | ▊ | 211 | #17 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
+| Shell | 3 | ▊ | 212 | #17 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
 | Java | 3 | ▊ | 147 | #33 <a href="https://github.com/egimaben/WhatsappCloneAndroid">egimaben/WhatsappCloneAndroid</a> |
 | Jupyter Notebook | 2 | ▌ | 190 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |
 | Dart | 2 | ▌ | 53 | #62 <a href="https://github.com/jjmutumi/tus_client">jjmutumi/tus&#95;client</a> |

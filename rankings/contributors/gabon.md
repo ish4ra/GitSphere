@@ -512,15 +512,6 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/Edenchris10"><img src="https://avatars.githubusercontent.com/u/151223516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edenchris10"><b>MBORI BRANDON</b></a><br><sub>&#64;Edenchris10 · 1 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">25</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/ewilogrh"><img src="https://avatars.githubusercontent.com/u/347497886?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ewilogrh"><b>EwiloGRH</b></a><br><sub>&#64;ewilogrh · 0 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">33</td>
@@ -529,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/privaekoreminang"><img src="https://avatars.githubusercontent.com/u/307452450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/privaekoreminang"><b>Priva EKORE MINANG</b></a><br><sub>&#64;privaekoreminang · 0 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">32</td>
@@ -538,7 +529,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/lascodev"><img src="https://avatars.githubusercontent.com/u/108063016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lascodev"><b>lascodev</b></a><br><sub>&#64;lascodev · 2 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">31</td>
@@ -547,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/OLYMP3W"><img src="https://avatars.githubusercontent.com/u/202632139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OLYMP3W"><b>Olympe</b></a><br><sub>&#64;OLYMP3W · 5 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">32</td>
@@ -556,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Lebonheur2370"><img src="https://avatars.githubusercontent.com/u/127909254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lebonheur2370"><b>BAMBO Le Bonheur</b></a><br><sub>&#64;Lebonheur2370 · 5 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">19</td>
@@ -565,10 +556,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/victoria-ngoussi"><img src="https://avatars.githubusercontent.com/u/301062080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victoria-ngoussi"><b>Victoria Ngoussi</b></a><br><sub>&#64;victoria-ngoussi · 0 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">24</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/Edenchris10"><img src="https://avatars.githubusercontent.com/u/151223516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edenchris10"><b>MBORI BRANDON</b></a><br><sub>&#64;Edenchris10 · 1 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

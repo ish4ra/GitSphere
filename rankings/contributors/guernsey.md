@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>50</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;6.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GG.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>16 Dec 2025</b> to <b>16 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>23 Dec 2025</b> to <b>23 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,36 +27,36 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/damieng"><img src="https://avatars.githubusercontent.com/u/118951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/damieng"><b>Damien Guard</b></a><br><sub>&#64;damieng · 776 followers</sub></td>
-<td align="right"><b>2,944</b></td>
-<td align="right">2,589</td>
-<td align="right">229</td>
-<td align="right">114</td>
+<td align="right"><b>3,267</b></td>
+<td align="right">2,840</td>
+<td align="right">296</td>
+<td align="right">119</td>
 <td align="right">6</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/AndyRKeys"><img src="https://avatars.githubusercontent.com/u/92865010?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndyRKeys"><b>Andy Keys</b></a><br><sub>&#64;AndyRKeys · 0 followers</sub></td>
-<td align="right"><b>1,318</b></td>
-<td align="right">736</td>
-<td align="right">293</td>
+<td align="right"><b>1,494</b></td>
+<td align="right">818</td>
+<td align="right">339</td>
 <td align="right">13</td>
-<td align="right">274</td>
+<td align="right">322</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/mh0lt"><img src="https://avatars.githubusercontent.com/u/135143369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mh0lt"><b>Mark Holt</b></a><br><sub>&#64;mh0lt · 7 followers</sub></td>
-<td align="right"><b>694</b></td>
+<td align="right"><b>692</b></td>
 <td align="right">205</td>
-<td align="right">253</td>
-<td align="right">138</td>
-<td align="right">97</td>
+<td align="right">254</td>
+<td align="right">134</td>
+<td align="right">98</td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/tris203"><img src="https://avatars.githubusercontent.com/u/18444302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tris203"><b>Tristan Knight</b></a><br><sub>&#64;tris203 · 45 followers</sub></td>
-<td align="right"><b>528</b></td>
-<td align="right">249</td>
-<td align="right">196</td>
+<td align="right"><b>526</b></td>
+<td align="right">248</td>
+<td align="right">195</td>
 <td align="right">20</td>
 <td align="right">49</td>
 </tr>
@@ -484,10 +484,10 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **293** | #2 |
-| 🥈 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **253** | #3 |
-| 🥉 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **229** | #1 |
-| 4 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **196** | #4 |
+| 🥇 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **339** | #2 |
+| 🥈 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **296** | #1 |
+| 🥉 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **254** | #3 |
+| 4 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **195** | #4 |
 | 5 | [Aimee Taylor](https://github.com/AimeeJATDev) <sub>&#64;AimeeJATDev</sub> | **73** | #6 |
 | 6 | [Ric Le Poidevin](https://github.com/RicLeP) <sub>&#64;RicLeP</sub> | **33** | #7 |
 | 7 | [Ormer Modular](https://github.com/ormermodular) <sub>&#64;ormermodular</sub> | **21** | #5 |
@@ -502,8 +502,8 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **138** | #3 |
-| 🥈 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **114** | #1 |
+| 🥇 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **134** | #3 |
+| 🥈 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **119** | #1 |
 | 🥉 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **20** | #4 |
 | 4 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **13** | #2 |
 | 5 | [Barry Pitfield](https://github.com/bkp7) <sub>&#64;bkp7</sub> | **3** | #26 |
@@ -515,8 +515,8 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **274** | #2 |
-| 🥈 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **97** | #3 |
+| 🥇 | [Andy Keys](https://github.com/AndyRKeys) <sub>&#64;AndyRKeys</sub> | **322** | #2 |
+| 🥈 | [Mark Holt](https://github.com/mh0lt) <sub>&#64;mh0lt</sub> | **98** | #3 |
 | 🥉 | [Tristan Knight](https://github.com/tris203) <sub>&#64;tris203</sub> | **49** | #4 |
 | 4 | [Damien Guard](https://github.com/damieng) <sub>&#64;damieng</sub> | **6** | #1 |
 | 5 | [Tom Upson](https://github.com/tomupson) <sub>&#64;tomupson</sub> | **6** | #24 |

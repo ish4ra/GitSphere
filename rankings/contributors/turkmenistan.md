@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazchollaev"><b>Oraznyýaz Çollaýew</b></a><br><sub>&#64;orazchollaev · 104 followers</sub></td>
+<td><a href="https://github.com/orazchollaev"><img src="https://avatars.githubusercontent.com/u/163140593?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazchollaev"><b>Oraznyýaz Çollaýew</b></a><br><sub>&#64;orazchollaev · 105 followers</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">173</td>
 <td align="right">2</td>
@@ -977,9 +977,9 @@
 | 141 | [Orazow Oraz](https://github.com/mrxacker) <sub>&#64;mrxacker</sub> | **31** | 26 | 0 | 0 | 0 |
 | 142 | [Novruz](https://github.com/novgar21) <sub>&#64;novgar21</sub> | **31** | 25 | 5 | 0 | 0 |
 | 143 | [Zero](https://github.com/sustainable-state) <sub>&#64;sustainable-state</sub> | **29** | 26 | 0 | 0 | 0 |
-| 144 | [Dovran](https://github.com/Orazovdb) <sub>&#64;Orazovdb</sub> | **29** | 25 | 0 | 0 | 0 |
-| 145 | [Azat Agamyradow](https://github.com/azathub) <sub>&#64;azathub</sub> | **29** | 23 | 0 | 0 | 0 |
-| 146 | [Bayram Jumayev](https://github.com/Bayram-Jm) <sub>&#64;Bayram-Jm</sub> | **28** | 27 | 0 | 0 | 0 |
+| 144 | [Azat Agamyradow](https://github.com/azathub) <sub>&#64;azathub</sub> | **29** | 23 | 0 | 0 | 0 |
+| 145 | [Bayram Jumayev](https://github.com/Bayram-Jm) <sub>&#64;Bayram-Jm</sub> | **28** | 27 | 0 | 0 | 0 |
+| 146 | [Dovran](https://github.com/Orazovdb) <sub>&#64;Orazovdb</sub> | **28** | 24 | 0 | 0 | 0 |
 | 147 | [Menli](https://github.com/menli02) <sub>&#64;menli02</sub> | **28** | 24 | 0 | 0 | 0 |
 | 148 | [Merdan Chariyarov](https://github.com/MerlinEmris) <sub>&#64;MerlinEmris</sub> | **28** | 23 | 0 | 0 | 0 |
 | 149 | [Atalov Myrat](https://github.com/CiaranDall) <sub>&#64;CiaranDall</sub> | **28** | 15 | 7 | 0 | 4 |

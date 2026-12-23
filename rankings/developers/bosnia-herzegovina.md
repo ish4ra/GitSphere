@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 651</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 654</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -201,7 +201,7 @@
 <td align="right">26</td>
 <td><a href="https://github.com/AleksaMCode"><img src="https://avatars.githubusercontent.com/u/23129943?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AleksaMCode"><b>Aleksa Majkić</b></a><br><sub>&#64;AleksaMCode</sub></td>
 <td align="right"><b>106</b></td>
-<td align="right">55</td>
+<td align="right">57</td>
 <td><sub>Banja Luka, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
@@ -734,13 +734,13 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [Salih Agić](https://github.com/salihagic) <sub>&#64;salihagic</sub> | **29** | 15 | <sub>Mostar, Bosnia and Herzegovina</sub> |
 | 102 | [Sulejman Catibusic](https://github.com/SulePostar) <sub>&#64;SulePostar</sub> | **29** | 1 | <sub>Sarajevo, Bosna i Hercegovina</sub> |
-| 103 | [Kenan Klisura](https://github.com/kklisura) <sub>&#64;kklisura</sub> | **29** | 0 | <sub>Sarajevo, BiH</sub> |
-| 104 | [Luka Gejak](https://github.com/MocLG) <sub>&#64;MocLG</sub> | **29** | 0 | <sub>Banja Luka</sub> |
-| 105 | [Mirza Abazovic](https://github.com/MirzaAbazovic) <sub>&#64;MirzaAbazovic</sub> | **28** | 48 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
-| 106 | [Zlatko Alomerovic](https://github.com/zalom) <sub>&#64;zalom</sub> | **28** | 39 | <sub>Tuzla, Bosnia and Herzegovina</sub> |
-| 107 | [Armin](https://github.com/ZulianTiger) <sub>&#64;ZulianTiger</sub> | **28** | 22 | <sub>Sarajevo, Bosnia &amp; Herzegovina</sub> |
-| 108 | [Edis Vrtagić](https://github.com/EdisVrtagic) <sub>&#64;EdisVrtagic</sub> | **28** | 18 | <sub>Tuzla, Bosnia and Herzegovina</sub> |
-| 109 | [Imad Husanovic](https://github.com/deadoverflow-git) <sub>&#64;deadoverflow-git</sub> | **28** | 12 | <sub>Bosnia and Herzegovina</sub> |
+| 103 | [Luka Gejak](https://github.com/MocLG) <sub>&#64;MocLG</sub> | **29** | 0 | <sub>Banja Luka</sub> |
+| 104 | [Mirza Abazovic](https://github.com/MirzaAbazovic) <sub>&#64;MirzaAbazovic</sub> | **28** | 48 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
+| 105 | [Zlatko Alomerovic](https://github.com/zalom) <sub>&#64;zalom</sub> | **28** | 39 | <sub>Tuzla, Bosnia and Herzegovina</sub> |
+| 106 | [Armin](https://github.com/ZulianTiger) <sub>&#64;ZulianTiger</sub> | **28** | 22 | <sub>Sarajevo, Bosnia &amp; Herzegovina</sub> |
+| 107 | [Edis Vrtagić](https://github.com/EdisVrtagic) <sub>&#64;EdisVrtagic</sub> | **28** | 18 | <sub>Tuzla, Bosnia and Herzegovina</sub> |
+| 108 | [Imad Husanovic](https://github.com/deadoverflow-git) <sub>&#64;deadoverflow-git</sub> | **28** | 12 | <sub>Bosnia and Herzegovina</sub> |
+| 109 | [Kenan Klisura](https://github.com/kklisura) <sub>&#64;kklisura</sub> | **28** | 0 | <sub>Sarajevo, BiH</sub> |
 | 110 | [Ahmed Haracic](https://github.com/qoobes) <sub>&#64;qoobes</sub> | **27** | 47 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 111 | [Amar Sahinovic](https://github.com/amarsahinovic) <sub>&#64;amarsahinovic</sub> | **27** | 40 | <sub>Sarajevo, Bosnia and Herzegovina</sub> |
 | 112 | [Arman Ossi Loko](https://github.com/armanossiloko) <sub>&#64;armanossiloko</sub> | **27** | 38 | <sub>Bugojno, Bosnia and Herzegovina</sub> |

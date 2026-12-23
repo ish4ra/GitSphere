@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>85</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;888 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>85</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;887 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/CW.json">JSON</a>
 
 </div>
 
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/rascoop"><img src="https://avatars.githubusercontent.com/u/276458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rascoop"><b>Richard Scoop</b></a><br><sub>&#64;rascoop</sub></td>
-<td align="right"><b>33</b></td>
+<td align="right"><b>32</b></td>
 <td align="right">31</td>
 <td><sub>Curaçao, Dutch Caribbean</sub></td>
 </tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">24</td>
+<td align="right">21</td>
 <td><sub>Willemstad, Curaçao</sub></td>
 </tr>
 <tr>

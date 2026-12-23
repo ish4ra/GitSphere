@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 843</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -872,16 +872,16 @@
 | 238 | [Andrej Redeky](https://github.com/WSSDude) <sub>&#64;WSSDude</sub> | **37** | 9 | <sub>Slovakia</sub> |
 | 239 | [Juraj Novák](https://github.com/yuraj11) <sub>&#64;yuraj11</sub> | **37** | 3 | <sub>Slovakia</sub> |
 | 240 | [Marek freezy Víger](https://github.com/freezysko) <sub>&#64;freezysko</sub> | **36** | 85 | <sub>Bratislava, Slovakia</sub> |
-| 241 | [Nikita](https://github.com/CoolmixZero) <sub>&#64;CoolmixZero</sub> | **36** | 57 | <sub>Slovakia</sub> |
-| 242 | [Michal Gallovič](https://github.com/MichalGallovic) <sub>&#64;MichalGallovic</sub> | **36** | 40 | <sub>Slovakia</sub> |
-| 243 | [Ihor Zhuk](https://github.com/IhorZhuk) <sub>&#64;IhorZhuk</sub> | **36** | 20 | <sub>Bratislava, Slovakia</sub> |
-| 244 | [Vilém Kurz](https://github.com/VilemKurz) <sub>&#64;VilemKurz</sub> | **36** | 14 | <sub>Nová baňa, Slovakia</sub> |
-| 245 | [Martin Toma](https://github.com/martin-svk) <sub>&#64;martin-svk</sub> | **36** | 10 | <sub>Slovakia</sub> |
-| 246 | [Lubos Belak](https://github.com/httpstersk) <sub>&#64;httpstersk</sub> | **35** | 47 | <sub>Slovakia</sub> |
-| 247 | [Marian Boda](https://github.com/marianboda) <sub>&#64;marianboda</sub> | **35** | 42 | <sub>Bratislava, Slovakia</sub> |
-| 248 | [Andrej Badin](https://github.com/Andreyco) <sub>&#64;Andreyco</sub> | **35** | 36 | <sub>Slovakia</sub> |
-| 249 | [Jan Herich](https://github.com/janherich) <sub>&#64;janherich</sub> | **35** | 34 | <sub>Bratislava, Slovakia</sub> |
-| 250 | [Rastislav Kish](https://github.com/RastislavKish) <sub>&#64;RastislavKish</sub> | **35** | 34 | <sub>Slovakia</sub> |
+| 241 | [Jakub Dóka](https://github.com/jakubDoka) <sub>&#64;jakubDoka</sub> | **36** | 82 | <sub>Slovakia</sub> |
+| 242 | [Nikita](https://github.com/CoolmixZero) <sub>&#64;CoolmixZero</sub> | **36** | 57 | <sub>Slovakia</sub> |
+| 243 | [Michal Gallovič](https://github.com/MichalGallovic) <sub>&#64;MichalGallovic</sub> | **36** | 40 | <sub>Slovakia</sub> |
+| 244 | [Ihor Zhuk](https://github.com/IhorZhuk) <sub>&#64;IhorZhuk</sub> | **36** | 20 | <sub>Bratislava, Slovakia</sub> |
+| 245 | [Vilém Kurz](https://github.com/VilemKurz) <sub>&#64;VilemKurz</sub> | **36** | 14 | <sub>Nová baňa, Slovakia</sub> |
+| 246 | [Martin Toma](https://github.com/martin-svk) <sub>&#64;martin-svk</sub> | **36** | 10 | <sub>Slovakia</sub> |
+| 247 | [Lubos Belak](https://github.com/httpstersk) <sub>&#64;httpstersk</sub> | **35** | 47 | <sub>Slovakia</sub> |
+| 248 | [Marian Boda](https://github.com/marianboda) <sub>&#64;marianboda</sub> | **35** | 42 | <sub>Bratislava, Slovakia</sub> |
+| 249 | [Andrej Badin](https://github.com/Andreyco) <sub>&#64;Andreyco</sub> | **35** | 36 | <sub>Slovakia</sub> |
+| 250 | [Jan Herich](https://github.com/janherich) <sub>&#64;janherich</sub> | **35** | 34 | <sub>Bratislava, Slovakia</sub> |
 
 </details>
 
@@ -890,14 +890,14 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Vladimir Hrusovsky](https://github.com/wladimiiir) <sub>&#64;wladimiiir</sub> | **35** | 27 | <sub>Slovakia</sub> |
-| 252 | [Pavol Hluchý](https://github.com/Lopo) <sub>&#64;Lopo</sub> | **35** | 26 | <sub>Slovakia</sub> |
-| 253 | [Pavel Revak](https://github.com/pavelrevak) <sub>&#64;pavelrevak</sub> | **35** | 26 | <sub>Slovakia</sub> |
-| 254 | [Simon Kirillov](https://github.com/svkirillov) <sub>&#64;svkirillov</sub> | **35** | 7 | <sub>Bratislava, Slovakia</sub> |
-| 255 | [Martin Hanzel](https://github.com/arthanzel) <sub>&#64;arthanzel</sub> | **35** | 0 | <sub>Bratislava</sub> |
-| 256 | [ParrotDevel0per](https://github.com/ParrotDevel0per) <sub>&#64;ParrotDevel0per</sub> | **35** | 0 | <sub>Slovakia</sub> |
-| 257 | [Jose Riha](https://github.com/jose1711) <sub>&#64;jose1711</sub> | **34** | 429 | <sub>Slovakia</sub> |
-| 258 | [Jakub Dóka](https://github.com/jakubDoka) <sub>&#64;jakubDoka</sub> | **34** | 82 | <sub>Slovakia</sub> |
+| 251 | [Rastislav Kish](https://github.com/RastislavKish) <sub>&#64;RastislavKish</sub> | **35** | 34 | <sub>Slovakia</sub> |
+| 252 | [Vladimir Hrusovsky](https://github.com/wladimiiir) <sub>&#64;wladimiiir</sub> | **35** | 27 | <sub>Slovakia</sub> |
+| 253 | [Pavol Hluchý](https://github.com/Lopo) <sub>&#64;Lopo</sub> | **35** | 26 | <sub>Slovakia</sub> |
+| 254 | [Pavel Revak](https://github.com/pavelrevak) <sub>&#64;pavelrevak</sub> | **35** | 26 | <sub>Slovakia</sub> |
+| 255 | [Simon Kirillov](https://github.com/svkirillov) <sub>&#64;svkirillov</sub> | **35** | 7 | <sub>Bratislava, Slovakia</sub> |
+| 256 | [Martin Hanzel](https://github.com/arthanzel) <sub>&#64;arthanzel</sub> | **35** | 0 | <sub>Bratislava</sub> |
+| 257 | [ParrotDevel0per](https://github.com/ParrotDevel0per) <sub>&#64;ParrotDevel0per</sub> | **35** | 0 | <sub>Slovakia</sub> |
+| 258 | [Jose Riha](https://github.com/jose1711) <sub>&#64;jose1711</sub> | **34** | 429 | <sub>Slovakia</sub> |
 | 259 | [Mohamed Hassan](https://github.com/demmojo) <sub>&#64;demmojo</sub> | **34** | 41 | <sub>Bratislava, Slovakia</sub> |
 | 260 | [Peter Dulačka](https://github.com/rootpd) <sub>&#64;rootpd</sub> | **34** | 34 | <sub>Bratislava, Slovakia</sub> |
 | 261 | [Rado Ondáš](https://github.com/radoondas) <sub>&#64;radoondas</sub> | **34** | 24 | <sub>Slovakia</sub> |
@@ -1275,7 +1275,7 @@
 | 625 | [Wessam Lauf](https://github.com/wessamlauf) <sub>&#64;wessamlauf</sub> | **14** | 3 | <sub>Slovakia</sub> |
 | 626 | [Rastislav Vaško](https://github.com/rastislavvasko) <sub>&#64;rastislavvasko</sub> | **14** | 2 | <sub>Bratislava, Slovakia</sub> |
 | 627 | [Anton Urbaník](https://github.com/Tondas) <sub>&#64;Tondas</sub> | **14** | 1 | <sub>Zilina, Slovakia</sub> |
-| 628 | [Peter Gonda](https://github.com/pipozzz) <sub>&#64;pipozzz</sub> | **13** | 82 | <sub>Slovakia</sub> |
+| 628 | [Peter Gonda](https://github.com/pipozzz) <sub>&#64;pipozzz</sub> | **13** | 83 | <sub>Slovakia</sub> |
 | 629 | [Luke](https://github.com/scaldings) <sub>&#64;scaldings</sub> | **13** | 55 | <sub>Slovakia</sub> |
 | 630 | [Jakub Halmeš](https://github.com/jac08h) <sub>&#64;jac08h</sub> | **13** | 53 | <sub>Slovakia</sub> |
 | 631 | [Jakub Guštafik](https://github.com/kubgus) <sub>&#64;kubgus</sub> | **13** | 52 | <sub>Slovakia</sub> |

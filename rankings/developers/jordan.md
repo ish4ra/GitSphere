@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 581</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 587</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,24 +325,24 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/fiercew1ngs"><img src="https://avatars.githubusercontent.com/u/214259460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiercew1ngs"><b>♯ &#124; 𝑲𝒚𝒍𝒆 ⸝⸝ 𝐊𝐞𝐢𝐠𝐨 ♡</b></a><br><sub>&#64;fiercew1ngs</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">0</td>
+<td><sub>𐔌՞ ܸ.ˬ.ܸ՞𐦯 ; For Her ( Reprise ) - Jeremy Jor…</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/Ramzi-Alqrainy"><img src="https://avatars.githubusercontent.com/u/4533327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ramzi-Alqrainy"><b>Ramzi Alqrainy</b></a><br><sub>&#64;Ramzi-Alqrainy</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">61</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/ameer2468"><img src="https://avatars.githubusercontent.com/u/33054370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ameer2468"><b>Ameer Al Ashhab</b></a><br><sub>&#64;ameer2468</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">12</td>
 <td><sub>Amman, Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/fiercew1ngs"><img src="https://avatars.githubusercontent.com/u/214259460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fiercew1ngs"><b>♯┆𝐊𝐞𝐢𝐠𝐨 ⸝⸝ 𝑳𝒖 ♡</b></a><br><sub>&#64;fiercew1ngs</sub></td>
-<td align="right"><b>97</b></td>
-<td align="right">0</td>
-<td><sub>𐔌՞ ܸ.ˬ.ܸ՞𐦯 ; For Her ( Reprise ) - Jeremy Jor…</sub></td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -424,7 +424,7 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/yamanalrfai"><img src="https://avatars.githubusercontent.com/u/155045988?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yamanalrfai"><b>Yaman Alrifai</b></a><br><sub>&#64;yamanalrfai</sub></td>
-<td align="right"><b>84</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">13</td>
 <td><sub>Jordan</sub></td>
 </tr>
@@ -444,164 +444,164 @@
 </tr>
 <tr>
 <td align="right">61</td>
+<td><a href="https://github.com/leenallafi"><img src="https://avatars.githubusercontent.com/u/134053024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leenallafi"><b>leen</b></a><br><sub>&#64;leenallafi</sub></td>
+<td align="right"><b>82</b></td>
+<td align="right">3</td>
+<td><sub>Amman , Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
 <td><a href="https://github.com/ahmada3mar"><img src="https://avatars.githubusercontent.com/u/71763607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmada3mar"><b>Ahmad E&#39;mar</b></a><br><sub>&#64;ahmada3mar</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">40</td>
 <td><sub>Amman , jordan</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/Skayyali3"><img src="https://avatars.githubusercontent.com/u/237817888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skayyali3"><b>Saif Kayyali</b></a><br><sub>&#64;Skayyali3</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">11</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/mabualzait"><img src="https://avatars.githubusercontent.com/u/7457073?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabualzait"><b>Malik Abualzait</b></a><br><sub>&#64;mabualzait</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">66</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/dotacow"><img src="https://avatars.githubusercontent.com/u/136385567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dotacow"><b>yousef kitaneh</b></a><br><sub>&#64;dotacow</sub></td>
 <td align="right"><b>78</b></td>
 <td align="right">39</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/mahmoudkhudairi"><img src="https://avatars.githubusercontent.com/u/10994276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahmoudkhudairi"><b>Mahmoud Khudairi</b></a><br><sub>&#64;mahmoudkhudairi</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">10</td>
 <td><sub>Amman,Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/baraaAlosaily"><img src="https://avatars.githubusercontent.com/u/81553898?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baraaAlosaily"><b>Baraa Al-Osaily</b></a><br><sub>&#64;baraaAlosaily</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">128</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/mohammadqaderi"><img src="https://avatars.githubusercontent.com/u/42898771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammadqaderi"><b>Mohammad Qaderi</b></a><br><sub>&#64;mohammadqaderi</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">52</td>
 <td><sub>Jordan &#124; Amman</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Yazan98"><img src="https://avatars.githubusercontent.com/u/29167110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yazan98"><b>Yazan Tarifi</b></a><br><sub>&#64;Yazan98</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">36</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><a href="https://github.com/hani-momanii"><img src="https://avatars.githubusercontent.com/u/11006094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hani-momanii"><b>Hani Al-momani</b></a><br><sub>&#64;hani-momanii</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">25</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/mr-islam"><img src="https://avatars.githubusercontent.com/u/17675428?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mr-islam"><b>Naved Islam</b></a><br><sub>&#64;mr-islam</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">0</td>
 <td><sub>Amman</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/Moe-Salim91156"><img src="https://avatars.githubusercontent.com/u/130252722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moe-Salim91156"><b>Mohammad Salim</b></a><br><sub>&#64;Moe-Salim91156</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">30</td>
 <td><sub>Amman/Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
-<td><a href="https://github.com/abdalrahmanalkayyali02"><img src="https://avatars.githubusercontent.com/u/130096783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdalrahmanalkayyali02"><b>abedalrahman alkayyali</b></a><br><sub>&#64;abdalrahmanalkayyali02</sub></td>
+<td align="right">73</td>
+<td><a href="https://github.com/MohammadMakhoul"><img src="https://avatars.githubusercontent.com/u/236531689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammadMakhoul"><b>Mohammad Makhoul</b></a><br><sub>&#64;MohammadMakhoul</sub></td>
 <td align="right"><b>74</b></td>
-<td align="right">13</td>
-<td><sub>jordan , amman</sub></td>
+<td align="right">11</td>
+<td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/MeqdamAlqudah"><img src="https://avatars.githubusercontent.com/u/74744787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeqdamAlqudah"><b>Meqdam Qudah</b></a><br><sub>&#64;MeqdamAlqudah</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">68</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/samertall"><img src="https://avatars.githubusercontent.com/u/52387110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samertall"><b>Samer Tallauze</b></a><br><sub>&#64;samertall</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">65</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/DefinetlyNotAI"><img src="https://avatars.githubusercontent.com/u/150605201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DefinetlyNotAI"><b>Shahm Najeeb</b></a><br><sub>&#64;DefinetlyNotAI</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">53</td>
 <td><sub>Jordan, Amman</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
+<td><a href="https://github.com/abdalrahmanalkayyali02"><img src="https://avatars.githubusercontent.com/u/130096783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdalrahmanalkayyali02"><b>abedalrahman alkayyali</b></a><br><sub>&#64;abdalrahmanalkayyali02</sub></td>
+<td align="right"><b>73</b></td>
+<td align="right">13</td>
+<td><sub>jordan , amman</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><a href="https://github.com/Ahmad-Sawalqeh"><img src="https://avatars.githubusercontent.com/u/53290785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ahmad-Sawalqeh"><b>Ahmad Sawalqeh</b></a><br><sub>&#64;Ahmad-Sawalqeh</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">111</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><a href="https://github.com/leenallafi"><img src="https://avatars.githubusercontent.com/u/134053024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leenallafi"><b>leen</b></a><br><sub>&#64;leenallafi</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">3</td>
-<td><sub>Amman , Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Revxrsal"><img src="https://avatars.githubusercontent.com/u/26172484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Revxrsal"><b>Ali Al-Kasasbeh</b></a><br><sub>&#64;Revxrsal</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">97</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/roaaabualeeqa"><img src="https://avatars.githubusercontent.com/u/52521355?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roaaabualeeqa"><b>Roaa Abualigah</b></a><br><sub>&#64;roaaabualeeqa</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">89</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/VoidReg"><img src="https://avatars.githubusercontent.com/u/141011344?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VoidReg"><b>VoidReg</b></a><br><sub>&#64;VoidReg</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">25</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/talalus"><img src="https://avatars.githubusercontent.com/u/3689740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/talalus"><b>Talal Suhail</b></a><br><sub>&#64;talalus</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">21</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/Abusalah0"><img src="https://avatars.githubusercontent.com/u/59089096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abusalah0"><b>Abdelrahman Salah</b></a><br><sub>&#64;Abusalah0</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">27</td>
 <td><sub>Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/MohammadMakhoul"><img src="https://avatars.githubusercontent.com/u/236531689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohammadMakhoul"><b>Mohammad Makhoul</b></a><br><sub>&#64;MohammadMakhoul</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">10</td>
-<td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -675,31 +675,31 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/fbbarqawi"><img src="https://avatars.githubusercontent.com/u/123750040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fbbarqawi"><b>Feras Barqawi</b></a><br><sub>&#64;fbbarqawi</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">6</td>
-<td><sub>jordan</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/mohnoor94"><img src="https://avatars.githubusercontent.com/u/5633664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohnoor94"><b>Mohammad Noor Abu Khleif</b></a><br><sub>&#64;mohnoor94</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">59</td>
 <td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/OsaidAlhomedy"><img src="https://avatars.githubusercontent.com/u/83532081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OsaidAlhomedy"><b>Osaid Alhomedy</b></a><br><sub>&#64;OsaidAlhomedy</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">58</td>
 <td><sub>Jordan</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Iman-mohammad"><img src="https://avatars.githubusercontent.com/u/91008629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iman-mohammad"><b>Iman</b></a><br><sub>&#64;Iman-mohammad</sub></td>
-<td align="right"><b>63</b></td>
+<td align="right"><b>62</b></td>
 <td align="right">9</td>
 <td><sub>Amman,Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/fbbarqawi"><img src="https://avatars.githubusercontent.com/u/123750040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fbbarqawi"><b>Feras Barqawi</b></a><br><sub>&#64;fbbarqawi</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">6</td>
+<td><sub>jordan</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -785,8 +785,8 @@
 | 151 | [Yousef Alshishani](https://github.com/YousefKurchaloy) <sub>&#64;YousefKurchaloy</sub> | **46** | 12 | <sub>Jordan</sub> |
 | 152 | [Issa Mahasneh](https://github.com/mahasneh) <sub>&#64;mahasneh</sub> | **46** | 4 | <sub>Amman, Jordan</sub> |
 | 153 | [Anas Alkhatib](https://github.com/Anasalkhatib7) <sub>&#64;Anasalkhatib7</sub> | **46** | 0 | <sub>Amman - Jordan</sub> |
-| 154 | [Wael K Al Qawasmi](https://github.com/WaelAlQawasmi) <sub>&#64;WaelAlQawasmi</sub> | **45** | 94 | <sub>jordan</sub> |
-| 155 | [Mahmoud Al-Omoush](https://github.com/ammash97) <sub>&#64;ammash97</sub> | **45** | 10 | <sub>Jordan</sub> |
+| 154 | [Mahmoud Al-Omoush](https://github.com/ammash97) <sub>&#64;ammash97</sub> | **45** | 10 | <sub>Jordan</sub> |
+| 155 | [Wael K Al Qawasmi](https://github.com/WaelAlQawasmi) <sub>&#64;WaelAlQawasmi</sub> | **44** | 94 | <sub>jordan</sub> |
 | 156 | [Ismail Al amir](https://github.com/IsmailAlamir) <sub>&#64;IsmailAlamir</sub> | **44** | 82 | <sub>Jordan</sub> |
 | 157 | [Abdelrahman Shahrour](https://github.com/AbdelrahmanShahrour) <sub>&#64;AbdelrahmanShahrour</sub> | **44** | 69 | <sub>Jordan-amman</sub> |
 | 158 | [Khalid Tarazi](https://github.com/Khalid-Tarazi) <sub>&#64;Khalid-Tarazi</sub> | **44** | 33 | <sub>Amman, Jordan</sub> |
@@ -1690,7 +1690,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,148 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 1 of 106 in round 1.
+- **Location discovery:** term 4 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

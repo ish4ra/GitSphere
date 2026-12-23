@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 927</sub></a> |
+| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 933</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/javiereguiluz"><img src="https://avatars.githubusercontent.com/u/73419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javiereguiluz"><b>Javier Eguiluz</b></a><br><sub>&#64;javiereguiluz</sub></td>
-<td align="right"><b>1,683</b></td>
+<td align="right"><b>1,682</b></td>
 <td align="right">164</td>
 <td><sub>Vitoria-Gasteiz (Spain)</sub></td>
 </tr>
@@ -1043,11 +1043,11 @@
 | 401 | [Bernat Borrás Paronella](https://github.com/alorma) <sub>&#64;alorma</sub> | **276** | 9 | <sub>Barcelona, Spain</sub> |
 | 402 | [Mari the Deer](https://github.com/OrdinaryMagician) <sub>&#64;OrdinaryMagician</sub> | **276** | 0 | <sub>Vigo, Galicia, Spain</sub> |
 | 403 | [Franc1sco Franug](https://github.com/Franc1sco) <sub>&#64;Franc1sco</sub> | **275** | 207 | <sub>Spain (Madrid)</sub> |
-| 404 | [Ruymán Mora](https://github.com/Rumomo) <sub>&#64;Rumomo</sub> | **275** | 30 | <sub>Adeje, S/C de Tenerife</sub> |
-| 405 | [Daniel Fernández](https://github.com/danielfernandez) <sub>&#64;danielfernandez</sub> | **274** | 34 | <sub>Galicia, Spain, European Union</sub> |
-| 406 | [Ernesto Ramiro](https://github.com/atomms) <sub>&#64;atomms</sub> | **273** | 110 | <sub>Madrid</sub> |
-| 407 | [Caio Mendes](https://github.com/caio546) <sub>&#64;caio546</sub> | **273** | 34 | <sub>Madrid, Spain</sub> |
-| 408 | [Daniel López](https://github.com/0xDanielLopez) <sub>&#64;0xDanielLopez</sub> | **273** | 33 | <sub>Sevilla, España</sub> |
+| 404 | [Daniel López](https://github.com/0xDanielLopez) <sub>&#64;0xDanielLopez</sub> | **275** | 33 | <sub>Sevilla, España</sub> |
+| 405 | [Ruymán Mora](https://github.com/Rumomo) <sub>&#64;Rumomo</sub> | **275** | 30 | <sub>Adeje, S/C de Tenerife</sub> |
+| 406 | [Daniel Fernández](https://github.com/danielfernandez) <sub>&#64;danielfernandez</sub> | **274** | 34 | <sub>Galicia, Spain, European Union</sub> |
+| 407 | [Ernesto Ramiro](https://github.com/atomms) <sub>&#64;atomms</sub> | **273** | 110 | <sub>Madrid</sub> |
+| 408 | [Caio Mendes](https://github.com/caio546) <sub>&#64;caio546</sub> | **273** | 34 | <sub>Madrid, Spain</sub> |
 | 409 | [Ruben Mesquida](https://github.com/mesquidar) <sub>&#64;mesquidar</sub> | **273** | 18 | <sub>Spain</sub> |
 | 410 | [Sunil Sandhu](https://github.com/sunil-sandhu) <sub>&#64;sunil-sandhu</sub> | **272** | 70 | <sub>Barcelona, Spain</sub> |
 | 411 | [Juan Navarro](https://github.com/j1elo) <sub>&#64;j1elo</sub> | **272** | 25 | <sub>Madrid, Spain</sub> |

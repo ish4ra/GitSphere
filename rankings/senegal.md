@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 780</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,31 +423,31 @@
 </tr>
 <tr>
 <td align="right">58</td>
+<td><img src="https://github.com/dickoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dickoa/samplyr"><b>dickoa/samplyr</b></a><br><sub>A Tidy Grammar for Survey Sampling</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">0</td>
+<td>R</td>
+</tr>
+<tr>
+<td align="right">59</td>
 <td><img src="https://github.com/bmaxtar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bmaxtar/nextzy"><b>bmaxtar/nextzy</b></a><br><sub>Minimal ecommerce store built with Next.js, inspired by yeezy.com.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">50</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/ibrahima92.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahima92/event-booking-app-with-javascript-and-firebase"><b>ibrahima92/event-booking-app-with-javascript-and-firebase</b></a></td>
 <td align="right"><b>25</b></td>
 <td align="right">31</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/cheikhshift.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cheikhshift/samb"><b>cheikhshift/samb</b></a><br><sub>Go HTTP route management, with a structured API.</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">3</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><img src="https://github.com/dickoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dickoa/samplyr"><b>dickoa/samplyr</b></a><br><sub>A Tidy Grammar for Survey Sampling</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">0</td>
-<td>R</td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -479,80 +479,80 @@
 </tr>
 <tr>
 <td align="right">66</td>
-<td><img src="https://github.com/dofbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dofbi/astro-simple-blog-theme"><b>dofbi/astro-simple-blog-theme</b></a><br><sub>Porting simple-blog a simple blog theme for Hugo to Astro theme</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">11</td>
-<td>Astro</td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><img src="https://github.com/khossdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khossdev/open-ussd-sn"><b>khossdev/open-ussd-sn</b></a><br><sub>Une base de données simple et ouverte des codes USSD et numéros courts utilisés au Sénégal pour les services Mobile Mon…</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><img src="https://github.com/Diallomm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Diallomm/hack_GamesirT1d"><b>Diallomm/hack&#95;GamesirT1d</b></a><br><sub>how to hack a dji tello drone controller for use with your computer</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><img src="https://github.com/digitalfactorysn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalfactorysn/mcp-dolibarr"><b>digitalfactorysn/mcp-dolibarr</b></a><br><sub>🚀 MCP Server complet pour Dolibarr ERP/CRM — Compatible Claude, Cursor, Windsurf. 55+ outils couvrant tous les modules…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">18</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><img src="https://github.com/senegalouvert.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/senegalouvert/COVID-19"><b>senegalouvert/COVID-19</b></a><br><sub>Senegal Coronavirus (COVID-19) Cases</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">13</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><img src="https://github.com/sir-kain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sir-kain/vscode-mediaplayer"><b>sir-kain/vscode-mediaplayer</b></a><br><sub>Mediaplayer extention for VS Code</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><img src="https://github.com/elias-ba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elias-ba/git-workshop"><b>elias-ba/git-workshop</b></a><br><sub>Atelier Git &amp; GitHub complet : passez de zéro à héro en 3 heures. Exercices pratiques, documentation complète, et guide…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/rygelouv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rygelouv/Tanga"><b>rygelouv/Tanga</b></a><br><sub>An Open Source Book Summary App. The simplest, most focused way to experience life-changing book summaries.</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">6</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">73</td>
 <td><img src="https://github.com/daoodaba975.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daoodaba975/taaru"><b>daoodaba975/taaru</b></a><br><sub>Collection of pretty dark VS Code theme with Senegalese beauty 🪐</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><img src="https://github.com/Bionik6.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bionik6/VenusWeather"><b>Bionik6/VenusWeather</b></a><br><sub>VenusWeather macOS app</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">75</td>
 <td><img src="https://github.com/daoodaba975.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/daoodaba975/sn.youtuber.dev.list"><b>daoodaba975/sn.youtuber.dev.list</b></a><br><sub>📺 A curated collection of Senegalese YouTube channels dedicated to development and technology.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
+<td><img src="https://github.com/dofbi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dofbi/astro-simple-blog-theme"><b>dofbi/astro-simple-blog-theme</b></a><br><sub>Porting simple-blog a simple blog theme for Hugo to Astro theme</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">11</td>
+<td>Astro</td>
 </tr>
 <tr>
 <td align="right">77</td>
@@ -740,17 +740,17 @@
 | Jupyter Notebook | 4 | █▋ | 89 | #50 <a href="https://github.com/eliaswalyba/2021-deep-learning-gift-course">eliaswalyba/2021-deep-learning-gift-cou…</a> |
 | C++ | 3 | █▎ | 146 | #10 <a href="https://github.com/Moussa-Ball/BorderlessWindowQt-Modern-Gui">Moussa-Ball/BorderlessWindowQt-Modern-G…</a> |
 | CSS | 3 | █▎ | 79 | #51 <a href="https://github.com/ibrahima92/react-styled-tailwind">ibrahima92/react-styled-tailwind</a> |
-| R | 3 | █▎ | 70 | #55 <a href="https://github.com/dickoa/rhdx">dickoa/rhdx</a> |
+| R | 3 | █▎ | 71 | #55 <a href="https://github.com/dickoa/rhdx">dickoa/rhdx</a> |
 | Shell | 2 | ▉ | 547 | #3 <a href="https://github.com/abdoufermat5/unix-and-linux-sysadmin-notes">abdoufermat5/unix-and-linux-sysadmin-no…</a> |
 | Java | 2 | ▉ | 149 | #9 <a href="https://github.com/aaschmid/gradle-cpd-plugin">aaschmid/gradle-cpd-plugin</a> |
 | Kotlin | 2 | ▉ | 87 | #14 <a href="https://github.com/rygelouv/networkcall-sample">rygelouv/networkcall-sample</a> |
-| Astro | 2 | ▉ | 72 | #21 <a href="https://github.com/takanome-dev/astro.go.blog">takanome-dev/astro.go.blog</a> |
+| Astro | 2 | ▉ | 70 | #21 <a href="https://github.com/takanome-dev/astro.go.blog">takanome-dev/astro.go.blog</a> |
 | PHP | 2 | ▉ | 55 | #31 <a href="https://github.com/ngorseckframework/samanemvc">ngorseckframework/samanemvc</a> |
 | HTML | 2 | ▉ | 49 | #41 <a href="https://github.com/GalsenDev221/galsen.ui">GalsenDev221/galsen.ui</a> |
 | Dart | 1 | ▍ | 64 | #15 <a href="https://github.com/babstrap/babstrap_settings_screen">babstrap/babstrap&#95;settings&#95;screen</a> |
 | Svelte | 1 | ▍ | 31 | #45 <a href="https://github.com/MedouneSGB/Waxtane">MedouneSGB/Waxtane</a> |
 | PostScript | 1 | ▍ | 27 | #54 <a href="https://github.com/makhtardiouf/d2d">makhtardiouf/d2d</a> |
-| Swift | 1 | ▍ | 22 | #75 <a href="https://github.com/Bionik6/VenusWeather">Bionik6/VenusWeather</a> |
+| Swift | 1 | ▍ | 22 | #74 <a href="https://github.com/Bionik6/VenusWeather">Bionik6/VenusWeather</a> |
 | Rust | 1 | ▍ | 21 | #80 <a href="https://github.com/abdoufermat5/bayesian-ssh">abdoufermat5/bayesian-ssh</a> |
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 743</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 749</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/PsychoPast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PsychoPast/LawinServer"><b>PsychoPast/LawinServer</b></a><br><sub>A launcher for LawinServer (Fortnite&#39;s private server).</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">21</td>
-<td>C#</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><img src="https://github.com/mozartec.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mozartec/capacitor-microphone"><b>mozartec/capacitor-microphone</b></a><br><sub>This Microphone API provides the ability to interact with the microphone and record Audio</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><img src="https://github.com/brave-chat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/brave-chat/brave-chat-server"><b>brave-chat/brave-chat-server</b></a><br><sub>Brave Chat server powered by FastAPI, SQLAlchemy, Redis, SingleStoreDB and friends.</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><img src="https://github.com/john70.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/john70/JianshenVideoEditorWeb"><b>john70/JianshenVideoEditorWeb</b></a><br><sub>《剪神》简介：一个跨平台Web（音频/视频）在线剪辑神器！A cross-platform Web (audio/video) online editing artifact!</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><img src="https://github.com/mhasbini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhasbini/gmail_analyzer"><b>mhasbini/gmail&#95;analyzer</b></a><br><sub>Show statistics of your Gmail account</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">8</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><img src="https://github.com/mohamedsoufan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedsoufan/lebanon-media-search-gap"><b>mohamedsoufan/lebanon-media-search-gap</b></a><br><sub>Data collection and analysis code for the study “Media Coverage vs Public Information Demand in Lebanon (March 2026)” u…</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><img src="https://github.com/callmephil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/callmephil/SunWellCore"><b>callmephil/SunWellCore</b></a><br><sub>This is lite distribution of SunWellCore. (Sunwell.pl)</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">61</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mohamadmansourX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamadmansourX/Merge_COCO_FILES"><b>mohamadmansourX/Merge&#95;COCO&#95;FILES</b></a><br><sub>merging coco files</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><img src="https://github.com/ChrisRahme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ChrisRahme/FYP-Chatbot"><b>ChrisRahme/FYP-Chatbot</b></a><br><sub>WebApp: https://github.com/ChrisRahme/fyp-webapp</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><img src="https://github.com/KhaledSaeed18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhaledSaeed18/node-express-boilerplate"><b>KhaledSaeed18/node-express-boilerplate</b></a><br><sub>Production-ready Express + TypeScript backend boilerplate with clean layered architecture, dependency injection, JWT +…</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><img src="https://github.com/KABBOUCHI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KABBOUCHI/adonisjs-jobs"><b>KABBOUCHI/adonisjs-jobs</b></a><br><sub>Job processing for AdonisJS</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><img src="https://github.com/mohamadzoh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamadzoh/tideorm"><b>mohamadzoh/tideorm</b></a><br><sub>Async ActiveRecord ORM for Rust: your structs are the models, relations are fields, and typed queries catch mistakes at…</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">2</td>
+<td>Rust</td>
 </tr>
 </tbody>
 </table>
@@ -740,14 +740,14 @@
 | PHP | 6 | ███▎ | 850 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▋ | 335 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▏ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |
+| Rust | 4 | ██▏ | 411 | #15 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
 | C | 4 | ██▏ | 310 | #21 <a href="https://github.com/abbood/Learning-Core-Audio-Book-Code-Sample">abbood/Learning-Core-Audio-Book-Code-Sa…</a> |
 | Swift | 3 | █▋ | 745 | #6 <a href="https://github.com/RaffiKian/RKCalendar">RaffiKian/RKCalendar</a> |
-| Rust | 3 | █▋ | 373 | #15 <a href="https://github.com/1homsi/thehumanbox">1homsi/thehumanbox</a> |
-| C# | 3 | █▋ | 281 | #17 <a href="https://github.com/jihadkhawaja/Egroo">jihadkhawaja/Egroo</a> |
 | Jupyter Notebook | 3 | █▋ | 176 | #51 <a href="https://github.com/AmmarMohanna/oreilly-ai-engineering">AmmarMohanna/oreilly-ai-engineering</a> |
 | PowerShell | 2 | █▏ | 461 | #8 <a href="https://github.com/V-i-x-x/AMSI-WRITE-RAID-BYPASS">V-i-x-x/AMSI-WRITE-RAID-BYPASS</a> |
 | Java | 2 | █▏ | 311 | #10 <a href="https://github.com/hadiidbouk/ChartProgressBar-Android">hadiidbouk/ChartProgressBar-Android</a> |
 | Objective-C | 2 | █▏ | 291 | #9 <a href="https://github.com/FouadRaheb/AppData">FouadRaheb/AppData</a> |
+| C# | 2 | █▏ | 240 | #17 <a href="https://github.com/jihadkhawaja/Egroo">jihadkhawaja/Egroo</a> |
 | Vue | 2 | █▏ | 223 | #20 <a href="https://github.com/netvariant/workflow-designer">netvariant/workflow-designer</a> |
 | Shell | 2 | █▏ | 109 | #64 <a href="https://github.com/taktekhq/auto-minify">taktekhq/auto-minify</a> |
 | Go | 1 | ▌ | 137 | #23 <a href="https://github.com/hrtsegv/gitcs">hrtsegv/gitcs</a> |
@@ -764,7 +764,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 38 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 38 stars; 149 attributed candidates are tracked.
 - 77 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

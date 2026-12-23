@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 687</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -852,8 +852,8 @@
 | 218 | [Ahmed Ashlw](https://github.com/AhmedAshlw) <sub>&#64;AhmedAshlw</sub> | **5** | 54 | <sub>Manama, Bahrain</sub> |
 | 219 | [Zainab Althamer](https://github.com/zainnalthamer) <sub>&#64;zainnalthamer</sub> | **5** | 50 | <sub>Bahrain</sub> |
 | 220 | [Mohamed khira](https://github.com/Mkhira) <sub>&#64;Mkhira</sub> | **5** | 39 | <sub>Bahrain</sub> |
-| 221 | [walaa](https://github.com/wxmohd) <sub>&#64;wxmohd</sub> | **5** | 32 | <sub>Bahrain</sub> |
-| 222 | [Ali Almahari](https://github.com/almahari) <sub>&#64;almahari</sub> | **5** | 31 | <sub>Bahrain</sub> |
+| 221 | [Ali Almahari](https://github.com/almahari) <sub>&#64;almahari</sub> | **5** | 33 | <sub>Bahrain</sub> |
+| 222 | [walaa](https://github.com/wxmohd) <sub>&#64;wxmohd</sub> | **5** | 32 | <sub>Bahrain</sub> |
 | 223 | [Khalid Al-Kooheji](https://github.com/Noplace) <sub>&#64;Noplace</sub> | **5** | 21 | <sub>Bahrain</sub> |
 | 224 | [HussainWorld](https://github.com/HussainWorld) <sub>&#64;HussainWorld</sub> | **5** | 17 | <sub>Bahrain</sub> |
 | 225 | [malwani](https://github.com/malwani9) <sub>&#64;malwani9</sub> | **5** | 17 | <sub>Bahrain</sub> |

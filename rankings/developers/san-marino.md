@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 129</sub> | <a href="../contributors/san-marino.md">🔥<br><sub>Contributors</sub><br><sub>🟢 57</sub></a> |
+| <a href="../san-marino.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 129</sub> | <a href="../contributors/san-marino.md">🔥<br><sub>Contributors</sub><br><sub>🟢 58</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;577 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;576 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SM.json">JSON</a>
 
 </div>
 
@@ -206,44 +206,44 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/lucabio"><img src="https://avatars.githubusercontent.com/u/6459123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucabio"><b>Luca</b></a><br><sub>&#64;lucabio</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">17</td>
-<td><sub>San Marino</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/GBerardi"><img src="https://avatars.githubusercontent.com/u/24650716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GBerardi"><b>Gianluca</b></a><br><sub>&#64;GBerardi</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">10</td>
 <td><sub>Milan / San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/3N37"><img src="https://avatars.githubusercontent.com/u/49634356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/3N37"><b>frank</b></a><br><sub>&#64;3N37</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">2</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">29</td>
 <td><a href="https://github.com/davidedusi"><img src="https://avatars.githubusercontent.com/u/4066811?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidedusi"><b>Davide Dusi</b></a><br><sub>&#64;davidedusi</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">30</td>
 <td><a href="https://github.com/maximtchmil"><img src="https://avatars.githubusercontent.com/u/94842267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maximtchmil"><b>STIMA</b></a><br><sub>&#64;maximtchmil</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/elena-sarti"><img src="https://avatars.githubusercontent.com/u/233401460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elena-sarti"><b>Elena Sarti</b></a><br><sub>&#64;elena-sarti</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">18</td>
+<td><sub>San Marino</sub></td>
+</tr>
+<tr>
+<td align="right">32</td>
+<td><a href="https://github.com/lucabio"><img src="https://avatars.githubusercontent.com/u/6459123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucabio"><b>Luca</b></a><br><sub>&#64;lucabio</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">17</td>
 <td><sub>San Marino</sub></td>
 </tr>
 <tr>

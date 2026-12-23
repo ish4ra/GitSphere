@@ -654,23 +654,23 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/kin-jacques"><img src="https://avatars.githubusercontent.com/u/44848362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kin-jacques"><b>Kinton JACQUES</b></a><br><sub>&#64;kin-jacques</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">7</td>
+<td><sub>Haiti</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/MrCocktail"><img src="https://avatars.githubusercontent.com/u/109545664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrCocktail"><b>Jean David Bruno</b></a><br><sub>&#64;MrCocktail</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">31</td>
 <td><sub>Port-au-Prince, Haiti</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/jcpoulard"><img src="https://avatars.githubusercontent.com/u/1465763?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jcpoulard"><b>Jean Came Poulard</b></a><br><sub>&#64;jcpoulard</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">12</td>
-<td><sub>Haiti</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/kin-jacques"><img src="https://avatars.githubusercontent.com/u/44848362?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kin-jacques"><b>Kinton JACQUES</b></a><br><sub>&#64;kin-jacques</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">7</td>
 <td><sub>Haiti</sub></td>
 </tr>
 <tr>

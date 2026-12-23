@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -486,16 +486,16 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/FreeAoi"><img src="https://avatars.githubusercontent.com/u/45021001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreeAoi"><b>Free 公園</b></a><br><sub>&#64;FreeAoi</sub></td>
+<td><a href="https://github.com/JuanSobalvarro"><img src="https://avatars.githubusercontent.com/u/114633789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanSobalvarro"><b>Juan Sobalvarro</b></a><br><sub>&#64;JuanSobalvarro</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">9</td>
+<td align="right">66</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/JuanSobalvarro"><img src="https://avatars.githubusercontent.com/u/114633789?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanSobalvarro"><b>Juan Sobalvarro</b></a><br><sub>&#64;JuanSobalvarro</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">66</td>
+<td><a href="https://github.com/FreeAoi"><img src="https://avatars.githubusercontent.com/u/45021001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FreeAoi"><b>Free 公園</b></a><br><sub>&#64;FreeAoi</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">9</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
 <tr>
@@ -815,7 +815,7 @@
 | 181 | [&lt;Adan.fig&gt;](https://github.com/Adan909) <sub>&#64;Adan909</sub> | **15** | 93 | <sub>Managua, Nicaragua</sub> |
 | 182 | [Alex Cuadra](https://github.com/alexcu21) <sub>&#64;alexcu21</sub> | **15** | 79 | <sub>Managua, Nicaragua</sub> |
 | 183 | [RiveraHan](https://github.com/RiveraHan) <sub>&#64;RiveraHan</sub> | **15** | 69 | <sub>Nicaragua</sub> |
-| 184 | [Alfonso Emilio Gomez Selva](https://github.com/victorstein) <sub>&#64;victorstein</sub> | **15** | 67 | <sub>Nicaragua</sub> |
+| 184 | [Alfonso Emilio Gomez Selva](https://github.com/victorstein) <sub>&#64;victorstein</sub> | **15** | 68 | <sub>Nicaragua</sub> |
 | 185 | [John Hernandez](https://github.com/JohnHernCode) <sub>&#64;JohnHernCode</sub> | **15** | 55 | <sub>Nicaragua</sub> |
 | 186 | [Lenín Casco](https://github.com/lenincasco) <sub>&#64;lenincasco</sub> | **15** | 42 | <sub>Estelí, Nicaragua</sub> |
 | 187 | [Erick Gonzalez G.](https://github.com/VarEros) <sub>&#64;VarEros</sub> | **15** | 30 | <sub>Managua, Nicaragua</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 897</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 903</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -846,17 +846,17 @@
 | 212 | [Sachini Dissanayaka](https://github.com/ChathurikaDissanayaka) <sub>&#64;ChathurikaDissanayaka</sub> | **112** | 81 | <sub>Sri Lanka</sub> |
 | 213 | [Dasun Thamash](https://github.com/dasunthamsh) <sub>&#64;dasunthamsh</sub> | **111** | 27 | <sub>Srilanka,galle</sub> |
 | 214 | [Gunarakulan Gunaretnam](https://github.com/gunarakulangunaretnam) <sub>&#64;gunarakulangunaretnam</sub> | **110** | 73 | <sub>Sri Lanka</sub> |
-| 215 | [Thiya Senanayake](https://github.com/Thiya18) <sub>&#64;Thiya18</sub> | **110** | 11 | <sub>SriLanka</sub> |
-| 216 | [Onaliy Vinukiy Jayawardana](https://github.com/OnaliyVinukiy) <sub>&#64;OnaliyVinukiy</sub> | **109** | 65 | <sub>Sri Lanka</sub> |
-| 217 | [Posandu Mapa](https://github.com/Posandu) <sub>&#64;Posandu</sub> | **109** | 65 | <sub>Sri Lanka</sub> |
+| 215 | [Onaliy Vinukiy Jayawardana](https://github.com/OnaliyVinukiy) <sub>&#64;OnaliyVinukiy</sub> | **109** | 65 | <sub>Sri Lanka</sub> |
+| 216 | [Posandu Mapa](https://github.com/Posandu) <sub>&#64;Posandu</sub> | **109** | 65 | <sub>Sri Lanka</sub> |
+| 217 | [Thiya Senanayake](https://github.com/Thiya18) <sub>&#64;Thiya18</sub> | **109** | 11 | <sub>SriLanka</sub> |
 | 218 | [Sewvandi Promodya Wickramasinghe](https://github.com/Sewvandiii) <sub>&#64;Sewvandiii</sub> | **108** | 79 | <sub>Galle, Sri Lanka</sub> |
-| 219 | [Navod Peiris](https://github.com/NavodPeiris) <sub>&#64;NavodPeiris</sub> | **108** | 66 | <sub>Colombo, Sri Lanka</sub> |
+| 219 | [Navod Peiris](https://github.com/NavodPeiris) <sub>&#64;NavodPeiris</sub> | **108** | 67 | <sub>Colombo, Sri Lanka</sub> |
 | 220 | [DarkCyberPrekash](https://github.com/Prekarshamaxx123) <sub>&#64;Prekarshamaxx123</sub> | **108** | 42 | <sub>Sri lanka</sub> |
 | 221 | [JehanKandy](https://github.com/JehanKandy) <sub>&#64;JehanKandy</sub> | **107** | 207 | <sub>Kandy, Sri Lanka</sub> |
 | 222 | [Nethmal Geesara](https://github.com/nethmalgeesaraux) <sub>&#64;nethmalgeesaraux</sub> | **107** | 123 | <sub>Srilanka</sub> |
-| 223 | [Kaveesha Gimhana](https://github.com/KaveeshaG) <sub>&#64;KaveeshaG</sub> | **106** | 70 | <sub>Sri Lanka , Colombo.</sub> |
-| 224 | [Pawara Samarawickrama](https://github.com/pawara-mmns) <sub>&#64;pawara-mmns</sub> | **106** | 60 | <sub>Colombo,Sri Lanka</sub> |
-| 225 | [Lakindu Vidanaarachchi](https://github.com/lakipop) <sub>&#64;lakipop</sub> | **106** | 42 | <sub>Matara, Sri Lanka</sub> |
+| 223 | [Lakindu Vidanaarachchi](https://github.com/lakipop) <sub>&#64;lakipop</sub> | **107** | 42 | <sub>Matara, Sri Lanka</sub> |
+| 224 | [Kaveesha Gimhana](https://github.com/KaveeshaG) <sub>&#64;KaveeshaG</sub> | **106** | 70 | <sub>Sri Lanka , Colombo.</sub> |
+| 225 | [Pawara Samarawickrama](https://github.com/pawara-mmns) <sub>&#64;pawara-mmns</sub> | **106** | 60 | <sub>Colombo,Sri Lanka</sub> |
 | 226 | [None](https://github.com/rking32) <sub>&#64;rking32</sub> | **106** | 40 | <sub>Sri Lanka</sub> |
 | 227 | [Sachin Lakshitha](https://github.com/StereoSachiiii) <sub>&#64;StereoSachiiii</sub> | **106** | 22 | <sub>Kelaniya- Sri Lanka</sub> |
 | 228 | [Dilan Perera](https://github.com/RDPerera) <sub>&#64;RDPerera</sub> | **105** | 189 | <sub>Colombo, Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,456 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

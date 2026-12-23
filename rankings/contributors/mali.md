@@ -278,19 +278,19 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/Abdoul03"><img src="https://avatars.githubusercontent.com/u/101934271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoul03"><b>Abdoul Ibrahima Samaké</b></a><br><sub>&#64;Abdoul03 · 44 followers</sub></td>
-<td align="right"><b>177</b></td>
-<td align="right">164</td>
-<td align="right">3</td>
+<td><a href="https://github.com/diakitemoussa-dot"><img src="https://avatars.githubusercontent.com/u/292450414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diakitemoussa-dot"><b>Moussa Diakité</b></a><br><sub>&#64;diakitemoussa-dot · 0 followers</sub></td>
+<td align="right"><b>182</b></td>
+<td align="right">144</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/diakitemoussa-dot"><img src="https://avatars.githubusercontent.com/u/292450414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diakitemoussa-dot"><b>Moussa Diakité</b></a><br><sub>&#64;diakitemoussa-dot · 0 followers</sub></td>
+<td><a href="https://github.com/Abdoul03"><img src="https://avatars.githubusercontent.com/u/101934271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoul03"><b>Abdoul Ibrahima Samaké</b></a><br><sub>&#64;Abdoul03 · 44 followers</sub></td>
 <td align="right"><b>177</b></td>
-<td align="right">139</td>
-<td align="right">0</td>
+<td align="right">164</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -952,9 +952,9 @@
 | 116 | [wdbs](https://github.com/wdbsw) <sub>&#64;wdbsw</sub> | **33** | 30 | 0 | 0 | 0 |
 | 117 | [Sekou Ouologuem](https://github.com/Sekououolo) <sub>&#64;Sekououolo</sub> | **33** | 28 | 0 | 0 | 0 |
 | 118 | [Stonedev](https://github.com/adouflaws) <sub>&#64;adouflaws</sub> | **33** | 27 | 0 | 0 | 0 |
-| 119 | [Aboubacar BANE](https://github.com/aboubacarbane) <sub>&#64;aboubacarbane</sub> | **32** | 26 | 3 | 0 | 0 |
-| 120 | [Bourama DEMBELE](https://github.com/Bourama250) <sub>&#64;Bourama250</sub> | **32** | 23 | 6 | 0 | 0 |
-| 121 | [Madani Wagué](https://github.com/Nidawa1789) <sub>&#64;Nidawa1789</sub> | **31** | 30 | 0 | 0 | 0 |
+| 119 | [Madani Wagué](https://github.com/Nidawa1789) <sub>&#64;Nidawa1789</sub> | **32** | 31 | 0 | 0 | 0 |
+| 120 | [Aboubacar BANE](https://github.com/aboubacarbane) <sub>&#64;aboubacarbane</sub> | **32** | 26 | 3 | 0 | 0 |
+| 121 | [Bourama DEMBELE](https://github.com/Bourama250) <sub>&#64;Bourama250</sub> | **32** | 23 | 6 | 0 | 0 |
 | 122 | [Mohamed Diop](https://github.com/mohdiop) <sub>&#64;mohdiop</sub> | **31** | 29 | 0 | 0 | 0 |
 | 123 | [Mariam Kayantao](https://github.com/IvinoDev) <sub>&#64;IvinoDev</sub> | **31** | 25 | 0 | 0 | 0 |
 | 124 | [Aboubacar Togola](https://github.com/Aboubakrh) <sub>&#64;Aboubakrh</sub> | **30** | 22 | 2 | 0 | 0 |

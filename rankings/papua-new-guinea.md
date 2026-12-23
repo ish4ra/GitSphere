@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;302 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;304 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PG.json">JSON</a>
 
 </div>
 
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/n30dyn4m1c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n30dyn4m1c/360-photo-app"><b>n30dyn4m1c/360-photo-app</b></a><br><sub>Android app for guided capture and stitching of 360° photo spheres with CameraX, OpenCV, and GPano metadata</sub></td>
-<td align="right"><b>10</b></td>
+<td align="right"><b>11</b></td>
 <td align="right">3</td>
 <td>Kotlin</td>
 </tr>
@@ -136,87 +136,87 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/n30dyn4m1c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n30dyn4m1c/ichimoku-h4-m1-align"><b>n30dyn4m1c/ichimoku-h4-m1-align</b></a><br><sub>MetaTrader 5 Expert Advisors for multi-timeframe Ichimoku Kinko Hyo trading: bottom-up bias stack, HTF key-level take-p…</sub></td>
+<td align="right"><b>3</b></td>
+<td align="right">1</td>
+<td>MQL5</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/undp-png.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/undp-png/lukim-gather-mobile"><b>undp-png/lukim-gather-mobile</b></a></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/wilfred-wulbou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wilfred-wulbou/papua-new-guinea-geolist"><b>wilfred-wulbou/papua-new-guinea-geolist</b></a><br><sub>JSON file containing Papua New Guinea&#39;s all provinces, districts, llgs, and wards.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/BruinGrowly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BruinGrowly/PNG-AutoCad-Software"><b>BruinGrowly/PNG-AutoCad-Software</b></a><br><sub>AutoCad Software Designed and Built for Papua New Guinea Conditions</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/jm0535.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jm0535/Workshop-Training-Manual"><b>jm0535/Workshop-Training-Manual</b></a><br><sub>A manual that provides a brief step-by-step instructions on data analysis using R and Jamovi.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>R</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/John-Johns0n.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/John-Johns0n/tournament-scraper"><b>John-Johns0n/tournament-scraper</b></a><br><sub>Web scraper for riichi mahjong tournaments.</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/MFave-xtc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MFave-xtc/sdos"><b>MFave-xtc/sdos</b></a><br><sub>AI Digital Bridge Solutions PNG — Autonomous Service Delivery OS — Genesis Blueprint v4.9 — IPA #6-148258082</sub></td>
 <td align="right"><b>3</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><img src="https://github.com/nessktn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nessktn/MoniHub"><b>nessktn/MoniHub</b></a> <sub>archived</sub><br><sub>Team Gitty Up&#39;s BRIDGES SUMMER SCHOOL hackathon challenge idea</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><img src="https://github.com/darrenpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darrenpp/CPA_Admin"><b>darrenpp/CPA&#95;Admin</b></a><br><sub>Admin Data Collection app using bootstrap and Codeigniter</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><img src="https://github.com/darrenpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darrenpp/fdfa_data_entry"><b>darrenpp/fdfa&#95;data&#95;entry</b></a><br><sub>Data Collection Application in java for founding daru federation Association</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><img src="https://github.com/darrenpp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darrenpp/tmcII"><b>darrenpp/tmcII</b></a></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/JohnMcLaren.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JohnMcLaren/QTarantool"><b>JohnMcLaren/QTarantool</b></a><br><sub>Qt/C++ connector for Tarantool database</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/n30dyn4m1c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n30dyn4m1c/ichimoku-h4-m1-align"><b>n30dyn4m1c/ichimoku-h4-m1-align</b></a><br><sub>MetaTrader 5 Expert Advisors for multi-timeframe Ichimoku Kinko Hyo trading: bottom-up bias stack, HTF key-level take-p…</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">1</td>
-<td>MQL5</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -736,15 +736,15 @@
 | No language detected | 18 | ███████▋ | 30 | #10 <a href="https://github.com/BruinGrowly/BruinGrowly">BruinGrowly/BruinGrowly</a> |
 | JavaScript | 11 | ████▋ | 23 | #13 <a href="https://github.com/chrisaugu/pngx-api">chrisaugu/pngx-api</a> |
 | HTML | 11 | ████▋ | 11 | #49 <a href="https://github.com/Amesi/dohw-intranet">Amesi/dohw-intranet</a> |
-| TypeScript | 6 | ██▌ | 9 | #22 <a href="https://github.com/MFave-xtc/sdos">MFave-xtc/sdos</a> |
-| C++ | 6 | ██▌ | 8 | #27 <a href="https://github.com/JohnMcLaren/QTarantool">JohnMcLaren/QTarantool</a> |
-| MQL5 | 4 | █▋ | 72 | #1 <a href="https://github.com/n30dyn4m1c/gold-pro-scalper">n30dyn4m1c/gold-pro-scalper</a> |
-| PHP | 4 | █▋ | 6 | #24 <a href="https://github.com/darrenpp/CPA_Admin">darrenpp/CPA&#95;Admin</a> |
+| TypeScript | 6 | ██▌ | 9 | #23 <a href="https://github.com/MFave-xtc/sdos">MFave-xtc/sdos</a> |
+| C++ | 6 | ██▌ | 8 | #28 <a href="https://github.com/JohnMcLaren/QTarantool">JohnMcLaren/QTarantool</a> |
+| MQL5 | 4 | █▋ | 73 | #1 <a href="https://github.com/n30dyn4m1c/gold-pro-scalper">n30dyn4m1c/gold-pro-scalper</a> |
+| PHP | 4 | █▋ | 6 | #25 <a href="https://github.com/darrenpp/CPA_Admin">darrenpp/CPA&#95;Admin</a> |
 | Rust | 3 | █▎ | 8 | #9 <a href="https://github.com/karma-coin/karmachain">karma-coin/karmachain</a> |
-| CSS | 3 | █▎ | 5 | #17 <a href="https://github.com/undp-png/lukim-gather-mobile">undp-png/lukim-gather-mobile</a> |
+| CSS | 3 | █▎ | 5 | #18 <a href="https://github.com/undp-png/lukim-gather-mobile">undp-png/lukim-gather-mobile</a> |
 | Java | 3 | █▎ | 3 | #71 <a href="https://github.com/casndrih/MyGuide">casndrih/MyGuide</a> |
-| Kotlin | 2 | ▉ | 11 | #5 <a href="https://github.com/n30dyn4m1c/360-photo-app">n30dyn4m1c/360-photo-app</a> |
-| R | 2 | ▉ | 5 | #20 <a href="https://github.com/jm0535/Workshop-Training-Manual">jm0535/Workshop-Training-Manual</a> |
+| Kotlin | 2 | ▉ | 12 | #5 <a href="https://github.com/n30dyn4m1c/360-photo-app">n30dyn4m1c/360-photo-app</a> |
+| R | 2 | ▉ | 5 | #21 <a href="https://github.com/jm0535/Workshop-Training-Manual">jm0535/Workshop-Training-Manual</a> |
 | Jupyter Notebook | 2 | ▉ | 4 | #15 <a href="https://github.com/Kialakun/RUL-estimation-using-CVAE-and-UKF">Kialakun/RUL-estimation-using-CVAE-and-…</a> |
 | C | 1 | ▍ | 9 | #7 <a href="https://github.com/JohnMcLaren/USBFeedDriver">JohnMcLaren/USBFeedDriver</a> |
 | MDX | 1 | ▍ | 2 | #35 <a href="https://github.com/glenhayoge/glenh-me">glenhayoge/glenh-me</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovakia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 843</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -292,48 +292,48 @@
 <td align="right">39</td>
 <td><img src="https://github.com/darsain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darsain/motio"><b>darsain/motio</b></a><br><sub>Small JavaScript library for sprite based animations and panning.</sub></td>
 <td align="right"><b>746</b></td>
-<td align="right">86</td>
+<td align="right">85</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/lalinsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lalinsky/zio"><b>lalinsky/zio</b></a><br><sub>Async I/O framework for Zig</sub></td>
 <td align="right"><b>723</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td>Zig</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-Dialer"><b>SimpleMobileTools/Simple-Dialer</b></a><br><sub>A handy phone call manager with phonebook, number blocking and multi-SIM support</sub></td>
-<td align="right"><b>699</b></td>
+<td align="right"><b>700</b></td>
 <td align="right">276</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">42</td>
 <td><img src="https://github.com/NightMean.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NightMean/OlliteRT"><b>NightMean/OlliteRT</b></a><br><sub>Turn your Android phone into an OpenAI-compatible LLM inference server - Fully local, private and Open Source</sub></td>
-<td align="right"><b>687</b></td>
-<td align="right">105</td>
+<td align="right"><b>689</b></td>
+<td align="right">106</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/henrichg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrichg/PhoneProfilesPlus"><b>henrichg/PhoneProfilesPlus</b></a><br><sub>Profile manager for Android - event triggered</sub></td>
+<td align="right"><b>673</b></td>
+<td align="right">36</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/SimpleMobileTools.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SimpleMobileTools/Simple-SMS-Messenger"><b>SimpleMobileTools/Simple-SMS-Messenger</b></a><br><sub>An easy and quick way of managing SMS and MMS messages without ads.</sub></td>
 <td align="right"><b>672</b></td>
 <td align="right">227</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">44</td>
-<td><img src="https://github.com/henrichg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrichg/PhoneProfilesPlus"><b>henrichg/PhoneProfilesPlus</b></a><br><sub>Profile manager for Android - event triggered</sub></td>
-<td align="right"><b>672</b></td>
-<td align="right">36</td>
-<td>Java</td>
-</tr>
-<tr>
 <td align="right">45</td>
 <td><img src="https://github.com/ckissi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ckissi/kinetics"><b>ckissi/kinetics</b></a><br><sub>A library of interface animations built on spring physics instead of fixed-duration easing.</sub></td>
-<td align="right"><b>655</b></td>
+<td align="right"><b>657</b></td>
 <td align="right">63</td>
 <td>HTML</td>
 </tr>

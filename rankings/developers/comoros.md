@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;35 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/KM.json">JSON</a>
 
 </div>
 
@@ -59,24 +59,24 @@
 </tr>
 <tr>
 <td align="right">6</td>
-<td><a href="https://github.com/slashedk"><img src="https://avatars.githubusercontent.com/u/106795603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slashedk"><b>katchan</b></a><br><sub>&#64;slashedk</sub></td>
-<td align="right"><b>3</b></td>
-<td align="right">7</td>
-<td><sub>Comoros</sub></td>
-</tr>
-<tr>
-<td align="right">7</td>
 <td><a href="https://github.com/SanyaKRY"><img src="https://avatars.githubusercontent.com/u/41925954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanyaKRY"><b>SanyaKRY</b></a><br><sub>&#64;SanyaKRY</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">49</td>
 <td><sub>Comoros</sub></td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">7</td>
 <td><a href="https://github.com/yvssineyh269"><img src="https://avatars.githubusercontent.com/u/125316345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvssineyh269"><b>Yassine YH</b></a><br><sub>&#64;yvssineyh269</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">14</td>
 <td><sub>Moroni, Comoros</sub></td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/slashedk"><img src="https://avatars.githubusercontent.com/u/106795603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slashedk"><b>katchan</b></a><br><sub>&#64;slashedk</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">7</td>
+<td><sub>Comoros</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -397,7 +397,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Comores | 16 | ████████ | #3 <a href="https://github.com/azad-YM">&#64;azad-YM</a> |
-| Moroni | 6 | ███ | #8 <a href="https://github.com/yvssineyh269">&#64;yvssineyh269</a> |
+| Moroni | 6 | ███ | #7 <a href="https://github.com/yvssineyh269">&#64;yvssineyh269</a> |
 | Comoros (KM) | 4 | ██ | #13 <a href="https://github.com/intospacemrgenry">&#64;intospacemrgenry</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

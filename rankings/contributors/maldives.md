@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/crockalet"><img src="https://avatars.githubusercontent.com/u/60240500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crockalet"><b>crockalet</b></a><br><sub>&#64;crockalet · 8 followers</sub></td>
-<td align="right"><b>1,220</b></td>
-<td align="right">875</td>
-<td align="right">211</td>
+<td align="right"><b>1,369</b></td>
+<td align="right">991</td>
+<td align="right">238</td>
 <td align="right">3</td>
-<td align="right">102</td>
+<td align="right">108</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Usagi5677"><img src="https://avatars.githubusercontent.com/u/65016084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Usagi5677"><b>Naish</b></a><br><sub>&#64;Usagi5677 · 5 followers</sub></td>
-<td align="right"><b>1,108</b></td>
-<td align="right">1,106</td>
+<td align="right"><b>1,115</b></td>
+<td align="right">1,113</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -961,10 +961,10 @@
 | 125 | [Zaruto](https://github.com/zaruto) <sub>&#64;zaruto</sub> | **38** | 30 | 2 | 0 | 0 |
 | 126 | [Yaambe](https://github.com/yaambe) <sub>&#64;yaambe</sub> | **38** | 26 | 5 | 0 | 0 |
 | 127 | [Alyaan Hussain](https://github.com/alyaanhussain1784-dev) <sub>&#64;alyaanhussain1784-dev</sub> | **37** | 30 | 0 | 0 | 0 |
-| 128 | [AYSHA MEHARIN](https://github.com/ayshameharin896) <sub>&#64;ayshameharin896</sub> | **37** | 25 | 0 | 0 | 0 |
-| 129 | [Sajidh](https://github.com/ahmedsajidh) <sub>&#64;ahmedsajidh</sub> | **36** | 33 | 0 | 0 | 1 |
-| 130 | [Ismail Shuaau](https://github.com/ismailshuaau) <sub>&#64;ismailshuaau</sub> | **36** | 30 | 3 | 0 | 0 |
-| 131 | [Waseem &#124; 凛 刹](https://github.com/ibrahimwaseem2025) <sub>&#64;ibrahimwaseem2025</sub> | **36** | 25 | 0 | 0 | 1 |
+| 128 | [Waseem &#124; 凛 刹](https://github.com/ibrahimwaseem2025) <sub>&#64;ibrahimwaseem2025</sub> | **37** | 26 | 0 | 0 | 1 |
+| 129 | [AYSHA MEHARIN](https://github.com/ayshameharin896) <sub>&#64;ayshameharin896</sub> | **37** | 25 | 0 | 0 | 0 |
+| 130 | [Sajidh](https://github.com/ahmedsajidh) <sub>&#64;ahmedsajidh</sub> | **36** | 33 | 0 | 0 | 1 |
+| 131 | [Ismail Shuaau](https://github.com/ismailshuaau) <sub>&#64;ismailshuaau</sub> | **36** | 30 | 3 | 0 | 0 |
 | 132 | [Adam Zahir](https://github.com/eDmxHr) <sub>&#64;eDmxHr</sub> | **35** | 27 | 7 | 0 | 0 |
 | 133 | [INSHAL ABDULLA](https://github.com/inshal) <sub>&#64;inshal</sub> | **34** | 26 | 0 | 0 | 0 |
 | 134 | [Musab Shareef](https://github.com/musabshareef) <sub>&#64;musabshareef</sub> | **33** | 24 | 4 | 0 | 1 |
@@ -1222,7 +1222,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **211** | #6 |
+| 🥇 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **238** | #6 |
 | 🥈 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **194** | #13 |
 | 🥉 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **141** | #3 |
 | 4 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **138** | #21 |
@@ -1260,7 +1260,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Naffah Abdulla Rasheed](https://github.com/n4ff4h) <sub>&#64;n4ff4h</sub> | **448** | #10 |
 | 🥈 | [Fauzaan Gasim](https://github.com/fauzaanu) <sub>&#64;fauzaanu</sub> | **152** | #12 |
-| 🥉 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **102** | #6 |
+| 🥉 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **108** | #6 |
 | 4 | [Iyadh Ali](https://github.com/iyadhali) <sub>&#64;iyadhali</sub> | **40** | #98 |
 | 5 | [fISHIE](https://github.com/WhoIsFishie) <sub>&#64;WhoIsFishie</sub> | **32** | #29 |
 | 6 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **21** | #25 |

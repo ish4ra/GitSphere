@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Shell &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;94k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Shell &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/AQ.json">JSON</a>
 
 </div>
 
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/ucore"><b>ublue-os/ucore</b></a><br><sub>An OCI base image of Fedora CoreOS with batteries included</sub></td>
 <td align="right"><b>709</b></td>
-<td align="right">63</td>
+<td align="right">64</td>
 <td>Shell</td>
 </tr>
 <tr>
@@ -297,85 +297,85 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpDesk"><b>swcstudiospace/PumpDesk</b></a><br><sub>PumpDesk: the Actuarial Hedging Desk for Memecoin and Cryptocurrency. A self-learning, self-improving trading desk run…</sub></td>
+<td align="right"><b>322</b></td>
+<td align="right">115</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/sympa-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sympa-community/sympa"><b>sympa-community/sympa</b></a><br><sub>Sympa, Mailing List Management Software</sub></td>
 <td align="right"><b>320</b></td>
 <td align="right">152</td>
 <td>Perl</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/ghidra-nativeaot"><b>Washi1337/ghidra-nativeaot</b></a><br><sub>Ghidra .NET Native AOT Analyzer Plugin</sub></td>
 <td align="right"><b>301</b></td>
 <td align="right">53</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/BlueMystical.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlueMystical/EDHM_UI"><b>BlueMystical/EDHM&#95;UI</b></a><br><sub>User Interface for EDHM mod (Elite Dangerous)</sub></td>
 <td align="right"><b>290</b></td>
 <td align="right">25</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/thongtech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thongtech/go-legacy-win7"><b>thongtech/go-legacy-win7</b></a><br><sub>Go programming language with Windows 7/8/8.1, early Windows 10 and Server 2008 R2/2012/2012 R2/2016/2019 support, plus…</sub></td>
 <td align="right"><b>288</b></td>
 <td align="right">32</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/MarlinFirmware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarlinFirmware/AutoBuildMarlin"><b>MarlinFirmware/AutoBuildMarlin</b></a><br><sub>Visual Studio Code extension to more easily build Marlin Firmware</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">70</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/TheProjectLumina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TheProjectLumina/LuminaClient"><b>TheProjectLumina/LuminaClient</b></a><br><sub>Lumina Client For Android With Cross Platform Proxy Support</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">79</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Washi1337.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Washi1337/Echo"><b>Washi1337/Echo</b></a><br><sub>Generic static analysis framework.</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">39</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/boxkit"><b>ublue-os/boxkit</b></a><br><sub>Build your own custom OCI distrobox container</sub></td>
 <td align="right"><b>256</b></td>
 <td align="right">107</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">48</td>
-<td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpGrok"><b>swcstudiospace/PumpGrok</b></a><br><sub>Memecoin &amp; Crypto Trading Desk for Grok Bot</sub></td>
-<td align="right"><b>243</b></td>
-<td align="right">94</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">49</td>
 <td><img src="https://github.com/pancakeswap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pancakeswap/pancake-swap-periphery"><b>pancakeswap/pancake-swap-periphery</b></a></td>
 <td align="right"><b>241</b></td>
-<td align="right">453</td>
+<td align="right">452</td>
 <td>Solidity</td>
 </tr>
 <tr>
 <td align="right">50</td>
 <td><img src="https://github.com/mesqme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesqme/infinite-terrain"><b>mesqme/infinite-terrain</b></a><br><sub>Infinite golf field</sub></td>
-<td align="right"><b>229</b></td>
+<td align="right"><b>230</b></td>
 <td align="right">46</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/projectbluefin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/projectbluefin/dakota"><b>projectbluefin/dakota</b></a><br><sub>The buildstream for making Bluefin.</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>230</b></td>
 <td align="right">46</td>
 <td>Python</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Shell | 13 | ████████ | 6.3k | #8 <a href="https://github.com/ublue-os/bluefin">ublue-os/bluefin</a> |
-| Python | 10 | ██████▏ | 4.1k | #12 <a href="https://github.com/nvk/llm-wiki">nvk/llm-wiki</a> |
+| Python | 10 | ██████▏ | 4.2k | #12 <a href="https://github.com/nvk/llm-wiki">nvk/llm-wiki</a> |
 | Go | 9 | █████▌ | 2.6k | #19 <a href="https://github.com/ublue-os/fleek">ublue-os/fleek</a> |
 | TypeScript | 8 | ████▉ | 16k | #4 <a href="https://github.com/FxEmbed/FxEmbed">FxEmbed/FxEmbed</a> |
 | C# | 8 | ████▉ | 2.8k | #13 <a href="https://github.com/Washi1337/AsmResolver">Washi1337/AsmResolver</a> |
@@ -750,7 +750,7 @@
 | HTML | 2 | █▎ | 295 | #67 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
 | Assembly | 1 | ▋ | 413 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
-| Perl | 1 | ▋ | 320 | #40 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
+| Perl | 1 | ▋ | 320 | #41 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
 | Vim Snippet | 1 | ▋ | 168 | #66 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
 | CSS | 1 | ▋ | 126 | #87 <a href="https://github.com/nvk/walletsrecovery.org">nvk/walletsrecovery.org</a> |
 | Swift | 1 | ▋ | 121 | #90 <a href="https://github.com/Cement-Labs/MelodicStampPrototype">Cement-Labs/MelodicStampPrototype</a> |

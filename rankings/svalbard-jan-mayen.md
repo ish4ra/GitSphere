@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/PrinsFrank.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PrinsFrank/standards"><b>PrinsFrank/standards</b></a><br><sub>A collection of standards as PHP Enums: ISO3166, ISO4217, ISO639...</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>488</b></td>
 <td align="right">17</td>
 <td>PHP</td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/loathers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loathers/garbage-collector"><b>loathers/garbage-collector</b></a><br><sub>Script for farming meat (and garbage) in 2003 web RPG Kingdom of Loathing</sub></td>
-<td align="right"><b>34</b></td>
+<td align="right"><b>35</b></td>
 <td align="right">77</td>
 <td>TypeScript</td>
 </tr>
@@ -123,14 +123,14 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/loathers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loathers/TourGuide"><b>loathers/TourGuide</b></a><br><sub>Relay script for KoLmafia, for the web game Kingdom of Loathing. Gives advice on how to play.</sub></td>
-<td align="right"><b>17</b></td>
+<td align="right"><b>18</b></td>
 <td align="right">24</td>
 <td>KoLMafia ASH</td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/loathers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loathers/libram"><b>loathers/libram</b></a><br><sub>libram is a Typescript library that intends to provide comprehensive support for automating KoLmafia</sub></td>
-<td align="right"><b>16</b></td>
+<td align="right"><b>17</b></td>
 <td align="right">29</td>
 <td>TypeScript</td>
 </tr>
@@ -732,12 +732,12 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 21 | ████████ | 151 | #7 <a href="https://github.com/loathers/garbage-collector">loathers/garbage-collector</a> |
-| PHP | 14 | █████▍ | 911 | #1 <a href="https://github.com/PrinsFrank/standards">PrinsFrank/standards</a> |
+| TypeScript | 21 | ████████ | 153 | #7 <a href="https://github.com/loathers/garbage-collector">loathers/garbage-collector</a> |
+| PHP | 14 | █████▍ | 910 | #1 <a href="https://github.com/PrinsFrank/standards">PrinsFrank/standards</a> |
 | Python | 9 | ███▍ | 76 | #9 <a href="https://github.com/sunnyerteit/crackDesignStudy">sunnyerteit/crackDesignStudy</a> |
 | No language detected | 8 | ███ | 49 | #14 <a href="https://github.com/adventure-js/about">adventure-js/about</a> |
 | JavaScript | 8 | ███ | 28 | #49 <a href="https://github.com/loathers/locket-ui">loathers/locket-ui</a> |
-| KoLMafia ASH | 4 | █▌ | 87 | #5 <a href="https://github.com/loathers/autoscend">loathers/autoscend</a> |
+| KoLMafia ASH | 4 | █▌ | 88 | #5 <a href="https://github.com/loathers/autoscend">loathers/autoscend</a> |
 | HTML | 4 | █▌ | 76 | #4 <a href="https://github.com/adventure-js/arcticjs.club">adventure-js/arcticjs.club</a> |
 | Rust | 4 | █▌ | 35 | #12 <a href="https://github.com/10d9e/quantum-bitcoin">10d9e/quantum-bitcoin</a> |
 | C | 4 | █▌ | 22 | #30 <a href="https://github.com/encrize/fukOS">encrize/fukOS</a> |

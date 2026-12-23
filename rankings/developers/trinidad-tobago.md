@@ -381,31 +381,31 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/konakonee"><img src="https://avatars.githubusercontent.com/u/79860992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konakonee"><b>kona✦</b></a><br><sub>&#64;konakonee</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">33</td>
-<td><sub>trinidad (trinidad &amp; tobago)</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
 <td><a href="https://github.com/gnetsys"><img src="https://avatars.githubusercontent.com/u/663116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gnetsys"><b>A. Moore</b></a><br><sub>&#64;gnetsys</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">60</td>
 <td><sub>Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/KerronKing"><img src="https://avatars.githubusercontent.com/u/49284298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KerronKing"><b>Kerron King</b></a><br><sub>&#64;KerronKing</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">52</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/BreretonCodez"><img src="https://avatars.githubusercontent.com/u/53999272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BreretonCodez"><b>BreretonCodez</b></a><br><sub>&#64;BreretonCodez</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">35</td>
 <td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/konakonee"><img src="https://avatars.githubusercontent.com/u/79860992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konakonee"><b>kona✦</b></a><br><sub>&#64;konakonee</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">33</td>
+<td><sub>trinidad (trinidad &amp; tobago)</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>

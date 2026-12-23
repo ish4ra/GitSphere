@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 877</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;119k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;119k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;C++ &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MA.json">JSON</a>
 
 </div>
 
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/melbahja.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/melbahja/got"><b>melbahja/got</b></a><br><sub>Got: Simple golang package and CLI tool to download large files faster 🏃 than cURL and Wget!</sub></td>
-<td align="right"><b>732</b></td>
+<td align="right"><b>731</b></td>
 <td align="right">49</td>
 <td>Go</td>
 </tr>
@@ -242,8 +242,8 @@
 <tr>
 <td align="right">32</td>
 <td><img src="https://github.com/unkwsr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unkwsr/open-aim"><b>unkwsr/open-aim</b></a><br><sub>VALORANT aim trainer with real maps, real gun recoil and movement accuracy. Practice the actual game.</sub></td>
-<td align="right"><b>646</b></td>
-<td align="right">139</td>
+<td align="right"><b>655</b></td>
+<td align="right">144</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/DahSidiAbdallah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DahSidiAbdallah/ConkerBFDReloaded"><b>DahSidiAbdallah/ConkerBFDReloaded</b></a><br><sub>Conker&#39;s Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode…</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">13</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/ael-bekk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ael-bekk/Cub3d-Advanced-Raycasting"><b>ael-bekk/Cub3d-Advanced-Raycasting</b></a><br><sub>#Cub3D: This project is a 3D game created from scratch written in C using an old graphic library mini-libx, presented w…</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">11</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/anyantudre.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anyantudre/florence-2-cookbook"><b>anyantudre/florence-2-cookbook</b></a><br><sub>Unofficial notebooks and resources for Microsoft&#39;s Florence-2 vision-language model: inference, auto-labelling and fine…</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">21</td>
-<td>Jupyter Notebook</td>
 </tr>
 </tbody>
 </table>
@@ -728,36 +728,36 @@
 ## 🧩 By language
 
 <details>
-<summary><b>26 languages</b> — led by C++ (14 repositories)</summary>
+<summary><b>26 languages</b> — led by C++ (15 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| C++ | 14 | ████████ | 7.8k | #16 <a href="https://github.com/ZeroMemoryEx/Chaos-Rootkit">ZeroMemoryEx/Chaos-Rootkit</a> |
-| Python | 13 | ███████▍ | 8.7k | #4 <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template">wassim249/fastapi-langgraph-agent-produ…</a> |
-| JavaScript | 11 | ██████▎ | 28k | #2 <a href="https://github.com/benweet/stackedit">benweet/stackedit</a> |
-| TypeScript | 7 | ████ | 4.6k | #8 <a href="https://github.com/yjose/reactjs-popup">yjose/reactjs-popup</a> |
-| PHP | 6 | ███▍ | 3.2k | #14 <a href="https://github.com/devaslanphp/project-management">devaslanphp/project-management</a> |
-| No language detected | 6 | ███▍ | 2.5k | #26 <a href="https://github.com/s-shemmee/SQL-101">s-shemmee/SQL-101</a> |
-| Go | 5 | ██▉ | 6.0k | #5 <a href="https://github.com/yassinebenaid/bunster">yassinebenaid/bunster</a> |
-| Java | 5 | ██▉ | 5.0k | #7 <a href="https://github.com/medyo/android-about-page">medyo/android-about-page</a> |
-| Rust | 5 | ██▉ | 3.2k | #10 <a href="https://github.com/chaqchase/lla">chaqchase/lla</a> |
-| Shell | 5 | ██▉ | 2.0k | #28 <a href="https://github.com/SilentGhostX/HT-WPS-Breaker">SilentGhostX/HT-WPS-Breaker</a> |
-| Jupyter Notebook | 3 | █▊ | 1.6k | #15 <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow">Akramz/Hands-on-Machine-Learning-with-S…</a> |
+| C++ | 15 | ████████ | 8.0k | #16 <a href="https://github.com/ZeroMemoryEx/Chaos-Rootkit">ZeroMemoryEx/Chaos-Rootkit</a> |
+| Python | 13 | ██████▉ | 8.7k | #4 <a href="https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template">wassim249/fastapi-langgraph-agent-produ…</a> |
+| JavaScript | 11 | █████▉ | 28k | #2 <a href="https://github.com/benweet/stackedit">benweet/stackedit</a> |
+| TypeScript | 7 | ███▊ | 4.6k | #8 <a href="https://github.com/yjose/reactjs-popup">yjose/reactjs-popup</a> |
+| PHP | 6 | ███▎ | 3.2k | #14 <a href="https://github.com/devaslanphp/project-management">devaslanphp/project-management</a> |
+| No language detected | 6 | ███▎ | 2.5k | #26 <a href="https://github.com/s-shemmee/SQL-101">s-shemmee/SQL-101</a> |
+| Go | 5 | ██▋ | 6.0k | #5 <a href="https://github.com/yassinebenaid/bunster">yassinebenaid/bunster</a> |
+| Java | 5 | ██▋ | 5.0k | #7 <a href="https://github.com/medyo/android-about-page">medyo/android-about-page</a> |
+| Rust | 5 | ██▋ | 3.2k | #10 <a href="https://github.com/chaqchase/lla">chaqchase/lla</a> |
+| Shell | 5 | ██▋ | 2.0k | #28 <a href="https://github.com/SilentGhostX/HT-WPS-Breaker">SilentGhostX/HT-WPS-Breaker</a> |
 | Svelte | 2 | █▏ | 11k | #3 <a href="https://github.com/Abdenasser/neohtop">Abdenasser/neohtop</a> |
+| Jupyter Notebook | 2 | █▏ | 1.4k | #15 <a href="https://github.com/Akramz/Hands-on-Machine-Learning-with-Scikit-Learn-Keras-and-TensorFlow">Akramz/Hands-on-Machine-Learning-with-S…</a> |
 | Vue | 2 | █▏ | 1.4k | #21 <a href="https://github.com/Datlyfe/jira_clone">Datlyfe/jira&#95;clone</a> |
 | Ruby | 2 | █▏ | 1.2k | #33 <a href="https://github.com/seuros/capistrano-puma">seuros/capistrano-puma</a> |
 | Dart | 2 | █▏ | 974 | #31 <a href="https://github.com/anasfik/openai">anasfik/openai</a> |
 | C | 2 | █▏ | 693 | #42 <a href="https://github.com/ayoub0x1/C-Piscine-exam">ayoub0x1/C-Piscine-exam</a> |
-| PLSQL | 1 | ▋ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
-| Kotlin | 1 | ▋ | 607 | #35 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
-| C# | 1 | ▋ | 509 | #37 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
-| Swift | 1 | ▋ | 383 | #54 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
-| R | 1 | ▋ | 363 | #60 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |
-| OCaml | 1 | ▋ | 322 | #66 <a href="https://github.com/mirleft/ocaml-tls">mirleft/ocaml-tls</a> |
-| Blade | 1 | ▋ | 307 | #73 <a href="https://github.com/sheafui/components">sheafui/components</a> |
-| Astro | 1 | ▋ | 298 | #76 <a href="https://github.com/geeksblabla/geeksblabla.community">geeksblabla/geeksblabla.community</a> |
-| CSS | 1 | ▋ | 244 | #92 <a href="https://github.com/Forstman1/inception-42">Forstman1/inception-42</a> |
-| HTML | 1 | ▋ | 232 | #96 <a href="https://github.com/medbounaga/deftERP">medbounaga/deftERP</a> |
+| PLSQL | 1 | ▌ | 28k | #1 <a href="https://github.com/NawfalMotii79/PLFM_RADAR">NawfalMotii79/PLFM&#95;RADAR</a> |
+| Kotlin | 1 | ▌ | 607 | #35 <a href="https://github.com/elhizazi1/ShizuCoreFetch">elhizazi1/ShizuCoreFetch</a> |
+| C# | 1 | ▌ | 509 | #37 <a href="https://github.com/itisnajim/SocketIOUnity">itisnajim/SocketIOUnity</a> |
+| Swift | 1 | ▌ | 383 | #54 <a href="https://github.com/Santofer/Remindian">Santofer/Remindian</a> |
+| R | 1 | ▌ | 363 | #60 <a href="https://github.com/salimk/Rcrawler">salimk/Rcrawler</a> |
+| OCaml | 1 | ▌ | 322 | #66 <a href="https://github.com/mirleft/ocaml-tls">mirleft/ocaml-tls</a> |
+| Blade | 1 | ▌ | 307 | #73 <a href="https://github.com/sheafui/components">sheafui/components</a> |
+| Astro | 1 | ▌ | 298 | #76 <a href="https://github.com/geeksblabla/geeksblabla.community">geeksblabla/geeksblabla.community</a> |
+| CSS | 1 | ▌ | 244 | #92 <a href="https://github.com/Forstman1/inception-42">Forstman1/inception-42</a> |
+| HTML | 1 | ▌ | 232 | #96 <a href="https://github.com/medbounaga/deftERP">medbounaga/deftERP</a> |
 
 </details>
 
@@ -766,7 +766,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 225 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 226 stars; 150 attributed candidates are tracked.
 - 89 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 173 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;14k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;14k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TM.json">JSON</a>
 
 </div>
 
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/Shatlyk1011.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Shatlyk1011/my-best-resources"><b>Shatlyk1011/my-best-resources</b></a><br><sub>A curated set of design resources, component libraries, stock images, and tools to simplify workflows for frontend deve…</sub></td>
 <td align="right"><b>229</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td>—</td>
 </tr>
 <tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/c10udburst-discord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/c10udburst-discord/aliucord-plugins"><b>c10udburst-discord/aliucord-plugins</b></a></td>
-<td align="right"><b>26</b></td>
+<td align="right"><b>27</b></td>
 <td align="right">5</td>
 <td>Kotlin</td>
 </tr>
@@ -747,7 +747,7 @@
 | Shell | 2 | █▎ | 18 | #29 <a href="https://github.com/c10udburst-discord/discord-rn-patcher">c10udburst-discord/discord-rn-patcher</a> |
 | C++ | 1 | ▋ | 8.3k | #1 <a href="https://github.com/mxhm11cr/WSM">mxhm11cr/WSM</a> |
 | C | 1 | ▋ | 1.7k | #3 <a href="https://github.com/mxhm11cr/LinuxRunner">mxhm11cr/LinuxRunner</a> |
-| Kotlin | 1 | ▋ | 26 | #16 <a href="https://github.com/c10udburst-discord/aliucord-plugins">c10udburst-discord/aliucord-plugins</a> |
+| Kotlin | 1 | ▋ | 27 | #16 <a href="https://github.com/c10udburst-discord/aliucord-plugins">c10udburst-discord/aliucord-plugins</a> |
 | C# | 1 | ▋ | 19 | #19 <a href="https://github.com/Dragon-0609/Yuki-Theme">Dragon-0609/Yuki-Theme</a> |
 | Vim Script | 1 | ▋ | 19 | #20 <a href="https://github.com/vbauerster/dotfiles">vbauerster/dotfiles</a> |
 | MQL5 | 1 | ▋ | 13 | #30 <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot">mad808/Gold-Scalper-mt5-Bot</a> |
@@ -762,7 +762,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 4 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 4 stars; 149 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 105 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

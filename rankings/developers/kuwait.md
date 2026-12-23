@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 568</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 571</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/hashemi"><img src="https://avatars.githubusercontent.com/u/5494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hashemi"><b>Ahmad Alhashemi</b></a><br><sub>&#64;hashemi</sub></td>
-<td align="right"><b>109</b></td>
+<td align="right"><b>108</b></td>
 <td align="right">57</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/mohammedgmgn"><img src="https://avatars.githubusercontent.com/u/17784553?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohammedgmgn"><b>Mohammed Abdullah</b></a><br><sub>&#64;mohammedgmgn</sub></td>
-<td align="right"><b>91</b></td>
+<td align="right"><b>90</b></td>
 <td align="right">108</td>
 <td><sub>Kuwait</sub></td>
 </tr>
@@ -299,7 +299,7 @@
 <td align="right">40</td>
 <td><a href="https://github.com/careless10"><img src="https://avatars.githubusercontent.com/u/3756021?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/careless10"><b>Menawer</b></a><br><sub>&#64;careless10</sub></td>
 <td align="right"><b>45</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><sub>Kuwait</sub></td>
 </tr>
 <tr>
@@ -1084,9 +1084,9 @@
 | 442 | [Alamenium](https://github.com/alamenium) <sub>&#64;alamenium</sub> | **2** | 28 | <sub>Kuwait</sub> |
 | 443 | [Murtaza Haveliwala](https://github.com/murtazahaveliwala) <sub>&#64;murtazahaveliwala</sub> | **2** | 28 | <sub>Kuwait</sub> |
 | 444 | [Eslam Talaat Abdelnaiem Mahmoud](https://github.com/eslamtalaat74) <sub>&#64;eslamtalaat74</sub> | **2** | 27 | <sub>Kuwait</sub> |
-| 445 | [CuTe&#95;PsYcHo&#95;110](https://github.com/CuTePsYcHo110) <sub>&#64;CuTePsYcHo110</sub> | **2** | 25 | <sub>Kuwait</sub> |
-| 446 | [Noha Hassan](https://github.com/nohahassan64) <sub>&#64;nohahassan64</sub> | **2** | 25 | <sub>Kuwait</sub> |
-| 447 | [Asem Abdelal](https://github.com/asemabdelall) <sub>&#64;asemabdelall</sub> | **2** | 24 | <sub>KUWAIT</sub> |
+| 445 | [Asem Abdelal](https://github.com/asemabdelall) <sub>&#64;asemabdelall</sub> | **2** | 25 | <sub>KUWAIT</sub> |
+| 446 | [CuTe&#95;PsYcHo&#95;110](https://github.com/CuTePsYcHo110) <sub>&#64;CuTePsYcHo110</sub> | **2** | 25 | <sub>Kuwait</sub> |
+| 447 | [Noha Hassan](https://github.com/nohahassan64) <sub>&#64;nohahassan64</sub> | **2** | 25 | <sub>Kuwait</sub> |
 | 448 | [Ibrahim AlQattan](https://github.com/sudochamp) <sub>&#64;sudochamp</sub> | **2** | 23 | <sub>Kuwait</sub> |
 | 449 | [Hassan](https://github.com/HassanAbdallah05) <sub>&#64;HassanAbdallah05</sub> | **2** | 22 | <sub>Kuwait</sub> |
 | 450 | [amaher.developer](https://github.com/amaher-developer) <sub>&#64;amaher-developer</sub> | **2** | 19 | <sub>Kuwait</sub> |
@@ -1567,7 +1567,7 @@
 | 909 | [woofs coin](https://github.com/woofscoin) <sub>&#64;woofscoin</sub> | **1** | 0 | <sub>kuwait</sub> |
 | 910 | [Ahmed](https://github.com/xtacyeffects) <sub>&#64;xtacyeffects</sub> | **1** | 0 | <sub>Kuwait</sub> |
 | 911 | [Zak Ali](https://github.com/zak965) <sub>&#64;zak965</sub> | **1** | 0 | <sub>Kuwait</sub> |
-| 912 | [Karthik Ramadoss](https://github.com/karthik-ramadoss) <sub>&#64;karthik-ramadoss</sub> | **0** | 534 | <sub>Kuwait</sub> |
+| 912 | [Karthik Ramadoss](https://github.com/karthik-ramadoss) <sub>&#64;karthik-ramadoss</sub> | **0** | 535 | <sub>Kuwait</sub> |
 | 913 | [Mohamed Maghrabi](https://github.com/MohamedMaghrby) <sub>&#64;MohamedMaghrby</sub> | **0** | 475 | <sub>Kuwait</sub> |
 | 914 | [tareq](https://github.com/tareqsultan) <sub>&#64;tareqsultan</sub> | **0** | 135 | <sub>kuwait</sub> |
 | 915 | [Yousuf](https://github.com/yousuf1sg) <sub>&#64;yousuf1sg</sub> | **0** | 97 | <sub>Kuwait</sub> |

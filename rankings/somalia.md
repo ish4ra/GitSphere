@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 677</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 682</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;13&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SO.json">JSON</a>
 
 </div>
 
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/soplang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/soplang/soplang"><b>soplang/soplang</b></a><br><sub>The Somali Programming Language.</sub></td>
-<td align="right"><b>233</b></td>
+<td align="right"><b>234</b></td>
 <td align="right">62</td>
 <td>Rust</td>
 </tr>
@@ -318,31 +318,31 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/dugsiiyeinc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dugsiiyeinc/dugsiiye-skills"><b>dugsiiyeinc/dugsiiye-skills</b></a><br><sub>AI Skills built for Somalis.</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/Mohamedali678.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamedali678/crypto-wallet"><b>Mohamedali678/crypto-wallet</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/madeinsomalia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/madeinsomalia/noConsole"><b>madeinsomalia/noConsole</b></a><br><sub>A VS Code extension that removes primary console statements (log, error, warn, info, debug, trace) from your code with…</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/omartood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omartood/sophone"><b>omartood/sophone</b></a><br><sub>Somalia (+252) phone validator, formatter, and operator guesser. Library + CLI.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/dugsiiyeinc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dugsiiyeinc/dugsiiye-skills"><b>dugsiiyeinc/dugsiiye-skills</b></a><br><sub>AI Skills built for Somalis.</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -733,11 +733,11 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 280 | #17 <a href="https://github.com/ahmedibra28/MERN-Stack-Boilerplate">ahmedibra28/MERN-Stack-Boilerplate</a> |
-| No language detected | 17 | ███████▏ | 590 | #5 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
+| No language detected | 17 | ███████▏ | 591 | #5 <a href="https://github.com/Abdinajibahmed/MadCam---Termux-Hack-Front-camera-by-Sending-link">Abdinajibahmed/MadCam---Termux-Hack-Fro…</a> |
 | Python | 16 | ██████▊ | 787 | #1 <a href="https://github.com/Cabdulahi/pish">Cabdulahi/pish</a> |
 | TypeScript | 11 | ████▋ | 273 | #15 <a href="https://github.com/ahmedibra28/NEXTjs-boilerplate">ahmedibra28/NEXTjs-boilerplate</a> |
 | Dart | 11 | ████▋ | 160 | #20 <a href="https://github.com/BigO-Moha/Telegram-DropperRat">BigO-Moha/Telegram-DropperRat</a> |
-| Rust | 9 | ███▊ | 561 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
+| Rust | 9 | ███▊ | 562 | #3 <a href="https://github.com/soplang/soplang">soplang/soplang</a> |
 | Jupyter Notebook | 4 | █▋ | 408 | #4 <a href="https://github.com/somastllc/Jun-ds-ml-bootcamp-2026">somastllc/Jun-ds-ml-bootcamp-2026</a> |
 | HTML | 4 | █▋ | 35 | #67 <a href="https://github.com/khalidhussein957/Header">khalidhussein957/Header</a> |
 | PHP | 3 | █▎ | 267 | #2 <a href="https://github.com/rgranadino/mage2_vagrant">rgranadino/mage2&#95;vagrant</a> |

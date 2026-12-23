@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 889</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 893</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><img src="https://github.com/akornor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akornor/playlistor"><b>akornor/playlistor</b></a><br><sub>🎶Apple Music ↔️ Spotify playlist convertor.</sub></td>
-<td align="right"><b>676</b></td>
+<td align="right"><b>675</b></td>
 <td align="right">50</td>
 <td>Python</td>
 </tr>
@@ -101,17 +101,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp"><b>heyOnuoha/Free-Fintech-Engineering-Bootcamp</b></a><br><sub>Free learning materials on Fintech Engineering!</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">39</td>
-<td>—</td>
+<td><img src="https://github.com/bernardassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernardassan/awesome-neovim"><b>bernardassan/awesome-neovim</b></a><br><sub>Awesome Configurations for C/C++, Zig, Rust, Python, Shell, Web and Lua development in NeoVim</sub></td>
+<td align="right"><b>247</b></td>
+<td align="right">141</td>
+<td>Lua</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><img src="https://github.com/bernardassan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bernardassan/awesome-neovim"><b>bernardassan/awesome-neovim</b></a><br><sub>Awesome Configurations for C/C++, Zig, Rust, Python, Shell, Web and Lua development in NeoVim</sub></td>
+<td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp"><b>heyOnuoha/Free-Fintech-Engineering-Bootcamp</b></a><br><sub>Free learning materials on Fintech Engineering!</sub></td>
 <td align="right"><b>247</b></td>
-<td align="right">143</td>
-<td>Lua</td>
+<td align="right">39</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">14</td>
@@ -736,7 +736,7 @@
 | Dart | 14 | ███████▌ | 2.2k | #4 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
 | TypeScript | 12 | ██████▍ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
 | PHP | 11 | █████▉ | 1.5k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
-| No language detected | 8 | ████▎ | 893 | #12 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
+| No language detected | 8 | ████▎ | 892 | #13 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Python | 7 | ███▊ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
 | Java | 7 | ███▊ | 828 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
 | Rust | 6 | ███▎ | 918 | #18 <a href="https://github.com/catherineonline1987/accountedge">catherineonline1987/accountedge</a> |
@@ -746,7 +746,7 @@
 | HTML | 2 | █▏ | 181 | #39 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | C# | 2 | █▏ | 180 | #35 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
 | Jupyter Notebook | 2 | █▏ | 149 | #43 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
-| Lua | 1 | ▌ | 247 | #13 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
+| Lua | 1 | ▌ | 247 | #12 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
 | Shell | 1 | ▌ | 90 | #55 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
 | Crystal | 1 | ▌ | 57 | #76 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |
 | HCL | 1 | ▌ | 53 | #84 <a href="https://github.com/NanaGyamfiPrempeh30/k8s-devsecops">NanaGyamfiPrempeh30/k8s-devsecops</a> |

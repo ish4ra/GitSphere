@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 799</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -817,24 +817,24 @@
 | 183 | [Chingiz Mammadov](https://github.com/chz) <sub>&#64;chz</sub> | **53** | 109 | <sub>Azerbaijan, Baku</sub> |
 | 184 | [Sabuhi Sariyev](https://github.com/Prestgg1) <sub>&#64;Prestgg1</sub> | **53** | 68 | <sub>Azerbaijan</sub> |
 | 185 | [Narmin Shivakhanova](https://github.com/NarminSH) <sub>&#64;NarminSH</sub> | **53** | 15 | <sub>Baku, Azerbaijan</sub> |
-| 186 | [Ibrahim](https://github.com/Shah114) <sub>&#64;Shah114</sub> | **52** | 63 | <sub>Baku, Azerbaijan</sub> |
-| 187 | [Nasib Mammadov](https://github.com/mr-crodo) <sub>&#64;mr-crodo</sub> | **52** | 60 | <sub>Baku Azerbaijan</sub> |
-| 188 | [Diana](https://github.com/DianaBabayeva03) <sub>&#64;DianaBabayeva03</sub> | **52** | 46 | <sub>Sumgait, Azerbaijan</sub> |
-| 189 | [niyazidageek](https://github.com/niyazidageek) <sub>&#64;niyazidageek</sub> | **52** | 39 | <sub>Baku, Azerbaijan</sub> |
-| 190 | [Yunis Huseynzade](https://github.com/yunisdev) <sub>&#64;yunisdev</sub> | **52** | 8 | <sub>Baku, Azerbaijan</sub> |
-| 191 | [Nicat](https://github.com/Nicat-dcw) <sub>&#64;Nicat-dcw</sub> | **51** | 90 | <sub>Baku, Azerbaijan</sub> |
+| 186 | [Nicat](https://github.com/Nicat-dcw) <sub>&#64;Nicat-dcw</sub> | **52** | 90 | <sub>Baku, Azerbaijan</sub> |
+| 187 | [Ibrahim](https://github.com/Shah114) <sub>&#64;Shah114</sub> | **52** | 63 | <sub>Baku, Azerbaijan</sub> |
+| 188 | [Nasib Mammadov](https://github.com/mr-crodo) <sub>&#64;mr-crodo</sub> | **52** | 60 | <sub>Baku Azerbaijan</sub> |
+| 189 | [Diana](https://github.com/DianaBabayeva03) <sub>&#64;DianaBabayeva03</sub> | **52** | 46 | <sub>Sumgait, Azerbaijan</sub> |
+| 190 | [niyazidageek](https://github.com/niyazidageek) <sub>&#64;niyazidageek</sub> | **52** | 39 | <sub>Baku, Azerbaijan</sub> |
+| 191 | [Yunis Huseynzade](https://github.com/yunisdev) <sub>&#64;yunisdev</sub> | **52** | 8 | <sub>Baku, Azerbaijan</sub> |
 | 192 | [Sabina Zeynalova](https://github.com/ZSabina88) <sub>&#64;ZSabina88</sub> | **51** | 39 | <sub>Baku Azerbaijan</sub> |
 | 193 | [Elmir Sultan](https://github.com/ElmirSultan) <sub>&#64;ElmirSultan</sub> | **51** | 38 | <sub>Baku,Azerbaijan</sub> |
 | 194 | [Hasanrza Hasanli](https://github.com/hasanrza888) <sub>&#64;hasanrza888</sub> | **51** | 35 | <sub>Azerbaijan Baku</sub> |
 | 195 | [Samir Rustamov](https://github.com/srustamov) <sub>&#64;srustamov</sub> | **51** | 26 | <sub>Baku , Azerbaijan</sub> |
-| 196 | [Vugar Familoglu](https://github.com/vugarfamiloglu) <sub>&#64;vugarfamiloglu</sub> | **50** | 91 | <sub>Azerbaijan, Baku</sub> |
-| 197 | [LunaUI](https://github.com/LunaValerie) <sub>&#64;LunaValerie</sub> | **50** | 87 | <sub>Azerbaycan</sub> |
-| 198 | [Sevil Rasulova](https://github.com/sevilledev) <sub>&#64;sevilledev</sub> | **50** | 42 | <sub>Baku, Azerbaijan</sub> |
-| 199 | [Tofig Amraslanov](https://github.com/tofigamraslanov) <sub>&#64;tofigamraslanov</sub> | **50** | 30 | <sub>Baku ,Azerbaijan</sub> |
-| 200 | [Minaya(Farzali) Aliyeva](https://github.com/Minayaff) <sub>&#64;Minayaff</sub> | **50** | 19 | <sub>Azerbaijan</sub> |
-| 201 | [Umid Guliyev](https://github.com/Lucifer25x) <sub>&#64;Lucifer25x</sub> | **50** | 14 | <sub>Azerbaijan</sub> |
-| 202 | [Adila](https://github.com/adilababayeva13) <sub>&#64;adilababayeva13</sub> | **50** | 10 | <sub>Baku , Azerbaijan</sub> |
-| 203 | [Tarlan Usubov](https://github.com/terlanusubov) <sub>&#64;terlanusubov</sub> | **50** | 2 | <sub>Baku, Azerbaijan</sub> |
+| 196 | [LunaUI](https://github.com/LunaValerie) <sub>&#64;LunaValerie</sub> | **50** | 87 | <sub>Azerbaycan</sub> |
+| 197 | [Sevil Rasulova](https://github.com/sevilledev) <sub>&#64;sevilledev</sub> | **50** | 42 | <sub>Baku, Azerbaijan</sub> |
+| 198 | [Tofig Amraslanov](https://github.com/tofigamraslanov) <sub>&#64;tofigamraslanov</sub> | **50** | 30 | <sub>Baku ,Azerbaijan</sub> |
+| 199 | [Minaya(Farzali) Aliyeva](https://github.com/Minayaff) <sub>&#64;Minayaff</sub> | **50** | 19 | <sub>Azerbaijan</sub> |
+| 200 | [Umid Guliyev](https://github.com/Lucifer25x) <sub>&#64;Lucifer25x</sub> | **50** | 14 | <sub>Azerbaijan</sub> |
+| 201 | [Adila](https://github.com/adilababayeva13) <sub>&#64;adilababayeva13</sub> | **50** | 10 | <sub>Baku , Azerbaijan</sub> |
+| 202 | [Tarlan Usubov](https://github.com/terlanusubov) <sub>&#64;terlanusubov</sub> | **50** | 2 | <sub>Baku, Azerbaijan</sub> |
+| 203 | [Vugar Familoglu](https://github.com/vugarfamiloglu) <sub>&#64;vugarfamiloglu</sub> | **49** | 91 | <sub>Azerbaijan, Baku</sub> |
 | 204 | [Fuad Aghazada](https://github.com/fuadaghazada) <sub>&#64;fuadaghazada</sub> | **49** | 44 | <sub>Baku, Azerbaijan</sub> |
 | 205 | [Turana Sultanli](https://github.com/turana1998) <sub>&#64;turana1998</sub> | **49** | 44 | <sub>Azerbaijan , Baku</sub> |
 | 206 | [Rashad Aliyev](https://github.com/alievinfo) <sub>&#64;alievinfo</sub> | **49** | 19 | <sub>Azerbaijan</sub> |
@@ -1669,7 +1669,7 @@
 | Baku | 494 | ████████ | #2 <a href="https://github.com/eldarlrd">&#64;eldarlrd</a> |
 | Baku Azerbaijan | 27 | ▍ | #54 <a href="https://github.com/sabuhish">&#64;sabuhish</a> |
 | Azerbaijan Baku | 20 | ▍ | #4 <a href="https://github.com/qafaraz">&#64;qafaraz</a> |
-| Sumgait | 8 | ▏ | #188 <a href="https://github.com/DianaBabayeva03">&#64;DianaBabayeva03</a> |
+| Sumgait | 8 | ▏ | #189 <a href="https://github.com/DianaBabayeva03">&#64;DianaBabayeva03</a> |
 | Azerbaycan | 6 | ▏ | #156 <a href="https://github.com/rzayev-808">&#64;rzayev-808</a> |
 | Sumqayit | 3 | ▏ | #207 <a href="https://github.com/Zohrab039">&#64;Zohrab039</a> |
 

@@ -124,7 +124,7 @@
 <td align="right">15</td>
 <td><img src="https://github.com/jomvick.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jomvick/komet"><b>jomvick/komet</b></a><br><sub>Komet — native control plane for coding agents. One Rust binary drives Claude Code, Codex, Cursor, Copilot, Cline, Grok…</sub></td>
 <td align="right"><b>26</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td>Rust</td>
 </tr>
 <tr>

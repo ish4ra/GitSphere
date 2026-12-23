@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/thailand.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 891</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -529,14 +529,14 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/technyon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/technyon/nuki_hub"><b>technyon/nuki&#95;hub</b></a><br><sub>Use an ESP32 as a Hub between a NUKI Lock and your smarthome.</sub></td>
-<td align="right"><b>764</b></td>
+<td align="right"><b>763</b></td>
 <td align="right">63</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/beamivalice.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/beamivalice/sushi"><b>beamivalice/sushi</b></a><br><sub>Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning te…</sub></td>
-<td align="right"><b>745</b></td>
+<td align="right"><b>750</b></td>
 <td align="right">84</td>
 <td>Zig</td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/titipata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/titipata/pubmed_parser"><b>titipata/pubmed&#95;parser</b></a><br><sub>:clipboard: A Python Parser for PubMed Open-Access XML Subset and MEDLINE XML Dataset</sub></td>
 <td align="right"><b>740</b></td>
-<td align="right">181</td>
+<td align="right">180</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -753,7 +753,7 @@
 | Game Maker Language | 1 | ▌ | 1.5k | #38 <a href="https://github.com/Ttanasart-pt/Pixel-Composer">Ttanasart-pt/Pixel-Composer</a> |
 | Elixir | 1 | ▌ | 1.3k | #43 <a href="https://github.com/riverrun/comeonin">riverrun/comeonin</a> |
 | Ruby | 1 | ▌ | 1.1k | #49 <a href="https://github.com/james2m/seedbank">james2m/seedbank</a> |
-| Zig | 1 | ▌ | 745 | #74 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
+| Zig | 1 | ▌ | 750 | #74 <a href="https://github.com/beamivalice/sushi">beamivalice/sushi</a> |
 | C | 1 | ▌ | 646 | #86 <a href="https://github.com/DevL0rd/SkyNX">DevL0rd/SkyNX</a> |
 
 </details>

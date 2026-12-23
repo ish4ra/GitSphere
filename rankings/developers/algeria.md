@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 920</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 926</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/yasserbdj96"><img src="https://avatars.githubusercontent.com/u/24677945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasserbdj96"><b>Boudjada Yasser</b></a><br><sub>&#64;yasserbdj96</sub></td>
-<td align="right"><b>1,156</b></td>
+<td align="right"><b>1,159</b></td>
 <td align="right">36</td>
 <td><sub>Jijel, Algeria</sub></td>
 </tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Hamza5"><img src="https://avatars.githubusercontent.com/u/7011111?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hamza5"><b>Hamza Abbad</b></a><br><sub>&#64;Hamza5</sub></td>
-<td align="right"><b>748</b></td>
+<td align="right"><b>745</b></td>
 <td align="right">42</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/WALID1618Y"><img src="https://avatars.githubusercontent.com/u/94389801?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WALID1618Y"><b>dedsec</b></a><br><sub>&#64;WALID1618Y</sub></td>
-<td align="right"><b>309</b></td>
+<td align="right"><b>310</b></td>
 <td align="right">5</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -785,7 +785,7 @@
 | 151 | [Nassima Chelik](https://github.com/Chelik-Nassima) <sub>&#64;Chelik-Nassima</sub> | **110** | 6 | <sub>Algeria, Tiaret</sub> |
 | 152 | [Oussama Messabih](https://github.com/th3happybit) <sub>&#64;th3happybit</sub> | **109** | 80 | <sub>Algeria</sub> |
 | 153 | [Ali BOUZENA](https://github.com/bouzenaali) <sub>&#64;bouzenaali</sub> | **109** | 60 | <sub>Bejaia, Algeria</sub> |
-| 154 | [bcx](https://github.com/Amine-bc) <sub>&#64;Amine-bc</sub> | **108** | 14 | <sub>Algiers, Algeria</sub> |
+| 154 | [bcx](https://github.com/Amine-bc) <sub>&#64;Amine-bc</sub> | **109** | 14 | <sub>Algiers, Algeria</sub> |
 | 155 | [Abdessamed Britah](https://github.com/abdessamed-britah) <sub>&#64;abdessamed-britah</sub> | **107** | 13 | <sub>Algeria</sub> |
 | 156 | [Abdelouahab Djoudi](https://github.com/djoudi) <sub>&#64;djoudi</sub> | **106** | 1,078 | <sub>Alger Algeria</sub> |
 | 157 | [Zakaria](https://github.com/zaki031) <sub>&#64;zaki031</sub> | **106** | 21 | <sub>Oran, Algeria</sub> |
@@ -842,9 +842,9 @@
 | 208 | [Ultrasdzcoder](https://github.com/udc2020) <sub>&#64;udc2020</sub> | **83** | 67 | <sub>algeria</sub> |
 | 209 | [FELLAH Abdelnour](https://github.com/abdelnour13) <sub>&#64;abdelnour13</sub> | **83** | 15 | <sub>Mostaganem,Algeria.</sub> |
 | 210 | [pixel2175](https://github.com/pixel2175) <sub>&#64;pixel2175</sub> | **82** | 25 | <sub>Blida, Algeria</sub> |
-| 211 | [dashi](https://github.com/1hachem) <sub>&#64;1hachem</sub> | **81** | 30 | <sub>Algiers, Algeria</sub> |
-| 212 | [Younes Hellalet](https://github.com/Kind-Unes) <sub>&#64;Kind-Unes</sub> | **81** | 24 | <sub>Algiers, Algeria</sub> |
-| 213 | [Mehdi Abdelaziz Rahal](https://github.com/Mehdi-Rh) <sub>&#64;Mehdi-Rh</sub> | **80** | 102 | <sub>Algeria</sub> |
+| 211 | [Mehdi Abdelaziz Rahal](https://github.com/Mehdi-Rh) <sub>&#64;Mehdi-Rh</sub> | **81** | 102 | <sub>Algeria</sub> |
+| 212 | [dashi](https://github.com/1hachem) <sub>&#64;1hachem</sub> | **81** | 30 | <sub>Algiers, Algeria</sub> |
+| 213 | [Younes Hellalet](https://github.com/Kind-Unes) <sub>&#64;Kind-Unes</sub> | **81** | 24 | <sub>Algiers, Algeria</sub> |
 | 214 | [Nada-Iftene](https://github.com/Nada-Iftene) <sub>&#64;Nada-Iftene</sub> | **80** | 57 | <sub>Oran,Algeria</sub> |
 | 215 | [Quanoom](https://github.com/Quanoom) <sub>&#64;Quanoom</sub> | **80** | 21 | <sub>Oran, Algeria</sub> |
 | 216 | [BENDJELLOUL&#95;Anes](https://github.com/anes-bendjelloul) <sub>&#64;anes-bendjelloul</sub> | **80** | 3 | <sub>El Harrach, Algiers, Algeria</sub> |

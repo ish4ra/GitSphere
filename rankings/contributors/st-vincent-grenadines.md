@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;851 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;850 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VC.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>16 Dec 2025</b> to <b>16 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>23 Dec 2025</b> to <b>23 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,7 +27,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/2Remus"><img src="https://avatars.githubusercontent.com/u/180607482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/2Remus"><b>human#23416</b></a><br><sub>&#64;2Remus · 3 followers</sub></td>
-<td align="right"><b>293</b></td>
+<td align="right"><b>292</b></td>
 <td align="right">270</td>
 <td align="right">3</td>
 <td align="right">0</td>

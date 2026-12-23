@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 545</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 547</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -388,31 +388,31 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/nuxt-genie"><b>Eckhardt-D/nuxt-genie</b></a><br><sub>Experiments with LLMs, RAG and Agents to generate Nuxt code from the CLI.</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><img src="https://github.com/yazoink.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazoink/nixos"><b>yazoink/nixos</b></a> <sub>archived</sub><br><sub>My NixOS desktop configs</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">0</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><img src="https://github.com/evertvorster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evertvorster/dynamic-power-daemon"><b>evertvorster/dynamic-power-daemon</b></a><br><sub>Power daemon that varies system performance level with load.</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><img src="https://github.com/Lucas-Erkana.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lucas-Erkana/Catalog-Ruby-Group-Capstone"><b>Lucas-Erkana/Catalog-Ruby-Group-Capstone</b></a><br><sub>A console Ruby application built with a team of three. It allows users to store musics, books, and games and the data i…</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">2</td>
 <td>Ruby</td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><img src="https://github.com/Eckhardt-D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eckhardt-D/nuxt-genie"><b>Eckhardt-D/nuxt-genie</b></a><br><sub>Experiments with LLMs, RAG and Agents to generate Nuxt code from the CLI.</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 18 | ████████ | 244 | #19 <a href="https://github.com/Eckhardt-D/nuxt-fire-auth">Eckhardt-D/nuxt-fire-auth</a> |
-| TypeScript | 16 | ███████▏ | 229 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
+| TypeScript | 16 | ███████▏ | 228 | #8 <a href="https://github.com/Eckhardt-D/nuxt3-todo">Eckhardt-D/nuxt3-todo</a> |
 | Python | 12 | █████▍ | 615 | #2 <a href="https://github.com/longsizhuo/BossZhiPin_Job_Search">longsizhuo/BossZhiPin&#95;Job&#95;Search</a> |
 | Ruby | 10 | ████▌ | 81 | #45 <a href="https://github.com/Lucas-Erkana/Blog_App">Lucas-Erkana/Blog&#95;App</a> |
 | HTML | 8 | ███▌ | 245 | #5 <a href="https://github.com/vanwykstransfersandtours-hash/fnm-node-manager">vanwykstransfersandtours-hash/fnm-node-…</a> |
@@ -748,7 +748,7 @@
 | Go | 1 | ▌ | 176 | #3 <a href="https://github.com/dolotech/Texas-Hold-em-Poker">dolotech/Texas-Hold-em-Poker</a> |
 | C | 1 | ▌ | 35 | #18 <a href="https://github.com/rigred/BattlefieldRespawn">rigred/BattlefieldRespawn</a> |
 | Lua | 1 | ▌ | 19 | #32 <a href="https://github.com/MrDwarf7/lazyjui.nvim">MrDwarf7/lazyjui.nvim</a> |
-| Nix | 1 | ▌ | 11 | #54 <a href="https://github.com/yazoink/nixos">yazoink/nixos</a> |
+| Nix | 1 | ▌ | 11 | #53 <a href="https://github.com/yazoink/nixos">yazoink/nixos</a> |
 
 </details>
 

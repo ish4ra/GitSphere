@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cuba.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 831</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><img src="https://github.com/UserZero075.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/UserZero075/Business-Management-Dashboard"><b>UserZero075/Business-Management-Dashboard</b></a><br><sub>DevFast Manager is an open-source business management platform for small teams and startups. It allows you to manage pr…</sub></td>
 <td align="right"><b>31</b></td>
-<td align="right">19</td>
+<td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -433,7 +433,7 @@
 <td><img src="https://github.com/matcom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matcom/hulk"><b>matcom/hulk</b></a><br><sub>Reference definition for the HULK language.</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">4</td>
-<td>Python</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -728,21 +728,21 @@
 ## 🧩 By language
 
 <details>
-<summary><b>20 languages</b> — led by Python (27 repositories)</summary>
+<summary><b>20 languages</b> — led by Python (26 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 27 | ████████ | 1.1k | #4 <a href="https://github.com/gia-uh/autogoal">gia-uh/autogoal</a> |
-| Shell | 8 | ██▍ | 313 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
+| Python | 26 | ████████ | 1.1k | #4 <a href="https://github.com/gia-uh/autogoal">gia-uh/autogoal</a> |
+| Shell | 8 | ██▌ | 313 | #7 <a href="https://github.com/geobarrod/KDE-Services">geobarrod/KDE-Services</a> |
 | TypeScript | 7 | ██▏ | 198 | #22 <a href="https://github.com/PushoDev/proyecto-inventario">PushoDev/proyecto-inventario</a> |
 | JavaScript | 7 | ██▏ | 196 | #28 <a href="https://github.com/isaacvr/coding">isaacvr/coding</a> |
-| No language detected | 6 | █▊ | 427 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
-| Dart | 6 | █▊ | 180 | #25 <a href="https://github.com/todo-devs/todo_v1">todo-devs/todo&#95;v1</a> |
+| No language detected | 6 | █▉ | 427 | #5 <a href="https://github.com/cuban-opensourcers/cuban-opensource">cuban-opensourcers/cuban-opensource</a> |
+| Dart | 6 | █▉ | 180 | #25 <a href="https://github.com/todo-devs/todo_v1">todo-devs/todo&#95;v1</a> |
 | C++ | 5 | █▌ | 788 | #1 <a href="https://github.com/swl-x/MystiQ">swl-x/MystiQ</a> |
 | Rust | 5 | █▌ | 580 | #3 <a href="https://github.com/sdleffler/tarpit-rs">sdleffler/tarpit-rs</a> |
 | C# | 5 | █▌ | 183 | #11 <a href="https://github.com/matcom/programming">matcom/programming</a> |
 | Java | 5 | █▌ | 139 | #19 <a href="https://github.com/thunderbit/thunderbit">thunderbit/thunderbit</a> |
-| HTML | 3 | ▉ | 387 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
+| HTML | 4 | █▎ | 410 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
 | PHP | 3 | ▉ | 104 | #15 <a href="https://github.com/stdevPavelmc/FAASGS">stdevPavelmc/FAASGS</a> |
 | CSS | 3 | ▉ | 82 | #26 <a href="https://github.com/matcom/moogle">matcom/moogle</a> |
 | TeX | 2 | ▋ | 80 | #23 <a href="https://github.com/matcom/dm">matcom/dm</a> |

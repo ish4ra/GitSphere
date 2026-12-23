@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 811</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 814</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;126k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;15&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;126k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KZ.json">JSON</a>
 
 </div>
 
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-permissions"><b>icerockdev/moko-permissions</b></a><br><sub>Runtime permissions controls for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
-<td align="right"><b>660</b></td>
+<td align="right"><b>659</b></td>
 <td align="right">62</td>
 <td>Kotlin</td>
 </tr>
@@ -563,10 +563,10 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/freeshooter"><b>henrypp/freeshooter</b></a><br><sub>This is old-school tool for taking screenshots without bloatware features, simple as life, light as air (same as my oth…</sub></td>
-<td align="right"><b>246</b></td>
-<td align="right">39</td>
-<td>C</td>
+<td><img src="https://github.com/tensorforger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tensorforger/ComfyUI-Steppe"><b>tensorforger/ComfyUI-Steppe</b></a><br><sub>Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image laten…</sub></td>
+<td align="right"><b>252</b></td>
+<td align="right">20</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -577,59 +577,59 @@
 </tr>
 <tr>
 <td align="right">80</td>
+<td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/freeshooter"><b>henrypp/freeshooter</b></a><br><sub>This is old-school tool for taking screenshots without bloatware features, simple as life, light as air (same as my oth…</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">39</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">81</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/moko-geo"><b>icerockdev/moko-geo</b></a><br><sub>Geolocation access for mobile (android &amp; ios) Kotlin Multiplatform development</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">21</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/tulskiy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tulskiy/jkeymaster"><b>tulskiy/jkeymaster</b></a><br><sub>A library for registering global hotkeys in java with JNA. The goal is to support X11-based platforms, Windows and MacO…</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">48</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Jurager.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jurager/teams"><b>Jurager/teams</b></a><br><sub>Laravel package for managing teams and user permissions.</sub></td>
 <td align="right"><b>242</b></td>
 <td align="right">31</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/almassapargali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/almassapargali/LocationPicker"><b>almassapargali/LocationPicker</b></a><br><sub>iOS location picker view controller</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">83</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/AnourValar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AnourValar/office"><b>AnourValar/office</b></a><br><sub>Generate Excel, Word, PDF</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">22</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/tokkozhin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tokkozhin/react-native-qrcode-styled"><b>tokkozhin/react-native-qrcode-styled</b></a><br><sub>Fully customizable QR Codes generator for React Native</sub></td>
 <td align="right"><b>238</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/binchik.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/binchik/SubscriptionPrompt"><b>binchik/SubscriptionPrompt</b></a><br><sub>Subscription View Controller like the Tinder uses</sub></td>
 <td align="right"><b>237</b></td>
 <td align="right">17</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/tensorforger.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tensorforger/ComfyUI-Steppe"><b>tensorforger/ComfyUI-Steppe</b></a><br><sub>Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image laten…</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">19</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">88</td>
@@ -675,17 +675,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/ZhymabekRoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhymabekRoman/Exagear-For-Termux"><b>ZhymabekRoman/Exagear-For-Termux</b></a><br><sub>Non official modified version of Exagear for Termux and proot based environemnts - Anlinux, AndroNix, UserLand and etc.…</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">17</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/termi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/termi/es6-transpiler"><b>termi/es6-transpiler</b></a><br><sub>Tomorrow&#39;s JavaScript syntax today</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><img src="https://github.com/ZhymabekRoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhymabekRoman/Exagear-For-Termux"><b>ZhymabekRoman/Exagear-For-Termux</b></a><br><sub>Non official modified version of Exagear for Termux and proot based environemnts - Anlinux, AndroNix, UserLand and etc.…</sub></td>
-<td align="right"><b>215</b></td>
-<td align="right">17</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">96</td>

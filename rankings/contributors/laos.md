@@ -170,18 +170,18 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/KT246"><img src="https://avatars.githubusercontent.com/u/111239192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KT246"><b>khamtay kongmanh</b></a><br><sub>&#64;KT246 · 3 followers</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">202</td>
+<td><a href="https://github.com/nirankoon"><img src="https://avatars.githubusercontent.com/u/2618132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirankoon"><b>nirankoon</b></a><br><sub>&#64;nirankoon · 8 followers</sub></td>
+<td align="right"><b>211</b></td>
+<td align="right">208</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/nirankoon"><img src="https://avatars.githubusercontent.com/u/2618132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nirankoon"><b>nirankoon</b></a><br><sub>&#64;nirankoon · 8 followers</sub></td>
-<td align="right"><b>211</b></td>
-<td align="right">208</td>
+<td><a href="https://github.com/KT246"><img src="https://avatars.githubusercontent.com/u/111239192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KT246"><b>khamtay kongmanh</b></a><br><sub>&#64;KT246 · 3 followers</sub></td>
+<td align="right"><b>210</b></td>
+<td align="right">199</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

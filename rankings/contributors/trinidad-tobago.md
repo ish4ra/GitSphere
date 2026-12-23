@@ -54,10 +54,10 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/snorkpete"><img src="https://avatars.githubusercontent.com/u/1041493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snorkpete"><b>Kion Stephen</b></a><br><sub>&#64;snorkpete · 4 followers</sub></td>
-<td align="right"><b>1,485</b></td>
-<td align="right">1,473</td>
-<td align="right">8</td>
-<td align="right">1</td>
+<td align="right"><b>1,527</b></td>
+<td align="right">1,505</td>
+<td align="right">15</td>
+<td align="right">4</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -950,9 +950,9 @@
 | 114 | [Marcus Rodriguez](https://github.com/mrodriguez20020-tech) <sub>&#64;mrodriguez20020-tech</sub> | **29** | 11 | 11 | 5 | 0 |
 | 115 | [MelissaB](https://github.com/Melissa2482) <sub>&#64;Melissa2482</sub> | **28** | 21 | 0 | 0 | 0 |
 | 116 | [Nag Medida](https://github.com/nagwww) <sub>&#64;nagwww</sub> | **27** | 14 | 13 | 0 | 0 |
-| 117 | [R. Ezra Cooper](https://github.com/EzraRC) <sub>&#64;EzraRC</sub> | **26** | 18 | 0 | 0 | 0 |
-| 118 | [Raffy](https://github.com/YahShalom) <sub>&#64;YahShalom</sub> | **26** | 16 | 0 | 0 | 0 |
-| 119 | [Nkosi Lawrence](https://github.com/VocAddict) <sub>&#64;VocAddict</sub> | **26** | 1 | 2 | 0 | 16 |
+| 117 | [Nkosi Lawrence](https://github.com/VocAddict) <sub>&#64;VocAddict</sub> | **27** | 1 | 2 | 0 | 17 |
+| 118 | [R. Ezra Cooper](https://github.com/EzraRC) <sub>&#64;EzraRC</sub> | **26** | 18 | 0 | 0 | 0 |
+| 119 | [Raffy](https://github.com/YahShalom) <sub>&#64;YahShalom</sub> | **26** | 16 | 0 | 0 | 0 |
 | 120 | [Brandon L. S. James](https://github.com/kingjamestt) <sub>&#64;kingjamestt</sub> | **25** | 23 | 0 | 0 | 0 |
 | 121 | [Heagan](https://github.com/heagandev) <sub>&#64;heagandev</sub> | **25** | 19 | 1 | 0 | 2 |
 | 122 | [Praeco Digital](https://github.com/PraecoDigital) <sub>&#64;PraecoDigital</sub> | **25** | 18 | 2 | 0 | 0 |
@@ -1222,7 +1222,7 @@
 | 6 | [Satyaan Daniel Maharaj](https://github.com/SatyaanM) <sub>&#64;SatyaanM</sub> | **24** | #90 |
 | 7 | [Rishi Latchmepersad](https://github.com/rishi-latchmepersad) <sub>&#64;rishi-latchmepersad</sub> | **21** | #14 |
 | 8 | [Ishika&#95;Gopie](https://github.com/IshikaGopie) <sub>&#64;IshikaGopie</sub> | **18** | #38 |
-| 9 | [Nkosi Lawrence](https://github.com/VocAddict) <sub>&#64;VocAddict</sub> | **16** | #119 |
+| 9 | [Nkosi Lawrence](https://github.com/VocAddict) <sub>&#64;VocAddict</sub> | **17** | #117 |
 | 10 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **15** | #5 |
 
 </details>

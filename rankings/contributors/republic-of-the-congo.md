@@ -278,7 +278,7 @@
 </tr>
 <tr>
 <td align="right">29</td>
-<td><a href="https://github.com/RICKOLLAS12"><img src="https://avatars.githubusercontent.com/u/192689209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RICKOLLAS12"><b>rick ollas</b></a><br><sub>&#64;RICKOLLAS12 · 8 followers</sub></td>
+<td><a href="https://github.com/RICKOLLAS12"><img src="https://avatars.githubusercontent.com/u/192689209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RICKOLLAS12"><b>rick ollas</b></a><br><sub>&#64;RICKOLLAS12 · 9 followers</sub></td>
 <td align="right"><b>368</b></td>
 <td align="right">354</td>
 <td align="right">5</td>
@@ -314,15 +314,6 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Djochrist"><img src="https://avatars.githubusercontent.com/u/162450948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djochrist"><b>Djochrist K</b></a><br><sub>&#64;Djochrist · 6 followers</sub></td>
-<td align="right"><b>350</b></td>
-<td align="right">300</td>
-<td align="right">5</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/sefimiakanda"><img src="https://avatars.githubusercontent.com/u/207738660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sefimiakanda"><b>Fidèle Miakanda</b></a><br><sub>&#64;sefimiakanda · 14 followers</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">312</td>
@@ -331,20 +322,29 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">34</td>
+<td><a href="https://github.com/IMANA47"><img src="https://avatars.githubusercontent.com/u/157699020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IMANA47"><b>Nsengimana François</b></a><br><sub>&#64;IMANA47 · 9 followers</sub></td>
+<td align="right"><b>346</b></td>
+<td align="right">309</td>
+<td align="right">3</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">35</td>
-<td><a href="https://github.com/formationWeb-Lus"><img src="https://avatars.githubusercontent.com/u/190994773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/formationWeb-Lus"><b>alexandre lusa</b></a><br><sub>&#64;formationWeb-Lus · 0 followers</sub></td>
-<td align="right"><b>342</b></td>
-<td align="right">304</td>
-<td align="right">1</td>
+<td><a href="https://github.com/Djochrist"><img src="https://avatars.githubusercontent.com/u/162450948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djochrist"><b>Djochrist K</b></a><br><sub>&#64;Djochrist · 6 followers</sub></td>
+<td align="right"><b>343</b></td>
+<td align="right">299</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/IMANA47"><img src="https://avatars.githubusercontent.com/u/157699020?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IMANA47"><b>Nsengimana François</b></a><br><sub>&#64;IMANA47 · 9 followers</sub></td>
-<td align="right"><b>339</b></td>
-<td align="right">301</td>
-<td align="right">3</td>
+<td><a href="https://github.com/formationWeb-Lus"><img src="https://avatars.githubusercontent.com/u/190994773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/formationWeb-Lus"><b>alexandre lusa</b></a><br><sub>&#64;formationWeb-Lus · 0 followers</sub></td>
+<td align="right"><b>337</b></td>
+<td align="right">300</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

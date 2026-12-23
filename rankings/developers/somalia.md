@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 677</sub></a> |
+| <a href="../somalia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 682</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/ahmed-moha"><img src="https://avatars.githubusercontent.com/u/73517024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahmed-moha"><b>Ahmed Mohamed Abdulkadir</b></a><br><sub>&#64;ahmed-moha</sub></td>
-<td align="right"><b>344</b></td>
+<td align="right"><b>345</b></td>
 <td align="right">48</td>
 <td><sub>Mogadishu, Somalia</sub></td>
 </tr>
@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/ENG-CJ"><img src="https://avatars.githubusercontent.com/u/77126546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENG-CJ"><b>Abdulrahman</b></a><br><sub>&#64;ENG-CJ</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">157</td>
-<td><sub>Mogdisho,banadir,somalia</sub></td>
+<td><a href="https://github.com/abdallasaidbigpartner-web"><img src="https://avatars.githubusercontent.com/u/258640985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallasaidbigpartner-web"><b>Abdalla Said Ahmed</b></a><br><sub>&#64;abdallasaidbigpartner-web</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">15</td>
+<td><sub>Mogadishu</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/abdallasaidbigpartner-web"><img src="https://avatars.githubusercontent.com/u/258640985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdallasaidbigpartner-web"><b>Abdalla Said Ahmed</b></a><br><sub>&#64;abdallasaidbigpartner-web</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">15</td>
-<td><sub>Mogadishu</sub></td>
+<td><a href="https://github.com/ENG-CJ"><img src="https://avatars.githubusercontent.com/u/77126546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ENG-CJ"><b>Abdulrahman</b></a><br><sub>&#64;ENG-CJ</sub></td>
+<td align="right"><b>107</b></td>
+<td align="right">157</td>
+<td><sub>Mogdisho,banadir,somalia</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -998,7 +998,7 @@
 | 356 | [Mohamed Aweys Iman](https://github.com/MaxamedAweis90) <sub>&#64;MaxamedAweis90</sub> | **6** | 61 | <sub>Mogadishu, Somalia</sub> |
 | 357 | [Abdirahman Abdulahi Mohamed](https://github.com/Elmi05) <sub>&#64;Elmi05</sub> | **6** | 51 | <sub>Somalia</sub> |
 | 358 | [Abdillahi Osman](https://github.com/Hajiabdi213) <sub>&#64;Hajiabdi213</sub> | **6** | 49 | <sub>Africa, Somalia</sub> |
-| 359 | [Lee Oswald](https://github.com/LeeOswald) <sub>&#64;LeeOswald</sub> | **6** | 45 | <sub>Somalia</sub> |
+| 359 | [Lee Oswald](https://github.com/LeeOswald) <sub>&#64;LeeOswald</sub> | **6** | 46 | <sub>Somalia</sub> |
 | 360 | [Jelle Hassan Ali](https://github.com/Jelle-Hassan-Ali) <sub>&#64;Jelle-Hassan-Ali</sub> | **6** | 37 | <sub>SOMALIA</sub> |
 | 361 | [Nimco Nuur](https://github.com/nimco-nuur) <sub>&#64;nimco-nuur</sub> | **6** | 37 | <sub>Mogadishu somalia</sub> |
 | 362 | [musab](https://github.com/Muscabbb) <sub>&#64;Muscabbb</sub> | **6** | 36 | <sub>Somalia</sub> |
@@ -1676,7 +1676,7 @@
 | Borama | 14 | ▍ | #42 <a href="https://github.com/xamdoo">&#64;xamdoo</a> |
 | Garowe | 10 | ▎ | #277 <a href="https://github.com/Moharooble">&#64;Moharooble</a> |
 | Mogadisho-Somalia | 8 | ▎ | #73 <a href="https://github.com/a4koshin">&#64;a4koshin</a> |
-| Mogdisho | 7 | ▎ | #22 <a href="https://github.com/ENG-CJ">&#64;ENG-CJ</a> |
+| Mogdisho | 7 | ▎ | #23 <a href="https://github.com/ENG-CJ">&#64;ENG-CJ</a> |
 | Somalia-Mogadishu | 6 | ▏ | #4 <a href="https://github.com/Sharmasheeno">&#64;Sharmasheeno</a> |
 | Mogadisho somalia | 6 | ▏ | #41 <a href="https://github.com/mupashirbare">&#64;mupashirbare</a> |
 | Bosaso | 6 | ▏ | #306 <a href="https://github.com/aisha-eliwad">&#64;aisha-eliwad</a> |

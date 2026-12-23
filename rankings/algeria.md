@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 920</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/algeria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 926</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><img src="https://github.com/x4nth055.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x4nth055/emotion-recognition-using-speech"><b>x4nth055/emotion-recognition-using-speech</b></a><br><sub>Building and training Speech Emotion Recognizer that predicts human emotions using Python, Sci-kit learn and Keras</sub></td>
-<td align="right"><b>688</b></td>
-<td align="right">249</td>
-<td>Python</td>
+<td><img src="https://github.com/WALID1618Y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WALID1618Y/GTA-V-android-PORT"><b>WALID1618Y/GTA-V-android-PORT</b></a></td>
+<td align="right"><b>689</b></td>
+<td align="right">111</td>
+<td>—</td>
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/WALID1618Y.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WALID1618Y/GTA-V-android-PORT"><b>WALID1618Y/GTA-V-android-PORT</b></a></td>
-<td align="right"><b>684</b></td>
-<td align="right">110</td>
-<td>—</td>
+<td><img src="https://github.com/x4nth055.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/x4nth055/emotion-recognition-using-speech"><b>x4nth055/emotion-recognition-using-speech</b></a><br><sub>Building and training Speech Emotion Recognizer that predicts human emotions using Python, Sci-kit learn and Keras</sub></td>
+<td align="right"><b>688</b></td>
+<td align="right">250</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/Khiro95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Khiro95/Awqat-Salaat"><b>Khiro95/Awqat-Salaat</b></a><br><sub>A simple Windows widget to show the time of the next prayer alongside a countdown on the taskbar.</sub></td>
-<td align="right"><b>248</b></td>
-<td align="right">26</td>
+<td align="right"><b>249</b></td>
+<td align="right">27</td>
 <td>C#</td>
 </tr>
 <tr>
@@ -355,7 +355,7 @@
 <td align="right">48</td>
 <td><img src="https://github.com/yasserbdj96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yasserbdj96/hiphp"><b>yasserbdj96/hiphp</b></a><br><sub>The BackDoor of HIPHP gives you the power to control websites based on PHP using HTTP/HTTPS protocol. By sending files,…</sub></td>
 <td align="right"><b>228</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -752,7 +752,7 @@
 | C | 1 | ▎ | 341 | #34 <a href="https://github.com/skuza-oss/downhill-revived">skuza-oss/downhill-revived</a> |
 | Pascal | 1 | ▎ | 319 | #37 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |
 | Rust | 1 | ▎ | 287 | #42 <a href="https://github.com/nferhat/fht-compositor">nferhat/fht-compositor</a> |
-| C# | 1 | ▎ | 248 | #45 <a href="https://github.com/Khiro95/Awqat-Salaat">Khiro95/Awqat-Salaat</a> |
+| C# | 1 | ▎ | 249 | #45 <a href="https://github.com/Khiro95/Awqat-Salaat">Khiro95/Awqat-Salaat</a> |
 | C++ | 1 | ▎ | 195 | #56 <a href="https://github.com/svoboda18/magiskboot">svoboda18/magiskboot</a> |
 | Solidity | 1 | ▎ | 167 | #67 <a href="https://github.com/kaymen99/aave-flashloan-arbitrage">kaymen99/aave-flashloan-arbitrage</a> |
 | Lua | 1 | ▎ | 146 | #77 <a href="https://github.com/bkader/Skada-WoTLK">bkader/Skada-WoTLK</a> |

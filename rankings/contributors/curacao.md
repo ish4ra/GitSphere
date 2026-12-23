@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>38</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CW.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>16 Dec 2025</b> to <b>16 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>23 Dec 2025</b> to <b>23 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,29 +27,29 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/BalusC"><img src="https://avatars.githubusercontent.com/u/173372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BalusC"><b>Bauke Scholtz</b></a><br><sub>&#64;BalusC · 447 followers</sub></td>
-<td align="right"><b>4,320</b></td>
-<td align="right">3,396</td>
-<td align="right">628</td>
-<td align="right">38</td>
-<td align="right">241</td>
+<td align="right"><b>4,395</b></td>
+<td align="right">3,448</td>
+<td align="right">636</td>
+<td align="right">44</td>
+<td align="right">250</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/kloostermanw"><img src="https://avatars.githubusercontent.com/u/50216197?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kloostermanw"><b>Wiebe</b></a><br><sub>&#64;kloostermanw · 2 followers</sub></td>
-<td align="right"><b>1,098</b></td>
-<td align="right">869</td>
-<td align="right">136</td>
+<td align="right"><b>1,135</b></td>
+<td align="right">896</td>
+<td align="right">143</td>
 <td align="right">1</td>
-<td align="right">79</td>
+<td align="right">82</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/JObersi10"><img src="https://avatars.githubusercontent.com/u/68297002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JObersi10"><b>JObersi10</b></a><br><sub>&#64;JObersi10 · 6 followers</sub></td>
-<td align="right"><b>748</b></td>
-<td align="right">636</td>
-<td align="right">88</td>
+<td align="right"><b>720</b></td>
+<td align="right">608</td>
+<td align="right">90</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -143,7 +143,7 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/rascoop"><img src="https://avatars.githubusercontent.com/u/276458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rascoop"><b>Richard Scoop</b></a><br><sub>&#64;rascoop · 33 followers</sub></td>
+<td><a href="https://github.com/rascoop"><img src="https://avatars.githubusercontent.com/u/276458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rascoop"><b>Richard Scoop</b></a><br><sub>&#64;rascoop · 32 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">12</td>
 <td align="right">0</td>
@@ -376,9 +376,9 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **628** | #1 |
-| 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **136** | #2 |
-| 🥉 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **88** | #3 |
+| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **636** | #1 |
+| 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **143** | #2 |
+| 🥉 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **90** | #3 |
 | 4 | [Mauro van der Gun](https://github.com/mvdgun) <sub>&#64;mvdgun</sub> | **7** | #15 |
 | 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **6** | #6 |
 | 6 | [Anibal Ojeda](https://github.com/anibalojeda) <sub>&#64;anibalojeda</sub> | **6** | #8 |
@@ -394,7 +394,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **38** | #1 |
+| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **44** | #1 |
 | 🥈 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **8** | #6 |
 | 🥉 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **1** | #2 |
 | 4 | [Dale Roger Cannegieter](https://github.com/dalecannegie-commits) <sub>&#64;dalecannegie-commits</sub> | **1** | #7 |
@@ -406,15 +406,14 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **241** | #1 |
-| 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **79** | #2 |
+| 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **250** | #1 |
+| 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **82** | #2 |
 | 🥉 | [schroef](https://github.com/schroef) <sub>&#64;schroef</sub> | **19** | #9 |
 | 4 | [Dale Roger Cannegieter](https://github.com/dalecannegie-commits) <sub>&#64;dalecannegie-commits</sub> | **11** | #7 |
 | 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **2** | #6 |
-| 6 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **1** | #3 |
-| 7 | [marc hoffman](https://github.com/dwarfland) <sub>&#64;dwarfland</sub> | **1** | #4 |
-| 8 | [Vlad Verheij](https://github.com/05v) <sub>&#64;05v</sub> | **1** | #18 |
-| 9 | [Joscelin Trouwborst](https://github.com/JoscTr) <sub>&#64;JoscTr</sub> | **1** | #33 |
+| 6 | [marc hoffman](https://github.com/dwarfland) <sub>&#64;dwarfland</sub> | **1** | #4 |
+| 7 | [Vlad Verheij](https://github.com/05v) <sub>&#64;05v</sub> | **1** | #18 |
+| 8 | [Joscelin Trouwborst](https://github.com/JoscTr) <sub>&#64;JoscTr</sub> | **1** | #33 |
 
 </details>
 

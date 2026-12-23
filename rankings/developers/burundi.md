@@ -1033,7 +1033,7 @@
 | 391 | [Amos NDAYIKEZA](https://github.com/amosndayikeza-dev) <sub>&#64;amosndayikeza-dev</sub> | **0** | 43 | <sub>Bujumbura,Burundi</sub> |
 | 392 | [Olivier Rukabo](https://github.com/olivierAsyst) <sub>&#64;olivierAsyst</sub> | **0** | 32 | <sub>Bujumbura</sub> |
 | 393 | [Muco Tresor](https://github.com/Muco-Tresor) <sub>&#64;Muco-Tresor</sub> | **0** | 25 | <sub>Bujumbura</sub> |
-| 394 | [Dobingar Vincent](https://github.com/VincentDobingar) <sub>&#64;VincentDobingar</sub> | **0** | 24 | <sub>Burundi</sub> |
+| 394 | [Dobingar Vincent](https://github.com/VincentDobingar) <sub>&#64;VincentDobingar</sub> | **0** | 23 | <sub>Burundi</sub> |
 | 395 | [Irankunda Steve](https://github.com/irankunda-Steve) <sub>&#64;irankunda-Steve</sub> | **0** | 21 | <sub>Burundi</sub> |
 | 396 | [NDIHOKUBWAYO Eric](https://github.com/CodeLearner2024) <sub>&#64;CodeLearner2024</sub> | **0** | 19 | <sub>Bujumbura, Burundi</sub> |
 | 397 | [Blaze RUMARIZA](https://github.com/BlazeRUMARIZA) <sub>&#64;BlazeRUMARIZA</sub> | **0** | 18 | <sub>Burundi</sub> |
@@ -1050,11 +1050,11 @@
 | 408 | [LucasTekno.dev](https://github.com/jeanluc-BIZIMANA) <sub>&#64;jeanluc-BIZIMANA</sub> | **0** | 10 | <sub>Burundi</sub> |
 | 409 | [mnk](https://github.com/JohnMikeBukuru) <sub>&#64;JohnMikeBukuru</sub> | **0** | 10 | <sub>BUJUMBURA</sub> |
 | 410 | [NAHABAKOMEYE Hypolithe](https://github.com/Hypolityhe) <sub>&#64;Hypolityhe</sub> | **0** | 9 | <sub>Burundi</sub> |
-| 411 | [Daniel Bireke](https://github.com/DanielBireke) <sub>&#64;DanielBireke</sub> | **0** | 8 | <sub>bujumbura</sub> |
-| 412 | [Dusabe JC](https://github.com/dusabe1) <sub>&#64;dusabe1</sub> | **0** | 8 | <sub>Bujumbura</sub> |
-| 413 | [gaudev](https://github.com/gaudev-pro) <sub>&#64;gaudev-pro</sub> | **0** | 8 | <sub>bujumbura</sub> |
-| 414 | [NDIKURIYO Willy](https://github.com/ndiwi2013) <sub>&#64;ndiwi2013</sub> | **0** | 8 | <sub>Burundi bujumbura</sub> |
-| 415 | [Anzoiid](https://github.com/Anzoiid) <sub>&#64;Anzoiid</sub> | **0** | 7 | <sub>Bujumbura/Burundi</sub> |
+| 411 | [Anzoiid](https://github.com/Anzoiid) <sub>&#64;Anzoiid</sub> | **0** | 8 | <sub>Bujumbura/Burundi</sub> |
+| 412 | [Daniel Bireke](https://github.com/DanielBireke) <sub>&#64;DanielBireke</sub> | **0** | 8 | <sub>bujumbura</sub> |
+| 413 | [Dusabe JC](https://github.com/dusabe1) <sub>&#64;dusabe1</sub> | **0** | 8 | <sub>Bujumbura</sub> |
+| 414 | [gaudev](https://github.com/gaudev-pro) <sub>&#64;gaudev-pro</sub> | **0** | 8 | <sub>bujumbura</sub> |
+| 415 | [NDIKURIYO Willy](https://github.com/ndiwi2013) <sub>&#64;ndiwi2013</sub> | **0** | 8 | <sub>Burundi bujumbura</sub> |
 | 416 | [CHERISSA ITERITEKA](https://github.com/cherissaiteriteka32-netizen) <sub>&#64;cherissaiteriteka32-netizen</sub> | **0** | 7 | <sub>Burundi</sub> |
 | 417 | [Eloge Muhimpundu](https://github.com/elogemuhimpundu) <sub>&#64;elogemuhimpundu</sub> | **0** | 7 | <sub>Bujumbura</sub> |
 | 418 | [epaDev](https://github.com/epa5) <sub>&#64;epa5</sub> | **0** | 7 | <sub>Bujumbura</sub> |

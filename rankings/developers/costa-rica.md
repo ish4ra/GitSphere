@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 834</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Klerith"><img src="https://avatars.githubusercontent.com/u/3438503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Klerith"><b>Fernando Herrera</b></a><br><sub>&#64;Klerith</sub></td>
-<td align="right"><b>15,669</b></td>
+<td align="right"><b>15,670</b></td>
 <td align="right">579</td>
 <td><sub>Costa Rica</sub></td>
 </tr>
@@ -775,11 +775,11 @@
 | 141 | [Isaac Ramirez](https://github.com/IsaacSNK) <sub>&#64;IsaacSNK</sub> | **38** | 62 | <sub>Costa Rica</sub> |
 | 142 | [R](https://github.com/rylexr) <sub>&#64;rylexr</sub> | **38** | 15 | <sub>Costa Rica</sub> |
 | 143 | [eduardosancho](https://github.com/eduardosancho) <sub>&#64;eduardosancho</sub> | **37** | 53 | <sub>Costa Rica</sub> |
-| 144 | [Josué Brenes](https://github.com/JosueBrenes) <sub>&#64;JosueBrenes</sub> | **36** | 103 | <sub>Costa Rica</sub> |
-| 145 | [ArmandoCode](https://github.com/armandocodecr) <sub>&#64;armandocodecr</sub> | **36** | 83 | <sub>Puntarenas, Costa Rica</sub> |
-| 146 | [Luis Jiménez](https://github.com/jimenezz22) <sub>&#64;jimenezz22</sub> | **36** | 82 | <sub>Costa Rica</sub> |
-| 147 | [Nestor Mata Cuthbert](https://github.com/nestormata) <sub>&#64;nestormata</sub> | **36** | 68 | <sub>Costa Rica</sub> |
-| 148 | [Rodrigo García](https://github.com/twin-tigon) <sub>&#64;twin-tigon</sub> | **36** | 25 | <sub>San José, Costa Rica</sub> |
+| 144 | [ArmandoCode](https://github.com/armandocodecr) <sub>&#64;armandocodecr</sub> | **36** | 83 | <sub>Puntarenas, Costa Rica</sub> |
+| 145 | [Luis Jiménez](https://github.com/jimenezz22) <sub>&#64;jimenezz22</sub> | **36** | 82 | <sub>Costa Rica</sub> |
+| 146 | [Nestor Mata Cuthbert](https://github.com/nestormata) <sub>&#64;nestormata</sub> | **36** | 68 | <sub>Costa Rica</sub> |
+| 147 | [Rodrigo García](https://github.com/twin-tigon) <sub>&#64;twin-tigon</sub> | **36** | 25 | <sub>San José, Costa Rica</sub> |
+| 148 | [Josué Brenes](https://github.com/JosueBrenes) <sub>&#64;JosueBrenes</sub> | **35** | 103 | <sub>Costa Rica</sub> |
 | 149 | [Gerson](https://github.com/Gerson2102) <sub>&#64;Gerson2102</sub> | **35** | 85 | <sub>Costa Rica</sub> |
 | 150 | [Roosevelt Alejandro](https://github.com/rooseveltalej) <sub>&#64;rooseveltalej</sub> | **35** | 28 | <sub>Costa Rica</sub> |
 | 151 | [Andrés Gutiérrez](https://github.com/andrsGutirrz) <sub>&#64;andrsGutirrz</sub> | **35** | 14 | <sub>Costa Rica</sub> |
@@ -1674,7 +1674,7 @@
 | San Carlos | 11 | █ | #110 <a href="https://github.com/nahum0804">&#64;nahum0804</a> |
 | Mallorca | 7 | ▋ | #23 <a href="https://github.com/afgsanchez">&#64;afgsanchez</a> |
 | Andromeda | 3 | ▎ | #28 <a href="https://github.com/Arikatsu">&#64;Arikatsu</a> |
-| Puntarenas | 3 | ▎ | #145 <a href="https://github.com/armandocodecr">&#64;armandocodecr</a> |
+| Puntarenas | 3 | ▎ | #144 <a href="https://github.com/armandocodecr">&#64;armandocodecr</a> |
 | Santa Ana | 3 | ▎ | #182 <a href="https://github.com/tylergannon">&#64;tylergannon</a> |
 | SJ | 3 | ▎ | #217 <a href="https://github.com/nekramste">&#64;nekramste</a> |
 

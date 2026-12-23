@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 725</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/iraq.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 729</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,8 +81,8 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/sa4hnd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sa4hnd/YouDash"><b>sa4hnd/YouDash</b></a><br><sub>YouDash brings native YouTube to Apple CarPlay with YouMod ad blocking, responsive layouts, and an on-screen keyboard.…</sub></td>
-<td align="right"><b>717</b></td>
-<td align="right">76</td>
+<td align="right"><b>719</b></td>
+<td align="right">77</td>
 <td>Objective-C</td>
 </tr>
 <tr>
@@ -158,14 +158,14 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Lu3ky13.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-"><b>Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-</b></a><br><sub>Search for all leaked keys/secrets using one regex! bugbounty</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">43</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Dhahd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dhahd/ClipPocket"><b>Dhahd/ClipPocket</b></a><br><sub>ClipPocket - A smart clipboard manager for macOS that saves your copy history with type detection, search, pins, and pr…</sub></td>
-<td align="right"><b>228</b></td>
+<td align="right"><b>229</b></td>
 <td align="right">19</td>
 <td>Swift</td>
 </tr>
@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><img src="https://github.com/Osama96gi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osama96gi/FLEX-Download-Manager"><b>Osama96gi/FLEX-Download-Manager</b></a><br><sub>A modern download manager built with C++ and Qt Widgets</sub></td>
+<td align="right"><b>124</b></td>
+<td align="right">39</td>
+<td>C++</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><img src="https://github.com/hussein4alaa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hussein4alaa/laravel-g4t-swagger-auto-generate"><b>hussein4alaa/laravel-g4t-swagger-auto-generate</b></a><br><sub>auto generate swagger in laravel</sub></td>
 <td align="right"><b>124</b></td>
 <td align="right">15</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><img src="https://github.com/Osama96gi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Osama96gi/FLEX-Download-Manager"><b>Osama96gi/FLEX-Download-Manager</b></a><br><sub>A modern download manager built with C++ and Qt Widgets</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">38</td>
-<td>C++</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -591,31 +591,31 @@
 </tr>
 <tr>
 <td align="right">82</td>
+<td><img src="https://github.com/omer73364.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omer73364/uTube"><b>omer73364/uTube</b></a><br><sub>Download videos, playlists and audios from YouTube, Instagram, Facebook and X (Twitter)</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">7</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">83</td>
 <td><img src="https://github.com/devmuaz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devmuaz/coupon-uikit"><b>devmuaz/coupon-uikit</b></a><br><sub>A simple package that provides you with some widgets and cutom clippers which implements the shape of a coupon card.</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">6</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/DevAloshe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DevAloshe/BlockChain-Based-Document-Verfication-With-IPFS"><b>DevAloshe/BlockChain-Based-Document-Verfication-With-IPFS</b></a></td>
 <td align="right"><b>37</b></td>
 <td align="right">29</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/MA24th.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MA24th/WiFiHunter"><b>MA24th/WiFiHunter</b></a><br><sub>The WiFi Penetration Toolkit</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">7</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><img src="https://github.com/omer73364.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omer73364/uTube"><b>omer73364/uTube</b></a><br><sub>Download videos, playlists and audios from YouTube, Instagram, Facebook and X (Twitter)</sub></td>
-<td align="right"><b>37</b></td>
-<td align="right">7</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -735,24 +735,24 @@
 | Python | 21 | ████████ | 5.4k | #3 <a href="https://github.com/Ha3MrX/DDos-Attack">Ha3MrX/DDos-Attack</a> |
 | TypeScript | 14 | █████▍ | 9.1k | #1 <a href="https://github.com/PawanOsman/OpenCursor">PawanOsman/OpenCursor</a> |
 | Shell | 7 | ██▋ | 2.2k | #4 <a href="https://github.com/Ha3MrX/InstaBrute">Ha3MrX/InstaBrute</a> |
-| JavaScript | 7 | ██▋ | 427 | #31 <a href="https://github.com/rabeeaali/AdminLTE-3-RTL">rabeeaali/AdminLTE-3-RTL</a> |
+| JavaScript | 7 | ██▋ | 428 | #31 <a href="https://github.com/rabeeaali/AdminLTE-3-RTL">rabeeaali/AdminLTE-3-RTL</a> |
 | PHP | 6 | ██▎ | 3.3k | #2 <a href="https://github.com/munafio/chatify">munafio/chatify</a> |
 | C# | 6 | ██▎ | 963 | #15 <a href="https://github.com/PawanOsman/ChatGPT.Net">PawanOsman/ChatGPT.Net</a> |
-| No language detected | 6 | ██▎ | 560 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
+| No language detected | 6 | ██▎ | 561 | #20 <a href="https://github.com/Lu3ky13/Search-for-all-leaked-keys-secrets-using-one-regex-">Lu3ky13/Search-for-all-leaked-keys-secr…</a> |
 | Dart | 5 | █▉ | 833 | #10 <a href="https://github.com/devmuaz/flutter-clean-architecture">devmuaz/flutter-clean-architecture</a> |
-| C++ | 5 | █▉ | 445 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
+| C++ | 5 | █▉ | 446 | #22 <a href="https://github.com/devmuaz/CoreDeck">devmuaz/CoreDeck</a> |
 | Kotlin | 4 | █▌ | 333 | #23 <a href="https://github.com/MohamadOday/iris-gallery">MohamadOday/iris-gallery</a> |
 | Java | 4 | █▌ | 249 | #35 <a href="https://github.com/muhammedessa/Androidstudio">muhammedessa/Androidstudio</a> |
-| Swift | 3 | █▏ | 298 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
+| Swift | 3 | █▏ | 299 | #21 <a href="https://github.com/Dhahd/ClipPocket">Dhahd/ClipPocket</a> |
 | Lua | 2 | ▊ | 493 | #16 <a href="https://github.com/RaafatTurki/hex.nvim">RaafatTurki/hex.nvim</a> |
 | Svelte | 2 | ▊ | 111 | #41 <a href="https://github.com/Mhamad6000/retroui-svelte">Mhamad6000/retroui-svelte</a> |
 | Rust | 1 | ▍ | 1.2k | #6 <a href="https://github.com/Xoshbin/asyar">Xoshbin/asyar</a> |
-| Objective-C | 1 | ▍ | 717 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
+| Objective-C | 1 | ▍ | 719 | #9 <a href="https://github.com/sa4hnd/YouDash">sa4hnd/YouDash</a> |
 | AutoHotkey | 1 | ▍ | 72 | #44 <a href="https://github.com/McDaived/NoRecoil-CS2">McDaived/NoRecoil-CS2</a> |
 | PowerShell | 1 | ▍ | 70 | #47 <a href="https://github.com/ZeroIQs/Zerohub">ZeroIQs/Zerohub</a> |
 | Jupyter Notebook | 1 | ▍ | 49 | #68 <a href="https://github.com/TheAIDojo/Machine_Learning_Bootcamp">TheAIDojo/Machine&#95;Learning&#95;Bootcamp</a> |
 | Hack | 1 | ▍ | 48 | #69 <a href="https://github.com/JUSTSAIF/SNAPCHAT-SPAM">JUSTSAIF/SNAPCHAT-SPAM</a> |
-| HTML | 1 | ▍ | 37 | #83 <a href="https://github.com/DevAloshe/BlockChain-Based-Document-Verfication-With-IPFS">DevAloshe/BlockChain-Based-Document-Ver…</a> |
+| HTML | 1 | ▍ | 37 | #84 <a href="https://github.com/DevAloshe/BlockChain-Based-Document-Verfication-With-IPFS">DevAloshe/BlockChain-Based-Document-Ver…</a> |
 | Go | 1 | ▍ | 36 | #88 <a href="https://github.com/ahsifer/goxdp">ahsifer/goxdp</a> |
 
 </details>
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 33 stars; 150 attributed candidates are tracked.
 - 88 multi-repository owners are queued for expansion.
-- **Location discovery:** term 13 of 149 in round 2.
+- **Location discovery:** term 16 of 149 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

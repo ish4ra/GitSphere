@@ -54,7 +54,7 @@
 <td align="right">5</td>
 <td><img src="https://github.com/LixvYang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LixvYang/mixin-skills"><b>LixvYang/mixin-skills</b></a><br><sub>Progressive disclosure skills for the Mixin Network — Go and Node.js SDKs, MTG, Computer, kit.</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">2</td>
+<td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>

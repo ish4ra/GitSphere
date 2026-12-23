@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 779</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 785</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -206,17 +206,17 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/bryan-ignacio"><img src="https://avatars.githubusercontent.com/u/67883618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryan-ignacio"><b>Bryan Ignacio</b></a><br><sub>&#64;bryan-ignacio</sub></td>
-<td align="right"><b>91</b></td>
-<td align="right">0</td>
-<td><sub>Guatemala City</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/itrjwyss"><img src="https://avatars.githubusercontent.com/u/10361746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/itrjwyss"><b>Mercedes Wyss</b></a><br><sub>&#64;itrjwyss</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">5</td>
 <td><sub>Guatemala</sub></td>
+</tr>
+<tr>
+<td align="right">28</td>
+<td><a href="https://github.com/bryan-ignacio"><img src="https://avatars.githubusercontent.com/u/67883618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bryan-ignacio"><b>Bryan Ignacio</b></a><br><sub>&#64;bryan-ignacio</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">0</td>
+<td><sub>Guatemala City</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/javlm"><img src="https://avatars.githubusercontent.com/u/66536660?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javlm"><b>Javier Lima</b></a><br><sub>&#64;javlm</sub></td>
-<td align="right"><b>57</b></td>
+<td align="right"><b>56</b></td>
 <td align="right">11</td>
 <td><sub>Guatemala City, Guatemala</sub></td>
 </tr>
@@ -1053,7 +1053,7 @@
 | 411 | [Alexander Mejia](https://github.com/Alex-M21) <sub>&#64;Alex-M21</sub> | **14** | 14 | <sub>Guatemala</sub> |
 | 412 | [Sthefany Campos](https://github.com/Tefa21) <sub>&#64;Tefa21</sub> | **14** | 14 | <sub>Guatemala, Ciudad de Guatemala</sub> |
 | 413 | [Angel Lorenzo](https://github.com/angelorenm) <sub>&#64;angelorenm</sub> | **14** | 12 | <sub>Guatemala City</sub> |
-| 414 | [danalvarez](https://github.com/danalvarez) <sub>&#64;danalvarez</sub> | **14** | 12 | <sub>Guatemala</sub> |
+| 414 | [Dan](https://github.com/danalvarez) <sub>&#64;danalvarez</sub> | **14** | 12 | <sub>Guatemala</sub> |
 | 415 | [Gilvard Pérez](https://github.com/gilvardperez) <sub>&#64;gilvardperez</sub> | **14** | 12 | <sub>San Marcos, Guatemala.</sub> |
 | 416 | [HecthorDev](https://github.com/HecthorDev) <sub>&#64;HecthorDev</sub> | **14** | 11 | <sub>Guatemala City</sub> |
 | 417 | [Edward Vidal](https://github.com/ehvidalp) <sub>&#64;ehvidalp</sub> | **14** | 10 | <sub>Guatemala</sub> |
@@ -1171,7 +1171,7 @@
 | 521 | [Angela Garcia](https://github.com/angelargd8) <sub>&#64;angelargd8</sub> | **11** | 156 | <sub>Guatemala</sub> |
 | 522 | [Jaime Tuyuc](https://github.com/JTuyuc7) <sub>&#64;JTuyuc7</sub> | **11** | 116 | <sub>Guatemala</sub> |
 | 523 | [Darwin Monroy](https://github.com/dmonroy) <sub>&#64;dmonroy</sub> | **11** | 114 | <sub>Guatemala</sub> |
-| 524 | [Eliú Díaz](https://github.com/eliudiaz) <sub>&#64;eliudiaz</sub> | **11** | 109 | <sub>Guatemala, Guatemala</sub> |
+| 524 | [Eliú Díaz](https://github.com/eliudiaz) <sub>&#64;eliudiaz</sub> | **11** | 110 | <sub>Guatemala, Guatemala</sub> |
 | 525 | [ppguz](https://github.com/PedroPabloGuzmanMayen) <sub>&#64;PedroPabloGuzmanMayen</sub> | **11** | 109 | <sub>Guatemala</sub> |
 | 526 | [Ema322](https://github.com/Carlosmarroquin20) <sub>&#64;Carlosmarroquin20</sub> | **11** | 108 | <sub>Guatemala</sub> |
 | 527 | [JPS4321](https://github.com/JPS4321) <sub>&#64;JPS4321</sub> | **11** | 108 | <sub>Guatemala</sub> |
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Guatemala City | 87 | ████████ | #27 <a href="https://github.com/bryan-ignacio">&#64;bryan-ignacio</a> |
+| Guatemala City | 87 | ████████ | #28 <a href="https://github.com/bryan-ignacio">&#64;bryan-ignacio</a> |
 | Quetzaltenango | 32 | ███ | #19 <a href="https://github.com/elmergustavo">&#64;elmergustavo</a> |
 | Ciudad de Guatemala | 14 | █▎ | #165 <a href="https://github.com/estuardodev">&#64;estuardodev</a> |
 | Antigua Guatemala | 5 | ▌ | #267 <a href="https://github.com/roboli">&#64;roboli</a> |
@@ -1684,8 +1684,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,186 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 17 of 115 in round 1.
+- Organizations are excluded. 2,203 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 19 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

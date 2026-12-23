@@ -227,31 +227,31 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/TooFuW.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TooFuW/ChromeExtension_ChessComHelper"><b>TooFuW/ChromeExtension&#95;ChessComHelper</b></a><br><sub>ChessComHelper is a Chrome extension that highlights the threatened pieces on Chess.com. Whenever a piece is in danger…</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">1</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/digitalearthpacific.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/digitalearthpacific/depal"><b>digitalearthpacific/depal</b></a><br><sub>Digital Earth Pacific Abstraction Library</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Gecka-Apps.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gecka-Apps/Gecka-Terms-Ordering"><b>Gecka-Apps/Gecka-Terms-Ordering</b></a><br><sub>Allow to order any taxonomy term in Wordpress</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/loxK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loxK/kernel-hero"><b>loxK/kernel-hero</b></a> <sub>archived</sub><br><sub>Hero kernel</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">5</td>
 <td>C</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/TooFuW.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TooFuW/ChromeExtension_ChessComHelper"><b>TooFuW/ChromeExtension&#95;ChessComHelper</b></a><br><sub>ChessComHelper is a Chrome extension that highlights the threatened pieces on Chess.com. Whenever a piece is in danger…</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -733,17 +733,17 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | R | 19 | ████████ | 341 | #3 <a href="https://github.com/ellisp/forecastHybrid">ellisp/forecastHybrid</a> |
-| JavaScript | 13 | █████▌ | 116 | #10 <a href="https://github.com/magis-nc/esri-webappbuilder-widget-eDraw">magis-nc/esri-webappbuilder-widget-eDraw</a> |
+| JavaScript | 13 | █████▌ | 117 | #10 <a href="https://github.com/magis-nc/esri-webappbuilder-widget-eDraw">magis-nc/esri-webappbuilder-widget-eDraw</a> |
 | Python | 10 | ████▎ | 177 | #5 <a href="https://github.com/opt-nc/yamlfixer">opt-nc/yamlfixer</a> |
 | HTML | 7 | ███ | 250 | #2 <a href="https://github.com/ellisp/forecastxgb-r-package">ellisp/forecastxgb-r-package</a> |
 | Shell | 7 | ███ | 62 | #12 <a href="https://github.com/pmietlicki/docker-rustdesk-web-client">pmietlicki/docker-rustdesk-web-client</a> |
-| C | 6 | ██▌ | 41 | #32 <a href="https://github.com/loxK/kernel-hero">loxK/kernel-hero</a> |
+| C | 6 | ██▌ | 41 | #33 <a href="https://github.com/loxK/kernel-hero">loxK/kernel-hero</a> |
 | No language detected | 5 | ██▏ | 58 | #19 <a href="https://github.com/adriens/ollama-models">adriens/ollama-models</a> |
 | C++ | 4 | █▋ | 29 | #22 <a href="https://github.com/loxK/android_device_htc_hero">loxK/android&#95;device&#95;htc&#95;hero</a> |
 | Java | 4 | █▋ | 25 | #35 <a href="https://github.com/adriens/schemacrawler-plugin-neo4j">adriens/schemacrawler-plugin-neo4j</a> |
 | Ruby | 4 | █▋ | 24 | #29 <a href="https://github.com/alexistoulotte/bundler_bash_completion">alexistoulotte/bundler&#95;bash&#95;completion</a> |
-| Jupyter Notebook | 3 | █▎ | 21 | #30 <a href="https://github.com/digitalearthpacific/depal">digitalearthpacific/depal</a> |
-| PHP | 3 | █▎ | 21 | #31 <a href="https://github.com/Gecka-Apps/Gecka-Terms-Ordering">Gecka-Apps/Gecka-Terms-Ordering</a> |
+| Jupyter Notebook | 3 | █▎ | 21 | #31 <a href="https://github.com/digitalearthpacific/depal">digitalearthpacific/depal</a> |
+| PHP | 3 | █▎ | 21 | #32 <a href="https://github.com/Gecka-Apps/Gecka-Terms-Ordering">Gecka-Apps/Gecka-Terms-Ordering</a> |
 | TypeScript | 3 | █▎ | 13 | #61 <a href="https://github.com/Jorire/homebridge-myfoxhc2">Jorire/homebridge-myfoxhc2</a> |
 | TeX | 2 | ▉ | 1.1k | #1 <a href="https://github.com/darwiin/yaac-another-awesome-cv">darwiin/yaac-another-awesome-cv</a> |
 | Dart | 2 | ▉ | 10 | #44 <a href="https://github.com/lschaeffer313/domaine-nc-mobile">lschaeffer313/domaine-nc-mobile</a> |

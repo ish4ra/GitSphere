@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 831</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -402,17 +402,17 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/frarteaga"><img src="https://avatars.githubusercontent.com/u/18072082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frarteaga"><b>Frank Rafael Arteaga Salgado</b></a><br><sub>&#64;frarteaga</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">39</td>
-<td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/alejocp00"><img src="https://avatars.githubusercontent.com/u/69049973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alejocp00"><b>Alejandro Camacho Pérez</b></a><br><sub>&#64;alejocp00</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">36</td>
 <td><sub>Havana, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/frarteaga"><img src="https://avatars.githubusercontent.com/u/18072082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frarteaga"><b>Frank Rafael Arteaga Salgado</b></a><br><sub>&#64;frarteaga</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">25</td>
+<td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -818,8 +818,8 @@
 | 184 | [David Orrego](https://github.com/davidorregodiaz) <sub>&#64;davidorregodiaz</sub> | **16** | 5 | <sub>Matanzas,Cuba</sub> |
 | 185 | [GloriousTaco](https://github.com/GloriousTacoo) <sub>&#64;GloriousTacoo</sub> | **16** | 0 | <sub>Havana, Cuba</sub> |
 | 186 | [RayManD](https://github.com/raymand211092) <sub>&#64;raymand211092</sub> | **15** | 50 | <sub>Cuba</sub> |
-| 187 | [Dann](https://github.com/drenepiedra) <sub>&#64;drenepiedra</sub> | **15** | 46 | <sub>La Habana,Cuba</sub> |
-| 188 | [Frank Pérez Fleita](https://github.com/frankperez-github) <sub>&#64;frankperez-github</sub> | **15** | 45 | <sub>Havana, Cuba</sub> |
+| 187 | [Frank Pérez Fleita](https://github.com/frankperez-github) <sub>&#64;frankperez-github</sub> | **15** | 45 | <sub>Havana, Cuba</sub> |
+| 188 | [Dann](https://github.com/drenepiedra) <sub>&#64;drenepiedra</sub> | **15** | 36 | <sub>La Habana,Cuba</sub> |
 | 189 | [Adrian Hernandez](https://github.com/adrianhdez929) <sub>&#64;adrianhdez929</sub> | **15** | 32 | <sub>Havana, Cuba</sub> |
 | 190 | [Rayco García Fernández](https://github.com/raycogarcia13) <sub>&#64;raycogarcia13</sub> | **15** | 24 | <sub>Cuba</sub> |
 | 191 | [Brian Martínez Rodríguez](https://github.com/brianmrdev) <sub>&#64;brianmrdev</sub> | **15** | 21 | <sub>Holguín, Cuba</sub> |

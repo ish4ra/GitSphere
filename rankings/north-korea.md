@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/AmbitiousJun.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AmbitiousJun/go-emby2openlist"><b>AmbitiousJun/go-emby2openlist</b></a><br><sub>Go 语言编写的 Emby + OpenList (Alist) 网盘直链反向代理服务，深度适配阿里云盘转码播放，支持 OpenList 本地目录树生成，配置简单，DockerCompose 一键部署</sub></td>
-<td align="right"><b>671</b></td>
+<td align="right"><b>672</b></td>
 <td align="right">71</td>
 <td>Go</td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/VisionVerse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VisionVerse/Awesome-RGBT"><b>VisionVerse/Awesome-RGBT</b></a><br><sub>RGB-T Fusion, RGB-T SOD, RGB-T Vehicle Detection, RGB-T Crowd Counting, RGB-T Pedestrian Detection, RGB-T Semantic Segm…</sub></td>
-<td align="right"><b>246</b></td>
+<td align="right"><b>247</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 26 | ████████ | 7.4k | #1 <a href="https://github.com/EwingYangs/awesome-open-gpt">EwingYangs/awesome-open-gpt</a> |
-| No language detected | 15 | ████▋ | 941 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
-| Go | 13 | ████ | 880 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
+| No language detected | 15 | ████▋ | 942 | #3 <a href="https://github.com/witnessai/Awesome-Open-Vocabulary-Object-Detection">witnessai/Awesome-Open-Vocabulary-Objec…</a> |
+| Go | 13 | ████ | 881 | #2 <a href="https://github.com/AmbitiousJun/go-emby2openlist">AmbitiousJun/go-emby2openlist</a> |
 | Java | 8 | ██▌ | 91 | #27 <a href="https://github.com/zhuchangwu/lawyer-lover-cloud-backend">zhuchangwu/lawyer-lover-cloud-backend</a> |
 | JavaScript | 4 | █▎ | 52 | #28 <a href="https://github.com/kimjongum/FuckMinZhengTong">kimjongum/FuckMinZhengTong</a> |
 | C | 4 | █▎ | 18 | #61 <a href="https://github.com/georgeglaskin/Better-DDos-Archive">georgeglaskin/Better-DDos-Archive</a> |

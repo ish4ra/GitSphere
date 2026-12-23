@@ -612,73 +612,73 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><a href="https://github.com/RICKOLLAS12"><img src="https://avatars.githubusercontent.com/u/192689209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RICKOLLAS12"><b>rick ollas</b></a><br><sub>&#64;RICKOLLAS12</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">20</td>
+<td><sub>brazzaville,congo</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><a href="https://github.com/ChrisBonheur"><img src="https://avatars.githubusercontent.com/u/59913636?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChrisBonheur"><b>Bonheur</b></a><br><sub>&#64;ChrisBonheur</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">15</td>
 <td><sub>Congo Pointe-Noire</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/elikyalk"><img src="https://avatars.githubusercontent.com/u/51304595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elikyalk"><b>Elikya LEMENDE</b></a><br><sub>&#64;elikyalk</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td><sub>Congo DR</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/SedeoLeos"><img src="https://avatars.githubusercontent.com/u/88974755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SedeoLeos"><b>Slaega</b></a><br><sub>&#64;SedeoLeos</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">104</td>
 <td><sub>Brazzaville congo</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/sancty007"><img src="https://avatars.githubusercontent.com/u/118308514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sancty007"><b>sanctifier Yaw-Mensah</b></a><br><sub>&#64;sancty007</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">88</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/jessndaa"><img src="https://avatars.githubusercontent.com/u/32377496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jessndaa"><b>Jessy NDAYA</b></a><br><sub>&#64;jessndaa</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">48</td>
 <td><sub>Congo</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Ngouabira"><img src="https://avatars.githubusercontent.com/u/31518046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ngouabira"><b>Valdy NGOUABIRA</b></a><br><sub>&#64;Ngouabira</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">30</td>
 <td><sub>Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/jiramaru"><img src="https://avatars.githubusercontent.com/u/84083922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jiramaru"><b>M!ster D. Ace</b></a><br><sub>&#64;jiramaru</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">27</td>
 <td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Lockiihack"><img src="https://avatars.githubusercontent.com/u/53414324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lockiihack"><b>Lockii Hack</b></a><br><sub>&#64;Lockiihack</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">26</td>
 <td><sub>Congo</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/EtienneSelem"><img src="https://avatars.githubusercontent.com/u/100324689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EtienneSelem"><b>EtienneSelem</b></a><br><sub>&#64;EtienneSelem</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">21</td>
 <td><sub>Congo DR</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
-<td><a href="https://github.com/RICKOLLAS12"><img src="https://avatars.githubusercontent.com/u/192689209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RICKOLLAS12"><b>rick ollas</b></a><br><sub>&#64;RICKOLLAS12</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">20</td>
-<td><sub>brazzaville,congo</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1106,7 +1106,7 @@
 | 464 | [chadrackmbupiokajess](https://github.com/chadrackmbupiokajess) <sub>&#64;chadrackmbupiokajess</sub> | **0** | 39 | <sub>Congo (République démocratique…</sub> |
 | 465 | [Marcel Nyembo Musuyu](https://github.com/MarcelMusuyu) <sub>&#64;MarcelMusuyu</sub> | **0** | 34 | <sub>Congo, DR</sub> |
 | 466 | [dany chibululanda](https://github.com/danychibox) <sub>&#64;danychibox</sub> | **0** | 28 | <sub>goma republic democratic of con…</sub> |
-| 467 | [Chekisy](https://github.com/KISUNGU) <sub>&#64;KISUNGU</sub> | **0** | 23 | <sub>Democratic Republic of Congo</sub> |
+| 467 | [Chekisy](https://github.com/KISUNGU) <sub>&#64;KISUNGU</sub> | **0** | 24 | <sub>Democratic Republic of Congo</sub> |
 | 468 | [Albin&#95;Mp](https://github.com/yuangboy) <sub>&#64;yuangboy</sub> | **0** | 23 | <sub>Brazzaville Congo</sub> |
 | 469 | [&#64;Gaida&#95;WanckIT](https://github.com/gaidawanckit) <sub>&#64;gaidawanckit</sub> | **0** | 21 | <sub>Republic of Congo, Brazzaville</sub> |
 | 470 | [VAMBA - Juverson](https://github.com/JuveXxX) <sub>&#64;JuveXxX</sub> | **0** | 21 | <sub>Pointe-Noire, Congo</sub> |
@@ -1677,9 +1677,9 @@
 | Republic of Congo | 15 | ▌ | #48 <a href="https://github.com/InefableKoumba">&#64;InefableKoumba</a> |
 | Pointe Noire | 15 | ▌ | #222 <a href="https://github.com/placide242">&#64;placide242</a> |
 | Lubumbashi | 12 | ▍ | #33 <a href="https://github.com/nathanbangwa243">&#64;nathanbangwa243</a> |
-| Brazzaville Congo | 10 | ▍ | #87 <a href="https://github.com/SedeoLeos">&#64;SedeoLeos</a> |
+| Brazzaville Congo | 10 | ▍ | #88 <a href="https://github.com/SedeoLeos">&#64;SedeoLeos</a> |
 | Brazzaville - Congo | 8 | ▎ | #31 <a href="https://github.com/OrionWambert">&#64;OrionWambert</a> |
-| Congo DR | 7 | ▎ | #86 <a href="https://github.com/elikyalk">&#64;elikyalk</a> |
+| Congo DR | 7 | ▎ | #87 <a href="https://github.com/elikyalk">&#64;elikyalk</a> |
 | D.R Congo | 4 | ▏ | #34 <a href="https://github.com/mbulamboma">&#64;mbulamboma</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

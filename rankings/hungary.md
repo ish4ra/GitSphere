@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 926</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 932</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -571,14 +571,14 @@
 <tr>
 <td align="right">79</td>
 <td><img src="https://github.com/Roverr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Roverr/rtsp-stream"><b>Roverr/rtsp-stream</b></a> <sub>archived</sub><br><sub>Out of box solution for RTSP - HLS live stream transcoding. Makes RTSP easy to play in browsers.</sub></td>
-<td align="right"><b>722</b></td>
+<td align="right"><b>721</b></td>
 <td align="right">167</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><img src="https://github.com/xenophobentx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xenophobentx/takedawn"><b>xenophobentx/takedawn</b></a><br><sub>Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.</sub></td>
-<td align="right"><b>722</b></td>
+<td align="right"><b>720</b></td>
 <td align="right">40</td>
 <td>C</td>
 </tr>
@@ -648,7 +648,7 @@
 <tr>
 <td align="right">90</td>
 <td><img src="https://github.com/asciimoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asciimoo/omnom"><b>asciimoo/omnom</b></a><br><sub>A web content preservation service</sub></td>
-<td align="right"><b>673</b></td>
+<td align="right"><b>674</b></td>
 <td align="right">41</td>
 <td>Go</td>
 </tr>

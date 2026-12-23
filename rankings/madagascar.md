@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 870</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/madagascar.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 875</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,31 +276,31 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/Red-Eric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Eric/ChessHv3"><b>Red-Eric/ChessHv3</b></a></td>
+<td align="right"><b>45</b></td>
+<td align="right">10</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><img src="https://github.com/tsirysndr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tsirysndr/bsdkrun"><b>tsirysndr/bsdkrun</b></a><br><sub>Instant MicroVMs/Unikernels for macOS and Linux</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/RaveloMevaSoavina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RaveloMevaSoavina/baiboly-json"><b>RaveloMevaSoavina/baiboly-json</b></a><br><sub>Baiboly json is all bible book and chapiter in Malagasy language for the purpose of make a different apps (serving all…</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">25</td>
+<td align="right">26</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/letsila.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/letsila/slim3-jwt-auth-example"><b>letsila/slim3-jwt-auth-example</b></a><br><sub>Server side implementation example of JWT (JSON Web Token) authentication using Slim3</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">11</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/Red-Eric.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Red-Eric/ChessHv3"><b>Red-Eric/ChessHv3</b></a></td>
-<td align="right"><b>43</b></td>
-<td align="right">9</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -318,17 +318,17 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/rarianaAina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rarianaAina/mes-outils"><b>rarianaAina/mes-outils</b></a><br><sub>Gestion d&#39;outils et plateformes</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">21</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">44</td>
 <td><img src="https://github.com/RajaRakoto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RajaRakoto/4dev"><b>RajaRakoto/4dev</b></a><br><sub>4DEV is a comprehensive toolkit catering to various development needs, with a predominant focus on web development 🛠️</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">7</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">44</td>
+<td><img src="https://github.com/rarianaAina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rarianaAina/mes-outils"><b>rarianaAina/mes-outils</b></a><br><sub>Gestion d&#39;outils et plateformes</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">21</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/Kenainy-aizen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kenainy-aizen/my-ctf-solutions"><b>Kenainy-aizen/my-ctf-solutions</b></a><br><sub>Collection personnelle de scripts utilisés lors de mes différentes CTF</sub></td>
-<td align="right"><b>39</b></td>
+<td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/hatixntsoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hatixntsoa/open.claude"><b>hatixntsoa/open.claude</b></a><br><sub>OpenSource Version Of Claude Code (mirrored)</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">28</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><img src="https://github.com/rasolofonirina.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rasolofonirina/quotes-gasy"><b>rasolofonirina/quotes-gasy</b></a><br><sub>Quotes Gasy aka QG dia mitahiry quotes-na malagasy nalaza na malaza.</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">46</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">70</td>
+<td><img src="https://github.com/hatixntsoa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hatixntsoa/open.claude"><b>hatixntsoa/open.claude</b></a><br><sub>OpenSource Version Of Claude Code (mirrored)</sub></td>
+<td align="right"><b>27</b></td>
+<td align="right">28</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -556,17 +556,17 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><img src="https://github.com/RajaRakoto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RajaRakoto/qwik-boilerplate"><b>RajaRakoto/qwik-boilerplate</b></a><br><sub>Minimalistic fullstack boilerplate for developing Qwik + QwikCity applications in TypeScript, optimized for blazing-fas…</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">1</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><img src="https://github.com/krishna2206.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/krishna2206/messenger-api-python"><b>krishna2206/messenger-api-python</b></a><br><sub>A python wrapper to various APIs from Facebook Messenger Platform</sub></td>
 <td align="right"><b>23</b></td>
 <td align="right">3</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><img src="https://github.com/RajaRakoto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RajaRakoto/qwik-boilerplate"><b>RajaRakoto/qwik-boilerplate</b></a><br><sub>Minimalistic fullstack boilerplate for developing Qwik + QwikCity applications in TypeScript, optimized for blazing-fas…</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">1</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -733,13 +733,13 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | TypeScript | 21 | ████████ | 1.2k | #5 <a href="https://github.com/fetrarij/ngx-daterangepicker-material">fetrarij/ngx-daterangepicker-material</a> |
-| Python | 16 | ██████▏ | 683 | #10 <a href="https://github.com/netpr1s0ner/RuishuBypass">netpr1s0ner/RuishuBypass</a> |
+| Python | 16 | ██████▏ | 681 | #10 <a href="https://github.com/netpr1s0ner/RuishuBypass">netpr1s0ner/RuishuBypass</a> |
 | Rust | 13 | █████ | 3.7k | #1 <a href="https://github.com/RivoLink/leaf">RivoLink/leaf</a> |
 | No language detected | 12 | ████▋ | 382 | #21 <a href="https://github.com/julkwel/madagascar-map">julkwel/madagascar-map</a> |
 | PHP | 6 | ██▎ | 308 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
 | C | 5 | █▉ | 125 | #60 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
 | Lua | 4 | █▌ | 989 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
-| JavaScript | 4 | █▌ | 166 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
+| JavaScript | 4 | █▌ | 168 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |
 | PureScript | 2 | ▊ | 164 | #11 <a href="https://github.com/tsirysndr/tunein-cli">tsirysndr/tunein-cli</a> |
 | Jupyter Notebook | 2 | ▊ | 144 | #15 <a href="https://github.com/netZoo/netZooPy">netZoo/netZooPy</a> |
 | Java | 2 | ▊ | 78 | #36 <a href="https://github.com/RivoLink/Aruco-Android">RivoLink/Aruco-Android</a> |
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 17 stars; 150 attributed candidates are tracked.
 - 92 multi-repository owners are queued for expansion.
-- **Location discovery:** term 29 of 174 in round 1.
+- **Location discovery:** term 32 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

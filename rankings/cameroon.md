@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 913</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cameroon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 918</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -437,24 +437,24 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/Kanjo-Elkamira-Ndi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kanjo-Elkamira-Ndi/Kanjo-Elkamira-Ndi"><b>Kanjo-Elkamira-Ndi/Kanjo-Elkamira-Ndi</b></a><br><sub>Full-Stack Software Engineer &#124; Building Scalable Web and AI-driven systems &#124; QA practitioner &#124; Growing expertise in Dev…</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">12</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/ababdotai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ababdotai/open_alita"><b>ababdotai/open&#95;alita</b></a><br><sub>Alita invents weapons for herself, to minimize control &amp; maximize intelligence</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/iws3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iws3/Medical-AI-Assistant---Production-Ready-Healthcare-Application"><b>iws3/Medical-AI-Assistant---Production-Ready-Healthcare-Application</b></a><br><sub>Medical AI Assistant - Production-Ready Healthcare Application</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">23</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">62</td>
-<td><img src="https://github.com/Kanjo-Elkamira-Ndi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kanjo-Elkamira-Ndi/Kanjo-Elkamira-Ndi"><b>Kanjo-Elkamira-Ndi/Kanjo-Elkamira-Ndi</b></a><br><sub>Full-Stack Software Engineer &#124; Building Scalable Web and AI-driven systems &#124; QA practitioner &#124; Growing expertise in Dev…</sub></td>
-<td align="right"><b>36</b></td>
-<td align="right">12</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -514,24 +514,24 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><img src="https://github.com/Kanjo-Elkamira-Ndi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kanjo-Elkamira-Ndi/YouthTrend"><b>Kanjo-Elkamira-Ndi/YouthTrend</b></a><br><sub>A bilingual (EN/FR) campus-first content &amp; gist platform for Cameroonian university students — monorepo powering the we…</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">77</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><img src="https://github.com/ln-dev7.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ln-dev7/roster"><b>ln-dev7/roster</b></a><br><sub>Your coding agents just got an office.</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">4</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><img src="https://github.com/mystroken.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mystroken/cachu-slider"><b>mystroken/cachu-slider</b></a><br><sub>:rainbow: :high&#95;brightness: Create animated full screen and content-fit sliders efficiently.</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><img src="https://github.com/Kanjo-Elkamira-Ndi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kanjo-Elkamira-Ndi/YouthTrend"><b>Kanjo-Elkamira-Ndi/YouthTrend</b></a><br><sub>A bilingual (EN/FR) campus-first content &amp; gist platform for Cameroonian university students — monorepo powering the we…</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">77</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/miltonHenschel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/miltonHenschel/ToDoList-App"><b>miltonHenschel/ToDoList-App</b></a><br><sub>A website which permits users to manage their todo list by creating, removing, updating and deleting a new task. You ca…</sub></td>
 <td align="right"><b>30</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td>JavaScript</td>
 </tr>
 <tr>

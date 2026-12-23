@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 687</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/bahrain.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 689</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;13k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/BH.json">JSON</a>
 
 </div>
 
@@ -220,45 +220,45 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Fast, exact inference for mixture-of-experts models bigger than your GPU: experts split across VRAM, RAM and SSD, at 4…</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">5</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/juandl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juandl/react-native-credit-card-input-plus"><b>juandl/react-native-credit-card-input-plus</b></a><br><sub>Easy, cross-platform credit-card input for your React Native Project! Start accepting payment 💰 in your app today!</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">26</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/naweed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naweed/Vocably"><b>naweed/Vocably</b></a><br><sub>Source Code for Vocably App (https://vocably-game.com)</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">7</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/FnrDev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FnrDev/ticket-bot"><b>FnrDev/ticket-bot</b></a><br><sub>Ticket Discord Bot</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">10</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/nomanhaq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nomanhaq/ReadingMaterial"><b>nomanhaq/ReadingMaterial</b></a><br><sub>Course Reading Matarials</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">12</td>
 <td>Solidity</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/sayed3li97.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sayed3li97/Flutter-Firestore-CRUD"><b>sayed3li97/Flutter-Firestore-CRUD</b></a><br><sub>A simple flutter app that preforms the basic create, retrieve, update and delete functionalities for Firebase Firestore</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">12</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/iTroy0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iTroy0/Keyhole"><b>iTroy0/Keyhole</b></a><br><sub>Fast, exact inference for mixture-of-experts models bigger than your GPU: experts split across VRAM, RAM and SSD, at 4…</sub></td>
-<td align="right"><b>21</b></td>
-<td align="right">5</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -278,7 +278,7 @@
 <td align="right">37</td>
 <td><img src="https://github.com/AbRahman-ra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbRahman-ra/zatca-api-guideline"><b>AbRahman-ra/zatca-api-guideline</b></a></td>
 <td align="right"><b>19</b></td>
-<td align="right">9</td>
+<td align="right">8</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | Python | 15 | ██████ | 450 | #11 <a href="https://github.com/kelvindecosta/picharsso">kelvindecosta/picharsso</a> |
 | C# | 12 | ████▊ | 1.3k | #4 <a href="https://github.com/naweed/MauiTubePlayer">naweed/MauiTubePlayer</a> |
 | No language detected | 11 | ████▍ | 3.1k | #2 <a href="https://github.com/venomous0x/WhatsAPI">venomous0x/WhatsAPI</a> |
-| Dart | 5 | ██ | 70 | #33 <a href="https://github.com/sayed3li97/Flutter-Firestore-CRUD">sayed3li97/Flutter-Firestore-CRUD</a> |
+| Dart | 5 | ██ | 70 | #34 <a href="https://github.com/sayed3li97/Flutter-Firestore-CRUD">sayed3li97/Flutter-Firestore-CRUD</a> |
 | PHP | 4 | █▋ | 81 | #25 <a href="https://github.com/iamohd-zz/laravel-settings">iamohd-zz/laravel-settings</a> |
 | HTML | 4 | █▋ | 49 | #44 <a href="https://github.com/xCuzSkillz/MusicBot-Premium-Website">xCuzSkillz/MusicBot-Premium-Website</a> |
 | Shell | 3 | █▎ | 4.7k | #1 <a href="https://github.com/walidshaari/Kubernetes-Certified-Administrator">walidshaari/Kubernetes-Certified-Admini…</a> |
@@ -747,8 +747,8 @@
 | TypeScript | 2 | ▊ | 18 | #64 <a href="https://github.com/iTroy0/ShiftCalendar">iTroy0/ShiftCalendar</a> |
 | AGS Script | 1 | ▍ | 2.1k | #3 <a href="https://github.com/walidshaari/Certified-Kubernetes-Security-Specialist">walidshaari/Certified-Kubernetes-Securi…</a> |
 | Java | 1 | ▍ | 47 | #22 <a href="https://github.com/a7madev/AndroidGlobalUtils">a7madev/AndroidGlobalUtils</a> |
-| Solidity | 1 | ▍ | 22 | #32 <a href="https://github.com/nomanhaq/ReadingMaterial">nomanhaq/ReadingMaterial</a> |
-| Rust | 1 | ▍ | 21 | #34 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
+| Rust | 1 | ▍ | 31 | #29 <a href="https://github.com/iTroy0/Keyhole">iTroy0/Keyhole</a> |
+| Solidity | 1 | ▍ | 22 | #33 <a href="https://github.com/nomanhaq/ReadingMaterial">nomanhaq/ReadingMaterial</a> |
 | Perl | 1 | ▍ | 16 | #42 <a href="https://github.com/sayedather/bootimg_tools">sayedather/bootimg&#95;tools</a> |
 | Go | 1 | ▍ | 12 | #59 <a href="https://github.com/eslam-allam/spring-initializer-go">eslam-allam/spring-initializer-go</a> |
 | BitBake | 1 | ▍ | 11 | #62 <a href="https://github.com/fairbird/openpli-dreambox-oe-core">fairbird/openpli-dreambox-oe-core</a> |

@@ -243,11 +243,11 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/antifugazis"><img src="https://avatars.githubusercontent.com/u/69549258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antifugazis"><b>Jyvor Slaadel Mortimer</b></a><br><sub>&#64;antifugazis · 6 followers</sub></td>
-<td align="right"><b>202</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">194</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">4</td>
+<td align="right">5</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -827,15 +827,6 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/Lemayzeur"><img src="https://avatars.githubusercontent.com/u/16821387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lemayzeur"><b>Lub Lorry Lamysère</b></a><br><sub>&#64;Lemayzeur · 55 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">35</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/Josapha477"><img src="https://avatars.githubusercontent.com/u/190423915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josapha477"><b>midley28</b></a><br><sub>&#64;Josapha477 · 0 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">25</td>
@@ -844,7 +835,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/KeitelDOG"><img src="https://avatars.githubusercontent.com/u/14042152?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KeitelDOG"><b>Keitel Jovin</b></a><br><sub>&#64;KeitelDOG · 32 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">27</td>
@@ -853,7 +844,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/joacoxz24"><img src="https://avatars.githubusercontent.com/u/72166703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joacoxz24"><b>joacoxz24</b></a><br><sub>&#64;joacoxz24 · 0 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">33</td>
@@ -862,7 +853,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/charlmeharly22-ux"><img src="https://avatars.githubusercontent.com/u/233180104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/charlmeharly22-ux"><b>Charlme Harly</b></a><br><sub>&#64;charlmeharly22-ux · 1 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">32</td>
@@ -871,7 +862,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/truedawrin"><img src="https://avatars.githubusercontent.com/u/295479190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/truedawrin"><b>True Dawrin</b></a><br><sub>&#64;truedawrin · 2 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">30</td>
@@ -880,7 +871,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/sameditovenski56-prog"><img src="https://avatars.githubusercontent.com/u/254722984?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameditovenski56-prog"><b>Samedi Thovensky</b></a><br><sub>&#64;sameditovenski56-prog · 0 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">28</td>
@@ -889,11 +880,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Ing-me"><img src="https://avatars.githubusercontent.com/u/75403621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ing-me"><b>Méide Djhymit</b></a><br><sub>&#64;Ing-me · 5 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">23</td>
 <td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/Lemayzeur"><img src="https://avatars.githubusercontent.com/u/16821387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lemayzeur"><b>Lub Lorry Lamysère</b></a><br><sub>&#64;Lemayzeur · 55 followers</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">28</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1202,7 +1202,7 @@
 | 4 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **10** | #1 |
 | 5 | [Louis Midson Lajeanty](https://github.com/midsonlajeanty) <sub>&#64;midsonlajeanty</sub> | **2** | #2 |
 | 6 | [Larry](https://github.com/creaturefeaturelarry) <sub>&#64;creaturefeaturelarry</sub> | **2** | #61 |
-| 7 | [Keitel Jovin](https://github.com/KeitelDOG) <sub>&#64;KeitelDOG</sub> | **1** | #92 |
+| 7 | [Keitel Jovin](https://github.com/KeitelDOG) <sub>&#64;KeitelDOG</sub> | **1** | #91 |
 
 </details>
 
@@ -1216,8 +1216,8 @@
 | 🥉 | [Alexandro Disla](https://github.com/AD0791) <sub>&#64;AD0791</sub> | **50** | #18 |
 | 4 | [Abel Lucas](https://github.com/uael) <sub>&#64;uael</sub> | **44** | #1 |
 | 5 | [Fednel&#95;Charite](https://github.com/Feddy509) <sub>&#64;Feddy509</sub> | **21** | #13 |
-| 6 | [Florus Kario](https://github.com/kario-13) <sub>&#64;kario-13</sub> | **5** | #71 |
-| 7 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **4** | #25 |
+| 6 | [Jyvor Slaadel Mortimer](https://github.com/antifugazis) <sub>&#64;antifugazis</sub> | **5** | #25 |
+| 7 | [Florus Kario](https://github.com/kario-13) <sub>&#64;kario-13</sub> | **5** | #71 |
 | 8 | [Mc](https://github.com/Cmackeydev) <sub>&#64;Cmackeydev</sub> | **3** | #56 |
 | 9 | [ELISE , DUFRENE boss CRYPTO](https://github.com/elisedufrene275-glitch) <sub>&#64;elisedufrene275-glitch</sub> | **3** | #219 |
 | 10 | [Mathurin Bloworlf](https://github.com/bloworlf) <sub>&#64;bloworlf</sub> | **3** | #253 |

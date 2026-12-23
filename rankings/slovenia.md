@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/slovenia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 831</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -654,17 +654,17 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><img src="https://github.com/tfourj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfourj/Palladium"><b>tfourj/Palladium</b></a><br><sub>iOS Media downloader app based on YT-DLP</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">12</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><img src="https://github.com/damogranlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/damogranlabs/classy_blocks"><b>damogranlabs/classy&#95;blocks</b></a><br><sub>Python classes for easier creation of OpenFOAM&#39;s blockMesh dictionaries.</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">57</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">92</td>
-<td><img src="https://github.com/tfourj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tfourj/Palladium"><b>tfourj/Palladium</b></a><br><sub>iOS Media downloader app based on YT-DLP</sub></td>
-<td align="right"><b>240</b></td>
-<td align="right">12</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">93</td>

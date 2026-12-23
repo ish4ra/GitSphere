@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.7k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/RE.json">JSON</a>
 
 </div>
 
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><img src="https://github.com/USM-CHU-FGuyon.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/USM-CHU-FGuyon/BlendedICU"><b>USM-CHU-FGuyon/BlendedICU</b></a><br><sub>OMOP standardization pipeline for ICU databases</sub></td>
-<td align="right"><b>48</b></td>
+<td align="right"><b>49</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 14 | ████████ | 160 | #15 <a href="https://github.com/USM-CHU-FGuyon/BlendedICU">USM-CHU-FGuyon/BlendedICU</a> |
+| Python | 14 | ████████ | 161 | #15 <a href="https://github.com/USM-CHU-FGuyon/BlendedICU">USM-CHU-FGuyon/BlendedICU</a> |
 | JavaScript | 13 | ███████▍ | 102 | #23 <a href="https://github.com/pixelhumain/pixelhumain">pixelhumain/pixelhumain</a> |
 | TypeScript | 9 | █████▏ | 323 | #2 <a href="https://github.com/PhilDL/react-router-gospel-stack">PhilDL/react-router-gospel-stack</a> |
 | PHP | 8 | ████▋ | 333 | #6 <a href="https://github.com/fvsch/kirby-staticbuilder">fvsch/kirby-staticbuilder</a> |

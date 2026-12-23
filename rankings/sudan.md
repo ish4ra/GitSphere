@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 512</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/sudan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 513</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;2.9k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SD.json">JSON</a>
 
 </div>
 
@@ -325,31 +325,31 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/amolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amolood/Universal-Remote"><b>amolood/Universal-Remote</b></a><br><sub>A phone-based universal TV remote built with Flutter. Discover, pair, and control TVs and streaming devices on your loc…</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">5</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/amolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amolood/Log-Tracker-Module-Perfex-crm"><b>amolood/Log-Tracker-Module-Perfex-crm</b></a><br><sub>A powerful log management module for Perfex CRM with live dashboard, log filtering, Telegram alerts, and multi-language…</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Tayeb-Ali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tayeb-Ali/Larazoul"><b>Tayeb-Ali/Larazoul</b></a></td>
 <td align="right"><b>12</b></td>
 <td align="right">3</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/HussamAdil.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HussamAdil/awesome-PHP-youtube-channels"><b>HussamAdil/awesome-PHP-youtube-channels</b></a><br><sub>Awesome youtube channels list for php developers 🤩</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">1</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">47</td>
-<td><img src="https://github.com/amolood.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amolood/Universal-Remote"><b>amolood/Universal-Remote</b></a><br><sub>A phone-based universal TV remote built with Flutter. Discover, pair, and control TVs and streaming devices on your loc…</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">5</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -740,7 +740,7 @@
 | TypeScript | 7 | ████ | 57 | #32 <a href="https://github.com/oovaa/bro">oovaa/bro</a> |
 | Vue | 4 | ██▎ | 510 | #2 <a href="https://github.com/daemon-bixia/Avian-Template">daemon-bixia/Avian-Template</a> |
 | Java | 4 | ██▎ | 119 | #8 <a href="https://github.com/star4droid/Star2D">star4droid/Star2D</a> |
-| Dart | 4 | ██▎ | 58 | #22 <a href="https://github.com/3mrdevs/odoo_flutter_app">3mrdevs/odoo&#95;flutter&#95;app</a> |
+| Dart | 4 | ██▎ | 59 | #22 <a href="https://github.com/3mrdevs/odoo_flutter_app">3mrdevs/odoo&#95;flutter&#95;app</a> |
 | CSS | 4 | ██▎ | 49 | #24 <a href="https://github.com/the94air/larastrator">the94air/larastrator</a> |
 | Shell | 3 | █▊ | 43 | #36 <a href="https://github.com/semicode-ltd/scripts">semicode-ltd/scripts</a> |
 | C# | 3 | █▊ | 32 | #35 <a href="https://github.com/BekoSan/ProductivityFunctions">BekoSan/ProductivityFunctions</a> |

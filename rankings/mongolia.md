@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 631</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 635</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -234,17 +234,17 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/probayraka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/probayraka/SchoolManagementSystem-Mandakh"><b>probayraka/SchoolManagementSystem-Mandakh</b></a><br><sub>Online School Management System</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">16</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/tortuvshin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tortuvshin/memorize-extention"><b>tortuvshin/memorize-extention</b></a> <sub>archived</sub><br><sub>:rocket: Japanese-English-Mongolian dictionary. It lets you find words, kanji and more quickly and easily</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">15</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><img src="https://github.com/probayraka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/probayraka/SchoolManagementSystem-Mandakh"><b>probayraka/SchoolManagementSystem-Mandakh</b></a><br><sub>Online School Management System</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">16</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">33</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Java | 14 | ████████ | 805 | #3 <a href="https://github.com/clearflask/clearflask">clearflask/clearflask</a> |
-| JavaScript | 14 | ████████ | 520 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
+| JavaScript | 14 | ████████ | 521 | #10 <a href="https://github.com/tortuvshin/neuro">tortuvshin/neuro</a> |
 | TypeScript | 13 | ███████▍ | 1.7k | #4 <a href="https://github.com/intelligo-dev/intelligo">intelligo-dev/intelligo</a> |
 | Dart | 12 | ██████▉ | 1.1k | #2 <a href="https://github.com/flow-mn/flow">flow-mn/flow</a> |
 | PHP | 6 | ███▍ | 183 | #13 <a href="https://github.com/tortuvshin/boxshop">tortuvshin/boxshop</a> |
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
-- **Location discovery:** term 45 of 152 in round 1.
+- **Location discovery:** term 48 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

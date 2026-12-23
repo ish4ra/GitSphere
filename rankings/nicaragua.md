@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 721</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;4.5k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/NI.json">JSON</a>
 
 </div>
 
@@ -255,17 +255,17 @@
 </tr>
 <tr>
 <td align="right">34</td>
+<td><img src="https://github.com/FSSRepo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FSSRepo/cleo-editor-android"><b>FSSRepo/cleo-editor-android</b></a><br><sub>CLEO Editor for android, unofficial application for modding GTA:SA Android</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">12</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">35</td>
 <td><img src="https://github.com/dannygaray60.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dannygaray60/milanganote"><b>dannygaray60/milanganote</b></a><br><sub>Un clon de Milanote hecho en Godot 4.2</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">6</td>
 <td>GDScript</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/FSSRepo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FSSRepo/cleo-editor-android"><b>FSSRepo/cleo-editor-android</b></a><br><sub>CLEO Editor for android, unofficial application for modding GTA:SA Android</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">12</td>
-<td>Java</td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><img src="https://github.com/antonygiomarxdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonygiomarxdev/maverick"><b>antonygiomarxdev/maverick</b></a><br><sub>Offline-first LoRaWAN gateway + network server in a single binary. Runs on Raspberry Pi. No cloud required.</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><img src="https://github.com/paulomcnally.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulomcnally/sms-manager"><b>paulomcnally/sms-manager</b></a></td>
 <td align="right"><b>11</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/Orivera04.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orivera04/Matlab-funciones"><b>Orivera04/Matlab-funciones</b></a><br><sub>Conjuntos de funciones realizadas y recopiladas por mí durante la carrera.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/paulomcnally.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulomcnally/fb-id"><b>paulomcnally/fb-id</b></a><br><sub>Get page ID from facebook page url</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/paulomcnally.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paulomcnally/loopback-example-multitenant"><b>paulomcnally/loopback-example-multitenant</b></a><br><sub>Loopback with PostgreSQL Multitenant</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/DeybisMelendez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DeybisMelendez/maze-generator-godot"><b>DeybisMelendez/maze-generator-godot</b></a> <sub>archived</sub><br><sub>Maze generation with godot engine using Recursive Backtracking algorithm</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">2</td>
 <td>GDScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/antonygiomarxdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/antonygiomarxdev/synapse"><b>antonygiomarxdev/synapse</b></a><br><sub>Distributed inference infrastructure for Mixture-of-Experts models. Run large MoE models on consumer GPUs.</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">1</td>
 <td>Rust</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/derian-cordoba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/derian-cordoba/Thesis"><b>derian-cordoba/Thesis</b></a><br><sub>Development of a multiplatform application with the aim of streamlining and clarifying all medical issues that occur be…</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">1</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | HTML | 16 | ████████ | 648 | #4 <a href="https://github.com/gdgmanagua/jekyll-mdl">gdgmanagua/jekyll-mdl</a> |
-| JavaScript | 14 | ███████ | 343 | #11 <a href="https://github.com/paulomcnally/youtube-node">paulomcnally/youtube-node</a> |
+| JavaScript | 13 | ██████▌ | 332 | #11 <a href="https://github.com/paulomcnally/youtube-node">paulomcnally/youtube-node</a> |
 | Python | 10 | █████ | 1.4k | #1 <a href="https://github.com/miaru3d/FacebookBot">miaru3d/FacebookBot</a> |
 | TypeScript | 10 | █████ | 558 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
 | No language detected | 9 | ████▌ | 166 | #19 <a href="https://github.com/Izanami1618/AdultChannels">Izanami1618/AdultChannels</a> |
@@ -742,19 +742,19 @@
 | C# | 4 | ██ | 75 | #32 <a href="https://github.com/diegoxd12wee436/FluentWinForms">diegoxd12wee436/FluentWinForms</a> |
 | Lua | 3 | █▌ | 99 | #23 <a href="https://github.com/JezerM/oil-lsp-diagnostics.nvim">JezerM/oil-lsp-diagnostics.nvim</a> |
 | C++ | 3 | █▌ | 79 | #24 <a href="https://github.com/Crdzbird/flowder">Crdzbird/flowder</a> |
-| Java | 3 | █▌ | 73 | #35 <a href="https://github.com/FSSRepo/cleo-editor-android">FSSRepo/cleo-editor-android</a> |
+| Java | 3 | █▌ | 74 | #34 <a href="https://github.com/FSSRepo/cleo-editor-android">FSSRepo/cleo-editor-android</a> |
 | CSS | 2 | █ | 76 | #16 <a href="https://github.com/nerdify/db-schema-diagram">nerdify/db-schema-diagram</a> |
 | Jupyter Notebook | 2 | █ | 71 | #17 <a href="https://github.com/narencastellon/Serie-de-tiempo-con-Machine-Learning">narencastellon/Serie-de-tiempo-con-Mach…</a> |
 | Vue | 2 | █ | 55 | #33 <a href="https://github.com/LuisHCK/adm2">LuisHCK/adm2</a> |
 | Astro | 2 | █ | 33 | #55 <a href="https://github.com/felixicaza/codepen-concept">felixicaza/codepen-concept</a> |
 | PHP | 2 | █ | 28 | #68 <a href="https://github.com/CrisLottz/workforce-management">CrisLottz/workforce-management</a> |
+| Rust | 2 | █ | 23 | #94 <a href="https://github.com/antonygiomarxdev/maverick">antonygiomarxdev/maverick</a> |
 | Kotlin | 1 | ▌ | 139 | #8 <a href="https://github.com/Crdzbird/floaty_chathead">Crdzbird/floaty&#95;chathead</a> |
 | Solidity | 1 | ▌ | 55 | #18 <a href="https://github.com/Drakenwolf/Nft_Staking_System">Drakenwolf/Nft&#95;Staking&#95;System</a> |
 | C | 1 | ▌ | 32 | #29 <a href="https://github.com/JezerM/sea-greeter">JezerM/sea-greeter</a> |
 | Shell | 1 | ▌ | 19 | #46 <a href="https://github.com/UnknownDev2018/block-p2p-UDPGuard">UnknownDev2018/block-p2p-UDPGuard</a> |
 | Perl | 1 | ▌ | 17 | #57 <a href="https://github.com/altmas5/claro-wifi-pass-solver">altmas5/claro-wifi-pass-solver</a> |
 | Swift | 1 | ▌ | 13 | #83 <a href="https://github.com/louis1001/layer-explosion">louis1001/layer-explosion</a> |
-| Rust | 1 | ▌ | 11 | #99 <a href="https://github.com/antonygiomarxdev/synapse">antonygiomarxdev/synapse</a> |
 
 </details>
 

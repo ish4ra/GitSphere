@@ -99,8 +99,8 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/N1coc4colA"><img src="https://avatars.githubusercontent.com/u/50690360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1coc4colA"><b>N1coc4colA</b></a><br><sub>&#64;N1coc4colA · 20 followers</sub></td>
-<td align="right"><b>337</b></td>
-<td align="right">313</td>
+<td align="right"><b>346</b></td>
+<td align="right">322</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/sitle"><img src="https://avatars.githubusercontent.com/u/1747750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitle"><b>Léonard TAVAE</b></a><br><sub>&#64;sitle · 19 followers</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">121</td>
+<td align="right">86</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/syllebra"><img src="https://avatars.githubusercontent.com/u/15978413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syllebra"><b>BilboX</b></a><br><sub>&#64;syllebra · 5 followers</sub></td>
 <td align="right"><b>213</b></td>
 <td align="right">188</td>
 <td align="right">12</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/sitle"><img src="https://avatars.githubusercontent.com/u/1747750?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sitle"><b>Léonard TAVAE</b></a><br><sub>&#64;sitle · 19 followers</sub></td>
-<td align="right"><b>213</b></td>
-<td align="right">119</td>
-<td align="right">86</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -570,7 +570,7 @@
 | 🥉 | [jburckel](https://github.com/jburckel) <sub>&#64;jburckel</sub> | **221** | #5 |
 | 4 | [Romain Tartière](https://github.com/smortex) <sub>&#64;smortex</sub> | **216** | #4 |
 | 5 | [Cyril VINH-TUNG](https://github.com/cvinh) <sub>&#64;cvinh</sub> | **149** | #12 |
-| 6 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **86** | #15 |
+| 6 | [Léonard TAVAE](https://github.com/sitle) <sub>&#64;sitle</sub> | **86** | #14 |
 | 7 | [Chinmay Relkar](https://github.com/chinmayrelkar) <sub>&#64;chinmayrelkar</sub> | **71** | #11 |
 | 8 | [Jérôme Wacongne](https://github.com/ch4mpy) <sub>&#64;ch4mpy</sub> | **31** | #7 |
 | 9 | [Noah Temeharo](https://github.com/xbrimee) <sub>&#64;xbrimee</sub> | **23** | #18 |

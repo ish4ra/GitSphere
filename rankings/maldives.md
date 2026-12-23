@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;18k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;18k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MV.json">JSON</a>
 
 </div>
 
@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><img src="https://github.com/dhihacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhihacker/AirBandScan"><b>dhihacker/AirBandScan</b></a><br><sub>Scans the aviation band with an SDR, records every voice call on its own, and lets you listen, browse, and download the…</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">7</td>
-<td>C++</td>
-</tr>
-<tr>
-<td align="right">15</td>
 <td><img src="https://github.com/menixator.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/menixator/hotstring"><b>menixator/hotstring</b></a> <sub>archived</sub><br><sub>Trigger a Hotstring through dynamic means with Autohotkey</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">20</td>
 <td>AutoHotkey</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/dhihacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dhihacker/AirBandScan"><b>dhihacker/AirBandScan</b></a><br><sub>Scans the aviation band with an SDR, records every voice call on its own, and lets you listen, browse, and download the…</sub></td>
+<td align="right"><b>45</b></td>
+<td align="right">7</td>
+<td>C++</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/ayarse.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ayarse/popkorn"><b>ayarse/popkorn</b></a><br><sub>CSS Animations on steroids.</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">0</td>
+<td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -743,7 +743,7 @@
 | CSS | 2 | ▌ | 30 | #36 <a href="https://github.com/fallenbagel/Hint-of-Colors">fallenbagel/Hint-of-Colors</a> |
 | Dart | 2 | ▌ | 30 | #35 <a href="https://github.com/dunkerbunker/Ecom-flutter">dunkerbunker/Ecom-flutter</a> |
 | C | 2 | ▌ | 24 | #57 <a href="https://github.com/roris/mqueue">roris/mqueue</a> |
-| AutoHotkey | 1 | ▎ | 45 | #15 <a href="https://github.com/menixator/hotstring">menixator/hotstring</a> |
+| AutoHotkey | 1 | ▎ | 45 | #14 <a href="https://github.com/menixator/hotstring">menixator/hotstring</a> |
 | Java | 1 | ▎ | 23 | #32 <a href="https://github.com/muizzu/OpenVPN-Android">muizzu/OpenVPN-Android</a> |
 | Jupyter Notebook | 1 | ▎ | 19 | #40 <a href="https://github.com/DhivehiAI/TTS-Demos">DhivehiAI/TTS-Demos</a> |
 | C# | 1 | ▎ | 17 | #45 <a href="https://github.com/ameer1234567890/mb_MediaControl">ameer1234567890/mb&#95;MediaControl</a> |

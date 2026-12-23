@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 727</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 731</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -549,16 +549,16 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/leopiney"><img src="https://avatars.githubusercontent.com/u/15099524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leopiney"><b>Leonardo Piñeyro</b></a><br><sub>&#64;leopiney</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">37</td>
+<td><a href="https://github.com/gusgard"><img src="https://avatars.githubusercontent.com/u/2577356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusgard"><b>Gustavo Gard</b></a><br><sub>&#64;gusgard</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">83</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/gusgard"><img src="https://avatars.githubusercontent.com/u/2577356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gusgard"><b>Gustavo Gard</b></a><br><sub>&#64;gusgard</sub></td>
+<td><a href="https://github.com/leopiney"><img src="https://avatars.githubusercontent.com/u/15099524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leopiney"><b>Leonardo Piñeyro</b></a><br><sub>&#64;leopiney</sub></td>
 <td align="right"><b>85</b></td>
-<td align="right">83</td>
+<td align="right">37</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
 <tr>
@@ -733,9 +733,9 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Alvaro Gil](https://github.com/zevarito) <sub>&#64;zevarito</sub> | **68** | 40 | <sub>Uruguay</sub> |
-| 102 | [Federico &#39;Larroca&#39; La Rocca](https://github.com/git-artes) <sub>&#64;git-artes</sub> | **68** | 17 | <sub>Uruguay</sub> |
-| 103 | [Lev Gorodetskii](https://github.com/droserasprout) <sub>&#64;droserasprout</sub> | **67** | 56 | <sub>Montevideo, Uruguay</sub> |
-| 104 | [Cristian Encalada](https://github.com/cristian-encalada) <sub>&#64;cristian-encalada</sub> | **67** | 25 | <sub>Uruguay</sub> |
+| 102 | [Cristian Encalada](https://github.com/cristian-encalada) <sub>&#64;cristian-encalada</sub> | **68** | 25 | <sub>Uruguay</sub> |
+| 103 | [Federico &#39;Larroca&#39; La Rocca](https://github.com/git-artes) <sub>&#64;git-artes</sub> | **68** | 17 | <sub>Uruguay</sub> |
+| 104 | [Lev Gorodetskii](https://github.com/droserasprout) <sub>&#64;droserasprout</sub> | **67** | 56 | <sub>Montevideo, Uruguay</sub> |
 | 105 | [José Ignacio Costa](https://github.com/joseicosta) <sub>&#64;joseicosta</sub> | **67** | 13 | <sub>Montevideo, Uruguay</sub> |
 | 106 | [Gastón Giménez](https://github.com/notsag-dev) <sub>&#64;notsag-dev</sub> | **66** | 71 | <sub>Uruguay</sub> |
 | 107 | [Andrés Moreira](https://github.com/andrix) <sub>&#64;andrix</sub> | **66** | 38 | <sub>Montevideo, Uruguay</sub> |
@@ -765,11 +765,11 @@
 | 131 | [Leti Esperón](https://github.com/letiesperon) <sub>&#64;letiesperon</sub> | **54** | 19 | <sub>Montevideo, Uruguay</sub> |
 | 132 | [Emilio &quot;Emo&quot; Franceschini](https://github.com/EmoPorEmilio) <sub>&#64;EmoPorEmilio</sub> | **53** | 86 | <sub>Montevideo, Uruguay</sub> |
 | 133 | [John Nelson](https://github.com/celador) <sub>&#64;celador</sub> | **53** | 50 | <sub>Uruguay</sub> |
-| 134 | [Renan Ribeiro Moura Cimino &#124; arch.33](https://github.com/renan-prometheus-arch) <sub>&#64;renan-prometheus-arch</sub> | **53** | 25 | <sub>uruguay</sub> |
-| 135 | [Belén Matto](https://github.com/mattowsh) <sub>&#64;mattowsh</sub> | **53** | 22 | <sub>Uruguay</sub> |
-| 136 | [Thordekk](https://github.com/Thordekk) <sub>&#64;Thordekk</sub> | **52** | 139 | <sub>Uruguay</sub> |
-| 137 | [Mariano Ruiz](https://github.com/mrsarm) <sub>&#64;mrsarm</sub> | **52** | 41 | <sub>Punta del Este, Uruguay</sub> |
-| 138 | [Rodrigo Iloro](https://github.com/rodrigoi) <sub>&#64;rodrigoi</sub> | **52** | 26 | <sub>Punta del Este, Uruguay</sub> |
+| 134 | [Belén Matto](https://github.com/mattowsh) <sub>&#64;mattowsh</sub> | **53** | 22 | <sub>Uruguay</sub> |
+| 135 | [Thordekk](https://github.com/Thordekk) <sub>&#64;Thordekk</sub> | **52** | 139 | <sub>Uruguay</sub> |
+| 136 | [Mariano Ruiz](https://github.com/mrsarm) <sub>&#64;mrsarm</sub> | **52** | 41 | <sub>Punta del Este, Uruguay</sub> |
+| 137 | [Rodrigo Iloro](https://github.com/rodrigoi) <sub>&#64;rodrigoi</sub> | **52** | 26 | <sub>Punta del Este, Uruguay</sub> |
+| 138 | [Renan Ribeiro Moura Cimino &#124; arch.33](https://github.com/renan-prometheus-arch) <sub>&#64;renan-prometheus-arch</sub> | **52** | 25 | <sub>uruguay</sub> |
 | 139 | [Andy Boedo](https://github.com/aboedo) <sub>&#64;aboedo</sub> | **52** | 14 | <sub>Uruguay</sub> |
 | 140 | [Joaquin Beceiro](https://github.com/JoaquinBeceiro) <sub>&#64;JoaquinBeceiro</sub> | **51** | 34 | <sub>Montevideo, Uruguay</sub> |
 | 141 | [Diego Ernst](https://github.com/dernster) <sub>&#64;dernster</sub> | **51** | 29 | <sub>Uruguay</sub> |

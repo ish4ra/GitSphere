@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 785</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -802,13 +802,13 @@
 | 168 | [Normunds Grūzītis](https://github.com/normundsg) <sub>&#64;normundsg</sub> | **33** | 3 | <sub>Latvia</sub> |
 | 169 | [Dmitri Fedotov](https://github.com/defo89) <sub>&#64;defo89</sub> | **32** | 103 | <sub>Daugavpils, Latvia</sub> |
 | 170 | [Jānis Miezītis](https://github.com/janjiss) <sub>&#64;janjiss</sub> | **32** | 86 | <sub>Latvia, Riga</sub> |
-| 171 | [Gatis Tomsons](https://github.com/gacha) <sub>&#64;gacha</sub> | **32** | 26 | <sub>Ventspils, Latvia</sub> |
-| 172 | [GeoFro](https://github.com/GeoFro) <sub>&#64;GeoFro</sub> | **32** | 24 | <sub>Latvia</sub> |
-| 173 | [Jāzeps Baško](https://github.com/jbasko) <sub>&#64;jbasko</sub> | **32** | 21 | <sub>Latvia</sub> |
-| 174 | [Vladya](https://github.com/NyashniyVladya) <sub>&#64;NyashniyVladya</sub> | **32** | 21 | <sub>Latvia</sub> |
-| 175 | [Scandiweb.com](https://github.com/scandiwebcom) <sub>&#64;scandiwebcom</sub> | **32** | 16 | <sub>Riga, Latvia</sub> |
-| 176 | [Leonids Maslovs](https://github.com/leonardinius) <sub>&#64;leonardinius</sub> | **31** | 84 | <sub>Riga, Latvia</sub> |
-| 177 | [Kristian](https://github.com/Quintui) <sub>&#64;Quintui</sub> | **31** | 76 | <sub>Latvia, Jurmala</sub> |
+| 171 | [Kristian](https://github.com/Quintui) <sub>&#64;Quintui</sub> | **32** | 78 | <sub>Latvia, Jurmala</sub> |
+| 172 | [Gatis Tomsons](https://github.com/gacha) <sub>&#64;gacha</sub> | **32** | 26 | <sub>Ventspils, Latvia</sub> |
+| 173 | [GeoFro](https://github.com/GeoFro) <sub>&#64;GeoFro</sub> | **32** | 24 | <sub>Latvia</sub> |
+| 174 | [Jāzeps Baško](https://github.com/jbasko) <sub>&#64;jbasko</sub> | **32** | 21 | <sub>Latvia</sub> |
+| 175 | [Vladya](https://github.com/NyashniyVladya) <sub>&#64;NyashniyVladya</sub> | **32** | 21 | <sub>Latvia</sub> |
+| 176 | [Scandiweb.com](https://github.com/scandiwebcom) <sub>&#64;scandiwebcom</sub> | **32** | 16 | <sub>Riga, Latvia</sub> |
+| 177 | [Leonids Maslovs](https://github.com/leonardinius) <sub>&#64;leonardinius</sub> | **31** | 84 | <sub>Riga, Latvia</sub> |
 | 178 | [Gusts Kaksis](https://github.com/gusc) <sub>&#64;gusc</sub> | **31** | 32 | <sub>Riga, Latvia</sub> |
 | 179 | [Rolands Usāns](https://github.com/rolandsusans) <sub>&#64;rolandsusans</sub> | **31** | 32 | <sub>Latvia, Riga</sub> |
 | 180 | [Oleg Korsak](https://github.com/kamikaze) <sub>&#64;kamikaze</sub> | **31** | 31 | <sub>Riga, Latvia</sub> |
@@ -1368,7 +1368,7 @@
 | 718 | [Edijs Petersons](https://github.com/eddpeterson) <sub>&#64;eddpeterson</sub> | **9** | 0 | <sub>Riga, Latvia</sub> |
 | 719 | [mr.k](https://github.com/OKrisss) <sub>&#64;OKrisss</sub> | **9** | 0 | <sub>Latvia, Riga</sub> |
 | 720 | [Vladimir Potapov](https://github.com/vpotap) <sub>&#64;vpotap</sub> | **8** | 104 | <sub>Latvia, Riga</sub> |
-| 721 | [sergeym](https://github.com/sergeym) <sub>&#64;sergeym</sub> | **8** | 79 | <sub>Latvia</sub> |
+| 721 | [sergeym](https://github.com/sergeym) <sub>&#64;sergeym</sub> | **8** | 80 | <sub>Latvia</sub> |
 | 722 | [Dmitrijs Minajevs](https://github.com/minajevs) <sub>&#64;minajevs</sub> | **8** | 66 | <sub>Riga, Latvia</sub> |
 | 723 | [Ilya L](https://github.com/mushketer888) <sub>&#64;mushketer888</sub> | **8** | 62 | <sub>Riga, Latvia</sub> |
 | 724 | [Andrew Maksimov](https://github.com/amaks) <sub>&#64;amaks</sub> | **8** | 59 | <sub>Riga, Latvia</sub> |
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,017 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 14 of 136 in round 1.
+- **Location discovery:** term 17 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

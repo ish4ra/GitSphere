@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 601</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 602</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/abdullokhonz"><img src="https://avatars.githubusercontent.com/u/153506949?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdullokhonz"><b>Abdullokhon Ghaibulloev</b></a><br><sub>&#64;abdullokhonz</sub></td>
-<td align="right"><b>433</b></td>
+<td align="right"><b>434</b></td>
 <td align="right">23</td>
 <td><sub>Khujand, Tajikistan</sub></td>
 </tr>
@@ -1459,8 +1459,8 @@
 | 801 | [Karimzoda Mustafo](https://github.com/karimzade4444) <sub>&#64;karimzade4444</sub> | **0** | 35 | <sub>st. Ayni 48, Dushanbe, Tajikist…</sub> |
 | 802 | [Muhammadsaid Vosidov](https://github.com/VosidovMuhammadsaid) <sub>&#64;VosidovMuhammadsaid</sub> | **0** | 35 | <sub>Tajikistan</sub> |
 | 803 | [Rustam Nortadzhiev](https://github.com/nortadzhiev-rustam) <sub>&#64;nortadzhiev-rustam</sub> | **0** | 33 | <sub>Dushanbe</sub> |
-| 804 | [Farzod Somoni](https://github.com/somoni69) <sub>&#64;somoni69</sub> | **0** | 27 | <sub>Tajikistan, Dushanbe</sub> |
-| 805 | [Don Ho](https://github.com/GPTurbo) <sub>&#64;GPTurbo</sub> | **0** | 26 | <sub>Tajikistan</sub> |
+| 804 | [Don Ho](https://github.com/GPTurbo) <sub>&#64;GPTurbo</sub> | **0** | 27 | <sub>Tajikistan</sub> |
+| 805 | [Farzod Somoni](https://github.com/somoni69) <sub>&#64;somoni69</sub> | **0** | 27 | <sub>Tajikistan, Dushanbe</sub> |
 | 806 | [hafizi](https://github.com/anvarhafizi) <sub>&#64;anvarhafizi</sub> | **0** | 25 | <sub>Dushanbe</sub> |
 | 807 | [vvewrix](https://github.com/Magasah) <sub>&#64;Magasah</sub> | **0** | 25 | <sub>Tajikistan</sub> |
 | 808 | [yahyokhoja](https://github.com/yahyokhoja) <sub>&#64;yahyokhoja</sub> | **0** | 25 | <sub>tajikistan</sub> |

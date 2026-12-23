@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 842</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/mexico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 848</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><img src="https://github.com/andresaraujo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andresaraujo/timeago.dart"><b>andresaraujo/timeago.dart</b></a><br><sub>A library useful for creating fuzzy timestamps. (e.g. &quot;5 minutes ago&quot;)</sub></td>
 <td align="right"><b>674</b></td>
-<td align="right">233</td>
+<td align="right">232</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -411,14 +411,14 @@
 <td align="right">56</td>
 <td><img src="https://github.com/kosme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kosme/arduinoFFT"><b>kosme/arduinoFFT</b></a><br><sub>Fast Fourier Transform for Arduino</sub></td>
 <td align="right"><b>666</b></td>
-<td align="right">182</td>
+<td align="right">181</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><img src="https://github.com/luisbocanegra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn"><b>luisbocanegra/plasma-smart-video-wallpaper-reborn</b></a><br><sub>Plasma 6 wallpaper plugin to play videos on your Desktop/Lock Screen.</sub></td>
 <td align="right"><b>656</b></td>
-<td align="right">47</td>
+<td align="right">46</td>
 <td>QML</td>
 </tr>
 <tr>

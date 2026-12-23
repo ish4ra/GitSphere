@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | <a href="./contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟢 146</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/monaco.md">👥<br><sub>Developers</sub><br><sub>🟢 383</sub></a> | <a href="./contributors/monaco.md">🔥<br><sub>Contributors</sub><br><sub>🟢 145</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -188,7 +188,7 @@
 <td><img src="https://github.com/iho-ohi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iho-ohi/TWCWG"><b>iho-ohi/TWCWG</b></a><br><sub>Purpose of the repository is to facilitate easier and more efficient collaboration on TWCWG tasks, including S-104 and…</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">6</td>
-<td>Lua</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">25</td>
@@ -735,8 +735,8 @@
 | No language detected | 22 | ████████ | 347 | #8 <a href="https://github.com/openrasta/openrasta">openrasta/openrasta</a> |
 | Python | 11 | ████ | 541 | #1 <a href="https://github.com/flowkeeper-org/fk-desktop">flowkeeper-org/fk-desktop</a> |
 | JavaScript | 8 | ██▉ | 293 | #5 <a href="https://github.com/Orion98MC/node_rrd">Orion98MC/node&#95;rrd</a> |
-| Lua | 8 | ██▉ | 189 | #11 <a href="https://github.com/iho-ohi/S-101_Portrayal-Catalogue">iho-ohi/S-101&#95;Portrayal-Catalogue</a> |
-| HTML | 7 | ██▌ | 82 | #19 <a href="https://github.com/iho-ohi/S100Resources">iho-ohi/S100Resources</a> |
+| HTML | 8 | ██▉ | 104 | #19 <a href="https://github.com/iho-ohi/S100Resources">iho-ohi/S100Resources</a> |
+| Lua | 7 | ██▌ | 167 | #11 <a href="https://github.com/iho-ohi/S-101_Portrayal-Catalogue">iho-ohi/S-101&#95;Portrayal-Catalogue</a> |
 | C# | 6 | ██▏ | 296 | #2 <a href="https://github.com/openrasta/archived-openrasta-legacy">openrasta/archived-openrasta-legacy</a> |
 | TypeScript | 6 | ██▏ | 179 | #6 <a href="https://github.com/LovelessCodes/hono-better-auth">LovelessCodes/hono-better-auth</a> |
 | Java | 5 | █▉ | 72 | #15 <a href="https://github.com/mortii/Minesweeper">mortii/Minesweeper</a> |

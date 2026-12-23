@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 797</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 800</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><img src="https://github.com/ahmed-alnassif.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmed-alnassif/ReSuSFS"><b>ahmed-alnassif/ReSuSFS</b></a><br><sub>SuSFS for KernelSU (Built-in &amp; LKM Supported) &#124; Strong Hiding by Default &#124; Powerful UserHub Script Manager with Schedul…</sub></td>
-<td align="right"><b>220</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
@@ -381,45 +381,45 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/kids_school_education_laravel_11"><b>Eng-Hasan-Hajjar/kids&#95;school&#95;education&#95;laravel&#95;11</b></a><br><sub>kids&#95;school&#95;education&#95;laravel&#95;11 برنامج تعليمي لإدارة محتوى علمي لمدرسة أطفال باستخدام اللارافيل</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/py3-with-namaa"><b>Eng-Hasan-Hajjar/py3-with-namaa</b></a><br><sub>py3 with namaa</sub></td>
 <td align="right"><b>36</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/glaucuslinux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/glaucuslinux/rad"><b>glaucuslinux/rad</b></a><br><sub>glaucus package builder</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">3</td>
 <td>Nim</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/abdnh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdnh/aw-watcher-anki"><b>abdnh/aw-watcher-anki</b></a><br><sub>ActivityWatch watcher for Anki</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">2</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/11"><b>Eng-Hasan-Hajjar/11</b></a><br><sub>11</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/analyst_data_with-python"><b>Eng-Hasan-Hajjar/analyst&#95;data&#95;with-python</b></a><br><sub>analyst&#95;data&#95;with python</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/Eng-Hasan-Hajjar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Eng-Hasan-Hajjar/kids_school_education_laravel_11"><b>Eng-Hasan-Hajjar/kids&#95;school&#95;education&#95;laravel&#95;11</b></a><br><sub>kids&#95;school&#95;education&#95;laravel&#95;11 برنامج تعليمي لإدارة محتوى علمي لمدرسة أطفال باستخدام اللارافيل</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">0</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 1.7k | #2 <a href="https://github.com/yaser01/mkv-muxing-batch-gui">yaser01/mkv-muxing-batch-gui</a> |
-| JavaScript | 13 | █████▌ | 978 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
+| JavaScript | 13 | █████▌ | 984 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
 | No language detected | 12 | █████ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
 | TypeScript | 8 | ███▍ | 589 | #16 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
 | HTML | 8 | ███▍ | 394 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
@@ -747,7 +747,7 @@
 | Jupyter Notebook | 1 | ▍ | 4.3k | #1 <a href="https://github.com/evoiz/Agentic-Design-Patterns">evoiz/Agentic-Design-Patterns</a> |
 | Swift | 1 | ▍ | 173 | #7 <a href="https://github.com/musamatini/WarpKey">musamatini/WarpKey</a> |
 | Kotlin | 1 | ▍ | 106 | #14 <a href="https://github.com/osamaalek/Kiosk-Launcher">osamaalek/Kiosk-Launcher</a> |
-| Nim | 1 | ▍ | 35 | #53 <a href="https://github.com/glaucuslinux/rad">glaucuslinux/rad</a> |
+| Nim | 1 | ▍ | 35 | #54 <a href="https://github.com/glaucuslinux/rad">glaucuslinux/rad</a> |
 | Go | 1 | ▍ | 32 | #84 <a href="https://github.com/Red1C3/go-pong">Red1C3/go-pong</a> |
 | Tcl | 1 | ▍ | 32 | #78 <a href="https://github.com/Eng-Hasan-Hajjar/auto_py_to_exe">Eng-Hasan-Hajjar/auto&#95;py&#95;to&#95;exe</a> |
 | MATLAB | 1 | ▍ | 30 | #87 <a href="https://github.com/maher-alndiwee/WSN-NSGA-III">maher-alndiwee/WSN-NSGA-III</a> |

@@ -521,18 +521,18 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/gatdongk"><img src="https://avatars.githubusercontent.com/u/227011016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatdongk"><b>Gatdong Kim</b></a><br><sub>&#64;gatdongk · 0 followers</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">19</td>
+<td><a href="https://github.com/Terrah211"><img src="https://avatars.githubusercontent.com/u/332166680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Terrah211"><b>Terrah211</b></a><br><sub>&#64;Terrah211 · 0 followers</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/Terrah211"><img src="https://avatars.githubusercontent.com/u/332166680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Terrah211"><b>Terrah211</b></a><br><sub>&#64;Terrah211 · 0 followers</sub></td>
-<td align="right"><b>23</b></td>
-<td align="right">21</td>
+<td><a href="https://github.com/gatdongk"><img src="https://avatars.githubusercontent.com/u/227011016?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gatdongk"><b>Gatdong Kim</b></a><br><sub>&#64;gatdongk · 0 followers</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">16</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

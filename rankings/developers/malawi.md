@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 730</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 733</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Iankulani"><img src="https://avatars.githubusercontent.com/u/161088906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iankulani"><b>Ian Carter Kulani</b></a><br><sub>&#64;Iankulani</sub></td>
-<td align="right"><b>2,876</b></td>
+<td align="right"><b>2,880</b></td>
 <td align="right">725</td>
 <td><sub>Mzimba, Malawi</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/lapfoxtrax"><img src="https://avatars.githubusercontent.com/u/203366154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lapfoxtrax"><b>⦻ 𝐉𝐔𝐃𝐀𝐒 𝐕𝐀𝐋 ⦻</b></a><br><sub>&#64;lapfoxtrax</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">2</td>
 <td><sub>Sinyala • #1 Evan lover&lt;33</sub></td>
 </tr>
@@ -409,16 +409,16 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/baobab"><img src="https://avatars.githubusercontent.com/u/6483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baobab"><b>Baobab Health Trust</b></a><br><sub>&#64;baobab</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">4</td>
+<td><a href="https://github.com/MichaelKazembe"><img src="https://avatars.githubusercontent.com/u/122834780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelKazembe"><b>Michael Tatani Kazembe</b></a><br><sub>&#64;MichaelKazembe</sub></td>
+<td align="right"><b>54</b></td>
+<td align="right">68</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/MichaelKazembe"><img src="https://avatars.githubusercontent.com/u/122834780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelKazembe"><b>Michael Tatani Kazembe</b></a><br><sub>&#64;MichaelKazembe</sub></td>
+<td><a href="https://github.com/baobab"><img src="https://avatars.githubusercontent.com/u/6483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baobab"><b>Baobab Health Trust</b></a><br><sub>&#64;baobab</sub></td>
 <td align="right"><b>54</b></td>
-<td align="right">68</td>
+<td align="right">4</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Harry Kachigamba](https://github.com/Harry-Kachigamba) <sub>&#64;Harry-Kachigamba</sub> | **31** | 38 | <sub>Lilongwe, Malawi</sub> |
-| 102 | [Wanga Kanjala](https://github.com/V014) <sub>&#64;V014</sub> | **31** | 27 | <sub>Blantyre, Malawi</sub> |
+| 102 | [Wanga Kanjala](https://github.com/V014) <sub>&#64;V014</sub> | **31** | 26 | <sub>Blantyre, Malawi</sub> |
 | 103 | [Owen Onions](https://github.com/Kyryo) <sub>&#64;Kyryo</sub> | **31** | 4 | <sub>Lilongwe, Malawi</sub> |
 | 104 | [Innocent S. Bvalani](https://github.com/innobv8) <sub>&#64;innobv8</sub> | **31** | 3 | <sub>Lilongwe, Malawi</sub> |
 | 105 | [Joseph Dzanja](https://github.com/Joseph-Dzanja) <sub>&#64;Joseph-Dzanja</sub> | **30** | 17 | <sub>Malawi</sub> |

@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Hinojosa12"><img src="https://avatars.githubusercontent.com/u/121617857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hinojosa12"><b>olcide</b></a><br><sub>&#64;Hinojosa12 · 0 followers</sub></td>
-<td align="right"><b>356</b></td>
-<td align="right">354</td>
+<td align="right"><b>358</b></td>
+<td align="right">356</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

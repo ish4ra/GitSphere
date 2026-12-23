@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/south-africa.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/south-africa.md">🔥<br><sub>Contributors</sub><br><sub>🟡 830</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/VernonGrant.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/VernonGrant/gnu-c-language-manual"><b>VernonGrant/gnu-c-language-manual</b></a><br><sub>This is a mirror of Richard Stallman&#39;s GNU C Language Intro and Reference, available in Markdown and PDF.</sub></td>
 <td align="right"><b>695</b></td>
-<td align="right">44</td>
+<td align="right">45</td>
 <td>—</td>
 </tr>
 <tr>
@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><img src="https://github.com/AbsaOSS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbsaOSS/spline"><b>AbsaOSS/spline</b></a><br><sub>Data Lineage Tracking And Visualization Solution</sub></td>
 <td align="right"><b>670</b></td>
-<td align="right">153</td>
+<td align="right">152</td>
 <td>Scala</td>
 </tr>
 <tr>

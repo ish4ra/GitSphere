@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/malawi.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 730</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/malawi.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 733</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -290,80 +290,80 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/vengeance_bot"><b>Iankulani/vengeance&#95;bot</b></a><br><sub>Vengeance Bot is a next-generation, modular command-and-control (C2) framework designed for authorized penetration test…</sub></td>
+<td align="right"><b>14</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">40</td>
 <td><img src="https://github.com/StevenKamwaza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StevenKamwaza/RoleBaseAuthAPI_Demo"><b>StevenKamwaza/RoleBaseAuthAPI&#95;Demo</b></a></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/malawi-ministry-of-health-dhd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malawi-ministry-of-health-dhd/malawi-react-map"><b>malawi-ministry-of-health-dhd/malawi-react-map</b></a><br><sub>An Interactive SVG Map of Malawi and its Districts</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/HBFLEX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HBFLEX/spacelabs-firestoreorm"><b>HBFLEX/spacelabs-firestoreorm</b></a><br><sub>A firebase, firestore ORM for node js</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/michsethowusu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/michsethowusu/kasanoma"><b>michsethowusu/kasanoma</b></a><br><sub>Offline-first TTS models for African languages</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">2</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/Bright-Phiri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bright-Phiri/JavaFX-Antiviral-Treatment-Client-Management-Information-System"><b>Bright-Phiri/JavaFX-Antiviral-Treatment-Client-Management-Information-System</b></a><br><sub>A system designed for hospitals to ensure the integrity of record keeping, patient tracking, and drug dispensary.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">1</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Cyber-prince-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyber-prince-k/ecommerce-system"><b>Cyber-prince-k/ecommerce-system</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/Cyber-prince-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyber-prince-k/portfolio"><b>Cyber-prince-k/portfolio</b></a><br><sub>this all about prince</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/Cyber-prince-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyber-prince-k/queue-management-system"><b>Cyber-prince-k/queue-management-system</b></a><br><sub>this all about management of patient queue at hospitals and asigning them to defferent depqrtments.</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/Cyber-prince-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Cyber-prince-k/zintasa-hourly-internet-access-control"><b>Cyber-prince-k/zintasa-hourly-internet-access-control</b></a></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/golang-malawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/golang-malawi/geneveev"><b>golang-malawi/geneveev</b></a> <sub>archived</sub><br><sub>A command-line tool to generate Yup, Zod schemas and Dart classes from Go structs</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">0</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">49</td>
-<td><img src="https://github.com/Iankulani.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Iankulani/vengeance_bot"><b>Iankulani/vengeance&#95;bot</b></a><br><sub>Vengeance Bot is a next-generation, modular command-and-control (C2) framework designed for authorized penetration test…</sub></td>
-<td align="right"><b>13</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -732,23 +732,23 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| Python | 29 | ████████ | 440 | #5 <a href="https://github.com/JimmyXtesla/BILN">JimmyXtesla/BILN</a> |
+| Python | 29 | ████████ | 441 | #5 <a href="https://github.com/JimmyXtesla/BILN">JimmyXtesla/BILN</a> |
 | JavaScript | 11 | ███ | 287 | #1 <a href="https://github.com/ngomile/anigrab">ngomile/anigrab</a> |
 | No language detected | 10 | ██▊ | 199 | #8 <a href="https://github.com/BenedictZuze/FL_Studio_2026_Unlocked">BenedictZuze/FL&#95;Studio&#95;2026&#95;Unlocked</a> |
 | Go | 7 | █▉ | 210 | #3 <a href="https://github.com/zikani03/groupby">zikani03/groupby</a> |
 | Rust | 6 | █▋ | 133 | #4 <a href="https://github.com/Iankulani/2020_Malawi_Fresh_Presidential_Election">Iankulani/2020&#95;Malawi&#95;Fresh&#95;Presidentia…</a> |
 | PHP | 6 | █▋ | 85 | #16 <a href="https://github.com/tnmdevs/ussd">tnmdevs/ussd</a> |
-| HTML | 6 | █▋ | 67 | #45 <a href="https://github.com/Cyber-prince-k/portfolio">Cyber-prince-k/portfolio</a> |
+| HTML | 6 | █▋ | 67 | #46 <a href="https://github.com/Cyber-prince-k/portfolio">Cyber-prince-k/portfolio</a> |
 | Java | 5 | █▍ | 151 | #2 <a href="https://github.com/creditdatamw/zerocell">creditdatamw/zerocell</a> |
 | TypeScript | 4 | █▏ | 107 | #6 <a href="https://github.com/jonace-mpelule/the-express-boilerplate">jonace-mpelule/the-express-boilerplate</a> |
 | Dart | 4 | █▏ | 48 | #28 <a href="https://github.com/doreanbyte/katswiri">doreanbyte/katswiri</a> |
 | C++ | 3 | ▉ | 43 | #23 <a href="https://github.com/StevenKamwaza/weather-staion-iot">StevenKamwaza/weather-staion-iot</a> |
-| C# | 3 | ▉ | 37 | #39 <a href="https://github.com/StevenKamwaza/RoleBaseAuthAPI_Demo">StevenKamwaza/RoleBaseAuthAPI&#95;Demo</a> |
+| C# | 3 | ▉ | 37 | #40 <a href="https://github.com/StevenKamwaza/RoleBaseAuthAPI_Demo">StevenKamwaza/RoleBaseAuthAPI&#95;Demo</a> |
 | Ruby | 2 | ▌ | 78 | #10 <a href="https://github.com/baobab/bart">baobab/bart</a> |
 | Assembly | 1 | ▎ | 45 | #9 <a href="https://github.com/Iankulani/Accurate-Cyber-Defense-Assembly-Tool">Iankulani/Accurate-Cyber-Defense-Assemb…</a> |
 | Lua | 1 | ▎ | 26 | #20 <a href="https://github.com/mitosisX/Limer-Limekit">mitosisX/Limer-Limekit</a> |
 | Vue | 1 | ▎ | 15 | #34 <a href="https://github.com/zikani03/papermaker">zikani03/papermaker</a> |
-| Jupyter Notebook | 1 | ▎ | 13 | #42 <a href="https://github.com/michsethowusu/kasanoma">michsethowusu/kasanoma</a> |
+| Jupyter Notebook | 1 | ▎ | 13 | #43 <a href="https://github.com/michsethowusu/kasanoma">michsethowusu/kasanoma</a> |
 
 </details>
 

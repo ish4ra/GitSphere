@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/med-mostapha"><img src="https://avatars.githubusercontent.com/u/155838307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/med-mostapha"><b>Mohamed Elmoustapha</b></a><br><sub>&#64;med-mostapha · 0 followers</sub></td>
-<td align="right"><b>825</b></td>
-<td align="right">806</td>
+<td align="right"><b>868</b></td>
+<td align="right">849</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>

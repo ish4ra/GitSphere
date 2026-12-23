@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/hfsyung"><img src="https://avatars.githubusercontent.com/u/25619002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfsyung"><b>hfsyung</b></a><br><sub>&#64;hfsyung · 3 followers</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/Vortex93"><img src="https://avatars.githubusercontent.com/u/10325225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vortex93"><b>Derwin Tromp</b></a><br><sub>&#64;Vortex93 · 3 followers</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">42</td>
@@ -115,19 +124,10 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/skyviewwatersports"><img src="https://avatars.githubusercontent.com/u/309352334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skyviewwatersports"><b>Parasailing by Skyview Watersports Aruba</b></a><br><sub>&#64;skyviewwatersports · 0 followers</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">42</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/hfsyung"><img src="https://avatars.githubusercontent.com/u/25619002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hfsyung"><b>hfsyung</b></a><br><sub>&#64;hfsyung · 3 followers</sub></td>
-<td align="right"><b>44</b></td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -493,7 +493,7 @@
 | 7 | [Alan A.](https://github.com/aarends) <sub>&#64;aarends</sub> | **2** | #36 |
 | 8 | [Aqua](https://github.com/AquaPEaches) <sub>&#64;AquaPEaches</sub> | **1** | #5 |
 | 9 | [ahwanulm](https://github.com/ahwanulm) <sub>&#64;ahwanulm</sub> | **1** | #7 |
-| 10 | [Derwin Tromp](https://github.com/Vortex93) <sub>&#64;Vortex93</sub> | **1** | #10 |
+| 10 | [Derwin Tromp](https://github.com/Vortex93) <sub>&#64;Vortex93</sub> | **1** | #11 |
 
 </details>
 
