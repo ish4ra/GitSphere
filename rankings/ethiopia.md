@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ethiopia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ethiopia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 984</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><img src="https://github.com/Bereky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bereky/mern-ecommerce"><b>Bereky/mern-ecommerce</b></a><br><sub>Ecommerce application &#124; React &#124; Node &#124; Express &#124; MongoDB &#124; MERN</sub></td>
 <td align="right"><b>170</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>782</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;98k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>782</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;98k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ZM.json">JSON</a>
 
 </div>
 
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/Simbarasheat"><img src="https://avatars.githubusercontent.com/u/272188287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Simbarasheat"><b>Simbarashe Augustus Tembo</b></a><br><sub>&#64;Simbarasheat · 5 followers</sub></td>
-<td align="right"><b>994</b></td>
-<td align="right">974</td>
+<td align="right"><b>1,006</b></td>
+<td align="right">986</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -378,8 +378,8 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/Slade-creator"><img src="https://avatars.githubusercontent.com/u/133086205?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Slade-creator"><b>Elton chiwala</b></a><br><sub>&#64;Slade-creator · 3 followers</sub></td>
-<td align="right"><b>431</b></td>
-<td align="right">334</td>
+<td align="right"><b>418</b></td>
+<td align="right">322</td>
 <td align="right">25</td>
 <td align="right">1</td>
 <td align="right">58</td>
@@ -397,7 +397,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/Mr-Ninja1"><img src="https://avatars.githubusercontent.com/u/179193455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-Ninja1"><b>Taonga Kulture sikalumbi</b></a><br><sub>&#64;Mr-Ninja1 · 1 followers</sub></td>
 <td align="right"><b>414</b></td>
-<td align="right">407</td>
+<td align="right">409</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -485,6 +485,15 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/chishibekabwe7"><img src="https://avatars.githubusercontent.com/u/121695530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chishibekabwe7"><b>CHISHIBE KABWE</b></a><br><sub>&#64;chishibekabwe7 · 1 followers</sub></td>
+<td align="right"><b>358</b></td>
+<td align="right">305</td>
+<td align="right">0</td>
+<td align="right">1</td>
+<td align="right">36</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/simwawatim"><img src="https://avatars.githubusercontent.com/u/211800622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simwawatim"><b>Timothy Simwawa</b></a><br><sub>&#64;simwawatim · 6 followers</sub></td>
 <td align="right"><b>356</b></td>
 <td align="right">308</td>
@@ -493,7 +502,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/pumulo-mufalali"><img src="https://avatars.githubusercontent.com/u/110940686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pumulo-mufalali"><b>Pumulo Mufalali</b></a><br><sub>&#64;pumulo-mufalali · 45 followers</sub></td>
 <td align="right"><b>352</b></td>
 <td align="right">347</td>
@@ -502,7 +511,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Brighton13"><img src="https://avatars.githubusercontent.com/u/83787693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brighton13"><b>Banda Brighton</b></a><br><sub>&#64;Brighton13 · 3 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">334</td>
@@ -511,22 +520,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/wamunyima3"><img src="https://avatars.githubusercontent.com/u/51529595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wamunyima3"><b>Wamunyima Mukelabai</b></a><br><sub>&#64;wamunyima3 · 6 followers</sub></td>
 <td align="right"><b>348</b></td>
 <td align="right">329</td>
 <td align="right">9</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/chishibekabwe7"><img src="https://avatars.githubusercontent.com/u/121695530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chishibekabwe7"><b>CHISHIBE KABWE</b></a><br><sub>&#64;chishibekabwe7 · 1 followers</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">298</td>
-<td align="right">0</td>
-<td align="right">1</td>
-<td align="right">36</td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -1690,7 +1690,7 @@
 | 🥈 | [Mwangilwa Zimba](https://github.com/mwan9ilwa) <sub>&#64;mwan9ilwa</sub> | **61** | #45 |
 | 🥉 | [Elton chiwala](https://github.com/Slade-creator) <sub>&#64;Slade-creator</sub> | **58** | #40 |
 | 4 | [Chavic](https://github.com/chavic) <sub>&#64;chavic</sub> | **38** | #35 |
-| 5 | [CHISHIBE KABWE](https://github.com/chishibekabwe7) <sub>&#64;chishibekabwe7</sub> | **36** | #56 |
+| 5 | [CHISHIBE KABWE](https://github.com/chishibekabwe7) <sub>&#64;chishibekabwe7</sub> | **36** | #52 |
 | 6 | [Chanda Mulenga](https://github.com/stctheproducer) <sub>&#64;stctheproducer</sub> | **36** | #281 |
 | 7 | [Zyambo](https://github.com/sangwani-coder) <sub>&#64;sangwani-coder</sub> | **33** | #33 |
 | 8 | [Isaac Miti](https://github.com/ikayz) <sub>&#64;ikayz</sub> | **31** | #84 |

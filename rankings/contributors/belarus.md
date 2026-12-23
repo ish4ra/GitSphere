@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 667</sub> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 668</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>667</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;168k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>668</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;169k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BY.json">JSON</a>
 
 </div>
 
@@ -404,6 +404,15 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><a href="https://github.com/nbulaj"><img src="https://avatars.githubusercontent.com/u/1443426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbulaj"><b>Nikita Bulai</b></a><br><sub>&#64;nbulaj · 82 followers</sub></td>
+<td align="right"><b>768</b></td>
+<td align="right">388</td>
+<td align="right">41</td>
+<td align="right">338</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><a href="https://github.com/StarLeG"><img src="https://avatars.githubusercontent.com/u/47080725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/StarLeG"><b>ElecrtoManBY</b></a><br><sub>&#64;StarLeG · 2 followers</sub></td>
 <td align="right"><b>760</b></td>
 <td align="right">727</td>
@@ -412,7 +421,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/likemusic"><img src="https://avatars.githubusercontent.com/u/603401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/likemusic"><b>Valerij Ivashchenko</b></a><br><sub>&#64;likemusic · 20 followers</sub></td>
 <td align="right"><b>743</b></td>
 <td align="right">670</td>
@@ -421,22 +430,13 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/dzmitrys-dev"><img src="https://avatars.githubusercontent.com/u/2528948?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dzmitrys-dev"><b>Dzmitry Sukhau</b></a><br><sub>&#64;dzmitrys-dev · 14 followers</sub></td>
 <td align="right"><b>736</b></td>
 <td align="right">706</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">7</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/nbulaj"><img src="https://avatars.githubusercontent.com/u/1443426?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nbulaj"><b>Nikita Bulai</b></a><br><sub>&#64;nbulaj · 82 followers</sub></td>
-<td align="right"><b>735</b></td>
-<td align="right">370</td>
-<td align="right">32</td>
-<td align="right">332</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -530,6 +530,15 @@
 </tr>
 <tr>
 <td align="right">57</td>
+<td><a href="https://github.com/Vadimohka"><img src="https://avatars.githubusercontent.com/u/32556101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vadimohka"><b>Vadim Vladymtsev</b></a><br><sub>&#64;Vadimohka · 66 followers</sub></td>
+<td align="right"><b>604</b></td>
+<td align="right">518</td>
+<td align="right">52</td>
+<td align="right">0</td>
+<td align="right">27</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><a href="https://github.com/SkorbezhArtem"><img src="https://avatars.githubusercontent.com/u/77806640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SkorbezhArtem"><b>Artem Skorbezh</b></a><br><sub>&#64;SkorbezhArtem · 1 followers</sub></td>
 <td align="right"><b>603</b></td>
 <td align="right">490</td>
@@ -538,22 +547,13 @@
 <td align="right">28</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/PigStep"><img src="https://avatars.githubusercontent.com/u/91902697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PigStep"><b>VlaDDOS</b></a><br><sub>&#64;PigStep · 11 followers</sub></td>
 <td align="right"><b>597</b></td>
 <td align="right">552</td>
 <td align="right">34</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/Vadimohka"><img src="https://avatars.githubusercontent.com/u/32556101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vadimohka"><b>Vadim Vladymtsev</b></a><br><sub>&#64;Vadimohka · 66 followers</sub></td>
-<td align="right"><b>590</b></td>
-<td align="right">511</td>
-<td align="right">45</td>
-<td align="right">0</td>
-<td align="right">27</td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -773,21 +773,21 @@
 </tr>
 <tr>
 <td align="right">84</td>
+<td><a href="https://github.com/DmitryScaletta"><img src="https://avatars.githubusercontent.com/u/5096735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DmitryScaletta"><b>DmitryScaletta</b></a><br><sub>&#64;DmitryScaletta · 60 followers</sub></td>
+<td align="right"><b>366</b></td>
+<td align="right">334</td>
+<td align="right">4</td>
+<td align="right">1</td>
+<td align="right">20</td>
+</tr>
+<tr>
+<td align="right">85</td>
 <td><a href="https://github.com/BEPb"><img src="https://avatars.githubusercontent.com/u/57312267?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BEPb"><b>Andrej Marinchenko</b></a><br><sub>&#64;BEPb · 28,947 followers</sub></td>
 <td align="right"><b>363</b></td>
 <td align="right">363</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/DmitryScaletta"><img src="https://avatars.githubusercontent.com/u/5096735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DmitryScaletta"><b>DmitryScaletta</b></a><br><sub>&#64;DmitryScaletta · 60 followers</sub></td>
-<td align="right"><b>363</b></td>
-<td align="right">330</td>
-<td align="right">4</td>
-<td align="right">1</td>
-<td align="right">22</td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–667
+### Ranks 101–668
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–667</b></summary>
+<summary><b>Ranks 501–668</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1508,15 +1508,16 @@
 | 656 | [Nikolay Gudyno](https://github.com/ahalay994) <sub>&#64;ahalay994</sub> | **1** | 0 | 0 | 0 | 0 |
 | 657 | [AlexKaroh](https://github.com/AlexKaroh) <sub>&#64;AlexKaroh</sub> | **1** | 0 | 0 | 0 | 0 |
 | 658 | [Aliaksandr Varachai](https://github.com/AliaksandrVarachai) <sub>&#64;AliaksandrVarachai</sub> | **1** | 0 | 0 | 0 | 0 |
-| 659 | [Yauheni Vaniushyn](https://github.com/d90375) <sub>&#64;d90375</sub> | **1** | 0 | 0 | 0 | 0 |
-| 660 | [Aliaksandr Matsveyeu](https://github.com/matveev96) <sub>&#64;matveev96</sub> | **1** | 0 | 0 | 0 | 0 |
-| 661 | [Nik Os](https://github.com/sandiks) <sub>&#64;sandiks</sub> | **1** | 0 | 0 | 0 | 0 |
-| 662 | [Tolik](https://github.com/Anat0ly337) <sub>&#64;Anat0ly337</sub> | **1** | 0 | 0 | 0 | 0 |
-| 663 | [Ivan](https://github.com/Java-zhara) <sub>&#64;Java-zhara</sub> | **1** | 0 | 0 | 0 | 0 |
-| 664 | [Yuri Labatsevich](https://github.com/labatsevich) <sub>&#64;labatsevich</sub> | **1** | 0 | 0 | 0 | 0 |
-| 665 | [Vlad](https://github.com/scratchor) <sub>&#64;scratchor</sub> | **1** | 0 | 0 | 0 | 0 |
-| 666 | [Stanislav Trebnikov](https://github.com/stasonpokemon) <sub>&#64;stasonpokemon</sub> | **1** | 0 | 0 | 0 | 0 |
-| 667 | [Igor Taren](https://github.com/tarigor) <sub>&#64;tarigor</sub> | **1** | 0 | 0 | 0 | 0 |
+| 659 | [Ivan Sapego](https://github.com/Bartimeu1) <sub>&#64;Bartimeu1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 660 | [Yauheni Vaniushyn](https://github.com/d90375) <sub>&#64;d90375</sub> | **1** | 0 | 0 | 0 | 0 |
+| 661 | [Aliaksandr Matsveyeu](https://github.com/matveev96) <sub>&#64;matveev96</sub> | **1** | 0 | 0 | 0 | 0 |
+| 662 | [Nik Os](https://github.com/sandiks) <sub>&#64;sandiks</sub> | **1** | 0 | 0 | 0 | 0 |
+| 663 | [Tolik](https://github.com/Anat0ly337) <sub>&#64;Anat0ly337</sub> | **1** | 0 | 0 | 0 | 0 |
+| 664 | [Ivan](https://github.com/Java-zhara) <sub>&#64;Java-zhara</sub> | **1** | 0 | 0 | 0 | 0 |
+| 665 | [Yuri Labatsevich](https://github.com/labatsevich) <sub>&#64;labatsevich</sub> | **1** | 0 | 0 | 0 | 0 |
+| 666 | [Vlad](https://github.com/scratchor) <sub>&#64;scratchor</sub> | **1** | 0 | 0 | 0 | 0 |
+| 667 | [Stanislav Trebnikov](https://github.com/stasonpokemon) <sub>&#64;stasonpokemon</sub> | **1** | 0 | 0 | 0 | 0 |
+| 668 | [Igor Taren](https://github.com/tarigor) <sub>&#64;tarigor</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1547,7 +1548,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Dmitry Kurochkin](https://github.com/kudima03) <sub>&#64;kudima03</sub> | **4,381** | #1 |
 | 🥈 | [Pavel Pikta](https://github.com/pavelpikta) <sub>&#64;pavelpikta</sub> | **782** | #13 |
-| 🥉 | [Nikita Bulai](https://github.com/nbulaj) <sub>&#64;nbulaj</sub> | **332** | #46 |
+| 🥉 | [Nikita Bulai](https://github.com/nbulaj) <sub>&#64;nbulaj</sub> | **338** | #43 |
 | 4 | [Kastuś Novikaŭ](https://github.com/Kickoman) <sub>&#64;Kickoman</sub> | **144** | #30 |
 | 5 | [fxpw](https://github.com/fxpw) <sub>&#64;fxpw</sub> | **110** | #69 |
 | 6 | [Alex](https://github.com/AlexIHavr) <sub>&#64;AlexIHavr</sub> | **102** | #159 |
@@ -1580,7 +1581,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,092 of 2,500 discovered developers (1,408 awaiting measurement).
+- **Measured:** 1,093 of 2,500 discovered developers (1,407 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 159 in round 1.

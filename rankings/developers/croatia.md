@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 851</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 852</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin</sub></td>
-<td align="right"><b>37,582</b></td>
+<td align="right"><b>37,583</b></td>
 <td align="right">172</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/nibzard"><img src="https://avatars.githubusercontent.com/u/6250945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nibzard"><b>Nikola Balic</b></a><br><sub>&#64;nibzard</sub></td>
 <td align="right"><b>314</b></td>
-<td align="right">246</td>
+<td align="right">247</td>
 <td><sub>Split, Croatia</sub></td>
 </tr>
 <tr>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/dark64"><img src="https://avatars.githubusercontent.com/u/26434260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dark64"><b>Darko Macesic</b></a><br><sub>&#64;dark64</sub></td>
+<td><a href="https://github.com/igorbenic"><img src="https://avatars.githubusercontent.com/u/1537130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/igorbenic"><b>Igor Benić</b></a><br><sub>&#64;igorbenic</sub></td>
 <td align="right"><b>94</b></td>
-<td align="right">65</td>
-<td><sub>Croatia</sub></td>
+<td align="right">56</td>
+<td><sub>Rijeka, Croatia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,11 +732,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Igor Benić](https://github.com/igorbenic) <sub>&#64;igorbenic</sub> | **94** | 56 | <sub>Rijeka, Croatia</sub> |
-| 102 | [Dragan Gaić](https://github.com/gajotres) <sub>&#64;gajotres</sub> | **94** | 45 | <sub>Croatia</sub> |
-| 103 | [Marko Topolnik](https://github.com/mtopolnik) <sub>&#64;mtopolnik</sub> | **94** | 36 | <sub>Zagreb, Croatia</sub> |
-| 104 | [Vedran Bilopavlović](https://github.com/vbilopav) <sub>&#64;vbilopav</sub> | **94** | 0 | <sub>Zagreb</sub> |
-| 105 | [Kristijan Bartol](https://github.com/kristijanbartol) <sub>&#64;kristijanbartol</sub> | **93** | 69 | <sub>Croatia</sub> |
+| 101 | [Dragan Gaić](https://github.com/gajotres) <sub>&#64;gajotres</sub> | **94** | 45 | <sub>Croatia</sub> |
+| 102 | [Marko Topolnik](https://github.com/mtopolnik) <sub>&#64;mtopolnik</sub> | **94** | 36 | <sub>Zagreb, Croatia</sub> |
+| 103 | [Vedran Bilopavlović](https://github.com/vbilopav) <sub>&#64;vbilopav</sub> | **94** | 0 | <sub>Zagreb</sub> |
+| 104 | [Kristijan Bartol](https://github.com/kristijanbartol) <sub>&#64;kristijanbartol</sub> | **93** | 69 | <sub>Croatia</sub> |
+| 105 | [Darko Macesic](https://github.com/dark64) <sub>&#64;dark64</sub> | **93** | 65 | <sub>Croatia</sub> |
 | 106 | [Tinifan](https://github.com/Tiniifan) <sub>&#64;Tiniifan</sub> | **92** | 35 | <sub>Croatia</sub> |
 | 107 | [Marin Heđeš](https://github.com/SincerelyFaust) <sub>&#64;SincerelyFaust</sub> | **92** | 13 | <sub>Croatia</sub> |
 | 108 | [Milan Mitch Jelicanin](https://github.com/jelicanin) <sub>&#64;jelicanin</sub> | **91** | 62 | <sub>Zagreb, Croatia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,246 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,245 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

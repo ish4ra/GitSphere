@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/gmahota"><img src="https://avatars.githubusercontent.com/u/5019560?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gmahota"><b>Guimaraes Mahota Jr.</b></a><br><sub>&#64;gmahota</sub></td>
-<td align="right"><b>315</b></td>
+<td align="right"><b>313</b></td>
 <td align="right">195</td>
 <td><sub>Maputo, Mozambique</sub></td>
 </tr>
@@ -1506,9 +1506,9 @@
 | 848 | [Ernesto Sitoe](https://github.com/r00tm4n) <sub>&#64;r00tm4n</sub> | **2** | 33 | <sub>Mozambique</sub> |
 | 849 | [Oscar Ndodo](https://github.com/oscarndodo) <sub>&#64;oscarndodo</sub> | **2** | 31 | <sub>Nampula, Mozambique</sub> |
 | 850 | [Daniel Massuanganhe](https://github.com/danielmaela04) <sub>&#64;danielmaela04</sub> | **2** | 30 | <sub>Moçambique</sub> |
-| 851 | [Calton Gigueira](https://github.com/Calton-Gigueira) <sub>&#64;Calton-Gigueira</sub> | **2** | 29 | <sub>Quelimane</sub> |
-| 852 | [Edmilson Filimone](https://github.com/Edmilson-Filimone) <sub>&#64;Edmilson-Filimone</sub> | **2** | 29 | <sub>Maputo</sub> |
-| 853 | [Muvimbene Daniel Maposse](https://github.com/Eng-M10) <sub>&#64;Eng-M10</sub> | **2** | 29 | <sub>Mozambique</sub> |
+| 851 | [Muvimbene Daniel Maposse](https://github.com/Eng-M10) <sub>&#64;Eng-M10</sub> | **2** | 30 | <sub>Mozambique</sub> |
+| 852 | [Calton Gigueira](https://github.com/Calton-Gigueira) <sub>&#64;Calton-Gigueira</sub> | **2** | 29 | <sub>Quelimane</sub> |
+| 853 | [Edmilson Filimone](https://github.com/Edmilson-Filimone) <sub>&#64;Edmilson-Filimone</sub> | **2** | 29 | <sub>Maputo</sub> |
 | 854 | [Joel Soto](https://github.com/JoellSoto) <sub>&#64;JoellSoto</sub> | **2** | 29 | <sub>Matola, Mozambique</sub> |
 | 855 | [Alberto Mabjaia](https://github.com/alberto-mabjaia) <sub>&#64;alberto-mabjaia</sub> | **2** | 27 | <sub>Mozambique</sub> |
 | 856 | [Eusebio Maposse](https://github.com/emaposse) <sub>&#64;emaposse</sub> | **2** | 27 | <sub>Mozambique</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,892 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 49 of 92 in round 1.
+- **Location discovery:** term 52 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

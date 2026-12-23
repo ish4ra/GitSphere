@@ -18,7 +18,7 @@
   {"rank":9,"id":"MDQ6VXNlcjYwMzk5NTI=","login":"gernest","name":"Geofrey Ernest","url":"https://github.com/gernest","avatarUrl":"https://avatars.githubusercontent.com/u/6039952?s=80&v=4","followers":410,"publicRepos":333,"location":"Arusha, Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":10,"id":"MDQ6VXNlcjg1MjAzNjY3","login":"TheCollinsByte","name":"Collins Boniface","url":"https://github.com/TheCollinsByte","avatarUrl":"https://avatars.githubusercontent.com/u/85203667?s=80&v=4","followers":391,"publicRepos":16,"location":"Arusha, Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":11,"id":"MDQ6VXNlcjg0ODQxNjY5","login":"benny-png","name":"Benjamin Maziku Mashimba","url":"https://github.com/benny-png","avatarUrl":"https://avatars.githubusercontent.com/u/84841669?s=80&v=4","followers":384,"publicRepos":229,"location":"Dar Es Salaam, TANZANIA","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
-  {"rank":12,"id":"MDQ6VXNlcjY4MzMyMTM3","login":"TripleHat","name":null,"url":"https://github.com/TripleHat","avatarUrl":"https://avatars.githubusercontent.com/u/68332137?s=80&v=4","followers":311,"publicRepos":62,"location":"Tanzania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":12,"id":"MDQ6VXNlcjY4MzMyMTM3","login":"TripleHat","name":null,"url":"https://github.com/TripleHat","avatarUrl":"https://avatars.githubusercontent.com/u/68332137?s=80&v=4","followers":311,"publicRepos":62,"location":"Tanzania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":13,"id":"U_kgDOCdx6_w","login":"mwijay12","name":"Mwijay Davie","url":"https://github.com/mwijay12","avatarUrl":"https://avatars.githubusercontent.com/u/165444351?s=80&v=4","followers":283,"publicRepos":54,"location":"Dar es Salaam, Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":14,"id":"U_kgDOB8BLQA","login":"UtpalCoding","name":"Utpal Coding","url":"https://github.com/UtpalCoding","avatarUrl":"https://avatars.githubusercontent.com/u/130042688?s=80&v=4","followers":267,"publicRepos":17,"location":"Nasa","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":15,"id":"U_kgDOB6gsRw","login":"gilbertmunuotz","name":"Gilbert Munuo","url":"https://github.com/gilbertmunuotz","avatarUrl":"https://avatars.githubusercontent.com/u/128461895?s=80&v=4","followers":248,"publicRepos":28,"location":"Tanzania","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBfukSw","login":"JRuggy","name":"Jaston Justine Rugarabamu","url":"https://github.com/JRuggy","avatarUrl":"https://avatars.githubusercontent.com/u/100377675?s=80&v=4","followers":7,"publicRepos":23,"location":"Dar Es Salaam","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"U_kgDOCTRQOQ","login":"developer-MAZOYA","name":"Eng.Mazoya","url":"https://github.com/developer-MAZOYA","avatarUrl":"https://avatars.githubusercontent.com/u/154423353?s=80&v=4","followers":7,"publicRepos":20,"location":"Dodoma, Tanzania","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "e8a7c59fec72dc58",
-"updatedAt": "2026-12-23T11:55:53.555Z",
+"contentHash": "cc2896d35b4fa429",
+"updatedAt": "2026-12-23T15:37:31.735Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T11:55:53.555Z"
+"generatedAt": "2026-12-23T15:37:31.735Z"
 }

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>740</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;206k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>740</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;206k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MD.json">JSON</a>
 
 </div>
 
@@ -971,27 +971,27 @@
 | 135 | [tomaCezar1](https://github.com/tomaCezar1) <sub>&#64;tomaCezar1</sub> | **291** | 283 | 0 | 0 | 0 |
 | 136 | [Philip Lykov](https://github.com/PhilipLykov) <sub>&#64;PhilipLykov</sub> | **287** | 267 | 13 | 0 | 0 |
 | 137 | [Buza Dan](https://github.com/buzadandeveloper) <sub>&#64;buzadandeveloper</sub> | **287** | 249 | 33 | 0 | 1 |
-| 138 | [Corneliu](https://github.com/muffindud) <sub>&#64;muffindud</sub> | **282** | 221 | 54 | 3 | 0 |
-| 139 | [Evgeniy Cheban](https://github.com/evgeniycheban) <sub>&#64;evgeniycheban</sub> | **280** | 163 | 56 | 13 | 48 |
-| 140 | [Sadwick](https://github.com/sdwck) <sub>&#64;sdwck</sub> | **276** | 265 | 2 | 0 | 0 |
-| 141 | [Vladimir](https://github.com/LegoDev94) <sub>&#64;LegoDev94</sub> | **274** | 250 | 0 | 0 | 0 |
-| 142 | [Ion Dodon](https://github.com/iondodon) <sub>&#64;iondodon</sub> | **273** | 265 | 0 | 0 | 0 |
-| 143 | [Dmitrii](https://github.com/Dimass-dev) <sub>&#64;Dimass-dev</sub> | **273** | 265 | 0 | 0 | 0 |
-| 144 | [BlackBaroness](https://github.com/BlackBaroness) <sub>&#64;BlackBaroness</sub> | **271** | 189 | 35 | 2 | 24 |
-| 145 | [Vitalii Meizer](https://github.com/mejzerVitaliy) <sub>&#64;mejzerVitaliy</sub> | **270** | 197 | 24 | 0 | 0 |
-| 146 | [Frimu Dumitru](https://github.com/Dimo0-n) <sub>&#64;Dimo0-n</sub> | **261** | 247 | 11 | 0 | 0 |
-| 147 | [Marin](https://github.com/MarinBizarreAdventure) <sub>&#64;MarinBizarreAdventure</sub> | **261** | 210 | 2 | 35 | 0 |
-| 148 | [Madalina](https://github.com/MadalinaDev) <sub>&#64;MadalinaDev</sub> | **261** | 136 | 61 | 26 | 31 |
-| 149 | [Sergiu Gherasim](https://github.com/Klavrin) <sub>&#64;Klavrin</sub> | **258** | 237 | 11 | 0 | 0 |
-| 150 | [Dan](https://github.com/DanRotaru) <sub>&#64;DanRotaru</sub> | **258** | 218 | 16 | 0 | 10 |
-| 151 | [vitalik&#95;brz](https://github.com/vitaliebrz) <sub>&#64;vitaliebrz</sub> | **256** | 220 | 19 | 0 | 0 |
-| 152 | [Sergiu Chilat](https://github.com/sergiuchilat) <sub>&#64;sergiuchilat</sub> | **254** | 248 | 1 | 0 | 0 |
-| 153 | [Vitalie Lazu](https://github.com/vitaliel) <sub>&#64;vitaliel</sub> | **245** | 219 | 23 | 0 | 0 |
-| 154 | [vition vlad](https://github.com/VitionVlad) <sub>&#64;VitionVlad</sub> | **243** | 241 | 0 | 0 | 0 |
-| 155 | [Vanea](https://github.com/Infiteri) <sub>&#64;Infiteri</sub> | **243** | 239 | 0 | 0 | 0 |
-| 156 | [Sorin Hodoroja](https://github.com/hodorojasorin) <sub>&#64;hodorojasorin</sub> | **241** | 231 | 0 | 0 | 0 |
-| 157 | [Angroys](https://github.com/Angroys) <sub>&#64;Angroys</sub> | **238** | 182 | 42 | 1 | 2 |
-| 158 | [Andrei Surdu](https://github.com/awps) <sub>&#64;awps</sub> | **238** | 177 | 59 | 0 | 2 |
+| 138 | [Andrei Surdu](https://github.com/awps) <sub>&#64;awps</sub> | **286** | 216 | 68 | 0 | 2 |
+| 139 | [Corneliu](https://github.com/muffindud) <sub>&#64;muffindud</sub> | **282** | 221 | 54 | 3 | 0 |
+| 140 | [Evgeniy Cheban](https://github.com/evgeniycheban) <sub>&#64;evgeniycheban</sub> | **280** | 163 | 56 | 13 | 48 |
+| 141 | [Sadwick](https://github.com/sdwck) <sub>&#64;sdwck</sub> | **276** | 265 | 2 | 0 | 0 |
+| 142 | [Vladimir](https://github.com/LegoDev94) <sub>&#64;LegoDev94</sub> | **274** | 250 | 0 | 0 | 0 |
+| 143 | [Ion Dodon](https://github.com/iondodon) <sub>&#64;iondodon</sub> | **273** | 265 | 0 | 0 | 0 |
+| 144 | [Dmitrii](https://github.com/Dimass-dev) <sub>&#64;Dimass-dev</sub> | **273** | 265 | 0 | 0 | 0 |
+| 145 | [BlackBaroness](https://github.com/BlackBaroness) <sub>&#64;BlackBaroness</sub> | **271** | 189 | 35 | 2 | 24 |
+| 146 | [Vitalii Meizer](https://github.com/mejzerVitaliy) <sub>&#64;mejzerVitaliy</sub> | **270** | 197 | 24 | 0 | 0 |
+| 147 | [Frimu Dumitru](https://github.com/Dimo0-n) <sub>&#64;Dimo0-n</sub> | **261** | 247 | 11 | 0 | 0 |
+| 148 | [Marin](https://github.com/MarinBizarreAdventure) <sub>&#64;MarinBizarreAdventure</sub> | **261** | 210 | 2 | 35 | 0 |
+| 149 | [Madalina](https://github.com/MadalinaDev) <sub>&#64;MadalinaDev</sub> | **261** | 136 | 61 | 26 | 31 |
+| 150 | [Sergiu Gherasim](https://github.com/Klavrin) <sub>&#64;Klavrin</sub> | **258** | 237 | 11 | 0 | 0 |
+| 151 | [Dan](https://github.com/DanRotaru) <sub>&#64;DanRotaru</sub> | **258** | 218 | 16 | 0 | 10 |
+| 152 | [vitalik&#95;brz](https://github.com/vitaliebrz) <sub>&#64;vitaliebrz</sub> | **256** | 220 | 19 | 0 | 0 |
+| 153 | [Sergiu Chilat](https://github.com/sergiuchilat) <sub>&#64;sergiuchilat</sub> | **254** | 248 | 1 | 0 | 0 |
+| 154 | [Vitalie Lazu](https://github.com/vitaliel) <sub>&#64;vitaliel</sub> | **245** | 219 | 23 | 0 | 0 |
+| 155 | [vition vlad](https://github.com/VitionVlad) <sub>&#64;VitionVlad</sub> | **243** | 241 | 0 | 0 | 0 |
+| 156 | [Vanea](https://github.com/Infiteri) <sub>&#64;Infiteri</sub> | **243** | 239 | 0 | 0 | 0 |
+| 157 | [Sorin Hodoroja](https://github.com/hodorojasorin) <sub>&#64;hodorojasorin</sub> | **241** | 231 | 0 | 0 | 0 |
+| 158 | [Angroys](https://github.com/Angroys) <sub>&#64;Angroys</sub> | **238** | 182 | 42 | 1 | 2 |
 | 159 | [Denis Cuciuc](https://github.com/deniscuciuc) <sub>&#64;deniscuciuc</sub> | **234** | 192 | 25 | 1 | 0 |
 | 160 | [Sergey](https://github.com/disbeliefff) <sub>&#64;disbeliefff</sub> | **233** | 197 | 14 | 0 | 14 |
 | 161 | [Dima Botezatu](https://github.com/lao9s) <sub>&#64;lao9s</sub> | **231** | 181 | 42 | 0 | 0 |
@@ -1653,10 +1653,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,091 of 1,959 discovered developers (868 awaiting measurement).
+- **Measured:** 1,091 of 1,960 discovered developers (869 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 51 of 126 in round 2.
+- **Location discovery:** term 54 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

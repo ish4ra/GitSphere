@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 861</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><img src="https://github.com/sghr-sdqi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sghr-sdqi/NIGHTRIDE"><b>sghr-sdqi/NIGHTRIDE</b></a></td>
+<td align="right"><b>38</b></td>
+<td align="right">1</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><img src="https://github.com/Nasratullah-Shafiq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nasratullah-Shafiq/Nasratullah-Shafiq"><b>Nasratullah-Shafiq/Nasratullah-Shafiq</b></a></td>
 <td align="right"><b>38</b></td>
 <td align="right">0</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><img src="https://github.com/sghr-sdqi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sghr-sdqi/NIGHTRIDE"><b>sghr-sdqi/NIGHTRIDE</b></a></td>
-<td align="right"><b>37</b></td>
-<td align="right">1</td>
-<td>CSS</td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -740,7 +740,7 @@
 | Python | 6 | █▌ | 368 | #28 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
 | Java | 5 | █▎ | 977 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
 | TypeScript | 4 | █ | 293 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |
-| CSS | 3 | ▊ | 107 | #70 <a href="https://github.com/sghr-sdqi/NIGHTRIDE">sghr-sdqi/NIGHTRIDE</a> |
+| CSS | 3 | ▊ | 108 | #69 <a href="https://github.com/sghr-sdqi/NIGHTRIDE">sghr-sdqi/NIGHTRIDE</a> |
 | Rust | 2 | ▌ | 675 | #5 <a href="https://github.com/AryanpurTech/BlueEngine">AryanpurTech/BlueEngine</a> |
 | HTML | 2 | ▌ | 167 | #31 <a href="https://github.com/shayanheidari01/rubika">shayanheidari01/rubika</a> |
 | C# | 2 | ▌ | 66 | #94 <a href="https://github.com/Nasratullah-Shafiq/Calculator">Nasratullah-Shafiq/Calculator</a> |

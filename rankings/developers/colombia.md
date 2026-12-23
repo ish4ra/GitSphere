@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/MichellMurallas"><img src="https://avatars.githubusercontent.com/u/96792398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichellMurallas"><b>Miguel Angel</b></a><br><sub>&#64;MichellMurallas</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>323</b></td>
 <td align="right">37</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/davidjose47sudo"><img src="https://avatars.githubusercontent.com/u/78758821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davidjose47sudo"><b>David Silva</b></a><br><sub>&#64;davidjose47sudo</sub></td>
-<td align="right"><b>312</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">16</td>
 <td><sub>Barranquilla</sub></td>
 </tr>
@@ -417,14 +417,14 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/CarlosMendez1997Col"><img src="https://avatars.githubusercontent.com/u/132113522?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CarlosMendez1997Col"><b>Carlos Mendez</b></a><br><sub>&#64;CarlosMendez1997Col</sub></td>
-<td align="right"><b>306</b></td>
+<td align="right"><b>305</b></td>
 <td align="right">24</td>
 <td><sub>Bogotá, Colombia</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/marcos-rg"><img src="https://avatars.githubusercontent.com/u/138086115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcos-rg"><b>Marcos Reyes</b></a><br><sub>&#64;marcos-rg</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">8</td>
 <td><sub>Colombia</sub></td>
 </tr>

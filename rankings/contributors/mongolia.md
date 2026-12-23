@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>652</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;93k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>652</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;93k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MN.json">JSON</a>
 
 </div>
 
@@ -107,6 +107,15 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/Ericwasepic127"><img src="https://avatars.githubusercontent.com/u/236621357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ericwasepic127"><b>Erkhembayr Batjargal</b></a><br><sub>&#64;Ericwasepic127 · 62 followers</sub></td>
+<td align="right"><b>1,370</b></td>
+<td align="right">1,298</td>
+<td align="right">21</td>
+<td align="right">1</td>
+<td align="right">18</td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/Amartuvshins0404"><img src="https://avatars.githubusercontent.com/u/65982680?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amartuvshins0404"><b>Amartuvshin Surenjav</b></a><br><sub>&#64;Amartuvshins0404 · 9 followers</sub></td>
 <td align="right"><b>1,345</b></td>
 <td align="right">568</td>
@@ -115,22 +124,13 @@
 <td align="right">64</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/BeBecpp"><img src="https://avatars.githubusercontent.com/u/190845853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeBecpp"><b>Nero</b></a><br><sub>&#64;BeBecpp · 23 followers</sub></td>
 <td align="right"><b>1,286</b></td>
 <td align="right">1,207</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">12</td>
-<td><a href="https://github.com/Ericwasepic127"><img src="https://avatars.githubusercontent.com/u/236621357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ericwasepic127"><b>Erkhembayr Batjargal</b></a><br><sub>&#64;Ericwasepic127 · 62 followers</sub></td>
-<td align="right"><b>1,241</b></td>
-<td align="right">1,170</td>
-<td align="right">21</td>
-<td align="right">1</td>
-<td align="right">18</td>
 </tr>
 <tr>
 <td align="right">13</td>
@@ -1202,10 +1202,10 @@
 | 358 | [ZZkt](https://github.com/orangerkt) <sub>&#64;orangerkt</sub> | **24** | 21 | 0 | 0 | 0 |
 | 359 | [Shinenbayar Gansukh](https://github.com/alkhimch) <sub>&#64;alkhimch</sub> | **24** | 20 | 0 | 0 | 0 |
 | 360 | [Тэлмэн Жавхлан](https://github.com/bvziee) <sub>&#64;bvziee</sub> | **24** | 15 | 0 | 0 | 0 |
-| 361 | [Aabii](https://github.com/Ariuk810) <sub>&#64;Ariuk810</sub> | **24** | 14 | 7 | 0 | 0 |
-| 362 | [Temuulen](https://github.com/temuulennibno) <sub>&#64;temuulennibno</sub> | **24** | 1 | 5 | 3 | 5 |
-| 363 | [Enkhkhuslen Boldbayar](https://github.com/Xvclenn) <sub>&#64;Xvclenn</sub> | **23** | 21 | 0 | 0 | 0 |
-| 364 | [Choigun](https://github.com/choigun0809A) <sub>&#64;choigun0809A</sub> | **23** | 19 | 0 | 0 | 0 |
+| 361 | [Temuulen](https://github.com/temuulennibno) <sub>&#64;temuulennibno</sub> | **24** | 1 | 5 | 3 | 5 |
+| 362 | [Enkhkhuslen Boldbayar](https://github.com/Xvclenn) <sub>&#64;Xvclenn</sub> | **23** | 21 | 0 | 0 | 0 |
+| 363 | [Choigun](https://github.com/choigun0809A) <sub>&#64;choigun0809A</sub> | **23** | 19 | 0 | 0 | 0 |
+| 364 | [Aabii](https://github.com/Ariuk810) <sub>&#64;Ariuk810</sub> | **23** | 14 | 7 | 0 | 0 |
 | 365 | [Ganbaatar Chuluunbat/private/](https://github.com/gr-art) <sub>&#64;gr-art</sub> | **23** | 5 | 0 | 0 | 0 |
 | 366 | [М. Мөнх-Эрдэнэ](https://github.com/mnmonherdene1234) <sub>&#64;mnmonherdene1234</sub> | **22** | 22 | 0 | 0 | 0 |
 | 367 | [biligunb](https://github.com/biligunb) <sub>&#64;biligunb</sub> | **22** | 20 | 0 | 0 | 0 |
@@ -1513,7 +1513,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Aviddaram](https://github.com/darjss) <sub>&#64;darjss</sub> | **1,173** | #2 |
-| 🥈 | [Amartuvshin Surenjav](https://github.com/Amartuvshins0404) <sub>&#64;Amartuvshins0404</sub> | **628** | #10 |
+| 🥈 | [Amartuvshin Surenjav](https://github.com/Amartuvshins0404) <sub>&#64;Amartuvshins0404</sub> | **628** | #11 |
 | 🥉 | [Bayarsaikhan Otgonbayar](https://github.com/craftzbay) <sub>&#64;craftzbay</sub> | **422** | #4 |
 | 4 | [B ZOLBAYAR](https://github.com/Zolb646) <sub>&#64;Zolb646</sub> | **410** | #14 |
 | 5 | [Бат-Орших](https://github.com/orshih6) <sub>&#64;orshih6</sub> | **380** | #13 |
@@ -1535,7 +1535,7 @@
 | 🥉 | [Munkh-Orgil](https://github.com/mo131-yo) <sub>&#64;mo131-yo</sub> | **90** | #16 |
 | 4 | [Batbileg](https://github.com/Batbileg247) <sub>&#64;Batbileg247</sub> | **73** | #85 |
 | 5 | [Baasandorj Erdenebayar](https://github.com/BaskaLemon) <sub>&#64;BaskaLemon</sub> | **70** | #27 |
-| 6 | [Amartuvshin Surenjav](https://github.com/Amartuvshins0404) <sub>&#64;Amartuvshins0404</sub> | **57** | #10 |
+| 6 | [Amartuvshin Surenjav](https://github.com/Amartuvshins0404) <sub>&#64;Amartuvshins0404</sub> | **57** | #11 |
 | 7 | [Dulguun](https://github.com/dullee) <sub>&#64;dullee</sub> | **54** | #19 |
 | 8 | [Ankhbayar Munkhbaatar](https://github.com/anhaa0219) <sub>&#64;anhaa0219</sub> | **49** | #35 |
 | 9 | [Shinebayar G](https://github.com/shinebayar-g) <sub>&#64;shinebayar-g</sub> | **49** | #114 |
@@ -1565,10 +1565,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,091 of 1,942 discovered developers (851 awaiting measurement).
+- **Measured:** 1,091 of 1,943 discovered developers (852 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 51 of 152 in round 1.
+- **Location discovery:** term 54 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

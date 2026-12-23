@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
+| <a href="../benin.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/benin.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -171,17 +171,17 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/Augustino127"><img src="https://avatars.githubusercontent.com/u/126991891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Augustino127"><b>Augustino Comlangan</b></a><br><sub>&#64;Augustino127</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">23</td>
+<td><sub>Benin, Cotonou</sub></td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/Jozzy4"><img src="https://avatars.githubusercontent.com/u/140854817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jozzy4"><b>Ibatuemoh Joseph</b></a><br><sub>&#64;Jozzy4</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">3</td>
 <td><sub>Benin</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><a href="https://github.com/Augustino127"><img src="https://avatars.githubusercontent.com/u/126991891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Augustino127"><b>Augustino Comlangan</b></a><br><sub>&#64;Augustino127</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">23</td>
-<td><sub>Benin, Cotonou</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>

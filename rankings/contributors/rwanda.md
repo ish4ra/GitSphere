@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>924</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;326k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>924</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;326k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RW.json">JSON</a>
 
 </div>
 
@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/descholar-ceo"><img src="https://avatars.githubusercontent.com/u/56886064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/descholar-ceo"><b>Mugirase Emmanuel</b></a><br><sub>&#64;descholar-ceo · 328 followers</sub></td>
+<td><a href="https://github.com/descholar-ceo"><img src="https://avatars.githubusercontent.com/u/56886064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/descholar-ceo"><b>Mugirase Emmanuel</b></a><br><sub>&#64;descholar-ceo · 329 followers</sub></td>
 <td align="right"><b>826</b></td>
 <td align="right">748</td>
 <td align="right">70</td>

@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/tornikegomareli"><img src="https://avatars.githubusercontent.com/u/24585160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tornikegomareli"><b>Tornike Gomareli</b></a><br><sub>&#64;tornikegomareli · 342 followers</sub></td>
+<td><a href="https://github.com/tornikegomareli"><img src="https://avatars.githubusercontent.com/u/24585160?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tornikegomareli"><b>Tornike Gomareli</b></a><br><sub>&#64;tornikegomareli · 343 followers</sub></td>
 <td align="right"><b>4,937</b></td>
 <td align="right">4,352</td>
 <td align="right">409</td>
@@ -1693,7 +1693,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,138 of 2,373 discovered developers (1,235 awaiting measurement).
+- **Measured:** 1,139 of 2,373 discovered developers (1,234 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 26 of 166 in round 2.

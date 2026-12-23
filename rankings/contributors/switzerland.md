@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>990</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>990</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.1M &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CH.json">JSON</a>
 
 </div>
 
@@ -952,12 +952,12 @@
 | 116 | [Arnaud Gelas](https://github.com/arnaudgelas) <sub>&#64;arnaudgelas</sub> | **2,115** | 1,606 | 226 | 0 | 270 |
 | 117 | [Nachtalb](https://github.com/Nachtalb) <sub>&#64;Nachtalb</sub> | **2,073** | 1,554 | 395 | 8 | 64 |
 | 118 | [Pengcheng Xu](https://github.com/KireinaHoro) <sub>&#64;KireinaHoro</sub> | **2,047** | 2,034 | 1 | 1 | 8 |
-| 119 | [Evgeny Mandrikov](https://github.com/Godin) <sub>&#64;Godin</sub> | **2,018** | 1,567 | 248 | 177 | 18 |
-| 120 | [Guido Schmutz](https://github.com/gschmutz) <sub>&#64;gschmutz</sub> | **2,013** | 1,845 | 63 | 0 | 91 |
-| 121 | [Fredi Bach](https://github.com/FrediBach) <sub>&#64;FrediBach</sub> | **2,001** | 1,975 | 0 | 0 | 0 |
-| 122 | [Ivan Subotic](https://github.com/subotic) <sub>&#64;subotic</sub> | **1,993** | 1,376 | 457 | 140 | 19 |
-| 123 | [damienbod](https://github.com/damienbod) <sub>&#64;damienbod</sub> | **1,991** | 1,827 | 69 | 29 | 56 |
-| 124 | [konimarti](https://github.com/konimarti) <sub>&#64;konimarti</sub> | **1,981** | 1,934 | 14 | 1 | 9 |
+| 119 | [Guido Schmutz](https://github.com/gschmutz) <sub>&#64;gschmutz</sub> | **2,013** | 1,845 | 63 | 0 | 91 |
+| 120 | [Fredi Bach](https://github.com/FrediBach) <sub>&#64;FrediBach</sub> | **2,001** | 1,975 | 0 | 0 | 0 |
+| 121 | [Ivan Subotic](https://github.com/subotic) <sub>&#64;subotic</sub> | **1,993** | 1,376 | 457 | 140 | 19 |
+| 122 | [damienbod](https://github.com/damienbod) <sub>&#64;damienbod</sub> | **1,991** | 1,827 | 69 | 29 | 56 |
+| 123 | [konimarti](https://github.com/konimarti) <sub>&#64;konimarti</sub> | **1,981** | 1,934 | 14 | 1 | 9 |
+| 124 | [Evgeny Mandrikov](https://github.com/Godin) <sub>&#64;Godin</sub> | **1,968** | 1,538 | 243 | 164 | 17 |
 | 125 | [Raged Unicorn](https://github.com/RagedUnicorn) <sub>&#64;RagedUnicorn</sub> | **1,966** | 1,931 | 12 | 0 | 0 |
 | 126 | [Hans Märki](https://github.com/hmaerki) <sub>&#64;hmaerki</sub> | **1,951** | 1,858 | 35 | 4 | 32 |
 | 127 | [Furby Haxx](https://github.com/furbyhaxx) <sub>&#64;furbyhaxx</sub> | **1,942** | 1,873 | 2 | 0 | 1 |
@@ -1702,13 +1702,13 @@
 | 842 | [Anja](https://github.com/TypicalFence) <sub>&#64;TypicalFence</sub> | **18** | 13 | 1 | 0 | 0 |
 | 843 | [luk](https://github.com/exside) <sub>&#64;exside</sub> | **18** | 0 | 1 | 0 | 3 |
 | 844 | [Jonathan Meier](https://github.com/jntme) <sub>&#64;jntme</sub> | **17** | 16 | 0 | 0 | 0 |
-| 845 | [Tom Stein](https://github.com/ScholliYT) <sub>&#64;ScholliYT</sub> | **17** | 10 | 3 | 0 | 1 |
-| 846 | [Tiago Freitas Pereira](https://github.com/tiagofrepereira2012) <sub>&#64;tiagofrepereira2012</sub> | **17** | 9 | 0 | 0 | 1 |
-| 847 | [Massimo Galbusera](https://github.com/maxgalbu) <sub>&#64;maxgalbu</sub> | **17** | 8 | 3 | 0 | 1 |
-| 848 | [Andy Moncsek](https://github.com/amoAHCP) <sub>&#64;amoAHCP</sub> | **17** | 6 | 0 | 0 | 0 |
-| 849 | [Walid DABOUBI](https://github.com/slrbl) <sub>&#64;slrbl</sub> | **16** | 16 | 0 | 0 | 0 |
-| 850 | [Daniel Tschan](https://github.com/dtschan) <sub>&#64;dtschan</sub> | **16** | 14 | 0 | 0 | 0 |
-| 851 | [Jämes Ménétrey](https://github.com/JamesMenetrey) <sub>&#64;JamesMenetrey</sub> | **16** | 13 | 1 | 0 | 1 |
+| 845 | [Jämes Ménétrey](https://github.com/JamesMenetrey) <sub>&#64;JamesMenetrey</sub> | **17** | 14 | 1 | 0 | 1 |
+| 846 | [Tom Stein](https://github.com/ScholliYT) <sub>&#64;ScholliYT</sub> | **17** | 10 | 3 | 0 | 1 |
+| 847 | [Tiago Freitas Pereira](https://github.com/tiagofrepereira2012) <sub>&#64;tiagofrepereira2012</sub> | **17** | 9 | 0 | 0 | 1 |
+| 848 | [Massimo Galbusera](https://github.com/maxgalbu) <sub>&#64;maxgalbu</sub> | **17** | 8 | 3 | 0 | 1 |
+| 849 | [Andy Moncsek](https://github.com/amoAHCP) <sub>&#64;amoAHCP</sub> | **17** | 6 | 0 | 0 | 0 |
+| 850 | [Walid DABOUBI](https://github.com/slrbl) <sub>&#64;slrbl</sub> | **16** | 16 | 0 | 0 | 0 |
+| 851 | [Daniel Tschan](https://github.com/dtschan) <sub>&#64;dtschan</sub> | **16** | 14 | 0 | 0 | 0 |
 | 852 | [Simon Burkhardt](https://github.com/mnemocron) <sub>&#64;mnemocron</sub> | **16** | 12 | 2 | 0 | 0 |
 | 853 | [Gellert Hegyi](https://github.com/gerhardberger) <sub>&#64;gerhardberger</sub> | **16** | 12 | 0 | 2 | 1 |
 | 854 | [Anders](https://github.com/idris-maps) <sub>&#64;idris-maps</sub> | **16** | 11 | 2 | 0 | 0 |
@@ -1728,9 +1728,9 @@
 | 868 | [munxar](https://github.com/munxar) <sub>&#64;munxar</sub> | **14** | 8 | 0 | 0 | 3 |
 | 869 | [Sacha Bron](https://github.com/BinaryBrain) <sub>&#64;BinaryBrain</sub> | **14** | 7 | 5 | 0 | 0 |
 | 870 | [Trevor Dixon](https://github.com/trevordixon) <sub>&#64;trevordixon</sub> | **14** | 5 | 3 | 0 | 2 |
-| 871 | [Adam Strzelecki](https://github.com/nanoant) <sub>&#64;nanoant</sub> | **14** | 4 | 1 | 0 | 7 |
-| 872 | [David Cordero](https://github.com/dcordero) <sub>&#64;dcordero</sub> | **13** | 5 | 3 | 0 | 1 |
-| 873 | [François Deppierraz](https://github.com/ctrlaltdel) <sub>&#64;ctrlaltdel</sub> | **13** | 5 | 4 | 0 | 2 |
+| 871 | [David Cordero](https://github.com/dcordero) <sub>&#64;dcordero</sub> | **13** | 5 | 3 | 0 | 1 |
+| 872 | [François Deppierraz](https://github.com/ctrlaltdel) <sub>&#64;ctrlaltdel</sub> | **13** | 5 | 4 | 0 | 2 |
+| 873 | [Adam Strzelecki](https://github.com/nanoant) <sub>&#64;nanoant</sub> | **13** | 4 | 1 | 0 | 7 |
 | 874 | [Giorgos Drosos](https://github.com/gdrosos) <sub>&#64;gdrosos</sub> | **12** | 11 | 1 | 0 | 0 |
 | 875 | [Frantisek Janus](https://github.com/jfblg) <sub>&#64;jfblg</sub> | **12** | 5 | 1 | 0 | 0 |
 | 876 | [Colin Frei](https://github.com/colinfrei) <sub>&#64;colinfrei</sub> | **12** | 4 | 5 | 0 | 1 |

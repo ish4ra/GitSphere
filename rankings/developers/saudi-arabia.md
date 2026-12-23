@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Wakatoshi-Myzu"><img src="https://avatars.githubusercontent.com/u/211603830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wakatoshi-Myzu"><b>Myzu Wakatoshi</b></a><br><sub>&#64;Wakatoshi-Myzu</sub></td>
-<td align="right"><b>329</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">9</td>
 <td><sub>Riyadh</sub></td>
 </tr>

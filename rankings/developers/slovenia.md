@@ -1463,11 +1463,11 @@
 | 805 | [&#91;email&#93;](https://github.com/Shooshte) <sub>&#64;Shooshte</sub> | **9** | 28 | <sub>Slovenia</sub> |
 | 806 | [Uros Majeric](https://github.com/umajeric) <sub>&#64;umajeric</sub> | **9** | 26 | <sub>Slovenia</sub> |
 | 807 | [Jani Bangiev](https://github.com/Term164) <sub>&#64;Term164</sub> | **9** | 25 | <sub>Ljubljana, Slovenia</sub> |
-| 808 | [Nikola](https://github.com/NikolaM4) <sub>&#64;NikolaM4</sub> | **9** | 24 | <sub>Maribor, Slovenia</sub> |
-| 809 | [Bogdan Petrović](https://github.com/b0gdanp3trovic) <sub>&#64;b0gdanp3trovic</sub> | **9** | 23 | <sub>Ljubljana, Slovenia</sub> |
-| 810 | [Ema Čampa](https://github.com/emacampa3) <sub>&#64;emacampa3</sub> | **9** | 23 | <sub>Ljubljana, Slovenia</sub> |
-| 811 | [Abdullah Erzin](https://github.com/Erzn3522) <sub>&#64;Erzn3522</sub> | **9** | 23 | <sub>Ljubljana, Slovenia</sub> |
-| 812 | [Matic Čuk Mikeln](https://github.com/Maticcm) <sub>&#64;Maticcm</sub> | **9** | 23 | <sub>Ravne na Koroškem</sub> |
+| 808 | [Matic Čuk Mikeln](https://github.com/Maticcm) <sub>&#64;Maticcm</sub> | **9** | 24 | <sub>Ravne na Koroškem</sub> |
+| 809 | [Nikola](https://github.com/NikolaM4) <sub>&#64;NikolaM4</sub> | **9** | 24 | <sub>Maribor, Slovenia</sub> |
+| 810 | [Bogdan Petrović](https://github.com/b0gdanp3trovic) <sub>&#64;b0gdanp3trovic</sub> | **9** | 23 | <sub>Ljubljana, Slovenia</sub> |
+| 811 | [Ema Čampa](https://github.com/emacampa3) <sub>&#64;emacampa3</sub> | **9** | 23 | <sub>Ljubljana, Slovenia</sub> |
+| 812 | [Abdullah Erzin](https://github.com/Erzn3522) <sub>&#64;Erzn3522</sub> | **9** | 23 | <sub>Ljubljana, Slovenia</sub> |
 | 813 | [Jakob](https://github.com/paco208) <sub>&#64;paco208</sub> | **9** | 22 | <sub>Slovenija</sub> |
 | 814 | [David Studen](https://github.com/dstuden) <sub>&#64;dstuden</sub> | **9** | 21 | <sub>Slovenia</sub> |
 | 815 | [Gregor Srdic](https://github.com/gregor-srdic) <sub>&#64;gregor-srdic</sub> | **9** | 21 | <sub>Maribor, Slovenia</sub> |

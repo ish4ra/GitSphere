@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/socheatsok78"><img src="https://avatars.githubusercontent.com/u/4363857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/socheatsok78"><b>Socheat</b></a><br><sub>&#64;socheatsok78</sub></td>
-<td align="right"><b>317</b></td>
+<td align="right"><b>316</b></td>
 <td align="right">248</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -493,31 +493,31 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/ggonnella"><img src="https://avatars.githubusercontent.com/u/21620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggonnella"><b>Giorgio Gonnella</b></a><br><sub>&#64;ggonnella</sub></td>
-<td align="right"><b>51</b></td>
-<td align="right">47</td>
-<td><sub>Phnom Penh, Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/viirak"><img src="https://avatars.githubusercontent.com/u/14965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viirak"><b>Virak</b></a><br><sub>&#64;viirak</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">44</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/NatKimSreng"><img src="https://avatars.githubusercontent.com/u/187972822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NatKimSreng"><b>Kim Ackerman</b></a><br><sub>&#64;NatKimSreng</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">36</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/miratorimoonlight"><img src="https://avatars.githubusercontent.com/u/34526907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miratorimoonlight"><b>moonlight-kim</b></a><br><sub>&#64;miratorimoonlight</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">21</td>
 <td><sub>Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/ggonnella"><img src="https://avatars.githubusercontent.com/u/21620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ggonnella"><b>Giorgio Gonnella</b></a><br><sub>&#64;ggonnella</sub></td>
+<td align="right"><b>50</b></td>
+<td align="right">47</td>
+<td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>

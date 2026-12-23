@@ -171,29 +171,29 @@
 </tr>
 <tr>
 <td align="right">22</td>
-<td><a href="https://github.com/aquarhead"><img src="https://avatars.githubusercontent.com/u/222272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aquarhead"><b>LOU Xun</b></a><br><sub>&#64;aquarhead</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">5</td>
-<td><sub>Reykjavík, Ísland</sub></td>
-</tr>
-<tr>
-<td align="right">23</td>
 <td><a href="https://github.com/thormagnusson"><img src="https://avatars.githubusercontent.com/u/720548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thormagnusson"><b>thor magnusson</b></a><br><sub>&#64;thormagnusson</sub></td>
 <td align="right"><b>316</b></td>
 <td align="right">40</td>
 <td><sub>Reykjavik</sub></td>
 </tr>
 <tr>
+<td align="right">23</td>
+<td><a href="https://github.com/aquarhead"><img src="https://avatars.githubusercontent.com/u/222272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aquarhead"><b>LOU Xun</b></a><br><sub>&#64;aquarhead</sub></td>
+<td align="right"><b>316</b></td>
+<td align="right">5</td>
+<td><sub>Reykjavík, Ísland</sub></td>
+</tr>
+<tr>
 <td align="right">24</td>
 <td><a href="https://github.com/versatilefloof"><img src="https://avatars.githubusercontent.com/u/176768758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/versatilefloof"><b>Holly /versatilefloof</b></a><br><sub>&#64;versatilefloof</sub></td>
-<td align="right"><b>301</b></td>
+<td align="right"><b>302</b></td>
 <td align="right">3</td>
 <td><sub>Thunderclan camp / Wublin Island (SOMEWHERE nea…</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Citrusjime"><img src="https://avatars.githubusercontent.com/u/273702874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Citrusjime"><b>Med &#124; Haji</b></a><br><sub>&#64;Citrusjime</sub></td>
-<td align="right"><b>299</b></td>
+<td align="right"><b>300</b></td>
 <td align="right">1</td>
 <td><sub>Mainly Danganronpa Area &amp; Party Island</sub></td>
 </tr>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Reykjavík | 126 | ████████ | #10 <a href="https://github.com/sveinbjornt">&#64;sveinbjornt</a> |
-| Reykjavik | 72 | ████▋ | #23 <a href="https://github.com/thormagnusson">&#64;thormagnusson</a> |
+| Reykjavik | 72 | ████▋ | #22 <a href="https://github.com/thormagnusson">&#64;thormagnusson</a> |
 | Null Island | 34 | ██▏ | #2 <a href="https://github.com/jh3y">&#64;jh3y</a> |
 | Vancouver Island | 20 | █▎ | #32 <a href="https://github.com/AdamWhitcroft">&#64;AdamWhitcroft</a> |
 | Island | 11 | ▊ | #46 <a href="https://github.com/omg-xtao">&#64;omg-xtao</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,218 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,244 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 2 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

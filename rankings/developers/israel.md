@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/ormizj"><img src="https://avatars.githubusercontent.com/u/81110074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ormizj"><b>Or Mizrahi</b></a><br><sub>&#64;ormizj</sub></td>
-<td align="right"><b>331</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">49</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><a href="https://github.com/may215"><img src="https://avatars.githubusercontent.com/u/1849258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/may215"><b>Meir Shamay</b></a><br><sub>&#64;may215</sub></td>
 <td align="right"><b>308</b></td>
-<td align="right">113</td>
+<td align="right">114</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -778,7 +778,7 @@
 | 144 | [Alon Valadji](https://github.com/alonronin) <sub>&#64;alonronin</sub> | **161** | 135 | <sub>Israel</sub> |
 | 145 | [Emmanuel Ferdman](https://github.com/emmanuel-ferdman) <sub>&#64;emmanuel-ferdman</sub> | **161** | 28 | <sub>Israel</sub> |
 | 146 | [Mosh Feu](https://github.com/moshfeu) <sub>&#64;moshfeu</sub> | **159** | 181 | <sub>Israel</sub> |
-| 147 | [Elon Gliksberg](https://github.com/elongl) <sub>&#64;elongl</sub> | **159** | 65 | <sub>Israel</sub> |
+| 147 | [Elon Gliksberg](https://github.com/elongl) <sub>&#64;elongl</sub> | **159** | 66 | <sub>Israel</sub> |
 | 148 | [Fil Sviatoslav 🇺🇦🇮🇱](https://github.com/filsv) <sub>&#64;filsv</sub> | **159** | 28 | <sub>Tel Aviv</sub> |
 | 149 | [Omri Bahumi](https://github.com/omribahumi) <sub>&#64;omribahumi</sub> | **157** | 29 | <sub>Israel</sub> |
 | 150 | [Shaked](https://github.com/shaked6540) <sub>&#64;shaked6540</sub> | **157** | 5 | <sub>Israel</sub> |
@@ -1016,7 +1016,7 @@
 | 374 | [Omer Morad](https://github.com/omermorad) <sub>&#64;omermorad</sub> | **72** | 36 | <sub>Tel Aviv</sub> |
 | 375 | [Eilay Yosfan](https://github.com/YosfanEilay) <sub>&#64;YosfanEilay</sub> | **72** | 3 | <sub>Israel</sub> |
 | 376 | [adi-works](https://github.com/adi-works) <sub>&#64;adi-works</sub> | **72** | 0 | <sub>Tel Aviv</sub> |
-| 377 | [Ziv](https://github.com/ziv) <sub>&#64;ziv</sub> | **71** | 196 | <sub>Tel Aviv</sub> |
+| 377 | [Ziv](https://github.com/ziv) <sub>&#64;ziv</sub> | **71** | 198 | <sub>Tel Aviv</sub> |
 | 378 | [Joshua Rubin](https://github.com/joshuarubin) <sub>&#64;joshuarubin</sub> | **71** | 187 | <sub>Tel Aviv, Israel</sub> |
 | 379 | [Léo Hakim](https://github.com/0i0) <sub>&#64;0i0</sub> | **71** | 69 | <sub>Tel-Aviv, Israel</sub> |
 | 380 | [Shachar](https://github.com/ShaMan123) <sub>&#64;ShaMan123</sub> | **71** | 54 | <sub>Israel</sub> |

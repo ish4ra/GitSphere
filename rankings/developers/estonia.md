@@ -173,7 +173,7 @@
 <td align="right">22</td>
 <td><a href="https://github.com/cool-japan"><img src="https://avatars.githubusercontent.com/u/75523087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cool-japan"><b>KitaSan</b></a><br><sub>&#64;cool-japan</sub></td>
 <td align="right"><b>338</b></td>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><sub>Estonia</sub></td>
 </tr>
 <tr>
@@ -810,9 +810,9 @@
 | 176 | [Toomas Romer](https://github.com/toomasr) <sub>&#64;toomasr</sub> | **63** | 38 | <sub>Tartu, Estonia</sub> |
 | 177 | [RocketAPI](https://github.com/rocketapi-io) <sub>&#64;rocketapi-io</sub> | **63** | 2 | <sub>Estonia</sub> |
 | 178 | [Mikhail Akopov](https://github.com/wacumov) <sub>&#64;wacumov</sub> | **62** | 110 | <sub>Tallinn, Estonia</sub> |
-| 179 | [Kristjan](https://github.com/pepzwee) <sub>&#64;pepzwee</sub> | **62** | 42 | <sub>Estonia</sub> |
-| 180 | [Emre](https://github.com/memishood) <sub>&#64;memishood</sub> | **62** | 17 | <sub>Tallinn, Estonia</sub> |
-| 181 | [Nyabsi](https://github.com/Nyabsi) <sub>&#64;Nyabsi</sub> | **61** | 58 | <sub>Sauna</sub> |
+| 179 | [Nyabsi](https://github.com/Nyabsi) <sub>&#64;Nyabsi</sub> | **62** | 58 | <sub>Sauna</sub> |
+| 180 | [Kristjan](https://github.com/pepzwee) <sub>&#64;pepzwee</sub> | **62** | 42 | <sub>Estonia</sub> |
+| 181 | [Emre](https://github.com/memishood) <sub>&#64;memishood</sub> | **62** | 17 | <sub>Tallinn, Estonia</sub> |
 | 182 | [Dmitri Korobtsov](https://github.com/dkorobtsov) <sub>&#64;dkorobtsov</sub> | **61** | 15 | <sub>Estonia</sub> |
 | 183 | [Marti Raudsepp](https://github.com/intgr) <sub>&#64;intgr</sub> | **60** | 129 | <sub>Estonia</sub> |
 | 184 | [Ahmed Khaled MOhamed](https://github.com/aa-ahmed-aa) <sub>&#64;aa-ahmed-aa</sub> | **60** | 69 | <sub>Tallin Estonia</sub> |

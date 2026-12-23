@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:47:56.065Z",
 "terms": {"count":174,"fingerprint":"174:f8851c46"},
-"termIndex": 34,
-"specIndex": 1,
-"active": null,
+"termIndex": 37,
+"specIndex": 0,
+"active": {"term":"Antsirabe","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T15:12:44.496Z","stats":{"pages":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":288,"pages":232,"accounts":6220},
-"updatedAt": "2026-12-23T10:06:21.316Z"
+"stats": {"requests":294,"pages":238,"accounts":6274},
+"updatedAt": "2026-12-23T15:12:44.496Z"
 }

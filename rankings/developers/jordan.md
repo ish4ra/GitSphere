@@ -430,17 +430,17 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/Anas-M-Ardah"><img src="https://avatars.githubusercontent.com/u/127131278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anas-M-Ardah"><b>Anas Ardah</b></a><br><sub>&#64;Anas-M-Ardah</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">71</td>
+<td><sub>Amman, Jordan</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/aram87"><img src="https://avatars.githubusercontent.com/u/7566454?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aram87"><b>Aram</b></a><br><sub>&#64;aram87</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">22</td>
 <td><sub>Jordan</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/Anas-M-Ardah"><img src="https://avatars.githubusercontent.com/u/127131278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anas-M-Ardah"><b>Anas Ardah</b></a><br><sub>&#64;Anas-M-Ardah</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">71</td>
-<td><sub>Amman, Jordan</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -1689,8 +1689,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,147 attributed developers are tracked; the cutoff is 9 followers.
-- **Location discovery:** term 7 of 106 in round 1.
+- Organizations are excluded. 2,151 attributed developers are tracked; the cutoff is 9 followers.
+- **Location discovery:** term 10 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

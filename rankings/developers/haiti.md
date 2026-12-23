@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/DEVPRIMIS"><img src="https://avatars.githubusercontent.com/u/210495525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DEVPRIMIS"><b>DsPrimis</b></a><br><sub>&#64;DEVPRIMIS</sub></td>
-<td align="right"><b>318</b></td>
+<td align="right"><b>319</b></td>
 <td align="right">5</td>
 <td><sub>Port-de-Paix</sub></td>
 </tr>

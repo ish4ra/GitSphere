@@ -130,14 +130,14 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/NijatZeynalov"><img src="https://avatars.githubusercontent.com/u/31247506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NijatZeynalov"><b>Nijat Zeynalov</b></a><br><sub>&#64;NijatZeynalov</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">101</td>
 <td><sub>Azerbaijan</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hmd37"><img src="https://avatars.githubusercontent.com/u/168060829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hmd37"><b>Ahmad Allahverdiyev</b></a><br><sub>&#64;hmd37</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">24</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
@@ -742,16 +742,16 @@
 | 108 | [Mahammad Sultanov](https://github.com/MahammadSultanov) <sub>&#64;MahammadSultanov</sub> | **74** | 90 | <sub>Baku, Azerbaijan</sub> |
 | 109 | [Rauf Asadov](https://github.com/rasadov) <sub>&#64;rasadov</sub> | **74** | 36 | <sub>Azerbaijan, Baku</sub> |
 | 110 | [Rauf Medetov](https://github.com/Rovsenmadatov) <sub>&#64;Rovsenmadatov</sub> | **74** | 27 | <sub>Azerbaijan,Baku</sub> |
-| 111 | [Huseyn Ahmadov](https://github.com/huseynahmadov) <sub>&#64;huseynahmadov</sub> | **73** | 47 | <sub>Azerbaijan, Baku</sub> |
+| 111 | [Huseyn Ahmadov](https://github.com/huseynahmadov) <sub>&#64;huseynahmadov</sub> | **73** | 48 | <sub>Azerbaijan, Baku</sub> |
 | 112 | [Kamran Asgarov](https://github.com/tivole) <sub>&#64;tivole</sub> | **73** | 30 | <sub>Azerbaijan, Baku</sub> |
 | 113 | [Jeyhun Rzayev](https://github.com/Ceyhun1999) <sub>&#64;Ceyhun1999</sub> | **73** | 27 | <sub>Baku, Azerbaijan</sub> |
 | 114 | [Elnur](https://github.com/ElnurMustafayev) <sub>&#64;ElnurMustafayev</sub> | **73** | 15 | <sub>Baku, Azerbaijan</sub> |
 | 115 | [Hamid Sultanzadeh](https://github.com/hamidsultanzadeh) <sub>&#64;hamidsultanzadeh</sub> | **72** | 18 | <sub>Baku, Azerbaijan</sub> |
 | 116 | [Qabil Məmmədov](https://github.com/qabilm) <sub>&#64;qabilm</sub> | **72** | 0 | <sub>Azerbaijan</sub> |
 | 117 | [Amin Hasanov](https://github.com/aminhesenov) <sub>&#64;aminhesenov</sub> | **71** | 56 | <sub>Baku, Azerbaijan</sub> |
-| 118 | [Orkhan](https://github.com/orkhanfarmanli) <sub>&#64;orkhanfarmanli</sub> | **71** | 48 | <sub>Azerbaijan</sub> |
-| 119 | [Theyka](https://github.com/Theyka) <sub>&#64;Theyka</sub> | **71** | 7 | <sub>Azerbaijan</sub> |
-| 120 | [Axmed Axmedov](https://github.com/axmed97) <sub>&#64;axmed97</sub> | **70** | 82 | <sub>Azerbaijan</sub> |
+| 118 | [Theyka](https://github.com/Theyka) <sub>&#64;Theyka</sub> | **71** | 7 | <sub>Azerbaijan</sub> |
+| 119 | [Axmed Axmedov](https://github.com/axmed97) <sub>&#64;axmed97</sub> | **70** | 82 | <sub>Azerbaijan</sub> |
+| 120 | [Orkhan](https://github.com/orkhanfarmanli) <sub>&#64;orkhanfarmanli</sub> | **70** | 48 | <sub>Azerbaijan</sub> |
 | 121 | [Ali Aghayev](https://github.com/AliAghayev132) <sub>&#64;AliAghayev132</sub> | **70** | 38 | <sub>Azerbaijan, Baku</sub> |
 | 122 | [Hikmat Rajabli](https://github.com/iamrajabli) <sub>&#64;iamrajabli</sub> | **70** | 21 | <sub>Azerbaijan, Baku</sub> |
 | 123 | [range79](https://github.com/range79) <sub>&#64;range79</sub> | **69** | 31 | <sub>Azerbaijan/Lenkaran</sub> |
@@ -771,12 +771,12 @@
 | 137 | [Rasif Tağızadə](https://github.com/Rasif-Taghizada) <sub>&#64;Rasif-Taghizada</sub> | **66** | 42 | <sub>Baku, Azerbaijan</sub> |
 | 138 | [Kamal Aghayev](https://github.com/agayev169) <sub>&#64;agayev169</sub> | **66** | 41 | <sub>Baku, Azerbaijan</sub> |
 | 139 | [Taleh Rzayev](https://github.com/RzayevTaleh01) <sub>&#64;RzayevTaleh01</sub> | **65** | 53 | <sub>Baku,Azerbaijan</sub> |
-| 140 | [Sabina](https://github.com/sa3ina) <sub>&#64;sa3ina</sub> | **65** | 50 | <sub>Azerbaijan</sub> |
-| 141 | [agakhansr](https://github.com/agakhansr) <sub>&#64;agakhansr</sub> | **65** | 41 | <sub>Azerbaijan, Baku⚡</sub> |
-| 142 | [Jalal Manafi](https://github.com/jalalmanafi) <sub>&#64;jalalmanafi</sub> | **65** | 27 | <sub>Azerbaijan,Baku</sub> |
-| 143 | [Shamkhal Guliyev](https://github.com/shamxal) <sub>&#64;shamxal</sub> | **65** | 20 | <sub>Baku, Azerbaijan</sub> |
-| 144 | [Allahverdi Hasanov](https://github.com/allahverdi-dev) <sub>&#64;allahverdi-dev</sub> | **65** | 8 | <sub>Lankaran, Azerbaijan</sub> |
-| 145 | [Naila Hashimova](https://github.com/nailiya-2003) <sub>&#64;nailiya-2003</sub> | **64** | 84 | <sub>Baku, Azerbaijan</sub> |
+| 140 | [agakhansr](https://github.com/agakhansr) <sub>&#64;agakhansr</sub> | **65** | 41 | <sub>Azerbaijan, Baku⚡</sub> |
+| 141 | [Jalal Manafi](https://github.com/jalalmanafi) <sub>&#64;jalalmanafi</sub> | **65** | 27 | <sub>Azerbaijan,Baku</sub> |
+| 142 | [Shamkhal Guliyev](https://github.com/shamxal) <sub>&#64;shamxal</sub> | **65** | 20 | <sub>Baku, Azerbaijan</sub> |
+| 143 | [Allahverdi Hasanov](https://github.com/allahverdi-dev) <sub>&#64;allahverdi-dev</sub> | **65** | 8 | <sub>Lankaran, Azerbaijan</sub> |
+| 144 | [Naila Hashimova](https://github.com/nailiya-2003) <sub>&#64;nailiya-2003</sub> | **64** | 84 | <sub>Baku, Azerbaijan</sub> |
+| 145 | [Sabina](https://github.com/sa3ina) <sub>&#64;sa3ina</sub> | **64** | 50 | <sub>Azerbaijan</sub> |
 | 146 | [Bootcamp](https://github.com/CodeAcademyTeam) <sub>&#64;CodeAcademyTeam</sub> | **63** | 19 | <sub>Azerbaijan</sub> |
 | 147 | [Humay Bilgehan](https://github.com/M-Humay) <sub>&#64;M-Humay</sub> | **63** | 19 | <sub>Baku Azerbaijan</sub> |
 | 148 | [Elmar Abdulkarimov](https://github.com/elmar8287) <sub>&#64;elmar8287</sub> | **62** | 99 | <sub>Baku, Azerbaijan</sub> |

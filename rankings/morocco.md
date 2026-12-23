@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/ZeroMemoryEx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZeroMemoryEx/APT38-0day-Stealer"><b>ZeroMemoryEx/APT38-0day-Stealer</b></a><br><sub>APT38 Tactic PoC for Stealing 0days from security researchers</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>337</b></td>
 <td align="right">52</td>
 <td>C++</td>
 </tr>

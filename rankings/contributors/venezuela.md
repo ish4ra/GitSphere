@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>808</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;198k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>808</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;198k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/VE.json">JSON</a>
 
 </div>
 
@@ -1309,11 +1309,11 @@
 | 465 | [Mauro Hernandez](https://github.com/maurohndz) <sub>&#64;maurohndz</sub> | **41** | 37 | 3 | 0 | 0 |
 | 466 | [Ernesto Canquiz](https://github.com/ecanquiz) <sub>&#64;ecanquiz</sub> | **41** | 31 | 3 | 0 | 5 |
 | 467 | [Miguel Angel](https://github.com/ntrrg) <sub>&#64;ntrrg</sub> | **40** | 40 | 0 | 0 | 0 |
-| 468 | [Ricardo Moreno](https://github.com/rich-97) <sub>&#64;rich-97</sub> | **40** | 35 | 0 | 0 | 2 |
-| 469 | [Carlos Garcia](https://github.com/chuckbot) <sub>&#64;chuckbot</sub> | **40** | 34 | 0 | 0 | 0 |
-| 470 | [Samuel Benedetti](https://github.com/Samuel33d) <sub>&#64;Samuel33d</sub> | **40** | 34 | 0 | 0 | 0 |
-| 471 | [Gabriel Alejandro Leal](https://github.com/ParkerPiter) <sub>&#64;ParkerPiter</sub> | **40** | 28 | 5 | 3 | 0 |
-| 472 | [Victor Campos](https://github.com/camposvo) <sub>&#64;camposvo</sub> | **39** | 38 | 0 | 0 | 0 |
+| 468 | [Victor Campos](https://github.com/camposvo) <sub>&#64;camposvo</sub> | **40** | 39 | 0 | 0 | 0 |
+| 469 | [Ricardo Moreno](https://github.com/rich-97) <sub>&#64;rich-97</sub> | **40** | 35 | 0 | 0 | 2 |
+| 470 | [Carlos Garcia](https://github.com/chuckbot) <sub>&#64;chuckbot</sub> | **40** | 34 | 0 | 0 | 0 |
+| 471 | [Samuel Benedetti](https://github.com/Samuel33d) <sub>&#64;Samuel33d</sub> | **40** | 34 | 0 | 0 | 0 |
+| 472 | [Gabriel Alejandro Leal](https://github.com/ParkerPiter) <sub>&#64;ParkerPiter</sub> | **40** | 28 | 5 | 3 | 0 |
 | 473 | [Adolfo Chafardett](https://github.com/AdolfoChS97) <sub>&#64;AdolfoChS97</sub> | **38** | 34 | 0 | 0 | 1 |
 | 474 | [Julio Lugo](https://github.com/juliolugo96) <sub>&#64;juliolugo96</sub> | **38** | 31 | 2 | 0 | 0 |
 | 475 | [J. Hernán Ramírez R](https://github.com/hernanramirez) <sub>&#64;hernanramirez</sub> | **38** | 30 | 0 | 0 | 0 |

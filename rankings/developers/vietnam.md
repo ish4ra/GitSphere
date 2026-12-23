@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;194k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;193k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VN.json">JSON</a>
 
 </div>
 
@@ -732,18 +732,18 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Lã Minh Khánh](https://github.com/strawberrymilktea0604) <sub>&#64;strawberrymilktea0604</sub> | **352** | 17 | <sub>Hanoi</sub> |
+| 101 | [Lã Minh Khánh](https://github.com/strawberrymilktea0604) <sub>&#64;strawberrymilktea0604</sub> | **350** | 17 | <sub>Hanoi</sub> |
 | 102 | [Luật Nguyễn](https://github.com/l4wio) <sub>&#64;l4wio</sub> | **349** | 8 | <sub>Sài Gòn</sub> |
-| 103 | [vodkababy](https://github.com/vodkabebi) <sub>&#64;vodkabebi</sub> | **345** | 3 | <sub>Vietnam</sub> |
-| 104 | [Than Trieu](https://github.com/thantrieu) <sub>&#64;thantrieu</sub> | **342** | 120 | <sub>Vietnam</sub> |
-| 105 | [toan](https://github.com/phamtoantn1) <sub>&#64;phamtoantn1</sub> | **341** | 5 | <sub>viet nam</sub> |
-| 106 | [Tam Nguyen Duc](https://github.com/tamnd) <sub>&#64;tamnd</sub> | **340** | 1,128 | <sub>Ho Chi Minh City, Vietnam</sub> |
-| 107 | [Vic P.](https://github.com/vic4key) <sub>&#64;vic4key</sub> | **338** | 701 | <sub>Việt Nam</sub> |
-| 108 | [Nguyễn Anh Nhân](https://github.com/monokaijs) <sub>&#64;monokaijs</sub> | **338** | 237 | <sub>Hanoi, Vietnam</sub> |
+| 103 | [Than Trieu](https://github.com/thantrieu) <sub>&#64;thantrieu</sub> | **342** | 120 | <sub>Vietnam</sub> |
+| 104 | [vodkababy](https://github.com/vodkabebi) <sub>&#64;vodkabebi</sub> | **342** | 3 | <sub>Vietnam</sub> |
+| 105 | [Tam Nguyen Duc](https://github.com/tamnd) <sub>&#64;tamnd</sub> | **340** | 1,128 | <sub>Ho Chi Minh City, Vietnam</sub> |
+| 106 | [Nguyễn Anh Nhân](https://github.com/monokaijs) <sub>&#64;monokaijs</sub> | **339** | 238 | <sub>Hanoi, Vietnam</sub> |
+| 107 | [toan](https://github.com/phamtoantn1) <sub>&#64;phamtoantn1</sub> | **339** | 5 | <sub>viet nam</sub> |
+| 108 | [Vic P.](https://github.com/vic4key) <sub>&#64;vic4key</sub> | **338** | 702 | <sub>Việt Nam</sub> |
 | 109 | [Hong Phuc Nguyen](https://github.com/xnohat) <sub>&#64;xnohat</sub> | **335** | 165 | <sub>Vietnam</sub> |
-| 110 | [Ngô Quốc Đạt](https://github.com/datlechin) <sub>&#64;datlechin</sub> | **334** | 81 | <sub>Ho Chi Minh, Vietnam</sub> |
-| 111 | [Andrey Ruvi (Duong Lam)](https://github.com/andreyruvi) <sub>&#64;andreyruvi</sub> | **333** | 209 | <sub>Hanoi, Vietnam</sub> |
-| 112 | [Tùng Nguyễn](https://github.com/tung1883) <sub>&#64;tung1883</sub> | **331** | 38 | <sub>Hanoi, Vietnam</sub> |
+| 110 | [Tùng Nguyễn](https://github.com/tung1883) <sub>&#64;tung1883</sub> | **335** | 38 | <sub>Hanoi, Vietnam</sub> |
+| 111 | [Ngô Quốc Đạt](https://github.com/datlechin) <sub>&#64;datlechin</sub> | **334** | 81 | <sub>Ho Chi Minh, Vietnam</sub> |
+| 112 | [Andrey Ruvi (Duong Lam)](https://github.com/andreyruvi) <sub>&#64;andreyruvi</sub> | **332** | 213 | <sub>Hanoi, Vietnam</sub> |
 | 113 | [Trần Ngọc Tiến](https://github.com/ngoctienTNT) <sub>&#64;ngoctienTNT</sub> | **330** | 58 | <sub>Hồ Chí Minh</sub> |
 | 114 | [Chung Nguyen Thanh](https://github.com/ChunhThanhDe) <sub>&#64;ChunhThanhDe</sub> | **326** | 111 | <sub>Vietnam</sub> |
 | 115 | [Thành Thân Thiện](https://github.com/lelinhtinh) <sub>&#64;lelinhtinh</sub> | **321** | 54 | <sub>Da nang, Vietnam</sub> |

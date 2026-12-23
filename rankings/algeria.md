@@ -256,8 +256,8 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/skuza-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/skuza-oss/downhill-revived"><b>skuza-oss/downhill-revived</b></a><br><sub>A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.</sub></td>
-<td align="right"><b>341</b></td>
-<td align="right">49</td>
+<td align="right"><b>344</b></td>
+<td align="right">50</td>
 <td>C</td>
 </tr>
 <tr>
@@ -459,22 +459,22 @@
 <tr>
 <td align="right">63</td>
 <td><img src="https://github.com/RabehX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RabehX/Securify"><b>RabehX/Securify</b></a><br><sub>Yet another root checker and Play Integrity app for Android.</sub></td>
-<td align="right"><b>173</b></td>
+<td align="right"><b>175</b></td>
 <td align="right">6</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">64</td>
-<td><img src="https://github.com/Younes-Charfaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Younes-Charfaoui/Daily-Coding-Problem"><b>Younes-Charfaoui/Daily-Coding-Problem</b></a><br><sub>Series of the problem 💯 and solution ✅ asked by Daily Coding problem👨🎓 website.</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">56</td>
+<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/Upwork-AI-jobs-applier"><b>kaymen99/Upwork-AI-jobs-applier</b></a><br><sub>AI tool for automating Upwork job applications using AI agents to find and qualify jobs, write personalized cover lette…</sub></td>
+<td align="right"><b>173</b></td>
+<td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/kaymen99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kaymen99/Upwork-AI-jobs-applier"><b>kaymen99/Upwork-AI-jobs-applier</b></a><br><sub>AI tool for automating Upwork job applications using AI agents to find and qualify jobs, write personalized cover lette…</sub></td>
+<td><img src="https://github.com/Younes-Charfaoui.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Younes-Charfaoui/Daily-Coding-Problem"><b>Younes-Charfaoui/Daily-Coding-Problem</b></a><br><sub>Series of the problem 💯 and solution ✅ asked by Daily Coding problem👨🎓 website.</sub></td>
 <td align="right"><b>172</b></td>
-<td align="right">41</td>
+<td align="right">56</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -749,7 +749,7 @@
 | Batchfile | 2 | ▋ | 286 | #73 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |
 | HLSL | 1 | ▎ | 17k | #1 <a href="https://github.com/skuza-oss/vodka">skuza-oss/vodka</a> |
 | GDScript | 1 | ▎ | 368 | #32 <a href="https://github.com/OBKF/Godot-Trail-System">OBKF/Godot-Trail-System</a> |
-| C | 1 | ▎ | 341 | #34 <a href="https://github.com/skuza-oss/downhill-revived">skuza-oss/downhill-revived</a> |
+| C | 1 | ▎ | 344 | #34 <a href="https://github.com/skuza-oss/downhill-revived">skuza-oss/downhill-revived</a> |
 | Pascal | 1 | ▎ | 319 | #37 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |
 | Rust | 1 | ▎ | 287 | #42 <a href="https://github.com/nferhat/fht-compositor">nferhat/fht-compositor</a> |
 | C# | 1 | ▎ | 249 | #45 <a href="https://github.com/Khiro95/Awqat-Salaat">Khiro95/Awqat-Salaat</a> |

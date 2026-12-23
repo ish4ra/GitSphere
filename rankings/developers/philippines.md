@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/joebertcerezo"><img src="https://avatars.githubusercontent.com/u/104471296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joebertcerezo"><b>Joebert Cerezo</b></a><br><sub>&#64;joebertcerezo</sub></td>
-<td align="right"><b>967</b></td>
+<td align="right"><b>968</b></td>
 <td align="right">55</td>
 <td><sub>Cebu City, Philippines</sub></td>
 </tr>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/joshuanice"><img src="https://avatars.githubusercontent.com/u/127286890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshuanice"><b>Joshua Peñamante</b></a><br><sub>&#64;joshuanice</sub></td>
-<td align="right"><b>347</b></td>
+<td align="right"><b>346</b></td>
 <td align="right">1</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/craine01"><img src="https://avatars.githubusercontent.com/u/229670415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craine01"><b>Craiii24</b></a><br><sub>&#64;craine01</sub></td>
-<td align="right"><b>335</b></td>
-<td align="right">19</td>
-<td><sub>Batangas City</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/MikkoDT"><img src="https://avatars.githubusercontent.com/u/93197249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikkoDT"><b>Mikko De Torres</b></a><br><sub>&#64;MikkoDT</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">145</td>
 <td><sub>Bauan, Batangas</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/craine01"><img src="https://avatars.githubusercontent.com/u/229670415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craine01"><b>Craiii24</b></a><br><sub>&#64;craine01</sub></td>
+<td align="right"><b>333</b></td>
+<td align="right">19</td>
+<td><sub>Batangas City</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -557,14 +557,14 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/JohnEsleyer"><img src="https://avatars.githubusercontent.com/u/66754038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JohnEsleyer"><b>Ralph John Policarpio</b></a><br><sub>&#64;JohnEsleyer</sub></td>
-<td align="right"><b>323</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">130</td>
 <td><sub>Koronadal City, South Cotabato, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/aivantuquero"><img src="https://avatars.githubusercontent.com/u/54162088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivantuquero"><b>Aivan Carlos Tuquero</b></a><br><sub>&#64;aivantuquero</sub></td>
-<td align="right"><b>319</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">21</td>
 <td><sub>Manila, Philippines</sub></td>
 </tr>
@@ -572,27 +572,27 @@
 <td align="right">79</td>
 <td><a href="https://github.com/cedgarcia"><img src="https://avatars.githubusercontent.com/u/73617530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cedgarcia"><b>Ced</b></a><br><sub>&#64;cedgarcia</sub></td>
 <td align="right"><b>317</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
-<td><a href="https://github.com/Hajjimeee"><img src="https://avatars.githubusercontent.com/u/114459775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hajjimeee"><b>Hajjimeee</b></a><br><sub>&#64;Hajjimeee</sub></td>
-<td align="right"><b>310</b></td>
-<td align="right">4</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
 <td><a href="https://github.com/robitussin"><img src="https://avatars.githubusercontent.com/u/13309127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robitussin"><b>Elizer Ponio Jr</b></a><br><sub>&#64;robitussin</sub></td>
 <td align="right"><b>308</b></td>
 <td align="right">146</td>
 <td><sub>Manila, Philippines</sub></td>
 </tr>
 <tr>
+<td align="right">81</td>
+<td><a href="https://github.com/Hajjimeee"><img src="https://avatars.githubusercontent.com/u/114459775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hajjimeee"><b>Hajjimeee</b></a><br><sub>&#64;Hajjimeee</sub></td>
+<td align="right"><b>308</b></td>
+<td align="right">4</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
 <td align="right">82</td>
 <td><a href="https://github.com/zakame"><img src="https://avatars.githubusercontent.com/u/110625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakame"><b>Zak B. Elep</b></a><br><sub>&#64;zakame</sub></td>
-<td align="right"><b>304</b></td>
+<td align="right"><b>305</b></td>
 <td align="right">242</td>
 <td><sub>Makati, Philippines</sub></td>
 </tr>

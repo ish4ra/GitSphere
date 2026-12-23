@@ -88,35 +88,35 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/muganga-charles"><img src="https://avatars.githubusercontent.com/u/104686307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muganga-charles"><b>Muganga Charles</b></a><br><sub>&#64;muganga-charles</sub></td>
-<td align="right"><b>340</b></td>
+<td align="right"><b>339</b></td>
 <td align="right">83</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/aivan2798"><img src="https://avatars.githubusercontent.com/u/77699614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aivan2798"><b>aivan2798</b></a><br><sub>&#64;aivan2798</sub></td>
-<td align="right"><b>331</b></td>
+<td align="right"><b>330</b></td>
 <td align="right">52</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/kidde60"><img src="https://avatars.githubusercontent.com/u/95461386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidde60"><b>GEORGE WILLIAM KIDDE</b></a><br><sub>&#64;kidde60</sub></td>
+<td align="right"><b>324</b></td>
+<td align="right">74</td>
+<td><sub>KAMPALA, UGANDA</sub></td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/Fresh-Teacher"><img src="https://avatars.githubusercontent.com/u/98003374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fresh-Teacher"><b>Fresh Teacher</b></a><br><sub>&#64;Fresh-Teacher</sub></td>
-<td align="right"><b>326</b></td>
+<td align="right"><b>323</b></td>
 <td align="right">646</td>
 <td><sub>Kampala</sub></td>
 </tr>
 <tr>
-<td align="right">13</td>
-<td><a href="https://github.com/kidde60"><img src="https://avatars.githubusercontent.com/u/95461386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kidde60"><b>GEORGE WILLIAM KIDDE</b></a><br><sub>&#64;kidde60</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">73</td>
-<td><sub>KAMPALA, UGANDA</sub></td>
-</tr>
-<tr>
 <td align="right">14</td>
 <td><a href="https://github.com/MUKE-coder"><img src="https://avatars.githubusercontent.com/u/64189841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MUKE-coder"><b>MUKE JOHNBAPTIST</b></a><br><sub>&#64;MUKE-coder</sub></td>
-<td align="right"><b>322</b></td>
+<td align="right"><b>323</b></td>
 <td align="right">262</td>
 <td><sub>KAMPALA -UGANDA</sub></td>
 </tr>

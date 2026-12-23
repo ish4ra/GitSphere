@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><img src="https://github.com/Sparragus.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sparragus/platzi-badges"><b>Sparragus/platzi-badges</b></a><br><sub>Código del proyecto del Curso de React.js de Platzi</sub></td>
 <td align="right"><b>170</b></td>
-<td align="right">328</td>
+<td align="right">327</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -767,7 +767,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 48 stars; 150 attributed candidates are tracked.
 - 116 multi-repository owners are queued for expansion.
-- **Location discovery:** term 79 of 84 in round 1.
+- **Location discovery:** term 82 of 84 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

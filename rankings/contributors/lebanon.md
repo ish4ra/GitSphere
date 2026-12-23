@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>777</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;158k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>777</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;158k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LB.json">JSON</a>
 
 </div>
 
@@ -936,16 +936,16 @@
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [Amir Hilal](https://github.com/amir-hilal) <sub>&#64;amir-hilal</sub> | **349** | 336 | 1 | 0 | 0 |
 | 102 | [Karim Khalifeh](https://github.com/Khalifeh11) <sub>&#64;Khalifeh11</sub> | **347** | 340 | 0 | 0 | 0 |
-| 103 | [Fredy](https://github.com/Fredy-E) <sub>&#64;Fredy-E</sub> | **344** | 232 | 88 | 0 | 2 |
-| 104 | [Hadi Ghazi](https://github.com/hadigghazi) <sub>&#64;hadigghazi</sub> | **342** | 326 | 1 | 0 | 0 |
-| 105 | [Hamza Jadid](https://github.com/Ghamza-Jd) <sub>&#64;Ghamza-Jd</sub> | **341** | 275 | 50 | 9 | 3 |
-| 106 | [Mohamad Shoumar](https://github.com/mohamad-shoumar) <sub>&#64;mohamad-shoumar</sub> | **335** | 325 | 3 | 0 | 0 |
-| 107 | [Bassel Kanso](https://github.com/Bassel17) <sub>&#64;Bassel17</sub> | **320** | 118 | 55 | 143 | 2 |
-| 108 | [Hussein Elmasri](https://github.com/husseinelmasri) <sub>&#64;husseinelmasri</sub> | **318** | 284 | 0 | 0 | 0 |
-| 109 | [Haidar Farhat](https://github.com/haidar-farhat) <sub>&#64;haidar-farhat</sub> | **317** | 293 | 16 | 0 | 1 |
-| 110 | [Mohammad Houda](https://github.com/mohammadhouda) <sub>&#64;mohammadhouda</sub> | **310** | 301 | 3 | 0 | 1 |
-| 111 | [Omar](https://github.com/o101k) <sub>&#64;o101k</sub> | **308** | 168 | 128 | 1 | 0 |
-| 112 | [MAH](https://github.com/MAHcodes) <sub>&#64;MAHcodes</sub> | **304** | 287 | 1 | 0 | 4 |
+| 103 | [MAH](https://github.com/MAHcodes) <sub>&#64;MAHcodes</sub> | **345** | 326 | 2 | 0 | 4 |
+| 104 | [Fredy](https://github.com/Fredy-E) <sub>&#64;Fredy-E</sub> | **344** | 232 | 88 | 0 | 2 |
+| 105 | [Hadi Ghazi](https://github.com/hadigghazi) <sub>&#64;hadigghazi</sub> | **342** | 326 | 1 | 0 | 0 |
+| 106 | [Hamza Jadid](https://github.com/Ghamza-Jd) <sub>&#64;Ghamza-Jd</sub> | **341** | 275 | 50 | 9 | 3 |
+| 107 | [Mohamad Shoumar](https://github.com/mohamad-shoumar) <sub>&#64;mohamad-shoumar</sub> | **335** | 325 | 3 | 0 | 0 |
+| 108 | [Bassel Kanso](https://github.com/Bassel17) <sub>&#64;Bassel17</sub> | **320** | 118 | 55 | 143 | 2 |
+| 109 | [Hussein Elmasri](https://github.com/husseinelmasri) <sub>&#64;husseinelmasri</sub> | **318** | 284 | 0 | 0 | 0 |
+| 110 | [Haidar Farhat](https://github.com/haidar-farhat) <sub>&#64;haidar-farhat</sub> | **317** | 293 | 16 | 0 | 1 |
+| 111 | [Mohammad Houda](https://github.com/mohammadhouda) <sub>&#64;mohammadhouda</sub> | **310** | 301 | 3 | 0 | 1 |
+| 112 | [Omar](https://github.com/o101k) <sub>&#64;o101k</sub> | **308** | 168 | 128 | 1 | 0 |
 | 113 | [Mohamad Karim](https://github.com/mohamad-kareem) <sub>&#64;mohamad-kareem</sub> | **302** | 298 | 0 | 0 | 0 |
 | 114 | [Alexandre EL-KHOURY](https://github.com/alexandreelkhoury) <sub>&#64;alexandreelkhoury</sub> | **301** | 297 | 1 | 0 | 0 |
 | 115 | [AbdelRahman MassriAttal](https://github.com/abedattal98) <sub>&#64;abedattal98</sub> | **301** | 296 | 1 | 0 | 0 |
@@ -1018,8 +1018,8 @@
 | 182 | [rw00](https://github.com/rw00) <sub>&#64;rw00</sub> | **174** | 137 | 24 | 0 | 0 |
 | 183 | [Hussein Al Mawla](https://github.com/hmawla) <sub>&#64;hmawla</sub> | **173** | 156 | 7 | 1 | 3 |
 | 184 | [Gkhater](https://github.com/gkhater) <sub>&#64;gkhater</sub> | **170** | 151 | 7 | 0 | 0 |
-| 185 | [kevorkkeheian](https://github.com/kevorkkeheian) <sub>&#64;kevorkkeheian</sub> | **169** | 162 | 1 | 2 | 4 |
-| 186 | [Rami Atrouni](https://github.com/ramyatrouny) <sub>&#64;ramyatrouny</sub> | **169** | 145 | 5 | 9 | 0 |
+| 185 | [Rami Atrouni](https://github.com/ramyatrouny) <sub>&#64;ramyatrouny</sub> | **170** | 146 | 5 | 9 | 0 |
+| 186 | [kevorkkeheian](https://github.com/kevorkkeheian) <sub>&#64;kevorkkeheian</sub> | **169** | 162 | 1 | 2 | 4 |
 | 187 | [Mohammad Ibrahim](https://github.com/mhmdibrahimm) <sub>&#64;mhmdibrahimm</sub> | **168** | 153 | 8 | 0 | 0 |
 | 188 | [Ibrahim Akil](https://github.com/brahimakil) <sub>&#64;brahimakil</sub> | **166** | 159 | 0 | 0 | 0 |
 | 189 | [Ali Rhayem](https://github.com/Ali-Rhayem) <sub>&#64;Ali-Rhayem</sub> | **166** | 137 | 25 | 1 | 0 |
@@ -1099,7 +1099,7 @@
 | 255 | [moemen saadeh](https://github.com/Moemen12) <sub>&#64;Moemen12</sub> | **105** | 85 | 3 | 0 | 2 |
 | 256 | [Riham Tarabay](https://github.com/riham-tarabay) <sub>&#64;riham-tarabay</sub> | **105** | 70 | 1 | 0 | 0 |
 | 257 | [Moe Hamade](https://github.com/moehamade) <sub>&#64;moehamade</sub> | **104** | 54 | 36 | 5 | 9 |
-| 258 | [Phil](https://github.com/callmephil) <sub>&#64;callmephil</sub> | **103** | 3 | 4 | 0 | 87 |
+| 258 | [Phil](https://github.com/callmephil) <sub>&#64;callmephil</sub> | **104** | 3 | 4 | 0 | 87 |
 | 259 | [Ceasar](https://github.com/cesaralk) <sub>&#64;cesaralk</sub> | **101** | 93 | 1 | 0 | 0 |
 | 260 | [Salim Al Mersally](https://github.com/SalimMersally) <sub>&#64;SalimMersally</sub> | **100** | 94 | 1 | 0 | 0 |
 | 261 | [Charbel El Beaini](https://github.com/Cb-dotcom) <sub>&#64;Cb-dotcom</sub> | **99** | 90 | 2 | 0 | 0 |
@@ -1665,7 +1665,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Shahed Nasser](https://github.com/shahednasser) <sub>&#64;shahednasser</sub> | **798** | #7 |
 | 🥈 | [Raghd Hamzeh](https://github.com/rhamzeh) <sub>&#64;rhamzeh</sub> | **480** | #46 |
-| 🥉 | [Bassel Kanso](https://github.com/Bassel17) <sub>&#64;Bassel17</sub> | **143** | #107 |
+| 🥉 | [Bassel Kanso](https://github.com/Bassel17) <sub>&#64;Bassel17</sub> | **143** | #108 |
 | 4 | [Mahmoud Chaer](https://github.com/mahmoudchaer) <sub>&#64;mahmoudchaer</sub> | **102** | #74 |
 | 5 | [Joseph Lteif](https://github.com/JosephLteif) <sub>&#64;JosephLteif</sub> | **87** | #89 |
 | 6 | [Jad Tarabay](https://github.com/jat10) <sub>&#64;jat10</sub> | **82** | #16 |
@@ -1698,7 +1698,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,105 of 2,170 discovered developers (1,065 awaiting measurement).
+- **Measured:** 1,105 of 2,211 discovered developers (1,106 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 14 of 61 in round 1.

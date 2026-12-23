@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;44k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;44k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SA.json">JSON</a>
 
 </div>
 
@@ -656,7 +656,7 @@
 <td align="right">91</td>
 <td><img src="https://github.com/SallaApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SallaApp/ZATCA"><b>SallaApp/ZATCA</b></a><br><sub>An unofficial package maintained by Salla to help developers to implement ZATCA (Fatoora) QR code easily which required…</sub></td>
 <td align="right"><b>170</b></td>
-<td align="right">82</td>
+<td align="right">84</td>
 <td>PHP</td>
 </tr>
 <tr>
@@ -676,22 +676,22 @@
 <tr>
 <td align="right">94</td>
 <td><img src="https://github.com/tavern-labs-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tavern-labs-ai/persona-ai-sdk"><b>tavern-labs-ai/persona-ai-sdk</b></a><br><sub>Persona AI SDK: default personas, durable character memory, and Bedrock/OpenAI adapters in one package.</sub></td>
-<td align="right"><b>169</b></td>
+<td align="right"><b>168</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">95</td>
-<td><img src="https://github.com/Jaseemakhtar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaseemakhtar/ComposeCG"><b>Jaseemakhtar/ComposeCG</b></a></td>
-<td align="right"><b>167</b></td>
-<td align="right">7</td>
+<td><img src="https://github.com/SEAbdulbasit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEAbdulbasit/KMP-Compose-Template"><b>SEAbdulbasit/KMP-Compose-Template</b></a><br><sub>This repo is a template from getting started with Compose Multiplatform or Kotlin Multiplatform with support for Androi…</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">14</td>
 <td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">96</td>
-<td><img src="https://github.com/SEAbdulbasit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SEAbdulbasit/KMP-Compose-Template"><b>SEAbdulbasit/KMP-Compose-Template</b></a><br><sub>This repo is a template from getting started with Compose Multiplatform or Kotlin Multiplatform with support for Androi…</sub></td>
+<td><img src="https://github.com/Jaseemakhtar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Jaseemakhtar/ComposeCG"><b>Jaseemakhtar/ComposeCG</b></a></td>
 <td align="right"><b>165</b></td>
-<td align="right">14</td>
+<td align="right">7</td>
 <td>Kotlin</td>
 </tr>
 <tr>

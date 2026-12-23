@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>752</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;287k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>752</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;287k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/UY.json">JSON</a>
 
 </div>
 
@@ -1080,9 +1080,9 @@
 | 244 | [Ignacio Pankowski](https://github.com/nachop51) <sub>&#64;nachop51</sub> | **138** | 124 | 0 | 1 | 0 |
 | 245 | [Wiston Travieso](https://github.com/WistonTravieso) <sub>&#64;WistonTravieso</sub> | **138** | 110 | 6 | 0 | 0 |
 | 246 | [Stephanie](https://github.com/StephanieGeraAmil) <sub>&#64;StephanieGeraAmil</sub> | **137** | 136 | 0 | 0 | 0 |
-| 247 | [Matias Fandiño](https://github.com/matifandy8) <sub>&#64;matifandy8</sub> | **134** | 122 | 6 | 0 | 1 |
-| 248 | [Gonzalo Robaina](https://github.com/pepito2k) <sub>&#64;pepito2k</sub> | **134** | 92 | 35 | 0 | 2 |
-| 249 | [Cristian Marrero](https://github.com/Zetyre) <sub>&#64;Zetyre</sub> | **133** | 94 | 19 | 0 | 16 |
+| 247 | [Cristian Marrero](https://github.com/Zetyre) <sub>&#64;Zetyre</sub> | **135** | 95 | 20 | 0 | 16 |
+| 248 | [Matias Fandiño](https://github.com/matifandy8) <sub>&#64;matifandy8</sub> | **134** | 122 | 6 | 0 | 1 |
+| 249 | [Gonzalo Robaina](https://github.com/pepito2k) <sub>&#64;pepito2k</sub> | **134** | 92 | 35 | 0 | 2 |
 | 250 | [Dionis López](https://github.com/dionis) <sub>&#64;dionis</sub> | **132** | 90 | 13 | 0 | 14 |
 
 </details>

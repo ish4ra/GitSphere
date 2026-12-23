@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/VelocityRa"><img src="https://avatars.githubusercontent.com/u/6632271?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VelocityRa"><b>Nick Renieris</b></a><br><sub>&#64;VelocityRa</sub></td>
-<td align="right"><b>350</b></td>
+<td align="right"><b>349</b></td>
 <td align="right">115</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">78</td>
-<td><sub>Greece Ελλαδα</sub></td>
+<td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
+<td align="right"><b>323</b></td>
+<td align="right">28,933</td>
+<td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/stjordanis"><img src="https://avatars.githubusercontent.com/u/4212985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stjordanis"><b>STYLIANOS IORDANIS</b></a><br><sub>&#64;stjordanis</sub></td>
-<td align="right"><b>323</b></td>
-<td align="right">28,930</td>
-<td><sub>Greece</sub></td>
+<td><a href="https://github.com/Acherontas"><img src="https://avatars.githubusercontent.com/u/145214445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Acherontas"><b>Acherontas</b></a><br><sub>&#64;Acherontas</sub></td>
+<td align="right"><b>321</b></td>
+<td align="right">78</td>
+<td><sub>Greece Ελλαδα</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -633,24 +633,24 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/c00kiemon5ter"><img src="https://avatars.githubusercontent.com/u/97634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c00kiemon5ter"><b>Ivan Kanakarakis</b></a><br><sub>&#64;c00kiemon5ter</sub></td>
-<td align="right"><b>242</b></td>
-<td align="right">76</td>
-<td><sub>Greece</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/iocanel"><img src="https://avatars.githubusercontent.com/u/402008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iocanel"><b>Ioannis Canellos</b></a><br><sub>&#64;iocanel</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">159</td>
 <td><sub>Greece</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/artemisln"><img src="https://avatars.githubusercontent.com/u/78040142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artemisln"><b>Artemis Leonardou</b></a><br><sub>&#64;artemisln</sub></td>
 <td align="right"><b>241</b></td>
 <td align="right">11</td>
 <td><sub>Athens, Greece</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/c00kiemon5ter"><img src="https://avatars.githubusercontent.com/u/97634?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c00kiemon5ter"><b>Ivan Kanakarakis</b></a><br><sub>&#64;c00kiemon5ter</sub></td>
+<td align="right"><b>240</b></td>
+<td align="right">76</td>
+<td><sub>Greece</sub></td>
 </tr>
 <tr>
 <td align="right">91</td>

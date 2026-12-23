@@ -507,17 +507,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/quemasandy"><img src="https://avatars.githubusercontent.com/u/13410510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quemasandy"><b>Andrés Muñoz</b></a><br><sub>&#64;quemasandy</sub></td>
-<td align="right"><b>66</b></td>
-<td align="right">97</td>
-<td><sub>Quito - Ecuador</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/iribel97"><img src="https://avatars.githubusercontent.com/u/125938357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iribel97"><b>Irina Ochoa Ramírez</b></a><br><sub>&#64;iribel97</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">20</td>
 <td><sub>Ecuador</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/quemasandy"><img src="https://avatars.githubusercontent.com/u/13410510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quemasandy"><b>Andrés Muñoz</b></a><br><sub>&#64;quemasandy</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">99</td>
+<td><sub>Quito - Ecuador</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -1669,7 +1669,7 @@
 | Quito | 161 | ████████ | #4 <a href="https://github.com/olabini">&#64;olabini</a> |
 | Guayaquil | 97 | ████▉ | #7 <a href="https://github.com/asantibanez">&#64;asantibanez</a> |
 | Cuenca | 39 | ██ | #2 <a href="https://github.com/mikehardy">&#64;mikehardy</a> |
-| Quito - Ecuador | 37 | █▉ | #70 <a href="https://github.com/quemasandy">&#64;quemasandy</a> |
+| Quito - Ecuador | 37 | █▉ | #71 <a href="https://github.com/quemasandy">&#64;quemasandy</a> |
 | Quito-Ecuador | 22 | █▏ | #98 <a href="https://github.com/fherrerao">&#64;fherrerao</a> |
 | Loja | 21 | █ | #48 <a href="https://github.com/statick88">&#64;statick88</a> |
 | Guayaquil - Ecuador | 9 | ▌ | #3 <a href="https://github.com/monster555">&#64;monster555</a> |

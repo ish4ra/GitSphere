@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-admin"><b>epicmaxco/vuestic-admin</b></a><br><sub>Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, an…</sub></td>
-<td align="right"><b>10,955</b></td>
+<td align="right"><b>10,956</b></td>
 <td align="right">1,775</td>
 <td>Vue</td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><img src="https://github.com/epicmaxco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/epicmaxco/vuestic-ui"><b>epicmaxco/vuestic-ui</b></a><br><sub>Vuestic UI is an open-source Vue 3 component library designed for rapid development, easy maintenance, and high accessi…</sub></td>
-<td align="right"><b>3,748</b></td>
+<td align="right"><b>3,747</b></td>
 <td align="right">352</td>
 <td>Vue</td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
-<td align="right"><b>835</b></td>
+<td align="right"><b>836</b></td>
 <td align="right">63</td>
 <td>C</td>
 </tr>
@@ -711,7 +711,7 @@
 <tr>
 <td align="right">99</td>
 <td><img src="https://github.com/ntacamp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ntacamp/404.notrollsallowed.com"><b>ntacamp/404.notrollsallowed.com</b></a><br><sub>404 Event Not Found</sub></td>
-<td align="right"><b>302</b></td>
+<td align="right"><b>303</b></td>
 <td align="right">146</td>
 <td>HTML</td>
 </tr>
@@ -767,7 +767,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 301 stars; 150 attributed candidates are tracked.
-- 92 multi-repository owners are queued for expansion.
+- 85 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

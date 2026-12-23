@@ -32,8 +32,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/GamerHack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GamerHack/GamerHack.github.io"><b>GamerHack/GamerHack.github.io</b></a><br><sub>PS4 Jailbreak for all exploitable firmwares</sub></td>
-<td align="right"><b>340</b></td>
-<td align="right">283</td>
+<td align="right"><b>342</b></td>
+<td align="right">285</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -742,7 +742,7 @@
 | Rust | 5 | █▌ | 580 | #3 <a href="https://github.com/sdleffler/tarpit-rs">sdleffler/tarpit-rs</a> |
 | C# | 5 | █▌ | 183 | #11 <a href="https://github.com/matcom/programming">matcom/programming</a> |
 | Java | 5 | █▌ | 139 | #19 <a href="https://github.com/thunderbit/thunderbit">thunderbit/thunderbit</a> |
-| HTML | 4 | █▎ | 410 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
+| HTML | 4 | █▎ | 412 | #2 <a href="https://github.com/GamerHack/GamerHack.github.io">GamerHack/GamerHack.github.io</a> |
 | PHP | 3 | ▉ | 104 | #15 <a href="https://github.com/stdevPavelmc/FAASGS">stdevPavelmc/FAASGS</a> |
 | CSS | 3 | ▉ | 82 | #26 <a href="https://github.com/matcom/moogle">matcom/moogle</a> |
 | TeX | 2 | ▋ | 80 | #23 <a href="https://github.com/matcom/dm">matcom/dm</a> |

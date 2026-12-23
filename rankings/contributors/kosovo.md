@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>651</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/XK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>651</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;62k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/XK.json">JSON</a>
 
 </div>
 
@@ -386,6 +386,15 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/4ynow"><img src="https://avatars.githubusercontent.com/u/233627979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4ynow"><b>Muhamed Maxhuni</b></a><br><sub>&#64;4ynow · 0 followers</sub></td>
+<td align="right"><b>304</b></td>
+<td align="right">287</td>
+<td align="right">2</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/erdonakadriolli"><img src="https://avatars.githubusercontent.com/u/95415767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdonakadriolli"><b>Erdona Kadriolli</b></a><br><sub>&#64;erdonakadriolli · 6 followers</sub></td>
 <td align="right"><b>297</b></td>
 <td align="right">263</td>
@@ -394,7 +403,7 @@
 <td align="right">22</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/AhmetNishefci"><img src="https://avatars.githubusercontent.com/u/85228867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmetNishefci"><b>Ahmet</b></a><br><sub>&#64;AhmetNishefci · 1 followers</sub></td>
 <td align="right"><b>289</b></td>
 <td align="right">280</td>
@@ -403,7 +412,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/melosshabi"><img src="https://avatars.githubusercontent.com/u/84845228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melosshabi"><b>Melos Shabi</b></a><br><sub>&#64;melosshabi · 7 followers</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">253</td>
@@ -412,7 +421,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/urimrxh"><img src="https://avatars.githubusercontent.com/u/63608973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/urimrxh"><b>Urim Rexhepi</b></a><br><sub>&#64;urimrxh · 0 followers</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">193</td>
@@ -421,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/gjergjquni"><img src="https://avatars.githubusercontent.com/u/185621819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gjergjquni"><b>Gjergj Çuni</b></a><br><sub>&#64;gjergjquni · 4 followers</sub></td>
 <td align="right"><b>285</b></td>
 <td align="right">234</td>
@@ -430,7 +439,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/eriksalihu"><img src="https://avatars.githubusercontent.com/u/240137046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eriksalihu"><b>Erik Salihu</b></a><br><sub>&#64;eriksalihu · 6 followers</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">271</td>
@@ -439,7 +448,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Xprim3"><img src="https://avatars.githubusercontent.com/u/129306389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Xprim3"><b>Denis Januzi</b></a><br><sub>&#64;Xprim3 · 2 followers</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">211</td>
@@ -448,7 +457,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/eddashkurti"><img src="https://avatars.githubusercontent.com/u/77439498?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eddashkurti"><b>Edda Shkurti</b></a><br><sub>&#64;eddashkurti · 7 followers</sub></td>
 <td align="right"><b>282</b></td>
 <td align="right">236</td>
@@ -457,7 +466,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/Erjoon7"><img src="https://avatars.githubusercontent.com/u/188239590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Erjoon7"><b>Erjon Hamidi</b></a><br><sub>&#64;Erjoon7 · 0 followers</sub></td>
 <td align="right"><b>281</b></td>
 <td align="right">279</td>
@@ -466,7 +475,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/kujtimiihoxha"><img src="https://avatars.githubusercontent.com/u/14311743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kujtimiihoxha"><b>Kujtim Hoxha</b></a><br><sub>&#64;kujtimiihoxha · 598 followers</sub></td>
 <td align="right"><b>276</b></td>
 <td align="right">134</td>
@@ -475,7 +484,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/gegedobruna"><img src="https://avatars.githubusercontent.com/u/153127699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gegedobruna"><b>Gegë Dobruna</b></a><br><sub>&#64;gegedobruna · 9 followers</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">174</td>
@@ -484,7 +493,7 @@
 <td align="right">64</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/TopazTK"><img src="https://avatars.githubusercontent.com/u/95656963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TopazTK"><b>Topaz Whitelock</b></a><br><sub>&#64;TopazTK · 50 followers</sub></td>
 <td align="right"><b>267</b></td>
 <td align="right">243</td>
@@ -493,20 +502,11 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/LatifKovani"><img src="https://avatars.githubusercontent.com/u/151386211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LatifKovani"><b>Latif</b></a><br><sub>&#64;LatifKovani · 4 followers</sub></td>
 <td align="right"><b>265</b></td>
 <td align="right">222</td>
 <td align="right">41</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><a href="https://github.com/4ynow"><img src="https://avatars.githubusercontent.com/u/233627979?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/4ynow"><b>Muhamed Maxhuni</b></a><br><sub>&#64;4ynow · 0 followers</sub></td>
-<td align="right"><b>260</b></td>
-<td align="right">243</td>
-<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1038,52 +1038,52 @@
 | 202 | [Etnik Beqiri](https://github.com/etnikbeqiri1) <sub>&#64;etnikbeqiri1</sub> | **55** | 50 | 2 | 0 | 1 |
 | 203 | [fatlum bajrami](https://github.com/fatlumib) <sub>&#64;fatlumib</sub> | **55** | 46 | 5 | 1 | 0 |
 | 204 | [Adrian Mehaj](https://github.com/adrianmehaj) <sub>&#64;adrianmehaj</sub> | **54** | 51 | 0 | 0 | 0 |
-| 205 | [Endrit Vitija](https://github.com/endritvitija) <sub>&#64;endritvitija</sub> | **53** | 47 | 3 | 0 | 0 |
-| 206 | [Geart Bojaj](https://github.com/geartt01) <sub>&#64;geartt01</sub> | **53** | 45 | 0 | 0 | 0 |
-| 207 | [DrenShala](https://github.com/drenshala17) <sub>&#64;drenshala17</sub> | **53** | 40 | 0 | 0 | 9 |
-| 208 | [Ergin K](https://github.com/ergini) <sub>&#64;ergini</sub> | **53** | 39 | 3 | 0 | 2 |
-| 209 | [Aldin Dugolli](https://github.com/aldindugolli) <sub>&#64;aldindugolli</sub> | **52** | 47 | 1 | 0 | 0 |
-| 210 | [AArdian](https://github.com/arddluma) <sub>&#64;arddluma</sub> | **52** | 43 | 2 | 0 | 1 |
-| 211 | [illy](https://github.com/illy-ylli) <sub>&#64;illy-ylli</sub> | **52** | 40 | 6 | 0 | 1 |
-| 212 | [Leonard](https://github.com/leonard-morina) <sub>&#64;leonard-morina</sub> | **51** | 49 | 1 | 0 | 0 |
-| 213 | [Noodle1991](https://github.com/Noodle1991) <sub>&#64;Noodle1991</sub> | **51** | 45 | 2 | 0 | 0 |
-| 214 | [Ali Tafaj](https://github.com/A-tafaj) <sub>&#64;A-tafaj</sub> | **51** | 44 | 6 | 0 | 0 |
-| 215 | [jon](https://github.com/jon-lat) <sub>&#64;jon-lat</sub> | **51** | 43 | 0 | 0 | 0 |
-| 216 | [granit](https://github.com/granit-musaj) <sub>&#64;granit-musaj</sub> | **51** | 40 | 0 | 0 | 0 |
-| 217 | [Ismet Trkalac](https://github.com/ismettrkalac) <sub>&#64;ismettrkalac</sub> | **51** | 39 | 8 | 0 | 0 |
-| 218 | [Arber](https://github.com/arberiii) <sub>&#64;arberiii</sub> | **51** | 33 | 0 | 1 | 12 |
-| 219 | [Arianit](https://github.com/arianit) <sub>&#64;arianit</sub> | **51** | 21 | 20 | 0 | 3 |
-| 220 | [Meriton Pylla](https://github.com/MeritonPylla) <sub>&#64;MeritonPylla</sub> | **51** | 17 | 3 | 30 | 0 |
-| 221 | [Drilon Ibrahimi](https://github.com/drilonibrahimi) <sub>&#64;drilonibrahimi</sub> | **51** | 0 | 50 | 0 | 0 |
-| 222 | [Gerta Hoxha](https://github.com/gertahoxha1) <sub>&#64;gertahoxha1</sub> | **50** | 46 | 0 | 0 | 0 |
-| 223 | [Art Jashari](https://github.com/Art-Jashari) <sub>&#64;Art-Jashari</sub> | **49** | 47 | 0 | 0 | 0 |
-| 224 | [Altin Pajaziti](https://github.com/AltinPajaziti) <sub>&#64;AltinPajaziti</sub> | **49** | 45 | 2 | 0 | 0 |
-| 225 | [Valir Goga](https://github.com/Valirgoga) <sub>&#64;Valirgoga</sub> | **49** | 37 | 11 | 0 | 0 |
-| 226 | [Enis Popovic](https://github.com/EnisPopoviq) <sub>&#64;EnisPopoviq</sub> | **48** | 13 | 1 | 0 | 26 |
-| 227 | [Era Beqiri](https://github.com/erabeqirii) <sub>&#64;erabeqirii</sub> | **46** | 44 | 0 | 0 | 0 |
-| 228 | [Artan Ramanaj](https://github.com/artanramanaj) <sub>&#64;artanramanaj</sub> | **46** | 42 | 1 | 0 | 0 |
-| 229 | [Enis Hyseni](https://github.com/enishyseni) <sub>&#64;enishyseni</sub> | **46** | 41 | 1 | 0 | 0 |
-| 230 | [Altina](https://github.com/AltinaSaraci) <sub>&#64;AltinaSaraci</sub> | **46** | 41 | 0 | 0 | 1 |
-| 231 | [Visar Duraku](https://github.com/visar63) <sub>&#64;visar63</sub> | **46** | 39 | 0 | 0 | 0 |
-| 232 | [Blendi Nuredini](https://github.com/blendn) <sub>&#64;blendn</sub> | **46** | 38 | 7 | 0 | 0 |
-| 233 | [Vesa Sogojeva](https://github.com/vesaaas) <sub>&#64;vesaaas</sub> | **45** | 43 | 0 | 0 | 0 |
-| 234 | [Erion](https://github.com/Erion14) <sub>&#64;Erion14</sub> | **45** | 42 | 0 | 0 | 0 |
-| 235 | [Trim Kadriu](https://github.com/trimkadriu) <sub>&#64;trimkadriu</sub> | **45** | 23 | 21 | 0 | 0 |
-| 236 | [Ylber Gashi](https://github.com/ylber-gashi) <sub>&#64;ylber-gashi</sub> | **44** | 6 | 36 | 1 | 0 |
-| 237 | [Doresa Hasani](https://github.com/doresahasani) <sub>&#64;doresahasani</sub> | **43** | 41 | 0 | 0 | 0 |
-| 238 | [Drin Ramadani](https://github.com/drinramadani-code) <sub>&#64;drinramadani-code</sub> | **43** | 39 | 0 | 0 | 0 |
-| 239 | [Dion Vogliqi](https://github.com/dionvogliqi) <sub>&#64;dionvogliqi</sub> | **43** | 38 | 2 | 0 | 0 |
-| 240 | [Emir Binçe](https://github.com/EmirXK) <sub>&#64;EmirXK</sub> | **43** | 37 | 0 | 0 | 0 |
-| 241 | [Lorik Maxhuni](https://github.com/Lorik2307) <sub>&#64;Lorik2307</sub> | **43** | 33 | 0 | 0 | 0 |
-| 242 | [Petrit Azizi](https://github.com/azizipetrit) <sub>&#64;azizipetrit</sub> | **43** | 28 | 13 | 0 | 0 |
-| 243 | [Berk Sunduri](https://github.com/berksunduri) <sub>&#64;berksunduri</sub> | **42** | 39 | 1 | 0 | 1 |
-| 244 | [Genc](https://github.com/GencZhushi) <sub>&#64;GencZhushi</sub> | **42** | 38 | 0 | 0 | 0 |
-| 245 | [Alketa Zekaj](https://github.com/AlketaZekaj) <sub>&#64;AlketaZekaj</sub> | **42** | 14 | 15 | 12 | 0 |
-| 246 | [Daorss](https://github.com/Daorss) <sub>&#64;Daorss</sub> | **41** | 35 | 3 | 0 | 0 |
-| 247 | [Etnik Haziri](https://github.com/etnikhaziri) <sub>&#64;etnikhaziri</sub> | **41** | 26 | 5 | 0 | 0 |
-| 248 | [Enis Toçilla](https://github.com/tocilla) <sub>&#64;tocilla</sub> | **40** | 38 | 0 | 0 | 0 |
-| 249 | [Drilon Halili](https://github.com/drilon-halili) <sub>&#64;drilon-halili</sub> | **40** | 36 | 0 | 0 | 0 |
-| 250 | [Edlira Hasani](https://github.com/edlirahasani) <sub>&#64;edlirahasani</sub> | **40** | 35 | 3 | 0 | 0 |
+| 205 | [Roland Lluka](https://github.com/rolandlluka) <sub>&#64;rolandlluka</sub> | **54** | 44 | 3 | 1 | 0 |
+| 206 | [Endrit Vitija](https://github.com/endritvitija) <sub>&#64;endritvitija</sub> | **53** | 47 | 3 | 0 | 0 |
+| 207 | [Geart Bojaj](https://github.com/geartt01) <sub>&#64;geartt01</sub> | **53** | 45 | 0 | 0 | 0 |
+| 208 | [DrenShala](https://github.com/drenshala17) <sub>&#64;drenshala17</sub> | **53** | 40 | 0 | 0 | 9 |
+| 209 | [Ergin K](https://github.com/ergini) <sub>&#64;ergini</sub> | **53** | 39 | 3 | 0 | 2 |
+| 210 | [Aldin Dugolli](https://github.com/aldindugolli) <sub>&#64;aldindugolli</sub> | **52** | 47 | 1 | 0 | 0 |
+| 211 | [AArdian](https://github.com/arddluma) <sub>&#64;arddluma</sub> | **52** | 43 | 2 | 0 | 1 |
+| 212 | [illy](https://github.com/illy-ylli) <sub>&#64;illy-ylli</sub> | **52** | 40 | 6 | 0 | 1 |
+| 213 | [Leonard](https://github.com/leonard-morina) <sub>&#64;leonard-morina</sub> | **51** | 49 | 1 | 0 | 0 |
+| 214 | [Noodle1991](https://github.com/Noodle1991) <sub>&#64;Noodle1991</sub> | **51** | 45 | 2 | 0 | 0 |
+| 215 | [Ali Tafaj](https://github.com/A-tafaj) <sub>&#64;A-tafaj</sub> | **51** | 44 | 6 | 0 | 0 |
+| 216 | [jon](https://github.com/jon-lat) <sub>&#64;jon-lat</sub> | **51** | 43 | 0 | 0 | 0 |
+| 217 | [granit](https://github.com/granit-musaj) <sub>&#64;granit-musaj</sub> | **51** | 40 | 0 | 0 | 0 |
+| 218 | [Ismet Trkalac](https://github.com/ismettrkalac) <sub>&#64;ismettrkalac</sub> | **51** | 39 | 8 | 0 | 0 |
+| 219 | [Arber](https://github.com/arberiii) <sub>&#64;arberiii</sub> | **51** | 33 | 0 | 1 | 12 |
+| 220 | [Arianit](https://github.com/arianit) <sub>&#64;arianit</sub> | **51** | 21 | 20 | 0 | 3 |
+| 221 | [Meriton Pylla](https://github.com/MeritonPylla) <sub>&#64;MeritonPylla</sub> | **51** | 17 | 3 | 30 | 0 |
+| 222 | [Drilon Ibrahimi](https://github.com/drilonibrahimi) <sub>&#64;drilonibrahimi</sub> | **51** | 0 | 50 | 0 | 0 |
+| 223 | [Gerta Hoxha](https://github.com/gertahoxha1) <sub>&#64;gertahoxha1</sub> | **50** | 46 | 0 | 0 | 0 |
+| 224 | [Art Jashari](https://github.com/Art-Jashari) <sub>&#64;Art-Jashari</sub> | **49** | 47 | 0 | 0 | 0 |
+| 225 | [Altin Pajaziti](https://github.com/AltinPajaziti) <sub>&#64;AltinPajaziti</sub> | **49** | 45 | 2 | 0 | 0 |
+| 226 | [Valir Goga](https://github.com/Valirgoga) <sub>&#64;Valirgoga</sub> | **49** | 37 | 11 | 0 | 0 |
+| 227 | [Enis Popovic](https://github.com/EnisPopoviq) <sub>&#64;EnisPopoviq</sub> | **48** | 13 | 1 | 0 | 26 |
+| 228 | [Era Beqiri](https://github.com/erabeqirii) <sub>&#64;erabeqirii</sub> | **46** | 44 | 0 | 0 | 0 |
+| 229 | [Artan Ramanaj](https://github.com/artanramanaj) <sub>&#64;artanramanaj</sub> | **46** | 42 | 1 | 0 | 0 |
+| 230 | [Enis Hyseni](https://github.com/enishyseni) <sub>&#64;enishyseni</sub> | **46** | 41 | 1 | 0 | 0 |
+| 231 | [Altina](https://github.com/AltinaSaraci) <sub>&#64;AltinaSaraci</sub> | **46** | 41 | 0 | 0 | 1 |
+| 232 | [Visar Duraku](https://github.com/visar63) <sub>&#64;visar63</sub> | **46** | 39 | 0 | 0 | 0 |
+| 233 | [Blendi Nuredini](https://github.com/blendn) <sub>&#64;blendn</sub> | **46** | 38 | 7 | 0 | 0 |
+| 234 | [Vesa Sogojeva](https://github.com/vesaaas) <sub>&#64;vesaaas</sub> | **45** | 43 | 0 | 0 | 0 |
+| 235 | [Erion](https://github.com/Erion14) <sub>&#64;Erion14</sub> | **45** | 42 | 0 | 0 | 0 |
+| 236 | [Trim Kadriu](https://github.com/trimkadriu) <sub>&#64;trimkadriu</sub> | **45** | 23 | 21 | 0 | 0 |
+| 237 | [Ylber Gashi](https://github.com/ylber-gashi) <sub>&#64;ylber-gashi</sub> | **44** | 6 | 36 | 1 | 0 |
+| 238 | [Doresa Hasani](https://github.com/doresahasani) <sub>&#64;doresahasani</sub> | **43** | 41 | 0 | 0 | 0 |
+| 239 | [Drin Ramadani](https://github.com/drinramadani-code) <sub>&#64;drinramadani-code</sub> | **43** | 39 | 0 | 0 | 0 |
+| 240 | [Dion Vogliqi](https://github.com/dionvogliqi) <sub>&#64;dionvogliqi</sub> | **43** | 38 | 2 | 0 | 0 |
+| 241 | [Emir Binçe](https://github.com/EmirXK) <sub>&#64;EmirXK</sub> | **43** | 37 | 0 | 0 | 0 |
+| 242 | [Lorik Maxhuni](https://github.com/Lorik2307) <sub>&#64;Lorik2307</sub> | **43** | 33 | 0 | 0 | 0 |
+| 243 | [Petrit Azizi](https://github.com/azizipetrit) <sub>&#64;azizipetrit</sub> | **43** | 28 | 13 | 0 | 0 |
+| 244 | [Berk Sunduri](https://github.com/berksunduri) <sub>&#64;berksunduri</sub> | **42** | 39 | 1 | 0 | 1 |
+| 245 | [Genc](https://github.com/GencZhushi) <sub>&#64;GencZhushi</sub> | **42** | 38 | 0 | 0 | 0 |
+| 246 | [Alketa Zekaj](https://github.com/AlketaZekaj) <sub>&#64;AlketaZekaj</sub> | **42** | 14 | 15 | 12 | 0 |
+| 247 | [Daorss](https://github.com/Daorss) <sub>&#64;Daorss</sub> | **41** | 35 | 3 | 0 | 0 |
+| 248 | [Etnik Haziri](https://github.com/etnikhaziri) <sub>&#64;etnikhaziri</sub> | **41** | 26 | 5 | 0 | 0 |
+| 249 | [Enis Toçilla](https://github.com/tocilla) <sub>&#64;tocilla</sub> | **40** | 38 | 0 | 0 | 0 |
+| 250 | [Drilon Halili](https://github.com/drilon-halili) <sub>&#64;drilon-halili</sub> | **40** | 36 | 0 | 0 | 0 |
 
 </details>
 
@@ -1092,29 +1092,29 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 251 | [M](https://github.com/M-2006) <sub>&#64;M-2006</sub> | **40** | 35 | 0 | 0 | 0 |
-| 252 | [Albion](https://github.com/Albionii) <sub>&#64;Albionii</sub> | **40** | 34 | 0 | 0 | 0 |
-| 253 | [Shendrit Hyseni](https://github.com/Shendrit-Hy) <sub>&#64;Shendrit-Hy</sub> | **40** | 31 | 6 | 0 | 0 |
-| 254 | [Ardi](https://github.com/ard-gusturanaj) <sub>&#64;ard-gusturanaj</sub> | **40** | 30 | 0 | 0 | 0 |
-| 255 | [Lorik Aliu](https://github.com/lorik-aliuu) <sub>&#64;lorik-aliuu</sub> | **40** | 26 | 11 | 0 | 0 |
-| 256 | [Endri Binaku](https://github.com/BinakuEndri) <sub>&#64;BinakuEndri</sub> | **39** | 38 | 0 | 0 | 0 |
-| 257 | [Korab Arifi](https://github.com/Korabi-dev) <sub>&#64;Korabi-dev</sub> | **39** | 37 | 0 | 0 | 0 |
-| 258 | [Tringa Desku](https://github.com/tringadesku) <sub>&#64;tringadesku</sub> | **39** | 37 | 0 | 0 | 0 |
-| 259 | [Sejjid Gashi](https://github.com/sididev96) <sub>&#64;sididev96</sub> | **39** | 34 | 3 | 0 | 0 |
-| 260 | [Engjëll](https://github.com/engjellhas) <sub>&#64;engjellhas</sub> | **39** | 30 | 1 | 0 | 0 |
-| 261 | [Ervin Shehu](https://github.com/ervinshehu1) <sub>&#64;ervinshehu1</sub> | **39** | 27 | 0 | 0 | 0 |
-| 262 | [Marigona Hamiti](https://github.com/marigona-hamiti) <sub>&#64;marigona-hamiti</sub> | **39** | 25 | 12 | 0 | 0 |
-| 263 | [Ledion Imeri](https://github.com/LedionImeri) <sub>&#64;LedionImeri</sub> | **39** | 22 | 1 | 0 | 3 |
-| 264 | [Lirim Krosa](https://github.com/lirimkrosa) <sub>&#64;lirimkrosa</sub> | **38** | 36 | 0 | 0 | 0 |
-| 265 | [Uran](https://github.com/uranhoxha) <sub>&#64;uranhoxha</sub> | **38** | 36 | 0 | 0 | 0 |
-| 266 | [Blend Podvorica](https://github.com/gemata) <sub>&#64;gemata</sub> | **38** | 31 | 0 | 0 | 0 |
-| 267 | [Celik Nimani](https://github.com/celiknimani) <sub>&#64;celiknimani</sub> | **38** | 31 | 3 | 0 | 0 |
-| 268 | [GëzimSejdiu](https://github.com/GezimSejdiuGsD) <sub>&#64;GezimSejdiuGsD</sub> | **38** | 31 | 5 | 0 | 0 |
-| 269 | [BulkaHacker](https://github.com/BulkaHacker) <sub>&#64;BulkaHacker</sub> | **38** | 30 | 0 | 0 | 1 |
-| 270 | [tringadesku-genpact](https://github.com/tringadesku-genpact) <sub>&#64;tringadesku-genpact</sub> | **38** | 24 | 4 | 2 | 5 |
-| 271 | [Pashtriku](https://github.com/cooler-ctrl) <sub>&#64;cooler-ctrl</sub> | **37** | 1 | 1 | 0 | 33 |
-| 272 | [Arber Rexha](https://github.com/DevArberRexha) <sub>&#64;DevArberRexha</sub> | **36** | 33 | 0 | 0 | 0 |
-| 273 | [Roland Lluka](https://github.com/rolandlluka) <sub>&#64;rolandlluka</sub> | **36** | 33 | 0 | 1 | 0 |
+| 251 | [Edlira Hasani](https://github.com/edlirahasani) <sub>&#64;edlirahasani</sub> | **40** | 35 | 3 | 0 | 0 |
+| 252 | [M](https://github.com/M-2006) <sub>&#64;M-2006</sub> | **40** | 35 | 0 | 0 | 0 |
+| 253 | [Albion](https://github.com/Albionii) <sub>&#64;Albionii</sub> | **40** | 34 | 0 | 0 | 0 |
+| 254 | [Shendrit Hyseni](https://github.com/Shendrit-Hy) <sub>&#64;Shendrit-Hy</sub> | **40** | 31 | 6 | 0 | 0 |
+| 255 | [Ardi](https://github.com/ard-gusturanaj) <sub>&#64;ard-gusturanaj</sub> | **40** | 30 | 0 | 0 | 0 |
+| 256 | [Lorik Aliu](https://github.com/lorik-aliuu) <sub>&#64;lorik-aliuu</sub> | **40** | 26 | 11 | 0 | 0 |
+| 257 | [Endri Binaku](https://github.com/BinakuEndri) <sub>&#64;BinakuEndri</sub> | **39** | 38 | 0 | 0 | 0 |
+| 258 | [Korab Arifi](https://github.com/Korabi-dev) <sub>&#64;Korabi-dev</sub> | **39** | 37 | 0 | 0 | 0 |
+| 259 | [Tringa Desku](https://github.com/tringadesku) <sub>&#64;tringadesku</sub> | **39** | 37 | 0 | 0 | 0 |
+| 260 | [Sejjid Gashi](https://github.com/sididev96) <sub>&#64;sididev96</sub> | **39** | 34 | 3 | 0 | 0 |
+| 261 | [Engjëll](https://github.com/engjellhas) <sub>&#64;engjellhas</sub> | **39** | 30 | 1 | 0 | 0 |
+| 262 | [Ervin Shehu](https://github.com/ervinshehu1) <sub>&#64;ervinshehu1</sub> | **39** | 27 | 0 | 0 | 0 |
+| 263 | [Marigona Hamiti](https://github.com/marigona-hamiti) <sub>&#64;marigona-hamiti</sub> | **39** | 25 | 12 | 0 | 0 |
+| 264 | [Ledion Imeri](https://github.com/LedionImeri) <sub>&#64;LedionImeri</sub> | **39** | 22 | 1 | 0 | 3 |
+| 265 | [Lirim Krosa](https://github.com/lirimkrosa) <sub>&#64;lirimkrosa</sub> | **38** | 36 | 0 | 0 | 0 |
+| 266 | [Uran](https://github.com/uranhoxha) <sub>&#64;uranhoxha</sub> | **38** | 36 | 0 | 0 | 0 |
+| 267 | [Blend Podvorica](https://github.com/gemata) <sub>&#64;gemata</sub> | **38** | 31 | 0 | 0 | 0 |
+| 268 | [Celik Nimani](https://github.com/celiknimani) <sub>&#64;celiknimani</sub> | **38** | 31 | 3 | 0 | 0 |
+| 269 | [GëzimSejdiu](https://github.com/GezimSejdiuGsD) <sub>&#64;GezimSejdiuGsD</sub> | **38** | 31 | 5 | 0 | 0 |
+| 270 | [BulkaHacker](https://github.com/BulkaHacker) <sub>&#64;BulkaHacker</sub> | **38** | 30 | 0 | 0 | 1 |
+| 271 | [tringadesku-genpact](https://github.com/tringadesku-genpact) <sub>&#64;tringadesku-genpact</sub> | **38** | 24 | 4 | 2 | 5 |
+| 272 | [Pashtriku](https://github.com/cooler-ctrl) <sub>&#64;cooler-ctrl</sub> | **37** | 1 | 1 | 0 | 33 |
+| 273 | [Arber Rexha](https://github.com/DevArberRexha) <sub>&#64;DevArberRexha</sub> | **36** | 33 | 0 | 0 | 0 |
 | 274 | [Butrint Pllana](https://github.com/butrintpllana) <sub>&#64;butrintpllana</sub> | **36** | 32 | 0 | 0 | 0 |
 | 275 | [Gjergj Brahimi](https://github.com/GjergjBrahimi-cyber) <sub>&#64;GjergjBrahimi-cyber</sub> | **36** | 32 | 0 | 0 | 0 |
 | 276 | [Altin Ukshini](https://github.com/altinukshini) <sub>&#64;altinukshini</sub> | **36** | 31 | 2 | 1 | 0 |
@@ -1236,18 +1236,18 @@
 | 392 | [Meriton](https://github.com/meritonm) <sub>&#64;meritonm</sub> | **15** | 13 | 0 | 0 | 0 |
 | 393 | [Shpëtim Hoxha](https://github.com/sbx6) <sub>&#64;sbx6</sub> | **15** | 12 | 3 | 0 | 0 |
 | 394 | [Ndriçim Rrahmani](https://github.com/ndriqa) <sub>&#64;ndriqa</sub> | **14** | 14 | 0 | 0 | 0 |
-| 395 | [Mentor Gashi](https://github.com/Mentorg) <sub>&#64;Mentorg</sub> | **14** | 14 | 0 | 0 | 0 |
-| 396 | [Can Çolak](https://github.com/BelongUnity) <sub>&#64;BelongUnity</sub> | **14** | 13 | 0 | 0 | 0 |
-| 397 | [Shpat Kryeziu](https://github.com/Shpatii) <sub>&#64;Shpatii</sub> | **14** | 13 | 0 | 0 | 0 |
-| 398 | [Arlind Bikliqi](https://github.com/arlindbikliqi1) <sub>&#64;arlindbikliqi1</sub> | **14** | 13 | 0 | 0 | 0 |
-| 399 | [Festina Avdiu](https://github.com/FestinaAvdiu) <sub>&#64;FestinaAvdiu</sub> | **14** | 13 | 0 | 0 | 0 |
-| 400 | [Altin Ramadani](https://github.com/alt1nn) <sub>&#64;alt1nn</sub> | **14** | 13 | 0 | 0 | 0 |
-| 401 | [Shpat Huruglica](https://github.com/shpathuruglica) <sub>&#64;shpathuruglica</sub> | **14** | 13 | 0 | 0 | 0 |
-| 402 | [Drilon Citaku](https://github.com/driloncitaku) <sub>&#64;driloncitaku</sub> | **14** | 12 | 0 | 0 | 0 |
-| 403 | [Besarta Kurtaj](https://github.com/besartakurtaj) <sub>&#64;besartakurtaj</sub> | **14** | 9 | 1 | 0 | 0 |
-| 404 | [Arbresha Ejupi](https://github.com/arbreshaejupi) <sub>&#64;arbreshaejupi</sub> | **14** | 9 | 4 | 0 | 0 |
-| 405 | [Lekë Markaj](https://github.com/LekeMarkaj) <sub>&#64;LekeMarkaj</sub> | **14** | 9 | 1 | 0 | 0 |
-| 406 | [Harbin](https://github.com/BiniSll) <sub>&#64;BiniSll</sub> | **14** | 8 | 4 | 0 | 0 |
+| 395 | [Can Çolak](https://github.com/BelongUnity) <sub>&#64;BelongUnity</sub> | **14** | 13 | 0 | 0 | 0 |
+| 396 | [Shpat Kryeziu](https://github.com/Shpatii) <sub>&#64;Shpatii</sub> | **14** | 13 | 0 | 0 | 0 |
+| 397 | [Arlind Bikliqi](https://github.com/arlindbikliqi1) <sub>&#64;arlindbikliqi1</sub> | **14** | 13 | 0 | 0 | 0 |
+| 398 | [Festina Avdiu](https://github.com/FestinaAvdiu) <sub>&#64;FestinaAvdiu</sub> | **14** | 13 | 0 | 0 | 0 |
+| 399 | [Altin Ramadani](https://github.com/alt1nn) <sub>&#64;alt1nn</sub> | **14** | 13 | 0 | 0 | 0 |
+| 400 | [Shpat Huruglica](https://github.com/shpathuruglica) <sub>&#64;shpathuruglica</sub> | **14** | 13 | 0 | 0 | 0 |
+| 401 | [Drilon Citaku](https://github.com/driloncitaku) <sub>&#64;driloncitaku</sub> | **14** | 12 | 0 | 0 | 0 |
+| 402 | [Besarta Kurtaj](https://github.com/besartakurtaj) <sub>&#64;besartakurtaj</sub> | **14** | 9 | 1 | 0 | 0 |
+| 403 | [Arbresha Ejupi](https://github.com/arbreshaejupi) <sub>&#64;arbreshaejupi</sub> | **14** | 9 | 4 | 0 | 0 |
+| 404 | [Lekë Markaj](https://github.com/LekeMarkaj) <sub>&#64;LekeMarkaj</sub> | **14** | 9 | 1 | 0 | 0 |
+| 405 | [Harbin](https://github.com/BiniSll) <sub>&#64;BiniSll</sub> | **14** | 8 | 4 | 0 | 0 |
+| 406 | [Mentor Gashi](https://github.com/Mentorg) <sub>&#64;Mentorg</sub> | **13** | 13 | 0 | 0 | 0 |
 | 407 | [Hamdi Rexha](https://github.com/Didirexha) <sub>&#64;Didirexha</sub> | **13** | 11 | 0 | 0 | 0 |
 | 408 | [Arlind Dushi](https://github.com/ArlindDushi) <sub>&#64;ArlindDushi</sub> | **13** | 10 | 1 | 0 | 0 |
 | 409 | [Valmir](https://github.com/ValmirHazeri) <sub>&#64;ValmirHazeri</sub> | **13** | 8 | 1 | 0 | 2 |
@@ -1520,7 +1520,7 @@
 | 7 | [Gentrit Halili](https://github.com/gentrithalili1) <sub>&#64;gentrithalili1</sub> | **189** | #11 |
 | 8 | [Endrit Bejta](https://github.com/endritbejta) <sub>&#64;endritbejta</sub> | **116** | #18 |
 | 9 | [Arlind Jashari](https://github.com/1vXgod) <sub>&#64;1vXgod</sub> | **110** | #29 |
-| 10 | [Urim Rexhepi](https://github.com/urimrxh) <sub>&#64;urimrxh</sub> | **91** | #44 |
+| 10 | [Urim Rexhepi](https://github.com/urimrxh) <sub>&#64;urimrxh</sub> | **91** | #45 |
 
 </details>
 
@@ -1531,9 +1531,9 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Vigan Abdurrahmani](https://github.com/vigan-abd) <sub>&#64;vigan-abd</sub> | **816** | #4 |
 | 🥈 | [Vegim Çarkaxhija](https://github.com/vegimcarkaxhija) <sub>&#64;vegimcarkaxhija</sub> | **290** | #3 |
-| 🥉 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **57** | #50 |
+| 🥉 | [Kujtim Hoxha](https://github.com/kujtimiihoxha) <sub>&#64;kujtimiihoxha</sub> | **57** | #51 |
 | 4 | [Bashkim](https://github.com/bashkimhashani) <sub>&#64;bashkimhashani</sub> | **33** | #15 |
-| 5 | [Meriton Pylla](https://github.com/MeritonPylla) <sub>&#64;MeritonPylla</sub> | **30** | #220 |
+| 5 | [Meriton Pylla](https://github.com/MeritonPylla) <sub>&#64;MeritonPylla</sub> | **30** | #221 |
 | 6 | [Gentian Voca](https://github.com/VocaDev) <sub>&#64;VocaDev</sub> | **24** | #5 |
 | 7 | [DiellFazliu](https://github.com/DiellFazliu) <sub>&#64;DiellFazliu</sub> | **23** | #28 |
 | 8 | [Amar Begolli](https://github.com/amarbegolli) <sub>&#64;amarbegolli</sub> | **22** | #36 |
@@ -1553,10 +1553,10 @@
 | 4 | [Defrim Hasani](https://github.com/defrimhasani) <sub>&#64;defrimhasani</sub> | **78** | #104 |
 | 5 | [DiellFazliu](https://github.com/DiellFazliu) <sub>&#64;DiellFazliu</sub> | **77** | #28 |
 | 6 | [Johnson](https://github.com/Johnson-Berisha) <sub>&#64;Johnson-Berisha</sub> | **71** | #14 |
-| 7 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **64** | #51 |
+| 7 | [Gegë Dobruna](https://github.com/gegedobruna) <sub>&#64;gegedobruna</sub> | **64** | #52 |
 | 8 | [Rexhep Krasniqi](https://github.com/xhepi6) <sub>&#64;xhepi6</sub> | **52** | #40 |
 | 9 | [Ebrar Dushullovci](https://github.com/ebrardushullovcii) <sub>&#64;ebrardushullovcii</sub> | **40** | #1 |
-| 10 | [Pashtriku](https://github.com/cooler-ctrl) <sub>&#64;cooler-ctrl</sub> | **33** | #271 |
+| 10 | [Pashtriku](https://github.com/cooler-ctrl) <sub>&#64;cooler-ctrl</sub> | **33** | #272 |
 
 </details>
 

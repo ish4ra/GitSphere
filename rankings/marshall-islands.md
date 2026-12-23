@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><img src="https://github.com/portable-lce.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/portable-lce/portable-lce"><b>portable-lce/portable-lce</b></a><br><sub>Portable version of your favorite block game.</sub></td>
 <td align="right"><b>169</b></td>
-<td align="right">43</td>
+<td align="right">45</td>
 <td>C++</td>
 </tr>
 <tr>

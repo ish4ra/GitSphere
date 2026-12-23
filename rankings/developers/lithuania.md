@@ -748,8 +748,8 @@
 | 114 | [Jurgis](https://github.com/chemicstry) <sub>&#64;chemicstry</sub> | **66** | 103 | <sub>Lithuania</sub> |
 | 115 | [Yevhenii Holubovych](https://github.com/Riksev) <sub>&#64;Riksev</sub> | **66** | 45 | <sub>Lithuania, Vilnius</sub> |
 | 116 | [Andrey Lebedev](https://github.com/kedder) <sub>&#64;kedder</sub> | **66** | 33 | <sub>Vilnius, Lithuania</sub> |
-| 117 | [Artūras Šlajus](https://github.com/arturaz) <sub>&#64;arturaz</sub> | **65** | 127 | <sub>Lithuania</sub> |
-| 118 | [Mofesola Banjo](https://github.com/mofesolapaul) <sub>&#64;mofesolapaul</sub> | **65** | 32 | <sub>Lithuania</sub> |
+| 117 | [Mofesola Banjo](https://github.com/mofesolapaul) <sub>&#64;mofesolapaul</sub> | **65** | 32 | <sub>Lithuania</sub> |
+| 118 | [Artūras Šlajus](https://github.com/arturaz) <sub>&#64;arturaz</sub> | **64** | 128 | <sub>Lithuania</sub> |
 | 119 | [Saulius Grigaliunas](https://github.com/saulius) <sub>&#64;saulius</sub> | **64** | 85 | <sub>Vilnius, Lithuania</sub> |
 | 120 | [Linas Valiukas](https://github.com/pypt) <sub>&#64;pypt</sub> | **64** | 42 | <sub>Vilnius, Lithuania</sub> |
 | 121 | [Ömer Fadıl USTA](https://github.com/usta) <sub>&#64;usta</sub> | **64** | 38 | <sub>Lithuania</sub> |

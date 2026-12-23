@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/hishamco"><img src="https://avatars.githubusercontent.com/u/3237266?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hishamco"><b>Hisham Bin Ateya</b></a><br><sub>&#64;hishamco</sub></td>
 <td align="right"><b>335</b></td>
-<td align="right">142</td>
+<td align="right">143</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>

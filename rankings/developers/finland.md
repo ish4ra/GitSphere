@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><a href="https://github.com/anttiviljami"><img src="https://avatars.githubusercontent.com/u/6105650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anttiviljami"><b>Viljami Kuosmanen</b></a><br><sub>&#64;anttiviljami</sub></td>
 <td align="right"><b>349</b></td>
-<td align="right">151</td>
+<td align="right">152</td>
 <td><sub>Kangasala, Finland</sub></td>
 </tr>
 <tr>
@@ -668,22 +668,22 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/prajwalsouza"><img src="https://avatars.githubusercontent.com/u/25048805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prajwalsouza"><b>Prajwal DSouza</b></a><br><sub>&#64;prajwalsouza</sub></td>
+<td align="right"><b>327</b></td>
+<td align="right">49</td>
+<td><sub>Tampere, Finland</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/alexjungaalto"><img src="https://avatars.githubusercontent.com/u/33456069?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexjungaalto"><b>Alex Jung</b></a><br><sub>&#64;alexjungaalto</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">28</td>
 <td><sub>Espoo</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
-<td><a href="https://github.com/prajwalsouza"><img src="https://avatars.githubusercontent.com/u/25048805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prajwalsouza"><b>Prajwal DSouza</b></a><br><sub>&#64;prajwalsouza</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">49</td>
-<td><sub>Tampere, Finland</sub></td>
-</tr>
-<tr>
 <td align="right">95</td>
 <td><a href="https://github.com/farskid"><img src="https://avatars.githubusercontent.com/u/8332043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farskid"><b>Farzad Yousefzadeh</b></a><br><sub>&#64;farskid</sub></td>
-<td align="right"><b>320</b></td>
+<td align="right"><b>321</b></td>
 <td align="right">183</td>
 <td><sub>Helsinki</sub></td>
 </tr>
@@ -718,7 +718,7 @@
 <tr>
 <td align="right">100</td>
 <td><a href="https://github.com/Gruffyy"><img src="https://avatars.githubusercontent.com/u/94645876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gruffyy"><b>Marko Niiranen</b></a><br><sub>&#64;Gruffyy</sub></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>314</b></td>
 <td align="right">6</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -1134,12 +1134,12 @@
 | 492 | [Roni Äikäs](https://github.com/raikasdev) <sub>&#64;raikasdev</sub> | **82** | 117 | <sub>Jämsä, Finland</sub> |
 | 493 | [Risto Saarelma](https://github.com/rsaarelm) <sub>&#64;rsaarelm</sub> | **82** | 94 | <sub>Finland</sub> |
 | 494 | [Teemu Matilainen](https://github.com/tmatilai) <sub>&#64;tmatilai</sub> | **82** | 84 | <sub>Helsinki, Finland</sub> |
-| 495 | [rasmus](https://github.com/ahtavarasmus) <sub>&#64;ahtavarasmus</sub> | **82** | 0 | <sub>Helsinki</sub> |
-| 496 | [Jarkko Saltiola](https://github.com/jasalt) <sub>&#64;jasalt</sub> | **81** | 165 | <sub>Finland, Helsinki</sub> |
-| 497 | [Maria Rohnonen](https://github.com/mrohnonen) <sub>&#64;mrohnonen</sub> | **81** | 51 | <sub>Espoo, Finland</sub> |
-| 498 | [Usman Gill](https://github.com/UsmanGill-UG) <sub>&#64;UsmanGill-UG</sub> | **81** | 51 | <sub>Finland</sub> |
-| 499 | [Sasu Mäkinen](https://github.com/sasumaki) <sub>&#64;sasumaki</sub> | **81** | 47 | <sub>Finland</sub> |
-| 500 | [Erik Mende](https://github.com/erikpeik) <sub>&#64;erikpeik</sub> | **81** | 31 | <sub>Helsinki, Finland</sub> |
+| 495 | [Mikko Kokko](https://github.com/mikkokko) <sub>&#64;mikkokko</sub> | **82** | 7 | <sub>Finland</sub> |
+| 496 | [rasmus](https://github.com/ahtavarasmus) <sub>&#64;ahtavarasmus</sub> | **82** | 0 | <sub>Helsinki</sub> |
+| 497 | [Jarkko Saltiola](https://github.com/jasalt) <sub>&#64;jasalt</sub> | **81** | 165 | <sub>Finland, Helsinki</sub> |
+| 498 | [Maria Rohnonen](https://github.com/mrohnonen) <sub>&#64;mrohnonen</sub> | **81** | 51 | <sub>Espoo, Finland</sub> |
+| 499 | [Usman Gill](https://github.com/UsmanGill-UG) <sub>&#64;UsmanGill-UG</sub> | **81** | 51 | <sub>Finland</sub> |
+| 500 | [Sasu Mäkinen](https://github.com/sasumaki) <sub>&#64;sasumaki</sub> | **81** | 47 | <sub>Finland</sub> |
 
 </details>
 
@@ -1148,9 +1148,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Dean Ruina](https://github.com/DeRuina) <sub>&#64;DeRuina</sub> | **81** | 30 | <sub>Helsinki, Finland</sub> |
-| 502 | [Osma Suominen](https://github.com/osma) <sub>&#64;osma</sub> | **81** | 16 | <sub>Helsinki, Finland</sub> |
-| 503 | [Mikko Kokko](https://github.com/mikkokko) <sub>&#64;mikkokko</sub> | **81** | 7 | <sub>Finland</sub> |
+| 501 | [Erik Mende](https://github.com/erikpeik) <sub>&#64;erikpeik</sub> | **81** | 31 | <sub>Helsinki, Finland</sub> |
+| 502 | [Dean Ruina](https://github.com/DeRuina) <sub>&#64;DeRuina</sub> | **81** | 30 | <sub>Helsinki, Finland</sub> |
+| 503 | [Osma Suominen](https://github.com/osma) <sub>&#64;osma</sub> | **81** | 16 | <sub>Helsinki, Finland</sub> |
 | 504 | [tsuibin](https://github.com/tsuibin) <sub>&#64;tsuibin</sub> | **80** | 257 | <sub>finland</sub> |
 | 505 | [Kenzan Hase](https://github.com/kenzan8000) <sub>&#64;kenzan8000</sub> | **80** | 55 | <sub>Helsinki, Finland</sub> |
 | 506 | [Aku Kotkavuo](https://github.com/eagleflo) <sub>&#64;eagleflo</sub> | **80** | 47 | <sub>Helsinki, Finland</sub> |

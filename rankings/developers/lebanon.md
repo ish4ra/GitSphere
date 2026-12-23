@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/MuhamadCheaito"><img src="https://avatars.githubusercontent.com/u/19533834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MuhamadCheaito"><b>Muhamad Cheaito</b></a><br><sub>&#64;MuhamadCheaito</sub></td>
-<td align="right"><b>312</b></td>
+<td align="right"><b>311</b></td>
 <td align="right">41</td>
 <td><sub>Beirut,Lebanon</sub></td>
 </tr>
@@ -376,7 +376,7 @@
 <td align="right">51</td>
 <td><a href="https://github.com/MAHcodes"><img src="https://avatars.githubusercontent.com/u/69465962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MAHcodes"><b>MAH</b></a><br><sub>&#64;MAHcodes</sub></td>
 <td align="right"><b>52</b></td>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
@@ -418,7 +418,7 @@
 <td align="right">57</td>
 <td><a href="https://github.com/callmephil"><img src="https://avatars.githubusercontent.com/u/2213079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/callmephil"><b>Phil</b></a><br><sub>&#64;callmephil</sub></td>
 <td align="right"><b>48</b></td>
-<td align="right">106</td>
+<td align="right">107</td>
 <td><sub>Lebanon</sub></td>
 </tr>
 <tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,170 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,211 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 14 of 61 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

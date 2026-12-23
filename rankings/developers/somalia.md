@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/MohamedAbdiaziz"><img src="https://avatars.githubusercontent.com/u/86708771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedAbdiaziz"><b>Mohamed Abdiaziz</b></a><br><sub>&#64;MohamedAbdiaziz</sub></td>
-<td align="right"><b>332</b></td>
+<td align="right"><b>331</b></td>
 <td align="right">54</td>
 <td><sub>Somalia</sub></td>
 </tr>
@@ -865,8 +865,8 @@
 | 231 | [Hinda-Abdullahi](https://github.com/HindaAbdullahi) <sub>&#64;HindaAbdullahi</sub> | **10** | 38 | <sub>Mogadisho-Somalia</sub> |
 | 232 | [huda saed](https://github.com/huda-saed) <sub>&#64;huda-saed</sub> | **10** | 35 | <sub>Hargeysa, Somaliland</sub> |
 | 233 | [Ahmed Hussein Ismail](https://github.com/AhmedEid02) <sub>&#64;AhmedEid02</sub> | **10** | 25 | <sub>Somalia</sub> |
-| 234 | [Mohamed Dahir](https://github.com/Mohamed28Dahir) <sub>&#64;Mohamed28Dahir</sub> | **10** | 24 | <sub>Mogadishu, Somalia</sub> |
-| 235 | [Eng-Alasow](https://github.com/Abdirahman-Calasow) <sub>&#64;Abdirahman-Calasow</sub> | **10** | 23 | <sub>somalia</sub> |
+| 234 | [Eng-Alasow](https://github.com/Abdirahman-Calasow) <sub>&#64;Abdirahman-Calasow</sub> | **10** | 24 | <sub>somalia</sub> |
+| 235 | [Mohamed Dahir](https://github.com/Mohamed28Dahir) <sub>&#64;Mohamed28Dahir</sub> | **10** | 24 | <sub>Mogadishu, Somalia</sub> |
 | 236 | [Abshir Ali](https://github.com/Abshirnoor) <sub>&#64;Abshirnoor</sub> | **10** | 20 | <sub>Somalia</sub> |
 | 237 | [Yahye Ahmed](https://github.com/eng-yahye) <sub>&#64;eng-yahye</sub> | **10** | 18 | <sub>Somalia</sub> |
 | 238 | [Fardous Hussein Mohamed](https://github.com/fardousmoha) <sub>&#64;fardousmoha</sub> | **10** | 17 | <sub>Galkacio ,PL,Somalia</sub> |

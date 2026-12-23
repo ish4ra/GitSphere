@@ -402,52 +402,52 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><a href="https://github.com/viktoracoric"><img src="https://avatars.githubusercontent.com/u/75931137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viktoracoric"><b>Viktor-Alojzije Ćorić</b></a><br><sub>&#64;viktoracoric</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">20</td>
-<td><sub>Bosnia and Herzegovina</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><a href="https://github.com/penumbra23"><img src="https://avatars.githubusercontent.com/u/27889599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/penumbra23"><b>Branimir Malesevic</b></a><br><sub>&#64;penumbra23</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">0</td>
 <td><sub>Banja Luka</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">56</td>
 <td><a href="https://github.com/SelimSalihovic"><img src="https://avatars.githubusercontent.com/u/3939551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SelimSalihovic"><b>Selim Salihovic</b></a><br><sub>&#64;SelimSalihovic</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">37</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><a href="https://github.com/jakovljevic-mladen"><img src="https://avatars.githubusercontent.com/u/28087049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakovljevic-mladen"><b>Mladen Jakovljević</b></a><br><sub>&#64;jakovljevic-mladen</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">17</td>
 <td><sub>Banjaluka, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">58</td>
 <td><a href="https://github.com/mannol"><img src="https://avatars.githubusercontent.com/u/13100554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mannol"><b>Eniz Vukovic</b></a><br><sub>&#64;mannol</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">5</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/vatri"><img src="https://avatars.githubusercontent.com/u/1230120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vatri"><b>Boris Trivic</b></a><br><sub>&#64;vatri</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">0</td>
 <td><sub>Banja Luka, Republic of Srpska</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Arqu"><img src="https://avatars.githubusercontent.com/u/1760977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arqu"><b>Asmir Avdicevic</b></a><br><sub>&#64;Arqu</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">39</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/viktoracoric"><img src="https://avatars.githubusercontent.com/u/75931137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viktoracoric"><b>Viktor-Alojzije Ćorić</b></a><br><sub>&#64;viktoracoric</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">20</td>
+<td><sub>Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

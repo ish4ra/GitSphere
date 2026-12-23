@@ -388,16 +388,16 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/Kuuuuuuuu"><img src="https://avatars.githubusercontent.com/u/69802296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuuuuuuuu"><b>Nayuki</b></a><br><sub>&#64;Kuuuuuuuu</sub></td>
-<td align="right"><b>347</b></td>
-<td align="right">21</td>
+<td><a href="https://github.com/Rayato159"><img src="https://avatars.githubusercontent.com/u/45897686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayato159"><b>Ruangyot Nanchiang</b></a><br><sub>&#64;Rayato159</sub></td>
+<td align="right"><b>345</b></td>
+<td align="right">119</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Rayato159"><img src="https://avatars.githubusercontent.com/u/45897686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayato159"><b>Ruangyot Nanchiang</b></a><br><sub>&#64;Rayato159</sub></td>
+<td><a href="https://github.com/Kuuuuuuuu"><img src="https://avatars.githubusercontent.com/u/69802296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kuuuuuuuu"><b>Nayuki</b></a><br><sub>&#64;Kuuuuuuuu</sub></td>
 <td align="right"><b>345</b></td>
-<td align="right">119</td>
+<td align="right">21</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
@@ -417,7 +417,7 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/B12Plan"><img src="https://avatars.githubusercontent.com/u/161447350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/B12Plan"><b>Krungtep</b></a><br><sub>&#64;B12Plan</sub></td>
-<td align="right"><b>338</b></td>
+<td align="right"><b>339</b></td>
 <td align="right">16</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -430,7 +430,7 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/c6feeef2c20750e87212949bb8362b73"><img src="https://avatars.githubusercontent.com/u/4218349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/c6feeef2c20750e87212949bb8362b73"><b>Khaled</b></a><br><sub>&#64;c6feeef2c20750e87212949bb8362b73</sub></td>
+<td><a href="https://github.com/77daa97f222972fd10ec816c2e406fc7"><img src="https://avatars.githubusercontent.com/u/4218349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/77daa97f222972fd10ec816c2e406fc7"><b>Khaled</b></a><br><sub>&#64;77daa97f222972fd10ec816c2e406fc7</sub></td>
 <td align="right"><b>336</b></td>
 <td align="right">205</td>
 <td><sub>Bangkok, Thailand</sub></td>
@@ -736,7 +736,7 @@
 | 102 | [Prab](https://github.com/NotPrab) <sub>&#64;NotPrab</sub> | **217** | 7 | <sub>Thailand</sub> |
 | 103 | [Anothai Vichapaiboon](https://github.com/TaiChi112) <sub>&#64;TaiChi112</sub> | **215** | 161 | <sub>Thailand Bangkok</sub> |
 | 104 | [Kevin Batdorf](https://github.com/KevinBatdorf) <sub>&#64;KevinBatdorf</sub> | **214** | 113 | <sub>Chiang Mai, Thailand</sub> |
-| 105 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **214** | 97 | <sub>Thailand, Kalasin</sub> |
+| 105 | [DKKs-](https://github.com/mjkodkks) <sub>&#64;mjkodkks</sub> | **212** | 97 | <sub>Thailand, Kalasin</sub> |
 | 106 | [Taweechai Yuenyang](https://github.com/abe27) <sub>&#64;abe27</sub> | **211** | 76 | <sub>Plaeng Yao,Chachoengsao,Thailand</sub> |
 | 107 | [Twin Panitsombat](https://github.com/ruufimon) <sub>&#64;ruufimon</sub> | **210** | 126 | <sub>Bangkok</sub> |
 | 108 | [roylee0704](https://github.com/roylee0704) <sub>&#64;roylee0704</sub> | **209** | 199 | <sub>Bangkok, Thailand</sub> |
@@ -976,12 +976,12 @@
 | 334 | [Supakorn Ieamgomol](https://github.com/supakornn) <sub>&#64;supakornn</sub> | **93** | 97 | <sub>Thailand</sub> |
 | 335 | [La Min Ko](https://github.com/laminko) <sub>&#64;laminko</sub> | **93** | 72 | <sub>Thailand</sub> |
 | 336 | [Patrick Kollitsch](https://github.com/davidsneighbour) <sub>&#64;davidsneighbour</sub> | **92** | 183 | <sub>Koh Samui, Thailand</sub> |
-| 337 | [rezigned](https://github.com/rezigned) <sub>&#64;rezigned</sub> | **92** | 40 | <sub>Bangkok</sub> |
-| 338 | [&quot;Plane&quot; Abhabongse Janthong](https://github.com/abhabongse) <sub>&#64;abhabongse</sub> | **92** | 32 | <sub>Bangkok, Thailand</sub> |
-| 339 | [&quot;Ta&quot; Virot C.](https://github.com/tvirot) <sub>&#64;tvirot</sub> | **92** | 9 | <sub>Bangkok, Thailand</sub> |
-| 340 | [Oralita](https://github.com/oat431) <sub>&#64;oat431</sub> | **91** | 195 | <sub>Thailand, Earth</sub> |
-| 341 | [Sahil Muthoo](https://github.com/sahilm) <sub>&#64;sahilm</sub> | **91** | 111 | <sub>Thailand</sub> |
-| 342 | [Min Thu Kyaw](https://github.com/thukyaw11) <sub>&#64;thukyaw11</sub> | **91** | 69 | <sub>Thailand</sub> |
+| 337 | [&quot;Plane&quot; Abhabongse Janthong](https://github.com/abhabongse) <sub>&#64;abhabongse</sub> | **92** | 32 | <sub>Bangkok, Thailand</sub> |
+| 338 | [&quot;Ta&quot; Virot C.](https://github.com/tvirot) <sub>&#64;tvirot</sub> | **92** | 9 | <sub>Bangkok, Thailand</sub> |
+| 339 | [Oralita](https://github.com/oat431) <sub>&#64;oat431</sub> | **91** | 195 | <sub>Thailand, Earth</sub> |
+| 340 | [Sahil Muthoo](https://github.com/sahilm) <sub>&#64;sahilm</sub> | **91** | 111 | <sub>Thailand</sub> |
+| 341 | [Min Thu Kyaw](https://github.com/thukyaw11) <sub>&#64;thukyaw11</sub> | **91** | 69 | <sub>Thailand</sub> |
+| 342 | [rezigned](https://github.com/rezigned) <sub>&#64;rezigned</sub> | **91** | 40 | <sub>Bangkok</sub> |
 | 343 | [Bhuridech Sudsee](https://github.com/aorjoa) <sub>&#64;aorjoa</sub> | **90** | 131 | <sub>Bangkok, THAILAND</sub> |
 | 344 | [Vatunyoo Suwannapisit](https://github.com/kerlos) <sub>&#64;kerlos</sub> | **90** | 119 | <sub>Thailand</sub> |
 | 345 | [Tae Prasongpongchai](https://github.com/taepras) <sub>&#64;taepras</sub> | **90** | 45 | <sub>Bangkok, Thailand</sub> |

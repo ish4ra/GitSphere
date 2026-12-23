@@ -677,7 +677,7 @@
 <td align="right">94</td>
 <td><img src="https://github.com/yuhenobi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuhenobi/awesome-product-manager"><b>yuhenobi/awesome-product-manager</b></a><br><sub>A curated list of awesome resources for product managers to learn and grow.</sub></td>
 <td align="right"><b>343</b></td>
-<td align="right">58</td>
+<td align="right">59</td>
 <td>—</td>
 </tr>
 <tr>

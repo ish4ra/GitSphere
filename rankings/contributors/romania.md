@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>914</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;467k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>914</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;468k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RO.json">JSON</a>
 
 </div>
 
@@ -80,21 +80,21 @@
 </tr>
 <tr>
 <td align="right">7</td>
+<td><a href="https://github.com/dhongu"><img src="https://avatars.githubusercontent.com/u/8823556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhongu"><b>Dorin Hongu</b></a><br><sub>&#64;dhongu · 158 followers</sub></td>
+<td align="right"><b>8,178</b></td>
+<td align="right">4,543</td>
+<td align="right">3,051</td>
+<td align="right">12</td>
+<td align="right">556</td>
+</tr>
+<tr>
+<td align="right">8</td>
 <td><a href="https://github.com/bogdaniel"><img src="https://avatars.githubusercontent.com/u/915848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bogdaniel"><b>Bogdan Olteanu</b></a><br><sub>&#64;bogdaniel · 13 followers</sub></td>
 <td align="right"><b>7,739</b></td>
 <td align="right">5,096</td>
 <td align="right">1,086</td>
 <td align="right">345</td>
 <td align="right">1,204</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/dhongu"><img src="https://avatars.githubusercontent.com/u/8823556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dhongu"><b>Dorin Hongu</b></a><br><sub>&#64;dhongu · 158 followers</sub></td>
-<td align="right"><b>7,474</b></td>
-<td align="right">4,199</td>
-<td align="right">2,707</td>
-<td align="right">16</td>
-<td align="right">536</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -1782,15 +1782,15 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Horațiu Mlendea](https://github.com/hmlendea) <sub>&#64;hmlendea</sub> | **3,044** | #5 |
-| 🥈 | [Dorin Hongu](https://github.com/dhongu) <sub>&#64;dhongu</sub> | **2,707** | #8 |
+| 🥇 | [Dorin Hongu](https://github.com/dhongu) <sub>&#64;dhongu</sub> | **3,051** | #7 |
+| 🥈 | [Horațiu Mlendea](https://github.com/hmlendea) <sub>&#64;hmlendea</sub> | **3,044** | #5 |
 | 🥉 | [Andrei Mihai Visalon](https://github.com/Prekzursil) <sub>&#64;Prekzursil</sub> | **1,962** | #16 |
 | 4 | [Vlad Durdeu](https://github.com/DurdeuVlad) <sub>&#64;DurdeuVlad</sub> | **1,459** | #12 |
 | 5 | [Ionuț-Raul Bujor](https://github.com/b-ionut-r) <sub>&#64;b-ionut-r</sub> | **1,344** | #35 |
 | 6 | [Laurentiu Ciobanu](https://github.com/laurci) <sub>&#64;laurci</sub> | **1,325** | #13 |
 | 7 | [Cristian Crețu](https://github.com/cristicretu) <sub>&#64;cristicretu</sub> | **1,187** | #29 |
 | 8 | [Tiberiu Tofan](https://github.com/tibtof) <sub>&#64;tibtof</sub> | **1,112** | #24 |
-| 9 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **1,086** | #7 |
+| 9 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **1,086** | #8 |
 | 10 | [FiredMosquito831](https://github.com/FiredMosquito831) <sub>&#64;FiredMosquito831</sub> | **962** | #30 |
 
 </details>
@@ -1808,7 +1808,7 @@
 | 6 | [Vlad Frangu](https://github.com/vladfrangu) <sub>&#64;vladfrangu</sub> | **409** | #140 |
 | 7 | [Razvan Deaconescu](https://github.com/razvand) <sub>&#64;razvand</sub> | **404** | #145 |
 | 8 | [Vlad Stan](https://github.com/motorina0) <sub>&#64;motorina0</sub> | **349** | #41 |
-| 9 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **345** | #7 |
+| 9 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **345** | #8 |
 | 10 | [Tiberiu Tofan](https://github.com/tibtof) <sub>&#64;tibtof</sub> | **345** | #24 |
 
 </details>
@@ -1819,12 +1819,12 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Cristian Uibar](https://github.com/cristianuibar) <sub>&#64;cristianuibar</sub> | **1,431** | #26 |
-| 🥈 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **1,204** | #7 |
+| 🥈 | [Bogdan Olteanu](https://github.com/bogdaniel) <sub>&#64;bogdaniel</sub> | **1,204** | #8 |
 | 🥉 | [Boga Sebastian Nicolae](https://github.com/sebiboga) <sub>&#64;sebiboga</sub> | **1,191** | #20 |
 | 4 | [Vlad Durdeu](https://github.com/DurdeuVlad) <sub>&#64;DurdeuVlad</sub> | **1,175** | #12 |
 | 5 | [Tiberiu Tofan](https://github.com/tibtof) <sub>&#64;tibtof</sub> | **1,159** | #24 |
 | 6 | [Vlad Iovanov](https://github.com/viovanov) <sub>&#64;viovanov</sub> | **674** | #96 |
-| 7 | [Dorin Hongu](https://github.com/dhongu) <sub>&#64;dhongu</sub> | **536** | #8 |
+| 7 | [Dorin Hongu](https://github.com/dhongu) <sub>&#64;dhongu</sub> | **556** | #7 |
 | 8 | [Florinel Chis](https://github.com/florinel-chis) <sub>&#64;florinel-chis</sub> | **511** | #54 |
 | 9 | [Radu Ioan Fericean](https://github.com/rif) <sub>&#64;rif</sub> | **470** | #28 |
 | 10 | [Daniel Luca](https://github.com/cleanunicorn) <sub>&#64;cleanunicorn</sub> | **441** | #18 |

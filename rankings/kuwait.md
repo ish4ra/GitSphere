@@ -199,24 +199,24 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">13</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/Mazyod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mazyod/PhoenixSharp"><b>Mazyod/PhoenixSharp</b></a><br><sub>C# Phoenix Channels client. Unity Compatible.</sub></td>
 <td align="right"><b>176</b></td>
 <td align="right">28</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/smokeme.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smokeme/airstrike"><b>smokeme/airstrike</b></a></td>
 <td align="right"><b>175</b></td>
 <td align="right">25</td>
 <td>CSS</td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><img src="https://github.com/mshll.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mshll/ghostwriter"><b>mshll/ghostwriter</b></a><br><sub>System-wide, on-device AI autocomplete for macOS</sub></td>
-<td align="right"><b>173</b></td>
-<td align="right">13</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">29</td>
@@ -735,7 +735,7 @@
 | C# | 26 | ████████ | 5.9k | #3 <a href="https://github.com/NYAN-x-CAT/AsyncRAT-C-Sharp">NYAN-x-CAT/AsyncRAT-C-Sharp</a> |
 | Python | 11 | ███▍ | 2.5k | #7 <a href="https://github.com/arabcoders/ytptube">arabcoders/ytptube</a> |
 | Java | 7 | ██▏ | 1.3k | #8 <a href="https://github.com/telly/MrVector">telly/MrVector</a> |
-| Swift | 7 | ██▏ | 432 | #28 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
+| Swift | 7 | ██▏ | 443 | #26 <a href="https://github.com/mshll/ghostwriter">mshll/ghostwriter</a> |
 | TypeScript | 6 | █▉ | 5.3k | #1 <a href="https://github.com/obytes/react-native-template-obytes">obytes/react-native-template-obytes</a> |
 | JavaScript | 6 | █▉ | 679 | #22 <a href="https://github.com/iZaL/real-estate-app-ui">iZaL/real-estate-app-ui</a> |
 | No language detected | 4 | █▎ | 305 | #30 <a href="https://github.com/LafiAlmutairi/Pentest-Handbook">LafiAlmutairi/Pentest-Handbook</a> |
@@ -749,7 +749,7 @@
 | Shell | 2 | ▋ | 118 | #49 <a href="https://github.com/kutometa/carnet">kutometa/carnet</a> |
 | Elixir | 1 | ▎ | 1.4k | #5 <a href="https://github.com/aesmail/kaffy">aesmail/kaffy</a> |
 | Assembly | 1 | ▎ | 258 | #16 <a href="https://github.com/MaaSTaaR/539kernel">MaaSTaaR/539kernel</a> |
-| CSS | 1 | ▎ | 175 | #27 <a href="https://github.com/smokeme/airstrike">smokeme/airstrike</a> |
+| CSS | 1 | ▎ | 175 | #28 <a href="https://github.com/smokeme/airstrike">smokeme/airstrike</a> |
 | Ruby | 1 | ▎ | 169 | #29 <a href="https://github.com/Dreamersoul/administrate-field-active_storage">Dreamersoul/administrate-field-active&#95;s…</a> |
 | VBScript | 1 | ▎ | 118 | #36 <a href="https://github.com/NYAN-x-CAT/Bypass-Windows-Defender-VBS">NYAN-x-CAT/Bypass-Windows-Defender-VBS</a> |
 | Rust | 1 | ▎ | 82 | #47 <a href="https://github.com/moalhaddar/docx-to-pdf">moalhaddar/docx-to-pdf</a> |

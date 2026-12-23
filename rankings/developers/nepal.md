@@ -53,14 +53,14 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/sunil9813"><img src="https://avatars.githubusercontent.com/u/67497228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunil9813"><b>Sunil BK</b></a><br><sub>&#64;sunil9813</sub></td>
-<td align="right"><b>2,288</b></td>
+<td align="right"><b>2,287</b></td>
 <td align="right">124</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar</sub></td>
-<td align="right"><b>2,093</b></td>
+<td align="right"><b>2,094</b></td>
 <td align="right">202</td>
 <td><sub>Kathmandu, Nepal</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/SuprimOjha"><img src="https://avatars.githubusercontent.com/u/219619277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SuprimOjha"><b>Suprim Ojha</b></a><br><sub>&#64;SuprimOjha</sub></td>
-<td align="right"><b>349</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">22</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,404 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,424 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

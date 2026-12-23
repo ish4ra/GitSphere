@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 667</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 668</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/t3z4"><img src="https://avatars.githubusercontent.com/u/334409533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/t3z4"><b>Tezza</b></a><br><sub>&#64;t3z4</sub></td>
-<td align="right"><b>320</b></td>
+<td align="right"><b>322</b></td>
 <td align="right">7</td>
 <td><sub>Hrodna</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/saldatCrus"><img src="https://avatars.githubusercontent.com/u/43013151?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saldatCrus"><b>SaldatCrus Exe</b></a><br><sub>&#64;saldatCrus</sub></td>
-<td align="right"><b>305</b></td>
+<td align="right"><b>304</b></td>
 <td align="right">11</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -409,31 +409,31 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/SilEdge"><img src="https://avatars.githubusercontent.com/u/193354124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SilEdge"><b>Nikita Silin</b></a><br><sub>&#64;SilEdge</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">25</td>
+<td><sub>Gomel, Belarus</sub></td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/artwopen"><img src="https://avatars.githubusercontent.com/u/282143386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/artwopen"><b>Kar Avagyan</b></a><br><sub>&#64;artwopen</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">1</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Iluhaprog"><img src="https://avatars.githubusercontent.com/u/32200119?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iluhaprog"><b>Ilya Novak</b></a><br><sub>&#64;Iluhaprog</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">5</td>
 <td><sub>Brest, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/SlavaRa"><img src="https://avatars.githubusercontent.com/u/1700940?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SlavaRa"><b>SlavaRa</b></a><br><sub>&#64;SlavaRa</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">100</td>
 <td><sub>Belarus, Minks</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
-<td><a href="https://github.com/SilEdge"><img src="https://avatars.githubusercontent.com/u/193354124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SilEdge"><b>Nikita Silin</b></a><br><sub>&#64;SilEdge</sub></td>
-<td align="right"><b>84</b></td>
-<td align="right">25</td>
-<td><sub>Gomel, Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><a href="https://github.com/DmitryScaletta"><img src="https://avatars.githubusercontent.com/u/5096735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DmitryScaletta"><b>DmitryScaletta</b></a><br><sub>&#64;DmitryScaletta</sub></td>
 <td align="right"><b>60</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Belarus</sub></td>
 </tr>
 <tr>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Minsk | 414 | ████████ | #5 <a href="https://github.com/Nice3point">&#64;Nice3point</a> |
-| Brest | 20 | ▍ | #57 <a href="https://github.com/Iluhaprog">&#64;Iluhaprog</a> |
+| Brest | 20 | ▍ | #58 <a href="https://github.com/Iluhaprog">&#64;Iluhaprog</a> |
 | Gomel | 12 | ▎ | #40 <a href="https://github.com/NexiusTailer">&#64;NexiusTailer</a> |
 | Grodno | 9 | ▏ | #7 <a href="https://github.com/kirich1409">&#64;kirich1409</a> |
 | Hrodna | 4 | ▏ | #10 <a href="https://github.com/t3z4">&#64;t3z4</a> |

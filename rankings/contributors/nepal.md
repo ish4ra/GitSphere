@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>953</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;366k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>953</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;366k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NP.json">JSON</a>
 
 </div>
 
@@ -62,7 +62,7 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar · 2,093 followers</sub></td>
+<td><a href="https://github.com/lohanidamodar"><img src="https://avatars.githubusercontent.com/u/6360216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lohanidamodar"><b>Damodar Lohani</b></a><br><sub>&#64;lohanidamodar · 2,094 followers</sub></td>
 <td align="right"><b>7,749</b></td>
 <td align="right">7,238</td>
 <td align="right">391</td>
@@ -1099,11 +1099,11 @@
 | 255 | [Dev Gautam Kumar (Nikhil Anand)](https://github.com/devsdenepal) <sub>&#64;devsdenepal</sub> | **251** | 211 | 12 | 2 | 16 |
 | 256 | [Bishal Gharti Chhetri](https://github.com/bislerium) <sub>&#64;bislerium</sub> | **248** | 247 | 1 | 0 | 0 |
 | 257 | [retrysanchit](https://github.com/retrysanchit) <sub>&#64;retrysanchit</sub> | **247** | 215 | 8 | 1 | 10 |
-| 258 | [Mahesh C. Regmi](https://github.com/regmicmahesh) <sub>&#64;regmicmahesh</sub> | **247** | 127 | 61 | 43 | 0 |
-| 259 | [Tek Kshetri](https://github.com/iamtekson) <sub>&#64;iamtekson</sub> | **246** | 164 | 43 | 20 | 17 |
-| 260 | [Aakash Dawadi](https://github.com/cole15sky) <sub>&#64;cole15sky</sub> | **245** | 212 | 24 | 0 | 5 |
-| 261 | [Amar Mandal](https://github.com/Amarmandal) <sub>&#64;Amarmandal</sub> | **243** | 196 | 42 | 0 | 0 |
-| 262 | [Suban](https://github.com/suban244) <sub>&#64;suban244</sub> | **242** | 193 | 45 | 0 | 1 |
+| 258 | [Suban](https://github.com/suban244) <sub>&#64;suban244</sub> | **247** | 196 | 47 | 0 | 1 |
+| 259 | [Mahesh C. Regmi](https://github.com/regmicmahesh) <sub>&#64;regmicmahesh</sub> | **247** | 127 | 61 | 43 | 0 |
+| 260 | [Tek Kshetri](https://github.com/iamtekson) <sub>&#64;iamtekson</sub> | **246** | 164 | 43 | 20 | 17 |
+| 261 | [Aakash Dawadi](https://github.com/cole15sky) <sub>&#64;cole15sky</sub> | **245** | 212 | 24 | 0 | 5 |
+| 262 | [Amar Mandal](https://github.com/Amarmandal) <sub>&#64;Amarmandal</sub> | **243** | 196 | 42 | 0 | 0 |
 | 263 | [Rodan Ramdam](https://github.com/rodanr) <sub>&#64;rodanr</sub> | **238** | 232 | 1 | 0 | 0 |
 | 264 | [ALISHA KHATRI](https://github.com/Alishakc02) <sub>&#64;Alishakc02</sub> | **238** | 205 | 3 | 1 | 1 |
 | 265 | [Krish Pradhan](https://github.com/krishpr0) <sub>&#64;krishpr0</sub> | **237** | 213 | 0 | 0 | 0 |
@@ -1556,13 +1556,13 @@
 | 704 | [Arbaaz Khan](https://github.com/inzayn99) <sub>&#64;inzayn99</sub> | **24** | 17 | 3 | 0 | 1 |
 | 705 | [Arun Poudel](https://github.com/arunpdl) <sub>&#64;arunpdl</sub> | **24** | 15 | 6 | 0 | 1 |
 | 706 | [Manoj Khatri](https://github.com/aabiskar) <sub>&#64;aabiskar</sub> | **23** | 20 | 0 | 0 | 0 |
-| 707 | [abinash019](https://github.com/abinash019) <sub>&#64;abinash019</sub> | **23** | 18 | 0 | 0 | 0 |
-| 708 | [Suyog Raj Kadel](https://github.com/suyogrk) <sub>&#64;suyogrk</sub> | **23** | 18 | 0 | 0 | 0 |
-| 709 | [Ashok Pudasaini](https://github.com/ashokpds15) <sub>&#64;ashokpds15</sub> | **23** | 0 | 0 | 0 | 0 |
-| 710 | [Sabita Rajbanshi](https://github.com/sabitarajbanshi) <sub>&#64;sabitarajbanshi</sub> | **22** | 21 | 0 | 0 | 0 |
-| 711 | [Suman Raj Pathak](https://github.com/sumanrajpathak) <sub>&#64;sumanrajpathak</sub> | **22** | 19 | 0 | 0 | 0 |
-| 712 | [Ashok Pokharel](https://github.com/ashokpokharel977) <sub>&#64;ashokpokharel977</sub> | **22** | 18 | 0 | 0 | 1 |
-| 713 | [Gaurav Kharel](https://github.com/gauravkharel) <sub>&#64;gauravkharel</sub> | **22** | 18 | 0 | 0 | 0 |
+| 707 | [Suyog Raj Kadel](https://github.com/suyogrk) <sub>&#64;suyogrk</sub> | **23** | 18 | 0 | 0 | 0 |
+| 708 | [Ashok Pudasaini](https://github.com/ashokpds15) <sub>&#64;ashokpds15</sub> | **23** | 0 | 0 | 0 | 0 |
+| 709 | [Sabita Rajbanshi](https://github.com/sabitarajbanshi) <sub>&#64;sabitarajbanshi</sub> | **22** | 21 | 0 | 0 | 0 |
+| 710 | [Suman Raj Pathak](https://github.com/sumanrajpathak) <sub>&#64;sumanrajpathak</sub> | **22** | 19 | 0 | 0 | 0 |
+| 711 | [Ashok Pokharel](https://github.com/ashokpokharel977) <sub>&#64;ashokpokharel977</sub> | **22** | 18 | 0 | 0 | 1 |
+| 712 | [Gaurav Kharel](https://github.com/gauravkharel) <sub>&#64;gauravkharel</sub> | **22** | 18 | 0 | 0 | 0 |
+| 713 | [abinash019](https://github.com/abinash019) <sub>&#64;abinash019</sub> | **22** | 17 | 0 | 0 | 0 |
 | 714 | [Anish Joshi](https://github.com/anishjoshi1999) <sub>&#64;anishjoshi1999</sub> | **22** | 17 | 2 | 0 | 1 |
 | 715 | [Kiran Rai](https://github.com/shadowfeind) <sub>&#64;shadowfeind</sub> | **22** | 17 | 3 | 0 | 0 |
 | 716 | [Anil Chaudhari](https://github.com/imanilchaudhari) <sub>&#64;imanilchaudhari</sub> | **22** | 15 | 3 | 0 | 1 |
@@ -1874,7 +1874,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,087 of 2,404 discovered developers (1,317 awaiting measurement).
+- **Measured:** 1,087 of 2,424 discovered developers (1,337 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 69 in round 1.

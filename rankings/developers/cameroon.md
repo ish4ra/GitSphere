@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 955</sub></a> |
+| <a href="../cameroon.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cameroon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 956</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ln-dev7"><img src="https://avatars.githubusercontent.com/u/62269693?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ln-dev7"><b>LN</b></a><br><sub>&#64;ln-dev7</sub></td>
-<td align="right"><b>1,273</b></td>
+<td align="right"><b>1,274</b></td>
 <td align="right">280</td>
 <td><sub>Cameroon</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/wisdom2608"><img src="https://avatars.githubusercontent.com/u/166314552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wisdom2608"><b>Julius</b></a><br><sub>&#64;wisdom2608</sub></td>
-<td align="right"><b>303</b></td>
+<td align="right"><b>299</b></td>
 <td align="right">18</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
@@ -444,23 +444,23 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/tnga"><img src="https://avatars.githubusercontent.com/u/12436411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tnga"><b>Tindo Arsel</b></a><br><sub>&#64;tnga</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">77</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/MaitreWaff"><img src="https://avatars.githubusercontent.com/u/8455859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MaitreWaff"><b>MaitreWaff</b></a><br><sub>&#64;MaitreWaff</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">72</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/SherlockHolmes2045"><img src="https://avatars.githubusercontent.com/u/44544420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SherlockHolmes2045"><b>Lemovou Ivan</b></a><br><sub>&#64;SherlockHolmes2045</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">65</td>
+<td><sub>Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/tnga"><img src="https://avatars.githubusercontent.com/u/12436411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tnga"><b>Tindo Arsel</b></a><br><sub>&#64;tnga</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">77</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>

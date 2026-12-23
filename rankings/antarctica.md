@@ -298,15 +298,15 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/swcstudiospace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/swcstudiospace/PumpDesk"><b>swcstudiospace/PumpDesk</b></a><br><sub>PumpDesk: the Actuarial Hedging Desk for Memecoin and Cryptocurrency. A self-learning, self-improving trading desk run…</sub></td>
-<td align="right"><b>322</b></td>
-<td align="right">115</td>
+<td align="right"><b>323</b></td>
+<td align="right">116</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">41</td>
 <td><img src="https://github.com/sympa-community.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sympa-community/sympa"><b>sympa-community/sympa</b></a><br><sub>Sympa, Mailing List Management Software</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">152</td>
+<td align="right"><b>321</b></td>
+<td align="right">153</td>
 <td>Perl</td>
 </tr>
 <tr>
@@ -750,7 +750,7 @@
 | HTML | 2 | █▎ | 295 | #67 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
 | Assembly | 1 | ▋ | 413 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
-| Perl | 1 | ▋ | 320 | #41 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
+| Perl | 1 | ▋ | 321 | #41 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |
 | Vim Snippet | 1 | ▋ | 168 | #66 <a href="https://github.com/enriquephl/QuantumultX_config">enriquephl/QuantumultX&#95;config</a> |
 | CSS | 1 | ▋ | 126 | #87 <a href="https://github.com/nvk/walletsrecovery.org">nvk/walletsrecovery.org</a> |
 | Swift | 1 | ▋ | 121 | #90 <a href="https://github.com/Cement-Labs/MelodicStampPrototype">Cement-Labs/MelodicStampPrototype</a> |

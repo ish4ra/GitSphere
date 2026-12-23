@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 966</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 967</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/daroczig"><img src="https://avatars.githubusercontent.com/u/495736?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daroczig"><b>Gergely Daróczi</b></a><br><sub>&#64;daroczig</sub></td>
-<td align="right"><b>419</b></td>
+<td align="right"><b>418</b></td>
 <td align="right">130</td>
 <td><sub>Los Angeles &amp; Hungary</sub></td>
 </tr>
@@ -1049,7 +1049,7 @@
 | 407 | [Peter Salvi](https://github.com/salvipeter) <sub>&#64;salvipeter</sub> | **40** | 126 | <sub>Hungary</sub> |
 | 408 | [Dávid Schneidhoffer](https://github.com/kisPocok) <sub>&#64;kisPocok</sub> | **40** | 59 | <sub>Hungary</sub> |
 | 409 | [Ildikó Czeller](https://github.com/czeildi) <sub>&#64;czeildi</sub> | **40** | 45 | <sub>Budapest, Hungary</sub> |
-| 410 | [Gergo Bogdan](https://github.com/gergob) <sub>&#64;gergob</sub> | **40** | 41 | <sub>Budapest</sub> |
+| 410 | [Gergo Bogdan](https://github.com/gergob) <sub>&#64;gergob</sub> | **40** | 42 | <sub>Budapest</sub> |
 | 411 | [Gábor Vészi](https://github.com/veszig) <sub>&#64;veszig</sub> | **40** | 20 | <sub>Budapest, Hungary</sub> |
 | 412 | [AdvancedAntiSkid](https://github.com/AdvancedAntiSkid) <sub>&#64;AdvancedAntiSkid</sub> | **40** | 18 | <sub>Hungary</sub> |
 | 413 | [Gábor Farkas](https://github.com/GaborFarkas) <sub>&#64;GaborFarkas</sub> | **40** | 11 | <sub>Pécs, Hungary</sub> |
@@ -1592,7 +1592,7 @@
 | 934 | [Zoltán Adamek](https://github.com/scorchio) <sub>&#64;scorchio</sub> | **18** | 41 | <sub>Vác, Hungary</sub> |
 | 935 | [Gergő Pintér](https://github.com/pintergreg) <sub>&#64;pintergreg</sub> | **18** | 40 | <sub>Budapest, Hungary</sub> |
 | 936 | [Adam Vajda](https://github.com/vjdad4m) <sub>&#64;vjdad4m</sub> | **18** | 40 | <sub>Hungary</sub> |
-| 937 | [WilliamNT](https://github.com/WilliamNT) <sub>&#64;WilliamNT</sub> | **18** | 39 | <sub>Budapest, Hungary</sub> |
+| 937 | [WilliamNT](https://github.com/WilliamNT) <sub>&#64;WilliamNT</sub> | **18** | 40 | <sub>Budapest, Hungary</sub> |
 | 938 | [Áron Noszály](https://github.com/mraron) <sub>&#64;mraron</sub> | **18** | 36 | <sub>Hungary</sub> |
 | 939 | [Vepa Babayev](https://github.com/Vepa03) <sub>&#64;Vepa03</sub> | **18** | 36 | <sub>Hungary</sub> |
 | 940 | [Tibor Tálosi](https://github.com/doofy-dev) <sub>&#64;doofy-dev</sub> | **18** | 35 | <sub>Hungary</sub> |

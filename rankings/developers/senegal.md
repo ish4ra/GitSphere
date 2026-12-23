@@ -584,7 +584,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/Atinkene"><img src="https://avatars.githubusercontent.com/u/121758831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atinkene"><b>massina</b></a><br><sub>&#64;Atinkene</sub></td>
+<td><a href="https://github.com/Atinkene"><img src="https://avatars.githubusercontent.com/u/121758831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atinkene"><b>Massina Sylvanus BASSENE</b></a><br><sub>&#64;Atinkene</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">42</td>
 <td><sub>Dakar, Senegal</sub></td>
@@ -705,7 +705,7 @@
 <td align="right">98</td>
 <td><a href="https://github.com/zlorgoncho1"><img src="https://avatars.githubusercontent.com/u/57920555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zlorgoncho1"><b>zlorg</b></a><br><sub>&#64;zlorgoncho1</sub></td>
 <td align="right"><b>44</b></td>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>

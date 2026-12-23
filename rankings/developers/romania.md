@@ -416,9 +416,9 @@
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/limitwebdesign"><img src="https://avatars.githubusercontent.com/u/57817430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/limitwebdesign"><b>Viorel Brisc</b></a><br><sub>&#64;limitwebdesign</sub></td>
-<td align="right"><b>348</b></td>
-<td align="right">5</td>
+<td><a href="https://github.com/viorelbrisc"><img src="https://avatars.githubusercontent.com/u/57817430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viorelbrisc"><b>Viorel Brisc</b></a><br><sub>&#64;viorelbrisc</sub></td>
+<td align="right"><b>347</b></td>
+<td align="right">11</td>
 <td><sub>Romania</sub></td>
 </tr>
 <tr>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/robertnisipeanu"><img src="https://avatars.githubusercontent.com/u/16354517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robertnisipeanu"><b>Robert Nisipeanu</b></a><br><sub>&#64;robertnisipeanu</sub></td>
-<td align="right"><b>337</b></td>
+<td align="right"><b>340</b></td>
 <td align="right">33</td>
 <td><sub>Romania</sub></td>
 </tr>
@@ -444,36 +444,36 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/alqsdeuss"><img src="https://avatars.githubusercontent.com/u/146647799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alqsdeuss"><b>sabrinna</b></a><br><sub>&#64;alqsdeuss</sub></td>
-<td align="right"><b>326</b></td>
-<td align="right">8</td>
-<td><sub>bucharest</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/serbanghita"><img src="https://avatars.githubusercontent.com/u/1106849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serbanghita"><b>Serban Ghita</b></a><br><sub>&#64;serbanghita</sub></td>
-<td align="right"><b>325</b></td>
+<td align="right"><b>326</b></td>
 <td align="right">131</td>
 <td><sub>Bucureşti, Romania</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
-<td><a href="https://github.com/echo7yankee"><img src="https://avatars.githubusercontent.com/u/37633121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/echo7yankee"><b>Dragos Ifrim</b></a><br><sub>&#64;echo7yankee</sub></td>
-<td align="right"><b>315</b></td>
-<td align="right">33</td>
-<td><sub>Romania</sub></td>
+<td align="right">62</td>
+<td><a href="https://github.com/alqsdeuss"><img src="https://avatars.githubusercontent.com/u/146647799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alqsdeuss"><b>sabrinna</b></a><br><sub>&#64;alqsdeuss</sub></td>
+<td align="right"><b>324</b></td>
+<td align="right">8</td>
+<td><sub>bucharest</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/tzyganu"><img src="https://avatars.githubusercontent.com/u/2447784?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tzyganu"><b>Marius Strajeru</b></a><br><sub>&#64;tzyganu</sub></td>
 <td align="right"><b>315</b></td>
 <td align="right">32</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>
 <tr>
+<td align="right">64</td>
+<td><a href="https://github.com/echo7yankee"><img src="https://avatars.githubusercontent.com/u/37633121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/echo7yankee"><b>Dragos Ifrim</b></a><br><sub>&#64;echo7yankee</sub></td>
+<td align="right"><b>314</b></td>
+<td align="right">33</td>
+<td><sub>Romania</sub></td>
+</tr>
+<tr>
 <td align="right">65</td>
 <td><a href="https://github.com/miron-alexandru"><img src="https://avatars.githubusercontent.com/u/54357112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miron-alexandru"><b>Alex</b></a><br><sub>&#64;miron-alexandru</sub></td>
-<td align="right"><b>313</b></td>
+<td align="right"><b>312</b></td>
 <td align="right">8</td>
 <td><sub>Bucharest, Romania</sub></td>
 </tr>

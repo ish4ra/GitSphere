@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/MynorCifuentes"><img src="https://avatars.githubusercontent.com/u/8316030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MynorCifuentes"><b>Mynor Cifuentes</b></a><br><sub>&#64;MynorCifuentes</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">69</td>
-<td><sub>Guatemala</sub></td>
-</tr>
-<tr>
-<td align="right">54</td>
 <td><a href="https://github.com/Jacks128"><img src="https://avatars.githubusercontent.com/u/45079959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jacks128"><b>Jackeline Benitez</b></a><br><sub>&#64;Jacks128</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">34</td>
 <td><sub>Guatemala City</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/MynorCifuentes"><img src="https://avatars.githubusercontent.com/u/8316030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MynorCifuentes"><b>Mynor Cifuentes</b></a><br><sub>&#64;MynorCifuentes</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">69</td>
+<td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>

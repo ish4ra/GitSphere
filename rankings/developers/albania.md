@@ -122,31 +122,31 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/banago"><img src="https://avatars.githubusercontent.com/u/339914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banago"><b>Baki Goxhaj</b></a><br><sub>&#64;banago</sub></td>
-<td align="right"><b>158</b></td>
-<td align="right">28</td>
-<td><sub>Vlorë, Albania</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/adamyi"><img src="https://avatars.githubusercontent.com/u/5311091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamyi"><b>Adam Yi</b></a><br><sub>&#64;adamyi</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">93</td>
 <td><sub>Planet Vulcan</sub></td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">16</td>
 <td><a href="https://github.com/james-see"><img src="https://avatars.githubusercontent.com/u/616585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/james-see"><b>JC</b></a><br><sub>&#64;james-see</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">197</td>
 <td><sub>Planet</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/jonatoni"><img src="https://avatars.githubusercontent.com/u/8283009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jonatoni"><b>Jona Azizaj</b></a><br><sub>&#64;jonatoni</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">26</td>
 <td><sub>Albania</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/banago"><img src="https://avatars.githubusercontent.com/u/339914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/banago"><b>Baki Goxhaj</b></a><br><sub>&#64;banago</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">28</td>
+<td><sub>Vlorë, Albania</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -1119,7 +1119,7 @@
 | 477 | [AthanasiosCanko](https://github.com/AthanasiosCanko) <sub>&#64;AthanasiosCanko</sub> | **5** | 18 | <sub>Tirana, Albania</sub> |
 | 478 | [Kejsan Coku](https://github.com/Kejsan) <sub>&#64;Kejsan</sub> | **5** | 18 | <sub>Albania</sub> |
 | 479 | [Laureta Hoti](https://github.com/laureta16) <sub>&#64;laureta16</sub> | **5** | 18 | <sub>Tirana, Albania</sub> |
-| 480 | [Sixhei Tartari](https://github.com/Democles85) <sub>&#64;Democles85</sub> | **5** | 16 | <sub>Tirana, Albania</sub> |
+| 480 | [Sixhei Tartari](https://github.com/Democles85) <sub>&#64;Democles85</sub> | **5** | 17 | <sub>Tirana, Albania</sub> |
 | 481 | [Sadete Muja](https://github.com/howmanyseas) <sub>&#64;howmanyseas</sub> | **5** | 16 | <sub>Albania</sub> |
 | 482 | [Rubin Selenica](https://github.com/rubinselenica01) <sub>&#64;rubinselenica01</sub> | **5** | 16 | <sub>Tirana, Albania</sub> |
 | 483 | [Blevis](https://github.com/Blevis) <sub>&#64;Blevis</sub> | **5** | 15 | <sub>Tirana</sub> |
@@ -1676,7 +1676,7 @@
 | Shkoder | 7 | ▏ | #224 <a href="https://github.com/eriuni">&#64;eriuni</a> |
 | CET | 6 | ▏ | #3 <a href="https://github.com/gutogalego">&#64;gutogalego</a> |
 | Planet | 6 | ▏ | #11 <a href="https://github.com/NiazMorshed2007">&#64;NiazMorshed2007</a> |
-| Vlorë | 6 | ▏ | #15 <a href="https://github.com/banago">&#64;banago</a> |
+| Vlorë | 6 | ▏ | #18 <a href="https://github.com/banago">&#64;banago</a> |
 | Vlore | 4 | ▏ | #565 <a href="https://github.com/OlegDrobina">&#64;OlegDrobina</a> |
 | Albania tirane | 3 | ▏ | #63 <a href="https://github.com/AleksanderKoko">&#64;AleksanderKoko</a> |
 | Shkoder Albania | 3 | ▏ | #425 <a href="https://github.com/armandoxmarku">&#64;armandoxmarku</a> |

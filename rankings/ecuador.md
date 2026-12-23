@@ -383,7 +383,7 @@
 <td align="right">52</td>
 <td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/tree-sitter-comment"><b>stsewd/tree-sitter-comment</b></a><br><sub>Tree-sitter grammar for comment tags like TODO, FIXME(user).</sub></td>
 <td align="right"><b>173</b></td>
-<td align="right">21</td>
+<td align="right">22</td>
 <td>C</td>
 </tr>
 <tr>

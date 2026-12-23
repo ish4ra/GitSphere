@@ -157,7 +157,7 @@
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/haagrah"><img src="https://avatars.githubusercontent.com/u/77836220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haagrah"><b>IsmaGUIRE</b></a><br><sub>&#64;haagrah</sub></td>
+<td><a href="https://github.com/haagrah"><img src="https://avatars.githubusercontent.com/u/77836220?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haagrah"><b>Ismaël GUIRE</b></a><br><sub>&#64;haagrah</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">13</td>
 <td><sub>Burkina Faso (Ouagadougou)</sub></td>

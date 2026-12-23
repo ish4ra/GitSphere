@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/kasparsd"><img src="https://avatars.githubusercontent.com/u/169055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasparsd"><b>Kaspars Dambis</b></a><br><sub>&#64;kasparsd</sub></td>
-<td align="right"><b>300</b></td>
+<td align="right"><b>301</b></td>
 <td align="right">170</td>
 <td><sub>Latvia</sub></td>
 </tr>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Arturs Jansons](https://github.com/iegik) <sub>&#64;iegik</sub> | **52** | 154 | <sub>Riga, Latvia</sub> |
-| 102 | [Uldis Bojārs](https://github.com/CaptSolo) <sub>&#64;CaptSolo</sub> | **52** | 53 | <sub>Latvia</sub> |
-| 103 | [Verners](https://github.com/grzibovskis) <sub>&#64;grzibovskis</sub> | **51** | 22 | <sub>Riga, Latvia</sub> |
+| 101 | [Uldis Bojārs](https://github.com/CaptSolo) <sub>&#64;CaptSolo</sub> | **52** | 53 | <sub>Latvia</sub> |
+| 102 | [Verners](https://github.com/grzibovskis) <sub>&#64;grzibovskis</sub> | **51** | 22 | <sub>Riga, Latvia</sub> |
+| 103 | [Arturs Jansons](https://github.com/iegik) <sub>&#64;iegik</sub> | **50** | 154 | <sub>Riga, Latvia</sub> |
 | 104 | [Jurijs Fadejevs](https://github.com/groovy-sky) <sub>&#64;groovy-sky</sub> | **50** | 98 | <sub>Latvia</sub> |
 | 105 | [Hiruna Gayashan](https://github.com/Hirunagrad) <sub>&#64;Hirunagrad</sub> | **50** | 91 | <sub>Riga, Latvia</sub> |
 | 106 | [Antons Kranga](https://github.com/akranga) <sub>&#64;akranga</sub> | **50** | 47 | <sub>Latvia</sub> |
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,023 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 20 of 136 in round 1.
+- Organizations are excluded. 2,025 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 23 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

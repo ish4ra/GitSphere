@@ -758,19 +758,19 @@
 | 124 | [redd](https://github.com/redd-rl) <sub>&#64;redd-rl</sub> | **9** | 36 | <sub>antarctica</sub> |
 | 125 | [duub qnnp](https://github.com/duub) <sub>&#64;duub</sub> | **9** | 25 | <sub>Antarctica</sub> |
 | 126 | [Lambholl](https://github.com/Lambholl) <sub>&#64;Lambholl</sub> | **9** | 17 | <sub>Antarctica</sub> |
-| 127 | [Nextrack](https://github.com/NextrackFrozen) <sub>&#64;NextrackFrozen</sub> | **9** | 6 | <sub>antartide</sub> |
-| 128 | [xRappy](https://github.com/xialight) <sub>&#64;xialight</sub> | **9** | 6 | <sub>Antarctica</sub> |
-| 129 | [Build Bot](https://github.com/BuildBot42) <sub>&#64;BuildBot42</sub> | **9** | 5 | <sub>Antarctica</sub> |
-| 130 | [iLifetruth](https://github.com/iLifetruth) <sub>&#64;iLifetruth</sub> | **9** | 5 | <sub>Antarctica</sub> |
-| 131 | [雪ノ下 雪乃](https://github.com/YukinonCC) <sub>&#64;YukinonCC</sub> | **9** | 5 | <sub>Antarctica</sub> |
-| 132 | [Ahi](https://github.com/ahitagnied) <sub>&#64;ahitagnied</sub> | **8** | 37 | <sub>Antarctica</sub> |
-| 133 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **8** | 25 | <sub>Antarctica</sub> |
-| 134 | [whipslashcd](https://github.com/whiplashcd) <sub>&#64;whiplashcd</sub> | **8** | 23 | <sub>Antarctica</sub> |
-| 135 | [DEBAJYOTI CHOUDHURY](https://github.com/Debajyoti137) <sub>&#64;Debajyoti137</sub> | **8** | 21 | <sub>Antarctica</sub> |
-| 136 | [Lukas Pavlicek](https://github.com/Lukasisnot) <sub>&#64;Lukasisnot</sub> | **8** | 21 | <sub>Antarctica</sub> |
-| 137 | [Mörgæsis](https://github.com/morgaesis) <sub>&#64;morgaesis</sub> | **8** | 19 | <sub>Antarctica</sub> |
-| 138 | [Direnta](https://github.com/Direnta) <sub>&#64;Direnta</sub> | **8** | 13 | <sub>Antarctica</sub> |
-| 139 | [Samuel Yuan](https://github.com/sdkyuanpanda) <sub>&#64;sdkyuanpanda</sub> | **8** | 13 | <sub>antarctica</sub> |
+| 127 | [Samuel Yuan](https://github.com/sdkyuanpanda) <sub>&#64;sdkyuanpanda</sub> | **9** | 13 | <sub>antarctica</sub> |
+| 128 | [Nextrack](https://github.com/NextrackFrozen) <sub>&#64;NextrackFrozen</sub> | **9** | 6 | <sub>antartide</sub> |
+| 129 | [xRappy](https://github.com/xialight) <sub>&#64;xialight</sub> | **9** | 6 | <sub>Antarctica</sub> |
+| 130 | [Build Bot](https://github.com/BuildBot42) <sub>&#64;BuildBot42</sub> | **9** | 5 | <sub>Antarctica</sub> |
+| 131 | [iLifetruth](https://github.com/iLifetruth) <sub>&#64;iLifetruth</sub> | **9** | 5 | <sub>Antarctica</sub> |
+| 132 | [雪ノ下 雪乃](https://github.com/YukinonCC) <sub>&#64;YukinonCC</sub> | **9** | 5 | <sub>Antarctica</sub> |
+| 133 | [Ahi](https://github.com/ahitagnied) <sub>&#64;ahitagnied</sub> | **8** | 37 | <sub>Antarctica</sub> |
+| 134 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **8** | 25 | <sub>Antarctica</sub> |
+| 135 | [whipslashcd](https://github.com/whiplashcd) <sub>&#64;whiplashcd</sub> | **8** | 23 | <sub>Antarctica</sub> |
+| 136 | [DEBAJYOTI CHOUDHURY](https://github.com/Debajyoti137) <sub>&#64;Debajyoti137</sub> | **8** | 21 | <sub>Antarctica</sub> |
+| 137 | [Lukas Pavlicek](https://github.com/Lukasisnot) <sub>&#64;Lukasisnot</sub> | **8** | 21 | <sub>Antarctica</sub> |
+| 138 | [Mörgæsis](https://github.com/morgaesis) <sub>&#64;morgaesis</sub> | **8** | 19 | <sub>Antarctica</sub> |
+| 139 | [Direnta](https://github.com/Direnta) <sub>&#64;Direnta</sub> | **8** | 13 | <sub>Antarctica</sub> |
 | 140 | [SuFl](https://github.com/SuFl3770) <sub>&#64;SuFl3770</sub> | **8** | 8 | <sub>Antarctica</sub> |
 | 141 | [Git Leaked](https://github.com/GitLeaked) <sub>&#64;GitLeaked</sub> | **8** | 2 | <sub>Antarctica</sub> |
 | 142 | [Garrick M. Affe Hochmann](https://github.com/M1chaelpH) <sub>&#64;M1chaelpH</sub> | **8** | 0 | <sub>Antarctica</sub> |
@@ -1672,7 +1672,7 @@
 | Antarktika | 5 | █████ | #574 <a href="https://github.com/novexiusone">&#64;novexiusone</a> |
 | McMurdo Station | 4 | ████ | #1 <a href="https://github.com/Washi1337">&#64;Washi1337</a> |
 | Somewhere in Antarctica | 4 | ████ | #55 <a href="https://github.com/jspaleta">&#64;jspaleta</a> |
-| Antartide | 4 | ████ | #127 <a href="https://github.com/NextrackFrozen">&#64;NextrackFrozen</a> |
+| Antartide | 4 | ████ | #128 <a href="https://github.com/NextrackFrozen">&#64;NextrackFrozen</a> |
 | Antarctique | 3 | ███ | #462 <a href="https://github.com/Saw6">&#64;Saw6</a> |
 | Antarctica (AQ) | 3 | ███ | #546 <a href="https://github.com/mussocherly">&#64;mussocherly</a> |
 

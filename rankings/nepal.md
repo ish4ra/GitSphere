@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><img src="https://github.com/S4NKALP.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/S4NKALP/Modus"><b>S4NKALP/Modus</b></a><br><sub>A modular and extensible shell for Hyprland, written on Fabric.</sub></td>
 <td align="right"><b>343</b></td>
-<td align="right">15</td>
+<td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>

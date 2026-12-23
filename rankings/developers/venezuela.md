@@ -53,8 +53,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/jestevez"><img src="https://avatars.githubusercontent.com/u/775669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jestevez"><b>Jose Luis Estevez</b></a><br><sub>&#64;jestevez</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">174</td>
+<td align="right"><b>319</b></td>
+<td align="right">175</td>
 <td><sub>Caracas - Venezuela</sub></td>
 </tr>
 <tr>

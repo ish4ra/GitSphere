@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>939</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;854k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;09&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>939</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;854k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LK.json">JSON</a>
 
 </div>
 
@@ -1499,7 +1499,7 @@
 | 647 | [Thirosh Madhusha](https://github.com/ThiroshMadhusha) <sub>&#64;ThiroshMadhusha</sub> | **38** | 38 | 0 | 0 | 0 |
 | 648 | [Pratheesh Balachandran](https://github.com/Pratheesh18) <sub>&#64;Pratheesh18</sub> | **38** | 32 | 0 | 0 | 0 |
 | 649 | [Sakeel Jawfer](https://github.com/sakeeljawfer) <sub>&#64;sakeeljawfer</sub> | **38** | 32 | 0 | 0 | 0 |
-| 650 | [WhizSid](https://github.com/whizsid) <sub>&#64;whizsid</sub> | **38** | 30 | 3 | 0 | 3 |
+| 650 | [WhizSid](https://github.com/whizsid) <sub>&#64;whizsid</sub> | **38** | 31 | 4 | 0 | 1 |
 | 651 | [Molindu Achintha](https://github.com/molindu-achintha) <sub>&#64;molindu-achintha</sub> | **38** | 30 | 0 | 0 | 0 |
 | 652 | [Udeesha Rukshan](https://github.com/UdeeshaRukshan) <sub>&#64;UdeeshaRukshan</sub> | **38** | 30 | 3 | 0 | 0 |
 | 653 | [Chathura Samarajeewa](https://github.com/ChathuraSam) <sub>&#64;ChathuraSam</sub> | **37** | 33 | 0 | 0 | 0 |
@@ -1860,7 +1860,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,052 of 2,462 discovered developers (1,410 awaiting measurement).
+- **Measured:** 1,052 of 2,472 discovered developers (1,420 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 95 in round 1.

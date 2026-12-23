@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/RshaCuDeVidro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RshaCuDeVidro/larperCord"><b>RshaCuDeVidro/larperCord</b></a><br><sub>A native Discord client of about 100~ MB RAM, whose entire interface is a theme file.</sub></td>
 <td align="right"><b>328</b></td>
-<td align="right">30</td>
+<td align="right">29</td>
 <td>Zig</td>
 </tr>
 <tr>

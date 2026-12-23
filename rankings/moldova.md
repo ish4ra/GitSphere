@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><img src="https://github.com/wanoo21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wanoo21/tailwind-astro-starting-blog"><b>wanoo21/tailwind-astro-starting-blog</b></a><br><sub>A started template with Tailwind and Astro</sub></td>
-<td align="right"><b>168</b></td>
+<td align="right"><b>167</b></td>
 <td align="right">39</td>
 <td>Astro</td>
 </tr>
@@ -753,7 +753,7 @@
 | GDScript | 1 | ▌ | 295 | #21 <a href="https://github.com/face-hh/wattesigma">face-hh/wattesigma</a> |
 | Dockerfile | 1 | ▌ | 292 | #23 <a href="https://github.com/dimmg/dockselpy">dimmg/dockselpy</a> |
 | Svelte | 1 | ▌ | 250 | #31 <a href="https://github.com/face-hh/lyntr">face-hh/lyntr</a> |
-| Astro | 1 | ▌ | 168 | #43 <a href="https://github.com/wanoo21/tailwind-astro-starting-blog">wanoo21/tailwind-astro-starting-blog</a> |
+| Astro | 1 | ▌ | 167 | #43 <a href="https://github.com/wanoo21/tailwind-astro-starting-blog">wanoo21/tailwind-astro-starting-blog</a> |
 | Emacs Lisp | 1 | ▌ | 154 | #49 <a href="https://github.com/CyberShadow/term-keys">CyberShadow/term-keys</a> |
 | Kotlin | 1 | ▌ | 130 | #54 <a href="https://github.com/vgaidarji/ci-matters">vgaidarji/ci-matters</a> |
 | C | 1 | ▌ | 129 | #56 <a href="https://github.com/CyberShadow/hax11">CyberShadow/hax11</a> |
@@ -770,7 +770,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 60 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 51 of 126 in round 2.
+- **Location discovery:** term 54 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

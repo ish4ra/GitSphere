@@ -262,17 +262,17 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/teelock"><img src="https://avatars.githubusercontent.com/u/76790468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teelock"><b>TΞΞL❍CK M!th\lesh</b></a><br><sub>&#64;teelock</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">46</td>
-<td><sub>🇲🇺 Mauritius (MU)</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/BarbUk"><img src="https://avatars.githubusercontent.com/u/64371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BarbUk"><b>Julien Virey</b></a><br><sub>&#64;BarbUk</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">67</td>
 <td><sub>Mauritius</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/teelock"><img src="https://avatars.githubusercontent.com/u/76790468?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/teelock"><b>TΞΞL❍CK M!th\lesh</b></a><br><sub>&#64;teelock</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">46</td>
+<td><sub>🇲🇺 Mauritius (MU)</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>

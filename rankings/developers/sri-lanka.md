@@ -368,37 +368,37 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/RavinduRB"><img src="https://avatars.githubusercontent.com/u/167113225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RavinduRB"><b>Ravindu Bandara</b></a><br><sub>&#64;RavinduRB</sub></td>
-<td align="right"><b>347</b></td>
-<td align="right">77</td>
+<td align="right"><b>345</b></td>
+<td align="right">78</td>
 <td><sub>Colombo,Srilanka</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/MoviniGayaraa"><img src="https://avatars.githubusercontent.com/u/125722056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoviniGayaraa"><b>Movini Gayara</b></a><br><sub>&#64;MoviniGayaraa</sub></td>
-<td align="right"><b>333</b></td>
-<td align="right">27</td>
-<td><sub>Galle,Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/lahiruroot"><img src="https://avatars.githubusercontent.com/u/45584797?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lahiruroot"><b>Lahiru Udawaththa</b></a><br><sub>&#64;lahiruroot</sub></td>
 <td align="right"><b>331</b></td>
 <td align="right">202</td>
 <td><sub>Colombo - Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
-<td><a href="https://github.com/fancygazatte-ai"><img src="https://avatars.githubusercontent.com/u/237122448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fancygazatte-ai"><b>KKP</b></a><br><sub>&#64;fancygazatte-ai</sub></td>
-<td align="right"><b>327</b></td>
-<td align="right">2</td>
-<td><sub>SRI LANKA</sub></td>
+<td align="right">52</td>
+<td><a href="https://github.com/MoviniGayaraa"><img src="https://avatars.githubusercontent.com/u/125722056?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoviniGayaraa"><b>Movini Gayara</b></a><br><sub>&#64;MoviniGayaraa</sub></td>
+<td align="right"><b>331</b></td>
+<td align="right">27</td>
+<td><sub>Galle,Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/machinelearningzuu"><img src="https://avatars.githubusercontent.com/u/41842488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/machinelearningzuu"><b>Isuru Alagiyawanna</b></a><br><sub>&#64;machinelearningzuu</sub></td>
 <td align="right"><b>326</b></td>
 <td align="right">239</td>
 <td><sub>colombo, srilanka</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/fancygazatte-ai"><img src="https://avatars.githubusercontent.com/u/237122448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fancygazatte-ai"><b>KKP</b></a><br><sub>&#64;fancygazatte-ai</sub></td>
+<td align="right"><b>325</b></td>
+<td align="right">2</td>
+<td><sub>SRI LANKA</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/DidulaGamage-lk"><img src="https://avatars.githubusercontent.com/u/174726133?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DidulaGamage-lk"><b>Didula Gamage</b></a><br><sub>&#64;DidulaGamage-lk</sub></td>
-<td align="right"><b>312</b></td>
+<td align="right"><b>313</b></td>
 <td align="right">28</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><a href="https://github.com/InukaAsith"><img src="https://avatars.githubusercontent.com/u/70461117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/InukaAsith"><b>Inuka Asith</b></a><br><sub>&#64;InukaAsith</sub></td>
 <td align="right"><b>308</b></td>
-<td align="right">138</td>
+<td align="right">139</td>
 <td><sub>Matara, Sri Lanka</sub></td>
 </tr>
 <tr>
@@ -896,11 +896,11 @@
 | 254 | [DarkWinzo](https://github.com/DarkWinzo) <sub>&#64;DarkWinzo</sub> | **100** | 12 | <sub>Galle,Sri Lanka</sub> |
 | 255 | [Achintha Kaushalya](https://github.com/kaushalyaherathcs) <sub>&#64;kaushalyaherathcs</sub> | **100** | 3 | <sub>Sri Lanka</sub> |
 | 256 | [Eshan M. Herath](https://github.com/eshanmherath) <sub>&#64;eshanmherath</sub> | **99** | 67 | <sub>Colombo, Sri Lanka</sub> |
-| 257 | [Rukmal Weerawarana](https://github.com/rukmal) <sub>&#64;rukmal</sub> | **97** | 90 | <sub>Colombo, Sri Lanka</sub> |
-| 258 | [Denver Shenal](https://github.com/Paradox2405) <sub>&#64;Paradox2405</sub> | **97** | 59 | <sub>Kandy, Sri Lanka</sub> |
-| 259 | [Brion Mario](https://github.com/brionmario) <sub>&#64;brionmario</sub> | **96** | 218 | <sub>Sri Lanka</sub> |
-| 260 | [WhizSid](https://github.com/whizsid) <sub>&#64;whizsid</sub> | **96** | 118 | <sub>Sri Lanka</sub> |
-| 261 | [Oshadhi Goonewardena](https://github.com/goagoonewardena) <sub>&#64;goagoonewardena</sub> | **96** | 16 | <sub>Colombo, Sri Lanka</sub> |
+| 257 | [Denver Shenal](https://github.com/Paradox2405) <sub>&#64;Paradox2405</sub> | **97** | 59 | <sub>Kandy, Sri Lanka</sub> |
+| 258 | [Brion Mario](https://github.com/brionmario) <sub>&#64;brionmario</sub> | **96** | 218 | <sub>Sri Lanka</sub> |
+| 259 | [Rukmal Weerawarana](https://github.com/rukmal) <sub>&#64;rukmal</sub> | **96** | 90 | <sub>Colombo, Sri Lanka</sub> |
+| 260 | [Oshadhi Goonewardena](https://github.com/goagoonewardena) <sub>&#64;goagoonewardena</sub> | **96** | 16 | <sub>Colombo, Sri Lanka</sub> |
+| 261 | [WhizSid](https://github.com/whizsid) <sub>&#64;whizsid</sub> | **95** | 118 | <sub>Sri Lanka</sub> |
 | 262 | [Sandul Renuja](https://github.com/Sandul-Renuja) <sub>&#64;Sandul-Renuja</sub> | **95** | 81 | <sub>Galle, Sri Lanka</sub> |
 | 263 | [W.D Kumudika](https://github.com/DinithKumudika) <sub>&#64;DinithKumudika</sub> | **95** | 46 | <sub>Nugegoda, Sri Lanka</sub> |
 | 264 | [Harsha Gayantha](https://github.com/HarshaG2005) <sub>&#64;HarshaG2005</sub> | **95** | 15 | <sub>Negombo,Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,462 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,472 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
