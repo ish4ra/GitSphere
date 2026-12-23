@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 551</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 556</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1620,29 +1620,29 @@
 | 962 | [Moya1407](https://github.com/Moya1407) <sub>&#64;Moya1407</sub> | **1** | 5 | <sub>Granada</sub> |
 | 963 | [Pablo Ramblado](https://github.com/pablorc-lab) <sub>&#64;pablorc-lab</sub> | **1** | 5 | <sub>Granada</sub> |
 | 964 | [SagittariusITG](https://github.com/SagittariusITG) <sub>&#64;SagittariusITG</sub> | **1** | 5 | <sub>Granada</sub> |
-| 965 | [Nacho Casale](https://github.com/0Elyrio) <sub>&#64;0Elyrio</sub> | **1** | 4 | <sub>Granada</sub> |
-| 966 | [Aníbal García García](https://github.com/AnibalGarcia) <sub>&#64;AnibalGarcia</sub> | **1** | 4 | <sub>Granada</sub> |
-| 967 | [Argain](https://github.com/Argain) <sub>&#64;Argain</sub> | **1** | 4 | <sub>Granada</sub> |
-| 968 | [Carlos Martín Morales](https://github.com/CarlosNeutrino) <sub>&#64;CarlosNeutrino</sub> | **1** | 4 | <sub>Granada</sub> |
-| 969 | [Carlos Pulido Fernández](https://github.com/CarlosPulidoGr) <sub>&#64;CarlosPulidoGr</sub> | **1** | 4 | <sub>Granada</sub> |
-| 970 | [Carolina](https://github.com/Carolina-Persefone) <sub>&#64;Carolina-Persefone</sub> | **1** | 4 | <sub>granada</sub> |
-| 971 | [Esteban Rodrígurz](https://github.com/erodmar) <sub>&#64;erodmar</sub> | **1** | 4 | <sub>Granada</sub> |
-| 972 | [Fernando Martín](https://github.com/fermitanio) <sub>&#64;fermitanio</sub> | **1** | 4 | <sub>Granada</sub> |
-| 973 | [Hossam Dady](https://github.com/hossamdady) <sub>&#64;hossamdady</sub> | **1** | 4 | <sub>Granada</sub> |
-| 974 | [Jose Aguilar Olmo](https://github.com/joseaguilaar) <sub>&#64;joseaguilaar</sub> | **1** | 4 | <sub>Granada</sub> |
-| 975 | [Jose López](https://github.com/Joselinjo) <sub>&#64;Joselinjo</sub> | **1** | 4 | <sub>Granada</sub> |
-| 976 | [José Miguel Ruiz](https://github.com/Josemrh82) <sub>&#64;Josemrh82</sub> | **1** | 4 | <sub>Granada</sub> |
-| 977 | [Juan Miguel Hernández Gómez](https://github.com/juanmihdz) <sub>&#64;juanmihdz</sub> | **1** | 4 | <sub>Granada</sub> |
-| 978 | [Juan Antonio Ramos](https://github.com/juanramar) <sub>&#64;juanramar</sub> | **1** | 4 | <sub>Granada</sub> |
-| 979 | [Ishhod Isaac](https://github.com/Justinino1) <sub>&#64;Justinino1</sub> | **1** | 4 | <sub>Grenada</sub> |
-| 980 | [Mariano Aguilar Olmo](https://github.com/marianoaguilar) <sub>&#64;marianoaguilar</sub> | **1** | 4 | <sub>Granada</sub> |
-| 981 | [Manuel López Rojas](https://github.com/mrojasdev) <sub>&#64;mrojasdev</sub> | **1** | 4 | <sub>Granada</sub> |
-| 982 | [Sandra del Caz](https://github.com/Niurons) <sub>&#64;Niurons</sub> | **1** | 4 | <sub>Granada</sub> |
-| 983 | [Pablo Juárez](https://github.com/PaJuarez) <sub>&#64;PaJuarez</sub> | **1** | 4 | <sub>Granada</sub> |
-| 984 | [Rubén](https://github.com/Rubenelcurioso) <sub>&#64;Rubenelcurioso</sub> | **1** | 4 | <sub>Granada</sub> |
-| 985 | [Ruben](https://github.com/RubenMoronDeveloper) <sub>&#64;RubenMoronDeveloper</sub> | **1** | 4 | <sub>Granada</sub> |
-| 986 | [Sergio Alcaide Ortiz](https://github.com/sergioalcaideortiz-coder) <sub>&#64;sergioalcaideortiz-coder</sub> | **1** | 4 | <sub>Granada</sub> |
-| 987 | [Sergio Miralles](https://github.com/SergioMirallesB) <sub>&#64;SergioMirallesB</sub> | **1** | 4 | <sub>Granada</sub> |
+| 965 | [Sergio Miralles](https://github.com/SergioMirallesB) <sub>&#64;SergioMirallesB</sub> | **1** | 5 | <sub>Granada</sub> |
+| 966 | [Nacho Casale](https://github.com/0Elyrio) <sub>&#64;0Elyrio</sub> | **1** | 4 | <sub>Granada</sub> |
+| 967 | [Aníbal García García](https://github.com/AnibalGarcia) <sub>&#64;AnibalGarcia</sub> | **1** | 4 | <sub>Granada</sub> |
+| 968 | [Argain](https://github.com/Argain) <sub>&#64;Argain</sub> | **1** | 4 | <sub>Granada</sub> |
+| 969 | [Carlos Martín Morales](https://github.com/CarlosNeutrino) <sub>&#64;CarlosNeutrino</sub> | **1** | 4 | <sub>Granada</sub> |
+| 970 | [Carlos Pulido Fernández](https://github.com/CarlosPulidoGr) <sub>&#64;CarlosPulidoGr</sub> | **1** | 4 | <sub>Granada</sub> |
+| 971 | [Carolina](https://github.com/Carolina-Persefone) <sub>&#64;Carolina-Persefone</sub> | **1** | 4 | <sub>granada</sub> |
+| 972 | [Esteban Rodrígurz](https://github.com/erodmar) <sub>&#64;erodmar</sub> | **1** | 4 | <sub>Granada</sub> |
+| 973 | [Fernando Martín](https://github.com/fermitanio) <sub>&#64;fermitanio</sub> | **1** | 4 | <sub>Granada</sub> |
+| 974 | [Hossam Dady](https://github.com/hossamdady) <sub>&#64;hossamdady</sub> | **1** | 4 | <sub>Granada</sub> |
+| 975 | [Jose Aguilar Olmo](https://github.com/joseaguilaar) <sub>&#64;joseaguilaar</sub> | **1** | 4 | <sub>Granada</sub> |
+| 976 | [Jose López](https://github.com/Joselinjo) <sub>&#64;Joselinjo</sub> | **1** | 4 | <sub>Granada</sub> |
+| 977 | [José Miguel Ruiz](https://github.com/Josemrh82) <sub>&#64;Josemrh82</sub> | **1** | 4 | <sub>Granada</sub> |
+| 978 | [Juan Miguel Hernández Gómez](https://github.com/juanmihdz) <sub>&#64;juanmihdz</sub> | **1** | 4 | <sub>Granada</sub> |
+| 979 | [Juan Antonio Ramos](https://github.com/juanramar) <sub>&#64;juanramar</sub> | **1** | 4 | <sub>Granada</sub> |
+| 980 | [Ishhod Isaac](https://github.com/Justinino1) <sub>&#64;Justinino1</sub> | **1** | 4 | <sub>Grenada</sub> |
+| 981 | [Mariano Aguilar Olmo](https://github.com/marianoaguilar) <sub>&#64;marianoaguilar</sub> | **1** | 4 | <sub>Granada</sub> |
+| 982 | [Manuel López Rojas](https://github.com/mrojasdev) <sub>&#64;mrojasdev</sub> | **1** | 4 | <sub>Granada</sub> |
+| 983 | [Sandra del Caz](https://github.com/Niurons) <sub>&#64;Niurons</sub> | **1** | 4 | <sub>Granada</sub> |
+| 984 | [Pablo Juárez](https://github.com/PaJuarez) <sub>&#64;PaJuarez</sub> | **1** | 4 | <sub>Granada</sub> |
+| 985 | [Rubén](https://github.com/Rubenelcurioso) <sub>&#64;Rubenelcurioso</sub> | **1** | 4 | <sub>Granada</sub> |
+| 986 | [Ruben](https://github.com/RubenMoronDeveloper) <sub>&#64;RubenMoronDeveloper</sub> | **1** | 4 | <sub>Granada</sub> |
+| 987 | [Sergio Alcaide Ortiz](https://github.com/sergioalcaideortiz-coder) <sub>&#64;sergioalcaideortiz-coder</sub> | **1** | 4 | <sub>Granada</sub> |
 | 988 | [TecCoder](https://github.com/TecCoder) <sub>&#64;TecCoder</sub> | **1** | 4 | <sub>Granada</sub> |
 | 989 | [Víctor Herrero-Solana](https://github.com/vitikoherrero) <sub>&#64;vitikoherrero</sub> | **1** | 4 | <sub>Granada</sub> |
 | 990 | [fideos](https://github.com/800fideos) <sub>&#64;800fideos</sub> | **1** | 3 | <sub>Granada</sub> |

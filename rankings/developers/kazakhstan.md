@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 842</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 846</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/D-Mass-RR"><img src="https://avatars.githubusercontent.com/u/75733398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D-Mass-RR"><b>Alan Mit</b></a><br><sub>&#64;D-Mass-RR</sub></td>
-<td align="right"><b>427</b></td>
-<td align="right">14</td>
-<td><sub>Astana, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">16</td>
 <td><a href="https://github.com/korolr"><img src="https://avatars.githubusercontent.com/u/11715165?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korolr"><b>Alexsey Ramzaev</b></a><br><sub>&#64;korolr</sub></td>
 <td align="right"><b>426</b></td>
 <td align="right">207</td>
 <td><sub>Astana</sub></td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><a href="https://github.com/D-Mass-RR"><img src="https://avatars.githubusercontent.com/u/75733398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/D-Mass-RR"><b>Alan Mit</b></a><br><sub>&#64;D-Mass-RR</sub></td>
+<td align="right"><b>426</b></td>
+<td align="right">14</td>
+<td><sub>Astana, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/azamxvit"><img src="https://avatars.githubusercontent.com/u/172853600?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azamxvit"><b>Azamat</b></a><br><sub>&#64;azamxvit</sub></td>
-<td align="right"><b>381</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">49</td>
 <td><sub>Kazakhstan, Atyrau</sub></td>
 </tr>

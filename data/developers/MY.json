@@ -29,8 +29,8 @@
   {"rank":20,"id":"MDQ6VXNlcjI5NTMxMTY3","login":"JasonKhew96","name":"Js0n","url":"https://github.com/JasonKhew96","avatarUrl":"https://avatars.githubusercontent.com/u/29531167?s=80&v=4","followers":481,"publicRepos":109,"location":"Malaysia, Negeri Sembilan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":21,"id":"MDQ6VXNlcjYyNDA2NzUz","login":"Zeyad-Azima","name":"Zer0verflow","url":"https://github.com/Zeyad-Azima","avatarUrl":"https://avatars.githubusercontent.com/u/62406753?s=80&v=4","followers":453,"publicRepos":82,"location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":22,"id":"MDQ6VXNlcjI2MzE3ODQ=","login":"RamadhanAmizudin","name":"Ramadhan Amizudin","url":"https://github.com/RamadhanAmizudin","avatarUrl":"https://avatars.githubusercontent.com/u/2631784?s=80&v=4","followers":404,"publicRepos":55,"location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":23,"id":"MDQ6VXNlcjU5OTYwNTYy","login":"farhan-helmy","name":"Farhan Helmy","url":"https://github.com/farhan-helmy","avatarUrl":"https://avatars.githubusercontent.com/u/59960562?s=80&v=4","followers":386,"publicRepos":132,"location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
-  {"rank":24,"id":"MDQ6VXNlcjM5Njg0NDQ3","login":"dennislamcv1","name":"Dennis Lam","url":"https://github.com/dennislamcv1","avatarUrl":"https://avatars.githubusercontent.com/u/39684447?s=80&v=4","followers":379,"publicRepos":656,"location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":23,"id":"MDQ6VXNlcjU5OTYwNTYy","login":"farhan-helmy","name":"Farhan Helmy","url":"https://github.com/farhan-helmy","avatarUrl":"https://avatars.githubusercontent.com/u/59960562?s=80&v=4","followers":386,"publicRepos":132,"location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":24,"id":"MDQ6VXNlcjM5Njg0NDQ3","login":"dennislamcv1","name":"Dennis Lam","url":"https://github.com/dennislamcv1","avatarUrl":"https://avatars.githubusercontent.com/u/39684447?s=80&v=4","followers":379,"publicRepos":656,"location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":25,"id":"MDQ6VXNlcjQ2MzU1Mw==","login":"xwings","name":"xwings","url":"https://github.com/xwings","avatarUrl":"https://avatars.githubusercontent.com/u/463553?s=80&v=4","followers":335,"publicRepos":42,"location":"Georgetown, Penang","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-22"},
   {"rank":26,"id":"MDQ6VXNlcjgzNzUxMzg5","login":"kels-git","name":"Osazuwa O","url":"https://github.com/kels-git","avatarUrl":"https://avatars.githubusercontent.com/u/83751389?s=80&v=4","followers":312,"publicRepos":20,"location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":27,"id":"MDQ6VXNlcjY4MjEyODY=","login":"dnth","name":"Dickson Neoh","url":"https://github.com/dnth","avatarUrl":"https://avatars.githubusercontent.com/u/6821286?s=80&v=4","followers":291,"publicRepos":147,"location":"Kuala Lumpur, Malaysia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE2MDM3MTQ2","login":"kevineo","name":"kevineo","url":"https://github.com/kevineo","avatarUrl":"https://avatars.githubusercontent.com/u/16037146?s=80&v=4","followers":23,"publicRepos":41,"location":"Kuala Lumpur, Malaysia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjI4NTUzODk2","login":"RashCD","name":"Rashidi","url":"https://github.com/RashCD","avatarUrl":"https://avatars.githubusercontent.com/u/28553896?s=80&v=4","followers":23,"publicRepos":41,"location":"Malaysia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "7b346041e4feca87",
-"updatedAt": "2026-12-23T11:12:09.941Z",
+"contentHash": "b89523d787d9094a",
+"updatedAt": "2026-12-23T11:55:53.555Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T11:12:09.941Z"
+"generatedAt": "2026-12-23T11:55:53.555Z"
 }

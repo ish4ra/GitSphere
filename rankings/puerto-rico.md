@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 583</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/puerto-rico.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 584</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;50k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;50k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/PR.json">JSON</a>
 
 </div>
 
@@ -297,31 +297,31 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/rschreijer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rschreijer/lutung"><b>rschreijer/lutung</b></a><br><sub>Lutung - A Java Mandrill API Connector</sub></td>
-<td align="right"><b>178</b></td>
-<td align="right">115</td>
-<td>Java</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><img src="https://github.com/gerardojbaez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gerardojbaez/laraplans"><b>gerardojbaez/laraplans</b></a><br><sub>SaaS style recurring plans for Laravel.</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">78</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><img src="https://github.com/EsotericSoftware.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EsotericSoftware/minlog"><b>EsotericSoftware/minlog</b></a><br><sub>Minimal overhead Java logging</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">33</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><img src="https://github.com/blimpllc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blimpllc/django-websocket-request"><b>blimpllc/django-websocket-request</b></a><br><sub>Support for Django&#39;s request/response lifecycle to automatically handle WebSocket messages.</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">9</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><img src="https://github.com/rschreijer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rschreijer/lutung"><b>rschreijer/lutung</b></a><br><sub>Lutung - A Java Mandrill API Connector</sub></td>
+<td align="right"><b>177</b></td>
+<td align="right">115</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">44</td>
@@ -742,7 +742,7 @@
 | HTML | 3 | █▌ | 6.9k | #1 <a href="https://github.com/EsotericSoftware/kryo">EsotericSoftware/kryo</a> |
 | TypeScript | 3 | █▌ | 4.9k | #3 <a href="https://github.com/sodiray/radash">sodiray/radash</a> |
 | Ruby | 3 | █▌ | 755 | #20 <a href="https://github.com/darkoperator/Metasploit-Plugins">darkoperator/Metasploit-Plugins</a> |
-| PHP | 3 | █▌ | 309 | #41 <a href="https://github.com/gerardojbaez/laraplans">gerardojbaez/laraplans</a> |
+| PHP | 3 | █▌ | 309 | #40 <a href="https://github.com/gerardojbaez/laraplans">gerardojbaez/laraplans</a> |
 | CoffeeScript | 2 | █ | 782 | #12 <a href="https://github.com/elving/swag">elving/swag</a> |
 | Jupyter Notebook | 2 | █ | 207 | #47 <a href="https://github.com/vermouth1992/drl-portfolio-management">vermouth1992/drl-portfolio-management</a> |
 | Clojure | 2 | █ | 145 | #68 <a href="https://github.com/pkpkpk/cljs-node-io">pkpkpk/cljs-node-io</a> |

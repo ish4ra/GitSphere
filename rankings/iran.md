@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 958</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/iran.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/iran.md">🔥<br><sub>Contributors</sub><br><sub>🟡 963</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><img src="https://github.com/ghost1372.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ghost1372/DevWinUI"><b>ghost1372/DevWinUI</b></a><br><sub>DevWinUI is a collection of useful classes, controls, styles, and codes for WinUI 3. Create a WinUI app in less than a…</sub></td>
+<td align="right"><b>356</b></td>
+<td align="right">38</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><img src="https://github.com/kavaan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kavaan/awesome-clean-code-projects-across-languages-and-framework"><b>kavaan/awesome-clean-code-projects-across-languages-and-framework</b></a><br><sub>Explore a curated list of awesome clean code projects across various programming languages and frameworks. Perfect for…</sub></td>
 <td align="right"><b>354</b></td>
 <td align="right">70</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/ircfspace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ircfspace/teleMirror"><b>ircfspace/teleMirror</b></a><br><sub>A simple desktop client for viewing Telegram channels, specifically designed for complex filtering environments like Ir…</sub></td>
-<td align="right"><b>353</b></td>
-<td align="right">59</td>
-<td>JavaScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,8 +733,8 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 15 | ████████ | 26k | #2 <a href="https://github.com/MatrixTM/MHDDoS">MatrixTM/MHDDoS</a> |
-| C# | 11 | █████▉ | 8.7k | #8 <a href="https://github.com/bezzad/Downloader">bezzad/Downloader</a> |
-| JavaScript | 10 | █████▍ | 8.7k | #5 <a href="https://github.com/IRNova/NovaWorker">IRNova/NovaWorker</a> |
+| C# | 12 | ██████▍ | 9.0k | #8 <a href="https://github.com/bezzad/Downloader">bezzad/Downloader</a> |
+| JavaScript | 9 | ████▊ | 8.3k | #5 <a href="https://github.com/IRNova/NovaWorker">IRNova/NovaWorker</a> |
 | TypeScript | 9 | ████▊ | 5.4k | #10 <a href="https://github.com/vfarid/v2ray-worker">vfarid/v2ray-worker</a> |
 | PHP | 9 | ████▊ | 5.0k | #21 <a href="https://github.com/shetabit/payment">shetabit/payment</a> |
 | No language detected | 8 | ████▎ | 19k | #3 <a href="https://github.com/rzashakeri/beautify-github-profile">rzashakeri/beautify-github-profile</a> |
@@ -760,7 +760,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 353 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 354 stars; 150 attributed candidates are tracked.
 - 96 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

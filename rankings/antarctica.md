@@ -467,7 +467,7 @@
 <td align="right">64</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/bazzite-arch"><b>ublue-os/bazzite-arch</b></a> <sub>archived</sub><br><sub>A ready-to-game Arch Linux based OCI designed for use exclusively in distrobox.</sub></td>
 <td align="right"><b>176</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td>Dockerfile</td>
 </tr>
 <tr>

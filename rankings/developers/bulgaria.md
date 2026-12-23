@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 948</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Taner940706"><img src="https://avatars.githubusercontent.com/u/59261346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taner940706"><b>Taner Ismail</b></a><br><sub>&#64;Taner940706</sub></td>
-<td align="right"><b>398</b></td>
+<td align="right"><b>396</b></td>
 <td align="right">30</td>
 <td><sub>Varna, Bulgaria</sub></td>
 </tr>
@@ -311,22 +311,22 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/NikolaRHristov"><img src="https://avatars.githubusercontent.com/u/90222871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikolaRHristov"><b>Nikola Hristov</b></a><br><sub>&#64;NikolaRHristov</sub></td>
-<td align="right"><b>361</b></td>
-<td align="right">68</td>
-<td><sub>Sofia, Bulgaria</sub></td>
-</tr>
-<tr>
-<td align="right">43</td>
 <td><a href="https://github.com/alexmehandzhiyska"><img src="https://avatars.githubusercontent.com/u/73063309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexmehandzhiyska"><b>Alexandrina Mehandzhiyska</b></a><br><sub>&#64;alexmehandzhiyska</sub></td>
 <td align="right"><b>361</b></td>
 <td align="right">41</td>
 <td><sub>Blagoevgrad, Bulgaria</sub></td>
 </tr>
 <tr>
+<td align="right">43</td>
+<td><a href="https://github.com/NikolaRHristov"><img src="https://avatars.githubusercontent.com/u/90222871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NikolaRHristov"><b>Nikola Hristov</b></a><br><sub>&#64;NikolaRHristov</sub></td>
+<td align="right"><b>360</b></td>
+<td align="right">68</td>
+<td><sub>Sofia, Bulgaria</sub></td>
+</tr>
+<tr>
 <td align="right">44</td>
 <td><a href="https://github.com/ivo0509"><img src="https://avatars.githubusercontent.com/u/55908650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivo0509"><b>Ivan Yordanov</b></a><br><sub>&#64;ivo0509</sub></td>
-<td align="right"><b>358</b></td>
+<td align="right"><b>356</b></td>
 <td align="right">28</td>
 <td><sub>Plovdiv,Bulgaria</sub></td>
 </tr>
@@ -1673,7 +1673,7 @@
 | Veliko Tarnovo | 6 | ▏ | #51 <a href="https://github.com/martin-g">&#64;martin-g</a> |
 | Ruse | 6 | ▏ | #218 <a href="https://github.com/ZoranNikolov">&#64;ZoranNikolov</a> |
 | Sliven | 5 | ▏ | #25 <a href="https://github.com/bobeff">&#64;bobeff</a> |
-| Blagoevgrad | 4 | ▏ | #43 <a href="https://github.com/alexmehandzhiyska">&#64;alexmehandzhiyska</a> |
+| Blagoevgrad | 4 | ▏ | #42 <a href="https://github.com/alexmehandzhiyska">&#64;alexmehandzhiyska</a> |
 | Sofia Bulgaria | 4 | ▏ | #119 <a href="https://github.com/Ivaylo-Bachvarov">&#64;Ivaylo-Bachvarov</a> |
 | Pleven | 3 | ▏ | #81 <a href="https://github.com/GoNZooo">&#64;GoNZooo</a> |
 

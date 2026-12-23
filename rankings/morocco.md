@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 910</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/morocco.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/morocco.md">🔥<br><sub>Contributors</sub><br><sub>🟡 912</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><img src="https://github.com/khaouitiabdelhakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khaouitiabdelhakim/Gmail-Creation-Automation-Python"><b>khaouitiabdelhakim/Gmail-Creation-Automation-Python</b></a><br><sub>This script allows you to automate the creation of Gmail accounts using the Selenium automation framework with the Chro…</sub></td>
 <td align="right"><b>354</b></td>
-<td align="right">103</td>
+<td align="right">105</td>
 <td>Python</td>
 </tr>
 <tr>

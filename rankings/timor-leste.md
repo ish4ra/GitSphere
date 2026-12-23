@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;493 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;492 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TL.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/Akokonunes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Akokonunes/Private-Nuclei-Templates"><b>Akokonunes/Private-Nuclei-Templates</b></a></td>
-<td align="right"><b>182</b></td>
+<td align="right"><b>181</b></td>
 <td align="right">48</td>
 <td>—</td>
 </tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 19 | ████████ | 27 | #8 <a href="https://github.com/Noro18/neuro-traffic-v2">Noro18/neuro-traffic-v2</a> |
-| No language detected | 17 | ███████▏ | 211 | #1 <a href="https://github.com/Akokonunes/Private-Nuclei-Templates">Akokonunes/Private-Nuclei-Templates</a> |
+| No language detected | 17 | ███████▏ | 210 | #1 <a href="https://github.com/Akokonunes/Private-Nuclei-Templates">Akokonunes/Private-Nuclei-Templates</a> |
 | HTML | 11 | ████▋ | 14 | #34 <a href="https://github.com/ajitonelsonn/tutorial_django">ajitonelsonn/tutorial&#95;django</a> |
 | TypeScript | 10 | ████▎ | 20 | #15 <a href="https://github.com/ajitonelsonn/plant-identifier">ajitonelsonn/plant-identifier</a> |
 | PHP | 7 | ███ | 18 | #5 <a href="https://github.com/xfitu/adfsfederationPHPweb">xfitu/adfsfederationPHPweb</a> |

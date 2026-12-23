@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 837</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 841</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -221,8 +221,8 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/BracoZS"><img src="https://avatars.githubusercontent.com/u/100613002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BracoZS"><b>BracoZS</b></a><br><sub>&#64;BracoZS</sub></td>
-<td align="right"><b>419</b></td>
-<td align="right">32</td>
+<td align="right"><b>414</b></td>
+<td align="right">33</td>
 <td><sub>Peru</sub></td>
 </tr>
 <tr>
@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/marco-soria"><img src="https://avatars.githubusercontent.com/u/138739751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marco-soria"><b>Marco Soria</b></a><br><sub>&#64;marco-soria</sub></td>
-<td align="right"><b>381</b></td>
+<td align="right"><b>379</b></td>
 <td align="right">225</td>
 <td><sub>Huancayo, Peru</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/jhondevcode"><img src="https://avatars.githubusercontent.com/u/74926296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhondevcode"><b>Jhon Fernandez</b></a><br><sub>&#64;jhondevcode</sub></td>
-<td align="right"><b>371</b></td>
+<td align="right"><b>368</b></td>
 <td align="right">39</td>
 <td><sub>Perú</sub></td>
 </tr>

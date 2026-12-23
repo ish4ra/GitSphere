@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 586</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/macao.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/macao.md">🔥<br><sub>Contributors</sub><br><sub>🟡 588</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -101,7 +101,7 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Awesome-Virtual-Cell"><b>Boom5426/Awesome-Virtual-Cell</b></a><br><sub>Awesome-AI-Virtual-Cell: papers, datasets, benchmarks, talks, and community resources for AIVC</sub></td>
+<td><img src="https://github.com/Boom5426.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Boom5426/Awesome-Virtual-Cell"><b>Boom5426/Awesome-Virtual-Cell</b></a><br><sub>🧬 Awesome AI Virtual Cell (AIVC): 1,000+ curated papers, datasets, benchmarks, challenges and talks on virtual cells,…</sub></td>
 <td align="right"><b>350</b></td>
 <td align="right">32</td>
 <td>HTML</td>

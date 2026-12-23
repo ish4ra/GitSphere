@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><a href="https://github.com/frederikme"><img src="https://avatars.githubusercontent.com/u/60892381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frederikme"><b>Frederik</b></a><br><sub>&#64;frederikme</sub></td>
 <td align="right"><b>360</b></td>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><sub>Leuven, Belgium</sub></td>
 </tr>
 <tr>

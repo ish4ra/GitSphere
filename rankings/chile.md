@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/chile.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 926</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/misobadev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/misobadev/neostation-frontend"><b>misobadev/neostation-frontend</b></a><br><sub>The Multiplatform Emulation Frontend.</sub></td>
-<td align="right"><b>346</b></td>
+<td align="right"><b>347</b></td>
 <td align="right">59</td>
 <td>Dart</td>
 </tr>
@@ -752,7 +752,7 @@
 | PowerShell | 1 | ▋ | 579 | #43 <a href="https://github.com/iiroak/Kindle-Filler-Disk">iiroak/Kindle-Filler-Disk</a> |
 | CoffeeScript | 1 | ▋ | 426 | #55 <a href="https://github.com/slara/generator-reveal">slara/generator-reveal</a> |
 | Lua | 1 | ▋ | 353 | #68 <a href="https://github.com/oxfist/night-owl.nvim">oxfist/night-owl.nvim</a> |
-| Dart | 1 | ▋ | 346 | #71 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
+| Dart | 1 | ▋ | 347 | #71 <a href="https://github.com/misobadev/neostation-frontend">misobadev/neostation-frontend</a> |
 | Vue | 1 | ▋ | 343 | #73 <a href="https://github.com/felipeleivav/yboard">felipeleivav/yboard</a> |
 | Shell | 1 | ▋ | 291 | #85 <a href="https://github.com/diegoulloao/ioquake3-mac-install">diegoulloao/ioquake3-mac-install</a> |
 | TeX | 1 | ▋ | 272 | #94 <a href="https://github.com/dccuchile/CC6205">dccuchile/CC6205</a> |

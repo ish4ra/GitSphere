@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 653</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/malta.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 657</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/MarkCiliaVincenti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock"><b>MarkCiliaVincenti/AsyncKeyedLock</b></a><br><sub>An asynchronous .NET library that allows you to lock based on a key (keyed semaphores), limiting concurrent threads sha…</sub></td>
-<td align="right"><b>350</b></td>
+<td align="right"><b>351</b></td>
 <td align="right">19</td>
 <td>C#</td>
 </tr>
@@ -744,7 +744,7 @@
 | Rust | 3 | █▌ | 746 | #6 <a href="https://github.com/crabnebula-dev/cargo-packager">crabnebula-dev/cargo-packager</a> |
 | Java | 3 | █▌ | 368 | #48 <a href="https://github.com/xiaocong/android-uiautomator-server">xiaocong/android-uiautomator-server</a> |
 | Haxe | 2 | █ | 484 | #15 <a href="https://github.com/ianharrigan/haxeui">ianharrigan/haxeui</a> |
-| C# | 2 | █ | 458 | #17 <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock">MarkCiliaVincenti/AsyncKeyedLock</a> |
+| C# | 2 | █ | 459 | #17 <a href="https://github.com/MarkCiliaVincenti/AsyncKeyedLock">MarkCiliaVincenti/AsyncKeyedLock</a> |
 | Go | 2 | █ | 252 | #49 <a href="https://github.com/scalytics/kafSIEM">scalytics/kafSIEM</a> |
 | CSS | 1 | ▌ | 749 | #4 <a href="https://github.com/ripienaar/gdash">ripienaar/gdash</a> |
 | Dockerfile | 1 | ▌ | 287 | #20 <a href="https://github.com/CM2Walki/steamcmd">CM2Walki/steamcmd</a> |

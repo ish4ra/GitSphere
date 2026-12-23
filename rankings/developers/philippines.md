@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 940</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 942</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -396,14 +396,14 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/bonezegei"><img src="https://avatars.githubusercontent.com/u/93502321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bonezegei"><b>Bonezegei</b></a><br><sub>&#64;bonezegei</sub></td>
-<td align="right"><b>427</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">123</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/vmejia7374"><img src="https://avatars.githubusercontent.com/u/174752211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vmejia7374"><b>webking0123</b></a><br><sub>&#64;vmejia7374</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>414</b></td>
 <td align="right">28</td>
 <td><sub>Quezon City</sub></td>
 </tr>
@@ -423,45 +423,45 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/mjoshua97241"><img src="https://avatars.githubusercontent.com/u/35626744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjoshua97241"><b>Michael Joshua Vargas</b></a><br><sub>&#64;mjoshua97241</sub></td>
-<td align="right"><b>387</b></td>
-<td align="right">38</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/constROD"><img src="https://avatars.githubusercontent.com/u/60320390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/constROD"><b>Rodrick Alcantara</b></a><br><sub>&#64;constROD</sub></td>
-<td align="right"><b>385</b></td>
+<td align="right"><b>386</b></td>
 <td align="right">13</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
-<td><a href="https://github.com/mart-anthony-stark"><img src="https://avatars.githubusercontent.com/u/69393826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mart-anthony-stark"><b>Mart Salazar</b></a><br><sub>&#64;mart-anthony-stark</sub></td>
+<td align="right">59</td>
+<td><a href="https://github.com/mjoshua97241"><img src="https://avatars.githubusercontent.com/u/35626744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mjoshua97241"><b>Michael Joshua Vargas</b></a><br><sub>&#64;mjoshua97241</sub></td>
 <td align="right"><b>384</b></td>
-<td align="right">228</td>
+<td align="right">38</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/lucifron28"><img src="https://avatars.githubusercontent.com/u/151751739?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucifron28"><b>Ron Vincent Cada</b></a><br><sub>&#64;lucifron28</sub></td>
-<td align="right"><b>382</b></td>
+<td align="right"><b>380</b></td>
 <td align="right">104</td>
 <td><sub>Lucena - Quezon Province, Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
-<td><a href="https://github.com/jhedmendoza"><img src="https://avatars.githubusercontent.com/u/26216425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhedmendoza"><b>jhedmendoza</b></a><br><sub>&#64;jhedmendoza</sub></td>
-<td align="right"><b>380</b></td>
-<td align="right">12</td>
+<td align="right">61</td>
+<td><a href="https://github.com/mart-anthony-stark"><img src="https://avatars.githubusercontent.com/u/69393826?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mart-anthony-stark"><b>Mart Salazar</b></a><br><sub>&#64;mart-anthony-stark</sub></td>
+<td align="right"><b>379</b></td>
+<td align="right">228</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/ivanceras"><img src="https://avatars.githubusercontent.com/u/7972655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanceras"><b>Jovansonlee Cesar</b></a><br><sub>&#64;ivanceras</sub></td>
 <td align="right"><b>378</b></td>
 <td align="right">181</td>
 <td><sub>Cebu, Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
+<td><a href="https://github.com/jhedmendoza"><img src="https://avatars.githubusercontent.com/u/26216425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jhedmendoza"><b>jhedmendoza</b></a><br><sub>&#64;jhedmendoza</sub></td>
+<td align="right"><b>377</b></td>
+<td align="right">12</td>
+<td><sub>Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">64</td>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/erafaelmanuel"><img src="https://avatars.githubusercontent.com/u/29855143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erafaelmanuel"><b>Rafael Manuel</b></a><br><sub>&#64;erafaelmanuel</sub></td>
-<td align="right"><b>365</b></td>
+<td align="right"><b>364</b></td>
 <td align="right">33</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Manila | 106 | ████████ | #1 <a href="https://github.com/zshaian">&#64;zshaian</a> |
-| Cebu | 35 | ██▋ | #63 <a href="https://github.com/ivanceras">&#64;ivanceras</a> |
+| Cebu | 35 | ██▋ | #62 <a href="https://github.com/ivanceras">&#64;ivanceras</a> |
 | Davao City | 23 | █▊ | #69 <a href="https://github.com/nedpals">&#64;nedpals</a> |
 | Metro Manila | 20 | █▌ | #15 <a href="https://github.com/macalinao">&#64;macalinao</a> |
 | Cebu City | 19 | █▍ | #12 <a href="https://github.com/joebertcerezo">&#64;joebertcerezo</a> |

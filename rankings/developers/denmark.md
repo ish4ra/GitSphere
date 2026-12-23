@@ -549,24 +549,24 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/Daniele-Cangi"><img src="https://avatars.githubusercontent.com/u/217463740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniele-Cangi"><b>DaC</b></a><br><sub>&#64;Daniele-Cangi</sub></td>
+<td><a href="https://github.com/kasperisager"><img src="https://avatars.githubusercontent.com/u/1174718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasperisager"><b>Kasper Isager Dalsgarð</b></a><br><sub>&#64;kasperisager</sub></td>
 <td align="right"><b>409</b></td>
-<td align="right">32</td>
+<td align="right">5</td>
 <td><sub>Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/kasperisager"><img src="https://avatars.githubusercontent.com/u/1174718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kasperisager"><b>Kasper Isager Dalsgarð</b></a><br><sub>&#64;kasperisager</sub></td>
-<td align="right"><b>409</b></td>
-<td align="right">4</td>
-<td><sub>Denmark</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/Munter"><img src="https://avatars.githubusercontent.com/u/331790?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Munter"><b>Peter Müller</b></a><br><sub>&#64;Munter</sub></td>
 <td align="right"><b>407</b></td>
 <td align="right">280</td>
 <td><sub>Copenhagen, Denmark</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/Daniele-Cangi"><img src="https://avatars.githubusercontent.com/u/217463740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Daniele-Cangi"><b>DaC</b></a><br><sub>&#64;Daniele-Cangi</sub></td>
+<td align="right"><b>407</b></td>
+<td align="right">32</td>
+<td><sub>Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -634,7 +634,7 @@
 <tr>
 <td align="right">88</td>
 <td><a href="https://github.com/andreasnoack"><img src="https://avatars.githubusercontent.com/u/505001?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andreasnoack"><b>Andreas Noack</b></a><br><sub>&#64;andreasnoack</sub></td>
-<td align="right"><b>361</b></td>
+<td align="right"><b>362</b></td>
 <td align="right">161</td>
 <td><sub>København, Danmark</sub></td>
 </tr>
@@ -813,10 +813,10 @@
 | 179 | [Duarte O.Carmo](https://github.com/duarteocarmo) <sub>&#64;duarteocarmo</sub> | **209** | 131 | <sub>Copenhagen, Denmark</sub> |
 | 180 | [Carl Riis](https://github.com/carltheperson) <sub>&#64;carltheperson</sub> | **207** | 46 | <sub>Copenhagen</sub> |
 | 181 | [Mads Hartmann](https://github.com/mads-hartmann) <sub>&#64;mads-hartmann</sub> | **206** | 103 | <sub>Denmark</sub> |
-| 182 | [Peter Brinck](https://github.com/peterbrinck) <sub>&#64;peterbrinck</sub> | **205** | 30 | <sub>Denmark</sub> |
-| 183 | [Behzad Motaghi](https://github.com/Motaghi) <sub>&#64;Motaghi</sub> | **205** | 27 | <sub>Vejle, Denmark</sub> |
-| 184 | [Mark Topper](https://github.com/marktopper) <sub>&#64;marktopper</sub> | **204** | 213 | <sub>Denmark / Copenhagen</sub> |
-| 185 | [Tobias Baunbæk Christensen](https://github.com/freeall) <sub>&#64;freeall</sub> | **204** | 95 | <sub>Copenhagen, Denmark</sub> |
+| 182 | [Tobias Baunbæk Christensen](https://github.com/freeall) <sub>&#64;freeall</sub> | **205** | 95 | <sub>Copenhagen, Denmark</sub> |
+| 183 | [Peter Brinck](https://github.com/peterbrinck) <sub>&#64;peterbrinck</sub> | **205** | 30 | <sub>Denmark</sub> |
+| 184 | [Behzad Motaghi](https://github.com/Motaghi) <sub>&#64;Motaghi</sub> | **205** | 27 | <sub>Vejle, Denmark</sub> |
+| 185 | [Mark Topper](https://github.com/marktopper) <sub>&#64;marktopper</sub> | **204** | 213 | <sub>Denmark / Copenhagen</sub> |
 | 186 | [Ali Reza Khazali](https://github.com/khazali) <sub>&#64;khazali</sub> | **204** | 23 | <sub>Copenhagen, Denmark</sub> |
 | 187 | [Apoorva Joshi](https://github.com/ApoorvaJ) <sub>&#64;ApoorvaJ</sub> | **204** | 14 | <sub>Copenhagen</sub> |
 | 188 | [Differential Machine Learning by Brian…](https://github.com/differential-machine-learning) <sub>&#64;differential-machine-learning</sub> | **203** | 2 | <sub>Copenhagen</sub> |
@@ -1678,7 +1678,7 @@
 | Kgs. Lyngby | 4 | ▏ | #330 <a href="https://github.com/zerothi">&#64;zerothi</a> |
 | Silkeborg | 4 | ▏ | #567 <a href="https://github.com/MortenGregersen">&#64;MortenGregersen</a> |
 | Danmark | 3 | ▏ | #153 <a href="https://github.com/scopesfromdenmarkv2">&#64;scopesfromdenmarkv2</a> |
-| Vejle | 3 | ▏ | #183 <a href="https://github.com/Motaghi">&#64;Motaghi</a> |
+| Vejle | 3 | ▏ | #184 <a href="https://github.com/Motaghi">&#64;Motaghi</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

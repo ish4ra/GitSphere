@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 939</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -487,7 +487,7 @@
 <tr>
 <td align="right">67</td>
 <td><img src="https://github.com/manulthanura.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manulthanura/Positivus"><b>manulthanura/Positivus</b></a><br><sub>A stunning and versatile Astro theme designed for digital marketing agencies.</sub></td>
-<td align="right"><b>347</b></td>
+<td align="right"><b>348</b></td>
 <td align="right">105</td>
 <td>Astro</td>
 </tr>
@@ -752,7 +752,7 @@
 | Rust | 1 | ▎ | 993 | #16 <a href="https://github.com/mhdzumair/MediaFusion">mhdzumair/MediaFusion</a> |
 | Objective-C++ | 1 | ▎ | 979 | #17 <a href="https://github.com/thusvill/LiveWallpaperMacOS">thusvill/LiveWallpaperMacOS</a> |
 | Verilog | 1 | ▎ | 378 | #61 <a href="https://github.com/viduraakalanka/HDL-Bits-Solutions">viduraakalanka/HDL-Bits-Solutions</a> |
-| Astro | 1 | ▎ | 347 | #67 <a href="https://github.com/manulthanura/Positivus">manulthanura/Positivus</a> |
+| Astro | 1 | ▎ | 348 | #67 <a href="https://github.com/manulthanura/Positivus">manulthanura/Positivus</a> |
 | Dart | 1 | ▎ | 309 | #70 <a href="https://github.com/Sameera-Perera/Flutter-TDD-Clean-Architecture-E-Commerce-App">Sameera-Perera/Flutter-TDD-Clean-Archit…</a> |
 | Blade | 1 | ▎ | 230 | #98 <a href="https://github.com/dasundev/livewire-dropzone">dasundev/livewire-dropzone</a> |
 

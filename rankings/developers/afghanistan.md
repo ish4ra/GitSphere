@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 859</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 861</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/SanaTameem"><img src="https://avatars.githubusercontent.com/u/71990110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SanaTameem"><b>Sana Tameem</b></a><br><sub>&#64;SanaTameem</sub></td>
-<td align="right"><b>428</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">58</td>
 <td><sub>Kabul-Afghanistan</sub></td>
 </tr>
@@ -733,11 +733,11 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 101 | [Zainab Sadat](https://github.com/Zainab1sadat) <sub>&#64;Zainab1sadat</sub> | **45** | 23 | <sub>Herat, Afghanistan</sub> |
-| 102 | [Ehsan Azizi](https://github.com/esnz) <sub>&#64;esnz</sub> | **45** | 11 | <sub>Herat, Afghanistan</sub> |
-| 103 | [Rizwanullah Haidari](https://github.com/rizwan-hai) <sub>&#64;rizwan-hai</sub> | **45** | 10 | <sub>Kabul/afghanistan</sub> |
-| 104 | [Mohammad Ehsan Ehrari](https://github.com/EhsanEhrari) <sub>&#64;EhsanEhrari</sub> | **44** | 84 | <sub>Herat Afghanistan</sub> |
-| 105 | [Ahmadullah Mukhlis](https://github.com/ahmadullahmukhlis) <sub>&#64;ahmadullahmukhlis</sub> | **44** | 29 | <sub>Kabul, Afghanistan</sub> |
-| 106 | [A L I](https://github.com/alihussainzada) <sub>&#64;alihussainzada</sub> | **44** | 17 | <sub>Afghanistan</sub> |
+| 102 | [A L I](https://github.com/alihussainzada) <sub>&#64;alihussainzada</sub> | **45** | 17 | <sub>Afghanistan</sub> |
+| 103 | [Ehsan Azizi](https://github.com/esnz) <sub>&#64;esnz</sub> | **45** | 11 | <sub>Herat, Afghanistan</sub> |
+| 104 | [Rizwanullah Haidari](https://github.com/rizwan-hai) <sub>&#64;rizwan-hai</sub> | **45** | 10 | <sub>Kabul/afghanistan</sub> |
+| 105 | [Mohammad Ehsan Ehrari](https://github.com/EhsanEhrari) <sub>&#64;EhsanEhrari</sub> | **44** | 84 | <sub>Herat Afghanistan</sub> |
+| 106 | [Ahmadullah Mukhlis](https://github.com/ahmadullahmukhlis) <sub>&#64;ahmadullahmukhlis</sub> | **44** | 29 | <sub>Kabul, Afghanistan</sub> |
 | 107 | [Ali Sajad Ahmadi](https://github.com/alisajad001) <sub>&#64;alisajad001</sub> | **44** | 12 | <sub>Kabul, Afghanistan</sub> |
 | 108 | [Abdul Basit Ahmadzai](https://github.com/basit-ahmadzai) <sub>&#64;basit-ahmadzai</sub> | **44** | 5 | <sub>Kabul,Afghanistan</sub> |
 | 109 | [Dev pro](https://github.com/devpro0313) <sub>&#64;devpro0313</sub> | **44** | 1 | <sub>Afghanistan</sub> |

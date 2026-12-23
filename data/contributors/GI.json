@@ -5,7 +5,7 @@
 "country": {"code":"GI","name":"Gibraltar","slug":"gibraltar"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":273,"measuredAccounts":273,"measurementBacklog":0,"window":{"from":"2025-12-20T05:00:00Z","to":"2026-12-20T05:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":7,"terms":14,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":273,"measuredAccounts":273,"measurementBacklog":0,"window":{"from":"2025-12-20T05:00:00Z","to":"2026-12-20T05:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":10,"terms":14,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ5OTIy","login":"miohtama","name":"Mikko Ohtamaa","url":"https://github.com/miohtama","avatarUrl":"https://avatars.githubusercontent.com/u/49922?s=80&v=4","followers":571,"publicRepos":356,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23","contributions":{"public":6363,"commits":4086,"pullRequests":2234,"reviews":7,"issues":33,"repositories":3,"windowFrom":"2025-12-20T05:00:00Z","windowTo":"2026-12-20T05:00:00Z","measuredOn":"2026-12-20"}},
   {"rank":2,"id":"MDQ6VXNlcjMzMTc=","login":"Industrial","name":"Tom Wieland","url":"https://github.com/Industrial","avatarUrl":"https://avatars.githubusercontent.com/u/3317?s=80&v=4","followers":69,"publicRepos":93,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23","contributions":{"public":4550,"commits":2979,"pullRequests":807,"reviews":1,"issues":750,"repositories":13,"windowFrom":"2025-12-20T06:00:00Z","windowTo":"2026-12-20T06:00:00Z","measuredOn":"2026-12-20"}},
@@ -86,8 +86,8 @@
   {"rank":77,"id":"U_kgDOEFJxFg","login":"thatsitmedia","name":"Thats It Media","url":"https://github.com/thatsitmedia","avatarUrl":"https://avatars.githubusercontent.com/u/273838358?s=80&v=4","followers":0,"publicRepos":0,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-16T17:00:00Z","windowTo":"2026-12-16T17:00:00Z","measuredOn":"2026-12-16"}},
   {"rank":78,"id":"U_kgDOEnnYyA","login":"tysouniscore","name":"Tỷ số trực tuyến Uniscore","url":"https://github.com/tysouniscore","avatarUrl":"https://avatars.githubusercontent.com/u/309975240?s=80&v=4","followers":0,"publicRepos":0,"location":"Phòng 2, số 260 đường Main, GX11 1AA, Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":0,"windowFrom":"2025-12-16T23:00:00Z","windowTo":"2026-12-16T23:00:00Z","measuredOn":"2026-12-17"}}
 ],
-"contentHash": "8958a42ba15f88bf",
-"updatedAt": "2026-12-23T09:51:05.034Z",
+"contentHash": "de7acfb348783aab",
+"updatedAt": "2026-12-23T11:55:53.555Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T09:51:05.034Z"
+"generatedAt": "2026-12-23T11:55:53.555Z"
 }

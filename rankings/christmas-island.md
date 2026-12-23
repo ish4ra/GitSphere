@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><img src="https://github.com/celtrix-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/celtrix-os/Celtrix"><b>celtrix-os/Celtrix</b></a><br><sub>Set up your web app first. Then build it with AI.</sub></td>
-<td align="right"><b>175</b></td>
-<td align="right">81</td>
+<td align="right"><b>176</b></td>
+<td align="right">83</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 18 | ████████ | 34 | #9 <a href="https://github.com/BiteTheDDDDt/Blog-Collection">BiteTheDDDDt/Blog-Collection</a> |
-| JavaScript | 10 | ████▌ | 188 | #4 <a href="https://github.com/celtrix-os/Celtrix">celtrix-os/Celtrix</a> |
+| JavaScript | 10 | ████▌ | 189 | #4 <a href="https://github.com/celtrix-os/Celtrix">celtrix-os/Celtrix</a> |
 | Java | 10 | ████▌ | 21 | #15 <a href="https://github.com/SleekCC/leaked-builds">SleekCC/leaked-builds</a> |
 | TypeScript | 10 | ████▌ | 14 | #14 <a href="https://github.com/packd-core/packs-hackathon">packd-core/packs-hackathon</a> |
 | Python | 9 | ████ | 17 | #13 <a href="https://github.com/BiteTheDDDDt/LysBot">BiteTheDDDDt/LysBot</a> |

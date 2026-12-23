@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 800</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/creative-director-skill"><b>smixs/creative-director-skill</b></a><br><sub>World-class creative director in a skill. Methodology-driven ideation (SIT, TRIZ, Lateral Thinking, bisociation) + a Ca…</sub></td>
-<td align="right"><b>365</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">80</td>
 <td>Python</td>
 </tr>
@@ -318,23 +318,23 @@
 </tr>
 <tr>
 <td align="right">43</td>
+<td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">40</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">44</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/osint-skill"><b>smixs/osint-skill</b></a><br><sub>OSINT Skill for AI agents (Claude Code, OpenClaw, Codex, OpenCode) — from a name to a scored dossier with psychoprofile…</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">18</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/shrubb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shrubb/latent-pose-reenactment"><b>shrubb/latent-pose-reenactment</b></a><br><sub>The authors&#39; implementation of the &quot;Neural Head Reenactment with Latent Pose Descriptors&quot; (CVPR 2020) paper.</sub></td>
 <td align="right"><b>181</b></td>
 <td align="right">35</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
-<td align="right"><b>180</b></td>
-<td align="right">40</td>
 <td>Python</td>
 </tr>
 <tr>

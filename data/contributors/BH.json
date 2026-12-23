@@ -5,7 +5,7 @@
 "country": {"code":"BH","name":"Bahrain","slug":"bahrain"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","discoveredAccounts":1302,"measuredAccounts":1185,"measurementBacklog":117,"window":{"from":"2025-12-20T11:00:00Z","to":"2026-12-20T11:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":18,"unresolved":0}},
+"coverage": {"basis":"partial","discoveredAccounts":1302,"measuredAccounts":1190,"measurementBacklog":112,"window":{"from":"2025-12-20T11:00:00Z","to":"2026-12-20T11:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":18,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjc5NzkzMTIw","login":"emadprograms","name":"Hamza Arshad Alam","url":"https://github.com/emadprograms","avatarUrl":"https://avatars.githubusercontent.com/u/79793120?s=80&v=4","followers":2,"publicRepos":22,"location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-20","contributions":{"public":6577,"commits":6484,"pullRequests":80,"reviews":0,"issues":0,"repositories":13,"windowFrom":"2025-12-20T11:00:00Z","windowTo":"2026-12-20T11:00:00Z","measuredOn":"2026-12-20"}},
   {"rank":2,"id":"MDQ6VXNlcjE3NjE3Nzk=","login":"fairbird","name":"RAED","url":"https://github.com/fairbird","avatarUrl":"https://avatars.githubusercontent.com/u/1761779?s=80&v=4","followers":120,"publicRepos":34,"location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23","contributions":{"public":4989,"commits":4910,"pullRequests":75,"reviews":0,"issues":0,"repositories":4,"windowFrom":"2025-12-15T11:00:00Z","windowTo":"2026-12-15T11:00:00Z","measuredOn":"2026-12-15"}},
@@ -707,8 +707,8 @@
   {"rank":698,"id":"U_kgDOBnKIXg","login":"thawadioo","name":"mohamed althawadi","url":"https://github.com/thawadioo","avatarUrl":"https://avatars.githubusercontent.com/u/108169310?s=80&v=4","followers":0,"publicRepos":2,"location":"bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-22T13:00:00Z","windowTo":"2026-12-22T13:00:00Z","measuredOn":"2026-12-22"}},
   {"rank":699,"id":"U_kgDOBctijQ","login":"webme22","name":"WebMe","url":"https://github.com/webme22","avatarUrl":"https://avatars.githubusercontent.com/u/97215117?s=80&v=4","followers":0,"publicRepos":2,"location":"Bahrain","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22","contributions":{"public":1,"commits":0,"pullRequests":0,"reviews":0,"issues":0,"repositories":1,"windowFrom":"2025-12-22T13:00:00Z","windowTo":"2026-12-22T13:00:00Z","measuredOn":"2026-12-22"}}
 ],
-"contentHash": "d658a01cc3130004",
-"updatedAt": "2026-12-23T11:12:09.941Z",
+"contentHash": "3dfd7baf63b4ceb0",
+"updatedAt": "2026-12-23T11:55:53.555Z",
 "verifiedOn": "2026-12-09",
-"generatedAt": "2026-12-23T11:12:09.941Z"
+"generatedAt": "2026-12-23T11:55:53.555Z"
 }

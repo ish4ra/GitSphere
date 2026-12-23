@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 964</sub></a> |
+| <a href="../israel.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/israel.md">🔥<br><sub>Contributors</sub><br><sub>🟡 968</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/jondot"><img src="https://avatars.githubusercontent.com/u/83390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jondot"><b>Dotan J. Nahum</b></a><br><sub>&#64;jondot</sub></td>
-<td align="right"><b>1,705</b></td>
+<td align="right"><b>1,706</b></td>
 <td align="right">432</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/roman-shneer"><img src="https://avatars.githubusercontent.com/u/313599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/roman-shneer"><b>Roman Shneer</b></a><br><sub>&#64;roman-shneer</sub></td>
-<td align="right"><b>409</b></td>
-<td align="right">16</td>
+<td align="right"><b>408</b></td>
+<td align="right">17</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/thedrow"><img src="https://avatars.githubusercontent.com/u/48936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thedrow"><b>Omer Katz</b></a><br><sub>&#64;thedrow</sub></td>
-<td align="right"><b>367</b></td>
+<td align="right"><b>366</b></td>
 <td align="right">509</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -383,29 +383,29 @@
 <td align="right">52</td>
 <td><a href="https://github.com/alexlib"><img src="https://avatars.githubusercontent.com/u/747110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexlib"><b>Alex Liberzon</b></a><br><sub>&#64;alexlib</sub></td>
 <td align="right"><b>360</b></td>
-<td align="right">911</td>
+<td align="right">912</td>
 <td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/zsuraski"><img src="https://avatars.githubusercontent.com/u/2006098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zsuraski"><b>Zeev Suraski</b></a><br><sub>&#64;zsuraski</sub></td>
+<td><a href="https://github.com/hoodini"><img src="https://avatars.githubusercontent.com/u/48050809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoodini"><b>Yuval Avidani</b></a><br><sub>&#64;hoodini</sub></td>
 <td align="right"><b>354</b></td>
-<td align="right">6</td>
-<td><sub>Ramat Gan, Israel</sub></td>
+<td align="right">149</td>
+<td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/zsuraski"><img src="https://avatars.githubusercontent.com/u/2006098?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zsuraski"><b>Zeev Suraski</b></a><br><sub>&#64;zsuraski</sub></td>
+<td align="right"><b>354</b></td>
+<td align="right">7</td>
+<td><sub>Ramat Gan, Israel</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/mallowigi"><img src="https://avatars.githubusercontent.com/u/5015756?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mallowigi"><b>Elior Boukhobza</b></a><br><sub>&#64;mallowigi</sub></td>
 <td align="right"><b>353</b></td>
 <td align="right">96</td>
 <td><sub>Tel Aviv, IL</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
-<td><a href="https://github.com/hoodini"><img src="https://avatars.githubusercontent.com/u/48050809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hoodini"><b>Yuval Avidani</b></a><br><sub>&#64;hoodini</sub></td>
-<td align="right"><b>350</b></td>
-<td align="right">146</td>
-<td><sub>Israel</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
@@ -876,7 +876,7 @@
 | 242 | [Anatoliy](https://github.com/TheQmaks) <sub>&#64;TheQmaks</sub> | **109** | 50 | <sub>Israel</sub> |
 | 243 | [Rami Yushuvaev](https://github.com/ramiy) <sub>&#64;ramiy</sub> | **108** | 160 | <sub>Israel</sub> |
 | 244 | [Alexey Korolev](https://github.com/Pulimet) <sub>&#64;Pulimet</sub> | **108** | 77 | <sub>Israel</sub> |
-| 245 | [Matanya](https://github.com/matfish2) <sub>&#64;matfish2</sub> | **107** | 37 | <sub>Israel</sub> |
+| 245 | [Matanya](https://github.com/matfish2) <sub>&#64;matfish2</sub> | **108** | 37 | <sub>Israel</sub> |
 | 246 | [Adam Klein](https://github.com/adamkleingit) <sub>&#64;adamkleingit</sub> | **106** | 68 | <sub>Tel Aviv</sub> |
 | 247 | [Daniel Wroblewski](https://github.com/thecodester) <sub>&#64;thecodester</sub> | **106** | 44 | <sub>Raanana, Israel</sub> |
 | 248 | [Daniel Shemesh](https://github.com/DanielShemesh) <sub>&#64;DanielShemesh</sub> | **106** | 4 | <sub>Israel</sub> |
@@ -1672,7 +1672,7 @@
 | Haifa | 24 | █ | #128 <a href="https://github.com/Randl">&#64;Randl</a> |
 | Rehovot | 5 | ▎ | #403 <a href="https://github.com/alexcohn">&#64;alexcohn</a> |
 | Kfar Saba | 4 | ▏ | #29 <a href="https://github.com/goldshtn">&#64;goldshtn</a> |
-| Ramat Gan | 4 | ▏ | #53 <a href="https://github.com/zsuraski">&#64;zsuraski</a> |
+| Ramat Gan | 4 | ▏ | #54 <a href="https://github.com/zsuraski">&#64;zsuraski</a> |
 | Herzliya | 3 | ▏ | #26 <a href="https://github.com/avikivity">&#64;avikivity</a> |
 | Raanana | 3 | ▏ | #106 <a href="https://github.com/t0mer">&#64;t0mer</a> |
 | Tel Aviv-Yafo | 3 | ▏ | #362 <a href="https://github.com/hamatoyogi">&#64;hamatoyogi</a> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,464 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

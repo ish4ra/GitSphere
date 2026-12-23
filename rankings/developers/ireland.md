@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
-<td align="right"><b>425</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">57</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/mrfearless"><img src="https://avatars.githubusercontent.com/u/1768766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrfearless"><b>fearless</b></a><br><sub>&#64;mrfearless</sub></td>
 <td align="right"><b>377</b></td>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><sub>Drogheda, Ireland</sub></td>
 </tr>
 <tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

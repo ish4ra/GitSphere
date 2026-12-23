@@ -5,10 +5,10 @@
 "country": {"code":"CU","name":"Cuba","slug":"cuba"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1611,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":86,"terms":90,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":2,"candidates":1611,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":89,"terms":90,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjE3NzgyMDQ=","login":"apiad","name":"Alejandro Piad","url":"https://github.com/apiad","avatarUrl":"https://avatars.githubusercontent.com/u/1778204?s=80&v=4","followers":459,"publicRepos":80,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":2,"id":"MDQ6VXNlcjcyOTIyNDc3","login":"jr20xx","name":"José Ricardo","url":"https://github.com/jr20xx","avatarUrl":"https://avatars.githubusercontent.com/u/72922477?s=80&v=4","followers":398,"publicRepos":20,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
+  {"rank":2,"id":"MDQ6VXNlcjcyOTIyNDc3","login":"jr20xx","name":"José Ricardo","url":"https://github.com/jr20xx","avatarUrl":"https://avatars.githubusercontent.com/u/72922477?s=80&v=4","followers":396,"publicRepos":20,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":3,"id":"MDQ6VXNlcjc2NjQxNDg1","login":"GamerHack","name":null,"url":"https://github.com/GamerHack","avatarUrl":"https://avatars.githubusercontent.com/u/76641485?s=80&v=4","followers":259,"publicRepos":1,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":4,"id":"U_kgDOCRYR_Q","login":"SolAriass","name":"Sol Macarena Arias","url":"https://github.com/SolAriass","avatarUrl":"https://avatars.githubusercontent.com/u/152441341?s=80&v=4","followers":242,"publicRepos":6,"location":"Ramos Mejía, Buenos Aires","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-22"},
   {"rank":5,"id":"U_kgDOBsSEvA","login":"Aran-tm","name":"Aran","url":"https://github.com/Aran-tm","avatarUrl":"https://avatars.githubusercontent.com/u/113542332?s=80&v=4","followers":218,"publicRepos":32,"location":"Habana","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBeNTzg","login":"llastre","name":"Leo","url":"https://github.com/llastre","avatarUrl":"https://avatars.githubusercontent.com/u/98784206?s=80&v=4","followers":2,"publicRepos":1,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjcwNDUxODE4","login":"lustful-pavorus","name":null,"url":"https://github.com/lustful-pavorus","avatarUrl":"https://avatars.githubusercontent.com/u/70451818?s=80&v=4","followers":2,"publicRepos":1,"location":"Cuba","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "95f2a966cc279b25",
-"updatedAt": "2026-12-23T11:12:09.941Z",
+"contentHash": "25e40b46337d7e71",
+"updatedAt": "2026-12-23T11:55:53.555Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T11:12:09.941Z"
+"generatedAt": "2026-12-23T11:55:53.555Z"
 }

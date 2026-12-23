@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 779</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/AhmadHRai"><img src="https://avatars.githubusercontent.com/u/72130324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadHRai"><b>Ahmad Alrai</b></a><br><sub>&#64;AhmadHRai</sub></td>
-<td align="right"><b>413</b></td>
+<td align="right"><b>411</b></td>
 <td align="right">36</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/CS2487"><img src="https://avatars.githubusercontent.com/u/127134204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CS2487"><b>Farea AL-Dhela&#39;a</b></a><br><sub>&#64;CS2487</sub></td>
-<td align="right"><b>364</b></td>
+<td align="right"><b>360</b></td>
 <td align="right">48</td>
 <td><sub>Yemen, Sana’a,a</sub></td>
 </tr>
@@ -748,13 +748,13 @@
 | 114 | [Abdulrhman Obaid](https://github.com/3boodon) <sub>&#64;3boodon</sub> | **33** | 5 | <sub>Sana&#39;a, Yemen</sub> |
 | 115 | [Rawan Salem](https://github.com/rrawann) <sub>&#64;rrawann</sub> | **32** | 130 | <sub>Hadhramout - Yemen</sub> |
 | 116 | [Abdullah Alamodi](https://github.com/abdullahalamodi) <sub>&#64;abdullahalamodi</sub> | **32** | 88 | <sub>اليمن حضرموت</sub> |
-| 117 | [Zaher Thaifani](https://github.com/thaifanisalla) <sub>&#64;thaifanisalla</sub> | **32** | 8 | <sub>Yemen</sub> |
-| 118 | [Younis Dany &#124; يونس ضاعني](https://github.com/YounisDany) <sub>&#64;YounisDany</sub> | **31** | 172 | <sub>Yemen</sub> |
-| 119 | [Asma Kolaib](https://github.com/AsmaKolaib) <sub>&#64;AsmaKolaib</sub> | **31** | 153 | <sub>Yemen</sub> |
-| 120 | [Hayel Al-Faisali](https://github.com/hayelalfaisali) <sub>&#64;hayelalfaisali</sub> | **31** | 45 | <sub>Yemen</sub> |
-| 121 | [Nao](https://github.com/Nao-30) <sub>&#64;Nao-30</sub> | **31** | 20 | <sub>Yemen - Sana&#39;a</sub> |
-| 122 | [aiman abo-molik](https://github.com/Aiman20-eng) <sub>&#64;Aiman20-eng</sub> | **31** | 19 | <sub>Taiz Yemen</sub> |
-| 123 | [Nabeel Khalid Zawia](https://github.com/Nabeel-Zawia) <sub>&#64;Nabeel-Zawia</sub> | **31** | 18 | <sub>Sana&#39;a Yemen</sub> |
+| 117 | [Younis Dany &#124; يونس ضاعني](https://github.com/YounisDany) <sub>&#64;YounisDany</sub> | **31** | 172 | <sub>Yemen</sub> |
+| 118 | [Asma Kolaib](https://github.com/AsmaKolaib) <sub>&#64;AsmaKolaib</sub> | **31** | 153 | <sub>Yemen</sub> |
+| 119 | [Hayel Al-Faisali](https://github.com/hayelalfaisali) <sub>&#64;hayelalfaisali</sub> | **31** | 45 | <sub>Yemen</sub> |
+| 120 | [Nao](https://github.com/Nao-30) <sub>&#64;Nao-30</sub> | **31** | 20 | <sub>Yemen - Sana&#39;a</sub> |
+| 121 | [aiman abo-molik](https://github.com/Aiman20-eng) <sub>&#64;Aiman20-eng</sub> | **31** | 19 | <sub>Taiz Yemen</sub> |
+| 122 | [Nabeel Khalid Zawia](https://github.com/Nabeel-Zawia) <sub>&#64;Nabeel-Zawia</sub> | **31** | 18 | <sub>Sana&#39;a Yemen</sub> |
+| 123 | [Zaher Thaifani](https://github.com/thaifanisalla) <sub>&#64;thaifanisalla</sub> | **31** | 8 | <sub>Yemen</sub> |
 | 124 | [Naji Balghaeth](https://github.com/najibalghaeth) <sub>&#64;najibalghaeth</sub> | **30** | 349 | <sub>Yemen</sub> |
 | 125 | [Tr0cks ( Rami Ahmed )](https://github.com/ramiKahmed) <sub>&#64;ramiKahmed</sub> | **30** | 38 | <sub>Yemen-Sana-a</sub> |
 | 126 | [Mohammad Zaki](https://github.com/MohammedZakiBinMahfood) <sub>&#64;MohammedZakiBinMahfood</sub> | **30** | 18 | <sub>yemen - hadrmout - mukalla</sub> |
