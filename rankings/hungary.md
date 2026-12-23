@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 919</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/hungary.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 926</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/nxrighthere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nxrighthere/ENet-CSharp"><b>nxrighthere/ENet-CSharp</b></a><br><sub>Reliable UDP networking library</sub></td>
-<td align="right"><b>913</b></td>
+<td align="right"><b>912</b></td>
 <td align="right">137</td>
 <td>C</td>
 </tr>

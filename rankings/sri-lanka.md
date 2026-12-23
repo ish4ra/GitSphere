@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 890</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/sri-lanka.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 897</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/Oshan96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oshan96/monkey-dl"><b>Oshan96/monkey-dl</b></a><br><sub>Bulk download your favourite anime episodes from your favourite anime websites</sub></td>
-<td align="right"><b>916</b></td>
+<td align="right"><b>917</b></td>
 <td align="right">82</td>
 <td>Python</td>
 </tr>
@@ -173,14 +173,14 @@
 <td align="right">22</td>
 <td><img src="https://github.com/mhdzumair.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mhdzumair/mediaflow-proxy"><b>mhdzumair/mediaflow-proxy</b></a><br><sub>A high-performance proxy server for streaming media, supporting HTTP(S), HLS, and MPEG-DASH with real-time DRM decrypti…</sub></td>
 <td align="right"><b>851</b></td>
-<td align="right">562</td>
+<td align="right">563</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/nbbb15092.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nbbb15092/abc"><b>nbbb15092/abc</b></a></td>
 <td align="right"><b>790</b></td>
-<td align="right">4,092</td>
+<td align="right">4,090</td>
 <td>JavaScript</td>
 </tr>
 <tr>

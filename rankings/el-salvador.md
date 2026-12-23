@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 814</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/discord-data-package-explorer"><b>Androz2091/discord-data-package-explorer</b></a><br><sub>🌀 What&#39;s really in your Discord Data package?</sub></td>
-<td align="right"><b>867</b></td>
+<td align="right"><b>866</b></td>
 <td align="right">70</td>
 <td>Svelte</td>
 </tr>
@@ -749,7 +749,7 @@
 | Vue | 2 | █▍ | 489 | #40 <a href="https://github.com/Androz2091/scratch-for-discord">Androz2091/scratch-for-discord</a> |
 | CSS | 2 | █▍ | 398 | #61 <a href="https://github.com/huytd/azeroth-js">huytd/azeroth-js</a> |
 | Less | 1 | ▋ | 920 | #18 <a href="https://github.com/Androz2091/AtlantaBot">Androz2091/AtlantaBot</a> |
-| Svelte | 1 | ▋ | 867 | #20 <a href="https://github.com/Androz2091/discord-data-package-explorer">Androz2091/discord-data-package-explorer</a> |
+| Svelte | 1 | ▋ | 866 | #20 <a href="https://github.com/Androz2091/discord-data-package-explorer">Androz2091/discord-data-package-explorer</a> |
 | Vim Script | 1 | ▋ | 737 | #23 <a href="https://github.com/liangxianzhe/oh-my-vim">liangxianzhe/oh-my-vim</a> |
 | Elixir | 1 | ▋ | 459 | #33 <a href="https://github.com/grempe/ex_rated">grempe/ex&#95;rated</a> |
 | Elm | 1 | ▋ | 308 | #44 <a href="https://github.com/huytd/kanelm">huytd/kanelm</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 979</sub></a> |
+| <a href="../netherlands.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/netherlands.md">🔥<br><sub>Contributors</sub><br><sub>🟡 987</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/pi0"><img src="https://avatars.githubusercontent.com/u/5158436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pi0"><b>Pooya Parsa</b></a><br><sub>&#64;pi0</sub></td>
-<td align="right"><b>5,355</b></td>
+<td align="right"><b>5,356</b></td>
 <td align="right">437</td>
 <td><sub>Netherlands</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/SaiUpadhyayula"><img src="https://avatars.githubusercontent.com/u/4116717?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaiUpadhyayula"><b>Sai Subramanyam Upadhyayula</b></a><br><sub>&#64;SaiUpadhyayula</sub></td>
-<td align="right"><b>2,205</b></td>
+<td align="right"><b>2,204</b></td>
 <td align="right">91</td>
 <td><sub>Rotterdam, Netherlands</sub></td>
 </tr>
@@ -835,7 +835,7 @@
 | 201 | [Niels Laute](https://github.com/niels9001) <sub>&#64;niels9001</sub> | **521** | 108 | <sub>Venlo</sub> |
 | 202 | [Thilina Rajapakse](https://github.com/ThilinaRajapakse) <sub>&#64;ThilinaRajapakse</sub> | **521** | 37 | <sub>The Netherlands</sub> |
 | 203 | [Bobby Babazadeh](https://github.com/BobbyBabazadeh) <sub>&#64;BobbyBabazadeh</sub> | **520** | 18 | <sub>Amsterdam, the Netherlands</sub> |
-| 204 | [Matthias](https://github.com/not-matthias) <sub>&#64;not-matthias</sub> | **515** | 91 | <sub>Netherlands</sub> |
+| 204 | [Matthias](https://github.com/not-matthias) <sub>&#64;not-matthias</sub> | **514** | 92 | <sub>Netherlands</sub> |
 | 205 | [William Martin](https://github.com/williammartin) <sub>&#64;williammartin</sub> | **508** | 112 | <sub>Amsterdam, Netherlands</sub> |
 | 206 | [Tuana Çelik](https://github.com/TuanaCelik) <sub>&#64;TuanaCelik</sub> | **506** | 93 | <sub>Amsterdam, NL</sub> |
 | 207 | [Tijme Gommers](https://github.com/tijme) <sub>&#64;tijme</sub> | **506** | 60 | <sub>The Netherlands</sub> |

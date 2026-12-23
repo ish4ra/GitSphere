@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 811</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,73 +493,73 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux"><b>QazSmartVision-AI/FaceSDK-Windows-Linux</b></a><br><sub>Face recognition SDK(CPU/GPU) for Windows and Linux with sample applications in C/C++, C# (.NET), and Web API. Top-rank…</sub></td>
+<td align="right"><b>291</b></td>
+<td align="right">282</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/Yevgenium.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yevgenium/weather-chart-card"><b>Yevgenium/weather-chart-card</b></a> <sub>archived</sub><br><sub>Custom weather card with charts</sub></td>
 <td align="right"><b>283</b></td>
 <td align="right">71</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/itsezlife.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsezlife/flutter-instagram-offline-first-clone"><b>itsezlife/flutter-instagram-offline-first-clone</b></a><br><sub>Production-ready Flutter Instagram clone with complete offline-first architecture using PowerSync &amp; Supabase. Features…</sub></td>
 <td align="right"><b>271</b></td>
 <td align="right">101</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/vi-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vi-k/bubble"><b>vi-k/bubble</b></a><br><sub>Speech bubble for Flutter</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">58</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/AGGIB.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AGGIB/Stroq"><b>AGGIB/Stroq</b></a><br><sub>Find known secrets in your AI coding agent sessions (Claude Code, Codex, Cursor), then guard the next one with local ho…</sub></td>
 <td align="right"><b>264</b></td>
 <td align="right">24</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/sultan99.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sultan99/react-on-lambda"><b>sultan99/react-on-lambda</b></a><br><sub>A JavaScript library for building React applications in more functional way. Alternative to JSX.</sub></td>
 <td align="right"><b>263</b></td>
 <td align="right">54</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/talgautb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/talgautb/frontenders"><b>talgautb/frontenders</b></a><br><sub>List of awesome frontenders</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">37</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/icerockdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/icerockdev/libs.kmp.icerock.dev"><b>icerockdev/libs.kmp.icerock.dev</b></a><br><sub>Kotlin Multiplatform libraries list with info auto-fetch</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">58</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Aldeshov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aldeshov/ADBFileExplorer"><b>Aldeshov/ADBFileExplorer</b></a><br><sub>File Explorer for Android devices</sub></td>
 <td align="right"><b>255</b></td>
 <td align="right">37</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
-<td><img src="https://github.com/hexlet-components.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hexlet-components/ru-my-first-pullrequest"><b>hexlet-components/ru-my-first-pullrequest</b></a><br><sub>Репозиторий, который автоматически мержит пулреквесты. Создан для тренировки в курсе по git</sub></td>
-<td align="right"><b>252</b></td>
-<td align="right">4,055</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">77</td>
-<td><img src="https://github.com/QazSmartVision-AI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux"><b>QazSmartVision-AI/FaceSDK-Windows-Linux</b></a><br><sub>Face recognition SDK(CPU/GPU) for Windows and Linux with sample applications in C/C++, C# (.NET), and Web API. Top-rank…</sub></td>
-<td align="right"><b>249</b></td>
-<td align="right">242</td>
-<td>—</td>
+<td><img src="https://github.com/hexlet-components.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hexlet-components/ru-my-first-pullrequest"><b>hexlet-components/ru-my-first-pullrequest</b></a><br><sub>Репозиторий, который автоматически мержит пулреквесты. Создан для тренировки в курсе по git</sub></td>
+<td align="right"><b>254</b></td>
+<td align="right">4,058</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 16 | ████████ | 42k | #1 <a href="https://github.com/0xAX/linux-insides">0xAX/linux-insides</a> |
-| No language detected | 14 | ███████ | 9.5k | #5 <a href="https://github.com/adilkhash/Data-Engineering-HowTo">adilkhash/Data-Engineering-HowTo</a> |
+| No language detected | 14 | ███████ | 9.6k | #5 <a href="https://github.com/adilkhash/Data-Engineering-HowTo">adilkhash/Data-Engineering-HowTo</a> |
 | JavaScript | 11 | █████▌ | 6.2k | #14 <a href="https://github.com/raindropio/app">raindropio/app</a> |
 | Kotlin | 9 | ████▌ | 7.2k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
 | C | 6 | ███ | 23k | #2 <a href="https://github.com/henrypp/memreduct">henrypp/memreduct</a> |

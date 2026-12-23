@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 769</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,14 +228,14 @@
 <tr>
 <td align="right">30</td>
 <td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/humanizer-ru"><b>smixs/humanizer-ru</b></a><br><sub>Skill для AI-агентов (Claude Code, Codex, OpenClaw, Hermes): убирает 37 признаков AI-генерации из русского текста и про…</sub></td>
-<td align="right"><b>254</b></td>
+<td align="right"><b>258</b></td>
 <td align="right">41</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/akhatkulov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/akhatkulov/InstaCracker-CLI"><b>akhatkulov/InstaCracker-CLI</b></a><br><sub>Instagram password cracker - CLI</sub></td>
-<td align="right"><b>252</b></td>
+<td align="right"><b>253</b></td>
 <td align="right">99</td>
 <td>Python</td>
 </tr>

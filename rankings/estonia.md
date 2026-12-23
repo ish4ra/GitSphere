@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/estonia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 842</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -410,7 +410,7 @@
 <tr>
 <td align="right">56</td>
 <td><img src="https://github.com/ersinkoc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ersinkoc/AI-Video-Factory"><b>ersinkoc/AI-Video-Factory</b></a><br><sub>AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review;…</sub></td>
-<td align="right"><b>883</b></td>
+<td align="right"><b>886</b></td>
 <td align="right">139</td>
 <td>TypeScript</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 505 stars; 150 attributed candidates are tracked.
-- 93 multi-repository owners are queued for expansion.
+- 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

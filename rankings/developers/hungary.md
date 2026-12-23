@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 919</sub></a> |
+| <a href="../hungary.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/hungary.md">🔥<br><sub>Contributors</sub><br><sub>🟡 926</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -751,7 +751,7 @@
 | 117 | [Ömer Halit Cinar](https://github.com/omerhalid) <sub>&#64;omerhalid</sub> | **114** | 67 | <sub>Budapest</sub> |
 | 118 | [Englert Ervin Brunó](https://github.com/englert) <sub>&#64;englert</sub> | **113** | 141 | <sub>Budapest</sub> |
 | 119 | [ImreSamu](https://github.com/ImreSamu) <sub>&#64;ImreSamu</sub> | **112** | 70 | <sub>Budapest, Hungary</sub> |
-| 120 | [Gábor Vecsei](https://github.com/gaborvecsei) <sub>&#64;gaborvecsei</sub> | **111** | 80 | <sub>Budapest</sub> |
+| 120 | [Gábor Vecsei](https://github.com/gaborvecsei) <sub>&#64;gaborvecsei</sub> | **111** | 81 | <sub>Budapest</sub> |
 | 121 | [Dávid Csákvári](https://github.com/dodie) <sub>&#64;dodie</sub> | **109** | 72 | <sub>Hungary</sub> |
 | 122 | [Milan Toth](https://github.com/milgra) <sub>&#64;milgra</sub> | **109** | 42 | <sub>Szeged, Hungary</sub> |
 | 123 | [Domonkos P. Tomcsanyi](https://github.com/domi007) <sub>&#64;domi007</sub> | **109** | 22 | <sub>Budapest, HU</sub> |
@@ -832,9 +832,9 @@
 | 198 | [Valentin Vichnal](https://github.com/valentinvichnal) <sub>&#64;valentinvichnal</sub> | **75** | 8 | <sub>Budapest, Hungary</sub> |
 | 199 | [Miklós Márton](https://github.com/martonmiklos) <sub>&#64;martonmiklos</sub> | **74** | 291 | <sub>Hungary, Hajdúszoboszló</sub> |
 | 200 | [Gábor Mező](https://github.com/unbornchikken) <sub>&#64;unbornchikken</sub> | **73** | 53 | <sub>Budapest, Hungary</sub> |
-| 201 | [Máté Gulyás](https://github.com/gulyasm) <sub>&#64;gulyasm</sub> | **72** | 56 | <sub>Budapest, Hungary</sub> |
-| 202 | [Csoki](https://github.com/CsokiHUN) <sub>&#64;CsokiHUN</sub> | **72** | 44 | <sub>Hungary</sub> |
-| 203 | [Toby](https://github.com/nhtoby311) <sub>&#64;nhtoby311</sub> | **72** | 36 | <sub>Budapest, Hungary</sub> |
+| 201 | [Csoki](https://github.com/CsokiHUN) <sub>&#64;CsokiHUN</sub> | **72** | 44 | <sub>Hungary</sub> |
+| 202 | [Toby](https://github.com/nhtoby311) <sub>&#64;nhtoby311</sub> | **72** | 36 | <sub>Budapest, Hungary</sub> |
+| 203 | [Máté Gulyás](https://github.com/gulyasm) <sub>&#64;gulyasm</sub> | **71** | 56 | <sub>Budapest, Hungary</sub> |
 | 204 | [Daniel Bertalan](https://github.com/BertalanD) <sub>&#64;BertalanD</sub> | **71** | 34 | <sub>Budapest, Hungary</sub> |
 | 205 | [Mate Hegyhati](https://github.com/hegyhati) <sub>&#64;hegyhati</sub> | **71** | 20 | <sub>Sopron, Hungary</sub> |
 | 206 | [Ducki67](https://github.com/Ducki67) <sub>&#64;Ducki67</sub> | **70** | 180 | <sub>Hungary</sub> |

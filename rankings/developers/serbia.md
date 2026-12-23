@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 816</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -768,8 +768,8 @@
 | 134 | [Vadim Tsesko](https://github.com/incubos) <sub>&#64;incubos</sub> | **117** | 68 | <sub>Serbia</sub> |
 | 135 | [Mladen Plavsic](https://github.com/mladenplavsic) <sub>&#64;mladenplavsic</sub> | **117** | 25 | <sub>Bačka Palanka</sub> |
 | 136 | [Aleksandar Nikolić](https://github.com/alexandair) <sub>&#64;alexandair</sub> | **115** | 162 | <sub>Novi Sad, Serbia</sub> |
-| 137 | [Ivan Stanimirovic](https://github.com/ivandev1026) <sub>&#64;ivandev1026</sub> | **115** | 3 | <sub>Arangelovac , SE Serbia</sub> |
-| 138 | [Nikola Milojević](https://github.com/nklmilojevic) <sub>&#64;nklmilojevic</sub> | **114** | 78 | <sub>Belgrade, Serbia</sub> |
+| 137 | [Nikola Milojević](https://github.com/nklmilojevic) <sub>&#64;nklmilojevic</sub> | **115** | 78 | <sub>Belgrade, Serbia</sub> |
+| 138 | [Ivan Stanimirovic](https://github.com/ivandev1026) <sub>&#64;ivandev1026</sub> | **115** | 3 | <sub>Arangelovac , SE Serbia</sub> |
 | 139 | [Dženan Košuta](https://github.com/dzenankosuta) <sub>&#64;dzenankosuta</sub> | **114** | 50 | <sub>Novi Pazar, Serbia</sub> |
 | 140 | [Aldina Avdić](https://github.com/AldinaA) <sub>&#64;AldinaA</sub> | **114** | 18 | <sub>Novi Pazar, Serbia</sub> |
 | 141 | [Elvin Aslanov](https://github.com/rwp0) <sub>&#64;rwp0</sub> | **113** | 88 | <sub>Belgrade, Serbia</sub> |
@@ -778,13 +778,13 @@
 | 144 | [Djordje Nedic](https://github.com/DNedic) <sub>&#64;DNedic</sub> | **113** | 15 | <sub>Belgrade</sub> |
 | 145 | [Anca Kovach](https://github.com/anca-ferro) <sub>&#64;anca-ferro</sub> | **113** | 1 | <sub>Beograd, Serbia</sub> |
 | 146 | [Sergei Fedorov](https://github.com/zmij) <sub>&#64;zmij</sub> | **112** | 55 | <sub>Belgrade, Serbia</sub> |
-| 147 | [Slavko Mirkovic](https://github.com/slavkomirkovic-1) <sub>&#64;slavkomirkovic-1</sub> | **112** | 0 | <sub>Novi Sad, Serbia</sub> |
+| 147 | [Vladimir Petrzhikovskii](https://github.com/0xdeafbeef) <sub>&#64;0xdeafbeef</sub> | **111** | 154 | <sub>Belgrade</sub> |
 | 148 | [Vanja Paunović](https://github.com/dzimiks) <sub>&#64;dzimiks</sub> | **111** | 77 | <sub>Belgrade, Serbia</sub> |
 | 149 | [Arthur Ginzburg](https://github.com/artginzburg) <sub>&#64;artginzburg</sub> | **111** | 45 | <sub>Belgrade, Serbia</sub> |
 | 150 | [Stefan Bogdanović](https://github.com/CerealKiller97) <sub>&#64;CerealKiller97</sub> | **111** | 40 | <sub>🇷🇸 Belgrade, Serbia</sub> |
 | 151 | [Filip Ivanovic](https://github.com/alkanoidev) <sub>&#64;alkanoidev</sub> | **111** | 18 | <sub>Kragujevac, Serbia</sub> |
-| 152 | [Vladimir Petrzhikovskii](https://github.com/0xdeafbeef) <sub>&#64;0xdeafbeef</sub> | **110** | 153 | <sub>Belgrade</sub> |
-| 153 | [Nenad Palinkasevic](https://github.com/yippee-ki-yay) <sub>&#64;yippee-ki-yay</sub> | **110** | 58 | <sub>Serbia</sub> |
+| 152 | [Nenad Palinkasevic](https://github.com/yippee-ki-yay) <sub>&#64;yippee-ki-yay</sub> | **110** | 58 | <sub>Serbia</sub> |
+| 153 | [Slavko Mirkovic](https://github.com/slavkomirkovic-1) <sub>&#64;slavkomirkovic-1</sub> | **110** | 0 | <sub>Novi Sad, Serbia</sub> |
 | 154 | [vaske](https://github.com/vvaske) <sub>&#64;vvaske</sub> | **109** | 54 | <sub>Serbia</sub> |
 | 155 | [Filip Dunđer](https://github.com/fdundjer) <sub>&#64;fdundjer</sub> | **109** | 15 | <sub>Novi Sad</sub> |
 | 156 | [Stefan Mohenski](https://github.com/stefanelli990) <sub>&#64;stefanelli990</sub> | **109** | 15 | <sub>Niš, Serbia</sub> |

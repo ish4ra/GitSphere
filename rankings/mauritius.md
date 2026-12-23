@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mauritius.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 571</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,14 +95,14 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/eznix86.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eznix86/docker-registry-ui"><b>eznix86/docker-registry-ui</b></a><br><sub>Yet another docker registry UI</sub></td>
-<td align="right"><b>253</b></td>
+<td align="right"><b>254</b></td>
 <td align="right">13</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">12</td>
 <td><img src="https://github.com/yuvraj108c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yuvraj108c/ComfyUI-Upscaler-Tensorrt"><b>yuvraj108c/ComfyUI-Upscaler-Tensorrt</b></a><br><sub>2-4x faster ComfyUI Image Upscaling using Tensorrt ⚡</sub></td>
-<td align="right"><b>251</b></td>
+<td align="right"><b>250</b></td>
 <td align="right">47</td>
 <td>Python</td>
 </tr>
@@ -739,7 +739,7 @@
 | C# | 7 | █▊ | 538 | #16 <a href="https://github.com/mscraftsman/generative-ai">mscraftsman/generative-ai</a> |
 | Rust | 7 | █▊ | 413 | #13 <a href="https://github.com/rahul-thakoor/rust_gpiozero">rahul-thakoor/rust&#95;gpiozero</a> |
 | PHP | 6 | █▌ | 662 | #3 <a href="https://github.com/alcaeus/mongo-php-adapter">alcaeus/mongo-php-adapter</a> |
-| Go | 4 | █ | 419 | #11 <a href="https://github.com/eznix86/docker-registry-ui">eznix86/docker-registry-ui</a> |
+| Go | 4 | █ | 420 | #11 <a href="https://github.com/eznix86/docker-registry-ui">eznix86/docker-registry-ui</a> |
 | TypeScript | 3 | ▊ | 97 | #40 <a href="https://github.com/yuvraj108c/instagram-publisher">yuvraj108c/instagram-publisher</a> |
 | Swift | 2 | ▌ | 389 | #5 <a href="https://github.com/SwiftArchitect/TGPControls">SwiftArchitect/TGPControls</a> |
 | HTML | 1 | ▎ | 277 | #8 <a href="https://github.com/Abdur-rahmaanJ/shopcube">Abdur-rahmaanJ/shopcube</a> |

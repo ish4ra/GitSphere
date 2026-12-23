@@ -5,7 +5,7 @@
 "country": {"code":"BQ","name":"Caribbean Netherlands","slug":"caribbean-netherlands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":20,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":150,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":20,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNDEyNTYyOQ==","name":"matchingEngine","nameWithOwner":"IanLKaplan/matchingEngine","url":"https://github.com/IanLKaplan/matchingEngine","description":"A multi-threaded, high performance market order matching engine.","stars":119,"forks":23,"primaryLanguage":null,"license":{"spdxId":"Apache-2.0"},"createdAt":"2013-11-04T22:32:29Z","pushedAt":"2013-11-05T18:50:36Z","archived":false,"owner":{"login":"IanLKaplan","name":"Ian Kaplan","type":"User","url":"https://github.com/IanLKaplan","location":"Bonaire, Caribbean Netherlands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"R_kgDOJdxnsQ","name":"CVE-2021-41091","nameWithOwner":"UncleJ4ck/CVE-2021-41091","url":"https://github.com/UncleJ4ck/CVE-2021-41091","description":"POC for CVE-2021-41091","stars":66,"forks":6,"primaryLanguage":"Shell","license":null,"createdAt":"2023-05-02T07:25:13Z","pushedAt":"2023-05-20T09:16:34Z","archived":false,"owner":{"login":"UncleJ4ck","name":"Sc4r3Cr0w","type":"User","url":"https://github.com/UncleJ4ck","location":"The Farm","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOPSkhhw","name":"awkword","nameWithOwner":"inversepolarity/awkword","url":"https://github.com/inversepolarity/awkword","description":"a markov chain based chatbot","stars":0,"forks":0,"primaryLanguage":"Awk","license":null,"createdAt":"2025-07-25T10:10:54Z","pushedAt":"2025-07-25T10:12:10Z","archived":false,"owner":{"login":"inversepolarity","name":"inversepolarity","type":"Organization","url":"https://github.com/inversepolarity","location":"Bonaire, Sint Eustatius and Saba","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOIR5FJQ","name":"babel-prop-name-value-shorthand","nameWithOwner":"inversepolarity/babel-prop-name-value-shorthand","url":"https://github.com/inversepolarity/babel-prop-name-value-shorthand","description":"JSX shorthand babel plugin","stars":0,"forks":0,"primaryLanguage":"JavaScript","license":null,"createdAt":"2022-10-22T01:07:07Z","pushedAt":"2022-10-23T17:47:52Z","archived":false,"owner":{"login":"inversepolarity","name":"inversepolarity","type":"Organization","url":"https://github.com/inversepolarity","location":"Bonaire, Sint Eustatius and Saba","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "37f790cc2534c29d",
-"updatedAt": "2026-12-23T02:27:09.026Z",
+"contentHash": "b4589c51e2d48f49",
+"updatedAt": "2026-12-23T05:06:51.193Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-23T02:27:09.026Z"
+"generatedAt": "2026-12-23T05:06:51.193Z"
 }

@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><img src="https://github.com/reingart.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reingart/pyfpdf"><b>reingart/pyfpdf</b></a><br><sub>Simple PDF generation for Python (FPDF PHP port)</sub></td>
 <td align="right"><b>912</b></td>
-<td align="right">681</td>
+<td align="right">682</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -612,115 +612,115 @@
 </tr>
 <tr>
 <td align="right">85</td>
+<td><img src="https://github.com/ModuleArt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ModuleArt/quick-picture-viewer"><b>ModuleArt/quick-picture-viewer</b></a><br><sub>🖼️ Lightweight, versatile desktop image viewer for Windows. The best replacement for the default Windows photo viewer.</sub></td>
+<td align="right"><b>842</b></td>
+<td align="right">69</td>
+<td>C#</td>
+</tr>
+<tr>
+<td align="right">86</td>
 <td><img src="https://github.com/lucasromerodb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucasromerodb/liquid-glass-effect-macos"><b>lucasromerodb/liquid-glass-effect-macos</b></a><br><sub>Demo here</sub></td>
 <td align="right"><b>835</b></td>
 <td align="right">54</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/chinoogawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chinoogawa/instaBrute"><b>chinoogawa/instaBrute</b></a><br><sub>Instagram bruteforce exploit module</sub></td>
 <td align="right"><b>834</b></td>
-<td align="right">182</td>
+<td align="right">181</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/atom-material.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/atom-material/atom-material-ui"><b>atom-material/atom-material-ui</b></a> <sub>archived</sub><br><sub>A dynamic UI theme for Atom that follows Google&#39;s Material Design Guidelines</sub></td>
 <td align="right"><b>817</b></td>
-<td align="right">198</td>
+<td align="right">199</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/enzonotario.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/enzonotario/dolarapi.com"><b>enzonotario/dolarapi.com</b></a><br><sub>API desarrollada en EsJS para las diferentes cotizaciones de Dólar en Argentina, Chile, Venezuela, Uruguay, México, Bol…</sub></td>
 <td align="right"><b>781</b></td>
 <td align="right">65</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/contra"><b>bevacqua/contra</b></a><br><sub>:surfer: Asynchronous flow control with a functional taste to it</sub></td>
 <td align="right"><b>774</b></td>
 <td align="right">27</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/lucaspulliese.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lucaspulliese/next-ecommerce"><b>lucaspulliese/next-ecommerce</b></a><br><sub>A beautiful ecommerce made with Next.js</sub></td>
 <td align="right"><b>773</b></td>
 <td align="right">281</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/aaaguirrep.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aaaguirrep/offensive-docker"><b>aaaguirrep/offensive-docker</b></a> <sub>archived</sub><br><sub>Offensive Docker is an image with the more used offensive tools to create an environment easily and quickly to launch a…</sub></td>
 <td align="right"><b>772</b></td>
 <td align="right">157</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/rolodato.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rolodato/dotenv-safe"><b>rolodato/dotenv-safe</b></a><br><sub>Load environment variables from .env and ensure they are all present</sub></td>
 <td align="right"><b>765</b></td>
 <td align="right">93</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/marquete.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/marquete/kibo"><b>marquete/kibo</b></a><br><sub>A simple JavaScript library for handling keyboard events.</sub></td>
 <td align="right"><b>760</b></td>
 <td align="right">95</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/silvestreh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/silvestreh/onScreen"><b>silvestreh/onScreen</b></a> <sub>archived</sub><br><sub>A light library that does stuff when the matched elements enter or leave the viewport</sub></td>
 <td align="right"><b>751</b></td>
 <td align="right">265</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/fedecaccia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fedecaccia/avellaneda-stoikov"><b>fedecaccia/avellaneda-stoikov</b></a><br><sub>Avellaneda-Stoikov HFT market making algorithm implementation</sub></td>
 <td align="right"><b>744</b></td>
 <td align="right">179</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/lambdaclass.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lambdaclass/lambdaworks"><b>lambdaclass/lambdaworks</b></a><br><sub>lambdaworks offers implementations for both SNARKs and STARKs provers, along with the flexibility to leverage their ind…</sub></td>
 <td align="right"><b>740</b></td>
 <td align="right">194</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/bogkonstantin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bogkonstantin/android_income_sms_gateway_webhook"><b>bogkonstantin/android&#95;income&#95;sms&#95;gateway&#95;webhook</b></a><br><sub>Simple Android incoming SMS to URL forwarder</sub></td>
 <td align="right"><b>726</b></td>
 <td align="right">206</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/bevacqua.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bevacqua/shots"><b>bevacqua/shots</b></a><br><sub>:gun: pull down the entire Internet into a single animated gif.</sub></td>
 <td align="right"><b>723</b></td>
 <td align="right">16</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/valpackett.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/valpackett/httpotion"><b>valpackett/httpotion</b></a><br><sub>&#91;Deprecated because ibrowse is not maintained&#93; HTTP client for Elixir (use Tesla please)</sub></td>
 <td align="right"><b>718</b></td>
 <td align="right">98</td>
 <td>Elixir</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/dacap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dacap/clip"><b>dacap/clip</b></a><br><sub>Cross-platform C++ library to copy/paste clipboard content</sub></td>
-<td align="right"><b>706</b></td>
-<td align="right">120</td>
-<td>C++</td>
 </tr>
 </tbody>
 </table>
@@ -738,11 +738,11 @@
 | Go | 5 | █▋ | 12k | #11 <a href="https://github.com/sammwyy/MikuMikuBeam">sammwyy/MikuMikuBeam</a> |
 | TypeScript | 5 | █▋ | 10k | #13 <a href="https://github.com/benjamine/jsondiffpatch">benjamine/jsondiffpatch</a> |
 | Rust | 5 | █▋ | 6.1k | #27 <a href="https://github.com/seppo0010/rsedis">seppo0010/rsedis</a> |
-| C++ | 3 | █ | 43k | #1 <a href="https://github.com/aseprite/aseprite">aseprite/aseprite</a> |
-| C# | 3 | █ | 14k | #8 <a href="https://github.com/devlooped/moq">devlooped/moq</a> |
+| C# | 4 | █▎ | 14k | #8 <a href="https://github.com/devlooped/moq">devlooped/moq</a> |
 | C | 3 | █ | 7.8k | #12 <a href="https://github.com/andmarti1424/sc-im">andmarti1424/sc-im</a> |
 | HTML | 3 | █ | 3.7k | #31 <a href="https://github.com/linuxmobile/hyprland-dots">linuxmobile/hyprland-dots</a> |
 | Java | 3 | █ | 3.3k | #36 <a href="https://github.com/jknack/handlebars.java">jknack/handlebars.java</a> |
+| C++ | 2 | ▋ | 43k | #1 <a href="https://github.com/aseprite/aseprite">aseprite/aseprite</a> |
 | Ruby | 2 | ▋ | 7.7k | #9 <a href="https://github.com/norman/friendly_id">norman/friendly&#95;id</a> |
 | QML | 2 | ▋ | 4.0k | #25 <a href="https://github.com/snowarch/iNiR">snowarch/iNiR</a> |
 | Jupyter Notebook | 2 | ▋ | 1.9k | #64 <a href="https://github.com/soyHenry/Python-Prep">soyHenry/Python-Prep</a> |
@@ -755,9 +755,9 @@
 | Pug | 1 | ▍ | 930 | #71 <a href="https://github.com/frontend-rescue/keep-up-to-date">frontend-rescue/keep-up-to-date</a> |
 | Nix | 1 | ▍ | 888 | #78 <a href="https://github.com/linuxmobile/shin">linuxmobile/shin</a> |
 | Processing | 1 | ▍ | 880 | #81 <a href="https://github.com/manoloide/AllSketchs">manoloide/AllSketchs</a> |
-| CSS | 1 | ▍ | 817 | #87 <a href="https://github.com/atom-material/atom-material-ui">atom-material/atom-material-ui</a> |
-| Dockerfile | 1 | ▍ | 772 | #91 <a href="https://github.com/aaaguirrep/offensive-docker">aaaguirrep/offensive-docker</a> |
-| Elixir | 1 | ▍ | 718 | #99 <a href="https://github.com/valpackett/httpotion">valpackett/httpotion</a> |
+| CSS | 1 | ▍ | 817 | #88 <a href="https://github.com/atom-material/atom-material-ui">atom-material/atom-material-ui</a> |
+| Dockerfile | 1 | ▍ | 772 | #92 <a href="https://github.com/aaaguirrep/offensive-docker">aaaguirrep/offensive-docker</a> |
+| Elixir | 1 | ▍ | 718 | #100 <a href="https://github.com/valpackett/httpotion">valpackett/httpotion</a> |
 
 </details>
 
@@ -766,7 +766,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 706 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 718 stars; 150 attributed candidates are tracked.
 - 91 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

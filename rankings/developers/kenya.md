@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../kenya.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
+| <a href="../kenya.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 852</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1251,57 +1251,57 @@
 | 601 | [Austine Akhonya](https://github.com/austinechisutia) <sub>&#64;austinechisutia</sub> | **115** | 152 | <sub>Nairobi Kenya</sub> |
 | 602 | [Komu Wairagu](https://github.com/komuw) <sub>&#64;komuw</sub> | **115** | 134 | <sub>Nairobi, Kenya</sub> |
 | 603 | [Melisa Malala](https://github.com/melisamalala) <sub>&#64;melisamalala</sub> | **115** | 94 | <sub>Nairobi</sub> |
-| 604 | [Allan Kirui](https://github.com/allan-kirui57) <sub>&#64;allan-kirui57</sub> | **115** | 85 | <sub>Nairobi Kenya</sub> |
-| 605 | [Lilian Moraa](https://github.com/lily-coder) <sub>&#64;lily-coder</sub> | **115** | 67 | <sub>Nairobi, Kenya</sub> |
-| 606 | [Daniel Otieno](https://github.com/danielotieno) <sub>&#64;danielotieno</sub> | **115** | 66 | <sub>Mombasa, Kenya</sub> |
-| 607 | [Collins Mbathi](https://github.com/Collins87mbathi) <sub>&#64;Collins87mbathi</sub> | **114** | 135 | <sub>nairobi,kenya</sub> |
-| 608 | [Odhiambo Paul](https://github.com/paulodhiambo) <sub>&#64;paulodhiambo</sub> | **114** | 89 | <sub>Nairobi, Kenya</sub> |
-| 609 | [Sumaya Ahmed](https://github.com/Sumshi) <sub>&#64;Sumshi</sub> | **114** | 85 | <sub>KENYA</sub> |
-| 610 | [Grace Muthui](https://github.com/Graycemuthui) <sub>&#64;Graycemuthui</sub> | **114** | 66 | <sub>Nairobi, Kenya</sub> |
-| 611 | [Chris Orwa](https://github.com/chrisorwa) <sub>&#64;chrisorwa</sub> | **114** | 65 | <sub>Nairobi, Kenya</sub> |
-| 612 | [Bildad Mwangi](https://github.com/JB7-creator) <sub>&#64;JB7-creator</sub> | **114** | 13 | <sub>Nairobi</sub> |
-| 613 | [Stewart Milimu ilondanga](https://github.com/stewilondanga) <sub>&#64;stewilondanga</sub> | **113** | 542 | <sub>Nairobi - Kenya</sub> |
-| 614 | [Chaltica](https://github.com/chalticaX) <sub>&#64;chalticaX</sub> | **113** | 164 | <sub>Nairobi, Kenya</sub> |
-| 615 | [Felexonyango](https://github.com/Felexonyango) <sub>&#64;Felexonyango</sub> | **113** | 120 | <sub>KENYA</sub> |
-| 616 | [Miller Adulu](https://github.com/MillerAdulu) <sub>&#64;MillerAdulu</sub> | **113** | 113 | <sub>Nairobi</sub> |
-| 617 | [Abubakar Ali](https://github.com/Devabubakar) <sub>&#64;Devabubakar</sub> | **113** | 75 | <sub>Nairobi Kenya</sub> |
-| 618 | [Daniel Waiguru](https://github.com/daniel-waiguru) <sub>&#64;daniel-waiguru</sub> | **113** | 73 | <sub>Nairobi, kenya</sub> |
+| 604 | [Lilian Moraa](https://github.com/lily-coder) <sub>&#64;lily-coder</sub> | **115** | 67 | <sub>Nairobi, Kenya</sub> |
+| 605 | [Daniel Otieno](https://github.com/danielotieno) <sub>&#64;danielotieno</sub> | **115** | 66 | <sub>Mombasa, Kenya</sub> |
+| 606 | [Collins Mbathi](https://github.com/Collins87mbathi) <sub>&#64;Collins87mbathi</sub> | **114** | 135 | <sub>nairobi,kenya</sub> |
+| 607 | [Odhiambo Paul](https://github.com/paulodhiambo) <sub>&#64;paulodhiambo</sub> | **114** | 89 | <sub>Nairobi, Kenya</sub> |
+| 608 | [Sumaya Ahmed](https://github.com/Sumshi) <sub>&#64;Sumshi</sub> | **114** | 85 | <sub>KENYA</sub> |
+| 609 | [Chris Orwa](https://github.com/chrisorwa) <sub>&#64;chrisorwa</sub> | **114** | 65 | <sub>Nairobi, Kenya</sub> |
+| 610 | [Bildad Mwangi](https://github.com/JB7-creator) <sub>&#64;JB7-creator</sub> | **114** | 13 | <sub>Nairobi</sub> |
+| 611 | [Stewart Milimu ilondanga](https://github.com/stewilondanga) <sub>&#64;stewilondanga</sub> | **113** | 542 | <sub>Nairobi - Kenya</sub> |
+| 612 | [Chaltica](https://github.com/chalticaX) <sub>&#64;chalticaX</sub> | **113** | 164 | <sub>Nairobi, Kenya</sub> |
+| 613 | [Felexonyango](https://github.com/Felexonyango) <sub>&#64;Felexonyango</sub> | **113** | 120 | <sub>KENYA</sub> |
+| 614 | [Miller Adulu](https://github.com/MillerAdulu) <sub>&#64;MillerAdulu</sub> | **113** | 113 | <sub>Nairobi</sub> |
+| 615 | [Allan Kirui](https://github.com/allan-kirui57) <sub>&#64;allan-kirui57</sub> | **113** | 85 | <sub>Nairobi Kenya</sub> |
+| 616 | [Abubakar Ali](https://github.com/Devabubakar) <sub>&#64;Devabubakar</sub> | **113** | 75 | <sub>Nairobi Kenya</sub> |
+| 617 | [Daniel Waiguru](https://github.com/daniel-waiguru) <sub>&#64;daniel-waiguru</sub> | **113** | 73 | <sub>Nairobi, kenya</sub> |
+| 618 | [Grace Muthui](https://github.com/Graycemuthui) <sub>&#64;Graycemuthui</sub> | **113** | 66 | <sub>Nairobi, Kenya</sub> |
 | 619 | [James Muturi](https://github.com/waiyaki) <sub>&#64;waiyaki</sub> | **113** | 49 | <sub>Nairobi, Kenya</sub> |
 | 620 | [Evans Opilo](https://github.com/evansopilo) <sub>&#64;evansopilo</sub> | **113** | 46 | <sub>Nairobi,Kenya</sub> |
 | 621 | [Andy Osyndoh](https://github.com/andyosyndoh) <sub>&#64;andyosyndoh</sub> | **113** | 41 | <sub>kenya</sub> |
 | 622 | [Tito.dev](https://github.com/TITOMWAS) <sub>&#64;TITOMWAS</sub> | **113** | 28 | <sub>Nairobi</sub> |
-| 623 | [Claudius K. Clement](https://github.com/ClementDigital3) <sub>&#64;ClementDigital3</sub> | **113** | 19 | <sub>Nairobi, Kenya</sub> |
-| 624 | [Anthony Bukhalana Khajira](https://github.com/antkhaji) <sub>&#64;antkhaji</sub> | **113** | 18 | <sub>Nairobi, Kenya</sub> |
-| 625 | [MAURICE ODHIAMBO OMBEWA](https://github.com/MauriceOmbewa) <sub>&#64;MauriceOmbewa</sub> | **112** | 130 | <sub>Kenya</sub> |
-| 626 | [Nobert Langat](https://github.com/NOBERT167) <sub>&#64;NOBERT167</sub> | **112** | 104 | <sub>Nairobi, Kenya</sub> |
-| 627 | [Collins Kiprotich](https://github.com/AJ-Collins) <sub>&#64;AJ-Collins</sub> | **112** | 72 | <sub>Kenya</sub> |
-| 628 | [Mwadali](https://github.com/wellingtonmwadali) <sub>&#64;wellingtonmwadali</sub> | **112** | 66 | <sub>Kenya</sub> |
-| 629 | [Willy Ngugi](https://github.com/willyngugi) <sub>&#64;willyngugi</sub> | **112** | 10 | <sub>Nairobi</sub> |
-| 630 | [John Njau](https://github.com/John-Njau) <sub>&#64;John-Njau</sub> | **111** | 142 | <sub>Nairobi, Kenya</sub> |
-| 631 | [Sharbel Chris](https://github.com/sharbel93) <sub>&#64;sharbel93</sub> | **111** | 142 | <sub>Nairobi</sub> |
-| 632 | [Michael Kithinji](https://github.com/MICHAELKITH) <sub>&#64;MICHAELKITH</sub> | **111** | 108 | <sub>Kenya Nairobi</sub> |
-| 633 | [codegram](https://github.com/codegrann) <sub>&#64;codegrann</sub> | **111** | 12 | <sub>Juja, Kiambu Kenya</sub> |
-| 634 | [Rioba Mwita](https://github.com/riobamwita) <sub>&#64;riobamwita</sub> | **111** | 2 | <sub>Nairobi, Kenya.</sub> |
-| 635 | [Zachary Moseti](https://github.com/ZachyDev) <sub>&#64;ZachyDev</sub> | **110** | 457 | <sub>Nairobi, Kenya</sub> |
-| 636 | [NgunyiGachie](https://github.com/NgunyiGachie) <sub>&#64;NgunyiGachie</sub> | **110** | 211 | <sub>Nairobi, Kenya</sub> |
-| 637 | [Evans Wanjau](https://github.com/evanswanjau) <sub>&#64;evanswanjau</sub> | **110** | 83 | <sub>Nairobi, Kenya</sub> |
+| 623 | [Anthony Bukhalana Khajira](https://github.com/antkhaji) <sub>&#64;antkhaji</sub> | **113** | 18 | <sub>Nairobi, Kenya</sub> |
+| 624 | [MAURICE ODHIAMBO OMBEWA](https://github.com/MauriceOmbewa) <sub>&#64;MauriceOmbewa</sub> | **112** | 130 | <sub>Kenya</sub> |
+| 625 | [Collins Kiprotich](https://github.com/AJ-Collins) <sub>&#64;AJ-Collins</sub> | **112** | 72 | <sub>Kenya</sub> |
+| 626 | [Mwadali](https://github.com/wellingtonmwadali) <sub>&#64;wellingtonmwadali</sub> | **112** | 66 | <sub>Kenya</sub> |
+| 627 | [Claudius K. Clement](https://github.com/ClementDigital3) <sub>&#64;ClementDigital3</sub> | **112** | 19 | <sub>Nairobi, Kenya</sub> |
+| 628 | [Willy Ngugi](https://github.com/willyngugi) <sub>&#64;willyngugi</sub> | **112** | 10 | <sub>Nairobi</sub> |
+| 629 | [John Njau](https://github.com/John-Njau) <sub>&#64;John-Njau</sub> | **111** | 142 | <sub>Nairobi, Kenya</sub> |
+| 630 | [Sharbel Chris](https://github.com/sharbel93) <sub>&#64;sharbel93</sub> | **111** | 142 | <sub>Nairobi</sub> |
+| 631 | [Michael Kithinji](https://github.com/MICHAELKITH) <sub>&#64;MICHAELKITH</sub> | **111** | 108 | <sub>Kenya Nairobi</sub> |
+| 632 | [Rioba Mwita](https://github.com/riobamwita) <sub>&#64;riobamwita</sub> | **111** | 2 | <sub>Nairobi, Kenya.</sub> |
+| 633 | [Zachary Moseti](https://github.com/ZachyDev) <sub>&#64;ZachyDev</sub> | **110** | 457 | <sub>Nairobi, Kenya</sub> |
+| 634 | [NgunyiGachie](https://github.com/NgunyiGachie) <sub>&#64;NgunyiGachie</sub> | **110** | 212 | <sub>Nairobi, Kenya</sub> |
+| 635 | [Nobert Langat](https://github.com/NOBERT167) <sub>&#64;NOBERT167</sub> | **110** | 104 | <sub>Nairobi, Kenya</sub> |
+| 636 | [Evans Wanjau](https://github.com/evanswanjau) <sub>&#64;evanswanjau</sub> | **110** | 83 | <sub>Nairobi, Kenya</sub> |
+| 637 | [Matt Gathu](https://github.com/mattgathu) <sub>&#64;mattgathu</sub> | **110** | 81 | <sub>Kenya</sub> |
 | 638 | [Quinteraochieng](https://github.com/apondi-art) <sub>&#64;apondi-art</sub> | **110** | 72 | <sub>kisumu</sub> |
 | 639 | [David Ouma](https://github.com/DaveOuma) <sub>&#64;DaveOuma</sub> | **110** | 70 | <sub>Kenya</sub> |
 | 640 | [Lynette Acholah](https://github.com/iLynette) <sub>&#64;iLynette</sub> | **110** | 66 | <sub>Nairobi</sub> |
-| 641 | [R&#95;Nzembei](https://github.com/RichardNzembei) <sub>&#64;RichardNzembei</sub> | **110** | 47 | <sub>Nairobi ,Kenya</sub> |
-| 642 | [Xavier Milgo](https://github.com/xaviermilgo) <sub>&#64;xaviermilgo</sub> | **110** | 20 | <sub>Nairobi, Kenya</sub> |
-| 643 | [Keith Grahams](https://github.com/KeithGrahams) <sub>&#64;KeithGrahams</sub> | **110** | 13 | <sub>Kisumu</sub> |
-| 644 | [Chege Brian](https://github.com/ChegeBryan) <sub>&#64;ChegeBryan</sub> | **109** | 124 | <sub>Nairobi, Kenya</sub> |
-| 645 | [Mervin Gaitho](https://github.com/G-Mervo) <sub>&#64;G-Mervo</sub> | **109** | 107 | <sub>Nairobi</sub> |
-| 646 | [Wanjiru Catherine](https://github.com/WanjiruCate) <sub>&#64;WanjiruCate</sub> | **109** | 104 | <sub>Nairobi Kenya</sub> |
-| 647 | [Matt Gathu](https://github.com/mattgathu) <sub>&#64;mattgathu</sub> | **109** | 81 | <sub>Kenya</sub> |
-| 648 | [Fred](https://github.com/KibutuJr) <sub>&#64;KibutuJr</sub> | **109** | 74 | <sub>Nairobi</sub> |
-| 649 | [Joe Karanja](https://github.com/joe052) <sub>&#64;joe052</sub> | **109** | 67 | <sub>Nairobi</sub> |
-| 650 | [Mary Syokau](https://github.com/QueenMary100) <sub>&#64;QueenMary100</sub> | **109** | 57 | <sub>Kenya</sub> |
-| 651 | [Ogonda Jack Omondi](https://github.com/jackomosh) <sub>&#64;jackomosh</sub> | **109** | 56 | <sub>Kenya</sub> |
-| 652 | [Spencer Ofwiti](https://github.com/SpencerOfwiti) <sub>&#64;SpencerOfwiti</sub> | **109** | 52 | <sub>Nairobi, Kenya</sub> |
-| 653 | [Renice Owino](https://github.com/Renice-Owino) <sub>&#64;Renice-Owino</sub> | **109** | 42 | <sub>Nairobi Kenya</sub> |
-| 654 | [Emmanuel](https://github.com/WangilaWakhongola) <sub>&#64;WangilaWakhongola</sub> | **109** | 29 | <sub>Juja</sub> |
+| 641 | [Spencer Ofwiti](https://github.com/SpencerOfwiti) <sub>&#64;SpencerOfwiti</sub> | **110** | 52 | <sub>Nairobi, Kenya</sub> |
+| 642 | [R&#95;Nzembei](https://github.com/RichardNzembei) <sub>&#64;RichardNzembei</sub> | **110** | 47 | <sub>Nairobi ,Kenya</sub> |
+| 643 | [Emmanuel](https://github.com/WangilaWakhongola) <sub>&#64;WangilaWakhongola</sub> | **110** | 29 | <sub>Juja</sub> |
+| 644 | [Xavier Milgo](https://github.com/xaviermilgo) <sub>&#64;xaviermilgo</sub> | **110** | 20 | <sub>Nairobi, Kenya</sub> |
+| 645 | [Keith Grahams](https://github.com/KeithGrahams) <sub>&#64;KeithGrahams</sub> | **110** | 13 | <sub>Kisumu</sub> |
+| 646 | [codegram](https://github.com/codegrann) <sub>&#64;codegrann</sub> | **110** | 12 | <sub>Juja, Kiambu Kenya</sub> |
+| 647 | [Chege Brian](https://github.com/ChegeBryan) <sub>&#64;ChegeBryan</sub> | **109** | 124 | <sub>Nairobi, Kenya</sub> |
+| 648 | [Mervin Gaitho](https://github.com/G-Mervo) <sub>&#64;G-Mervo</sub> | **109** | 107 | <sub>Nairobi</sub> |
+| 649 | [Wanjiru Catherine](https://github.com/WanjiruCate) <sub>&#64;WanjiruCate</sub> | **109** | 104 | <sub>Nairobi Kenya</sub> |
+| 650 | [Fred](https://github.com/KibutuJr) <sub>&#64;KibutuJr</sub> | **109** | 74 | <sub>Nairobi</sub> |
+| 651 | [Joe Karanja](https://github.com/joe052) <sub>&#64;joe052</sub> | **109** | 67 | <sub>Nairobi</sub> |
+| 652 | [Mary Syokau](https://github.com/QueenMary100) <sub>&#64;QueenMary100</sub> | **109** | 57 | <sub>Kenya</sub> |
+| 653 | [Ogonda Jack Omondi](https://github.com/jackomosh) <sub>&#64;jackomosh</sub> | **109** | 56 | <sub>Kenya</sub> |
+| 654 | [Renice Owino](https://github.com/Renice-Owino) <sub>&#64;Renice-Owino</sub> | **109** | 42 | <sub>Nairobi Kenya</sub> |
 | 655 | [Collins Gocho](https://github.com/CollinsGocho) <sub>&#64;CollinsGocho</sub> | **109** | 15 | <sub>Ongata Rongai</sub> |
 | 656 | [Paullaster Okoth](https://github.com/paullaster) <sub>&#64;paullaster</sub> | **108** | 213 | <sub>Kenya, Nairobi</sub> |
 | 657 | [Kiptanui Boaz](https://github.com/kiptanuiBoaz) <sub>&#64;kiptanuiBoaz</sub> | **108** | 158 | <sub>Nairobi, Kenya</sub> |
@@ -1675,7 +1675,7 @@
 | Nairobi-Kenya | 7 | ▏ | #309 <a href="https://github.com/Albert-Byrone">&#64;Albert-Byrone</a> |
 | Nairobi - Kenya | 6 | ▏ | #220 <a href="https://github.com/n-h-e-z-r-o-n">&#64;n-h-e-z-r-o-n</a> |
 | Eldoret | 4 | ▏ | #32 <a href="https://github.com/neilsohn9">&#64;neilsohn9</a> |
-| Juja | 4 | ▏ | #633 <a href="https://github.com/codegrann">&#64;codegrann</a> |
+| Juja | 4 | ▏ | #643 <a href="https://github.com/WangilaWakhongola">&#64;WangilaWakhongola</a> |
 | Murang&#39;a | 3 | ▏ | #192 <a href="https://github.com/Gakiri001">&#64;Gakiri001</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 75 followers.
+- Organizations are excluded. 2,499 attributed developers are tracked; the cutoff is 75 followers.
 - **Location discovery:** term 0 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

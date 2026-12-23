@@ -137,8 +137,8 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/ublue-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ublue-os/aurora"><b>ublue-os/aurora</b></a><br><sub>The ultimate productivity workstation</sub></td>
-<td align="right"><b>860</b></td>
-<td align="right">74</td>
+<td align="right"><b>861</b></td>
+<td align="right">75</td>
 <td>Shell</td>
 </tr>
 <tr>

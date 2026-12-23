@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 881</sub></a> |
+| <a href="../thailand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/thailand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/mightyiam"><img src="https://avatars.githubusercontent.com/u/635591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mightyiam"><b>Shahar &quot;Dawn&quot; Or</b></a><br><sub>&#64;mightyiam</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>446</b></td>
 <td align="right">201</td>
 <td><sub>Chiang Mai, Thailand</sub></td>
 </tr>
@@ -898,7 +898,7 @@
 | 256 | [Khaomi](https://github.com/Khaomi) <sub>&#64;Khaomi</sub> | **113** | 86 | <sub>Bangkok, Thailand</sub> |
 | 257 | [Natchapol Srisang](https://github.com/UtopiaBeam) <sub>&#64;UtopiaBeam</sub> | **113** | 46 | <sub>Thailand</sub> |
 | 258 | [Thapakon Niwongsa](https://github.com/Thapakon-thai) <sub>&#64;Thapakon-thai</sub> | **113** | 7 | <sub>Thailand</sub> |
-| 259 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **112** | 216 | <sub>Bangkok, Thailand</sub> |
+| 259 | [Noppakorn Kaewsalabnil](https://github.com/PunGrumpy) <sub>&#64;PunGrumpy</sub> | **112** | 217 | <sub>Bangkok, Thailand</sub> |
 | 260 | [Jose Barbosa](https://github.com/kidchenko) <sub>&#64;kidchenko</sub> | **112** | 120 | <sub>Bangkok</sub> |
 | 261 | [Atten/HS5TQA](https://github.com/nakhonthai) <sub>&#64;nakhonthai</sub> | **112** | 83 | <sub>Bangkok Thailand.</sub> |
 | 262 | [Kasidis Satangmongkol](https://github.com/toyeiei) <sub>&#64;toyeiei</sub> | **112** | 62 | <sub>Bangkok Thailand</sub> |

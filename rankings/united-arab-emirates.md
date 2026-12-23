@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/united-arab-emirates.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/united-arab-emirates.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/finom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finom/matreshka"><b>finom/matreshka</b></a><br><sub>An old-school framework, maintained since 2013: two-way data binding for the HTML you already have.</sub></td>
-<td align="right"><b>897</b></td>
+<td align="right"><b>898</b></td>
 <td align="right">66</td>
 <td>JavaScript</td>
 </tr>
@@ -493,17 +493,17 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><img src="https://github.com/zuhairhalawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuhairhalawa/idorbite"><b>zuhairhalawa/idorbite</b></a><br><sub>Static scanner that flags sibling-handler authorization gaps (IDOR / broken object-level authorization) in JS/TS backen…</sub></td>
-<td align="right"><b>857</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
+<td><img src="https://github.com/yukinarit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yukinarit/pyserde"><b>yukinarit/pyserde</b></a><br><sub>Yet another serialization library on top of dataclasses, inspired by serde-rs.</sub></td>
+<td align="right"><b>856</b></td>
+<td align="right">78</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">69</td>
-<td><img src="https://github.com/yukinarit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yukinarit/pyserde"><b>yukinarit/pyserde</b></a><br><sub>Yet another serialization library on top of dataclasses, inspired by serde-rs.</sub></td>
-<td align="right"><b>855</b></td>
-<td align="right">77</td>
-<td>Python</td>
+<td><img src="https://github.com/zuhairhalawa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zuhairhalawa/idorbite"><b>zuhairhalawa/idorbite</b></a><br><sub>Static scanner that flags sibling-handler authorization gaps (IDOR / broken object-level authorization) in JS/TS backen…</sub></td>
+<td align="right"><b>856</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">70</td>

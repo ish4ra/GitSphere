@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 915</sub></a> |
+| <a href="../algeria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/algeria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 920</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -777,8 +777,8 @@
 | 143 | [Walid Lamraoui](https://github.com/dzc0d3r) <sub>&#64;dzc0d3r</sub> | **113** | 194 | <sub>Algiers, Algeria</sub> |
 | 144 | [Sami Mazouz](https://github.com/SychO9) <sub>&#64;SychO9</sub> | **113** | 62 | <sub>Algeria</sub> |
 | 145 | [Syphax Ait oubelli](https://github.com/syphh) <sub>&#64;syphh</sub> | **113** | 17 | <sub>Algiers</sub> |
-| 146 | [Amine Khalil](https://github.com/kittisaksrisuwan) <sub>&#64;kittisaksrisuwan</sub> | **111** | 15 | <sub>Algiers, Algeria</sub> |
-| 147 | [Ayoub Benderdouch](https://github.com/Ayoubbenderdouch) <sub>&#64;Ayoubbenderdouch</sub> | **110** | 115 | <sub>Algerien</sub> |
+| 146 | [Amine Khalil](https://github.com/kittisaksrisuwan) <sub>&#64;kittisaksrisuwan</sub> | **112** | 15 | <sub>Algiers, Algeria</sub> |
+| 147 | [Ayoub Benderdouch](https://github.com/Ayoubbenderdouch) <sub>&#64;Ayoubbenderdouch</sub> | **111** | 115 | <sub>Algerien</sub> |
 | 148 | [Mouayed Keziz](https://github.com/mouayed-keziz) <sub>&#64;mouayed-keziz</sub> | **110** | 51 | <sub>Khenchela, Algeria</sub> |
 | 149 | [Tayeb](https://github.com/lumbrjx) <sub>&#64;lumbrjx</sub> | **110** | 47 | <sub>Algeria</sub> |
 | 150 | [Khalil Stark](https://github.com/KhaliLounis) <sub>&#64;KhaliLounis</sub> | **110** | 12 | <sub>Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,243 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,262 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

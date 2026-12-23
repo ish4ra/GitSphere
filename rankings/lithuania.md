@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/lithuania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 726</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -227,17 +227,17 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
+<td align="right"><b>835</b></td>
+<td align="right">63</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><img src="https://github.com/boxbilling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boxbilling/boxbilling"><b>boxbilling/boxbilling</b></a> <sub>archived</sub><br><sub>BoxBilling - Open source billing and client management software</sub></td>
 <td align="right"><b>832</b></td>
 <td align="right">367</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><img src="https://github.com/espkvm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/espkvm/espkvm"><b>espkvm/espkvm</b></a><br><sub>IP-KVM on the ESP32-P4: HDMI capture, USB keyboard and mouse, and a browser console over HTTPS</sub></td>
-<td align="right"><b>829</b></td>
-<td align="right">61</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">32</td>

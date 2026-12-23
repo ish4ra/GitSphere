@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 923</sub></a> |
+| <a href="../spain.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/spain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 927</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ai"><img src="https://avatars.githubusercontent.com/u/19343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ai"><b>Andrey Sitnik</b></a><br><sub>&#64;ai</sub></td>
-<td align="right"><b>10,234</b></td>
+<td align="right"><b>10,233</b></td>
 <td align="right">103</td>
 <td><sub>Barcelona, Spain</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/santifer"><img src="https://avatars.githubusercontent.com/u/256850418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/santifer"><b>Santiago Fernández de Valderrama Aparicio</b></a><br><sub>&#64;santifer</sub></td>
-<td align="right"><b>3,489</b></td>
+<td align="right"><b>3,491</b></td>
 <td align="right">34</td>
 <td><sub>Seville, Spain</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/JoseAlcerreca"><img src="https://avatars.githubusercontent.com/u/609125?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoseAlcerreca"><b>Jose Alcérreca</b></a><br><sub>&#64;JoseAlcerreca</sub></td>
-<td align="right"><b>3,326</b></td>
+<td align="right"><b>3,327</b></td>
 <td align="right">33</td>
 <td><sub>Madrid, Spain</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/leonardomso"><img src="https://avatars.githubusercontent.com/u/8030067?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leonardomso"><b>Leonardo Maldonado</b></a><br><sub>&#64;leonardomso</sub></td>
-<td align="right"><b>3,266</b></td>
+<td align="right"><b>3,267</b></td>
 <td align="right">76</td>
 <td><sub>Valencia, Spain</sub></td>
 </tr>
@@ -832,7 +832,7 @@
 | 198 | [Guillermo Angel](https://github.com/AdultLink) <sub>&#64;AdultLink</sub> | **493** | 7 | <sub>Madrid, Spain</sub> |
 | 199 | [Xose Pérez](https://github.com/xoseperez) <sub>&#64;xoseperez</sub> | **487** | 105 | <sub>Sant Pol de Mar, Barcelona</sub> |
 | 200 | [Galile0](https://github.com/G4lile0) <sub>&#64;G4lile0</sub> | **487** | 22 | <sub>Madrid (Spain)</sub> |
-| 201 | [Yago](https://github.com/yagop) <sub>&#64;yagop</sub> | **485** | 79 | <sub>Madrid, Spain</sub> |
+| 201 | [Yago](https://github.com/yagop) <sub>&#64;yagop</sub> | **486** | 79 | <sub>Madrid, Spain</sub> |
 | 202 | [Ari](https://github.com/ArianeJDB) <sub>&#64;ArianeJDB</sub> | **484** | 77 | <sub>Madrid</sub> |
 | 203 | [Ricardo García Vega](https://github.com/bigardone) <sub>&#64;bigardone</sub> | **482** | 100 | <sub>Asturias, Spain</sub> |
 | 204 | [Lupo Montero](https://github.com/lupomontero) <sub>&#64;lupomontero</sub> | **481** | 130 | <sub>Madrid, España</sub> |

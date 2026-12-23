@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 625</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kosovo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 629</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -26,7 +26,7 @@
 <td align="right">🥇</td>
 <td><img src="https://github.com/arddluma.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arddluma/awesome-list-rpc-nodes-providers"><b>arddluma/awesome-list-rpc-nodes-providers</b></a><br><sub>A curated list of awesome Node providers and public RPC endpoints for Ethereum, BSC, Gnosis (xDAI), Fantom, Avalanche,…</sub></td>
 <td align="right"><b>918</b></td>
-<td align="right">248</td>
+<td align="right">247</td>
 <td>—</td>
 </tr>
 <tr>

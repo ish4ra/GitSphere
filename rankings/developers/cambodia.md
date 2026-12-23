@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| <a href="../cambodia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 893</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -185,24 +185,24 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tochratana"><b>Toch Ratana</b></a><br><sub>&#64;tochratana</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">73</td>
-<td><sub>Phnom Penh, Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
 <td><a href="https://github.com/jensendarren"><img src="https://avatars.githubusercontent.com/u/165351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jensendarren"><b>Darren Jensen</b></a><br><sub>&#64;jensendarren</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">74</td>
 <td><sub>Phnom Penh</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">25</td>
 <td><a href="https://github.com/TaiNgonheng"><img src="https://avatars.githubusercontent.com/u/141310795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaiNgonheng"><b>Marine</b></a><br><sub>&#64;TaiNgonheng</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">58</td>
 <td><sub>Phnom Penh</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/tochratana"><img src="https://avatars.githubusercontent.com/u/159990218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tochratana"><b>Toch Ratana</b></a><br><sub>&#64;tochratana</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">73</td>
+<td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -987,7 +987,7 @@
 | 345 | [Sovann Lyna](https://github.com/LynaSovann) <sub>&#64;LynaSovann</sub> | **13** | 21 | <sub>Phnom Penh, Cambodia</sub> |
 | 346 | [BoB](https://github.com/putheka) <sub>&#64;putheka</sub> | **13** | 21 | <sub>Cambodia-Phnom Penh</sub> |
 | 347 | [Borey Lim](https://github.com/borey) <sub>&#64;borey</sub> | **13** | 20 | <sub>Cambodia</sub> |
-| 348 | [Kong Sothearith](https://github.com/K-Sothearith) <sub>&#64;K-Sothearith</sub> | **13** | 19 | <sub>Phnom Penh, Cambodia</sub> |
+| 348 | [Kong Sothearith](https://github.com/K-Sothearith) <sub>&#64;K-Sothearith</sub> | **13** | 20 | <sub>Phnom Penh, Cambodia</sub> |
 | 349 | [HourMeng](https://github.com/Hour-Meng) <sub>&#64;Hour-Meng</sub> | **13** | 17 | <sub>Cambodia</sub> |
 | 350 | [Khy Punnreay](https://github.com/punnreaykhy) <sub>&#64;punnreaykhy</sub> | **13** | 17 | <sub>Phnom Penh, Cambodia</sub> |
 | 351 | [Bunnarith Heang](https://github.com/BunnarithHeang) <sub>&#64;BunnarithHeang</sub> | **13** | 14 | <sub>Cambodia</sub> |

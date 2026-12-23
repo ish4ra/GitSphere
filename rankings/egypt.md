@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 947</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/egypt.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/egypt.md">🔥<br><sub>Contributors</sub><br><sub>🟡 953</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -438,8 +438,8 @@
 <tr>
 <td align="right">60</td>
 <td><img src="https://github.com/abdullahtarek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdullahtarek/tennis_analysis"><b>abdullahtarek/tennis&#95;analysis</b></a><br><sub>This project analyzes Tennis players in a video to measure their speed, ball shot speed and number of shots. This proje…</sub></td>
-<td align="right"><b>919</b></td>
-<td align="right">281</td>
+<td align="right"><b>920</b></td>
+<td align="right">282</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
@@ -451,16 +451,16 @@
 </tr>
 <tr>
 <td align="right">62</td>
-<td><img src="https://github.com/ctf0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctf0/Laravel-Media-Manager"><b>ctf0/Laravel-Media-Manager</b></a> <sub>archived</sub><br><sub>A &quot;Vuejs &amp; Laravel&quot; Media Manager With Tons of Features</sub></td>
-<td align="right"><b>837</b></td>
-<td align="right">179</td>
+<td><img src="https://github.com/mixooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixooo/Soranix"><b>mixooo/Soranix</b></a><br><sub>Soranix: classic-style desktop music player for Spotify Free/Premium, SoundCloud, YouTube Music, Plex, Pandora, Navidro…</sub></td>
+<td align="right"><b>838</b></td>
+<td align="right">89</td>
 <td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><img src="https://github.com/mixooo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mixooo/Soranix"><b>mixooo/Soranix</b></a><br><sub>Soranix: classic-style desktop music player for Spotify Free/Premium, SoundCloud, YouTube Music, Plex, Pandora, Navidro…</sub></td>
-<td align="right"><b>836</b></td>
-<td align="right">89</td>
+<td><img src="https://github.com/ctf0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctf0/Laravel-Media-Manager"><b>ctf0/Laravel-Media-Manager</b></a> <sub>archived</sub><br><sub>A &quot;Vuejs &amp; Laravel&quot; Media Manager With Tons of Features</sub></td>
+<td align="right"><b>837</b></td>
+<td align="right">179</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -473,7 +473,7 @@
 <tr>
 <td align="right">65</td>
 <td><img src="https://github.com/CATReloaded.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CATReloaded/CATReloaded-Circles-Roadmaps"><b>CATReloaded/CATReloaded-Circles-Roadmaps</b></a><br><sub>Roadmaps for CAT Reloaded across seasons and years.</sub></td>
-<td align="right"><b>812</b></td>
+<td align="right"><b>813</b></td>
 <td align="right">79</td>
 <td>—</td>
 </tr>

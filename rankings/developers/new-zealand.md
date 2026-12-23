@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 888</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 895</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -914,8 +914,8 @@
 | 272 | [Rich Dougherty](https://github.com/richdougherty) <sub>&#64;richdougherty</sub> | **116** | 130 | <sub>New Zealand</sub> |
 | 273 | [Luke Hardiman](https://github.com/lukesUbuntu) <sub>&#64;lukesUbuntu</sub> | **116** | 63 | <sub>Palmerston North</sub> |
 | 274 | [Ashley Schroder](https://github.com/aschroder) <sub>&#64;aschroder</sub> | **116** | 18 | <sub>Auckland</sub> |
-| 275 | [ilovemycomputr](https://github.com/ilovemycomputr) <sub>&#64;ilovemycomputr</sub> | **116** | 2 | <sub>🇳🇿</sub> |
-| 276 | [Nigel Sampson](https://github.com/nigel-sampson) <sub>&#64;nigel-sampson</sub> | **115** | 32 | <sub>Auckland, New Zealand</sub> |
+| 275 | [Nigel Sampson](https://github.com/nigel-sampson) <sub>&#64;nigel-sampson</sub> | **115** | 32 | <sub>Auckland, New Zealand</sub> |
+| 276 | [ilovemycomputr](https://github.com/ilovemycomputr) <sub>&#64;ilovemycomputr</sub> | **115** | 2 | <sub>🇳🇿</sub> |
 | 277 | [Jared Recomendable](https://github.com/JDCRecomendable) <sub>&#64;JDCRecomendable</sub> | **113** | 40 | <sub>Auckland, New Zealand</sub> |
 | 278 | [Excigma](https://github.com/Excigma) <sub>&#64;Excigma</sub> | **113** | 21 | <sub>Auckland, New Zealand</sub> |
 | 279 | [Imran Ismail](https://github.com/imranismail) <sub>&#64;imranismail</sub> | **112** | 135 | <sub>New Zealand</sub> |

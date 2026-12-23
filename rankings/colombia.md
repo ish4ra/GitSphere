@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 947</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/colombia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/colombia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 955</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><img src="https://github.com/scastillo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scastillo/not-youtube-dl"><b>scastillo/not-youtube-dl</b></a><br><sub>This is not youtube-dl</sub></td>
-<td align="right"><b>876</b></td>
-<td align="right">320</td>
-<td>Python</td>
+<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
+<td align="right"><b>905</b></td>
+<td align="right">123</td>
+<td>Java</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><img src="https://github.com/lordnordic-debug.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lordnordic-debug/StradaOS"><b>lordnordic-debug/StradaOS</b></a><br><sub>A new lease on life for your vehicle’s Android screen.</sub></td>
-<td align="right"><b>843</b></td>
-<td align="right">120</td>
-<td>Java</td>
+<td><img src="https://github.com/scastillo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/scastillo/not-youtube-dl"><b>scastillo/not-youtube-dl</b></a><br><sub>This is not youtube-dl</sub></td>
+<td align="right"><b>875</b></td>
+<td align="right">320</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">21</td>

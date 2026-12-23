@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 751</sub></a> |
+| <a href="../china.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/china.md">🔥<br><sub>Contributors</sub><br><sub>🟡 758</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/xiaolai"><img src="https://avatars.githubusercontent.com/u/152970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xiaolai"><b>xiaolai</b></a><br><sub>&#64;xiaolai</sub></td>
-<td align="right"><b>24,406</b></td>
+<td align="right"><b>24,407</b></td>
 <td align="right">200</td>
 <td><sub>beijing</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/alchaincyf"><img src="https://avatars.githubusercontent.com/u/127714341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alchaincyf"><b>花叔</b></a><br><sub>&#64;alchaincyf</sub></td>
-<td align="right"><b>14,031</b></td>
+<td align="right"><b>14,032</b></td>
 <td align="right">101</td>
 <td><sub>China</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/yetone"><img src="https://avatars.githubusercontent.com/u/1206493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yetone"><b>yetone</b></a><br><sub>&#64;yetone</sub></td>
-<td align="right"><b>12,033</b></td>
+<td align="right"><b>12,035</b></td>
 <td align="right">642</td>
 <td><sub>China</sub></td>
 </tr>
@@ -894,7 +894,7 @@
 | 252 | [辉鸭蛋](https://github.com/huiyadanli) <sub>&#64;huiyadanli</sub> | **2,421** | 44 | <sub>Hangzhou,China</sub> |
 | 253 | [Benny Huo](https://github.com/bennyhuo) <sub>&#64;bennyhuo</sub> | **2,416** | 119 | <sub>Beijing</sub> |
 | 254 | [Ming Xu (徐明)](https://github.com/shibing624) <sub>&#64;shibing624</sub> | **2,409** | 95 | <sub>Beijing, China</sub> |
-| 255 | [Libin YANG](https://github.com/yanglbme) <sub>&#64;yanglbme</sub> | **2,399** | 10 | <sub>Shenzhen, China</sub> |
+| 255 | [Libin YANG](https://github.com/yanglbme) <sub>&#64;yanglbme</sub> | **2,398** | 10 | <sub>Shenzhen, China</sub> |
 | 256 | [OpenGithubs](https://github.com/OpenGithubs) <sub>&#64;OpenGithubs</sub> | **2,388** | 63 | <sub>China</sub> |
 | 257 | [杨充](https://github.com/yangchong211) <sub>&#64;yangchong211</sub> | **2,388** | 35 | <sub>wuhan</sub> |
 | 258 | [Richasy](https://github.com/Richasy) <sub>&#64;Richasy</sub> | **2,384** | 107 | <sub>Suzhou, China</sub> |
@@ -1228,7 +1228,7 @@
 | 578 | [msnh2012](https://github.com/msnh2012) <sub>&#64;msnh2012</sub> | **1,248** | 589 | <sub>Beijing,China</sub> |
 | 579 | [Dazui](https://github.com/imDazui) <sub>&#64;imDazui</sub> | **1,248** | 73 | <sub>Beijing</sub> |
 | 580 | [androidwing](https://github.com/githubwing) <sub>&#64;githubwing</sub> | **1,248** | 48 | <sub>guangzhou,China</sub> |
-| 581 | [Eric Zhao](https://github.com/sczyh30) <sub>&#64;sczyh30</sub> | **1,246** | 64 | <sub>Hangzhou, China</sub> |
+| 581 | [Eric Zhao](https://github.com/sczyh30) <sub>&#64;sczyh30</sub> | **1,247** | 64 | <sub>Hangzhou, China</sub> |
 | 582 | [Weinan Zhang](https://github.com/wnzhang) <sub>&#64;wnzhang</sub> | **1,246** | 12 | <sub>Shanghai, China</sub> |
 | 583 | [Ralph Li](https://github.com/adad184) <sub>&#64;adad184</sub> | **1,241** | 34 | <sub>China</sub> |
 | 584 | [做游戏的景夫](https://github.com/neil3d) <sub>&#64;neil3d</sub> | **1,240** | 29 | <sub>Beijing</sub> |
@@ -1240,8 +1240,8 @@
 | 590 | [ryan4yin &#124; 二花](https://github.com/ryan4yin) <sub>&#64;ryan4yin</sub> | **1,226** | 132 | <sub>China</sub> |
 | 591 | [TonyCrane](https://github.com/TonyCrane) <sub>&#64;TonyCrane</sub> | **1,225** | 47 | <sub>Hangzhou, China</sub> |
 | 592 | [高军 (GoJun)](https://github.com/Freelander) <sub>&#64;Freelander</sub> | **1,223** | 49 | <sub>Guangzhou, China</sub> |
-| 593 | [ansonzhang](https://github.com/anjoy8) <sub>&#64;anjoy8</sub> | **1,221** | 47 | <sub>Beijing China</sub> |
-| 594 | [the&#95;flash](https://github.com/lightningMan) <sub>&#64;lightningMan</sub> | **1,221** | 39 | <sub>ShangHai China</sub> |
+| 593 | [the&#95;flash](https://github.com/lightningMan) <sub>&#64;lightningMan</sub> | **1,222** | 39 | <sub>ShangHai China</sub> |
+| 594 | [ansonzhang](https://github.com/anjoy8) <sub>&#64;anjoy8</sub> | **1,221** | 47 | <sub>Beijing China</sub> |
 | 595 | [Shuyi Wang](https://github.com/wshuyi) <sub>&#64;wshuyi</sub> | **1,217** | 149 | <sub>Tianjin</sub> |
 | 596 | [Sophia&#64;UCAS](https://github.com/Sophia-11) <sub>&#64;Sophia-11</sub> | **1,215** | 20 | <sub>Beijing</sub> |
 | 597 | [LPZ](https://github.com/lipengzhou) <sub>&#64;lipengzhou</sub> | **1,210** | 57 | <sub>Beijing, China</sub> |
@@ -1504,9 +1504,9 @@
 | 846 | [郭永峰](https://github.com/GuoYongfeng) <sub>&#64;GuoYongfeng</sub> | **903** | 161 | <sub>Beijing City, Haidian District…</sub> |
 | 847 | [Andy Zhang](https://github.com/andyzhangx) <sub>&#64;andyzhangx</sub> | **902** | 103 | <sub>Shanghai</sub> |
 | 848 | [Jenly](https://github.com/jenly1314) <sub>&#64;jenly1314</sub> | **902** | 65 | <sub>China</sub> |
-| 849 | [idealclover](https://github.com/idealclover) <sub>&#64;idealclover</sub> | **902** | 56 | <sub>Beijing, China</sub> |
-| 850 | [Rui Wang](https://github.com/isnowfy) <sub>&#64;isnowfy</sub> | **902** | 41 | <sub>China</sub> |
-| 851 | [netcon](https://github.com/conwnet) <sub>&#64;conwnet</sub> | **901** | 97 | <sub>China</sub> |
+| 849 | [Rui Wang](https://github.com/isnowfy) <sub>&#64;isnowfy</sub> | **902** | 41 | <sub>China</sub> |
+| 850 | [netcon](https://github.com/conwnet) <sub>&#64;conwnet</sub> | **901** | 97 | <sub>China</sub> |
+| 851 | [idealclover](https://github.com/idealclover) <sub>&#64;idealclover</sub> | **901** | 56 | <sub>Beijing, China</sub> |
 | 852 | [lawlite](https://github.com/lawlite19) <sub>&#64;lawlite19</sub> | **901** | 39 | <sub>Nanjing, China</sub> |
 | 853 | [9ian1i](https://github.com/Qianlitp) <sub>&#64;Qianlitp</sub> | **901** | 35 | <sub>Hangzhou</sub> |
 | 854 | [新运维社区](https://github.com/unixhot) <sub>&#64;unixhot</sub> | **900** | 37 | <sub>BeiJing</sub> |

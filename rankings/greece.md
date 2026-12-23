@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 913</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/greece.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 919</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -494,8 +494,8 @@
 <tr>
 <td align="right">68</td>
 <td><img src="https://github.com/Swordpdf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Swordpdf/ps5-fgng"><b>Swordpdf/ps5-fgng</b></a><br><sub>FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game…</sub></td>
-<td align="right"><b>907</b></td>
-<td align="right">79</td>
+<td align="right"><b>920</b></td>
+<td align="right">78</td>
 <td>C</td>
 </tr>
 <tr>
@@ -529,14 +529,14 @@
 <tr>
 <td align="right">73</td>
 <td><img src="https://github.com/dimtpap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dimtpap/obs-pipewire-audio-capture"><b>dimtpap/obs-pipewire-audio-capture</b></a><br><sub>Audio device and application capture for OBS Studio using PipeWire</sub></td>
-<td align="right"><b>870</b></td>
+<td align="right"><b>871</b></td>
 <td align="right">25</td>
 <td>C</td>
 </tr>
 <tr>
 <td align="right">74</td>
 <td><img src="https://github.com/manoss96.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/manoss96/pregex"><b>manoss96/pregex</b></a><br><sub>PRegEx - Programmable Regular Expressions</sub></td>
-<td align="right"><b>857</b></td>
+<td align="right"><b>858</b></td>
 <td align="right">25</td>
 <td>Python</td>
 </tr>

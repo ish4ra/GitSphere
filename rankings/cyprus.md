@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/cyprus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -229,13 +229,13 @@
 <td align="right">30</td>
 <td><img src="https://github.com/helmwave.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/helmwave/helmwave"><b>helmwave/helmwave</b></a><br><sub>New 🌊 wave for &#64;helm</sub></td>
 <td align="right"><b>902</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td>Go</td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><img src="https://github.com/sudoguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sudoguy/tiktokpy"><b>sudoguy/tiktokpy</b></a><br><sub>Tool for automated TikTok interactions</sub></td>
-<td align="right"><b>886</b></td>
+<td align="right"><b>885</b></td>
 <td align="right">163</td>
 <td>Python</td>
 </tr>
@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><img src="https://github.com/protesilaos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/protesilaos/denote"><b>protesilaos/denote</b></a><br><sub>Efficient file-naming scheme to organise files and write notes with Emacs</sub></td>
 <td align="right"><b>884</b></td>
-<td align="right">97</td>
+<td align="right">98</td>
 <td>Emacs Lisp</td>
 </tr>
 <tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/AdguardTeam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AdguardTeam/ContentBlocker"><b>AdguardTeam/ContentBlocker</b></a><br><sub>Content blocking extension for Samsung Internet and Yandex Browser</sub></td>
-<td align="right"><b>779</b></td>
+<td align="right"><b>780</b></td>
 <td align="right">159</td>
 <td>Java</td>
 </tr>
@@ -765,7 +765,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 331 stars; 150 attributed candidates are tracked.
 - 97 multi-repository owners are queued for expansion.
-- **Location discovery:** term 14 of 105 in round 1.
+- **Location discovery:** term 17 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

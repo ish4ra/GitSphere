@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 779</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/tian2992"><img src="https://avatars.githubusercontent.com/u/203330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tian2992"><b>Sebastian Oliva</b></a><br><sub>&#64;tian2992</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">136</td>
-<td><sub>Guatemala</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
 <td><a href="https://github.com/elmergustavo"><img src="https://avatars.githubusercontent.com/u/42653934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmergustavo"><b>Gustavo (tavcode)</b></a><br><sub>&#64;elmergustavo</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">112</td>
 <td><sub>Quetzaltenango, Guatemala</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
+<td><a href="https://github.com/tian2992"><img src="https://avatars.githubusercontent.com/u/203330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tian2992"><b>Sebastian Oliva</b></a><br><sub>&#64;tian2992</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">136</td>
+<td><sub>Guatemala</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -1667,7 +1667,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Guatemala City | 87 | ████████ | #27 <a href="https://github.com/bryan-ignacio">&#64;bryan-ignacio</a> |
-| Quetzaltenango | 32 | ███ | #20 <a href="https://github.com/elmergustavo">&#64;elmergustavo</a> |
+| Quetzaltenango | 32 | ███ | #19 <a href="https://github.com/elmergustavo">&#64;elmergustavo</a> |
 | Ciudad de Guatemala | 14 | █▎ | #165 <a href="https://github.com/estuardodev">&#64;estuardodev</a> |
 | Antigua Guatemala | 5 | ▌ | #267 <a href="https://github.com/roboli">&#64;roboli</a> |
 | Huehuetenango | 4 | ▍ | #201 <a href="https://github.com/aalonzolu">&#64;aalonzolu</a> |

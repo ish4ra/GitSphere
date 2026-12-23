@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 842</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,282</b></td>
+<td align="right"><b>1,283</b></td>
 <td align="right">233</td>
 <td><sub>Tallinn</sub></td>
 </tr>
@@ -591,37 +591,37 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/simonoff"><img src="https://avatars.githubusercontent.com/u/14304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonoff"><b>Oleksandr Simonov</b></a><br><sub>&#64;simonoff</sub></td>
-<td align="right"><b>115</b></td>
-<td align="right">166</td>
-<td><sub>Tallinn, Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/stefanoamorelli"><img src="https://avatars.githubusercontent.com/u/10986064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stefanoamorelli"><b>Stefano Amorelli</b></a><br><sub>&#64;stefanoamorelli</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">162</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/pongstr"><img src="https://avatars.githubusercontent.com/u/962502?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pongstr"><b>pongstr</b></a><br><sub>&#64;pongstr</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">70</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Wolg"><img src="https://avatars.githubusercontent.com/u/538630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wolg"><b>Stanislav Chistenko</b></a><br><sub>&#64;Wolg</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">59</td>
 <td><sub>Tallinn</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">85</td>
 <td><a href="https://github.com/vintagedave"><img src="https://avatars.githubusercontent.com/u/8351450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vintagedave"><b>David Millington</b></a><br><sub>&#64;vintagedave</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">17</td>
+<td><sub>Tallinn, Estonia</sub></td>
+</tr>
+<tr>
+<td align="right">86</td>
+<td><a href="https://github.com/simonoff"><img src="https://avatars.githubusercontent.com/u/14304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonoff"><b>Oleksandr Simonov</b></a><br><sub>&#64;simonoff</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">166</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
@@ -766,9 +766,9 @@
 | 132 | [Andreas Tasoulas](https://github.com/atas76) <sub>&#64;atas76</sub> | **79** | 35 | <sub>Tallinn</sub> |
 | 133 | [Braffolk](https://github.com/Braffolk) <sub>&#64;Braffolk</sub> | **77** | 24 | <sub>Estonia</sub> |
 | 134 | [Bəxtiyar](https://github.com/bachgarash) <sub>&#64;bachgarash</sub> | **77** | 21 | <sub>Tallinn, Estonia</sub> |
-| 135 | [David Verhasselt](https://github.com/dv) <sub>&#64;dv</sub> | **76** | 89 | <sub>Tallinn, Estonia</sub> |
-| 136 | [Dav Hojt](https://github.com/davhojt) <sub>&#64;davhojt</sub> | **76** | 1 | <sub>Tartu, Estonia</sub> |
-| 137 | [Carl Rannaberg](https://github.com/carlrannaberg) <sub>&#64;carlrannaberg</sub> | **76** | 0 | <sub>Tallinn</sub> |
+| 135 | [Carl Rannaberg](https://github.com/carlrannaberg) <sub>&#64;carlrannaberg</sub> | **77** | 0 | <sub>Tallinn</sub> |
+| 136 | [David Verhasselt](https://github.com/dv) <sub>&#64;dv</sub> | **76** | 89 | <sub>Tallinn, Estonia</sub> |
+| 137 | [Dav Hojt](https://github.com/davhojt) <sub>&#64;davhojt</sub> | **76** | 1 | <sub>Tartu, Estonia</sub> |
 | 138 | [Madis Pink](https://github.com/madisp) <sub>&#64;madisp</sub> | **75** | 87 | <sub>Estonia</sub> |
 | 139 | [Roman Nuritdinov](https://github.com/Ky6uk) <sub>&#64;Ky6uk</sub> | **75** | 18 | <sub>Tallinn, Estonia</sub> |
 | 140 | [Ümit KARAÇİVİ](https://github.com/ukaracivio) <sub>&#64;ukaracivio</sub> | **75** | 0 | <sub>Tallinn / Estonia</sub> |

@@ -6,9 +6,9 @@
 "terms": {"count":123,"fingerprint":"123:985f2af0"},
 "termIndex": 19,
 "specIndex": 0,
-"active": {"term":"Sarajevo","kind":"users","queue":[{"metric":[48829,97656],"created":null,"cursor":null,"page":1},{"metric":[0,48828],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T12:27:07.136Z","stats":{"splits":11,"leaves":10,"pages":10}},
+"active": {"term":"Sarajevo","kind":"users","queue":[{"metric":[6104,12207],"created":null,"cursor":null,"page":1},{"metric":[0,6103],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T12:27:07.136Z","stats":{"splits":14,"leaves":13,"pages":13}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":276,"pages":209,"accounts":5890},
+"stats": {"requests":282,"pages":212,"accounts":5890},
 "updatedAt": "2026-12-22T12:27:07.136Z"
 }

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/romania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/romania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 882</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -634,15 +634,15 @@
 <tr>
 <td align="right">88</td>
 <td><img src="https://github.com/invergent-ai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/invergent-ai/surogate"><b>invergent-ai/surogate</b></a><br><sub>Train and serve LLMs at extreme speed and massive throughput.</sub></td>
-<td align="right"><b>901</b></td>
-<td align="right">18</td>
+<td align="right"><b>903</b></td>
+<td align="right">19</td>
 <td>C++</td>
 </tr>
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/imbaniac.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/imbaniac/awesome-blockchain"><b>imbaniac/awesome-blockchain</b></a><br><sub>Curated list of blockchain services and exchanges 🔥🏦🔥🏦🔥🏦🔥</sub></td>
 <td align="right"><b>894</b></td>
-<td align="right">172</td>
+<td align="right">173</td>
 <td>—</td>
 </tr>
 <tr>
@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
+<td align="right"><b>790</b></td>
+<td align="right">156</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><img src="https://github.com/peterbuga.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/peterbuga/HASS-sonoff-ewelink"><b>peterbuga/HASS-sonoff-ewelink</b></a> <sub>archived</sub><br><sub>Home Assistant component to control Sonoff/eWeLink devices with original firmware</sub></td>
 <td align="right"><b>789</b></td>
 <td align="right">280</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/decebals.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/decebals/claude-code-java"><b>decebals/claude-code-java</b></a><br><sub>Reusable AI development infrastructure for Java projects, optimized for Claude Code</sub></td>
-<td align="right"><b>789</b></td>
-<td align="right">156</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -753,7 +753,7 @@
 | Lua | 1 | ▎ | 2.1k | #36 <a href="https://github.com/3rd/image.nvim">3rd/image.nvim</a> |
 | CMake | 1 | ▎ | 1.9k | #39 <a href="https://github.com/filipdutescu/modern-cpp-template">filipdutescu/modern-cpp-template</a> |
 | Assembly | 1 | ▎ | 936 | #83 <a href="https://github.com/icebreaker/floppybird">icebreaker/floppybird</a> |
-| Shell | 1 | ▎ | 789 | #98 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
+| Shell | 1 | ▎ | 790 | #97 <a href="https://github.com/decebals/claude-code-java">decebals/claude-code-java</a> |
 
 </details>
 

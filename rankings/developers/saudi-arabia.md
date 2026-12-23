@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 770</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 776</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -742,12 +742,12 @@
 | 108 | [Hamoud Alhoqbani](https://github.com/alhoqbani) <sub>&#64;alhoqbani</sub> | **122** | 125 | <sub>Jeddah, Saudi Arabia</sub> |
 | 109 | [Mohamed Mostafa](https://github.com/mohamedCleanCode) <sub>&#64;mohamedCleanCode</sub> | **120** | 89 | <sub>Riyadh, Saudi Arabia</sub> |
 | 110 | [0xr2r](https://github.com/0xr2r) <sub>&#64;0xr2r</sub> | **119** | 22 | <sub>Saudi Arabia</sub> |
-| 111 | [Ibraheam Alkhalifah](https://github.com/ibraheeamm) <sub>&#64;ibraheeamm</sub> | **118** | 59 | <sub>Saudi Arabia - Riyadh</sub> |
-| 112 | [Bassam](https://github.com/ibaame) <sub>&#64;ibaame</sub> | **118** | 34 | <sub>Saudi Arabia</sub> |
-| 113 | [Omar Ashraf](https://github.com/omarashrafwagih) <sub>&#64;omarashrafwagih</sub> | **118** | 20 | <sub>Saudi Arabia, Riyadh</sub> |
-| 114 | [Yousuf Omer](https://github.com/JoDeveloper) <sub>&#64;JoDeveloper</sub> | **117** | 149 | <sub>Riyadh SA</sub> |
-| 115 | [Heba Omar](https://github.com/Heba-WebDev) <sub>&#64;Heba-WebDev</sub> | **117** | 109 | <sub>Saudi Arabia</sub> |
-| 116 | [Abdullah Almehmadi](https://github.com/abdullaheid) <sub>&#64;abdullaheid</sub> | **117** | 0 | <sub>KSA</sub> |
+| 111 | [Bassam](https://github.com/ibaame) <sub>&#64;ibaame</sub> | **118** | 34 | <sub>Saudi Arabia</sub> |
+| 112 | [Omar Ashraf](https://github.com/omarashrafwagih) <sub>&#64;omarashrafwagih</sub> | **118** | 20 | <sub>Saudi Arabia, Riyadh</sub> |
+| 113 | [Yousuf Omer](https://github.com/JoDeveloper) <sub>&#64;JoDeveloper</sub> | **117** | 149 | <sub>Riyadh SA</sub> |
+| 114 | [Heba Omar](https://github.com/Heba-WebDev) <sub>&#64;Heba-WebDev</sub> | **117** | 109 | <sub>Saudi Arabia</sub> |
+| 115 | [Abdullah Almehmadi](https://github.com/abdullaheid) <sub>&#64;abdullaheid</sub> | **117** | 0 | <sub>KSA</sub> |
+| 116 | [Ibraheam Alkhalifah](https://github.com/ibraheeamm) <sub>&#64;ibraheeamm</sub> | **116** | 59 | <sub>Saudi Arabia - Riyadh</sub> |
 | 117 | [Saif Al-Harthi](https://github.com/saifalharthi) <sub>&#64;saifalharthi</sub> | **116** | 23 | <sub>Jeddah</sub> |
 | 118 | [Musaab Kubbi](https://github.com/MusaabK99) <sub>&#64;MusaabK99</sub> | **116** | 6 | <sub>Saudi Arabia</sub> |
 | 119 | [Barakat](https://github.com/Barakat) <sub>&#64;Barakat</sub> | **116** | 4 | <sub>Saudi Arabia</sub> |
@@ -1671,7 +1671,7 @@
 | Dhahran | 15 | ▍ | #14 <a href="https://github.com/zaidalyafeai">&#64;zaidalyafeai</a> |
 | Thuwal | 15 | ▍ | #22 <a href="https://github.com/davidrpugh">&#64;davidrpugh</a> |
 | Dammam | 14 | ▍ | #13 <a href="https://github.com/pr-Mais">&#64;pr-Mais</a> |
-| Saudi Arabia - Riyadh | 9 | ▎ | #111 <a href="https://github.com/ibraheeamm">&#64;ibraheeamm</a> |
+| Saudi Arabia - Riyadh | 9 | ▎ | #116 <a href="https://github.com/ibraheeamm">&#64;ibraheeamm</a> |
 | Riyadh - Saudi Arabia | 8 | ▎ | #67 <a href="https://github.com/musabkhunaijir">&#64;musabkhunaijir</a> |
 | Al Khobar | 7 | ▎ | #160 <a href="https://github.com/alioh">&#64;alioh</a> |
 | Saudi Arabia - Jeddah | 7 | ▎ | #171 <a href="https://github.com/emran-alhaddad">&#64;emran-alhaddad</a> |

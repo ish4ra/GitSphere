@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 890</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 897</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -838,10 +838,10 @@
 | 204 | [Nethmi Himashi Fernando Pulle](https://github.com/nethmihfernando) <sub>&#64;nethmihfernando</sub> | **115** | 23 | <sub>Sri Lanka</sub> |
 | 205 | [nipuna&#95;piyumal](https://github.com/PiyumalNipuna60) <sub>&#64;PiyumalNipuna60</sub> | **114** | 123 | <sub>galle,sri lanka</sub> |
 | 206 | [Kushan Gayantha](https://github.com/Kushan2k) <sub>&#64;Kushan2k</sub> | **114** | 79 | <sub>Kurunegala</sub> |
-| 207 | [Tiroshan Madushanka](https://github.com/tiroshanm) <sub>&#64;tiroshanm</sub> | **114** | 50 | <sub>Colombo, Sri Lanka</sub> |
-| 208 | [Prasath](https://github.com/prasath95) <sub>&#64;prasath95</sub> | **114** | 47 | <sub>Jaffna</sub> |
-| 209 | [Rasanjali Herath](https://github.com/RasanjaliHerath) <sub>&#64;RasanjaliHerath</sub> | **113** | 54 | <sub>Nuwara-Eliya, Sri Lanka</sub> |
-| 210 | [Adhishtanaka Kulasooriya](https://github.com/Adhishtanaka) <sub>&#64;Adhishtanaka</sub> | **113** | 48 | <sub>Sri Lanka</sub> |
+| 207 | [Rasanjali Herath](https://github.com/RasanjaliHerath) <sub>&#64;RasanjaliHerath</sub> | **114** | 54 | <sub>Nuwara-Eliya, Sri Lanka</sub> |
+| 208 | [Tiroshan Madushanka](https://github.com/tiroshanm) <sub>&#64;tiroshanm</sub> | **114** | 50 | <sub>Colombo, Sri Lanka</sub> |
+| 209 | [Adhishtanaka Kulasooriya](https://github.com/Adhishtanaka) <sub>&#64;Adhishtanaka</sub> | **114** | 48 | <sub>Sri Lanka</sub> |
+| 210 | [Prasath](https://github.com/prasath95) <sub>&#64;prasath95</sub> | **114** | 47 | <sub>Jaffna</sub> |
 | 211 | [TKW Arachchige](https://github.com/kawodyaarachchige) <sub>&#64;kawodyaarachchige</sub> | **112** | 83 | <sub>Matara , Sri Lanka</sub> |
 | 212 | [Sachini Dissanayaka](https://github.com/ChathurikaDissanayaka) <sub>&#64;ChathurikaDissanayaka</sub> | **112** | 81 | <sub>Sri Lanka</sub> |
 | 213 | [Dasun Thamash](https://github.com/dasunthamsh) <sub>&#64;dasunthamsh</sub> | **111** | 27 | <sub>Srilanka,galle</sub> |

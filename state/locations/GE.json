@@ -5,10 +5,10 @@
 "roundStartedAt": "2026-12-12T02:51:43.224Z",
 "terms": {"count":166,"fingerprint":"166:adb45f74"},
 "termIndex": 25,
-"specIndex": 0,
-"active": {"term":"Tbilisi","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-09T09:06:06Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-16T18:12:12.901Z","stats":{"splits":30,"leaves":30,"pages":154}},
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":234,"pages":204,"accounts":6672},
-"updatedAt": "2026-12-16T18:12:12.901Z"
+"stats": {"requests":240,"pages":210,"accounts":6935},
+"updatedAt": "2026-12-23T04:50:32.944Z"
 }

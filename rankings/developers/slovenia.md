@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 825</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -895,17 +895,17 @@
 | 253 | [leiizko](https://github.com/leiizko) <sub>&#64;leiizko</sub> | **31** | 4 | <sub>Slovenia</sub> |
 | 254 | [Luka Dragar](https://github.com/TheLukaDragar) <sub>&#64;TheLukaDragar</sub> | **30** | 112 | <sub>Slovenia</sub> |
 | 255 | [Ales Stimec](https://github.com/alesstimec) <sub>&#64;alesstimec</sub> | **30** | 67 | <sub>Novo mesto, Slovenia</sub> |
-| 256 | [Adam Bielski](https://github.com/AAdamBiel) <sub>&#64;AAdamBiel</sub> | **30** | 38 | <sub>Slovenia</sub> |
-| 257 | [Alen Budimir](https://github.com/budi1200) <sub>&#64;budi1200</sub> | **30** | 36 | <sub>Slovenia</sub> |
-| 258 | [Matjaz Hirschman](https://github.com/matjazonline) <sub>&#64;matjazonline</sub> | **30** | 31 | <sub>Slovenia</sub> |
-| 259 | [Maj Soklič](https://github.com/maj113) <sub>&#64;maj113</sub> | **30** | 26 | <sub>Somewhere in Slovenia</sub> |
-| 260 | [Nejc Planinšek](https://github.com/nplan) <sub>&#64;nplan</sub> | **30** | 17 | <sub>Slovenia</sub> |
-| 261 | [Sunday Abasman](https://github.com/SandyAbasman) <sub>&#64;SandyAbasman</sub> | **30** | 16 | <sub>Slovenia</sub> |
-| 262 | [Andrej Grlica](https://github.com/grlicaa) <sub>&#64;grlicaa</sub> | **30** | 7 | <sub>Slovenia</sub> |
-| 263 | [bborja](https://github.com/bborja) <sub>&#64;bborja</sub> | **30** | 5 | <sub>Ljubljana, Slovenia</sub> |
-| 264 | [Janoš Vidali](https://github.com/jaanos) <sub>&#64;jaanos</sub> | **29** | 126 | <sub>Ljubljana, Slovenia</sub> |
-| 265 | [Lenart Kos](https://github.com/Lenart12) <sub>&#64;Lenart12</sub> | **29** | 60 | <sub>Slovenia</sub> |
-| 266 | [Boky](https://github.com/bokysan) <sub>&#64;bokysan</sub> | **29** | 52 | <sub>Slovenia</sub> |
+| 256 | [Boky](https://github.com/bokysan) <sub>&#64;bokysan</sub> | **30** | 52 | <sub>Slovenia</sub> |
+| 257 | [Adam Bielski](https://github.com/AAdamBiel) <sub>&#64;AAdamBiel</sub> | **30** | 38 | <sub>Slovenia</sub> |
+| 258 | [Alen Budimir](https://github.com/budi1200) <sub>&#64;budi1200</sub> | **30** | 36 | <sub>Slovenia</sub> |
+| 259 | [Matjaz Hirschman](https://github.com/matjazonline) <sub>&#64;matjazonline</sub> | **30** | 31 | <sub>Slovenia</sub> |
+| 260 | [Maj Soklič](https://github.com/maj113) <sub>&#64;maj113</sub> | **30** | 26 | <sub>Somewhere in Slovenia</sub> |
+| 261 | [Nejc Planinšek](https://github.com/nplan) <sub>&#64;nplan</sub> | **30** | 17 | <sub>Slovenia</sub> |
+| 262 | [Sunday Abasman](https://github.com/SandyAbasman) <sub>&#64;SandyAbasman</sub> | **30** | 16 | <sub>Slovenia</sub> |
+| 263 | [Andrej Grlica](https://github.com/grlicaa) <sub>&#64;grlicaa</sub> | **30** | 7 | <sub>Slovenia</sub> |
+| 264 | [bborja](https://github.com/bborja) <sub>&#64;bborja</sub> | **30** | 5 | <sub>Ljubljana, Slovenia</sub> |
+| 265 | [Janoš Vidali](https://github.com/jaanos) <sub>&#64;jaanos</sub> | **29** | 126 | <sub>Ljubljana, Slovenia</sub> |
+| 266 | [Lenart Kos](https://github.com/Lenart12) <sub>&#64;Lenart12</sub> | **29** | 60 | <sub>Slovenia</sub> |
 | 267 | [Matija Šuklje](https://github.com/silverhook) <sub>&#64;silverhook</sub> | **29** | 47 | <sub>Ljubljana, Slovenia, EU</sub> |
 | 268 | [Luka Napotnik](https://github.com/napsy) <sub>&#64;napsy</sub> | **29** | 46 | <sub>Ljubljana, Slovenia</sub> |
 | 269 | [Samo Prelog](https://github.com/m0sa) <sub>&#64;m0sa</sub> | **29** | 39 | <sub>Maribor, Slovenia</sub> |

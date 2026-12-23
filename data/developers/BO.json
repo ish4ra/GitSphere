@@ -5,7 +5,7 @@
 "country": {"code":"BO","name":"Bolivia","slug":"bolivia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2155,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":125,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":4,"candidates":2209,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":15,"terms":125,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBdPFvg","login":"Frosmin","name":"Simon Abasto Martinis","url":"https://github.com/Frosmin","avatarUrl":"https://avatars.githubusercontent.com/u/97764798?s=80&v=4","followers":2500,"publicRepos":110,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"MDQ6VXNlcjc2MTE5NDQ=","login":"nicobytes","name":"Nicolas Molina Monroy","url":"https://github.com/nicobytes","avatarUrl":"https://avatars.githubusercontent.com/u/7611944?s=80&v=4","followers":1404,"publicRepos":192,"location":"Cochabamba, Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE0ODU1Nw==","login":"rolihq","name":"Rolando Huarachi Quispe","url":"https://github.com/rolihq","avatarUrl":"https://avatars.githubusercontent.com/u/148557?s=80&v=4","followers":4,"publicRepos":2,"location":"La Paz - Bolivia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjY1NTA5NTU3","login":"A7bertus","name":"Alberto Choque","url":"https://github.com/A7bertus","avatarUrl":"https://avatars.githubusercontent.com/u/65509557?s=80&v=4","followers":4,"publicRepos":1,"location":"Bolivia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "60e8898b0d746e56",
-"updatedAt": "2026-12-23T04:28:03.090Z",
+"contentHash": "2e8a6c069220ed59",
+"updatedAt": "2026-12-23T05:06:51.193Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T04:28:03.090Z"
+"generatedAt": "2026-12-23T05:06:51.193Z"
 }
