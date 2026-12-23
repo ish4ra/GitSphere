@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 972</sub></a> |
+| <a href="../sri-lanka.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sri-lanka.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -744,10 +744,10 @@
 | 110 | [Mithushan Jalangan](https://github.com/octalpixel) <sub>&#64;octalpixel</sub> | **172** | 316 | <sub>Sri Lanka</sub> |
 | 111 | [Ashen&#95;Wijesingha](https://github.com/AshenWijesingha) <sub>&#64;AshenWijesingha</sub> | **170** | 325 | <sub>Colombo, Sri Lanka</sub> |
 | 112 | [Janith Niroshan](https://github.com/neroIJN) <sub>&#64;neroIJN</sub> | **170** | 30 | <sub>Horana, Kaluthara, Sri Lanka</sub> |
-| 113 | [Trevin Rodrigo](https://github.com/Trevin07) <sub>&#64;Trevin07</sub> | **169** | 23 | <sub>Sri Lanka</sub> |
+| 113 | [Trevin Rodrigo](https://github.com/Trevin07) <sub>&#64;Trevin07</sub> | **166** | 23 | <sub>Sri Lanka</sub> |
 | 114 | [MohomedFarhan07](https://github.com/MohomedFarhan07) <sub>&#64;MohomedFarhan07</sub> | **164** | 19 | <sub>Sri Lanka</sub> |
-| 115 | [Kavindu Samarasinghe](https://github.com/KavinduAkash) <sub>&#64;KavinduAkash</sub> | **160** | 78 | <sub>Sri Lanka</sub> |
-| 116 | [Dhanesha Manorathne](https://github.com/dhane1210) <sub>&#64;dhane1210</sub> | **160** | 13 | <sub>Colombo Sri Lanka</sub> |
+| 115 | [Dhanesha Manorathne](https://github.com/dhane1210) <sub>&#64;dhane1210</sub> | **163** | 13 | <sub>Colombo Sri Lanka</sub> |
+| 116 | [Kavindu Samarasinghe](https://github.com/KavinduAkash) <sub>&#64;KavinduAkash</sub> | **160** | 78 | <sub>Sri Lanka</sub> |
 | 117 | [sithi](https://github.com/Supersonic) <sub>&#64;Supersonic</sub> | **159** | 14 | <sub>Sri Lanka</sub> |
 | 118 | [K.Dileepa Thushan Peiris](https://github.com/dileepapeiris) <sub>&#64;dileepapeiris</sub> | **157** | 104 | <sub>Colombo, Sri Lanka</sub> |
 | 119 | [Maneesha Gunawardhana](https://github.com/mgunawardhana) <sub>&#64;mgunawardhana</sub> | **157** | 103 | <sub>Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -851,11 +851,11 @@
 | 217 | [Adi](https://github.com/adiov) <sub>&#64;adiov</sub> | **173** | 2 | <sub>Finland</sub> |
 | 218 | [Niklas Rämö](https://github.com/niklasramo) <sub>&#64;niklasramo</sub> | **172** | 10 | <sub>Tampere, Finland</sub> |
 | 219 | [Tapio Vierros](https://github.com/tapio) <sub>&#64;tapio</sub> | **171** | 43 | <sub>Helsinki</sub> |
-| 220 | [Fatih Karaca](https://github.com/Fathkrc) <sub>&#64;Fathkrc</sub> | **171** | 14 | <sub>Espoo</sub> |
-| 221 | [Dentosal](https://github.com/Dentosal) <sub>&#64;Dentosal</sub> | **170** | 119 | <sub>Helsinki, Finland</sub> |
-| 222 | [koutsie](https://github.com/koutsie) <sub>&#64;koutsie</sub> | **169** | 68 | <sub>Finland</sub> |
-| 223 | [Lauri Kenttä](https://github.com/Metabolix) <sub>&#64;Metabolix</sub> | **169** | 18 | <sub>Finland</sub> |
-| 224 | [Sergey Akentev](https://github.com/Kylmakalle) <sub>&#64;Kylmakalle</sub> | **168** | 101 | <sub>Helsinki</sub> |
+| 220 | [Dentosal](https://github.com/Dentosal) <sub>&#64;Dentosal</sub> | **170** | 119 | <sub>Helsinki, Finland</sub> |
+| 221 | [koutsie](https://github.com/koutsie) <sub>&#64;koutsie</sub> | **170** | 68 | <sub>Finland</sub> |
+| 222 | [Lauri Kenttä](https://github.com/Metabolix) <sub>&#64;Metabolix</sub> | **169** | 18 | <sub>Finland</sub> |
+| 223 | [Sergey Akentev](https://github.com/Kylmakalle) <sub>&#64;Kylmakalle</sub> | **168** | 101 | <sub>Helsinki</sub> |
+| 224 | [Fatih Karaca](https://github.com/Fathkrc) <sub>&#64;Fathkrc</sub> | **168** | 14 | <sub>Espoo</sub> |
 | 225 | [Otto Chrons](https://github.com/ochrons) <sub>&#64;ochrons</sub> | **168** | 11 | <sub>Finland</sub> |
 | 226 | [Juha-Matti Santala](https://github.com/Hamatti) <sub>&#64;Hamatti</sub> | **167** | 129 | <sub>Turku, Finland</sub> |
 | 227 | [Mikael Koli](https://github.com/Miksus) <sub>&#64;Miksus</sub> | **166** | 29 | <sub>Finland</sub> |

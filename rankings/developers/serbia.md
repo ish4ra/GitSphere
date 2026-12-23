@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 880</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 889</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -592,7 +592,7 @@
 <tr>
 <td align="right">82</td>
 <td><a href="https://github.com/zlatnaspirala"><img src="https://avatars.githubusercontent.com/u/3426783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zlatnaspirala"><b>Nikola</b></a><br><sub>&#64;zlatnaspirala</sub></td>
-<td align="right"><b>170</b></td>
+<td align="right"><b>171</b></td>
 <td align="right">82</td>
 <td><sub>Serbia , Nis</sub></td>
 </tr>
@@ -858,10 +858,10 @@
 | 224 | [Goran S. Milovanović](https://github.com/GoranMilovanovic) <sub>&#64;GoranMilovanovic</sub> | **77** | 40 | <sub>Belgrade, Serbia</sub> |
 | 225 | [Nikola Pantelic](https://github.com/NikolaPantel) <sub>&#64;NikolaPantel</sub> | **76** | 32 | <sub>Belgrade, Serbia</sub> |
 | 226 | [Dusan Danilovic](https://github.com/ddanilovic) <sub>&#64;ddanilovic</sub> | **75** | 42 | <sub>Belgrade, Serbia</sub> |
-| 227 | [Nikola Djurkovic](https://github.com/skitala) <sub>&#64;skitala</sub> | **75** | 12 | <sub>Belgrade, Serbia</sub> |
-| 228 | [Ramiz Šabović](https://github.com/W1nt3rR) <sub>&#64;W1nt3rR</sub> | **74** | 43 | <sub>Serbia</sub> |
-| 229 | [Daniil Lipatkin](https://github.com/nt4f04uNd) <sub>&#64;nt4f04uNd</sub> | **74** | 42 | <sub>Belgrade, Serbia</sub> |
-| 230 | [Vladimir Khil](https://github.com/VladimirKhil) <sub>&#64;VladimirKhil</sub> | **74** | 14 | <sub>Novi Sad</sub> |
+| 227 | [Vladimir Khil](https://github.com/VladimirKhil) <sub>&#64;VladimirKhil</sub> | **75** | 14 | <sub>Novi Sad</sub> |
+| 228 | [Nikola Djurkovic](https://github.com/skitala) <sub>&#64;skitala</sub> | **75** | 12 | <sub>Belgrade, Serbia</sub> |
+| 229 | [Ramiz Šabović](https://github.com/W1nt3rR) <sub>&#64;W1nt3rR</sub> | **74** | 43 | <sub>Serbia</sub> |
+| 230 | [Daniil Lipatkin](https://github.com/nt4f04uNd) <sub>&#64;nt4f04uNd</sub> | **74** | 42 | <sub>Belgrade, Serbia</sub> |
 | 231 | [Dmitry Ishkov](https://github.com/TheRusskiy) <sub>&#64;TheRusskiy</sub> | **73** | 98 | <sub>Serbia / Remote</sub> |
 | 232 | [Goran Rakic](https://github.com/grakic) <sub>&#64;grakic</sub> | **73** | 16 | <sub>Belgrade, Serbia</sub> |
 | 233 | [Marina Prokofeva](https://github.com/m-prokofevae) <sub>&#64;m-prokofevae</sub> | **73** | 3 | <sub>Serbia, Belgrade</sub> |

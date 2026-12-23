@@ -5,7 +5,7 @@
 "country": {"code":"MG","name":"Madagascar","slug":"madagascar"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":17,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":40,"terms":174,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":17,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":92,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":43,"terms":174,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOR6wIEw","name":"leaf","nameWithOwner":"RivoLink/leaf","url":"https://github.com/RivoLink/leaf","description":"Terminal Markdown previewer — GUI-like experience.","stars":2604,"forks":133,"primaryLanguage":"Rust","license":{"spdxId":"MIT"},"createdAt":"2026-04-06T03:31:32Z","pushedAt":"2026-12-22T21:54:12Z","archived":false,"owner":{"login":"RivoLink","name":"Rivo Link","type":"User","url":"https://github.com/RivoLink","location":"Antananarivo - Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-17"},
   {"rank":2,"id":"R_kgDOLhnxUg","name":"tailwind-tools.nvim","nameWithOwner":"luckasRanarison/tailwind-tools.nvim","url":"https://github.com/luckasRanarison/tailwind-tools.nvim","description":"An unofficial Tailwind CSS integration and tooling for Neovim","stars":586,"forks":56,"primaryLanguage":"Lua","license":{"spdxId":"MIT"},"createdAt":"2024-03-17T17:43:07Z","pushedAt":"2025-05-23T05:27:55Z","archived":true,"owner":{"login":"luckasRanarison","name":"Luckas","type":"User","url":"https://github.com/luckasRanarison","location":"Antananarivo, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-18"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOKFGgzg","name":"dots","nameWithOwner":"berthosefin/dots","url":"https://github.com/berthosefin/dots","description":null,"stars":18,"forks":0,"primaryLanguage":"Lua","license":null,"createdAt":"2023-08-09T07:45:42Z","pushedAt":"2026-12-21T15:44:18Z","archived":false,"owner":{"login":"berthosefin","name":"Berthose Fin","type":"User","url":"https://github.com/berthosefin","location":"Fianarantsoa, Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkzOTU3ODcxMzQ=","name":"WebSearch","nameWithOwner":"iTeam-S/WebSearch","url":"https://github.com/iTeam-S/WebSearch","description":"Python module allowing you to do various searches for links on the Web.","stars":17,"forks":7,"primaryLanguage":"Python","license":{"spdxId":"NOASSERTION"},"createdAt":"2021-08-13T20:28:34Z","pushedAt":"2024-03-09T08:35:07Z","archived":false,"owner":{"login":"iTeam-S","name":"iTeam-$","type":"Organization","url":"https://github.com/iTeam-S","location":"Antananarivo Madagascar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "79c3c412bdebbdf8",
-"updatedAt": "2026-12-23T18:19:01.000Z",
+"contentHash": "7f37a311a4cecaa0",
+"updatedAt": "2026-12-23T19:38:20.065Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-23T18:19:01.000Z"
+"generatedAt": "2026-12-23T19:38:20.065Z"
 }

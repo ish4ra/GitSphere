@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 868</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/kazakhstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -633,94 +633,94 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><img src="https://github.com/hungmukherjee.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hungmukherjee/dhi-mike"><b>hungmukherjee/dhi-mike</b></a><br><sub>Dhi Mike is a background utility built by its solo developer for Windows users who want a lightweight always-on compani…</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/henrypp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/henrypp/matrix"><b>henrypp/matrix</b></a><br><sub>Small, fast and elegant Windows screensaver of the green &quot;Matrix&quot; cypher-code seen in the films.</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">43</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Hexlet.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hexlet/webinars"><b>Hexlet/webinars</b></a> <sub>archived</sub><br><sub>Hexlet webinars</sub></td>
 <td align="right"><b>225</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/andreyfedoseev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andreyfedoseev/django-static-precompiler"><b>andreyfedoseev/django-static-precompiler</b></a><br><sub>Django Static Precompiler provides template tags and filters to compile CoffeeScript, LiveScript, SASS / SCSS, LESS, St…</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">58</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/hiyali.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hiyali/vue-smooth-picker"><b>hiyali/vue-smooth-picker</b></a><br><sub>🏄🏼 A SmoothPicker for Vue 3 (like native datetime picker of iOS)</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">33</td>
 <td>Vue</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/olzhas.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olzhas/rrt_toolbox"><b>olzhas/rrt&#95;toolbox</b></a><br><sub>RRT, RRT&#42;, RRT&#42;FN algorithms for MATLAB</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">50</td>
 <td>MATLAB</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/0xAX.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xAX/git-cheat"><b>0xAX/git-cheat</b></a><br><sub>git cheat sheets in your command line</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">36</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ZhymabekRoman.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZhymabekRoman/Exagear-For-Termux"><b>ZhymabekRoman/Exagear-For-Termux</b></a><br><sub>Non official modified version of Exagear for Termux and proot based environemnts - Anlinux, AndroNix, UserLand and etc.…</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">17</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/termi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/termi/es6-transpiler"><b>termi/es6-transpiler</b></a><br><sub>Tomorrow&#39;s JavaScript syntax today</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">14</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/rodion-m.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rodion-m/awesome_ai_for_programmers"><b>rodion-m/awesome&#95;ai&#95;for&#95;programmers</b></a> <sub>archived</sub><br><sub>Сборник AI-инструментов, кейсов и всяких других полезностей для программистов</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">21</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/disintar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/disintar/toncli"><b>disintar/toncli</b></a><br><sub>TON Command Line Interface - easy smart contract manipulation</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">45</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/unstppbl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/unstppbl/gowap"><b>unstppbl/gowap</b></a><br><sub>Wappalyzer implementation in Go</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">43</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/franzose.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/franzose/symfony-ddd-wishlist"><b>franzose/symfony-ddd-wishlist</b></a><br><sub>Wishlist, a sample application on Symfony 3 and Vue.js built with DDD in mind</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">13</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/artemnovichkov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/artemnovichkov/SwiftUI-by-Examples"><b>artemnovichkov/SwiftUI-by-Examples</b></a><br><sub>Examples of new SwiftUI framework</sub></td>
-<td align="right"><b>196</b></td>
-<td align="right">16</td>
-<td>Swift</td>
 </tr>
 </tbody>
 </table>
@@ -738,12 +738,12 @@
 | Kotlin | 9 | ████▌ | 7.2k | #9 <a href="https://github.com/HmnDev-Tech/shevery">HmnDev-Tech/shevery</a> |
 | C | 6 | ███ | 23k | #2 <a href="https://github.com/henrypp/memreduct">henrypp/memreduct</a> |
 | Shell | 6 | ███ | 8.2k | #6 <a href="https://github.com/0xAX/asm">0xAX/asm</a> |
-| Swift | 5 | ██▌ | 4.5k | #7 <a href="https://github.com/artemnovichkov/iOS-11-by-Examples">artemnovichkov/iOS-11-by-Examples</a> |
+| Swift | 4 | ██ | 4.3k | #7 <a href="https://github.com/artemnovichkov/iOS-11-by-Examples">artemnovichkov/iOS-11-by-Examples</a> |
 | Go | 4 | ██ | 2.9k | #10 <a href="https://github.com/0xAX/go-algorithms">0xAX/go-algorithms</a> |
+| Rust | 4 | ██ | 2.0k | #21 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
 | Java | 4 | ██ | 1.6k | #36 <a href="https://github.com/shinovon/KEmulator">shinovon/KEmulator</a> |
 | PHP | 4 | ██ | 1.1k | #45 <a href="https://github.com/franzose/ClosureTable">franzose/ClosureTable</a> |
 | C++ | 3 | █▌ | 5.0k | #8 <a href="https://github.com/fnc12/sqlite_orm">fnc12/sqlite&#95;orm</a> |
-| Rust | 3 | █▌ | 1.8k | #21 <a href="https://github.com/QymIs-Tech/QymCAD">QymIs-Tech/QymCAD</a> |
 | TypeScript | 3 | █▌ | 1.8k | #17 <a href="https://github.com/millida/launcher">millida/launcher</a> |
 | C# | 3 | █▌ | 1.6k | #25 <a href="https://github.com/Sh3lldon/FullBypass">Sh3lldon/FullBypass</a> |
 | Dart | 3 | █▌ | 870 | #61 <a href="https://github.com/kekland/equinox">kekland/equinox</a> |
@@ -751,8 +751,8 @@
 | SCSS | 1 | ▌ | 438 | #49 <a href="https://github.com/Hexlet/hexletguides.github.io">Hexlet/hexletguides.github.io</a> |
 | Objective-C | 1 | ▌ | 390 | #53 <a href="https://github.com/mixdesign/AAShareBubbles">mixdesign/AAShareBubbles</a> |
 | CSS | 1 | ▌ | 368 | #57 <a href="https://github.com/ninsent/Ore-UI-theme-pack">ninsent/Ore-UI-theme-pack</a> |
-| Vue | 1 | ▌ | 220 | #91 <a href="https://github.com/hiyali/vue-smooth-picker">hiyali/vue-smooth-picker</a> |
-| MATLAB | 1 | ▌ | 216 | #92 <a href="https://github.com/olzhas/rrt_toolbox">olzhas/rrt&#95;toolbox</a> |
+| Vue | 1 | ▌ | 220 | #92 <a href="https://github.com/hiyali/vue-smooth-picker">hiyali/vue-smooth-picker</a> |
+| MATLAB | 1 | ▌ | 216 | #93 <a href="https://github.com/olzhas/rrt_toolbox">olzhas/rrt&#95;toolbox</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 196 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 198 stars; 150 attributed candidates are tracked.
 - 109 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 144 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

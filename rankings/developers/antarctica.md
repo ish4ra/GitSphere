@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/r-lyeh"><img src="https://avatars.githubusercontent.com/u/35402248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r-lyeh"><b>r-lyeh</b></a><br><sub>&#64;r-lyeh</sub></td>
-<td align="right"><b>460</b></td>
+<td align="right"><b>459</b></td>
 <td align="right">31</td>
 <td><sub>Vostok, Antarctica</sub></td>
 </tr>

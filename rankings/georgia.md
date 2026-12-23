@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/georgia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 802</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;76k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;76k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GE.json">JSON</a>
 
 </div>
 
@@ -619,108 +619,108 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><img src="https://github.com/Petrov-victoria.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Petrov-victoria/tal-mod"><b>Petrov-victoria/tal-mod</b></a><br><sub>Tal Mod is a modular synthesizer plugin for music production on Windows. Includes 3-oscillator voice architecture, a pa…</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><img src="https://github.com/Max-Starling.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Max-Starling/Notes"><b>Max-Starling/Notes</b></a><br><sub>My notes about programming and everything related</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">49</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
+<td><img src="https://github.com/loudcorequiet1985.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/loudcorequiet1985/chaos-vray-6-for-cinema-4d"><b>loudcorequiet1985/chaos-vray-6-for-cinema-4d</b></a><br><sub>Chaos Vray 6 for Cinema 4D is a rendering engine that produces photorealistic images and animations inside Cinema 4D on…</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><img src="https://github.com/evansvl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/evansvl/vless-shopbot"><b>evansvl/vless-shopbot</b></a><br><sub>Telegram бот для автоматической продажи VLESS VPN из панели 3x-ui</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">48</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
+<td><img src="https://github.com/GustavoDing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GustavoDing/kaleidoscope"><b>GustavoDing/kaleidoscope</b></a><br><sub>Kaleidoscope is a color palette and theme manager app for Windows. Includes palette extraction, live theme preview, and…</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">91</td>
 <td><img src="https://github.com/jkomyno.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jkomyno/react-native-user-inactivity"><b>jkomyno/react-native-user-inactivity</b></a><br><sub>Simple component that alerts when the user is inactive (i.e. when the App surface hasn&#39;t been touched for X ms)</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">53</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Samukashvili.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Samukashvili/LUMEN-PS"><b>Samukashvili/LUMEN-PS</b></a><br><sub>Flatbed-scanner photometric stereo for generating normal, albedo, height, and alpha texture maps.</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">12</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/serhiicherepanov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/serhiicherepanov/homebrew-docker-virtualbox"><b>serhiicherepanov/homebrew-docker-virtualbox</b></a><br><sub>Docker workaround for Ryzentosh (AMD based Hackintosh)</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">18</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/fest"><b>DimiMikadze/fest</b></a><br><sub>SaaS boilerplate built with Node.js &amp; React.</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/ssbb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ssbb/tako"><b>ssbb/tako</b></a><br><sub>34 key EC split keyboard</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/NullTale.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullTale/GiLight2D"><b>NullTale/GiLight2D</b></a><br><sub>⚪ Experimental ✨ 2D Raytracing for Unity Urp</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">13</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/paufau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paufau/react-native-multiple-modals"><b>paufau/react-native-multiple-modals</b></a><br><sub>Native implementation with the ability to display multiple Modals</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/laravel11-react-spa"><b>thecodeholic/laravel11-react-spa</b></a><br><sub>Laravel 11 + React SPA with Inertia for managing projects and Tasks.</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">90</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/Giorgi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Giorgi/GraphQLinq"><b>Giorgi/GraphQLinq</b></a> <sub>archived</sub><br><sub>LINQ to GraphQL - Strongly typed GraphQL queries with LINQ query syntax. No more magic strings and runtime errors.</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">20</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/n7olkachev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/n7olkachev/db-ui"><b>n7olkachev/db-ui</b></a><br><sub>simple database management UI</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/lobibox"><b>thecodeholic/lobibox</b></a><br><sub>Responsive jQuery notification plugin</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">87</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/DimiMikadze.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DimiMikadze/express-react-redux-starter"><b>DimiMikadze/express-react-redux-starter</b></a> <sub>archived</sub><br><sub>Starter for Express, React, Redux, SCSS applications</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">37</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/thecodeholic.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodeholic/yii2-ecommerce-website"><b>thecodeholic/yii2-ecommerce-website</b></a><br><sub>E-commerce website with admin panel build on Yii2 framework</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">55</td>
-<td>PHP</td>
 </tr>
 </tbody>
 </table>
@@ -728,31 +728,31 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by JavaScript (19 repositories)</summary>
+<summary><b>21 languages</b> — led by TypeScript (18 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 19 | ████████ | 11k | #2 <a href="https://github.com/rlidwka/sinopia">rlidwka/sinopia</a> |
-| TypeScript | 18 | ███████▋ | 11k | #5 <a href="https://github.com/samgozman/YoptaScript">samgozman/YoptaScript</a> |
-| Python | 13 | █████▌ | 7.0k | #13 <a href="https://github.com/python273/vk_api">python273/vk&#95;api</a> |
-| C# | 10 | ████▎ | 6.4k | #8 <a href="https://github.com/Giorgi/EntityFramework.Exceptions">Giorgi/EntityFramework.Exceptions</a> |
-| PHP | 10 | ████▎ | 5.4k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
-| No language detected | 6 | ██▌ | 5.3k | #4 <a href="https://github.com/thecodeholic/php-developer-roadmap">thecodeholic/php-developer-roadmap</a> |
-| Shell | 3 | █▎ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
+| TypeScript | 18 | ████████ | 11k | #5 <a href="https://github.com/samgozman/YoptaScript">samgozman/YoptaScript</a> |
+| JavaScript | 17 | ███████▌ | 11k | #2 <a href="https://github.com/rlidwka/sinopia">rlidwka/sinopia</a> |
+| Python | 13 | █████▊ | 7.0k | #13 <a href="https://github.com/python273/vk_api">python273/vk&#95;api</a> |
+| C# | 10 | ████▌ | 6.4k | #8 <a href="https://github.com/Giorgi/EntityFramework.Exceptions">Giorgi/EntityFramework.Exceptions</a> |
+| PHP | 9 | ████ | 5.2k | #7 <a href="https://github.com/Stichoza/google-translate-php">Stichoza/google-translate-php</a> |
+| No language detected | 6 | ██▋ | 5.3k | #4 <a href="https://github.com/thecodeholic/php-developer-roadmap">thecodeholic/php-developer-roadmap</a> |
+| Rust | 5 | ██▎ | 3.1k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
+| Shell | 3 | █▍ | 3.0k | #10 <a href="https://github.com/ViktorUJ/cks">ViktorUJ/cks</a> |
 | Go | 2 | ▉ | 11k | #1 <a href="https://github.com/databasus/databasus">databasus/databasus</a> |
-| Rust | 2 | ▉ | 2.4k | #6 <a href="https://github.com/malbiruk/driftwm">malbiruk/driftwm</a> |
 | HTML | 2 | ▉ | 1.6k | #15 <a href="https://github.com/bumbeishvili/org-chart">bumbeishvili/org-chart</a> |
 | Java | 2 | ▉ | 966 | #33 <a href="https://github.com/h-mdm/hmdm-server">h-mdm/hmdm-server</a> |
 | Swift | 2 | ▉ | 908 | #30 <a href="https://github.com/tornikegomareli/Talkify">tornikegomareli/Talkify</a> |
 | Objective-C | 2 | ▉ | 809 | #34 <a href="https://github.com/andreyvit/SoloComponents-iOS">andreyvit/SoloComponents-iOS</a> |
 | CSS | 2 | ▉ | 479 | #79 <a href="https://github.com/nickberckley/kabadoni">nickberckley/kabadoni</a> |
-| Dart | 1 | ▍ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
-| Jupyter Notebook | 1 | ▍ | 1.4k | #12 <a href="https://github.com/bonlime/keras-deeplab-v3-plus">bonlime/keras-deeplab-v3-plus</a> |
-| CoffeeScript | 1 | ▍ | 1.2k | #16 <a href="https://github.com/andreyvit/json-diff">andreyvit/json-diff</a> |
-| GDScript | 1 | ▍ | 426 | #42 <a href="https://github.com/H2xDev/GodotVMF">H2xDev/GodotVMF</a> |
-| Pascal | 1 | ▍ | 396 | #46 <a href="https://github.com/pozitronik/CloudMailRu">pozitronik/CloudMailRu</a> |
-| C | 1 | ▍ | 364 | #51 <a href="https://github.com/Paxa/fast_excel">Paxa/fast&#95;excel</a> |
-| Ruby | 1 | ▍ | 281 | #72 <a href="https://github.com/7even/vkontakte_api">7even/vkontakte&#95;api</a> |
+| Dart | 1 | ▌ | 4.6k | #3 <a href="https://github.com/gokadzev/Musify">gokadzev/Musify</a> |
+| Jupyter Notebook | 1 | ▌ | 1.4k | #12 <a href="https://github.com/bonlime/keras-deeplab-v3-plus">bonlime/keras-deeplab-v3-plus</a> |
+| CoffeeScript | 1 | ▌ | 1.2k | #16 <a href="https://github.com/andreyvit/json-diff">andreyvit/json-diff</a> |
+| GDScript | 1 | ▌ | 426 | #42 <a href="https://github.com/H2xDev/GodotVMF">H2xDev/GodotVMF</a> |
+| Pascal | 1 | ▌ | 396 | #46 <a href="https://github.com/pozitronik/CloudMailRu">pozitronik/CloudMailRu</a> |
+| C | 1 | ▌ | 364 | #51 <a href="https://github.com/Paxa/fast_excel">Paxa/fast&#95;excel</a> |
+| Ruby | 1 | ▌ | 281 | #72 <a href="https://github.com/7even/vkontakte_api">7even/vkontakte&#95;api</a> |
 
 </details>
 
@@ -761,7 +761,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 193 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 198 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
 - **Location discovery:** term 26 of 166 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

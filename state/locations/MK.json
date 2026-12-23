@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:48:18.732Z",
 "terms": {"count":142,"fingerprint":"142:4b57df91"},
-"termIndex": 76,
-"specIndex": 1,
-"active": null,
+"termIndex": 79,
+"specIndex": 0,
+"active": {"term":"Skopje","kind":"users","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T19:20:53.980Z","stats":{"splits":1}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":296,"pages":267,"accounts":4701},
-"updatedAt": "2026-12-23T17:21:47.315Z"
+"stats": {"requests":302,"pages":272,"accounts":4702},
+"updatedAt": "2026-12-23T19:20:53.980Z"
 }

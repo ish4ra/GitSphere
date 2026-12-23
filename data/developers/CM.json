@@ -33,8 +33,8 @@
   {"rank":24,"id":"MDQ6VXNlcjUyNjc2ODI4","login":"Clovremix","name":null,"url":"https://github.com/Clovremix","avatarUrl":"https://avatars.githubusercontent.com/u/52676828?s=80&v=4","followers":180,"publicRepos":2,"location":"Yaounde Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":25,"id":"MDQ6VXNlcjUyNjU2NjM=","login":"Blair2004","name":"Blair Jersyer","url":"https://github.com/Blair2004","avatarUrl":"https://avatars.githubusercontent.com/u/5265663?s=80&v=4","followers":178,"publicRepos":147,"location":"Cameroon. Yaoundé","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":26,"id":"MDQ6VXNlcjQ5MTY5MTU4","login":"baimamboukar","name":"BAIMAM BOUKAR JEAN JACQUES","url":"https://github.com/baimamboukar","avatarUrl":"https://avatars.githubusercontent.com/u/49169158?s=80&v=4","followers":170,"publicRepos":63,"location":"Yaoundé","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
-  {"rank":27,"id":"U_kgDOCsmBSQ","login":"lele-maxwell","name":"Lele Maxwell","url":"https://github.com/lele-maxwell","avatarUrl":"https://avatars.githubusercontent.com/u/180977993?s=80&v=4","followers":167,"publicRepos":83,"location":"Cmeroon,Bangante","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
-  {"rank":28,"id":"MDQ6VXNlcjg2MjgxNTUy","login":"Suprememajor","name":"Nobert Etta","url":"https://github.com/Suprememajor","avatarUrl":"https://avatars.githubusercontent.com/u/86281552?s=80&v=4","followers":166,"publicRepos":60,"location":"Buea, Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
+  {"rank":27,"id":"MDQ6VXNlcjg2MjgxNTUy","login":"Suprememajor","name":"Nobert Etta","url":"https://github.com/Suprememajor","avatarUrl":"https://avatars.githubusercontent.com/u/86281552?s=80&v=4","followers":166,"publicRepos":60,"location":"Buea, Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
+  {"rank":28,"id":"U_kgDOCsmBSQ","login":"lele-maxwell","name":"Lele Maxwell","url":"https://github.com/lele-maxwell","avatarUrl":"https://avatars.githubusercontent.com/u/180977993?s=80&v=4","followers":165,"publicRepos":83,"location":"Cmeroon,Bangante","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-23"},
   {"rank":29,"id":"MDQ6VXNlcjYxNzUyODQx","login":"itzomen","name":"Peng Boris Akebuon","url":"https://github.com/itzomen","avatarUrl":"https://avatars.githubusercontent.com/u/61752841?s=80&v=4","followers":156,"publicRepos":38,"location":"Buea, Cameroon","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":30,"id":"MDQ6VXNlcjgxMDM5ODgy","login":"Njong392","name":"Njong Emy","url":"https://github.com/Njong392","avatarUrl":"https://avatars.githubusercontent.com/u/81039882?s=80&v=4","followers":151,"publicRepos":104,"location":"Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":31,"id":"U_kgDOCFlMPA","login":"Gilt457","name":"Borel Lepatio","url":"https://github.com/Gilt457","avatarUrl":"https://avatars.githubusercontent.com/u/140069948?s=80&v=4","followers":149,"publicRepos":39,"location":"Baffoussam West Cameroon","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBwEO4Q","login":"Tchambia","name":"T.Joseph","url":"https://github.com/Tchambia","avatarUrl":"https://avatars.githubusercontent.com/u/117509857?s=80&v=4","followers":5,"publicRepos":4,"location":"Cameroon - Bafoussam","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOBcaSjQ","login":"gitnvn404","name":"Novan","url":"https://github.com/gitnvn404","avatarUrl":"https://avatars.githubusercontent.com/u/96899725?s=80&v=4","followers":5,"publicRepos":3,"location":"Yaoundé - Cameroun","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "365183fd6664766e",
-"updatedAt": "2026-12-23T18:58:45.786Z",
+"contentHash": "d25bd789b2594d4b",
+"updatedAt": "2026-12-23T19:38:20.065Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T18:58:45.786Z"
+"generatedAt": "2026-12-23T19:38:20.065Z"
 }

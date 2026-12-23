@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 963</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/ghana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ghana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 971</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -115,50 +115,50 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><img src="https://github.com/craftdarkred5987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craftdarkred5987/keil-uvision"><b>craftdarkred5987/keil-uvision</b></a><br><sub>Keil uVision from Arm provides an integrated development environment for embedded firmware, combining the C compiler to…</sub></td>
+<td align="right"><b>228</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><img src="https://github.com/mcofie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mcofie/Tik-Tok-App-Clone-Flutter"><b>mcofie/Tik-Tok-App-Clone-Flutter</b></a><br><sub>A clone of the TikTok App using Flutter.</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">102</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><img src="https://github.com/donjajo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/donjajo/php-jsondb"><b>donjajo/php-jsondb</b></a><br><sub>A PHP Class that reads JSON file as a database. Use for sample DBs</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">52</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
+<td><img src="https://github.com/liangdouglas4432.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liangdouglas4432/vir2-electri6ity"><b>liangdouglas4432/vir2-electri6ity</b></a><br><sub>Vir2 Electri6ity is a virtual electric guitar sample library for Windows music production. Includes six electric guitar…</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/urdadx.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/urdadx/librelinks"><b>urdadx/librelinks</b></a><br><sub>an opensource link in bio platform for everyone 🪄</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">19</td>
 <td><img src="https://github.com/MusheAbdulHakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MusheAbdulHakim/Pharmacy-management-system"><b>MusheAbdulHakim/Pharmacy-management-system</b></a><br><sub>A complete pharmacy management system with Laravel 8 for small businesses.</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">97</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">20</td>
 <td><img src="https://github.com/catherineonline1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/catherineonline1987/accountedge"><b>catherineonline1987/accountedge</b></a><br><sub>Accountedge is a small-business accounting package from the team behind Accountedge, covering invoicing, bank reconcili…</sub></td>
 <td align="right"><b>191</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/craftdarkred5987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/craftdarkred5987/keil-uvision"><b>craftdarkred5987/keil-uvision</b></a><br><sub>Keil uVision from Arm provides an integrated development environment for embedded firmware, combining the C compiler to…</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><img src="https://github.com/liangdouglas4432.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/liangdouglas4432/vir2-electri6ity"><b>liangdouglas4432/vir2-electri6ity</b></a><br><sub>Vir2 Electri6ity is a virtual electric guitar sample library for Windows music production. Includes six electric guitar…</sub></td>
-<td align="right"><b>188</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
@@ -732,14 +732,14 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 15 | ████████ | 1.7k | #16 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
+| JavaScript | 15 | ████████ | 1.7k | #18 <a href="https://github.com/urdadx/librelinks">urdadx/librelinks</a> |
 | Dart | 14 | ███████▌ | 2.2k | #4 <a href="https://github.com/blackmann/story_view">blackmann/story&#95;view</a> |
 | TypeScript | 12 | ██████▍ | 2.5k | #1 <a href="https://github.com/emonney/QuickApp">emonney/QuickApp</a> |
 | PHP | 11 | █████▉ | 1.5k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
 | No language detected | 8 | ████▎ | 892 | #13 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Python | 7 | ███▊ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
 | Java | 7 | ███▊ | 828 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
-| Rust | 6 | ███▎ | 918 | #18 <a href="https://github.com/catherineonline1987/accountedge">catherineonline1987/accountedge</a> |
+| Rust | 6 | ███▎ | 986 | #14 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
 | CSS | 4 | ██▏ | 244 | #47 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | C++ | 3 | █▋ | 395 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
 | Go | 3 | █▋ | 317 | #32 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |

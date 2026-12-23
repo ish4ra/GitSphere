@@ -21,8 +21,8 @@
   {"rank":12,"id":"U_kgDOCOafnw","login":"mamour-dx","name":"Mamour Dieng","url":"https://github.com/mamour-dx","avatarUrl":"https://avatars.githubusercontent.com/u/149331871?s=80&v=4","followers":187,"publicRepos":45,"location":"Dakar","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"},
   {"rank":13,"id":"MDQ6VXNlcjgxMDU4MTc0","login":"patheGobel","name":"Pathé BA","url":"https://github.com/patheGobel","avatarUrl":"https://avatars.githubusercontent.com/u/81058174?s=80&v=4","followers":179,"publicRepos":35,"location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":14,"id":"MDQ6VXNlcjUwMDE0MA==","login":"dickoa","name":"Ahmadou Dicko","url":"https://github.com/dickoa","avatarUrl":"https://avatars.githubusercontent.com/u/500140?s=80&v=4","followers":175,"publicRepos":145,"location":"Dakar, Senegal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
-  {"rank":15,"id":"U_kgDOBoSUUg","login":"andrewSarr","name":"Andre Sarr","url":"https://github.com/andrewSarr","avatarUrl":"https://avatars.githubusercontent.com/u/109352018?s=80&v=4","followers":162,"publicRepos":86,"location":"Dakar","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"},
-  {"rank":16,"id":"MDQ6VXNlcjUyMDAzNzcx","login":"paydunyadev","name":"PayDunya","url":"https://github.com/paydunyadev","avatarUrl":"https://avatars.githubusercontent.com/u/52003771?s=80&v=4","followers":161,"publicRepos":22,"location":"Sénégal - Dakar (Ouest Foire)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
+  {"rank":15,"id":"MDQ6VXNlcjUyMDAzNzcx","login":"paydunyadev","name":"PayDunya","url":"https://github.com/paydunyadev","avatarUrl":"https://avatars.githubusercontent.com/u/52003771?s=80&v=4","followers":163,"publicRepos":22,"location":"Sénégal - Dakar (Ouest Foire)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
+  {"rank":16,"id":"U_kgDOBoSUUg","login":"andrewSarr","name":"Andre Sarr","url":"https://github.com/andrewSarr","avatarUrl":"https://avatars.githubusercontent.com/u/109352018?s=80&v=4","followers":162,"publicRepos":87,"location":"Dakar","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"},
   {"rank":17,"id":"U_kgDOB0uTQA","login":"khalifabeye","name":"Khalifa Ababacar BEYE","url":"https://github.com/khalifabeye","avatarUrl":"https://avatars.githubusercontent.com/u/122393408?s=80&v=4","followers":159,"publicRepos":49,"location":"Grand Yoff, DK","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-23"},
   {"rank":18,"id":"MDQ6VXNlcjg5MjI4NzQz","login":"ridwanediallo","name":"Ridwan Diallo","url":"https://github.com/ridwanediallo","avatarUrl":"https://avatars.githubusercontent.com/u/89228743?s=80&v=4","followers":154,"publicRepos":123,"location":"Dakar - Senegal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":19,"id":"MDQ6VXNlcjM3MjE5NDQ2","login":"kasali","name":"kasali","url":"https://github.com/kasali","avatarUrl":"https://avatars.githubusercontent.com/u/37219446?s=80&v=4","followers":147,"publicRepos":45,"location":"Dakar Sénégal","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBfPQmg","login":"Alteza22","name":null,"url":"https://github.com/Alteza22","avatarUrl":"https://avatars.githubusercontent.com/u/99864730?s=80&v=4","followers":2,"publicRepos":14,"location":"senegal","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"MDQ6VXNlcjc0NDM5NTAx","login":"dib-ops","name":"dib-ops","url":"https://github.com/dib-ops","avatarUrl":"https://avatars.githubusercontent.com/u/74439501?s=80&v=4","followers":2,"publicRepos":14,"location":"Senegal","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "386d3c88a8cd4f08",
-"updatedAt": "2026-12-23T18:58:45.786Z",
+"contentHash": "e4b2a3ddee4e2809",
+"updatedAt": "2026-12-23T19:38:20.065Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-23T18:58:45.786Z"
+"generatedAt": "2026-12-23T19:38:20.065Z"
 }

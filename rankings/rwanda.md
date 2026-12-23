@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 957</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -94,31 +94,31 @@
 </tr>
 <tr>
 <td align="right">11</td>
+<td><img src="https://github.com/Hawk-north-long.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hawk-north-long/exoside-quad-remesher"><b>Hawk-north-long/exoside-quad-remesher</b></a><br><sub>For 3D artists retopologizing scanned or sculpted meshes, Exoside Quad Remesher is the Windows tool that converts trian…</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/Devzhu1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devzhu1987/siemens-wincc"><b>Devzhu1987/siemens-wincc</b></a><br><sub>Siemens WinCC is SCADA software that connects industrial machines and process data to a Windows control system for plan…</sub></td>
+<td align="right"><b>216</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><img src="https://github.com/gasangw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers"><b>gasangw/NestJS-Interview-Questions-And-Answers</b></a><br><sub>This repository aims to be a comprehensive resource for NestJS developers preparing for interviews. Whether you&#39;re a be…</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">48</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">14</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/login_catalog"><b>david-legend/login&#95;catalog</b></a><br><sub>A catalog of beautiful login UI</sub></td>
 <td align="right"><b>192</b></td>
 <td align="right">50</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">13</td>
-<td><img src="https://github.com/Hawk-north-long.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hawk-north-long/exoside-quad-remesher"><b>Hawk-north-long/exoside-quad-remesher</b></a><br><sub>For 3D artists retopologizing scanned or sculpted meshes, Exoside Quad Remesher is the Windows tool that converts trian…</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">14</td>
-<td><img src="https://github.com/Devzhu1987.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Devzhu1987/siemens-wincc"><b>Devzhu1987/siemens-wincc</b></a><br><sub>Siemens WinCC is SCADA software that connects industrial machines and process data to a Windows control system for plan…</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -740,7 +740,7 @@
 | HTML | 4 | █ | 231 | #17 <a href="https://github.com/izzymeker23/batman-arkham-knight-nsfw-mod">izzymeker23/batman-arkham-knight-nsfw-m…</a> |
 | Kotlin | 4 | █ | 203 | #21 <a href="https://github.com/isakaro/kwik-ui-android">isakaro/kwik-ui-android</a> |
 | PHP | 3 | ▊ | 64 | #56 <a href="https://github.com/thepiratehub/online-bus-ticket">thepiratehub/online-bus-ticket</a> |
-| No language detected | 2 | ▌ | 217 | #11 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
+| No language detected | 2 | ▌ | 217 | #13 <a href="https://github.com/gasangw/NestJS-Interview-Questions-And-Answers">gasangw/NestJS-Interview-Questions-And-…</a> |
 | Go | 2 | ▌ | 99 | #25 <a href="https://github.com/pacifiquem/awesome-go">pacifiquem/awesome-go</a> |
 | C++ | 2 | ▌ | 85 | #28 <a href="https://github.com/pacifiquem/awesome-algorithms">pacifiquem/awesome-algorithms</a> |
 | C | 2 | ▌ | 44 | #70 <a href="https://github.com/elpacificmb/alx-low_level_programming">elpacificmb/alx-low&#95;level&#95;programming</a> |

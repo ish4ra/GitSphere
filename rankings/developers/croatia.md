@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 881</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1320,8 +1320,8 @@
 | 670 | [Marija Vuco](https://github.com/mvuco00) <sub>&#64;mvuco00</sub> | **15** | 26 | <sub>Split, Croatia</sub> |
 | 671 | [Dario Široki](https://github.com/DarioSiroki) <sub>&#64;DarioSiroki</sub> | **15** | 23 | <sub>Croatia</sub> |
 | 672 | [JurenIvan](https://github.com/JurenIvan) <sub>&#64;JurenIvan</sub> | **15** | 22 | <sub>Croatia, Zagreb</sub> |
-| 673 | [Luka Mikec](https://github.com/luka-mikec) <sub>&#64;luka-mikec</sub> | **15** | 20 | <sub>Zagreb, Croatia</sub> |
-| 674 | [Dominik](https://github.com/dCubelic) <sub>&#64;dCubelic</sub> | **15** | 19 | <sub>Croatia</sub> |
+| 673 | [Dominik](https://github.com/dCubelic) <sub>&#64;dCubelic</sub> | **15** | 20 | <sub>Croatia</sub> |
+| 674 | [Luka Mikec](https://github.com/luka-mikec) <sub>&#64;luka-mikec</sub> | **15** | 20 | <sub>Zagreb, Croatia</sub> |
 | 675 | [Petar Španja](https://github.com/pspanja) <sub>&#64;pspanja</sub> | **15** | 19 | <sub>Zagreb, Croatia</sub> |
 | 676 | [Matan Budimir](https://github.com/MatanBudimir) <sub>&#64;MatanBudimir</sub> | **15** | 17 | <sub>Croatia</sub> |
 | 677 | [Borna Cvitanić](https://github.com/bornacvitanic) <sub>&#64;bornacvitanic</sub> | **15** | 16 | <sub>Croatia</sub> |

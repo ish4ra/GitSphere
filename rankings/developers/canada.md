@@ -797,7 +797,7 @@
 | 163 | [Guillaume Chevalier](https://github.com/guillaume-chevalier) <sub>&#64;guillaume-chevalier</sub> | **1,171** | 105 | <sub>Canada</sub> |
 | 164 | [Stéphane Graber](https://github.com/stgraber) <sub>&#64;stgraber</sub> | **1,156** | 39 | <sub>Shefford, QC, Canada</sub> |
 | 165 | [Ryan](https://github.com/BracketCove) <sub>&#64;BracketCove</sub> | **1,154** | 43 | <sub>Victoria, BC, Canada</sub> |
-| 166 | [Zeeshan Ahmad](https://github.com/ziishaned) <sub>&#64;ziishaned</sub> | **1,148** | 54 | <sub>Toronto, Canada</sub> |
+| 166 | [Zeeshan Ahmad](https://github.com/ziishaned) <sub>&#64;ziishaned</sub> | **1,149** | 54 | <sub>Toronto, Canada</sub> |
 | 167 | [Mariatta](https://github.com/Mariatta) <sub>&#64;Mariatta</sub> | **1,143** | 202 | <sub>Canada</sub> |
 | 168 | [Ethan](https://github.com/jamdeoa) <sub>&#64;jamdeoa</sub> | **1,137** | 48 | <sub>Toronto, Canada</sub> |
 | 169 | [Leigh Halliday](https://github.com/leighhalliday) <sub>&#64;leighhalliday</sub> | **1,135** | 248 | <sub>Toronto, Canada</sub> |
@@ -879,7 +879,7 @@
 | 245 | [Logan](https://github.com/logan-markewich) <sub>&#64;logan-markewich</sub> | **829** | 56 | <sub>Saskatoon, Saskatchewan</sub> |
 | 246 | [Jeff Johnson](https://github.com/fpgadeveloper) <sub>&#64;fpgadeveloper</sub> | **827** | 81 | <sub>Quebec City</sub> |
 | 247 | [Josh Soref](https://github.com/jsoref) <sub>&#64;jsoref</sub> | **823** | 3,366 | <sub>Toronto</sub> |
-| 248 | [Cluvex](https://github.com/CluvexStudio) <sub>&#64;CluvexStudio</sub> | **820** | 35 | <sub>Toronto, Canada</sub> |
+| 248 | [Cluvex](https://github.com/CluvexStudio) <sub>&#64;CluvexStudio</sub> | **822** | 35 | <sub>Toronto, Canada</sub> |
 | 249 | [Evan Debenham](https://github.com/00-Evan) <sub>&#64;00-Evan</sub> | **816** | 9 | <sub>Canada</sub> |
 | 250 | [Ylarod](https://github.com/Ylarod) <sub>&#64;Ylarod</sub> | **814** | 89 | <sub>Canada</sub> |
 
@@ -1167,7 +1167,7 @@
 | 517 | [UBCx-Software-Construction](https://github.com/UBCx-Software-Construction) <sub>&#64;UBCx-Software-Construction</sub> | **432** | 14 | <sub>Vancouver, BC</sub> |
 | 518 | [Hai The Dude](https://github.com/trancethehuman) <sub>&#64;trancethehuman</sub> | **431** | 190 | <sub>Ottawa</sub> |
 | 519 | [Jim Pick](https://github.com/jimpick) <sub>&#64;jimpick</sub> | **430** | 421 | <sub>Victoria, BC, Canada</sub> |
-| 520 | [Colin Viebrock](https://github.com/cviebrock) <sub>&#64;cviebrock</sub> | **429** | 122 | <sub>Winnipeg → Toronto, Canada</sub> |
+| 520 | [Colin Viebrock](https://github.com/cviebrock) <sub>&#64;cviebrock</sub> | **430** | 122 | <sub>Winnipeg → Toronto, Canada</sub> |
 | 521 | [Reika](https://github.com/ReikaKalseki) <sub>&#64;ReikaKalseki</sub> | **429** | 118 | <sub>Toronto, Canada</sub> |
 | 522 | [Thomas J Bradley](https://github.com/thomasjbradley) <sub>&#64;thomasjbradley</sub> | **429** | 37 | <sub>Manotick, Canada</sub> |
 | 523 | [Michael R Sweet](https://github.com/michaelrsweet) <sub>&#64;michaelrsweet</sub> | **429** | 29 | <sub>Sudbury, ON</sub> |
@@ -1182,8 +1182,8 @@
 | 532 | [Nicolas Charpentier](https://github.com/charpeni) <sub>&#64;charpeni</sub> | **423** | 183 | <sub>Quebec, Canada</sub> |
 | 533 | [Benson Wong](https://github.com/mostlygeek) <sub>&#64;mostlygeek</sub> | **422** | 116 | <sub>Vancouver, BC</sub> |
 | 534 | [Sam Roberts](https://github.com/sam-github) <sub>&#64;sam-github</sub> | **422** | 38 | <sub>Vancouver, BC, Canada</sub> |
-| 535 | [Nick Aleks](https://github.com/nicholasaleks) <sub>&#64;nicholasaleks</sub> | **421** | 45 | <sub>Toronto, Canada</sub> |
-| 536 | [George](https://github.com/GeorgeSeif) <sub>&#64;GeorgeSeif</sub> | **421** | 19 | <sub>Toronto Ontario</sub> |
+| 535 | [George](https://github.com/GeorgeSeif) <sub>&#64;GeorgeSeif</sub> | **422** | 19 | <sub>Toronto Ontario</sub> |
+| 536 | [Nick Aleks](https://github.com/nicholasaleks) <sub>&#64;nicholasaleks</sub> | **421** | 45 | <sub>Toronto, Canada</sub> |
 | 537 | [Jack Forge](https://github.com/TheJackForge) <sub>&#64;TheJackForge</sub> | **421** | 0 | <sub>Canada</sub> |
 | 538 | [Maxime Rivest](https://github.com/MaximeRivest) <sub>&#64;MaximeRivest</sub> | **420** | 131 | <sub>Gatineau</sub> |
 | 539 | [Bruce Dawson](https://github.com/randomascii) <sub>&#64;randomascii</sub> | **420** | 26 | <sub>British Columbia, Canada</sub> |
@@ -1418,12 +1418,12 @@
 | 760 | [Sheafification of G](https://github.com/GSheaf) <sub>&#64;GSheaf</sub> | **322** | 0 | <sub>Canada</sub> |
 | 761 | [BigsnarfDude](https://github.com/bigsnarfdude) <sub>&#64;bigsnarfdude</sub> | **321** | 103 | <sub>Canada</sub> |
 | 762 | [Anas Nashif](https://github.com/nashif) <sub>&#64;nashif</sub> | **321** | 102 | <sub>Montreal, Canada</sub> |
-| 763 | [Jean-David Moisan](https://github.com/Apostolique) <sub>&#64;Apostolique</sub> | **321** | 87 | <sub>Quebec</sub> |
-| 764 | [Luke Towers](https://github.com/LukeTowers) <sub>&#64;LukeTowers</sub> | **321** | 58 | <sub>Saskatchewan, Canada</sub> |
-| 765 | [Clay John](https://github.com/clayjohn) <sub>&#64;clayjohn</sub> | **321** | 32 | <sub>Victoria, BC, Canada</sub> |
-| 766 | [Vladimir Makarov](https://github.com/vnmakarov) <sub>&#64;vnmakarov</sub> | **321** | 10 | <sub>Toronto</sub> |
-| 767 | [Theriault Benoit](https://github.com/theriaubenoit-ops) <sub>&#64;theriaubenoit-ops</sub> | **321** | 2 | <sub>Quebec, Canada</sub> |
-| 768 | [mo.](https://github.com/meabed) <sub>&#64;meabed</sub> | **320** | 89 | <sub>Canada</sub> |
+| 763 | [Luke Towers](https://github.com/LukeTowers) <sub>&#64;LukeTowers</sub> | **321** | 58 | <sub>Saskatchewan, Canada</sub> |
+| 764 | [Clay John](https://github.com/clayjohn) <sub>&#64;clayjohn</sub> | **321** | 32 | <sub>Victoria, BC, Canada</sub> |
+| 765 | [Vladimir Makarov](https://github.com/vnmakarov) <sub>&#64;vnmakarov</sub> | **321** | 10 | <sub>Toronto</sub> |
+| 766 | [Theriault Benoit](https://github.com/theriaubenoit-ops) <sub>&#64;theriaubenoit-ops</sub> | **321** | 2 | <sub>Quebec, Canada</sub> |
+| 767 | [mo.](https://github.com/meabed) <sub>&#64;meabed</sub> | **320** | 89 | <sub>Canada</sub> |
+| 768 | [Jean-David Moisan](https://github.com/Apostolique) <sub>&#64;Apostolique</sub> | **320** | 87 | <sub>Quebec</sub> |
 | 769 | [Stephen W. Thomas](https://github.com/stepthom) <sub>&#64;stepthom</sub> | **320** | 48 | <sub>Kingston, ON, Canada</sub> |
 | 770 | [Siva Reddy](https://github.com/sivareddyg) <sub>&#64;sivareddyg</sub> | **320** | 25 | <sub>Montreal</sub> |
 | 771 | [Cameron McKenzie](https://github.com/cameronmcnz) <sub>&#64;cameronmcnz</sub> | **319** | 106 | <sub>Toronto, Ontario, Canada</sub> |

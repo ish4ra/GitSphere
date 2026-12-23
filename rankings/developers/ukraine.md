@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 880</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/zverok"><img src="https://avatars.githubusercontent.com/u/129656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zverok"><b>Victor Shepelev</b></a><br><sub>&#64;zverok</sub></td>
-<td align="right"><b>549</b></td>
+<td align="right"><b>548</b></td>
 <td align="right">101</td>
 <td><sub>Kharkiv, Ukraine</sub></td>
 </tr>
@@ -557,7 +557,7 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/pelya"><img src="https://avatars.githubusercontent.com/u/155328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pelya"><b>Sergii Pylypenko</b></a><br><sub>&#64;pelya</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">91</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -899,12 +899,12 @@
 | 257 | [Andrii Hulenko](https://github.com/shelooks16) <sub>&#64;shelooks16</sub> | **167** | 15 | <sub>Ukraine</sub> |
 | 258 | [0x000cb](https://github.com/0x000cb) <sub>&#64;0x000cb</sub> | **167** | 0 | <sub>Ukraine, Kiev</sub> |
 | 259 | [Ihor Kalnytskyi](https://github.com/ikalnytskyi) <sub>&#64;ikalnytskyi</sub> | **166** | 37 | <sub>Ukraine</sub> |
-| 260 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **166** | 5 | <sub>ukraine</sub> |
-| 261 | [Olha](https://github.com/MountbattenPink) <sub>&#64;MountbattenPink</sub> | **165** | 23 | <sub>Kyiv, Ukraine</sub> |
-| 262 | [Alex Kozack](https://github.com/cawa-93) <sub>&#64;cawa-93</sub> | **164** | 136 | <sub>Ukraine</sub> |
-| 263 | [Dan Antoshchenko](https://github.com/TropComplique) <sub>&#64;TropComplique</sub> | **164** | 35 | <sub>Kyiv, Ukraine</sub> |
-| 264 | [Yurii Kuznietsov](https://github.com/yurikuzn) <sub>&#64;yurikuzn</sub> | **164** | 29 | <sub>Ukraine, Chernivtsi</sub> |
-| 265 | [and184](https://github.com/and184) <sub>&#64;and184</sub> | **164** | 10 | <sub>KYIV</sub> |
+| 260 | [Olha](https://github.com/MountbattenPink) <sub>&#64;MountbattenPink</sub> | **165** | 23 | <sub>Kyiv, Ukraine</sub> |
+| 261 | [Alex Kozack](https://github.com/cawa-93) <sub>&#64;cawa-93</sub> | **164** | 136 | <sub>Ukraine</sub> |
+| 262 | [Dan Antoshchenko](https://github.com/TropComplique) <sub>&#64;TropComplique</sub> | **164** | 35 | <sub>Kyiv, Ukraine</sub> |
+| 263 | [Yurii Kuznietsov](https://github.com/yurikuzn) <sub>&#64;yurikuzn</sub> | **164** | 29 | <sub>Ukraine, Chernivtsi</sub> |
+| 264 | [and184](https://github.com/and184) <sub>&#64;and184</sub> | **164** | 10 | <sub>KYIV</sub> |
+| 265 | [ludmila](https://github.com/ludmila51) <sub>&#64;ludmila51</sub> | **164** | 5 | <sub>ukraine</sub> |
 | 266 | [Kate Dorosh](https://github.com/KateDorosh) <sub>&#64;KateDorosh</sub> | **163** | 10 | <sub>Ukraine</sub> |
 | 267 | [Vladyslav Dalechyn](https://github.com/dalechyn) <sub>&#64;dalechyn</sub> | **162** | 103 | <sub>Kyiv, Ukraine</sub> |
 | 268 | [Danylo](https://github.com/werman) <sub>&#64;werman</sub> | **162** | 30 | <sub>Ukraine</sub> |

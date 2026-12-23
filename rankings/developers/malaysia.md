@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 956</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 964</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -507,17 +507,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/specterjwg"><img src="https://avatars.githubusercontent.com/u/32509423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/specterjwg"><b>specterjwg</b></a><br><sub>&#64;specterjwg</sub></td>
-<td align="right"><b>174</b></td>
-<td align="right">4</td>
-<td><sub>Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/fahidattique55"><img src="https://avatars.githubusercontent.com/u/12518061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fahidattique55"><b>Fahid Attique</b></a><br><sub>&#64;fahidattique55</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">60</td>
 <td><sub>Kuala lumpur, Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/specterjwg"><img src="https://avatars.githubusercontent.com/u/32509423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/specterjwg"><b>specterjwg</b></a><br><sub>&#64;specterjwg</sub></td>
+<td align="right"><b>172</b></td>
+<td align="right">4</td>
+<td><sub>Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -535,59 +535,59 @@
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/Poojith-Obeysekara"><img src="https://avatars.githubusercontent.com/u/93044048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Poojith-Obeysekara"><b>Poojith Obeysekara</b></a><br><sub>&#64;Poojith-Obeysekara</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">60</td>
-<td><sub>Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
 <td><a href="https://github.com/faizalrozihan"><img src="https://avatars.githubusercontent.com/u/103793376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/faizalrozihan"><b>faizalrozihan</b></a><br><sub>&#64;faizalrozihan</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">30</td>
 <td><sub>Kota Bharu Jelawat Bachok Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
-<td><a href="https://github.com/mostafizur1997"><img src="https://avatars.githubusercontent.com/u/52290406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostafizur1997"><b>MD Mostafizur Rahman Masud</b></a><br><sub>&#64;mostafizur1997</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">37</td>
-<td><sub>xb1, kdoj ,skudai, johor bahru, Malaysia</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
+<td align="right">75</td>
 <td><a href="https://github.com/pickfire"><img src="https://avatars.githubusercontent.com/u/4687791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pickfire"><b>Ivan Tham</b></a><br><sub>&#64;pickfire</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">253</td>
 <td><sub>Malaysia, Earth</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">76</td>
 <td><a href="https://github.com/tylim88"><img src="https://avatars.githubusercontent.com/u/5227509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tylim88"><b>Acid Coder</b></a><br><sub>&#64;tylim88</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">87</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
+<td align="right">77</td>
+<td><a href="https://github.com/Poojith-Obeysekara"><img src="https://avatars.githubusercontent.com/u/93044048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Poojith-Obeysekara"><b>Poojith Obeysekara</b></a><br><sub>&#64;Poojith-Obeysekara</sub></td>
+<td align="right"><b>165</b></td>
+<td align="right">60</td>
+<td><sub>Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/mostafizur1997"><img src="https://avatars.githubusercontent.com/u/52290406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mostafizur1997"><b>MD Mostafizur Rahman Masud</b></a><br><sub>&#64;mostafizur1997</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">37</td>
+<td><sub>xb1, kdoj ,skudai, johor bahru, Malaysia</sub></td>
+</tr>
+<tr>
 <td align="right">79</td>
+<td><a href="https://github.com/abebegetchawzz"><img src="https://avatars.githubusercontent.com/u/318339012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abebegetchawzz"><b>Aizat Khalid</b></a><br><sub>&#64;abebegetchawzz</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">2</td>
+<td><sub>Kuala Lumpur, Malaysia</sub></td>
+</tr>
+<tr>
+<td align="right">80</td>
 <td><a href="https://github.com/farisology"><img src="https://avatars.githubusercontent.com/u/11160466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farisology"><b>Fares Hasan</b></a><br><sub>&#64;farisology</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">137</td>
 <td><sub>Malaysia</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/szeyu"><img src="https://avatars.githubusercontent.com/u/34510821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szeyu"><b>Sze Yu Sim</b></a><br><sub>&#64;szeyu</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">89</td>
 <td><sub>Kuala Lumpur</sub></td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><a href="https://github.com/abebegetchawzz"><img src="https://avatars.githubusercontent.com/u/318339012?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abebegetchawzz"><b>Aizat Khalid</b></a><br><sub>&#64;abebegetchawzz</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">2</td>
-<td><sub>Kuala Lumpur, Malaysia</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>

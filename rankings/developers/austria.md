@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mitsuhiko"><img src="https://avatars.githubusercontent.com/u/7396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mitsuhiko"><b>Armin Ronacher</b></a><br><sub>&#64;mitsuhiko</sub></td>
-<td align="right"><b>26,930</b></td>
+<td align="right"><b>26,932</b></td>
 <td align="right">353</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/TkDodo"><img src="https://avatars.githubusercontent.com/u/1021430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TkDodo"><b>Dominik Dorfmeister 🔮</b></a><br><sub>&#64;TkDodo</sub></td>
-<td align="right"><b>3,585</b></td>
+<td align="right"><b>3,584</b></td>
 <td align="right">62</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -913,9 +913,9 @@
 | 271 | [Peter Niederwieser](https://github.com/pniederw) <sub>&#64;pniederw</sub> | **174** | 44 | <sub>Austria</sub> |
 | 272 | [Simon](https://github.com/Quillraven) <sub>&#64;Quillraven</sub> | **174** | 29 | <sub>Austria</sub> |
 | 273 | [Franz](https://github.com/fjp) <sub>&#64;fjp</sub> | **173** | 121 | <sub>Austria</sub> |
-| 274 | [DX](https://github.com/DanielcoderX) <sub>&#64;DanielcoderX</sub> | **173** | 36 | <sub>Austria</sub> |
-| 275 | [winston](https://github.com/nekowinston) <sub>&#64;nekowinston</sub> | **173** | 34 | <sub>Graz, Austria</sub> |
-| 276 | [Alexander Köhle](https://github.com/akoehle) <sub>&#64;akoehle</sub> | **173** | 2 | <sub>Austria</sub> |
+| 274 | [winston](https://github.com/nekowinston) <sub>&#64;nekowinston</sub> | **173** | 34 | <sub>Graz, Austria</sub> |
+| 275 | [Alexander Köhle](https://github.com/akoehle) <sub>&#64;akoehle</sub> | **173** | 2 | <sub>Austria</sub> |
+| 276 | [DX](https://github.com/DanielcoderX) <sub>&#64;DanielcoderX</sub> | **172** | 36 | <sub>Austria</sub> |
 | 277 | [Sven](https://github.com/sushi2k) <sub>&#64;sushi2k</sub> | **171** | 60 | <sub>Austria</sub> |
 | 278 | [Dominik Guzei](https://github.com/DominikGuzei) <sub>&#64;DominikGuzei</sub> | **171** | 57 | <sub>Vienna, Austria</sub> |
 | 279 | [hama3254](https://github.com/hama3254) <sub>&#64;hama3254</sub> | **171** | 9 | <sub>Bavaria,Austria</sub> |
@@ -925,10 +925,10 @@
 | 283 | [Peter Grassberger](https://github.com/PeterTheOne) <sub>&#64;PeterTheOne</sub> | **168** | 262 | <sub>Graz, Austria</sub> |
 | 284 | [Rene Haas](https://github.com/KingSora) <sub>&#64;KingSora</sub> | **168** | 24 | <sub>Austria</sub> |
 | 285 | [Manuel Bernhardt](https://github.com/manuelbernhardt) <sub>&#64;manuelbernhardt</sub> | **167** | 101 | <sub>Vienna, Austria</sub> |
-| 286 | [Patrick Obermeier](https://github.com/Pobermeier) <sub>&#64;Pobermeier</sub> | **167** | 42 | <sub>Vienna, Austria</sub> |
-| 287 | [Clemens Brunner](https://github.com/cbrnr) <sub>&#64;cbrnr</sub> | **166** | 62 | <sub>Graz, Austria</sub> |
-| 288 | [Thomas Allmer](https://github.com/daKmoR) <sub>&#64;daKmoR</sub> | **165** | 157 | <sub>Vienna, Austria</sub> |
-| 289 | [Dhruv Thakur](https://github.com/dhth) <sub>&#64;dhth</sub> | **165** | 147 | <sub>Vienna, Austria</sub> |
+| 286 | [Clemens Brunner](https://github.com/cbrnr) <sub>&#64;cbrnr</sub> | **166** | 62 | <sub>Graz, Austria</sub> |
+| 287 | [Thomas Allmer](https://github.com/daKmoR) <sub>&#64;daKmoR</sub> | **165** | 157 | <sub>Vienna, Austria</sub> |
+| 288 | [Dhruv Thakur](https://github.com/dhth) <sub>&#64;dhth</sub> | **165** | 147 | <sub>Vienna, Austria</sub> |
+| 289 | [Patrick Obermeier](https://github.com/Pobermeier) <sub>&#64;Pobermeier</sub> | **165** | 42 | <sub>Vienna, Austria</sub> |
 | 290 | [Martin Zimmermann](https://github.com/posativ) <sub>&#64;posativ</sub> | **165** | 42 | <sub>Klagenfurt am Wörthersee</sub> |
 | 291 | [Hannes Wallnoefer](https://github.com/hns) <sub>&#64;hns</sub> | **164** | 47 | <sub>Austria</sub> |
 | 292 | [Hamed Nikzad](https://github.com/hamednikzad) <sub>&#64;hamednikzad</sub> | **164** | 19 | <sub>Linz, Austria</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 560</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 566</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1321,35 +1321,35 @@
 | 671 | [Sheneka Mitchell](https://github.com/shenekaM) <sub>&#64;shenekaM</sub> | **1** | 3 | <sub>Jamaica</sub> |
 | 672 | [Swiftnal](https://github.com/Swiftnal) <sub>&#64;Swiftnal</sub> | **1** | 3 | <sub>Jamaica</sub> |
 | 673 | [Tarj Roshane Pecco](https://github.com/tarjpecco777) <sub>&#64;tarjpecco777</sub> | **1** | 3 | <sub>Kingston, Jamaica</sub> |
-| 674 | [Kolahn Garcia](https://github.com/Achilles28) <sub>&#64;Achilles28</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 675 | [Bilmil](https://github.com/Bilmil) <sub>&#64;Bilmil</sub> | **1** | 2 | <sub>Kingston, Jamaica</sub> |
-| 676 | [BlueFox](https://github.com/BlueFoxx) <sub>&#64;BlueFoxx</sub> | **1** | 2 | <sub>Kingstone, Jamaica</sub> |
-| 677 | [Britianny Walker](https://github.com/british2012) <sub>&#64;british2012</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 678 | [Czyzon Robinson](https://github.com/carteja) <sub>&#64;carteja</sub> | **1** | 2 | <sub>Kingston, Jamaica</sub> |
-| 679 | [Warren Clough](https://github.com/cloughax) <sub>&#64;cloughax</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 680 | [Campbell Shaw Christina](https://github.com/cschristina03) <sub>&#64;cschristina03</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 681 | [Dejah Taylor](https://github.com/Dalt98) <sub>&#64;Dalt98</sub> | **1** | 2 | <sub>Kingston Jamaica</sub> |
-| 682 | [De Mario McDonald](https://github.com/DemiBomba) <sub>&#64;DemiBomba</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 683 | [Justin Edwards](https://github.com/Jedwards106) <sub>&#64;Jedwards106</sub> | **1** | 2 | <sub>St. Catherine, Jamaica</sub> |
-| 684 | [Joshena Allen](https://github.com/joshena98) <sub>&#64;joshena98</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 685 | [Kerry-Ann Stewart](https://github.com/kastewart) <sub>&#64;kastewart</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 686 | [Kevon Green](https://github.com/kgreenmedullan) <sub>&#64;kgreenmedullan</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 687 | [JP](https://github.com/kvdence) <sub>&#64;kvdence</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 688 | [Micah Brown](https://github.com/Mikedamn) <sub>&#64;Mikedamn</sub> | **1** | 2 | <sub>Kingston, Jamaica</sub> |
-| 689 | [Oguntunde](https://github.com/mikhailwebb) <sub>&#64;mikhailwebb</sub> | **1** | 2 | <sub>Kingston, Jamaica</sub> |
-| 690 | [MochaCoders](https://github.com/MochaCoders) <sub>&#64;MochaCoders</sub> | **1** | 2 | <sub>KINGSTON, JAMAICA</sub> |
-| 691 | [Sheldon Evans](https://github.com/neechan) <sub>&#64;neechan</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 692 | [krow](https://github.com/NetKrow) <sub>&#64;NetKrow</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 693 | [phyique](https://github.com/phyique) <sub>&#64;phyique</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 694 | [Ethol Palmer](https://github.com/ppalmerjm) <sub>&#64;ppalmerjm</sub> | **1** | 2 | <sub>Kingston, Jamaica</sub> |
-| 695 | [Chad Duberry](https://github.com/procmixin) <sub>&#64;procmixin</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 696 | [Shaedon Shay](https://github.com/ShaedonShay) <sub>&#64;ShaedonShay</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 697 | [Sheena Mclean](https://github.com/SheenaMclean) <sub>&#64;SheenaMclean</sub> | **1** | 2 | <sub>Kingston, Jamaica</sub> |
-| 698 | [TanTan B](https://github.com/tantanb-dev) <sub>&#64;tantanb-dev</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 699 | [Adalrico](https://github.com/TeeqoCodierer) <sub>&#64;TeeqoCodierer</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 700 | [Joseph Morais - Duke](https://github.com/YeagerJMD) <sub>&#64;YeagerJMD</sub> | **1** | 2 | <sub>Jamaica</sub> |
-| 701 | [zschurms](https://github.com/zschurms) <sub>&#64;zschurms</sub> | **1** | 2 | <sub>Jamaica (Queens)</sub> |
-| 702 | [Ronaldo Parson](https://github.com/876Naldo) <sub>&#64;876Naldo</sub> | **1** | 1 | <sub>Jamaica</sub> |
+| 674 | [Ronaldo Parson](https://github.com/876Naldo) <sub>&#64;876Naldo</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 675 | [Kolahn Garcia](https://github.com/Achilles28) <sub>&#64;Achilles28</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 676 | [Bilmil](https://github.com/Bilmil) <sub>&#64;Bilmil</sub> | **1** | 2 | <sub>Kingston, Jamaica</sub> |
+| 677 | [BlueFox](https://github.com/BlueFoxx) <sub>&#64;BlueFoxx</sub> | **1** | 2 | <sub>Kingstone, Jamaica</sub> |
+| 678 | [Britianny Walker](https://github.com/british2012) <sub>&#64;british2012</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 679 | [Czyzon Robinson](https://github.com/carteja) <sub>&#64;carteja</sub> | **1** | 2 | <sub>Kingston, Jamaica</sub> |
+| 680 | [Warren Clough](https://github.com/cloughax) <sub>&#64;cloughax</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 681 | [Campbell Shaw Christina](https://github.com/cschristina03) <sub>&#64;cschristina03</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 682 | [Dejah Taylor](https://github.com/Dalt98) <sub>&#64;Dalt98</sub> | **1** | 2 | <sub>Kingston Jamaica</sub> |
+| 683 | [De Mario McDonald](https://github.com/DemiBomba) <sub>&#64;DemiBomba</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 684 | [Justin Edwards](https://github.com/Jedwards106) <sub>&#64;Jedwards106</sub> | **1** | 2 | <sub>St. Catherine, Jamaica</sub> |
+| 685 | [Joshena Allen](https://github.com/joshena98) <sub>&#64;joshena98</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 686 | [Kerry-Ann Stewart](https://github.com/kastewart) <sub>&#64;kastewart</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 687 | [Kevon Green](https://github.com/kgreenmedullan) <sub>&#64;kgreenmedullan</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 688 | [JP](https://github.com/kvdence) <sub>&#64;kvdence</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 689 | [Micah Brown](https://github.com/Mikedamn) <sub>&#64;Mikedamn</sub> | **1** | 2 | <sub>Kingston, Jamaica</sub> |
+| 690 | [Oguntunde](https://github.com/mikhailwebb) <sub>&#64;mikhailwebb</sub> | **1** | 2 | <sub>Kingston, Jamaica</sub> |
+| 691 | [MochaCoders](https://github.com/MochaCoders) <sub>&#64;MochaCoders</sub> | **1** | 2 | <sub>KINGSTON, JAMAICA</sub> |
+| 692 | [Sheldon Evans](https://github.com/neechan) <sub>&#64;neechan</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 693 | [krow](https://github.com/NetKrow) <sub>&#64;NetKrow</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 694 | [phyique](https://github.com/phyique) <sub>&#64;phyique</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 695 | [Ethol Palmer](https://github.com/ppalmerjm) <sub>&#64;ppalmerjm</sub> | **1** | 2 | <sub>Kingston, Jamaica</sub> |
+| 696 | [Chad Duberry](https://github.com/procmixin) <sub>&#64;procmixin</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 697 | [Shaedon Shay](https://github.com/ShaedonShay) <sub>&#64;ShaedonShay</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 698 | [Sheena Mclean](https://github.com/SheenaMclean) <sub>&#64;SheenaMclean</sub> | **1** | 2 | <sub>Kingston, Jamaica</sub> |
+| 699 | [TanTan B](https://github.com/tantanb-dev) <sub>&#64;tantanb-dev</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 700 | [Adalrico](https://github.com/TeeqoCodierer) <sub>&#64;TeeqoCodierer</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 701 | [Joseph Morais - Duke](https://github.com/YeagerJMD) <sub>&#64;YeagerJMD</sub> | **1** | 2 | <sub>Jamaica</sub> |
+| 702 | [zschurms](https://github.com/zschurms) <sub>&#64;zschurms</sub> | **1** | 2 | <sub>Jamaica (Queens)</sub> |
 | 703 | [Abebe Walcott](https://github.com/abebewalcott) <sub>&#64;abebewalcott</sub> | **1** | 1 | <sub>Jamaica</sub> |
 | 704 | [Amos Brydson](https://github.com/amosbrydson13524-bit) <sub>&#64;amosbrydson13524-bit</sub> | **1** | 1 | <sub>Jamaica</sub> |
 | 705 | [Center for Digital Innovation &amp; Advance…](https://github.com/cdiam2017) <sub>&#64;cdiam2017</sub> | **1** | 1 | <sub>Kingston, Jamaica</sub> |

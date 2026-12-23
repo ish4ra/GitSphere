@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 631</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 639</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,66 +199,66 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/Ricardolab01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ricardolab01/denise-audio-the-king"><b>Ricardolab01/denise-audio-the-king</b></a><br><sub>Denise Audio The King; dynamic EQ and saturation plugin for Windows desktop; per-band compression, harmonic drive and m…</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">27</td>
+<td><img src="https://github.com/firehillsnow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firehillsnow/strongdm"><b>firehillsnow/strongdm</b></a><br><sub>StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy with…</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">28</td>
 <td><img src="https://github.com/TRoboto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TRoboto/Maha"><b>TRoboto/Maha</b></a><br><sub>Maha is a text processing library specially developed to deal with Arabic text.</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">19</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Adel-Nasim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Adel-Nasim/Data-Structures"><b>Adel-Nasim/Data-Structures</b></a><br><sub>data structure code files</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">118</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">30</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/AppIndex"><b>NSAntoine/AppIndex</b></a><br><sub>Analyze &amp; Backup applications on your device</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">21</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">31</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/eLearning.WebAPI"><b>tjoudeh/eLearning.WebAPI</b></a><br><sub>Tutorial for building eLearning Management RESTFul Service using ASP.Net Web API</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">182</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">32</td>
 <td><img src="https://github.com/m-adawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/m-adawi/swarm-cd"><b>m-adawi/swarm-cd</b></a><br><sub>SwarmCD: Declarative GitOps and Continuous Deployment tool for Docker Swarm.</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">28</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">33</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/WebApiHMACAuthentication"><b>tjoudeh/WebApiHMACAuthentication</b></a><br><sub>Project shows how to implement HMAC Authentication is ASP.NET Web API 2</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">109</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Ahmadalsofi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ahmadalsofi/SOPullUpView"><b>Ahmadalsofi/SOPullUpView</b></a><br><sub>SOPullUpView library for iOS, with pull up gesture 📱🖐️↕️</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">18</td>
 <td>Swift</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/Ricardolab01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ricardolab01/denise-audio-the-king"><b>Ricardolab01/denise-audio-the-king</b></a><br><sub>Denise Audio The King; dynamic EQ and saturation plugin for Windows desktop; per-band compression, harmonic drive and m…</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/firehillsnow.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/firehillsnow/strongdm"><b>firehillsnow/strongdm</b></a><br><sub>StrongDM is an access management platform that lets teams connect to databases and servers through a central proxy with…</sub></td>
-<td align="right"><b>188</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -739,9 +739,9 @@
 | C# | 9 | ████▌ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
 | Java | 6 | ███ | 1.5k | #14 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
 | No language detected | 6 | ███ | 924 | #16 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
-| Rust | 4 | ██ | 1.1k | #9 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
+| Rust | 4 | ██ | 1.2k | #9 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | Jupyter Notebook | 4 | ██ | 295 | #63 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
-| Go | 3 | █▌ | 455 | #30 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
+| Go | 3 | █▌ | 455 | #32 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
 | C++ | 2 | █ | 273 | #49 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
 | Kotlin | 2 | █ | 267 | #45 <a href="https://github.com/OpenSooq/Gligar">OpenSooq/Gligar</a> |
 | Ruby | 2 | █ | 199 | #55 <a href="https://github.com/buttercloud/stripe_tester">buttercloud/stripe&#95;tester</a> |
@@ -763,7 +763,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 56 stars; 150 attributed candidates are tracked.
 - 85 multi-repository owners are queued for expansion.
-- **Location discovery:** term 13 of 106 in round 1.
+- **Location discovery:** term 14 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/saudi-arabia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -514,80 +514,80 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/bytecool2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytecool2/hofa-iq-series"><b>bytecool2/hofa-iq-series</b></a><br><sub>Hofa Iq Series; modular acoustic treatment system for Windows desktop; broadband absorption, diffusion panels, bass tra…</sub></td>
+<td align="right"><b>219</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/xlmnxp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xlmnxp/Qocker"><b>xlmnxp/Qocker</b></a><br><sub>Qocker is a user-friendly GUI application for managing Docker containers. Built with PyQt5, it provides an intuitive in…</sub></td>
 <td align="right"><b>215</b></td>
 <td align="right">10</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/mengdi-li.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mengdi-li/awesome-RLAIF"><b>mengdi-li/awesome-RLAIF</b></a><br><sub>A continually updated list of literature on Reinforcement Learning from AI Feedback (RLAIF)</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">8</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/BotolMehedi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BotolMehedi/bint"><b>BotolMehedi/bint</b></a><br><sub>INTERNATIONAL FACEBOOK ACCOUNT CRACKER</sub></td>
 <td align="right"><b>206</b></td>
 <td align="right">34</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/Moorad.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Moorad/youtube-video-downloader"><b>Moorad/youtube-video-downloader</b></a></td>
 <td align="right"><b>201</b></td>
 <td align="right">135</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/Barakat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Barakat/CVE-2019-16098"><b>Barakat/CVE-2019-16098</b></a> <sub>archived</sub><br><sub>Local privilege escalation PoC exploit for CVE-2019-16098</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">58</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/sajjadjaved01.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sajjadjaved01/iptv"><b>sajjadjaved01/iptv</b></a><br><sub>Android project for live streaming IPTV</sub></td>
 <td align="right"><b>200</b></td>
 <td align="right">90</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/mahmoudrabie.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mahmoudrabie/agentic-ai"><b>mahmoudrabie/agentic-ai</b></a><br><sub>Agentic AI research papers, benchmarks, frameworks, and tools curated across 24 domains.</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/mohamedsabil83.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedsabil83/filament-forms-tinyeditor"><b>mohamedsabil83/filament-forms-tinyeditor</b></a> <sub>archived</sub><br><sub>A TinyMce Editor component for filament</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">50</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/yazeed44.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazeed44/social-media-detector-api"><b>yazeed44/social-media-detector-api</b></a><br><sub>This api would allow you to check if a phone number has a certain social media app</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">32</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Hawzen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Hawzen/I-found-a-seashell-in-the-middle-of-the-desert"><b>Hawzen/I-found-a-seashell-in-the-middle-of-the-desert</b></a></td>
 <td align="right"><b>192</b></td>
 <td align="right">1</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/bytecool2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytecool2/hofa-iq-series"><b>bytecool2/hofa-iq-series</b></a><br><sub>Hofa Iq Series; modular acoustic treatment system for Windows desktop; broadband absorption, diffusion panels, bass tra…</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 17 | ████████ | 8.2k | #3 <a href="https://github.com/Matrix07ksa/Brute_Force">Matrix07ksa/Brute&#95;Force</a> |
-| Rust | 11 | █████▏ | 3.5k | #16 <a href="https://github.com/xlmnxp/blue-recorder">xlmnxp/blue-recorder</a> |
+| Rust | 11 | █████▏ | 3.6k | #16 <a href="https://github.com/xlmnxp/blue-recorder">xlmnxp/blue-recorder</a> |
 | No language detected | 8 | ███▊ | 5.4k | #1 <a href="https://github.com/orangci/walls-catppuccin-mocha">orangci/walls-catppuccin-mocha</a> |
 | TypeScript | 8 | ███▊ | 2.9k | #8 <a href="https://github.com/REVENGE977/stremio-enhanced">REVENGE977/stremio-enhanced</a> |
 | JavaScript | 8 | ███▊ | 2.4k | #13 <a href="https://github.com/zaidalyafeai/ml-projects">zaidalyafeai/ml-projects</a> |

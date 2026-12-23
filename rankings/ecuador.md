@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 932</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 941</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,73 +276,73 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><img src="https://github.com/sdksmallquery1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdksmallquery1/chaos-vray-6-for-rhino"><b>sdksmallquery1/chaos-vray-6-for-rhino</b></a><br><sub>Chaos Vray 6 For Rhino is a rendering plugin for Rhino on Windows. Includes V-Ray rendering, real-time ray tracing and…</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">38</td>
+<td><img src="https://github.com/Sunwolfdeploy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sunwolfdeploy/autodesk-featurecam-2026"><b>Sunwolfdeploy/autodesk-featurecam-2026</b></a><br><sub>Autodesk Featurecam 2026 is a CAM software for CNC programming on Windows. Covers feature-based machining, turning and…</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/pedropalau.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pedropalau/react-bnb-gallery"><b>pedropalau/react-bnb-gallery</b></a><br><sub>Accessible React lightbox and photo gallery component inspired by Airbnb’s image gallery.</sub></td>
 <td align="right"><b>219</b></td>
 <td align="right">84</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Andiveli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andiveli/wptui"><b>Andiveli/wptui</b></a><br><sub>Keyboard-driven WhatsApp client for the terminal (Rust/Ratatui + Go/whatsmeow)</sub></td>
 <td align="right"><b>210</b></td>
 <td align="right">7</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">41</td>
 <td><img src="https://github.com/darwin-morocho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/darwin-morocho/flutter-facebook-auth"><b>darwin-morocho/flutter-facebook-auth</b></a><br><sub>A flutter plugin to add login with facebook in your flutter app</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">221</td>
 <td>Objective-C</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">42</td>
 <td><img src="https://github.com/stsewd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stsewd/fzf-checkout.vim"><b>stsewd/fzf-checkout.vim</b></a><br><sub>Manage branches and tags with fzf</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">17</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">43</td>
 <td><img src="https://github.com/olabini.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/olabini/paipr"><b>olabini/paipr</b></a><br><sub>Paradigms of Artificial Intelligence Programming (in Ruby)</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">19</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">44</td>
 <td><img src="https://github.com/mikehardy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mikehardy/react-native-update-apk"><b>mikehardy/react-native-update-apk</b></a><br><sub>Update apk from non-play store servers, and update ios from app store in React Native.</sub></td>
 <td align="right"><b>205</b></td>
 <td align="right">58</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">45</td>
 <td><img src="https://github.com/Darkmux.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Darkmux/SysO-Termux"><b>Darkmux/SysO-Termux</b></a><br><sub>System Operating Termux</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">19</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">46</td>
 <td><img src="https://github.com/RGJorge.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RGJorge/ContainerFlow"><b>RGJorge/ContainerFlow</b></a><br><sub>Real-time Docker architecture visualizer with monitoring, alerts and best-practice recommendations</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">13</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/sdksmallquery1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sdksmallquery1/chaos-vray-6-for-rhino"><b>sdksmallquery1/chaos-vray-6-for-rhino</b></a><br><sub>Chaos Vray 6 For Rhino is a rendering plugin for Rhino on Windows. Includes V-Ray rendering, real-time ray tracing and…</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/Sunwolfdeploy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Sunwolfdeploy/autodesk-featurecam-2026"><b>Sunwolfdeploy/autodesk-featurecam-2026</b></a><br><sub>Autodesk Featurecam 2026 is a CAM software for CNC programming on Windows. Covers feature-based machining, turning and…</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -737,7 +737,7 @@
 | JavaScript | 11 | ██████▊ | 2.9k | #8 <a href="https://github.com/jxlarrea/voice-satellite-card-integration">jxlarrea/voice-satellite-card-integrati…</a> |
 | Rust | 9 | █████▌ | 21k | #1 <a href="https://github.com/eythaann/Seelen-UI">eythaann/Seelen-UI</a> |
 | PHP | 9 | █████▌ | 4.2k | #9 <a href="https://github.com/asantibanez/livewire-calendar">asantibanez/livewire-calendar</a> |
-| TypeScript | 8 | ████▉ | 1.2k | #37 <a href="https://github.com/pedropalau/react-bnb-gallery">pedropalau/react-bnb-gallery</a> |
+| TypeScript | 8 | ████▉ | 1.2k | #39 <a href="https://github.com/pedropalau/react-bnb-gallery">pedropalau/react-bnb-gallery</a> |
 | No language detected | 7 | ████▎ | 1.1k | #30 <a href="https://github.com/shoniisrael/Platzi-Tests">shoniisrael/Platzi-Tests</a> |
 | C | 6 | ███▊ | 1.5k | #14 <a href="https://github.com/AngelJumbo/lavat">AngelJumbo/lavat</a> |
 | Dart | 4 | ██▌ | 3.9k | #2 <a href="https://github.com/jxlarrea/kiosk-satellite">jxlarrea/kiosk-satellite</a> |
@@ -746,9 +746,9 @@
 | C# | 2 | █▎ | 2.3k | #3 <a href="https://github.com/Carlos487/awesome-wpf">Carlos487/awesome-wpf</a> |
 | Elixir | 2 | █▎ | 556 | #21 <a href="https://github.com/mrluc/peerage">mrluc/peerage</a> |
 | Jupyter Notebook | 2 | █▎ | 192 | #80 <a href="https://github.com/Magody/Umaplay">Magody/Umaplay</a> |
-| Objective-C | 1 | ▋ | 209 | #39 <a href="https://github.com/darwin-morocho/flutter-facebook-auth">darwin-morocho/flutter-facebook-auth</a> |
-| Vim Script | 1 | ▋ | 209 | #40 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
-| Ruby | 1 | ▋ | 208 | #41 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |
+| Objective-C | 1 | ▋ | 209 | #41 <a href="https://github.com/darwin-morocho/flutter-facebook-auth">darwin-morocho/flutter-facebook-auth</a> |
+| Vim Script | 1 | ▋ | 209 | #42 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
+| Ruby | 1 | ▋ | 208 | #43 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |
 | TeX | 1 | ▋ | 140 | #65 <a href="https://github.com/stsewd/ieee-pandoc-template">stsewd/ieee-pandoc-template</a> |
 | Lua | 1 | ▋ | 87 | #93 <a href="https://github.com/TheLeoP/powershell.nvim">TheLeoP/powershell.nvim</a> |
 | HTML | 1 | ▋ | 80 | #97 <a href="https://github.com/wachin/wps-office-all-mui-win-language">wachin/wps-office-all-mui-win-language</a> |

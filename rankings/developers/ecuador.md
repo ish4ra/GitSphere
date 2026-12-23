@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 932</sub></a> |
+| <a href="../ecuador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 941</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/juandtap"><img src="https://avatars.githubusercontent.com/u/104116727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juandtap"><b>Diego Tapia</b></a><br><sub>&#64;juandtap</sub></td>
-<td align="right"><b>167</b></td>
+<td align="right"><b>165</b></td>
 <td align="right">67</td>
 <td><sub>Ecuador</sub></td>
 </tr>
@@ -892,7 +892,7 @@
 | --: | :-- | --: | --: | :-- |
 | 251 | [Gutemberg S. Mendoza](https://github.com/matardy) <sub>&#64;matardy</sub> | **28** | 59 | <sub>Ecuador</sub> |
 | 252 | [Miguel Ángel](https://github.com/MigeruDev) <sub>&#64;MigeruDev</sub> | **28** | 44 | <sub>Cuenca, Ecuador</sub> |
-| 253 | [Denny K. Schuldt](https://github.com/DenkSchuldt) <sub>&#64;DenkSchuldt</sub> | **28** | 37 | <sub>Ecuador</sub> |
+| 253 | [Denny K. Schuldt](https://github.com/DenkSchuldt) <sub>&#64;DenkSchuldt</sub> | **28** | 38 | <sub>Ecuador</sub> |
 | 254 | [AppGallery](https://github.com/ImAMadDev) <sub>&#64;ImAMadDev</sub> | **28** | 30 | <sub>Ecuador</sub> |
 | 255 | [Tyrone Pilay](https://github.com/Tyrone073) <sub>&#64;Tyrone073</sub> | **28** | 22 | <sub>Ecuador</sub> |
 | 256 | [Anderson Vera Velasquez](https://github.com/aVERA44) <sub>&#64;aVERA44</sub> | **28** | 8 | <sub>Ecuador-Milagro</sub> |

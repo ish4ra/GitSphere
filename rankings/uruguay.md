@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uruguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 778</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,87 +493,87 @@
 </tr>
 <tr>
 <td align="right">68</td>
+<td><img src="https://github.com/Spandey399.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spandey399/ansys-sherlock-2024"><b>Spandey399/ansys-sherlock-2024</b></a><br><sub>For electronics reliability engineers, Ansys Sherlock 2024 is the Windows application that predicts PCB life by simulat…</sub></td>
+<td align="right"><b>224</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><img src="https://github.com/ionicthemes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ionicthemes/build-a-complete-mobile-app-with-ionic-framework"><b>ionicthemes/build-a-complete-mobile-app-with-ionic-framework</b></a><br><sub>Getting Started with Ionic Framework - Let&#39;s build a real App together! Learn the core concepts of Ionic while building…</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">98</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/juanpex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/juanpex/django-model-report"><b>juanpex/django-model-report</b></a><br><sub>django reports integrated with highcharts</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">129</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/radical-dreamers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/radical-dreamers/animated-vue"><b>radical-dreamers/animated-vue</b></a><br><sub>A plugin to use animate.css animations as Vue2 transitions</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/ppazos.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ppazos/cabolabs-ehrserver"><b>ppazos/cabolabs-ehrserver</b></a><br><sub>Open platform to manage and share standardized clinical data, designed by &#64;ppazos at CaboLabs Health Informatics.</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">113</td>
 <td>Groovy</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/mrsarm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrsarm/mongotail"><b>mrsarm/mongotail</b></a><br><sub>Command line tool to log all MongoDB queries in a &quot;tail&quot;able way</sub></td>
 <td align="right"><b>202</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/git-artes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/git-artes/gr-isdbt"><b>git-artes/gr-isdbt</b></a><br><sub>DTV ISDB-T in GNURadio</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">45</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/ismamz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismamz/react-bootstrap-icons"><b>ismamz/react-bootstrap-icons</b></a><br><sub>React component for Bootstrap Icons</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/DiegoCaraballo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DiegoCaraballo/Email-extractor"><b>DiegoCaraballo/Email-extractor</b></a><br><sub>The main functionality is to extract all the emails from one or several URLs - La funcionalidad principal es extraer to…</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">74</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/leopiney.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/leopiney/deep-forest"><b>leopiney/deep-forest</b></a><br><sub>An on going implementation of the gcForest algorithm</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">53</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/missingus3r.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/missingus3r/friday-showcase"><b>missingus3r/friday-showcase</b></a><br><sub>Friday — A 24/7 AI Assistant Built Entirely on Claude Code. A Tiny Moon Labs product (tinymoonlabs.com).</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">24</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/matiaszanolli.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/matiaszanolli/sega-vr-disasm"><b>matiaszanolli/sega-vr-disasm</b></a><br><sub>Complete static recompilation of Virtua Racing for the Sega 32X (optimization in progress)</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">12</td>
 <td>Assembly</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><img src="https://github.com/Spandey399.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Spandey399/ansys-sherlock-2024"><b>Spandey399/ansys-sherlock-2024</b></a><br><sub>For electronics reliability engineers, Ansys Sherlock 2024 is the Windows application that predicts PCB life by simulat…</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -751,8 +751,8 @@
 | PHP | 1 | ▍ | 683 | #21 <a href="https://github.com/andres-montanez/Magallanes">andres-montanez/Magallanes</a> |
 | Pascal | 1 | ▍ | 476 | #28 <a href="https://github.com/URUWorks/TeroSubtitler">URUWorks/TeroSubtitler</a> |
 | Perl | 1 | ▍ | 257 | #57 <a href="https://github.com/httpdss/collectd-web">httpdss/collectd-web</a> |
-| Groovy | 1 | ▍ | 208 | #71 <a href="https://github.com/ppazos/cabolabs-ehrserver">ppazos/cabolabs-ehrserver</a> |
-| Assembly | 1 | ▍ | 195 | #78 <a href="https://github.com/matiaszanolli/sega-vr-disasm">matiaszanolli/sega-vr-disasm</a> |
+| Groovy | 1 | ▍ | 208 | #72 <a href="https://github.com/ppazos/cabolabs-ehrserver">ppazos/cabolabs-ehrserver</a> |
+| Assembly | 1 | ▍ | 195 | #79 <a href="https://github.com/matiaszanolli/sega-vr-disasm">matiaszanolli/sega-vr-disasm</a> |
 | SCSS | 1 | ▍ | 190 | #80 <a href="https://github.com/matifandy8/NeoBrutalismCSS">matifandy8/NeoBrutalismCSS</a> |
 | Objective-C | 1 | ▍ | 182 | #82 <a href="https://github.com/jeremangnr/JNKeychain">jeremangnr/JNKeychain</a> |
 | C | 1 | ▍ | 179 | #83 <a href="https://github.com/Lowercases/tcprstat">Lowercases/tcprstat</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 808</sub></a> |
+| <a href="../palestine.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 813</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Nedal-Esrar"><img src="https://avatars.githubusercontent.com/u/113736086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nedal-Esrar"><b>Nedal-Esrar Ahmad</b></a><br><sub>&#64;Nedal-Esrar</sub></td>
-<td align="right"><b>172</b></td>
-<td align="right">22</td>
+<td align="right"><b>171</b></td>
+<td align="right">19</td>
 <td><sub>Jenin, Palestine</sub></td>
 </tr>
 <tr>
@@ -129,24 +129,24 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/wafa200099"><img src="https://avatars.githubusercontent.com/u/79041670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wafa200099"><b>wafa alomour</b></a><br><sub>&#64;wafa200099</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">47</td>
-<td><sub>nablus</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/MrM8BRH"><img src="https://avatars.githubusercontent.com/u/34133187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrM8BRH"><b>MrM8BRH</b></a><br><sub>&#64;MrM8BRH</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">83</td>
 <td><sub>Palestine</sub></td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">17</td>
 <td><a href="https://github.com/MKhasib"><img src="https://avatars.githubusercontent.com/u/57562096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKhasib"><b>Majd Khasib</b></a><br><sub>&#64;MKhasib</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">18</td>
 <td><sub>Ramallah,Palestine</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/wafa200099"><img src="https://avatars.githubusercontent.com/u/79041670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wafa200099"><b>wafa alomour</b></a><br><sub>&#64;wafa200099</sub></td>
+<td align="right"><b>164</b></td>
+<td align="right">47</td>
+<td><sub>nablus</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -1666,10 +1666,10 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Ramallah | 94 | ████████ | #18 <a href="https://github.com/MKhasib">&#64;MKhasib</a> |
+| Ramallah | 94 | ████████ | #17 <a href="https://github.com/MKhasib">&#64;MKhasib</a> |
 | Gaza | 63 | █████▍ | #4 <a href="https://github.com/msafadi">&#64;msafadi</a> |
 | Palestine - Gaza | 37 | ███▏ | #28 <a href="https://github.com/Mohammed-Alhams">&#64;Mohammed-Alhams</a> |
-| Nablus | 35 | ███ | #16 <a href="https://github.com/wafa200099">&#64;wafa200099</a> |
+| Nablus | 35 | ███ | #18 <a href="https://github.com/wafa200099">&#64;wafa200099</a> |
 | Palestine-Gaza | 20 | █▊ | #89 <a href="https://github.com/YaseenOmar">&#64;YaseenOmar</a> |
 | Gaza Strip | 14 | █▎ | #55 <a href="https://github.com/MohamedAbuAmira">&#64;MohamedAbuAmira</a> |
 | Tulkarm | 12 | █ | #1 <a href="https://github.com/shadeed">&#64;shadeed</a> |

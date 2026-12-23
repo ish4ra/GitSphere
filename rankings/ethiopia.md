@@ -129,31 +129,31 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/Ideproxy30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideproxy30/horos"><b>Ideproxy30/horos</b></a><br><sub>Horos is a DICOM medical image viewer for macOS that organizes and displays radiology studies, letting clinicians revie…</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/Irfan-soft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Irfan-soft/brainworx-bx-masterdesk"><b>Irfan-soft/brainworx-bx-masterdesk</b></a><br><sub>Brainworx Bx Masterdesk is a mastering console plugin for Windows DAWs. Includes a 5-band EQ, stereo width control and…</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/BisratYalew.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BisratYalew/python-cheatsheet"><b>BisratYalew/python-cheatsheet</b></a><br><sub>Collection of Python code snippets and cheatsheets (made for humans)</sub></td>
 <td align="right"><b>197</b></td>
 <td align="right">28</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">19</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Login-Page-UI"><b>devefy/Flutter-Login-Page-UI</b></a></td>
 <td align="right"><b>193</b></td>
 <td align="right">110</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">18</td>
-<td><img src="https://github.com/Ideproxy30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ideproxy30/horos"><b>Ideproxy30/horos</b></a><br><sub>Horos is a DICOM medical image viewer for macOS that organizes and displays radiology studies, letting clinicians revie…</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/Irfan-soft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Irfan-soft/brainworx-bx-masterdesk"><b>Irfan-soft/brainworx-bx-masterdesk</b></a><br><sub>Brainworx Bx Masterdesk is a mastering console plugin for Windows DAWs. Includes a 5-band EQ, stereo width control and…</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -737,8 +737,8 @@
 | Python | 11 | █████▉ | 2.6k | #5 <a href="https://github.com/adilmohak/django-lms">adilmohak/django-lms</a> |
 | PHP | 11 | █████▉ | 994 | #20 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | TypeScript | 10 | █████▍ | 1.1k | #13 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
-| Rust | 9 | ████▊ | 6.2k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
-| No language detected | 8 | ████▎ | 742 | #16 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
+| Rust | 9 | ████▊ | 6.3k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
+| No language detected | 8 | ████▎ | 742 | #18 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | C++ | 5 | ██▋ | 316 | #72 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | JavaScript | 4 | ██▏ | 368 | #23 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █▏ | 945 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |

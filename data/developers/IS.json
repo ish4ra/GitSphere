@@ -5,7 +5,7 @@
 "country": {"code":"IS","name":"Iceland","slug":"iceland"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2261,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":2,"terms":107,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2284,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":2,"terms":107,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOC2OB6A","login":"COUNTRY-HUMANS","name":"⎯ EVELEEN.⠀⭐","url":"https://github.com/COUNTRY-HUMANS","avatarUrl":"https://avatars.githubusercontent.com/u/191070696?s=80&v=4","followers":6386,"publicRepos":16,"location":"──★ ˙☀ SAFE SERV ONLY, my tree or island(rarely) ̟ !!","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDQ6VXNlcjg0MjI0Ng==","login":"jh3y","name":"Jhey Tompkins","url":"https://github.com/jh3y","avatarUrl":"https://avatars.githubusercontent.com/u/842246?s=80&v=4","followers":3463,"publicRepos":145,"location":"Null Island","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -60,8 +60,8 @@
   {"rank":51,"id":"MDQ6VXNlcjM5NDM1OTI=","login":"BjarniRunar","name":"Bjarni Rúnar Einarsson","url":"https://github.com/BjarniRunar","avatarUrl":"https://avatars.githubusercontent.com/u/3943592?s=80&v=4","followers":166,"publicRepos":33,"location":"Reykjavík, Iceland","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":52,"id":"U_kgDOCIUwEA","login":"starciel","name":"ciel 𓇼","url":"https://github.com/starciel","avatarUrl":"https://avatars.githubusercontent.com/u/142946320?s=80&v=4","followers":166,"publicRepos":1,"location":"market ; island","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":53,"id":"MDQ6VXNlcjE4NzIyNTYw","login":"DahnJ","name":"Daniel Jahn (dahn)","url":"https://github.com/DahnJ","avatarUrl":"https://avatars.githubusercontent.com/u/18722560?s=80&v=4","followers":163,"publicRepos":49,"location":"null island (epsg:3068)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":54,"id":"U_kgDODDIPEg","login":"theheartbreaking","name":"‿◞ heath / netzach ֪ ♡","url":"https://github.com/theheartbreaking","avatarUrl":"https://avatars.githubusercontent.com/u/204607250?s=80&v=4","followers":161,"publicRepos":1,"location":"﹒⌗ . home island, limbus, dtlr/ut, hoyo areas ! ⸝⸝","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":55,"id":"U_kgDODI6gHg","login":"CrystalsFalling","name":"⋆. 𐙚 ˚𝓓𝓲𝓶𝓸𝓻𝓲𝓶ꭿ⁀➴𝓲𝓼𝓼𝔂 ₊ ⊹ּ ֶָ֢.𖹭𓍲﹋﹋ֶָ֢⊹𐙚 ꒱","url":"https://github.com/CrystalsFalling","avatarUrl":"https://avatars.githubusercontent.com/u/210673694?s=80&v=4","followers":161,"publicRepos":0,"location":"☆ . safe serv 1 ..~ ch area ..~ sometimesss island . ☆","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":54,"id":"U_kgDODI6gHg","login":"CrystalsFalling","name":"⋆. 𐙚 ˚𝓓𝓲𝓶𝓸𝓻𝓲𝓶ꭿ⁀➴𝓲𝓼𝓼𝔂 ₊ ⊹ּ ֶָ֢.𖹭𓍲﹋﹋ֶָ֢⊹𐙚 ꒱","url":"https://github.com/CrystalsFalling","avatarUrl":"https://avatars.githubusercontent.com/u/210673694?s=80&v=4","followers":162,"publicRepos":0,"location":"☆ . safe serv 1 ..~ ch area ..~ sometimesss island . ☆","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":55,"id":"U_kgDODDIPEg","login":"theheartbreaking","name":"‿◞ heath / netzach ֪ ♡","url":"https://github.com/theheartbreaking","avatarUrl":"https://avatars.githubusercontent.com/u/204607250?s=80&v=4","followers":161,"publicRepos":1,"location":"﹒⌗ . home island, limbus, dtlr/ut, hoyo areas ! ⸝⸝","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":56,"id":"MDQ6VXNlcjIwNzAzNw==","login":"phayes","name":"Patrick Hayes","url":"https://github.com/phayes","avatarUrl":"https://avatars.githubusercontent.com/u/207037?s=80&v=4","followers":160,"publicRepos":171,"location":"Vancouver Island","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":57,"id":"U_kgDODwkKig","login":"encryptedforest","name":"☆*: Crypt .","url":"https://github.com/encryptedforest","avatarUrl":"https://avatars.githubusercontent.com/u/252250762?s=80&v=4","followers":157,"publicRepos":0,"location":"🍥 - most likely at hermit hill , docks or island , ,","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":58,"id":"U_kgDOC-FXQA","login":"thefunboosfer","name":"lunar system , unstable collective","url":"https://github.com/thefunboosfer","avatarUrl":"https://avatars.githubusercontent.com/u/199317312?s=80&v=4","followers":156,"publicRepos":0,"location":"mcyt, with friends, party island - dncrowd","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjQ4OTYzOTQw","login":"PaulCooz","name":"Павел Кузьменко","url":"https://github.com/PaulCooz","avatarUrl":"https://avatars.githubusercontent.com/u/48963940?s=80&v=4","followers":6,"publicRepos":9,"location":"Zero Pussy Island (USSR)","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":1000,"id":"MDQ6VXNlcjQ2MTcxNQ==","login":"wavesummit","name":"James Moxley","url":"https://github.com/wavesummit","avatarUrl":"https://avatars.githubusercontent.com/u/461715?s=80&v=4","followers":6,"publicRepos":9,"location":"Vancouver Island","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "2e52987723186c74",
-"updatedAt": "2026-12-23T18:58:45.786Z",
+"contentHash": "76f69752e86432d5",
+"updatedAt": "2026-12-23T19:38:20.065Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-23T18:58:45.786Z"
+"generatedAt": "2026-12-23T19:38:20.065Z"
 }

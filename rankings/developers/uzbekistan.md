@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 828</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 836</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -473,23 +473,23 @@
 <tr>
 <td align="right">65</td>
 <td><a href="https://github.com/LazizbekDev"><img src="https://avatars.githubusercontent.com/u/76479698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LazizbekDev"><b>Laziz</b></a><br><sub>&#64;LazizbekDev</sub></td>
-<td align="right"><b>164</b></td>
+<td align="right"><b>162</b></td>
 <td align="right">134</td>
 <td><sub>Uzbekistan, Andijan</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
-<td><a href="https://github.com/azykdeveloper"><img src="https://avatars.githubusercontent.com/u/213074951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azykdeveloper"><b>Azizbek Nayimov</b></a><br><sub>&#64;azykdeveloper</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">16</td>
-<td><sub>Bukhara, Uzbekistan</sub></td>
-</tr>
-<tr>
-<td align="right">67</td>
 <td><a href="https://github.com/askaraliev14"><img src="https://avatars.githubusercontent.com/u/61119063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/askaraliev14"><b>Fazliddin Askaraliev</b></a><br><sub>&#64;askaraliev14</sub></td>
 <td align="right"><b>162</b></td>
 <td align="right">6</td>
 <td><sub>Tashkent, Uzbekistan</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
+<td><a href="https://github.com/azykdeveloper"><img src="https://avatars.githubusercontent.com/u/213074951?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/azykdeveloper"><b>Azizbek Nayimov</b></a><br><sub>&#64;azykdeveloper</sub></td>
+<td align="right"><b>161</b></td>
+<td align="right">16</td>
+<td><sub>Bukhara, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -1672,7 +1672,7 @@
 | Tashkent Uzbekistan | 13 | ▍ | #211 <a href="https://github.com/xam1dullo">&#64;xam1dullo</a> |
 | Samarkand | 8 | ▎ | #10 <a href="https://github.com/KhasanMeliev">&#64;KhasanMeliev</a> |
 | Karshi | 6 | ▏ | #53 <a href="https://github.com/aslbekDev07">&#64;aslbekDev07</a> |
-| Bukhara | 6 | ▏ | #66 <a href="https://github.com/azykdeveloper">&#64;azykdeveloper</a> |
+| Bukhara | 6 | ▏ | #67 <a href="https://github.com/azykdeveloper">&#64;azykdeveloper</a> |
 | Andijan | 6 | ▏ | #84 <a href="https://github.com/Rashidov21">&#64;Rashidov21</a> |
 | Navoi | 5 | ▏ | #23 <a href="https://github.com/shahnozahaydarova">&#64;shahnozahaydarova</a> |
 | Namangan | 5 | ▏ | #106 <a href="https://github.com/Jumabek">&#64;Jumabek</a> |

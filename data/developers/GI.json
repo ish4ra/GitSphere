@@ -5,7 +5,7 @@
 "country": {"code":"GI","name":"Gibraltar","slug":"gibraltar"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":273,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":12,"terms":14,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":273,"location":{"complete":true,"completeWithoutGaps":true,"round":3,"termIndex":0,"terms":14,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQ5OTIy","login":"miohtama","name":"Mikko Ohtamaa","url":"https://github.com/miohtama","avatarUrl":"https://avatars.githubusercontent.com/u/49922?s=80&v=4","followers":571,"publicRepos":356,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDQ6VXNlcjEwNjAxOTEx","login":"PeterKottas","name":"Peter Kottas","url":"https://github.com/PeterKottas","avatarUrl":"https://avatars.githubusercontent.com/u/10601911?s=80&v=4","followers":86,"publicRepos":43,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -281,8 +281,8 @@
   {"rank":272,"id":"U_kgDODQIsZw","login":"zaturnai","name":"Zaturn AI","url":"https://github.com/zaturnai","avatarUrl":"https://avatars.githubusercontent.com/u/218246247?s=80&v=4","followers":0,"publicRepos":0,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":273,"id":"U_kgDODuz7-A","login":"ZB3Z-Gibraltar","name":"Steve","url":"https://github.com/ZB3Z-Gibraltar","avatarUrl":"https://avatars.githubusercontent.com/u/250412024?s=80&v=4","followers":0,"publicRepos":0,"location":"Gibraltar","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "b8d68974a18bc72c",
-"updatedAt": "2026-12-23T18:19:01.000Z",
+"contentHash": "2a2b75d4e025581c",
+"updatedAt": "2026-12-23T19:38:20.065Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-23T18:19:01.000Z"
+"generatedAt": "2026-12-23T19:38:20.065Z"
 }

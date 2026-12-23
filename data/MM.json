@@ -5,7 +5,7 @@
 "country": {"code":"MM","name":"Myanmar (Burma)","slug":"myanmar-burma"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":33,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":96,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":161,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":33,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":95,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":27,"terms":161,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyODI2Mjc4NjE=","name":"ADB-OTG","nameWithOwner":"KhunHtetzNaing/ADB-OTG","url":"https://github.com/KhunHtetzNaing/ADB-OTG","description":"Android Debug Bridge On The Go.","stars":1013,"forks":434,"primaryLanguage":"Java","license":null,"createdAt":"2020-07-26T10:37:51Z","pushedAt":"2024-05-16T07:33:26Z","archived":false,"owner":{"login":"KhunHtetzNaing","name":"Khun Htetz Naing","type":"User","url":"https://github.com/KhunHtetzNaing","location":"HsiHseng, Myanmar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"R_kgDOPEsFcg","name":"netgoat","nameWithOwner":"netgoat-xyz/netgoat","url":"https://github.com/netgoat-xyz/netgoat","description":"A Cloudflare alternative for local and cloud use, can be used ontop of cloudflare for cloudflares paid features, but for free!","stars":901,"forks":51,"primaryLanguage":"Go","license":{"spdxId":"AGPL-3.0"},"createdAt":"2025-07-01T02:02:32Z","pushedAt":"2026-12-16T13:14:09Z","archived":false,"owner":{"login":"netgoat-xyz","name":"netgoat.xyz","type":"Organization","url":"https://github.com/netgoat-xyz","location":"Myanmar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxOTg4NTYyOQ==","name":"paytan","nameWithOwner":"trhura/paytan","url":"https://github.com/trhura/paytan","description":"Collections of algorithms for Myanmar language processing","stars":33,"forks":19,"primaryLanguage":"Python","license":null,"createdAt":"2014-05-17T12:04:50Z","pushedAt":"2018-03-15T10:25:33Z","archived":false,"owner":{"login":"trhura","name":"Thura Hlaing","type":"User","url":"https://github.com/trhura","location":"Yangon, Myanmar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOLiiIjQ","name":"hope-elearning-web","nameWithOwner":"phyohtetarkar/hope-elearning-web","url":"https://github.com/phyohtetarkar/hope-elearning-web","description":"E-learning frontend project using micro-frontend architecture","stars":33,"forks":15,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2024-03-19T13:55:57Z","pushedAt":"2024-10-04T14:30:44Z","archived":false,"owner":{"login":"phyohtetarkar","name":"Phyo Htet Arkar","type":"User","url":"https://github.com/phyohtetarkar","location":"Myanmar","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "2d2cbaf6dcf1c2bd",
-"updatedAt": "2026-12-23T18:58:45.786Z",
+"contentHash": "9586c37915c5854b",
+"updatedAt": "2026-12-23T19:38:20.065Z",
 "verifiedOn": "2026-12-14",
-"generatedAt": "2026-12-23T18:58:45.786Z"
+"generatedAt": "2026-12-23T19:38:20.065Z"
 }

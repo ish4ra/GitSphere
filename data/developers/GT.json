@@ -5,7 +5,7 @@
 "country": {"code":"GT","name":"Guatemala","slug":"guatemala"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2225,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":28,"terms":115,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":6,"candidates":2226,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":31,"terms":115,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM5ODE2OQ==","login":"ykro","name":"Adrián Catalán","url":"https://github.com/ykro","avatarUrl":"https://avatars.githubusercontent.com/u/398169?s=80&v=4","followers":438,"publicRepos":201,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDQ6VXNlcjcwOTIzMjEz","login":"jorge-luis-perez-canto","name":"Jorge Luis Pérez Canto","url":"https://github.com/jorge-luis-perez-canto","avatarUrl":"https://avatars.githubusercontent.com/u/70923213?s=80&v=4","followers":332,"publicRepos":120,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOBvt0Qw","login":"JhonatanVeliz","name":"Jhonatan Veliz","url":"https://github.com/JhonatanVeliz","avatarUrl":"https://avatars.githubusercontent.com/u/117142595?s=80&v=4","followers":6,"publicRepos":41,"location":"Guatemala","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOB3hhbA","login":"WilfredoAR22","name":"Wilfredo Armando Ac Reyes","url":"https://github.com/WilfredoAR22","avatarUrl":"https://avatars.githubusercontent.com/u/125329772?s=80&v=4","followers":6,"publicRepos":40,"location":"Cobán, Alta Verapaz, Guatemala","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "c52c865689d883af",
-"updatedAt": "2026-12-23T18:58:45.786Z",
+"contentHash": "7afd90756312f1b7",
+"updatedAt": "2026-12-23T19:38:20.065Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T18:58:45.786Z"
+"generatedAt": "2026-12-23T19:38:20.065Z"
 }

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 3,
   "methodologyVersion": "1.0.0",
-  "generatedAt": "2026-12-23T18:58:45.786Z",
+  "generatedAt": "2026-12-23T19:38:20.065Z",
   "scans": {
     "repositories": {
       "cycle": 4,
       "floor": 50,
       "queue": 4,
       "unresolved": 0,
-      "pages": 30632,
-      "nodes": 2850125,
+      "pages": 30767,
+      "nodes": 2862829,
       "completedCycles": 3,
       "verifiedFloor": 50,
       "basis": "completed-cycle"
@@ -17,10 +17,10 @@
     "followers": {
       "cycle": 12,
       "floor": 100,
-      "queue": 3,
+      "queue": 4,
       "unresolved": 0,
-      "pages": 19506,
-      "nodes": 1815288,
+      "pages": 19595,
+      "nodes": 1823500,
       "completedCycles": 11,
       "verifiedFloor": 100,
       "basis": "completed-cycle"
@@ -31,8 +31,8 @@
     }
   },
   "lastRun": {
-    "startedAt": "2026-12-23T18:20:48.889Z",
-    "requests": 572,
+    "startedAt": "2026-12-23T19:00:26.801Z",
+    "requests": 579,
     "progress": "progress",
     "ok": true,
     "healthy": true,
@@ -40,7 +40,7 @@
     "stopReason": null,
     "failures": 0
   },
-  "lastSuccessfulRefresh": "2026-12-23T18:20:48.889Z",
+  "lastSuccessfulRefresh": "2026-12-23T19:00:26.801Z",
   "modes": {
     "repositories": {
       "counts": {
@@ -318,7 +318,7 @@
         "CR": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:01:22.540Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CI": {
           "status": "provisional",
@@ -328,7 +328,7 @@
         "HR": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CU": {
           "status": "provisional",
@@ -378,7 +378,7 @@
         "EC": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:01:22.540Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "EG": {
           "status": "published",
@@ -413,7 +413,7 @@
         "ET": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:01:22.540Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "FK": {
           "status": "published",
@@ -468,7 +468,7 @@
         "GE": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "DE": {
           "status": "published",
@@ -478,12 +478,12 @@
         "GH": {
           "status": "provisional",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:01:22.540Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GI": {
           "status": "provisional",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:01:22.540Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GR": {
           "status": "published",
@@ -513,7 +513,7 @@
         "GT": {
           "status": "provisional",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:01:22.540Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GG": {
           "status": "provisional",
@@ -543,12 +543,12 @@
         "HM": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "HN": {
           "status": "provisional",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "HK": {
           "status": "published",
@@ -563,7 +563,7 @@
         "IS": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T11:12:09.941Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IN": {
           "status": "published",
@@ -623,17 +623,17 @@
         "JO": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KZ": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T18:19:01.000Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KE": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T18:19:01.000Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KI": {
           "status": "published",
@@ -653,7 +653,7 @@
         "KG": {
           "status": "provisional",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LA": {
           "status": "published",
@@ -663,7 +663,7 @@
         "LV": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LB": {
           "status": "provisional",
@@ -683,7 +683,7 @@
         "LY": {
           "status": "provisional",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LI": {
           "status": "provisional",
@@ -693,12 +693,12 @@
         "LT": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T15:37:31.735Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LU": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MO": {
           "status": "provisional",
@@ -708,7 +708,7 @@
         "MG": {
           "status": "provisional",
           "entries": 100,
-          "updatedAt": "2026-12-23T18:19:01.000Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MW": {
           "status": "provisional",
@@ -733,7 +733,7 @@
         "MT": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T18:19:01.000Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MH": {
           "status": "provisional",
@@ -773,7 +773,7 @@
         "MD": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T18:19:01.000Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MC": {
           "status": "provisional",
@@ -783,7 +783,7 @@
         "MN": {
           "status": "provisional",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "ME": {
           "status": "provisional",
@@ -808,7 +808,7 @@
         "MM": {
           "status": "provisional",
           "entries": 100,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NA": {
           "status": "provisional",
@@ -823,7 +823,7 @@
         "NP": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NL": {
           "status": "published",
@@ -853,7 +853,7 @@
         "NG": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NU": {
           "status": "published",
@@ -873,7 +873,7 @@
         "MK": {
           "status": "provisional",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MP": {
           "status": "published",
@@ -978,7 +978,7 @@
         "RW": {
           "status": "provisional",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "WS": {
           "status": "published",
@@ -998,7 +998,7 @@
         "SA": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SN": {
           "status": "provisional",
@@ -1143,7 +1143,7 @@
         "SY": {
           "status": "provisional",
           "entries": 100,
-          "updatedAt": "2026-12-23T18:19:01.000Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TW": {
           "status": "published",
@@ -1193,7 +1193,7 @@
         "TN": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:01:22.540Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TR": {
           "status": "published",
@@ -1253,12 +1253,12 @@
         "UY": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T17:01:22.540Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "UZ": {
           "status": "published",
           "entries": 100,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "VU": {
           "status": "published",
@@ -1317,13 +1317,13 @@
         "blocked": 0,
         "total": 250
       },
-      "entries": 168181,
+      "entries": 168198,
       "countriesWithResults": 250,
       "countries": {
         "AF": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AX": {
           "status": "published",
@@ -1333,12 +1333,12 @@
         "AL": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "DZ": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AS": {
           "status": "published",
@@ -1353,7 +1353,7 @@
         "AO": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AI": {
           "status": "published",
@@ -1363,7 +1363,7 @@
         "AQ": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AG": {
           "status": "published",
@@ -1373,7 +1373,7 @@
         "AR": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AM": {
           "status": "provisional",
@@ -1388,17 +1388,17 @@
         "AU": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AT": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AZ": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BS": {
           "status": "published",
@@ -1408,12 +1408,12 @@
         "BH": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BD": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BB": {
           "status": "published",
@@ -1423,12 +1423,12 @@
         "BY": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BE": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BZ": {
           "status": "published",
@@ -1473,7 +1473,7 @@
         "BR": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IO": {
           "status": "published",
@@ -1493,12 +1493,12 @@
         "BG": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BF": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BI": {
           "status": "published",
@@ -1508,17 +1508,17 @@
         "KH": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CM": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CA": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CV": {
           "status": "published",
@@ -1548,17 +1548,17 @@
         "CL": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CN": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CX": {
           "status": "published",
           "entries": 69,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CC": {
           "status": "published",
@@ -1568,7 +1568,7 @@
         "CO": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KM": {
           "status": "published",
@@ -1583,22 +1583,22 @@
         "CR": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CI": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "HR": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CU": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CW": {
           "status": "published",
@@ -1608,17 +1608,17 @@
         "CY": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CZ": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "DK": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "DJ": {
           "status": "published",
@@ -1633,7 +1633,7 @@
         "DO": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CD": {
           "status": "provisional",
@@ -1643,17 +1643,17 @@
         "EC": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "EG": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SV": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GQ": {
           "status": "published",
@@ -1668,7 +1668,7 @@
         "EE": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SZ": {
           "status": "published",
@@ -1698,12 +1698,12 @@
         "FI": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "FR": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GF": {
           "status": "published",
@@ -1733,27 +1733,27 @@
         "GE": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "DE": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GH": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GI": {
           "status": "published",
           "entries": 273,
-          "updatedAt": "2026-12-23T18:19:01.000Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GR": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GL": {
           "status": "published",
@@ -1763,7 +1763,7 @@
         "GD": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GP": {
           "status": "published",
@@ -1778,7 +1778,7 @@
         "GT": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GG": {
           "status": "published",
@@ -1808,52 +1808,52 @@
         "HM": {
           "status": "published",
           "entries": 13,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "HN": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "HK": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "HU": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IS": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IN": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "ID": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IR": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IQ": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IE": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IM": {
           "status": "published",
@@ -1863,42 +1863,42 @@
         "IL": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IT": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "JM": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "JP": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "JE": {
           "status": "provisional",
-          "entries": 559,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 575,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "JO": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KZ": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KE": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KI": {
           "status": "published",
@@ -1913,12 +1913,12 @@
         "KW": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KG": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LA": {
           "status": "published",
@@ -1928,12 +1928,12 @@
         "LV": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LB": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LS": {
           "status": "published",
@@ -1948,7 +1948,7 @@
         "LY": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LI": {
           "status": "published",
@@ -1958,22 +1958,22 @@
         "LT": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LU": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MO": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MG": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MW": {
           "status": "published",
@@ -1983,7 +1983,7 @@
         "MY": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MV": {
           "status": "published",
@@ -1998,7 +1998,7 @@
         "MT": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MH": {
           "status": "published",
@@ -2018,7 +2018,7 @@
         "MU": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "YT": {
           "status": "published",
@@ -2028,7 +2028,7 @@
         "MX": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "FM": {
           "status": "published",
@@ -2038,7 +2038,7 @@
         "MD": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MC": {
           "status": "published",
@@ -2048,7 +2048,7 @@
         "MN": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "ME": {
           "status": "published",
@@ -2063,22 +2063,22 @@
         "MA": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MZ": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MM": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NA": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NR": {
           "status": "published",
@@ -2088,12 +2088,12 @@
         "NP": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NL": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NC": {
           "status": "published",
@@ -2103,7 +2103,7 @@
         "NZ": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NI": {
           "status": "provisional",
@@ -2118,7 +2118,7 @@
         "NG": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NU": {
           "status": "published",
@@ -2138,7 +2138,7 @@
         "MK": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MP": {
           "status": "published",
@@ -2148,17 +2148,17 @@
         "NO": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "OM": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PK": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PW": {
           "status": "published",
@@ -2168,12 +2168,12 @@
         "PS": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PA": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PG": {
           "status": "published",
@@ -2188,12 +2188,12 @@
         "PE": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PH": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PN": {
           "status": "published",
@@ -2203,47 +2203,47 @@
         "PL": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PT": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PR": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "QA": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CG": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "RE": {
           "status": "published",
-          "entries": 439,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 440,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "RO": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "RU": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "RW": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "WS": {
           "status": "published",
@@ -2263,17 +2263,17 @@
         "SA": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SN": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "RS": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SC": {
           "status": "published",
@@ -2288,7 +2288,7 @@
         "SG": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SX": {
           "status": "published",
@@ -2298,12 +2298,12 @@
         "SK": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SI": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SB": {
           "status": "published",
@@ -2313,12 +2313,12 @@
         "SO": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "ZA": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GS": {
           "status": "published",
@@ -2328,7 +2328,7 @@
         "KR": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SS": {
           "status": "published",
@@ -2338,12 +2338,12 @@
         "ES": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LK": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BL": {
           "status": "published",
@@ -2398,22 +2398,22 @@
         "SE": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CH": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SY": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TW": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TJ": {
           "status": "published",
@@ -2428,7 +2428,7 @@
         "TH": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TL": {
           "status": "published",
@@ -2458,12 +2458,12 @@
         "TN": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TR": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TM": {
           "status": "provisional",
@@ -2493,37 +2493,37 @@
         "UG": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "UA": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AE": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GB": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "US": {
           "status": "published",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "UY": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "UZ": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "VU": {
           "status": "published",
@@ -2538,12 +2538,12 @@
         "VE": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "VN": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "WF": {
           "status": "published",
@@ -2563,12 +2563,12 @@
         "ZM": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "ZW": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         }
       }
     },
@@ -2582,13 +2582,13 @@
         "blocked": 0,
         "total": 250
       },
-      "entries": 132146,
+      "entries": 132808,
       "countriesWithResults": 250,
       "countries": {
         "AF": {
           "status": "provisional",
-          "entries": 891,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 898,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AX": {
           "status": "published",
@@ -2597,13 +2597,13 @@
         },
         "AL": {
           "status": "provisional",
-          "entries": 773,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 778,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "DZ": {
           "status": "provisional",
-          "entries": 972,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 980,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AS": {
           "status": "published",
@@ -2617,8 +2617,8 @@
         },
         "AO": {
           "status": "provisional",
-          "entries": 927,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 934,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AI": {
           "status": "published",
@@ -2628,7 +2628,7 @@
         "AQ": {
           "status": "published",
           "entries": 509,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AG": {
           "status": "published",
@@ -2638,12 +2638,12 @@
         "AR": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AM": {
           "status": "provisional",
-          "entries": 913,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 921,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AW": {
           "status": "published",
@@ -2653,17 +2653,17 @@
         "AU": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AT": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AZ": {
           "status": "provisional",
-          "entries": 861,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 867,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BS": {
           "status": "published",
@@ -2672,13 +2672,13 @@
         },
         "BH": {
           "status": "provisional",
-          "entries": 716,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 717,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BD": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BB": {
           "status": "published",
@@ -2687,13 +2687,13 @@
         },
         "BY": {
           "status": "provisional",
-          "entries": 685,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 689,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BE": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BZ": {
           "status": "published",
@@ -2702,8 +2702,8 @@
         },
         "BJ": {
           "status": "provisional",
-          "entries": 880,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 886,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BM": {
           "status": "published",
@@ -2717,18 +2717,18 @@
         },
         "BO": {
           "status": "provisional",
-          "entries": 944,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 952,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BA": {
           "status": "provisional",
-          "entries": 696,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 703,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BW": {
           "status": "provisional",
-          "entries": 578,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 579,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BV": {
           "status": "published",
@@ -2737,8 +2737,8 @@
         },
         "BR": {
           "status": "provisional",
-          "entries": 867,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 862,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IO": {
           "status": "published",
@@ -2757,13 +2757,13 @@
         },
         "BG": {
           "status": "provisional",
-          "entries": 979,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 988,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BF": {
           "status": "published",
           "entries": 599,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BI": {
           "status": "published",
@@ -2772,18 +2772,18 @@
         },
         "KH": {
           "status": "provisional",
-          "entries": 955,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 963,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CM": {
           "status": "provisional",
-          "entries": 986,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 995,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CA": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CV": {
           "status": "published",
@@ -2812,13 +2812,13 @@
         },
         "CL": {
           "status": "provisional",
-          "entries": 953,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 962,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CN": {
           "status": "provisional",
-          "entries": 778,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 784,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CX": {
           "status": "published",
@@ -2833,7 +2833,7 @@
         "CO": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KM": {
           "status": "published",
@@ -2847,23 +2847,23 @@
         },
         "CR": {
           "status": "provisional",
-          "entries": 884,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 889,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CI": {
           "status": "provisional",
-          "entries": 843,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 848,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "HR": {
           "status": "provisional",
-          "entries": 874,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 881,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CU": {
           "status": "provisional",
-          "entries": 887,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 892,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CW": {
           "status": "published",
@@ -2872,18 +2872,18 @@
         },
         "CY": {
           "status": "provisional",
-          "entries": 905,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 910,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CZ": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "DK": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "DJ": {
           "status": "published",
@@ -2897,28 +2897,28 @@
         },
         "DO": {
           "status": "provisional",
-          "entries": 907,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 913,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CD": {
           "status": "provisional",
-          "entries": 878,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 884,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "EC": {
           "status": "provisional",
-          "entries": 932,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 941,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "EG": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SV": {
           "status": "provisional",
-          "entries": 880,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 885,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GQ": {
           "status": "published",
@@ -2932,8 +2932,8 @@
         },
         "EE": {
           "status": "provisional",
-          "entries": 904,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 913,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SZ": {
           "status": "published",
@@ -2943,7 +2943,7 @@
         "ET": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "FK": {
           "status": "published",
@@ -2957,18 +2957,18 @@
         },
         "FJ": {
           "status": "provisional",
-          "entries": 389,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 391,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "FI": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "FR": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GF": {
           "status": "published",
@@ -2997,28 +2997,28 @@
         },
         "GE": {
           "status": "provisional",
-          "entries": 798,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 802,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "DE": {
           "status": "provisional",
-          "entries": 950,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 947,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GH": {
           "status": "provisional",
-          "entries": 963,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 971,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GI": {
           "status": "published",
           "entries": 78,
-          "updatedAt": "2026-12-23T18:19:01.000Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GR": {
           "status": "provisional",
-          "entries": 992,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 1000,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GL": {
           "status": "published",
@@ -3027,8 +3027,8 @@
         },
         "GD": {
           "status": "provisional",
-          "entries": 577,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 580,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GP": {
           "status": "published",
@@ -3042,8 +3042,8 @@
         },
         "GT": {
           "status": "provisional",
-          "entries": 848,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 856,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GG": {
           "status": "published",
@@ -3073,52 +3073,52 @@
         "HM": {
           "status": "published",
           "entries": 8,
-          "updatedAt": "2026-12-23T17:40:58.936Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "HN": {
           "status": "provisional",
-          "entries": 743,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 747,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "HK": {
           "status": "provisional",
-          "entries": 994,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 1000,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "HU": {
           "status": "provisional",
-          "entries": 994,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 1000,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IS": {
           "status": "provisional",
-          "entries": 780,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 786,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IN": {
           "status": "provisional",
-          "entries": 813,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 819,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "ID": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IR": {
           "status": "provisional",
-          "entries": 996,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 1000,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IQ": {
           "status": "provisional",
-          "entries": 778,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 787,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IE": {
           "status": "provisional",
-          "entries": 985,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 993,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IM": {
           "status": "published",
@@ -3127,43 +3127,43 @@
         },
         "IL": {
           "status": "provisional",
-          "entries": 998,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 1000,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "IT": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "JM": {
           "status": "provisional",
-          "entries": 560,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 566,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "JP": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "JE": {
           "status": "provisional",
-          "entries": 218,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 222,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "JO": {
           "status": "provisional",
-          "entries": 631,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 639,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KZ": {
           "status": "provisional",
-          "entries": 868,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 874,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KE": {
           "status": "provisional",
-          "entries": 919,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 926,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KI": {
           "status": "published",
@@ -3172,18 +3172,18 @@
         },
         "XK": {
           "status": "provisional",
-          "entries": 666,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 668,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KW": {
           "status": "provisional",
-          "entries": 609,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 613,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "KG": {
           "status": "provisional",
-          "entries": 672,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 676,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LA": {
           "status": "published",
@@ -3192,13 +3192,13 @@
         },
         "LV": {
           "status": "provisional",
-          "entries": 845,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 850,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LB": {
           "status": "provisional",
-          "entries": 803,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 808,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LS": {
           "status": "published",
@@ -3212,8 +3212,8 @@
         },
         "LY": {
           "status": "provisional",
-          "entries": 632,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 636,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LI": {
           "status": "published",
@@ -3222,33 +3222,33 @@
         },
         "LT": {
           "status": "provisional",
-          "entries": 775,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 782,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LU": {
           "status": "provisional",
-          "entries": 835,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 840,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MO": {
           "status": "published",
           "entries": 591,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MG": {
           "status": "provisional",
-          "entries": 937,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 943,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MW": {
           "status": "provisional",
-          "entries": 764,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 766,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MY": {
           "status": "provisional",
-          "entries": 956,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 964,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MV": {
           "status": "published",
@@ -3262,8 +3262,8 @@
         },
         "MT": {
           "status": "provisional",
-          "entries": 683,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 689,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MH": {
           "status": "published",
@@ -3282,8 +3282,8 @@
         },
         "MU": {
           "status": "provisional",
-          "entries": 598,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 599,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "YT": {
           "status": "published",
@@ -3292,8 +3292,8 @@
         },
         "MX": {
           "status": "provisional",
-          "entries": 910,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 916,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "FM": {
           "status": "published",
@@ -3302,8 +3302,8 @@
         },
         "MD": {
           "status": "provisional",
-          "entries": 764,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 768,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MC": {
           "status": "published",
@@ -3312,13 +3312,13 @@
         },
         "MN": {
           "status": "provisional",
-          "entries": 666,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 667,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "ME": {
           "status": "provisional",
-          "entries": 617,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 621,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MS": {
           "status": "published",
@@ -3327,23 +3327,23 @@
         },
         "MA": {
           "status": "provisional",
-          "entries": 944,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 950,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MZ": {
           "status": "provisional",
-          "entries": 752,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 756,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MM": {
           "status": "provisional",
-          "entries": 787,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 795,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NA": {
           "status": "provisional",
-          "entries": 568,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 570,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NR": {
           "status": "published",
@@ -3352,13 +3352,13 @@
         },
         "NP": {
           "status": "provisional",
-          "entries": 990,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 997,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NL": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NC": {
           "status": "published",
@@ -3367,13 +3367,13 @@
         },
         "NZ": {
           "status": "provisional",
-          "entries": 960,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 967,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NI": {
           "status": "provisional",
-          "entries": 768,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 769,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NE": {
           "status": "published",
@@ -3383,7 +3383,7 @@
         "NG": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "NU": {
           "status": "published",
@@ -3402,8 +3402,8 @@
         },
         "MK": {
           "status": "provisional",
-          "entries": 702,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 707,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "MP": {
           "status": "published",
@@ -3413,17 +3413,17 @@
         "NO": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "OM": {
           "status": "provisional",
-          "entries": 742,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 745,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PK": {
           "status": "provisional",
-          "entries": 988,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 995,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PW": {
           "status": "published",
@@ -3432,13 +3432,13 @@
         },
         "PS": {
           "status": "provisional",
-          "entries": 808,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 813,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PA": {
           "status": "provisional",
-          "entries": 688,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 692,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PG": {
           "status": "published",
@@ -3447,18 +3447,18 @@
         },
         "PY": {
           "status": "provisional",
-          "entries": 814,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 819,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PE": {
           "status": "provisional",
-          "entries": 871,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 878,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PH": {
           "status": "provisional",
-          "entries": 972,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 978,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PN": {
           "status": "published",
@@ -3468,47 +3468,47 @@
         "PL": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PT": {
           "status": "provisional",
-          "entries": 980,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 988,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "PR": {
           "status": "provisional",
-          "entries": 606,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 611,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "QA": {
           "status": "provisional",
-          "entries": 739,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 743,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CG": {
           "status": "published",
           "entries": 552,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "RE": {
           "status": "published",
           "entries": 187,
-          "updatedAt": "2026-12-23T18:19:01.000Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "RO": {
           "status": "provisional",
-          "entries": 939,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 947,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "RU": {
           "status": "provisional",
-          "entries": 920,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 927,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "RW": {
           "status": "provisional",
-          "entries": 957,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 962,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "WS": {
           "status": "published",
@@ -3527,18 +3527,18 @@
         },
         "SA": {
           "status": "provisional",
-          "entries": 840,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 845,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SN": {
           "status": "provisional",
-          "entries": 832,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 836,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "RS": {
           "status": "provisional",
-          "entries": 880,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 889,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SC": {
           "status": "published",
@@ -3552,8 +3552,8 @@
         },
         "SG": {
           "status": "provisional",
-          "entries": 995,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 1000,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SX": {
           "status": "published",
@@ -3562,13 +3562,13 @@
         },
         "SK": {
           "status": "provisional",
-          "entries": 897,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 906,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SI": {
           "status": "provisional",
-          "entries": 892,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 899,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SB": {
           "status": "published",
@@ -3577,13 +3577,13 @@
         },
         "SO": {
           "status": "provisional",
-          "entries": 721,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 725,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "ZA": {
           "status": "provisional",
-          "entries": 891,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 900,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GS": {
           "status": "published",
@@ -3592,8 +3592,8 @@
         },
         "KR": {
           "status": "provisional",
-          "entries": 994,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 1000,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SS": {
           "status": "published",
@@ -3603,12 +3603,12 @@
         "ES": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "LK": {
           "status": "provisional",
-          "entries": 972,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 981,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "BL": {
           "status": "published",
@@ -3647,8 +3647,8 @@
         },
         "SD": {
           "status": "provisional",
-          "entries": 540,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 542,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SR": {
           "status": "published",
@@ -3662,38 +3662,38 @@
         },
         "SE": {
           "status": "provisional",
-          "entries": 997,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 1000,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "CH": {
           "status": "provisional",
           "entries": 1000,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "SY": {
           "status": "provisional",
-          "entries": 857,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 864,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TW": {
           "status": "provisional",
-          "entries": 973,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 981,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TJ": {
           "status": "provisional",
-          "entries": 639,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 642,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TZ": {
           "status": "provisional",
-          "entries": 833,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 842,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TH": {
           "status": "provisional",
-          "entries": 954,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 961,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TL": {
           "status": "published",
@@ -3702,8 +3702,8 @@
         },
         "TG": {
           "status": "provisional",
-          "entries": 765,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 767,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TK": {
           "status": "published",
@@ -3722,13 +3722,13 @@
         },
         "TN": {
           "status": "provisional",
-          "entries": 820,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 826,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TR": {
           "status": "provisional",
-          "entries": 888,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 894,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "TM": {
           "status": "provisional",
@@ -3757,38 +3757,38 @@
         },
         "UG": {
           "status": "provisional",
-          "entries": 815,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 822,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "UA": {
           "status": "provisional",
-          "entries": 880,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 887,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "AE": {
           "status": "provisional",
-          "entries": 894,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 901,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "GB": {
           "status": "provisional",
-          "entries": 883,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 887,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "US": {
           "status": "provisional",
-          "entries": 682,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 690,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "UY": {
           "status": "provisional",
-          "entries": 775,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 778,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "UZ": {
           "status": "provisional",
-          "entries": 828,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 836,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "VU": {
           "status": "published",
@@ -3802,13 +3802,13 @@
         },
         "VE": {
           "status": "provisional",
-          "entries": 836,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 841,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "VN": {
           "status": "provisional",
-          "entries": 900,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 908,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "WF": {
           "status": "published",
@@ -3822,18 +3822,18 @@
         },
         "YE": {
           "status": "provisional",
-          "entries": 805,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 812,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "ZM": {
           "status": "provisional",
-          "entries": 808,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 813,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         },
         "ZW": {
           "status": "provisional",
-          "entries": 775,
-          "updatedAt": "2026-12-23T18:58:45.786Z"
+          "entries": 782,
+          "updatedAt": "2026-12-23T19:38:20.065Z"
         }
       }
     }

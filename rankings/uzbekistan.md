@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 828</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 836</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -283,31 +283,31 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><img src="https://github.com/cliproxykernel2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cliproxykernel2005/bentley-contextcapture"><b>cliproxykernel2005/bentley-contextcapture</b></a><br><sub>For surveyors and mapping teams, Bentley ContextCapture is the Windows app that turns photos and scans into 3D reality…</sub></td>
+<td align="right"><b>221</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><img src="https://github.com/BernieTv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BernieTv/ElevenLabs-Clone"><b>BernieTv/ElevenLabs-Clone</b></a><br><sub>A self-hosted ElevenLabs clone for text-to-speech, voice conversion, and AI audio generation with Docker, FastAPI, and…</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">80</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/mukhriddin-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mukhriddin-dev/mukhriddin-dev"><b>mukhriddin-dev/mukhriddin-dev</b></a></td>
 <td align="right"><b>195</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/bendikv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bendikv/simple-range-view"><b>bendikv/simple-range-view</b></a><br><sub>SimpleRangeView is custom view component for Android, that provides for the selection of a range</sub></td>
 <td align="right"><b>188</b></td>
 <td align="right">34</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/cliproxykernel2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/cliproxykernel2005/bentley-contextcapture"><b>cliproxykernel2005/bentley-contextcapture</b></a><br><sub>For surveyors and mapping teams, Bentley ContextCapture is the Windows app that turns photos and scans into 3D reality…</sub></td>
-<td align="right"><b>186</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">42</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/luxembourg.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -514,129 +514,129 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><img src="https://github.com/StudioFast5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StudioFast5/steinberg-retrologue-2"><b>StudioFast5/steinberg-retrologue-2</b></a><br><sub>Steinberg Retrologue 2 delivers the company&#39;s analog-modeling synthesizer for Windows music producers, with three oscil…</sub></td>
+<td align="right"><b>226</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><img src="https://github.com/zhiqiangzhongddu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhiqiangzhongddu/Data-Science-Interview-Questions-and-Answers-General-"><b>zhiqiangzhongddu/Data-Science-Interview-Questions-and-Answers-General-</b></a><br><sub>Data Science Questions and Answers (General) for beginner</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">92</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/Deadlyelder.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Deadlyelder/Tools-for-Cryptanalysis"><b>Deadlyelder/Tools-for-Cryptanalysis</b></a><br><sub>A repository that aims to provide tools for cryptography and cryptanalysis</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">51</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/BESSER-PEARL.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BESSER-PEARL/BESSER"><b>BESSER-PEARL/BESSER</b></a><br><sub>Reliable agentic development combining low-code and AI. Built with Python. Create your UML models or describe your app.…</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">46</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/AndrejOrsula.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndrejOrsula/space_robotics_bench"><b>AndrejOrsula/space&#95;robotics&#95;bench</b></a><br><sub>Robot Learning Beyond Earth</sub></td>
 <td align="right"><b>223</b></td>
 <td align="right">31</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
+<td><img src="https://github.com/Colin-castillo1992.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Colin-castillo1992/motu-digital-performer"><b>Colin-castillo1992/motu-digital-performer</b></a><br><sub>Composes, edits and mixes multitrack MIDI and audio with film scoring tools in Motu Digital Performer.</sub></td>
+<td align="right"><b>218</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/Ningbarbosa8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ningbarbosa8/autodesk-flame-2026"><b>Ningbarbosa8/autodesk-flame-2026</b></a><br><sub>Autodesk Flame 2026 is compositing and visual effects software that lets artists finish high-end shots and grade footag…</sub></td>
+<td align="right"><b>217</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/SvenGDK.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SvenGDK/XboxMediaUSB"><b>SvenGDK/XboxMediaUSB</b></a> <sub>archived</sub><br><sub>Creates a new drive for Xbox consoles or adds missing permissions.</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">21</td>
 <td>Visual Basic .NET</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">79</td>
 <td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/practical-aspects-of-stylegan2-training"><b>l4rz/practical-aspects-of-stylegan2-training</b></a><br><sub>I have trained StyleGAN2 from scratch with a dataset of female portraits at 1024px resolution.</sub></td>
 <td align="right"><b>216</b></td>
 <td align="right">5</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/onchain-id.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onchain-id/solidity"><b>onchain-id/solidity</b></a><br><sub>Smart Contracts for secure Blockchain Identities, implementation of the ERC734 and ERC735 proposal standards.</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">70</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/ticruz38.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ticruz38/svelte-sheets"><b>ticruz38/svelte-sheets</b></a><br><sub>Blazing fast excel sheets in the browser, hugely inspired by JExcel, built with Svelte and XLSX.</sub></td>
 <td align="right"><b>214</b></td>
 <td align="right">16</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/globchastyy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/globchastyy/SwiftUIImageEffects"><b>globchastyy/SwiftUIImageEffects</b></a><br><sub>Swift port of Apple UIImage+UIImageEffecs category.</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">39</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/dtonhofer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dtonhofer/prolog_notes"><b>dtonhofer/prolog&#95;notes</b></a><br><sub>Some notes taken while working on Prolog</sub></td>
 <td align="right"><b>211</b></td>
 <td align="right">26</td>
 <td>Prolog</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/mchekin.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mchekin/rpg"><b>mchekin/rpg</b></a><br><sub>Online Role Playing Game (based on Laravel)</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">51</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/running-nvidia-sxm-gpus-in-consumer-pcs"><b>l4rz/running-nvidia-sxm-gpus-in-consumer-pcs</b></a><br><sub>Running SXM2/SXM3/SXM4 NVidia data center GPUs in consumer PCs</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/l4rz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/l4rz/building-a-poor-mans-supercomputer"><b>l4rz/building-a-poor-mans-supercomputer</b></a><br><sub>I&#39;ve built a 4x V100 box for less than $5,500.</sub></td>
 <td align="right"><b>195</b></td>
 <td align="right">19</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/0xastro.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xastro/fmcw-RADAR"><b>0xastro/fmcw-RADAR</b></a><br><sub>&#91;mmWave based fmcw radar design files&#93; based on AWR1843 chip operating at 76-GHz to 81-GHz.</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">48</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/MathisHammel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MathisHammel/CroixPharmacie"><b>MathisHammel/CroixPharmacie</b></a><br><sub>Build apps and run Doom on a pharmacy cross!</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">17</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">86</td>
-<td><img src="https://github.com/Ningbarbosa8.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ningbarbosa8/autodesk-flame-2026"><b>Ningbarbosa8/autodesk-flame-2026</b></a><br><sub>Autodesk Flame 2026 is compositing and visual effects software that lets artists finish high-end shots and grade footag…</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">87</td>
-<td><img src="https://github.com/StudioFast5.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/StudioFast5/steinberg-retrologue-2"><b>StudioFast5/steinberg-retrologue-2</b></a><br><sub>Steinberg Retrologue 2 delivers the company&#39;s analog-modeling synthesizer for Windows music producers, with three oscil…</sub></td>
-<td align="right"><b>189</b></td>
-<td align="right">0</td>
-<td>Rust</td>
-</tr>
-<tr>
-<td align="right">88</td>
-<td><img src="https://github.com/Colin-castillo1992.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Colin-castillo1992/motu-digital-performer"><b>Colin-castillo1992/motu-digital-performer</b></a><br><sub>Composes, edits and mixes multitrack MIDI and audio with film scoring tools in Motu Digital Performer.</sub></td>
-<td align="right"><b>187</b></td>
-<td align="right">0</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">89</td>
@@ -739,7 +739,7 @@
 | PHP | 7 | ██▋ | 2.7k | #20 <a href="https://github.com/alaouy/YouTube">alaouy/YouTube</a> |
 | Java | 5 | █▉ | 7.6k | #6 <a href="https://github.com/Vedenin/useful-java-links">Vedenin/useful-java-links</a> |
 | C++ | 5 | █▉ | 2.5k | #14 <a href="https://github.com/kimwalisch/primesieve">kimwalisch/primesieve</a> |
-| Rust | 5 | █▉ | 2.1k | #15 <a href="https://github.com/kunai-project/kunai">kunai-project/kunai</a> |
+| Rust | 5 | █▉ | 2.2k | #15 <a href="https://github.com/kunai-project/kunai">kunai-project/kunai</a> |
 | JavaScript | 4 | █▌ | 2.0k | #13 <a href="https://github.com/koosoli/ESPHomeDesigner">koosoli/ESPHomeDesigner</a> |
 | C# | 4 | █▌ | 1.9k | #19 <a href="https://github.com/paillave/Etl.Net">paillave/Etl.Net</a> |
 | C | 4 | █▌ | 1.2k | #27 <a href="https://github.com/andreafabrizi/prism">andreafabrizi/prism</a> |
@@ -752,9 +752,9 @@
 | PowerShell | 1 | ▍ | 593 | #24 <a href="https://github.com/kmkz/Pentesting">kmkz/Pentesting</a> |
 | Elixir | 1 | ▍ | 455 | #29 <a href="https://github.com/lalabuy948/PhoenixAnalytics">lalabuy948/PhoenixAnalytics</a> |
 | Solidity | 1 | ▍ | 269 | #58 <a href="https://github.com/TokenySolutions/T-REX">TokenySolutions/T-REX</a> |
-| Visual Basic .NET | 1 | ▍ | 216 | #75 <a href="https://github.com/SvenGDK/XboxMediaUSB">SvenGDK/XboxMediaUSB</a> |
-| Svelte | 1 | ▍ | 214 | #78 <a href="https://github.com/ticruz38/svelte-sheets">ticruz38/svelte-sheets</a> |
-| Prolog | 1 | ▍ | 211 | #80 <a href="https://github.com/dtonhofer/prolog_notes">dtonhofer/prolog&#95;notes</a> |
+| Visual Basic .NET | 1 | ▍ | 216 | #78 <a href="https://github.com/SvenGDK/XboxMediaUSB">SvenGDK/XboxMediaUSB</a> |
+| Svelte | 1 | ▍ | 214 | #81 <a href="https://github.com/ticruz38/svelte-sheets">ticruz38/svelte-sheets</a> |
+| Prolog | 1 | ▍ | 211 | #83 <a href="https://github.com/dtonhofer/prolog_notes">dtonhofer/prolog&#95;notes</a> |
 | Scala | 1 | ▍ | 176 | #93 <a href="https://github.com/leobenkel/ZparkIO">leobenkel/ZparkIO</a> |
 
 </details>
@@ -766,7 +766,7 @@
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 163 stars; 150 attributed candidates are tracked.
 - 84 multi-repository owners are queued for expansion.
-- **Location discovery:** term 45 of 144 in round 1.
+- **Location discovery:** term 48 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
