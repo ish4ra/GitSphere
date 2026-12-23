@@ -807,9 +807,9 @@
 | 173 | [Daiderd Jordan](https://github.com/LnL7) <sub>&#64;LnL7</sub> | **227** | 95 | <sub>Belgium</sub> |
 | 174 | [Matthias Moulin](https://github.com/matt77hias) <sub>&#64;matt77hias</sub> | **226** | 92 | <sub>Belgium</sub> |
 | 175 | [Ruben Vermeersch](https://github.com/rubenv) <sub>&#64;rubenv</sub> | **225** | 199 | <sub>Belgium</sub> |
-| 176 | [Koen Van Impe](https://github.com/cudeso) <sub>&#64;cudeso</sub> | **225** | 193 | <sub>Brugge, Belgium</sub> |
-| 177 | [Stefan Van Damme](https://github.com/stefanvd) <sub>&#64;stefanvd</sub> | **225** | 10 | <sub>Antwerpen, Belgium</sub> |
-| 178 | [Matt Casters](https://github.com/mattcasters) <sub>&#64;mattcasters</sub> | **224** | 76 | <sub>Belgium</sub> |
+| 176 | [Koen Van Impe](https://github.com/cudeso) <sub>&#64;cudeso</sub> | **225** | 194 | <sub>Brugge, Belgium</sub> |
+| 177 | [Matt Casters](https://github.com/mattcasters) <sub>&#64;mattcasters</sub> | **224** | 76 | <sub>Belgium</sub> |
+| 178 | [Stefan Van Damme](https://github.com/stefanvd) <sub>&#64;stefanvd</sub> | **224** | 10 | <sub>Antwerpen, Belgium</sub> |
 | 179 | [Yves Reynhout](https://github.com/yreynhout) <sub>&#64;yreynhout</sub> | **223** | 79 | <sub>Zuienkerke, Belgium</sub> |
 | 180 | [Francesco Pochetti](https://github.com/FraPochetti) <sub>&#64;FraPochetti</sub> | **222** | 41 | <sub>Belgium</sub> |
 | 181 | [Thomas Lecocq](https://github.com/ThomasLecocq) <sub>&#64;ThomasLecocq</sub> | **220** | 28 | <sub>Brussels, Belgium</sub> |

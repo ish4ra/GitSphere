@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 844</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/firasuke"><img src="https://avatars.githubusercontent.com/u/46160727?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/firasuke"><b>Firas Khana</b></a><br><sub>&#64;firasuke</sub></td>
-<td align="right"><b>222</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">65</td>
 <td><sub>Aleppo, Syria</sub></td>
 </tr>

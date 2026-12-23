@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 878</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -178,17 +178,17 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/developer-samuel"><img src="https://avatars.githubusercontent.com/u/56800212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer-samuel"><b>Samuel Šteiner</b></a><br><sub>&#64;developer-samuel</sub></td>
-<td align="right"><b>235</b></td>
-<td align="right">11</td>
-<td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">24</td>
 <td><a href="https://github.com/michalmalik"><img src="https://avatars.githubusercontent.com/u/1903285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michalmalik"><b>Michal Malik</b></a><br><sub>&#64;michalmalik</sub></td>
 <td align="right"><b>234</b></td>
 <td align="right">12</td>
 <td><sub>Bratislava, Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
+<td><a href="https://github.com/developer-samuel"><img src="https://avatars.githubusercontent.com/u/56800212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developer-samuel"><b>Samuel Šteiner</b></a><br><sub>&#64;developer-samuel</sub></td>
+<td align="right"><b>233</b></td>
+<td align="right">12</td>
+<td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>

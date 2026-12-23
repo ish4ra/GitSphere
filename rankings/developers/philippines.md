@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 952</sub></a> |
+| <a href="../philippines.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/philippines.md">🔥<br><sub>Contributors</sub><br><sub>🟡 961</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -740,24 +740,24 @@
 | 106 | [Reymar Mirante](https://github.com/transcenddev) <sub>&#64;transcenddev</sub> | **240** | 71 | <sub>Philippines</sub> |
 | 107 | [Carlo Cabrera](https://github.com/carlocab) <sub>&#64;carlocab</sub> | **236** | 106 | <sub>Manila, Philippines</sub> |
 | 108 | [Jonel Teano](https://github.com/NelTeano) <sub>&#64;NelTeano</sub> | **235** | 52 | <sub>Philippines, Cavite</sub> |
-| 109 | [Neon-099](https://github.com/Neon-099) <sub>&#64;Neon-099</sub> | **235** | 25 | <sub>Pangasinan, Philippines</sub> |
-| 110 | [BRYL J OR HUNG](https://github.com/Krm-Revolution) <sub>&#64;Krm-Revolution</sub> | **233** | 8 | <sub>negros occidental</sub> |
-| 111 | [Melvin Jones Repol](https://github.com/mrepol742) <sub>&#64;mrepol742</sub> | **231** | 174 | <sub>Taytay, Philippines</sub> |
-| 112 | [Arvic S. Babol](https://github.com/kulotsystems) <sub>&#64;kulotsystems</sub> | **231** | 116 | <sub>Philippines &#124; Nabua, Cam. Sur (…</sub> |
+| 109 | [Neon-099](https://github.com/Neon-099) <sub>&#64;Neon-099</sub> | **233** | 25 | <sub>Pangasinan, Philippines</sub> |
+| 110 | [Melvin Jones Repol](https://github.com/mrepol742) <sub>&#64;mrepol742</sub> | **231** | 174 | <sub>Taytay, Philippines</sub> |
+| 111 | [Arvic S. Babol](https://github.com/kulotsystems) <sub>&#64;kulotsystems</sub> | **231** | 116 | <sub>Philippines &#124; Nabua, Cam. Sur (…</sub> |
+| 112 | [BRYL J OR HUNG](https://github.com/Krm-Revolution) <sub>&#64;Krm-Revolution</sub> | **231** | 8 | <sub>negros occidental</sub> |
 | 113 | [Jessan P.](https://github.com/San103) <sub>&#64;San103</sub> | **230** | 15 | <sub>Philippines</sub> |
-| 114 | [Mark Joseph Potot](https://github.com/Mark20042) <sub>&#64;Mark20042</sub> | **229** | 115 | <sub>Cebu-city, Philippines</sub> |
-| 115 | [Soc Virnyl S. Estela](https://github.com/uncomfyhalomacro) <sub>&#64;uncomfyhalomacro</sub> | **228** | 260 | <sub>Philippines</sub> |
-| 116 | [Glendon Philipp Baculio](https://github.com/gpbaculio) <sub>&#64;gpbaculio</sub> | **227** | 147 | <sub>Zone 3, Poblacion El Salvador C…</sub> |
+| 114 | [Soc Virnyl S. Estela](https://github.com/uncomfyhalomacro) <sub>&#64;uncomfyhalomacro</sub> | **227** | 260 | <sub>Philippines</sub> |
+| 115 | [Mark Joseph Potot](https://github.com/Mark20042) <sub>&#64;Mark20042</sub> | **227** | 115 | <sub>Cebu-city, Philippines</sub> |
+| 116 | [Glendon Philipp Baculio](https://github.com/gpbaculio) <sub>&#64;gpbaculio</sub> | **225** | 147 | <sub>Zone 3, Poblacion El Salvador C…</sub> |
 | 117 | [Jeferson Mari](https://github.com/JefMari) <sub>&#64;JefMari</sub> | **222** | 36 | <sub>Manila</sub> |
 | 118 | [Dezza Anne Peregrina](https://github.com/DezzaAnnePeregrina) <sub>&#64;DezzaAnnePeregrina</sub> | **221** | 69 | <sub>Cavite, Philppines</sub> |
-| 119 | [izkillaz](https://github.com/izkillaz) <sub>&#64;izkillaz</sub> | **221** | 6 | <sub>Philippines</sub> |
-| 120 | [Alexander R Torrijos](https://github.com/stormwild) <sub>&#64;stormwild</sub> | **219** | 1,438 | <sub>Philippines</sub> |
-| 121 | [Christian Paul Flores](https://github.com/GinoongFlores) <sub>&#64;GinoongFlores</sub> | **219** | 161 | <sub>Cagayan de Oro City, Philippines</sub> |
-| 122 | [Genesis Clark](https://github.com/genesist45) <sub>&#64;genesist45</sub> | **216** | 9 | <sub>Tagoloan, Misamis Oriental</sub> |
-| 123 | [Mateo Cruz](https://github.com/mateocruz311) <sub>&#64;mateocruz311</sub> | **215** | 5 | <sub>Cebu, Philippine</sub> |
-| 124 | [Adones Pitogo](https://github.com/adonespitogo) <sub>&#64;adonespitogo</sub> | **213** | 75 | <sub>Cebu City, Philippines</sub> |
+| 119 | [Alexander R Torrijos](https://github.com/stormwild) <sub>&#64;stormwild</sub> | **219** | 1,445 | <sub>Philippines</sub> |
+| 120 | [Christian Paul Flores](https://github.com/GinoongFlores) <sub>&#64;GinoongFlores</sub> | **219** | 161 | <sub>Cagayan de Oro City, Philippines</sub> |
+| 121 | [izkillaz](https://github.com/izkillaz) <sub>&#64;izkillaz</sub> | **219** | 6 | <sub>Philippines</sub> |
+| 122 | [Genesis Clark](https://github.com/genesist45) <sub>&#64;genesist45</sub> | **214** | 9 | <sub>Tagoloan, Misamis Oriental</sub> |
+| 123 | [Adones Pitogo](https://github.com/adonespitogo) <sub>&#64;adonespitogo</sub> | **213** | 75 | <sub>Cebu City, Philippines</sub> |
+| 124 | [Mateo Cruz](https://github.com/mateocruz311) <sub>&#64;mateocruz311</sub> | **213** | 5 | <sub>Cebu, Philippine</sub> |
 | 125 | [xenroth](https://github.com/xenroth) <sub>&#64;xenroth</sub> | **211** | 32 | <sub>Cebu, Philippines</sub> |
-| 126 | [Dhellskiee](https://github.com/Dhellss) <sub>&#64;Dhellss</sub> | **210** | 30 | <sub>Philippines</sub> |
+| 126 | [Dhellskiee](https://github.com/Dhellss) <sub>&#64;Dhellss</sub> | **211** | 30 | <sub>Philippines</sub> |
 | 127 | [Dalubhasaan ng Lungsod ng Lucena](https://github.com/dllitweb) <sub>&#64;dllitweb</sub> | **209** | 0 | <sub>Lucena City, Quezon</sub> |
 | 128 | [Morley Abuyabor Jr](https://github.com/pinoywebs123) <sub>&#64;pinoywebs123</sub> | **208** | 90 | <sub>Dumaguete City</sub> |
 | 129 | [Jam C.](https://github.com/maiqxx) <sub>&#64;maiqxx</sub> | **208** | 10 | <sub>Philippines</sub> |
@@ -1680,7 +1680,7 @@
 | Bulacan | 5 | ▍ | #96 <a href="https://github.com/johnasblasco">&#64;johnasblasco</a> |
 | Lucena City | 4 | ▎ | #29 <a href="https://github.com/JohnAxel04">&#64;JohnAxel04</a> |
 | Bohol | 3 | ▎ | #51 <a href="https://github.com/maxangelo987">&#64;maxangelo987</a> |
-| Cagayan de Oro City | 3 | ▎ | #121 <a href="https://github.com/GinoongFlores">&#64;GinoongFlores</a> |
+| Cagayan de Oro City | 3 | ▎ | #120 <a href="https://github.com/GinoongFlores">&#64;GinoongFlores</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

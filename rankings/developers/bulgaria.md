@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 957</sub></a> |
+| <a href="../bulgaria.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bulgaria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 964</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/MariyaSha"><img src="https://avatars.githubusercontent.com/u/32107652?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MariyaSha"><b>Mariya</b></a><br><sub>&#64;MariyaSha</sub></td>
-<td align="right"><b>6,460</b></td>
+<td align="right"><b>6,459</b></td>
 <td align="right">100</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>

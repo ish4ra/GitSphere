@@ -5,7 +5,7 @@
 "country": {"code":"LY","name":"Libya","slug":"libya"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1352,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":99,"terms":108,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":1352,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":102,"terms":108,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODd6cqg","login":"tahaelfitouri","name":"Taha Mohamed Shawkat Elfitouri","url":"https://github.com/tahaelfitouri","avatarUrl":"https://avatars.githubusercontent.com/u/232692906?s=80&v=4","followers":236,"publicRepos":2,"location":"Tripoli, Libya","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDQ6VXNlcjcyMDYyMjE3","login":"absholi7ly","name":"Abdualhadi khalifa","url":"https://github.com/absholi7ly","avatarUrl":"https://avatars.githubusercontent.com/u/72062217?s=80&v=4","followers":135,"publicRepos":41,"location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjc2MTUyMzU5","login":"kaLf01","name":"Mohamed S. Khalef","url":"https://github.com/kaLf01","avatarUrl":"https://avatars.githubusercontent.com/u/76152359?s=80&v=4","followers":0,"publicRepos":3,"location":"Tripoli, Libya","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOBmpIfw","login":"kiiu201","name":"Al-moutasim Belah Alkoles","url":"https://github.com/kiiu201","avatarUrl":"https://avatars.githubusercontent.com/u/107628671?s=80&v=4","followers":0,"publicRepos":3,"location":"Libya","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "d04513905749aa1d",
-"updatedAt": "2026-12-23T17:01:22.540Z",
+"contentHash": "1ce5cea25b700da0",
+"updatedAt": "2026-12-23T17:40:58.936Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-23T17:01:22.540Z"
+"generatedAt": "2026-12-23T17:40:58.936Z"
 }

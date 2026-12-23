@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 924</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 932</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
+<td><a href="https://github.com/Nicolas-Pedernera"><img src="https://avatars.githubusercontent.com/u/300781681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nicolas-Pedernera"><b>Nicolas Pedernera</b></a><br><sub>&#64;Nicolas-Pedernera</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">22</td>
+<td><sub>Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
 <td><a href="https://github.com/cwpachecol"><img src="https://avatars.githubusercontent.com/u/20022413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cwpachecol"><b>Carlos Walter Pacheco Lora</b></a><br><sub>&#64;cwpachecol</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">16</td>
 <td><sub>Sucre - Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/Nicolas-Pedernera"><img src="https://avatars.githubusercontent.com/u/300781681?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nicolas-Pedernera"><b>Nicolas Pedernera</b></a><br><sub>&#64;Nicolas-Pedernera</sub></td>
-<td align="right"><b>218</b></td>
-<td align="right">22</td>
-<td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -1677,7 +1677,7 @@
 | Sucre | 15 | █ | #139 <a href="https://github.com/vspimentel">&#64;vspimentel</a> |
 | Santa Cruz Bolivia | 12 | ▊ | #158 <a href="https://github.com/xandyx2014">&#64;xandyx2014</a> |
 | Cochabamba-Bolivia | 11 | ▊ | #118 <a href="https://github.com/tonny">&#64;tonny</a> |
-| Sucre - Bolivia | 9 | ▋ | #10 <a href="https://github.com/cwpachecol">&#64;cwpachecol</a> |
+| Sucre - Bolivia | 9 | ▋ | #11 <a href="https://github.com/cwpachecol">&#64;cwpachecol</a> |
 | Tarija | 7 | ▌ | #82 <a href="https://github.com/MiguelT18">&#64;MiguelT18</a> |
 | Cochabamba Bolivia | 7 | ▌ | #86 <a href="https://github.com/DevLatBo">&#64;DevLatBo</a> |
 | Santa Cruz-Bolivia | 7 | ▌ | #218 <a href="https://github.com/RaulOrtiz99">&#64;RaulOrtiz99</a> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/croatia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;213k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;214k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/HR.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/the-shop.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/the-shop/mitnc"><b>the-shop/mitnc</b></a><br><sub>MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC</sub></td>
-<td align="right"><b>22,041</b></td>
-<td align="right">611</td>
+<td align="right"><b>23,275</b></td>
+<td align="right">648</td>
 <td>—</td>
 </tr>
 <tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><img src="https://github.com/judge0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/judge0/judge0"><b>judge0/judge0</b></a><br><sub>Robust, fast, scalable, and sandboxed open-source online code execution system for humans and AI.</sub></td>
-<td align="right"><b>4,543</b></td>
+<td align="right"><b>4,544</b></td>
 <td align="right">943</td>
 <td>HTML</td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><img src="https://github.com/bytechefhq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bytechefhq/bytechef"><b>bytechefhq/bytechef</b></a><br><sub>Open-source AI agents and workflow automation. Self-host or embed in your SaaS. Apache 2.0 alternative to n8n and Zapie…</sub></td>
 <td align="right"><b>1,073</b></td>
-<td align="right">192</td>
+<td align="right">193</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -736,7 +736,7 @@
 | TypeScript | 17 | ███▎ | 28k | #12 <a href="https://github.com/adrianhajdin/portfolio">adrianhajdin/portfolio</a> |
 | Python | 9 | █▊ | 20k | #2 <a href="https://github.com/stamparm/maltrail">stamparm/maltrail</a> |
 | PHP | 4 | ▊ | 6.3k | #17 <a href="https://github.com/teamtnt/tntsearch">teamtnt/tntsearch</a> |
-| No language detected | 3 | ▋ | 26k | #1 <a href="https://github.com/the-shop/mitnc">the-shop/mitnc</a> |
+| No language detected | 3 | ▋ | 27k | #1 <a href="https://github.com/the-shop/mitnc">the-shop/mitnc</a> |
 | HTML | 3 | ▋ | 13k | #5 <a href="https://github.com/nibzard/awesome-agentic-patterns">nibzard/awesome-agentic-patterns</a> |
 | Java | 3 | ▋ | 4.6k | #26 <a href="https://github.com/dmilicic/Android-Clean-Boilerplate">dmilicic/Android-Clean-Boilerplate</a> |
 | Go | 3 | ▋ | 4.0k | #38 <a href="https://github.com/PentestPad/subzy">PentestPad/subzy</a> |
@@ -760,7 +760,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 775 stars; 150 attributed candidates are tracked.
-- 124 multi-repository owners are queued for expansion.
+- 118 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

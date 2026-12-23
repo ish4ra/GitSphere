@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 881</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AmanAyoub"><img src="https://avatars.githubusercontent.com/u/130241234?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmanAyoub"><b>Aman Ayoub</b></a><br><sub>&#64;AmanAyoub</sub></td>
-<td align="right"><b>219</b></td>
+<td align="right"><b>218</b></td>
 <td align="right">28</td>
 <td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/MastooraTurkmen"><img src="https://avatars.githubusercontent.com/u/132576850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MastooraTurkmen"><b>Mastoora Turkmen</b></a><br><sub>&#64;MastooraTurkmen</sub></td>
-<td align="right"><b>216</b></td>
+<td align="right"><b>215</b></td>
 <td align="right">157</td>
 <td><sub>Kabul, Afghanistan</sub></td>
 </tr>

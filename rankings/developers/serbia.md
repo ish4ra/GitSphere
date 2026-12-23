@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
+| <a href="../serbia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/serbia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -424,23 +424,23 @@
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/VladanStar"><img src="https://avatars.githubusercontent.com/u/47221439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladanStar"><b>Vladan Cupric</b></a><br><sub>&#64;VladanStar</sub></td>
-<td align="right"><b>223</b></td>
+<td align="right"><b>221</b></td>
 <td align="right">384</td>
 <td><sub>Serbia, Kragujevac</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/Tekisha"><img src="https://avatars.githubusercontent.com/u/104560670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tekisha"><b>Teodor Vidakovic</b></a><br><sub>&#64;Tekisha</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">45</td>
-<td><sub>Novi Sad, Serbia</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/svasenkov"><img src="https://avatars.githubusercontent.com/u/9194170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svasenkov"><b>Vasenkov Stanislav</b></a><br><sub>&#64;svasenkov</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">170</td>
 <td><sub>Serbia, Belgrade</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
+<td><a href="https://github.com/Tekisha"><img src="https://avatars.githubusercontent.com/u/104560670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tekisha"><b>Teodor Vidakovic</b></a><br><sub>&#64;Tekisha</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">45</td>
+<td><sub>Novi Sad, Serbia</sub></td>
 </tr>
 <tr>
 <td align="right">61</td>

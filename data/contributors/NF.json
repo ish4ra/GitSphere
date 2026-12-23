@@ -5,13 +5,13 @@
 "country": {"code":"NF","name":"Norfolk Island","slug":"norfolk-island"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":6,"measuredAccounts":6,"measurementBacklog":0,"window":{"from":"2025-12-21T18:00:00Z","to":"2026-12-21T18:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":3,"terms":19,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":6,"measuredAccounts":6,"measurementBacklog":0,"window":{"from":"2025-12-21T18:00:00Z","to":"2026-12-21T18:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":19,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI2MzMxMDc3","login":"mark-ssd","name":"Mark SSD","url":"https://github.com/mark-ssd","avatarUrl":"https://avatars.githubusercontent.com/u/26331077?s=80&v=4","followers":5,"publicRepos":15,"location":"Norfolk Island","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23","contributions":{"public":616,"commits":606,"pullRequests":0,"reviews":0,"issues":0,"repositories":10,"windowFrom":"2025-12-21T18:00:00Z","windowTo":"2026-12-21T18:00:00Z","measuredOn":"2026-12-21"}},
   {"rank":2,"id":"MDQ6VXNlcjg2NjMzNjE4","login":"FoxerMoxer","name":"FoxerMoxer","url":"https://github.com/FoxerMoxer","avatarUrl":"https://avatars.githubusercontent.com/u/86633618?s=80&v=4","followers":1,"publicRepos":6,"location":"Norfolk Island","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23","contributions":{"public":2,"commits":1,"pullRequests":0,"reviews":0,"issues":1,"repositories":0,"windowFrom":"2025-12-22T13:00:00Z","windowTo":"2026-12-22T13:00:00Z","measuredOn":"2026-12-22"}}
 ],
-"contentHash": "210496fb99925c65",
-"updatedAt": "2026-12-23T15:37:31.735Z",
+"contentHash": "4f131fc4be3da22f",
+"updatedAt": "2026-12-23T17:40:58.936Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-23T15:37:31.735Z"
+"generatedAt": "2026-12-23T17:40:58.936Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"HM","name":"Heard & McDonald Islands","slug":"heard-mcdonald-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":109,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":20,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":109,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":20,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOGUpEIQ","name":"WildChickenUniversity","nameWithOwner":"WildChickenUniversity/WildChickenUniversity","url":"https://github.com/WildChickenUniversity/WildChickenUniversity","description":"The official repo for Wild Chicken University","stars":127,"forks":15,"primaryLanguage":"TypeScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2021-11-03T16:21:10Z","pushedAt":"2026-10-27T06:23:54Z","archived":false,"owner":{"login":"WildChickenUniversity","name":"Wild Chicken University","type":"Organization","url":"https://github.com/WildChickenUniversity","location":"Heard and McDonald Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"R_kgDOJDmeTQ","name":"php_server_mapper","nameWithOwner":"4wi/php_server_mapper","url":"https://github.com/4wi/php_server_mapper","description":"Win32 PE (dll, sys, exe) remote manual mapper written on PHP with injector-client written on C++20","stars":82,"forks":13,"primaryLanguage":"C++","license":null,"createdAt":"2023-02-28T16:03:15Z","pushedAt":"2023-02-28T16:21:56Z","archived":false,"owner":{"login":"4wi","name":"n1 4eJI","type":"Organization","url":"https://github.com/4wi","location":"Heard and McDonald Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOH-SWIw","name":"nmc-scraper","nameWithOwner":"Simon-s-trash-pile/nmc-scraper","url":"https://github.com/Simon-s-trash-pile/nmc-scraper","description":"NameMC Scraper","stars":0,"forks":0,"primaryLanguage":"Python","license":null,"createdAt":"2022-09-10T17:46:48Z","pushedAt":"2022-09-12T17:52:43Z","archived":true,"owner":{"login":"Simon-s-trash-pile","name":"Simon's trash pile","type":"Organization","url":"https://github.com/Simon-s-trash-pile","location":"Heard and McDonald Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"R_kgDOGVVriQ","name":"susbot-v1-but-better","nameWithOwner":"Simon-s-trash-pile/susbot-v1-but-better","url":"https://github.com/Simon-s-trash-pile/susbot-v1-but-better","description":"susbot for pixelplace.io","stars":0,"forks":0,"primaryLanguage":"Python","license":{"spdxId":"AGPL-3.0"},"createdAt":"2021-11-05T17:15:44Z","pushedAt":"2022-03-08T15:42:23Z","archived":true,"owner":{"login":"Simon-s-trash-pile","name":"Simon's trash pile","type":"Organization","url":"https://github.com/Simon-s-trash-pile","location":"Heard and McDonald Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "deb4132bf2df1828",
-"updatedAt": "2026-12-23T11:55:53.555Z",
+"contentHash": "2231b1143d86e8d0",
+"updatedAt": "2026-12-23T17:40:58.936Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-23T11:55:53.555Z"
+"generatedAt": "2026-12-23T17:40:58.936Z"
 }

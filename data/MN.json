@@ -5,7 +5,7 @@
 "country": {"code":"MN","name":"Mongolia","slug":"mongolia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":9,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":79,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":54,"terms":152,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":9,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":79,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":57,"terms":152,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMDE3NzA4ODM=","name":"open-apps","nameWithOwner":"tortuvshin/open-apps","url":"https://github.com/tortuvshin/open-apps","description":"A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn from production apps and find projects…","stars":4527,"forks":912,"primaryLanguage":"Astro","license":{"spdxId":"NOASSERTION"},"createdAt":"2017-08-29T14:32:13Z","pushedAt":"2026-12-22T10:00:01Z","archived":false,"owner":{"login":"tortuvshin","name":"Turtuvshin Byambaa","type":"User","url":"https://github.com/tortuvshin","location":"Mongolia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDOLBuTUQ","name":"flow","nameWithOwner":"flow-mn/flow","url":"https://github.com/flow-mn/flow","description":"A personal finance tracker app built with love, and Flutter","stars":538,"forks":80,"primaryLanguage":"Dart","license":{"spdxId":"GPL-3.0"},"createdAt":"2024-01-07T08:08:19Z","pushedAt":"2026-11-15T05:09:39Z","archived":false,"owner":{"login":"flow-mn","name":"Flow","type":"Organization","url":"https://github.com/flow-mn","location":"Mongolia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyOTA1MjkzNjM=","name":"Python-programming-tutorial","nameWithOwner":"ByamB4/Python-programming-tutorial","url":"https://github.com/ByamB4/Python-programming-tutorial","description":"Python програмчлалын хэлний цуврал хичээлийн код, хэрэгтэй файлуудыг агуулав.","stars":9,"forks":2,"primaryLanguage":null,"license":null,"createdAt":"2020-08-26T15:08:11Z","pushedAt":"2021-01-27T11:18:49Z","archived":false,"owner":{"login":"ByamB4","name":"Byambadalai Sumiya","type":"User","url":"https://github.com/ByamB4","location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOPS_vXw","name":"CustomFileOrder","nameWithOwner":"Ariubilig/CustomFileOrder","url":"https://github.com/Ariubilig/CustomFileOrder","description":null,"stars":9,"forks":1,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2025-07-26T05:44:10Z","pushedAt":"2026-12-15T08:28:17Z","archived":false,"owner":{"login":"Ariubilig","name":"RARI","type":"User","url":"https://github.com/Ariubilig","location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "dcf16e646bdf3f42",
-"updatedAt": "2026-12-23T15:37:31.735Z",
+"contentHash": "1f1594e158a321c5",
+"updatedAt": "2026-12-23T17:40:58.936Z",
 "verifiedOn": "2026-12-19",
-"generatedAt": "2026-12-23T15:37:31.735Z"
+"generatedAt": "2026-12-23T17:40:58.936Z"
 }

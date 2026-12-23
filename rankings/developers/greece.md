@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 969</sub></a> |
+| <a href="../greece.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/greece.md">🔥<br><sub>Contributors</sub><br><sub>🟡 976</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -732,8 +732,8 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Harris Raftopoulos](https://github.com/harris21) <sub>&#64;harris21</sub> | **220** | 32 | <sub>Greece</sub> |
-| 102 | [Katerina](https://github.com/Katerinajames) <sub>&#64;Katerinajames</sub> | **218** | 136 | <sub>Greece</sub> |
+| 101 | [Harris Raftopoulos](https://github.com/harris21) <sub>&#64;harris21</sub> | **219** | 32 | <sub>Greece</sub> |
+| 102 | [Katerina](https://github.com/Katerinajames) <sub>&#64;Katerinajames</sub> | **217** | 136 | <sub>Greece</sub> |
 | 103 | [Konstantinos Karakatsoulis](https://github.com/kkar) <sub>&#64;kkar</sub> | **216** | 9 | <sub>Athens, Greece</sub> |
 | 104 | [Nicholas K. Dionysopoulos](https://github.com/nikosdion) <sub>&#64;nikosdion</sub> | **214** | 7 | <sub>Athens, Greece</sub> |
 | 105 | [Giorgos Xanthopoulos](https://github.com/Gexos) <sub>&#64;Gexos</sub> | **213** | 16 | <sub>Greece</sub> |

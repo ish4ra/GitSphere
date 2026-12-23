@@ -32,21 +32,21 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/kijai"><img src="https://avatars.githubusercontent.com/u/40791699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kijai"><b>Jukka Seppänen</b></a><br><sub>&#64;kijai</sub></td>
-<td align="right"><b>6,836</b></td>
+<td align="right"><b>6,837</b></td>
 <td align="right">109</td>
 <td><sub>Finland</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/anisul-Islam"><img src="https://avatars.githubusercontent.com/u/28184926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anisul-Islam"><b>Anisul Islam</b></a><br><sub>&#64;anisul-Islam</sub></td>
-<td align="right"><b>6,790</b></td>
+<td align="right"><b>6,788</b></td>
 <td align="right">168</td>
 <td><sub>Tampere, Finland</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/staltz"><img src="https://avatars.githubusercontent.com/u/90512?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/staltz"><b>André Staltz</b></a><br><sub>&#64;staltz</sub></td>
-<td align="right"><b>6,026</b></td>
+<td align="right"><b>6,025</b></td>
 <td align="right">396</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -789,8 +789,8 @@
 | 155 | [Billel Benoudjit](https://github.com/BillelBenoudjit) <sub>&#64;BillelBenoudjit</sub> | **235** | 35 | <sub>Helsinki, Finland</sub> |
 | 156 | [Anssi Kääriäinen](https://github.com/akaariai) <sub>&#64;akaariai</sub> | **235** | 26 | <sub>Espoo, Finland</sub> |
 | 157 | [Shovan](https://github.com/shovoncse) <sub>&#64;shovoncse</sub> | **234** | 83 | <sub>Oulu, Finland</sub> |
-| 158 | [Juho Teperi](https://github.com/Deraen) <sub>&#64;Deraen</sub> | **229** | 161 | <sub>Tampere, Finland</sub> |
-| 159 | [Erik Repo](https://github.com/BiologyTools) <sub>&#64;BiologyTools</sub> | **229** | 43 | <sub>Finland</sub> |
+| 158 | [Juho Teperi](https://github.com/Deraen) <sub>&#64;Deraen</sub> | **229** | 162 | <sub>Tampere, Finland</sub> |
+| 159 | [Erik Repo](https://github.com/BiologyTools) <sub>&#64;BiologyTools</sub> | **228** | 43 | <sub>Finland</sub> |
 | 160 | [Fabrizio Ferrai](https://github.com/f-f) <sub>&#64;f-f</sub> | **226** | 82 | <sub>Helsinki, Finland</sub> |
 | 161 | [Joonas Rikkonen](https://github.com/Regalis11) <sub>&#64;Regalis11</sub> | **226** | 3 | <sub>Turku, Finland</sub> |
 | 162 | [Richard Topchii](https://github.com/richardtop) <sub>&#64;richardtop</sub> | **225** | 11 | <sub>Kauniainen, Finland</sub> |
@@ -802,7 +802,7 @@
 | 168 | [Don Ana](https://github.com/anttiromppanen) <sub>&#64;anttiromppanen</sub> | **219** | 93 | <sub>Helsinki</sub> |
 | 169 | [Juha Hinkula](https://github.com/juhahinkula) <sub>&#64;juhahinkula</sub> | **219** | 92 | <sub>Finland</sub> |
 | 170 | [Arek Hiler](https://github.com/ivyl) <sub>&#64;ivyl</sub> | **219** | 56 | <sub>Finland</sub> |
-| 171 | [Henri Sivonen](https://github.com/hsivonen) <sub>&#64;hsivonen</sub> | **215** | 112 | <sub>Helsinki, Finland</sub> |
+| 171 | [Henri Sivonen](https://github.com/hsivonen) <sub>&#64;hsivonen</sub> | **216** | 112 | <sub>Helsinki, Finland</sub> |
 | 172 | [Chu Hoang Son](https://github.com/chuson1996) <sub>&#64;chuson1996</sub> | **213** | 80 | <sub>Helsinki, Finland</sub> |
 | 173 | [Aapo Alasuutari](https://github.com/aapoalas) <sub>&#64;aapoalas</sub> | **212** | 41 | <sub>Tampere, Finland</sub> |
 | 174 | [Archontis Politis](https://github.com/polarch) <sub>&#64;polarch</sub> | **210** | 11 | <sub>Finland</sub> |

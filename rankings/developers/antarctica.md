@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/crse"><img src="https://avatars.githubusercontent.com/u/8639337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crse"><b>crse</b></a><br><sub>&#64;crse</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">44</td>
-<td><sub>Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/piplup7575"><img src="https://avatars.githubusercontent.com/u/88395302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/piplup7575"><b>pipl</b></a><br><sub>&#64;piplup7575</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">31</td>
 <td><sub>antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/crse"><img src="https://avatars.githubusercontent.com/u/8639337?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crse"><b>crse</b></a><br><sub>&#64;crse</sub></td>
+<td align="right"><b>88</b></td>
+<td align="right">44</td>
+<td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>

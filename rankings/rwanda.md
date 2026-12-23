@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/rwanda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/rwanda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 942</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,15 +74,15 @@
 <tr>
 <td align="right">8</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/nimbus"><b>david-legend/nimbus</b></a><br><sub>Nimbus is a beautiful portfolio design built using flutter</sub></td>
-<td align="right"><b>270</b></td>
-<td align="right">115</td>
+<td align="right"><b>269</b></td>
+<td align="right">114</td>
 <td>Dart</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/david-legend.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/david-legend/david-legend.github.io"><b>david-legend/david-legend.github.io</b></a><br><sub>I present to you the version 2 of my portfolio website https://davidcobbina.com . The design is elegant, simple minimal…</sub></td>
-<td align="right"><b>264</b></td>
-<td align="right">68</td>
+<td align="right"><b>263</b></td>
+<td align="right">67</td>
 <td>Dart</td>
 </tr>
 <tr>

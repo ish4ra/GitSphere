@@ -5,7 +5,7 @@
 "country": {"code":"NI","name":"Nicaragua","slug":"nicaragua"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":11,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":87,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":87,"terms":112,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":11,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":87,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":90,"terms":112,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk1MDY3MDU1OA==","name":"FacebookBot","nameWithOwner":"miaru3d/FacebookBot","url":"https://github.com/miaru3d/FacebookBot","description":"A facebook bot to scrap, post, spam and more without the facebook API","stars":413,"forks":123,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2016-01-29T15:20:09Z","pushedAt":"2024-03-19T12:08:36Z","archived":false,"owner":{"login":"miaru3d","name":"Miaru3d","type":"User","url":"https://github.com/miaru3d","location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTA0OTU2MTM=","name":"getaltname","nameWithOwner":"franccesco/getaltname","url":"https://github.com/franccesco/getaltname","description":"Extract subdomains from SSL certificates in HTTPS sites.","stars":392,"forks":70,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2017-11-13T03:28:10Z","pushedAt":"2026-09-01T06:58:34Z","archived":false,"owner":{"login":"franccesco","name":"Franccesco Orozco","type":"User","url":"https://github.com/franccesco","location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxOTYyMzk5ODQ=","name":"maze-generator-godot","nameWithOwner":"DeybisMelendez/maze-generator-godot","url":"https://github.com/DeybisMelendez/maze-generator-godot","description":"Maze generation with godot engine using Recursive Backtracking algorithm","stars":11,"forks":2,"primaryLanguage":"GDScript","license":{"spdxId":"MIT"},"createdAt":"2019-07-10T16:28:52Z","pushedAt":"2019-07-10T17:30:34Z","archived":true,"owner":{"login":"DeybisMelendez","name":"Deybis Melendez","type":"User","url":"https://github.com/DeybisMelendez","location":"Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOTlrUjA","name":"synapse","nameWithOwner":"antonygiomarxdev/synapse","url":"https://github.com/antonygiomarxdev/synapse","description":"Distributed inference infrastructure for Mixture-of-Experts models. Run large MoE models on consumer GPUs.","stars":11,"forks":1,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-07-28T05:30:03Z","pushedAt":"2026-10-03T02:39:33Z","archived":false,"owner":{"login":"antonygiomarxdev","name":"Antony Giomar Hernández","type":"User","url":"https://github.com/antonygiomarxdev","location":"Managua, Nicaragua","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "bf7dcaa71385ed44",
-"updatedAt": "2026-12-23T17:01:22.540Z",
+"contentHash": "72b4879df67ca31d",
+"updatedAt": "2026-12-23T17:40:58.936Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-23T17:01:22.540Z"
+"generatedAt": "2026-12-23T17:40:58.936Z"
 }

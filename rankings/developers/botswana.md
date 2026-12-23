@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 571</sub></a> |
+| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/botswana.md">🔥<br><sub>Contributors</sub><br><sub>🟡 574</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -381,38 +381,38 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/Theosedirwa"><img src="https://avatars.githubusercontent.com/u/7806953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theosedirwa"><b>Theo Sedirwa</b></a><br><sub>&#64;Theosedirwa</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">15</td>
+<td><sub>GABORONE BOTSWANA</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/loag0"><img src="https://avatars.githubusercontent.com/u/97680285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loag0"><b>Loago Moremi</b></a><br><sub>&#64;loag0</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">7</td>
 <td><sub>Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/JamesMathitha"><img src="https://avatars.githubusercontent.com/u/160629066?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamesMathitha"><b>James Mathitha</b></a><br><sub>&#64;JamesMathitha</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">3</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Dywili99"><img src="https://avatars.githubusercontent.com/u/123069179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dywili99"><b>Leroy</b></a><br><sub>&#64;Dywili99</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">2</td>
 <td><sub>Gaborone</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/sndaba"><img src="https://avatars.githubusercontent.com/u/53818579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sndaba"><b>Simisani Ndaba</b></a><br><sub>&#64;sndaba</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">22</td>
 <td><sub>Gaborone</sub></td>
-</tr>
-<tr>
-<td align="right">56</td>
-<td><a href="https://github.com/Theosedirwa"><img src="https://avatars.githubusercontent.com/u/7806953?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Theosedirwa"><b>Theo Sedirwa</b></a><br><sub>&#64;Theosedirwa</sub></td>
-<td align="right"><b>15</b></td>
-<td align="right">15</td>
-<td><sub>GABORONE BOTSWANA</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -647,80 +647,80 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/brandonpilane"><img src="https://avatars.githubusercontent.com/u/160081285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandonpilane"><b>Brandon Pilane</b></a><br><sub>&#64;brandonpilane</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">61</td>
-<td><sub>Gaborone, Botswana</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/mai-rad98"><img src="https://avatars.githubusercontent.com/u/67055383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mai-rad98"><b>MAITUMELO RADIPODI</b></a><br><sub>&#64;mai-rad98</sub></td>
 <td align="right"><b>9</b></td>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><sub>Botswana ,Gaborone</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Nathiington"><img src="https://avatars.githubusercontent.com/u/58734424?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nathiington"><b>Nathan</b></a><br><sub>&#64;Nathiington</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">45</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Tlotlo-pat"><img src="https://avatars.githubusercontent.com/u/51744364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tlotlo-pat"><b>Tlotlo Patriot Kgotlafela</b></a><br><sub>&#64;Tlotlo-pat</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">42</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/lesley-cyborg"><img src="https://avatars.githubusercontent.com/u/122064840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lesley-cyborg"><b>Kagiso Lesley Setilo</b></a><br><sub>&#64;lesley-cyborg</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">32</td>
 <td><sub>Francistown, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/arnold402"><img src="https://avatars.githubusercontent.com/u/62143682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnold402"><b>Arnold Kgabi</b></a><br><sub>&#64;arnold402</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">27</td>
 <td><sub>Gaborone, Francistown, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/Mr-Ketlhaetse"><img src="https://avatars.githubusercontent.com/u/18008963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mr-Ketlhaetse"><b>Thabo Ketlhaetse</b></a><br><sub>&#64;Mr-Ketlhaetse</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">23</td>
 <td><sub>Serowe, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/killswitch27-cmd"><img src="https://avatars.githubusercontent.com/u/144477491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/killswitch27-cmd"><b>killswitch27-cmd</b></a><br><sub>&#64;killswitch27-cmd</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">12</td>
 <td><sub>Gaborone</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Mogae"><img src="https://avatars.githubusercontent.com/u/28926775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mogae"><b>MOGAE FORAGA</b></a><br><sub>&#64;Mogae</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">3</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/ethamage"><img src="https://avatars.githubusercontent.com/u/35776549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ethamage"><b>Edmond Thamage</b></a><br><sub>&#64;ethamage</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td><sub>Gaborone, Botswana</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/nwoloti"><img src="https://avatars.githubusercontent.com/u/120090072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nwoloti"><b>Theo</b></a><br><sub>&#64;nwoloti</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">2</td>
 <td><sub>Botswana</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/brandonpilane"><img src="https://avatars.githubusercontent.com/u/160081285?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brandonpilane"><b>Brandon Pilane</b></a><br><sub>&#64;brandonpilane</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">61</td>
+<td><sub>Gaborone, Botswana</sub></td>
 </tr>
 </tbody>
 </table>
@@ -764,7 +764,7 @@
 | 130 | [MichaelThabo](https://github.com/michaelThaboMahumba) <sub>&#64;michaelThaboMahumba</sub> | **7** | 3 | <sub>Botswana</sub> |
 | 131 | [Cheryl Sethate](https://github.com/CherylSethate) <sub>&#64;CherylSethate</sub> | **7** | 0 | <sub>Gaborone, Botswana</sub> |
 | 132 | [TheOneAndOnlyKanye](https://github.com/frazierCE) <sub>&#64;frazierCE</sub> | **7** | 0 | <sub>Kanyeville, Kanye</sub> |
-| 133 | [Alpheaus Chiwaze](https://github.com/rasali535) <sub>&#64;rasali535</sub> | **6** | 37 | <sub>Botswana, Gaborone</sub> |
+| 133 | [Alpheaus Chiwaze](https://github.com/rasali535) <sub>&#64;rasali535</sub> | **6** | 39 | <sub>Botswana, Gaborone</sub> |
 | 134 | [Tiro Modibedi](https://github.com/tiromodibedi) <sub>&#64;tiromodibedi</sub> | **6** | 31 | <sub>Gaborone, Botswana</sub> |
 | 135 | [Waseem Mosam](https://github.com/Waseem-Mosam) <sub>&#64;Waseem-Mosam</sub> | **6** | 22 | <sub>Gaborone, Botswana</sub> |
 | 136 | [Bakang Gaolekwe](https://github.com/bakanggaolekwe) <sub>&#64;bakanggaolekwe</sub> | **6** | 20 | <sub>Botswana</sub> |
@@ -802,7 +802,7 @@
 | 168 | [Thuto Gaotingwe](https://github.com/Thutos) <sub>&#64;Thutos</sub> | **5** | 18 | <sub>Gaborone Botswana</sub> |
 | 169 | [Ashley Brown](https://github.com/mstoun) <sub>&#64;mstoun</sub> | **5** | 16 | <sub>Carsonton, Botswana</sub> |
 | 170 | [Tawanda Mudonhi](https://github.com/Tawanda21) <sub>&#64;Tawanda21</sub> | **5** | 14 | <sub>Gaborone</sub> |
-| 171 | [Tinny Mosimanyana](https://github.com/tmosimanyana) <sub>&#64;tmosimanyana</sub> | **5** | 12 | <sub>Gaborone, Botswana</sub> |
+| 171 | [Tinny Mosimanyana](https://github.com/tmosimanyana) <sub>&#64;tmosimanyana</sub> | **5** | 13 | <sub>Gaborone, Botswana</sub> |
 | 172 | [Bonolo K Nyoni](https://github.com/nbonolok) <sub>&#64;nbonolok</sub> | **5** | 8 | <sub>Botswana,Africa</sub> |
 | 173 | [Emmanuel Junior Sisimogang III](https://github.com/swae-afk-jay) <sub>&#64;swae-afk-jay</sub> | **5** | 8 | <sub>Gaborone, Botswana</sub> |
 | 174 | [Boago Obuseng](https://github.com/boago-bw) <sub>&#64;boago-bw</sub> | **5** | 7 | <sub>Gaborone, Botswana</sub> |
@@ -1669,12 +1669,12 @@
 | Gaborone | 510 | ████████ | #2 <a href="https://github.com/ramokhua">&#64;ramokhua</a> |
 | Gaborone Botswana | 27 | ▍ | #16 <a href="https://github.com/samKenpachi011">&#64;samKenpachi011</a> |
 | Palapye | 23 | ▍ | #8 <a href="https://github.com/Timbar09">&#64;Timbar09</a> |
-| Francistown | 19 | ▎ | #94 <a href="https://github.com/lesley-cyborg">&#64;lesley-cyborg</a> |
+| Francistown | 19 | ▎ | #93 <a href="https://github.com/lesley-cyborg">&#64;lesley-cyborg</a> |
 | Botswana Gaborone | 6 | ▏ | #298 <a href="https://github.com/nobeas">&#64;nobeas</a> |
 | Maun | 4 | ▏ | #17 <a href="https://github.com/WyvernPirate">&#64;WyvernPirate</a> |
 | Botswana 🇧🇼 | 4 | ▏ | #166 <a href="https://github.com/Todd366">&#64;Todd366</a> |
 | Mochudi | 4 | ▏ | #405 <a href="https://github.com/ThabangBW">&#64;ThabangBW</a> |
-| Serowe | 3 | ▏ | #96 <a href="https://github.com/Mr-Ketlhaetse">&#64;Mr-Ketlhaetse</a> |
+| Serowe | 3 | ▏ | #95 <a href="https://github.com/Mr-Ketlhaetse">&#64;Mr-Ketlhaetse</a> |
 | Botswana (BW) | 3 | ▏ | #724 <a href="https://github.com/dorakingsize">&#64;dorakingsize</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

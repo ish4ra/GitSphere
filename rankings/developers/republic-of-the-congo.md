@@ -647,59 +647,59 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/sancty007"><img src="https://avatars.githubusercontent.com/u/118308514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sancty007"><b>sanctifier Yaw-Mensah</b></a><br><sub>&#64;sancty007</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">88</td>
-<td><sub>Congo Brazzaville</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><a href="https://github.com/jessndaa"><img src="https://avatars.githubusercontent.com/u/32377496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jessndaa"><b>Jessy NDAYA</b></a><br><sub>&#64;jessndaa</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">48</td>
 <td><sub>Congo</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/Ngouabira"><img src="https://avatars.githubusercontent.com/u/31518046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ngouabira"><b>Valdy NGOUABIRA</b></a><br><sub>&#64;Ngouabira</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">30</td>
 <td><sub>Brazzaville</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Lockiihack"><img src="https://avatars.githubusercontent.com/u/53414324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lockiihack"><b>Lockii Hack</b></a><br><sub>&#64;Lockiihack</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">26</td>
 <td><sub>Congo</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">93</td>
 <td><a href="https://github.com/EtienneSelem"><img src="https://avatars.githubusercontent.com/u/100324689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EtienneSelem"><b>EtienneSelem</b></a><br><sub>&#64;EtienneSelem</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">21</td>
 <td><sub>Congo DR</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/robland"><img src="https://avatars.githubusercontent.com/u/30968655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robland"><b>Léon R.</b></a><br><sub>&#64;robland</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">16</td>
 <td><sub>Brazzaville, République du Congo</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/resalSJ"><img src="https://avatars.githubusercontent.com/u/26353349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/resalSJ"><b>resal243</b></a><br><sub>&#64;resalSJ</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">9</td>
 <td><sub>Democratic Republic Of Congo</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/chanahapa"><img src="https://avatars.githubusercontent.com/u/62605568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chanahapa"><b>Keveen Niongolo</b></a><br><sub>&#64;chanahapa</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">4</td>
 <td><sub>Pointe-Noire, Congo-Brazzaville</sub></td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/sancty007"><img src="https://avatars.githubusercontent.com/u/118308514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sancty007"><b>sanctifier Yaw-Mensah</b></a><br><sub>&#64;sancty007</sub></td>
+<td align="right"><b>7</b></td>
+<td align="right">88</td>
+<td><sub>Congo Brazzaville</sub></td>
 </tr>
 <tr>
 <td align="right">98</td>

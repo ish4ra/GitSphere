@@ -199,7 +199,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 22 | 🇧🇬 [Bulgaria](./bulgaria.md) | 🟢 100 | 252k | <sub>bobeff/open-source-games · ★ 19k</sub> |
 | 23 | 🇪🇪 [Estonia](./estonia.md) | 🟢 100 | 227k | <sub>AvaloniaUI/Avalonia · ★ 32k</sub> |
 | 24 | 🇸🇮 [Slovenia](./slovenia.md) | 🟢 100 | 216k | <sub>Niko1221/Strata · ★ 68k</sub> |
-| 25 | 🇭🇷 [Croatia](./croatia.md) | 🟢 100 | 213k | <sub>the-shop/mitnc · ★ 22k</sub> |
+| 25 | 🇭🇷 [Croatia](./croatia.md) | 🟢 100 | 214k | <sub>the-shop/mitnc · ★ 23k</sub> |
 | 26 | 🇱🇻 [Latvia](./latvia.md) | 🟢 100 | 185k | <sub>ColorlibHQ/AdminLTE · ★ 46k</sub> |
 | 27 | 🇭🇺 [Hungary](./hungary.md) | 🟢 100 | 184k | <sub>HelloZeroNet/ZeroNet · ★ 19k</sub> |
 | 28 | 🇲🇹 [Malta](./malta.md) | 🟢 100 | 170k | <sub>ripienaar/free-for-dev · ★ 146k</sub> |

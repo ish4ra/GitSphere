@@ -6,9 +6,9 @@
 "terms": {"count":144,"fingerprint":"144:8302be46"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Kazakhstan","kind":"users","queue":[{"metric":[0,0],"created":["2020-12-12T06:38:07Z","2022-02-23T13:47:01Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":["2019-09-30T23:29:12Z","2020-12-12T06:38:06Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-07T09:11:21Z","2019-09-30T23:29:11Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-07T09:11:20Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T18:22:41.050Z","stats":{"splits":38,"leaves":35,"pages":214}},
+"active": {"term":"Kazakhstan","kind":"users","queue":[{"metric":[0,0],"created":["2019-09-30T23:29:12Z","2020-12-12T06:38:06Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,0],"created":["2017-05-07T09:11:21Z","2019-09-30T23:29:11Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-07T09:11:20Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-12T18:22:41.050Z","stats":{"splits":38,"leaves":36,"pages":220}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":252,"pages":214,"accounts":9318},
+"stats": {"requests":258,"pages":220,"accounts":9575},
 "updatedAt": "2026-12-12T18:22:41.049Z"
 }
