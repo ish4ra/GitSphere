@@ -25,21 +25,21 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/jojoldu"><img src="https://avatars.githubusercontent.com/u/7760496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jojoldu"><b>DongUk Lee</b></a><br><sub>&#64;jojoldu</sub></td>
-<td align="right"><b>6,727</b></td>
+<td align="right"><b>6,726</b></td>
 <td align="right">231</td>
 <td><sub>Seoul</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/Yeachan-Heo"><img src="https://avatars.githubusercontent.com/u/54757707?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yeachan-Heo"><b>Bellman</b></a><br><sub>&#64;Yeachan-Heo</sub></td>
-<td align="right"><b>4,859</b></td>
+<td align="right"><b>4,861</b></td>
 <td align="right">73</td>
 <td><sub>Seoul</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/Gezine"><img src="https://avatars.githubusercontent.com/u/30000519?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gezine"><b>Gezine</b></a><br><sub>&#64;Gezine</sub></td>
-<td align="right"><b>4,606</b></td>
+<td align="right"><b>4,607</b></td>
 <td align="right">6</td>
 <td><sub>Seoul, South Korea</sub></td>
 </tr>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/code-yeongyu"><img src="https://avatars.githubusercontent.com/u/11153873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/code-yeongyu"><b>YeonGyu-Kim</b></a><br><sub>&#64;code-yeongyu</sub></td>
-<td align="right"><b>4,426</b></td>
+<td align="right"><b>4,430</b></td>
 <td align="right">217</td>
 <td><sub>Seoul</sub></td>
 </tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/hahwul"><img src="https://avatars.githubusercontent.com/u/13212227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hahwul"><b>hahwul</b></a><br><sub>&#64;hahwul</sub></td>
-<td align="right"><b>3,162</b></td>
+<td align="right"><b>3,161</b></td>
 <td align="right">234</td>
 <td><sub>Republic of Korea</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/trustin"><img src="https://avatars.githubusercontent.com/u/173918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trustin"><b>Trustin Lee</b></a><br><sub>&#64;trustin</sub></td>
-<td align="right"><b>2,985</b></td>
+<td align="right"><b>2,984</b></td>
 <td align="right">42</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -130,28 +130,28 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/mingrammer"><img src="https://avatars.githubusercontent.com/u/6178510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mingrammer"><b>MinJae Kwon</b></a><br><sub>&#64;mingrammer</sub></td>
-<td align="right"><b>2,413</b></td>
+<td align="right"><b>2,412</b></td>
 <td align="right">184</td>
 <td><sub>South Korea</sub></td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/milooy"><img src="https://avatars.githubusercontent.com/u/3839771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/milooy"><b>Yurim Jalynne Jin</b></a><br><sub>&#64;milooy</sub></td>
-<td align="right"><b>2,380</b></td>
+<td align="right"><b>2,379</b></td>
 <td align="right">131</td>
 <td><sub>Korea</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/samchon"><img src="https://avatars.githubusercontent.com/u/13158709?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samchon"><b>Jeongho Nam</b></a><br><sub>&#64;samchon</sub></td>
-<td align="right"><b>2,246</b></td>
+<td align="right"><b>2,245</b></td>
 <td align="right">222</td>
 <td><sub>Seoul, South Korea</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/zzsza"><img src="https://avatars.githubusercontent.com/u/18207755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zzsza"><b>Seong Yun Byeon</b></a><br><sub>&#64;zzsza</sub></td>
-<td align="right"><b>2,165</b></td>
+<td align="right"><b>2,164</b></td>
 <td align="right">30</td>
 <td><sub>Seoul, republic of korea</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/joshua1988"><img src="https://avatars.githubusercontent.com/u/3272748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joshua1988"><b>Captain Pangyo</b></a><br><sub>&#64;joshua1988</sub></td>
-<td align="right"><b>1,720</b></td>
+<td align="right"><b>1,719</b></td>
 <td align="right">130</td>
 <td><sub>South Korea</sub></td>
 </tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/deep-diver"><img src="https://avatars.githubusercontent.com/u/26025527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deep-diver"><b>Chansung Park</b></a><br><sub>&#64;deep-diver</sub></td>
-<td align="right"><b>1,583</b></td>
+<td align="right"><b>1,584</b></td>
 <td align="right">267</td>
 <td><sub>South Korea</sub></td>
 </tr>

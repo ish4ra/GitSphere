@@ -39,21 +39,21 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/cusspvz"><img src="https://avatars.githubusercontent.com/u/3604053?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cusspvz"><b>José Moreira</b></a><br><sub>&#64;cusspvz</sub></td>
-<td align="right"><b>8,338</b></td>
+<td align="right"><b>8,339</b></td>
 <td align="right">173</td>
 <td><sub>Póvoa de Varzim, Porto, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/crnacura"><img src="https://avatars.githubusercontent.com/u/1044196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crnacura"><b>Manoela Ilic</b></a><br><sub>&#64;crnacura</sub></td>
-<td align="right"><b>7,162</b></td>
+<td align="right"><b>7,163</b></td>
 <td align="right">13</td>
 <td><sub>Portimão, Portugal</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/kulikov-dev"><img src="https://avatars.githubusercontent.com/u/40471760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kulikov-dev"><b>kulikov-dev</b></a><br><sub>&#64;kulikov-dev</sub></td>
-<td align="right"><b>5,053</b></td>
+<td align="right"><b>5,049</b></td>
 <td align="right">30</td>
 <td><sub>Setubal</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/nelsonic"><img src="https://avatars.githubusercontent.com/u/194400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nelsonic"><b>Nelson</b></a><br><sub>&#64;nelsonic</sub></td>
-<td align="right"><b>3,426</b></td>
+<td align="right"><b>3,424</b></td>
 <td align="right">319</td>
 <td><sub>Braga, Portugal</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/r00t-3xp10it"><img src="https://avatars.githubusercontent.com/u/23490060?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r00t-3xp10it"><b>pedro ubuntu</b></a><br><sub>&#64;r00t-3xp10it</sub></td>
-<td align="right"><b>2,284</b></td>
+<td align="right"><b>2,283</b></td>
 <td align="right">46</td>
 <td><sub>Lisbon - portugal</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/SimCoderYoutube"><img src="https://avatars.githubusercontent.com/u/30011307?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimCoderYoutube"><b>SimCoder</b></a><br><sub>&#64;SimCoderYoutube</sub></td>
-<td align="right"><b>1,837</b></td>
+<td align="right"><b>1,838</b></td>
 <td align="right">15</td>
 <td><sub>Porto, Portugal</sub></td>
 </tr>

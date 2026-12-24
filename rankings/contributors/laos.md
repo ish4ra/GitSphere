@@ -982,9 +982,9 @@
 | 146 | [PHENG](https://github.com/rampheng27-byte) <sub>&#64;rampheng27-byte</sub> | **10** | 2 | 1 | 1 | 1 |
 | 147 | [sneaker30.net](https://github.com/sneaker30) <sub>&#64;sneaker30</sub> | **10** | 0 | 0 | 0 | 1 |
 | 148 | [JFallenArch](https://github.com/JFallenArch) <sub>&#64;JFallenArch</sub> | **9** | 7 | 0 | 0 | 1 |
-| 149 | [Dr. Lonewolf](https://github.com/Manophab-L) <sub>&#64;Manophab-L</sub> | **9** | 7 | 0 | 0 | 0 |
-| 150 | [ALO Technology Group](https://github.com/ALO-TECHNOLOGY-GROUP) <sub>&#64;ALO-TECHNOLOGY-GROUP</sub> | **9** | 7 | 0 | 0 | 0 |
-| 151 | [LMV](https://github.com/lmvnaturalherbs-creator) <sub>&#64;lmvnaturalherbs-creator</sub> | **9** | 7 | 0 | 0 | 0 |
+| 149 | [ALO Technology Group](https://github.com/ALO-TECHNOLOGY-GROUP) <sub>&#64;ALO-TECHNOLOGY-GROUP</sub> | **9** | 7 | 0 | 0 | 0 |
+| 150 | [LMV](https://github.com/lmvnaturalherbs-creator) <sub>&#64;lmvnaturalherbs-creator</sub> | **9** | 7 | 0 | 0 | 0 |
+| 151 | [Dr. Lonewolf](https://github.com/Manophab-L) <sub>&#64;Manophab-L</sub> | **9** | 7 | 0 | 0 | 0 |
 | 152 | [mef&#95;llq](https://github.com/ttlynotamef) <sub>&#64;ttlynotamef</sub> | **9** | 7 | 0 | 0 | 0 |
 | 153 | [Olay Thor](https://github.com/olethor14-rgb) <sub>&#64;olethor14-rgb</sub> | **9** | 2 | 1 | 0 | 3 |
 | 154 | [Maxdevlao](https://github.com/Maxdevlao) <sub>&#64;Maxdevlao</sub> | **9** | 1 | 0 | 0 | 0 |
@@ -1017,8 +1017,8 @@
 | 181 | [Aphisit Inthongxay](https://github.com/Dragonslayer-beer) <sub>&#64;Dragonslayer-beer</sub> | **4** | 4 | 0 | 0 | 0 |
 | 182 | [Kaizokage](https://github.com/k4izokage) <sub>&#64;k4izokage</sub> | **4** | 3 | 0 | 0 | 0 |
 | 183 | [Pavel Sokolov](https://github.com/ComradePashka) <sub>&#64;ComradePashka</sub> | **4** | 3 | 0 | 0 | 0 |
-| 184 | [Laoitdev Open](https://github.com/LaoitdevOpen) <sub>&#64;LaoitdevOpen</sub> | **4** | 3 | 0 | 0 | 0 |
-| 185 | [Korivsed YOTSAIY](https://github.com/korvised) <sub>&#64;korvised</sub> | **4** | 3 | 0 | 0 | 0 |
+| 184 | [Korivsed YOTSAIY](https://github.com/korvised) <sub>&#64;korvised</sub> | **4** | 3 | 0 | 0 | 0 |
+| 185 | [Laoitdev Open](https://github.com/LaoitdevOpen) <sub>&#64;LaoitdevOpen</sub> | **4** | 3 | 0 | 0 | 0 |
 | 186 | [Jime](https://github.com/jime4455) <sub>&#64;jime4455</sub> | **4** | 3 | 0 | 0 | 0 |
 | 187 | [Bridge Mekong](https://github.com/bridgemekong) <sub>&#64;bridgemekong</sub> | **4** | 3 | 0 | 0 | 0 |
 | 188 | [Seng](https://github.com/Seng555) <sub>&#64;Seng555</sub> | **4** | 2 | 0 | 0 | 0 |
@@ -1069,8 +1069,8 @@
 | 233 | [Dethsavanh Souliya](https://github.com/verak7rx8qk) <sub>&#64;verak7rx8qk</sub> | **2** | 0 | 0 | 0 | 0 |
 | 234 | [LeoDesu](https://github.com/LeoDesu) <sub>&#64;LeoDesu</sub> | **1** | 1 | 0 | 0 | 0 |
 | 235 | [Meng Moua✅](https://github.com/Meng221) <sub>&#64;Meng221</sub> | **1** | 1 | 0 | 0 | 0 |
-| 236 | [Aphisit Rasphong](https://github.com/Aekzy) <sub>&#64;Aekzy</sub> | **1** | 1 | 0 | 0 | 0 |
-| 237 | [Phumvilay383828](https://github.com/Phumvilay383828) <sub>&#64;Phumvilay383828</sub> | **1** | 1 | 0 | 0 | 0 |
+| 236 | [Phumvilay383828](https://github.com/Phumvilay383828) <sub>&#64;Phumvilay383828</sub> | **1** | 1 | 0 | 0 | 0 |
+| 237 | [Aphisit Rasphong](https://github.com/Aekzy) <sub>&#64;Aekzy</sub> | **1** | 1 | 0 | 0 | 0 |
 | 238 | [Sengxay Xayachack](https://github.com/frankxayachack) <sub>&#64;frankxayachack</sub> | **1** | 0 | 0 | 0 | 0 |
 | 239 | [ASIP KKT](https://github.com/SipVoidmnt) <sub>&#64;SipVoidmnt</sub> | **1** | 0 | 0 | 0 | 0 |
 | 240 | [Glaurung Silvermist](https://github.com/glaurungsilvermist) <sub>&#64;glaurungsilvermist</sub> | **1** | 0 | 0 | 0 | 0 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 817</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,14 +25,14 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/COUNTRY-HUMANS"><img src="https://avatars.githubusercontent.com/u/191070696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/COUNTRY-HUMANS"><b>⎯ EVELEEN.⠀⭐</b></a><br><sub>&#64;COUNTRY-HUMANS</sub></td>
-<td align="right"><b>6,386</b></td>
+<td align="right"><b>6,391</b></td>
 <td align="right">16</td>
 <td><sub>──★ ˙☀ SAFE SERV ONLY, my tree or island(rarely…</sub></td>
 </tr>
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jh3y"><img src="https://avatars.githubusercontent.com/u/842246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jh3y"><b>Jhey Tompkins</b></a><br><sub>&#64;jh3y</sub></td>
-<td align="right"><b>3,463</b></td>
+<td align="right"><b>3,467</b></td>
 <td align="right">145</td>
 <td><sub>Null Island</sub></td>
 </tr>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/birkir"><img src="https://avatars.githubusercontent.com/u/180773?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/birkir"><b>Birkir Gudjonsson</b></a><br><sub>&#64;birkir</sub></td>
-<td align="right"><b>452</b></td>
+<td align="right"><b>451</b></td>
 <td align="right">83</td>
 <td><sub>Reykjavík, Iceland</sub></td>
 </tr>
@@ -1528,10 +1528,10 @@
 | 870 | [Magnus Thor Torfason](https://github.com/torfason) <sub>&#64;torfason</sub> | **7** | 34 | <sub>Iceland</sub> |
 | 871 | [val veirs](https://github.com/veirs) <sub>&#64;veirs</sub> | **7** | 32 | <sub>San Juan Island, WA</sub> |
 | 872 | [TheHu](https://github.com/shannonwho) <sub>&#64;shannonwho</sub> | **7** | 30 | <sub>Iceland</sub> |
-| 873 | [Svavar Páll Guðgeirsson](https://github.com/Svavar16) <sub>&#64;Svavar16</sub> | **7** | 26 | <sub>Iceland</sub> |
-| 874 | [Sæþór Hallgrímsson](https://github.com/saethor) <sub>&#64;saethor</sub> | **7** | 25 | <sub>Iceland</sub> |
-| 875 | [Auðunn](https://github.com/audunn) <sub>&#64;audunn</sub> | **7** | 23 | <sub>Iceland</sub> |
-| 876 | [Bragi Bergþórsson](https://github.com/bragur) <sub>&#64;bragur</sub> | **7** | 23 | <sub>Iceland</sub> |
+| 873 | [Sæþór Hallgrímsson](https://github.com/saethor) <sub>&#64;saethor</sub> | **7** | 25 | <sub>Iceland</sub> |
+| 874 | [Auðunn](https://github.com/audunn) <sub>&#64;audunn</sub> | **7** | 23 | <sub>Iceland</sub> |
+| 875 | [Bragi Bergþórsson](https://github.com/bragur) <sub>&#64;bragur</sub> | **7** | 23 | <sub>Iceland</sub> |
+| 876 | [Svavar Páll Guðgeirsson](https://github.com/Svavar16) <sub>&#64;Svavar16</sub> | **7** | 23 | <sub>Iceland</sub> |
 | 877 | [Andri Bergsson](https://github.com/andribergs) <sub>&#64;andribergs</sub> | **7** | 21 | <sub>Reykjavík, Iceland</sub> |
 | 878 | [arnargisla](https://github.com/arnargisla) <sub>&#64;arnargisla</sub> | **7** | 21 | <sub>Iceland</sub> |
 | 879 | [Nicanor Gutierrez](https://github.com/kanor1306) <sub>&#64;kanor1306</sub> | **7** | 21 | <sub>Reykjavík, Iceland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,318 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,334 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 2 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

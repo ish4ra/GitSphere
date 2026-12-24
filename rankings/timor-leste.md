@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;492 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;493 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TL.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/Noro18.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Noro18/linux-ricing-dotfiles"><b>Noro18/linux-ricing-dotfiles</b></a></td>
-<td align="right"><b>90</b></td>
+<td align="right"><b>91</b></td>
 <td align="right">2</td>
 <td>CSS</td>
 </tr>
@@ -739,7 +739,7 @@
 | PHP | 7 | ███ | 18 | #5 <a href="https://github.com/xfitu/adfsfederationPHPweb">xfitu/adfsfederationPHPweb</a> |
 | Jupyter Notebook | 6 | ██▌ | 15 | #11 <a href="https://github.com/sergiojosevalente/FinalProject-gait-cycle-detection-algorithm">sergiojosevalente/FinalProject-gait-cyc…</a> |
 | JavaScript | 6 | ██▌ | 8 | #27 <a href="https://github.com/timorleste/raster-surface-overlay-vector-map">timorleste/raster-surface-overlay-vecto…</a> |
-| CSS | 5 | ██▏ | 96 | #2 <a href="https://github.com/Noro18/linux-ricing-dotfiles">Noro18/linux-ricing-dotfiles</a> |
+| CSS | 5 | ██▏ | 97 | #2 <a href="https://github.com/Noro18/linux-ricing-dotfiles">Noro18/linux-ricing-dotfiles</a> |
 | Java | 5 | ██▏ | 37 | #4 <a href="https://github.com/zemalay/biblioteca">zemalay/biblioteca</a> |
 | Kotlin | 3 | █▎ | 10 | #7 <a href="https://github.com/Noro18/CakeOrder">Noro18/CakeOrder</a> |
 | Shell | 3 | █▎ | 5 | #14 <a href="https://github.com/abindacarmo/dotfiles-i3">abindacarmo/dotfiles-i3</a> |

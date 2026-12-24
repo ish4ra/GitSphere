@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>17 Dec 2025</b> to <b>17 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>24 Dec 2025</b> to <b>24 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/stojan211287"><img src="https://avatars.githubusercontent.com/u/8721496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stojan211287"><b>Stan Jardani</b></a><br><sub>&#64;stojan211287 · 14 followers</sub></td>
-<td align="right"><b>917</b></td>
-<td align="right">497</td>
-<td align="right">419</td>
+<td align="right"><b>9,508</b></td>
+<td align="right">6,203</td>
+<td align="right">3,304</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -982,7 +982,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Stan Jardani](https://github.com/stojan211287) <sub>&#64;stojan211287</sub> | **419** | #1 |
+| 🥇 | [Stan Jardani](https://github.com/stojan211287) <sub>&#64;stojan211287</sub> | **3,304** | #1 |
 | 🥈 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **88** | #6 |
 | 🥉 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **69** | #3 |
 | 4 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **61** | #10 |

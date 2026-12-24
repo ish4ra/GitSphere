@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 843</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 848</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mbahomaid"><img src="https://avatars.githubusercontent.com/u/178747862?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbahomaid"><b>Mustafa Bahomaid</b></a><br><sub>&#64;mbahomaid</sub></td>
-<td align="right"><b>7,492</b></td>
+<td align="right"><b>7,486</b></td>
 <td align="right">75</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -1384,12 +1384,12 @@
 | 734 | [Ammar Alakhali](https://github.com/Ammar-IT7) <sub>&#64;Ammar-IT7</sub> | **4** | 8 | <sub>Yemen</sub> |
 | 735 | [Hajer Almatari](https://github.com/HajerAlmatari) <sub>&#64;HajerAlmatari</sub> | **4** | 8 | <sub>Yemen</sub> |
 | 736 | [Ibrahim Al-joary](https://github.com/Ibrahim-Aljoary) <sub>&#64;Ibrahim-Aljoary</sub> | **4** | 8 | <sub>Thamar,Yemen</sub> |
-| 737 | [Mohammed Balaswad](https://github.com/Mohammed-Balaswad) <sub>&#64;Mohammed-Balaswad</sub> | **4** | 8 | <sub>Yemen</sub> |
-| 738 | [Saed Bin Hajeb](https://github.com/mrsaedsadi) <sub>&#64;mrsaedsadi</sub> | **4** | 8 | <sub>Yemen</sub> |
-| 739 | [Wael-Almuntaser](https://github.com/Wael-Almuntaser) <sub>&#64;Wael-Almuntaser</sub> | **4** | 8 | <sub>Yemen - Sana&#39;a</sub> |
-| 740 | [Hamdi Al-Roene](https://github.com/hamde33) <sub>&#64;hamde33</sub> | **4** | 7 | <sub>Sofan Street, Yemen</sub> |
-| 741 | [Ibrahim Bin Salem](https://github.com/ibrahimbinsalem) <sub>&#64;ibrahimbinsalem</sub> | **4** | 7 | <sub>Yemen Al-Mukalla</sub> |
-| 742 | [Mohammed Aljawfi](https://github.com/maljawfi) <sub>&#64;maljawfi</sub> | **4** | 7 | <sub>Yemen</sub> |
+| 737 | [Mohammed Aljawfi](https://github.com/maljawfi) <sub>&#64;maljawfi</sub> | **4** | 8 | <sub>Yemen</sub> |
+| 738 | [Mohammed Balaswad](https://github.com/Mohammed-Balaswad) <sub>&#64;Mohammed-Balaswad</sub> | **4** | 8 | <sub>Yemen</sub> |
+| 739 | [Saed Bin Hajeb](https://github.com/mrsaedsadi) <sub>&#64;mrsaedsadi</sub> | **4** | 8 | <sub>Yemen</sub> |
+| 740 | [Wael-Almuntaser](https://github.com/Wael-Almuntaser) <sub>&#64;Wael-Almuntaser</sub> | **4** | 8 | <sub>Yemen - Sana&#39;a</sub> |
+| 741 | [Hamdi Al-Roene](https://github.com/hamde33) <sub>&#64;hamde33</sub> | **4** | 7 | <sub>Sofan Street, Yemen</sub> |
+| 742 | [Ibrahim Bin Salem](https://github.com/ibrahimbinsalem) <sub>&#64;ibrahimbinsalem</sub> | **4** | 7 | <sub>Yemen Al-Mukalla</sub> |
 | 743 | [ZeiadAlariqi](https://github.com/Zeiad-Web) <sub>&#64;Zeiad-Web</sub> | **4** | 7 | <sub>Yemen</sub> |
 | 744 | [dhia aldeen qais almahdi](https://github.com/dhia1212) <sub>&#64;dhia1212</sub> | **4** | 6 | <sub>yemen sana</sub> |
 | 745 | [Ismail albriki](https://github.com/ismailalbriki) <sub>&#64;ismailalbriki</sub> | **4** | 6 | <sub>Yemen</sub> |

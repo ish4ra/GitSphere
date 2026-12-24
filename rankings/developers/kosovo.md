@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 685</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 686</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/vjanz"><img src="https://avatars.githubusercontent.com/u/25842655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjanz"><b>Valon Januzaj</b></a><br><sub>&#64;vjanz</sub></td>
-<td align="right"><b>8,978</b></td>
+<td align="right"><b>8,973</b></td>
 <td align="right">20</td>
 <td><sub>Prishtina, Kosovo</sub></td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/bashkimhashani"><img src="https://avatars.githubusercontent.com/u/149383216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashkimhashani"><b>Bashkim</b></a><br><sub>&#64;bashkimhashani</sub></td>
 <td align="right"><b>22</b></td>
-<td align="right">11</td>
+<td align="right">6</td>
 <td><sub>Kosovo/Kamenice</sub></td>
 </tr>
 <tr>

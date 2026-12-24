@@ -808,7 +808,7 @@
 | 174 | [Lesly Zerna](https://github.com/leslysandra) <sub>&#64;leslysandra</sub> | **102** | 54 | <sub>Chile</sub> |
 | 175 | [Andrés Ibáñez Ulloa](https://github.com/abdulaba) <sub>&#64;abdulaba</sub> | **101** | 144 | <sub>Chile</sub> |
 | 176 | [David A. Ponce Rivera](https://github.com/poncedavid) <sub>&#64;poncedavid</sub> | **101** | 51 | <sub>Santiago de Chile</sub> |
-| 177 | [Yerko Ortiz](https://github.com/yerkortiz) <sub>&#64;yerkortiz</sub> | **101** | 11 | <sub>Chile</sub> |
+| 177 | [Yerko Ortiz](https://github.com/yerkortiz) <sub>&#64;yerkortiz</sub> | **101** | 10 | <sub>Chile</sub> |
 | 178 | [Miguel Higuera](https://github.com/MiguelHigueraDev) <sub>&#64;MiguelHigueraDev</sub> | **100** | 71 | <sub>Los Ángeles, Biobío, Chile</sub> |
 | 179 | [Fernando](https://github.com/fernandosmither) <sub>&#64;fernandosmither</sub> | **100** | 53 | <sub>Santiago, Chile</sub> |
 | 180 | [Tere Gonzalez](https://github.com/teregonzalez) <sub>&#64;teregonzalez</sub> | **100** | 29 | <sub>Santiago, Chile</sub> |

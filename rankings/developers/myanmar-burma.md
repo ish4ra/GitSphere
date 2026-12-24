@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1346,7 +1346,7 @@
 | 696 | [MinThiha](https://github.com/minthiha-ai) <sub>&#64;minthiha-ai</sub> | **10** | 51 | <sub>Yangon, Myanmar</sub> |
 | 697 | [Khaing Myo Zaw](https://github.com/khaingmyozaw) <sub>&#64;khaingmyozaw</sub> | **10** | 49 | <sub>Yangon</sub> |
 | 698 | [Wai Yan Latt](https://github.com/WaiYanLatt) <sub>&#64;WaiYanLatt</sub> | **10** | 48 | <sub>Yangon,Myanmar</sub> |
-| 699 | [Phone Waiyam Hein](https://github.com/pwhb) <sub>&#64;pwhb</sub> | **10** | 40 | <sub>Yangon</sub> |
+| 699 | [Phone Waiyam Hein](https://github.com/pwhb) <sub>&#64;pwhb</sub> | **10** | 41 | <sub>Yangon</sub> |
 | 700 | [hako &#64;Saimon](https://github.com/mghako) <sub>&#64;mghako</sub> | **10** | 37 | <sub>yangon, myanmar</sub> |
 | 701 | [Han Win Aung](https://github.com/Han-WA) <sub>&#64;Han-WA</sub> | **10** | 36 | <sub>Yangon</sub> |
 | 702 | [Yan Linn Aung](https://github.com/yladev) <sub>&#64;yladev</sub> | **10** | 36 | <sub>Yangon, Myanmar</sub> |

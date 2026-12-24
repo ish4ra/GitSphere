@@ -386,10 +386,10 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/franckyessouba-ai"><img src="https://avatars.githubusercontent.com/u/228495284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franckyessouba-ai"><b>franckyessouba-ai</b></a><br><sub>&#64;franckyessouba-ai · 0 followers</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">52</td>
-<td align="right">0</td>
+<td><a href="https://github.com/MKLS237"><img src="https://avatars.githubusercontent.com/u/183667958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKLS237"><b>MKLS237</b></a><br><sub>&#64;MKLS237 · 2 followers</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">46</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -431,19 +431,19 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/MKLS237"><img src="https://avatars.githubusercontent.com/u/183667958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKLS237"><b>MKLS237</b></a><br><sub>&#64;MKLS237 · 2 followers</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">43</td>
+<td><a href="https://github.com/Orphee19"><img src="https://avatars.githubusercontent.com/u/109224418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orphee19"><b>orphee NGOUESSI</b></a><br><sub>&#64;Orphee19 · 1 followers</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">42</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/Orphee19"><img src="https://avatars.githubusercontent.com/u/109224418?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orphee19"><b>orphee NGOUESSI</b></a><br><sub>&#64;Orphee19 · 1 followers</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">42</td>
-<td align="right">5</td>
+<td><a href="https://github.com/franckyessouba-ai"><img src="https://avatars.githubusercontent.com/u/228495284?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/franckyessouba-ai"><b>franckyessouba-ai</b></a><br><sub>&#64;franckyessouba-ai · 0 followers</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">45</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -539,15 +539,6 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/OLYMP3W"><img src="https://avatars.githubusercontent.com/u/202632139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OLYMP3W"><b>Olympe</b></a><br><sub>&#64;OLYMP3W · 5 followers</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">32</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/Lebonheur2370"><img src="https://avatars.githubusercontent.com/u/127909254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lebonheur2370"><b>BAMBO Le Bonheur</b></a><br><sub>&#64;Lebonheur2370 · 5 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">19</td>
@@ -556,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/victoria-ngoussi"><img src="https://avatars.githubusercontent.com/u/301062080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/victoria-ngoussi"><b>Victoria Ngoussi</b></a><br><sub>&#64;victoria-ngoussi · 0 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">24</td>
@@ -565,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Edenchris10"><img src="https://avatars.githubusercontent.com/u/151223516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Edenchris10"><b>MBORI BRANDON</b></a><br><sub>&#64;Edenchris10 · 1 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">21</td>
@@ -574,11 +565,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Kiranorules"><img src="https://avatars.githubusercontent.com/u/42149186?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kiranorules"><b>Krakenkira</b></a><br><sub>&#64;Kiranorules · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">19</td>
 <td align="right">4</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/OLYMP3W"><img src="https://avatars.githubusercontent.com/u/202632139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OLYMP3W"><b>Olympe</b></a><br><sub>&#64;OLYMP3W · 5 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">23</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

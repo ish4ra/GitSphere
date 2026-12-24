@@ -6,9 +6,9 @@
 "terms": {"count":171,"fingerprint":"171:c7206721"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Italy","kind":"users","queue":[{"metric":[6,7],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:02:34.034Z","stats":{"splits":39,"leaves":38,"pages":279}},
+"active": {"term":"Italy","kind":"users","queue":[{"metric":[7,7],"created":["2017-04-27T13:31:18Z","2026-11-23T03:02:34Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[7,7],"created":["2007-10-01T00:00:00Z","2017-04-27T13:31:17Z"],"cursor":null,"page":1},{"metric":[6,6],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T03:02:34.034Z","stats":{"splits":41,"leaves":38,"pages":283}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":318,"pages":279,"accounts":12689},
+"stats": {"requests":324,"pages":283,"accounts":12889},
 "updatedAt": "2026-11-23T03:02:34.034Z"
 }

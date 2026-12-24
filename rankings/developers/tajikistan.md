@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 656</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 657</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1461,10 +1461,10 @@
 | 803 | [Rustam Nortadzhiev](https://github.com/nortadzhiev-rustam) <sub>&#64;nortadzhiev-rustam</sub> | **0** | 33 | <sub>Dushanbe</sub> |
 | 804 | [Farzod Somoni](https://github.com/somoni69) <sub>&#64;somoni69</sub> | **0** | 29 | <sub>Tajikistan, Dushanbe</sub> |
 | 805 | [Don Ho](https://github.com/GPTurbo) <sub>&#64;GPTurbo</sub> | **0** | 27 | <sub>Tajikistan</sub> |
-| 806 | [hafizi](https://github.com/anvarhafizi) <sub>&#64;anvarhafizi</sub> | **0** | 25 | <sub>Dushanbe</sub> |
-| 807 | [vvewrix](https://github.com/Magasah) <sub>&#64;Magasah</sub> | **0** | 25 | <sub>Tajikistan</sub> |
-| 808 | [yahyokhoja](https://github.com/yahyokhoja) <sub>&#64;yahyokhoja</sub> | **0** | 25 | <sub>tajikistan</sub> |
-| 809 | [Jeondilnoza](https://github.com/idilnozairgasheva06-svg) <sub>&#64;idilnozairgasheva06-svg</sub> | **0** | 24 | <sub>Dushanbe</sub> |
+| 806 | [Jeondilnoza](https://github.com/idilnozairgasheva06-svg) <sub>&#64;idilnozairgasheva06-svg</sub> | **0** | 27 | <sub>Dushanbe</sub> |
+| 807 | [hafizi](https://github.com/anvarhafizi) <sub>&#64;anvarhafizi</sub> | **0** | 25 | <sub>Dushanbe</sub> |
+| 808 | [vvewrix](https://github.com/Magasah) <sub>&#64;Magasah</sub> | **0** | 25 | <sub>Tajikistan</sub> |
+| 809 | [yahyokhoja](https://github.com/yahyokhoja) <sub>&#64;yahyokhoja</sub> | **0** | 25 | <sub>tajikistan</sub> |
 | 810 | [Alijon](https://github.com/alert3002) <sub>&#64;alert3002</sub> | **0** | 21 | <sub>Tajikistan</sub> |
 | 811 | [Safarzoda Yusuf](https://github.com/nmmm24052-hash) <sub>&#64;nmmm24052-hash</sub> | **0** | 18 | <sub>Tajikistan</sub> |
 | 812 | [Drcx&#95;Dev](https://github.com/Drcx-Dev) <sub>&#64;Drcx-Dev</sub> | **0** | 16 | <sub>Tajikistan,Dushanbe</sub> |

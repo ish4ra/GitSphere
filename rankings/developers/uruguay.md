@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 810</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -910,7 +910,7 @@
 | 268 | [Hugo Gomez](https://github.com/Lunerio) <sub>&#64;Lunerio</sub> | **32** | 2 | <sub>Montevideo, Uruguay</sub> |
 | 269 | [Romina Carbajal](https://github.com/RCarbajal12) <sub>&#64;RCarbajal12</sub> | **32** | 1 | <sub>Canelones, Uruguay</sub> |
 | 270 | [Cyan Ogilvie](https://github.com/cyanogilvie) <sub>&#64;cyanogilvie</sub> | **31** | 87 | <sub>Uruguay</sub> |
-| 271 | [Victor Silva](https://github.com/vmsilvamolina) <sub>&#64;vmsilvamolina</sub> | **31** | 50 | <sub>Montevideo, Uruguay</sub> |
+| 271 | [Victor Silva](https://github.com/vmsilvamolina) <sub>&#64;vmsilvamolina</sub> | **31** | 51 | <sub>Montevideo, Uruguay</sub> |
 | 272 | [Marcelo Arbiza](https://github.com/Marceloarbiza) <sub>&#64;Marceloarbiza</sub> | **31** | 42 | <sub>Montevideo, Uruguay</sub> |
 | 273 | [Gianfranco Zas](https://github.com/snmgian) <sub>&#64;snmgian</sub> | **31** | 42 | <sub>MVD Uruguay</sub> |
 | 274 | [Damián Arrillaga](https://github.com/darrillaga) <sub>&#64;darrillaga</sub> | **31** | 41 | <sub>Montevideo, Uruguay</sub> |

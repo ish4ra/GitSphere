@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ChenYilong"><img src="https://avatars.githubusercontent.com/u/2911921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ChenYilong"><b>ChenYilong</b></a><br><sub>&#64;ChenYilong</sub></td>
-<td align="right"><b>8,554</b></td>
+<td align="right"><b>8,555</b></td>
 <td align="right">39</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/RichardLitt"><img src="https://avatars.githubusercontent.com/u/910753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RichardLitt"><b>Richard Littauer</b></a><br><sub>&#64;RichardLitt</sub></td>
-<td align="right"><b>3,554</b></td>
+<td align="right"><b>3,557</b></td>
 <td align="right">817</td>
 <td><sub>Pōneke Wellington, Aotearoa New Zealand</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/sophiajt"><img src="https://avatars.githubusercontent.com/u/547158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sophiajt"><b>Sophia J. Turner</b></a><br><sub>&#64;sophiajt</sub></td>
-<td align="right"><b>1,591</b></td>
+<td align="right"><b>1,592</b></td>
 <td align="right">127</td>
 <td><sub>New Zealand</sub></td>
 </tr>

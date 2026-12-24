@@ -748,11 +748,11 @@
 | 114 | [Dieudonné Nkuna Obiang](https://github.com/dnkuna) <sub>&#64;dnkuna</sub> | **2** | 6 | <sub>Gabon, Libreville</sub> |
 | 115 | [Maximus](https://github.com/maximus196) <sub>&#64;maximus196</sub> | **2** | 6 | <sub>Gabon</sub> |
 | 116 | [MOUSSOUNDA MOUANDA Daniela](https://github.com/daniela-MOUANDA) <sub>&#64;daniela-MOUANDA</sub> | **2** | 4 | <sub>Gabon</sub> |
-| 117 | [Gustave YODA](https://github.com/Negus101) <sub>&#64;Negus101</sub> | **2** | 4 | <sub>Gabon</sub> |
-| 118 | [Emerone Power](https://github.com/EmeronePower) <sub>&#64;EmeronePower</sub> | **2** | 3 | <sub>Libreville, Gabon</sub> |
-| 119 | [ibs-projects](https://github.com/ibs-projets) <sub>&#64;ibs-projets</sub> | **2** | 3 | <sub>IAI Gabon</sub> |
-| 120 | [Michel NGWA AYI](https://github.com/Kezayi) <sub>&#64;Kezayi</sub> | **2** | 3 | <sub>Akanda - Libreville - Gabon</sub> |
-| 121 | [MKLS237](https://github.com/MKLS237) <sub>&#64;MKLS237</sub> | **2** | 3 | <sub>Gabon</sub> |
+| 117 | [MKLS237](https://github.com/MKLS237) <sub>&#64;MKLS237</sub> | **2** | 4 | <sub>Gabon</sub> |
+| 118 | [Gustave YODA](https://github.com/Negus101) <sub>&#64;Negus101</sub> | **2** | 4 | <sub>Gabon</sub> |
+| 119 | [Emerone Power](https://github.com/EmeronePower) <sub>&#64;EmeronePower</sub> | **2** | 3 | <sub>Libreville, Gabon</sub> |
+| 120 | [ibs-projects](https://github.com/ibs-projets) <sub>&#64;ibs-projets</sub> | **2** | 3 | <sub>IAI Gabon</sub> |
+| 121 | [Michel NGWA AYI](https://github.com/Kezayi) <sub>&#64;Kezayi</sub> | **2** | 3 | <sub>Akanda - Libreville - Gabon</sub> |
 | 122 | [étudiant en développement](https://github.com/felixpmb) <sub>&#64;felixpmb</sub> | **2** | 2 | <sub>gabon</sub> |
 | 123 | [Ahmed Sekou SOUARE](https://github.com/kiabasekou) <sub>&#64;kiabasekou</sub> | **2** | 2 | <sub>Libreville, Gabon</sub> |
 | 124 | [fadel ali tofiely](https://github.com/scorp7ion) <sub>&#64;scorp7ion</sub> | **2** | 2 | <sub>Gabon / Port-Gentil</sub> |

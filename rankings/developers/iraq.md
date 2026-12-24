@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/sajjad-salam"><img src="https://avatars.githubusercontent.com/u/110976991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sajjad-salam"><b>sajjad&#95;salam</b></a><br><sub>&#64;sajjad-salam</sub></td>
-<td align="right"><b>2,996</b></td>
+<td align="right"><b>2,991</b></td>
 <td align="right">76</td>
 <td><sub>iraq-baghdad</sub></td>
 </tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/0x0face"><img src="https://avatars.githubusercontent.com/u/94797834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x0face"><b>banna</b></a><br><sub>&#64;0x0face</sub></td>
-<td align="right"><b>99</b></td>
+<td align="right"><b>100</b></td>
 <td align="right">2</td>
 <td><sub>Iraq - Kurdistan - Erbil</sub></td>
 </tr>
@@ -1470,7 +1470,7 @@
 | 812 | [Omar Hamad](https://github.com/oeh77) <sub>&#64;oeh77</sub> | **7** | 131 | <sub>Iraq</sub> |
 | 813 | [Mohammed Alrushdy](https://github.com/rushdy87) <sub>&#64;rushdy87</sub> | **7** | 112 | <sub>Iraq</sub> |
 | 814 | [Nada ✨](https://github.com/Nada-235) <sub>&#64;Nada-235</sub> | **7** | 92 | <sub>Baghdad, Iraq</sub> |
-| 815 | [Hussain Abbas](https://github.com/Hussain7Abbas) <sub>&#64;Hussain7Abbas</sub> | **7** | 48 | <sub>Iraq - Baghdad</sub> |
+| 815 | [Hussain Abbas](https://github.com/Hussain7Abbas) <sub>&#64;Hussain7Abbas</sub> | **7** | 49 | <sub>Iraq - Baghdad</sub> |
 | 816 | [Ahmed Nadhim](https://github.com/AhmedNazem) <sub>&#64;AhmedNazem</sub> | **7** | 47 | <sub>Iraq-Anbar</sub> |
 | 817 | [Mohammed Younis](https://github.com/MohammaedAlani) <sub>&#64;MohammaedAlani</sub> | **7** | 46 | <sub>Baghdad, Iraq</sub> |
 | 818 | [MahmoudArobie](https://github.com/M98abas) <sub>&#64;M98abas</sub> | **7** | 45 | <sub>Iraq</sub> |

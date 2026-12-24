@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/senegal.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 880</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -220,17 +220,17 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/mr-mib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-mib/Open-Source-Engineering-Books"><b>mr-mib/Open-Source-Engineering-Books</b></a><br><sub>Collaborative collection of PDF books on engineering, sciences, computer science, soft skills, and more. Aims for acces…</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">13</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/GalsenDev221.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GalsenDev221/map"><b>GalsenDev221/map</b></a><br><sub>Où sont les devs aux Sénégal ?</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">50</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">30</td>
-<td><img src="https://github.com/mr-mib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-mib/Open-Source-Engineering-Books"><b>mr-mib/Open-Source-Engineering-Books</b></a><br><sub>Collaborative collection of PDF books on engineering, sciences, computer science, soft skills, and more. Aims for acces…</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">12</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">31</td>

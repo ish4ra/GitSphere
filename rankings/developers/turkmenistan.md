@@ -1108,12 +1108,12 @@
 | 466 | [baymax22](https://github.com/Mamagul) <sub>&#64;Mamagul</sub> | **1** | 9 | <sub>Turkmenistan Ashgabat</sub> |
 | 467 | [Sadyk Abdyreshit](https://github.com/sadyk-abdyreshit) <sub>&#64;sadyk-abdyreshit</sub> | **1** | 9 | <sub>Ashgabat, Turkmenistan</sub> |
 | 468 | [Agadjan Annamuradov](https://github.com/Agashkaa) <sub>&#64;Agashkaa</sub> | **1** | 8 | <sub>Turkmenistan Ashgabat</sub> |
-| 469 | [Rovshen Saryyev- Data Scientist](https://github.com/RovshenS) <sub>&#64;RovshenS</sub> | **1** | 7 | <sub>Ashgabat Turkmenistan</sub> |
-| 470 | [Ygtyyar Nurlyyev](https://github.com/YgtyyarNurlyyev) <sub>&#64;YgtyyarNurlyyev</sub> | **1** | 7 | <sub>Turkmenbashy, Turkmenistan</sub> |
-| 471 | [ArtemHachaturov](https://github.com/ArtemHachaturov) <sub>&#64;ArtemHachaturov</sub> | **1** | 6 | <sub>Turkmenistan</sub> |
-| 472 | [Atashka](https://github.com/atashka044a) <sub>&#64;atashka044a</sub> | **1** | 6 | <sub>Turkmenistan</sub> |
-| 473 | [Balkansmedia.org](https://github.com/Balkansmedia) <sub>&#64;Balkansmedia</sub> | **1** | 6 | <sub>Balkan</sub> |
-| 474 | [Muhammetaly](https://github.com/exstress9-hub) <sub>&#64;exstress9-hub</sub> | **1** | 6 | <sub>Turkmenistan</sub> |
+| 469 | [Muhammetaly](https://github.com/exstress9-hub) <sub>&#64;exstress9-hub</sub> | **1** | 7 | <sub>Turkmenistan</sub> |
+| 470 | [Rovshen Saryyev- Data Scientist](https://github.com/RovshenS) <sub>&#64;RovshenS</sub> | **1** | 7 | <sub>Ashgabat Turkmenistan</sub> |
+| 471 | [Ygtyyar Nurlyyev](https://github.com/YgtyyarNurlyyev) <sub>&#64;YgtyyarNurlyyev</sub> | **1** | 7 | <sub>Turkmenbashy, Turkmenistan</sub> |
+| 472 | [ArtemHachaturov](https://github.com/ArtemHachaturov) <sub>&#64;ArtemHachaturov</sub> | **1** | 6 | <sub>Turkmenistan</sub> |
+| 473 | [Atashka](https://github.com/atashka044a) <sub>&#64;atashka044a</sub> | **1** | 6 | <sub>Turkmenistan</sub> |
+| 474 | [Balkansmedia.org](https://github.com/Balkansmedia) <sub>&#64;Balkansmedia</sub> | **1** | 6 | <sub>Balkan</sub> |
 | 475 | [Ysmayyl](https://github.com/Iska0910) <sub>&#64;Iska0910</sub> | **1** | 6 | <sub>Ashgabat</sub> |
 | 476 | [Annaguly Toylyyew](https://github.com/Nanopixel7) <sub>&#64;Nanopixel7</sub> | **1** | 6 | <sub>Mary, Turkmenistan</sub> |
 | 477 | [Unite Venture](https://github.com/selbibegiyeva1) <sub>&#64;selbibegiyeva1</sub> | **1** | 6 | <sub>Turkmenistan</sub> |

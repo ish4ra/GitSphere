@@ -432,8 +432,8 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/yombisse"><img src="https://avatars.githubusercontent.com/u/153207110?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yombisse"><b>FANDIE Yombissé Michel</b></a><br><sub>&#64;yombisse · 2 followers</sub></td>
-<td align="right"><b>250</b></td>
-<td align="right">221</td>
+<td align="right"><b>246</b></td>
+<td align="right">219</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -620,21 +620,21 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><a href="https://github.com/Nkdarmel"><img src="https://avatars.githubusercontent.com/u/156596430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkdarmel"><b>Kuiliga Dieudonné Armel NONGUIERMA</b></a><br><sub>&#64;Nkdarmel · 1 followers</sub></td>
+<td align="right"><b>159</b></td>
+<td align="right">122</td>
+<td align="right">4</td>
+<td align="right">0</td>
+<td align="right">15</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><a href="https://github.com/ao627515"><img src="https://avatars.githubusercontent.com/u/104501708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ao627515"><b>Abdoul Aziz Ouedraogo</b></a><br><sub>&#64;ao627515 · 15 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">130</td>
 <td align="right">14</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/Nkdarmel"><img src="https://avatars.githubusercontent.com/u/156596430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkdarmel"><b>Kuiliga Dieudonné Armel NONGUIERMA</b></a><br><sub>&#64;Nkdarmel · 1 followers</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">118</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -964,23 +964,23 @@
 | 128 | [KABORE Alphonse](https://github.com/kaborealpha) <sub>&#64;kaborealpha</sub> | **77** | 69 | 0 | 0 | 0 |
 | 129 | [Modeste Marie BEGNINE SOMDA](https://github.com/bysmo) <sub>&#64;bysmo</sub> | **77** | 67 | 1 | 0 | 0 |
 | 130 | [Fabrice](https://github.com/genimilitairefabrice18-spec) <sub>&#64;genimilitairefabrice18-spec</sub> | **75** | 61 | 0 | 0 | 0 |
-| 131 | [Louis Bertson](https://github.com/Will-create) <sub>&#64;Will-create</sub> | **73** | 63 | 2 | 0 | 0 |
-| 132 | [Moumini](https://github.com/Moumini7) <sub>&#64;Moumini7</sub> | **73** | 62 | 0 | 0 | 0 |
-| 133 | [Edmon NITIEMA](https://github.com/edmonnitiema) <sub>&#64;edmonnitiema</sub> | **71** | 66 | 0 | 0 | 0 |
-| 134 | [Gnoyir Tristan Aubin Leonard DA](https://github.com/TR1ST4N226) <sub>&#64;TR1ST4N226</sub> | **71** | 64 | 0 | 0 | 0 |
-| 135 | [Yaro Bekassoe Emmanuel](https://github.com/YaroEmmanuel) <sub>&#64;YaroEmmanuel</sub> | **70** | 62 | 0 | 0 | 0 |
-| 136 | [MANLY Thomas](https://github.com/Thomslionel) <sub>&#64;Thomslionel</sub> | **69** | 61 | 0 | 0 | 0 |
-| 137 | [TIEMTORE CEDRIC LEROY](https://github.com/doukourou) <sub>&#64;doukourou</sub> | **69** | 50 | 0 | 0 | 0 |
-| 138 | [Rodrigue Sama](https://github.com/Rodhackgang) <sub>&#64;Rodhackgang</sub> | **68** | 66 | 0 | 0 | 0 |
-| 139 | [Wendkuni](https://github.com/wendkuni90) <sub>&#64;wendkuni90</sub> | **67** | 64 | 0 | 0 | 0 |
+| 131 | [Wendkuni](https://github.com/wendkuni90) <sub>&#64;wendkuni90</sub> | **73** | 70 | 0 | 0 | 0 |
+| 132 | [Louis Bertson](https://github.com/Will-create) <sub>&#64;Will-create</sub> | **73** | 63 | 2 | 0 | 0 |
+| 133 | [Moumini](https://github.com/Moumini7) <sub>&#64;Moumini7</sub> | **73** | 62 | 0 | 0 | 0 |
+| 134 | [Edmon NITIEMA](https://github.com/edmonnitiema) <sub>&#64;edmonnitiema</sub> | **71** | 66 | 0 | 0 | 0 |
+| 135 | [Gnoyir Tristan Aubin Leonard DA](https://github.com/TR1ST4N226) <sub>&#64;TR1ST4N226</sub> | **71** | 64 | 0 | 0 | 0 |
+| 136 | [Yaro Bekassoe Emmanuel](https://github.com/YaroEmmanuel) <sub>&#64;YaroEmmanuel</sub> | **70** | 62 | 0 | 0 | 0 |
+| 137 | [MANLY Thomas](https://github.com/Thomslionel) <sub>&#64;Thomslionel</sub> | **69** | 61 | 0 | 0 | 0 |
+| 138 | [TIEMTORE CEDRIC LEROY](https://github.com/doukourou) <sub>&#64;doukourou</sub> | **69** | 50 | 0 | 0 | 0 |
+| 139 | [Rodrigue Sama](https://github.com/Rodhackgang) <sub>&#64;Rodhackgang</sub> | **68** | 66 | 0 | 0 | 0 |
 | 140 | [aristide51](https://github.com/aristide51) <sub>&#64;aristide51</sub> | **67** | 48 | 17 | 0 | 0 |
-| 141 | [BAKOUAN Yipenè Jean de Dieu Eben-Ezer](https://github.com/Ebenezer-09) <sub>&#64;Ebenezer-09</sub> | **66** | 46 | 4 | 0 | 0 |
-| 142 | [mahamadou ali abdoul razak](https://github.com/maarazak) <sub>&#64;maarazak</sub> | **65** | 63 | 0 | 0 | 0 |
-| 143 | [Oumar Abdoul Rafik Sawadogo](https://github.com/Rafik226) <sub>&#64;Rafik226</sub> | **64** | 62 | 0 | 0 | 0 |
-| 144 | [NIKIEMA Kafono Armand Ramzi Archad](https://github.com/Nikara2) <sub>&#64;Nikara2</sub> | **63** | 49 | 1 | 0 | 0 |
-| 145 | [Christian](https://github.com/forolo) <sub>&#64;forolo</sub> | **62** | 59 | 0 | 0 | 0 |
-| 146 | [Ammar Salahi](https://github.com/ammarsalahi) <sub>&#64;ammarsalahi</sub> | **62** | 56 | 0 | 0 | 0 |
-| 147 | [Ouedraogo Ibrahim](https://github.com/OuedraogoIbrahim) <sub>&#64;OuedraogoIbrahim</sub> | **61** | 53 | 0 | 0 | 0 |
+| 141 | [Ouedraogo Ibrahim](https://github.com/OuedraogoIbrahim) <sub>&#64;OuedraogoIbrahim</sub> | **66** | 57 | 0 | 0 | 0 |
+| 142 | [BAKOUAN Yipenè Jean de Dieu Eben-Ezer](https://github.com/Ebenezer-09) <sub>&#64;Ebenezer-09</sub> | **66** | 46 | 4 | 0 | 0 |
+| 143 | [mahamadou ali abdoul razak](https://github.com/maarazak) <sub>&#64;maarazak</sub> | **65** | 63 | 0 | 0 | 0 |
+| 144 | [Oumar Abdoul Rafik Sawadogo](https://github.com/Rafik226) <sub>&#64;Rafik226</sub> | **64** | 62 | 0 | 0 | 0 |
+| 145 | [NIKIEMA Kafono Armand Ramzi Archad](https://github.com/Nikara2) <sub>&#64;Nikara2</sub> | **63** | 49 | 1 | 0 | 0 |
+| 146 | [Christian](https://github.com/forolo) <sub>&#64;forolo</sub> | **62** | 59 | 0 | 0 | 0 |
+| 147 | [Ammar Salahi](https://github.com/ammarsalahi) <sub>&#64;ammarsalahi</sub> | **62** | 56 | 0 | 0 | 0 |
 | 148 | [Sougrinooma Jean De Dieu KAFANDO](https://github.com/noomakafando) <sub>&#64;noomakafando</sub> | **61** | 53 | 2 | 0 | 0 |
 | 149 | [Hasmed](https://github.com/hasmeds-ai) <sub>&#64;hasmeds-ai</sub> | **60** | 55 | 0 | 0 | 0 |
 | 150 | [KOMBASSERE](https://github.com/kkombassere) <sub>&#64;kkombassere</sub> | **59** | 57 | 0 | 0 | 0 |

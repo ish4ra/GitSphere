@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 878</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/yank555-lu"><img src="https://avatars.githubusercontent.com/u/1834622?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yank555-lu"><b>Jean-Pierre Rasquin</b></a><br><sub>&#64;yank555-lu</sub></td>
 <td align="right"><b>99</b></td>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><sub>Luxembourg, Europe</sub></td>
 </tr>
 <tr>
@@ -908,8 +908,8 @@
 | 266 | [Thiago Durante](https://github.com/thdurante) <sub>&#64;thdurante</sub> | **24** | 67 | <sub>Luxembourg</sub> |
 | 267 | [Matteo Magnini](https://github.com/MatteoMagnini) <sub>&#64;MatteoMagnini</sub> | **24** | 64 | <sub>Esch-sur-Alzette</sub> |
 | 268 | [Marco BARNIG](https://github.com/mbarnig) <sub>&#64;mbarnig</sub> | **24** | 60 | <sub>Luxembourg</sub> |
-| 269 | [buse](https://github.com/busedagidir) <sub>&#64;busedagidir</sub> | **24** | 39 | <sub>Luxembourg</sub> |
-| 270 | [Gavin Panella](https://github.com/allenap) <sub>&#64;allenap</sub> | **24** | 38 | <sub>Luxembourg</sub> |
+| 269 | [Gavin Panella](https://github.com/allenap) <sub>&#64;allenap</sub> | **24** | 38 | <sub>Luxembourg</sub> |
+| 270 | [buse](https://github.com/busedagidir) <sub>&#64;busedagidir</sub> | **24** | 37 | <sub>Luxembourg</sub> |
 | 271 | [Marcos Vinicius Thibes Kemer](https://github.com/mircothibes) <sub>&#64;mircothibes</sub> | **24** | 28 | <sub>Luxembourg</sub> |
 | 272 | [Jason Rebelo](https://github.com/igotinfected) <sub>&#64;igotinfected</sub> | **24** | 19 | <sub>Luxembourg</sub> |
 | 273 | [Grégory Nain](https://github.com/gnain) <sub>&#64;gnain</sub> | **24** | 14 | <sub>Luxembourg, Luxembourg</sub> |

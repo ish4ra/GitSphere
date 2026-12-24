@@ -6,9 +6,9 @@
 "terms": {"count":178,"fingerprint":"178:21bebcf3"},
 "termIndex": 1,
 "specIndex": 0,
-"active": {"term":"Czech Republic","kind":"users","queue":[{"metric":[2,2],"created":["2007-10-01T00:00:00Z","2017-05-09T22:23:44Z"],"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,1],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T20:47:29.735Z","stats":{"splits":32,"leaves":31,"pages":165}},
+"active": {"term":"Czech Republic","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-17T20:47:29.735Z","stats":{"splits":33,"leaves":32,"pages":170}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":318,"pages":257,"accounts":10407},
+"stats": {"requests":324,"pages":262,"accounts":10611},
 "updatedAt": "2026-12-17T20:47:29.735Z"
 }

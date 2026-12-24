@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>24 Dec 2025</b> to <b>24 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -36,11 +36,11 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/anav5704"><img src="https://avatars.githubusercontent.com/u/71007258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anav5704"><b>Anav Chand</b></a><br><sub>&#64;anav5704 · 67 followers</sub></td>
-<td align="right"><b>769</b></td>
-<td align="right">635</td>
-<td align="right">34</td>
+<td align="right"><b>720</b></td>
+<td align="right">593</td>
+<td align="right">33</td>
 <td align="right">15</td>
-<td align="right">73</td>
+<td align="right">68</td>
 </tr>
 <tr>
 <td align="right">🥉</td>
@@ -54,7 +54,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/SMani0547"><img src="https://avatars.githubusercontent.com/u/166791610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SMani0547"><b>Shiva Mani Goundar</b></a><br><sub>&#64;SMani0547 · 19 followers</sub></td>
-<td align="right"><b>434</b></td>
+<td align="right"><b>432</b></td>
 <td align="right">365</td>
 <td align="right">46</td>
 <td align="right">0</td>
@@ -72,29 +72,29 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Lagilava"><img src="https://avatars.githubusercontent.com/u/182584353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lagilava"><b>Lagilava Paulo</b></a><br><sub>&#64;Lagilava · 4 followers</sub></td>
-<td align="right"><b>376</b></td>
-<td align="right">361</td>
+<td align="right"><b>391</b></td>
+<td align="right">376</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">7</td>
-<td><a href="https://github.com/aryann-7"><img src="https://avatars.githubusercontent.com/u/201594176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aryann-7"><b>Aryan Singh</b></a><br><sub>&#64;aryann-7 · 69 followers</sub></td>
+<td><a href="https://github.com/alexwoo79"><img src="https://avatars.githubusercontent.com/u/62610579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexwoo79"><b>Alex&#95;Woo</b></a><br><sub>&#64;alexwoo79 · 4 followers</sub></td>
+<td align="right"><b>356</b></td>
+<td align="right">332</td>
+<td align="right">1</td>
+<td align="right">2</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><a href="https://github.com/aryann-7"><img src="https://avatars.githubusercontent.com/u/201594176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aryann-7"><b>Aryan Singh</b></a><br><sub>&#64;aryann-7 · 66 followers</sub></td>
 <td align="right"><b>322</b></td>
 <td align="right">264</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">8</td>
-<td><a href="https://github.com/alexwoo79"><img src="https://avatars.githubusercontent.com/u/62610579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexwoo79"><b>Alex&#95;Woo</b></a><br><sub>&#64;alexwoo79 · 4 followers</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">283</td>
-<td align="right">0</td>
-<td align="right">2</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">9</td>
@@ -117,8 +117,8 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/SRVSRR"><img src="https://avatars.githubusercontent.com/u/135499024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SRVSRR"><b>Rohan Nandan</b></a><br><sub>&#64;SRVSRR · 17 followers</sub></td>
-<td align="right"><b>299</b></td>
-<td align="right">287</td>
+<td align="right"><b>278</b></td>
+<td align="right">267</td>
 <td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1252,7 +1252,7 @@
 | 4 | [Shiva Mani Goundar](https://github.com/SMani0547) <sub>&#64;SMani0547</sub> | **46** | #4 |
 | 5 | [Desmond Bale](https://github.com/kvtfala) <sub>&#64;kvtfala</sub> | **41** | #26 |
 | 6 | [Kunal Singh](https://github.com/kunz398) <sub>&#64;kunz398</sub> | **40** | #19 |
-| 7 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **34** | #2 |
+| 7 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **33** | #2 |
 | 8 | [Boxser567](https://github.com/Boxser567) <sub>&#64;Boxser567</sub> | **31** | #73 |
 | 9 | [XiangYuChen](https://github.com/chen941503216) <sub>&#64;chen941503216</sub> | **27** | #27 |
 | 10 | [Business Hub Fiji](https://github.com/business-hub-fiji) <sub>&#64;business-hub-fiji</sub> | **26** | #38 |
@@ -1266,7 +1266,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **15** | #2 |
 | 🥈 | [vishant chand](https://github.com/vishantchand) <sub>&#64;vishantchand</sub> | **4** | #64 |
-| 🥉 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **2** | #8 |
+| 🥉 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **2** | #7 |
 | 4 | [jiangjinlei](https://github.com/jsjjl) <sub>&#64;jsjjl</sub> | **1** | #96 |
 | 5 | [Helping poor people](https://github.com/zub-A) <sub>&#64;zub-A</sub> | **1** | #258 |
 
@@ -1277,7 +1277,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **73** | #2 |
+| 🥇 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **68** | #2 |
 | 🥈 | [charley Yu](https://github.com/my-project-droid) <sub>&#64;my-project-droid</sub> | **45** | #42 |
 | 🥉 | [suidong wu](https://github.com/kobeng) <sub>&#64;kobeng</sub> | **24** | #76 |
 | 4 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **22** | #29 |

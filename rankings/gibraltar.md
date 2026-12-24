@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/ivpn.net"><b>ivpn/ivpn.net</b></a><br><sub>Official IVPN Website</sub></td>
-<td align="right"><b>145</b></td>
-<td align="right">48</td>
-<td>Vue</td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><img src="https://github.com/Holo-Host.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Holo-Host/hpos-config"><b>Holo-Host/hpos-config</b></a><br><sub>HoloPortOS config initialization and management</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/ivpn.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ivpn/ivpn.net"><b>ivpn/ivpn.net</b></a><br><sub>Official IVPN Website</sub></td>
+<td align="right"><b>144</b></td>
+<td align="right">48</td>
+<td>Vue</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -736,7 +736,7 @@
 | TypeScript | 12 | ███▊ | 1.0k | #12 <a href="https://github.com/Holo-Host/web-sdk">Holo-Host/web-sdk</a> |
 | Rust | 12 | ███▊ | 443 | #42 <a href="https://github.com/gnosis/cow-dex-solver">gnosis/cow-dex-solver</a> |
 | Python | 10 | ███▏ | 1.7k | #1 <a href="https://github.com/TokenMarketNet/smart-contracts">TokenMarketNet/smart-contracts</a> |
-| Vue | 6 | █▉ | 315 | #16 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
+| Vue | 6 | █▉ | 314 | #17 <a href="https://github.com/ivpn/ivpn.net">ivpn/ivpn.net</a> |
 | Go | 4 | █▎ | 743 | #5 <a href="https://github.com/ivpn/desktop-app">ivpn/desktop-app</a> |
 | Solidity | 4 | █▎ | 600 | #8 <a href="https://github.com/gnosis/conditional-tokens-contracts">gnosis/conditional-tokens-contracts</a> |
 | Swift | 3 | ▉ | 680 | #3 <a href="https://github.com/ivpn/ios-app">ivpn/ios-app</a> |

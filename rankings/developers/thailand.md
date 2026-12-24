@@ -32,14 +32,14 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/chatman-media"><img src="https://avatars.githubusercontent.com/u/883279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chatman-media"><b>Alexander Kireyev</b></a><br><sub>&#64;chatman-media</sub></td>
-<td align="right"><b>3,404</b></td>
+<td align="right"><b>3,401</b></td>
 <td align="right">312</td>
 <td><sub>Phuket, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/holilayet"><img src="https://avatars.githubusercontent.com/u/277921892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holilayet"><b>Holi Layet</b></a><br><sub>&#64;holilayet</sub></td>
-<td align="right"><b>3,035</b></td>
+<td align="right"><b>3,038</b></td>
 <td align="right">48</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><a href="https://github.com/dtinth"><img src="https://avatars.githubusercontent.com/u/193136?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dtinth"><b>Thai Pangsakulyanont</b></a><br><sub>&#64;dtinth</sub></td>
 <td align="right"><b>2,158</b></td>
-<td align="right">915</td>
+<td align="right">916</td>
 <td><sub>Krungthepmahanakhonamonrattanakosinmahintharayu…</sub></td>
 </tr>
 <tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart</sub></td>
-<td align="right"><b>1,329</b></td>
+<td align="right"><b>1,328</b></td>
 <td align="right">366</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/IliaLarchenko"><img src="https://avatars.githubusercontent.com/u/41329713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IliaLarchenko"><b>Ilia Larchenko</b></a><br><sub>&#64;IliaLarchenko</sub></td>
-<td align="right"><b>308</b></td>
+<td align="right"><b>309</b></td>
 <td align="right">29</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -942,7 +942,7 @@
 | 300 | [Vadim Macagon](https://github.com/enlight) <sub>&#64;enlight</sub> | **101** | 69 | <sub>Thailand</sub> |
 | 301 | [Yanavut Rojanapron](https://github.com/ChokunPlayZ) <sub>&#64;ChokunPlayZ</sub> | **101** | 55 | <sub>Thailand</sub> |
 | 302 | [Serge](https://github.com/phnx47) <sub>&#64;phnx47</sub> | **101** | 7 | <sub>Thailand</sub> |
-| 303 | [Ben Nutchanon Ninyawee](https://github.com/ninyawee) <sub>&#64;ninyawee</sub> | **100** | 403 | <sub>Thailand</sub> |
+| 303 | [Ben Nutchanon Ninyawee](https://github.com/ninyawee) <sub>&#64;ninyawee</sub> | **100** | 404 | <sub>Thailand</sub> |
 | 304 | [Teerapat Prommarak](https://github.com/xeusteerapat) <sub>&#64;xeusteerapat</sub> | **100** | 262 | <sub>Bangkok, Thailand</sub> |
 | 305 | [Sirawit Sukwattanavit](https://github.com/sirawit-suk) <sub>&#64;sirawit-suk</sub> | **100** | 71 | <sub>Bangkok, Thailand</sub> |
 | 306 | [Phuwanai Thummavet](https://github.com/serial-coder) <sub>&#64;serial-coder</sub> | **99** | 162 | <sub>Bangkok, Thailand.</sub> |
