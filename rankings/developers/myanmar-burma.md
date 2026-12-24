@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 826</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -978,7 +978,7 @@
 | 336 | [Wai Yan Htun](https://github.com/waiyanhtun-edoc) <sub>&#64;waiyanhtun-edoc</sub> | **22** | 14 | <sub>Myanmar</sub> |
 | 337 | [Min Khant Maung](https://github.com/MinKhantMg) <sub>&#64;MinKhantMg</sub> | **22** | 8 | <sub>Yangon</sub> |
 | 338 | [TunSawThant](https://github.com/TunSawThant) <sub>&#64;TunSawThant</sub> | **21** | 116 | <sub>Yangon,Myanmar</sub> |
-| 339 | [Htet Aung Khant](https://github.com/hakhant21) <sub>&#64;hakhant21</sub> | **21** | 66 | <sub>Myanmar</sub> |
+| 339 | [Htet Aung Khant](https://github.com/hakhant21) <sub>&#64;hakhant21</sub> | **21** | 65 | <sub>Myanmar</sub> |
 | 340 | [Naing Naing Tun](https://github.com/developerNaingTun) <sub>&#64;developerNaingTun</sub> | **21** | 64 | <sub>Yangon, Myanmar</sub> |
 | 341 | [waux](https://github.com/sawissac) <sub>&#64;sawissac</sub> | **21** | 64 | <sub>Myanmar</sub> |
 | 342 | [Si Thu Kyaw Tint](https://github.com/SiThuKyawTint-GuGu) <sub>&#64;SiThuKyawTint-GuGu</sub> | **21** | 57 | <sub>Yangon , Myanmar</sub> |

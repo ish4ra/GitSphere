@@ -126,9 +126,9 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/VilnisGrinbergs2000"><img src="https://avatars.githubusercontent.com/u/240248446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VilnisGrinbergs2000"><b>VilnisGrinbergs2000</b></a><br><sub>&#64;VilnisGrinbergs2000 · 2 followers</sub></td>
-<td align="right"><b>1,103</b></td>
-<td align="right">1,005</td>
-<td align="right">91</td>
+<td align="right"><b>1,113</b></td>
+<td align="right">1,013</td>
+<td align="right">93</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -144,8 +144,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/tiagompita"><img src="https://avatars.githubusercontent.com/u/39419222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiagompita"><b>Tiago Pita</b></a><br><sub>&#64;tiagompita · 3 followers</sub></td>
-<td align="right"><b>799</b></td>
-<td align="right">794</td>
+<td align="right"><b>833</b></td>
+<td align="right">828</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/senzifox"><img src="https://avatars.githubusercontent.com/u/144628442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senzifox"><b>сензи</b></a><br><sub>&#64;senzifox · 4 followers</sub></td>
+<td align="right"><b>440</b></td>
+<td align="right">432</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/touero"><img src="https://avatars.githubusercontent.com/u/61647484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/touero"><b>Ensong Wei</b></a><br><sub>&#64;touero · 50 followers</sub></td>
 <td align="right"><b>427</b></td>
 <td align="right">375</td>
@@ -277,7 +286,7 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/r-lyeh"><img src="https://avatars.githubusercontent.com/u/35402248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r-lyeh"><b>r-lyeh</b></a><br><sub>&#64;r-lyeh · 459 followers</sub></td>
 <td align="right"><b>424</b></td>
 <td align="right">398</td>
@@ -286,7 +295,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/healingdrawing"><img src="https://avatars.githubusercontent.com/u/39751647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/healingdrawing"><b>Healing Drawing</b></a><br><sub>&#64;healingdrawing · 13 followers</sub></td>
 <td align="right"><b>420</b></td>
 <td align="right">403</td>
@@ -295,7 +304,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/chimmus"><img src="https://avatars.githubusercontent.com/u/181723130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chimmus"><b>chimmus</b></a><br><sub>&#64;chimmus · 4 followers</sub></td>
 <td align="right"><b>414</b></td>
 <td align="right">389</td>
@@ -304,7 +313,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/Lambholl"><img src="https://avatars.githubusercontent.com/u/55140169?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lambholl"><b>Lambholl</b></a><br><sub>&#64;Lambholl · 9 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">364</td>
@@ -313,7 +322,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/bestruirui"><img src="https://avatars.githubusercontent.com/u/89796393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bestruirui"><b>BESTRUI</b></a><br><sub>&#64;bestruirui · 128 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">363</td>
@@ -322,7 +331,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/lildengzi"><img src="https://avatars.githubusercontent.com/u/115568350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lildengzi"><b>lil&#95;dengzi</b></a><br><sub>&#64;lildengzi · 25 followers</sub></td>
 <td align="right"><b>389</b></td>
 <td align="right">330</td>
@@ -331,22 +340,13 @@
 <td align="right">24</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Rayrsn"><img src="https://avatars.githubusercontent.com/u/25773909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rayrsn"><b>Rayr</b></a><br><sub>&#64;Rayrsn · 43 followers</sub></td>
 <td align="right"><b>384</b></td>
 <td align="right">354</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><a href="https://github.com/senzifox"><img src="https://avatars.githubusercontent.com/u/144628442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senzifox"><b>сензи</b></a><br><sub>&#64;senzifox · 4 followers</sub></td>
-<td align="right"><b>365</b></td>
-<td align="right">359</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">37</td>

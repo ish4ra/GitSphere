@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;191 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>43</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;190 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VC.json">JSON</a>
 
 </div>
 
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Richardson-Rayshorn"><img src="https://avatars.githubusercontent.com/u/24501388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Richardson-Rayshorn"><b>Rayshorn Richardson</b></a><br><sub>&#64;Richardson-Rayshorn</sub></td>
-<td align="right"><b>6</b></td>
+<td align="right"><b>5</b></td>
 <td align="right">27</td>
 <td><sub>Saint Vincent and the Grenadines</sub></td>
 </tr>

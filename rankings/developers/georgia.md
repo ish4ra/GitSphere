@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 829</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/ZAlpaca"><img src="https://avatars.githubusercontent.com/u/169267185?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZAlpaca"><b>Alpaca</b></a><br><sub>&#64;ZAlpaca</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">7</td>
 <td><sub>Batumi, Georgia</sub></td>
 </tr>
@@ -1228,8 +1228,8 @@
 | 578 | [Ivan](https://github.com/prog1dev) <sub>&#64;prog1dev</sub> | **17** | 36 | <sub>Tbilisi, Georgia</sub> |
 | 579 | [Anri](https://github.com/anri-1151) <sub>&#64;anri-1151</sub> | **17** | 34 | <sub>Tbilisi, Georgia</sub> |
 | 580 | [Meri Chonishvili](https://github.com/MeryChon) <sub>&#64;MeryChon</sub> | **17** | 31 | <sub>Georgia, Tbilisi</sub> |
-| 581 | [Mamuka](https://github.com/mamukinto) <sub>&#64;mamukinto</sub> | **17** | 30 | <sub>Tbilisi, Georgia</sub> |
-| 582 | [Tsotne Chakhvadze](https://github.com/tsotne95) <sub>&#64;tsotne95</sub> | **17** | 30 | <sub>Tbilisi, Georgia</sub> |
+| 581 | [Tsotne Chakhvadze](https://github.com/tsotne95) <sub>&#64;tsotne95</sub> | **17** | 31 | <sub>Tbilisi, Georgia</sub> |
+| 582 | [Mamuka](https://github.com/mamukinto) <sub>&#64;mamukinto</sub> | **17** | 30 | <sub>Tbilisi, Georgia</sub> |
 | 583 | [Saba Babluani](https://github.com/sabababluani) <sub>&#64;sabababluani</sub> | **17** | 23 | <sub>Tbilisi, Georgia</sub> |
 | 584 | [Aleksandre Dokhnadze](https://github.com/xenycx) <sub>&#64;xenycx</sub> | **17** | 22 | <sub>Tbilisi, Georgia</sub> |
 | 585 | [Pavel](https://github.com/eL1fe) <sub>&#64;eL1fe</sub> | **17** | 20 | <sub>Tbilisi, Georgia</sub> |

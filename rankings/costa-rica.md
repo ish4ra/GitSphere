@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 907</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 909</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -257,7 +257,7 @@
 <td align="right">34</td>
 <td><img src="https://github.com/Klerith.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Klerith/clean-course"><b>Klerith/clean-course</b></a><br><sub>Repositorio del proyecto de Clean &amp; SOLID - Curso</sub></td>
 <td align="right"><b>173</b></td>
-<td align="right">921</td>
+<td align="right">920</td>
 <td>HTML</td>
 </tr>
 <tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><img src="https://github.com/JoanEsquivel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JoanEsquivel/cypress-cucumber-boilerplate"><b>JoanEsquivel/cypress-cucumber-boilerplate</b></a><br><sub>Cypress.IO Project using Javascript and Cucumber to start automating E2E tests just cloning it and installing dependenc…</sub></td>
 <td align="right"><b>109</b></td>
-<td align="right">123</td>
+<td align="right">122</td>
 <td>JavaScript</td>
 </tr>
 <tr>

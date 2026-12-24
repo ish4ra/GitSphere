@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 937</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/dominican-republic.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 939</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><img src="https://github.com/Gr3gorywolf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gr3gorywolf/Yamata-launcher"><b>Gr3gorywolf/Yamata-launcher</b></a><br><sub>Yamata Launcher is a multi-platform game launcher designed to unify game catalogs, downloads, and libraries from multip…</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">2</td>
+<td>Dart</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><img src="https://github.com/xhit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xhit/go-str2duration"><b>xhit/go-str2duration</b></a><br><sub>Convert string to duration in golang</sub></td>
 <td align="right"><b>125</b></td>
 <td align="right">11</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/Gr3gorywolf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Gr3gorywolf/Yamata-launcher"><b>Gr3gorywolf/Yamata-launcher</b></a><br><sub>Yamata Launcher is a multi-platform game launcher designed to unify game catalogs, downloads, and libraries from multip…</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">2</td>
-<td>Dart</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -325,31 +325,31 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><img src="https://github.com/iterativo-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iterativo-git/dockerdoo"><b>iterativo-git/dockerdoo</b></a><br><sub>Flexible and streamlined Odoo image to be used with docker-compose, docker swarm or Kubernetes. Fully integrated to wit…</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">99</td>
-<td>Dockerfile</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><img src="https://github.com/gavilanch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gavilanch/Aprende-ASP-NET-Core-MVC-Haciendo-Proyectos"><b>gavilanch/Aprende-ASP-NET-Core-MVC-Haciendo-Proyectos</b></a><br><sub>Repositorio de mi curso de ASP.NET Core MVC de Udemy</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">72</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">45</td>
 <td><img src="https://github.com/javisperez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/javisperez/tailwindcontentplaceholder"><b>javisperez/tailwindcontentplaceholder</b></a><br><sub>A TailwindCSS Content Placeholder plugin</sub></td>
 <td align="right"><b>111</b></td>
-<td align="right">3</td>
+<td align="right">2</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><img src="https://github.com/indexa-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/indexa-git/l10n-dominicana"><b>indexa-git/l10n-dominicana</b></a><br><sub>Repositorio con las funcionalidades básicas para la emisión de facturas fiscales dominicanas en Odoo.</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">168</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><img src="https://github.com/iterativo-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iterativo-git/dockerdoo"><b>iterativo-git/dockerdoo</b></a><br><sub>Flexible and streamlined Odoo image to be used with docker-compose, docker swarm or Kubernetes. Fully integrated to wit…</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">99</td>
+<td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -743,12 +743,12 @@
 | No language detected | 3 | ▉ | 260 | #37 <a href="https://github.com/GianCastle/FiraMonaco">GianCastle/FiraMonaco</a> |
 | Shell | 2 | ▌ | 673 | #12 <a href="https://github.com/edwin170/downr1n">edwin170/downr1n</a> |
 | Lua | 2 | ▌ | 302 | #31 <a href="https://github.com/piXelicidio/locas-ants">piXelicidio/locas-ants</a> |
-| Dart | 2 | ▌ | 186 | #41 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
+| Dart | 2 | ▌ | 187 | #40 <a href="https://github.com/Gr3gorywolf/Yamata-launcher">Gr3gorywolf/Yamata-launcher</a> |
 | HTML | 1 | ▎ | 376 | #11 <a href="https://github.com/sgermosen/DocumentosUniversitarios">sgermosen/DocumentosUniversitarios</a> |
 | PowerShell | 1 | ▎ | 184 | #28 <a href="https://github.com/juliourena/plaintext">juliourena/plaintext</a> |
 | Objective-C | 1 | ▎ | 162 | #32 <a href="https://github.com/gbaldera/ShoppingCartExample">gbaldera/ShoppingCartExample</a> |
 | Batchfile | 1 | ▎ | 149 | #33 <a href="https://github.com/juliourena/CursoIntroHacking">juliourena/CursoIntroHacking</a> |
-| Dockerfile | 1 | ▎ | 111 | #44 <a href="https://github.com/iterativo-git/dockerdoo">iterativo-git/dockerdoo</a> |
+| Dockerfile | 1 | ▎ | 110 | #47 <a href="https://github.com/iterativo-git/dockerdoo">iterativo-git/dockerdoo</a> |
 | Java | 1 | ▎ | 99 | #54 <a href="https://github.com/sgermosen/Spacegame">sgermosen/Spacegame</a> |
 | Elixir | 1 | ▎ | 95 | #57 <a href="https://github.com/elixirprogrammer/InstagramClonePETAL">elixirprogrammer/InstagramClonePETAL</a> |
 | MQL5 | 1 | ▎ | 86 | #60 <a href="https://github.com/carlosrod723/MQL5-Trading-Bot">carlosrod723/MQL5-Trading-Bot</a> |

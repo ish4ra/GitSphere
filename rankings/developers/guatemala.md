@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 878</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 880</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Alvaro-SP"><img src="https://avatars.githubusercontent.com/u/82612644?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alvaro-SP"><b>Alvaro Socop</b></a><br><sub>&#64;Alvaro-SP</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">89</td>
 <td><sub>Guatemala</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/edman-cota"><img src="https://avatars.githubusercontent.com/u/54090748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edman-cota"><b>edmancota</b></a><br><sub>&#64;edman-cota</sub></td>
-<td align="right"><b>77</b></td>
+<td align="right"><b>76</b></td>
 <td align="right">55</td>
 <td><sub>Guatemala</sub></td>
 </tr>
@@ -945,7 +945,7 @@
 | 303 | [Josue Fuentes](https://github.com/chaqui) <sub>&#64;chaqui</sub> | **17** | 91 | <sub>San Pedro Sac., San Marcos, Gua…</sub> |
 | 304 | [Victor N. Hernández](https://github.com/victorisimoo) <sub>&#64;victorisimoo</sub> | **17** | 91 | <sub>Guatemala City</sub> |
 | 305 | [Josias](https://github.com/Josiastech) <sub>&#64;Josiastech</sub> | **17** | 88 | <sub>Guatemala</sub> |
-| 306 | [Gerson Ramírez](https://github.com/Gxrco) <sub>&#64;Gxrco</sub> | **17** | 84 | <sub>Guatemala</sub> |
+| 306 | [Gerson Ramírez](https://github.com/Gxrco) <sub>&#64;Gxrco</sub> | **17** | 85 | <sub>Guatemala</sub> |
 | 307 | [Tito Alvarez](https://github.com/jatitoam) <sub>&#64;jatitoam</sub> | **17** | 76 | <sub>Guatemala</sub> |
 | 308 | [Nery Alexis Orellana Cuy](https://github.com/norellanac) <sub>&#64;norellanac</sub> | **17** | 76 | <sub>Guatemala</sub> |
 | 309 | [Diana de León](https://github.com/dianaxime) <sub>&#64;dianaxime</sub> | **17** | 73 | <sub>Guatemala</sub> |

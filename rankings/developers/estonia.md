@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 938</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -755,11 +755,11 @@
 | 121 | [Siim Raud](https://github.com/2ndalpha) <sub>&#64;2ndalpha</sub> | **83** | 2 | <sub>Tartu, Estonia</sub> |
 | 122 | [Mohammad-Reza Azizi](https://github.com/mrazizi) <sub>&#64;mrazizi</sub> | **82** | 42 | <sub>Estonia</sub> |
 | 123 | [zhaoyiming0803](https://github.com/zhaoyiming0803) <sub>&#64;zhaoyiming0803</sub> | **82** | 21 | <sub>Estonia</sub> |
-| 124 | [Pius John](https://github.com/jbrainz) <sub>&#64;jbrainz</sub> | **81** | 68 | <sub>Estonia</sub> |
-| 125 | [YsnSTGL](https://github.com/yasinsutoglu) <sub>&#64;yasinsutoglu</sub> | **81** | 48 | <sub>Estonia</sub> |
-| 126 | [rinigus](https://github.com/rinigus) <sub>&#64;rinigus</sub> | **80** | 126 | <sub>Estonia</sub> |
-| 127 | [Joosep Pata](https://github.com/jpata) <sub>&#64;jpata</sub> | **80** | 112 | <sub>Tallinn, Estonia</sub> |
-| 128 | [Melih Arık](https://github.com/meliharik) <sub>&#64;meliharik</sub> | **80** | 78 | <sub>Tallinn, Estonia</sub> |
+| 124 | [Melih Arık](https://github.com/meliharik) <sub>&#64;meliharik</sub> | **81** | 78 | <sub>Tallinn, Estonia</sub> |
+| 125 | [Pius John](https://github.com/jbrainz) <sub>&#64;jbrainz</sub> | **81** | 68 | <sub>Estonia</sub> |
+| 126 | [YsnSTGL](https://github.com/yasinsutoglu) <sub>&#64;yasinsutoglu</sub> | **81** | 48 | <sub>Estonia</sub> |
+| 127 | [rinigus](https://github.com/rinigus) <sub>&#64;rinigus</sub> | **80** | 126 | <sub>Estonia</sub> |
+| 128 | [Joosep Pata](https://github.com/jpata) <sub>&#64;jpata</sub> | **80** | 112 | <sub>Tallinn, Estonia</sub> |
 | 129 | [ieviev](https://github.com/ieviev) <sub>&#64;ieviev</sub> | **80** | 70 | <sub>Tallinn, Estonia</sub> |
 | 130 | [Joshua Alpuerto](https://github.com/joshuaalpuerto) <sub>&#64;joshuaalpuerto</sub> | **80** | 49 | <sub>Tallinn, Estonia</sub> |
 | 131 | [Andreas Tasoulas](https://github.com/atas76) <sub>&#64;atas76</sub> | **79** | 35 | <sub>Tallinn</sub> |
@@ -1123,7 +1123,7 @@
 | 481 | [Franklin Ezeji](https://github.com/Ezeji) <sub>&#64;Ezeji</sub> | **25** | 335 | <sub>Tallinn, Estonia</sub> |
 | 482 | [Luigi De Matteis](https://github.com/luigidematteis) <sub>&#64;luigidematteis</sub> | **25** | 331 | <sub>Estonia</sub> |
 | 483 | [Ndeta Innocent](https://github.com/Ndeta100) <sub>&#64;Ndeta100</sub> | **25** | 138 | <sub>Tallinn Estonia</sub> |
-| 484 | [freQniK](https://github.com/freQniK) <sub>&#64;freQniK</sub> | **25** | 79 | <sub>Tallinn, Estonia</sub> |
+| 484 | [freQniK](https://github.com/freQniK) <sub>&#64;freQniK</sub> | **25** | 80 | <sub>Tallinn, Estonia</sub> |
 | 485 | [Wael Ramadan](https://github.com/WMRamadan) <sub>&#64;WMRamadan</sub> | **25** | 48 | <sub>Tallinn, Estonia</sub> |
 | 486 | [Jorma](https://github.com/RedFox20) <sub>&#64;RedFox20</sub> | **25** | 45 | <sub>Tartu, Estonia</sub> |
 | 487 | [Deiwin Sarjas](https://github.com/deiwin) <sub>&#64;deiwin</sub> | **25** | 42 | <sub>Tartu, Estonia</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 828</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/lebanon.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/lebanon.md">🔥<br><sub>Contributors</sub><br><sub>🟡 829</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><img src="https://github.com/V-i-x-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/V-i-x-x/SSL-AES-Reverse-Shell"><b>V-i-x-x/SSL-AES-Reverse-Shell</b></a><br><sub>C++ Encrypted SSL/TLS REVERSE SHELL, designed to provide secure, encrypted communication between a compromised client a…</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">23</td>
 <td>C++</td>
 </tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><img src="https://github.com/YasserShkeir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YasserShkeir/django-smart-ratelimit"><b>YasserShkeir/django-smart-ratelimit</b></a><br><sub>A flexible and efficient rate limiting library for Django applications</sub></td>
-<td align="right"><b>112</b></td>
+<td align="right"><b>113</b></td>
 <td align="right">5</td>
 <td>Python</td>
 </tr>
@@ -736,7 +736,7 @@
 | JavaScript | 14 | ███████▌ | 1.1k | #16 <a href="https://github.com/munchy-bytes/FreeDevCertifications">munchy-bytes/FreeDevCertifications</a> |
 | TypeScript | 9 | ████▊ | 1.3k | #4 <a href="https://github.com/KABBOUCHI/vue-tippy">KABBOUCHI/vue-tippy</a> |
 | No language detected | 8 | ████▎ | 3.0k | #2 <a href="https://github.com/FouadRaheb/Watusi-for-WhatsApp">FouadRaheb/Watusi-for-WhatsApp</a> |
-| C++ | 7 | ███▊ | 688 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
+| C++ | 7 | ███▊ | 689 | #12 <a href="https://github.com/V-i-x-x/kernel-callback-removal">V-i-x-x/kernel-callback-removal</a> |
 | PHP | 6 | ███▎ | 850 | #11 <a href="https://github.com/KABBOUCHI/nova-impersonate">KABBOUCHI/nova-impersonate</a> |
 | Dart | 5 | ██▋ | 335 | #26 <a href="https://github.com/mohamadayash22/flutter-movie-app">mohamadayash22/flutter-movie-app</a> |
 | HTML | 4 | ██▏ | 2.3k | #3 <a href="https://github.com/shahednasser/awesome-resources">shahednasser/awesome-resources</a> |

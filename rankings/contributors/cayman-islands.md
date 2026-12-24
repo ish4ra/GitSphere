@@ -98,9 +98,9 @@
 </tr>
 <tr>
 <td align="right">9</td>
-<td><a href="https://github.com/krciga22"><img src="https://avatars.githubusercontent.com/u/1588202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krciga22"><b>Andrew Forster</b></a><br><sub>&#64;krciga22 · 6 followers</sub></td>
-<td align="right"><b>486</b></td>
-<td align="right">486</td>
+<td><a href="https://github.com/krciga22"><img src="https://avatars.githubusercontent.com/u/1588202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krciga22"><b>Andrew Forster</b></a><br><sub>&#64;krciga22 · 5 followers</sub></td>
+<td align="right"><b>477</b></td>
+<td align="right">477</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

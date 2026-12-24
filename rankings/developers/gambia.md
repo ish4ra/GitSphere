@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 442</sub> | <a href="../contributors/gambia.md">🔥<br><sub>Contributors</sub><br><sub>🟢 186</sub></a> |
+| <a href="../gambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 442</sub> | <a href="../contributors/gambia.md">🔥<br><sub>Contributors</sub><br><sub>🟢 185</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -736,10 +736,10 @@
 | 102 | [CoolFish456](https://github.com/CoolFish456) <sub>&#64;CoolFish456</sub> | **2** | 4 | <sub>Banjul, Gambia</sub> |
 | 103 | [Musa A. Jallow](https://github.com/contrajallo) <sub>&#64;contrajallo</sub> | **2** | 3 | <sub>Wellingara, The Gambia</sub> |
 | 104 | [Anna Fatou](https://github.com/Anna-fatou) <sub>&#64;Anna-fatou</sub> | **2** | 2 | <sub>WEST AFRICA THE GAMBIA</sub> |
-| 105 | [Kemo Dibassy](https://github.com/K-DIBASSY) <sub>&#64;K-DIBASSY</sub> | **2** | 2 | <sub>Banjul, The Gambia</sub> |
-| 106 | [Ya Adam Njie](https://github.com/Linguerre) <sub>&#64;Linguerre</sub> | **2** | 2 | <sub>The Gambia</sub> |
-| 107 | [Musa](https://github.com/musaflux) <sub>&#64;musaflux</sub> | **2** | 2 | <sub>Gambia</sub> |
-| 108 | [Gibril Alafia Crookes](https://github.com/GeePersonal) <sub>&#64;GeePersonal</sub> | **2** | 1 | <sub>The Gambia, Banjul</sub> |
+| 105 | [Gibril Alafia Crookes](https://github.com/GeePersonal) <sub>&#64;GeePersonal</sub> | **2** | 2 | <sub>The Gambia, Banjul</sub> |
+| 106 | [Kemo Dibassy](https://github.com/K-DIBASSY) <sub>&#64;K-DIBASSY</sub> | **2** | 2 | <sub>Banjul, The Gambia</sub> |
+| 107 | [Ya Adam Njie](https://github.com/Linguerre) <sub>&#64;Linguerre</sub> | **2** | 2 | <sub>The Gambia</sub> |
+| 108 | [Musa](https://github.com/musaflux) <sub>&#64;musaflux</sub> | **2** | 2 | <sub>Gambia</sub> |
 | 109 | [Mamie Sabel Betts](https://github.com/MamieBetts) <sub>&#64;MamieBetts</sub> | **2** | 1 | <sub>The Gambia</sub> |
 | 110 | [yusupha conta](https://github.com/yusuf-conta) <sub>&#64;yusuf-conta</sub> | **2** | 1 | <sub>banjul, busumbala</sub> |
 | 111 | [AIxRichlian 🇬🇲](https://github.com/aixrichlian) <sub>&#64;aixrichlian</sub> | **2** | 0 | <sub>The Gambia</sub> |
@@ -961,58 +961,58 @@
 | 319 | [Joshua Amonoo](https://github.com/AmonooJoshua) <sub>&#64;AmonooJoshua</sub> | **0** | 1 | <sub>The Gambia 🇬🇲</sub> |
 | 320 | [andrangovandamus](https://github.com/andrangovandamus) <sub>&#64;andrangovandamus</sub> | **0** | 1 | <sub>Gambia (GM)</sub> |
 | 321 | [Arfang](https://github.com/Arfang) <sub>&#64;Arfang</sub> | **0** | 1 | <sub>Banjul The Gambia</sub> |
-| 322 | [Assan Faal](https://github.com/assanfaal) <sub>&#64;assanfaal</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 323 | [Bubacarr Kah](https://github.com/badembo) <sub>&#64;badembo</sub> | **0** | 1 | <sub>Banjul , The Gambia</sub> |
-| 324 | [Baboucarr Nyass](https://github.com/batista-default) <sub>&#64;batista-default</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 325 | [Brain code technology](https://github.com/braincodetechnology2532) <sub>&#64;braincodetechnology2532</sub> | **0** | 1 | <sub>THE GAMBIA</sub> |
-| 326 | [Brainymass Solutions](https://github.com/Brainymass) <sub>&#64;Brainymass</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 327 | [Asslicker169](https://github.com/Childfil169) <sub>&#64;Childfil169</sub> | **0** | 1 | <sub>Serekunda</sub> |
-| 328 | [muhammed L.Daffeh](https://github.com/daffehebrahima-afk) <sub>&#64;daffehebrahima-afk</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 329 | [ebrima](https://github.com/ebsson) <sub>&#64;ebsson</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 330 | [Edwin Armitage](https://github.com/edwinarmitage) <sub>&#64;edwinarmitage</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 331 | [Ebrima A Touray](https://github.com/Genius-EAT) <sub>&#64;Genius-EAT</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 332 | [Gibril Darboe](https://github.com/GibrilDarboe) <sub>&#64;GibrilDarboe</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 333 | [Muhammed Camara](https://github.com/GMT2-ctr) <sub>&#64;GMT2-ctr</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 334 | [Iconsolve Consulting](https://github.com/iconsolveltd) <sub>&#64;iconsolveltd</sub> | **0** | 1 | <sub>Banjul</sub> |
-| 335 | [Musa&#95;Jallow](https://github.com/jallowm25) <sub>&#64;jallowm25</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 336 | [LAZY-MESTEROO](https://github.com/jengmuhammed93-boop) <sub>&#64;jengmuhammed93-boop</sub> | **0** | 1 | <sub>The Gambia ,Kombo , Banjulinding</sub> |
-| 337 | [Kalilu](https://github.com/kalilousowe32-art) <sub>&#64;kalilousowe32-art</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 338 | [KEMO DIBBA](https://github.com/KINGZGAMBIA) <sub>&#64;KINGZGAMBIA</sub> | **0** | 1 | <sub>GAMBIA</sub> |
-| 339 | [Kebba Ndure](https://github.com/kndure) <sub>&#64;kndure</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 340 | [Mamadou Alpha Jallow](https://github.com/MamadouAlphaJallow) <sub>&#64;MamadouAlphaJallow</sub> | **0** | 1 | <sub>Sere Kunda, The Gambia</sub> |
-| 341 | [Mame860](https://github.com/Mame860) <sub>&#64;Mame860</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 342 | [MamoudWray](https://github.com/MamoudWray) <sub>&#64;MamoudWray</sub> | **0** | 1 | <sub>Banjul, The Gambia</sub> |
-| 343 | [M&amp;T Global Construction Group](https://github.com/mandtglobal) <sub>&#64;mandtglobal</sub> | **0** | 1 | <sub>Bijilo, The Gambia, West Africa</sub> |
-| 344 | [Modou Lamin Jagne](https://github.com/modoulamin23) <sub>&#64;modoulamin23</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 345 | [M. Ceesay](https://github.com/Mr-Bas) <sub>&#64;Mr-Bas</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 346 | [Maimuna B](https://github.com/MunaBj) <sub>&#64;MunaBj</sub> | **0** | 1 | <sub>Banjul</sub> |
-| 347 | [Musa ndow](https://github.com/musandow23-lang) <sub>&#64;musandow23-lang</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 348 | [Niyo Cheryll](https://github.com/Niyo2fine) <sub>&#64;Niyo2fine</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 349 | [Lamin O. Touray](https://github.com/njie2ray) <sub>&#64;njie2ray</sub> | **0** | 1 | <sub>WestCoast Region Gambia</sub> |
-| 350 | [Oceannet Technologies](https://github.com/oceanenetdevelopers) <sub>&#64;oceanenetdevelopers</sub> | **0** | 1 | <sub>Kanifing, The Gambia</sub> |
-| 351 | [omanneh03-hash](https://github.com/omanneh03-hash) <sub>&#64;omanneh03-hash</sub> | **0** | 1 | <sub>gambia</sub> |
-| 352 | [Omar Top](https://github.com/OmaTop) <sub>&#64;OmaTop</sub> | **0** | 1 | <sub>The Gambia 🇬🇲</sub> |
-| 353 | [Oumie-Loum](https://github.com/Oumie-Loum) <sub>&#64;Oumie-Loum</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 354 | [Ousman Jah](https://github.com/ousjah) <sub>&#64;ousjah</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 355 | [ousman kabba](https://github.com/ousmankabba) <sub>&#64;ousmankabba</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 356 | [Peter N.](https://github.com/psndow) <sub>&#64;psndow</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 357 | [Rajkumar M](https://github.com/raj1402rk) <sub>&#64;raj1402rk</sub> | **0** | 1 | <sub>Gunjur</sub> |
-| 358 | [Richard Jackson](https://github.com/Richyjack) <sub>&#64;Richyjack</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 359 | [Seedy Hydara](https://github.com/Shydara1990) <sub>&#64;Shydara1990</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 360 | [Lamin Sonko](https://github.com/SonkoAl-amin) <sub>&#64;SonkoAl-amin</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 361 | [LongLiveGeneralGJX](https://github.com/sqrt-5) <sub>&#64;sqrt-5</sub> | **0** | 1 | <sub>Banjul Gambia</sub> |
-| 362 | [surggaashi](https://github.com/surggaashi) <sub>&#64;surggaashi</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 363 | [Sylla Jeng](https://github.com/SyllaJeng) <sub>&#64;SyllaJeng</sub> | **0** | 1 | <sub>Serekunda, The Gambia</sub> |
-| 364 | [Jarra Cham](https://github.com/theruraleyegambia) <sub>&#64;theruraleyegambia</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 365 | [Katim Jagne](https://github.com/Tim-ex) <sub>&#64;Tim-ex</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 366 | [Muhamed Sarr](https://github.com/visualzbepro) <sub>&#64;visualzbepro</sub> | **0** | 1 | <sub>The Gambia</sub> |
-| 367 | [Wilhelm Nottbohm](https://github.com/WilhelmNottbohm) <sub>&#64;WilhelmNottbohm</sub> | **0** | 1 | <sub>Gambia</sub> |
-| 368 | [Vivian Sylva](https://github.com/Zion-babygirl) <sub>&#64;Zion-babygirl</sub> | **0** | 1 | <sub>Sayer Jobe Avenue, Sukuta</sub> |
-| 369 | [SHERIFF MBYE](https://github.com/2cee14) <sub>&#64;2cee14</sub> | **0** | 0 | <sub>gambia</sub> |
-| 370 | [Angelika Prox-Dampha](https://github.com/a-prox) <sub>&#64;a-prox</sub> | **0** | 0 | <sub>Gambia</sub> |
-| 371 | [Alieu J](https://github.com/ai0ns) <sub>&#64;ai0ns</sub> | **0** | 0 | <sub>The Gambia</sub> |
-| 372 | [Alice Herman](https://github.com/alice92106) <sub>&#64;alice92106</sub> | **0** | 0 | <sub>Gambia</sub> |
-| 373 | [Arret Manneh](https://github.com/Arret2003) <sub>&#64;Arret2003</sub> | **0** | 0 | <sub>Banjul, The Gambia.</sub> |
+| 322 | [Bubacarr Kah](https://github.com/badembo) <sub>&#64;badembo</sub> | **0** | 1 | <sub>Banjul , The Gambia</sub> |
+| 323 | [Baboucarr Nyass](https://github.com/batista-default) <sub>&#64;batista-default</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 324 | [Brain code technology](https://github.com/braincodetechnology2532) <sub>&#64;braincodetechnology2532</sub> | **0** | 1 | <sub>THE GAMBIA</sub> |
+| 325 | [Brainymass Solutions](https://github.com/Brainymass) <sub>&#64;Brainymass</sub> | **0** | 1 | <sub>The Gambia</sub> |
+| 326 | [Asslicker169](https://github.com/Childfil169) <sub>&#64;Childfil169</sub> | **0** | 1 | <sub>Serekunda</sub> |
+| 327 | [muhammed L.Daffeh](https://github.com/daffehebrahima-afk) <sub>&#64;daffehebrahima-afk</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 328 | [ebrima](https://github.com/ebsson) <sub>&#64;ebsson</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 329 | [Edwin Armitage](https://github.com/edwinarmitage) <sub>&#64;edwinarmitage</sub> | **0** | 1 | <sub>The Gambia</sub> |
+| 330 | [Ebrima A Touray](https://github.com/Genius-EAT) <sub>&#64;Genius-EAT</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 331 | [Gibril Darboe](https://github.com/GibrilDarboe) <sub>&#64;GibrilDarboe</sub> | **0** | 1 | <sub>The Gambia</sub> |
+| 332 | [Muhammed Camara](https://github.com/GMT2-ctr) <sub>&#64;GMT2-ctr</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 333 | [Iconsolve Consulting](https://github.com/iconsolveltd) <sub>&#64;iconsolveltd</sub> | **0** | 1 | <sub>Banjul</sub> |
+| 334 | [Musa&#95;Jallow](https://github.com/jallowm25) <sub>&#64;jallowm25</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 335 | [LAZY-MESTEROO](https://github.com/jengmuhammed93-boop) <sub>&#64;jengmuhammed93-boop</sub> | **0** | 1 | <sub>The Gambia ,Kombo , Banjulinding</sub> |
+| 336 | [Kalilu](https://github.com/kalilousowe32-art) <sub>&#64;kalilousowe32-art</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 337 | [KEMO DIBBA](https://github.com/KINGZGAMBIA) <sub>&#64;KINGZGAMBIA</sub> | **0** | 1 | <sub>GAMBIA</sub> |
+| 338 | [Kebba Ndure](https://github.com/kndure) <sub>&#64;kndure</sub> | **0** | 1 | <sub>The Gambia</sub> |
+| 339 | [Mamadou Alpha Jallow](https://github.com/MamadouAlphaJallow) <sub>&#64;MamadouAlphaJallow</sub> | **0** | 1 | <sub>Sere Kunda, The Gambia</sub> |
+| 340 | [Mame860](https://github.com/Mame860) <sub>&#64;Mame860</sub> | **0** | 1 | <sub>The Gambia</sub> |
+| 341 | [MamoudWray](https://github.com/MamoudWray) <sub>&#64;MamoudWray</sub> | **0** | 1 | <sub>Banjul, The Gambia</sub> |
+| 342 | [M&amp;T Global Construction Group](https://github.com/mandtglobal) <sub>&#64;mandtglobal</sub> | **0** | 1 | <sub>Bijilo, The Gambia, West Africa</sub> |
+| 343 | [Modou Lamin Jagne](https://github.com/modoulamin23) <sub>&#64;modoulamin23</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 344 | [M. Ceesay](https://github.com/Mr-Bas) <sub>&#64;Mr-Bas</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 345 | [Maimuna B](https://github.com/MunaBj) <sub>&#64;MunaBj</sub> | **0** | 1 | <sub>Banjul</sub> |
+| 346 | [Musa ndow](https://github.com/musandow23-lang) <sub>&#64;musandow23-lang</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 347 | [Niyo Cheryll](https://github.com/Niyo2fine) <sub>&#64;Niyo2fine</sub> | **0** | 1 | <sub>The Gambia</sub> |
+| 348 | [Lamin O. Touray](https://github.com/njie2ray) <sub>&#64;njie2ray</sub> | **0** | 1 | <sub>WestCoast Region Gambia</sub> |
+| 349 | [Oceannet Technologies](https://github.com/oceanenetdevelopers) <sub>&#64;oceanenetdevelopers</sub> | **0** | 1 | <sub>Kanifing, The Gambia</sub> |
+| 350 | [omanneh03-hash](https://github.com/omanneh03-hash) <sub>&#64;omanneh03-hash</sub> | **0** | 1 | <sub>gambia</sub> |
+| 351 | [Omar Top](https://github.com/OmaTop) <sub>&#64;OmaTop</sub> | **0** | 1 | <sub>The Gambia 🇬🇲</sub> |
+| 352 | [Oumie-Loum](https://github.com/Oumie-Loum) <sub>&#64;Oumie-Loum</sub> | **0** | 1 | <sub>The Gambia</sub> |
+| 353 | [Ousman Jah](https://github.com/ousjah) <sub>&#64;ousjah</sub> | **0** | 1 | <sub>The Gambia</sub> |
+| 354 | [ousman kabba](https://github.com/ousmankabba) <sub>&#64;ousmankabba</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 355 | [Peter N.](https://github.com/psndow) <sub>&#64;psndow</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 356 | [Rajkumar M](https://github.com/raj1402rk) <sub>&#64;raj1402rk</sub> | **0** | 1 | <sub>Gunjur</sub> |
+| 357 | [Richard Jackson](https://github.com/Richyjack) <sub>&#64;Richyjack</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 358 | [Seedy Hydara](https://github.com/Shydara1990) <sub>&#64;Shydara1990</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 359 | [Lamin Sonko](https://github.com/SonkoAl-amin) <sub>&#64;SonkoAl-amin</sub> | **0** | 1 | <sub>The Gambia</sub> |
+| 360 | [LongLiveGeneralGJX](https://github.com/sqrt-5) <sub>&#64;sqrt-5</sub> | **0** | 1 | <sub>Banjul Gambia</sub> |
+| 361 | [surggaashi](https://github.com/surggaashi) <sub>&#64;surggaashi</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 362 | [Sylla Jeng](https://github.com/SyllaJeng) <sub>&#64;SyllaJeng</sub> | **0** | 1 | <sub>Serekunda, The Gambia</sub> |
+| 363 | [Jarra Cham](https://github.com/theruraleyegambia) <sub>&#64;theruraleyegambia</sub> | **0** | 1 | <sub>The Gambia</sub> |
+| 364 | [Katim Jagne](https://github.com/Tim-ex) <sub>&#64;Tim-ex</sub> | **0** | 1 | <sub>The Gambia</sub> |
+| 365 | [Muhamed Sarr](https://github.com/visualzbepro) <sub>&#64;visualzbepro</sub> | **0** | 1 | <sub>The Gambia</sub> |
+| 366 | [Wilhelm Nottbohm](https://github.com/WilhelmNottbohm) <sub>&#64;WilhelmNottbohm</sub> | **0** | 1 | <sub>Gambia</sub> |
+| 367 | [Vivian Sylva](https://github.com/Zion-babygirl) <sub>&#64;Zion-babygirl</sub> | **0** | 1 | <sub>Sayer Jobe Avenue, Sukuta</sub> |
+| 368 | [SHERIFF MBYE](https://github.com/2cee14) <sub>&#64;2cee14</sub> | **0** | 0 | <sub>gambia</sub> |
+| 369 | [Angelika Prox-Dampha](https://github.com/a-prox) <sub>&#64;a-prox</sub> | **0** | 0 | <sub>Gambia</sub> |
+| 370 | [Alieu J](https://github.com/ai0ns) <sub>&#64;ai0ns</sub> | **0** | 0 | <sub>The Gambia</sub> |
+| 371 | [Alice Herman](https://github.com/alice92106) <sub>&#64;alice92106</sub> | **0** | 0 | <sub>Gambia</sub> |
+| 372 | [Arret Manneh](https://github.com/Arret2003) <sub>&#64;Arret2003</sub> | **0** | 0 | <sub>Banjul, The Gambia.</sub> |
+| 373 | [Assan Faal](https://github.com/assanfaal) <sub>&#64;assanfaal</sub> | **0** | 0 | <sub>The Gambia</sub> |
 | 374 | [babou40](https://github.com/babou40) <sub>&#64;babou40</sub> | **0** | 0 | <sub>The Gambia</sub> |
 | 375 | [Badee Kanteh](https://github.com/badeekanteh) <sub>&#64;badeekanteh</sub> | **0** | 0 | <sub>The Gambia</sub> |
 | 376 | [Abu Bakarr Bangura](https://github.com/Bakarrbangs) <sub>&#64;Bakarrbangs</sub> | **0** | 0 | <sub>Bangul, Gambia</sub> |

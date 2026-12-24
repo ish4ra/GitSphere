@@ -233,7 +233,7 @@
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/GUIND0"><img src="https://avatars.githubusercontent.com/u/29681997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GUIND0"><b>Souleymane Guindo</b></a><br><sub>&#64;GUIND0 · 61 followers</sub></td>
+<td><a href="https://github.com/GUIND0"><img src="https://avatars.githubusercontent.com/u/29681997?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GUIND0"><b>Souleymane Guindo</b></a><br><sub>&#64;GUIND0 · 64 followers</sub></td>
 <td align="right"><b>208</b></td>
 <td align="right">148</td>
 <td align="right">56</td>
@@ -431,7 +431,7 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/mkantem"><img src="https://avatars.githubusercontent.com/u/17012616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkantem"><b>Kante Mahamadou</b></a><br><sub>&#64;mkantem · 117 followers</sub></td>
+<td><a href="https://github.com/mkantem"><img src="https://avatars.githubusercontent.com/u/17012616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mkantem"><b>Kante Mahamadou</b></a><br><sub>&#64;mkantem · 118 followers</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">91</td>
 <td align="right">3</td>
@@ -621,8 +621,8 @@
 <tr>
 <td align="right">67</td>
 <td><a href="https://github.com/asmay-diallo"><img src="https://avatars.githubusercontent.com/u/248156695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/asmay-diallo"><b>Asmay Diallo</b></a><br><sub>&#64;asmay-diallo · 0 followers</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">74</td>
+<td align="right"><b>73</b></td>
+<td align="right">71</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

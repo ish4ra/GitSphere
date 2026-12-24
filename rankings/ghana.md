@@ -290,17 +290,17 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><img src="https://github.com/RedHatPentester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB"><b>RedHatPentester/DIGITAL-FORENSICS-CTF-LAB</b></a><br><sub>Custom Built Digital Forensics Labs</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">17</td>
-<td>HTML</td>
+<td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/cutlass"><b>1mrnewton/cutlass</b></a><br><sub>A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent a…</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">23</td>
+<td>Rust</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/cutlass"><b>1mrnewton/cutlass</b></a><br><sub>A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent a…</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">23</td>
-<td>Rust</td>
+<td><img src="https://github.com/RedHatPentester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB"><b>RedHatPentester/DIGITAL-FORENSICS-CTF-LAB</b></a><br><sub>Custom Built Digital Forensics Labs</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">17</td>
+<td>HTML</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -739,11 +739,11 @@
 | No language detected | 8 | ████▎ | 892 | #13 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Python | 7 | ███▊ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
 | Java | 7 | ███▊ | 828 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
-| Rust | 6 | ███▎ | 986 | #14 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
+| Rust | 6 | ███▎ | 991 | #14 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
 | CSS | 4 | ██▏ | 244 | #47 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | C++ | 3 | █▋ | 395 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
 | Go | 3 | █▋ | 317 | #32 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
-| HTML | 2 | █▏ | 181 | #39 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
+| HTML | 2 | █▏ | 182 | #40 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
 | C# | 2 | █▏ | 180 | #35 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
 | Jupyter Notebook | 2 | █▏ | 149 | #43 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
 | Lua | 1 | ▌ | 247 | #12 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |

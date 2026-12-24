@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;489 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;490 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SB.json">JSON</a>
 
 </div>
 
@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/h-a-s-k.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/h-a-s-k/clewd"><b>h-a-s-k/clewd</b></a></td>
-<td align="right"><b>127</b></td>
-<td align="right">1,178</td>
+<td align="right"><b>128</b></td>
+<td align="right">1,176</td>
 <td>JavaScript</td>
 </tr>
 <tr>
@@ -733,7 +733,7 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 38 | ████████ | 65 | #4 <a href="https://github.com/sb-sb/sm-ms-app">sb-sb/sm-ms-app</a> |
-| JavaScript | 14 | ███ | 195 | #1 <a href="https://github.com/h-a-s-k/clewd">h-a-s-k/clewd</a> |
+| JavaScript | 14 | ███ | 196 | #1 <a href="https://github.com/h-a-s-k/clewd">h-a-s-k/clewd</a> |
 | Python | 12 | ██▌ | 57 | #5 <a href="https://github.com/latch-verified/bulk-rnaseq">latch-verified/bulk-rnaseq</a> |
 | TypeScript | 7 | █▌ | 94 | #2 <a href="https://github.com/lininn/openflow">lininn/openflow</a> |
 | HTML | 5 | █ | 5 | #25 <a href="https://github.com/rebays/rebays-website">rebays/rebays-website</a> |

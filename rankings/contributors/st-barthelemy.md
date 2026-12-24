@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../st-barthelemy.md">⭐<br><sub>Repositories</sub><br><sub>🟢 24</sub></a> | <a href="../developers/st-barthelemy.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 7</sub> |
+| <a href="../st-barthelemy.md">⭐<br><sub>Repositories</sub><br><sub>🟢 24</sub></a> | <a href="../developers/st-barthelemy.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 6</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>7</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>6</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;55 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BL.json">JSON</a>
 
 </div>
 
@@ -62,15 +62,6 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><a href="https://github.com/fly-0419-fly"><img src="https://avatars.githubusercontent.com/u/250333794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fly-0419-fly"><b>fly-0419-fly</b></a><br><sub>&#64;fly-0419-fly · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">6</td>
 <td><a href="https://github.com/Morrian144"><img src="https://avatars.githubusercontent.com/u/200026279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morrian144"><b>Morrian</b></a><br><sub>&#64;Morrian144 · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -79,7 +70,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><a href="https://github.com/stbarthvilla"><img src="https://avatars.githubusercontent.com/u/349344691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stbarthvilla"><b>St Barth Villa</b></a><br><sub>&#64;stbarthvilla · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -97,7 +88,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Morrian](https://github.com/Morrian144) <sub>&#64;Morrian144</sub> | **1** | #6 |
+| 🥇 | [Morrian](https://github.com/Morrian144) <sub>&#64;Morrian144</sub> | **1** | #5 |
 
 </details>
 

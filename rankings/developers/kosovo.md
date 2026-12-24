@@ -1017,10 +1017,10 @@
 | 375 | [Donat Gosalci](https://github.com/donatgosalci) <sub>&#64;donatgosalci</sub> | **5** | 17 | <sub>Kosovo</sub> |
 | 376 | [Erion](https://github.com/Erion14) <sub>&#64;Erion14</sub> | **5** | 15 | <sub>Prishtina, Kosovo</sub> |
 | 377 | [Durim Jusaj](https://github.com/durimjusaj) <sub>&#64;durimjusaj</sub> | **5** | 14 | <sub>Prishtine, Kosovo</sub> |
-| 378 | [Arianit](https://github.com/arianit) <sub>&#64;arianit</sub> | **5** | 13 | <sub>Kosovo</sub> |
-| 379 | [Lendrit](https://github.com/Len2) <sub>&#64;Len2</sub> | **5** | 13 | <sub>Kosovo</sub> |
-| 380 | [Nora Iseni](https://github.com/Noraisn) <sub>&#64;Noraisn</sub> | **5** | 13 | <sub>Kosovo</sub> |
-| 381 | [Rrezon](https://github.com/Rrez44) <sub>&#64;Rrez44</sub> | **5** | 13 | <sub>Kosovo</sub> |
+| 378 | [Rrezon](https://github.com/Rrez44) <sub>&#64;Rrez44</sub> | **5** | 14 | <sub>Kosovo</sub> |
+| 379 | [Arianit](https://github.com/arianit) <sub>&#64;arianit</sub> | **5** | 13 | <sub>Kosovo</sub> |
+| 380 | [Lendrit](https://github.com/Len2) <sub>&#64;Len2</sub> | **5** | 13 | <sub>Kosovo</sub> |
+| 381 | [Nora Iseni](https://github.com/Noraisn) <sub>&#64;Noraisn</sub> | **5** | 13 | <sub>Kosovo</sub> |
 | 382 | [Ebrar Dushullovci](https://github.com/ebrardushullovcii) <sub>&#64;ebrardushullovcii</sub> | **5** | 12 | <sub>Prishtina, Kosovo</sub> |
 | 383 | [Drin](https://github.com/DrinMarevci) <sub>&#64;DrinMarevci</sub> | **5** | 10 | <sub>Kosovo</sub> |
 | 384 | [Ismet Hamzaj](https://github.com/IsmetHamzaj) <sub>&#64;IsmetHamzaj</sub> | **5** | 10 | <sub>Kosovo Prizren</sub> |

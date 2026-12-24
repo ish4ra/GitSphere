@@ -414,8 +414,8 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/leoyukin"><img src="https://avatars.githubusercontent.com/u/248577024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leoyukin"><b>Anakin Beckles</b></a><br><sub>&#64;leoyukin · 0 followers</sub></td>
-<td align="right"><b>160</b></td>
-<td align="right">131</td>
+<td align="right"><b>161</b></td>
+<td align="right">132</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -701,6 +701,15 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/theindoaryan"><img src="https://avatars.githubusercontent.com/u/359887224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theindoaryan"><b>sajunix0</b></a><br><sub>&#64;theindoaryan · 0 followers</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">46</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/aaanthonyyy"><img src="https://avatars.githubusercontent.com/u/43044255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaanthonyyy"><b>Anthony Jairam</b></a><br><sub>&#64;aaanthonyyy · 11 followers</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">59</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/868-Anton"><img src="https://avatars.githubusercontent.com/u/65573035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/868-Anton"><b>Anton Graham</b></a><br><sub>&#64;868-Anton · 2 followers</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">50</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/GillianoA"><img src="https://avatars.githubusercontent.com/u/29800396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GillianoA"><b>Gilliano Agard</b></a><br><sub>&#64;GillianoA · 5 followers</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">52</td>
@@ -727,20 +736,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/ZirconiumProgramme"><img src="https://avatars.githubusercontent.com/u/64219611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZirconiumProgramme"><b>Ryan Bramble</b></a><br><sub>&#64;ZirconiumProgramme · 2 followers</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">46</td>
 <td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/theindoaryan"><img src="https://avatars.githubusercontent.com/u/359887224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theindoaryan"><b>sajunix0</b></a><br><sub>&#64;theindoaryan · 0 followers</sub></td>
-<td align="right"><b>58</b></td>
-<td align="right">41</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

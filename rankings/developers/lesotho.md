@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Tumisangkhabisi"><img src="https://avatars.githubusercontent.com/u/239022523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tumisangkhabisi"><b>Tumisang khabisi</b></a><br><sub>&#64;Tumisangkhabisi</sub></td>
-<td align="right"><b>46</b></td>
+<td align="right"><b>47</b></td>
 <td align="right">3</td>
 <td><sub>Lesotho, maseru</sub></td>
 </tr>

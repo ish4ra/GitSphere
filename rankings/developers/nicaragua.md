@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 785</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 787</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -87,17 +87,17 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/linuxmel27"><img src="https://avatars.githubusercontent.com/u/186744180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxmel27"><b>Melvin Pineda</b></a><br><sub>&#64;linuxmel27</sub></td>
-<td align="right"><b>123</b></td>
-<td align="right">0</td>
-<td><sub>Leon, Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">11</td>
 <td><a href="https://github.com/narencastellon"><img src="https://avatars.githubusercontent.com/u/71158095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narencastellon"><b>Naren Castellon</b></a><br><sub>&#64;narencastellon</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">41</td>
 <td><sub>Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><a href="https://github.com/linuxmel27"><img src="https://avatars.githubusercontent.com/u/186744180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linuxmel27"><b>Melvin Pineda</b></a><br><sub>&#64;linuxmel27</sub></td>
+<td align="right"><b>121</b></td>
+<td align="right">0</td>
+<td><sub>Leon, Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/donmanueldev"><img src="https://avatars.githubusercontent.com/u/46093689?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/donmanueldev"><b>Manuel Duarte 🌋</b></a><br><sub>&#64;donmanueldev</sub></td>
-<td align="right"><b>95</b></td>
+<td align="right"><b>94</b></td>
 <td align="right">62</td>
 <td><sub>Nicaragua</sub></td>
 </tr>
@@ -1673,7 +1673,7 @@
 | Nueva Guinea | 7 | ▎ | #44 <a href="https://github.com/darwinsalinas">&#64;darwinsalinas</a> |
 | León | 7 | ▎ | #56 <a href="https://github.com/slzno">&#64;slzno</a> |
 | Managua Nicaragua | 7 | ▎ | #126 <a href="https://github.com/williamjmorenor">&#64;williamjmorenor</a> |
-| Leon | 6 | ▏ | #10 <a href="https://github.com/linuxmel27">&#64;linuxmel27</a> |
+| Leon | 6 | ▏ | #11 <a href="https://github.com/linuxmel27">&#64;linuxmel27</a> |
 | Estelí | 6 | ▏ | #17 <a href="https://github.com/felixicaza">&#64;felixicaza</a> |
 | Chinandega | 6 | ▏ | #48 <a href="https://github.com/ruckonic">&#64;ruckonic</a> |
 | Matagalpa | 6 | ▏ | #136 <a href="https://github.com/RochaMoran">&#64;RochaMoran</a> |

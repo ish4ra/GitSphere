@@ -234,22 +234,22 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><img src="https://github.com/Muller9596.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muller9596/foxigrow"><b>Muller9596/foxigrow</b></a><br><sub>http://github.com/pacifio/atlas</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><img src="https://github.com/YafetGetu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YafetGetu/telegram-member-scraper-adder"><b>YafetGetu/telegram-member-scraper-adder</b></a><br><sub>Free Telegram Member Manager(adder/scraper) - A Python tool for educational API learning. Includes member scraping and…</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">18</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">32</td>
+<td><img src="https://github.com/Muller9596.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Muller9596/foxigrow"><b>Muller9596/foxigrow</b></a><br><sub>http://github.com/pacifio/atlas</sub></td>
+<td align="right"><b>125</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
 <td align="right">33</td>
 <td><img src="https://github.com/dagmawibabi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dagmawibabi/NativeChat"><b>dagmawibabi/NativeChat</b></a><br><sub>NativeChat is a powerful application designed to bring seamless, context-aware interactions to your mobile device. Usin…</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>123</b></td>
 <td align="right">18</td>
 <td>Dart</td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><img src="https://github.com/devefy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devefy/Flutter-Minimal-Shopping-App-UI"><b>devefy/Flutter-Minimal-Shopping-App-UI</b></a></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">49</td>
 <td>Dart</td>
 </tr>
@@ -738,7 +738,7 @@
 | PHP | 11 | █████▉ | 994 | #20 <a href="https://github.com/nabilhassen/laravel-usage-limiter">nabilhassen/laravel-usage-limiter</a> |
 | TypeScript | 10 | █████▍ | 1.1k | #13 <a href="https://github.com/yohannesgk/blacksmith">yohannesgk/blacksmith</a> |
 | Rust | 9 | ████▊ | 6.3k | #1 <a href="https://github.com/frectonz/sql-studio">frectonz/sql-studio</a> |
-| No language detected | 8 | ████▎ | 742 | #18 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
+| No language detected | 8 | ████▎ | 740 | #18 <a href="https://github.com/BisratYalew/python-cheatsheet">BisratYalew/python-cheatsheet</a> |
 | C++ | 5 | ██▋ | 316 | #72 <a href="https://github.com/YafetGetu/Chat-Application-CPP">YafetGetu/Chat-Application-CPP</a> |
 | JavaScript | 4 | ██▏ | 368 | #23 <a href="https://github.com/Bereky/mern-ecommerce">Bereky/mern-ecommerce</a> |
 | Kotlin | 2 | █▏ | 945 | #7 <a href="https://github.com/Eul45/omni-search">Eul45/omni-search</a> |

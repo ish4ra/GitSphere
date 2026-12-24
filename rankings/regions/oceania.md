@@ -47,7 +47,7 @@
 | 7 | <img src="https://avatars.githubusercontent.com/u/346999?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jph00"><b>Jeremy Howard</b></a> <sub>&#64;jph00</sub> | <b>7,814</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/8456633?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/jesseduffield"><b>Jesse Duffield</b></a> <sub>&#64;jesseduffield</sub> | <b>7,124</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/7171?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/davecheney"><b>Dave Cheney</b></a> <sub>&#64;davecheney</sub> | <b>6,971</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/74385?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/rstacruz"><b>Rico Sta. Cruz</b></a> <sub>&#64;rstacruz</sub> | <b>6,743</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/74385?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/rstacruz"><b>Rico Sta. Cruz</b></a> <sub>&#64;rstacruz</sub> | <b>6,742</b> | 🇦🇺 <a href="../developers/australia.md">Australia</a> |
 
 ### 🔥 Top contributors in Oceania
 
@@ -84,7 +84,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 | :-- | --: | --: | --: | --: |
 | 🇫🇯 <a href="../fiji.md">Fiji</a> | 🟡 <a href="../fiji.md">100</a> | 2.8k | 🟢 <a href="../developers/fiji.md">1,000</a> | 🟡 <a href="../contributors/fiji.md">393</a> |
 | 🇳🇨 <a href="../new-caledonia.md">New Caledonia</a> | 🟡 <a href="../new-caledonia.md">100</a> | 2.3k | 🟢 <a href="../developers/new-caledonia.md">320</a> | 🟢 <a href="../contributors/new-caledonia.md">136</a> |
-| 🇸🇧 <a href="../solomon-islands.md">Solomon Islands</a> | 🟢 <a href="../solomon-islands.md">100</a> | 489 | 🟢 <a href="../developers/solomon-islands.md">96</a> | 🟢 <a href="../contributors/solomon-islands.md">29</a> |
+| 🇸🇧 <a href="../solomon-islands.md">Solomon Islands</a> | 🟢 <a href="../solomon-islands.md">100</a> | 490 | 🟢 <a href="../developers/solomon-islands.md">96</a> | 🟢 <a href="../contributors/solomon-islands.md">29</a> |
 | 🇵🇬 <a href="../papua-new-guinea.md">Papua New Guinea</a> | 🟡 <a href="../papua-new-guinea.md">100</a> | 304 | 🟢 <a href="../developers/papua-new-guinea.md">753</a> | 🟢 <a href="../contributors/papua-new-guinea.md">314</a> |
 | 🇻🇺 <a href="../vanuatu.md">Vanuatu</a> | 🟢 <a href="../vanuatu.md">100</a> | 54 | 🟢 <a href="../developers/vanuatu.md">80</a> | 🟢 <a href="../contributors/vanuatu.md">20</a> |
 
@@ -95,7 +95,7 @@ Every country of Oceania side by side. Select a count to open that ranking; the 
 | 🇲🇭 <a href="../marshall-islands.md">Marshall Islands</a> | 🟡 <a href="../marshall-islands.md">100</a> | 8.3k | 🟢 <a href="../developers/marshall-islands.md">45</a> | 🟢 <a href="../contributors/marshall-islands.md">11</a> |
 | 🇫🇲 <a href="../micronesia.md">Micronesia</a> | 🟢 <a href="../micronesia.md">100</a> | 125 | 🟢 <a href="../developers/micronesia.md">26</a> | 🟢 <a href="../contributors/micronesia.md">5</a> |
 | 🇬🇺 <a href="../guam.md">Guam</a> | 🟢 <a href="../guam.md">100</a> | 122 | 🟢 <a href="../developers/guam.md">182</a> | 🟢 <a href="../contributors/guam.md">36</a> |
-| 🇺🇲 <a href="../u-s-outlying-islands.md">U.S. Outlying Islands</a> | 🟢 <a href="../u-s-outlying-islands.md">100</a> | 103 | 🟢 <a href="../developers/u-s-outlying-islands.md">16</a> | 🟢 <a href="../contributors/u-s-outlying-islands.md">3</a> |
+| 🇺🇲 <a href="../u-s-outlying-islands.md">U.S. Outlying Islands</a> | 🟢 <a href="../u-s-outlying-islands.md">100</a> | 104 | 🟢 <a href="../developers/u-s-outlying-islands.md">16</a> | 🟢 <a href="../contributors/u-s-outlying-islands.md">3</a> |
 | 🇵🇼 <a href="../palau.md">Palau</a> | 🟢 <a href="../palau.md">79</a> | 36 | 🟢 <a href="../developers/palau.md">17</a> | 🟢 <a href="../contributors/palau.md">4</a> |
 | 🇲🇵 <a href="../northern-mariana-islands.md">Northern Mariana Islands</a> | 🟢 <a href="../northern-mariana-islands.md">100</a> | 27 | 🟢 <a href="../developers/northern-mariana-islands.md">18</a> | 🟢 <a href="../contributors/northern-mariana-islands.md">5</a> |
 | 🇳🇷 <a href="../nauru.md">Nauru</a> | 🟢 <a href="../nauru.md">75</a> | 22 | 🟢 <a href="../developers/nauru.md">15</a> | 🟢 <a href="../contributors/nauru.md">5</a> |

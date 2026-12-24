@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea-bissau.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/guinea-bissau.md">👥<br><sub>Developers</sub><br><sub>🟢 60</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 25</sub> |
+| <a href="../guinea-bissau.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | <a href="../developers/guinea-bissau.md">👥<br><sub>Developers</sub><br><sub>🟢 61</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 26</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>25</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>26</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;1.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GW.json">JSON</a>
 
 </div>
 
@@ -98,6 +98,15 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/pastoreduardo235-creator"><img src="https://avatars.githubusercontent.com/u/232219450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pastoreduardo235-creator"><b>Eduardo Dos Santos Teodoro</b></a><br><sub>&#64;pastoreduardo235-creator · 0 followers</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">3</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/ibanora"><img src="https://avatars.githubusercontent.com/u/63759766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibanora"><b>Idrissa Banora</b></a><br><sub>&#64;ibanora · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
@@ -106,7 +115,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/baldeinfamara10-droid"><img src="https://avatars.githubusercontent.com/u/261684557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baldeinfamara10-droid"><b>Infamara bruxo07</b></a><br><sub>&#64;baldeinfamara10-droid · 0 followers</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
@@ -115,7 +124,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><a href="https://github.com/gilgilberto31"><img src="https://avatars.githubusercontent.com/u/52712977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gilgilberto31"><b>Gilberto Gil</b></a><br><sub>&#64;gilgilberto31 · 0 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">3</td>
@@ -124,7 +133,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><a href="https://github.com/snrpato"><img src="https://avatars.githubusercontent.com/u/35657683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/snrpato"><b>PA Mensah</b></a><br><sub>&#64;snrpato · 103 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -133,7 +142,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/mamadudarame"><img src="https://avatars.githubusercontent.com/u/39845955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mamadudarame"><b>Mamadu Darame</b></a><br><sub>&#64;mamadudarame · 1 followers</sub></td>
 <td align="right"><b>4</b></td>
 <td align="right">2</td>
@@ -142,7 +151,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/DionisioSeuna"><img src="https://avatars.githubusercontent.com/u/72158735?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DionisioSeuna"><b>Dionisio Seuna</b></a><br><sub>&#64;DionisioSeuna · 6 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -151,7 +160,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/Arcangel002"><img src="https://avatars.githubusercontent.com/u/115397042?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arcangel002"><b>Chinoza Eze</b></a><br><sub>&#64;Arcangel002 · 1 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">1</td>
@@ -160,7 +169,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">17</td>
 <td><a href="https://github.com/emanuelnanquida779-oss"><img src="https://avatars.githubusercontent.com/u/251407086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emanuelnanquida779-oss"><b>Emanuking</b></a><br><sub>&#64;emanuelnanquida779-oss · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -169,7 +178,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">18</td>
 <td><a href="https://github.com/mobiss-dev"><img src="https://avatars.githubusercontent.com/u/297487370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mobiss-dev"><b>MOBISS SARL</b></a><br><sub>&#64;mobiss-dev · 0 followers</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">0</td>
@@ -178,7 +187,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><a href="https://github.com/jrzeus919-eng"><img src="https://avatars.githubusercontent.com/u/285050292?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrzeus919-eng"><b>Zeusjr</b></a><br><sub>&#64;jrzeus919-eng · 1 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -187,7 +196,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><a href="https://github.com/alaibaldebalde"><img src="https://avatars.githubusercontent.com/u/313128134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaibaldebalde"><b>AlaiBalde-dev</b></a><br><sub>&#64;alaibaldebalde · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -196,7 +205,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><a href="https://github.com/bruyby"><img src="https://avatars.githubusercontent.com/u/32962373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bruyby"><b>Caitson Canpintam</b></a><br><sub>&#64;bruyby · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -205,7 +214,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><a href="https://github.com/ckingm1234-ship-it"><img src="https://avatars.githubusercontent.com/u/260754200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ckingm1234-ship-it"><b>Cheester king</b></a><br><sub>&#64;ckingm1234-ship-it · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -214,7 +223,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><a href="https://github.com/darlinggb"><img src="https://avatars.githubusercontent.com/u/256399609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlinggb"><b>DARLING SARL</b></a><br><sub>&#64;darlinggb · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -223,7 +232,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">24</td>
 <td><a href="https://github.com/fcdprestacao"><img src="https://avatars.githubusercontent.com/u/318645813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcdprestacao"><b>FCD</b></a><br><sub>&#64;fcdprestacao · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/ItchonDev"><img src="https://avatars.githubusercontent.com/u/214507122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItchonDev"><b>Itchon Cardoso</b></a><br><sub>&#64;ItchonDev · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -241,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/jailsonpeti"><img src="https://avatars.githubusercontent.com/u/163205800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jailsonpeti"><b>jailsonpeti</b></a><br><sub>&#64;jailsonpeti · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -270,7 +279,8 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Atchutchi B Ferreira](https://github.com/atchutchi) <sub>&#64;atchutchi</sub> | **5** | #1 |
-| 🥈 | [Mamadu Darame](https://github.com/mamadudarame) <sub>&#64;mamadudarame</sub> | **1** | #13 |
+| 🥈 | [Eduardo Dos Santos Teodoro](https://github.com/pastoreduardo235-creator) <sub>&#64;pastoreduardo235-creator</sub> | **3** | #9 |
+| 🥉 | [Mamadu Darame](https://github.com/mamadudarame) <sub>&#64;mamadudarame</sub> | **1** | #14 |
 
 </details>
 
@@ -278,7 +288,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 60 of 60 discovered developers (0 awaiting measurement).
+- **Measured:** 61 of 61 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 17 Dec 2026.

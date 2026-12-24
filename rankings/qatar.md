@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 760</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/qatar.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 761</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
+<td><img src="https://github.com/Mohamed-Zeghlache.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script"><b>Mohamed-Zeghlache/AD-Assessment-PowerShell-Script</b></a><br><sub>PowerShell scripts that audit Active Directory and produce interactive, offline HTML reports: topology, DCs, accounts,…</sub></td>
+<td align="right"><b>114</b></td>
+<td align="right">24</td>
+<td>PowerShell</td>
+</tr>
+<tr>
+<td align="right">26</td>
 <td><img src="https://github.com/andrewheiss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andrewheiss/colourlovers"><b>andrewheiss/colourlovers</b></a><br><sub>🎨 📦 R Client for the COLOURlovers API</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">7</td>
 <td>R</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><img src="https://github.com/Mohamed-Zeghlache.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script"><b>Mohamed-Zeghlache/AD-Assessment-PowerShell-Script</b></a><br><sub>PowerShell scripts that audit Active Directory and produce interactive, offline HTML reports: topology, DCs, accounts,…</sub></td>
-<td align="right"><b>112</b></td>
-<td align="right">24</td>
-<td>PowerShell</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
-<td><img src="https://github.com/Bewinxed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bewinxed/river.ts"><b>Bewinxed/river.ts</b></a><br><sub>Easy, Composable, and type-safe Server-Sent Events (SSE) &amp; Websocket Messages</sub></td>
-<td align="right"><b>109</b></td>
-<td align="right">3</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">29</td>
 <td><img src="https://github.com/qcri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/qcri/LLMeBench"><b>qcri/LLMeBench</b></a><br><sub>Benchmarking Large Language Models</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">22</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><img src="https://github.com/Bewinxed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bewinxed/river.ts"><b>Bewinxed/river.ts</b></a><br><sub>Easy, Composable, and type-safe Server-Sent Events (SSE) &amp; Websocket Messages</sub></td>
+<td align="right"><b>108</b></td>
+<td align="right">3</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -746,7 +746,7 @@
 | PHP | 3 | █ | 147 | #52 <a href="https://github.com/iamwebwiz/staff-management-system">iamwebwiz/staff-management-system</a> |
 | Go | 1 | ▍ | 310 | #3 <a href="https://github.com/yusuf-musleh/mmar">yusuf-musleh/mmar</a> |
 | Typst | 1 | ▍ | 293 | #5 <a href="https://github.com/andrewheiss/hikmah-academic-quarto">andrewheiss/hikmah-academic-quarto</a> |
-| PowerShell | 1 | ▍ | 112 | #26 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |
+| PowerShell | 1 | ▍ | 114 | #25 <a href="https://github.com/Mohamed-Zeghlache/AD-Assessment-PowerShell-Script">Mohamed-Zeghlache/AD-Assessment-PowerSh…</a> |
 | Dart | 1 | ▍ | 74 | #42 <a href="https://github.com/aadilkhalifa/virtual-try-on">aadilkhalifa/virtual-try-on</a> |
 | CSS | 1 | ▍ | 65 | #48 <a href="https://github.com/andrewheiss/Global-Pandoc-files">andrewheiss/Global-Pandoc-files</a> |
 | TeX | 1 | ▍ | 64 | #50 <a href="https://github.com/andrewheiss/portable-pandoc-magic">andrewheiss/portable-pandoc-magic</a> |

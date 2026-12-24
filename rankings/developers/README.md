@@ -100,7 +100,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 47 | 🇸🇿 [Eswatini](./eswatini.md) | 🟢 368 | 816 | <sub>&#64;wandilemawelela · 197</sub> |
 | 48 | 🇸🇨 [Seychelles](./seychelles.md) | 🟢 195 | 470 | <sub>&#64;PandaVPN · 129</sub> |
 | 49 | 🇩🇯 [Djibouti](./djibouti.md) | 🟢 203 | 302 | <sub>&#64;bassim18ramad · 37</sub> |
-| 50 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 60 | 146 | <sub>&#64;snrpato · 103</sub> |
+| 50 | 🇬🇼 [Guinea-Bissau](./guinea-bissau.md) | 🟢 61 | 146 | <sub>&#64;snrpato · 103</sub> |
 | 51 | 🇬🇶 [Equatorial Guinea](./equatorial-guinea.md) | 🟢 88 | 143 | <sub>&#64;gracycode · 55</sub> |
 | 52 | 🇨🇫 [Central African Republic](./central-african-republic.md) | 🟢 33 | 139 | <sub>&#64;xusenlin · 129</sub> |
 | 53 | 🇸🇹 [São Tomé &amp; Príncipe](./sao-tome-principe.md) | 🟢 22 | 132 | <sub>&#64;benildebonfim · 45</sub> |
@@ -223,7 +223,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 46 | 🇦🇽 [Åland Islands](./aland-islands.md) | 🟢 135 | 1.3k | <sub>&#64;rahulwagh · 634</sub> |
 | 47 | 🇬🇬 [Guernsey](./guernsey.md) | 🟢 149 | 1.0k | <sub>&#64;damieng · 776</sub> |
 | 48 | 🇲🇨 [Monaco](./monaco.md) | 🟢 383 | 949 | <sub>&#64;aplatoff · 131</sub> |
-| 49 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 135 | 693 | <sub>&#64;kruseio · 189</sub> |
+| 49 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟢 135 | 692 | <sub>&#64;kruseio · 189</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟢 129 | 573 | <sub>&#64;agustingianni · 216</sub> |
 | 51 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟢 63 | 368 | <sub>&#64;10d9e · 107</sub> |
 | 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 100 | 326 | <sub>&#64;xin-amen · 147</sub> |
@@ -258,14 +258,14 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 22 | 🇨🇼 [Curaçao](./curacao.md) | 🟢 85 | 887 | <sub>&#64;BalusC · 447</sub> |
 | 23 | 🇬🇵 [Guadeloupe](./guadeloupe.md) | 🟢 273 | 779 | <sub>&#64;iamcryptoki · 142</sub> |
 | 24 | 🇻🇬 [British Virgin Islands](./british-virgin-islands.md) | 🟢 84 | 733 | <sub>&#64;justmoon · 557</sub> |
-| 25 | 🇧🇿 [Belize](./belize.md) | 🟢 374 | 635 | <sub>&#64;AlexDev404 · 110</sub> |
+| 25 | 🇧🇿 [Belize](./belize.md) | 🟢 373 | 635 | <sub>&#64;AlexDev404 · 110</sub> |
 | 26 | 🇱🇨 [St. Lucia](./st-lucia.md) | 🟢 206 | 493 | <sub>&#64;johnsBeharry · 140</sub> |
 | 27 | 🇲🇶 [Martinique](./martinique.md) | 🟢 181 | 436 | <sub>&#64;diasjorge · 84</sub> |
 | 28 | 🇰🇳 [St. Kitts &amp; Nevis](./st-kitts-nevis.md) | 🟢 60 | 293 | <sub>&#64;Allisterh · 66</sub> |
 | 29 | 🇦🇬 [Antigua &amp; Barbuda](./antigua-barbuda.md) | 🟢 61 | 283 | <sub>&#64;iluvvamps · 153</sub> |
 | 30 | 🇦🇼 [Aruba](./aruba.md) | 🟢 157 | 250 | <sub>&#64;EstherPlomp · 70</sub> |
 | 31 | 🇧🇶 [Caribbean Netherlands](./caribbean-netherlands.md) | 🟢 48 | 215 | <sub>&#64;UncleJ4ck · 150</sub> |
-| 32 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟢 43 | 191 | <sub>&#64;karimcambridge · 145</sub> |
+| 32 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟢 43 | 190 | <sub>&#64;karimcambridge · 145</sub> |
 | 33 | 🇩🇲 [Dominica](./dominica.md) | 🟢 91 | 89 | <sub>&#64;josuejs23 · 19</sub> |
 | 34 | 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟢 35 | 74 | <sub>&#64;doobeh · 37</sub> |
 | 35 | 🇲🇫 [St. Martin](./st-martin.md) | 🟢 26 | 51 | <sub>&#64;Sandra97 · 21</sub> |
@@ -320,7 +320,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 15 | 🇳🇷 [Nauru](./nauru.md) | 🟢 15 | 133 | <sub>&#64;Melonbwead · 113</sub> |
 | 16 | 🇼🇸 [Samoa](./samoa.md) | 🟢 45 | 106 | <sub>&#64;Green-Ranger11 · 33</sub> |
 | 17 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟢 16 | 102 | <sub>&#64;IiDxmon · 89</sub> |
-| 18 | 🇫🇲 [Micronesia](./micronesia.md) | 🟢 26 | 82 | <sub>&#64;MotherSphere · 60</sub> |
+| 18 | 🇫🇲 [Micronesia](./micronesia.md) | 🟢 26 | 83 | <sub>&#64;MotherSphere · 61</sub> |
 | 19 | 🇻🇺 [Vanuatu](./vanuatu.md) | 🟢 80 | 66 | <sub>&#64;alfnitacoder · 16</sub> |
 | 20 | 🇲🇵 [Northern Mariana Islands](./northern-mariana-islands.md) | 🟢 18 | 61 | <sub>&#64;donnaada · 27</sub> |
 | 21 | 🇹🇻 [Tuvalu](./tuvalu.md) | 🟢 25 | 57 | <sub>&#64;enaros · 20</sub> |

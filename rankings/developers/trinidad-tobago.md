@@ -1013,7 +1013,7 @@
 | 371 | [Kervon Ryan](https://github.com/kervonryan) <sub>&#64;kervonryan</sub> | **0** | 18 | <sub>Trinidad &amp; Tobago</sub> |
 | 372 | [Lyxc](https://github.com/Arlyxs) <sub>&#64;Arlyxs</sub> | **0** | 17 | <sub>Trinidad and Tobago</sub> |
 | 373 | [Kerlan London](https://github.com/kerlanlondon) <sub>&#64;kerlanlondon</sub> | **0** | 17 | <sub>Tobago</sub> |
-| 374 | [sajunix0](https://github.com/theindoaryan) <sub>&#64;theindoaryan</sub> | **0** | 16 | <sub>Trinidad and Tobago</sub> |
+| 374 | [sajunix0](https://github.com/theindoaryan) <sub>&#64;theindoaryan</sub> | **0** | 17 | <sub>Trinidad and Tobago</sub> |
 | 375 | [Aidan Baldeosingh](https://github.com/AidanBaldeo) <sub>&#64;AidanBaldeo</sub> | **0** | 15 | <sub>Trinidad and Tobago</sub> |
 | 376 | [Justin Baldeosingh](https://github.com/Boldoosang) <sub>&#64;Boldoosang</sub> | **0** | 15 | <sub>Trinidad and Tobago</sub> |
 | 377 | [Nailah Lewis](https://github.com/Lewis3ai) <sub>&#64;Lewis3ai</sub> | **0** | 15 | <sub>Trinidad and Tobago</sub> |

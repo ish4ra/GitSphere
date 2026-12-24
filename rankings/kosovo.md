@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><img src="https://github.com/majlindavdylaj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/majlindavdylaj/ChatAppTutorial"><b>majlindavdylaj/ChatAppTutorial</b></a></td>
 <td align="right"><b>126</b></td>
-<td align="right">98</td>
+<td align="right">95</td>
 <td>Java</td>
 </tr>
 <tr>

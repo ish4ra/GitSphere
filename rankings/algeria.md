@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;71k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;71k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/DZ.json">JSON</a>
 
 </div>
 
@@ -641,23 +641,23 @@
 <tr>
 <td align="right">89</td>
 <td><img src="https://github.com/AbderrahmeneDZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AbderrahmeneDZ/Wilaya-Of-Algeria"><b>AbderrahmeneDZ/Wilaya-Of-Algeria</b></a><br><sub>a json array of all wilayas of Algeria, each object contains the code, latin name, arabic name, and position on the map</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>132</b></td>
 <td align="right">41</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><img src="https://github.com/aimen08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aimen08/shotx"><b>aimen08/shotx</b></a><br><sub>Modern macOS screen capture for the menu bar.</sub></td>
-<td align="right"><b>129</b></td>
-<td align="right">6</td>
-<td>Swift</td>
-</tr>
-<tr>
-<td align="right">91</td>
 <td><img src="https://github.com/joker25000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/joker25000/DZGEN"><b>joker25000/DZGEN</b></a><br><sub>🏗 DZGEN - Works with Kali Linux tools</sub></td>
 <td align="right"><b>128</b></td>
 <td align="right">41</td>
 <td>Shell</td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><img src="https://github.com/aimen08.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aimen08/shotx"><b>aimen08/shotx</b></a><br><sub>Modern macOS screen capture for the menu bar.</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">6</td>
+<td>Swift</td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><img src="https://github.com/strlrd-29.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/strlrd-29/shadcn-ui-form-builder"><b>strlrd-29/shadcn-ui-form-builder</b></a><br><sub>Shadcn/ui form builder.</sub></td>
-<td align="right"><b>125</b></td>
+<td align="right"><b>124</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><img src="https://github.com/amineboutarfi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amineboutarfi/google_maps_scraper"><b>amineboutarfi/google&#95;maps&#95;scraper</b></a></td>
-<td align="right"><b>120</b></td>
-<td align="right">71</td>
-<td>Python</td>
+<td><img src="https://github.com/LotfiBoukhemerra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker"><b>LotfiBoukhemerra/Battery-Health-Checker</b></a><br><sub>A Windows tool to check laptop battery health.</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">10</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">98</td>
-<td><img src="https://github.com/LotfiBoukhemerra.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker"><b>LotfiBoukhemerra/Battery-Health-Checker</b></a><br><sub>A Windows tool to check laptop battery health.</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">10</td>
-<td>Dart</td>
+<td><img src="https://github.com/amineboutarfi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amineboutarfi/google_maps_scraper"><b>amineboutarfi/google&#95;maps&#95;scraper</b></a></td>
+<td align="right"><b>118</b></td>
+<td align="right">71</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><img src="https://github.com/01walid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/01walid/goarabic"><b>01walid/goarabic</b></a><br><sub>A Go Lang package for dealing with Arabic text.</sub></td>
+<td><img src="https://github.com/Kind-Unes.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Kind-Unes/HabitNow"><b>Kind-Unes/HabitNow</b></a><br><sub>Free, open-source Flutter app for Android and iOS that combines a habit tracker, a to-do list, recurring tasks and a fo…</sub></td>
 <td align="right"><b>115</b></td>
-<td align="right">27</td>
-<td>Go</td>
+<td align="right">42</td>
+<td>Dart</td>
 </tr>
 </tbody>
 </table>
@@ -735,19 +735,19 @@
 | Python | 28 | ████████ | 23k | #2 <a href="https://github.com/Manisso/fsociety">Manisso/fsociety</a> |
 | TypeScript | 12 | ███▍ | 8.7k | #4 <a href="https://github.com/Younesfdj/gitfut">Younesfdj/gitfut</a> |
 | No language detected | 7 | ██ | 3.6k | #9 <a href="https://github.com/h4x0r-dz/Leaked-Credentials">h4x0r-dz/Leaked-Credentials</a> |
+| Dart | 7 | ██ | 2.0k | #11 <a href="https://github.com/aissat/easy_localization">aissat/easy&#95;localization</a> |
 | Kotlin | 6 | █▊ | 2.9k | #7 <a href="https://github.com/abdallahmehiz/mpvKt">abdallahmehiz/mpvKt</a> |
 | HTML | 6 | █▊ | 2.0k | #12 <a href="https://github.com/azouaoui-med/pro-sidebar-template">azouaoui-med/pro-sidebar-template</a> |
-| Dart | 6 | █▊ | 1.8k | #11 <a href="https://github.com/aissat/easy_localization">aissat/easy&#95;localization</a> |
 | Shell | 4 | █▏ | 1.8k | #10 <a href="https://github.com/M4sc3r4n0/Evil-Droid">M4sc3r4n0/Evil-Droid</a> |
 | JavaScript | 4 | █▏ | 972 | #33 <a href="https://github.com/samirdjelal/mail-dev">samirdjelal/mail-dev</a> |
 | PHP | 4 | █▏ | 612 | #47 <a href="https://github.com/kossa/laradminator">kossa/laradminator</a> |
 | Java | 3 | ▉ | 692 | #44 <a href="https://github.com/redouane59/twittered">redouane59/twittered</a> |
 | Jupyter Notebook | 2 | ▋ | 3.5k | #3 <a href="https://github.com/x4nth055/pythoncode-tutorials">x4nth055/pythoncode-tutorials</a> |
 | Vue | 2 | ▋ | 855 | #18 <a href="https://github.com/yaminncco/vue-sidebar-menu">yaminncco/vue-sidebar-menu</a> |
-| Swift | 2 | ▋ | 669 | #22 <a href="https://github.com/aimen08/noty">aimen08/noty</a> |
-| Go | 2 | ▋ | 515 | #30 <a href="https://github.com/edaywalid/undo">edaywalid/undo</a> |
+| Swift | 2 | ▋ | 668 | #22 <a href="https://github.com/aimen08/noty">aimen08/noty</a> |
 | Batchfile | 2 | ▋ | 286 | #73 <a href="https://github.com/haithamaouati/BW11">haithamaouati/BW11</a> |
 | HLSL | 1 | ▎ | 17k | #1 <a href="https://github.com/skuza-oss/vodka">skuza-oss/vodka</a> |
+| Go | 1 | ▎ | 400 | #30 <a href="https://github.com/edaywalid/undo">edaywalid/undo</a> |
 | GDScript | 1 | ▎ | 368 | #32 <a href="https://github.com/OBKF/Godot-Trail-System">OBKF/Godot-Trail-System</a> |
 | C | 1 | ▎ | 344 | #34 <a href="https://github.com/skuza-oss/downhill-revived">skuza-oss/downhill-revived</a> |
 | Pascal | 1 | ▎ | 319 | #37 <a href="https://github.com/sb53systems/G-Code-Flow-Temperature-Controller">sb53systems/G-Code-Flow-Temperature-Con…</a> |

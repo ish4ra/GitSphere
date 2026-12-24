@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/myanmar-burma.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 826</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;14&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;12k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MM.json">JSON</a>
 
 </div>
 
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/myanmar-software-engineers.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/myanmar-software-engineers/myanmar-software-engineers.github.io"><b>myanmar-software-engineers/myanmar-software-engineers.github.io</b></a><br><sub>Myanmar Software Engineers Official Website</sub></td>
 <td align="right"><b>131</b></td>
-<td align="right">246</td>
+<td align="right">244</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/KhunHtetzNaing.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KhunHtetzNaing/SRPatch-X"><b>KhunHtetzNaing/SRPatch-X</b></a><br><sub>Android APK signature killer supporting PMS, IO, and SVC hooking methods</sub></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">36</td>
 <td>Kotlin</td>
 </tr>
@@ -741,7 +741,7 @@
 | C++ | 5 | ██▍ | 712 | #8 <a href="https://github.com/sailay1996/WerTrigger">sailay1996/WerTrigger</a> |
 | PHP | 5 | ██▍ | 662 | #11 <a href="https://github.com/myokyawhtun/PDFMerger">myokyawhtun/PDFMerger</a> |
 | Dart | 4 | █▉ | 226 | #28 <a href="https://github.com/ko-htut/yoyo-player">ko-htut/yoyo-player</a> |
-| Kotlin | 3 | █▍ | 244 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
+| Kotlin | 3 | █▍ | 243 | #23 <a href="https://github.com/KhunHtetzNaing/SRPatch-X">KhunHtetzNaing/SRPatch-X</a> |
 | HTML | 3 | █▍ | 216 | #31 <a href="https://github.com/lwinmoepaing/html-and-css-beginner-to-super-beginner-ebook">lwinmoepaing/html-and-css-beginner-to-s…</a> |
 | Shell | 3 | █▍ | 185 | #37 <a href="https://github.com/naingyeminn/ntfsx">naingyeminn/ntfsx</a> |
 | PowerShell | 2 | █ | 306 | #18 <a href="https://github.com/sailay1996/cve-2020-1337-poc">sailay1996/cve-2020-1337-poc</a> |

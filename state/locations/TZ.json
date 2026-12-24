@@ -6,9 +6,9 @@
 "terms": {"count":145,"fingerprint":"145:8dc5bbcf"},
 "termIndex": 14,
 "specIndex": 0,
-"active": {"term":"Dar es Salaam","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T01:38:44.008Z","stats":{"splits":27,"leaves":26,"pages":49}},
+"active": {"term":"Dar es Salaam","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T01:38:44.008Z","stats":{"splits":27,"leaves":26,"pages":55}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":306,"pages":248,"accounts":8732},
+"stats": {"requests":312,"pages":254,"accounts":9032},
 "updatedAt": "2026-12-22T01:38:44.008Z"
 }

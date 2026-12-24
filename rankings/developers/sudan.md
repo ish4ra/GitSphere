@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 550</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 552</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1079,8 +1079,8 @@
 | 437 | [Mustafa Wadresh](https://github.com/alking9950) <sub>&#64;alking9950</sub> | **2** | 49 | <sub>khartoum</sub> |
 | 438 | [Mohamed Sulieman Alomda](https://github.com/hamadax2) <sub>&#64;hamadax2</sub> | **2** | 30 | <sub>Sudan</sub> |
 | 439 | [https://github.com/mohammedmatar](https://github.com/jmatar-sd) <sub>&#64;jmatar-sd</sub> | **2** | 28 | <sub>Sudan</sub> |
-| 440 | [Nader Nageeb](https://github.com/NaderNageeb) <sub>&#64;NaderNageeb</sub> | **2** | 22 | <sub>Sudan , KH</sub> |
-| 441 | [Omer Abdelaziz](https://github.com/OmerAbdel-aziz) <sub>&#64;OmerAbdel-aziz</sub> | **2** | 22 | <sub>Sudan</sub> |
+| 440 | [Omer Abdelaziz](https://github.com/OmerAbdel-aziz) <sub>&#64;OmerAbdel-aziz</sub> | **2** | 23 | <sub>Sudan</sub> |
+| 441 | [Nader Nageeb](https://github.com/NaderNageeb) <sub>&#64;NaderNageeb</sub> | **2** | 22 | <sub>Sudan , KH</sub> |
 | 442 | [Abdullah mosa](https://github.com/abdallla-mosa) <sub>&#64;abdallla-mosa</sub> | **2** | 20 | <sub>Sudan Khartoum</sub> |
 | 443 | [mohamed hassona](https://github.com/MedHassona) <sub>&#64;MedHassona</sub> | **2** | 20 | <sub>khartoum</sub> |
 | 444 | [mohammed kamal](https://github.com/Mohammed11441290) <sub>&#64;Mohammed11441290</sub> | **2** | 19 | <sub>sudan</sub> |

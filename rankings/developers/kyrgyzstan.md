@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 696</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 698</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1169,9 +1169,9 @@
 | 519 | [Askarbek Almazbek uulu](https://github.com/almazuulu) <sub>&#64;almazuulu</sub> | **10** | 72 | <sub>Bishkek</sub> |
 | 520 | [Altynbek Shaidyldaev](https://github.com/altyn) <sub>&#64;altyn</sub> | **10** | 63 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 521 | [Avgustine](https://github.com/NPaugust) <sub>&#64;NPaugust</sub> | **10** | 57 | <sub>Kyrgystan/Bishkek</sub> |
-| 522 | [kydyrov-askat](https://github.com/ashat2005) <sub>&#64;ashat2005</sub> | **10** | 49 | <sub>Kyrgyzstan</sub> |
-| 523 | [Diana Rustom](https://github.com/DeeAnie) <sub>&#64;DeeAnie</sub> | **10** | 49 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 524 | [Asylbek Zhunusov](https://github.com/iamthefamous) <sub>&#64;iamthefamous</sub> | **10** | 49 | <sub>Naryn, Kyrgyzstan</sub> |
+| 522 | [Asylbek Zhunusov](https://github.com/iamthefamous) <sub>&#64;iamthefamous</sub> | **10** | 50 | <sub>Naryn, Kyrgyzstan</sub> |
+| 523 | [kydyrov-askat](https://github.com/ashat2005) <sub>&#64;ashat2005</sub> | **10** | 49 | <sub>Kyrgyzstan</sub> |
+| 524 | [Diana Rustom](https://github.com/DeeAnie) <sub>&#64;DeeAnie</sub> | **10** | 49 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 525 | [Eugene Kulyabin](https://github.com/unsigable) <sub>&#64;unsigable</sub> | **10** | 48 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 526 | [Artur Taranchiev](https://github.com/ewok) <sub>&#64;ewok</sub> | **10** | 43 | <sub>Bishkek</sub> |
 | 527 | [Aidana](https://github.com/a1dana04) <sub>&#64;a1dana04</sub> | **10** | 42 | <sub>Kyrgyzstan, Bishkek</sub> |

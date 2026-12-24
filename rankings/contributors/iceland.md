@@ -441,11 +441,11 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/gunnartorfis"><img src="https://avatars.githubusercontent.com/u/5333875?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gunnartorfis"><b>Gunnar Torfi Steinarsson</b></a><br><sub>&#64;gunnartorfis · 55 followers</sub></td>
-<td align="right"><b>1,180</b></td>
-<td align="right">705</td>
-<td align="right">400</td>
-<td align="right">13</td>
-<td align="right">57</td>
+<td align="right"><b>1,174</b></td>
+<td align="right">691</td>
+<td align="right">410</td>
+<td align="right">12</td>
+<td align="right">56</td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -773,7 +773,7 @@
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/korri123"><img src="https://avatars.githubusercontent.com/u/10642122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korri123"><b>Kormákur</b></a><br><sub>&#64;korri123 · 31 followers</sub></td>
+<td><a href="https://github.com/korri123"><img src="https://avatars.githubusercontent.com/u/10642122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/korri123"><b>Kormákur</b></a><br><sub>&#64;korri123 · 32 followers</sub></td>
 <td align="right"><b>615</b></td>
 <td align="right">370</td>
 <td align="right">109</td>
@@ -1725,7 +1725,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,209 of 2,300 discovered developers (1,091 awaiting measurement).
+- **Measured:** 1,212 of 2,300 discovered developers (1,088 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 2 of 107 in round 1.

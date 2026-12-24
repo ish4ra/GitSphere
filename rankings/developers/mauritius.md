@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 608</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 610</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -760,7 +760,7 @@
 | 126 | [Fakeermahamood Zaffar](https://github.com/Zaffar2201) <sub>&#64;Zaffar2201</sub> | **16** | 12 | <sub>Mauritius</sub> |
 | 127 | [Oliver Oxenham](https://github.com/oliverox) <sub>&#64;oliverox</sub> | **15** | 68 | <sub>Mauritius</sub> |
 | 128 | [Khavish Anshudass Bhundoo](https://github.com/khavishbhundoo) <sub>&#64;khavishbhundoo</sub> | **15** | 45 | <sub>Mauritius</sub> |
-| 129 | [Xavier](https://github.com/xaviercoiffic) <sub>&#64;xaviercoiffic</sub> | **15** | 18 | <sub>Mauritius</sub> |
+| 129 | [Xavier](https://github.com/xaviercoiffic) <sub>&#64;xaviercoiffic</sub> | **15** | 19 | <sub>Mauritius</sub> |
 | 130 | [ZNeBur](https://github.com/Benzy-Louis) <sub>&#64;Benzy-Louis</sub> | **15** | 15 | <sub>Mauritius</sub> |
 | 131 | [Rosun Nadhiir](https://github.com/nadsrosun) <sub>&#64;nadsrosun</sub> | **15** | 13 | <sub>Mauritius</sub> |
 | 132 | [Mateusz](https://github.com/MGabala) <sub>&#64;MGabala</sub> | **15** | 7 | <sub>Mauritius</sub> |

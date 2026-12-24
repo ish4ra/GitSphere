@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -186,15 +186,15 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/alvarosiles11"><img src="https://avatars.githubusercontent.com/u/61075383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvarosiles11"><b>Alvaro Siles Estrada</b></a><br><sub>&#64;alvarosiles11</sub></td>
-<td align="right"><b>124</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">42</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/mauforonda"><img src="https://avatars.githubusercontent.com/u/4010711?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mauforonda"><b>Mau Foronda</b></a><br><sub>&#64;mauforonda</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">125</td>
+<td align="right"><b>120</b></td>
+<td align="right">122</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
@@ -745,7 +745,7 @@
 | 111 | [Luis Carlos Cruz Carballo](https://github.com/carlitux) <sub>&#64;carlitux</sub> | **29** | 43 | <sub>Cochabamba - Bolivia</sub> |
 | 112 | [William Humberto Callao Lopez](https://github.com/WilliamCallao) <sub>&#64;WilliamCallao</sub> | **29** | 24 | <sub>Bolivia</sub> |
 | 113 | [Boris Vargas](https://github.com/borispacex) <sub>&#64;borispacex</sub> | **28** | 177 | <sub>La Paz - Bolivia</sub> |
-| 114 | [Ricardo Pari](https://github.com/rsoft-latam) <sub>&#64;rsoft-latam</sub> | **28** | 69 | <sub>La Paz (Bolivia)</sub> |
+| 114 | [Ricardo Pari](https://github.com/rsoft-latam) <sub>&#64;rsoft-latam</sub> | **28** | 70 | <sub>La Paz (Bolivia)</sub> |
 | 115 | [Karen Rocio Catari Calderon](https://github.com/KRocioCC) <sub>&#64;KRocioCC</sub> | **28** | 58 | <sub>La Paz - Bolivia</sub> |
 | 116 | [Felix Daniel Coca Calvimontes](https://github.com/drkpkg) <sub>&#64;drkpkg</sub> | **28** | 52 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 117 | [Antonio Mamani](https://github.com/tonny) <sub>&#64;tonny</sub> | **28** | 28 | <sub>Cochabamba-Bolivia</sub> |
@@ -835,7 +835,7 @@
 | 201 | [Kevin B. Gomez Rocha](https://github.com/runinbk) <sub>&#64;runinbk</sub> | **18** | 85 | <sub>Santa Cruz - Bolivia</sub> |
 | 202 | [Henrry Raúl Chuquimia Hernani](https://github.com/Taxxx) <sub>&#64;Taxxx</sub> | **18** | 81 | <sub>La Paz - Bolivia</sub> |
 | 203 | [Kenji Kawaida](https://github.com/kenjikv) <sub>&#64;kenjikv</sub> | **18** | 72 | <sub>Bolivia - Santa Cruz</sub> |
-| 204 | [Fernando](https://github.com/FershoUno) <sub>&#64;FershoUno</sub> | **18** | 66 | <sub>Bolivia</sub> |
+| 204 | [Fernando](https://github.com/FershoUno) <sub>&#64;FershoUno</sub> | **18** | 67 | <sub>Bolivia</sub> |
 | 205 | [Adan Condori C.](https://github.com/adancondori) <sub>&#64;adancondori</sub> | **18** | 65 | <sub>Bolivia - Santa cruz</sub> |
 | 206 | [Diego Perez](https://github.com/diegodev-01) <sub>&#64;diegodev-01</sub> | **18** | 46 | <sub>Cochabamba/Bolivia</sub> |
 | 207 | [Martin Acebey](https://github.com/MartinAAcebeyL) <sub>&#64;MartinAAcebeyL</sub> | **18** | 43 | <sub>Bolivia</sub> |
@@ -855,8 +855,8 @@
 | 221 | [Paulo Tintaya](https://github.com/tintayadev) <sub>&#64;tintayadev</sub> | **17** | 133 | <sub>La Paz, Bolivia</sub> |
 | 222 | [Joseph Anthony Meneses Salguero](https://github.com/ElJoamy) <sub>&#64;ElJoamy</sub> | **17** | 85 | <sub>La Paz - Bolivia</sub> |
 | 223 | [Noemi Nahomy](https://github.com/NoemiNahomy) <sub>&#64;NoemiNahomy</sub> | **17** | 78 | <sub>Bolivia</sub> |
-| 224 | [Jose Chirinos](https://github.com/JoseChirinos) <sub>&#64;JoseChirinos</sub> | **17** | 73 | <sub>Bolivia</sub> |
-| 225 | [Andrés Chirinos](https://github.com/andres-chirinos) <sub>&#64;andres-chirinos</sub> | **17** | 70 | <sub>La Paz, Bolivia</sub> |
+| 224 | [Andrés Chirinos](https://github.com/andres-chirinos) <sub>&#64;andres-chirinos</sub> | **17** | 74 | <sub>La Paz, Bolivia</sub> |
+| 225 | [Jose Chirinos](https://github.com/JoseChirinos) <sub>&#64;JoseChirinos</sub> | **17** | 73 | <sub>Bolivia</sub> |
 | 226 | [Evelyn Cusi Lopez](https://github.com/Lin777) <sub>&#64;Lin777</sub> | **17** | 66 | <sub>Cochabamba - Bolivia</sub> |
 | 227 | [Sergio Mercado](https://github.com/draquio) <sub>&#64;draquio</sub> | **17** | 56 | <sub>Bolivia</sub> |
 | 228 | [Toborochi](https://github.com/rp4ri) <sub>&#64;rp4ri</sub> | **17** | 55 | <sub>Bolivia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,344 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,384 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 20 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

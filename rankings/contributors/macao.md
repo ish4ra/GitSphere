@@ -179,7 +179,7 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/1595901624"><img src="https://avatars.githubusercontent.com/u/35366425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1595901624"><b>Cloris</b></a><br><sub>&#64;1595901624 · 71 followers</sub></td>
+<td><a href="https://github.com/1595901624"><img src="https://avatars.githubusercontent.com/u/35366425?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1595901624"><b>Cloris</b></a><br><sub>&#64;1595901624 · 70 followers</sub></td>
 <td align="right"><b>822</b></td>
 <td align="right">804</td>
 <td align="right">0</td>
@@ -413,6 +413,15 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/FALLfield"><img src="https://avatars.githubusercontent.com/u/120699412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FALLfield"><b>Haoxuan XIE (FallField)</b></a><br><sub>&#64;FALLfield · 3 followers</sub></td>
+<td align="right"><b>269</b></td>
+<td align="right">259</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/hominsu"><img src="https://avatars.githubusercontent.com/u/14991225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hominsu"><b>Homing So</b></a><br><sub>&#64;hominsu · 46 followers</sub></td>
 <td align="right"><b>253</b></td>
 <td align="right">197</td>
@@ -421,7 +430,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/7788ken"><img src="https://avatars.githubusercontent.com/u/161792663?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7788ken"><b>Mark.pan</b></a><br><sub>&#64;7788ken · 3 followers</sub></td>
 <td align="right"><b>252</b></td>
 <td align="right">205</td>
@@ -430,7 +439,7 @@
 <td align="right">21</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/EthanChan050430"><img src="https://avatars.githubusercontent.com/u/165824891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EthanChan050430"><b>EthanChan</b></a><br><sub>&#64;EthanChan050430 · 3 followers</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">234</td>
@@ -439,22 +448,13 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/MingyangChen0211"><img src="https://avatars.githubusercontent.com/u/190580440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MingyangChen0211"><b>Mingyang Chen</b></a><br><sub>&#64;MingyangChen0211 · 2 followers</sub></td>
 <td align="right"><b>240</b></td>
 <td align="right">239</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/FALLfield"><img src="https://avatars.githubusercontent.com/u/120699412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FALLfield"><b>Haoxuan XIE (FallField)</b></a><br><sub>&#64;FALLfield · 4 followers</sub></td>
-<td align="right"><b>238</b></td>
-<td align="right">228</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -1460,7 +1460,7 @@
 | 7 | [hheei](https://github.com/hheei) <sub>&#64;hheei</sub> | **72** | #9 |
 | 8 | [Wai Teng Chong](https://github.com/WaiTengChong) <sub>&#64;WaiTengChong</sub> | **70** | #60 |
 | 9 | [Bo li (李波)](https://github.com/Boom5426) <sub>&#64;Boom5426</sub> | **64** | #21 |
-| 10 | [Homing So](https://github.com/hominsu) <sub>&#64;hominsu</sub> | **52** | #44 |
+| 10 | [Homing So](https://github.com/hominsu) <sub>&#64;hominsu</sub> | **52** | #45 |
 
 </details>
 

@@ -13,13 +13,13 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>10</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;101 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TC.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>10</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;100 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TC.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>17 Dec 2025</b> to <b>17 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>24 Dec 2025</b> to <b>24 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,8 +27,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/haktanpolatt"><img src="https://avatars.githubusercontent.com/u/101014945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/haktanpolatt"><b>haktan</b></a><br><sub>&#64;haktanpolatt · 10 followers</sub></td>
-<td align="right"><b>85</b></td>
-<td align="right">71</td>
+<td align="right"><b>84</b></td>
+<td align="right">70</td>
 <td align="right">11</td>
 <td align="right">0</td>
 <td align="right">0</td>

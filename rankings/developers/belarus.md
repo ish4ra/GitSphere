@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/YauhenKavalchuk"><img src="https://avatars.githubusercontent.com/u/13219936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YauhenKavalchuk"><b>Yauhen Kavalchuk</b></a><br><sub>&#64;YauhenKavalchuk</sub></td>
-<td align="right"><b>1,929</b></td>
+<td align="right"><b>1,928</b></td>
 <td align="right">29</td>
 <td><sub>Belarus, Minsk</sub></td>
 </tr>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/koirodev"><img src="https://avatars.githubusercontent.com/u/99880025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koirodev"><b>Vitaly Koiro</b></a><br><sub>&#64;koirodev</sub></td>
-<td align="right"><b>123</b></td>
+<td align="right"><b>122</b></td>
 <td align="right">5</td>
 <td><sub>Belarus, Vitebsk</sub></td>
 </tr>
@@ -549,24 +549,24 @@
 </tr>
 <tr>
 <td align="right">76</td>
-<td><a href="https://github.com/KebiLab"><img src="https://avatars.githubusercontent.com/u/220215881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KebiLab"><b>KebiLab</b></a><br><sub>&#64;KebiLab</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">23</td>
-<td><sub>Gomel, Belarus</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
 <td><a href="https://github.com/vladimirkozak"><img src="https://avatars.githubusercontent.com/u/52894331?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vladimirkozak"><b>Vladimir Koz</b></a><br><sub>&#64;vladimirkozak</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">42</td>
 <td><sub>Belarus, Mogilev</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Vadimohka"><img src="https://avatars.githubusercontent.com/u/32556101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vadimohka"><b>Vadim Vladymtsev</b></a><br><sub>&#64;Vadimohka</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">25</td>
 <td><sub>Belarus, Minsk</sub></td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/KebiLab"><img src="https://avatars.githubusercontent.com/u/220215881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KebiLab"><b>KebiLab</b></a><br><sub>&#64;KebiLab</sub></td>
+<td align="right"><b>66</b></td>
+<td align="right">23</td>
+<td><sub>Gomel, Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
@@ -591,31 +591,31 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/Alexander-Domanov"><img src="https://avatars.githubusercontent.com/u/74902666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexander-Domanov"><b>Alexander Domanov</b></a><br><sub>&#64;Alexander-Domanov</sub></td>
-<td align="right"><b>62</b></td>
-<td align="right">25</td>
-<td><sub>Minsk, Belarus</sub></td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/ztimms73"><img src="https://avatars.githubusercontent.com/u/61558546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ztimms73"><b>Zakhar Timoshenko</b></a><br><sub>&#64;ztimms73</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">16</td>
 <td><sub>Polotsk, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/unspok3n"><img src="https://avatars.githubusercontent.com/u/60230627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/unspok3n"><b>Dominic</b></a><br><sub>&#64;unspok3n</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">5</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/N1nt4nd0"><img src="https://avatars.githubusercontent.com/u/51034643?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/N1nt4nd0"><b>Slava</b></a><br><sub>&#64;N1nt4nd0</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">3</td>
 <td><sub>Minsk</sub></td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/Alexander-Domanov"><img src="https://avatars.githubusercontent.com/u/74902666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexander-Domanov"><b>Alexander Domanov</b></a><br><sub>&#64;Alexander-Domanov</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">25</td>
+<td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>

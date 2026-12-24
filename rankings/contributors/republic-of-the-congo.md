@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/chrismoussounda"><img src="https://avatars.githubusercontent.com/u/103597226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chrismoussounda"><b>Christoffert Moussounda</b></a><br><sub>&#64;chrismoussounda · 6 followers</sub></td>
-<td align="right"><b>2,226</b></td>
-<td align="right">2,024</td>
-<td align="right">196</td>
+<td align="right"><b>2,274</b></td>
+<td align="right">2,066</td>
+<td align="right">202</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1418,7 +1418,7 @@
 | 🥉 | [Emmanuel Osiris Balonga](https://github.com/Osiris-Balonga) <sub>&#64;Osiris-Balonga</sub> | **448** | #4 |
 | 4 | [Boss](https://github.com/bim-g) <sub>&#64;bim-g</sub> | **264** | #6 |
 | 5 | [Potter](https://github.com/yannick20) <sub>&#64;yannick20</sub> | **249** | #17 |
-| 6 | [Christoffert Moussounda](https://github.com/chrismoussounda) <sub>&#64;chrismoussounda</sub> | **196** | #3 |
+| 6 | [Christoffert Moussounda](https://github.com/chrismoussounda) <sub>&#64;chrismoussounda</sub> | **202** | #3 |
 | 7 | [Valéry](https://github.com/ipanga) <sub>&#64;ipanga</sub> | **163** | #38 |
 | 8 | [Dorcasse Benicia MOUSSANA](https://github.com/Benicia264) <sub>&#64;Benicia264</sub> | **162** | #14 |
 | 9 | [DrSmoke](https://github.com/BlackAngel242) <sub>&#64;BlackAngel242</sub> | **122** | #11 |

@@ -171,8 +171,8 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/ACE27rsm"><img src="https://avatars.githubusercontent.com/u/42338212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ACE27rsm"><b>Daniele Salvatori</b></a><br><sub>&#64;ACE27rsm · 1 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">30</td>
+<td align="right"><b>32</b></td>
+<td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

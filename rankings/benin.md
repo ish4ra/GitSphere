@@ -409,24 +409,24 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/BlakvGhost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlakvGhost/PHPValidator"><b>BlakvGhost/PHPValidator</b></a><br><sub>PHPValidator is a modern PHP library for data validation in your PHP applications. It provides a flexible and extensibl…</sub></td>
-<td align="right"><b>29</b></td>
-<td align="right">4</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><img src="https://github.com/onesine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/onesine/react-headless-accordion"><b>onesine/react-headless-accordion</b></a><br><sub>Nested accordion Components for React.js</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">57</td>
 <td><img src="https://github.com/lixalistudio-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lixalistudio-oss/makisend"><b>lixalistudio-oss/makisend</b></a><br><sub>Self Hostable Mailing Service and Open Source Alternative To Resend. No Infra. No Pricing. Infinite Emails. Fully On Yo…</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">58</td>
+<td><img src="https://github.com/BlakvGhost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlakvGhost/PHPValidator"><b>BlakvGhost/PHPValidator</b></a><br><sub>PHPValidator is a modern PHP library for data validation in your PHP applications. It provides a flexible and extensibl…</sub></td>
+<td align="right"><b>28</b></td>
+<td align="right">3</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -737,7 +737,7 @@
 | Python | 10 | ██▊ | 356 | #23 <a href="https://github.com/5uru/Discute">5uru/Discute</a> |
 | JavaScript | 8 | ██▎ | 388 | #13 <a href="https://github.com/kamhix/todoist-linux">kamhix/todoist-linux</a> |
 | Java | 4 | █▏ | 235 | #18 <a href="https://github.com/JideGuru/epub_viewer">JideGuru/epub&#95;viewer</a> |
-| PHP | 4 | █▏ | 159 | #25 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
+| PHP | 4 | █▏ | 158 | #25 <a href="https://github.com/bagistoplus/visual">bagistoplus/visual</a> |
 | Jupyter Notebook | 3 | ▉ | 182 | #22 <a href="https://github.com/kevindegila/data-analyst">kevindegila/data-analyst</a> |
 | Vue | 3 | ▉ | 140 | #24 <a href="https://github.com/lbgm/vue-pro-calendar">lbgm/vue-pro-calendar</a> |
 | MQL5 | 3 | ▉ | 75 | #51 <a href="https://github.com/GeneralTradingSarl/expert-mt5">GeneralTradingSarl/expert-mt5</a> |
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 15 stars; 150 attributed candidates are tracked.
 - 100 multi-repository owners are queued for expansion.
-- **Location discovery:** term 72 of 86 in round 1.
+- **Location discovery:** term 75 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

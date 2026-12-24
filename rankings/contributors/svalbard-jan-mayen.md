@@ -126,7 +126,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/BillLoic"><img src="https://avatars.githubusercontent.com/u/102415819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BillLoic"><b>billloic</b></a><br><sub>&#64;BillLoic · 2 followers</sub></td>
-<td align="right"><b>29</b></td>
+<td align="right"><b>28</b></td>
 <td align="right">23</td>
 <td align="right">0</td>
 <td align="right">0</td>

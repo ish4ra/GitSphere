@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 833</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/swengineermwi"><img src="https://avatars.githubusercontent.com/u/40128242?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/swengineermwi"><b>Mwila B.K.</b></a><br><sub>&#64;swengineermwi</sub></td>
-<td align="right"><b>121</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">60</td>
 <td><sub>Zambia</sub></td>
 </tr>
@@ -1010,8 +1010,8 @@
 | 368 | [jamadrac](https://github.com/Jamadrac) <sub>&#64;Jamadrac</sub> | **9** | 63 | <sub>lusaka</sub> |
 | 369 | [Mutale Mulenga](https://github.com/Mutale85) <sub>&#64;Mutale85</sub> | **9** | 60 | <sub>Lusaka, Zambia</sub> |
 | 370 | [Dumisani](https://github.com/DumisaniLesley) <sub>&#64;DumisaniLesley</sub> | **9** | 54 | <sub>Zambia</sub> |
-| 371 | [Collins Mucho](https://github.com/sleepchild) <sub>&#64;sleepchild</sub> | **9** | 48 | <sub>Lusaka, Zambia</sub> |
-| 372 | [Alinani Simukanga](https://github.com/a1inani) <sub>&#64;a1inani</sub> | **9** | 47 | <sub>Zambia</sub> |
+| 371 | [Alinani Simukanga](https://github.com/a1inani) <sub>&#64;a1inani</sub> | **9** | 48 | <sub>Zambia</sub> |
+| 372 | [Collins Mucho](https://github.com/sleepchild) <sub>&#64;sleepchild</sub> | **9** | 48 | <sub>Lusaka, Zambia</sub> |
 | 373 | [Mambwe Chafungwa](https://github.com/mambwechafs) <sub>&#64;mambwechafs</sub> | **9** | 45 | <sub>Zambia</sub> |
 | 374 | [Jonas Mwansa](https://github.com/jonasmwansa) <sub>&#64;jonasmwansa</sub> | **9** | 41 | <sub>Lusaka, Zambia</sub> |
 | 375 | [Kalinda Siaminwe](https://github.com/kalindasiaminwe) <sub>&#64;kalindasiaminwe</sub> | **9** | 34 | <sub>Lusaka, Zambia</sub> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,949 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 37 of 83 in round 1.
+- Organizations are excluded. 1,954 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 40 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

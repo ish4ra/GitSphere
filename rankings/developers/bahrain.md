@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 722</sub></a> |
+| <a href="../bahrain.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/bahrain.md">🔥<br><sub>Contributors</sub><br><sub>🟡 723</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1475,16 +1475,16 @@
 | 817 | [Sarath Chandra Yedida](https://github.com/sarathchandray) <sub>&#64;sarathchandray</sub> | **0** | 18 | <sub>Bahrain</sub> |
 | 818 | [Qasim Ahmed](https://github.com/qassoom) <sub>&#64;qassoom</sub> | **0** | 17 | <sub>Bahrain</sub> |
 | 819 | [Raghad Hussain](https://github.com/RaghadHussain) <sub>&#64;RaghadHussain</sub> | **0** | 17 | <sub>Bahrain</sub> |
-| 820 | [Bright Antony](https://github.com/brightrif) <sub>&#64;brightrif</sub> | **0** | 16 | <sub>Bahrain</sub> |
-| 821 | [Hawra Fadhel](https://github.com/HawraFa) <sub>&#64;HawraFa</sub> | **0** | 16 | <sub>Bahrain</sub> |
-| 822 | [Naser Mohamed](https://github.com/HyperNaser) <sub>&#64;HyperNaser</sub> | **0** | 16 | <sub>Bahrain</sub> |
-| 823 | [marketingbh](https://github.com/marketingbh) <sub>&#64;marketingbh</sub> | **0** | 16 | <sub>Bahrain</sub> |
-| 824 | [Rishi Gopikrishnan](https://github.com/Rishi2-7) <sub>&#64;Rishi2-7</sub> | **0** | 16 | <sub>Bahrain</sub> |
-| 825 | [ABDELRAHMAN ELSAYED](https://github.com/7manr00t) <sub>&#64;7manr00t</sub> | **0** | 15 | <sub>Bahrain</sub> |
-| 826 | [Hamza Najeeb Khan](https://github.com/hamzanajeebkhan) <sub>&#64;hamzanajeebkhan</sub> | **0** | 15 | <sub>Bahrain</sub> |
-| 827 | [Mahmood Saeed hayat Salman sultan](https://github.com/Mahmood884) <sub>&#64;Mahmood884</sub> | **0** | 15 | <sub>Bahrain</sub> |
-| 828 | [Pooja Joshi](https://github.com/pojoshi) <sub>&#64;pojoshi</sub> | **0** | 15 | <sub>Bahrain</sub> |
-| 829 | [Sayed Ali](https://github.com/sayod111) <sub>&#64;sayod111</sub> | **0** | 15 | <sub>Bahrain</sub> |
+| 820 | [Sayed Ali](https://github.com/sayod111) <sub>&#64;sayod111</sub> | **0** | 17 | <sub>Bahrain</sub> |
+| 821 | [Bright Antony](https://github.com/brightrif) <sub>&#64;brightrif</sub> | **0** | 16 | <sub>Bahrain</sub> |
+| 822 | [Hawra Fadhel](https://github.com/HawraFa) <sub>&#64;HawraFa</sub> | **0** | 16 | <sub>Bahrain</sub> |
+| 823 | [Naser Mohamed](https://github.com/HyperNaser) <sub>&#64;HyperNaser</sub> | **0** | 16 | <sub>Bahrain</sub> |
+| 824 | [marketingbh](https://github.com/marketingbh) <sub>&#64;marketingbh</sub> | **0** | 16 | <sub>Bahrain</sub> |
+| 825 | [Rishi Gopikrishnan](https://github.com/Rishi2-7) <sub>&#64;Rishi2-7</sub> | **0** | 16 | <sub>Bahrain</sub> |
+| 826 | [ABDELRAHMAN ELSAYED](https://github.com/7manr00t) <sub>&#64;7manr00t</sub> | **0** | 15 | <sub>Bahrain</sub> |
+| 827 | [Hamza Najeeb Khan](https://github.com/hamzanajeebkhan) <sub>&#64;hamzanajeebkhan</sub> | **0** | 15 | <sub>Bahrain</sub> |
+| 828 | [Mahmood Saeed hayat Salman sultan](https://github.com/Mahmood884) <sub>&#64;Mahmood884</sub> | **0** | 15 | <sub>Bahrain</sub> |
+| 829 | [Pooja Joshi](https://github.com/pojoshi) <sub>&#64;pojoshi</sub> | **0** | 15 | <sub>Bahrain</sub> |
 | 830 | [harlasdrucyg](https://github.com/harlasdrucyg) <sub>&#64;harlasdrucyg</sub> | **0** | 14 | <sub>Manama, Bahrain</sub> |
 | 831 | [Husain Naser](https://github.com/HusainNaser) <sub>&#64;HusainNaser</sub> | **0** | 14 | <sub>Bahrain</sub> |
 | 832 | [Mohammed Sajjad](https://github.com/sajjadbdai) <sub>&#64;sajjadbdai</sub> | **0** | 14 | <sub>Bahrain</sub> |

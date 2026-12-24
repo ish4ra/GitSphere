@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;103 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;104 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/UM.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/realjarvis69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/realjarvis69/NintenDeck"><b>realjarvis69/NintenDeck</b></a><br><sub>SteamOS recreation for L4S distros</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>25</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 34 | ████████ | 2 | #19 <a href="https://github.com/RanchoSM/CTSDirectlinkLibrary">RanchoSM/CTSDirectlinkLibrary</a> |
 | HTML | 13 | ███ | 4 | #14 <a href="https://github.com/X9-CYBERNETICS/Glitch-Eye">X9-CYBERNETICS/Glitch-Eye</a> |
-| Python | 12 | ██▉ | 41 | #1 <a href="https://github.com/realjarvis69/NintenDeck">realjarvis69/NintenDeck</a> |
+| Python | 12 | ██▉ | 42 | #1 <a href="https://github.com/realjarvis69/NintenDeck">realjarvis69/NintenDeck</a> |
 | Java | 8 | █▉ | 2 | #15 <a href="https://github.com/mijail73/Introduccion-al-Desarrollo-de-Programas-con-Java">mijail73/Introduccion-al-Desarrollo-de-…</a> |
 | CSS | 6 | █▍ | 12 | #3 <a href="https://github.com/X9-CYBERNETICS/IncognitoAI">X9-CYBERNETICS/IncognitoAI</a> |
 | JavaScript | 6 | █▍ | 7 | #10 <a href="https://github.com/delusionzz/cdn">delusionzz/cdn</a> |

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/MikeCHOKKI"><img src="https://avatars.githubusercontent.com/u/76479445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeCHOKKI"><b>&#64;Ekim&#39;s</b></a><br><sub>&#64;MikeCHOKKI</sub></td>
-<td align="right"><b>395</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">13</td>
 <td><sub>Bénin</sub></td>
 </tr>
@@ -758,23 +758,23 @@
 | 124 | [ATTOLOU](https://github.com/regisatl) <sub>&#64;regisatl</sub> | **17** | 79 | <sub>Cotonou / BENIN</sub> |
 | 125 | [Ronel KPOSSOU](https://github.com/th3f0r3ign3r) <sub>&#64;th3f0r3ign3r</sub> | **17** | 41 | <sub>Benin, Cotonou</sub> |
 | 126 | [Steven H-A](https://github.com/mrstev3n) <sub>&#64;mrstev3n</sub> | **17** | 35 | <sub>Cotonou, Benin</sub> |
-| 127 | [Ariel AHOGNISSE](https://github.com/arielcarmen) <sub>&#64;arielcarmen</sub> | **17** | 32 | <sub>Benin</sub> |
-| 128 | [Stéphane AHOLOU-BAH](https://github.com/StephaneBah) <sub>&#64;StephaneBah</sub> | **17** | 27 | <sub>Benin</sub> |
-| 129 | [Pavlove BIOKOU](https://github.com/Pavlovich4) <sub>&#64;Pavlovich4</sub> | **17** | 20 | <sub>Benin</sub> |
-| 130 | [Jean-Eudes CODO](https://github.com/Eudoo) <sub>&#64;Eudoo</sub> | **17** | 14 | <sub>Abomey-Calavi, Benin</sub> |
-| 131 | [Dxryan](https://github.com/Dxryan01) <sub>&#64;Dxryan01</sub> | **17** | 4 | <sub>Abomey-Calavi, Benin</sub> |
-| 132 | [Linson DMT](https://github.com/Valeryio) <sub>&#64;Valeryio</sub> | **16** | 73 | <sub>Benin</sub> |
-| 133 | [Kelly HANTAN](https://github.com/6fried) <sub>&#64;6fried</sub> | **16** | 57 | <sub>Akassato, Benin</sub> |
-| 134 | [Romuald DANSOU](https://github.com/inromualdo) <sub>&#64;inromualdo</sub> | **16** | 55 | <sub>Cotonou BENIN</sub> |
-| 135 | [Jules ADONSI](https://github.com/julesadonsi) <sub>&#64;julesadonsi</sub> | **16** | 33 | <sub>Benin, Cotonou</sub> |
-| 136 | [Juste Kocou](https://github.com/justekc24) <sub>&#64;justekc24</sub> | **16** | 25 | <sub>Cotonou, Bénin</sub> |
-| 137 | [NOUTEHOUE David](https://github.com/davidnoutehoue) <sub>&#64;davidnoutehoue</sub> | **16** | 5 | <sub>COTONOU, BENIN</sub> |
-| 138 | [ruffinh22](https://github.com/ruffinh22) <sub>&#64;ruffinh22</sub> | **15** | 83 | <sub>Cotonou, Benin</sub> |
-| 139 | [Bamos](https://github.com/bmsgdev) <sub>&#64;bmsgdev</sub> | **15** | 74 | <sub>Cotonou, Bénin</sub> |
-| 140 | [Nazif Barassounon](https://github.com/nazifbara) <sub>&#64;nazifbara</sub> | **15** | 51 | <sub>Benin, Abomey-Calavi</sub> |
-| 141 | [SAGBO Aimé](https://github.com/Goldy98) <sub>&#64;Goldy98</sub> | **15** | 46 | <sub>Abomey-calavi, Benin</sub> |
-| 142 | [Kévin Yéboah ASIEDU](https://github.com/asiedu-kev) <sub>&#64;asiedu-kev</sub> | **15** | 38 | <sub>Cotonou, Bénin</sub> |
-| 143 | [sitsofecode](https://github.com/sitsofecode) <sub>&#64;sitsofecode</sub> | **15** | 35 | <sub>Cotonou , Littoral , Benin</sub> |
+| 127 | [Stéphane AHOLOU-BAH](https://github.com/StephaneBah) <sub>&#64;StephaneBah</sub> | **17** | 27 | <sub>Benin</sub> |
+| 128 | [Pavlove BIOKOU](https://github.com/Pavlovich4) <sub>&#64;Pavlovich4</sub> | **17** | 20 | <sub>Benin</sub> |
+| 129 | [Jean-Eudes CODO](https://github.com/Eudoo) <sub>&#64;Eudoo</sub> | **17** | 14 | <sub>Abomey-Calavi, Benin</sub> |
+| 130 | [Dxryan](https://github.com/Dxryan01) <sub>&#64;Dxryan01</sub> | **17** | 4 | <sub>Abomey-Calavi, Benin</sub> |
+| 131 | [Linson DMT](https://github.com/Valeryio) <sub>&#64;Valeryio</sub> | **16** | 73 | <sub>Benin</sub> |
+| 132 | [Kelly HANTAN](https://github.com/6fried) <sub>&#64;6fried</sub> | **16** | 57 | <sub>Akassato, Benin</sub> |
+| 133 | [Romuald DANSOU](https://github.com/inromualdo) <sub>&#64;inromualdo</sub> | **16** | 55 | <sub>Cotonou BENIN</sub> |
+| 134 | [Jules ADONSI](https://github.com/julesadonsi) <sub>&#64;julesadonsi</sub> | **16** | 33 | <sub>Benin, Cotonou</sub> |
+| 135 | [Juste Kocou](https://github.com/justekc24) <sub>&#64;justekc24</sub> | **16** | 25 | <sub>Cotonou, Bénin</sub> |
+| 136 | [NOUTEHOUE David](https://github.com/davidnoutehoue) <sub>&#64;davidnoutehoue</sub> | **16** | 5 | <sub>COTONOU, BENIN</sub> |
+| 137 | [ruffinh22](https://github.com/ruffinh22) <sub>&#64;ruffinh22</sub> | **15** | 83 | <sub>Cotonou, Benin</sub> |
+| 138 | [Bamos](https://github.com/bmsgdev) <sub>&#64;bmsgdev</sub> | **15** | 74 | <sub>Cotonou, Bénin</sub> |
+| 139 | [Nazif Barassounon](https://github.com/nazifbara) <sub>&#64;nazifbara</sub> | **15** | 51 | <sub>Benin, Abomey-Calavi</sub> |
+| 140 | [SAGBO Aimé](https://github.com/Goldy98) <sub>&#64;Goldy98</sub> | **15** | 46 | <sub>Abomey-calavi, Benin</sub> |
+| 141 | [Kévin Yéboah ASIEDU](https://github.com/asiedu-kev) <sub>&#64;asiedu-kev</sub> | **15** | 38 | <sub>Cotonou, Bénin</sub> |
+| 142 | [sitsofecode](https://github.com/sitsofecode) <sub>&#64;sitsofecode</sub> | **15** | 35 | <sub>Cotonou , Littoral , Benin</sub> |
+| 143 | [Ariel AHOGNISSE](https://github.com/arielcarmen) <sub>&#64;arielcarmen</sub> | **15** | 32 | <sub>Benin</sub> |
 | 144 | [Béryl HOUESSOU](https://github.com/beryl452) <sub>&#64;beryl452</sub> | **15** | 29 | <sub>Cotonou, Bénin</sub> |
 | 145 | [Fabrice Oliver FABIYI](https://github.com/fabricelifaa) <sub>&#64;fabricelifaa</sub> | **15** | 29 | <sub>BENIN, Cotonou</sub> |
 | 146 | [DOSSA Sèdjro Marc Gaby](https://github.com/MarcSmg) <sub>&#64;MarcSmg</sub> | **15** | 29 | <sub>Cotonou - Benin</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,648 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 72 of 86 in round 1.
+- Organizations are excluded. 1,649 attributed developers are tracked; the cutoff is 0 followers.
+- **Location discovery:** term 75 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

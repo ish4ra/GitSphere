@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/venezuela.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 871</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -269,52 +269,52 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><img src="https://github.com/uamo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uamo11/OpenManager"><b>uamo11/OpenManager</b></a><br><sub>Dual-panel Android file manager &amp; reverse engineering suite (MT Manager alternative). DEX/Smali &amp; HEX editor, Apktool,…</sub></td>
+<td align="right"><b>143</b></td>
+<td align="right">17</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><img src="https://github.com/andersonjoseph.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/andersonjoseph/jailed-agents"><b>andersonjoseph/jailed-agents</b></a><br><sub>Secure Nix sandbox for LLM agents</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">15</td>
 <td>Nix</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/zhanglichao.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/zhanglichao/updatenet"><b>zhanglichao/updatenet</b></a><br><sub>Learning the Model Update for Siamese Trackers (ICCV 2019)</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">23</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/newmanls.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newmanls/OnelineProton"><b>newmanls/OnelineProton</b></a><br><sub>An oneline userChrome.css theme for Firefox, which aims to keep the Proton experience</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">17</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/levelasquez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/levelasquez/react-native-android-open-settings"><b>levelasquez/react-native-android-open-settings</b></a><br><sub>Open android settings from your react native app</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">49</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/danestves.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danestves/remix-auth-auth0"><b>danestves/remix-auth-auth0</b></a><br><sub>An Auth0Strategy for Remix Auth, based on the OAuth2Strategy</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">31</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/albertogg.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/albertogg/flask-bootstrap-skel"><b>albertogg/flask-bootstrap-skel</b></a> <sub>archived</sub><br><sub>A Flask skeleton application (simple package structured) with Twitter Bootstrap integration, SQLAlchemy, Gunicorn, Fabr…</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">19</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/uamo11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uamo11/OpenManager"><b>uamo11/OpenManager</b></a><br><sub>Dual-panel Android file manager &amp; reverse engineering suite (MT Manager alternative). DEX/Smali &amp; HEX editor, Apktool,…</sub></td>
-<td align="right"><b>130</b></td>
-<td align="right">16</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -333,8 +333,8 @@
 <tr>
 <td align="right">45</td>
 <td><img src="https://github.com/Nenirey.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nenirey/AWGG"><b>Nenirey/AWGG</b></a><br><sub>Advanced Wget GUI</sub></td>
-<td align="right"><b>120</b></td>
-<td align="right">30</td>
+<td align="right"><b>121</b></td>
+<td align="right">31</td>
 <td>Pascal</td>
 </tr>
 <tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><img src="https://github.com/Ezzz-dev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ezzz-dev/Nostalrius"><b>Ezzz-dev/Nostalrius</b></a> <sub>archived</sub><br><sub>Nostalrius is a 7.7 Tibia Clone Project based on The Forgotten Server 1.2 and CipSoft files.</sub></td>
-<td align="right"><b>113</b></td>
+<td align="right"><b>114</b></td>
 <td align="right">81</td>
 <td>C++</td>
 </tr>
@@ -744,12 +744,12 @@
 | Java | 5 | ██▉ | 479 | #29 <a href="https://github.com/JonathanM2ndoza/Hexagonal-Architecture-DDD">JonathanM2ndoza/Hexagonal-Architecture-…</a> |
 | Vue | 4 | ██▎ | 7.8k | #1 <a href="https://github.com/lusaxweb/vuesax">lusaxweb/vuesax</a> |
 | CSS | 4 | ██▎ | 875 | #12 <a href="https://github.com/lusaxweb/iconsax">lusaxweb/iconsax</a> |
-| Kotlin | 2 | █▏ | 788 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
+| Kotlin | 2 | █▏ | 801 | #8 <a href="https://github.com/mardous/BoomingMusic">mardous/BoomingMusic</a> |
 | Rust | 2 | █▏ | 134 | #64 <a href="https://github.com/gantoreno/macfetch">gantoreno/macfetch</a> |
 | Nasal | 2 | █▏ | 111 | #75 <a href="https://github.com/YV3399/737-800YV">YV3399/737-800YV</a> |
 | Swift | 1 | ▋ | 317 | #16 <a href="https://github.com/engeldlgado/toshllm">engeldlgado/toshllm</a> |
-| Nix | 1 | ▋ | 142 | #36 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
-| Pascal | 1 | ▋ | 120 | #45 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
+| Nix | 1 | ▋ | 142 | #37 <a href="https://github.com/andersonjoseph/jailed-agents">andersonjoseph/jailed-agents</a> |
+| Pascal | 1 | ▋ | 121 | #45 <a href="https://github.com/Nenirey/AWGG">Nenirey/AWGG</a> |
 | Go | 1 | ▋ | 115 | #47 <a href="https://github.com/phanorcoll/muxie">phanorcoll/muxie</a> |
 | Ruby | 1 | ▋ | 73 | #70 <a href="https://github.com/mois3x/sweet-alert-rails-confirm">mois3x/sweet-alert-rails-confirm</a> |
 | MATLAB | 1 | ▋ | 58 | #80 <a href="https://github.com/zhanglichao/generatedTIR_tracking">zhanglichao/generatedTIR&#95;tracking</a> |

@@ -7,8 +7,8 @@
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
 "coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":84,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":19,"unresolved":0},"exhaustive":false},
 "users": [
-  {"rank":1,"id":"MDQ6VXNlcjUzMjMz","login":"justmoon","name":"Stefan Thomas","url":"https://github.com/justmoon","avatarUrl":"https://avatars.githubusercontent.com/u/53233?s=80&v=4","followers":557,"publicRepos":156,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
-  {"rank":2,"id":"U_kgDOBhakFg","login":"BazaarsBZR","name":"Bazaars","url":"https://github.com/BazaarsBZR","avatarUrl":"https://avatars.githubusercontent.com/u/102147094?s=80&v=4","followers":86,"publicRepos":3,"location":"Bazaars Limited, Intershore Chambers, Road Town, Tortola, British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
+  {"rank":1,"id":"MDQ6VXNlcjUzMjMz","login":"justmoon","name":"Stefan Thomas","url":"https://github.com/justmoon","avatarUrl":"https://avatars.githubusercontent.com/u/53233?s=80&v=4","followers":557,"publicRepos":156,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
+  {"rank":2,"id":"U_kgDOBhakFg","login":"BazaarsBZR","name":"Bazaars","url":"https://github.com/BazaarsBZR","avatarUrl":"https://avatars.githubusercontent.com/u/102147094?s=80&v=4","followers":86,"publicRepos":3,"location":"Bazaars Limited, Intershore Chambers, Road Town, Tortola, British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":3,"id":"U_kgDOBbeJ7A","login":"CryptoUnit-blockchain","name":"Cryptounit","url":"https://github.com/CryptoUnit-blockchain","avatarUrl":"https://avatars.githubusercontent.com/u/95914476?s=80&v=4","followers":22,"publicRepos":2,"location":"ABM Chambers, P.O. BOX 2283, Road Town, Tortola, VG1110, British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":4,"id":"MDQ6VXNlcjQ3MjUwODY4","login":"Dener1111","name":"DK","url":"https://github.com/Dener1111","avatarUrl":"https://avatars.githubusercontent.com/u/47250868?s=80&v=4","followers":9,"publicRepos":16,"location":"Road Town, British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-21"},
   {"rank":5,"id":"U_kgDOCWD3cQ","login":"Domi261","name":"Dominick","url":"https://github.com/Domi261","avatarUrl":"https://avatars.githubusercontent.com/u/157349745?s=80&v=4","followers":6,"publicRepos":2,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-19"},
@@ -92,8 +92,8 @@
   {"rank":83,"id":"U_kgDODdNbKw","login":"Web3Widget","name":"CryptoWijit","url":"https://github.com/Web3Widget","avatarUrl":"https://avatars.githubusercontent.com/u/231955243?s=80&v=4","followers":0,"publicRepos":0,"location":"British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-17"},
   {"rank":84,"id":"U_kgDOCKmGTA","login":"xltrade","name":"XLTRADE","url":"https://github.com/xltrade","avatarUrl":"https://avatars.githubusercontent.com/u/145327692?s=80&v=4","followers":0,"publicRepos":0,"location":"Tortola, British Virgin Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "7bd599de1eef4b95",
-"updatedAt": "2026-12-23T18:19:01.000Z",
+"contentHash": "4428b415a2121279",
+"updatedAt": "2026-12-24T09:30:25.395Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-23T18:19:01.000Z"
+"generatedAt": "2026-12-24T09:30:25.395Z"
 }

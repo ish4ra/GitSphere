@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/SynoSoftware"><img src="https://avatars.githubusercontent.com/u/186799761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SynoSoftware"><b>Mario S.</b></a><br><sub>&#64;SynoSoftware · 1 followers</sub></td>
-<td align="right"><b>1,586</b></td>
-<td align="right">778</td>
+<td align="right"><b>1,491</b></td>
+<td align="right">657</td>
 <td align="right">1</td>
 <td align="right">0</td>
-<td align="right">798</td>
+<td align="right">824</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/dcramere"><img src="https://avatars.githubusercontent.com/u/233816303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dcramere"><b>Dino Cramer</b></a><br><sub>&#64;dcramere · 0 followers</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">117</td>
+<td align="right"><b>127</b></td>
+<td align="right">119</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -887,7 +887,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Mario S.](https://github.com/SynoSoftware) <sub>&#64;SynoSoftware</sub> | **798** | #3 |
+| 🥇 | [Mario S.](https://github.com/SynoSoftware) <sub>&#64;SynoSoftware</sub> | **824** | #3 |
 | 🥈 | [Rafa Rodríguez](https://github.com/rafageist) <sub>&#64;rafageist</sub> | **371** | #1 |
 | 🥉 | [Reinier Hernández](https://github.com/ragnarok22) <sub>&#64;ragnarok22</sub> | **148** | #2 |
 | 4 | [Wiraash](https://github.com/Wir2494) <sub>&#64;Wir2494</sub> | **33** | #9 |

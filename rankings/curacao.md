@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;945 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;946 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CW.json">JSON</a>
 
 </div>
 
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><img src="https://github.com/spreadpaper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spreadpaper/SpreadPaper"><b>spreadpaper/SpreadPaper</b></a><br><sub>macOS utility to spread one high resolution wallpaper over multiple monitors</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">9</td>
 <td>Swift</td>
 </tr>
@@ -740,7 +740,7 @@
 | Pascal | 6 | ██▋ | 21 | #18 <a href="https://github.com/dwarfland/Browse500">dwarfland/Browse500</a> |
 | C# | 4 | █▊ | 11 | #16 <a href="https://github.com/rust-app-io/plugin">rust-app-io/plugin</a> |
 | Kotlin | 3 | █▍ | 68 | #6 <a href="https://github.com/JObersi10/apple-music-tv">JObersi10/apple-music-tv</a> |
-| Swift | 2 | ▉ | 123 | #2 <a href="https://github.com/spreadpaper/SpreadPaper">spreadpaper/SpreadPaper</a> |
+| Swift | 2 | ▉ | 124 | #2 <a href="https://github.com/spreadpaper/SpreadPaper">spreadpaper/SpreadPaper</a> |
 | CSS | 2 | ▉ | 4 | #36 <a href="https://github.com/weyert/gatsby-dokku">weyert/gatsby-dokku</a> |
 | Solidity | 2 | ▉ | 3 | #39 <a href="https://github.com/EcoLabsHQ/Ecosystem-Accounts">EcoLabsHQ/Ecosystem-Accounts</a> |
 | Ruby | 2 | ▉ | 2 | #96 <a href="https://github.com/weyert/gator-as3-useful">weyert/gator-as3-useful</a> |

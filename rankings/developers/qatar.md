@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 760</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 761</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/vahid-nejad"><img src="https://avatars.githubusercontent.com/u/7630781?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vahid-nejad"><b>Vahid Nejad</b></a><br><sub>&#64;vahid-nejad</sub></td>
-<td align="right"><b>476</b></td>
+<td align="right"><b>475</b></td>
 <td align="right">82</td>
 <td><sub>Qatar</sub></td>
 </tr>
@@ -297,16 +297,16 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/Khalifamohammed111"><img src="https://avatars.githubusercontent.com/u/172025827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khalifamohammed111"><b>Khalifa Mohammed</b></a><br><sub>&#64;Khalifamohammed111</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">0</td>
+<td><a href="https://github.com/Hadeel-Salah"><img src="https://avatars.githubusercontent.com/u/42890131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hadeel-Salah"><b>Hadeel Salah</b></a><br><sub>&#64;Hadeel-Salah</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">62</td>
 <td><sub>Qatar</sub></td>
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/Hadeel-Salah"><img src="https://avatars.githubusercontent.com/u/42890131?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hadeel-Salah"><b>Hadeel Salah</b></a><br><sub>&#64;Hadeel-Salah</sub></td>
+<td><a href="https://github.com/Khalifamohammed111"><img src="https://avatars.githubusercontent.com/u/172025827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khalifamohammed111"><b>Khalifa Mohammed</b></a><br><sub>&#64;Khalifamohammed111</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">62</td>
+<td align="right">0</td>
 <td><sub>Qatar</sub></td>
 </tr>
 <tr>
@@ -1105,8 +1105,8 @@
 | 463 | [Ahmed Almostafa Omer](https://github.com/almostafa0338) <sub>&#64;almostafa0338</sub> | **3** | 40 | <sub>Qatar, Doha</sub> |
 | 464 | [Amr Kedra](https://github.com/amrkedra) <sub>&#64;amrkedra</sub> | **3** | 40 | <sub>Qatar</sub> |
 | 465 | [Daazee](https://github.com/Daazee) <sub>&#64;Daazee</sub> | **3** | 40 | <sub>Qatar</sub> |
-| 466 | [Cristhian Polania](https://github.com/polaniavera) <sub>&#64;polaniavera</sub> | **3** | 38 | <sub>Qatar</sub> |
-| 467 | [Mohammed Khamis Amro](https://github.com/mamro) <sub>&#64;mamro</sub> | **3** | 36 | <sub>Qatar</sub> |
+| 466 | [Mohammed Khamis Amro](https://github.com/mamro) <sub>&#64;mamro</sub> | **3** | 38 | <sub>Qatar</sub> |
+| 467 | [Cristhian Polania](https://github.com/polaniavera) <sub>&#64;polaniavera</sub> | **3** | 38 | <sub>Qatar</sub> |
 | 468 | [Ahmad Bassam El Bizri](https://github.com/1ahmadbassam) <sub>&#64;1ahmadbassam</sub> | **3** | 35 | <sub>Qatar</sub> |
 | 469 | [muhammed adnaj](https://github.com/Adnaj) <sub>&#64;Adnaj</sub> | **3** | 35 | <sub>Qatar,Doha</sub> |
 | 470 | [JaspalS](https://github.com/jsaini050820) <sub>&#64;jsaini050820</sub> | **3** | 35 | <sub>Qatar</sub> |

@@ -1668,7 +1668,7 @@
 | 808 | [Aiman Almureish](https://github.com/AimanAlmureish) <sub>&#64;AimanAlmureish</sub> | **1** | 0 | 0 | 0 | 0 |
 | 809 | [Majed Al-Moqbeli](https://github.com/majedalmoqbeli) <sub>&#64;majedalmoqbeli</sub> | **1** | 0 | 0 | 0 | 1 |
 | 810 | [Bin Zidane](https://github.com/binzidane) <sub>&#64;binzidane</sub> | **1** | 0 | 0 | 0 | 0 |
-| 811 | [Ebrahim Kareem](https://github.com/ebrahim-2) <sub>&#64;ebrahim-2</sub> | **1** | 0 | 0 | 0 | 0 |
+| 811 | [Ebrahim Alkhamesi](https://github.com/ebrahim-2) <sub>&#64;ebrahim-2</sub> | **1** | 0 | 0 | 0 | 0 |
 | 812 | [Mohammed BAIRAQ](https://github.com/mbairaq) <sub>&#64;mbairaq</sub> | **1** | 0 | 0 | 0 | 0 |
 | 813 | [Basil Homadi](https://github.com/BasilHomadi) <sub>&#64;BasilHomadi</sub> | **1** | 0 | 0 | 0 | 1 |
 | 814 | [aymenqamhan](https://github.com/aymenqamhan) <sub>&#64;aymenqamhan</sub> | **1** | 0 | 0 | 0 | 0 |
@@ -1754,10 +1754,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,099 of 1,839 discovered developers (740 awaiting measurement).
+- **Measured:** 1,101 of 1,839 discovered developers (738 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 76 of 131 in round 1.
+- **Location discovery:** term 79 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

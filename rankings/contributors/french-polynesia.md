@@ -198,8 +198,8 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/heilea"><img src="https://avatars.githubusercontent.com/u/139827082?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heilea"><b>heiariix99</b></a><br><sub>&#64;heilea · 0 followers</sub></td>
-<td align="right"><b>106</b></td>
-<td align="right">80</td>
+<td align="right"><b>102</b></td>
+<td align="right">77</td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 963</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -870,18 +870,18 @@
 | 236 | [Dércio Sinione Derone](https://github.com/derciosinione) <sub>&#64;derciosinione</sub> | **26** | 115 | <sub>Angola</sub> |
 | 237 | [Lourenço Cardoso](https://github.com/lourencosalvador) <sub>&#64;lourencosalvador</sub> | **26** | 102 | <sub>Luanda</sub> |
 | 238 | [Adilson Tchameia](https://github.com/adilsontchameia) <sub>&#64;adilsontchameia</sub> | **26** | 95 | <sub>Angola-Menongue</sub> |
-| 239 | [Geek&#95;Strong](https://github.com/GeekStrongs) <sub>&#64;GeekStrongs</sub> | **26** | 47 | <sub>Angola</sub> |
-| 240 | [Edson Rodrigues](https://github.com/ImaCod3r) <sub>&#64;ImaCod3r</sub> | **26** | 43 | <sub>Luanda, Angola</sub> |
-| 241 | [António Miranda Quintas](https://github.com/Mirand43) <sub>&#64;Mirand43</sub> | **26** | 32 | <sub>Angola, luanda - Cassequel</sub> |
-| 242 | [Vivaldo Gaston](https://github.com/vivaldogaston) <sub>&#64;vivaldogaston</sub> | **26** | 24 | <sub>Angola</sub> |
-| 243 | [Marcílio Fernando Domingos](https://github.com/Marcilio11-du) <sub>&#64;Marcilio11-du</sub> | **26** | 23 | <sub>Luanda, Angola</sub> |
-| 244 | [Cosmic Rumbling](https://github.com/m3rcio) <sub>&#64;m3rcio</sub> | **26** | 22 | <sub>Luanda, Angola</sub> |
-| 245 | [Carmo Da Gama](https://github.com/CarmoDaGama) <sub>&#64;CarmoDaGama</sub> | **26** | 18 | <sub>Luanda, Angola</sub> |
-| 246 | [Miguel de Almeida](https://github.com/Guel-Almeida) <sub>&#64;Guel-Almeida</sub> | **26** | 18 | <sub>Angola</sub> |
-| 247 | [Yuri Rodrigues](https://github.com/Yuri09-hub) <sub>&#64;Yuri09-hub</sub> | **26** | 14 | <sub>Angola,Luanda</sub> |
-| 248 | [Eduardo Vatuva](https://github.com/eduardovatuva) <sub>&#64;eduardovatuva</sub> | **26** | 13 | <sub>Luanda</sub> |
-| 249 | [Josué Tito Canoeira](https://github.com/JosueCanoeira) <sub>&#64;JosueCanoeira</sub> | **26** | 5 | <sub>Luanda/Angola</sub> |
-| 250 | [Edmiro Cacoma](https://github.com/Edmiro-Cacoma) <sub>&#64;Edmiro-Cacoma</sub> | **26** | 1 | <sub>Angola</sub> |
+| 239 | [Edson Rodrigues](https://github.com/ImaCod3r) <sub>&#64;ImaCod3r</sub> | **26** | 43 | <sub>Luanda, Angola</sub> |
+| 240 | [António Miranda Quintas](https://github.com/Mirand43) <sub>&#64;Mirand43</sub> | **26** | 32 | <sub>Angola, luanda - Cassequel</sub> |
+| 241 | [Vivaldo Gaston](https://github.com/vivaldogaston) <sub>&#64;vivaldogaston</sub> | **26** | 24 | <sub>Angola</sub> |
+| 242 | [Marcílio Fernando Domingos](https://github.com/Marcilio11-du) <sub>&#64;Marcilio11-du</sub> | **26** | 23 | <sub>Luanda, Angola</sub> |
+| 243 | [Cosmic Rumbling](https://github.com/m3rcio) <sub>&#64;m3rcio</sub> | **26** | 22 | <sub>Luanda, Angola</sub> |
+| 244 | [Carmo Da Gama](https://github.com/CarmoDaGama) <sub>&#64;CarmoDaGama</sub> | **26** | 18 | <sub>Luanda, Angola</sub> |
+| 245 | [Miguel de Almeida](https://github.com/Guel-Almeida) <sub>&#64;Guel-Almeida</sub> | **26** | 18 | <sub>Angola</sub> |
+| 246 | [Yuri Rodrigues](https://github.com/Yuri09-hub) <sub>&#64;Yuri09-hub</sub> | **26** | 14 | <sub>Angola,Luanda</sub> |
+| 247 | [Eduardo Vatuva](https://github.com/eduardovatuva) <sub>&#64;eduardovatuva</sub> | **26** | 13 | <sub>Luanda</sub> |
+| 248 | [Josué Tito Canoeira](https://github.com/JosueCanoeira) <sub>&#64;JosueCanoeira</sub> | **26** | 5 | <sub>Luanda/Angola</sub> |
+| 249 | [Edmiro Cacoma](https://github.com/Edmiro-Cacoma) <sub>&#64;Edmiro-Cacoma</sub> | **26** | 1 | <sub>Angola</sub> |
+| 250 | [Francisco Campos](https://github.com/FranciiscoCampos170) <sub>&#64;FranciiscoCampos170</sub> | **25** | 73 | <sub>Benguela, Angola</sub> |
 
 </details>
 
@@ -890,11 +890,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Francisco Campos](https://github.com/FranciiscoCampos170) <sub>&#64;FranciiscoCampos170</sub> | **25** | 73 | <sub>Benguela, Angola</sub> |
-| 252 | [Joaquim Mulaza](https://github.com/joaquimmulaza) <sub>&#64;joaquimmulaza</sub> | **25** | 62 | <sub>Luanda Angola</sub> |
-| 253 | [Ëüclïdës DRY](https://github.com/euclidesdry) <sub>&#64;euclidesdry</sub> | **25** | 54 | <sub>Belas, Luanda - Angola</sub> |
-| 254 | [Amaro Manungu](https://github.com/Amaro96) <sub>&#64;Amaro96</sub> | **25** | 52 | <sub>Angola/Luanda</sub> |
-| 255 | [Mário Gomes](https://github.com/MarioFGomes) <sub>&#64;MarioFGomes</sub> | **25** | 48 | <sub>Luanda,Angola</sub> |
+| 251 | [Joaquim Mulaza](https://github.com/joaquimmulaza) <sub>&#64;joaquimmulaza</sub> | **25** | 62 | <sub>Luanda Angola</sub> |
+| 252 | [Ëüclïdës DRY](https://github.com/euclidesdry) <sub>&#64;euclidesdry</sub> | **25** | 54 | <sub>Belas, Luanda - Angola</sub> |
+| 253 | [Amaro Manungu](https://github.com/Amaro96) <sub>&#64;Amaro96</sub> | **25** | 52 | <sub>Angola/Luanda</sub> |
+| 254 | [Mário Gomes](https://github.com/MarioFGomes) <sub>&#64;MarioFGomes</sub> | **25** | 48 | <sub>Luanda,Angola</sub> |
+| 255 | [Geek&#95;Strong](https://github.com/GeekStrongs) <sub>&#64;GeekStrongs</sub> | **25** | 47 | <sub>Angola</sub> |
 | 256 | [Osvaldo Victor](https://github.com/Djosekispy) <sub>&#64;Djosekispy</sub> | **25** | 36 | <sub>Angola</sub> |
 | 257 | [Mariano JavaSwing](https://github.com/marianoj8) <sub>&#64;marianoj8</sub> | **25** | 29 | <sub>Angola, Luanda</sub> |
 | 258 | [Dizono Vundu](https://github.com/Cxdy008) <sub>&#64;Cxdy008</sub> | **25** | 18 | <sub>Luanda, Angola</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,297 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,321 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 19 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

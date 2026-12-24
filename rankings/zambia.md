@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 833</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/zambia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -381,45 +381,45 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/mrrwhoo1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrrwhoo1/MultiDL"><b>mrrwhoo1/MultiDL</b></a><br><sub>A cross-platform media downloader for saving videos/audio from supported online platforms.</sub></td>
+<td align="right"><b>18</b></td>
+<td align="right">0</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/Mwapsam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mwapsam/To-Do-List"><b>Mwapsam/To-Do-List</b></a><br><sub>This is my to-do list website built with html, css and JavaScript. In this project I used Webpack to bundle JavaScript…</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/sokonalysis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sokonalysis/sokonalysis"><b>sokonalysis/sokonalysis</b></a><br><sub>The Cipher Toolkit Built For All Skill Levels</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/lightonkalumba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lightonkalumba/ai-receptionist-agent"><b>lightonkalumba/ai-receptionist-agent</b></a><br><sub>AI-powered virtual receptionist designed to handle appointment scheduling automatically. Built with n8n, it uses OpenAI…</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">10</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/ritchiemwewa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ritchiemwewa/fbi-api"><b>ritchiemwewa/fbi-api</b></a> <sub>archived</sub><br><sub>A Python wrapper around the FBI API</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">4</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/mwenku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mwenku/merlee.js"><b>mwenku/merlee.js</b></a><br><sub>🚀 minimalist web framework for Node.js</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">3</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/mrrwhoo1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mrrwhoo1/MultiDL"><b>mrrwhoo1/MultiDL</b></a><br><sub>A cross-platform media downloader for saving videos/audio from supported online platforms.</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">0</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -739,7 +739,7 @@
 | Dart | 5 | █▋ | 173 | #9 <a href="https://github.com/dhmgroup/dart-wp">dhmgroup/dart-wp</a> |
 | CSS | 5 | █▋ | 60 | #63 <a href="https://github.com/Mwapsam/portifolio">Mwapsam/portifolio</a> |
 | PHP | 4 | █▍ | 69 | #35 <a href="https://github.com/Musanza/Poultry-farming-management-system">Musanza/Poultry-farming-management-syst…</a> |
-| Kotlin | 3 | █ | 95 | #15 <a href="https://github.com/akebu6/Android-Beginner-Projects">akebu6/Android-Beginner-Projects</a> |
+| Kotlin | 3 | █ | 96 | #15 <a href="https://github.com/akebu6/Android-Beginner-Projects">akebu6/Android-Beginner-Projects</a> |
 | C | 3 | █ | 58 | #40 <a href="https://github.com/Emment-Yamikani/gingerOs">Emment-Yamikani/gingerOs</a> |
 | Shell | 2 | ▋ | 46 | #29 <a href="https://github.com/noirlinux/main">noirlinux/main</a> |
 | Vue | 2 | ▋ | 30 | #59 <a href="https://github.com/malgamves/strapi-dynamic-zones-company-site">malgamves/strapi-dynamic-zones-company-…</a> |
@@ -761,7 +761,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 10 stars; 150 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
-- **Location discovery:** term 37 of 83 in round 1.
+- **Location discovery:** term 40 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

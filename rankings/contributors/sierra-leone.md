@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/abdulrahimj"><img src="https://avatars.githubusercontent.com/u/143444893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulrahimj"><b>Abdulrahim Jalloh</b></a><br><sub>&#64;abdulrahimj · 0 followers</sub></td>
+<td align="right"><b>556</b></td>
+<td align="right">548</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/Mabel007"><img src="https://avatars.githubusercontent.com/u/55857580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mabel007"><b>Christiana Mabel Nyuma</b></a><br><sub>&#64;Mabel007 · 5 followers</sub></td>
 <td align="right"><b>528</b></td>
 <td align="right">397</td>
 <td align="right">117</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/abdulrahimj"><img src="https://avatars.githubusercontent.com/u/143444893?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulrahimj"><b>Abdulrahim Jalloh</b></a><br><sub>&#64;abdulrahimj · 0 followers</sub></td>
-<td align="right"><b>525</b></td>
-<td align="right">517</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -1266,7 +1266,7 @@
 | 5 | [Hawa Kallon](https://github.com/HawaKallon) <sub>&#64;HawaKallon</sub> | **168** | #3 |
 | 6 | [Saidu](https://github.com/saidubundukamara) <sub>&#64;saidubundukamara</sub> | **158** | #2 |
 | 7 | [Mohamed Lamin Walon Jalloh](https://github.com/walonCode) <sub>&#64;walonCode</sub> | **152** | #4 |
-| 8 | [Christiana Mabel Nyuma](https://github.com/Mabel007) <sub>&#64;Mabel007</sub> | **117** | #14 |
+| 8 | [Christiana Mabel Nyuma](https://github.com/Mabel007) <sub>&#64;Mabel007</sub> | **117** | #15 |
 | 9 | [HARI PRASAD L S](https://github.com/lshariprasad) <sub>&#64;lshariprasad</sub> | **95** | #7 |
 | 10 | [UMARU SAHR BIANGO](https://github.com/SUBiango) <sub>&#64;SUBiango</sub> | **81** | #25 |
 

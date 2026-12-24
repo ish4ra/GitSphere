@@ -620,15 +620,6 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/blaisebouda"><img src="https://avatars.githubusercontent.com/u/110696809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blaisebouda"><b>Blaise Bouda</b></a><br><sub>&#64;blaisebouda · 1 followers</sub></td>
-<td align="right"><b>156</b></td>
-<td align="right">151</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/ao627515"><img src="https://avatars.githubusercontent.com/u/104501708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ao627515"><b>Abdoul Aziz Ouedraogo</b></a><br><sub>&#64;ao627515 · 15 followers</sub></td>
 <td align="right"><b>155</b></td>
 <td align="right">130</td>
@@ -637,7 +628,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/Nkdarmel"><img src="https://avatars.githubusercontent.com/u/156596430?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nkdarmel"><b>Kuiliga Dieudonné Armel NONGUIERMA</b></a><br><sub>&#64;Nkdarmel · 1 followers</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">118</td>
@@ -646,7 +637,7 @@
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/NANA-MARC"><img src="https://avatars.githubusercontent.com/u/238478146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NANA-MARC"><b>NANA MARC</b></a><br><sub>&#64;NANA-MARC · 3 followers</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">132</td>
@@ -655,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/delfa25"><img src="https://avatars.githubusercontent.com/u/182946751?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/delfa25"><b>Mama Fadel DIAWARA</b></a><br><sub>&#64;delfa25 · 3 followers</sub></td>
 <td align="right"><b>149</b></td>
 <td align="right">134</td>
@@ -664,11 +655,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/MILLOGO-cell"><img src="https://avatars.githubusercontent.com/u/70422749?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MILLOGO-cell"><b>Ouettéré Nicolas MILLOGO</b></a><br><sub>&#64;MILLOGO-cell · 1 followers</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">145</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/blaisebouda"><img src="https://avatars.githubusercontent.com/u/110696809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blaisebouda"><b>Blaise Bouda</b></a><br><sub>&#64;blaisebouda · 1 followers</sub></td>
+<td align="right"><b>148</b></td>
+<td align="right">143</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

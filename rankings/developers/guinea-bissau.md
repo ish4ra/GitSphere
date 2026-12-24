@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea-bissau.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 60</sub> | <a href="../contributors/guinea-bissau.md">🔥<br><sub>Contributors</sub><br><sub>🟢 25</sub></a> |
+| <a href="../guinea-bissau.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 61</sub> | <a href="../contributors/guinea-bissau.md">🔥<br><sub>Contributors</sub><br><sub>🟢 26</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>60</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;146 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>61</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;146 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GW.json">JSON</a>
 
 </div>
 
@@ -185,258 +185,265 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/pastoreduardo235-creator"><img src="https://avatars.githubusercontent.com/u/232219450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pastoreduardo235-creator"><b>Eduardo Dos Santos Teodoro</b></a><br><sub>&#64;pastoreduardo235-creator</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Luanda-Sul, Rua do Colégio Amor e Paz</sub></td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/zaighamnaqvi"><img src="https://avatars.githubusercontent.com/u/108071787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zaighamnaqvi"><b>Zaigham Naqvi</b></a><br><sub>&#64;zaighamnaqvi</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Guinea Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/edingaquaman"><img src="https://avatars.githubusercontent.com/u/181593255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edingaquaman"><b>edingaquaman</b></a><br><sub>&#64;edingaquaman</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guinea-Bissau (GW)</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/gilgilberto31"><img src="https://avatars.githubusercontent.com/u/52712977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gilgilberto31"><b>Gilberto Gil</b></a><br><sub>&#64;gilgilberto31</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guiné Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/melsegdapred"><img src="https://avatars.githubusercontent.com/u/183281607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/melsegdapred"><b>melsegdapred</b></a><br><sub>&#64;melsegdapred</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guinea-Bissau (GW)</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/Tenshiroab"><img src="https://avatars.githubusercontent.com/u/222628641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tenshiroab"><b>Tenshiro o Fantasma👻</b></a><br><sub>&#64;Tenshiroab</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Guiné-Bissau (Bissau)</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/Adlerito"><img src="https://avatars.githubusercontent.com/u/143827657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Adlerito"><b>Adler Lopes Sanhá</b></a><br><sub>&#64;Adlerito</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>São Paulo, Bissau, Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/alximikaltend"><img src="https://avatars.githubusercontent.com/u/183169955?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alximikaltend"><b>alximikaltend</b></a><br><sub>&#64;alximikaltend</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Guinee-Bissau (GW)</sub></td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/johnlava"><img src="https://avatars.githubusercontent.com/u/11145534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnlava"><b>john nwanja.o</b></a><br><sub>&#64;johnlava</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>ingore,Guine bissau</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/baldeinfamara10-droid"><img src="https://avatars.githubusercontent.com/u/261684557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baldeinfamara10-droid"><b>Infamara bruxo07</b></a><br><sub>&#64;baldeinfamara10-droid</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><a href="https://github.com/iandimidanamj"><img src="https://avatars.githubusercontent.com/u/130682901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iandimidanamj"><b>Midana Iandi</b></a><br><sub>&#64;iandimidanamj</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bairro Militar Bissau (Guiné-Bissau)</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/ItchonDev"><img src="https://avatars.githubusercontent.com/u/214507122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ItchonDev"><b>Itchon Cardoso</b></a><br><sub>&#64;ItchonDev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Bissau,Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Jcuino"><img src="https://avatars.githubusercontent.com/u/54535852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jcuino"><b>Jailson Cuino Costa</b></a><br><sub>&#64;Jcuino</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guinea Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/Netchip"><img src="https://avatars.githubusercontent.com/u/56556464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Netchip"><b>David VINE</b></a><br><sub>&#64;Netchip</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guinea Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Reinaldoaugustonanque"><img src="https://avatars.githubusercontent.com/u/171147581?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Reinaldoaugustonanque"><b>Reinaldo Augusto Nanque</b></a><br><sub>&#64;Reinaldoaugustonanque</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/yasiaforeverwest"><img src="https://avatars.githubusercontent.com/u/181608866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasiaforeverwest"><b>yasiaforeverwest</b></a><br><sub>&#64;yasiaforeverwest</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td><sub>Guinee-Bissau (GW)</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/abduramanedjalo06"><img src="https://avatars.githubusercontent.com/u/313614596?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abduramanedjalo06"><b>Abduramane Djaló</b></a><br><sub>&#64;abduramanedjalo06</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/baiojava"><img src="https://avatars.githubusercontent.com/u/115591788?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baiojava"><b>Lamine Baio</b></a><br><sub>&#64;baiojava</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/emanuelnanquida779-oss"><img src="https://avatars.githubusercontent.com/u/251407086?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emanuelnanquida779-oss"><b>Emanuking</b></a><br><sub>&#64;emanuelnanquida779-oss</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/jailsonpeti"><img src="https://avatars.githubusercontent.com/u/163205800?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jailsonpeti"><b>jailsonpeti</b></a><br><sub>&#64;jailsonpeti</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Bissau, Guinea Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/leshiy-1993132"><img src="https://avatars.githubusercontent.com/u/209425857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leshiy-1993132"><b>leshiy-1993132</b></a><br><sub>&#64;leshiy-1993132</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Bissau, Guinea-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/mbture"><img src="https://avatars.githubusercontent.com/u/92436104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbture"><b>Mamadu Boi Turé</b></a><br><sub>&#64;mbture</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Bissau, Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/mobiss-dev"><img src="https://avatars.githubusercontent.com/u/297487370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mobiss-dev"><b>MOBISS SARL</b></a><br><sub>&#64;mobiss-dev</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>GUINÉ-BISSAU</sub></td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><a href="https://github.com/pettyklaxs"><img src="https://avatars.githubusercontent.com/u/197020391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pettyklaxs"><b>Sana Bari</b></a><br><sub>&#64;pettyklaxs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guiné Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><a href="https://github.com/Yoranchim"><img src="https://avatars.githubusercontent.com/u/228230354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yoranchim"><b>York Joachim Antonia Graf von Bruehl</b></a><br><sub>&#64;Yoranchim</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td><sub>Guinea-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><a href="https://github.com/AbduramaneDjalo"><img src="https://avatars.githubusercontent.com/u/149188550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbduramaneDjalo"><b>Abduramane Djaló</b></a><br><sub>&#64;AbduramaneDjalo</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><a href="https://github.com/alaibaldebalde"><img src="https://avatars.githubusercontent.com/u/313128134?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alaibaldebalde"><b>AlaiBalde-dev</b></a><br><sub>&#64;alaibaldebalde</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guiné Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><a href="https://github.com/ckingm1234-ship-it"><img src="https://avatars.githubusercontent.com/u/260754200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ckingm1234-ship-it"><b>Cheester king</b></a><br><sub>&#64;ckingm1234-ship-it</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Bissau, bissau (setor autónomo), Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><a href="https://github.com/darlinggb"><img src="https://avatars.githubusercontent.com/u/256399609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darlinggb"><b>DARLING SARL</b></a><br><sub>&#64;darlinggb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/digilabgw"><img src="https://avatars.githubusercontent.com/u/131977869?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digilabgw"><b>DigiLab-GW</b></a><br><sub>&#64;digilabgw</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/Djallo2026"><img src="https://avatars.githubusercontent.com/u/301458138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Djallo2026"><b>Djallo2026</b></a><br><sub>&#64;Djallo2026</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Bissau, Guinea Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/djedjas"><img src="https://avatars.githubusercontent.com/u/76692207?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djedjas"><b>Frederik Djata</b></a><br><sub>&#64;djedjas</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/fcdprestacao"><img src="https://avatars.githubusercontent.com/u/318645813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fcdprestacao"><b>FCD</b></a><br><sub>&#64;fcdprestacao</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Luanda Sul</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/izequielnanque"><img src="https://avatars.githubusercontent.com/u/11791732?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/izequielnanque"><b>nizequiel</b></a><br><sub>&#64;izequielnanque</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>canchungo</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/lopesdarlene334-rgb"><img src="https://avatars.githubusercontent.com/u/245624112?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lopesdarlene334-rgb"><b>Darlene</b></a><br><sub>&#64;lopesdarlene334-rgb</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Marcio966-boop"><img src="https://avatars.githubusercontent.com/u/215594319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Marcio966-boop"><b>Marcio</b></a><br><sub>&#64;Marcio966-boop</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Guinea-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/MDjaloTech"><img src="https://avatars.githubusercontent.com/u/110613138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MDjaloTech"><b>Mamadu Mutar S Djalo</b></a><br><sub>&#64;MDjaloTech</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td><sub>Bissau, Guiné-Bissau</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/quintinoramalho"><img src="https://avatars.githubusercontent.com/u/201829791?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/quintinoramalho"><b>quintinoramalho</b></a><br><sub>&#64;quintinoramalho</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -467,7 +474,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 60 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 61 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

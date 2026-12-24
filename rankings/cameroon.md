@@ -215,7 +215,7 @@
 <td align="right">28</td>
 <td><img src="https://github.com/baimamboukar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baimamboukar/voting_system_app"><b>baimamboukar/voting&#95;system&#95;app</b></a><br><sub>E-voting system based on blockchain technology, with ethereum, flutter/dart</sub></td>
 <td align="right"><b>131</b></td>
-<td align="right">49</td>
+<td align="right">48</td>
 <td>Dart</td>
 </tr>
 <tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/dzeiocom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dzeiocom/lucide-astro"><b>dzeiocom/lucide-astro</b></a> <sub>archived</sub><br><sub>Astro library to get the Lucide.dev icons to the Astro Framework https://lucide-astro.dzeio.com</sub></td>
-<td align="right"><b>106</b></td>
+<td align="right"><b>105</b></td>
 <td align="right">8</td>
 <td>JavaScript</td>
 </tr>

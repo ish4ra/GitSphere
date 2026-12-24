@@ -314,6 +314,15 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/TIPIAIM"><img src="https://avatars.githubusercontent.com/u/190032713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TIPIAIM"><b>ALPHA OUSMANE DIALLO</b></a><br><sub>&#64;TIPIAIM · 1 followers</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">78</td>
+<td align="right">12</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/SyliDigit"><img src="https://avatars.githubusercontent.com/u/262445812?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SyliDigit"><b>SyliDigit</b></a><br><sub>&#64;SyliDigit · 0 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">89</td>
@@ -322,7 +331,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/TheRealBerete"><img src="https://avatars.githubusercontent.com/u/68072447?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheRealBerete"><b>BERETE 🇬🇳❤️</b></a><br><sub>&#64;TheRealBerete · 6 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">77</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/armel001"><img src="https://avatars.githubusercontent.com/u/80711695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/armel001"><b>Thibaut Armel Chérif GNIMADI</b></a><br><sub>&#64;armel001 · 2 followers</sub></td>
 <td align="right"><b>92</b></td>
 <td align="right">85</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/hadpro24"><img src="https://avatars.githubusercontent.com/u/36333565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hadpro24"><b>Harouna Diallo</b></a><br><sub>&#64;hadpro24 · 75 followers</sub></td>
 <td align="right"><b>89</b></td>
 <td align="right">67</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/Kourahoye"><img src="https://avatars.githubusercontent.com/u/150939649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kourahoye"><b>Amadou Kourahoye</b></a><br><sub>&#64;Kourahoye · 2 followers</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">70</td>
@@ -358,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/TheBlackDude"><img src="https://avatars.githubusercontent.com/u/16118296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheBlackDude"><b>Ousmane Seidy Diallo</b></a><br><sub>&#64;TheBlackDude · 24 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">80</td>
@@ -367,20 +376,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Mansadiallo"><img src="https://avatars.githubusercontent.com/u/281446028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mansadiallo"><b>EcoVigil</b></a><br><sub>&#64;Mansadiallo · 1 followers</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">83</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/TIPIAIM"><img src="https://avatars.githubusercontent.com/u/190032713?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TIPIAIM"><b>ALPHA OUSMANE DIALLO</b></a><br><sub>&#64;TIPIAIM · 1 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">65</td>
-<td align="right">12</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/daniel65684"><img src="https://avatars.githubusercontent.com/u/116072482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniel65684"><b>Daniel Lelano</b></a><br><sub>&#64;daniel65684 · 2 followers</sub></td>
+<td><a href="https://github.com/daniel65684"><img src="https://avatars.githubusercontent.com/u/116072482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daniel65684"><b>Daniel Lelano</b></a><br><sub>&#64;daniel65684 · 1 followers</sub></td>
 <td align="right"><b>22</b></td>
 <td align="right">16</td>
 <td align="right">1</td>
@@ -890,7 +890,7 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/keitamady"><img src="https://avatars.githubusercontent.com/u/213059923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keitamady"><b>Keitamady</b></a><br><sub>&#64;keitamady · 2 followers</sub></td>
+<td><a href="https://github.com/keitamady"><img src="https://avatars.githubusercontent.com/u/213059923?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keitamady"><b>Keitamady</b></a><br><sub>&#64;keitamady · 1 followers</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">15</td>
 <td align="right">0</td>
@@ -908,7 +908,7 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/AhmadYoula"><img src="https://avatars.githubusercontent.com/u/141369599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadYoula"><b>Amadou Youla</b></a><br><sub>&#64;AhmadYoula · 2 followers</sub></td>
+<td><a href="https://github.com/AhmadYoula"><img src="https://avatars.githubusercontent.com/u/141369599?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadYoula"><b>Amadou Youla</b></a><br><sub>&#64;AhmadYoula · 1 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">16</td>
 <td align="right">0</td>
@@ -1110,7 +1110,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [marco&#95;](https://github.com/sudomarc) <sub>&#64;sudomarc</sub> | **10** | #1 |
 | 🥈 | [Pathé PK Diallo](https://github.com/ftd6435) <sub>&#64;ftd6435</sub> | **10** | #10 |
-| 🥉 | [Harouna Diallo](https://github.com/hadpro24) <sub>&#64;hadpro24</sub> | **4** | #36 |
+| 🥉 | [Harouna Diallo](https://github.com/hadpro24) <sub>&#64;hadpro24</sub> | **4** | #37 |
 | 4 | [Sita Bérété](https://github.com/sitatec) <sub>&#64;sitatec</sub> | **3** | #4 |
 | 5 | [Balde](https://github.com/ibrahimadiegobalde1-cpu) <sub>&#64;ibrahimadiegobalde1-cpu</sub> | **1** | #46 |
 

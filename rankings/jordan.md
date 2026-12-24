@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 659</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 661</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -375,29 +375,29 @@
 <tr>
 <td align="right">51</td>
 <td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/pulseguard-rt"><b>samertall/pulseguard-rt</b></a><br><sub>Offline QNX SDP 8.0 trace analyzer with dispatch latency insights, mutex-wait signals, interactive dashboards, and CI r…</sub></td>
-<td align="right"><b>131</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/Laith0003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laith0003/ux-skill"><b>Laith0003/ux-skill</b></a><br><sub>Design intelligence engine for AI coding tools. A 171-rule anti-AI-slop linter, 160 brand specs, a 7-axis synthesizer,…</sub></td>
+<td align="right"><b>128</b></td>
+<td align="right">13</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/DefinetlyNotAI.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database"><b>DefinetlyNotAI/Full&#95;Flipper&#95;Database</b></a> <sub>archived</sub><br><sub>The one and only flipper zero Database for all your pen-testing needs, includes everything.</sub></td>
 <td align="right"><b>127</b></td>
 <td align="right">8</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">53</td>
-<td><img src="https://github.com/Laith0003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laith0003/ux-skill"><b>Laith0003/ux-skill</b></a><br><sub>Design intelligence engine for AI coding tools. A 171-rule anti-AI-slop linter, 160 brand specs, a 7-axis synthesizer,…</sub></td>
-<td align="right"><b>125</b></td>
-<td align="right">13</td>
-<td>Python</td>
-</tr>
-<tr>
 <td align="right">54</td>
 <td><img src="https://github.com/rknastenka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rknastenka/obsidian-mini-notes"><b>rknastenka/obsidian-mini-notes</b></a><br><sub>Your quick thoughts, beautifully displayed, with a Google Keep-style colorful card-based view.</sub></td>
 <td align="right"><b>125</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
@@ -748,7 +748,7 @@
 | C | 2 | █ | 168 | #71 <a href="https://github.com/NSAntoine/PrivateKits">NSAntoine/PrivateKits</a> |
 | AutoHotkey | 1 | ▌ | 290 | #18 <a href="https://github.com/SaifAqqad/AHK_MicMute">SaifAqqad/AHK&#95;MicMute</a> |
 | PHP | 1 | ▌ | 254 | #22 <a href="https://github.com/zrashwani/arachnid">zrashwani/arachnid</a> |
-| PowerShell | 1 | ▌ | 127 | #52 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
+| PowerShell | 1 | ▌ | 127 | #53 <a href="https://github.com/DefinetlyNotAI/Full_Flipper_Database">DefinetlyNotAI/Full&#95;Flipper&#95;Database</a> |
 | Vue | 1 | ▌ | 100 | #62 <a href="https://github.com/z3by/vuepress-theme-modern-blog">z3by/vuepress-theme-modern-blog</a> |
 | VHDL | 1 | ▌ | 93 | #65 <a href="https://github.com/TheChipMaker/VHDL-100-Projects">TheChipMaker/VHDL-100-Projects</a> |
 | Shell | 1 | ▌ | 87 | #70 <a href="https://github.com/mohatb/kubectl-exec">mohatb/kubectl-exec</a> |

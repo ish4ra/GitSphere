@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 24</sub> | <a href="./developers/st-barthelemy.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/st-barthelemy.md">🔥<br><sub>Contributors</sub><br><sub>🟢 7</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 24</sub> | <a href="./developers/st-barthelemy.md">👥<br><sub>Developers</sub><br><sub>🟢 15</sub></a> | <a href="./contributors/st-barthelemy.md">🔥<br><sub>Contributors</sub><br><sub>🟢 6</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

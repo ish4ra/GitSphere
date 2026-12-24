@@ -125,6 +125,15 @@
 </tr>
 <tr>
 <td align="right">12</td>
+<td><a href="https://github.com/fathialamre"><img src="https://avatars.githubusercontent.com/u/21340967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fathialamre"><b>Fathi Alamre</b></a><br><sub>&#64;fathialamre · 12 followers</sub></td>
+<td align="right"><b>716</b></td>
+<td align="right">635</td>
+<td align="right">56</td>
+<td align="right">0</td>
+<td align="right">12</td>
+</tr>
+<tr>
+<td align="right">13</td>
 <td><a href="https://github.com/AbdulrahmanAbusnena"><img src="https://avatars.githubusercontent.com/u/130256608?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulrahmanAbusnena"><b>Abdulrahman Abusnena</b></a><br><sub>&#64;AbdulrahmanAbusnena · 10 followers</sub></td>
 <td align="right"><b>706</b></td>
 <td align="right">651</td>
@@ -133,7 +142,7 @@
 <td align="right">18</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><a href="https://github.com/FaysilAlshareef"><img src="https://avatars.githubusercontent.com/u/99669048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FaysilAlshareef"><b>Faysil Alshareef</b></a><br><sub>&#64;FaysilAlshareef · 12 followers</sub></td>
 <td align="right"><b>706</b></td>
 <td align="right">611</td>
@@ -142,7 +151,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">15</td>
 <td><a href="https://github.com/ba3689468-hub"><img src="https://avatars.githubusercontent.com/u/244319687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ba3689468-hub"><b>Baset ali</b></a><br><sub>&#64;ba3689468-hub · 3 followers</sub></td>
 <td align="right"><b>682</b></td>
 <td align="right">673</td>
@@ -151,22 +160,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">16</td>
 <td><a href="https://github.com/x414i"><img src="https://avatars.githubusercontent.com/u/151848326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x414i"><b>Mohamed S. Belaid</b></a><br><sub>&#64;x414i · 16 followers</sub></td>
 <td align="right"><b>651</b></td>
 <td align="right">417</td>
 <td align="right">57</td>
 <td align="right">0</td>
 <td align="right">164</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><a href="https://github.com/fathialamre"><img src="https://avatars.githubusercontent.com/u/21340967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fathialamre"><b>Fathi Alamre</b></a><br><sub>&#64;fathialamre · 12 followers</sub></td>
-<td align="right"><b>624</b></td>
-<td align="right">566</td>
-<td align="right">48</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -1519,7 +1519,7 @@
 | 6 | [MohandL3G](https://github.com/MohandL3G) <sub>&#64;MohandL3G</sub> | **114** | #17 |
 | 7 | [Sanad AlArousi](https://github.com/swe-sanad) <sub>&#64;swe-sanad</sub> | **103** | #63 |
 | 8 | [Makhlwf](https://github.com/makhlwf) <sub>&#64;makhlwf</sub> | **100** | #32 |
-| 9 | [Faysil Alshareef](https://github.com/FaysilAlshareef) <sub>&#64;FaysilAlshareef</sub> | **85** | #13 |
+| 9 | [Faysil Alshareef](https://github.com/FaysilAlshareef) <sub>&#64;FaysilAlshareef</sub> | **85** | #14 |
 | 10 | [Sanad](https://github.com/KingKnull) <sub>&#64;KingKnull</sub> | **81** | #21 |
 
 </details>
@@ -1538,7 +1538,7 @@
 | 7 | [Ahmed Al-forjani](https://github.com/Ahmedelforjani) <sub>&#64;Ahmedelforjani</sub> | **5** | #288 |
 | 8 | [Mohaned Benmesken](https://github.com/mohn93) <sub>&#64;mohn93</sub> | **4** | #2 |
 | 9 | [Mahmoud Almontasser](https://github.com/almontasser) <sub>&#64;almontasser</sub> | **3** | #8 |
-| 10 | [Faysil Alshareef](https://github.com/FaysilAlshareef) <sub>&#64;FaysilAlshareef</sub> | **3** | #13 |
+| 10 | [Faysil Alshareef](https://github.com/FaysilAlshareef) <sub>&#64;FaysilAlshareef</sub> | **3** | #14 |
 
 </details>
 
@@ -1548,7 +1548,7 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Abdulrahman Khengari](https://github.com/khengari77) <sub>&#64;khengari77</sub> | **229** | #3 |
-| 🥈 | [Mohamed S. Belaid](https://github.com/x414i) <sub>&#64;x414i</sub> | **164** | #15 |
+| 🥈 | [Mohamed S. Belaid](https://github.com/x414i) <sub>&#64;x414i</sub> | **164** | #16 |
 | 🥉 | [MohandL3G](https://github.com/MohandL3G) <sub>&#64;MohandL3G</sub> | **127** | #17 |
 | 4 | [Abdurahman Ibrahem](https://github.com/AbdurahmanAlmehdi) <sub>&#64;AbdurahmanAlmehdi</sub> | **100** | #4 |
 | 5 | [Makhlwf](https://github.com/makhlwf) <sub>&#64;makhlwf</sub> | **39** | #32 |
@@ -1564,7 +1564,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,189 of 1,352 discovered developers (163 awaiting measurement).
+- **Measured:** 1,192 of 1,352 discovered developers (160 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 24 Dec 2026.

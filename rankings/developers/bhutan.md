@@ -1003,30 +1003,30 @@
 | 361 | [Krishna K Acharya](https://github.com/KRiS-Na1) <sub>&#64;KRiS-Na1</sub> | **0** | 8 | <sub>Thimphu</sub> |
 | 362 | [Leki Tshering](https://github.com/Lekitsherin1999) <sub>&#64;Lekitsherin1999</sub> | **0** | 8 | <sub>Thimphu Bhutan</sub> |
 | 363 | [Phuntsho Wangmo](https://github.com/Phuntsho806) <sub>&#64;Phuntsho806</sub> | **0** | 8 | <sub>Thimphu</sub> |
-| 364 | [Thrinley Karsel Tshering](https://github.com/tthrinleykarsel-creator) <sub>&#64;tthrinleykarsel-creator</sub> | **0** | 8 | <sub>Bhutan</sub> |
-| 365 | [Ugyen Dorji Jabla](https://github.com/ugyenjabla) <sub>&#64;ugyenjabla</sub> | **0** | 8 | <sub>Thimphu Bhutan</sub> |
-| 366 | [Ugyen Tshering](https://github.com/uksrim) <sub>&#64;uksrim</sub> | **0** | 8 | <sub>Thimphu : Bhutan</sub> |
-| 367 | [Ugyen Tenzin (UT)](https://github.com/utd825) <sub>&#64;utd825</sub> | **0** | 8 | <sub>Thimphu Bhutan</sub> |
-| 368 | [Sumpanna Acharya](https://github.com/xnmbauua) <sub>&#64;xnmbauua</sub> | **0** | 8 | <sub>Bhutan</sub> |
-| 369 | [Rinchen Wangmo](https://github.com/10203000129) <sub>&#64;10203000129</sub> | **0** | 7 | <sub>Bhutan</sub> |
-| 370 | [Jigme Seldon](https://github.com/6t5l9pzwl0) <sub>&#64;6t5l9pzwl0</sub> | **0** | 7 | <sub>Bhutan</sub> |
-| 371 | [KinChuk](https://github.com/77883033) <sub>&#64;77883033</sub> | **0** | 7 | <sub>Phuntsholing, Chhukha, Bhutan.</sub> |
-| 372 | [Barun Sanyasi](https://github.com/BarunSanyasi) <sub>&#64;BarunSanyasi</sub> | **0** | 7 | <sub>Thimphu, Bhutan</sub> |
-| 373 | [Chime Gyeltshen Dorji](https://github.com/CGD04) <sub>&#64;CGD04</sub> | **0** | 7 | <sub>Thimphu, Bhutan</sub> |
-| 374 | [Chona Mngr](https://github.com/Chandra-Man) <sub>&#64;Chandra-Man</sub> | **0** | 7 | <sub>BHUTAN</sub> |
-| 375 | [Dil Maya Tamang](https://github.com/Dil999-debug) <sub>&#64;Dil999-debug</sub> | **0** | 7 | <sub>Motithang,Bhutan</sub> |
-| 376 | [Ngawang](https://github.com/Ngawang2020) <sub>&#64;Ngawang2020</sub> | **0** | 7 | <sub>Bhutan</sub> |
-| 377 | [Pema Thinley](https://github.com/pemathinley13) <sub>&#64;pemathinley13</sub> | **0** | 7 | <sub>Bhutan</sub> |
-| 378 | [benedicaprio](https://github.com/benedicaprio) <sub>&#64;benedicaprio</sub> | **0** | 6 | <sub>Bhutan</sub> |
-| 379 | [bmlimboo](https://github.com/bmlimboo) <sub>&#64;bmlimboo</sub> | **0** | 6 | <sub>Lobesa, Punakha</sub> |
-| 380 | [Chimi Namgyel](https://github.com/chimi-sketch) <sub>&#64;chimi-sketch</sub> | **0** | 6 | <sub>Thimphu,Bhutan</sub> |
-| 381 | [Drukden Wangchuk Dorji](https://github.com/drukdenWD) <sub>&#64;drukdenWD</sub> | **0** | 6 | <sub>Thimphu, Kabesa</sub> |
-| 382 | [Jigme Dema](https://github.com/jigyalma) <sub>&#64;jigyalma</sub> | **0** | 6 | <sub>Bhutan</sub> |
-| 383 | [kirtan29](https://github.com/kirtan29) <sub>&#64;kirtan29</sub> | **0** | 6 | <sub>Bhutan</sub> |
-| 384 | [Nima Yoezer](https://github.com/nyoezer) <sub>&#64;nyoezer</sub> | **0** | 6 | <sub>Thimphu, Bhutan</sub> |
-| 385 | [oobacho](https://github.com/oobacho) <sub>&#64;oobacho</sub> | **0** | 6 | <sub>bhutan</sub> |
-| 386 | [Athang ICT](https://github.com/Pelthy) <sub>&#64;Pelthy</sub> | **0** | 6 | <sub>Babena, Thimphu</sub> |
-| 387 | [SOLOIST](https://github.com/rjr12-blip) <sub>&#64;rjr12-blip</sub> | **0** | 6 | <sub>Bhutan🇧🇹</sub> |
+| 364 | [SOLOIST](https://github.com/rjr12-blip) <sub>&#64;rjr12-blip</sub> | **0** | 8 | <sub>Bhutan🇧🇹</sub> |
+| 365 | [Thrinley Karsel Tshering](https://github.com/tthrinleykarsel-creator) <sub>&#64;tthrinleykarsel-creator</sub> | **0** | 8 | <sub>Bhutan</sub> |
+| 366 | [Ugyen Dorji Jabla](https://github.com/ugyenjabla) <sub>&#64;ugyenjabla</sub> | **0** | 8 | <sub>Thimphu Bhutan</sub> |
+| 367 | [Ugyen Tshering](https://github.com/uksrim) <sub>&#64;uksrim</sub> | **0** | 8 | <sub>Thimphu : Bhutan</sub> |
+| 368 | [Ugyen Tenzin (UT)](https://github.com/utd825) <sub>&#64;utd825</sub> | **0** | 8 | <sub>Thimphu Bhutan</sub> |
+| 369 | [Sumpanna Acharya](https://github.com/xnmbauua) <sub>&#64;xnmbauua</sub> | **0** | 8 | <sub>Bhutan</sub> |
+| 370 | [Rinchen Wangmo](https://github.com/10203000129) <sub>&#64;10203000129</sub> | **0** | 7 | <sub>Bhutan</sub> |
+| 371 | [Jigme Seldon](https://github.com/6t5l9pzwl0) <sub>&#64;6t5l9pzwl0</sub> | **0** | 7 | <sub>Bhutan</sub> |
+| 372 | [KinChuk](https://github.com/77883033) <sub>&#64;77883033</sub> | **0** | 7 | <sub>Phuntsholing, Chhukha, Bhutan.</sub> |
+| 373 | [Barun Sanyasi](https://github.com/BarunSanyasi) <sub>&#64;BarunSanyasi</sub> | **0** | 7 | <sub>Thimphu, Bhutan</sub> |
+| 374 | [Chime Gyeltshen Dorji](https://github.com/CGD04) <sub>&#64;CGD04</sub> | **0** | 7 | <sub>Thimphu, Bhutan</sub> |
+| 375 | [Chona Mngr](https://github.com/Chandra-Man) <sub>&#64;Chandra-Man</sub> | **0** | 7 | <sub>BHUTAN</sub> |
+| 376 | [Dil Maya Tamang](https://github.com/Dil999-debug) <sub>&#64;Dil999-debug</sub> | **0** | 7 | <sub>Motithang,Bhutan</sub> |
+| 377 | [Ngawang](https://github.com/Ngawang2020) <sub>&#64;Ngawang2020</sub> | **0** | 7 | <sub>Bhutan</sub> |
+| 378 | [Pema Thinley](https://github.com/pemathinley13) <sub>&#64;pemathinley13</sub> | **0** | 7 | <sub>Bhutan</sub> |
+| 379 | [benedicaprio](https://github.com/benedicaprio) <sub>&#64;benedicaprio</sub> | **0** | 6 | <sub>Bhutan</sub> |
+| 380 | [bmlimboo](https://github.com/bmlimboo) <sub>&#64;bmlimboo</sub> | **0** | 6 | <sub>Lobesa, Punakha</sub> |
+| 381 | [Chimi Namgyel](https://github.com/chimi-sketch) <sub>&#64;chimi-sketch</sub> | **0** | 6 | <sub>Thimphu,Bhutan</sub> |
+| 382 | [Drukden Wangchuk Dorji](https://github.com/drukdenWD) <sub>&#64;drukdenWD</sub> | **0** | 6 | <sub>Thimphu, Kabesa</sub> |
+| 383 | [Jigme Dema](https://github.com/jigyalma) <sub>&#64;jigyalma</sub> | **0** | 6 | <sub>Bhutan</sub> |
+| 384 | [kirtan29](https://github.com/kirtan29) <sub>&#64;kirtan29</sub> | **0** | 6 | <sub>Bhutan</sub> |
+| 385 | [Nima Yoezer](https://github.com/nyoezer) <sub>&#64;nyoezer</sub> | **0** | 6 | <sub>Thimphu, Bhutan</sub> |
+| 386 | [oobacho](https://github.com/oobacho) <sub>&#64;oobacho</sub> | **0** | 6 | <sub>bhutan</sub> |
+| 387 | [Athang ICT](https://github.com/Pelthy) <sub>&#64;Pelthy</sub> | **0** | 6 | <sub>Babena, Thimphu</sub> |
 | 388 | [Devi Charan Guragai](https://github.com/tejrishikri23-prog) <sub>&#64;tejrishikri23-prog</sub> | **0** | 6 | <sub>Bhutan</sub> |
 | 389 | [Thinley Wangchuk](https://github.com/ThinleyWangchuk) <sub>&#64;ThinleyWangchuk</sub> | **0** | 6 | <sub>Thimphu, Bhutan</sub> |
 | 390 | [Chimi Rinzin](https://github.com/tonystark506) <sub>&#64;tonystark506</sub> | **0** | 6 | <sub>Thimphu, Bhutan</sub> |

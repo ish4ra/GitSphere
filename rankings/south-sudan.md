@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><img src="https://github.com/naurissteins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naurissteins/Veila"><b>naurissteins/Veila</b></a><br><sub>Secure, elegant and fast Wayland screen locker</sub></td>
-<td align="right"><b>107</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
@@ -743,7 +743,7 @@
 | CSS | 4 | █▋ | 10 | #55 <a href="https://github.com/AlierPM/myFirstCapstoneProject">AlierPM/myFirstCapstoneProject</a> |
 | Zig | 3 | █▎ | 373 | #6 <a href="https://github.com/RshaCuDeVidro/larperCord">RshaCuDeVidro/larperCord</a> |
 | C++ | 3 | █▎ | 10 | #46 <a href="https://github.com/cmd2001/TicketSystem-2020">cmd2001/TicketSystem-2020</a> |
-| Rust | 2 | ▉ | 226 | #12 <a href="https://github.com/naurissteins/Kwybars">naurissteins/Kwybars</a> |
+| Rust | 2 | ▉ | 225 | #12 <a href="https://github.com/naurissteins/Kwybars">naurissteins/Kwybars</a> |
 | Dart | 2 | ▉ | 25 | #27 <a href="https://github.com/Maiz27/zim">Maiz27/zim</a> |
 | Ruby | 2 | ▉ | 4 | #87 <a href="https://github.com/AlierPM/blog">AlierPM/blog</a> |
 | CoffeeScript | 1 | ▍ | 63 | #18 <a href="https://github.com/samccone/marionette-behaviors">samccone/marionette-behaviors</a> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 632</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 633</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,80 +199,80 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><img src="https://github.com/M1ck0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1ck0/halcyon"><b>M1ck0/halcyon</b></a><br><sub>Themes, cards, device panels and a pop-up for Home Assistant, with a matching look for its own pages</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">10</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">26</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/semicolon-js"><b>dchest/semicolon-js</b></a><br><sub>Semicolon.js — the most useful JavaScript library for cargo cult programmers</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">12</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><img src="https://github.com/vovkasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vovkasm/input-source-switcher"><b>vovkasm/input-source-switcher</b></a><br><sub>Command line input source switcher for Mac.</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">11</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/SimdIntroArticle"><b>Const-me/SimdIntroArticle</b></a></td>
 <td align="right"><b>147</b></td>
 <td align="right">13</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/vovkasm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vovkasm/react-native-web-image"><b>vovkasm/react-native-web-image</b></a><br><sub>An image component for react-native with persistent disk and memory caching.</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">27</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/scrypt-async-js"><b>dchest/scrypt-async-js</b></a><br><sub>Fast &quot;async&quot; scrypt implementation in JavaScript</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/dchest.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dchest/fast-sha256-js"><b>dchest/fast-sha256-js</b></a><br><sub>SHA-256, HMAC, HKDF and PBKDF2 implementation for JavaScript/TypeScript with typed arrays for modern browsers and Node.…</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/ArthurGareginyan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ArthurGareginyan/privacy-policy-template"><b>ArthurGareginyan/privacy-policy-template</b></a><br><sub>Privacy Policy Template for website or app</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">605</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/histrio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/histrio/py-couchdb"><b>histrio/py-couchdb</b></a><br><sub>Modern pure python CouchDB Client.</sub></td>
 <td align="right"><b>131</b></td>
 <td align="right">44</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/Const-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Const-me/Vrmac"><b>Const-me/Vrmac</b></a><br><sub>Vrmac Graphics, a cross-platform graphics library for .NET. Supports 3D, 2D, and accelerated video playback. Works on W…</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">10</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/M1ck0.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/M1ck0/halcyon"><b>M1ck0/halcyon</b></a><br><sub>Themes, cards, device panels and a pop-up for Home Assistant, with a matching look for its own pages</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">5</td>
-<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 22 | ████████ | 4.0k | #3 <a href="https://github.com/dchest/tweetnacl-js">dchest/tweetnacl-js</a> |
+| JavaScript | 22 | ████████ | 4.1k | #3 <a href="https://github.com/dchest/tweetnacl-js">dchest/tweetnacl-js</a> |
 | Go | 11 | ████ | 4.1k | #2 <a href="https://github.com/dchest/captcha">dchest/captcha</a> |
 | C++ | 10 | ███▋ | 12k | #1 <a href="https://github.com/Const-me/Whisper">Const-me/Whisper</a> |
 | Java | 10 | ███▋ | 918 | #17 <a href="https://github.com/amelentev/java-oo">amelentev/java-oo</a> |
@@ -742,13 +742,13 @@
 | PHP | 3 | █▏ | 539 | #11 <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites">olegkoval/magento2-regenerate&#95;url&#95;rewri…</a> |
 | C | 3 | █▏ | 484 | #16 <a href="https://github.com/dchest/webp-quicklook">dchest/webp-quicklook</a> |
 | Rust | 3 | █▏ | 280 | #23 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
-| C# | 3 | █▏ | 236 | #35 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
+| C# | 3 | █▏ | 236 | #36 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
 | Kotlin | 2 | ▊ | 269 | #22 <a href="https://github.com/mladenrakonjac/ModernAndroidApp">mladenrakonjac/ModernAndroidApp</a> |
 | Haskell | 2 | ▊ | 86 | #84 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
 | Clojure | 1 | ▍ | 322 | #14 <a href="https://github.com/kostafey/ejc-sql">kostafey/ejc-sql</a> |
 | HTML | 1 | ▍ | 229 | #19 <a href="https://github.com/vladignatyev/crx-extractor">vladignatyev/crx-extractor</a> |
-| Swift | 1 | ▍ | 154 | #26 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
-| No language detected | 1 | ▍ | 133 | #33 <a href="https://github.com/ArthurGareginyan/privacy-policy-template">ArthurGareginyan/privacy-policy-template</a> |
+| Swift | 1 | ▍ | 154 | #27 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
+| No language detected | 1 | ▍ | 133 | #34 <a href="https://github.com/ArthurGareginyan/privacy-policy-template">ArthurGareginyan/privacy-policy-template</a> |
 | MQL5 | 1 | ▍ | 100 | #45 <a href="https://github.com/mikha-dev/mt5-rest">mikha-dev/mt5-rest</a> |
 | Lua | 1 | ▍ | 72 | #54 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |
 | Objective-C | 1 | ▍ | 70 | #55 <a href="https://github.com/dchest/ellipticlicense">dchest/ellipticlicense</a> |

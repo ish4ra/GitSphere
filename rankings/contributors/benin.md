@@ -287,6 +287,15 @@
 </tr>
 <tr>
 <td align="right">30</td>
+<td><a href="https://github.com/MikeCHOKKI"><img src="https://avatars.githubusercontent.com/u/76479445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeCHOKKI"><b>&#64;Ekim&#39;s</b></a><br><sub>&#64;MikeCHOKKI · 394 followers</sub></td>
+<td align="right"><b>881</b></td>
+<td align="right">602</td>
+<td align="right">161</td>
+<td align="right">16</td>
+<td align="right">92</td>
+</tr>
+<tr>
+<td align="right">31</td>
 <td><a href="https://github.com/euriss56"><img src="https://avatars.githubusercontent.com/u/223123282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/euriss56"><b>Euriss Fanou</b></a><br><sub>&#64;euriss56 · 0 followers</sub></td>
 <td align="right"><b>870</b></td>
 <td align="right">830</td>
@@ -295,7 +304,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Josue-ui582"><img src="https://avatars.githubusercontent.com/u/133001117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Josue-ui582"><b>Josué Jésugnon HOUNHOUI</b></a><br><sub>&#64;Josue-ui582 · 8 followers</sub></td>
 <td align="right"><b>848</b></td>
 <td align="right">694</td>
@@ -304,22 +313,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/dona-eric"><img src="https://avatars.githubusercontent.com/u/190549399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dona-eric"><b>Dona Eric KOULODJI</b></a><br><sub>&#64;dona-eric · 3 followers</sub></td>
 <td align="right"><b>813</b></td>
 <td align="right">771</td>
 <td align="right">33</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/MikeCHOKKI"><img src="https://avatars.githubusercontent.com/u/76479445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MikeCHOKKI"><b>&#64;Ekim&#39;s</b></a><br><sub>&#64;MikeCHOKKI · 395 followers</sub></td>
-<td align="right"><b>752</b></td>
-<td align="right">544</td>
-<td align="right">136</td>
-<td align="right">4</td>
-<td align="right">58</td>
 </tr>
 <tr>
 <td align="right">34</td>
@@ -1798,11 +1798,11 @@
 | 🥉 | [Yoann yamd](https://github.com/yamdev07) <sub>&#64;yamdev07</sub> | **37** | #13 |
 | 4 | [Dels Marcel Dinla](https://github.com/delsDin) <sub>&#64;delsDin</sub> | **19** | #21 |
 | 5 | [bocovo](https://github.com/BOCOVO) <sub>&#64;BOCOVO</sub> | **17** | #605 |
-| 6 | [Samuel Akabassi](https://github.com/esofkesran) <sub>&#64;esofkesran</sub> | **14** | #111 |
-| 7 | [Loïc HACHEME](https://github.com/spencer2k19) <sub>&#64;spencer2k19</sub> | **13** | #604 |
-| 8 | [Arès GNIMAGNON](https://github.com/AresGn) <sub>&#64;AresGn</sub> | **12** | #86 |
-| 9 | [ODJOUOYE Adiyo Fouad](https://github.com/AdiyoFouad) <sub>&#64;AdiyoFouad</sub> | **12** | #259 |
-| 10 | [Sèna Gédéon D&#39;ALMEIDA](https://github.com/senadalmeidapro) <sub>&#64;senadalmeidapro</sub> | **10** | #62 |
+| 6 | [&#64;Ekim&#39;s](https://github.com/MikeCHOKKI) <sub>&#64;MikeCHOKKI</sub> | **16** | #30 |
+| 7 | [Samuel Akabassi](https://github.com/esofkesran) <sub>&#64;esofkesran</sub> | **14** | #111 |
+| 8 | [Loïc HACHEME](https://github.com/spencer2k19) <sub>&#64;spencer2k19</sub> | **13** | #604 |
+| 9 | [Arès GNIMAGNON](https://github.com/AresGn) <sub>&#64;AresGn</sub> | **12** | #86 |
+| 10 | [ODJOUOYE Adiyo Fouad](https://github.com/AdiyoFouad) <sub>&#64;AdiyoFouad</sub> | **12** | #259 |
 
 </details>
 
@@ -1819,8 +1819,8 @@
 | 6 | [Godwin Meshach Goma GBEWEZOUN](https://github.com/meschack) <sub>&#64;meschack</sub> | **103** | #56 |
 | 7 | [Abdoul Anzize Daouda](https://github.com/Tryboy869) <sub>&#64;Tryboy869</sub> | **97** | #17 |
 | 8 | [Caleb KPOSSOU](https://github.com/Caleb20072) <sub>&#64;Caleb20072</sub> | **97** | #192 |
-| 9 | [Mangabo Kolawole](https://github.com/koladev32) <sub>&#64;koladev32</sub> | **89** | #55 |
-| 10 | [Alphonse Mehounme](https://github.com/AlphonseMehounme) <sub>&#64;AlphonseMehounme</sub> | **76** | #74 |
+| 9 | [&#64;Ekim&#39;s](https://github.com/MikeCHOKKI) <sub>&#64;MikeCHOKKI</sub> | **92** | #30 |
+| 10 | [Mangabo Kolawole](https://github.com/koladev32) <sub>&#64;koladev32</sub> | **89** | #55 |
 
 </details>
 
@@ -1828,10 +1828,10 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,141 of 1,648 discovered developers (507 awaiting measurement).
+- **Measured:** 1,144 of 1,649 discovered developers (505 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 72 of 86 in round 1.
+- **Location discovery:** term 75 of 86 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -945,9 +945,9 @@
 | 109 | [Pau Penin](https://github.com/paupenin) <sub>&#64;paupenin</sub> | **12** | 8 | 1 | 0 | 0 |
 | 110 | [DaPeyCo](https://github.com/Dapeyco) <sub>&#64;Dapeyco</sub> | **12** | 8 | 1 | 0 | 0 |
 | 111 | [korede](https://github.com/koredecodes) <sub>&#64;koredecodes</sub> | **12** | 6 | 1 | 0 | 0 |
-| 112 | [Jorge Gomes](https://github.com/JgomesAT) <sub>&#64;JgomesAT</sub> | **11** | 0 | 0 | 0 | 11 |
-| 113 | [Miquel Cabrera](https://github.com/miquelcvcvcv) <sub>&#64;miquelcvcvcv</sub> | **10** | 9 | 0 | 0 | 0 |
-| 114 | [David Gutiérrez Maroto](https://github.com/gmdavid91) <sub>&#64;gmdavid91</sub> | **10** | 1 | 3 | 0 | 1 |
+| 112 | [Miquel Cabrera](https://github.com/miquelcvcvcv) <sub>&#64;miquelcvcvcv</sub> | **10** | 9 | 0 | 0 | 0 |
+| 113 | [David Gutiérrez Maroto](https://github.com/gmdavid91) <sub>&#64;gmdavid91</sub> | **10** | 1 | 3 | 0 | 1 |
+| 114 | [Jorge Gomes](https://github.com/JgomesAT) <sub>&#64;JgomesAT</sub> | **10** | 0 | 0 | 0 | 10 |
 | 115 | [Ekaterina Agapova](https://github.com/katu-bu) <sub>&#64;katu-bu</sub> | **9** | 8 | 0 | 0 | 0 |
 | 116 | [Pablo N. Oshiro Mondoñedo](https://github.com/pabloosmo) <sub>&#64;pabloosmo</sub> | **9** | 8 | 0 | 0 | 0 |
 | 117 | [Ericssarr](https://github.com/Ericssarr) <sub>&#64;Ericssarr</sub> | **9** | 5 | 0 | 0 | 0 |

@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/larrybah"><img src="https://avatars.githubusercontent.com/u/26505857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larrybah"><b>Larry Bah</b></a><br><sub>&#64;larrybah</sub></td>
-<td align="right"><b>88</b></td>
+<td align="right"><b>87</b></td>
 <td align="right">7</td>
 <td><sub>Sierra Leone</sub></td>
 </tr>
@@ -810,11 +810,11 @@
 | 176 | [Nabieu Suma](https://github.com/nabieusuma) <sub>&#64;nabieusuma</sub> | **2** | 10 | <sub>sierra Leone</sub> |
 | 177 | [Ibrahim Pateh Bah](https://github.com/Pateh-Bah) <sub>&#64;Pateh-Bah</sub> | **2** | 10 | <sub>Sierra Leone</sub> |
 | 178 | [A.M.S. ABU](https://github.com/alhajimsabu) <sub>&#64;alhajimsabu</sub> | **2** | 8 | <sub>Freetown, Sierra Leone</sub> |
-| 179 | [LeoneSall Tech](https://github.com/LeoneSall21184) <sub>&#64;LeoneSall21184</sub> | **2** | 8 | <sub>Sierra Leone</sub> |
-| 180 | [Louis Momodu Conteh](https://github.com/lmomodu) <sub>&#64;lmomodu</sub> | **2** | 8 | <sub>Makeni, Sierra Leone</sub> |
-| 181 | [Sulaiman Barrie](https://github.com/sulaimanbarrie) <sub>&#64;sulaimanbarrie</sub> | **2** | 8 | <sub>sierra leone freetown</sub> |
-| 182 | [Corey Dawson Hall](https://github.com/cdawsonhall) <sub>&#64;cdawsonhall</sub> | **2** | 7 | <sub>Freetown, Sierra Leone</sub> |
-| 183 | [Gibrilla Kanu](https://github.com/gibokanu) <sub>&#64;gibokanu</sub> | **2** | 7 | <sub>Makeni, Sierra Leone</sub> |
+| 179 | [Gibrilla Kanu](https://github.com/gibokanu) <sub>&#64;gibokanu</sub> | **2** | 8 | <sub>Makeni, Sierra Leone</sub> |
+| 180 | [LeoneSall Tech](https://github.com/LeoneSall21184) <sub>&#64;LeoneSall21184</sub> | **2** | 8 | <sub>Sierra Leone</sub> |
+| 181 | [Louis Momodu Conteh](https://github.com/lmomodu) <sub>&#64;lmomodu</sub> | **2** | 8 | <sub>Makeni, Sierra Leone</sub> |
+| 182 | [Sulaiman Barrie](https://github.com/sulaimanbarrie) <sub>&#64;sulaimanbarrie</sub> | **2** | 8 | <sub>sierra leone freetown</sub> |
+| 183 | [Corey Dawson Hall](https://github.com/cdawsonhall) <sub>&#64;cdawsonhall</sub> | **2** | 7 | <sub>Freetown, Sierra Leone</sub> |
 | 184 | [Tamba M. Sandy](https://github.com/Sandy12444) <sub>&#64;Sandy12444</sub> | **2** | 7 | <sub>Freetown, Sierra Leone</sub> |
 | 185 | [Farah Doe Koroma](https://github.com/koromaino) <sub>&#64;koromaino</sub> | **2** | 6 | <sub>Sierra Leone</sub> |
 | 186 | [Louis Momodu Conteh](https://github.com/Luigin) <sub>&#64;Luigin</sub> | **2** | 6 | <sub>University of Makeni, Makeni, S…</sub> |

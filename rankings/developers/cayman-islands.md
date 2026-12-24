@@ -262,63 +262,63 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/krciga22"><img src="https://avatars.githubusercontent.com/u/1588202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krciga22"><b>Andrew Forster</b></a><br><sub>&#64;krciga22</sub></td>
-<td align="right"><b>6</b></td>
-<td align="right">2</td>
-<td><sub>Cayman Islands</sub></td>
-</tr>
-<tr>
-<td align="right">36</td>
 <td><a href="https://github.com/GadzeMike"><img src="https://avatars.githubusercontent.com/u/90218835?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GadzeMike"><b>Mike Silagadze</b></a><br><sub>&#64;GadzeMike</sub></td>
 <td align="right"><b>6</b></td>
 <td align="right">0</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">36</td>
 <td><a href="https://github.com/Blankinfinity"><img src="https://avatars.githubusercontent.com/u/17241078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blankinfinity"><b>Keith Pearce</b></a><br><sub>&#64;Blankinfinity</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">39</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">37</td>
 <td><a href="https://github.com/evandrosaturnino"><img src="https://avatars.githubusercontent.com/u/60587527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evandrosaturnino"><b>Evandro Saturnino</b></a><br><sub>&#64;evandrosaturnino</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">23</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">38</td>
 <td><a href="https://github.com/kiorq"><img src="https://avatars.githubusercontent.com/u/23644557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kiorq"><b>Kirk Douglas Jr</b></a><br><sub>&#64;kiorq</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">16</td>
 <td><sub>The Cayman Islands</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/madhunaidu2468"><img src="https://avatars.githubusercontent.com/u/6674188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/madhunaidu2468"><b>Madhu Ramaya</b></a><br><sub>&#64;madhunaidu2468</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">10</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/zetske"><img src="https://avatars.githubusercontent.com/u/50806665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zetske"><b>Anzette</b></a><br><sub>&#64;zetske</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">8</td>
 <td><sub>George Town, Cayman Islands</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/duckmoutain"><img src="https://avatars.githubusercontent.com/u/50039614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duckmoutain"><b>KAMOYAMA</b></a><br><sub>&#64;duckmoutain</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">3</td>
 <td><sub>开曼群岛</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/frank-yh-lin"><img src="https://avatars.githubusercontent.com/u/5908606?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frank-yh-lin"><b>Frank Lin</b></a><br><sub>&#64;frank-yh-lin</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">2</td>
+<td><sub>Cayman Islands</sub></td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/krciga22"><img src="https://avatars.githubusercontent.com/u/1588202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krciga22"><b>Andrew Forster</b></a><br><sub>&#64;krciga22</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">2</td>
 <td><sub>Cayman Islands</sub></td>
@@ -696,17 +696,17 @@
 </tr>
 <tr>
 <td align="right">97</td>
+<td><a href="https://github.com/CalCloudSolutions"><img src="https://avatars.githubusercontent.com/u/77448142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CalCloudSolutions"><b>Cal</b></a><br><sub>&#64;CalCloudSolutions</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">11</td>
+<td><sub>Cayman Islands</sub></td>
+</tr>
+<tr>
+<td align="right">98</td>
 <td><a href="https://github.com/UmarHassanM"><img src="https://avatars.githubusercontent.com/u/16958171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UmarHassanM"><b>Umar Hassan</b></a><br><sub>&#64;UmarHassanM</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">11</td>
 <td><sub>Grand Cayman,Cayman Islands</sub></td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><a href="https://github.com/CalCloudSolutions"><img src="https://avatars.githubusercontent.com/u/77448142?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CalCloudSolutions"><b>Cal</b></a><br><sub>&#64;CalCloudSolutions</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">10</td>
-<td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
 <td align="right">99</td>
@@ -960,7 +960,7 @@
 | Grand Cayman | 28 | ████████ | #17 <a href="https://github.com/tamebadger">&#64;tamebadger</a> |
 | George Town | 12 | ███▍ | #3 <a href="https://github.com/DelaneyM">&#64;DelaneyM</a> |
 | 开曼群岛 | 4 | █▏ | #21 <a href="https://github.com/zhuangjinxin">&#64;zhuangjinxin</a> |
-| The Cayman Islands | 3 | ▉ | #39 <a href="https://github.com/kiorq">&#64;kiorq</a> |
+| The Cayman Islands | 3 | ▉ | #38 <a href="https://github.com/kiorq">&#64;kiorq</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

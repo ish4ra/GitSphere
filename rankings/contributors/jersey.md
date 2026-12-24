@@ -45,11 +45,11 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/rhoopr"><img src="https://avatars.githubusercontent.com/u/239364548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rhoopr"><b>Rob Hooper</b></a><br><sub>&#64;rhoopr · 3 followers</sub></td>
-<td align="right"><b>1,842</b></td>
-<td align="right">581</td>
-<td align="right">787</td>
+<td align="right"><b>1,871</b></td>
+<td align="right">583</td>
+<td align="right">806</td>
 <td align="right">96</td>
-<td align="right">358</td>
+<td align="right">366</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -90,8 +90,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje · 769 followers</sub></td>
-<td align="right"><b>712</b></td>
-<td align="right">698</td>
+<td align="right"><b>719</b></td>
+<td align="right">705</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">5</td>
@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/adecler"><img src="https://avatars.githubusercontent.com/u/16853390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adecler"><b>Arnaud Declercq</b></a><br><sub>&#64;adecler · 24 followers</sub></td>
-<td align="right"><b>615</b></td>
-<td align="right">286</td>
+<td align="right"><b>660</b></td>
+<td align="right">328</td>
 <td align="right">79</td>
-<td align="right">186</td>
-<td align="right">64</td>
+<td align="right">187</td>
+<td align="right">66</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -1072,7 +1072,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,313** | #2 |
-| 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **787** | #3 |
+| 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **806** | #3 |
 | 🥉 | [AI Evolution Polska](https://github.com/aievolutionpl) <sub>&#64;aievolutionpl</sub> | **405** | #4 |
 | 4 | [Alan Johnson](https://github.com/acjay) <sub>&#64;acjay</sub> | **229** | #11 |
 | 5 | [Christopher John Jackson](https://github.com/CJ-Jackson) <sub>&#64;CJ-Jackson</sub> | **220** | #10 |
@@ -1089,7 +1089,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **186** | #9 |
+| 🥇 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **187** | #9 |
 | 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **96** | #3 |
 | 🥉 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **68** | #19 |
 | 4 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **39** | #2 |
@@ -1108,10 +1108,10 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Frankie Ramirez](https://github.com/frankieramirez) <sub>&#64;frankieramirez</sub> | **1,098** | #2 |
-| 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **358** | #3 |
+| 🥈 | [Rob Hooper](https://github.com/rhoopr) <sub>&#64;rhoopr</sub> | **366** | #3 |
 | 🥉 | [André Tanguy](https://github.com/vraic) <sub>&#64;vraic</sub> | **73** | #13 |
-| 4 | [Roberto Moller](https://github.com/papapitufo) <sub>&#64;papapitufo</sub> | **65** | #23 |
-| 5 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **64** | #9 |
+| 4 | [Arnaud Declercq](https://github.com/adecler) <sub>&#64;adecler</sub> | **66** | #9 |
+| 5 | [Roberto Moller](https://github.com/papapitufo) <sub>&#64;papapitufo</sub> | **65** | #23 |
 | 6 | [ILikeChicken](https://github.com/elhajahmadj) <sub>&#64;elhajahmadj</sub> | **42** | #19 |
 | 7 | [Michael Haddon](https://github.com/mhaddon) <sub>&#64;mhaddon</sub> | **36** | #12 |
 | 8 | [Adam O&#39;Neil](https://github.com/jerseyfoxcom) <sub>&#64;jerseyfoxcom</sub> | **31** | #67 |

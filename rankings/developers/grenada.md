@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 594</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -563,51 +563,51 @@
 </tr>
 <tr>
 <td align="right">78</td>
-<td><a href="https://github.com/MAInformatico"><img src="https://avatars.githubusercontent.com/u/9396402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MAInformatico"><b>Miguel Angel Gutiérrez</b></a><br><sub>&#64;MAInformatico</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">29</td>
-<td><sub>Granada</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/migarci2"><img src="https://avatars.githubusercontent.com/u/60073809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/migarci2"><b>Miguel</b></a><br><sub>&#64;migarci2</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">100</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/joseangeldiazg"><img src="https://avatars.githubusercontent.com/u/10519534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joseangeldiazg"><b>José Ángel Díaz</b></a><br><sub>&#64;joseangeldiazg</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">48</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Surt"><img src="https://avatars.githubusercontent.com/u/48085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Surt"><b>Erik Wiesenthal</b></a><br><sub>&#64;Surt</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">26</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">81</td>
 <td><a href="https://github.com/MiguelAngelTorres"><img src="https://avatars.githubusercontent.com/u/15888562?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiguelAngelTorres"><b>Miguel Ángel</b></a><br><sub>&#64;MiguelAngelTorres</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">24</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">82</td>
 <td><a href="https://github.com/imorlxs"><img src="https://avatars.githubusercontent.com/u/102816007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imorlxs"><b>Isaac</b></a><br><sub>&#64;imorlxs</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">12</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/AnabelGRios"><img src="https://avatars.githubusercontent.com/u/8157671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnabelGRios"><b>Anabel</b></a><br><sub>&#64;AnabelGRios</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">9</td>
+<td><sub>Granada</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
+<td><a href="https://github.com/MAInformatico"><img src="https://avatars.githubusercontent.com/u/9396402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MAInformatico"><b>Miguel Angel Gutiérrez</b></a><br><sub>&#64;MAInformatico</sub></td>
+<td align="right"><b>23</b></td>
+<td align="right">29</td>
 <td><sub>Granada</sub></td>
 </tr>
 <tr>

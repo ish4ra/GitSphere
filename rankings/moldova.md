@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 785</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/moldova.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 787</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/eblan"><b>face-hh/eblan</b></a><br><sub>A chatbot trained on Counter-Strike 2 game chat, plus the toxicity benchmark and training pipeline behind it.</sub></td>
+<td align="right"><b>169</b></td>
+<td align="right">8</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><img src="https://github.com/wanoo21.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wanoo21/tailwind-astro-starting-blog"><b>wanoo21/tailwind-astro-starting-blog</b></a><br><sub>A started template with Tailwind and Astro</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">39</td>
 <td>Astro</td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><img src="https://github.com/face-hh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/face-hh/eblan"><b>face-hh/eblan</b></a><br><sub>A chatbot trained on Counter-Strike 2 game chat, plus the toxicity benchmark and training pipeline behind it.</sub></td>
-<td align="right"><b>167</b></td>
-<td align="right">8</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><img src="https://github.com/AntoscencoVladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntoscencoVladimir/symfony-blog"><b>AntoscencoVladimir/symfony-blog</b></a><br><sub>symblog project</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">17</td>
-<td>PHP</td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><img src="https://github.com/uptrace.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/uptrace/uptrace-go"><b>uptrace/uptrace-go</b></a><br><sub>OpenTelemetry Go distribution for Uptrace</sub></td>
 <td align="right"><b>110</b></td>
 <td align="right">21</td>
 <td>Go</td>
+</tr>
+<tr>
+<td align="right">66</td>
+<td><img src="https://github.com/AntoscencoVladimir.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AntoscencoVladimir/symfony-blog"><b>AntoscencoVladimir/symfony-blog</b></a><br><sub>symblog project</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">17</td>
+<td>PHP</td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -753,7 +753,7 @@
 | GDScript | 1 | ▌ | 295 | #21 <a href="https://github.com/face-hh/wattesigma">face-hh/wattesigma</a> |
 | Dockerfile | 1 | ▌ | 292 | #23 <a href="https://github.com/dimmg/dockselpy">dimmg/dockselpy</a> |
 | Svelte | 1 | ▌ | 250 | #32 <a href="https://github.com/face-hh/lyntr">face-hh/lyntr</a> |
-| Astro | 1 | ▌ | 167 | #44 <a href="https://github.com/wanoo21/tailwind-astro-starting-blog">wanoo21/tailwind-astro-starting-blog</a> |
+| Astro | 1 | ▌ | 167 | #45 <a href="https://github.com/wanoo21/tailwind-astro-starting-blog">wanoo21/tailwind-astro-starting-blog</a> |
 | Emacs Lisp | 1 | ▌ | 154 | #50 <a href="https://github.com/CyberShadow/term-keys">CyberShadow/term-keys</a> |
 | Kotlin | 1 | ▌ | 130 | #55 <a href="https://github.com/vgaidarji/ci-matters">vgaidarji/ci-matters</a> |
 | C | 1 | ▌ | 129 | #57 <a href="https://github.com/CyberShadow/hax11">CyberShadow/hax11</a> |

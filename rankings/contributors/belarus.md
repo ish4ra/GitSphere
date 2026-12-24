@@ -827,7 +827,7 @@
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/Alexander-Domanov"><img src="https://avatars.githubusercontent.com/u/74902666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexander-Domanov"><b>Alexander Domanov</b></a><br><sub>&#64;Alexander-Domanov · 62 followers</sub></td>
+<td><a href="https://github.com/Alexander-Domanov"><img src="https://avatars.githubusercontent.com/u/74902666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alexander-Domanov"><b>Alexander Domanov</b></a><br><sub>&#64;Alexander-Domanov · 61 followers</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">310</td>
 <td align="right">38</td>
@@ -899,21 +899,21 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/KebiLab"><img src="https://avatars.githubusercontent.com/u/220215881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KebiLab"><b>KebiLab</b></a><br><sub>&#64;KebiLab · 66 followers</sub></td>
+<td align="right"><b>330</b></td>
+<td align="right">292</td>
+<td align="right">10</td>
+<td align="right">0</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/RomanCox"><img src="https://avatars.githubusercontent.com/u/36130745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RomanCox"><b>Roman Cox</b></a><br><sub>&#64;RomanCox · 5 followers</sub></td>
 <td align="right"><b>328</b></td>
 <td align="right">291</td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">10</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><a href="https://github.com/KebiLab"><img src="https://avatars.githubusercontent.com/u/220215881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KebiLab"><b>KebiLab</b></a><br><sub>&#64;KebiLab · 67 followers</sub></td>
-<td align="right"><b>325</b></td>
-<td align="right">287</td>
-<td align="right">10</td>
-<td align="right">0</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">100</td>
@@ -1616,7 +1616,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,179 of 2,500 discovered developers (1,321 awaiting measurement).
+- **Measured:** 1,182 of 2,500 discovered developers (1,318 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 159 in round 1.

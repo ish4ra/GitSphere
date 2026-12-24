@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>793</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>793</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;6.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TM.json">JSON</a>
 
 </div>
 
@@ -227,30 +227,30 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/tajimyradov"><img src="https://avatars.githubusercontent.com/u/75291398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tajimyradov"><b>Nurmuhammet</b></a><br><sub>&#64;tajimyradov</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">8</td>
-<td><sub>Ashgabat, Turkmenistan</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/northernwolf00"><img src="https://avatars.githubusercontent.com/u/95754874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/northernwolf00"><b>Googa Dev</b></a><br><sub>&#64;northernwolf00</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">105</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/orazgulcayew"><img src="https://avatars.githubusercontent.com/u/97003268?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orazgulcayew"><b>Oraz Gulchayev</b></a><br><sub>&#64;orazgulcayew</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">48</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/pmuhammedov"><img src="https://avatars.githubusercontent.com/u/78790183?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pmuhammedov"><b>Pena Muhammedov</b></a><br><sub>&#64;pmuhammedov</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">41</td>
+<td><sub>Ashgabat, Turkmenistan</sub></td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/tajimyradov"><img src="https://avatars.githubusercontent.com/u/75291398?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tajimyradov"><b>Nurmuhammet</b></a><br><sub>&#64;tajimyradov</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">8</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>
 <tr>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/Dayanch437"><img src="https://avatars.githubusercontent.com/u/183587916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dayanch437"><b>Salarov Dayanch Kemalovich</b></a><br><sub>&#64;Dayanch437</sub></td>
 <td align="right"><b>21</b></td>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
 <tr>
@@ -873,10 +873,10 @@
 | 239 | [ahmetakyyev](https://github.com/ahmetakyyev) <sub>&#64;ahmetakyyev</sub> | **5** | 13 | <sub>Turkmenistan</sub> |
 | 240 | [umyt](https://github.com/just-umyt) <sub>&#64;just-umyt</sub> | **5** | 13 | <sub>Ashgabat</sub> |
 | 241 | [Babo](https://github.com/babo-dev) <sub>&#64;babo-dev</sub> | **5** | 11 | <sub>Ashgabat</sub> |
-| 242 | [Merdan](https://github.com/merdan-hudaygulyyev) <sub>&#64;merdan-hudaygulyyev</sub> | **5** | 10 | <sub>Ashgabat, Turkmenistan</sub> |
-| 243 | [Branko Sekulović](https://github.com/sekuchu) <sub>&#64;sekuchu</sub> | **5** | 10 | <sub>Balkan</sub> |
-| 244 | [Shanazar](https://github.com/Shanazar1504) <sub>&#64;Shanazar1504</sub> | **5** | 10 | <sub>Turkmenistan. Ashgabat</sub> |
-| 245 | [Erdan](https://github.com/ErdanJorayev) <sub>&#64;ErdanJorayev</sub> | **5** | 9 | <sub>Turkmenistan</sub> |
+| 242 | [Erdan](https://github.com/ErdanJorayev) <sub>&#64;ErdanJorayev</sub> | **5** | 10 | <sub>Turkmenistan</sub> |
+| 243 | [Merdan](https://github.com/merdan-hudaygulyyev) <sub>&#64;merdan-hudaygulyyev</sub> | **5** | 10 | <sub>Ashgabat, Turkmenistan</sub> |
+| 244 | [Branko Sekulović](https://github.com/sekuchu) <sub>&#64;sekuchu</sub> | **5** | 10 | <sub>Balkan</sub> |
+| 245 | [Shanazar](https://github.com/Shanazar1504) <sub>&#64;Shanazar1504</sub> | **5** | 10 | <sub>Turkmenistan. Ashgabat</sub> |
 | 246 | [Guvanch D.](https://github.com/guvanch999) <sub>&#64;guvanch999</sub> | **5** | 8 | <sub>Ashgabat, Turkmenistan</sub> |
 | 247 | [hezretpirliyev13](https://github.com/hezretpirliyev13) <sub>&#64;hezretpirliyev13</sub> | **5** | 8 | <sub>Turkmenistan</sub> |
 | 248 | [Mᴜsᴀ](https://github.com/MUSA-ANN1) <sub>&#64;MUSA-ANN1</sub> | **5** | 8 | <sub>Türkmenistan, Balkan, Balkanabat</sub> |
@@ -926,9 +926,9 @@
 | 284 | [tigranyants](https://github.com/tigranyants) <sub>&#64;tigranyants</sub> | **4** | 10 | <sub>Turkmenistan</sub> |
 | 285 | [Vadim Bolotov](https://github.com/voddybol) <sub>&#64;voddybol</sub> | **4** | 10 | <sub>Ashgabat, Turkmenistan</sub> |
 | 286 | [Hekim Hojanyazov](https://github.com/hekimhojanyazov4-ops) <sub>&#64;hekimhojanyazov4-ops</sub> | **4** | 9 | <sub>Ashgabat/Turkmenistan</sub> |
-| 287 | [Asman!](https://github.com/AsmanHud) <sub>&#64;AsmanHud</sub> | **4** | 8 | <sub>Ashgabat, Turkmenistan</sub> |
-| 288 | [Bayram Jumayev](https://github.com/Bayram-Jm) <sub>&#64;Bayram-Jm</sub> | **4** | 7 | <sub>Turkmenistan</sub> |
-| 289 | [Kadyrberdi Sahedow](https://github.com/KadyrberdiJs) <sub>&#64;KadyrberdiJs</sub> | **4** | 7 | <sub>Turkmenistan</sub> |
+| 287 | [Bayram Jumayev](https://github.com/Bayram-Jm) <sub>&#64;Bayram-Jm</sub> | **4** | 7 | <sub>Turkmenistan</sub> |
+| 288 | [Kadyrberdi Sahedow](https://github.com/KadyrberdiJs) <sub>&#64;KadyrberdiJs</sub> | **4** | 7 | <sub>Turkmenistan</sub> |
+| 289 | [Asman!](https://github.com/AsmanHud) <sub>&#64;AsmanHud</sub> | **4** | 6 | <sub>Ashgabat, Turkmenistan</sub> |
 | 290 | [Aygozel Chariyeva](https://github.com/chaygo) <sub>&#64;chaygo</sub> | **4** | 6 | <sub>Turkmenistan</sub> |
 | 291 | [dewecod](https://github.com/dewecod) <sub>&#64;dewecod</sub> | **4** | 6 | <sub>Turkmenistan</sub> |
 | 292 | [Erkin Sapargeldiyev](https://github.com/erkinsapargeldiyev) <sub>&#64;erkinsapargeldiyev</sub> | **4** | 6 | <sub>Tukmenistan, Ashgabat</sub> |
@@ -1102,11 +1102,11 @@
 | 460 | [Hemrayev Dovletgeldi](https://github.com/Hemrayev) <sub>&#64;Hemrayev</sub> | **1** | 11 | <sub>Mary</sub> |
 | 461 | [Meylis Atamyradov](https://github.com/meylisatamuradov) <sub>&#64;meylisatamuradov</sub> | **1** | 11 | <sub>Turkmenistan, Mary</sub> |
 | 462 | [NHKM](https://github.com/nhkm) <sub>&#64;nhkm</sub> | **1** | 10 | <sub>Ashgabat</sub> |
-| 463 | [baharbaygeldiyeva](https://github.com/baharbaygeldiyeva) <sub>&#64;baharbaygeldiyeva</sub> | **1** | 9 | <sub>Ashgabat/Turkmenistan</sub> |
-| 464 | [Nurmuhammet Kadyrov](https://github.com/hacker0709boy) <sub>&#64;hacker0709boy</sub> | **1** | 9 | <sub>Ashgabat, Turkmenistan</sub> |
-| 465 | [baymax22](https://github.com/Mamagul) <sub>&#64;Mamagul</sub> | **1** | 9 | <sub>Turkmenistan Ashgabat</sub> |
-| 466 | [Sadyk Abdyreshit](https://github.com/sadyk-abdyreshit) <sub>&#64;sadyk-abdyreshit</sub> | **1** | 9 | <sub>Ashgabat, Turkmenistan</sub> |
-| 467 | [Seyit-design](https://github.com/Seyit-design) <sub>&#64;Seyit-design</sub> | **1** | 9 | <sub>Turkmenistan</sub> |
+| 463 | [Seyit-design](https://github.com/Seyit-design) <sub>&#64;Seyit-design</sub> | **1** | 10 | <sub>Turkmenistan</sub> |
+| 464 | [baharbaygeldiyeva](https://github.com/baharbaygeldiyeva) <sub>&#64;baharbaygeldiyeva</sub> | **1** | 9 | <sub>Ashgabat/Turkmenistan</sub> |
+| 465 | [Nurmuhammet Kadyrov](https://github.com/hacker0709boy) <sub>&#64;hacker0709boy</sub> | **1** | 9 | <sub>Ashgabat, Turkmenistan</sub> |
+| 466 | [baymax22](https://github.com/Mamagul) <sub>&#64;Mamagul</sub> | **1** | 9 | <sub>Turkmenistan Ashgabat</sub> |
+| 467 | [Sadyk Abdyreshit](https://github.com/sadyk-abdyreshit) <sub>&#64;sadyk-abdyreshit</sub> | **1** | 9 | <sub>Ashgabat, Turkmenistan</sub> |
 | 468 | [Agadjan Annamuradov](https://github.com/Agashkaa) <sub>&#64;Agashkaa</sub> | **1** | 8 | <sub>Turkmenistan Ashgabat</sub> |
 | 469 | [Rovshen Saryyev- Data Scientist](https://github.com/RovshenS) <sub>&#64;RovshenS</sub> | **1** | 7 | <sub>Ashgabat Turkmenistan</sub> |
 | 470 | [Ygtyyar Nurlyyev](https://github.com/YgtyyarNurlyyev) <sub>&#64;YgtyyarNurlyyev</sub> | **1** | 7 | <sub>Turkmenbashy, Turkmenistan</sub> |

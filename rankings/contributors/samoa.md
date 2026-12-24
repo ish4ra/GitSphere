@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/WS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>18</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;3.0k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/WS.json">JSON</a>
 
 </div>
 
@@ -35,6 +35,15 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
+<td><a href="https://github.com/Planeshiffhter"><img src="https://avatars.githubusercontent.com/u/202428910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Planeshiffhter"><b>Philipp Burckhardt</b></a><br><sub>&#64;Planeshiffhter · 0 followers</sub></td>
+<td align="right"><b>571</b></td>
+<td align="right">118</td>
+<td align="right">419</td>
+<td align="right">0</td>
+<td align="right">11</td>
+</tr>
+<tr>
+<td align="right">🥉</td>
 <td><a href="https://github.com/Green-Ranger11"><img src="https://avatars.githubusercontent.com/u/39209557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Green-Ranger11"><b>Alesana Eteuati Jr</b></a><br><sub>&#64;Green-Ranger11 · 33 followers</sub></td>
 <td align="right"><b>457</b></td>
 <td align="right">454</td>
@@ -43,22 +52,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">🥉</td>
+<td align="right">4</td>
 <td><a href="https://github.com/genebarker"><img src="https://avatars.githubusercontent.com/u/2686687?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/genebarker"><b>Eugene F. Barker</b></a><br><sub>&#64;genebarker · 9 followers</sub></td>
 <td align="right"><b>280</b></td>
 <td align="right">273</td>
 <td align="right">0</td>
 <td align="right">1</td>
 <td align="right">4</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/Planeshiffhter"><img src="https://avatars.githubusercontent.com/u/202428910?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Planeshiffhter"><b>Philipp Burckhardt</b></a><br><sub>&#64;Planeshiffhter · 0 followers</sub></td>
-<td align="right"><b>157</b></td>
-<td align="right">117</td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -196,11 +196,11 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **247** | #1 |
-| 🥈 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **24** | #6 |
-| 🥉 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **16** | #4 |
+| 🥇 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **419** | #2 |
+| 🥈 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **247** | #1 |
+| 🥉 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **24** | #6 |
 | 4 | [Raharinjatovo Mbolatiana](https://github.com/raharinjatovo) <sub>&#64;raharinjatovo</sub> | **9** | #9 |
-| 5 | [Alesana Eteuati Jr](https://github.com/Green-Ranger11) <sub>&#64;Green-Ranger11</sub> | **1** | #2 |
+| 5 | [Alesana Eteuati Jr](https://github.com/Green-Ranger11) <sub>&#64;Green-Ranger11</sub> | **1** | #3 |
 
 </details>
 
@@ -209,7 +209,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Eugene F. Barker](https://github.com/genebarker) <sub>&#64;genebarker</sub> | **1** | #3 |
+| 🥇 | [Eugene F. Barker](https://github.com/genebarker) <sub>&#64;genebarker</sub> | **1** | #4 |
 
 </details>
 
@@ -219,9 +219,9 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Ainsof So&#39;o](https://github.com/ainsofs) <sub>&#64;ainsofs</sub> | **31** | #6 |
-| 🥈 | [Eugene F. Barker](https://github.com/genebarker) <sub>&#64;genebarker</sub> | **4** | #3 |
-| 🥉 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **1** | #1 |
-| 4 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **1** | #4 |
+| 🥈 | [Philipp Burckhardt](https://github.com/Planeshiffhter) <sub>&#64;Planeshiffhter</sub> | **11** | #2 |
+| 🥉 | [Eugene F. Barker](https://github.com/genebarker) <sub>&#64;genebarker</sub> | **4** | #4 |
+| 4 | [Anthony George Williams](https://github.com/Hamobcdev) <sub>&#64;Hamobcdev</sub> | **1** | #1 |
 | 5 | [Radr](https://github.com/Radr443) <sub>&#64;Radr443</sub> | **1** | #5 |
 | 6 | [Raharinjatovo Mbolatiana](https://github.com/raharinjatovo) <sub>&#64;raharinjatovo</sub> | **1** | #9 |
 | 7 | [duchonic](https://github.com/duchonic) <sub>&#64;duchonic</sub> | **1** | #11 |

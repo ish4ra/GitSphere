@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>26</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;82 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>26</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;83 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/FM.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/MotherSphere"><img src="https://avatars.githubusercontent.com/u/235695427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MotherSphere"><b>MotherSphere</b></a><br><sub>&#64;MotherSphere</sub></td>
-<td align="right"><b>60</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">75</td>
 <td><sub>Colony</sub></td>
 </tr>

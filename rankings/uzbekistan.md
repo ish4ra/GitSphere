@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -437,43 +437,43 @@
 </tr>
 <tr>
 <td align="right">60</td>
+<td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
+<td align="right"><b>135</b></td>
+<td align="right">7</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">61</td>
 <td><img src="https://github.com/professorDeveloper.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/professorDeveloper/sozo"><b>professorDeveloper/sozo</b></a><br><sub>Sozo focuses on a cinematic mobile experience: fast browsing, clean visuals, smooth playback, and a layout that feels m…</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">16</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/dilshod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dilshod/36-choc-key-ortholinear-split"><b>dilshod/36-choc-key-ortholinear-split</b></a><br><sub>36 (choc/kailhx) key ortholinear split keyboard</sub></td>
-<td align="right"><b>130</b></td>
+<td align="right"><b>131</b></td>
 <td align="right">14</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/selectel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selectel/yawndb"><b>selectel/yawndb</b></a><br><sub>In-memory circular array database</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">12</td>
 <td>Erlang</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/aislam23.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aislam23/links"><b>aislam23/links</b></a><br><sub>Набор самых необходимых программ, сервисов и ссылок для работы. Вы можете дополнять репозиторий полезными ссылками чере…</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">106</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">64</td>
-<td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
-<td align="right"><b>124</b></td>
-<td align="right">7</td>
-<td>Swift</td>
-</tr>
-<tr>
 <td align="right">65</td>
 <td><img src="https://github.com/MIMAXUZ.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MIMAXUZ/uzbekistan-regions-data"><b>MIMAXUZ/uzbekistan-regions-data</b></a><br><sub>Full Database of regions Uzbekistan available in JSON, SQL &amp; CSV Format All Regions, Districts &amp; Quarters with Latin, C…</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>120</b></td>
 <td align="right">70</td>
 <td>—</td>
 </tr>
@@ -748,14 +748,14 @@
 | Vue | 2 | ▋ | 529 | #17 <a href="https://github.com/KazanExpress/vue-simple-suggest">KazanExpress/vue-simple-suggest</a> |
 | FreeBASIC | 2 | ▋ | 318 | #33 <a href="https://github.com/XusinboyBekchanov/VisualFBEditor">XusinboyBekchanov/VisualFBEditor</a> |
 | Jupyter Notebook | 2 | ▋ | 244 | #48 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
-| Dart | 2 | ▋ | 213 | #60 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
+| Dart | 2 | ▋ | 213 | #61 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | C# | 2 | ▋ | 155 | #93 <a href="https://github.com/AntonovAnton/math.evaluation">AntonovAnton/math.evaluation</a> |
 | Ruby | 1 | ▎ | 287 | #28 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
 | PLpgSQL | 1 | ▎ | 185 | #43 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
 | MDX | 1 | ▎ | 142 | #56 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |
-| Erlang | 1 | ▎ | 130 | #62 <a href="https://github.com/selectel/yawndb">selectel/yawndb</a> |
-| HTML | 1 | ▎ | 129 | #63 <a href="https://github.com/aislam23/links">aislam23/links</a> |
-| Swift | 1 | ▎ | 124 | #64 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
+| Swift | 1 | ▎ | 135 | #60 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
+| Erlang | 1 | ▎ | 130 | #63 <a href="https://github.com/selectel/yawndb">selectel/yawndb</a> |
+| HTML | 1 | ▎ | 129 | #64 <a href="https://github.com/aislam23/links">aislam23/links</a> |
 | Objective-C | 1 | ▎ | 118 | #67 <a href="https://github.com/Shamsiddin/SHMultipleSelect">Shamsiddin/SHMultipleSelect</a> |
 | C | 1 | ▎ | 86 | #83 <a href="https://github.com/Andrey0189/dwm-gruvbox">Andrey0189/dwm-gruvbox</a> |
 

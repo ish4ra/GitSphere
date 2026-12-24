@@ -222,7 +222,7 @@
 <td align="right">29</td>
 <td><img src="https://github.com/labstack.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/labstack/echo-jwt"><b>labstack/echo-jwt</b></a><br><sub>JWT middleware for Echo framework</sub></td>
 <td align="right"><b>126</b></td>
-<td align="right">14</td>
+<td align="right">13</td>
 <td>Go</td>
 </tr>
 <tr>

@@ -54,8 +54,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/dwarfland"><img src="https://avatars.githubusercontent.com/u/184026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dwarfland"><b>marc hoffman</b></a><br><sub>&#64;dwarfland · 63 followers</sub></td>
-<td align="right"><b>619</b></td>
-<td align="right">613</td>
+<td align="right"><b>646</b></td>
+<td align="right">640</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -72,10 +72,10 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/weyert"><img src="https://avatars.githubusercontent.com/u/7049?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weyert"><b>Weyert de Boer</b></a><br><sub>&#64;weyert · 43 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">70</td>
+<td align="right"><b>87</b></td>
+<td align="right">69</td>
+<td align="right">7</td>
 <td align="right">6</td>
-<td align="right">8</td>
 <td align="right">2</td>
 </tr>
 <tr>
@@ -379,8 +379,8 @@
 | 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **636** | #1 |
 | 🥈 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **143** | #2 |
 | 🥉 | [JObersi10](https://github.com/JObersi10) <sub>&#64;JObersi10</sub> | **90** | #3 |
-| 4 | [Mauro van der Gun](https://github.com/mvdgun) <sub>&#64;mvdgun</sub> | **7** | #15 |
-| 5 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **6** | #6 |
+| 4 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **7** | #6 |
+| 5 | [Mauro van der Gun](https://github.com/mvdgun) <sub>&#64;mvdgun</sub> | **7** | #15 |
 | 6 | [Anibal Ojeda](https://github.com/anibalojeda) <sub>&#64;anibalojeda</sub> | **6** | #8 |
 | 7 | [Richard Scoop](https://github.com/rscoopcur) <sub>&#64;rscoopcur</sub> | **4** | #13 |
 | 8 | [marc hoffman](https://github.com/dwarfland) <sub>&#64;dwarfland</sub> | **3** | #4 |
@@ -395,7 +395,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Bauke Scholtz](https://github.com/BalusC) <sub>&#64;BalusC</sub> | **44** | #1 |
-| 🥈 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **8** | #6 |
+| 🥈 | [Weyert de Boer](https://github.com/weyert) <sub>&#64;weyert</sub> | **6** | #6 |
 | 🥉 | [Wiebe](https://github.com/kloostermanw) <sub>&#64;kloostermanw</sub> | **1** | #2 |
 | 4 | [Dale Roger Cannegieter](https://github.com/dalecannegie-commits) <sub>&#64;dalecannegie-commits</sub> | **1** | #7 |
 

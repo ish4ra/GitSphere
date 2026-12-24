@@ -937,8 +937,8 @@
 | 295 | [Tefo Mongale](https://github.com/Tefo98Mongale) <sub>&#64;Tefo98Mongale</sub> | **3** | 0 | <sub>Gaborone, Botswana</sub> |
 | 296 | [Thabo C. Selelo](https://github.com/Thabo94) <sub>&#64;Thabo94</sub> | **3** | 0 | <sub>Gaborone Botswana</sub> |
 | 297 | [victor.baseki](https://github.com/vb18aai) <sub>&#64;vb18aai</sub> | **3** | 0 | <sub>Gaborone, Botswana</sub> |
-| 298 | [Isaac N. Beas](https://github.com/nobeas) <sub>&#64;nobeas</sub> | **2** | 141 | <sub>Botswana Gaborone</sub> |
-| 299 | [EDMND-SRC](https://github.com/EDMND-SRC) <sub>&#64;EDMND-SRC</sub> | **2** | 131 | <sub>Gaborone, Botswana</sub> |
+| 298 | [Isaac N. Beas](https://github.com/nobeas) <sub>&#64;nobeas</sub> | **2** | 142 | <sub>Botswana Gaborone</sub> |
+| 299 | [EDMND-SRC](https://github.com/EDMND-SRC) <sub>&#64;EDMND-SRC</sub> | **2** | 132 | <sub>Gaborone, Botswana</sub> |
 | 300 | [Adonai Chaitezvi](https://github.com/AdonaiChaitezvi) <sub>&#64;AdonaiChaitezvi</sub> | **2** | 72 | <sub>Gaborone, Botswana</sub> |
 | 301 | [Thato Mmusi](https://github.com/Mmusi) <sub>&#64;Mmusi</sub> | **2** | 37 | <sub>Gaborone</sub> |
 | 302 | [Munashe Shonge](https://github.com/DevMunashe) <sub>&#64;DevMunashe</sub> | **2** | 36 | <sub>Botswana</sub> |
@@ -1302,11 +1302,11 @@
 | 652 | [Pitsa](https://github.com/Morukuru) <sub>&#64;Morukuru</sub> | **0** | 70 | <sub>Botswana</sub> |
 | 653 | [سِنِيو](https://github.com/ofilemfetane10) <sub>&#64;ofilemfetane10</sub> | **0** | 33 | <sub>Gaborone, Botswana</sub> |
 | 654 | [Gaone Kganetso](https://github.com/GaoneKganetso) <sub>&#64;GaoneKganetso</sub> | **0** | 30 | <sub>Gaborone</sub> |
-| 655 | [MartinNtlhe](https://github.com/MartinNtlhe) <sub>&#64;MartinNtlhe</sub> | **0** | 26 | <sub>Botswana</sub> |
-| 656 | [NjabuloJb](https://github.com/NjabuloJ) <sub>&#64;NjabuloJ</sub> | **0** | 25 | <sub>Botswana Gaborone</sub> |
-| 657 | [Kray Mmese](https://github.com/kraymmese) <sub>&#64;kraymmese</sub> | **0** | 24 | <sub>Gaborone</sub> |
-| 658 | [Gadifele Mabale](https://github.com/gmabaletheeanalyst) <sub>&#64;gmabaletheeanalyst</sub> | **0** | 23 | <sub>Botswana</sub> |
-| 659 | [Keletso Ronald Mosidila](https://github.com/Kelronmos) <sub>&#64;Kelronmos</sub> | **0** | 23 | <sub>Gaborone, Botswana</sub> |
+| 655 | [Keletso Ronald Mosidila](https://github.com/Kelronmos) <sub>&#64;Kelronmos</sub> | **0** | 27 | <sub>Gaborone, Botswana</sub> |
+| 656 | [MartinNtlhe](https://github.com/MartinNtlhe) <sub>&#64;MartinNtlhe</sub> | **0** | 26 | <sub>Botswana</sub> |
+| 657 | [NjabuloJb](https://github.com/NjabuloJ) <sub>&#64;NjabuloJ</sub> | **0** | 25 | <sub>Botswana Gaborone</sub> |
+| 658 | [Kray Mmese](https://github.com/kraymmese) <sub>&#64;kraymmese</sub> | **0** | 24 | <sub>Gaborone</sub> |
+| 659 | [Gadifele Mabale](https://github.com/gmabaletheeanalyst) <sub>&#64;gmabaletheeanalyst</sub> | **0** | 23 | <sub>Botswana</sub> |
 | 660 | [Tumo Samakata](https://github.com/bida23-056Proliferator) <sub>&#64;bida23-056Proliferator</sub> | **0** | 21 | <sub>Botswana,Gaborone</sub> |
 | 661 | [Emily Smith](https://github.com/Emily-a-Smith) <sub>&#64;Emily-a-Smith</sub> | **0** | 21 | <sub>Gaborone, Botswana</sub> |
 | 662 | [Maverick Kraken Aries](https://github.com/Cooding-Toast) <sub>&#64;Cooding-Toast</sub> | **0** | 19 | <sub>Gaborone</sub> |
@@ -1318,7 +1318,7 @@
 | 668 | [SkottK](https://github.com/KaboSekoto) <sub>&#64;KaboSekoto</sub> | **0** | 16 | <sub>Francistown</sub> |
 | 669 | [SONYONO](https://github.com/sonyono) <sub>&#64;sonyono</sub> | **0** | 16 | <sub>Botswana</sub> |
 | 670 | [TueloNtlotlang](https://github.com/TueloNtlotlang) <sub>&#64;TueloNtlotlang</sub> | **0** | 16 | <sub>Botswana, Africa</sub> |
-| 671 | [Mr. Oats , Unotjari](https://github.com/Kautja) <sub>&#64;Kautja</sub> | **0** | 14 | <sub>Gaborone</sub> |
+| 671 | [Mr. Oats , Unotjari](https://github.com/Kautja) <sub>&#64;Kautja</sub> | **0** | 14 | <sub>Gaborone, Botswana</sub> |
 | 672 | [samdev](https://github.com/samdevbw) <sub>&#64;samdevbw</sub> | **0** | 14 | <sub>Gaborone,Botswana</sub> |
 | 673 | [th3m8a](https://github.com/th3m8a) <sub>&#64;th3m8a</sub> | **0** | 14 | <sub>Botswana</sub> |
 | 674 | [Onkemetse Khavara](https://github.com/Yasuke1711) <sub>&#64;Yasuke1711</sub> | **0** | 14 | <sub>Francistown, Botswana</sub> |
@@ -1687,7 +1687,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,346 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 113 of 118 in round 1.
+- **Location discovery:** term 116 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

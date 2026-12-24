@@ -332,28 +332,28 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/jxfernand"><img src="https://avatars.githubusercontent.com/u/19819607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxfernand"><b>Justo Fernandes</b></a><br><sub>&#64;jxfernand</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">38</td>
-<td><sub>Timor-Leste</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/marobo"><img src="https://avatars.githubusercontent.com/u/12780301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marobo"><b>Onorio de Jesus Afonso</b></a><br><sub>&#64;marobo</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">33</td>
 <td><sub>Dili, East Timor</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/ajito89"><img src="https://avatars.githubusercontent.com/u/107695837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ajito89"><b>Ajito Nelson</b></a><br><sub>&#64;ajito89</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Timor-Leste</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/jefri-web"><img src="https://avatars.githubusercontent.com/u/188697818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jefri-web"><b>Jefri Tadlon</b></a><br><sub>&#64;jefri-web</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">10</td>
+<td><sub>Timor-Leste</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/jxfernand"><img src="https://avatars.githubusercontent.com/u/19819607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jxfernand"><b>Justo Fernandes</b></a><br><sub>&#64;jxfernand</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">10</td>
 <td><sub>Timor-Leste</sub></td>

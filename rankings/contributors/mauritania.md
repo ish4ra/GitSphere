@@ -81,8 +81,8 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/sons-of-titus"><img src="https://avatars.githubusercontent.com/u/43900700?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sons-of-titus"><b>Mourad Abdellahi</b></a><br><sub>&#64;sons-of-titus · 9 followers</sub></td>
-<td align="right"><b>1,009</b></td>
-<td align="right">1,006</td>
+<td align="right"><b>1,146</b></td>
+<td align="right">1,143</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>

@@ -959,9 +959,9 @@
 | 123 | [Raphaël BAPTISTE](https://github.com/777-fr) <sub>&#64;777-fr</sub> | **7** | 7 | 0 | 0 | 0 |
 | 124 | [Fabien Cartron](https://github.com/fabienctr) <sub>&#64;fabienctr</sub> | **7** | 6 | 0 | 0 | 0 |
 | 125 | [jerem.re](https://github.com/jerem-point-re) <sub>&#64;jerem-point-re</sub> | **7** | 5 | 1 | 0 | 0 |
-| 126 | [Jeremy Butin](https://github.com/jeremayb) <sub>&#64;jeremayb</sub> | **6** | 5 | 0 | 0 | 0 |
-| 127 | [Loevan](https://github.com/Loevan-root) <sub>&#64;Loevan-root</sub> | **6** | 4 | 0 | 0 | 0 |
-| 128 | [aura360agency](https://github.com/aura360agency) <sub>&#64;aura360agency</sub> | **6** | 3 | 0 | 0 | 0 |
+| 126 | [aura360agency](https://github.com/aura360agency) <sub>&#64;aura360agency</sub> | **7** | 3 | 0 | 0 | 0 |
+| 127 | [Jeremy Butin](https://github.com/jeremayb) <sub>&#64;jeremayb</sub> | **6** | 5 | 0 | 0 | 0 |
+| 128 | [Loevan](https://github.com/Loevan-root) <sub>&#64;Loevan-root</sub> | **6** | 4 | 0 | 0 | 0 |
 | 129 | [LESSEGUINCE LAURENT](https://github.com/alliancedes4) <sub>&#64;alliancedes4</sub> | **6** | 0 | 0 | 0 | 6 |
 | 130 | [Stanislas Brodin](https://github.com/sbrodin) <sub>&#64;sbrodin</sub> | **5** | 5 | 0 | 0 | 0 |
 | 131 | [Idriss Bret](https://github.com/IdrissSaid) <sub>&#64;IdrissSaid</sub> | **5** | 4 | 0 | 0 | 1 |
