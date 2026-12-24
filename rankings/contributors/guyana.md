@@ -216,15 +216,15 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/Knucklesfangirl"><img src="https://avatars.githubusercontent.com/u/195807884?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Knucklesfangirl"><b>𝘚𝘵𝘳𝘢𝘸𝘣𝘦𝘳𝘳𝘺 𝘔𝘦𝘵𝘢𝘭 (𐰁.ᐟ)</b></a><br><sub>&#64;Knucklesfangirl · 125 followers</sub></td>
-<td align="right"><b>79</b></td>
-<td align="right">79</td>
+<td align="right"><b>78</b></td>
+<td align="right">78</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/obsessedgojo"><img src="https://avatars.githubusercontent.com/u/206523157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obsessedgojo"><b>ᥴᥲ𝗍һᥡ / ᥴᥲ𝗍һ</b></a><br><sub>&#64;obsessedgojo · 111 followers</sub></td>
+<td><a href="https://github.com/obsessedgojo"><img src="https://avatars.githubusercontent.com/u/206523157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obsessedgojo"><b>ᥴᥲ𝗍һᥡ / ᥴᥲ𝗍һ</b></a><br><sub>&#64;obsessedgojo · 112 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">73</td>
 <td align="right">0</td>
@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/engrammed"><img src="https://avatars.githubusercontent.com/u/178596485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engrammed"><b>v (17- dni)</b></a><br><sub>&#64;engrammed · 114 followers</sub></td>
+<td><a href="https://github.com/engrammed"><img src="https://avatars.githubusercontent.com/u/178596485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engrammed"><b>v (17- dni)</b></a><br><sub>&#64;engrammed · 115 followers</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">56</td>
 <td align="right">0</td>
@@ -467,7 +467,7 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/Lycan-1314"><img src="https://avatars.githubusercontent.com/u/291404771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lycan-1314"><b>Sword//Lycanthropy</b></a><br><sub>&#64;Lycan-1314 · 115 followers</sub></td>
+<td><a href="https://github.com/Lycan-1314"><img src="https://avatars.githubusercontent.com/u/291404771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lycan-1314"><b>Sword//Lycanthropy</b></a><br><sub>&#64;Lycan-1314 · 116 followers</sub></td>
 <td align="right"><b>12</b></td>
 <td align="right">10</td>
 <td align="right">0</td>

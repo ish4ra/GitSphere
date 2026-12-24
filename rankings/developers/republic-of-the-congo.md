@@ -865,9 +865,9 @@
 | 231 | [Lin Daily](https://github.com/Lin2428) <sub>&#64;Lin2428</sub> | **2** | 10 | <sub>Brazzaville</sub> |
 | 232 | [abdallah](https://github.com/abdallah700) <sub>&#64;abdallah700</sub> | **2** | 9 | <sub>Congo (République démocratique…</sub> |
 | 233 | [Tiif](https://github.com/Aldy150) <sub>&#64;Aldy150</sub> | **2** | 9 | <sub>Brazzaville</sub> |
-| 234 | [Kevin](https://github.com/Kevndelela) <sub>&#64;Kevndelela</sub> | **2** | 9 | <sub>Congo (République démocratique…</sub> |
-| 235 | [Danielle Benicia AKIANA](https://github.com/akianadanielleb-ops) <sub>&#64;akianadanielleb-ops</sub> | **2** | 7 | <sub>Brazzaville</sub> |
-| 236 | [KABONGO ILUNGA JENOVIC](https://github.com/JenovicKabongo) <sub>&#64;JenovicKabongo</sub> | **2** | 7 | <sub>Congo (République démocratique…</sub> |
+| 234 | [KABONGO ILUNGA JENOVIC](https://github.com/JenovicKabongo) <sub>&#64;JenovicKabongo</sub> | **2** | 9 | <sub>Congo (République démocratique…</sub> |
+| 235 | [Kevin](https://github.com/Kevndelela) <sub>&#64;Kevndelela</sub> | **2** | 9 | <sub>Congo (République démocratique…</sub> |
+| 236 | [Danielle Benicia AKIANA](https://github.com/akianadanielleb-ops) <sub>&#64;akianadanielleb-ops</sub> | **2** | 7 | <sub>Brazzaville</sub> |
 | 237 | [TATI MANDAHYLLA Cedrick Marc Dimitri](https://github.com/mandahylla) <sub>&#64;mandahylla</sub> | **2** | 7 | <sub>Songolo vers El Maestro, Av. Ja…</sub> |
 | 238 | [ken hudene kibouanga](https://github.com/milandou) <sub>&#64;milandou</sub> | **2** | 7 | <sub>Congo(Brazzaville)</sub> |
 | 239 | [BANDU BALUME Boaz](https://github.com/bbandu) <sub>&#64;bbandu</sub> | **2** | 6 | <sub>Congo</sub> |

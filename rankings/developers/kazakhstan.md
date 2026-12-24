@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 901</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 896</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -395,24 +395,24 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/Skobeltsyn"><img src="https://avatars.githubusercontent.com/u/8578451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skobeltsyn"><b>Konstantin Skobeltsyn</b></a><br><sub>&#64;Skobeltsyn</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">15</td>
-<td><sub>Shymkent, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/Zulbukharov"><img src="https://avatars.githubusercontent.com/u/25000090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zulbukharov"><b>Abylaikhan Zulbukharov</b></a><br><sub>&#64;Zulbukharov</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">63</td>
 <td><sub>Astana</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/ScriptedSnark"><img src="https://avatars.githubusercontent.com/u/51358194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ScriptedSnark"><b>Bogdan Shevchenko</b></a><br><sub>&#64;ScriptedSnark</sub></td>
 <td align="right"><b>118</b></td>
 <td align="right">49</td>
 <td><sub>Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/Skobeltsyn"><img src="https://avatars.githubusercontent.com/u/8578451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skobeltsyn"><b>Konstantin Skobeltsyn</b></a><br><sub>&#64;Skobeltsyn</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">15</td>
+<td><sub>Shymkent, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
@@ -439,7 +439,7 @@
 <td align="right">60</td>
 <td><a href="https://github.com/marse11e"><img src="https://avatars.githubusercontent.com/u/101027445?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marse11e"><b>Marselle Naz 360°</b></a><br><sub>&#64;marse11e</sub></td>
 <td align="right"><b>113</b></td>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><sub>Almaty &#124; Kazakhstan</sub></td>
 </tr>
 <tr>
@@ -981,24 +981,24 @@
 | 339 | [Otan Systems](https://github.com/Otan-Systems) <sub>&#64;Otan-Systems</sub> | **27** | 3 | <sub>Kazakhstan, Astana.</sub> |
 | 340 | [Бавархан Есбол](https://github.com/yestannn) <sub>&#64;yestannn</sub> | **27** | 2 | <sub>Astana, Kazakhstan</sub> |
 | 341 | [Марк Писаренко](https://github.com/Marker284) <sub>&#64;Marker284</sub> | **27** | 0 | <sub>Almaty</sub> |
-| 342 | [Egor Kosaretskiy](https://github.com/thatbagu) <sub>&#64;thatbagu</sub> | **26** | 63 | <sub>Almaty, Kazakhstan</sub> |
-| 343 | [Dosbol](https://github.com/dosbol) <sub>&#64;dosbol</sub> | **26** | 61 | <sub>Kazakhstan</sub> |
-| 344 | [Alexey Potekhin](https://github.com/progman) <sub>&#64;progman</sub> | **26** | 43 | <sub>Kazakhstan, Almaty</sub> |
-| 345 | [Миша](https://github.com/Electrica) <sub>&#64;Electrica</sub> | **26** | 37 | <sub>Kazakhstan</sub> |
-| 346 | [karl](https://github.com/tgkzz) <sub>&#64;tgkzz</sub> | **26** | 36 | <sub>Kazakhstan / Almaty</sub> |
-| 347 | [Tuleuov Adilet](https://github.com/adilnaut) <sub>&#64;adilnaut</sub> | **26** | 31 | <sub>Kazakhstan, Astana</sub> |
-| 348 | [Dnislam Urazayev](https://github.com/prinnevald) <sub>&#64;prinnevald</sub> | **26** | 29 | <sub>Nur-Sultan, Kazakhstan</sub> |
-| 349 | [meirrrr](https://github.com/meirrrrr) <sub>&#64;meirrrrr</sub> | **26** | 20 | <sub>Kazakhstan, Almaty</sub> |
-| 350 | [Alikhan Altayev](https://github.com/ondyyvfx) <sub>&#64;ondyyvfx</sub> | **26** | 20 | <sub>Astana, Kazakhstan</sub> |
-| 351 | [Elvira Nassirova](https://github.com/bjolko) <sub>&#64;bjolko</sub> | **26** | 14 | <sub>Aktobe, Kazakhstan</sub> |
-| 352 | [German Shlyaiger](https://github.com/shlyaiger) <sub>&#64;shlyaiger</sub> | **26** | 12 | <sub>Kazakhstan</sub> |
-| 353 | [Nazarbek Altybay](https://github.com/Na2a) <sub>&#64;Na2a</sub> | **26** | 11 | <sub>Kazakhstan</sub> |
-| 354 | [Dinara Ospanova](https://github.com/ospanovadinara) <sub>&#64;ospanovadinara</sub> | **26** | 11 | <sub>Kazakhstan, Almaty</sub> |
-| 355 | [Clicman](https://github.com/clicman) <sub>&#64;clicman</sub> | **26** | 9 | <sub>Almaty, Kazakhstan</sub> |
-| 356 | [Alisher Iskakov](https://github.com/finesome) <sub>&#64;finesome</sub> | **26** | 6 | <sub>Astana, Kazakhstan</sub> |
-| 357 | [Sophié Akhmetova](https://github.com/s0nakh) <sub>&#64;s0nakh</sub> | **25** | 169 | <sub>Kazakhstan</sub> |
-| 358 | [Daneker Kaliaskaruly](https://github.com/youngAndMad) <sub>&#64;youngAndMad</sub> | **25** | 81 | <sub>Astana , Kazakhstan</sub> |
-| 359 | [tyabus](https://github.com/tyabus) <sub>&#64;tyabus</sub> | **25** | 63 | <sub>Kazakhstan</sub> |
+| 342 | [Egor Kosaretskiy](https://github.com/thatbagu) <sub>&#64;thatbagu</sub> | **26** | 64 | <sub>Almaty, Kazakhstan</sub> |
+| 343 | [Alexey Potekhin](https://github.com/progman) <sub>&#64;progman</sub> | **26** | 43 | <sub>Kazakhstan, Almaty</sub> |
+| 344 | [Миша](https://github.com/Electrica) <sub>&#64;Electrica</sub> | **26** | 37 | <sub>Kazakhstan</sub> |
+| 345 | [karl](https://github.com/tgkzz) <sub>&#64;tgkzz</sub> | **26** | 36 | <sub>Kazakhstan / Almaty</sub> |
+| 346 | [Tuleuov Adilet](https://github.com/adilnaut) <sub>&#64;adilnaut</sub> | **26** | 31 | <sub>Kazakhstan, Astana</sub> |
+| 347 | [Dnislam Urazayev](https://github.com/prinnevald) <sub>&#64;prinnevald</sub> | **26** | 29 | <sub>Nur-Sultan, Kazakhstan</sub> |
+| 348 | [meirrrr](https://github.com/meirrrrr) <sub>&#64;meirrrrr</sub> | **26** | 20 | <sub>Kazakhstan, Almaty</sub> |
+| 349 | [Alikhan Altayev](https://github.com/ondyyvfx) <sub>&#64;ondyyvfx</sub> | **26** | 20 | <sub>Astana, Kazakhstan</sub> |
+| 350 | [Elvira Nassirova](https://github.com/bjolko) <sub>&#64;bjolko</sub> | **26** | 14 | <sub>Aktobe, Kazakhstan</sub> |
+| 351 | [German Shlyaiger](https://github.com/shlyaiger) <sub>&#64;shlyaiger</sub> | **26** | 12 | <sub>Kazakhstan</sub> |
+| 352 | [Nazarbek Altybay](https://github.com/Na2a) <sub>&#64;Na2a</sub> | **26** | 11 | <sub>Kazakhstan</sub> |
+| 353 | [Dinara Ospanova](https://github.com/ospanovadinara) <sub>&#64;ospanovadinara</sub> | **26** | 11 | <sub>Kazakhstan, Almaty</sub> |
+| 354 | [Clicman](https://github.com/clicman) <sub>&#64;clicman</sub> | **26** | 9 | <sub>Almaty, Kazakhstan</sub> |
+| 355 | [Alisher Iskakov](https://github.com/finesome) <sub>&#64;finesome</sub> | **26** | 6 | <sub>Astana, Kazakhstan</sub> |
+| 356 | [Sophié Akhmetova](https://github.com/s0nakh) <sub>&#64;s0nakh</sub> | **25** | 169 | <sub>Kazakhstan</sub> |
+| 357 | [Daneker Kaliaskaruly](https://github.com/youngAndMad) <sub>&#64;youngAndMad</sub> | **25** | 81 | <sub>Astana , Kazakhstan</sub> |
+| 358 | [tyabus](https://github.com/tyabus) <sub>&#64;tyabus</sub> | **25** | 63 | <sub>Kazakhstan</sub> |
+| 359 | [Dosbol](https://github.com/dosbol) <sub>&#64;dosbol</sub> | **25** | 61 | <sub>Kazakhstan</sub> |
 | 360 | [Maxim Brashenko](https://github.com/j2h4u) <sub>&#64;j2h4u</sub> | **25** | 53 | <sub>Almaty, Kazakhstan</sub> |
 | 361 | [Rauf Yagfarov](https://github.com/RocketFlash) <sub>&#64;RocketFlash</sub> | **25** | 41 | <sub>Astana</sub> |
 | 362 | [Vladimir Glushkov](https://github.com/TrueFinch) <sub>&#64;TrueFinch</sub> | **25** | 36 | <sub>Kazakhstan, Almaty</sub> |
@@ -1034,52 +1034,52 @@
 | 392 | [legale](https://github.com/legale) <sub>&#64;legale</sub> | **23** | 196 | <sub>Kazakhstan</sub> |
 | 393 | [Baubek Ukibassov](https://github.com/unreal-kz) <sub>&#64;unreal-kz</sub> | **23** | 121 | <sub>Almaty, Kazakhstan</sub> |
 | 394 | [Bissenbay Dauletbayev](https://github.com/bissenbay) <sub>&#64;bissenbay</sub> | **23** | 76 | <sub>Qaskeleng, Almaty Qalasy, Kazak…</sub> |
-| 395 | [Kirill Goshin](https://github.com/KirillGos) <sub>&#64;KirillGos</sub> | **23** | 57 | <sub>Kazakhstan</sub> |
-| 396 | [Anton Petrov](https://github.com/eolme) <sub>&#64;eolme</sub> | **23** | 52 | <sub>Kazakhstan, Almaty, Al-Farabi A…</sub> |
-| 397 | [Michael](https://github.com/meanxson) <sub>&#64;meanxson</sub> | **23** | 51 | <sub>Kazakhstan, Almaty</sub> |
-| 398 | [Bkh](https://github.com/khajimatov) <sub>&#64;khajimatov</sub> | **23** | 40 | <sub>Almaty, Kazakhstan</sub> |
-| 399 | [roose](https://github.com/roose) <sub>&#64;roose</sub> | **23** | 40 | <sub>Kazakhstan, Kostanay</sub> |
-| 400 | [Temirbolat Maratuly](https://github.com/MaratulyTemirbolat) <sub>&#64;MaratulyTemirbolat</sub> | **23** | 39 | <sub>Kazakhstan, Almaty</sub> |
-| 401 | [Dilnas Yerkemblan](https://github.com/dilya-gitit) <sub>&#64;dilya-gitit</sub> | **23** | 31 | <sub>Kazakhstan</sub> |
-| 402 | [Aidos Kanapyanov](https://github.com/aidoskanapyanov) <sub>&#64;aidoskanapyanov</sub> | **23** | 30 | <sub>Astana, Kazakhstan</sub> |
-| 403 | [darkhan](https://github.com/gospodinzerkalo) <sub>&#64;gospodinzerkalo</sub> | **23** | 27 | <sub>Kazakhstan</sub> |
-| 404 | [Kurenshe Nurdaulet](https://github.com/EpsilonKu) <sub>&#64;EpsilonKu</sub> | **23** | 26 | <sub>Kazakhstan, Taraz</sub> |
-| 405 | [aidynfatikh](https://github.com/aidynfatikh) <sub>&#64;aidynfatikh</sub> | **23** | 25 | <sub>Kazakhstan</sub> |
-| 406 | [Konstantin Tumalevich](https://github.com/UserAd) <sub>&#64;UserAd</sub> | **23** | 25 | <sub>Almaty, Kazakhstan</sub> |
-| 407 | [Alim Tleuliyev](https://github.com/AlimTleuliyev) <sub>&#64;AlimTleuliyev</sub> | **23** | 24 | <sub>Astana, Kazakhstan</sub> |
-| 408 | [Adilkhan Kerimshe](https://github.com/adilkhanalimberdi) <sub>&#64;adilkhanalimberdi</sub> | **23** | 21 | <sub>Kazakhstan</sub> |
-| 409 | [aseke7182](https://github.com/aseke7182) <sub>&#64;aseke7182</sub> | **23** | 20 | <sub>Almaty, Kazakhstan</sub> |
-| 410 | [Madiyar Bolatov](https://github.com/madiyar) <sub>&#64;madiyar</sub> | **23** | 17 | <sub>Almaty, Kazakhstan</sub> |
-| 411 | [alim](https://github.com/alimkhann) <sub>&#64;alimkhann</sub> | **23** | 14 | <sub>Kazakhstan</sub> |
-| 412 | [Valery Kozhin](https://github.com/jeanedit) <sub>&#64;jeanedit</sub> | **23** | 14 | <sub>Kazakhstan</sub> |
-| 413 | [Anuar Adilbek](https://github.com/AdlbkA) <sub>&#64;AdlbkA</sub> | **23** | 10 | <sub>Almaty, Kazakhstan</sub> |
-| 414 | [Temirlan Ayazbek](https://github.com/Temirlan-qa) <sub>&#64;Temirlan-qa</sub> | **23** | 10 | <sub>Kazakhstan</sub> |
-| 415 | [Danila888](https://github.com/danilakharkin) <sub>&#64;danilakharkin</sub> | **23** | 8 | <sub>Kazakhstan</sub> |
-| 416 | [zhanibek](https://github.com/zhvnibek) <sub>&#64;zhvnibek</sub> | **23** | 6 | <sub>Astana, Kazakhstan</sub> |
-| 417 | [Maxim Moroz](https://github.com/maxmmorz) <sub>&#64;maxmmorz</sub> | **23** | 5 | <sub>Almaty, Kazakhstan</sub> |
-| 418 | [Aimurzayev Amir](https://github.com/Aimurzaev-Amir) <sub>&#64;Aimurzaev-Amir</sub> | **23** | 1 | <sub>Almaty, Kazakhstan</sub> |
-| 419 | [Tamerlan Temirbolatuly](https://github.com/beyimjan) <sub>&#64;beyimjan</sub> | **23** | 1 | <sub>Almaty, Kazakhstan</sub> |
-| 420 | [Vladislav Burlak](https://github.com/vburlak) <sub>&#64;vburlak</sub> | **23** | 1 | <sub>Almaty, Kazakhstan</sub> |
-| 421 | [Pauyedin Yedil](https://github.com/Ping-2o) <sub>&#64;Ping-2o</sub> | **23** | 0 | <sub>Astana</sub> |
-| 422 | [Vladislav Gorokhov](https://github.com/VladislavG123) <sub>&#64;VladislavG123</sub> | **22** | 191 | <sub>Kazakhstan Astana</sub> |
-| 423 | [Zhassulan](https://github.com/shaikhzhas) <sub>&#64;shaikhzhas</sub> | **22** | 149 | <sub>Kazakhstan</sub> |
-| 424 | [Beknur Maxalbayev](https://github.com/dauletbayevych) <sub>&#64;dauletbayevych</sub> | **22** | 138 | <sub>Kazakhstan, Kyzylorda</sub> |
-| 425 | [Sultan Sailaubayev](https://github.com/desali) <sub>&#64;desali</sub> | **22** | 42 | <sub>Almaty, Kazakhstan</sub> |
-| 426 | [Sultan Kadyrkesh](https://github.com/sultanlive) <sub>&#64;sultanlive</sub> | **22** | 41 | <sub>Astana, Kazakhstan</sub> |
-| 427 | [Alexey Golovnya](https://github.com/ztsu) <sub>&#64;ztsu</sub> | **22** | 32 | <sub>Karaganda, Kazakhstan</sub> |
-| 428 | [Yaskhan](https://github.com/yaskhan) <sub>&#64;yaskhan</sub> | **22** | 31 | <sub>Kazakhstan</sub> |
-| 429 | [Nurkhan Esenbek](https://github.com/kok-o) <sub>&#64;kok-o</sub> | **22** | 26 | <sub>Kazakhstan</sub> |
-| 430 | [Yerkebulan](https://github.com/Yerkon) <sub>&#64;Yerkon</sub> | **22** | 26 | <sub>Kazakhstan, Almaty</sub> |
-| 431 | [Yeldos Nurymov](https://github.com/ye1dos) <sub>&#64;ye1dos</sub> | **22** | 25 | <sub>Kazakhstan</sub> |
-| 432 | [Yerzhan Serikbay](https://github.com/yerzhanserikbay) <sub>&#64;yerzhanserikbay</sub> | **22** | 22 | <sub>Nur-Sultan, Kazakhstan</sub> |
-| 433 | [Ermuhamet Bekbosynov](https://github.com/ermuhamett) <sub>&#64;ermuhamett</sub> | **22** | 15 | <sub>Oskemen, Kazakhstan</sub> |
-| 434 | [alqzow](https://github.com/alqzowskiy) <sub>&#64;alqzowskiy</sub> | **22** | 9 | <sub>Kazakhstan, Astana</sub> |
-| 435 | [swifty8bit](https://github.com/swifty8bit) <sub>&#64;swifty8bit</sub> | **22** | 3 | <sub>Almaty, Kazakhstan</sub> |
-| 436 | [Andrei Dmitriev](https://github.com/DmitrievAnAn) <sub>&#64;DmitrievAnAn</sub> | **22** | 1 | <sub>Almaty, Kazakhstan</sub> |
-| 437 | [Rassulzhan](https://github.com/rasult22) <sub>&#64;rasult22</sub> | **21** | 107 | <sub>Almaty, Kazakhstan</sub> |
-| 438 | [BoBkiNN&#95;](https://github.com/BoBkiNN) <sub>&#64;BoBkiNN</sub> | **21** | 76 | <sub>Kazakhstan</sub> |
-| 439 | [Konstantin Aleksandrov](https://github.com/koalex) <sub>&#64;koalex</sub> | **21** | 73 | <sub>Astana, Kazakhstan</sub> |
-| 440 | [Timur Tukaev](https://github.com/tym83) <sub>&#64;tym83</sub> | **21** | 64 | <sub>Kazakhstan</sub> |
+| 395 | [Timur Tukaev](https://github.com/tym83) <sub>&#64;tym83</sub> | **23** | 70 | <sub>Kazakhstan</sub> |
+| 396 | [Kirill Goshin](https://github.com/KirillGos) <sub>&#64;KirillGos</sub> | **23** | 57 | <sub>Kazakhstan</sub> |
+| 397 | [Anton Petrov](https://github.com/eolme) <sub>&#64;eolme</sub> | **23** | 52 | <sub>Kazakhstan, Almaty, Al-Farabi A…</sub> |
+| 398 | [Michael](https://github.com/meanxson) <sub>&#64;meanxson</sub> | **23** | 51 | <sub>Kazakhstan, Almaty</sub> |
+| 399 | [Bkh](https://github.com/khajimatov) <sub>&#64;khajimatov</sub> | **23** | 40 | <sub>Almaty, Kazakhstan</sub> |
+| 400 | [roose](https://github.com/roose) <sub>&#64;roose</sub> | **23** | 40 | <sub>Kazakhstan, Kostanay</sub> |
+| 401 | [Temirbolat Maratuly](https://github.com/MaratulyTemirbolat) <sub>&#64;MaratulyTemirbolat</sub> | **23** | 39 | <sub>Kazakhstan, Almaty</sub> |
+| 402 | [Dilnas Yerkemblan](https://github.com/dilya-gitit) <sub>&#64;dilya-gitit</sub> | **23** | 31 | <sub>Kazakhstan</sub> |
+| 403 | [Aidos Kanapyanov](https://github.com/aidoskanapyanov) <sub>&#64;aidoskanapyanov</sub> | **23** | 30 | <sub>Astana, Kazakhstan</sub> |
+| 404 | [darkhan](https://github.com/gospodinzerkalo) <sub>&#64;gospodinzerkalo</sub> | **23** | 27 | <sub>Kazakhstan</sub> |
+| 405 | [Kurenshe Nurdaulet](https://github.com/EpsilonKu) <sub>&#64;EpsilonKu</sub> | **23** | 26 | <sub>Kazakhstan, Taraz</sub> |
+| 406 | [aidynfatikh](https://github.com/aidynfatikh) <sub>&#64;aidynfatikh</sub> | **23** | 25 | <sub>Kazakhstan</sub> |
+| 407 | [Konstantin Tumalevich](https://github.com/UserAd) <sub>&#64;UserAd</sub> | **23** | 25 | <sub>Almaty, Kazakhstan</sub> |
+| 408 | [Alim Tleuliyev](https://github.com/AlimTleuliyev) <sub>&#64;AlimTleuliyev</sub> | **23** | 24 | <sub>Astana, Kazakhstan</sub> |
+| 409 | [Adilkhan Kerimshe](https://github.com/adilkhanalimberdi) <sub>&#64;adilkhanalimberdi</sub> | **23** | 21 | <sub>Kazakhstan</sub> |
+| 410 | [aseke7182](https://github.com/aseke7182) <sub>&#64;aseke7182</sub> | **23** | 20 | <sub>Almaty, Kazakhstan</sub> |
+| 411 | [Madiyar Bolatov](https://github.com/madiyar) <sub>&#64;madiyar</sub> | **23** | 17 | <sub>Almaty, Kazakhstan</sub> |
+| 412 | [alim](https://github.com/alimkhann) <sub>&#64;alimkhann</sub> | **23** | 14 | <sub>Kazakhstan</sub> |
+| 413 | [Valery Kozhin](https://github.com/jeanedit) <sub>&#64;jeanedit</sub> | **23** | 14 | <sub>Kazakhstan</sub> |
+| 414 | [Anuar Adilbek](https://github.com/AdlbkA) <sub>&#64;AdlbkA</sub> | **23** | 10 | <sub>Almaty, Kazakhstan</sub> |
+| 415 | [Temirlan Ayazbek](https://github.com/Temirlan-qa) <sub>&#64;Temirlan-qa</sub> | **23** | 10 | <sub>Kazakhstan</sub> |
+| 416 | [Danila888](https://github.com/danilakharkin) <sub>&#64;danilakharkin</sub> | **23** | 8 | <sub>Kazakhstan</sub> |
+| 417 | [zhanibek](https://github.com/zhvnibek) <sub>&#64;zhvnibek</sub> | **23** | 6 | <sub>Astana, Kazakhstan</sub> |
+| 418 | [Maxim Moroz](https://github.com/maxmmorz) <sub>&#64;maxmmorz</sub> | **23** | 5 | <sub>Almaty, Kazakhstan</sub> |
+| 419 | [Aimurzayev Amir](https://github.com/Aimurzaev-Amir) <sub>&#64;Aimurzaev-Amir</sub> | **23** | 1 | <sub>Almaty, Kazakhstan</sub> |
+| 420 | [Tamerlan Temirbolatuly](https://github.com/beyimjan) <sub>&#64;beyimjan</sub> | **23** | 1 | <sub>Almaty, Kazakhstan</sub> |
+| 421 | [Vladislav Burlak](https://github.com/vburlak) <sub>&#64;vburlak</sub> | **23** | 1 | <sub>Almaty, Kazakhstan</sub> |
+| 422 | [Pauyedin Yedil](https://github.com/Ping-2o) <sub>&#64;Ping-2o</sub> | **23** | 0 | <sub>Astana</sub> |
+| 423 | [Vladislav Gorokhov](https://github.com/VladislavG123) <sub>&#64;VladislavG123</sub> | **22** | 191 | <sub>Kazakhstan Astana</sub> |
+| 424 | [Zhassulan](https://github.com/shaikhzhas) <sub>&#64;shaikhzhas</sub> | **22** | 149 | <sub>Kazakhstan</sub> |
+| 425 | [Beknur Maxalbayev](https://github.com/dauletbayevych) <sub>&#64;dauletbayevych</sub> | **22** | 138 | <sub>Kazakhstan, Kyzylorda</sub> |
+| 426 | [Sultan Sailaubayev](https://github.com/desali) <sub>&#64;desali</sub> | **22** | 42 | <sub>Almaty, Kazakhstan</sub> |
+| 427 | [Sultan Kadyrkesh](https://github.com/sultanlive) <sub>&#64;sultanlive</sub> | **22** | 41 | <sub>Astana, Kazakhstan</sub> |
+| 428 | [Alexey Golovnya](https://github.com/ztsu) <sub>&#64;ztsu</sub> | **22** | 32 | <sub>Karaganda, Kazakhstan</sub> |
+| 429 | [Yaskhan](https://github.com/yaskhan) <sub>&#64;yaskhan</sub> | **22** | 31 | <sub>Kazakhstan</sub> |
+| 430 | [Nurkhan Esenbek](https://github.com/kok-o) <sub>&#64;kok-o</sub> | **22** | 26 | <sub>Kazakhstan</sub> |
+| 431 | [Yerkebulan](https://github.com/Yerkon) <sub>&#64;Yerkon</sub> | **22** | 26 | <sub>Kazakhstan, Almaty</sub> |
+| 432 | [Yeldos Nurymov](https://github.com/ye1dos) <sub>&#64;ye1dos</sub> | **22** | 25 | <sub>Kazakhstan</sub> |
+| 433 | [Yerzhan Serikbay](https://github.com/yerzhanserikbay) <sub>&#64;yerzhanserikbay</sub> | **22** | 22 | <sub>Nur-Sultan, Kazakhstan</sub> |
+| 434 | [Ermuhamet Bekbosynov](https://github.com/ermuhamett) <sub>&#64;ermuhamett</sub> | **22** | 15 | <sub>Oskemen, Kazakhstan</sub> |
+| 435 | [alqzow](https://github.com/alqzowskiy) <sub>&#64;alqzowskiy</sub> | **22** | 9 | <sub>Kazakhstan, Astana</sub> |
+| 436 | [swifty8bit](https://github.com/swifty8bit) <sub>&#64;swifty8bit</sub> | **22** | 3 | <sub>Almaty, Kazakhstan</sub> |
+| 437 | [Andrei Dmitriev](https://github.com/DmitrievAnAn) <sub>&#64;DmitrievAnAn</sub> | **22** | 1 | <sub>Almaty, Kazakhstan</sub> |
+| 438 | [Rassulzhan](https://github.com/rasult22) <sub>&#64;rasult22</sub> | **21** | 107 | <sub>Almaty, Kazakhstan</sub> |
+| 439 | [BoBkiNN&#95;](https://github.com/BoBkiNN) <sub>&#64;BoBkiNN</sub> | **21** | 76 | <sub>Kazakhstan</sub> |
+| 440 | [Konstantin Aleksandrov](https://github.com/koalex) <sub>&#64;koalex</sub> | **21** | 73 | <sub>Astana, Kazakhstan</sub> |
 | 441 | [Kakimbek Nyssanov](https://github.com/kakimnsnv) <sub>&#64;kakimnsnv</sub> | **21** | 42 | <sub>Almaty, Kazakhstan</sub> |
 | 442 | [Ray Mayemir](https://github.com/raymayemir) <sub>&#64;raymayemir</sub> | **21** | 34 | <sub>Almaty, Kazakhstan</sub> |
 | 443 | [Danil](https://github.com/MrDoni98) <sub>&#64;MrDoni98</sub> | **21** | 33 | <sub>Kazakhstan</sub> |
@@ -1671,7 +1671,7 @@
 | Nur-Sultan | 8 | ▎ | #89 <a href="https://github.com/justadlet">&#64;justadlet</a> |
 | Karaganda | 8 | ▎ | #98 <a href="https://github.com/khssnv">&#64;khssnv</a> |
 | Kostanay | 4 | ▏ | #44 <a href="https://github.com/ws-jm">&#64;ws-jm</a> |
-| Shymkent | 4 | ▏ | #54 <a href="https://github.com/Skobeltsyn">&#64;Skobeltsyn</a> |
+| Shymkent | 4 | ▏ | #56 <a href="https://github.com/Skobeltsyn">&#64;Skobeltsyn</a> |
 | Atyrau | 4 | ▏ | #58 <a href="https://github.com/Rocknrostov">&#64;Rocknrostov</a> |
 | Kazakhstan Astana | 4 | ▏ | #320 <a href="https://github.com/maratbekovaidar">&#64;maratbekovaidar</a> |
 | Aktobe | 3 | ▏ | #3 <a href="https://github.com/Kairatzh">&#64;Kairatzh</a> |

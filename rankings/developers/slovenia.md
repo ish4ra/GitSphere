@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 929</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 931</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/sunderee"><img src="https://avatars.githubusercontent.com/u/67547990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunderee"><b>Peter Aleksander Bizjak</b></a><br><sub>&#64;sunderee</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">8</td>
 <td><sub>Piran, Slovenia</sub></td>
 </tr>
@@ -805,7 +805,7 @@
 | 171 | [Damir Arh](https://github.com/damirarh) <sub>&#64;damirarh</sub> | **42** | 69 | <sub>Jesenice, Slovenia</sub> |
 | 172 | [Matjaz Mozetic](https://github.com/sysadminmatmoz) <sub>&#64;sysadminmatmoz</sub> | **42** | 14 | <sub>Slovenia</sub> |
 | 173 | [Janez Urevc](https://github.com/slashrsm) <sub>&#64;slashrsm</sub> | **41** | 136 | <sub>Porotorož, Slovenia</sub> |
-| 174 | [Matic Babnik](https://github.com/MaticBabnik) <sub>&#64;MaticBabnik</sub> | **41** | 57 | <sub>Grosuplje, Slovenia</sub> |
+| 174 | [Matic Babnik](https://github.com/MaticBabnik) <sub>&#64;MaticBabnik</sub> | **41** | 58 | <sub>Grosuplje, Slovenia</sub> |
 | 175 | [Klemen Skerbiš](https://github.com/aha999) <sub>&#64;aha999</sub> | **41** | 39 | <sub>Slovenia</sub> |
 | 176 | [Ziga Besal](https://github.com/ekranac) <sub>&#64;ekranac</sub> | **41** | 39 | <sub>Ljubljana, Slovenia</sub> |
 | 177 | [Jure Sotosek](https://github.com/JureSotosek) <sub>&#64;JureSotosek</sub> | **41** | 29 | <sub>Ljubljana, Slovenia</sub> |

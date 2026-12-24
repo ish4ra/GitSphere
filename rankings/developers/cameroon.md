@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/Wandji69"><img src="https://avatars.githubusercontent.com/u/30343223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Wandji69"><b>Collins Wandji</b></a><br><sub>&#64;Wandji69</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>115</b></td>
 <td align="right">118</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
@@ -974,7 +974,7 @@
 | 332 | [Franck Rameaux](https://github.com/mrfranck672) <sub>&#64;mrfranck672</sub> | **20** | 9 | <sub>Douala Cameroun</sub> |
 | 333 | [Andrew Coelho](https://github.com/andrewcoelho) <sub>&#64;andrewcoelho</sub> | **20** | 0 | <sub>WEST</sub> |
 | 334 | [Ayuk Giress](https://github.com/Ayukgiress) <sub>&#64;Ayukgiress</sub> | **19** | 101 | <sub>yaounde, cameroon</sub> |
-| 335 | [Neba Emmanuel](https://github.com/Neba-Emmanuel) <sub>&#64;Neba-Emmanuel</sub> | **19** | 71 | <sub>Buea, Cameroon</sub> |
+| 335 | [Neba Emmanuel](https://github.com/Neba-Emmanuel) <sub>&#64;Neba-Emmanuel</sub> | **19** | 72 | <sub>Buea, Cameroon</sub> |
 | 336 | [Joel Nguemeta](https://github.com/joelnguemeta) <sub>&#64;joelnguemeta</sub> | **19** | 65 | <sub>cameroon</sub> |
 | 337 | [Jenniline Ebai](https://github.com/Jenniline) <sub>&#64;Jenniline</sub> | **19** | 55 | <sub>BUEA ,CAMEROON</sub> |
 | 338 | [ESUM BRANDON](https://github.com/esumbrandon) <sub>&#64;esumbrandon</sub> | **19** | 43 | <sub>buea, Cameroon</sub> |

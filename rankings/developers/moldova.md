@@ -248,17 +248,17 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/alisnic"><img src="https://avatars.githubusercontent.com/u/1770351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alisnic"><b>Andrei Lisnic</b></a><br><sub>&#64;alisnic</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">62</td>
-<td><sub>Chisinau, Moldova</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/dumkaguv"><img src="https://avatars.githubusercontent.com/u/68027431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dumkaguv"><b>Dmitrii</b></a><br><sub>&#64;dumkaguv</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">31</td>
 <td><sub>Moldova, Chisinau</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/alisnic"><img src="https://avatars.githubusercontent.com/u/1770351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alisnic"><b>Andrei Lisnic</b></a><br><sub>&#64;alisnic</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">62</td>
+<td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">35</td>
@@ -438,7 +438,7 @@
 <tr>
 <td align="right">60</td>
 <td><a href="https://github.com/vsilent"><img src="https://avatars.githubusercontent.com/u/42473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vsilent"><b>Vasili Pascal</b></a><br><sub>&#64;vsilent</sub></td>
-<td align="right"><b>42</b></td>
+<td align="right"><b>41</b></td>
 <td align="right">46</td>
 <td><sub>Moldova</sub></td>
 </tr>

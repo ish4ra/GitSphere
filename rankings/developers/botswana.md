@@ -978,11 +978,11 @@
 | 336 | [Mosimanegape Mholo](https://github.com/Mosimanegape) <sub>&#64;Mosimanegape</sub> | **2** | 10 | <sub>Gaborone, Botswana</sub> |
 | 337 | [Daniel Modiri Ditlhare](https://github.com/fcse24-007) <sub>&#64;fcse24-007</sub> | **2** | 9 | <sub>Francistown</sub> |
 | 338 | [Kopano Koodirile](https://github.com/Koodirilek) <sub>&#64;Koodirilek</sub> | **2** | 9 | <sub>Matabi, Mmadinare, Botswana</sub> |
-| 339 | [Mopati Ramaologa](https://github.com/Mopati123) <sub>&#64;Mopati123</sub> | **2** | 8 | <sub>Gaborone, Botswana</sub> |
-| 340 | [Morwaake](https://github.com/Morwaake) <sub>&#64;Morwaake</sub> | **2** | 8 | <sub>Botswana</sub> |
-| 341 | [Motheo Terence Tshelwane](https://github.com/motheoterence) <sub>&#64;motheoterence</sub> | **2** | 8 | <sub>Gaborone, Botswana</sub> |
-| 342 | [Omogolo](https://github.com/omogolo) <sub>&#64;omogolo</sub> | **2** | 8 | <sub>Gaborone Botswana</sub> |
-| 343 | [Shaun Lefika](https://github.com/shaundotdev) <sub>&#64;shaundotdev</sub> | **2** | 8 | <sub>Gaborone, Botswana</sub> |
+| 339 | [Shaun Lefika](https://github.com/shaundotdev) <sub>&#64;shaundotdev</sub> | **2** | 9 | <sub>Gaborone, Botswana</sub> |
+| 340 | [Mopati Ramaologa](https://github.com/Mopati123) <sub>&#64;Mopati123</sub> | **2** | 8 | <sub>Gaborone, Botswana</sub> |
+| 341 | [Morwaake](https://github.com/Morwaake) <sub>&#64;Morwaake</sub> | **2** | 8 | <sub>Botswana</sub> |
+| 342 | [Motheo Terence Tshelwane](https://github.com/motheoterence) <sub>&#64;motheoterence</sub> | **2** | 8 | <sub>Gaborone, Botswana</sub> |
+| 343 | [Omogolo](https://github.com/omogolo) <sub>&#64;omogolo</sub> | **2** | 8 | <sub>Gaborone Botswana</sub> |
 | 344 | [Aobakwe-ramogojwana](https://github.com/Aobakwe-ramogojwana) <sub>&#64;Aobakwe-ramogojwana</sub> | **2** | 7 | <sub>Gaborone Botswana</sub> |
 | 345 | [Kesaobaka Timuno](https://github.com/cursor84) <sub>&#64;cursor84</sub> | **2** | 7 | <sub>Botswana</sub> |
 | 346 | [Chukwuemeka Olaraonye](https://github.com/EmekaOlaraonye) <sub>&#64;EmekaOlaraonye</sub> | **2** | 7 | <sub>Gaborone, Botswana</sub> |

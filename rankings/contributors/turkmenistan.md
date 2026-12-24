@@ -638,7 +638,7 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bridgecoresystems-cmd"><b>BridgeCore SYSTEMS</b></a><br><sub>&#64;bridgecoresystems-cmd · 119 followers</sub></td>
+<td><a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bridgecoresystems-cmd"><b>BridgeCore SYSTEMS</b></a><br><sub>&#64;bridgecoresystems-cmd · 117 followers</sub></td>
 <td align="right"><b>87</b></td>
 <td align="right">82</td>
 <td align="right">3</td>
@@ -692,15 +692,6 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/AsmanHud"><img src="https://avatars.githubusercontent.com/u/100230676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsmanHud"><b>Asman!</b></a><br><sub>&#64;AsmanHud · 4 followers</sub></td>
-<td align="right"><b>83</b></td>
-<td align="right">80</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/saggeldi"><img src="https://avatars.githubusercontent.com/u/64743718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saggeldi"><b>Shageldi Alyyew</b></a><br><sub>&#64;saggeldi · 140 followers</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">67</td>
@@ -709,7 +700,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Orazgeldiyew"><img src="https://avatars.githubusercontent.com/u/189448217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Orazgeldiyew"><b>Orazgeldiyew</b></a><br><sub>&#64;Orazgeldiyew · 2 followers</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">80</td>
@@ -718,13 +709,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Arduinonk"><img src="https://avatars.githubusercontent.com/u/66387419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arduinonk"><b>Turkmen</b></a><br><sub>&#64;Arduinonk · 2 followers</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">71</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
+</tr>
+<tr>
+<td align="right">78</td>
+<td><a href="https://github.com/AsmanHud"><img src="https://avatars.githubusercontent.com/u/100230676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AsmanHud"><b>Asman!</b></a><br><sub>&#64;AsmanHud · 4 followers</sub></td>
+<td align="right"><b>77</b></td>
+<td align="right">75</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">79</td>

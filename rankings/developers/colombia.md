@@ -877,11 +877,11 @@
 | 243 | [Jhon Valencia](https://github.com/JhonControl) <sub>&#64;JhonControl</sub> | **117** | 49 | <sub>Colombia</sub> |
 | 244 | [Carlos Alberto Álvarez Henao](https://github.com/carlosalvarezh) <sub>&#64;carlosalvarezh</sub> | **117** | 33 | <sub>Medellin</sub> |
 | 245 | [Jorge Chaux](https://github.com/jorgechauxjr) <sub>&#64;jorgechauxjr</sub> | **116** | 72 | <sub>Colombia</sub> |
-| 246 | [Paolo Mancini](https://github.com/PaoloManciniV) <sub>&#64;PaoloManciniV</sub> | **116** | 18 | <sub>Barranquilla</sub> |
-| 247 | [David Latorre](https://github.com/latorrents) <sub>&#64;latorrents</sub> | **115** | 253 | <sub>Bogotá, Colombia</sub> |
-| 248 | [Edgar Ortega](https://github.com/EdgarOrtegaRamirez) <sub>&#64;EdgarOrtegaRamirez</sub> | **115** | 171 | <sub>Barranquilla, Colombia</sub> |
-| 249 | [Alejandro E. Rendon](https://github.com/arendondiosa) <sub>&#64;arendondiosa</sub> | **115** | 84 | <sub>Colombia</sub> |
-| 250 | [David Rivera A](https://github.com/davidriveraarbelaez) <sub>&#64;davidriveraarbelaez</sub> | **115** | 42 | <sub>Colombia</sub> |
+| 246 | [David Latorre](https://github.com/latorrents) <sub>&#64;latorrents</sub> | **115** | 253 | <sub>Bogotá, Colombia</sub> |
+| 247 | [Edgar Ortega](https://github.com/EdgarOrtegaRamirez) <sub>&#64;EdgarOrtegaRamirez</sub> | **115** | 171 | <sub>Barranquilla, Colombia</sub> |
+| 248 | [Alejandro E. Rendon](https://github.com/arendondiosa) <sub>&#64;arendondiosa</sub> | **115** | 84 | <sub>Colombia</sub> |
+| 249 | [David Rivera A](https://github.com/davidriveraarbelaez) <sub>&#64;davidriveraarbelaez</sub> | **115** | 42 | <sub>Colombia</sub> |
+| 250 | [Miguel Villegas](https://github.com/zarfadev) <sub>&#64;zarfadev</sub> | **115** | 29 | <sub>Colombia</sub> |
 
 </details>
 
@@ -890,14 +890,14 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Miguel Villegas](https://github.com/zarfadev) <sub>&#64;zarfadev</sub> | **115** | 29 | <sub>Colombia</sub> |
-| 252 | [Diego Romero](https://github.com/dev-loup) <sub>&#64;dev-loup</sub> | **115** | 25 | <sub>Bogotá</sub> |
-| 253 | [Arseniy Sharoglazov](https://github.com/mohemiv) <sub>&#64;mohemiv</sub> | **115** | 13 | <sub>Bogotá, Colombia</sub> |
-| 254 | [Juan Hoyos](https://github.com/HoyosJuan) <sub>&#64;HoyosJuan</sub> | **115** | 2 | <sub>Colombia</sub> |
-| 255 | [Simon Hoyos](https://github.com/simonhoyos) <sub>&#64;simonhoyos</sub> | **114** | 146 | <sub>Colombia</sub> |
-| 256 | [Joshua Martinez](https://github.com/dantsub) <sub>&#64;dantsub</sub> | **114** | 47 | <sub>Cali, Colombia</sub> |
-| 257 | [Carlos Salazar](https://github.com/casalazara) <sub>&#64;casalazara</sub> | **114** | 35 | <sub>Colombia</sub> |
-| 258 | [Luis Miguel Escobar](https://github.com/luismescobarf) <sub>&#64;luismescobarf</sub> | **114** | 28 | <sub>Pereira, Risaralda, Colombia</sub> |
+| 251 | [Arseniy Sharoglazov](https://github.com/mohemiv) <sub>&#64;mohemiv</sub> | **115** | 13 | <sub>Bogotá, Colombia</sub> |
+| 252 | [Juan Hoyos](https://github.com/HoyosJuan) <sub>&#64;HoyosJuan</sub> | **115** | 2 | <sub>Colombia</sub> |
+| 253 | [Simon Hoyos](https://github.com/simonhoyos) <sub>&#64;simonhoyos</sub> | **114** | 146 | <sub>Colombia</sub> |
+| 254 | [Joshua Martinez](https://github.com/dantsub) <sub>&#64;dantsub</sub> | **114** | 47 | <sub>Cali, Colombia</sub> |
+| 255 | [Carlos Salazar](https://github.com/casalazara) <sub>&#64;casalazara</sub> | **114** | 35 | <sub>Colombia</sub> |
+| 256 | [Luis Miguel Escobar](https://github.com/luismescobarf) <sub>&#64;luismescobarf</sub> | **114** | 28 | <sub>Pereira, Risaralda, Colombia</sub> |
+| 257 | [Diego Romero](https://github.com/dev-loup) <sub>&#64;dev-loup</sub> | **114** | 25 | <sub>Bogotá</sub> |
+| 258 | [Paolo Mancini](https://github.com/PaoloManciniV) <sub>&#64;PaoloManciniV</sub> | **114** | 18 | <sub>Barranquilla</sub> |
 | 259 | [Gaspacho25](https://github.com/merlinepedra25) <sub>&#64;merlinepedra25</sub> | **113** | 989 | <sub>Colombia</sub> |
 | 260 | [Andres Gomez Casanova](https://github.com/angoca) <sub>&#64;angoca</sub> | **113** | 80 | <sub>Bogota, Colombia</sub> |
 | 261 | [Marian Villa](https://github.com/marianvilla) <sub>&#64;marianvilla</sub> | **113** | 51 | <sub>Medellín</sub> |
@@ -1038,17 +1038,17 @@
 | 396 | [Andrés Pérez](https://github.com/Oxyrus) <sub>&#64;Oxyrus</sub> | **81** | 11 | <sub>Colombia</sub> |
 | 397 | [Pablo Andrés Dorado Suárez](https://github.com/pandres95) <sub>&#64;pandres95</sub> | **80** | 115 | <sub>Bogotá, Colombia</sub> |
 | 398 | [Andres Rojas](https://github.com/Rojas-Andres) <sub>&#64;Rojas-Andres</sub> | **80** | 88 | <sub>Colombia</sub> |
-| 399 | [Jarrison Cano](https://github.com/jarrisondev) <sub>&#64;jarrisondev</sub> | **80** | 62 | <sub>Medellín, Colombia</sub> |
-| 400 | [Andres Agudelo Guzman](https://github.com/anagudelogu) <sub>&#64;anagudelogu</sub> | **80** | 51 | <sub>Medellin, Colombia</sub> |
-| 401 | [Jhoan Oswaldo Ome Vega](https://github.com/Oswe-gif) <sub>&#64;Oswe-gif</sub> | **80** | 46 | <sub>Bogotá, Colombia</sub> |
-| 402 | [Julián D. Arias-Londoño](https://github.com/jdariasl) <sub>&#64;jdariasl</sub> | **80** | 43 | <sub>Medellín, Colombia.</sub> |
-| 403 | [Francisco J. Camacho](https://github.com/pachocamacho1990) <sub>&#64;pachocamacho1990</sub> | **80** | 17 | <sub>Bogota, Colombia</sub> |
-| 404 | [Steven Medina](https://github.com/StevenMedina) <sub>&#64;StevenMedina</sub> | **80** | 12 | <sub>Bogotá, Colombia</sub> |
-| 405 | [Andres Aya](https://github.com/andresayac) <sub>&#64;andresayac</sub> | **79** | 109 | <sub>Colombia</sub> |
-| 406 | [Edwar Baron](https://github.com/ebar0n) <sub>&#64;ebar0n</sub> | **79** | 102 | <sub>Colombia</sub> |
-| 407 | [Rafael Laverde](https://github.com/rlaverde) <sub>&#64;rlaverde</sub> | **79** | 33 | <sub>Colombia</sub> |
-| 408 | [LeoRamirez](https://github.com/LeoRToro) <sub>&#64;LeoRToro</sub> | **79** | 15 | <sub>Pereira, Colombia</sub> |
-| 409 | [S3TO](https://github.com/setohe0909) <sub>&#64;setohe0909</sub> | **78** | 151 | <sub>Colombia</sub> |
+| 399 | [Andres Agudelo Guzman](https://github.com/anagudelogu) <sub>&#64;anagudelogu</sub> | **80** | 51 | <sub>Medellin, Colombia</sub> |
+| 400 | [Jhoan Oswaldo Ome Vega](https://github.com/Oswe-gif) <sub>&#64;Oswe-gif</sub> | **80** | 46 | <sub>Bogotá, Colombia</sub> |
+| 401 | [Julián D. Arias-Londoño](https://github.com/jdariasl) <sub>&#64;jdariasl</sub> | **80** | 43 | <sub>Medellín, Colombia.</sub> |
+| 402 | [Francisco J. Camacho](https://github.com/pachocamacho1990) <sub>&#64;pachocamacho1990</sub> | **80** | 17 | <sub>Bogota, Colombia</sub> |
+| 403 | [Steven Medina](https://github.com/StevenMedina) <sub>&#64;StevenMedina</sub> | **80** | 12 | <sub>Bogotá, Colombia</sub> |
+| 404 | [Andres Aya](https://github.com/andresayac) <sub>&#64;andresayac</sub> | **79** | 109 | <sub>Colombia</sub> |
+| 405 | [Edwar Baron](https://github.com/ebar0n) <sub>&#64;ebar0n</sub> | **79** | 102 | <sub>Colombia</sub> |
+| 406 | [Rafael Laverde](https://github.com/rlaverde) <sub>&#64;rlaverde</sub> | **79** | 33 | <sub>Colombia</sub> |
+| 407 | [LeoRamirez](https://github.com/LeoRToro) <sub>&#64;LeoRToro</sub> | **79** | 15 | <sub>Pereira, Colombia</sub> |
+| 408 | [S3TO](https://github.com/setohe0909) <sub>&#64;setohe0909</sub> | **78** | 151 | <sub>Colombia</sub> |
+| 409 | [Jarrison Cano](https://github.com/jarrisondev) <sub>&#64;jarrisondev</sub> | **78** | 62 | <sub>Medellín, Colombia</sub> |
 | 410 | [Genevieve L&#39;Esperance](https://github.com/genevieve) <sub>&#64;genevieve</sub> | **78** | 44 | <sub>Cali</sub> |
 | 411 | [Natalia Vera Duran](https://github.com/Naveduran) <sub>&#64;Naveduran</sub> | **78** | 37 | <sub>Colombia</sub> |
 | 412 | [natagr23](https://github.com/natagr23) <sub>&#64;natagr23</sub> | **78** | 23 | <sub>Bogotá, Colombia</sub> |

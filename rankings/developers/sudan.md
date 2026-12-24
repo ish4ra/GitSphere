@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 552</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 553</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -101,17 +101,17 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/oovaa"><img src="https://avatars.githubusercontent.com/u/103980029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oovaa"><b>Omar</b></a><br><sub>&#64;oovaa</sub></td>
+<td><a href="https://github.com/Tayeb-Ali"><img src="https://avatars.githubusercontent.com/u/9208109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tayeb-Ali"><b>Dr.ELTAYEB</b></a><br><sub>&#64;Tayeb-Ali</sub></td>
 <td align="right"><b>114</b></td>
-<td align="right">80</td>
-<td><sub>Sudan</sub></td>
+<td align="right">41</td>
+<td><sub>Khartoum, Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Tayeb-Ali"><img src="https://avatars.githubusercontent.com/u/9208109?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tayeb-Ali"><b>Dr.ELTAYEB</b></a><br><sub>&#64;Tayeb-Ali</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">58</td>
-<td><sub>Khartoum, Sudan</sub></td>
+<td><a href="https://github.com/oovaa"><img src="https://avatars.githubusercontent.com/u/103980029?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oovaa"><b>Omar</b></a><br><sub>&#64;oovaa</sub></td>
+<td align="right"><b>113</b></td>
+<td align="right">80</td>
+<td><sub>Sudan</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>

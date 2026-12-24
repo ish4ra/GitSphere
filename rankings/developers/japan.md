@@ -578,7 +578,7 @@
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/twada"><img src="https://avatars.githubusercontent.com/u/19881?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/twada"><b>Takuto Wada</b></a><br><sub>&#64;twada</sub></td>
-<td align="right"><b>1,404</b></td>
+<td align="right"><b>1,403</b></td>
 <td align="right">56</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/pseudoyu"><img src="https://avatars.githubusercontent.com/u/69753389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pseudoyu"><b>pseudoyu</b></a><br><sub>&#64;pseudoyu</sub></td>
-<td align="right"><b>1,343</b></td>
+<td align="right"><b>1,344</b></td>
 <td align="right">70</td>
 <td><sub>Tokyo, Japan</sub></td>
 </tr>
@@ -753,7 +753,7 @@
 | 119 | [Hiroshi Kimura](https://github.com/muukii) <sub>&#64;muukii</sub> | **1,086** | 323 | <sub>Tokyo, Japan</sub> |
 | 120 | [Robert Johansson](https://github.com/jrjohansson) <sub>&#64;jrjohansson</sub> | **1,084** | 28 | <sub>Tokyo</sub> |
 | 121 | [Jason Yu](https://github.com/Becavalier) <sub>&#64;Becavalier</sub> | **1,075** | 111 | <sub>Japan, Tokyo</sub> |
-| 122 | [Tokuhiro Matsuno](https://github.com/tokuhirom) <sub>&#64;tokuhirom</sub> | **1,053** | 945 | <sub>Tokyo, Japan</sub> |
+| 122 | [Tokuhiro Matsuno](https://github.com/tokuhirom) <sub>&#64;tokuhirom</sub> | **1,055** | 945 | <sub>Tokyo, Japan</sub> |
 | 123 | [komavideo](https://github.com/komavideo) <sub>&#64;komavideo</sub> | **1,049** | 159 | <sub>Japan</sub> |
 | 124 | [Nobuyoshi Nakada](https://github.com/nobu) <sub>&#64;nobu</sub> | **1,044** | 201 | <sub>Kanuma, Tochigi, Japan</sub> |
 | 125 | [Raphaël Benitte](https://github.com/plouc) <sub>&#64;plouc</sub> | **1,042** | 101 | <sub>Tokyo</sub> |
@@ -777,7 +777,7 @@
 | 143 | [Shinya Kato](https://github.com/myConsciousness) <sub>&#64;myConsciousness</sub> | **960** | 48 | <sub>Japan</sub> |
 | 144 | [Lyche](https://github.com/Lyche6666) <sub>&#64;Lyche6666</sub> | **958** | 93 | <sub>Tokyo</sub> |
 | 145 | [Sora Morimoto](https://github.com/smorimoto) <sub>&#64;smorimoto</sub> | **957** | 402 | <sub>Tokyo, Japan</sub> |
-| 146 | [ソ瑠璃(soruly)](https://github.com/soruly) <sub>&#64;soruly</sub> | **947** | 54 | <sub>東京</sub> |
+| 146 | [ソ瑠璃(soruly)](https://github.com/soruly) <sub>&#64;soruly</sub> | **948** | 54 | <sub>東京</sub> |
 | 147 | [typcn](https://github.com/typcn) <sub>&#64;typcn</sub> | **946** | 55 | <sub>Kyoto</sub> |
 | 148 | [Seiya Nuta](https://github.com/nuta) <sub>&#64;nuta</sub> | **942** | 15 | <sub>Tokyo, Japan</sub> |
 | 149 | [lestrrat](https://github.com/lestrrat) <sub>&#64;lestrrat</sub> | **930** | 86 | <sub>Tokyo, Japan</sub> |

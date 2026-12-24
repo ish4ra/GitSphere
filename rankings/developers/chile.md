@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 993</sub></a> |
+| <a href="../chile.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/chile.md">🔥<br><sub>Contributors</sub><br><sub>🟡 995</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -500,17 +500,17 @@
 </tr>
 <tr>
 <td align="right">69</td>
+<td><a href="https://github.com/DerSarco"><img src="https://avatars.githubusercontent.com/u/64336008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerSarco"><b>Carlos Muñoz</b></a><br><sub>&#64;DerSarco</sub></td>
+<td align="right"><b>196</b></td>
+<td align="right">61</td>
+<td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">70</td>
 <td><a href="https://github.com/aamatte"><img src="https://avatars.githubusercontent.com/u/7615277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aamatte"><b>Andrés Matte</b></a><br><sub>&#64;aamatte</sub></td>
 <td align="right"><b>196</b></td>
 <td align="right">12</td>
 <td><sub>Santiago, Chile</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
-<td><a href="https://github.com/DerSarco"><img src="https://avatars.githubusercontent.com/u/64336008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DerSarco"><b>Carlos Muñoz</b></a><br><sub>&#64;DerSarco</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">61</td>
-<td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">71</td>
@@ -776,9 +776,9 @@
 | 142 | [Eliseo Ávila](https://github.com/Cheosphere) <sub>&#64;Cheosphere</sub> | **118** | 57 | <sub>Santiago, Chile</sub> |
 | 143 | [Alejandro Exequiel Hernández Lara](https://github.com/Alejandrehl) <sub>&#64;Alejandrehl</sub> | **116** | 196 | <sub>Santiago, Chile</sub> |
 | 144 | [José Daniel Conejeros](https://github.com/JDConejeros) <sub>&#64;JDConejeros</sub> | **116** | 129 | <sub>Santiago, Chile</sub> |
-| 145 | [Pamela Bustamante](https://github.com/pambus) <sub>&#64;pambus</sub> | **116** | 10 | <sub>Santiago, Chile</sub> |
-| 146 | [Mauricio Villa](https://github.com/heismauri) <sub>&#64;heismauri</sub> | **115** | 17 | <sub>Chile</sub> |
-| 147 | [Fabián](https://github.com/Fabianko) <sub>&#64;Fabianko</sub> | **114** | 39 | <sub>Santiago, Chile</sub> |
+| 145 | [Mauricio Villa](https://github.com/heismauri) <sub>&#64;heismauri</sub> | **115** | 17 | <sub>Chile</sub> |
+| 146 | [Fabián](https://github.com/Fabianko) <sub>&#64;Fabianko</sub> | **114** | 39 | <sub>Santiago, Chile</sub> |
+| 147 | [Pamela Bustamante](https://github.com/pambus) <sub>&#64;pambus</sub> | **114** | 10 | <sub>Santiago, Chile</sub> |
 | 148 | [Eduardo Díaz](https://github.com/lnds) <sub>&#64;lnds</sub> | **113** | 204 | <sub>Santiago, Chile</sub> |
 | 149 | [Felipe Esteban Alejandro Kessi Bustos](https://github.com/Kessillox) <sub>&#64;Kessillox</sub> | **113** | 70 | <sub>Talcahuano, Chile</sub> |
 | 150 | [Luna](https://github.com/eepymoonshine) <sub>&#64;eepymoonshine</sub> | **113** | 16 | <sub>Chile</sub> |

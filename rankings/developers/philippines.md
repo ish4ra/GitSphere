@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/macalinao"><img src="https://avatars.githubusercontent.com/u/401263?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/macalinao"><b>Ian Macalinao</b></a><br><sub>&#64;macalinao</sub></td>
-<td align="right"><b>791</b></td>
+<td align="right"><b>790</b></td>
 <td align="right">487</td>
 <td><sub>Metro Manila, Philippines</sub></td>
 </tr>
@@ -908,17 +908,17 @@
 | 266 | [Vicente Bercasio II](https://github.com/meowfu0) <sub>&#64;meowfu0</sub> | **119** | 4 | <sub>Philippines</sub> |
 | 267 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **118** | 65 | <sub>Philippines</sub> |
 | 268 | [Renz Siguenza](https://github.com/enzox0) <sub>&#64;enzox0</sub> | **118** | 36 | <sub>Philippines</sub> |
-| 269 | [Marc Andres](https://github.com/mrcandrs) <sub>&#64;mrcandrs</sub> | **118** | 12 | <sub>Tarlac, Philippines</sub> |
-| 270 | [Jerhone](https://github.com/fjcamillo) <sub>&#64;fjcamillo</sub> | **117** | 72 | <sub>Manila, Philippines</sub> |
-| 271 | [Carlos Miguel (Cholo) Canonizado](https://github.com/cholocmc) <sub>&#64;cholocmc</sub> | **116** | 11 | <sub>Philippines</sub> |
-| 272 | [Donutellcode](https://github.com/justyne08) <sub>&#64;justyne08</sub> | **116** | 6 | <sub>Philippines</sub> |
+| 269 | [Marc Andres](https://github.com/mrcandrs) <sub>&#64;mrcandrs</sub> | **116** | 12 | <sub>Tarlac, Philippines</sub> |
+| 270 | [Carlos Miguel (Cholo) Canonizado](https://github.com/cholocmc) <sub>&#64;cholocmc</sub> | **116** | 11 | <sub>Philippines</sub> |
+| 271 | [Al Asaad](https://github.com/alstat) <sub>&#64;alstat</sub> | **115** | 128 | <sub>Parañaque City, Philippines</sub> |
+| 272 | [Jerhone](https://github.com/fjcamillo) <sub>&#64;fjcamillo</sub> | **115** | 72 | <sub>Manila, Philippines</sub> |
 | 273 | [Jehu](https://github.com/j-casimiro) <sub>&#64;j-casimiro</sub> | **115** | 31 | <sub>Philippines</sub> |
-| 274 | [Stalingrad Dollosa](https://github.com/stalzkie) <sub>&#64;stalzkie</sub> | **115** | 28 | <sub>Philippines</sub> |
-| 275 | [Santos](https://github.com/osakuragi) <sub>&#64;osakuragi</sub> | **115** | 0 | <sub>Oracle Redbull Racing / Real Ma…</sub> |
-| 276 | [Al Asaad](https://github.com/alstat) <sub>&#64;alstat</sub> | **114** | 128 | <sub>Parañaque City, Philippines</sub> |
-| 277 | [John Lemar Gonzales](https://github.com/CyberSphinxxx) <sub>&#64;CyberSphinxxx</sub> | **113** | 203 | <sub>Philippines</sub> |
-| 278 | [Wilson Abad](https://github.com/skieabad) <sub>&#64;skieabad</sub> | **113** | 33 | <sub>Davao City, Philippines</sub> |
-| 279 | [Kenneth](https://github.com/brewed-ops) <sub>&#64;brewed-ops</sub> | **113** | 11 | <sub>Philippines</sub> |
+| 274 | [Santos](https://github.com/osakuragi) <sub>&#64;osakuragi</sub> | **115** | 0 | <sub>Oracle Redbull Racing / Real Ma…</sub> |
+| 275 | [John Lemar Gonzales](https://github.com/CyberSphinxxx) <sub>&#64;CyberSphinxxx</sub> | **113** | 203 | <sub>Philippines</sub> |
+| 276 | [Wilson Abad](https://github.com/skieabad) <sub>&#64;skieabad</sub> | **113** | 33 | <sub>Davao City, Philippines</sub> |
+| 277 | [Stalingrad Dollosa](https://github.com/stalzkie) <sub>&#64;stalzkie</sub> | **113** | 28 | <sub>Philippines</sub> |
+| 278 | [Kenneth](https://github.com/brewed-ops) <sub>&#64;brewed-ops</sub> | **113** | 11 | <sub>Philippines</sub> |
+| 279 | [Donutellcode](https://github.com/justyne08) <sub>&#64;justyne08</sub> | **113** | 6 | <sub>Philippines</sub> |
 | 280 | [Cristian Dave Ordoñez](https://github.com/0-iQpy) <sub>&#64;0-iQpy</sub> | **112** | 17 | <sub>PHILIPPINES</sub> |
 | 281 | [Radamanthus Batnag](https://github.com/radamanthus) <sub>&#64;radamanthus</sub> | **111** | 102 | <sub>Philippines</sub> |
 | 282 | [Joenel Sevellejo](https://github.com/Tobikun11-Arch) <sub>&#64;Tobikun11-Arch</sub> | **111** | 75 | <sub>Cavite, Philippines</sub> |
@@ -1573,58 +1573,58 @@
 | 915 | [Xav](https://github.com/Marc-Xavier) <sub>&#64;Marc-Xavier</sub> | **41** | 1 | <sub>Mandaue City, Cebu, Philippines</sub> |
 | 916 | [⦅˚̣̣̣། 📜 𝕜єเɾα 𓈒](https://github.com/radarkeira) <sub>&#64;radarkeira</sub> | **41** | 1 | <sub>Philippines</sub> |
 | 917 | [Danny Francisco](https://github.com/dcfrancisco) <sub>&#64;dcfrancisco</sub> | **40** | 441 | <sub>Philippines</sub> |
-| 918 | [Michael Lu](https://github.com/mykelu) <sub>&#64;mykelu</sub> | **40** | 120 | <sub>Makati City, Philippines</sub> |
-| 919 | [Ken Vilar](https://github.com/kenvilar) <sub>&#64;kenvilar</sub> | **40** | 107 | <sub>Philippines</sub> |
-| 920 | [Leivince John Marte](https://github.com/devinceble) <sub>&#64;devinceble</sub> | **40** | 105 | <sub>Philippines</sub> |
-| 921 | [Ben Borla](https://github.com/benborla) <sub>&#64;benborla</sub> | **40** | 94 | <sub>Philippines</sub> |
-| 922 | [Matthew Enarle](https://github.com/mattenarle10) <sub>&#64;mattenarle10</sub> | **40** | 88 | <sub>Philippines</sub> |
-| 923 | [Arnel Labarda](https://github.com/aqlx86) <sub>&#64;aqlx86</sub> | **40** | 82 | <sub>Philippines</sub> |
-| 924 | [Kit Harvey](https://github.com/kitharvey) <sub>&#64;kitharvey</sub> | **40** | 61 | <sub>Somewhere in the Philippines</sub> |
-| 925 | [rufy](https://github.com/rufdev) <sub>&#64;rufdev</sub> | **40** | 56 | <sub>Sumpong, Bukidnon, Philippines,…</sub> |
-| 926 | [Rexon A. De los Reyes](https://github.com/xrexonx) <sub>&#64;xrexonx</sub> | **40** | 55 | <sub>Cebu, Philippines</sub> |
-| 927 | [Antoine Ross](https://github.com/antoineross) <sub>&#64;antoineross</sub> | **40** | 52 | <sub>Philippines</sub> |
-| 928 | [Nathan Andres](https://github.com/Ethea2) <sub>&#64;Ethea2</sub> | **40** | 52 | <sub>Manila, Philippines</sub> |
-| 929 | [Erickson Dela Cruz](https://github.com/Ye1enaaa) <sub>&#64;Ye1enaaa</sub> | **40** | 45 | <sub>Philippines</sub> |
-| 930 | [Marc A C.](https://github.com/marc-acm) <sub>&#64;marc-acm</sub> | **40** | 42 | <sub>Quezon City, Philippines</sub> |
-| 931 | [Michael Antoni](https://github.com/m-antoni) <sub>&#64;m-antoni</sub> | **40** | 31 | <sub>Philippines</sub> |
-| 932 | [albert pamonag](https://github.com/albertp16) <sub>&#64;albertp16</sub> | **40** | 21 | <sub>Philippines</sub> |
-| 933 | [Jaypax Ginete](https://github.com/killertilapia) <sub>&#64;killertilapia</sub> | **40** | 21 | <sub>Philippines</sub> |
-| 934 | [Menchie](https://github.com/menchb) <sub>&#64;menchb</sub> | **40** | 21 | <sub>Albay, Philippines</sub> |
-| 935 | [Ed Patrick Tan](https://github.com/patpatpatpatpat) <sub>&#64;patpatpatpatpat</sub> | **40** | 21 | <sub>Philippines, Davao</sub> |
-| 936 | [Beatriz Rivera](https://github.com/tris-rivers) <sub>&#64;tris-rivers</sub> | **40** | 19 | <sub>Manila, Philippines</sub> |
-| 937 | [Joshua Manuel Camacho](https://github.com/SchneizelCodes) <sub>&#64;SchneizelCodes</sub> | **40** | 18 | <sub>Caloocan City, Philippines</sub> |
-| 938 | [JD](https://github.com/Duavs) <sub>&#64;Duavs</sub> | **40** | 15 | <sub>Philippines</sub> |
-| 939 | [Miguel Robles](https://github.com/MiguelRobles7) <sub>&#64;MiguelRobles7</sub> | **40** | 10 | <sub>Philippines</sub> |
-| 940 | [Arvie Delgado](https://github.com/arviedelgado) <sub>&#64;arviedelgado</sub> | **40** | 9 | <sub>Philippines</sub> |
-| 941 | [Vilma Fulitod(marqueeseN)](https://github.com/NirvanaNimbusa) <sub>&#64;NirvanaNimbusa</sub> | **39** | 2,957 | <sub>Philippines</sub> |
-| 942 | [Jay Amorin](https://github.com/jayamorin) <sub>&#64;jayamorin</sub> | **39** | 148 | <sub>Dumaguete City, Philippines</sub> |
-| 943 | [Kenn Costales](https://github.com/kennyfrc) <sub>&#64;kennyfrc</sub> | **39** | 144 | <sub>Manila, Philippines</sub> |
-| 944 | [Francis Eugene Casibu](https://github.com/fcasibu) <sub>&#64;fcasibu</sub> | **39** | 106 | <sub>Manila, Philippines</sub> |
-| 945 | [Genesis Gabiola](https://github.com/gbgabiola) <sub>&#64;gbgabiola</sub> | **39** | 87 | <sub>Philippines</sub> |
-| 946 | [Vince JV](https://github.com/vincejv) <sub>&#64;vincejv</sub> | **39** | 75 | <sub>Philippines</sub> |
-| 947 | [Leander Lubguban](https://github.com/y4nder) <sub>&#64;y4nder</sub> | **39** | 74 | <sub>Cebu, Philippines</sub> |
-| 948 | [Justine Clemente](https://github.com/JstnClmnt) <sub>&#64;JstnClmnt</sub> | **39** | 64 | <sub>Philippines</sub> |
-| 949 | [Raven](https://github.com/coderaven) <sub>&#64;coderaven</sub> | **39** | 62 | <sub>Philippines</sub> |
-| 950 | [jade](https://github.com/hyoaru) <sub>&#64;hyoaru</sub> | **39** | 62 | <sub>Philippines</sub> |
-| 951 | [Jhommuel Pastoral](https://github.com/JhommuelPastoral) <sub>&#64;JhommuelPastoral</sub> | **39** | 59 | <sub>Philippines, Davao City, Davao…</sub> |
-| 952 | [genmancoder](https://github.com/genmancoder) <sub>&#64;genmancoder</sub> | **39** | 54 | <sub>Philippines</sub> |
-| 953 | [Jhane Rose Sadicon](https://github.com/jhanerose) <sub>&#64;jhanerose</sub> | **39** | 53 | <sub>Philippines</sub> |
-| 954 | [7\](https://github.com/Franciss-prog) <sub>&#64;Franciss-prog</sub> | **39** | 50 | <sub>Philippines</sub> |
-| 955 | [kervin](https://github.com/userkace) <sub>&#64;userkace</sub> | **39** | 47 | <sub>Olongapo City, Philippines</sub> |
-| 956 | [Melbourne Baldove](https://github.com/melbaldove) <sub>&#64;melbaldove</sub> | **39** | 43 | <sub>Baguio City, Philippines</sub> |
-| 957 | [Jhonas Palad](https://github.com/jhonas-palad) <sub>&#64;jhonas-palad</sub> | **39** | 37 | <sub>Philippines</sub> |
-| 958 | [Tim Duhaylungsod](https://github.com/timominous) <sub>&#64;timominous</sub> | **39** | 34 | <sub>Davao City, Philippines</sub> |
-| 959 | [Carlos Tabangay](https://github.com/RedDotz20) <sub>&#64;RedDotz20</sub> | **39** | 33 | <sub>Laguna, Philippines</sub> |
-| 960 | [Clarence Andaya](https://github.com/Clrkz) <sub>&#64;Clrkz</sub> | **39** | 30 | <sub>Philippines</sub> |
-| 961 | [Allen](https://github.com/codeweb-dev) <sub>&#64;codeweb-dev</sub> | **39** | 29 | <sub>Cavite, Philippines</sub> |
-| 962 | [Jrom Estiller](https://github.com/jromest) <sub>&#64;jromest</sub> | **39** | 29 | <sub>Philippines</sub> |
-| 963 | [Kean Jieden Villaflor](https://github.com/Keeeyaan) <sub>&#64;Keeeyaan</sub> | **39** | 26 | <sub>Philippines</sub> |
-| 964 | [Julieta Sayco](https://github.com/Jiya398) <sub>&#64;Jiya398</sub> | **39** | 20 | <sub>Philippines</sub> |
-| 965 | [Mark Gabrielle Cay](https://github.com/MarkCay) <sub>&#64;MarkCay</sub> | **39** | 16 | <sub>Palawan, Philippines</sub> |
-| 966 | [Francis Tin-ao](https://github.com/francistinao) <sub>&#64;francistinao</sub> | **39** | 13 | <sub>Philippines</sub> |
-| 967 | [PinoyWH1Z](https://github.com/PinoyWH1Z) <sub>&#64;PinoyWH1Z</sub> | **39** | 12 | <sub>Makati City, Philippines</sub> |
-| 968 | [John Paul Birol](https://github.com/johnpaulbirol) <sub>&#64;johnpaulbirol</sub> | **39** | 10 | <sub>Manila, Philippines</sub> |
-| 969 | [Kyle Brandon Sioson](https://github.com/Kyliekyler) <sub>&#64;Kyliekyler</sub> | **39** | 10 | <sub>Philippines</sub> |
+| 918 | [Ken Vilar](https://github.com/kenvilar) <sub>&#64;kenvilar</sub> | **40** | 107 | <sub>Philippines</sub> |
+| 919 | [Leivince John Marte](https://github.com/devinceble) <sub>&#64;devinceble</sub> | **40** | 105 | <sub>Philippines</sub> |
+| 920 | [Ben Borla](https://github.com/benborla) <sub>&#64;benborla</sub> | **40** | 94 | <sub>Philippines</sub> |
+| 921 | [Matthew Enarle](https://github.com/mattenarle10) <sub>&#64;mattenarle10</sub> | **40** | 88 | <sub>Philippines</sub> |
+| 922 | [Arnel Labarda](https://github.com/aqlx86) <sub>&#64;aqlx86</sub> | **40** | 82 | <sub>Philippines</sub> |
+| 923 | [Kit Harvey](https://github.com/kitharvey) <sub>&#64;kitharvey</sub> | **40** | 61 | <sub>Somewhere in the Philippines</sub> |
+| 924 | [rufy](https://github.com/rufdev) <sub>&#64;rufdev</sub> | **40** | 56 | <sub>Sumpong, Bukidnon, Philippines,…</sub> |
+| 925 | [Rexon A. De los Reyes](https://github.com/xrexonx) <sub>&#64;xrexonx</sub> | **40** | 55 | <sub>Cebu, Philippines</sub> |
+| 926 | [Antoine Ross](https://github.com/antoineross) <sub>&#64;antoineross</sub> | **40** | 52 | <sub>Philippines</sub> |
+| 927 | [Nathan Andres](https://github.com/Ethea2) <sub>&#64;Ethea2</sub> | **40** | 52 | <sub>Manila, Philippines</sub> |
+| 928 | [Erickson Dela Cruz](https://github.com/Ye1enaaa) <sub>&#64;Ye1enaaa</sub> | **40** | 45 | <sub>Philippines</sub> |
+| 929 | [Marc A C.](https://github.com/marc-acm) <sub>&#64;marc-acm</sub> | **40** | 42 | <sub>Quezon City, Philippines</sub> |
+| 930 | [Michael Antoni](https://github.com/m-antoni) <sub>&#64;m-antoni</sub> | **40** | 31 | <sub>Philippines</sub> |
+| 931 | [albert pamonag](https://github.com/albertp16) <sub>&#64;albertp16</sub> | **40** | 21 | <sub>Philippines</sub> |
+| 932 | [Jaypax Ginete](https://github.com/killertilapia) <sub>&#64;killertilapia</sub> | **40** | 21 | <sub>Philippines</sub> |
+| 933 | [Menchie](https://github.com/menchb) <sub>&#64;menchb</sub> | **40** | 21 | <sub>Albay, Philippines</sub> |
+| 934 | [Ed Patrick Tan](https://github.com/patpatpatpatpat) <sub>&#64;patpatpatpatpat</sub> | **40** | 21 | <sub>Philippines, Davao</sub> |
+| 935 | [Beatriz Rivera](https://github.com/tris-rivers) <sub>&#64;tris-rivers</sub> | **40** | 19 | <sub>Manila, Philippines</sub> |
+| 936 | [Joshua Manuel Camacho](https://github.com/SchneizelCodes) <sub>&#64;SchneizelCodes</sub> | **40** | 18 | <sub>Caloocan City, Philippines</sub> |
+| 937 | [JD](https://github.com/Duavs) <sub>&#64;Duavs</sub> | **40** | 15 | <sub>Philippines</sub> |
+| 938 | [Miguel Robles](https://github.com/MiguelRobles7) <sub>&#64;MiguelRobles7</sub> | **40** | 10 | <sub>Philippines</sub> |
+| 939 | [Arvie Delgado](https://github.com/arviedelgado) <sub>&#64;arviedelgado</sub> | **40** | 9 | <sub>Philippines</sub> |
+| 940 | [Vilma Fulitod(marqueeseN)](https://github.com/NirvanaNimbusa) <sub>&#64;NirvanaNimbusa</sub> | **39** | 2,957 | <sub>Philippines</sub> |
+| 941 | [Jay Amorin](https://github.com/jayamorin) <sub>&#64;jayamorin</sub> | **39** | 148 | <sub>Dumaguete City, Philippines</sub> |
+| 942 | [Kenn Costales](https://github.com/kennyfrc) <sub>&#64;kennyfrc</sub> | **39** | 144 | <sub>Manila, Philippines</sub> |
+| 943 | [Francis Eugene Casibu](https://github.com/fcasibu) <sub>&#64;fcasibu</sub> | **39** | 106 | <sub>Manila, Philippines</sub> |
+| 944 | [Genesis Gabiola](https://github.com/gbgabiola) <sub>&#64;gbgabiola</sub> | **39** | 87 | <sub>Philippines</sub> |
+| 945 | [Vince JV](https://github.com/vincejv) <sub>&#64;vincejv</sub> | **39** | 75 | <sub>Philippines</sub> |
+| 946 | [Leander Lubguban](https://github.com/y4nder) <sub>&#64;y4nder</sub> | **39** | 74 | <sub>Cebu, Philippines</sub> |
+| 947 | [Justine Clemente](https://github.com/JstnClmnt) <sub>&#64;JstnClmnt</sub> | **39** | 64 | <sub>Philippines</sub> |
+| 948 | [Raven](https://github.com/coderaven) <sub>&#64;coderaven</sub> | **39** | 62 | <sub>Philippines</sub> |
+| 949 | [jade](https://github.com/hyoaru) <sub>&#64;hyoaru</sub> | **39** | 62 | <sub>Philippines</sub> |
+| 950 | [Jhommuel Pastoral](https://github.com/JhommuelPastoral) <sub>&#64;JhommuelPastoral</sub> | **39** | 59 | <sub>Philippines, Davao City, Davao…</sub> |
+| 951 | [genmancoder](https://github.com/genmancoder) <sub>&#64;genmancoder</sub> | **39** | 54 | <sub>Philippines</sub> |
+| 952 | [Jhane Rose Sadicon](https://github.com/jhanerose) <sub>&#64;jhanerose</sub> | **39** | 53 | <sub>Philippines</sub> |
+| 953 | [7\](https://github.com/Franciss-prog) <sub>&#64;Franciss-prog</sub> | **39** | 50 | <sub>Philippines</sub> |
+| 954 | [kervin](https://github.com/userkace) <sub>&#64;userkace</sub> | **39** | 47 | <sub>Olongapo City, Philippines</sub> |
+| 955 | [Melbourne Baldove](https://github.com/melbaldove) <sub>&#64;melbaldove</sub> | **39** | 43 | <sub>Baguio City, Philippines</sub> |
+| 956 | [Jhonas Palad](https://github.com/jhonas-palad) <sub>&#64;jhonas-palad</sub> | **39** | 37 | <sub>Philippines</sub> |
+| 957 | [Tim Duhaylungsod](https://github.com/timominous) <sub>&#64;timominous</sub> | **39** | 34 | <sub>Davao City, Philippines</sub> |
+| 958 | [Carlos Tabangay](https://github.com/RedDotz20) <sub>&#64;RedDotz20</sub> | **39** | 33 | <sub>Laguna, Philippines</sub> |
+| 959 | [Clarence Andaya](https://github.com/Clrkz) <sub>&#64;Clrkz</sub> | **39** | 30 | <sub>Philippines</sub> |
+| 960 | [Allen](https://github.com/codeweb-dev) <sub>&#64;codeweb-dev</sub> | **39** | 29 | <sub>Cavite, Philippines</sub> |
+| 961 | [Jrom Estiller](https://github.com/jromest) <sub>&#64;jromest</sub> | **39** | 29 | <sub>Philippines</sub> |
+| 962 | [Kean Jieden Villaflor](https://github.com/Keeeyaan) <sub>&#64;Keeeyaan</sub> | **39** | 26 | <sub>Philippines</sub> |
+| 963 | [Julieta Sayco](https://github.com/Jiya398) <sub>&#64;Jiya398</sub> | **39** | 20 | <sub>Philippines</sub> |
+| 964 | [Mark Gabrielle Cay](https://github.com/MarkCay) <sub>&#64;MarkCay</sub> | **39** | 16 | <sub>Palawan, Philippines</sub> |
+| 965 | [Francis Tin-ao](https://github.com/francistinao) <sub>&#64;francistinao</sub> | **39** | 13 | <sub>Philippines</sub> |
+| 966 | [PinoyWH1Z](https://github.com/PinoyWH1Z) <sub>&#64;PinoyWH1Z</sub> | **39** | 12 | <sub>Makati City, Philippines</sub> |
+| 967 | [John Paul Birol](https://github.com/johnpaulbirol) <sub>&#64;johnpaulbirol</sub> | **39** | 10 | <sub>Manila, Philippines</sub> |
+| 968 | [Kyle Brandon Sioson](https://github.com/Kyliekyler) <sub>&#64;Kyliekyler</sub> | **39** | 10 | <sub>Philippines</sub> |
+| 969 | [Michael Lu](https://github.com/mykelu) <sub>&#64;mykelu</sub> | **38** | 120 | <sub>Makati City, Philippines</sub> |
 | 970 | [Stephen Cefali](https://github.com/scefali) <sub>&#64;scefali</sub> | **38** | 110 | <sub>Philippines</sub> |
 | 971 | [Roald Umandal](https://github.com/umandalroald) <sub>&#64;umandalroald</sub> | **38** | 102 | <sub>Philippines</sub> |
 | 972 | [emil](https://github.com/jjspscl) <sub>&#64;jjspscl</sub> | **38** | 74 | <sub>Philippines</sub> |

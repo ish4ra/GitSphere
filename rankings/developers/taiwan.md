@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/vinta"><img src="https://avatars.githubusercontent.com/u/652070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinta"><b>Vinta Chen</b></a><br><sub>&#64;vinta</sub></td>
-<td align="right"><b>10,001</b></td>
+<td align="right"><b>10,004</b></td>
 <td align="right">29</td>
 <td><sub>Taiwan</sub></td>
 </tr>
@@ -809,8 +809,8 @@
 | 175 | [Sunnyweng](https://github.com/Zenobia000) <sub>&#64;Zenobia000</sub> | **326** | 131 | <sub>Taiwan, Taipei</sub> |
 | 176 | [Chih-Hsuan Yen](https://github.com/yan12125) <sub>&#64;yan12125</sub> | **326** | 38 | <sub>Taipei, Taiwan</sub> |
 | 177 | [Yin-Chiuan Chen](https://github.com/leovincentseles) <sub>&#64;leovincentseles</sub> | **326** | 15 | <sub>Taipei, Taiwan (ROC)</sub> |
-| 178 | [Yao-Jen Kuo](https://github.com/yaojenkuo) <sub>&#64;yaojenkuo</sub> | **323** | 156 | <sub>Taipei, Taiwan</sub> |
-| 179 | [Dandelion Huang](https://github.com/dandedotdev) <sub>&#64;dandedotdev</sub> | **323** | 35 | <sub>Taipei, Taiwan</sub> |
+| 178 | [Dandelion Huang](https://github.com/dandedotdev) <sub>&#64;dandedotdev</sub> | **323** | 35 | <sub>Taipei, Taiwan</sub> |
+| 179 | [Yao-Jen Kuo](https://github.com/yaojenkuo) <sub>&#64;yaojenkuo</sub> | **322** | 156 | <sub>Taipei, Taiwan</sub> |
 | 180 | [Giancarlo Buomprisco](https://github.com/Gbuomprisco) <sub>&#64;Gbuomprisco</sub> | **322** | 62 | <sub>Taipei, Taiwan</sub> |
 | 181 | [Peter Lai](https://github.com/sc0Vu) <sub>&#64;sc0Vu</sub> | **321** | 325 | <sub>Taiwan</sub> |
 | 182 | [RuiSiang](https://github.com/RuiSiang) <sub>&#64;RuiSiang</sub> | **319** | 44 | <sub>Taipei, Taiwan</sub> |

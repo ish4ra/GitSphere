@@ -63,10 +63,10 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mreid-tt"><img src="https://avatars.githubusercontent.com/u/943378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mreid-tt"><b>Michael Reid</b></a><br><sub>&#64;mreid-tt · 10 followers</sub></td>
-<td align="right"><b>1,363</b></td>
-<td align="right">642</td>
-<td align="right">618</td>
-<td align="right">85</td>
+<td align="right"><b>1,389</b></td>
+<td align="right">655</td>
+<td align="right">627</td>
+<td align="right">90</td>
 <td align="right">15</td>
 </tr>
 <tr>
@@ -1179,7 +1179,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **2,410** | #1 |
-| 🥈 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **618** | #5 |
+| 🥈 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **627** | #5 |
 | 🥉 | [Osei Fortune](https://github.com/triniwiz) <sub>&#64;triniwiz</sub> | **588** | #2 |
 | 4 | [Andreas Røsdal](https://github.com/andreasrosdalw) <sub>&#64;andreasrosdalw</sub> | **150** | #27 |
 | 5 | [Moses](https://github.com/MosesXD) <sub>&#64;MosesXD</sub> | **111** | #18 |
@@ -1196,7 +1196,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **85** | #5 |
+| 🥇 | [Michael Reid](https://github.com/mreid-tt) <sub>&#64;mreid-tt</sub> | **90** | #5 |
 | 🥈 | [Aidan Pinard](https://github.com/jeiang) <sub>&#64;jeiang</sub> | **50** | #1 |
 | 🥉 | [Osei Fortune](https://github.com/triniwiz) <sub>&#64;triniwiz</sub> | **38** | #2 |
 | 4 | [Liann Maicoo](https://github.com/LiannMaicoo) <sub>&#64;LiannMaicoo</sub> | **33** | #46 |

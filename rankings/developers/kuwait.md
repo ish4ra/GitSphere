@@ -1082,7 +1082,7 @@
 | 440 | [Abdulaziz Alsheehah](https://github.com/alsheha88) <sub>&#64;alsheha88</sub> | **2** | 35 | <sub>Kuwait</sub> |
 | 441 | [Anas-Qasem](https://github.com/Anas-Qasem) <sub>&#64;Anas-Qasem</sub> | **2** | 35 | <sub>Kuwait</sub> |
 | 442 | [Saleh](https://github.com/IMNOTXS) <sub>&#64;IMNOTXS</sub> | **2** | 33 | <sub>kuwait</sub> |
-| 443 | [Alamenium](https://github.com/alamenium) <sub>&#64;alamenium</sub> | **2** | 28 | <sub>Kuwait</sub> |
+| 443 | [Alamenium](https://github.com/alamenium) <sub>&#64;alamenium</sub> | **2** | 29 | <sub>Kuwait</sub> |
 | 444 | [Murtaza Haveliwala](https://github.com/murtazahaveliwala) <sub>&#64;murtazahaveliwala</sub> | **2** | 28 | <sub>Kuwait</sub> |
 | 445 | [Eslam Talaat Abdelnaiem Mahmoud](https://github.com/eslamtalaat74) <sub>&#64;eslamtalaat74</sub> | **2** | 27 | <sub>Kuwait</sub> |
 | 446 | [Asem Abdelal](https://github.com/asemabdelall) <sub>&#64;asemabdelall</sub> | **2** | 25 | <sub>KUWAIT</sub> |
@@ -1592,9 +1592,9 @@
 | 934 | [agenthinkai](https://github.com/agenthinkai) <sub>&#64;agenthinkai</sub> | **0** | 32 | <sub>Kuwait</sub> |
 | 935 | [Rikashrazik](https://github.com/RikashRazik) <sub>&#64;RikashRazik</sub> | **0** | 30 | <sub>Kuwait</sub> |
 | 936 | [zeeshan](https://github.com/zeeshan-tufail) <sub>&#64;zeeshan-tufail</sub> | **0** | 30 | <sub>Kuwait</sub> |
-| 937 | [Najmuddin](https://github.com/npatwa) <sub>&#64;npatwa</sub> | **0** | 26 | <sub>Kuwait</sub> |
-| 938 | [Muhammad Arshad Khan](https://github.com/marshadkhan) <sub>&#64;marshadkhan</sub> | **0** | 25 | <sub>Kuwait</sub> |
-| 939 | [ahmed mohamed](https://github.com/noba2003) <sub>&#64;noba2003</sub> | **0** | 25 | <sub>kuwait</sub> |
+| 937 | [ahmed mohamed](https://github.com/noba2003) <sub>&#64;noba2003</sub> | **0** | 26 | <sub>kuwait</sub> |
+| 938 | [Najmuddin](https://github.com/npatwa) <sub>&#64;npatwa</sub> | **0** | 26 | <sub>Kuwait</sub> |
+| 939 | [Muhammad Arshad Khan](https://github.com/marshadkhan) <sub>&#64;marshadkhan</sub> | **0** | 25 | <sub>Kuwait</sub> |
 | 940 | [Shan Mohammad](https://github.com/shanmohammad88) <sub>&#64;shanmohammad88</sub> | **0** | 25 | <sub>Kuwait</sub> |
 | 941 | [Abhishek kumar](https://github.com/itsabhipro) <sub>&#64;itsabhipro</sub> | **0** | 24 | <sub>Kuwait</sub> |
 | 942 | [TAM](https://github.com/talmuha) <sub>&#64;talmuha</sub> | **0** | 24 | <sub>kuwait</sub> |

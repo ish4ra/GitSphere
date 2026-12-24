@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 863</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 865</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/ibrahima92"><img src="https://avatars.githubusercontent.com/u/32209399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibrahima92"><b>Ibrahima Ndaw</b></a><br><sub>&#64;ibrahima92</sub></td>
-<td align="right"><b>317</b></td>
+<td align="right"><b>318</b></td>
 <td align="right">42</td>
 <td><sub>Senegal</sub></td>
 </tr>
@@ -1209,8 +1209,8 @@
 | 559 | [Mohamed Sarr](https://github.com/Mohamed-Sarr) <sub>&#64;Mohamed-Sarr</sub> | **6** | 35 | <sub>Dakar,Senegal</sub> |
 | 560 | [Abdoul Aziz BA](https://github.com/aab595) <sub>&#64;aab595</sub> | **6** | 34 | <sub>Senegal</sub> |
 | 561 | [Youssouf BB](https://github.com/j2B237) <sub>&#64;j2B237</sub> | **6** | 33 | <sub>Dakar Senegal</sub> |
-| 562 | [Ishag](https://github.com/shag-limam) <sub>&#64;shag-limam</sub> | **6** | 32 | <sub>Dakar</sub> |
-| 563 | [Idriss Ahmad Abou Fakher Hamoud](https://github.com/Drisstein) <sub>&#64;Drisstein</sub> | **6** | 31 | <sub>Senegal</sub> |
+| 562 | [Idriss Ahmad Abou Fakher Hamoud](https://github.com/Drisstein) <sub>&#64;Drisstein</sub> | **6** | 32 | <sub>Senegal</sub> |
+| 563 | [Ishag](https://github.com/shag-limam) <sub>&#64;shag-limam</sub> | **6** | 32 | <sub>Dakar</sub> |
 | 564 | [ByFall Code](https://github.com/ByFallCode) <sub>&#64;ByFallCode</sub> | **6** | 30 | <sub>Dakar, Senegal</sub> |
 | 565 | [UN JOOP](https://github.com/DiopBassirou) <sub>&#64;DiopBassirou</sub> | **6** | 29 | <sub>Mbour</sub> |
 | 566 | [Babacar Mbengue](https://github.com/babacarMbengue12) <sub>&#64;babacarMbengue12</sub> | **6** | 28 | <sub>Dakar,Sénégal</sub> |

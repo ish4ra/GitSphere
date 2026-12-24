@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 679</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 680</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1260,9 +1260,9 @@
 | 610 | [Adem Bacaj](https://github.com/adembacajdev) <sub>&#64;adembacajdev</sub> | **2** | 15 | <sub>Pristina, Kosovo</sub> |
 | 611 | [Edon Morina](https://github.com/Edonmorina) <sub>&#64;Edonmorina</sub> | **2** | 15 | <sub>Peja, Kosovo</sub> |
 | 612 | [Tutoryx Academy](https://github.com/tutoryx-academy) <sub>&#64;tutoryx-academy</sub> | **2** | 15 | <sub>Lipjan, Kosovo</sub> |
-| 613 | [Argjenta Gashi](https://github.com/ArgjentaGashi) <sub>&#64;ArgjentaGashi</sub> | **2** | 13 | <sub>Prishtina, Kosovo</sub> |
-| 614 | [Enis Popovic](https://github.com/EnisPopoviq) <sub>&#64;EnisPopoviq</sub> | **2** | 13 | <sub>Kosovo, Pristina</sub> |
-| 615 | [Vullnet Jakupi](https://github.com/Vullnet02) <sub>&#64;Vullnet02</sub> | **2** | 13 | <sub>Kosovo/Mitrovice</sub> |
+| 613 | [Vullnet Jakupi](https://github.com/Vullnet02) <sub>&#64;Vullnet02</sub> | **2** | 14 | <sub>Kosovo/Mitrovice</sub> |
+| 614 | [Argjenta Gashi](https://github.com/ArgjentaGashi) <sub>&#64;ArgjentaGashi</sub> | **2** | 13 | <sub>Prishtina, Kosovo</sub> |
+| 615 | [Enis Popovic](https://github.com/EnisPopoviq) <sub>&#64;EnisPopoviq</sub> | **2** | 13 | <sub>Kosovo, Pristina</sub> |
 | 616 | [Labinot Kuka](https://github.com/labikuka) <sub>&#64;labikuka</sub> | **2** | 12 | <sub>Kosovo</sub> |
 | 617 | [Zgjim Topojani](https://github.com/pixelity2) <sub>&#64;pixelity2</sub> | **2** | 12 | <sub>Kosovo</sub> |
 | 618 | [Redon](https://github.com/ZelionP) <sub>&#64;ZelionP</sub> | **2** | 12 | <sub>Prishtine,Kosovo</sub> |

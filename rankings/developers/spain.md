@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mouredev"><img src="https://avatars.githubusercontent.com/u/17043402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouredev"><b>Brais Moure</b></a><br><sub>&#64;mouredev</sub></td>
-<td align="right"><b>38,352</b></td>
+<td align="right"><b>38,353</b></td>
 <td align="right">53</td>
 <td><sub>Building software with ♥ from Galicia (Spain) t…</sub></td>
 </tr>
@@ -1033,9 +1033,9 @@
 | 391 | [Xh4H](https://github.com/Xh4H) <sub>&#64;Xh4H</sub> | **279** | 85 | <sub>Basque Country</sub> |
 | 392 | [Alonso Torres](https://github.com/Alotor) <sub>&#64;Alotor</sub> | **279** | 80 | <sub>Madrid</sub> |
 | 393 | [Pavel Buchnev](https://github.com/butschster) <sub>&#64;butschster</sub> | **279** | 47 | <sub>Spain</sub> |
-| 394 | [Hectorete](https://github.com/rompelhd) <sub>&#64;rompelhd</sub> | **279** | 32 | <sub>Gijón</sub> |
-| 395 | [ⅠИ𐌔ⅠǤHŦ𐌔ΞΞҜƎƦ](https://github.com/tzayadet) <sub>&#64;tzayadet</sub> | **278** | 97 | <sub>Spain</sub> |
-| 396 | [Javier Olmedo](https://github.com/JavierOlmedo) <sub>&#64;JavierOlmedo</sub> | **278** | 43 | <sub>Illescas, Toledo, Spain</sub> |
+| 394 | [Javier Olmedo](https://github.com/JavierOlmedo) <sub>&#64;JavierOlmedo</sub> | **279** | 43 | <sub>Illescas, Toledo, Spain</sub> |
+| 395 | [Hectorete](https://github.com/rompelhd) <sub>&#64;rompelhd</sub> | **279** | 32 | <sub>Gijón</sub> |
+| 396 | [ⅠИ𐌔ⅠǤHŦ𐌔ΞΞҜƎƦ](https://github.com/tzayadet) <sub>&#64;tzayadet</sub> | **278** | 97 | <sub>Spain</sub> |
 | 397 | [Alejandro Cerezo](https://github.com/alce65) <sub>&#64;alce65</sub> | **277** | 188 | <sub>Madrid, Spain</sub> |
 | 398 | [Ibon Tolosana](https://github.com/hyperandroid) <sub>&#64;hyperandroid</sub> | **277** | 24 | <sub>Spain</sub> |
 | 399 | [PajaritoCantor](https://github.com/PajaritoCantor) <sub>&#64;PajaritoCantor</sub> | **277** | 15 | <sub>Madrid</sub> |

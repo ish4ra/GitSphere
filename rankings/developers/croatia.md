@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/adrianhajdin"><img src="https://avatars.githubusercontent.com/u/24898559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adrianhajdin"><b>Adrian Hajdin - JS Mastery</b></a><br><sub>&#64;adrianhajdin</sub></td>
-<td align="right"><b>37,583</b></td>
+<td align="right"><b>37,585</b></td>
 <td align="right">172</td>
 <td><sub>Croatia</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/niksy"><img src="https://avatars.githubusercontent.com/u/389286?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/niksy"><b>Ivan Nikolić</b></a><br><sub>&#64;niksy</sub></td>
-<td align="right"><b>116</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">293</td>
 <td><sub>Zagreb, Croatia</sub></td>
 </tr>
@@ -1151,7 +1151,7 @@
 | 501 | [matijakevic](https://github.com/matijakevic) <sub>&#64;matijakevic</sub> | **21** | 4 | <sub>Croatia</sub> |
 | 502 | [Ivan Vojvodić](https://github.com/Ivov1984) <sub>&#64;Ivov1984</sub> | **21** | 2 | <sub>Croatia</sub> |
 | 503 | [Antonio Basic](https://github.com/abasic) <sub>&#64;abasic</sub> | **21** | 0 | <sub>Split, Croatia</sub> |
-| 504 | [Neven Falica](https://github.com/elkarrde) <sub>&#64;elkarrde</sub> | **20** | 50 | <sub>Zagreb, Croatia</sub> |
+| 504 | [Neven Falica](https://github.com/elkarrde) <sub>&#64;elkarrde</sub> | **20** | 51 | <sub>Zagreb, Croatia</sub> |
 | 505 | [Marko Obrovac](https://github.com/d00rman) <sub>&#64;d00rman</sub> | **20** | 42 | <sub>Rovinj, Croatia</sub> |
 | 506 | [livanov93](https://github.com/livanov93) <sub>&#64;livanov93</sub> | **20** | 41 | <sub>Zadar, Croatia</sub> |
 | 507 | [Ivan Grubišić](https://github.com/Ivan1248) <sub>&#64;Ivan1248</sub> | **20** | 40 | <sub>Croatia</sub> |

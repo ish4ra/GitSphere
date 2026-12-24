@@ -854,6 +854,15 @@
 </tr>
 <tr>
 <td align="right">93</td>
+<td><a href="https://github.com/NimaThinley"><img src="https://avatars.githubusercontent.com/u/155145985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NimaThinley"><b>Nyima</b></a><br><sub>&#64;NimaThinley · 3 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">20</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">94</td>
 <td><a href="https://github.com/Dil999-debug"><img src="https://avatars.githubusercontent.com/u/207546442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dil999-debug"><b>Dil Maya Tamang</b></a><br><sub>&#64;Dil999-debug · 0 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">24</td>
@@ -862,20 +871,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/designbhutan"><img src="https://avatars.githubusercontent.com/u/273730917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/designbhutan"><b>designbhutan</b></a><br><sub>&#64;designbhutan · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">24</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">95</td>
-<td><a href="https://github.com/NimaThinley"><img src="https://avatars.githubusercontent.com/u/155145985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NimaThinley"><b>Nyima</b></a><br><sub>&#64;NimaThinley · 3 followers</sub></td>
-<td align="right"><b>28</b></td>
-<td align="right">18</td>
-<td align="right">6</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

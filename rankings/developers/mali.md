@@ -1071,20 +1071,20 @@
 | 429 | [seydou](https://github.com/seydoudoum) <sub>&#64;seydoudoum</sub> | **0** | 7 | <sub>bko mali</sub> |
 | 430 | [sorysissoko](https://github.com/sorysissoko) <sub>&#64;sorysissoko</sub> | **0** | 7 | <sub>Bamako Mali</sub> |
 | 431 | [Younoussa Gassama](https://github.com/Younoussagassama-rgb) <sub>&#64;Younoussagassama-rgb</sub> | **0** | 7 | <sub>Bamako</sub> |
-| 432 | [Bintou Kalapo](https://github.com/kalapobintou788-pixel) <sub>&#64;kalapobintou788-pixel</sub> | **0** | 6 | <sub>Moribabougou</sub> |
-| 433 | [CAMARA Mahamadou dit Modibo](https://github.com/MahamadouDMC) <sub>&#64;MahamadouDMC</sub> | **0** | 6 | <sub>Bamako, Mali</sub> |
-| 434 | [IBRAHIM TRAORE](https://github.com/marakaoude) <sub>&#64;marakaoude</sub> | **0** | 6 | <sub>Mali Bamako</sub> |
-| 435 | [Mahalmadane Aly Toure](https://github.com/salimfa) <sub>&#64;salimfa</sub> | **0** | 6 | <sub>Mali</sub> |
-| 436 | [Souleymane MAGUIRAGA](https://github.com/souleymanemaguiraga-sudo) <sub>&#64;souleymanemaguiraga-sudo</sub> | **0** | 6 | <sub>Bamako Mali</sub> |
-| 437 | [Al Massoud](https://github.com/valdyskinet-web) <sub>&#64;valdyskinet-web</sub> | **0** | 6 | <sub>Mali</sub> |
-| 438 | [Stonedev](https://github.com/adouflaws) <sub>&#64;adouflaws</sub> | **0** | 5 | <sub>Bamako, Mali</sub> |
-| 439 | [Asmay Diallo](https://github.com/asmay-diallo) <sub>&#64;asmay-diallo</sub> | **0** | 5 | <sub>Mali</sub> |
-| 440 | [Bourama TRAORE](https://github.com/boulbycom) <sub>&#64;boulbycom</sub> | **0** | 5 | <sub>Bamako</sub> |
-| 441 | [Daly Sema KEÏTA](https://github.com/Daly-SK) <sub>&#64;Daly-SK</sub> | **0** | 5 | <sub>Bamako, Mali</sub> |
-| 442 | [MODIBO NIARE](https://github.com/DevComputerLove) <sub>&#64;DevComputerLove</sub> | **0** | 5 | <sub>MALI BAMAKO</sub> |
-| 443 | [Cheick B Diakité](https://github.com/diakitekabine38-pixel) <sub>&#64;diakitekabine38-pixel</sub> | **0** | 5 | <sub>Bamako</sub> |
-| 444 | [Fousseyni DIALLO](https://github.com/fdiallo7468-hub) <sub>&#64;fdiallo7468-hub</sub> | **0** | 5 | <sub>Bamako - Mali</sub> |
-| 445 | [Greenfad](https://github.com/Green-fad) <sub>&#64;Green-fad</sub> | **0** | 5 | <sub>Bamako,Mali</sub> |
+| 432 | [Greenfad](https://github.com/Green-fad) <sub>&#64;Green-fad</sub> | **0** | 6 | <sub>Bamako,Mali</sub> |
+| 433 | [Bintou Kalapo](https://github.com/kalapobintou788-pixel) <sub>&#64;kalapobintou788-pixel</sub> | **0** | 6 | <sub>Moribabougou</sub> |
+| 434 | [CAMARA Mahamadou dit Modibo](https://github.com/MahamadouDMC) <sub>&#64;MahamadouDMC</sub> | **0** | 6 | <sub>Bamako, Mali</sub> |
+| 435 | [IBRAHIM TRAORE](https://github.com/marakaoude) <sub>&#64;marakaoude</sub> | **0** | 6 | <sub>Mali Bamako</sub> |
+| 436 | [Mahalmadane Aly Toure](https://github.com/salimfa) <sub>&#64;salimfa</sub> | **0** | 6 | <sub>Mali</sub> |
+| 437 | [Souleymane MAGUIRAGA](https://github.com/souleymanemaguiraga-sudo) <sub>&#64;souleymanemaguiraga-sudo</sub> | **0** | 6 | <sub>Bamako Mali</sub> |
+| 438 | [Al Massoud](https://github.com/valdyskinet-web) <sub>&#64;valdyskinet-web</sub> | **0** | 6 | <sub>Mali</sub> |
+| 439 | [Stonedev](https://github.com/adouflaws) <sub>&#64;adouflaws</sub> | **0** | 5 | <sub>Bamako, Mali</sub> |
+| 440 | [Asmay Diallo](https://github.com/asmay-diallo) <sub>&#64;asmay-diallo</sub> | **0** | 5 | <sub>Mali</sub> |
+| 441 | [Bourama TRAORE](https://github.com/boulbycom) <sub>&#64;boulbycom</sub> | **0** | 5 | <sub>Bamako</sub> |
+| 442 | [Daly Sema KEÏTA](https://github.com/Daly-SK) <sub>&#64;Daly-SK</sub> | **0** | 5 | <sub>Bamako, Mali</sub> |
+| 443 | [MODIBO NIARE](https://github.com/DevComputerLove) <sub>&#64;DevComputerLove</sub> | **0** | 5 | <sub>MALI BAMAKO</sub> |
+| 444 | [Cheick B Diakité](https://github.com/diakitekabine38-pixel) <sub>&#64;diakitekabine38-pixel</sub> | **0** | 5 | <sub>Bamako</sub> |
+| 445 | [Fousseyni DIALLO](https://github.com/fdiallo7468-hub) <sub>&#64;fdiallo7468-hub</sub> | **0** | 5 | <sub>Bamako - Mali</sub> |
 | 446 | [Hamady SISSOKO](https://github.com/Hamady794) <sub>&#64;Hamady794</sub> | **0** | 5 | <sub>Bamako, Mali</sub> |
 | 447 | [IBRAHIMA DIAKITE](https://github.com/Ibrahima0077) <sub>&#64;Ibrahima0077</sub> | **0** | 5 | <sub>Mali</sub> |
 | 448 | [M&#95;G](https://github.com/mgolomanta) <sub>&#64;mgolomanta</sub> | **0** | 5 | <sub>Bamako</sub> |

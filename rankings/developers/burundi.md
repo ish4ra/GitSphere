@@ -1071,18 +1071,18 @@
 | 429 | [Ruphin Deluna](https://github.com/Ruphin406) <sub>&#64;Ruphin406</sub> | **0** | 6 | <sub>Burundi</sub> |
 | 430 | [Augustin NDUWIMANA](https://github.com/aug-mx) <sub>&#64;aug-mx</sub> | **0** | 5 | <sub>Burundi</sub> |
 | 431 | [Hkl](https://github.com/BorisHkl) <sub>&#64;BorisHkl</sub> | **0** | 5 | <sub>Bujumbura, Burundi</sub> |
-| 432 | [Ismael Iradukunda](https://github.com/Lucky2574) <sub>&#64;Lucky2574</sub> | **0** | 5 | <sub>Bujumbura</sub> |
-| 433 | [Migadaro Studio™](https://github.com/MigadaroStudio) <sub>&#64;MigadaroStudio</sub> | **0** | 5 | <sub>Burundi</sub> |
-| 434 | [mikamulamba](https://github.com/mikamulamba) <sub>&#64;mikamulamba</sub> | **0** | 5 | <sub>Bujumbura cibitoke</sub> |
-| 435 | [Jean Bosco NDIHOKUBWAYO](https://github.com/NdihokubwayoJeanBosco) <sub>&#64;NdihokubwayoJeanBosco</sub> | **0** | 5 | <sub>Gitega, Burundi</sub> |
-| 436 | [Wilfried Irambona](https://github.com/wilirambona-byte) <sub>&#64;wilirambona-byte</sub> | **0** | 5 | <sub>Burundi</sub> |
-| 437 | [Rashidi Etabo](https://github.com/65520204) <sub>&#64;65520204</sub> | **0** | 4 | <sub>Bujumbura</sub> |
-| 438 | [Celestin](https://github.com/Celestin-Developper) <sub>&#64;Celestin-Developper</sub> | **0** | 4 | <sub>Burundi/Bujumbura/Ngagara Q3</sub> |
-| 439 | [cheilla-ahmed](https://github.com/cheilla-ahmed) <sub>&#64;cheilla-ahmed</sub> | **0** | 4 | <sub>Bujumbura</sub> |
-| 440 | [Chercy Itangiteka](https://github.com/chercify) <sub>&#64;chercify</sub> | **0** | 4 | <sub>Bujumbura,Burundi</sub> |
-| 441 | [frederic Mburunge](https://github.com/fmburunge) <sub>&#64;fmburunge</sub> | **0** | 4 | <sub>Bujumbura</sub> |
-| 442 | [Franck Junior MURERANTWARI](https://github.com/franckj-hub) <sub>&#64;franckj-hub</sub> | **0** | 4 | <sub>Burundi, Bujumbura</sub> |
-| 443 | [francoisrigo9-oss](https://github.com/francoisrigo9-oss) <sub>&#64;francoisrigo9-oss</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 432 | [francoisrigo9-oss](https://github.com/francoisrigo9-oss) <sub>&#64;francoisrigo9-oss</sub> | **0** | 5 | <sub>Bujumbura</sub> |
+| 433 | [Ismael Iradukunda](https://github.com/Lucky2574) <sub>&#64;Lucky2574</sub> | **0** | 5 | <sub>Bujumbura</sub> |
+| 434 | [Migadaro Studio™](https://github.com/MigadaroStudio) <sub>&#64;MigadaroStudio</sub> | **0** | 5 | <sub>Burundi</sub> |
+| 435 | [mikamulamba](https://github.com/mikamulamba) <sub>&#64;mikamulamba</sub> | **0** | 5 | <sub>Bujumbura cibitoke</sub> |
+| 436 | [Jean Bosco NDIHOKUBWAYO](https://github.com/NdihokubwayoJeanBosco) <sub>&#64;NdihokubwayoJeanBosco</sub> | **0** | 5 | <sub>Gitega, Burundi</sub> |
+| 437 | [Wilfried Irambona](https://github.com/wilirambona-byte) <sub>&#64;wilirambona-byte</sub> | **0** | 5 | <sub>Burundi</sub> |
+| 438 | [Rashidi Etabo](https://github.com/65520204) <sub>&#64;65520204</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 439 | [Celestin](https://github.com/Celestin-Developper) <sub>&#64;Celestin-Developper</sub> | **0** | 4 | <sub>Burundi/Bujumbura/Ngagara Q3</sub> |
+| 440 | [cheilla-ahmed](https://github.com/cheilla-ahmed) <sub>&#64;cheilla-ahmed</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 441 | [Chercy Itangiteka](https://github.com/chercify) <sub>&#64;chercify</sub> | **0** | 4 | <sub>Bujumbura,Burundi</sub> |
+| 442 | [frederic Mburunge](https://github.com/fmburunge) <sub>&#64;fmburunge</sub> | **0** | 4 | <sub>Bujumbura</sub> |
+| 443 | [Franck Junior MURERANTWARI](https://github.com/franckj-hub) <sub>&#64;franckj-hub</sub> | **0** | 4 | <sub>Burundi, Bujumbura</sub> |
 | 444 | [Ntwari Raoul](https://github.com/gazos-one) <sub>&#64;gazos-one</sub> | **0** | 4 | <sub>Bujumbura Burundi</sub> |
 | 445 | [Jean Arnaud Kira](https://github.com/Jkay21) <sub>&#64;Jkay21</sub> | **0** | 4 | <sub>Burundi-Bujumbura</sub> |
 | 446 | [Joelle](https://github.com/joenduwind) <sub>&#64;joenduwind</sub> | **0** | 4 | <sub>Bujumbura, Burund</sub> |

@@ -956,10 +956,10 @@
 | 314 | [Leonard.B.G.Coker](https://github.com/Leonard-Coker) <sub>&#64;Leonard-Coker</sub> | **1** | 8 | <sub>Sierra Leone</sub> |
 | 315 | [Simeon Stevenson TURAY (PhD)](https://github.com/ssturay) <sub>&#64;ssturay</sub> | **1** | 8 | <sub>Freetown, Sierra Leone</sub> |
 | 316 | [Eugene Jones](https://github.com/eugenejones55808) <sub>&#64;eugenejones55808</sub> | **1** | 7 | <sub>Sierra Leone</sub> |
-| 317 | [George Komeh](https://github.com/Bigdream321) <sub>&#64;Bigdream321</sub> | **1** | 6 | <sub>Freetown, Sierra Leone, West Af…</sub> |
-| 318 | [Bob Davies](https://github.com/bobdavies) <sub>&#64;bobdavies</sub> | **1** | 6 | <sub>Freetown, Sierra Leone</sub> |
-| 319 | [Jallohseray](https://github.com/Jahrulo) <sub>&#64;Jahrulo</sub> | **1** | 6 | <sub>Freetown, Sierra Leone</sub> |
-| 320 | [Umar-Bolokada](https://github.com/UmarBolokada) <sub>&#64;UmarBolokada</sub> | **1** | 6 | <sub>Western Area, Freetown</sub> |
+| 317 | [Umar-Bolokada](https://github.com/UmarBolokada) <sub>&#64;UmarBolokada</sub> | **1** | 7 | <sub>Western Area, Freetown</sub> |
+| 318 | [George Komeh](https://github.com/Bigdream321) <sub>&#64;Bigdream321</sub> | **1** | 6 | <sub>Freetown, Sierra Leone, West Af…</sub> |
+| 319 | [Bob Davies](https://github.com/bobdavies) <sub>&#64;bobdavies</sub> | **1** | 6 | <sub>Freetown, Sierra Leone</sub> |
+| 320 | [Jallohseray](https://github.com/Jahrulo) <sub>&#64;Jahrulo</sub> | **1** | 6 | <sub>Freetown, Sierra Leone</sub> |
 | 321 | [Alhaji Mansaray](https://github.com/alhajimans2) <sub>&#64;alhajimans2</sub> | **1** | 5 | <sub>Sierra Leone</sub> |
 | 322 | [C&#95;Ray Jalloh](https://github.com/C-RayJalloh) <sub>&#64;C-RayJalloh</sub> | **1** | 5 | <sub>freetown, Sierra Leone</sub> |
 | 323 | [Abdul Salim Gani](https://github.com/Officialsalim12) <sub>&#64;Officialsalim12</sub> | **1** | 5 | <sub>Sierra Leone</sub> |

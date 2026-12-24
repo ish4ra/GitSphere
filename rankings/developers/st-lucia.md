@@ -675,52 +675,52 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/Skybluepanda"><img src="https://avatars.githubusercontent.com/u/77955655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Skybluepanda"><b>Chris Kang</b></a><br><sub>&#64;Skybluepanda</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>St Lucia</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/skypipelyrix"><img src="https://avatars.githubusercontent.com/u/183185003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skypipelyrix"><b>skypipelyrix</b></a><br><sub>&#64;skypipelyrix</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Saint Lucia (LC)</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/TirtaAkdiTomaMesoyaHulu"><img src="https://avatars.githubusercontent.com/u/223584510?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TirtaAkdiTomaMesoyaHulu"><b>Tirta Akdi Toma Mesoya Hulu</b></a><br><sub>&#64;TirtaAkdiTomaMesoyaHulu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>St Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/uq-aibe-owner"><img src="https://avatars.githubusercontent.com/u/87054380?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uq-aibe-owner"><b>uq-aibe-owner</b></a><br><sub>&#64;uq-aibe-owner</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>St Lucia, Qld</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/7darnel"><img src="https://avatars.githubusercontent.com/u/11037944?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7darnel"><b>7darnel</b></a><br><sub>&#64;7darnel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Saint Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Anibalwewe"><img src="https://avatars.githubusercontent.com/u/203033275?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anibalwewe"><b>Castro San Lucas Anibal Oswaldo</b></a><br><sub>&#64;Anibalwewe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Santa Lucia</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Florsan"><img src="https://avatars.githubusercontent.com/u/11521827?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Florsan"><b>florsan</b></a><br><sub>&#64;Florsan</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>santa-lucia</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/imogene-code"><img src="https://avatars.githubusercontent.com/u/258096570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imogene-code"><b>Imo&#39;s Art &amp; Decor Studio</b></a><br><sub>&#64;imogene-code</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">3</td>
+<td><sub>St. Lucia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Imo&#39;s Art &amp; Decor Studio](https://github.com/imogene-code) <sub>&#64;imogene-code</sub> | **0** | 3 | <sub>St. Lucia</sub> |
-| 102 | [Janick Paul](https://github.com/jjpaul99) <sub>&#64;jjpaul99</sub> | **0** | 3 | <sub>Saint Lucia</sub> |
-| 103 | [Kennedy](https://github.com/KirbyXL) <sub>&#64;KirbyXL</sub> | **0** | 3 | <sub>St. Lucia</sub> |
+| 101 | [Janick Paul](https://github.com/jjpaul99) <sub>&#64;jjpaul99</sub> | **0** | 3 | <sub>Saint Lucia</sub> |
+| 102 | [Kennedy](https://github.com/KirbyXL) <sub>&#64;KirbyXL</sub> | **0** | 3 | <sub>St. Lucia</sub> |
+| 103 | [Chris Kang](https://github.com/Skybluepanda) <sub>&#64;Skybluepanda</sub> | **0** | 3 | <sub>St Lucia</sub> |
 | 104 | [Akremm.code](https://github.com/akremm05) <sub>&#64;akremm05</sub> | **0** | 2 | <sub>Saint Lucia</sub> |
 | 105 | [Pamela Caetano](https://github.com/caetanopamela) <sub>&#64;caetanopamela</sub> | **0** | 2 | <sub>santa lucia</sub> |
 | 106 | [Giselli da conceição](https://github.com/giselli06) <sub>&#64;giselli06</sub> | **0** | 2 | <sub>santa lucia</sub> |

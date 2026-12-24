@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 586</sub></a> | <a href="./contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 227</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/jersey.md">👥<br><sub>Developers</sub><br><sub>🟡 594</sub></a> | <a href="./contributors/jersey.md">🔥<br><sub>Contributors</sub><br><sub>🟡 228</sub></a> |
 | :---: | :---: | :---: |
 
 </div>

@@ -144,28 +144,28 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Lycan-1314"><img src="https://avatars.githubusercontent.com/u/291404771?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lycan-1314"><b>Sword//Lycanthropy</b></a><br><sub>&#64;Lycan-1314</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>116</b></td>
 <td align="right">1</td>
 <td><sub>1. Phighting area, 2. If I’m upset or bored osc…</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/engrammed"><img src="https://avatars.githubusercontent.com/u/178596485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engrammed"><b>v (17- dni)</b></a><br><sub>&#64;engrammed</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">1</td>
+<td><sub>at 18+ docks or w/ friends</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/spl1tv1sion"><img src="https://avatars.githubusercontent.com/u/244632065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/spl1tv1sion"><b>𓎟𓎟。aeros 🐾 𝜚</b></a><br><sub>&#64;spl1tv1sion</sub></td>
 <td align="right"><b>115</b></td>
 <td align="right">1</td>
 <td><sub>◟ &#96;&#96; ⸝⸝⠀˒ hh , crk , gm area , friends ! ◞</sub></td>
 </tr>
 <tr>
-<td align="right">20</td>
-<td><a href="https://github.com/engrammed"><img src="https://avatars.githubusercontent.com/u/178596485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/engrammed"><b>v (17- dni)</b></a><br><sub>&#64;engrammed</sub></td>
-<td align="right"><b>114</b></td>
-<td align="right">1</td>
-<td><sub>at 18+ docks or w/ friends</sub></td>
-</tr>
-<tr>
 <td align="right">21</td>
 <td><a href="https://github.com/obsessedgojo"><img src="https://avatars.githubusercontent.com/u/206523157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obsessedgojo"><b>ᥴᥲ𝗍һᥡ / ᥴᥲ𝗍һ</b></a><br><sub>&#64;obsessedgojo</sub></td>
-<td align="right"><b>111</b></td>
+<td align="right"><b>112</b></td>
 <td align="right">4</td>
 <td><sub>🗺️ usually at fandom area , with bf / friends…</sub></td>
 </tr>

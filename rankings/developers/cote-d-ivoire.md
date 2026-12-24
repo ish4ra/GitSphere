@@ -1303,17 +1303,17 @@
 | 653 | [mohamadas](https://github.com/msounkere) <sub>&#64;msounkere</sub> | **2** | 20 | <sub>Abidjan</sub> |
 | 654 | [AMIAN ATTOBRA JEAN CHARLY](https://github.com/Chaarly15) <sub>&#64;Chaarly15</sub> | **2** | 19 | <sub>ABIDJAN</sub> |
 | 655 | [Armand Kouassi](https://github.com/krak225) <sub>&#64;krak225</sub> | **2** | 19 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 656 | [BALLO IBRAHIM](https://github.com/BALLOIBRAHIM) <sub>&#64;BALLOIBRAHIM</sub> | **2** | 18 | <sub>Côte d&#39;ivoire/Cocody</sub> |
-| 657 | [Dje Bi Odilon](https://github.com/British29) <sub>&#64;British29</sub> | **2** | 18 | <sub>Cote D&#39;ivoire/Yamoussoukro</sub> |
-| 658 | [Emericktahe](https://github.com/Emericktahe) <sub>&#64;Emericktahe</sub> | **2** | 18 | <sub>Ivory Coast</sub> |
-| 659 | [👋 Salut, moi c&#39;est](https://github.com/kouassijoel) <sub>&#64;kouassijoel</sub> | **2** | 18 | <sub>ABIDJAN</sub> |
-| 660 | [LDs Groups](https://github.com/ldsgroups225) <sub>&#64;ldsgroups225</sub> | **2** | 18 | <sub>Ivory Coast</sub> |
-| 661 | [marc-aurel kouame](https://github.com/marco10072001) <sub>&#64;marco10072001</sub> | **2** | 18 | <sub>abidjan, Ivory cost</sub> |
-| 662 | [JN](https://github.com/NTAKPE) <sub>&#64;NTAKPE</sub> | **2** | 18 | <sub>Abidjan, Côte d&#39;Ivoire, West Af…</sub> |
-| 663 | [Kla Marius](https://github.com/Smatsher) <sub>&#64;Smatsher</sub> | **2** | 18 | <sub>I&#39;m from Ivory Coast, in West A…</sub> |
-| 664 | [Traoré Ange](https://github.com/angetraore0FF) <sub>&#64;angetraore0FF</sub> | **2** | 17 | <sub>Ivory Coast</sub> |
-| 665 | [Ahue Konan Phanuel Elie](https://github.com/daddychlt) <sub>&#64;daddychlt</sub> | **2** | 17 | <sub>Abidjan, Yopougon</sub> |
-| 666 | [Passere Inoussa](https://github.com/inouss24-dev) <sub>&#64;inouss24-dev</sub> | **2** | 17 | <sub>Ivory Coast</sub> |
+| 656 | [Traoré Ange](https://github.com/angetraore0FF) <sub>&#64;angetraore0FF</sub> | **2** | 18 | <sub>Ivory Coast</sub> |
+| 657 | [BALLO IBRAHIM](https://github.com/BALLOIBRAHIM) <sub>&#64;BALLOIBRAHIM</sub> | **2** | 18 | <sub>Côte d&#39;ivoire/Cocody</sub> |
+| 658 | [Dje Bi Odilon](https://github.com/British29) <sub>&#64;British29</sub> | **2** | 18 | <sub>Cote D&#39;ivoire/Yamoussoukro</sub> |
+| 659 | [Emericktahe](https://github.com/Emericktahe) <sub>&#64;Emericktahe</sub> | **2** | 18 | <sub>Ivory Coast</sub> |
+| 660 | [Passere Inoussa](https://github.com/inouss24-dev) <sub>&#64;inouss24-dev</sub> | **2** | 18 | <sub>Ivory Coast</sub> |
+| 661 | [👋 Salut, moi c&#39;est](https://github.com/kouassijoel) <sub>&#64;kouassijoel</sub> | **2** | 18 | <sub>ABIDJAN</sub> |
+| 662 | [LDs Groups](https://github.com/ldsgroups225) <sub>&#64;ldsgroups225</sub> | **2** | 18 | <sub>Ivory Coast</sub> |
+| 663 | [marc-aurel kouame](https://github.com/marco10072001) <sub>&#64;marco10072001</sub> | **2** | 18 | <sub>abidjan, Ivory cost</sub> |
+| 664 | [JN](https://github.com/NTAKPE) <sub>&#64;NTAKPE</sub> | **2** | 18 | <sub>Abidjan, Côte d&#39;Ivoire, West Af…</sub> |
+| 665 | [Kla Marius](https://github.com/Smatsher) <sub>&#64;Smatsher</sub> | **2** | 18 | <sub>I&#39;m from Ivory Coast, in West A…</sub> |
+| 666 | [Ahue Konan Phanuel Elie](https://github.com/daddychlt) <sub>&#64;daddychlt</sub> | **2** | 17 | <sub>Abidjan, Yopougon</sub> |
 | 667 | [Ismael Camara](https://github.com/leCoderon) <sub>&#64;leCoderon</sub> | **2** | 17 | <sub>Côte d&#39;Ivoire</sub> |
 | 668 | [sie alassane coulibaly](https://github.com/sie52) <sub>&#64;sie52</sub> | **2** | 17 | <sub>⛳️ Abidjan, Côte d’Ivoire</sub> |
 | 669 | [KOUAME Ulrich Kouadio](https://github.com/ulrichkouame) <sub>&#64;ulrichkouame</sub> | **2** | 17 | <sub>Ivory Coast</sub> |

@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><img src="https://github.com/CWSpear.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CWSpear/hyperterm-visor"><b>CWSpear/hyperterm-visor</b></a> <sub>archived</sub><br><sub>Open your Hyper terminal from anywhere with a global hotkey.</sub></td>
-<td align="right"><b>164</b></td>
+<td align="right"><b>163</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>

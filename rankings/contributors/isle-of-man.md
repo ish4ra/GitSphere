@@ -692,6 +692,15 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/HexMachine8"><img src="https://avatars.githubusercontent.com/u/276418036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HexMachine8"><b>Claudia Petrivna</b></a><br><sub>&#64;HexMachine8 · 0 followers</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">4</td>
+<td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/1M7KKDG14P1"><img src="https://avatars.githubusercontent.com/u/290126961?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/1M7KKDG14P1"><b>ㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤ</b></a><br><sub>&#64;1M7KKDG14P1 · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">8</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/JasonHBrown"><img src="https://avatars.githubusercontent.com/u/167080616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JasonHBrown"><b>Jason Brown</b></a><br><sub>&#64;JasonHBrown · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">7</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/CommonBrit"><img src="https://avatars.githubusercontent.com/u/102002617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CommonBrit"><b>Matt Wainwright</b></a><br><sub>&#64;CommonBrit · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/arielpayit4ward"><img src="https://avatars.githubusercontent.com/u/201388810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arielpayit4ward"><b>Sarah Ennett</b></a><br><sub>&#64;arielpayit4ward · 0 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">4</td>
@@ -727,22 +736,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/kaushalgautam"><img src="https://avatars.githubusercontent.com/u/27900104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kaushalgautam"><b>Kaushal Gautam</b></a><br><sub>&#64;kaushalgautam · 13 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
-</tr>
-<tr>
-<td align="right">80</td>
-<td><a href="https://github.com/HexMachine8"><img src="https://avatars.githubusercontent.com/u/276418036?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HexMachine8"><b>Claudia Petrivna</b></a><br><sub>&#64;HexMachine8 · 0 followers</sub></td>
-<td align="right"><b>9</b></td>
-<td align="right">2</td>
-<td align="right">6</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">81</td>

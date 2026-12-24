@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 872</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/APKnation"><img src="https://avatars.githubusercontent.com/u/189861655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/APKnation"><b>apknation</b></a><br><sub>&#64;APKnation</sub></td>
-<td align="right"><b>118</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">60</td>
 <td><sub>DODOMA -TANZANIA</sub></td>
 </tr>
@@ -846,13 +846,13 @@
 | 212 | [Mussa Charles](https://github.com/mussacharles60) <sub>&#64;mussacharles60</sub> | **37** | 348 | <sub>Tanzania</sub> |
 | 213 | [Abdallah Antony](https://github.com/abdallahmalima) <sub>&#64;abdallahmalima</sub> | **37** | 125 | <sub>Tanzania</sub> |
 | 214 | [Warren A. Kalolo](https://github.com/SentinelWarren) <sub>&#64;SentinelWarren</sub> | **37** | 103 | <sub>Dar Es Salaam,Tanzania</sub> |
-| 215 | [Meshack](https://github.com/dmesha3) <sub>&#64;dmesha3</sub> | **37** | 37 | <sub>Dar Es Salaam, Tanzania</sub> |
-| 216 | [Ramadhan Mohammed Mkoma](https://github.com/Ramadhanmkoma) <sub>&#64;Ramadhanmkoma</sub> | **37** | 34 | <sub>Tanzania</sub> |
-| 217 | [Amos M.](https://github.com/AmosStack) <sub>&#64;AmosStack</sub> | **37** | 31 | <sub>Dar es salaam-Tanzania</sub> |
-| 218 | [20minhajj](https://github.com/20minhajj) <sub>&#64;20minhajj</sub> | **37** | 23 | <sub>Dar es salaam</sub> |
-| 219 | [Abdulqadir Mohammed](https://github.com/abdulqadirmsingi) <sub>&#64;abdulqadirmsingi</sub> | **37** | 16 | <sub>Dar-es-Salaam</sub> |
-| 220 | [huzefa sadiqali](https://github.com/huzefa-masterbrain) <sub>&#64;huzefa-masterbrain</sub> | **37** | 6 | <sub>Dar-es-salaam,Tanzania</sub> |
-| 221 | [Aloyce Mtavangu](https://github.com/alobit21) <sub>&#64;alobit21</sub> | **36** | 66 | <sub>Dodoma-Tanzania</sub> |
+| 215 | [Aloyce Mtavangu](https://github.com/alobit21) <sub>&#64;alobit21</sub> | **37** | 66 | <sub>Dodoma-Tanzania</sub> |
+| 216 | [Meshack](https://github.com/dmesha3) <sub>&#64;dmesha3</sub> | **37** | 37 | <sub>Dar Es Salaam, Tanzania</sub> |
+| 217 | [Ramadhan Mohammed Mkoma](https://github.com/Ramadhanmkoma) <sub>&#64;Ramadhanmkoma</sub> | **37** | 34 | <sub>Tanzania</sub> |
+| 218 | [Amos M.](https://github.com/AmosStack) <sub>&#64;AmosStack</sub> | **37** | 31 | <sub>Dar es salaam-Tanzania</sub> |
+| 219 | [20minhajj](https://github.com/20minhajj) <sub>&#64;20minhajj</sub> | **37** | 23 | <sub>Dar es salaam</sub> |
+| 220 | [Abdulqadir Mohammed](https://github.com/abdulqadirmsingi) <sub>&#64;abdulqadirmsingi</sub> | **37** | 16 | <sub>Dar-es-Salaam</sub> |
+| 221 | [huzefa sadiqali](https://github.com/huzefa-masterbrain) <sub>&#64;huzefa-masterbrain</sub> | **37** | 6 | <sub>Dar-es-salaam,Tanzania</sub> |
 | 222 | [mrisho](https://github.com/babually) <sub>&#64;babually</sub> | **36** | 43 | <sub>Dar es salaam, Tanzania</sub> |
 | 223 | [Nengha JM](https://github.com/nengha) <sub>&#64;nengha</sub> | **36** | 32 | <sub>Dar es Salaam</sub> |
 | 224 | [Moshiro](https://github.com/juliustm) <sub>&#64;juliustm</sub> | **35** | 93 | <sub>Tanzania</sub> |

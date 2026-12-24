@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 774</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -810,7 +810,7 @@
 | 176 | [Daniel Banariba](https://github.com/danielbanariba) <sub>&#64;danielbanariba</sub> | **12** | 40 | <sub>Honduras</sub> |
 | 177 | [Edy S.](https://github.com/EddxSotz) <sub>&#64;EddxSotz</sub> | **12** | 40 | <sub>Honduras</sub> |
 | 178 | [Miguel Neptaly Paz Hasbun](https://github.com/miguelhasbun) <sub>&#64;miguelhasbun</sub> | **12** | 40 | <sub>San Pedro Sula</sub> |
-| 179 | [{ Sinoé Code }](https://github.com/sinoe9891) <sub>&#64;sinoe9891</sub> | **12** | 40 | <sub>Honduras</sub> |
+| 179 | [{ Sinoé Code }](https://github.com/sinoe9891) <sub>&#64;sinoe9891</sub> | **12** | 39 | <sub>Honduras</sub> |
 | 180 | [Neutrovertido](https://github.com/Neutrovertido) <sub>&#64;Neutrovertido</sub> | **12** | 37 | <sub>Honduras</sub> |
 | 181 | [Eliab&#95;Evora](https://github.com/EvoraHn) <sub>&#64;EvoraHn</sub> | **12** | 33 | <sub>Honduras( Siguateque, Comayagua…</sub> |
 | 182 | [Edgar Benedetto](https://github.com/benedetto597) <sub>&#64;benedetto597</sub> | **12** | 30 | <sub>Honduras, Francisco Morazan.</sub> |
@@ -1689,7 +1689,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,765 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 85 of 111 in round 1.
+- **Location discovery:** term 88 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 610</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 611</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -869,8 +869,8 @@
 | 235 | [Alexandre Mohamudally](https://github.com/alx-m24) <sub>&#64;alx-m24</sub> | **7** | 36 | <sub>Mauritius</sub> |
 | 236 | [Joomun Noor](https://github.com/joomun) <sub>&#64;joomun</sub> | **7** | 32 | <sub>Mauritius</sub> |
 | 237 | [Abuhuraira Abubakar](https://github.com/Abuhurairaa) <sub>&#64;Abuhurairaa</sub> | **7** | 22 | <sub>Mauritius</sub> |
-| 238 | [Arbaaz Mowlabucus](https://github.com/arbxz) <sub>&#64;arbxz</sub> | **7** | 20 | <sub>Mauritius</sub> |
-| 239 | [Suleiman Omeiza](https://github.com/Omeiza17) <sub>&#64;Omeiza17</sub> | **7** | 20 | <sub>Mauritius</sub> |
+| 238 | [Suleiman Omeiza](https://github.com/Omeiza17) <sub>&#64;Omeiza17</sub> | **7** | 20 | <sub>Mauritius</sub> |
+| 239 | [Arbaaz Mowlabucus](https://github.com/arbxz) <sub>&#64;arbxz</sub> | **7** | 19 | <sub>Mauritius</sub> |
 | 240 | [Andras Hejj](https://github.com/andrashejj) <sub>&#64;andrashejj</sub> | **7** | 18 | <sub>Mauritius</sub> |
 | 241 | [Righen Peroumal Sawmynaden](https://github.com/righen) <sub>&#64;righen</sub> | **7** | 18 | <sub>Mauritius</sub> |
 | 242 | [Singaraj B](https://github.com/LK-maker-007) <sub>&#64;LK-maker-007</sub> | **7** | 15 | <sub>Rivière du Rempart, Mauritius</sub> |

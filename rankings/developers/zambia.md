@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 836</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -640,24 +640,24 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/wazabanda"><img src="https://avatars.githubusercontent.com/u/65979616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wazabanda"><b>Waza Banda</b></a><br><sub>&#64;wazabanda</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">47</td>
+<td><sub>Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/RedTechKnight"><img src="https://avatars.githubusercontent.com/u/39024346?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RedTechKnight"><b>RedTechKnight</b></a><br><sub>&#64;RedTechKnight</sub></td>
 <td align="right"><b>46</b></td>
 <td align="right">4</td>
 <td><sub>Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/leemlwando"><img src="https://avatars.githubusercontent.com/u/32931161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leemlwando"><b>Lee Lwando</b></a><br><sub>&#64;leemlwando</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">72</td>
 <td><sub>zambia</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/wazabanda"><img src="https://avatars.githubusercontent.com/u/65979616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wazabanda"><b>Waza Banda</b></a><br><sub>&#64;wazabanda</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">46</td>
-<td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -871,7 +871,7 @@
 | 237 | [Geoffrey Kasuba Sichali](https://github.com/kasuba97) <sub>&#64;kasuba97</sub> | **16** | 21 | <sub>Zambia</sub> |
 | 238 | [Martin Tembo](https://github.com/martin-geeks) <sub>&#64;martin-geeks</sub> | **16** | 19 | <sub>Lusaka</sub> |
 | 239 | [Luis Roy Zulu](https://github.com/LuisRoyZulu06) <sub>&#64;LuisRoyZulu06</sub> | **16** | 8 | <sub>Lusaka, Zambia</sub> |
-| 240 | [Thompson Manda](https://github.com/thompsonmanda08) <sub>&#64;thompsonmanda08</sub> | **15** | 46 | <sub>Zambia</sub> |
+| 240 | [Thompson Manda](https://github.com/thompsonmanda08) <sub>&#64;thompsonmanda08</sub> | **15** | 48 | <sub>Zambia</sub> |
 | 241 | [Zeeng](https://github.com/MulleOne) <sub>&#64;MulleOne</sub> | **15** | 43 | <sub>Lusaka, Zambia</sub> |
 | 242 | [Hezron Simumba](https://github.com/Hezron-Simumba) <sub>&#64;Hezron-Simumba</sub> | **15** | 33 | <sub>Lusaka</sub> |
 | 243 | [Samson Kwizela](https://github.com/SamsonKwizela) <sub>&#64;SamsonKwizela</sub> | **15** | 33 | <sub>Lusaka, Zambia</sub> |

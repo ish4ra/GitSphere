@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/bridgecoresystems-cmd"><img src="https://avatars.githubusercontent.com/u/236211990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bridgecoresystems-cmd"><b>BridgeCore SYSTEMS</b></a><br><sub>&#64;bridgecoresystems-cmd</sub></td>
-<td align="right"><b>119</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">2</td>
 <td><sub>Turkmenistan</sub></td>
 </tr>
@@ -1203,11 +1203,11 @@
 | 553 | [Vladimir Konyshev](https://github.com/vmoriturus) <sub>&#64;vmoriturus</sub> | **0** | 10 | <sub>ashgabat</sub> |
 | 554 | [ABatyr](https://github.com/Batya3) <sub>&#64;Batya3</sub> | **0** | 9 | <sub>Turkmenistan</sub> |
 | 555 | [safe](https://github.com/safeswing) <sub>&#64;safeswing</sub> | **0** | 9 | <sub>Turkmenistan</sub> |
-| 556 | [Yslam.shop.china](https://github.com/yslam077) <sub>&#64;yslam077</sub> | **0** | 9 | <sub>Ashgabat</sub> |
-| 557 | [Myrat](https://github.com/alfa-scofield) <sub>&#64;alfa-scofield</sub> | **0** | 8 | <sub>Ashgabat</sub> |
-| 558 | [Perhat](https://github.com/Perhat459) <sub>&#64;Perhat459</sub> | **0** | 8 | <sub>Turkmenistan</sub> |
-| 559 | [Seyitnur Atayew](https://github.com/Seyitnur) <sub>&#64;Seyitnur</sub> | **0** | 8 | <sub>Turkmenistan</sub> |
-| 560 | [Suleyman Yaryev](https://github.com/suleymanyaryev) <sub>&#64;suleymanyaryev</sub> | **0** | 8 | <sub>Turkmenistan, Ashgabat</sub> |
+| 556 | [Suleyman Yaryev](https://github.com/suleymanyaryev) <sub>&#64;suleymanyaryev</sub> | **0** | 9 | <sub>Turkmenistan, Ashgabat</sub> |
+| 557 | [Yslam.shop.china](https://github.com/yslam077) <sub>&#64;yslam077</sub> | **0** | 9 | <sub>Ashgabat</sub> |
+| 558 | [Myrat](https://github.com/alfa-scofield) <sub>&#64;alfa-scofield</sub> | **0** | 8 | <sub>Ashgabat</sub> |
+| 559 | [Perhat](https://github.com/Perhat459) <sub>&#64;Perhat459</sub> | **0** | 8 | <sub>Turkmenistan</sub> |
+| 560 | [Seyitnur Atayew](https://github.com/Seyitnur) <sub>&#64;Seyitnur</sub> | **0** | 8 | <sub>Turkmenistan</sub> |
 | 561 | [blockchampions](https://github.com/blockchampions) <sub>&#64;blockchampions</sub> | **0** | 7 | <sub>Turkmenistan (TM)</sub> |
 | 562 | [Berdymyrat Ovezmyradov](https://github.com/berdymurad) <sub>&#64;berdymurad</sub> | **0** | 6 | <sub>Turkmenistan</sub> |
 | 563 | [Sherzod](https://github.com/sher-develop) <sub>&#64;sher-develop</sub> | **0** | 6 | <sub>Turkmenistan</sub> |

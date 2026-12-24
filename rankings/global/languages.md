@@ -31,7 +31,7 @@ Every ranked repository grouped by its primary language.
 | 10 | **Rust** | 665 | █▋ | 3.0M | 183 | <a href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a> |
 | 11 | **Shell** | 626 | █▌ | 2.0M | 213 | <a href="https://github.com/mattpocock/skills">mattpocock/skills</a> |
 | 12 | **C** | 604 | █▍ | 1.7M | 197 | <a href="https://github.com/torvalds/linux">torvalds/linux</a> |
-| 13 | **Dart** | 602 | █▍ | 397k | 135 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
+| 13 | **Dart** | 601 | █▍ | 397k | 135 | <a href="https://github.com/localsend/localsend">localsend/localsend</a> |
 | 14 | **CSS** | 474 | █▏ | 492k | 181 | <a href="https://github.com/Nutlope/hallmark">Nutlope/hallmark</a> |
 | 15 | **Kotlin** | 436 | █ | 860k | 146 | <a href="https://github.com/topjohnwu/Magisk">topjohnwu/Magisk</a> |
 | 16 | **Jupyter Notebook** | 413 | █ | 1.4M | 154 | <a href="https://github.com/jackfrued/Python-100-Days">jackfrued/Python-100-Days</a> |
@@ -271,7 +271,7 @@ Every ranked repository grouped by its primary language.
 </details>
 
 <details>
-<summary><b>Dart</b> — 602 repositories · ★ 397k</summary>
+<summary><b>Dart</b> — 601 repositories · ★ 397k</summary>
 
 | # | Repository | ★ Stars | 🍴 Forks | Country |
 | --: | :-- | --: | --: | :-- |

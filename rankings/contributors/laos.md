@@ -782,7 +782,7 @@
 </tr>
 <tr>
 <td align="right">85</td>
-<td><a href="https://github.com/Z0NEN"><img src="https://avatars.githubusercontent.com/u/6078062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Z0NEN"><b>Z&#91;0&#93;NEN</b></a><br><sub>&#64;Z0NEN · 6 followers</sub></td>
+<td><a href="https://github.com/Z0NEN"><img src="https://avatars.githubusercontent.com/u/6078062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Z0NEN"><b>Z&#91;0&#93;NEN</b></a><br><sub>&#64;Z0NEN · 5 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">34</td>
 <td align="right">0</td>

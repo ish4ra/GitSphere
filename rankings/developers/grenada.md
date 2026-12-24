@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 598</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1238,10 +1238,10 @@
 | 588 | [Jose David García Corzo](https://github.com/jdgc5) <sub>&#64;jdgc5</sub> | **3** | 37 | <sub>Granada</sub> |
 | 589 | [Daniel Amores](https://github.com/TheShadow500) <sub>&#64;TheShadow500</sub> | **3** | 34 | <sub>Granada</sub> |
 | 590 | [Antonio Valverde](https://github.com/antoniovalverde) <sub>&#64;antoniovalverde</sub> | **3** | 33 | <sub>Granada</sub> |
-| 591 | [Jose](https://github.com/josearcosaneas) <sub>&#64;josearcosaneas</sub> | **3** | 32 | <sub>Granada</sub> |
-| 592 | [Marta Lorente](https://github.com/martaaml) <sub>&#64;martaaml</sub> | **3** | 32 | <sub>Granada</sub> |
-| 593 | [Ronny Adrian Meza Acosta](https://github.com/mezaacor) <sub>&#64;mezaacor</sub> | **3** | 32 | <sub>Granada</sub> |
-| 594 | [Bea](https://github.com/Beatriz484) <sub>&#64;Beatriz484</sub> | **3** | 30 | <sub>Granada</sub> |
+| 591 | [Bea](https://github.com/Beatriz484) <sub>&#64;Beatriz484</sub> | **3** | 32 | <sub>Granada</sub> |
+| 592 | [Jose](https://github.com/josearcosaneas) <sub>&#64;josearcosaneas</sub> | **3** | 32 | <sub>Granada</sub> |
+| 593 | [Marta Lorente](https://github.com/martaaml) <sub>&#64;martaaml</sub> | **3** | 32 | <sub>Granada</sub> |
+| 594 | [Ronny Adrian Meza Acosta](https://github.com/mezaacor) <sub>&#64;mezaacor</sub> | **3** | 32 | <sub>Granada</sub> |
 | 595 | [Alex Rodríguez](https://github.com/alexrodriguezlop) <sub>&#64;alexrodriguezlop</sub> | **3** | 26 | <sub>Granada</sub> |
 | 596 | [Guillermo García Alguacil](https://github.com/guille-gga) <sub>&#64;guille-gga</sub> | **3** | 26 | <sub>Granada</sub> |
 | 597 | [David Martinez Diaz](https://github.com/Duva-01) <sub>&#64;Duva-01</sub> | **3** | 23 | <sub>Granada</sub> |

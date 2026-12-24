@@ -354,8 +354,8 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/carlosplanchon"><img src="https://avatars.githubusercontent.com/u/7545890?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlosplanchon"><b>Carlos A. Planchón</b></a><br><sub>&#64;carlosplanchon</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">73</td>
+<td align="right"><b>114</b></td>
+<td align="right">74</td>
 <td><sub>Dolores, Soriano, Uruguay</sub></td>
 </tr>
 <tr>
@@ -858,7 +858,7 @@
 | 224 | [Gleb Alekseev](https://github.com/galekseev) <sub>&#64;galekseev</sub> | **37** | 13 | <sub>Montevideo, Uruguay</sub> |
 | 225 | [Gonzalo Rizzo](https://github.com/GonzaloRizzo) <sub>&#64;GonzaloRizzo</sub> | **37** | 11 | <sub>Montevideo, Uruguay</sub> |
 | 226 | [Federico Vázquez](https://github.com/Frondor) <sub>&#64;Frondor</sub> | **36** | 63 | <sub>Montevideo, Uruguay</sub> |
-| 227 | [Joaquin Campo](https://github.com/JoaquinCampo) <sub>&#64;JoaquinCampo</sub> | **36** | 56 | <sub>Uruguay</sub> |
+| 227 | [Joaquin Campo](https://github.com/JoaquinCampo) <sub>&#64;JoaquinCampo</sub> | **36** | 57 | <sub>Uruguay</sub> |
 | 228 | [Juan Rey](https://github.com/fernan2lopezkto) <sub>&#64;fernan2lopezkto</sub> | **36** | 34 | <sub>Montevideo, Uruguay</sub> |
 | 229 | [0xtoucan](https://github.com/0xtoucan) <sub>&#64;0xtoucan</sub> | **36** | 9 | <sub>Uruguay</sub> |
 | 230 | [Rodrigo Mato](https://github.com/RodrigoMato00) <sub>&#64;RodrigoMato00</sub> | **35** | 57 | <sub>Montevideo, Uruguay</sub> |
@@ -1393,7 +1393,7 @@
 | 743 | [Joaquin Talice](https://github.com/joaquintalice) <sub>&#64;joaquintalice</sub> | **13** | 84 | <sub>Uruguay</sub> |
 | 744 | [Adrián de los Reyes](https://github.com/adrian120401) <sub>&#64;adrian120401</sub> | **13** | 74 | <sub>Uruguay</sub> |
 | 745 | [Ale](https://github.com/ale-uy) <sub>&#64;ale-uy</sub> | **13** | 71 | <sub>Uruguay</sub> |
-| 746 | [jhonnierandrey](https://github.com/jhonnierandrey) <sub>&#64;jhonnierandrey</sub> | **13** | 57 | <sub>Montevideo, Uruguay</sub> |
+| 746 | [jhonnierandrey](https://github.com/jhonnierandrey) <sub>&#64;jhonnierandrey</sub> | **13** | 60 | <sub>Montevideo, Uruguay</sub> |
 | 747 | [Federico Giust](https://github.com/fedegiust) <sub>&#64;fedegiust</sub> | **13** | 55 | <sub>Piriapolis, Uruguay</sub> |
 | 748 | [Sebalies](https://github.com/sebalies) <sub>&#64;sebalies</sub> | **13** | 47 | <sub>Uruguay</sub> |
 | 749 | [Rafael Sanchez](https://github.com/ARKye03) <sub>&#64;ARKye03</sub> | **13** | 46 | <sub>Montevideo, Uruguay</sub> |

@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/gregorydaval345"><img src="https://avatars.githubusercontent.com/u/27903043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gregorydaval345"><b>Daval Gregory</b></a><br><sub>&#64;gregorydaval345</sub></td>
-<td align="right"><b>62</b></td>
+<td align="right"><b>60</b></td>
 <td align="right">2</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Galaxy-Crusader"><img src="https://avatars.githubusercontent.com/u/18381759?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Galaxy-Crusader"><b>JORDAN</b></a><br><sub>&#64;Galaxy-Crusader</sub></td>
-<td align="right"><b>29</b></td>
+<td align="right"><b>28</b></td>
 <td align="right">12</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
@@ -178,24 +178,24 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/islanddog"><img src="https://avatars.githubusercontent.com/u/16761753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islanddog"><b>Christopher Soehnlein</b></a><br><sub>&#64;islanddog</sub></td>
+<td align="right"><b>12</b></td>
+<td align="right">5</td>
+<td><sub>Grand Cayman, Cayman Islands</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/Willem-Jacobs"><img src="https://avatars.githubusercontent.com/u/77800500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Willem-Jacobs"><b>Willem Jacobs</b></a><br><sub>&#64;Willem-Jacobs</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">25</td>
 <td><sub>Grand Cayman, Cayman Islands</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/alow"><img src="https://avatars.githubusercontent.com/u/597668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alow"><b>Amir</b></a><br><sub>&#64;alow</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">22</td>
 <td><sub>Cayman Islands</sub></td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/islanddog"><img src="https://avatars.githubusercontent.com/u/16761753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/islanddog"><b>Christopher Soehnlein</b></a><br><sub>&#64;islanddog</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">5</td>
-<td><sub>Grand Cayman, Cayman Islands</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -381,16 +381,16 @@
 </tr>
 <tr>
 <td align="right">52</td>
-<td><a href="https://github.com/andkorsh"><img src="https://avatars.githubusercontent.com/u/3899571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andkorsh"><b>andkorsh</b></a><br><sub>&#64;andkorsh</sub></td>
+<td><a href="https://github.com/caruana"><img src="https://avatars.githubusercontent.com/u/93766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caruana"><b>Brandon Caruana</b></a><br><sub>&#64;caruana</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/caruana"><img src="https://avatars.githubusercontent.com/u/93766?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caruana"><b>Brandon Caruana</b></a><br><sub>&#64;caruana</sub></td>
+<td><a href="https://github.com/andkorsh"><img src="https://avatars.githubusercontent.com/u/3899571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andkorsh"><b>andkorsh</b></a><br><sub>&#64;andkorsh</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">7</td>
+<td align="right">9</td>
 <td><sub>Cayman Islands</sub></td>
 </tr>
 <tr>

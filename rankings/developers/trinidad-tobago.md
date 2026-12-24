@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><a href="https://github.com/mreid-tt"><img src="https://avatars.githubusercontent.com/u/943378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mreid-tt"><b>Michael Reid</b></a><br><sub>&#64;mreid-tt</sub></td>
 <td align="right"><b>10</b></td>
-<td align="right">7</td>
+<td align="right">6</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>

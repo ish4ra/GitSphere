@@ -486,17 +486,17 @@
 </tr>
 <tr>
 <td align="right">67</td>
+<td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/flate"><b>home-operations/flate</b></a><br><sub>Inflate, validate, and diff Flux resources ⇄</sub></td>
+<td align="right"><b>167</b></td>
+<td align="right">29</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">68</td>
 <td><img src="https://github.com/curveresearch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/curveresearch/curvesim"><b>curveresearch/curvesim</b></a><br><sub>Simulates Curve Finance pools</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">33</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><img src="https://github.com/home-operations.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/home-operations/flate"><b>home-operations/flate</b></a><br><sub>Inflate, validate, and diff Flux resources ⇄</sub></td>
-<td align="right"><b>166</b></td>
-<td align="right">29</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -747,7 +747,7 @@
 | Ruby | 3 | █▉ | 1.4k | #16 <a href="https://github.com/state-machines/state_machines">state-machines/state&#95;machines</a> |
 | C++ | 2 | █▎ | 18k | #1 <a href="https://github.com/MarlinFirmware/Marlin">MarlinFirmware/Marlin</a> |
 | Solidity | 2 | █▎ | 355 | #49 <a href="https://github.com/pancakeswap/pancake-swap-periphery">pancakeswap/pancake-swap-periphery</a> |
-| HTML | 2 | █▎ | 295 | #67 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
+| HTML | 2 | █▎ | 295 | #68 <a href="https://github.com/curveresearch/curvesim">curveresearch/curvesim</a> |
 | Kotlin | 1 | ▋ | 473 | #26 <a href="https://github.com/nekuroporisu/norris-android">nekuroporisu/norris-android</a> |
 | Assembly | 1 | ▋ | 413 | #33 <a href="https://github.com/tfdsoft/famidash">tfdsoft/famidash</a> |
 | Perl | 1 | ▋ | 321 | #41 <a href="https://github.com/sympa-community/sympa">sympa-community/sympa</a> |

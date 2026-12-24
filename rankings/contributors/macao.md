@@ -341,6 +341,15 @@
 </tr>
 <tr>
 <td align="right">36</td>
+<td><a href="https://github.com/sandelist"><img src="https://avatars.githubusercontent.com/u/60100734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandelist"><b>Ip Hou Nam</b></a><br><sub>&#64;sandelist · 2 followers</sub></td>
+<td align="right"><b>353</b></td>
+<td align="right">342</td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">37</td>
 <td><a href="https://github.com/LHappyCureall"><img src="https://avatars.githubusercontent.com/u/84890121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LHappyCureall"><b>LIU HAOCHEN</b></a><br><sub>&#64;LHappyCureall · 10 followers</sub></td>
 <td align="right"><b>347</b></td>
 <td align="right">343</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/qyhsxdx"><img src="https://avatars.githubusercontent.com/u/21570179?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qyhsxdx"><b>yongheng.qian</b></a><br><sub>&#64;qyhsxdx · 2 followers</sub></td>
 <td align="right"><b>344</b></td>
 <td align="right">342</td>
@@ -358,20 +367,11 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/freedomw1987"><img src="https://avatars.githubusercontent.com/u/519858?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/freedomw1987"><b>DC</b></a><br><sub>&#64;freedomw1987 · 6 followers</sub></td>
 <td align="right"><b>334</b></td>
 <td align="right">316</td>
 <td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/sandelist"><img src="https://avatars.githubusercontent.com/u/60100734?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sandelist"><b>Ip Hou Nam</b></a><br><sub>&#64;sandelist · 3 followers</sub></td>
-<td align="right"><b>333</b></td>
-<td align="right">322</td>
-<td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -440,7 +440,7 @@
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/EthanChan050430"><img src="https://avatars.githubusercontent.com/u/165824891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EthanChan050430"><b>EthanChan</b></a><br><sub>&#64;EthanChan050430 · 3 followers</sub></td>
+<td><a href="https://github.com/EthanChan050430"><img src="https://avatars.githubusercontent.com/u/165824891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EthanChan050430"><b>EthanChan</b></a><br><sub>&#64;EthanChan050430 · 2 followers</sub></td>
 <td align="right"><b>246</b></td>
 <td align="right">234</td>
 <td align="right">2</td>

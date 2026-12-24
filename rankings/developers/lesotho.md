@@ -941,28 +941,28 @@
 | 299 | [Relebohile Js Developer](https://github.com/sekutlu) <sub>&#64;sekutlu</sub> | **0** | 4 | <sub>Maseru,Lesotho</sub> |
 | 300 | [sneekzwotlakosta](https://github.com/sneekzwotlakosta) <sub>&#64;sneekzwotlakosta</sub> | **0** | 4 | <sub>Lesotho (LS)</sub> |
 | 301 | [Nthatuoa Tikoe](https://github.com/TintyPearl1997) <sub>&#64;TintyPearl1997</sub> | **0** | 4 | <sub>Lesotho, Maseru</sub> |
-| 302 | [zippercaptaincacao](https://github.com/zippercaptaincacao) <sub>&#64;zippercaptaincacao</sub> | **0** | 4 | <sub>Lesotho (LS)</sub> |
-| 303 | [Thapelo Bernard Chinthochi](https://github.com/chinthochi) <sub>&#64;chinthochi</sub> | **0** | 3 | <sub>Lesotho</sub> |
-| 304 | [Mohau Alfred Ntlhola](https://github.com/CODE-alt333) <sub>&#64;CODE-alt333</sub> | **0** | 3 | <sub>Lesotho</sub> |
-| 305 | [Macambule Molatsa](https://github.com/Dianah22) <sub>&#64;Dianah22</sub> | **0** | 3 | <sub>Maseru, Lesotho</sub> |
-| 306 | [ForVix X10.5 PRO-ULTRA](https://github.com/Forvix-boop) <sub>&#64;Forvix-boop</sub> | **0** | 3 | <sub>Lesotho</sub> |
-| 307 | [Kananelo Masilo](https://github.com/KananeloMasilo) <sub>&#64;KananeloMasilo</sub> | **0** | 3 | <sub>Maseru, Lesotho</sub> |
-| 308 | [Molefi Molefi](https://github.com/molefiMolefi) <sub>&#64;molefiMolefi</sub> | **0** | 3 | <sub>Maseru</sub> |
-| 309 | [Napo](https://github.com/napo-marou) <sub>&#64;napo-marou</sub> | **0** | 3 | <sub>Lesotho</sub> |
-| 310 | [m0r4p3l1](https://github.com/nonstop13) <sub>&#64;nonstop13</sub> | **0** | 3 | <sub>Maseru</sub> |
-| 311 | [Tefo nonyana](https://github.com/nonyana) <sub>&#64;nonyana</sub> | **0** | 3 | <sub>Maseru, Thetsane</sub> |
-| 312 | [nthabiseng](https://github.com/nthabisen) <sub>&#64;nthabisen</sub> | **0** | 3 | <sub>Lesotho berea</sub> |
-| 313 | [Pabatso Morojele](https://github.com/Pabatso1) <sub>&#64;Pabatso1</sub> | **0** | 3 | <sub>Butha-Buthe, Lesotho</sub> |
-| 314 | [Nkopane Pholoana](https://github.com/Pholoana) <sub>&#64;Pholoana</sub> | **0** | 3 | <sub>Maseru, Lesotho</sub> |
-| 315 | [Pinkie Hanese](https://github.com/Pinkie-Hanese) <sub>&#64;Pinkie-Hanese</sub> | **0** | 3 | <sub>Lesotho, Maseru</sub> |
-| 316 | [RAMAKESANA](https://github.com/RAMAKESANA) <sub>&#64;RAMAKESANA</sub> | **0** | 3 | <sub>Maseru, Lesotho</sub> |
-| 317 | [riity.101](https://github.com/Riity) <sub>&#64;Riity</sub> | **0** | 3 | <sub>Maseru</sub> |
-| 318 | [Mpho Takalimane](https://github.com/secretomadanga) <sub>&#64;secretomadanga</sub> | **0** | 3 | <sub>Maseru</sub> |
-| 319 | [Sekake Lenka](https://github.com/sekake) <sub>&#64;sekake</sub> | **0** | 3 | <sub>Maseru</sub> |
-| 320 | [KEKETSO SIX](https://github.com/Six-Sudo64) <sub>&#64;Six-Sudo64</sub> | **0** | 3 | <sub>Maseru, Lesotho</sub> |
-| 321 | [Thabo Lekoba](https://github.com/ThaboXiaomi) <sub>&#64;ThaboXiaomi</sub> | **0** | 3 | <sub>Maseru</sub> |
-| 322 | [Tlotliso Tsotetsi](https://github.com/tloks) <sub>&#64;tloks</sub> | **0** | 3 | <sub>Lesotho</sub> |
-| 323 | [tsepo](https://github.com/TsepoNtelane) <sub>&#64;TsepoNtelane</sub> | **0** | 3 | <sub>Game room, Corner Workstation,…</sub> |
+| 302 | [tsepo](https://github.com/TsepoNtelane) <sub>&#64;TsepoNtelane</sub> | **0** | 4 | <sub>Game room, Corner Workstation,…</sub> |
+| 303 | [zippercaptaincacao](https://github.com/zippercaptaincacao) <sub>&#64;zippercaptaincacao</sub> | **0** | 4 | <sub>Lesotho (LS)</sub> |
+| 304 | [Thapelo Bernard Chinthochi](https://github.com/chinthochi) <sub>&#64;chinthochi</sub> | **0** | 3 | <sub>Lesotho</sub> |
+| 305 | [Mohau Alfred Ntlhola](https://github.com/CODE-alt333) <sub>&#64;CODE-alt333</sub> | **0** | 3 | <sub>Lesotho</sub> |
+| 306 | [Macambule Molatsa](https://github.com/Dianah22) <sub>&#64;Dianah22</sub> | **0** | 3 | <sub>Maseru, Lesotho</sub> |
+| 307 | [ForVix X10.5 PRO-ULTRA](https://github.com/Forvix-boop) <sub>&#64;Forvix-boop</sub> | **0** | 3 | <sub>Lesotho</sub> |
+| 308 | [Kananelo Masilo](https://github.com/KananeloMasilo) <sub>&#64;KananeloMasilo</sub> | **0** | 3 | <sub>Maseru, Lesotho</sub> |
+| 309 | [Molefi Molefi](https://github.com/molefiMolefi) <sub>&#64;molefiMolefi</sub> | **0** | 3 | <sub>Maseru</sub> |
+| 310 | [Napo](https://github.com/napo-marou) <sub>&#64;napo-marou</sub> | **0** | 3 | <sub>Lesotho</sub> |
+| 311 | [m0r4p3l1](https://github.com/nonstop13) <sub>&#64;nonstop13</sub> | **0** | 3 | <sub>Maseru</sub> |
+| 312 | [Tefo nonyana](https://github.com/nonyana) <sub>&#64;nonyana</sub> | **0** | 3 | <sub>Maseru, Thetsane</sub> |
+| 313 | [nthabiseng](https://github.com/nthabisen) <sub>&#64;nthabisen</sub> | **0** | 3 | <sub>Lesotho berea</sub> |
+| 314 | [Pabatso Morojele](https://github.com/Pabatso1) <sub>&#64;Pabatso1</sub> | **0** | 3 | <sub>Butha-Buthe, Lesotho</sub> |
+| 315 | [Nkopane Pholoana](https://github.com/Pholoana) <sub>&#64;Pholoana</sub> | **0** | 3 | <sub>Maseru, Lesotho</sub> |
+| 316 | [Pinkie Hanese](https://github.com/Pinkie-Hanese) <sub>&#64;Pinkie-Hanese</sub> | **0** | 3 | <sub>Lesotho, Maseru</sub> |
+| 317 | [RAMAKESANA](https://github.com/RAMAKESANA) <sub>&#64;RAMAKESANA</sub> | **0** | 3 | <sub>Maseru, Lesotho</sub> |
+| 318 | [riity.101](https://github.com/Riity) <sub>&#64;Riity</sub> | **0** | 3 | <sub>Maseru</sub> |
+| 319 | [Mpho Takalimane](https://github.com/secretomadanga) <sub>&#64;secretomadanga</sub> | **0** | 3 | <sub>Maseru</sub> |
+| 320 | [Sekake Lenka](https://github.com/sekake) <sub>&#64;sekake</sub> | **0** | 3 | <sub>Maseru</sub> |
+| 321 | [KEKETSO SIX](https://github.com/Six-Sudo64) <sub>&#64;Six-Sudo64</sub> | **0** | 3 | <sub>Maseru, Lesotho</sub> |
+| 322 | [Thabo Lekoba](https://github.com/ThaboXiaomi) <sub>&#64;ThaboXiaomi</sub> | **0** | 3 | <sub>Maseru</sub> |
+| 323 | [Tlotliso Tsotetsi](https://github.com/tloks) <sub>&#64;tloks</sub> | **0** | 3 | <sub>Lesotho</sub> |
 | 324 | [Tsepo Putsoane](https://github.com/TsepoPUT) <sub>&#64;TsepoPUT</sub> | **0** | 3 | <sub>Maseru, Lesotho</sub> |
 | 325 | [TSHEPANG NCHELA](https://github.com/Tshepang-Nchel) <sub>&#64;Tshepang-Nchel</sub> | **0** | 3 | <sub>koro koro Maseru</sub> |
 | 326 | [Tanka](https://github.com/ttlelima) <sub>&#64;ttlelima</sub> | **0** | 3 | <sub>Lesotho</sub> |
