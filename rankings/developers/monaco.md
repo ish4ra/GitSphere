@@ -332,16 +332,16 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/digitalonyx"><img src="https://avatars.githubusercontent.com/u/56935261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalonyx"><b>DigitalOnyx</b></a><br><sub>&#64;digitalonyx</sub></td>
+<td><a href="https://github.com/5TXdYWK"><img src="https://avatars.githubusercontent.com/u/82390521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5TXdYWK"><b>A Literal Pastry</b></a><br><sub>&#64;5TXdYWK</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">9</td>
+<td align="right">13</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/5TXdYWK"><img src="https://avatars.githubusercontent.com/u/82390521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5TXdYWK"><b>A Literal Pastry</b></a><br><sub>&#64;5TXdYWK</sub></td>
+<td><a href="https://github.com/digitalonyx"><img src="https://avatars.githubusercontent.com/u/56935261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalonyx"><b>DigitalOnyx</b></a><br><sub>&#64;digitalonyx</sub></td>
 <td align="right"><b>5</b></td>
-<td align="right">5</td>
+<td align="right">9</td>
 <td><sub>Monaco</sub></td>
 </tr>
 <tr>
@@ -800,19 +800,19 @@
 | 166 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **0** | 6 | <sub>Monaco</sub> |
 | 167 | [Haru](https://github.com/0xharuwndr) <sub>&#64;0xharuwndr</sub> | **0** | 5 | <sub>Monte-Carlo, Monaco</sub> |
 | 168 | [Gilang Nikifot](https://github.com/GilangNkh) <sub>&#64;GilangNkh</sub> | **0** | 5 | <sub>Monaco</sub> |
-| 169 | [UNVS.com](https://github.com/UnvsCom) <sub>&#64;UnvsCom</sub> | **0** | 5 | <sub>Monaco</sub> |
-| 170 | [VINS](https://github.com/1marcantoine) <sub>&#64;1marcantoine</sub> | **0** | 4 | <sub>Monaco</sub> |
-| 171 | [Vitaliy](https://github.com/Aldaramine7) <sub>&#64;Aldaramine7</sub> | **0** | 4 | <sub>Monaco</sub> |
-| 172 | [Takotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **0** | 4 | <sub>Monaco</sub> |
-| 173 | [CRM Conseil](https://github.com/crmconseil) <sub>&#64;crmconseil</sub> | **0** | 4 | <sub>Monaco</sub> |
-| 174 | [Harmonyameta](https://github.com/HarmonyaDAO) <sub>&#64;HarmonyaDAO</sub> | **0** | 4 | <sub>Monaco, London</sub> |
-| 175 | [Herve Levy](https://github.com/HERVELEV) <sub>&#64;HERVELEV</sub> | **0** | 4 | <sub>Monaco</sub> |
-| 176 | [Mees Wijnants &#124; Wolf of Washington](https://github.com/MeesWijnants) <sub>&#64;MeesWijnants</sub> | **0** | 4 | <sub>Monaco</sub> |
-| 177 | [Mohamed Nagara](https://github.com/mohamednagara) <sub>&#64;mohamednagara</sub> | **0** | 4 | <sub>Monaco</sub> |
-| 178 | [Pascal Noto](https://github.com/Pascal440) <sub>&#64;Pascal440</sub> | **0** | 4 | <sub>Monaco</sub> |
-| 179 | [nwaar](https://github.com/raawn) <sub>&#64;raawn</sub> | **0** | 4 | <sub>Monaco</sub> |
-| 180 | [RobinBasso](https://github.com/RobinBasso) <sub>&#64;RobinBasso</sub> | **0** | 4 | <sub>Monaco</sub> |
-| 181 | [stepandinamoo](https://github.com/stepandinamoo) <sub>&#64;stepandinamoo</sub> | **0** | 4 | <sub>Monako</sub> |
+| 169 | [stepandinamoo](https://github.com/stepandinamoo) <sub>&#64;stepandinamoo</sub> | **0** | 5 | <sub>Monako</sub> |
+| 170 | [UNVS.com](https://github.com/UnvsCom) <sub>&#64;UnvsCom</sub> | **0** | 5 | <sub>Monaco</sub> |
+| 171 | [VINS](https://github.com/1marcantoine) <sub>&#64;1marcantoine</sub> | **0** | 4 | <sub>Monaco</sub> |
+| 172 | [Vitaliy](https://github.com/Aldaramine7) <sub>&#64;Aldaramine7</sub> | **0** | 4 | <sub>Monaco</sub> |
+| 173 | [Takotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **0** | 4 | <sub>Monaco</sub> |
+| 174 | [CRM Conseil](https://github.com/crmconseil) <sub>&#64;crmconseil</sub> | **0** | 4 | <sub>Monaco</sub> |
+| 175 | [Harmonyameta](https://github.com/HarmonyaDAO) <sub>&#64;HarmonyaDAO</sub> | **0** | 4 | <sub>Monaco, London</sub> |
+| 176 | [Herve Levy](https://github.com/HERVELEV) <sub>&#64;HERVELEV</sub> | **0** | 4 | <sub>Monaco</sub> |
+| 177 | [Mees Wijnants &#124; Wolf of Washington](https://github.com/MeesWijnants) <sub>&#64;MeesWijnants</sub> | **0** | 4 | <sub>Monaco</sub> |
+| 178 | [Mohamed Nagara](https://github.com/mohamednagara) <sub>&#64;mohamednagara</sub> | **0** | 4 | <sub>Monaco</sub> |
+| 179 | [Pascal Noto](https://github.com/Pascal440) <sub>&#64;Pascal440</sub> | **0** | 4 | <sub>Monaco</sub> |
+| 180 | [nwaar](https://github.com/raawn) <sub>&#64;raawn</sub> | **0** | 4 | <sub>Monaco</sub> |
+| 181 | [RobinBasso](https://github.com/RobinBasso) <sub>&#64;RobinBasso</sub> | **0** | 4 | <sub>Monaco</sub> |
 | 182 | [942](https://github.com/0kxs) <sub>&#64;0kxs</sub> | **0** | 3 | <sub>Monaco</sub> |
 | 183 | [Akira Santhakumaran](https://github.com/A12334AZE) <sub>&#64;A12334AZE</sub> | **0** | 3 | <sub>Monaco</sub> |
 | 184 | [Andrea Bergamasco](https://github.com/andreacomplus) <sub>&#64;andreacomplus</sub> | **0** | 3 | <sub>Monaco</sub> |
@@ -1036,7 +1036,7 @@
 | Monte-Carlo | 6 | ████████ | #2 <a href="https://github.com/jz222">&#64;jz222</a> |
 | Nice | 4 | █████▍ | #75 <a href="https://github.com/ihorshto">&#64;ihorshto</a> |
 | Monte Carlo | 3 | ████ | #135 <a href="https://github.com/as-h">&#64;as-h</a> |
-| Monako | 3 | ████ | #181 <a href="https://github.com/stepandinamoo">&#64;stepandinamoo</a> |
+| Monako | 3 | ████ | #169 <a href="https://github.com/stepandinamoo">&#64;stepandinamoo</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

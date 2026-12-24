@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/socheatsok78"><img src="https://avatars.githubusercontent.com/u/4363857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/socheatsok78"><b>Socheat</b></a><br><sub>&#64;socheatsok78</sub></td>
-<td align="right"><b>316</b></td>
+<td align="right"><b>317</b></td>
 <td align="right">248</td>
 <td><sub>Cambodia</sub></td>
 </tr>
@@ -1316,8 +1316,8 @@
 | 666 | [Sovandara Rith](https://github.com/sovandara1607) <sub>&#64;sovandara1607</sub> | **8** | 62 | <sub>Phnom Penh, Cambodia</sub> |
 | 667 | [Nin Vannsan](https://github.com/VannsanNin) <sub>&#64;VannsanNin</sub> | **8** | 60 | <sub>Cambodia</sub> |
 | 668 | [Kakada CHHEANG](https://github.com/kakada) <sub>&#64;kakada</sub> | **8** | 57 | <sub>Phnom Penh, Cambodia</sub> |
-| 669 | [Ros Dul](https://github.com/Dulkh91) <sub>&#64;Dulkh91</sub> | **8** | 56 | <sub>Kep/Cambodia</sub> |
-| 670 | [PanhaPhin17](https://github.com/PanhaPhin) <sub>&#64;PanhaPhin</sub> | **8** | 56 | <sub>Cambodia</sub> |
+| 669 | [PanhaPhin17](https://github.com/PanhaPhin) <sub>&#64;PanhaPhin</sub> | **8** | 57 | <sub>Cambodia</sub> |
+| 670 | [Ros Dul](https://github.com/Dulkh91) <sub>&#64;Dulkh91</sub> | **8** | 56 | <sub>Kep/Cambodia</sub> |
 | 671 | [praseth-002](https://github.com/praseth-002) <sub>&#64;praseth-002</sub> | **8** | 55 | <sub>Cambodia, Phnom Penh</sub> |
 | 672 | [SOKHA SEN](https://github.com/sokhasen) <sub>&#64;sokhasen</sub> | **8** | 45 | <sub>Cambodia</sub> |
 | 673 | [Paing&#95;Visal](https://github.com/VisalPaing) <sub>&#64;VisalPaing</sub> | **8** | 44 | <sub>Cambodia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,124 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,115 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 32 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

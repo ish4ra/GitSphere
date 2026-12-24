@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><img src="https://github.com/dahromy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/dahromy/symfony-hexagonal-architecture"><b>dahromy/symfony-hexagonal-architecture</b></a><br><sub>Example of a Symfony application using Domain-Driven Design (DDD) and Test Driver Development (TDD) principes keeping t…</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>84</b></td>
 <td align="right">18</td>
 <td>PHP</td>
 </tr>
@@ -736,7 +736,7 @@
 | Python | 16 | ██████▏ | 681 | #10 <a href="https://github.com/netpr1s0ner/RuishuBypass">netpr1s0ner/RuishuBypass</a> |
 | Rust | 13 | █████ | 3.7k | #1 <a href="https://github.com/RivoLink/leaf">RivoLink/leaf</a> |
 | No language detected | 12 | ████▋ | 382 | #21 <a href="https://github.com/julkwel/madagascar-map">julkwel/madagascar-map</a> |
-| PHP | 6 | ██▎ | 308 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
+| PHP | 6 | ██▎ | 309 | #17 <a href="https://github.com/dahromy/symfony-hexagonal-architecture">dahromy/symfony-hexagonal-architecture</a> |
 | C | 5 | █▉ | 125 | #60 <a href="https://github.com/DavFilsDev/unix-toolbox-evolution">DavFilsDev/unix-toolbox-evolution</a> |
 | Lua | 4 | █▌ | 989 | #2 <a href="https://github.com/luckasRanarison/tailwind-tools.nvim">luckasRanarison/tailwind-tools.nvim</a> |
 | JavaScript | 4 | █▌ | 168 | #19 <a href="https://github.com/RajaRakoto/cntemad-repository">RajaRakoto/cntemad-repository</a> |

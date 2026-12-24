@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/albania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 830</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -220,157 +220,157 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><img src="https://github.com/orgito1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orgito1015/free-cybersecurity-certifications"><b>orgito1015/free-cybersecurity-certifications</b></a><br><sub>In this repository, you will find a collection of free cybersecurity courses, each offering a certificate upon completi…</sub></td>
+<td align="right"><b>115</b></td>
+<td align="right">14</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><img src="https://github.com/treshi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/treshi/daily-iptv.al"><b>treshi/daily-iptv.al</b></a><br><sub>m3u daily links</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">22</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Leeway-95.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs"><b>Leeway-95/TSA-TSQA-with-LLMs</b></a><br><sub>&#91;IJCAI 2026&#93; This is the supporting website for the paper &quot;From Time Series Analysis to Question Answering: A Survey in…</sub></td>
 <td align="right"><b>109</b></td>
 <td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><img src="https://github.com/timfayz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/timfayz/pretty"><b>timfayz/pretty</b></a><br><sub>Pretty printer for arbitrary data structures in Zig.</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">14</td>
 <td>Zig</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Orest-Z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Orest-Z/OmniCam"><b>Orest-Z/OmniCam</b></a><br><sub>Use your phone as a webcam on Windows — a virtual camera fed by your phone&#39;s browser over your own Wi-Fi. Nothing to in…</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/NiazMorshed2007.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NiazMorshed2007/popwola"><b>NiazMorshed2007/popwola</b></a><br><sub>Popwola: The ultimate no-code popup builder for powerful, customizable popups and stress-free engagement. ✨💪🚀</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">20</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/SxtBox.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SxtBox/TablePlus_1x_License_Activation"><b>SxtBox/TablePlus&#95;1x&#95;License&#95;Activation</b></a><br><sub>TablePlus Database Client Tools</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">11</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/eneajaho.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eneajaho/ngx-libs"><b>eneajaho/ngx-libs</b></a><br><sub>Angular Libraries Support lists community libs support for each Angular version</sub></td>
 <td align="right"><b>81</b></td>
 <td align="right">30</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/MesoOn"><b>redianmarku/MesoOn</b></a><br><sub>Online learning platform with Django</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">56</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/deniscerri.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/deniscerri/ytdlnis-packages"><b>deniscerri/ytdlnis-packages</b></a><br><sub>Builds and publishes packages used by YTDLnis</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">8</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/itsmaclol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/itsmaclol/oc-efi-maker"><b>itsmaclol/oc-efi-maker</b></a></td>
 <td align="right"><b>79</b></td>
 <td align="right">7</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/CityZenApp.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/CityZenApp/AndroidApp"><b>CityZenApp/AndroidApp</b></a><br><sub>CityZen Android App, OpenStreetMap base-map</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">29</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/kristiker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kristiker/source1import"><b>kristiker/source1import</b></a><br><sub>Import Source game content into Source 2</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/james-see.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/james-see/swatchify"><b>james-see/swatchify</b></a><br><sub>Extract dominant colors from images using k-means clustering</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">0</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/redianmarku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/redianmarku/youtube-autoupload-bot"><b>redianmarku/youtube-autoupload-bot</b></a><br><sub>This is a python/selenium script that can help you to upload videos in your youtube automatically.</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/fadion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/fadion/Bouncy"><b>fadion/Bouncy</b></a><br><sub>Map Elasticsearch results to Eloquent models</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">24</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/adamyi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adamyi/CTFProxy"><b>adamyi/CTFProxy</b></a><br><sub>Your ultimate infrastructure to run a CTF, with a BeyondCorp-like zero-trust network and simple infrastructure-as-code…</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">12</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/edisnord.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edisnord/relapse-y2jb"><b>edisnord/relapse-y2jb</b></a><br><sub>Relapse exploit ported to Y2JB.</sub></td>
 <td align="right"><b>69</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/edenkollcinaku.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/edenkollcinaku/ExpressiveUI"><b>edenkollcinaku/ExpressiveUI</b></a><br><sub>Material 3 Expressive components for SwiftUI</sub></td>
 <td align="right"><b>65</b></td>
 <td align="right">1</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/adlai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/adlai/scalpl"><b>adlai/scalpl</b></a><br><sub>volatility harvester prototype</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">20</td>
 <td>Common Lisp</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/pieroboseta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pieroboseta/APOCALYPSE"><b>pieroboseta/APOCALYPSE</b></a><br><sub>A 100% free curated collection of essential books and encyclopedias covering survival, medicine, science, history, geog…</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/reibengu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/reibengu/laravel-auto-validation"><b>reibengu/laravel-auto-validation</b></a><br><sub>This package will allow you to remove all manual validations from your controllers.</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">3</td>
 <td>PHP</td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><img src="https://github.com/orgito1015.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orgito1015/free-cybersecurity-certifications"><b>orgito1015/free-cybersecurity-certifications</b></a><br><sub>In this repository, you will find a collection of free cybersecurity courses, each offering a certificate upon completi…</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">5</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -737,7 +737,7 @@
 | Python | 15 | ███████ | 1.2k | #18 <a href="https://github.com/redianmarku/Django-Twitter-Clone">redianmarku/Django-Twitter-Clone</a> |
 | PHP | 9 | ████▎ | 1.9k | #4 <a href="https://github.com/banago/PHPloy">banago/PHPloy</a> |
 | Shell | 6 | ██▉ | 2.0k | #3 <a href="https://github.com/4lbH4cker/ALHacking">4lbH4cker/ALHacking</a> |
-| No language detected | 6 | ██▉ | 387 | #30 <a href="https://github.com/Leeway-95/TSA-TSQA-with-LLMs">Leeway-95/TSA-TSQA-with-LLMs</a> |
+| No language detected | 6 | ██▉ | 442 | #29 <a href="https://github.com/orgito1015/free-cybersecurity-certifications">orgito1015/free-cybersecurity-certifica…</a> |
 | Go | 4 | █▉ | 815 | #9 <a href="https://github.com/satellity/satellity">satellity/satellity</a> |
 | HTML | 3 | █▍ | 604 | #15 <a href="https://github.com/banago/simple-php-website">banago/simple-php-website</a> |
 | CSS | 3 | █▍ | 441 | #16 <a href="https://github.com/yesiamrocks/cssanimation">yesiamrocks/cssanimation</a> |
@@ -745,13 +745,13 @@
 | C++ | 2 | █ | 710 | #7 <a href="https://github.com/jp7677/dxvk-nvapi">jp7677/dxvk-nvapi</a> |
 | C | 2 | █ | 594 | #10 <a href="https://github.com/imatix/gsl">imatix/gsl</a> |
 | Swift | 2 | █ | 547 | #12 <a href="https://github.com/james-see/ltx-video-mac">james-see/ltx-video-mac</a> |
-| Java | 2 | █ | 115 | #39 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
+| Java | 2 | █ | 115 | #40 <a href="https://github.com/CityZenApp/AndroidApp">CityZenApp/AndroidApp</a> |
 | Makefile | 2 | █ | 79 | #60 <a href="https://github.com/redispade/device_xiaomi_grus-twrp">redispade/device&#95;xiaomi&#95;grus-twrp</a> |
 | Kotlin | 1 | ▌ | 12k | #1 <a href="https://github.com/deniscerri/ytdlnis">deniscerri/ytdlnis</a> |
 | Elixir | 1 | ▌ | 424 | #13 <a href="https://github.com/Zatvobor/tirexs">Zatvobor/tirexs</a> |
 | Nix | 1 | ▌ | 228 | #20 <a href="https://github.com/Baitinq/nixos-config">Baitinq/nixos-config</a> |
-| Zig | 1 | ▌ | 105 | #31 <a href="https://github.com/timfayz/pretty">timfayz/pretty</a> |
-| Common Lisp | 1 | ▌ | 62 | #47 <a href="https://github.com/adlai/scalpl">adlai/scalpl</a> |
+| Zig | 1 | ▌ | 105 | #32 <a href="https://github.com/timfayz/pretty">timfayz/pretty</a> |
+| Common Lisp | 1 | ▌ | 62 | #48 <a href="https://github.com/adlai/scalpl">adlai/scalpl</a> |
 | HCL | 1 | ▌ | 38 | #76 <a href="https://github.com/zeroabsolute/Terraform-AWS-ECS">zeroabsolute/Terraform-AWS-ECS</a> |
 | Dart | 1 | ▌ | 29 | #89 <a href="https://github.com/mario-neb/diyflutter">mario-neb/diyflutter</a> |
 
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 26 stars; 150 attributed candidates are tracked.
 - 104 multi-repository owners are queued for expansion.
-- **Location discovery:** term 73 of 141 in round 1.
+- **Location discovery:** term 76 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

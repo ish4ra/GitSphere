@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;128k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;128k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IL.json">JSON</a>
 
 </div>
 
@@ -458,17 +458,17 @@
 </tr>
 <tr>
 <td align="right">63</td>
+<td><a href="https://github.com/iddan"><img src="https://avatars.githubusercontent.com/u/12671072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iddan"><b>Iddan Aaronsohn</b></a><br><sub>&#64;iddan</sub></td>
+<td align="right"><b>326</b></td>
+<td align="right">104</td>
+<td><sub>Tel Aviv, Israel</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
 <td><a href="https://github.com/chavi362"><img src="https://avatars.githubusercontent.com/u/140444217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chavi362"><b>chavi362</b></a><br><sub>&#64;chavi362</sub></td>
 <td align="right"><b>325</b></td>
 <td align="right">48</td>
 <td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
-<td><a href="https://github.com/iddan"><img src="https://avatars.githubusercontent.com/u/12671072?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iddan"><b>Iddan Aaronsohn</b></a><br><sub>&#64;iddan</sub></td>
-<td align="right"><b>324</b></td>
-<td align="right">104</td>
-<td><sub>Tel Aviv, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">65</td>
@@ -516,7 +516,7 @@
 <td align="right">71</td>
 <td><a href="https://github.com/may215"><img src="https://avatars.githubusercontent.com/u/1849258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/may215"><b>Meir Shamay</b></a><br><sub>&#64;may215</sub></td>
 <td align="right"><b>308</b></td>
-<td align="right">114</td>
+<td align="right">113</td>
 <td><sub>Israel</sub></td>
 </tr>
 <tr>
@@ -535,17 +535,17 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/adamcohenhillel"><img src="https://avatars.githubusercontent.com/u/633840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamcohenhillel"><b>Adam Cohen Hillel</b></a><br><sub>&#64;adamcohenhillel</sub></td>
+<td align="right"><b>289</b></td>
+<td align="right">57</td>
+<td><sub>San Francisco &lt;&gt; Israel</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/gkorland"><img src="https://avatars.githubusercontent.com/u/753206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gkorland"><b>Guy Korland</b></a><br><sub>&#64;gkorland</sub></td>
 <td align="right"><b>287</b></td>
 <td align="right">245</td>
 <td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">75</td>
-<td><a href="https://github.com/adamcohenhillel"><img src="https://avatars.githubusercontent.com/u/633840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adamcohenhillel"><b>Adam Cohen Hillel</b></a><br><sub>&#64;adamcohenhillel</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">57</td>
-<td><sub>San Francisco &lt;&gt; Israel</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>
@@ -1099,21 +1099,21 @@
 | 457 | [Regev Brody](https://github.com/regevbr) <sub>&#64;regevbr</sub> | **59** | 108 | <sub>Israel</sub> |
 | 458 | [Stav Alfi](https://github.com/stavalfi) <sub>&#64;stavalfi</sub> | **59** | 95 | <sub>Israel</sub> |
 | 459 | [Dor Kleiman](https://github.com/configurator) <sub>&#64;configurator</sub> | **59** | 94 | <sub>Tel Aviv, Israel</sub> |
-| 460 | [Guy Vitelson](https://github.com/v1t3ls0n) <sub>&#64;v1t3ls0n</sub> | **59** | 82 | <sub>Israel</sub> |
-| 461 | [Ben Kalsky](https://github.com/BenKalsky) <sub>&#64;BenKalsky</sub> | **59** | 19 | <sub>Tel Aviv, Israel</sub> |
-| 462 | [Idan Yael](https://github.com/idanya) <sub>&#64;idanya</sub> | **59** | 16 | <sub>Tel Aviv, Israel</sub> |
-| 463 | [Ivan Panshin](https://github.com/ivanpanshin) <sub>&#64;ivanpanshin</sub> | **59** | 12 | <sub>Haifa, Israel</sub> |
-| 464 | [c4dynamics](https://github.com/c4dynamics) <sub>&#64;c4dynamics</sub> | **59** | 2 | <sub>Israel</sub> |
-| 465 | [Guy Luz](https://github.com/guyluz11) <sub>&#64;guyluz11</sub> | **58** | 183 | <sub>Israel</sub> |
-| 466 | [Denys Zadorozhnyi](https://github.com/greenhat) <sub>&#64;greenhat</sub> | **58** | 83 | <sub>Israel</sub> |
-| 467 | [Pavel &#39;PK&#39; Kaminsky](https://github.com/kaminskypavel) <sub>&#64;kaminskypavel</sub> | **58** | 78 | <sub>Tel-Aviv , Israel</sub> |
-| 468 | [Alon Horev](https://github.com/alonho) <sub>&#64;alonho</sub> | **58** | 39 | <sub>Tel Aviv Israel</sub> |
-| 469 | [Alex Kubica](https://github.com/alexkubica) <sub>&#64;alexkubica</sub> | **58** | 38 | <sub>Israel</sub> |
-| 470 | [Itamar Caspi](https://github.com/itamarcaspi) <sub>&#64;itamarcaspi</sub> | **58** | 33 | <sub>Israel</sub> |
-| 471 | [Eyal Trabelsi](https://github.com/eyaltrabelsi) <sub>&#64;eyaltrabelsi</sub> | **58** | 22 | <sub>Tel Aviv</sub> |
-| 472 | [Elad Mallel](https://github.com/eladmallel) <sub>&#64;eladmallel</sub> | **58** | 20 | <sub>Israel</sub> |
-| 473 | [Liron-Mizrahi](https://github.com/lironmiz) <sub>&#64;lironmiz</sub> | **58** | 20 | <sub>Israel</sub> |
-| 474 | [palmoni5](https://github.com/palmoni5) <sub>&#64;palmoni5</sub> | **57** | 107 | <sub>Israel</sub> |
+| 460 | [Ben Kalsky](https://github.com/BenKalsky) <sub>&#64;BenKalsky</sub> | **59** | 19 | <sub>Tel Aviv, Israel</sub> |
+| 461 | [Idan Yael](https://github.com/idanya) <sub>&#64;idanya</sub> | **59** | 16 | <sub>Tel Aviv, Israel</sub> |
+| 462 | [Ivan Panshin](https://github.com/ivanpanshin) <sub>&#64;ivanpanshin</sub> | **59** | 12 | <sub>Haifa, Israel</sub> |
+| 463 | [c4dynamics](https://github.com/c4dynamics) <sub>&#64;c4dynamics</sub> | **59** | 2 | <sub>Israel</sub> |
+| 464 | [Guy Luz](https://github.com/guyluz11) <sub>&#64;guyluz11</sub> | **58** | 183 | <sub>Israel</sub> |
+| 465 | [Denys Zadorozhnyi](https://github.com/greenhat) <sub>&#64;greenhat</sub> | **58** | 83 | <sub>Israel</sub> |
+| 466 | [Pavel &#39;PK&#39; Kaminsky](https://github.com/kaminskypavel) <sub>&#64;kaminskypavel</sub> | **58** | 78 | <sub>Tel-Aviv , Israel</sub> |
+| 467 | [Alon Horev](https://github.com/alonho) <sub>&#64;alonho</sub> | **58** | 39 | <sub>Tel Aviv Israel</sub> |
+| 468 | [Alex Kubica](https://github.com/alexkubica) <sub>&#64;alexkubica</sub> | **58** | 38 | <sub>Israel</sub> |
+| 469 | [Itamar Caspi](https://github.com/itamarcaspi) <sub>&#64;itamarcaspi</sub> | **58** | 33 | <sub>Israel</sub> |
+| 470 | [Eyal Trabelsi](https://github.com/eyaltrabelsi) <sub>&#64;eyaltrabelsi</sub> | **58** | 22 | <sub>Tel Aviv</sub> |
+| 471 | [Elad Mallel](https://github.com/eladmallel) <sub>&#64;eladmallel</sub> | **58** | 20 | <sub>Israel</sub> |
+| 472 | [Liron-Mizrahi](https://github.com/lironmiz) <sub>&#64;lironmiz</sub> | **58** | 20 | <sub>Israel</sub> |
+| 473 | [palmoni5](https://github.com/palmoni5) <sub>&#64;palmoni5</sub> | **57** | 107 | <sub>Israel</sub> |
+| 474 | [Guy Vitelson](https://github.com/v1t3ls0n) <sub>&#64;v1t3ls0n</sub> | **57** | 82 | <sub>Israel</sub> |
 | 475 | [Haggai Eran](https://github.com/haggaie) <sub>&#64;haggaie</sub> | **57** | 66 | <sub>Yokneam, Israel</sub> |
 | 476 | [Amit Dahan](https://github.com/amitdahan) <sub>&#64;amitdahan</sub> | **57** | 62 | <sub>Tel Aviv, Israel</sub> |
 | 477 | [Pavel Kerbel](https://github.com/kerbelp) <sub>&#64;kerbelp</sub> | **57** | 46 | <sub>Israel</sub> |

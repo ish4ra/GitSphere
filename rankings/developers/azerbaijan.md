@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 937</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 943</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -955,13 +955,13 @@
 | 313 | [Sabuhi Talibli](https://github.com/sabuhitalibli) <sub>&#64;sabuhitalibli</sub> | **36** | 0 | <sub>Baku, Azerbaijan</sub> |
 | 314 | [Elgun Abasguliyev](https://github.com/eabasguliyev) <sub>&#64;eabasguliyev</sub> | **35** | 145 | <sub>Baku, Azerbaijan</sub> |
 | 315 | [Nijat Aliyev](https://github.com/Developer-Nijat) <sub>&#64;Developer-Nijat</sub> | **35** | 67 | <sub>Azerbaijan, Baku</sub> |
-| 316 | [Rufet Huseynov](https://github.com/ruhuseyn) <sub>&#64;ruhuseyn</sub> | **35** | 53 | <sub>Azerbaijan, Baku</sub> |
-| 317 | [Narmin Gafarova](https://github.com/narmingafarova) <sub>&#64;narmingafarova</sub> | **35** | 46 | <sub>Baku, Azerbaijan</sub> |
-| 318 | [Arzu Hasanova](https://github.com/ArzuHasanova) <sub>&#64;ArzuHasanova</sub> | **35** | 34 | <sub>Baku, Azerbaijan</sub> |
-| 319 | [Jahid Jabizade](https://github.com/LCahid) <sub>&#64;LCahid</sub> | **35** | 28 | <sub>Azerbaijan</sub> |
-| 320 | [Emin Dabakhov](https://github.com/emin1731) <sub>&#64;emin1731</sub> | **35** | 26 | <sub>Baku, Azerbaijan</sub> |
-| 321 | [Emil Taciyev](https://github.com/emilTaci) <sub>&#64;emilTaci</sub> | **35** | 22 | <sub>Azerbaijan, Baku</sub> |
-| 322 | [Ali Karimli](https://github.com/Ali94k) <sub>&#64;Ali94k</sub> | **34** | 86 | <sub>Azerbaijan</sub> |
+| 316 | [Narmin Gafarova](https://github.com/narmingafarova) <sub>&#64;narmingafarova</sub> | **35** | 46 | <sub>Baku, Azerbaijan</sub> |
+| 317 | [Arzu Hasanova](https://github.com/ArzuHasanova) <sub>&#64;ArzuHasanova</sub> | **35** | 34 | <sub>Baku, Azerbaijan</sub> |
+| 318 | [Jahid Jabizade](https://github.com/LCahid) <sub>&#64;LCahid</sub> | **35** | 28 | <sub>Azerbaijan</sub> |
+| 319 | [Emin Dabakhov](https://github.com/emin1731) <sub>&#64;emin1731</sub> | **35** | 26 | <sub>Baku, Azerbaijan</sub> |
+| 320 | [Emil Taciyev](https://github.com/emilTaci) <sub>&#64;emilTaci</sub> | **35** | 22 | <sub>Azerbaijan, Baku</sub> |
+| 321 | [Ali Karimli](https://github.com/Ali94k) <sub>&#64;Ali94k</sub> | **34** | 86 | <sub>Azerbaijan</sub> |
+| 322 | [Rufet Huseynov](https://github.com/ruhuseyn) <sub>&#64;ruhuseyn</sub> | **34** | 53 | <sub>Azerbaijan, Baku</sub> |
 | 323 | [Tamerlan Mustafayev](https://github.com/tamerlankayak) <sub>&#64;tamerlankayak</sub> | **34** | 50 | <sub>Baku, Azerbaijan</sub> |
 | 324 | [Aisha](https://github.com/aishalieva0) <sub>&#64;aishalieva0</sub> | **34** | 41 | <sub>Azerbaijan</sub> |
 | 325 | [Gara Humbatov](https://github.com/humbatovqara) <sub>&#64;humbatovqara</sub> | **34** | 39 | <sub>Azerbaijan</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,082 attributed developers are tracked; the cutoff is 13 followers.
-- **Location discovery:** term 57 of 185 in round 1.
+- Organizations are excluded. 2,075 attributed developers are tracked; the cutoff is 13 followers.
+- **Location discovery:** term 60 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

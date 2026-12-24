@@ -6,9 +6,9 @@
 "terms": {"count":36,"fingerprint":"36:10b669c6"},
 "termIndex": 8,
 "specIndex": 0,
-"active": {"term":"Kigali","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-02T05:34:00Z","2026-12-21T15:25:18Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-11T19:42:40Z","2022-03-02T05:33:59Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-11T19:42:39Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T15:25:18.612Z","stats":{"splits":29,"leaves":27,"pages":83}},
+"active": {"term":"Kigali","kind":"users","queue":[{"metric":[0,0],"created":["2025-10-08T18:57:30Z","2026-12-21T15:25:18Z"],"cursor":"Y3Vyc29yOjIwMA==","page":5,"retrieved":200,"attempts":0},{"metric":[0,0],"created":["2024-07-26T22:29:40Z","2025-10-08T18:57:29Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-03-02T05:34:00Z","2024-07-26T22:29:39Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-11T19:42:40Z","2022-03-02T05:33:59Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-11T19:42:39Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T15:25:18.612Z","stats":{"splits":31,"leaves":27,"pages":87}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":323,"pages":263,"accounts":10125},
+"stats": {"requests":329,"pages":267,"accounts":10325},
 "updatedAt": "2026-12-21T15:25:18.612Z"
 }

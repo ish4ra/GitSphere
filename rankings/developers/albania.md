@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 830</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -199,45 +199,45 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgito1015"><b>PR0F3550R1</b></a><br><sub>&#64;orgito1015</sub></td>
+<td align="right"><b>86</b></td>
+<td align="right">104</td>
+<td><sub>Albania</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/nikolliervin"><img src="https://avatars.githubusercontent.com/u/45341025?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikolliervin"><b>undefined</b></a><br><sub>&#64;nikolliervin</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">29</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/devklajd"><img src="https://avatars.githubusercontent.com/u/145049182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devklajd"><b>Klajd Belishaku</b></a><br><sub>&#64;devklajd</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">5</td>
 <td><sub>Tirana, Albania</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/joanjanku2000"><img src="https://avatars.githubusercontent.com/u/78973605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joanjanku2000"><b>Joan Janku</b></a><br><sub>&#64;joanjanku2000</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">49</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/AndiXplorer"><img src="https://avatars.githubusercontent.com/u/44722617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndiXplorer"><b>Young Moon</b></a><br><sub>&#64;AndiXplorer</sub></td>
 <td align="right"><b>84</b></td>
 <td align="right">39</td>
 <td><sub>Albania</sub></td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/rinor"><img src="https://avatars.githubusercontent.com/u/1160245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rinor"><b>Rinor Hoxha</b></a><br><sub>&#64;rinor</sub></td>
 <td align="right"><b>83</b></td>
 <td align="right">131</td>
 <td><sub>Albania, Tirane</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/orgito1015"><img src="https://avatars.githubusercontent.com/u/86354243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orgito1015"><b>PR0F3550R1</b></a><br><sub>&#64;orgito1015</sub></td>
-<td align="right"><b>82</b></td>
-<td align="right">104</td>
-<td><sub>Albania</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -879,8 +879,8 @@
 | 245 | [Jul Kreshpaj](https://github.com/jkreshpaj) <sub>&#64;jkreshpaj</sub> | **11** | 16 | <sub>Tirana, Albania</sub> |
 | 246 | [Loren K.](https://github.com/lor1x) <sub>&#64;lor1x</sub> | **11** | 16 | <sub>Albania</sub> |
 | 247 | [Ilvio Cumani](https://github.com/IlviCumani) <sub>&#64;IlviCumani</sub> | **11** | 15 | <sub>Tirana/Albania</sub> |
-| 248 | [Endi](https://github.com/EndiYmeri) <sub>&#64;EndiYmeri</sub> | **11** | 14 | <sub>Tirana</sub> |
-| 249 | [Anest](https://github.com/Anest2009) <sub>&#64;Anest2009</sub> | **11** | 13 | <sub>Albania</sub> |
+| 248 | [Anest](https://github.com/Anest2009) <sub>&#64;Anest2009</sub> | **11** | 14 | <sub>Albania</sub> |
+| 249 | [Endi](https://github.com/EndiYmeri) <sub>&#64;EndiYmeri</sub> | **11** | 14 | <sub>Tirana</sub> |
 | 250 | [Arbër Mustafa](https://github.com/arbermustafa) <sub>&#64;arbermustafa</sub> | **11** | 8 | <sub>Tirana, Albania</sub> |
 
 </details>
@@ -1690,8 +1690,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,890 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 73 of 141 in round 1.
+- Organizations are excluded. 1,881 attributed developers are tracked; the cutoff is 1 followers.
+- **Location discovery:** term 76 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

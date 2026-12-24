@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;168k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;168k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NZ.json">JSON</a>
 
 </div>
 
@@ -593,7 +593,7 @@
 <td align="right">82</td>
 <td><a href="https://github.com/passcod"><img src="https://avatars.githubusercontent.com/u/155787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/passcod"><b>Félix Saparelli</b></a><br><sub>&#64;passcod</sub></td>
 <td align="right"><b>318</b></td>
-<td align="right">297</td>
+<td align="right">298</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
@@ -1187,14 +1187,14 @@
 | 537 | [Elliott.Wen](https://github.com/elliott-wen) <sub>&#64;elliott-wen</sub> | **63** | 129 | <sub>New Zealand</sub> |
 | 538 | [Jay Harris](https://github.com/fallaciousreasoning) <sub>&#64;fallaciousreasoning</sub> | **63** | 121 | <sub>Christchurch, New Zealand</sub> |
 | 539 | [Tom Setkowski](https://github.com/tomzo) <sub>&#64;tomzo</sub> | **63** | 95 | <sub>New Zealand</sub> |
-| 540 | [Jarrod Mosen](https://github.com/wub) <sub>&#64;wub</sub> | **63** | 89 | <sub>New Zealand</sub> |
-| 541 | [Mick Staugaard](https://github.com/staugaard) <sub>&#64;staugaard</sub> | **63** | 85 | <sub>Auckland, New Zealand</sub> |
-| 542 | [Paul Grey](https://github.com/paulgnz) <sub>&#64;paulgnz</sub> | **63** | 72 | <sub>New Zealand</sub> |
-| 543 | [Kieran Pilkington](https://github.com/KieranP) <sub>&#64;KieranP</sub> | **63** | 14 | <sub>New Zealand</sub> |
-| 544 | [Adrian Croucher](https://github.com/acroucher) <sub>&#64;acroucher</sub> | **63** | 8 | <sub>New Zealand</sub> |
-| 545 | [Josh McArthur](https://github.com/joshmcarthur) <sub>&#64;joshmcarthur</sub> | **63** | 0 | <sub>Wellington, NZ</sub> |
-| 546 | [Michael Homer](https://github.com/mwh) <sub>&#64;mwh</sub> | **63** | 0 | <sub>Wellington, NZ</sub> |
-| 547 | [Qiming Bao](https://github.com/14H034160212) <sub>&#64;14H034160212</sub> | **62** | 145 | <sub>Auckland, New Zealand</sub> |
+| 540 | [Mick Staugaard](https://github.com/staugaard) <sub>&#64;staugaard</sub> | **63** | 85 | <sub>Auckland, New Zealand</sub> |
+| 541 | [Paul Grey](https://github.com/paulgnz) <sub>&#64;paulgnz</sub> | **63** | 72 | <sub>New Zealand</sub> |
+| 542 | [Kieran Pilkington](https://github.com/KieranP) <sub>&#64;KieranP</sub> | **63** | 14 | <sub>New Zealand</sub> |
+| 543 | [Adrian Croucher](https://github.com/acroucher) <sub>&#64;acroucher</sub> | **63** | 8 | <sub>New Zealand</sub> |
+| 544 | [Josh McArthur](https://github.com/joshmcarthur) <sub>&#64;joshmcarthur</sub> | **63** | 0 | <sub>Wellington, NZ</sub> |
+| 545 | [Michael Homer](https://github.com/mwh) <sub>&#64;mwh</sub> | **63** | 0 | <sub>Wellington, NZ</sub> |
+| 546 | [Qiming Bao](https://github.com/14H034160212) <sub>&#64;14H034160212</sub> | **62** | 145 | <sub>Auckland, New Zealand</sub> |
+| 547 | [Jarrod Mosen](https://github.com/wub) <sub>&#64;wub</sub> | **62** | 89 | <sub>New Zealand</sub> |
 | 548 | [Jamie Sanson](https://github.com/jamiesanson) <sub>&#64;jamiesanson</sub> | **62** | 16 | <sub>New Zealand</sub> |
 | 549 | [TheKiwiCoder](https://github.com/thekiwicoder0) <sub>&#64;thekiwicoder0</sub> | **62** | 14 | <sub>New Zealand</sub> |
 | 550 | [Michael Any](https://github.com/michaelany) <sub>&#64;michaelany</sub> | **62** | 5 | <sub>New Zealand</sub> |

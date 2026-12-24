@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 979</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 986</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1414,8 +1414,8 @@
 | 756 | [Franyeliza Rodriguez Lanfranco](https://github.com/RlYeli02) <sub>&#64;RlYeli02</sub> | **10** | 23 | <sub>Dominican Republic.</sub> |
 | 757 | [Cesar Peña](https://github.com/cesar18pena) <sub>&#64;cesar18pena</sub> | **10** | 22 | <sub>Dominican Republic</sub> |
 | 758 | [José Doñe](https://github.com/josedoneguillen) <sub>&#64;josedoneguillen</sub> | **10** | 22 | <sub>Dominican Republic</sub> |
-| 759 | [Yuyi Kimura](https://github.com/ypk46) <sub>&#64;ypk46</sub> | **10** | 20 | <sub>Dominican Republic</sub> |
-| 760 | [Addison Reyes](https://github.com/AddisonReyes) <sub>&#64;AddisonReyes</sub> | **10** | 19 | <sub>Dominican Republic</sub> |
+| 759 | [Addison Reyes](https://github.com/AddisonReyes) <sub>&#64;AddisonReyes</sub> | **10** | 20 | <sub>Dominican Republic</sub> |
+| 760 | [Yuyi Kimura](https://github.com/ypk46) <sub>&#64;ypk46</sub> | **10** | 20 | <sub>Dominican Republic</sub> |
 | 761 | [Eddy Cordero](https://github.com/EddyCordero) <sub>&#64;EddyCordero</sub> | **10** | 18 | <sub>Santo Domingo Dominican Republic</sub> |
 | 762 | [Felix Ramirez](https://github.com/fj-ramirez) <sub>&#64;fj-ramirez</sub> | **10** | 18 | <sub>Dominican Republic</sub> |
 | 763 | [Jaime Rojas](https://github.com/lombritz) <sub>&#64;lombritz</sub> | **10** | 18 | <sub>Santo Domingo, Dominican Republ…</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,198 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,190 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 49 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

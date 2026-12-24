@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 935</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 941</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -757,14 +757,14 @@
 | 123 | [Leonel Guerrero](https://github.com/LemonMantis5571) <sub>&#64;LemonMantis5571</sub> | **35** | 20 | <sub>El Salvador</sub> |
 | 124 | [Alexander Siguenza](https://github.com/AlexanderSiguenza) <sub>&#64;AlexanderSiguenza</sub> | **34** | 141 | <sub>El salvador</sub> |
 | 125 | [Ernesto Hernández](https://github.com/Sortweste) <sub>&#64;Sortweste</sub> | **34** | 65 | <sub>San Salvador, El Salvador</sub> |
-| 126 | [Abdiel Martinez](https://github.com/Anb98) <sub>&#64;Anb98</sub> | **34** | 44 | <sub>El Salvador</sub> |
-| 127 | [J0keer](https://github.com/TheJokerDev) <sub>&#64;TheJokerDev</sub> | **34** | 37 | <sub>El Salvador</sub> |
-| 128 | [Jared Martinez](https://github.com/jaredcsv) <sub>&#64;jaredcsv</sub> | **34** | 17 | <sub>El Salvador</sub> |
-| 129 | [Ludwin Hernández](https://github.com/ludwin) <sub>&#64;ludwin</sub> | **34** | 11 | <sub>El Salvador</sub> |
-| 130 | [Henry Banchón](https://github.com/hbanchong) <sub>&#64;hbanchong</sub> | **34** | 1 | <sub>San Salvador, El Salvador</sub> |
-| 131 | [Charles](https://github.com/Chinaskidev) <sub>&#64;Chinaskidev</sub> | **33** | 48 | <sub>El Salvador</sub> |
-| 132 | [Wilmer Salazar](https://github.com/wkatir) <sub>&#64;wkatir</sub> | **33** | 23 | <sub>El Salvador</sub> |
-| 133 | [Edwin Díaz](https://github.com/DiazzzDev) <sub>&#64;DiazzzDev</sub> | **33** | 14 | <sub>El Salvador</sub> |
+| 126 | [J0keer](https://github.com/TheJokerDev) <sub>&#64;TheJokerDev</sub> | **34** | 37 | <sub>El Salvador</sub> |
+| 127 | [Jared Martinez](https://github.com/jaredcsv) <sub>&#64;jaredcsv</sub> | **34** | 17 | <sub>El Salvador</sub> |
+| 128 | [Ludwin Hernández](https://github.com/ludwin) <sub>&#64;ludwin</sub> | **34** | 11 | <sub>El Salvador</sub> |
+| 129 | [Henry Banchón](https://github.com/hbanchong) <sub>&#64;hbanchong</sub> | **34** | 1 | <sub>San Salvador, El Salvador</sub> |
+| 130 | [Charles](https://github.com/Chinaskidev) <sub>&#64;Chinaskidev</sub> | **33** | 48 | <sub>El Salvador</sub> |
+| 131 | [Wilmer Salazar](https://github.com/wkatir) <sub>&#64;wkatir</sub> | **33** | 23 | <sub>El Salvador</sub> |
+| 132 | [Edwin Díaz](https://github.com/DiazzzDev) <sub>&#64;DiazzzDev</sub> | **33** | 14 | <sub>El Salvador</sub> |
+| 133 | [Abdiel Martinez](https://github.com/Anb98) <sub>&#64;Anb98</sub> | **32** | 44 | <sub>El Salvador</sub> |
 | 134 | [Jorge Monge](https://github.com/Monge1h) <sub>&#64;Monge1h</sub> | **32** | 38 | <sub>El Salvador</sub> |
 | 135 | [Erick Ventura](https://github.com/erickvh) <sub>&#64;erickvh</sub> | **32** | 21 | <sub>Cuscatlán, El Salvador</sub> |
 | 136 | [Nixie](https://github.com/NixieNixi) <sub>&#64;NixieNixi</sub> | **32** | 13 | <sub>El Salvador</sub> |
@@ -798,12 +798,12 @@
 | 164 | [René Mayorga](https://github.com/rmayorga) <sub>&#64;rmayorga</sub> | **27** | 2 | <sub>El Salvador</sub> |
 | 165 | [Adrian Gomez](https://github.com/adriangomezme) <sub>&#64;adriangomezme</sub> | **27** | 1 | <sub>El Salvador</sub> |
 | 166 | [Fernando González](https://github.com/ferjgm98) <sub>&#64;ferjgm98</sub> | **26** | 53 | <sub>El Salvador</sub> |
-| 167 | [Juan Navarro](https://github.com/navnelson7) <sub>&#64;navnelson7</sub> | **26** | 44 | <sub>El Salvador</sub> |
-| 168 | [Douglas Cabrera](https://github.com/cabrera-evil) <sub>&#64;cabrera-evil</sub> | **26** | 29 | <sub>El Salvador</sub> |
-| 169 | [Thomas Le](https://github.com/duythongle) <sub>&#64;duythongle</sub> | **26** | 4 | <sub>California, US</sub> |
-| 170 | [Douglas Cerna](https://github.com/replaceafill) <sub>&#64;replaceafill</sub> | **26** | 1 | <sub>San Salvador, El Salvador</sub> |
-| 171 | [Ronald Tejada](https://github.com/ronaldris21) <sub>&#64;ronaldris21</sub> | **25** | 82 | <sub>El Salvador</sub> |
-| 172 | [Esperanza Dueñas](https://github.com/hopechan) <sub>&#64;hopechan</sub> | **25** | 56 | <sub>Santa Ana, El Salvador</sub> |
+| 167 | [Douglas Cabrera](https://github.com/cabrera-evil) <sub>&#64;cabrera-evil</sub> | **26** | 29 | <sub>El Salvador</sub> |
+| 168 | [Thomas Le](https://github.com/duythongle) <sub>&#64;duythongle</sub> | **26** | 4 | <sub>California, US</sub> |
+| 169 | [Douglas Cerna](https://github.com/replaceafill) <sub>&#64;replaceafill</sub> | **26** | 1 | <sub>San Salvador, El Salvador</sub> |
+| 170 | [Ronald Tejada](https://github.com/ronaldris21) <sub>&#64;ronaldris21</sub> | **25** | 82 | <sub>El Salvador</sub> |
+| 171 | [Esperanza Dueñas](https://github.com/hopechan) <sub>&#64;hopechan</sub> | **25** | 56 | <sub>Santa Ana, El Salvador</sub> |
+| 172 | [Juan Navarro](https://github.com/navnelson7) <sub>&#64;navnelson7</sub> | **25** | 44 | <sub>El Salvador</sub> |
 | 173 | [JESUS A LOPEZ](https://github.com/jlopvi) <sub>&#64;jlopvi</sub> | **25** | 39 | <sub>El Salvador</sub> |
 | 174 | [William Díaz](https://github.com/wdiazux) <sub>&#64;wdiazux</sub> | **25** | 22 | <sub>El Salvador</sub> |
 | 175 | [Mario Gallegos](https://github.com/mgallegos) <sub>&#64;mgallegos</sub> | **25** | 12 | <sub>El Salvador</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,996 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,989 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

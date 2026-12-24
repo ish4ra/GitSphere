@@ -6,9 +6,9 @@
 "terms": {"count":151,"fingerprint":"151:ac9eedea"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"United States","kind":"users","queue":[{"metric":[9,9],"created":["2017-04-28T05:37:37Z","2026-11-24T11:15:13Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[9,9],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:36Z"],"cursor":null,"page":1},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:15:13.139Z","stats":{"splits":41,"leaves":38,"pages":280}},
+"active": {"term":"United States","kind":"users","queue":[{"metric":[9,9],"created":["2007-10-01T00:00:00Z","2017-04-28T05:37:36Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T11:15:13.139Z","stats":{"splits":41,"leaves":39,"pages":286}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":321,"pages":280,"accounts":12743},
+"stats": {"requests":327,"pages":286,"accounts":13038},
 "updatedAt": "2026-11-24T11:15:13.139Z"
 }

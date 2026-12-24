@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 818</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -864,8 +864,8 @@
 | 230 | [Fabián Montoya](https://github.com/fabmnt) <sub>&#64;fabmnt</sub> | **13** | 15 | <sub>Nicaragua</sub> |
 | 231 | [Roland Barreto](https://github.com/rolandbarreto) <sub>&#64;rolandbarreto</sub> | **13** | 12 | <sub>Chinandega, Nicaragua.</sub> |
 | 232 | [Carlos Eduardo Torres](https://github.com/charly05tr) <sub>&#64;charly05tr</sub> | **13** | 9 | <sub>Managua, Nicaragua</sub> |
-| 233 | [Israel Fernández](https://github.com/Israbsuwu) <sub>&#64;Israbsuwu</sub> | **13** | 6 | <sub>Nicaragua</sub> |
-| 234 | [Talia Purdy](https://github.com/qianjinhao) <sub>&#64;qianjinhao</sub> | **13** | 6 | <sub>73199 ,Kozey Street ,Oswaldobur…</sub> |
+| 233 | [Talia Purdy](https://github.com/qianjinhao) <sub>&#64;qianjinhao</sub> | **13** | 7 | <sub>73199 ,Kozey Street ,Oswaldobur…</sub> |
+| 234 | [Israel Fernández](https://github.com/Israbsuwu) <sub>&#64;Israbsuwu</sub> | **13** | 6 | <sub>Nicaragua</sub> |
 | 235 | [Denis Cáceres](https://github.com/denamaru) <sub>&#64;denamaru</sub> | **13** | 3 | <sub>Managua, Nicaragua</sub> |
 | 236 | [mlpeter](https://github.com/mlpeter33) <sub>&#64;mlpeter33</sub> | **13** | 1 | <sub>Nicaragua</sub> |
 | 237 | [Andrea de la Roca](https://github.com/andreadelaroca) <sub>&#64;andreadelaroca</sub> | **12** | 61 | <sub>Managua, Nicaragua</sub> |

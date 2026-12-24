@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 919</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;36k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LV.json">JSON</a>
 
 </div>
 
@@ -768,9 +768,9 @@
 | 134 | [Pēteris Paikens](https://github.com/PeterisP) <sub>&#64;PeterisP</sub> | **39** | 23 | <sub>Riga, Latvia</sub> |
 | 135 | [ReWoxi](https://github.com/Meinos10) <sub>&#64;Meinos10</sub> | **39** | 19 | <sub>Latvia</sub> |
 | 136 | [Lauris](https://github.com/lalolel) <sub>&#64;lalolel</sub> | **39** | 8 | <sub>Latvia</sub> |
-| 137 | [Dmitrijs Balcers](https://github.com/dmitrijs-balcers) <sub>&#64;dmitrijs-balcers</sub> | **38** | 40 | <sub>Riga, Latvia</sub> |
-| 138 | [Markuss Demidovs](https://github.com/MarkDemidovs) <sub>&#64;MarkDemidovs</sub> | **38** | 28 | <sub>latvia, valmiera</sub> |
-| 139 | [Artem Smirnov](https://github.com/urpylka) <sub>&#64;urpylka</sub> | **37** | 182 | <sub>Riga, Latvia</sub> |
+| 137 | [Markuss Demidovs](https://github.com/MarkDemidovs) <sub>&#64;MarkDemidovs</sub> | **38** | 28 | <sub>latvia, valmiera</sub> |
+| 138 | [Artem Smirnov](https://github.com/urpylka) <sub>&#64;urpylka</sub> | **37** | 182 | <sub>Riga, Latvia</sub> |
+| 139 | [Dmitrijs Balcers](https://github.com/dmitrijs-balcers) <sub>&#64;dmitrijs-balcers</sub> | **37** | 40 | <sub>Riga, Latvia</sub> |
 | 140 | [Rihards Paskausks](https://github.com/paskausks) <sub>&#64;paskausks</sub> | **37** | 27 | <sub>Riga, Latvia</sub> |
 | 141 | [Triassic](https://github.com/RealTriassic) <sub>&#64;RealTriassic</sub> | **37** | 12 | <sub>Riga, Latvia</sub> |
 | 142 | [Karlis Grants](https://github.com/KGrants) <sub>&#64;KGrants</sub> | **37** | 7 | <sub>Riga, Latvia</sub> |

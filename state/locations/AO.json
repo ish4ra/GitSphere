@@ -6,9 +6,9 @@
 "terms": {"count":134,"fingerprint":"134:8ed7d82e"},
 "termIndex": 19,
 "specIndex": 0,
-"active": {"term":"Luanda","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-02T00:26:25Z","2024-07-26T16:30:48Z"],"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0},{"metric":[0,0],"created":["2017-05-11T16:17:37Z","2022-03-02T00:26:24Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-11T16:17:36Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T08:35:12.309Z","stats":{"splits":30,"leaves":28,"pages":85}},
+"active": {"term":"Luanda","kind":"users","queue":[{"metric":[0,0],"created":["2022-03-02T00:26:25Z","2024-07-26T16:30:48Z"],"cursor":"Y3Vyc29yOjQ1MA==","page":10,"retrieved":450,"attempts":0},{"metric":[0,0],"created":["2017-05-11T16:17:37Z","2022-03-02T00:26:24Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-11T16:17:36Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T08:35:12.309Z","stats":{"splits":30,"leaves":28,"pages":91}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":330,"pages":269,"accounts":9312},
+"stats": {"requests":336,"pages":275,"accounts":9612},
 "updatedAt": "2026-12-21T08:35:12.309Z"
 }

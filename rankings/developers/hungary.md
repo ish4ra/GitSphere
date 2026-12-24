@@ -234,16 +234,16 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/Gargaj"><img src="https://avatars.githubusercontent.com/u/1702533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gargaj"><b>Gargaj</b></a><br><sub>&#64;Gargaj</sub></td>
+<td><a href="https://github.com/kripod"><img src="https://avatars.githubusercontent.com/u/14854048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kripod"><b>Kristóf Poduszló</b></a><br><sub>&#64;kripod</sub></td>
 <td align="right"><b>318</b></td>
-<td align="right">48</td>
+<td align="right">206</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/kripod"><img src="https://avatars.githubusercontent.com/u/14854048?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kripod"><b>Kristóf Poduszló</b></a><br><sub>&#64;kripod</sub></td>
-<td align="right"><b>317</b></td>
-<td align="right">206</td>
+<td><a href="https://github.com/Gargaj"><img src="https://avatars.githubusercontent.com/u/1702533?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Gargaj"><b>Gargaj</b></a><br><sub>&#64;Gargaj</sub></td>
+<td align="right"><b>318</b></td>
+<td align="right">48</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
@@ -264,13 +264,13 @@
 <td align="right">35</td>
 <td><a href="https://github.com/conan513"><img src="https://avatars.githubusercontent.com/u/459246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/conan513"><b>ConanHUN</b></a><br><sub>&#64;conan513</sub></td>
 <td align="right"><b>282</b></td>
-<td align="right">251</td>
+<td align="right">256</td>
 <td><sub>Dalmand, Hungary</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/Nagraggini"><img src="https://avatars.githubusercontent.com/u/62719085?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nagraggini"><b>Andrea Freud</b></a><br><sub>&#64;Nagraggini</sub></td>
-<td align="right"><b>280</b></td>
+<td align="right"><b>281</b></td>
 <td align="right">27</td>
 <td><sub>Budapest</sub></td>
 </tr>

@@ -53,10 +53,10 @@
 </tr>
 <tr>
 <td align="right">4</td>
-<td><a href="https://github.com/Dreykovic"><img src="https://avatars.githubusercontent.com/u/122552210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dreykovic"><b>Birewa Audrey AMONA</b></a><br><sub>&#64;Dreykovic · 37 followers</sub></td>
-<td align="right"><b>1,680</b></td>
-<td align="right">1,517</td>
-<td align="right">84</td>
+<td><a href="https://github.com/Dreykovic"><img src="https://avatars.githubusercontent.com/u/122552210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dreykovic"><b>Birewa Audrey AMONA</b></a><br><sub>&#64;Dreykovic · 38 followers</sub></td>
+<td align="right"><b>1,640</b></td>
+<td align="right">1,476</td>
+<td align="right">85</td>
 <td align="right">0</td>
 <td align="right">74</td>
 </tr>
@@ -143,21 +143,21 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/Madbug1401"><img src="https://avatars.githubusercontent.com/u/88629373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Madbug1401"><b>Nicolay Santos</b></a><br><sub>&#64;Madbug1401 · 1 followers</sub></td>
+<td align="right"><b>285</b></td>
+<td align="right">239</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">37</td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/Brocy"><img src="https://avatars.githubusercontent.com/u/7512554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brocy"><b>Brocy Centeio</b></a><br><sub>&#64;Brocy · 22 followers</sub></td>
 <td align="right"><b>235</b></td>
 <td align="right">160</td>
 <td align="right">74</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/Madbug1401"><img src="https://avatars.githubusercontent.com/u/88629373?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Madbug1401"><b>Nicolay Santos</b></a><br><sub>&#64;Madbug1401 · 1 followers</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">185</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">37</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -188,19 +188,19 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/thismoon44"><img src="https://avatars.githubusercontent.com/u/79278824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thismoon44"><b>Sandro Fonseca</b></a><br><sub>&#64;thismoon44 · 22 followers</sub></td>
-<td align="right"><b>183</b></td>
-<td align="right">182</td>
-<td align="right">1</td>
+<td><a href="https://github.com/marcosmbbrito"><img src="https://avatars.githubusercontent.com/u/8974462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosmbbrito"><b>Marcos M. B. Brito</b></a><br><sub>&#64;marcosmbbrito · 8 followers</sub></td>
+<td align="right"><b>184</b></td>
+<td align="right">184</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">20</td>
-<td><a href="https://github.com/marcosmbbrito"><img src="https://avatars.githubusercontent.com/u/8974462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcosmbbrito"><b>Marcos M. B. Brito</b></a><br><sub>&#64;marcosmbbrito · 8 followers</sub></td>
-<td align="right"><b>182</b></td>
+<td><a href="https://github.com/thismoon44"><img src="https://avatars.githubusercontent.com/u/79278824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thismoon44"><b>Sandro Fonseca</b></a><br><sub>&#64;thismoon44 · 22 followers</sub></td>
+<td align="right"><b>183</b></td>
 <td align="right">182</td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1060,8 +1060,8 @@
 | 🥉 | [Alexsander Hamir](https://github.com/AlexsanderHamir) <sub>&#64;AlexsanderHamir</sub> | **565** | #1 |
 | 4 | [RIKIN SHAH , CSM](https://github.com/Rikinshah787) <sub>&#64;Rikinshah787</sub> | **191** | #6 |
 | 5 | [Nuno Lima](https://github.com/NunoLima10) <sub>&#64;NunoLima10</sub> | **145** | #11 |
-| 6 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **84** | #4 |
-| 7 | [Brocy Centeio](https://github.com/Brocy) <sub>&#64;Brocy</sub> | **74** | #14 |
+| 6 | [Birewa Audrey AMONA](https://github.com/Dreykovic) <sub>&#64;Dreykovic</sub> | **85** | #4 |
+| 7 | [Brocy Centeio](https://github.com/Brocy) <sub>&#64;Brocy</sub> | **74** | #15 |
 | 8 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **71** | #7 |
 | 9 | [Cliff Crosland](https://github.com/cliffcrosland) <sub>&#64;cliffcrosland</sub> | **43** | #30 |
 | 10 | [Arthur Henrique](https://github.com/arthurhenrique) <sub>&#64;arthurhenrique</sub> | **42** | #37 |
@@ -1095,7 +1095,7 @@
 | 🥈 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **71** | #2 |
 | 🥉 | [Benjamin C. Soosay Iwuchukwu](https://github.com/Benjaminsoosay) <sub>&#64;Benjaminsoosay</sub> | **63** | #9 |
 | 4 | [Alexsander Hamir](https://github.com/AlexsanderHamir) <sub>&#64;AlexsanderHamir</sub> | **37** | #1 |
-| 5 | [Nicolay Santos](https://github.com/Madbug1401) <sub>&#64;Madbug1401</sub> | **37** | #15 |
+| 5 | [Nicolay Santos](https://github.com/Madbug1401) <sub>&#64;Madbug1401</sub> | **37** | #14 |
 | 6 | [Raphaël Vigée](https://github.com/raphaelvigee) <sub>&#64;raphaelvigee</sub> | **24** | #3 |
 | 7 | [Anaxímeno Brito](https://github.com/anaximeno) <sub>&#64;anaximeno</sub> | **15** | #7 |
 | 8 | [Tiago Pires](https://github.com/tiagorspires) <sub>&#64;tiagorspires</sub> | **8** | #56 |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 868</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 873</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ZM.json">JSON</a>
 
 </div>
 
@@ -598,24 +598,24 @@
 </tr>
 <tr>
 <td align="right">83</td>
+<td><a href="https://github.com/cma1uba"><img src="https://avatars.githubusercontent.com/u/175833401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cma1uba"><b>Maluba Choonya</b></a><br><sub>&#64;cma1uba</sub></td>
+<td align="right"><b>48</b></td>
+<td align="right">27</td>
+<td><sub>Zambia</sub></td>
+</tr>
+<tr>
+<td align="right">84</td>
 <td><a href="https://github.com/hallix"><img src="https://avatars.githubusercontent.com/u/32382254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hallix"><b>Zita Tembo</b></a><br><sub>&#64;hallix</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">10</td>
 <td><sub>Lusaka Zambia</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/aubreyzulu"><img src="https://avatars.githubusercontent.com/u/20232062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aubreyzulu"><b>Aubrey Zulu</b></a><br><sub>&#64;aubreyzulu</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">145</td>
 <td><sub>Lusaka, Zambia</sub></td>
-</tr>
-<tr>
-<td align="right">85</td>
-<td><a href="https://github.com/cma1uba"><img src="https://avatars.githubusercontent.com/u/175833401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cma1uba"><b>Maluba Choonya</b></a><br><sub>&#64;cma1uba</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">27</td>
-<td><sub>Zambia</sub></td>
 </tr>
 <tr>
 <td align="right">86</td>
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,957 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 46 of 83 in round 1.
+- Organizations are excluded. 1,961 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 49 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -153,8 +153,8 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/doobox"><img src="https://avatars.githubusercontent.com/u/1026876?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/doobox"><b>Doobox</b></a><br><sub>&#64;doobox · 3 followers</sub></td>
-<td align="right"><b>409</b></td>
-<td align="right">394</td>
+<td align="right"><b>411</b></td>
+<td align="right">395</td>
 <td align="right">10</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -162,8 +162,8 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/JettHiggins"><img src="https://avatars.githubusercontent.com/u/181753252?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JettHiggins"><b>Jett Higgins</b></a><br><sub>&#64;JettHiggins · 3 followers</sub></td>
-<td align="right"><b>407</b></td>
-<td align="right">383</td>
+<td align="right"><b>406</b></td>
+<td align="right">382</td>
 <td align="right">13</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -431,19 +431,19 @@
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/Tyler2692"><img src="https://avatars.githubusercontent.com/u/197780611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tyler2692"><b>Tyler Keane</b></a><br><sub>&#64;Tyler2692 · 5 followers</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">68</td>
-<td align="right">0</td>
+<td><a href="https://github.com/kai-ai-ver32"><img src="https://avatars.githubusercontent.com/u/171768313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kai-ai-ver32"><b>Kai Lindemer</b></a><br><sub>&#64;kai-ai-ver32 · 3 followers</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">76</td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">47</td>
-<td><a href="https://github.com/kai-ai-ver32"><img src="https://avatars.githubusercontent.com/u/171768313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kai-ai-ver32"><b>Kai Lindemer</b></a><br><sub>&#64;kai-ai-ver32 · 3 followers</sub></td>
-<td align="right"><b>80</b></td>
-<td align="right">73</td>
-<td align="right">4</td>
+<td><a href="https://github.com/Tyler2692"><img src="https://avatars.githubusercontent.com/u/197780611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tyler2692"><b>Tyler Keane</b></a><br><sub>&#64;Tyler2692 · 5 followers</sub></td>
+<td align="right"><b>81</b></td>
+<td align="right">68</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -521,18 +521,18 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><a href="https://github.com/filmstarr"><img src="https://avatars.githubusercontent.com/u/7086227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filmstarr"><b>Ross Huelin</b></a><br><sub>&#64;filmstarr · 11 followers</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">59</td>
-<td align="right">0</td>
+<td><a href="https://github.com/sguzek"><img src="https://avatars.githubusercontent.com/u/37941870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sguzek"><b>Slawek Guzek</b></a><br><sub>&#64;sguzek · 3 followers</sub></td>
+<td align="right"><b>64</b></td>
+<td align="right">57</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">57</td>
-<td><a href="https://github.com/sguzek"><img src="https://avatars.githubusercontent.com/u/37941870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sguzek"><b>Slawek Guzek</b></a><br><sub>&#64;sguzek · 3 followers</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">54</td>
+<td><a href="https://github.com/filmstarr"><img src="https://avatars.githubusercontent.com/u/7086227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/filmstarr"><b>Ross Huelin</b></a><br><sub>&#64;filmstarr · 11 followers</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">59</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1129,7 +1129,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 617 of 619 discovered developers (2 awaiting measurement).
+- **Measured:** 619 of 619 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 17 in round 1.

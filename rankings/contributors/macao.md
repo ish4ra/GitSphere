@@ -242,7 +242,7 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/ygqygq2"><img src="https://avatars.githubusercontent.com/u/17672440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ygqygq2"><b>Chinge Yang</b></a><br><sub>&#64;ygqygq2 · 30 followers</sub></td>
+<td><a href="https://github.com/ygqygq2"><img src="https://avatars.githubusercontent.com/u/17672440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ygqygq2"><b>Chinge Yang</b></a><br><sub>&#64;ygqygq2 · 29 followers</sub></td>
 <td align="right"><b>580</b></td>
 <td align="right">543</td>
 <td align="right">2</td>
@@ -746,7 +746,7 @@
 </tr>
 <tr>
 <td align="right">81</td>
-<td><a href="https://github.com/surun7"><img src="https://avatars.githubusercontent.com/u/72337451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/surun7"><b>Runqi Su</b></a><br><sub>&#64;surun7 · 10 followers</sub></td>
+<td><a href="https://github.com/surun7"><img src="https://avatars.githubusercontent.com/u/72337451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/surun7"><b>Runqi Su</b></a><br><sub>&#64;surun7 · 8 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">108</td>
 <td align="right">0</td>
@@ -1042,21 +1042,21 @@
 | 206 | [stanley1028](https://github.com/stanley-1028) <sub>&#64;stanley-1028</sub> | **28** | 2 | 3 | 0 | 17 |
 | 207 | [QIU JIAYUE](https://github.com/drunkprogrammer) <sub>&#64;drunkprogrammer</sub> | **27** | 26 | 0 | 0 | 0 |
 | 208 | [Harries](https://github.com/zhhyl) <sub>&#64;zhhyl</sub> | **27** | 1 | 0 | 0 | 4 |
-| 209 | [S. Wei](https://github.com/PeonyMuds) <sub>&#64;PeonyMuds</sub> | **26** | 21 | 0 | 0 | 0 |
-| 210 | [Elena](https://github.com/sh06y) <sub>&#64;sh06y</sub> | **26** | 16 | 3 | 0 | 1 |
-| 211 | [Jing Ning,Xie](https://github.com/tele-boy) <sub>&#64;tele-boy</sub> | **26** | 14 | 3 | 0 | 1 |
-| 212 | [Qingbiao Li](https://github.com/QingbiaoLi) <sub>&#64;QingbiaoLi</sub> | **25** | 23 | 0 | 0 | 0 |
-| 213 | [Ceebo](https://github.com/CheeseBoo) <sub>&#64;CheeseBoo</sub> | **25** | 22 | 0 | 0 | 0 |
-| 214 | [&#95;space&#95;junk&#95;](https://github.com/Zhao-Qiao) <sub>&#64;Zhao-Qiao</sub> | **25** | 22 | 1 | 0 | 0 |
-| 215 | [Simon CHEN](https://github.com/umsimonchen) <sub>&#64;umsimonchen</sub> | **25** | 22 | 0 | 0 | 2 |
-| 216 | [Karl Tang](https://github.com/ZeppelinSCB) <sub>&#64;ZeppelinSCB</sub> | **25** | 20 | 2 | 0 | 0 |
-| 217 | [初冬酒](https://github.com/awsl5714) <sub>&#64;awsl5714</sub> | **25** | 17 | 0 | 0 | 0 |
-| 218 | [Thomas Wu](https://github.com/thomaswlh) <sub>&#64;thomaswlh</sub> | **25** | 11 | 8 | 0 | 1 |
-| 219 | [Vanessa Lam](https://github.com/vanlmlam) <sub>&#64;vanlmlam</sub> | **24** | 20 | 0 | 0 | 0 |
-| 220 | [Ruibin Liu](https://github.com/ruibinliu) <sub>&#64;ruibinliu</sub> | **24** | 16 | 0 | 0 | 0 |
-| 221 | [James](https://github.com/DrFermion) <sub>&#64;DrFermion</sub> | **24** | 11 | 1 | 1 | 6 |
-| 222 | [Xelio Cheong](https://github.com/Xelio) <sub>&#64;Xelio</sub> | **24** | 2 | 14 | 0 | 1 |
-| 223 | [HzDuo](https://github.com/DwHz) <sub>&#64;DwHz</sub> | **24** | 0 | 4 | 0 | 0 |
+| 209 | [Elena](https://github.com/sh06y) <sub>&#64;sh06y</sub> | **26** | 16 | 3 | 0 | 1 |
+| 210 | [Jing Ning,Xie](https://github.com/tele-boy) <sub>&#64;tele-boy</sub> | **26** | 14 | 3 | 0 | 1 |
+| 211 | [Qingbiao Li](https://github.com/QingbiaoLi) <sub>&#64;QingbiaoLi</sub> | **25** | 23 | 0 | 0 | 0 |
+| 212 | [Ceebo](https://github.com/CheeseBoo) <sub>&#64;CheeseBoo</sub> | **25** | 22 | 0 | 0 | 0 |
+| 213 | [&#95;space&#95;junk&#95;](https://github.com/Zhao-Qiao) <sub>&#64;Zhao-Qiao</sub> | **25** | 22 | 1 | 0 | 0 |
+| 214 | [Simon CHEN](https://github.com/umsimonchen) <sub>&#64;umsimonchen</sub> | **25** | 22 | 0 | 0 | 2 |
+| 215 | [初冬酒](https://github.com/awsl5714) <sub>&#64;awsl5714</sub> | **25** | 17 | 0 | 0 | 0 |
+| 216 | [Thomas Wu](https://github.com/thomaswlh) <sub>&#64;thomaswlh</sub> | **25** | 11 | 8 | 0 | 1 |
+| 217 | [Vanessa Lam](https://github.com/vanlmlam) <sub>&#64;vanlmlam</sub> | **24** | 20 | 0 | 0 | 0 |
+| 218 | [Ruibin Liu](https://github.com/ruibinliu) <sub>&#64;ruibinliu</sub> | **24** | 16 | 0 | 0 | 0 |
+| 219 | [James](https://github.com/DrFermion) <sub>&#64;DrFermion</sub> | **24** | 11 | 1 | 1 | 6 |
+| 220 | [Xelio Cheong](https://github.com/Xelio) <sub>&#64;Xelio</sub> | **24** | 2 | 14 | 0 | 1 |
+| 221 | [HzDuo](https://github.com/DwHz) <sub>&#64;DwHz</sub> | **24** | 0 | 4 | 0 | 0 |
+| 222 | [Karl Tang](https://github.com/ZeppelinSCB) <sub>&#64;ZeppelinSCB</sub> | **23** | 19 | 1 | 0 | 0 |
+| 223 | [S. Wei](https://github.com/PeonyMuds) <sub>&#64;PeonyMuds</sub> | **23** | 19 | 0 | 0 | 0 |
 | 224 | [eesooong](https://github.com/Sestunnwed) <sub>&#64;Sestunnwed</sub> | **23** | 17 | 2 | 0 | 2 |
 | 225 | [LenkMat&#95;临空牧野](https://github.com/Lenkmat) <sub>&#64;Lenkmat</sub> | **23** | 13 | 1 | 0 | 1 |
 | 226 | [Jarvis Ao Ieong](https://github.com/jarvisaoieong) <sub>&#64;jarvisaoieong</sub> | **23** | 2 | 2 | 0 | 14 |

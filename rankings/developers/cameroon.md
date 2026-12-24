@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/kenrique100"><img src="https://avatars.githubusercontent.com/u/72971484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenrique100"><b>Kenrique &#95;Ngwa</b></a><br><sub>&#64;kenrique100</sub></td>
-<td align="right"><b>285</b></td>
-<td align="right">109</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/tchafros"><img src="https://avatars.githubusercontent.com/u/10420295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tchafros"><b>Pr.-Dr.-Ing. Franklin Tchakounté</b></a><br><sub>&#64;tchafros</sub></td>
 <td align="right"><b>284</b></td>
 <td align="right">8</td>
 <td><sub>Ngaoundéré</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/kenrique100"><img src="https://avatars.githubusercontent.com/u/72971484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kenrique100"><b>Kenrique &#95;Ngwa</b></a><br><sub>&#64;kenrique100</sub></td>
+<td align="right"><b>283</b></td>
+<td align="right">109</td>
+<td><sub>Cameroon</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -906,7 +906,7 @@
 | 264 | [Mbe Mbe Mindjana Loic Henri](https://github.com/MbeHenri) <sub>&#64;MbeHenri</sub> | **25** | 32 | <sub>cameroon</sub> |
 | 265 | [Ronisia](https://github.com/ronisia-a11) <sub>&#64;ronisia-a11</sub> | **25** | 29 | <sub>Douala, Cameroun</sub> |
 | 266 | [Ching Keziah](https://github.com/Chingkeziah) <sub>&#64;Chingkeziah</sub> | **25** | 23 | <sub>Cameroon</sub> |
-| 267 | [Jorel ABESSOLO](https://github.com/jorelabessolo) <sub>&#64;jorelabessolo</sub> | **25** | 21 | <sub>Cameroon</sub> |
+| 267 | [Jorel ABESSOLO](https://github.com/jorelabessolo) <sub>&#64;jorelabessolo</sub> | **25** | 22 | <sub>Cameroon</sub> |
 | 268 | [Jema](https://github.com/realJema) <sub>&#64;realJema</sub> | **24** | 125 | <sub>cameroon</sub> |
 | 269 | [Eldrige](https://github.com/eldrige) <sub>&#64;eldrige</sub> | **24** | 117 | <sub>Cameroon</sub> |
 | 270 | [Nembot Jules](https://github.com/NembotJules) <sub>&#64;NembotJules</sub> | **24** | 113 | <sub>Douala, Cameroun</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,047 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,038 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 16 of 115 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

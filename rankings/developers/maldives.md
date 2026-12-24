@@ -367,45 +367,45 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/hilarl"><img src="https://avatars.githubusercontent.com/u/683555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hilarl"><b>Hilal Agil</b></a><br><sub>&#64;hilarl</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">2</td>
-<td><sub>Male&#39;, Maldives</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/muawwaz"><img src="https://avatars.githubusercontent.com/u/5165168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/muawwaz"><b>Muawwaz</b></a><br><sub>&#64;muawwaz</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">118</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/mfzl"><img src="https://avatars.githubusercontent.com/u/1782950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mfzl"><b>Fazal</b></a><br><sub>&#64;mfzl</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">75</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/mismaah"><img src="https://avatars.githubusercontent.com/u/48324626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mismaah"><b>mismaah</b></a><br><sub>&#64;mismaah</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">21</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/naxeem"><img src="https://avatars.githubusercontent.com/u/1323610?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naxeem"><b>Ahmed Naxeem</b></a><br><sub>&#64;naxeem</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">13</td>
 <td><sub>Maldives</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">54</td>
 <td><a href="https://github.com/lishaan"><img src="https://avatars.githubusercontent.com/u/22313354?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lishaan"><b>lishaan</b></a><br><sub>&#64;lishaan</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">4</td>
 <td><sub>Malé, Maldives</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
+<td><a href="https://github.com/hilarl"><img src="https://avatars.githubusercontent.com/u/683555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hilarl"><b>Hilal Agil</b></a><br><sub>&#64;hilarl</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">2</td>
+<td><sub>Male&#39;, Maldives</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>

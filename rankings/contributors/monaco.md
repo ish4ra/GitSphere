@@ -251,6 +251,15 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/PierreThoumsin"><img src="https://avatars.githubusercontent.com/u/78347899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PierreThoumsin"><b>PierTho</b></a><br><sub>&#64;PierreThoumsin · 0 followers</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">22</td>
+<td align="right">21</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/Yurik001"><img src="https://avatars.githubusercontent.com/u/158228874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Yurik001"><b>Yurik001</b></a><br><sub>&#64;Yurik001 · 0 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">42</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/100020001"><img src="https://avatars.githubusercontent.com/u/33481047?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/100020001"><b>Wh1z</b></a><br><sub>&#64;100020001 · 0 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">41</td>
@@ -268,7 +277,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/SAVKALEGA"><img src="https://avatars.githubusercontent.com/u/70808686?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SAVKALEGA"><b>Viacheslav Bondar</b></a><br><sub>&#64;SAVKALEGA · 0 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">33</td>
@@ -277,16 +286,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><a href="https://github.com/PierreThoumsin"><img src="https://avatars.githubusercontent.com/u/78347899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PierreThoumsin"><b>PierTho</b></a><br><sub>&#64;PierreThoumsin · 0 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">19</td>
-<td align="right">19</td>
-<td align="right">0</td>
+<td align="right">30</td>
+<td><a href="https://github.com/stepandinamoo"><img src="https://avatars.githubusercontent.com/u/146981045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepandinamoo"><b>stepandinamoo</b></a><br><sub>&#64;stepandinamoo · 0 followers</sub></td>
+<td align="right"><b>40</b></td>
+<td align="right">26</td>
+<td align="right">9</td>
+<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/uncave"><img src="https://avatars.githubusercontent.com/u/135662861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uncave"><b>uncave</b></a><br><sub>&#64;uncave · 2 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">37</td>
@@ -295,7 +304,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
+<td><a href="https://github.com/5TXdYWK"><img src="https://avatars.githubusercontent.com/u/82390521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5TXdYWK"><b>A Literal Pastry</b></a><br><sub>&#64;5TXdYWK · 5 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">12</td>
+<td align="right">11</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
 <td><a href="https://github.com/mortii"><img src="https://avatars.githubusercontent.com/u/15674619?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mortii"><b>mortii</b></a><br><sub>&#64;mortii · 13 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">27</td>
@@ -304,7 +322,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">34</td>
 <td><a href="https://github.com/HedgeQuantX"><img src="https://avatars.githubusercontent.com/u/62967690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HedgeQuantX"><b>HedgeQuant𝕏</b></a><br><sub>&#64;HedgeQuantX · 21 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">0</td>
@@ -313,16 +331,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">33</td>
-<td><a href="https://github.com/stepandinamoo"><img src="https://avatars.githubusercontent.com/u/146981045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stepandinamoo"><b>stepandinamoo</b></a><br><sub>&#64;stepandinamoo · 0 followers</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">21</td>
-<td align="right">7</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/Akira98000"><img src="https://avatars.githubusercontent.com/u/75495075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akira98000"><b>Santhakumaran Akira</b></a><br><sub>&#64;Akira98000 · 38 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">30</td>
@@ -331,7 +340,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><a href="https://github.com/web3devworld"><img src="https://avatars.githubusercontent.com/u/201575256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/web3devworld"><b>Volta.Quest</b></a><br><sub>&#64;web3devworld · 0 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">27</td>
@@ -340,7 +349,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><a href="https://github.com/megladyshev"><img src="https://avatars.githubusercontent.com/u/298342755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/megladyshev"><b>Ivan Gladyshev</b></a><br><sub>&#64;megladyshev · 1 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">25</td>
@@ -349,7 +358,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><a href="https://github.com/MeesWijnants"><img src="https://avatars.githubusercontent.com/u/351471511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MeesWijnants"><b>Mees Wijnants &#124; Wolf of Washington</b></a><br><sub>&#64;MeesWijnants · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">22</td>
@@ -358,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/digitalonyx"><img src="https://avatars.githubusercontent.com/u/56935261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/digitalonyx"><b>DigitalOnyx</b></a><br><sub>&#64;digitalonyx · 5 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">19</td>
@@ -367,21 +376,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Vxsilisk"><img src="https://avatars.githubusercontent.com/u/80189928?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vxsilisk"><b>Bless</b></a><br><sub>&#64;Vxsilisk · 7 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">20</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/5TXdYWK"><img src="https://avatars.githubusercontent.com/u/82390521?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5TXdYWK"><b>A Literal Pastry</b></a><br><sub>&#64;5TXdYWK · 5 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">12</td>
-<td align="right">9</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -997,7 +997,7 @@
 | 6 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **47** | #8 |
 | 7 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **30** | #5 |
 | 8 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **24** | #9 |
-| 9 | [PierTho](https://github.com/PierreThoumsin) <sub>&#64;PierreThoumsin</sub> | **19** | #29 |
+| 9 | [PierTho](https://github.com/PierreThoumsin) <sub>&#64;PierreThoumsin</sub> | **21** | #26 |
 | 10 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **18** | #11 |
 
 </details>
@@ -1009,13 +1009,13 @@
 | --: | :-- | --: | --: |
 | 🥇 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **12** | #8 |
 | 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **10** | #4 |
-| 🥉 | [mortii](https://github.com/mortii) <sub>&#64;mortii</sub> | **3** | #31 |
-| 4 | [HedgeQuant𝕏](https://github.com/HedgeQuantX) <sub>&#64;HedgeQuantX</sub> | **2** | #32 |
+| 🥉 | [mortii](https://github.com/mortii) <sub>&#64;mortii</sub> | **3** | #33 |
+| 4 | [HedgeQuant𝕏](https://github.com/HedgeQuantX) <sub>&#64;HedgeQuantX</sub> | **2** | #34 |
 | 5 | [Aleksandr Vallejo-Sánchez](https://github.com/alekzandev) <sub>&#64;alekzandev</sub> | **2** | #76 |
 | 6 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **1** | #9 |
 | 7 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **1** | #11 |
-| 8 | [stepandinamoo](https://github.com/stepandinamoo) <sub>&#64;stepandinamoo</sub> | **1** | #33 |
-| 9 | [A Literal Pastry](https://github.com/5TXdYWK) <sub>&#64;5TXdYWK</sub> | **1** | #40 |
+| 8 | [stepandinamoo](https://github.com/stepandinamoo) <sub>&#64;stepandinamoo</sub> | **1** | #30 |
+| 9 | [A Literal Pastry](https://github.com/5TXdYWK) <sub>&#64;5TXdYWK</sub> | **1** | #32 |
 
 </details>
 

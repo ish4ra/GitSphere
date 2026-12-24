@@ -44,12 +44,12 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/hilarl"><img src="https://avatars.githubusercontent.com/u/683555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hilarl"><b>Hilal Agil</b></a><br><sub>&#64;hilarl · 27 followers</sub></td>
-<td align="right"><b>1,793</b></td>
-<td align="right">1,636</td>
-<td align="right">141</td>
+<td><a href="https://github.com/hilarl"><img src="https://avatars.githubusercontent.com/u/683555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hilarl"><b>Hilal Agil</b></a><br><sub>&#64;hilarl · 25 followers</sub></td>
+<td align="right"><b>1,674</b></td>
+<td align="right">1,522</td>
+<td align="right">137</td>
 <td align="right">0</td>
-<td align="right">15</td>
+<td align="right">14</td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -1224,8 +1224,8 @@
 | --: | :-- | --: | --: |
 | 🥇 | [crockalet](https://github.com/crockalet) <sub>&#64;crockalet</sub> | **238** | #6 |
 | 🥈 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **205** | #12 |
-| 🥉 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **141** | #3 |
-| 4 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **138** | #21 |
+| 🥉 | [Ismath](https://github.com/ismathz) <sub>&#64;ismathz</sub> | **138** | #21 |
+| 4 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **137** | #3 |
 | 5 | [Hussain Faruhaan](https://github.com/TheRealFaruhaan) <sub>&#64;TheRealFaruhaan</sub> | **132** | #7 |
 | 6 | [Hussain Fazaal](https://github.com/fazofazaal) <sub>&#64;fazofazaal</sub> | **123** | #15 |
 | 7 | [Asadh Shujau](https://github.com/asadhshujau) <sub>&#64;asadhshujau</sub> | **73** | #28 |
@@ -1265,7 +1265,7 @@
 | 5 | [fISHIE](https://github.com/WhoIsFishie) <sub>&#64;WhoIsFishie</sub> | **32** | #29 |
 | 6 | [Fathimath Malaak Jaufar](https://github.com/reseachrandomv) <sub>&#64;reseachrandomv</sub> | **21** | #25 |
 | 7 | [Ameer Dawood](https://github.com/ameer1234567890) <sub>&#64;ameer1234567890</sub> | **17** | #27 |
-| 8 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **15** | #3 |
+| 8 | [Hilal Agil](https://github.com/hilarl) <sub>&#64;hilarl</sub> | **14** | #3 |
 | 9 | [fallenbagel](https://github.com/fallenbagel) <sub>&#64;fallenbagel</sub> | **13** | #12 |
 | 10 | [Mifzaal Abdul Bari](https://github.com/islandboymv) <sub>&#64;islandboymv</sub> | **13** | #22 |
 

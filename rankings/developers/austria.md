@@ -765,16 +765,16 @@
 | 131 | [Heinrich Fenkart](https://github.com/hnrch02) <sub>&#64;hnrch02</sub> | **317** | 23 | <sub>Vienna, Austria</sub> |
 | 132 | [Mario Zupan](https://github.com/zupzup) <sub>&#64;zupzup</sub> | **316** | 157 | <sub>Vienna, Austria</sub> |
 | 133 | [Laurenz Stampfl](https://github.com/LaurenzV) <sub>&#64;LaurenzV</sub> | **315** | 27 | <sub>Vienna, Austria</sub> |
-| 134 | [Stefan Stokic](https://github.com/sstokic-tgm) <sub>&#64;sstokic-tgm</sub> | **314** | 32 | <sub>Vienna</sub> |
+| 134 | [Stefan Stokic](https://github.com/sstokic-tgm) <sub>&#64;sstokic-tgm</sub> | **313** | 32 | <sub>Vienna</sub> |
 | 135 | [Rene Schallner](https://github.com/renerocksai) <sub>&#64;renerocksai</sub> | **309** | 87 | <sub>Vienna</sub> |
 | 136 | [Tino Hager](https://github.com/tinohager) <sub>&#64;tinohager</sub> | **309** | 48 | <sub>Austria</sub> |
-| 137 | [Ahmed](https://github.com/ahyield) <sub>&#64;ahyield</sub> | **307** | 122 | <sub>Vienna, Austria</sub> |
-| 138 | [Lukas Pistrol](https://github.com/lukepistrol) <sub>&#64;lukepistrol</sub> | **307** | 77 | <sub>Vienna - Austria</sub> |
-| 139 | [Glenn Reyes](https://github.com/glennreyes) <sub>&#64;glennreyes</sub> | **293** | 125 | <sub>Vienna, Austria</sub> |
+| 137 | [Ahmed](https://github.com/ahyield) <sub>&#64;ahyield</sub> | **308** | 122 | <sub>Vienna, Austria</sub> |
+| 138 | [Lukas Pistrol](https://github.com/lukepistrol) <sub>&#64;lukepistrol</sub> | **306** | 77 | <sub>Vienna - Austria</sub> |
+| 139 | [Glenn Reyes](https://github.com/glennreyes) <sub>&#64;glennreyes</sub> | **292** | 125 | <sub>Vienna, Austria</sub> |
 | 140 | [Gerwin Sturm](https://github.com/Scarygami) <sub>&#64;Scarygami</sub> | **292** | 65 | <sub>Vienna, Austria</sub> |
-| 141 | [Christoph Wurst](https://github.com/ChristophWurst) <sub>&#64;ChristophWurst</sub> | **291** | 187 | <sub>Austria</sub> |
-| 142 | [Laurenz Albe](https://github.com/laurenz) <sub>&#64;laurenz</sub> | **291** | 5 | <sub>Vienna, Austria</sub> |
-| 143 | [Herbert Valerio Riedel](https://github.com/hvr) <sub>&#64;hvr</sub> | **290** | 264 | <sub>Vienna, Austria, Europe, Earth,…</sub> |
+| 141 | [Herbert Valerio Riedel](https://github.com/hvr) <sub>&#64;hvr</sub> | **291** | 264 | <sub>Vienna, Austria, Europe, Earth,…</sub> |
+| 142 | [Christoph Wurst](https://github.com/ChristophWurst) <sub>&#64;ChristophWurst</sub> | **291** | 187 | <sub>Austria</sub> |
+| 143 | [Laurenz Albe](https://github.com/laurenz) <sub>&#64;laurenz</sub> | **291** | 5 | <sub>Vienna, Austria</sub> |
 | 144 | [Michael Fellinger](https://github.com/manveru) <sub>&#64;manveru</sub> | **289** | 202 | <sub>Austria</sub> |
 | 145 | [Taher Fattahi Tabalvandan](https://github.com/taherfattahi) <sub>&#64;taherfattahi</sub> | **286** | 78 | <sub>Graz-Austria</sub> |
 | 146 | [Stefan Marr](https://github.com/smarr) <sub>&#64;smarr</sub> | **283** | 152 | <sub>Linz, Austria</sub> |
@@ -784,7 +784,7 @@
 | 150 | [Thomas Rausch](https://github.com/thrau) <sub>&#64;thrau</sub> | **279** | 53 | <sub>Vienna, Austria</sub> |
 | 151 | [stamp / Fabian](https://github.com/stampFabian) <sub>&#64;stampFabian</sub> | **275** | 13 | <sub>Austria</sub> |
 | 152 | [Nik Sumeiko](https://github.com/niksumeiko) <sub>&#64;niksumeiko</sub> | **273** | 37 | <sub>Vienna, Austria</sub> |
-| 153 | [Patrick Goldinger](https://github.com/patrickgold) <sub>&#64;patrickgold</sub> | **272** | 15 | <sub>Graz, Austria 🇦🇹 🇪🇺</sub> |
+| 153 | [Patrick Goldinger](https://github.com/patrickgold) <sub>&#64;patrickgold</sub> | **273** | 15 | <sub>Graz, Austria 🇦🇹 🇪🇺</sub> |
 | 154 | [Dennis Daume](https://github.com/flagbug) <sub>&#64;flagbug</sub> | **271** | 62 | <sub>Vienna, Austria</sub> |
 | 155 | [İlker Demir](https://github.com/ilker0) <sub>&#64;ilker0</sub> | **271** | 7 | <sub>Austria</sub> |
 | 156 | [Sohaib Mohamed](https://github.com/smalinux) <sub>&#64;smalinux</sub> | **269** | 4 | <sub>Austria</sub> |
@@ -1238,10 +1238,10 @@
 | 588 | [Robby Czesany](https://github.com/robbyczgw-cla) <sub>&#64;robbyczgw-cla</sub> | **90** | 57 | <sub>Austria</sub> |
 | 589 | [Alexander Entinger](https://github.com/aentinger) <sub>&#64;aentinger</sub> | **90** | 25 | <sub>Linz, Austria</sub> |
 | 590 | [Babar Ali](https://github.com/Babarali2k21) <sub>&#64;Babarali2k21</sub> | **90** | 14 | <sub>Austria</sub> |
-| 591 | [Simon Oberhammer](https://github.com/oberhamsi) <sub>&#64;oberhamsi</sub> | **89** | 74 | <sub>Vienna, Austria</sub> |
-| 592 | [Jessica](https://github.com/JessDataNLP) <sub>&#64;JessDataNLP</sub> | **89** | 6 | <sub>Vienna Austria</sub> |
-| 593 | [Steve Mason](https://github.com/SyntaxSamurai701) <sub>&#64;SyntaxSamurai701</sub> | **89** | 1 | <sub>Austria</sub> |
-| 594 | [Ian Ross](https://github.com/ian-ross) <sub>&#64;ian-ross</sub> | **88** | 100 | <sub>Villach, Austria</sub> |
+| 591 | [Jessica](https://github.com/JessDataNLP) <sub>&#64;JessDataNLP</sub> | **89** | 6 | <sub>Vienna Austria</sub> |
+| 592 | [Steve Mason](https://github.com/SyntaxSamurai701) <sub>&#64;SyntaxSamurai701</sub> | **89** | 1 | <sub>Austria</sub> |
+| 593 | [Ian Ross](https://github.com/ian-ross) <sub>&#64;ian-ross</sub> | **88** | 100 | <sub>Villach, Austria</sub> |
+| 594 | [Simon Oberhammer](https://github.com/oberhamsi) <sub>&#64;oberhamsi</sub> | **88** | 74 | <sub>Vienna, Austria</sub> |
 | 595 | [Yehor Hliebov](https://github.com/qwersyk) <sub>&#64;qwersyk</sub> | **88** | 26 | <sub>Austria</sub> |
 | 596 | [Alex Ehm](https://github.com/alexleutgoeb) <sub>&#64;alexleutgoeb</sub> | **88** | 20 | <sub>Vienna, Austria</sub> |
 | 597 | [Manuel Caspari](https://github.com/manuelsc) <sub>&#64;manuelsc</sub> | **88** | 18 | <sub>Vienna</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

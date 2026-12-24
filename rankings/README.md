@@ -56,7 +56,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 3 | 🇿🇦 [South Africa](./south-africa.md) | 🟢 100 | 125k | <sub>cobusgreyling/loop-engineering · ★ 12k</sub> |
 | 4 | 🇲🇦 [Morocco](./morocco.md) | 🟢 100 | 119k | <sub>NawfalMotii79/PLFM&#95;RADAR · ★ 28k</sub> |
 | 5 | 🇰🇪 [Kenya](./kenya.md) | 🟢 100 | 72k | <sub>maxwellito/vivus · ★ 16k</sub> |
-| 6 | 🇩🇿 [Algeria](./algeria.md) | 🟢 100 | 71k | <sub>skuza-oss/vodka · ★ 17k</sub> |
+| 6 | 🇩🇿 [Algeria](./algeria.md) | 🟢 100 | 54k | <sub>Manisso/fsociety · ★ 13k</sub> |
 | 7 | 🇹🇳 [Tunisia](./tunisia.md) | 🟢 100 | 53k | <sub>rayenghanmi/RyTuneX · ★ 5.7k</sub> |
 | 8 | 🇹🇿 [Tanzania](./tanzania.md) | 🟡 100 | 24k | <sub>NASA-AMMOS/3DTilesRendererJS · ★ 2.6k</sub> |
 | 9 | 🇪🇹 [Ethiopia](./ethiopia.md) | 🟢 100 | 19k | <sub>frectonz/sql-studio · ★ 3.7k</sub> |

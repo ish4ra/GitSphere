@@ -978,18 +978,18 @@
 | 142 | [Moussa0082](https://github.com/Moussa0082) <sub>&#64;Moussa0082</sub> | **21** | 16 | 0 | 0 | 0 |
 | 143 | [Alassane Diallo](https://github.com/Alassane-Diallo) <sub>&#64;Alassane-Diallo</sub> | **21** | 15 | 0 | 0 | 0 |
 | 144 | [bobmaiga](https://github.com/MIM223otaku) <sub>&#64;MIM223otaku</sub> | **20** | 17 | 0 | 0 | 0 |
-| 145 | [Aïssata TRAORE](https://github.com/Yaishaa) <sub>&#64;Yaishaa</sub> | **20** | 17 | 2 | 0 | 0 |
-| 146 | [Lamine Diarra](https://github.com/minato223) <sub>&#64;minato223</sub> | **19** | 15 | 0 | 0 | 0 |
-| 147 | [Abdoulaye Mahamadou Touré](https://github.com/abdoulaye1403) <sub>&#64;abdoulaye1403</sub> | **19** | 12 | 1 | 0 | 0 |
-| 148 | [Isby](https://github.com/isbydem9) <sub>&#64;isbydem9</sub> | **18** | 16 | 0 | 0 | 0 |
-| 149 | [tilio3x](https://github.com/tilio3x) <sub>&#64;tilio3x</sub> | **18** | 15 | 0 | 0 | 0 |
-| 150 | [Bestboy](https://github.com/ousmanecissoko71-jpg) <sub>&#64;ousmanecissoko71-jpg</sub> | **18** | 14 | 0 | 0 | 0 |
-| 151 | [Abdrahamane Samake](https://github.com/Papouetc) <sub>&#64;Papouetc</sub> | **17** | 15 | 0 | 0 | 0 |
-| 152 | [John Togo75](https://github.com/togo75) <sub>&#64;togo75</sub> | **17** | 13 | 0 | 0 | 0 |
-| 153 | [Christian Pavlov Elom Nouboukpo](https://github.com/Pelpav) <sub>&#64;Pelpav</sub> | **17** | 12 | 2 | 0 | 0 |
-| 154 | [Bourama Sangaré](https://github.com/BouramaSang) <sub>&#64;BouramaSang</sub> | **17** | 12 | 0 | 0 | 0 |
-| 155 | [I-K(&#42;&#42;&#42;)Y](https://github.com/ibrahimkelly) <sub>&#64;ibrahimkelly</sub> | **17** | 5 | 1 | 0 | 1 |
-| 156 | [Ousmane Mahamane Maïga](https://github.com/djounnoureyni) <sub>&#64;djounnoureyni</sub> | **16** | 14 | 0 | 0 | 0 |
+| 145 | [Lamine Diarra](https://github.com/minato223) <sub>&#64;minato223</sub> | **19** | 15 | 0 | 0 | 0 |
+| 146 | [Abdoulaye Mahamadou Touré](https://github.com/abdoulaye1403) <sub>&#64;abdoulaye1403</sub> | **19** | 12 | 1 | 0 | 0 |
+| 147 | [Isby](https://github.com/isbydem9) <sub>&#64;isbydem9</sub> | **18** | 16 | 0 | 0 | 0 |
+| 148 | [tilio3x](https://github.com/tilio3x) <sub>&#64;tilio3x</sub> | **18** | 15 | 0 | 0 | 0 |
+| 149 | [Bestboy](https://github.com/ousmanecissoko71-jpg) <sub>&#64;ousmanecissoko71-jpg</sub> | **18** | 14 | 0 | 0 | 0 |
+| 150 | [Abdrahamane Samake](https://github.com/Papouetc) <sub>&#64;Papouetc</sub> | **17** | 15 | 0 | 0 | 0 |
+| 151 | [John Togo75](https://github.com/togo75) <sub>&#64;togo75</sub> | **17** | 13 | 0 | 0 | 0 |
+| 152 | [Christian Pavlov Elom Nouboukpo](https://github.com/Pelpav) <sub>&#64;Pelpav</sub> | **17** | 12 | 2 | 0 | 0 |
+| 153 | [Bourama Sangaré](https://github.com/BouramaSang) <sub>&#64;BouramaSang</sub> | **17** | 12 | 0 | 0 | 0 |
+| 154 | [I-K(&#42;&#42;&#42;)Y](https://github.com/ibrahimkelly) <sub>&#64;ibrahimkelly</sub> | **17** | 5 | 1 | 0 | 1 |
+| 155 | [Ousmane Mahamane Maïga](https://github.com/djounnoureyni) <sub>&#64;djounnoureyni</sub> | **16** | 14 | 0 | 0 | 0 |
+| 156 | [Aïssata TRAORE](https://github.com/Yaishaa) <sub>&#64;Yaishaa</sub> | **16** | 14 | 1 | 0 | 0 |
 | 157 | [Greenfad](https://github.com/Green-fad) <sub>&#64;Green-fad</sub> | **16** | 13 | 0 | 0 | 0 |
 | 158 | [Cheickna Omar DIAKITE](https://github.com/Cheikh-T) <sub>&#64;Cheikh-T</sub> | **16** | 12 | 0 | 0 | 1 |
 | 159 | [Alassane Samaké](https://github.com/alasstech) <sub>&#64;alasstech</sub> | **16** | 12 | 0 | 0 | 0 |

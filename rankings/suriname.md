@@ -33,7 +33,7 @@
 <td align="right">🥈</td>
 <td><img src="https://github.com/kareldonk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kareldonk/QuantumGate"><b>kareldonk/QuantumGate</b></a><br><sub>QuantumGate is a peer-to-peer (P2P) communications protocol, library and API written in C++.</sub></td>
 <td align="right"><b>116</b></td>
-<td align="right">22</td>
+<td align="right">23</td>
 <td>C++</td>
 </tr>
 <tr>

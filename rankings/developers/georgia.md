@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 875</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 881</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -172,7 +172,7 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/DimiMikadze"><img src="https://avatars.githubusercontent.com/u/8871615?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DimiMikadze"><b>Dimi Mikadze</b></a><br><sub>&#64;DimiMikadze</sub></td>
-<td align="right"><b>278</b></td>
+<td align="right"><b>279</b></td>
 <td align="right">24</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
@@ -847,15 +847,15 @@
 | 213 | [Tigran Saluev](https://github.com/Saluev) <sub>&#64;Saluev</sub> | **42** | 33 | <sub>Tbilisi, Georgia</sub> |
 | 214 | [ZazaG](https://github.com/ZazaGdev) <sub>&#64;ZazaGdev</sub> | **42** | 22 | <sub>Tbilisi, Georgia</sub> |
 | 215 | [Luka Giorgadze](https://github.com/LukaGiorgadze) <sub>&#64;LukaGiorgadze</sub> | **42** | 21 | <sub>Georgia, Tbilisi</sub> |
-| 216 | [Giorgi Chkhikvadze](https://github.com/Chkhikvadzeg) <sub>&#64;Chkhikvadzeg</sub> | **42** | 10 | <sub>Tbilisi, Georgia</sub> |
-| 217 | [Vladimir Kidiaev](https://github.com/krios2146) <sub>&#64;krios2146</sub> | **41** | 73 | <sub>Georgia, Tbilisi</sub> |
-| 218 | [Mirian Okradze](https://github.com/okradze) <sub>&#64;okradze</sub> | **41** | 63 | <sub>Tbilisi</sub> |
-| 219 | [Ruslan Φ.](https://github.com/Russoul) <sub>&#64;Russoul</sub> | **41** | 48 | <sub>Tbilisi, Georgia</sub> |
-| 220 | [Nikita Belonogov](https://github.com/nikitabelonogov) <sub>&#64;nikitabelonogov</sub> | **41** | 30 | <sub>Tbilisi, Georgia</sub> |
-| 221 | [JavaMan](https://github.com/ZuraTikaradze) <sub>&#64;ZuraTikaradze</sub> | **41** | 25 | <sub>Tbilisi, Georgia</sub> |
-| 222 | [Alexey Badenkov](https://github.com/badenkov) <sub>&#64;badenkov</sub> | **41** | 16 | <sub>Tbilisi, Georgia</sub> |
-| 223 | [Nick Danelia](https://github.com/Badonix) <sub>&#64;Badonix</sub> | **41** | 16 | <sub>Tbilisi, Georgia</sub> |
-| 224 | [Sandro Takaishvili](https://github.com/UnryzeC) <sub>&#64;UnryzeC</sub> | **41** | 11 | <sub>Georgia, Tbilisi</sub> |
+| 216 | [Sandro Takaishvili](https://github.com/UnryzeC) <sub>&#64;UnryzeC</sub> | **42** | 11 | <sub>Georgia, Tbilisi</sub> |
+| 217 | [Giorgi Chkhikvadze](https://github.com/Chkhikvadzeg) <sub>&#64;Chkhikvadzeg</sub> | **42** | 10 | <sub>Tbilisi, Georgia</sub> |
+| 218 | [Vladimir Kidiaev](https://github.com/krios2146) <sub>&#64;krios2146</sub> | **41** | 73 | <sub>Georgia, Tbilisi</sub> |
+| 219 | [Mirian Okradze](https://github.com/okradze) <sub>&#64;okradze</sub> | **41** | 63 | <sub>Tbilisi</sub> |
+| 220 | [Ruslan Φ.](https://github.com/Russoul) <sub>&#64;Russoul</sub> | **41** | 48 | <sub>Tbilisi, Georgia</sub> |
+| 221 | [Nikita Belonogov](https://github.com/nikitabelonogov) <sub>&#64;nikitabelonogov</sub> | **41** | 30 | <sub>Tbilisi, Georgia</sub> |
+| 222 | [JavaMan](https://github.com/ZuraTikaradze) <sub>&#64;ZuraTikaradze</sub> | **41** | 25 | <sub>Tbilisi, Georgia</sub> |
+| 223 | [Alexey Badenkov](https://github.com/badenkov) <sub>&#64;badenkov</sub> | **41** | 16 | <sub>Tbilisi, Georgia</sub> |
+| 224 | [Nick Danelia](https://github.com/Badonix) <sub>&#64;Badonix</sub> | **41** | 16 | <sub>Tbilisi, Georgia</sub> |
 | 225 | [Georgii Bukharov](https://github.com/souljorje) <sub>&#64;souljorje</sub> | **40** | 89 | <sub>Tbilisi, Georgia</sub> |
 | 226 | [Dmitrii Shelomentsev](https://github.com/shelomentsevd) <sub>&#64;shelomentsevd</sub> | **40** | 47 | <sub>Tbilisi</sub> |
 | 227 | [Dmitry Pursanov](https://github.com/0x49D1) <sub>&#64;0x49D1</sub> | **40** | 34 | <sub>Georgia, Tbilisi</sub> |

@@ -5,7 +5,7 @@
 "country": {"code":"AZ","name":"Azerbaijan","slug":"azerbaijan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":42,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":57,"terms":185,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":42,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":60,"terms":185,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOKUt_Hg","name":"invoify","nameWithOwner":"al1abb/invoify","url":"https://github.com/al1abb/invoify","description":"An invoice generator app built using Next.js, Typescript, and Shadcn","stars":6414,"forks":761,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2023-09-17T16:56:48Z","pushedAt":"2026-08-24T02:55:34Z","archived":false,"owner":{"login":"al1abb","name":"Ali Abbasov","type":"User","url":"https://github.com/al1abb","location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDOLQWt4Q","name":"ScrewFast","nameWithOwner":"mearashadowfax/ScrewFast","url":"https://github.com/mearashadowfax/ScrewFast","description":"Open-source Astro website template with sleek, customizable TailwindCSS components","stars":1459,"forks":393,"primaryLanguage":"Astro","license":{"spdxId":"MIT"},"createdAt":"2024-02-09T23:52:17Z","pushedAt":"2026-12-21T10:21:01Z","archived":false,"owner":{"login":"mearashadowfax","name":"Emil Gulamov","type":"User","url":"https://github.com/mearashadowfax","location":"Baku, Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDORfvtHQ","name":"git-explain","nameWithOwner":"nazarli-shabnam/git-explain","url":"https://github.com/nazarli-shabnam/git-explain","description":"Commit smarter, not harder. Suggests git add and git commit from your changes-local heuristics or optional AI. Fast, private, and works out of the box.","stars":43,"forks":29,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-03-06T05:30:27Z","pushedAt":"2026-09-16T06:17:44Z","archived":false,"owner":{"login":"nazarli-shabnam","name":"Shabnam","type":"User","url":"https://github.com/nazarli-shabnam","location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOSSj2oA","name":"blamebot","nameWithOwner":"huseynovvusal/blamebot","url":"https://github.com/huseynovvusal/blamebot","description":"AI on-call agent that detects deploy failures explains what broke pages the responsible team and rolls back automatically.","stars":42,"forks":1,"primaryLanguage":"TypeScript","license":{"spdxId":"MIT"},"createdAt":"2026-05-02T16:57:00Z","pushedAt":"2026-05-04T06:57:05Z","archived":false,"owner":{"login":"huseynovvusal","name":"Vusal Huseynov","type":"User","url":"https://github.com/huseynovvusal","location":"Azerbaijan","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "e823083ccdec3093",
-"updatedAt": "2026-12-24T19:43:04.781Z",
+"contentHash": "cf0f14d3d155fabe",
+"updatedAt": "2026-12-24T23:17:18.440Z",
 "verifiedOn": "2026-12-16",
-"generatedAt": "2026-12-24T19:43:04.781Z"
+"generatedAt": "2026-12-24T23:17:18.440Z"
 }

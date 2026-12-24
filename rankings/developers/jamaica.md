@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 591</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/HotCakeX"><img src="https://avatars.githubusercontent.com/u/118815227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HotCakeX"><b>Violet Hansen</b></a><br><sub>&#64;HotCakeX</sub></td>
-<td align="right"><b>1,319</b></td>
+<td align="right"><b>1,320</b></td>
 <td align="right">8</td>
 <td><sub>Silent Hill</sub></td>
 </tr>
@@ -479,24 +479,24 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><a href="https://github.com/gitclone-url"><img src="https://avatars.githubusercontent.com/u/98699436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gitclone-url"><b>Abhijeet</b></a><br><sub>&#64;gitclone-url</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">39</td>
+<td><sub>Bengal</sub></td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><a href="https://github.com/OriginsPD"><img src="https://avatars.githubusercontent.com/u/88017775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OriginsPD"><b>Akeem Henry</b></a><br><sub>&#64;OriginsPD</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">38</td>
 <td><sub>Jamaica</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/antoener"><img src="https://avatars.githubusercontent.com/u/147967123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/antoener"><b>Marcos GPLorenzo</b></a><br><sub>&#64;antoener</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">18</td>
 <td><sub>Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/gitclone-url"><img src="https://avatars.githubusercontent.com/u/98699436?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gitclone-url"><b>Abhijeet</b></a><br><sub>&#64;gitclone-url</sub></td>
-<td align="right"><b>25</b></td>
-<td align="right">0</td>
-<td><sub>Bengal</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>

@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Iapa"><img src="https://avatars.githubusercontent.com/u/15715584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iapa"><b>Ava Niu</b></a><br><sub>&#64;Iapa</sub></td>
-<td align="right"><b>38</b></td>
+<td align="right"><b>37</b></td>
 <td align="right">131</td>
 <td><sub>0588 ,Emelia Rest ,Marceleneport ,Idaho ,Fiji</sub></td>
 </tr>
@@ -999,8 +999,8 @@
 | 357 | [Mike Wojcik](https://github.com/panyy0) <sub>&#64;panyy0</sub> | **0** | 66 | <sub>0588 Emelia Rest. Marceleneport…</sub> |
 | 358 | [Peng Yu Huang](https://github.com/JackSlowFucck) <sub>&#64;JackSlowFucck</sub> | **0** | 65 | <sub>0578 ,Emelia Rest ,Marcelenepor…</sub> |
 | 359 | [Awei](https://github.com/Awei2020) <sub>&#64;Awei2020</sub> | **0** | 54 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
-| 360 | [Thek28](https://github.com/Thek28) <sub>&#64;Thek28</sub> | **0** | 36 | <sub>8788 ,Emelia Rest ,Marcelenepor…</sub> |
-| 361 | [codeLooper](https://github.com/GanjaFarmer) <sub>&#64;GanjaFarmer</sub> | **0** | 35 | <sub>Fiji, Suva</sub> |
+| 360 | [codeLooper](https://github.com/GanjaFarmer) <sub>&#64;GanjaFarmer</sub> | **0** | 39 | <sub>Fiji, Suva</sub> |
+| 361 | [Thek28](https://github.com/Thek28) <sub>&#64;Thek28</sub> | **0** | 36 | <sub>8788 ,Emelia Rest ,Marcelenepor…</sub> |
 | 362 | [zhen wang](https://github.com/wangzhenalex) <sub>&#64;wangzhenalex</sub> | **0** | 33 | <sub>TianJin0588 ,Emelia Rest ,Marce…</sub> |
 | 363 | [Timberluo Group](https://github.com/luotimber) <sub>&#64;luotimber</sub> | **0** | 29 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |
 | 364 | [vsa wang](https://github.com/Vsa1968911450) <sub>&#64;Vsa1968911450</sub> | **0** | 29 | <sub>0588 ,Emelia Rest ,Marcelenepor…</sub> |

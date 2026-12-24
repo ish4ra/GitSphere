@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 731</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 733</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -926,8 +926,8 @@
 | 284 | [Samuel Ibarra](https://github.com/IbarraSamuel) <sub>&#64;IbarraSamuel</sub> | **6** | 27 | <sub>Panama</sub> |
 | 285 | [Humberto Kuruklis](https://github.com/hakuruklis) <sub>&#64;hakuruklis</sub> | **6** | 25 | <sub>Panama</sub> |
 | 286 | [Moisés Serrano Samudio](https://github.com/linkmoises) <sub>&#64;linkmoises</sub> | **6** | 24 | <sub>Panama</sub> |
-| 287 | [k](https://github.com/mynameiskira) <sub>&#64;mynameiskira</sub> | **6** | 19 | <sub>Panama</sub> |
-| 288 | [Dilson Castro Hernández](https://github.com/Dilson1502) <sub>&#64;Dilson1502</sub> | **6** | 17 | <sub>Panama</sub> |
+| 287 | [Dilson Castro Hernández](https://github.com/Dilson1502) <sub>&#64;Dilson1502</sub> | **6** | 19 | <sub>Panama</sub> |
+| 288 | [k](https://github.com/mynameiskira) <sub>&#64;mynameiskira</sub> | **6** | 19 | <sub>Panama</sub> |
 | 289 | [Pedro A. Lucero](https://github.com/PedroLucero) <sub>&#64;PedroLucero</sub> | **6** | 17 | <sub>Panama City, Panama</sub> |
 | 290 | [Daniel Delgado](https://github.com/sanger16) <sub>&#64;sanger16</sub> | **6** | 16 | <sub>Panama</sub> |
 | 291 | [Javier Llinares](https://github.com/jllinares) <sub>&#64;jllinares</sub> | **6** | 15 | <sub>Panama</sub> |

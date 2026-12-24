@@ -6,9 +6,9 @@
 "terms": {"count":141,"fingerprint":"141:5ddcdf81"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Saudi Arabia","kind":"users","queue":[{"metric":[0,0],"created":["2023-04-22T15:56:20Z","2024-07-02T19:00:39Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":["2022-02-09T12:52:00Z","2023-04-22T15:56:19Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T00:34:40Z","2022-02-09T12:51:59Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:34:39Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:09:19.321Z","stats":{"splits":46,"leaves":43,"pages":274}},
+"active": {"term":"Saudi Arabia","kind":"users","queue":[{"metric":[0,0],"created":["2023-04-22T15:56:20Z","2024-07-02T19:00:39Z"],"cursor":"Y3Vyc29yOjU1MA==","page":12,"retrieved":550,"attempts":0},{"metric":[0,0],"created":["2022-02-09T12:52:00Z","2023-04-22T15:56:19Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T00:34:40Z","2022-02-09T12:51:59Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:34:39Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:09:19.321Z","stats":{"splits":46,"leaves":43,"pages":280}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":320,"pages":274,"accounts":12196},
+"stats": {"requests":326,"pages":280,"accounts":12496},
 "updatedAt": "2026-11-24T01:09:19.321Z"
 }

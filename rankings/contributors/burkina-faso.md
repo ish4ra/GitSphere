@@ -1074,13 +1074,13 @@
 | 238 | [Makama Sory Ibrahim Traoré](https://github.com/Ryso04) <sub>&#64;Ryso04</sub> | **24** | 19 | 1 | 0 | 0 |
 | 239 | [Viraltech Market](https://github.com/vtm27g) <sub>&#64;vtm27g</sub> | **24** | 19 | 0 | 0 | 0 |
 | 240 | [Tiama Bernard](https://github.com/Tiama01) <sub>&#64;Tiama01</sub> | **24** | 18 | 4 | 0 | 0 |
-| 241 | [Birba Delwende Eliane](https://github.com/delwende) <sub>&#64;delwende</sub> | **24** | 16 | 0 | 1 | 1 |
-| 242 | [ADAM SANGARE](https://github.com/adamsangare668-max) <sub>&#64;adamsangare668-max</sub> | **23** | 20 | 0 | 0 | 0 |
-| 243 | [ILBOUDO Taryam Stanislas Elvis](https://github.com/TARYAM001) <sub>&#64;TARYAM001</sub> | **23** | 20 | 0 | 0 | 0 |
-| 244 | [Thomas Guetemanegda Yerbanga](https://github.com/thomasgyerbanga) <sub>&#64;thomasgyerbanga</sub> | **23** | 19 | 0 | 0 | 0 |
-| 245 | [FELIX HASSAN NANEMA](https://github.com/hassandevsenior) <sub>&#64;hassandevsenior</sub> | **23** | 18 | 0 | 0 | 0 |
-| 246 | [Kéren Minimteebo Ouédraogo](https://github.com/KerenOuedraogo) <sub>&#64;KerenOuedraogo</sub> | **23** | 17 | 0 | 0 | 0 |
-| 247 | [Ben Dev](https://github.com/Ben-dev226) <sub>&#64;Ben-dev226</sub> | **23** | 16 | 0 | 0 | 0 |
+| 241 | [Ben Dev](https://github.com/Ben-dev226) <sub>&#64;Ben-dev226</sub> | **24** | 17 | 0 | 0 | 0 |
+| 242 | [Birba Delwende Eliane](https://github.com/delwende) <sub>&#64;delwende</sub> | **24** | 16 | 0 | 1 | 1 |
+| 243 | [ADAM SANGARE](https://github.com/adamsangare668-max) <sub>&#64;adamsangare668-max</sub> | **23** | 20 | 0 | 0 | 0 |
+| 244 | [ILBOUDO Taryam Stanislas Elvis](https://github.com/TARYAM001) <sub>&#64;TARYAM001</sub> | **23** | 20 | 0 | 0 | 0 |
+| 245 | [Thomas Guetemanegda Yerbanga](https://github.com/thomasgyerbanga) <sub>&#64;thomasgyerbanga</sub> | **23** | 19 | 0 | 0 | 0 |
+| 246 | [FELIX HASSAN NANEMA](https://github.com/hassandevsenior) <sub>&#64;hassandevsenior</sub> | **23** | 18 | 0 | 0 | 0 |
+| 247 | [Kéren Minimteebo Ouédraogo](https://github.com/KerenOuedraogo) <sub>&#64;KerenOuedraogo</sub> | **23** | 17 | 0 | 0 | 0 |
 | 248 | [BARRY Abdoulaye](https://github.com/alayebarry689-create) <sub>&#64;alayebarry689-create</sub> | **23** | 15 | 0 | 0 | 0 |
 | 249 | [TALL](https://github.com/AbasseTALL) <sub>&#64;AbasseTALL</sub> | **22** | 19 | 0 | 0 | 0 |
 | 250 | [Asbrain](https://github.com/adamsoro0321) <sub>&#64;adamsoro0321</sub> | **22** | 17 | 0 | 0 | 0 |

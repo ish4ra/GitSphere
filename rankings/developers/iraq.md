@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 850</sub></a> |
+| <a href="../iraq.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iraq.md">🔥<br><sub>Contributors</sub><br><sub>🟡 856</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1648,8 +1648,8 @@
 | 990 | [Zaid H.Qassim](https://github.com/BigZaid007) <sub>&#64;BigZaid007</sub> | **5** | 49 | <sub>Baghdad - Iraq</sub> |
 | 991 | [B14ck](https://github.com/blackangiliq) <sub>&#64;blackangiliq</sub> | **5** | 44 | <sub>IRaq</sub> |
 | 992 | [Mohammed Taqi](https://github.com/Coffeholic404) <sub>&#64;Coffeholic404</sub> | **5** | 43 | <sub>Iraq-Baghdad</sub> |
-| 993 | [Ameer Abdulkareem Jabbar Lami](https://github.com/amoree-code) <sub>&#64;amoree-code</sub> | **5** | 42 | <sub>Baghdad, Iraq</sub> |
-| 994 | [Ismail Khalil](https://github.com/ismailkhalil20) <sub>&#64;ismailkhalil20</sub> | **5** | 42 | <sub>Iraq</sub> |
+| 993 | [Ismail Khalil](https://github.com/ismailkhalil20) <sub>&#64;ismailkhalil20</sub> | **5** | 42 | <sub>Iraq</sub> |
+| 994 | [Ameer Abdulkareem Jabbar Lami](https://github.com/amoree-code) <sub>&#64;amoree-code</sub> | **5** | 41 | <sub>Baghdad, Iraq</sub> |
 | 995 | [Ahmed.iq](https://github.com/Ahmediq11) <sub>&#64;Ahmediq11</sub> | **5** | 38 | <sub>iraq</sub> |
 | 996 | [Taha Jumaah](https://github.com/TahaJumaah) <sub>&#64;TahaJumaah</sub> | **5** | 34 | <sub>Baghdad, Iraq</sub> |
 | 997 | [Kasim Mohammed](https://github.com/kasimmj) <sub>&#64;kasimmj</sub> | **5** | 31 | <sub>Iraq</sub> |
