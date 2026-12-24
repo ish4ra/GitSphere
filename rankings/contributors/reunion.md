@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/SOYOO974"><img src="https://avatars.githubusercontent.com/u/74067140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SOYOO974"><b>SOYOO</b></a><br><sub>&#64;SOYOO974 · 1 followers</sub></td>
-<td align="right"><b>342</b></td>
-<td align="right">329</td>
+<td align="right"><b>350</b></td>
+<td align="right">337</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -937,9 +937,9 @@
 | 101 | [Titide42](https://github.com/Titide42) <sub>&#64;Titide42</sub> | **18** | 14 | 1 | 0 | 0 |
 | 102 | [Jhonatan GALAIS](https://github.com/komiifo) <sub>&#64;komiifo</sub> | **17** | 15 | 0 | 0 | 0 |
 | 103 | [Pier](https://github.com/gitkyo) <sub>&#64;gitkyo</sub> | **17** | 14 | 0 | 0 | 0 |
-| 104 | [DAMOUR ROUGEMONT Maxime](https://github.com/MaximeRougemont) <sub>&#64;MaximeRougemont</sub> | **16** | 12 | 0 | 0 | 0 |
-| 105 | [nicojennyamelia19-png](https://github.com/nicojennyamelia19-png) <sub>&#64;nicojennyamelia19-png</sub> | **15** | 12 | 2 | 0 | 0 |
-| 106 | [Jeannick GRONDIN](https://github.com/suntzu974) <sub>&#64;suntzu974</sub> | **15** | 11 | 0 | 0 | 0 |
+| 104 | [Jeannick GRONDIN](https://github.com/suntzu974) <sub>&#64;suntzu974</sub> | **17** | 12 | 0 | 0 | 0 |
+| 105 | [DAMOUR ROUGEMONT Maxime](https://github.com/MaximeRougemont) <sub>&#64;MaximeRougemont</sub> | **16** | 12 | 0 | 0 | 0 |
+| 106 | [nicojennyamelia19-png](https://github.com/nicojennyamelia19-png) <sub>&#64;nicojennyamelia19-png</sub> | **15** | 12 | 2 | 0 | 0 |
 | 107 | [Dina Rajaonson](https://github.com/dinaraj) <sub>&#64;dinaraj</sub> | **14** | 10 | 0 | 0 | 0 |
 | 108 | [Etienne VAYTILINGOM](https://github.com/Arro38) <sub>&#64;Arro38</sub> | **14** | 9 | 2 | 0 | 0 |
 | 109 | [Ludovic](https://github.com/alidorludovic) <sub>&#64;alidorludovic</sub> | **14** | 9 | 3 | 1 | 0 |

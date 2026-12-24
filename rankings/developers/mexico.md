@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 971</sub></a> |
+| <a href="../mexico.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mexico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 978</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/carlogilmar"><img src="https://avatars.githubusercontent.com/u/17634377?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlogilmar"><b>Carlo</b></a><br><sub>&#64;carlogilmar</sub></td>
-<td align="right"><b>771</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">257</td>
 <td><sub>Mexico</sub></td>
 </tr>
@@ -249,14 +249,14 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/IgnacioAntonioCruzPerez"><img src="https://avatars.githubusercontent.com/u/262681588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IgnacioAntonioCruzPerez"><b>Ignacio Antonio Cruz Perez</b></a><br><sub>&#64;IgnacioAntonioCruzPerez</sub></td>
-<td align="right"><b>703</b></td>
+<td align="right"><b>704</b></td>
 <td align="right">27</td>
 <td><sub>Mexico</sub></td>
 </tr>
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/DouweM"><img src="https://avatars.githubusercontent.com/u/159434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DouweM"><b>Douwe Maan</b></a><br><sub>&#64;DouweM</sub></td>
-<td align="right"><b>687</b></td>
+<td align="right"><b>695</b></td>
 <td align="right">171</td>
 <td><sub>Mexico City</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/edglaz"><img src="https://avatars.githubusercontent.com/u/48146403?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edglaz"><b>edglaz</b></a><br><sub>&#64;edglaz</sub></td>
-<td align="right"><b>635</b></td>
+<td align="right"><b>637</b></td>
 <td align="right">10</td>
 <td><sub>Mexico City</sub></td>
 </tr>

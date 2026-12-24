@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 646</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 648</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,23 +430,23 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/drosadocastro-bit"><img src="https://avatars.githubusercontent.com/u/249345879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drosadocastro-bit"><b>Danny Rosado Castro (Drakus)</b></a><br><sub>&#64;drosadocastro-bit</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">21</td>
-<td><sub>Puerto Rico</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/egmtm"><img src="https://avatars.githubusercontent.com/u/275528374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egmtm"><b>EGM™</b></a><br><sub>&#64;egmtm</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">2</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/Keinta15"><img src="https://avatars.githubusercontent.com/u/40346724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Keinta15"><b>Mika</b></a><br><sub>&#64;Keinta15</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">36</td>
+<td><sub>Puerto Rico</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/drosadocastro-bit"><img src="https://avatars.githubusercontent.com/u/249345879?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drosadocastro-bit"><b>Danny Rosado Castro (Drakus)</b></a><br><sub>&#64;drosadocastro-bit</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">21</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>

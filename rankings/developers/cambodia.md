@@ -430,59 +430,59 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/shiliaiwei"><img src="https://avatars.githubusercontent.com/u/70220432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiliaiwei"><b>史力爱卫</b></a><br><sub>&#64;shiliaiwei</sub></td>
+<td align="right"><b>60</b></td>
+<td align="right">12</td>
+<td><sub>Cambodia</sub></td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/sophada"><img src="https://avatars.githubusercontent.com/u/65668798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sophada"><b>San Sophada</b></a><br><sub>&#64;sophada</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">10</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/ungsophy"><img src="https://avatars.githubusercontent.com/u/32359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ungsophy"><b>Sophy Eung</b></a><br><sub>&#64;ungsophy</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">4</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/ThyMuoyhak"><img src="https://avatars.githubusercontent.com/u/176783171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThyMuoyhak"><b>~HakSimpleDev</b></a><br><sub>&#64;ThyMuoyhak</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">150</td>
 <td><sub>Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/hassothea"><img src="https://avatars.githubusercontent.com/u/62893090?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hassothea"><b>Sothea</b></a><br><sub>&#64;hassothea</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">26</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/yuuslokrobjakkroval"><img src="https://avatars.githubusercontent.com/u/108858022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuuslokrobjakkroval"><b>iiTzKyuuu</b></a><br><sub>&#64;yuuslokrobjakkroval</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">6</td>
 <td><sub>Phnom Penh</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/RaksaOC"><img src="https://avatars.githubusercontent.com/u/123465277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RaksaOC"><b>Chanraksa Ory</b></a><br><sub>&#64;RaksaOC</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">34</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/munyoudoum"><img src="https://avatars.githubusercontent.com/u/60089135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/munyoudoum"><b>munyoudoum</b></a><br><sub>&#64;munyoudoum</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">32</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/shiliaiwei"><img src="https://avatars.githubusercontent.com/u/70220432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shiliaiwei"><b>史力爱卫</b></a><br><sub>&#64;shiliaiwei</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">10</td>
-<td><sub>Cambodia</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,060 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,053 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 32 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

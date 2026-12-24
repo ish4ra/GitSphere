@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 585</sub> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/namibia.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 587</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>585</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>587</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;56k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/NA.json">JSON</a>
 
 </div>
 
@@ -422,7 +422,7 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/euricodande"><img src="https://avatars.githubusercontent.com/u/88681795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/euricodande"><b>Eurico Dande</b></a><br><sub>&#64;euricodande · 45 followers</sub></td>
+<td><a href="https://github.com/euricodande"><img src="https://avatars.githubusercontent.com/u/88681795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/euricodande"><b>Eurico Dande</b></a><br><sub>&#64;euricodande · 46 followers</sub></td>
 <td align="right"><b>212</b></td>
 <td align="right">187</td>
 <td align="right">21</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–585
+### Ranks 101–587
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–585</b></summary>
+<summary><b>Ranks 501–587</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1426,15 +1426,17 @@
 | 574 | [Tangeni NN Abel](https://github.com/AbelTNN) <sub>&#64;AbelTNN</sub> | **1** | 0 | 0 | 0 | 0 |
 | 575 | [Ailes Sebastianus Kunamwene Adolf](https://github.com/Adolf-dev) <sub>&#64;Adolf-dev</sub> | **1** | 0 | 0 | 0 | 0 |
 | 576 | [Andre Klynsmith](https://github.com/Aklynsmith) <sub>&#64;Aklynsmith</sub> | **1** | 0 | 0 | 0 | 1 |
-| 577 | [Andy P.](https://github.com/apavey1) <sub>&#64;apavey1</sub> | **1** | 0 | 0 | 0 | 0 |
-| 578 | [Urvine Landsberg](https://github.com/BraViza) <sub>&#64;BraViza</sub> | **1** | 0 | 0 | 0 | 0 |
-| 579 | [Cornkamwi Paragon Technologies cc](https://github.com/Cornkamwi) <sub>&#64;Cornkamwi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 580 | [Fredy Embashu](https://github.com/FredyEmbashu) <sub>&#64;FredyEmbashu</sub> | **1** | 0 | 0 | 0 | 0 |
-| 581 | [Geo](https://github.com/Geomxn) <sub>&#64;Geomxn</sub> | **1** | 0 | 0 | 0 | 0 |
-| 582 | [Ndina Eriki](https://github.com/honeypot-ui) <sub>&#64;honeypot-ui</sub> | **1** | 0 | 0 | 0 | 0 |
-| 583 | [Nelvin Munyama](https://github.com/munyamankn-coder) <sub>&#64;munyamankn-coder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 584 | [shakiramukirae](https://github.com/shakiramukirae) <sub>&#64;shakiramukirae</sub> | **1** | 0 | 0 | 0 | 0 |
-| 585 | [Tobias Shinyemba](https://github.com/Shinyemba) <sub>&#64;Shinyemba</sub> | **1** | 0 | 0 | 0 | 0 |
+| 577 | [Selma N Andreas](https://github.com/andreasselma7-blip) <sub>&#64;andreasselma7-blip</sub> | **1** | 0 | 0 | 0 | 0 |
+| 578 | [Tommy](https://github.com/anva-bit) <sub>&#64;anva-bit</sub> | **1** | 0 | 0 | 0 | 0 |
+| 579 | [Andy P.](https://github.com/apavey1) <sub>&#64;apavey1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 580 | [Urvine Landsberg](https://github.com/BraViza) <sub>&#64;BraViza</sub> | **1** | 0 | 0 | 0 | 0 |
+| 581 | [Cornkamwi Paragon Technologies cc](https://github.com/Cornkamwi) <sub>&#64;Cornkamwi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 582 | [Fredy Embashu](https://github.com/FredyEmbashu) <sub>&#64;FredyEmbashu</sub> | **1** | 0 | 0 | 0 | 0 |
+| 583 | [Geo](https://github.com/Geomxn) <sub>&#64;Geomxn</sub> | **1** | 0 | 0 | 0 | 0 |
+| 584 | [Ndina Eriki](https://github.com/honeypot-ui) <sub>&#64;honeypot-ui</sub> | **1** | 0 | 0 | 0 | 0 |
+| 585 | [Nelvin Munyama](https://github.com/munyamankn-coder) <sub>&#64;munyamankn-coder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 586 | [shakiramukirae](https://github.com/shakiramukirae) <sub>&#64;shakiramukirae</sub> | **1** | 0 | 0 | 0 | 0 |
+| 587 | [Tobias Shinyemba](https://github.com/Shinyemba) <sub>&#64;Shinyemba</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1498,7 +1500,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,206 of 1,554 discovered developers (348 awaiting measurement).
+- **Measured:** 1,214 of 1,554 discovered developers (340 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

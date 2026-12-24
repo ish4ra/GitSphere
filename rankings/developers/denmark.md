@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/cafkafk"><img src="https://avatars.githubusercontent.com/u/89321978?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cafkafk"><b>Christina Sørensen</b></a><br><sub>&#64;cafkafk</sub></td>
-<td align="right"><b>597</b></td>
+<td align="right"><b>598</b></td>
 <td align="right">43</td>
 <td><sub>Denmark 🇩🇰</sub></td>
 </tr>
@@ -1137,9 +1137,9 @@
 | 495 | [Ryan Hughes](https://github.com/ryanwhois) <sub>&#64;ryanwhois</sub> | **82** | 37 | <sub>Copenhagen, Denmark</sub> |
 | 496 | [Logan Raarup](https://github.com/logandk) <sub>&#64;logandk</sub> | **82** | 26 | <sub>Denmark</sub> |
 | 497 | [x2q](https://github.com/x2q) <sub>&#64;x2q</sub> | **81** | 130 | <sub>Denmark</sub> |
-| 498 | [Mohammad Bagher Ehtemam](https://github.com/MBehtemam) <sub>&#64;MBehtemam</sub> | **81** | 88 | <sub>Denmark</sub> |
-| 499 | [Frederik Hjorth](https://github.com/fghjorth) <sub>&#64;fghjorth</sub> | **81** | 41 | <sub>Copenhagen, Denmark</sub> |
-| 500 | [eCrimeLabs](https://github.com/eCrimeLabs) <sub>&#64;eCrimeLabs</sub> | **81** | 24 | <sub>Denmark</sub> |
+| 498 | [Frederik Hjorth](https://github.com/fghjorth) <sub>&#64;fghjorth</sub> | **81** | 41 | <sub>Copenhagen, Denmark</sub> |
+| 499 | [eCrimeLabs](https://github.com/eCrimeLabs) <sub>&#64;eCrimeLabs</sub> | **81** | 24 | <sub>Denmark</sub> |
+| 500 | [Jack Hamer](https://github.com/JackHamer09) <sub>&#64;JackHamer09</sub> | **81** | 15 | <sub>Denmark</sub> |
 
 </details>
 
@@ -1148,16 +1148,16 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Jack Hamer](https://github.com/JackHamer09) <sub>&#64;JackHamer09</sub> | **81** | 15 | <sub>Denmark</sub> |
-| 502 | [Gil Pedersen](https://github.com/kanongil) <sub>&#64;kanongil</sub> | **80** | 122 | <sub>Denmark</sub> |
-| 503 | [Florian Loitsch](https://github.com/floitsch) <sub>&#64;floitsch</sub> | **80** | 109 | <sub>Aarhus, Denmark</sub> |
-| 504 | [Morten Christensen](https://github.com/sitereactor) <sub>&#64;sitereactor</sub> | **80** | 37 | <sub>Copenhagen, Denmark</sub> |
-| 505 | [Haegu Lee](https://github.com/benthebear93) <sub>&#64;benthebear93</sub> | **80** | 32 | <sub>SDU Robotics, Denmark</sub> |
-| 506 | [Kenneth Troldal Balslev](https://github.com/troldal) <sub>&#64;troldal</sub> | **80** | 28 | <sub>Nakskov, Denmark</sub> |
-| 507 | [Nicholas Schultz-Møller](https://github.com/nicholassm) <sub>&#64;nicholassm</sub> | **80** | 26 | <sub>Copenhagen, Denmark</sub> |
-| 508 | [Steffen D. Sommer](https://github.com/steffendsommer) <sub>&#64;steffendsommer</sub> | **80** | 6 | <sub>Copenhagen</sub> |
-| 509 | [Olga Safonova](https://github.com/olgasafonova) <sub>&#64;olgasafonova</sub> | **80** | 0 | <sub>Hørsholm</sub> |
-| 510 | [Chriztian Steinmeier](https://github.com/greystate) <sub>&#64;greystate</sub> | **79** | 174 | <sub>Aarhus, Denmark</sub> |
+| 501 | [Gil Pedersen](https://github.com/kanongil) <sub>&#64;kanongil</sub> | **80** | 122 | <sub>Denmark</sub> |
+| 502 | [Florian Loitsch](https://github.com/floitsch) <sub>&#64;floitsch</sub> | **80** | 109 | <sub>Aarhus, Denmark</sub> |
+| 503 | [Morten Christensen](https://github.com/sitereactor) <sub>&#64;sitereactor</sub> | **80** | 37 | <sub>Copenhagen, Denmark</sub> |
+| 504 | [Haegu Lee](https://github.com/benthebear93) <sub>&#64;benthebear93</sub> | **80** | 32 | <sub>SDU Robotics, Denmark</sub> |
+| 505 | [Kenneth Troldal Balslev](https://github.com/troldal) <sub>&#64;troldal</sub> | **80** | 28 | <sub>Nakskov, Denmark</sub> |
+| 506 | [Nicholas Schultz-Møller](https://github.com/nicholassm) <sub>&#64;nicholassm</sub> | **80** | 26 | <sub>Copenhagen, Denmark</sub> |
+| 507 | [Steffen D. Sommer](https://github.com/steffendsommer) <sub>&#64;steffendsommer</sub> | **80** | 6 | <sub>Copenhagen</sub> |
+| 508 | [Olga Safonova](https://github.com/olgasafonova) <sub>&#64;olgasafonova</sub> | **80** | 0 | <sub>Hørsholm</sub> |
+| 509 | [Chriztian Steinmeier](https://github.com/greystate) <sub>&#64;greystate</sub> | **79** | 174 | <sub>Aarhus, Denmark</sub> |
+| 510 | [Mohammad Bagher Ehtemam](https://github.com/MBehtemam) <sub>&#64;MBehtemam</sub> | **79** | 88 | <sub>Denmark</sub> |
 | 511 | [Rasmus Rønn Nielsen](https://github.com/raroni) <sub>&#64;raroni</sub> | **79** | 53 | <sub>Denmark</sub> |
 | 512 | [Anders Fogh Eriksen](https://github.com/Fogh) <sub>&#64;Fogh</sub> | **79** | 17 | <sub>Denmark 🇩🇰</sub> |
 | 513 | [Erik Svensen](https://github.com/donsvensen) <sub>&#64;donsvensen</sub> | **79** | 16 | <sub>Copenhagen, Denmark</sub> |

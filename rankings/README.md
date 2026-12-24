@@ -226,7 +226,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 49 | 🇸🇯 [Svalbard &amp; Jan Mayen](./svalbard-jan-mayen.md) | 🟡 100 | 1.7k | <sub>PrinsFrank/standards · ★ 488</sub> |
 | 50 | 🇸🇲 [San Marino](./san-marino.md) | 🟡 100 | 1.0k | <sub>Llandy3d/pytheus · ★ 96</sub> |
 | 51 | 🇫🇴 [Faroe Islands](./faroe-islands.md) | 🟡 100 | 1.0k | <sub>kruseio/hygg · ★ 365</sub> |
-| 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 100 | 441 | <sub>Liturgical-Calendar/LiturgicalCalen… · ★ 117</sub> |
+| 52 | 🇻🇦 [Vatican City](./vatican-city.md) | 🟢 100 | 443 | <sub>Liturgical-Calendar/LiturgicalCalen… · ★ 117</sub> |
 
 ### 🌎 North America
 

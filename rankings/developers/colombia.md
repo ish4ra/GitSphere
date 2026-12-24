@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ccordoba12"><img src="https://avatars.githubusercontent.com/u/365293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccordoba12"><b>Carlos Cordoba</b></a><br><sub>&#64;ccordoba12</sub></td>
-<td align="right"><b>727</b></td>
+<td align="right"><b>726</b></td>
 <td align="right">121</td>
 <td><sub>Bogota, Colombia</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/CsarGomez"><img src="https://avatars.githubusercontent.com/u/5133753?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CsarGomez"><b>Cesar Gomez</b></a><br><sub>&#64;CsarGomez</sub></td>
-<td align="right"><b>556</b></td>
+<td align="right"><b>557</b></td>
 <td align="right">19</td>
 <td><sub>Colombia</sub></td>
 </tr>
@@ -1124,15 +1124,15 @@
 | 482 | [Beto Toro](https://github.com/betotorodev) <sub>&#64;betotorodev</sub> | **67** | 99 | <sub>Bogotá - Colombia</sub> |
 | 483 | [Niklauss Mauricio Quintero](https://github.com/alzheimeer) <sub>&#64;alzheimeer</sub> | **67** | 87 | <sub>colombia</sub> |
 | 484 | [Jhony Alexis Martínez](https://github.com/AlexisMartinez1913) <sub>&#64;AlexisMartinez1913</sub> | **67** | 78 | <sub>Medellín, Colombia</sub> |
-| 485 | [Jacobo Tibaquirá](https://github.com/jtibaquira) <sub>&#64;jtibaquira</sub> | **67** | 54 | <sub>Colombia</sub> |
-| 486 | [Lex Martinez](https://github.com/lexmartinez) <sub>&#64;lexmartinez</sub> | **67** | 42 | <sub>Colombia</sub> |
-| 487 | [Miqueas](https://github.com/Miqueas) <sub>&#64;Miqueas</sub> | **67** | 31 | <sub>Colombia</sub> |
-| 488 | [Jurgen De León Rodriguez](https://github.com/judero01col) <sub>&#64;judero01col</sub> | **67** | 29 | <sub>Barranquilla, Colombia</sub> |
-| 489 | [Daniel Solarte](https://github.com/dsolartec) <sub>&#64;dsolartec</sub> | **67** | 28 | <sub>Medellín, Colombia</sub> |
-| 490 | [Omar Izquierdo](https://github.com/xd-mau5) <sub>&#64;xd-mau5</sub> | **67** | 19 | <sub>Montería, Colombia</sub> |
-| 491 | [Hernán David Figueroa](https://github.com/davshn) <sub>&#64;davshn</sub> | **67** | 11 | <sub>Bogotá, Colombia</sub> |
-| 492 | [Alejandro Merino](https://github.com/AlejandroMerinoRecruiter) <sub>&#64;AlejandroMerinoRecruiter</sub> | **67** | 0 | <sub>Sabaneta, Colombia</sub> |
-| 493 | [Lina María Guerrero](https://github.com/LinaDev14) <sub>&#64;LinaDev14</sub> | **66** | 201 | <sub>Colombia</sub> |
+| 485 | [Lex Martinez](https://github.com/lexmartinez) <sub>&#64;lexmartinez</sub> | **67** | 42 | <sub>Colombia</sub> |
+| 486 | [Miqueas](https://github.com/Miqueas) <sub>&#64;Miqueas</sub> | **67** | 31 | <sub>Colombia</sub> |
+| 487 | [Jurgen De León Rodriguez](https://github.com/judero01col) <sub>&#64;judero01col</sub> | **67** | 29 | <sub>Barranquilla, Colombia</sub> |
+| 488 | [Daniel Solarte](https://github.com/dsolartec) <sub>&#64;dsolartec</sub> | **67** | 28 | <sub>Medellín, Colombia</sub> |
+| 489 | [Omar Izquierdo](https://github.com/xd-mau5) <sub>&#64;xd-mau5</sub> | **67** | 19 | <sub>Montería, Colombia</sub> |
+| 490 | [Hernán David Figueroa](https://github.com/davshn) <sub>&#64;davshn</sub> | **67** | 11 | <sub>Bogotá, Colombia</sub> |
+| 491 | [Alejandro Merino](https://github.com/AlejandroMerinoRecruiter) <sub>&#64;AlejandroMerinoRecruiter</sub> | **67** | 0 | <sub>Sabaneta, Colombia</sub> |
+| 492 | [Lina María Guerrero](https://github.com/LinaDev14) <sub>&#64;LinaDev14</sub> | **66** | 201 | <sub>Colombia</sub> |
+| 493 | [Jacobo Tibaquirá](https://github.com/jtibaquira) <sub>&#64;jtibaquira</sub> | **66** | 54 | <sub>Colombia</sub> |
 | 494 | [Emma Gachancipá](https://github.com/julgachancipa) <sub>&#64;julgachancipa</sub> | **66** | 45 | <sub>Bogotá, Colombia</sub> |
 | 495 | [Willian Garcia](https://github.com/wgarcia1309) <sub>&#64;wgarcia1309</sub> | **66** | 41 | <sub>Barranquilla,Colombia</sub> |
 | 496 | [Steven Brand Ramirez](https://github.com/stevenbrand99) <sub>&#64;stevenbrand99</sub> | **66** | 31 | <sub>Cali, Colombia</sub> |

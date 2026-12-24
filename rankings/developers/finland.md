@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/agronholm"><img src="https://avatars.githubusercontent.com/u/130003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/agronholm"><b>Alex Grönholm</b></a><br><sub>&#64;agronholm</sub></td>
-<td align="right"><b>796</b></td>
+<td align="right"><b>797</b></td>
 <td align="right">144</td>
 <td><sub>Nurmijärvi, Finland</sub></td>
 </tr>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/jerry-git"><img src="https://avatars.githubusercontent.com/u/30327563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jerry-git"><b>Jerry Pussinen</b></a><br><sub>&#64;jerry-git</sub></td>
-<td align="right"><b>658</b></td>
+<td align="right"><b>657</b></td>
 <td align="right">19</td>
 <td><sub>Helsinki, Finland</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/nikohoffren"><img src="https://avatars.githubusercontent.com/u/82566656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikohoffren"><b>Niko Hoffrén</b></a><br><sub>&#64;nikohoffren</sub></td>
-<td align="right"><b>645</b></td>
+<td align="right"><b>646</b></td>
 <td align="right">70</td>
 <td><sub>Kuopio, Finland</sub></td>
 </tr>

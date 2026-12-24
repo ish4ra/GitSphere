@@ -165,28 +165,28 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/DevOam"><img src="https://avatars.githubusercontent.com/u/114288376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DevOam"><b>mohamed reda lakouas</b></a><br><sub>&#64;DevOam</sub></td>
-<td align="right"><b>809</b></td>
-<td align="right">107</td>
+<td align="right"><b>810</b></td>
+<td align="right">108</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/younesseddahby"><img src="https://avatars.githubusercontent.com/u/106482563?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/younesseddahby"><b>youness eddahby</b></a><br><sub>&#64;younesseddahby</sub></td>
-<td align="right"><b>769</b></td>
+<td align="right"><b>772</b></td>
 <td align="right">11</td>
 <td><sub>morocco</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/yassnemo"><img src="https://avatars.githubusercontent.com/u/97001899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yassnemo"><b>Yassine Erradouani</b></a><br><sub>&#64;yassnemo</sub></td>
-<td align="right"><b>740</b></td>
+<td align="right"><b>741</b></td>
 <td align="right">27</td>
 <td><sub>Casablanca, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/hyper-ayoub"><img src="https://avatars.githubusercontent.com/u/133155846?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hyper-ayoub"><b>ayoub bouagna</b></a><br><sub>&#64;hyper-ayoub</sub></td>
-<td align="right"><b>733</b></td>
+<td align="right"><b>734</b></td>
 <td align="right">39</td>
 <td><sub>From Casablanca, Morocco – exploring, creating,…</sub></td>
 </tr>
@@ -194,14 +194,14 @@
 <td align="right">25</td>
 <td><a href="https://github.com/seuros"><img src="https://avatars.githubusercontent.com/u/2394703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seuros"><b>Abdelkader Boudih</b></a><br><sub>&#64;seuros</sub></td>
 <td align="right"><b>652</b></td>
-<td align="right">520</td>
+<td align="right">521</td>
 <td><sub>Tangier, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/ali-eljerrari"><img src="https://avatars.githubusercontent.com/u/33126685?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ali-eljerrari"><b>Ali&#95;Eljerrari</b></a><br><sub>&#64;ali-eljerrari</sub></td>
 <td align="right"><b>597</b></td>
-<td align="right">344</td>
+<td align="right">345</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Zizwar"><img src="https://avatars.githubusercontent.com/u/1431864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zizwar"><b>Ibrahim BIDI</b></a><br><sub>&#64;Zizwar</sub></td>
-<td align="right"><b>557</b></td>
+<td align="right"><b>558</b></td>
 <td align="right">254</td>
 <td><sub>Casablanca</sub></td>
 </tr>

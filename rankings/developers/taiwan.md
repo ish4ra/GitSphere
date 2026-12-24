@@ -368,15 +368,15 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/yorukot"><img src="https://avatars.githubusercontent.com/u/107802416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yorukot"><b>Yorukot</b></a><br><sub>&#64;yorukot</sub></td>
-<td align="right"><b>716</b></td>
+<td align="right"><b>715</b></td>
 <td align="right">153</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/pan93412"><img src="https://avatars.githubusercontent.com/u/28441561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pan93412"><b>Yi-Jyun Pan</b></a><br><sub>&#64;pan93412</sub></td>
-<td align="right"><b>709</b></td>
-<td align="right">417</td>
+<td align="right"><b>711</b></td>
+<td align="right">418</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
@@ -417,22 +417,22 @@
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/ccckmit"><img src="https://avatars.githubusercontent.com/u/1188390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ccckmit"><b>陳鍾誠</b></a><br><sub>&#64;ccckmit</sub></td>
-<td align="right"><b>688</b></td>
+<td align="right"><b>689</b></td>
 <td align="right">238</td>
 <td><sub>金門縣</sub></td>
 </tr>
 <tr>
 <td align="right">58</td>
 <td><a href="https://github.com/PCMan"><img src="https://avatars.githubusercontent.com/u/46543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PCMan"><b>Hong Jen-Yee (PCMan)</b></a><br><sub>&#64;PCMan</sub></td>
-<td align="right"><b>681</b></td>
+<td align="right"><b>682</b></td>
 <td align="right">22</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/x200706"><img src="https://avatars.githubusercontent.com/u/99391710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x200706"><b>Axcellen</b></a><br><sub>&#64;x200706</sub></td>
-<td align="right"><b>675</b></td>
-<td align="right">72</td>
+<td align="right"><b>677</b></td>
+<td align="right">73</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
@@ -480,8 +480,8 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/evilryo0309"><img src="https://avatars.githubusercontent.com/u/48119301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evilryo0309"><b>Ian Ho</b></a><br><sub>&#64;evilryo0309</sub></td>
-<td align="right"><b>627</b></td>
-<td align="right">28</td>
+<td align="right"><b>630</b></td>
+<td align="right">31</td>
 <td><sub>Taiwan</sub></td>
 </tr>
 <tr>
@@ -502,7 +502,7 @@
 <td align="right">69</td>
 <td><a href="https://github.com/narumiruna"><img src="https://avatars.githubusercontent.com/u/4680567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/narumiruna"><b>なるみ</b></a><br><sub>&#64;narumiruna</sub></td>
 <td align="right"><b>603</b></td>
-<td align="right">368</td>
+<td align="right">370</td>
 <td><sub>Taipei, Taiwan</sub></td>
 </tr>
 <tr>
@@ -1494,19 +1494,19 @@
 | 836 | [sabonis](https://github.com/sabonis) <sub>&#64;sabonis</sub> | **81** | 39 | <sub>Taipei, Taiwan</sub> |
 | 837 | [RainrainWu](https://github.com/RainrainWu) <sub>&#64;RainrainWu</sub> | **81** | 37 | <sub>Taiwan</sub> |
 | 838 | [Chieh Chang](https://github.com/hazdzz) <sub>&#64;hazdzz</sub> | **81** | 36 | <sub>Taiwan</sub> |
-| 839 | [Raspberry Kan](https://github.com/Raspberry-Monster) <sub>&#64;Raspberry-Monster</sub> | **81** | 30 | <sub>Guangdong &amp; Fujian &amp; Taiwan</sub> |
-| 840 | [Eason Wang](https://github.com/m561247) <sub>&#64;m561247</sub> | **80** | 3,118 | <sub>Taiwan</sub> |
-| 841 | [KMOLab](https://github.com/mdecourse) <sub>&#64;mdecourse</sub> | **80** | 491 | <sub>Taiwan</sub> |
-| 842 | [jonz94](https://github.com/jonz94) <sub>&#64;jonz94</sub> | **80** | 122 | <sub>Taipei, Taiwan</sub> |
-| 843 | [Po-Hsien Chu](https://github.com/stegben) <sub>&#64;stegben</sub> | **80** | 115 | <sub>Taipei, Taiwan</sub> |
-| 844 | [Bingo Yang](https://github.com/blackbing) <sub>&#64;blackbing</sub> | **80** | 82 | <sub>Taipei, Taiwan</sub> |
-| 845 | [sunny weng](https://github.com/Zenobia0000) <sub>&#64;Zenobia0000</sub> | **80** | 81 | <sub>Taiwan, Taipei</sub> |
-| 846 | [Kuan-Po Tseng](https://github.com/brandboat) <sub>&#64;brandboat</sub> | **80** | 66 | <sub>Taiwan</sub> |
-| 847 | [Yueh-Ting (eop) Chen](https://github.com/eopXD) <sub>&#64;eopXD</sub> | **80** | 55 | <sub>Taiwan, Taipei</sub> |
-| 848 | [Luke Chen](https://github.com/showuon) <sub>&#64;showuon</sub> | **80** | 42 | <sub>Taiwan</sub> |
-| 849 | [Alexander Synaptic](https://github.com/xsynaptic) <sub>&#64;xsynaptic</sub> | **80** | 40 | <sub>Taipei, Taiwan</sub> |
-| 850 | [Lay](https://github.com/brownsugar) <sub>&#64;brownsugar</sub> | **80** | 37 | <sub>Taiwan</sub> |
-| 851 | [Po-Wei Chen](https://github.com/drpwchen) <sub>&#64;drpwchen</sub> | **80** | 30 | <sub>Hualien, Taiwan</sub> |
+| 839 | [Po-Wei Chen](https://github.com/drpwchen) <sub>&#64;drpwchen</sub> | **81** | 30 | <sub>Hualien, Taiwan</sub> |
+| 840 | [Raspberry Kan](https://github.com/Raspberry-Monster) <sub>&#64;Raspberry-Monster</sub> | **81** | 30 | <sub>Guangdong &amp; Fujian &amp; Taiwan</sub> |
+| 841 | [Eason Wang](https://github.com/m561247) <sub>&#64;m561247</sub> | **80** | 3,118 | <sub>Taiwan</sub> |
+| 842 | [KMOLab](https://github.com/mdecourse) <sub>&#64;mdecourse</sub> | **80** | 491 | <sub>Taiwan</sub> |
+| 843 | [jonz94](https://github.com/jonz94) <sub>&#64;jonz94</sub> | **80** | 122 | <sub>Taipei, Taiwan</sub> |
+| 844 | [Po-Hsien Chu](https://github.com/stegben) <sub>&#64;stegben</sub> | **80** | 115 | <sub>Taipei, Taiwan</sub> |
+| 845 | [Bingo Yang](https://github.com/blackbing) <sub>&#64;blackbing</sub> | **80** | 82 | <sub>Taipei, Taiwan</sub> |
+| 846 | [sunny weng](https://github.com/Zenobia0000) <sub>&#64;Zenobia0000</sub> | **80** | 81 | <sub>Taiwan, Taipei</sub> |
+| 847 | [Kuan-Po Tseng](https://github.com/brandboat) <sub>&#64;brandboat</sub> | **80** | 66 | <sub>Taiwan</sub> |
+| 848 | [Yueh-Ting (eop) Chen](https://github.com/eopXD) <sub>&#64;eopXD</sub> | **80** | 55 | <sub>Taiwan, Taipei</sub> |
+| 849 | [Luke Chen](https://github.com/showuon) <sub>&#64;showuon</sub> | **80** | 42 | <sub>Taiwan</sub> |
+| 850 | [Alexander Synaptic](https://github.com/xsynaptic) <sub>&#64;xsynaptic</sub> | **80** | 40 | <sub>Taipei, Taiwan</sub> |
+| 851 | [Lay](https://github.com/brownsugar) <sub>&#64;brownsugar</sub> | **80** | 37 | <sub>Taiwan</sub> |
 | 852 | [Askeing Yen (fyen)](https://github.com/askeing) <sub>&#64;askeing</sub> | **80** | 0 | <sub>Taipei</sub> |
 | 853 | [Ying-Shan Lin](https://github.com/yslinear) <sub>&#64;yslinear</sub> | **79** | 77 | <sub>Taipei, Taiwan</sub> |
 | 854 | [Yi-Cheng Kuo](https://github.com/kokokuo) <sub>&#64;kokokuo</sub> | **79** | 71 | <sub>Taiwan</sub> |
@@ -1655,7 +1655,7 @@
 | 997 | [Ralic Lo](https://github.com/ralic) <sub>&#64;ralic</sub> | **68** | 1,468 | <sub>Taiwan</sub> |
 | 998 | [山米大叔 Sammy Lin](https://github.com/SammyLin) <sub>&#64;SammyLin</sub> | **68** | 181 | <sub>Taipei, Taiwan</sub> |
 | 999 | [Richard Ho](https://github.com/skynettw) <sub>&#64;skynettw</sub> | **68** | 162 | <sub>Taipei, Taiwan</sub> |
-| 1000 | [Nat1an](https://github.com/Nat1anWasTaken) <sub>&#64;Nat1anWasTaken</sub> | **68** | 150 | <sub>Taiwan</sub> |
+| 1000 | [Nat1an](https://github.com/Nat1anWasTaken) <sub>&#64;Nat1anWasTaken</sub> | **68** | 155 | <sub>Taiwan</sub> |
 
 </details>
 
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,463 attributed developers are tracked; the cutoff is 68 followers.
+- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 68 followers.
 - **Location discovery:** term 0 of 57 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

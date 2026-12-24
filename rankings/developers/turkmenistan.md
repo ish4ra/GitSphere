@@ -1209,8 +1209,8 @@
 | 559 | [Perhat](https://github.com/Perhat459) <sub>&#64;Perhat459</sub> | **0** | 8 | <sub>Turkmenistan</sub> |
 | 560 | [Seyitnur Atayew](https://github.com/Seyitnur) <sub>&#64;Seyitnur</sub> | **0** | 8 | <sub>Turkmenistan</sub> |
 | 561 | [blockchampions](https://github.com/blockchampions) <sub>&#64;blockchampions</sub> | **0** | 7 | <sub>Turkmenistan (TM)</sub> |
-| 562 | [Berdymyrat Ovezmyradov](https://github.com/berdymurad) <sub>&#64;berdymurad</sub> | **0** | 6 | <sub>Turkmenistan</sub> |
-| 563 | [Sherzod](https://github.com/sher-develop) <sub>&#64;sher-develop</sub> | **0** | 6 | <sub>Turkmenistan</sub> |
+| 562 | [Sherzod](https://github.com/sher-develop) <sub>&#64;sher-develop</sub> | **0** | 7 | <sub>Turkmenistan</sub> |
+| 563 | [Berdymyrat Ovezmyradov](https://github.com/berdymurad) <sub>&#64;berdymurad</sub> | **0** | 6 | <sub>Turkmenistan</sub> |
 | 564 | [Abdyrahman Döwletgulyýew](https://github.com/Abdyrahmandeveloper) <sub>&#64;Abdyrahmandeveloper</sub> | **0** | 5 | <sub>Ashgabat, Turkmenistan</sub> |
 | 565 | [Ashir Mallick](https://github.com/ashyrr07) <sub>&#64;ashyrr07</sub> | **0** | 5 | <sub>Ashgabat</sub> |
 | 566 | [Begench Charyyew](https://github.com/BegenchCharyyew) <sub>&#64;BegenchCharyyew</sub> | **0** | 5 | <sub>Turkmenistan, Mary city</sub> |
@@ -1482,7 +1482,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 793 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 126 of 132 in round 2.
+- **Location discovery:** term 129 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

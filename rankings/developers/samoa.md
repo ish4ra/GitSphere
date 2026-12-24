@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/raharinjatovo"><img src="https://avatars.githubusercontent.com/u/47436673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raharinjatovo"><b>Raharinjatovo Mbolatiana</b></a><br><sub>&#64;raharinjatovo</sub></td>
 <td align="right"><b>2</b></td>
-<td align="right">49</td>
+<td align="right">52</td>
 <td><sub>Amirican Samoa</sub></td>
 </tr>
 <tr>

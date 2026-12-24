@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 894</sub></a> |
+| <a href="../tanzania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 901</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/jarvisrwabu"><img src="https://avatars.githubusercontent.com/u/94532677?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jarvisrwabu"><b>Jarvis Rwabuyongo</b></a><br><sub>&#64;jarvisrwabu</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">18</td>
-<td><sub>Tanzania</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/Mloweedgar"><img src="https://avatars.githubusercontent.com/u/12539814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mloweedgar"><b>Edgar Vitus Mlowe</b></a><br><sub>&#64;Mloweedgar</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">114</td>
 <td><sub>Dar es salaam, Tanzania</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/ericchingalo"><img src="https://avatars.githubusercontent.com/u/36584802?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericchingalo"><b>Eric Chingalo</b></a><br><sub>&#64;ericchingalo</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">76</td>
 <td><sub>Dar es Salaam, Tanzania</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/Stedoh55"><img src="https://avatars.githubusercontent.com/u/157221633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Stedoh55"><b>Steven Simoni</b></a><br><sub>&#64;Stedoh55</sub></td>
+<td align="right"><b>71</b></td>
+<td align="right">48</td>
+<td><sub>Tanzania</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,7 +732,7 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Steven Simoni](https://github.com/Stedoh55) <sub>&#64;Stedoh55</sub> | **71** | 48 | <sub>Tanzania</sub> |
+| 101 | [Jarvis Rwabuyongo](https://github.com/jarvisrwabu) <sub>&#64;jarvisrwabu</sub> | **71** | 18 | <sub>Tanzania</sub> |
 | 102 | [Stefano D. Mtangoo](https://github.com/mtangoo) <sub>&#64;mtangoo</sub> | **70** | 43 | <sub>Dar es Salaam, Tanzania</sub> |
 | 103 | [Emmanuel Ng&#39;wandu](https://github.com/immanewel) <sub>&#64;immanewel</sub> | **69** | 6 | <sub>Dodoma, Tanzania</sub> |
 | 104 | [Shadrackovsky](https://github.com/zuck30) <sub>&#64;zuck30</sub> | **68** | 139 | <sub>Tanzania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,234 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,250 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 14 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

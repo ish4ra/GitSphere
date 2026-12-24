@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>107</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;19k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BN.json">JSON</a>
 
 </div>
 
@@ -252,11 +252,11 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/zam-hs"><img src="https://avatars.githubusercontent.com/u/230079124?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zam-hs"><b>Zam HS</b></a><br><sub>&#64;zam-hs · 0 followers</sub></td>
-<td align="right"><b>64</b></td>
+<td align="right"><b>65</b></td>
 <td align="right">53</td>
 <td align="right">6</td>
 <td align="right">0</td>
-<td align="right">3</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -989,10 +989,10 @@
 | 4 | [Badli Al Rashid](https://github.com/theothernighttheotherday) <sub>&#64;theothernighttheotherday</sub> | **10** | #62 |
 | 5 | [Satria Suria](https://github.com/SatriaSuriaAriffin) <sub>&#64;SatriaSuriaAriffin</sub> | **5** | #12 |
 | 6 | [Nathaniel](https://github.com/nathanielcwm) <sub>&#64;nathanielcwm</sub> | **4** | #25 |
-| 7 | [Arif Salleh](https://github.com/arifdev67) <sub>&#64;arifdev67</sub> | **4** | #55 |
-| 8 | [Hazwan Mohaimin](https://github.com/HazwanMohaimin) <sub>&#64;HazwanMohaimin</sub> | **4** | #57 |
-| 9 | [Christopher Stephen Walker](https://github.com/chriswalker-afk) <sub>&#64;chriswalker-afk</sub> | **3** | #1 |
-| 10 | [Syahnur Nizam](https://github.com/syahnur197) <sub>&#64;syahnur197</sub> | **3** | #17 |
+| 7 | [Zam HS](https://github.com/zam-hs) <sub>&#64;zam-hs</sub> | **4** | #26 |
+| 8 | [Arif Salleh](https://github.com/arifdev67) <sub>&#64;arifdev67</sub> | **4** | #55 |
+| 9 | [Hazwan Mohaimin](https://github.com/HazwanMohaimin) <sub>&#64;HazwanMohaimin</sub> | **4** | #57 |
+| 10 | [Christopher Stephen Walker](https://github.com/chriswalker-afk) <sub>&#64;chriswalker-afk</sub> | **3** | #1 |
 
 </details>
 

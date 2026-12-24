@@ -1055,31 +1055,31 @@
 | 219 | [TTSOLUTIONS LIMITED](https://github.com/tapistechsolutionsltd-ui) <sub>&#64;tapistechsolutionsltd-ui</sub> | **3** | 1 | 0 | 0 | 0 |
 | 220 | [Vasthy Topo](https://github.com/vash29-dev) <sub>&#64;vash29-dev</sub> | **3** | 1 | 0 | 0 | 0 |
 | 221 | [Kapari Boy](https://github.com/ESIPTommy247) <sub>&#64;ESIPTommy247</sub> | **3** | 0 | 0 | 0 | 0 |
-| 222 | [Jonathan Walo](https://github.com/KWTL-Tech) <sub>&#64;KWTL-Tech</sub> | **3** | 0 | 0 | 0 | 0 |
-| 223 | [SUIIAleoP](https://github.com/limpopo1400) <sub>&#64;limpopo1400</sub> | **3** | 0 | 0 | 0 | 3 |
-| 224 | [Odeela](https://github.com/AuAeamu) <sub>&#64;AuAeamu</sub> | **2** | 2 | 0 | 0 | 0 |
-| 225 | [Jonathan Aru](https://github.com/jonathan-aru45) <sub>&#64;jonathan-aru45</sub> | **2** | 1 | 0 | 0 | 0 |
-| 226 | [Kennioth SAUSEWAGEN](https://github.com/kenny-swagen) <sub>&#64;kenny-swagen</sub> | **2** | 1 | 0 | 0 | 0 |
-| 227 | [Alphonse Agua Michael](https://github.com/alphonseaguamichael13-wq) <sub>&#64;alphonseaguamichael13-wq</sub> | **2** | 1 | 0 | 0 | 0 |
-| 228 | [Bill McCoy Samuel](https://github.com/billmccoy4134) <sub>&#64;billmccoy4134</sub> | **2** | 1 | 0 | 0 | 0 |
-| 229 | [Ben Ninkama](https://github.com/bninkama) <sub>&#64;bninkama</sub> | **2** | 1 | 0 | 0 | 0 |
-| 230 | [Kelstar 777](https://github.com/KELSTAR777) <sub>&#64;KELSTAR777</sub> | **2** | 1 | 0 | 0 | 0 |
-| 231 | [Kendy Habe](https://github.com/kendy460) <sub>&#64;kendy460</sub> | **2** | 1 | 0 | 0 | 0 |
-| 232 | [KoboLand](https://github.com/KoboLand21) <sub>&#64;KoboLand21</sub> | **2** | 1 | 0 | 0 | 0 |
-| 233 | [Michael Roai](https://github.com/mroai) <sub>&#64;mroai</sub> | **2** | 1 | 0 | 0 | 0 |
-| 234 | [Melchizedek Zairere](https://github.com/Mzairere) <sub>&#64;Mzairere</sub> | **2** | 1 | 0 | 0 | 0 |
-| 235 | [Nathan James](https://github.com/Nate054) <sub>&#64;Nate054</sub> | **2** | 1 | 0 | 0 | 0 |
-| 236 | [Vincent Paul Na&#39;Le](https://github.com/VNP1611) <sub>&#64;VNP1611</sub> | **2** | 1 | 0 | 0 | 0 |
-| 237 | [Allan Joseph Inapi](https://github.com/ajinapi) <sub>&#64;ajinapi</sub> | **2** | 0 | 0 | 0 | 0 |
-| 238 | [Albert Kilakwaipo](https://github.com/AlbertKila2026) <sub>&#64;AlbertKila2026</sub> | **2** | 0 | 0 | 0 | 0 |
-| 239 | [Esther Barnally](https://github.com/barnallyesther-lang) <sub>&#64;barnallyesther-lang</sub> | **2** | 0 | 0 | 0 | 0 |
-| 240 | [eastongej1b8](https://github.com/eastongej1b8) <sub>&#64;eastongej1b8</sub> | **2** | 0 | 0 | 0 | 0 |
-| 241 | [Manuel Santos](https://github.com/eastonh7sv6n) <sub>&#64;eastonh7sv6n</sub> | **2** | 0 | 0 | 0 | 0 |
-| 242 | [Bella Whitaker](https://github.com/frost18qth) <sub>&#64;frost18qth</sub> | **2** | 0 | 0 | 0 | 0 |
-| 243 | [Sanjiv Patel](https://github.com/frostq2hsd) <sub>&#64;frostq2hsd</sub> | **2** | 0 | 0 | 0 | 0 |
-| 244 | [GZ](https://github.com/gzozingao) <sub>&#64;gzozingao</sub> | **2** | 0 | 0 | 0 | 0 |
-| 245 | [Bella Whitaker](https://github.com/jasperalluu) <sub>&#64;jasperalluu</sub> | **2** | 0 | 0 | 0 | 0 |
-| 246 | [Hina Tariq](https://github.com/knoxuduj5m) <sub>&#64;knoxuduj5m</sub> | **2** | 0 | 0 | 0 | 0 |
+| 222 | [SUIIAleoP](https://github.com/limpopo1400) <sub>&#64;limpopo1400</sub> | **3** | 0 | 0 | 0 | 3 |
+| 223 | [Odeela](https://github.com/AuAeamu) <sub>&#64;AuAeamu</sub> | **2** | 2 | 0 | 0 | 0 |
+| 224 | [Jonathan Aru](https://github.com/jonathan-aru45) <sub>&#64;jonathan-aru45</sub> | **2** | 1 | 0 | 0 | 0 |
+| 225 | [Kennioth SAUSEWAGEN](https://github.com/kenny-swagen) <sub>&#64;kenny-swagen</sub> | **2** | 1 | 0 | 0 | 0 |
+| 226 | [Alphonse Agua Michael](https://github.com/alphonseaguamichael13-wq) <sub>&#64;alphonseaguamichael13-wq</sub> | **2** | 1 | 0 | 0 | 0 |
+| 227 | [Bill McCoy Samuel](https://github.com/billmccoy4134) <sub>&#64;billmccoy4134</sub> | **2** | 1 | 0 | 0 | 0 |
+| 228 | [Ben Ninkama](https://github.com/bninkama) <sub>&#64;bninkama</sub> | **2** | 1 | 0 | 0 | 0 |
+| 229 | [Kelstar 777](https://github.com/KELSTAR777) <sub>&#64;KELSTAR777</sub> | **2** | 1 | 0 | 0 | 0 |
+| 230 | [Kendy Habe](https://github.com/kendy460) <sub>&#64;kendy460</sub> | **2** | 1 | 0 | 0 | 0 |
+| 231 | [KoboLand](https://github.com/KoboLand21) <sub>&#64;KoboLand21</sub> | **2** | 1 | 0 | 0 | 0 |
+| 232 | [Michael Roai](https://github.com/mroai) <sub>&#64;mroai</sub> | **2** | 1 | 0 | 0 | 0 |
+| 233 | [Melchizedek Zairere](https://github.com/Mzairere) <sub>&#64;Mzairere</sub> | **2** | 1 | 0 | 0 | 0 |
+| 234 | [Nathan James](https://github.com/Nate054) <sub>&#64;Nate054</sub> | **2** | 1 | 0 | 0 | 0 |
+| 235 | [Vincent Paul Na&#39;Le](https://github.com/VNP1611) <sub>&#64;VNP1611</sub> | **2** | 1 | 0 | 0 | 0 |
+| 236 | [Allan Joseph Inapi](https://github.com/ajinapi) <sub>&#64;ajinapi</sub> | **2** | 0 | 0 | 0 | 0 |
+| 237 | [Albert Kilakwaipo](https://github.com/AlbertKila2026) <sub>&#64;AlbertKila2026</sub> | **2** | 0 | 0 | 0 | 0 |
+| 238 | [Esther Barnally](https://github.com/barnallyesther-lang) <sub>&#64;barnallyesther-lang</sub> | **2** | 0 | 0 | 0 | 0 |
+| 239 | [eastongej1b8](https://github.com/eastongej1b8) <sub>&#64;eastongej1b8</sub> | **2** | 0 | 0 | 0 | 0 |
+| 240 | [Manuel Santos](https://github.com/eastonh7sv6n) <sub>&#64;eastonh7sv6n</sub> | **2** | 0 | 0 | 0 | 0 |
+| 241 | [Bella Whitaker](https://github.com/frost18qth) <sub>&#64;frost18qth</sub> | **2** | 0 | 0 | 0 | 0 |
+| 242 | [Sanjiv Patel](https://github.com/frostq2hsd) <sub>&#64;frostq2hsd</sub> | **2** | 0 | 0 | 0 | 0 |
+| 243 | [GZ](https://github.com/gzozingao) <sub>&#64;gzozingao</sub> | **2** | 0 | 0 | 0 | 0 |
+| 244 | [Bella Whitaker](https://github.com/jasperalluu) <sub>&#64;jasperalluu</sub> | **2** | 0 | 0 | 0 | 0 |
+| 245 | [Hina Tariq](https://github.com/knoxuduj5m) <sub>&#64;knoxuduj5m</sub> | **2** | 0 | 0 | 0 | 0 |
+| 246 | [Jonathan Walo](https://github.com/KWTL-Tech) <sub>&#64;KWTL-Tech</sub> | **2** | 0 | 0 | 0 | 0 |
 | 247 | [Tano Thomas](https://github.com/tanopthomas-max) <sub>&#64;tanopthomas-max</sub> | **2** | 0 | 0 | 0 | 0 |
 | 248 | [Ratu Tui](https://github.com/zephyrfo55111) <sub>&#64;zephyrfo55111</sub> | **2** | 0 | 0 | 0 | 0 |
 | 249 | [Grecpt](https://github.com/grecpt) <sub>&#64;grecpt</sub> | **1** | 1 | 0 | 0 | 0 |
@@ -1205,7 +1205,7 @@
 | 4 | [Jonathan Kamalan](https://github.com/mrwicktheprogrammer) <sub>&#64;mrwicktheprogrammer</sub> | **10** | #54 |
 | 5 | [Angalbeth Haea](https://github.com/angalbethhaea-pixel) <sub>&#64;angalbethhaea-pixel</sub> | **10** | #110 |
 | 6 | [Neo Malesa](https://github.com/n30dyn4m1c) <sub>&#64;n30dyn4m1c</sub> | **9** | #3 |
-| 7 | [SUIIAleoP](https://github.com/limpopo1400) <sub>&#64;limpopo1400</sub> | **3** | #223 |
+| 7 | [SUIIAleoP](https://github.com/limpopo1400) <sub>&#64;limpopo1400</sub> | **3** | #222 |
 | 8 | [DigiArch 424](https://github.com/digi4arch424) <sub>&#64;digi4arch424</sub> | **2** | #12 |
 | 9 | [Jamill Naipao](https://github.com/Thafundraiser007) <sub>&#64;Thafundraiser007</sub> | **2** | #14 |
 | 10 | [Christian Augustyn](https://github.com/chrisaugu) <sub>&#64;chrisaugu</sub> | **2** | #29 |

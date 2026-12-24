@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/TheOneAndOnlyHolyBreadKing"><img src="https://avatars.githubusercontent.com/u/128667552?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheOneAndOnlyHolyBreadKing"><b>S.Bullard</b></a><br><sub>&#64;TheOneAndOnlyHolyBreadKing</sub></td>
 <td align="right"><b>7</b></td>
-<td align="right">5</td>
+<td align="right">4</td>
 <td><sub>The Bahamas</sub></td>
 </tr>
 <tr>

@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/shanalikhan"><img src="https://avatars.githubusercontent.com/u/8774556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shanalikhan"><b>Shan Khan</b></a><br><sub>&#64;shanalikhan</sub></td>
-<td align="right"><b>651</b></td>
+<td align="right"><b>650</b></td>
 <td align="right">11</td>
 <td><sub>Bulgaria</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

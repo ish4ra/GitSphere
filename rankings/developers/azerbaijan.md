@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 921</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,28 +46,28 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/qafaraz"><img src="https://avatars.githubusercontent.com/u/135150451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qafaraz"><b>Qafar Qəmbərzadə</b></a><br><sub>&#64;qafaraz</sub></td>
-<td align="right"><b>724</b></td>
+<td align="right"><b>730</b></td>
 <td align="right">35</td>
 <td><sub>Azerbaijan baku</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/EminHaziyev"><img src="https://avatars.githubusercontent.com/u/113848558?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EminHaziyev"><b>emin</b></a><br><sub>&#64;EminHaziyev</sub></td>
-<td align="right"><b>596</b></td>
+<td align="right"><b>594</b></td>
 <td align="right">49</td>
 <td><sub>Baku</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/yuskraft"><img src="https://avatars.githubusercontent.com/u/89844466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yuskraft"><b>Nurlan Yusifli</b></a><br><sub>&#64;yuskraft</sub></td>
-<td align="right"><b>583</b></td>
+<td align="right"><b>582</b></td>
 <td align="right">13</td>
 <td><sub>Baku</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/hasanbakhtiar"><img src="https://avatars.githubusercontent.com/u/52384595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hasanbakhtiar"><b>Hasan</b></a><br><sub>&#64;hasanbakhtiar</sub></td>
-<td align="right"><b>569</b></td>
+<td align="right"><b>568</b></td>
 <td align="right">110</td>
 <td><sub>Azerbaijan, Baku</sub></td>
 </tr>
@@ -770,11 +770,11 @@
 | 136 | [Tural Asgarov](https://github.com/TuralAsgar) <sub>&#64;TuralAsgar</sub> | **66** | 51 | <sub>Azerbaijan</sub> |
 | 137 | [Rasif Tağızadə](https://github.com/Rasif-Taghizada) <sub>&#64;Rasif-Taghizada</sub> | **66** | 42 | <sub>Baku, Azerbaijan</sub> |
 | 138 | [Kamal Aghayev](https://github.com/agayev169) <sub>&#64;agayev169</sub> | **66** | 41 | <sub>Baku, Azerbaijan</sub> |
-| 139 | [Taleh Rzayev](https://github.com/RzayevTaleh01) <sub>&#64;RzayevTaleh01</sub> | **65** | 53 | <sub>Baku,Azerbaijan</sub> |
-| 140 | [agakhansr](https://github.com/agakhansr) <sub>&#64;agakhansr</sub> | **65** | 41 | <sub>Azerbaijan, Baku⚡</sub> |
-| 141 | [Jalal Manafi](https://github.com/jalalmanafi) <sub>&#64;jalalmanafi</sub> | **65** | 27 | <sub>Azerbaijan,Baku</sub> |
-| 142 | [Shamkhal Guliyev](https://github.com/shamxal) <sub>&#64;shamxal</sub> | **65** | 20 | <sub>Baku, Azerbaijan</sub> |
-| 143 | [Allahverdi Hasanov](https://github.com/allahverdi-dev) <sub>&#64;allahverdi-dev</sub> | **65** | 8 | <sub>Lankaran, Azerbaijan</sub> |
+| 139 | [Allahverdi Hasanov](https://github.com/allahverdi-dev) <sub>&#64;allahverdi-dev</sub> | **66** | 8 | <sub>Lankaran, Azerbaijan</sub> |
+| 140 | [Taleh Rzayev](https://github.com/RzayevTaleh01) <sub>&#64;RzayevTaleh01</sub> | **65** | 53 | <sub>Baku,Azerbaijan</sub> |
+| 141 | [agakhansr](https://github.com/agakhansr) <sub>&#64;agakhansr</sub> | **65** | 41 | <sub>Azerbaijan, Baku⚡</sub> |
+| 142 | [Jalal Manafi](https://github.com/jalalmanafi) <sub>&#64;jalalmanafi</sub> | **65** | 27 | <sub>Azerbaijan,Baku</sub> |
+| 143 | [Shamkhal Guliyev](https://github.com/shamxal) <sub>&#64;shamxal</sub> | **65** | 20 | <sub>Baku, Azerbaijan</sub> |
 | 144 | [Naila Hashimova](https://github.com/nailiya-2003) <sub>&#64;nailiya-2003</sub> | **64** | 84 | <sub>Baku, Azerbaijan</sub> |
 | 145 | [Sabina](https://github.com/sa3ina) <sub>&#64;sa3ina</sub> | **64** | 50 | <sub>Azerbaijan</sub> |
 | 146 | [Bootcamp](https://github.com/CodeAcademyTeam) <sub>&#64;CodeAcademyTeam</sub> | **63** | 19 | <sub>Azerbaijan</sub> |
@@ -1682,8 +1682,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,096 attributed developers are tracked; the cutoff is 13 followers.
-- **Location discovery:** term 54 of 185 in round 1.
+- Organizations are excluded. 2,097 attributed developers are tracked; the cutoff is 13 followers.
+- **Location discovery:** term 57 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

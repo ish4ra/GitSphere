@@ -476,6 +476,15 @@
 </tr>
 <tr>
 <td align="right">51</td>
+<td><a href="https://github.com/YourLocalAndroidNerd"><img src="https://avatars.githubusercontent.com/u/323506655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YourLocalAndroidNerd"><b>M1</b></a><br><sub>&#64;YourLocalAndroidNerd · 0 followers</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">16</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">19</td>
+</tr>
+<tr>
+<td align="right">52</td>
 <td><a href="https://github.com/RhysSands"><img src="https://avatars.githubusercontent.com/u/184562641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RhysSands"><b>Rhys Sands</b></a><br><sub>&#64;RhysSands · 0 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">36</td>
@@ -484,7 +493,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><a href="https://github.com/tsung-sc"><img src="https://avatars.githubusercontent.com/u/70376376?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tsung-sc"><b>Tsung</b></a><br><sub>&#64;tsung-sc · 8 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">31</td>
@@ -493,7 +502,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/tarasmatsyk"><img src="https://avatars.githubusercontent.com/u/4949627?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tarasmatsyk"><b>Taras Matsyk</b></a><br><sub>&#64;tarasmatsyk · 33 followers</sub></td>
 <td align="right"><b>37</b></td>
 <td align="right">25</td>
@@ -502,7 +511,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/Foxtrot81"><img src="https://avatars.githubusercontent.com/u/202002480?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Foxtrot81"><b>Namit Kaushik</b></a><br><sub>&#64;Foxtrot81 · 6 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">24</td>
@@ -511,7 +520,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/Rachxlouise"><img src="https://avatars.githubusercontent.com/u/252795065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rachxlouise"><b>Rachel Louise</b></a><br><sub>&#64;Rachxlouise · 0 followers</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">0</td>
@@ -520,7 +529,7 @@
 <td align="right">7</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/williamskabore"><img src="https://avatars.githubusercontent.com/u/298585158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/williamskabore"><b>Williams R.D. KABORE</b></a><br><sub>&#64;williamskabore · 0 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">30</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/salntlaurent"><img src="https://avatars.githubusercontent.com/u/213545534?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/salntlaurent"><b>salntlaurent</b></a><br><sub>&#64;salntlaurent · 1 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">30</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/Oliver-Lee67"><img src="https://avatars.githubusercontent.com/u/106899194?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Oliver-Lee67"><b>Oliver</b></a><br><sub>&#64;Oliver-Lee67 · 0 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">29</td>
@@ -547,7 +556,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/adriancho39"><img src="https://avatars.githubusercontent.com/u/233037352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adriancho39"><b>adriancho39</b></a><br><sub>&#64;adriancho39 · 6 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">15</td>
@@ -556,7 +565,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/Evan0706"><img src="https://avatars.githubusercontent.com/u/224360741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Evan0706"><b>Yifan Wang</b></a><br><sub>&#64;Evan0706 · 2 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">15</td>
@@ -565,7 +574,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Koekenpan333"><img src="https://avatars.githubusercontent.com/u/168471411?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Koekenpan333"><b>Koekenpan333</b></a><br><sub>&#64;Koekenpan333 · 1 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">12</td>
@@ -574,7 +583,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><a href="https://github.com/giuseppedifilippo"><img src="https://avatars.githubusercontent.com/u/98238828?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giuseppedifilippo"><b>DifilippoIndustries</b></a><br><sub>&#64;giuseppedifilippo · 5 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">27</td>
@@ -583,7 +592,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/0x4f53"><img src="https://avatars.githubusercontent.com/u/71916237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0x4f53"><b>Owais Shaikh</b></a><br><sub>&#64;0x4f53 · 66 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">23</td>
@@ -592,7 +601,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/theslycat"><img src="https://avatars.githubusercontent.com/u/102894611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/theslycat"><b>sly</b></a><br><sub>&#64;theslycat · 3 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">22</td>
@@ -601,7 +610,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/sunyuchentrx"><img src="https://avatars.githubusercontent.com/u/247803973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sunyuchentrx"><b>H.E Justin Sun 孙宇晨</b></a><br><sub>&#64;sunyuchentrx · 4 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">16</td>
@@ -610,7 +619,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/codebyyz"><img src="https://avatars.githubusercontent.com/u/221638074?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codebyyz"><b>YZ</b></a><br><sub>&#64;codebyyz · 0 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">22</td>
@@ -619,22 +628,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><a href="https://github.com/lietcoin"><img src="https://avatars.githubusercontent.com/u/109925821?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lietcoin"><b>ltecoin</b></a><br><sub>&#64;lietcoin · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">17</td>
 <td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">68</td>
-<td><a href="https://github.com/YourLocalAndroidNerd"><img src="https://avatars.githubusercontent.com/u/323506655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YourLocalAndroidNerd"><b>Insert text here</b></a><br><sub>&#64;YourLocalAndroidNerd · 0 followers</sub></td>
-<td align="right"><b>24</b></td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">15</td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -1064,7 +1064,7 @@
 | 7 | [cowboy](https://github.com/youcodecowboy) <sub>&#64;youcodecowboy</sub> | **25** | #24 |
 | 8 | [Andrew](https://github.com/andrewlee1807) <sub>&#64;andrewlee1807</sub> | **22** | #23 |
 | 9 | [1zumiSagiri](https://github.com/1zumiSagiri) <sub>&#64;1zumiSagiri</sub> | **16** | #34 |
-| 10 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #55 |
+| 10 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **15** | #56 |
 
 </details>
 
@@ -1073,13 +1073,13 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #55 |
+| 🥇 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #56 |
 | 🥈 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **2** | #9 |
-| 🥉 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **2** | #53 |
+| 🥉 | [Taras Matsyk](https://github.com/tarasmatsyk) <sub>&#64;tarasmatsyk</sub> | **2** | #54 |
 | 4 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **1** | #13 |
 | 5 | [lavrent](https://github.com/lavrentious) <sub>&#64;lavrentious</sub> | **1** | #22 |
 | 6 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **1** | #25 |
-| 7 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **1** | #60 |
+| 7 | [Yifan Wang](https://github.com/Evan0706) <sub>&#64;Evan0706</sub> | **1** | #61 |
 | 8 | [Yang Wu](https://github.com/Detectiveyw) <sub>&#64;Detectiveyw</sub> | **1** | #131 |
 
 </details>
@@ -1089,9 +1089,9 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Insert text here](https://github.com/YourLocalAndroidNerd) <sub>&#64;YourLocalAndroidNerd</sub> | **15** | #68 |
+| 🥇 | [M1](https://github.com/YourLocalAndroidNerd) <sub>&#64;YourLocalAndroidNerd</sub> | **19** | #51 |
 | 🥈 | [BlurryRect](https://github.com/blurryrect) <sub>&#64;blurryrect</sub> | **9** | #21 |
-| 🥉 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #55 |
+| 🥉 | [Rachel Louise](https://github.com/Rachxlouise) <sub>&#64;Rachxlouise</sub> | **7** | #56 |
 | 4 | [Mu](https://github.com/iMusynx) <sub>&#64;iMusynx</sub> | **7** | #75 |
 | 5 | [Ewing](https://github.com/EwingYangs) <sub>&#64;EwingYangs</sub> | **6** | #29 |
 | 6 | [Lurben Flurbenstein](https://github.com/mdlsvensson) <sub>&#64;mdlsvensson</sub> | **4** | #1 |

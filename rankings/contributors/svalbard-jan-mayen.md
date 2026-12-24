@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>30</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>30</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;4.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SJ.json">JSON</a>
 
 </div>
 
@@ -162,10 +162,10 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/jakubcech"><img src="https://avatars.githubusercontent.com/u/3016965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jakubcech"><b>Jakub Cech</b></a><br><sub>&#64;jakubcech · 34 followers</sub></td>
-<td align="right"><b>15</b></td>
+<td align="right"><b>14</b></td>
 <td align="right">6</td>
 <td align="right">0</td>
-<td align="right">8</td>
+<td align="right">7</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -323,7 +323,7 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [PrinsFrank](https://github.com/PrinsFrank) <sub>&#64;PrinsFrank</sub> | **48** | #1 |
-| 🥈 | [Jakub Cech](https://github.com/jakubcech) <sub>&#64;jakubcech</sub> | **8** | #16 |
+| 🥈 | [Jakub Cech](https://github.com/jakubcech) <sub>&#64;jakubcech</sub> | **7** | #16 |
 | 🥉 | [dankadr](https://github.com/dankadr) <sub>&#64;dankadr</sub> | **5** | #2 |
 | 4 | [lodge](https://github.com/10d9e) <sub>&#64;10d9e</sub> | **5** | #3 |
 

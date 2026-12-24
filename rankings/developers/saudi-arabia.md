@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 900</sub></a> |
+| <a href="../saudi-arabia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/saudi-arabia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 907</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/MohamedMohamoud"><img src="https://avatars.githubusercontent.com/u/88743994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedMohamoud"><b>Mohamed Farrag</b></a><br><sub>&#64;MohamedMohamoud</sub></td>
-<td align="right"><b>714</b></td>
+<td align="right"><b>713</b></td>
 <td align="right">99</td>
 <td><sub>Riyadh</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/Nxploited"><img src="https://avatars.githubusercontent.com/u/188819918?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nxploited"><b>Khaled Alenazi</b></a><br><sub>&#64;Nxploited</sub></td>
-<td align="right"><b>572</b></td>
+<td align="right"><b>574</b></td>
 <td align="right">171</td>
 <td><sub>KSA</sub></td>
 </tr>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
+<td><a href="https://github.com/xlmnxp"><img src="https://avatars.githubusercontent.com/u/20779154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xlmnxp"><b>Salem Yaslem</b></a><br><sub>&#64;xlmnxp</sub></td>
+<td align="right"><b>166</b></td>
+<td align="right">134</td>
+<td><sub>Saudi Arabia, Riyadh</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
 <td><a href="https://github.com/Dramex"><img src="https://avatars.githubusercontent.com/u/14023814?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dramex"><b>Dramex</b></a><br><sub>&#64;Dramex</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">141</td>
 <td><sub>Saudi Arabia</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
-<td><a href="https://github.com/xlmnxp"><img src="https://avatars.githubusercontent.com/u/20779154?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xlmnxp"><b>Salem Yaslem</b></a><br><sub>&#64;xlmnxp</sub></td>
-<td align="right"><b>165</b></td>
-<td align="right">134</td>
-<td><sub>Saudi Arabia, Riyadh</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>

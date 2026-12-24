@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><a href="https://github.com/KazuCocoa"><img src="https://avatars.githubusercontent.com/u/5511591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KazuCocoa"><b>Kazuaki Matsuo</b></a><br><sub>&#64;KazuCocoa</sub></td>
 <td align="right"><b>635</b></td>
-<td align="right">368</td>
+<td align="right">369</td>
 <td><sub>California, US</sub></td>
 </tr>
 <tr>
@@ -388,16 +388,16 @@
 </tr>
 <tr>
 <td align="right">53</td>
-<td><a href="https://github.com/MiPrimerBitcoin"><img src="https://avatars.githubusercontent.com/u/113369254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiPrimerBitcoin"><b>Mi Primer Bitcoin El Salvador</b></a><br><sub>&#64;MiPrimerBitcoin</sub></td>
-<td align="right"><b>96</b></td>
-<td align="right">4</td>
+<td><a href="https://github.com/hherzl"><img src="https://avatars.githubusercontent.com/u/7959805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hherzl"><b>HH</b></a><br><sub>&#64;hherzl</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">36</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/hherzl"><img src="https://avatars.githubusercontent.com/u/7959805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hherzl"><b>HH</b></a><br><sub>&#64;hherzl</sub></td>
+<td><a href="https://github.com/MiPrimerBitcoin"><img src="https://avatars.githubusercontent.com/u/113369254?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MiPrimerBitcoin"><b>Mi Primer Bitcoin El Salvador</b></a><br><sub>&#64;MiPrimerBitcoin</sub></td>
 <td align="right"><b>95</b></td>
-<td align="right">36</td>
+<td align="right">4</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
@@ -689,30 +689,30 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/allexiusw"><img src="https://avatars.githubusercontent.com/u/1195551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allexiusw"><b>Allex Ventura</b></a><br><sub>&#64;allexiusw</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">5</td>
-<td><sub>El Salvador</sub></td>
-</tr>
-<tr>
-<td align="right">97</td>
 <td><a href="https://github.com/ElvisGmz"><img src="https://avatars.githubusercontent.com/u/38594674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ElvisGmz"><b>Elvis Gómez</b></a><br><sub>&#64;ElvisGmz</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">41</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/guseducampos"><img src="https://avatars.githubusercontent.com/u/12926527?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guseducampos"><b>Gustavo Campos</b></a><br><sub>&#64;guseducampos</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">26</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/williamprogramer"><img src="https://avatars.githubusercontent.com/u/77081975?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/williamprogramer"><b>William Amaya</b></a><br><sub>&#64;williamprogramer</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">6</td>
+<td><sub>El Salvador</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
+<td><a href="https://github.com/allexiusw"><img src="https://avatars.githubusercontent.com/u/1195551?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/allexiusw"><b>Allex Ventura</b></a><br><sub>&#64;allexiusw</sub></td>
+<td align="right"><b>47</b></td>
+<td align="right">5</td>
 <td><sub>El Salvador</sub></td>
 </tr>
 <tr>
@@ -1474,7 +1474,7 @@
 | 816 | [Jefferson Cruz](https://github.com/cruzjeff225) <sub>&#64;cruzjeff225</sub> | **5** | 51 | <sub>San Salvador, El Salvador</sub> |
 | 817 | [Ronald Vega](https://github.com/RonaldVega14) <sub>&#64;RonaldVega14</sub> | **5** | 51 | <sub>El Salvador</sub> |
 | 818 | [Jonathan De la O](https://github.com/Jonyx08) <sub>&#64;Jonyx08</sub> | **5** | 50 | <sub>El Salvador, San Miguel</sub> |
-| 819 | [Mario Vásquez](https://github.com/MarioIvan44) <sub>&#64;MarioIvan44</sub> | **5** | 48 | <sub>El Salvador</sub> |
+| 819 | [Mario Vásquez](https://github.com/MarioIvan44) <sub>&#64;MarioIvan44</sub> | **5** | 47 | <sub>El Salvador</sub> |
 | 820 | [Milton Martinez Galindo](https://github.com/MiltonMG) <sub>&#64;MiltonMG</sub> | **5** | 45 | <sub>El Salvador</sub> |
 | 821 | [Kevin Castro](https://github.com/CastroFR) <sub>&#64;CastroFR</sub> | **5** | 43 | <sub>El Salvador</sub> |
 | 822 | [devBarahona](https://github.com/FranBarahona) <sub>&#64;FranBarahona</sub> | **5** | 43 | <sub>El salvador</sub> |

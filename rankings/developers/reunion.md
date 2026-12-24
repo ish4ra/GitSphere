@@ -777,7 +777,7 @@
 | 143 | [Emmanuel](https://github.com/emmanuel-sarpedon) <sub>&#64;emmanuel-sarpedon</sub> | **1** | 34 | <sub>La Réunion</sub> |
 | 144 | [Laurent FONTAINE](https://github.com/laurentfontaine1967) <sub>&#64;laurentfontaine1967</sub> | **1** | 25 | <sub>Saint-Louis, Ile de la Réunion</sub> |
 | 145 | [Alain Bastide](https://github.com/alainbastide) <sub>&#64;alainbastide</sub> | **1** | 23 | <sub>Réunion</sub> |
-| 146 | [Jeannick GRONDIN](https://github.com/suntzu974) <sub>&#64;suntzu974</sub> | **1** | 20 | <sub>La Réunion</sub> |
+| 146 | [Jeannick GRONDIN](https://github.com/suntzu974) <sub>&#64;suntzu974</sub> | **1** | 21 | <sub>La Réunion</sub> |
 | 147 | [SOYOO](https://github.com/SOYOO974) <sub>&#64;SOYOO974</sub> | **1** | 18 | <sub>Réunion</sub> |
 | 148 | [Florian Ah-Yane](https://github.com/DarksZ974) <sub>&#64;DarksZ974</sub> | **1** | 17 | <sub>Saint André, La Réunion</sub> |
 | 149 | [KLM PRT](https://github.com/GITKLM) <sub>&#64;GITKLM</sub> | **1** | 16 | <sub>Saint-Denis, La Réunion</sub> |

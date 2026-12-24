@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/NadirAliOfficial"><img src="https://avatars.githubusercontent.com/u/124476721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NadirAliOfficial"><b>Nadir Ali Khan</b></a><br><sub>&#64;NadirAliOfficial</sub></td>
-<td align="right"><b>828</b></td>
+<td align="right"><b>826</b></td>
 <td align="right">153</td>
 <td><sub>Sukkur, SIndh, Pakistan</sub></td>
 </tr>
@@ -403,14 +403,14 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Ehtijad-Ali"><img src="https://avatars.githubusercontent.com/u/141835871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ehtijad-Ali"><b>Ehtijad Ali</b></a><br><sub>&#64;Ehtijad-Ali</sub></td>
-<td align="right"><b>740</b></td>
+<td align="right"><b>739</b></td>
 <td align="right">89</td>
 <td><sub>Gilgit, Pakistan</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/AnasMohammad4321"><img src="https://avatars.githubusercontent.com/u/88777887?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnasMohammad4321"><b>Mohammad Anas</b></a><br><sub>&#64;AnasMohammad4321</sub></td>
-<td align="right"><b>736</b></td>
+<td align="right"><b>737</b></td>
 <td align="right">67</td>
 <td><sub>Lahore, Pakistan</sub></td>
 </tr>
@@ -445,100 +445,100 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/hafsalodhi2023"><img src="https://avatars.githubusercontent.com/u/134400279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hafsalodhi2023"><b>Hafsa Khan Lodhi</b></a><br><sub>&#64;hafsalodhi2023</sub></td>
-<td align="right"><b>707</b></td>
-<td align="right">10</td>
+<td align="right"><b>706</b></td>
+<td align="right">11</td>
 <td><sub>Karachi, Pakistan</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
+<td><a href="https://github.com/Hannan-10"><img src="https://avatars.githubusercontent.com/u/152228350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hannan-10"><b>Hannan Fareed</b></a><br><sub>&#64;Hannan-10</sub></td>
+<td align="right"><b>705</b></td>
+<td align="right">27</td>
+<td><sub>Lahore, Punjab, Pakistan</sub></td>
+</tr>
+<tr>
+<td align="right">63</td>
 <td><a href="https://github.com/fazeelkhalid"><img src="https://avatars.githubusercontent.com/u/53637960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fazeelkhalid"><b>fazeel khalid</b></a><br><sub>&#64;fazeelkhalid</sub></td>
 <td align="right"><b>697</b></td>
 <td align="right">75</td>
 <td><sub>Lahore, Pakistan</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><a href="https://github.com/mabdullahjs"><img src="https://avatars.githubusercontent.com/u/101110601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mabdullahjs"><b>Muhammad Abdullah</b></a><br><sub>&#64;mabdullahjs</sub></td>
 <td align="right"><b>681</b></td>
 <td align="right">158</td>
 <td><sub>Pakistan</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><a href="https://github.com/ossamamehmood"><img src="https://avatars.githubusercontent.com/u/40134503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ossamamehmood"><b>Ossama Mehmood</b></a><br><sub>&#64;ossamamehmood</sub></td>
 <td align="right"><b>681</b></td>
 <td align="right">46</td>
 <td><sub>Islamabad, Pakistan</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><a href="https://github.com/EimanTahir071"><img src="https://avatars.githubusercontent.com/u/143683612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EimanTahir071"><b>Eiman Tahir</b></a><br><sub>&#64;EimanTahir071</sub></td>
-<td align="right"><b>674</b></td>
+<td align="right"><b>675</b></td>
 <td align="right">80</td>
 <td><sub>Pakistan</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><a href="https://github.com/yousufkalim"><img src="https://avatars.githubusercontent.com/u/86219218?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yousufkalim"><b>Yousuf K.</b></a><br><sub>&#64;yousufkalim</sub></td>
 <td align="right"><b>672</b></td>
 <td align="right">203</td>
 <td><sub>Lahore, Pakistan</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
+<td><a href="https://github.com/taahabz"><img src="https://avatars.githubusercontent.com/u/131619486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taahabz"><b>Taaha</b></a><br><sub>&#64;taahabz</sub></td>
+<td align="right"><b>662</b></td>
+<td align="right">23</td>
+<td><sub>Islamabad, Pakistan</sub></td>
+</tr>
+<tr>
+<td align="right">69</td>
 <td><a href="https://github.com/abdulmoiz65"><img src="https://avatars.githubusercontent.com/u/129875291?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdulmoiz65"><b>ABDUL MOIZ</b></a><br><sub>&#64;abdulmoiz65</sub></td>
-<td align="right"><b>661</b></td>
+<td align="right"><b>660</b></td>
 <td align="right">72</td>
 <td><sub>karachi,pakistan</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">70</td>
 <td><a href="https://github.com/adeeljameel810-byte"><img src="https://avatars.githubusercontent.com/u/223230130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adeeljameel810-byte"><b>Jameel Ahmed</b></a><br><sub>&#64;adeeljameel810-byte</sub></td>
 <td align="right"><b>660</b></td>
 <td align="right">23</td>
 <td><sub>Pakistan</sub></td>
 </tr>
 <tr>
-<td align="right">69</td>
-<td><a href="https://github.com/taahabz"><img src="https://avatars.githubusercontent.com/u/131619486?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/taahabz"><b>Taaha</b></a><br><sub>&#64;taahabz</sub></td>
-<td align="right"><b>659</b></td>
-<td align="right">23</td>
-<td><sub>Islamabad, Pakistan</sub></td>
-</tr>
-<tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><a href="https://github.com/tariqazizstacks"><img src="https://avatars.githubusercontent.com/u/218325327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tariqazizstacks"><b>Tariq Aziz</b></a><br><sub>&#64;tariqazizstacks</sub></td>
 <td align="right"><b>649</b></td>
 <td align="right">55</td>
 <td><sub>Pakistan</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/MohibAhmadButt"><img src="https://avatars.githubusercontent.com/u/243138535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohibAhmadButt"><b>Mohib Ahmad Butt</b></a><br><sub>&#64;MohibAhmadButt</sub></td>
-<td align="right"><b>644</b></td>
+<td align="right"><b>649</b></td>
 <td align="right">14</td>
 <td><sub>Rawalpindi, Pakistan</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/Binyamin-binni"><img src="https://avatars.githubusercontent.com/u/53377458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Binyamin-binni"><b>Binyamin Binni</b></a><br><sub>&#64;Binyamin-binni</sub></td>
 <td align="right"><b>642</b></td>
 <td align="right">9</td>
 <td><sub>Pakistan</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/ammarahm-ed"><img src="https://avatars.githubusercontent.com/u/40239442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ammarahm-ed"><b>Ammar Ahmed</b></a><br><sub>&#64;ammarahm-ed</sub></td>
 <td align="right"><b>641</b></td>
 <td align="right">136</td>
 <td><sub>Pakistan</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
-<td><a href="https://github.com/Hannan-10"><img src="https://avatars.githubusercontent.com/u/152228350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hannan-10"><b>Hannan Fareed</b></a><br><sub>&#64;Hannan-10</sub></td>
-<td align="right"><b>639</b></td>
-<td align="right">26</td>
-<td><sub>Lahore, Punjab, Pakistan</sub></td>
 </tr>
 <tr>
 <td align="right">75</td>
@@ -549,31 +549,31 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/MdRashid62"><img src="https://avatars.githubusercontent.com/u/55427374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MdRashid62"><b>Muhammad Rashid</b></a><br><sub>&#64;MdRashid62</sub></td>
+<td align="right"><b>634</b></td>
+<td align="right">82</td>
+<td><sub>Karachi</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/hammadx02"><img src="https://avatars.githubusercontent.com/u/95979888?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hammadx02"><b>Hammad Ali Shah</b></a><br><sub>&#64;hammadx02</sub></td>
 <td align="right"><b>633</b></td>
 <td align="right">83</td>
 <td><sub>Peshawar, Pakistan</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
-<td><a href="https://github.com/MdRashid62"><img src="https://avatars.githubusercontent.com/u/55427374?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MdRashid62"><b>Muhammad Rashid</b></a><br><sub>&#64;MdRashid62</sub></td>
-<td align="right"><b>633</b></td>
-<td align="right">82</td>
-<td><sub>Karachi</sub></td>
-</tr>
-<tr>
 <td align="right">78</td>
-<td><a href="https://github.com/humayuu"><img src="https://avatars.githubusercontent.com/u/176487941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/humayuu"><b>Humayun Ahmed</b></a><br><sub>&#64;humayuu</sub></td>
-<td align="right"><b>629</b></td>
-<td align="right">53</td>
-<td><sub>Karachi, Pakistan</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
 <td><a href="https://github.com/jughoor"><img src="https://avatars.githubusercontent.com/u/16518659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jughoor"><b>Tariq Ur Rehman</b></a><br><sub>&#64;jughoor</sub></td>
 <td align="right"><b>629</b></td>
 <td align="right">13</td>
 <td><sub>Islamabad Pakistan.</sub></td>
+</tr>
+<tr>
+<td align="right">79</td>
+<td><a href="https://github.com/humayuu"><img src="https://avatars.githubusercontent.com/u/176487941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/humayuu"><b>Humayun Ahmed</b></a><br><sub>&#64;humayuu</sub></td>
+<td align="right"><b>627</b></td>
+<td align="right">53</td>
+<td><sub>Karachi, Pakistan</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/BilalWaris2008"><img src="https://avatars.githubusercontent.com/u/234163531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BilalWaris2008"><b>M.Bilal Waris</b></a><br><sub>&#64;BilalWaris2008</sub></td>
+<td align="right"><b>609</b></td>
+<td align="right">53</td>
+<td><sub>Karachi, Pakistan</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/aliaftabsheikh"><img src="https://avatars.githubusercontent.com/u/80570243?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aliaftabsheikh"><b>Ali Aftab Sheikh</b></a><br><sub>&#64;aliaftabsheikh</sub></td>
 <td align="right"><b>605</b></td>
 <td align="right">78</td>
 <td><sub>Pakistan</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/BilalWaris2008"><img src="https://avatars.githubusercontent.com/u/234163531?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BilalWaris2008"><b>M.Bilal Waris</b></a><br><sub>&#64;BilalWaris2008</sub></td>
-<td align="right"><b>605</b></td>
-<td align="right">53</td>
-<td><sub>Karachi, Pakistan</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/parkashkumarcs"><img src="https://avatars.githubusercontent.com/u/157160400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parkashkumarcs"><b>Parkash Kumar</b></a><br><sub>&#64;parkashkumarcs</sub></td>
-<td align="right"><b>581</b></td>
+<td align="right"><b>580</b></td>
 <td align="right">32</td>
 <td><sub>Karachi</sub></td>
 </tr>
@@ -669,7 +669,7 @@
 <tr>
 <td align="right">93</td>
 <td><a href="https://github.com/tkarim45"><img src="https://avatars.githubusercontent.com/u/86923612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tkarim45"><b>Taimour Abdul Karim</b></a><br><sub>&#64;tkarim45</sub></td>
-<td align="right"><b>548</b></td>
+<td align="right"><b>549</b></td>
 <td align="right">74</td>
 <td><sub>lahore</sub></td>
 </tr>
@@ -1099,10 +1099,10 @@
 | 457 | [Muhammad Hashim](https://github.com/HashimThePassionate) <sub>&#64;HashimThePassionate</sub> | **140** | 32 | <sub>Pakistan</sub> |
 | 458 | [Remo](https://github.com/OmarMWarraich) <sub>&#64;OmarMWarraich</sub> | **139** | 464 | <sub>Rawalpindi, Pakistan</sub> |
 | 459 | [Iqra Sarwar](https://github.com/iqrasarwar) <sub>&#64;iqrasarwar</sub> | **139** | 117 | <sub>Lahore</sub> |
-| 460 | [Ahmad Hassan](https://github.com/ahmad9059) <sub>&#64;ahmad9059</sub> | **139** | 24 | <sub>Multan, Pakistan</sub> |
-| 461 | [Danyal khan](https://github.com/codeXdanyal) <sub>&#64;codeXdanyal</sub> | **139** | 4 | <sub>Pakistan</sub> |
-| 462 | [ASADULLAH SHAFIQUE](https://github.com/asadullah48) <sub>&#64;asadullah48</sub> | **138** | 522 | <sub>Karachi</sub> |
-| 463 | [Dr-Mushtaq Hussain](https://github.com/dr-mushtaq) <sub>&#64;dr-mushtaq</sub> | **138** | 72 | <sub>Pakistan</sub> |
+| 460 | [Dr-Mushtaq Hussain](https://github.com/dr-mushtaq) <sub>&#64;dr-mushtaq</sub> | **139** | 72 | <sub>Pakistan</sub> |
+| 461 | [Ahmad Hassan](https://github.com/ahmad9059) <sub>&#64;ahmad9059</sub> | **139** | 24 | <sub>Multan, Pakistan</sub> |
+| 462 | [Danyal khan](https://github.com/codeXdanyal) <sub>&#64;codeXdanyal</sub> | **139** | 4 | <sub>Pakistan</sub> |
+| 463 | [ASADULLAH SHAFIQUE](https://github.com/asadullah48) <sub>&#64;asadullah48</sub> | **138** | 522 | <sub>Karachi</sub> |
 | 464 | [Taimoor Khan](https://github.com/Taimoormk) <sub>&#64;Taimoormk</sub> | **138** | 65 | <sub>Pakistan</sub> |
 | 465 | [Hamza Alvi](https://github.com/hamzaalvi1) <sub>&#64;hamzaalvi1</sub> | **138** | 44 | <sub>Karachi, Pakistan</sub> |
 | 466 | [Atta ✨](https://github.com/attacomsian) <sub>&#64;attacomsian</sub> | **138** | 35 | <sub>🇵🇰</sub> |
@@ -1630,25 +1630,25 @@
 | 972 | [Muhammad Rizwan](https://github.com/rizwan3d) <sub>&#64;rizwan3d</sub> | **67** | 211 | <sub>Lahore, Pakistan</sub> |
 | 973 | [Muhammad Muneeb Waseem](https://github.com/MUHAMMAD-MUNEEB-WASEEM) <sub>&#64;MUHAMMAD-MUNEEB-WASEEM</sub> | **67** | 157 | <sub>karachi, Pakistan</sub> |
 | 974 | [Babar Zahoor](https://github.com/babarzahoor) <sub>&#64;babarzahoor</sub> | **67** | 117 | <sub>Pakistan</sub> |
-| 975 | [Mobeen Abdullah](https://github.com/mobeenabdullah) <sub>&#64;mobeenabdullah</sub> | **67** | 103 | <sub>Pakistan</sub> |
-| 976 | [Muhammad Hassan](https://github.com/evilgenius786) <sub>&#64;evilgenius786</sub> | **67** | 83 | <sub>Islamabad, Pakistan</sub> |
-| 977 | [Ayesha Arshad](https://github.com/shella12) <sub>&#64;shella12</sub> | **67** | 79 | <sub>Jhelum, Pakistan</sub> |
-| 978 | [Muhammad Hanzala](https://github.com/MuhammadHanzala) <sub>&#64;MuhammadHanzala</sub> | **67** | 69 | <sub>Karachi, Pakistan</sub> |
-| 979 | [Syed Muhammad Mooazam](https://github.com/MuhammadMooazam) <sub>&#64;MuhammadMooazam</sub> | **67** | 64 | <sub>Karachi, Pakistan</sub> |
-| 980 | [Alijan Rahimi](https://github.com/rahimialijan) <sub>&#64;rahimialijan</sub> | **67** | 58 | <sub>Pakistan</sub> |
-| 981 | [Hasnain Ali](https://github.com/HasnainAli313) <sub>&#64;HasnainAli313</sub> | **67** | 51 | <sub>Nowshera,KPK,Pakistan</sub> |
-| 982 | [Ꮇ0ᎻᏚᏆN ᎪᏞᏆ](https://github.com/MohSinTheLegend) <sub>&#64;MohSinTheLegend</sub> | **67** | 44 | <sub>PAKISTAN</sub> |
-| 983 | [Muhammad Umar](https://github.com/MUdevelops) <sub>&#64;MUdevelops</sub> | **67** | 44 | <sub>Pakistan</sub> |
-| 984 | [Adnan Mujahid](https://github.com/AdnanMujahid) <sub>&#64;AdnanMujahid</sub> | **67** | 42 | <sub>Islamabad, Pakistan</sub> |
-| 985 | [AL1](https://github.com/ali-bin-kashif) <sub>&#64;ali-bin-kashif</sub> | **67** | 35 | <sub>Karachi, Pakistan</sub> |
-| 986 | [Fraz Naveed](https://github.com/FrazNaveed) <sub>&#64;FrazNaveed</sub> | **67** | 18 | <sub>Islamabad, Pakistan</sub> |
-| 987 | [HammadMaqbool](https://github.com/HammadMaqbool) <sub>&#64;HammadMaqbool</sub> | **67** | 17 | <sub>Pakistan</sub> |
-| 988 | [Abdul-Raffay](https://github.com/aridev24) <sub>&#64;aridev24</sub> | **67** | 14 | <sub>pakistan</sub> |
-| 989 | [Mian Muhammad Mubasher](https://github.com/mian-muhammad-mubasher) <sub>&#64;mian-muhammad-mubasher</sub> | **67** | 2 | <sub>Pakistan</sub> |
-| 990 | [Muhammad Zeeshan](https://github.com/mzeeshanid) <sub>&#64;mzeeshanid</sub> | **67** | 0 | <sub>Karachi</sub> |
-| 991 | [faizaqureshi](https://github.com/faizaibrahim22) <sub>&#64;faizaibrahim22</sub> | **66** | 142 | <sub>Pakistan</sub> |
-| 992 | [Umair Bajwa](https://github.com/umairx97) <sub>&#64;umairx97</sub> | **66** | 108 | <sub>karachi, Pakistan</sub> |
-| 993 | [ahsen adil](https://github.com/ahsen-adil) <sub>&#64;ahsen-adil</sub> | **66** | 105 | <sub>Pakistan</sub> |
+| 975 | [ahsen adil](https://github.com/ahsen-adil) <sub>&#64;ahsen-adil</sub> | **67** | 105 | <sub>Pakistan</sub> |
+| 976 | [Mobeen Abdullah](https://github.com/mobeenabdullah) <sub>&#64;mobeenabdullah</sub> | **67** | 103 | <sub>Pakistan</sub> |
+| 977 | [Muhammad Hassan](https://github.com/evilgenius786) <sub>&#64;evilgenius786</sub> | **67** | 83 | <sub>Islamabad, Pakistan</sub> |
+| 978 | [Ayesha Arshad](https://github.com/shella12) <sub>&#64;shella12</sub> | **67** | 79 | <sub>Jhelum, Pakistan</sub> |
+| 979 | [Muhammad Hanzala](https://github.com/MuhammadHanzala) <sub>&#64;MuhammadHanzala</sub> | **67** | 69 | <sub>Karachi, Pakistan</sub> |
+| 980 | [Syed Muhammad Mooazam](https://github.com/MuhammadMooazam) <sub>&#64;MuhammadMooazam</sub> | **67** | 64 | <sub>Karachi, Pakistan</sub> |
+| 981 | [Alijan Rahimi](https://github.com/rahimialijan) <sub>&#64;rahimialijan</sub> | **67** | 58 | <sub>Pakistan</sub> |
+| 982 | [Hasnain Ali](https://github.com/HasnainAli313) <sub>&#64;HasnainAli313</sub> | **67** | 51 | <sub>Nowshera,KPK,Pakistan</sub> |
+| 983 | [Ꮇ0ᎻᏚᏆN ᎪᏞᏆ](https://github.com/MohSinTheLegend) <sub>&#64;MohSinTheLegend</sub> | **67** | 44 | <sub>PAKISTAN</sub> |
+| 984 | [Muhammad Umar](https://github.com/MUdevelops) <sub>&#64;MUdevelops</sub> | **67** | 44 | <sub>Pakistan</sub> |
+| 985 | [Adnan Mujahid](https://github.com/AdnanMujahid) <sub>&#64;AdnanMujahid</sub> | **67** | 42 | <sub>Islamabad, Pakistan</sub> |
+| 986 | [AL1](https://github.com/ali-bin-kashif) <sub>&#64;ali-bin-kashif</sub> | **67** | 35 | <sub>Karachi, Pakistan</sub> |
+| 987 | [Fraz Naveed](https://github.com/FrazNaveed) <sub>&#64;FrazNaveed</sub> | **67** | 18 | <sub>Islamabad, Pakistan</sub> |
+| 988 | [HammadMaqbool](https://github.com/HammadMaqbool) <sub>&#64;HammadMaqbool</sub> | **67** | 17 | <sub>Pakistan</sub> |
+| 989 | [Abdul-Raffay](https://github.com/aridev24) <sub>&#64;aridev24</sub> | **67** | 14 | <sub>pakistan</sub> |
+| 990 | [Mian Muhammad Mubasher](https://github.com/mian-muhammad-mubasher) <sub>&#64;mian-muhammad-mubasher</sub> | **67** | 2 | <sub>Pakistan</sub> |
+| 991 | [Muhammad Zeeshan](https://github.com/mzeeshanid) <sub>&#64;mzeeshanid</sub> | **67** | 0 | <sub>Karachi</sub> |
+| 992 | [faizaqureshi](https://github.com/faizaibrahim22) <sub>&#64;faizaibrahim22</sub> | **66** | 142 | <sub>Pakistan</sub> |
+| 993 | [Umair Bajwa](https://github.com/umairx97) <sub>&#64;umairx97</sub> | **66** | 108 | <sub>karachi, Pakistan</sub> |
 | 994 | [Muhammad Wasi](https://github.com/muhammadwasi81) <sub>&#64;muhammadwasi81</sub> | **66** | 101 | <sub>Karachi,Pakistan</sub> |
 | 995 | [Sajjad Ahmad](https://github.com/SajjadAhmad14) <sub>&#64;SajjadAhmad14</sub> | **66** | 84 | <sub>Abbottabad, Pakistan</sub> |
 | 996 | [Rahim Abbas Sindhu](https://github.com/RahimAbbas55) <sub>&#64;RahimAbbas55</sub> | **66** | 76 | <sub>Gujranwala, Pakistan</sub> |
@@ -1669,9 +1669,9 @@
 | Karachi | 271 | ████████ | #3 <a href="https://github.com/FareedKhan-dev">&#64;FareedKhan-dev</a> |
 | Lahore | 146 | ████▎ | #6 <a href="https://github.com/farhanashrafdev">&#64;farhanashrafdev</a> |
 | Islamabad | 80 | ██▍ | #1 <a href="https://github.com/AhmadHassan-BTed">&#64;AhmadHassan-BTed</a> |
-| Peshawar | 13 | ▍ | #76 <a href="https://github.com/hammadx02">&#64;hammadx02</a> |
+| Peshawar | 13 | ▍ | #77 <a href="https://github.com/hammadx02">&#64;hammadx02</a> |
 | Faisalabad | 13 | ▍ | #101 <a href="https://github.com/mianihtisham99">&#64;mianihtisham99</a> |
-| Rawalpindi | 12 | ▍ | #71 <a href="https://github.com/MohibAhmadButt">&#64;MohibAhmadButt</a> |
+| Rawalpindi | 12 | ▍ | #72 <a href="https://github.com/MohibAhmadButt">&#64;MohibAhmadButt</a> |
 | Karachi Pakistan | 12 | ▍ | #111 <a href="https://github.com/RameezRS16">&#64;RameezRS16</a> |
 | Lahore Pakistan | 9 | ▎ | #18 <a href="https://github.com/Imtiaz513">&#64;Imtiaz513</a> |
 | Multan | 8 | ▎ | #250 <a href="https://github.com/noumanaliAI">&#64;noumanaliAI</a> |

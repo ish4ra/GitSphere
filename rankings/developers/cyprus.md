@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 960</sub></a> |
+| <a href="../cyprus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cyprus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 965</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -202,7 +202,7 @@
 <td><a href="https://github.com/sudoguy"><img src="https://avatars.githubusercontent.com/u/12039393?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudoguy"><b>Evgeny Kemerov</b></a><br><sub>&#64;sudoguy</sub></td>
 <td align="right"><b>248</b></td>
 <td align="right">45</td>
-<td><sub>Limassol, Cyprus</sub></td>
+<td><sub>Larnaca, Cyprus</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -834,11 +834,11 @@
 | 200 | [Pavel Sapezhka](https://github.com/psapezhka) <sub>&#64;psapezhka</sub> | **42** | 12 | <sub>Limassol, Cyprus</sub> |
 | 201 | [ates](https://github.com/hsyntes) <sub>&#64;hsyntes</sub> | **42** | 0 | <sub>Cyprus</sub> |
 | 202 | [Mustafa Guner](https://github.com/mustafa-guner) <sub>&#64;mustafa-guner</sub> | **41** | 46 | <sub>Aglantzia, Cyprus</sub> |
-| 203 | [Chrysanthos](https://github.com/chrysanthos) <sub>&#64;chrysanthos</sub> | **41** | 45 | <sub>Cyprus</sub> |
-| 204 | [anstylian](https://github.com/anstylian) <sub>&#64;anstylian</sub> | **41** | 36 | <sub>Cyprus</sub> |
-| 205 | [Emad](https://github.com/Emadram) <sub>&#64;Emadram</sub> | **41** | 36 | <sub>Cyprus</sub> |
-| 206 | [Vitalii](https://github.com/Ravvioli) <sub>&#64;Ravvioli</sub> | **41** | 20 | <sub>Cyprus</sub> |
-| 207 | [Aishah Ayomide Mabayoje](https://github.com/m-aishah) <sub>&#64;m-aishah</sub> | **40** | 74 | <sub>Northern Cyprus</sub> |
+| 203 | [anstylian](https://github.com/anstylian) <sub>&#64;anstylian</sub> | **41** | 36 | <sub>Cyprus</sub> |
+| 204 | [Emad](https://github.com/Emadram) <sub>&#64;Emadram</sub> | **41** | 36 | <sub>Cyprus</sub> |
+| 205 | [Vitalii](https://github.com/Ravvioli) <sub>&#64;Ravvioli</sub> | **41** | 20 | <sub>Cyprus</sub> |
+| 206 | [Aishah Ayomide Mabayoje](https://github.com/m-aishah) <sub>&#64;m-aishah</sub> | **40** | 74 | <sub>Northern Cyprus</sub> |
+| 207 | [Chrysanthos](https://github.com/chrysanthos) <sub>&#64;chrysanthos</sub> | **40** | 45 | <sub>Cyprus</sub> |
 | 208 | [lodz](https://github.com/loiclaudet) <sub>&#64;loiclaudet</sub> | **40** | 32 | <sub>cyprus</sub> |
 | 209 | [Zakhar Rodionov](https://github.com/zakrodionov) <sub>&#64;zakrodionov</sub> | **40** | 24 | <sub>Cyprus, Nicosia</sub> |
 | 210 | [Pavlos Nicolaou](https://github.com/p4vlos) <sub>&#64;p4vlos</sub> | **39** | 125 | <sub>Cyprus</sub> |
@@ -1666,10 +1666,10 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Limassol | 184 | ████████ | #7 <a href="https://github.com/zakirullin">&#64;zakirullin</a> |
+| Limassol | 183 | ████████ | #7 <a href="https://github.com/zakirullin">&#64;zakirullin</a> |
 | Nicosia | 88 | ███▉ | #10 <a href="https://github.com/KaterinaPetrova">&#64;KaterinaPetrova</a> |
 | Paphos | 44 | █▉ | #16 <a href="https://github.com/fedosejev">&#64;fedosejev</a> |
-| Larnaca | 18 | ▊ | #8 <a href="https://github.com/bravit">&#64;bravit</a> |
+| Larnaca | 19 | ▉ | #8 <a href="https://github.com/bravit">&#64;bravit</a> |
 | Terra | 11 | ▌ | #22 <a href="https://github.com/shahules786">&#64;shahules786</a> |
 | Famagusta | 9 | ▍ | #24 <a href="https://github.com/asimcanyagiz">&#64;asimcanyagiz</a> |
 | North Cyprus | 7 | ▎ | #273 <a href="https://github.com/Pamphilemkp">&#64;Pamphilemkp</a> |

@@ -585,8 +585,8 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/beaucicotduchelinfresnel"><img src="https://avatars.githubusercontent.com/u/142334174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/beaucicotduchelinfresnel"><b>Beaucicot Duchelin Fresnel</b></a><br><sub>&#64;beaucicotduchelinfresnel · 15 followers</sub></td>
-<td align="right"><b>72</b></td>
-<td align="right">50</td>
+<td align="right"><b>73</b></td>
+<td align="right">51</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

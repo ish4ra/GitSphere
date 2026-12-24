@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 939</sub></a> |
+| <a href="../afghanistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 947</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -31,17 +31,17 @@
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/imranmalakzai"><img src="https://avatars.githubusercontent.com/u/207894927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imranmalakzai"><b>Imran Malakzai</b></a><br><sub>&#64;imranmalakzai</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">10</td>
-<td><sub>Afghanistan</sub></td>
+<td><a href="https://github.com/sghr-sdqi"><img src="https://avatars.githubusercontent.com/u/345816476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sghr-sdqi"><b>Saghar Sadeqi</b></a><br><sub>&#64;sghr-sdqi</sub></td>
+<td align="right"><b>780</b></td>
+<td align="right">4</td>
+<td><sub>Afghanistan-Herat</sub></td>
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/sghr-sdqi"><img src="https://avatars.githubusercontent.com/u/345816476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sghr-sdqi"><b>Saghar Sadeqi</b></a><br><sub>&#64;sghr-sdqi</sub></td>
-<td align="right"><b>696</b></td>
-<td align="right">4</td>
-<td><sub>Afghanistan-Herat</sub></td>
+<td><a href="https://github.com/imranmalakzai"><img src="https://avatars.githubusercontent.com/u/207894927?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/imranmalakzai"><b>Imran Malakzai</b></a><br><sub>&#64;imranmalakzai</sub></td>
+<td align="right"><b>699</b></td>
+<td align="right">10</td>
+<td><sub>Afghanistan</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
@@ -1677,7 +1677,7 @@
 | Ghazni | 6 | ▏ | #141 <a href="https://github.com/nazisharifi2025">&#64;nazisharifi2025</a> |
 | Kabul-Afghanistan | 5 | ▏ | #5 <a href="https://github.com/SanaTameem">&#64;SanaTameem</a> |
 | Khost | 5 | ▏ | #33 <a href="https://github.com/Hussain-hamim">&#64;Hussain-hamim</a> |
-| Afghanistan-Herat | 4 | ▏ | #3 <a href="https://github.com/sghr-sdqi">&#64;sghr-sdqi</a> |
+| Afghanistan-Herat | 4 | ▏ | #2 <a href="https://github.com/sghr-sdqi">&#64;sghr-sdqi</a> |
 | Nangarhar | 4 | ▏ | #150 <a href="https://github.com/walid-mashal">&#64;walid-mashal</a> |
 | Here | 3 | ▏ | #20 <a href="https://github.com/bwhaley">&#64;bwhaley</a> |
 | Kandahar Afghanistan | 3 | ▏ | #511 <a href="https://github.com/fazalullahibrahimi">&#64;fazalullahibrahimi</a> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,259 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 34 of 171 in round 1.
+- Organizations are excluded. 2,258 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 36 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

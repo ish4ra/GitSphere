@@ -165,14 +165,14 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/szabgab"><img src="https://avatars.githubusercontent.com/u/48833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/szabgab"><b>Gábor Szabó</b></a><br><sub>&#64;szabgab</sub></td>
-<td align="right"><b>741</b></td>
+<td align="right"><b>740</b></td>
 <td align="right">1,158</td>
 <td><sub>Modiin, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/meirwah"><img src="https://avatars.githubusercontent.com/u/6059211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/meirwah"><b>Meir Wahnon</b></a><br><sub>&#64;meirwah</sub></td>
-<td align="right"><b>717</b></td>
+<td align="right"><b>718</b></td>
 <td align="right">59</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/avikivity"><img src="https://avatars.githubusercontent.com/u/1017210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/avikivity"><b>Avi Kivity</b></a><br><sub>&#64;avikivity</sub></td>
-<td align="right"><b>619</b></td>
+<td align="right"><b>620</b></td>
 <td align="right">69</td>
 <td><sub>Herzliya</sub></td>
 </tr>

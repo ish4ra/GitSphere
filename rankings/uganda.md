@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 874</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/uganda.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 879</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><img src="https://github.com/Carthigan-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Carthigan-Open-Source/terminalphone"><b>Carthigan-Open-Source/terminalphone</b></a></td>
+<td align="right"><b>130</b></td>
+<td align="right">7</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><img src="https://github.com/kernel-extenders.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kernel-extenders/nt61"><b>kernel-extenders/nt61</b></a><br><sub>kernel update for windows 7 (nt 6.1)</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">5</td>
 <td>HTML</td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><img src="https://github.com/Carthigan-Open-Source.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Carthigan-Open-Source/terminalphone"><b>Carthigan-Open-Source/terminalphone</b></a></td>
-<td align="right"><b>129</b></td>
-<td align="right">7</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -736,12 +736,12 @@
 | JavaScript | 14 | ███▌ | 819 | #11 <a href="https://github.com/leaderruvuna/TaxiApp-ReactNative-ExpressJs">leaderruvuna/TaxiApp-ReactNative-Expres…</a> |
 | PHP | 11 | ██▊ | 931 | #8 <a href="https://github.com/mtvbrianking/multi-auth">mtvbrianking/multi-auth</a> |
 | TypeScript | 9 | ██▎ | 327 | #30 <a href="https://github.com/WabweniBrian/bgvault">WabweniBrian/bgvault</a> |
-| HTML | 5 | █▎ | 299 | #16 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
+| HTML | 5 | █▎ | 299 | #17 <a href="https://github.com/kernel-extenders/nt61">kernel-extenders/nt61</a> |
 | C | 4 | █ | 306 | #7 <a href="https://github.com/error27/smatch">error27/smatch</a> |
 | No language detected | 4 | █ | 178 | #41 <a href="https://github.com/Samuelhimika/Aur-X">Samuelhimika/Aur-X</a> |
 | Go | 3 | ▊ | 326 | #9 <a href="https://github.com/MUKE-coder/grit">MUKE-coder/grit</a> |
 | C# | 3 | ▊ | 241 | #14 <a href="https://github.com/TimothyMeadows/reCAPTCHA.AspNetCore">TimothyMeadows/reCAPTCHA.AspNetCore</a> |
-| Shell | 3 | ▊ | 212 | #17 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
+| Shell | 3 | ▊ | 213 | #16 <a href="https://github.com/Carthigan-Open-Source/terminalphone">Carthigan-Open-Source/terminalphone</a> |
 | Java | 3 | ▊ | 147 | #33 <a href="https://github.com/egimaben/WhatsappCloneAndroid">egimaben/WhatsappCloneAndroid</a> |
 | Jupyter Notebook | 2 | ▌ | 190 | #15 <a href="https://github.com/has2k1/plotnine-examples">has2k1/plotnine-examples</a> |
 | Dart | 2 | ▌ | 53 | #62 <a href="https://github.com/jjmutumi/tus_client">jjmutumi/tus&#95;client</a> |
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 19 stars; 150 attributed candidates are tracked.
 - 80 multi-repository owners are queued for expansion.
-- **Location discovery:** term 11 of 169 in round 1.
+- **Location discovery:** term 14 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

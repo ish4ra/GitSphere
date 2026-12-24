@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 859</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -276,72 +276,72 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/Mohannd-Thabet"><img src="https://avatars.githubusercontent.com/u/245743363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohannd-Thabet"><b>Mohannad AL- Buhari</b></a><br><sub>&#64;Mohannd-Thabet</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">3</td>
+<td><sub>Yemen</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/MohamedAl-Kainai"><img src="https://avatars.githubusercontent.com/u/56244233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohamedAl-Kainai"><b>Mohamed Al-Kainai</b></a><br><sub>&#64;MohamedAl-Kainai</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">2</td>
 <td><sub>yemen</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/GeekyHacks"><img src="https://avatars.githubusercontent.com/u/86020057?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GeekyHacks"><b>Abdullah</b></a><br><sub>&#64;GeekyHacks</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">123</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/Alaswadi"><img src="https://avatars.githubusercontent.com/u/2265722?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alaswadi"><b>Fadi AL-Aswadi</b></a><br><sub>&#64;Alaswadi</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">64</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><a href="https://github.com/Mofuhidy"><img src="https://avatars.githubusercontent.com/u/45668614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mofuhidy"><b>Mohammed Al-Fuhidy</b></a><br><sub>&#64;Mofuhidy</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">62</td>
 <td><sub>Yemen, Sana&#39;a</sub></td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/AimanAlmureish"><img src="https://avatars.githubusercontent.com/u/55395282?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AimanAlmureish"><b>Aiman Almureish</b></a><br><sub>&#64;AimanAlmureish</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">186</td>
 <td><sub>Sana&#39;a Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><a href="https://github.com/Salimer"><img src="https://avatars.githubusercontent.com/u/52242629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Salimer"><b>Salim Bamahfoodh</b></a><br><sub>&#64;Salimer</sub></td>
 <td align="right"><b>72</b></td>
 <td align="right">67</td>
 <td><sub>Mukalla, Yemen</sub></td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/EzzalddeenAli"><img src="https://avatars.githubusercontent.com/u/22683864?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EzzalddeenAli"><b>Ezzalddeen Ali</b></a><br><sub>&#64;EzzalddeenAli</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">791</td>
 <td><sub>Yemen Sana&#39;a</sub></td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><a href="https://github.com/AbdulazizMohammedK"><img src="https://avatars.githubusercontent.com/u/81999038?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AbdulazizMohammedK"><b>Abdulaziz Mohammed</b></a><br><sub>&#64;AbdulazizMohammedK</sub></td>
 <td align="right"><b>71</b></td>
 <td align="right">28</td>
 <td><sub>Aden</sub></td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><a href="https://github.com/shadowYEM"><img src="https://avatars.githubusercontent.com/u/62840251?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shadowYEM"><b>RASHEED AL-QADHI (ȘħλɖΘώ)</b></a><br><sub>&#64;shadowYEM</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">9</td>
-<td><sub>Yemen</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><a href="https://github.com/Mohannd-Thabet"><img src="https://avatars.githubusercontent.com/u/245743363?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mohannd-Thabet"><b>Mohannad AL- Buhari</b></a><br><sub>&#64;Mohannd-Thabet</sub></td>
-<td align="right"><b>70</b></td>
-<td align="right">3</td>
 <td><sub>Yemen</sub></td>
 </tr>
 <tr>
@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/Brosfeer"><img src="https://avatars.githubusercontent.com/u/128252823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brosfeer"><b>Sharafaldain Al-Sheikh</b></a><br><sub>&#64;Brosfeer</sub></td>
-<td align="right"><b>50</b></td>
-<td align="right">4</td>
-<td><sub>Yemen</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/Alsharie"><img src="https://avatars.githubusercontent.com/u/39643416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alsharie"><b>Alsharie</b></a><br><sub>&#64;Alsharie</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">27</td>
 <td><sub>yemen</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/Brosfeer"><img src="https://avatars.githubusercontent.com/u/128252823?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brosfeer"><b>Sharafaldain Al-Sheikh</b></a><br><sub>&#64;Brosfeer</sub></td>
+<td align="right"><b>49</b></td>
+<td align="right">4</td>
+<td><sub>Yemen</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -1670,10 +1670,10 @@
 | Sana&#39;a Yemen | 22 | █▌ | #8 <a href="https://github.com/omaralalwi">&#64;omaralalwi</a> |
 | Yemen - Sana&#39;a | 21 | █▌ | #66 <a href="https://github.com/haithmak">&#64;haithmak</a> |
 | اليمن | 21 | █▌ | #211 <a href="https://github.com/sb3lr">&#64;sb3lr</a> |
-| Mukalla | 17 | █▎ | #42 <a href="https://github.com/Salimer">&#64;Salimer</a> |
-| Aden | 15 | █ | #44 <a href="https://github.com/AbdulazizMohammedK">&#64;AbdulazizMohammedK</a> |
+| Mukalla | 17 | █▎ | #43 <a href="https://github.com/Salimer">&#64;Salimer</a> |
+| Aden | 15 | █ | #45 <a href="https://github.com/AbdulazizMohammedK">&#64;AbdulazizMohammedK</a> |
 | Taiz | 14 | █ | #133 <a href="https://github.com/Abrar-Abdulwahed">&#64;Abrar-Abdulwahed</a> |
-| Yemen Sana&#39;a | 13 | ▉ | #43 <a href="https://github.com/EzzalddeenAli">&#64;EzzalddeenAli</a> |
+| Yemen Sana&#39;a | 13 | ▉ | #44 <a href="https://github.com/EzzalddeenAli">&#64;EzzalddeenAli</a> |
 | Sanaa | 11 | ▊ | #52 <a href="https://github.com/AhmedSaadi0">&#64;AhmedSaadi0</a> |
 | Sana&#39;a - Yemen | 9 | ▋ | #146 <a href="https://github.com/proAhmedUcv">&#64;proAhmedUcv</a> |
 | Yemen - Hadramout - Mukalla | 7 | ▌ | #58 <a href="https://github.com/H-7117">&#64;H-7117</a> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,839 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 82 of 131 in round 1.
+- **Location discovery:** term 85 of 131 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

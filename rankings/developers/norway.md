@@ -334,13 +334,13 @@
 <td align="right">45</td>
 <td><a href="https://github.com/mengskysama"><img src="https://avatars.githubusercontent.com/u/4783870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mengskysama"><b>mengskysama</b></a><br><sub>&#64;mengskysama</sub></td>
 <td align="right"><b>699</b></td>
-<td align="right">130</td>
+<td align="right">131</td>
 <td><sub>Norway</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
 <td><a href="https://github.com/xyproto"><img src="https://avatars.githubusercontent.com/u/52813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xyproto"><b>Alexander F. Rødseth</b></a><br><sub>&#64;xyproto</sub></td>
-<td align="right"><b>685</b></td>
+<td align="right"><b>686</b></td>
 <td align="right">634</td>
 <td><sub>Oslo</sub></td>
 </tr>
@@ -423,17 +423,17 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/eried"><img src="https://avatars.githubusercontent.com/u/1091420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eried"><b>Erwin Ried</b></a><br><sub>&#64;eried</sub></td>
-<td align="right"><b>548</b></td>
-<td align="right">157</td>
-<td><sub>Norway</sub></td>
+<td><a href="https://github.com/cybergalactic"><img src="https://avatars.githubusercontent.com/u/43878665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybergalactic"><b>Thor I. Fossen</b></a><br><sub>&#64;cybergalactic</sub></td>
+<td align="right"><b>549</b></td>
+<td align="right">4</td>
+<td><sub>Trondheim, Norway</sub></td>
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/cybergalactic"><img src="https://avatars.githubusercontent.com/u/43878665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cybergalactic"><b>Thor I. Fossen</b></a><br><sub>&#64;cybergalactic</sub></td>
+<td><a href="https://github.com/eried"><img src="https://avatars.githubusercontent.com/u/1091420?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eried"><b>Erwin Ried</b></a><br><sub>&#64;eried</sub></td>
 <td align="right"><b>548</b></td>
-<td align="right">4</td>
-<td><sub>Trondheim, Norway</sub></td>
+<td align="right">158</td>
+<td><sub>Norway</sub></td>
 </tr>
 <tr>
 <td align="right">60</td>
@@ -976,8 +976,8 @@
 | 334 | [Jakub Holý](https://github.com/holyjak) <sub>&#64;holyjak</sub> | **124** | 185 | <sub>Oslo, Norway</sub> |
 | 335 | [Erhan TEZER](https://github.com/erhantezer) <sub>&#64;erhantezer</sub> | **124** | 112 | <sub>Trondheim</sub> |
 | 336 | [Dietmar Winkler](https://github.com/dietmarw) <sub>&#64;dietmarw</sub> | **124** | 87 | <sub>Norway</sub> |
-| 337 | [Jamy](https://github.com/JamyGolden) <sub>&#64;JamyGolden</sub> | **124** | 40 | <sub>Oslo</sub> |
-| 338 | [Nitwel](https://github.com/Nitwel) <sub>&#64;Nitwel</sub> | **123** | 52 | <sub>Norway</sub> |
+| 337 | [Nitwel](https://github.com/Nitwel) <sub>&#64;Nitwel</sub> | **124** | 52 | <sub>Norway</sub> |
+| 338 | [Jamy](https://github.com/JamyGolden) <sub>&#64;JamyGolden</sub> | **124** | 40 | <sub>Oslo</sub> |
 | 339 | [Erlend Klakegg Bergheim](https://github.com/klakegg) <sub>&#64;klakegg</sub> | **123** | 45 | <sub>Oslo, Norway</sub> |
 | 340 | [Dominik V. Salonen](https://github.com/QuadPiece) <sub>&#64;QuadPiece</sub> | **123** | 26 | <sub>Florø, Norway</sub> |
 | 341 | [Espen Klem](https://github.com/eklem) <sub>&#64;eklem</sub> | **122** | 94 | <sub>Oslo</sub> |

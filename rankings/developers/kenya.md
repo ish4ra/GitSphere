@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../kenya.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 981</sub></a> |
+| <a href="../kenya.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kenya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 987</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/Derrick-Mulwa"><img src="https://avatars.githubusercontent.com/u/97895894?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Derrick-Mulwa"><b>Derrick Mulwa</b></a><br><sub>&#64;Derrick-Mulwa</sub></td>
-<td align="right"><b>841</b></td>
+<td align="right"><b>840</b></td>
 <td align="right">54</td>
 <td><sub>Nairobi</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Emmanuel687"><img src="https://avatars.githubusercontent.com/u/93251478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Emmanuel687"><b>Emmanuel Koech</b></a><br><sub>&#64;Emmanuel687</sub></td>
-<td align="right"><b>788</b></td>
+<td align="right"><b>789</b></td>
 <td align="right">125</td>
 <td><sub>Nairobi,Kenya</sub></td>
 </tr>
@@ -319,7 +319,7 @@
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/SpenceLabs"><img src="https://avatars.githubusercontent.com/u/173307172?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SpenceLabs"><b>Spence Labs International</b></a><br><sub>&#64;SpenceLabs</sub></td>
-<td align="right"><b>760</b></td>
+<td align="right"><b>759</b></td>
 <td align="right">12</td>
 <td><sub>Nairobi,Kenya</sub></td>
 </tr>
@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/Allankw-dev"><img src="https://avatars.githubusercontent.com/u/234766466?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allankw-dev"><b>Allan kamau</b></a><br><sub>&#64;Allankw-dev</sub></td>
-<td align="right"><b>630</b></td>
+<td align="right"><b>629</b></td>
 <td align="right">32</td>
 <td><sub>Kenya</sub></td>
 </tr>
@@ -368,7 +368,7 @@
 <tr>
 <td align="right">50</td>
 <td><a href="https://github.com/Fredrick-KE"><img src="https://avatars.githubusercontent.com/u/60846718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fredrick-KE"><b>Code&#95;With&#95;Fredrick</b></a><br><sub>&#64;Fredrick-KE</sub></td>
-<td align="right"><b>626</b></td>
+<td align="right"><b>627</b></td>
 <td align="right">4</td>
 <td><sub>Nairobi, Kenya</sub></td>
 </tr>
@@ -382,14 +382,14 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/clinton-mwachia"><img src="https://avatars.githubusercontent.com/u/45009387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clinton-mwachia"><b>ClintonMoshe</b></a><br><sub>&#64;clinton-mwachia</sub></td>
-<td align="right"><b>618</b></td>
+<td align="right"><b>617</b></td>
 <td align="right">44</td>
 <td><sub>kenya</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/alphacodeke"><img src="https://avatars.githubusercontent.com/u/173244870?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alphacodeke"><b>Anthony Karanja</b></a><br><sub>&#64;alphacodeke</sub></td>
-<td align="right"><b>606</b></td>
+<td align="right"><b>607</b></td>
 <td align="right">40</td>
 <td><sub>Kenya, Africa</sub></td>
 </tr>
@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/Allanoallashe"><img src="https://avatars.githubusercontent.com/u/113612155?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Allanoallashe"><b>ALLAN LENNY</b></a><br><sub>&#64;Allanoallashe</sub></td>
-<td align="right"><b>601</b></td>
+<td align="right"><b>600</b></td>
 <td align="right">37</td>
 <td><sub>Nairobi Kenya</sub></td>
 </tr>
@@ -904,7 +904,7 @@
 | 262 | [Caleb Cheptumo](https://github.com/CalebCheptumo) <sub>&#64;CalebCheptumo</sub> | **201** | 70 | <sub>Nairobi - Kenya</sub> |
 | 263 | [DevRoy](https://github.com/Roy538) <sub>&#64;Roy538</sub> | **201** | 34 | <sub>Nairobi</sub> |
 | 264 | [Barclay Koin](https://github.com/Bakley) <sub>&#64;Bakley</sub> | **199** | 247 | <sub>Nairobi,Kenya</sub> |
-| 265 | [David Amunga](https://github.com/davidamunga) <sub>&#64;davidamunga</sub> | **199** | 105 | <sub>Nairobi</sub> |
+| 265 | [David Amunga](https://github.com/davidamunga) <sub>&#64;davidamunga</sub> | **199** | 106 | <sub>Nairobi</sub> |
 | 266 | [Brian Orwe](https://github.com/Borwe) <sub>&#64;Borwe</sub> | **198** | 145 | <sub>Mombasa, Kenya</sub> |
 | 267 | [Silva Tech](https://github.com/SilvaTechB) <sub>&#64;SilvaTechB</sub> | **198** | 97 | <sub>Kenya</sub> |
 | 268 | [Joyce Echessa](https://github.com/echessa) <sub>&#64;echessa</sub> | **197** | 81 | <sub>Nairobi, Kenya</sub> |

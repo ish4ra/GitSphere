@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 585</sub></a> |
+| <a href="../namibia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/namibia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 587</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,8 +74,8 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Kacelo"><img src="https://avatars.githubusercontent.com/u/49986005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kacelo"><b>Vernon Kacelo</b></a><br><sub>&#64;Kacelo</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">46</td>
+<td align="right"><b>93</b></td>
+<td align="right">44</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Amunwe-ENE"><img src="https://avatars.githubusercontent.com/u/34211340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amunwe-ENE"><b>Erastus Amunwe</b></a><br><sub>&#64;Amunwe-ENE</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">39</td>
-<td><sub>Windhoek, Namibia</sub></td>
+<td><a href="https://github.com/euricodande"><img src="https://avatars.githubusercontent.com/u/88681795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/euricodande"><b>Eurico Dande</b></a><br><sub>&#64;euricodande</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">24</td>
+<td><sub>Namibia-Windhoek</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/euricodande"><img src="https://avatars.githubusercontent.com/u/88681795?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/euricodande"><b>Eurico Dande</b></a><br><sub>&#64;euricodande</sub></td>
-<td align="right"><b>45</b></td>
-<td align="right">24</td>
-<td><sub>Namibia-Windhoek</sub></td>
+<td><a href="https://github.com/Amunwe-ENE"><img src="https://avatars.githubusercontent.com/u/34211340?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Amunwe-ENE"><b>Erastus Amunwe</b></a><br><sub>&#64;Amunwe-ENE</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">39</td>
+<td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -199,29 +199,29 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/i-amolo"><img src="https://avatars.githubusercontent.com/u/3223679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i-amolo"><b>Innocent J. Blacius</b></a><br><sub>&#64;i-amolo</sub></td>
+<td align="right"><b>29</b></td>
+<td align="right">278</td>
+<td><sub>Windhoek - Namibia</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/MrDwarf7"><img src="https://avatars.githubusercontent.com/u/129040985?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MrDwarf7"><b>Blake B.</b></a><br><sub>&#64;MrDwarf7</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">165</td>
 <td><sub>East-Coast, Aus</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/linusmanuel"><img src="https://avatars.githubusercontent.com/u/79695824?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/linusmanuel"><b>Joao Lino</b></a><br><sub>&#64;linusmanuel</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">23</td>
 <td><sub>Namibia</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
-<td><a href="https://github.com/i-amolo"><img src="https://avatars.githubusercontent.com/u/3223679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i-amolo"><b>Innocent J. Blacius</b></a><br><sub>&#64;i-amolo</sub></td>
-<td align="right"><b>27</b></td>
-<td align="right">278</td>
-<td><sub>Windhoek - Namibia</sub></td>
-</tr>
-<tr>
 <td align="right">29</td>
 <td><a href="https://github.com/themaxempire23"><img src="https://avatars.githubusercontent.com/u/83220484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themaxempire23"><b>MAX</b></a><br><sub>&#64;themaxempire23</sub></td>
-<td align="right"><b>24</b></td>
+<td align="right"><b>25</b></td>
 <td align="right">48</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
@@ -311,9 +311,9 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/adolfzcoder"><img src="https://avatars.githubusercontent.com/u/143256974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adolfzcoder"><b>Adolf David</b></a><br><sub>&#64;adolfzcoder</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">27</td>
+<td><a href="https://github.com/Driftedbucket"><img src="https://avatars.githubusercontent.com/u/178065235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Driftedbucket"><b>Awike Gulu</b></a><br><sub>&#64;Driftedbucket</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">30</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
@@ -325,9 +325,9 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Driftedbucket"><img src="https://avatars.githubusercontent.com/u/178065235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Driftedbucket"><b>Awike Gulu</b></a><br><sub>&#64;Driftedbucket</sub></td>
+<td><a href="https://github.com/adolfzcoder"><img src="https://avatars.githubusercontent.com/u/143256974?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adolfzcoder"><b>Adolf David</b></a><br><sub>&#64;adolfzcoder</sub></td>
 <td align="right"><b>19</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
@@ -607,7 +607,7 @@
 <td align="right">84</td>
 <td><a href="https://github.com/ishe96"><img src="https://avatars.githubusercontent.com/u/49202967?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ishe96"><b>Isheanesu Madamombe</b></a><br><sub>&#64;ishe96</sub></td>
 <td align="right"><b>11</b></td>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><sub>Windhoek, Namibia</sub></td>
 </tr>
 <tr>
@@ -1673,7 +1673,7 @@
 | Swakopmund | 12 | ▎ | #43 <a href="https://github.com/rolandihms">&#64;rolandihms</a> |
 | Ongwediva | 7 | ▏ | #501 <a href="https://github.com/D0MINVS98">&#64;D0MINVS98</a> |
 | Namibia Windhoek | 6 | ▏ | #156 <a href="https://github.com/antonlungameni">&#64;antonlungameni</a> |
-| Windhoek - Namibia | 3 | ▏ | #28 <a href="https://github.com/i-amolo">&#64;i-amolo</a> |
+| Windhoek - Namibia | 3 | ▏ | #26 <a href="https://github.com/i-amolo">&#64;i-amolo</a> |
 | Rundu | 3 | ▏ | #37 <a href="https://github.com/Brendon45">&#64;Brendon45</a> |
 | Africa | 3 | ▏ | #266 <a href="https://github.com/Vantage-0066">&#64;Vantage-0066</a> |
 | Tsumeb | 3 | ▏ | #461 <a href="https://github.com/gaviko">&#64;gaviko</a> |

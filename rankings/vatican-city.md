@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vatican-city.md">👥<br><sub>Developers</sub><br><sub>🟢 100</sub></a> | <a href="./contributors/vatican-city.md">🔥<br><sub>Contributors</sub><br><sub>🟢 41</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/vatican-city.md">👥<br><sub>Developers</sub><br><sub>🟢 102</sub></a> | <a href="./contributors/vatican-city.md">🔥<br><sub>Contributors</sub><br><sub>🟢 43</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;441 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;443 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/VA.json">JSON</a>
 
 </div>
 
@@ -535,192 +535,192 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><img src="https://github.com/xFaiafokkusu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xFaiafokkusu/kiis-christmas-story"><b>xFaiafokkusu/kiis-christmas-story</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><img src="https://github.com/xFaiafokkusu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xFaiafokkusu/Road-to-Assembly"><b>xFaiafokkusu/Road-to-Assembly</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>Java</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/pdasilva11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pdasilva11/AWS-Ephemeral-Vault"><b>pdasilva11/AWS-Ephemeral-Vault</b></a><br><sub>AWS-Create&#95;Delete&#95;EC2</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">77</td>
 <td><img src="https://github.com/OLE-UMC-5th.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OLE-UMC-5th/ole-backend"><b>OLE-UMC-5th/ole-backend</b></a><br><sub>시니어를 위한 교육 매칭 웹 서비스</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">2</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">78</td>
+<td><img src="https://github.com/ctrl-OVERR1DE.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ctrl-OVERR1DE/AI-Economy-Protocol"><b>ctrl-OVERR1DE/AI-Economy-Protocol</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">1</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/Czuowuek-SOS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Czuowuek-SOS/text-editor"><b>Czuowuek-SOS/text-editor</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">80</td>
 <td><img src="https://github.com/JumperLiu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JumperLiu/DotnetcoreRESTAPI"><b>JumperLiu/DotnetcoreRESTAPI</b></a><br><sub>DotNET Core 5.0 REST API source code.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">81</td>
 <td><img src="https://github.com/kn0del.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kn0del/espdingsbums"><b>kn0del/espdingsbums</b></a><br><sub>CCCFr ESP32 devboard</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">82</td>
 <td><img src="https://github.com/kn0del.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kn0del/miniriesenrad"><b>kn0del/miniriesenrad</b></a><br><sub>it&#39;s a small ferris wheel, joke only works in german</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">83</td>
 <td><img src="https://github.com/LBreda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LBreda/atac-lines"><b>LBreda/atac-lines</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">84</td>
 <td><img src="https://github.com/LBreda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LBreda/laravel-langdb"><b>LBreda/laravel-langdb</b></a><br><sub>Language database for Laravel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">85</td>
 <td><img src="https://github.com/LBreda.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LBreda/pokemongo-evolution-calc"><b>LBreda/pokemongo-evolution-calc</b></a><br><sub>Pokémon Go Evolutions Calculator</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">86</td>
 <td><img src="https://github.com/Liturgical-Calendar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarFrontend"><b>Liturgical-Calendar/LiturgicalCalendarFrontend</b></a><br><sub>Presentation of the Liturgical Calendar Project, using bootstrap theming</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">87</td>
 <td><img src="https://github.com/NOPR9D.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NOPR9D/socketio-numberOfOnlineUser-ts"><b>NOPR9D/socketio-numberOfOnlineUser-ts</b></a><br><sub>Code of the devto article &quot;SocketIo Show Number of visitor&quot;</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">88</td>
 <td><img src="https://github.com/pdasilva11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pdasilva11/k8spws"><b>pdasilva11/k8spws</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">89</td>
 <td><img src="https://github.com/pdasilva11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pdasilva11/plainidaks"><b>pdasilva11/plainidaks</b></a><br><sub>aks deployment</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">90</td>
 <td><img src="https://github.com/pdasilva11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pdasilva11/SecretSafe"><b>pdasilva11/SecretSafe</b></a><br><sub>DSS</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">91</td>
 <td><img src="https://github.com/pdasilva11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pdasilva11/server.js"><b>pdasilva11/server.js</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Valentia-Studio.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Valentia-Studio/GlobalGameJam2026_VS"><b>Valentia-Studio/GlobalGameJam2026&#95;VS</b></a><br><sub>Our Global GameJam game :3</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">93</td>
 <td><img src="https://github.com/0xSums.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/0xSums/null"><b>0xSums/null</b></a><br><sub>⚖️ T&amp;C</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">94</td>
 <td><img src="https://github.com/1601FrozenWarrior.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1601FrozenWarrior/FirebaseChat"><b>1601FrozenWarrior/FirebaseChat</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">95</td>
 <td><img src="https://github.com/1601FrozenWarrior.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1601FrozenWarrior/js-beautify"><b>1601FrozenWarrior/js-beautify</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">96</td>
 <td><img src="https://github.com/arturoregueira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturoregueira/codex-exercitiorum"><b>arturoregueira/codex-exercitiorum</b></a><br><sub>Solutio problematum logicorum et algorithmicorum e variis fontibus sicut Exercism, LeetCode, et alii.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">97</td>
 <td><img src="https://github.com/arturoregueira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturoregueira/collectio-datorum-ad-fiscum"><b>arturoregueira/collectio-datorum-ad-fiscum</b></a><br><sub>Repository pro EDGAR (Excerpendi, Disputandi, Gerendi, Accipiendi, Referendique Systema), instrumento ad acta negotiato…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">98</td>
 <td><img src="https://github.com/arturoregueira.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arturoregueira/usbpcap-control"><b>arturoregueira/usbpcap-control</b></a><br><sub>To spy on the spy using usbpcap on win 7</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>PowerShell</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">99</td>
 <td><img src="https://github.com/b0o0q.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/b0o0q/b0o0q"><b>b0o0q/b0o0q</b></a><br><sub>b0o0q</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">100</td>
 <td><img src="https://github.com/b0o0q.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/b0o0q/cpp_edu"><b>b0o0q/cpp&#95;edu</b></a><br><sub>edu</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/Bayu-Risanto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayu-Risanto/Arizona-WRF"><b>Bayu-Risanto/Arizona-WRF</b></a><br><sub>This repository contains the scripts that are used in EAGER project, especially the GPS-PWV assimilation work.</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/Bayu-Risanto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayu-Risanto/CAZMEX_2017"><b>Bayu-Risanto/CAZMEX&#95;2017</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>MATLAB</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Bayu-Risanto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Bayu-Risanto/Generalized_Gaspari_Cohn_Project"><b>Bayu-Risanto/Generalized&#95;Gaspari&#95;Cohn&#95;Project</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>Fortran</td>
 </tr>
 </tbody>
 </table>
@@ -728,13 +728,13 @@
 ## 🧩 By language
 
 <details>
-<summary><b>29 languages</b> — led by No language detected (20 repositories)</summary>
+<summary><b>26 languages</b> — led by No language detected (20 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 20 | ████████ | 46 | #5 <a href="https://github.com/LBreda/costituzione">LBreda/costituzione</a> |
-| JavaScript | 14 | █████▋ | 31 | #6 <a href="https://github.com/LBreda/NodeAtacAPI">LBreda/NodeAtacAPI</a> |
-| Python | 13 | █████▎ | 68 | #4 <a href="https://github.com/dmpanel/discord-autoposter">dmpanel/discord-autoposter</a> |
+| JavaScript | 15 | ██████ | 32 | #6 <a href="https://github.com/LBreda/NodeAtacAPI">LBreda/NodeAtacAPI</a> |
+| Python | 14 | █████▋ | 68 | #4 <a href="https://github.com/dmpanel/discord-autoposter">dmpanel/discord-autoposter</a> |
 | PHP | 8 | ███▎ | 136 | #1 <a href="https://github.com/Liturgical-Calendar/LiturgicalCalendarAPI">Liturgical-Calendar/LiturgicalCalendarA…</a> |
 | HTML | 5 | ██ | 3 | #42 <a href="https://github.com/b0o0q/qwq.github.io">b0o0q/qwq.github.io</a> |
 | C | 4 | █▋ | 4 | #24 <a href="https://github.com/Czuowuek-SOS/C-RidEdid">Czuowuek-SOS/C-RidEdid</a> |
@@ -745,6 +745,7 @@
 | C# | 3 | █▎ | 1 | #60 <a href="https://github.com/JumperLiu/Catalog-V1">JumperLiu/Catalog-V1</a> |
 | Ruby | 2 | ▊ | 75 | #2 <a href="https://github.com/derails/derails">derails/derails</a> |
 | Lua | 2 | ▊ | 2 | #47 <a href="https://github.com/Difficulty-Immersion-Quality/Goon-Gear-Throwing-Overhaul">Difficulty-Immersion-Quality/Goon-Gear-…</a> |
+| Java | 2 | ▊ | 1 | #75 <a href="https://github.com/xFaiafokkusu/Road-to-Assembly">xFaiafokkusu/Road-to-Assembly</a> |
 | Objective-C | 1 | ▍ | 47 | #3 <a href="https://github.com/xiaoye88/hackintosh-5600X-b450Mortar-max">xiaoye88/hackintosh-5600X-b450Mortar-max</a> |
 | Dart | 1 | ▍ | 3 | #17 <a href="https://github.com/Gli-Informatici-Bestemmiatori-Seriali/gibs_generatore_bestemmie">Gli-Informatici-Bestemmiatori-Seriali/g…</a> |
 | CSS | 1 | ▍ | 2 | #31 <a href="https://github.com/stanlin21/kek">stanlin21/kek</a> |
@@ -756,11 +757,7 @@
 | NSIS | 1 | ▍ | 1 | #69 <a href="https://github.com/sourusophy/Xantes.gmx">sourusophy/Xantes.gmx</a> |
 | Svelte | 1 | ▍ | 1 | #37 <a href="https://github.com/fishstrap/fishstrap.app">fishstrap/fishstrap.app</a> |
 | Wolfram Language | 1 | ▍ | 1 | #49 <a href="https://github.com/Difficulty-Immersion-Quality/UnpackedData">Difficulty-Immersion-Quality/UnpackedDa…</a> |
-| Fortran | 1 | ▍ | 0 | #100 <a href="https://github.com/Bayu-Risanto/Generalized_Gaspari_Cohn_Project">Bayu-Risanto/Generalized&#95;Gaspari&#95;Cohn&#95;P…</a> |
-| Java | 1 | ▍ | 0 | #75 <a href="https://github.com/OLE-UMC-5th/ole-backend">OLE-UMC-5th/ole-backend</a> |
-| Jupyter Notebook | 1 | ▍ | 0 | #98 <a href="https://github.com/Bayu-Risanto/Arizona-WRF">Bayu-Risanto/Arizona-WRF</a> |
-| MATLAB | 1 | ▍ | 0 | #99 <a href="https://github.com/Bayu-Risanto/CAZMEX_2017">Bayu-Risanto/CAZMEX&#95;2017</a> |
-| PowerShell | 1 | ▍ | 0 | #95 <a href="https://github.com/arturoregueira/usbpcap-control">arturoregueira/usbpcap-control</a> |
+| PowerShell | 1 | ▍ | 0 | #98 <a href="https://github.com/arturoregueira/usbpcap-control">arturoregueira/usbpcap-control</a> |
 
 </details>
 

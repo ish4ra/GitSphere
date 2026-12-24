@@ -863,7 +863,7 @@
 | 229 | [Zan](https://github.com/ZanCoulibaly) <sub>&#64;ZanCoulibaly</sub> | **1** | 50 | <sub>Bamako-Mali</sub> |
 | 230 | [Sekou SIDIBE](https://github.com/SuperSheykh) <sub>&#64;SuperSheykh</sub> | **1** | 42 | <sub>Mali</sub> |
 | 231 | [Ibrahima](https://github.com/oneibrah) <sub>&#64;oneibrah</sub> | **1** | 30 | <sub>Mali/Bamako</sub> |
-| 232 | [Mamadou A Maiga](https://github.com/M2AML) <sub>&#64;M2AML</sub> | **1** | 27 | <sub>Mali, Bamako</sub> |
+| 232 | [Mamadou A Maiga](https://github.com/M2AML) <sub>&#64;M2AML</sub> | **1** | 28 | <sub>Mali, Bamako</sub> |
 | 233 | [Mamoutou Yalcouyé](https://github.com/MoutouBoys) <sub>&#64;MoutouBoys</sub> | **1** | 25 | <sub>Mali, Bamako, kalaban coura ACI</sub> |
 | 234 | [SKYPPER](https://github.com/skypper109) <sub>&#64;skypper109</sub> | **1** | 21 | <sub>Mali</sub> |
 | 235 | [Coulibaly](https://github.com/ckabah) <sub>&#64;ckabah</sub> | **1** | 19 | <sub>Mali</sub> |

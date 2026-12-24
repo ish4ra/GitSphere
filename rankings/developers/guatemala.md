@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 901</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 907</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1121,7 +1121,7 @@
 | 479 | [Pablo Escobar](https://github.com/esc20936) <sub>&#64;esc20936</sub> | **12** | 89 | <sub>Guatemala</sub> |
 | 480 | [Fernando González](https://github.com/Fernando0107) <sub>&#64;Fernando0107</sub> | **12** | 78 | <sub>Guatemala</sub> |
 | 481 | [IPablo271](https://github.com/IPablo271) <sub>&#64;IPablo271</sub> | **12** | 75 | <sub>Guatemala</sub> |
-| 482 | [Johan Emanuel Palacios Rivera](https://github.com/Johan-Palacios) <sub>&#64;Johan-Palacios</sub> | **12** | 71 | <sub>Guatemala</sub> |
+| 482 | [Johan Emanuel Palacios Rivera](https://github.com/Johan-Palacios) <sub>&#64;Johan-Palacios</sub> | **12** | 72 | <sub>Guatemala</sub> |
 | 483 | [Rudik Rompich](https://github.com/RudiksChess) <sub>&#64;RudiksChess</sub> | **12** | 64 | <sub>Guatemala City</sub> |
 | 484 | [Semi Invader](https://github.com/jmanywhere) <sub>&#64;jmanywhere</sub> | **12** | 63 | <sub>Guatemala</sub> |
 | 485 | [Cristian Gerardo Hernandez Barrios](https://github.com/Crigerprogrammer) <sub>&#64;Crigerprogrammer</sub> | **12** | 62 | <sub>Guatemala</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 724</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 726</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1207,7 +1207,7 @@
 | 557 | [Diego Alvarado](https://github.com/Iamdaac) <sub>&#64;Iamdaac</sub> | **2** | 23 | <sub>Panama</sub> |
 | 558 | [iurix](https://github.com/diegozpy) <sub>&#64;diegozpy</sub> | **2** | 22 | <sub>Panama</sub> |
 | 559 | [Edgar Miranda](https://github.com/ejmiranda) <sub>&#64;ejmiranda</sub> | **2** | 22 | <sub>Panama</sub> |
-| 560 | [Juan Montes](https://github.com/Nauj-Montes) <sub>&#64;Nauj-Montes</sub> | **2** | 21 | <sub>Panama</sub> |
+| 560 | [Juan Montes](https://github.com/Nauj-Montes) <sub>&#64;Nauj-Montes</sub> | **2** | 22 | <sub>Panama</sub> |
 | 561 | [Jhonathan Vidal](https://github.com/v1dalhernan) <sub>&#64;v1dalhernan</sub> | **2** | 21 | <sub>panama</sub> |
 | 562 | [Rubén Juárez](https://github.com/ruben-cxtx) <sub>&#64;ruben-cxtx</sub> | **2** | 20 | <sub>Panama</sub> |
 | 563 | [Gabriel](https://github.com/gabriel-del13) <sub>&#64;gabriel-del13</sub> | **2** | 19 | <sub>Panama</sub> |

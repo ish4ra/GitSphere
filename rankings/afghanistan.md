@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 939</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 947</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -297,24 +297,24 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-simple-chat-app"><b>afgprogrammer/Flutter-simple-chat-app</b></a><br><sub>Simple chat app UI design in Flutter - Day 61.</sub></td>
-<td align="right"><b>86</b></td>
-<td align="right">19</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><img src="https://github.com/Ph0rk0z.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ph0rk0z/SageAttention2"><b>Ph0rk0z/SageAttention2</b></a><br><sub>Sage attention for turning.</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">17</td>
 <td>Cuda</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><img src="https://github.com/ShafiqSadat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ShafiqSadat/HamsterKeyGenWeb"><b>ShafiqSadat/HamsterKeyGenWeb</b></a><br><sub>Web version of my python script to generate Hamster Kombat Keys</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">48</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">42</td>
+<td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-simple-chat-app"><b>afgprogrammer/Flutter-simple-chat-app</b></a><br><sub>Simple chat app UI design in Flutter - Day 61.</sub></td>
+<td align="right"><b>85</b></td>
+<td align="right">19</td>
+<td>Dart</td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -746,7 +746,7 @@
 | C# | 2 | ▌ | 66 | #94 <a href="https://github.com/Nasratullah-Shafiq/Calculator">Nasratullah-Shafiq/Calculator</a> |
 | Kotlin | 1 | ▎ | 418 | #7 <a href="https://github.com/openlibrecommunity/olcng">openlibrecommunity/olcng</a> |
 | SQL | 1 | ▎ | 114 | #36 <a href="https://github.com/ssahibsingh/Social-Media-Database-Project">ssahibsingh/Social-Media-Database-Proje…</a> |
-| Cuda | 1 | ▎ | 86 | #41 <a href="https://github.com/Ph0rk0z/SageAttention2">Ph0rk0z/SageAttention2</a> |
+| Cuda | 1 | ▎ | 86 | #40 <a href="https://github.com/Ph0rk0z/SageAttention2">Ph0rk0z/SageAttention2</a> |
 | Shell | 1 | ▎ | 50 | #61 <a href="https://github.com/jnorthrup/conductor2">jnorthrup/conductor2</a> |
 | C++ | 1 | ▎ | 32 | #98 <a href="https://github.com/shayanheidari01/DariX">shayanheidari01/DariX</a> |
 
@@ -759,7 +759,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 32 stars; 150 attributed candidates are tracked.
 - 126 multi-repository owners are queued for expansion.
-- **Location discovery:** term 34 of 171 in round 1.
+- **Location discovery:** term 36 of 171 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

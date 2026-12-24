@@ -1003,10 +1003,10 @@
 | 361 | [Lino99](https://github.com/Alino999) <sub>&#64;Alino999</sub> | **1** | 29 | <sub>Burkina Faso Ouagadougou rue 30…</sub> |
 | 362 | [Kassamba Diaby Souleymane](https://github.com/DIABY007) <sub>&#64;DIABY007</sub> | **1** | 28 | <sub>Burkina Faso</sub> |
 | 363 | [Nourdine&#95;OUEDRAOGO](https://github.com/nouroudine-collab) <sub>&#64;nouroudine-collab</sub> | **1** | 26 | <sub>Bobo-Dioulasso/ Burkina Faso</sub> |
-| 364 | [Kuiliga Dieudonné Armel NONGUIERMA](https://github.com/Nkdarmel) <sub>&#64;Nkdarmel</sub> | **1** | 25 | <sub>Ouagadougou</sub> |
-| 365 | [SOME Zachari](https://github.com/omzakrevo) <sub>&#64;omzakrevo</sub> | **1** | 25 | <sub>Banfora</sub> |
-| 366 | [Ky Laodou Othniela](https://github.com/kylaodou) <sub>&#64;kylaodou</sub> | **1** | 24 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 367 | [Francis YARO](https://github.com/francisyaro) <sub>&#64;francisyaro</sub> | **1** | 23 | <sub>Burkina Faso</sub> |
+| 364 | [Francis YARO](https://github.com/francisyaro) <sub>&#64;francisyaro</sub> | **1** | 25 | <sub>Burkina Faso</sub> |
+| 365 | [Kuiliga Dieudonné Armel NONGUIERMA](https://github.com/Nkdarmel) <sub>&#64;Nkdarmel</sub> | **1** | 25 | <sub>Ouagadougou</sub> |
+| 366 | [SOME Zachari](https://github.com/omzakrevo) <sub>&#64;omzakrevo</sub> | **1** | 25 | <sub>Banfora</sub> |
+| 367 | [Ky Laodou Othniela](https://github.com/kylaodou) <sub>&#64;kylaodou</sub> | **1** | 24 | <sub>Ouagadougou, Burkina Faso</sub> |
 | 368 | [Ougda Ibrahim Dayende](https://github.com/Dayende-ib) <sub>&#64;Dayende-ib</sub> | **1** | 22 | <sub>Burkina Faso</sub> |
 | 369 | [TIEMTORE CEDRIC LEROY](https://github.com/doukourou) <sub>&#64;doukourou</sub> | **1** | 21 | <sub>BURKINA FASO</sub> |
 | 370 | [Morningstar](https://github.com/ODG226) <sub>&#64;ODG226</sub> | **1** | 21 | <sub>Burkina Faso</sub> |
@@ -1676,7 +1676,7 @@
 | Burkina Faso - Ouagadougou | 4 | ▏ | #12 <a href="https://github.com/bsrodrigue">&#64;bsrodrigue</a> |
 | Burkina Faso 🇧🇫 | 4 | ▏ | #81 <a href="https://github.com/SoryRonald">&#64;SoryRonald</a> |
 | Ouagadougou - Burkina Faso | 4 | ▏ | #168 <a href="https://github.com/JulesC07">&#64;JulesC07</a> |
-| Banfora | 4 | ▏ | #365 <a href="https://github.com/omzakrevo">&#64;omzakrevo</a> |
+| Banfora | 4 | ▏ | #366 <a href="https://github.com/omzakrevo">&#64;omzakrevo</a> |
 | Ouagadougou-Burkina Faso | 3 | ▏ | #112 <a href="https://github.com/DaoudaMare">&#64;DaoudaMare</a> |
 | BURKINA FASO OUAGADOUGOU | 3 | ▏ | #405 <a href="https://github.com/Abdoulaye-ZAMPOU">&#64;Abdoulaye-ZAMPOU</a> |
 

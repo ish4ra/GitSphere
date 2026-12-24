@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 955</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1102,8 +1102,8 @@
 | 460 | [Hara](https://github.com/hamzic2019) <sub>&#64;hamzic2019</sub> | **17** | 78 | <sub>Slovenia</sub> |
 | 461 | [zhivko](https://github.com/zhivko) <sub>&#64;zhivko</sub> | **17** | 71 | <sub>Slovenia</sub> |
 | 462 | [Tevž Beškovnik](https://github.com/Tevz-Beskovnik) <sub>&#64;Tevz-Beskovnik</sub> | **17** | 49 | <sub>Slovenija</sub> |
-| 463 | [Nejc Saje](https://github.com/nsaje) <sub>&#64;nsaje</sub> | **17** | 47 | <sub>Novo mesto, Slovenija</sub> |
-| 464 | [Gregor Menih](https://github.com/gmenih) <sub>&#64;gmenih</sub> | **17** | 46 | <sub>Maribor, Slovenia</sub> |
+| 463 | [Gregor Menih](https://github.com/gmenih) <sub>&#64;gmenih</sub> | **17** | 47 | <sub>Maribor, Slovenia</sub> |
+| 464 | [Nejc Saje](https://github.com/nsaje) <sub>&#64;nsaje</sub> | **17** | 47 | <sub>Novo mesto, Slovenija</sub> |
 | 465 | [Matjaz Rihtar](https://github.com/mrihtar) <sub>&#64;mrihtar</sub> | **17** | 43 | <sub>Ljubljana, Slovenia</sub> |
 | 466 | [Hannes Barbez](https://github.com/hannesbarbez) <sub>&#64;hannesbarbez</sub> | **17** | 37 | <sub>Ljubljana, Slovenia</sub> |
 | 467 | [Filip Jeretina](https://github.com/zrezke) <sub>&#64;zrezke</sub> | **17** | 37 | <sub>Slovenia</sub> |
@@ -1685,8 +1685,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,957 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 44 of 220 in round 1.
+- Organizations are excluded. 1,965 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 47 of 220 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

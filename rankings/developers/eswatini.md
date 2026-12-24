@@ -809,9 +809,9 @@
 | 175 | [troutsisaryoku](https://github.com/troutsisaryoku) <sub>&#64;troutsisaryoku</sub> | **0** | 6 | <sub>eSwatini (SZ)</sub> |
 | 176 | [domireknetankist](https://github.com/domireknetankist) <sub>&#64;domireknetankist</sub> | **0** | 5 | <sub>eSwatini (SZ)</sub> |
 | 177 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **0** | 5 | <sub>Eswatini</sub> |
-| 178 | [metalobrutuah](https://github.com/IpConfiq) <sub>&#64;IpConfiq</sub> | **0** | 5 | <sub>Bitch</sub> |
-| 179 | [Malumane Thembumenzi S](https://github.com/LumainTBS) <sub>&#64;LumainTBS</sub> | **0** | 5 | <sub>Mbabane, Eswatini</sub> |
-| 180 | [Celumusa Michael Mpimbili](https://github.com/Michaelcelosh) <sub>&#64;Michaelcelosh</sub> | **0** | 5 | <sub>Swaziland</sub> |
+| 178 | [Malumane Thembumenzi S](https://github.com/LumainTBS) <sub>&#64;LumainTBS</sub> | **0** | 5 | <sub>Mbabane, Eswatini</sub> |
+| 179 | [Celumusa Michael Mpimbili](https://github.com/Michaelcelosh) <sub>&#64;Michaelcelosh</sub> | **0** | 5 | <sub>Swaziland</sub> |
+| 180 | [Zoe](https://github.com/Rzegha) <sub>&#64;Rzegha</sub> | **0** | 5 | <sub>Bitch</sub> |
 | 181 | [sanekleepainkiller](https://github.com/sanekleepainkiller) <sub>&#64;sanekleepainkiller</sub> | **0** | 5 | <sub>Eswatini (SZ)</sub> |
 | 182 | [833AshPotatoQueer](https://github.com/833AshPotatoQueer) <sub>&#64;833AshPotatoQueer</sub> | **0** | 4 | <sub>Lobamba</sub> |
 | 183 | [Senzo Dlamini](https://github.com/dlaminiss) <sub>&#64;dlaminiss</sub> | **0** | 4 | <sub>Eswatini</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 586</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/j0shua-daniel"><img src="https://avatars.githubusercontent.com/u/191962673?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/j0shua-daniel"><b>Joshua Daniel</b></a><br><sub>&#64;j0shua-daniel</sub></td>
-<td align="right"><b>625</b></td>
+<td align="right"><b>624</b></td>
 <td align="right">17</td>
 <td><sub>Reading, Berkshire</sub></td>
 </tr>
@@ -360,17 +360,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/rdwayne876"><img src="https://avatars.githubusercontent.com/u/63379431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rdwayne876"><b>Dwayne Robinson</b></a><br><sub>&#64;rdwayne876</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">46</td>
+<td><sub>Kingston, Jamaica</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/javaniecampbell"><img src="https://avatars.githubusercontent.com/u/1676496?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/javaniecampbell"><b>Javanie Campbell</b></a><br><sub>&#64;javaniecampbell</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">151</td>
 <td><sub>Jamaica</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/rdwayne876"><img src="https://avatars.githubusercontent.com/u/63379431?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rdwayne876"><b>Dwayne Robinson</b></a><br><sub>&#64;rdwayne876</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">46</td>
-<td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -649,7 +649,7 @@
 <td align="right">90</td>
 <td><a href="https://github.com/JamarTG"><img src="https://avatars.githubusercontent.com/u/71823011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JamarTG"><b>The Biscuit</b></a><br><sub>&#64;JamarTG</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><sub>Kingston, Jamaica</sub></td>
 </tr>
 <tr>

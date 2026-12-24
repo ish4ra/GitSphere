@@ -125,19 +125,19 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/Steve-Deguilly"><img src="https://avatars.githubusercontent.com/u/67580878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Steve-Deguilly"><b>Steve DEGUILLY</b></a><br><sub>&#64;Steve-Deguilly · 1 followers</sub></td>
-<td align="right"><b>119</b></td>
-<td align="right">117</td>
-<td align="right">0</td>
+<td><a href="https://github.com/cocotsubo"><img src="https://avatars.githubusercontent.com/u/205740840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cocotsubo"><b>Takotsubo</b></a><br><sub>&#64;cocotsubo · 0 followers</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">30</td>
+<td align="right">88</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/cocotsubo"><img src="https://avatars.githubusercontent.com/u/205740840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cocotsubo"><b>Cocotsubo</b></a><br><sub>&#64;cocotsubo · 0 followers</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">24</td>
-<td align="right">85</td>
+<td><a href="https://github.com/Steve-Deguilly"><img src="https://avatars.githubusercontent.com/u/67580878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Steve-Deguilly"><b>Steve DEGUILLY</b></a><br><sub>&#64;Steve-Deguilly · 1 followers</sub></td>
+<td align="right"><b>119</b></td>
+<td align="right">117</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -198,9 +198,9 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/sesjaphp"><img src="https://avatars.githubusercontent.com/u/79427973?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sesjaphp"><b>sesjaphp</b></a><br><sub>&#64;sesjaphp · 2 followers</sub></td>
-<td align="right"><b>54</b></td>
+<td align="right"><b>55</b></td>
 <td align="right">46</td>
-<td align="right">2</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -992,7 +992,7 @@
 | 🥇 | [Kristof Moeller](https://github.com/KristofM854) <sub>&#64;KristofM854</sub> | **560** | #1 |
 | 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **255** | #4 |
 | 🥉 | [𝐀𝐱𝐞𝐥𝐥𝐞 💫](https://github.com/MissAxelle) <sub>&#64;MissAxelle</sub> | **249** | #6 |
-| 4 | [Cocotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **85** | #13 |
+| 4 | [Takotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **88** | #12 |
 | 5 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **74** | #7 |
 | 6 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **47** | #9 |
 | 7 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **30** | #5 |

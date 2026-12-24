@@ -62,7 +62,7 @@
 | 7 | <img src="https://avatars.githubusercontent.com/u/9524628?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/shangyian"><b>Yian</b></a> <sub>&#64;shangyian</sub> | <b>2,358</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/70942788?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/enriquephl"><b>enriquephl</b></a> <sub>&#64;enriquephl</sub> | <b>2,157</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/176070311?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/krwg"><b>アイダ ミール</b></a> <sub>&#64;krwg</sub> | <b>1,929</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/85729145?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/PicasoTheDeal"><b>Tetstack</b></a> <sub>&#64;PicasoTheDeal</sub> | <b>1,237</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/85729145?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/PicasoTheDeal"><b>Tetstack</b></a> <sub>&#64;PicasoTheDeal</sub> | <b>1,250</b> | 🇦🇶 <a href="../contributors/antarctica.md">Antarctica</a> |
 
 ## 📋 Compare countries
 

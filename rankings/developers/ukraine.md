@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 944</sub></a> |
+| <a href="../ukraine.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/ukraine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -284,7 +284,7 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/AndriyPapirnyk"><img src="https://avatars.githubusercontent.com/u/105712915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AndriyPapirnyk"><b>Andriy Papirnyk</b></a><br><sub>&#64;AndriyPapirnyk</sub></td>
-<td align="right"><b>802</b></td>
+<td align="right"><b>804</b></td>
 <td align="right">74</td>
 <td><sub>Ukraine , Lviv</sub></td>
 </tr>
@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
+<td><a href="https://github.com/ViktorSvertoka"><img src="https://avatars.githubusercontent.com/u/115661003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ViktorSvertoka"><b>Viktor Svertoka</b></a><br><sub>&#64;ViktorSvertoka</sub></td>
+<td align="right"><b>746</b></td>
+<td align="right">209</td>
+<td><sub>Ukraine, Kyiv</sub></td>
+</tr>
+<tr>
+<td align="right">42</td>
 <td><a href="https://github.com/the-dise"><img src="https://avatars.githubusercontent.com/u/31319017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-dise"><b>ダイス</b></a><br><sub>&#64;the-dise</sub></td>
 <td align="right"><b>746</b></td>
 <td align="right">17</td>
 <td><sub>Ukraine</sub></td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><a href="https://github.com/ViktorSvertoka"><img src="https://avatars.githubusercontent.com/u/115661003?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ViktorSvertoka"><b>Viktor Svertoka</b></a><br><sub>&#64;ViktorSvertoka</sub></td>
-<td align="right"><b>745</b></td>
-<td align="right">209</td>
-<td><sub>Ukraine, Kyiv</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/mervick"><img src="https://avatars.githubusercontent.com/u/2429298?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mervick"><b>Andrey Izman</b></a><br><sub>&#64;mervick</sub></td>
-<td align="right"><b>612</b></td>
+<td align="right"><b>611</b></td>
 <td align="right">243</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
@@ -403,14 +403,14 @@
 <tr>
 <td align="right">55</td>
 <td><a href="https://github.com/DavertMik"><img src="https://avatars.githubusercontent.com/u/220264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DavertMik"><b>Michael Bodnarchuk</b></a><br><sub>&#64;DavertMik</sub></td>
-<td align="right"><b>593</b></td>
+<td align="right"><b>595</b></td>
 <td align="right">161</td>
 <td><sub>Kyiv, Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/serhiy-storchaka"><img src="https://avatars.githubusercontent.com/u/3659035?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/serhiy-storchaka"><b>Serhiy Storchaka</b></a><br><sub>&#64;serhiy-storchaka</sub></td>
-<td align="right"><b>590</b></td>
+<td align="right"><b>589</b></td>
 <td align="right">25</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -640,16 +640,16 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/AChep"><img src="https://avatars.githubusercontent.com/u/990982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AChep"><b>Artem Chepurnyi</b></a><br><sub>&#64;AChep</sub></td>
-<td align="right"><b>412</b></td>
-<td align="right">82</td>
+<td><a href="https://github.com/UnkindPartition"><img src="https://avatars.githubusercontent.com/u/24844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UnkindPartition"><b>Roman Cheplyaka</b></a><br><sub>&#64;UnkindPartition</sub></td>
+<td align="right"><b>413</b></td>
+<td align="right">68</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>
 <td align="right">90</td>
-<td><a href="https://github.com/UnkindPartition"><img src="https://avatars.githubusercontent.com/u/24844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UnkindPartition"><b>Roman Cheplyaka</b></a><br><sub>&#64;UnkindPartition</sub></td>
+<td><a href="https://github.com/AChep"><img src="https://avatars.githubusercontent.com/u/990982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AChep"><b>Artem Chepurnyi</b></a><br><sub>&#64;AChep</sub></td>
 <td align="right"><b>412</b></td>
-<td align="right">68</td>
+<td align="right">82</td>
 <td><sub>Ukraine</sub></td>
 </tr>
 <tr>

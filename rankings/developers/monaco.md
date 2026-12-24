@@ -792,18 +792,18 @@
 | 158 | [Shigure42](https://github.com/Shigure42) <sub>&#64;Shigure42</sub> | **0** | 8 | <sub>Monaco</sub> |
 | 159 | [T-FL](https://github.com/tfusion666) <sub>&#64;tfusion666</sub> | **0** | 8 | <sub>Monaco</sub> |
 | 160 | [D2A](https://github.com/BenQ98) <sub>&#64;BenQ98</sub> | **0** | 7 | <sub>Monaco</sub> |
-| 161 | [Cocotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **0** | 7 | <sub>Monaco</sub> |
-| 162 | [LudoMC](https://github.com/LudoMC) <sub>&#64;LudoMC</sub> | **0** | 7 | <sub>Monaco</sub> |
-| 163 | [PierTho](https://github.com/PierreThoumsin) <sub>&#64;PierreThoumsin</sub> | **0** | 7 | <sub>Monaco</sub> |
-| 164 | [iran adair martinez diaz](https://github.com/Adair3) <sub>&#64;Adair3</sub> | **0** | 6 | <sub>monaco</sub> |
-| 165 | [heidarodorotea](https://github.com/heidarodorotea) <sub>&#64;heidarodorotea</sub> | **0** | 6 | <sub>Monaco (MC)</sub> |
-| 166 | [Kim Dachung](https://github.com/kiminmonaco) <sub>&#64;kiminmonaco</sub> | **0** | 6 | <sub>Monaco</sub> |
-| 167 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **0** | 6 | <sub>Monaco</sub> |
-| 168 | [Haru](https://github.com/0xharuwndr) <sub>&#64;0xharuwndr</sub> | **0** | 5 | <sub>Monte-Carlo, Monaco</sub> |
-| 169 | [Gilang Nikifot](https://github.com/GilangNkh) <sub>&#64;GilangNkh</sub> | **0** | 5 | <sub>Monaco</sub> |
-| 170 | [UNVS.com](https://github.com/UnvsCom) <sub>&#64;UnvsCom</sub> | **0** | 5 | <sub>Monaco</sub> |
-| 171 | [VINS](https://github.com/1marcantoine) <sub>&#64;1marcantoine</sub> | **0** | 4 | <sub>Monaco</sub> |
-| 172 | [Vitaliy](https://github.com/Aldaramine7) <sub>&#64;Aldaramine7</sub> | **0** | 4 | <sub>Monaco</sub> |
+| 161 | [LudoMC](https://github.com/LudoMC) <sub>&#64;LudoMC</sub> | **0** | 7 | <sub>Monaco</sub> |
+| 162 | [PierTho](https://github.com/PierreThoumsin) <sub>&#64;PierreThoumsin</sub> | **0** | 7 | <sub>Monaco</sub> |
+| 163 | [iran adair martinez diaz](https://github.com/Adair3) <sub>&#64;Adair3</sub> | **0** | 6 | <sub>monaco</sub> |
+| 164 | [heidarodorotea](https://github.com/heidarodorotea) <sub>&#64;heidarodorotea</sub> | **0** | 6 | <sub>Monaco (MC)</sub> |
+| 165 | [Kim Dachung](https://github.com/kiminmonaco) <sub>&#64;kiminmonaco</sub> | **0** | 6 | <sub>Monaco</sub> |
+| 166 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **0** | 6 | <sub>Monaco</sub> |
+| 167 | [Haru](https://github.com/0xharuwndr) <sub>&#64;0xharuwndr</sub> | **0** | 5 | <sub>Monte-Carlo, Monaco</sub> |
+| 168 | [Gilang Nikifot](https://github.com/GilangNkh) <sub>&#64;GilangNkh</sub> | **0** | 5 | <sub>Monaco</sub> |
+| 169 | [UNVS.com](https://github.com/UnvsCom) <sub>&#64;UnvsCom</sub> | **0** | 5 | <sub>Monaco</sub> |
+| 170 | [VINS](https://github.com/1marcantoine) <sub>&#64;1marcantoine</sub> | **0** | 4 | <sub>Monaco</sub> |
+| 171 | [Vitaliy](https://github.com/Aldaramine7) <sub>&#64;Aldaramine7</sub> | **0** | 4 | <sub>Monaco</sub> |
+| 172 | [Takotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **0** | 4 | <sub>Monaco</sub> |
 | 173 | [CRM Conseil](https://github.com/crmconseil) <sub>&#64;crmconseil</sub> | **0** | 4 | <sub>Monaco</sub> |
 | 174 | [Harmonyameta](https://github.com/HarmonyaDAO) <sub>&#64;HarmonyaDAO</sub> | **0** | 4 | <sub>Monaco, London</sub> |
 | 175 | [Herve Levy](https://github.com/HERVELEV) <sub>&#64;HERVELEV</sub> | **0** | 4 | <sub>Monaco</sub> |

@@ -215,6 +215,15 @@
 </tr>
 <tr>
 <td align="right">22</td>
+<td><a href="https://github.com/anlostyle"><img src="https://avatars.githubusercontent.com/u/94455009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anlostyle"><b>anlostyle</b></a><br><sub>&#64;anlostyle · 2 followers</sub></td>
+<td align="right"><b>138</b></td>
+<td align="right">86</td>
+<td align="right">32</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">23</td>
 <td><a href="https://github.com/Neikumata"><img src="https://avatars.githubusercontent.com/u/42230976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Neikumata"><b>yangyeqin</b></a><br><sub>&#64;Neikumata · 2 followers</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">93</td>
@@ -223,31 +232,22 @@
 <td align="right">5</td>
 </tr>
 <tr>
-<td align="right">23</td>
-<td><a href="https://github.com/anlostyle"><img src="https://avatars.githubusercontent.com/u/94455009?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anlostyle"><b>anlostyle</b></a><br><sub>&#64;anlostyle · 2 followers</sub></td>
-<td align="right"><b>118</b></td>
-<td align="right">74</td>
+<td align="right">24</td>
+<td><a href="https://github.com/phpoh"><img src="https://avatars.githubusercontent.com/u/64546661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phpoh"><b>phpoh</b></a><br><sub>&#64;phpoh · 20 followers</sub></td>
+<td align="right"><b>116</b></td>
+<td align="right">70</td>
 <td align="right">25</td>
 <td align="right">0</td>
-<td align="right">1</td>
+<td align="right">4</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/alvinkumar18"><img src="https://avatars.githubusercontent.com/u/180596260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alvinkumar18"><b>Alvin Kumar</b></a><br><sub>&#64;alvinkumar18 · 19 followers</sub></td>
 <td align="right"><b>113</b></td>
 <td align="right">104</td>
 <td align="right">8</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">25</td>
-<td><a href="https://github.com/phpoh"><img src="https://avatars.githubusercontent.com/u/64546661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/phpoh"><b>phpoh</b></a><br><sub>&#64;phpoh · 20 followers</sub></td>
-<td align="right"><b>113</b></td>
-<td align="right">68</td>
-<td align="right">25</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">26</td>
@@ -1253,9 +1253,9 @@
 | 5 | [Desmond Bale](https://github.com/kvtfala) <sub>&#64;kvtfala</sub> | **41** | #26 |
 | 6 | [Kunal Singh](https://github.com/kunz398) <sub>&#64;kunz398</sub> | **40** | #19 |
 | 7 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **33** | #2 |
-| 8 | [Boxser567](https://github.com/Boxser567) <sub>&#64;Boxser567</sub> | **31** | #73 |
-| 9 | [XiangYuChen](https://github.com/chen941503216) <sub>&#64;chen941503216</sub> | **27** | #27 |
-| 10 | [Business Hub Fiji](https://github.com/business-hub-fiji) <sub>&#64;business-hub-fiji</sub> | **26** | #38 |
+| 8 | [anlostyle](https://github.com/anlostyle) <sub>&#64;anlostyle</sub> | **32** | #22 |
+| 9 | [Boxser567](https://github.com/Boxser567) <sub>&#64;Boxser567</sub> | **31** | #73 |
+| 10 | [XiangYuChen](https://github.com/chen941503216) <sub>&#64;chen941503216</sub> | **27** | #27 |
 
 </details>
 
@@ -1285,7 +1285,7 @@
 | 6 | [Senitiki Rokocakau](https://github.com/senitiki) <sub>&#64;senitiki</sub> | **13** | #54 |
 | 7 | [Cooper](https://github.com/Amdeo) <sub>&#64;Amdeo</sub> | **6** | #1 |
 | 8 | [Colorlaris](https://github.com/Colorlaris) <sub>&#64;Colorlaris</sub> | **6** | #193 |
-| 9 | [yangyeqin](https://github.com/Neikumata) <sub>&#64;Neikumata</sub> | **5** | #22 |
+| 9 | [yangyeqin](https://github.com/Neikumata) <sub>&#64;Neikumata</sub> | **5** | #23 |
 | 10 | [Gin Group](https://github.com/xiamulo) <sub>&#64;xiamulo</sub> | **5** | #133 |
 
 </details>

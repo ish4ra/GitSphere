@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-24T21:26:17.458Z",
 "terms": {"count":66,"fingerprint":"66:9a0f41f1"},
-"termIndex": 21,
-"specIndex": 0,
-"active": {"term":"Midlands","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjk1MA==","page":20,"retrieved":950,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T18:33:38.601Z","stats":{"pages":19}},
+"termIndex": 23,
+"specIndex": 1,
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":313,"pages":254,"accounts":8351},
-"updatedAt": "2026-12-23T18:33:38.601Z"
+"stats": {"requests":319,"pages":260,"accounts":8496},
+"updatedAt": "2026-12-24T19:25:10.650Z"
 }
