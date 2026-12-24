@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
-<td><a href="https://github.com/benhoyt"><img src="https://avatars.githubusercontent.com/u/999033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benhoyt"><b>Ben Hoyt</b></a><br><sub>&#64;benhoyt</sub></td>
-<td align="right"><b>1,095</b></td>
-<td align="right">140</td>
-<td><sub>Christchurch, New Zealand</sub></td>
-</tr>
-<tr>
-<td align="right">19</td>
 <td><a href="https://github.com/curiouskiwi"><img src="https://avatars.githubusercontent.com/u/6343970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/curiouskiwi"><b>Brenda Anderson</b></a><br><sub>&#64;curiouskiwi</sub></td>
 <td align="right"><b>1,095</b></td>
 <td align="right">12</td>
 <td><sub>Masterton, New Zealand</sub></td>
+</tr>
+<tr>
+<td align="right">19</td>
+<td><a href="https://github.com/benhoyt"><img src="https://avatars.githubusercontent.com/u/999033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/benhoyt"><b>Ben Hoyt</b></a><br><sub>&#64;benhoyt</sub></td>
+<td align="right"><b>1,094</b></td>
+<td align="right">140</td>
+<td><sub>Christchurch, New Zealand</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -1051,14 +1051,14 @@
 | 409 | [James Yang](https://github.com/XiaoFaye) <sub>&#64;XiaoFaye</sub> | **80** | 16 | <sub>New Zealand</sub> |
 | 410 | [Dan Cervelli](https://github.com/dcervelli) <sub>&#64;dcervelli</sub> | **80** | 5 | <sub>New Zealand</sub> |
 | 411 | [Malcolm Fell](https://github.com/emarref) <sub>&#64;emarref</sub> | **80** | 0 | <sub>Auckland</sub> |
-| 412 | [Tim Haines](https://github.com/timhaines) <sub>&#64;timhaines</sub> | **79** | 102 | <sub>Wanaka, New Zealand</sub> |
-| 413 | [Blayne Chard](https://github.com/blacha) <sub>&#64;blacha</sub> | **79** | 88 | <sub>Wellington, New Zealand</sub> |
-| 414 | [Adam Jones](https://github.com/sideshow) <sub>&#64;sideshow</sub> | **79** | 43 | <sub>Wellington, New Zealand</sub> |
-| 415 | [Julian](https://github.com/saucecode) <sub>&#64;saucecode</sub> | **79** | 38 | <sub>New Zealand</sub> |
-| 416 | [Purvesh](https://github.com/indpurvesh) <sub>&#64;indpurvesh</sub> | **79** | 37 | <sub>Auckland, New Zealand</sub> |
-| 417 | [Jason Morton](https://github.com/JasonMortonNZ) <sub>&#64;JasonMortonNZ</sub> | **79** | 11 | <sub>New Zealand</sub> |
-| 418 | [Pete Nicholls](https://github.com/Aupajo) <sub>&#64;Aupajo</sub> | **78** | 129 | <sub>Christchurch, New Zealand</sub> |
-| 419 | [Satinder Grewal](https://github.com/satindergrewal) <sub>&#64;satindergrewal</sub> | **78** | 126 | <sub>New Zealand</sub> |
+| 412 | [Blayne Chard](https://github.com/blacha) <sub>&#64;blacha</sub> | **79** | 88 | <sub>Wellington, New Zealand</sub> |
+| 413 | [Adam Jones](https://github.com/sideshow) <sub>&#64;sideshow</sub> | **79** | 43 | <sub>Wellington, New Zealand</sub> |
+| 414 | [Julian](https://github.com/saucecode) <sub>&#64;saucecode</sub> | **79** | 38 | <sub>New Zealand</sub> |
+| 415 | [Purvesh](https://github.com/indpurvesh) <sub>&#64;indpurvesh</sub> | **79** | 37 | <sub>Auckland, New Zealand</sub> |
+| 416 | [Jason Morton](https://github.com/JasonMortonNZ) <sub>&#64;JasonMortonNZ</sub> | **79** | 11 | <sub>New Zealand</sub> |
+| 417 | [Pete Nicholls](https://github.com/Aupajo) <sub>&#64;Aupajo</sub> | **78** | 129 | <sub>Christchurch, New Zealand</sub> |
+| 418 | [Satinder Grewal](https://github.com/satindergrewal) <sub>&#64;satindergrewal</sub> | **78** | 126 | <sub>New Zealand</sub> |
+| 419 | [Tim Haines](https://github.com/timhaines) <sub>&#64;timhaines</sub> | **78** | 102 | <sub>Wanaka, New Zealand</sub> |
 | 420 | [Nakaoka Rei](https://github.com/NakaokaRei) <sub>&#64;NakaokaRei</sub> | **78** | 92 | <sub>Auckland, New Zealand</sub> |
 | 421 | [Akhil Wali](https://github.com/darth10) <sub>&#64;darth10</sub> | **78** | 90 | <sub>Wellington, New Zealand</sub> |
 | 422 | [Alex Korban](https://github.com/alexkorban) <sub>&#64;alexkorban</sub> | **78** | 56 | <sub>Wellington, New Zealand</sub> |

@@ -950,35 +950,35 @@
 | 114 | [Mady CAMARA](https://github.com/madymadesc) <sub>&#64;madymadesc</sub> | **35** | 30 | 4 | 0 | 0 |
 | 115 | [Ibrahima Fadiga](https://github.com/fadiga) <sub>&#64;fadiga</sub> | **34** | 34 | 0 | 0 | 0 |
 | 116 | [Abdoulaye](https://github.com/Abdoulaye-T) <sub>&#64;Abdoulaye-T</sub> | **34** | 26 | 6 | 0 | 0 |
-| 117 | [wdbs](https://github.com/wdbsw) <sub>&#64;wdbsw</sub> | **33** | 30 | 0 | 0 | 0 |
-| 118 | [Sekou Ouologuem](https://github.com/Sekououolo) <sub>&#64;Sekououolo</sub> | **33** | 28 | 0 | 0 | 0 |
-| 119 | [Stonedev](https://github.com/adouflaws) <sub>&#64;adouflaws</sub> | **33** | 27 | 0 | 0 | 0 |
-| 120 | [Madani Wagué](https://github.com/Nidawa1789) <sub>&#64;Nidawa1789</sub> | **32** | 31 | 0 | 0 | 0 |
-| 121 | [Aboubacar BANE](https://github.com/aboubacarbane) <sub>&#64;aboubacarbane</sub> | **32** | 26 | 3 | 0 | 0 |
-| 122 | [LexS](https://github.com/droxo-d) <sub>&#64;droxo-d</sub> | **32** | 26 | 0 | 0 | 0 |
-| 123 | [Bourama DEMBELE](https://github.com/Bourama250) <sub>&#64;Bourama250</sub> | **32** | 23 | 6 | 0 | 0 |
-| 124 | [Mohamed Diop](https://github.com/mohdiop) <sub>&#64;mohdiop</sub> | **31** | 29 | 0 | 0 | 0 |
-| 125 | [Mariam Kayantao](https://github.com/IvinoDev) <sub>&#64;IvinoDev</sub> | **31** | 25 | 0 | 0 | 0 |
-| 126 | [Abdrahamane Sarambounou](https://github.com/AbduRahmanS) <sub>&#64;AbduRahmanS</sub> | **29** | 17 | 4 | 0 | 4 |
-| 127 | [Sekou SIDIBE](https://github.com/SuperSheykh) <sub>&#64;SuperSheykh</sub> | **27** | 25 | 0 | 0 | 0 |
-| 128 | [Klaus-Rüdiger von und zu Dosendrück](https://github.com/Dazzog) <sub>&#64;Dazzog</sub> | **26** | 25 | 0 | 0 | 0 |
-| 129 | [Mr.tanjiro&#95;bah](https://github.com/Bah-traore) <sub>&#64;Bah-traore</sub> | **26** | 19 | 0 | 0 | 0 |
-| 130 | [abdoulaziz-data](https://github.com/aziz7321) <sub>&#64;aziz7321</sub> | **25** | 21 | 0 | 0 | 0 |
-| 131 | [Mohamed Nimaga](https://github.com/MohamedNimaga123) <sub>&#64;MohamedNimaga123</sub> | **25** | 20 | 0 | 0 | 0 |
-| 132 | [fantome](https://github.com/fantome2025) <sub>&#64;fantome2025</sub> | **25** | 1 | 0 | 0 | 21 |
-| 133 | [Kassim KÉÏTA](https://github.com/Peaplekeita) <sub>&#64;Peaplekeita</sub> | **24** | 15 | 3 | 0 | 0 |
+| 117 | [Sekou Ouologuem](https://github.com/Sekououolo) <sub>&#64;Sekououolo</sub> | **33** | 28 | 0 | 0 | 0 |
+| 118 | [Stonedev](https://github.com/adouflaws) <sub>&#64;adouflaws</sub> | **33** | 27 | 0 | 0 | 0 |
+| 119 | [Madani Wagué](https://github.com/Nidawa1789) <sub>&#64;Nidawa1789</sub> | **32** | 31 | 0 | 0 | 0 |
+| 120 | [Aboubacar BANE](https://github.com/aboubacarbane) <sub>&#64;aboubacarbane</sub> | **32** | 26 | 3 | 0 | 0 |
+| 121 | [LexS](https://github.com/droxo-d) <sub>&#64;droxo-d</sub> | **32** | 26 | 0 | 0 | 0 |
+| 122 | [Bourama DEMBELE](https://github.com/Bourama250) <sub>&#64;Bourama250</sub> | **32** | 23 | 6 | 0 | 0 |
+| 123 | [Mohamed Diop](https://github.com/mohdiop) <sub>&#64;mohdiop</sub> | **31** | 29 | 0 | 0 | 0 |
+| 124 | [Mariam Kayantao](https://github.com/IvinoDev) <sub>&#64;IvinoDev</sub> | **31** | 25 | 0 | 0 | 0 |
+| 125 | [Abdrahamane Sarambounou](https://github.com/AbduRahmanS) <sub>&#64;AbduRahmanS</sub> | **29** | 17 | 4 | 0 | 4 |
+| 126 | [Sekou SIDIBE](https://github.com/SuperSheykh) <sub>&#64;SuperSheykh</sub> | **27** | 25 | 0 | 0 | 0 |
+| 127 | [Klaus-Rüdiger von und zu Dosendrück](https://github.com/Dazzog) <sub>&#64;Dazzog</sub> | **26** | 25 | 0 | 0 | 0 |
+| 128 | [Mr.tanjiro&#95;bah](https://github.com/Bah-traore) <sub>&#64;Bah-traore</sub> | **26** | 19 | 0 | 0 | 0 |
+| 129 | [abdoulaziz-data](https://github.com/aziz7321) <sub>&#64;aziz7321</sub> | **25** | 21 | 0 | 0 | 0 |
+| 130 | [Mohamed Nimaga](https://github.com/MohamedNimaga123) <sub>&#64;MohamedNimaga123</sub> | **25** | 20 | 0 | 0 | 0 |
+| 131 | [fantome](https://github.com/fantome2025) <sub>&#64;fantome2025</sub> | **25** | 1 | 0 | 0 | 21 |
+| 132 | [Kassim KÉÏTA](https://github.com/Peaplekeita) <sub>&#64;Peaplekeita</sub> | **24** | 15 | 3 | 0 | 0 |
+| 133 | [wdbs](https://github.com/wdbsw) <sub>&#64;wdbsw</sub> | **23** | 22 | 0 | 0 | 0 |
 | 134 | [Ali Timbo](https://github.com/alitimbo) <sub>&#64;alitimbo</sub> | **23** | 21 | 0 | 0 | 0 |
 | 135 | [KalansoFac](https://github.com/KalansoFac) <sub>&#64;KalansoFac</sub> | **23** | 15 | 2 | 0 | 0 |
 | 136 | [Souleymane FOMBA](https://github.com/Overhaul2) <sub>&#64;Overhaul2</sub> | **23** | 11 | 6 | 0 | 0 |
 | 137 | [Abderhamane Traore](https://github.com/Abderhamane) <sub>&#64;Abderhamane</sub> | **22** | 21 | 0 | 0 | 0 |
 | 138 | [Jedéon COULIBALY](https://github.com/coulibajedeon-sys) <sub>&#64;coulibajedeon-sys</sub> | **22** | 18 | 0 | 0 | 0 |
-| 139 | [You Know Me!](https://github.com/OptimisticImpulse) <sub>&#64;OptimisticImpulse</sub> | **21** | 17 | 3 | 0 | 0 |
-| 140 | [Moussa0082](https://github.com/Moussa0082) <sub>&#64;Moussa0082</sub> | **21** | 16 | 0 | 0 | 0 |
-| 141 | [Alassane Diallo](https://github.com/Alassane-Diallo) <sub>&#64;Alassane-Diallo</sub> | **21** | 15 | 0 | 0 | 0 |
-| 142 | [bobmaiga](https://github.com/MIM223otaku) <sub>&#64;MIM223otaku</sub> | **20** | 17 | 0 | 0 | 0 |
-| 143 | [Aïssata TRAORE](https://github.com/Yaishaa) <sub>&#64;Yaishaa</sub> | **20** | 17 | 2 | 0 | 0 |
-| 144 | [Lamine Diarra](https://github.com/minato223) <sub>&#64;minato223</sub> | **19** | 15 | 0 | 0 | 0 |
-| 145 | [Blendgenious](https://github.com/user0000111222sey) <sub>&#64;user0000111222sey</sub> | **19** | 15 | 0 | 0 | 0 |
+| 139 | [Blendgenious](https://github.com/user0000111222sey) <sub>&#64;user0000111222sey</sub> | **22** | 17 | 0 | 0 | 0 |
+| 140 | [You Know Me!](https://github.com/OptimisticImpulse) <sub>&#64;OptimisticImpulse</sub> | **21** | 17 | 3 | 0 | 0 |
+| 141 | [Moussa0082](https://github.com/Moussa0082) <sub>&#64;Moussa0082</sub> | **21** | 16 | 0 | 0 | 0 |
+| 142 | [Alassane Diallo](https://github.com/Alassane-Diallo) <sub>&#64;Alassane-Diallo</sub> | **21** | 15 | 0 | 0 | 0 |
+| 143 | [bobmaiga](https://github.com/MIM223otaku) <sub>&#64;MIM223otaku</sub> | **20** | 17 | 0 | 0 | 0 |
+| 144 | [Aïssata TRAORE](https://github.com/Yaishaa) <sub>&#64;Yaishaa</sub> | **20** | 17 | 2 | 0 | 0 |
+| 145 | [Lamine Diarra](https://github.com/minato223) <sub>&#64;minato223</sub> | **19** | 15 | 0 | 0 | 0 |
 | 146 | [Abdoulaye Mahamadou Touré](https://github.com/abdoulaye1403) <sub>&#64;abdoulaye1403</sub> | **19** | 12 | 1 | 0 | 0 |
 | 147 | [Isby](https://github.com/isbydem9) <sub>&#64;isbydem9</sub> | **18** | 16 | 0 | 0 | 0 |
 | 148 | [tilio3x](https://github.com/tilio3x) <sub>&#64;tilio3x</sub> | **18** | 15 | 0 | 0 | 0 |
@@ -1271,7 +1271,7 @@
 | 🥉 | [Victor ZUGADI](https://github.com/bamatic) <sub>&#64;bamatic</sub> | **46** | #48 |
 | 4 | [Asuno](https://github.com/Asunoke) <sub>&#64;Asunoke</sub> | **41** | #6 |
 | 5 | [sed](https://github.com/sudoping01) <sub>&#64;sudoping01</sub> | **27** | #4 |
-| 6 | [fantome](https://github.com/fantome2025) <sub>&#64;fantome2025</sub> | **21** | #132 |
+| 6 | [fantome](https://github.com/fantome2025) <sub>&#64;fantome2025</sub> | **21** | #131 |
 | 7 | [tijjanismk](https://github.com/tijjanismk) <sub>&#64;tijjanismk</sub> | **19** | #7 |
 | 8 | [Sékou Dayifourou KEITA](https://github.com/Dayifour) <sub>&#64;Dayifour</sub> | **19** | #13 |
 | 9 | [Yattus](https://github.com/Yatt-us) <sub>&#64;Yatt-us</sub> | **18** | #41 |

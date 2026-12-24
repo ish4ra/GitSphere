@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 901</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 909</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -514,17 +514,17 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/ce0th"><img src="https://avatars.githubusercontent.com/u/45222492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ce0th"><b>Serik Serikbay</b></a><br><sub>&#64;ce0th</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">17</td>
-<td><sub>Almaty, Kazakhstan</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/temirlanZH"><img src="https://avatars.githubusercontent.com/u/86709653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/temirlanZH"><b>tima?!</b></a><br><sub>&#64;temirlanZH</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">86</td>
 <td><sub>Astana, Kazakhstan</sub></td>
+</tr>
+<tr>
+<td align="right">72</td>
+<td><a href="https://github.com/ce0th"><img src="https://avatars.githubusercontent.com/u/45222492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ce0th"><b>Serik Serikbay</b></a><br><sub>&#64;ce0th</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">17</td>
+<td><sub>Almaty, Kazakhstan</sub></td>
 </tr>
 <tr>
 <td align="right">73</td>
@@ -855,11 +855,11 @@
 | 221 | [Eric Joldasov](https://github.com/BratishkaErik) <sub>&#64;BratishkaErik</sub> | **38** | 25 | <sub>Almaty, Kazakhstan</sub> |
 | 222 | [Aroo Zhaubassar](https://github.com/azhaubassar) <sub>&#64;azhaubassar</sub> | **38** | 18 | <sub>Almaty, Kazakhstan</sub> |
 | 223 | [jkozlov](https://github.com/orionll) <sub>&#64;orionll</sub> | **38** | 14 | <sub>Almaty, Kazakhstan</sub> |
-| 224 | [Baurzhan Muftakhidinov](https://github.com/crayxt) <sub>&#64;crayxt</sub> | **37** | 38 | <sub>Astana, Kazakhstan</sub> |
-| 225 | [Serik Rakhmetov](https://github.com/sikoshi) <sub>&#64;sikoshi</sub> | **37** | 9 | <sub>Kazakhstan, Almaty</sub> |
-| 226 | [Rustam Garifulin](https://github.com/rustamgarifulin) <sub>&#64;rustamgarifulin</sub> | **37** | 8 | <sub>Almaty, Kazakhstan</sub> |
-| 227 | [dKosarevsky](https://github.com/dKosarevsky) <sub>&#64;dKosarevsky</sub> | **37** | 0 | <sub>Karaganda</sub> |
-| 228 | [Sanzhar Aubakirov](https://github.com/saubakirov) <sub>&#64;saubakirov</sub> | **36** | 51 | <sub>Kazakhstan</sub> |
+| 224 | [Sanzhar Aubakirov](https://github.com/saubakirov) <sub>&#64;saubakirov</sub> | **37** | 51 | <sub>Kazakhstan</sub> |
+| 225 | [Baurzhan Muftakhidinov](https://github.com/crayxt) <sub>&#64;crayxt</sub> | **37** | 38 | <sub>Astana, Kazakhstan</sub> |
+| 226 | [Serik Rakhmetov](https://github.com/sikoshi) <sub>&#64;sikoshi</sub> | **37** | 9 | <sub>Kazakhstan, Almaty</sub> |
+| 227 | [Rustam Garifulin](https://github.com/rustamgarifulin) <sub>&#64;rustamgarifulin</sub> | **37** | 8 | <sub>Almaty, Kazakhstan</sub> |
+| 228 | [dKosarevsky](https://github.com/dKosarevsky) <sub>&#64;dKosarevsky</sub> | **37** | 0 | <sub>Karaganda</sub> |
 | 229 | [Alikhan Shorin](https://github.com/5kif4a) <sub>&#64;5kif4a</sub> | **36** | 45 | <sub>Kazakhstan</sub> |
 | 230 | [Adema Yergara](https://github.com/Ademaove) <sub>&#64;Ademaove</sub> | **36** | 36 | <sub>Nur-Sultan, Kazakhstan</sub> |
 | 231 | [Alexanderius](https://github.com/i4004) <sub>&#64;i4004</sub> | **36** | 28 | <sub>Almaty, Kazakhstan</sub> |

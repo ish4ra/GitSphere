@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 909</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 914</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1056,8 +1056,8 @@
 | 414 | [Jirehel](https://github.com/Jirehel) <sub>&#64;Jirehel</sub> | **6** | 13 | <sub>Kinshasa</sub> |
 | 415 | [Joel Mabemi Matisa](https://github.com/joelmatisa) <sub>&#64;joelmatisa</sub> | **6** | 12 | <sub>Kinshasa</sub> |
 | 416 | [Joseph Ngyamba](https://github.com/JosephNgyamba) <sub>&#64;JosephNgyamba</sub> | **6** | 12 | <sub>Kinshasa</sub> |
-| 417 | [Kalala Nzaji](https://github.com/louis370) <sub>&#64;louis370</sub> | **6** | 10 | <sub>DR Congo</sub> |
-| 418 | [SeLtsam](https://github.com/AnonymousUser007-Human) <sub>&#64;AnonymousUser007-Human</sub> | **6** | 9 | <sub>Congo Kinshasa</sub> |
+| 417 | [SeLtsam](https://github.com/AnonymousUser007-Human) <sub>&#64;AnonymousUser007-Human</sub> | **6** | 9 | <sub>Congo Kinshasa</sub> |
+| 418 | [Kalala Nzaji](https://github.com/louis370) <sub>&#64;louis370</sub> | **6** | 9 | <sub>DR Congo</sub> |
 | 419 | [Rodrigue Basekunani](https://github.com/M3taroid) <sub>&#64;M3taroid</sub> | **6** | 9 | <sub>Kinshasa</sub> |
 | 420 | [Meda Mondonga](https://github.com/medamondonga) <sub>&#64;medamondonga</sub> | **6** | 8 | <sub>Kinshasa , DRC</sub> |
 | 421 | [Win.nk](https://github.com/Vedie) <sub>&#64;Vedie</sub> | **6** | 8 | <sub>Kinshasa</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,988 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 86 of 112 in round 1.
+- **Location discovery:** term 89 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 702</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 707</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -150,17 +150,17 @@
 </tr>
 <tr>
 <td align="right">19</td>
+<td><a href="https://github.com/5ekastanx"><img src="https://avatars.githubusercontent.com/u/177409030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5ekastanx"><b>bekastan</b></a><br><sub>&#64;5ekastanx</sub></td>
+<td align="right"><b>105</b></td>
+<td align="right">61</td>
+<td><sub>Osh &#124; Kyrgyzstan</sub></td>
+</tr>
+<tr>
+<td align="right">20</td>
 <td><a href="https://github.com/bashu"><img src="https://avatars.githubusercontent.com/u/144783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bashu"><b>Basil Sh.</b></a><br><sub>&#64;bashu</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">80</td>
 <td><sub>Bishkek, Kyrgyzstan</sub></td>
-</tr>
-<tr>
-<td align="right">20</td>
-<td><a href="https://github.com/5ekastanx"><img src="https://avatars.githubusercontent.com/u/177409030?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/5ekastanx"><b>bekastan</b></a><br><sub>&#64;5ekastanx</sub></td>
-<td align="right"><b>104</b></td>
-<td align="right">61</td>
-<td><sub>Osh &#124; Kyrgyzstan</sub></td>
 </tr>
 <tr>
 <td align="right">21</td>
@@ -1550,9 +1550,9 @@
 | 892 | [Айжан Нуркамилова](https://github.com/Nurkamilovaaizhan) <sub>&#64;Nurkamilovaaizhan</sub> | **6** | 20 | <sub>Bishkek</sub> |
 | 893 | [Samatov Sanjar](https://github.com/sanjar003) <sub>&#64;sanjar003</sub> | **6** | 20 | <sub>Bishkek Kyrgyzstan</sub> |
 | 894 | [Айдин Укиев](https://github.com/sweetkurut) <sub>&#64;sweetkurut</sub> | **6** | 20 | <sub>Kyrgyzstan, Bishkek</sub> |
-| 895 | [Vladislav](https://github.com/UzVPD) <sub>&#64;UzVPD</sub> | **6** | 20 | <sub>Kyrgyzstan</sub> |
-| 896 | [Нурдөөлөт](https://github.com/Rysbaevich) <sub>&#64;Rysbaevich</sub> | **6** | 19 | <sub>Bishkek, Kyrgyzstan</sub> |
-| 897 | [Tilek](https://github.com/Tilek-234l) <sub>&#64;Tilek-234l</sub> | **6** | 19 | <sub>Kyrgyzstan</sub> |
+| 895 | [Tilek](https://github.com/Tilek-234l) <sub>&#64;Tilek-234l</sub> | **6** | 20 | <sub>Kyrgyzstan</sub> |
+| 896 | [Vladislav](https://github.com/UzVPD) <sub>&#64;UzVPD</sub> | **6** | 20 | <sub>Kyrgyzstan</sub> |
+| 897 | [Нурдөөлөт](https://github.com/Rysbaevich) <sub>&#64;Rysbaevich</sub> | **6** | 19 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 898 | [Daniyar](https://github.com/aeSYNK) <sub>&#64;aeSYNK</sub> | **6** | 18 | <sub>Kyrgyzstan/Bishkek</sub> |
 | 899 | [Aiganysh](https://github.com/Aika-8) <sub>&#64;Aika-8</sub> | **6** | 18 | <sub>Кыргызстан</sub> |
 | 900 | [IsaMail](https://github.com/IsaMail1208) <sub>&#64;IsaMail1208</sub> | **6** | 18 | <sub>Bishkek, Kyrgyzstan</sub> |

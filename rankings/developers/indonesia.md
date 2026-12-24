@@ -798,8 +798,8 @@
 | 164 | [Ahmad Kholid](https://github.com/Kholid060) <sub>&#64;Kholid060</sub> | **419** | 35 | <sub>Indonesia</sub> |
 | 165 | [Antony Budianto](https://github.com/antonybudianto) <sub>&#64;antonybudianto</sub> | **415** | 175 | <sub>Indonesia</sub> |
 | 166 | [W Kristianto](https://github.com/Kristories) <sub>&#64;Kristories</sub> | **414** | 63 | <sub>Jakarta, Indonesia</sub> |
-| 167 | [Esa Firman](https://github.com/esafirm) <sub>&#64;esafirm</sub> | **412** | 230 | <sub>Bandung, Indonesia</sub> |
-| 168 | [M Gilang Januar](https://github.com/mgilangjanuar) <sub>&#64;mgilangjanuar</sub> | **412** | 111 | <sub>Indonesia</sub> |
+| 167 | [M Gilang Januar](https://github.com/mgilangjanuar) <sub>&#64;mgilangjanuar</sub> | **413** | 111 | <sub>Indonesia</sub> |
+| 168 | [Esa Firman](https://github.com/esafirm) <sub>&#64;esafirm</sub> | **412** | 230 | <sub>Bandung, Indonesia</sub> |
 | 169 | [Heryoka Kurniawan](https://github.com/heryyy) <sub>&#64;heryyy</sub> | **412** | 88 | <sub>Bandung</sub> |
 | 170 | [Runa Inoue Anderson](https://github.com/Runa-Chin) <sub>&#64;Runa-Chin</sub> | **412** | 26 | <sub>Bandung, Indonesia</sub> |
 | 171 | [Setia Budi](https://github.com/boedybios) <sub>&#64;boedybios</sub> | **409** | 42 | <sub>Indonesia</sub> |

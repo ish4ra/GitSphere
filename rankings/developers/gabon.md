@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/Roger-237"><img src="https://avatars.githubusercontent.com/u/142027924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roger-237"><b>Roger-241</b></a><br><sub>&#64;Roger-237</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Gabon</sub></td>
 </tr>
 <tr>
@@ -778,7 +778,7 @@
 | 144 | [Alexandre Kaze](https://github.com/zekaze) <sub>&#64;zekaze</sub> | **1** | 17 | <sub>Libreville, Gabon</sub> |
 | 145 | [MBORI BRANDON](https://github.com/Edenchris10) <sub>&#64;Edenchris10</sub> | **1** | 15 | <sub>Libreville-Gabon</sub> |
 | 146 | [Akebayeri - Ovoundaga](https://github.com/akebayeri) <sub>&#64;akebayeri</sub> | **1** | 13 | <sub>Libreville Gabon</sub> |
-| 147 | [Rolly Obiang Mba](https://github.com/RollyObiang) <sub>&#64;RollyObiang</sub> | **1** | 10 | <sub>Libreville, Gabon</sub> |
+| 147 | [Rolly Obiang Mba](https://github.com/RollyObiang) <sub>&#64;RollyObiang</sub> | **1** | 12 | <sub>Libreville, Gabon</sub> |
 | 148 | [Daniel jonathan ANDJ](https://github.com/ANDJsmithyboy) <sub>&#64;ANDJsmithyboy</sub> | **1** | 9 | <sub>Gabon</sub> |
 | 149 | [Simon Codeur](https://github.com/LSimono) <sub>&#64;LSimono</sub> | **1** | 9 | <sub>Gabon, Libreville</sub> |
 | 150 | [²](https://github.com/Tritonlink) <sub>&#64;Tritonlink</sub> | **1** | 9 | <sub>Gabon, Libreville</sub> |

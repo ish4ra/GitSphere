@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 880</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/tanzania.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tanzania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
+<td><img src="https://github.com/wickerlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wickerlabs/maintenance"><b>wickerlabs/maintenance</b></a><br><sub>A simple maintenance page in a simple docker image.</sub></td>
+<td align="right"><b>95</b></td>
+<td align="right">30</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">46</td>
 <td><img src="https://github.com/ApimorLabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ApimorLabs/Reluct"><b>ApimorLabs/Reluct</b></a><br><sub>Digital Wellbeing and Productivity Manager</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">12</td>
 <td>Kotlin</td>
-</tr>
-<tr>
-<td align="right">46</td>
-<td><img src="https://github.com/wickerlabs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wickerlabs/maintenance"><b>wickerlabs/maintenance</b></a><br><sub>A simple maintenance page in a simple docker image.</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">30</td>
-<td>HTML</td>
 </tr>
 <tr>
 <td align="right">47</td>
@@ -736,9 +736,9 @@
 | Python | 26 | ███████▊ | 3.9k | #7 <a href="https://github.com/yezyilomo/django-restql">yezyilomo/django-restql</a> |
 | Go | 13 | ███▉ | 5.9k | #2 <a href="https://github.com/gernest/utron">gernest/utron</a> |
 | Java | 6 | █▊ | 344 | #34 <a href="https://github.com/NASA-AMMOS/plandev">NASA-AMMOS/plandev</a> |
-| Kotlin | 4 | █▏ | 306 | #45 <a href="https://github.com/ApimorLabs/Reluct">ApimorLabs/Reluct</a> |
+| Kotlin | 4 | █▏ | 306 | #46 <a href="https://github.com/ApimorLabs/Reluct">ApimorLabs/Reluct</a> |
 | PHP | 3 | ▉ | 667 | #9 <a href="https://github.com/ringlesoft/laravel-process-approval">ringlesoft/laravel-process-approval</a> |
-| HTML | 3 | ▉ | 348 | #23 <a href="https://github.com/cybermsouth-oss/nova-tv-config">cybermsouth-oss/nova-tv-config</a> |
+| HTML | 3 | ▉ | 349 | #23 <a href="https://github.com/cybermsouth-oss/nova-tv-config">cybermsouth-oss/nova-tv-config</a> |
 | No language detected | 2 | ▋ | 1.0k | #6 <a href="https://github.com/spidersuite/SpiderSuite">spidersuite/SpiderSuite</a> |
 | C | 2 | ▋ | 641 | #8 <a href="https://github.com/3nock/OTE">3nock/OTE</a> |
 | MQL5 | 2 | ▋ | 391 | #17 <a href="https://github.com/MegaJoctan/ML5">MegaJoctan/ML5</a> |

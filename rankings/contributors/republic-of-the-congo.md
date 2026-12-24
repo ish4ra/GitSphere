@@ -935,8 +935,8 @@
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
 | 101 | [David Jonathan Bienvenu MOUKOURI](https://github.com/CG242) <sub>&#64;CG242</sub> | **84** | 77 | 2 | 0 | 0 |
-| 102 | [Justany ITOUA](https://github.com/Justany) <sub>&#64;Justany</sub> | **84** | 50 | 0 | 0 | 1 |
-| 103 | [&#64;zenmt63](https://github.com/mtoumamt63-hue) <sub>&#64;mtoumamt63-hue</sub> | **83** | 65 | 4 | 6 | 0 |
+| 102 | [&#64;zenmt63](https://github.com/mtoumamt63-hue) <sub>&#64;mtoumamt63-hue</sub> | **83** | 65 | 4 | 6 | 0 |
+| 103 | [Justany ITOUA](https://github.com/Justany) <sub>&#64;Justany</sub> | **83** | 50 | 0 | 0 | 1 |
 | 104 | [NAWESSI I.A STUDIO](https://github.com/Ridel-Black) <sub>&#64;Ridel-Black</sub> | **80** | 77 | 0 | 0 | 0 |
 | 105 | [LNK structures](https://github.com/lnkstructures) <sub>&#64;lnkstructures</sub> | **79** | 74 | 0 | 0 | 0 |
 | 106 | [KOSTA gabriel](https://github.com/Kostalaroche1) <sub>&#64;Kostalaroche1</sub> | **79** | 73 | 0 | 0 | 0 |
@@ -984,11 +984,11 @@
 | 148 | [Divin BADIDI](https://github.com/badidi-divin) <sub>&#64;badidi-divin</sub> | **48** | 35 | 0 | 0 | 0 |
 | 149 | [Harvey Mateleka Kwadje](https://github.com/harveyMateleka) <sub>&#64;harveyMateleka</sub> | **47** | 44 | 0 | 0 | 0 |
 | 150 | [Promy De Valeur Idzala](https://github.com/promydvi) <sub>&#64;promydvi</sub> | **46** | 45 | 0 | 0 | 0 |
-| 151 | [Socrate Mwamba Kasongo](https://github.com/SocrateEdgard) <sub>&#64;SocrateEdgard</sub> | **45** | 38 | 0 | 0 | 0 |
-| 152 | [&gt; merdi](https://github.com/dimer09) <sub>&#64;dimer09</sub> | **44** | 38 | 2 | 0 | 0 |
-| 153 | [Icksan](https://github.com/RzigSmith) <sub>&#64;RzigSmith</sub> | **44** | 31 | 0 | 0 | 1 |
-| 154 | [milandouceleste](https://github.com/milandouTFOW) <sub>&#64;milandouTFOW</sub> | **44** | 28 | 4 | 1 | 0 |
-| 155 | [KABONGO ILUNGA JENOVIC](https://github.com/JenovicKabongo) <sub>&#64;JenovicKabongo</sub> | **43** | 39 | 0 | 0 | 0 |
+| 151 | [KABONGO ILUNGA JENOVIC](https://github.com/JenovicKabongo) <sub>&#64;JenovicKabongo</sub> | **45** | 39 | 0 | 0 | 0 |
+| 152 | [Socrate Mwamba Kasongo](https://github.com/SocrateEdgard) <sub>&#64;SocrateEdgard</sub> | **45** | 38 | 0 | 0 | 0 |
+| 153 | [&gt; merdi](https://github.com/dimer09) <sub>&#64;dimer09</sub> | **44** | 38 | 2 | 0 | 0 |
+| 154 | [Icksan](https://github.com/RzigSmith) <sub>&#64;RzigSmith</sub> | **44** | 31 | 0 | 0 | 1 |
+| 155 | [milandouceleste](https://github.com/milandouTFOW) <sub>&#64;milandouTFOW</sub> | **44** | 28 | 4 | 1 | 0 |
 | 156 | [Coeurcy](https://github.com/yota-E363) <sub>&#64;yota-E363</sub> | **43** | 27 | 10 | 0 | 0 |
 | 157 | [Pierre MFOUNDOU](https://github.com/petenet001) <sub>&#64;petenet001</sub> | **42** | 37 | 2 | 0 | 0 |
 | 158 | [Kashemwa Joël](https://github.com/Kashemwa) <sub>&#64;Kashemwa</sub> | **42** | 37 | 3 | 0 | 0 |
@@ -1009,9 +1009,9 @@
 | 173 | [Israel Mabanza](https://github.com/IsraelMabanza) <sub>&#64;IsraelMabanza</sub> | **36** | 31 | 2 | 1 | 1 |
 | 174 | [Glory williams](https://github.com/Morphywilliams) <sub>&#64;Morphywilliams</sub> | **35** | 34 | 0 | 0 | 0 |
 | 175 | [ONDZIE MOUABA Jérémie Berti](https://github.com/jeremiesantiagoondzie-web) <sub>&#64;jeremiesantiagoondzie-web</sub> | **35** | 29 | 1 | 0 | 0 |
-| 176 | [MASIMANGO DUNIA JEPHTE](https://github.com/Dunia6) <sub>&#64;Dunia6</sub> | **34** | 31 | 0 | 0 | 0 |
-| 177 | [Anthony Dorian](https://github.com/Codeur-Omniscient) <sub>&#64;Codeur-Omniscient</sub> | **34** | 27 | 1 | 0 | 0 |
-| 178 | [Jxsé](https://github.com/jxsey19) <sub>&#64;jxsey19</sub> | **34** | 25 | 0 | 0 | 0 |
+| 176 | [Jxsé](https://github.com/jxsey19) <sub>&#64;jxsey19</sub> | **35** | 26 | 0 | 0 | 0 |
+| 177 | [MASIMANGO DUNIA JEPHTE](https://github.com/Dunia6) <sub>&#64;Dunia6</sub> | **34** | 31 | 0 | 0 | 0 |
+| 178 | [Anthony Dorian](https://github.com/Codeur-Omniscient) <sub>&#64;Codeur-Omniscient</sub> | **34** | 27 | 1 | 0 | 0 |
 | 179 | [gyll Dev.by SmartDev](https://github.com/gyllmagnoungou-netizen) <sub>&#64;gyllmagnoungou-netizen</sub> | **34** | 25 | 1 | 0 | 0 |
 | 180 | [Merite](https://github.com/Merite15) <sub>&#64;Merite15</sub> | **33** | 31 | 0 | 0 | 1 |
 | 181 | [Helan Hulurich Bazebimio](https://github.com/HelRich-98) <sub>&#64;HelRich-98</sub> | **33** | 28 | 0 | 0 | 0 |

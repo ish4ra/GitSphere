@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 840</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 846</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -528,24 +528,24 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/MakaBezhuashvili"><img src="https://avatars.githubusercontent.com/u/115368313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MakaBezhuashvili"><b>Maka</b></a><br><sub>&#64;MakaBezhuashvili</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">6</td>
-<td><sub>Telavi, Georgia</sub></td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/nodech"><img src="https://avatars.githubusercontent.com/u/1651122?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nodech"><b>Nodar Chkuaselidze</b></a><br><sub>&#64;nodech</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">188</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">74</td>
 <td><a href="https://github.com/giomke"><img src="https://avatars.githubusercontent.com/u/19889044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giomke"><b>Giorgi Mkervalishvili</b></a><br><sub>&#64;giomke</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">52</td>
 <td><sub>Georgia, Tbilisi</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
+<td><a href="https://github.com/MakaBezhuashvili"><img src="https://avatars.githubusercontent.com/u/115368313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MakaBezhuashvili"><b>Maka</b></a><br><sub>&#64;MakaBezhuashvili</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">6</td>
+<td><sub>Telavi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">76</td>

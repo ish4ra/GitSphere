@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 581</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 582</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/mohsenk"><img src="https://avatars.githubusercontent.com/u/1856478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mohsenk"><b>Mohsen K</b></a><br><sub>&#64;mohsenk</sub></td>
-<td align="right"><b>104</b></td>
+<td align="right"><b>106</b></td>
 <td align="right">14</td>
 <td><sub>Alps</sub></td>
 </tr>
@@ -1472,13 +1472,13 @@
 | 814 | [Arian Hendricks](https://github.com/deqyd) <sub>&#64;deqyd</sub> | **0** | 19 | <sub>Jamaica</sub> |
 | 815 | [LoganDH](https://github.com/LoganDH) <sub>&#64;LoganDH</sub> | **0** | 19 | <sub>Kingston, Jamaica</sub> |
 | 816 | [Malik Bennett](https://github.com/malikbennett) <sub>&#64;malikbennett</sub> | **0** | 19 | <sub>Jamaica</sub> |
-| 817 | [David Jones](https://github.com/Alu6hel) <sub>&#64;Alu6hel</sub> | **0** | 18 | <sub>Jamaica</sub> |
-| 818 | [Jevon Forrest](https://github.com/Arcanamus) <sub>&#64;Arcanamus</sub> | **0** | 18 | <sub>Jamaica</sub> |
-| 819 | [Divia Dennis](https://github.com/DivDennis) <sub>&#64;DivDennis</sub> | **0** | 18 | <sub>Jamaica</sub> |
-| 820 | [Jev](https://github.com/Jev-Smith) <sub>&#64;Jev-Smith</sub> | **0** | 18 | <sub>Jamaica</sub> |
-| 821 | [Jámin Johnson](https://github.com/jojo6550) <sub>&#64;jojo6550</sub> | **0** | 18 | <sub>Mandeville, Manchester, Jamaica</sub> |
-| 822 | [Kharief Marson](https://github.com/kharief) <sub>&#64;kharief</sub> | **0** | 18 | <sub>Kingston, Jamaica</sub> |
-| 823 | [Perry Deego](https://github.com/PerryDeego) <sub>&#64;PerryDeego</sub> | **0** | 18 | <sub>Jamaica</sub> |
+| 817 | [Perry Deego](https://github.com/PerryDeego) <sub>&#64;PerryDeego</sub> | **0** | 19 | <sub>Jamaica</sub> |
+| 818 | [David Jones](https://github.com/Alu6hel) <sub>&#64;Alu6hel</sub> | **0** | 18 | <sub>Jamaica</sub> |
+| 819 | [Jevon Forrest](https://github.com/Arcanamus) <sub>&#64;Arcanamus</sub> | **0** | 18 | <sub>Jamaica</sub> |
+| 820 | [Divia Dennis](https://github.com/DivDennis) <sub>&#64;DivDennis</sub> | **0** | 18 | <sub>Jamaica</sub> |
+| 821 | [Jev](https://github.com/Jev-Smith) <sub>&#64;Jev-Smith</sub> | **0** | 18 | <sub>Jamaica</sub> |
+| 822 | [Jámin Johnson](https://github.com/jojo6550) <sub>&#64;jojo6550</sub> | **0** | 18 | <sub>Mandeville, Manchester, Jamaica</sub> |
+| 823 | [Kharief Marson](https://github.com/kharief) <sub>&#64;kharief</sub> | **0** | 18 | <sub>Kingston, Jamaica</sub> |
 | 824 | [Kareem Campbell](https://github.com/1reemy) <sub>&#64;1reemy</sub> | **0** | 17 | <sub>Jamaica</sub> |
 | 825 | [Jared Walker](https://github.com/jarjarwalker) <sub>&#64;jarjarwalker</sub> | **0** | 17 | <sub>Kingston, Jamaica</sub> |
 | 826 | [Ricardo Gaynor](https://github.com/ricardogaynor876) <sub>&#64;ricardogaynor876</sub> | **0** | 17 | <sub>&#64; hope road tavern Kingston Jam…</sub> |

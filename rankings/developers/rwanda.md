@@ -791,14 +791,14 @@
 | 157 | [Mugisha chrispin](https://github.com/Mchiir) <sub>&#64;Mchiir</sub> | **64** | 47 | <sub>Kigali, Rwanda</sub> |
 | 158 | [zachee ishimwe](https://github.com/ishimwezachee) <sub>&#64;ishimwezachee</sub> | **63** | 121 | <sub>Kigali,Rwanda</sub> |
 | 159 | [Ansima Elvis](https://github.com/ElvisAns) <sub>&#64;ElvisAns</sub> | **63** | 95 | <sub>Kigali</sub> |
-| 160 | [Cishahayo Songa Achille](https://github.com/songa1) <sub>&#64;songa1</sub> | **63** | 91 | <sub>Kigali, rwanda</sub> |
-| 161 | [Aime Brues](https://github.com/SHYAKA-Aime) <sub>&#64;SHYAKA-Aime</sub> | **63** | 85 | <sub>RWANDA</sub> |
-| 162 | [Rugwiro Valentin](https://github.com/rugwirobaker) <sub>&#64;rugwirobaker</sub> | **63** | 84 | <sub>Kigali, Rwanda</sub> |
-| 163 | [Theophile](https://github.com/Theophile-Kango) <sub>&#64;Theophile-Kango</sub> | **63** | 62 | <sub>Rwanda</sub> |
-| 164 | [MUGISHA Pascal](https://github.com/MUGISHA-Pascal) <sub>&#64;MUGISHA-Pascal</sub> | **63** | 32 | <sub>Kigali, Rwanda</sub> |
-| 165 | [GYSSAGARA Prince](https://github.com/gyssa-prince) <sub>&#64;gyssa-prince</sub> | **63** | 29 | <sub>Kigali, Rwanda</sub> |
-| 166 | [Rukundo Eric](https://github.com/rukundoeric) <sub>&#64;rukundoeric</sub> | **62** | 121 | <sub>Rwanda</sub> |
-| 167 | [NTWALI Heritier](https://github.com/NtwaliHeritier) <sub>&#64;NtwaliHeritier</sub> | **62** | 91 | <sub>Rwanda</sub> |
+| 160 | [NTWALI Heritier](https://github.com/NtwaliHeritier) <sub>&#64;NtwaliHeritier</sub> | **63** | 91 | <sub>Rwanda</sub> |
+| 161 | [Cishahayo Songa Achille](https://github.com/songa1) <sub>&#64;songa1</sub> | **63** | 91 | <sub>Kigali, rwanda</sub> |
+| 162 | [Aime Brues](https://github.com/SHYAKA-Aime) <sub>&#64;SHYAKA-Aime</sub> | **63** | 85 | <sub>RWANDA</sub> |
+| 163 | [Rugwiro Valentin](https://github.com/rugwirobaker) <sub>&#64;rugwirobaker</sub> | **63** | 84 | <sub>Kigali, Rwanda</sub> |
+| 164 | [Theophile](https://github.com/Theophile-Kango) <sub>&#64;Theophile-Kango</sub> | **63** | 62 | <sub>Rwanda</sub> |
+| 165 | [MUGISHA Pascal](https://github.com/MUGISHA-Pascal) <sub>&#64;MUGISHA-Pascal</sub> | **63** | 32 | <sub>Kigali, Rwanda</sub> |
+| 166 | [GYSSAGARA Prince](https://github.com/gyssa-prince) <sub>&#64;gyssa-prince</sub> | **63** | 29 | <sub>Kigali, Rwanda</sub> |
+| 167 | [Rukundo Eric](https://github.com/rukundoeric) <sub>&#64;rukundoeric</sub> | **62** | 121 | <sub>Rwanda</sub> |
 | 168 | [VALENTIN](https://github.com/val-dio) <sub>&#64;val-dio</sub> | **62** | 14 | <sub>KIGALI</sub> |
 | 169 | [zinilla-uwimpuhwe](https://github.com/nasiira) <sub>&#64;nasiira</sub> | **62** | 6 | <sub>kigali</sub> |
 | 170 | [Ivad Yves HABIMANA](https://github.com/Yvad60) <sub>&#64;Yvad60</sub> | **61** | 94 | <sub>Kigali, Rwanda</sub> |

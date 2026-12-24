@@ -992,13 +992,13 @@
 | 156 | [BrainWise](https://github.com/BrainWise) <sub>&#64;BrainWise</sub> | **15** | 13 | 0 | 0 | 0 |
 | 157 | [Christian Emenike](https://github.com/mysterioux) <sub>&#64;mysterioux</sub> | **15** | 12 | 0 | 0 | 0 |
 | 158 | [Darius Youconto Taye](https://github.com/Darius-dev998) <sub>&#64;Darius-dev998</sub> | **15** | 12 | 0 | 0 | 0 |
-| 159 | [Tom N. Nyenneh](https://github.com/nyenneh) <sub>&#64;nyenneh</sub> | **15** | 10 | 0 | 0 | 0 |
-| 160 | [Harrison Freeman](https://github.com/HarrisonLib) <sub>&#64;HarrisonLib</sub> | **15** | 0 | 0 | 0 | 0 |
-| 161 | [GKDWS](https://github.com/DWS2809) <sub>&#64;DWS2809</sub> | **14** | 14 | 0 | 0 | 0 |
-| 162 | [Roman Yeboah](https://github.com/princeyeaboah) <sub>&#64;princeyeaboah</sub> | **14** | 13 | 0 | 0 | 0 |
-| 163 | [Augustus Wrobeh Jr.](https://github.com/augustuswrobeh75-sys) <sub>&#64;augustuswrobeh75-sys</sub> | **14** | 12 | 0 | 0 | 0 |
-| 164 | [Aaron Morris Devine](https://github.com/Aaron517162) <sub>&#64;Aaron517162</sub> | **14** | 11 | 0 | 0 | 0 |
-| 165 | [Eric A. Beyslow](https://github.com/Beyslow) <sub>&#64;Beyslow</sub> | **14** | 10 | 0 | 0 | 0 |
+| 159 | [Eric A. Beyslow](https://github.com/Beyslow) <sub>&#64;Beyslow</sub> | **15** | 11 | 0 | 0 | 0 |
+| 160 | [Tom N. Nyenneh](https://github.com/nyenneh) <sub>&#64;nyenneh</sub> | **15** | 10 | 0 | 0 | 0 |
+| 161 | [Harrison Freeman](https://github.com/HarrisonLib) <sub>&#64;HarrisonLib</sub> | **15** | 0 | 0 | 0 | 0 |
+| 162 | [GKDWS](https://github.com/DWS2809) <sub>&#64;DWS2809</sub> | **14** | 14 | 0 | 0 | 0 |
+| 163 | [Roman Yeboah](https://github.com/princeyeaboah) <sub>&#64;princeyeaboah</sub> | **14** | 13 | 0 | 0 | 0 |
+| 164 | [Augustus Wrobeh Jr.](https://github.com/augustuswrobeh75-sys) <sub>&#64;augustuswrobeh75-sys</sub> | **14** | 12 | 0 | 0 | 0 |
+| 165 | [Aaron Morris Devine](https://github.com/Aaron517162) <sub>&#64;Aaron517162</sub> | **14** | 11 | 0 | 0 | 0 |
 | 166 | [Angela Diahkah](https://github.com/angeladiahkah9-prog) <sub>&#64;angeladiahkah9-prog</sub> | **14** | 9 | 2 | 0 | 0 |
 | 167 | [OBED A. DOLO, JR](https://github.com/DOLOJROBED) <sub>&#64;DOLOJROBED</sub> | **13** | 11 | 0 | 0 | 0 |
 | 168 | [Jamel Acquah](https://github.com/acquahSon) <sub>&#64;acquahSon</sub> | **13** | 10 | 0 | 0 | 0 |

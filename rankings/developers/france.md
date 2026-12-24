@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/fasterthanlime"><img src="https://avatars.githubusercontent.com/u/7998310?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fasterthanlime"><b>Amos Wenger</b></a><br><sub>&#64;fasterthanlime</sub></td>
-<td align="right"><b>4,762</b></td>
+<td align="right"><b>4,761</b></td>
 <td align="right">512</td>
 <td><sub>Lyon, France</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/dunglas"><img src="https://avatars.githubusercontent.com/u/57224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dunglas"><b>Kévin Dunglas</b></a><br><sub>&#64;dunglas</sub></td>
-<td align="right"><b>4,669</b></td>
+<td align="right"><b>4,671</b></td>
 <td align="right">497</td>
 <td><sub>Lille, France</sub></td>
 </tr>
@@ -186,7 +186,7 @@
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/HoussemDellai"><img src="https://avatars.githubusercontent.com/u/6548359?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HoussemDellai"><b>Houssem Dellai</b></a><br><sub>&#64;HoussemDellai</sub></td>
-<td align="right"><b>3,518</b></td>
+<td align="right"><b>3,519</b></td>
 <td align="right">229</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -823,8 +823,8 @@
 | 189 | [Billy](https://github.com/billythegoat356) <sub>&#64;billythegoat356</sub> | **866** | 36 | <sub>France</sub> |
 | 190 | [David Gageot](https://github.com/dgageot) <sub>&#64;dgageot</sub> | **864** | 293 | <sub>Paris, France</sub> |
 | 191 | [Guillaume Plique](https://github.com/Yomguithereal) <sub>&#64;Yomguithereal</sub> | **864** | 115 | <sub>France</sub> |
-| 192 | [Nick Kallen](https://github.com/nkallen) <sub>&#64;nkallen</sub> | **858** | 72 | <sub>Paris</sub> |
-| 193 | [Even Rouault](https://github.com/rouault) <sub>&#64;rouault</sub> | **857** | 218 | <sub>France</sub> |
+| 192 | [Even Rouault](https://github.com/rouault) <sub>&#64;rouault</sub> | **859** | 218 | <sub>France</sub> |
+| 193 | [Nick Kallen](https://github.com/nkallen) <sub>&#64;nkallen</sub> | **858** | 72 | <sub>Paris</sub> |
 | 194 | [Tetref](https://github.com/tetref) <sub>&#64;tetref</sub> | **854** | 52 | <sub>Paris</sub> |
 | 195 | [Patrick HENG](https://github.com/patrickheng) <sub>&#64;patrickheng</sub> | **852** | 19 | <sub>Paris</sub> |
 | 196 | [Dimitri Sabadie](https://github.com/hadronized) <sub>&#64;hadronized</sub> | **851** | 109 | <sub>France</sub> |
@@ -962,8 +962,8 @@
 | 320 | [Marc Wouts](https://github.com/mwouts) <sub>&#64;mwouts</sub> | **576** | 79 | <sub>Paris</sub> |
 | 321 | [Emile Vauge](https://github.com/emilevauge) <sub>&#64;emilevauge</sub> | **575** | 99 | <sub>France</sub> |
 | 322 | [Processus](https://github.com/ProcessusT) <sub>&#64;ProcessusT</sub> | **571** | 68 | <sub>Reims, France</sub> |
-| 323 | [Elena WELTY](https://github.com/Ellen010) <sub>&#64;Ellen010</sub> | **570** | 182 | <sub>Paris</sub> |
-| 324 | [Julien Voisin](https://github.com/jvoisin) <sub>&#64;jvoisin</sub> | **570** | 41 | <sub>France</sub> |
+| 323 | [Julien Voisin](https://github.com/jvoisin) <sub>&#64;jvoisin</sub> | **571** | 41 | <sub>France</sub> |
+| 324 | [Elena WELTY](https://github.com/Ellen010) <sub>&#64;Ellen010</sub> | **570** | 182 | <sub>Paris</sub> |
 | 325 | [Jeremie Deray](https://github.com/artivis) <sub>&#64;artivis</sub> | **569** | 130 | <sub>France</sub> |
 | 326 | [Edouard Griffiths](https://github.com/f4exb) <sub>&#64;f4exb</sub> | **569** | 54 | <sub>Antibes, France</sub> |
 | 327 | [Sam Hocevar](https://github.com/samhocevar) <sub>&#64;samhocevar</sub> | **566** | 42 | <sub>Paris, France</sub> |

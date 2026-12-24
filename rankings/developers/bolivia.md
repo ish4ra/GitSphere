@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 991</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 995</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -741,12 +741,12 @@
 | 107 | [Roy Ruddy Paz Demiquel](https://github.com/ruddypazd) <sub>&#64;ruddypazd</sub> | **30** | 17 | <sub>Santa Cruz - Bolivia</sub> |
 | 108 | [Cristian Mamani](https://github.com/xjkwak) <sub>&#64;xjkwak</sub> | **29** | 95 | <sub>Cochabamba Bolivia</sub> |
 | 109 | [Jassiel Ovando](https://github.com/jassielof) <sub>&#64;jassielof</sub> | **29** | 86 | <sub>Santa Cruz de la Sierra</sub> |
-| 110 | [Nahim Terrazas Parada](https://github.com/nahimdhaney) <sub>&#64;nahimdhaney</sub> | **29** | 52 | <sub>Bolivia</sub> |
-| 111 | [Luis Carlos Cruz Carballo](https://github.com/carlitux) <sub>&#64;carlitux</sub> | **29** | 43 | <sub>Cochabamba - Bolivia</sub> |
-| 112 | [William Humberto Callao Lopez](https://github.com/WilliamCallao) <sub>&#64;WilliamCallao</sub> | **29** | 24 | <sub>Bolivia</sub> |
-| 113 | [Boris Vargas](https://github.com/borispacex) <sub>&#64;borispacex</sub> | **28** | 177 | <sub>La Paz - Bolivia</sub> |
-| 114 | [Ricardo Pari](https://github.com/rsoft-latam) <sub>&#64;rsoft-latam</sub> | **28** | 70 | <sub>La Paz (Bolivia)</sub> |
-| 115 | [Karen Rocio Catari Calderon](https://github.com/KRocioCC) <sub>&#64;KRocioCC</sub> | **28** | 58 | <sub>La Paz - Bolivia</sub> |
+| 110 | [Karen Rocio Catari Calderon](https://github.com/KRocioCC) <sub>&#64;KRocioCC</sub> | **29** | 59 | <sub>La Paz - Bolivia</sub> |
+| 111 | [Nahim Terrazas Parada](https://github.com/nahimdhaney) <sub>&#64;nahimdhaney</sub> | **29** | 52 | <sub>Bolivia</sub> |
+| 112 | [Luis Carlos Cruz Carballo](https://github.com/carlitux) <sub>&#64;carlitux</sub> | **29** | 43 | <sub>Cochabamba - Bolivia</sub> |
+| 113 | [William Humberto Callao Lopez](https://github.com/WilliamCallao) <sub>&#64;WilliamCallao</sub> | **29** | 24 | <sub>Bolivia</sub> |
+| 114 | [Boris Vargas](https://github.com/borispacex) <sub>&#64;borispacex</sub> | **28** | 177 | <sub>La Paz - Bolivia</sub> |
+| 115 | [Ricardo Pari](https://github.com/rsoft-latam) <sub>&#64;rsoft-latam</sub> | **28** | 70 | <sub>La Paz (Bolivia)</sub> |
 | 116 | [Felix Daniel Coca Calvimontes](https://github.com/drkpkg) <sub>&#64;drkpkg</sub> | **28** | 52 | <sub>Santa Cruz de la Sierra, Bolivia</sub> |
 | 117 | [Antonio Mamani](https://github.com/tonny) <sub>&#64;tonny</sub> | **28** | 28 | <sub>Cochabamba-Bolivia</sub> |
 | 118 | [Marco Antonio](https://github.com/51114u9) <sub>&#64;51114u9</sub> | **28** | 24 | <sub>Bolivia</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,384 attributed developers are tracked; the cutoff is 4 followers.
-- **Location discovery:** term 20 of 125 in round 1.
+- **Location discovery:** term 23 of 125 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

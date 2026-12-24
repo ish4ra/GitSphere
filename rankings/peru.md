@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 910</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/peru.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -689,24 +689,24 @@
 </tr>
 <tr>
 <td align="right">96</td>
+<td><img src="https://github.com/phpeitor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpeitor/xintra-elephpant"><b>phpeitor/xintra-elephpant</b></a><br><sub>Ticket User Interface (TUI)</sub></td>
+<td align="right"><b>151</b></td>
+<td align="right">0</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">97</td>
 <td><img src="https://github.com/HackUnderway.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackUnderway/whatslookup"><b>HackUnderway/whatslookup</b></a><br><sub>Herramienta de OSINT para WhatsApp que permite obtener fotos de perfil, ver cuentas Business, consultar estado e inform…</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">34</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/yova03.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yova03/kui-lang"><b>yova03/kui-lang</b></a><br><sub>KUI academic Markdown compiler with native PDF rendering.</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">14</td>
 <td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">98</td>
-<td><img src="https://github.com/phpeitor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/phpeitor/xintra-elephpant"><b>phpeitor/xintra-elephpant</b></a><br><sub>Ticket User Interface (TUI)</sub></td>
-<td align="right"><b>149</b></td>
-<td align="right">0</td>
-<td>CSS</td>
 </tr>
 <tr>
 <td align="right">99</td>

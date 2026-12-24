@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 888</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 895</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -997,8 +997,8 @@
 | 355 | [Kristofers Solo](https://github.com/kristoferssolo) <sub>&#64;kristoferssolo</sub> | **18** | 76 | <sub>Latvia</sub> |
 | 356 | [Kristaps Fabians Geikins](https://github.com/fabis94) <sub>&#64;fabis94</sub> | **18** | 56 | <sub>Latvia</sub> |
 | 357 | [Ivan Shishkin](https://github.com/gibson) <sub>&#64;gibson</sub> | **18** | 50 | <sub>Riga, Latvia</sub> |
-| 358 | [bioloniks](https://github.com/vlad1000) <sub>&#64;vlad1000</sub> | **18** | 47 | <sub>Latvija ,Riga</sub> |
-| 359 | [zemzale](https://github.com/zemzale) <sub>&#64;zemzale</sub> | **18** | 47 | <sub>Latvia</sub> |
+| 358 | [zemzale](https://github.com/zemzale) <sub>&#64;zemzale</sub> | **18** | 48 | <sub>Latvia</sub> |
+| 359 | [bioloniks](https://github.com/vlad1000) <sub>&#64;vlad1000</sub> | **18** | 47 | <sub>Latvija ,Riga</sub> |
 | 360 | [Didzis Gosko](https://github.com/didzis) <sub>&#64;didzis</sub> | **18** | 42 | <sub>Latvia</sub> |
 | 361 | [Aivis](https://github.com/aabele) <sub>&#64;aabele</sub> | **18** | 34 | <sub>Riga, Latvia</sub> |
 | 362 | [Rai](https://github.com/sillyrai) <sub>&#64;sillyrai</sub> | **18** | 28 | <sub>Latvia</sub> |

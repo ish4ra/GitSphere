@@ -6,9 +6,9 @@
 "terms": {"count":124,"fingerprint":"124:dac43f29"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Australia","kind":"users","queue":[{"metric":[9,9],"created":null,"cursor":null,"page":1},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:58.076Z","stats":{"splits":37,"leaves":35,"pages":276}},
+"active": {"term":"Australia","kind":"users","queue":[{"metric":[9,9],"created":["2017-04-27T05:24:30Z","2026-11-22T10:48:58Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[9,9],"created":["2007-10-01T00:00:00Z","2017-04-27T05:24:29Z"],"cursor":null,"page":1},{"metric":[6,8],"created":null,"cursor":null,"page":1},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T10:48:58.076Z","stats":{"splits":38,"leaves":35,"pages":281}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":313,"pages":276,"accounts":12609},
+"stats": {"requests":319,"pages":281,"accounts":12859},
 "updatedAt": "2026-11-22T10:48:58.076Z"
 }

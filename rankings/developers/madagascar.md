@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
+| <a href="../madagascar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/madagascar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -283,17 +283,17 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/tokiniaina9"><img src="https://avatars.githubusercontent.com/u/49941500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokiniaina9"><b>Toky</b></a><br><sub>&#64;tokiniaina9</sub></td>
+<td align="right"><b>101</b></td>
+<td align="right">23</td>
+<td><sub>Antananarivo</sub></td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/yunisuthn"><img src="https://avatars.githubusercontent.com/u/47241138?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yunisuthn"><b>Onisoa Tahina</b></a><br><sub>&#64;yunisuthn</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">5</td>
 <td><sub>Madagascar</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/tokiniaina9"><img src="https://avatars.githubusercontent.com/u/49941500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tokiniaina9"><b>Toky</b></a><br><sub>&#64;tokiniaina9</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">23</td>
-<td><sub>Antananarivo</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,145 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,144 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 49 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

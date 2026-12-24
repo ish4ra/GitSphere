@@ -776,7 +776,7 @@
 | 142 | [Jarad Inniss](https://github.com/JaradInniss) <sub>&#64;JaradInniss</sub> | **0** | 27 | <sub>St. Joseph, Barbados</sub> |
 | 143 | [Thomas Clarke](https://github.com/toonkii) <sub>&#64;toonkii</sub> | **0** | 24 | <sub>Barbados</sub> |
 | 144 | [Alicia A Harewood](https://github.com/theLitcyCoder) <sub>&#64;theLitcyCoder</sub> | **0** | 23 | <sub>Barbados</sub> |
-| 145 | [Scott G](https://github.com/selbourne-web) <sub>&#64;selbourne-web</sub> | **0** | 17 | <sub>Barbados</sub> |
+| 145 | [Scott G](https://github.com/selbourne-web) <sub>&#64;selbourne-web</sub> | **0** | 18 | <sub>Barbados</sub> |
 | 146 | [Sl0hly](https://github.com/Sl0hly) <sub>&#64;Sl0hly</sub> | **0** | 16 | <sub>Barbados</sub> |
 | 147 | [Amelia](https://github.com/amelia188) <sub>&#64;amelia188</sub> | **0** | 14 | <sub>Barbados</sub> |
 | 148 | [Damar](https://github.com/dreameromari) <sub>&#64;dreameromari</sub> | **0** | 14 | <sub>Barbados</sub> |
@@ -793,18 +793,18 @@
 | 159 | [Val B](https://github.com/iisupreme) <sub>&#64;iisupreme</sub> | **0** | 9 | <sub>Barbados</sub> |
 | 160 | [Johann Batson](https://github.com/JBatson1997) <sub>&#64;JBatson1997</sub> | **0** | 9 | <sub>Barbados</sub> |
 | 161 | [Daniel King](https://github.com/Le-Dann) <sub>&#64;Le-Dann</sub> | **0** | 9 | <sub>Barbados</sub> |
-| 162 | [Clyde Alleyne](https://github.com/AlleyneC1) <sub>&#64;AlleyneC1</sub> | **0** | 8 | <sub>Barbados</sub> |
-| 163 | [Jonathan Drakes](https://github.com/jonathandrakesdev) <sub>&#64;jonathandrakesdev</sub> | **0** | 8 | <sub>Bridgetown, Barbados</sub> |
-| 164 | [Juwon Forde](https://github.com/jukiforde) <sub>&#64;jukiforde</sub> | **0** | 8 | <sub>Barbados</sub> |
-| 165 | [Delano Frederick](https://github.com/Readerman1) <sub>&#64;Readerman1</sub> | **0** | 8 | <sub>Barbados</sub> |
-| 166 | [Nathan Reid](https://github.com/ReidsTech) <sub>&#64;ReidsTech</sub> | **0** | 8 | <sub>Barbados</sub> |
-| 167 | [Shakib Small](https://github.com/8pack) <sub>&#64;8pack</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 168 | [Joshua Jupiter](https://github.com/AceTech101) <sub>&#64;AceTech101</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 169 | [Toika Forde](https://github.com/fairlady96) <sub>&#64;fairlady96</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 170 | [Michelle Carmichael](https://github.com/Mimicarmi) <sub>&#64;Mimicarmi</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 171 | [mwarne97](https://github.com/mwarne97) <sub>&#64;mwarne97</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 172 | [Nasean Belgrave](https://github.com/Nasean03) <sub>&#64;Nasean03</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 173 | [McCallum Clarke](https://github.com/vantablade-ai) <sub>&#64;vantablade-ai</sub> | **0** | 7 | <sub>Barbados / Florida</sub> |
+| 162 | [McCallum Clarke](https://github.com/vantablade-ai) <sub>&#64;vantablade-ai</sub> | **0** | 9 | <sub>Barbados / Florida</sub> |
+| 163 | [Clyde Alleyne](https://github.com/AlleyneC1) <sub>&#64;AlleyneC1</sub> | **0** | 8 | <sub>Barbados</sub> |
+| 164 | [Jonathan Drakes](https://github.com/jonathandrakesdev) <sub>&#64;jonathandrakesdev</sub> | **0** | 8 | <sub>Bridgetown, Barbados</sub> |
+| 165 | [Juwon Forde](https://github.com/jukiforde) <sub>&#64;jukiforde</sub> | **0** | 8 | <sub>Barbados</sub> |
+| 166 | [Delano Frederick](https://github.com/Readerman1) <sub>&#64;Readerman1</sub> | **0** | 8 | <sub>Barbados</sub> |
+| 167 | [Nathan Reid](https://github.com/ReidsTech) <sub>&#64;ReidsTech</sub> | **0** | 8 | <sub>Barbados</sub> |
+| 168 | [Shakib Small](https://github.com/8pack) <sub>&#64;8pack</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 169 | [Joshua Jupiter](https://github.com/AceTech101) <sub>&#64;AceTech101</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 170 | [Toika Forde](https://github.com/fairlady96) <sub>&#64;fairlady96</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 171 | [Michelle Carmichael](https://github.com/Mimicarmi) <sub>&#64;Mimicarmi</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 172 | [mwarne97](https://github.com/mwarne97) <sub>&#64;mwarne97</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 173 | [Nasean Belgrave](https://github.com/Nasean03) <sub>&#64;Nasean03</sub> | **0** | 7 | <sub>Barbados</sub> |
 | 174 | [Cherise](https://github.com/CheriseTrotman) <sub>&#64;CheriseTrotman</sub> | **0** | 6 | <sub>Barbados</sub> |
 | 175 | [Caribbean New Media](https://github.com/cnm-Git) <sub>&#64;cnm-Git</sub> | **0** | 6 | <sub>Barbados</sub> |
 | 176 | [Draculust](https://github.com/Draculust) <sub>&#64;Draculust</sub> | **0** | 6 | <sub>barbados</sub> |

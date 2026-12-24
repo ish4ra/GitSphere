@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 910</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/HackUnderway"><img src="https://avatars.githubusercontent.com/u/75584352?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HackUnderway"><b>Hack Underway</b></a><br><sub>&#64;HackUnderway</sub></td>
-<td align="right"><b>589</b></td>
+<td align="right"><b>590</b></td>
 <td align="right">46</td>
 <td><sub>Lima - Perú</sub></td>
 </tr>
@@ -776,10 +776,10 @@
 | 142 | [Michelle Seguil](https://github.com/michellesegv) <sub>&#64;michellesegv</sub> | **102** | 132 | <sub>Perú</sub> |
 | 143 | [Pedro Rau](https://github.com/hydrocodes) <sub>&#64;hydrocodes</sub> | **102** | 13 | <sub>Lima</sub> |
 | 144 | [Diego Torres](https://github.com/diegotc86) <sub>&#64;diegotc86</sub> | **101** | 36 | <sub>Lima, Peru</sub> |
-| 145 | [Jheyson Eduardo Galvis Valencia](https://github.com/JheysonGalvis) <sub>&#64;JheysonGalvis</sub> | **100** | 271 | <sub>Perú</sub> |
-| 146 | [Johan López](https://github.com/GxJohan) <sub>&#64;GxJohan</sub> | **100** | 109 | <sub>Perú</sub> |
-| 147 | [Mariano Crowe](https://github.com/merunga) <sub>&#64;merunga</sub> | **100** | 78 | <sub>Lima, Peru</sub> |
-| 148 | [᧔♡᧓། ྀི𓈒 𓈒 Archy / Kururin ⑅𓏼 𓎢𓎡༢](https://github.com/ivanbadthings) <sub>&#64;ivanbadthings</sub> | **100** | 7 | <sub>𓏼 ‿ །་ 𐂯 ݂ ۫⠀𝒑eru (not from…</sub> |
+| 145 | [᧔♡᧓། ྀི𓈒 𓈒 Archy / Kururin ⑅𓏼 𓎢𓎡༢](https://github.com/ivanbadthings) <sub>&#64;ivanbadthings</sub> | **101** | 7 | <sub>𓏼 ‿ །་ 𐂯 ݂ ۫⠀𝒑eru (not from…</sub> |
+| 146 | [Jheyson Eduardo Galvis Valencia](https://github.com/JheysonGalvis) <sub>&#64;JheysonGalvis</sub> | **100** | 271 | <sub>Perú</sub> |
+| 147 | [Johan López](https://github.com/GxJohan) <sub>&#64;GxJohan</sub> | **100** | 109 | <sub>Perú</sub> |
+| 148 | [Mariano Crowe](https://github.com/merunga) <sub>&#64;merunga</sub> | **100** | 78 | <sub>Lima, Peru</sub> |
 | 149 | [Bregy Malpartida](https://github.com/bregydoc) <sub>&#64;bregydoc</sub> | **99** | 130 | <sub>Peru</sub> |
 | 150 | [Raymi Saldomando](https://github.com/raymi-sm) <sub>&#64;raymi-sm</sub> | **99** | 40 | <sub>Lima, Peru</sub> |
 | 151 | [Nikole](https://github.com/MistyBlunch) <sub>&#64;MistyBlunch</sub> | **98** | 71 | <sub>Peru</sub> |

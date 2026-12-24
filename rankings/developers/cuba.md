@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 909</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 912</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/saulin18"><img src="https://avatars.githubusercontent.com/u/148368921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saulin18"><b>Saúl Sondón</b></a><br><sub>&#64;saulin18</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">42</td>
 <td><sub>Holguín, Cuba</sub></td>
 </tr>
@@ -750,7 +750,7 @@
 | 116 | [Alejandro Alberto Fajardo](https://github.com/wolfsouldev) <sub>&#64;wolfsouldev</sub> | **22** | 51 | <sub>Cuba/Matanzas</sub> |
 | 117 | [José Antonio Concepción](https://github.com/JoseAConcepcion) <sub>&#64;JoseAConcepcion</sub> | **22** | 46 | <sub>La Habana, Cuba.</sub> |
 | 118 | [Xeraph](https://github.com/xeraph-dev) <sub>&#64;xeraph-dev</sub> | **22** | 26 | <sub>Havana, Cuba</sub> |
-| 119 | [Diego](https://github.com/diegoaep07) <sub>&#64;diegoaep07</sub> | **22** | 17 | <sub>Cuba</sub> |
+| 119 | [Diego](https://github.com/diegoaep07) <sub>&#64;diegoaep07</sub> | **22** | 18 | <sub>Cuba</sub> |
 | 120 | [Ernesto Abreu Peraza](https://github.com/ErnestoAbreu) <sub>&#64;ErnestoAbreu</sub> | **22** | 16 | <sub>Havana, Cuba</sub> |
 | 121 | [Luis Enrique Cohalla](https://github.com/luisiafk) <sub>&#64;luisiafk</sub> | **22** | 12 | <sub>Cuba</sub> |
 | 122 | [Ray](https://github.com/rblez) <sub>&#64;rblez</sub> | **22** | 12 | <sub>Santiago de Cuba, Cuba</sub> |

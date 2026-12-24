@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 857</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/katendejericho5"><img src="https://avatars.githubusercontent.com/u/106674175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katendejericho5"><b>katendejericho</b></a><br><sub>&#64;katendejericho5</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">113</td>
-<td><sub>Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
 <td><a href="https://github.com/Kaweesi-Matia"><img src="https://avatars.githubusercontent.com/u/71219070?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kaweesi-Matia"><b>Kaweesi Matia</b></a><br><sub>&#64;Kaweesi-Matia</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">99</td>
 <td><sub>Kampala,Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/katendejericho5"><img src="https://avatars.githubusercontent.com/u/106674175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/katendejericho5"><b>katendejericho</b></a><br><sub>&#64;katendejericho5</sub></td>
+<td align="right"><b>103</b></td>
+<td align="right">113</td>
+<td><sub>Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -508,7 +508,7 @@
 <tr>
 <td align="right">70</td>
 <td><a href="https://github.com/uthagency"><img src="https://avatars.githubusercontent.com/u/186066882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uthagency"><b>UTHAGENCY</b></a><br><sub>&#64;uthagency</sub></td>
-<td align="right"><b>100</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">33</td>
 <td><sub>uthuman &amp; co masajja Division, Kampala</sub></td>
 </tr>
@@ -668,17 +668,17 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/MfrankUg"><img src="https://avatars.githubusercontent.com/u/100847088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MfrankUg"><b>FRANK MUHN</b></a><br><sub>&#64;MfrankUg</sub></td>
-<td align="right"><b>77</b></td>
-<td align="right">99</td>
-<td><sub>Kampala Uganda</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/tfastdigital"><img src="https://avatars.githubusercontent.com/u/198201809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfastdigital"><b>Kalyango Brian</b></a><br><sub>&#64;tfastdigital</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">39</td>
 <td><sub>Kampala, Uganda</sub></td>
+</tr>
+<tr>
+<td align="right">94</td>
+<td><a href="https://github.com/MfrankUg"><img src="https://avatars.githubusercontent.com/u/100847088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MfrankUg"><b>FRANK MUHN</b></a><br><sub>&#64;MfrankUg</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">104</td>
+<td><sub>Kampala Uganda</sub></td>
 </tr>
 <tr>
 <td align="right">95</td>
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,940 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 8 of 169 in round 1.
+- Organizations are excluded. 1,941 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 11 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

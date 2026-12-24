@@ -324,7 +324,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/Roger-237"><img src="https://avatars.githubusercontent.com/u/142027924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roger-237"><b>Roger-241</b></a><br><sub>&#64;Roger-237 · 6 followers</sub></td>
-<td align="right"><b>74</b></td>
+<td align="right"><b>75</b></td>
 <td align="right">38</td>
 <td align="right">29</td>
 <td align="right">0</td>
@@ -332,18 +332,18 @@
 </tr>
 <tr>
 <td align="right">35</td>
-<td><a href="https://github.com/onelngoma-source"><img src="https://avatars.githubusercontent.com/u/245840401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onelngoma-source"><b>Onel M</b></a><br><sub>&#64;onelngoma-source · 0 followers</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">62</td>
+<td><a href="https://github.com/bibangjoseph"><img src="https://avatars.githubusercontent.com/u/20001804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibangjoseph"><b>Joseph Donovan BIBANG BEFENE</b></a><br><sub>&#64;bibangjoseph · 30 followers</sub></td>
+<td align="right"><b>67</b></td>
+<td align="right">63</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/bibangjoseph"><img src="https://avatars.githubusercontent.com/u/20001804?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bibangjoseph"><b>Joseph Donovan BIBANG BEFENE</b></a><br><sub>&#64;bibangjoseph · 30 followers</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">63</td>
+<td><a href="https://github.com/onelngoma-source"><img src="https://avatars.githubusercontent.com/u/245840401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/onelngoma-source"><b>Onel M</b></a><br><sub>&#64;onelngoma-source · 0 followers</sub></td>
+<td align="right"><b>65</b></td>
+<td align="right">59</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -361,7 +361,7 @@
 <td align="right">38</td>
 <td><a href="https://github.com/RollyObiang"><img src="https://avatars.githubusercontent.com/u/208954324?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RollyObiang"><b>Rolly Obiang Mba</b></a><br><sub>&#64;RollyObiang · 1 followers</sub></td>
 <td align="right"><b>64</b></td>
-<td align="right">58</td>
+<td align="right">56</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

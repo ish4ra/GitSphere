@@ -979,14 +979,14 @@
 | 143 | [Ardelle Solomon](https://github.com/Ardelle-S) <sub>&#64;Ardelle-S</sub> | **18** | 16 | 0 | 0 | 0 |
 | 144 | [Hassan Voyeau](https://github.com/hassan-theitguy) <sub>&#64;hassan-theitguy</sub> | **18** | 15 | 0 | 0 | 0 |
 | 145 | [Gerard Ragbir](https://github.com/GerardRagbir) <sub>&#64;GerardRagbir</sub> | **18** | 12 | 4 | 0 | 0 |
-| 146 | [Jivan Kheerai](https://github.com/Jiv811) <sub>&#64;Jiv811</sub> | **17** | 16 | 0 | 0 | 0 |
-| 147 | [Leonova Studio](https://github.com/Leonova-Studio) <sub>&#64;Leonova-Studio</sub> | **17** | 16 | 0 | 0 | 0 |
-| 148 | [Kel Mitchell](https://github.com/KelDwightMitchell) <sub>&#64;KelDwightMitchell</sub> | **17** | 14 | 0 | 0 | 0 |
-| 149 | [Tristan John](https://github.com/Shaepic) <sub>&#64;Shaepic</sub> | **17** | 13 | 0 | 0 | 0 |
-| 150 | [Narendra Boodram](https://github.com/narendtt) <sub>&#64;narendtt</sub> | **17** | 13 | 1 | 0 | 0 |
-| 151 | [Marc Ram](https://github.com/MarcRam) <sub>&#64;MarcRam</sub> | **17** | 9 | 5 | 0 | 0 |
-| 152 | [Daniel Rasheed](https://github.com/SirDaniel1st) <sub>&#64;SirDaniel1st</sub> | **17** | 9 | 0 | 0 | 0 |
-| 153 | [Nicholas Gibson](https://github.com/NickPittsTT) <sub>&#64;NickPittsTT</sub> | **17** | 7 | 4 | 1 | 1 |
+| 146 | [Nicholas Gibson](https://github.com/NickPittsTT) <sub>&#64;NickPittsTT</sub> | **18** | 8 | 4 | 1 | 1 |
+| 147 | [Jivan Kheerai](https://github.com/Jiv811) <sub>&#64;Jiv811</sub> | **17** | 16 | 0 | 0 | 0 |
+| 148 | [Leonova Studio](https://github.com/Leonova-Studio) <sub>&#64;Leonova-Studio</sub> | **17** | 16 | 0 | 0 | 0 |
+| 149 | [Kel Mitchell](https://github.com/KelDwightMitchell) <sub>&#64;KelDwightMitchell</sub> | **17** | 14 | 0 | 0 | 0 |
+| 150 | [Tristan John](https://github.com/Shaepic) <sub>&#64;Shaepic</sub> | **17** | 13 | 0 | 0 | 0 |
+| 151 | [Narendra Boodram](https://github.com/narendtt) <sub>&#64;narendtt</sub> | **17** | 13 | 1 | 0 | 0 |
+| 152 | [Marc Ram](https://github.com/MarcRam) <sub>&#64;MarcRam</sub> | **17** | 9 | 5 | 0 | 0 |
+| 153 | [Daniel Rasheed](https://github.com/SirDaniel1st) <sub>&#64;SirDaniel1st</sub> | **17** | 9 | 0 | 0 | 0 |
 | 154 | [Selah Lewis](https://github.com/selahlewis) <sub>&#64;selahlewis</sub> | **16** | 14 | 0 | 0 | 0 |
 | 155 | [Moises Alcazares](https://github.com/MoiiAlcazares) <sub>&#64;MoiiAlcazares</sub> | **16** | 12 | 0 | 0 | 0 |
 | 156 | [Marlon](https://github.com/johnny-kyllah) <sub>&#64;johnny-kyllah</sub> | **16** | 11 | 0 | 0 | 0 |

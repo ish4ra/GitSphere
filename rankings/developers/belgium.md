@@ -1137,9 +1137,9 @@
 | 495 | [Jan vStone](https://github.com/vStone) <sub>&#64;vStone</sub> | **88** | 186 | <sub>Belgium</sub> |
 | 496 | [Joke Heyndels](https://github.com/Wings30306) <sub>&#64;Wings30306</sub> | **88** | 169 | <sub>Berlaar, Belgium</sub> |
 | 497 | [Lorenz Vanthillo](https://github.com/lvthillo) <sub>&#64;lvthillo</sub> | **88** | 74 | <sub>Antwerp, Belgium</sub> |
-| 498 | [Robin Ingelbrecht](https://github.com/robiningelbrecht) <sub>&#64;robiningelbrecht</sub> | **88** | 48 | <sub>Belgium</sub> |
-| 499 | [Maarten Huijsmans](https://github.com/lukin0110) <sub>&#64;lukin0110</sub> | **88** | 46 | <sub>Belgium</sub> |
-| 500 | [sirjonasxx](https://github.com/sirjonasxx) <sub>&#64;sirjonasxx</sub> | **88** | 24 | <sub>Belgium</sub> |
+| 498 | [Alex Van Boxel](https://github.com/alexvanboxel) <sub>&#64;alexvanboxel</sub> | **88** | 60 | <sub>Belgium</sub> |
+| 499 | [Robin Ingelbrecht](https://github.com/robiningelbrecht) <sub>&#64;robiningelbrecht</sub> | **88** | 48 | <sub>Belgium</sub> |
+| 500 | [Maarten Huijsmans](https://github.com/lukin0110) <sub>&#64;lukin0110</sub> | **88** | 46 | <sub>Belgium</sub> |
 
 </details>
 
@@ -1148,15 +1148,15 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [Eliot](https://github.com/EliotVU) <sub>&#64;EliotVU</sub> | **88** | 22 | <sub>Belgium</sub> |
-| 502 | [Oscar Garcia](https://github.com/oscar01428) <sub>&#64;oscar01428</sub> | **88** | 10 | <sub>Brussels, Belgium</sub> |
-| 503 | [Sritharan K](https://github.com/SritharanK) <sub>&#64;SritharanK</sub> | **88** | 5 | <sub>Belgium</sub> |
-| 504 | [Raphaël Ernaelsten](https://github.com/raphael-ernaelsten) <sub>&#64;raphael-ernaelsten</sub> | **88** | 1 | <sub>Belgium</sub> |
-| 505 | [Jean-Marc Strauven](https://github.com/Grazulex) <sub>&#64;Grazulex</sub> | **88** | 0 | <sub>Brussels</sub> |
-| 506 | [EdSong](https://github.com/mousecpn) <sub>&#64;mousecpn</sub> | **88** | 0 | <sub>Leuven</sub> |
-| 507 | [Mohamed Romdhani](https://github.com/mromdhani) <sub>&#64;mromdhani</sub> | **87** | 132 | <sub>Belgium</sub> |
-| 508 | [Merlijn Sebrechts](https://github.com/merlijn-sebrechts) <sub>&#64;merlijn-sebrechts</sub> | **87** | 72 | <sub>Ghent, belgium</sub> |
-| 509 | [Alex Van Boxel](https://github.com/alexvanboxel) <sub>&#64;alexvanboxel</sub> | **87** | 60 | <sub>Belgium</sub> |
+| 501 | [sirjonasxx](https://github.com/sirjonasxx) <sub>&#64;sirjonasxx</sub> | **88** | 24 | <sub>Belgium</sub> |
+| 502 | [Eliot](https://github.com/EliotVU) <sub>&#64;EliotVU</sub> | **88** | 22 | <sub>Belgium</sub> |
+| 503 | [Oscar Garcia](https://github.com/oscar01428) <sub>&#64;oscar01428</sub> | **88** | 10 | <sub>Brussels, Belgium</sub> |
+| 504 | [Sritharan K](https://github.com/SritharanK) <sub>&#64;SritharanK</sub> | **88** | 5 | <sub>Belgium</sub> |
+| 505 | [Raphaël Ernaelsten](https://github.com/raphael-ernaelsten) <sub>&#64;raphael-ernaelsten</sub> | **88** | 1 | <sub>Belgium</sub> |
+| 506 | [Jean-Marc Strauven](https://github.com/Grazulex) <sub>&#64;Grazulex</sub> | **88** | 0 | <sub>Brussels</sub> |
+| 507 | [EdSong](https://github.com/mousecpn) <sub>&#64;mousecpn</sub> | **88** | 0 | <sub>Leuven</sub> |
+| 508 | [Mohamed Romdhani](https://github.com/mromdhani) <sub>&#64;mromdhani</sub> | **87** | 132 | <sub>Belgium</sub> |
+| 509 | [Merlijn Sebrechts](https://github.com/merlijn-sebrechts) <sub>&#64;merlijn-sebrechts</sub> | **87** | 72 | <sub>Ghent, belgium</sub> |
 | 510 | [Kevin Vandenborne](https://github.com/veloxy) <sub>&#64;veloxy</sub> | **87** | 28 | <sub>Sint-Truiden, Belgium</sub> |
 | 511 | [Thijs W.](https://github.com/wlcrs) <sub>&#64;wlcrs</sub> | **87** | 27 | <sub>Ghent, Belgium</sub> |
 | 512 | [Joeri Verdeyen](https://github.com/jverdeyen) <sub>&#64;jverdeyen</sub> | **87** | 19 | <sub>Belgium</sub> |

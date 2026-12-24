@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/laanwj"><img src="https://avatars.githubusercontent.com/u/126646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laanwj"><b>Mara van der Laan</b></a><br><sub>&#64;laanwj</sub></td>
-<td align="right"><b>4,812</b></td>
+<td align="right"><b>4,813</b></td>
 <td align="right">117</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -1116,8 +1116,8 @@
 | 474 | [Maarten van Gompel](https://github.com/proycon) <sub>&#64;proycon</sub> | **266** | 210 | <sub>Eindhoven, the Netherlands</sub> |
 | 475 | [Ankur Ankan](https://github.com/ankurankan) <sub>&#64;ankurankan</sub> | **266** | 67 | <sub>Netherlands</sub> |
 | 476 | [Reza M Ghayeghchi](https://github.com/remohammadi) <sub>&#64;remohammadi</sub> | **266** | 54 | <sub>Amsterdam, The Netherlands</sub> |
-| 477 | [Erik Baauw](https://github.com/ebaauw) <sub>&#64;ebaauw</sub> | **265** | 33 | <sub>Amsterdam, The Netherlands</sub> |
-| 478 | [Ronaldo Lima](https://github.com/ronal2do) <sub>&#64;ronal2do</sub> | **264** | 422 | <sub>Amsterdam &#124; Netherlands</sub> |
+| 477 | [Ronaldo Lima](https://github.com/ronal2do) <sub>&#64;ronal2do</sub> | **265** | 422 | <sub>Amsterdam &#124; Netherlands</sub> |
+| 478 | [Erik Baauw](https://github.com/ebaauw) <sub>&#64;ebaauw</sub> | **265** | 33 | <sub>Amsterdam, The Netherlands</sub> |
 | 479 | [Joost Lekkerkerker](https://github.com/joostlek) <sub>&#64;joostlek</sub> | **264** | 253 | <sub>Utrecht, The Netherlands</sub> |
 | 480 | [Thijs Schreijer](https://github.com/Tieske) <sub>&#64;Tieske</sub> | **264** | 160 | <sub>Netherlands</sub> |
 | 481 | [Babak Farrokhi](https://github.com/farrokhi) <sub>&#64;farrokhi</sub> | **264** | 75 | <sub>The Netherlands</sub> |

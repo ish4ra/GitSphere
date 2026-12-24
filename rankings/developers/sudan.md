@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 554</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 555</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/MohdMuslim92"><img src="https://avatars.githubusercontent.com/u/122816330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohdMuslim92"><b>Mohammed Saeed</b></a><br><sub>&#64;MohdMuslim92</sub></td>
-<td align="right"><b>105</b></td>
+<td align="right"><b>104</b></td>
 <td align="right">27</td>
 <td><sub>Sudan - Khartoum</sub></td>
 </tr>
@@ -1530,9 +1530,9 @@
 | 872 | [saria abbas](https://github.com/SariaTita) <sub>&#64;SariaTita</sub> | **0** | 17 | <sub>khartoum</sub> |
 | 873 | [mohammed hammed abaker](https://github.com/cboy-sd) <sub>&#64;cboy-sd</sub> | **0** | 16 | <sub>sudan/khartoum/kafori</sub> |
 | 874 | [Danny Awad](https://github.com/DannyAwad) <sub>&#64;DannyAwad</sub> | **0** | 16 | <sub>Sudan</sub> |
-| 875 | [Samwal Fageer](https://github.com/Sam2490) <sub>&#64;Sam2490</sub> | **0** | 16 | <sub>Sudan, Khartoum</sub> |
-| 876 | [AMJAD ABDULRAHMAN ADAM](https://github.com/Amjadadam1) <sub>&#64;Amjadadam1</sub> | **0** | 15 | <sub>Khartoum Sudan</sub> |
-| 877 | [Rabee Khalifa](https://github.com/Rabee397kh) <sub>&#64;Rabee397kh</sub> | **0** | 15 | <sub>Sudan</sub> |
+| 875 | [Rabee Khalifa](https://github.com/Rabee397kh) <sub>&#64;Rabee397kh</sub> | **0** | 16 | <sub>Sudan</sub> |
+| 876 | [Samwal Fageer](https://github.com/Sam2490) <sub>&#64;Sam2490</sub> | **0** | 16 | <sub>Sudan, Khartoum</sub> |
+| 877 | [AMJAD ABDULRAHMAN ADAM](https://github.com/Amjadadam1) <sub>&#64;Amjadadam1</sub> | **0** | 15 | <sub>Khartoum Sudan</sub> |
 | 878 | [Te0xte1](https://github.com/tetealrasta) <sub>&#64;tetealrasta</sub> | **0** | 15 | <sub>sudan</sub> |
 | 879 | [AbuobidaYousif](https://github.com/AbuobidaYousif) <sub>&#64;AbuobidaYousif</sub> | **0** | 14 | <sub>Sudan</sub> |
 | 880 | [Fouad Mohamed](https://github.com/fouadmohamed676) <sub>&#64;fouadmohamed676</sub> | **0** | 14 | <sub>SUDAN-KHARTOUM</sub> |

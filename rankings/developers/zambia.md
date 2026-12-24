@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
+| <a href="../zambia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/zambia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 845</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/Eathorne2"><img src="https://avatars.githubusercontent.com/u/78135976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eathorne2"><b>Eathorne</b></a><br><sub>&#64;Eathorne2</sub></td>
 <td align="right"><b>105</b></td>
-<td align="right">12</td>
+<td align="right">13</td>
 <td><sub>Lusaka, Zambia</sub></td>
 </tr>
 <tr>
@@ -1089,7 +1089,7 @@
 | 447 | [Raphael Limbikani Mbewe](https://github.com/Raphaelmbewe) <sub>&#64;Raphaelmbewe</sub> | **7** | 43 | <sub>Lusaka, Zambia</sub> |
 | 448 | [chaampavictor](https://github.com/chaampavictor) <sub>&#64;chaampavictor</sub> | **7** | 42 | <sub>Lusaka</sub> |
 | 449 | [sichilima mulenga](https://github.com/sichi46) <sub>&#64;sichi46</sub> | **7** | 41 | <sub>Lusaka, zambia</sub> |
-| 450 | [Phiri Robert](https://github.com/RO35ERT) <sub>&#64;RO35ERT</sub> | **7** | 34 | <sub>Zambia</sub> |
+| 450 | [Phiri Robert](https://github.com/RO35ERT) <sub>&#64;RO35ERT</sub> | **7** | 35 | <sub>Zambia</sub> |
 | 451 | [Emmanuel Chanda](https://github.com/chandae) <sub>&#64;chandae</sub> | **7** | 31 | <sub>Lusaka, Zambia</sub> |
 | 452 | [William Namabende](https://github.com/Shimapondo) <sub>&#64;Shimapondo</sub> | **7** | 29 | <sub>Lusaka, Zambia</sub> |
 | 453 | [Kalande&#95;Kapaya](https://github.com/Kalandekapaya) <sub>&#64;Kalandekapaya</sub> | **7** | 28 | <sub>Zambia</sub> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,954 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 40 of 83 in round 1.
+- Organizations are excluded. 1,957 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 43 of 83 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,9 +6,9 @@
 "terms": {"count":145,"fingerprint":"145:8dc5bbcf"},
 "termIndex": 14,
 "specIndex": 0,
-"active": {"term":"Dar es Salaam","kind":"users","queue":[{"metric":[1,1],"created":null,"cursor":"Y3Vyc29yOjQwMA==","page":9,"retrieved":400,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T01:38:44.008Z","stats":{"splits":27,"leaves":26,"pages":55}},
+"active": {"term":"Dar es Salaam","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-27T07:26:25Z","2026-12-22T01:38:44Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,0],"created":["2022-03-02T13:14:04Z","2024-07-27T07:26:24Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-05-12T00:49:23Z","2022-03-02T13:14:03Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-12T00:49:22Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-22T01:38:44.008Z","stats":{"splits":30,"leaves":27,"pages":58}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":312,"pages":254,"accounts":9032},
+"stats": {"requests":318,"pages":257,"accounts":9177},
 "updatedAt": "2026-12-22T01:38:44.008Z"
 }

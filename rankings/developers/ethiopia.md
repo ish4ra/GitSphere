@@ -759,13 +759,13 @@
 | 125 | [Yohannes Haile](https://github.com/yohannescodes) <sub>&#64;yohannescodes</sub> | **105** | 47 | <sub>Addis Ababa</sub> |
 | 126 | [Sifhoran Regassa](https://github.com/sidocoder) <sub>&#64;sidocoder</sub> | **105** | 26 | <sub>Adama,Ethiopia</sub> |
 | 127 | [Asmelash Girmay](https://github.com/agmesele) <sub>&#64;agmesele</sub> | **105** | 9 | <sub>Mekelle</sub> |
-| 128 | [Henok Samson](https://github.com/enochCodes) <sub>&#64;enochCodes</sub> | **104** | 84 | <sub>Addis Ababa, Ethiopia</sub> |
-| 129 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **104** | 72 | <sub>Ethiopia</sub> |
-| 130 | [natanim](https://github.com/natanim-kemal) <sub>&#64;natanim-kemal</sub> | **104** | 41 | <sub>Addis Ababa, Ethiopia</sub> |
-| 131 | [Aklilu Tamirat](https://github.com/ake144) <sub>&#64;ake144</sub> | **103** | 96 | <sub>Ethiopia</sub> |
-| 132 | [Eyob Tariku](https://github.com/eyobofficial) <sub>&#64;eyobofficial</sub> | **103** | 76 | <sub>Addis Ababa, Ethiopia</sub> |
-| 133 | [sintayew gashaw](https://github.com/Sintayew4) <sub>&#64;Sintayew4</sub> | **103** | 40 | <sub>ethiopia</sub> |
-| 134 | [dagne aydenfu](https://github.com/DagneMan123) <sub>&#64;DagneMan123</sub> | **103** | 27 | <sub>Ethiopia</sub> |
+| 128 | [Henok Samson](https://github.com/enochCodes) <sub>&#64;enochCodes</sub> | **103** | 85 | <sub>Addis Ababa, Ethiopia</sub> |
+| 129 | [Eyob Tariku](https://github.com/eyobofficial) <sub>&#64;eyobofficial</sub> | **103** | 76 | <sub>Addis Ababa, Ethiopia</sub> |
+| 130 | [Ubeyidah](https://github.com/ubeyidah) <sub>&#64;ubeyidah</sub> | **103** | 72 | <sub>Ethiopia</sub> |
+| 131 | [sintayew gashaw](https://github.com/Sintayew4) <sub>&#64;Sintayew4</sub> | **103** | 40 | <sub>ethiopia</sub> |
+| 132 | [dagne aydenfu](https://github.com/DagneMan123) <sub>&#64;DagneMan123</sub> | **103** | 27 | <sub>Ethiopia</sub> |
+| 133 | [Aklilu Tamirat](https://github.com/ake144) <sub>&#64;ake144</sub> | **102** | 96 | <sub>Ethiopia</sub> |
+| 134 | [natanim](https://github.com/natanim-kemal) <sub>&#64;natanim-kemal</sub> | **102** | 41 | <sub>Addis Ababa, Ethiopia</sub> |
 | 135 | [Abdisa Merga](https://github.com/abdimk) <sub>&#64;abdimk</sub> | **100** | 81 | <sub>Addis Abeba</sub> |
 | 136 | [Fantahun Fekadu](https://github.com/FANIMAN) <sub>&#64;FANIMAN</sub> | **100** | 64 | <sub>Addis Ababa, Ethiopia</sub> |
 | 137 | [nahom weldemedhin](https://github.com/nahomWM) <sub>&#64;nahomWM</sub> | **99** | 19 | <sub>Ethiopia</sub> |
@@ -1074,7 +1074,7 @@
 | 432 | [Eshetu Melaku](https://github.com/Melaku05) <sub>&#64;Melaku05</sub> | **36** | 94 | <sub>Addis Ababa, Ethiopia</sub> |
 | 433 | [Bushra Mustofa](https://github.com/bushmusi) <sub>&#64;bushmusi</sub> | **36** | 91 | <sub>Addis Ababa, Ethiopia</sub> |
 | 434 | [Bereket Getachew](https://github.com/Beki78) <sub>&#64;Beki78</sub> | **36** | 78 | <sub>Ethiopia</sub> |
-| 435 | [Tesfamichael Tafere](https://github.com/Tesfamichael12) <sub>&#64;Tesfamichael12</sub> | **36** | 75 | <sub>Addis Ababa, Ethiopia</sub> |
+| 435 | [Tesfamichael Tafere](https://github.com/Tesfamichael12) <sub>&#64;Tesfamichael12</sub> | **36** | 77 | <sub>Addis Ababa, Ethiopia</sub> |
 | 436 | [Leul Wujira](https://github.com/meraf00) <sub>&#64;meraf00</sub> | **36** | 73 | <sub>Addis Ababa, Ethiopia</sub> |
 | 437 | [Deribew Shimelis wosene](https://github.com/deribewsoftware) <sub>&#64;deribewsoftware</sub> | **36** | 69 | <sub>Addis Aabab ,Ethiopia</sub> |
 | 438 | [Mihreteab Aride](https://github.com/Mre55) <sub>&#64;Mre55</sub> | **36** | 69 | <sub>Addis Ababa, Ethiopia</sub> |

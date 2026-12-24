@@ -1039,7 +1039,7 @@
 | 203 | [Laye Bangaly KABA](https://github.com/layebangalykaba2004-lgtm) <sub>&#64;layebangalykaba2004-lgtm</sub> | **2** | 0 | 0 | 0 | 0 |
 | 204 | [KOUYATE LE CRÉATEUR](https://github.com/nouhandanykouyate-svg) <sub>&#64;nouhandanykouyate-svg</sub> | **2** | 0 | 0 | 0 | 0 |
 | 205 | [Emilio](https://github.com/thu78197) <sub>&#64;thu78197</sub> | **2** | 0 | 0 | 0 | 0 |
-| 206 | [Abdallah Djikine](https://github.com/AbdallahDjikine) <sub>&#64;AbdallahDjikine</sub> | **1** | 1 | 0 | 0 | 0 |
+| 206 | [Abdoulaye DJIKINE](https://github.com/abdoulayedjikine) <sub>&#64;abdoulayedjikine</sub> | **1** | 1 | 0 | 0 | 0 |
 | 207 | [fiicode](https://github.com/fiicode) <sub>&#64;fiicode</sub> | **1** | 0 | 0 | 0 | 0 |
 | 208 | [Kana Bah](https://github.com/kanabah) <sub>&#64;kanabah</sub> | **1** | 0 | 0 | 0 | 0 |
 | 209 | [Mamadou Lamarana Diallo](https://github.com/lamarana55) <sub>&#64;lamarana55</sub> | **1** | 0 | 0 | 0 | 0 |

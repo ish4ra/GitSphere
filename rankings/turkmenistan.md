@@ -136,52 +136,52 @@
 </tr>
 <tr>
 <td align="right">17</td>
+<td><img src="https://github.com/orazchollaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orazchollaev/nuxt-feature-starter"><b>orazchollaev/nuxt-feature-starter</b></a><br><sub>Simple and organized Nuxt starter template with feature-based architecture.</sub></td>
+<td align="right"><b>24</b></td>
+<td align="right">2</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/bruno-keiko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bruno-keiko/Restaurant-app"><b>bruno-keiko/Restaurant-app</b></a><br><sub>This application has been created using Next.js. https://tmrestoran.vercel.app/</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">19</td>
 <td><img src="https://github.com/Atamyrat2005.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Atamyrat2005/Estate-agency"><b>Atamyrat2005/Estate-agency</b></a><br><sub>Estate-agency website is built in php and Laravel. This website can be searched using filters.</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">1</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">20</td>
 <td><img src="https://github.com/Dragon-0609.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Dragon-0609/Yuki-Theme"><b>Dragon-0609/Yuki-Theme</b></a><br><sub>Yuki Theme is an app to change UI colors of PascalABC.NET.</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">21</td>
 <td><img src="https://github.com/vbauerster.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vbauerster/dotfiles"><b>vbauerster/dotfiles</b></a> <sub>archived</sub><br><sub>my dot files</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">2</td>
 <td>Vim Script</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/kakajansh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/kakajansh/meteor-famous-leaderboard"><b>kakajansh/meteor-famous-leaderboard</b></a><br><sub>Meteor Leaderboard Demo (BLAZE)</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">6</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">23</td>
 <td><img src="https://github.com/ykjam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ykjam/bpchack"><b>ykjam/bpchack</b></a><br><sub>Hack for crappy BPC eCommerce module used in local banks</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">4</td>
 <td>Go</td>
-</tr>
-<tr>
-<td align="right">23</td>
-<td><img src="https://github.com/orazchollaev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/orazchollaev/nuxt-feature-starter"><b>orazchollaev/nuxt-feature-starter</b></a><br><sub>Simple and organized Nuxt starter template with feature-based architecture.</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">1</td>
-<td>Vue</td>
 </tr>
 <tr>
 <td align="right">24</td>
@@ -728,30 +728,30 @@
 ## 🧩 By language
 
 <details>
-<summary><b>22 languages</b> — led by TypeScript (13 repositories)</summary>
+<summary><b>22 languages</b> — led by TypeScript (14 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 13 | ████████ | 299 | #5 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
-| Go | 12 | ███████▍ | 2.8k | #2 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
-| Python | 12 | ███████▍ | 198 | #9 <a href="https://github.com/zeenode/selfbot">zeenode/selfbot</a> |
-| JavaScript | 12 | ███████▍ | 159 | #8 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |
-| No language detected | 10 | ██████▏ | 322 | #4 <a href="https://github.com/Shatlyk1011/my-best-resources">Shatlyk1011/my-best-resources</a> |
-| Dart | 10 | ██████▏ | 176 | #7 <a href="https://github.com/kakajansh/echo">kakajansh/echo</a> |
-| PHP | 5 | ███▏ | 60 | #18 <a href="https://github.com/Atamyrat2005/Estate-agency">Atamyrat2005/Estate-agency</a> |
-| HTML | 4 | ██▌ | 31 | #41 <a href="https://github.com/Atamyrat2005/Atamyrat2005.github.io">Atamyrat2005/Atamyrat2005.github.io</a> |
-| Swift | 4 | ██▌ | 29 | #45 <a href="https://github.com/azamattajiyev/weather-swiftui-app">azamattajiyev/weather-swiftui-app</a> |
-| CSS | 3 | █▉ | 32 | #21 <a href="https://github.com/kakajansh/meteor-famous-leaderboard">kakajansh/meteor-famous-leaderboard</a> |
-| Vue | 2 | █▎ | 28 | #23 <a href="https://github.com/orazchollaev/nuxt-feature-starter">orazchollaev/nuxt-feature-starter</a> |
-| Rust | 2 | █▎ | 23 | #31 <a href="https://github.com/vbauerster/kamp">vbauerster/kamp</a> |
-| Shell | 2 | █▎ | 18 | #29 <a href="https://github.com/c10udburst-discord/discord-rn-patcher">c10udburst-discord/discord-rn-patcher</a> |
+| TypeScript | 14 | ████████ | 323 | #5 <a href="https://github.com/Shatlyk1011/agency-website">Shatlyk1011/agency-website</a> |
+| Go | 12 | ██████▉ | 2.8k | #2 <a href="https://github.com/vbauerster/mpb">vbauerster/mpb</a> |
+| Python | 12 | ██████▉ | 198 | #9 <a href="https://github.com/zeenode/selfbot">zeenode/selfbot</a> |
+| JavaScript | 12 | ██████▉ | 159 | #8 <a href="https://github.com/nyansterowo/MongoDB-bot">nyansterowo/MongoDB-bot</a> |
+| No language detected | 10 | █████▊ | 322 | #4 <a href="https://github.com/Shatlyk1011/my-best-resources">Shatlyk1011/my-best-resources</a> |
+| Dart | 10 | █████▊ | 176 | #7 <a href="https://github.com/kakajansh/echo">kakajansh/echo</a> |
+| PHP | 5 | ██▉ | 60 | #19 <a href="https://github.com/Atamyrat2005/Estate-agency">Atamyrat2005/Estate-agency</a> |
+| HTML | 4 | ██▎ | 31 | #41 <a href="https://github.com/Atamyrat2005/Atamyrat2005.github.io">Atamyrat2005/Atamyrat2005.github.io</a> |
+| Swift | 4 | ██▎ | 29 | #45 <a href="https://github.com/azamattajiyev/weather-swiftui-app">azamattajiyev/weather-swiftui-app</a> |
+| CSS | 3 | █▊ | 32 | #22 <a href="https://github.com/kakajansh/meteor-famous-leaderboard">kakajansh/meteor-famous-leaderboard</a> |
+| Rust | 2 | █▏ | 23 | #31 <a href="https://github.com/vbauerster/kamp">vbauerster/kamp</a> |
+| Shell | 2 | █▏ | 18 | #29 <a href="https://github.com/c10udburst-discord/discord-rn-patcher">c10udburst-discord/discord-rn-patcher</a> |
 | C++ | 1 | ▋ | 8.3k | #1 <a href="https://github.com/mxhm11cr/WSM">mxhm11cr/WSM</a> |
 | C | 1 | ▋ | 1.7k | #3 <a href="https://github.com/mxhm11cr/LinuxRunner">mxhm11cr/LinuxRunner</a> |
 | Kotlin | 1 | ▋ | 27 | #16 <a href="https://github.com/c10udburst-discord/aliucord-plugins">c10udburst-discord/aliucord-plugins</a> |
-| C# | 1 | ▋ | 19 | #19 <a href="https://github.com/Dragon-0609/Yuki-Theme">Dragon-0609/Yuki-Theme</a> |
-| Vim Script | 1 | ▋ | 19 | #20 <a href="https://github.com/vbauerster/dotfiles">vbauerster/dotfiles</a> |
+| C# | 1 | ▋ | 19 | #20 <a href="https://github.com/Dragon-0609/Yuki-Theme">Dragon-0609/Yuki-Theme</a> |
+| Vim Script | 1 | ▋ | 19 | #21 <a href="https://github.com/vbauerster/dotfiles">vbauerster/dotfiles</a> |
 | MQL5 | 1 | ▋ | 13 | #30 <a href="https://github.com/mad808/Gold-Scalper-mt5-Bot">mad808/Gold-Scalper-mt5-Bot</a> |
 | AppleScript | 1 | ▋ | 12 | #38 <a href="https://github.com/apuokenas/allow-unsigned-extensions">apuokenas/allow-unsigned-extensions</a> |
+| Vue | 1 | ▋ | 10 | #44 <a href="https://github.com/Atamyrat2005/v-app">Atamyrat2005/v-app</a> |
 | KakouneScript | 1 | ▋ | 6 | #64 <a href="https://github.com/vbauerster/wezterm.kak">vbauerster/wezterm.kak</a> |
 | Blade | 1 | ▋ | 5 | #91 <a href="https://github.com/Kemalstudio/burger-shop">Kemalstudio/burger-shop</a> |
 
@@ -764,7 +764,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 4 stars; 149 attributed candidates are tracked.
 - 90 multi-repository owners are queued for expansion.
-- **Location discovery:** term 123 of 132 in round 2.
+- **Location discovery:** term 126 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

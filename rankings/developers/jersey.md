@@ -572,7 +572,7 @@
 <td align="right">79</td>
 <td><a href="https://github.com/markjfine"><img src="https://avatars.githubusercontent.com/u/28349323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markjfine"><b>markjfine</b></a><br><sub>&#64;markjfine</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">9</td>
+<td align="right">8</td>
 <td><sub>Sometimes Virginia, sometimes New Jersey.</sub></td>
 </tr>
 <tr>

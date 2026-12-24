@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
+| <a href="../qatar.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/qatar.md">🔥<br><sub>Contributors</sub><br><sub>🟡 772</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1030,9 +1030,9 @@
 | 388 | [Muhammed Shafeek](https://github.com/shafiiiq) <sub>&#64;shafiiiq</sub> | **4** | 38 | <sub>Qatar</sub> |
 | 389 | [Yassir Hiroli](https://github.com/yasssir04) <sub>&#64;yasssir04</sub> | **4** | 30 | <sub>Doha, Qatar</sub> |
 | 390 | [Muhammad Talha Khalid](https://github.com/muhammad-talha-khalid-1024) <sub>&#64;muhammad-talha-khalid-1024</sub> | **4** | 29 | <sub>Doha Tower, Doha, Qatar</sub> |
-| 391 | [Adel](https://github.com/ADEL-tec) <sub>&#64;ADEL-tec</sub> | **4** | 27 | <sub>Doha, Qatar</sub> |
-| 392 | [sabriboulahia2011](https://github.com/sabriboulahia2011) <sub>&#64;sabriboulahia2011</sub> | **4** | 27 | <sub>Qatar</sub> |
-| 393 | [ALIU SANUSI](https://github.com/sanusi-droid) <sub>&#64;sanusi-droid</sub> | **4** | 27 | <sub>Qatar</sub> |
+| 391 | [ALIU SANUSI](https://github.com/sanusi-droid) <sub>&#64;sanusi-droid</sub> | **4** | 28 | <sub>Qatar</sub> |
+| 392 | [Adel](https://github.com/ADEL-tec) <sub>&#64;ADEL-tec</sub> | **4** | 27 | <sub>Doha, Qatar</sub> |
+| 393 | [sabriboulahia2011](https://github.com/sabriboulahia2011) <sub>&#64;sabriboulahia2011</sub> | **4** | 27 | <sub>Qatar</sub> |
 | 394 | [Haniyah Umair](https://github.com/haniyahumair) <sub>&#64;haniyahumair</sub> | **4** | 25 | <sub>Qatar</sub> |
 | 395 | [Ammar Abdul Aziz](https://github.com/ammarabdulaziz) <sub>&#64;ammarabdulaziz</sub> | **4** | 23 | <sub>Doha, Qatar</sub> |
 | 396 | [Benyamin Mokhtarpour](https://github.com/benjimkh) <sub>&#64;benjimkh</sub> | **4** | 22 | <sub>Tehran-Qatar</sub> |

@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><a href="https://github.com/fmarazi"><img src="https://avatars.githubusercontent.com/u/219822104?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fmarazi"><b>Florian Ndjerie Marazi</b></a><br><sub>&#64;fmarazi</sub></td>
 <td align="right"><b>6</b></td>
-<td align="right">3</td>
+<td align="right">9</td>
 <td><sub>Chad</sub></td>
 </tr>
 <tr>

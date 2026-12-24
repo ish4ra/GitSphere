@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 778</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 781</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1064,8 +1064,8 @@
 | 422 | [Lester Barahona](https://github.com/lbarahona) <sub>&#64;lbarahona</sub> | **6** | 38 | <sub>San Pedro Sula, Honduras</sub> |
 | 423 | [Diego Cruz Mejia](https://github.com/diegofcm05) <sub>&#64;diegofcm05</sub> | **6** | 37 | <sub>Tegucigalpa, Honduras</sub> |
 | 424 | [Alejandro Valladares](https://github.com/avalladaresm) <sub>&#64;avalladaresm</sub> | **6** | 36 | <sub>Honduras</sub> |
-| 425 | [Oswaldo Antonio Sanchez](https://github.com/oswaldosan) <sub>&#64;oswaldosan</sub> | **6** | 36 | <sub>San Pedro Sula, Honduras</sub> |
-| 426 | [Marco Rodas](https://github.com/MarcoRodasW) <sub>&#64;MarcoRodasW</sub> | **6** | 35 | <sub>Puerto Cortés, Honduras.</sub> |
+| 425 | [Marco Rodas](https://github.com/MarcoRodasW) <sub>&#64;MarcoRodasW</sub> | **6** | 36 | <sub>Puerto Cortés, Honduras.</sub> |
+| 426 | [Oswaldo Antonio Sanchez](https://github.com/oswaldosan) <sub>&#64;oswaldosan</sub> | **6** | 36 | <sub>San Pedro Sula, Honduras</sub> |
 | 427 | [Maynor Peña](https://github.com/PENA98) <sub>&#64;PENA98</sub> | **6** | 29 | <sub>Honduras</sub> |
 | 428 | [Kelvin Jafeth Melgar Quiroz](https://github.com/kj-mel) <sub>&#64;kj-mel</sub> | **6** | 27 | <sub>Villanueva, Cortes, Honduras</sub> |
 | 429 | [Marco Martinez](https://github.com/marcomatutehn) <sub>&#64;marcomatutehn</sub> | **6** | 27 | <sub>Honduras</sub> |

@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/bansikah22"><img src="https://avatars.githubusercontent.com/u/180421787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bansikah22"><b>Noel Bansikah</b></a><br><sub>&#64;bansikah22</sub></td>
-<td align="right"><b>103</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">80</td>
 <td><sub>Bangangte, Cameroon</sub></td>
 </tr>
@@ -856,13 +856,13 @@
 | 222 | [Calson Chiatiah](https://github.com/n05la3) <sub>&#64;n05la3</sub> | **29** | 22 | <sub>Buea-Cameroon</sub> |
 | 223 | [Bright Efoo](https://github.com/BrightkyEfoo) <sub>&#64;BrightkyEfoo</sub> | **28** | 115 | <sub>Cameroon</sub> |
 | 224 | [Kamgo N Elton](https://github.com/kelton-glitch) <sub>&#64;kelton-glitch</sub> | **28** | 75 | <sub>Buea,Cameroon</sub> |
-| 225 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **28** | 38 | <sub>Cameroon</sub> |
-| 226 | [Miguel Florian Noumowe](https://github.com/Miguel-Florian) <sub>&#64;Miguel-Florian</sub> | **28** | 20 | <sub>Logbessou-Douala,Cameroun</sub> |
-| 227 | [Willy Joël TCHANA](https://github.com/willytchana) <sub>&#64;willytchana</sub> | **28** | 15 | <sub>Douala, Cameroon</sub> |
-| 228 | [Christian Yemele](https://github.com/Christiantyemele) <sub>&#64;Christiantyemele</sub> | **27** | 104 | <sub>Cameroon</sub> |
-| 229 | [Leonard Appelgryn](https://github.com/KaptainCS3) <sub>&#64;KaptainCS3</sub> | **27** | 98 | <sub>Douala Cameroun</sub> |
-| 230 | [Caleb Russel Elat](https://github.com/calebrussel77) <sub>&#64;calebrussel77</sub> | **27** | 69 | <sub>douala, cameroon</sub> |
-| 231 | [Tchankoumi Usher](https://github.com/USHER-PB) <sub>&#64;USHER-PB</sub> | **27** | 62 | <sub>Cameroon</sub> |
+| 225 | [Tchankoumi Usher](https://github.com/USHER-PB) <sub>&#64;USHER-PB</sub> | **28** | 62 | <sub>Cameroon</sub> |
+| 226 | [Ngha Boris](https://github.com/Ngha-Boris) <sub>&#64;Ngha-Boris</sub> | **28** | 38 | <sub>Cameroon</sub> |
+| 227 | [Miguel Florian Noumowe](https://github.com/Miguel-Florian) <sub>&#64;Miguel-Florian</sub> | **28** | 20 | <sub>Logbessou-Douala,Cameroun</sub> |
+| 228 | [Willy Joël TCHANA](https://github.com/willytchana) <sub>&#64;willytchana</sub> | **28** | 15 | <sub>Douala, Cameroon</sub> |
+| 229 | [Christian Yemele](https://github.com/Christiantyemele) <sub>&#64;Christiantyemele</sub> | **27** | 104 | <sub>Cameroon</sub> |
+| 230 | [Leonard Appelgryn](https://github.com/KaptainCS3) <sub>&#64;KaptainCS3</sub> | **27** | 98 | <sub>Douala Cameroun</sub> |
+| 231 | [Caleb Russel Elat](https://github.com/calebrussel77) <sub>&#64;calebrussel77</sub> | **27** | 69 | <sub>douala, cameroon</sub> |
 | 232 | [Touza Isaac](https://github.com/2zalab) <sub>&#64;2zalab</sub> | **27** | 57 | <sub>Maroua, Cameroun</sub> |
 | 233 | [Henschel NKETCHOGUE M.](https://github.com/miltonHenschel) <sub>&#64;miltonHenschel</sub> | **27** | 54 | <sub>Yaoundé, Cameroon</sub> |
 | 234 | [Alice Ndeh](https://github.com/alicendeh) <sub>&#64;alicendeh</sub> | **27** | 53 | <sub>Buea Cameroon</sub> |
@@ -1041,7 +1041,7 @@
 | 399 | [LeloKarma](https://github.com/LeloKarma) <sub>&#64;LeloKarma</sub> | **16** | 99 | <sub>Douala, Cameroon</sub> |
 | 400 | [Franck-Sorel](https://github.com/Franck-Sorel) <sub>&#64;Franck-Sorel</sub> | **16** | 72 | <sub>Cameroon</sub> |
 | 401 | [Agyingi Jan Royal](https://github.com/janWICKEDpro) <sub>&#64;janWICKEDpro</sub> | **16** | 70 | <sub>Buea, Cameroon</sub> |
-| 402 | [Tuheu Tchoubi Pempeme Moussa Fahdil](https://github.com/TUHEU) <sub>&#64;TUHEU</sub> | **16** | 64 | <sub>Cameroon</sub> |
+| 402 | [Tuheu Tchoubi Pempeme Moussa Fahdil](https://github.com/TUHEU) <sub>&#64;TUHEU</sub> | **16** | 66 | <sub>Cameroon</sub> |
 | 403 | [JUVENAL SINENG KENGNI](https://github.com/SKJUV) <sub>&#64;SKJUV</sub> | **16** | 51 | <sub>Cameroon</sub> |
 | 404 | [Kilua Zoldick](https://github.com/kiluazoldick) <sub>&#64;kiluazoldick</sub> | **16** | 50 | <sub>Douala Cameroun</sub> |
 | 405 | [NKONGA Andy](https://github.com/JantBogard) <sub>&#64;JantBogard</sub> | **16** | 47 | <sub>Cameroun</sub> |
@@ -1086,7 +1086,7 @@
 | 444 | [Jiku Godwill](https://github.com/Jikugodwill) <sub>&#64;Jikugodwill</sub> | **14** | 72 | <sub>Yaoundé, Cameroon</sub> |
 | 445 | [Kunga Derick Abongho](https://github.com/Dericko681) <sub>&#64;Dericko681</sub> | **14** | 69 | <sub>Bamenda, Cameroon</sub> |
 | 446 | [donemmanuelo](https://github.com/Donemmanuelo) <sub>&#64;Donemmanuelo</sub> | **14** | 66 | <sub>Bangangte, Cameroon</sub> |
-| 447 | [Achale Ebot](https://github.com/EbotProg) <sub>&#64;EbotProg</sub> | **14** | 63 | <sub>Buea, Cameroon</sub> |
+| 447 | [Achale Ebot](https://github.com/EbotProg) <sub>&#64;EbotProg</sub> | **14** | 64 | <sub>Buea, Cameroon</sub> |
 | 448 | [Tiza Talla](https://github.com/kurocifer) <sub>&#64;kurocifer</sub> | **14** | 60 | <sub>Cameroon</sub> |
 | 449 | [Arrey Tabe](https://github.com/ArreyTabe) <sub>&#64;ArreyTabe</sub> | **14** | 40 | <sub>Cameroon</sub> |
 | 450 | [Armand Meppa](https://github.com/ArmandMeppa) <sub>&#64;ArmandMeppa</sub> | **14** | 38 | <sub>Cameroon</sub> |
@@ -1100,7 +1100,7 @@
 | 458 | [Lancelot Oxford](https://github.com/PenpenBerboss) <sub>&#64;PenpenBerboss</sub> | **14** | 30 | <sub>Douala/cameroun</sub> |
 | 459 | [Mesha Vegas](https://github.com/Meshavegas) <sub>&#64;Meshavegas</sub> | **14** | 26 | <sub>Douala,Littoral, Cameroun</sub> |
 | 460 | [Kelly-Kingston](https://github.com/Ojay01) <sub>&#64;Ojay01</sub> | **14** | 26 | <sub>Douala Cameroon</sub> |
-| 461 | [Simo Simo Gildas](https://github.com/lastrat) <sub>&#64;lastrat</sub> | **14** | 22 | <sub>Yaounde Cameroun</sub> |
+| 461 | [Simo Simo Gildas](https://github.com/lastrat) <sub>&#64;lastrat</sub> | **14** | 24 | <sub>Yaounde Cameroun</sub> |
 | 462 | [Peter Kampete](https://github.com/PeterKampete) <sub>&#64;PeterKampete</sub> | **14** | 21 | <sub>Cameroon</sub> |
 | 463 | [Momo Tidjani](https://github.com/mty-tidjani) <sub>&#64;mty-tidjani</sub> | **14** | 20 | <sub>Cameroon, Yaounde</sub> |
 | 464 | [fogha](https://github.com/fogha) <sub>&#64;fogha</sub> | **14** | 18 | <sub>buea, Cameroon</sub> |
