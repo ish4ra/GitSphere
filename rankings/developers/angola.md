@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 949</sub></a> |
+| <a href="../angola.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/angola.md">🔥<br><sub>Contributors</sub><br><sub>🟡 956</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -180,7 +180,7 @@
 <td align="right">23</td>
 <td><a href="https://github.com/eliezerantonio"><img src="https://avatars.githubusercontent.com/u/47981638?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eliezerantonio"><b>Eliezer António</b></a><br><sub>&#64;eliezerantonio</sub></td>
 <td align="right"><b>133</b></td>
-<td align="right">201</td>
+<td align="right">202</td>
 <td><sub>Angola-Huíla</sub></td>
 </tr>
 <tr>
@@ -795,22 +795,22 @@
 | 161 | [Lando Rafael](https://github.com/lrafa3l) <sub>&#64;lrafa3l</sub> | **37** | 17 | <sub>Luanda - Angola</sub> |
 | 162 | [João Jamba](https://github.com/JambaGoDevCode) <sub>&#64;JambaGoDevCode</sub> | **36** | 116 | <sub>Angola, Luanda</sub> |
 | 163 | [Luciano Alfredo](https://github.com/lucianalfred) <sub>&#64;lucianalfred</sub> | **36** | 69 | <sub>Luanda-Angola</sub> |
-| 164 | [João Afonso Katombela](https://github.com/Katumbela) <sub>&#64;Katumbela</sub> | **36** | 53 | <sub>Angola</sub> |
-| 165 | [Rodrigo Lima](https://github.com/rniochy) <sub>&#64;rniochy</sub> | **36** | 47 | <sub>Luanda/Angola</sub> |
-| 166 | [Marnes Cassule](https://github.com/marnescassule) <sub>&#64;marnescassule</sub> | **36** | 42 | <sub>Luanda, Angola</sub> |
-| 167 | [Jairo Buto](https://github.com/Jairo-Domingos-Buto) <sub>&#64;Jairo-Domingos-Buto</sub> | **36** | 25 | <sub>Angola/Luanda/Viana</sub> |
-| 168 | [Paulo Armando](https://github.com/paulovictorarmando) <sub>&#64;paulovictorarmando</sub> | **36** | 25 | <sub>Luanda</sub> |
-| 169 | [Emanuel-Marques](https://github.com/Emanuel-Marques) <sub>&#64;Emanuel-Marques</sub> | **36** | 22 | <sub>Lobito, Benguela, Angola</sub> |
-| 170 | [Enoque Rogério](https://github.com/enoquerogerio) <sub>&#64;enoquerogerio</sub> | **36** | 17 | <sub>Luanda, Angola</sub> |
-| 171 | [Cordeiro Luís](https://github.com/corde177) <sub>&#64;corde177</sub> | **36** | 7 | <sub>Luanda - Angola</sub> |
-| 172 | [Henrique Ventura](https://github.com/trycode2018) <sub>&#64;trycode2018</sub> | **35** | 61 | <sub>Luanda-Angola</sub> |
-| 173 | [Edmilson Andrade](https://github.com/EdAndrade) <sub>&#64;EdAndrade</sub> | **35** | 45 | <sub>Angola/Luanda</sub> |
-| 174 | [Cláudio Victor](https://github.com/claudiovictors) <sub>&#64;claudiovictors</sub> | **35** | 30 | <sub>Angola</sub> |
-| 175 | [João Eduardo Panzo](https://github.com/eduardojpanzo) <sub>&#64;eduardojpanzo</sub> | **35** | 28 | <sub>Angola, Luanda</sub> |
-| 176 | [Giovanna Pinto](https://github.com/giomustcode) <sub>&#64;giomustcode</sub> | **35** | 16 | <sub>Angola</sub> |
-| 177 | [Adalberto Camosso](https://github.com/AdobeCss) <sub>&#64;AdobeCss</sub> | **35** | 14 | <sub>Angola</sub> |
-| 178 | [Arseniy Chekanov](https://github.com/SenchoPens) <sub>&#64;SenchoPens</sub> | **35** | 0 | <sub>Macondo</sub> |
-| 179 | [Francisco Fetapi](https://github.com/Francisco-Fetapi) <sub>&#64;Francisco-Fetapi</sub> | **34** | 62 | <sub>Lobito, Benguela, Angola</sub> |
+| 164 | [Rodrigo Lima](https://github.com/rniochy) <sub>&#64;rniochy</sub> | **36** | 47 | <sub>Luanda/Angola</sub> |
+| 165 | [Marnes Cassule](https://github.com/marnescassule) <sub>&#64;marnescassule</sub> | **36** | 42 | <sub>Luanda, Angola</sub> |
+| 166 | [Jairo Buto](https://github.com/Jairo-Domingos-Buto) <sub>&#64;Jairo-Domingos-Buto</sub> | **36** | 25 | <sub>Angola/Luanda/Viana</sub> |
+| 167 | [Paulo Armando](https://github.com/paulovictorarmando) <sub>&#64;paulovictorarmando</sub> | **36** | 25 | <sub>Luanda</sub> |
+| 168 | [Emanuel-Marques](https://github.com/Emanuel-Marques) <sub>&#64;Emanuel-Marques</sub> | **36** | 22 | <sub>Lobito, Benguela, Angola</sub> |
+| 169 | [Enoque Rogério](https://github.com/enoquerogerio) <sub>&#64;enoquerogerio</sub> | **36** | 17 | <sub>Luanda, Angola</sub> |
+| 170 | [Cordeiro Luís](https://github.com/corde177) <sub>&#64;corde177</sub> | **36** | 7 | <sub>Luanda - Angola</sub> |
+| 171 | [Henrique Ventura](https://github.com/trycode2018) <sub>&#64;trycode2018</sub> | **35** | 61 | <sub>Luanda-Angola</sub> |
+| 172 | [Edmilson Andrade](https://github.com/EdAndrade) <sub>&#64;EdAndrade</sub> | **35** | 45 | <sub>Angola/Luanda</sub> |
+| 173 | [Cláudio Victor](https://github.com/claudiovictors) <sub>&#64;claudiovictors</sub> | **35** | 30 | <sub>Angola</sub> |
+| 174 | [João Eduardo Panzo](https://github.com/eduardojpanzo) <sub>&#64;eduardojpanzo</sub> | **35** | 28 | <sub>Angola, Luanda</sub> |
+| 175 | [Giovanna Pinto](https://github.com/giomustcode) <sub>&#64;giomustcode</sub> | **35** | 16 | <sub>Angola</sub> |
+| 176 | [Adalberto Camosso](https://github.com/AdobeCss) <sub>&#64;AdobeCss</sub> | **35** | 14 | <sub>Angola</sub> |
+| 177 | [Arseniy Chekanov](https://github.com/SenchoPens) <sub>&#64;SenchoPens</sub> | **35** | 0 | <sub>Macondo</sub> |
+| 178 | [Francisco Fetapi](https://github.com/Francisco-Fetapi) <sub>&#64;Francisco-Fetapi</sub> | **34** | 62 | <sub>Lobito, Benguela, Angola</sub> |
+| 179 | [João Afonso Katombela](https://github.com/Katumbela) <sub>&#64;Katumbela</sub> | **34** | 53 | <sub>Angola</sub> |
 | 180 | [Jessé Inglês](https://github.com/JesseIngles) <sub>&#64;JesseIngles</sub> | **34** | 25 | <sub>Angola</sub> |
 | 181 | [Domingos Canhanga](https://github.com/dcanhanga) <sub>&#64;dcanhanga</sub> | **34** | 17 | <sub>Angola</sub> |
 | 182 | [Anderson Mário Neto](https://github.com/andersonmarioneto) <sub>&#64;andersonmarioneto</sub> | **34** | 15 | <sub>Talatona, Luanda - Angola</sub> |
@@ -1412,88 +1412,88 @@
 | 754 | [Gilson Bravo Chipombo](https://github.com/Gilson-chipombo) <sub>&#64;Gilson-chipombo</sub> | **8** | 72 | <sub>Angola</sub> |
 | 755 | [Romila Rangel](https://github.com/romilagui) <sub>&#64;romilagui</sub> | **8** | 71 | <sub>Luanda, Angola</sub> |
 | 756 | [João Conquia](https://github.com/C0nqu14) <sub>&#64;C0nqu14</sub> | **8** | 66 | <sub>Angola/Luanda</sub> |
-| 757 | [Bernardo Tati](https://github.com/Bernardo-git-dev) <sub>&#64;Bernardo-git-dev</sub> | **8** | 56 | <sub>Angola</sub> |
-| 758 | [AdilsonManuel1](https://github.com/AdilsonManuel1) <sub>&#64;AdilsonManuel1</sub> | **8** | 55 | <sub>Angola, Africa</sub> |
-| 759 | [Sousa Gaspar](https://github.com/sousadgaspar) <sub>&#64;sousadgaspar</sub> | **8** | 48 | <sub>Luanda - Angola</sub> |
-| 760 | [Manuel António](https://github.com/manuelfreitasc) <sub>&#64;manuelfreitasc</sub> | **8** | 44 | <sub>Angola</sub> |
-| 761 | [Gregório Francisco](https://github.com/gregoriofrancisco99) <sub>&#64;gregoriofrancisco99</sub> | **8** | 42 | <sub>Lobito, Benguela, Angola</sub> |
-| 762 | [Vicente Eduardo](https://github.com/VicenteEduardo) <sub>&#64;VicenteEduardo</sub> | **8** | 41 | <sub>Angola</sub> |
-| 763 | [Rui Paulo Calei](https://github.com/ruipaulocalei) <sub>&#64;ruipaulocalei</sub> | **8** | 39 | <sub>Luanda, Angola</sub> |
-| 764 | [Jeovani Paxe](https://github.com/kingsonPaxe) <sub>&#64;kingsonPaxe</sub> | **8** | 35 | <sub>Luanda, Angola</sub> |
-| 765 | [Leonildo Mazenda](https://github.com/LeoMazenda2) <sub>&#64;LeoMazenda2</sub> | **8** | 35 | <sub>Luanda / Angola</sub> |
-| 766 | [Gabriel Cavala](https://github.com/Gabriel092005) <sub>&#64;Gabriel092005</sub> | **8** | 33 | <sub>Angola Luanda</sub> |
-| 767 | [EUFRÁSIO QUIXINDO](https://github.com/QuixindoDev) <sub>&#64;QuixindoDev</sub> | **8** | 32 | <sub>Angola</sub> |
-| 768 | [GRUPO SIRIUS SA](https://github.com/DevSpaceAngola) <sub>&#64;DevSpaceAngola</sub> | **8** | 29 | <sub>Av. Pedro de Castro Van-Dúnem L…</sub> |
-| 769 | [Ngunga Dev](https://github.com/ngunga-dev) <sub>&#64;ngunga-dev</sub> | **8** | 28 | <sub>Angola</sub> |
-| 770 | [Parcidio Andre](https://github.com/parcidio) <sub>&#64;parcidio</sub> | **8** | 28 | <sub>Luanda</sub> |
-| 771 | [Elves Trindade](https://github.com/Script31) <sub>&#64;Script31</sub> | **8** | 28 | <sub>Angola</sub> |
-| 772 | [Celsovicente](https://github.com/Celsovicente) <sub>&#64;Celsovicente</sub> | **8** | 27 | <sub>Luanda</sub> |
-| 773 | [Wagner-Coche](https://github.com/dev003-mobile) <sub>&#64;dev003-mobile</sub> | **8** | 27 | <sub>Angola/Luanda</sub> |
-| 774 | [Dev Angolano](https://github.com/devangolano) <sub>&#64;devangolano</sub> | **8** | 27 | <sub>Luanda, Angola</sub> |
-| 775 | [pedro manuel](https://github.com/pedromael) <sub>&#64;pedromael</sub> | **8** | 26 | <sub>Angola</sub> |
-| 776 | [Gerson Manuel](https://github.com/gersonmanuel93) <sub>&#64;gersonmanuel93</sub> | **8** | 24 | <sub>Angola, Luanda</sub> |
-| 777 | [Leonardo Jorge](https://github.com/lleodev) <sub>&#64;lleodev</sub> | **8** | 24 | <sub>Luanda, Angola</sub> |
-| 778 | [Adilson Pedro](https://github.com/pedrocasdot) <sub>&#64;pedrocasdot</sub> | **8** | 24 | <sub>Luanda/Angola</sub> |
-| 779 | [Valentim Prado (v7l3nt1m)](https://github.com/V7l3nt1m) <sub>&#64;V7l3nt1m</sub> | **8** | 23 | <sub>Angola</sub> |
-| 780 | [johnsimon21](https://github.com/johnsimon21) <sub>&#64;johnsimon21</sub> | **8** | 22 | <sub>Luanda/Angola</sub> |
-| 781 | [Ismélio Cori](https://github.com/Cori-YS) <sub>&#64;Cori-YS</sub> | **8** | 21 | <sub>Angola, Luanda</sub> |
-| 782 | [Kahilo Massango](https://github.com/KahiloMassango) <sub>&#64;KahiloMassango</sub> | **8** | 20 | <sub>Luanda, Angola</sub> |
-| 783 | [RatinhoFivem](https://github.com/RatinhoFivem) <sub>&#64;RatinhoFivem</sub> | **8** | 20 | <sub>Angola</sub> |
-| 784 | [Victor Nanga](https://github.com/vnanga) <sub>&#64;vnanga</sub> | **8** | 20 | <sub>Angola</sub> |
-| 785 | [Álvaro Mbeia Daniel Miguel](https://github.com/AlvaroMbeiaDanie1234) <sub>&#64;AlvaroMbeiaDanie1234</sub> | **8** | 19 | <sub>Angola</sub> |
-| 786 | [Josemar Vicente](https://github.com/josemarVicente) <sub>&#64;josemarVicente</sub> | **8** | 17 | <sub>Luanda, Angola</sub> |
-| 787 | [Bernarda Gonçalves](https://github.com/BernardaGoncalves) <sub>&#64;BernardaGoncalves</sub> | **8** | 16 | <sub>Luanda, Angola</sub> |
-| 788 | [Evandro Armando](https://github.com/BleassingChange) <sub>&#64;BleassingChange</sub> | **8** | 16 | <sub>Angola</sub> |
-| 789 | [Josué Panzo](https://github.com/josuepanzo) <sub>&#64;josuepanzo</sub> | **8** | 16 | <sub>Luanda, Angola</sub> |
-| 790 | [Martins Isata](https://github.com/martinsisata) <sub>&#64;martinsisata</sub> | **8** | 16 | <sub>Luanda-Angola</sub> |
-| 791 | [Adowalma Adão](https://github.com/Adowalma) <sub>&#64;Adowalma</sub> | **8** | 15 | <sub>Angola</sub> |
-| 792 | [Armando](https://github.com/ArmandoKatito10) <sub>&#64;ArmandoKatito10</sub> | **8** | 15 | <sub>Angola</sub> |
-| 793 | [Bráulio Bernardo](https://github.com/brauliobernardo) <sub>&#64;brauliobernardo</sub> | **8** | 15 | <sub>Luanda - Angola</sub> |
-| 794 | [Henrique Da Silva](https://github.com/Henriques-Da-Silva) <sub>&#64;Henriques-Da-Silva</sub> | **8** | 15 | <sub>Luanda</sub> |
-| 795 | [Jorge Kiosa](https://github.com/jorgekiosa) <sub>&#64;jorgekiosa</sub> | **8** | 15 | <sub>Luanda/Angola</sub> |
-| 796 | [Loid Machado](https://github.com/LoidMachado) <sub>&#64;LoidMachado</sub> | **8** | 15 | <sub>Angola</sub> |
-| 797 | [Ismael Alfredo](https://github.com/milongoalfredo) <sub>&#64;milongoalfredo</sub> | **8** | 15 | <sub>Luanda, Angola</sub> |
-| 798 | [Aijá Gourgel](https://github.com/Always-Thinking44) <sub>&#64;Always-Thinking44</sub> | **8** | 14 | <sub>Luanda, Angola</sub> |
-| 799 | [Guilherme Filipe](https://github.com/Guino207) <sub>&#64;Guino207</sub> | **8** | 14 | <sub>Angola/Luanda</sub> |
-| 800 | [Romeu Gomes](https://github.com/meugomes) <sub>&#64;meugomes</sub> | **8** | 13 | <sub>Luanda-Angola</sub> |
-| 801 | [Manuela de Oliveira (António)](https://github.com/Moa-old-coder) <sub>&#64;Moa-old-coder</sub> | **8** | 13 | <sub>Luanda, Angola</sub> |
-| 802 | [Pascoal Nzola Tondo](https://github.com/pascoalnzola) <sub>&#64;pascoalnzola</sub> | **8** | 13 | <sub>Camama, Luanda, Angola</sub> |
-| 803 | [Leonel da costa](https://github.com/leonelCosta) <sub>&#64;leonelCosta</sub> | **8** | 12 | <sub>Luanda-Angola</sub> |
-| 804 | [Bruno Banguela](https://github.com/bjbmiguel) <sub>&#64;bjbmiguel</sub> | **8** | 11 | <sub>Angola - Luanda</sub> |
-| 805 | [Adolfo Figueiredo](https://github.com/AdolfoFigueiredo) <sub>&#64;AdolfoFigueiredo</sub> | **8** | 10 | <sub>Luanda, Angola</sub> |
-| 806 | [Daisy](https://github.com/daisyss-ai) <sub>&#64;daisyss-ai</sub> | **8** | 10 | <sub>Angola</sub> |
-| 807 | [Faustin Manuel](https://github.com/fmanuel98) <sub>&#64;fmanuel98</sub> | **8** | 10 | <sub>Luanda, Angola</sub> |
-| 808 | [Gabriel Ângelo](https://github.com/Gabriel-Angelo712) <sub>&#64;Gabriel-Angelo712</sub> | **8** | 10 | <sub>Luanda/Angola</sub> |
-| 809 | [Joel Camuenho](https://github.com/Kingzincx) <sub>&#64;Kingzincx</sub> | **8** | 10 | <sub>Angola</sub> |
-| 810 | [Dumilde Silva](https://github.com/DJimy11) <sub>&#64;DJimy11</sub> | **8** | 9 | <sub>Luanda,Cacuaco,Sequele</sub> |
-| 811 | [Frank Ramirez](https://github.com/fmcesar90) <sub>&#64;fmcesar90</sub> | **8** | 9 | <sub>Angola</sub> |
-| 812 | [Emanuel Moura](https://github.com/Epokuiso) <sub>&#64;Epokuiso</sub> | **8** | 8 | <sub>Angola, Luanda</sub> |
-| 813 | [Luís Kediambiko Pedro](https://github.com/Luis-Kediambiko) <sub>&#64;Luis-Kediambiko</sub> | **8** | 8 | <sub>Viana, luanda, Angola</sub> |
-| 814 | [Elliott Segunda](https://github.com/Elliottsegunda) <sub>&#64;Elliottsegunda</sub> | **8** | 7 | <sub>Luanda, Angola</sub> |
-| 815 | [Otniel Neto](https://github.com/JSITCODING) <sub>&#64;JSITCODING</sub> | **8** | 7 | <sub>Angola</sub> |
-| 816 | [Mateus Nelito](https://github.com/mateusnelito) <sub>&#64;mateusnelito</sub> | **8** | 7 | <sub>Luanda, Angola</sub> |
-| 817 | [Amilton Bandeira](https://github.com/amiltonbandeira) <sub>&#64;amiltonbandeira</sub> | **8** | 6 | <sub>Luanda , Angola</sub> |
-| 818 | [Roger Herany](https://github.com/HeranyRC) <sub>&#64;HeranyRC</sub> | **8** | 6 | <sub>Angola</sub> |
-| 819 | [Obed Jorge](https://github.com/obedjorge22) <sub>&#64;obedjorge22</sub> | **8** | 6 | <sub>Luanda, Angola</sub> |
-| 820 | [Orvando Raúl](https://github.com/orvandoraul24) <sub>&#64;orvandoraul24</sub> | **8** | 6 | <sub>Luanda</sub> |
-| 821 | [Paulo-Faustino](https://github.com/Paulo-Faustino) <sub>&#64;Paulo-Faustino</sub> | **8** | 6 | <sub>Angola</sub> |
-| 822 | [Tavares Aguinaldo](https://github.com/trapX08) <sub>&#64;trapX08</sub> | **8** | 6 | <sub>Luanda - Angola</sub> |
-| 823 | [Crisfanio António Gonçalves](https://github.com/Crisfanio-Goncalves) <sub>&#64;Crisfanio-Goncalves</sub> | **8** | 5 | <sub>Rua Cmdt. Arguelles, Bairro Pre…</sub> |
-| 824 | [Sachimuco Filipe](https://github.com/FilsonFilipe) <sub>&#64;FilsonFilipe</sub> | **8** | 5 | <sub>Angola</sub> |
-| 825 | [Henrijomel Ribeiro](https://github.com/Henrijomel) <sub>&#64;Henrijomel</sub> | **8** | 5 | <sub>Angola</sub> |
-| 826 | [Alberto Madalena Cativa](https://github.com/AlbertoCativa) <sub>&#64;AlbertoCativa</sub> | **8** | 4 | <sub>Luanda</sub> |
-| 827 | [Augusto Guilherme](https://github.com/AugustomcGuilherme) <sub>&#64;AugustomcGuilherme</sub> | **8** | 4 | <sub>Angola</sub> |
-| 828 | [Paulo Matos](https://github.com/batalhadematos) <sub>&#64;batalhadematos</sub> | **8** | 4 | <sub>Angola</sub> |
-| 829 | [Eduardo Armando Kubanza](https://github.com/eduardoarmandokubanza17) <sub>&#64;eduardoarmandokubanza17</sub> | **8** | 4 | <sub>Luanda \ Angola</sub> |
-| 830 | [Rubem Ramos](https://github.com/rubemjorgeramos-coder) <sub>&#64;rubemjorgeramos-coder</sub> | **8** | 3 | <sub>Angola/Luanda</sub> |
-| 831 | [Gonçalves Felizardo](https://github.com/G-Felizardo) <sub>&#64;G-Felizardo</sub> | **8** | 2 | <sub>Angola, Kuanza-Sul, Sumbe Zona…</sub> |
-| 832 | [Luís Pedro Adriano](https://github.com/luispedroadriano) <sub>&#64;luispedroadriano</sub> | **8** | 2 | <sub>Luanda - Angola</sub> |
-| 833 | [Neivis Massunga](https://github.com/NeiviMassunga) <sub>&#64;NeiviMassunga</sub> | **8** | 2 | <sub>Uíge - Angola</sub> |
-| 834 | [Diamantino Pedro LM](https://github.com/DiamantinoPedroDKM) <sub>&#64;DiamantinoPedroDKM</sub> | **8** | 1 | <sub>Luanda, Angola</sub> |
-| 835 | [Samuel Zage](https://github.com/pro2szage) <sub>&#64;pro2szage</sub> | **8** | 1 | <sub>Malanje-Angola</sub> |
-| 836 | [eclipsesolutions.ao](https://github.com/eclipsesolutions2-glitch) <sub>&#64;eclipsesolutions2-glitch</sub> | **8** | 0 | <sub>Angola</sub> |
-| 837 | [CEO](https://github.com/V4gotten) <sub>&#64;V4gotten</sub> | **8** | 0 | <sub>Angola</sub> |
-| 838 | [Dedaldino Papelo](https://github.com/Dedaldino-Papelo) <sub>&#64;Dedaldino-Papelo</sub> | **7** | 81 | <sub>Luanda</sub> |
+| 757 | [AdilsonManuel1](https://github.com/AdilsonManuel1) <sub>&#64;AdilsonManuel1</sub> | **8** | 55 | <sub>Angola, Africa</sub> |
+| 758 | [Sousa Gaspar](https://github.com/sousadgaspar) <sub>&#64;sousadgaspar</sub> | **8** | 48 | <sub>Luanda - Angola</sub> |
+| 759 | [Manuel António](https://github.com/manuelfreitasc) <sub>&#64;manuelfreitasc</sub> | **8** | 44 | <sub>Angola</sub> |
+| 760 | [Gregório Francisco](https://github.com/gregoriofrancisco99) <sub>&#64;gregoriofrancisco99</sub> | **8** | 42 | <sub>Lobito, Benguela, Angola</sub> |
+| 761 | [Vicente Eduardo](https://github.com/VicenteEduardo) <sub>&#64;VicenteEduardo</sub> | **8** | 41 | <sub>Angola</sub> |
+| 762 | [Rui Paulo Calei](https://github.com/ruipaulocalei) <sub>&#64;ruipaulocalei</sub> | **8** | 39 | <sub>Luanda, Angola</sub> |
+| 763 | [Jeovani Paxe](https://github.com/kingsonPaxe) <sub>&#64;kingsonPaxe</sub> | **8** | 35 | <sub>Luanda, Angola</sub> |
+| 764 | [Leonildo Mazenda](https://github.com/LeoMazenda2) <sub>&#64;LeoMazenda2</sub> | **8** | 35 | <sub>Luanda / Angola</sub> |
+| 765 | [Gabriel Cavala](https://github.com/Gabriel092005) <sub>&#64;Gabriel092005</sub> | **8** | 33 | <sub>Angola Luanda</sub> |
+| 766 | [EUFRÁSIO QUIXINDO](https://github.com/QuixindoDev) <sub>&#64;QuixindoDev</sub> | **8** | 32 | <sub>Angola</sub> |
+| 767 | [GRUPO SIRIUS SA](https://github.com/DevSpaceAngola) <sub>&#64;DevSpaceAngola</sub> | **8** | 29 | <sub>Av. Pedro de Castro Van-Dúnem L…</sub> |
+| 768 | [Ngunga Dev](https://github.com/ngunga-dev) <sub>&#64;ngunga-dev</sub> | **8** | 28 | <sub>Angola</sub> |
+| 769 | [Parcidio Andre](https://github.com/parcidio) <sub>&#64;parcidio</sub> | **8** | 28 | <sub>Luanda</sub> |
+| 770 | [Elves Trindade](https://github.com/Script31) <sub>&#64;Script31</sub> | **8** | 28 | <sub>Angola</sub> |
+| 771 | [Celsovicente](https://github.com/Celsovicente) <sub>&#64;Celsovicente</sub> | **8** | 27 | <sub>Luanda</sub> |
+| 772 | [Wagner-Coche](https://github.com/dev003-mobile) <sub>&#64;dev003-mobile</sub> | **8** | 27 | <sub>Angola/Luanda</sub> |
+| 773 | [Dev Angolano](https://github.com/devangolano) <sub>&#64;devangolano</sub> | **8** | 27 | <sub>Luanda, Angola</sub> |
+| 774 | [pedro manuel](https://github.com/pedromael) <sub>&#64;pedromael</sub> | **8** | 26 | <sub>Angola</sub> |
+| 775 | [Gerson Manuel](https://github.com/gersonmanuel93) <sub>&#64;gersonmanuel93</sub> | **8** | 24 | <sub>Angola, Luanda</sub> |
+| 776 | [Leonardo Jorge](https://github.com/lleodev) <sub>&#64;lleodev</sub> | **8** | 24 | <sub>Luanda, Angola</sub> |
+| 777 | [Adilson Pedro](https://github.com/pedrocasdot) <sub>&#64;pedrocasdot</sub> | **8** | 24 | <sub>Luanda/Angola</sub> |
+| 778 | [Valentim Prado (v7l3nt1m)](https://github.com/V7l3nt1m) <sub>&#64;V7l3nt1m</sub> | **8** | 23 | <sub>Angola</sub> |
+| 779 | [johnsimon21](https://github.com/johnsimon21) <sub>&#64;johnsimon21</sub> | **8** | 22 | <sub>Luanda/Angola</sub> |
+| 780 | [Ismélio Cori](https://github.com/Cori-YS) <sub>&#64;Cori-YS</sub> | **8** | 21 | <sub>Angola, Luanda</sub> |
+| 781 | [Kahilo Massango](https://github.com/KahiloMassango) <sub>&#64;KahiloMassango</sub> | **8** | 20 | <sub>Luanda, Angola</sub> |
+| 782 | [RatinhoFivem](https://github.com/RatinhoFivem) <sub>&#64;RatinhoFivem</sub> | **8** | 20 | <sub>Angola</sub> |
+| 783 | [Victor Nanga](https://github.com/vnanga) <sub>&#64;vnanga</sub> | **8** | 20 | <sub>Angola</sub> |
+| 784 | [Álvaro Mbeia Daniel Miguel](https://github.com/AlvaroMbeiaDanie1234) <sub>&#64;AlvaroMbeiaDanie1234</sub> | **8** | 19 | <sub>Angola</sub> |
+| 785 | [Josemar Vicente](https://github.com/josemarVicente) <sub>&#64;josemarVicente</sub> | **8** | 17 | <sub>Luanda, Angola</sub> |
+| 786 | [Bernarda Gonçalves](https://github.com/BernardaGoncalves) <sub>&#64;BernardaGoncalves</sub> | **8** | 16 | <sub>Luanda, Angola</sub> |
+| 787 | [Evandro Armando](https://github.com/BleassingChange) <sub>&#64;BleassingChange</sub> | **8** | 16 | <sub>Angola</sub> |
+| 788 | [Josué Panzo](https://github.com/josuepanzo) <sub>&#64;josuepanzo</sub> | **8** | 16 | <sub>Luanda, Angola</sub> |
+| 789 | [Martins Isata](https://github.com/martinsisata) <sub>&#64;martinsisata</sub> | **8** | 16 | <sub>Luanda-Angola</sub> |
+| 790 | [Adowalma Adão](https://github.com/Adowalma) <sub>&#64;Adowalma</sub> | **8** | 15 | <sub>Angola</sub> |
+| 791 | [Armando](https://github.com/ArmandoKatito10) <sub>&#64;ArmandoKatito10</sub> | **8** | 15 | <sub>Angola</sub> |
+| 792 | [Bráulio Bernardo](https://github.com/brauliobernardo) <sub>&#64;brauliobernardo</sub> | **8** | 15 | <sub>Luanda - Angola</sub> |
+| 793 | [Henrique Da Silva](https://github.com/Henriques-Da-Silva) <sub>&#64;Henriques-Da-Silva</sub> | **8** | 15 | <sub>Luanda</sub> |
+| 794 | [Jorge Kiosa](https://github.com/jorgekiosa) <sub>&#64;jorgekiosa</sub> | **8** | 15 | <sub>Luanda/Angola</sub> |
+| 795 | [Loid Machado](https://github.com/LoidMachado) <sub>&#64;LoidMachado</sub> | **8** | 15 | <sub>Angola</sub> |
+| 796 | [Ismael Alfredo](https://github.com/milongoalfredo) <sub>&#64;milongoalfredo</sub> | **8** | 15 | <sub>Luanda, Angola</sub> |
+| 797 | [Aijá Gourgel](https://github.com/Always-Thinking44) <sub>&#64;Always-Thinking44</sub> | **8** | 14 | <sub>Luanda, Angola</sub> |
+| 798 | [Guilherme Filipe](https://github.com/Guino207) <sub>&#64;Guino207</sub> | **8** | 14 | <sub>Angola/Luanda</sub> |
+| 799 | [Romeu Gomes](https://github.com/meugomes) <sub>&#64;meugomes</sub> | **8** | 13 | <sub>Luanda-Angola</sub> |
+| 800 | [Manuela de Oliveira (António)](https://github.com/Moa-old-coder) <sub>&#64;Moa-old-coder</sub> | **8** | 13 | <sub>Luanda, Angola</sub> |
+| 801 | [Pascoal Nzola Tondo](https://github.com/pascoalnzola) <sub>&#64;pascoalnzola</sub> | **8** | 13 | <sub>Camama, Luanda, Angola</sub> |
+| 802 | [Leonel da costa](https://github.com/leonelCosta) <sub>&#64;leonelCosta</sub> | **8** | 12 | <sub>Luanda-Angola</sub> |
+| 803 | [Bruno Banguela](https://github.com/bjbmiguel) <sub>&#64;bjbmiguel</sub> | **8** | 11 | <sub>Angola - Luanda</sub> |
+| 804 | [Adolfo Figueiredo](https://github.com/AdolfoFigueiredo) <sub>&#64;AdolfoFigueiredo</sub> | **8** | 10 | <sub>Luanda, Angola</sub> |
+| 805 | [Daisy](https://github.com/daisyss-ai) <sub>&#64;daisyss-ai</sub> | **8** | 10 | <sub>Angola</sub> |
+| 806 | [Faustin Manuel](https://github.com/fmanuel98) <sub>&#64;fmanuel98</sub> | **8** | 10 | <sub>Luanda, Angola</sub> |
+| 807 | [Gabriel Ângelo](https://github.com/Gabriel-Angelo712) <sub>&#64;Gabriel-Angelo712</sub> | **8** | 10 | <sub>Luanda/Angola</sub> |
+| 808 | [Joel Camuenho](https://github.com/Kingzincx) <sub>&#64;Kingzincx</sub> | **8** | 10 | <sub>Angola</sub> |
+| 809 | [Dumilde Silva](https://github.com/DJimy11) <sub>&#64;DJimy11</sub> | **8** | 9 | <sub>Luanda,Cacuaco,Sequele</sub> |
+| 810 | [Frank Ramirez](https://github.com/fmcesar90) <sub>&#64;fmcesar90</sub> | **8** | 9 | <sub>Angola</sub> |
+| 811 | [Emanuel Moura](https://github.com/Epokuiso) <sub>&#64;Epokuiso</sub> | **8** | 8 | <sub>Angola, Luanda</sub> |
+| 812 | [Luís Kediambiko Pedro](https://github.com/Luis-Kediambiko) <sub>&#64;Luis-Kediambiko</sub> | **8** | 8 | <sub>Viana, luanda, Angola</sub> |
+| 813 | [Elliott Segunda](https://github.com/Elliottsegunda) <sub>&#64;Elliottsegunda</sub> | **8** | 7 | <sub>Luanda, Angola</sub> |
+| 814 | [Otniel Neto](https://github.com/JSITCODING) <sub>&#64;JSITCODING</sub> | **8** | 7 | <sub>Angola</sub> |
+| 815 | [Mateus Nelito](https://github.com/mateusnelito) <sub>&#64;mateusnelito</sub> | **8** | 7 | <sub>Luanda, Angola</sub> |
+| 816 | [Amilton Bandeira](https://github.com/amiltonbandeira) <sub>&#64;amiltonbandeira</sub> | **8** | 6 | <sub>Luanda , Angola</sub> |
+| 817 | [Roger Herany](https://github.com/HeranyRC) <sub>&#64;HeranyRC</sub> | **8** | 6 | <sub>Angola</sub> |
+| 818 | [Obed Jorge](https://github.com/obedjorge22) <sub>&#64;obedjorge22</sub> | **8** | 6 | <sub>Luanda, Angola</sub> |
+| 819 | [Orvando Raúl](https://github.com/orvandoraul24) <sub>&#64;orvandoraul24</sub> | **8** | 6 | <sub>Luanda</sub> |
+| 820 | [Paulo-Faustino](https://github.com/Paulo-Faustino) <sub>&#64;Paulo-Faustino</sub> | **8** | 6 | <sub>Angola</sub> |
+| 821 | [Tavares Aguinaldo](https://github.com/trapX08) <sub>&#64;trapX08</sub> | **8** | 6 | <sub>Luanda - Angola</sub> |
+| 822 | [Crisfanio António Gonçalves](https://github.com/Crisfanio-Goncalves) <sub>&#64;Crisfanio-Goncalves</sub> | **8** | 5 | <sub>Rua Cmdt. Arguelles, Bairro Pre…</sub> |
+| 823 | [Sachimuco Filipe](https://github.com/FilsonFilipe) <sub>&#64;FilsonFilipe</sub> | **8** | 5 | <sub>Angola</sub> |
+| 824 | [Henrijomel Ribeiro](https://github.com/Henrijomel) <sub>&#64;Henrijomel</sub> | **8** | 5 | <sub>Angola</sub> |
+| 825 | [Alberto Madalena Cativa](https://github.com/AlbertoCativa) <sub>&#64;AlbertoCativa</sub> | **8** | 4 | <sub>Luanda</sub> |
+| 826 | [Augusto Guilherme](https://github.com/AugustomcGuilherme) <sub>&#64;AugustomcGuilherme</sub> | **8** | 4 | <sub>Angola</sub> |
+| 827 | [Paulo Matos](https://github.com/batalhadematos) <sub>&#64;batalhadematos</sub> | **8** | 4 | <sub>Angola</sub> |
+| 828 | [Eduardo Armando Kubanza](https://github.com/eduardoarmandokubanza17) <sub>&#64;eduardoarmandokubanza17</sub> | **8** | 4 | <sub>Luanda \ Angola</sub> |
+| 829 | [Rubem Ramos](https://github.com/rubemjorgeramos-coder) <sub>&#64;rubemjorgeramos-coder</sub> | **8** | 3 | <sub>Angola/Luanda</sub> |
+| 830 | [Gonçalves Felizardo](https://github.com/G-Felizardo) <sub>&#64;G-Felizardo</sub> | **8** | 2 | <sub>Angola, Kuanza-Sul, Sumbe Zona…</sub> |
+| 831 | [Luís Pedro Adriano](https://github.com/luispedroadriano) <sub>&#64;luispedroadriano</sub> | **8** | 2 | <sub>Luanda - Angola</sub> |
+| 832 | [Neivis Massunga](https://github.com/NeiviMassunga) <sub>&#64;NeiviMassunga</sub> | **8** | 2 | <sub>Uíge - Angola</sub> |
+| 833 | [Diamantino Pedro LM](https://github.com/DiamantinoPedroDKM) <sub>&#64;DiamantinoPedroDKM</sub> | **8** | 1 | <sub>Luanda, Angola</sub> |
+| 834 | [Samuel Zage](https://github.com/pro2szage) <sub>&#64;pro2szage</sub> | **8** | 1 | <sub>Malanje-Angola</sub> |
+| 835 | [eclipsesolutions.ao](https://github.com/eclipsesolutions2-glitch) <sub>&#64;eclipsesolutions2-glitch</sub> | **8** | 0 | <sub>Angola</sub> |
+| 836 | [CEO](https://github.com/V4gotten) <sub>&#64;V4gotten</sub> | **8** | 0 | <sub>Angola</sub> |
+| 837 | [Dedaldino Papelo](https://github.com/Dedaldino-Papelo) <sub>&#64;Dedaldino-Papelo</sub> | **7** | 81 | <sub>Luanda</sub> |
+| 838 | [Bernardo Tati](https://github.com/Bernardo-git-dev) <sub>&#64;Bernardo-git-dev</sub> | **7** | 56 | <sub>Angola</sub> |
 | 839 | [Kuenda Love](https://github.com/kuendalove00) <sub>&#64;kuendalove00</sub> | **7** | 51 | <sub>Luanda, Angola</sub> |
 | 840 | [Paulo G. Gonçalo João](https://github.com/pauloggdev) <sub>&#64;pauloggdev</sub> | **7** | 51 | <sub>Luanda, Angola</sub> |
 | 841 | [Bruno Serrão](https://github.com/brunosserrao) <sub>&#64;brunosserrao</sub> | **7** | 46 | <sub>Luanda, Angola.</sub> |

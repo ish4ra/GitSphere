@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Southern Africa</sub>
 
-| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 584</sub> |
+| <a href="../botswana.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/botswana.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 590</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>584</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>590</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;39k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BW.json">JSON</a>
 
 </div>
 
@@ -872,7 +872,7 @@
 </tr>
 <tr>
 <td align="right">95</td>
-<td><a href="https://github.com/neelomimipilane"><img src="https://avatars.githubusercontent.com/u/198040816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neelomimipilane"><b>Neelo Mimi Pilane</b></a><br><sub>&#64;neelomimipilane · 4 followers</sub></td>
+<td><a href="https://github.com/neelomimipilane"><img src="https://avatars.githubusercontent.com/u/198040816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/neelomimipilane"><b>Neelo Mimi Pilane</b></a><br><sub>&#64;neelomimipilane · 3 followers</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">50</td>
 <td align="right">12</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–584
+### Ranks 101–590
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–584</b></summary>
+<summary><b>Ranks 501–590</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1425,15 +1425,21 @@
 | 573 | [Kehumile kgaodi](https://github.com/kgaodikehumile) <sub>&#64;kgaodikehumile</sub> | **1** | 0 | 0 | 0 | 0 |
 | 574 | [Kgotla Mokgaotsane](https://github.com/KgotlaBathoMokgaotsane) <sub>&#64;KgotlaBathoMokgaotsane</sub> | **1** | 0 | 0 | 0 | 0 |
 | 575 | [Khumo Mosetlha](https://github.com/khumomosetlha) <sub>&#64;khumomosetlha</sub> | **1** | 0 | 0 | 0 | 0 |
-| 576 | [Dubitans Thomas](https://github.com/KOaitse) <sub>&#64;KOaitse</sub> | **1** | 0 | 0 | 0 | 0 |
-| 577 | [Lyden Wame Sebinyane](https://github.com/lwse-1) <sub>&#64;lwse-1</sub> | **1** | 0 | 0 | 0 | 0 |
-| 578 | [Neo Megan Nthebolang](https://github.com/Nthebolang) <sub>&#64;Nthebolang</sub> | **1** | 0 | 0 | 0 | 0 |
-| 579 | [Oneh Martha Lebogang](https://github.com/OnehML) <sub>&#64;OnehML</sub> | **1** | 0 | 0 | 0 | 0 |
-| 580 | [Patlo Seretse](https://github.com/PatloSeretse) <sub>&#64;PatloSeretse</sub> | **1** | 0 | 0 | 0 | 0 |
-| 581 | [Oreneetse Ripley Wadikonyana](https://github.com/RipleyDesignsStuff) <sub>&#64;RipleyDesignsStuff</sub> | **1** | 0 | 0 | 0 | 0 |
-| 582 | [Shawn Austin](https://github.com/Shawn720-debug) <sub>&#64;Shawn720-debug</sub> | **1** | 0 | 0 | 0 | 0 |
-| 583 | [Chemelani Solomon](https://github.com/solly267) <sub>&#64;solly267</sub> | **1** | 0 | 0 | 0 | 0 |
-| 584 | [Edward Zimudzi](https://github.com/zimudzie) <sub>&#64;zimudzie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 576 | [Leatile King Baaitse](https://github.com/kingbaaitse-hmcp) <sub>&#64;kingbaaitse-hmcp</sub> | **1** | 0 | 0 | 0 | 0 |
+| 577 | [Thetele Lizibó Brighton JR. Yosef Ben-M…](https://github.com/KingLiziboXVIII) <sub>&#64;KingLiziboXVIII</sub> | **1** | 0 | 0 | 0 | 0 |
+| 578 | [Dubitans Thomas](https://github.com/KOaitse) <sub>&#64;KOaitse</sub> | **1** | 0 | 0 | 0 | 0 |
+| 579 | [kelello rampoka](https://github.com/krampoka95-star) <sub>&#64;krampoka95-star</sub> | **1** | 0 | 0 | 0 | 0 |
+| 580 | [Rose-kurwana](https://github.com/kurwanamesiahrose-art) <sub>&#64;kurwanamesiahrose-art</sub> | **1** | 0 | 0 | 0 | 0 |
+| 581 | [Lame Lucas](https://github.com/lame-lucas-bw) <sub>&#64;lame-lucas-bw</sub> | **1** | 0 | 0 | 0 | 0 |
+| 582 | [Lameonty](https://github.com/Lameonty) <sub>&#64;Lameonty</sub> | **1** | 0 | 0 | 0 | 0 |
+| 583 | [Lyden Wame Sebinyane](https://github.com/lwse-1) <sub>&#64;lwse-1</sub> | **1** | 0 | 0 | 0 | 0 |
+| 584 | [Neo Megan Nthebolang](https://github.com/Nthebolang) <sub>&#64;Nthebolang</sub> | **1** | 0 | 0 | 0 | 0 |
+| 585 | [Oneh Martha Lebogang](https://github.com/OnehML) <sub>&#64;OnehML</sub> | **1** | 0 | 0 | 0 | 0 |
+| 586 | [Patlo Seretse](https://github.com/PatloSeretse) <sub>&#64;PatloSeretse</sub> | **1** | 0 | 0 | 0 | 0 |
+| 587 | [Oreneetse Ripley Wadikonyana](https://github.com/RipleyDesignsStuff) <sub>&#64;RipleyDesignsStuff</sub> | **1** | 0 | 0 | 0 | 0 |
+| 588 | [Shawn Austin](https://github.com/Shawn720-debug) <sub>&#64;Shawn720-debug</sub> | **1** | 0 | 0 | 0 | 0 |
+| 589 | [Chemelani Solomon](https://github.com/solly267) <sub>&#64;solly267</sub> | **1** | 0 | 0 | 0 | 0 |
+| 590 | [Edward Zimudzi](https://github.com/zimudzie) <sub>&#64;zimudzie</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1497,7 +1503,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,256 of 1,346 discovered developers (90 awaiting measurement).
+- **Measured:** 1,264 of 1,346 discovered developers (82 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 113 of 118 in round 1.

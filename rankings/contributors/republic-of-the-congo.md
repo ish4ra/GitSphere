@@ -224,19 +224,19 @@
 </tr>
 <tr>
 <td align="right">23</td>
-<td><a href="https://github.com/eusebiongoy"><img src="https://avatars.githubusercontent.com/u/218754661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eusebiongoy"><b>Eusebio Ngoy</b></a><br><sub>&#64;eusebiongoy · 0 followers</sub></td>
-<td align="right"><b>394</b></td>
-<td align="right">379</td>
-<td align="right">2</td>
+<td><a href="https://github.com/samuelBA2"><img src="https://avatars.githubusercontent.com/u/207592044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelBA2"><b>Samuel</b></a><br><sub>&#64;samuelBA2 · 0 followers</sub></td>
+<td align="right"><b>395</b></td>
+<td align="right">351</td>
+<td align="right">36</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">24</td>
-<td><a href="https://github.com/samuelBA2"><img src="https://avatars.githubusercontent.com/u/207592044?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelBA2"><b>Samuel</b></a><br><sub>&#64;samuelBA2 · 0 followers</sub></td>
-<td align="right"><b>391</b></td>
-<td align="right">348</td>
-<td align="right">35</td>
+<td><a href="https://github.com/eusebiongoy"><img src="https://avatars.githubusercontent.com/u/218754661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eusebiongoy"><b>Eusebio Ngoy</b></a><br><sub>&#64;eusebiongoy · 0 followers</sub></td>
+<td align="right"><b>394</b></td>
+<td align="right">379</td>
+<td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -809,6 +809,15 @@
 </tr>
 <tr>
 <td align="right">88</td>
+<td><a href="https://github.com/Benji-010"><img src="https://avatars.githubusercontent.com/u/195801080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benji-010"><b>Benji Kabeya</b></a><br><sub>&#64;Benji-010 · 0 followers</sub></td>
+<td align="right"><b>98</b></td>
+<td align="right">76</td>
+<td align="right">19</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">89</td>
 <td><a href="https://github.com/verchy1"><img src="https://avatars.githubusercontent.com/u/104854501?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/verchy1"><b>oba verchy</b></a><br><sub>&#64;verchy1 · 3 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">70</td>
@@ -817,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Alphady75"><img src="https://avatars.githubusercontent.com/u/88662132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alphady75"><b>MONDZALI</b></a><br><sub>&#64;Alphady75 · 7 followers</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">60</td>
@@ -826,7 +835,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/GLISH-prog"><img src="https://avatars.githubusercontent.com/u/224400326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GLISH-prog"><b>Glish&#95;Le&#95;programmeur</b></a><br><sub>&#64;GLISH-prog · 4 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">80</td>
@@ -835,7 +844,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/jenov-i"><img src="https://avatars.githubusercontent.com/u/265725318?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jenov-i"><b>Jenovi Dandou</b></a><br><sub>&#64;jenov-i · 0 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">89</td>
@@ -844,20 +853,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/gracefulnes-lag"><img src="https://avatars.githubusercontent.com/u/264639379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gracefulnes-lag"><b>gracefulnes-lag</b></a><br><sub>&#64;gracefulnes-lag · 1 followers</sub></td>
 <td align="right"><b>94</b></td>
 <td align="right">87</td>
 <td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/Benji-010"><img src="https://avatars.githubusercontent.com/u/195801080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Benji-010"><b>Benji Kabeya</b></a><br><sub>&#64;Benji-010 · 0 followers</sub></td>
-<td align="right"><b>94</b></td>
-<td align="right">73</td>
-<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -917,12 +917,12 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/Kostalaroche1"><img src="https://avatars.githubusercontent.com/u/125087394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kostalaroche1"><b>KOSTA gabriel</b></a><br><sub>&#64;Kostalaroche1 · 1 followers</sub></td>
+<td><a href="https://github.com/Jppsystem"><img src="https://avatars.githubusercontent.com/u/213181378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jppsystem"><b>Jean petit polepole tshomba</b></a><br><sub>&#64;Jppsystem · 16 followers</sub></td>
 <td align="right"><b>87</b></td>
-<td align="right">80</td>
+<td align="right">76</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
+<td align="right">1</td>
 </tr>
 </tbody>
 </table>
@@ -934,13 +934,13 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Jean petit polepole tshomba](https://github.com/Jppsystem) <sub>&#64;Jppsystem</sub> | **87** | 76 | 0 | 0 | 1 |
-| 102 | [Stimsone SIVI](https://github.com/kialastimsone-coder) <sub>&#64;kialastimsone-coder</sub> | **86** | 85 | 0 | 0 | 0 |
-| 103 | [David Jonathan Bienvenu MOUKOURI](https://github.com/CG242) <sub>&#64;CG242</sub> | **84** | 77 | 2 | 0 | 0 |
-| 104 | [Justany ITOUA](https://github.com/Justany) <sub>&#64;Justany</sub> | **84** | 50 | 0 | 0 | 1 |
-| 105 | [&#64;zenmt63](https://github.com/mtoumamt63-hue) <sub>&#64;mtoumamt63-hue</sub> | **83** | 65 | 4 | 6 | 0 |
-| 106 | [NAWESSI I.A STUDIO](https://github.com/Ridel-Black) <sub>&#64;Ridel-Black</sub> | **80** | 77 | 0 | 0 | 0 |
-| 107 | [LNK structures](https://github.com/lnkstructures) <sub>&#64;lnkstructures</sub> | **79** | 74 | 0 | 0 | 0 |
+| 101 | [Stimsone SIVI](https://github.com/kialastimsone-coder) <sub>&#64;kialastimsone-coder</sub> | **86** | 85 | 0 | 0 | 0 |
+| 102 | [David Jonathan Bienvenu MOUKOURI](https://github.com/CG242) <sub>&#64;CG242</sub> | **84** | 77 | 2 | 0 | 0 |
+| 103 | [Justany ITOUA](https://github.com/Justany) <sub>&#64;Justany</sub> | **84** | 50 | 0 | 0 | 1 |
+| 104 | [&#64;zenmt63](https://github.com/mtoumamt63-hue) <sub>&#64;mtoumamt63-hue</sub> | **83** | 65 | 4 | 6 | 0 |
+| 105 | [NAWESSI I.A STUDIO](https://github.com/Ridel-Black) <sub>&#64;Ridel-Black</sub> | **80** | 77 | 0 | 0 | 0 |
+| 106 | [LNK structures](https://github.com/lnkstructures) <sub>&#64;lnkstructures</sub> | **79** | 74 | 0 | 0 | 0 |
+| 107 | [KOSTA gabriel](https://github.com/Kostalaroche1) <sub>&#64;Kostalaroche1</sub> | **79** | 73 | 0 | 0 | 0 |
 | 108 | [Daima Muhiya](https://github.com/DaimaMuhiya) <sub>&#64;DaimaMuhiya</sub> | **78** | 76 | 0 | 0 | 0 |
 | 109 | [Paul LeDev](https://github.com/REGFFEX) <sub>&#64;REGFFEX</sub> | **78** | 64 | 6 | 0 | 0 |
 | 110 | [Fariol Blondeau](https://github.com/bruxx-6243) <sub>&#64;bruxx-6243</sub> | **77** | 63 | 8 | 1 | 0 |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 921</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 929</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SK.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SK.json">JSON</a>
 
 </div>
 
@@ -824,13 +824,13 @@
 | 190 | [Erik Bročko](https://github.com/ericek111) <sub>&#64;ericek111</sub> | **44** | 50 | <sub>Slovakia</sub> |
 | 191 | [Ján Mochňak](https://github.com/mochja) <sub>&#64;mochja</sub> | **44** | 42 | <sub>Slovakia</sub> |
 | 192 | [Anton Dmitriev](https://github.com/admtrv) <sub>&#64;admtrv</sub> | **44** | 33 | <sub>Bratislava, Slovakia</sub> |
-| 193 | [Michal Jemala](https://github.com/michaljemala) <sub>&#64;michaljemala</sub> | **43** | 60 | <sub>Bratislava, Slovakia</sub> |
-| 194 | [Tomáš Kramár](https://github.com/kremso) <sub>&#64;kremso</sub> | **43** | 29 | <sub>Bratislava, Slovakia</sub> |
-| 195 | [Tomas Bosak](https://github.com/yojimbo87) <sub>&#64;yojimbo87</sub> | **43** | 29 | <sub>Cicmany, Slovakia</sub> |
-| 196 | [Adam Slatinský](https://github.com/slatinsky) <sub>&#64;slatinsky</sub> | **43** | 22 | <sub>Bratislava, Slovakia</sub> |
-| 197 | [Tomas Klaen](https://github.com/tomasklaen) <sub>&#64;tomasklaen</sub> | **43** | 14 | <sub>Slovakia</sub> |
-| 198 | [Slavomir Hudak](https://github.com/besnik) <sub>&#64;besnik</sub> | **43** | 12 | <sub>Bratislava, Slovakia</sub> |
-| 199 | [Samuel Pastva](https://github.com/daemontus) <sub>&#64;daemontus</sub> | **42** | 72 | <sub>Slovakia</sub> |
+| 193 | [Tomáš Kramár](https://github.com/kremso) <sub>&#64;kremso</sub> | **43** | 29 | <sub>Bratislava, Slovakia</sub> |
+| 194 | [Tomas Bosak](https://github.com/yojimbo87) <sub>&#64;yojimbo87</sub> | **43** | 29 | <sub>Cicmany, Slovakia</sub> |
+| 195 | [Adam Slatinský](https://github.com/slatinsky) <sub>&#64;slatinsky</sub> | **43** | 22 | <sub>Bratislava, Slovakia</sub> |
+| 196 | [Tomas Klaen](https://github.com/tomasklaen) <sub>&#64;tomasklaen</sub> | **43** | 14 | <sub>Slovakia</sub> |
+| 197 | [Slavomir Hudak](https://github.com/besnik) <sub>&#64;besnik</sub> | **43** | 12 | <sub>Bratislava, Slovakia</sub> |
+| 198 | [Samuel Pastva](https://github.com/daemontus) <sub>&#64;daemontus</sub> | **42** | 72 | <sub>Slovakia</sub> |
+| 199 | [Michal Jemala](https://github.com/michaljemala) <sub>&#64;michaljemala</sub> | **42** | 60 | <sub>Bratislava, Slovakia</sub> |
 | 200 | [Rafael Korbaš](https://github.com/refi93) <sub>&#64;refi93</sub> | **42** | 46 | <sub>Bratislava, Slovakia</sub> |
 | 201 | [citruslee](https://github.com/citruslee) <sub>&#64;citruslee</sub> | **42** | 32 | <sub>Bratislava, Slovakia</sub> |
 | 202 | [Dávid Kopnický](https://github.com/KopnickyDavid) <sub>&#64;KopnickyDavid</sub> | **42** | 28 | <sub>Slovakia</sub> |
@@ -906,7 +906,7 @@
 | 264 | [Ondrej Slinták](https://github.com/ondrowan) <sub>&#64;ondrowan</sub> | **34** | 2 | <sub>Bratislava, Slovakia</sub> |
 | 265 | [Martin Bielik](https://github.com/madox2) <sub>&#64;madox2</sub> | **34** | 0 | <sub>Bratislava</sub> |
 | 266 | [Viktor Nagy](https://github.com/NagyVikt) <sub>&#64;NagyVikt</sub> | **33** | 390 | <sub>Slovakia</sub> |
-| 267 | [Stefan Luptak](https://github.com/stefanluptak) <sub>&#64;stefanluptak</sub> | **33** | 61 | <sub>Bratislava, Slovakia</sub> |
+| 267 | [Stefan Luptak](https://github.com/stefanluptak) <sub>&#64;stefanluptak</sub> | **33** | 62 | <sub>Bratislava, Slovakia</sub> |
 | 268 | [Sketch Macaw](https://github.com/sketchmacaw) <sub>&#64;sketchmacaw</sub> | **33** | 11 | <sub>Slovakia</sub> |
 | 269 | [Fork](https://github.com/Mak0Dev) <sub>&#64;Mak0Dev</sub> | **33** | 5 | <sub>Slovakia</sub> |
 | 270 | [Oliver Kriska](https://github.com/oliver-kriska) <sub>&#64;oliver-kriska</sub> | **32** | 83 | <sub>Slovakia</sub> |
@@ -1493,7 +1493,7 @@
 | 835 | [pisces-period](https://github.com/pisces-period) <sub>&#64;pisces-period</sub> | **10** | 0 | <sub>Bratislava, Slovakia</sub> |
 | 836 | [jsen-](https://github.com/jsen-) <sub>&#64;jsen-</sub> | **9** | 78 | <sub>Slovakia</sub> |
 | 837 | [Pavol Bincik](https://github.com/oaki) <sub>&#64;oaki</sub> | **9** | 78 | <sub>Slovakia</sub> |
-| 838 | [Jan Dubovsky](https://github.com/jan-tdy) <sub>&#64;jan-tdy</sub> | **9** | 63 | <sub>Slovakia</sub> |
+| 838 | [Jan Dubovsky](https://github.com/jan-tdy) <sub>&#64;jan-tdy</sub> | **9** | 65 | <sub>Slovakia</sub> |
 | 839 | [David Ignjić](https://github.com/igieon) <sub>&#64;igieon</sub> | **9** | 61 | <sub>Stupava, Slovakia</sub> |
 | 840 | [Michal Ďuračík](https://github.com/Unlink) <sub>&#64;Unlink</sub> | **9** | 53 | <sub>Žilina, Slovakia</sub> |
 | 841 | [Andrej Lucny](https://github.com/andylucny) <sub>&#64;andylucny</sub> | **9** | 48 | <sub>Bratislava, Slovakia, EU</sub> |

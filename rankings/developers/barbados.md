@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>368</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BB.json">JSON</a>
 
 </div>
 
@@ -766,122 +766,122 @@
 | 132 | [Kadian Clarke](https://github.com/KOCplot) <sub>&#64;KOCplot</sub> | **1** | 1 | <sub>Barbados</sub> |
 | 133 | [Nathan](https://github.com/NathanAgard) <sub>&#64;NathanAgard</sub> | **1** | 1 | <sub>Bridgetown, Barbados</sub> |
 | 134 | [Wordsforausername](https://github.com/Wordsforausername) <sub>&#64;Wordsforausername</sub> | **1** | 1 | <sub>barbados</sub> |
-| 135 | [Andrew Horsford](https://github.com/AJHorsford) <sub>&#64;AJHorsford</sub> | **1** | 0 | <sub>Barbados</sub> |
-| 136 | [Ivanna](https://github.com/IvannaOdle) <sub>&#64;IvannaOdle</sub> | **1** | 0 | <sub>Barbados</sub> |
-| 137 | [Kevin Gilkes](https://github.com/kgilkes) <sub>&#64;kgilkes</sub> | **1** | 0 | <sub>Barbados</sub> |
-| 138 | [Malaquias Mandiocão](https://github.com/malaquiasmandiocao69) <sub>&#64;malaquiasmandiocao69</sub> | **1** | 0 | <sub>Saint Lucy</sub> |
-| 139 | [Ricardo Ellis](https://github.com/ricardoellis) <sub>&#64;ricardoellis</sub> | **1** | 0 | <sub>Barbados</sub> |
-| 140 | [Roland Taylor](https://github.com/rtaylor-am) <sub>&#64;rtaylor-am</sub> | **1** | 0 | <sub>Barbados</sub> |
-| 141 | [Jarad Inniss](https://github.com/JaradInniss) <sub>&#64;JaradInniss</sub> | **0** | 27 | <sub>St. Joseph, Barbados</sub> |
-| 142 | [Thomas Clarke](https://github.com/toonkii) <sub>&#64;toonkii</sub> | **0** | 24 | <sub>Barbados</sub> |
-| 143 | [Alicia A Harewood](https://github.com/theLitcyCoder) <sub>&#64;theLitcyCoder</sub> | **0** | 23 | <sub>Barbados</sub> |
-| 144 | [Scott G](https://github.com/selbourne-web) <sub>&#64;selbourne-web</sub> | **0** | 17 | <sub>Barbados</sub> |
-| 145 | [Sl0hly](https://github.com/Sl0hly) <sub>&#64;Sl0hly</sub> | **0** | 16 | <sub>Barbados</sub> |
-| 146 | [Amelia](https://github.com/amelia188) <sub>&#64;amelia188</sub> | **0** | 14 | <sub>Barbados</sub> |
-| 147 | [Damar](https://github.com/dreameromari) <sub>&#64;dreameromari</sub> | **0** | 14 | <sub>Barbados</sub> |
-| 148 | [Deron Barker](https://github.com/Ogdirdy) <sub>&#64;Ogdirdy</sub> | **0** | 14 | <sub>Barbados</sub> |
-| 149 | [Loki Clarke](https://github.com/badtothebone430) <sub>&#64;badtothebone430</sub> | **0** | 13 | <sub>Barbados</sub> |
-| 150 | [HubHermit](https://github.com/HubHermit) <sub>&#64;HubHermit</sub> | **0** | 13 | <sub>Barbados</sub> |
-| 151 | [Wafiq Harris-Ashby](https://github.com/whashby) <sub>&#64;whashby</sub> | **0** | 12 | <sub>Barbados</sub> |
-| 152 | [Ashlee Gill](https://github.com/merakicodes) <sub>&#64;merakicodes</sub> | **0** | 11 | <sub>Barbados</sub> |
-| 153 | [Javan Chadderton](https://github.com/unoqaz) <sub>&#64;unoqaz</sub> | **0** | 11 | <sub>Barbados</sub> |
-| 154 | [Christopher Walker](https://github.com/chris00walker) <sub>&#64;chris00walker</sub> | **0** | 10 | <sub>Barbados</sub> |
-| 155 | [Karl Goddard](https://github.com/Karlculations) <sub>&#64;Karlculations</sub> | **0** | 10 | <sub>Barbados</sub> |
-| 156 | [Alexander Patrick](https://github.com/alexanderp-k) <sub>&#64;alexanderp-k</sub> | **0** | 9 | <sub>Barbados</sub> |
-| 157 | [DAIndia](https://github.com/DAIndia24) <sub>&#64;DAIndia24</sub> | **0** | 9 | <sub>Bridgetown Barbados</sub> |
-| 158 | [Val B](https://github.com/iisupreme) <sub>&#64;iisupreme</sub> | **0** | 9 | <sub>Barbados</sub> |
-| 159 | [Johann Batson](https://github.com/JBatson1997) <sub>&#64;JBatson1997</sub> | **0** | 9 | <sub>Barbados</sub> |
-| 160 | [Daniel King](https://github.com/Le-Dann) <sub>&#64;Le-Dann</sub> | **0** | 9 | <sub>Barbados</sub> |
-| 161 | [Clyde Alleyne](https://github.com/AlleyneC1) <sub>&#64;AlleyneC1</sub> | **0** | 8 | <sub>Barbados</sub> |
-| 162 | [Jonathan Drakes](https://github.com/jonathandrakesdev) <sub>&#64;jonathandrakesdev</sub> | **0** | 8 | <sub>Bridgetown, Barbados</sub> |
-| 163 | [Juwon Forde](https://github.com/jukiforde) <sub>&#64;jukiforde</sub> | **0** | 8 | <sub>Barbados</sub> |
-| 164 | [Delano Frederick](https://github.com/Readerman1) <sub>&#64;Readerman1</sub> | **0** | 8 | <sub>Barbados</sub> |
-| 165 | [Nathan Reid](https://github.com/ReidsTech) <sub>&#64;ReidsTech</sub> | **0** | 8 | <sub>Barbados</sub> |
-| 166 | [Shakib Small](https://github.com/8pack) <sub>&#64;8pack</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 167 | [Joshua Jupiter](https://github.com/AceTech101) <sub>&#64;AceTech101</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 168 | [Toika Forde](https://github.com/fairlady96) <sub>&#64;fairlady96</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 169 | [Michelle Carmichael](https://github.com/Mimicarmi) <sub>&#64;Mimicarmi</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 170 | [mwarne97](https://github.com/mwarne97) <sub>&#64;mwarne97</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 171 | [Nasean Belgrave](https://github.com/Nasean03) <sub>&#64;Nasean03</sub> | **0** | 7 | <sub>Barbados</sub> |
-| 172 | [McCallum Clarke](https://github.com/vantablade-ai) <sub>&#64;vantablade-ai</sub> | **0** | 7 | <sub>Barbados / Florida</sub> |
-| 173 | [Cherise](https://github.com/CheriseTrotman) <sub>&#64;CheriseTrotman</sub> | **0** | 6 | <sub>Barbados</sub> |
-| 174 | [Caribbean New Media](https://github.com/cnm-Git) <sub>&#64;cnm-Git</sub> | **0** | 6 | <sub>Barbados</sub> |
-| 175 | [Draculust](https://github.com/Draculust) <sub>&#64;Draculust</sub> | **0** | 6 | <sub>barbados</sub> |
-| 176 | [five92 LLC](https://github.com/five92llc) <sub>&#64;five92llc</sub> | **0** | 6 | <sub>Barbados</sub> |
-| 177 | [Peter](https://github.com/guycpsi) <sub>&#64;guycpsi</sub> | **0** | 6 | <sub>BarbADOS</sub> |
-| 178 | [Keemar Haynes](https://github.com/Keemar246) <sub>&#64;Keemar246</sub> | **0** | 6 | <sub>Barbados</sub> |
-| 179 | [Mali Carter](https://github.com/malitech-adm) <sub>&#64;malitech-adm</sub> | **0** | 6 | <sub>Bridgetown, Barbados</sub> |
-| 180 | [mrtwisterfigytebe](https://github.com/mrtwisterfigytebe) <sub>&#64;mrtwisterfigytebe</sub> | **0** | 6 | <sub>Barbados (BB)</sub> |
-| 181 | [Nakeshia Lorde](https://github.com/nakeshial-hyuna) <sub>&#64;nakeshial-hyuna</sub> | **0** | 6 | <sub>Barbados</sub> |
-| 182 | [Adam Wood](https://github.com/AdamVWood) <sub>&#64;AdamVWood</sub> | **0** | 5 | <sub>Barbados</sub> |
-| 183 | [0xKeNroM](https://github.com/Bajankenrom) <sub>&#64;Bajankenrom</sub> | **0** | 5 | <sub>Barbados</sub> |
-| 184 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **0** | 5 | <sub>Barbados</sub> |
-| 185 | [Rodney A Singh](https://github.com/carib2dbone) <sub>&#64;carib2dbone</sub> | **0** | 5 | <sub>Barbados</sub> |
-| 186 | [Danielle](https://github.com/DivergentDani) <sub>&#64;DivergentDani</sub> | **0** | 5 | <sub>Barbados</sub> |
-| 187 | [Rich Prosper](https://github.com/RichProsper) <sub>&#64;RichProsper</sub> | **0** | 5 | <sub>Barbados</sub> |
-| 188 | [Shaquile &quot;Victor&quot; Clarke](https://github.com/Shaquile-Clarke) <sub>&#64;Shaquile-Clarke</sub> | **0** | 5 | <sub>Barbados</sub> |
-| 189 | [Shay Stabler-Morris](https://github.com/shayymd) <sub>&#64;shayymd</sub> | **0** | 5 | <sub>Barbados</sub> |
-| 190 | [Aiyana Reid](https://github.com/Aiyana246) <sub>&#64;Aiyana246</sub> | **0** | 4 | <sub>Barbados</sub> |
-| 191 | [Daniel Clarke](https://github.com/Danc22) <sub>&#64;Danc22</sub> | **0** | 4 | <sub>Bridgetown, Barbados</sub> |
-| 192 | [Derek Olalehe](https://github.com/derekolalehe) <sub>&#64;derekolalehe</sub> | **0** | 4 | <sub>Barbados</sub> |
-| 193 | [Martin Williams](https://github.com/HMartinW) <sub>&#64;HMartinW</sub> | **0** | 4 | <sub>Rockley Resort, Barbados</sub> |
-| 194 | [Hugh Patrick Greene](https://github.com/Hughtech) <sub>&#64;Hughtech</sub> | **0** | 4 | <sub>Barbados</sub> |
-| 195 | [Jeremy Stephen](https://github.com/jeremystephen) <sub>&#64;jeremystephen</sub> | **0** | 4 | <sub>Barbados</sub> |
-| 196 | [Jerod Thompson-Springer](https://github.com/jerodthompie) <sub>&#64;jerodthompie</sub> | **0** | 4 | <sub>Bridgetown Barbados</sub> |
-| 197 | [Mario Parris](https://github.com/marioparris-qless) <sub>&#64;marioparris-qless</sub> | **0** | 4 | <sub>Barbados</sub> |
-| 198 | [Nelson](https://github.com/nvasconcelos22) <sub>&#64;nvasconcelos22</sub> | **0** | 4 | <sub>Barbados</sub> |
-| 199 | [pewwotlakosta](https://github.com/pewwotlakosta) <sub>&#64;pewwotlakosta</sub> | **0** | 4 | <sub>Barbados (BB)</sub> |
-| 200 | [Sean Cooke](https://github.com/SC-Golf) <sub>&#64;SC-Golf</sub> | **0** | 4 | <sub>Barbados</sub> |
-| 201 | [semingdragonstar](https://github.com/semingdragonstar) <sub>&#64;semingdragonstar</sub> | **0** | 4 | <sub>Barbados (BB)</sub> |
-| 202 | [Justin Robinson](https://github.com/SheriffJDR) <sub>&#64;SheriffJDR</sub> | **0** | 4 | <sub>Bridgetown, Barbados</sub> |
-| 203 | [Jason King](https://github.com/tpsretard) <sub>&#64;tpsretard</sub> | **0** | 4 | <sub>Barbados</sub> |
-| 204 | [Tre Davis](https://github.com/TreXcode246) <sub>&#64;TreXcode246</sub> | **0** | 4 | <sub>Barbados</sub> |
-| 205 | [Zindzi McCollin](https://github.com/Zindzi01) <sub>&#64;Zindzi01</sub> | **0** | 4 | <sub>Barbados</sub> |
-| 206 | [Alana Benjamin](https://github.com/alanabenjamin) <sub>&#64;alanabenjamin</sub> | **0** | 3 | <sub>Barbados</sub> |
-| 207 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **0** | 3 | <sub>Barbados</sub> |
-| 208 | [bibishkagold](https://github.com/bibishkagold) <sub>&#64;bibishkagold</sub> | **0** | 3 | <sub>Barbados (BB)</sub> |
-| 209 | [Kassidee Lewis](https://github.com/ChieftanRat) <sub>&#64;ChieftanRat</sub> | **0** | 3 | <sub>Bridgetown, Barbados</sub> |
-| 210 | [DarioRebirth](https://github.com/DarioRebirth) <sub>&#64;DarioRebirth</sub> | **0** | 3 | <sub>Barbados</sub> |
-| 211 | [Adrian Shillingford](https://github.com/javalord246) <sub>&#64;javalord246</sub> | **0** | 3 | <sub>Barbados</sub> |
-| 212 | [John Mark Samuel](https://github.com/JohnMarksamuel1777) <sub>&#64;JohnMarksamuel1777</sub> | **0** | 3 | <sub>Barbados</sub> |
-| 213 | [KemarM](https://github.com/KemarM) <sub>&#64;KemarM</sub> | **0** | 3 | <sub>Barbados</sub> |
-| 214 | [PMedford](https://github.com/Pedromedford) <sub>&#64;Pedromedford</sub> | **0** | 3 | <sub>Barbados</sub> |
-| 215 | [R-Chase-MRC](https://github.com/R-Chase-MRC) <sub>&#64;R-Chase-MRC</sub> | **0** | 3 | <sub>Barbados</sub> |
-| 216 | [Her&#95;IT](https://github.com/RheaS19) <sub>&#64;RheaS19</sub> | **0** | 3 | <sub>Bridgetown, Barbados</sub> |
-| 217 | [Jaye](https://github.com/ThJaye) <sub>&#64;ThJaye</sub> | **0** | 3 | <sub>Barbados</sub> |
-| 218 | [Wobbla](https://github.com/Wobbla) <sub>&#64;Wobbla</sub> | **0** | 3 | <sub>Barbados</sub> |
-| 219 | [Chadaine Austin](https://github.com/ChadaineAustin) <sub>&#64;ChadaineAustin</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 220 | [Aldan ChaoSTorMZ Parris](https://github.com/ChaoSTorMz) <sub>&#64;ChaoSTorMz</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 221 | [Chrisanna Devonish](https://github.com/ChrisannaDevonish) <sub>&#64;ChrisannaDevonish</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 222 | [Ramona](https://github.com/CodenameRamona) <sub>&#64;CodenameRamona</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 223 | [Ralph Ifill](https://github.com/cooloutnow) <sub>&#64;cooloutnow</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 224 | [Charles Pile](https://github.com/cpnetconsultancy-dev) <sub>&#64;cpnetconsultancy-dev</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 225 | [Charles](https://github.com/csrwhite) <sub>&#64;csrwhite</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 226 | [Dwailan Forde](https://github.com/DwailanF) <sub>&#64;DwailanF</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 227 | [Gtck](https://github.com/Gato888tkn) <sub>&#64;Gato888tkn</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 228 | [Kathy-Lynn Ward](https://github.com/KathyLynnWard) <sub>&#64;KathyLynnWard</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 229 | [Svetlana de Freitas](https://github.com/Lana-Defreitas) <sub>&#64;Lana-Defreitas</sub> | **0** | 2 | <sub>Barbados, Caribbean</sub> |
-| 230 | [Omia Lynch](https://github.com/mia1k) <sub>&#64;mia1k</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 231 | [Michael Mayers](https://github.com/mike-mayers) <sub>&#64;mike-mayers</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 232 | [John Bonnett](https://github.com/Nuffwuk) <sub>&#64;Nuffwuk</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 233 | [Pafet Coin](https://github.com/Pafetcoin) <sub>&#64;Pafetcoin</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 234 | [Runako Gittens](https://github.com/runakog-rgb) <sub>&#64;runakog-rgb</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 235 | [Anderson Shorey](https://github.com/sagAshorey) <sub>&#64;sagAshorey</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 236 | [Samieka Price](https://github.com/SamiekaP) <sub>&#64;SamiekaP</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 237 | [Simmone Cummins](https://github.com/Simmone-tech) <sub>&#64;Simmone-tech</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 238 | [Torian Waldron](https://github.com/torianwaldron) <sub>&#64;torianwaldron</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 239 | [Victory Solutions Barbados](https://github.com/victorysol) <sub>&#64;victorysol</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 240 | [H Andrew Jordan](https://github.com/xstreamservices) <sub>&#64;xstreamservices</sub> | **0** | 2 | <sub>Barbados</sub> |
-| 241 | [1Boring&#95;Dev](https://github.com/1CoolGamer1) <sub>&#64;1CoolGamer1</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 242 | [nikita waithe](https://github.com/akanikita) <sub>&#64;akanikita</sub> | **0** | 1 | <sub>barbados</sub> |
-| 243 | [A-Team Automobile Rentals](https://github.com/ateamcarrentals) <sub>&#64;ateamcarrentals</sub> | **0** | 1 | <sub>My Lord&#39;s Hill, St. Michael, Ba…</sub> |
-| 244 | [Andrew Ward](https://github.com/AwardPhotoGraphics) <sub>&#64;AwardPhotoGraphics</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 245 | [BajanRocky](https://github.com/BajanRocky) <sub>&#64;BajanRocky</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 246 | [Baroow](https://github.com/baroow-app) <sub>&#64;baroow-app</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 247 | [Marlon Oxley](https://github.com/BboyEd) <sub>&#64;BboyEd</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 248 | [Keitaro Wiltshire](https://github.com/BTKeitaro) <sub>&#64;BTKeitaro</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 249 | [Christopher Lowe](https://github.com/calsoftwaresolutions) <sub>&#64;calsoftwaresolutions</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 250 | [Chaddain](https://github.com/Chaddain) <sub>&#64;Chaddain</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 135 | [Donald Adib](https://github.com/adib01715) <sub>&#64;adib01715</sub> | **1** | 0 | <sub>Barbados</sub> |
+| 136 | [Andrew Horsford](https://github.com/AJHorsford) <sub>&#64;AJHorsford</sub> | **1** | 0 | <sub>Barbados</sub> |
+| 137 | [Ivanna](https://github.com/IvannaOdle) <sub>&#64;IvannaOdle</sub> | **1** | 0 | <sub>Barbados</sub> |
+| 138 | [Kevin Gilkes](https://github.com/kgilkes) <sub>&#64;kgilkes</sub> | **1** | 0 | <sub>Barbados</sub> |
+| 139 | [Malaquias Mandiocão](https://github.com/malaquiasmandiocao69) <sub>&#64;malaquiasmandiocao69</sub> | **1** | 0 | <sub>Saint Lucy</sub> |
+| 140 | [Ricardo Ellis](https://github.com/ricardoellis) <sub>&#64;ricardoellis</sub> | **1** | 0 | <sub>Barbados</sub> |
+| 141 | [Roland Taylor](https://github.com/rtaylor-am) <sub>&#64;rtaylor-am</sub> | **1** | 0 | <sub>Barbados</sub> |
+| 142 | [Jarad Inniss](https://github.com/JaradInniss) <sub>&#64;JaradInniss</sub> | **0** | 27 | <sub>St. Joseph, Barbados</sub> |
+| 143 | [Thomas Clarke](https://github.com/toonkii) <sub>&#64;toonkii</sub> | **0** | 24 | <sub>Barbados</sub> |
+| 144 | [Alicia A Harewood](https://github.com/theLitcyCoder) <sub>&#64;theLitcyCoder</sub> | **0** | 23 | <sub>Barbados</sub> |
+| 145 | [Scott G](https://github.com/selbourne-web) <sub>&#64;selbourne-web</sub> | **0** | 17 | <sub>Barbados</sub> |
+| 146 | [Sl0hly](https://github.com/Sl0hly) <sub>&#64;Sl0hly</sub> | **0** | 16 | <sub>Barbados</sub> |
+| 147 | [Amelia](https://github.com/amelia188) <sub>&#64;amelia188</sub> | **0** | 14 | <sub>Barbados</sub> |
+| 148 | [Damar](https://github.com/dreameromari) <sub>&#64;dreameromari</sub> | **0** | 14 | <sub>Barbados</sub> |
+| 149 | [Deron Barker](https://github.com/Ogdirdy) <sub>&#64;Ogdirdy</sub> | **0** | 14 | <sub>Barbados</sub> |
+| 150 | [Loki Clarke](https://github.com/badtothebone430) <sub>&#64;badtothebone430</sub> | **0** | 13 | <sub>Barbados</sub> |
+| 151 | [HubHermit](https://github.com/HubHermit) <sub>&#64;HubHermit</sub> | **0** | 13 | <sub>Barbados</sub> |
+| 152 | [Wafiq Harris-Ashby](https://github.com/whashby) <sub>&#64;whashby</sub> | **0** | 12 | <sub>Barbados</sub> |
+| 153 | [Ashlee Gill](https://github.com/merakicodes) <sub>&#64;merakicodes</sub> | **0** | 11 | <sub>Barbados</sub> |
+| 154 | [Javan Chadderton](https://github.com/unoqaz) <sub>&#64;unoqaz</sub> | **0** | 11 | <sub>Barbados</sub> |
+| 155 | [Christopher Walker](https://github.com/chris00walker) <sub>&#64;chris00walker</sub> | **0** | 10 | <sub>Barbados</sub> |
+| 156 | [Karl Goddard](https://github.com/Karlculations) <sub>&#64;Karlculations</sub> | **0** | 10 | <sub>Barbados</sub> |
+| 157 | [Alexander Patrick](https://github.com/alexanderp-k) <sub>&#64;alexanderp-k</sub> | **0** | 9 | <sub>Barbados</sub> |
+| 158 | [DAIndia](https://github.com/DAIndia24) <sub>&#64;DAIndia24</sub> | **0** | 9 | <sub>Bridgetown Barbados</sub> |
+| 159 | [Val B](https://github.com/iisupreme) <sub>&#64;iisupreme</sub> | **0** | 9 | <sub>Barbados</sub> |
+| 160 | [Johann Batson](https://github.com/JBatson1997) <sub>&#64;JBatson1997</sub> | **0** | 9 | <sub>Barbados</sub> |
+| 161 | [Daniel King](https://github.com/Le-Dann) <sub>&#64;Le-Dann</sub> | **0** | 9 | <sub>Barbados</sub> |
+| 162 | [Clyde Alleyne](https://github.com/AlleyneC1) <sub>&#64;AlleyneC1</sub> | **0** | 8 | <sub>Barbados</sub> |
+| 163 | [Jonathan Drakes](https://github.com/jonathandrakesdev) <sub>&#64;jonathandrakesdev</sub> | **0** | 8 | <sub>Bridgetown, Barbados</sub> |
+| 164 | [Juwon Forde](https://github.com/jukiforde) <sub>&#64;jukiforde</sub> | **0** | 8 | <sub>Barbados</sub> |
+| 165 | [Delano Frederick](https://github.com/Readerman1) <sub>&#64;Readerman1</sub> | **0** | 8 | <sub>Barbados</sub> |
+| 166 | [Nathan Reid](https://github.com/ReidsTech) <sub>&#64;ReidsTech</sub> | **0** | 8 | <sub>Barbados</sub> |
+| 167 | [Shakib Small](https://github.com/8pack) <sub>&#64;8pack</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 168 | [Joshua Jupiter](https://github.com/AceTech101) <sub>&#64;AceTech101</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 169 | [Toika Forde](https://github.com/fairlady96) <sub>&#64;fairlady96</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 170 | [Michelle Carmichael](https://github.com/Mimicarmi) <sub>&#64;Mimicarmi</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 171 | [mwarne97](https://github.com/mwarne97) <sub>&#64;mwarne97</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 172 | [Nasean Belgrave](https://github.com/Nasean03) <sub>&#64;Nasean03</sub> | **0** | 7 | <sub>Barbados</sub> |
+| 173 | [McCallum Clarke](https://github.com/vantablade-ai) <sub>&#64;vantablade-ai</sub> | **0** | 7 | <sub>Barbados / Florida</sub> |
+| 174 | [Cherise](https://github.com/CheriseTrotman) <sub>&#64;CheriseTrotman</sub> | **0** | 6 | <sub>Barbados</sub> |
+| 175 | [Caribbean New Media](https://github.com/cnm-Git) <sub>&#64;cnm-Git</sub> | **0** | 6 | <sub>Barbados</sub> |
+| 176 | [Draculust](https://github.com/Draculust) <sub>&#64;Draculust</sub> | **0** | 6 | <sub>barbados</sub> |
+| 177 | [five92 LLC](https://github.com/five92llc) <sub>&#64;five92llc</sub> | **0** | 6 | <sub>Barbados</sub> |
+| 178 | [Peter](https://github.com/guycpsi) <sub>&#64;guycpsi</sub> | **0** | 6 | <sub>BarbADOS</sub> |
+| 179 | [Keemar Haynes](https://github.com/Keemar246) <sub>&#64;Keemar246</sub> | **0** | 6 | <sub>Barbados</sub> |
+| 180 | [Mali Carter](https://github.com/malitech-adm) <sub>&#64;malitech-adm</sub> | **0** | 6 | <sub>Bridgetown, Barbados</sub> |
+| 181 | [mrtwisterfigytebe](https://github.com/mrtwisterfigytebe) <sub>&#64;mrtwisterfigytebe</sub> | **0** | 6 | <sub>Barbados (BB)</sub> |
+| 182 | [Nakeshia Lorde](https://github.com/nakeshial-hyuna) <sub>&#64;nakeshial-hyuna</sub> | **0** | 6 | <sub>Barbados</sub> |
+| 183 | [Adam Wood](https://github.com/AdamVWood) <sub>&#64;AdamVWood</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 184 | [0xKeNroM](https://github.com/Bajankenrom) <sub>&#64;Bajankenrom</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 185 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 186 | [Rodney A Singh](https://github.com/carib2dbone) <sub>&#64;carib2dbone</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 187 | [Danielle](https://github.com/DivergentDani) <sub>&#64;DivergentDani</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 188 | [Rich Prosper](https://github.com/RichProsper) <sub>&#64;RichProsper</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 189 | [Shaquile &quot;Victor&quot; Clarke](https://github.com/Shaquile-Clarke) <sub>&#64;Shaquile-Clarke</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 190 | [Shay Stabler-Morris](https://github.com/shayymd) <sub>&#64;shayymd</sub> | **0** | 5 | <sub>Barbados</sub> |
+| 191 | [Aiyana Reid](https://github.com/Aiyana246) <sub>&#64;Aiyana246</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 192 | [Daniel Clarke](https://github.com/Danc22) <sub>&#64;Danc22</sub> | **0** | 4 | <sub>Bridgetown, Barbados</sub> |
+| 193 | [Derek Olalehe](https://github.com/derekolalehe) <sub>&#64;derekolalehe</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 194 | [Martin Williams](https://github.com/HMartinW) <sub>&#64;HMartinW</sub> | **0** | 4 | <sub>Rockley Resort, Barbados</sub> |
+| 195 | [Hugh Patrick Greene](https://github.com/Hughtech) <sub>&#64;Hughtech</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 196 | [Jeremy Stephen](https://github.com/jeremystephen) <sub>&#64;jeremystephen</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 197 | [Jerod Thompson-Springer](https://github.com/jerodthompie) <sub>&#64;jerodthompie</sub> | **0** | 4 | <sub>Bridgetown Barbados</sub> |
+| 198 | [Mario Parris](https://github.com/marioparris-qless) <sub>&#64;marioparris-qless</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 199 | [Nelson](https://github.com/nvasconcelos22) <sub>&#64;nvasconcelos22</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 200 | [pewwotlakosta](https://github.com/pewwotlakosta) <sub>&#64;pewwotlakosta</sub> | **0** | 4 | <sub>Barbados (BB)</sub> |
+| 201 | [Sean Cooke](https://github.com/SC-Golf) <sub>&#64;SC-Golf</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 202 | [semingdragonstar](https://github.com/semingdragonstar) <sub>&#64;semingdragonstar</sub> | **0** | 4 | <sub>Barbados (BB)</sub> |
+| 203 | [Justin Robinson](https://github.com/SheriffJDR) <sub>&#64;SheriffJDR</sub> | **0** | 4 | <sub>Bridgetown, Barbados</sub> |
+| 204 | [Jason King](https://github.com/tpsretard) <sub>&#64;tpsretard</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 205 | [Tre Davis](https://github.com/TreXcode246) <sub>&#64;TreXcode246</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 206 | [Zindzi McCollin](https://github.com/Zindzi01) <sub>&#64;Zindzi01</sub> | **0** | 4 | <sub>Barbados</sub> |
+| 207 | [Alana Benjamin](https://github.com/alanabenjamin) <sub>&#64;alanabenjamin</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 208 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 209 | [bibishkagold](https://github.com/bibishkagold) <sub>&#64;bibishkagold</sub> | **0** | 3 | <sub>Barbados (BB)</sub> |
+| 210 | [Kassidee Lewis](https://github.com/ChieftanRat) <sub>&#64;ChieftanRat</sub> | **0** | 3 | <sub>Bridgetown, Barbados</sub> |
+| 211 | [DarioRebirth](https://github.com/DarioRebirth) <sub>&#64;DarioRebirth</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 212 | [Adrian Shillingford](https://github.com/javalord246) <sub>&#64;javalord246</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 213 | [John Mark Samuel](https://github.com/JohnMarksamuel1777) <sub>&#64;JohnMarksamuel1777</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 214 | [KemarM](https://github.com/KemarM) <sub>&#64;KemarM</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 215 | [PMedford](https://github.com/Pedromedford) <sub>&#64;Pedromedford</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 216 | [R-Chase-MRC](https://github.com/R-Chase-MRC) <sub>&#64;R-Chase-MRC</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 217 | [Her&#95;IT](https://github.com/RheaS19) <sub>&#64;RheaS19</sub> | **0** | 3 | <sub>Bridgetown, Barbados</sub> |
+| 218 | [Jaye](https://github.com/ThJaye) <sub>&#64;ThJaye</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 219 | [Wobbla](https://github.com/Wobbla) <sub>&#64;Wobbla</sub> | **0** | 3 | <sub>Barbados</sub> |
+| 220 | [Chadaine Austin](https://github.com/ChadaineAustin) <sub>&#64;ChadaineAustin</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 221 | [Aldan ChaoSTorMZ Parris](https://github.com/ChaoSTorMz) <sub>&#64;ChaoSTorMz</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 222 | [Chrisanna Devonish](https://github.com/ChrisannaDevonish) <sub>&#64;ChrisannaDevonish</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 223 | [Ramona](https://github.com/CodenameRamona) <sub>&#64;CodenameRamona</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 224 | [Ralph Ifill](https://github.com/cooloutnow) <sub>&#64;cooloutnow</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 225 | [Charles Pile](https://github.com/cpnetconsultancy-dev) <sub>&#64;cpnetconsultancy-dev</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 226 | [Charles](https://github.com/csrwhite) <sub>&#64;csrwhite</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 227 | [Dwailan Forde](https://github.com/DwailanF) <sub>&#64;DwailanF</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 228 | [Gtck](https://github.com/Gato888tkn) <sub>&#64;Gato888tkn</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 229 | [Kathy-Lynn Ward](https://github.com/KathyLynnWard) <sub>&#64;KathyLynnWard</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 230 | [Svetlana de Freitas](https://github.com/Lana-Defreitas) <sub>&#64;Lana-Defreitas</sub> | **0** | 2 | <sub>Barbados, Caribbean</sub> |
+| 231 | [Omia Lynch](https://github.com/mia1k) <sub>&#64;mia1k</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 232 | [Michael Mayers](https://github.com/mike-mayers) <sub>&#64;mike-mayers</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 233 | [John Bonnett](https://github.com/Nuffwuk) <sub>&#64;Nuffwuk</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 234 | [Pafet Coin](https://github.com/Pafetcoin) <sub>&#64;Pafetcoin</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 235 | [Runako Gittens](https://github.com/runakog-rgb) <sub>&#64;runakog-rgb</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 236 | [Anderson Shorey](https://github.com/sagAshorey) <sub>&#64;sagAshorey</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 237 | [Samieka Price](https://github.com/SamiekaP) <sub>&#64;SamiekaP</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 238 | [Simmone Cummins](https://github.com/Simmone-tech) <sub>&#64;Simmone-tech</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 239 | [Torian Waldron](https://github.com/torianwaldron) <sub>&#64;torianwaldron</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 240 | [Victory Solutions Barbados](https://github.com/victorysol) <sub>&#64;victorysol</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 241 | [H Andrew Jordan](https://github.com/xstreamservices) <sub>&#64;xstreamservices</sub> | **0** | 2 | <sub>Barbados</sub> |
+| 242 | [1Boring&#95;Dev](https://github.com/1CoolGamer1) <sub>&#64;1CoolGamer1</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 243 | [nikita waithe](https://github.com/akanikita) <sub>&#64;akanikita</sub> | **0** | 1 | <sub>barbados</sub> |
+| 244 | [A-Team Automobile Rentals](https://github.com/ateamcarrentals) <sub>&#64;ateamcarrentals</sub> | **0** | 1 | <sub>My Lord&#39;s Hill, St. Michael, Ba…</sub> |
+| 245 | [Andrew Ward](https://github.com/AwardPhotoGraphics) <sub>&#64;AwardPhotoGraphics</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 246 | [BajanRocky](https://github.com/BajanRocky) <sub>&#64;BajanRocky</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 247 | [Baroow](https://github.com/baroow-app) <sub>&#64;baroow-app</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 248 | [Marlon Oxley](https://github.com/BboyEd) <sub>&#64;BboyEd</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 249 | [Keitaro Wiltshire](https://github.com/BTKeitaro) <sub>&#64;BTKeitaro</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 250 | [Christopher Lowe](https://github.com/calsoftwaresolutions) <sub>&#64;calsoftwaresolutions</sub> | **0** | 1 | <sub>Barbados</sub> |
 
 </details>
 
@@ -890,45 +890,45 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 251 | [Kent Bridgeman](https://github.com/cyberkams) <sub>&#64;cyberkams</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 252 | [Dirk Hernandez](https://github.com/DirkHernandez) <sub>&#64;DirkHernandez</sub> | **0** | 1 | <sub>Bridgetown, Barbados</sub> |
-| 253 | [Damien Bradshaw](https://github.com/dmnbrdshw) <sub>&#64;dmnbrdshw</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 254 | [Eden Hope Augustus](https://github.com/edenaugustus) <sub>&#64;edenaugustus</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 255 | [Fields Air Services &amp; Transport - FAST](https://github.com/FASTFieldsAirServicesTransport) <sub>&#64;FASTFieldsAirServicesTransport</sub> | **0** | 1 | <sub>Grantley Adams International Ai…</sub> |
-| 256 | [Fatima Lokhat](https://github.com/fatima1995) <sub>&#64;fatima1995</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 257 | [Gwinn James](https://github.com/gwinnjames) <sub>&#64;gwinnjames</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 258 | [Selbourne](https://github.com/Hall3y) <sub>&#64;Hall3y</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 259 | [Hworthc](https://github.com/hworthc) <sub>&#64;hworthc</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 260 | [Tyrell Corbin](https://github.com/IRell) <sub>&#64;IRell</sub> | **0** | 1 | <sub>Bridgetown Barbados</sub> |
-| 261 | [Jefferson greenidge](https://github.com/Jeffersonleotta) <sub>&#64;Jeffersonleotta</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 262 | [Kaspar Reyes Eldin](https://github.com/Kaspar-Threadsplicer) <sub>&#64;Kaspar-Threadsplicer</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 263 | [Liliana](https://github.com/kFurukawa068) <sub>&#64;kFurukawa068</sub> | **0** | 1 | <sub>Vieja Barbados</sub> |
-| 264 | [Leonardo Kunar](https://github.com/leonardokunar) <sub>&#64;leonardokunar</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 265 | [Matthew O&#39;N.S Jordan](https://github.com/lonroojdoaguchonmank) <sub>&#64;lonroojdoaguchonmank</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 266 | [Meticulous1](https://github.com/Meticulous1) <sub>&#64;Meticulous1</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 267 | [Nicholas Smith](https://github.com/nicholass-hyuna) <sub>&#64;nicholass-hyuna</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 268 | [Nicholas Smith](https://github.com/NicholasSmith753) <sub>&#64;NicholasSmith753</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 269 | [OVIE PETER](https://github.com/oivekings) <sub>&#64;oivekings</sub> | **0** | 1 | <sub>ST. MICHAEL, BARBADOS</sub> |
-| 270 | [Floyd](https://github.com/ptcoach) <sub>&#64;ptcoach</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 271 | [Ranaco](https://github.com/Ranaco-Phillips) <sub>&#64;Ranaco-Phillips</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 272 | [Randy Forde](https://github.com/RandyF84) <sub>&#64;RandyF84</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 273 | [Rashon Taitt](https://github.com/RashonTaitt) <sub>&#64;RashonTaitt</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 274 | [Sachin Ellcock](https://github.com/Rj246) <sub>&#64;Rj246</sub> | **0** | 1 | <sub>Bridgetown, Barbados</sub> |
-| 275 | [Rashida Olivia Daisley](https://github.com/RODaisley) <sub>&#64;RODaisley</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 276 | [Rodwell](https://github.com/Roddie45) <sub>&#64;Roddie45</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 277 | [RolandClarke](https://github.com/RolandClarke) <sub>&#64;RolandClarke</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 278 | [Rust8800](https://github.com/Rust8800) <sub>&#64;Rust8800</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 279 | [Shan](https://github.com/ShaniceW) <sub>&#64;ShaniceW</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 280 | [Sheree](https://github.com/sheriane) <sub>&#64;sheriane</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 281 | [SRCad20](https://github.com/Srcad20) <sub>&#64;Srcad20</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 282 | [Starsnits90](https://github.com/Starsnits90) <sub>&#64;Starsnits90</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 283 | [studio51printsbb26](https://github.com/studio51printsbb26) <sub>&#64;studio51printsbb26</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 284 | [Shisui](https://github.com/ThatShisui) <sub>&#64;ThatShisui</sub> | **0** | 1 | <sub>Bridgetown, Barbados</sub> |
-| 285 | [TheComputerGuyz](https://github.com/TheComputerGuyz246) <sub>&#64;TheComputerGuyz246</sub> | **0** | 1 | <sub>Barbados</sub> |
-| 286 | [omniphoros](https://github.com/tyresehamblin) <sub>&#64;tyresehamblin</sub> | **0** | 1 | <sub>Bridgetown, Barbados</sub> |
-| 287 | [Matthew](https://github.com/00pies) <sub>&#64;00pies</sub> | **0** | 0 | <sub>Barbados</sub> |
-| 288 | [Jason King](https://github.com/246Tech) <sub>&#64;246Tech</sub> | **0** | 0 | <sub>Barbados</sub> |
-| 289 | [Donald Adib](https://github.com/adib01715) <sub>&#64;adib01715</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 251 | [Chaddain](https://github.com/Chaddain) <sub>&#64;Chaddain</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 252 | [Kent Bridgeman](https://github.com/cyberkams) <sub>&#64;cyberkams</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 253 | [Dirk Hernandez](https://github.com/DirkHernandez) <sub>&#64;DirkHernandez</sub> | **0** | 1 | <sub>Bridgetown, Barbados</sub> |
+| 254 | [Damien Bradshaw](https://github.com/dmnbrdshw) <sub>&#64;dmnbrdshw</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 255 | [Eden Hope Augustus](https://github.com/edenaugustus) <sub>&#64;edenaugustus</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 256 | [Fields Air Services &amp; Transport - FAST](https://github.com/FASTFieldsAirServicesTransport) <sub>&#64;FASTFieldsAirServicesTransport</sub> | **0** | 1 | <sub>Grantley Adams International Ai…</sub> |
+| 257 | [Fatima Lokhat](https://github.com/fatima1995) <sub>&#64;fatima1995</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 258 | [Gwinn James](https://github.com/gwinnjames) <sub>&#64;gwinnjames</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 259 | [Selbourne](https://github.com/Hall3y) <sub>&#64;Hall3y</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 260 | [Hworthc](https://github.com/hworthc) <sub>&#64;hworthc</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 261 | [Tyrell Corbin](https://github.com/IRell) <sub>&#64;IRell</sub> | **0** | 1 | <sub>Bridgetown Barbados</sub> |
+| 262 | [Jefferson greenidge](https://github.com/Jeffersonleotta) <sub>&#64;Jeffersonleotta</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 263 | [Kaspar Reyes Eldin](https://github.com/Kaspar-Threadsplicer) <sub>&#64;Kaspar-Threadsplicer</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 264 | [Liliana](https://github.com/kFurukawa068) <sub>&#64;kFurukawa068</sub> | **0** | 1 | <sub>Vieja Barbados</sub> |
+| 265 | [Leonardo Kunar](https://github.com/leonardokunar) <sub>&#64;leonardokunar</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 266 | [Matthew O&#39;N.S Jordan](https://github.com/lonroojdoaguchonmank) <sub>&#64;lonroojdoaguchonmank</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 267 | [Meticulous1](https://github.com/Meticulous1) <sub>&#64;Meticulous1</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 268 | [Nicholas Smith](https://github.com/nicholass-hyuna) <sub>&#64;nicholass-hyuna</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 269 | [Nicholas Smith](https://github.com/NicholasSmith753) <sub>&#64;NicholasSmith753</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 270 | [OVIE PETER](https://github.com/oivekings) <sub>&#64;oivekings</sub> | **0** | 1 | <sub>ST. MICHAEL, BARBADOS</sub> |
+| 271 | [Floyd](https://github.com/ptcoach) <sub>&#64;ptcoach</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 272 | [Ranaco](https://github.com/Ranaco-Phillips) <sub>&#64;Ranaco-Phillips</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 273 | [Randy Forde](https://github.com/RandyF84) <sub>&#64;RandyF84</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 274 | [Rashon Taitt](https://github.com/RashonTaitt) <sub>&#64;RashonTaitt</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 275 | [Sachin Ellcock](https://github.com/Rj246) <sub>&#64;Rj246</sub> | **0** | 1 | <sub>Bridgetown, Barbados</sub> |
+| 276 | [Rashida Olivia Daisley](https://github.com/RODaisley) <sub>&#64;RODaisley</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 277 | [Rodwell](https://github.com/Roddie45) <sub>&#64;Roddie45</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 278 | [RolandClarke](https://github.com/RolandClarke) <sub>&#64;RolandClarke</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 279 | [Rust8800](https://github.com/Rust8800) <sub>&#64;Rust8800</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 280 | [Shan](https://github.com/ShaniceW) <sub>&#64;ShaniceW</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 281 | [Sheree](https://github.com/sheriane) <sub>&#64;sheriane</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 282 | [SRCad20](https://github.com/Srcad20) <sub>&#64;Srcad20</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 283 | [Starsnits90](https://github.com/Starsnits90) <sub>&#64;Starsnits90</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 284 | [studio51printsbb26](https://github.com/studio51printsbb26) <sub>&#64;studio51printsbb26</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 285 | [Shisui](https://github.com/ThatShisui) <sub>&#64;ThatShisui</sub> | **0** | 1 | <sub>Bridgetown, Barbados</sub> |
+| 286 | [TheComputerGuyz](https://github.com/TheComputerGuyz246) <sub>&#64;TheComputerGuyz246</sub> | **0** | 1 | <sub>Barbados</sub> |
+| 287 | [omniphoros](https://github.com/tyresehamblin) <sub>&#64;tyresehamblin</sub> | **0** | 1 | <sub>Bridgetown, Barbados</sub> |
+| 288 | [Matthew](https://github.com/00pies) <sub>&#64;00pies</sub> | **0** | 0 | <sub>Barbados</sub> |
+| 289 | [Jason King](https://github.com/246Tech) <sub>&#64;246Tech</sub> | **0** | 0 | <sub>Barbados</sub> |
 | 290 | [Name](https://github.com/ahmehleeyoubeesee) <sub>&#64;ahmehleeyoubeesee</sub> | **0** | 0 | <sub>Barbados</sub> |
 | 291 | [Steve Johnson](https://github.com/allincyber) <sub>&#64;allincyber</sub> | **0** | 0 | <sub>Bridgetown, Barbados</sub> |
 | 292 | [Andrew E. Browne](https://github.com/andrewebrowne) <sub>&#64;andrewebrowne</sub> | **0** | 0 | <sub>Barbados</sub> |
@@ -1019,8 +1019,8 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Bridgetown | 26 | ████████ | #19 <a href="https://github.com/mr-emreerturk">&#64;mr-emreerturk</a> |
-| Bridgetown Barbados | 5 | █▌ | #157 <a href="https://github.com/DAIndia24">&#64;DAIndia24</a> |
-| Barbados (BB) | 4 | █▎ | #180 <a href="https://github.com/mrtwisterfigytebe">&#64;mrtwisterfigytebe</a> |
+| Bridgetown Barbados | 5 | █▌ | #158 <a href="https://github.com/DAIndia24">&#64;DAIndia24</a> |
+| Barbados (BB) | 4 | █▎ | #181 <a href="https://github.com/mrtwisterfigytebe">&#64;mrtwisterfigytebe</a> |
 | Christ Church | 3 | ▉ | #15 <a href="https://github.com/EnSabanNur">&#64;EnSabanNur</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

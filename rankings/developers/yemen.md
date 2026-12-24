@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 829</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;28k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/YE.json">JSON</a>
 
 </div>
 
@@ -1110,7 +1110,7 @@
 | 468 | [ahmedalasri](https://github.com/ahmedalasri) <sub>&#64;ahmedalasri</sub> | **8** | 1 | <sub>Yemen</sub> |
 | 469 | [Ala Alshuga](https://github.com/AlAOI7) <sub>&#64;AlAOI7</sub> | **7** | 163 | <sub>Yemen - Taiz</sub> |
 | 470 | [Mohammed Alsailamy](https://github.com/myalsailamy) <sub>&#64;myalsailamy</sub> | **7** | 106 | <sub>Yemen</sub> |
-| 471 | [abdulmalik alsamawi](https://github.com/AbdulmalikAlsamawi-Programmer) <sub>&#64;AbdulmalikAlsamawi-Programmer</sub> | **7** | 58 | <sub>Yemen</sub> |
+| 471 | [abdulmalik alsamawi](https://github.com/AbdulmalikAlsamawi-Programmer) <sub>&#64;AbdulmalikAlsamawi-Programmer</sub> | **7** | 59 | <sub>Yemen</sub> |
 | 472 | [Abdulrahmman Nasser Abuharbh](https://github.com/ANSASA268) <sub>&#64;ANSASA268</sub> | **7** | 42 | <sub>Yemen,Aden</sub> |
 | 473 | [Younis Tallan](https://github.com/EngYouniss) <sub>&#64;EngYouniss</sub> | **7** | 34 | <sub>Sana&#39;a</sub> |
 | 474 | [Odai Gubran](https://github.com/odai-dev) <sub>&#64;odai-dev</sub> | **7** | 34 | <sub>Yemen</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>181</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;435 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MQ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>181</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;436 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MQ.json">JSON</a>
 
 </div>
 
@@ -528,196 +528,196 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/lucasfnts"><img src="https://avatars.githubusercontent.com/u/24755810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucasfnts"><b>Lucas</b></a><br><sub>&#64;lucasfnts</sub></td>
+<td><a href="https://github.com/leah-mq"><img src="https://avatars.githubusercontent.com/u/128165579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leah-mq"><b>Leah</b></a><br><sub>&#64;leah-mq</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/lucasfnts"><img src="https://avatars.githubusercontent.com/u/24755810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lucasfnts"><b>Lucas</b></a><br><sub>&#64;lucasfnts</sub></td>
+<td align="right"><b>1</b></td>
+<td align="right">2</td>
+<td><sub>Martinique</sub></td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/nvidot"><img src="https://avatars.githubusercontent.com/u/23439719?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvidot"><b>Nicolas Vidot</b></a><br><sub>&#64;nvidot</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">2</td>
 <td><sub>Fort-de-France, Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/addoc81"><img src="https://avatars.githubusercontent.com/u/158786206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/addoc81"><b>Messaoudi Adel</b></a><br><sub>&#64;addoc81</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Fort de France</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/Calvindevelopinghere"><img src="https://avatars.githubusercontent.com/u/9201580?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Calvindevelopinghere"><b>Calvin H. Edward</b></a><br><sub>&#64;Calvindevelopinghere</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/LaTeamPrep"><img src="https://avatars.githubusercontent.com/u/179011892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LaTeamPrep"><b>La Team Prep</b></a><br><sub>&#64;LaTeamPrep</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">1</td>
 <td><sub>MARTINIQUE</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/Bassignac"><img src="https://avatars.githubusercontent.com/u/220147458?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Bassignac"><b>Bassignac Lab</b></a><br><sub>&#64;Bassignac</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/jnnkp"><img src="https://avatars.githubusercontent.com/u/211108857?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jnnkp"><b>jnnkp</b></a><br><sub>&#64;jnnkp</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/lgs-solutions"><img src="https://avatars.githubusercontent.com/u/48868704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lgs-solutions"><b>LGS Solutions</b></a><br><sub>&#64;lgs-solutions</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/jrouvel"><img src="https://avatars.githubusercontent.com/u/4440394?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jrouvel"><b>Jerome Rouvel</b></a><br><sub>&#64;jrouvel</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">27</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/jbsselim972"><img src="https://avatars.githubusercontent.com/u/10562702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jbsselim972"><b>Selim Jean-Baptiste-Simone</b></a><br><sub>&#64;jbsselim972</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">22</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/pickachu75"><img src="https://avatars.githubusercontent.com/u/93010844?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pickachu75"><b>pickachu75</b></a><br><sub>&#64;pickachu75</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">11</td>
 <td><sub>Fort de France</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/morgan2023972"><img src="https://avatars.githubusercontent.com/u/139392246?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morgan2023972"><b>Yann Morgan</b></a><br><sub>&#64;morgan2023972</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>MARTINIQUE</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/senegal972"><img src="https://avatars.githubusercontent.com/u/66283432?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/senegal972"><b>FRANCK FIDI</b></a><br><sub>&#64;senegal972</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">10</td>
 <td><sub>martinique</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/CeliaLRND"><img src="https://avatars.githubusercontent.com/u/22422897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CeliaLRND"><b>CeliaLRND</b></a><br><sub>&#64;CeliaLRND</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/margueritekennenga"><img src="https://avatars.githubusercontent.com/u/37291260?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/margueritekennenga"><b>Emelyne MARGUERITE KENNENGA</b></a><br><sub>&#64;margueritekennenga</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">8</td>
 <td><sub>Bordeaux/Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/maric-urs"><img src="https://avatars.githubusercontent.com/u/79602853?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maric-urs"><b>maric-urs</b></a><br><sub>&#64;maric-urs</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>martinique</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/MNNGT"><img src="https://avatars.githubusercontent.com/u/152828630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MNNGT"><b>Marie-Noëlle</b></a><br><sub>&#64;MNNGT</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/optimal-system"><img src="https://avatars.githubusercontent.com/u/131798079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/optimal-system"><b>Olivier MOREAU</b></a><br><sub>&#64;optimal-system</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/WilliamMSL"><img src="https://avatars.githubusercontent.com/u/105249406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WilliamMSL"><b>WilliamMSL</b></a><br><sub>&#64;WilliamMSL</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">7</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/Manuel888Topik"><img src="https://avatars.githubusercontent.com/u/42046616?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Manuel888Topik"><b>Manuel DAUVIN</b></a><br><sub>&#64;Manuel888Topik</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">6</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/paco972"><img src="https://avatars.githubusercontent.com/u/18752140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paco972"><b>Pascal PISZYNA</b></a><br><sub>&#64;paco972</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Fort de France</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/steveairzoon"><img src="https://avatars.githubusercontent.com/u/38478204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/steveairzoon"><b>stevebercy</b></a><br><sub>&#64;steveairzoon</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/syt321567"><img src="https://avatars.githubusercontent.com/u/80535216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/syt321567"><b>Elvin McDermott</b></a><br><sub>&#64;syt321567</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>2478 ,Blair Pike ,Craigton ,Alaska ,Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/BlackHiddens"><img src="https://avatars.githubusercontent.com/u/35044008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BlackHiddens"><b>Hyddens</b></a><br><sub>&#64;BlackHiddens</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/marcelisabeth"><img src="https://avatars.githubusercontent.com/u/71148199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcelisabeth"><b>marcelisabeth</b></a><br><sub>&#64;marcelisabeth</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">4</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/cimiacybersecurity"><img src="https://avatars.githubusercontent.com/u/275226087?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cimiacybersecurity"><b>CIMIA CYBERSECURITY</b></a><br><sub>&#64;cimiacybersecurity</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Martinique</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
-<td><a href="https://github.com/lapdate"><img src="https://avatars.githubusercontent.com/u/46328515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lapdate"><b>Lapdate</b></a><br><sub>&#64;lapdate</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">3</td>
-<td><sub>Martinique</sub></td>
-</tr>
-<tr>
 <td align="right">100</td>
-<td><a href="https://github.com/wrung"><img src="https://avatars.githubusercontent.com/u/25744406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wrung"><b>Pascal PROSPA</b></a><br><sub>&#64;wrung</sub></td>
+<td><a href="https://github.com/lapdate"><img src="https://avatars.githubusercontent.com/u/46328515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lapdate"><b>Lapdate</b></a><br><sub>&#64;lapdate</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">3</td>
 <td><sub>Martinique</sub></td>
@@ -732,12 +732,12 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Xavier GRANDJEAN](https://github.com/xgrandjean) <sub>&#64;xgrandjean</sub> | **0** | 3 | <sub>Martinique</sub> |
-| 102 | [Aurélien FILIN](https://github.com/Aurelien972) <sub>&#64;Aurelien972</sub> | **0** | 2 | <sub>Martinique</sub> |
-| 103 | [Bidian M. Calin](https://github.com/BMCalin) <sub>&#64;BMCalin</sub> | **0** | 2 | <sub>Martinique</sub> |
-| 104 | [Ncomix](https://github.com/jmorellon) <sub>&#64;jmorellon</sub> | **0** | 2 | <sub>Martinique</sub> |
-| 105 | [Marvin ROSILLETTE](https://github.com/Kanza07) <sub>&#64;Kanza07</sub> | **0** | 2 | <sub>Le François</sub> |
-| 106 | [Leah](https://github.com/leah-mq) <sub>&#64;leah-mq</sub> | **0** | 2 | <sub>Martinique</sub> |
+| 101 | [Pascal PROSPA](https://github.com/wrung) <sub>&#64;wrung</sub> | **0** | 3 | <sub>Martinique</sub> |
+| 102 | [Xavier GRANDJEAN](https://github.com/xgrandjean) <sub>&#64;xgrandjean</sub> | **0** | 3 | <sub>Martinique</sub> |
+| 103 | [Aurélien FILIN](https://github.com/Aurelien972) <sub>&#64;Aurelien972</sub> | **0** | 2 | <sub>Martinique</sub> |
+| 104 | [Bidian M. Calin](https://github.com/BMCalin) <sub>&#64;BMCalin</sub> | **0** | 2 | <sub>Martinique</sub> |
+| 105 | [Ncomix](https://github.com/jmorellon) <sub>&#64;jmorellon</sub> | **0** | 2 | <sub>Martinique</sub> |
+| 106 | [Marvin ROSILLETTE](https://github.com/Kanza07) <sub>&#64;Kanza07</sub> | **0** | 2 | <sub>Le François</sub> |
 | 107 | [ManuelDAUVIN](https://github.com/ManuelDAUVIN) <sub>&#64;ManuelDAUVIN</sub> | **0** | 2 | <sub>Martinique</sub> |
 | 108 | [Folly](https://github.com/marcelfollyagbo1-ui) <sub>&#64;marcelfollyagbo1-ui</sub> | **0** | 2 | <sub>Martinique</sub> |
 | 109 | [Maureen](https://github.com/MaureenJBA) <sub>&#64;MaureenJBA</sub> | **0** | 2 | <sub>Martinique</sub> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 841</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PY.json">JSON</a>
 
 </div>
 
@@ -763,19 +763,19 @@
 | 129 | [Dario Garcia](https://github.com/dario61081) <sub>&#64;dario61081</sub> | **36** | 77 | <sub>Villeta, Paraguay</sub> |
 | 130 | [Nelba Barreto](https://github.com/NelbaBarreto) <sub>&#64;NelbaBarreto</sub> | **36** | 19 | <sub>Paraguay</sub> |
 | 131 | [Giulliano Albrecht](https://github.com/giullianocht) <sub>&#64;giullianocht</sub> | **36** | 15 | <sub>Paraguay</sub> |
-| 132 | [Willy](https://github.com/WilsonOviedo) <sub>&#64;WilsonOviedo</sub> | **35** | 53 | <sub>Paraguay</sub> |
-| 133 | [Diego Díaz](https://github.com/berithpy) <sub>&#64;berithpy</sub> | **35** | 45 | <sub>Paraguay</sub> |
-| 134 | [Adrián Halaburda](https://github.com/ahalaburda) <sub>&#64;ahalaburda</sub> | **35** | 26 | <sub>Paraguay</sub> |
-| 135 | [Guillermo Caballero](https://github.com/Guillecaba) <sub>&#64;Guillecaba</sub> | **35** | 20 | <sub>Asuncion, Paraguay</sub> |
-| 136 | [Hugo Salinas](https://github.com/salinash4) <sub>&#64;salinash4</sub> | **35** | 13 | <sub>Paraguay</sub> |
-| 137 | [Rodrigo Angeloni](https://github.com/rodrigoangeloni) <sub>&#64;rodrigoangeloni</sub> | **34** | 127 | <sub>Paraguay</sub> |
-| 138 | [Juan Gonzalez](https://github.com/gallopelado) <sub>&#64;gallopelado</sub> | **34** | 113 | <sub>Villa Elisa, Paraguay</sub> |
-| 139 | [Vitor Araujo](https://github.com/vitorgamer58) <sub>&#64;vitorgamer58</sub> | **34** | 97 | <sub>Ciudad del Este 🇵🇾</sub> |
-| 140 | [Yohanna Lisnichuk](https://github.com/yolile) <sub>&#64;yolile</sub> | **34** | 36 | <sub>Paraguay</sub> |
-| 141 | [Christian Amado](https://github.com/cmasdev) <sub>&#64;cmasdev</sub> | **34** | 4 | <sub>Asunción, Paraguay</sub> |
-| 142 | [Stanislav Issayenko](https://github.com/stan-issa) <sub>&#64;stan-issa</sub> | **34** | 3 | <sub>Paraguay</sub> |
-| 143 | [gusgdf](https://github.com/Gustavogdfpy) <sub>&#64;Gustavogdfpy</sub> | **34** | 0 | <sub>Asuncion Paraguay</sub> |
-| 144 | [Pedro Flores](https://github.com/neowinx) <sub>&#64;neowinx</sub> | **33** | 123 | <sub>Asuncion, Paraguay</sub> |
+| 132 | [Diego Díaz](https://github.com/berithpy) <sub>&#64;berithpy</sub> | **35** | 45 | <sub>Paraguay</sub> |
+| 133 | [Adrián Halaburda](https://github.com/ahalaburda) <sub>&#64;ahalaburda</sub> | **35** | 26 | <sub>Paraguay</sub> |
+| 134 | [Guillermo Caballero](https://github.com/Guillecaba) <sub>&#64;Guillecaba</sub> | **35** | 20 | <sub>Asuncion, Paraguay</sub> |
+| 135 | [Hugo Salinas](https://github.com/salinash4) <sub>&#64;salinash4</sub> | **35** | 13 | <sub>Paraguay</sub> |
+| 136 | [Rodrigo Angeloni](https://github.com/rodrigoangeloni) <sub>&#64;rodrigoangeloni</sub> | **34** | 127 | <sub>Paraguay</sub> |
+| 137 | [Juan Gonzalez](https://github.com/gallopelado) <sub>&#64;gallopelado</sub> | **34** | 113 | <sub>Villa Elisa, Paraguay</sub> |
+| 138 | [Vitor Araujo](https://github.com/vitorgamer58) <sub>&#64;vitorgamer58</sub> | **34** | 97 | <sub>Ciudad del Este 🇵🇾</sub> |
+| 139 | [Yohanna Lisnichuk](https://github.com/yolile) <sub>&#64;yolile</sub> | **34** | 36 | <sub>Paraguay</sub> |
+| 140 | [Christian Amado](https://github.com/cmasdev) <sub>&#64;cmasdev</sub> | **34** | 4 | <sub>Asunción, Paraguay</sub> |
+| 141 | [Stanislav Issayenko](https://github.com/stan-issa) <sub>&#64;stan-issa</sub> | **34** | 3 | <sub>Paraguay</sub> |
+| 142 | [gusgdf](https://github.com/Gustavogdfpy) <sub>&#64;Gustavogdfpy</sub> | **34** | 0 | <sub>Asuncion Paraguay</sub> |
+| 143 | [Pedro Flores](https://github.com/neowinx) <sub>&#64;neowinx</sub> | **33** | 123 | <sub>Asuncion, Paraguay</sub> |
+| 144 | [Willy](https://github.com/WilsonOviedo) <sub>&#64;WilsonOviedo</sub> | **33** | 53 | <sub>Paraguay</sub> |
 | 145 | [Diego Stalder](https://github.com/diegostaPy) <sub>&#64;diegostaPy</sub> | **33** | 44 | <sub>San Lorenzo - Paraguay</sub> |
 | 146 | [Mateo Fidabel](https://github.com/mfidabel) <sub>&#64;mfidabel</sub> | **33** | 34 | <sub>Asunción, Paraguay</sub> |
 | 147 | [Angel Morinigo](https://github.com/angelmorinigo) <sub>&#64;angelmorinigo</sub> | **33** | 33 | <sub>Paraguay</sub> |
@@ -1227,7 +1227,7 @@
 | 577 | [Jean Paul Barzalá](https://github.com/JeanBarzala) <sub>&#64;JeanBarzala</sub> | **11** | 0 | <sub>Asunción Paraguay</sub> |
 | 578 | [Santiago Daniel Ferreira Segovia](https://github.com/ShinkenOtacon) <sub>&#64;ShinkenOtacon</sub> | **11** | 0 | <sub>Asunción, Paraguay</sub> |
 | 579 | [W.Braga](https://github.com/wfbraga) <sub>&#64;wfbraga</sub> | **10** | 81 | <sub>Paraguay</sub> |
-| 580 | [Damian Pineda](https://github.com/damipineda) <sub>&#64;damipineda</sub> | **10** | 53 | <sub>Paraguay</sub> |
+| 580 | [Damian Pineda](https://github.com/damipineda) <sub>&#64;damipineda</sub> | **10** | 54 | <sub>Paraguay</sub> |
 | 581 | [pillowpilot](https://github.com/pillowpilot) <sub>&#64;pillowpilot</sub> | **10** | 49 | <sub>Paraguay</sub> |
 | 582 | [Ricardo Trinidad](https://github.com/rtrinidad) <sub>&#64;rtrinidad</sub> | **10** | 43 | <sub>Asunción, Paraguay</sub> |
 | 583 | [GiuProgrammert](https://github.com/GiuProgramert) <sub>&#64;GiuProgramert</sub> | **10** | 40 | <sub>Asunción - Paraguay</sub> |

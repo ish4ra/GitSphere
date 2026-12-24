@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 698</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 702</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -248,31 +248,31 @@
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/olya-us"><img src="https://avatars.githubusercontent.com/u/47693301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olya-us"><b>Olya</b></a><br><sub>&#64;olya-us</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">39</td>
-<td><sub>Belarus, Minsk</sub></td>
-</tr>
-<tr>
-<td align="right">34</td>
 <td><a href="https://github.com/safronman"><img src="https://avatars.githubusercontent.com/u/23716264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/safronman"><b>Valery Safronov</b></a><br><sub>&#64;safronman</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">80</td>
 <td><sub>Minsk</sub></td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">34</td>
 <td><a href="https://github.com/Mixaill"><img src="https://avatars.githubusercontent.com/u/704382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mixaill"><b>Mikhail Paulyshka</b></a><br><sub>&#64;Mixaill</sub></td>
 <td align="right"><b>134</b></td>
 <td align="right">78</td>
 <td><sub>Minsk, Belarus</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">35</td>
 <td><a href="https://github.com/LikaLex"><img src="https://avatars.githubusercontent.com/u/23150716?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LikaLex"><b>Mira(Lyubov) Onufriyuk</b></a><br><sub>&#64;LikaLex</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">51</td>
 <td><sub>Minsk</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
+<td><a href="https://github.com/olya-us"><img src="https://avatars.githubusercontent.com/u/47693301?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olya-us"><b>Olya</b></a><br><sub>&#64;olya-us</sub></td>
+<td align="right"><b>133</b></td>
+<td align="right">39</td>
+<td><sub>Belarus, Minsk</sub></td>
 </tr>
 <tr>
 <td align="right">37</td>
@@ -1268,7 +1268,7 @@
 | 618 | [Falei Alina](https://github.com/faleialina) <sub>&#64;faleialina</sub> | **12** | 67 | <sub>Belarus, Minsk</sub> |
 | 619 | [Matsvei Dubaleka](https://github.com/MatsveiDubaleka) <sub>&#64;MatsveiDubaleka</sub> | **12** | 61 | <sub>Hrodna, Belarus</sub> |
 | 620 | [Nikita Puchynski](https://github.com/head-gardener) <sub>&#64;head-gardener</sub> | **12** | 60 | <sub>Belarus</sub> |
-| 621 | [VnuckDima](https://github.com/VnuckDima) <sub>&#64;VnuckDima</sub> | **12** | 59 | <sub>Minsk, Belarus</sub> |
+| 621 | [VnuckDima](https://github.com/VnuckDima) <sub>&#64;VnuckDima</sub> | **12** | 60 | <sub>Minsk, Belarus</sub> |
 | 622 | [Artsiom Lipin](https://github.com/LipinArts) <sub>&#64;LipinArts</sub> | **12** | 51 | <sub>Minsk, Belarus</sub> |
 | 623 | [Daniil Kisel](https://github.com/KislyjKisel) <sub>&#64;KislyjKisel</sub> | **12** | 47 | <sub>Grodno, Belarus</sub> |
 | 624 | [Sergey Baleyko](https://github.com/seryozhabaleyko) <sub>&#64;seryozhabaleyko</sub> | **12** | 47 | <sub>Belarus, Minsk</sub> |

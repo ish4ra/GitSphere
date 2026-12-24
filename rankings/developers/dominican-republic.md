@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 929</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;34k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/DO.json">JSON</a>
 
 </div>
 
@@ -806,11 +806,11 @@
 | 172 | [Luis A.Tavarez 🇩🇴](https://github.com/uppy19d0) <sub>&#64;uppy19d0</sub> | **34** | 31 | <sub>Dominican Republic🇩🇴</sub> |
 | 173 | [Javier Acevedo](https://github.com/javieracevedo) <sub>&#64;javieracevedo</sub> | **34** | 18 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 174 | [PRO X](https://github.com/Bredalis) <sub>&#64;Bredalis</sub> | **33** | 94 | <sub>República Dominicana</sub> |
-| 175 | [Yesniel](https://github.com/YesnielX) <sub>&#64;YesnielX</sub> | **33** | 64 | <sub>Dominican Republic</sub> |
-| 176 | [Nathaniel Calderon](https://github.com/ncalderon) <sub>&#64;ncalderon</sub> | **33** | 50 | <sub>Dominican Republic</sub> |
-| 177 | [Dariel Cruz Hernandez](https://github.com/DCruz22) <sub>&#64;DCruz22</sub> | **33** | 26 | <sub>Dominican Republic</sub> |
-| 178 | [Jeremy Muñoz Torres](https://github.com/JeremyTechDev) <sub>&#64;JeremyTechDev</sub> | **33** | 22 | <sub>Dominican Republic</sub> |
-| 179 | [David Lafontant](https://github.com/david-lafontant) <sub>&#64;david-lafontant</sub> | **32** | 139 | <sub>Santiago De Los Caballeros, Dom…</sub> |
+| 175 | [Nathaniel Calderon](https://github.com/ncalderon) <sub>&#64;ncalderon</sub> | **33** | 50 | <sub>Dominican Republic</sub> |
+| 176 | [Dariel Cruz Hernandez](https://github.com/DCruz22) <sub>&#64;DCruz22</sub> | **33** | 26 | <sub>Dominican Republic</sub> |
+| 177 | [Jeremy Muñoz Torres](https://github.com/JeremyTechDev) <sub>&#64;JeremyTechDev</sub> | **33** | 22 | <sub>Dominican Republic</sub> |
+| 178 | [David Lafontant](https://github.com/david-lafontant) <sub>&#64;david-lafontant</sub> | **32** | 139 | <sub>Santiago De Los Caballeros, Dom…</sub> |
+| 179 | [Yesniel](https://github.com/YesnielX) <sub>&#64;YesnielX</sub> | **32** | 64 | <sub>Dominican Republic</sub> |
 | 180 | [Gregory Cabral De Los Santos](https://github.com/Gr3gorywolf) <sub>&#64;Gr3gorywolf</sub> | **32** | 63 | <sub>Dominican Republic</sub> |
 | 181 | [Braulio Almonte](https://github.com/braulioalmonte) <sub>&#64;braulioalmonte</sub> | **32** | 20 | <sub>Dominican Republic</sub> |
 | 182 | [Enyel de Jesús Liranzo Lugo](https://github.com/Xardimods) <sub>&#64;Xardimods</sub> | **32** | 12 | <sub>Dominican Republic</sub> |

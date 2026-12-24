@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
 
 </div>
 
@@ -224,6 +224,15 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/obsessedgojo"><img src="https://avatars.githubusercontent.com/u/206523157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obsessedgojo"><b>ᥴᥲ𝗍һᥡ / ᥴᥲ𝗍һ</b></a><br><sub>&#64;obsessedgojo · 111 followers</sub></td>
+<td align="right"><b>76</b></td>
+<td align="right">73</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/Matrix-0001"><img src="https://avatars.githubusercontent.com/u/114376489?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Matrix-0001"><b>Darrell Nathanael Jagdeo</b></a><br><sub>&#64;Matrix-0001 · 0 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">70</td>
@@ -232,7 +241,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/christulsi"><img src="https://avatars.githubusercontent.com/u/7409482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christulsi"><b>Chris Tulsi</b></a><br><sub>&#64;christulsi · 2 followers</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">59</td>
@@ -241,20 +250,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/xylentxp"><img src="https://avatars.githubusercontent.com/u/252292235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xylentxp"><b>Prince</b></a><br><sub>&#64;xylentxp · 0 followers</sub></td>
 <td align="right"><b>74</b></td>
 <td align="right">63</td>
 <td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">26</td>
-<td><a href="https://github.com/obsessedgojo"><img src="https://avatars.githubusercontent.com/u/206523157?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/obsessedgojo"><b>ᥴᥲ𝗍һᥡ / ᥴᥲ𝗍һ</b></a><br><sub>&#64;obsessedgojo · 111 followers</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">66</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -958,7 +958,7 @@
 | 🥉 | [Rayon Hunte](https://github.com/rayonhunte) <sub>&#64;rayonhunte</sub> | **59** | #11 |
 | 4 | [Chavez Harris](https://github.com/codedbychavez) <sub>&#64;codedbychavez</sub> | **49** | #10 |
 | 5 | [Jason Barnwell](https://github.com/barnwell) <sub>&#64;barnwell</sub> | **36** | #8 |
-| 6 | [Chris Tulsi](https://github.com/christulsi) <sub>&#64;christulsi</sub> | **17** | #24 |
+| 6 | [Chris Tulsi](https://github.com/christulsi) <sub>&#64;christulsi</sub> | **17** | #25 |
 | 7 | [Craig Sullivan](https://github.com/craig-sul) <sub>&#64;craig-sul</sub> | **16** | #17 |
 | 8 | [Aditya (Ruben) Prasad](https://github.com/adi-pr) <sub>&#64;adi-pr</sub> | **15** | #9 |
 | 9 | [Leandre Jack](https://github.com/leandrejack-afk) <sub>&#64;leandrejack-afk</sub> | **13** | #19 |

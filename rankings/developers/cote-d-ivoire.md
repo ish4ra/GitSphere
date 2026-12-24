@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 860</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 862</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1298,16 +1298,16 @@
 | 648 | [Franck Olivier Nauhand](https://github.com/nauhand) <sub>&#64;nauhand</sub> | **2** | 22 | <sub>Abidjan</sub> |
 | 649 | [rodrigue houelete wanonkou](https://github.com/RodrigueDev13) <sub>&#64;RodrigueDev13</sub> | **2** | 22 | <sub>Abidjan Côte d&#39;ivoire</sub> |
 | 650 | [Emmanuel Bilson](https://github.com/BilsonTec) <sub>&#64;BilsonTec</sub> | **2** | 21 | <sub>Côte d&#39;Ivoire, Grand-Bassam</sub> |
-| 651 | [LDs Groups](https://github.com/ldsgroups225) <sub>&#64;ldsgroups225</sub> | **2** | 21 | <sub>Ivory Coast</sub> |
-| 652 | [Phanuel Ehoussou](https://github.com/phanuelehoussou-cloud) <sub>&#64;phanuelehoussou-cloud</sub> | **2** | 21 | <sub>Grand-Bassam, Côte d&#39;Ivoire</sub> |
-| 653 | [N&#39;Guetta Carlos Romaric](https://github.com/CarlosRomaric) <sub>&#64;CarlosRomaric</sub> | **2** | 20 | <sub>Abidjan</sub> |
-| 654 | [mohamadas](https://github.com/msounkere) <sub>&#64;msounkere</sub> | **2** | 20 | <sub>Abidjan</sub> |
-| 655 | [AMIAN ATTOBRA JEAN CHARLY](https://github.com/Chaarly15) <sub>&#64;Chaarly15</sub> | **2** | 19 | <sub>ABIDJAN</sub> |
-| 656 | [Armand Kouassi](https://github.com/krak225) <sub>&#64;krak225</sub> | **2** | 19 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 657 | [BALLO IBRAHIM](https://github.com/BALLOIBRAHIM) <sub>&#64;BALLOIBRAHIM</sub> | **2** | 18 | <sub>Côte d&#39;ivoire/Cocody</sub> |
-| 658 | [Dje Bi Odilon](https://github.com/British29) <sub>&#64;British29</sub> | **2** | 18 | <sub>Cote D&#39;ivoire/Yamoussoukro</sub> |
-| 659 | [Emericktahe](https://github.com/Emericktahe) <sub>&#64;Emericktahe</sub> | **2** | 18 | <sub>Ivory Coast</sub> |
-| 660 | [👋 Salut, moi c&#39;est](https://github.com/kouassijoel) <sub>&#64;kouassijoel</sub> | **2** | 18 | <sub>ABIDJAN</sub> |
+| 651 | [Phanuel Ehoussou](https://github.com/phanuelehoussou-cloud) <sub>&#64;phanuelehoussou-cloud</sub> | **2** | 21 | <sub>Grand-Bassam, Côte d&#39;Ivoire</sub> |
+| 652 | [N&#39;Guetta Carlos Romaric](https://github.com/CarlosRomaric) <sub>&#64;CarlosRomaric</sub> | **2** | 20 | <sub>Abidjan</sub> |
+| 653 | [mohamadas](https://github.com/msounkere) <sub>&#64;msounkere</sub> | **2** | 20 | <sub>Abidjan</sub> |
+| 654 | [AMIAN ATTOBRA JEAN CHARLY](https://github.com/Chaarly15) <sub>&#64;Chaarly15</sub> | **2** | 19 | <sub>ABIDJAN</sub> |
+| 655 | [Armand Kouassi](https://github.com/krak225) <sub>&#64;krak225</sub> | **2** | 19 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 656 | [BALLO IBRAHIM](https://github.com/BALLOIBRAHIM) <sub>&#64;BALLOIBRAHIM</sub> | **2** | 18 | <sub>Côte d&#39;ivoire/Cocody</sub> |
+| 657 | [Dje Bi Odilon](https://github.com/British29) <sub>&#64;British29</sub> | **2** | 18 | <sub>Cote D&#39;ivoire/Yamoussoukro</sub> |
+| 658 | [Emericktahe](https://github.com/Emericktahe) <sub>&#64;Emericktahe</sub> | **2** | 18 | <sub>Ivory Coast</sub> |
+| 659 | [👋 Salut, moi c&#39;est](https://github.com/kouassijoel) <sub>&#64;kouassijoel</sub> | **2** | 18 | <sub>ABIDJAN</sub> |
+| 660 | [LDs Groups](https://github.com/ldsgroups225) <sub>&#64;ldsgroups225</sub> | **2** | 18 | <sub>Ivory Coast</sub> |
 | 661 | [marc-aurel kouame](https://github.com/marco10072001) <sub>&#64;marco10072001</sub> | **2** | 18 | <sub>abidjan, Ivory cost</sub> |
 | 662 | [JN](https://github.com/NTAKPE) <sub>&#64;NTAKPE</sub> | **2** | 18 | <sub>Abidjan, Côte d&#39;Ivoire, West Af…</sub> |
 | 663 | [Kla Marius](https://github.com/Smatsher) <sub>&#64;Smatsher</sub> | **2** | 18 | <sub>I&#39;m from Ivory Coast, in West A…</sub> |

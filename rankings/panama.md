@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 701</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/panama.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 705</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/Oil3.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Oil3/Mkv-Quicklook"><b>Oil3/Mkv-Quicklook</b></a><br><sub>Update November 3rd 2025: free macOS plugin to play mkv movies in Quick Look Preview.</sub></td>
-<td align="right"><b>132</b></td>
+<td align="right"><b>133</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
@@ -738,7 +738,7 @@
 | C++ | 8 | ███ | 251 | #32 <a href="https://github.com/yohendry/arduino_L298N">yohendry/arduino&#95;L298N</a> |
 | Java | 8 | ███ | 218 | #28 <a href="https://github.com/Elb1to/SoupPvP">Elb1to/SoupPvP</a> |
 | PHP | 7 | ██▋ | 602 | #4 <a href="https://github.com/calvinfroedge/codeigniter-payments">calvinfroedge/codeigniter-payments</a> |
-| C | 6 | ██▎ | 301 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
+| C | 6 | ██▎ | 302 | #9 <a href="https://github.com/Oil3/Mkv-Quicklook">Oil3/Mkv-Quicklook</a> |
 | Python | 4 | █▌ | 210 | #18 <a href="https://github.com/muniter/halinuxcompanion">muniter/halinuxcompanion</a> |
 | Rust | 3 | █▏ | 114 | #24 <a href="https://github.com/juanra/audiobook-forge">juanra/audiobook-forge</a> |
 | Swift | 2 | ▊ | 358 | #5 <a href="https://github.com/Oil3/QLCodec">Oil3/QLCodec</a> |

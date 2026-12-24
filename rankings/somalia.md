@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/somalia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/somalia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 742</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><img src="https://github.com/NullHooks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NullHooks/NullHooks"><b>NullHooks/NullHooks</b></a> <sub>archived</sub><br><sub>Based CS:GO internal cheat</sub></td>
-<td align="right"><b>133</b></td>
+<td align="right"><b>134</b></td>
 <td align="right">28</td>
 <td>C++</td>
 </tr>
@@ -743,7 +743,7 @@
 | PHP | 3 | █▎ | 267 | #2 <a href="https://github.com/rgranadino/mage2_vagrant">rgranadino/mage2&#95;vagrant</a> |
 | Swift | 2 | ▉ | 186 | #8 <a href="https://github.com/abdorizak/Expense-Tracker-App">abdorizak/Expense-Tracker-App</a> |
 | Java | 2 | ▉ | 17 | #69 <a href="https://github.com/khalidhussein957/java-assignment">khalidhussein957/java-assignment</a> |
-| C++ | 1 | ▍ | 133 | #9 <a href="https://github.com/NullHooks/NullHooks">NullHooks/NullHooks</a> |
+| C++ | 1 | ▍ | 134 | #9 <a href="https://github.com/NullHooks/NullHooks">NullHooks/NullHooks</a> |
 | C# | 1 | ▍ | 17 | #33 <a href="https://github.com/baaslaawe/Quasar-RAT">baaslaawe/Quasar-RAT</a> |
 
 </details>

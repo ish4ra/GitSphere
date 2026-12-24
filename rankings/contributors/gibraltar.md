@@ -99,11 +99,11 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/crpol"><img src="https://avatars.githubusercontent.com/u/125162293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/crpol"><b>Cesar Rosa Polanco</b></a><br><sub>&#64;crpol · 9 followers</sub></td>
-<td align="right"><b>302</b></td>
-<td align="right">295</td>
+<td align="right"><b>308</b></td>
+<td align="right">300</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">5</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -296,15 +296,6 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/ZB3Z-Gibraltar"><img src="https://avatars.githubusercontent.com/u/250412024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZB3Z-Gibraltar"><b>Steve</b></a><br><sub>&#64;ZB3Z-Gibraltar · 0 followers</sub></td>
-<td align="right"><b>19</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/0xJB-dev"><img src="https://avatars.githubusercontent.com/u/304675799?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0xJB-dev"><b>JB</b></a><br><sub>&#64;0xJB-dev · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">15</td>
@@ -313,8 +304,17 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/TomHowarth"><img src="https://avatars.githubusercontent.com/u/18209389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomHowarth"><b>Tom Howarth</b></a><br><sub>&#64;TomHowarth · 2 followers</sub></td>
+<td align="right"><b>17</b></td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">33</td>
+<td><a href="https://github.com/ZB3Z-Gibraltar"><img src="https://avatars.githubusercontent.com/u/250412024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZB3Z-Gibraltar"><b>Steve</b></a><br><sub>&#64;ZB3Z-Gibraltar · 0 followers</sub></td>
 <td align="right"><b>17</b></td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -774,7 +774,7 @@
 | 5 | [James Caruana](https://github.com/jcaruana09) <sub>&#64;jcaruana09</sub> | **11** | #22 |
 | 6 | [Heaventree Digital](https://github.com/heaventree) <sub>&#64;heaventree</sub> | **8** | #8 |
 | 7 | [Aaron Baw](https://github.com/vizcosity) <sub>&#64;vizcosity</sub> | **8** | #17 |
-| 8 | [Cesar Rosa Polanco](https://github.com/crpol) <sub>&#64;crpol</sub> | **5** | #9 |
+| 8 | [Cesar Rosa Polanco](https://github.com/crpol) <sub>&#64;crpol</sub> | **6** | #9 |
 | 9 | [Marco Scholz](https://github.com/marcoscholz) <sub>&#64;marcoscholz</sub> | **5** | #34 |
 | 10 | [Simon](https://github.com/nutmix) <sub>&#64;nutmix</sub> | **4** | #35 |
 

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../suriname.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/suriname.md">👥<br><sub>Developers</sub><br><sub>🟢 267</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 92</sub> |
+| <a href="../suriname.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/suriname.md">👥<br><sub>Developers</sub><br><sub>🟢 267</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 91</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>92</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;46k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>91</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;46k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/SR.json">JSON</a>
 
 </div>
 
@@ -800,15 +800,6 @@
 </tr>
 <tr>
 <td align="right">87</td>
-<td><a href="https://github.com/mmjlethardco"><img src="https://avatars.githubusercontent.com/u/249862230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmjlethardco"><b>Mmjake lethard</b></a><br><sub>&#64;mmjlethardco · 0 followers</sub></td>
-<td align="right"><b>1</b></td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">88</td>
 <td><a href="https://github.com/saridjo"><img src="https://avatars.githubusercontent.com/u/355368014?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saridjo"><b>saridjo</b></a><br><sub>&#64;saridjo · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -817,7 +808,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">88</td>
 <td><a href="https://github.com/tadhq"><img src="https://avatars.githubusercontent.com/u/96127805?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tadhq"><b>TAD HQ</b></a><br><sub>&#64;tadhq · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -826,7 +817,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/themathbees-Angela"><img src="https://avatars.githubusercontent.com/u/317053941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/themathbees-Angela"><b>The Math Bees</b></a><br><sub>&#64;themathbees-Angela · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -835,7 +826,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/Tim-Infinitri"><img src="https://avatars.githubusercontent.com/u/89108455?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tim-Infinitri"><b>Tim</b></a><br><sub>&#64;Tim-Infinitri · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
@@ -844,7 +835,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">91</td>
 <td><a href="https://github.com/vivekunasat"><img src="https://avatars.githubusercontent.com/u/321000670?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vivekunasat"><b>Vivek Ramsodit</b></a><br><sub>&#64;vivekunasat · 0 followers</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>

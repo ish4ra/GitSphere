@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:44:16.626Z",
 "terms": {"count":61,"fingerprint":"61:676a4599"},
-"termIndex": 14,
+"termIndex": 15,
 "specIndex": 0,
-"active": {"term":"Beirut","kind":"users","queue":[{"metric":[0,0],"created":["2017-05-11T16:41:48Z","2022-03-02T01:02:41Z"],"cursor":"Y3Vyc29yOjMwMA==","page":7,"retrieved":300,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-05-11T16:41:47Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-21T09:23:34.153Z","stats":{"splits":29,"leaves":28,"pages":64}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":306,"pages":246,"accounts":8657},
-"updatedAt": "2026-12-21T09:23:34.153Z"
+"stats": {"requests":312,"pages":252,"accounts":8902},
+"updatedAt": "2026-12-24T01:46:33.141Z"
 }

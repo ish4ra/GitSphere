@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>171</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>171</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;16k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GA.json">JSON</a>
 
 </div>
 
@@ -890,15 +890,6 @@
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/hexa-node-NotDev"><img src="https://avatars.githubusercontent.com/u/247608903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hexa-node-NotDev"><b>HEXA NODE</b></a><br><sub>&#64;hexa-node-NotDev · 0 followers</sub></td>
-<td align="right"><b>8</b></td>
-<td align="right">7</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">98</td>
 <td><a href="https://github.com/Profi445"><img src="https://avatars.githubusercontent.com/u/233239889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Profi445"><b>Grace Yuma-Elemi Bahati</b></a><br><sub>&#64;Profi445 · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">7</td>
@@ -907,7 +898,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">98</td>
 <td><a href="https://github.com/mbadingaryan-sketch"><img src="https://avatars.githubusercontent.com/u/322156433?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mbadingaryan-sketch"><b>MBWENDI MBADINGA</b></a><br><sub>&#64;mbadingaryan-sketch · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
@@ -916,10 +907,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/NTCHOUERE-Cedric-dev"><img src="https://avatars.githubusercontent.com/u/278968661?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NTCHOUERE-Cedric-dev"><b>Cedric-dev</b></a><br><sub>&#64;NTCHOUERE-Cedric-dev · 0 followers</sub></td>
 <td align="right"><b>8</b></td>
 <td align="right">6</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/GaboHacker241"><img src="https://avatars.githubusercontent.com/u/266192093?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GaboHacker241"><b>Issa Moussavou</b></a><br><sub>&#64;GaboHacker241 · 1 followers</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -934,8 +934,8 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Issa Moussavou](https://github.com/GaboHacker241) <sub>&#64;GaboHacker241</sub> | **8** | 5 | 0 | 0 | 0 |
-| 102 | [Florent Mouele](https://github.com/moueleflorent423196-png) <sub>&#64;moueleflorent423196-png</sub> | **8** | 2 | 0 | 0 | 3 |
+| 101 | [Florent Mouele](https://github.com/moueleflorent423196-png) <sub>&#64;moueleflorent423196-png</sub> | **8** | 2 | 0 | 0 | 3 |
+| 102 | [HEXA NODE](https://github.com/hexa-node-NotDev) <sub>&#64;hexa-node-NotDev</sub> | **7** | 7 | 0 | 0 | 0 |
 | 103 | [Djogona Mahamat](https://github.com/Djomab) <sub>&#64;Djomab</sub> | **7** | 6 | 0 | 0 | 0 |
 | 104 | [Guelor Abel ANGO](https://github.com/GuelorAbel) <sub>&#64;GuelorAbel</sub> | **7** | 5 | 0 | 0 | 0 |
 | 105 | [Moundouyouka Ange Bert](https://github.com/angewavyy) <sub>&#64;angewavyy</sub> | **7** | 5 | 0 | 0 | 0 |
@@ -1052,7 +1052,7 @@
 | 🥈 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **37** | #20 |
 | 🥉 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **26** | #4 |
 | 4 | [WORA SOUAMY Louis Martin](https://github.com/lmlouis) <sub>&#64;lmlouis</sub> | **15** | #25 |
-| 5 | [Florent Mouele](https://github.com/moueleflorent423196-png) <sub>&#64;moueleflorent423196-png</sub> | **3** | #102 |
+| 5 | [Florent Mouele](https://github.com/moueleflorent423196-png) <sub>&#64;moueleflorent423196-png</sub> | **3** | #101 |
 | 6 | [Auclair Arnold](https://github.com/SHOOMY-241) <sub>&#64;SHOOMY-241</sub> | **2** | #106 |
 | 7 | [Michel NGWA AYI](https://github.com/Kezayi) <sub>&#64;Kezayi</sub> | **1** | #2 |
 | 8 | [Youssouf ⚜️](https://github.com/Yusufibin) <sub>&#64;Yusufibin</sub> | **1** | #15 |

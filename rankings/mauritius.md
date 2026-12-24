@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/thatstraw.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thatstraw/visuals"><b>thatstraw/visuals</b></a><br><sub>Learn developer tools, networking, Linux, DevOps, security, databases, APIs, and cloud concepts through visuals and sim…</sub></td>
 <td align="right"><b>142</b></td>
-<td align="right">16</td>
+<td align="right">17</td>
 <td>—</td>
 </tr>
 <tr>

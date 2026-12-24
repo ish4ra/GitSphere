@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Australia and New Zealand</sub>
 
-| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 987</sub></a> |
+| <a href="../new-zealand.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/new-zealand.md">🔥<br><sub>Contributors</sub><br><sub>🟡 995</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;168k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;168k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NZ.json">JSON</a>
 
 </div>
 
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/mmckegg"><img src="https://avatars.githubusercontent.com/u/66834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmckegg"><b>Matt McKegg</b></a><br><sub>&#64;mmckegg</sub></td>
-<td align="right"><b>654</b></td>
+<td align="right"><b>655</b></td>
 <td align="right">148</td>
 <td><sub>Wellington, New Zealand</sub></td>
 </tr>
@@ -807,8 +807,8 @@
 | 173 | [Spike Don](https://github.com/yo-WASSUP) <sub>&#64;yo-WASSUP</sub> | **164** | 24 | <sub>New Zealand</sub> |
 | 174 | [Ameer&#95;105](https://github.com/AmeerBamigbayan) <sub>&#64;AmeerBamigbayan</sub> | **163** | 62 | <sub>New Zealand</sub> |
 | 175 | [MinChanSike](https://github.com/MinChanSike) <sub>&#64;MinChanSike</sub> | **163** | 43 | <sub>Auckland</sub> |
-| 176 | [Johnny Chan](https://github.com/jchanvfx) <sub>&#64;jchanvfx</sub> | **163** | 9 | <sub>Wellington, New Zealand</sub> |
-| 177 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **162** | 32 | <sub>Auckland, New Zealand</sub> |
+| 176 | [Artem Novitckii](https://github.com/artemnovitckii) <sub>&#64;artemnovitckii</sub> | **163** | 32 | <sub>Auckland, New Zealand</sub> |
+| 177 | [Johnny Chan](https://github.com/jchanvfx) <sub>&#64;jchanvfx</sub> | **163** | 9 | <sub>Wellington, New Zealand</sub> |
 | 178 | [baptiste](https://github.com/baptiste) <sub>&#64;baptiste</sub> | **161** | 109 | <sub>Wellington, New Zealand</sub> |
 | 179 | [Michael Robinson](https://github.com/faceleg) <sub>&#64;faceleg</sub> | **160** | 249 | <sub>Auckland, New Zealand</sub> |
 | 180 | [Utku Demir](https://github.com/utdemir) <sub>&#64;utdemir</sub> | **160** | 103 | <sub>Auckland</sub> |
@@ -863,8 +863,8 @@
 | 229 | [☃ Stephen Shkardoon ☃](https://github.com/ss23) <sub>&#64;ss23</sub> | **134** | 87 | <sub>Wellington, New Zealand</sub> |
 | 230 | [Nick Qi](https://github.com/hustKiwi) <sub>&#64;hustKiwi</sub> | **134** | 41 | <sub>Auckland, New Zealand</sub> |
 | 231 | [Irene Wallis](https://github.com/ICWallis) <sub>&#64;ICWallis</sub> | **134** | 24 | <sub>New Zealand</sub> |
-| 232 | [Shiva Prasad](https://github.com/shiv19) <sub>&#64;shiv19</sub> | **133** | 151 | <sub>Auckland</sub> |
-| 233 | [Jerry Peng](https://github.com/jerrypnz) <sub>&#64;jerrypnz</sub> | **133** | 53 | <sub>Auckland, New Zealand</sub> |
+| 232 | [Jerry Peng](https://github.com/jerrypnz) <sub>&#64;jerrypnz</sub> | **133** | 53 | <sub>Auckland, New Zealand</sub> |
+| 233 | [Shiva Prasad](https://github.com/shiv19) <sub>&#64;shiv19</sub> | **132** | 151 | <sub>Auckland</sub> |
 | 234 | [Caleb Woodbine](https://github.com/BobyMCbobs) <sub>&#64;BobyMCbobs</sub> | **131** | 124 | <sub>Wellington, New Zealand</sub> |
 | 235 | [Fu Cheng](https://github.com/alexcheng1982) <sub>&#64;alexcheng1982</sub> | **131** | 97 | <sub>Auckland, New Zealand</sub> |
 | 236 | [Charles F. Munat](https://github.com/chasm) <sub>&#64;chasm</sub> | **130** | 3 | <sub>New Zealand</sub> |
@@ -1208,7 +1208,7 @@
 | 558 | [Stephen Holdaway](https://github.com/stecman) <sub>&#64;stecman</sub> | **60** | 27 | <sub>Wellington, NZ</sub> |
 | 559 | [Yif Swery](https://github.com/yswery) <sub>&#64;yswery</sub> | **60** | 21 | <sub>New Zealand</sub> |
 | 560 | [Mehuli Mukherjee](https://github.com/mehulimukherjee) <sub>&#64;mehulimukherjee</sub> | **60** | 8 | <sub>Wellington, New Zealand</sub> |
-| 561 | [Heath L Campbell](https://github.com/HeathLoganCampbell) <sub>&#64;HeathLoganCampbell</sub> | **59** | 120 | <sub>New Zealand</sub> |
+| 561 | [Heath L Campbell](https://github.com/HeathLoganCampbell) <sub>&#64;HeathLoganCampbell</sub> | **59** | 121 | <sub>New Zealand</sub> |
 | 562 | [Walter Rumsby](https://github.com/wrumsby) <sub>&#64;wrumsby</sub> | **59** | 118 | <sub>Auckland, New Zealand</sub> |
 | 563 | [Bryn Lewis](https://github.com/KiwiBryn) <sub>&#64;KiwiBryn</sub> | **59** | 110 | <sub>Christchurch, New Zealand</sub> |
 | 564 | [Fred Cooke](https://github.com/fredcooke) <sub>&#64;fredcooke</sub> | **59** | 102 | <sub>Auckland, New Zealand</sub> |

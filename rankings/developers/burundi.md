@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>680</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>680</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BI.json">JSON</a>
 
 </div>
 
@@ -765,7 +765,7 @@
 | 131 | [Dieudonne Assumani](https://github.com/dieudonnecostes) <sub>&#64;dieudonnecostes</sub> | **6** | 7 | <sub>Bujumbura-Burundi</sub> |
 | 132 | [James Amuli](https://github.com/jamesamuli) <sub>&#64;jamesamuli</sub> | **6** | 7 | <sub>Bujumbura-Burundi</sub> |
 | 133 | [Moise Bernard Sumaili](https://github.com/BmsMoise) <sub>&#64;BmsMoise</sub> | **6** | 6 | <sub>Burundi/Bujumbura</sub> |
-| 134 | [Georges Ngakani](https://github.com/tnvk222) <sub>&#64;tnvk222</sub> | **6** | 5 | <sub>Bujumbura, Burundi</sub> |
+| 134 | [Georges Ngakani](https://github.com/tnvk222) <sub>&#64;tnvk222</sub> | **6** | 6 | <sub>Bujumbura, Burundi</sub> |
 | 135 | [Christian MBAZUMUTIMA](https://github.com/mbachris) <sub>&#64;mbachris</sub> | **6** | 4 | <sub>Burundi</sub> |
 | 136 | [Ngabirano Donald](https://github.com/Ngrano21) <sub>&#64;Ngrano21</sub> | **6** | 3 | <sub>Burundi</sub> |
 | 137 | [MrXP](https://github.com/MrDeveloperXP) <sub>&#64;MrDeveloperXP</sub> | **5** | 67 | <sub>Burundi</sub> |
@@ -827,8 +827,8 @@
 | 193 | [Devtech](https://github.com/DEVTECH-KR) <sub>&#64;DEVTECH-KR</sub> | **3** | 7 | <sub>Bujumbura, Burundi</sub> |
 | 194 | [PrimeXE](https://github.com/MulokoPrince) <sub>&#64;MulokoPrince</sub> | **3** | 7 | <sub>burundi</sub> |
 | 195 | [annyndayirgije1](https://github.com/annyndayiragije1) <sub>&#64;annyndayiragije1</sub> | **3** | 6 | <sub>Burundi</sub> |
-| 196 | [innovation ndayikeza](https://github.com/ndayikeza) <sub>&#64;ndayikeza</sub> | **3** | 5 | <sub>bujumbura burundi</sub> |
-| 197 | [Sameer HASHAM](https://github.com/sameerkapour1) <sub>&#64;sameerkapour1</sub> | **3** | 5 | <sub>Bujumbura, Burundi</sub> |
+| 196 | [Sameer HASHAM](https://github.com/sameerkapour1) <sub>&#64;sameerkapour1</sub> | **3** | 6 | <sub>Bujumbura, Burundi</sub> |
+| 197 | [innovation ndayikeza](https://github.com/ndayikeza) <sub>&#64;ndayikeza</sub> | **3** | 5 | <sub>bujumbura burundi</sub> |
 | 198 | [Zawadi Selemani](https://github.com/zawadi-selemani) <sub>&#64;zawadi-selemani</sub> | **3** | 4 | <sub>Burundi/Bujumbura Mairie</sub> |
 | 199 | [low-quality-pasta](https://github.com/low-quality-pasta) <sub>&#64;low-quality-pasta</sub> | **3** | 3 | <sub>Burundi</sub> |
 | 200 | [Niyongabo Bethel](https://github.com/niyobethel) <sub>&#64;niyobethel</sub> | **3** | 3 | <sub>Bujumbura Burundi</sub> |
@@ -875,8 +875,8 @@
 | 241 | [Iradukunda Hussein CB](https://github.com/hussein257) <sub>&#64;hussein257</sub> | **2** | 6 | <sub>Gitega, Bujumbura, Burundi</sub> |
 | 242 | [kamanaurbain](https://github.com/kamanaurbain) <sub>&#64;kamanaurbain</sub> | **2** | 6 | <sub>Burundi</sub> |
 | 243 | [MICHAEL NDALE](https://github.com/michaelndale) <sub>&#64;michaelndale</sub> | **2** | 6 | <sub>RDC &amp; BURUNDI</sub> |
-| 244 | [PlacideDev](https://github.com/placideDev) <sub>&#64;placideDev</sub> | **2** | 6 | <sub>Bujumbura Burundi</sub> |
-| 245 | [Ndorere Jésus Marie](https://github.com/ndorerejesusmarie07) <sub>&#64;ndorerejesusmarie07</sub> | **2** | 5 | <sub>Bujumbura, Burundi</sub> |
+| 244 | [Ndorere Jésus Marie](https://github.com/ndorerejesusmarie07) <sub>&#64;ndorerejesusmarie07</sub> | **2** | 6 | <sub>Bujumbura, Burundi</sub> |
+| 245 | [PlacideDev](https://github.com/placideDev) <sub>&#64;placideDev</sub> | **2** | 6 | <sub>Bujumbura Burundi</sub> |
 | 246 | [NISHIMWE Grâce](https://github.com/nishimwegrace) <sub>&#64;nishimwegrace</sub> | **2** | 5 | <sub>Burundi</sub> |
 | 247 | [ALUMA KITAMBALA](https://github.com/ALUMA-KITAMBALA) <sub>&#64;ALUMA-KITAMBALA</sub> | **2** | 4 | <sub>BUJUMBURA-BURUNDI</sub> |
 | 248 | [Jesse David NSENGIYUMVA](https://github.com/jessedavn1) <sub>&#64;jessedavn1</sub> | **2** | 4 | <sub>Bujumbura, Burundi</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>283</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>283</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;22k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LA.json">JSON</a>
 
 </div>
 
@@ -854,15 +854,6 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/vrushabhranpariya"><img src="https://avatars.githubusercontent.com/u/42380617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrushabhranpariya"><b>Vrushabh Ranpariya</b></a><br><sub>&#64;vrushabhranpariya · 3 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">24</td>
-<td align="right">3</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/laodc"><img src="https://avatars.githubusercontent.com/u/16093837?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/laodc"><b>LaoDC</b></a><br><sub>&#64;laodc · 5 followers</sub></td>
 <td align="right"><b>29</b></td>
 <td align="right">10</td>
@@ -871,7 +862,7 @@
 <td align="right">10</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/TheBrown"><img src="https://avatars.githubusercontent.com/u/16058602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheBrown"><b>Saleumsack Keoboualay</b></a><br><sub>&#64;TheBrown · 45 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">12</td>
@@ -880,7 +871,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/bounnn"><img src="https://avatars.githubusercontent.com/u/93262982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bounnn"><b>Bounheuang SENKHAM</b></a><br><sub>&#64;bounnn · 5 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">26</td>
@@ -889,7 +880,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Khamphang"><img src="https://avatars.githubusercontent.com/u/8321313?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khamphang"><b>Na Khamphang</b></a><br><sub>&#64;Khamphang · 3 followers</sub></td>
 <td align="right"><b>27</b></td>
 <td align="right">18</td>
@@ -898,11 +889,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">97</td>
 <td><a href="https://github.com/nujsuahawj"><img src="https://avatars.githubusercontent.com/u/77050532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nujsuahawj"><b>nousuaher</b></a><br><sub>&#64;nujsuahawj · 6 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">21</td>
 <td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">98</td>
+<td><a href="https://github.com/vrushabhranpariya"><img src="https://avatars.githubusercontent.com/u/42380617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vrushabhranpariya"><b>Vrushabh Ranpariya</b></a><br><sub>&#64;vrushabhranpariya · 2 followers</sub></td>
+<td align="right"><b>26</b></td>
+<td align="right">21</td>
+<td align="right">3</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -1036,8 +1036,8 @@
 | 200 | [lien teng](https://github.com/lienteng) <sub>&#64;lienteng</sub> | **3** | 2 | 0 | 0 | 0 |
 | 201 | [໋#JuniorDevKoder](https://github.com/bobbysihalath) <sub>&#64;bobbysihalath</sub> | **3** | 2 | 0 | 0 | 0 |
 | 202 | [Mr.Khemphet](https://github.com/bbom3123-max) <sub>&#64;bbom3123-max</sub> | **3** | 2 | 0 | 0 | 0 |
-| 203 | [Thongdy KEOPHILAVONG](https://github.com/keophilavong) <sub>&#64;keophilavong</sub> | **3** | 2 | 0 | 0 | 0 |
-| 204 | [Nilun Vanhnala](https://github.com/LunNinG23) <sub>&#64;LunNinG23</sub> | **3** | 2 | 0 | 0 | 0 |
+| 203 | [Nilun Vanhnala](https://github.com/LunNinG23) <sub>&#64;LunNinG23</sub> | **3** | 2 | 0 | 0 | 0 |
+| 204 | [Thongdy KEOPHILAVONG](https://github.com/keophilavong) <sub>&#64;keophilavong</sub> | **3** | 2 | 0 | 0 | 0 |
 | 205 | [Luang Namtha Province, Mueang Long](https://github.com/chaypuevocha-art) <sub>&#64;chaypuevocha-art</sub> | **3** | 1 | 0 | 0 | 0 |
 | 206 | [Sitthiphone](https://github.com/SitthiphoneDev) <sub>&#64;SitthiphoneDev</sub> | **3** | 0 | 0 | 0 | 0 |
 | 207 | [&#64;dekitproject](https://github.com/dekitproject) <sub>&#64;dekitproject</sub> | **3** | 0 | 0 | 0 | 0 |
@@ -1159,7 +1159,7 @@
 | 4 | [Touxy JK](https://github.com/tou8xiong) <sub>&#64;tou8xiong</sub> | **1** | #20 |
 | 5 | [sophaLAO](https://github.com/sophamixay2018-eng) <sub>&#64;sophamixay2018-eng</sub> | **1** | #64 |
 | 6 | [tom pmls](https://github.com/SkyWalk11) <sub>&#64;SkyWalk11</sub> | **1** | #81 |
-| 7 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **1** | #94 |
+| 7 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **1** | #93 |
 | 8 | [Tee](https://github.com/theech) <sub>&#64;theech</sub> | **1** | #112 |
 | 9 | [BounkhongDev](https://github.com/BounkhongDev) <sub>&#64;BounkhongDev</sub> | **1** | #114 |
 | 10 | [PHENG](https://github.com/rampheng27-byte) <sub>&#64;rampheng27-byte</sub> | **1** | #146 |
@@ -1176,7 +1176,7 @@
 | 🥉 | [Doe](https://github.com/Doe-P) <sub>&#64;Doe-P</sub> | **19** | #66 |
 | 4 | [Anousack](https://github.com/Anousack789) <sub>&#64;Anousack789</sub> | **17** | #46 |
 | 5 | [Flora](https://github.com/FloraDelilah) <sub>&#64;FloraDelilah</sub> | **13** | #84 |
-| 6 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **10** | #94 |
+| 6 | [LaoDC](https://github.com/laodc) <sub>&#64;laodc</sub> | **10** | #93 |
 | 7 | [David Wambua](https://github.com/dhecaptain) <sub>&#64;dhecaptain</sub> | **8** | #9 |
 | 8 | [Jan Jao](https://github.com/jan-jao) <sub>&#64;jan-jao</sub> | **5** | #3 |
 | 9 | [Thung Zai](https://github.com/khamm35761-dotcom) <sub>&#64;khamm35761-dotcom</sub> | **5** | #163 |

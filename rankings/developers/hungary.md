@@ -907,7 +907,7 @@
 | 265 | [Adrien Foulon](https://github.com/Tofandel) <sub>&#64;Tofandel</sub> | **57** | 229 | <sub>Budapest, Hungary</sub> |
 | 266 | [Lajos Koszti](https://github.com/Ajnasz) <sub>&#64;Ajnasz</sub> | **57** | 160 | <sub>Budapest, Hungary</sub> |
 | 267 | [Norbert Br3tt](https://github.com/Norbert-Brett) <sub>&#64;Norbert-Brett</sub> | **57** | 109 | <sub>Hungary</sub> |
-| 268 | [Daniel Darabos](https://github.com/darabos) <sub>&#64;darabos</sub> | **57** | 96 | <sub>Budapest, Hungary</sub> |
+| 268 | [Daniel Darabos](https://github.com/darabos) <sub>&#64;darabos</sub> | **57** | 97 | <sub>Budapest, Hungary</sub> |
 | 269 | [Bence Eros](https://github.com/erosb) <sub>&#64;erosb</sub> | **57** | 96 | <sub>Hungary, Debrecen</sub> |
 | 270 | [Janos Hardi](https://github.com/yaanno) <sub>&#64;yaanno</sub> | **57** | 64 | <sub>Budapest, Hungary</sub> |
 | 271 | [SunStorm](https://github.com/MrExplode) <sub>&#64;MrExplode</sub> | **57** | 37 | <sub>Hungary</sub> |
@@ -983,7 +983,7 @@
 | 341 | [patrikx3](https://github.com/p3x-robot) <sub>&#64;p3x-robot</sub> | **47** | 5 | <sub>Hungary</sub> |
 | 342 | [Robert Keresnyei](https://github.com/yenshirak) <sub>&#64;yenshirak</sub> | **47** | 1 | <sub>Pécs, Hungary</sub> |
 | 343 | [János Setény](https://github.com/jseteny) <sub>&#64;jseteny</sub> | **46** | 129 | <sub>Szeged, Hungary</sub> |
-| 344 | [Andras Tim](https://github.com/andras-tim) <sub>&#64;andras-tim</sub> | **46** | 96 | <sub>Budapest, Hungary</sub> |
+| 344 | [Andras Tim](https://github.com/andras-tim) <sub>&#64;andras-tim</sub> | **46** | 98 | <sub>Budapest, Hungary</sub> |
 | 345 | [Benjamin Forrás](https://github.com/benjaminforras) <sub>&#64;benjaminforras</sub> | **46** | 54 | <sub>Hungary</sub> |
 | 346 | [Ayoub Oudmane](https://github.com/oudmane) <sub>&#64;oudmane</sub> | **46** | 52 | <sub>Budapest, Hungary</sub> |
 | 347 | [Szél Péter](https://github.com/szelpe) <sub>&#64;szelpe</sub> | **46** | 49 | <sub>Hungary</sub> |
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,335 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,349 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

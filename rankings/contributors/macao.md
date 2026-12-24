@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>591</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;88k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MO.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>591</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;89k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MO.json">JSON</a>
 
 </div>
 
@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/yyyyyyounger"><img src="https://avatars.githubusercontent.com/u/55580370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yyyyyyounger"><b>Rookie, LIN</b></a><br><sub>&#64;yyyyyyounger · 20 followers</sub></td>
-<td align="right"><b>1,571</b></td>
-<td align="right">1,448</td>
-<td align="right">25</td>
+<td align="right"><b>1,766</b></td>
+<td align="right">1,640</td>
+<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">95</td>
 </tr>
@@ -135,8 +135,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/simmzx"><img src="https://avatars.githubusercontent.com/u/110346725?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simmzx"><b>Xiang Zhang</b></a><br><sub>&#64;simmzx · 14 followers</sub></td>
-<td align="right"><b>1,160</b></td>
-<td align="right">1,153</td>
+<td align="right"><b>1,155</b></td>
+<td align="right">1,148</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -233,6 +233,15 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/Nick-LCY"><img src="https://avatars.githubusercontent.com/u/46786312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-LCY"><b>Nick Lin</b></a><br><sub>&#64;Nick-LCY · 11 followers</sub></td>
+<td align="right"><b>581</b></td>
+<td align="right">577</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/ygqygq2"><img src="https://avatars.githubusercontent.com/u/17672440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ygqygq2"><b>Chinge Yang</b></a><br><sub>&#64;ygqygq2 · 30 followers</sub></td>
 <td align="right"><b>580</b></td>
 <td align="right">543</td>
@@ -241,7 +250,7 @@
 <td align="right">28</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/gorgeousfish"><img src="https://avatars.githubusercontent.com/u/196590163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gorgeousfish"><b>xuanyucai</b></a><br><sub>&#64;gorgeousfish · 6 followers</sub></td>
 <td align="right"><b>576</b></td>
 <td align="right">556</td>
@@ -250,22 +259,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/weng-pang"><img src="https://avatars.githubusercontent.com/u/7587960?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/weng-pang"><b>Weng Long Pang</b></a><br><sub>&#64;weng-pang · 3 followers</sub></td>
 <td align="right"><b>549</b></td>
 <td align="right">6</td>
 <td align="right">10</td>
 <td align="right">1</td>
 <td align="right">528</td>
-</tr>
-<tr>
-<td align="right">27</td>
-<td><a href="https://github.com/Nick-LCY"><img src="https://avatars.githubusercontent.com/u/46786312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Nick-LCY"><b>Nick Lin</b></a><br><sub>&#64;Nick-LCY · 12 followers</sub></td>
-<td align="right"><b>533</b></td>
-<td align="right">529</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">28</td>
@@ -548,6 +548,15 @@
 </tr>
 <tr>
 <td align="right">59</td>
+<td><a href="https://github.com/JacksonTai2007"><img src="https://avatars.githubusercontent.com/u/117316518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacksonTai2007"><b>Jackson Tai</b></a><br><sub>&#64;JacksonTai2007 · 17 followers</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">167</td>
+<td align="right">18</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">60</td>
 <td><a href="https://github.com/WaiTengChong"><img src="https://avatars.githubusercontent.com/u/33838602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaiTengChong"><b>Wai Teng Chong</b></a><br><sub>&#64;WaiTengChong · 1 followers</sub></td>
 <td align="right"><b>194</b></td>
 <td align="right">119</td>
@@ -556,21 +565,12 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/cszhangtao"><img src="https://avatars.githubusercontent.com/u/33510381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cszhangtao"><b>Tao Zhang</b></a><br><sub>&#64;cszhangtao · 4 followers</sub></td>
 <td align="right"><b>193</b></td>
 <td align="right">193</td>
 <td align="right">0</td>
 <td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/JacksonTai2007"><img src="https://avatars.githubusercontent.com/u/117316518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JacksonTai2007"><b>Jackson Tai</b></a><br><sub>&#64;JacksonTai2007 · 18 followers</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">157</td>
-<td align="right">18</td>
-<td align="right">1</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -692,7 +692,7 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/ZenMule"><img src="https://avatars.githubusercontent.com/u/11798390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZenMule"><b>Miao Zhang</b></a><br><sub>&#64;ZenMule · 40 followers</sub></td>
+<td><a href="https://github.com/ZenMule"><img src="https://avatars.githubusercontent.com/u/11798390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZenMule"><b>Miao Zhang</b></a><br><sub>&#64;ZenMule · 41 followers</sub></td>
 <td align="right"><b>130</b></td>
 <td align="right">130</td>
 <td align="right">0</td>
@@ -1458,7 +1458,7 @@
 | 5 | [Simon Iong](https://github.com/simoniong) <sub>&#64;simoniong</sub> | **233** | #12 |
 | 6 | [Bai Lujia](https://github.com/LumiaBlack51) <sub>&#64;LumiaBlack51</sub> | **131** | #20 |
 | 7 | [hheei](https://github.com/hheei) <sub>&#64;hheei</sub> | **72** | #9 |
-| 8 | [Wai Teng Chong](https://github.com/WaiTengChong) <sub>&#64;WaiTengChong</sub> | **70** | #59 |
+| 8 | [Wai Teng Chong](https://github.com/WaiTengChong) <sub>&#64;WaiTengChong</sub> | **70** | #60 |
 | 9 | [Bo li (李波)](https://github.com/Boom5426) <sub>&#64;Boom5426</sub> | **64** | #21 |
 | 10 | [Homing So](https://github.com/hominsu) <sub>&#64;hominsu</sub> | **52** | #44 |
 
@@ -1487,7 +1487,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Weng Long Pang](https://github.com/weng-pang) <sub>&#64;weng-pang</sub> | **528** | #26 |
+| 🥇 | [Weng Long Pang](https://github.com/weng-pang) <sub>&#64;weng-pang</sub> | **528** | #27 |
 | 🥈 | [Elder Ryan](https://github.com/RyanKung) <sub>&#64;RyanKung</sub> | **437** | #3 |
 | 🥉 | [peterchang](https://github.com/wahengchang) <sub>&#64;wahengchang</sub> | **96** | #14 |
 | 4 | [Rookie, LIN](https://github.com/yyyyyyounger) <sub>&#64;yyyyyyounger</sub> | **95** | #10 |
@@ -1496,7 +1496,7 @@
 | 7 | [Peng](https://github.com/mugpeng) <sub>&#64;mugpeng</sub> | **38** | #6 |
 | 8 | [Antonio Cheong](https://github.com/WindoC) <sub>&#64;WindoC</sub> | **38** | #50 |
 | 9 | [Emily Chan](https://github.com/emilyykchan) <sub>&#64;emilyykchan</sub> | **30** | #49 |
-| 10 | [Chinge Yang](https://github.com/ygqygq2) <sub>&#64;ygqygq2</sub> | **28** | #24 |
+| 10 | [Chinge Yang](https://github.com/ygqygq2) <sub>&#64;ygqygq2</sub> | **28** | #25 |
 
 </details>
 

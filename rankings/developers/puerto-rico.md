@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 621</sub></a> |
+| <a href="../puerto-rico.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/puerto-rico.md">🔥<br><sub>Contributors</sub><br><sub>🟡 626</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;18k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/PR.json">JSON</a>
 
 </div>
 
@@ -691,7 +691,7 @@
 <td align="right">96</td>
 <td><a href="https://github.com/diegofigs"><img src="https://avatars.githubusercontent.com/u/12281609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegofigs"><b>Diego Figueroa</b></a><br><sub>&#64;diegofigs</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><sub>Puerto Rico</sub></td>
 </tr>
 <tr>
@@ -1448,18 +1448,18 @@
 | 790 | [Carlos Caballer Miray](https://github.com/ccaballer) <sub>&#64;ccaballer</sub> | **2** | 4 | <sub>Puerto Rico Carolina</sub> |
 | 791 | [Gabriel Figueroa](https://github.com/GabrielFigueroaMora) <sub>&#64;GabrielFigueroaMora</sub> | **2** | 4 | <sub>Puerto Rico &#124;&#124; Northern Virginia</sub> |
 | 792 | [Geral Pink](https://github.com/GeralPink123) <sub>&#64;GeralPink123</sub> | **2** | 4 | <sub>Puerto Rico</sub> |
-| 793 | [Ian Ramos](https://github.com/ianramospr) <sub>&#64;ianramospr</sub> | **2** | 4 | <sub>Puerto Rico</sub> |
-| 794 | [Idamara Rodriguez](https://github.com/Ish7R) <sub>&#64;Ish7R</sub> | **2** | 4 | <sub>Puerto Rico</sub> |
-| 795 | [José Daniel](https://github.com/josedancruzm) <sub>&#64;josedancruzm</sub> | **2** | 4 | <sub>Puerto Rico</sub> |
-| 796 | [Mychal](https://github.com/Ogyzeu) <sub>&#64;Ogyzeu</sub> | **2** | 4 | <sub>Puerto Rico</sub> |
-| 797 | [Raúl Figueroa Rodríguez](https://github.com/raul-figueroa) <sub>&#64;raul-figueroa</sub> | **2** | 4 | <sub>Puerto Rico</sub> |
-| 798 | [Yamilette C. Alemañy Vázquez](https://github.com/yamilette-alemany) <sub>&#64;yamilette-alemany</sub> | **2** | 4 | <sub>Mayaguez, Puerto Rico</sub> |
-| 799 | [Dustin Reed](https://github.com/dabomba9) <sub>&#64;dabomba9</sub> | **2** | 3 | <sub>San Juan, Puerto Rico</sub> |
-| 800 | [Jorge Mendez](https://github.com/dangermendez) <sub>&#64;dangermendez</sub> | **2** | 3 | <sub>Caguas, Puerto Rico</sub> |
-| 801 | [Daniel Villafuerte](https://github.com/danicode12) <sub>&#64;danicode12</sub> | **2** | 3 | <sub>San Juan, Puerto Rico</sub> |
-| 802 | [Jason](https://github.com/Deadpool21619) <sub>&#64;Deadpool21619</sub> | **2** | 3 | <sub>Puerto Rico</sub> |
-| 803 | [Afa Juste](https://github.com/erdos-ml) <sub>&#64;erdos-ml</sub> | **2** | 3 | <sub>San Juan, Puerto Rico</sub> |
-| 804 | [Graci](https://github.com/gtb22) <sub>&#64;gtb22</sub> | **2** | 3 | <sub>Puerto Rico</sub> |
+| 793 | [Idamara Rodriguez](https://github.com/Ish7R) <sub>&#64;Ish7R</sub> | **2** | 4 | <sub>Puerto Rico</sub> |
+| 794 | [José Daniel](https://github.com/josedancruzm) <sub>&#64;josedancruzm</sub> | **2** | 4 | <sub>Puerto Rico</sub> |
+| 795 | [Mychal](https://github.com/Ogyzeu) <sub>&#64;Ogyzeu</sub> | **2** | 4 | <sub>Puerto Rico</sub> |
+| 796 | [Raúl Figueroa Rodríguez](https://github.com/raul-figueroa) <sub>&#64;raul-figueroa</sub> | **2** | 4 | <sub>Puerto Rico</sub> |
+| 797 | [Yamilette C. Alemañy Vázquez](https://github.com/yamilette-alemany) <sub>&#64;yamilette-alemany</sub> | **2** | 4 | <sub>Mayaguez, Puerto Rico</sub> |
+| 798 | [Dustin Reed](https://github.com/dabomba9) <sub>&#64;dabomba9</sub> | **2** | 3 | <sub>San Juan, Puerto Rico</sub> |
+| 799 | [Jorge Mendez](https://github.com/dangermendez) <sub>&#64;dangermendez</sub> | **2** | 3 | <sub>Caguas, Puerto Rico</sub> |
+| 800 | [Daniel Villafuerte](https://github.com/danicode12) <sub>&#64;danicode12</sub> | **2** | 3 | <sub>San Juan, Puerto Rico</sub> |
+| 801 | [Jason](https://github.com/Deadpool21619) <sub>&#64;Deadpool21619</sub> | **2** | 3 | <sub>Puerto Rico</sub> |
+| 802 | [Afa Juste](https://github.com/erdos-ml) <sub>&#64;erdos-ml</sub> | **2** | 3 | <sub>San Juan, Puerto Rico</sub> |
+| 803 | [Graci](https://github.com/gtb22) <sub>&#64;gtb22</sub> | **2** | 3 | <sub>Puerto Rico</sub> |
+| 804 | [Ian Ramos](https://github.com/ianramospr) <sub>&#64;ianramospr</sub> | **2** | 3 | <sub>Puerto Rico</sub> |
 | 805 | [Jesus Yapor](https://github.com/JesusYapor) <sub>&#64;JesusYapor</sub> | **2** | 3 | <sub>Puerto Rico</sub> |
 | 806 | [Johan De Jesus](https://github.com/JohanDeJesus) <sub>&#64;JohanDeJesus</sub> | **2** | 3 | <sub>Puerto Rico</sub> |
 | 807 | [Jon P. Hernández](https://github.com/JonP-HN) <sub>&#64;JonP-HN</sub> | **2** | 3 | <sub>San Juan, Puerto Rico</sub> |

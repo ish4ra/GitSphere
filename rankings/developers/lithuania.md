@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 798</sub></a> |
+| <a href="../lithuania.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/lithuania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LT.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/LT.json">JSON</a>
 
 </div>
 
@@ -1137,7 +1137,7 @@
 | 495 | [SEOTrafficHack Digital&amp;SEO Marketing, a…](https://github.com/MindaugasVaitkus2) <sub>&#64;MindaugasVaitkus2</sub> | **17** | 484 | <sub>Vilnius. Lithuania</sub> |
 | 496 | [Vytautas Stankus](https://github.com/svycka) <sub>&#64;svycka</sub> | **17** | 119 | <sub>Lithuania</sub> |
 | 497 | [Gedas Gardauskas](https://github.com/GedasGa) <sub>&#64;GedasGa</sub> | **17** | 91 | <sub>Vilnius, Lithuania</sub> |
-| 498 | [Audrius Puplinskas](https://github.com/RDZDX) <sub>&#64;RDZDX</sub> | **17** | 66 | <sub>Lithuania</sub> |
+| 498 | [Audrius Puplinskas](https://github.com/RDZDX) <sub>&#64;RDZDX</sub> | **17** | 65 | <sub>Lithuania</sub> |
 | 499 | [Tomas Šereikis](https://github.com/tomas-sereikis) <sub>&#64;tomas-sereikis</sub> | **17** | 63 | <sub>Vilnius, Lithuania</sub> |
 | 500 | [Aliaksandr Samatyia](https://github.com/qweered) <sub>&#64;qweered</sub> | **17** | 59 | <sub>Vilnius, Lithuania</sub> |
 

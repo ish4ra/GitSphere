@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 847</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 851</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -311,24 +311,24 @@
 </tr>
 <tr>
 <td align="right">42</td>
+<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/osint-skill"><b>smixs/osint-skill</b></a><br><sub>OSINT Skill for AI agents (Claude Code, OpenClaw, Codex, OpenCode) — from a name to a scored dossier with psychoprofile…</sub></td>
+<td align="right"><b>185</b></td>
+<td align="right">18</td>
+<td>Shell</td>
+</tr>
+<tr>
+<td align="right">43</td>
 <td><img src="https://github.com/selectel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/selectel/sql-battleships"><b>selectel/sql-battleships</b></a><br><sub>&#91;Community&#93; Play Battleships on PostgreSQL</sub></td>
 <td align="right"><b>185</b></td>
 <td align="right">7</td>
 <td>PLpgSQL</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/ismoiloffS.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoiloffS/EzSolver"><b>ismoiloffS/EzSolver</b></a><br><sub>Cloudflare Turnstile solver &amp; bypass — Python, real Chrome browser, no paid APIs. Local HTTP API service included. Auto…</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">40</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><img src="https://github.com/smixs.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/smixs/osint-skill"><b>smixs/osint-skill</b></a><br><sub>OSINT Skill for AI agents (Claude Code, OpenClaw, Codex, OpenCode) — from a name to a scored dossier with psychoprofile…</sub></td>
-<td align="right"><b>184</b></td>
-<td align="right">18</td>
-<td>Shell</td>
 </tr>
 <tr>
 <td align="right">45</td>
@@ -402,37 +402,37 @@
 </tr>
 <tr>
 <td align="right">55</td>
-<td><img src="https://github.com/ismoilovdevml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoilovdevml/devops-journey"><b>ismoilovdevml/devops-journey</b></a><br><sub>DevOps Journey is an open-source educational platform dedicated to advancing the DevOps industry.</sub></td>
-<td align="right"><b>143</b></td>
-<td align="right">29</td>
-<td>MDX</td>
-</tr>
-<tr>
-<td align="right">56</td>
 <td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/mukammal-bot-paid"><b>anvarnarz/mukammal-bot-paid</b></a><br><sub>Mukammal telegram bot kursi darslari</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">146</td>
 <td>Python</td>
 </tr>
 <tr>
+<td align="right">56</td>
+<td><img src="https://github.com/ismoilovdevml.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ismoilovdevml/devops-journey"><b>ismoilovdevml/devops-journey</b></a><br><sub>DevOps Journey is an open-source educational platform dedicated to advancing the DevOps industry.</sub></td>
+<td align="right"><b>142</b></td>
+<td align="right">29</td>
+<td>MDX</td>
+</tr>
+<tr>
 <td align="right">57</td>
+<td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/arch-dotfiles"><b>Andrey0189/arch-dotfiles</b></a><br><sub>A collection of my personal dotfiles for a consistent and beautiful Ayu-themed experience on Arch Linux with the Niri c…</sub></td>
+<td align="right"><b>141</b></td>
+<td align="right">11</td>
+<td>CSS</td>
+</tr>
+<tr>
+<td align="right">58</td>
 <td><img src="https://github.com/anvarnarz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/anvarnarz/anvarnarz.github.io"><b>anvarnarz/anvarnarz.github.io</b></a></td>
 <td align="right"><b>141</b></td>
 <td align="right">10</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">58</td>
-<td><img src="https://github.com/Andrey0189.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Andrey0189/arch-dotfiles"><b>Andrey0189/arch-dotfiles</b></a><br><sub>A collection of my personal dotfiles for a consistent and beautiful Ayu-themed experience on Arch Linux with the Niri c…</sub></td>
-<td align="right"><b>140</b></td>
-<td align="right">11</td>
-<td>CSS</td>
-</tr>
-<tr>
 <td align="right">59</td>
 <td><img src="https://github.com/nickisnotgaara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickisnotgaara/ozon-parser"><b>nickisnotgaara/ozon-parser</b></a><br><sub>Ozon Parser - мощный инструмент для парсинга товаров с Ozon.ru. Извлекает данные о товарах, ценах и продавцах через API…</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">26</td>
+<td align="right"><b>135</b></td>
+<td align="right">25</td>
 <td>Python</td>
 </tr>
 <tr>
@@ -739,7 +739,7 @@
 | TypeScript | 6 | █▊ | 2.6k | #6 <a href="https://github.com/smixs/pohuy">smixs/pohuy</a> |
 | Kotlin | 6 | █▊ | 988 | #30 <a href="https://github.com/getspherelabs/anypass-kmp">getspherelabs/anypass-kmp</a> |
 | Java | 5 | █▍ | 2.5k | #5 <a href="https://github.com/arsLan4k1390/Cherrygram">arsLan4k1390/Cherrygram</a> |
-| CSS | 4 | █▏ | 443 | #57 <a href="https://github.com/anvarnarz/anvarnarz.github.io">anvarnarz/anvarnarz.github.io</a> |
+| CSS | 4 | █▏ | 444 | #57 <a href="https://github.com/Andrey0189/arch-dotfiles">Andrey0189/arch-dotfiles</a> |
 | Nix | 3 | ▉ | 799 | #23 <a href="https://github.com/Andrey0189/nixos-config">Andrey0189/nixos-config</a> |
 | PHP | 3 | ▉ | 402 | #34 <a href="https://github.com/S1lentium/IPTools">S1lentium/IPTools</a> |
 | Shell | 2 | ▋ | 1.8k | #4 <a href="https://github.com/abdiraimov-otabek/dashboard-design-skill">abdiraimov-otabek/dashboard-design-skill</a> |
@@ -751,8 +751,8 @@
 | Dart | 2 | ▋ | 213 | #60 <a href="https://github.com/professorDeveloper/sozo">professorDeveloper/sozo</a> |
 | C# | 2 | ▋ | 155 | #93 <a href="https://github.com/AntonovAnton/math.evaluation">AntonovAnton/math.evaluation</a> |
 | Ruby | 1 | ▎ | 287 | #28 <a href="https://github.com/kugaevsky/mousetrap-rails">kugaevsky/mousetrap-rails</a> |
-| PLpgSQL | 1 | ▎ | 185 | #42 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
-| MDX | 1 | ▎ | 143 | #55 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |
+| PLpgSQL | 1 | ▎ | 185 | #43 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
+| MDX | 1 | ▎ | 142 | #56 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |
 | Erlang | 1 | ▎ | 130 | #62 <a href="https://github.com/selectel/yawndb">selectel/yawndb</a> |
 | HTML | 1 | ▎ | 129 | #63 <a href="https://github.com/aislam23/links">aislam23/links</a> |
 | Swift | 1 | ▎ | 124 | #64 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |

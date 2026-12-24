@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>275</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>275</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;3.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/BM.json">JSON</a>
 
 </div>
 
@@ -227,37 +227,37 @@
 </tr>
 <tr>
 <td align="right">30</td>
-<td><a href="https://github.com/argoat"><img src="https://avatars.githubusercontent.com/u/9568237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/argoat"><b>The Great Manu</b></a><br><sub>&#64;argoat</sub></td>
-<td align="right"><b>11</b></td>
-<td align="right">3</td>
-<td><sub>Bermuda</sub></td>
-</tr>
-<tr>
-<td align="right">31</td>
 <td><a href="https://github.com/Lemonjay"><img src="https://avatars.githubusercontent.com/u/9245295?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lemonjay"><b>Lemonjay</b></a><br><sub>&#64;Lemonjay</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">255</td>
 <td><sub>百慕大</sub></td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">31</td>
 <td><a href="https://github.com/mananispiwpiw"><img src="https://avatars.githubusercontent.com/u/69857679?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mananispiwpiw"><b>Muhammad Rafi Raihandika</b></a><br><sub>&#64;mananispiwpiw</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">24</td>
 <td><sub>Bermuda Triangle</sub></td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">32</td>
 <td><a href="https://github.com/gabriel-jones"><img src="https://avatars.githubusercontent.com/u/11369361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-jones"><b>Gabriel Jones</b></a><br><sub>&#64;gabriel-jones</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><a href="https://github.com/srdavidson"><img src="https://avatars.githubusercontent.com/u/13353897?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/srdavidson"><b>Stephen Davidson</b></a><br><sub>&#64;srdavidson</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">6</td>
+<td><sub>Bermuda</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
+<td><a href="https://github.com/argoat"><img src="https://avatars.githubusercontent.com/u/9568237?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/argoat"><b>The Great Manu</b></a><br><sub>&#64;argoat</sub></td>
+<td align="right"><b>10</b></td>
+<td align="right">3</td>
 <td><sub>Bermuda</sub></td>
 </tr>
 <tr>
@@ -927,7 +927,7 @@
 | :-- | --: | :-- | :-- |
 | Bermuda Triangle | 63 | ████████ | #2 <a href="https://github.com/OwshenNetwork">&#64;OwshenNetwork</a> |
 | Hamilton | 17 | ██▏ | #4 <a href="https://github.com/DesktopECHO">&#64;DesktopECHO</a> |
-| 百慕大 | 4 | ▌ | #31 <a href="https://github.com/Lemonjay">&#64;Lemonjay</a> |
+| 百慕大 | 4 | ▌ | #30 <a href="https://github.com/Lemonjay">&#64;Lemonjay</a> |
 | Bermudas | 3 | ▍ | #38 <a href="https://github.com/ThomasBatistaidk">&#64;ThomasBatistaidk</a> |
 | Bermuda (BM) | 3 | ▍ | #129 <a href="https://github.com/binvitaminekcz">&#64;binvitaminekcz</a> |
 

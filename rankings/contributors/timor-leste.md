@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>78</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;12k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TL.json">JSON</a>
 
 </div>
 
@@ -233,6 +233,15 @@
 </tr>
 <tr>
 <td align="right">24</td>
+<td><a href="https://github.com/Rival130"><img src="https://avatars.githubusercontent.com/u/135525011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rival130"><b>Rivaldo Pedro Assis de Deus</b></a><br><sub>&#64;Rival130 · 0 followers</sub></td>
+<td align="right"><b>39</b></td>
+<td align="right">34</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">25</td>
 <td><a href="https://github.com/gabriel-de-jesus"><img src="https://avatars.githubusercontent.com/u/96556577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gabriel-de-jesus"><b>Gabriel de Jesus</b></a><br><sub>&#64;gabriel-de-jesus · 4 followers</sub></td>
 <td align="right"><b>38</b></td>
 <td align="right">37</td>
@@ -241,7 +250,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/axlescurial-lang"><img src="https://avatars.githubusercontent.com/u/266128899?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/axlescurial-lang"><b>EVENSANTA</b></a><br><sub>&#64;axlescurial-lang · 7 followers</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">29</td>
@@ -250,7 +259,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/bramefendi15-ai"><img src="https://avatars.githubusercontent.com/u/306640651?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bramefendi15-ai"><b>bintang efendi</b></a><br><sub>&#64;bramefendi15-ai · 0 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">27</td>
@@ -259,7 +268,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/bmzashura"><img src="https://avatars.githubusercontent.com/u/42881594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmzashura"><b>Bemis Huntala</b></a><br><sub>&#64;bmzashura · 6 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">15</td>
@@ -268,7 +277,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><a href="https://github.com/maDnlaube"><img src="https://avatars.githubusercontent.com/u/143332891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maDnlaube"><b>maDn laube</b></a><br><sub>&#64;maDnlaube · 0 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">22</td>
@@ -277,7 +286,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">30</td>
 <td><a href="https://github.com/jefri-web"><img src="https://avatars.githubusercontent.com/u/188697818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jefri-web"><b>Jefri Tadlon</b></a><br><sub>&#64;jefri-web · 1 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">11</td>
@@ -286,7 +295,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/ZeffersonSavio10"><img src="https://avatars.githubusercontent.com/u/114089702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZeffersonSavio10"><b>Zefferson Savio Quintas</b></a><br><sub>&#64;ZeffersonSavio10 · 0 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">13</td>
@@ -295,19 +304,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/Martins021187"><img src="https://avatars.githubusercontent.com/u/277267305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Martins021187"><b>Joao Antonio Martins, S.Kom., M.Kom</b></a><br><sub>&#64;Martins021187 · 0 followers</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">15</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><a href="https://github.com/Rival130"><img src="https://avatars.githubusercontent.com/u/135525011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rival130"><b>Rivaldo Pedro Assis de Deus</b></a><br><sub>&#64;Rival130 · 0 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">13</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

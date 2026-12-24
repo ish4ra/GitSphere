@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 837</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 841</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/UG.json">JSON</a>
 
 </div>
 
@@ -767,12 +767,12 @@
 | 133 | [Isaac Pitwa](https://github.com/isaacpitwa) <sub>&#64;isaacpitwa</sub> | **56** | 139 | <sub>kampala,Uganda</sub> |
 | 134 | [Agasha Bornittah](https://github.com/Bornittah) <sub>&#64;Bornittah</sub> | **56** | 83 | <sub>Mbarara, Uganda</sub> |
 | 135 | [hakifred](https://github.com/hakizimana-fred) <sub>&#64;hakizimana-fred</sub> | **55** | 166 | <sub>uganda</sub> |
-| 136 | [Mwaka Ambrose](https://github.com/mwakaambrose) <sub>&#64;mwakaambrose</sub> | **55** | 120 | <sub>Kampala, Uganda</sub> |
-| 137 | [Raymond Njagala](https://github.com/Rhyz26) <sub>&#64;Rhyz26</sub> | **55** | 83 | <sub>Uganda</sub> |
-| 138 | [Dev Kiran](https://github.com/Shakiran-Nannyombi) <sub>&#64;Shakiran-Nannyombi</sub> | **55** | 74 | <sub>Kampala,Uganda</sub> |
-| 139 | [Munir Mujuzi](https://github.com/Muhnj) <sub>&#64;Muhnj</sub> | **55** | 48 | <sub>Uganda</sub> |
-| 140 | [Simon Peter Ojok](https://github.com/simonpojok) <sub>&#64;simonpojok</sub> | **54** | 207 | <sub>Kampala - Uganda</sub> |
-| 141 | [Fanny](https://github.com/Nyayic) <sub>&#64;Nyayic</sub> | **54** | 128 | <sub>Kampala, Uganda</sub> |
+| 136 | [Raymond Njagala](https://github.com/Rhyz26) <sub>&#64;Rhyz26</sub> | **55** | 83 | <sub>Uganda</sub> |
+| 137 | [Dev Kiran](https://github.com/Shakiran-Nannyombi) <sub>&#64;Shakiran-Nannyombi</sub> | **55** | 74 | <sub>Kampala,Uganda</sub> |
+| 138 | [Munir Mujuzi](https://github.com/Muhnj) <sub>&#64;Muhnj</sub> | **55** | 48 | <sub>Uganda</sub> |
+| 139 | [Simon Peter Ojok](https://github.com/simonpojok) <sub>&#64;simonpojok</sub> | **54** | 207 | <sub>Kampala - Uganda</sub> |
+| 140 | [Fanny](https://github.com/Nyayic) <sub>&#64;Nyayic</sub> | **54** | 128 | <sub>Kampala, Uganda</sub> |
+| 141 | [Mwaka Ambrose](https://github.com/mwakaambrose) <sub>&#64;mwakaambrose</sub> | **54** | 120 | <sub>Kampala, Uganda</sub> |
 | 142 | [francis Murungi](https://github.com/francis951) <sub>&#64;francis951</sub> | **54** | 64 | <sub>entebbe, Uganda</sub> |
 | 143 | [Joseph Balikuddembe](https://github.com/baliksjosay) <sub>&#64;baliksjosay</sub> | **54** | 54 | <sub>Kampala, uganda</sub> |
 | 144 | [Allan Nuwamanya](https://github.com/allannuwamanya) <sub>&#64;allannuwamanya</sub> | **54** | 53 | <sub>Uganda</sub> |
@@ -787,7 +787,7 @@
 | 153 | [Leader Ruvuna](https://github.com/leaderruvuna) <sub>&#64;leaderruvuna</sub> | **51** | 0 | <sub>kampala</sub> |
 | 154 | [emmilly immaculate](https://github.com/maqamylee0) <sub>&#64;maqamylee0</sub> | **50** | 202 | <sub>Uganda</sub> |
 | 155 | [Oluka Denis](https://github.com/OlukaDenis) <sub>&#64;OlukaDenis</sub> | **50** | 169 | <sub>Uganda</sub> |
-| 156 | [Onyancha Chrispinus](https://github.com/MrOnyancha) <sub>&#64;MrOnyancha</sub> | **50** | 123 | <sub>Uganda</sub> |
+| 156 | [Onyancha Chrispinus](https://github.com/MrOnyancha) <sub>&#64;MrOnyancha</sub> | **50** | 124 | <sub>Uganda</sub> |
 | 157 | [Abdi Moha](https://github.com/Abdi-Moha) <sub>&#64;Abdi-Moha</sub> | **50** | 100 | <sub>Kampala, Uganda</sub> |
 | 158 | [Nicodemus Ojwee](https://github.com/ojaynico) <sub>&#64;ojaynico</sub> | **50** | 84 | <sub>Uganda Kampala</sub> |
 | 159 | [Geofrey Isiagi - Full-stack Web / Cloud…](https://github.com/isiagi) <sub>&#64;isiagi</sub> | **49** | 232 | <sub>Kampala Uganda</sub> |

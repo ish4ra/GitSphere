@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:d539c29e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Ethiopia","kind":"users","queue":[{"metric":[0,0],"created":["2017-04-27T11:02:17Z","2019-09-18T13:47:50Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:02:16Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:32.750Z","stats":{"splits":41,"leaves":40,"pages":265}},
+"active": {"term":"Ethiopia","kind":"users","queue":[{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-27T11:02:16Z"],"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:04:32.750Z","stats":{"splits":41,"leaves":41,"pages":271}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":306,"pages":265,"accounts":11946},
+"stats": {"requests":312,"pages":271,"accounts":12231},
 "updatedAt": "2026-11-22T22:04:32.750Z"
 }

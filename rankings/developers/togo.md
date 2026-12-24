@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 775</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 780</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1011,9 +1011,9 @@
 | 369 | [KOMACLO Didier](https://github.com/Dier-kmc) <sub>&#64;Dier-kmc</sub> | **4** | 5 | <sub>Togo/Lomé</sub> |
 | 370 | [KPEKPASSI Passah Michel](https://github.com/Michel14XW) <sub>&#64;Michel14XW</sub> | **4** | 5 | <sub>Togo</sub> |
 | 371 | [Kpabou](https://github.com/kpabou1) <sub>&#64;kpabou1</sub> | **4** | 2 | <sub>Lomé-Togo</sub> |
-| 372 | [Auguste Déo-Lakassi ALIDOU](https://github.com/AugusteAl) <sub>&#64;AugusteAl</sub> | **4** | 1 | <sub>Lomé</sub> |
-| 373 | [KATAKPAOU Touré Imade](https://github.com/imade-kt) <sub>&#64;imade-kt</sub> | **4** | 1 | <sub>Togo</sub> |
-| 374 | [Lionel-Believe Akiwola Koffi OLYMPIO](https://github.com/lionel-olympio) <sub>&#64;lionel-olympio</sub> | **4** | 1 | <sub>TOGO</sub> |
+| 372 | [Lionel-Believe Akiwola Koffi OLYMPIO](https://github.com/lionel-olympio) <sub>&#64;lionel-olympio</sub> | **4** | 2 | <sub>TOGO</sub> |
+| 373 | [Auguste Déo-Lakassi ALIDOU](https://github.com/AugusteAl) <sub>&#64;AugusteAl</sub> | **4** | 1 | <sub>Lomé</sub> |
+| 374 | [KATAKPAOU Touré Imade](https://github.com/imade-kt) <sub>&#64;imade-kt</sub> | **4** | 1 | <sub>Togo</sub> |
 | 375 | [Veronique04](https://github.com/Veronique04) <sub>&#64;Veronique04</sub> | **4** | 1 | <sub>TOGO-Lomé</sub> |
 | 376 | [Samuel Kpassegna](https://github.com/skpassegna) <sub>&#64;skpassegna</sub> | **3** | 147 | <sub>Lomé, Togo</sub> |
 | 377 | [Shieldish](https://github.com/Shieldish) <sub>&#64;Shieldish</sub> | **3** | 49 | <sub>Lomé, Togo</sub> |

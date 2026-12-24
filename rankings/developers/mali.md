@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>777</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ML.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>777</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.6k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/ML.json">JSON</a>
 
 </div>
 
@@ -1058,19 +1058,19 @@
 | 416 | [foussztogola](https://github.com/fousscience) <sub>&#64;fousscience</sub> | **0** | 9 | <sub>Mali</sub> |
 | 417 | [Sidi&#95;Consulting](https://github.com/KONECONSULTANCE) <sub>&#64;KONECONSULTANCE</sub> | **0** | 9 | <sub>MOPTI</sub> |
 | 418 | [Yter&#95;R](https://github.com/Yter03) <sub>&#64;Yter03</sub> | **0** | 9 | <sub>Bamako</sub> |
-| 419 | [Boubacar Gadiaga](https://github.com/BoubaGadiaga) <sub>&#64;BoubaGadiaga</sub> | **0** | 8 | <sub>Mali</sub> |
-| 420 | [ASIKA](https://github.com/Ibrahimakeita517) <sub>&#64;Ibrahimakeita517</sub> | **0** | 8 | <sub>Bamako</sub> |
-| 421 | [Aboubacar Togola](https://github.com/Aboubakrh) <sub>&#64;Aboubakrh</sub> | **0** | 7 | <sub>Bamako Mali</sub> |
-| 422 | [Aminata Touré](https://github.com/AminataToure) <sub>&#64;AminataToure</sub> | **0** | 7 | <sub>Bamako,Mali</sub> |
-| 423 | [Dramane Doumbia](https://github.com/drasdoumbia) <sub>&#64;drasdoumbia</sub> | **0** | 7 | <sub>Bamako, Mali</sub> |
-| 424 | [Ibrahim Diabate](https://github.com/ibrahimdibate7070-create) <sub>&#64;ibrahimdibate7070-create</sub> | **0** | 7 | <sub>Mali</sub> |
-| 425 | [KalansoFac](https://github.com/KalansoFac) <sub>&#64;KalansoFac</sub> | **0** | 7 | <sub>MALI / BAMAKO</sub> |
-| 426 | [Diakaridia](https://github.com/kantediakaridia) <sub>&#64;kantediakaridia</sub> | **0** | 7 | <sub>Bamako</sub> |
-| 427 | [konare-dougoukolo](https://github.com/konare-dougoukolo) <sub>&#64;konare-dougoukolo</sub> | **0** | 7 | <sub>MALI</sub> |
-| 428 | [seydou](https://github.com/seydoudoum) <sub>&#64;seydoudoum</sub> | **0** | 7 | <sub>bko mali</sub> |
-| 429 | [sorysissoko](https://github.com/sorysissoko) <sub>&#64;sorysissoko</sub> | **0** | 7 | <sub>Bamako Mali</sub> |
-| 430 | [Younoussa Gassama](https://github.com/Younoussagassama-rgb) <sub>&#64;Younoussagassama-rgb</sub> | **0** | 7 | <sub>Bamako</sub> |
-| 431 | [LexS](https://github.com/droxo-d) <sub>&#64;droxo-d</sub> | **0** | 6 | <sub>Mali</sub> |
+| 419 | [Aboubacar Togola](https://github.com/Aboubakrh) <sub>&#64;Aboubakrh</sub> | **0** | 8 | <sub>Bamako Mali</sub> |
+| 420 | [Boubacar Gadiaga](https://github.com/BoubaGadiaga) <sub>&#64;BoubaGadiaga</sub> | **0** | 8 | <sub>Mali</sub> |
+| 421 | [LexS](https://github.com/droxo-d) <sub>&#64;droxo-d</sub> | **0** | 8 | <sub>Mali</sub> |
+| 422 | [ASIKA](https://github.com/Ibrahimakeita517) <sub>&#64;Ibrahimakeita517</sub> | **0** | 8 | <sub>Bamako</sub> |
+| 423 | [Aminata Touré](https://github.com/AminataToure) <sub>&#64;AminataToure</sub> | **0** | 7 | <sub>Bamako,Mali</sub> |
+| 424 | [Dramane Doumbia](https://github.com/drasdoumbia) <sub>&#64;drasdoumbia</sub> | **0** | 7 | <sub>Bamako, Mali</sub> |
+| 425 | [Ibrahim Diabate](https://github.com/ibrahimdibate7070-create) <sub>&#64;ibrahimdibate7070-create</sub> | **0** | 7 | <sub>Mali</sub> |
+| 426 | [KalansoFac](https://github.com/KalansoFac) <sub>&#64;KalansoFac</sub> | **0** | 7 | <sub>MALI / BAMAKO</sub> |
+| 427 | [Diakaridia](https://github.com/kantediakaridia) <sub>&#64;kantediakaridia</sub> | **0** | 7 | <sub>Bamako</sub> |
+| 428 | [konare-dougoukolo](https://github.com/konare-dougoukolo) <sub>&#64;konare-dougoukolo</sub> | **0** | 7 | <sub>MALI</sub> |
+| 429 | [seydou](https://github.com/seydoudoum) <sub>&#64;seydoudoum</sub> | **0** | 7 | <sub>bko mali</sub> |
+| 430 | [sorysissoko](https://github.com/sorysissoko) <sub>&#64;sorysissoko</sub> | **0** | 7 | <sub>Bamako Mali</sub> |
+| 431 | [Younoussa Gassama](https://github.com/Younoussagassama-rgb) <sub>&#64;Younoussagassama-rgb</sub> | **0** | 7 | <sub>Bamako</sub> |
 | 432 | [Bintou Kalapo](https://github.com/kalapobintou788-pixel) <sub>&#64;kalapobintou788-pixel</sub> | **0** | 6 | <sub>Moribabougou</sub> |
 | 433 | [CAMARA Mahamadou dit Modibo](https://github.com/MahamadouDMC) <sub>&#64;MahamadouDMC</sub> | **0** | 6 | <sub>Bamako, Mali</sub> |
 | 434 | [IBRAHIM TRAORE](https://github.com/marakaoude) <sub>&#64;marakaoude</sub> | **0** | 6 | <sub>Mali Bamako</sub> |

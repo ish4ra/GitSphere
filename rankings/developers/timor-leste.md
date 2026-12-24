@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;393 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>219</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;393 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TL.json">JSON</a>
 
 </div>
 
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
+<td><a href="https://github.com/Rival130"><img src="https://avatars.githubusercontent.com/u/135525011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Rival130"><b>Rivaldo Pedro Assis de Deus</b></a><br><sub>&#64;Rival130</sub></td>
+<td align="right"><b>0</b></td>
+<td align="right">5</td>
+<td><sub>Timor-Leste, Dili, Dom-Aleixo, Delta III</sub></td>
+</tr>
+<tr>
+<td align="right">99</td>
 <td><a href="https://github.com/sportsmendeadasted"><img src="https://avatars.githubusercontent.com/u/181563059?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sportsmendeadasted"><b>sportsmendeadasted</b></a><br><sub>&#64;sportsmendeadasted</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor-Leste (TL)</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/TetonsKafe"><img src="https://avatars.githubusercontent.com/u/140372816?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TetonsKafe"><b>TETONSKafe</b></a><br><sub>&#64;TetonsKafe</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">5</td>
 <td><sub>Timor Leste</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/blackstarevergirl"><img src="https://avatars.githubusercontent.com/u/182451650?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/blackstarevergirl"><b>blackstarevergirl</b></a><br><sub>&#64;blackstarevergirl</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">4</td>
-<td><sub>Oost-Timor (TL)</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,13 +732,13 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Delvio Soares De Sales, S.kom](https://github.com/Delvio12345) <sub>&#64;Delvio12345</sub> | **0** | 4 | <sub>Dili/Becora</sub> |
-| 102 | [Disty Aparicio D&#39;Sousa](https://github.com/distysousa-1996) <sub>&#64;distysousa-1996</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
-| 103 | [FDSL-Collab](https://github.com/FDSL-Collab) <sub>&#64;FDSL-Collab</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
-| 104 | [Igildo Soares Brito](https://github.com/Gio030393) <sub>&#64;Gio030393</sub> | **0** | 4 | <sub>dili,timor-leste</sub> |
-| 105 | [Inacio da Costa Ximenes](https://github.com/inacioximenes2022) <sub>&#64;inacioximenes2022</sub> | **0** | 4 | <sub>Dili/Timor-Leste</sub> |
-| 106 | [mundosbarreto](https://github.com/mundosbarreto) <sub>&#64;mundosbarreto</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
-| 107 | [Rivaldo Pedro Assis de Deus](https://github.com/Rival130) <sub>&#64;Rival130</sub> | **0** | 4 | <sub>Timor-Leste, Dili, Dom-Aleixo,…</sub> |
+| 101 | [blackstarevergirl](https://github.com/blackstarevergirl) <sub>&#64;blackstarevergirl</sub> | **0** | 4 | <sub>Oost-Timor (TL)</sub> |
+| 102 | [Delvio Soares De Sales, S.kom](https://github.com/Delvio12345) <sub>&#64;Delvio12345</sub> | **0** | 4 | <sub>Dili/Becora</sub> |
+| 103 | [Disty Aparicio D&#39;Sousa](https://github.com/distysousa-1996) <sub>&#64;distysousa-1996</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
+| 104 | [FDSL-Collab](https://github.com/FDSL-Collab) <sub>&#64;FDSL-Collab</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
+| 105 | [Igildo Soares Brito](https://github.com/Gio030393) <sub>&#64;Gio030393</sub> | **0** | 4 | <sub>dili,timor-leste</sub> |
+| 106 | [Inacio da Costa Ximenes](https://github.com/inacioximenes2022) <sub>&#64;inacioximenes2022</sub> | **0** | 4 | <sub>Dili/Timor-Leste</sub> |
+| 107 | [mundosbarreto](https://github.com/mundosbarreto) <sub>&#64;mundosbarreto</sub> | **0** | 4 | <sub>Timor-Leste</sub> |
 | 108 | [Makerek](https://github.com/Samthreemakerek) <sub>&#64;Samthreemakerek</sub> | **0** | 4 | <sub>East Timor</sub> |
 | 109 | [Abrao Glorito DC](https://github.com/abraog) <sub>&#64;abraog</sub> | **0** | 3 | <sub>Timor-Leste</sub> |
 | 110 | [Adriano Elu](https://github.com/AdrianoBlog038) <sub>&#64;AdrianoBlog038</sub> | **0** | 3 | <sub>Dili,Timor-Leste</sub> |

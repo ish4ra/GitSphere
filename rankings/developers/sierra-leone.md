@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>824</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SL.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>824</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;4.2k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SL.json">JSON</a>
 
 </div>
 
@@ -654,24 +654,24 @@
 </tr>
 <tr>
 <td align="right">91</td>
+<td><a href="https://github.com/Sheku001"><img src="https://avatars.githubusercontent.com/u/151546603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sheku001"><b>Sheku Isaac koroma</b></a><br><sub>&#64;Sheku001</sub></td>
+<td align="right"><b>5</b></td>
+<td align="right">9</td>
+<td><sub>Makeni Sierra Leone</sub></td>
+</tr>
+<tr>
+<td align="right">92</td>
 <td><a href="https://github.com/Alfredprosper"><img src="https://avatars.githubusercontent.com/u/153982500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alfredprosper"><b>PROSPER</b></a><br><sub>&#64;Alfredprosper</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">8</td>
 <td><sub>KENEMA SIERRA LEONE</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/sahrmohamed"><img src="https://avatars.githubusercontent.com/u/95554653?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sahrmohamed"><b>Sahr Mohamed</b></a><br><sub>&#64;sahrmohamed</sub></td>
 <td align="right"><b>5</b></td>
 <td align="right">8</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
-</tr>
-<tr>
-<td align="right">93</td>
-<td><a href="https://github.com/Sheku001"><img src="https://avatars.githubusercontent.com/u/151546603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sheku001"><b>Sheku Isaac koroma</b></a><br><sub>&#64;Sheku001</sub></td>
-<td align="right"><b>5</b></td>
-<td align="right">8</td>
-<td><sub>Makeni Sierra Leone</sub></td>
 </tr>
 <tr>
 <td align="right">94</td>
@@ -1499,7 +1499,7 @@
 | Makeni Sierra Leone | 5 | ▏ | #75 <a href="https://github.com/yusifu-m-barrie">&#64;yusifu-m-barrie</a> |
 | Freetown-Sierra Leone | 4 | ▏ | #29 <a href="https://github.com/Dumbuya1475">&#64;Dumbuya1475</a> |
 | Western Area | 4 | ▏ | #30 <a href="https://github.com/Saidukamara22">&#64;Saidukamara22</a> |
-| Kenema Sierra Leone | 4 | ▏ | #91 <a href="https://github.com/Alfredprosper">&#64;Alfredprosper</a> |
+| Kenema Sierra Leone | 4 | ▏ | #92 <a href="https://github.com/Alfredprosper">&#64;Alfredprosper</a> |
 | Freetown - Sierra Leone | 4 | ▏ | #244 <a href="https://github.com/nitssl">&#64;nitssl</a> |
 | Koidu City | 3 | ▏ | #236 <a href="https://github.com/Ibrahim-Mbayoh">&#64;Ibrahim-Mbayoh</a> |
 | Mile 91 | 3 | ▏ | #310 <a href="https://github.com/Sawaneh6">&#64;Sawaneh6</a> |

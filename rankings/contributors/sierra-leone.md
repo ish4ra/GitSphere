@@ -377,15 +377,6 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/ssturay"><img src="https://avatars.githubusercontent.com/u/127793300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssturay"><b>Simeon Stevenson TURAY (PhD)</b></a><br><sub>&#64;ssturay · 1 followers</sub></td>
-<td align="right"><b>163</b></td>
-<td align="right">159</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/CDatacentric"><img src="https://avatars.githubusercontent.com/u/113364626?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CDatacentric"><b>CHUKWUEMEKA ONYEKAODIRI</b></a><br><sub>&#64;CDatacentric · 1 followers</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">156</td>
@@ -394,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/osmanfenfa"><img src="https://avatars.githubusercontent.com/u/116264413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/osmanfenfa"><b>Osman Fenfaquee</b></a><br><sub>&#64;osmanfenfa · 2 followers</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">142</td>
@@ -403,10 +394,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/giantfoe"><img src="https://avatars.githubusercontent.com/u/164918741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/giantfoe"><b>Ayorinde John</b></a><br><sub>&#64;giantfoe · 1 followers</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">136</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">43</td>
+<td><a href="https://github.com/ssturay"><img src="https://avatars.githubusercontent.com/u/127793300?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssturay"><b>Simeon Stevenson TURAY (PhD)</b></a><br><sub>&#64;ssturay · 1 followers</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">152</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1020,13 +1020,13 @@
 | 184 | [Bob Davies](https://github.com/bobdavies) <sub>&#64;bobdavies</sub> | **17** | 14 | 1 | 0 | 0 |
 | 185 | [Wisdom Femi Kayode](https://github.com/Wisdom-Kayode) <sub>&#64;Wisdom-Kayode</sub> | **17** | 14 | 0 | 0 | 0 |
 | 186 | [Alhaji Sedek Sawaneh](https://github.com/sawanehsedek) <sub>&#64;sawanehsedek</sub> | **17** | 13 | 0 | 0 | 0 |
-| 187 | [PROSPER](https://github.com/Alfredprosper) <sub>&#64;Alfredprosper</sub> | **17** | 11 | 0 | 0 | 0 |
-| 188 | [Christian Lalugba](https://github.com/christianlalugba) <sub>&#64;christianlalugba</sub> | **17** | 11 | 0 | 0 | 0 |
-| 189 | [Dazai](https://github.com/naiahcom-regent-news-team) <sub>&#64;naiahcom-regent-news-team</sub> | **16** | 16 | 0 | 0 | 0 |
-| 190 | [Bobson D Tech Savvy](https://github.com/BobsonDTechSavvy) <sub>&#64;BobsonDTechSavvy</sub> | **16** | 14 | 0 | 0 | 0 |
-| 191 | [Emmanuel Lahai](https://github.com/lemmani) <sub>&#64;lemmani</sub> | **15** | 12 | 0 | 0 | 0 |
-| 192 | [Alfred Simeon Bockarie](https://github.com/alfredsimeon) <sub>&#64;alfredsimeon</sub> | **15** | 11 | 0 | 0 | 0 |
-| 193 | [Sheku Isaac koroma](https://github.com/Sheku001) <sub>&#64;Sheku001</sub> | **15** | 10 | 0 | 0 | 0 |
+| 187 | [Christian Lalugba](https://github.com/christianlalugba) <sub>&#64;christianlalugba</sub> | **17** | 11 | 0 | 0 | 0 |
+| 188 | [Dazai](https://github.com/naiahcom-regent-news-team) <sub>&#64;naiahcom-regent-news-team</sub> | **16** | 16 | 0 | 0 | 0 |
+| 189 | [Bobson D Tech Savvy](https://github.com/BobsonDTechSavvy) <sub>&#64;BobsonDTechSavvy</sub> | **16** | 14 | 0 | 0 | 0 |
+| 190 | [PROSPER](https://github.com/Alfredprosper) <sub>&#64;Alfredprosper</sub> | **16** | 11 | 0 | 0 | 0 |
+| 191 | [Sheku Isaac koroma](https://github.com/Sheku001) <sub>&#64;Sheku001</sub> | **16** | 10 | 0 | 0 | 0 |
+| 192 | [Emmanuel Lahai](https://github.com/lemmani) <sub>&#64;lemmani</sub> | **15** | 12 | 0 | 0 | 0 |
+| 193 | [Alfred Simeon Bockarie](https://github.com/alfredsimeon) <sub>&#64;alfredsimeon</sub> | **15** | 11 | 0 | 0 | 0 |
 | 194 | [Victor Walker](https://github.com/victorwalker-builds) <sub>&#64;victorwalker-builds</sub> | **15** | 9 | 0 | 0 | 0 |
 | 195 | [Emm Forster](https://github.com/Emmie05) <sub>&#64;Emmie05</sub> | **14** | 14 | 0 | 0 | 0 |
 | 196 | [MOMOH KARGBO](https://github.com/MAK1026) <sub>&#64;MAK1026</sub> | **14** | 13 | 0 | 0 | 0 |

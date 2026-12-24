@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 969</sub></a> |
+| <a href="../bolivia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bolivia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 976</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -458,23 +458,23 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/carlos-olivera"><img src="https://avatars.githubusercontent.com/u/1182541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlos-olivera"><b>Carlos Olivera Terrazas</b></a><br><sub>&#64;carlos-olivera</sub></td>
-<td align="right"><b>48</b></td>
-<td align="right">74</td>
-<td><sub>Bolivia</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/svjchrysler"><img src="https://avatars.githubusercontent.com/u/20376683?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svjchrysler"><b>Jhon Salguero</b></a><br><sub>&#64;svjchrysler</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">71</td>
 <td><sub>Santa Cruz - Bolivia</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/Alba070503"><img src="https://avatars.githubusercontent.com/u/97574964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alba070503"><b>Alba070503</b></a><br><sub>&#64;Alba070503</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">39</td>
+<td><sub>Bolivia</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/carlos-olivera"><img src="https://avatars.githubusercontent.com/u/1182541?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carlos-olivera"><b>Carlos Olivera Terrazas</b></a><br><sub>&#64;carlos-olivera</sub></td>
+<td align="right"><b>46</b></td>
+<td align="right">75</td>
 <td><sub>Bolivia</sub></td>
 </tr>
 <tr>
@@ -558,7 +558,7 @@
 <td align="right">77</td>
 <td><a href="https://github.com/LuiSauter"><img src="https://avatars.githubusercontent.com/u/88288135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LuiSauter"><b>Luis Gabriel Janco</b></a><br><sub>&#64;LuiSauter</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><sub>Santa Cruz, Bolivia</sub></td>
 </tr>
 <tr>
@@ -1671,7 +1671,7 @@
 | Santa Cruz de la Sierra | 85 | █████▋ | #7 <a href="https://github.com/antonelladev">&#64;antonelladev</a> |
 | Santa Cruz | 74 | ████▉ | #53 <a href="https://github.com/profjcp">&#64;profjcp</a> |
 | La Paz - Bolivia | 40 | ██▋ | #35 <a href="https://github.com/OmarRMC">&#64;OmarRMC</a> |
-| Santa Cruz - Bolivia | 31 | ██ | #64 <a href="https://github.com/svjchrysler">&#64;svjchrysler</a> |
+| Santa Cruz - Bolivia | 31 | ██ | #63 <a href="https://github.com/svjchrysler">&#64;svjchrysler</a> |
 | Cochabamba - Bolivia | 25 | █▋ | #21 <a href="https://github.com/mauudev">&#64;mauudev</a> |
 | La Paz Bolivia | 15 | █ | #76 <a href="https://github.com/dianacalizaya">&#64;dianacalizaya</a> |
 | Sucre | 14 | ▉ | #139 <a href="https://github.com/vspimentel">&#64;vspimentel</a> |

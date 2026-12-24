@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 898</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 901</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/amgxv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/amgxv/SpotifyAdBlocker-macOS"><b>amgxv/SpotifyAdBlocker-macOS</b></a><br><sub>Block Spotify Ads on macOS</sub></td>
-<td align="right"><b>142</b></td>
+<td align="right"><b>143</b></td>
 <td align="right">16</td>
 <td>Shell</td>
 </tr>
@@ -332,17 +332,17 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><img src="https://github.com/rbadillap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rbadillap/pastecn"><b>rbadillap/pastecn</b></a><br><sub>pastebin + shadcn = pastecn. Paste your code and get a shadcn-compatible registry URL instantly.</sub></td>
-<td align="right"><b>137</b></td>
-<td align="right">6</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><img src="https://github.com/maikol-solis.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/maikol-solis/trajectory_distance"><b>maikol-solis/trajectory&#95;distance</b></a></td>
 <td align="right"><b>136</b></td>
 <td align="right">40</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">46</td>
+<td><img src="https://github.com/rbadillap.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rbadillap/pastecn"><b>rbadillap/pastecn</b></a><br><sub>pastebin + shadcn = pastecn. Paste your code and get a shadcn-compatible registry URL instantly.</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">6</td>
+<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">47</td>

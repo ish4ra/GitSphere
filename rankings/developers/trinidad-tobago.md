@@ -542,52 +542,52 @@
 </tr>
 <tr>
 <td align="right">75</td>
-<td><a href="https://github.com/jasn-armstrng"><img src="https://avatars.githubusercontent.com/u/44088579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasn-armstrng"><b>Jason Armstrong</b></a><br><sub>&#64;jasn-armstrng</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">8</td>
-<td><sub>San Fernando, Trinidad &amp; Tobago</sub></td>
-</tr>
-<tr>
-<td align="right">76</td>
 <td><a href="https://github.com/Randy-Ram"><img src="https://avatars.githubusercontent.com/u/5942303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Randy-Ram"><b>Randy Ram</b></a><br><sub>&#64;Randy-Ram</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">71</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">76</td>
 <td><a href="https://github.com/heagandev"><img src="https://avatars.githubusercontent.com/u/76776249?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heagandev"><b>Heagan</b></a><br><sub>&#64;heagandev</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">43</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">77</td>
 <td><a href="https://github.com/xkevan19"><img src="https://avatars.githubusercontent.com/u/79379336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/xkevan19"><b>Kevan</b></a><br><sub>&#64;xkevan19</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">37</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/trinicoder"><img src="https://avatars.githubusercontent.com/u/5761117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trinicoder"><b>Varoon Silochan</b></a><br><sub>&#64;trinicoder</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">29</td>
 <td><sub>Trinidad and Tobago</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/aaanthonyyy"><img src="https://avatars.githubusercontent.com/u/43044255?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aaanthonyyy"><b>Anthony Jairam</b></a><br><sub>&#64;aaanthonyyy</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">15</td>
 <td><sub>Trinidad &amp; Tobago 🇹🇹</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Pioneer2BE"><img src="https://avatars.githubusercontent.com/u/6239524?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Pioneer2BE"><b>Brandon Edgehill</b></a><br><sub>&#64;Pioneer2BE</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">10</td>
 <td><sub>Trinidad and Tobago</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/jasn-armstrng"><img src="https://avatars.githubusercontent.com/u/44088579?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jasn-armstrng"><b>Jason Armstrong</b></a><br><sub>&#64;jasn-armstrng</sub></td>
+<td align="right"><b>11</b></td>
+<td align="right">8</td>
+<td><sub>San Fernando, Trinidad &amp; Tobago</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1525,7 +1525,7 @@
 | SFO | 9 | ▏ | #5 <a href="https://github.com/inket">&#64;inket</a> |
 | Port-of-Spain | 6 | ▏ | #57 <a href="https://github.com/LukeBF">&#64;LukeBF</a> |
 | Tobago | 6 | ▏ | #155 <a href="https://github.com/mbtechtt">&#64;mbtechtt</a> |
-| San Fernando | 4 | ▏ | #75 <a href="https://github.com/jasn-armstrng">&#64;jasn-armstrng</a> |
+| San Fernando | 4 | ▏ | #81 <a href="https://github.com/jasn-armstrng">&#64;jasn-armstrng</a> |
 | Trinidad and Tobago 🇹🇹 | 4 | ▏ | #378 <a href="https://github.com/trintechdigitaldefense">&#64;trintechdigitaldefense</a> |
 | Trinidad en Tobago (TT) | 4 | ▏ | #428 <a href="https://github.com/skipmartines">&#64;skipmartines</a> |
 | St. Augustine | 3 | ▏ | #124 <a href="https://github.com/TheUWICS">&#64;TheUWICS</a> |

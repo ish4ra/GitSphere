@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 675</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 679</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;11k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MN.json">JSON</a>
 
 </div>
 
@@ -914,9 +914,9 @@
 | 272 | [tugsjin](https://github.com/Tugsjin) <sub>&#64;Tugsjin</sub> | **6** | 41 | <sub>Mongolia</sub> |
 | 273 | [Saruulbuyan Munkhtur](https://github.com/Saruulbuyan-Munkhtur) <sub>&#64;Saruulbuyan-Munkhtur</sub> | **6** | 39 | <sub>Ulaanbaatar</sub> |
 | 274 | [Балжинням](https://github.com/bekk1029) <sub>&#64;bekk1029</sub> | **6** | 35 | <sub>Mongolia</sub> |
-| 275 | [zemunkh](https://github.com/zemunkh) <sub>&#64;zemunkh</sub> | **6** | 31 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 276 | [BzY&#42;FuZy](https://github.com/bzyfuzy) <sub>&#64;bzyfuzy</sub> | **6** | 29 | <sub>mongolia</sub> |
-| 277 | [Chingunjav](https://github.com/ghostmikz) <sub>&#64;ghostmikz</sub> | **6** | 29 | <sub>Mongolia</sub> |
+| 275 | [Chingunjav](https://github.com/ghostmikz) <sub>&#64;ghostmikz</sub> | **6** | 31 | <sub>Mongolia</sub> |
+| 276 | [zemunkh](https://github.com/zemunkh) <sub>&#64;zemunkh</sub> | **6** | 31 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 277 | [BzY&#42;FuZy](https://github.com/bzyfuzy) <sub>&#64;bzyfuzy</sub> | **6** | 29 | <sub>mongolia</sub> |
 | 278 | [Batmandal Byamba](https://github.com/batmandal) <sub>&#64;batmandal</sub> | **6** | 28 | <sub>Ulan-Bator</sub> |
 | 279 | [Munkhzul](https://github.com/losermuug) <sub>&#64;losermuug</sub> | **6** | 26 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 280 | [Shinee](https://github.com/shineeln) <sub>&#64;shineeln</sub> | **6** | 25 | <sub>Ulaanbaatar, Mongolia</sub> |

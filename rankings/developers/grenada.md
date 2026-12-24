@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
+| <a href="../grenada.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/grenada.md">🔥<br><sub>Contributors</sub><br><sub>🟡 591</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;10k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GD.json">JSON</a>
 
 </div>
 
@@ -925,7 +925,7 @@
 | 283 | [poyyera](https://github.com/0eDDarD0) <sub>&#64;0eDDarD0</sub> | **9** | 1 | <sub>Granada</sub> |
 | 284 | [Jan](https://github.com/jroeder-astro) <sub>&#64;jroeder-astro</sub> | **9** | 0 | <sub>Granada</sub> |
 | 285 | [ufukdelrey](https://github.com/ufukdelrey) <sub>&#64;ufukdelrey</sub> | **9** | 0 | <sub>Grenada</sub> |
-| 286 | [Ana Nuñez](https://github.com/AnaNunezRejon) <sub>&#64;AnaNunezRejon</sub> | **8** | 33 | <sub>Granada</sub> |
+| 286 | [Ana Nuñez](https://github.com/AnaNunezRejon) <sub>&#64;AnaNunezRejon</sub> | **8** | 34 | <sub>Granada</sub> |
 | 287 | [Antonio Alcalá Martínez](https://github.com/AntonioAlcM) <sub>&#64;AntonioAlcM</sub> | **8** | 31 | <sub>Granada</sub> |
 | 288 | [Lucas Méndez Baca](https://github.com/lucasmendezbaca) <sub>&#64;lucasmendezbaca</sub> | **8** | 30 | <sub>Granada</sub> |
 | 289 | [David Vilchez Almohalla](https://github.com/Davidvilchez99) <sub>&#64;Davidvilchez99</sub> | **8** | 27 | <sub>Granada</sub> |

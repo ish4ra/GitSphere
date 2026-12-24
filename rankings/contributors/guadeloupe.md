@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Sion971"><img src="https://avatars.githubusercontent.com/u/291319994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sion971"><b>Selbonne</b></a><br><sub>&#64;Sion971 · 1 followers</sub></td>
-<td align="right"><b>612</b></td>
-<td align="right">601</td>
+<td align="right"><b>654</b></td>
+<td align="right">643</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">1</td>
@@ -90,14 +90,23 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/seyken971"><img src="https://avatars.githubusercontent.com/u/193757745?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seyken971"><b>Andy Zébus</b></a><br><sub>&#64;seyken971 · 2 followers</sub></td>
-<td align="right"><b>268</b></td>
-<td align="right">27</td>
-<td align="right">237</td>
+<td align="right"><b>286</b></td>
+<td align="right">36</td>
+<td align="right">246</td>
 <td align="right">1</td>
 <td align="right">2</td>
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/TearsOfCloud"><img src="https://avatars.githubusercontent.com/u/126831276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TearsOfCloud"><b>Nobody</b></a><br><sub>&#64;TearsOfCloud · 0 followers</sub></td>
+<td align="right"><b>204</b></td>
+<td align="right">67</td>
+<td align="right">135</td>
+<td align="right">0</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/guehinadje-IC"><img src="https://avatars.githubusercontent.com/u/277123314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/guehinadje-IC"><b>Nadjé</b></a><br><sub>&#64;guehinadje-IC · 0 followers</sub></td>
 <td align="right"><b>184</b></td>
 <td align="right">157</td>
@@ -106,22 +115,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><a href="https://github.com/ebarnabo"><img src="https://avatars.githubusercontent.com/u/19668446?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ebarnabo"><b>Edwin Barnabot</b></a><br><sub>&#64;ebarnabo · 0 followers</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">170</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><a href="https://github.com/TearsOfCloud"><img src="https://avatars.githubusercontent.com/u/126831276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TearsOfCloud"><b>Nobody</b></a><br><sub>&#64;TearsOfCloud · 0 followers</sub></td>
-<td align="right"><b>169</b></td>
-<td align="right">57</td>
-<td align="right">110</td>
-<td align="right">0</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -143,18 +143,18 @@
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/Mizzashi"><img src="https://avatars.githubusercontent.com/u/164901704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mizzashi"><b>Swan MESGUEN</b></a><br><sub>&#64;Mizzashi · 0 followers</sub></td>
+<td><a href="https://github.com/jc842"><img src="https://avatars.githubusercontent.com/u/254104382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jc842"><b>JCH</b></a><br><sub>&#64;jc842 · 0 followers</sub></td>
 <td align="right"><b>99</b></td>
-<td align="right">98</td>
+<td align="right">94</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/jc842"><img src="https://avatars.githubusercontent.com/u/254104382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jc842"><b>JCH</b></a><br><sub>&#64;jc842 · 0 followers</sub></td>
-<td align="right"><b>99</b></td>
-<td align="right">94</td>
+<td><a href="https://github.com/Mizzashi"><img src="https://avatars.githubusercontent.com/u/164901704?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mizzashi"><b>Swan MESGUEN</b></a><br><sub>&#64;Mizzashi · 0 followers</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">93</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -793,8 +793,8 @@
 | 🥇 | [teetee971](https://github.com/teetee971) <sub>&#64;teetee971</sub> | **1,927** | #1 |
 | 🥈 | [GUERET Xavier(HIX)](https://github.com/xgueret) <sub>&#64;xgueret</sub> | **500** | #2 |
 | 🥉 | [macojaune](https://github.com/macojaune) <sub>&#64;macojaune</sub> | **283** | #5 |
-| 4 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **237** | #8 |
-| 5 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **110** | #11 |
+| 4 | [Andy Zébus](https://github.com/seyken971) <sub>&#64;seyken971</sub> | **246** | #8 |
+| 5 | [Nobody](https://github.com/TearsOfCloud) <sub>&#64;TearsOfCloud</sub> | **135** | #9 |
 | 6 | [Lionel LIMOL](https://github.com/liobrasil) <sub>&#64;liobrasil</sub> | **109** | #7 |
 | 7 | [Sebastien Pincemail](https://github.com/sype) <sub>&#64;sype</sub> | **25** | #22 |
 | 8 | [Gaëlle CHARLES-BELAMOUR](https://github.com/Gaelle-charles) <sub>&#64;Gaelle-charles</sub> | **22** | #3 |

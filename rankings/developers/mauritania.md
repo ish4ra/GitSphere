@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>473</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>473</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.4k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MR.json">JSON</a>
 
 </div>
 
@@ -825,12 +825,12 @@
 | 191 | [Djariata SOW](https://github.com/djaryatasow2) <sub>&#64;djaryatasow2</sub> | **2** | 5 | <sub>Nouakchott, Mauritania</sub> |
 | 192 | [Abderrahman](https://github.com/Aberrahman) <sub>&#64;Aberrahman</sub> | **2** | 4 | <sub>Nouakchott-Mauritania</sub> |
 | 193 | [hassan ahmed ely](https://github.com/hasenahmedaly) <sub>&#64;hasenahmedaly</sub> | **2** | 4 | <sub>Mauritania</sub> |
-| 194 | [Mohamed Abe](https://github.com/mdabbe) <sub>&#64;mdabbe</sub> | **2** | 4 | <sub>Nouakchott, Mauritanie</sub> |
-| 195 | [Mohamed Mbarek](https://github.com/moctar89) <sub>&#64;moctar89</sub> | **2** | 4 | <sub>nouakchott</sub> |
-| 196 | [Vadil El Habse](https://github.com/Vadil01) <sub>&#64;Vadil01</sub> | **2** | 4 | <sub>Mauritanie</sub> |
-| 197 | [Cheibette](https://github.com/Cheibette) <sub>&#64;Cheibette</sub> | **2** | 3 | <sub>Nouakchoutt-Mauritanie</sub> |
-| 198 | [jeddou hademine](https://github.com/jeddou731) <sub>&#64;jeddou731</sub> | **2** | 3 | <sub>nouakchott</sub> |
-| 199 | [Mohamed Aly Sidi Mohamed](https://github.com/m3d4ly) <sub>&#64;m3d4ly</sub> | **2** | 3 | <sub>Nouakchott</sub> |
+| 194 | [Mohamed Aly Sidi Mohamed](https://github.com/m3d4ly) <sub>&#64;m3d4ly</sub> | **2** | 4 | <sub>Nouakchott</sub> |
+| 195 | [Mohamed Abe](https://github.com/mdabbe) <sub>&#64;mdabbe</sub> | **2** | 4 | <sub>Nouakchott, Mauritanie</sub> |
+| 196 | [Mohamed Mbarek](https://github.com/moctar89) <sub>&#64;moctar89</sub> | **2** | 4 | <sub>nouakchott</sub> |
+| 197 | [Vadil El Habse](https://github.com/Vadil01) <sub>&#64;Vadil01</sub> | **2** | 4 | <sub>Mauritanie</sub> |
+| 198 | [Cheibette](https://github.com/Cheibette) <sub>&#64;Cheibette</sub> | **2** | 3 | <sub>Nouakchoutt-Mauritanie</sub> |
+| 199 | [jeddou hademine](https://github.com/jeddou731) <sub>&#64;jeddou731</sub> | **2** | 3 | <sub>nouakchott</sub> |
 | 200 | [Mohamed-Vall](https://github.com/mdvallmd) <sub>&#64;mdvallmd</sub> | **2** | 3 | <sub>Mauritania</sub> |
 | 201 | [Abdellahi Vall](https://github.com/abdellahi9288) <sub>&#64;abdellahi9288</sub> | **2** | 2 | <sub>Nouakchott, Nouakchott, Maurita…</sub> |
 | 202 | [Aicha M&#39;bareck](https://github.com/aicha263) <sub>&#64;aicha263</sub> | **2** | 2 | <sub>nouakchott</sub> |
