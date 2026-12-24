@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 899</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 902</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/JuanAlva"><img src="https://avatars.githubusercontent.com/u/73912276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanAlva"><b>Juan Esteban Alva Mejía</b></a><br><sub>&#64;JuanAlva</sub></td>
-<td align="right"><b>133</b></td>
-<td align="right">59</td>
-<td><sub>Lima, Peru</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/diegomc365"><img src="https://avatars.githubusercontent.com/u/31108731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegomc365"><b>Diego Matienzo</b></a><br><sub>&#64;diegomc365</sub></td>
 <td align="right"><b>132</b></td>
 <td align="right">13</td>
 <td><sub>Lima-Perú</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
-<td><a href="https://github.com/andres-condezo"><img src="https://avatars.githubusercontent.com/u/69616245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andres-condezo"><b>Roberto Andres Condezo Monge</b></a><br><sub>&#64;andres-condezo</sub></td>
+<td align="right">99</td>
+<td><a href="https://github.com/JuanAlva"><img src="https://avatars.githubusercontent.com/u/73912276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JuanAlva"><b>Juan Esteban Alva Mejía</b></a><br><sub>&#64;JuanAlva</sub></td>
 <td align="right"><b>131</b></td>
-<td align="right">119</td>
-<td><sub>Perú, Huancayo</sub></td>
+<td align="right">59</td>
+<td><sub>Lima, Peru</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/jgcamiloaga"><img src="https://avatars.githubusercontent.com/u/99489785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jgcamiloaga"><b>Johann Camiloaga</b></a><br><sub>&#64;jgcamiloaga</sub></td>
+<td align="right"><b>131</b></td>
+<td align="right">26</td>
+<td><sub>Lima/ Perú</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Johann Camiloaga](https://github.com/jgcamiloaga) <sub>&#64;jgcamiloaga</sub> | **131** | 26 | <sub>Lima/ Perú</sub> |
+| 101 | [anthony](https://github.com/cuevaio) <sub>&#64;cuevaio</sub> | **130** | 159 | <sub>Lima</sub> |
 | 102 | [Janet Porras](https://github.com/ljporras) <sub>&#64;ljporras</sub> | **130** | 20 | <sub>Lima, Peru</sub> |
-| 103 | [anthony](https://github.com/cuevaio) <sub>&#64;cuevaio</sub> | **129** | 159 | <sub>Lima</sub> |
+| 103 | [Roberto Andres Condezo Monge](https://github.com/andres-condezo) <sub>&#64;andres-condezo</sub> | **129** | 119 | <sub>Perú, Huancayo</sub> |
 | 104 | [Martín Josemaría](https://github.com/zodiacfireworks) <sub>&#64;zodiacfireworks</sub> | **129** | 78 | <sub>Lima - Perú</sub> |
 | 105 | [Kevin Davila Benavides](https://github.com/kevindaviladev) <sub>&#64;kevindaviladev</sub> | **129** | 69 | <sub>Perú</sub> |
 | 106 | [Brayan Cruces](https://github.com/brayancruces) <sub>&#64;brayancruces</sub> | **125** | 221 | <sub>Perú</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,371 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,405 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

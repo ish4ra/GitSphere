@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/celtrix-os.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/celtrix-os/Celtrix"><b>celtrix-os/Celtrix</b></a><br><sub>Set up your web app first. Then build it with AI.</sub></td>
 <td align="right"><b>176</b></td>
-<td align="right">83</td>
+<td align="right">84</td>
 <td>JavaScript</td>
 </tr>
 <tr>

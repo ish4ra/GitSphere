@@ -1255,12 +1255,12 @@
 | 605 | [Leetitia](https://github.com/Leetitia) <sub>&#64;Leetitia</sub> | **0** | 8 | <sub>Ouagadougou</sub> |
 | 606 | [Mohamed Wilfrid](https://github.com/Mohamed6225) <sub>&#64;Mohamed6225</sub> | **0** | 8 | <sub>Burkina Faso</sub> |
 | 607 | [M. Placide OUEDRAOGO](https://github.com/sedburkina) <sub>&#64;sedburkina</sub> | **0** | 8 | <sub>Ouagadougou / Burkina Faso</sub> |
-| 608 | [BARRY Abdoulaye](https://github.com/alayebarry689-create) <sub>&#64;alayebarry689-create</sub> | **0** | 7 | <sub>Burkina Faso/ Ouagadougou</sub> |
-| 609 | [SOUDOH WILLIAM ADMADJI](https://github.com/AzanyahCoder07) <sub>&#64;AzanyahCoder07</sub> | **0** | 7 | <sub>Ouagadougou</sub> |
-| 610 | [GO4 TECH M21A](https://github.com/GO4-TECH-M21A) <sub>&#64;GO4-TECH-M21A</sub> | **0** | 7 | <sub>Bobo-Dioulasso, Burkina Faso</sub> |
-| 611 | [Sougrinooma Jean De Dieu KAFANDO](https://github.com/noomakafando) <sub>&#64;noomakafando</sub> | **0** | 7 | <sub>Ouagadougou, Burkina Faso</sub> |
-| 612 | [Eric](https://github.com/ouedraogoeric540-beep) <sub>&#64;ouedraogoeric540-beep</sub> | **0** | 7 | <sub>Ouagadougou</sub> |
-| 613 | [Serge Innocent](https://github.com/sergeinnocent) <sub>&#64;sergeinnocent</sub> | **0** | 7 | <sub>Burkina Faso - Ouagadougou</sub> |
+| 608 | [Serge Innocent](https://github.com/sergeinnocent) <sub>&#64;sergeinnocent</sub> | **0** | 8 | <sub>Burkina Faso - Ouagadougou</sub> |
+| 609 | [BARRY Abdoulaye](https://github.com/alayebarry689-create) <sub>&#64;alayebarry689-create</sub> | **0** | 7 | <sub>Burkina Faso/ Ouagadougou</sub> |
+| 610 | [SOUDOH WILLIAM ADMADJI](https://github.com/AzanyahCoder07) <sub>&#64;AzanyahCoder07</sub> | **0** | 7 | <sub>Ouagadougou</sub> |
+| 611 | [GO4 TECH M21A](https://github.com/GO4-TECH-M21A) <sub>&#64;GO4-TECH-M21A</sub> | **0** | 7 | <sub>Bobo-Dioulasso, Burkina Faso</sub> |
+| 612 | [Sougrinooma Jean De Dieu KAFANDO](https://github.com/noomakafando) <sub>&#64;noomakafando</sub> | **0** | 7 | <sub>Ouagadougou, Burkina Faso</sub> |
+| 613 | [Eric](https://github.com/ouedraogoeric540-beep) <sub>&#64;ouedraogoeric540-beep</sub> | **0** | 7 | <sub>Ouagadougou</sub> |
 | 614 | [SALOU O. GILES CHRIST-ORIENT](https://github.com/sgileschristorient-jpg) <sub>&#64;sgileschristorient-jpg</sub> | **0** | 7 | <sub>Burkina Faso</sub> |
 | 615 | [Shariifah](https://github.com/Shariifah) <sub>&#64;Shariifah</sub> | **0** | 7 | <sub>Ouagadougou</sub> |
 | 616 | [TRAORE Harouna](https://github.com/tharouna16) <sub>&#64;tharouna16</sub> | **0** | 7 | <sub>Bobo-Dioulasso</sub> |

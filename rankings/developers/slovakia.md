@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 929</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -446,7 +446,7 @@
 <td align="right">61</td>
 <td><a href="https://github.com/samuelpatro"><img src="https://avatars.githubusercontent.com/u/3110002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuelpatro"><b>Samuel</b></a><br><sub>&#64;samuelpatro</sub></td>
 <td align="right"><b>125</b></td>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><sub>Slovakia</sub></td>
 </tr>
 <tr>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,056 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 0 of 150 in round 1.
+- **Location discovery:** term 1 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

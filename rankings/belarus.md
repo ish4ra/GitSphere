@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 702</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/belarus.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -584,143 +584,143 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><img src="https://github.com/newfpv.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/newfpv/YaJarvis"><b>newfpv/YaJarvis</b></a><br><sub>Живой ИИ (Gemini, ChatGPT, Grok, ElevenLabs), музыка без Алисы и умный дом прямо на Яндекс Станции. Чистый Rust, без ПК…</sub></td>
+<td align="right"><b>176</b></td>
+<td align="right">29</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><img src="https://github.com/DmitryScaletta.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DmitryScaletta/twitch-dlp"><b>DmitryScaletta/twitch-dlp</b></a><br><sub>Download any Twitch VODs from the start during a live broadcast</sub></td>
 <td align="right"><b>175</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/Nice3point.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Nice3point/RevitExtensions"><b>Nice3point/RevitExtensions</b></a><br><sub>Extensions for Revit plugin development</sub></td>
 <td align="right"><b>173</b></td>
 <td align="right">46</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/YauhenKavalchuk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YauhenKavalchuk/design-patterns"><b>YauhenKavalchuk/design-patterns</b></a><br><sub>Код учебного курса “JavaScript Паттерны” на YouTube-канале webDev (https://tinyurl.com/m2yabk7z)</sub></td>
 <td align="right"><b>172</b></td>
 <td align="right">81</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ekokotov.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ekokotov/object-table"><b>ekokotov/object-table</b></a><br><sub>Angular directive to easy create dynamic tables from source or URL with sorting, filtering and pagination. Smart templa…</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">52</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/sbeliakou.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/sbeliakou/playpit-labs"><b>sbeliakou/playpit-labs</b></a></td>
 <td align="right"><b>169</b></td>
 <td align="right">55</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/awwit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/awwit/httpserver"><b>awwit/httpserver</b></a><br><sub>Http server is written on C++14 language. Dynamic libraries act as applications for the server (&#42;.so - linux, &#42;.dll - w…</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">68</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/oleg-py.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/oleg-py/meow-mtl"><b>oleg-py/meow-mtl</b></a><br><sub>Next Level MTL for Scala</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">20</td>
 <td>Scala</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/k1ngmang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/k1ngmang/lazurite"><b>k1ngmang/lazurite</b></a><br><sub>simple functional programming language</sub></td>
 <td align="right"><b>167</b></td>
 <td align="right">14</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/WiNE-iNEFF.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WiNE-iNEFF/Simple_Prompt_Generator"><b>WiNE-iNEFF/Simple&#95;Prompt&#95;Generator</b></a><br><sub>A user-friendly tool for generating high-quality text prompts for AI image generation models like Midjourney, DALL-E, S…</sub></td>
 <td align="right"><b>166</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/jekhor.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jekhor/yogabook-linux"><b>jekhor/yogabook-linux</b></a><br><sub>Yoga Book Linux porting efforts, umbrella repository for link all pieces together</sub></td>
 <td align="right"><b>165</b></td>
 <td align="right">16</td>
 <td>ASL</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/Stiffstream.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Stiffstream/json_dto"><b>Stiffstream/json&#95;dto</b></a><br><sub>A small header-only library for converting data between json representation and c++ structs</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">19</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/AndreiDrang.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndreiDrang/python3-anticaptcha"><b>AndreiDrang/python3-anticaptcha</b></a><br><sub>Python library for AntiCaptcha.</sub></td>
 <td align="right"><b>163</b></td>
 <td align="right">39</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/xsltdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsltdev/nodejsdev.ru"><b>xsltdev/nodejsdev.ru</b></a><br><sub>Справочник Node.js</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">33</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/xsltdev.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xsltdev/xsltdev.ru"><b>xsltdev/xsltdev.ru</b></a><br><sub>Справочник XSLT и XPath</sub></td>
 <td align="right"><b>161</b></td>
 <td align="right">33</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/BEPb.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BEPb/tryhackme"><b>BEPb/tryhackme</b></a></td>
 <td align="right"><b>161</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/androidbroadcast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/androidbroadcast/Android-Notification-DSL"><b>androidbroadcast/Android-Notification-DSL</b></a> <sub>archived</sub></td>
 <td align="right"><b>160</b></td>
 <td align="right">4</td>
 <td>Kotlin</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/Semigradsky.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Semigradsky/fe-events-talks-meetups"><b>Semigradsky/fe-events-talks-meetups</b></a><br><sub>&#91;RU&#93; Frontend events, talks, meetups</sub></td>
 <td align="right"><b>157</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/yltsrc.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yltsrc/geocalc"><b>yltsrc/geocalc</b></a><br><sub>Geographic calculations for Elixir</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">23</td>
 <td>Elixir</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/ByMedion.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByMedion/macos-wine-steam"><b>ByMedion/macos-wine-steam</b></a><br><sub>One-click solution to run Windows Steam games on Apple Silicon Mac (Wine + DXMT)</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">13</td>
 <td>Shell</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/chayka.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/chayka/jQuery.Scroolly"><b>chayka/jQuery.Scroolly</b></a><br><sub>jQuery Scroolly plugin that gives you full control on scrolling effects</sub></td>
-<td align="right"><b>155</b></td>
-<td align="right">33</td>
-<td>HTML</td>
 </tr>
 </tbody>
 </table>
@@ -742,10 +742,10 @@
 | Swift | 4 | ██▋ | 7.0k | #3 <a href="https://github.com/dillidon/alerts-and-pickers">dillidon/alerts-and-pickers</a> |
 | Shell | 4 | ██▋ | 4.0k | #5 <a href="https://github.com/BEPb/BEPb">BEPb/BEPb</a> |
 | TypeScript | 4 | ██▋ | 1.5k | #21 <a href="https://github.com/xbsoftware/enjoyhint">xbsoftware/enjoyhint</a> |
-| HTML | 4 | ██▋ | 753 | #51 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
 | PHP | 3 | ██ | 4.3k | #14 <a href="https://github.com/barbushin/php-imap">barbushin/php-imap</a> |
+| Rust | 3 | ██ | 2.8k | #6 <a href="https://github.com/zhiburt/tabled">zhiburt/tabled</a> |
 | Java | 3 | ██ | 1.0k | #32 <a href="https://github.com/SEVA77/circuitjs1">SEVA77/circuitjs1</a> |
-| Rust | 2 | █▍ | 2.6k | #6 <a href="https://github.com/zhiburt/tabled">zhiburt/tabled</a> |
+| HTML | 3 | ██ | 598 | #51 <a href="https://github.com/BEPb/github-contributions">BEPb/github-contributions</a> |
 | Scala | 2 | █▍ | 878 | #24 <a href="https://github.com/oleg-py/better-monadic-for">oleg-py/better-monadic-for</a> |
 | Vue | 1 | ▋ | 2.3k | #9 <a href="https://github.com/staniel359/muffon">staniel359/muffon</a> |
 | 1C Enterprise | 1 | ▋ | 704 | #26 <a href="https://github.com/Bayselonarrend/OpenIntegrations">Bayselonarrend/OpenIntegrations</a> |
@@ -760,8 +760,8 @@
 | Lua | 1 | ▋ | 191 | #77 <a href="https://github.com/indiesoftby/defold-scene3d">indiesoftby/defold-scene3d</a> |
 | Haskell | 1 | ▋ | 181 | #80 <a href="https://github.com/therepanic/openleetcode">therepanic/openleetcode</a> |
 | TeX | 1 | ▋ | 181 | #79 <a href="https://github.com/yzh44yzh/elixir_course">yzh44yzh/elixir&#95;course</a> |
-| ASL | 1 | ▋ | 165 | #90 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
-| Elixir | 1 | ▋ | 156 | #98 <a href="https://github.com/yltsrc/geocalc">yltsrc/geocalc</a> |
+| ASL | 1 | ▋ | 165 | #91 <a href="https://github.com/jekhor/yogabook-linux">jekhor/yogabook-linux</a> |
+| Elixir | 1 | ▋ | 156 | #99 <a href="https://github.com/yltsrc/geocalc">yltsrc/geocalc</a> |
 
 </details>
 
@@ -770,7 +770,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 155 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 156 stars; 150 attributed candidates are tracked.
 - 99 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

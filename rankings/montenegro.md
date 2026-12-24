@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 631</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 632</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><img src="https://github.com/GoranBrkuljan.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GoranBrkuljan/charybdis"><b>GoranBrkuljan/charybdis</b></a><br><sub>Rust ORM for ScyllaDB and Apache Cassandra</sub></td>
-<td align="right"><b>179</b></td>
+<td align="right"><b>180</b></td>
 <td align="right">13</td>
 <td>Rust</td>
 </tr>
@@ -741,7 +741,7 @@
 | Shell | 3 | █▏ | 856 | #8 <a href="https://github.com/cblp/yaml-sucks">cblp/yaml-sucks</a> |
 | PHP | 3 | █▏ | 539 | #11 <a href="https://github.com/olegkoval/magento2-regenerate_url_rewrites">olegkoval/magento2-regenerate&#95;url&#95;rewri…</a> |
 | C | 3 | █▏ | 484 | #16 <a href="https://github.com/dchest/webp-quicklook">dchest/webp-quicklook</a> |
-| Rust | 3 | █▏ | 279 | #23 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
+| Rust | 3 | █▏ | 280 | #23 <a href="https://github.com/GoranBrkuljan/charybdis">GoranBrkuljan/charybdis</a> |
 | C# | 3 | █▏ | 236 | #35 <a href="https://github.com/Const-me/Vrmac">Const-me/Vrmac</a> |
 | Kotlin | 2 | ▊ | 269 | #22 <a href="https://github.com/mladenrakonjac/ModernAndroidApp">mladenrakonjac/ModernAndroidApp</a> |
 | Haskell | 2 | ▊ | 86 | #84 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |

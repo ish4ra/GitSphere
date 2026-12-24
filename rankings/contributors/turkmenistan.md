@@ -1133,21 +1133,21 @@
 | 289 | [Rahman Bayramov](https://github.com/bayramovrahman) <sub>&#64;bayramovrahman</sub> | **5** | 4 | 0 | 0 | 0 |
 | 290 | [BerdiDev](https://github.com/BerdiDev) <sub>&#64;BerdiDev</sub> | **5** | 4 | 0 | 0 | 0 |
 | 291 | [Alex Carter](https://github.com/alex-carter-mobdev) <sub>&#64;alex-carter-mobdev</sub> | **5** | 4 | 0 | 0 | 0 |
-| 292 | [baymax22](https://github.com/Mamagul) <sub>&#64;Mamagul</sub> | **5** | 4 | 0 | 0 | 0 |
-| 293 | [Berdymyrat Ovezmyradov](https://github.com/berdymurad) <sub>&#64;berdymurad</sub> | **5** | 4 | 0 | 0 | 0 |
-| 294 | [Eziz Aymedow](https://github.com/Ezkahan) <sub>&#64;Ezkahan</sub> | **5** | 3 | 0 | 0 | 0 |
-| 295 | [Merdan Ahmetovich](https://github.com/merdiano) <sub>&#64;merdiano</sub> | **5** | 3 | 0 | 0 | 0 |
-| 296 | [ecosmartsynergy](https://github.com/ecosmartsynergy) <sub>&#64;ecosmartsynergy</sub> | **5** | 3 | 0 | 0 | 0 |
-| 297 | [myrat-debug](https://github.com/myrat-debug) <sub>&#64;myrat-debug</sub> | **5** | 3 | 0 | 0 | 0 |
-| 298 | [Arslan Amangeldiyew](https://github.com/amangeldiyewarslan2000-ctrl) <sub>&#64;amangeldiyewarslan2000-ctrl</sub> | **5** | 3 | 0 | 0 | 0 |
-| 299 | [exemptedd](https://github.com/exemptedd) <sub>&#64;exemptedd</sub> | **5** | 2 | 0 | 0 | 0 |
-| 300 | [Tachmyrat](https://github.com/tachmyratsaparmyradov) <sub>&#64;tachmyratsaparmyradov</sub> | **5** | 1 | 2 | 0 | 1 |
-| 301 | [Merdan Ashmakov](https://github.com/ashmakov-merdan) <sub>&#64;ashmakov-merdan</sub> | **4** | 4 | 0 | 0 | 0 |
-| 302 | [Atamyrat Babayev](https://github.com/AtamyratBabayev) <sub>&#64;AtamyratBabayev</sub> | **4** | 3 | 0 | 0 | 0 |
-| 303 | [Begench](https://github.com/b-hojayev) <sub>&#64;b-hojayev</sub> | **4** | 3 | 0 | 0 | 0 |
-| 304 | [rovshen](https://github.com/rovsen-24) <sub>&#64;rovsen-24</sub> | **4** | 3 | 0 | 0 | 0 |
-| 305 | [Alibek Berdyev](https://github.com/Berdyev-Lab) <sub>&#64;Berdyev-Lab</sub> | **4** | 3 | 0 | 0 | 0 |
-| 306 | [Reshit](https://github.com/lesheshiy) <sub>&#64;lesheshiy</sub> | **4** | 3 | 0 | 0 | 0 |
+| 292 | [Berdymyrat Ovezmyradov](https://github.com/berdymurad) <sub>&#64;berdymurad</sub> | **5** | 4 | 0 | 0 | 0 |
+| 293 | [Eziz Aymedow](https://github.com/Ezkahan) <sub>&#64;Ezkahan</sub> | **5** | 3 | 0 | 0 | 0 |
+| 294 | [Merdan Ahmetovich](https://github.com/merdiano) <sub>&#64;merdiano</sub> | **5** | 3 | 0 | 0 | 0 |
+| 295 | [ecosmartsynergy](https://github.com/ecosmartsynergy) <sub>&#64;ecosmartsynergy</sub> | **5** | 3 | 0 | 0 | 0 |
+| 296 | [myrat-debug](https://github.com/myrat-debug) <sub>&#64;myrat-debug</sub> | **5** | 3 | 0 | 0 | 0 |
+| 297 | [Arslan Amangeldiyew](https://github.com/amangeldiyewarslan2000-ctrl) <sub>&#64;amangeldiyewarslan2000-ctrl</sub> | **5** | 3 | 0 | 0 | 0 |
+| 298 | [exemptedd](https://github.com/exemptedd) <sub>&#64;exemptedd</sub> | **5** | 2 | 0 | 0 | 0 |
+| 299 | [Tachmyrat](https://github.com/tachmyratsaparmyradov) <sub>&#64;tachmyratsaparmyradov</sub> | **5** | 1 | 2 | 0 | 1 |
+| 300 | [Merdan Ashmakov](https://github.com/ashmakov-merdan) <sub>&#64;ashmakov-merdan</sub> | **4** | 4 | 0 | 0 | 0 |
+| 301 | [Atamyrat Babayev](https://github.com/AtamyratBabayev) <sub>&#64;AtamyratBabayev</sub> | **4** | 3 | 0 | 0 | 0 |
+| 302 | [Begench](https://github.com/b-hojayev) <sub>&#64;b-hojayev</sub> | **4** | 3 | 0 | 0 | 0 |
+| 303 | [rovshen](https://github.com/rovsen-24) <sub>&#64;rovsen-24</sub> | **4** | 3 | 0 | 0 | 0 |
+| 304 | [Alibek Berdyev](https://github.com/Berdyev-Lab) <sub>&#64;Berdyev-Lab</sub> | **4** | 3 | 0 | 0 | 0 |
+| 305 | [Reshit](https://github.com/lesheshiy) <sub>&#64;lesheshiy</sub> | **4** | 3 | 0 | 0 | 0 |
+| 306 | [baymax22](https://github.com/Mamagul) <sub>&#64;Mamagul</sub> | **4** | 3 | 0 | 0 | 0 |
 | 307 | [Omar Yazberdiyew](https://github.com/Omaryaz) <sub>&#64;Omaryaz</sub> | **4** | 3 | 0 | 0 | 0 |
 | 308 | [Parahat Atadurdyyev](https://github.com/parahatlabs) <sub>&#64;parahatlabs</sub> | **4** | 2 | 0 | 0 | 0 |
 | 309 | [Rovshen Saryyev- Data Scientist](https://github.com/RovshenS) <sub>&#64;RovshenS</sub> | **4** | 2 | 0 | 0 | 0 |
@@ -1330,7 +1330,7 @@
 - **Measured:** 793 of 793 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
-- **Location discovery:** term 120 of 132 in round 2.
+- **Location discovery:** term 123 of 132 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

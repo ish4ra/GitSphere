@@ -47,7 +47,7 @@
 <td align="right">4</td>
 <td><img src="https://github.com/mucsbr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mucsbr/amq2api"><b>mucsbr/amq2api</b></a></td>
 <td align="right"><b>180</b></td>
-<td align="right">60</td>
+<td align="right">59</td>
 <td>Python</td>
 </tr>
 <tr>

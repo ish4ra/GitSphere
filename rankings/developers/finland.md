@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/bisqwit"><img src="https://avatars.githubusercontent.com/u/39278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bisqwit"><b>Joel Yliluoma</b></a><br><sub>&#64;bisqwit</sub></td>
-<td align="right"><b>3,080</b></td>
+<td align="right"><b>3,079</b></td>
 <td align="right">29</td>
 <td><sub>Finland</sub></td>
 </tr>
@@ -931,7 +931,7 @@
 | 289 | [Pablo Markaide](https://github.com/pmarkaide) <sub>&#64;pmarkaide</sub> | **132** | 29 | <sub>Finland</sub> |
 | 290 | [Amirhossein](https://github.com/CleanAmirHosseinDev) <sub>&#64;CleanAmirHosseinDev</sub> | **132** | 26 | <sub>Finland</sub> |
 | 291 | [Antti Kaihola](https://github.com/akaihola) <sub>&#64;akaihola</sub> | **131** | 307 | <sub>Espoo, Finland</sub> |
-| 292 | [Matias Piipari](https://github.com/mz2) <sub>&#64;mz2</sub> | **131** | 268 | <sub>Espoo, FI</sub> |
+| 292 | [Matias Piipari](https://github.com/mz2) <sub>&#64;mz2</sub> | **131** | 269 | <sub>Espoo, FI</sub> |
 | 293 | [Joonas Pääkkö](https://github.com/joonaspaakko) <sub>&#64;joonaspaakko</sub> | **131** | 28 | <sub>Finland</sub> |
 | 294 | [Boris Gazur](https://github.com/barlukh) <sub>&#64;barlukh</sub> | **131** | 2 | <sub>Finland</sub> |
 | 295 | [Kalle Valo](https://github.com/kvalo) <sub>&#64;kvalo</sub> | **130** | 5 | <sub>Finland</sub> |
@@ -942,8 +942,8 @@
 | 300 | [Sami](https://github.com/Lak3) <sub>&#64;Lak3</sub> | **129** | 12 | <sub>Finland</sub> |
 | 301 | [Andrei Markeev](https://github.com/andrei-markeev) <sub>&#64;andrei-markeev</sub> | **128** | 39 | <sub>Helsinki</sub> |
 | 302 | [Jukka Kurkela](https://github.com/kurkle) <sub>&#64;kurkle</sub> | **128** | 37 | <sub>Finland</sub> |
-| 303 | [Martin Vysny](https://github.com/mvysny) <sub>&#64;mvysny</sub> | **127** | 127 | <sub>Helsinki</sub> |
-| 304 | [Yazan Al Halabi](https://github.com/YazanAlhalabi) <sub>&#64;YazanAlhalabi</sub> | **127** | 32 | <sub>Finland</sub> |
+| 303 | [Yazan Al Halabi](https://github.com/YazanAlhalabi) <sub>&#64;YazanAlhalabi</sub> | **128** | 32 | <sub>Finland</sub> |
+| 304 | [Martin Vysny](https://github.com/mvysny) <sub>&#64;mvysny</sub> | **127** | 128 | <sub>Helsinki</sub> |
 | 305 | [Mike Solomon](https://github.com/mikesol) <sub>&#64;mikesol</sub> | **126** | 305 | <sub>Helsinki</sub> |
 | 306 | [Joseph Coffland](https://github.com/jcoffland) <sub>&#64;jcoffland</sub> | **126** | 22 | <sub>Helsinki, Finland</sub> |
 | 307 | [Toni Wilen](https://github.com/tonioni) <sub>&#64;tonioni</sub> | **126** | 6 | <sub>Finland</sub> |

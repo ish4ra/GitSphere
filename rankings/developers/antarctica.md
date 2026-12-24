@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/leetfin"><img src="https://avatars.githubusercontent.com/u/36166244?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leetfin"><b>Leet</b></a><br><sub>&#64;leetfin</sub></td>
 <td align="right"><b>32</b></td>
-<td align="right">34</td>
+<td align="right">33</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>

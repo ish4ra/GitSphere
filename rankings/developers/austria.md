@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mrousavy"><img src="https://avatars.githubusercontent.com/u/15199031?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrousavy"><b>Marc Rousavy</b></a><br><sub>&#64;mrousavy</sub></td>
-<td align="right"><b>5,334</b></td>
+<td align="right"><b>5,335</b></td>
 <td align="right">180</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -1383,14 +1383,14 @@
 | 733 | [PolyKybd](https://github.com/thpoll83) <sub>&#64;thpoll83</sub> | **73** | 19 | <sub>Linz/Austria</sub> |
 | 734 | [Julian](https://github.com/lo0pin) <sub>&#64;lo0pin</sub> | **73** | 13 | <sub>Austria</sub> |
 | 735 | [Pascal G.](https://github.com/McKay42) <sub>&#64;McKay42</sub> | **73** | 6 | <sub>Austria</sub> |
-| 736 | [Mario Uher](https://github.com/ream88) <sub>&#64;ream88</sub> | **72** | 265 | <sub>Linz, Austria</sub> |
-| 737 | [Dominik Schrempf](https://github.com/dschrempf) <sub>&#64;dschrempf</sub> | **72** | 89 | <sub>Austria</sub> |
-| 738 | [Matthias](https://github.com/motz0815) <sub>&#64;motz0815</sub> | **72** | 23 | <sub>Austria</sub> |
-| 739 | [Maximilian Hesselbarth](https://github.com/mhesselbarth) <sub>&#64;mhesselbarth</sub> | **72** | 15 | <sub>Vienna, Austria</sub> |
-| 740 | [Wolfgang Beyer](https://github.com/wolfib) <sub>&#64;wolfib</sub> | **72** | 15 | <sub>Vienna</sub> |
-| 741 | [Maria Christakis](https://github.com/mariachris) <sub>&#64;mariachris</sub> | **72** | 11 | <sub>Vienna, Austria</sub> |
-| 742 | [Martin H](https://github.com/hochem) <sub>&#64;hochem</sub> | **72** | 3 | <sub>Austria</sub> |
-| 743 | [Igwilo Kingsley](https://github.com/igwillions) <sub>&#64;igwillions</sub> | **72** | 1 | <sub>Austria</sub> |
+| 736 | [Dominik Schrempf](https://github.com/dschrempf) <sub>&#64;dschrempf</sub> | **72** | 89 | <sub>Austria</sub> |
+| 737 | [Matthias](https://github.com/motz0815) <sub>&#64;motz0815</sub> | **72** | 23 | <sub>Austria</sub> |
+| 738 | [Maximilian Hesselbarth](https://github.com/mhesselbarth) <sub>&#64;mhesselbarth</sub> | **72** | 15 | <sub>Vienna, Austria</sub> |
+| 739 | [Wolfgang Beyer](https://github.com/wolfib) <sub>&#64;wolfib</sub> | **72** | 15 | <sub>Vienna</sub> |
+| 740 | [Maria Christakis](https://github.com/mariachris) <sub>&#64;mariachris</sub> | **72** | 11 | <sub>Vienna, Austria</sub> |
+| 741 | [Martin H](https://github.com/hochem) <sub>&#64;hochem</sub> | **72** | 3 | <sub>Austria</sub> |
+| 742 | [Igwilo Kingsley](https://github.com/igwillions) <sub>&#64;igwillions</sub> | **72** | 1 | <sub>Austria</sub> |
+| 743 | [Mario Uher](https://github.com/ream88) <sub>&#64;ream88</sub> | **71** | 265 | <sub>Linz, Austria</sub> |
 | 744 | [0x0FM](https://github.com/Fausi89) <sub>&#64;Fausi89</sub> | **71** | 99 | <sub>Austria</sub> |
 | 745 | [Philipp Naderer-Puiu](https://github.com/botic) <sub>&#64;botic</sub> | **71** | 91 | <sub>Vienna, Austria</sub> |
 | 746 | [Yury Alencar Lima](https://github.com/yuryalencar) <sub>&#64;yuryalencar</sub> | **71** | 62 | <sub>Linz, Austria</sub> |

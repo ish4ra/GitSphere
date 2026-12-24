@@ -452,8 +452,8 @@
 <tr>
 <td align="right">62</td>
 <td><img src="https://github.com/Chaelsoo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Chaelsoo/Zetsu"><b>Chaelsoo/Zetsu</b></a><br><sub>A personal RAG system for offensive security knowledge</sub></td>
-<td align="right"><b>181</b></td>
-<td align="right">12</td>
+<td align="right"><b>182</b></td>
+<td align="right">13</td>
 <td>Python</td>
 </tr>
 <tr>

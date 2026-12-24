@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/mikker"><img src="https://avatars.githubusercontent.com/u/2819?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mikker"><b>Mikkel Malmberg</b></a><br><sub>&#64;mikker</sub></td>
-<td align="right"><b>972</b></td>
+<td align="right"><b>973</b></td>
 <td align="right">172</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -953,9 +953,9 @@
 | 311 | [jose](https://github.com/yosoyubik) <sub>&#64;yosoyubik</sub> | **126** | 197 | <sub>Copenhagen</sub> |
 | 312 | [Ahmed Magdy](https://github.com/ahmagdy) <sub>&#64;ahmagdy</sub> | **126** | 40 | <sub>Aarhus, Denmark</sub> |
 | 313 | [Tom Svilans](https://github.com/tsvilans) <sub>&#64;tsvilans</sub> | **126** | 33 | <sub>Copenhagen, Denmark</sub> |
-| 314 | [Cody Hoover](https://github.com/hoovercj) <sub>&#64;hoovercj</sub> | **125** | 86 | <sub>Copenhagen, Denmark</sub> |
-| 315 | [Daniel Schierbeck](https://github.com/dasch) <sub>&#64;dasch</sub> | **124** | 163 | <sub>Copenhagen, Denmark</sub> |
-| 316 | [Mathias Rasmussen](https://github.com/mathiasvr) <sub>&#64;mathiasvr</sub> | **124** | 95 | <sub>Denmark</sub> |
+| 314 | [Mathias Rasmussen](https://github.com/mathiasvr) <sub>&#64;mathiasvr</sub> | **125** | 95 | <sub>Denmark</sub> |
+| 315 | [Cody Hoover](https://github.com/hoovercj) <sub>&#64;hoovercj</sub> | **125** | 86 | <sub>Copenhagen, Denmark</sub> |
+| 316 | [Daniel Schierbeck](https://github.com/dasch) <sub>&#64;dasch</sub> | **124** | 163 | <sub>Copenhagen, Denmark</sub> |
 | 317 | [Tobias Pisani](https://github.com/topisani) <sub>&#64;topisani</sub> | **124** | 95 | <sub>Denmark</sub> |
 | 318 | [Troels Knak-Nielsen](https://github.com/troelskn) <sub>&#64;troelskn</sub> | **124** | 95 | <sub>Copenhagen, Denmark</sub> |
 | 319 | [Martin Elsman](https://github.com/melsman) <sub>&#64;melsman</sub> | **124** | 51 | <sub>Copenhagen, Denmark</sub> |

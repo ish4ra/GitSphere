@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 984</sub></a> |
+| <a href="../malaysia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malaysia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -757,23 +757,23 @@
 | 123 | [Jasper Garmt Bongers](https://github.com/JapiKredi) <sub>&#64;JapiKredi</sub> | **136** | 403 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 124 | [Zakria Al murissi](https://github.com/zakriaalmorissi) <sub>&#64;zakriaalmorissi</sub> | **135** | 7 | <sub>malaysia</sub> |
 | 125 | [Pendakwah Teknologi](https://github.com/pendakwahteknologi) <sub>&#64;pendakwahteknologi</sub> | **134** | 24 | <sub>Malaysia</sub> |
-| 126 | [Gajenes](https://github.com/Gajeee) <sub>&#64;Gajeee</sub> | **133** | 35 | <sub>Malaysia</sub> |
-| 127 | [rocketscream](https://github.com/rocketscream) <sub>&#64;rocketscream</sub> | **133** | 29 | <sub>Malaysia</sub> |
-| 128 | [Eugene Goh](https://github.com/EugeneGohh) <sub>&#64;EugeneGohh</sub> | **132** | 44 | <sub>Kuala Lumpur &#124; Malaysia</sub> |
-| 129 | [Rozilawati Dollah &#64; Md Zain](https://github.com/rozilawati) <sub>&#64;rozilawati</sub> | **132** | 17 | <sub>UTM, Skudai, Johor</sub> |
-| 130 | [Howard13KamMunFu](https://github.com/Howard13Kam) <sub>&#64;Howard13Kam</sub> | **132** | 8 | <sub>No31 JALAN TAS 26 TAMAN TAS 251…</sub> |
-| 131 | [Muhammad Norzariman Razari](https://github.com/shiburagi) <sub>&#64;shiburagi</sub> | **131** | 104 | <sub>Petaling Jaya, Selangor, Malays…</sub> |
-| 132 | [Awis](https://github.com/qir4ni) <sub>&#64;qir4ni</sub> | **131** | 35 | <sub>Malaysia</sub> |
+| 126 | [rocketscream](https://github.com/rocketscream) <sub>&#64;rocketscream</sub> | **133** | 29 | <sub>Malaysia</sub> |
+| 127 | [Eugene Goh](https://github.com/EugeneGohh) <sub>&#64;EugeneGohh</sub> | **132** | 44 | <sub>Kuala Lumpur &#124; Malaysia</sub> |
+| 128 | [Rozilawati Dollah &#64; Md Zain](https://github.com/rozilawati) <sub>&#64;rozilawati</sub> | **132** | 17 | <sub>UTM, Skudai, Johor</sub> |
+| 129 | [Muhammad Norzariman Razari](https://github.com/shiburagi) <sub>&#64;shiburagi</sub> | **131** | 104 | <sub>Petaling Jaya, Selangor, Malays…</sub> |
+| 130 | [Gajenes](https://github.com/Gajeee) <sub>&#64;Gajeee</sub> | **131** | 35 | <sub>Malaysia</sub> |
+| 131 | [Awis](https://github.com/qir4ni) <sub>&#64;qir4ni</sub> | **131** | 35 | <sub>Malaysia</sub> |
+| 132 | [Howard13KamMunFu](https://github.com/Howard13Kam) <sub>&#64;Howard13Kam</sub> | **131** | 8 | <sub>No31 JALAN TAS 26 TAMAN TAS 251…</sub> |
 | 133 | [Shahril Hamzan](https://github.com/shahrilhamzan) <sub>&#64;shahrilhamzan</sub> | **131** | 2 | <sub>Kota Bharu, Kelantan, Malaysia</sub> |
 | 134 | [&#64;Capcon Asia I Headhunter I Executive S…](https://github.com/Capcon-Asia) <sub>&#64;Capcon-Asia</sub> | **130** | 2 | <sub>Kuala Lumpur</sub> |
 | 135 | [LeonardDev](https://github.com/Leonardoleo) <sub>&#64;Leonardoleo</sub> | **127** | 103 | <sub>Selangor,Malaysia</sub> |
 | 136 | [Azizul Hakimi Mohd Yussuf Izzudin](https://github.com/ahmyi) <sub>&#64;ahmyi</sub> | **127** | 53 | <sub>Malaysia</sub> |
 | 137 | [zypeh](https://github.com/zypeh) <sub>&#64;zypeh</sub> | **126** | 121 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 138 | [Neko Prog](https://github.com/nekoprog) <sub>&#64;nekoprog</sub> | **126** | 84 | <sub>Mersing, Johor, Malaysia</sub> |
-| 139 | [Ema Fazillah Abu Bakar](https://github.com/emafazillah) <sub>&#64;emafazillah</sub> | **126** | 38 | <sub>Malaysia</sub> |
-| 140 | [Black Kaiser](https://github.com/khrnchn) <sub>&#64;khrnchn</sub> | **126** | 34 | <sub>Malaysia</sub> |
-| 141 | [Hasan Mahmud Rhidoy](https://github.com/rhidoyhasanmahmud) <sub>&#64;rhidoyhasanmahmud</sub> | **125** | 137 | <sub>Malaysia</sub> |
-| 142 | [Salman Ibne Eunus](https://github.com/SalmanEunus27) <sub>&#64;SalmanEunus27</sub> | **125** | 96 | <sub>Gombak, Selangor, Malaysia</sub> |
+| 138 | [Salman Ibne Eunus](https://github.com/SalmanEunus27) <sub>&#64;SalmanEunus27</sub> | **126** | 96 | <sub>Gombak, Selangor, Malaysia</sub> |
+| 139 | [Neko Prog](https://github.com/nekoprog) <sub>&#64;nekoprog</sub> | **126** | 84 | <sub>Mersing, Johor, Malaysia</sub> |
+| 140 | [Ema Fazillah Abu Bakar](https://github.com/emafazillah) <sub>&#64;emafazillah</sub> | **126** | 38 | <sub>Malaysia</sub> |
+| 141 | [Black Kaiser](https://github.com/khrnchn) <sub>&#64;khrnchn</sub> | **126** | 34 | <sub>Malaysia</sub> |
+| 142 | [Hasan Mahmud Rhidoy](https://github.com/rhidoyhasanmahmud) <sub>&#64;rhidoyhasanmahmud</sub> | **125** | 137 | <sub>Malaysia</sub> |
 | 143 | [Aizat Faiz](https://github.com/aizatto) <sub>&#64;aizatto</sub> | **124** | 141 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 144 | [AdaniKamal](https://github.com/AdaniKamal) <sub>&#64;AdaniKamal</sub> | **124** | 75 | <sub>Malaysia</sub> |
 | 145 | [Kai Michaelis](https://github.com/flanfly) <sub>&#64;flanfly</sub> | **124** | 72 | <sub>Kuala Lumpur, Malaysia</sub> |

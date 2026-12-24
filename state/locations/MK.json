@@ -6,9 +6,9 @@
 "terms": {"count":142,"fingerprint":"142:4b57df91"},
 "termIndex": 79,
 "specIndex": 0,
-"active": {"term":"Skopje","kind":"users","queue":[{"metric":[50000001,100000000],"created":null,"cursor":null,"page":1},{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T19:20:53.980Z","stats":{"splits":1}},
+"active": {"term":"Skopje","kind":"users","queue":[{"metric":[6250001,12500000],"created":null,"cursor":null,"page":1},{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T19:20:53.980Z","stats":{"splits":4,"leaves":3,"pages":3}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":302,"pages":272,"accounts":4702},
+"stats": {"requests":308,"pages":275,"accounts":4702},
 "updatedAt": "2026-12-23T19:20:53.980Z"
 }

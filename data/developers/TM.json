@@ -5,7 +5,7 @@
 "country": {"code":"TM","name":"Turkmenistan","slug":"turkmenistan"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":793,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":120,"terms":132,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":0,"candidates":793,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":123,"terms":132,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOCnc4rQ","login":"Kemalstudio","name":"Kemal Atayev","url":"https://github.com/Kemalstudio","avatarUrl":"https://avatars.githubusercontent.com/u/175585453?s=80&v=4","followers":251,"publicRepos":27,"location":"Turkmenistan / Ashgabat","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDQ6VXNlcjU3MTc1NDU2","login":"evgeniy-dammer","name":"Evgeniy Dammer","url":"https://github.com/evgeniy-dammer","avatarUrl":"https://avatars.githubusercontent.com/u/57175456?s=80&v=4","followers":161,"publicRepos":46,"location":"Ashgabat, Turkmenistan","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
@@ -801,8 +801,8 @@
   {"rank":792,"id":"U_kgDOCyuPGw","login":"yakynyol","name":"YakynYol","url":"https://github.com/yakynyol","avatarUrl":"https://avatars.githubusercontent.com/u/187404059?s=80&v=4","followers":0,"publicRepos":0,"location":"Ashgabat","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":793,"id":"MDQ6VXNlcjY4MTUxMDQx","login":"yazgeldi95","name":"Yazgeldi","url":"https://github.com/yazgeldi95","avatarUrl":"https://avatars.githubusercontent.com/u/68151041?s=80&v=4","followers":0,"publicRepos":0,"location":"Turkmenistan, Mary","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "f3c8f769ad287d54",
-"updatedAt": "2026-12-24T02:03:15.971Z",
+"contentHash": "0571d798a424d7af",
+"updatedAt": "2026-12-24T02:45:09.916Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-24T02:03:15.971Z"
+"generatedAt": "2026-12-24T02:45:09.916Z"
 }

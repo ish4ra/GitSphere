@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟢 552</sub></a> |
+| <a href="../republic-of-the-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/republic-of-the-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟢 553</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -101,24 +101,24 @@
 </tr>
 <tr>
 <td align="right">12</td>
-<td><a href="https://github.com/lingabo"><img src="https://avatars.githubusercontent.com/u/37625708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lingabo"><b>Lingabo Junior</b></a><br><sub>&#64;lingabo</sub></td>
-<td align="right"><b>46</b></td>
-<td align="right">19</td>
-<td><sub>Congo</sub></td>
-</tr>
-<tr>
-<td align="right">13</td>
 <td><a href="https://github.com/Johannos135"><img src="https://avatars.githubusercontent.com/u/106618336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Johannos135"><b>Johanne ESSIERE</b></a><br><sub>&#64;Johannos135</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">33</td>
 <td><sub>Brazzaville (CONGO)</sub></td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">13</td>
 <td><a href="https://github.com/DanKyungu"><img src="https://avatars.githubusercontent.com/u/33684517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DanKyungu"><b>Dan Kyungu</b></a><br><sub>&#64;DanKyungu</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">85</td>
 <td><sub>Democratic Republic Of Congo</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/lingabo"><img src="https://avatars.githubusercontent.com/u/37625708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lingabo"><b>Lingabo Junior</b></a><br><sub>&#64;lingabo</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">19</td>
+<td><sub>Congo</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
@@ -1670,7 +1670,7 @@
 | Congo | 159 | █████▎ | #1 <a href="https://github.com/chronoss09">&#64;chronoss09</a> |
 | Congo Brazzaville | 64 | ██▏ | #9 <a href="https://github.com/btr-ss">&#64;btr-ss</a> |
 | Pointe-Noire | 58 | █▉ | #16 <a href="https://github.com/louzolo123">&#64;louzolo123</a> |
-| Democratic Republic of Congo | 45 | █▌ | #14 <a href="https://github.com/DanKyungu">&#64;DanKyungu</a> |
+| Democratic Republic of Congo | 45 | █▌ | #13 <a href="https://github.com/DanKyungu">&#64;DanKyungu</a> |
 | Kinshasa | 32 | █ | #27 <a href="https://github.com/Kingcedloga">&#64;Kingcedloga</a> |
 | République du Congo | 16 | ▌ | #76 <a href="https://github.com/IMANA47">&#64;IMANA47</a> |
 | Goma | 15 | ▌ | #11 <a href="https://github.com/herilion">&#64;herilion</a> |

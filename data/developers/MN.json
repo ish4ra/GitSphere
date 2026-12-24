@@ -5,7 +5,7 @@
 "country": {"code":"MN","name":"Mongolia","slug":"mongolia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1943,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":60,"terms":152,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1943,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":63,"terms":152,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjkyNTcyMjc=","login":"tortuvshin","name":"Turtuvshin Byambaa","url":"https://github.com/tortuvshin","avatarUrl":"https://avatars.githubusercontent.com/u/9257227?s=80&v=4","followers":1659,"publicRepos":48,"location":"Mongolia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDQ6VXNlcjEyNzM4NzIx","login":"doljko","name":"Enkhbayar Doljinsuren","url":"https://github.com/doljko","avatarUrl":"https://avatars.githubusercontent.com/u/12738721?s=80&v=4","followers":507,"publicRepos":10,"location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjE3NTE0MzI4","login":"nautikk","name":"Nautikk","url":"https://github.com/nautikk","avatarUrl":"https://avatars.githubusercontent.com/u/17514328?s=80&v=4","followers":1,"publicRepos":1,"location":"Ulaanbaar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"MDQ6VXNlcjkwNTkxNTM4","login":"Nemekhochir","name":"Nemekhee","url":"https://github.com/Nemekhochir","avatarUrl":"https://avatars.githubusercontent.com/u/90591538?s=80&v=4","followers":1,"publicRepos":1,"location":"ulaanbaatar","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "a8189f0f94686e41",
-"updatedAt": "2026-12-24T02:03:15.971Z",
+"contentHash": "c06ffdedc59fed0f",
+"updatedAt": "2026-12-24T02:45:09.916Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-24T02:03:15.971Z"
+"generatedAt": "2026-12-24T02:45:09.916Z"
 }

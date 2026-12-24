@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/AjayiMike"><img src="https://avatars.githubusercontent.com/u/48073701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AjayiMike"><b>Ajayi Adekunle Michael</b></a><br><sub>&#64;AjayiMike</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">100</td>
 <td><sub>Abuja, Federal Capital Territory, Nigera</sub></td>
 </tr>

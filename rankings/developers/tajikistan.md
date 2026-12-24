@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 654</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 656</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -919,10 +919,10 @@
 | 277 | [Roman Grushenkov](https://github.com/romangrushenkov) <sub>&#64;romangrushenkov</sub> | **8** | 3 | <sub>Dushanbe</sub> |
 | 278 | [Umed Safarov](https://github.com/smuhriddin2006) <sub>&#64;smuhriddin2006</sub> | **8** | 2 | <sub>Dushanbe, Tajikistan</sub> |
 | 279 | [Tahmuras](https://github.com/abdurashidovtaha2) <sub>&#64;abdurashidovtaha2</sub> | **8** | 1 | <sub>Dushabe, Tajikistan</sub> |
-| 280 | [Amirjon Rakhimov](https://github.com/amirjonr) <sub>&#64;amirjonr</sub> | **8** | 0 | <sub>Dushanbe</sub> |
-| 281 | [Andrey Koval](https://github.com/AndreyBorisovichKoval) <sub>&#64;AndreyBorisovichKoval</sub> | **8** | 0 | <sub>Tajikistan, Dushabe</sub> |
-| 282 | [BehruzInomov](https://github.com/behruzinomov) <sub>&#64;behruzinomov</sub> | **8** | 0 | <sub>Khujand, Tajikistan</sub> |
-| 283 | [Akmalkhon Burhonov](https://github.com/burhonoff) <sub>&#64;burhonoff</sub> | **8** | 0 | <sub>Tajikistan</sub> |
+| 280 | [Akmalkhon Burhonov](https://github.com/burhonoff) <sub>&#64;burhonoff</sub> | **8** | 1 | <sub>Tajikistan</sub> |
+| 281 | [Amirjon Rakhimov](https://github.com/amirjonr) <sub>&#64;amirjonr</sub> | **8** | 0 | <sub>Dushanbe</sub> |
+| 282 | [Andrey Koval](https://github.com/AndreyBorisovichKoval) <sub>&#64;AndreyBorisovichKoval</sub> | **8** | 0 | <sub>Tajikistan, Dushabe</sub> |
+| 283 | [BehruzInomov](https://github.com/behruzinomov) <sub>&#64;behruzinomov</sub> | **8** | 0 | <sub>Khujand, Tajikistan</sub> |
 | 284 | [Ravshan Kendjaev](https://github.com/Ravshan7) <sub>&#64;Ravshan7</sub> | **8** | 0 | <sub>Dushanbe</sub> |
 | 285 | [Sulaymon Zafarov](https://github.com/ZSulaymon) <sub>&#64;ZSulaymon</sub> | **7** | 72 | <sub>Dushanbe</sub> |
 | 286 | [Murtazo Azimov](https://github.com/Murtazo031) <sub>&#64;Murtazo031</sub> | **7** | 48 | <sub>Tajikistan Dushanbe</sub> |

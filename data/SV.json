@@ -5,7 +5,7 @@
 "country": {"code":"SV","name":"El Salvador","slug":"el-salvador"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":119,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":138,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":66,"terms":71,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":119,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":138,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":69,"terms":71,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNzA2Njg4NA==","name":"pyspider","nameWithOwner":"binux/pyspider","url":"https://github.com/binux/pyspider","description":"A Powerful Spider(Web Crawler) System in Python.","stars":16733,"forks":3597,"primaryLanguage":"Python","license":{"spdxId":"Apache-2.0"},"createdAt":"2014-02-21T19:18:47Z","pushedAt":"2024-04-30T19:43:29Z","archived":true,"owner":{"login":"binux","name":"Roy Binux","type":"User","url":"https://github.com/binux","location":"San Jose, US","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNDk2ODgyOA==","name":"pgweb","nameWithOwner":"sosedoff/pgweb","url":"https://github.com/sosedoff/pgweb","description":"Cross-platform client for PostgreSQL databases","stars":9570,"forks":879,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2014-10-09T01:41:32Z","pushedAt":"2026-07-26T22:30:33Z","archived":false,"owner":{"login":"sosedoff","name":"Dan Sosedoff","type":"User","url":"https://github.com/sosedoff","location":"California, US","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkzMDE2ODU1Nw==","name":"AutoKeyboardScrollView","nameWithOwner":"honghaoz/AutoKeyboardScrollView","url":"https://github.com/honghaoz/AutoKeyboardScrollView","description":"AutoKeyboardScrollView is an UIScrollView subclass which makes showing and dismissing keyboard for UITextFields much easier. So called keyboard avoidance.","stars":122,"forks":19,"primaryLanguage":"Swift","license":{"spdxId":"MIT"},"createdAt":"2015-02-02T02:53:29Z","pushedAt":"2024-08-28T16:45:34Z","archived":false,"owner":{"login":"honghaoz","name":"Honghao","type":"User","url":"https://github.com/honghaoz","location":"California, US","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-20"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnk2MDk4ODg=","name":"form-input-nginx-module","nameWithOwner":"calio/form-input-nginx-module","url":"https://github.com/calio/form-input-nginx-module","description":"This is a nginx module that reads HTTP POST and PUT request body encoded in \"application/x-www-form-urlencoded\", and parse the arguments in request body into n…","stars":119,"forks":36,"primaryLanguage":"Perl","license":null,"createdAt":"2010-04-14T10:50:36Z","pushedAt":"2017-10-27T20:55:33Z","archived":false,"owner":{"login":"calio","name":"Jiale Zhi","type":"User","url":"https://github.com/calio","location":"San Francisco, US","attribution":{"confidence":"high","evidence":"place-with-subdivision"}},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "2b88d99552d7e3ec",
-"updatedAt": "2026-12-24T02:03:15.971Z",
+"contentHash": "4a659b67f5e7c354",
+"updatedAt": "2026-12-24T02:45:09.916Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-24T02:03:15.971Z"
+"generatedAt": "2026-12-24T02:45:09.916Z"
 }

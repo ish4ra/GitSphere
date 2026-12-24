@@ -827,31 +827,31 @@
 | 193 | [Jose Alexander Ríos Trespalacios](https://github.com/ijrios) <sub>&#64;ijrios</sub> | **134** | 55 | <sub>Medellín, CO</sub> |
 | 194 | [Johnny Villegas](https://github.com/jvillegasd) <sub>&#64;jvillegasd</sub> | **134** | 54 | <sub>Colombia</sub> |
 | 195 | [vahidnfc](https://github.com/vahidnfc33) <sub>&#64;vahidnfc33</sub> | **134** | 36 | <sub>meta</sub> |
-| 196 | [Jesus S](https://github.com/kur0bai) <sub>&#64;kur0bai</sub> | **134** | 21 | <sub>Colombia</sub> |
-| 197 | [Rafael Mercado](https://github.com/M1Lr05) <sub>&#64;M1Lr05</sub> | **134** | 4 | <sub>Valledupar, Colombia</sub> |
-| 198 | [Carlos Andres Bolaños R.A.](https://github.com/cabol) <sub>&#64;cabol</sub> | **133** | 48 | <sub>Colombia</sub> |
-| 199 | [Andrés Marino Álvarez Meza](https://github.com/amalvarezme) <sub>&#64;amalvarezme</sub> | **133** | 45 | <sub>Manizales, Caldas - Colombia</sub> |
-| 200 | [Oscar Muñoz](https://github.com/oscarmmi) <sub>&#64;oscarmmi</sub> | **132** | 180 | <sub>Colombia</sub> |
-| 201 | [Julian Amaya](https://github.com/julian-amaya) <sub>&#64;julian-amaya</sub> | **132** | 16 | <sub>Bogotá, Colombia</sub> |
-| 202 | [Oscar Cortez](https://github.com/oscarmcm) <sub>&#64;oscarmcm</sub> | **131** | 38 | <sub>Bogotá, Colombia</sub> |
+| 196 | [Rafael Mercado](https://github.com/M1Lr05) <sub>&#64;M1Lr05</sub> | **134** | 4 | <sub>Valledupar, Colombia</sub> |
+| 197 | [Carlos Andres Bolaños R.A.](https://github.com/cabol) <sub>&#64;cabol</sub> | **133** | 48 | <sub>Colombia</sub> |
+| 198 | [Andrés Marino Álvarez Meza](https://github.com/amalvarezme) <sub>&#64;amalvarezme</sub> | **133** | 45 | <sub>Manizales, Caldas - Colombia</sub> |
+| 199 | [Oscar Muñoz](https://github.com/oscarmmi) <sub>&#64;oscarmmi</sub> | **132** | 180 | <sub>Colombia</sub> |
+| 200 | [Julian Amaya](https://github.com/julian-amaya) <sub>&#64;julian-amaya</sub> | **132** | 16 | <sub>Bogotá, Colombia</sub> |
+| 201 | [Oscar Cortez](https://github.com/oscarmcm) <sub>&#64;oscarmcm</sub> | **131** | 38 | <sub>Bogotá, Colombia</sub> |
+| 202 | [Jesus S](https://github.com/kur0bai) <sub>&#64;kur0bai</sub> | **131** | 21 | <sub>Colombia</sub> |
 | 203 | [Amro Mousa](https://github.com/amro) <sub>&#64;amro</sub> | **131** | 17 | <sub>ATL</sub> |
 | 204 | [Ricardo Lanziano](https://github.com/arpunk) <sub>&#64;arpunk</sub> | **129** | 74 | <sub>Colombia</sub> |
 | 205 | [César Daniel Meneses Guevara](https://github.com/cedaniel200) <sub>&#64;cedaniel200</sub> | **129** | 48 | <sub>Colombia</sub> |
 | 206 | [Daniel Gomez](https://github.com/danielgomezrico) <sub>&#64;danielgomezrico</sub> | **128** | 203 | <sub>Medellin, Colombia</sub> |
 | 207 | [4SoftwareDevelopers](https://github.com/4SoftwareDevelopers) <sub>&#64;4SoftwareDevelopers</sub> | **128** | 54 | <sub>Colombia</sub> |
 | 208 | [Arley Garzon](https://github.com/xrl3y) <sub>&#64;xrl3y</sub> | **128** | 18 | <sub>Bogota D.C.</sub> |
-| 209 | [David Cuadrado](https://github.com/dcu) <sub>&#64;dcu</sub> | **127** | 107 | <sub>Bogota, Colombia</sub> |
-| 210 | [KingDarBoja](https://github.com/KingDarBoja) <sub>&#64;KingDarBoja</sub> | **127** | 86 | <sub>Colombia</sub> |
-| 211 | [Hernando Abella](https://github.com/hernandoabella) <sub>&#64;hernandoabella</sub> | **127** | 62 | <sub>Santa Marta, Colombia</sub> |
-| 212 | [Jamlfy](https://github.com/jamlfy) <sub>&#64;jamlfy</sub> | **127** | 56 | <sub>Colombia</sub> |
-| 213 | [Pablo Vallejo-Medina](https://github.com/pableres) <sub>&#64;pableres</sub> | **127** | 32 | <sub>Colombia</sub> |
-| 214 | [Gustavo](https://github.com/gsalgadotoledo) <sub>&#64;gsalgadotoledo</sub> | **127** | 10 | <sub>Medellín, Colombia</sub> |
-| 215 | [Fabio Lex Castro](https://github.com/fabiolexcastro) <sub>&#64;fabiolexcastro</sub> | **126** | 194 | <sub>Cali - Valle</sub> |
-| 216 | [Juan](https://github.com/pacgrafica) <sub>&#64;pacgrafica</sub> | **126** | 190 | <sub>Bogotá</sub> |
-| 217 | [Antonio Pagano](https://github.com/paganotoni) <sub>&#64;paganotoni</sub> | **126** | 118 | <sub>Barranquilla / Colombia</sub> |
+| 209 | [KingDarBoja](https://github.com/KingDarBoja) <sub>&#64;KingDarBoja</sub> | **127** | 87 | <sub>Colombia</sub> |
+| 210 | [Hernando Abella](https://github.com/hernandoabella) <sub>&#64;hernandoabella</sub> | **127** | 62 | <sub>Santa Marta, Colombia</sub> |
+| 211 | [Jamlfy](https://github.com/jamlfy) <sub>&#64;jamlfy</sub> | **127** | 56 | <sub>Colombia</sub> |
+| 212 | [Pablo Vallejo-Medina](https://github.com/pableres) <sub>&#64;pableres</sub> | **127** | 32 | <sub>Colombia</sub> |
+| 213 | [Gustavo](https://github.com/gsalgadotoledo) <sub>&#64;gsalgadotoledo</sub> | **127** | 10 | <sub>Medellín, Colombia</sub> |
+| 214 | [Fabio Lex Castro](https://github.com/fabiolexcastro) <sub>&#64;fabiolexcastro</sub> | **126** | 194 | <sub>Cali - Valle</sub> |
+| 215 | [Juan](https://github.com/pacgrafica) <sub>&#64;pacgrafica</sub> | **126** | 190 | <sub>Bogotá</sub> |
+| 216 | [Antonio Pagano](https://github.com/paganotoni) <sub>&#64;paganotoni</sub> | **126** | 118 | <sub>Barranquilla / Colombia</sub> |
+| 217 | [David Cuadrado](https://github.com/dcu) <sub>&#64;dcu</sub> | **126** | 107 | <sub>Bogota, Colombia</sub> |
 | 218 | [Yeison Daza](https://github.com/yeion7) <sub>&#64;yeion7</sub> | **126** | 88 | <sub>Bogota, Colombia</sub> |
-| 219 | [Shara García Betancur](https://github.com/SharaGB) <sub>&#64;SharaGB</sub> | **126** | 40 | <sub>Medellín, Colombia</sub> |
-| 220 | [Luis Toscano](https://github.com/talcual) <sub>&#64;talcual</sub> | **125** | 109 | <sub>Barranquilla, Colombia</sub> |
+| 219 | [Luis Toscano](https://github.com/talcual) <sub>&#64;talcual</sub> | **125** | 109 | <sub>Barranquilla, Colombia</sub> |
+| 220 | [Shara García Betancur](https://github.com/SharaGB) <sub>&#64;SharaGB</sub> | **124** | 40 | <sub>Medellín, Colombia</sub> |
 | 221 | [Yan Carlos Guerra](https://github.com/YANCARLOSOFICIAL) <sub>&#64;YANCARLOSOFICIAL</sub> | **124** | 24 | <sub>Colombia</sub> |
 | 222 | [Heidi](https://github.com/heidir27) <sub>&#64;heidir27</sub> | **124** | 4 | <sub>Bogotá</sub> |
 | 223 | [Fabian Gutierrez](https://github.com/fega) <sub>&#64;fega</sub> | **123** | 81 | <sub>Colombia</sub> |

@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/yvan-ngoahitsi"><img src="https://avatars.githubusercontent.com/u/45407023?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yvan-ngoahitsi"><b>Yvan A. Ngoahitsi</b></a><br><sub>&#64;yvan-ngoahitsi</sub></td>
-<td align="right"><b>128</b></td>
+<td align="right"><b>126</b></td>
 <td align="right">38</td>
 <td><sub>Gabon</sub></td>
 </tr>

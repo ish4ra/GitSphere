@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/Neo23x0"><img src="https://avatars.githubusercontent.com/u/2851492?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Neo23x0"><b>Florian Roth</b></a><br><sub>&#64;Neo23x0</sub></td>
-<td align="right"><b>6,407</b></td>
+<td align="right"><b>6,403</b></td>
 <td align="right">157</td>
 <td><sub>Frankfurt, Germany</sub></td>
 </tr>
@@ -291,7 +291,7 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/Leonxlnx"><img src="https://avatars.githubusercontent.com/u/219127460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Leonxlnx"><b>Leon Lin</b></a><br><sub>&#64;Leonxlnx</sub></td>
-<td align="right"><b>4,182</b></td>
+<td align="right"><b>4,192</b></td>
 <td align="right">102</td>
 <td><sub>Munich</sub></td>
 </tr>
@@ -901,8 +901,8 @@
 | 259 | [Oghenemano Omogha](https://github.com/omoghaoghenemano) <sub>&#64;omoghaoghenemano</sub> | **1,002** | 38 | <sub>Germany</sub> |
 | 260 | [Georg Brandl](https://github.com/birkenfeld) <sub>&#64;birkenfeld</sub> | **999** | 169 | <sub>München</sub> |
 | 261 | [Jakhongir](https://github.com/rahmonov) <sub>&#64;rahmonov</sub> | **998** | 49 | <sub>Berlin, Germany</sub> |
-| 262 | [Ben](https://github.com/Ben-Scr) <sub>&#64;Ben-Scr</sub> | **997** | 72 | <sub>Germany</sub> |
-| 263 | [Gurupreet Singh](https://github.com/Gurupreet) <sub>&#64;Gurupreet</sub> | **997** | 24 | <sub>Munich, Germany</sub> |
+| 262 | [Gurupreet Singh](https://github.com/Gurupreet) <sub>&#64;Gurupreet</sub> | **998** | 24 | <sub>Munich, Germany</sub> |
+| 263 | [Ben](https://github.com/Ben-Scr) <sub>&#64;Ben-Scr</sub> | **997** | 72 | <sub>Germany</sub> |
 | 264 | [Felix Kling](https://github.com/fkling) <sub>&#64;fkling</sub> | **988** | 52 | <sub>Germany</sub> |
 | 265 | [Javier Bórquez](https://github.com/javierbyte) <sub>&#64;javierbyte</sub> | **986** | 52 | <sub>Berlin, Germany</sub> |
 | 266 | [Martin Vogel](https://github.com/DeusData) <sub>&#64;DeusData</sub> | **986** | 22 | <sub>Berlin</sub> |
@@ -1089,9 +1089,9 @@
 | 447 | [&#64;Rustam-Z](https://github.com/Rustam-Z) <sub>&#64;Rustam-Z</sub> | **673** | 33 | <sub>Munich 🇩🇪</sub> |
 | 448 | [Matthias Nehlsen](https://github.com/matthiasn) <sub>&#64;matthiasn</sub> | **669** | 133 | <sub>Hamburg &amp; Berlin, Germany</sub> |
 | 449 | [Franz Liedke](https://github.com/franzliedke) <sub>&#64;franzliedke</sub> | **669** | 87 | <sub>Germany</sub> |
-| 450 | [Niklas Fiekas](https://github.com/niklasf) <sub>&#64;niklasf</sub> | **668** | 255 | <sub>Germany</sub> |
-| 451 | [Arman Malekzadeh](https://github.com/arm-on) <sub>&#64;arm-on</sub> | **668** | 19 | <sub>Germany</sub> |
-| 452 | [Raimund Hocke](https://github.com/RaiMan) <sub>&#64;RaiMan</sub> | **668** | 3 | <sub>Germany</sub> |
+| 450 | [Arman Malekzadeh](https://github.com/arm-on) <sub>&#64;arm-on</sub> | **668** | 19 | <sub>Germany</sub> |
+| 451 | [Raimund Hocke](https://github.com/RaiMan) <sub>&#64;RaiMan</sub> | **668** | 3 | <sub>Germany</sub> |
+| 452 | [Niklas Fiekas](https://github.com/niklasf) <sub>&#64;niklasf</sub> | **667** | 255 | <sub>Germany</sub> |
 | 453 | [andig](https://github.com/andig) <sub>&#64;andig</sub> | **666** | 183 | <sub>Germany</sub> |
 | 454 | [Sebastian](https://github.com/stealth) <sub>&#64;stealth</sub> | **665** | 42 | <sub>Germany</sub> |
 | 455 | [Manuel Kießling](https://github.com/manuelkiessling) <sub>&#64;manuelkiessling</sub> | **664** | 91 | <sub>Meerbusch, Germany</sub> |
