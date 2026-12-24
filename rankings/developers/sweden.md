@@ -817,19 +817,19 @@
 | 183 | [Isabella Gross Alström](https://github.com/isabellaalstrom) <sub>&#64;isabellaalstrom</sub> | **411** | 12 | <sub>Stockholm, Sweden</sub> |
 | 184 | [Daniel Mårtensson](https://github.com/DanielMartensson) <sub>&#64;DanielMartensson</sub> | **407** | 53 | <sub>Sweden</sub> |
 | 185 | [Alex Usbergo](https://github.com/alexdrone) <sub>&#64;alexdrone</sub> | **406** | 37 | <sub>Stockholm, Sweden</sub> |
-| 186 | [Max Emil Yoon Blomstervall](https://github.com/fulsomenko) <sub>&#64;fulsomenko</sub> | **400** | 21 | <sub>Stockholm, Sweden</sub> |
-| 187 | [Zajfan](https://github.com/Zajfan) <sub>&#64;Zajfan</sub> | **398** | 43 | <sub>Sweden</sub> |
+| 186 | [Max Emil Yoon Blomstervall](https://github.com/fulsomenko) <sub>&#64;fulsomenko</sub> | **401** | 21 | <sub>Stockholm, Sweden</sub> |
+| 187 | [Zajfan](https://github.com/Zajfan) <sub>&#64;Zajfan</sub> | **397** | 43 | <sub>Sweden</sub> |
 | 188 | [Per Gantelius](https://github.com/perarnia) <sub>&#64;perarnia</sub> | **397** | 14 | <sub>Stockholm, Sweden</sub> |
 | 189 | [Sebastian Karlsson (ianertson)](https://github.com/sebbekarlsson) <sub>&#64;sebbekarlsson</sub> | **392** | 483 | <sub>Sweden, Stockholm</sub> |
-| 190 | [Jiaxun Wei](https://github.com/LeuisKen) <sub>&#64;LeuisKen</sub> | **391** | 44 | <sub>Stockholm, Sweden</sub> |
+| 190 | [Jiaxun Wei](https://github.com/LeuisKen) <sub>&#64;LeuisKen</sub> | **392** | 44 | <sub>Stockholm, Sweden</sub> |
 | 191 | [Rhys Arkins](https://github.com/rarkins) <sub>&#64;rarkins</sub> | **391** | 6 | <sub>Stockholm, Sweden</sub> |
 | 192 | [Fredrik Ehnbom](https://github.com/quarnster) <sub>&#64;quarnster</sub> | **389** | 72 | <sub>Stockholm, Sweden</sub> |
 | 193 | [Alexander Zobnin](https://github.com/alexanderzobnin) <sub>&#64;alexanderzobnin</sub> | **389** | 30 | <sub>Sweden</sub> |
 | 194 | [Erik Moqvist](https://github.com/eerimoq) <sub>&#64;eerimoq</sub> | **380** | 169 | <sub>Linköping, Sweden</sub> |
 | 195 | [Ivar Grimstad](https://github.com/ivargrimstad) <sub>&#64;ivargrimstad</sub> | **380** | 160 | <sub>Malmö, Sweden</sub> |
 | 196 | [Paulo Ragonha](https://github.com/pirelenito) <sub>&#64;pirelenito</sub> | **380** | 80 | <sub>Stockholm</sub> |
-| 197 | [adisbladis](https://github.com/adisbladis) <sub>&#64;adisbladis</sub> | **374** | 158 | <sub>Stockholm, Sweden</sub> |
-| 198 | [Martin Monperrus](https://github.com/monperrus) <sub>&#64;monperrus</sub> | **373** | 572 | <sub>Stockholm, Sweden</sub> |
+| 197 | [Martin Monperrus](https://github.com/monperrus) <sub>&#64;monperrus</sub> | **374** | 576 | <sub>Stockholm, Sweden</sub> |
+| 198 | [adisbladis](https://github.com/adisbladis) <sub>&#64;adisbladis</sub> | **374** | 158 | <sub>Stockholm, Sweden</sub> |
 | 199 | [Nikolay Oskolkov](https://github.com/NikolayOskolkov) <sub>&#64;NikolayOskolkov</sub> | **373** | 62 | <sub>Lund, Sweden</sub> |
 | 200 | [Philpax](https://github.com/philpax) <sub>&#64;philpax</sub> | **371** | 209 | <sub>Stockholm, Sweden</sub> |
 | 201 | [Mostafa Moradian](https://github.com/mostafa) <sub>&#64;mostafa</sub> | **369** | 92 | <sub>Stockholm, Sweden</sub> |
@@ -854,7 +854,7 @@
 | 220 | [Andreas Söderlund](https://github.com/ciscoheat) <sub>&#64;ciscoheat</sub> | **346** | 126 | <sub>Sweden</sub> |
 | 221 | [Robin](https://github.com/mewmew) <sub>&#64;mewmew</sub> | **344** | 59 | <sub>Sweden</sub> |
 | 222 | [Fredrik Bagge Carlson](https://github.com/baggepinnen) <sub>&#64;baggepinnen</sub> | **341** | 207 | <sub>Lund, Sweden</sub> |
-| 223 | [Arda Cetinkaya](https://github.com/ardacetinkaya) <sub>&#64;ardacetinkaya</sub> | **338** | 105 | <sub>Stockholm, Sweden</sub> |
+| 223 | [Arda Cetinkaya](https://github.com/ardacetinkaya) <sub>&#64;ardacetinkaya</sub> | **338** | 106 | <sub>Stockholm, Sweden</sub> |
 | 224 | [astrit](https://github.com/astrit) <sub>&#64;astrit</sub> | **338** | 89 | <sub>Stockholm, Sweden</sub> |
 | 225 | [Marina Sundström](https://github.com/marinasundstrom) <sub>&#64;marinasundstrom</sub> | **337** | 83 | <sub>Malmö, Sweden</sub> |
 | 226 | [David Fahlander](https://github.com/dfahlander) <sub>&#64;dfahlander</sub> | **335** | 68 | <sub>Stockholm</sub> |

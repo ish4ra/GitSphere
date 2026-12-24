@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 944</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -129,17 +129,17 @@
 </tr>
 <tr>
 <td align="right">16</td>
+<td><a href="https://github.com/Martinsos"><img src="https://avatars.githubusercontent.com/u/1536647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Martinsos"><b>Martin Šošić</b></a><br><sub>&#64;Martinsos</sub></td>
+<td align="right"><b>407</b></td>
+<td align="right">90</td>
+<td><sub>Croatia</sub></td>
+</tr>
+<tr>
+<td align="right">17</td>
 <td><a href="https://github.com/loboris"><img src="https://avatars.githubusercontent.com/u/6280349?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/loboris"><b>Boris Lovosevic</b></a><br><sub>&#64;loboris</sub></td>
 <td align="right"><b>406</b></td>
 <td align="right">111</td>
 <td><sub>Zagreb, Croatia</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
-<td><a href="https://github.com/Martinsos"><img src="https://avatars.githubusercontent.com/u/1536647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Martinsos"><b>Martin Šošić</b></a><br><sub>&#64;Martinsos</sub></td>
-<td align="right"><b>406</b></td>
-<td align="right">89</td>
-<td><sub>Croatia</sub></td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -829,13 +829,13 @@
 | 195 | [Marko Petrlić](https://github.com/markopoloparadox) <sub>&#64;markopoloparadox</sub> | **50** | 28 | <sub>Croatia</sub> |
 | 196 | [Tomislav Filipcic](https://github.com/tomislav) <sub>&#64;tomislav</sub> | **50** | 12 | <sub>Croatia</sub> |
 | 197 | [Ivica Batinić](https://github.com/isBatak) <sub>&#64;isBatak</sub> | **49** | 93 | <sub>Croatia</sub> |
-| 198 | [Luka Perkov](https://github.com/lperkov) <sub>&#64;lperkov</sub> | **49** | 42 | <sub>Croatia</sub> |
-| 199 | [Udovicic](https://github.com/udovicic) <sub>&#64;udovicic</sub> | **49** | 31 | <sub>Croatia</sub> |
-| 200 | [Brando Koch](https://github.com/brandokoch) <sub>&#64;brandokoch</sub> | **49** | 15 | <sub>Croatia</sub> |
-| 201 | [Matija Stepanic](https://github.com/stepanic) <sub>&#64;stepanic</sub> | **48** | 122 | <sub>Zagreb, Croatia</sub> |
-| 202 | [David Abram](https://github.com/davidabram) <sub>&#64;davidabram</sub> | **48** | 97 | <sub>Croatia</sub> |
-| 203 | [Bero](https://github.com/bgrgicak) <sub>&#64;bgrgicak</sub> | **48** | 78 | <sub>Croatia</sub> |
-| 204 | [Ivo Kovačević](https://github.com/ikovac) <sub>&#64;ikovac</sub> | **48** | 61 | <sub>Split, Croatia</sub> |
+| 198 | [Udovicic](https://github.com/udovicic) <sub>&#64;udovicic</sub> | **49** | 31 | <sub>Croatia</sub> |
+| 199 | [Brando Koch](https://github.com/brandokoch) <sub>&#64;brandokoch</sub> | **49** | 15 | <sub>Croatia</sub> |
+| 200 | [Matija Stepanic](https://github.com/stepanic) <sub>&#64;stepanic</sub> | **48** | 122 | <sub>Zagreb, Croatia</sub> |
+| 201 | [David Abram](https://github.com/davidabram) <sub>&#64;davidabram</sub> | **48** | 97 | <sub>Croatia</sub> |
+| 202 | [Bero](https://github.com/bgrgicak) <sub>&#64;bgrgicak</sub> | **48** | 78 | <sub>Croatia</sub> |
+| 203 | [Ivo Kovačević](https://github.com/ikovac) <sub>&#64;ikovac</sub> | **48** | 61 | <sub>Split, Croatia</sub> |
+| 204 | [Luka Perkov](https://github.com/lperkov) <sub>&#64;lperkov</sub> | **48** | 42 | <sub>Croatia</sub> |
 | 205 | [Marko Devcic](https://github.com/deva666) <sub>&#64;deva666</sub> | **48** | 23 | <sub>Croatia</sub> |
 | 206 | [Silvio Simunic](https://github.com/ssimunic) <sub>&#64;ssimunic</sub> | **48** | 20 | <sub>Croatia</sub> |
 | 207 | [prasimix](https://github.com/prasimix) <sub>&#64;prasimix</sub> | **48** | 7 | <sub>Croatia</sub> |
@@ -916,7 +916,7 @@
 | 274 | [Igor Rinkovec](https://github.com/TheWildHorse) <sub>&#64;TheWildHorse</sub> | **35** | 52 | <sub>Croatia</sub> |
 | 275 | [Susko3](https://github.com/Susko3) <sub>&#64;Susko3</sub> | **35** | 48 | <sub>Croatia</sub> |
 | 276 | [Luka Blašković](https://github.com/lukablaskovic) <sub>&#64;lukablaskovic</sub> | **35** | 44 | <sub>Pula, Croatia</sub> |
-| 277 | [Andrii Zyniuk](https://github.com/andrijzyn) <sub>&#64;andrijzyn</sub> | **35** | 42 | <sub>Zagreb, Croatia</sub> |
+| 277 | [Andrii Zyniuk](https://github.com/andrijzyn) <sub>&#64;andrijzyn</sub> | **35** | 43 | <sub>Zagreb, Croatia</sub> |
 | 278 | [Stipe Kotarac](https://github.com/kotarac) <sub>&#64;kotarac</sub> | **35** | 34 | <sub>Split, Croatia</sub> |
 | 279 | [Dino Pačandi](https://github.com/Dinonard) <sub>&#64;Dinonard</sub> | **35** | 27 | <sub>Croatia</sub> |
 | 280 | [Jurica Cerovec](https://github.com/Cerovec) <sub>&#64;Cerovec</sub> | **35** | 19 | <sub>Zagreb, Croatia</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,245 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,238 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 2 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

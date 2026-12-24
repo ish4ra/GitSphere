@@ -81,29 +81,29 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/auvents-brave"><img src="https://avatars.githubusercontent.com/u/148355601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/auvents-brave"><b>Stéphane</b></a><br><sub>&#64;auvents-brave · 1 followers</sub></td>
-<td align="right"><b>283</b></td>
-<td align="right">203</td>
-<td align="right">74</td>
+<td align="right"><b>287</b></td>
+<td align="right">205</td>
+<td align="right">76</td>
 <td align="right">0</td>
 <td align="right">1</td>
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/AlexRLG98"><img src="https://avatars.githubusercontent.com/u/58009061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexRLG98"><b>Alex&#95;RLG</b></a><br><sub>&#64;AlexRLG98 · 1 followers</sub></td>
-<td align="right"><b>199</b></td>
-<td align="right">171</td>
-<td align="right">24</td>
-<td align="right">1</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">9</td>
 <td><a href="https://github.com/vjandrea"><img src="https://avatars.githubusercontent.com/u/1639757?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vjandrea"><b>Andrea Bergamasco</b></a><br><sub>&#64;vjandrea · 39 followers</sub></td>
 <td align="right"><b>183</b></td>
 <td align="right">54</td>
 <td align="right">47</td>
 <td align="right">12</td>
 <td align="right">22</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><a href="https://github.com/AlexRLG98"><img src="https://avatars.githubusercontent.com/u/58009061?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlexRLG98"><b>Alex&#95;RLG</b></a><br><sub>&#64;AlexRLG98 · 1 followers</sub></td>
+<td align="right"><b>178</b></td>
+<td align="right">151</td>
+<td align="right">24</td>
+<td align="right">1</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -993,10 +993,10 @@
 | 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **255** | #4 |
 | 🥉 | [𝐀𝐱𝐞𝐥𝐥𝐞 💫](https://github.com/MissAxelle) <sub>&#64;MissAxelle</sub> | **249** | #6 |
 | 4 | [Takotsubo](https://github.com/cocotsubo) <sub>&#64;cocotsubo</sub> | **88** | #12 |
-| 5 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **74** | #7 |
-| 6 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **47** | #9 |
+| 5 | [Stéphane](https://github.com/auvents-brave) <sub>&#64;auvents-brave</sub> | **76** | #7 |
+| 6 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **47** | #8 |
 | 7 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **30** | #5 |
-| 8 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **24** | #8 |
+| 8 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **24** | #9 |
 | 9 | [PierTho](https://github.com/PierreThoumsin) <sub>&#64;PierreThoumsin</sub> | **19** | #29 |
 | 10 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **18** | #11 |
 
@@ -1007,12 +1007,12 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **12** | #9 |
+| 🥇 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **12** | #8 |
 | 🥈 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **10** | #4 |
 | 🥉 | [mortii](https://github.com/mortii) <sub>&#64;mortii</sub> | **3** | #31 |
 | 4 | [HedgeQuant𝕏](https://github.com/HedgeQuantX) <sub>&#64;HedgeQuantX</sub> | **2** | #32 |
 | 5 | [Aleksandr Vallejo-Sánchez](https://github.com/alekzandev) <sub>&#64;alekzandev</sub> | **2** | #76 |
-| 6 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **1** | #8 |
+| 6 | [Alex&#95;RLG](https://github.com/AlexRLG98) <sub>&#64;AlexRLG98</sub> | **1** | #9 |
 | 7 | [ProbablyRadi](https://github.com/ProbablyRadi) <sub>&#64;ProbablyRadi</sub> | **1** | #11 |
 | 8 | [stepandinamoo](https://github.com/stepandinamoo) <sub>&#64;stepandinamoo</sub> | **1** | #33 |
 | 9 | [A Literal Pastry](https://github.com/5TXdYWK) <sub>&#64;5TXdYWK</sub> | **1** | #40 |
@@ -1027,7 +1027,7 @@
 | 🥇 | [LovelessCodes](https://github.com/LovelessCodes) <sub>&#64;LovelessCodes</sub> | **48** | #4 |
 | 🥈 | [Laurent Curau](https://github.com/laurentqro) <sub>&#64;laurentqro</sub> | **28** | #5 |
 | 🥉 | [Brokecdx-](https://github.com/Brokecdx) <sub>&#64;Brokecdx</sub> | **26** | #41 |
-| 4 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **22** | #9 |
+| 4 | [Andrea Bergamasco](https://github.com/vjandrea) <sub>&#64;vjandrea</sub> | **22** | #8 |
 | 5 | [Constantine](https://github.com/co-stig) <sub>&#64;co-stig</sub> | **15** | #10 |
 | 6 | [Christopher Mindus](https://github.com/minduch) <sub>&#64;minduch</sub> | **13** | #63 |
 | 7 | [Matteo De Venuto](https://github.com/matteodevenuto) <sub>&#64;matteodevenuto</sub> | **9** | #19 |

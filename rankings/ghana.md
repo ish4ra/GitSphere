@@ -298,7 +298,7 @@
 <tr>
 <td align="right">40</td>
 <td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/cutlass"><b>1mrnewton/cutlass</b></a><br><sub>A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent a…</sub></td>
-<td align="right"><b>117</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">23</td>
 <td>Rust</td>
 </tr>
@@ -738,7 +738,7 @@
 | PHP | 11 | █████▉ | 1.5k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
 | No language detected | 8 | ████▎ | 892 | #13 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Python | 7 | ███▊ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
-| Rust | 7 | ███▊ | 1.1k | #14 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
+| Rust | 7 | ███▊ | 1.2k | #14 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
 | Java | 7 | ███▊ | 828 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
 | CSS | 4 | ██▏ | 244 | #48 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | C++ | 3 | █▋ | 395 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |

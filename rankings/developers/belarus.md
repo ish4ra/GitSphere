@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 724</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 726</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -820,13 +820,13 @@
 | 186 | [Maxim](https://github.com/KalinkinFiz) <sub>&#64;KalinkinFiz</sub> | **31** | 61 | <sub>Minsk, Belarus</sub> |
 | 187 | [Konstantsin Betenya](https://github.com/kostyabet) <sub>&#64;kostyabet</sub> | **31** | 31 | <sub>Belarus</sub> |
 | 188 | [Viktoria Dragun](https://github.com/aliceinapple) <sub>&#64;aliceinapple</sub> | **31** | 17 | <sub>Minsk, Belarus</sub> |
-| 189 | [егор двач](https://github.com/neverlane) <sub>&#64;neverlane</sub> | **30** | 43 | <sub>Belarus</sub> |
-| 190 | [Dzmitry Charnukha](https://github.com/lambotik) <sub>&#64;lambotik</sub> | **30** | 39 | <sub>Belarus/Minsk</sub> |
-| 191 | [d1st4r](https://github.com/d1st4r) <sub>&#64;d1st4r</sub> | **30** | 7 | <sub>Belarus</sub> |
-| 192 | [Polina Zadruzhnaya](https://github.com/Polinezia1511) <sub>&#64;Polinezia1511</sub> | **30** | 7 | <sub>Minsk, Belarus</sub> |
-| 193 | [Alexander Belov](https://github.com/AlexBelov) <sub>&#64;AlexBelov</sub> | **29** | 68 | <sub>Belarus, Minsk</sub> |
-| 194 | [Konstantin Tomashevich](https://github.com/KonstantinTomashevich) <sub>&#64;KonstantinTomashevich</sub> | **29** | 46 | <sub>Belarus, Minsk</sub> |
-| 195 | [Yan Takushevich](https://github.com/yantakus) <sub>&#64;yantakus</sub> | **29** | 46 | <sub>Minsk, Belarus</sub> |
+| 189 | [Dzmitry Charnukha](https://github.com/lambotik) <sub>&#64;lambotik</sub> | **30** | 39 | <sub>Belarus/Minsk</sub> |
+| 190 | [d1st4r](https://github.com/d1st4r) <sub>&#64;d1st4r</sub> | **30** | 7 | <sub>Belarus</sub> |
+| 191 | [Polina Zadruzhnaya](https://github.com/Polinezia1511) <sub>&#64;Polinezia1511</sub> | **30** | 7 | <sub>Minsk, Belarus</sub> |
+| 192 | [Alexander Belov](https://github.com/AlexBelov) <sub>&#64;AlexBelov</sub> | **29** | 68 | <sub>Belarus, Minsk</sub> |
+| 193 | [Konstantin Tomashevich](https://github.com/KonstantinTomashevich) <sub>&#64;KonstantinTomashevich</sub> | **29** | 46 | <sub>Belarus, Minsk</sub> |
+| 194 | [Yan Takushevich](https://github.com/yantakus) <sub>&#64;yantakus</sub> | **29** | 46 | <sub>Minsk, Belarus</sub> |
+| 195 | [егор двач](https://github.com/neverlane) <sub>&#64;neverlane</sub> | **29** | 45 | <sub>Belarus</sub> |
 | 196 | [Maksim Stashkevich](https://github.com/MakStashkevich) <sub>&#64;MakStashkevich</sub> | **29** | 22 | <sub>Belarus, Minsk</sub> |
 | 197 | [Sergey](https://github.com/hardzeichyksiarhei) <sub>&#64;hardzeichyksiarhei</sub> | **28** | 60 | <sub>Minsk, Belarus</sub> |
 | 198 | [Ivan Kapeykin](https://github.com/ikapeykin) <sub>&#64;ikapeykin</sub> | **28** | 21 | <sub>Minsk, Belarus</sub> |
@@ -1092,7 +1092,7 @@
 | 450 | [Antoni](https://github.com/microwin7) <sub>&#64;microwin7</sub> | **15** | 66 | <sub>Belarus</sub> |
 | 451 | [Mikalai](https://github.com/burymm) <sub>&#64;burymm</sub> | **15** | 60 | <sub>Minsk, Belarus</sub> |
 | 452 | [daniilsergx](https://github.com/DaniilSerga) <sub>&#64;DaniilSerga</sub> | **15** | 56 | <sub>Pinsk, Belarus</sub> |
-| 453 | [Stanislav Kozachenko](https://github.com/StanislavKozachenko) <sub>&#64;StanislavKozachenko</sub> | **15** | 47 | <sub>Minsk, Belarus</sub> |
+| 453 | [Stanislav Kozachenko](https://github.com/StanislavKozachenko) <sub>&#64;StanislavKozachenko</sub> | **15** | 46 | <sub>Minsk, Belarus</sub> |
 | 454 | [Alexander Chernoshej](https://github.com/blackneck) <sub>&#64;blackneck</sub> | **15** | 45 | <sub>Belarus</sub> |
 | 455 | [Yury](https://github.com/begemotv2718) <sub>&#64;begemotv2718</sub> | **15** | 41 | <sub>Minsk, Belarus</sub> |
 | 456 | [Nazaruk-D](https://github.com/Nazaruk-D) <sub>&#64;Nazaruk-D</sub> | **15** | 41 | <sub>Minsk, Belarus</sub> |

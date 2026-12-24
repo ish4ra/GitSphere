@@ -881,16 +881,16 @@
 </tr>
 <tr>
 <td align="right">96</td>
-<td><a href="https://github.com/Lemayzeur"><img src="https://avatars.githubusercontent.com/u/16821387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lemayzeur"><b>Lub Lorry Lamysère</b></a><br><sub>&#64;Lemayzeur · 55 followers</sub></td>
-<td align="right"><b>31</b></td>
-<td align="right">28</td>
+<td><a href="https://github.com/BernadoDavid-Tech"><img src="https://avatars.githubusercontent.com/u/343196345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BernadoDavid-Tech"><b>David Bernado</b></a><br><sub>&#64;BernadoDavid-Tech · 0 followers</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">29</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">97</td>
-<td><a href="https://github.com/BernadoDavid-Tech"><img src="https://avatars.githubusercontent.com/u/343196345?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BernadoDavid-Tech"><b>David Bernado</b></a><br><sub>&#64;BernadoDavid-Tech · 0 followers</sub></td>
+<td><a href="https://github.com/Lemayzeur"><img src="https://avatars.githubusercontent.com/u/16821387?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Lemayzeur"><b>Lub Lorry Lamysère</b></a><br><sub>&#64;Lemayzeur · 55 followers</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">28</td>
 <td align="right">0</td>

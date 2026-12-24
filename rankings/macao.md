@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><img src="https://github.com/1595901624.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1595901624/TroveKit"><b>1595901624/TroveKit</b></a><br><sub>An open-source, lightweight, fully offline, cross-platform toolbox.</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>119</b></td>
 <td align="right">12</td>
 <td>TypeScript</td>
 </tr>
@@ -739,7 +739,7 @@
 | C++ | 8 | ██▋ | 596 | #31 <a href="https://github.com/zzz3bbb3/yolov7-pose">zzz3bbb3/yolov7-pose</a> |
 | Jupyter Notebook | 4 | █▍ | 329 | #24 <a href="https://github.com/yczhou001/Awesome-Diffusion-LLM">yczhou001/Awesome-Diffusion-LLM</a> |
 | HTML | 3 | █ | 1.8k | #4 <a href="https://github.com/sou350121/VLA-Handbook">sou350121/VLA-Handbook</a> |
-| TypeScript | 3 | █ | 329 | #25 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
+| TypeScript | 3 | █ | 328 | #25 <a href="https://github.com/EthanChan050430/Saki-Panel">EthanChan050430/Saki-Panel</a> |
 | C# | 3 | █ | 163 | #61 <a href="https://github.com/1595901624/ApkInstaller">1595901624/ApkInstaller</a> |
 | Rust | 2 | ▋ | 861 | #6 <a href="https://github.com/1595901624/gpt-aggregated-edition">1595901624/gpt-aggregated-edition</a> |
 | TeX | 1 | ▍ | 175 | #22 <a href="https://github.com/dainachiba/RiichiBooks">dainachiba/RiichiBooks</a> |

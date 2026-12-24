@@ -970,8 +970,8 @@
 | 134 | [INSHAL ABDULLA](https://github.com/inshal) <sub>&#64;inshal</sub> | **34** | 26 | 0 | 0 | 0 |
 | 135 | [Musab Shareef](https://github.com/musabshareef) <sub>&#64;musabshareef</sub> | **33** | 24 | 4 | 0 | 1 |
 | 136 | [Abdulla Aidhaan](https://github.com/i701) <sub>&#64;i701</sub> | **33** | 23 | 9 | 0 | 0 |
-| 137 | [zihaan](https://github.com/zihvvn) <sub>&#64;zihvvn</sub> | **31** | 27 | 0 | 0 | 0 |
-| 138 | [Zaif](https://github.com/madebyzaif) <sub>&#64;madebyzaif</sub> | **31** | 25 | 0 | 0 | 2 |
+| 137 | [Zaif](https://github.com/madebyzaif) <sub>&#64;madebyzaif</sub> | **32** | 26 | 0 | 0 | 2 |
+| 138 | [zihaan](https://github.com/zihvvn) <sub>&#64;zihvvn</sub> | **31** | 27 | 0 | 0 | 0 |
 | 139 | [Looth](https://github.com/MohamedLoothRiza) <sub>&#64;MohamedLoothRiza</sub> | **30** | 28 | 0 | 0 | 0 |
 | 140 | [Jehanzaib Bhatti](https://github.com/Jehanzaibbhatti) <sub>&#64;Jehanzaibbhatti</sub> | **29** | 28 | 0 | 0 | 0 |
 | 141 | [eyaadh](https://github.com/eyaadh) <sub>&#64;eyaadh</sub> | **29** | 27 | 0 | 0 | 0 |

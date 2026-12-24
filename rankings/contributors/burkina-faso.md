@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>17 Dec 2025</b> to <b>17 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>24 Dec 2025</b> to <b>24 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ouali-nat"><img src="https://avatars.githubusercontent.com/u/224253015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ouali-nat"><b>Kevin OUALI</b></a><br><sub>&#64;ouali-nat · 0 followers</sub></td>
-<td align="right"><b>4,084</b></td>
-<td align="right">3,820</td>
-<td align="right">251</td>
+<td align="right"><b>4,288</b></td>
+<td align="right">3,969</td>
+<td align="right">306</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -954,10 +954,10 @@
 | 118 | [Franck Marie Ghislain Sawadogo](https://github.com/FranckSAWADOGO099) <sub>&#64;FranckSAWADOGO099</sub> | **86** | 81 | 0 | 0 | 0 |
 | 119 | [FiberNotes](https://github.com/FiberNotes) <sub>&#64;FiberNotes</sub> | **86** | 50 | 31 | 1 | 0 |
 | 120 | [Nameb Pacéré](https://github.com/namebpacere) <sub>&#64;namebpacere</sub> | **85** | 80 | 0 | 0 | 0 |
-| 121 | [Relwindé](https://github.com/Relwinde) <sub>&#64;Relwinde</sub> | **84** | 82 | 1 | 0 | 0 |
-| 122 | [Nourou](https://github.com/yigo226) <sub>&#64;yigo226</sub> | **84** | 72 | 4 | 0 | 0 |
-| 123 | [ILBOUDO Ismaël Pathé Yaya](https://github.com/powerexpertconnect) <sub>&#64;powerexpertconnect</sub> | **83** | 82 | 0 | 0 | 0 |
-| 124 | [Relwende Paterne Latiphe KABORE](https://github.com/PaterneLatiphe) <sub>&#64;PaterneLatiphe</sub> | **82** | 75 | 0 | 0 | 0 |
+| 121 | [Relwende Paterne Latiphe KABORE](https://github.com/PaterneLatiphe) <sub>&#64;PaterneLatiphe</sub> | **85** | 78 | 0 | 0 | 0 |
+| 122 | [Relwindé](https://github.com/Relwinde) <sub>&#64;Relwinde</sub> | **84** | 82 | 1 | 0 | 0 |
+| 123 | [Nourou](https://github.com/yigo226) <sub>&#64;yigo226</sub> | **84** | 72 | 4 | 0 | 0 |
+| 124 | [ILBOUDO Ismaël Pathé Yaya](https://github.com/powerexpertconnect) <sub>&#64;powerexpertconnect</sub> | **83** | 82 | 0 | 0 | 0 |
 | 125 | [GUEYE Cheick Armel](https://github.com/Armel-gueye) <sub>&#64;Armel-gueye</sub> | **80** | 72 | 0 | 0 | 0 |
 | 126 | [Jean Louis DAYAMBA](https://github.com/jealsday) <sub>&#64;jealsday</sub> | **80** | 40 | 0 | 0 | 0 |
 | 127 | [Clovis S.J Onadja](https://github.com/faso-dev) <sub>&#64;faso-dev</sub> | **80** | 39 | 41 | 0 | 0 |
@@ -979,13 +979,13 @@
 | 143 | [mahamadou ali abdoul razak](https://github.com/maarazak) <sub>&#64;maarazak</sub> | **65** | 63 | 0 | 0 | 0 |
 | 144 | [Oumar Abdoul Rafik Sawadogo](https://github.com/Rafik226) <sub>&#64;Rafik226</sub> | **64** | 62 | 0 | 0 | 0 |
 | 145 | [TIEMTORE CEDRIC LEROY](https://github.com/doukourou) <sub>&#64;doukourou</sub> | **64** | 48 | 0 | 0 | 0 |
-| 146 | [NIKIEMA Kafono Armand Ramzi Archad](https://github.com/Nikara2) <sub>&#64;Nikara2</sub> | **63** | 49 | 1 | 0 | 0 |
-| 147 | [Christian](https://github.com/forolo) <sub>&#64;forolo</sub> | **62** | 59 | 0 | 0 | 0 |
-| 148 | [Ammar Salahi](https://github.com/ammarsalahi) <sub>&#64;ammarsalahi</sub> | **62** | 56 | 0 | 0 | 0 |
-| 149 | [Sougrinooma Jean De Dieu KAFANDO](https://github.com/noomakafando) <sub>&#64;noomakafando</sub> | **61** | 53 | 2 | 0 | 0 |
-| 150 | [Hasmed](https://github.com/hasmeds-ai) <sub>&#64;hasmeds-ai</sub> | **60** | 55 | 0 | 0 | 0 |
-| 151 | [KOMBASSERE](https://github.com/kkombassere) <sub>&#64;kkombassere</sub> | **59** | 57 | 0 | 0 | 0 |
-| 152 | [Laurent NIKIEMA](https://github.com/Laurentzo1992) <sub>&#64;Laurentzo1992</sub> | **59** | 56 | 0 | 0 | 0 |
+| 146 | [Christian](https://github.com/forolo) <sub>&#64;forolo</sub> | **62** | 59 | 0 | 0 | 0 |
+| 147 | [Ammar Salahi](https://github.com/ammarsalahi) <sub>&#64;ammarsalahi</sub> | **62** | 56 | 0 | 0 | 0 |
+| 148 | [Sougrinooma Jean De Dieu KAFANDO](https://github.com/noomakafando) <sub>&#64;noomakafando</sub> | **61** | 53 | 2 | 0 | 0 |
+| 149 | [Hasmed](https://github.com/hasmeds-ai) <sub>&#64;hasmeds-ai</sub> | **60** | 55 | 0 | 0 | 0 |
+| 150 | [KOMBASSERE](https://github.com/kkombassere) <sub>&#64;kkombassere</sub> | **59** | 57 | 0 | 0 | 0 |
+| 151 | [Laurent NIKIEMA](https://github.com/Laurentzo1992) <sub>&#64;Laurentzo1992</sub> | **59** | 56 | 0 | 0 | 0 |
+| 152 | [NIKIEMA Kafono Armand Ramzi Archad](https://github.com/Nikara2) <sub>&#64;Nikara2</sub> | **59** | 46 | 2 | 0 | 0 |
 | 153 | [Johanne Hasley DIESSONGO](https://github.com/johannehasley-code) <sub>&#64;johannehasley-code</sub> | **59** | 31 | 5 | 1 | 6 |
 | 154 | [DOAMBA Lory Hesdrie](https://github.com/Lory578) <sub>&#64;Lory578</sub> | **58** | 44 | 12 | 0 | 0 |
 | 155 | [YODA Adaman](https://github.com/YODAdam) <sub>&#64;YODAdam</sub> | **58** | 34 | 3 | 1 | 0 |
@@ -1462,7 +1462,7 @@
 | 🥇 | [BÊMALERA TOUSSAINT KOURA](https://github.com/kouratoussaint) <sub>&#64;kouratoussaint</sub> | **572** | #11 |
 | 🥈 | [Eliezer Traore](https://github.com/traoreera) <sub>&#64;traoreera</sub> | **412** | #5 |
 | 🥉 | [Ragnang-Newende Yanis Axel DABO](https://github.com/Y4NN777) <sub>&#64;Y4NN777</sub> | **345** | #2 |
-| 4 | [Kevin OUALI](https://github.com/ouali-nat) <sub>&#64;ouali-nat</sub> | **251** | #1 |
+| 4 | [Kevin OUALI](https://github.com/ouali-nat) <sub>&#64;ouali-nat</sub> | **306** | #1 |
 | 5 | [Sam](https://github.com/spwoodcock) <sub>&#64;spwoodcock</sub> | **193** | #3 |
 | 6 | [Azaël Wend-panga SAWADOGO](https://github.com/NICE-DEV226) <sub>&#64;NICE-DEV226</sub> | **192** | #9 |
 | 7 | [ISSA HAMADOU DICKO](https://github.com/issadicko) <sub>&#64;issadicko</sub> | **144** | #35 |
@@ -1512,7 +1512,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
-- **Measured:** 1,056 of 1,056 discovered developers (0 awaiting measurement).
+- **Measured:** 1,055 of 1,055 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 22 Dec 2026.

@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/ondrejsika"><img src="https://avatars.githubusercontent.com/u/1665772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ondrejsika"><b>Ondrej Sika</b></a><br><sub>&#64;ondrejsika</sub></td>
-<td align="right"><b>392</b></td>
+<td align="right"><b>393</b></td>
 <td align="right">531</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
@@ -501,7 +501,7 @@
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/petrbroz"><img src="https://avatars.githubusercontent.com/u/1470668?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrbroz"><b>Petr Broz</b></a><br><sub>&#64;petrbroz</sub></td>
-<td align="right"><b>372</b></td>
+<td align="right"><b>371</b></td>
 <td align="right">63</td>
 <td><sub>Pilsen, Czech Republic</sub></td>
 </tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/TomasHubelbauer"><img src="https://avatars.githubusercontent.com/u/6831144?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomasHubelbauer"><b>Tomáš Hübelbauer</b></a><br><sub>&#64;TomasHubelbauer</sub></td>
-<td align="right"><b>359</b></td>
+<td align="right"><b>358</b></td>
 <td align="right">501</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/Frooxius"><img src="https://avatars.githubusercontent.com/u/8838625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Frooxius"><b>Tomas Mariancik</b></a><br><sub>&#64;Frooxius</sub></td>
-<td align="right"><b>340</b></td>
+<td align="right"><b>341</b></td>
 <td align="right">18</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -564,7 +564,7 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/Cvolton"><img src="https://avatars.githubusercontent.com/u/5721187?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cvolton"><b>Cvolton</b></a><br><sub>&#64;Cvolton</sub></td>
-<td align="right"><b>336</b></td>
+<td align="right"><b>337</b></td>
 <td align="right">65</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
@@ -1162,13 +1162,13 @@
 | 512 | [TanyaPristupova](https://github.com/TanyaPristupova) <sub>&#64;TanyaPristupova</sub> | **74** | 2 | <sub>Prague</sub> |
 | 513 | [Matej Sychra](https://github.com/suculent) <sub>&#64;suculent</sub> | **73** | 101 | <sub>Prague, Czech Republic</sub> |
 | 514 | [Martin Dvořák](https://github.com/madvorak) <sub>&#64;madvorak</sub> | **73** | 96 | <sub>Czech Republic</sub> |
-| 515 | [Kibo](https://github.com/Kibo) <sub>&#64;Kibo</sub> | **73** | 39 | <sub>Czech republic</sub> |
-| 516 | [Andrii Lomakin](https://github.com/andrii0lomakin) <sub>&#64;andrii0lomakin</sub> | **73** | 34 | <sub>Czech Republic</sub> |
-| 517 | [Ondřej Švanda](https://github.com/Papooch) <sub>&#64;Papooch</sub> | **73** | 31 | <sub>Brno, Czech Republic</sub> |
-| 518 | [Tomas Barton](https://github.com/deric) <sub>&#64;deric</sub> | **72** | 257 | <sub>Prague, Czech Republic</sub> |
-| 519 | [Ondra Kupka](https://github.com/tchap) <sub>&#64;tchap</sub> | **72** | 162 | <sub>Prague, Czech Republic</sub> |
-| 520 | [Radek Pelikán](https://github.com/RadekPelikan) <sub>&#64;RadekPelikan</sub> | **72** | 65 | <sub>Czech Republic</sub> |
-| 521 | [Ondřej Dušek](https://github.com/tuetschek) <sub>&#64;tuetschek</sub> | **72** | 51 | <sub>Prague, Czechia</sub> |
+| 515 | [Ondřej Dušek](https://github.com/tuetschek) <sub>&#64;tuetschek</sub> | **73** | 51 | <sub>Prague, Czechia</sub> |
+| 516 | [Kibo](https://github.com/Kibo) <sub>&#64;Kibo</sub> | **73** | 39 | <sub>Czech republic</sub> |
+| 517 | [Andrii Lomakin](https://github.com/andrii0lomakin) <sub>&#64;andrii0lomakin</sub> | **73** | 34 | <sub>Czech Republic</sub> |
+| 518 | [Ondřej Švanda](https://github.com/Papooch) <sub>&#64;Papooch</sub> | **73** | 31 | <sub>Brno, Czech Republic</sub> |
+| 519 | [Tomas Barton](https://github.com/deric) <sub>&#64;deric</sub> | **72** | 257 | <sub>Prague, Czech Republic</sub> |
+| 520 | [Ondra Kupka](https://github.com/tchap) <sub>&#64;tchap</sub> | **72** | 162 | <sub>Prague, Czech Republic</sub> |
+| 521 | [Radek Pelikán](https://github.com/RadekPelikan) <sub>&#64;RadekPelikan</sub> | **72** | 65 | <sub>Czech Republic</sub> |
 | 522 | [Jakub Rak](https://github.com/KrabCode) <sub>&#64;KrabCode</sub> | **72** | 47 | <sub>Prague, Czech Republic</sub> |
 | 523 | [Jakub Viták](https://github.com/mainiak) <sub>&#64;mainiak</sub> | **72** | 43 | <sub>Czechia</sub> |
 | 524 | [Jaroslav Lichtblau](https://github.com/svetlemodry) <sub>&#64;svetlemodry</sub> | **72** | 14 | <sub>Czechia</sub> |

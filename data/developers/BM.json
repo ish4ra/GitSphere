@@ -9,7 +9,7 @@
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjM0OA==","login":"raggi","name":"James Tucker","url":"https://github.com/raggi","avatarUrl":"https://avatars.githubusercontent.com/u/348?s=80&v=4","followers":911,"publicRepos":207,"location":"California or Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":2,"id":"U_kgDOCHEH6g","login":"OwshenNetwork","name":"Owshen Network","url":"https://github.com/OwshenNetwork","avatarUrl":"https://avatars.githubusercontent.com/u/141625322?s=80&v=4","followers":520,"publicRepos":8,"location":"Bermuda Triangle","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
-  {"rank":3,"id":"MDQ6VXNlcjE3NzYwOA==","login":"augustoproiete","name":"Augusto Proiete","url":"https://github.com/augustoproiete","avatarUrl":"https://avatars.githubusercontent.com/u/177608?s=80&v=4","followers":327,"publicRepos":24,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":3,"id":"MDQ6VXNlcjE3NzYwOA==","login":"augustoproiete","name":"Augusto Proiete","url":"https://github.com/augustoproiete","avatarUrl":"https://avatars.githubusercontent.com/u/177608?s=80&v=4","followers":327,"publicRepos":24,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":4,"id":"MDQ6VXNlcjMzMTQyNzUz","login":"DesktopECHO","name":null,"url":"https://github.com/DesktopECHO","avatarUrl":"https://avatars.githubusercontent.com/u/33142753?s=80&v=4","followers":212,"publicRepos":45,"location":"Hamilton, Bermuda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":5,"id":"MDQ6VXNlcjU2NjMxNDE5","login":"404name","name":"404name","url":"https://github.com/404name","avatarUrl":"https://avatars.githubusercontent.com/u/56631419?s=80&v=4","followers":192,"publicRepos":67,"location":"Bermuda Triangle","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":6,"id":"MDQ6VXNlcjQ3NzcwMDg5","login":"Pear1y","name":"Pear1y","url":"https://github.com/Pear1y","avatarUrl":"https://avatars.githubusercontent.com/u/47770089?s=80&v=4","followers":108,"publicRepos":72,"location":"Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
@@ -283,8 +283,8 @@
   {"rank":274,"id":"MDQ6VXNlcjgwNDI0NTg4","login":"WarwickCapital","name":null,"url":"https://github.com/WarwickCapital","avatarUrl":"https://avatars.githubusercontent.com/u/80424588?s=80&v=4","followers":0,"publicRepos":0,"location":"The Swan Building, 26 Victoria St., Hamilton HM12, Bermuda","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":275,"id":"U_kgDOCifbvQ","login":"WhimTheRaven","name":"WhimTheRaven","url":"https://github.com/WhimTheRaven","avatarUrl":"https://avatars.githubusercontent.com/u/170384317?s=80&v=4","followers":0,"publicRepos":0,"location":"bermuda triangle","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "9f394fa39abf598a",
-"updatedAt": "2026-12-24T19:43:04.781Z",
+"contentHash": "6e663a1b080caf57",
+"updatedAt": "2026-12-24T22:37:41.357Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-24T19:43:04.781Z"
+"generatedAt": "2026-12-24T22:37:41.357Z"
 }

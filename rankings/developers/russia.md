@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
+| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -734,15 +734,15 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [timscriptov](https://github.com/timscriptov) <sub>&#64;timscriptov</sub> | **412** | 49 | <sub>Kurgan(Russia)</sub> |
 | 102 | [Konstantin Boukreev](https://github.com/kolyvan) <sub>&#64;kolyvan</sub> | **411** | 48 | <sub>Russia</sub> |
-| 103 | [Ivan Oseledets](https://github.com/oseledets) <sub>&#64;oseledets</sub> | **404** | 37 | <sub>Россия</sub> |
+| 103 | [Ivan Oseledets](https://github.com/oseledets) <sub>&#64;oseledets</sub> | **405** | 37 | <sub>Россия</sub> |
 | 104 | [Roman Semenov](https://github.com/poma) <sub>&#64;poma</sub> | **402** | 114 | <sub>Moscow, Russia</sub> |
 | 105 | [Anna Frolova](https://github.com/anna-dm) <sub>&#64;anna-dm</sub> | **397** | 19 | <sub>Moscow</sub> |
 | 106 | [Alexander Ladygin](https://github.com/alexander-ladygin) <sub>&#64;alexander-ladygin</sub> | **397** | 3 | <sub>Russia, Cheboksary</sub> |
-| 107 | [Alexander](https://github.com/sasha1985y) <sub>&#64;sasha1985y</sub> | **393** | 30 | <sub>Russia, Volgograd</sub> |
-| 108 | [Maks V. Zaikin](https://github.com/maxzaikin) <sub>&#64;maxzaikin</sub> | **385** | 36 | <sub>Yuzhno-Sakhalinsk, Russia</sub> |
-| 109 | [Java Online Projects](https://github.com/JavaOPs) <sub>&#64;JavaOPs</sub> | **378** | 21 | <sub>Санкт-Петербург</sub> |
-| 110 | [Blueberryy](https://github.com/Blueberryy) <sub>&#64;Blueberryy</sub> | **377** | 609 | <sub>Russia</sub> |
-| 111 | [Petr Arsentev](https://github.com/peterarsentev) <sub>&#64;peterarsentev</sub> | **377** | 97 | <sub>Russia, Bryansk</sub> |
+| 107 | [Alexander](https://github.com/sasha1985y) <sub>&#64;sasha1985y</sub> | **395** | 30 | <sub>Russia, Volgograd</sub> |
+| 108 | [Maks V. Zaikin](https://github.com/maxzaikin) <sub>&#64;maxzaikin</sub> | **384** | 36 | <sub>Yuzhno-Sakhalinsk, Russia</sub> |
+| 109 | [Blueberryy](https://github.com/Blueberryy) <sub>&#64;Blueberryy</sub> | **377** | 609 | <sub>Russia</sub> |
+| 110 | [Petr Arsentev](https://github.com/peterarsentev) <sub>&#64;peterarsentev</sub> | **377** | 97 | <sub>Russia, Bryansk</sub> |
+| 111 | [Java Online Projects](https://github.com/JavaOPs) <sub>&#64;JavaOPs</sub> | **377** | 21 | <sub>Санкт-Петербург</sub> |
 | 112 | [Pavel Stepanov](https://github.com/PawelStepanov) <sub>&#64;PawelStepanov</sub> | **377** | 5 | <sub>Russia</sub> |
 | 113 | [SHROUK MOHAMED](https://github.com/shroukmohamed5) <sub>&#64;shroukmohamed5</sub> | **376** | 43 | <sub>RUSSIA</sub> |
 | 114 | [Ismail Useinov](https://github.com/morphIsmail) <sub>&#64;morphIsmail</sub> | **372** | 66 | <sub>Russia</sub> |
@@ -751,23 +751,23 @@
 | 117 | [Nikolay Kuchumov](https://github.com/catamphetamine) <sub>&#64;catamphetamine</sub> | **371** | 102 | <sub>Moscow, Mother Russia</sub> |
 | 118 | [Denis Malinochkin](https://github.com/mrmlnc) <sub>&#64;mrmlnc</sub> | **369** | 93 | <sub>Odintsovo, Russia</sub> |
 | 119 | [Grigorii Lutkov](https://github.com/grigorii-lutkov) <sub>&#64;grigorii-lutkov</sub> | **369** | 1 | <sub>Moscow, Russia</sub> |
-| 120 | [Almaz](https://github.com/monosans) <sub>&#64;monosans</sub> | **366** | 45 | <sub>Kazan, Russia</sub> |
-| 121 | [Medical Science Liaison](https://github.com/rolloerro) <sub>&#64;rolloerro</sub> | **365** | 97 | <sub>Moscow</sub> |
+| 120 | [Medical Science Liaison](https://github.com/rolloerro) <sub>&#64;rolloerro</sub> | **366** | 97 | <sub>Moscow</sub> |
+| 121 | [Almaz](https://github.com/monosans) <sub>&#64;monosans</sub> | **366** | 46 | <sub>Kazan, Russia</sub> |
 | 122 | [nukeykt](https://github.com/nukeykt) <sub>&#64;nukeykt</sub> | **360** | 48 | <sub>Russia, Yakutsk</sub> |
 | 123 | [Andrey Vlasovskikh](https://github.com/vlasovskikh) <sub>&#64;vlasovskikh</sub> | **356** | 21 | <sub>Saint Petersburg, Russia</sub> |
 | 124 | [VladislavEremeev](https://github.com/VladislavEremeev) <sub>&#64;VladislavEremeev</sub> | **354** | 1 | <sub>Saint Petersburg, Russia</sub> |
 | 125 | [Anton Tuzov](https://github.com/antontuzov) <sub>&#64;antontuzov</sub> | **349** | 519 | <sub>St. Petersburg</sub> |
 | 126 | [UniCFD](https://github.com/unicfdlab) <sub>&#64;unicfdlab</sub> | **348** | 46 | <sub>Moscow</sub> |
 | 127 | [Anton Nashatyrev](https://github.com/Nashatyrev) <sub>&#64;Nashatyrev</sub> | **340** | 42 | <sub>Saint-Petersburg, Russia</sub> |
-| 128 | [Pavel](https://github.com/archercreat) <sub>&#64;archercreat</sub> | **340** | 39 | <sub>Moscow</sub> |
+| 128 | [Pavel](https://github.com/archercreat) <sub>&#64;archercreat</sub> | **340** | 40 | <sub>Moscow</sub> |
 | 129 | [Leonid Evdokimov](https://github.com/darkk) <sub>&#64;darkk</sub> | **339** | 73 | <sub>Saint Petersburg, Russia</sub> |
 | 130 | [Aleksey Vaneev](https://github.com/avaneev) <sub>&#64;avaneev</sub> | **339** | 16 | <sub>Syktyvkar, Komi</sub> |
 | 131 | [Aleksandr Nikitin](https://github.com/nktnlx) <sub>&#64;nktnlx</sub> | **337** | 18 | <sub>St. Petersburg</sub> |
-| 132 | [Egor Rezvyi](https://github.com/Zoomish) <sub>&#64;Zoomish</sub> | **336** | 11 | <sub>Russia</sub> |
-| 133 | [Dmitry Tsepelev](https://github.com/DmitryTsepelev) <sub>&#64;DmitryTsepelev</sub> | **334** | 41 | <sub>Russia, Vladimir</sub> |
-| 134 | [Dmitriy](https://github.com/jkenix) <sub>&#64;jkenix</sub> | **333** | 14 | <sub>Russia</sub> |
-| 135 | [Anton Sergeev](https://github.com/Anton-Sergeev-EA) <sub>&#64;Anton-Sergeev-EA</sub> | **332** | 15 | <sub>Russian Federation. Saint-Peter…</sub> |
-| 136 | [Maks Korystov](https://github.com/Maks00071) <sub>&#64;Maks00071</sub> | **332** | 15 | <sub>Moscow</sub> |
+| 132 | [Egor Rezvyi](https://github.com/Zoomish) <sub>&#64;Zoomish</sub> | **335** | 11 | <sub>Russia</sub> |
+| 133 | [Dmitry Tsepelev](https://github.com/DmitryTsepelev) <sub>&#64;DmitryTsepelev</sub> | **333** | 41 | <sub>Russia, Vladimir</sub> |
+| 134 | [Anton Sergeev](https://github.com/Anton-Sergeev-EA) <sub>&#64;Anton-Sergeev-EA</sub> | **332** | 15 | <sub>Russian Federation. Saint-Peter…</sub> |
+| 135 | [Maks Korystov](https://github.com/Maks00071) <sub>&#64;Maks00071</sub> | **332** | 15 | <sub>Moscow</sub> |
+| 136 | [Dmitriy](https://github.com/jkenix) <sub>&#64;jkenix</sub> | **332** | 14 | <sub>Russia</sub> |
 | 137 | [Alexander Moiseev](https://github.com/SoberGrim) <sub>&#64;SoberGrim</sub> | **331** | 60 | <sub>Russia, Volgograd</sub> |
 | 138 | [TheNewAttacker](https://github.com/TheNewAttacker64) <sub>&#64;TheNewAttacker64</sub> | **325** | 31 | <sub>Russia</sub> |
 | 139 | [Denis Simonov](https://github.com/n0a) <sub>&#64;n0a</sub> | **323** | 40 | <sub>Saint-Petersburg</sub> |
@@ -1501,16 +1501,16 @@
 | 843 | [Mark](https://github.com/Ragazzo) <sub>&#64;Ragazzo</sub> | **78** | 16 | <sub>Russia</sub> |
 | 844 | [AntonProfiT](https://github.com/AntonProfiT) <sub>&#64;AntonProfiT</sub> | **78** | 1 | <sub>RUSSIA</sub> |
 | 845 | [Kirill Zaborsky](https://github.com/qrilka) <sub>&#64;qrilka</sub> | **77** | 267 | <sub>Arkhangelsk, Russia</sub> |
-| 846 | [Alexander](https://github.com/avtomatik) <sub>&#64;avtomatik</sub> | **77** | 74 | <sub>Moscow, Russia</sub> |
-| 847 | [Roman Chistokhodov](https://github.com/FreeSlave) <sub>&#64;FreeSlave</sub> | **77** | 69 | <sub>Tula, Russia</sub> |
-| 848 | [Aleksei Sazonov](https://github.com/acmi) <sub>&#64;acmi</sub> | **77** | 68 | <sub>Moscow, Russia</sub> |
-| 849 | [Andrew Boyarshin](https://github.com/andrew-boyarshin) <sub>&#64;andrew-boyarshin</sub> | **77** | 47 | <sub>Novosibirsk, Russia</sub> |
-| 850 | [Igor Stepanov](https://github.com/ia-stepanov) <sub>&#64;ia-stepanov</sub> | **77** | 40 | <sub>Russia, Moscow</sub> |
-| 851 | [Randall Tux](https://github.com/nullrndtx) <sub>&#64;nullrndtx</sub> | **77** | 22 | <sub>Moscow, Russia</sub> |
-| 852 | [Konstantin](https://github.com/Virer2013) <sub>&#64;Virer2013</sub> | **77** | 11 | <sub>Russia</sub> |
-| 853 | [Даниил Пронин](https://github.com/Grawl) <sub>&#64;Grawl</sub> | **76** | 252 | <sub>Vladivostok</sub> |
-| 854 | [Ruslan Zhdanov](https://github.com/thedemoncat) <sub>&#64;thedemoncat</sub> | **76** | 136 | <sub>Omsk, Russia</sub> |
-| 855 | [Sergey Pinus](https://github.com/bropines) <sub>&#64;bropines</sub> | **76** | 89 | <sub>Russia, Ekaterinburg</sub> |
+| 846 | [Sergey Pinus](https://github.com/bropines) <sub>&#64;bropines</sub> | **77** | 89 | <sub>Russia, Ekaterinburg</sub> |
+| 847 | [Alexander](https://github.com/avtomatik) <sub>&#64;avtomatik</sub> | **77** | 74 | <sub>Moscow, Russia</sub> |
+| 848 | [Roman Chistokhodov](https://github.com/FreeSlave) <sub>&#64;FreeSlave</sub> | **77** | 69 | <sub>Tula, Russia</sub> |
+| 849 | [Aleksei Sazonov](https://github.com/acmi) <sub>&#64;acmi</sub> | **77** | 68 | <sub>Moscow, Russia</sub> |
+| 850 | [Andrew Boyarshin](https://github.com/andrew-boyarshin) <sub>&#64;andrew-boyarshin</sub> | **77** | 47 | <sub>Novosibirsk, Russia</sub> |
+| 851 | [Igor Stepanov](https://github.com/ia-stepanov) <sub>&#64;ia-stepanov</sub> | **77** | 40 | <sub>Russia, Moscow</sub> |
+| 852 | [Randall Tux](https://github.com/nullrndtx) <sub>&#64;nullrndtx</sub> | **77** | 22 | <sub>Moscow, Russia</sub> |
+| 853 | [Konstantin](https://github.com/Virer2013) <sub>&#64;Virer2013</sub> | **77** | 11 | <sub>Russia</sub> |
+| 854 | [Даниил Пронин](https://github.com/Grawl) <sub>&#64;Grawl</sub> | **76** | 252 | <sub>Vladivostok</sub> |
+| 855 | [Ruslan Zhdanov](https://github.com/thedemoncat) <sub>&#64;thedemoncat</sub> | **76** | 136 | <sub>Omsk, Russia</sub> |
 | 856 | [Gleb Vorontsov](https://github.com/kuhel) <sub>&#64;kuhel</sub> | **76** | 67 | <sub>St. Petersburg, Russia</sub> |
 | 857 | [Alexey Istomin](https://github.com/webistomin) <sub>&#64;webistomin</sub> | **76** | 54 | <sub>Russia, Moscow</sub> |
 | 858 | [Teuchezh Nurbiy](https://github.com/teuchezh) <sub>&#64;teuchezh</sub> | **76** | 43 | <sub>Russia, Krasnodar</sub> |
@@ -1677,7 +1677,7 @@
 | Krasnoyarsk | 6 | ▏ | #18 <a href="https://github.com/tsyganovvv">&#64;tsyganovvv</a> |
 | Nizhny Novgorod | 6 | ▏ | #52 <a href="https://github.com/dkurt">&#64;dkurt</a> |
 | Россия | 6 | ▏ | #94 <a href="https://github.com/Maximoff">&#64;Maximoff</a> |
-| Санкт-Петербург | 5 | ▏ | #109 <a href="https://github.com/JavaOPs">&#64;JavaOPs</a> |
+| Санкт-Петербург | 5 | ▏ | #111 <a href="https://github.com/JavaOPs">&#64;JavaOPs</a> |
 | St.Petersburg | 5 | ▏ | #177 <a href="https://github.com/vk-com">&#64;vk-com</a> |
 | Москва | 5 | ▏ | #226 <a href="https://github.com/sergree">&#64;sergree</a> |
 | Perm | 5 | ▏ | #238 <a href="https://github.com/arduanov">&#64;arduanov</a> |

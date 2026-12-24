@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 865</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 871</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/WatheqAlshowaiter"><img src="https://avatars.githubusercontent.com/u/24838274?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WatheqAlshowaiter"><b>Watheq Alshowaiter</b></a><br><sub>&#64;WatheqAlshowaiter</sub></td>
-<td align="right"><b>408</b></td>
+<td align="right"><b>409</b></td>
 <td align="right">507</td>
 <td><sub>Yemen</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/CS2487"><img src="https://avatars.githubusercontent.com/u/127134204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CS2487"><b>Farea AL-Dhela&#39;a</b></a><br><sub>&#64;CS2487</sub></td>
-<td align="right"><b>360</b></td>
+<td align="right"><b>361</b></td>
 <td align="right">48</td>
 <td><sub>Yemen, Sana’a,a</sub></td>
 </tr>
@@ -907,7 +907,7 @@
 | 265 | [Mohammed Gamal Al-homaidi](https://github.com/m-alhoomaidi) <sub>&#64;m-alhoomaidi</sub> | **15** | 45 | <sub>Yemen</sub> |
 | 266 | [Sulaiman Mugahed](https://github.com/sulaimanmugahed) <sub>&#64;sulaimanmugahed</sub> | **15** | 43 | <sub>Taizz, Yemen</sub> |
 | 267 | [Sabri Alshibani](https://github.com/sabriAlshibani) <sub>&#64;sabriAlshibani</sub> | **15** | 32 | <sub>Taiz Yemen</sub> |
-| 268 | [AJ Wolski](https://github.com/taihen) <sub>&#64;taihen</sub> | **15** | 28 | <sub>Sanna, Yemen</sub> |
+| 268 | [AJ Wolski](https://github.com/taihen) <sub>&#64;taihen</sub> | **15** | 30 | <sub>Sanna, Yemen</sub> |
 | 269 | [Eng \ Osamah dawood saeed hasan](https://github.com/OsamahHasann) <sub>&#64;OsamahHasann</sub> | **15** | 20 | <sub>Yemen</sub> |
 | 270 | [aymenqamhan](https://github.com/aymenqamhan) <sub>&#64;aymenqamhan</sub> | **15** | 17 | <sub>Yemen /ibb</sub> |
 | 271 | [Majdi Sobain](https://github.com/MajdiSobain) <sub>&#64;MajdiSobain</sub> | **15** | 17 | <sub>Yemen</sub> |

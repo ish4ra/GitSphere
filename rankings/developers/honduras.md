@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 789</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/BryanAnariba"><img src="https://avatars.githubusercontent.com/u/43623601?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BryanAnariba"><b>Bryan Anariba</b></a><br><sub>&#64;BryanAnariba</sub></td>
-<td align="right"><b>377</b></td>
+<td align="right"><b>376</b></td>
 <td align="right">20</td>
 <td><sub>Honduras</sub></td>
 </tr>

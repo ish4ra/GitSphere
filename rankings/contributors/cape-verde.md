@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟢 443</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 212</sub> |
+| <a href="../cape-verde.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/cape-verde.md">👥<br><sub>Developers</sub><br><sub>🟢 443</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 211</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>212</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>211</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–212
+### Ranks 101–211
 
 <details>
-<summary><b>Ranks 101–212</b></summary>
+<summary><b>Ranks 101–211</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1039,13 +1039,12 @@
 | 203 | [Ivaldo Monteiro](https://github.com/ivandro2712) <sub>&#64;ivandro2712</sub> | **1** | 0 | 0 | 0 | 0 |
 | 204 | [Jair Mendes](https://github.com/Jair-Mendes) <sub>&#64;Jair-Mendes</sub> | **1** | 0 | 0 | 0 | 0 |
 | 205 | [Klisnman](https://github.com/kmanframes-ctrl) <sub>&#64;kmanframes-ctrl</sub> | **1** | 0 | 0 | 0 | 0 |
-| 206 | [Luc4sneves](https://github.com/Luc4sneves) <sub>&#64;Luc4sneves</sub> | **1** | 0 | 0 | 0 | 0 |
-| 207 | [Natalino Sanches](https://github.com/natalinodejesussemedosanches-afk) <sub>&#64;natalinodejesussemedosanches-afk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 208 | [Nuno Melo](https://github.com/nunomelo98) <sub>&#64;nunomelo98</sub> | **1** | 0 | 0 | 0 | 0 |
-| 209 | [Ocean Cabo Verde Lda](https://github.com/renatoevarchi-bot) <sub>&#64;renatoevarchi-bot</sub> | **1** | 0 | 0 | 0 | 0 |
-| 210 | [senser32](https://github.com/senser32) <sub>&#64;senser32</sub> | **1** | 0 | 0 | 0 | 0 |
-| 211 | [Tatiana](https://github.com/Tatiana-Moreira76) <sub>&#64;Tatiana-Moreira76</sub> | **1** | 0 | 0 | 0 | 0 |
-| 212 | [Barta Batoula](https://github.com/Ungrosskhel) <sub>&#64;Ungrosskhel</sub> | **1** | 0 | 0 | 0 | 0 |
+| 206 | [Natalino Sanches](https://github.com/natalinodejesussemedosanches-afk) <sub>&#64;natalinodejesussemedosanches-afk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 207 | [Nuno Melo](https://github.com/nunomelo98) <sub>&#64;nunomelo98</sub> | **1** | 0 | 0 | 0 | 0 |
+| 208 | [Ocean Cabo Verde Lda](https://github.com/renatoevarchi-bot) <sub>&#64;renatoevarchi-bot</sub> | **1** | 0 | 0 | 0 | 0 |
+| 209 | [senser32](https://github.com/senser32) <sub>&#64;senser32</sub> | **1** | 0 | 0 | 0 | 0 |
+| 210 | [Tatiana](https://github.com/Tatiana-Moreira76) <sub>&#64;Tatiana-Moreira76</sub> | **1** | 0 | 0 | 0 | 0 |
+| 211 | [Barta Batoula](https://github.com/Ungrosskhel) <sub>&#64;Ungrosskhel</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

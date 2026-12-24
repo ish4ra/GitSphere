@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
+| <a href="../armenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/armenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;42k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/AM.json">JSON</a>
 
 </div>
 
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/OV111"><img src="https://avatars.githubusercontent.com/u/115527223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/OV111"><b>Vahe Ohanyan</b></a><br><sub>&#64;OV111</sub></td>
-<td align="right"><b>366</b></td>
+<td align="right"><b>369</b></td>
 <td align="right">49</td>
 <td><sub>Yerevan/Armenia</sub></td>
 </tr>
@@ -956,12 +956,12 @@
 | 314 | [Dmitriy Nemykin](https://github.com/fargelus) <sub>&#64;fargelus</sub> | **27** | 70 | <sub>Yerevan, Armenia</sub> |
 | 315 | [Rohan Singh](https://github.com/r4rohan) <sub>&#64;r4rohan</sub> | **27** | 46 | <sub>Yerevan, Armenia</sub> |
 | 316 | [Sargis Harutyunyan](https://github.com/armsargis) <sub>&#64;armsargis</sub> | **27** | 44 | <sub>Yerevan, Armenia</sub> |
-| 317 | [David Arakelyan](https://github.com/barigisherdzez) <sub>&#64;barigisherdzez</sub> | **27** | 24 | <sub>Armenia, Yerevan</sub> |
-| 318 | [gegham](https://github.com/geghamjivanyan) <sub>&#64;geghamjivanyan</sub> | **27** | 12 | <sub>Yerevan, Armenia</sub> |
-| 319 | [Karina Faradian](https://github.com/KarinaFaradian) <sub>&#64;KarinaFaradian</sub> | **27** | 12 | <sub>Yerevan, Armenia</sub> |
-| 320 | [Gevorg Harutyunyan](https://github.com/gevorg) <sub>&#64;gevorg</sub> | **27** | 9 | <sub>Yerevan, Armenia</sub> |
-| 321 | [Aleksey Chalabyan](https://github.com/Xelgen) <sub>&#64;Xelgen</sub> | **27** | 8 | <sub>Yerevan, Armenia</sub> |
-| 322 | [obervinov](https://github.com/obervinov) <sub>&#64;obervinov</sub> | **26** | 40 | <sub>Armenia</sub> |
+| 317 | [obervinov](https://github.com/obervinov) <sub>&#64;obervinov</sub> | **27** | 41 | <sub>Armenia</sub> |
+| 318 | [David Arakelyan](https://github.com/barigisherdzez) <sub>&#64;barigisherdzez</sub> | **27** | 24 | <sub>Armenia, Yerevan</sub> |
+| 319 | [gegham](https://github.com/geghamjivanyan) <sub>&#64;geghamjivanyan</sub> | **27** | 12 | <sub>Yerevan, Armenia</sub> |
+| 320 | [Karina Faradian](https://github.com/KarinaFaradian) <sub>&#64;KarinaFaradian</sub> | **27** | 12 | <sub>Yerevan, Armenia</sub> |
+| 321 | [Gevorg Harutyunyan](https://github.com/gevorg) <sub>&#64;gevorg</sub> | **27** | 9 | <sub>Yerevan, Armenia</sub> |
+| 322 | [Aleksey Chalabyan](https://github.com/Xelgen) <sub>&#64;Xelgen</sub> | **27** | 8 | <sub>Yerevan, Armenia</sub> |
 | 323 | [Hayko Koryun](https://github.com/HaykoKoryun) <sub>&#64;HaykoKoryun</sub> | **26** | 35 | <sub>Yerevan, Armenia</sub> |
 | 324 | [Glak Gevorgian](https://github.com/Sp1ta4) <sub>&#64;Sp1ta4</sub> | **26** | 31 | <sub>Yerevan, Armenia</sub> |
 | 325 | [Alexander Zhdanovich](https://github.com/ALZHD) <sub>&#64;ALZHD</sub> | **26** | 27 | <sub>Armenia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,404 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,397 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 20 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,9 +6,9 @@
 "terms": {"count":174,"fingerprint":"174:3acc9df8"},
 "termIndex": 32,
 "specIndex": 0,
-"active": {"term":"Phnom Penh","kind":"users","queue":[{"metric":[12,23],"created":null,"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[0,11],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T07:30:20.297Z","stats":{"splits":23,"leaves":22,"pages":24}},
+"active": {"term":"Phnom Penh","kind":"users","queue":[{"metric":[6,11],"created":null,"cursor":"Y3Vyc29yOjEwMA==","page":3,"retrieved":100,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-23T07:30:20.297Z","stats":{"splits":24,"leaves":23,"pages":29}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":282,"pages":229,"accounts":6181},
+"stats": {"requests":288,"pages":234,"accounts":6407},
 "updatedAt": "2026-12-23T07:30:20.297Z"
 }

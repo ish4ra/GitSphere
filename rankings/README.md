@@ -315,7 +315,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 10 | 🇸🇧 [Solomon Islands](./solomon-islands.md) | 🟢 100 | 490 | <sub>h-a-s-k/clewd · ★ 128</sub> |
 | 11 | 🇵🇬 [Papua New Guinea](./papua-new-guinea.md) | 🟡 100 | 304 | <sub>n30dyn4m1c/gold-pro-scalper · ★ 40</sub> |
 | 12 | 🇹🇰 [Tokelau](./tokelau.md) | 🟢 43 | 249 | <sub>duboviy/minicache · ★ 79</sub> |
-| 13 | 🇫🇲 [Micronesia](./micronesia.md) | 🟢 100 | 125 | <sub>MotherSphere/NIKKE-Launcher-Check · ★ 120</sub> |
+| 13 | 🇫🇲 [Micronesia](./micronesia.md) | 🟢 100 | 126 | <sub>MotherSphere/NIKKE-Launcher-Check · ★ 121</sub> |
 | 14 | 🇬🇺 [Guam](./guam.md) | 🟢 100 | 122 | <sub>ThaumX/Accidental-Woman-Public · ★ 13</sub> |
 | 15 | 🇺🇲 [U.S. Outlying Islands](./u-s-outlying-islands.md) | 🟢 100 | 104 | <sub>realjarvis69/NintenDeck · ★ 25</sub> |
 | 16 | 🇵🇳 [Pitcairn Islands](./pitcairn-islands.md) | 🟢 62 | 99 | <sub>gsouf/google-url · ★ 57</sub> |

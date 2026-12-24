@@ -441,8 +441,8 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/elikibula"><img src="https://avatars.githubusercontent.com/u/17135080?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elikibula"><b>Eliki Bula</b></a><br><sub>&#64;elikibula · 0 followers</sub></td>
-<td align="right"><b>65</b></td>
-<td align="right">59</td>
+<td align="right"><b>66</b></td>
+<td align="right">60</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -467,19 +467,19 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/shaineshnand"><img src="https://avatars.githubusercontent.com/u/147680064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaineshnand"><b>Shainesh Nand</b></a><br><sub>&#64;shaineshnand · 4 followers</sub></td>
+<td><a href="https://github.com/zhenttang"><img src="https://avatars.githubusercontent.com/u/124014121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhenttang"><b>TangZhen</b></a><br><sub>&#64;zhenttang · 0 followers</sub></td>
 <td align="right"><b>63</b></td>
-<td align="right">48</td>
-<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/zhenttang"><img src="https://avatars.githubusercontent.com/u/124014121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zhenttang"><b>TangZhen</b></a><br><sub>&#64;zhenttang · 0 followers</sub></td>
-<td align="right"><b>63</b></td>
-<td align="right">0</td>
-<td align="right">4</td>
+<td><a href="https://github.com/shaineshnand"><img src="https://avatars.githubusercontent.com/u/147680064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shaineshnand"><b>Shainesh Nand</b></a><br><sub>&#64;shaineshnand · 4 followers</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">47</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

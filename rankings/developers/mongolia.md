@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 706</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/erdenekhuu-bot"><img src="https://avatars.githubusercontent.com/u/131874258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erdenekhuu-bot"><b>erdenee</b></a><br><sub>&#64;erdenekhuu-bot</sub></td>
-<td align="right"><b>397</b></td>
+<td align="right"><b>398</b></td>
 <td align="right">40</td>
 <td><sub>Ulaanbaatar</sub></td>
 </tr>
@@ -924,11 +924,11 @@
 | 282 | [Amartuvshin](https://github.com/Alizgaa) <sub>&#64;Alizgaa</sub> | **6** | 19 | <sub>Erdenet</sub> |
 | 283 | [Otgonbaatar](https://github.com/ook-cloud) <sub>&#64;ook-cloud</sub> | **6** | 19 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 284 | [Энх-амар](https://github.com/Enkh-amir) <sub>&#64;Enkh-amir</sub> | **6** | 17 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 285 | [TrueWarg](https://github.com/TrueWarg) <sub>&#64;TrueWarg</sub> | **6** | 16 | <sub>Mongolia</sub> |
-| 286 | [Dark Network](https://github.com/0x01369) <sub>&#64;0x01369</sub> | **6** | 15 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 287 | [Билгүүн](https://github.com/bilguunn0313) <sub>&#64;bilguunn0313</sub> | **6** | 15 | <sub>MONGOLIA</sub> |
-| 288 | [Erkhemtur](https://github.com/roaziy) <sub>&#64;roaziy</sub> | **6** | 15 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 289 | [Temuujin](https://github.com/Tommy9901) <sub>&#64;Tommy9901</sub> | **6** | 15 | <sub>Mongolia</sub> |
+| 285 | [Temuujin](https://github.com/Tommy9901) <sub>&#64;Tommy9901</sub> | **6** | 16 | <sub>Mongolia</sub> |
+| 286 | [TrueWarg](https://github.com/TrueWarg) <sub>&#64;TrueWarg</sub> | **6** | 16 | <sub>Mongolia</sub> |
+| 287 | [Dark Network](https://github.com/0x01369) <sub>&#64;0x01369</sub> | **6** | 15 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 288 | [Билгүүн](https://github.com/bilguunn0313) <sub>&#64;bilguunn0313</sub> | **6** | 15 | <sub>MONGOLIA</sub> |
+| 289 | [Erkhemtur](https://github.com/roaziy) <sub>&#64;roaziy</sub> | **6** | 15 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 290 | [Tsetsenbileg](https://github.com/Tsetsenbileg) <sub>&#64;Tsetsenbileg</sub> | **6** | 15 | <sub>UB, Mongolia</sub> |
 | 291 | [Batnyam Baasanjav](https://github.com/batnyam) <sub>&#64;batnyam</sub> | **6** | 14 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 292 | [Delgerdalai](https://github.com/delgerdalai) <sub>&#64;delgerdalai</sub> | **6** | 14 | <sub>Ulaanbaatar, Mongolia</sub> |
@@ -1686,7 +1686,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,945 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 69 of 152 in round 1.
+- **Location discovery:** term 72 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

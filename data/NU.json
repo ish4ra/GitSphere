@@ -5,7 +5,7 @@
 "country": {"code":"NU","name":"Niue","slug":"niue"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":40,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":6,"terms":20,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":40,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":20,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOQI2nkg","name":"contrib-pool-3-346","nameWithOwner":"ggai3/contrib-pool-3-346","url":"https://github.com/ggai3/contrib-pool-3-346","description":"Auto-generated repo for contributions","stars":5,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2025-10-25T07:32:11Z","pushedAt":"2025-10-25T07:34:43Z","archived":false,"owner":{"login":"ggai3","name":"Mark Caldwell","type":"User","url":"https://github.com/ggai3","location":"South Nathantown, Niue","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnk1OTMzOTA1MQ==","name":"learning","nameWithOwner":"duckls/learning","url":"https://github.com/duckls/learning","description":"Personal learning notes, as well as excellent article","stars":3,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2016-05-21T03:07:18Z","pushedAt":"2016-05-21T03:07:18Z","archived":false,"owner":{"login":"duckls","name":"zhouyou xiang","type":"User","url":"https://github.com/duckls","location":"0487 ,Jewell Locks ,Ardistown ,Arkansas ,Niue","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
@@ -48,8 +48,8 @@
   {"rank":39,"id":"R_kgDOGiHsXw","name":"Sherdkull","nameWithOwner":"Sherdkull/Sherdkull","url":"https://github.com/Sherdkull/Sherdkull","description":"Config files for my GitHub profile.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2021-12-14T23:22:14Z","pushedAt":"2022-09-23T16:55:18Z","archived":false,"owner":{"login":"Sherdkull","name":null,"type":"User","url":"https://github.com/Sherdkull","location":"Niue","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":40,"id":"R_kgDOM4cTdw","name":"zninjazibookscore","nameWithOwner":"zninjazibookscore/zninjazibookscore","url":"https://github.com/zninjazibookscore/zninjazibookscore","description":"Config files for my GitHub profile.","stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2024-09-28T11:04:51Z","pushedAt":"2024-09-28T11:05:09Z","archived":false,"owner":{"login":"zninjazibookscore","name":null,"type":"User","url":"https://github.com/zninjazibookscore","location":"Niue (NU)","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "1e0f09217c2f4533",
-"updatedAt": "2026-12-24T19:05:59.511Z",
+"contentHash": "1f1f627b97811851",
+"updatedAt": "2026-12-24T22:37:41.357Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-24T19:05:59.511Z"
+"generatedAt": "2026-12-24T22:37:41.357Z"
 }

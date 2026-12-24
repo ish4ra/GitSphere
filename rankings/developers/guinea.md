@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 531</sub> | <a href="../contributors/guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟢 246</sub></a> |
+| <a href="../guinea.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 530</sub> | <a href="../contributors/guinea.md">🔥<br><sub>Contributors</sub><br><sub>🟢 245</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>531</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>530</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;2.1k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/GN.json">JSON</a>
 
 </div>
 
@@ -725,7 +725,7 @@
 </tbody>
 </table>
 
-### Ranks 101–531
+### Ranks 101–530
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1083,102 +1083,101 @@
 | 441 | [Alpha&#95;C28](https://github.com/Ralph197-hub) <sub>&#64;Ralph197-hub</sub> | **0** | 1 | <sub>conakry</sub> |
 | 442 | [Hakim Konaté](https://github.com/Smnils) <sub>&#64;Smnils</sub> | **0** | 1 | <sub>Guinea</sub> |
 | 443 | [Solomon Wesley Sua](https://github.com/solowsua-png) <sub>&#64;solowsua-png</sub> | **0** | 1 | <sub>Port Moresby. Papua New Guinea</sub> |
-| 444 | [Emilio](https://github.com/thu78197) <sub>&#64;thu78197</sub> | **0** | 1 | <sub>Vieja Guinea</sub> |
-| 445 | [Toure](https://github.com/tizotoure) <sub>&#64;tizotoure</sub> | **0** | 1 | <sub>Guinée Conakry</sub> |
-| 446 | [Alpha Yaagouba Bah](https://github.com/Yaagouba) <sub>&#64;Yaagouba</sub> | **0** | 1 | <sub>Guinée conakry</sub> |
-| 447 | [Yaya boka](https://github.com/yc3705823-ctrl) <sub>&#64;yc3705823-ctrl</sub> | **0** | 1 | <sub>Guinée Conakry</sub> |
-| 448 | [01WalterCole](https://github.com/01WalterCole) <sub>&#64;01WalterCole</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 449 | [CAMARA Issa](https://github.com/62984) <sub>&#64;62984</sub> | **0** | 0 | <sub>Guinee</sub> |
-| 450 | [Francis](https://github.com/AlFranck) <sub>&#64;AlFranck</sub> | **0** | 0 | <sub>Conakry</sub> |
-| 451 | [Alhassane](https://github.com/alhassane123) <sub>&#64;alhassane123</sub> | **0** | 0 | <sub>Guinea,Conakry</sub> |
-| 452 | [Alpha Boubacar Diaby](https://github.com/alphatech03) <sub>&#64;alphatech03</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 453 | [ABSD](https://github.com/amadouaddvalis) <sub>&#64;amadouaddvalis</sub> | **0** | 0 | <sub>Conakry</sub> |
-| 454 | [Amadou Soromou](https://github.com/amadoualain1996-start) <sub>&#64;amadoualain1996-start</sub> | **0** | 0 | <sub>Guinée Conakry/ Coyah</sub> |
-| 455 | [Agence de la Maîtrise de l&#39;Énergie](https://github.com/AME1508) <sub>&#64;AME1508</sub> | **0** | 0 | <sub>Conakry, République de Guinée</sub> |
-| 456 | [Ansumana Kamara](https://github.com/Ansumana123) <sub>&#64;Ansumana123</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 457 | [Kolie](https://github.com/Bauxcoinsily1) <sub>&#64;Bauxcoinsily1</sub> | **0** | 0 | <sub>Guinée Conakry</sub> |
-| 458 | [Benjamin Cé Ougnan Kolié](https://github.com/BenjaminAceko) <sub>&#64;BenjaminAceko</sub> | **0** | 0 | <sub>Sangoyah, Conakry Guinée</sub> |
-| 459 | [E.M.A](https://github.com/bobo859) <sub>&#64;bobo859</sub> | **0** | 0 | <sub>Conakry</sub> |
-| 460 | [Hamed Salif CAMARA](https://github.com/camarahamedsalif-glitch) <sub>&#64;camarahamedsalif-glitch</sub> | **0** | 0 | <sub>GUINEE</sub> |
-| 461 | [Scripty Paya](https://github.com/cartypaya) <sub>&#64;cartypaya</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 462 | [Cheick fantamady kolie](https://github.com/cheickkolie25) <sub>&#64;cheickkolie25</sub> | **0** | 0 | <sub>Conakry</sub> |
-| 463 | [CISSE FODE](https://github.com/cisse-224) <sub>&#64;cisse-224</sub> | **0** | 0 | <sub>Guinée-Conakry</sub> |
-| 464 | [Desmond Kipan](https://github.com/DEEZAINER) <sub>&#64;DEEZAINER</sub> | **0** | 0 | <sub>Port Moresby Papua New Guinea</sub> |
-| 465 | [JALINDU IT SERVICE](https://github.com/dkjalindu-prog) <sub>&#64;dkjalindu-prog</sub> | **0** | 0 | <sub>Goroka Papua New Guinea</sub> |
-| 466 | [SimarTech](https://github.com/dmarliaa) <sub>&#64;dmarliaa</sub> | **0** | 0 | <sub>Keitaya/Guinée-conakry</sub> |
-| 467 | [SIAKA DIAWARA ET ABOUBACAR DOUMBOUYA](https://github.com/dsiaka827-design) <sub>&#64;dsiaka827-design</sub> | **0** | 0 | <sub>Conakry, Guinée</sub> |
-| 468 | [Digital Pay Guinée](https://github.com/dylan-dfx) <sub>&#64;dylan-dfx</sub> | **0** | 0 | <sub>Faranah, Guinée</sub> |
-| 469 | [ELHADJ BOUBACAR DIALLO](https://github.com/Eboubacar907) <sub>&#64;Eboubacar907</sub> | **0** | 0 | <sub>GUINEA</sub> |
-| 470 | [Elhadj](https://github.com/elhadjdev) <sub>&#64;elhadjdev</sub> | **0** | 0 | <sub>Guinée, Conakry</sub> |
-| 471 | [Loua Ben](https://github.com/eliseebenloua) <sub>&#64;eliseebenloua</sub> | **0** | 0 | <sub>Conakry</sub> |
-| 472 | [Emile Fode Guilavogui](https://github.com/emile-fode) <sub>&#64;emile-fode</sub> | **0** | 0 | <sub>Dubreka Guinea</sub> |
-| 473 | [Eshmel Barry](https://github.com/Eshmel-Barry) <sub>&#64;Eshmel-Barry</sub> | **0** | 0 | <sub>Conakry</sub> |
-| 474 | [FBKADigite](https://github.com/FBKADigite) <sub>&#64;FBKADigite</sub> | **0** | 0 | <sub>Conakry, Guinée</sub> |
-| 475 | [Le vieux Gaston Loua](https://github.com/Glevwal24) <sub>&#64;Glevwal24</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 476 | [GNC KIABI](https://github.com/gnckiabi-prog) <sub>&#64;gnckiabi-prog</sub> | **0** | 0 | <sub>Guinée Conakry</sub> |
-| 477 | [GOURESSY IBRAHIMA](https://github.com/GOURESSY) <sub>&#64;GOURESSY</sub> | **0** | 0 | <sub>GUINEA</sub> |
-| 478 | [Mamadou Mouctar Barry](https://github.com/gubaggs) <sub>&#64;gubaggs</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 479 | [Guezz CrossStyle](https://github.com/guezzcrossstyle) <sub>&#64;guezzcrossstyle</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 480 | [GBAMOU Antoine](https://github.com/guineanfowl146) <sub>&#64;guineanfowl146</sub> | **0** | 0 | <sub>Dixinn, Conakry, Guinée</sub> |
-| 481 | [Gustave HABA](https://github.com/gustavehaba) <sub>&#64;gustavehaba</sub> | **0** | 0 | <sub>CONAKRY - REP. DE GUINEE</sub> |
-| 482 | [Raymond Rarapi](https://github.com/h5y8gpdk4r-coder) <sub>&#64;h5y8gpdk4r-coder</sub> | **0** | 0 | <sub>Port Moresby the capital city o…</sub> |
-| 483 | [barema](https://github.com/horebarema12) <sub>&#64;horebarema12</sub> | **0** | 0 | <sub>guinea</sub> |
-| 484 | [Jack Karus](https://github.com/jackkarus) <sub>&#64;jackkarus</sub> | **0** | 0 | <sub>Lae 411, Morobe Province Papua…</sub> |
-| 485 | [Julian-GI-Camara](https://github.com/Julien-CAMARA-GI) <sub>&#64;Julien-CAMARA-GI</sub> | **0** | 0 | <sub>GUINEE-CONAKRY</sub> |
-| 486 | [Kamein](https://github.com/kamein-gn) <sub>&#64;kamein-gn</sub> | **0** | 0 | <sub>Guinea, Conakry</sub> |
-| 487 | [camara kerfala marie](https://github.com/kerssus) <sub>&#64;kerssus</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 488 | [Allip](https://github.com/lamah14) <sub>&#64;lamah14</sub> | **0** | 0 | <sub>Conakry, Guinea</sub> |
-| 489 | [Haomou Alexandre Nyankoye](https://github.com/LeFaucon224) <sub>&#64;LeFaucon224</sub> | **0** | 0 | <sub>Guinée, Conakry Keitayah</sub> |
-| 490 | [mafinditech](https://github.com/mafinditech) <sub>&#64;mafinditech</sub> | **0** | 0 | <sub>CONAKRY</sub> |
-| 491 | [magentamonkeyro](https://github.com/magentamonkeyro) <sub>&#64;magentamonkeyro</sub> | **0** | 0 | <sub>Papa New Guinea</sub> |
-| 492 | [MrYans](https://github.com/MAIIBYANS) <sub>&#64;MAIIBYANS</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 493 | [MAMADI TRAORÉ](https://github.com/mamadytraore96) <sub>&#64;mamadytraore96</sub> | **0** | 0 | <sub>Guinée conakry, Kankan, kérouan…</sub> |
-| 494 | [maralicesarl](https://github.com/maralicesarl-svg) <sub>&#64;maralicesarl-svg</sub> | **0** | 0 | <sub>Madina-Ecole / Conakry / Guinée</sub> |
-| 495 | [Mamadou Mouctar SOW](https://github.com/mmsowdev) <sub>&#64;mmsowdev</sub> | **0** | 0 | <sub>Conakry, Guinea</sub> |
-| 496 | [Mohamed camara](https://github.com/Mohamed24syli) <sub>&#64;Mohamed24syli</sub> | **0** | 0 | <sub>Guinée, Conakry</sub> |
-| 497 | [Mohamed Lamine Camara](https://github.com/mohamedlam765-prog) <sub>&#64;mohamedlam765-prog</sub> | **0** | 0 | <sub>Conakry, Guinée</sub> |
-| 498 | [Mohamed Sylla](https://github.com/mohamedsyllat465-cmyk) <sub>&#64;mohamedsyllat465-cmyk</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 499 | [Moniakh Guinée](https://github.com/moniakh) <sub>&#64;moniakh</sub> | **0** | 0 | <sub>Guinée, Conakry</sub> |
-| 500 | [Diallo](https://github.com/mouctarjalloh) <sub>&#64;mouctarjalloh</sub> | **0** | 0 | <sub>Guinee</sub> |
+| 444 | [Toure](https://github.com/tizotoure) <sub>&#64;tizotoure</sub> | **0** | 1 | <sub>Guinée Conakry</sub> |
+| 445 | [Alpha Yaagouba Bah](https://github.com/Yaagouba) <sub>&#64;Yaagouba</sub> | **0** | 1 | <sub>Guinée conakry</sub> |
+| 446 | [Yaya boka](https://github.com/yc3705823-ctrl) <sub>&#64;yc3705823-ctrl</sub> | **0** | 1 | <sub>Guinée Conakry</sub> |
+| 447 | [01WalterCole](https://github.com/01WalterCole) <sub>&#64;01WalterCole</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 448 | [CAMARA Issa](https://github.com/62984) <sub>&#64;62984</sub> | **0** | 0 | <sub>Guinee</sub> |
+| 449 | [Francis](https://github.com/AlFranck) <sub>&#64;AlFranck</sub> | **0** | 0 | <sub>Conakry</sub> |
+| 450 | [Alhassane](https://github.com/alhassane123) <sub>&#64;alhassane123</sub> | **0** | 0 | <sub>Guinea,Conakry</sub> |
+| 451 | [Alpha Boubacar Diaby](https://github.com/alphatech03) <sub>&#64;alphatech03</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 452 | [ABSD](https://github.com/amadouaddvalis) <sub>&#64;amadouaddvalis</sub> | **0** | 0 | <sub>Conakry</sub> |
+| 453 | [Amadou Soromou](https://github.com/amadoualain1996-start) <sub>&#64;amadoualain1996-start</sub> | **0** | 0 | <sub>Guinée Conakry/ Coyah</sub> |
+| 454 | [Agence de la Maîtrise de l&#39;Énergie](https://github.com/AME1508) <sub>&#64;AME1508</sub> | **0** | 0 | <sub>Conakry, République de Guinée</sub> |
+| 455 | [Ansumana Kamara](https://github.com/Ansumana123) <sub>&#64;Ansumana123</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 456 | [Kolie](https://github.com/Bauxcoinsily1) <sub>&#64;Bauxcoinsily1</sub> | **0** | 0 | <sub>Guinée Conakry</sub> |
+| 457 | [Benjamin Cé Ougnan Kolié](https://github.com/BenjaminAceko) <sub>&#64;BenjaminAceko</sub> | **0** | 0 | <sub>Sangoyah, Conakry Guinée</sub> |
+| 458 | [E.M.A](https://github.com/bobo859) <sub>&#64;bobo859</sub> | **0** | 0 | <sub>Conakry</sub> |
+| 459 | [Hamed Salif CAMARA](https://github.com/camarahamedsalif-glitch) <sub>&#64;camarahamedsalif-glitch</sub> | **0** | 0 | <sub>GUINEE</sub> |
+| 460 | [Scripty Paya](https://github.com/cartypaya) <sub>&#64;cartypaya</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 461 | [Cheick fantamady kolie](https://github.com/cheickkolie25) <sub>&#64;cheickkolie25</sub> | **0** | 0 | <sub>Conakry</sub> |
+| 462 | [CISSE FODE](https://github.com/cisse-224) <sub>&#64;cisse-224</sub> | **0** | 0 | <sub>Guinée-Conakry</sub> |
+| 463 | [Desmond Kipan](https://github.com/DEEZAINER) <sub>&#64;DEEZAINER</sub> | **0** | 0 | <sub>Port Moresby Papua New Guinea</sub> |
+| 464 | [JALINDU IT SERVICE](https://github.com/dkjalindu-prog) <sub>&#64;dkjalindu-prog</sub> | **0** | 0 | <sub>Goroka Papua New Guinea</sub> |
+| 465 | [SimarTech](https://github.com/dmarliaa) <sub>&#64;dmarliaa</sub> | **0** | 0 | <sub>Keitaya/Guinée-conakry</sub> |
+| 466 | [SIAKA DIAWARA ET ABOUBACAR DOUMBOUYA](https://github.com/dsiaka827-design) <sub>&#64;dsiaka827-design</sub> | **0** | 0 | <sub>Conakry, Guinée</sub> |
+| 467 | [Digital Pay Guinée](https://github.com/dylan-dfx) <sub>&#64;dylan-dfx</sub> | **0** | 0 | <sub>Faranah, Guinée</sub> |
+| 468 | [ELHADJ BOUBACAR DIALLO](https://github.com/Eboubacar907) <sub>&#64;Eboubacar907</sub> | **0** | 0 | <sub>GUINEA</sub> |
+| 469 | [Elhadj](https://github.com/elhadjdev) <sub>&#64;elhadjdev</sub> | **0** | 0 | <sub>Guinée, Conakry</sub> |
+| 470 | [Loua Ben](https://github.com/eliseebenloua) <sub>&#64;eliseebenloua</sub> | **0** | 0 | <sub>Conakry</sub> |
+| 471 | [Emile Fode Guilavogui](https://github.com/emile-fode) <sub>&#64;emile-fode</sub> | **0** | 0 | <sub>Dubreka Guinea</sub> |
+| 472 | [Eshmel Barry](https://github.com/Eshmel-Barry) <sub>&#64;Eshmel-Barry</sub> | **0** | 0 | <sub>Conakry</sub> |
+| 473 | [FBKADigite](https://github.com/FBKADigite) <sub>&#64;FBKADigite</sub> | **0** | 0 | <sub>Conakry, Guinée</sub> |
+| 474 | [Le vieux Gaston Loua](https://github.com/Glevwal24) <sub>&#64;Glevwal24</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 475 | [GNC KIABI](https://github.com/gnckiabi-prog) <sub>&#64;gnckiabi-prog</sub> | **0** | 0 | <sub>Guinée Conakry</sub> |
+| 476 | [GOURESSY IBRAHIMA](https://github.com/GOURESSY) <sub>&#64;GOURESSY</sub> | **0** | 0 | <sub>GUINEA</sub> |
+| 477 | [Mamadou Mouctar Barry](https://github.com/gubaggs) <sub>&#64;gubaggs</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 478 | [Guezz CrossStyle](https://github.com/guezzcrossstyle) <sub>&#64;guezzcrossstyle</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 479 | [GBAMOU Antoine](https://github.com/guineanfowl146) <sub>&#64;guineanfowl146</sub> | **0** | 0 | <sub>Dixinn, Conakry, Guinée</sub> |
+| 480 | [Gustave HABA](https://github.com/gustavehaba) <sub>&#64;gustavehaba</sub> | **0** | 0 | <sub>CONAKRY - REP. DE GUINEE</sub> |
+| 481 | [Raymond Rarapi](https://github.com/h5y8gpdk4r-coder) <sub>&#64;h5y8gpdk4r-coder</sub> | **0** | 0 | <sub>Port Moresby the capital city o…</sub> |
+| 482 | [barema](https://github.com/horebarema12) <sub>&#64;horebarema12</sub> | **0** | 0 | <sub>guinea</sub> |
+| 483 | [Jack Karus](https://github.com/jackkarus) <sub>&#64;jackkarus</sub> | **0** | 0 | <sub>Lae 411, Morobe Province Papua…</sub> |
+| 484 | [Julian-GI-Camara](https://github.com/Julien-CAMARA-GI) <sub>&#64;Julien-CAMARA-GI</sub> | **0** | 0 | <sub>GUINEE-CONAKRY</sub> |
+| 485 | [Kamein](https://github.com/kamein-gn) <sub>&#64;kamein-gn</sub> | **0** | 0 | <sub>Guinea, Conakry</sub> |
+| 486 | [camara kerfala marie](https://github.com/kerssus) <sub>&#64;kerssus</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 487 | [Allip](https://github.com/lamah14) <sub>&#64;lamah14</sub> | **0** | 0 | <sub>Conakry, Guinea</sub> |
+| 488 | [Haomou Alexandre Nyankoye](https://github.com/LeFaucon224) <sub>&#64;LeFaucon224</sub> | **0** | 0 | <sub>Guinée, Conakry Keitayah</sub> |
+| 489 | [mafinditech](https://github.com/mafinditech) <sub>&#64;mafinditech</sub> | **0** | 0 | <sub>CONAKRY</sub> |
+| 490 | [magentamonkeyro](https://github.com/magentamonkeyro) <sub>&#64;magentamonkeyro</sub> | **0** | 0 | <sub>Papa New Guinea</sub> |
+| 491 | [MrYans](https://github.com/MAIIBYANS) <sub>&#64;MAIIBYANS</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 492 | [MAMADI TRAORÉ](https://github.com/mamadytraore96) <sub>&#64;mamadytraore96</sub> | **0** | 0 | <sub>Guinée conakry, Kankan, kérouan…</sub> |
+| 493 | [maralicesarl](https://github.com/maralicesarl-svg) <sub>&#64;maralicesarl-svg</sub> | **0** | 0 | <sub>Madina-Ecole / Conakry / Guinée</sub> |
+| 494 | [Mamadou Mouctar SOW](https://github.com/mmsowdev) <sub>&#64;mmsowdev</sub> | **0** | 0 | <sub>Conakry, Guinea</sub> |
+| 495 | [Mohamed camara](https://github.com/Mohamed24syli) <sub>&#64;Mohamed24syli</sub> | **0** | 0 | <sub>Guinée, Conakry</sub> |
+| 496 | [Mohamed Lamine Camara](https://github.com/mohamedlam765-prog) <sub>&#64;mohamedlam765-prog</sub> | **0** | 0 | <sub>Conakry, Guinée</sub> |
+| 497 | [Mohamed Sylla](https://github.com/mohamedsyllat465-cmyk) <sub>&#64;mohamedsyllat465-cmyk</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 498 | [Moniakh Guinée](https://github.com/moniakh) <sub>&#64;moniakh</sub> | **0** | 0 | <sub>Guinée, Conakry</sub> |
+| 499 | [Diallo](https://github.com/mouctarjalloh) <sub>&#64;mouctarjalloh</sub> | **0** | 0 | <sub>Guinee</sub> |
+| 500 | [MAk FAF 224](https://github.com/Moud55) <sub>&#64;Moud55</sub> | **0** | 0 | <sub>conakry</sub> |
 
 </details>
 
 <details>
-<summary><b>Ranks 501–531</b></summary>
+<summary><b>Ranks 501–530</b></summary>
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 501 | [MAk FAF 224](https://github.com/Moud55) <sub>&#64;Moud55</sub> | **0** | 0 | <sub>conakry</sub> |
-| 502 | [Moussa Saran OULARÉ](https://github.com/moussa-tindo) <sub>&#64;moussa-tindo</sub> | **0** | 0 | <sub>Guinée Conakry</sub> |
-| 503 | [David Doxa](https://github.com/ndongdavidella-gif) <sub>&#64;ndongdavidella-gif</sub> | **0** | 0 | <sub>Conakry</sub> |
-| 504 | [Nèma Pierre KOUROUMA](https://github.com/nemapierrekourouma-cyber) <sub>&#64;nemapierrekourouma-cyber</sub> | **0** | 0 | <sub>Sonfonia, commune de Ratoma, Co…</sub> |
-| 505 | [Mackandal Dardaye Sidibe](https://github.com/NOBL3SS3) <sub>&#64;NOBL3SS3</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 506 | [Felix Nnoowa](https://github.com/NowaFelix) <sub>&#64;NowaFelix</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 507 | [Ballatagui](https://github.com/pendessamohamed12-stack) <sub>&#64;pendessamohamed12-stack</sub> | **0** | 0 | <sub>Conakry Guinée</sub> |
-| 508 | [penielvision](https://github.com/penielvision) <sub>&#64;penielvision</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 509 | [Popopipo](https://github.com/popopipo-official) <sub>&#64;popopipo-official</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 510 | [Qorvian](https://github.com/Qorvian) <sub>&#64;Qorvian</sub> | **0** | 0 | <sub>Conakry, Guinée</sub> |
-| 511 | [RiskyDiesel](https://github.com/RiskyDiesel) <sub>&#64;RiskyDiesel</sub> | **0** | 0 | <sub>Port Moresby Papua New Guinea</sub> |
-| 512 | [Salihan Bayo](https://github.com/Salihanbayo) <sub>&#64;Salihanbayo</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 513 | [Saran Sanoh](https://github.com/saransanoh098-alt) <sub>&#64;saransanoh098-alt</sub> | **0** | 0 | <sub>Conakry, Guinée</sub> |
-| 514 | [Sashabelov111](https://github.com/Sashabelov111) <sub>&#64;Sashabelov111</sub> | **0** | 0 | <sub>Александрия ,Нова Гвинея</sub> |
-| 515 | [Camara](https://github.com/sekouporet) <sub>&#64;sekouporet</sub> | **0** | 0 | <sub>kouroussa</sub> |
-| 516 | [SlayerAlpha](https://github.com/SlayerAlpha) <sub>&#64;SlayerAlpha</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 517 | [smanconde](https://github.com/smaneba) <sub>&#64;smaneba</sub> | **0** | 0 | <sub>Conakry, Guinea</sub> |
-| 518 | [Smart sombie](https://github.com/Smart-glitch) <sub>&#64;Smart-glitch</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 519 | [Nobe224](https://github.com/sow523531-jpg) <sub>&#64;sow523531-jpg</sub> | **0** | 0 | <sub>Guinèa Conakry</sub> |
-| 520 | [SyliDev](https://github.com/SyliDev) <sub>&#64;SyliDev</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 521 | [TechEzy525](https://github.com/Techezy525) <sub>&#64;Techezy525</sub> | **0** | 0 | <sub>Papu New Guinea</sub> |
-| 522 | [Tony Jones](https://github.com/thedevghost007) <sub>&#64;thedevghost007</sub> | **0** | 0 | <sub>Conakry</sub> |
-| 523 | [YaOriginalLife](https://github.com/ThePapeee) <sub>&#64;ThePapeee</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 524 | [Ferdi](https://github.com/TheSpinXD) <sub>&#64;TheSpinXD</sub> | **0** | 0 | <sub>Guinea</sub> |
-| 525 | [Total Graphics GN](https://github.com/totalgraphicguinee) <sub>&#64;totalgraphicguinee</sub> | **0** | 0 | <sub>Guinée Conakry</sub> |
-| 526 | [Bâté Guinée](https://github.com/traore77) <sub>&#64;traore77</sub> | **0** | 0 | <sub>Guinée, Conakry</sub> |
-| 527 | [UNIVERS TECH GROUP](https://github.com/universgroup) <sub>&#64;universgroup</sub> | **0** | 0 | <sub>Conakry, Rep de Guinée</sub> |
-| 528 | [Wattane-Dev](https://github.com/wattaneamara-a11y) <sub>&#64;wattaneamara-a11y</sub> | **0** | 0 | <sub>Conakry</sub> |
-| 529 | [James Yalo](https://github.com/YALOjames) <sub>&#64;YALOjames</sub> | **0** | 0 | <sub>Australia &amp; Papua New Guinea</sub> |
-| 530 | [Yao Fofana](https://github.com/yaocom235) <sub>&#64;yaocom235</sub> | **0** | 0 | <sub>conakry</sub> |
-| 531 | [YUHTECH-MULTISERVICES](https://github.com/yuhtechmultiservices-rgb) <sub>&#64;yuhtechmultiservices-rgb</sub> | **0** | 0 | <sub>MALABO EQUATORIAL GUINEA</sub> |
+| 501 | [Moussa Saran OULARÉ](https://github.com/moussa-tindo) <sub>&#64;moussa-tindo</sub> | **0** | 0 | <sub>Guinée Conakry</sub> |
+| 502 | [David Doxa](https://github.com/ndongdavidella-gif) <sub>&#64;ndongdavidella-gif</sub> | **0** | 0 | <sub>Conakry</sub> |
+| 503 | [Nèma Pierre KOUROUMA](https://github.com/nemapierrekourouma-cyber) <sub>&#64;nemapierrekourouma-cyber</sub> | **0** | 0 | <sub>Sonfonia, commune de Ratoma, Co…</sub> |
+| 504 | [Mackandal Dardaye Sidibe](https://github.com/NOBL3SS3) <sub>&#64;NOBL3SS3</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 505 | [Felix Nnoowa](https://github.com/NowaFelix) <sub>&#64;NowaFelix</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 506 | [Ballatagui](https://github.com/pendessamohamed12-stack) <sub>&#64;pendessamohamed12-stack</sub> | **0** | 0 | <sub>Conakry Guinée</sub> |
+| 507 | [penielvision](https://github.com/penielvision) <sub>&#64;penielvision</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 508 | [Popopipo](https://github.com/popopipo-official) <sub>&#64;popopipo-official</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 509 | [Qorvian](https://github.com/Qorvian) <sub>&#64;Qorvian</sub> | **0** | 0 | <sub>Conakry, Guinée</sub> |
+| 510 | [RiskyDiesel](https://github.com/RiskyDiesel) <sub>&#64;RiskyDiesel</sub> | **0** | 0 | <sub>Port Moresby Papua New Guinea</sub> |
+| 511 | [Salihan Bayo](https://github.com/Salihanbayo) <sub>&#64;Salihanbayo</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 512 | [Saran Sanoh](https://github.com/saransanoh098-alt) <sub>&#64;saransanoh098-alt</sub> | **0** | 0 | <sub>Conakry, Guinée</sub> |
+| 513 | [Sashabelov111](https://github.com/Sashabelov111) <sub>&#64;Sashabelov111</sub> | **0** | 0 | <sub>Александрия ,Нова Гвинея</sub> |
+| 514 | [Camara](https://github.com/sekouporet) <sub>&#64;sekouporet</sub> | **0** | 0 | <sub>kouroussa</sub> |
+| 515 | [SlayerAlpha](https://github.com/SlayerAlpha) <sub>&#64;SlayerAlpha</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 516 | [smanconde](https://github.com/smaneba) <sub>&#64;smaneba</sub> | **0** | 0 | <sub>Conakry, Guinea</sub> |
+| 517 | [Smart sombie](https://github.com/Smart-glitch) <sub>&#64;Smart-glitch</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 518 | [Nobe224](https://github.com/sow523531-jpg) <sub>&#64;sow523531-jpg</sub> | **0** | 0 | <sub>Guinèa Conakry</sub> |
+| 519 | [SyliDev](https://github.com/SyliDev) <sub>&#64;SyliDev</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 520 | [TechEzy525](https://github.com/Techezy525) <sub>&#64;Techezy525</sub> | **0** | 0 | <sub>Papu New Guinea</sub> |
+| 521 | [Tony Jones](https://github.com/thedevghost007) <sub>&#64;thedevghost007</sub> | **0** | 0 | <sub>Conakry</sub> |
+| 522 | [YaOriginalLife](https://github.com/ThePapeee) <sub>&#64;ThePapeee</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 523 | [Ferdi](https://github.com/TheSpinXD) <sub>&#64;TheSpinXD</sub> | **0** | 0 | <sub>Guinea</sub> |
+| 524 | [Total Graphics GN](https://github.com/totalgraphicguinee) <sub>&#64;totalgraphicguinee</sub> | **0** | 0 | <sub>Guinée Conakry</sub> |
+| 525 | [Bâté Guinée](https://github.com/traore77) <sub>&#64;traore77</sub> | **0** | 0 | <sub>Guinée, Conakry</sub> |
+| 526 | [UNIVERS TECH GROUP](https://github.com/universgroup) <sub>&#64;universgroup</sub> | **0** | 0 | <sub>Conakry, Rep de Guinée</sub> |
+| 527 | [Wattane-Dev](https://github.com/wattaneamara-a11y) <sub>&#64;wattaneamara-a11y</sub> | **0** | 0 | <sub>Conakry</sub> |
+| 528 | [James Yalo](https://github.com/YALOjames) <sub>&#64;YALOjames</sub> | **0** | 0 | <sub>Australia &amp; Papua New Guinea</sub> |
+| 529 | [Yao Fofana](https://github.com/yaocom235) <sub>&#64;yaocom235</sub> | **0** | 0 | <sub>conakry</sub> |
+| 530 | [YUHTECH-MULTISERVICES](https://github.com/yuhtechmultiservices-rgb) <sub>&#64;yuhtechmultiservices-rgb</sub> | **0** | 0 | <sub>MALABO EQUATORIAL GUINEA</sub> |
 
 </details>
 
@@ -1209,7 +1208,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 531 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 530 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

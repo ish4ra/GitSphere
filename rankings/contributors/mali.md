@@ -666,8 +666,8 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/ayneha-songhay"><img src="https://avatars.githubusercontent.com/u/321747383?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ayneha-songhay"><b>AYNEHA</b></a><br><sub>&#64;ayneha-songhay · 1 followers</sub></td>
-<td align="right"><b>68</b></td>
-<td align="right">64</td>
+<td align="right"><b>72</b></td>
+<td align="right">68</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1172,9 +1172,9 @@
 | 328 | [Zoumana Almamy Coulibaly](https://github.com/zoualmamy) <sub>&#64;zoualmamy</sub> | **1** | 0 | 0 | 0 | 1 |
 | 329 | [Arouna Sangaré](https://github.com/arounas3) <sub>&#64;arounas3</sub> | **1** | 0 | 0 | 0 | 0 |
 | 330 | [Bah Aly](https://github.com/bahaly) <sub>&#64;bahaly</sub> | **1** | 0 | 0 | 0 | 0 |
-| 331 | [Mohamed-ux-lab](https://github.com/Mohamed-ux-lab) <sub>&#64;Mohamed-ux-lab</sub> | **1** | 0 | 0 | 0 | 0 |
-| 332 | [Yalcouyé Mamoutou](https://github.com/yalcouyemamoutou-hub) <sub>&#64;yalcouyemamoutou-hub</sub> | **1** | 0 | 0 | 0 | 0 |
-| 333 | [Boubacar Brehima Coulibaly](https://github.com/BoubacarBrehimaCoulibaly) <sub>&#64;BoubacarBrehimaCoulibaly</sub> | **1** | 0 | 0 | 0 | 0 |
+| 331 | [Boubacar Brehima Coulibaly](https://github.com/BoubacarBrehimaCoulibaly) <sub>&#64;BoubacarBrehimaCoulibaly</sub> | **1** | 0 | 0 | 0 | 0 |
+| 332 | [Mohamed-ux-lab](https://github.com/Mohamed-ux-lab) <sub>&#64;Mohamed-ux-lab</sub> | **1** | 0 | 0 | 0 | 0 |
+| 333 | [Yalcouyé Mamoutou](https://github.com/yalcouyemamoutou-hub) <sub>&#64;yalcouyemamoutou-hub</sub> | **1** | 0 | 0 | 0 | 0 |
 | 334 | [Luke Tamou Koné](https://github.com/lukekone) <sub>&#64;lukekone</sub> | **1** | 0 | 0 | 0 | 0 |
 | 335 | [Mamadou A Maiga](https://github.com/M2AML) <sub>&#64;M2AML</sub> | **1** | 0 | 0 | 0 | 0 |
 | 336 | [Mamadou](https://github.com/Mamadou-Coulibaly) <sub>&#64;Mamadou-Coulibaly</sub> | **1** | 0 | 0 | 0 | 0 |

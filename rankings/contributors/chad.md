@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../chad.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/chad.md">👥<br><sub>Developers</sub><br><sub>🟢 337</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 153</sub> |
+| <a href="../chad.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/chad.md">👥<br><sub>Developers</sub><br><sub>🟢 337</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 152</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>153</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>152</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TD.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–153
+### Ranks 101–152
 
 <details>
-<summary><b>Ranks 101–153</b></summary>
+<summary><b>Ranks 101–152</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -981,12 +981,11 @@
 | 145 | [Manso Empire](https://github.com/mansoempire) <sub>&#64;mansoempire</sub> | **1** | 0 | 0 | 0 | 0 |
 | 146 | [MBC-235](https://github.com/martybabacisse-collab) <sub>&#64;martybabacisse-collab</sub> | **1** | 0 | 0 | 0 | 0 |
 | 147 | [Sylvère MBAI-OGOM](https://github.com/mbaiogomsylvere) <sub>&#64;mbaiogomsylvere</sub> | **1** | 0 | 0 | 0 | 0 |
-| 148 | [Ndilnodji](https://github.com/ndilnodji235) <sub>&#64;ndilnodji235</sub> | **1** | 0 | 0 | 0 | 0 |
-| 149 | [Ndomich KGB](https://github.com/Ndomichkgb) <sub>&#64;Ndomichkgb</sub> | **1** | 0 | 0 | 0 | 0 |
-| 150 | [pen-network](https://github.com/pen-network) <sub>&#64;pen-network</sub> | **1** | 0 | 0 | 0 | 0 |
-| 151 | [RIBAT FINANCES](https://github.com/ribatfinances) <sub>&#64;ribatfinances</sub> | **1** | 0 | 0 | 0 | 0 |
-| 152 | [SOBDIBE Padeuh](https://github.com/sobdibepadeuh3-wq) <sub>&#64;sobdibepadeuh3-wq</sub> | **1** | 0 | 0 | 0 | 0 |
-| 153 | [Sogeccom](https://github.com/sogeccom-chad) <sub>&#64;sogeccom-chad</sub> | **1** | 0 | 0 | 0 | 0 |
+| 148 | [Ndomich KGB](https://github.com/Ndomichkgb) <sub>&#64;Ndomichkgb</sub> | **1** | 0 | 0 | 0 | 0 |
+| 149 | [pen-network](https://github.com/pen-network) <sub>&#64;pen-network</sub> | **1** | 0 | 0 | 0 | 0 |
+| 150 | [RIBAT FINANCES](https://github.com/ribatfinances) <sub>&#64;ribatfinances</sub> | **1** | 0 | 0 | 0 | 0 |
+| 151 | [SOBDIBE Padeuh](https://github.com/sobdibepadeuh3-wq) <sub>&#64;sobdibepadeuh3-wq</sub> | **1** | 0 | 0 | 0 | 0 |
+| 152 | [Sogeccom](https://github.com/sogeccom-chad) <sub>&#64;sogeccom-chad</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

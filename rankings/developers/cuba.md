@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 932</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -423,59 +423,59 @@
 </tr>
 <tr>
 <td align="right">58</td>
-<td><a href="https://github.com/arnelglez"><img src="https://avatars.githubusercontent.com/u/110951872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnelglez"><b>Arnel González Rodríguez</b></a><br><sub>&#64;arnelglez</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">15</td>
-<td><sub>Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">59</td>
 <td><a href="https://github.com/reneespinosa"><img src="https://avatars.githubusercontent.com/u/130246934?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/reneespinosa"><b>René Espinosa Arteaga</b></a><br><sub>&#64;reneespinosa</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">12</td>
 <td><sub>Santa Clara , Villa Clara , Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">59</td>
 <td><a href="https://github.com/llamaret"><img src="https://avatars.githubusercontent.com/u/27508028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/llamaret"><b>Maikel Llamaret Heredia</b></a><br><sub>&#64;llamaret</sub></td>
 <td align="right"><b>35</b></td>
 <td align="right">7</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/yeikel16"><img src="https://avatars.githubusercontent.com/u/26438532?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yeikel16"><b>Yeikel Uriarte Arteaga</b></a><br><sub>&#64;yeikel16</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">70</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">61</td>
 <td><a href="https://github.com/egmaleta"><img src="https://avatars.githubusercontent.com/u/57372721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/egmaleta"><b>Eduardo García Maleta</b></a><br><sub>&#64;egmaleta</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">37</td>
 <td><sub>Havana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/Zykl0pz"><img src="https://avatars.githubusercontent.com/u/205447614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zykl0pz"><b>Leonardo David Guirado García</b></a><br><sub>&#64;Zykl0pz</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">15</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/pfrito"><img src="https://avatars.githubusercontent.com/u/109175632?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pfrito"><b>Carlos Morell</b></a><br><sub>&#64;pfrito</sub></td>
 <td align="right"><b>34</b></td>
 <td align="right">13</td>
 <td><sub>Santa Clara, Villa Clara, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/towelie-towel"><img src="https://avatars.githubusercontent.com/u/100803609?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/towelie-towel"><b>Julio López</b></a><br><sub>&#64;towelie-towel</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">51</td>
 <td><sub>La Habana, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
+<td><a href="https://github.com/arnelglez"><img src="https://avatars.githubusercontent.com/u/110951872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arnelglez"><b>Arnel González Rodríguez</b></a><br><sub>&#64;arnelglez</sub></td>
+<td align="right"><b>33</b></td>
+<td align="right">15</td>
+<td><sub>Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -1272,9 +1272,9 @@
 | 622 | [Nilmar Sánchez Muguercia](https://github.com/nilmarsm86) <sub>&#64;nilmarsm86</sub> | **4** | 19 | <sub>La Habana, Cuba</sub> |
 | 623 | [Jessica Aidyl](https://github.com/Aidyl98) <sub>&#64;Aidyl98</sub> | **4** | 18 | <sub>Cuba, Habana</sub> |
 | 624 | [Lian Castellon](https://github.com/liancastellon) <sub>&#64;liancastellon</sub> | **4** | 18 | <sub>Yaguajay, SSP, Cuba</sub> |
-| 625 | [Antonio](https://github.com/T0N1-Dev) <sub>&#64;T0N1-Dev</sub> | **4** | 17 | <sub>La Habana/Cuba</sub> |
-| 626 | [Ernesto de la Cruz Guevara Ramírez](https://github.com/codefull) <sub>&#64;codefull</sub> | **4** | 16 | <sub>Cuba</sub> |
-| 627 | [Furokawa](https://github.com/Cptquacks) <sub>&#64;Cptquacks</sub> | **4** | 16 | <sub>Cuba</sub> |
+| 625 | [Furokawa](https://github.com/Cptquacks) <sub>&#64;Cptquacks</sub> | **4** | 17 | <sub>Cuba</sub> |
+| 626 | [Antonio](https://github.com/T0N1-Dev) <sub>&#64;T0N1-Dev</sub> | **4** | 17 | <sub>La Habana/Cuba</sub> |
+| 627 | [Ernesto de la Cruz Guevara Ramírez](https://github.com/codefull) <sub>&#64;codefull</sub> | **4** | 16 | <sub>Cuba</sub> |
 | 628 | [David Orestes León Dueñas](https://github.com/davidleond99) <sub>&#64;davidleond99</sub> | **4** | 16 | <sub>La Habana, Cuba</sub> |
 | 629 | [Javier Antonio Roque Sañudo](https://github.com/javicaib) <sub>&#64;javicaib</sub> | **4** | 16 | <sub>Cuba</sub> |
 | 630 | [Alberto Carlos Carbonell Marcé](https://github.com/accarbonell1987) <sub>&#64;accarbonell1987</sub> | **4** | 15 | <sub>Santiago de Cuba, Cuba</sub> |
@@ -1671,7 +1671,7 @@
 | Habana | 32 | █▍ | #5 <a href="https://github.com/Aran-tm">&#64;Aran-tm</a> |
 | Matanzas | 18 | ▊ | #97 <a href="https://github.com/melisapo">&#64;melisapo</a> |
 | Santiago de Cuba | 14 | ▋ | #22 <a href="https://github.com/RoldanIsaac">&#64;RoldanIsaac</a> |
-| Santa Clara | 14 | ▋ | #59 <a href="https://github.com/reneespinosa">&#64;reneespinosa</a> |
+| Santa Clara | 14 | ▋ | #58 <a href="https://github.com/reneespinosa">&#64;reneespinosa</a> |
 | Holguín | 12 | ▌ | #16 <a href="https://github.com/saulin18">&#64;saulin18</a> |
 | Cienfuegos | 12 | ▌ | #68 <a href="https://github.com/cccaballero">&#64;cccaballero</a> |
 | Havana - Cuba | 11 | ▌ | #261 <a href="https://github.com/H4XG0D">&#64;H4XG0D</a> |

@@ -5,7 +5,7 @@
 "country": {"code":"MD","name":"Moldova","slug":"moldova"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":60,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":66,"terms":126,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":60,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":100,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":2,"termIndex":69,"terms":126,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkzNjM5MTAwNjM=","name":"bun","nameWithOwner":"uptrace/bun","url":"https://github.com/uptrace/bun","description":"SQL-first Golang ORM","stars":5020,"forks":330,"primaryLanguage":"Go","license":{"spdxId":"BSD-2-Clause"},"createdAt":"2021-05-03T11:40:52Z","pushedAt":"2026-11-27T15:10:28Z","archived":false,"owner":{"login":"uptrace","name":"Uptrace","type":"Organization","url":"https://github.com/uptrace","location":"Moldova","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-22"},
   {"rank":2,"id":"R_kgDOGka1Tg","name":"uptrace","nameWithOwner":"uptrace/uptrace","url":"https://github.com/uptrace/uptrace","description":"Open source APM: OpenTelemetry traces, metrics, and logs","stars":4322,"forks":222,"primaryLanguage":"Go","license":{"spdxId":"AGPL-3.0"},"createdAt":"2021-12-22T11:53:18Z","pushedAt":"2026-12-07T14:36:33Z","archived":false,"owner":{"login":"uptrace","name":"Uptrace","type":"Organization","url":"https://github.com/uptrace","location":"Moldova","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk5MDAwODQ5OA==","name":"babel-plugin-jsx-vue-functional","nameWithOwner":"nickmessing/babel-plugin-jsx-vue-functional","url":"https://github.com/nickmessing/babel-plugin-jsx-vue-functional","description":"JSX Syntactic Sugar Plugin for Vue Functional Components","stars":65,"forks":4,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-05-02T08:17:56Z","pushedAt":"2023-01-12T06:20:45Z","archived":false,"owner":{"login":"nickmessing","name":"Nick Messing","type":"User","url":"https://github.com/nickmessing","location":"Chisinau, Moldova","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
   {"rank":100,"id":"R_kgDOSs8b4Q","name":"ruststream","nameWithOwner":"powersemmi/ruststream","url":"https://github.com/powersemmi/ruststream","description":"An async messaging framework for Rust","stars":60,"forks":1,"primaryLanguage":"Rust","license":{"spdxId":"Apache-2.0"},"createdAt":"2026-05-31T11:44:05Z","pushedAt":"2026-12-22T07:30:16Z","archived":false,"owner":{"login":"powersemmi","name":"Victor Maleca","type":"User","url":"https://github.com/powersemmi","location":"Chișinău","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-22"}
 ],
-"contentHash": "1b4775a033dba5cd",
-"updatedAt": "2026-12-24T19:05:59.511Z",
+"contentHash": "1d5e482dce9d9198",
+"updatedAt": "2026-12-24T22:37:41.357Z",
 "verifiedOn": "2026-12-13",
-"generatedAt": "2026-12-24T19:05:59.511Z"
+"generatedAt": "2026-12-24T22:37:41.357Z"
 }

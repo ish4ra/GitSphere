@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 860</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 866</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -785,13 +785,13 @@
 | 151 | [Ravi Chhabra](https://github.com/ravichhabra) <sub>&#64;ravichhabra</sub> | **43** | 7 | <sub>Yangon, Myanmar</sub> |
 | 152 | [konyan](https://github.com/konyan) <sub>&#64;konyan</sub> | **42** | 462 | <sub>Myanmar,Yangon</sub> |
 | 153 | [AXOM959](https://github.com/AXOM959) <sub>&#64;AXOM959</sub> | **42** | 63 | <sub>Myanmar</sub> |
-| 154 | [Kaung San Kyaw](https://github.com/kskthedeveloper) <sub>&#64;kskthedeveloper</sub> | **42** | 48 | <sub>Myanmar</sub> |
-| 155 | [Khant Min Thu](https://github.com/khant-min) <sub>&#64;khant-min</sub> | **42** | 43 | <sub>Mandalay</sub> |
-| 156 | [Wint Wah Kyaw Soe](https://github.com/wintwah243) <sub>&#64;wintwah243</sub> | **42** | 30 | <sub>Yangon</sub> |
-| 157 | [brainseedcodelab](https://github.com/brainseedcodelab) <sub>&#64;brainseedcodelab</sub> | **42** | 14 | <sub>No.38A, 6th floor, Nga Pyaw Taw…</sub> |
-| 158 | [Pyae Phyo Hein(Ou)](https://github.com/pyaephyohein) <sub>&#64;pyaephyohein</sub> | **41** | 88 | <sub>Myanmar</sub> |
-| 159 | [Hein Tay Zar](https://github.com/heintayzar-hm) <sub>&#64;heintayzar-hm</sub> | **41** | 71 | <sub>Myanmar</sub> |
-| 160 | [Yan Kyaw Moe](https://github.com/yankyaw-moe) <sub>&#64;yankyaw-moe</sub> | **41** | 50 | <sub>Yangon, Myanmar</sub> |
+| 154 | [Khant Min Thu](https://github.com/khant-min) <sub>&#64;khant-min</sub> | **42** | 43 | <sub>Mandalay</sub> |
+| 155 | [Wint Wah Kyaw Soe](https://github.com/wintwah243) <sub>&#64;wintwah243</sub> | **42** | 30 | <sub>Yangon</sub> |
+| 156 | [brainseedcodelab](https://github.com/brainseedcodelab) <sub>&#64;brainseedcodelab</sub> | **42** | 14 | <sub>No.38A, 6th floor, Nga Pyaw Taw…</sub> |
+| 157 | [Pyae Phyo Hein(Ou)](https://github.com/pyaephyohein) <sub>&#64;pyaephyohein</sub> | **41** | 88 | <sub>Myanmar</sub> |
+| 158 | [Hein Tay Zar](https://github.com/heintayzar-hm) <sub>&#64;heintayzar-hm</sub> | **41** | 71 | <sub>Myanmar</sub> |
+| 159 | [Yan Kyaw Moe](https://github.com/yankyaw-moe) <sub>&#64;yankyaw-moe</sub> | **41** | 50 | <sub>Yangon, Myanmar</sub> |
+| 160 | [Kaung San Kyaw](https://github.com/kskthedeveloper) <sub>&#64;kskthedeveloper</sub> | **41** | 48 | <sub>Myanmar</sub> |
 | 161 | [Ingcheon](https://github.com/Fontzs) <sub>&#64;Fontzs</sub> | **40** | 73 | <sub>Northern Myanmar</sub> |
 | 162 | [Htet Aung Khant](https://github.com/HtetAungKhant23) <sub>&#64;HtetAungKhant23</sub> | **39** | 62 | <sub>Thingangyun, Yangon</sub> |
 | 163 | [Thant Sin Tun](https://github.com/ThantSinTun009) <sub>&#64;ThantSinTun009</sub> | **39** | 25 | <sub>Mandalay, Myanmar</sub> |
@@ -1195,51 +1195,51 @@
 | 545 | [Shane Khant Aung (roxorz)](https://github.com/shanekhantaun9) <sub>&#64;shanekhantaun9</sub> | **13** | 63 | <sub>Myanmar</sub> |
 | 546 | [Thet Win Htwe](https://github.com/thetwinhtwe) <sub>&#64;thetwinhtwe</sub> | **13** | 53 | <sub>Yangon</sub> |
 | 547 | [Htet Lin Ko](https://github.com/HtetLin27) <sub>&#64;HtetLin27</sub> | **13** | 51 | <sub>Yangon</sub> |
-| 548 | [Thiha Htet Zaw](https://github.com/Kal-T) <sub>&#64;Kal-T</sub> | **13** | 47 | <sub>Myanmar</sub> |
-| 549 | [Kyaw Zin Lin](https://github.com/KyawZinLin3) <sub>&#64;KyawZinLin3</sub> | **13** | 45 | <sub>Yangon,Myanmar</sub> |
-| 550 | [Nyein Chan Soe](https://github.com/Nye1nChanSoe) <sub>&#64;Nye1nChanSoe</sub> | **13** | 43 | <sub>Yangon, Myanmar</sub> |
-| 551 | [Wunna Kyaw](https://github.com/HeronKyaw) <sub>&#64;HeronKyaw</sub> | **13** | 42 | <sub>Myanmar</sub> |
-| 552 | [Kyaw Min Khant](https://github.com/Kyaw-Min-Khant) <sub>&#64;Kyaw-Min-Khant</sub> | **13** | 41 | <sub>Yangon</sub> |
-| 553 | [Ye Myint Oo](https://github.com/YeMyintOo) <sub>&#64;YeMyintOo</sub> | **13** | 36 | <sub>Mandalay</sub> |
-| 554 | [Berry](https://github.com/thinhtethtetzaw) <sub>&#64;thinhtethtetzaw</sub> | **13** | 35 | <sub>Yangon, Myanmar</sub> |
-| 555 | [Aung Kyaw Wai Htun](https://github.com/akwhtun) <sub>&#64;akwhtun</sub> | **13** | 34 | <sub>Kamayut Township, Yangon, Myanm…</sub> |
-| 556 | [Phyo Aung Naing Tun](https://github.com/Phyo-Aung-Naing-Tun) <sub>&#64;Phyo-Aung-Naing-Tun</sub> | **13** | 34 | <sub>Yangon</sub> |
-| 557 | [Pyae Phyo Zan](https://github.com/Pyae41) <sub>&#64;Pyae41</sub> | **13** | 32 | <sub>Manadalay, Myanmar</sub> |
-| 558 | [Banyar Oo](https://github.com/banyaroo26) <sub>&#64;banyaroo26</sub> | **13** | 30 | <sub>Yangon, Myanmar</sub> |
-| 559 | [Kyaw Mg Mg Thu](https://github.com/KyawMgMgThu) <sub>&#64;KyawMgMgThu</sub> | **13** | 28 | <sub>Myeik,Myanmar</sub> |
-| 560 | [Roasted chestnut](https://github.com/Kaungsett45) <sub>&#64;Kaungsett45</sub> | **13** | 27 | <sub>Yangon</sub> |
-| 561 | [Mie Mie Thaw](https://github.com/miethaw) <sub>&#64;miethaw</sub> | **13** | 22 | <sub>Mandalay</sub> |
-| 562 | [Aung Ye Zaw](https://github.com/AungYeZawDev) <sub>&#64;AungYeZawDev</sub> | **13** | 20 | <sub>Yangon</sub> |
-| 563 | [Kaung Kin Kyal](https://github.com/kaungkinkyal2006) <sub>&#64;kaungkinkyal2006</sub> | **13** | 20 | <sub>Myanmar/Yangon</sub> |
-| 564 | [Chan Toe Whan](https://github.com/Biak18) <sub>&#64;Biak18</sub> | **13** | 19 | <sub>Myanmar</sub> |
-| 565 | [Lwin Kyaw Myat](https://github.com/lwinkyawmyat) <sub>&#64;lwinkyawmyat</sub> | **13** | 19 | <sub>Yangon, Myanmar</sub> |
-| 566 | [Wai Phyo Maung](https://github.com/waiphyoMaung1990) <sub>&#64;waiphyoMaung1990</sub> | **13** | 17 | <sub>Myanmar</sub> |
-| 567 | [Htet Aung Shine](https://github.com/kohtetshine) <sub>&#64;kohtetshine</sub> | **13** | 16 | <sub>Yangon, Myanmar</sub> |
-| 568 | [KsS17](https://github.com/plpslk) <sub>&#64;plpslk</sub> | **13** | 16 | <sub>Myanmar</sub> |
-| 569 | [Y wine(Devfish)](https://github.com/ywine20) <sub>&#64;ywine20</sub> | **13** | 15 | <sub>yangon</sub> |
-| 570 | [Zuzi Po Po Myo](https://github.com/zuzipopomyo) <sub>&#64;zuzipopomyo</sub> | **13** | 15 | <sub>Yangon</sub> |
-| 571 | [Kaung Yee Hein](https://github.com/kaungyeehein) <sub>&#64;kaungyeehein</sub> | **13** | 14 | <sub>Myanmar</sub> |
-| 572 | [Oak Soe Thein](https://github.com/tom2811) <sub>&#64;tom2811</sub> | **13** | 11 | <sub>Yangon, Myanmar</sub> |
-| 573 | [5!L3N7&#95;680UL](https://github.com/680UL) <sub>&#64;680UL</sub> | **13** | 10 | <sub>Myanmar</sub> |
-| 574 | [Ignite Software Solutions Myanmar](https://github.com/ignitemyanmar) <sub>&#64;ignitemyanmar</sub> | **13** | 9 | <sub>Yangon</sub> |
-| 575 | [May Oo](https://github.com/mayoozin) <sub>&#64;mayoozin</sub> | **13** | 8 | <sub>Yangon,Myanmar</sub> |
-| 576 | [Thiha Kyaw](https://github.com/thihakyaww) <sub>&#64;thihakyaww</sub> | **13** | 8 | <sub>Yangon,Myanmar</sub> |
-| 577 | [aungsannphyo](https://github.com/aungsannphyo) <sub>&#64;aungsannphyo</sub> | **13** | 7 | <sub>Mandalay</sub> |
-| 578 | [Tor Z](https://github.com/JonnySai99) <sub>&#64;JonnySai99</sub> | **13** | 6 | <sub>Myanmar</sub> |
-| 579 | [Phue Pwint San](https://github.com/phuepwintsan) <sub>&#64;phuepwintsan</sub> | **13** | 6 | <sub>Pyapon, Myanmar</sub> |
-| 580 | [Eden Zwel](https://github.com/zweldev) <sub>&#64;zweldev</sub> | **13** | 4 | <sub>Yangon</sub> |
-| 581 | [Phone Myat Paing](https://github.com/Phonemyat96) <sub>&#64;Phonemyat96</sub> | **13** | 1 | <sub>Yangon</sub> |
-| 582 | [Aung Khant](https://github.com/akk7300) <sub>&#64;akk7300</sub> | **13** | 0 | <sub>Yangon, Myanmar</sub> |
-| 583 | [Arkar Yan](https://github.com/hidecard) <sub>&#64;hidecard</sub> | **12** | 276 | <sub>Yangon</sub> |
-| 584 | [Nay Win](https://github.com/naywin-programmer) <sub>&#64;naywin-programmer</sub> | **12** | 172 | <sub>Yangon, Myanmar</sub> |
-| 585 | [James](https://github.com/sethuaung) <sub>&#64;sethuaung</sub> | **12** | 114 | <sub>Yangon</sub> |
-| 586 | [Khaing Win](https://github.com/khinewin) <sub>&#64;khinewin</sub> | **12** | 87 | <sub>Mawlamyine,Mon State, Myanmar</sub> |
-| 587 | [Saw Maine K](https://github.com/SawMaineK) <sub>&#64;SawMaineK</sub> | **12** | 80 | <sub>Yangon (Myanmar)</sub> |
-| 588 | [San](https://github.com/SanMinnHtun) <sub>&#64;SanMinnHtun</sub> | **12** | 77 | <sub>Mandalay,Myanmar</sub> |
-| 589 | [Hein Thet](https://github.com/heinnge) <sub>&#64;heinnge</sub> | **12** | 66 | <sub>Myanmar</sub> |
-| 590 | [Nayzaw](https://github.com/ahnge) <sub>&#64;ahnge</sub> | **12** | 57 | <sub>Myanmar</sub> |
-| 591 | [Ast&#95;Zinmoag](https://github.com/Zinmoeag) <sub>&#64;Zinmoeag</sub> | **12** | 50 | <sub>Yangon</sub> |
-| 592 | [Kyaw Thet Htun ( Elwe )](https://github.com/KyawThet23) <sub>&#64;KyawThet23</sub> | **12** | 49 | <sub>Yangon Region, Myanmar</sub> |
+| 548 | [Kyaw Zin Lin](https://github.com/KyawZinLin3) <sub>&#64;KyawZinLin3</sub> | **13** | 45 | <sub>Yangon,Myanmar</sub> |
+| 549 | [Nyein Chan Soe](https://github.com/Nye1nChanSoe) <sub>&#64;Nye1nChanSoe</sub> | **13** | 43 | <sub>Yangon, Myanmar</sub> |
+| 550 | [Wunna Kyaw](https://github.com/HeronKyaw) <sub>&#64;HeronKyaw</sub> | **13** | 42 | <sub>Myanmar</sub> |
+| 551 | [Kyaw Min Khant](https://github.com/Kyaw-Min-Khant) <sub>&#64;Kyaw-Min-Khant</sub> | **13** | 41 | <sub>Yangon</sub> |
+| 552 | [Ye Myint Oo](https://github.com/YeMyintOo) <sub>&#64;YeMyintOo</sub> | **13** | 36 | <sub>Mandalay</sub> |
+| 553 | [Berry](https://github.com/thinhtethtetzaw) <sub>&#64;thinhtethtetzaw</sub> | **13** | 35 | <sub>Yangon, Myanmar</sub> |
+| 554 | [Aung Kyaw Wai Htun](https://github.com/akwhtun) <sub>&#64;akwhtun</sub> | **13** | 34 | <sub>Kamayut Township, Yangon, Myanm…</sub> |
+| 555 | [Phyo Aung Naing Tun](https://github.com/Phyo-Aung-Naing-Tun) <sub>&#64;Phyo-Aung-Naing-Tun</sub> | **13** | 34 | <sub>Yangon</sub> |
+| 556 | [Pyae Phyo Zan](https://github.com/Pyae41) <sub>&#64;Pyae41</sub> | **13** | 32 | <sub>Manadalay, Myanmar</sub> |
+| 557 | [Banyar Oo](https://github.com/banyaroo26) <sub>&#64;banyaroo26</sub> | **13** | 30 | <sub>Yangon, Myanmar</sub> |
+| 558 | [Kyaw Mg Mg Thu](https://github.com/KyawMgMgThu) <sub>&#64;KyawMgMgThu</sub> | **13** | 28 | <sub>Myeik,Myanmar</sub> |
+| 559 | [Roasted chestnut](https://github.com/Kaungsett45) <sub>&#64;Kaungsett45</sub> | **13** | 27 | <sub>Yangon</sub> |
+| 560 | [Mie Mie Thaw](https://github.com/miethaw) <sub>&#64;miethaw</sub> | **13** | 22 | <sub>Mandalay</sub> |
+| 561 | [Aung Ye Zaw](https://github.com/AungYeZawDev) <sub>&#64;AungYeZawDev</sub> | **13** | 20 | <sub>Yangon</sub> |
+| 562 | [Kaung Kin Kyal](https://github.com/kaungkinkyal2006) <sub>&#64;kaungkinkyal2006</sub> | **13** | 20 | <sub>Myanmar/Yangon</sub> |
+| 563 | [Chan Toe Whan](https://github.com/Biak18) <sub>&#64;Biak18</sub> | **13** | 19 | <sub>Myanmar</sub> |
+| 564 | [Lwin Kyaw Myat](https://github.com/lwinkyawmyat) <sub>&#64;lwinkyawmyat</sub> | **13** | 19 | <sub>Yangon, Myanmar</sub> |
+| 565 | [Wai Phyo Maung](https://github.com/waiphyoMaung1990) <sub>&#64;waiphyoMaung1990</sub> | **13** | 17 | <sub>Myanmar</sub> |
+| 566 | [Htet Aung Shine](https://github.com/kohtetshine) <sub>&#64;kohtetshine</sub> | **13** | 16 | <sub>Yangon, Myanmar</sub> |
+| 567 | [KsS17](https://github.com/plpslk) <sub>&#64;plpslk</sub> | **13** | 16 | <sub>Myanmar</sub> |
+| 568 | [Y wine(Devfish)](https://github.com/ywine20) <sub>&#64;ywine20</sub> | **13** | 15 | <sub>yangon</sub> |
+| 569 | [Zuzi Po Po Myo](https://github.com/zuzipopomyo) <sub>&#64;zuzipopomyo</sub> | **13** | 15 | <sub>Yangon</sub> |
+| 570 | [Kaung Yee Hein](https://github.com/kaungyeehein) <sub>&#64;kaungyeehein</sub> | **13** | 14 | <sub>Myanmar</sub> |
+| 571 | [Oak Soe Thein](https://github.com/tom2811) <sub>&#64;tom2811</sub> | **13** | 11 | <sub>Yangon, Myanmar</sub> |
+| 572 | [5!L3N7&#95;680UL](https://github.com/680UL) <sub>&#64;680UL</sub> | **13** | 10 | <sub>Myanmar</sub> |
+| 573 | [Ignite Software Solutions Myanmar](https://github.com/ignitemyanmar) <sub>&#64;ignitemyanmar</sub> | **13** | 9 | <sub>Yangon</sub> |
+| 574 | [May Oo](https://github.com/mayoozin) <sub>&#64;mayoozin</sub> | **13** | 8 | <sub>Yangon,Myanmar</sub> |
+| 575 | [Thiha Kyaw](https://github.com/thihakyaww) <sub>&#64;thihakyaww</sub> | **13** | 8 | <sub>Yangon,Myanmar</sub> |
+| 576 | [aungsannphyo](https://github.com/aungsannphyo) <sub>&#64;aungsannphyo</sub> | **13** | 7 | <sub>Mandalay</sub> |
+| 577 | [Tor Z](https://github.com/JonnySai99) <sub>&#64;JonnySai99</sub> | **13** | 6 | <sub>Myanmar</sub> |
+| 578 | [Phue Pwint San](https://github.com/phuepwintsan) <sub>&#64;phuepwintsan</sub> | **13** | 6 | <sub>Pyapon, Myanmar</sub> |
+| 579 | [Eden Zwel](https://github.com/zweldev) <sub>&#64;zweldev</sub> | **13** | 4 | <sub>Yangon</sub> |
+| 580 | [Phone Myat Paing](https://github.com/Phonemyat96) <sub>&#64;Phonemyat96</sub> | **13** | 1 | <sub>Yangon</sub> |
+| 581 | [Aung Khant](https://github.com/akk7300) <sub>&#64;akk7300</sub> | **13** | 0 | <sub>Yangon, Myanmar</sub> |
+| 582 | [Arkar Yan](https://github.com/hidecard) <sub>&#64;hidecard</sub> | **12** | 276 | <sub>Yangon</sub> |
+| 583 | [Nay Win](https://github.com/naywin-programmer) <sub>&#64;naywin-programmer</sub> | **12** | 172 | <sub>Yangon, Myanmar</sub> |
+| 584 | [James](https://github.com/sethuaung) <sub>&#64;sethuaung</sub> | **12** | 114 | <sub>Yangon</sub> |
+| 585 | [Khaing Win](https://github.com/khinewin) <sub>&#64;khinewin</sub> | **12** | 87 | <sub>Mawlamyine,Mon State, Myanmar</sub> |
+| 586 | [Saw Maine K](https://github.com/SawMaineK) <sub>&#64;SawMaineK</sub> | **12** | 80 | <sub>Yangon (Myanmar)</sub> |
+| 587 | [San](https://github.com/SanMinnHtun) <sub>&#64;SanMinnHtun</sub> | **12** | 77 | <sub>Mandalay,Myanmar</sub> |
+| 588 | [Hein Thet](https://github.com/heinnge) <sub>&#64;heinnge</sub> | **12** | 66 | <sub>Myanmar</sub> |
+| 589 | [Nayzaw](https://github.com/ahnge) <sub>&#64;ahnge</sub> | **12** | 57 | <sub>Myanmar</sub> |
+| 590 | [Ast&#95;Zinmoag](https://github.com/Zinmoeag) <sub>&#64;Zinmoeag</sub> | **12** | 50 | <sub>Yangon</sub> |
+| 591 | [Kyaw Thet Htun ( Elwe )](https://github.com/KyawThet23) <sub>&#64;KyawThet23</sub> | **12** | 49 | <sub>Yangon Region, Myanmar</sub> |
+| 592 | [Thiha Htet Zaw](https://github.com/Kal-T) <sub>&#64;Kal-T</sub> | **12** | 47 | <sub>Myanmar</sub> |
 | 593 | [Aung Kyaw Khaing](https://github.com/iPanda007) <sub>&#64;iPanda007</sub> | **12** | 46 | <sub>Yangon</sub> |
 | 594 | [SIR BAT](https://github.com/MinKhant610) <sub>&#64;MinKhant610</sub> | **12** | 44 | <sub>Myanmar</sub> |
 | 595 | [Thuriya Ye Naing](https://github.com/theYE-8266-viren-Nai) <sub>&#64;theYE-8266-viren-Nai</sub> | **12** | 43 | <sub>Yangon</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,321 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,366 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 27 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"PY","name":"Paraguay","slug":"paraguay"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":22,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":81,"terms":113,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":22,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":94,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":83,"terms":113,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxMDExMDkxMzc=","name":"WebGL-Fluid-Simulation","nameWithOwner":"PavelDoGreat/WebGL-Fluid-Simulation","url":"https://github.com/PavelDoGreat/WebGL-Fluid-Simulation","description":"Play with fluids in your browser (works even on mobile)","stars":17065,"forks":1947,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2017-08-22T21:30:33Z","pushedAt":"2024-11-12T13:29:23Z","archived":false,"owner":{"login":"PavelDoGreat","name":"Pavel Dobryakov","type":"User","url":"https://github.com/PavelDoGreat","location":"Cosmos","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyMzY0NjU1NDI=","name":"Flatseal","nameWithOwner":"tchx84/Flatseal","url":"https://github.com/tchx84/Flatseal","description":"Manage Flatpak permissions","stars":1852,"forks":123,"primaryLanguage":"JavaScript","license":{"spdxId":"GPL-3.0"},"createdAt":"2020-01-27T10:25:24Z","pushedAt":"2026-12-12T16:28:08Z","archived":false,"owner":{"login":"tchx84","name":"Martin Abente Lahaye","type":"User","url":"https://github.com/tchx84","location":"Paraguay","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk1MDE3ODU1","name":"HumusPHPUnitModule","nameWithOwner":"prolic/HumusPHPUnitModule","url":"https://github.com/prolic/HumusPHPUnitModule","description":"module for Zend Framework 2 for unit testing, it is able to test all your zf2 modules and libraries at once","stars":22,"forks":6,"primaryLanguage":"PHP","license":{"spdxId":"MIT"},"createdAt":"2012-07-13T10:22:37Z","pushedAt":"2014-08-30T17:45:43Z","archived":true,"owner":{"login":"prolic","name":"Sascha-Oliver Prolić","type":"User","url":"https://github.com/prolic","location":"Paraguay","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOHm1Wqg","name":"Walldo","nameWithOwner":"Elias-Gill/Walldo","url":"https://github.com/Elias-Gill/Walldo","description":"Walldo, a simple wallpaper changer written in Go","stars":22,"forks":4,"primaryLanguage":"Go","license":{"spdxId":"MIT"},"createdAt":"2022-07-04T19:34:05Z","pushedAt":"2026-07-07T14:53:52Z","archived":false,"owner":{"login":"Elias-Gill","name":"EliasGill","type":"User","url":"https://github.com/Elias-Gill","location":"Paraguay","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "41d05f839462fa43",
-"updatedAt": "2026-12-24T19:43:04.781Z",
+"contentHash": "bf721b77453b42dd",
+"updatedAt": "2026-12-24T22:37:41.357Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-24T19:43:04.781Z"
+"generatedAt": "2026-12-24T22:37:41.357Z"
 }

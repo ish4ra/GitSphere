@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/drapermovies"><img src="https://avatars.githubusercontent.com/u/13033720?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/drapermovies"><b>Joel E.P. Draper</b></a><br><sub>&#64;drapermovies</sub></td>
-<td align="right"><b>32</b></td>
+<td align="right"><b>30</b></td>
 <td align="right">16</td>
 <td><sub>Isle of Man</sub></td>
 </tr>
@@ -806,11 +806,11 @@
 | 172 | [Mark Mngoma](https://github.com/MarkMngoma) <sub>&#64;MarkMngoma</sub> | **0** | 7 | <sub>Isle of Man</sub> |
 | 173 | [Sam Jones](https://github.com/acsableiom) <sub>&#64;acsableiom</sub> | **0** | 6 | <sub>Isle of Man</sub> |
 | 174 | [Aisha Tech](https://github.com/aishatgtihuboperamm101) <sub>&#64;aishatgtihuboperamm101</sub> | **0** | 6 | <sub>Isle of Man</sub> |
-| 175 | [ghostwarriorgolden](https://github.com/ghostwarriorgolden) <sub>&#64;ghostwarriorgolden</sub> | **0** | 6 | <sub>Isle of Man (IM)</sub> |
-| 176 | [Jon Browning](https://github.com/jonbrowning) <sub>&#64;jonbrowning</sub> | **0** | 6 | <sub>Isle of Man</sub> |
-| 177 | [killerturbobot](https://github.com/killerturbobot) <sub>&#64;killerturbobot</sub> | **0** | 6 | <sub>Isle of Man (IM)</sub> |
-| 178 | [Matt Wainwright](https://github.com/CommonBrit) <sub>&#64;CommonBrit</sub> | **0** | 5 | <sub>Isle of Man</sub> |
-| 179 | [David Shelley](https://github.com/davidjamesshelley-netizen) <sub>&#64;davidjamesshelley-netizen</sub> | **0** | 5 | <sub>Isle of Man</sub> |
+| 175 | [David Shelley](https://github.com/davidjamesshelley-netizen) <sub>&#64;davidjamesshelley-netizen</sub> | **0** | 6 | <sub>Isle of Man</sub> |
+| 176 | [ghostwarriorgolden](https://github.com/ghostwarriorgolden) <sub>&#64;ghostwarriorgolden</sub> | **0** | 6 | <sub>Isle of Man (IM)</sub> |
+| 177 | [Jon Browning](https://github.com/jonbrowning) <sub>&#64;jonbrowning</sub> | **0** | 6 | <sub>Isle of Man</sub> |
+| 178 | [killerturbobot](https://github.com/killerturbobot) <sub>&#64;killerturbobot</sub> | **0** | 6 | <sub>Isle of Man (IM)</sub> |
+| 179 | [Matt Wainwright](https://github.com/CommonBrit) <sub>&#64;CommonBrit</sub> | **0** | 5 | <sub>Isle of Man</sub> |
 | 180 | [Bassem Hesham](https://github.com/sico-vibes) <sub>&#64;sico-vibes</sub> | **0** | 5 | <sub>Isle of Man</sub> |
 | 181 | [tibormade](https://github.com/tibormiklos) <sub>&#64;tibormiklos</sub> | **0** | 5 | <sub>Isle of Man</sub> |
 | 182 | [Elchapo Weber](https://github.com/Azicoin) <sub>&#64;Azicoin</sub> | **0** | 4 | <sub>Isle of Man</sub> |

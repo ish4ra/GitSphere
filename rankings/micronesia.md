@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;125 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;126 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;23&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/FM.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><img src="https://github.com/MotherSphere.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MotherSphere/NIKKE-Launcher-Check"><b>MotherSphere/NIKKE-Launcher-Check</b></a><br><sub>Read-only check for traces of the November 2026 NIKKE PC launcher compromise. Windows, Linux (Proton, Steam Deck) and m…</sub></td>
-<td align="right"><b>120</b></td>
+<td align="right"><b>121</b></td>
 <td align="right">4</td>
 <td>Rust</td>
 </tr>
@@ -742,7 +742,7 @@
 | Shell | 3 | ▋ | 0 | #60 <a href="https://github.com/micronesianmacarthur/ARR">micronesianmacarthur/ARR</a> |
 | TypeScript | 3 | ▋ | 0 | #17 <a href="https://github.com/Digitaltransform/Jamumas">Digitaltransform/Jamumas</a> |
 | R | 2 | ▌ | 0 | #30 <a href="https://github.com/edper/getting-cleaning-data-final-project">edper/getting-cleaning-data-final-proje…</a> |
-| Rust | 1 | ▎ | 120 | #1 <a href="https://github.com/MotherSphere/NIKKE-Launcher-Check">MotherSphere/NIKKE-Launcher-Check</a> |
+| Rust | 1 | ▎ | 121 | #1 <a href="https://github.com/MotherSphere/NIKKE-Launcher-Check">MotherSphere/NIKKE-Launcher-Check</a> |
 | Visual Basic .NET | 1 | ▎ | 2 | #2 <a href="https://github.com/Cassonetto/Argoniano">Cassonetto/Argoniano</a> |
 | Astro | 1 | ▎ | 0 | #22 <a href="https://github.com/edper/blog">edper/blog</a> |
 | C# | 1 | ▎ | 0 | #87 <a href="https://github.com/Retrakor/Nya_Desktop">Retrakor/Nya&#95;Desktop</a> |

@@ -950,12 +950,12 @@
 | 114 | [mhamad nahle](https://github.com/nahle103) <sub>&#64;nahle103</sub> | **6** | 2 | 0 | 0 | 0 |
 | 115 | [Antoine Mafwila](https://github.com/AntoineMafwila) <sub>&#64;AntoineMafwila</sub> | **5** | 5 | 0 | 0 | 0 |
 | 116 | [ODZOUNALO OFOU Hance Welandi Cruz](https://github.com/cruz-welandi) <sub>&#64;cruz-welandi</sub> | **5** | 4 | 0 | 0 | 0 |
-| 117 | [Bayani Stone](https://github.com/stone-hackingod) <sub>&#64;stone-hackingod</sub> | **5** | 2 | 0 | 0 | 0 |
-| 118 | [Oumar Anne](https://github.com/babaoumar1-tech) <sub>&#64;babaoumar1-tech</sub> | **5** | 2 | 0 | 0 | 0 |
-| 119 | [Lancel0t](https://github.com/lancel0t617) <sub>&#64;lancel0t617</sub> | **5** | 1 | 2 | 0 | 0 |
-| 120 | [Leyoussi Bonachi Lauriel](https://github.com/bonachylauriel) <sub>&#64;bonachylauriel</sub> | **5** | 0 | 5 | 0 | 0 |
-| 121 | [Ahmed Sekou SOUARE](https://github.com/kiabasekou) <sub>&#64;kiabasekou</sub> | **4** | 3 | 0 | 0 | 0 |
-| 122 | [Alassane diaby](https://github.com/alasco-27) <sub>&#64;alasco-27</sub> | **4** | 3 | 0 | 0 | 0 |
+| 117 | [Oumar Anne](https://github.com/babaoumar1-tech) <sub>&#64;babaoumar1-tech</sub> | **5** | 2 | 0 | 0 | 0 |
+| 118 | [Lancel0t](https://github.com/lancel0t617) <sub>&#64;lancel0t617</sub> | **5** | 1 | 2 | 0 | 0 |
+| 119 | [Leyoussi Bonachi Lauriel](https://github.com/bonachylauriel) <sub>&#64;bonachylauriel</sub> | **5** | 0 | 5 | 0 | 0 |
+| 120 | [Ahmed Sekou SOUARE](https://github.com/kiabasekou) <sub>&#64;kiabasekou</sub> | **4** | 3 | 0 | 0 | 0 |
+| 121 | [Alassane diaby](https://github.com/alasco-27) <sub>&#64;alasco-27</sub> | **4** | 3 | 0 | 0 | 0 |
+| 122 | [Bayani Stone](https://github.com/stone-hackingod) <sub>&#64;stone-hackingod</sub> | **4** | 2 | 0 | 0 | 0 |
 | 123 | [MOUSSOUNDA MOUANDA Daniela](https://github.com/daniela-MOUANDA) <sub>&#64;daniela-MOUANDA</sub> | **3** | 2 | 0 | 0 | 0 |
 | 124 | [Brunell Josny](https://github.com/bjweb) <sub>&#64;bjweb</sub> | **3** | 2 | 0 | 0 | 0 |
 | 125 | [Babika525](https://github.com/babikamouguiamaemilelaurent-ship-it) <sub>&#64;babikamouguiamaemilelaurent-ship-it</sub> | **3** | 2 | 0 | 0 | 0 |

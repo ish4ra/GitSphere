@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T12:45:56.508Z",
 "terms": {"count":135,"fingerprint":"135:1400dde9"},
-"termIndex": 1,
+"termIndex": 4,
 "specIndex": 0,
-"active": {"term":"Lietuva","kind":"users","queue":[{"metric":[0,100000000],"created":null,"cursor":"Y3Vyc29yOjE1MA==","page":4,"retrieved":150,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-24T18:40:34.472Z","stats":{"pages":3}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":316,"pages":256,"accounts":10380},
-"updatedAt": "2026-12-24T18:40:34.472Z"
+"stats": {"requests":322,"pages":262,"accounts":10402},
+"updatedAt": "2026-12-24T22:13:57.598Z"
 }

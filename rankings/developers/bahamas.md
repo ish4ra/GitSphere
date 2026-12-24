@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/travismillerweb"><img src="https://avatars.githubusercontent.com/u/1420233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/travismillerweb"><b>Travis Miller</b></a><br><sub>&#64;travismillerweb</sub></td>
-<td align="right"><b>29</b></td>
+<td align="right"><b>28</b></td>
 <td align="right">37</td>
 <td><sub>Bahamas</sub></td>
 </tr>
@@ -739,12 +739,12 @@
 | 105 | [Justin Glinton](https://github.com/Glint-web18) <sub>&#64;Glint-web18</sub> | **3** | 15 | <sub>Nassau,Bahamas</sub> |
 | 106 | [Tajh Seymour](https://github.com/TajhSeymour) <sub>&#64;TajhSeymour</sub> | **3** | 13 | <sub>New Providence, Bahamas</sub> |
 | 107 | [Ziona](https://github.com/Tec4Sho) <sub>&#64;Tec4Sho</sub> | **3** | 10 | <sub>Nassau, Bahamas</sub> |
-| 108 | [Samuel Adderley](https://github.com/newb2pro) <sub>&#64;newb2pro</sub> | **3** | 5 | <sub>The Bahamas</sub> |
-| 109 | [Tamar Pinder](https://github.com/tamarpinder) <sub>&#64;tamarpinder</sub> | **3** | 5 | <sub>The Bahamas</sub> |
-| 110 | [Andy Taylor](https://github.com/andyctaylor) <sub>&#64;andyctaylor</sub> | **3** | 4 | <sub>Bahamas</sub> |
-| 111 | [Duval Cash](https://github.com/bvdmind) <sub>&#64;bvdmind</sub> | **3** | 4 | <sub>Eleuthera, Bahamas</sub> |
-| 112 | [abbie](https://github.com/byabbie) <sub>&#64;byabbie</sub> | **3** | 4 | <sub>the bahamas</sub> |
-| 113 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **3** | 4 | <sub>Nassau, Bahamas</sub> |
+| 108 | [Enoch Thurston](https://github.com/EnochThurston42) <sub>&#64;EnochThurston42</sub> | **3** | 7 | <sub>Nassau, Bahamas</sub> |
+| 109 | [Samuel Adderley](https://github.com/newb2pro) <sub>&#64;newb2pro</sub> | **3** | 5 | <sub>The Bahamas</sub> |
+| 110 | [Tamar Pinder](https://github.com/tamarpinder) <sub>&#64;tamarpinder</sub> | **3** | 5 | <sub>The Bahamas</sub> |
+| 111 | [Andy Taylor](https://github.com/andyctaylor) <sub>&#64;andyctaylor</sub> | **3** | 4 | <sub>Bahamas</sub> |
+| 112 | [Duval Cash](https://github.com/bvdmind) <sub>&#64;bvdmind</sub> | **3** | 4 | <sub>Eleuthera, Bahamas</sub> |
+| 113 | [abbie](https://github.com/byabbie) <sub>&#64;byabbie</sub> | **3** | 4 | <sub>the bahamas</sub> |
 | 114 | [Skydomain](https://github.com/Skydomain242) <sub>&#64;Skydomain242</sub> | **3** | 3 | <sub>Bahamas</sub> |
 | 115 | [Shaynelle Alexus Rigby](https://github.com/Illumniousart) <sub>&#64;Illumniousart</sub> | **3** | 2 | <sub>Bahamas</sub> |
 | 116 | [Nathan](https://github.com/NtGitG) <sub>&#64;NtGitG</sub> | **3** | 2 | <sub>Bahamas</sub> |
