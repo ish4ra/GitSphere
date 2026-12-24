@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
-<td><a href="https://github.com/Tranquilino1"><img src="https://avatars.githubusercontent.com/u/153443361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tranquilino1"><b>Tranquilino Mba ncogo Andeme</b></a><br><sub>&#64;Tranquilino1 · 0 followers</sub></td>
+<td><a href="https://github.com/Tranquilino1"><img src="https://avatars.githubusercontent.com/u/153443361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tranquilino1"><b>Tranquilino Mba Ncogo Andeme</b></a><br><sub>&#64;Tranquilino1 · 0 followers</sub></td>
 <td align="right"><b>140</b></td>
 <td align="right">106</td>
 <td align="right">16</td>
@@ -413,7 +413,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Lajay Faith](https://github.com/lajay-faith) <sub>&#64;lajay-faith</sub> | **91** | #1 |
-| 🥈 | [Tranquilino Mba ncogo Andeme](https://github.com/Tranquilino1) <sub>&#64;Tranquilino1</sub> | **16** | #3 |
+| 🥈 | [Tranquilino Mba Ncogo Andeme](https://github.com/Tranquilino1) <sub>&#64;Tranquilino1</sub> | **16** | #3 |
 | 🥉 | [Sirineo Barila](https://github.com/barsie) <sub>&#64;barsie</sub> | **7** | #4 |
 | 4 | [VIcente Hugo Mba](https://github.com/vicentehmba) <sub>&#64;vicentehmba</sub> | **4** | #10 |
 | 5 | [Carlos Daniel Ondo Angue](https://github.com/cdoaweb) <sub>&#64;cdoaweb</sub> | **2** | #5 |

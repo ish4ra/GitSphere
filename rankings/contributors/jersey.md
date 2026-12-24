@@ -63,8 +63,8 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/tomsadowski"><img src="https://avatars.githubusercontent.com/u/35005325?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tomsadowski"><b>tom</b></a><br><sub>&#64;tomsadowski · 4 followers</sub></td>
-<td align="right"><b>930</b></td>
-<td align="right">925</td>
+<td align="right"><b>932</b></td>
+<td align="right">927</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje · 769 followers</sub></td>
+<td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje · 770 followers</sub></td>
 <td align="right"><b>719</b></td>
 <td align="right">705</td>
 <td align="right">0</td>
@@ -189,9 +189,9 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/elhajahmadj"><img src="https://avatars.githubusercontent.com/u/279557787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elhajahmadj"><b>ILikeChicken</b></a><br><sub>&#64;elhajahmadj · 2 followers</sub></td>
-<td align="right"><b>320</b></td>
-<td align="right">146</td>
-<td align="right">58</td>
+<td align="right"><b>323</b></td>
+<td align="right">148</td>
+<td align="right">59</td>
 <td align="right">68</td>
 <td align="right">42</td>
 </tr>
@@ -1125,7 +1125,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 588 of 594 discovered developers (6 awaiting measurement).
+- **Measured:** 594 of 594 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 17 in round 1.

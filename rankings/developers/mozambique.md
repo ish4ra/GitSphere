@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 779</sub></a> |
+| <a href="../mozambique.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mozambique.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/calvinchiulele"><img src="https://avatars.githubusercontent.com/u/13984100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/calvinchiulele"><b>Calvin Chiulele</b></a><br><sub>&#64;calvinchiulele</sub></td>
-<td align="right"><b>66</b></td>
+<td align="right"><b>64</b></td>
 <td align="right">24</td>
 <td><sub>Mozambique</sub></td>
 </tr>
@@ -983,10 +983,10 @@
 | 341 | [Chihepe068](https://github.com/Amarilda-Chihepe) <sub>&#64;Amarilda-Chihepe</sub> | **9** | 26 | <sub>Matola - Moçambique</sub> |
 | 342 | [Adérito Marrime](https://github.com/aderitomarrime) <sub>&#64;aderitomarrime</sub> | **9** | 25 | <sub>Maputo, Mozambique</sub> |
 | 343 | [Galiano N. Quive](https://github.com/Ga-Qui) <sub>&#64;Ga-Qui</sub> | **9** | 25 | <sub>Mozambique, Maputo</sub> |
-| 344 | [Pitch dev](https://github.com/hc12r) <sub>&#64;hc12r</sub> | **9** | 23 | <sub>Maputo, Mozambique</sub> |
-| 345 | [Salésio Airo Conge](https://github.com/AyroTI) <sub>&#64;AyroTI</sub> | **9** | 22 | <sub>Maputo Moçambique</sub> |
-| 346 | [Delfim Uqueio Jr](https://github.com/delfim-junior) <sub>&#64;delfim-junior</sub> | **9** | 22 | <sub>Maputo, Mozambique</sub> |
-| 347 | [Eurico Mazivila](https://github.com/EuricoMazivila) <sub>&#64;EuricoMazivila</sub> | **9** | 21 | <sub>Mozambique</sub> |
+| 344 | [Eurico Mazivila](https://github.com/EuricoMazivila) <sub>&#64;EuricoMazivila</sub> | **9** | 23 | <sub>Mozambique</sub> |
+| 345 | [Pitch dev](https://github.com/hc12r) <sub>&#64;hc12r</sub> | **9** | 23 | <sub>Maputo, Mozambique</sub> |
+| 346 | [Salésio Airo Conge](https://github.com/AyroTI) <sub>&#64;AyroTI</sub> | **9** | 22 | <sub>Maputo Moçambique</sub> |
+| 347 | [Delfim Uqueio Jr](https://github.com/delfim-junior) <sub>&#64;delfim-junior</sub> | **9** | 22 | <sub>Maputo, Mozambique</sub> |
 | 348 | [Jeremias Adriano](https://github.com/jeremiasadriano) <sub>&#64;jeremiasadriano</sub> | **9** | 21 | <sub>Moçambique</sub> |
 | 349 | [Abel Bartolomeu](https://github.com/abel-banze) <sub>&#64;abel-banze</sub> | **9** | 20 | <sub>Maputo - Mozambique</sub> |
 | 350 | [Eduardo Mendes Cambandza](https://github.com/Eduardomendesc) <sub>&#64;Eduardomendesc</sub> | **9** | 19 | <sub>Mozambique</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,895 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 61 of 92 in round 1.
+- **Location discovery:** term 64 of 92 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

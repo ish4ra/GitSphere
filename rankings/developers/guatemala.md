@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 881</sub></a> |
+| <a href="../guatemala.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 888</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1319,7 +1319,7 @@
 | 669 | [Esteban Donis](https://github.com/estebandonis) <sub>&#64;estebandonis</sub> | **9** | 95 | <sub>Guatemala</sub> |
 | 670 | [Christofer Enríquez](https://github.com/khrizenriquez) <sub>&#64;khrizenriquez</sub> | **9** | 86 | <sub>Guatemala</sub> |
 | 671 | [Sebastián Silva](https://github.com/hsilv) <sub>&#64;hsilv</sub> | **9** | 82 | <sub>Guatemala</sub> |
-| 672 | [Gustavo Cruz](https://github.com/G2309) <sub>&#64;G2309</sub> | **9** | 80 | <sub>Guatemala</sub> |
+| 672 | [Gustavo Cruz](https://github.com/G2309) <sub>&#64;G2309</sub> | **9** | 81 | <sub>Guatemala</sub> |
 | 673 | [Isabel Ortiz Naranjo](https://github.com/isaonaranjo) <sub>&#64;isaonaranjo</sub> | **9** | 78 | <sub>Guatemala</sub> |
 | 674 | [Ana Laura Tschen](https://github.com/tsc221645) <sub>&#64;tsc221645</sub> | **9** | 73 | <sub>Guatemala City, Guatemala</sub> |
 | 675 | [Sherwin González](https://github.com/paintsis) <sub>&#64;paintsis</sub> | **9** | 72 | <sub>Guatemala</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 895</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/syria.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 899</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -122,17 +122,17 @@
 </tr>
 <tr>
 <td align="right">15</td>
+<td><img src="https://github.com/syrianzone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syrianzone/syrianzone"><b>syrianzone/syrianzone</b></a><br><sub>جهد تعاوني مفتوح المصدر يهدف إلى توفير أدوات وموارد متنوعة تتعلق بالشأن السوري. يهدف المشروع إلى أن يكون مساحة للمشاريع…</sub></td>
+<td align="right"><b>102</b></td>
+<td align="right">30</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">16</td>
 <td><img src="https://github.com/Rabee-Omran.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course"><b>Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course</b></a><br><sub>Build flutter posts app using Robert Martin (Uncle Bob) clean architecture.</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">42</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">16</td>
-<td><img src="https://github.com/syrianzone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/syrianzone/syrianzone"><b>syrianzone/syrianzone</b></a><br><sub>جهد تعاوني مفتوح المصدر يهدف إلى توفير أدوات وموارد متنوعة تتعلق بالشأن السوري. يهدف المشروع إلى أن يكون مساحة للمشاريع…</sub></td>
-<td align="right"><b>100</b></td>
-<td align="right">28</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">17</td>
@@ -735,9 +735,9 @@
 | Python | 19 | ████████ | 1.7k | #2 <a href="https://github.com/yaser01/mkv-muxing-batch-gui">yaser01/mkv-muxing-batch-gui</a> |
 | JavaScript | 13 | █████▌ | 986 | #6 <a href="https://github.com/ahmed-alnassif/ReSuSFS">ahmed-alnassif/ReSuSFS</a> |
 | No language detected | 12 | █████ | 1.3k | #3 <a href="https://github.com/glaucuslinux/glaucus">glaucuslinux/glaucus</a> |
-| TypeScript | 8 | ███▍ | 589 | #16 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
+| TypeScript | 8 | ███▍ | 591 | #15 <a href="https://github.com/syrianzone/syrianzone">syrianzone/syrianzone</a> |
 | HTML | 8 | ███▍ | 394 | #8 <a href="https://github.com/AmmarCodes/Bootstrap-3-Offline-Docs">AmmarCodes/Bootstrap-3-Offline-Docs</a> |
-| Dart | 7 | ███ | 379 | #15 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
+| Dart | 7 | ███ | 379 | #16 <a href="https://github.com/Rabee-Omran/flutter-clean-architecture-posts-app-youtube-course">Rabee-Omran/flutter-clean-architecture-…</a> |
 | Blade | 6 | ██▌ | 201 | #51 <a href="https://github.com/Eng-Hasan-Hajjar/laravel_13_cars_ai_diagnoise">Eng-Hasan-Hajjar/laravel&#95;13&#95;cars&#95;ai&#95;dia…</a> |
 | C++ | 5 | ██▏ | 301 | #24 <a href="https://github.com/YamanQD/AntWare">YamanQD/AntWare</a> |
 | PHP | 5 | ██▏ | 154 | #49 <a href="https://github.com/Eng-Hasan-Hajjar/gg-repository-ERP-private">Eng-Hasan-Hajjar/gg-repository-ERP-priv…</a> |

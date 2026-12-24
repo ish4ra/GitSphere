@@ -981,13 +981,13 @@
 | 145 | [ismaila turner](https://github.com/ismaila-turner) <sub>&#64;ismaila-turner</sub> | **3** | 2 | 0 | 0 | 0 |
 | 146 | [Katim Jagne](https://github.com/Tim-ex) <sub>&#64;Tim-ex</sub> | **3** | 2 | 0 | 0 | 0 |
 | 147 | [Vivian Sylva](https://github.com/Zion-babygirl) <sub>&#64;Zion-babygirl</sub> | **3** | 2 | 0 | 0 | 0 |
-| 148 | [Helping people in need of water](https://github.com/laminkoteh01-del) <sub>&#64;laminkoteh01-del</sub> | **3** | 1 | 0 | 0 | 0 |
-| 149 | [Seedia Nyassi](https://github.com/jack1a2b) <sub>&#64;jack1a2b</sub> | **3** | 1 | 0 | 0 | 0 |
-| 150 | [KASSA BAH](https://github.com/kassabah) <sub>&#64;kassabah</sub> | **3** | 1 | 0 | 0 | 0 |
-| 151 | [Seedy Hydara](https://github.com/Shydara1990) <sub>&#64;Shydara1990</sub> | **3** | 1 | 0 | 0 | 0 |
-| 152 | [Musa](https://github.com/musaflux) <sub>&#64;musaflux</sub> | **3** | 0 | 0 | 0 | 0 |
-| 153 | [Saidy Barry](https://github.com/abassbarry) <sub>&#64;abassbarry</sub> | **3** | 0 | 0 | 1 | 1 |
-| 154 | [AIxRichlian 🇬🇲](https://github.com/aixrichlian) <sub>&#64;aixrichlian</sub> | **2** | 1 | 1 | 0 | 0 |
+| 148 | [AIxRichlian 🇬🇲](https://github.com/aixrichlian) <sub>&#64;aixrichlian</sub> | **3** | 1 | 2 | 0 | 0 |
+| 149 | [Helping people in need of water](https://github.com/laminkoteh01-del) <sub>&#64;laminkoteh01-del</sub> | **3** | 1 | 0 | 0 | 0 |
+| 150 | [Seedia Nyassi](https://github.com/jack1a2b) <sub>&#64;jack1a2b</sub> | **3** | 1 | 0 | 0 | 0 |
+| 151 | [KASSA BAH](https://github.com/kassabah) <sub>&#64;kassabah</sub> | **3** | 1 | 0 | 0 | 0 |
+| 152 | [Seedy Hydara](https://github.com/Shydara1990) <sub>&#64;Shydara1990</sub> | **3** | 1 | 0 | 0 | 0 |
+| 153 | [Musa](https://github.com/musaflux) <sub>&#64;musaflux</sub> | **3** | 0 | 0 | 0 | 0 |
+| 154 | [Saidy Barry](https://github.com/abassbarry) <sub>&#64;abassbarry</sub> | **3** | 0 | 0 | 1 | 1 |
 | 155 | [Sheriff Ahmed Fadil Sonko](https://github.com/Riff911) <sub>&#64;Riff911</sub> | **2** | 1 | 0 | 0 | 0 |
 | 156 | [Jordan Nwabuike](https://github.com/Jordanlopez546) <sub>&#64;Jordanlopez546</sub> | **2** | 1 | 0 | 0 | 0 |
 | 157 | [Ousman Ceesay](https://github.com/ousmanceesay1992) <sub>&#64;ousmanceesay1992</sub> | **2** | 1 | 0 | 0 | 0 |

@@ -162,9 +162,9 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/gangosimeon"><img src="https://avatars.githubusercontent.com/u/121047233?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gangosimeon"><b>GANGO Siméon</b></a><br><sub>&#64;gangosimeon · 5 followers</sub></td>
-<td align="right"><b>760</b></td>
-<td align="right">739</td>
-<td align="right">17</td>
+<td align="right"><b>793</b></td>
+<td align="right">771</td>
+<td align="right">18</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/issadicko"><img src="https://avatars.githubusercontent.com/u/28827272?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/issadicko"><b>ISSA HAMADOU DICKO</b></a><br><sub>&#64;issadicko · 14 followers</sub></td>
-<td align="right"><b>353</b></td>
+<td align="right"><b>355</b></td>
 <td align="right">175</td>
 <td align="right">144</td>
 <td align="right">0</td>
@@ -368,7 +368,7 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NockiDevTech"><b>Lankoande Enock</b></a><br><sub>&#64;NockiDevTech · 58 followers</sub></td>
+<td><a href="https://github.com/NockiDevTech"><img src="https://avatars.githubusercontent.com/u/178903818?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NockiDevTech"><b>Lankoande Enock</b></a><br><sub>&#64;NockiDevTech · 59 followers</sub></td>
 <td align="right"><b>314</b></td>
 <td align="right">266</td>
 <td align="right">23</td>
@@ -377,21 +377,21 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/okcid92"><img src="https://avatars.githubusercontent.com/u/146594511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okcid92"><b>Alou Dicko</b></a><br><sub>&#64;okcid92 · 8 followers</sub></td>
+<td align="right"><b>289</b></td>
+<td align="right">263</td>
+<td align="right">0</td>
+<td align="right">2</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/ezekielncm"><img src="https://avatars.githubusercontent.com/u/80868488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezekielncm"><b>Shadow</b></a><br><sub>&#64;ezekielncm · 3 followers</sub></td>
 <td align="right"><b>289</b></td>
 <td align="right">212</td>
 <td align="right">66</td>
 <td align="right">1</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/okcid92"><img src="https://avatars.githubusercontent.com/u/146594511?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/okcid92"><b>Alou Dicko</b></a><br><sub>&#64;okcid92 · 9 followers</sub></td>
-<td align="right"><b>286</b></td>
-<td align="right">262</td>
-<td align="right">0</td>
-<td align="right">2</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -946,7 +946,7 @@
 | 110 | [Mohamine GNAMBRE](https://github.com/Mohamine226) <sub>&#64;Mohamine226</sub> | **94** | 77 | 0 | 0 | 0 |
 | 111 | [Nestor COMPAORE](https://github.com/open-tech-stack) <sub>&#64;open-tech-stack</sub> | **94** | 75 | 0 | 0 | 1 |
 | 112 | [YAMBOGO Brice](https://github.com/yambogobrice-design) <sub>&#64;yambogobrice-design</sub> | **93** | 65 | 7 | 6 | 0 |
-| 113 | [ERIC OUANGRAWA](https://github.com/OUANGRAWA226) <sub>&#64;OUANGRAWA226</sub> | **92** | 88 | 0 | 0 | 0 |
+| 113 | [ouang.E](https://github.com/OUANGRAWA226) <sub>&#64;OUANGRAWA226</sub> | **92** | 88 | 0 | 0 | 0 |
 | 114 | [Frank Baowendsom KABORE](https://github.com/KABORE-DEV) <sub>&#64;KABORE-DEV</sub> | **91** | 80 | 2 | 0 | 0 |
 | 115 | [TRAORE L.A Ségolène](https://github.com/segolenetraore) <sub>&#64;segolenetraore</sub> | **90** | 88 | 0 | 0 | 0 |
 | 116 | [Alain GANSONRE](https://github.com/Linho226) <sub>&#64;Linho226</sub> | **90** | 83 | 2 | 0 | 0 |

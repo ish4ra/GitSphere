@@ -1163,15 +1163,15 @@
 | 513 | [Ayoubbezai](https://github.com/ayoubbezai) <sub>&#64;ayoubbezai</sub> | **37** | 68 | <sub>batna,algeria</sub> |
 | 514 | [Takemichi](https://github.com/imadzakxy) <sub>&#64;imadzakxy</sub> | **37** | 19 | <sub>Algeria 🇩🇿</sub> |
 | 515 | [Amir Abdeldjalil Beghoul](https://github.com/Devamirbeghoul) <sub>&#64;Devamirbeghoul</sub> | **37** | 7 | <sub>Algeria</sub> |
-| 516 | [Mohammed Islam Birouk](https://github.com/islamdev2022) <sub>&#64;islamdev2022</sub> | **36** | 60 | <sub>Algeria</sub> |
-| 517 | [Atheer](https://github.com/atheerium) <sub>&#64;atheerium</sub> | **36** | 43 | <sub>Algeria</sub> |
-| 518 | [AZZEDDINE BENEKA](https://github.com/AZZB) <sub>&#64;AZZB</sub> | **36** | 31 | <sub>Oran, Algeria</sub> |
-| 519 | [Aniss Bessalah](https://github.com/anissbslh) <sub>&#64;anissbslh</sub> | **36** | 29 | <sub>Algeria, Algiers</sub> |
-| 520 | [Nesrine](https://github.com/NesrineTahmi) <sub>&#64;NesrineTahmi</sub> | **36** | 28 | <sub>Algiers, Algeria</sub> |
-| 521 | [Ali Kouriba](https://github.com/Alilougt) <sub>&#64;Alilougt</sub> | **36** | 23 | <sub>Algeria</sub> |
-| 522 | [0xdigits](https://github.com/Gligits) <sub>&#64;Gligits</sub> | **36** | 13 | <sub>Algeria</sub> |
-| 523 | [redanium](https://github.com/redanium) <sub>&#64;redanium</sub> | **35** | 383 | <sub>Oran, Algeria</sub> |
-| 524 | [Abdelraouf Ferah](https://github.com/abdennor) <sub>&#64;abdennor</sub> | **35** | 64 | <sub>algeria</sub> |
+| 516 | [Abdelraouf Ferah](https://github.com/abdennor) <sub>&#64;abdennor</sub> | **36** | 64 | <sub>algeria</sub> |
+| 517 | [Mohammed Islam Birouk](https://github.com/islamdev2022) <sub>&#64;islamdev2022</sub> | **36** | 60 | <sub>Algeria</sub> |
+| 518 | [Atheer](https://github.com/atheerium) <sub>&#64;atheerium</sub> | **36** | 43 | <sub>Algeria</sub> |
+| 519 | [AZZEDDINE BENEKA](https://github.com/AZZB) <sub>&#64;AZZB</sub> | **36** | 31 | <sub>Oran, Algeria</sub> |
+| 520 | [Aniss Bessalah](https://github.com/anissbslh) <sub>&#64;anissbslh</sub> | **36** | 29 | <sub>Algeria, Algiers</sub> |
+| 521 | [Nesrine](https://github.com/NesrineTahmi) <sub>&#64;NesrineTahmi</sub> | **36** | 28 | <sub>Algiers, Algeria</sub> |
+| 522 | [Ali Kouriba](https://github.com/Alilougt) <sub>&#64;Alilougt</sub> | **36** | 23 | <sub>Algeria</sub> |
+| 523 | [0xdigits](https://github.com/Gligits) <sub>&#64;Gligits</sub> | **36** | 13 | <sub>Algeria</sub> |
+| 524 | [redanium](https://github.com/redanium) <sub>&#64;redanium</sub> | **35** | 383 | <sub>Oran, Algeria</sub> |
 | 525 | [Zineddine-Rebbouh](https://github.com/Zineddine-Rebbouh) <sub>&#64;Zineddine-Rebbouh</sub> | **35** | 44 | <sub>Algeria , Algeria</sub> |
 | 526 | [Zakaria LOURGHI](https://github.com/ZakLr) <sub>&#64;ZakLr</sub> | **35** | 39 | <sub>Tlemcen/Algeria</sub> |
 | 527 | [seghier](https://github.com/seghier) <sub>&#64;seghier</sub> | **35** | 37 | <sub>Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,312 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,308 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

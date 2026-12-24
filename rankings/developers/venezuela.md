@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 872</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 879</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/jesusgraterol"><img src="https://avatars.githubusercontent.com/u/136823357?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jesusgraterol"><b>Jesus Graterol</b></a><br><sub>&#64;jesusgraterol</sub></td>
-<td align="right"><b>108</b></td>
+<td align="right"><b>107</b></td>
 <td align="right">74</td>
 <td><sub>El Yaque, Nueva Esparta, Venezuela</sub></td>
 </tr>
@@ -781,11 +781,11 @@
 | 147 | [Dan. Virguez](https://github.com/dandev453) <sub>&#64;dandev453</sub> | **49** | 10 | <sub>Venezuela</sub> |
 | 148 | [juliosincable](https://github.com/juliosincable) <sub>&#64;juliosincable</sub> | **49** | 10 | <sub>Venezuela</sub> |
 | 149 | [Ricardo Monascal](https://github.com/rmonascal) <sub>&#64;rmonascal</sub> | **49** | 9 | <sub>Venezuela</sub> |
-| 150 | [Danys Linares](https://github.com/d4nQw3rty) <sub>&#64;d4nQw3rty</sub> | **48** | 66 | <sub>Venezuela</sub> |
-| 151 | [José Ayrám](https://github.com/joseayram) <sub>&#64;joseayram</sub> | **48** | 16 | <sub>San Felipe, Yaracuy, Venezuela</sub> |
-| 152 | [Erick Carvajal R](https://github.com/neocarvajal) <sub>&#64;neocarvajal</sub> | **47** | 34 | <sub>Cumaná, Venezuela</sub> |
-| 153 | [Alejandro Mujica](https://github.com/Ezzz-dev) <sub>&#64;Ezzz-dev</sub> | **47** | 12 | <sub>Venezuela</sub> |
-| 154 | [Emmanuel Castro](https://github.com/Emcahell) <sub>&#64;Emcahell</sub> | **46** | 76 | <sub>Venezuela</sub> |
+| 150 | [Emmanuel Castro](https://github.com/Emcahell) <sub>&#64;Emcahell</sub> | **48** | 77 | <sub>Venezuela</sub> |
+| 151 | [Danys Linares](https://github.com/d4nQw3rty) <sub>&#64;d4nQw3rty</sub> | **48** | 66 | <sub>Venezuela</sub> |
+| 152 | [José Ayrám](https://github.com/joseayram) <sub>&#64;joseayram</sub> | **48** | 16 | <sub>San Felipe, Yaracuy, Venezuela</sub> |
+| 153 | [Erick Carvajal R](https://github.com/neocarvajal) <sub>&#64;neocarvajal</sub> | **47** | 34 | <sub>Cumaná, Venezuela</sub> |
+| 154 | [Alejandro Mujica](https://github.com/Ezzz-dev) <sub>&#64;Ezzz-dev</sub> | **47** | 12 | <sub>Venezuela</sub> |
 | 155 | [Phanor Coll](https://github.com/phanorcoll) <sub>&#64;phanorcoll</sub> | **46** | 46 | <sub>Merida, Venezuela</sub> |
 | 156 | [Luis Daniel](https://github.com/daniklean) <sub>&#64;daniklean</sub> | **46** | 42 | <sub>Caracas, Venezuela</sub> |
 | 157 | [Carlos Avila](https://github.com/AvilaCarlosDev) <sub>&#64;AvilaCarlosDev</sub> | **46** | 24 | <sub>Punto Fijo, Venezuela · Remote</sub> |
@@ -920,7 +920,7 @@
 | 278 | [Gabriel Moreno](https://github.com/gantoreno) <sub>&#64;gantoreno</sub> | **31** | 0 | <sub>Maracaibo, VE</sub> |
 | 279 | [Briandev](https://github.com/briansanteliz) <sub>&#64;briansanteliz</sub> | **30** | 206 | <sub>Venezuela</sub> |
 | 280 | [Leonardo Reyes](https://github.com/24hwww) <sub>&#64;24hwww</sub> | **30** | 91 | <sub>Maracay, Venezuela</sub> |
-| 281 | [Michael Chacón](https://github.com/mcljs) <sub>&#64;mcljs</sub> | **30** | 78 | <sub>Venezuela - Caracas</sub> |
+| 281 | [Michael Chacón](https://github.com/mcljs) <sub>&#64;mcljs</sub> | **30** | 81 | <sub>Venezuela - Caracas</sub> |
 | 282 | [Cristian](https://github.com/CRISOMG) <sub>&#64;CRISOMG</sub> | **30** | 69 | <sub>Venezuela</sub> |
 | 283 | [José Padrón](https://github.com/joselpadronc) <sub>&#64;joselpadronc</sub> | **30** | 34 | <sub>Tachíra-Venezuela</sub> |
 | 284 | [José R. Barrera M.](https://github.com/JRBarreraM) <sub>&#64;JRBarreraM</sub> | **30** | 30 | <sub>Venezuela/Caracas</sub> |

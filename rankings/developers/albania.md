@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 800</sub></a> |
+| <a href="../albania.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/albania.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -750,23 +750,23 @@
 | 116 | [arsildo](https://github.com/arsildo) <sub>&#64;arsildo</sub> | **23** | 8 | <sub>Tirana, Albania</sub> |
 | 117 | [Jora Kasapi](https://github.com/JoraKasapi) <sub>&#64;JoraKasapi</sub> | **23** | 5 | <sub>Tirana, Albania</sub> |
 | 118 | [Eduard Milushi](https://github.com/emilushi) <sub>&#64;emilushi</sub> | **22** | 34 | <sub>Albania</sub> |
-| 119 | [Kristi K](https://github.com/kristiker) <sub>&#64;kristiker</sub> | **22** | 8 | <sub>Albania</sub> |
-| 120 | [Beltina Manallari](https://github.com/Beltinaa) <sub>&#64;Beltinaa</sub> | **22** | 7 | <sub>Tirana,Albania</sub> |
-| 121 | [Alan Petro](https://github.com/alan00023) <sub>&#64;alan00023</sub> | **22** | 2 | <sub>Albania</sub> |
-| 122 | [eltonbasha](https://github.com/eltonbasha) <sub>&#64;eltonbasha</sub> | **22** | 1 | <sub>Tirana,Albania</sub> |
-| 123 | [ilir93](https://github.com/ilir93) <sub>&#64;ilir93</sub> | **22** | 0 | <sub>Albania</sub> |
-| 124 | [˗ˏˋ haneul. ₊˚ ⊹](https://github.com/infiniteb4ths) <sub>&#64;infiniteb4ths</sub> | **22** | 0 | <sub>albania</sub> |
-| 125 | [Mary Mojisola Job](https://github.com/MaryOJob) <sub>&#64;MaryOJob</sub> | **21** | 25 | <sub>Durres, Albania</sub> |
-| 126 | [Edon Abdullahu](https://github.com/imedonii) <sub>&#64;imedonii</sub> | **21** | 17 | <sub>Albania</sub> |
-| 127 | [Orest](https://github.com/Orest-Z) <sub>&#64;Orest-Z</sub> | **21** | 17 | <sub>Albania</sub> |
-| 128 | [Moisi Xhaferaj](https://github.com/xray700r) <sub>&#64;xray700r</sub> | **21** | 16 | <sub>Albania</sub> |
-| 129 | [Daniel Kapexhiu](https://github.com/dkapexhiu) <sub>&#64;dkapexhiu</sub> | **20** | 117 | <sub>Tirana, Albania</sub> |
-| 130 | [Redis](https://github.com/redispade) <sub>&#64;redispade</sub> | **20** | 45 | <sub>Tirana, Albania</sub> |
-| 131 | [Klement Omeri](https://github.com/klement97) <sub>&#64;klement97</sub> | **20** | 41 | <sub>Tirana/Albania</sub> |
-| 132 | [rei-arifi](https://github.com/rei-arifi) <sub>&#64;rei-arifi</sub> | **20** | 33 | <sub>Albania</sub> |
-| 133 | [Rushan Xhaja](https://github.com/ani12321) <sub>&#64;ani12321</sub> | **20** | 24 | <sub>Tirane, Albania</sub> |
-| 134 | [erjusstafa](https://github.com/erjusstafa) <sub>&#64;erjusstafa</sub> | **20** | 24 | <sub>Shijak, Albania</sub> |
-| 135 | [Malfor Saja](https://github.com/malforsaja) <sub>&#64;malforsaja</sub> | **20** | 22 | <sub>Tirane, Albania</sub> |
+| 119 | [Moisi Xhaferaj](https://github.com/xray700r) <sub>&#64;xray700r</sub> | **22** | 16 | <sub>Albania</sub> |
+| 120 | [Kristi K](https://github.com/kristiker) <sub>&#64;kristiker</sub> | **22** | 8 | <sub>Albania</sub> |
+| 121 | [Beltina Manallari](https://github.com/Beltinaa) <sub>&#64;Beltinaa</sub> | **22** | 7 | <sub>Tirana,Albania</sub> |
+| 122 | [Alan Petro](https://github.com/alan00023) <sub>&#64;alan00023</sub> | **22** | 2 | <sub>Albania</sub> |
+| 123 | [eltonbasha](https://github.com/eltonbasha) <sub>&#64;eltonbasha</sub> | **22** | 1 | <sub>Tirana,Albania</sub> |
+| 124 | [ilir93](https://github.com/ilir93) <sub>&#64;ilir93</sub> | **22** | 0 | <sub>Albania</sub> |
+| 125 | [˗ˏˋ haneul. ₊˚ ⊹](https://github.com/infiniteb4ths) <sub>&#64;infiniteb4ths</sub> | **22** | 0 | <sub>albania</sub> |
+| 126 | [Mary Mojisola Job](https://github.com/MaryOJob) <sub>&#64;MaryOJob</sub> | **21** | 25 | <sub>Durres, Albania</sub> |
+| 127 | [Edon Abdullahu](https://github.com/imedonii) <sub>&#64;imedonii</sub> | **21** | 17 | <sub>Albania</sub> |
+| 128 | [Daniel Kapexhiu](https://github.com/dkapexhiu) <sub>&#64;dkapexhiu</sub> | **20** | 117 | <sub>Tirana, Albania</sub> |
+| 129 | [Redis](https://github.com/redispade) <sub>&#64;redispade</sub> | **20** | 45 | <sub>Tirana, Albania</sub> |
+| 130 | [Klement Omeri](https://github.com/klement97) <sub>&#64;klement97</sub> | **20** | 41 | <sub>Tirana/Albania</sub> |
+| 131 | [rei-arifi](https://github.com/rei-arifi) <sub>&#64;rei-arifi</sub> | **20** | 33 | <sub>Albania</sub> |
+| 132 | [Rushan Xhaja](https://github.com/ani12321) <sub>&#64;ani12321</sub> | **20** | 24 | <sub>Tirane, Albania</sub> |
+| 133 | [erjusstafa](https://github.com/erjusstafa) <sub>&#64;erjusstafa</sub> | **20** | 24 | <sub>Shijak, Albania</sub> |
+| 134 | [Malfor Saja](https://github.com/malforsaja) <sub>&#64;malforsaja</sub> | **20** | 22 | <sub>Tirane, Albania</sub> |
+| 135 | [Orest](https://github.com/Orest-Z) <sub>&#64;Orest-Z</sub> | **20** | 17 | <sub>Albania</sub> |
 | 136 | [Mariglen Pupa](https://github.com/mariglenpupa) <sub>&#64;mariglenpupa</sub> | **20** | 7 | <sub>Albania</sub> |
 | 137 | [Gledi Caushaj](https://github.com/gledi) <sub>&#64;gledi</sub> | **20** | 5 | <sub>Albania</sub> |
 | 138 | [Shefqet Lika](https://github.com/likashefqet) <sub>&#64;likashefqet</sub> | **20** | 3 | <sub>Albania</sub> |
@@ -1669,7 +1669,7 @@
 | Tirana | 476 | ████████ | #1 <a href="https://github.com/vasilirigels">&#64;vasilirigels</a> |
 | Tirane | 79 | █▍ | #46 <a href="https://github.com/redjanym">&#64;redjanym</a> |
 | Tiranë | 14 | ▎ | #115 <a href="https://github.com/ErsiHoxholli">&#64;ErsiHoxholli</a> |
-| Durres | 12 | ▎ | #125 <a href="https://github.com/MaryOJob">&#64;MaryOJob</a> |
+| Durres | 12 | ▎ | #126 <a href="https://github.com/MaryOJob">&#64;MaryOJob</a> |
 | Tirane Albania | 10 | ▏ | #114 <a href="https://github.com/EneaRuka">&#64;EneaRuka</a> |
 | Tirana Albania | 9 | ▏ | #40 <a href="https://github.com/myelin0">&#64;myelin0</a> |
 | Durrës | 7 | ▏ | #56 <a href="https://github.com/kelvincobanaj">&#64;kelvincobanaj</a> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,947 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,938 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 67 of 141 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

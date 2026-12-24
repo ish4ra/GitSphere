@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/simonbrowndotje"><img src="https://avatars.githubusercontent.com/u/1009874?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonbrowndotje"><b>Simon Brown</b></a><br><sub>&#64;simonbrowndotje</sub></td>
-<td align="right"><b>769</b></td>
+<td align="right"><b>770</b></td>
 <td align="right">5</td>
 <td><sub>Jersey, Channel Islands</sub></td>
 </tr>
@@ -775,8 +775,8 @@
 | 141 | [TechColab](https://github.com/TechColab) <sub>&#64;TechColab</sub> | **4** | 11 | <sub>Jersey</sub> |
 | 142 | [inshore](https://github.com/inshore) <sub>&#64;inshore</sub> | **4** | 9 | <sub>Jersey</sub> |
 | 143 | [vikram](https://github.com/og-vikram) <sub>&#64;og-vikram</sub> | **4** | 9 | <sub>jersey</sub> |
-| 144 | [Tess Harroway](https://github.com/ztgasdf) <sub>&#64;ztgasdf</sub> | **4** | 8 | <sub>jersey</sub> |
-| 145 | [Brad Chellingworth](https://github.com/bchellingworth) <sub>&#64;bchellingworth</sub> | **4** | 7 | <sub>Jersey</sub> |
+| 144 | [Brad Chellingworth](https://github.com/bchellingworth) <sub>&#64;bchellingworth</sub> | **4** | 8 | <sub>Jersey</sub> |
+| 145 | [Tess Harroway](https://github.com/ztgasdf) <sub>&#64;ztgasdf</sub> | **4** | 8 | <sub>jersey</sub> |
 | 146 | [tom](https://github.com/tomsadowski) <sub>&#64;tomsadowski</sub> | **4** | 7 | <sub>South Jersey</sub> |
 | 147 | [Jack Le Riche](https://github.com/jackleriche) <sub>&#64;jackleriche</sub> | **4** | 5 | <sub>Jersey</sub> |
 | 148 | [Theron Stanford](https://github.com/shixilun) <sub>&#64;shixilun</sub> | **4** | 3 | <sub>Jersey</sub> |

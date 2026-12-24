@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 633</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/montenegro.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/montenegro.md">🔥<br><sub>Contributors</sub><br><sub>🟡 634</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/stevyhacker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/stevyhacker/LokalBot"><b>stevyhacker/LokalBot</b></a><br><sub>Local-first AI meeting notes, screen recall, dictation, autocomplete, and read-only MCP for macOS, Windows, Linux, iOS,…</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">26</td>
 <td>Swift</td>
 </tr>
@@ -747,7 +747,7 @@
 | Haskell | 2 | ▊ | 86 | #84 <a href="https://github.com/cblp/crdt">cblp/crdt</a> |
 | Clojure | 1 | ▍ | 322 | #14 <a href="https://github.com/kostafey/ejc-sql">kostafey/ejc-sql</a> |
 | HTML | 1 | ▍ | 229 | #19 <a href="https://github.com/vladignatyev/crx-extractor">vladignatyev/crx-extractor</a> |
-| Swift | 1 | ▍ | 154 | #27 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
+| Swift | 1 | ▍ | 155 | #27 <a href="https://github.com/stevyhacker/LokalBot">stevyhacker/LokalBot</a> |
 | No language detected | 1 | ▍ | 133 | #34 <a href="https://github.com/ArthurGareginyan/privacy-policy-template">ArthurGareginyan/privacy-policy-template</a> |
 | MQL5 | 1 | ▍ | 100 | #45 <a href="https://github.com/mikha-dev/mt5-rest">mikha-dev/mt5-rest</a> |
 | Lua | 1 | ▍ | 72 | #54 <a href="https://github.com/ivansergeev/gfxp">ivansergeev/gfxp</a> |

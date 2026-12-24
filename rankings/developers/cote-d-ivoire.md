@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 873</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1157,9 +1157,9 @@
 | 507 | [Aaron Bassingue](https://github.com/AARON40409) <sub>&#64;AARON40409</sub> | **3** | 17 | <sub>Abidjan</sub> |
 | 508 | [Az](https://github.com/AzKam17) <sub>&#64;AzKam17</sub> | **3** | 17 | <sub>Abidjan</sub> |
 | 509 | [Didier BOKA](https://github.com/didierboka) <sub>&#64;didierboka</sub> | **3** | 17 | <sub>Abidjan, CI</sub> |
-| 510 | [Lewis Balogou](https://github.com/lewisalvigno) <sub>&#64;lewisalvigno</sub> | **3** | 17 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
-| 511 | [Allassane Gueye](https://github.com/Alass01) <sub>&#64;Alass01</sub> | **3** | 16 | <sub>Abidjan,cote d&#39;ivoire</sub> |
-| 512 | [Eudes Koffi](https://github.com/eudisville) <sub>&#64;eudisville</sub> | **3** | 16 | <sub>Ivory Coast</sub> |
+| 510 | [Eudes Koffi](https://github.com/eudisville) <sub>&#64;eudisville</sub> | **3** | 17 | <sub>Ivory Coast</sub> |
+| 511 | [Lewis Balogou](https://github.com/lewisalvigno) <sub>&#64;lewisalvigno</sub> | **3** | 17 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
+| 512 | [Allassane Gueye](https://github.com/Alass01) <sub>&#64;Alass01</sub> | **3** | 16 | <sub>Abidjan,cote d&#39;ivoire</sub> |
 | 513 | [Lacina Levi Ouattara](https://github.com/Levi20269) <sub>&#64;Levi20269</sub> | **3** | 16 | <sub>Yamoussoukro</sub> |
 | 514 | [Severin Yeboue](https://github.com/severinyeboue) <sub>&#64;severinyeboue</sub> | **3** | 16 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 515 | [Wilfried YORO](https://github.com/TheSeeker225) <sub>&#64;TheSeeker225</sub> | **3** | 16 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |

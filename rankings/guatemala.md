@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 881</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/guatemala.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/guatemala.md">🔥<br><sub>Contributors</sub><br><sub>🟡 888</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><img src="https://github.com/jinchuika.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jinchuika/ai-22"><b>jinchuika/ai-22</b></a><br><sub>Guía del curso de inteligencia artificial</sub></td>
 <td align="right"><b>99</b></td>
-<td align="right">90</td>
+<td align="right">89</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>

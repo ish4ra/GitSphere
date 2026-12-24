@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 685</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/mongolia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 688</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><img src="https://github.com/ByamB4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ByamB4/Common-CTF-Challenges"><b>ByamB4/Common-CTF-Challenges</b></a><br><sub>Common CTF Challenges is a collection of tools and resources to help individuals improve their Capture the Flag (CTF) s…</sub></td>
-<td align="right"><b>152</b></td>
+<td align="right"><b>154</b></td>
 <td align="right">21</td>
 <td>Python</td>
 </tr>
@@ -739,7 +739,7 @@
 | PHP | 6 | ███▍ | 183 | #13 <a href="https://github.com/tortuvshin/boxshop">tortuvshin/boxshop</a> |
 | No language detected | 6 | ███▍ | 78 | #52 <a href="https://github.com/DL-Circle/3D-DDPM">DL-Circle/3D-DDPM</a> |
 | Go | 4 | ██▎ | 338 | #8 <a href="https://github.com/shinebayar-g/ufw-docker-automated">shinebayar-g/ufw-docker-automated</a> |
-| Python | 4 | ██▎ | 236 | #11 <a href="https://github.com/ByamB4/Common-CTF-Challenges">ByamB4/Common-CTF-Challenges</a> |
+| Python | 4 | ██▎ | 238 | #11 <a href="https://github.com/ByamB4/Common-CTF-Challenges">ByamB4/Common-CTF-Challenges</a> |
 | Shell | 4 | ██▎ | 68 | #47 <a href="https://github.com/tortuvshin/installer">tortuvshin/installer</a> |
 | Jupyter Notebook | 3 | █▊ | 71 | #33 <a href="https://github.com/sharavsambuu/mongolian-text-classification">sharavsambuu/mongolian-text-classificat…</a> |
 | Kotlin | 3 | █▊ | 64 | #36 <a href="https://github.com/tortuvshin/slight">tortuvshin/slight</a> |
@@ -765,7 +765,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 9 stars; 150 attributed candidates are tracked.
 - 79 multi-repository owners are queued for expansion.
-- **Location discovery:** term 63 of 152 in round 1.
+- **Location discovery:** term 66 of 152 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

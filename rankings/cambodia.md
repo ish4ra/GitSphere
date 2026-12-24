@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cambodia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cambodia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 999</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -236,7 +236,7 @@
 <td align="right">31</td>
 <td><img src="https://github.com/saymenghour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saymenghour/vue3-enterprise-boilerplate"><b>saymenghour/vue3-enterprise-boilerplate</b></a><br><sub>The boilerplate of Vue v3, Typescript, Vite, Vue Router, Pinia, Axios, Tailwind CSS, Vue Query, VeeValidate, Zod, and V…</sub></td>
 <td align="right"><b>99</b></td>
-<td align="right">37</td>
+<td align="right">36</td>
 <td>Vue</td>
 </tr>
 <tr>

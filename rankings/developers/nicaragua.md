@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 788</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -136,17 +136,17 @@
 </tr>
 <tr>
 <td align="right">17</td>
-<td><a href="https://github.com/felixicaza"><img src="https://avatars.githubusercontent.com/u/38303370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixicaza"><b>Felix Icaza</b></a><br><sub>&#64;felixicaza</sub></td>
-<td align="right"><b>76</b></td>
-<td align="right">60</td>
-<td><sub>Estelí, Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">18</td>
 <td><a href="https://github.com/JezerM"><img src="https://avatars.githubusercontent.com/u/59768785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JezerM"><b>Jezer Mejía</b></a><br><sub>&#64;JezerM</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">50</td>
 <td><sub>Nicaragua</sub></td>
+</tr>
+<tr>
+<td align="right">18</td>
+<td><a href="https://github.com/felixicaza"><img src="https://avatars.githubusercontent.com/u/38303370?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/felixicaza"><b>Felix Icaza</b></a><br><sub>&#64;felixicaza</sub></td>
+<td align="right"><b>75</b></td>
+<td align="right">60</td>
+<td><sub>Estelí, Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
@@ -411,7 +411,7 @@
 <td align="right">56</td>
 <td><a href="https://github.com/slzno"><img src="https://avatars.githubusercontent.com/u/44006503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slzno"><b>Luis Solorzano</b></a><br><sub>&#64;slzno</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">325</td>
+<td align="right">327</td>
 <td><sub>León, Nicaragua</sub></td>
 </tr>
 <tr>
@@ -1674,7 +1674,7 @@
 | León | 7 | ▎ | #56 <a href="https://github.com/slzno">&#64;slzno</a> |
 | Managua Nicaragua | 7 | ▎ | #126 <a href="https://github.com/williamjmorenor">&#64;williamjmorenor</a> |
 | Leon | 6 | ▏ | #11 <a href="https://github.com/linuxmel27">&#64;linuxmel27</a> |
-| Estelí | 6 | ▏ | #17 <a href="https://github.com/felixicaza">&#64;felixicaza</a> |
+| Estelí | 6 | ▏ | #18 <a href="https://github.com/felixicaza">&#64;felixicaza</a> |
 | Chinandega | 6 | ▏ | #48 <a href="https://github.com/ruckonic">&#64;ruckonic</a> |
 | Matagalpa | 6 | ▏ | #136 <a href="https://github.com/RochaMoran">&#64;RochaMoran</a> |
 | Juigalpa | 5 | ▏ | #34 <a href="https://github.com/eliabjselvacruz">&#64;eliabjselvacruz</a> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,616 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 96 of 112 in round 1.
+- **Location discovery:** term 99 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

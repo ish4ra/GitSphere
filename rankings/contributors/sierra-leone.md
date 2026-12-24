@@ -899,18 +899,18 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/Officialsalim12"><img src="https://avatars.githubusercontent.com/u/204612472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Officialsalim12"><b>Abdul Salim Gani</b></a><br><sub>&#64;Officialsalim12 · 1 followers</sub></td>
+<td><a href="https://github.com/Mustas01"><img src="https://avatars.githubusercontent.com/u/216772509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mustas01"><b>Mustas01</b></a><br><sub>&#64;Mustas01 · 0 followers</sub></td>
 <td align="right"><b>56</b></td>
-<td align="right">51</td>
+<td align="right">44</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/Mustas01"><img src="https://avatars.githubusercontent.com/u/216772509?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mustas01"><b>Mustas01</b></a><br><sub>&#64;Mustas01 · 0 followers</sub></td>
-<td align="right"><b>56</b></td>
-<td align="right">44</td>
+<td><a href="https://github.com/Officialsalim12"><img src="https://avatars.githubusercontent.com/u/204612472?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Officialsalim12"><b>Abdul Salim Gani</b></a><br><sub>&#64;Officialsalim12 · 1 followers</sub></td>
+<td align="right"><b>55</b></td>
+<td align="right">50</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

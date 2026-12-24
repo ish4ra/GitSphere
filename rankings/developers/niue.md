@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/oceania.md">🌏 Oceania</a> › Polynesia</sub>
 
-| <a href="../niue.md">⭐<br><sub>Repositories</sub><br><sub>🟢 39</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 15</sub> | <a href="../contributors/niue.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
+| <a href="../niue.md">⭐<br><sub>Repositories</sub><br><sub>🟢 40</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 15</sub> | <a href="../contributors/niue.md">🔥<br><sub>Contributors</sub><br><sub>🟢 1</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;143 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>15</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;143 &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;24&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NU.json">JSON</a>
 
 </div>
 

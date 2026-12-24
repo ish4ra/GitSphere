@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GH.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;15k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/GH.json">JSON</a>
 
 </div>
 
@@ -234,493 +234,493 @@
 </tr>
 <tr>
 <td align="right">31</td>
+<td><img src="https://github.com/ahmedpatterson2000.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ahmedpatterson2000/eventide-fission"><b>ahmedpatterson2000/eventide-fission</b></a><br><sub>Eventide Fission; audio plug-in for the Windows desktop; transient splitting, envelope reshaping and stereo field contr…</sub></td>
+<td align="right"><b>157</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">32</td>
 <td><img src="https://github.com/xceejay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xceejay/docs.easyjitsi.com"><b>xceejay/docs.easyjitsi.com</b></a><br><sub>📖 Learn About Jitsi &amp; Take your Product to the Next Level With Easy Jitsi</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">13</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><img src="https://github.com/heyOnuoha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner"><b>heyOnuoha/golang-boilerplate-beginner</b></a><br><sub>A production-ready boilerplate demonstrating clean architecture with layered design (handlers, services, repositories),…</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">35</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">33</td>
+<td align="right">34</td>
 <td><img src="https://github.com/KenBroTech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KenBroTech/Django-Inventory-Management-System"><b>KenBroTech/Django-Inventory-Management-System</b></a><br><sub>This is a Django Inventory Management System Web Application. This course contains the basics of Django to intermediary…</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">106</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><img src="https://github.com/okamototk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/okamototk/jqm-mobile-bookmark-bubble"><b>okamototk/jqm-mobile-bookmark-bubble</b></a><br><sub>Bookmark Bubble to suggest clink webpage to home screen (Support jQuery Mobile)</sub></td>
 <td align="right"><b>150</b></td>
 <td align="right">61</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">35</td>
+<td align="right">36</td>
 <td><img src="https://github.com/frankodoom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/frankodoom/CountryData.Net"><b>frankodoom/CountryData.Net</b></a><br><sub>An offline crossplatform .NET library for getting Global Country , iso3166 Short-code and Region Data</sub></td>
 <td align="right"><b>133</b></td>
 <td align="right">34</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">36</td>
+<td align="right">37</td>
 <td><img src="https://github.com/laudarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laudarch/ANDRAX-Mobile-Pentest"><b>laudarch/ANDRAX-Mobile-Pentest</b></a><br><sub>ANDRAX The first and unique Penetration Testing platform for Android smartphones</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">138</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">37</td>
+<td align="right">38</td>
 <td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/WalletUiApp"><b>iamEtornam/WalletUiApp</b></a><br><sub>This project is an implementation of a Design on Uplabs.com</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">61</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><img src="https://github.com/MusheAbdulHakim.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System"><b>MusheAbdulHakim/Smarthr-hr-payroll-project-employee-management-System</b></a> <sub>archived</sub><br><sub>Smart HR Management system with php and mysql</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">47</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><img src="https://github.com/1mrnewton.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/1mrnewton/cutlass"><b>1mrnewton/cutlass</b></a><br><sub>A modern open-source video editor with drag-in effects, transitions and text, built in Rust, with a built-in AI agent a…</sub></td>
 <td align="right"><b>117</b></td>
 <td align="right">23</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">41</td>
 <td><img src="https://github.com/RedHatPentester.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB"><b>RedHatPentester/DIGITAL-FORENSICS-CTF-LAB</b></a><br><sub>Custom Built Digital Forensics Labs</sub></td>
 <td align="right"><b>114</b></td>
 <td align="right">17</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><img src="https://github.com/danteata.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/danteata/awesome-aws-lambda"><b>danteata/awesome-aws-lambda</b></a><br><sub>Curated list of Awesome AWS Lambda seed repos, starters, boilerplates, examples, tutorials, components, modules, videos…</sub></td>
 <td align="right"><b>108</b></td>
 <td align="right">23</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">43</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/go-gurl"><b>blackmann/go-gurl</b></a><br><sub>Curl TUI with Go as Postman replacement</sub></td>
 <td align="right"><b>107</b></td>
 <td align="right">5</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><img src="https://github.com/bamtak.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bamtak/machine-learning-implemetation-python"><b>bamtak/machine-learning-implemetation-python</b></a><br><sub>Basic Machine Learning implementation with python</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">56</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">45</td>
 <td><img src="https://github.com/KwabenBerko.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/KwabenBerko/OpenWeatherMap-Android-Library"><b>KwabenBerko/OpenWeatherMap-Android-Library</b></a><br><sub>A wrapper for the openweathermap REST API</sub></td>
 <td align="right"><b>106</b></td>
 <td align="right">34</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">46</td>
 <td><img src="https://github.com/malike.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malike/sso-auth"><b>malike/sso-auth</b></a><br><sub>Single Sign On Authentication Server with Spring OAuth2 and MongoDB</sub></td>
 <td align="right"><b>102</b></td>
 <td align="right">56</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">46</td>
+<td align="right">47</td>
 <td><img src="https://github.com/crazzyghost.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/crazzyghost/alphavantage-java"><b>crazzyghost/alphavantage-java</b></a><br><sub>Fluent Java wrapper for Alpha Vantage API</sub></td>
 <td align="right"><b>99</b></td>
 <td align="right">38</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">48</td>
 <td><img src="https://github.com/creativeambition.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/creativeambition/React_Portfolio"><b>creativeambition/React&#95;Portfolio</b></a></td>
 <td align="right"><b>98</b></td>
 <td align="right">48</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/Tech-Watt.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Tech-Watt/YOUTUBE-TUTORIAL-CODES"><b>Tech-Watt/YOUTUBE-TUTORIAL-CODES</b></a><br><sub>How to Use the Repository You can browse the code for each playlist and episode by navigating to the corresponding fold…</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">47</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/mesrenyamedogbe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mesrenyamedogbe/made-in-ghana"><b>mesrenyamedogbe/made-in-ghana</b></a><br><sub>A curated awesome list of tech folks, resources, communities and more by Ghanaians.</sub></td>
 <td align="right"><b>98</b></td>
 <td align="right">38</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/noelzappy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/noelzappy/chatgpt-whatsapp"><b>noelzappy/chatgpt-whatsapp</b></a><br><sub>A simple WhatsApp bot that uses OpenAI&#39;s ChatGPT to respond to user inputs. Includes a cron to enable ChatGPT to send m…</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">36</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/thecodealer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thecodealer/vue-panzoom"><b>thecodealer/vue-panzoom</b></a><br><sub>Vue plugin to zoom/pan dom elements</sub></td>
 <td align="right"><b>96</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">53</td>
 <td><img src="https://github.com/aberba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aberba/ghana-apis"><b>aberba/ghana-apis</b></a><br><sub>My collection of APIs for Ghana-based services handy for building solutions</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">43</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><img src="https://github.com/Ankomahene.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ankomahene/projex"><b>Ankomahene/projex</b></a></td>
 <td align="right"><b>92</b></td>
 <td align="right">43</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><img src="https://github.com/ernest19.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ernest19/Geospatial_Developers"><b>ernest19/Geospatial&#95;Developers</b></a></td>
 <td align="right"><b>91</b></td>
 <td align="right">18</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><img src="https://github.com/eyedol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyedol/tools"><b>eyedol/tools</b></a><br><sub>Little codes here and there to automate some of my boring daily routines and configurations</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">45</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/mangobase"><b>blackmann/mangobase</b></a><br><sub>Low-code Javascript backend framework 🥭</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">16</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><img src="https://github.com/Owen-oj.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Owen-oj/laravel-getid3"><b>Owen-oj/laravel-getid3</b></a><br><sub>A Laravel package to extract metadata from media files. mp3,mp4, aac, etc. It can be used with files stored on differen…</sub></td>
 <td align="right"><b>86</b></td>
 <td align="right">11</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><img src="https://github.com/doc-han.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doc-han/xtensio"><b>doc-han/xtensio</b></a><br><sub>Browser Extension development made easy! A framework for building browser extensions</sub></td>
 <td align="right"><b>85</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><img src="https://github.com/lesliearkorful.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lesliearkorful/juxtapose"><b>lesliearkorful/juxtapose</b></a><br><sub>A flutter widget for comparing two stacked widgets by dragging a slider thumb to reveal either sides of the slider hori…</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">5</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><img src="https://github.com/thedumbtechguy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thedumbtechguy/Fluxxan"><b>thedumbtechguy/Fluxxan</b></a><br><sub>Fluxxan is an Android implementation of the Flux Architecture that combines concepts from both Fluxxor and Redux.</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><img src="https://github.com/champ3oy.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/champ3oy/MobileView"><b>champ3oy/MobileView</b></a><br><sub>MobileView is a VS-Code extension that opens a responsive mobile view for testing your apps and websites directly in vs…</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">62</td>
+<td align="right">63</td>
 <td><img src="https://github.com/paadevelopments.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/paadevelopments/material_3_expressive"><b>paadevelopments/material&#95;3&#95;expressive</b></a><br><sub>A faithful, dependency-light Flutter implementation of the Material 3 (https://m3.material.io/components) Expressive co…</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">12</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">64</td>
 <td><img src="https://github.com/finixbit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/finixbit/ftrace"><b>finixbit/ftrace</b></a><br><sub>Simple Function calls tracer</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">15</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><img src="https://github.com/RodiumAi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RodiumAi/Forge"><b>RodiumAi/Forge</b></a><br><sub>Create a prototype in 5 minutes with one prompt</sub></td>
 <td align="right"><b>73</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">66</td>
 <td><img src="https://github.com/GhanaTechLab.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GhanaTechLab/Familicious-App"><b>GhanaTechLab/Familicious-App</b></a><br><sub>A social media app made with Flutter and Firebase</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">20</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">67</td>
 <td><img src="https://github.com/ibrahimseidu684-ops.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ibrahimseidu684-ops/Silent-Admin-Console"><b>ibrahimseidu684-ops/Silent-Admin-Console</b></a><br><sub>Open Source Nameless Admin Panel v2.5.4 Toolkit for Developers 2026</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">68</td>
 <td><img src="https://github.com/emmanuelchucks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmanuelchucks/react-native-uber-clone"><b>emmanuelchucks/react-native-uber-clone</b></a><br><sub>Uber clone built with React Native, Expo</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">38</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">69</td>
 <td><img src="https://github.com/spesohq.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/spesohq/laravel-ussd"><b>spesohq/laravel-ussd</b></a><br><sub>Create ussd applications with php</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">42</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">70</td>
 <td><img src="https://github.com/Williano.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Williano/Bona-Blog"><b>Williano/Bona-Blog</b></a><br><sub>An Open-Source Blogging Platform</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">41</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">71</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/compa"><b>blackmann/compa</b></a><br><sub>🌁 scoodent companion. Stay on top of tertiary school lifestyle with modern experiences.</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">17</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><img src="https://github.com/emmanuelchucks.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/emmanuelchucks/drizzle-expo-sqlite"><b>emmanuelchucks/drizzle-expo-sqlite</b></a><br><sub>Expo + Drizzle + SQLite notes app with local-first data patterns</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><img src="https://github.com/aberba.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aberba/elementaryOS-devbook"><b>aberba/elementaryOS-devbook</b></a><br><sub>Design and build apps for elementary OS.</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">2</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><img src="https://github.com/eyedol.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/eyedol/kasahorow-Keyboard-For-Android"><b>eyedol/kasahorow-Keyboard-For-Android</b></a><br><sub>kasahorow Keyboard For Android</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">43</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><img src="https://github.com/PeterKwesiAnsah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PeterKwesiAnsah/bitty"><b>PeterKwesiAnsah/bitty</b></a><br><sub>A bitTorrent client built from scratch using Go.</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">2</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><img src="https://github.com/saytoonz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/saytoonz/random_avatar"><b>saytoonz/random&#95;avatar</b></a><br><sub>Random Avatar is a multicultural avatar maker. 12 billion unique multicultural avatars</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">17</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/GrottoPress.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/GrottoPress/shield"><b>GrottoPress/shield</b></a><br><sub>Comprehensive security for Lucky framework</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">8</td>
 <td>Crystal</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/gidkom.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/gidkom/php-openfire-restapi"><b>gidkom/php-openfire-restapi</b></a><br><sub>Remotely manage the Openfire server using Rest Api</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">38</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/AndyOsei.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AndyOsei/react-native-meetio"><b>AndyOsei/react-native-meetio</b></a><br><sub>A free UI Kit built-in react-native to speed up your workflow and get your app ready for market in no time...</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">8</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/blackmann.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blackmann/overlapping_panels"><b>blackmann/overlapping&#95;panels</b></a><br><sub>Discord inspired navigation for Flutter apps</sub></td>
 <td align="right"><b>56</b></td>
 <td align="right">7</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/devcongress.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/devcongress/made-in-ghana"><b>devcongress/made-in-ghana</b></a><br><sub>Open-source projects from Ghana.</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">41</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/yaasiin-ayeva.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yaasiin-ayeva/WhatsBot"><b>yaasiin-ayeva/WhatsBot</b></a><br><sub>Simple WhatsApp AI bot with Unofficial whatsapp API. Supports voice messages, video downloads from social networks, cam…</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/doc-han.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/doc-han/LibGenesis"><b>doc-han/LibGenesis</b></a><br><sub>An API workaround the library genesis platform to enable query search</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">11</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/thesowah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/thesowah/wangana"><b>thesowah/wangana</b></a><br><sub>Wangana is a responsive Jekyll theme, perfect for powering your GitHub hosted blog.</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">44</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/NanaGyamfiPrempeh30.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NanaGyamfiPrempeh30/k8s-devsecops"><b>NanaGyamfiPrempeh30/k8s-devsecops</b></a><br><sub>A production-grade Kubernetes infrastructure demonstrating modern DevSecOps practices, GitOps workflows, and comprehens…</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">19</td>
 <td>HCL</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/aboustayyef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aboustayyef/InfraRead"><b>aboustayyef/InfraRead</b></a><br><sub>A Self-Hosted Web Feed Reader and Sync Service Built with Laravel and VueJs</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">6</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/lesliearkorful.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lesliearkorful/clubhouse-concept"><b>lesliearkorful/clubhouse-concept</b></a><br><sub>A UI clone of a Clubhouse design concept by &#64;ZeezCrypto on Twitter</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">11</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/xceejay.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xceejay/awesome-jitsi"><b>xceejay/awesome-jitsi</b></a><br><sub>A curated list of wonderful resource links for Jitsi</sub></td>
 <td align="right"><b>51</b></td>
 <td align="right">3</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/laudarch.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/laudarch/Shellsploit"><b>laudarch/Shellsploit</b></a><br><sub>Mutation Of Vıruses</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">166</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/addtek.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/addtek/reactnative_sports_betting_app"><b>addtek/reactnative&#95;sports&#95;betting&#95;app</b></a><br><sub>A Sport betting Mobile app built with ReactNative</sub></td>
 <td align="right"><b>50</b></td>
 <td align="right">19</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/mambisi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mambisi/escanor"><b>mambisi/escanor</b></a><br><sub>High performance key value database with useful json document indexing and manipulations.</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">2</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/seths10.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/seths10/Quotes-Generator"><b>seths10/Quotes-Generator</b></a><br><sub>website for generating random quotes</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">113</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/iamEtornam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/iamEtornam/InventoryDesktopFlutterApp"><b>iamEtornam/InventoryDesktopFlutterApp</b></a><br><sub>Implementation of Flutter Desktop Application</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">10</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/malike.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malike/elasticsearch-report-engine"><b>malike/elasticsearch-report-engine</b></a><br><sub>An Elasticsearch plugin to return query results as either PDF,HTML or CSV.</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">9</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/boadusamuel.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/boadusamuel/laravel-inertia-react"><b>boadusamuel/laravel-inertia-react</b></a><br><sub>Simple Laravel Inertia React Dashboard Template with PrimeReact and Sakai Custom CSS</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">19</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/mclintprojects.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mclintprojects/ideabag2"><b>mclintprojects/ideabag2</b></a><br><sub>Idea Bag 2 provides programmers of all proficiency levels ideas for pet projects to work on when they are looking to in…</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">6</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/elidotco.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/elidotco/CONTENT"><b>elidotco/CONTENT</b></a></td>
 <td align="right"><b>46</b></td>
 <td align="right">13</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/ket-c.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ket-c/huaweiv3calculator"><b>ket-c/huaweiv3calculator</b></a><br><sub>Calculate the unlock code for huawei devices 3G/4G v1, v2, v3/v201</sub></td>
 <td align="right"><b>45</b></td>
 <td align="right">19</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/nodamu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nodamu/sign-language-recogntion"><b>nodamu/sign-language-recogntion</b></a><br><sub>Cross platform sign language translation with mediapipe</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">6</td>
 <td>C++</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/samora.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samora/ng-launchpad"><b>samora/ng-launchpad</b></a><br><sub>Opinionated kickstarter for Angular JS projects. Inspired by ngBoilerplate.</sub></td>
 <td align="right"><b>44</b></td>
 <td align="right">5</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/philkam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/philkam/AI_Personality-Prediction-System-Through-CV-Analysis"><b>philkam/AI&#95;Personality-Prediction-System-Through-CV-Analysis</b></a><br><sub>Job vacancies come with the need to manually go through numerous applications and CVs. We seek an effective way to shor…</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">20</td>
-<td>Jupyter Notebook</td>
 </tr>
 </tbody>
 </table>
@@ -738,18 +738,18 @@
 | PHP | 11 | █████▉ | 1.5k | #11 <a href="https://github.com/MusheAbdulHakim/Laravel-Smarthr">MusheAbdulHakim/Laravel-Smarthr</a> |
 | No language detected | 8 | ████▎ | 892 | #13 <a href="https://github.com/heyOnuoha/Free-Fintech-Engineering-Bootcamp">heyOnuoha/Free-Fintech-Engineering-Boot…</a> |
 | Python | 7 | ███▊ | 2.2k | #2 <a href="https://github.com/kossisoroyce/timber">kossisoroyce/timber</a> |
+| Rust | 7 | ███▊ | 1.1k | #14 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
 | Java | 7 | ███▊ | 828 | #7 <a href="https://github.com/frankodoom/Vehicle-In-Motion">frankodoom/Vehicle-In-Motion</a> |
-| Rust | 6 | ███▎ | 991 | #14 <a href="https://github.com/craftdarkred5987/keil-uvision">craftdarkred5987/keil-uvision</a> |
-| CSS | 4 | ██▏ | 244 | #47 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
+| CSS | 4 | ██▏ | 244 | #48 <a href="https://github.com/creativeambition/React_Portfolio">creativeambition/React&#95;Portfolio</a> |
 | C++ | 3 | █▋ | 395 | #10 <a href="https://github.com/finixbit/elf-parser">finixbit/elf-parser</a> |
-| Go | 3 | █▋ | 317 | #32 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
-| HTML | 2 | █▏ | 182 | #40 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
-| C# | 2 | █▏ | 180 | #35 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
-| Jupyter Notebook | 2 | █▏ | 149 | #43 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
+| Go | 3 | █▋ | 317 | #33 <a href="https://github.com/heyOnuoha/golang-boilerplate-beginner">heyOnuoha/golang-boilerplate-beginner</a> |
+| HTML | 2 | █▏ | 182 | #41 <a href="https://github.com/RedHatPentester/DIGITAL-FORENSICS-CTF-LAB">RedHatPentester/DIGITAL-FORENSICS-CTF-L…</a> |
+| C# | 2 | █▏ | 180 | #36 <a href="https://github.com/frankodoom/CountryData.Net">frankodoom/CountryData.Net</a> |
 | Lua | 1 | ▌ | 247 | #12 <a href="https://github.com/bernardassan/awesome-neovim">bernardassan/awesome-neovim</a> |
-| Shell | 1 | ▌ | 90 | #55 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
-| Crystal | 1 | ▌ | 57 | #76 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |
-| HCL | 1 | ▌ | 53 | #84 <a href="https://github.com/NanaGyamfiPrempeh30/k8s-devsecops">NanaGyamfiPrempeh30/k8s-devsecops</a> |
+| Jupyter Notebook | 1 | ▌ | 106 | #44 <a href="https://github.com/bamtak/machine-learning-implemetation-python">bamtak/machine-learning-implemetation-p…</a> |
+| Shell | 1 | ▌ | 90 | #56 <a href="https://github.com/eyedol/tools">eyedol/tools</a> |
+| Crystal | 1 | ▌ | 57 | #77 <a href="https://github.com/GrottoPress/shield">GrottoPress/shield</a> |
+| HCL | 1 | ▌ | 53 | #85 <a href="https://github.com/NanaGyamfiPrempeh30/k8s-devsecops">NanaGyamfiPrempeh30/k8s-devsecops</a> |
 
 </details>
 
@@ -758,7 +758,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 43 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 44 stars; 150 attributed candidates are tracked.
 - 74 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

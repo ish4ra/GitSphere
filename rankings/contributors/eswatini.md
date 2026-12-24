@@ -19,7 +19,7 @@
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>17 Dec 2025</b> to <b>17 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>24 Dec 2025</b> to <b>24 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,9 +27,9 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ELjayMedia"><img src="https://avatars.githubusercontent.com/u/150596482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ELjayMedia"><b>Lethukuthula Ndwandwe</b></a><br><sub>&#64;ELjayMedia · 0 followers</sub></td>
-<td align="right"><b>3,244</b></td>
-<td align="right">2,293</td>
-<td align="right">919</td>
+<td align="right"><b>3,308</b></td>
+<td align="right">2,334</td>
+<td align="right">942</td>
 <td align="right">0</td>
 <td align="right">30</td>
 </tr>
@@ -368,15 +368,6 @@
 </tr>
 <tr>
 <td align="right">39</td>
-<td><a href="https://github.com/siko13-bot"><img src="https://avatars.githubusercontent.com/u/79026954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siko13-bot"><b>202101251</b></a><br><sub>&#64;siko13-bot · 1 followers</sub></td>
-<td align="right"><b>40</b></td>
-<td align="right">39</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">40</td>
 <td><a href="https://github.com/MduForCa"><img src="https://avatars.githubusercontent.com/u/302420546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MduForCa"><b>Mduduzi</b></a><br><sub>&#64;MduForCa · 0 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">35</td>
@@ -385,11 +376,20 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/jaydenzjaydot"><img src="https://avatars.githubusercontent.com/u/147808153?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaydenzjaydot"><b>Thabo Zwane</b></a><br><sub>&#64;jaydenzjaydot · 0 followers</sub></td>
 <td align="right"><b>40</b></td>
 <td align="right">31</td>
 <td align="right">1</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/siko13-bot"><img src="https://avatars.githubusercontent.com/u/79026954?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siko13-bot"><b>202101251</b></a><br><sub>&#64;siko13-bot · 1 followers</sub></td>
+<td align="right"><b>37</b></td>
+<td align="right">36</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -995,7 +995,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **919** | #1 |
+| 🥇 | [Lethukuthula Ndwandwe](https://github.com/ELjayMedia) <sub>&#64;ELjayMedia</sub> | **942** | #1 |
 | 🥈 | [Mayo](https://github.com/mayo23-06-02) <sub>&#64;mayo23-06-02</sub> | **36** | #5 |
 | 🥉 | [Thubelihle Dlamini](https://github.com/Dwaynemaster007) <sub>&#64;Dwaynemaster007</sub> | **33** | #4 |
 | 4 | [Mpumelelo Mancoba Dlamini](https://github.com/mpumelelo810) <sub>&#64;mpumelelo810</sub> | **23** | #6 |

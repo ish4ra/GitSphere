@@ -748,19 +748,19 @@
 | 114 | [Céleste NiLe&#39;S GAKONO](https://github.com/Celesteniles) <sub>&#64;Celesteniles</sub> | **6** | 6 | <sub>Brazzaville</sub> |
 | 115 | [Prof Fidele Bacha](https://github.com/FidelezBacha) <sub>&#64;FidelezBacha</sub> | **6** | 6 | <sub>Goma, Democratic Republic of Co…</sub> |
 | 116 | [𝐓𝐇𝐀𝐋𝐘⚜️](https://github.com/THALY-NGORO) <sub>&#64;THALY-NGORO</sub> | **6** | 6 | <sub>République du Congo , Pointe-No…</sub> |
-| 117 | [PACOME ISSA](https://github.com/pacomeissa) <sub>&#64;pacomeissa</sub> | **6** | 5 | <sub>Democratic Republic of Congo</sub> |
-| 118 | [Fabrice MPENGE](https://github.com/FabMpenge) <sub>&#64;FabMpenge</sub> | **6** | 1 | <sub>Congo</sub> |
-| 119 | [Extravaganza](https://github.com/denniskoech457) <sub>&#64;denniskoech457</sub> | **5** | 49 | <sub>Congo</sub> |
-| 120 | [Mukinayi Kasalu Seth](https://github.com/Mukinayi) <sub>&#64;Mukinayi</sub> | **5** | 44 | <sub>Brazzaville</sub> |
-| 121 | [Olivier Mwatsimulamo](https://github.com/mwatsimulamo) <sub>&#64;mwatsimulamo</sub> | **5** | 40 | <sub>Goma, Democratic Republic of Co…</sub> |
-| 122 | [lys de sharon MEURIC DE NDOSSA](https://github.com/lysdesharon) <sub>&#64;lysdesharon</sub> | **5** | 27 | <sub>Brazzaville, République du congo</sub> |
-| 123 | [Berenis MASSAMBA](https://github.com/dzeko003) <sub>&#64;dzeko003</sub> | **5** | 16 | <sub>Brazzaville</sub> |
-| 124 | [Nyv](https://github.com/supernyv) <sub>&#64;supernyv</sub> | **5** | 14 | <sub>Brazzaville</sub> |
-| 125 | [Béal&#95;NG](https://github.com/bealngoma) <sub>&#64;bealngoma</sub> | **5** | 9 | <sub>Pointe-Noire, Congo</sub> |
-| 126 | [Yassine Ndaye](https://github.com/djasu) <sub>&#64;djasu</sub> | **5** | 9 | <sub>Democratic Republic of Congo</sub> |
-| 127 | [Makdev](https://github.com/makdev95) <sub>&#64;makdev95</sub> | **5** | 7 | <sub>Republic of the Congo</sub> |
-| 128 | [Arnaud Mez](https://github.com/theunclemez) <sub>&#64;theunclemez</sub> | **5** | 5 | <sub>Pointe Noire (Rep of Congo)</sub> |
-| 129 | [Christ Gloire Kouka](https://github.com/1blessoff) <sub>&#64;1blessoff</sub> | **5** | 4 | <sub>Pointe-noire, Congo</sub> |
+| 117 | [Christ Gloire Kouka](https://github.com/1blessoff) <sub>&#64;1blessoff</sub> | **6** | 5 | <sub>Pointe-noire, Congo</sub> |
+| 118 | [PACOME ISSA](https://github.com/pacomeissa) <sub>&#64;pacomeissa</sub> | **6** | 5 | <sub>Democratic Republic of Congo</sub> |
+| 119 | [Fabrice MPENGE](https://github.com/FabMpenge) <sub>&#64;FabMpenge</sub> | **6** | 1 | <sub>Congo</sub> |
+| 120 | [Extravaganza](https://github.com/denniskoech457) <sub>&#64;denniskoech457</sub> | **5** | 49 | <sub>Congo</sub> |
+| 121 | [Mukinayi Kasalu Seth](https://github.com/Mukinayi) <sub>&#64;Mukinayi</sub> | **5** | 44 | <sub>Brazzaville</sub> |
+| 122 | [Olivier Mwatsimulamo](https://github.com/mwatsimulamo) <sub>&#64;mwatsimulamo</sub> | **5** | 40 | <sub>Goma, Democratic Republic of Co…</sub> |
+| 123 | [lys de sharon MEURIC DE NDOSSA](https://github.com/lysdesharon) <sub>&#64;lysdesharon</sub> | **5** | 27 | <sub>Brazzaville, République du congo</sub> |
+| 124 | [Berenis MASSAMBA](https://github.com/dzeko003) <sub>&#64;dzeko003</sub> | **5** | 16 | <sub>Brazzaville</sub> |
+| 125 | [Nyv](https://github.com/supernyv) <sub>&#64;supernyv</sub> | **5** | 14 | <sub>Brazzaville</sub> |
+| 126 | [Béal&#95;NG](https://github.com/bealngoma) <sub>&#64;bealngoma</sub> | **5** | 9 | <sub>Pointe-Noire, Congo</sub> |
+| 127 | [Yassine Ndaye](https://github.com/djasu) <sub>&#64;djasu</sub> | **5** | 9 | <sub>Democratic Republic of Congo</sub> |
+| 128 | [Makdev](https://github.com/makdev95) <sub>&#64;makdev95</sub> | **5** | 7 | <sub>Republic of the Congo</sub> |
+| 129 | [Arnaud Mez](https://github.com/theunclemez) <sub>&#64;theunclemez</sub> | **5** | 5 | <sub>Pointe Noire (Rep of Congo)</sub> |
 | 130 | [Kashindi Pierre](https://github.com/kashindipierre) <sub>&#64;kashindipierre</sub> | **5** | 3 | <sub>Goma, Democratic Republic of Co…</sub> |
 | 131 | [Le Quach](https://github.com/lequach) <sub>&#64;lequach</sub> | **5** | 0 | <sub>Brazzaville, Congo</sub> |
 | 132 | [nathan lopez](https://github.com/nathan-lopez-code) <sub>&#64;nathan-lopez-code</sub> | **4** | 57 | <sub>Congo DR</sub> |

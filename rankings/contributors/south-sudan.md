@@ -44,21 +44,21 @@
 </tr>
 <tr>
 <td align="right">🥉</td>
+<td><a href="https://github.com/naurissteins"><img src="https://avatars.githubusercontent.com/u/5653746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naurissteins"><b>Nauris Steins</b></a><br><sub>&#64;naurissteins · 15 followers</sub></td>
+<td align="right"><b>5,207</b></td>
+<td align="right">3,433</td>
+<td align="right">1,738</td>
+<td align="right">9</td>
+<td align="right">6</td>
+</tr>
+<tr>
+<td align="right">4</td>
 <td><a href="https://github.com/jameswol-ai"><img src="https://avatars.githubusercontent.com/u/207107002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jameswol-ai"><b>James Wol</b></a><br><sub>&#64;jameswol-ai · 5 followers</sub></td>
 <td align="right"><b>5,206</b></td>
 <td align="right">5,180</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">4</td>
-<td><a href="https://github.com/naurissteins"><img src="https://avatars.githubusercontent.com/u/5653746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/naurissteins"><b>Nauris Steins</b></a><br><sub>&#64;naurissteins · 15 followers</sub></td>
-<td align="right"><b>5,059</b></td>
-<td align="right">3,359</td>
-<td align="right">1,665</td>
-<td align="right">9</td>
-<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">5</td>
@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/RshaCuDeVidro"><img src="https://avatars.githubusercontent.com/u/68353146?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RshaCuDeVidro"><b>Rsha</b></a><br><sub>&#64;RshaCuDeVidro · 62 followers</sub></td>
-<td align="right"><b>1,600</b></td>
-<td align="right">1,584</td>
+<td align="right"><b>1,672</b></td>
+<td align="right">1,656</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1017,13 +1017,13 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **1,665** | #4 |
+| 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **1,738** | #3 |
 | 🥈 | [Stephen Victor](https://github.com/stephen-morlex) <sub>&#64;stephen-morlex</sub> | **177** | #9 |
 | 🥉 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **159** | #12 |
 | 4 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **82** | #7 |
 | 5 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **56** | #10 |
 | 6 | [Sam Saccone](https://github.com/samccone) <sub>&#64;samccone</sub> | **19** | #34 |
-| 7 | [James Wol](https://github.com/jameswol-ai) <sub>&#64;jameswol-ai</sub> | **15** | #3 |
+| 7 | [James Wol](https://github.com/jameswol-ai) <sub>&#64;jameswol-ai</sub> | **15** | #4 |
 | 8 | [Peter Jur](https://github.com/Jur815) <sub>&#64;Jur815</sub> | **7** | #24 |
 | 9 | [XaLabs03](https://github.com/bearded7) <sub>&#64;bearded7</sub> | **6** | #27 |
 | 10 | [David Leek](https://github.com/davelee001) <sub>&#64;davelee001</sub> | **4** | #2 |
@@ -1035,7 +1035,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **9** | #4 |
+| 🥇 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **9** | #3 |
 | 🥈 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **4** | #10 |
 | 🥉 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **3** | #7 |
 | 4 | [wani geoffrey](https://github.com/WANI12) <sub>&#64;WANI12</sub> | **2** | #12 |
@@ -1053,7 +1053,7 @@
 | 🥇 | [Maged Faiz](https://github.com/Maiz27) <sub>&#64;Maiz27</sub> | **79** | #7 |
 | 🥈 | [Nhial Cham](https://github.com/nhial-cham) <sub>&#64;nhial-cham</sub> | **18** | #18 |
 | 🥉 | [GUBBBBBBBBBBBBBBBY](https://github.com/chunkyhunky12) <sub>&#64;chunkyhunky12</sub> | **13** | #64 |
-| 4 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **6** | #4 |
+| 4 | [Nauris Steins](https://github.com/naurissteins) <sub>&#64;naurissteins</sub> | **6** | #3 |
 | 5 | [cholthipaul](https://github.com/cholthi) <sub>&#64;cholthi</sub> | **2** | #66 |
 | 6 | [Puoch Mabor Makuei](https://github.com/puoch1of1) <sub>&#64;puoch1of1</sub> | **1** | #10 |
 | 7 | [Drago Samuel Jared](https://github.com/Drago-cod) <sub>&#64;Drago-cod</sub> | **1** | #23 |

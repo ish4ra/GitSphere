@@ -515,8 +515,8 @@
 <tr>
 <td align="right">71</td>
 <td><img src="https://github.com/walterwhite-69.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/walterwhite-69/Anivexa-API"><b>walterwhite-69/Anivexa-API</b></a><br><sub>Anime streaming aggregator API — episodes &amp; stream links from multiple providers via a single AniList ID.</sub></td>
-<td align="right"><b>153</b></td>
-<td align="right">213</td>
+<td align="right"><b>154</b></td>
+<td align="right">215</td>
 <td>JavaScript</td>
 </tr>
 <tr>

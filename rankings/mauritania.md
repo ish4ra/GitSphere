@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;20&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MR.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;1.0k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/MR.json">JSON</a>
 
 </div>
 
@@ -73,31 +73,31 @@
 </tr>
 <tr>
 <td align="right">8</td>
+<td><img src="https://github.com/LhacenMed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LhacenMed/Sona"><b>LhacenMed/Sona</b></a><br><sub>Offline music player for Android. Fast library, playlists, synced lyrics and a full player with colours from your album…</sub></td>
+<td align="right"><b>16</b></td>
+<td align="right">2</td>
+<td>Kotlin</td>
+</tr>
+<tr>
+<td align="right">9</td>
 <td><img src="https://github.com/LeminEly.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LeminEly/supnum-scan"><b>LeminEly/supnum-scan</b></a><br><sub>SupNum-scan est un outil de reconnaissance réseau écrit en Rust, combinant un scan rapide natif et un scan avancé via N…</sub></td>
 <td align="right"><b>16</b></td>
 <td align="right">0</td>
 <td>Rust</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">10</td>
 <td><img src="https://github.com/OussamaTeyib.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OussamaTeyib/HelloWorld"><b>OussamaTeyib/HelloWorld</b></a><br><sub>An Android app built entirely with C and raylib</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">1</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">11</td>
 <td><img src="https://github.com/SidA7MD.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SidA7MD/Sayke"><b>SidA7MD/Sayke</b></a><br><sub>instruction management site</sub></td>
 <td align="right"><b>15</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">11</td>
-<td><img src="https://github.com/LhacenMed.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/LhacenMed/Sona"><b>LhacenMed/Sona</b></a><br><sub>Offline music player for Android. Fast library, playlists, synced lyrics and a full player with colours from your album…</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">1</td>
-<td>Kotlin</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -732,7 +732,7 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| JavaScript | 19 | ████████ | 190 | #10 <a href="https://github.com/SidA7MD/Sayke">SidA7MD/Sayke</a> |
+| JavaScript | 19 | ████████ | 190 | #11 <a href="https://github.com/SidA7MD/Sayke">SidA7MD/Sayke</a> |
 | No language detected | 17 | ███████▏ | 114 | #13 <a href="https://github.com/SidA7MD/blabla">SidA7MD/blabla</a> |
 | Python | 11 | ████▋ | 160 | #1 <a href="https://github.com/Ziyadsk/scc">Ziyadsk/scc</a> |
 | PHP | 7 | ███ | 145 | #2 <a href="https://github.com/medmahmoudhdaya/laravel-deadlock">medmahmoudhdaya/laravel-deadlock</a> |
@@ -740,16 +740,16 @@
 | CSS | 5 | ██▏ | 37 | #21 <a href="https://github.com/Ziyadsk/relaxCSS">Ziyadsk/relaxCSS</a> |
 | Jupyter Notebook | 5 | ██▏ | 33 | #20 <a href="https://github.com/Mohamed-94/SalesPrediction_For_SupplyChain">Mohamed-94/SalesPrediction&#95;For&#95;SupplyCh…</a> |
 | Dart | 5 | ██▏ | 25 | #36 <a href="https://github.com/LeminEly/mr-news">LeminEly/mr-news</a> |
-| C | 4 | █▋ | 28 | #9 <a href="https://github.com/OussamaTeyib/HelloWorld">OussamaTeyib/HelloWorld</a> |
+| C | 4 | █▋ | 28 | #10 <a href="https://github.com/OussamaTeyib/HelloWorld">OussamaTeyib/HelloWorld</a> |
 | TypeScript | 4 | █▋ | 14 | #52 <a href="https://github.com/iyehah/leetcode-status">iyehah/leetcode-status</a> |
 | C# | 3 | █▎ | 11 | #58 <a href="https://github.com/Mohamed-94/Mega-Number">Mohamed-94/Mega-Number</a> |
-| Rust | 2 | ▉ | 27 | #8 <a href="https://github.com/LeminEly/supnum-scan">LeminEly/supnum-scan</a> |
+| Rust | 2 | ▉ | 27 | #9 <a href="https://github.com/LeminEly/supnum-scan">LeminEly/supnum-scan</a> |
 | HTML | 2 | ▉ | 12 | #38 <a href="https://github.com/Mauritania-Programmers-Community/demo-repository">Mauritania-Programmers-Community/demo-r…</a> |
 | Jinja | 2 | ▉ | 9 | #48 <a href="https://github.com/mbareck7/server_hardening">mbareck7/server&#95;hardening</a> |
 | Go | 1 | ▍ | 51 | #3 <a href="https://github.com/1set/starlet">1set/starlet</a> |
 | Vim Script | 1 | ▍ | 18 | #6 <a href="https://github.com/Ziyadsk/dotfiles">Ziyadsk/dotfiles</a> |
 | Assembly | 1 | ▍ | 16 | #7 <a href="https://github.com/Mohamed-94/Group-of-Assembly-Programs-Samples--8086-85-Processors-family-">Mohamed-94/Group-of-Assembly-Programs-S…</a> |
-| Kotlin | 1 | ▍ | 14 | #11 <a href="https://github.com/LhacenMed/Sona">LhacenMed/Sona</a> |
+| Kotlin | 1 | ▍ | 16 | #8 <a href="https://github.com/LhacenMed/Sona">LhacenMed/Sona</a> |
 | Java | 1 | ▍ | 4 | #68 <a href="https://github.com/LeminEly/BootSpring">LeminEly/BootSpring</a> |
 | Typst | 1 | ▍ | 4 | #63 <a href="https://github.com/aziz0x00/master-dissertation">aziz0x00/master-dissertation</a> |
 | Bro | 1 | ▍ | 3 | #75 <a href="https://github.com/binorassocies/bro-scripts">binorassocies/bro-scripts</a> |

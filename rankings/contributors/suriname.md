@@ -315,7 +315,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/BeefyDrewy"><img src="https://avatars.githubusercontent.com/u/113204351?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BeefyDrewy"><b>Andrew Atmonadi</b></a><br><sub>&#64;BeefyDrewy · 3 followers</sub></td>
-<td align="right"><b>31</b></td>
+<td align="right"><b>30</b></td>
 <td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -324,8 +324,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/TaufiqSultan"><img src="https://avatars.githubusercontent.com/u/35384280?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TaufiqSultan"><b>Taufiq Sultan</b></a><br><sub>&#64;TaufiqSultan · 4 followers</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">29</td>
+<td align="right"><b>29</b></td>
+<td align="right">28</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

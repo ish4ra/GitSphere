@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 51</sub> | <a href="./developers/sint-maarten.md">👥<br><sub>Developers</sub><br><sub>🟢 28</sub></a> | <a href="./contributors/sint-maarten.md">🔥<br><sub>Contributors</sub><br><sub>🟢 6</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 52</sub> | <a href="./developers/sint-maarten.md">👥<br><sub>Developers</sub><br><sub>🟢 28</sub></a> | <a href="./contributors/sint-maarten.md">🔥<br><sub>Contributors</sub><br><sub>🟢 6</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>51</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;31 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SX.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>52</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;31 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;JavaScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/SX.json">JSON</a>
 
 </div>
 
@@ -346,34 +346,41 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><img src="https://github.com/tnwsk.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tnwsk/tc-discord"><b>tnwsk/tc-discord</b></a></td>
+<td align="right"><b>0</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><img src="https://github.com/twittyobiron.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/twittyobiron/twittyobiron"><b>twittyobiron/twittyobiron</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">49</td>
 <td><img src="https://github.com/wavltopia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/wavltopia/.github"><b>wavltopia/.github</b></a><br><sub>wsg cuh</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">49</td>
+<td align="right">50</td>
 <td><img src="https://github.com/WWilliamsEdwards.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WWilliamsEdwards/odin-recipes"><b>WWilliamsEdwards/odin-recipes</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">50</td>
+<td align="right">51</td>
 <td><img src="https://github.com/WWilliamsEdwards.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WWilliamsEdwards/TOP_Landing_Project"><b>WWilliamsEdwards/TOP&#95;Landing&#95;Project</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
 <td><img src="https://github.com/WWilliamsEdwards.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/WWilliamsEdwards/W-Williams-Edwards"><b>WWilliamsEdwards/W-Williams-Edwards</b></a><br><sub>Config files for my GitHub profile.</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
@@ -391,7 +398,7 @@
 | :-- | --: | :-- | --: | :-- |
 | No language detected | 24 | ████████ | 1 | #10 <a href="https://github.com/Nyanport/laser.io">Nyanport/laser.io</a> |
 | JavaScript | 9 | ███ | 17 | #1 <a href="https://github.com/SxMAbel/web_vulnerabilities_checker">SxMAbel/web&#95;vulnerabilities&#95;checker</a> |
-| HTML | 3 | █ | 0 | #20 <a href="https://github.com/DiceyOrganic922/Passion-Milkshake">DiceyOrganic922/Passion-Milkshake</a> |
+| HTML | 4 | █▍ | 0 | #20 <a href="https://github.com/DiceyOrganic922/Passion-Milkshake">DiceyOrganic922/Passion-Milkshake</a> |
 | TypeScript | 2 | ▋ | 4 | #3 <a href="https://github.com/SxMAbel/media_hosting_api">SxMAbel/media&#95;hosting&#95;api</a> |
 | Python | 2 | ▋ | 2 | #7 <a href="https://github.com/regattaguru/Build123d_to_CAD">regattaguru/Build123d&#95;to&#95;CAD</a> |
 | Shell | 2 | ▋ | 2 | #8 <a href="https://github.com/maartenSXM/cpphash">maartenSXM/cpphash</a> |
@@ -410,7 +417,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 51 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 52 attributed candidates are tracked.
 - **Location discovery:** round completed 17 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 706</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -325,17 +325,17 @@
 </tr>
 <tr>
 <td align="right">44</td>
+<td><a href="https://github.com/DimaXDD"><img src="https://avatars.githubusercontent.com/u/95253171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DimaXDD"><b>Dmitriy</b></a><br><sub>&#64;DimaXDD</sub></td>
+<td align="right"><b>106</b></td>
+<td align="right">20</td>
+<td><sub>Minsk</sub></td>
+</tr>
+<tr>
+<td align="right">45</td>
 <td><a href="https://github.com/sbeliakou"><img src="https://avatars.githubusercontent.com/u/12612213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sbeliakou"><b>Siarhei Beliakou</b></a><br><sub>&#64;sbeliakou</sub></td>
 <td align="right"><b>105</b></td>
 <td align="right">71</td>
 <td><sub>Minsk, Belarus</sub></td>
-</tr>
-<tr>
-<td align="right">45</td>
-<td><a href="https://github.com/DimaXDD"><img src="https://avatars.githubusercontent.com/u/95253171?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DimaXDD"><b>Dmitriy</b></a><br><sub>&#64;DimaXDD</sub></td>
-<td align="right"><b>105</b></td>
-<td align="right">20</td>
-<td><sub>Minsk</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1341,7 +1341,7 @@
 | 691 | [hotrush](https://github.com/hotrush) <sub>&#64;hotrush</sub> | **11** | 60 | <sub>Minsk, Belarus</sub> |
 | 692 | [Misha Bireta](https://github.com/BeWoler) <sub>&#64;BeWoler</sub> | **11** | 52 | <sub>Belarus</sub> |
 | 693 | [Eugen](https://github.com/eugen0329) <sub>&#64;eugen0329</sub> | **11** | 51 | <sub>Belarus</sub> |
-| 694 | [Vyacheslav](https://github.com/Meow-Double) <sub>&#64;Meow-Double</sub> | **11** | 51 | <sub>Belarus</sub> |
+| 694 | [Vyacheslav](https://github.com/SlavaUp) <sub>&#64;SlavaUp</sub> | **11** | 51 | <sub>Belarus</sub> |
 | 695 | [Marian](https://github.com/mario-amazing) <sub>&#64;mario-amazing</sub> | **11** | 47 | <sub>Belarus</sub> |
 | 696 | [Alex Chuev](https://github.com/alex-chuev) <sub>&#64;alex-chuev</sub> | **11** | 46 | <sub>Minsk, Belarus</sub> |
 | 697 | [Uladzimir Aleshka](https://github.com/lightness) <sub>&#64;lightness</sub> | **11** | 45 | <sub>Brest, Belarus</sub> |

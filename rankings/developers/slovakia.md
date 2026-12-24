@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 943</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/janbodnar"><img src="https://avatars.githubusercontent.com/u/16985640?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/janbodnar"><b>Jan Bodnar</b></a><br><sub>&#64;janbodnar</sub></td>
-<td align="right"><b>565</b></td>
+<td align="right"><b>566</b></td>
 <td align="right">87</td>
 <td><sub>Bratislava</sub></td>
 </tr>
@@ -831,12 +831,12 @@
 | 197 | [Slavomir Hudak](https://github.com/besnik) <sub>&#64;besnik</sub> | **43** | 12 | <sub>Bratislava, Slovakia</sub> |
 | 198 | [Samuel Pastva](https://github.com/daemontus) <sub>&#64;daemontus</sub> | **42** | 72 | <sub>Slovakia</sub> |
 | 199 | [Michal Jemala](https://github.com/michaljemala) <sub>&#64;michaljemala</sub> | **42** | 60 | <sub>Bratislava, Slovakia</sub> |
-| 200 | [Rafael Korbaš](https://github.com/refi93) <sub>&#64;refi93</sub> | **42** | 46 | <sub>Bratislava, Slovakia</sub> |
-| 201 | [citruslee](https://github.com/citruslee) <sub>&#64;citruslee</sub> | **42** | 32 | <sub>Bratislava, Slovakia</sub> |
-| 202 | [Dávid Kopnický](https://github.com/KopnickyDavid) <sub>&#64;KopnickyDavid</sub> | **42** | 28 | <sub>Slovakia</sub> |
-| 203 | [Adam Kiss](https://github.com/adamkiss) <sub>&#64;adamkiss</sub> | **41** | 140 | <sub>Slovakia</sub> |
-| 204 | [Michal Zuber](https://github.com/mikaelz) <sub>&#64;mikaelz</sub> | **41** | 91 | <sub>Slovakia</sub> |
-| 205 | [Hamper](https://github.com/teoobarca) <sub>&#64;teoobarca</sub> | **41** | 54 | <sub>Košice, Slovakia</sub> |
+| 200 | [Hamper](https://github.com/teoobarca) <sub>&#64;teoobarca</sub> | **42** | 54 | <sub>Košice, Slovakia</sub> |
+| 201 | [Rafael Korbaš](https://github.com/refi93) <sub>&#64;refi93</sub> | **42** | 46 | <sub>Bratislava, Slovakia</sub> |
+| 202 | [citruslee](https://github.com/citruslee) <sub>&#64;citruslee</sub> | **42** | 32 | <sub>Bratislava, Slovakia</sub> |
+| 203 | [Dávid Kopnický](https://github.com/KopnickyDavid) <sub>&#64;KopnickyDavid</sub> | **42** | 28 | <sub>Slovakia</sub> |
+| 204 | [Adam Kiss](https://github.com/adamkiss) <sub>&#64;adamkiss</sub> | **41** | 140 | <sub>Slovakia</sub> |
+| 205 | [Michal Zuber](https://github.com/mikaelz) <sub>&#64;mikaelz</sub> | **41** | 91 | <sub>Slovakia</sub> |
 | 206 | [Valery Kokanov](https://github.com/dehrom) <sub>&#64;dehrom</sub> | **41** | 46 | <sub>Slovakia, Bratislava</sub> |
 | 207 | [Martin Ždila](https://github.com/zdila) <sub>&#64;zdila</sub> | **41** | 44 | <sub>Košice, Slovakia</sub> |
 | 208 | [mirek](https://github.com/bletvaska) <sub>&#64;bletvaska</sub> | **41** | 42 | <sub>Slovakia</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,056 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 1 of 150 in round 1.
+- **Location discovery:** term 4 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

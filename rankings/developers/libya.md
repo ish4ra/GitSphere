@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 651</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 655</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1496,15 +1496,15 @@
 | 838 | [Hamza Saleh](https://github.com/SudoRmQ) <sub>&#64;SudoRmQ</sub> | **0** | 14 | <sub>Libya</sub> |
 | 839 | [muhammed elshaary](https://github.com/alshaary) <sub>&#64;alshaary</sub> | **0** | 13 | <sub>libya</sub> |
 | 840 | [Mohamed Abuain](https://github.com/MAbuain17) <sub>&#64;MAbuain17</sub> | **0** | 13 | <sub>Tripoli, Libya</sub> |
-| 841 | [Taher Boujrida](https://github.com/boujrida-sudo) <sub>&#64;boujrida-sudo</sub> | **0** | 12 | <sub>Tripoli-Libya</sub> |
-| 842 | [EZDEHAR](https://github.com/FAIZA183) <sub>&#64;FAIZA183</sub> | **0** | 12 | <sub>Libya</sub> |
-| 843 | [WebLib](https://github.com/mwyousefmw-debug) <sub>&#64;mwyousefmw-debug</sub> | **0** | 12 | <sub>Libya</sub> |
-| 844 | [Abdulah Saffour](https://github.com/3bdoSaffour20) <sub>&#64;3bdoSaffour20</sub> | **0** | 11 | <sub>Benghazi</sub> |
-| 845 | [Ahmed Mohammed](https://github.com/ahmedpato) <sub>&#64;ahmedpato</sub> | **0** | 11 | <sub>Libya</sub> |
-| 846 | [Baraah Areebi](https://github.com/baraahjalal) <sub>&#64;baraahjalal</sub> | **0** | 11 | <sub>Libya</sub> |
-| 847 | [Basm-Store](https://github.com/Basm-store) <sub>&#64;Basm-store</sub> | **0** | 11 | <sub>Libya</sub> |
-| 848 | [Moneeb Abusetta](https://github.com/BDFU6000) <sub>&#64;BDFU6000</sub> | **0** | 11 | <sub>Tipoli / Libya</sub> |
-| 849 | [Israa Tarbaghia](https://github.com/israairtirt) <sub>&#64;israairtirt</sub> | **0** | 11 | <sub>Tripoli, Libya</sub> |
+| 841 | [Baraah Areebi](https://github.com/baraahjalal) <sub>&#64;baraahjalal</sub> | **0** | 12 | <sub>Libya</sub> |
+| 842 | [Taher Boujrida](https://github.com/boujrida-sudo) <sub>&#64;boujrida-sudo</sub> | **0** | 12 | <sub>Tripoli-Libya</sub> |
+| 843 | [EZDEHAR](https://github.com/FAIZA183) <sub>&#64;FAIZA183</sub> | **0** | 12 | <sub>Libya</sub> |
+| 844 | [Israa Tarbaghia](https://github.com/israairtirt) <sub>&#64;israairtirt</sub> | **0** | 12 | <sub>Tripoli, Libya</sub> |
+| 845 | [WebLib](https://github.com/mwyousefmw-debug) <sub>&#64;mwyousefmw-debug</sub> | **0** | 12 | <sub>Libya</sub> |
+| 846 | [Abdulah Saffour](https://github.com/3bdoSaffour20) <sub>&#64;3bdoSaffour20</sub> | **0** | 11 | <sub>Benghazi</sub> |
+| 847 | [Ahmed Mohammed](https://github.com/ahmedpato) <sub>&#64;ahmedpato</sub> | **0** | 11 | <sub>Libya</sub> |
+| 848 | [Basm-Store](https://github.com/Basm-store) <sub>&#64;Basm-store</sub> | **0** | 11 | <sub>Libya</sub> |
+| 849 | [Moneeb Abusetta](https://github.com/BDFU6000) <sub>&#64;BDFU6000</sub> | **0** | 11 | <sub>Tipoli / Libya</sub> |
 | 850 | [JEBEL](https://github.com/joe235764) <sub>&#64;joe235764</sub> | **0** | 11 | <sub>LİBYA</sub> |
 | 851 | [Masoud Almashay](https://github.com/masoudalmashay) <sub>&#64;masoudalmashay</sub> | **0** | 11 | <sub>Libya</sub> |
 | 852 | [Mohamed kamil](https://github.com/moham-kamil) <sub>&#64;moham-kamil</sub> | **0** | 11 | <sub>Tripoli, Libya</sub> |

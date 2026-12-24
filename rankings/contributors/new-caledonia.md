@@ -270,8 +270,8 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/romain-lavoix"><img src="https://avatars.githubusercontent.com/u/92861064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romain-lavoix"><b>Romain Lavoix</b></a><br><sub>&#64;romain-lavoix · 0 followers</sub></td>
-<td align="right"><b>89</b></td>
-<td align="right">89</td>
+<td align="right"><b>91</b></td>
+<td align="right">91</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -324,8 +324,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/jlefur"><img src="https://avatars.githubusercontent.com/u/28783116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlefur"><b>Jean LE FUR</b></a><br><sub>&#64;jlefur · 1 followers</sub></td>
-<td align="right"><b>71</b></td>
-<td align="right">70</td>
+<td align="right"><b>74</b></td>
+<td align="right">73</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>

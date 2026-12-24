@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;19 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;31 &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;HTML &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KI.json">JSON</a>
 
 </div>
 
@@ -52,273 +52,273 @@
 </tr>
 <tr>
 <td align="right">5</td>
-<td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/ProjectsKiri"><b>hola2005kaikai/ProjectsKiri</b></a></td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/Aniara-bio-website"><b>bekarakaranabutae-oss/Aniara-bio-website</b></a></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/ATAUEA-"><b>bekarakaranabutae-oss/ATAUEA-</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">7</td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/ATAUEA-WEB-BIO-"><b>bekarakaranabutae-oss/ATAUEA-WEB-BIO-</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">8</td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/BAAUA-RINIKARAWA-"><b>bekarakaranabutae-oss/BAAUA-RINIKARAWA-</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">9</td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/KEVIN-ADMIN-PANEL-KEY"><b>bekarakaranabutae-oss/KEVIN-ADMIN-PANEL-KEY</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">10</td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/KEVIN-HOST-PREMIUM"><b>bekarakaranabutae-oss/KEVIN-HOST-PREMIUM</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">11</td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-ai"><b>bekarakaranabutae-oss/kevin-taake-ai</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">12</td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/KEVIN-WORLD-HACK"><b>bekarakaranabutae-oss/KEVIN-WORLD-HACK</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">13</td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/KIRIBATI-WEBSITE-BY-KEVIN-TAAKE-"><b>bekarakaranabutae-oss/KIRIBATI-WEBSITE-BY-KEVIN-TAAKE-</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/MWARE-2"><b>bekarakaranabutae-oss/MWARE-2</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">15</td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/MY-ACTIVATION-KEY"><b>bekarakaranabutae-oss/MY-ACTIVATION-KEY</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">16</td>
+<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/MY-LOVE-MADE-BY-KEVIN-"><b>bekarakaranabutae-oss/MY-LOVE-MADE-BY-KEVIN-</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">17</td>
+<td><img src="https://github.com/hola2005kaikai.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hola2005kaikai/ProjectsKiri"><b>hola2005kaikai/ProjectsKiri</b></a></td>
+<td align="right"><b>1</b></td>
+<td align="right">0</td>
+<td>HTML</td>
+</tr>
+<tr>
+<td align="right">18</td>
 <td><img src="https://github.com/jinxing150.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jinxing150/urbanSoundsCnn"><b>jinxing150/urbanSoundsCnn</b></a><br><sub>Urban Sounds Cnn Classification with urbansounds8k dataset</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">19</td>
 <td><img src="https://github.com/Minecraft-COMiC.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Minecraft-COMiC/COMiC"><b>Minecraft-COMiC/COMiC</b></a><br><sub>C Optimized Minecraft Core</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">20</td>
 <td><img src="https://github.com/truneosprinter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truneosprinter/dwm-gruvbox-rice"><b>truneosprinter/dwm-gruvbox-rice</b></a><br><sub>A simple DWM gruvbox-themed rice that I daily drove for about 6 months on my Thinkpad x250!</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">9</td>
+<td align="right">21</td>
 <td><img src="https://github.com/truneosprinter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truneosprinter/flip-simulation"><b>truneosprinter/flip-simulation</b></a><br><sub>FLIP Simulation in the Terminal using C + termios for input</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">10</td>
+<td align="right">22</td>
 <td><img src="https://github.com/truneosprinter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truneosprinter/snakeboot2"><b>truneosprinter/snakeboot2</b></a><br><sub>snakeboot2 - an improved version of Nir Lichtmann&#39;s project on a similar topic</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">11</td>
+<td align="right">23</td>
 <td><img src="https://github.com/truneosprinter.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/truneosprinter/tetros"><b>truneosprinter/tetros</b></a><br><sub>tetris but as a bootloader!</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>Assembly</td>
 </tr>
 <tr>
-<td align="right">12</td>
+<td align="right">24</td>
 <td><img src="https://github.com/xcctsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xcctsu/dotfiles"><b>xcctsu/dotfiles</b></a><br><sub>Some of my configs, that will be added time after time</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>CSS</td>
 </tr>
 <tr>
-<td align="right">13</td>
+<td align="right">25</td>
 <td><img src="https://github.com/xcctsu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xcctsu/myps"><b>xcctsu/myps</b></a><br><sub>Rawly realized Linux ps utility</sub></td>
 <td align="right"><b>1</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">14</td>
+<td align="right">26</td>
 <td><img src="https://github.com/hellopir2.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/hellopir2/cc-mods"><b>hellopir2/cc-mods</b></a><br><sub>some cookie clicker mods that i have made</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">15</td>
+<td align="right">27</td>
 <td><img src="https://github.com/lepatriinukast.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lepatriinukast/Noorus"><b>lepatriinukast/Noorus</b></a><br><sub>Website for mixed choir Noorus</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">1</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">16</td>
+<td align="right">28</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse121b"><b>Aj-Kazza/cse121b</b></a><br><sub>cse121b javascript course projects</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">17</td>
+<td align="right">29</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse210"><b>Aj-Kazza/cse210</b></a><br><sub>another thing to do the thing so that i can do the thing to do the thing that makes the thing work to accomplish the th…</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">18</td>
+<td align="right">30</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse210-cycle"><b>Aj-Kazza/cse210-cycle</b></a><br><sub>the cycle game!</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">19</td>
+<td align="right">31</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse210-greed"><b>Aj-Kazza/cse210-greed</b></a><br><sub>cse210 greed project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">20</td>
+<td align="right">32</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse210-hw"><b>Aj-Kazza/cse210-hw</b></a><br><sub>cse210-homeworkstuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">33</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse210-jumper"><b>Aj-Kazza/cse210-jumper</b></a><br><sub>the jumper code for the cse210 course</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">22</td>
+<td align="right">34</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse210-rps2d"><b>Aj-Kazza/cse210-rps2d</b></a></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">23</td>
+<td align="right">35</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/cse212-hw"><b>Aj-Kazza/cse212-hw</b></a><br><sub>cse212 homework stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">36</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/CSE340"><b>Aj-Kazza/CSE340</b></a><br><sub>cse340 stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>EJS</td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">37</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/skills-introduction-to-github"><b>Aj-Kazza/skills-introduction-to-github</b></a><br><sub>My clone repository</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">38</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd130"><b>Aj-Kazza/wdd130</b></a><br><sub>wdd130 homework git</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">39</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd131"><b>Aj-Kazza/wdd131</b></a><br><sub>wdd131 homework stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">40</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd230"><b>Aj-Kazza/wdd230</b></a><br><sub>wdd230 stuff for the block semester</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">41</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd230a"><b>Aj-Kazza/wdd230a</b></a><br><sub>the thing for the thing that is required for the thing to pass the thing to get the thing... accurate</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">42</td>
 <td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd231"><b>Aj-Kazza/wdd231</b></a><br><sub>wdd231 homework stuff</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">31</td>
-<td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd330SleepO"><b>Aj-Kazza/wdd330SleepO</b></a><br><sub>wdd330 stuff for the sleepoutside project</sub></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">32</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/Aniara-bio-website"><b>bekarakaranabutae-oss/Aniara-bio-website</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/ATAUEA-"><b>bekarakaranabutae-oss/ATAUEA-</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">34</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/ATAUEA-WEB-BIO-"><b>bekarakaranabutae-oss/ATAUEA-WEB-BIO-</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/BAAUA-RINIKARAWA-"><b>bekarakaranabutae-oss/BAAUA-RINIKARAWA-</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>—</td>
-</tr>
-<tr>
-<td align="right">36</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/KEVIN-ADMIN-PANEL-KEY"><b>bekarakaranabutae-oss/KEVIN-ADMIN-PANEL-KEY</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">37</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/KEVIN-HOST-PREMIUM"><b>bekarakaranabutae-oss/KEVIN-HOST-PREMIUM</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">38</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-ai"><b>bekarakaranabutae-oss/kevin-taake-ai</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>TypeScript</td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/KEVIN-WORLD-HACK"><b>bekarakaranabutae-oss/KEVIN-WORLD-HACK</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/KIRIBATI-WEBSITE-BY-KEVIN-TAAKE-"><b>bekarakaranabutae-oss/KIRIBATI-WEBSITE-BY-KEVIN-TAAKE-</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/MWARE-2"><b>bekarakaranabutae-oss/MWARE-2</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
-<td align="right">42</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/MY-ACTIVATION-KEY"><b>bekarakaranabutae-oss/MY-ACTIVATION-KEY</b></a></td>
-<td align="right"><b>0</b></td>
-<td align="right">0</td>
-<td>HTML</td>
-</tr>
-<tr>
 <td align="right">43</td>
-<td><img src="https://github.com/bekarakaranabutae-oss.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bekarakaranabutae-oss/MY-LOVE-MADE-BY-KEVIN-"><b>bekarakaranabutae-oss/MY-LOVE-MADE-BY-KEVIN-</b></a></td>
+<td><img src="https://github.com/Aj-Kazza.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Aj-Kazza/wdd330SleepO"><b>Aj-Kazza/wdd330SleepO</b></a><br><sub>wdd330 stuff for the sleepoutside project</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">0</td>
 <td>HTML</td>
@@ -732,19 +732,19 @@
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| HTML | 27 | ████████ | 3 | #3 <a href="https://github.com/bekarakaranabutae-oss/MY-PORTFOLIO">bekarakaranabutae-oss/MY-PORTFOLIO</a> |
-| No language detected | 22 | ██████▌ | 0 | #25 <a href="https://github.com/Aj-Kazza/skills-introduction-to-github">Aj-Kazza/skills-introduction-to-github</a> |
-| Python | 11 | ███▎ | 0 | #17 <a href="https://github.com/Aj-Kazza/cse210">Aj-Kazza/cse210</a> |
-| C | 9 | ██▋ | 4 | #7 <a href="https://github.com/Minecraft-COMiC/COMiC">Minecraft-COMiC/COMiC</a> |
-| JavaScript | 8 | ██▍ | 0 | #14 <a href="https://github.com/hellopir2/cc-mods">hellopir2/cc-mods</a> |
-| TypeScript | 8 | ██▍ | 0 | #38 <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-ai">bekarakaranabutae-oss/kevin-taake-ai</a> |
+| HTML | 27 | ████████ | 13 | #3 <a href="https://github.com/bekarakaranabutae-oss/MY-PORTFOLIO">bekarakaranabutae-oss/MY-PORTFOLIO</a> |
+| No language detected | 22 | ██████▌ | 1 | #8 <a href="https://github.com/bekarakaranabutae-oss/BAAUA-RINIKARAWA-">bekarakaranabutae-oss/BAAUA-RINIKARAWA-</a> |
+| Python | 11 | ███▎ | 0 | #29 <a href="https://github.com/Aj-Kazza/cse210">Aj-Kazza/cse210</a> |
+| C | 9 | ██▋ | 4 | #19 <a href="https://github.com/Minecraft-COMiC/COMiC">Minecraft-COMiC/COMiC</a> |
+| TypeScript | 8 | ██▍ | 1 | #11 <a href="https://github.com/bekarakaranabutae-oss/kevin-taake-ai">bekarakaranabutae-oss/kevin-taake-ai</a> |
+| JavaScript | 8 | ██▍ | 0 | #26 <a href="https://github.com/hellopir2/cc-mods">hellopir2/cc-mods</a> |
 | CMake | 5 | █▌ | 0 | #79 <a href="https://github.com/Minecraft-COMiC/-byteorder">Minecraft-COMiC/-byteorder</a> |
 | C# | 3 | ▉ | 4 | #2 <a href="https://github.com/PAJO-egg/ancient_defense">PAJO-egg/ancient&#95;defense</a> |
-| Assembly | 2 | ▋ | 2 | #10 <a href="https://github.com/truneosprinter/snakeboot2">truneosprinter/snakeboot2</a> |
+| Assembly | 2 | ▋ | 2 | #22 <a href="https://github.com/truneosprinter/snakeboot2">truneosprinter/snakeboot2</a> |
 | ShaderLab | 1 | ▎ | 4 | #1 <a href="https://github.com/PAJO-egg/Line22_gamejam-team-01">PAJO-egg/Line22&#95;gamejam-team-01</a> |
-| CSS | 1 | ▎ | 1 | #12 <a href="https://github.com/xcctsu/dotfiles">xcctsu/dotfiles</a> |
-| Jupyter Notebook | 1 | ▎ | 1 | #6 <a href="https://github.com/jinxing150/urbanSoundsCnn">jinxing150/urbanSoundsCnn</a> |
-| EJS | 1 | ▎ | 0 | #24 <a href="https://github.com/Aj-Kazza/CSE340">Aj-Kazza/CSE340</a> |
+| CSS | 1 | ▎ | 1 | #24 <a href="https://github.com/xcctsu/dotfiles">xcctsu/dotfiles</a> |
+| Jupyter Notebook | 1 | ▎ | 1 | #18 <a href="https://github.com/jinxing150/urbanSoundsCnn">jinxing150/urbanSoundsCnn</a> |
+| EJS | 1 | ▎ | 0 | #36 <a href="https://github.com/Aj-Kazza/CSE340">Aj-Kazza/CSE340</a> |
 | Java | 1 | ▎ | 0 | #64 <a href="https://github.com/Lambdius/Combinatorial-algorithms">Lambdius/Combinatorial-algorithms</a> |
 
 </details>

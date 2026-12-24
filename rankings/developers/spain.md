@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/mouredev"><img src="https://avatars.githubusercontent.com/u/17043402?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mouredev"><b>Brais Moure</b></a><br><sub>&#64;mouredev</sub></td>
-<td align="right"><b>38,353</b></td>
+<td align="right"><b>38,355</b></td>
 <td align="right">53</td>
 <td><sub>Building software with ♥ from Galicia (Spain) t…</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/vfarcic"><img src="https://avatars.githubusercontent.com/u/5716227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vfarcic"><b>Viktor Farcic</b></a><br><sub>&#64;vfarcic</sub></td>
-<td align="right"><b>3,314</b></td>
+<td align="right"><b>3,315</b></td>
 <td align="right">519</td>
 <td><sub>Barcelona, Spain</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/UlisesGascon"><img src="https://avatars.githubusercontent.com/u/5110813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UlisesGascon"><b>Ulises Gascón</b></a><br><sub>&#64;UlisesGascon</sub></td>
-<td align="right"><b>1,805</b></td>
+<td align="right"><b>1,806</b></td>
 <td align="right">310</td>
 <td><sub>Madrid</sub></td>
 </tr>
@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/Kikobeats"><img src="https://avatars.githubusercontent.com/u/2096101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kikobeats"><b>Jose Francisco &#39;Kiko&#39; Verdú Gambín</b></a><br><sub>&#64;Kikobeats</sub></td>
-<td align="right"><b>1,750</b></td>
+<td align="right"><b>1,749</b></td>
 <td align="right">549</td>
 <td><sub>Murcia, Spain</sub></td>
 </tr>
@@ -848,7 +848,7 @@
 | 214 | [Carlos Roso](https://github.com/caroso1222) <sub>&#64;caroso1222</sub> | **453** | 78 | <sub>Spain</sub> |
 | 215 | [Yanis Zafirópulos](https://github.com/drkameleon) <sub>&#64;drkameleon</sub> | **448** | 147 | <sub>Granada, Spain</sub> |
 | 216 | [Giampaolo Bellavite](https://github.com/gpbl) <sub>&#64;gpbl</sub> | **446** | 32 | <sub>Spain</sub> |
-| 217 | [Chad M. Crowell](https://github.com/chadmcrowell) <sub>&#64;chadmcrowell</sub> | **444** | 253 | <sub>Valencia, Spain</sub> |
+| 217 | [Chad M. Crowell](https://github.com/chadmcrowell) <sub>&#64;chadmcrowell</sub> | **445** | 253 | <sub>Valencia, Spain</sub> |
 | 218 | [Slimbook](https://github.com/slimbook) <sub>&#64;slimbook</sub> | **441** | 2 | <sub>Spain</sub> |
 | 219 | [Guille Gonzalez](https://github.com/gonzalezreal) <sub>&#64;gonzalezreal</sub> | **440** | 31 | <sub>Madrid, Spain</sub> |
 | 220 | [Gerardo Fernández Moreno](https://github.com/ger86) <sub>&#64;ger86</sub> | **438** | 77 | <sub>Madrid</sub> |
@@ -1203,11 +1203,11 @@
 | 553 | [Antonio Sejas](https://github.com/sejas) <sub>&#64;sejas</sub> | **206** | 306 | <sub>Canary Islands</sub> |
 | 554 | [Xaviju](https://github.com/Xaviju) <sub>&#64;Xaviju</sub> | **206** | 47 | <sub>Madrid ~ Valencia</sub> |
 | 555 | [Juan Quemada](https://github.com/jquemada) <sub>&#64;jquemada</sub> | **206** | 43 | <sub>Madrid</sub> |
-| 556 | [José Manuel Ortega](https://github.com/jmortega) <sub>&#64;jmortega</sub> | **205** | 143 | <sub>Spain</sub> |
-| 557 | [Martin Montes](https://github.com/mmontes11) <sub>&#64;mmontes11</sub> | **205** | 133 | <sub>Spain</sub> |
-| 558 | [Michael D.](https://github.com/Bulletdev) <sub>&#64;Bulletdev</sub> | **205** | 119 | <sub>🇪🇸</sub> |
-| 559 | [Alejandro Tardín](https://github.com/4lejandrito) <sub>&#64;4lejandrito</sub> | **205** | 100 | <sub>Madrid, Spain</sub> |
-| 560 | [José Carlos Chávez](https://github.com/jcchavezs) <sub>&#64;jcchavezs</sub> | **204** | 403 | <sub>Barcelona - Cataluña</sub> |
+| 556 | [Martin Montes](https://github.com/mmontes11) <sub>&#64;mmontes11</sub> | **205** | 133 | <sub>Spain</sub> |
+| 557 | [Michael D.](https://github.com/Bulletdev) <sub>&#64;Bulletdev</sub> | **205** | 119 | <sub>🇪🇸</sub> |
+| 558 | [Alejandro Tardín](https://github.com/4lejandrito) <sub>&#64;4lejandrito</sub> | **205** | 100 | <sub>Madrid, Spain</sub> |
+| 559 | [José Carlos Chávez](https://github.com/jcchavezs) <sub>&#64;jcchavezs</sub> | **204** | 403 | <sub>Barcelona - Cataluña</sub> |
+| 560 | [José Manuel Ortega](https://github.com/jmortega) <sub>&#64;jmortega</sub> | **204** | 143 | <sub>Spain</sub> |
 | 561 | [Gabriel Martín Blázquez](https://github.com/gabrielmbmb) <sub>&#64;gabrielmbmb</sub> | **204** | 44 | <sub>Madrid</sub> |
 | 562 | [Eduardo Macarron](https://github.com/emacarron) <sub>&#64;emacarron</sub> | **203** | 43 | <sub>Spain</sub> |
 | 563 | [Daniel Espinosa](https://github.com/D4NYED) <sub>&#64;D4NYED</sub> | **203** | 24 | <sub>Jerez de la Frontera</sub> |

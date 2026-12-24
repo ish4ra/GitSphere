@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/navinp"><img src="https://avatars.githubusercontent.com/u/70539?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/navinp"><b>navinp</b></a><br><sub>&#64;navinp</sub></td>
 <td align="right"><b>8</b></td>
-<td align="right">3</td>
+<td align="right">1</td>
 <td><sub>Suriname</sub></td>
 </tr>
 <tr>

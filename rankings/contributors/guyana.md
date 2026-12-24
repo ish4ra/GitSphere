@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.7k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>109</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;8.8k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/GY.json">JSON</a>
 
 </div>
 
@@ -315,8 +315,8 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/nortsplant"><img src="https://avatars.githubusercontent.com/u/215615293?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nortsplant"><b>﹒florescental</b></a><br><sub>&#64;nortsplant · 216 followers</sub></td>
-<td align="right"><b>38</b></td>
-<td align="right">37</td>
+<td align="right"><b>40</b></td>
+<td align="right">39</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -352,7 +352,7 @@
 <td align="right">37</td>
 <td><a href="https://github.com/viciousfangs"><img src="https://avatars.githubusercontent.com/u/250455682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viciousfangs"><b>fang (deco 🎄)</b></a><br><sub>&#64;viciousfangs · 131 followers</sub></td>
 <td align="right"><b>33</b></td>
-<td align="right">31</td>
+<td align="right">32</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -377,6 +377,15 @@
 </tr>
 <tr>
 <td align="right">40</td>
+<td><a href="https://github.com/TheJonestownJamboree"><img src="https://avatars.githubusercontent.com/u/236437081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheJonestownJamboree"><b>The Jonestown Jamboree</b></a><br><sub>&#64;TheJonestownJamboree · 0 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">30</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/puriandsour"><img src="https://avatars.githubusercontent.com/u/247596200?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/puriandsour"><b>Puri and Sour</b></a><br><sub>&#64;puriandsour · 0 followers</sub></td>
 <td align="right"><b>28</b></td>
 <td align="right">26</td>
@@ -385,7 +394,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">42</td>
 <td><a href="https://github.com/RavindraPersaud"><img src="https://avatars.githubusercontent.com/u/188388969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RavindraPersaud"><b>Ravindra Persaud</b></a><br><sub>&#64;RavindraPersaud · 1 followers</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">22</td>
@@ -394,8 +403,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
-<td><a href="https://github.com/the-divine-feminine"><img src="https://avatars.githubusercontent.com/u/190650565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-divine-feminine"><b>saiko</b></a><br><sub>&#64;the-divine-feminine · 397 followers</sub></td>
+<td align="right">43</td>
+<td><a href="https://github.com/the-divine-feminine"><img src="https://avatars.githubusercontent.com/u/190650565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/the-divine-feminine"><b>saiko</b></a><br><sub>&#64;the-divine-feminine · 398 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">24</td>
 <td align="right">0</td>
@@ -403,20 +412,11 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">44</td>
 <td><a href="https://github.com/Akanjiro"><img src="https://avatars.githubusercontent.com/u/150699528?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Akanjiro"><b>Calaffe Christian</b></a><br><sub>&#64;Akanjiro · 46 followers</sub></td>
 <td align="right"><b>24</b></td>
 <td align="right">20</td>
 <td align="right">2</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">44</td>
-<td><a href="https://github.com/TheJonestownJamboree"><img src="https://avatars.githubusercontent.com/u/236437081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TheJonestownJamboree"><b>The Jonestown Jamboree</b></a><br><sub>&#64;TheJonestownJamboree · 0 followers</sub></td>
-<td align="right"><b>17</b></td>
-<td align="right">17</td>
-<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>

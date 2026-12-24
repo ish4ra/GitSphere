@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 905</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 909</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -432,7 +432,7 @@
 <td align="right">59</td>
 <td><a href="https://github.com/Ndaboom"><img src="https://avatars.githubusercontent.com/u/41468952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ndaboom"><b>Sammy Ndabo</b></a><br><sub>&#64;Ndaboom</sub></td>
 <td align="right"><b>39</b></td>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><sub>Goma, DRC</sub></td>
 </tr>
 <tr>
@@ -805,16 +805,16 @@
 | 171 | [Alvin BAUMA](https://github.com/alvinBM) <sub>&#64;alvinBM</sub> | **18** | 25 | <sub>Goma DRC</sub> |
 | 172 | [joel Ambu](https://github.com/jambu43) <sub>&#64;jambu43</sub> | **18** | 25 | <sub>Kinshasa</sub> |
 | 173 | [elsa.m](https://github.com/elsamanang) <sub>&#64;elsamanang</sub> | **18** | 22 | <sub>lubumbashi</sub> |
-| 174 | [Dom&#39;s](https://github.com/dommi10) <sub>&#64;dommi10</sub> | **17** | 120 | <sub>DRC</sub> |
-| 175 | [Sudi David](https://github.com/SudiDav) <sub>&#64;SudiDav</sub> | **17** | 109 | <sub>Lubumbashi-DRC</sub> |
-| 176 | [Flo](https://github.com/Flovis) <sub>&#64;Flovis</sub> | **17** | 79 | <sub>Lubumbashi</sub> |
-| 177 | [Josué Munganga](https://github.com/josumung999) <sub>&#64;josumung999</sub> | **17** | 66 | <sub>Kinshasa</sub> |
-| 178 | [Kevin Bushiri](https://github.com/keevBush) <sub>&#64;keevBush</sub> | **17** | 60 | <sub>Lubumbashi</sub> |
-| 179 | [Vincent Tshipamba](https://github.com/Vincent-Tshipamba) <sub>&#64;Vincent-Tshipamba</sub> | **17** | 43 | <sub>Kinshasa</sub> |
-| 180 | [DAN SENGA](https://github.com/dansenga) <sub>&#64;dansenga</sub> | **17** | 25 | <sub>Lubumbashi</sub> |
-| 181 | [Olga-1234](https://github.com/Olga-1234) <sub>&#64;Olga-1234</sub> | **17** | 25 | <sub>rdc/kinshasa</sub> |
-| 182 | [Emery NTUMBA](https://github.com/emeryntumba) <sub>&#64;emeryntumba</sub> | **17** | 14 | <sub>Kinshasa</sub> |
-| 183 | [Jehovanny MBENGA](https://github.com/JehovannyMb) <sub>&#64;JehovannyMb</sub> | **17** | 10 | <sub>République Démocratique du Congo</sub> |
+| 174 | [Jehovanny MBENGA](https://github.com/JehovannyMb) <sub>&#64;JehovannyMb</sub> | **18** | 10 | <sub>République Démocratique du Congo</sub> |
+| 175 | [Dom&#39;s](https://github.com/dommi10) <sub>&#64;dommi10</sub> | **17** | 120 | <sub>DRC</sub> |
+| 176 | [Sudi David](https://github.com/SudiDav) <sub>&#64;SudiDav</sub> | **17** | 109 | <sub>Lubumbashi-DRC</sub> |
+| 177 | [Flo](https://github.com/Flovis) <sub>&#64;Flovis</sub> | **17** | 79 | <sub>Lubumbashi</sub> |
+| 178 | [Josué Munganga](https://github.com/josumung999) <sub>&#64;josumung999</sub> | **17** | 66 | <sub>Kinshasa</sub> |
+| 179 | [Kevin Bushiri](https://github.com/keevBush) <sub>&#64;keevBush</sub> | **17** | 60 | <sub>Lubumbashi</sub> |
+| 180 | [Vincent Tshipamba](https://github.com/Vincent-Tshipamba) <sub>&#64;Vincent-Tshipamba</sub> | **17** | 43 | <sub>Kinshasa</sub> |
+| 181 | [DAN SENGA](https://github.com/dansenga) <sub>&#64;dansenga</sub> | **17** | 25 | <sub>Lubumbashi</sub> |
+| 182 | [Olga-1234](https://github.com/Olga-1234) <sub>&#64;Olga-1234</sub> | **17** | 25 | <sub>rdc/kinshasa</sub> |
+| 183 | [Emery NTUMBA](https://github.com/emeryntumba) <sub>&#64;emeryntumba</sub> | **17** | 14 | <sub>Kinshasa</sub> |
 | 184 | [Mr Kévin Tsh](https://github.com/Kevin-Tsh) <sub>&#64;Kevin-Tsh</sub> | **17** | 3 | <sub>Lubumbashi</sub> |
 | 185 | [ElieOko](https://github.com/ElieOko) <sub>&#64;ElieOko</sub> | **16** | 182 | <sub>Kinshasa</sub> |
 | 186 | [Norbert Le Geek](https://github.com/Bope142) <sub>&#64;Bope142</sub> | **16** | 107 | <sub>Kinshasa DRC</sub> |

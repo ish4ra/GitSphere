@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 905</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/dr-congo.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 909</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -94,7 +94,7 @@
 </tr>
 <tr>
 <td align="right">11</td>
-<td><img src="https://github.com/foocker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foocker/CharacterAnimation"><b>foocker/CharacterAnimation</b></a></td>
+<td><img src="https://github.com/foocker.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/foocker/CharacterAnimation"><b>foocker/CharacterAnimation</b></a><br><sub>角色动画算法基础</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">3</td>
 <td>TeX</td>

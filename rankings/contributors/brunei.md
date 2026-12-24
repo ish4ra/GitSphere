@@ -36,8 +36,8 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/aresople"><img src="https://avatars.githubusercontent.com/u/109403209?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aresople"><b>Aresa Naif</b></a><br><sub>&#64;aresople · 1 followers</sub></td>
-<td align="right"><b>4,512</b></td>
-<td align="right">4,512</td>
+<td align="right"><b>4,388</b></td>
+<td align="right">4,388</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -45,9 +45,9 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/greymattercoffeewerks"><img src="https://avatars.githubusercontent.com/u/293407588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/greymattercoffeewerks"><b>Grey Matter Coffee Werks</b></a><br><sub>&#64;greymattercoffeewerks · 1 followers</sub></td>
-<td align="right"><b>2,584</b></td>
-<td align="right">1,804</td>
-<td align="right">776</td>
+<td align="right"><b>2,853</b></td>
+<td align="right">1,952</td>
+<td align="right">897</td>
 <td align="right">1</td>
 <td align="right">0</td>
 </tr>
@@ -324,8 +324,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/scarliere"><img src="https://avatars.githubusercontent.com/u/52782459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/scarliere"><b>Scarliere</b></a><br><sub>&#64;scarliere · 1 followers</sub></td>
-<td align="right"><b>49</b></td>
-<td align="right">47</td>
+<td align="right"><b>52</b></td>
+<td align="right">48</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -952,7 +952,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Christopher Stephen Walker](https://github.com/chriswalker-afk) <sub>&#64;chriswalker-afk</sub> | **989** | #1 |
-| 🥈 | [Grey Matter Coffee Werks](https://github.com/greymattercoffeewerks) <sub>&#64;greymattercoffeewerks</sub> | **776** | #3 |
+| 🥈 | [Grey Matter Coffee Werks](https://github.com/greymattercoffeewerks) <sub>&#64;greymattercoffeewerks</sub> | **897** | #3 |
 | 🥉 | [Eddie](https://github.com/bumplzz69) <sub>&#64;bumplzz69</sub> | **200** | #8 |
 | 4 | [Danial Othman](https://github.com/danialothman) <sub>&#64;danialothman</sub> | **100** | #7 |
 | 5 | [Amirul Menjeni](https://github.com/amirulmenjeni) <sub>&#64;amirulmenjeni</sub> | **58** | #5 |

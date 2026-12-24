@@ -150,7 +150,7 @@
 </tr>
 <tr>
 <td align="right">19</td>
-<td><a href="https://github.com/Tranquilino1"><img src="https://avatars.githubusercontent.com/u/153443361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tranquilino1"><b>Tranquilino Mba ncogo Andeme</b></a><br><sub>&#64;Tranquilino1</sub></td>
+<td><a href="https://github.com/Tranquilino1"><img src="https://avatars.githubusercontent.com/u/153443361?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tranquilino1"><b>Tranquilino Mba Ncogo Andeme</b></a><br><sub>&#64;Tranquilino1</sub></td>
 <td align="right"><b>0</b></td>
 <td align="right">20</td>
 <td><sub>Guinea Ecuatorial</sub></td>

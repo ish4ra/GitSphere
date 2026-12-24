@@ -157,24 +157,24 @@
 </tr>
 <tr>
 <td align="right">20</td>
+<td><img src="https://github.com/naurissteins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naurissteins/Matuwall"><b>naurissteins/Matuwall</b></a><br><sub>Simple, fast and lightweight wallpaper picker for Wayland (Linux/FreeBSD)</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">6</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">21</td>
 <td><img src="https://github.com/in0finite.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/in0finite/EncryptedDllLoader"><b>in0finite/EncryptedDllLoader</b></a><br><sub>Encrypts and loads encrypted DLLs</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">8</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">21</td>
+<td align="right">22</td>
 <td><img src="https://github.com/samccone.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samccone/webcomponent-bundle-analyzer"><b>samccone/webcomponent-bundle-analyzer</b></a><br><sub>Analyze where your web component bundle bloat is coming from!</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">2</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">22</td>
-<td><img src="https://github.com/naurissteins.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/naurissteins/Matuwall"><b>naurissteins/Matuwall</b></a><br><sub>Simple, fast and lightweight wallpaper picker for Wayland (Linux/FreeBSD)</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">6</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">23</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | JavaScript | 19 | ████████ | 3.7k | #3 <a href="https://github.com/samccone/drool">samccone/drool</a> |
 | No language detected | 19 | ████████ | 150 | #16 <a href="https://github.com/samccone/issue-and-pr-templates">samccone/issue-and-pr-templates</a> |
-| C | 10 | ████▎ | 151 | #20 <a href="https://github.com/in0finite/EncryptedDllLoader">in0finite/EncryptedDllLoader</a> |
+| C | 10 | ████▎ | 153 | #20 <a href="https://github.com/naurissteins/Matuwall">naurissteins/Matuwall</a> |
 | TypeScript | 9 | ███▊ | 3.3k | #1 <a href="https://github.com/samccone/bundle-buddy">samccone/bundle-buddy</a> |
 | C# | 7 | ███ | 2.9k | #2 <a href="https://github.com/in0finite/SanAndreasUnity">in0finite/SanAndreasUnity</a> |
 | Python | 7 | ███ | 338 | #9 <a href="https://github.com/TamilanBotsZ/AwesomeFilterPro">TamilanBotsZ/AwesomeFilterPro</a> |

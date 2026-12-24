@@ -108,9 +108,9 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/Taggs"><img src="https://avatars.githubusercontent.com/u/477924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Taggs"><b>Neil Taggart</b></a><br><sub>&#64;Taggs · 2 followers</sub></td>
-<td align="right"><b>225</b></td>
-<td align="right">123</td>
-<td align="right">59</td>
+<td align="right"><b>232</b></td>
+<td align="right">128</td>
+<td align="right">61</td>
 <td align="right">0</td>
 <td align="right">38</td>
 </tr>
@@ -359,6 +359,15 @@
 </tr>
 <tr>
 <td align="right">38</td>
+<td><a href="https://github.com/paulmiu"><img src="https://avatars.githubusercontent.com/u/3653465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulmiu"><b>Paul Miu</b></a><br><sub>&#64;paulmiu · 29 followers</sub></td>
+<td align="right"><b>53</b></td>
+<td align="right">44</td>
+<td align="right">5</td>
+<td align="right">1</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">39</td>
 <td><a href="https://github.com/AzielJust"><img src="https://avatars.githubusercontent.com/u/131375723?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzielJust"><b>Aziel Hoyte</b></a><br><sub>&#64;AzielJust · 3 followers</sub></td>
 <td align="right"><b>49</b></td>
 <td align="right">35</td>
@@ -367,22 +376,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">39</td>
+<td align="right">40</td>
 <td><a href="https://github.com/iHNDRXX"><img src="https://avatars.githubusercontent.com/u/46080390?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iHNDRXX"><b>scargxd</b></a><br><sub>&#64;iHNDRXX · 0 followers</sub></td>
 <td align="right"><b>48</b></td>
 <td align="right">46</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
-</tr>
-<tr>
-<td align="right">40</td>
-<td><a href="https://github.com/paulmiu"><img src="https://avatars.githubusercontent.com/u/3653465?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paulmiu"><b>Paul Miu</b></a><br><sub>&#64;paulmiu · 29 followers</sub></td>
-<td align="right"><b>47</b></td>
-<td align="right">38</td>
-<td align="right">5</td>
-<td align="right">1</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -985,7 +985,7 @@
 | 🥇 | [Stan Jardani](https://github.com/stojan211287) <sub>&#64;stojan211287</sub> | **419** | #1 |
 | 🥈 | [caritechsolutions](https://github.com/caritechsolutions) <sub>&#64;caritechsolutions</sub> | **88** | #6 |
 | 🥉 | [Zangetsu](https://github.com/Zangetsu38) <sub>&#64;Zangetsu38</sub> | **69** | #3 |
-| 4 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **59** | #10 |
+| 4 | [Neil Taggart](https://github.com/Taggs) <sub>&#64;Taggs</sub> | **61** | #10 |
 | 5 | [Daley Mottley](https://github.com/daley-mottley) <sub>&#64;daley-mottley</sub> | **41** | #8 |
 | 6 | [Alex Bridgeman](https://github.com/AlexBridgeman) <sub>&#64;AlexBridgeman</sub> | **36** | #19 |
 | 7 | [NexusPlatform](https://github.com/BobbyCave246) <sub>&#64;BobbyCave246</sub> | **36** | #25 |
@@ -1009,7 +1009,7 @@
 | 7 | [Dario J C](https://github.com/dario-j-c) <sub>&#64;dario-j-c</sub> | **1** | #15 |
 | 8 | [Shamar Kellman](https://github.com/ShamarKellman) <sub>&#64;ShamarKellman</sub> | **1** | #20 |
 | 9 | [Adde Defreitas](https://github.com/adefreitas246) <sub>&#64;adefreitas246</sub> | **1** | #37 |
-| 10 | [Paul Miu](https://github.com/paulmiu) <sub>&#64;paulmiu</sub> | **1** | #40 |
+| 10 | [Paul Miu](https://github.com/paulmiu) <sub>&#64;paulmiu</sub> | **1** | #38 |
 
 </details>
 

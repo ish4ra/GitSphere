@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 723</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 730</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -362,7 +362,7 @@
 <td align="right">49</td>
 <td><a href="https://github.com/TsTrv"><img src="https://avatars.githubusercontent.com/u/3759959?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TsTrv"><b>Tosho Trajanov</b></a><br><sub>&#64;TsTrv</sub></td>
 <td align="right"><b>53</b></td>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><sub>Skopje, Macedonia</sub></td>
 </tr>
 <tr>
@@ -682,45 +682,45 @@
 </tr>
 <tr>
 <td align="right">95</td>
+<td><a href="https://github.com/Filip-Nachov"><img src="https://avatars.githubusercontent.com/u/137638778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Filip-Nachov"><b>Filip-Nachov</b></a><br><sub>&#64;Filip-Nachov</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">39</td>
+<td><sub>Macedonia</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
 <td><a href="https://github.com/bkolosk1"><img src="https://avatars.githubusercontent.com/u/16903768?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bkolosk1"><b>Boshko Koloski</b></a><br><sub>&#64;bkolosk1</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">32</td>
 <td><sub>Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/kapsarovL"><img src="https://avatars.githubusercontent.com/u/83881182?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kapsarovL"><b>Lazar Kapsarov</b></a><br><sub>&#64;kapsarovL</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">18</td>
 <td><sub>North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/iamdamjanmiloshevski"><img src="https://avatars.githubusercontent.com/u/11409518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamdamjanmiloshevski"><b>Damjan Miloshevski</b></a><br><sub>&#64;iamdamjanmiloshevski</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">11</td>
 <td><sub>Skopje, North Macedonia</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/halicea"><img src="https://avatars.githubusercontent.com/u/275406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/halicea"><b>Costa Halicea</b></a><br><sub>&#64;halicea</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">45</td>
 <td><sub>Skopje(Macedonia)</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/Maya084"><img src="https://avatars.githubusercontent.com/u/37115588?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maya084"><b>Maya</b></a><br><sub>&#64;Maya084</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">39</td>
 <td><sub>Macedonia</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/angelabosilkovska"><img src="https://avatars.githubusercontent.com/u/74197264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angelabosilkovska"><b>Angela Bosilkovska</b></a><br><sub>&#64;angelabosilkovska</sub></td>
-<td align="right"><b>30</b></td>
-<td align="right">27</td>
-<td><sub>Bitola, Macedonia</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Dushko Jordanovski](https://github.com/skid) <sub>&#64;skid</sub> | **30** | 24 | <sub>Skopje, Macedonia</sub> |
-| 102 | [Gligor Gudjevski](https://github.com/gudgl) <sub>&#64;gudgl</sub> | **30** | 7 | <sub>Skopje, Macedonia</sub> |
-| 103 | [Omer Tairi](https://github.com/omertairi04) <sub>&#64;omertairi04</sub> | **29** | 74 | <sub>Kumanovo , North Macedonia</sub> |
-| 104 | [Filip-Nachov](https://github.com/Filip-Nachov) <sub>&#64;Filip-Nachov</sub> | **29** | 39 | <sub>Macedonia</sub> |
+| 101 | [Angela Bosilkovska](https://github.com/angelabosilkovska) <sub>&#64;angelabosilkovska</sub> | **30** | 27 | <sub>Bitola, Macedonia</sub> |
+| 102 | [Dushko Jordanovski](https://github.com/skid) <sub>&#64;skid</sub> | **30** | 24 | <sub>Skopje, Macedonia</sub> |
+| 103 | [Gligor Gudjevski](https://github.com/gudgl) <sub>&#64;gudgl</sub> | **30** | 7 | <sub>Skopje, Macedonia</sub> |
+| 104 | [Omer Tairi](https://github.com/omertairi04) <sub>&#64;omertairi04</sub> | **29** | 74 | <sub>Kumanovo , North Macedonia</sub> |
 | 105 | [Filip Gavrilovski](https://github.com/gavro081) <sub>&#64;gavro081</sub> | **29** | 24 | <sub>Skopje, North Macedonia</sub> |
 | 106 | [Egecan Akıncıoğlu](https://github.com/egecanakincioglu) <sub>&#64;egecanakincioglu</sub> | **29** | 16 | <sub>Macedonia, Tetovo</sub> |
 | 107 | [Zero Science Lab](https://github.com/zeroscience) <sub>&#64;zeroscience</sub> | **29** | 12 | <sub>Macedonia</sub> |
@@ -1070,8 +1070,8 @@
 | 428 | [Martin Kostadinov](https://github.com/kmartin62) <sub>&#64;kmartin62</sub> | **7** | 37 | <sub>Macedonia</sub> |
 | 429 | [DavkoWeb](https://github.com/MarkoDavkovski) <sub>&#64;MarkoDavkovski</sub> | **7** | 37 | <sub>Skopje / Macedonia</sub> |
 | 430 | [Nikola Popovski](https://github.com/popovski) <sub>&#64;popovski</sub> | **7** | 36 | <sub>Macedonia</sub> |
-| 431 | [Kristijan Kostovski](https://github.com/KixerRealm) <sub>&#64;KixerRealm</sub> | **7** | 33 | <sub>Skopje, Macedonia</sub> |
-| 432 | [Gjorge Karakabakov](https://github.com/gorgekara) <sub>&#64;gorgekara</sub> | **7** | 29 | <sub>Skopje, Macedonia</sub> |
+| 431 | [Gjorge Karakabakov](https://github.com/gorgekara) <sub>&#64;gorgekara</sub> | **7** | 33 | <sub>Skopje, Macedonia</sub> |
+| 432 | [Kristijan Kostovski](https://github.com/KixerRealm) <sub>&#64;KixerRealm</sub> | **7** | 33 | <sub>Skopje, Macedonia</sub> |
 | 433 | [Dejan Ristevski](https://github.com/therdean) <sub>&#64;therdean</sub> | **7** | 27 | <sub>Skopje, North Macedonia</sub> |
 | 434 | [Stefan Vezenkoski](https://github.com/stefanvezenkoski) <sub>&#64;stefanvezenkoski</sub> | **7** | 24 | <sub>Macedonia</sub> |
 | 435 | [Viktor Meglenovski](https://github.com/viktor-meglenovski) <sub>&#64;viktor-meglenovski</sub> | **7** | 24 | <sub>Demir Hisar, Republic of Macedo…</sub> |

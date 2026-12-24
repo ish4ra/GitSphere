@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/Hujun"><img src="https://avatars.githubusercontent.com/u/835329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hujun"><b>HJ</b></a><br><sub>&#64;Hujun</sub></td>
-<td align="right"><b>29</b></td>
+<td align="right"><b>28</b></td>
 <td align="right">11</td>
 <td><sub>Vaduz</sub></td>
 </tr>
@@ -199,31 +199,31 @@
 </tr>
 <tr>
 <td align="right">26</td>
-<td><a href="https://github.com/SachaSchlegel"><img src="https://avatars.githubusercontent.com/u/9555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SachaSchlegel"><b>Sacha Schlegel</b></a><br><sub>&#64;SachaSchlegel</sub></td>
-<td align="right"><b>10</b></td>
-<td align="right">4</td>
-<td><sub>Liechtenstein</sub></td>
-</tr>
-<tr>
-<td align="right">27</td>
 <td><a href="https://github.com/secures92"><img src="https://avatars.githubusercontent.com/u/5305542?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/secures92"><b>Samuel Kranz</b></a><br><sub>&#64;secures92</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">38</td>
 <td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
-<td align="right">28</td>
+<td align="right">27</td>
 <td><a href="https://github.com/RemoLinter"><img src="https://avatars.githubusercontent.com/u/8524880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RemoLinter"><b>Remo Linter</b></a><br><sub>&#64;RemoLinter</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">11</td>
 <td><sub>Nendeln</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/jukindle"><img src="https://avatars.githubusercontent.com/u/32697515?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jukindle"><b>Julien Kindle</b></a><br><sub>&#64;jukindle</sub></td>
 <td align="right"><b>9</b></td>
 <td align="right">10</td>
 <td><sub>Schaan</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/SachaSchlegel"><img src="https://avatars.githubusercontent.com/u/9555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SachaSchlegel"><b>Sacha Schlegel</b></a><br><sub>&#64;SachaSchlegel</sub></td>
+<td align="right"><b>9</b></td>
+<td align="right">4</td>
+<td><sub>Liechtenstein</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -776,17 +776,17 @@
 | 142 | [LunaLilienSparda](https://github.com/LunaLilienSparda) <sub>&#64;LunaLilienSparda</sub> | **0** | 5 | <sub>Liechtenstein</sub> |
 | 143 | [Lea](https://github.com/zzLea) <sub>&#64;zzLea</sub> | **0** | 5 | <sub>Liechtenstein</sub> |
 | 144 | [Marcus Zann](https://github.com/BigRicArc) <sub>&#64;BigRicArc</sub> | **0** | 4 | <sub>Vaduz, Liechtenstein</sub> |
-| 145 | [Jiayuan Chen](https://github.com/hudsonjychen) <sub>&#64;hudsonjychen</sub> | **0** | 4 | <sub>Vaduz</sub> |
-| 146 | [intospaceelk](https://github.com/intospaceelk) <sub>&#64;intospaceelk</sub> | **0** | 4 | <sub>Liechtenstein (LI)</sub> |
-| 147 | [Roger Winkler](https://github.com/rogerwinkler) <sub>&#64;rogerwinkler</sub> | **0** | 4 | <sub>Balzers, Liechtenstein</sub> |
-| 148 | [Eugen B. Russ](https://github.com/russeb85) <sub>&#64;russeb85</sub> | **0** | 4 | <sub>Ruggell</sub> |
-| 149 | [Stefan](https://github.com/STFRADU) <sub>&#64;STFRADU</sub> | **0** | 4 | <sub>Vaduz</sub> |
-| 150 | [Cornelius](https://github.com/vass-cornelius) <sub>&#64;vass-cornelius</sub> | **0** | 4 | <sub>Liechtenstein</sub> |
-| 151 | [Axel Wachter](https://github.com/waax71) <sub>&#64;waax71</sub> | **0** | 4 | <sub>Liechtenstein</sub> |
-| 152 | [bladewoodmrproper](https://github.com/bladewoodmrproper) <sub>&#64;bladewoodmrproper</sub> | **0** | 3 | <sub>Liechtenstein (LI)</sub> |
-| 153 | [ccaatties](https://github.com/ccaatties) <sub>&#64;ccaatties</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
-| 154 | [CocoGames](https://github.com/CoCoGames-1000) <sub>&#64;CoCoGames-1000</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
-| 155 | [Cornelius](https://github.com/corbolt) <sub>&#64;corbolt</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
+| 145 | [Cornelius](https://github.com/corbolt) <sub>&#64;corbolt</sub> | **0** | 4 | <sub>Liechtenstein</sub> |
+| 146 | [Jiayuan Chen](https://github.com/hudsonjychen) <sub>&#64;hudsonjychen</sub> | **0** | 4 | <sub>Vaduz</sub> |
+| 147 | [intospaceelk](https://github.com/intospaceelk) <sub>&#64;intospaceelk</sub> | **0** | 4 | <sub>Liechtenstein (LI)</sub> |
+| 148 | [Roger Winkler](https://github.com/rogerwinkler) <sub>&#64;rogerwinkler</sub> | **0** | 4 | <sub>Balzers, Liechtenstein</sub> |
+| 149 | [Eugen B. Russ](https://github.com/russeb85) <sub>&#64;russeb85</sub> | **0** | 4 | <sub>Ruggell</sub> |
+| 150 | [Stefan](https://github.com/STFRADU) <sub>&#64;STFRADU</sub> | **0** | 4 | <sub>Vaduz</sub> |
+| 151 | [Cornelius](https://github.com/vass-cornelius) <sub>&#64;vass-cornelius</sub> | **0** | 4 | <sub>Liechtenstein</sub> |
+| 152 | [Axel Wachter](https://github.com/waax71) <sub>&#64;waax71</sub> | **0** | 4 | <sub>Liechtenstein</sub> |
+| 153 | [bladewoodmrproper](https://github.com/bladewoodmrproper) <sub>&#64;bladewoodmrproper</sub> | **0** | 3 | <sub>Liechtenstein (LI)</sub> |
+| 154 | [ccaatties](https://github.com/ccaatties) <sub>&#64;ccaatties</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
+| 155 | [CocoGames](https://github.com/CoCoGames-1000) <sub>&#64;CoCoGames-1000</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
 | 156 | [Dario](https://github.com/DarioClasadonte) <sub>&#64;DarioClasadonte</sub> | **0** | 3 | <sub>Triesen</sub> |
 | 157 | [Julian](https://github.com/julian1887) <sub>&#64;julian1887</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
 | 158 | [Thomas Oehri](https://github.com/thomasoehri) <sub>&#64;thomasoehri</sub> | **0** | 3 | <sub>Liechtenstein</sub> |
@@ -939,7 +939,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Vaduz | 44 | ████████ | #8 <a href="https://github.com/Hujun">&#64;Hujun</a> |
-| Schaan | 13 | ██▍ | #29 <a href="https://github.com/jukindle">&#64;jukindle</a> |
+| Schaan | 13 | ██▍ | #28 <a href="https://github.com/jukindle">&#64;jukindle</a> |
 | Ruggell | 8 | █▌ | #12 <a href="https://github.com/marsop">&#64;marsop</a> |
 | Triesen | 6 | █▏ | #9 <a href="https://github.com/tinatsina">&#64;tinatsina</a> |
 | Balzers | 5 | ▉ | #48 <a href="https://github.com/gitant83">&#64;gitant83</a> |

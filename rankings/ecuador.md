@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 964</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/ecuador.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/ecuador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 969</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><img src="https://github.com/Yomalex.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Yomalex/MuEmu"><b>Yomalex/MuEmu</b></a><br><sub>C# MuOnline Server Implementation for support multiple client version now aims to Season 16 Kor</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>156</b></td>
 <td align="right">82</td>
 <td>C#</td>
 </tr>
@@ -563,31 +563,31 @@
 </tr>
 <tr>
 <td align="right">78</td>
+<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a> <sub>archived</sub><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
+<td align="right"><b>104</b></td>
+<td align="right">23</td>
+<td>C</td>
+</tr>
+<tr>
+<td align="right">79</td>
 <td><img src="https://github.com/asantibanez.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/asantibanez/Patio"><b>asantibanez/Patio</b></a><br><sub>A minimalistic Android view widget for selecting multiple images</sub></td>
 <td align="right"><b>104</b></td>
 <td align="right">18</td>
 <td>Java</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/moonstar-x.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/moonstar-x/discord-tts-bot"><b>moonstar-x/discord-tts-bot</b></a><br><sub>A Text-to-Speech bot for Discord.</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">91</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/Magody.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Magody/Umaplay"><b>Magody/Umaplay</b></a> <sub>archived</sub><br><sub>Umamusume bot that auto trains any uma. You can use it either in Steam or Android through scrcpy.exe (undetectable chea…</sub></td>
 <td align="right"><b>103</b></td>
 <td align="right">35</td>
 <td>Jupyter Notebook</td>
-</tr>
-<tr>
-<td align="right">81</td>
-<td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/portal-root-kiosk-satellite"><b>jxlarrea/portal-root-kiosk-satellite</b></a><br><sub>Root and provisioning for Meta Portal devices for optimal use with Kiosk Satellite.</sub></td>
-<td align="right"><b>103</b></td>
-<td align="right">23</td>
-<td>C</td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><img src="https://github.com/baguilar6174.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baguilar6174/node-template-server"><b>baguilar6174/node-template-server</b></a><br><sub>Boilerplate Node projects with Express, Typescript and Clean Architecture</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">25</td>
 <td>TypeScript</td>
 </tr>
@@ -745,7 +745,7 @@
 | Go | 3 | █▉ | 730 | #25 <a href="https://github.com/dmgk/faker">dmgk/faker</a> |
 | C# | 2 | █▎ | 2.3k | #3 <a href="https://github.com/Carlos487/awesome-wpf">Carlos487/awesome-wpf</a> |
 | Elixir | 2 | █▎ | 556 | #21 <a href="https://github.com/mrluc/peerage">mrluc/peerage</a> |
-| Jupyter Notebook | 2 | █▎ | 192 | #80 <a href="https://github.com/Magody/Umaplay">Magody/Umaplay</a> |
+| Jupyter Notebook | 2 | █▎ | 192 | #81 <a href="https://github.com/Magody/Umaplay">Magody/Umaplay</a> |
 | Objective-C | 1 | ▋ | 209 | #41 <a href="https://github.com/darwin-morocho/flutter-facebook-auth">darwin-morocho/flutter-facebook-auth</a> |
 | Vim Script | 1 | ▋ | 209 | #42 <a href="https://github.com/stsewd/fzf-checkout.vim">stsewd/fzf-checkout.vim</a> |
 | Ruby | 1 | ▋ | 208 | #43 <a href="https://github.com/olabini/paipr">olabini/paipr</a> |

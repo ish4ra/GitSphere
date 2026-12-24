@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 854</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/tunisia.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 861</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;52k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;53k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;21&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/TN.json">JSON</a>
 
 </div>
 
@@ -543,184 +543,184 @@
 <tr>
 <td align="right">75</td>
 <td><img src="https://github.com/youssefbrr.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/youssefbrr/self-hosted-runner"><b>youssefbrr/self-hosted-runner</b></a><br><sub>Dockerized solution for setting up a self-hosted GitHub Actions runner. Easily deploy and scale your runners using Dock…</sub></td>
-<td align="right"><b>154</b></td>
+<td align="right"><b>155</b></td>
 <td align="right">52</td>
 <td>Dockerfile</td>
 </tr>
 <tr>
 <td align="right">76</td>
+<td><img src="https://github.com/BlessingWorks999.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/BlessingWorks999/waves-l3-multimaximizer"><b>BlessingWorks999/waves-l3-multimaximizer</b></a><br><sub>For mastering engineers, Waves L3 Multimaximizer is the Windows plugin that limits peaks and lifts loudness with multib…</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">77</td>
+<td><img src="https://github.com/EastSkyTrue.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/EastSkyTrue/waves-maserati-gti"><b>EastSkyTrue/waves-maserati-gti</b></a><br><sub>Waves Maserati Gti is a music production plugin bundle for mixing and mastering on Windows. Includes GTi dynamics proce…</sub></td>
+<td align="right"><b>155</b></td>
+<td align="right">0</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">78</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/how"><b>Ademking/how</b></a><br><sub>Terminal assistant generating accurate shell commands</sub></td>
 <td align="right"><b>153</b></td>
 <td align="right">24</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">79</td>
 <td><img src="https://github.com/abdennour.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/abdennour/certified-kubernetes-security-specialist"><b>abdennour/certified-kubernetes-security-specialist</b></a><br><sub>References for CKS Exam Objectives - Certified Kubernetes Security Specialist</sub></td>
 <td align="right"><b>148</b></td>
 <td align="right">61</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">80</td>
 <td><img src="https://github.com/X-SLAYER.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/X-SLAYER/flutter_overlay_window"><b>X-SLAYER/flutter&#95;overlay&#95;window</b></a><br><sub>Flutter plugin for displaying flutter app over other apps on the screen</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">200</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">81</td>
 <td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/scheje"><b>turbopape/scheje</b></a><br><sub>A little scheme implementation on top of Clojure</sub></td>
 <td align="right"><b>147</b></td>
 <td align="right">11</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">82</td>
 <td><img src="https://github.com/mn-youssef.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mn-youssef/tn-municipality-api"><b>mn-youssef/tn-municipality-api</b></a></td>
 <td align="right"><b>147</b></td>
 <td align="right">10</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">83</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/design-patterns-in-multiple-languages"><b>JawherKl/design-patterns-in-multiple-languages</b></a><br><sub>In this project, I will provide examples of all major design patterns and demonstrate how they are implemented in PHP,…</sub></td>
 <td align="right"><b>146</b></td>
 <td align="right">24</td>
 <td>PHP</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">84</td>
 <td><img src="https://github.com/mal1k-me.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mal1k-me/bunny-cdn-drm-video-dl"><b>mal1k-me/bunny-cdn-drm-video-dl</b></a> <sub>archived</sub><br><sub>A Python tool to download Bunny CDN&#39;s &quot;DRM&quot; videos using yt-dlp</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">42</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">85</td>
 <td><img src="https://github.com/blaiti.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/blaiti/Wallety"><b>blaiti/Wallety</b></a><br><sub>Wallety is a budget tracker for personal finance and budget planning.</sub></td>
 <td align="right"><b>145</b></td>
 <td align="right">29</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">86</td>
 <td><img src="https://github.com/mohamedHassanKa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mohamedHassanKa/ProductAppCourse"><b>mohamedHassanKa/ProductAppCourse</b></a><br><sub>Flutter — Firebase FireStore CRUD Operations Using Provider</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">49</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">87</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/svelte-dashboards"><b>salvia-kit/svelte-dashboards</b></a><br><sub>Salvia-kit Svelte dashboards templates</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">21</td>
 <td>Svelte</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">88</td>
 <td><img src="https://github.com/medahmedkrichen.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/medahmedkrichen/ViDubb"><b>medahmedkrichen/ViDubb</b></a><br><sub>AI Video dubbing / dubber / Video dubbing / AI dubbing AI 視訊配音</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">39</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">89</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/devops-guide"><b>JawherKl/devops-guide</b></a><br><sub>This project serves as a comprehensive resource for anyone interested in learning and implementing DevOps tools, and wo…</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">34</td>
 <td>Shell</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">90</td>
 <td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/koukicons_flutter"><b>Ademking/koukicons&#95;flutter</b></a><br><sub>🍪 Colorful Icons for your Flutter App</sub></td>
 <td align="right"><b>139</b></td>
 <td align="right">27</td>
 <td>Dart</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">91</td>
 <td><img src="https://github.com/salvia-kit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/salvia-kit/next-dashboards"><b>salvia-kit/next-dashboards</b></a><br><sub>Salvia-kit Next.js dashboards templates</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">41</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">92</td>
 <td><img src="https://github.com/MakerLabTunisia.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/MakerLabTunisia/CARVER_X5"><b>MakerLabTunisia/CARVER&#95;X5</b></a><br><sub>CARVER X5 is an OpenSourceHarware 5 Axis CNC Carving Machine - by MakerLabTunisia</sub></td>
 <td align="right"><b>138</b></td>
 <td align="right">35</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">93</td>
 <td><img src="https://github.com/FirasLatrech.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/FirasLatrech/reqlog"><b>FirasLatrech/reqlog</b></a></td>
 <td align="right"><b>137</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">94</td>
 <td><img src="https://github.com/svdwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/svdwi/OSWE-Labs-Poc"><b>svdwi/OSWE-Labs-Poc</b></a><br><sub>Dockerized labs For Web Expert (OSWE) certification. Preparation for coming AWAE Training ...</sub></td>
 <td align="right"><b>136</b></td>
 <td align="right">27</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">95</td>
 <td><img src="https://github.com/Goodnight77.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Goodnight77/Just-RAG"><b>Goodnight77/Just-RAG</b></a><br><sub>A collection of some RAG tutorials where i share what i learned in my own way.</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">16</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">96</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/api-design"><b>JawherKl/api-design</b></a><br><sub>Welcome to the API Design Study Repository! This project is a hands-on exploration of API-design, covering REST API, Gr…</sub></td>
 <td align="right"><b>129</b></td>
 <td align="right">21</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">97</td>
 <td><img src="https://github.com/aliammari1.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/aliammari1/awesome-ai-tools"><b>aliammari1/awesome-ai-tools</b></a><br><sub>Find 500+ AI tools by task across 19 categories. Compare pricing and open-source status, or download the CC0 catalog as…</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">335</td>
 <td>Astro</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">98</td>
 <td><img src="https://github.com/JawherKl.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/JawherKl/nodejs-microservices"><b>JawherKl/nodejs-microservices</b></a><br><sub>Scalable and modular microservices system ready for production built with Node.js, PostgreSQL, MongoDB, RabbitMQ and Do…</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">21</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">99</td>
 <td><img src="https://github.com/turbopape.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/turbopape/milestones"><b>turbopape/milestones</b></a><br><sub>The Automagic Project Planner</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">21</td>
 <td>Clojure</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">100</td>
 <td><img src="https://github.com/azizamari.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azizamari/Ncodi"><b>azizamari/Ncodi</b></a><br><sub>Tunisian Programming Language, Ncodi - Code in your own words.</sub></td>
 <td align="right"><b>119</b></td>
 <td align="right">11</td>
 <td>C#</td>
-</tr>
-<tr>
-<td align="right">99</td>
-<td><img src="https://github.com/HoussemTN.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HoussemTN/Al-quran-Al-karim"><b>HoussemTN/Al-quran-Al-karim</b></a> <sub>archived</sub><br><sub>The Noble Qur’an - Hafs from Asim &#91;Arabic Edition&#93;</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">38</td>
-<td>Dart</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/Ademking.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ademking/cascader-shadcn"><b>Ademking/cascader-shadcn</b></a><br><sub>A cascading dropdown menu component for selecting hierarchical data like locations, categories, or organizational struc…</sub></td>
-<td align="right"><b>117</b></td>
-<td align="right">8</td>
-<td>TypeScript</td>
 </tr>
 </tbody>
 </table>
@@ -733,14 +733,14 @@
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
 | Python | 14 | ████████ | 6.0k | #4 <a href="https://github.com/anouarbensaad/vulnx">anouarbensaad/vulnx</a> |
-| TypeScript | 13 | ███████▍ | 4.4k | #9 <a href="https://github.com/Ademking/MD-This-Page">Ademking/MD-This-Page</a> |
+| TypeScript | 12 | ██████▉ | 4.3k | #9 <a href="https://github.com/Ademking/MD-This-Page">Ademking/MD-This-Page</a> |
 | JavaScript | 10 | █████▊ | 2.6k | #25 <a href="https://github.com/miled/cssviewer">miled/cssviewer</a> |
 | Shell | 8 | ████▋ | 6.5k | #5 <a href="https://github.com/Cyb0r9/SocialBox">Cyb0r9/SocialBox</a> |
-| Dart | 7 | ████ | 1.4k | #24 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
+| Rust | 8 | ████▋ | 5.9k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | Kotlin | 6 | ███▍ | 5.7k | #7 <a href="https://github.com/MohamedRejeb/compose-rich-editor">MohamedRejeb/compose-rich-editor</a> |
-| Rust | 6 | ███▍ | 5.6k | #3 <a href="https://github.com/carthage-software/mago">carthage-software/mago</a> |
 | Java | 6 | ███▍ | 2.8k | #13 <a href="https://github.com/ahmedmani/pairipfix">ahmedmani/pairipfix</a> |
 | PHP | 6 | ███▍ | 1.6k | #29 <a href="https://github.com/miled/wordpress-social-login">miled/wordpress-social-login</a> |
+| Dart | 6 | ███▍ | 1.3k | #24 <a href="https://github.com/medyas/flutter_zoom_drawer">medyas/flutter&#95;zoom&#95;drawer</a> |
 | No language detected | 4 | ██▎ | 1.2k | #14 <a href="https://github.com/omarabid/rust-companies">omarabid/rust-companies</a> |
 | Jupyter Notebook | 3 | █▊ | 541 | #44 <a href="https://github.com/Hmzbo/Football-Analytics-with-Deep-Learning-and-Computer-Vision">Hmzbo/Football-Analytics-with-Deep-Lear…</a> |
 | Clojure | 3 | █▊ | 429 | #71 <a href="https://github.com/turbopape/postagga">turbopape/postagga</a> |
@@ -753,8 +753,8 @@
 | CSS | 1 | ▋ | 350 | #38 <a href="https://github.com/Safouene1/support-palestine-banner">Safouene1/support-palestine-banner</a> |
 | C++ | 1 | ▋ | 318 | #39 <a href="https://github.com/Zephkek/XStoreUnlocker">Zephkek/XStoreUnlocker</a> |
 | Vue | 1 | ▋ | 185 | #63 <a href="https://github.com/becem-gharbi/nuxt-naiveui">becem-gharbi/nuxt-naiveui</a> |
-| Dockerfile | 1 | ▋ | 154 | #75 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
-| Astro | 1 | ▋ | 126 | #95 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |
+| Dockerfile | 1 | ▋ | 155 | #75 <a href="https://github.com/youssefbrr/self-hosted-runner">youssefbrr/self-hosted-runner</a> |
+| Astro | 1 | ▋ | 126 | #97 <a href="https://github.com/aliammari1/awesome-ai-tools">aliammari1/awesome-ai-tools</a> |
 
 </details>
 
@@ -763,7 +763,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 117 stars; 150 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 119 stars; 150 attributed candidates are tracked.
 - 95 multi-repository owners are queued for expansion.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.

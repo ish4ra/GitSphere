@@ -495,7 +495,7 @@
 <td align="right">68</td>
 <td><a href="https://github.com/yesseboukinda-afk"><img src="https://avatars.githubusercontent.com/u/244332350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesseboukinda-afk"><b>Yesse&#95;B</b></a><br><sub>&#64;yesseboukinda-afk</sub></td>
 <td align="right"><b>4</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td><sub>Libreville, Gabon</sub></td>
 </tr>
 <tr>

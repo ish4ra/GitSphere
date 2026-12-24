@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 869</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/cote-d-ivoire.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 873</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;TypeScript &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;3.6k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;PHP &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/CI.json">JSON</a>
 
 </div>
 
@@ -139,7 +139,7 @@
 <td><img src="https://github.com/lomiafrica.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/lomiafrica/lomi."><b>lomiafrica/lomi.</b></a><br><sub>We help businesses in Africa get paid.</sub></td>
 <td align="right"><b>47</b></td>
 <td align="right">8</td>
-<td>TypeScript</td>
+<td>MDX</td>
 </tr>
 <tr>
 <td align="right">18</td>
@@ -728,29 +728,29 @@
 ## 🧩 By language
 
 <details>
-<summary><b>21 languages</b> — led by TypeScript (14 repositories)</summary>
+<summary><b>21 languages</b> — led by PHP (13 repositories)</summary>
 
 | Language | Repositories | | Stars | Best ranked |
 | :-- | --: | :-- | --: | :-- |
-| TypeScript | 14 | ████████ | 279 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
-| PHP | 13 | ███████▍ | 397 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
-| No language detected | 9 | █████▏ | 681 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
-| Java | 8 | ████▋ | 607 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
-| JavaScript | 7 | ████ | 478 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
-| CSS | 6 | ███▍ | 133 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
-| Dart | 6 | ███▍ | 57 | #40 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
-| HTML | 6 | ███▍ | 54 | #44 <a href="https://github.com/angebagui/equilibre-orm">angebagui/equilibre-orm</a> |
-| Go | 4 | ██▎ | 77 | #15 <a href="https://github.com/luuuc/sense">luuuc/sense</a> |
-| Jupyter Notebook | 4 | ██▎ | 64 | #21 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
-| Python | 4 | ██▎ | 45 | #37 <a href="https://github.com/kaanari-tech/fastapi-boilerplate">kaanari-tech/fastapi-boilerplate</a> |
-| Kotlin | 3 | █▊ | 59 | #20 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
-| C++ | 3 | █▊ | 37 | #29 <a href="https://github.com/kingcortex/pic_in_pic">kingcortex/pic&#95;in&#95;pic</a> |
-| Shell | 3 | █▊ | 29 | #46 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
-| Vue | 2 | █▏ | 281 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
-| C | 2 | █▏ | 217 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
-| V | 2 | █▏ | 22 | #42 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
+| PHP | 13 | ████████ | 397 | #6 <a href="https://github.com/eliseekn/laravel-metrics">eliseekn/laravel-metrics</a> |
+| TypeScript | 13 | ████████ | 232 | #8 <a href="https://github.com/sidevesh/quark-carlo">sidevesh/quark-carlo</a> |
+| No language detected | 9 | █████▌ | 681 | #1 <a href="https://github.com/finlandhl/kali-ios">finlandhl/kali-ios</a> |
+| Java | 8 | ████▉ | 607 | #2 <a href="https://github.com/angebagui/medium-textview">angebagui/medium-textview</a> |
+| JavaScript | 7 | ████▎ | 478 | #5 <a href="https://github.com/sidevesh/react-native-snackbar-component">sidevesh/react-native-snackbar-component</a> |
+| CSS | 6 | ███▊ | 133 | #9 <a href="https://github.com/agazinakou/AngularPos">agazinakou/AngularPos</a> |
+| Dart | 6 | ███▊ | 57 | #40 <a href="https://github.com/lilasgs/canopy">lilasgs/canopy</a> |
+| HTML | 6 | ███▊ | 54 | #44 <a href="https://github.com/angebagui/equilibre-orm">angebagui/equilibre-orm</a> |
+| Go | 4 | ██▌ | 77 | #15 <a href="https://github.com/luuuc/sense">luuuc/sense</a> |
+| Jupyter Notebook | 4 | ██▌ | 64 | #21 <a href="https://github.com/Mr-KAM/cartograpy">Mr-KAM/cartograpy</a> |
+| Python | 4 | ██▌ | 45 | #37 <a href="https://github.com/kaanari-tech/fastapi-boilerplate">kaanari-tech/fastapi-boilerplate</a> |
+| Kotlin | 3 | █▉ | 59 | #20 <a href="https://github.com/agnamc9/ArcsView">agnamc9/ArcsView</a> |
+| C++ | 3 | █▉ | 37 | #29 <a href="https://github.com/kingcortex/pic_in_pic">kingcortex/pic&#95;in&#95;pic</a> |
+| Shell | 3 | █▉ | 29 | #46 <a href="https://github.com/Ko0ler/HomeLab">Ko0ler/HomeLab</a> |
+| Vue | 2 | █▎ | 281 | #3 <a href="https://github.com/catchain/tonscan">catchain/tonscan</a> |
+| C | 2 | █▎ | 217 | #4 <a href="https://github.com/sidevesh/Luminance">sidevesh/Luminance</a> |
+| MDX | 2 | █▎ | 55 | #17 <a href="https://github.com/lomiafrica/lomi.">lomiafrica/lomi.</a> |
+| V | 2 | █▎ | 22 | #42 <a href="https://github.com/ske-ci/vite">ske-ci/vite</a> |
 | SCSS | 1 | ▋ | 15 | #36 <a href="https://github.com/andreatchori/Fendee">andreatchori/Fendee</a> |
-| MDX | 1 | ▋ | 8 | #67 <a href="https://github.com/bowphp/docs">bowphp/docs</a> |
 | Blade | 1 | ▋ | 7 | #97 <a href="https://github.com/gabeta/laravel-custom-sms-channels">gabeta/laravel-custom-sms-channels</a> |
 | PowerShell | 1 | ▋ | 7 | #93 <a href="https://github.com/AngeTia/CheckUACBypass">AngeTia/CheckUACBypass</a> |
 

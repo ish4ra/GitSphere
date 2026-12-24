@@ -566,19 +566,19 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/amadoudllo"><img src="https://avatars.githubusercontent.com/u/178787287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amadoudllo"><b>Amadou Diallo</b></a><br><sub>&#64;amadoudllo · 1 followers</sub></td>
+<td><a href="https://github.com/ibra-2S"><img src="https://avatars.githubusercontent.com/u/186930065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibra-2S"><b>Ibrahima Sory Soumah</b></a><br><sub>&#64;ibra-2S · 1 followers</sub></td>
 <td align="right"><b>43</b></td>
-<td align="right">32</td>
-<td align="right">1</td>
+<td align="right">38</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">62</td>
-<td><a href="https://github.com/ibra-2S"><img src="https://avatars.githubusercontent.com/u/186930065?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ibra-2S"><b>Ibrahima Sory Soumah</b></a><br><sub>&#64;ibra-2S · 1 followers</sub></td>
-<td align="right"><b>42</b></td>
-<td align="right">37</td>
-<td align="right">0</td>
+<td><a href="https://github.com/amadoudllo"><img src="https://avatars.githubusercontent.com/u/178787287?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amadoudllo"><b>Amadou Diallo</b></a><br><sub>&#64;amadoudllo · 1 followers</sub></td>
+<td align="right"><b>43</b></td>
+<td align="right">32</td>
+<td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -620,18 +620,18 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/seriadiallo"><img src="https://avatars.githubusercontent.com/u/46747970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seriadiallo"><b>Sadialiou Diallo</b></a><br><sub>&#64;seriadiallo · 10 followers</sub></td>
-<td align="right"><b>35</b></td>
-<td align="right">34</td>
+<td><a href="https://github.com/Abdoulayebahdev"><img src="https://avatars.githubusercontent.com/u/311787304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoulayebahdev"><b>Abdoulayebahdev</b></a><br><sub>&#64;Abdoulayebahdev · 0 followers</sub></td>
+<td align="right"><b>36</b></td>
+<td align="right">25</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/Abdoulayebahdev"><img src="https://avatars.githubusercontent.com/u/311787304?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdoulayebahdev"><b>Abdoulayebahdev</b></a><br><sub>&#64;Abdoulayebahdev · 0 followers</sub></td>
-<td align="right"><b>34</b></td>
-<td align="right">24</td>
+<td><a href="https://github.com/seriadiallo"><img src="https://avatars.githubusercontent.com/u/46747970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seriadiallo"><b>Sadialiou Diallo</b></a><br><sub>&#64;seriadiallo · 10 followers</sub></td>
+<td align="right"><b>35</b></td>
+<td align="right">34</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>

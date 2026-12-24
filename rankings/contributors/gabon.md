@@ -62,6 +62,15 @@
 </tr>
 <tr>
 <td align="right">5</td>
+<td><a href="https://github.com/yesseboukinda-afk"><img src="https://avatars.githubusercontent.com/u/244332350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesseboukinda-afk"><b>Yesse&#95;B</b></a><br><sub>&#64;yesseboukinda-afk · 4 followers</sub></td>
+<td align="right"><b>650</b></td>
+<td align="right">636</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">6</td>
 <td><a href="https://github.com/EbenEzer-MOMBO"><img src="https://avatars.githubusercontent.com/u/120035192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/EbenEzer-MOMBO"><b>MOMBO Eben</b></a><br><sub>&#64;EbenEzer-MOMBO · 11 followers</sub></td>
 <td align="right"><b>616</b></td>
 <td align="right">494</td>
@@ -70,19 +79,10 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">6</td>
-<td><a href="https://github.com/yesseboukinda-afk"><img src="https://avatars.githubusercontent.com/u/244332350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yesseboukinda-afk"><b>Yesse&#95;B</b></a><br><sub>&#64;yesseboukinda-afk · 4 followers</sub></td>
-<td align="right"><b>506</b></td>
-<td align="right">493</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
 <td align="right">7</td>
 <td><a href="https://github.com/Kedesh11"><img src="https://avatars.githubusercontent.com/u/212231192?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kedesh11"><b>Sevan Kedesh IKISSA PENDY</b></a><br><sub>&#64;Kedesh11 · 1 followers</sub></td>
-<td align="right"><b>460</b></td>
-<td align="right">347</td>
+<td align="right"><b>453</b></td>
+<td align="right">340</td>
 <td align="right">109</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1016,7 +1016,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Mr. ROBOT](https://github.com/Ggboykxz) <sub>&#64;Ggboykxz</sub> | **1,470** | #1 |
-| 🥈 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **110** | #5 |
+| 🥈 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **110** | #6 |
 | 🥉 | [Sevan Kedesh IKISSA PENDY](https://github.com/Kedesh11) <sub>&#64;Kedesh11</sub> | **109** | #7 |
 | 4 | [Gildas Nzikouné](https://github.com/Gnzikoune) <sub>&#64;Gnzikoune</sub> | **100** | #4 |
 | 5 | [M.G.N CodeWave](https://github.com/mgncodewave) <sub>&#64;mgncodewave</sub> | **79** | #13 |
@@ -1038,7 +1038,7 @@
 | 🥉 | [Yannick ABOH](https://github.com/yannickaboh) <sub>&#64;yannickaboh</sub> | **14** | #63 |
 | 4 | [Dylan ONDO](https://github.com/Dylan245-droid) <sub>&#64;Dylan245-droid</sub> | **3** | #16 |
 | 5 | [Dimitri ONGOUA](https://github.com/mendoc) <sub>&#64;mendoc</sub> | **3** | #20 |
-| 6 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **2** | #5 |
+| 6 | [MOMBO Eben](https://github.com/EbenEzer-MOMBO) <sub>&#64;EbenEzer-MOMBO</sub> | **2** | #6 |
 | 7 | [Orlane Chancia MOUPIGA NZIGOU](https://github.com/moupigachancia-ux) <sub>&#64;moupigachancia-ux</sub> | **1** | #75 |
 
 </details>
