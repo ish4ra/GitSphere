@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/arthurvr"><img src="https://avatars.githubusercontent.com/u/6025224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arthurvr"><b>Arthur Verschaeve</b></a><br><sub>&#64;arthurvr</sub></td>
-<td align="right"><b>1,748</b></td>
+<td align="right"><b>1,751</b></td>
 <td align="right">179</td>
 <td><sub>Belgium</sub></td>
 </tr>
@@ -187,7 +187,7 @@
 <td align="right">24</td>
 <td><a href="https://github.com/GillCleeren"><img src="https://avatars.githubusercontent.com/u/3843413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GillCleeren"><b>Gill Cleeren</b></a><br><sub>&#64;GillCleeren</sub></td>
 <td align="right"><b>1,054</b></td>
-<td align="right">77</td>
+<td align="right">72</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
@@ -200,8 +200,8 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/svlandeg"><img src="https://avatars.githubusercontent.com/u/8796347?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/svlandeg"><b>Sofie Van Landeghem</b></a><br><sub>&#64;svlandeg</sub></td>
-<td align="right"><b>1,007</b></td>
-<td align="right">181</td>
+<td align="right"><b>1,008</b></td>
+<td align="right">180</td>
 <td><sub>Belgium</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

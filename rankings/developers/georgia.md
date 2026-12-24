@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
+| <a href="../georgia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/georgia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 855</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,14 +46,14 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/heinodendal"><img src="https://avatars.githubusercontent.com/u/98295046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heinodendal"><b>Hein Odendal</b></a><br><sub>&#64;heinodendal</sub></td>
-<td align="right"><b>944</b></td>
+<td align="right"><b>946</b></td>
 <td align="right">21</td>
 <td><sub>Tbilisi, Georgia</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/AlakhiarovSalekh"><img src="https://avatars.githubusercontent.com/u/293670084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AlakhiarovSalekh"><b>Salekh Alakhiarov</b></a><br><sub>&#64;AlakhiarovSalekh</sub></td>
-<td align="right"><b>860</b></td>
+<td align="right"><b>893</b></td>
 <td align="right">26</td>
 <td><sub>Georgia, Tbilisi</sub></td>
 </tr>

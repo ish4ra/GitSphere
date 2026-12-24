@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 717</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 718</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -360,45 +360,45 @@
 </tr>
 <tr>
 <td align="right">49</td>
-<td><a href="https://github.com/thomasl"><img src="https://avatars.githubusercontent.com/u/25970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasl"><b>Thomas Lindgren</b></a><br><sub>&#64;thomasl</sub></td>
-<td align="right"><b>54</b></td>
-<td align="right">25</td>
-<td><sub>Malta+</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
 <td><a href="https://github.com/josefeg"><img src="https://avatars.githubusercontent.com/u/2032603?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/josefeg"><b>Josef Galea</b></a><br><sub>&#64;josefeg</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">14</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">50</td>
 <td><a href="https://github.com/diegudeveloper"><img src="https://avatars.githubusercontent.com/u/62949966?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/diegudeveloper"><b>Diego Gutiérrez</b></a><br><sub>&#64;diegudeveloper</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">31</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">52</td>
+<td align="right">51</td>
 <td><a href="https://github.com/ap-tech"><img src="https://avatars.githubusercontent.com/u/8796500?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ap-tech"><b>Anthony Pirotta</b></a><br><sub>&#64;ap-tech</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">11</td>
 <td><sub>Malta</sub></td>
 </tr>
 <tr>
-<td align="right">53</td>
+<td align="right">52</td>
 <td><a href="https://github.com/frankly034"><img src="https://avatars.githubusercontent.com/u/31358867?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/frankly034"><b>Lewis Ugege</b></a><br><sub>&#64;frankly034</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">40</td>
 <td><sub>Msida, Malta</sub></td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">53</td>
 <td><a href="https://github.com/jecrs687"><img src="https://avatars.githubusercontent.com/u/45917859?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jecrs687"><b>Emanuel Cascone</b></a><br><sub>&#64;jecrs687</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">38</td>
 <td><sub>Malta</sub></td>
+</tr>
+<tr>
+<td align="right">54</td>
+<td><a href="https://github.com/thomasl"><img src="https://avatars.githubusercontent.com/u/25970?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thomasl"><b>Thomas Lindgren</b></a><br><sub>&#64;thomasl</sub></td>
+<td align="right"><b>52</b></td>
+<td align="right">25</td>
+<td><sub>Malta+</sub></td>
 </tr>
 <tr>
 <td align="right">55</td>
@@ -1684,8 +1684,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,738 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 95 of 104 in round 1.
+- Organizations are excluded. 1,739 attributed developers are tracked; the cutoff is 1 followers.
+- **Location discovery:** term 98 of 104 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

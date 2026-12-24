@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 955</sub></a> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 960</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;193k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VN.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;194k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/VN.json">JSON</a>
 
 </div>
 
@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/maxrave-dev"><img src="https://avatars.githubusercontent.com/u/113747128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maxrave-dev"><b>Nguyễn Đức Tuấn Minh</b></a><br><sub>&#64;maxrave-dev</sub></td>
-<td align="right"><b>1,785</b></td>
+<td align="right"><b>1,791</b></td>
 <td align="right">50</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/ZuzooVn"><img src="https://avatars.githubusercontent.com/u/1429230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ZuzooVn"><b>Nam Vu</b></a><br><sub>&#64;ZuzooVn</sub></td>
-<td align="right"><b>1,504</b></td>
+<td align="right"><b>1,503</b></td>
 <td align="right">46</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/huanchain"><img src="https://avatars.githubusercontent.com/u/13021427?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/huanchain"><b>Huan Capital</b></a><br><sub>&#64;huanchain</sub></td>
-<td align="right"><b>1,327</b></td>
+<td align="right"><b>1,388</b></td>
 <td align="right">188</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/dopaemon"><img src="https://avatars.githubusercontent.com/u/43093213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dopaemon"><b>Trần Nguyễn Tuấn Anh</b></a><br><sub>&#64;dopaemon</sub></td>
-<td align="right"><b>1,175</b></td>
+<td align="right"><b>1,173</b></td>
 <td align="right">326</td>
 <td><sub>Vietnam</sub></td>
 </tr>
@@ -172,15 +172,15 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/mrgoonie"><img src="https://avatars.githubusercontent.com/u/6857382?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mrgoonie"><b>Duy /zuey/</b></a><br><sub>&#64;mrgoonie</sub></td>
-<td align="right"><b>1,068</b></td>
+<td align="right"><b>1,071</b></td>
 <td align="right">132</td>
 <td><sub>Vietnam</sub></td>
 </tr>
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/qnblackcat"><img src="https://avatars.githubusercontent.com/u/52943116?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/qnblackcat"><b>Nguyễn Đạt</b></a><br><sub>&#64;qnblackcat</sub></td>
-<td align="right"><b>1,040</b></td>
-<td align="right">86</td>
+<td align="right"><b>1,041</b></td>
+<td align="right">87</td>
 <td><sub>Vietnam</sub></td>
 </tr>
 <tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/viettranx"><img src="https://avatars.githubusercontent.com/u/3197896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viettranx"><b>Viet Tran</b></a><br><sub>&#64;viettranx</sub></td>
-<td align="right"><b>1,010</b></td>
+<td align="right"><b>1,011</b></td>
 <td align="right">73</td>
 <td><sub>Viet Nam</sub></td>
 </tr>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/NamesMT"><img src="https://avatars.githubusercontent.com/u/23612546?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NamesMT"><b>Trung Dang</b></a><br><sub>&#64;NamesMT</sub></td>
-<td align="right"><b>916</b></td>
+<td align="right"><b>918</b></td>
 <td align="right">134</td>
 <td><sub>Viet Nam</sub></td>
 </tr>

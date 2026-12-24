@@ -1022,18 +1022,18 @@
 | 186 | [ibrahima Sory Sylla](https://github.com/ibrahimasosylla13-maker) <sub>&#64;ibrahimasosylla13-maker</sub> | **3** | 1 | 0 | 0 | 0 |
 | 187 | [Robert Tounkara](https://github.com/poferoh2-beep) <sub>&#64;poferoh2-beep</sub> | **3** | 1 | 0 | 0 | 0 |
 | 188 | [Ibrahima Assiatou Diallo](https://github.com/Ibrahim-A-D) <sub>&#64;Ibrahim-A-D</sub> | **3** | 0 | 0 | 0 | 0 |
-| 189 | [Major SALL](https://github.com/sms24f) <sub>&#64;sms24f</sub> | **3** | 0 | 0 | 0 | 1 |
-| 190 | [Amadou Diarra](https://github.com/Ahmadou1714) <sub>&#64;Ahmadou1714</sub> | **2** | 2 | 0 | 0 | 0 |
-| 191 | [CISSE FODE](https://github.com/cisse-224) <sub>&#64;cisse-224</sub> | **2** | 2 | 0 | 0 | 0 |
-| 192 | [Mamadou Bailo DIALLO](https://github.com/bailodalabagn) <sub>&#64;bailodalabagn</sub> | **2** | 1 | 0 | 0 | 0 |
-| 193 | [MAMADOU DJOULDE BALDE](https://github.com/baldemamadoudioulde) <sub>&#64;baldemamadoudioulde</sub> | **2** | 1 | 0 | 0 | 0 |
-| 194 | [SAYON](https://github.com/csvikrame) <sub>&#64;csvikrame</sub> | **2** | 1 | 0 | 0 | 0 |
-| 195 | [Mamadi Cissé](https://github.com/mamadicisse) <sub>&#64;mamadicisse</sub> | **2** | 1 | 0 | 0 | 0 |
-| 196 | [Julienne224](https://github.com/juliennetoure2004-ops) <sub>&#64;juliennetoure2004-ops</sub> | **2** | 1 | 0 | 0 | 0 |
-| 197 | [Aboubacar Sidiki Magassouba](https://github.com/magasbakary01) <sub>&#64;magasbakary01</sub> | **2** | 1 | 0 | 0 | 0 |
-| 198 | [DKT](https://github.com/oumardoukoure) <sub>&#64;oumardoukoure</sub> | **2** | 1 | 0 | 0 | 0 |
-| 199 | [𝑧𝑦𝑛 🍓. ❛](https://github.com/Berrystatic) <sub>&#64;Berrystatic</sub> | **2** | 0 | 0 | 0 | 0 |
-| 200 | [easylinkguinea](https://github.com/easylinkguinea) <sub>&#64;easylinkguinea</sub> | **2** | 0 | 0 | 0 | 0 |
+| 189 | [Amadou Diarra](https://github.com/Ahmadou1714) <sub>&#64;Ahmadou1714</sub> | **2** | 2 | 0 | 0 | 0 |
+| 190 | [CISSE FODE](https://github.com/cisse-224) <sub>&#64;cisse-224</sub> | **2** | 2 | 0 | 0 | 0 |
+| 191 | [Mamadou Bailo DIALLO](https://github.com/bailodalabagn) <sub>&#64;bailodalabagn</sub> | **2** | 1 | 0 | 0 | 0 |
+| 192 | [MAMADOU DJOULDE BALDE](https://github.com/baldemamadoudioulde) <sub>&#64;baldemamadoudioulde</sub> | **2** | 1 | 0 | 0 | 0 |
+| 193 | [SAYON](https://github.com/csvikrame) <sub>&#64;csvikrame</sub> | **2** | 1 | 0 | 0 | 0 |
+| 194 | [Mamadi Cissé](https://github.com/mamadicisse) <sub>&#64;mamadicisse</sub> | **2** | 1 | 0 | 0 | 0 |
+| 195 | [Julienne224](https://github.com/juliennetoure2004-ops) <sub>&#64;juliennetoure2004-ops</sub> | **2** | 1 | 0 | 0 | 0 |
+| 196 | [Aboubacar Sidiki Magassouba](https://github.com/magasbakary01) <sub>&#64;magasbakary01</sub> | **2** | 1 | 0 | 0 | 0 |
+| 197 | [DKT](https://github.com/oumardoukoure) <sub>&#64;oumardoukoure</sub> | **2** | 1 | 0 | 0 | 0 |
+| 198 | [𝑧𝑦𝑛 🍓. ❛](https://github.com/Berrystatic) <sub>&#64;Berrystatic</sub> | **2** | 0 | 0 | 0 | 0 |
+| 199 | [easylinkguinea](https://github.com/easylinkguinea) <sub>&#64;easylinkguinea</sub> | **2** | 0 | 0 | 0 | 0 |
+| 200 | [Major SALL](https://github.com/sms24f) <sub>&#64;sms24f</sub> | **2** | 0 | 0 | 0 | 1 |
 | 201 | [Elhadj Aliou Diallo](https://github.com/elhadjalioud9-gif) <sub>&#64;elhadjalioud9-gif</sub> | **2** | 0 | 0 | 0 | 0 |
 | 202 | [Fodé amadou](https://github.com/fodeamadou2004-sketch) <sub>&#64;fodeamadou2004-sketch</sub> | **2** | 0 | 0 | 0 | 0 |
 | 203 | [Laye Bangaly KABA](https://github.com/layebangalykaba2004-lgtm) <sub>&#64;layebangalykaba2004-lgtm</sub> | **2** | 0 | 0 | 0 | 0 |

@@ -348,7 +348,7 @@
   {"rank":339,"id":"U_kgDODAZgFg","login":"MamadouAlphaJallow","name":"Mamadou Alpha Jallow","url":"https://github.com/MamadouAlphaJallow","avatarUrl":"https://avatars.githubusercontent.com/u/201744406?s=80&v=4","followers":0,"publicRepos":1,"location":"Sere Kunda, The Gambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":340,"id":"U_kgDOBl1dnA","login":"Mame860","name":"Mame860","url":"https://github.com/Mame860","avatarUrl":"https://avatars.githubusercontent.com/u/106782108?s=80&v=4","followers":0,"publicRepos":1,"location":"The Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":341,"id":"MDQ6VXNlcjQ4ODI2NTEw","login":"MamoudWray","name":null,"url":"https://github.com/MamoudWray","avatarUrl":"https://avatars.githubusercontent.com/u/48826510?s=80&v=4","followers":0,"publicRepos":1,"location":"Banjul, The Gambia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
-  {"rank":342,"id":"U_kgDOCeDQkg","login":"mandtglobal","name":"M&T Global Construction Group","url":"https://github.com/mandtglobal","avatarUrl":"https://avatars.githubusercontent.com/u/165728402?s=80&v=4","followers":0,"publicRepos":1,"location":"Bijilo, The Gambia, West Africa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-17"},
+  {"rank":342,"id":"U_kgDOCeDQkg","login":"mandtglobal","name":"M&T Global Construction Group","url":"https://github.com/mandtglobal","avatarUrl":"https://avatars.githubusercontent.com/u/165728402?s=80&v=4","followers":0,"publicRepos":1,"location":"Bijilo, The Gambia, West Africa","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":343,"id":"MDQ6VXNlcjgzODc3NTY5","login":"modoulamin23","name":"Modou Lamin Jagne","url":"https://github.com/modoulamin23","avatarUrl":"https://avatars.githubusercontent.com/u/83877569?s=80&v=4","followers":0,"publicRepos":1,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":344,"id":"MDQ6VXNlcjc3MTk3Mjg0","login":"Mr-Bas","name":"M. Ceesay","url":"https://github.com/Mr-Bas","avatarUrl":"https://avatars.githubusercontent.com/u/77197284?s=80&v=4","followers":0,"publicRepos":1,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":345,"id":"U_kgDODQ5R3A","login":"MunaBj","name":"Maimuna B","url":"https://github.com/MunaBj","avatarUrl":"https://avatars.githubusercontent.com/u/219042268?s=80&v=4","followers":0,"publicRepos":1,"location":"Banjul","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-24"},
@@ -450,8 +450,8 @@
   {"rank":441,"id":"U_kgDOB0xejA","login":"yamzi88","name":"Yama","url":"https://github.com/yamzi88","avatarUrl":"https://avatars.githubusercontent.com/u/122445452?s=80&v=4","followers":0,"publicRepos":0,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"},
   {"rank":442,"id":"U_kgDODKUFWg","login":"YYatabarry","name":"Yusuf Yatabarry","url":"https://github.com/YYatabarry","avatarUrl":"https://avatars.githubusercontent.com/u/212141402?s=80&v=4","followers":0,"publicRepos":0,"location":"Gambia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-18"}
 ],
-"contentHash": "339c02fca605e49b",
-"updatedAt": "2026-12-24T18:24:38.512Z",
+"contentHash": "d92defead0ae4595",
+"updatedAt": "2026-12-24T19:05:59.511Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-24T18:24:38.512Z"
+"generatedAt": "2026-12-24T19:05:59.511Z"
 }

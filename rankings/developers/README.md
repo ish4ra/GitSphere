@@ -34,7 +34,7 @@ Ranked by the combined followers of each country’s top 100 developers. <a href
 | 7 | 🇩🇪 <a href="./germany.md">Germany</a> | **435k** | █▉ | <sub>&#64;schacon · 15k</sub> |
 | 8 | 🇯🇵 <a href="./japan.md">Japan</a> | **412k** | █▊ | <sub>&#64;antfu · 41k</sub> |
 | 9 | 🇸🇬 <a href="./singapore.md">Singapore</a> | **345k** | █▌ | <sub>&#64;yyx990803 · 111k</sub> |
-| 10 | 🇫🇷 <a href="./france.md">France</a> | **337k** | █▍ | <sub>&#64;elder-plinius · 26k</sub> |
+| 10 | 🇫🇷 <a href="./france.md">France</a> | **338k** | █▍ | <sub>&#64;elder-plinius · 26k</sub> |
 | 11 | 🇹🇷 <a href="./turkiye.md">Türkiye</a> | **278k** | █▏ | <sub>&#64;metatimeofficial · 18k</sub> |
 | 12 | 🇦🇺 <a href="./australia.md">Australia</a> | **255k** | █▏ | <sub>&#64;nicknochnack · 13k</sub> |
 | 13 | 🇪🇸 <a href="./spain.md">Spain</a> | **232k** | █ | <sub>&#64;mouredev · 38k</sub> |
@@ -57,8 +57,8 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 4 | 🇲🇦 [Morocco](./morocco.md) | 🟡 1,000 | 60k | <sub>&#64;alaesic · 4.1k</sub> |
 | 5 | 🇿🇦 [South Africa](./south-africa.md) | 🟡 1,000 | 52k | <sub>&#64;Carrington-dev · 3.8k</sub> |
 | 6 | 🇪🇹 [Ethiopia](./ethiopia.md) | 🟡 1,000 | 46k | <sub>&#64;Ambesawi · 3.6k</sub> |
-| 7 | 🇩🇿 [Algeria](./algeria.md) | 🟡 1,000 | 44k | <sub>&#64;bencheayoub · 2.3k</sub> |
-| 8 | 🇹🇳 [Tunisia](./tunisia.md) | 🟡 1,000 | 44k | <sub>&#64;chahe-dridi · 3.6k</sub> |
+| 7 | 🇹🇳 [Tunisia](./tunisia.md) | 🟡 1,000 | 44k | <sub>&#64;chahe-dridi · 3.6k</sub> |
+| 8 | 🇩🇿 [Algeria](./algeria.md) | 🟡 1,000 | 43k | <sub>&#64;bencheayoub · 2.3k</sub> |
 | 9 | 🇷🇼 [Rwanda](./rwanda.md) | 🟡 1,000 | 27k | <sub>&#64;Edouard144 · 1.9k</sub> |
 | 10 | 🇬🇭 [Ghana](./ghana.md) | 🟡 1,000 | 25k | <sub>&#64;ortonb110 · 1.6k</sub> |
 | 11 | 🇹🇿 [Tanzania](./tanzania.md) | 🟡 1,000 | 21k | <sub>&#64;dexflare · 2.5k</sub> |
@@ -177,7 +177,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | --: | :-- | --: | --: | :-- |
 | 1 | 🇬🇧 [United Kingdom](./united-kingdom.md) | 🟢 1,000 | 673k | <sub>&#64;mattpocock · 62k</sub> |
 | 2 | 🇩🇪 [Germany](./germany.md) | 🟢 1,000 | 435k | <sub>&#64;schacon · 15k</sub> |
-| 3 | 🇫🇷 [France](./france.md) | 🟢 1,000 | 337k | <sub>&#64;elder-plinius · 26k</sub> |
+| 3 | 🇫🇷 [France](./france.md) | 🟢 1,000 | 338k | <sub>&#64;elder-plinius · 26k</sub> |
 | 4 | 🇪🇸 [Spain](./spain.md) | 🟢 1,000 | 232k | <sub>&#64;mouredev · 38k</sub> |
 | 5 | 🇳🇱 [Netherlands](./netherlands.md) | 🟢 1,000 | 216k | <sub>&#64;lucasmontano · 9.7k</sub> |
 | 6 | 🇨🇭 [Switzerland](./switzerland.md) | 🟡 1,000 | 216k | <sub>&#64;IDouble · 64k</sub> |
@@ -213,7 +213,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 36 | 🇽🇰 [Kosovo](./kosovo.md) | 🟢 1,000 | 14k | <sub>&#64;vjanz · 9.0k</sub> |
 | 37 | 🇲🇩 [Moldova](./moldova.md) | 🟡 1,000 | 12k | <sub>&#64;face-hh · 2.3k</sub> |
 | 38 | 🇲🇰 [North Macedonia](./north-macedonia.md) | 🟡 1,000 | 9.8k | <sub>&#64;henryruhs · 650</sub> |
-| 39 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟡 1,000 | 9.8k | <sub>&#64;marjanovicbrane · 969</sub> |
+| 39 | 🇧🇦 [Bosnia &amp; Herzegovina](./bosnia-herzegovina.md) | 🟡 1,000 | 9.8k | <sub>&#64;marjanovicbrane · 968</sub> |
 | 40 | 🇲🇪 [Montenegro](./montenegro.md) | 🟢 1,000 | 7.6k | <sub>&#64;therustmonk · 798</sub> |
 | 41 | 🇦🇩 [Andorra](./andorra.md) | 🟢 498 | 5.6k | <sub>&#64;AlexAltea · 955</sub> |
 | 42 | 🇮🇲 [Isle of Man](./isle-of-man.md) | 🟢 365 | 4.3k | <sub>&#64;jackmoore · 1.9k</sub> |

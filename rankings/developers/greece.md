@@ -75,7 +75,7 @@
 <td align="right">8</td>
 <td><a href="https://github.com/lipis"><img src="https://avatars.githubusercontent.com/u/125676?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lipis"><b>Lipis</b></a><br><sub>&#64;lipis</sub></td>
 <td align="right"><b>1,718</b></td>
-<td align="right">142</td>
+<td align="right">135</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
 <tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/maldevel"><img src="https://avatars.githubusercontent.com/u/3490557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maldevel"><b>maldevel</b></a><br><sub>&#64;maldevel</sub></td>
-<td align="right"><b>1,408</b></td>
+<td align="right"><b>1,409</b></td>
 <td align="right">51</td>
 <td><sub>Greece</sub></td>
 </tr>
@@ -117,7 +117,7 @@
 <td align="right">14</td>
 <td><a href="https://github.com/skorokithakis"><img src="https://avatars.githubusercontent.com/u/23648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/skorokithakis"><b>Stavros Korokithakis</b></a><br><sub>&#64;skorokithakis</sub></td>
 <td align="right"><b>950</b></td>
-<td align="right">302</td>
+<td align="right">305</td>
 <td><sub>Thessaloniki, Greece</sub></td>
 </tr>
 <tr>

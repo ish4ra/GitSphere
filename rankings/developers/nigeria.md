@@ -88,14 +88,14 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/AhmadTigress"><img src="https://avatars.githubusercontent.com/u/139285648?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmadTigress"><b>AhmadTigress</b></a><br><sub>&#64;AhmadTigress</sub></td>
-<td align="right"><b>1,567</b></td>
+<td align="right"><b>1,563</b></td>
 <td align="right">34</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Ayokanmi-Adejola"><img src="https://avatars.githubusercontent.com/u/191106326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayokanmi-Adejola"><b>Ayokanmi Adejola</b></a><br><sub>&#64;Ayokanmi-Adejola</sub></td>
-<td align="right"><b>1,538</b></td>
+<td align="right"><b>1,536</b></td>
 <td align="right">129</td>
 <td><sub>Ikeja, Lagos, Nigeria</sub></td>
 </tr>
@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/jojoamanie"><img src="https://avatars.githubusercontent.com/u/241281450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jojoamanie"><b>JoJo Amanie</b></a><br><sub>&#64;jojoamanie</sub></td>
-<td align="right"><b>1,457</b></td>
+<td align="right"><b>1,458</b></td>
 <td align="right">2</td>
 <td><sub>Benin Edo State Nigeria</sub></td>
 </tr>
@@ -158,7 +158,7 @@
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/danieledjang1-jpg"><img src="https://avatars.githubusercontent.com/u/305431150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieledjang1-jpg"><b>Daniel Edjang</b></a><br><sub>&#64;danieledjang1-jpg</sub></td>
-<td align="right"><b>954</b></td>
+<td align="right"><b>964</b></td>
 <td align="right">31</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/davepartner"><img src="https://avatars.githubusercontent.com/u/1010556?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/davepartner"><b>Dave</b></a><br><sub>&#64;davepartner</sub></td>
 <td align="right"><b>882</b></td>
-<td align="right">120</td>
+<td align="right">121</td>
 <td><sub>Nigeria</sub></td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/adelowo"><img src="https://avatars.githubusercontent.com/u/12677701?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/adelowo"><b>Lanre Adelowo</b></a><br><sub>&#64;adelowo</sub></td>
-<td align="right"><b>555</b></td>
+<td align="right"><b>556</b></td>
 <td align="right">499</td>
 <td><sub>Lagos, Nigeria</sub></td>
 </tr>

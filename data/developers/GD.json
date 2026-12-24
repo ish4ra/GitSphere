@@ -5,7 +5,7 @@
 "country": {"code":"GD","name":"Grenada","slug":"grenada"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1447,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":15,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":1,"candidates":1446,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":15,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjQzNzUyMDk=","login":"bukosabino","name":"Darío López Padial","url":"https://github.com/bukosabino","avatarUrl":"https://avatars.githubusercontent.com/u/4375209?s=80&v=4","followers":678,"publicRepos":53,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-24"},
   {"rank":2,"id":"MDQ6VXNlcjI4NzQzNTI=","login":"rubenlagus","name":"Ruben Bermudez","url":"https://github.com/rubenlagus","avatarUrl":"https://avatars.githubusercontent.com/u/2874352?s=80&v=4","followers":668,"publicRepos":25,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjgyMDI4NjY0","login":"FarahAmador","name":"FarahAmador","url":"https://github.com/FarahAmador","avatarUrl":"https://avatars.githubusercontent.com/u/82028664?s=80&v=4","followers":1,"publicRepos":3,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-24"},
   {"rank":1000,"id":"U_kgDODLVYBA","login":"HuanHeH","name":"jjnavmun","url":"https://github.com/HuanHeH","avatarUrl":"https://avatars.githubusercontent.com/u/213211140?s=80&v=4","followers":1,"publicRepos":3,"location":"Granada","attribution":{"confidence":"medium","evidence":"dominant-place"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "0dc34520965351b2",
-"updatedAt": "2026-12-24T18:24:38.512Z",
+"contentHash": "739cc859cb0385cf",
+"updatedAt": "2026-12-24T19:05:59.511Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-24T18:24:38.512Z"
+"generatedAt": "2026-12-24T19:05:59.511Z"
 }

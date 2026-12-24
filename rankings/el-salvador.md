@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 919</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/el-salvador.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -619,17 +619,17 @@
 </tr>
 <tr>
 <td align="right">86</td>
-<td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/vagrant-elastic-stack"><b>xeraa/vagrant-elastic-stack</b></a><br><sub>Giving the Elastic Stack a try in Vagrant</sub></td>
-<td align="right"><b>141</b></td>
-<td align="right">43</td>
-<td>Shell</td>
-</tr>
-<tr>
-<td align="right">87</td>
 <td><img src="https://github.com/Androz2091.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Androz2091/insta.js"><b>Androz2091/insta.js</b></a><br><sub>💬 Object-oriented library for sending and receiving messages via Instagram</sub></td>
 <td align="right"><b>141</b></td>
 <td align="right">40</td>
 <td>JavaScript</td>
+</tr>
+<tr>
+<td align="right">87</td>
+<td><img src="https://github.com/xeraa.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xeraa/vagrant-elastic-stack"><b>xeraa/vagrant-elastic-stack</b></a><br><sub>Giving the Elastic Stack a try in Vagrant</sub></td>
+<td align="right"><b>140</b></td>
+<td align="right">43</td>
+<td>Shell</td>
 </tr>
 <tr>
 <td align="right">88</td>

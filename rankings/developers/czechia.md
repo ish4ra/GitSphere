@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/panva"><img src="https://avatars.githubusercontent.com/u/241506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panva"><b>Filip Skokan</b></a><br><sub>&#64;panva</sub></td>
-<td align="right"><b>1,773</b></td>
+<td align="right"><b>1,775</b></td>
 <td align="right">79</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -75,13 +75,13 @@
 <td align="right">8</td>
 <td><a href="https://github.com/TomasVotruba"><img src="https://avatars.githubusercontent.com/u/924196?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/TomasVotruba"><b>Tomas Votruba</b></a><br><sub>&#64;TomasVotruba</sub></td>
 <td align="right"><b>1,646</b></td>
-<td align="right">343</td>
+<td align="right">347</td>
 <td><sub>Prague, Czech Republic</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/oerdnj"><img src="https://avatars.githubusercontent.com/u/130731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/oerdnj"><b>Ondřej Surý</b></a><br><sub>&#64;oerdnj</sub></td>
-<td align="right"><b>1,410</b></td>
+<td align="right"><b>1,409</b></td>
 <td align="right">142</td>
 <td><sub>Czech Republic</sub></td>
 </tr>
@@ -102,14 +102,14 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/tpetricek"><img src="https://avatars.githubusercontent.com/u/485413?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tpetricek"><b>Tomas Petricek</b></a><br><sub>&#64;tpetricek</sub></td>
-<td align="right"><b>1,117</b></td>
+<td align="right"><b>1,118</b></td>
 <td align="right">184</td>
 <td><sub>Prague</sub></td>
 </tr>
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/petrnohejl"><img src="https://avatars.githubusercontent.com/u/552213?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrnohejl"><b>Petr Nohejl</b></a><br><sub>&#64;petrnohejl</sub></td>
-<td align="right"><b>1,038</b></td>
+<td align="right"><b>1,037</b></td>
 <td align="right">38</td>
 <td><sub>Brno, Czech Republic</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/ducha-aiki"><img src="https://avatars.githubusercontent.com/u/4803565?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ducha-aiki"><b>Dmytro Mishkin</b></a><br><sub>&#64;ducha-aiki</sub></td>
-<td align="right"><b>905</b></td>
+<td align="right"><b>906</b></td>
 <td align="right">166</td>
 <td><sub>Prague, Czechia</sub></td>
 </tr>

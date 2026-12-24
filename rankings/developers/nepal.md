@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/gitechnologi"><img src="https://avatars.githubusercontent.com/u/132764878?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gitechnologi"><b>GI Technology Pvt. Ltd.</b></a><br><sub>&#64;gitechnologi</sub></td>
-<td align="right"><b>1,706</b></td>
+<td align="right"><b>1,705</b></td>
 <td align="right">2</td>
 <td><sub>Nepal</sub></td>
 </tr>
@@ -832,10 +832,10 @@
 | 198 | [Jeet Saru](https://github.com/JeetSaru) <sub>&#64;JeetSaru</sub> | **97** | 16 | <sub>Butwal, Nepal</sub> |
 | 199 | [Hridaya Prajapati](https://github.com/hridaya2004) <sub>&#64;hridaya2004</sub> | **97** | 12 | <sub>Nepal</sub> |
 | 200 | [Mukesh Kumar Chaudhary](https://github.com/mukezhz) <sub>&#64;mukezhz</sub> | **97** | 0 | <sub>Kathmandu</sub> |
-| 201 | [Pratik Karki](https://github.com/prertik) <sub>&#64;prertik</sub> | **96** | 87 | <sub>Kathmandu,Nepal</sub> |
-| 202 | [Banshaj Paudel (Bhairu)](https://github.com/Banshaj-Paudel) <sub>&#64;Banshaj-Paudel</sub> | **96** | 47 | <sub>Kathmandu, Nepal</sub> |
-| 203 | [Ojesh Manandhar](https://github.com/OjeshManandhar) <sub>&#64;OjeshManandhar</sub> | **95** | 64 | <sub>Kathmandu, Nepal</sub> |
-| 204 | [Sajid Ansari](https://github.com/SajidAnTechie) <sub>&#64;SajidAnTechie</sub> | **95** | 52 | <sub>Kathmandu, Nepal</sub> |
+| 201 | [Banshaj Paudel (Bhairu)](https://github.com/Banshaj-Paudel) <sub>&#64;Banshaj-Paudel</sub> | **96** | 47 | <sub>Kathmandu, Nepal</sub> |
+| 202 | [Ojesh Manandhar](https://github.com/OjeshManandhar) <sub>&#64;OjeshManandhar</sub> | **95** | 64 | <sub>Kathmandu, Nepal</sub> |
+| 203 | [Sajid Ansari](https://github.com/SajidAnTechie) <sub>&#64;SajidAnTechie</sub> | **95** | 52 | <sub>Kathmandu, Nepal</sub> |
+| 204 | [Pratik Karki](https://github.com/prertik) <sub>&#64;prertik</sub> | **94** | 87 | <sub>Kathmandu,Nepal</sub> |
 | 205 | [Biplab Dutta](https://github.com/Biplab-Dutta) <sub>&#64;Biplab-Dutta</sub> | **94** | 77 | <sub>Kathmandu, Nepal</sub> |
 | 206 | [Sahil Khadka](https://github.com/sahilxkhadka) <sub>&#64;sahilxkhadka</sub> | **94** | 33 | <sub>Kathmandu, Nepal</sub> |
 | 207 | [peshal](https://github.com/curtainteddy) <sub>&#64;curtainteddy</sub> | **94** | 17 | <sub>Kathmandu, Nepal</sub> |

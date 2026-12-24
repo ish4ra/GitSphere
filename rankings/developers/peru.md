@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 922</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 924</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/matedor159"><img src="https://avatars.githubusercontent.com/u/63132120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matedor159"><b>Gonzalo Moreno Villalobos</b></a><br><sub>&#64;matedor159</sub></td>
-<td align="right"><b>1,271</b></td>
+<td align="right"><b>1,269</b></td>
 <td align="right">18</td>
 <td><sub>Perú</sub></td>
 </tr>
@@ -792,7 +792,7 @@
 | 158 | [Italo Lon kan](https://github.com/storres20) <sub>&#64;storres20</sub> | **93** | 109 | <sub>PERU</sub> |
 | 159 | [Lalo Gonzalez](https://github.com/lalogf) <sub>&#64;lalogf</sub> | **93** | 80 | <sub>Lima, Peru</sub> |
 | 160 | [Jaime Burgos](https://github.com/SkyZeroZx) <sub>&#64;SkyZeroZx</sub> | **88** | 0 | <sub>Lima</sub> |
-| 161 | [Eduardo Telaya](https://github.com/edutrul) <sub>&#64;edutrul</sub> | **87** | 348 | <sub>Lima, Peru</sub> |
+| 161 | [Eduardo Telaya](https://github.com/edutrul) <sub>&#64;edutrul</sub> | **87** | 357 | <sub>Lima, Peru</sub> |
 | 162 | [marvinjoel](https://github.com/marvinjoel) <sub>&#64;marvinjoel</sub> | **87** | 49 | <sub>Peru</sub> |
 | 163 | [Jeyderht](https://github.com/Jeyderht) <sub>&#64;Jeyderht</sub> | **87** | 7 | <sub>Peru</sub> |
 | 164 | [Erick Díaz](https://github.com/erickdc7) <sub>&#64;erickdc7</sub> | **87** | 0 | <sub>Perú</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,424 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,452 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 118 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

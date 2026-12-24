@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 791</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 793</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -395,59 +395,59 @@
 </tr>
 <tr>
 <td align="right">54</td>
+<td><a href="https://github.com/Vic073"><img src="https://avatars.githubusercontent.com/u/131202211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vic073"><b>Victor Chilomo</b></a><br><sub>&#64;Vic073</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">25</td>
+<td><sub>Malawi</sub></td>
+</tr>
+<tr>
+<td align="right">55</td>
 <td><a href="https://github.com/bwighane"><img src="https://avatars.githubusercontent.com/u/8758335?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bwighane"><b>Bwighane Clive Mwalwanda</b></a><br><sub>&#64;bwighane</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">66</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">55</td>
+<td align="right">56</td>
 <td><a href="https://github.com/lauryn06"><img src="https://avatars.githubusercontent.com/u/189385906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lauryn06"><b>lauryn Mwase</b></a><br><sub>&#64;lauryn06</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">35</td>
 <td><sub>Mzuzu Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/MichaelKazembe"><img src="https://avatars.githubusercontent.com/u/122834780?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichaelKazembe"><b>Michael Tatani Kazembe</b></a><br><sub>&#64;MichaelKazembe</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">68</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/baobab"><img src="https://avatars.githubusercontent.com/u/6483?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/baobab"><b>Baobab Health Trust</b></a><br><sub>&#64;baobab</sub></td>
 <td align="right"><b>54</b></td>
 <td align="right">4</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/KhoTheProgrammer"><img src="https://avatars.githubusercontent.com/u/131029503?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhoTheProgrammer"><b>Kondwani Padyera</b></a><br><sub>&#64;KhoTheProgrammer</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">29</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/brian-mw"><img src="https://avatars.githubusercontent.com/u/42282752?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brian-mw"><b>Brian Msyamboza</b></a><br><sub>&#64;brian-mw</sub></td>
 <td align="right"><b>53</b></td>
 <td align="right">7</td>
 <td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">60</td>
+<td align="right">61</td>
 <td><a href="https://github.com/ceekays"><img src="https://avatars.githubusercontent.com/u/71360?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ceekays"><b>Edmond Kachale</b></a><br><sub>&#64;ceekays</sub></td>
 <td align="right"><b>52</b></td>
 <td align="right">47</td>
 <td><sub>Blantyre, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">61</td>
-<td><a href="https://github.com/Vic073"><img src="https://avatars.githubusercontent.com/u/131202211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Vic073"><b>Victor Chilomo</b></a><br><sub>&#64;Vic073</sub></td>
-<td align="right"><b>52</b></td>
-<td align="right">25</td>
-<td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>

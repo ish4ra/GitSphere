@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 679</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 682</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/pulseguard-rt"><b>samertall/pulseguard-rt</b></a><br><sub>Offline QNX SDP 8.0 trace analyzer with dispatch latency insights, mutex-wait signals, interactive dashboards, and CI r…</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">0</td>
+<td>Python</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><img src="https://github.com/ialbluwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ialbluwi/psut-data-structures"><b>ialbluwi/psut-data-structures</b></a></td>
 <td align="right"><b>134</b></td>
 <td align="right">39</td>
 <td>C++</td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/pulseguard-rt"><b>samertall/pulseguard-rt</b></a><br><sub>Offline QNX SDP 8.0 trace analyzer with dispatch latency insights, mutex-wait signals, interactive dashboards, and CI r…</sub></td>
-<td align="right"><b>134</b></td>
-<td align="right">0</td>
-<td>Python</td>
 </tr>
 <tr>
 <td align="right">54</td>

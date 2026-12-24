@@ -5,7 +5,7 @@
 "country": {"code":"LT","name":"Lithuania","slug":"lithuania"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":301,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":135,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":301,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":84,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":1,"terms":135,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk5ODg4MzUwOA==","name":"vuestic-admin","nameWithOwner":"epicmaxco/vuestic-admin","url":"https://github.com/epicmaxco/vuestic-admin","description":"Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, and high accessibility. Built on Vuestic U…","stars":10956,"forks":1775,"primaryLanguage":"Vue","license":{"spdxId":"MIT"},"createdAt":"2017-07-31T11:52:40Z","pushedAt":"2026-02-26T07:06:10Z","archived":false,"owner":{"login":"epicmaxco","name":"Epicmax","type":"Organization","url":"https://github.com/epicmaxco","location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNjYwNzk4NA==","name":"go-sqlmock","nameWithOwner":"DATA-DOG/go-sqlmock","url":"https://github.com/DATA-DOG/go-sqlmock","description":"Sql mock driver for golang to test database interactions","stars":6575,"forks":428,"primaryLanguage":"Go","license":{"spdxId":"NOASSERTION"},"createdAt":"2014-02-07T07:59:29Z","pushedAt":"2026-07-10T06:12:55Z","archived":false,"owner":{"login":"DATA-DOG","name":"DATA-DOG","type":"Organization","url":"https://github.com/DATA-DOG","location":"Kaunas","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkyNjczMzU4MDU=","name":"404.notrollsallowed.com","nameWithOwner":"ntacamp/404.notrollsallowed.com","url":"https://github.com/ntacamp/404.notrollsallowed.com","description":"404 Event Not Found","stars":303,"forks":146,"primaryLanguage":"HTML","license":null,"createdAt":"2020-05-27T14:06:00Z","pushedAt":"2026-08-05T04:33:54Z","archived":false,"owner":{"login":"ntacamp","name":"No Trolls Allowed","type":"Organization","url":"https://github.com/ntacamp","location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkyMjgyMzA1NzU=","name":"blackmagic-espidf","nameWithOwner":"walmis/blackmagic-espidf","url":"https://github.com/walmis/blackmagic-espidf","description":"Blackmagic Wireless SWD Debug probe hosted on esp-idf SDK (for ESP8266) with UART on Telnet port and HTTP using xterm.js","stars":301,"forks":60,"primaryLanguage":"C","license":null,"createdAt":"2019-12-15T18:24:23Z","pushedAt":"2024-01-04T19:00:06Z","archived":false,"owner":{"login":"walmis","name":"Valmantas Palikša","type":"User","url":"https://github.com/walmis","location":"Lithuania","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "b0c4182aa4a7982a",
-"updatedAt": "2026-12-23T19:38:20.065Z",
+"contentHash": "87fdace003e5174c",
+"updatedAt": "2026-12-24T19:05:59.511Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-23T19:38:20.065Z"
+"generatedAt": "2026-12-24T19:05:59.511Z"
 }

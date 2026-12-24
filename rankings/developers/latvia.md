@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 901</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 904</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -633,31 +633,31 @@
 </tr>
 <tr>
 <td align="right">88</td>
-<td><a href="https://github.com/zxpower"><img src="https://avatars.githubusercontent.com/u/280848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zxpower"><b>Reinholds Zviedris</b></a><br><sub>&#64;zxpower</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">99</td>
-<td><sub>Riga, Latvia</sub></td>
-</tr>
-<tr>
-<td align="right">89</td>
 <td><a href="https://github.com/justgook"><img src="https://avatars.githubusercontent.com/u/306976?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justgook"><b>Romāns Potašovs</b></a><br><sub>&#64;justgook</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">133</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">89</td>
 <td><a href="https://github.com/shbadr"><img src="https://avatars.githubusercontent.com/u/384442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shbadr"><b>Sarah Badr</b></a><br><sub>&#64;shbadr</sub></td>
 <td align="right"><b>59</b></td>
 <td align="right">10</td>
 <td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">90</td>
 <td><a href="https://github.com/NazarPashazade"><img src="https://avatars.githubusercontent.com/u/67606372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NazarPashazade"><b>NazarPashazade</b></a><br><sub>&#64;NazarPashazade</sub></td>
 <td align="right"><b>58</b></td>
 <td align="right">27</td>
 <td><sub>Riga,Latvia</sub></td>
+</tr>
+<tr>
+<td align="right">91</td>
+<td><a href="https://github.com/zxpower"><img src="https://avatars.githubusercontent.com/u/280848?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zxpower"><b>Reinholds Zviedris</b></a><br><sub>&#64;zxpower</sub></td>
+<td align="right"><b>57</b></td>
+<td align="right">99</td>
+<td><sub>Riga, Latvia</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,134 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 34 of 136 in round 1.
+- Organizations are excluded. 2,135 attributed developers are tracked; the cutoff is 5 followers.
+- **Location discovery:** term 37 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

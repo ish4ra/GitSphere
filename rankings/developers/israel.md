@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/romange"><img src="https://avatars.githubusercontent.com/u/3674760?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romange"><b>Roman Gershman</b></a><br><sub>&#64;romange</sub></td>
-<td align="right"><b>1,078</b></td>
+<td align="right"><b>1,079</b></td>
 <td align="right">111</td>
 <td><sub>Tel Aviv</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/DovAmir"><img src="https://avatars.githubusercontent.com/u/2938156?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DovAmir"><b>Dov Amir</b></a><br><sub>&#64;DovAmir</sub></td>
-<td align="right"><b>915</b></td>
+<td align="right"><b>916</b></td>
 <td align="right">24</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -1327,7 +1327,7 @@
 | 677 | [moshe malka](https://github.com/Moshe-Malka) <sub>&#64;Moshe-Malka</sub> | **41** | 59 | <sub>israel</sub> |
 | 678 | [Noam Elfanbaum](https://github.com/noamelf) <sub>&#64;noamelf</sub> | **41** | 49 | <sub>Tel Aviv, Israel</sub> |
 | 679 | [Shalom Yerushalmy](https://github.com/yershalom) <sub>&#64;yershalom</sub> | **41** | 49 | <sub>Tel Aviv</sub> |
-| 680 | [Hajanirina Ridjvan RANDRIANANDRAINA](https://github.com/darijavan) <sub>&#64;darijavan</sub> | **41** | 45 | <sub>Haifa, Israel</sub> |
+| 680 | [Hajanirina Ridjvan RANDRIANANDRAINA](https://github.com/darijavan) <sub>&#64;darijavan</sub> | **41** | 46 | <sub>Haifa, Israel</sub> |
 | 681 | [Victor Yampolsky](https://github.com/tsanhan) <sub>&#64;tsanhan</sub> | **41** | 45 | <sub>Israel</sub> |
 | 682 | [Liel Amar](https://github.com/LielAmar) <sub>&#64;LielAmar</sub> | **41** | 43 | <sub>Israel</sub> |
 | 683 | [Alex Tkachman](https://github.com/alextkachman) <sub>&#64;alextkachman</sub> | **41** | 34 | <sub>Tel Aviv, Israel</sub> |

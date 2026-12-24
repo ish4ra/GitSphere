@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/balazsorban44"><img src="https://avatars.githubusercontent.com/u/18369201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/balazsorban44"><b>Balázs Orbán</b></a><br><sub>&#64;balazsorban44</sub></td>
-<td align="right"><b>1,783</b></td>
+<td align="right"><b>1,784</b></td>
 <td align="right">220</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/AmirhosseinHonardoust"><img src="https://avatars.githubusercontent.com/u/88084572?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirhosseinHonardoust"><b>Amir</b></a><br><sub>&#64;AmirhosseinHonardoust</sub></td>
-<td align="right"><b>1,706</b></td>
+<td align="right"><b>1,703</b></td>
 <td align="right">118</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/kimocoder"><img src="https://avatars.githubusercontent.com/u/4252297?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kimocoder"><b>Christian &lt;kimo&gt; B.</b></a><br><sub>&#64;kimocoder</sub></td>
-<td align="right"><b>1,474</b></td>
+<td align="right"><b>1,476</b></td>
 <td align="right">844</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -151,14 +151,14 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/JeffSackmann"><img src="https://avatars.githubusercontent.com/u/516399?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JeffSackmann"><b>Jeff Sackmann</b></a><br><sub>&#64;JeffSackmann</sub></td>
-<td align="right"><b>1,410</b></td>
+<td align="right"><b>1,411</b></td>
 <td align="right">1</td>
 <td><sub>Norway</sub></td>
 </tr>
 <tr>
 <td align="right">20</td>
 <td><a href="https://github.com/mhadaily"><img src="https://avatars.githubusercontent.com/u/1325451?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mhadaily"><b>Majid Hajian</b></a><br><sub>&#64;mhadaily</sub></td>
-<td align="right"><b>1,343</b></td>
+<td align="right"><b>1,344</b></td>
 <td align="right">156</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><a href="https://github.com/SimenB"><img src="https://avatars.githubusercontent.com/u/1404810?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SimenB"><b>Simen Bekkhus</b></a><br><sub>&#64;SimenB</sub></td>
 <td align="right"><b>1,282</b></td>
-<td align="right">263</td>
+<td align="right">264</td>
 <td><sub>Oslo, Norway</sub></td>
 </tr>
 <tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/kgolid"><img src="https://avatars.githubusercontent.com/u/7930694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kgolid"><b>Kjetil Midtgarden Golid</b></a><br><sub>&#64;kgolid</sub></td>
-<td align="right"><b>1,083</b></td>
+<td align="right"><b>1,084</b></td>
 <td align="right">59</td>
 <td><sub>Trondheim, Norway</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/brettkromkamp"><img src="https://avatars.githubusercontent.com/u/160078?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brettkromkamp"><b>Brett Alistair Kromkamp</b></a><br><sub>&#64;brettkromkamp</sub></td>
-<td align="right"><b>976</b></td>
+<td align="right"><b>975</b></td>
 <td align="right">12</td>
 <td><sub>Norway</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/khellang"><img src="https://avatars.githubusercontent.com/u/582487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khellang"><b>Kristian Hellang</b></a><br><sub>&#64;khellang</sub></td>
-<td align="right"><b>901</b></td>
+<td align="right"><b>900</b></td>
 <td align="right">292</td>
 <td><sub>Stavanger, Norway</sub></td>
 </tr>
@@ -1195,7 +1195,7 @@
 | 545 | [Frode Petterson](https://github.com/icc) <sub>&#64;icc</sub> | **77** | 16 | <sub>Tromsø, Norway</sub> |
 | 546 | [Gisle Vanem](https://github.com/gvanem) <sub>&#64;gvanem</sub> | **77** | 12 | <sub>Bergen, Norway</sub> |
 | 547 | [Matthew Grainger](https://github.com/DrMattG) <sub>&#64;DrMattG</sub> | **76** | 163 | <sub>Trondheim, Norway</sub> |
-| 548 | [Thomas Haukland](https://github.com/tompi) <sub>&#64;tompi</sub> | **76** | 102 | <sub>Oslo, Norway</sub> |
+| 548 | [Thomas Haukland](https://github.com/tompi) <sub>&#64;tompi</sub> | **76** | 103 | <sub>Oslo, Norway</sub> |
 | 549 | [Tor Hovland](https://github.com/torhovland) <sub>&#64;torhovland</sub> | **76** | 66 | <sub>Trondheim</sub> |
 | 550 | [Kacper Why](https://github.com/comotion) <sub>&#64;comotion</sub> | **76** | 56 | <sub>Oslo, Norway</sub> |
 | 551 | [Thomas Bassetto](https://github.com/tbassetto) <sub>&#64;tbassetto</sub> | **76** | 48 | <sub>Oslo, Norway</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,426 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,434 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 167 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

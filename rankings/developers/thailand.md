@@ -75,13 +75,13 @@
 <td align="right">8</td>
 <td><a href="https://github.com/PoomSmart"><img src="https://avatars.githubusercontent.com/u/3608783?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PoomSmart"><b>Thatchapon Unprasert</b></a><br><sub>&#64;PoomSmart</sub></td>
 <td align="right"><b>1,328</b></td>
-<td align="right">366</td>
+<td align="right">367</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/jysperm"><img src="https://avatars.githubusercontent.com/u/1191561?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jysperm"><b>Wang Ziting</b></a><br><sub>&#64;jysperm</sub></td>
-<td align="right"><b>1,265</b></td>
+<td align="right"><b>1,264</b></td>
 <td align="right">47</td>
 <td><sub>Chiang Mai</sub></td>
 </tr>
@@ -116,8 +116,8 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/ohmiler"><img src="https://avatars.githubusercontent.com/u/11663259?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ohmiler"><b>miler</b></a><br><sub>&#64;ohmiler</sub></td>
-<td align="right"><b>968</b></td>
-<td align="right">437</td>
+<td align="right"><b>973</b></td>
+<td align="right">438</td>
 <td><sub>Bangkok Thailand</sub></td>
 </tr>
 <tr>
@@ -129,29 +129,29 @@
 </tr>
 <tr>
 <td align="right">16</td>
-<td><a href="https://github.com/Al0nnso"><img src="https://avatars.githubusercontent.com/u/58670269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Al0nnso"><b>Andres Alonso</b></a><br><sub>&#64;Al0nnso</sub></td>
-<td align="right"><b>934</b></td>
-<td align="right">18</td>
-<td><sub>Thailand - Chiang Mai</sub></td>
-</tr>
-<tr>
-<td align="right">17</td>
 <td><a href="https://github.com/siriwatknp"><img src="https://avatars.githubusercontent.com/u/18292247?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/siriwatknp"><b>Siriwat K</b></a><br><sub>&#64;siriwatknp</sub></td>
 <td align="right"><b>933</b></td>
 <td align="right">194</td>
 <td><sub>Thailand</sub></td>
 </tr>
 <tr>
+<td align="right">17</td>
+<td><a href="https://github.com/Al0nnso"><img src="https://avatars.githubusercontent.com/u/58670269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Al0nnso"><b>Andres Alonso</b></a><br><sub>&#64;Al0nnso</sub></td>
+<td align="right"><b>933</b></td>
+<td align="right">18</td>
+<td><sub>Thailand - Chiang Mai</sub></td>
+</tr>
+<tr>
 <td align="right">18</td>
 <td><a href="https://github.com/shahriarsajeeb"><img src="https://avatars.githubusercontent.com/u/87035691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahriarsajeeb"><b>Shahriar Sajeeb</b></a><br><sub>&#64;shahriarsajeeb</sub></td>
 <td align="right"><b>895</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Chiang Mai, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/bflatastic"><img src="https://avatars.githubusercontent.com/u/46063141?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bflatastic"><b>BFlat</b></a><br><sub>&#64;bflatastic</sub></td>
-<td align="right"><b>872</b></td>
+<td align="right"><b>874</b></td>
 <td align="right">9</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -970,7 +970,7 @@
 | 328 | [Patrick Kollitsch](https://github.com/davidsneighbour) <sub>&#64;davidsneighbour</sub> | **94** | 184 | <sub>Koh Samui, Thailand</sub> |
 | 329 | [Max](https://github.com/maxpromer) <sub>&#64;maxpromer</sub> | **94** | 138 | <sub>Chon buri, Thailand</sub> |
 | 330 | [Sompote](https://github.com/Sompote) <sub>&#64;Sompote</sub> | **94** | 135 | <sub>Thailand</sub> |
-| 331 | [Alireza Bashiri](https://github.com/al3rez) <sub>&#64;al3rez</sub> | **93** | 263 | <sub>Bangkok, Thailand</sub> |
+| 331 | [Alireza Bashiri](https://github.com/al3rez) <sub>&#64;al3rez</sub> | **93** | 264 | <sub>Bangkok, Thailand</sub> |
 | 332 | [Phawit Pornwattanakul](https://github.com/HelloYeew) <sub>&#64;HelloYeew</sub> | **93** | 147 | <sub>Pathum Thani, Thailand</sub> |
 | 333 | [komkanit](https://github.com/komkanit) <sub>&#64;komkanit</sub> | **93** | 131 | <sub>Thailand</sub> |
 | 334 | [Anton Lysakov](https://github.com/tonymorony) <sub>&#64;tonymorony</sub> | **93** | 130 | <sub>Bangkok, Thailand</sub> |

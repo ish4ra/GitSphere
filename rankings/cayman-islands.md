@@ -229,7 +229,7 @@
 <td align="right">30</td>
 <td><img src="https://github.com/berachain.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/berachain/guides"><b>berachain/guides</b></a><br><sub>A demonstration of different contracts, languages, and libraries that work with Berachain EVM.</sub></td>
 <td align="right"><b>88</b></td>
-<td align="right">88</td>
+<td align="right">87</td>
 <td>Solidity</td>
 </tr>
 <tr>

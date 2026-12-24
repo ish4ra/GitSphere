@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/nisalgunawardhana"><img src="https://avatars.githubusercontent.com/u/127661397?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nisalgunawardhana"><b>Nisal Gunawardhana</b></a><br><sub>&#64;nisalgunawardhana</sub></td>
-<td align="right"><b>1,247</b></td>
+<td align="right"><b>1,246</b></td>
 <td align="right">65</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
@@ -67,35 +67,35 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/zyferlink"><img src="https://avatars.githubusercontent.com/u/184507786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zyferlink"><b>Rajitha / Zyfer</b></a><br><sub>&#64;zyferlink</sub></td>
-<td align="right"><b>1,226</b></td>
+<td align="right"><b>1,227</b></td>
 <td align="right">31</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sameerasw"><img src="https://avatars.githubusercontent.com/u/68902530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sameerasw"><b>sameerasw.com</b></a><br><sub>&#64;sameerasw</sub></td>
-<td align="right"><b>1,159</b></td>
-<td align="right">135</td>
+<td align="right"><b>1,163</b></td>
+<td align="right">136</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/ThiroshMadhusha"><img src="https://avatars.githubusercontent.com/u/79472177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThiroshMadhusha"><b>Thirosh Madhusha</b></a><br><sub>&#64;ThiroshMadhusha</sub></td>
+<td align="right"><b>1,133</b></td>
+<td align="right">97</td>
+<td><sub>Colombo 02, Sri Lanka</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/ravindu01manoj"><img src="https://avatars.githubusercontent.com/u/88134633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ravindu01manoj"><b>Manoj</b></a><br><sub>&#64;ravindu01manoj</sub></td>
 <td align="right"><b>1,132</b></td>
 <td align="right">30</td>
 <td><sub>SRI LANKA</sub></td>
 </tr>
 <tr>
-<td align="right">10</td>
-<td><a href="https://github.com/ThiroshMadhusha"><img src="https://avatars.githubusercontent.com/u/79472177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThiroshMadhusha"><b>Thirosh Madhusha</b></a><br><sub>&#64;ThiroshMadhusha</sub></td>
-<td align="right"><b>1,131</b></td>
-<td align="right">97</td>
-<td><sub>Colombo 02, Sri Lanka</sub></td>
-</tr>
-<tr>
 <td align="right">11</td>
 <td><a href="https://github.com/manulthanura"><img src="https://avatars.githubusercontent.com/u/91767649?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/manulthanura"><b>Manul Thanura</b></a><br><sub>&#64;manulthanura</sub></td>
-<td align="right"><b>1,082</b></td>
+<td align="right"><b>1,083</b></td>
 <td align="right">45</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
@@ -110,22 +110,22 @@
 <td align="right">13</td>
 <td><a href="https://github.com/SadeeshaJayaweera"><img src="https://avatars.githubusercontent.com/u/132116738?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SadeeshaJayaweera"><b>Sadeesha Jayaweera</b></a><br><sub>&#64;SadeeshaJayaweera</sub></td>
 <td align="right"><b>992</b></td>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/sasmithx"><img src="https://avatars.githubusercontent.com/u/139888024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sasmithx"><b>Sasmith Manawadu</b></a><br><sub>&#64;sasmithx</sub></td>
+<td><a href="https://github.com/Sanjaya-Danushka"><img src="https://avatars.githubusercontent.com/u/62214882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanjaya-Danushka"><b>sanjaya-Hobby-Profile</b></a><br><sub>&#64;Sanjaya-Danushka</sub></td>
 <td align="right"><b>971</b></td>
-<td align="right">33</td>
-<td><sub>Sri Lanka</sub></td>
+<td align="right">141</td>
+<td><sub>sri lanka</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/Sanjaya-Danushka"><img src="https://avatars.githubusercontent.com/u/62214882?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sanjaya-Danushka"><b>sanjaya-Hobby-Profile</b></a><br><sub>&#64;Sanjaya-Danushka</sub></td>
-<td align="right"><b>968</b></td>
-<td align="right">141</td>
-<td><sub>sri lanka</sub></td>
+<td><a href="https://github.com/sasmithx"><img src="https://avatars.githubusercontent.com/u/139888024?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sasmithx"><b>Sasmith Manawadu</b></a><br><sub>&#64;sasmithx</sub></td>
+<td align="right"><b>970</b></td>
+<td align="right">33</td>
+<td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/lynx7843"><img src="https://avatars.githubusercontent.com/u/133533535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lynx7843"><b>Dilan Amantha</b></a><br><sub>&#64;lynx7843</sub></td>
-<td align="right"><b>924</b></td>
+<td align="right"><b>923</b></td>
 <td align="right">36</td>
 <td><sub>Gampaha</sub></td>
 </tr>

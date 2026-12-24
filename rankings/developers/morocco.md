@@ -53,42 +53,42 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/El-Tousy"><img src="https://avatars.githubusercontent.com/u/250871482?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/El-Tousy"><b>Silvaxs</b></a><br><sub>&#64;El-Tousy</sub></td>
-<td align="right"><b>1,720</b></td>
+<td align="right"><b>1,718</b></td>
 <td align="right">14</td>
 <td><sub>Marokko</sub></td>
 </tr>
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/aymanemehdi"><img src="https://avatars.githubusercontent.com/u/119676798?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aymanemehdi"><b>Aymane Mehdi</b></a><br><sub>&#64;aymanemehdi</sub></td>
-<td align="right"><b>1,628</b></td>
+<td align="right"><b>1,627</b></td>
 <td align="right">66</td>
 <td><sub>Casablanca, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/ILyasZobair"><img src="https://avatars.githubusercontent.com/u/136468474?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ILyasZobair"><b>ILyas Zobair</b></a><br><sub>&#64;ILyasZobair</sub></td>
-<td align="right"><b>1,518</b></td>
+<td align="right"><b>1,523</b></td>
 <td align="right">66</td>
 <td><sub>Tangier, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/zakarialaoui10"><img src="https://avatars.githubusercontent.com/u/63521765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zakarialaoui10"><b>ZAKARIA ELALAOUI</b></a><br><sub>&#64;zakarialaoui10</sub></td>
-<td align="right"><b>1,392</b></td>
+<td align="right"><b>1,389</b></td>
 <td align="right">55</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/Abdellahsyani"><img src="https://avatars.githubusercontent.com/u/133210126?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Abdellahsyani"><b>Abdellah</b></a><br><sub>&#64;Abdellahsyani</sub></td>
-<td align="right"><b>1,343</b></td>
+<td align="right"><b>1,344</b></td>
 <td align="right">50</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/ablaamim"><img src="https://avatars.githubusercontent.com/u/55363164?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ablaamim"><b>Abdessamad Laamimi</b></a><br><sub>&#64;ablaamim</sub></td>
-<td align="right"><b>1,153</b></td>
+<td align="right"><b>1,152</b></td>
 <td align="right">54</td>
 <td><sub>Morocco</sub></td>
 </tr>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/CandleLearner-M"><img src="https://avatars.githubusercontent.com/u/154463223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CandleLearner-M"><b>Mostafa El Issati</b></a><br><sub>&#64;CandleLearner-M</sub></td>
-<td align="right"><b>1,076</b></td>
+<td align="right"><b>1,074</b></td>
 <td align="right">33</td>
 <td><sub>Tangier, Morocco</sub></td>
 </tr>
@@ -116,21 +116,21 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Safae26"><img src="https://avatars.githubusercontent.com/u/149904770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Safae26"><b>Safae ERAJI</b></a><br><sub>&#64;Safae26</sub></td>
-<td align="right"><b>1,031</b></td>
+<td align="right"><b>1,032</b></td>
 <td align="right">40</td>
 <td><sub>Meknes, Morocco</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/NawfalMotii79"><img src="https://avatars.githubusercontent.com/u/215612484?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NawfalMotii79"><b>NawfalMotii79</b></a><br><sub>&#64;NawfalMotii79</sub></td>
-<td align="right"><b>1,016</b></td>
+<td align="right"><b>1,017</b></td>
 <td align="right">1</td>
 <td><sub>Casablanca, MOROCCO</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/nuuxcode"><img src="https://avatars.githubusercontent.com/u/24565896?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nuuxcode"><b>Mounssif BOUHLAOUI (nuuX)</b></a><br><sub>&#64;nuuxcode</sub></td>
-<td align="right"><b>980</b></td>
+<td align="right"><b>982</b></td>
 <td align="right">63</td>
 <td><sub>Tangier, Morocco</sub></td>
 </tr>
@@ -138,7 +138,7 @@
 <td align="right">17</td>
 <td><a href="https://github.com/yezz123"><img src="https://avatars.githubusercontent.com/u/52716203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yezz123"><b>Yasser Tahiri</b></a><br><sub>&#64;yezz123</sub></td>
 <td align="right"><b>920</b></td>
-<td align="right">51</td>
+<td align="right">53</td>
 <td><sub>Morocco</sub></td>
 </tr>
 <tr>

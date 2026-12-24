@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>615</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;10&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>615</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;85k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/MU.json">JSON</a>
 
 </div>
 
@@ -413,21 +413,21 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Utee"><img src="https://avatars.githubusercontent.com/u/12440317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Utee"><b>Uteehacks</b></a><br><sub>&#64;Utee · 2 followers</sub></td>
-<td align="right"><b>439</b></td>
-<td align="right">385</td>
-<td align="right">35</td>
-<td align="right">0</td>
-<td align="right">6</td>
-</tr>
-<tr>
-<td align="right">45</td>
 <td><a href="https://github.com/alcaeus"><img src="https://avatars.githubusercontent.com/u/383198?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alcaeus"><b>Andreas Braun</b></a><br><sub>&#64;alcaeus · 312 followers</sub></td>
 <td align="right"><b>436</b></td>
 <td align="right">103</td>
 <td align="right">130</td>
 <td align="right">176</td>
 <td align="right">17</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/Utee"><img src="https://avatars.githubusercontent.com/u/12440317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Utee"><b>Uteehacks</b></a><br><sub>&#64;Utee · 2 followers</sub></td>
+<td align="right"><b>432</b></td>
+<td align="right">378</td>
+<td align="right">35</td>
+<td align="right">0</td>
+<td align="right">6</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1020,25 +1020,25 @@
 | 184 | [Wasseem Khayrattee](https://github.com/wkhayrattee) <sub>&#64;wkhayrattee</sub> | **64** | 45 | 16 | 0 | 0 |
 | 185 | [Franck Bissaye](https://github.com/bissaye) <sub>&#64;bissaye</sub> | **63** | 58 | 2 | 0 | 0 |
 | 186 | [Benjamin BOUFFIER](https://github.com/binouze) <sub>&#64;binouze</sub> | **62** | 60 | 0 | 0 | 0 |
-| 187 | [Boodhoo Shashiraj (Pravesh)](https://github.com/prav1807) <sub>&#64;prav1807</sub> | **62** | 17 | 4 | 36 | 0 |
-| 188 | [web-orbit12](https://github.com/web-orbit12) <sub>&#64;web-orbit12</sub> | **62** | 6 | 3 | 0 | 1 |
-| 189 | [Riaan du Plessis](https://github.com/RiaanDP) <sub>&#64;RiaanDP</sub> | **61** | 60 | 0 | 0 | 0 |
-| 190 | [Daniel Githiomi](https://github.com/githiomi) <sub>&#64;githiomi</sub> | **61** | 56 | 4 | 0 | 0 |
-| 191 | [Tokiniaina Randrianarimanana](https://github.com/tokiniaina-dev) <sub>&#64;tokiniaina-dev</sub> | **61** | 56 | 2 | 0 | 0 |
-| 192 | [Gilbert Clement Bouic](https://github.com/gilbertbouic) <sub>&#64;gilbertbouic</sub> | **61** | 53 | 5 | 0 | 0 |
-| 193 | [Shruti](https://github.com/Shruti-Devi) <sub>&#64;Shruti-Devi</sub> | **61** | 37 | 20 | 0 | 0 |
-| 194 | [Khavish Anshudass Bhundoo](https://github.com/khavishbhundoo) <sub>&#64;khavishbhundoo</sub> | **61** | 22 | 18 | 12 | 4 |
-| 195 | [Girish Luckhun](https://github.com/RitLuck) <sub>&#64;RitLuck</sub> | **60** | 57 | 0 | 0 | 0 |
-| 196 | [MisterValiant](https://github.com/MisterValiant) <sub>&#64;MisterValiant</sub> | **60** | 56 | 0 | 0 | 0 |
-| 197 | [Bernard Stephen](https://github.com/Ben-ui-cmd) <sub>&#64;Ben-ui-cmd</sub> | **59** | 52 | 0 | 0 | 0 |
-| 198 | [Abdurrahman Noor-Ul-Haqq Gurib](https://github.com/Abdurrahman-gurib) <sub>&#64;Abdurrahman-gurib</sub> | **59** | 44 | 0 | 0 | 0 |
-| 199 | [Kavish Gour](https://github.com/kavishgr) <sub>&#64;kavishgr</sub> | **59** | 43 | 3 | 0 | 5 |
-| 200 | [Fabrice Madre](https://github.com/xeonnux) <sub>&#64;xeonnux</sub> | **59** | 41 | 14 | 0 | 0 |
-| 201 | [krishnen chedambarum](https://github.com/krishnenc) <sub>&#64;krishnenc</sub> | **58** | 55 | 0 | 0 | 0 |
-| 202 | [luther](https://github.com/luther200) <sub>&#64;luther200</sub> | **58** | 43 | 8 | 0 | 0 |
-| 203 | [Muhsin Codabaccus](https://github.com/codabaccusmuhsin-arch) <sub>&#64;codabaccusmuhsin-arch</sub> | **57** | 55 | 0 | 0 | 0 |
-| 204 | [Robert Okonski](https://github.com/RobertOk07) <sub>&#64;RobertOk07</sub> | **57** | 53 | 1 | 0 | 0 |
-| 205 | [kesaven](https://github.com/kesaven8) <sub>&#64;kesaven8</sub> | **57** | 44 | 5 | 0 | 0 |
+| 187 | [kesaven](https://github.com/kesaven8) <sub>&#64;kesaven8</sub> | **62** | 48 | 5 | 0 | 0 |
+| 188 | [Boodhoo Shashiraj (Pravesh)](https://github.com/prav1807) <sub>&#64;prav1807</sub> | **62** | 17 | 4 | 36 | 0 |
+| 189 | [web-orbit12](https://github.com/web-orbit12) <sub>&#64;web-orbit12</sub> | **62** | 6 | 3 | 0 | 1 |
+| 190 | [Riaan du Plessis](https://github.com/RiaanDP) <sub>&#64;RiaanDP</sub> | **61** | 60 | 0 | 0 | 0 |
+| 191 | [Daniel Githiomi](https://github.com/githiomi) <sub>&#64;githiomi</sub> | **61** | 56 | 4 | 0 | 0 |
+| 192 | [Tokiniaina Randrianarimanana](https://github.com/tokiniaina-dev) <sub>&#64;tokiniaina-dev</sub> | **61** | 56 | 2 | 0 | 0 |
+| 193 | [Gilbert Clement Bouic](https://github.com/gilbertbouic) <sub>&#64;gilbertbouic</sub> | **61** | 53 | 5 | 0 | 0 |
+| 194 | [Shruti](https://github.com/Shruti-Devi) <sub>&#64;Shruti-Devi</sub> | **61** | 37 | 20 | 0 | 0 |
+| 195 | [Khavish Anshudass Bhundoo](https://github.com/khavishbhundoo) <sub>&#64;khavishbhundoo</sub> | **61** | 22 | 18 | 12 | 4 |
+| 196 | [Girish Luckhun](https://github.com/RitLuck) <sub>&#64;RitLuck</sub> | **60** | 57 | 0 | 0 | 0 |
+| 197 | [MisterValiant](https://github.com/MisterValiant) <sub>&#64;MisterValiant</sub> | **60** | 56 | 0 | 0 | 0 |
+| 198 | [Bernard Stephen](https://github.com/Ben-ui-cmd) <sub>&#64;Ben-ui-cmd</sub> | **59** | 52 | 0 | 0 | 0 |
+| 199 | [Abdurrahman Noor-Ul-Haqq Gurib](https://github.com/Abdurrahman-gurib) <sub>&#64;Abdurrahman-gurib</sub> | **59** | 44 | 0 | 0 | 0 |
+| 200 | [Kavish Gour](https://github.com/kavishgr) <sub>&#64;kavishgr</sub> | **59** | 43 | 3 | 0 | 5 |
+| 201 | [Fabrice Madre](https://github.com/xeonnux) <sub>&#64;xeonnux</sub> | **59** | 41 | 14 | 0 | 0 |
+| 202 | [krishnen chedambarum](https://github.com/krishnenc) <sub>&#64;krishnenc</sub> | **58** | 55 | 0 | 0 | 0 |
+| 203 | [luther](https://github.com/luther200) <sub>&#64;luther200</sub> | **58** | 43 | 8 | 0 | 0 |
+| 204 | [Muhsin Codabaccus](https://github.com/codabaccusmuhsin-arch) <sub>&#64;codabaccusmuhsin-arch</sub> | **57** | 55 | 0 | 0 | 0 |
+| 205 | [Robert Okonski](https://github.com/RobertOk07) <sub>&#64;RobertOk07</sub> | **57** | 53 | 1 | 0 | 0 |
 | 206 | [razvagbrg](https://github.com/abhaybandhu) <sub>&#64;abhaybandhu</sub> | **57** | 36 | 15 | 0 | 3 |
 | 207 | [Terry-M](https://github.com/Terry-M26) <sub>&#64;Terry-M26</sub> | **56** | 49 | 0 | 0 | 0 |
 | 208 | [Muhammad Idjaz Ali HOSSANEE](https://github.com/ihsaro) <sub>&#64;ihsaro</sub> | **55** | 54 | 0 | 0 | 0 |
@@ -1494,12 +1494,12 @@
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Asvin Balloo](https://github.com/asvinb) <sub>&#64;asvinb</sub> | **360** | #6 |
-| 🥈 | [Andreas Braun](https://github.com/alcaeus) <sub>&#64;alcaeus</sub> | **176** | #45 |
+| 🥈 | [Andreas Braun](https://github.com/alcaeus) <sub>&#64;alcaeus</sub> | **176** | #44 |
 | 🥉 | [Atish Joottun](https://github.com/JoottunAtish) <sub>&#64;JoottunAtish</sub> | **77** | #16 |
 | 4 | [Divesh Heeramun](https://github.com/sleepinzombie) <sub>&#64;sleepinzombie</sub> | **55** | #5 |
 | 5 | [Pranav Seewoodharry](https://github.com/PranavSeew) <sub>&#64;PranavSeew</sub> | **53** | #47 |
 | 6 | [Shaan Nobee](https://github.com/shaan1337) <sub>&#64;shaan1337</sub> | **41** | #156 |
-| 7 | [Boodhoo Shashiraj (Pravesh)](https://github.com/prav1807) <sub>&#64;prav1807</sub> | **36** | #187 |
+| 7 | [Boodhoo Shashiraj (Pravesh)](https://github.com/prav1807) <sub>&#64;prav1807</sub> | **36** | #188 |
 | 8 | [William Chong](https://github.com/w1am) <sub>&#64;w1am</sub> | **29** | #30 |
 | 9 | [Mugisha Eric](https://github.com/mugisha-eric) <sub>&#64;mugisha-eric</sub> | **19** | #63 |
 | 10 | [Zafir Sk Heerah](https://github.com/zfir) <sub>&#64;zfir</sub> | **16** | #18 |
@@ -1528,7 +1528,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,206 of 1,370 discovered developers (164 awaiting measurement).
+- **Measured:** 1,211 of 1,370 discovered developers (159 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 23 Dec 2026.

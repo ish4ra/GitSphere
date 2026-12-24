@@ -162,17 +162,17 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/fijianblood"><img src="https://avatars.githubusercontent.com/u/118872841?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fijianblood"><b>Josese Sahib</b></a><br><sub>&#64;fijianblood · 0 followers</sub></td>
-<td align="right"><b>191</b></td>
-<td align="right">114</td>
-<td align="right">73</td>
+<td align="right"><b>208</b></td>
+<td align="right">122</td>
+<td align="right">82</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/rudrprasad05"><img src="https://avatars.githubusercontent.com/u/84302015?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rudrprasad05"><b>Rudr Prasad</b></a><br><sub>&#64;rudrprasad05 · 23 followers</sub></td>
-<td align="right"><b>168</b></td>
-<td align="right">149</td>
+<td align="right"><b>201</b></td>
+<td align="right">181</td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">4</td>
@@ -180,8 +180,8 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/rjnl"><img src="https://avatars.githubusercontent.com/u/4531184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rjnl"><b>Rajneel Totaram</b></a><br><sub>&#64;rjnl · 6 followers</sub></td>
-<td align="right"><b>151</b></td>
-<td align="right">151</td>
+<td align="right"><b>166</b></td>
+<td align="right">166</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1247,7 +1247,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Pew](https://github.com/Geekmaxxer) <sub>&#64;Geekmaxxer</sub> | **89** | #3 |
-| 🥈 | [Josese Sahib](https://github.com/fijianblood) <sub>&#64;fijianblood</sub> | **73** | #16 |
+| 🥈 | [Josese Sahib](https://github.com/fijianblood) <sub>&#64;fijianblood</sub> | **82** | #16 |
 | 🥉 | [VanTam](https://github.com/VanTam-CN) <sub>&#64;VanTam-CN</sub> | **52** | #29 |
 | 4 | [Shiva Mani Goundar](https://github.com/SMani0547) <sub>&#64;SMani0547</sub> | **46** | #4 |
 | 5 | [Desmond Bale](https://github.com/kvtfala) <sub>&#64;kvtfala</sub> | **41** | #26 |

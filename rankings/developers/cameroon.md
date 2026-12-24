@@ -549,30 +549,30 @@
 </tr>
 <tr>
 <td align="right">76</td>
+<td><a href="https://github.com/Valsuh45"><img src="https://avatars.githubusercontent.com/u/148695389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valsuh45"><b>Valantine Suh</b></a><br><sub>&#64;Valsuh45</sub></td>
+<td align="right"><b>68</b></td>
+<td align="right">63</td>
+<td><sub>Cameroon</sub></td>
+</tr>
+<tr>
+<td align="right">77</td>
 <td><a href="https://github.com/makogeboris"><img src="https://avatars.githubusercontent.com/u/109860257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/makogeboris"><b>Makoge Boris</b></a><br><sub>&#64;makogeboris</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">58</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/NjohPrince"><img src="https://avatars.githubusercontent.com/u/60319809?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NjohPrince"><b>Njoh Noh Prince Junior</b></a><br><sub>&#64;NjohPrince</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">57</td>
 <td><sub>Buea, Cameroon</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/25muA"><img src="https://avatars.githubusercontent.com/u/160219046?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/25muA"><b>muazu Jibril</b></a><br><sub>&#64;25muA</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">0</td>
-<td><sub>Cameroon</sub></td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/Valsuh45"><img src="https://avatars.githubusercontent.com/u/148695389?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Valsuh45"><b>Valantine Suh</b></a><br><sub>&#64;Valsuh45</sub></td>
-<td align="right"><b>67</b></td>
-<td align="right">62</td>
 <td><sub>Cameroon</sub></td>
 </tr>
 <tr>
@@ -663,7 +663,7 @@
 <td align="right">92</td>
 <td><a href="https://github.com/pythonbrad"><img src="https://avatars.githubusercontent.com/u/45305909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pythonbrad"><b>Brady Fomegne</b></a><br><sub>&#64;pythonbrad</sub></td>
 <td align="right"><b>57</b></td>
-<td align="right">61</td>
+<td align="right">62</td>
 <td><sub>Douala, Cameroon</sub></td>
 </tr>
 <tr>

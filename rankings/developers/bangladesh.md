@@ -179,14 +179,14 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/raufurislam"><img src="https://avatars.githubusercontent.com/u/174232996?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raufurislam"><b>Raufur Islam</b></a><br><sub>&#64;raufurislam</sub></td>
-<td align="right"><b>1,808</b></td>
+<td align="right"><b>1,803</b></td>
 <td align="right">76</td>
 <td><sub>Jamalpur Sadar Upazila, Bangladesh</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Ishtiak007"><img src="https://avatars.githubusercontent.com/u/128087434?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ishtiak007"><b>Ishtiak Ahmed</b></a><br><sub>&#64;Ishtiak007</sub></td>
-<td align="right"><b>1,777</b></td>
+<td align="right"><b>1,776</b></td>
 <td align="right">84</td>
 <td><sub>Rangpur, Bangladesh.</sub></td>
 </tr>
@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/ettisafxrup"><img src="https://avatars.githubusercontent.com/u/107711625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ettisafxrup"><b>Ettisaf Rup</b></a><br><sub>&#64;ettisafxrup</sub></td>
-<td align="right"><b>1,687</b></td>
+<td align="right"><b>1,685</b></td>
 <td align="right">42</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/mir-hussain"><img src="https://avatars.githubusercontent.com/u/76878792?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mir-hussain"><b>Mir Hussain</b></a><br><sub>&#64;mir-hussain</sub></td>
-<td align="right"><b>1,600</b></td>
+<td align="right"><b>1,602</b></td>
 <td align="right">153</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
@@ -221,21 +221,21 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/ashiq72"><img src="https://avatars.githubusercontent.com/u/95269437?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ashiq72"><b>Md Ashiquzzaman</b></a><br><sub>&#64;ashiq72</sub></td>
-<td align="right"><b>1,452</b></td>
+<td align="right"><b>1,451</b></td>
 <td align="right">56</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/rupomsoft"><img src="https://avatars.githubusercontent.com/u/33941621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rupomsoft"><b>Rabbil Hasan</b></a><br><sub>&#64;rupomsoft</sub></td>
-<td align="right"><b>1,450</b></td>
+<td align="right"><b>1,449</b></td>
 <td align="right">17</td>
 <td><sub>Dhaka,Bangladesh</sub></td>
 </tr>
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/seo-asif"><img src="https://avatars.githubusercontent.com/u/120080710?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seo-asif"><b>Asif Mosharraf</b></a><br><sub>&#64;seo-asif</sub></td>
-<td align="right"><b>1,443</b></td>
+<td align="right"><b>1,442</b></td>
 <td align="right">64</td>
 <td><sub>Dhaka,Bangladesh</sub></td>
 </tr>
@@ -263,8 +263,8 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/rahadbhuiya"><img src="https://avatars.githubusercontent.com/u/62468406?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rahadbhuiya"><b>Rahad</b></a><br><sub>&#64;rahadbhuiya</sub></td>
-<td align="right"><b>1,307</b></td>
-<td align="right">25</td>
+<td align="right"><b>1,303</b></td>
+<td align="right">26</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
@@ -276,23 +276,23 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/samiulcse1"><img src="https://avatars.githubusercontent.com/u/211109785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samiulcse1"><b>MD. SAMIUL ISLAM</b></a><br><sub>&#64;samiulcse1</sub></td>
-<td align="right"><b>1,196</b></td>
-<td align="right">3</td>
-<td><sub>Dhaka, Bangladesh 🇧🇩</sub></td>
-</tr>
-<tr>
-<td align="right">38</td>
 <td><a href="https://github.com/iamtashanto"><img src="https://avatars.githubusercontent.com/u/112241372?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iamtashanto"><b>Md Tanvir Ahamed Shanto</b></a><br><sub>&#64;iamtashanto</sub></td>
 <td align="right"><b>1,193</b></td>
 <td align="right">164</td>
 <td><sub>Kalapara, Patuakhali, Bangladesh</sub></td>
 </tr>
 <tr>
+<td align="right">38</td>
+<td><a href="https://github.com/samiulcse1"><img src="https://avatars.githubusercontent.com/u/211109785?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samiulcse1"><b>MD. SAMIUL ISLAM</b></a><br><sub>&#64;samiulcse1</sub></td>
+<td align="right"><b>1,192</b></td>
+<td align="right">3</td>
+<td><sub>Dhaka, Bangladesh 🇧🇩</sub></td>
+</tr>
+<tr>
 <td align="right">39</td>
 <td><a href="https://github.com/mahmudnibir"><img src="https://avatars.githubusercontent.com/u/172995143?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahmudnibir"><b>Nibir Mahmud</b></a><br><sub>&#64;mahmudnibir</sub></td>
 <td align="right"><b>1,133</b></td>
-<td align="right">64</td>
+<td align="right">65</td>
 <td><sub>Rangpur, Bangladesh</sub></td>
 </tr>
 <tr>
@@ -313,7 +313,7 @@
 <td align="right">42</td>
 <td><a href="https://github.com/SahinurDEV"><img src="https://avatars.githubusercontent.com/u/68515168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SahinurDEV"><b>Sahinur</b></a><br><sub>&#64;SahinurDEV</sub></td>
 <td align="right"><b>1,106</b></td>
-<td align="right">121</td>
+<td align="right">123</td>
 <td><sub>Rangpur, Bangladesh</sub></td>
 </tr>
 <tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/rizwansammo"><img src="https://avatars.githubusercontent.com/u/86232329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizwansammo"><b>Rizwan</b></a><br><sub>&#64;rizwansammo</sub></td>
-<td align="right"><b>1,102</b></td>
+<td align="right"><b>1,100</b></td>
 <td align="right">43</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
@@ -354,14 +354,14 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/sojibSadh"><img src="https://avatars.githubusercontent.com/u/57950204?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sojibSadh"><b>SoJib Ahmmed Sadh</b></a><br><sub>&#64;sojibSadh</sub></td>
-<td align="right"><b>1,078</b></td>
+<td align="right"><b>1,079</b></td>
 <td align="right">64</td>
 <td><sub>Sherpur, Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/rakibhassanme"><img src="https://avatars.githubusercontent.com/u/80609225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rakibhassanme"><b>Rakib</b></a><br><sub>&#64;rakibhassanme</sub></td>
-<td align="right"><b>1,062</b></td>
+<td align="right"><b>1,063</b></td>
 <td align="right">8</td>
 <td><sub>Khulna</sub></td>
 </tr>
@@ -374,17 +374,17 @@
 </tr>
 <tr>
 <td align="right">51</td>
-<td><a href="https://github.com/dev-hafiz"><img src="https://avatars.githubusercontent.com/u/86196176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-hafiz"><b>Hafizur Rahman</b></a><br><sub>&#64;dev-hafiz</sub></td>
-<td align="right"><b>1,024</b></td>
-<td align="right">112</td>
-<td><sub>Bangladesh</sub></td>
-</tr>
-<tr>
-<td align="right">52</td>
 <td><a href="https://github.com/M-F-Tushar"><img src="https://avatars.githubusercontent.com/u/171763969?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/M-F-Tushar"><b>Mahir Faysal Tusher</b></a><br><sub>&#64;M-F-Tushar</sub></td>
 <td align="right"><b>1,024</b></td>
 <td align="right">85</td>
 <td><sub>Chandpur,Bangladesh</sub></td>
+</tr>
+<tr>
+<td align="right">52</td>
+<td><a href="https://github.com/dev-hafiz"><img src="https://avatars.githubusercontent.com/u/86196176?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dev-hafiz"><b>Hafizur Rahman</b></a><br><sub>&#64;dev-hafiz</sub></td>
+<td align="right"><b>1,023</b></td>
+<td align="right">112</td>
+<td><sub>Bangladesh</sub></td>
 </tr>
 <tr>
 <td align="right">53</td>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/nahidhk"><img src="https://avatars.githubusercontent.com/u/117029405?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nahidhk"><b>Nahidul Islam</b></a><br><sub>&#64;nahidhk</sub></td>
-<td align="right"><b>974</b></td>
+<td align="right"><b>975</b></td>
 <td align="right">57</td>
 <td><sub>Ataikula , Pabna , Bangladesh</sub></td>
 </tr>
@@ -410,14 +410,14 @@
 <tr>
 <td align="right">56</td>
 <td><a href="https://github.com/mdrakibtrofder"><img src="https://avatars.githubusercontent.com/u/48678659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdrakibtrofder"><b>Md. Rakib Trofder</b></a><br><sub>&#64;mdrakibtrofder</sub></td>
-<td align="right"><b>960</b></td>
-<td align="right">136</td>
+<td align="right"><b>959</b></td>
+<td align="right">137</td>
 <td><sub>Dhaka,Bangladesh</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>
 <td><a href="https://github.com/mehedishakeel"><img src="https://avatars.githubusercontent.com/u/26013128?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mehedishakeel"><b>Mehedi Shakeel</b></a><br><sub>&#64;mehedishakeel</sub></td>
-<td align="right"><b>958</b></td>
+<td align="right"><b>959</b></td>
 <td align="right">20</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
@@ -425,7 +425,7 @@
 <td align="right">58</td>
 <td><a href="https://github.com/entrptaher"><img src="https://avatars.githubusercontent.com/u/8284972?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/entrptaher"><b>Md. Abu Taher</b></a><br><sub>&#64;entrptaher</sub></td>
 <td align="right"><b>953</b></td>
-<td align="right">220</td>
+<td align="right">222</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
 <tr>
@@ -472,29 +472,29 @@
 </tr>
 <tr>
 <td align="right">65</td>
-<td><a href="https://github.com/AnowarOHossain"><img src="https://avatars.githubusercontent.com/u/121674201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnowarOHossain"><b>Anowar Hossain</b></a><br><sub>&#64;AnowarOHossain</sub></td>
-<td align="right"><b>898</b></td>
-<td align="right">13</td>
-<td><sub>Dhaka</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
 <td><a href="https://github.com/AshrafUzzaman04"><img src="https://avatars.githubusercontent.com/u/103328494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AshrafUzzaman04"><b>Ashraf Uzzaman</b></a><br><sub>&#64;AshrafUzzaman04</sub></td>
 <td align="right"><b>897</b></td>
 <td align="right">83</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/ryihan"><img src="https://avatars.githubusercontent.com/u/54474184?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ryihan"><b>Md Raihan</b></a><br><sub>&#64;ryihan</sub></td>
 <td align="right"><b>896</b></td>
 <td align="right">48</td>
 <td><sub>Dhaka Bangladesh</sub></td>
 </tr>
 <tr>
+<td align="right">67</td>
+<td><a href="https://github.com/AnowarOHossain"><img src="https://avatars.githubusercontent.com/u/121674201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AnowarOHossain"><b>Anowar Hossain</b></a><br><sub>&#64;AnowarOHossain</sub></td>
+<td align="right"><b>894</b></td>
+<td align="right">13</td>
+<td><sub>Dhaka</sub></td>
+</tr>
+<tr>
 <td align="right">68</td>
 <td><a href="https://github.com/aatifaaofficial"><img src="https://avatars.githubusercontent.com/u/265220422?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aatifaaofficial"><b>AATIFAA JYOTI</b></a><br><sub>&#64;aatifaaofficial</sub></td>
-<td align="right"><b>889</b></td>
+<td align="right"><b>887</b></td>
 <td align="right">11</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
@@ -502,225 +502,225 @@
 <td align="right">69</td>
 <td><a href="https://github.com/noorjsdivs"><img src="https://avatars.githubusercontent.com/u/104062645?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noorjsdivs"><b>Noor Mohammad</b></a><br><sub>&#64;noorjsdivs</sub></td>
 <td align="right"><b>882</b></td>
-<td align="right">194</td>
+<td align="right">195</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/NHTanvir"><img src="https://avatars.githubusercontent.com/u/36070006?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NHTanvir"><b>NHTanvir</b></a><br><sub>&#64;NHTanvir</sub></td>
+<td align="right"><b>881</b></td>
+<td align="right">212</td>
+<td><sub>Dhaka, Bangladesh</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/MohseenMolla"><img src="https://avatars.githubusercontent.com/u/184119277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MohseenMolla"><b>Mohseen Molla</b></a><br><sub>&#64;MohseenMolla</sub></td>
-<td align="right"><b>879</b></td>
+<td align="right"><b>878</b></td>
 <td align="right">33</td>
 <td><sub>Dhaka , Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/shahnewaztameem"><img src="https://avatars.githubusercontent.com/u/19238216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahnewaztameem"><b>Shahnewaz Tameem</b></a><br><sub>&#64;shahnewaztameem</sub></td>
-<td align="right"><b>869</b></td>
+<td align="right"><b>868</b></td>
 <td align="right">132</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/sayed71"><img src="https://avatars.githubusercontent.com/u/83280369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sayed71"><b>KAZI SAYED HOSSAIN</b></a><br><sub>&#64;sayed71</sub></td>
 <td align="right"><b>851</b></td>
 <td align="right">43</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/arifszn"><img src="https://avatars.githubusercontent.com/u/45073703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arifszn"><b>Ariful Alam</b></a><br><sub>&#64;arifszn</sub></td>
 <td align="right"><b>843</b></td>
 <td align="right">51</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/nahid"><img src="https://avatars.githubusercontent.com/u/3167309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nahid"><b>Nahid Bin Azhar</b></a><br><sub>&#64;nahid</sub></td>
 <td align="right"><b>818</b></td>
 <td align="right">119</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/howtocode-dev"><img src="https://avatars.githubusercontent.com/u/8364221?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/howtocode-dev"><b>howtocode.dev</b></a><br><sub>&#64;howtocode-dev</sub></td>
 <td align="right"><b>816</b></td>
 <td align="right">25</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/motasimbillah628"><img src="https://avatars.githubusercontent.com/u/69847499?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/motasimbillah628"><b>Motasim Billah</b></a><br><sub>&#64;motasimbillah628</sub></td>
 <td align="right"><b>814</b></td>
 <td align="right">20</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/easylearningbd"><img src="https://avatars.githubusercontent.com/u/47516621?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/easylearningbd"><b>easy Learning</b></a><br><sub>&#64;easylearningbd</sub></td>
 <td align="right"><b>813</b></td>
 <td align="right">67</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/mdjaberdev"><img src="https://avatars.githubusercontent.com/u/222036543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdjaberdev"><b>MD JABER</b></a><br><sub>&#64;mdjaberdev</sub></td>
 <td align="right"><b>796</b></td>
 <td align="right">51</td>
 <td><sub>Dhaka , Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/SEFAT-777"><img src="https://avatars.githubusercontent.com/u/114663032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SEFAT-777"><b>SEFAT SARKER</b></a><br><sub>&#64;SEFAT-777</sub></td>
 <td align="right"><b>792</b></td>
 <td align="right">15</td>
 <td><sub>Dinajpur,Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/sakib-hossain-29"><img src="https://avatars.githubusercontent.com/u/107796469?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sakib-hossain-29"><b>Sakib Hossain</b></a><br><sub>&#64;sakib-hossain-29</sub></td>
 <td align="right"><b>790</b></td>
 <td align="right">7</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/afrinbhuiyan"><img src="https://avatars.githubusercontent.com/u/184335945?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/afrinbhuiyan"><b>Mst Afrin</b></a><br><sub>&#64;afrinbhuiyan</sub></td>
 <td align="right"><b>785</b></td>
 <td align="right">100</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/JoyShaheb"><img src="https://avatars.githubusercontent.com/u/61899866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JoyShaheb"><b>Joy Shaheb</b></a><br><sub>&#64;JoyShaheb</sub></td>
 <td align="right"><b>775</b></td>
 <td align="right">29</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><a href="https://github.com/Mahmud0808"><img src="https://avatars.githubusercontent.com/u/29881338?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mahmud0808"><b>DrDisagree</b></a><br><sub>&#64;Mahmud0808</sub></td>
 <td align="right"><b>769</b></td>
 <td align="right">62</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><a href="https://github.com/Alif1642"><img src="https://avatars.githubusercontent.com/u/187965904?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Alif1642"><b>Md. Alif Hossen</b></a><br><sub>&#64;Alif1642</sub></td>
 <td align="right"><b>765</b></td>
 <td align="right">11</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><a href="https://github.com/nayeem-miah"><img src="https://avatars.githubusercontent.com/u/155298917?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nayeem-miah"><b>MD Nayeem Miah</b></a><br><sub>&#64;nayeem-miah</sub></td>
 <td align="right"><b>764</b></td>
 <td align="right">99</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><a href="https://github.com/mdrijoanmaruf"><img src="https://avatars.githubusercontent.com/u/78620963?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdrijoanmaruf"><b>Md Rijoan Maruf</b></a><br><sub>&#64;mdrijoanmaruf</sub></td>
 <td align="right"><b>761</b></td>
 <td align="right">166</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/developernayeemx"><img src="https://avatars.githubusercontent.com/u/199944279?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developernayeemx"><b>Sk Nayeem</b></a><br><sub>&#64;developernayeemx</sub></td>
 <td align="right"><b>761</b></td>
 <td align="right">41</td>
 <td><sub>Satkhira District, Khulna, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/AntsyLich"><img src="https://avatars.githubusercontent.com/u/59261191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AntsyLich"><b>AntsyLich</b></a><br><sub>&#64;AntsyLich</sub></td>
 <td align="right"><b>758</b></td>
 <td align="right">29</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/usj-django-dev"><img src="https://avatars.githubusercontent.com/u/69731170?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/usj-django-dev"><b>Utsho Sadhak Joy</b></a><br><sub>&#64;usj-django-dev</sub></td>
 <td align="right"><b>757</b></td>
 <td align="right">6</td>
 <td><sub>Khulna,Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/hellojihad"><img src="https://avatars.githubusercontent.com/u/198208620?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hellojihad"><b>Jihaad</b></a><br><sub>&#64;hellojihad</sub></td>
 <td align="right"><b>742</b></td>
 <td align="right">1</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><a href="https://github.com/Khairul25556"><img src="https://avatars.githubusercontent.com/u/113556915?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Khairul25556"><b>Md. Khairul Islam</b></a><br><sub>&#64;Khairul25556</sub></td>
 <td align="right"><b>736</b></td>
 <td align="right">54</td>
 <td><sub>Akur Takur Para, Tangail, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><a href="https://github.com/rizonahmed"><img src="https://avatars.githubusercontent.com/u/166310101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizonahmed"><b>Rizon Ahmed</b></a><br><sub>&#64;rizonahmed</sub></td>
 <td align="right"><b>735</b></td>
 <td align="right">42</td>
 <td><sub>Tangail, Dahaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/habibfcn"><img src="https://avatars.githubusercontent.com/u/95172011?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/habibfcn"><b>Habibur Rahman</b></a><br><sub>&#64;habibfcn</sub></td>
 <td align="right"><b>735</b></td>
 <td align="right">29</td>
 <td><sub>dhaka</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/shihabuddin-dev"><img src="https://avatars.githubusercontent.com/u/187245656?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shihabuddin-dev"><b>Shihab Uddin</b></a><br><sub>&#64;shihabuddin-dev</sub></td>
 <td align="right"><b>734</b></td>
 <td align="right">127</td>
 <td><sub>Bogura, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/bimashazaman"><img src="https://avatars.githubusercontent.com/u/81862443?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bimashazaman"><b>Bimasha Zaman</b></a><br><sub>&#64;bimashazaman</sub></td>
 <td align="right"><b>733</b></td>
 <td align="right">211</td>
 <td><sub>Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/Md-Mubin"><img src="https://avatars.githubusercontent.com/u/171478613?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Md-Mubin"><b>Md Mubin</b></a><br><sub>&#64;Md-Mubin</sub></td>
 <td align="right"><b>731</b></td>
 <td align="right">64</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/Tutul-King"><img src="https://avatars.githubusercontent.com/u/106426526?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Tutul-King"><b>Python Programming</b></a><br><sub>&#64;Tutul-King</sub></td>
 <td align="right"><b>723</b></td>
 <td align="right">10</td>
 <td><sub>Narsingdi</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/foyezkafi"><img src="https://avatars.githubusercontent.com/u/236204691?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/foyezkafi"><b>Foyez kafi</b></a><br><sub>&#64;foyezkafi</sub></td>
 <td align="right"><b>722</b></td>
 <td align="right">94</td>
 <td><sub>Uttara-Dhaka, Bangladesh</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/solaimanshadin"><img src="https://avatars.githubusercontent.com/u/37359371?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/solaimanshadin"><b>Md. Solaiman Shadin</b></a><br><sub>&#64;solaimanshadin</sub></td>
 <td align="right"><b>715</b></td>
 <td align="right">158</td>
 <td><sub>Dhaka, Bangladesh</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/ssoad"><img src="https://avatars.githubusercontent.com/u/44132311?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ssoad"><b>Sohanuzzaman Soad</b></a><br><sub>&#64;ssoad</sub></td>
-<td align="right"><b>712</b></td>
-<td align="right">117</td>
-<td><sub>Dhaka,Bangladesh</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,34 +732,34 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Saidee Hasan](https://github.com/saidee-hasan) <sub>&#64;saidee-hasan</sub> | **707** | 160 | <sub>Bangladesh,Gaibandha</sub> |
-| 102 | [Gazi Rifat Ahmed](https://github.com/gazirifatahmed) <sub>&#64;gazirifatahmed</sub> | **701** | 27 | <sub>Bangladesh</sub> |
-| 103 | [REFAT SHAHRIAR](https://github.com/REFAT-156) <sub>&#64;REFAT-156</sub> | **699** | 11 | <sub>Chandpur Bangladesh.</sub> |
-| 104 | [Manjurul Hoque Rumi](https://github.com/manjurulhoque) <sub>&#64;manjurulhoque</sub> | **696** | 214 | <sub>Dhaka, Bangladesh</sub> |
-| 105 | [Mezbaul Abedin Forhan](https://github.com/abedinforhan) <sub>&#64;abedinforhan</sub> | **694** | 81 | <sub>Chittagong</sub> |
-| 106 | [Muktadir Hassan](https://github.com/MuktadirHassan) <sub>&#64;MuktadirHassan</sub> | **693** | 109 | <sub>Bangladesh</sub> |
-| 107 | [Rokibul Hasan Rokib](https://github.com/0xRokib) <sub>&#64;0xRokib</sub> | **686** | 224 | <sub>Dhaka, Bangladesh</sub> |
-| 108 | [MR DARK](https://github.com/JISAN-404) <sub>&#64;JISAN-404</sub> | **683** | 39 | <sub>Bangladesh</sub> |
-| 109 | [Md. Taanveer Islam](https://github.com/Taanveer22) <sub>&#64;Taanveer22</sub> | **681** | 293 | <sub>Bangladesh</sub> |
-| 110 | [MD Shariful Islam Shohag](https://github.com/sharifulcoder) <sub>&#64;sharifulcoder</sub> | **680** | 3 | <sub>Dhaka, Bangladesh</sub> |
-| 111 | [Abdus Sattar](https://github.com/AbdusSattar-70) <sub>&#64;AbdusSattar-70</sub> | **679** | 66 | <sub>Bangladesh</sub> |
-| 112 | [MD. Zihad Islam](https://github.com/md-zihad-coder) <sub>&#64;md-zihad-coder</sub> | **674** | 67 | <sub>Bangladesh</sub> |
-| 113 | [Arafat Rahman](https://github.com/arafat17469) <sub>&#64;arafat17469</sub> | **672** | 19 | <sub>Bogura,Rajshahi, Bangladesh</sub> |
-| 114 | [Mr. NIKI](https://github.com/Niki404-Cyber) <sub>&#64;Niki404-Cyber</sub> | **668** | 16 | <sub>Bangladesh</sub> |
-| 115 | [Siam Bhau](https://github.com/siambhau) <sub>&#64;siambhau</sub> | **665** | 6 | <sub>Dhaka Bangladesh</sub> |
-| 116 | [Mahafuzur Rahaman](https://github.com/mahafuz) <sub>&#64;mahafuz</sub> | **660** | 38 | <sub>Bangladesh</sub> |
-| 117 | [Sk Muzahid](https://github.com/muzahid120) <sub>&#64;muzahid120</sub> | **648** | 32 | <sub>Satkhira,Khulna,Bangladesh</sub> |
-| 118 | [Arik Chakma](https://github.com/arikchakma) <sub>&#64;arikchakma</sub> | **644** | 58 | <sub>Bangladesh</sub> |
-| 119 | [MD AJIM](https://github.com/md-ajim) <sub>&#64;md-ajim</sub> | **638** | 21 | <sub>Barishal Bangladesh</sub> |
-| 120 | [Saddam H](https://github.com/thedevsaddam) <sub>&#64;thedevsaddam</sub> | **634** | 112 | <sub>Bangladesh</sub> |
-| 121 | [Mohammad Emran](https://github.com/phpfour) <sub>&#64;phpfour</sub> | **631** | 96 | <sub>Dhaka, Bangladesh</sub> |
-| 122 | [Mejbah Ahammad](https://github.com/ahammadmejbah) <sub>&#64;ahammadmejbah</sub> | **620** | 27 | <sub>Dhaka, Bangladesh</sub> |
-| 123 | [MD Omar Faruk](https://github.com/devomor) <sub>&#64;devomor</sub> | **617** | 72 | <sub>Dhaka,Bangladesh</sub> |
-| 124 | [Rashed hasan](https://github.com/rashedulhasan-dev) <sub>&#64;rashedulhasan-dev</sub> | **613** | 136 | <sub>Bangladesh</sub> |
-| 125 | [Rahat Khan Pathan](https://github.com/Rahat-Khan-Pathan) <sub>&#64;Rahat-Khan-Pathan</sub> | **612** | 78 | <sub>Bangladesh</sub> |
-| 126 | [BUET CSE NLP Group](https://github.com/csebuetnlp) <sub>&#64;csebuetnlp</sub> | **592** | 14 | <sub>Bangladesh</sub> |
-| 127 | [Munif Tanjim](https://github.com/MunifTanjim) <sub>&#64;MunifTanjim</sub> | **591** | 222 | <sub>Dhaka, Bangladesh</sub> |
-| 128 | [NHTanvir](https://github.com/NHTanvir) <sub>&#64;NHTanvir</sub> | **588** | 211 | <sub>Dhaka, Bangladesh</sub> |
+| 101 | [Sohanuzzaman Soad](https://github.com/ssoad) <sub>&#64;ssoad</sub> | **712** | 117 | <sub>Dhaka,Bangladesh</sub> |
+| 102 | [Saidee Hasan](https://github.com/saidee-hasan) <sub>&#64;saidee-hasan</sub> | **707** | 160 | <sub>Bangladesh,Gaibandha</sub> |
+| 103 | [Gazi Rifat Ahmed](https://github.com/gazirifatahmed) <sub>&#64;gazirifatahmed</sub> | **701** | 27 | <sub>Bangladesh</sub> |
+| 104 | [REFAT SHAHRIAR](https://github.com/REFAT-156) <sub>&#64;REFAT-156</sub> | **699** | 11 | <sub>Chandpur Bangladesh.</sub> |
+| 105 | [Manjurul Hoque Rumi](https://github.com/manjurulhoque) <sub>&#64;manjurulhoque</sub> | **696** | 214 | <sub>Dhaka, Bangladesh</sub> |
+| 106 | [Mezbaul Abedin Forhan](https://github.com/abedinforhan) <sub>&#64;abedinforhan</sub> | **694** | 81 | <sub>Chittagong</sub> |
+| 107 | [Muktadir Hassan](https://github.com/MuktadirHassan) <sub>&#64;MuktadirHassan</sub> | **693** | 109 | <sub>Bangladesh</sub> |
+| 108 | [Rokibul Hasan Rokib](https://github.com/0xRokib) <sub>&#64;0xRokib</sub> | **686** | 224 | <sub>Dhaka, Bangladesh</sub> |
+| 109 | [MR DARK](https://github.com/JISAN-404) <sub>&#64;JISAN-404</sub> | **683** | 39 | <sub>Bangladesh</sub> |
+| 110 | [Md. Taanveer Islam](https://github.com/Taanveer22) <sub>&#64;Taanveer22</sub> | **681** | 293 | <sub>Bangladesh</sub> |
+| 111 | [MD Shariful Islam Shohag](https://github.com/sharifulcoder) <sub>&#64;sharifulcoder</sub> | **680** | 3 | <sub>Dhaka, Bangladesh</sub> |
+| 112 | [Abdus Sattar](https://github.com/AbdusSattar-70) <sub>&#64;AbdusSattar-70</sub> | **679** | 66 | <sub>Bangladesh</sub> |
+| 113 | [MD. Zihad Islam](https://github.com/md-zihad-coder) <sub>&#64;md-zihad-coder</sub> | **674** | 67 | <sub>Bangladesh</sub> |
+| 114 | [Arafat Rahman](https://github.com/arafat17469) <sub>&#64;arafat17469</sub> | **672** | 19 | <sub>Bogura,Rajshahi, Bangladesh</sub> |
+| 115 | [Mr. NIKI](https://github.com/Niki404-Cyber) <sub>&#64;Niki404-Cyber</sub> | **668** | 16 | <sub>Bangladesh</sub> |
+| 116 | [Siam Bhau](https://github.com/siambhau) <sub>&#64;siambhau</sub> | **665** | 6 | <sub>Dhaka Bangladesh</sub> |
+| 117 | [Mahafuzur Rahaman](https://github.com/mahafuz) <sub>&#64;mahafuz</sub> | **660** | 38 | <sub>Bangladesh</sub> |
+| 118 | [Sk Muzahid](https://github.com/muzahid120) <sub>&#64;muzahid120</sub> | **648** | 32 | <sub>Satkhira,Khulna,Bangladesh</sub> |
+| 119 | [Arik Chakma](https://github.com/arikchakma) <sub>&#64;arikchakma</sub> | **644** | 58 | <sub>Bangladesh</sub> |
+| 120 | [MD AJIM](https://github.com/md-ajim) <sub>&#64;md-ajim</sub> | **638** | 21 | <sub>Barishal Bangladesh</sub> |
+| 121 | [Saddam H](https://github.com/thedevsaddam) <sub>&#64;thedevsaddam</sub> | **634** | 112 | <sub>Bangladesh</sub> |
+| 122 | [Mohammad Emran](https://github.com/phpfour) <sub>&#64;phpfour</sub> | **631** | 96 | <sub>Dhaka, Bangladesh</sub> |
+| 123 | [Mejbah Ahammad](https://github.com/ahammadmejbah) <sub>&#64;ahammadmejbah</sub> | **620** | 27 | <sub>Dhaka, Bangladesh</sub> |
+| 124 | [MD Omar Faruk](https://github.com/devomor) <sub>&#64;devomor</sub> | **617** | 72 | <sub>Dhaka,Bangladesh</sub> |
+| 125 | [Rashed hasan](https://github.com/rashedulhasan-dev) <sub>&#64;rashedulhasan-dev</sub> | **613** | 136 | <sub>Bangladesh</sub> |
+| 126 | [Rahat Khan Pathan](https://github.com/Rahat-Khan-Pathan) <sub>&#64;Rahat-Khan-Pathan</sub> | **612** | 78 | <sub>Bangladesh</sub> |
+| 127 | [BUET CSE NLP Group](https://github.com/csebuetnlp) <sub>&#64;csebuetnlp</sub> | **592** | 14 | <sub>Bangladesh</sub> |
+| 128 | [Munif Tanjim](https://github.com/MunifTanjim) <sub>&#64;MunifTanjim</sub> | **591** | 222 | <sub>Dhaka, Bangladesh</sub> |
 | 129 | [Md. Fahim Bin Amin](https://github.com/FahimFBA) <sub>&#64;FahimFBA</sub> | **588** | 205 | <sub>Dhaka, Bangladesh</sub> |
 | 130 | [Salam Sheikh](https://github.com/Dev-SalamSheikh) <sub>&#64;Dev-SalamSheikh</sub> | **585** | 61 | <sub>Bangladesh</sub> |
 | 131 | [Zahidul Islam](https://github.com/thezahidul) <sub>&#64;thezahidul</sub> | **583** | 42 | <sub>Dhaka</sub> |
@@ -1668,16 +1668,16 @@
 | :-- | --: | :-- | :-- |
 | Dhaka | 495 | ████████ | #1 <a href="https://github.com/htr-tech">&#64;htr-tech</a> |
 | Sylhet | 26 | ▍ | #50 <a href="https://github.com/CodewithShahriar">&#64;CodewithShahriar</a> |
-| Chittagong | 23 | ▍ | #105 <a href="https://github.com/abedinforhan">&#64;abedinforhan</a> |
+| Chittagong | 23 | ▍ | #106 <a href="https://github.com/abedinforhan">&#64;abedinforhan</a> |
 | Rajshahi | 19 | ▎ | #146 <a href="https://github.com/Sakib-Haque-Zisan">&#64;Sakib-Haque-Zisan</a> |
 | Khulna | 15 | ▎ | #2 <a href="https://github.com/NazmusSayad">&#64;NazmusSayad</a> |
-| Dhaka Bangladesh | 15 | ▎ | #67 <a href="https://github.com/ryihan">&#64;ryihan</a> |
+| Dhaka Bangladesh | 15 | ▎ | #66 <a href="https://github.com/ryihan">&#64;ryihan</a> |
 | Rangpur | 10 | ▏ | #24 <a href="https://github.com/Ishtiak007">&#64;Ishtiak007</a> |
-| Bogura | 7 | ▏ | #94 <a href="https://github.com/shihabuddin-dev">&#64;shihabuddin-dev</a> |
+| Bogura | 7 | ▏ | #95 <a href="https://github.com/shihabuddin-dev">&#64;shihabuddin-dev</a> |
 | Chattogram | 6 | ▏ | #199 <a href="https://github.com/mahtamun-hoque-fahim">&#64;mahtamun-hoque-fahim</a> |
 | Pabna | 6 | ▏ | #296 <a href="https://github.com/wasi-master">&#64;wasi-master</a> |
 | Feni | 5 | ▏ | #44 <a href="https://github.com/abdulmazidakash">&#64;abdulmazidakash</a> |
-| Tangail | 5 | ▏ | #92 <a href="https://github.com/rizonahmed">&#64;rizonahmed</a> |
+| Tangail | 5 | ▏ | #93 <a href="https://github.com/rizonahmed">&#64;rizonahmed</a> |
 | Mymensingh | 5 | ▏ | #229 <a href="https://github.com/Mohosin999">&#64;Mohosin999</a> |
 | Jashore | 4 | ▏ | #289 <a href="https://github.com/dvlprAlamin">&#64;dvlprAlamin</a> |
 | Barishal | 3 | ▏ | #156 <a href="https://github.com/abdurrahman-webdev">&#64;abdurrahman-webdev</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 89 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 89 followers.
 - **Location discovery:** term 0 of 172 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

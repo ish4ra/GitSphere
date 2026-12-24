@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 848</sub></a> |
+| <a href="../yemen.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/yemen.md">🔥<br><sub>Contributors</sub><br><sub>🟡 853</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1519,18 +1519,18 @@
 | 861 | [Adel Alsumiti](https://github.com/adelalsumiti) <sub>&#64;adelalsumiti</sub> | **3** | 8 | <sub>Yemen Aden</sub> |
 | 862 | [Hussam Ahmed Muhammed Alwan](https://github.com/hussam461) <sub>&#64;hussam461</sub> | **3** | 8 | <sub>Yemen-taiz</sub> |
 | 863 | [moham2ed atef](https://github.com/moham2edatef) <sub>&#64;moham2edatef</sub> | **3** | 8 | <sub>Yemen</sub> |
-| 864 | [Sarah Alafif](https://github.com/SarahAlafif) <sub>&#64;SarahAlafif</sub> | **3** | 8 | <sub>Sanaa Yemen</sub> |
-| 865 | [Abdulhadi Al-Ahdal](https://github.com/AbdulhadiAlahdal) <sub>&#64;AbdulhadiAlahdal</sub> | **3** | 7 | <sub>Sana&#39;a</sub> |
-| 866 | [Adulrahman Khalid](https://github.com/Abdulrahman-khalid97) <sub>&#64;Abdulrahman-khalid97</sub> | **3** | 7 | <sub>Yemen</sub> |
-| 867 | [Idris Mohammed Saleh Sharafuddin](https://github.com/adreysgyde-glitch) <sub>&#64;adreysgyde-glitch</sub> | **3** | 7 | <sub>Al Mahwit, Yemen 🇾🇪</sub> |
-| 868 | [Ammar Bawazir](https://github.com/AmmarBawazirTech) <sub>&#64;AmmarBawazirTech</sub> | **3** | 7 | <sub>Yemen</sub> |
-| 869 | [Hamza Abdullah](https://github.com/athamzaabdullah) <sub>&#64;athamzaabdullah</sub> | **3** | 7 | <sub>Yemen</sub> |
-| 870 | [ENG Mohammed Al&#95;Aidrous](https://github.com/Eng-Mohammed-AL-aidrous) <sub>&#64;Eng-Mohammed-AL-aidrous</sub> | **3** | 7 | <sub>Yemen</sub> |
-| 871 | [Hussein Al-Dahbali](https://github.com/Hussein-Al-dahbali) <sub>&#64;Hussein-Al-dahbali</sub> | **3** | 7 | <sub>Yemen</sub> |
-| 872 | [Rawad Raool](https://github.com/i1zco) <sub>&#64;i1zco</sub> | **3** | 7 | <sub>Yemen - Aden</sub> |
-| 873 | [khadijah.alhnahy](https://github.com/Khadijah-hassan) <sub>&#64;Khadijah-hassan</sub> | **3** | 7 | <sub>Sana&#39;a Yemen</sub> |
-| 874 | [Ragheb Zaher](https://github.com/Ragheb-Mohammed-Zaher) <sub>&#64;Ragheb-Mohammed-Zaher</sub> | **3** | 7 | <sub>Sanaa, Yemen</sub> |
-| 875 | [Raad Fahd Abdo Qaid Al-Selwi](https://github.com/rdalselwi) <sub>&#64;rdalselwi</sub> | **3** | 7 | <sub>Sana&#39;a, Yemen</sub> |
+| 864 | [Raad Fahd Abdo Qaid Al-Selwi](https://github.com/rdalselwi) <sub>&#64;rdalselwi</sub> | **3** | 8 | <sub>Sana&#39;a, Yemen</sub> |
+| 865 | [Sarah Alafif](https://github.com/SarahAlafif) <sub>&#64;SarahAlafif</sub> | **3** | 8 | <sub>Sanaa Yemen</sub> |
+| 866 | [Abdulhadi Al-Ahdal](https://github.com/AbdulhadiAlahdal) <sub>&#64;AbdulhadiAlahdal</sub> | **3** | 7 | <sub>Sana&#39;a</sub> |
+| 867 | [Adulrahman Khalid](https://github.com/Abdulrahman-khalid97) <sub>&#64;Abdulrahman-khalid97</sub> | **3** | 7 | <sub>Yemen</sub> |
+| 868 | [Idris Mohammed Saleh Sharafuddin](https://github.com/adreysgyde-glitch) <sub>&#64;adreysgyde-glitch</sub> | **3** | 7 | <sub>Al Mahwit, Yemen 🇾🇪</sub> |
+| 869 | [Ammar Bawazir](https://github.com/AmmarBawazirTech) <sub>&#64;AmmarBawazirTech</sub> | **3** | 7 | <sub>Yemen</sub> |
+| 870 | [Hamza Abdullah](https://github.com/athamzaabdullah) <sub>&#64;athamzaabdullah</sub> | **3** | 7 | <sub>Yemen</sub> |
+| 871 | [ENG Mohammed Al&#95;Aidrous](https://github.com/Eng-Mohammed-AL-aidrous) <sub>&#64;Eng-Mohammed-AL-aidrous</sub> | **3** | 7 | <sub>Yemen</sub> |
+| 872 | [Hussein Al-Dahbali](https://github.com/Hussein-Al-dahbali) <sub>&#64;Hussein-Al-dahbali</sub> | **3** | 7 | <sub>Yemen</sub> |
+| 873 | [Rawad Raool](https://github.com/i1zco) <sub>&#64;i1zco</sub> | **3** | 7 | <sub>Yemen - Aden</sub> |
+| 874 | [khadijah.alhnahy](https://github.com/Khadijah-hassan) <sub>&#64;Khadijah-hassan</sub> | **3** | 7 | <sub>Sana&#39;a Yemen</sub> |
+| 875 | [Ragheb Zaher](https://github.com/Ragheb-Mohammed-Zaher) <sub>&#64;Ragheb-Mohammed-Zaher</sub> | **3** | 7 | <sub>Sanaa, Yemen</sub> |
 | 876 | [Saleh Alabbadi](https://github.com/SalehAlabbadi) <sub>&#64;SalehAlabbadi</sub> | **3** | 7 | <sub>Aden</sub> |
 | 877 | [Taher Ahmad](https://github.com/taherahmadDev) <sub>&#64;taherahmadDev</sub> | **3** | 7 | <sub>Yemen, Tarim</sub> |
 | 878 | [Abdulaziz K. A. Hatem, B.Eng.](https://github.com/Abdulaziz-kh-Hatem) <sub>&#64;Abdulaziz-kh-Hatem</sub> | **3** | 6 | <sub>Aden, Yemen</sub> |

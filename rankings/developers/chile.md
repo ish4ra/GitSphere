@@ -46,8 +46,8 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Blandskron"><img src="https://avatars.githubusercontent.com/u/93203724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blandskron"><b>Bastian Landskron</b></a><br><sub>&#64;Blandskron</sub></td>
-<td align="right"><b>1,182</b></td>
-<td align="right">18</td>
+<td align="right"><b>1,198</b></td>
+<td align="right">22</td>
 <td><sub>Santiago Chile</sub></td>
 </tr>
 <tr>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/maria-rcks"><img src="https://avatars.githubusercontent.com/u/254055478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maria-rcks"><b>maria</b></a><br><sub>&#64;maria-rcks</sub></td>
-<td align="right"><b>922</b></td>
-<td align="right">31</td>
+<td align="right"><b>934</b></td>
+<td align="right">50</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>

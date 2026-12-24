@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 916</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 921</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/eldarlrd"><img src="https://avatars.githubusercontent.com/u/95304986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/eldarlrd"><b>Eldar Paşazadə</b></a><br><sub>&#64;eldarlrd</sub></td>
-<td align="right"><b>1,195</b></td>
+<td align="right"><b>1,196</b></td>
 <td align="right">25</td>
 <td><sub>Baku, Azerbaijan</sub></td>
 </tr>
@@ -802,13 +802,13 @@
 | 168 | [Rafael Salimov](https://github.com/thesaintraphael) <sub>&#64;thesaintraphael</sub> | **57** | 83 | <sub>Baku, Azerbaijan</sub> |
 | 169 | [Tural Novruzov](https://github.com/tural777) <sub>&#64;tural777</sub> | **57** | 38 | <sub>Baku Azerbaijan</sub> |
 | 170 | [Subhan Gadirli](https://github.com/subhangadirli) <sub>&#64;subhangadirli</sub> | **57** | 36 | <sub>Sumgayit, Azerbaijan</sub> |
-| 171 | [Rasul Osmanbayli](https://github.com/RasulOs) <sub>&#64;RasulOs</sub> | **57** | 0 | <sub>Baku</sub> |
-| 172 | [Javid Aliyev](https://github.com/cavid-aliyev) <sub>&#64;cavid-aliyev</sub> | **56** | 46 | <sub>Baku Azerbaijan</sub> |
-| 173 | [Telman H.](https://github.com/telmanhaji) <sub>&#64;telmanhaji</sub> | **56** | 12 | <sub>Baku, Azerbaijan</sub> |
-| 174 | [Jahana Sultan](https://github.com/JahanaSultan) <sub>&#64;JahanaSultan</sub> | **55** | 59 | <sub>Baku, Azerbaijan</sub> |
-| 175 | [Swenzy](https://github.com/Swenzyim) <sub>&#64;Swenzyim</sub> | **55** | 21 | <sub>Azerbaijan</sub> |
-| 176 | [Abdulaziz Karimli](https://github.com/Abdulaziz930) <sub>&#64;Abdulaziz930</sub> | **55** | 12 | <sub>Baku, Azerbaijan</sub> |
-| 177 | [Könül](https://github.com/konulguliyeva) <sub>&#64;konulguliyeva</sub> | **55** | 0 | <sub>Baku, Azerbaijan</sub> |
+| 171 | [Javid Aliyev](https://github.com/cavid-aliyev) <sub>&#64;cavid-aliyev</sub> | **56** | 46 | <sub>Baku Azerbaijan</sub> |
+| 172 | [Telman H.](https://github.com/telmanhaji) <sub>&#64;telmanhaji</sub> | **56** | 12 | <sub>Baku, Azerbaijan</sub> |
+| 173 | [Jahana Sultan](https://github.com/JahanaSultan) <sub>&#64;JahanaSultan</sub> | **55** | 59 | <sub>Baku, Azerbaijan</sub> |
+| 174 | [Swenzy](https://github.com/Swenzyim) <sub>&#64;Swenzyim</sub> | **55** | 21 | <sub>Azerbaijan</sub> |
+| 175 | [Abdulaziz Karimli](https://github.com/Abdulaziz930) <sub>&#64;Abdulaziz930</sub> | **55** | 12 | <sub>Baku, Azerbaijan</sub> |
+| 176 | [Könül](https://github.com/konulguliyeva) <sub>&#64;konulguliyeva</sub> | **55** | 0 | <sub>Baku, Azerbaijan</sub> |
+| 177 | [Rasul Osmanbayli](https://github.com/RasulOs) <sub>&#64;RasulOs</sub> | **55** | 0 | <sub>Baku</sub> |
 | 178 | [Karam K. Afandi](https://github.com/karamlyy) <sub>&#64;karamlyy</sub> | **54** | 102 | <sub>Azerbaijan</sub> |
 | 179 | [Ləman Miriyeva](https://github.com/lemanmiriyeva) <sub>&#64;lemanmiriyeva</sub> | **54** | 56 | <sub>Baku,Azerbaijan</sub> |
 | 180 | [Aphar Magaramova](https://github.com/aaphar) <sub>&#64;aaphar</sub> | **54** | 26 | <sub>Azerbaijan, Baku</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,102 attributed developers are tracked; the cutoff is 13 followers.
+- Organizations are excluded. 2,096 attributed developers are tracked; the cutoff is 13 followers.
 - **Location discovery:** term 54 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

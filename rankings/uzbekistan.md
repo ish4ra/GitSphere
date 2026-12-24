@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 876</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/uzbekistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 879</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -479,17 +479,17 @@
 </tr>
 <tr>
 <td align="right">66</td>
+<td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
+<td align="right"><b>136</b></td>
+<td align="right">7</td>
+<td>Swift</td>
+</tr>
+<tr>
+<td align="right">67</td>
 <td><img src="https://github.com/nickisnotgaara.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nickisnotgaara/ozon-parser"><b>nickisnotgaara/ozon-parser</b></a><br><sub>Ozon Parser - мощный инструмент для парсинга товаров с Ozon.ru. Извлекает данные о товарах, ценах и продавцах через API…</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">25</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">67</td>
-<td><img src="https://github.com/khan-umirzakoff.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/khan-umirzakoff/Mole-GUI"><b>khan-umirzakoff/Mole-GUI</b></a><br><sub>Free, open-source Mac cleaner: a native SwiftUI app for Mole. Clean caches, uninstall apps and their leftovers, map you…</sub></td>
-<td align="right"><b>135</b></td>
-<td align="right">7</td>
-<td>Swift</td>
 </tr>
 <tr>
 <td align="right">68</td>
@@ -752,7 +752,7 @@
 | PLpgSQL | 1 | ▎ | 185 | #43 <a href="https://github.com/selectel/sql-battleships">selectel/sql-battleships</a> |
 | Jupyter Notebook | 1 | ▎ | 169 | #48 <a href="https://github.com/bexgboost/tricking-data-science">bexgboost/tricking-data-science</a> |
 | MDX | 1 | ▎ | 142 | #63 <a href="https://github.com/ismoilovdevml/devops-journey">ismoilovdevml/devops-journey</a> |
-| Swift | 1 | ▎ | 135 | #67 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
+| Swift | 1 | ▎ | 136 | #66 <a href="https://github.com/khan-umirzakoff/Mole-GUI">khan-umirzakoff/Mole-GUI</a> |
 | Erlang | 1 | ▎ | 130 | #70 <a href="https://github.com/selectel/yawndb">selectel/yawndb</a> |
 | HTML | 1 | ▎ | 129 | #71 <a href="https://github.com/aislam23/links">aislam23/links</a> |
 | Objective-C | 1 | ▎ | 118 | #74 <a href="https://github.com/Shamsiddin/SHMultipleSelect">Shamsiddin/SHMultipleSelect</a> |

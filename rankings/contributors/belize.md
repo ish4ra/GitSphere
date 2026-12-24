@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/belize.md">👥<br><sub>Developers</sub><br><sub>🟢 373</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 130</sub> |
+| <a href="../belize.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/belize.md">👥<br><sub>Developers</sub><br><sub>🟢 373</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 129</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>130</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>129</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BZ.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–130
+### Ranks 101–129
 
 <details>
-<summary><b>Ranks 101–130</b></summary>
+<summary><b>Ranks 101–129</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -952,18 +952,17 @@
 | 116 | [Girvan Sanchez](https://github.com/girvansanchez05-sketch) <sub>&#64;girvansanchez05-sketch</sub> | **1** | 0 | 0 | 0 | 0 |
 | 117 | [Jadah Castillo](https://github.com/jcastillo-crncy) <sub>&#64;jcastillo-crncy</sub> | **1** | 0 | 0 | 0 | 0 |
 | 118 | [Jermy Maldonado](https://github.com/Jermy-mal) <sub>&#64;Jermy-mal</sub> | **1** | 0 | 0 | 0 | 0 |
-| 119 | [Lotus Onpoint IT](https://github.com/lotusonpointit) <sub>&#64;lotusonpointit</sub> | **1** | 0 | 0 | 0 | 0 |
-| 120 | [Manolo Lizarraga](https://github.com/ManoloBelize) <sub>&#64;ManoloBelize</sub> | **1** | 0 | 0 | 0 | 0 |
-| 121 | [Michael Bardalez](https://github.com/MichaelBardalez) <sub>&#64;MichaelBardalez</sub> | **1** | 0 | 0 | 0 | 0 |
-| 122 | [MXavier1001](https://github.com/MXavier1001) <sub>&#64;MXavier1001</sub> | **1** | 0 | 0 | 0 | 0 |
-| 123 | [Niri Centeno](https://github.com/niri-tech) <sub>&#64;niri-tech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 124 | [Reef Haven Belize](https://github.com/reefhavenbelize) <sub>&#64;reefhavenbelize</sub> | **1** | 0 | 0 | 0 | 0 |
-| 125 | [Rolando Santos](https://github.com/rsantosbze) <sub>&#64;rsantosbze</sub> | **1** | 0 | 0 | 0 | 0 |
-| 126 | [Andrew](https://github.com/Sound935) <sub>&#64;Sound935</sub> | **1** | 0 | 0 | 0 | 0 |
-| 127 | [Spartans](https://github.com/SpartansBetting) <sub>&#64;SpartansBetting</sub> | **1** | 0 | 0 | 0 | 1 |
-| 128 | [Sunogard](https://github.com/sunogard) <sub>&#64;sunogard</sub> | **1** | 0 | 0 | 0 | 0 |
-| 129 | [UCore Technologies](https://github.com/UCore-Technologies) <sub>&#64;UCore-Technologies</sub> | **1** | 0 | 0 | 0 | 0 |
-| 130 | [Cashe Digital](https://github.com/worlpromo-jpg) <sub>&#64;worlpromo-jpg</sub> | **1** | 0 | 0 | 0 | 0 |
+| 119 | [Manolo Lizarraga](https://github.com/ManoloBelize) <sub>&#64;ManoloBelize</sub> | **1** | 0 | 0 | 0 | 0 |
+| 120 | [Michael Bardalez](https://github.com/MichaelBardalez) <sub>&#64;MichaelBardalez</sub> | **1** | 0 | 0 | 0 | 0 |
+| 121 | [MXavier1001](https://github.com/MXavier1001) <sub>&#64;MXavier1001</sub> | **1** | 0 | 0 | 0 | 0 |
+| 122 | [Niri Centeno](https://github.com/niri-tech) <sub>&#64;niri-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 123 | [Reef Haven Belize](https://github.com/reefhavenbelize) <sub>&#64;reefhavenbelize</sub> | **1** | 0 | 0 | 0 | 0 |
+| 124 | [Rolando Santos](https://github.com/rsantosbze) <sub>&#64;rsantosbze</sub> | **1** | 0 | 0 | 0 | 0 |
+| 125 | [Andrew](https://github.com/Sound935) <sub>&#64;Sound935</sub> | **1** | 0 | 0 | 0 | 0 |
+| 126 | [Spartans](https://github.com/SpartansBetting) <sub>&#64;SpartansBetting</sub> | **1** | 0 | 0 | 0 | 1 |
+| 127 | [Sunogard](https://github.com/sunogard) <sub>&#64;sunogard</sub> | **1** | 0 | 0 | 0 | 0 |
+| 128 | [UCore Technologies](https://github.com/UCore-Technologies) <sub>&#64;UCore-Technologies</sub> | **1** | 0 | 0 | 0 | 0 |
+| 129 | [Cashe Digital](https://github.com/worlpromo-jpg) <sub>&#64;worlpromo-jpg</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

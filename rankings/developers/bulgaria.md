@@ -675,24 +675,24 @@
 </tr>
 <tr>
 <td align="right">94</td>
+<td><a href="https://github.com/uixmat"><img src="https://avatars.githubusercontent.com/u/4294822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uixmat"><b>Matt</b></a><br><sub>&#64;uixmat</sub></td>
+<td align="right"><b>187</b></td>
+<td align="right">56</td>
+<td><sub>Bulgaria</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
 <td><a href="https://github.com/cuklev"><img src="https://avatars.githubusercontent.com/u/6568163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cuklev"><b>Kristiyan Tsaklev</b></a><br><sub>&#64;cuklev</sub></td>
 <td align="right"><b>187</b></td>
 <td align="right">48</td>
 <td><sub>Sofia, Bulgaria</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/robbdimitrov"><img src="https://avatars.githubusercontent.com/u/488891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/robbdimitrov"><b>Robert Dimitrov</b></a><br><sub>&#64;robbdimitrov</sub></td>
 <td align="right"><b>186</b></td>
 <td align="right">10</td>
 <td><sub>Sofia, Bulgaria</sub></td>
-</tr>
-<tr>
-<td align="right">96</td>
-<td><a href="https://github.com/uixmat"><img src="https://avatars.githubusercontent.com/u/4294822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/uixmat"><b>Matt</b></a><br><sub>&#64;uixmat</sub></td>
-<td align="right"><b>185</b></td>
-<td align="right">56</td>
-<td><sub>Bulgaria</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>

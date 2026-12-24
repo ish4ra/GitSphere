@@ -34,7 +34,7 @@
   {"rank":25,"id":"MDQ6VXNlcjYyNTIzODg2","login":"ElGranV","name":"Chaps","url":"https://github.com/ElGranV","avatarUrl":"https://avatars.githubusercontent.com/u/62523886?s=80&v=4","followers":5,"publicRepos":14,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":26,"id":"MDQ6VXNlcjEyNjA1NTE=","login":"floptwo","name":"Manu Louisor","url":"https://github.com/floptwo","avatarUrl":"https://avatars.githubusercontent.com/u/1260551?s=80&v=4","followers":5,"publicRepos":10,"location":"Petit-Bourg, Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":27,"id":"U_kgDOCPO0IQ","login":"SuperNours7","name":"Naïgel","url":"https://github.com/SuperNours7","avatarUrl":"https://avatars.githubusercontent.com/u/150189089?s=80&v=4","followers":5,"publicRepos":9,"location":"Les Abymes, Pointe-à-Pitre","attribution":{"confidence":"high","evidence":"place-with-subdivision"},"verifiedOn":"2026-12-21"},
-  {"rank":28,"id":"MDQ6VXNlcjEzMDEzMw==","login":"Rakoun","name":"Régis GEROMEGNACE","url":"https://github.com/Rakoun","avatarUrl":"https://avatars.githubusercontent.com/u/130133?s=80&v=4","followers":5,"publicRepos":6,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
+  {"rank":28,"id":"MDQ6VXNlcjEzMDEzMw==","login":"Rakoun","name":"Régis GEROMEGNACE","url":"https://github.com/Rakoun","avatarUrl":"https://avatars.githubusercontent.com/u/130133?s=80&v=4","followers":5,"publicRepos":6,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":29,"id":"MDQ6VXNlcjE0MjUzMTUy","login":"rgeromegnace","name":"Régis GEROMEGNACE","url":"https://github.com/rgeromegnace","avatarUrl":"https://avatars.githubusercontent.com/u/14253152?s=80&v=4","followers":4,"publicRepos":45,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":30,"id":"MDQ6VXNlcjc0Mjc3OTY=","login":"teddy-dubal","name":"Teddy","url":"https://github.com/teddy-dubal","avatarUrl":"https://avatars.githubusercontent.com/u/7427796?s=80&v=4","followers":4,"publicRepos":34,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":31,"id":"MDQ6VXNlcjY2MzkxMDY1","login":"lsl3468a","name":"Ludivine Lsr","url":"https://github.com/lsl3468a","avatarUrl":"https://avatars.githubusercontent.com/u/66391065?s=80&v=4","followers":4,"publicRepos":12,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -281,8 +281,8 @@
   {"rank":272,"id":"U_kgDOBv-yzw","login":"Wilel0","name":"Wilfrid DUNTER","url":"https://github.com/Wilel0","avatarUrl":"https://avatars.githubusercontent.com/u/117420751?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":273,"id":"MDQ6VXNlcjY0MzI4ODk0","login":"zandoligwada","name":null,"url":"https://github.com/zandoligwada","avatarUrl":"https://avatars.githubusercontent.com/u/64328894?s=80&v=4","followers":0,"publicRepos":0,"location":"Guadeloupe","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "36a7bec003fe709e",
-"updatedAt": "2026-12-24T18:24:38.512Z",
+"contentHash": "e160ff8cb24e5db1",
+"updatedAt": "2026-12-24T19:05:59.511Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-24T18:24:38.512Z"
+"generatedAt": "2026-12-24T19:05:59.511Z"
 }

@@ -5,7 +5,7 @@
 "country": {"code":"NF","name":"Norfolk Island","slug":"norfolk-island"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":23,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":19,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":23,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":19,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOHE0bWQ","name":"Helltaker-PSP","nameWithOwner":"FoxerMoxer/Helltaker-PSP","url":"https://github.com/FoxerMoxer/Helltaker-PSP","description":"A port of Helltaker to the PSP written in C++","stars":5,"forks":2,"primaryLanguage":"C++","license":null,"createdAt":"2022-03-28T02:15:14Z","pushedAt":"2022-09-23T17:45:14Z","archived":false,"owner":{"login":"FoxerMoxer","name":"FoxerMoxer","type":"User","url":"https://github.com/FoxerMoxer","location":"Norfolk Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkyNjAzMTgxNzE=","name":"liblogger","nameWithOwner":"MoreChickenDelivered/liblogger","url":"https://github.com/MoreChickenDelivered/liblogger","description":"C++20 async lock free logger; JSONPatch snapshot differ; Slack messaging","stars":3,"forks":1,"primaryLanguage":"C++","license":null,"createdAt":"2020-04-30T21:03:39Z","pushedAt":"2024-12-11T03:33:53Z","archived":false,"owner":{"login":"MoreChickenDelivered","name":"MoreChickenDelivered","type":"Organization","url":"https://github.com/MoreChickenDelivered","location":"Norfolk Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-20"},
@@ -31,8 +31,8 @@
   {"rank":22,"id":"R_kgDOK7QS4A","name":"snabbt.js","nameWithOwner":"Specularpota/snabbt.js","url":"https://github.com/Specularpota/snabbt.js","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-12-18T20:51:55Z","pushedAt":"2023-12-18T20:51:55Z","archived":false,"owner":{"login":"Specularpota","name":"Specularpota","type":"User","url":"https://github.com/Specularpota","location":"Norfolk Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-24"},
   {"rank":23,"id":"R_kgDOK7QTew","name":"vim","nameWithOwner":"Specularpota/vim","url":"https://github.com/Specularpota/vim","description":null,"stars":0,"forks":0,"primaryLanguage":null,"license":null,"createdAt":"2023-12-18T20:52:28Z","pushedAt":"2023-12-18T20:52:28Z","archived":false,"owner":{"login":"Specularpota","name":"Specularpota","type":"User","url":"https://github.com/Specularpota","location":"Norfolk Island","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "7005f440234572e1",
-"updatedAt": "2026-12-24T17:06:45.114Z",
+"contentHash": "5e0c089468f45223",
+"updatedAt": "2026-12-24T19:05:59.511Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-24T17:06:45.114Z"
+"generatedAt": "2026-12-24T19:05:59.511Z"
 }

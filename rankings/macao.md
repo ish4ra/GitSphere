@@ -311,16 +311,16 @@
 </tr>
 <tr>
 <td align="right">42</td>
-<td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/IROS2025-Paper-List"><b>DoongLi/IROS2025-Paper-List</b></a><br><sub>IROS 2025 Paper List</sub></td>
+<td><img src="https://github.com/rebeccaeexu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebeccaeexu/Awesome-Demoireing"><b>rebeccaeexu/Awesome-Demoireing</b></a><br><sub>A collection of image &amp; video demoireing papers.</sub></td>
 <td align="right"><b>89</b></td>
-<td align="right">4</td>
+<td align="right">9</td>
 <td>—</td>
 </tr>
 <tr>
 <td align="right">43</td>
-<td><img src="https://github.com/rebeccaeexu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/rebeccaeexu/Awesome-Demoireing"><b>rebeccaeexu/Awesome-Demoireing</b></a><br><sub>A collection of image &amp; video demoireing papers.</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">9</td>
+<td><img src="https://github.com/DoongLi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DoongLi/IROS2025-Paper-List"><b>DoongLi/IROS2025-Paper-List</b></a><br><sub>IROS 2025 Paper List</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">4</td>
 <td>—</td>
 </tr>
 <tr>

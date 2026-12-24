@@ -6,9 +6,9 @@
 "terms": {"count":69,"fingerprint":"69:ba016c6e"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Nepal","kind":"users","queue":[{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:33Z"],"cursor":"Y3Vyc29yOjI1MA==","page":6,"retrieved":250,"attempts":0},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:06.549Z","stats":{"splits":41,"leaves":40,"pages":277}},
+"active": {"term":"Nepal","kind":"users","queue":[{"metric":[0,0],"created":["2024-07-02T18:56:59Z","2026-11-24T01:05:06Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2022-02-09T12:48:51Z","2024-07-02T18:56:58Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2017-04-28T00:32:34Z","2022-02-09T12:48:50Z"],"cursor":null,"page":1},{"metric":[0,0],"created":["2007-10-01T00:00:00Z","2017-04-28T00:32:33Z"],"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-24T01:05:06.549Z","stats":{"splits":44,"leaves":41,"pages":280}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":318,"pages":277,"accounts":12466},
+"stats": {"requests":324,"pages":280,"accounts":12568},
 "updatedAt": "2026-11-24T01:05:06.549Z"
 }
