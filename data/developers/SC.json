@@ -132,7 +132,7 @@
   {"rank":123,"id":"U_kgDOEzQxjA","login":"InterraMedia","name":"Interra","url":"https://github.com/InterraMedia","avatarUrl":"https://avatars.githubusercontent.com/u/322187660?s=80&v=4","followers":0,"publicRepos":1,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
   {"rank":124,"id":"MDQ6VXNlcjc1NTQ3MDI4","login":"IsiraUthpala","name":"Isira Uthpala","url":"https://github.com/IsiraUthpala","avatarUrl":"https://avatars.githubusercontent.com/u/75547028?s=80&v=4","followers":0,"publicRepos":1,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":125,"id":"MDQ6VXNlcjExNjUxMjUy","login":"jfrose","name":"Jean-Francois Rose","url":"https://github.com/jfrose","avatarUrl":"https://avatars.githubusercontent.com/u/11651252?s=80&v=4","followers":0,"publicRepos":1,"location":"SEYCHELLES","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
-  {"rank":126,"id":"MDQ6VXNlcjMzNjk4Mjc5","login":"libertylance","name":null,"url":"https://github.com/libertylance","avatarUrl":"https://avatars.githubusercontent.com/u/33698279?s=80&v=4","followers":0,"publicRepos":1,"location":"Victoria, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-23"},
+  {"rank":126,"id":"MDQ6VXNlcjMzNjk4Mjc5","login":"libertylance","name":null,"url":"https://github.com/libertylance","avatarUrl":"https://avatars.githubusercontent.com/u/33698279?s=80&v=4","followers":0,"publicRepos":1,"location":"Victoria, Seychelles","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":127,"id":"MDQ6VXNlcjU2Mjg1NDI4","login":"liehuoliaoyuan1997","name":"云海隧道","url":"https://github.com/liehuoliaoyuan1997","avatarUrl":"https://avatars.githubusercontent.com/u/56285428?s=80&v=4","followers":0,"publicRepos":1,"location":"Republic of Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":128,"id":"U_kgDODgaiQg","login":"maryamhenrie-byte","name":"Maryam Henrie🌺","url":"https://github.com/maryamhenrie-byte","avatarUrl":"https://avatars.githubusercontent.com/u/235315778?s=80&v=4","followers":0,"publicRepos":1,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":129,"id":"MDQ6VXNlcjg1NzI1Nzc0","login":"moneta-tech","name":"Moneta Tech","url":"https://github.com/moneta-tech","avatarUrl":"https://avatars.githubusercontent.com/u/85725774?s=80&v=4","followers":0,"publicRepos":1,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
@@ -203,8 +203,8 @@
   {"rank":194,"id":"MDQ6VXNlcjMzMzQwODMx","login":"unitynet","name":"Unity Networks","url":"https://github.com/unitynet","avatarUrl":"https://avatars.githubusercontent.com/u/33340831?s=80&v=4","followers":0,"publicRepos":0,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-22"},
   {"rank":195,"id":"U_kgDODOdCDQ","login":"ZroSpcter","name":"Dwayne Delorie","url":"https://github.com/ZroSpcter","avatarUrl":"https://avatars.githubusercontent.com/u/216482317?s=80&v=4","followers":0,"publicRepos":0,"location":"Seychelles","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "49740573661d2c35",
-"updatedAt": "2026-12-24T19:43:04.781Z",
+"contentHash": "f59059087e8c63c8",
+"updatedAt": "2026-12-24T20:24:27.301Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-24T19:43:04.781Z"
+"generatedAt": "2026-12-24T20:24:27.301Z"
 }

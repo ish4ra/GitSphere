@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 930</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 937</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -941,14 +941,14 @@
 | 299 | [Zig Mandel](https://github.com/zmandel) <sub>&#64;zmandel</sub> | **40** | 17 | <sub>Peru</sub> |
 | 300 | [Gabriel Ojitos Landa](https://github.com/ojitoslanda) <sub>&#64;ojitoslanda</sub> | **40** | 12 | <sub>Peru</sub> |
 | 301 | [Javier Ayala Rojas](https://github.com/javierayalar) <sub>&#64;javierayalar</sub> | **40** | 10 | <sub>Lima, Peru</sub> |
-| 302 | [Marwin Steiner](https://github.com/marwinsteiner) <sub>&#64;marwinsteiner</sub> | **39** | 82 | <sub>The deepest, darkest Peru</sub> |
-| 303 | [Jhon Roly](https://github.com/jhonrolyol) <sub>&#64;jhonrolyol</sub> | **39** | 65 | <sub>Ayacucho, Peru</sub> |
-| 304 | [Peter Montalvo Garcia](https://github.com/PeterTXS09) <sub>&#64;PeterTXS09</sub> | **39** | 60 | <sub>Peru</sub> |
-| 305 | [&lt;yuslinan.dev&gt;](https://github.com/yuslinandev) <sub>&#64;yuslinandev</sub> | **39** | 50 | <sub>Peru</sub> |
-| 306 | [Rafael Guevara Aller](https://github.com/DeveloperRafael1996) <sub>&#64;DeveloperRafael1996</sub> | **39** | 30 | <sub>Peru</sub> |
-| 307 | [Josué Durand Pebe](https://github.com/JosueDurand96) <sub>&#64;JosueDurand96</sub> | **38** | 135 | <sub>Peru Lima</sub> |
-| 308 | [Maribel Maza](https://github.com/mysticBel) <sub>&#64;mysticBel</sub> | **38** | 126 | <sub>Lima, Peru</sub> |
-| 309 | [Edwin HC](https://github.com/edwinrhc) <sub>&#64;edwinrhc</sub> | **38** | 90 | <sub>Lima,Peru</sub> |
+| 302 | [Jhon Roly](https://github.com/jhonrolyol) <sub>&#64;jhonrolyol</sub> | **39** | 65 | <sub>Ayacucho, Peru</sub> |
+| 303 | [Peter Montalvo Garcia](https://github.com/PeterTXS09) <sub>&#64;PeterTXS09</sub> | **39** | 60 | <sub>Peru</sub> |
+| 304 | [&lt;yuslinan.dev&gt;](https://github.com/yuslinandev) <sub>&#64;yuslinandev</sub> | **39** | 50 | <sub>Peru</sub> |
+| 305 | [Rafael Guevara Aller](https://github.com/DeveloperRafael1996) <sub>&#64;DeveloperRafael1996</sub> | **39** | 30 | <sub>Peru</sub> |
+| 306 | [Josué Durand Pebe](https://github.com/JosueDurand96) <sub>&#64;JosueDurand96</sub> | **38** | 135 | <sub>Peru Lima</sub> |
+| 307 | [Maribel Maza](https://github.com/mysticBel) <sub>&#64;mysticBel</sub> | **38** | 126 | <sub>Lima, Peru</sub> |
+| 308 | [Edwin HC](https://github.com/edwinrhc) <sub>&#64;edwinrhc</sub> | **38** | 90 | <sub>Lima,Peru</sub> |
+| 309 | [Marwin Steiner](https://github.com/marwinsteiner) <sub>&#64;marwinsteiner</sub> | **38** | 82 | <sub>The deepest, darkest Peru</sub> |
 | 310 | [rcrd](https://github.com/rqbazan) <sub>&#64;rqbazan</sub> | **38** | 78 | <sub>Peru</sub> |
 | 311 | [Kevin Quispe Aquise](https://github.com/Kevincarlosqa) <sub>&#64;Kevincarlosqa</sub> | **38** | 62 | <sub>Arequipa - Peru</sub> |
 | 312 | [hebert villafuerte](https://github.com/hebertdev) <sub>&#64;hebertdev</sub> | **38** | 57 | <sub>Arequipa - Peru</sub> |

@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>138</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;17k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BB.json">JSON</a>
 
 </div>
 
@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td align="right">8</td>
-<td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley · 540 followers</sub></td>
+<td><a href="https://github.com/daley-mottley"><img src="https://avatars.githubusercontent.com/u/30247770?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daley-mottley"><b>Daley Mottley</b></a><br><sub>&#64;daley-mottley · 541 followers</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">137</td>
 <td align="right">41</td>

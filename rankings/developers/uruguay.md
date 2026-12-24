@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
+| <a href="../uruguay.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uruguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 827</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/fedegonc"><img src="https://avatars.githubusercontent.com/u/97002761?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fedegonc"><b>federico goncalvez</b></a><br><sub>&#64;fedegonc</sub></td>
-<td align="right"><b>500</b></td>
+<td align="right"><b>501</b></td>
 <td align="right">95</td>
 <td><sub>Rivera / Uruguay</sub></td>
 </tr>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/Maypoo"><img src="https://avatars.githubusercontent.com/u/117490665?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Maypoo"><b>Mauro</b></a><br><sub>&#64;Maypoo</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>437</b></td>
 <td align="right">6</td>
 <td><sub>Uruguay</sub></td>
 </tr>
@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/daedalus"><img src="https://avatars.githubusercontent.com/u/115175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/daedalus"><b>Darío Clavijo</b></a><br><sub>&#64;daedalus</sub></td>
-<td align="right"><b>394</b></td>
+<td align="right"><b>395</b></td>
 <td align="right">527</td>
 <td><sub>Montevideo, Uruguay</sub></td>
 </tr>
@@ -754,11 +754,11 @@
 | 120 | [Diego Mascheroni](https://github.com/MaskeZen) <sub>&#64;MaskeZen</sub> | **58** | 78 | <sub>San José de Mayo, Uruguay</sub> |
 | 121 | [rbg](https://github.com/ricardoGrando) <sub>&#64;ricardoGrando</sub> | **57** | 67 | <sub>Rivera, Uruguay</sub> |
 | 122 | [Gabriel Roldán](https://github.com/lgroldan) <sub>&#64;lgroldan</sub> | **56** | 68 | <sub>Uruguay</sub> |
-| 123 | [Diego Algorta](https://github.com/oboxodo) <sub>&#64;oboxodo</sub> | **56** | 49 | <sub>Montevideo, Uruguay.</sub> |
-| 124 | [Pablo Ricco](https://github.com/pricco) <sub>&#64;pricco</sub> | **56** | 5 | <sub>Montevideo, Uruguay</sub> |
-| 125 | [Pedro Magalhães](https://github.com/pedrosgmagalhaes) <sub>&#64;pedrosgmagalhaes</sub> | **55** | 84 | <sub>Uruguay</sub> |
-| 126 | [Martin Loy](https://github.com/Tombar) <sub>&#64;Tombar</sub> | **55** | 75 | <sub>Montevideo, Uruguay</sub> |
-| 127 | [Ignacio Pankowski](https://github.com/nachop51) <sub>&#64;nachop51</sub> | **55** | 69 | <sub>Salinas, Canelones, Uruguay</sub> |
+| 123 | [Pablo Ricco](https://github.com/pricco) <sub>&#64;pricco</sub> | **56** | 5 | <sub>Montevideo, Uruguay</sub> |
+| 124 | [Pedro Magalhães](https://github.com/pedrosgmagalhaes) <sub>&#64;pedrosgmagalhaes</sub> | **55** | 84 | <sub>Uruguay</sub> |
+| 125 | [Martin Loy](https://github.com/Tombar) <sub>&#64;Tombar</sub> | **55** | 75 | <sub>Montevideo, Uruguay</sub> |
+| 126 | [Ignacio Pankowski](https://github.com/nachop51) <sub>&#64;nachop51</sub> | **55** | 69 | <sub>Salinas, Canelones, Uruguay</sub> |
+| 127 | [Diego Algorta](https://github.com/oboxodo) <sub>&#64;oboxodo</sub> | **55** | 49 | <sub>Montevideo, Uruguay.</sub> |
 | 128 | [Fernanda Díaz](https://github.com/feruzu) <sub>&#64;feruzu</sub> | **55** | 37 | <sub>Uruguay</sub> |
 | 129 | [Romina Suarez](https://github.com/rowasc) <sub>&#64;rowasc</sub> | **54** | 54 | <sub>Montevideo,Uruguay</sub> |
 | 130 | [Pablo Tedesco](https://github.com/tedesco8) <sub>&#64;tedesco8</sub> | **54** | 51 | <sub>Montevideo, Uruguay</sub> |

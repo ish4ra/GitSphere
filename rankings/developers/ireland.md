@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/sadlil"><img src="https://avatars.githubusercontent.com/u/5103096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadlil"><b>Sadlil Rhythom Kazi</b></a><br><sub>&#64;sadlil</sub></td>
+<td align="right"><b>516</b></td>
+<td align="right">28</td>
+<td><sub>Dublin, Ireland</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/ned14"><img src="https://avatars.githubusercontent.com/u/230408?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ned14"><b>Niall Douglas</b></a><br><sub>&#64;ned14</sub></td>
 <td align="right"><b>515</b></td>
 <td align="right">110</td>
 <td><sub>Cork, Ireland</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/sadlil"><img src="https://avatars.githubusercontent.com/u/5103096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sadlil"><b>Sadlil Rhythom Kazi</b></a><br><sub>&#64;sadlil</sub></td>
-<td align="right"><b>514</b></td>
-<td align="right">28</td>
-<td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -494,14 +494,14 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/PaulinaCzarnota"><img src="https://avatars.githubusercontent.com/u/92259754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PaulinaCzarnota"><b>Paulina Czarnota</b></a><br><sub>&#64;PaulinaCzarnota</sub></td>
-<td align="right"><b>423</b></td>
+<td align="right"><b>422</b></td>
 <td align="right">57</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
 <td><a href="https://github.com/goenning"><img src="https://avatars.githubusercontent.com/u/94755?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/goenning"><b>Guilherme Oenning</b></a><br><sub>&#64;goenning</sub></td>
-<td align="right"><b>420</b></td>
+<td align="right"><b>421</b></td>
 <td align="right">182</td>
 <td><sub>Dublin, Ireland</sub></td>
 </tr>

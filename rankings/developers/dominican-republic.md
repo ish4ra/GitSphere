@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 972</sub></a> |
+| <a href="../dominican-republic.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dominican-republic.md">🔥<br><sub>Contributors</sub><br><sub>🟡 977</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -852,16 +852,16 @@
 | 218 | [César A. Vargas-Pérez](https://github.com/cavp28) <sub>&#64;cavp28</sub> | **28** | 32 | <sub>Dominican Republic</sub> |
 | 219 | [Jefferson Abreu Martinez](https://github.com/AbreuHD) <sub>&#64;AbreuHD</sub> | **28** | 27 | <sub>Dominican Republic</sub> |
 | 220 | [Raul Montero](https://github.com/RaulMonteroC) <sub>&#64;RaulMonteroC</sub> | **28** | 23 | <sub>Dominican Republic</sub> |
-| 221 | [Elis Javier Mendez Perez](https://github.com/elix545) <sub>&#64;elix545</sub> | **28** | 19 | <sub>Dominican Republic</sub> |
-| 222 | [SDev](https://github.com/ShiibaDev) <sub>&#64;ShiibaDev</sub> | **28** | 14 | <sub>Dominican Republic</sub> |
-| 223 | [Gauris Javier](https://github.com/gauris26) <sub>&#64;gauris26</sub> | **27** | 54 | <sub>Dominican Republic</sub> |
-| 224 | [José Alberto Román Infante](https://github.com/JRoman2018) <sub>&#64;JRoman2018</sub> | **27** | 47 | <sub>Dominican Republic</sub> |
-| 225 | [Yordi Ogando](https://github.com/Yordi23) <sub>&#64;Yordi23</sub> | **27** | 39 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 226 | [CalvoDev](https://github.com/CalvoDevs) <sub>&#64;CalvoDevs</sub> | **27** | 36 | <sub>Dominican Republic</sub> |
-| 227 | [Pedro Infante](https://github.com/peck0) <sub>&#64;peck0</sub> | **27** | 35 | <sub>Dominican Republic</sub> |
-| 228 | [Christopher Ventura](https://github.com/venturachrisdev) <sub>&#64;venturachrisdev</sub> | **27** | 32 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 229 | [Onil](https://github.com/OnilPereyra) <sub>&#64;OnilPereyra</sub> | **27** | 29 | <sub>Dominican Republic</sub> |
-| 230 | [Moisés Tabar](https://github.com/MoisesTabar) <sub>&#64;MoisesTabar</sub> | **27** | 23 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 221 | [SDev](https://github.com/ShiibaDev) <sub>&#64;ShiibaDev</sub> | **28** | 14 | <sub>Dominican Republic</sub> |
+| 222 | [Gauris Javier](https://github.com/gauris26) <sub>&#64;gauris26</sub> | **27** | 54 | <sub>Dominican Republic</sub> |
+| 223 | [José Alberto Román Infante](https://github.com/JRoman2018) <sub>&#64;JRoman2018</sub> | **27** | 47 | <sub>Dominican Republic</sub> |
+| 224 | [Yordi Ogando](https://github.com/Yordi23) <sub>&#64;Yordi23</sub> | **27** | 39 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 225 | [CalvoDev](https://github.com/CalvoDevs) <sub>&#64;CalvoDevs</sub> | **27** | 36 | <sub>Dominican Republic</sub> |
+| 226 | [Pedro Infante](https://github.com/peck0) <sub>&#64;peck0</sub> | **27** | 35 | <sub>Dominican Republic</sub> |
+| 227 | [Christopher Ventura](https://github.com/venturachrisdev) <sub>&#64;venturachrisdev</sub> | **27** | 32 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 228 | [Onil](https://github.com/OnilPereyra) <sub>&#64;OnilPereyra</sub> | **27** | 29 | <sub>Dominican Republic</sub> |
+| 229 | [Moisés Tabar](https://github.com/MoisesTabar) <sub>&#64;MoisesTabar</sub> | **27** | 23 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 230 | [Elis Javier Mendez Perez](https://github.com/elix545) <sub>&#64;elix545</sub> | **27** | 19 | <sub>Dominican Republic</sub> |
 | 231 | [Max](https://github.com/maxalmonte14) <sub>&#64;maxalmonte14</sub> | **27** | 19 | <sub>República Dominicana</sub> |
 | 232 | [Elias Pujols](https://github.com/xamiell) <sub>&#64;xamiell</sub> | **27** | 18 | <sub>Santo Domingo, Dominican Republ…</sub> |
 | 233 | [.Randy](https://github.com/RandyPJ) <sub>&#64;RandyPJ</sub> | **27** | 14 | <sub>Dominican Republic</sub> |
@@ -1685,8 +1685,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,194 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 46 of 134 in round 1.
+- Organizations are excluded. 2,199 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 49 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

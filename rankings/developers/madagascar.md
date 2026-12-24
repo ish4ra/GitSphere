@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/mattnix4"><img src="https://avatars.githubusercontent.com/u/60849130?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mattnix4"><b>Nix Ra</b></a><br><sub>&#64;mattnix4</sub></td>
-<td align="right"><b>415</b></td>
+<td align="right"><b>416</b></td>
 <td align="right">117</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
@@ -1035,8 +1035,8 @@
 | 393 | [Kryptonite](https://github.com/Lovaxcoding) <sub>&#64;Lovaxcoding</sub> | **13** | 58 | <sub>Madagascar</sub> |
 | 394 | [RANARISON Rina](https://github.com/ryurina) <sub>&#64;ryurina</sub> | **13** | 47 | <sub>Antananarivo - Madagascar</sub> |
 | 395 | [Andi](https://github.com/RanjaKen) <sub>&#64;RanjaKen</sub> | **13** | 45 | <sub>Madagascar</sub> |
-| 396 | [Mandan&#39;i Aina Rivomanana](https://github.com/riv0manana) <sub>&#64;riv0manana</sub> | **13** | 40 | <sub>Madagascar</sub> |
-| 397 | [RaBYho](https://github.com/RaBYho) <sub>&#64;RaBYho</sub> | **13** | 38 | <sub>Madagascar</sub> |
+| 396 | [RaBYho](https://github.com/RaBYho) <sub>&#64;RaBYho</sub> | **13** | 40 | <sub>Madagascar</sub> |
+| 397 | [Mandan&#39;i Aina Rivomanana](https://github.com/riv0manana) <sub>&#64;riv0manana</sub> | **13** | 40 | <sub>Madagascar</sub> |
 | 398 | [Nofiniaina RANDRIAMBOLA](https://github.com/Nofiniaina) <sub>&#64;Nofiniaina</sub> | **13** | 37 | <sub>Ampatsaka Isoraka, Antananarivo…</sub> |
 | 399 | [Tommy Sylver](https://github.com/Tommy18062001) <sub>&#64;Tommy18062001</sub> | **13** | 35 | <sub>Madagascar</sub> |
 | 400 | [Mario Francisco R.](https://github.com/happymalyo) <sub>&#64;happymalyo</sub> | **13** | 34 | <sub>Antananarivo, Madagascar</sub> |

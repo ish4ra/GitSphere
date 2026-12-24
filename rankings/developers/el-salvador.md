@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
+| <a href="../el-salvador.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/el-salvador.md">🔥<br><sub>Contributors</sub><br><sub>🟡 933</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -757,12 +757,12 @@
 | 123 | [Leonel Guerrero](https://github.com/LemonMantis5571) <sub>&#64;LemonMantis5571</sub> | **35** | 20 | <sub>El Salvador</sub> |
 | 124 | [Alexander Siguenza](https://github.com/AlexanderSiguenza) <sub>&#64;AlexanderSiguenza</sub> | **34** | 141 | <sub>El salvador</sub> |
 | 125 | [Ernesto Hernández](https://github.com/Sortweste) <sub>&#64;Sortweste</sub> | **34** | 65 | <sub>San Salvador, El Salvador</sub> |
-| 126 | [Charles](https://github.com/Chinaskidev) <sub>&#64;Chinaskidev</sub> | **34** | 48 | <sub>El Salvador</sub> |
-| 127 | [Abdiel Martinez](https://github.com/Anb98) <sub>&#64;Anb98</sub> | **34** | 44 | <sub>El Salvador</sub> |
-| 128 | [J0keer](https://github.com/TheJokerDev) <sub>&#64;TheJokerDev</sub> | **34** | 37 | <sub>El Salvador</sub> |
-| 129 | [Jared Martinez](https://github.com/jaredcsv) <sub>&#64;jaredcsv</sub> | **34** | 17 | <sub>El Salvador</sub> |
-| 130 | [Ludwin Hernández](https://github.com/ludwin) <sub>&#64;ludwin</sub> | **34** | 11 | <sub>El Salvador</sub> |
-| 131 | [Henry Banchón](https://github.com/hbanchong) <sub>&#64;hbanchong</sub> | **34** | 1 | <sub>San Salvador, El Salvador</sub> |
+| 126 | [Abdiel Martinez](https://github.com/Anb98) <sub>&#64;Anb98</sub> | **34** | 44 | <sub>El Salvador</sub> |
+| 127 | [J0keer](https://github.com/TheJokerDev) <sub>&#64;TheJokerDev</sub> | **34** | 37 | <sub>El Salvador</sub> |
+| 128 | [Jared Martinez](https://github.com/jaredcsv) <sub>&#64;jaredcsv</sub> | **34** | 17 | <sub>El Salvador</sub> |
+| 129 | [Ludwin Hernández](https://github.com/ludwin) <sub>&#64;ludwin</sub> | **34** | 11 | <sub>El Salvador</sub> |
+| 130 | [Henry Banchón](https://github.com/hbanchong) <sub>&#64;hbanchong</sub> | **34** | 1 | <sub>San Salvador, El Salvador</sub> |
+| 131 | [Charles](https://github.com/Chinaskidev) <sub>&#64;Chinaskidev</sub> | **33** | 48 | <sub>El Salvador</sub> |
 | 132 | [Wilmer Salazar](https://github.com/wkatir) <sub>&#64;wkatir</sub> | **33** | 23 | <sub>El Salvador</sub> |
 | 133 | [Edwin Díaz](https://github.com/DiazzzDev) <sub>&#64;DiazzzDev</sub> | **33** | 14 | <sub>El Salvador</sub> |
 | 134 | [Jorge Monge](https://github.com/Monge1h) <sub>&#64;Monge1h</sub> | **32** | 38 | <sub>El Salvador</sub> |
@@ -804,13 +804,13 @@
 | 170 | [Douglas Cerna](https://github.com/replaceafill) <sub>&#64;replaceafill</sub> | **26** | 1 | <sub>San Salvador, El Salvador</sub> |
 | 171 | [Ronald Tejada](https://github.com/ronaldris21) <sub>&#64;ronaldris21</sub> | **25** | 82 | <sub>El Salvador</sub> |
 | 172 | [Esperanza Dueñas](https://github.com/hopechan) <sub>&#64;hopechan</sub> | **25** | 56 | <sub>Santa Ana, El Salvador</sub> |
-| 173 | [Jesús Avelar](https://github.com/wisusdev) <sub>&#64;wisusdev</sub> | **25** | 47 | <sub>El Salvador</sub> |
-| 174 | [JESUS A LOPEZ](https://github.com/jlopvi) <sub>&#64;jlopvi</sub> | **25** | 39 | <sub>El Salvador</sub> |
-| 175 | [William Díaz](https://github.com/wdiazux) <sub>&#64;wdiazux</sub> | **25** | 22 | <sub>El Salvador</sub> |
-| 176 | [Mario Gallegos](https://github.com/mgallegos) <sub>&#64;mgallegos</sub> | **25** | 12 | <sub>El Salvador</sub> |
-| 177 | [Anton Gulin](https://github.com/antongulin) <sub>&#64;antongulin</sub> | **25** | 0 | <sub>California, US</sub> |
-| 178 | [Josué González Jr.](https://github.com/joisgori) <sub>&#64;joisgori</sub> | **24** | 101 | <sub>El Salvador</sub> |
-| 179 | [Luisa Arévalo](https://github.com/Ldar01) <sub>&#64;Ldar01</sub> | **24** | 83 | <sub>El Salvador</sub> |
+| 173 | [JESUS A LOPEZ](https://github.com/jlopvi) <sub>&#64;jlopvi</sub> | **25** | 39 | <sub>El Salvador</sub> |
+| 174 | [William Díaz](https://github.com/wdiazux) <sub>&#64;wdiazux</sub> | **25** | 22 | <sub>El Salvador</sub> |
+| 175 | [Mario Gallegos](https://github.com/mgallegos) <sub>&#64;mgallegos</sub> | **25** | 12 | <sub>El Salvador</sub> |
+| 176 | [Anton Gulin](https://github.com/antongulin) <sub>&#64;antongulin</sub> | **25** | 0 | <sub>California, US</sub> |
+| 177 | [Josué González Jr.](https://github.com/joisgori) <sub>&#64;joisgori</sub> | **24** | 101 | <sub>El Salvador</sub> |
+| 178 | [Luisa Arévalo](https://github.com/Ldar01) <sub>&#64;Ldar01</sub> | **24** | 83 | <sub>El Salvador</sub> |
+| 179 | [Jesús Avelar](https://github.com/wisusdev) <sub>&#64;wisusdev</sub> | **24** | 47 | <sub>El Salvador</sub> |
 | 180 | [Mario Vanegas](https://github.com/VanegasDev) <sub>&#64;VanegasDev</sub> | **24** | 14 | <sub>El Salvador</sub> |
 | 181 | [Asael](https://github.com/ashenzar) <sub>&#64;ashenzar</sub> | **24** | 13 | <sub>El Salvador</sub> |
 | 182 | [Gobierno Electrónico](https://github.com/egobsv) <sub>&#64;egobsv</sub> | **24** | 13 | <sub>EL Salvador</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,990 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,996 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

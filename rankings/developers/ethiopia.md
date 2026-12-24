@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/bwakjira"><img src="https://avatars.githubusercontent.com/u/122601548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bwakjira"><b>Bariii</b></a><br><sub>&#64;bwakjira</sub></td>
-<td align="right"><b>509</b></td>
+<td align="right"><b>508</b></td>
 <td align="right">2</td>
 <td><sub>Addis Ababa</sub></td>
 </tr>
@@ -194,7 +194,7 @@
 <td align="right">25</td>
 <td><a href="https://github.com/ezadin2"><img src="https://avatars.githubusercontent.com/u/149968485?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ezadin2"><b>Ezadin Badiru</b></a><br><sub>&#64;ezadin2</sub></td>
 <td align="right"><b>456</b></td>
-<td align="right">50</td>
+<td align="right">48</td>
 <td><sub>Ethiopia,Addis Ababa, walatte</sub></td>
 </tr>
 <tr>

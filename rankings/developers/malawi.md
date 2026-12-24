@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 797</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 803</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -241,16 +241,16 @@
 </tr>
 <tr>
 <td align="right">32</td>
-<td><a href="https://github.com/justicemerrick"><img src="https://avatars.githubusercontent.com/u/106972535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justicemerrick"><b>Justice Merrick</b></a><br><sub>&#64;justicemerrick</sub></td>
-<td align="right"><b>93</b></td>
-<td align="right">12</td>
+<td><a href="https://github.com/Cyber-prince-k"><img src="https://avatars.githubusercontent.com/u/174652779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cyber-prince-k"><b>Prince Adams Kamanga</b></a><br><sub>&#64;Cyber-prince-k</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">17</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
 <td align="right">33</td>
-<td><a href="https://github.com/Cyber-prince-k"><img src="https://avatars.githubusercontent.com/u/174652779?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cyber-prince-k"><b>Prince Adams Kamanga</b></a><br><sub>&#64;Cyber-prince-k</sub></td>
+<td><a href="https://github.com/justicemerrick"><img src="https://avatars.githubusercontent.com/u/106972535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/justicemerrick"><b>Justice Merrick</b></a><br><sub>&#64;justicemerrick</sub></td>
 <td align="right"><b>91</b></td>
-<td align="right">17</td>
+<td align="right">12</td>
 <td><sub>Malawi</sub></td>
 </tr>
 <tr>
@@ -703,24 +703,24 @@
 </tr>
 <tr>
 <td align="right">98</td>
-<td><a href="https://github.com/Odyseccus"><img src="https://avatars.githubusercontent.com/u/20157018?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Odyseccus"><b>Mervyn Kapichi</b></a><br><sub>&#64;Odyseccus</sub></td>
-<td align="right"><b>32</b></td>
-<td align="right">12</td>
-<td><sub>Blantyre, Malawi</sub></td>
-</tr>
-<tr>
-<td align="right">99</td>
 <td><a href="https://github.com/Melvin-Kalidozo"><img src="https://avatars.githubusercontent.com/u/134881694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Melvin-Kalidozo"><b>Melvin Kalidozo</b></a><br><sub>&#64;Melvin-Kalidozo</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">10</td>
 <td><sub>Blantyre Malawi</sub></td>
 </tr>
 <tr>
-<td align="right">100</td>
+<td align="right">99</td>
 <td><a href="https://github.com/deadex-ng"><img src="https://avatars.githubusercontent.com/u/60394916?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/deadex-ng"><b>Fumbani Banda</b></a><br><sub>&#64;deadex-ng</sub></td>
 <td align="right"><b>31</b></td>
 <td align="right">151</td>
 <td><sub>Lilongwe</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/emmanuellmhango"><img src="https://avatars.githubusercontent.com/u/40168702?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/emmanuellmhango"><b>Emmanuel Mhango</b></a><br><sub>&#64;emmanuellmhango</sub></td>
+<td align="right"><b>31</b></td>
+<td align="right">74</td>
+<td><sub>Lilongwe, Malawi</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,10 +732,10 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Emmanuel Mhango](https://github.com/emmanuellmhango) <sub>&#64;emmanuellmhango</sub> | **31** | 74 | <sub>Lilongwe, Malawi</sub> |
-| 102 | [Kelvin Chidothi](https://github.com/KellsWorks) <sub>&#64;KellsWorks</sub> | **31** | 66 | <sub>Lilongwe, Malawi</sub> |
-| 103 | [Harry Kachigamba](https://github.com/Harry-Kachigamba) <sub>&#64;Harry-Kachigamba</sub> | **31** | 38 | <sub>Lilongwe, Malawi</sub> |
-| 104 | [Wanga Kanjala](https://github.com/V014) <sub>&#64;V014</sub> | **31** | 26 | <sub>Blantyre, Malawi</sub> |
+| 101 | [Kelvin Chidothi](https://github.com/KellsWorks) <sub>&#64;KellsWorks</sub> | **31** | 66 | <sub>Lilongwe, Malawi</sub> |
+| 102 | [Harry Kachigamba](https://github.com/Harry-Kachigamba) <sub>&#64;Harry-Kachigamba</sub> | **31** | 38 | <sub>Lilongwe, Malawi</sub> |
+| 103 | [Wanga Kanjala](https://github.com/V014) <sub>&#64;V014</sub> | **31** | 26 | <sub>Blantyre, Malawi</sub> |
+| 104 | [Mervyn Kapichi](https://github.com/Odyseccus) <sub>&#64;Odyseccus</sub> | **31** | 12 | <sub>Blantyre, Malawi</sub> |
 | 105 | [Owen Onions](https://github.com/Kyryo) <sub>&#64;Kyryo</sub> | **31** | 4 | <sub>Lilongwe, Malawi</sub> |
 | 106 | [Innocent S. Bvalani](https://github.com/innobv8) <sub>&#64;innobv8</sub> | **31** | 3 | <sub>Lilongwe, Malawi</sub> |
 | 107 | [Maxwell Kapezi, Jr.](https://github.com/MaxwellKJr) <sub>&#64;MaxwellKJr</sub> | **30** | 16 | <sub>Lilongwe, Malawi</sub> |

@@ -216,8 +216,8 @@
 <tr>
 <td align="right">22</td>
 <td><a href="https://github.com/aynazar-sylyyew-dev"><img src="https://avatars.githubusercontent.com/u/250819880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aynazar-sylyyew-dev"><b>TheAýnazarSylyýew</b></a><br><sub>&#64;aynazar-sylyyew-dev · 5 followers</sub></td>
-<td align="right"><b>306</b></td>
-<td align="right">277</td>
+<td align="right"><b>336</b></td>
+<td align="right">308</td>
 <td align="right">20</td>
 <td align="right">1</td>
 <td align="right">1</td>

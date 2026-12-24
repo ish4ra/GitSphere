@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 908</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 913</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/esneko"><img src="https://avatars.githubusercontent.com/u/64329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/esneko"><b>Andrejs Agejevs</b></a><br><sub>&#64;esneko</sub></td>
-<td align="right"><b>506</b></td>
+<td align="right"><b>508</b></td>
 <td align="right">57</td>
 <td><sub>Latvia</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/darjaorlova"><img src="https://avatars.githubusercontent.com/u/31982778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darjaorlova"><b>Darja Orlova</b></a><br><sub>&#64;darjaorlova</sub></td>
-<td align="right"><b>486</b></td>
+<td align="right"><b>484</b></td>
 <td align="right">25</td>
 <td><sub>Latvia, Riga</sub></td>
 </tr>
@@ -891,7 +891,7 @@
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
 | 251 | [Valts Liepiņš](https://github.com/cipharius) <sub>&#64;cipharius</sub> | **25** | 65 | <sub>Latvia</sub> |
-| 252 | [Aleksandrs](https://github.com/filipovskis) <sub>&#64;filipovskis</sub> | **25** | 44 | <sub>Latvia</sub> |
+| 252 | [Aleksandrs](https://github.com/filipovskis) <sub>&#64;filipovskis</sub> | **25** | 45 | <sub>Latvia</sub> |
 | 253 | [Mihails Tumkins](https://github.com/mihailt) <sub>&#64;mihailt</sub> | **25** | 37 | <sub>Riga, Latvia</sub> |
 | 254 | [Deniss Belovs](https://github.com/dewhitee) <sub>&#64;dewhitee</sub> | **25** | 29 | <sub>Riga, Latvia</sub> |
 | 255 | [Gints Murāns](https://github.com/gintsmurans) <sub>&#64;gintsmurans</sub> | **25** | 28 | <sub>Latvia</sub> |

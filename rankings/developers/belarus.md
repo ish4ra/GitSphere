@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 719</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 724</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -68,13 +68,13 @@
 <td align="right">7</td>
 <td><a href="https://github.com/kirich1409"><img src="https://avatars.githubusercontent.com/u/2403657?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kirich1409"><b>Kirill Rozov</b></a><br><sub>&#64;kirich1409</sub></td>
 <td align="right"><b>479</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td><sub>Grodno, Belarus</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/nillerusr"><img src="https://avatars.githubusercontent.com/u/42746659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nillerusr"><b>nillerusr</b></a><br><sub>&#64;nillerusr</sub></td>
-<td align="right"><b>421</b></td>
+<td align="right"><b>422</b></td>
 <td align="right">72</td>
 <td><sub>Belarus</sub></td>
 </tr>

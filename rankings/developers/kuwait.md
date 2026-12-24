@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 643</sub></a> |
+| <a href="../kuwait.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 648</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1613,10 +1613,10 @@
 | 955 | [MhdFoaad](https://github.com/mhdFoaad) <sub>&#64;mhdFoaad</sub> | **0** | 20 | <sub>Kuwait</sub> |
 | 956 | [Indrajeet Kumar](https://github.com/dev-indrajeet) <sub>&#64;dev-indrajeet</sub> | **0** | 19 | <sub>Kuwait</sub> |
 | 957 | [Afrah79](https://github.com/iminpiecesx) <sub>&#64;iminpiecesx</sub> | **0** | 19 | <sub>kuwait</sub> |
-| 958 | [khaled almunys](https://github.com/almunys) <sub>&#64;almunys</sub> | **0** | 18 | <sub>kuwait</sub> |
-| 959 | [Marawan Elhitawy](https://github.com/Marawan0) <sub>&#64;Marawan0</sub> | **0** | 18 | <sub>Kuwait</sub> |
-| 960 | [monal1s4](https://github.com/monal1s4) <sub>&#64;monal1s4</sub> | **0** | 18 | <sub>Kuwait</sub> |
-| 961 | [Muhammed Mansoor C](https://github.com/MuhammedMansoor) <sub>&#64;MuhammedMansoor</sub> | **0** | 18 | <sub>Kuwait</sub> |
+| 958 | [Muhammed Mansoor C](https://github.com/MuhammedMansoor) <sub>&#64;MuhammedMansoor</sub> | **0** | 19 | <sub>Kuwait</sub> |
+| 959 | [khaled almunys](https://github.com/almunys) <sub>&#64;almunys</sub> | **0** | 18 | <sub>kuwait</sub> |
+| 960 | [Marawan Elhitawy](https://github.com/Marawan0) <sub>&#64;Marawan0</sub> | **0** | 18 | <sub>Kuwait</sub> |
+| 961 | [monal1s4](https://github.com/monal1s4) <sub>&#64;monal1s4</sub> | **0** | 18 | <sub>Kuwait</sub> |
 | 962 | [Vijay Kalyan](https://github.com/vijaykalyan228) <sub>&#64;vijaykalyan228</sub> | **0** | 18 | <sub>Kuwait</sub> |
 | 963 | [Abin Sasi](https://github.com/abin63) <sub>&#64;abin63</sub> | **0** | 17 | <sub>Kuwait</sub> |
 | 964 | [alejandro Rodriguez](https://github.com/ale-aparicio) <sub>&#64;ale-aparicio</sub> | **0** | 17 | <sub>Kuwait</sub> |

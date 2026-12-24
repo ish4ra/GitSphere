@@ -200,14 +200,14 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/yasserderbale"><img src="https://avatars.githubusercontent.com/u/164632388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yasserderbale"><b>yasser</b></a><br><sub>&#64;yasserderbale</sub></td>
-<td align="right"><b>542</b></td>
+<td align="right"><b>541</b></td>
 <td align="right">20</td>
 <td><sub>Algeria</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/djeddiouael"><img src="https://avatars.githubusercontent.com/u/200479919?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djeddiouael"><b>Ouael DJEDDI</b></a><br><sub>&#64;djeddiouael</sub></td>
-<td align="right"><b>530</b></td>
+<td align="right"><b>531</b></td>
 <td align="right">46</td>
 <td><sub>Algiers, Algeria</sub></td>
 </tr>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/aimen08"><img src="https://avatars.githubusercontent.com/u/32209952?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aimen08"><b>Aymen Hamza</b></a><br><sub>&#64;aimen08</sub></td>
-<td align="right"><b>393</b></td>
+<td align="right"><b>394</b></td>
 <td align="right">86</td>
 <td><sub>Algeria</sub></td>
 </tr>
@@ -1212,7 +1212,7 @@
 | 562 | [Dr.Saad.L](https://github.com/dr-saad-la) <sub>&#64;dr-saad-la</sub> | **33** | 97 | <sub>Algeria</sub> |
 | 563 | [Adel Lassag](https://github.com/Adetec) <sub>&#64;Adetec</sub> | **33** | 91 | <sub>Batna, Algeria</sub> |
 | 564 | [Racim Fethallah](https://github.com/Rics-Dev) <sub>&#64;Rics-Dev</sub> | **33** | 87 | <sub>Algiers, Algeria</sub> |
-| 565 | [Boukhanouf Mohamed](https://github.com/Mohamed-avr) <sub>&#64;Mohamed-avr</sub> | **33** | 56 | <sub>Bejaia - algeria</sub> |
+| 565 | [Boukhanouf Mohamed](https://github.com/Mohamed-avr) <sub>&#64;Mohamed-avr</sub> | **33** | 57 | <sub>Bejaia - algeria</sub> |
 | 566 | [Abdelmounaim Tazi](https://github.com/AMTazi) <sub>&#64;AMTazi</sub> | **33** | 55 | <sub>Oran - Algeria</sub> |
 | 567 | [wail sari bey](https://github.com/wailsb) <sub>&#64;wailsb</sub> | **33** | 52 | <sub>Algeirs algeria</sub> |
 | 568 | [Wahéb Benzaid](https://github.com/waheb-benzaid) <sub>&#64;waheb-benzaid</sub> | **33** | 49 | <sub>Annaba, Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,274 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,266 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

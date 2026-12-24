@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 659</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 660</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1198,8 +1198,8 @@
 | 548 | [AMIR](https://github.com/amir-arch-cyber) <sub>&#64;amir-arch-cyber</sub> | **2** | 31 | <sub>Tajikistan</sub> |
 | 549 | [Omar Carter](https://github.com/omarcarter) <sub>&#64;omarcarter</sub> | **2** | 29 | <sub>Tajikistan</sub> |
 | 550 | [Behruz](https://github.com/muyassarov) <sub>&#64;muyassarov</sub> | **2** | 26 | <sub>Tajikistan</sub> |
-| 551 | [BRJKhalif](https://github.com/BehzodRj) <sub>&#64;BehzodRj</sub> | **2** | 21 | <sub>Tajikistan</sub> |
-| 552 | [sabr.sf](https://github.com/pythonhack000) <sub>&#64;pythonhack000</sub> | **2** | 21 | <sub>Dushanbe</sub> |
+| 551 | [sabr.sf](https://github.com/pythonhack000) <sub>&#64;pythonhack000</sub> | **2** | 22 | <sub>Dushanbe</sub> |
+| 552 | [BRJKhalif](https://github.com/BehzodRj) <sub>&#64;BehzodRj</sub> | **2** | 21 | <sub>Tajikistan</sub> |
 | 553 | [Ismail](https://github.com/Ismoil-99) <sub>&#64;Ismoil-99</sub> | **2** | 19 | <sub>Dushanbe</sub> |
 | 554 | [Mubinjon Mukhamedov](https://github.com/MubiZero) <sub>&#64;MubiZero</sub> | **2** | 19 | <sub>Tajikistan/Khujand</sub> |
 | 555 | [Murod](https://github.com/MurodLolaev) <sub>&#64;MurodLolaev</sub> | **2** | 19 | <sub>Dushanbe</sub> |

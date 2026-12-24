@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 886</sub></a> |
+| <a href="../cote-d-ivoire.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/cote-d-ivoire.md">🔥<br><sub>Contributors</sub><br><sub>🟡 890</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -833,19 +833,19 @@
 | 199 | [Kouamé Rameaux koffi](https://github.com/ramseycoder) <sub>&#64;ramseycoder</sub> | **11** | 28 | <sub>Côte d&#39;ivoire, Abidjan, Angre</sub> |
 | 200 | [kiny](https://github.com/hero53) <sub>&#64;hero53</sub> | **11** | 27 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
 | 201 | [Paul BOUAFFOU](https://github.com/paulbouaffou) <sub>&#64;paulbouaffou</sub> | **11** | 20 | <sub>Abidjan, Ivory Cost</sub> |
-| 202 | [TheDataWiz](https://github.com/Samiiii5) <sub>&#64;Samiiii5</sub> | **11** | 12 | <sub>Ivory Coast</sub> |
-| 203 | [Yitzak DEKPEMOU](https://github.com/YitzakD) <sub>&#64;YitzakD</sub> | **11** | 8 | <sub>Côte d&#39;Ivoire</sub> |
-| 204 | [Soreljahboy](https://github.com/Soreljahboy) <sub>&#64;Soreljahboy</sub> | **11** | 1 | <sub>Ivory Coast</sub> |
-| 205 | [Hongo](https://github.com/Bboy010) <sub>&#64;Bboy010</sub> | **10** | 77 | <sub>Abidjan</sub> |
-| 206 | [MARC HARDEN AMANI](https://github.com/marc14444) <sub>&#64;marc14444</sub> | **10** | 51 | <sub>Abidjan</sub> |
-| 207 | [Innovation, Data, Recherche et Méthodol…](https://github.com/cae-ins) <sub>&#64;cae-ins</sub> | **10** | 48 | <sub>Abidjan</sub> |
-| 208 | [Ange Kevin Amlaman](https://github.com/charveey) <sub>&#64;charveey</sub> | **10** | 47 | <sub>Abidjan, CI</sub> |
-| 209 | [Yondaine](https://github.com/Yondalne) <sub>&#64;Yondalne</sub> | **10** | 40 | <sub>Côte d&#39;Ivoire</sub> |
-| 210 | [Ben G. Seydou Ouattara](https://github.com/eshe-huli) <sub>&#64;eshe-huli</sub> | **10** | 33 | <sub>Abidjan, Ivory Coast</sub> |
-| 211 | [Cheick Billa OUADEBA](https://github.com/AnalystDose) <sub>&#64;AnalystDose</sub> | **10** | 23 | <sub>Abidjan , Cote d&#39;Ivoire</sub> |
-| 212 | [Jecolia Tieleo](https://github.com/Jecolia18) <sub>&#64;Jecolia18</sub> | **10** | 22 | <sub>Abidjan, Ivory Coast</sub> |
-| 213 | [Saoure Kouamé](https://github.com/SaoureT13) <sub>&#64;SaoureT13</sub> | **10** | 17 | <sub>Ivory Coast, Abidjan, Vridi</sub> |
-| 214 | [Mansilla Emmanuel](https://github.com/kpimbaboy) <sub>&#64;kpimbaboy</sub> | **10** | 14 | <sub>Abidjan</sub> |
+| 202 | [Yitzak DEKPEMOU](https://github.com/YitzakD) <sub>&#64;YitzakD</sub> | **11** | 8 | <sub>Côte d&#39;Ivoire</sub> |
+| 203 | [Soreljahboy](https://github.com/Soreljahboy) <sub>&#64;Soreljahboy</sub> | **11** | 1 | <sub>Ivory Coast</sub> |
+| 204 | [Hongo](https://github.com/Bboy010) <sub>&#64;Bboy010</sub> | **10** | 77 | <sub>Abidjan</sub> |
+| 205 | [MARC HARDEN AMANI](https://github.com/marc14444) <sub>&#64;marc14444</sub> | **10** | 51 | <sub>Abidjan</sub> |
+| 206 | [Innovation, Data, Recherche et Méthodol…](https://github.com/cae-ins) <sub>&#64;cae-ins</sub> | **10** | 48 | <sub>Abidjan</sub> |
+| 207 | [Ange Kevin Amlaman](https://github.com/charveey) <sub>&#64;charveey</sub> | **10** | 47 | <sub>Abidjan, CI</sub> |
+| 208 | [Yondaine](https://github.com/Yondalne) <sub>&#64;Yondalne</sub> | **10** | 40 | <sub>Côte d&#39;Ivoire</sub> |
+| 209 | [Ben G. Seydou Ouattara](https://github.com/eshe-huli) <sub>&#64;eshe-huli</sub> | **10** | 33 | <sub>Abidjan, Ivory Coast</sub> |
+| 210 | [Cheick Billa OUADEBA](https://github.com/AnalystDose) <sub>&#64;AnalystDose</sub> | **10** | 23 | <sub>Abidjan , Cote d&#39;Ivoire</sub> |
+| 211 | [Jecolia Tieleo](https://github.com/Jecolia18) <sub>&#64;Jecolia18</sub> | **10** | 22 | <sub>Abidjan, Ivory Coast</sub> |
+| 212 | [Saoure Kouamé](https://github.com/SaoureT13) <sub>&#64;SaoureT13</sub> | **10** | 17 | <sub>Ivory Coast, Abidjan, Vridi</sub> |
+| 213 | [Mansilla Emmanuel](https://github.com/kpimbaboy) <sub>&#64;kpimbaboy</sub> | **10** | 14 | <sub>Abidjan</sub> |
+| 214 | [TheDataWiz](https://github.com/Samiiii5) <sub>&#64;Samiiii5</sub> | **10** | 14 | <sub>Ivory Coast</sub> |
 | 215 | [Komoe Komoe Emile](https://github.com/Komoe-ctrl) <sub>&#64;Komoe-ctrl</sub> | **10** | 11 | <sub>Côte d&#39;Ivoire</sub> |
 | 216 | [Euloge KONAN](https://github.com/SonofZion1996) <sub>&#64;SonofZion1996</sub> | **10** | 5 | <sub>Ivory Coast</sub> |
 | 217 | [Ibrahim Traoré](https://github.com/ibrixze) <sub>&#64;ibrixze</sub> | **10** | 4 | <sub>Abidjan, Côte d&#39;Ivoire</sub> |
@@ -1690,8 +1690,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,982 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 67 of 151 in round 1.
+- Organizations are excluded. 1,978 attributed developers are tracked; the cutoff is 1 followers.
+- **Location discovery:** term 70 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

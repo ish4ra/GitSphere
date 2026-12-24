@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 955</sub></a> |
+| <a href="../slovenia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovenia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 960</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -834,7 +834,7 @@
 | 200 | [Sebastien M. LAIGNEL](https://github.com/SL-Mar) <sub>&#64;SL-Mar</sub> | **38** | 3 | <sub>Slovenia</sub> |
 | 201 | [Mate Bestek, PhD](https://github.com/matebestek) <sub>&#64;matebestek</sub> | **37** | 155 | <sub>Ljubljana, Slovenia</sub> |
 | 202 | [Jan Berdajs](https://github.com/mrbrdo) <sub>&#64;mrbrdo</sub> | **37** | 115 | <sub>Ljubljana, Slovenia</sub> |
-| 203 | [Pierre Martin](https://github.com/hickscorp) <sub>&#64;hickscorp</sub> | **37** | 45 | <sub>Ljubljana, Slovenia</sub> |
+| 203 | [Pierre Martin](https://github.com/hickscorp) <sub>&#64;hickscorp</sub> | **37** | 47 | <sub>Ljubljana, Slovenia</sub> |
 | 204 | [NANI](https://github.com/AndyTempel) <sub>&#64;AndyTempel</sub> | **37** | 37 | <sub>Slovenia</sub> |
 | 205 | [Primoz Cigler](https://github.com/primozcigler) <sub>&#64;primozcigler</sub> | **37** | 34 | <sub>Slovenia, EU</sub> |
 | 206 | [Anže Starič](https://github.com/astaric) <sub>&#64;astaric</sub> | **36** | 71 | <sub>Ljubljana, Slovenia</sub> |
@@ -967,7 +967,7 @@
 | 325 | [Gašper Grom](https://github.com/gaspergrom) <sub>&#64;gaspergrom</sub> | **25** | 1 | <sub>Ljubljana, Slovenia</sub> |
 | 326 | [Nace Logar](https://github.com/TheCodeDestroyer) <sub>&#64;TheCodeDestroyer</sub> | **24** | 65 | <sub>Slovenia</sub> |
 | 327 | [Dejan Strancar](https://github.com/dejanstrancar) <sub>&#64;dejanstrancar</sub> | **24** | 49 | <sub>Slovenia</sub> |
-| 328 | [Domen Perko](https://github.com/perkzen) <sub>&#64;perkzen</sub> | **24** | 46 | <sub>Maribor, Slovenia</sub> |
+| 328 | [Domen Perko](https://github.com/perkzen) <sub>&#64;perkzen</sub> | **24** | 47 | <sub>Maribor, Slovenia</sub> |
 | 329 | [Matej Hočevar](https://github.com/matejhocevar) <sub>&#64;matejhocevar</sub> | **24** | 42 | <sub>Ljubljana, Slovenia</sub> |
 | 330 | [Aljaz S.](https://github.com/aljaxus) <sub>&#64;aljaxus</sub> | **24** | 39 | <sub>Slovenija</sub> |
 | 331 | [Tomaž Curk](https://github.com/tomazc) <sub>&#64;tomazc</sub> | **24** | 23 | <sub>Slovenia</sub> |

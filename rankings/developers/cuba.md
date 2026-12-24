@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 925</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -668,31 +668,31 @@
 </tr>
 <tr>
 <td align="right">93</td>
-<td><a href="https://github.com/cz9dev"><img src="https://avatars.githubusercontent.com/u/97544746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cz9dev"><b>Carlos Zaldívar</b></a><br><sub>&#64;cz9dev</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">16</td>
-<td><sub>Holguín, Cuba</sub></td>
-</tr>
-<tr>
-<td align="right">94</td>
 <td><a href="https://github.com/hydra1990"><img src="https://avatars.githubusercontent.com/u/51375909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hydra1990"><b>Dairelys García Rivas</b></a><br><sub>&#64;hydra1990</sub></td>
 <td align="right"><b>26</b></td>
 <td align="right">8</td>
 <td><sub>La Habana, Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">94</td>
 <td><a href="https://github.com/danielitoCode"><img src="https://avatars.githubusercontent.com/u/243254741?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielitoCode"><b>Daniel Imbert</b></a><br><sub>&#64;danielitoCode</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">28</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">95</td>
 <td><a href="https://github.com/kurosaki1976"><img src="https://avatars.githubusercontent.com/u/54046045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurosaki1976"><b>Ixen Rodríguez Pérez</b></a><br><sub>&#64;kurosaki1976</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">17</td>
 <td><sub>Nueva Gerona, Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">96</td>
+<td><a href="https://github.com/cz9dev"><img src="https://avatars.githubusercontent.com/u/97544746?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cz9dev"><b>Carlos Zaldívar</b></a><br><sub>&#64;cz9dev</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">16</td>
+<td><sub>Holguín, Cuba</sub></td>
 </tr>
 <tr>
 <td align="right">97</td>

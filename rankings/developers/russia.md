@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 991</sub></a> |
+| <a href="../russia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/russia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;263k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RU.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;263k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/RU.json">JSON</a>
 
 </div>
 
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/Kwynto"><img src="https://avatars.githubusercontent.com/u/31433211?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kwynto"><b>Constantine Zavezeon</b></a><br><sub>&#64;Kwynto</sub></td>
-<td align="right"><b>15,251</b></td>
+<td align="right"><b>15,252</b></td>
 <td align="right">20</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -507,17 +507,17 @@
 </tr>
 <tr>
 <td align="right">70</td>
-<td><a href="https://github.com/alalek"><img src="https://avatars.githubusercontent.com/u/4981219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alalek"><b>Alexander Alekhin</b></a><br><sub>&#64;alalek</sub></td>
-<td align="right"><b>540</b></td>
-<td align="right">20</td>
-<td><sub>Nizhny Novgorod, Russia</sub></td>
-</tr>
-<tr>
-<td align="right">71</td>
 <td><a href="https://github.com/tg-bomze"><img src="https://avatars.githubusercontent.com/u/48222107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tg-bomze"><b>Denis Malimonov</b></a><br><sub>&#64;tg-bomze</sub></td>
 <td align="right"><b>539</b></td>
 <td align="right">26</td>
 <td><sub>Russia</sub></td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/alalek"><img src="https://avatars.githubusercontent.com/u/4981219?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alalek"><b>Alexander Alekhin</b></a><br><sub>&#64;alalek</sub></td>
+<td align="right"><b>538</b></td>
+<td align="right">20</td>
+<td><sub>Nizhny Novgorod, Russia</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
@@ -537,7 +537,7 @@
 <td align="right">74</td>
 <td><a href="https://github.com/mahenzon"><img src="https://avatars.githubusercontent.com/u/20804158?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mahenzon"><b>Suren Khorenyan</b></a><br><sub>&#64;mahenzon</sub></td>
 <td align="right"><b>534</b></td>
-<td align="right">160</td>
+<td align="right">161</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/Irina-Smol"><img src="https://avatars.githubusercontent.com/u/112115002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Irina-Smol"><b>Irina</b></a><br><sub>&#64;Irina-Smol</sub></td>
-<td align="right"><b>476</b></td>
+<td align="right"><b>475</b></td>
 <td align="right">64</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
@@ -640,36 +640,36 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/Ra1nz0r"><img src="https://avatars.githubusercontent.com/u/140400459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ra1nz0r"><b>Artem Rylskii &#124; Go Backend Developer</b></a><br><sub>&#64;Ra1nz0r</sub></td>
+<td align="right"><b>443</b></td>
+<td align="right">21</td>
+<td><sub>Nizhniy Novgorod</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/ivanpopelyshev"><img src="https://avatars.githubusercontent.com/u/695831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ivanpopelyshev"><b>Ivan Popelyshev</b></a><br><sub>&#64;ivanpopelyshev</sub></td>
 <td align="right"><b>442</b></td>
 <td align="right">79</td>
 <td><sub>Moscow</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
-<td><a href="https://github.com/Ra1nz0r"><img src="https://avatars.githubusercontent.com/u/140400459?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ra1nz0r"><b>Artem Rylskii &#124; Go Backend Developer</b></a><br><sub>&#64;Ra1nz0r</sub></td>
-<td align="right"><b>442</b></td>
-<td align="right">21</td>
-<td><sub>Nizhniy Novgorod</sub></td>
-</tr>
-<tr>
 <td align="right">91</td>
-<td><a href="https://github.com/simplesmiler"><img src="https://avatars.githubusercontent.com/u/550229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simplesmiler"><b>Denis Karabaza</b></a><br><sub>&#64;simplesmiler</sub></td>
-<td align="right"><b>438</b></td>
-<td align="right">42</td>
-<td><sub>Dubna, Russian Federation</sub></td>
-</tr>
-<tr>
-<td align="right">92</td>
 <td><a href="https://github.com/veged"><img src="https://avatars.githubusercontent.com/u/15365?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/veged"><b>Sergey Berezhnoy</b></a><br><sub>&#64;veged</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">91</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
 <tr>
+<td align="right">92</td>
+<td><a href="https://github.com/simplesmiler"><img src="https://avatars.githubusercontent.com/u/550229?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simplesmiler"><b>Denis Karabaza</b></a><br><sub>&#64;simplesmiler</sub></td>
+<td align="right"><b>437</b></td>
+<td align="right">42</td>
+<td><sub>Dubna, Russian Federation</sub></td>
+</tr>
+<tr>
 <td align="right">93</td>
 <td><a href="https://github.com/VladimirNagibin"><img src="https://avatars.githubusercontent.com/u/154306836?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VladimirNagibin"><b>Vladimir Nagibin</b></a><br><sub>&#64;VladimirNagibin</sub></td>
-<td align="right"><b>436</b></td>
+<td align="right"><b>435</b></td>
 <td align="right">28</td>
 <td><sub>Novosibirsk</sub></td>
 </tr>
@@ -803,9 +803,9 @@
 | 169 | [Iliya Bolotov](https://github.com/I-Atlas) <sub>&#64;I-Atlas</sub> | **276** | 18 | <sub>Russia</sub> |
 | 170 | [Egor Koleda](https://github.com/radioegor146) <sub>&#64;radioegor146</sub> | **273** | 94 | <sub>Saint Petersburg, Russia</sub> |
 | 171 | [Peter Sovietov](https://github.com/true-grue) <sub>&#64;true-grue</sub> | **273** | 44 | <sub>Moscow, Russia</sub> |
-| 172 | [CEO &#124; IT Mountain](https://github.com/Vadim-Matsul) <sub>&#64;Vadim-Matsul</sub> | **273** | 13 | <sub>Russia, Moscow</sub> |
-| 173 | [Artem Polikarpov](https://github.com/artpolikarpov) <sub>&#64;artpolikarpov</sub> | **272** | 45 | <sub>Saint Petersburg, Russia</sub> |
-| 174 | [Dmitry Ananev](https://github.com/Demonrux) <sub>&#64;Demonrux</sub> | **272** | 23 | <sub>Moscow, Russia</sub> |
+| 172 | [Artem Polikarpov](https://github.com/artpolikarpov) <sub>&#64;artpolikarpov</sub> | **272** | 45 | <sub>Saint Petersburg, Russia</sub> |
+| 173 | [Dmitry Ananev](https://github.com/Demonrux) <sub>&#64;Demonrux</sub> | **272** | 23 | <sub>Moscow, Russia</sub> |
+| 174 | [CEO &#124; IT Mountain](https://github.com/Vadim-Matsul) <sub>&#64;Vadim-Matsul</sub> | **272** | 13 | <sub>Russia, Moscow</sub> |
 | 175 | [Alexandr Chernyaev](https://github.com/tabuna) <sub>&#64;tabuna</sub> | **270** | 84 | <sub>Russia Lipetsk</sub> |
 | 176 | [Tatyana Elizarova](https://github.com/EnjiRouz) <sub>&#64;EnjiRouz</sub> | **270** | 44 | <sub>Ekaterinburg</sub> |
 | 177 | [VK](https://github.com/vk-com) <sub>&#64;vk-com</sub> | **270** | 1 | <sub>St.Petersburg, Russia</sub> |
@@ -971,8 +971,8 @@
 | 329 | [Artur Idrisov](https://github.com/RealTheOne) <sub>&#64;RealTheOne</sub> | **177** | 16 | <sub>Ufa</sub> |
 | 330 | [Denis](https://github.com/constverum) <sub>&#64;constverum</sub> | **177** | 3 | <sub>Russia</sub> |
 | 331 | [Vlad Shulcz](https://github.com/vshulcz) <sub>&#64;vshulcz</sub> | **176** | 73 | <sub>Moscow</sub> |
-| 332 | [Alexey Avdeev](https://github.com/avdeev) <sub>&#64;avdeev</sub> | **176** | 62 | <sub>Moscow</sub> |
-| 333 | [Oleg Konkov](https://github.com/bakNa2t) <sub>&#64;bakNa2t</sub> | **176** | 38 | <sub>Tula, Russia</sub> |
+| 332 | [Oleg Konkov](https://github.com/bakNa2t) <sub>&#64;bakNa2t</sub> | **176** | 38 | <sub>Tula, Russia</sub> |
+| 333 | [Alexey Avdeev](https://github.com/avdeev) <sub>&#64;avdeev</sub> | **175** | 62 | <sub>Moscow</sub> |
 | 334 | [Nicolas](https://github.com/nicolas-ivanov) <sub>&#64;nicolas-ivanov</sub> | **174** | 35 | <sub>Moscow</sub> |
 | 335 | [Alex](https://github.com/pumPCin) <sub>&#64;pumPCin</sub> | **174** | 20 | <sub>Russia</sub> |
 | 336 | [Anastasiia Nikulina](https://github.com/miracl1e6) <sub>&#64;miracl1e6</sub> | **174** | 19 | <sub>Moscow</sub> |
@@ -1428,12 +1428,12 @@
 | 770 | [Roman Murashov](https://github.com/roman-murashov) <sub>&#64;roman-murashov</sub> | **84** | 443 | <sub>Saint-Petersburg, Russia</sub> |
 | 771 | [Vadim](https://github.com/xBreadyx) <sub>&#64;xBreadyx</sub> | **84** | 198 | <sub>Russia</sub> |
 | 772 | [Ilya Gusev](https://github.com/iGusev) <sub>&#64;iGusev</sub> | **84** | 100 | <sub>Russia, Kazan</sub> |
-| 773 | [Michael Belyaev](https://github.com/usr-sse2) <sub>&#64;usr-sse2</sub> | **84** | 50 | <sub>Moscow, Russia</sub> |
-| 774 | [Dmitry Tsyvtsyn](https://github.com/DmitryTsyvtsyn) <sub>&#64;DmitryTsyvtsyn</sub> | **84** | 38 | <sub>Altai Krai, Barnaul</sub> |
-| 775 | [Victor Orlovsky](https://github.com/viclovsky) <sub>&#64;viclovsky</sub> | **84** | 36 | <sub>Saint Petersburg</sub> |
-| 776 | [Evgeniy Hristoforu](https://github.com/ehristoforu) <sub>&#64;ehristoforu</sub> | **84** | 22 | <sub>Russia</sub> |
-| 777 | [Alexander Starodubtsev](https://github.com/jointime1) <sub>&#64;jointime1</sub> | **84** | 13 | <sub>Russia</sub> |
-| 778 | [Konstantin Fastov](https://github.com/kfastov) <sub>&#64;kfastov</sub> | **83** | 93 | <sub>Moscow, Russia</sub> |
+| 773 | [Konstantin Fastov](https://github.com/kfastov) <sub>&#64;kfastov</sub> | **84** | 93 | <sub>Moscow, Russia</sub> |
+| 774 | [Michael Belyaev](https://github.com/usr-sse2) <sub>&#64;usr-sse2</sub> | **84** | 50 | <sub>Moscow, Russia</sub> |
+| 775 | [Dmitry Tsyvtsyn](https://github.com/DmitryTsyvtsyn) <sub>&#64;DmitryTsyvtsyn</sub> | **84** | 38 | <sub>Altai Krai, Barnaul</sub> |
+| 776 | [Victor Orlovsky](https://github.com/viclovsky) <sub>&#64;viclovsky</sub> | **84** | 36 | <sub>Saint Petersburg</sub> |
+| 777 | [Evgeniy Hristoforu](https://github.com/ehristoforu) <sub>&#64;ehristoforu</sub> | **84** | 22 | <sub>Russia</sub> |
+| 778 | [Alexander Starodubtsev](https://github.com/jointime1) <sub>&#64;jointime1</sub> | **84** | 13 | <sub>Russia</sub> |
 | 779 | [Andrey Akhmichin](https://github.com/nekonomicon) <sub>&#64;nekonomicon</sub> | **83** | 56 | <sub>Yekaterinburg, Russia</sub> |
 | 780 | [Paul Tisunov](https://github.com/tisunov) <sub>&#64;tisunov</sub> | **83** | 38 | <sub>Russia, Voronezh</sub> |
 | 781 | [Sergey Nikitin](https://github.com/pasaran) <sub>&#64;pasaran</sub> | **83** | 31 | <sub>Moscow, Russia</sub> |

@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-23T03:00:12.714Z",
 "terms": {"count":145,"fingerprint":"145:f56f93a7"},
-"termIndex": 0,
+"termIndex": 2,
 "specIndex": 1,
-"active": {"term":"Croatia","kind":"organizations","queue":[{"metric":[0,1],"created":null,"cursor":"Y3Vyc29yOjgwMA==","page":17,"retrieved":800,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-22T08:05:35.879Z","stats":{"splits":26,"leaves":26,"pages":49}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":316,"pages":255,"accounts":10283},
-"updatedAt": "2026-12-22T08:05:35.879Z"
+"stats": {"requests":322,"pages":261,"accounts":10424},
+"updatedAt": "2026-12-24T20:05:04.129Z"
 }

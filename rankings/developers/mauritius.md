@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 618</sub></a> |
+| <a href="../mauritius.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/mauritius.md">🔥<br><sub>Contributors</sub><br><sub>🟡 620</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -773,17 +773,17 @@
 | 139 | [Cédric Poottaren](https://github.com/cedroid09) <sub>&#64;cedroid09</sub> | **14** | 28 | <sub>Mauritius</sub> |
 | 140 | [Farhaan Beeharry](https://github.com/Farhaanbeeharry) <sub>&#64;Farhaanbeeharry</sub> | **14** | 28 | <sub>Mauritius</sub> |
 | 141 | [Kushul Soomaree](https://github.com/kushul) <sub>&#64;kushul</sub> | **14** | 21 | <sub>Mauritius</sub> |
-| 142 | [Paul Schell](https://github.com/paulschell) <sub>&#64;paulschell</sub> | **14** | 15 | <sub>Mauritius</sub> |
-| 143 | [Reeshal Rittoo](https://github.com/reeshal) <sub>&#64;reeshal</sub> | **14** | 15 | <sub>Mauritius</sub> |
-| 144 | [Mcflyhalf](https://github.com/mcflyhalf) <sub>&#64;mcflyhalf</sub> | **14** | 14 | <sub>Mauritius</sub> |
-| 145 | [NDepend](https://github.com/ndepend) <sub>&#64;ndepend</sub> | **14** | 11 | <sub>Mauritius</sub> |
-| 146 | [Yannick Tonta](https://github.com/ytonta) <sub>&#64;ytonta</sub> | **14** | 7 | <sub>Mauritius</sub> |
-| 147 | [Arlon Mukeba](https://github.com/ArlonTM) <sub>&#64;ArlonTM</sub> | **13** | 179 | <sub>Mauritius</sub> |
-| 148 | [chrisgeek07](https://github.com/chrisgeek07) <sub>&#64;chrisgeek07</sub> | **13** | 70 | <sub>Mauritius</sub> |
-| 149 | [Soobratty Anas](https://github.com/Nass2912) <sub>&#64;Nass2912</sub> | **13** | 58 | <sub>Mauritius</sub> |
-| 150 | [Abdurrahman Noor-Ul-Haqq Gurib](https://github.com/Abdurrahman-gurib) <sub>&#64;Abdurrahman-gurib</sub> | **13** | 42 | <sub>Mauritius</sub> |
-| 151 | [Yann Labour](https://github.com/yayann) <sub>&#64;yayann</sub> | **13** | 28 | <sub>Mauritius</sub> |
-| 152 | [Christophe Ramsamy](https://github.com/kyushiro) <sub>&#64;kyushiro</sub> | **13** | 17 | <sub>Mauritius</sub> |
+| 142 | [Reeshal Rittoo](https://github.com/reeshal) <sub>&#64;reeshal</sub> | **14** | 15 | <sub>Mauritius</sub> |
+| 143 | [Mcflyhalf](https://github.com/mcflyhalf) <sub>&#64;mcflyhalf</sub> | **14** | 14 | <sub>Mauritius</sub> |
+| 144 | [NDepend](https://github.com/ndepend) <sub>&#64;ndepend</sub> | **14** | 11 | <sub>Mauritius</sub> |
+| 145 | [Yannick Tonta](https://github.com/ytonta) <sub>&#64;ytonta</sub> | **14** | 7 | <sub>Mauritius</sub> |
+| 146 | [Arlon Mukeba](https://github.com/ArlonTM) <sub>&#64;ArlonTM</sub> | **13** | 179 | <sub>Mauritius</sub> |
+| 147 | [chrisgeek07](https://github.com/chrisgeek07) <sub>&#64;chrisgeek07</sub> | **13** | 70 | <sub>Mauritius</sub> |
+| 148 | [Soobratty Anas](https://github.com/Nass2912) <sub>&#64;Nass2912</sub> | **13** | 58 | <sub>Mauritius</sub> |
+| 149 | [Abdurrahman Noor-Ul-Haqq Gurib](https://github.com/Abdurrahman-gurib) <sub>&#64;Abdurrahman-gurib</sub> | **13** | 42 | <sub>Mauritius</sub> |
+| 150 | [Yann Labour](https://github.com/yayann) <sub>&#64;yayann</sub> | **13** | 28 | <sub>Mauritius</sub> |
+| 151 | [Christophe Ramsamy](https://github.com/kyushiro) <sub>&#64;kyushiro</sub> | **13** | 17 | <sub>Mauritius</sub> |
+| 152 | [Paul Schell](https://github.com/paulschell) <sub>&#64;paulschell</sub> | **13** | 15 | <sub>Mauritius</sub> |
 | 153 | [Akasha](https://github.com/AkashaLilith) <sub>&#64;AkashaLilith</sub> | **13** | 9 | <sub>Mauritius</sub> |
 | 154 | [ankush955](https://github.com/homeshwarpertaub) <sub>&#64;homeshwarpertaub</sub> | **13** | 6 | <sub>Mauritius</sub> |
 | 155 | [Ilya Gurov](https://github.com/IlyaFaer) <sub>&#64;IlyaFaer</sub> | **13** | 2 | <sub>Mauritius</sub> |

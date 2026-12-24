@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/holilayet"><img src="https://avatars.githubusercontent.com/u/277921892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/holilayet"><b>Holi Layet</b></a><br><sub>&#64;holilayet</sub></td>
-<td align="right"><b>3,038</b></td>
+<td align="right"><b>3,040</b></td>
 <td align="right">48</td>
 <td><sub>Bangkok</sub></td>
 </tr>
@@ -263,7 +263,7 @@
 <tr>
 <td align="right">35</td>
 <td><a href="https://github.com/zkan"><img src="https://avatars.githubusercontent.com/u/704794?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zkan"><b>Kan Ouivirach</b></a><br><sub>&#64;zkan</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>490</b></td>
 <td align="right">869</td>
 <td><sub>Bangkok, Thailand</sub></td>
 </tr>
@@ -297,17 +297,17 @@
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/mightyiam"><img src="https://avatars.githubusercontent.com/u/635591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mightyiam"><b>Shahar &quot;Dawn&quot; Or</b></a><br><sub>&#64;mightyiam</sub></td>
-<td align="right"><b>446</b></td>
-<td align="right">201</td>
-<td><sub>Chiang Mai, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
 <td><a href="https://github.com/abc3dz"><img src="https://avatars.githubusercontent.com/u/36600317?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abc3dz"><b>ABC3Dz</b></a><br><sub>&#64;abc3dz</sub></td>
 <td align="right"><b>446</b></td>
 <td align="right">11</td>
 <td><sub>Maesai, Chiangrai, Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
+<td><a href="https://github.com/mightyiam"><img src="https://avatars.githubusercontent.com/u/635591?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mightyiam"><b>Shahar &quot;Dawn&quot; Or</b></a><br><sub>&#64;mightyiam</sub></td>
+<td align="right"><b>445</b></td>
+<td align="right">202</td>
+<td><sub>Chiang Mai, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
@@ -367,17 +367,17 @@
 </tr>
 <tr>
 <td align="right">50</td>
-<td><a href="https://github.com/insthync"><img src="https://avatars.githubusercontent.com/u/2697550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/insthync"><b>Ittipon Teerapruettikulchai</b></a><br><sub>&#64;insthync</sub></td>
-<td align="right"><b>374</b></td>
-<td align="right">165</td>
-<td><sub>Chiang Mai, Thailand</sub></td>
-</tr>
-<tr>
-<td align="right">51</td>
 <td><a href="https://github.com/kittinan"><img src="https://avatars.githubusercontent.com/u/144775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kittinan"><b>Kittinan</b></a><br><sub>&#64;kittinan</sub></td>
 <td align="right"><b>374</b></td>
 <td align="right">111</td>
 <td><sub>Bangkok, Thailand</sub></td>
+</tr>
+<tr>
+<td align="right">51</td>
+<td><a href="https://github.com/insthync"><img src="https://avatars.githubusercontent.com/u/2697550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/insthync"><b>Ittipon Teerapruettikulchai</b></a><br><sub>&#64;insthync</sub></td>
+<td align="right"><b>373</b></td>
+<td align="right">165</td>
+<td><sub>Chiang Mai, Thailand</sub></td>
 </tr>
 <tr>
 <td align="right">52</td>
@@ -1028,12 +1028,12 @@
 | 386 | [Matt Pruitt](https://github.com/guitsaru) <sub>&#64;guitsaru</sub> | **81** | 65 | <sub>Bangkok, Thailand</sub> |
 | 387 | [Alex Prokhorov](https://github.com/megahertz) <sub>&#64;megahertz</sub> | **81** | 53 | <sub>Thailand</sub> |
 | 388 | [Maxim Syabro](https://github.com/syabro) <sub>&#64;syabro</sub> | **81** | 34 | <sub>Bangkok, Thailand</sub> |
-| 389 | [Kirill Korolyov](https://github.com/Dremora) <sub>&#64;Dremora</sub> | **80** | 129 | <sub>Bangkok, Thailand</sub> |
-| 390 | [Suthep Sangvirotjanaphat](https://github.com/surrealist) <sub>&#64;surrealist</sub> | **80** | 124 | <sub>Bangkok Thailand</sub> |
-| 391 | [Kenjiro Sarjonator](https://github.com/kenjiroe) <sub>&#64;kenjiroe</sub> | **80** | 58 | <sub>Thailand</sub> |
-| 392 | [Yo](https://github.com/yuttasakcom) <sub>&#64;yuttasakcom</sub> | **79** | 1,316 | <sub>Bangkok, Thailand</sub> |
-| 393 | [Dmitrii Derepko](https://github.com/xepozz) <sub>&#64;xepozz</sub> | **79** | 248 | <sub>Thailand, Phuket</sub> |
-| 394 | [Kitti U. &#64; Ecosoft](https://github.com/kittiu) <sub>&#64;kittiu</sub> | **79** | 132 | <sub>Bangkok, Thailand</sub> |
+| 389 | [Suthep Sangvirotjanaphat](https://github.com/surrealist) <sub>&#64;surrealist</sub> | **80** | 124 | <sub>Bangkok Thailand</sub> |
+| 390 | [Kenjiro Sarjonator](https://github.com/kenjiroe) <sub>&#64;kenjiroe</sub> | **80** | 58 | <sub>Thailand</sub> |
+| 391 | [Yo](https://github.com/yuttasakcom) <sub>&#64;yuttasakcom</sub> | **79** | 1,316 | <sub>Bangkok, Thailand</sub> |
+| 392 | [Dmitrii Derepko](https://github.com/xepozz) <sub>&#64;xepozz</sub> | **79** | 248 | <sub>Thailand, Phuket</sub> |
+| 393 | [Kitti U. &#64; Ecosoft](https://github.com/kittiu) <sub>&#64;kittiu</sub> | **79** | 132 | <sub>Bangkok, Thailand</sub> |
+| 394 | [Kirill Korolyov](https://github.com/Dremora) <sub>&#64;Dremora</sub> | **79** | 129 | <sub>Bangkok, Thailand</sub> |
 | 395 | [Kaung Myat Kyaw (Barry)](https://github.com/Rhaegar121) <sub>&#64;Rhaegar121</sub> | **79** | 58 | <sub>Bangkok, Thailand</sub> |
 | 396 | [devbanban.com](https://github.com/devbanban) <sub>&#64;devbanban</sub> | **79** | 36 | <sub>Bangkok Thailand</sub> |
 | 397 | [Robin](https://github.com/robinclart) <sub>&#64;robinclart</sub> | **79** | 32 | <sub>Bangkok, Thailand</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 688</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 693</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -397,7 +397,7 @@
 <td align="right">54</td>
 <td><img src="https://github.com/Laith0003.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Laith0003/ux-skill"><b>Laith0003/ux-skill</b></a><br><sub>Design intelligence engine for AI coding tools. A 171-rule anti-AI-slop linter, 160 brand specs, a 7-axis synthesizer,…</sub></td>
 <td align="right"><b>128</b></td>
-<td align="right">13</td>
+<td align="right">14</td>
 <td>Python</td>
 </tr>
 <tr>

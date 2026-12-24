@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 891</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -430,24 +430,24 @@
 </tr>
 <tr>
 <td align="right">59</td>
-<td><a href="https://github.com/clawfire"><img src="https://avatars.githubusercontent.com/u/1178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clawfire"><b>Thibault Milan</b></a><br><sub>&#64;clawfire</sub></td>
-<td align="right"><b>81</b></td>
-<td align="right">73</td>
-<td><sub>Luxembourg</sub></td>
-</tr>
-<tr>
-<td align="right">60</td>
 <td><a href="https://github.com/romarioarruda"><img src="https://avatars.githubusercontent.com/u/35845386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/romarioarruda"><b>Romário Arruda</b></a><br><sub>&#64;romarioarruda</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">87</td>
 <td><sub>Luxemburg</sub></td>
 </tr>
 <tr>
-<td align="right">61</td>
+<td align="right">60</td>
 <td><a href="https://github.com/geoffreycrofte"><img src="https://avatars.githubusercontent.com/u/452767?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/geoffreycrofte"><b>Geoffrey Crofte</b></a><br><sub>&#64;geoffreycrofte</sub></td>
 <td align="right"><b>79</b></td>
 <td align="right">81</td>
 <td><sub>Luxembourg, Luxembourg</sub></td>
+</tr>
+<tr>
+<td align="right">61</td>
+<td><a href="https://github.com/clawfire"><img src="https://avatars.githubusercontent.com/u/1178?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/clawfire"><b>Thibault Milan</b></a><br><sub>&#64;clawfire</sub></td>
+<td align="right"><b>79</b></td>
+<td align="right">73</td>
+<td><sub>Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">62</td>
@@ -822,13 +822,13 @@
 | 188 | [seryuroot](https://github.com/Seryu-Ub) <sub>&#64;Seryu-Ub</sub> | **33** | 5 | <sub>Luxembourg</sub> |
 | 189 | [Artur Carvalho](https://github.com/arturcarvalho) <sub>&#64;arturcarvalho</sub> | **32** | 79 | <sub>Luxembourg</sub> |
 | 190 | [Andrey Gerasimov](https://github.com/geri4) <sub>&#64;geri4</sub> | **32** | 63 | <sub>Luxembourg</sub> |
-| 191 | [Francois Planque](https://github.com/fplanque) <sub>&#64;fplanque</sub> | **32** | 13 | <sub>Luxembourg</sub> |
-| 192 | [Shishir Agrawal](https://github.com/Agrawal-31) <sub>&#64;Agrawal-31</sub> | **32** | 10 | <sub>Luxembourg</sub> |
-| 193 | [Halil Erdoğan](https://github.com/halil-erdogan) <sub>&#64;halil-erdogan</sub> | **32** | 9 | <sub>Luxembourg</sub> |
-| 194 | [Odon](https://github.com/IAMOdon) <sub>&#64;IAMOdon</sub> | **32** | 6 | <sub>Luxembourg</sub> |
-| 195 | [Mauro](https://github.com/fireantology) <sub>&#64;fireantology</sub> | **32** | 4 | <sub>Luxembourg</sub> |
-| 196 | [Bernard Sadaka](https://github.com/SDKAAA) <sub>&#64;SDKAAA</sub> | **31** | 148 | <sub>Luxembourg</sub> |
-| 197 | [Maximilian Fünfgeld](https://github.com/Fuenfgeld) <sub>&#64;Fuenfgeld</sub> | **31** | 38 | <sub>Luxembourg</sub> |
+| 191 | [Maximilian Fünfgeld](https://github.com/Fuenfgeld) <sub>&#64;Fuenfgeld</sub> | **32** | 39 | <sub>Luxembourg</sub> |
+| 192 | [Francois Planque](https://github.com/fplanque) <sub>&#64;fplanque</sub> | **32** | 13 | <sub>Luxembourg</sub> |
+| 193 | [Shishir Agrawal](https://github.com/Agrawal-31) <sub>&#64;Agrawal-31</sub> | **32** | 10 | <sub>Luxembourg</sub> |
+| 194 | [Halil Erdoğan](https://github.com/halil-erdogan) <sub>&#64;halil-erdogan</sub> | **32** | 9 | <sub>Luxembourg</sub> |
+| 195 | [Odon](https://github.com/IAMOdon) <sub>&#64;IAMOdon</sub> | **32** | 6 | <sub>Luxembourg</sub> |
+| 196 | [Mauro](https://github.com/fireantology) <sub>&#64;fireantology</sub> | **32** | 4 | <sub>Luxembourg</sub> |
+| 197 | [Bernard Sadaka](https://github.com/SDKAAA) <sub>&#64;SDKAAA</sub> | **31** | 148 | <sub>Luxembourg</sub> |
 | 198 | [Luis Leiva](https://github.com/luileito) <sub>&#64;luileito</sub> | **31** | 38 | <sub>Luxembourg</sub> |
 | 199 | [Fabian Lauer](https://github.com/FabianLauer) <sub>&#64;FabianLauer</sub> | **31** | 33 | <sub>Luxembourg</sub> |
 | 200 | [Yanis Bendahmane](https://github.com/MrStrikes) <sub>&#64;MrStrikes</sub> | **31** | 24 | <sub>Luxembourg</sub> |

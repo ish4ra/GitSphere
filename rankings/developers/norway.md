@@ -445,7 +445,7 @@
 <tr>
 <td align="right">61</td>
 <td><a href="https://github.com/jschicht"><img src="https://avatars.githubusercontent.com/u/6486883?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jschicht"><b>Joakim Schicht</b></a><br><sub>&#64;jschicht</sub></td>
-<td align="right"><b>513</b></td>
+<td align="right"><b>514</b></td>
 <td align="right">44</td>
 <td><sub>Norway, Bergen</sub></td>
 </tr>
@@ -480,7 +480,7 @@
 <tr>
 <td align="right">66</td>
 <td><a href="https://github.com/evenstensberg"><img src="https://avatars.githubusercontent.com/u/16735925?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evenstensberg"><b>Even Stensberg</b></a><br><sub>&#64;evenstensberg</sub></td>
-<td align="right"><b>480</b></td>
+<td align="right"><b>481</b></td>
 <td align="right">150</td>
 <td><sub>🇳🇴</sub></td>
 </tr>
@@ -522,7 +522,7 @@
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/bykowski"><img src="https://avatars.githubusercontent.com/u/8548241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bykowski"><b>Przemysław Bykowski</b></a><br><sub>&#64;bykowski</sub></td>
-<td align="right"><b>432</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">185</td>
 <td><sub>Norway</sub></td>
 </tr>

@@ -937,14 +937,14 @@
 | 101 | [Jiajie Lu](https://github.com/ranpo0908) <sub>&#64;ranpo0908</sub> | **15** | 13 | 0 | 0 | 0 |
 | 102 | [Sandhiya Shree](https://github.com/sandhiya-shree) <sub>&#64;sandhiya-shree</sub> | **15** | 12 | 0 | 0 | 0 |
 | 103 | [Franz Christian Gonzales](https://github.com/Franz2332) <sub>&#64;Franz2332</sub> | **15** | 11 | 0 | 0 | 0 |
-| 104 | [Timothy Tse](https://github.com/ttse76) <sub>&#64;ttse76</sub> | **14** | 13 | 0 | 0 | 0 |
-| 105 | [Amjad Hasnain](https://github.com/mjfocus19) <sub>&#64;mjfocus19</sub> | **14** | 11 | 0 | 0 | 0 |
-| 106 | [Blade Spanswick](https://github.com/hydrojava) <sub>&#64;hydrojava</sub> | **14** | 6 | 1 | 0 | 0 |
-| 107 | [Sarvajit Karanth](https://github.com/SarvajitKaranth) <sub>&#64;SarvajitKaranth</sub> | **13** | 12 | 0 | 0 | 0 |
-| 108 | [Siwagorn Soper](https://github.com/siwagornsoper) <sub>&#64;siwagornsoper</sub> | **13** | 12 | 0 | 0 | 0 |
-| 109 | [Ariel Barclay](https://github.com/ayo3able) <sub>&#64;ayo3able</sub> | **13** | 10 | 0 | 0 | 0 |
-| 110 | [Md Mozammel Hoque](https://github.com/mmhoque16) <sub>&#64;mmhoque16</sub> | **13** | 4 | 0 | 0 | 0 |
-| 111 | [Sahar Vacnich](https://github.com/saharVac) <sub>&#64;saharVac</sub> | **12** | 12 | 0 | 0 | 0 |
+| 104 | [Amjad Hasnain](https://github.com/mjfocus19) <sub>&#64;mjfocus19</sub> | **14** | 11 | 0 | 0 | 0 |
+| 105 | [Blade Spanswick](https://github.com/hydrojava) <sub>&#64;hydrojava</sub> | **14** | 6 | 1 | 0 | 0 |
+| 106 | [Sarvajit Karanth](https://github.com/SarvajitKaranth) <sub>&#64;SarvajitKaranth</sub> | **13** | 12 | 0 | 0 | 0 |
+| 107 | [Siwagorn Soper](https://github.com/siwagornsoper) <sub>&#64;siwagornsoper</sub> | **13** | 12 | 0 | 0 | 0 |
+| 108 | [Ariel Barclay](https://github.com/ayo3able) <sub>&#64;ayo3able</sub> | **13** | 10 | 0 | 0 | 0 |
+| 109 | [Md Mozammel Hoque](https://github.com/mmhoque16) <sub>&#64;mmhoque16</sub> | **13** | 4 | 0 | 0 | 0 |
+| 110 | [Sahar Vacnich](https://github.com/saharVac) <sub>&#64;saharVac</sub> | **12** | 12 | 0 | 0 | 0 |
+| 111 | [Timothy Tse](https://github.com/ttse76) <sub>&#64;ttse76</sub> | **12** | 11 | 0 | 0 | 0 |
 | 112 | [SEZER CARPAN](https://github.com/grafiktasarim) <sub>&#64;grafiktasarim</sub> | **12** | 11 | 0 | 0 | 0 |
 | 113 | [Zaid The Admin](https://github.com/Zaid609) <sub>&#64;Zaid609</sub> | **12** | 10 | 0 | 0 | 0 |
 | 114 | [Jeremy Alosio](https://github.com/JeremyAlosio) <sub>&#64;JeremyAlosio</sub> | **12** | 7 | 0 | 0 | 0 |

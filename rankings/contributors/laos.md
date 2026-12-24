@@ -1069,8 +1069,8 @@
 | 233 | [Dethsavanh Souliya](https://github.com/verak7rx8qk) <sub>&#64;verak7rx8qk</sub> | **2** | 0 | 0 | 0 | 0 |
 | 234 | [LeoDesu](https://github.com/LeoDesu) <sub>&#64;LeoDesu</sub> | **1** | 1 | 0 | 0 | 0 |
 | 235 | [Meng Moua✅](https://github.com/Meng221) <sub>&#64;Meng221</sub> | **1** | 1 | 0 | 0 | 0 |
-| 236 | [Phumvilay383828](https://github.com/Phumvilay383828) <sub>&#64;Phumvilay383828</sub> | **1** | 1 | 0 | 0 | 0 |
-| 237 | [Aphisit Rasphong](https://github.com/Aekzy) <sub>&#64;Aekzy</sub> | **1** | 1 | 0 | 0 | 0 |
+| 236 | [Aphisit Rasphong](https://github.com/Aekzy) <sub>&#64;Aekzy</sub> | **1** | 1 | 0 | 0 | 0 |
+| 237 | [Phumvilay383828](https://github.com/Phumvilay383828) <sub>&#64;Phumvilay383828</sub> | **1** | 1 | 0 | 0 | 0 |
 | 238 | [Sengxay Xayachack](https://github.com/frankxayachack) <sub>&#64;frankxayachack</sub> | **1** | 0 | 0 | 0 | 0 |
 | 239 | [ASIP KKT](https://github.com/SipVoidmnt) <sub>&#64;SipVoidmnt</sub> | **1** | 0 | 0 | 0 | 0 |
 | 240 | [Glaurung Silvermist](https://github.com/glaurungsilvermist) <sub>&#64;glaurungsilvermist</sub> | **1** | 0 | 0 | 0 | 0 |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 882</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -850,11 +850,11 @@
 | 216 | [Fahd Rahali](https://github.com/fahdrahali) <sub>&#64;fahdrahali</sub> | **64** | 59 | <sub>Tunisia</sub> |
 | 217 | [Yosra Skhiri](https://github.com/YosraSkhiri) <sub>&#64;YosraSkhiri</sub> | **64** | 8 | <sub>Tunisia</sub> |
 | 218 | [Chehir Dhawedi](https://github.com/thevexx) <sub>&#64;thevexx</sub> | **63** | 74 | <sub>Tunisia</sub> |
-| 219 | [hedi](https://github.com/hedi72) <sub>&#64;hedi72</sub> | **63** | 69 | <sub>Tunisia</sub> |
-| 220 | [Oussama Escanor](https://github.com/0xtn) <sub>&#64;0xtn</sub> | **63** | 4 | <sub>Tunisia</sub> |
-| 221 | [Ben Youssef Wael](https://github.com/waelby99) <sub>&#64;waelby99</sub> | **62** | 88 | <sub>La Sokra, Ariena, Tunisia</sub> |
-| 222 | [Mohamed Bechir Mejri](https://github.com/MohamedBechirMejri) <sub>&#64;MohamedBechirMejri</sub> | **62** | 77 | <sub>Tunisia</sub> |
-| 223 | [Ayoub Ghozzi](https://github.com/ghozziayoub) <sub>&#64;ghozziayoub</sub> | **62** | 72 | <sub>Tunis , Tunisia</sub> |
+| 219 | [Oussama Escanor](https://github.com/0xtn) <sub>&#64;0xtn</sub> | **63** | 4 | <sub>Tunisia</sub> |
+| 220 | [Ben Youssef Wael](https://github.com/waelby99) <sub>&#64;waelby99</sub> | **62** | 88 | <sub>La Sokra, Ariena, Tunisia</sub> |
+| 221 | [Mohamed Bechir Mejri](https://github.com/MohamedBechirMejri) <sub>&#64;MohamedBechirMejri</sub> | **62** | 77 | <sub>Tunisia</sub> |
+| 222 | [Ayoub Ghozzi](https://github.com/ghozziayoub) <sub>&#64;ghozziayoub</sub> | **62** | 72 | <sub>Tunis , Tunisia</sub> |
+| 223 | [hedi](https://github.com/hedi72) <sub>&#64;hedi72</sub> | **62** | 69 | <sub>Tunisia</sub> |
 | 224 | [Louay Oudi](https://github.com/Maokli) <sub>&#64;Maokli</sub> | **62** | 40 | <sub>Tunisia</sub> |
 | 225 | [Achraf Khazri](https://github.com/GuiltyNeuron) <sub>&#64;GuiltyNeuron</sub> | **62** | 26 | <sub>Tunis, Tunisia</sub> |
 | 226 | [Dhia Mejri](https://github.com/Dhia-dev) <sub>&#64;Dhia-dev</sub> | **62** | 4 | <sub>Tunisia</sub> |

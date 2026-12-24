@@ -453,7 +453,7 @@
 <td align="right">62</td>
 <td><a href="https://github.com/evaferreira"><img src="https://avatars.githubusercontent.com/u/5454742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evaferreira"><b>María Evangelina Ferreira</b></a><br><sub>&#64;evaferreira</sub></td>
 <td align="right"><b>495</b></td>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
@@ -465,17 +465,17 @@
 </tr>
 <tr>
 <td align="right">64</td>
+<td><a href="https://github.com/tiago1820"><img src="https://avatars.githubusercontent.com/u/14056202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiago1820"><b>Tiago de Oliveira</b></a><br><sub>&#64;tiago1820</sub></td>
+<td align="right"><b>483</b></td>
+<td align="right">59</td>
+<td><sub>Buenos Aires, Argentina</sub></td>
+</tr>
+<tr>
+<td align="right">65</td>
 <td><a href="https://github.com/ArielBetancud22"><img src="https://avatars.githubusercontent.com/u/105942321?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ArielBetancud22"><b>Ariel Betancud</b></a><br><sub>&#64;ArielBetancud22</sub></td>
 <td align="right"><b>483</b></td>
 <td align="right">44</td>
 <td><sub>Guaymallén Mendoza Argentina</sub></td>
-</tr>
-<tr>
-<td align="right">65</td>
-<td><a href="https://github.com/tiago1820"><img src="https://avatars.githubusercontent.com/u/14056202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tiago1820"><b>Tiago de Oliveira</b></a><br><sub>&#64;tiago1820</sub></td>
-<td align="right"><b>482</b></td>
-<td align="right">59</td>
-<td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">66</td>
@@ -515,14 +515,14 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/kredensir"><img src="https://avatars.githubusercontent.com/u/113049901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kredensir"><b>Boris Kredensir</b></a><br><sub>&#64;kredensir</sub></td>
-<td align="right"><b>466</b></td>
+<td align="right"><b>469</b></td>
 <td align="right">31</td>
 <td><sub>Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">72</td>
 <td><a href="https://github.com/mdev-repos"><img src="https://avatars.githubusercontent.com/u/168182203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mdev-repos"><b>mdev</b></a><br><sub>&#64;mdev-repos</sub></td>
-<td align="right"><b>465</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">19</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
@@ -544,7 +544,7 @@
 <td align="right">75</td>
 <td><a href="https://github.com/flesler"><img src="https://avatars.githubusercontent.com/u/38258?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flesler"><b>Ariel Flesler</b></a><br><sub>&#64;flesler</sub></td>
 <td align="right"><b>449</b></td>
-<td align="right">89</td>
+<td align="right">78</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/polsebas"><img src="https://avatars.githubusercontent.com/u/7651123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polsebas"><b>Pol</b></a><br><sub>&#64;polsebas</sub></td>
-<td align="right"><b>418</b></td>
+<td align="right"><b>419</b></td>
 <td align="right">27</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

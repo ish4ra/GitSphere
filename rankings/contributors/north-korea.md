@@ -99,9 +99,9 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/AmbitiousJun"><img src="https://avatars.githubusercontent.com/u/82942584?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmbitiousJun"><b>小陈</b></a><br><sub>&#64;AmbitiousJun · 19 followers</sub></td>
-<td align="right"><b>371</b></td>
-<td align="right">285</td>
-<td align="right">80</td>
+<td align="right"><b>374</b></td>
+<td align="right">287</td>
+<td align="right">81</td>
 <td align="right">2</td>
 <td align="right">1</td>
 </tr>
@@ -126,8 +126,8 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/dofera"><img src="https://avatars.githubusercontent.com/u/60768559?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dofera"><b>Dofera</b></a><br><sub>&#64;dofera · 26 followers</sub></td>
-<td align="right"><b>231</b></td>
-<td align="right">231</td>
+<td align="right"><b>228</b></td>
+<td align="right">228</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1056,7 +1056,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [Lurben Flurbenstein](https://github.com/mdlsvensson) <sub>&#64;mdlsvensson</sub> | **940** | #1 |
-| 🥈 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **80** | #9 |
+| 🥈 | [小陈](https://github.com/AmbitiousJun) <sub>&#64;AmbitiousJun</sub> | **81** | #9 |
 | 🥉 | [Archo](https://github.com/3looolyyy) <sub>&#64;3looolyyy</sub> | **71** | #13 |
 | 4 | [ShrimpScript](https://github.com/ShrimpScript) <sub>&#64;ShrimpScript</sub> | **61** | #10 |
 | 5 | [Boye Sjo](https://github.com/boyesjo) <sub>&#64;boyesjo</sub> | **31** | #25 |

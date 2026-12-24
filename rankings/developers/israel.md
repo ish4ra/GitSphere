@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/ronami"><img src="https://avatars.githubusercontent.com/u/5484230?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ronami"><b>Ronen Amiel</b></a><br><sub>&#64;ronami</sub></td>
-<td align="right"><b>544</b></td>
+<td align="right"><b>545</b></td>
 <td align="right">30</td>
 <td><sub>Tel Aviv Yafo, Israel</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/idoshamun"><img src="https://avatars.githubusercontent.com/u/1993245?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/idoshamun"><b>Ido Shamun</b></a><br><sub>&#64;idoshamun</sub></td>
-<td align="right"><b>535</b></td>
+<td align="right"><b>536</b></td>
 <td align="right">67</td>
 <td><sub>Israel</sub></td>
 </tr>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/viler-int10h"><img src="https://avatars.githubusercontent.com/u/70486476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viler-int10h"><b>VileR</b></a><br><sub>&#64;viler-int10h</sub></td>
-<td align="right"><b>223</b></td>
-<td align="right">9</td>
-<td><sub>B800:0000, Israel</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/KingYes"><img src="https://avatars.githubusercontent.com/u/902548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingYes"><b>Yakir Sitbon</b></a><br><sub>&#64;KingYes</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">38</td>
 <td><sub>Israel</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/viler-int10h"><img src="https://avatars.githubusercontent.com/u/70486476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viler-int10h"><b>VileR</b></a><br><sub>&#64;viler-int10h</sub></td>
+<td align="right"><b>222</b></td>
+<td align="right">9</td>
+<td><sub>B800:0000, Israel</sub></td>
 </tr>
 </tbody>
 </table>
@@ -1040,19 +1040,19 @@
 | 398 | [Josh Reuben](https://github.com/jreuben11) <sub>&#64;jreuben11</sub> | **66** | 498 | <sub>Israel</sub> |
 | 399 | [Roman Shterenzon](https://github.com/romanbsd) <sub>&#64;romanbsd</sub> | **66** | 196 | <sub>Israel</sub> |
 | 400 | [Chen Asraf](https://github.com/chenasraf) <sub>&#64;chenasraf</sub> | **66** | 99 | <sub>Israel</sub> |
-| 401 | [LironH](https://github.com/LironHazan) <sub>&#64;LironHazan</sub> | **66** | 88 | <sub>Tel Aviv Israel</sub> |
-| 402 | [Alex Cohn](https://github.com/alexcohn) <sub>&#64;alexcohn</sub> | **66** | 60 | <sub>Rehovot, Israel</sub> |
-| 403 | [Or Elimelech](https://github.com/vic3lord) <sub>&#64;vic3lord</sub> | **66** | 54 | <sub>Israel</sub> |
-| 404 | [Barak Amar](https://github.com/nopcoder) <sub>&#64;nopcoder</sub> | **66** | 50 | <sub>Israel</sub> |
-| 405 | [Ron Masas](https://github.com/masasron) <sub>&#64;masasron</sub> | **66** | 46 | <sub>Israel</sub> |
-| 406 | [Eran Shmil](https://github.com/eranshmil) <sub>&#64;eranshmil</sub> | **66** | 38 | <sub>Israel</sub> |
-| 407 | [Elad Alfassa](https://github.com/elad661) <sub>&#64;elad661</sub> | **66** | 28 | <sub>Israel</sub> |
-| 408 | [Shahar Glazner](https://github.com/shahargl) <sub>&#64;shahargl</sub> | **66** | 25 | <sub>Tel Aviv, Israel</sub> |
-| 409 | [Itay Schechner](https://github.com/itays123) <sub>&#64;itays123</sub> | **66** | 24 | <sub>Israel</sub> |
-| 410 | [Eitan Blumin](https://github.com/EitanBlumin) <sub>&#64;EitanBlumin</sub> | **66** | 23 | <sub>Israel</sub> |
-| 411 | [Evgenii Lazarev](https://github.com/eslazarev) <sub>&#64;eslazarev</sub> | **66** | 0 | <sub>Tel Aviv</sub> |
-| 412 | [Meir Blachman](https://github.com/Meir017) <sub>&#64;Meir017</sub> | **65** | 147 | <sub>Israel</sub> |
-| 413 | [Matan Borenkraout](https://github.com/MatanBobi) <sub>&#64;MatanBobi</sub> | **65** | 98 | <sub>Tel Aviv, Israel</sub> |
+| 401 | [Alex Cohn](https://github.com/alexcohn) <sub>&#64;alexcohn</sub> | **66** | 60 | <sub>Rehovot, Israel</sub> |
+| 402 | [Or Elimelech](https://github.com/vic3lord) <sub>&#64;vic3lord</sub> | **66** | 54 | <sub>Israel</sub> |
+| 403 | [Barak Amar](https://github.com/nopcoder) <sub>&#64;nopcoder</sub> | **66** | 50 | <sub>Israel</sub> |
+| 404 | [Ron Masas](https://github.com/masasron) <sub>&#64;masasron</sub> | **66** | 46 | <sub>Israel</sub> |
+| 405 | [Eran Shmil](https://github.com/eranshmil) <sub>&#64;eranshmil</sub> | **66** | 38 | <sub>Israel</sub> |
+| 406 | [Elad Alfassa](https://github.com/elad661) <sub>&#64;elad661</sub> | **66** | 28 | <sub>Israel</sub> |
+| 407 | [Shahar Glazner](https://github.com/shahargl) <sub>&#64;shahargl</sub> | **66** | 25 | <sub>Tel Aviv, Israel</sub> |
+| 408 | [Itay Schechner](https://github.com/itays123) <sub>&#64;itays123</sub> | **66** | 24 | <sub>Israel</sub> |
+| 409 | [Eitan Blumin](https://github.com/EitanBlumin) <sub>&#64;EitanBlumin</sub> | **66** | 23 | <sub>Israel</sub> |
+| 410 | [Evgenii Lazarev](https://github.com/eslazarev) <sub>&#64;eslazarev</sub> | **66** | 0 | <sub>Tel Aviv</sub> |
+| 411 | [Meir Blachman](https://github.com/Meir017) <sub>&#64;Meir017</sub> | **65** | 147 | <sub>Israel</sub> |
+| 412 | [Matan Borenkraout](https://github.com/MatanBobi) <sub>&#64;MatanBobi</sub> | **65** | 98 | <sub>Tel Aviv, Israel</sub> |
+| 413 | [LironH](https://github.com/LironHazan) <sub>&#64;LironHazan</sub> | **65** | 88 | <sub>Tel Aviv Israel</sub> |
 | 414 | [Ran Mizrahi](https://github.com/ranm8) <sub>&#64;ranm8</sub> | **65** | 35 | <sub>Israel</sub> |
 | 415 | [Artiom Lichtenstein](https://github.com/ArtiomL) <sub>&#64;ArtiomL</sub> | **65** | 23 | <sub>Israel</sub> |
 | 416 | [Karthik Inbasekar](https://github.com/krakhit) <sub>&#64;krakhit</sub> | **65** | 14 | <sub>Tel Aviv, Israel</sub> |
@@ -1670,13 +1670,13 @@
 | Tel-Aviv | 31 | █▎ | #20 <a href="https://github.com/eladb">&#64;eladb</a> |
 | Jerusalem | 27 | █▏ | #59 <a href="https://github.com/bennypowers">&#64;bennypowers</a> |
 | Haifa | 24 | █ | #128 <a href="https://github.com/Randl">&#64;Randl</a> |
-| Rehovot | 5 | ▎ | #402 <a href="https://github.com/alexcohn">&#64;alexcohn</a> |
+| Rehovot | 5 | ▎ | #401 <a href="https://github.com/alexcohn">&#64;alexcohn</a> |
 | Kfar Saba | 4 | ▏ | #29 <a href="https://github.com/goldshtn">&#64;goldshtn</a> |
 | Ramat Gan | 4 | ▏ | #54 <a href="https://github.com/zsuraski">&#64;zsuraski</a> |
 | Herzliya | 3 | ▏ | #26 <a href="https://github.com/avikivity">&#64;avikivity</a> |
 | Raanana | 3 | ▏ | #106 <a href="https://github.com/t0mer">&#64;t0mer</a> |
 | Tel Aviv-Yafo | 3 | ▏ | #361 <a href="https://github.com/hamatoyogi">&#64;hamatoyogi</a> |
-| Tel Aviv Israel | 3 | ▏ | #401 <a href="https://github.com/LironHazan">&#64;LironHazan</a> |
+| Tel Aviv Israel | 3 | ▏ | #413 <a href="https://github.com/LironHazan">&#64;LironHazan</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 

@@ -788,14 +788,14 @@
 | 154 | [Chris Hudson](https://github.com/itschrishudson) <sub>&#64;itschrishudson</sub> | **0** | 4 | <sub>Grand Cayman, Cayman Islands</sub> |
 | 155 | [JP](https://github.com/jp-belanger) <sub>&#64;jp-belanger</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
 | 156 | [Leander](https://github.com/LeanderBell) <sub>&#64;LeanderBell</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
-| 157 | [Naveen M](https://github.com/naveen-25) <sub>&#64;naveen-25</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
-| 158 | [shrewsleokarshiev](https://github.com/shrewsleokarshiev) <sub>&#64;shrewsleokarshiev</sub> | **0** | 4 | <sub>Cayman Islands (KY)</sub> |
-| 159 | [YeBoiMemerTeamer](https://github.com/YeBoiMemerTeamer) <sub>&#64;YeBoiMemerTeamer</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
-| 160 | [Serge S.](https://github.com/criticalgears) <sub>&#64;criticalgears</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
-| 161 | [FARGOCASHPAY](https://github.com/FARGOCASHPAY) <sub>&#64;FARGOCASHPAY</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
-| 162 | [GISC LoanCoin (GIS) ICO](https://github.com/GISCORP) <sub>&#64;GISCORP</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
-| 163 | [martin-saldinger](https://github.com/martin-saldinger) <sub>&#64;martin-saldinger</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
-| 164 | [Mr. Nickson](https://github.com/mrnickson-hue) <sub>&#64;mrnickson-hue</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
+| 157 | [Mr. Nickson](https://github.com/mrnickson-hue) <sub>&#64;mrnickson-hue</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
+| 158 | [Naveen M](https://github.com/naveen-25) <sub>&#64;naveen-25</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
+| 159 | [shrewsleokarshiev](https://github.com/shrewsleokarshiev) <sub>&#64;shrewsleokarshiev</sub> | **0** | 4 | <sub>Cayman Islands (KY)</sub> |
+| 160 | [YeBoiMemerTeamer](https://github.com/YeBoiMemerTeamer) <sub>&#64;YeBoiMemerTeamer</sub> | **0** | 4 | <sub>Cayman Islands</sub> |
+| 161 | [Serge S.](https://github.com/criticalgears) <sub>&#64;criticalgears</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
+| 162 | [FARGOCASHPAY](https://github.com/FARGOCASHPAY) <sub>&#64;FARGOCASHPAY</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
+| 163 | [GISC LoanCoin (GIS) ICO](https://github.com/GISCORP) <sub>&#64;GISCORP</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
+| 164 | [martin-saldinger](https://github.com/martin-saldinger) <sub>&#64;martin-saldinger</sub> | **0** | 3 | <sub>Cayman Islands</sub> |
 | 165 | [Aleks Pausak](https://github.com/pausak) <sub>&#64;pausak</sub> | **0** | 3 | <sub>Grand Cayman</sub> |
 | 166 | [皇珠子](https://github.com/sslib) <sub>&#64;sslib</sub> | **0** | 3 | <sub>开曼群岛</sub> |
 | 167 | [David Clark](https://github.com/345dave) <sub>&#64;345dave</sub> | **0** | 2 | <sub>Cayman Islands</sub> |
