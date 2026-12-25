@@ -803,7 +803,7 @@
 | 169 | [Douglas Ramalho Motta](https://github.com/douglasramalho) <sub>&#64;douglasramalho</sub> | **235** | 63 | <sub>Porto - Portugal</sub> |
 | 170 | [César Augusto Nogueira](https://github.com/CesarNog) <sub>&#64;CesarNog</sub> | **234** | 177 | <sub>Vila Real, Portugal</sub> |
 | 171 | [Bruno Gaspar](https://github.com/brunogaspar) <sub>&#64;brunogaspar</sub> | **233** | 5 | <sub>Aveiro, Portugal</sub> |
-| 172 | [Pedro Minatel](https://github.com/pedrominatel) <sub>&#64;pedrominatel</sub> | **227** | 137 | <sub>Portugal</sub> |
+| 172 | [Pedro Minatel](https://github.com/pedrominatel) <sub>&#64;pedrominatel</sub> | **228** | 137 | <sub>Portugal</sub> |
 | 173 | [Bruno Bernardino](https://github.com/BrunoBernardino) <sub>&#64;BrunoBernardino</sub> | **227** | 59 | <sub>Porto, Portugal</sub> |
 | 174 | [Fabio Pagoti](https://github.com/fabiopagoti) <sub>&#64;fabiopagoti</sub> | **226** | 158 | <sub>Portugal</sub> |
 | 175 | [Jordan Zimmerman](https://github.com/Randgalt) <sub>&#64;Randgalt</sub> | **225** | 84 | <sub>Azeitão, Portugal</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 63 followers.
+- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 63 followers.
 - **Location discovery:** term 0 of 108 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

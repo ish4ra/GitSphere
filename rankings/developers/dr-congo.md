@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/JonathanMonga"><img src="https://avatars.githubusercontent.com/u/16438669?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JonathanMonga"><b>Jomo</b></a><br><sub>&#64;JonathanMonga</sub></td>
-<td align="right"><b>215</b></td>
+<td align="right"><b>214</b></td>
 <td align="right">51</td>
 <td><sub>Lubumbashi, Katanga, DR Congo</sub></td>
 </tr>
@@ -1001,8 +1001,8 @@
 | 359 | [PatriceKalwira](https://github.com/PatriceRoot) <sub>&#64;PatriceRoot</sub> | **7** | 27 | <sub>Goma, DRC</sub> |
 | 360 | [Yanice](https://github.com/yanicemdl04) <sub>&#64;yanicemdl04</sub> | **7** | 27 | <sub>Kinshasa\DRC</sub> |
 | 361 | [Benjamin Tondase](https://github.com/BenNdase) <sub>&#64;BenNdase</sub> | **7** | 26 | <sub>Kinshasa, DR Congo</sub> |
-| 362 | [Vankembo](https://github.com/medivankembo) <sub>&#64;medivankembo</sub> | **7** | 24 | <sub>Kinshasa/DRC</sub> |
-| 363 | [Yohanan Miteo](https://github.com/elYoha17) <sub>&#64;elYoha17</sub> | **7** | 22 | <sub>Kinshasa</sub> |
+| 362 | [Yohanan Miteo](https://github.com/elYoha17) <sub>&#64;elYoha17</sub> | **7** | 24 | <sub>Kinshasa</sub> |
+| 363 | [Vankembo](https://github.com/medivankembo) <sub>&#64;medivankembo</sub> | **7** | 24 | <sub>Kinshasa/DRC</sub> |
 | 364 | [StifflerPino](https://github.com/JospinKanane) <sub>&#64;JospinKanane</sub> | **7** | 22 | <sub>Gome DRC</sub> |
 | 365 | [MichMav](https://github.com/hakashimav) <sub>&#64;hakashimav</sub> | **7** | 21 | <sub>RD Congo / Kinshasa</sub> |
 | 366 | [Jared-Alexandre Kapila](https://github.com/Jarax73) <sub>&#64;Jarax73</sub> | **7** | 21 | <sub>Kinshasa</sub> |
@@ -1519,18 +1519,18 @@
 | 861 | [MASS MDH](https://github.com/Masshen) <sub>&#64;Masshen</sub> | **1** | 28 | <sub>Kinshasa</sub> |
 | 862 | [maximederoeux](https://github.com/maximederoeux) <sub>&#64;maximederoeux</sub> | **1** | 27 | <sub>Kinshasa, DRC</sub> |
 | 863 | [oscar mulume](https://github.com/OscarMulume) <sub>&#64;OscarMulume</sub> | **1** | 27 | <sub>kinshasa</sub> |
-| 864 | [Jessy Djonga](https://github.com/djelka243) <sub>&#64;djelka243</sub> | **1** | 25 | <sub>Kinshasa, RDC</sub> |
-| 865 | [Strat mil&#39;s](https://github.com/Strategiemilambopaul) <sub>&#64;Strategiemilambopaul</sub> | **1** | 25 | <sub>kinshasa</sub> |
-| 866 | [Senior Sensei Kalambay](https://github.com/Sympa-dev) <sub>&#64;Sympa-dev</sub> | **1** | 25 | <sub>Kinshasa</sub> |
+| 864 | [Strat mil&#39;s](https://github.com/Strategiemilambopaul) <sub>&#64;Strategiemilambopaul</sub> | **1** | 26 | <sub>kinshasa</sub> |
+| 865 | [Senior Sensei Kalambay](https://github.com/Sympa-dev) <sub>&#64;Sympa-dev</sub> | **1** | 26 | <sub>Kinshasa</sub> |
+| 866 | [Jessy Djonga](https://github.com/djelka243) <sub>&#64;djelka243</sub> | **1** | 25 | <sub>Kinshasa, RDC</sub> |
 | 867 | [Yannick Magayane](https://github.com/YannickMagayane) <sub>&#64;YannickMagayane</sub> | **1** | 25 | <sub>Lubumbashi</sub> |
 | 868 | [Divin Ntwali](https://github.com/divinntwali119) <sub>&#64;divinntwali119</sub> | **1** | 24 | <sub>Kinshasa</sub> |
 | 869 | [Médard Kongolo](https://github.com/MrdKongolo) <sub>&#64;MrdKongolo</sub> | **1** | 24 | <sub>Lubumbashi, DRC</sub> |
 | 870 | [Nathan](https://github.com/Nathan-Sasa) <sub>&#64;Nathan-Sasa</sub> | **1** | 24 | <sub>Kinshasa</sub> |
 | 871 | [Mireb commercial](https://github.com/franklin-mireb) <sub>&#64;franklin-mireb</sub> | **1** | 23 | <sub>Kinshasa</sub> |
 | 872 | [emmanuel badibanga](https://github.com/leprodigeEmmabdb) <sub>&#64;leprodigeEmmabdb</sub> | **1** | 23 | <sub>drc</sub> |
-| 873 | [Stanislas Mumbere](https://github.com/mumberestanny-eng) <sub>&#64;mumberestanny-eng</sub> | **1** | 22 | <sub>Goma, North-Kivu</sub> |
-| 874 | [Martin Bitha](https://github.com/martinbitha5) <sub>&#64;martinbitha5</sub> | **1** | 21 | <sub>Kinshasa</sub> |
-| 875 | [Moustapha Mukwini](https://github.com/Moustapha530) <sub>&#64;Moustapha530</sub> | **1** | 21 | <sub>Kinshasa</sub> |
+| 873 | [Martin Bitha](https://github.com/martinbitha5) <sub>&#64;martinbitha5</sub> | **1** | 22 | <sub>Kinshasa</sub> |
+| 874 | [Moustapha Mukwini](https://github.com/Moustapha530) <sub>&#64;Moustapha530</sub> | **1** | 22 | <sub>Kinshasa</sub> |
+| 875 | [Stanislas Mumbere](https://github.com/mumberestanny-eng) <sub>&#64;mumberestanny-eng</sub> | **1** | 22 | <sub>Goma, North-Kivu</sub> |
 | 876 | [#lamus](https://github.com/musombokelwa) <sub>&#64;musombokelwa</sub> | **1** | 21 | <sub>lubumbashi</sub> |
 | 877 | [Shekina banza](https://github.com/ShekinaBanza) <sub>&#64;ShekinaBanza</sub> | **1** | 21 | <sub>Lubumbashi</sub> |
 | 878 | [TSHIANGALA Mardochée](https://github.com/TheRealLionn) <sub>&#64;TheRealLionn</sub> | **1** | 21 | <sub>lubumbashi</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,854 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,844 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

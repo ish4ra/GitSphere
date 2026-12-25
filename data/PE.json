@@ -5,7 +5,7 @@
 "country": {"code":"PE","name":"Peru","slug":"peru"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":148,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":122,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":118,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":148,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":120,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":0,"terms":118,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkyNTM2Njk3","name":"gmaps","nameWithOwner":"hpneo/gmaps","url":"https://github.com/hpneo/gmaps","description":"the easiest way to use Google Maps","stars":6955,"forks":1231,"primaryLanguage":"JavaScript","license":null,"createdAt":"2011-10-08T03:55:37Z","pushedAt":"2020-09-22T03:40:53Z","archived":true,"owner":{"login":"hpneo","name":"Gustavo Leon","type":"User","url":"https://github.com/hpneo","location":"Lima - Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxNTQxNzM1MzY=","name":"planify","nameWithOwner":"alainm23/planify","url":"https://github.com/alainm23/planify","description":"Task manager with Todoist, Nextcloud & CalDAV support designed for GNOME","stars":5866,"forks":357,"primaryLanguage":"Vala","license":{"spdxId":"GPL-3.0"},"createdAt":"2018-10-22T16:02:34Z","pushedAt":"2026-12-22T12:13:52Z","archived":false,"owner":{"login":"alainm23","name":"Alain","type":"User","url":"https://github.com/alainm23","location":"Cusco, Cusco, Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnk4MDY2Mjgx","name":"sqla-wrapper","nameWithOwner":"jpsca/sqla-wrapper","url":"https://github.com/jpsca/sqla-wrapper","description":"A friendly wrapper for modern SQLAlchemy and Alembic","stars":148,"forks":29,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2013-02-07T04:13:08Z","pushedAt":"2024-08-21T03:37:35Z","archived":true,"owner":{"login":"jpsca","name":"Juan-Pablo Scaletti","type":"User","url":"https://github.com/jpsca","location":"Lima, Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"MDEwOlJlcG9zaXRvcnkxMzgyMjg2MjU=","name":"next-nprogress","nameWithOwner":"sergiodxa/next-nprogress","url":"https://github.com/sergiodxa/next-nprogress","description":"Next.js HOC to integrate NProgress inside your app","stars":148,"forks":12,"primaryLanguage":"JavaScript","license":{"spdxId":"MIT"},"createdAt":"2018-06-21T22:38:51Z","pushedAt":"2019-08-10T14:59:36Z","archived":true,"owner":{"login":"sergiodxa","name":"Sergio Xalambrí","type":"User","url":"https://github.com/sergiodxa","location":"Lima, Perú","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "6e3b66a7f11071c7",
-"updatedAt": "2026-12-24T17:46:07.309Z",
+"contentHash": "fd1a128da9f05670",
+"updatedAt": "2026-12-25T23:28:46.225Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-24T17:46:07.309Z"
+"generatedAt": "2026-12-25T23:28:46.225Z"
 }

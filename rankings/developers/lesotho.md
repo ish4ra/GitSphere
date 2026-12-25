@@ -661,66 +661,66 @@
 </tr>
 <tr>
 <td align="right">92</td>
+<td><a href="https://github.com/Hominox"><img src="https://avatars.githubusercontent.com/u/241191611?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Hominox"><b>Neo Limema</b></a><br><sub>&#64;Hominox</sub></td>
+<td align="right"><b>2</b></td>
+<td align="right">11</td>
+<td><sub>Lesotho</sub></td>
+</tr>
+<tr>
+<td align="right">93</td>
 <td><a href="https://github.com/SEKANTSI-57424799"><img src="https://avatars.githubusercontent.com/u/85731958?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SEKANTSI-57424799"><b>Sekantsi Khotso</b></a><br><sub>&#64;SEKANTSI-57424799</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Maseru Ha-Thetsane</sub></td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><a href="https://github.com/UniBelle"><img src="https://avatars.githubusercontent.com/u/156596281?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UniBelle"><b>Unathi Lenkoe</b></a><br><sub>&#64;UniBelle</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Maseru, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><a href="https://github.com/UTIIKMI"><img src="https://avatars.githubusercontent.com/u/51486699?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/UTIIKMI"><b>Kebane Maitse</b></a><br><sub>&#64;UTIIKMI</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">11</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><a href="https://github.com/bdesmondmaile"><img src="https://avatars.githubusercontent.com/u/66669327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bdesmondmaile"><b>Bafokeng Maile</b></a><br><sub>&#64;bdesmondmaile</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">9</td>
 <td><sub>Lesotho, Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><a href="https://github.com/ThaboBot"><img src="https://avatars.githubusercontent.com/u/73281201?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ThaboBot"><b>Thabo ليكوبي</b></a><br><sub>&#64;ThaboBot</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">8</td>
 <td><sub>Maseru</sub></td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><a href="https://github.com/kananelotseisa"><img src="https://avatars.githubusercontent.com/u/94597330?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kananelotseisa"><b>Kananelo Ts&#39;eisa</b></a><br><sub>&#64;kananelotseisa</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><a href="https://github.com/Machakela-mopeli"><img src="https://avatars.githubusercontent.com/u/133944647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Machakela-mopeli"><b>Machakela Mopeli</b></a><br><sub>&#64;Machakela-mopeli</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">6</td>
 <td><sub>Hlotse, Leribe, Lesotho</sub></td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><a href="https://github.com/ramoletane"><img src="https://avatars.githubusercontent.com/u/10499101?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramoletane"><b>Ramoletane Lekhanya</b></a><br><sub>&#64;ramoletane</sub></td>
 <td align="right"><b>2</b></td>
 <td align="right">5</td>
 <td><sub>Maseru, Lesotho</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/S87E21"><img src="https://avatars.githubusercontent.com/u/117741163?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/S87E21"><b>Senate</b></a><br><sub>&#64;S87E21</sub></td>
-<td align="right"><b>2</b></td>
-<td align="right">4</td>
-<td><sub>Lesotho</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,39 +732,39 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Mufarowashe Muringani](https://github.com/Techmo29) <sub>&#64;Techmo29</sub> | **2** | 4 | <sub>Lesotho</sub> |
-| 102 | [MontsoMatlaletsa](https://github.com/MontsoMatlaletsa) <sub>&#64;MontsoMatlaletsa</sub> | **2** | 2 | <sub>Maseru</sub> |
-| 103 | [Tumelo Nkoe](https://github.com/Tumelo003) <sub>&#64;Tumelo003</sub> | **2** | 2 | <sub>Lesotho</sub> |
-| 104 | [Kamohelo Sebotsa](https://github.com/kamohelosebotsa-cmd) <sub>&#64;kamohelosebotsa-cmd</sub> | **2** | 1 | <sub>Lesotho, Maseru</sub> |
-| 105 | [mamello-mapesela](https://github.com/mamello-mapesela) <sub>&#64;mamello-mapesela</sub> | **2** | 1 | <sub>Lesotho Maseru</sub> |
-| 106 | [Tsitso](https://github.com/tsitsomotsoehli) <sub>&#64;tsitsomotsoehli</sub> | **2** | 1 | <sub>Maseru, Lesotho</sub> |
-| 107 | [Tsatsi Mahase](https://github.com/zumz) <sub>&#64;zumz</sub> | **2** | 1 | <sub>Maseru</sub> |
-| 108 | [Rethabile Tsoeu](https://github.com/James-tsoeu12) <sub>&#64;James-tsoeu12</sub> | **2** | 0 | <sub>Lesotho</sub> |
-| 109 | [Meshaka Potsane](https://github.com/Potsane97) <sub>&#64;Potsane97</sub> | **1** | 49 | <sub>Maseru</sub> |
-| 110 | [LeetoTenki](https://github.com/LeetTenki) <sub>&#64;LeetTenki</sub> | **1** | 48 | <sub>LESOTHO, Maseru, Qoaling</sub> |
-| 111 | [Mohau](https://github.com/mateyisi) <sub>&#64;mateyisi</sub> | **1** | 45 | <sub>Lesotho</sub> |
-| 112 | [Tseliso Isaac Marata](https://github.com/Marata459) <sub>&#64;Marata459</sub> | **1** | 39 | <sub>Maseru, Lesotho</sub> |
-| 113 | [RudraDav3](https://github.com/davidmothae3) <sub>&#64;davidmothae3</sub> | **1** | 36 | <sub>Southern Africa , Kingdom of Le…</sub> |
-| 114 | [Amohelang Thoabala](https://github.com/amohelangthoabala) <sub>&#64;amohelangthoabala</sub> | **1** | 30 | <sub>Lesotho Maseru</sub> |
-| 115 | [Eric Molati](https://github.com/Molatii) <sub>&#64;Molatii</sub> | **1** | 29 | <sub>Lesotho</sub> |
-| 116 | [&#39;Mualle Mats&#39;ela](https://github.com/mualle) <sub>&#64;mualle</sub> | **1** | 25 | <sub>Maseru, Lesotho</sub> |
-| 117 | [Monehela Lichaba](https://github.com/Daexo-coder) <sub>&#64;Daexo-coder</sub> | **1** | 20 | <sub>Maseru</sub> |
-| 118 | [Seboka Matsoso](https://github.com/seboka-matsoso) <sub>&#64;seboka-matsoso</sub> | **1** | 20 | <sub>Maseru, Lesotho</sub> |
-| 119 | [Katleho Makoetje](https://github.com/Kat-David-Mak) <sub>&#64;Kat-David-Mak</sub> | **1** | 19 | <sub>Maseru, Lesotho</sub> |
-| 120 | [Vicent Matela](https://github.com/Matela-cyber) <sub>&#64;Matela-cyber</sub> | **1** | 19 | <sub>Lesotho</sub> |
-| 121 | [Liau Libetoe](https://github.com/libetoe) <sub>&#64;libetoe</sub> | **1** | 18 | <sub>Roma Maseru</sub> |
-| 122 | [Tsele Ramoroke](https://github.com/Orisha-Obt) <sub>&#64;Orisha-Obt</sub> | **1** | 18 | <sub>Maseru, Lesotho</sub> |
-| 123 | [Tokelo Foso](https://github.com/justslick23) <sub>&#64;justslick23</sub> | **1** | 16 | <sub>Maseru, Lesotho</sub> |
-| 124 | [Relebohile Ntsetselane](https://github.com/ntsetselane) <sub>&#64;ntsetselane</sub> | **1** | 16 | <sub>Maseru, Lesotho</sub> |
-| 125 | [Lehlohonolo Moketa](https://github.com/LehlohonoloMoketa) <sub>&#64;LehlohonoloMoketa</sub> | **1** | 15 | <sub>Maseru</sub> |
-| 126 | [Mpho Qaba](https://github.com/Mpho1314) <sub>&#64;Mpho1314</sub> | **1** | 14 | <sub>Maseru, Lesotho</sub> |
-| 127 | [Morapeli Thetsane](https://github.com/thetsane) <sub>&#64;thetsane</sub> | **1** | 14 | <sub>Lesotho</sub> |
-| 128 | [Thabiso Nthako](https://github.com/lefahla-thabiso) <sub>&#64;lefahla-thabiso</sub> | **1** | 13 | <sub>lesotho</sub> |
-| 129 | [letele](https://github.com/letele) <sub>&#64;letele</sub> | **1** | 13 | <sub>HaNelese, Maseru, Lesotho</sub> |
-| 130 | [Bafokeng Ramalitse](https://github.com/RAMALITSE) <sub>&#64;RAMALITSE</sub> | **1** | 13 | <sub>Lesotho Maseru</sub> |
-| 131 | [Refiloe Raselane](https://github.com/raselanerefiloe) <sub>&#64;raselanerefiloe</sub> | **1** | 13 | <sub>Maseru, Lesotho</sub> |
-| 132 | [Elliot](https://github.com/ElliotTweba) <sub>&#64;ElliotTweba</sub> | **1** | 12 | <sub>Lesotho</sub> |
-| 133 | [Neo Limema](https://github.com/Hominox) <sub>&#64;Hominox</sub> | **1** | 11 | <sub>Lesotho</sub> |
+| 101 | [Senate](https://github.com/S87E21) <sub>&#64;S87E21</sub> | **2** | 4 | <sub>Lesotho</sub> |
+| 102 | [Mufarowashe Muringani](https://github.com/Techmo29) <sub>&#64;Techmo29</sub> | **2** | 4 | <sub>Lesotho</sub> |
+| 103 | [MontsoMatlaletsa](https://github.com/MontsoMatlaletsa) <sub>&#64;MontsoMatlaletsa</sub> | **2** | 2 | <sub>Maseru</sub> |
+| 104 | [Tumelo Nkoe](https://github.com/Tumelo003) <sub>&#64;Tumelo003</sub> | **2** | 2 | <sub>Lesotho</sub> |
+| 105 | [Kamohelo Sebotsa](https://github.com/kamohelosebotsa-cmd) <sub>&#64;kamohelosebotsa-cmd</sub> | **2** | 1 | <sub>Lesotho, Maseru</sub> |
+| 106 | [mamello-mapesela](https://github.com/mamello-mapesela) <sub>&#64;mamello-mapesela</sub> | **2** | 1 | <sub>Lesotho Maseru</sub> |
+| 107 | [Tsitso](https://github.com/tsitsomotsoehli) <sub>&#64;tsitsomotsoehli</sub> | **2** | 1 | <sub>Maseru, Lesotho</sub> |
+| 108 | [Tsatsi Mahase](https://github.com/zumz) <sub>&#64;zumz</sub> | **2** | 1 | <sub>Maseru</sub> |
+| 109 | [Rethabile Tsoeu](https://github.com/James-tsoeu12) <sub>&#64;James-tsoeu12</sub> | **2** | 0 | <sub>Lesotho</sub> |
+| 110 | [Meshaka Potsane](https://github.com/Potsane97) <sub>&#64;Potsane97</sub> | **1** | 49 | <sub>Maseru</sub> |
+| 111 | [LeetoTenki](https://github.com/LeetTenki) <sub>&#64;LeetTenki</sub> | **1** | 48 | <sub>LESOTHO, Maseru, Qoaling</sub> |
+| 112 | [Mohau](https://github.com/mateyisi) <sub>&#64;mateyisi</sub> | **1** | 45 | <sub>Lesotho</sub> |
+| 113 | [Tseliso Isaac Marata](https://github.com/Marata459) <sub>&#64;Marata459</sub> | **1** | 39 | <sub>Maseru, Lesotho</sub> |
+| 114 | [RudraDav3](https://github.com/davidmothae3) <sub>&#64;davidmothae3</sub> | **1** | 36 | <sub>Southern Africa , Kingdom of Le…</sub> |
+| 115 | [Amohelang Thoabala](https://github.com/amohelangthoabala) <sub>&#64;amohelangthoabala</sub> | **1** | 30 | <sub>Lesotho Maseru</sub> |
+| 116 | [Eric Molati](https://github.com/Molatii) <sub>&#64;Molatii</sub> | **1** | 29 | <sub>Lesotho</sub> |
+| 117 | [&#39;Mualle Mats&#39;ela](https://github.com/mualle) <sub>&#64;mualle</sub> | **1** | 25 | <sub>Maseru, Lesotho</sub> |
+| 118 | [Monehela Lichaba](https://github.com/Daexo-coder) <sub>&#64;Daexo-coder</sub> | **1** | 20 | <sub>Maseru</sub> |
+| 119 | [Seboka Matsoso](https://github.com/seboka-matsoso) <sub>&#64;seboka-matsoso</sub> | **1** | 20 | <sub>Maseru, Lesotho</sub> |
+| 120 | [Katleho Makoetje](https://github.com/Kat-David-Mak) <sub>&#64;Kat-David-Mak</sub> | **1** | 19 | <sub>Maseru, Lesotho</sub> |
+| 121 | [Vicent Matela](https://github.com/Matela-cyber) <sub>&#64;Matela-cyber</sub> | **1** | 19 | <sub>Lesotho</sub> |
+| 122 | [Liau Libetoe](https://github.com/libetoe) <sub>&#64;libetoe</sub> | **1** | 18 | <sub>Roma Maseru</sub> |
+| 123 | [Tsele Ramoroke](https://github.com/Orisha-Obt) <sub>&#64;Orisha-Obt</sub> | **1** | 18 | <sub>Maseru, Lesotho</sub> |
+| 124 | [Tokelo Foso](https://github.com/justslick23) <sub>&#64;justslick23</sub> | **1** | 16 | <sub>Maseru, Lesotho</sub> |
+| 125 | [Relebohile Ntsetselane](https://github.com/ntsetselane) <sub>&#64;ntsetselane</sub> | **1** | 16 | <sub>Maseru, Lesotho</sub> |
+| 126 | [Lehlohonolo Moketa](https://github.com/LehlohonoloMoketa) <sub>&#64;LehlohonoloMoketa</sub> | **1** | 15 | <sub>Maseru</sub> |
+| 127 | [Mpho Qaba](https://github.com/Mpho1314) <sub>&#64;Mpho1314</sub> | **1** | 14 | <sub>Maseru, Lesotho</sub> |
+| 128 | [Morapeli Thetsane](https://github.com/thetsane) <sub>&#64;thetsane</sub> | **1** | 14 | <sub>Lesotho</sub> |
+| 129 | [Thabiso Nthako](https://github.com/lefahla-thabiso) <sub>&#64;lefahla-thabiso</sub> | **1** | 13 | <sub>lesotho</sub> |
+| 130 | [letele](https://github.com/letele) <sub>&#64;letele</sub> | **1** | 13 | <sub>HaNelese, Maseru, Lesotho</sub> |
+| 131 | [Bafokeng Ramalitse](https://github.com/RAMALITSE) <sub>&#64;RAMALITSE</sub> | **1** | 13 | <sub>Lesotho Maseru</sub> |
+| 132 | [Refiloe Raselane](https://github.com/raselanerefiloe) <sub>&#64;raselanerefiloe</sub> | **1** | 13 | <sub>Maseru, Lesotho</sub> |
+| 133 | [Elliot](https://github.com/ElliotTweba) <sub>&#64;ElliotTweba</sub> | **1** | 12 | <sub>Lesotho</sub> |
 | 134 | [Tumisang Moremi](https://github.com/KenedyMoremi) <sub>&#64;KenedyMoremi</sub> | **1** | 10 | <sub>Maseru</sub> |
 | 135 | [Liteboho Moeketse](https://github.com/Litebo) <sub>&#64;Litebo</sub> | **1** | 10 | <sub>Maseru</sub> |
 | 136 | [Monyane Ignatius Mohlomi](https://github.com/Mohlomi-M) <sub>&#64;Mohlomi-M</sub> | **1** | 10 | <sub>Lesotho</sub> |

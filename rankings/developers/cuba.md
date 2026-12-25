@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/arley-gh-dev"><img src="https://avatars.githubusercontent.com/u/76696303?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arley-gh-dev"><b>arley3317</b></a><br><sub>&#64;arley-gh-dev</sub></td>
-<td align="right"><b>53</b></td>
+<td align="right"><b>52</b></td>
 <td align="right">1</td>
 <td><sub>Cuba</sub></td>
 </tr>
@@ -712,7 +712,7 @@
 <td align="right">99</td>
 <td><a href="https://github.com/x80486"><img src="https://avatars.githubusercontent.com/u/34633617?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x80486"><b>x80486</b></a><br><sub>&#64;x80486</sub></td>
 <td align="right"><b>25</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
@@ -1384,9 +1384,9 @@
 | 734 | [fraidy](https://github.com/fraidy0222) <sub>&#64;fraidy0222</sub> | **3** | 13 | <sub>Cuba</sub> |
 | 735 | [Giovanni De Zayas Angel](https://github.com/giodezayas) <sub>&#64;giodezayas</sub> | **3** | 13 | <sub>La Habana , Cuba</sub> |
 | 736 | [Jorge Pérez Bárcenas](https://github.com/jpbarcenas) <sub>&#64;jpbarcenas</sub> | **3** | 13 | <sub>Havana, Cuba</sub> |
-| 737 | [Yaniel A. Fuentes Tedes](https://github.com/YanielFT) <sub>&#64;YanielFT</sub> | **3** | 13 | <sub>Cuba</sub> |
-| 738 | [ljmartinez1994](https://github.com/ljmartinez1994) <sub>&#64;ljmartinez1994</sub> | **3** | 12 | <sub>Santa Clara, Villa Clara, Cuba</sub> |
-| 739 | [Laura García Miguel](https://github.com/whoislaura) <sub>&#64;whoislaura</sub> | **3** | 12 | <sub>Cuba</sub> |
+| 737 | [Laura García Miguel](https://github.com/whoislaura) <sub>&#64;whoislaura</sub> | **3** | 13 | <sub>Cuba</sub> |
+| 738 | [Yaniel A. Fuentes Tedes](https://github.com/YanielFT) <sub>&#64;YanielFT</sub> | **3** | 13 | <sub>Cuba</sub> |
+| 739 | [ljmartinez1994](https://github.com/ljmartinez1994) <sub>&#64;ljmartinez1994</sub> | **3** | 12 | <sub>Santa Clara, Villa Clara, Cuba</sub> |
 | 740 | [Helen Caridad Garcia Gonzalez](https://github.com/helencaridadgarcia810) <sub>&#64;helencaridadgarcia810</sub> | **3** | 11 | <sub>Cuba</sub> |
 | 741 | [Jose Angel](https://github.com/JAHC-DeV) <sub>&#64;JAHC-DeV</sub> | **3** | 11 | <sub>Cuba, Villa Clara, Caibarien</sub> |
 | 742 | [Bryan Alain Ayala Acosta](https://github.com/Brayan080808) <sub>&#64;Brayan080808</sub> | **3** | 10 | <sub>Havana,Cuba</sub> |
@@ -1526,10 +1526,10 @@
 | 868 | [Orelbi Acosta](https://github.com/acosta-dev) <sub>&#64;acosta-dev</sub> | **2** | 13 | <sub>Cuba</sub> |
 | 869 | [Daniel Rodriguez Torres](https://github.com/drt2856) <sub>&#64;drt2856</sub> | **2** | 13 | <sub>Cuba</sub> |
 | 870 | [Heykel Hernández](https://github.com/heykelh33) <sub>&#64;heykelh33</sub> | **2** | 13 | <sub>Havana</sub> |
-| 871 | [DRGWeiss](https://github.com/ruiz-daniel) <sub>&#64;ruiz-daniel</sub> | **2** | 13 | <sub>Cuba</sub> |
-| 872 | [Erick Leon](https://github.com/ciberluffy) <sub>&#64;ciberluffy</sub> | **2** | 12 | <sub>La Habana, Cuba</sub> |
-| 873 | [Franky](https://github.com/FrankyAntonioRodriguezHernandez) <sub>&#64;FrankyAntonioRodriguezHernandez</sub> | **2** | 12 | <sub>La Habana, Cuba</sub> |
-| 874 | [José Francisco Barban Arencibia](https://github.com/Jfbarban) <sub>&#64;Jfbarban</sub> | **2** | 12 | <sub>La Habana, Cuba</sub> |
+| 871 | [José Francisco Barban Arencibia](https://github.com/Jfbarban) <sub>&#64;Jfbarban</sub> | **2** | 13 | <sub>La Habana, Cuba</sub> |
+| 872 | [DRGWeiss](https://github.com/ruiz-daniel) <sub>&#64;ruiz-daniel</sub> | **2** | 13 | <sub>Cuba</sub> |
+| 873 | [Erick Leon](https://github.com/ciberluffy) <sub>&#64;ciberluffy</sub> | **2** | 12 | <sub>La Habana, Cuba</sub> |
+| 874 | [Franky](https://github.com/FrankyAntonioRodriguezHernandez) <sub>&#64;FrankyAntonioRodriguezHernandez</sub> | **2** | 12 | <sub>La Habana, Cuba</sub> |
 | 875 | [Lianet Cabrera González](https://github.com/lianet89) <sub>&#64;lianet89</sub> | **2** | 12 | <sub>Trinidad, Cuba</sub> |
 | 876 | [Maylin Díaz Fernández de Landa](https://github.com/mdiazfdl) <sub>&#64;mdiazfdl</sub> | **2** | 12 | <sub>La Habana, Cuba</sub> |
 | 877 | [Pedro L. Sarmiento](https://github.com/pedrosarmientot) <sub>&#64;pedrosarmientot</sub> | **2** | 12 | <sub>Cuba</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,480 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,479 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

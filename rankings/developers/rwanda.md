@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/IMENAKING"><img src="https://avatars.githubusercontent.com/u/197406005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IMENAKING"><b>IMENA KING</b></a><br><sub>&#64;IMENAKING</sub></td>
-<td align="right"><b>235</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">3</td>
 <td><sub>rwanda</sub></td>
 </tr>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Mathias-Kabango3"><img src="https://avatars.githubusercontent.com/u/155973706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathias-Kabango3"><b>Mathias Kabango</b></a><br><sub>&#64;Mathias-Kabango3</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>219</b></td>
 <td align="right">57</td>
 <td><sub>Kigali</sub></td>
 </tr>
@@ -997,7 +997,7 @@
 | 355 | [Ndahimana Bonheur](https://github.com/ndahimana154) <sub>&#64;ndahimana154</sub> | **35** | 81 | <sub>Kigali, Rwanda</sub> |
 | 356 | [AnatholeK](https://github.com/Aimeana100) <sub>&#64;Aimeana100</sub> | **35** | 79 | <sub>Kicukiro-Kigali-Rwanda</sub> |
 | 357 | [Wubeshet Yimam](https://github.com/wubeshetA) <sub>&#64;wubeshetA</sub> | **35** | 71 | <sub>Kigali, Rwanda</sub> |
-| 358 | [NKUNDABAGENZI Jeremie](https://github.com/Germanium-Jeremy) <sub>&#64;Germanium-Jeremy</sub> | **35** | 68 | <sub>Rwanda</sub> |
+| 358 | [NKUNDABAGENZI Jeremie](https://github.com/Germanium-Jeremy) <sub>&#64;Germanium-Jeremy</sub> | **35** | 67 | <sub>Rwanda</sub> |
 | 359 | [Wilson Nshizirungu](https://github.com/nshizirunguwilson) <sub>&#64;nshizirunguwilson</sub> | **35** | 66 | <sub>Kigali, Kanombe</sub> |
 | 360 | [Hono&#95;re](https://github.com/Honore-models) <sub>&#64;Honore-models</sub> | **35** | 51 | <sub>Kigali-Rwanda</sub> |
 | 361 | [Pierratono Costa MAHORO](https://github.com/pierratono) <sub>&#64;pierratono</sub> | **35** | 50 | <sub>Rwanda</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,375 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,366 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 8 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

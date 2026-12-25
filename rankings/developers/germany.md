@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/sharkdp"><img src="https://avatars.githubusercontent.com/u/4209276?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sharkdp"><b>David Peter</b></a><br><sub>&#64;sharkdp</sub></td>
-<td align="right"><b>8,620</b></td>
+<td align="right"><b>8,624</b></td>
 <td align="right">124</td>
 <td><sub>Stuttgart, Germany</sub></td>
 </tr>
@@ -123,7 +123,7 @@
 <tr>
 <td align="right">15</td>
 <td><a href="https://github.com/posva"><img src="https://avatars.githubusercontent.com/u/664177?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/posva"><b>Eduardo San Martin Morote</b></a><br><sub>&#64;posva</sub></td>
-<td align="right"><b>6,616</b></td>
+<td align="right"><b>6,618</b></td>
 <td align="right">367</td>
 <td><sub>Berlin</sub></td>
 </tr>
@@ -851,8 +851,8 @@
 | 217 | [Rylynn](https://github.com/Y1ran) <sub>&#64;Y1ran</sub> | **1,141** | 46 | <sub>Grace Field, TPN</sub> |
 | 218 | [Lilith Wittmann](https://github.com/LilithWittmann) <sub>&#64;LilithWittmann</sub> | **1,132** | 47 | <sub>Berlin, Germany</sub> |
 | 219 | [Iliass Alami Qammouri](https://github.com/Anteste) <sub>&#64;Anteste</sub> | **1,128** | 26 | <sub>Germany</sub> |
-| 220 | [DevElevate](https://github.com/Zid95) <sub>&#64;Zid95</sub> | **1,126** | 1 | <sub>Germany</sub> |
-| 221 | [Tim Schneeberger](https://github.com/timschneeb) <sub>&#64;timschneeb</sub> | **1,125** | 141 | <sub>Heidelberg, Germany</sub> |
+| 220 | [Tim Schneeberger](https://github.com/timschneeb) <sub>&#64;timschneeb</sub> | **1,126** | 141 | <sub>Heidelberg, Germany</sub> |
+| 221 | [DevElevate](https://github.com/Zid95) <sub>&#64;Zid95</sub> | **1,126** | 1 | <sub>Germany</sub> |
 | 222 | [Suriyaa Sundararuban](https://github.com/suriyaa) <sub>&#64;suriyaa</sub> | **1,122** | 58 | <sub>Germany</sub> |
 | 223 | [Aurelio Jargas](https://github.com/aureliojargas) <sub>&#64;aureliojargas</sub> | **1,121** | 88 | <sub>Ulm, Germany</sub> |
 | 224 | [Arthur Schreiber](https://github.com/arthurschreiber) <sub>&#64;arthurschreiber</sub> | **1,120** | 101 | <sub>Germany</sub> |
@@ -1083,7 +1083,7 @@
 | 441 | [Valentin Churavy](https://github.com/vchuravy) <sub>&#64;vchuravy</sub> | **680** | 254 | <sub>Mainz, Germany</sub> |
 | 442 | [Kees Kluskens](https://github.com/SpaceK33z) <sub>&#64;SpaceK33z</sub> | **680** | 98 | <sub>Berlin, Germany</sub> |
 | 443 | [Michael Plöd](https://github.com/mploed) <sub>&#64;mploed</sub> | **680** | 26 | <sub>Nürnberg, Germany</sub> |
-| 444 | [Simon Schubert](https://github.com/SimonSchubert) <sub>&#64;SimonSchubert</sub> | **677** | 68 | <sub>Germany, Berlin</sub> |
+| 444 | [Simon Schubert](https://github.com/SimonSchubert) <sub>&#64;SimonSchubert</sub> | **678** | 68 | <sub>Germany, Berlin</sub> |
 | 445 | [Chris Grieser](https://github.com/chrisgrieser) <sub>&#64;chrisgrieser</sub> | **674** | 98 | <sub>Berlin, Germany</sub> |
 | 446 | [Alain Schlesser](https://github.com/schlessera) <sub>&#64;schlessera</sub> | **673** | 136 | <sub>Germany</sub> |
 | 447 | [&#64;Rustam-Z](https://github.com/Rustam-Z) <sub>&#64;Rustam-Z</sub> | **673** | 33 | <sub>Munich 🇩🇪</sub> |

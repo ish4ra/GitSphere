@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
+| <a href="../tunisia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/tunisia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -805,9 +805,9 @@
 | 171 | [Mohamed Aymen](https://github.com/kernel64) <sub>&#64;kernel64</sub> | **84** | 50 | <sub>Tunisia</sub> |
 | 172 | [Ayoub Amer](https://github.com/ayoubbuoya) <sub>&#64;ayoubbuoya</sub> | **83** | 99 | <sub>Tunisia</sub> |
 | 173 | [Oussema Sahbeni](https://github.com/Oussemasahbeni) <sub>&#64;Oussemasahbeni</sub> | **81** | 73 | <sub>Tunis, Tunisia</sub> |
-| 174 | [NourKaroui](https://github.com/nour-karoui) <sub>&#64;nour-karoui</sub> | **81** | 47 | <sub>Tunisia</sub> |
-| 175 | [Oussema Aroua](https://github.com/oussemaAr) <sub>&#64;oussemaAr</sub> | **79** | 75 | <sub>Tunisia</sub> |
-| 176 | [Ghassen Naouar](https://github.com/ghassenov) <sub>&#64;ghassenov</sub> | **79** | 52 | <sub>Tunisia</sub> |
+| 174 | [Ghassen Naouar](https://github.com/ghassenov) <sub>&#64;ghassenov</sub> | **81** | 52 | <sub>Tunisia</sub> |
+| 175 | [NourKaroui](https://github.com/nour-karoui) <sub>&#64;nour-karoui</sub> | **81** | 47 | <sub>Tunisia</sub> |
+| 176 | [Oussema Aroua](https://github.com/oussemaAr) <sub>&#64;oussemaAr</sub> | **79** | 75 | <sub>Tunisia</sub> |
 | 177 | [Imen Benamar](https://github.com/ImenBenAmar) <sub>&#64;ImenBenAmar</sub> | **79** | 28 | <sub>Tunisia</sub> |
 | 178 | [Fedi Abdouli](https://github.com/cs-fedy) <sub>&#64;cs-fedy</sub> | **78** | 38 | <sub>Tunisia</sub> |
 | 179 | [Anas Limem](https://github.com/anaslimem) <sub>&#64;anaslimem</sub> | **78** | 0 | <sub>Tunis</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,386 attributed developers are tracked; the cutoff is 15 followers.
+- Organizations are excluded. 2,377 attributed developers are tracked; the cutoff is 15 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

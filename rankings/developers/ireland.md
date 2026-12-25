@@ -769,7 +769,7 @@
 | 135 | [Paul Campbell](https://github.com/paulca) <sub>&#64;paulca</sub> | **235** | 109 | <sub>Dublin, Ireland</sub> |
 | 136 | [Ciara McGuire](https://github.com/ciaramcguire) <sub>&#64;ciaramcguire</sub> | **233** | 11 | <sub>Dublin</sub> |
 | 137 | [Hassy Veldstra](https://github.com/hassy) <sub>&#64;hassy</sub> | **231** | 94 | <sub>Ireland</sub> |
-| 138 | [Kieran](https://github.com/v0l) <sub>&#64;v0l</sub> | **230** | 251 | <sub>Ireland</sub> |
+| 138 | [Kieran](https://github.com/v0l) <sub>&#64;v0l</sub> | **230** | 252 | <sub>Ireland</sub> |
 | 139 | [David Coallier](https://github.com/davidcoallier) <sub>&#64;davidcoallier</sub> | **230** | 149 | <sub>Cork, Ireland</sub> |
 | 140 | [Amir M. Saeid](https://github.com/amir) <sub>&#64;amir</sub> | **230** | 87 | <sub>Dublin, Ireland</sub> |
 | 141 | [Owen Shepherd](https://github.com/414owen) <sub>&#64;414owen</sub> | **229** | 193 | <sub>Ireland</sub> |
@@ -1224,13 +1224,13 @@
 | 574 | [Heber Ortiz Pereira](https://github.com/heberop) <sub>&#64;heberop</sub> | **73** | 12 | <sub>Dublin, Ireland</sub> |
 | 575 | [David Martin](https://github.com/david-martin) <sub>&#64;david-martin</sub> | **72** | 174 | <sub>Waterford, Ireland</sub> |
 | 576 | [Filippo Mariotti](https://github.com/barambani) <sub>&#64;barambani</sub> | **72** | 150 | <sub>Dublin, Ireland</sub> |
-| 577 | [Thomas Shaw](https://github.com/tomwillfixit) <sub>&#64;tomwillfixit</sub> | **72** | 75 | <sub>Dublin. Ireland</sub> |
-| 578 | [Richard Dalton](https://github.com/richardadalton) <sub>&#64;richardadalton</sub> | **72** | 52 | <sub>Kildare, Ireland</sub> |
-| 579 | [Stephen Coogan](https://github.com/coogie) <sub>&#64;coogie</sub> | **72** | 27 | <sub>Dublin, Ireland</sub> |
-| 580 | [Gordon Smith](https://github.com/GordonSmith) <sub>&#64;GordonSmith</sub> | **71** | 202 | <sub>Cork, Ireland</sub> |
-| 581 | [Dinesh Rathee](https://github.com/dineshrathee12) <sub>&#64;dineshrathee12</sub> | **71** | 119 | <sub>Dublin (Ireland)</sub> |
-| 582 | [Oscar Arbeláez-Echeverri](https://github.com/odarbelaeze) <sub>&#64;odarbelaeze</sub> | **71** | 118 | <sub>Dublin, Ireland</sub> |
-| 583 | [Ryan Silva](https://github.com/RdotSilva) <sub>&#64;RdotSilva</sub> | **71** | 117 | <sub>Cork, Ireland</sub> |
+| 577 | [Richard Dalton](https://github.com/richardadalton) <sub>&#64;richardadalton</sub> | **72** | 52 | <sub>Kildare, Ireland</sub> |
+| 578 | [Stephen Coogan](https://github.com/coogie) <sub>&#64;coogie</sub> | **72** | 27 | <sub>Dublin, Ireland</sub> |
+| 579 | [Gordon Smith](https://github.com/GordonSmith) <sub>&#64;GordonSmith</sub> | **71** | 202 | <sub>Cork, Ireland</sub> |
+| 580 | [Dinesh Rathee](https://github.com/dineshrathee12) <sub>&#64;dineshrathee12</sub> | **71** | 119 | <sub>Dublin (Ireland)</sub> |
+| 581 | [Oscar Arbeláez-Echeverri](https://github.com/odarbelaeze) <sub>&#64;odarbelaeze</sub> | **71** | 118 | <sub>Dublin, Ireland</sub> |
+| 582 | [Ryan Silva](https://github.com/RdotSilva) <sub>&#64;RdotSilva</sub> | **71** | 117 | <sub>Cork, Ireland</sub> |
+| 583 | [Thomas Shaw](https://github.com/tomwillfixit) <sub>&#64;tomwillfixit</sub> | **71** | 75 | <sub>Dublin. Ireland</sub> |
 | 584 | [Chico Charlesworth](https://github.com/chico) <sub>&#64;chico</sub> | **71** | 73 | <sub>Dublin, Ireland</sub> |
 | 585 | [Shane Curran](https://github.com/shanecurran) <sub>&#64;shanecurran</sub> | **71** | 55 | <sub>Dublin, Ireland</sub> |
 | 586 | [Stephen Kelly](https://github.com/steveire) <sub>&#64;steveire</sub> | **71** | 29 | <sub>Dublin</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,468 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

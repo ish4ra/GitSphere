@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/brunosimon"><img src="https://avatars.githubusercontent.com/u/5439991?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brunosimon"><b>Bruno Simon</b></a><br><sub>&#64;brunosimon</sub></td>
-<td align="right"><b>22,698</b></td>
+<td align="right"><b>22,699</b></td>
 <td align="right">83</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -740,7 +740,7 @@
 | 106 | [Xuan-Son Nguyen](https://github.com/ngxson) <sub>&#64;ngxson</sub> | **1,336** | 182 | <sub>France</sub> |
 | 107 | [Martin Görner](https://github.com/martin-gorner) <sub>&#64;martin-gorner</sub> | **1,327** | 6 | <sub>Lyon, France</sub> |
 | 108 | [Aymeric Augustin](https://github.com/aaugustin) <sub>&#64;aaugustin</sub> | **1,326** | 25 | <sub>Paris, France</sub> |
-| 109 | [Cyrille Rossant](https://github.com/rossant) <sub>&#64;rossant</sub> | **1,321** | 86 | <sub>Paris</sub> |
+| 109 | [Cyrille Rossant](https://github.com/rossant) <sub>&#64;rossant</sub> | **1,322** | 86 | <sub>Paris</sub> |
 | 110 | [Geoffroy Couprie](https://github.com/Geal) <sub>&#64;Geal</sub> | **1,320** | 268 | <sub>Nantes, France</sub> |
 | 111 | [Aloïs Deniel](https://github.com/aloisdeniel) <sub>&#64;aloisdeniel</sub> | **1,312** | 178 | <sub>Rennes, France</sub> |
 | 112 | [Gwendal Roué](https://github.com/groue) <sub>&#64;groue</sub> | **1,305** | 69 | <sub>Paris, France</sub> |
@@ -1506,12 +1506,12 @@
 | 848 | [Nils Berglund](https://github.com/nilsberglund-orleans) <sub>&#64;nilsberglund-orleans</sub> | **253** | 1 | <sub>France</sub> |
 | 849 | [Bruno Heridet](https://github.com/Delapouite) <sub>&#64;Delapouite</sub> | **252** | 268 | <sub>Nantes / Lyon - France</sub> |
 | 850 | [Abdelhak Bougouffa](https://github.com/abougouffa) <sub>&#64;abougouffa</sub> | **252** | 160 | <sub>Paris, France</sub> |
-| 851 | [Bruce Bujon](https://github.com/PerfectSlayer) <sub>&#64;PerfectSlayer</sub> | **252** | 52 | <sub>France</sub> |
-| 852 | [Raushan Turganbay](https://github.com/zucchini-nlp) <sub>&#64;zucchini-nlp</sub> | **252** | 25 | <sub>France</sub> |
-| 853 | [Adrien Vergé](https://github.com/adrienverge) <sub>&#64;adrienverge</sub> | **251** | 88 | <sub>Paris</sub> |
-| 854 | [Marvin ROGER](https://github.com/marvinroger) <sub>&#64;marvinroger</sub> | **251** | 84 | <sub>Paris, France</sub> |
-| 855 | [Mathieu Colmon](https://github.com/Mathieu2301) <sub>&#64;Mathieu2301</sub> | **251** | 71 | <sub>Nice, France</sub> |
-| 856 | [Eldred Habert](https://github.com/ISSOtm) <sub>&#64;ISSOtm</sub> | **251** | 63 | <sub>France</sub> |
+| 851 | [Eldred Habert](https://github.com/ISSOtm) <sub>&#64;ISSOtm</sub> | **252** | 63 | <sub>France</sub> |
+| 852 | [Bruce Bujon](https://github.com/PerfectSlayer) <sub>&#64;PerfectSlayer</sub> | **252** | 52 | <sub>France</sub> |
+| 853 | [Raushan Turganbay](https://github.com/zucchini-nlp) <sub>&#64;zucchini-nlp</sub> | **252** | 25 | <sub>France</sub> |
+| 854 | [Adrien Vergé](https://github.com/adrienverge) <sub>&#64;adrienverge</sub> | **251** | 88 | <sub>Paris</sub> |
+| 855 | [Marvin ROGER](https://github.com/marvinroger) <sub>&#64;marvinroger</sub> | **251** | 84 | <sub>Paris, France</sub> |
+| 856 | [Mathieu Colmon](https://github.com/Mathieu2301) <sub>&#64;Mathieu2301</sub> | **251** | 71 | <sub>Nice, France</sub> |
 | 857 | [Remi Corson](https://github.com/corsonr) <sub>&#64;corsonr</sub> | **251** | 36 | <sub>France</sub> |
 | 858 | [Jaswine](https://github.com/Jaswine) <sub>&#64;Jaswine</sub> | **251** | 22 | <sub>Toussaint</sub> |
 | 859 | [Alexis Saettler](https://github.com/asbiin) <sub>&#64;asbiin</sub> | **250** | 81 | <sub>Montreuil, France</sub> |

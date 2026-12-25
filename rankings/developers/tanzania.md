@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TZ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;40k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/TZ.json">JSON</a>
 
 </div>
 
@@ -949,22 +949,22 @@
 | 307 | [Danny Tech](https://github.com/Daniel432-gift) <sub>&#64;Daniel432-gift</sub> | **27** | 55 | <sub>Arusha Tanzania</sub> |
 | 308 | [ClementDunstan](https://github.com/ClementDunstanSiaffu) <sub>&#64;ClementDunstanSiaffu</sub> | **27** | 48 | <sub>Dar es salaam,Tanzania</sub> |
 | 309 | [Walter V. Faustine](https://github.com/waltervfaustine) <sub>&#64;waltervfaustine</sub> | **27** | 42 | <sub>Dar Es Salaam, Tanzania</sub> |
-| 310 | [Emmanuel Mnanka Samo](https://github.com/EmmanuelMunanka38) <sub>&#64;EmmanuelMunanka38</sub> | **27** | 36 | <sub>Tanzania</sub> |
-| 311 | [Erick Clement Bupilipili](https://github.com/Bupilipili) <sub>&#64;Bupilipili</sub> | **27** | 34 | <sub>Dar es Salaam,Tanzania</sub> |
-| 312 | [Douglas Fortunatus](https://github.com/douglas-fortunatus) <sub>&#64;douglas-fortunatus</sub> | **27** | 27 | <sub>Tanzania</sub> |
-| 313 | [Yusuph Wickama](https://github.com/yusuphwickama) <sub>&#64;yusuphwickama</sub> | **27** | 25 | <sub>Dar es salaam, Tanzania</sub> |
-| 314 | [Benedict](https://github.com/Benkabo) <sub>&#64;Benkabo</sub> | **27** | 23 | <sub>Dar-es-Salaam,Tanzania</sub> |
-| 315 | [Dogani](https://github.com/Dogani) <sub>&#64;Dogani</sub> | **27** | 22 | <sub>Dar Es Salaam, Tanzania</sub> |
-| 316 | [REWARD RABIETH](https://github.com/reward-rabieth) <sub>&#64;reward-rabieth</sub> | **27** | 21 | <sub>Dar es salaam, Tanzania</sub> |
-| 317 | [Neema Mduma](https://github.com/bakishule) <sub>&#64;bakishule</sub> | **27** | 10 | <sub>Arusha, Tanzania</sub> |
-| 318 | [criss-vevo](https://github.com/criss-vevo) <sub>&#64;criss-vevo</sub> | **27** | 5 | <sub>DAR ES SALAM TANZANIA</sub> |
-| 319 | [Joseph Innocent Mduda](https://github.com/Joemdudathetech) <sub>&#64;Joemdudathetech</sub> | **27** | 0 | <sub>TANZANIA</sub> |
-| 320 | [Abeid](https://github.com/Ab3id) <sub>&#64;Ab3id</sub> | **26** | 114 | <sub>Arusha Tanzania</sub> |
-| 321 | [Emmanuel Kamala](https://github.com/emmanuelkamala) <sub>&#64;emmanuelkamala</sub> | **26** | 93 | <sub>Dar es salaam, Tanzania</sub> |
-| 322 | [innocent leonard](https://github.com/kidubo) <sub>&#64;kidubo</sub> | **26** | 58 | <sub>Dar es salaam</sub> |
-| 323 | [Edgar Nyandoro](https://github.com/Major2000) <sub>&#64;Major2000</sub> | **26** | 56 | <sub>Dar es Salaam, Tanzania</sub> |
-| 324 | [Samora Mchuma](https://github.com/smchuma) <sub>&#64;smchuma</sub> | **26** | 50 | <sub>Dar es salaam</sub> |
-| 325 | [angelobuse](https://github.com/angelobuse) <sub>&#64;angelobuse</sub> | **26** | 46 | <sub>Dar Es Salaam, Tanzania</sub> |
+| 310 | [Erick Clement Bupilipili](https://github.com/Bupilipili) <sub>&#64;Bupilipili</sub> | **27** | 34 | <sub>Dar es Salaam,Tanzania</sub> |
+| 311 | [Douglas Fortunatus](https://github.com/douglas-fortunatus) <sub>&#64;douglas-fortunatus</sub> | **27** | 27 | <sub>Tanzania</sub> |
+| 312 | [Yusuph Wickama](https://github.com/yusuphwickama) <sub>&#64;yusuphwickama</sub> | **27** | 25 | <sub>Dar es salaam, Tanzania</sub> |
+| 313 | [Benedict](https://github.com/Benkabo) <sub>&#64;Benkabo</sub> | **27** | 23 | <sub>Dar-es-Salaam,Tanzania</sub> |
+| 314 | [Dogani](https://github.com/Dogani) <sub>&#64;Dogani</sub> | **27** | 22 | <sub>Dar Es Salaam, Tanzania</sub> |
+| 315 | [REWARD RABIETH](https://github.com/reward-rabieth) <sub>&#64;reward-rabieth</sub> | **27** | 21 | <sub>Dar es salaam, Tanzania</sub> |
+| 316 | [Neema Mduma](https://github.com/bakishule) <sub>&#64;bakishule</sub> | **27** | 10 | <sub>Arusha, Tanzania</sub> |
+| 317 | [criss-vevo](https://github.com/criss-vevo) <sub>&#64;criss-vevo</sub> | **27** | 5 | <sub>DAR ES SALAM TANZANIA</sub> |
+| 318 | [Joseph Innocent Mduda](https://github.com/Joemdudathetech) <sub>&#64;Joemdudathetech</sub> | **27** | 0 | <sub>TANZANIA</sub> |
+| 319 | [Abeid](https://github.com/Ab3id) <sub>&#64;Ab3id</sub> | **26** | 114 | <sub>Arusha Tanzania</sub> |
+| 320 | [Emmanuel Kamala](https://github.com/emmanuelkamala) <sub>&#64;emmanuelkamala</sub> | **26** | 93 | <sub>Dar es salaam, Tanzania</sub> |
+| 321 | [innocent leonard](https://github.com/kidubo) <sub>&#64;kidubo</sub> | **26** | 58 | <sub>Dar es salaam</sub> |
+| 322 | [Edgar Nyandoro](https://github.com/Major2000) <sub>&#64;Major2000</sub> | **26** | 56 | <sub>Dar es Salaam, Tanzania</sub> |
+| 323 | [Samora Mchuma](https://github.com/smchuma) <sub>&#64;smchuma</sub> | **26** | 50 | <sub>Dar es salaam</sub> |
+| 324 | [angelobuse](https://github.com/angelobuse) <sub>&#64;angelobuse</sub> | **26** | 46 | <sub>Dar Es Salaam, Tanzania</sub> |
+| 325 | [Emmanuel Mnanka Samo](https://github.com/EmmanuelMunanka38) <sub>&#64;EmmanuelMunanka38</sub> | **26** | 35 | <sub>Tanzania</sub> |
 | 326 | [The larason](https://github.com/davidkivuyo) <sub>&#64;davidkivuyo</sub> | **26** | 30 | <sub>Tanzania</sub> |
 | 327 | [Calvin Jackson](https://github.com/LogicSatinn) <sub>&#64;LogicSatinn</sub> | **26** | 26 | <sub>Dar-es-Salaam, Tanzania</sub> |
 | 328 | [Leylow Lujuo](https://github.com/leyluj) <sub>&#64;leyluj</sub> | **26** | 24 | <sub>Tanzania</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,372 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,363 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 15 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

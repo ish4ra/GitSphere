@@ -1062,22 +1062,22 @@
 | 226 | [Mamadou Makadji DIARRA](https://github.com/macktb) <sub>&#64;macktb</sub> | **6** | 5 | 0 | 0 | 0 |
 | 227 | [Yaya DIALLO](https://github.com/yaspi00005) <sub>&#64;yaspi00005</sub> | **6** | 5 | 0 | 0 | 0 |
 | 228 | [Aïssata Aya Diallo](https://github.com/Ayaaaaa21) <sub>&#64;Ayaaaaa21</sub> | **6** | 5 | 0 | 0 | 0 |
-| 229 | [Abdoulaye B Diakite](https://github.com/abdoulaye151297) <sub>&#64;abdoulaye151297</sub> | **6** | 4 | 0 | 0 | 0 |
-| 230 | [Gansane Sayoba](https://github.com/gansane94) <sub>&#64;gansane94</sub> | **6** | 4 | 0 | 0 | 0 |
-| 231 | [Amadou Diabate](https://github.com/Amadou-lab) <sub>&#64;Amadou-lab</sub> | **6** | 4 | 0 | 0 | 0 |
-| 232 | [Forex-Afrique](https://github.com/Forex-Afrique) <sub>&#64;Forex-Afrique</sub> | **6** | 4 | 0 | 0 | 0 |
-| 233 | [Moussa kante](https://github.com/mousskante2016-jpg) <sub>&#64;mousskante2016-jpg</sub> | **6** | 4 | 0 | 0 | 0 |
-| 234 | [SYNCORE](https://github.com/syncoreprojet-ship-it) <sub>&#64;syncoreprojet-ship-it</sub> | **6** | 4 | 0 | 0 | 0 |
-| 235 | [Ibrahim Samake](https://github.com/IbrahimCodeur) <sub>&#64;IbrahimCodeur</sub> | **6** | 3 | 2 | 0 | 0 |
-| 236 | [Aissatha](https://github.com/Aissatha) <sub>&#64;Aissatha</sub> | **6** | 3 | 0 | 0 | 0 |
-| 237 | [KONE ISSOUMAILA](https://github.com/Ikone75) <sub>&#64;Ikone75</sub> | **6** | 3 | 0 | 0 | 0 |
-| 238 | [Ismaila TRAORE](https://github.com/Ismail2850) <sub>&#64;Ismail2850</sub> | **6** | 3 | 0 | 0 | 0 |
-| 239 | [Kadidiatou](https://github.com/kadidjaaa) <sub>&#64;kadidjaaa</sub> | **6** | 3 | 0 | 0 | 0 |
-| 240 | [Kamissoko service](https://github.com/ykamissoko948-byte) <sub>&#64;ykamissoko948-byte</sub> | **6** | 3 | 0 | 0 | 0 |
-| 241 | [Fousseyni Djenika](https://github.com/foussdjenika) <sub>&#64;foussdjenika</sub> | **5** | 5 | 0 | 0 | 0 |
-| 242 | [ALOU DEMBELE](https://github.com/Alou25) <sub>&#64;Alou25</sub> | **5** | 5 | 0 | 0 | 0 |
-| 243 | [Souleymane Fomba](https://github.com/fombasouleymane) <sub>&#64;fombasouleymane</sub> | **5** | 4 | 0 | 0 | 0 |
-| 244 | [M&#95;KONE](https://github.com/MKgis) <sub>&#64;MKgis</sub> | **5** | 4 | 0 | 0 | 0 |
+| 229 | [M&#95;KONE](https://github.com/MKgis) <sub>&#64;MKgis</sub> | **6** | 5 | 0 | 0 | 0 |
+| 230 | [Abdoulaye B Diakite](https://github.com/abdoulaye151297) <sub>&#64;abdoulaye151297</sub> | **6** | 4 | 0 | 0 | 0 |
+| 231 | [Gansane Sayoba](https://github.com/gansane94) <sub>&#64;gansane94</sub> | **6** | 4 | 0 | 0 | 0 |
+| 232 | [Amadou Diabate](https://github.com/Amadou-lab) <sub>&#64;Amadou-lab</sub> | **6** | 4 | 0 | 0 | 0 |
+| 233 | [Forex-Afrique](https://github.com/Forex-Afrique) <sub>&#64;Forex-Afrique</sub> | **6** | 4 | 0 | 0 | 0 |
+| 234 | [Moussa kante](https://github.com/mousskante2016-jpg) <sub>&#64;mousskante2016-jpg</sub> | **6** | 4 | 0 | 0 | 0 |
+| 235 | [SYNCORE](https://github.com/syncoreprojet-ship-it) <sub>&#64;syncoreprojet-ship-it</sub> | **6** | 4 | 0 | 0 | 0 |
+| 236 | [Ibrahim Samake](https://github.com/IbrahimCodeur) <sub>&#64;IbrahimCodeur</sub> | **6** | 3 | 2 | 0 | 0 |
+| 237 | [Aissatha](https://github.com/Aissatha) <sub>&#64;Aissatha</sub> | **6** | 3 | 0 | 0 | 0 |
+| 238 | [KONE ISSOUMAILA](https://github.com/Ikone75) <sub>&#64;Ikone75</sub> | **6** | 3 | 0 | 0 | 0 |
+| 239 | [Ismaila TRAORE](https://github.com/Ismail2850) <sub>&#64;Ismail2850</sub> | **6** | 3 | 0 | 0 | 0 |
+| 240 | [Kadidiatou](https://github.com/kadidjaaa) <sub>&#64;kadidjaaa</sub> | **6** | 3 | 0 | 0 | 0 |
+| 241 | [Kamissoko service](https://github.com/ykamissoko948-byte) <sub>&#64;ykamissoko948-byte</sub> | **6** | 3 | 0 | 0 | 0 |
+| 242 | [Fousseyni Djenika](https://github.com/foussdjenika) <sub>&#64;foussdjenika</sub> | **5** | 5 | 0 | 0 | 0 |
+| 243 | [ALOU DEMBELE](https://github.com/Alou25) <sub>&#64;Alou25</sub> | **5** | 5 | 0 | 0 | 0 |
+| 244 | [Souleymane Fomba](https://github.com/fombasouleymane) <sub>&#64;fombasouleymane</sub> | **5** | 4 | 0 | 0 | 0 |
 | 245 | [̶v̶̶o̶̶r̶̶t̶̶e̶̶x̶(-&#95;-)](https://github.com/VORTEXsys) <sub>&#64;VORTEXsys</sub> | **5** | 4 | 0 | 0 | 0 |
 | 246 | [Hady Fofana](https://github.com/hedycarter) <sub>&#64;hedycarter</sub> | **5** | 3 | 0 | 0 | 0 |
 | 247 | [Pierre SODIO](https://github.com/pierresodio) <sub>&#64;pierresodio</sub> | **5** | 3 | 0 | 0 | 0 |

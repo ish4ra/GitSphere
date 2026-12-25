@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/ErickWendel"><img src="https://avatars.githubusercontent.com/u/8060102?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErickWendel"><b>Erick Wendel</b></a><br><sub>&#64;ErickWendel</sub></td>
-<td align="right"><b>11,426</b></td>
+<td align="right"><b>11,427</b></td>
 <td align="right">370</td>
 <td><sub>São Paulo - Brazil</sub></td>
 </tr>
@@ -270,7 +270,7 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/caarlos0"><img src="https://avatars.githubusercontent.com/u/245435?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/caarlos0"><b>Carlos Alexandro Becker</b></a><br><sub>&#64;caarlos0</sub></td>
-<td align="right"><b>4,737</b></td>
+<td align="right"><b>4,738</b></td>
 <td align="right">101</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -745,7 +745,7 @@
 | 111 | [KAYOKG](https://github.com/KAYOKG) <sub>&#64;KAYOKG</sub> | **1,953** | 12 | <sub>Belo Horizonte - MG</sub> |
 | 112 | [Professor José de Assis](https://github.com/professorjosedeassis) <sub>&#64;professorjosedeassis</sub> | **1,931** | 42 | <sub>São Paulo,SP,Brazil</sub> |
 | 113 | [Juliana Amoasei](https://github.com/JulianaAmoasei) <sub>&#64;JulianaAmoasei</sub> | **1,930** | 25 | <sub>São Paulo</sub> |
-| 114 | [Matheus Gomes](https://github.com/soumatheusgomes) <sub>&#64;soumatheusgomes</sub> | **1,900** | 9 | <sub>Cuiabá</sub> |
+| 114 | [Matheus Gomes](https://github.com/soumatheusgomes) <sub>&#64;soumatheusgomes</sub> | **1,901** | 9 | <sub>Cuiabá</sub> |
 | 115 | [Matheus Fraga](https://github.com/devfraga) <sub>&#64;devfraga</sub> | **1,860** | 55 | <sub>Campo Grande MS</sub> |
 | 116 | [WSTxda](https://github.com/WSTxda) <sub>&#64;WSTxda</sub> | **1,855** | 15 | <sub>Brazil</sub> |
 | 117 | [Gabriel Luchina](https://github.com/luchina-gabriel) <sub>&#64;luchina-gabriel</sub> | **1,854** | 223 | <sub>Curitiba - Paraná - Brazil</sub> |
@@ -765,7 +765,7 @@
 | 131 | [André Luis Gomes](https://github.com/andrelugomes) <sub>&#64;andrelugomes</sub> | **1,696** | 65 | <sub>Ibaté</sub> |
 | 132 | [Paulo Gonçalves](https://github.com/PauloGoncalvesBH) <sub>&#64;PauloGoncalvesBH</sub> | **1,683** | 59 | <sub>Brasil</sub> |
 | 133 | [Vinicius Souza](https://github.com/vsouza) <sub>&#64;vsouza</sub> | **1,683** | 47 | <sub>Brazil</sub> |
-| 134 | [Wilson Freitas](https://github.com/wilsonfreitas) <sub>&#64;wilsonfreitas</sub> | **1,663** | 125 | <sub>São Paulo, Brazil</sub> |
+| 134 | [Wilson Freitas](https://github.com/wilsonfreitas) <sub>&#64;wilsonfreitas</sub> | **1,662** | 125 | <sub>São Paulo, Brazil</sub> |
 | 135 | [Waldemar Neto](https://github.com/waldemarnt) <sub>&#64;waldemarnt</sub> | **1,662** | 40 | <sub>Brazil</sub> |
 | 136 | [Jaydson Gomes](https://github.com/jaydson) <sub>&#64;jaydson</sub> | **1,660** | 123 | <sub>Porto Alegre, Brazil</sub> |
 | 137 | [Kevin Oliveira](https://github.com/kvnol) <sub>&#64;kvnol</sub> | **1,654** | 183 | <sub>Santo André, SP</sub> |
@@ -869,7 +869,7 @@
 | 235 | [Laís Lima](https://github.com/lalizita) <sub>&#64;lalizita</sub> | **1,102** | 79 | <sub>São Paulo</sub> |
 | 236 | [Marcus Vinicius](https://github.com/vininjr) <sub>&#64;vininjr</sub> | **1,101** | 31 | <sub>Fortaleza - CE</sub> |
 | 237 | [Celso Henrique](https://github.com/celso-henrique) <sub>&#64;celso-henrique</sub> | **1,101** | 29 | <sub>Brazil, São Paulo</sub> |
-| 238 | [Thiago Marinho](https://github.com/tgmarinho) <sub>&#64;tgmarinho</sub> | **1,100** | 369 | <sub>Brazil</sub> |
+| 238 | [Thiago Marinho](https://github.com/tgmarinho) <sub>&#64;tgmarinho</sub> | **1,099** | 369 | <sub>Brazil</sub> |
 | 239 | [RafaelPrincival](https://github.com/RafaelPrincival) <sub>&#64;RafaelPrincival</sub> | **1,096** | 38 | <sub>Curitiba Brasil</sub> |
 | 240 | [Francielle Dellamora](https://github.com/dellamora) <sub>&#64;dellamora</sub> | **1,090** | 57 | <sub>Florianópolis</sub> |
 | 241 | [Luciano dii Souza](https://github.com/lucianodiisouza) <sub>&#64;lucianodiisouza</sub> | **1,077** | 281 | <sub>Belo Horizonte</sub> |

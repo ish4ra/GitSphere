@@ -593,11 +593,11 @@
 </tr>
 <tr>
 <td align="right">64</td>
-<td><a href="https://github.com/ilhankalac"><img src="https://avatars.githubusercontent.com/u/26884678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilhankalac"><b>Ilhan Kalač</b></a><br><sub>&#64;ilhankalac · 24 followers</sub></td>
-<td align="right"><b>390</b></td>
-<td align="right">368</td>
-<td align="right">3</td>
-<td align="right">15</td>
+<td><a href="https://github.com/forestjava"><img src="https://avatars.githubusercontent.com/u/4508850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forestjava"><b>Nikita Biziaev</b></a><br><sub>&#64;forestjava · 5 followers</sub></td>
+<td align="right"><b>397</b></td>
+<td align="right">320</td>
+<td align="right">11</td>
+<td align="right">56</td>
 <td align="right">0</td>
 </tr>
 <tr>
@@ -620,15 +620,6 @@
 </tr>
 <tr>
 <td align="right">67</td>
-<td><a href="https://github.com/forestjava"><img src="https://avatars.githubusercontent.com/u/4508850?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/forestjava"><b>Nikita Biziaev</b></a><br><sub>&#64;forestjava · 5 followers</sub></td>
-<td align="right"><b>366</b></td>
-<td align="right">312</td>
-<td align="right">10</td>
-<td align="right">34</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">68</td>
 <td><a href="https://github.com/anunnaki7"><img src="https://avatars.githubusercontent.com/u/257572817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anunnaki7"><b>Nikola</b></a><br><sub>&#64;anunnaki7 · 4 followers</sub></td>
 <td align="right"><b>359</b></td>
 <td align="right">349</td>
@@ -637,7 +628,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">69</td>
+<td align="right">68</td>
 <td><a href="https://github.com/ipoluianov"><img src="https://avatars.githubusercontent.com/u/5181684?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ipoluianov"><b>Ivan Poluianov</b></a><br><sub>&#64;ipoluianov · 1 followers</sub></td>
 <td align="right"><b>345</b></td>
 <td align="right">329</td>
@@ -646,16 +637,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">70</td>
-<td><a href="https://github.com/han73r"><img src="https://avatars.githubusercontent.com/u/92275256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/han73r"><b>Alexander Devyatov</b></a><br><sub>&#64;han73r · 1 followers</sub></td>
-<td align="right"><b>342</b></td>
-<td align="right">338</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">71</td>
+<td align="right">69</td>
 <td><a href="https://github.com/kayamuskas"><img src="https://avatars.githubusercontent.com/u/8166535?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kayamuskas"><b>Alexandr Logvinov</b></a><br><sub>&#64;kayamuskas · 2 followers</sub></td>
 <td align="right"><b>340</b></td>
 <td align="right">335</td>
@@ -664,31 +646,49 @@
 <td align="right">0</td>
 </tr>
 <tr>
+<td align="right">70</td>
+<td><a href="https://github.com/ilhankalac"><img src="https://avatars.githubusercontent.com/u/26884678?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilhankalac"><b>Ilhan Kalač</b></a><br><sub>&#64;ilhankalac · 24 followers</sub></td>
+<td align="right"><b>338</b></td>
+<td align="right">318</td>
+<td align="right">3</td>
+<td align="right">15</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">71</td>
+<td><a href="https://github.com/han73r"><img src="https://avatars.githubusercontent.com/u/92275256?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/han73r"><b>Alexander Devyatov</b></a><br><sub>&#64;han73r · 1 followers</sub></td>
+<td align="right"><b>334</b></td>
+<td align="right">330</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
 <td align="right">72</td>
 <td><a href="https://github.com/iatopilskii"><img src="https://avatars.githubusercontent.com/u/119431941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iatopilskii"><b>Ilya Topilskii</b></a><br><sub>&#64;iatopilskii · 6 followers</sub></td>
-<td align="right"><b>319</b></td>
-<td align="right">177</td>
-<td align="right">88</td>
+<td align="right"><b>312</b></td>
+<td align="right">173</td>
+<td align="right">85</td>
 <td align="right">45</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/r0pe-12"><img src="https://avatars.githubusercontent.com/u/103515806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r0pe-12"><b>Petar Simonovic</b></a><br><sub>&#64;r0pe-12 · 23 followers</sub></td>
-<td align="right"><b>289</b></td>
-<td align="right">278</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">74</td>
 <td><a href="https://github.com/Sjehd"><img src="https://avatars.githubusercontent.com/u/105240319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sjehd"><b>Seid</b></a><br><sub>&#64;Sjehd · 2 followers</sub></td>
-<td align="right"><b>283</b></td>
-<td align="right">138</td>
+<td align="right"><b>299</b></td>
+<td align="right">154</td>
 <td align="right">79</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">74</td>
+<td><a href="https://github.com/r0pe-12"><img src="https://avatars.githubusercontent.com/u/103515806?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/r0pe-12"><b>Petar Simonovic</b></a><br><sub>&#64;r0pe-12 · 23 followers</sub></td>
+<td align="right"><b>292</b></td>
+<td align="right">280</td>
+<td align="right">1</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">75</td>

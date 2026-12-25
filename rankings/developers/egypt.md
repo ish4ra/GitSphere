@@ -822,28 +822,28 @@
 | 188 | [Ramez Medhat](https://github.com/r6mez) <sub>&#64;r6mez</sub> | **236** | 44 | <sub>Egypt</sub> |
 | 189 | [Kareem Sherif Fathy](https://github.com/Kareem100) <sub>&#64;Kareem100</sub> | **235** | 32 | <sub>Cairo, Egypt</sub> |
 | 190 | [Azzaz Akl](https://github.com/3zzazakl) <sub>&#64;3zzazakl</sub> | **234** | 77 | <sub>Cairo, Egypt</sub> |
-| 191 | [Mahmoud Kandeel](https://github.com/mahmoudkandeel) <sub>&#64;mahmoudkandeel</sub> | **232** | 46 | <sub>Egypt</sub> |
+| 191 | [Mahmoud Kandeel](https://github.com/mahmoudkandeel) <sub>&#64;mahmoudkandeel</sub> | **233** | 46 | <sub>Egypt</sub> |
 | 192 | [Mohamed Gaber](https://github.com/Gue3bara) <sub>&#64;Gue3bara</sub> | **231** | 20 | <sub>Egypt</sub> |
-| 193 | [Seif El-Din Sweilam](https://github.com/saifsweelam) <sub>&#64;saifsweelam</sub> | **230** | 59 | <sub>Egypt</sub> |
-| 194 | [Aly Alsayed](https://github.com/alyalsayed) <sub>&#64;alyalsayed</sub> | **230** | 58 | <sub>Egypt</sub> |
-| 195 | [Abdulrahman Mohammed](https://github.com/De3vil) <sub>&#64;De3vil</sub> | **230** | 16 | <sub>Egypt</sub> |
+| 193 | [Aly Alsayed](https://github.com/alyalsayed) <sub>&#64;alyalsayed</sub> | **230** | 58 | <sub>Egypt</sub> |
+| 194 | [Abdulrahman Mohammed](https://github.com/De3vil) <sub>&#64;De3vil</sub> | **230** | 16 | <sub>Egypt</sub> |
+| 195 | [Seif El-Din Sweilam](https://github.com/saifsweelam) <sub>&#64;saifsweelam</sub> | **229** | 59 | <sub>Egypt</sub> |
 | 196 | [Loaiabdalslam](https://github.com/loaiabdalslam) <sub>&#64;loaiabdalslam</sub> | **228** | 186 | <sub>Egypt</sub> |
 | 197 | [Yousif Abozid](https://github.com/YousifAbozid) <sub>&#64;YousifAbozid</sub> | **228** | 48 | <sub>Cairo, Egypt</sub> |
 | 198 | [Hussein Galal](https://github.com/galal-hussein) <sub>&#64;galal-hussein</sub> | **227** | 277 | <sub>Egypt, Remote</sub> |
 | 199 | [Abdelrahman Bayoumi](https://github.com/AbdelrahmanBayoumi) <sub>&#64;AbdelrahmanBayoumi</sub> | **227** | 93 | <sub>Alexandria, Egypt</sub> |
 | 200 | [Mark Rizkalla](https://github.com/markrizkalla) <sub>&#64;markrizkalla</sub> | **225** | 55 | <sub>Egypt</sub> |
 | 201 | [Ahmed Abd El-Ghafar Mohammed](https://github.com/Ahmed-Abd-El-Ghafar) <sub>&#64;Ahmed-Abd-El-Ghafar</sub> | **225** | 10 | <sub>Cairo</sub> |
-| 202 | [Amr Yasser](https://github.com/amr-yasser226) <sub>&#64;amr-yasser226</sub> | **224** | 49 | <sub>Cairo, Egypt</sub> |
-| 203 | [Rehab Ragab](https://github.com/RehabAbotalep) <sub>&#64;RehabAbotalep</sub> | **224** | 28 | <sub>Egypt</sub> |
-| 204 | [Hamza Hassanain](https://github.com/HamzaHassanain) <sub>&#64;HamzaHassanain</sub> | **223** | 50 | <sub>Cairo, Egypt</sub> |
+| 202 | [Hamza Hassanain](https://github.com/HamzaHassanain) <sub>&#64;HamzaHassanain</sub> | **224** | 50 | <sub>Cairo, Egypt</sub> |
+| 203 | [Amr Yasser](https://github.com/amr-yasser226) <sub>&#64;amr-yasser226</sub> | **224** | 49 | <sub>Cairo, Egypt</sub> |
+| 204 | [Rehab Ragab](https://github.com/RehabAbotalep) <sub>&#64;RehabAbotalep</sub> | **224** | 28 | <sub>Egypt</sub> |
 | 205 | [Mostafa Mokhtar](https://github.com/mostsfa538) <sub>&#64;mostsfa538</sub> | **223** | 38 | <sub>Egypt</sub> |
 | 206 | [Eslam Salem](https://github.com/netcode) <sub>&#64;netcode</sub> | **222** | 176 | <sub>Alexandria, Egypt</sub> |
 | 207 | [Ahmed Omara](https://github.com/AhmedOmara14) <sub>&#64;AhmedOmara14</sub> | **222** | 89 | <sub>Egypt</sub> |
 | 208 | [Mahmoud Mohammed](https://github.com/mmsaeed509) <sub>&#64;mmsaeed509</sub> | **222** | 76 | <sub>Giza - Egypt</sub> |
 | 209 | [Muhammad Sayed](https://github.com/abualgait) <sub>&#64;abualgait</sub> | **221** | 54 | <sub>6th of October City, Giza, Egypt</sub> |
 | 210 | [Haneen Mohamed](https://github.com/hanin-mohamed) <sub>&#64;hanin-mohamed</sub> | **220** | 52 | <sub>Cairo</sub> |
-| 211 | [Aziza Helmy](https://github.com/AzizaHelmy) <sub>&#64;AzizaHelmy</sub> | **219** | 78 | <sub>Giza,Egypt</sub> |
-| 212 | [Kareem Olim](https://github.com/kem0x) <sub>&#64;kem0x</sub> | **219** | 34 | <sub>Egypt</sub> |
+| 211 | [Kareem Olim](https://github.com/kem0x) <sub>&#64;kem0x</sub> | **220** | 34 | <sub>Egypt</sub> |
+| 212 | [Aziza Helmy](https://github.com/AzizaHelmy) <sub>&#64;AzizaHelmy</sub> | **219** | 78 | <sub>Giza,Egypt</sub> |
 | 213 | [Shalaby](https://github.com/Shalaby-VBS) <sub>&#64;Shalaby-VBS</sub> | **218** | 79 | <sub>Egypt</sub> |
 | 214 | [Ibrahim Abou Elenein](https://github.com/aboueleyes) <sub>&#64;aboueleyes</sub> | **218** | 36 | <sub>Cairo</sub> |
 | 215 | [Sara Ibrahim](https://github.com/Sara-ibrahiim) <sub>&#64;Sara-ibrahiim</sub> | **217** | 27 | <sub>Egypt</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,494 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 924</sub></a> |
+| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 932</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/LondheShubham153"><img src="https://avatars.githubusercontent.com/u/23608523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LondheShubham153"><b>Shubham Londhe</b></a><br><sub>&#64;LondheShubham153</sub></td>
-<td align="right"><b>11,331</b></td>
+<td align="right"><b>11,333</b></td>
 <td align="right">216</td>
 <td><sub>Pune, Maharashtra</sub></td>
 </tr>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/ritwickdey"><img src="https://avatars.githubusercontent.com/u/18099464?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritwickdey"><b>Ritwick Dey</b></a><br><sub>&#64;ritwickdey</sub></td>
-<td align="right"><b>2,586</b></td>
+<td align="right"><b>2,587</b></td>
 <td align="right">51</td>
 <td><sub>India</sub></td>
 </tr>
@@ -550,7 +550,7 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/farhan7reza7"><img src="https://avatars.githubusercontent.com/u/108195448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/farhan7reza7"><b>Farhan Reza</b></a><br><sub>&#64;farhan7reza7</sub></td>
-<td align="right"><b>2,454</b></td>
+<td align="right"><b>2,453</b></td>
 <td align="right">102</td>
 <td><sub>New Delhi, India</sub></td>
 </tr>
@@ -860,8 +860,8 @@
 | 226 | [Aman Pathak](https://github.com/AmanPathak-DevOps) <sub>&#64;AmanPathak-DevOps</sub> | **1,259** | 53 | <sub>Delhi</sub> |
 | 227 | [Taraknath Karan](https://github.com/taraknath341) <sub>&#64;taraknath341</sub> | **1,256** | 29 | <sub>Sarenga, West Bengal</sub> |
 | 228 | [Ritesh Kumar](https://github.com/ritz078) <sub>&#64;ritz078</sub> | **1,254** | 79 | <sub>Mumbai</sub> |
-| 229 | [Tanya Rajhans](https://github.com/tanyarajhans) <sub>&#64;tanyarajhans</sub> | **1,252** | 47 | <sub>Bengaluru</sub> |
-| 230 | [Marketcalls](https://github.com/marketcalls) <sub>&#64;marketcalls</sub> | **1,251** | 252 | <sub>Bangalore - India</sub> |
+| 229 | [Marketcalls](https://github.com/marketcalls) <sub>&#64;marketcalls</sub> | **1,252** | 252 | <sub>Bangalore - India</sub> |
+| 230 | [Tanya Rajhans](https://github.com/tanyarajhans) <sub>&#64;tanyarajhans</sub> | **1,252** | 47 | <sub>Bengaluru</sub> |
 | 231 | [Lakshya Duhoon](https://github.com/LakshyaDuhoonISU) <sub>&#64;LakshyaDuhoonISU</sub> | **1,251** | 98 | <sub>Navi Mumbai, India</sub> |
 | 232 | [Sachin Soni](https://github.com/techiesms) <sub>&#64;techiesms</sub> | **1,239** | 205 | <sub>Ahmedabad,Gujarat</sub> |
 | 233 | [Priya Bhatia](https://github.com/priya6971) <sub>&#64;priya6971</sub> | **1,238** | 49 | <sub>Karnataka</sub> |
@@ -1212,8 +1212,8 @@
 | 562 | [Abhishek Doshi](https://github.com/AbhishekDoshi26) <sub>&#64;AbhishekDoshi26</sub> | **619** | 154 | <sub>India</sub> |
 | 563 | [Abdul Vakeel Software Engineer](https://github.com/AbdulVakeel) <sub>&#64;AbdulVakeel</sub> | **618** | 2 | <sub>INDIA</sub> |
 | 564 | [Mohd Amir khan](https://github.com/amirkhan1092) <sub>&#64;amirkhan1092</sub> | **617** | 109 | <sub>Mathura, UP</sub> |
-| 565 | [Snehasish Roy](https://github.com/snehasishroy) <sub>&#64;snehasishroy</sub> | **616** | 59 | <sub>Bengaluru</sub> |
-| 566 | [Rathan Kumar](https://github.com/dev-rathankumar) <sub>&#64;dev-rathankumar</sub> | **616** | 58 | <sub>Mumbai, India</sub> |
+| 565 | [Rathan Kumar](https://github.com/dev-rathankumar) <sub>&#64;dev-rathankumar</sub> | **617** | 58 | <sub>Mumbai, India</sub> |
+| 566 | [Snehasish Roy](https://github.com/snehasishroy) <sub>&#64;snehasishroy</sub> | **616** | 59 | <sub>Bengaluru</sub> |
 | 567 | [Jay Thesiya](https://github.com/jay1466) <sub>&#64;jay1466</sub> | **616** | 25 | <sub>Surat, Gujarat, India</sub> |
 | 568 | [Mohit Kumar](https://github.com/mohitdjcet) <sub>&#64;mohitdjcet</sub> | **615** | 75 | <sub>Delhi</sub> |
 | 569 | [Vishal Pande](https://github.com/vishalpande) <sub>&#64;vishalpande</sub> | **614** | 54 | <sub>Pune</sub> |

@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 878</sub></a> |
+| <a href="../malawi.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malawi.md">🔥<br><sub>Contributors</sub><br><sub>🟡 880</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MW.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;20k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/MW.json">JSON</a>
 
 </div>
 
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/i-christian"><img src="https://avatars.githubusercontent.com/u/111076892?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/i-christian"><b>Christian</b></a><br><sub>&#64;i-christian</sub></td>
-<td align="right"><b>209</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">34</td>
 <td><sub>Mzuzu, Malawi</sub></td>
 </tr>
@@ -972,8 +972,8 @@
 | 330 | [MaxonGomeka](https://github.com/MaxonGomeka) <sub>&#64;MaxonGomeka</sub> | **8** | 11 | <sub>Zomba, Malawi</sub> |
 | 331 | [Limbani Thengo](https://github.com/tlimbani) <sub>&#64;tlimbani</sub> | **8** | 11 | <sub>Malawi</sub> |
 | 332 | [Kelvin Phiri](https://github.com/cavin-kim) <sub>&#64;cavin-kim</sub> | **8** | 9 | <sub>Blantyre Malawi</sub> |
-| 333 | [numerie](https://github.com/Mphatso-Banda) <sub>&#64;Mphatso-Banda</sub> | **8** | 9 | <sub>Blantyre, Malawi</sub> |
-| 334 | [Paul Mongola](https://github.com/Mongola01) <sub>&#64;Mongola01</sub> | **8** | 8 | <sub>Malawi</sub> |
+| 333 | [Paul Mongola](https://github.com/Mongola01) <sub>&#64;Mongola01</sub> | **8** | 9 | <sub>Malawi</sub> |
+| 334 | [numerie](https://github.com/Mphatso-Banda) <sub>&#64;Mphatso-Banda</sub> | **8** | 9 | <sub>Blantyre, Malawi</sub> |
 | 335 | [Andy K.](https://github.com/Andy-E-mc2) <sub>&#64;Andy-E-mc2</sub> | **8** | 6 | <sub>Malawi, Africa</sub> |
 | 336 | [Hope Nyanja](https://github.com/HopeNyanja00) <sub>&#64;HopeNyanja00</sub> | **8** | 6 | <sub>Lilongwe, Malawi</sub> |
 | 337 | [Jabulani William Polokera](https://github.com/polokera) <sub>&#64;polokera</sub> | **8** | 6 | <sub>Malawi</sub> |
@@ -1082,11 +1082,11 @@
 | 440 | [Sir Brown](https://github.com/Sir-Brown-Tutorials) <sub>&#64;Sir-Brown-Tutorials</sub> | **5** | 10 | <sub>Lilongwe, Malawi</sub> |
 | 441 | [Francis](https://github.com/bsc-com-05-19) <sub>&#64;bsc-com-05-19</sub> | **5** | 9 | <sub>Malawi</sub> |
 | 442 | [Lughano Vincent Ghambi](https://github.com/lughavin) <sub>&#64;lughavin</sub> | **5** | 8 | <sub>Lilongwe</sub> |
-| 443 | [Mike Prosper Kamanga](https://github.com/Mike-de-developer) <sub>&#64;Mike-de-developer</sub> | **5** | 8 | <sub>Lilongwe</sub> |
-| 444 | [Daniel Jere](https://github.com/DanielJere2916) <sub>&#64;DanielJere2916</sub> | **5** | 7 | <sub>Malawi</sub> |
-| 445 | [Theo Miri](https://github.com/Desire4444) <sub>&#64;Desire4444</sub> | **5** | 7 | <sub>Malawi</sub> |
-| 446 | [Reshma](https://github.com/Reshma-Neria) <sub>&#64;Reshma-Neria</sub> | **5** | 7 | <sub>Lilongwe</sub> |
-| 447 | [James Simbi](https://github.com/james-sparc) <sub>&#64;james-sparc</sub> | **5** | 6 | <sub>Malawi</sub> |
+| 443 | [Daniel Jere](https://github.com/DanielJere2916) <sub>&#64;DanielJere2916</sub> | **5** | 7 | <sub>Malawi</sub> |
+| 444 | [Theo Miri](https://github.com/Desire4444) <sub>&#64;Desire4444</sub> | **5** | 7 | <sub>Malawi</sub> |
+| 445 | [Reshma](https://github.com/Reshma-Neria) <sub>&#64;Reshma-Neria</sub> | **5** | 7 | <sub>Lilongwe</sub> |
+| 446 | [James Simbi](https://github.com/james-sparc) <sub>&#64;james-sparc</sub> | **5** | 6 | <sub>Malawi</sub> |
+| 447 | [Mike Prosper Kamanga](https://github.com/Mike-de-developer) <sub>&#64;Mike-de-developer</sub> | **5** | 6 | <sub>Lilongwe</sub> |
 | 448 | [Yamiko Ntata](https://github.com/ntatayamiko) <sub>&#64;ntatayamiko</sub> | **5** | 6 | <sub>Malawi</sub> |
 | 449 | [Watipatsa Chimbiya](https://github.com/Watipatsa7) <sub>&#64;Watipatsa7</sub> | **5** | 6 | <sub>Malawi</sub> |
 | 450 | [Joseph Witman Wotcheni](https://github.com/wotcheni21) <sub>&#64;wotcheni21</sub> | **5** | 6 | <sub>Malawi</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,523 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,517 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 21 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

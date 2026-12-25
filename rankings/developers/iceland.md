@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 923</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;58k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/IS.json">JSON</a>
 
 </div>
 
@@ -276,24 +276,24 @@
 </tr>
 <tr>
 <td align="right">37</td>
+<td><a href="https://github.com/Mitxsukii"><img src="https://avatars.githubusercontent.com/u/238949708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mitxsukii"><b>𐐪⠀Eve⠀ɞ</b></a><br><sub>&#64;Mitxsukii</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">1</td>
+<td><sub>★ ⏖ mostly in the library or outside it, someti…</sub></td>
+</tr>
+<tr>
+<td align="right">38</td>
 <td><a href="https://github.com/samuraswife"><img src="https://avatars.githubusercontent.com/u/236795549?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/samuraswife"><b>❤︎ 𓏼 ︶ ba ku ᣟ݂ ㅤ ㅤ ㅤ ㅤ</b></a><br><sub>&#64;samuraswife</sub></td>
 <td align="right"><b>227</b></td>
 <td align="right">1</td>
 <td><sub>docks, island, sometimes danganronpa spot</sub></td>
 </tr>
 <tr>
-<td align="right">38</td>
+<td align="right">39</td>
 <td><a href="https://github.com/ritzevermore"><img src="https://avatars.githubusercontent.com/u/177121341?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ritzevermore"><b>ritz</b></a><br><sub>&#64;ritzevermore</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">2</td>
 <td><sub>AROUND DOCKS. OR PARTY ISLAND.</sub></td>
-</tr>
-<tr>
-<td align="right">39</td>
-<td><a href="https://github.com/Mitxsukii"><img src="https://avatars.githubusercontent.com/u/238949708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mitxsukii"><b>𐐪⠀Eve⠀ɞ</b></a><br><sub>&#64;Mitxsukii</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">1</td>
-<td><sub>★ ⏖ mostly in the library or outside it, someti…</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
@@ -980,21 +980,21 @@
 | 338 | [Snær Seljan Þóroddsson](https://github.com/snaerth) <sub>&#64;snaerth</sub> | **26** | 32 | <sub>Iceland</sub> |
 | 339 | [Jóhann Þorvaldur Bergþórsson](https://github.com/johannth) <sub>&#64;johannth</sub> | **26** | 30 | <sub>Iceland</sub> |
 | 340 | [Birgir Erlendsson](https://github.com/birgire) <sub>&#64;birgire</sub> | **26** | 16 | <sub>Iceland</sub> |
-| 341 | [Anders Claesson](https://github.com/akc) <sub>&#64;akc</sub> | **26** | 13 | <sub>Reykjavik, Iceland</sub> |
-| 342 | [Steinar Hugi Sigurðarson](https://github.com/steinar) <sub>&#64;steinar</sub> | **26** | 13 | <sub>Iceland</sub> |
-| 343 | [Friðrik Ásmundsson](https://github.com/fridrik01) <sub>&#64;fridrik01</sub> | **26** | 11 | <sub>Iceland</sub> |
-| 344 | [Erica](https://github.com/GuardKenzie) <sub>&#64;GuardKenzie</sub> | **26** | 10 | <sub>Iceland</sub> |
-| 345 | [Ægir Tómasson](https://github.com/AegirAexx) <sub>&#64;AegirAexx</sub> | **26** | 9 | <sub>Iceland</sub> |
-| 346 | [Olafur Nielsen](https://github.com/olafurnielsen-zz) <sub>&#64;olafurnielsen-zz</sub> | **26** | 7 | <sub>Iceland</sub> |
-| 347 | [Ben Kauffman](https://github.com/benkauffman) <sub>&#64;benkauffman</sub> | **26** | 3 | <sub>Reykjavík, Iceland</sub> |
-| 348 | [Protagonist](https://github.com/NoraProtagonist) <sub>&#64;NoraProtagonist</sub> | **26** | 0 | <sub>MetaVoxel Petrichor Island</sub> |
-| 349 | [fields of corn ball](https://github.com/tsuunuya) <sub>&#64;tsuunuya</sub> | **26** | 0 | <sub>windy island</sub> |
-| 350 | [Einar Alexander Eymundsson](https://github.com/einaralex) <sub>&#64;einaralex</sub> | **25** | 68 | <sub>Iceland</sub> |
-| 351 | [Vic Valenzuela](https://github.com/sandsower) <sub>&#64;sandsower</sub> | **25** | 60 | <sub>Reykjavík, Iceland</sub> |
-| 352 | [Jorge Jr](https://github.com/Jorgen-Jr) <sub>&#64;Jorgen-Jr</sub> | **25** | 34 | <sub>Null Island</sub> |
-| 353 | [Darri Steinn Konráðsson](https://github.com/darrikonn) <sub>&#64;darrikonn</sub> | **25** | 29 | <sub>Iceland</sub> |
-| 354 | [Jeck LolKadot](https://github.com/zkNata) <sub>&#64;zkNata</sub> | **25** | 19 | <sub>Kadot Island</sub> |
-| 355 | [Awesomerly](https://github.com/Awesomerly) <sub>&#64;Awesomerly</sub> | **25** | 18 | <sub>Mirage Island</sub> |
+| 341 | [Steinar Hugi Sigurðarson](https://github.com/steinar) <sub>&#64;steinar</sub> | **26** | 13 | <sub>Iceland</sub> |
+| 342 | [Friðrik Ásmundsson](https://github.com/fridrik01) <sub>&#64;fridrik01</sub> | **26** | 11 | <sub>Iceland</sub> |
+| 343 | [Erica](https://github.com/GuardKenzie) <sub>&#64;GuardKenzie</sub> | **26** | 10 | <sub>Iceland</sub> |
+| 344 | [Ægir Tómasson](https://github.com/AegirAexx) <sub>&#64;AegirAexx</sub> | **26** | 9 | <sub>Iceland</sub> |
+| 345 | [Olafur Nielsen](https://github.com/olafurnielsen-zz) <sub>&#64;olafurnielsen-zz</sub> | **26** | 7 | <sub>Iceland</sub> |
+| 346 | [Ben Kauffman](https://github.com/benkauffman) <sub>&#64;benkauffman</sub> | **26** | 3 | <sub>Reykjavík, Iceland</sub> |
+| 347 | [Protagonist](https://github.com/NoraProtagonist) <sub>&#64;NoraProtagonist</sub> | **26** | 0 | <sub>MetaVoxel Petrichor Island</sub> |
+| 348 | [fields of corn ball](https://github.com/tsuunuya) <sub>&#64;tsuunuya</sub> | **26** | 0 | <sub>windy island</sub> |
+| 349 | [Einar Alexander Eymundsson](https://github.com/einaralex) <sub>&#64;einaralex</sub> | **25** | 68 | <sub>Iceland</sub> |
+| 350 | [Vic Valenzuela](https://github.com/sandsower) <sub>&#64;sandsower</sub> | **25** | 60 | <sub>Reykjavík, Iceland</sub> |
+| 351 | [Jorge Jr](https://github.com/Jorgen-Jr) <sub>&#64;Jorgen-Jr</sub> | **25** | 34 | <sub>Null Island</sub> |
+| 352 | [Darri Steinn Konráðsson](https://github.com/darrikonn) <sub>&#64;darrikonn</sub> | **25** | 29 | <sub>Iceland</sub> |
+| 353 | [Jeck LolKadot](https://github.com/zkNata) <sub>&#64;zkNata</sub> | **25** | 19 | <sub>Kadot Island</sub> |
+| 354 | [Awesomerly](https://github.com/Awesomerly) <sub>&#64;Awesomerly</sub> | **25** | 18 | <sub>Mirage Island</sub> |
+| 355 | [Anders Claesson](https://github.com/akc) <sub>&#64;akc</sub> | **25** | 13 | <sub>Reykjavik, Iceland</sub> |
 | 356 | [BowTiedHeron](https://github.com/BowTiedHeron) <sub>&#64;BowTiedHeron</sub> | **25** | 13 | <sub>Degen Island</sub> |
 | 357 | [The Linux Ninja](https://github.com/linux-ninja) <sub>&#64;linux-ninja</sub> | **25** | 2 | <sub>Iceland</sub> |
 | 358 | [Catsarecute152314](https://github.com/mentos-lair) <sub>&#64;mentos-lair</sub> | **25** | 1 | <sub>‧₊˚ ⋅ Dw area, Cave (comf spot)…</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,239 attributed developers are tracked; the cutoff is 6 followers.
-- **Location discovery:** term 16 of 107 in round 1.
+- Organizations are excluded. 2,230 attributed developers are tracked; the cutoff is 6 followers.
+- **Location discovery:** term 19 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

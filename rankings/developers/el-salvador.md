@@ -842,20 +842,20 @@
 | 208 | [Kenia Paiz](https://github.com/KenyaPaiz) <sub>&#64;KenyaPaiz</sub> | **21** | 44 | <sub>El Salvador</sub> |
 | 209 | [Mauricio Martínez](https://github.com/moudev) <sub>&#64;moudev</sub> | **21** | 43 | <sub>El Salvador</sub> |
 | 210 | [Michael Rodríguez](https://github.com/xMichaelRodriguez) <sub>&#64;xMichaelRodriguez</sub> | **21** | 42 | <sub>El salvador</sub> |
-| 211 | [Daniel Angel](https://github.com/danielangel22) <sub>&#64;danielangel22</sub> | **21** | 33 | <sub>El Salvador</sub> |
-| 212 | [José](https://github.com/Sherartsu) <sub>&#64;Sherartsu</sub> | **21** | 16 | <sub>El Salvador</sub> |
-| 213 | [Fernando Roque](https://github.com/FR0K3) <sub>&#64;FR0K3</sub> | **21** | 11 | <sub>El Salvador</sub> |
-| 214 | [Kevin Meister](https://github.com/KevoMeister) <sub>&#64;KevoMeister</sub> | **21** | 2 | <sub>El Salvador</sub> |
-| 215 | [Cristian Torres](https://github.com/cristiantorres91) <sub>&#64;cristiantorres91</sub> | **20** | 176 | <sub>El Salvador</sub> |
-| 216 | [kevincruz](https://github.com/kevincruzai) <sub>&#64;kevincruzai</sub> | **20** | 118 | <sub>El Salvador</sub> |
-| 217 | [Alvaro Garcia](https://github.com/alvarogarcia1010) <sub>&#64;alvarogarcia1010</sub> | **20** | 114 | <sub>El Salvador</sub> |
-| 218 | [DanielCruz](https://github.com/DanielCruz12) <sub>&#64;DanielCruz12</sub> | **20** | 71 | <sub>El Salvador</sub> |
-| 219 | [Ever Vásquez](https://github.com/evervc-dev) <sub>&#64;evervc-dev</sub> | **20** | 59 | <sub>El Salvador.</sub> |
-| 220 | [Bryan Escobar](https://github.com/Beck2301) <sub>&#64;Beck2301</sub> | **20** | 56 | <sub>El Salvador</sub> |
-| 221 | [Karla Hernandez](https://github.com/klhernandez42) <sub>&#64;klhernandez42</sub> | **20** | 46 | <sub>El Salvador</sub> |
-| 222 | [Alfredo España](https://github.com/alfespa17) <sub>&#64;alfespa17</sub> | **20** | 45 | <sub>El Salvador</sub> |
-| 223 | [Osmin Ariel López Claros](https://github.com/Ariel2294) <sub>&#64;Ariel2294</sub> | **20** | 36 | <sub>El Salvador</sub> |
-| 224 | [Raúl Peñate](https://github.com/raulpenate) <sub>&#64;raulpenate</sub> | **20** | 35 | <sub>El Salvador</sub> |
+| 211 | [Raúl Peñate](https://github.com/raulpenate) <sub>&#64;raulpenate</sub> | **21** | 35 | <sub>El Salvador</sub> |
+| 212 | [Daniel Angel](https://github.com/danielangel22) <sub>&#64;danielangel22</sub> | **21** | 33 | <sub>El Salvador</sub> |
+| 213 | [José](https://github.com/Sherartsu) <sub>&#64;Sherartsu</sub> | **21** | 16 | <sub>El Salvador</sub> |
+| 214 | [Fernando Roque](https://github.com/FR0K3) <sub>&#64;FR0K3</sub> | **21** | 11 | <sub>El Salvador</sub> |
+| 215 | [Kevin Meister](https://github.com/KevoMeister) <sub>&#64;KevoMeister</sub> | **21** | 2 | <sub>El Salvador</sub> |
+| 216 | [Cristian Torres](https://github.com/cristiantorres91) <sub>&#64;cristiantorres91</sub> | **20** | 176 | <sub>El Salvador</sub> |
+| 217 | [kevincruz](https://github.com/kevincruzai) <sub>&#64;kevincruzai</sub> | **20** | 118 | <sub>El Salvador</sub> |
+| 218 | [Alvaro Garcia](https://github.com/alvarogarcia1010) <sub>&#64;alvarogarcia1010</sub> | **20** | 114 | <sub>El Salvador</sub> |
+| 219 | [DanielCruz](https://github.com/DanielCruz12) <sub>&#64;DanielCruz12</sub> | **20** | 71 | <sub>El Salvador</sub> |
+| 220 | [Ever Vásquez](https://github.com/evervc-dev) <sub>&#64;evervc-dev</sub> | **20** | 59 | <sub>El Salvador.</sub> |
+| 221 | [Bryan Escobar](https://github.com/Beck2301) <sub>&#64;Beck2301</sub> | **20** | 56 | <sub>El Salvador</sub> |
+| 222 | [Karla Hernandez](https://github.com/klhernandez42) <sub>&#64;klhernandez42</sub> | **20** | 46 | <sub>El Salvador</sub> |
+| 223 | [Alfredo España](https://github.com/alfespa17) <sub>&#64;alfespa17</sub> | **20** | 45 | <sub>El Salvador</sub> |
+| 224 | [Osmin Ariel López Claros](https://github.com/Ariel2294) <sub>&#64;Ariel2294</sub> | **20** | 36 | <sub>El Salvador</sub> |
 | 225 | [Melvin](https://github.com/MelvinDiaz) <sub>&#64;MelvinDiaz</sub> | **20** | 28 | <sub>El Salvador</sub> |
 | 226 | [Mario&#95;void](https://github.com/Mariotutal) <sub>&#64;Mariotutal</sub> | **20** | 26 | <sub>El Salvador</sub> |
 | 227 | [Alexx Martínez](https://github.com/AlexxMart) <sub>&#64;AlexxMart</sub> | **20** | 17 | <sub>El Salvador</sub> |
@@ -1054,52 +1054,52 @@
 | 412 | [ISAAC OSVALDO CASTILLO QUINTEROS](https://github.com/epmyas2022) <sub>&#64;epmyas2022</sub> | **11** | 45 | <sub>San Salvador, El Salvador</sub> |
 | 413 | [HardCode](https://github.com/Hardcode275) <sub>&#64;Hardcode275</sub> | **11** | 41 | <sub>El Salvador</sub> |
 | 414 | [Elias Torres](https://github.com/eliato) <sub>&#64;eliato</sub> | **11** | 39 | <sub>El Salvador</sub> |
-| 415 | [BalbinoOrtus](https://github.com/BalbinoOrtus) <sub>&#64;BalbinoOrtus</sub> | **11** | 36 | <sub>El Salvador</sub> |
-| 416 | [Roberto Morán](https://github.com/itsRoberOOF) <sub>&#64;itsRoberOOF</sub> | **11** | 36 | <sub>El Salvador</sub> |
-| 417 | [Andrés Chapetón](https://github.com/AChapeton) <sub>&#64;AChapeton</sub> | **11** | 35 | <sub>El Salvador</sub> |
-| 418 | [Alejandra Villalobos](https://github.com/Alejandra-Villalobos) <sub>&#64;Alejandra-Villalobos</sub> | **11** | 35 | <sub>El Salvador</sub> |
-| 419 | [Edenilson](https://github.com/edev0x) <sub>&#64;edev0x</sub> | **11** | 35 | <sub>El Salvador</sub> |
-| 420 | [Jose Aquino](https://github.com/joseaquino) <sub>&#64;joseaquino</sub> | **11** | 34 | <sub>El Salvador</sub> |
-| 421 | [Bryan Vásquez](https://github.com/BryanVas24) <sub>&#64;BryanVas24</sub> | **11** | 33 | <sub>El salvador</sub> |
-| 422 | [RoderickGrc](https://github.com/RoderickGrc) <sub>&#64;RoderickGrc</sub> | **11** | 31 | <sub>El Salvador</sub> |
-| 423 | [Alejandra Majano Abrego](https://github.com/Abregoo) <sub>&#64;Abregoo</sub> | **11** | 28 | <sub>San Salvador, El Salvador</sub> |
-| 424 | [Javier Villatoro](https://github.com/Javillat) <sub>&#64;Javillat</sub> | **11** | 26 | <sub>El Salvador</sub> |
-| 425 | [Mario Martinez](https://github.com/devmariomtz) <sub>&#64;devmariomtz</sub> | **11** | 25 | <sub>San Salvador, El salvador</sub> |
-| 426 | [Francisco Rosa](https://github.com/FrankoATR) <sub>&#64;FrankoATR</sub> | **11** | 22 | <sub>El Salvador</sub> |
-| 427 | [Gaby Low](https://github.com/GabyLow) <sub>&#64;GabyLow</sub> | **11** | 22 | <sub>El Salvador</sub> |
-| 428 | [Mario Martinez](https://github.com/xMakuno) <sub>&#64;xMakuno</sub> | **11** | 22 | <sub>El Salvador</sub> |
-| 429 | [Andrea Ayala](https://github.com/andreayalad) <sub>&#64;andreayalad</sub> | **11** | 20 | <sub>San Salvador, El Salvador</sub> |
-| 430 | [Vanessa Núñez](https://github.com/vanessanr6) <sub>&#64;vanessanr6</sub> | **11** | 20 | <sub>El Salvador</sub> |
-| 431 | [Guillermo Ruiz](https://github.com/sdGuille) <sub>&#64;sdGuille</sub> | **11** | 19 | <sub>El Salvador</sub> |
-| 432 | [Freddy Castro](https://github.com/freddycastro11) <sub>&#64;freddycastro11</sub> | **11** | 17 | <sub>El Salvador</sub> |
-| 433 | [Jorge Galdamez](https://github.com/Goatja) <sub>&#64;Goatja</sub> | **11** | 17 | <sub>El Salvador</sub> |
-| 434 | [Giancarlo Pablo](https://github.com/gpablo6) <sub>&#64;gpablo6</sub> | **11** | 17 | <sub>El Salvador</sub> |
-| 435 | [Roberto Funes](https://github.com/rfunes98) <sub>&#64;rfunes98</sub> | **11** | 16 | <sub>El salvador</sub> |
-| 436 | [Joshua Ortiz](https://github.com/JoshuaOrtizR) <sub>&#64;JoshuaOrtizR</sub> | **11** | 14 | <sub>El Salvador, San Salvador</sub> |
-| 437 | [Alexander Monzón](https://github.com/monzondev) <sub>&#64;monzondev</sub> | **11** | 14 | <sub>El Salvador</sub> |
-| 438 | [FrankRivas](https://github.com/FrankRivas) <sub>&#64;FrankRivas</sub> | **11** | 12 | <sub>El Salvador</sub> |
-| 439 | [Mikkel&#95;Ard](https://github.com/Miguel1126) <sub>&#64;Miguel1126</sub> | **11** | 12 | <sub>El Salvador</sub> |
-| 440 | [Otoniel Andrade](https://github.com/otonielandrade7) <sub>&#64;otonielandrade7</sub> | **11** | 12 | <sub>San Miguel, El Salvador</sub> |
-| 441 | [Alex Navarro](https://github.com/alexn29) <sub>&#64;alexn29</sub> | **11** | 10 | <sub>El Salvador</sub> |
-| 442 | [Balbino Aylagas](https://github.com/balbinoaylagas) <sub>&#64;balbinoaylagas</sub> | **11** | 8 | <sub>El Salvador</sub> |
-| 443 | [Ruben Anaya](https://github.com/ranaya1024) <sub>&#64;ranaya1024</sub> | **11** | 8 | <sub>El Salvador</sub> |
-| 444 | [Ricardo Estupinian](https://github.com/RicardoEstupinian) <sub>&#64;RicardoEstupinian</sub> | **11** | 7 | <sub>El Salvador</sub> |
-| 445 | [Lucaritas](https://github.com/lucario028) <sub>&#64;lucario028</sub> | **11** | 5 | <sub>El Salvador</sub> |
-| 446 | [Marlon H. Garcia](https://github.com/chainedpixel) <sub>&#64;chainedpixel</sub> | **11** | 4 | <sub>El Salvador</sub> |
-| 447 | [Carter Johnson](https://github.com/JCarterJohnson) <sub>&#64;JCarterJohnson</sub> | **11** | 0 | <sub>California, US</sub> |
-| 448 | [salvoventura](https://github.com/salvoventura) <sub>&#64;salvoventura</sub> | **11** | 0 | <sub>California, US</sub> |
-| 449 | [Alejandro Rodriguez](https://github.com/franciscorodriguezsv24) <sub>&#64;franciscorodriguezsv24</sub> | **10** | 91 | <sub>El Salvador</sub> |
-| 450 | [Rodolfo Hernandez](https://github.com/rjcalifornia) <sub>&#64;rjcalifornia</sub> | **10** | 80 | <sub>El Salvador</sub> |
-| 451 | [Eduardo W](https://github.com/k4is3r) <sub>&#64;k4is3r</sub> | **10** | 61 | <sub>San Salvador, El Salvador</sub> |
-| 452 | [Jose Arteaga](https://github.com/Joze01) <sub>&#64;Joze01</sub> | **10** | 57 | <sub>El Salvador</sub> |
-| 453 | [Erick Martínez](https://github.com/Th3rick2002) <sub>&#64;Th3rick2002</sub> | **10** | 54 | <sub>San Miguel, El Salvador</sub> |
-| 454 | [Karla Cruz](https://github.com/Kcruz080492) <sub>&#64;Kcruz080492</sub> | **10** | 51 | <sub>El Salvador</sub> |
-| 455 | [Fernando Medina](https://github.com/Ferm0494) <sub>&#64;Ferm0494</sub> | **10** | 48 | <sub>El Salvador</sub> |
-| 456 | [Ronald Ibañez](https://github.com/black-root) <sub>&#64;black-root</sub> | **10** | 47 | <sub>Centro America/ El Salvador</sub> |
-| 457 | [David Deras](https://github.com/daiv05) <sub>&#64;daiv05</sub> | **10** | 47 | <sub>San Salvador, El Salvador</sub> |
-| 458 | [Jorge Azzulito Franco](https://github.com/JorgeAzzuFranco) <sub>&#64;JorgeAzzuFranco</sub> | **10** | 47 | <sub>El Salvador</sub> |
-| 459 | [Alejandro Paz](https://github.com/alepaz) <sub>&#64;alepaz</sub> | **10** | 40 | <sub>El Salvador</sub> |
-| 460 | [Oscar Cordero](https://github.com/OsCordero) <sub>&#64;OsCordero</sub> | **10** | 37 | <sub>El Salvador</sub> |
+| 415 | [Roberto Morán](https://github.com/itsRoberOOF) <sub>&#64;itsRoberOOF</sub> | **11** | 36 | <sub>El Salvador</sub> |
+| 416 | [Andrés Chapetón](https://github.com/AChapeton) <sub>&#64;AChapeton</sub> | **11** | 35 | <sub>El Salvador</sub> |
+| 417 | [Alejandra Villalobos](https://github.com/Alejandra-Villalobos) <sub>&#64;Alejandra-Villalobos</sub> | **11** | 35 | <sub>El Salvador</sub> |
+| 418 | [Edenilson](https://github.com/edev0x) <sub>&#64;edev0x</sub> | **11** | 35 | <sub>El Salvador</sub> |
+| 419 | [Jose Aquino](https://github.com/joseaquino) <sub>&#64;joseaquino</sub> | **11** | 34 | <sub>El Salvador</sub> |
+| 420 | [Bryan Vásquez](https://github.com/BryanVas24) <sub>&#64;BryanVas24</sub> | **11** | 33 | <sub>El salvador</sub> |
+| 421 | [RoderickGrc](https://github.com/RoderickGrc) <sub>&#64;RoderickGrc</sub> | **11** | 31 | <sub>El Salvador</sub> |
+| 422 | [Alejandra Majano Abrego](https://github.com/Abregoo) <sub>&#64;Abregoo</sub> | **11** | 28 | <sub>San Salvador, El Salvador</sub> |
+| 423 | [Javier Villatoro](https://github.com/Javillat) <sub>&#64;Javillat</sub> | **11** | 26 | <sub>El Salvador</sub> |
+| 424 | [Mario Martinez](https://github.com/devmariomtz) <sub>&#64;devmariomtz</sub> | **11** | 25 | <sub>San Salvador, El salvador</sub> |
+| 425 | [Francisco Rosa](https://github.com/FrankoATR) <sub>&#64;FrankoATR</sub> | **11** | 22 | <sub>El Salvador</sub> |
+| 426 | [Gaby Low](https://github.com/GabyLow) <sub>&#64;GabyLow</sub> | **11** | 22 | <sub>El Salvador</sub> |
+| 427 | [Mario Martinez](https://github.com/xMakuno) <sub>&#64;xMakuno</sub> | **11** | 22 | <sub>El Salvador</sub> |
+| 428 | [Andrea Ayala](https://github.com/andreayalad) <sub>&#64;andreayalad</sub> | **11** | 20 | <sub>San Salvador, El Salvador</sub> |
+| 429 | [Vanessa Núñez](https://github.com/vanessanr6) <sub>&#64;vanessanr6</sub> | **11** | 20 | <sub>El Salvador</sub> |
+| 430 | [Guillermo Ruiz](https://github.com/sdGuille) <sub>&#64;sdGuille</sub> | **11** | 19 | <sub>El Salvador</sub> |
+| 431 | [Freddy Castro](https://github.com/freddycastro11) <sub>&#64;freddycastro11</sub> | **11** | 17 | <sub>El Salvador</sub> |
+| 432 | [Jorge Galdamez](https://github.com/Goatja) <sub>&#64;Goatja</sub> | **11** | 17 | <sub>El Salvador</sub> |
+| 433 | [Giancarlo Pablo](https://github.com/gpablo6) <sub>&#64;gpablo6</sub> | **11** | 17 | <sub>El Salvador</sub> |
+| 434 | [Roberto Funes](https://github.com/rfunes98) <sub>&#64;rfunes98</sub> | **11** | 16 | <sub>El salvador</sub> |
+| 435 | [Joshua Ortiz](https://github.com/JoshuaOrtizR) <sub>&#64;JoshuaOrtizR</sub> | **11** | 14 | <sub>El Salvador, San Salvador</sub> |
+| 436 | [Alexander Monzón](https://github.com/monzondev) <sub>&#64;monzondev</sub> | **11** | 14 | <sub>El Salvador</sub> |
+| 437 | [FrankRivas](https://github.com/FrankRivas) <sub>&#64;FrankRivas</sub> | **11** | 12 | <sub>El Salvador</sub> |
+| 438 | [Mikkel&#95;Ard](https://github.com/Miguel1126) <sub>&#64;Miguel1126</sub> | **11** | 12 | <sub>El Salvador</sub> |
+| 439 | [Otoniel Andrade](https://github.com/otonielandrade7) <sub>&#64;otonielandrade7</sub> | **11** | 12 | <sub>San Miguel, El Salvador</sub> |
+| 440 | [Alex Navarro](https://github.com/alexn29) <sub>&#64;alexn29</sub> | **11** | 10 | <sub>El Salvador</sub> |
+| 441 | [Balbino Aylagas](https://github.com/balbinoaylagas) <sub>&#64;balbinoaylagas</sub> | **11** | 8 | <sub>El Salvador</sub> |
+| 442 | [Ruben Anaya](https://github.com/ranaya1024) <sub>&#64;ranaya1024</sub> | **11** | 8 | <sub>El Salvador</sub> |
+| 443 | [Ricardo Estupinian](https://github.com/RicardoEstupinian) <sub>&#64;RicardoEstupinian</sub> | **11** | 7 | <sub>El Salvador</sub> |
+| 444 | [Lucaritas](https://github.com/lucario028) <sub>&#64;lucario028</sub> | **11** | 5 | <sub>El Salvador</sub> |
+| 445 | [Marlon H. Garcia](https://github.com/chainedpixel) <sub>&#64;chainedpixel</sub> | **11** | 4 | <sub>El Salvador</sub> |
+| 446 | [Carter Johnson](https://github.com/JCarterJohnson) <sub>&#64;JCarterJohnson</sub> | **11** | 0 | <sub>California, US</sub> |
+| 447 | [salvoventura](https://github.com/salvoventura) <sub>&#64;salvoventura</sub> | **11** | 0 | <sub>California, US</sub> |
+| 448 | [Alejandro Rodriguez](https://github.com/franciscorodriguezsv24) <sub>&#64;franciscorodriguezsv24</sub> | **10** | 91 | <sub>El Salvador</sub> |
+| 449 | [Rodolfo Hernandez](https://github.com/rjcalifornia) <sub>&#64;rjcalifornia</sub> | **10** | 80 | <sub>El Salvador</sub> |
+| 450 | [Eduardo W](https://github.com/k4is3r) <sub>&#64;k4is3r</sub> | **10** | 61 | <sub>San Salvador, El Salvador</sub> |
+| 451 | [Jose Arteaga](https://github.com/Joze01) <sub>&#64;Joze01</sub> | **10** | 57 | <sub>El Salvador</sub> |
+| 452 | [Erick Martínez](https://github.com/Th3rick2002) <sub>&#64;Th3rick2002</sub> | **10** | 54 | <sub>San Miguel, El Salvador</sub> |
+| 453 | [Karla Cruz](https://github.com/Kcruz080492) <sub>&#64;Kcruz080492</sub> | **10** | 51 | <sub>El Salvador</sub> |
+| 454 | [Fernando Medina](https://github.com/Ferm0494) <sub>&#64;Ferm0494</sub> | **10** | 48 | <sub>El Salvador</sub> |
+| 455 | [Ronald Ibañez](https://github.com/black-root) <sub>&#64;black-root</sub> | **10** | 47 | <sub>Centro America/ El Salvador</sub> |
+| 456 | [David Deras](https://github.com/daiv05) <sub>&#64;daiv05</sub> | **10** | 47 | <sub>San Salvador, El Salvador</sub> |
+| 457 | [Jorge Azzulito Franco](https://github.com/JorgeAzzuFranco) <sub>&#64;JorgeAzzuFranco</sub> | **10** | 47 | <sub>El Salvador</sub> |
+| 458 | [Alejandro Paz](https://github.com/alepaz) <sub>&#64;alepaz</sub> | **10** | 40 | <sub>El Salvador</sub> |
+| 459 | [Oscar Cordero](https://github.com/OsCordero) <sub>&#64;OsCordero</sub> | **10** | 37 | <sub>El Salvador</sub> |
+| 460 | [BalbinoOrtus](https://github.com/BalbinoOrtus) <sub>&#64;BalbinoOrtus</sub> | **10** | 36 | <sub>El Salvador</sub> |
 | 461 | [Williams E. Fernández](https://github.com/lordWillfer) <sub>&#64;lordWillfer</sub> | **10** | 34 | <sub>El Salvador</sub> |
 | 462 | [Ulises T.](https://github.com/ulisestob) <sub>&#64;ulisestob</sub> | **10** | 31 | <sub>El Salvador</sub> |
 | 463 | [Carlos Hernández](https://github.com/carloshdez90) <sub>&#64;carloshdez90</sub> | **10** | 30 | <sub>El Salvador</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,852 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 1,842 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

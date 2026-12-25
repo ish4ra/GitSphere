@@ -243,7 +243,7 @@
 <td align="right">32</td>
 <td><a href="https://github.com/chromealex"><img src="https://avatars.githubusercontent.com/u/5654506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chromealex"><b>Alex Silaev</b></a><br><sub>&#64;chromealex</sub></td>
 <td align="right"><b>214</b></td>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><sub>Paphos, Cyprus</sub></td>
 </tr>
 <tr>
@@ -1004,13 +1004,13 @@
 | 362 | [Artus Krohn-Grimberghe](https://github.com/artuskg) <sub>&#64;artuskg</sub> | **25** | 43 | <sub>Larnaca, Cyprus</sub> |
 | 363 | [Maxim](https://github.com/lounah) <sub>&#64;lounah</sub> | **25** | 42 | <sub>Cyprus</sub> |
 | 364 | [Nikolai Orekhov](https://github.com/sherlock1982) <sub>&#64;sherlock1982</sub> | **25** | 34 | <sub>Cyprus</sub> |
-| 365 | [Antony Falegkos](https://github.com/falegk) <sub>&#64;falegk</sub> | **25** | 23 | <sub>Cyprus</sub> |
-| 366 | [StylianiKalogirou](https://github.com/stylianikal) <sub>&#64;stylianikal</sub> | **25** | 18 | <sub>Larnaka, Cyprus</sub> |
-| 367 | [Murad](https://github.com/foxpy) <sub>&#64;foxpy</sub> | **25** | 14 | <sub>Cyprus, Nicosia</sub> |
-| 368 | [Andrey Korotkov aka megaDRONe86](https://github.com/megaDRONe86) <sub>&#64;megaDRONe86</sub> | **25** | 2 | <sub>Cyprus</sub> |
-| 369 | [Petr Kharitonov](https://github.com/peterkharitonov) <sub>&#64;peterkharitonov</sub> | **25** | 0 | <sub>Limassol, Cyprus</sub> |
-| 370 | [Vlad Tokarev](https://github.com/vlad-tokarev) <sub>&#64;vlad-tokarev</sub> | **24** | 41 | <sub>Limassol, Cyprus</sub> |
-| 371 | [Timothee Nkwar](https://github.com/TimotheeNkwar) <sub>&#64;TimotheeNkwar</sub> | **24** | 31 | <sub>Nicosia , Cyprus</sub> |
+| 365 | [Timothee Nkwar](https://github.com/TimotheeNkwar) <sub>&#64;TimotheeNkwar</sub> | **25** | 31 | <sub>Nicosia , Cyprus</sub> |
+| 366 | [Antony Falegkos](https://github.com/falegk) <sub>&#64;falegk</sub> | **25** | 23 | <sub>Cyprus</sub> |
+| 367 | [StylianiKalogirou](https://github.com/stylianikal) <sub>&#64;stylianikal</sub> | **25** | 18 | <sub>Larnaka, Cyprus</sub> |
+| 368 | [Murad](https://github.com/foxpy) <sub>&#64;foxpy</sub> | **25** | 14 | <sub>Cyprus, Nicosia</sub> |
+| 369 | [Andrey Korotkov aka megaDRONe86](https://github.com/megaDRONe86) <sub>&#64;megaDRONe86</sub> | **25** | 2 | <sub>Cyprus</sub> |
+| 370 | [Petr Kharitonov](https://github.com/peterkharitonov) <sub>&#64;peterkharitonov</sub> | **25** | 0 | <sub>Limassol, Cyprus</sub> |
+| 371 | [Vlad Tokarev](https://github.com/vlad-tokarev) <sub>&#64;vlad-tokarev</sub> | **24** | 41 | <sub>Limassol, Cyprus</sub> |
 | 372 | [J.T.](https://github.com/web3jt) <sub>&#64;web3jt</sub> | **24** | 26 | <sub>Cyprus</sub> |
 | 373 | [Thrasos](https://github.com/thrasos) <sub>&#64;thrasos</sub> | **24** | 18 | <sub>Cyprus</sub> |
 | 374 | [Pavel Davydov](https://github.com/pdavydov108) <sub>&#64;pdavydov108</sub> | **24** | 17 | <sub>Cyprus</sub> |
@@ -1120,8 +1120,8 @@
 | 478 | [Andreas Pattichis](https://github.com/apattichis) <sub>&#64;apattichis</sub> | **18** | 33 | <sub>Nicosia, Cyprus</sub> |
 | 479 | [Anna](https://github.com/foxy-eyed) <sub>&#64;foxy-eyed</sub> | **18** | 33 | <sub>Limassol, Cyprus</sub> |
 | 480 | [Cengiz Önkal](https://github.com/cengizonkal) <sub>&#64;cengizonkal</sub> | **18** | 28 | <sub>Cyprus, nicosia</sub> |
-| 481 | [Faruq Sokunbi](https://github.com/olamideabiodun) <sub>&#64;olamideabiodun</sub> | **18** | 28 | <sub>Cyprus</sub> |
-| 482 | [Petros Kyriakou](https://github.com/pitops) <sub>&#64;pitops</sub> | **18** | 28 | <sub>Cyprus</sub> |
+| 481 | [Petros Kyriakou](https://github.com/pitops) <sub>&#64;pitops</sub> | **18** | 28 | <sub>Cyprus</sub> |
+| 482 | [Faruq Sokunbi](https://github.com/olamideabiodun) <sub>&#64;olamideabiodun</sub> | **18** | 26 | <sub>Cyprus</sub> |
 | 483 | [Max](https://github.com/derN3rd) <sub>&#64;derN3rd</sub> | **18** | 25 | <sub>Cyprus</sub> |
 | 484 | [Nedim Can Huray](https://github.com/cypriotCodder) <sub>&#64;cypriotCodder</sub> | **18** | 23 | <sub>cyprus</sub> |
 | 485 | [Egor Salenko](https://github.com/EgorSalenko) <sub>&#64;EgorSalenko</sub> | **18** | 19 | <sub>Limassol, Cyprus</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,230 attributed developers are tracked; the cutoff is 8 followers.
+- Organizations are excluded. 2,220 attributed developers are tracked; the cutoff is 8 followers.
 - **Location discovery:** term 26 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

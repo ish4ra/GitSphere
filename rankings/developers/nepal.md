@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;140k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NP.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;140k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/NP.json">JSON</a>
 
 </div>
 
@@ -444,30 +444,30 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/paurakhsharma"><img src="https://avatars.githubusercontent.com/u/20378877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paurakhsharma"><b>Paurakh Sharma Humagain</b></a><br><sub>&#64;paurakhsharma</sub></td>
-<td align="right"><b>221</b></td>
-<td align="right">76</td>
-<td><sub>Nepal</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/Roshan-Metrix"><img src="https://avatars.githubusercontent.com/u/79070796?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Roshan-Metrix"><b>Roshan Patel</b></a><br><sub>&#64;Roshan-Metrix</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">46</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">63</td>
+<td align="right">62</td>
 <td><a href="https://github.com/BikramGole"><img src="https://avatars.githubusercontent.com/u/173899168?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BikramGole"><b>Bikram Gole</b></a><br><sub>&#64;BikramGole</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">20</td>
 <td><sub>kathmandu,Nepal</sub></td>
 </tr>
 <tr>
-<td align="right">64</td>
+<td align="right">63</td>
 <td><a href="https://github.com/subeshb1"><img src="https://avatars.githubusercontent.com/u/27361350?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/subeshb1"><b>Subesh Bhandari 🇳🇵</b></a><br><sub>&#64;subeshb1</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">89</td>
+<td><sub>Nepal</sub></td>
+</tr>
+<tr>
+<td align="right">64</td>
+<td><a href="https://github.com/paurakhsharma"><img src="https://avatars.githubusercontent.com/u/20378877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/paurakhsharma"><b>Paurakh Sharma Humagain</b></a><br><sub>&#64;paurakhsharma</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">76</td>
 <td><sub>Nepal</sub></td>
 </tr>
 <tr>
@@ -865,9 +865,9 @@
 | 231 | [Utshav paudel](https://github.com/Utshav-paudel) <sub>&#64;Utshav-paudel</sub> | **87** | 65 | <sub>Kathmandu Nepal</sub> |
 | 232 | [Sujan Khatri](https://github.com/sujansince2003) <sub>&#64;sujansince2003</sub> | **86** | 121 | <sub>Nepal</sub> |
 | 233 | [Bipan Neupane](https://github.com/Bipan101) <sub>&#64;Bipan101</sub> | **86** | 48 | <sub>Nepal, Kathmandu</sub> |
-| 234 | [AbhiShek Shah](https://github.com/abhiverse01) <sub>&#64;abhiverse01</sub> | **84** | 128 | <sub>Gwarko, Kathmandu, Nepal</sub> |
-| 235 | [Shrijal Acharya](https://github.com/shricodev) <sub>&#64;shricodev</sub> | **84** | 88 | <sub>Kathmandu, Nepal</sub> |
-| 236 | [Shankar Lamichhane](https://github.com/shankarlmc) <sub>&#64;shankarlmc</sub> | **84** | 71 | <sub>Kathmandu, Nepal</sub> |
+| 234 | [Shankar Lamichhane](https://github.com/shankarlmc) <sub>&#64;shankarlmc</sub> | **85** | 71 | <sub>Kathmandu, Nepal</sub> |
+| 235 | [AbhiShek Shah](https://github.com/abhiverse01) <sub>&#64;abhiverse01</sub> | **84** | 128 | <sub>Gwarko, Kathmandu, Nepal</sub> |
+| 236 | [Shrijal Acharya](https://github.com/shricodev) <sub>&#64;shricodev</sub> | **84** | 88 | <sub>Kathmandu, Nepal</sub> |
 | 237 | [Kushal Dotel](https://github.com/Kushaldotel) <sub>&#64;Kushaldotel</sub> | **84** | 63 | <sub>Nepal</sub> |
 | 238 | [Aashish Panthi](https://github.com/aashishpanthi) <sub>&#64;aashishpanthi</sub> | **84** | 41 | <sub>Nepal</sub> |
 | 239 | [Mahesh C. Regmi](https://github.com/geekyarthurs) <sub>&#64;geekyarthurs</sub> | **83** | 102 | <sub>Kathmandu, Nepal</sub> |
@@ -1044,20 +1044,20 @@
 | 402 | [amulya Acharya](https://github.com/awemulya) <sub>&#64;awemulya</sub> | **59** | 63 | <sub>Nepal</sub> |
 | 403 | [Anurag Regmi](https://github.com/anuragregmi) <sub>&#64;anuragregmi</sub> | **59** | 51 | <sub>Nepal</sub> |
 | 404 | [Yurisha Bajracharya](https://github.com/yurisha-bajracharya) <sub>&#64;yurisha-bajracharya</sub> | **59** | 49 | <sub>Kathmandu, Nepal</sub> |
-| 405 | [Ozesh Thapa](https://github.com/zaagan) <sub>&#64;zaagan</sub> | **59** | 39 | <sub>Kathmandu, Nepal</sub> |
-| 406 | [Saroj Belbase](https://github.com/sarojbelbase) <sub>&#64;sarojbelbase</sub> | **59** | 38 | <sub>Nepal</sub> |
-| 407 | [Abhishek Barali](https://github.com/AbhishekBarali) <sub>&#64;AbhishekBarali</sub> | **59** | 29 | <sub>Nepal</sub> |
-| 408 | [BISHWAS PAUDEL](https://github.com/Bishwas-paudel) <sub>&#64;Bishwas-paudel</sub> | **59** | 19 | <sub>Lalitpur Nepal</sub> |
-| 409 | [Mystic Milan](https://github.com/MysticMilan369) <sub>&#64;MysticMilan369</sub> | **59** | 11 | <sub>Nepal</sub> |
-| 410 | [Bibash Thapa](https://github.com/bibashthapa143) <sub>&#64;bibashthapa143</sub> | **59** | 8 | <sub>Nepal</sub> |
-| 411 | [Sachin Sagar Rai](https://github.com/millisami) <sub>&#64;millisami</sub> | **58** | 228 | <sub>Nepal</sub> |
-| 412 | [Bikash Saud](https://github.com/bikashsaud) <sub>&#64;bikashsaud</sub> | **58** | 73 | <sub>Lalitpur, Nepal</sub> |
-| 413 | [Keshav Dulal](https://github.com/Keshavdulal) <sub>&#64;Keshavdulal</sub> | **58** | 63 | <sub>Kathmandu, Nepal</sub> |
-| 414 | [Kaushal Mishra](https://github.com/kaushu42) <sub>&#64;kaushu42</sub> | **58** | 60 | <sub>Kathmandu, Nepal</sub> |
-| 415 | [Prabesh Shrestha](https://github.com/Prabesh-Shrestha) <sub>&#64;Prabesh-Shrestha</sub> | **58** | 57 | <sub>Kathmandu, Nepal</sub> |
-| 416 | [Roshan KC](https://github.com/roshankcpkr) <sub>&#64;roshankcpkr</sub> | **58** | 54 | <sub>Nepal</sub> |
-| 417 | [vimlinuz](https://github.com/vimlinuz) <sub>&#64;vimlinuz</sub> | **58** | 52 | <sub>Nepal</sub> |
-| 418 | [Nischal Acharya](https://github.com/NischalAcharya060) <sub>&#64;NischalAcharya060</sub> | **58** | 47 | <sub>Nepal</sub> |
+| 405 | [Nischal Acharya](https://github.com/NischalAcharya060) <sub>&#64;NischalAcharya060</sub> | **59** | 47 | <sub>Nepal</sub> |
+| 406 | [Ozesh Thapa](https://github.com/zaagan) <sub>&#64;zaagan</sub> | **59** | 39 | <sub>Kathmandu, Nepal</sub> |
+| 407 | [Saroj Belbase](https://github.com/sarojbelbase) <sub>&#64;sarojbelbase</sub> | **59** | 38 | <sub>Nepal</sub> |
+| 408 | [Abhishek Barali](https://github.com/AbhishekBarali) <sub>&#64;AbhishekBarali</sub> | **59** | 29 | <sub>Nepal</sub> |
+| 409 | [BISHWAS PAUDEL](https://github.com/Bishwas-paudel) <sub>&#64;Bishwas-paudel</sub> | **59** | 19 | <sub>Lalitpur Nepal</sub> |
+| 410 | [Mystic Milan](https://github.com/MysticMilan369) <sub>&#64;MysticMilan369</sub> | **59** | 11 | <sub>Nepal</sub> |
+| 411 | [Bibash Thapa](https://github.com/bibashthapa143) <sub>&#64;bibashthapa143</sub> | **59** | 8 | <sub>Nepal</sub> |
+| 412 | [Sachin Sagar Rai](https://github.com/millisami) <sub>&#64;millisami</sub> | **58** | 228 | <sub>Nepal</sub> |
+| 413 | [Bikash Saud](https://github.com/bikashsaud) <sub>&#64;bikashsaud</sub> | **58** | 73 | <sub>Lalitpur, Nepal</sub> |
+| 414 | [Keshav Dulal](https://github.com/Keshavdulal) <sub>&#64;Keshavdulal</sub> | **58** | 63 | <sub>Kathmandu, Nepal</sub> |
+| 415 | [Kaushal Mishra](https://github.com/kaushu42) <sub>&#64;kaushu42</sub> | **58** | 60 | <sub>Kathmandu, Nepal</sub> |
+| 416 | [Prabesh Shrestha](https://github.com/Prabesh-Shrestha) <sub>&#64;Prabesh-Shrestha</sub> | **58** | 57 | <sub>Kathmandu, Nepal</sub> |
+| 417 | [Roshan KC](https://github.com/roshankcpkr) <sub>&#64;roshankcpkr</sub> | **58** | 54 | <sub>Nepal</sub> |
+| 418 | [vimlinuz](https://github.com/vimlinuz) <sub>&#64;vimlinuz</sub> | **58** | 52 | <sub>Nepal</sub> |
 | 419 | [Bishal Singh](https://github.com/Bishalsingh) <sub>&#64;Bishalsingh</sub> | **58** | 38 | <sub>Kathmandu, Nepal</sub> |
 | 420 | [Raunak Neupane](https://github.com/Rezy-Dev) <sub>&#64;Rezy-Dev</sub> | **58** | 32 | <sub>Kathmandu, Nepal</sub> |
 | 421 | [Talank](https://github.com/Talank) <sub>&#64;Talank</sub> | **58** | 30 | <sub>Pokhara, Nepal</sub> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,419 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,415 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

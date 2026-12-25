@@ -675,17 +675,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/rubenhassid1"><img src="https://avatars.githubusercontent.com/u/125911358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenhassid1"><b>ruben hassid</b></a><br><sub>&#64;rubenhassid1</sub></td>
-<td align="right"><b>233</b></td>
-<td align="right">18</td>
-<td><sub>tel aviv, israel</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/ahopkins"><img src="https://avatars.githubusercontent.com/u/166269?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahopkins"><b>Adam Hopkins</b></a><br><sub>&#64;ahopkins</sub></td>
 <td align="right"><b>232</b></td>
 <td align="right">86</td>
 <td><sub>Israel</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/rubenhassid1"><img src="https://avatars.githubusercontent.com/u/125911358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rubenhassid1"><b>ruben hassid</b></a><br><sub>&#64;rubenhassid1</sub></td>
+<td align="right"><b>232</b></td>
+<td align="right">18</td>
+<td><sub>tel aviv, israel</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -710,17 +710,17 @@
 </tr>
 <tr>
 <td align="right">99</td>
+<td><a href="https://github.com/shahata"><img src="https://avatars.githubusercontent.com/u/1764161?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shahata"><b>Shahar Talmi</b></a><br><sub>&#64;shahata</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">6</td>
+<td><sub>Tel Aviv</sub></td>
+</tr>
+<tr>
+<td align="right">100</td>
 <td><a href="https://github.com/KingYes"><img src="https://avatars.githubusercontent.com/u/902548?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KingYes"><b>Yakir Sitbon</b></a><br><sub>&#64;KingYes</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">38</td>
 <td><sub>Israel</sub></td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><a href="https://github.com/viler-int10h"><img src="https://avatars.githubusercontent.com/u/70486476?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viler-int10h"><b>VileR</b></a><br><sub>&#64;viler-int10h</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">9</td>
-<td><sub>B800:0000, Israel</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,9 +732,9 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Shahar Talmi](https://github.com/shahata) <sub>&#64;shahata</sub> | **222** | 6 | <sub>Tel Aviv</sub> |
-| 102 | [Tomer Eyzenberg](https://github.com/eLoopWoo) <sub>&#64;eLoopWoo</sub> | **220** | 37 | <sub>Israel</sub> |
-| 103 | [BarPopko](https://github.com/BarPupko) <sub>&#64;BarPupko</sub> | **219** | 40 | <sub>Israel</sub> |
+| 101 | [VileR](https://github.com/viler-int10h) <sub>&#64;viler-int10h</sub> | **222** | 9 | <sub>B800:0000, Israel</sub> |
+| 102 | [BarPopko](https://github.com/BarPupko) <sub>&#64;BarPupko</sub> | **220** | 40 | <sub>Israel</sub> |
+| 103 | [Tomer Eyzenberg](https://github.com/eLoopWoo) <sub>&#64;eLoopWoo</sub> | **220** | 37 | <sub>Israel</sub> |
 | 104 | [Yuval Hazaz](https://github.com/yuval-hazaz) <sub>&#64;yuval-hazaz</sub> | **219** | 23 | <sub>Tel Aviv</sub> |
 | 105 | [Mali](https://github.com/mali053) <sub>&#64;mali053</sub> | **216** | 11 | <sub>israel</sub> |
 | 106 | [Tomer Klein](https://github.com/t0mer) <sub>&#64;t0mer</sub> | **213** | 240 | <sub>Raanana, Israel</sub> |
@@ -1230,20 +1230,20 @@
 | 580 | [amit](https://github.com/amitgilad3) <sub>&#64;amitgilad3</sub> | **48** | 69 | <sub>Tel-Aviv israel</sub> |
 | 581 | [Amitay Horwitz](https://github.com/amitayh) <sub>&#64;amitayh</sub> | **48** | 62 | <sub>Israel</sub> |
 | 582 | [Gil Gardosh](https://github.com/gilgardosh) <sub>&#64;gilgardosh</sub> | **48** | 43 | <sub>Israel</sub> |
-| 583 | [Ofek Asido](https://github.com/oasido) <sub>&#64;oasido</sub> | **48** | 41 | <sub>Haifa, Israel</sub> |
-| 584 | [Leonid Vinikov](https://github.com/iNewLegend) <sub>&#64;iNewLegend</sub> | **48** | 24 | <sub>Israel</sub> |
-| 585 | [Aviv Tamar](https://github.com/avivt) <sub>&#64;avivt</sub> | **48** | 14 | <sub>Israel</sub> |
-| 586 | [Henry Hz](https://github.com/henry-hz) <sub>&#64;henry-hz</sub> | **47** | 159 | <sub>Israel</sub> |
-| 587 | [Yehonatan Moravia](https://github.com/yehonatan604) <sub>&#64;yehonatan604</sub> | **47** | 118 | <sub>israel</sub> |
-| 588 | [Arik Hadas](https://github.com/ahadas) <sub>&#64;ahadas</sub> | **47** | 98 | <sub>Israel</sub> |
-| 589 | [Johanan Liebermann](https://github.com/johananl) <sub>&#64;johananl</sub> | **47** | 91 | <sub>Israel</sub> |
-| 590 | [Mordechai Zuber](https://github.com/M-Zuber) <sub>&#64;M-Zuber</sub> | **47** | 89 | <sub>Israel</sub> |
-| 591 | [DaRK AnGeL](https://github.com/masterwishx) <sub>&#64;masterwishx</sub> | **47** | 87 | <sub>Israel</sub> |
-| 592 | [Datner](https://github.com/datner) <sub>&#64;datner</sub> | **47** | 71 | <sub>Israel</sub> |
-| 593 | [Stas](https://github.com/stsp) <sub>&#64;stsp</sub> | **47** | 57 | <sub>Israel</sub> |
-| 594 | [Yoav Niran](https://github.com/yoavniran) <sub>&#64;yoavniran</sub> | **47** | 53 | <sub>Israel</sub> |
-| 595 | [Yonatan](https://github.com/yonatangross) <sub>&#64;yonatangross</sub> | **47** | 49 | <sub>Israel</sub> |
-| 596 | [MichelOS](https://github.com/michelhe) <sub>&#64;michelhe</sub> | **47** | 46 | <sub>Israel</sub> |
+| 583 | [Leonid Vinikov](https://github.com/iNewLegend) <sub>&#64;iNewLegend</sub> | **48** | 24 | <sub>Israel</sub> |
+| 584 | [Aviv Tamar](https://github.com/avivt) <sub>&#64;avivt</sub> | **48** | 14 | <sub>Israel</sub> |
+| 585 | [Henry Hz](https://github.com/henry-hz) <sub>&#64;henry-hz</sub> | **47** | 159 | <sub>Israel</sub> |
+| 586 | [Yehonatan Moravia](https://github.com/yehonatan604) <sub>&#64;yehonatan604</sub> | **47** | 118 | <sub>israel</sub> |
+| 587 | [Arik Hadas](https://github.com/ahadas) <sub>&#64;ahadas</sub> | **47** | 98 | <sub>Israel</sub> |
+| 588 | [Johanan Liebermann](https://github.com/johananl) <sub>&#64;johananl</sub> | **47** | 91 | <sub>Israel</sub> |
+| 589 | [Mordechai Zuber](https://github.com/M-Zuber) <sub>&#64;M-Zuber</sub> | **47** | 89 | <sub>Israel</sub> |
+| 590 | [DaRK AnGeL](https://github.com/masterwishx) <sub>&#64;masterwishx</sub> | **47** | 87 | <sub>Israel</sub> |
+| 591 | [Datner](https://github.com/datner) <sub>&#64;datner</sub> | **47** | 71 | <sub>Israel</sub> |
+| 592 | [Stas](https://github.com/stsp) <sub>&#64;stsp</sub> | **47** | 57 | <sub>Israel</sub> |
+| 593 | [Yoav Niran](https://github.com/yoavniran) <sub>&#64;yoavniran</sub> | **47** | 53 | <sub>Israel</sub> |
+| 594 | [Yonatan](https://github.com/yonatangross) <sub>&#64;yonatangross</sub> | **47** | 49 | <sub>Israel</sub> |
+| 595 | [MichelOS](https://github.com/michelhe) <sub>&#64;michelhe</sub> | **47** | 46 | <sub>Israel</sub> |
+| 596 | [Ofek Asido](https://github.com/oasido) <sub>&#64;oasido</sub> | **47** | 41 | <sub>Haifa, Israel</sub> |
 | 597 | [Maor Kadosh](https://github.com/it-is-wednesday) <sub>&#64;it-is-wednesday</sub> | **47** | 33 | <sub>Israel</sub> |
 | 598 | [Ronny Orbach](https://github.com/RonnyO) <sub>&#64;RonnyO</sub> | **47** | 33 | <sub>Israel</sub> |
 | 599 | [Dor Laor](https://github.com/dorlaor) <sub>&#64;dorlaor</sub> | **47** | 23 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,398 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,394 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

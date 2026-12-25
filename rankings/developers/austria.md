@@ -277,7 +277,7 @@
 <tr>
 <td align="right">37</td>
 <td><a href="https://github.com/untitaker"><img src="https://avatars.githubusercontent.com/u/837573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/untitaker"><b>Markus Unterwaditzer</b></a><br><sub>&#64;untitaker</sub></td>
-<td align="right"><b>744</b></td>
+<td align="right"><b>745</b></td>
 <td align="right">252</td>
 <td><sub>Austria</sub></td>
 </tr>
@@ -816,8 +816,8 @@
 | 182 | [Samuel Gratzl](https://github.com/sgratzl) <sub>&#64;sgratzl</sub> | **238** | 74 | <sub>Austria</sub> |
 | 183 | [Erik Frits](https://github.com/ErikFrits) <sub>&#64;ErikFrits</sub> | **238** | 7 | <sub>Vienna, Austria.</sub> |
 | 184 | [Renato Rocha Souza](https://github.com/rsouza) <sub>&#64;rsouza</sub> | **237** | 91 | <sub>Vienna</sub> |
-| 185 | [Manoel Aranda Neto](https://github.com/marandaneto) <sub>&#64;marandaneto</sub> | **235** | 63 | <sub>Vienna - Austria</sub> |
-| 186 | [Alex Gavrilescu](https://github.com/MrLesk) <sub>&#64;MrLesk</sub> | **234** | 19 | <sub>Vienna</sub> |
+| 185 | [Manoel Aranda Neto](https://github.com/marandaneto) <sub>&#64;marandaneto</sub> | **236** | 63 | <sub>Vienna - Austria</sub> |
+| 186 | [Alex Gavrilescu](https://github.com/MrLesk) <sub>&#64;MrLesk</sub> | **234** | 18 | <sub>Vienna</sub> |
 | 187 | [Sebastian Ramacher](https://github.com/sebastinas) <sub>&#64;sebastinas</sub> | **232** | 69 | <sub>Vienna, Austria</sub> |
 | 188 | [rfjakob](https://github.com/rfjakob) <sub>&#64;rfjakob</sub> | **231** | 62 | <sub>Vienna, Austria</sub> |
 | 189 | [Christoph Hochstrasser](https://github.com/CHH) <sub>&#64;CHH</sub> | **230** | 115 | <sub>Austria</sub> |
@@ -825,7 +825,7 @@
 | 191 | [Chris](https://github.com/NullDev) <sub>&#64;NullDev</sub> | **230** | 66 | <sub>Austria</sub> |
 | 192 | [Sergey Alexandrov](https://github.com/taketwo) <sub>&#64;taketwo</sub> | **229** | 53 | <sub>Vienna, Austria</sub> |
 | 193 | [Alex Kirk](https://github.com/akirk) <sub>&#64;akirk</sub> | **228** | 245 | <sub>Vienna, Austria</sub> |
-| 194 | [Andiweli](https://github.com/Andiweli) <sub>&#64;Andiweli</sub> | **226** | 44 | <sub>Austria</sub> |
+| 194 | [Andiweli](https://github.com/Andiweli) <sub>&#64;Andiweli</sub> | **227** | 44 | <sub>Austria</sub> |
 | 195 | [Alexander Schuch](https://github.com/aschuch) <sub>&#64;aschuch</sub> | **226** | 19 | <sub>Vienna, Austria</sub> |
 | 196 | [Gregor Mitscha-Baude](https://github.com/mitschabaude) <sub>&#64;mitschabaude</sub> | **225** | 43 | <sub>Vienna, Austria</sub> |
 | 197 | [Sylvester Keil](https://github.com/inukshuk) <sub>&#64;inukshuk</sub> | **224** | 102 | <sub>Vienna, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

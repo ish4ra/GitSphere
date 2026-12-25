@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 904</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 909</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -80,17 +80,17 @@
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/MihaiCulbida"><img src="https://avatars.githubusercontent.com/u/206561296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MihaiCulbida"><b>Michael</b></a><br><sub>&#64;MihaiCulbida</sub></td>
+<td align="right"><b>223</b></td>
+<td align="right">28</td>
+<td><sub>Moldova</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/Eclips4"><img src="https://avatars.githubusercontent.com/u/80244920?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eclips4"><b>Kirill Podoprigora</b></a><br><sub>&#64;Eclips4</sub></td>
 <td align="right"><b>218</b></td>
 <td align="right">31</td>
 <td><sub>Tiraspol</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/MihaiCulbida"><img src="https://avatars.githubusercontent.com/u/206561296?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MihaiCulbida"><b>Michael</b></a><br><sub>&#64;MihaiCulbida</sub></td>
-<td align="right"><b>212</b></td>
-<td align="right">28</td>
-<td><sub>Moldova</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Chisinau | 251 | ████████ | #5 <a href="https://github.com/nickmessing">&#64;nickmessing</a> |
 | Chișinău | 96 | ███ | #15 <a href="https://github.com/vova07">&#64;vova07</a> |
-| Tiraspol | 25 | ▊ | #9 <a href="https://github.com/Eclips4">&#64;Eclips4</a> |
+| Tiraspol | 25 | ▊ | #10 <a href="https://github.com/Eclips4">&#64;Eclips4</a> |
 | Balti | 9 | ▎ | #104 <a href="https://github.com/evgeniycheban">&#64;evgeniycheban</a> |
 | Moldova Chisinau | 5 | ▏ | #14 <a href="https://github.com/Ywxig">&#64;Ywxig</a> |
 | Chisinau Moldova | 5 | ▏ | #23 <a href="https://github.com/Ernest96">&#64;Ernest96</a> |
@@ -1689,8 +1689,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,872 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 87 of 126 in round 2.
+- Organizations are excluded. 1,864 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 90 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

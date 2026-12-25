@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>696</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;79k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>696</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;80k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/TJ.json">JSON</a>
 
 </div>
 
@@ -278,6 +278,15 @@
 </tr>
 <tr>
 <td align="right">29</td>
+<td><a href="https://github.com/m-safarov"><img src="https://avatars.githubusercontent.com/u/259600872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-safarov"><b>SAFAROV MANSUR</b></a><br><sub>&#64;m-safarov · 4 followers</sub></td>
+<td align="right"><b>558</b></td>
+<td align="right">464</td>
+<td align="right">53</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">30</td>
 <td><a href="https://github.com/shodruzhoshimzoda"><img src="https://avatars.githubusercontent.com/u/193041585?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shodruzhoshimzoda"><b>Shodruz Hoshimzoda</b></a><br><sub>&#64;shodruzhoshimzoda · 2 followers</sub></td>
 <td align="right"><b>539</b></td>
 <td align="right">499</td>
@@ -286,22 +295,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/sh-sharifjonov"><img src="https://avatars.githubusercontent.com/u/156634706?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sh-sharifjonov"><b>Shuhrat Sharifjonov</b></a><br><sub>&#64;sh-sharifjonov · 1 followers</sub></td>
 <td align="right"><b>505</b></td>
 <td align="right">397</td>
 <td align="right">104</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">31</td>
-<td><a href="https://github.com/m-safarov"><img src="https://avatars.githubusercontent.com/u/259600872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-safarov"><b>SAFAROV MANSUR</b></a><br><sub>&#64;m-safarov · 4 followers</sub></td>
-<td align="right"><b>502</b></td>
-<td align="right">412</td>
-<td align="right">50</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">32</td>
@@ -324,8 +324,8 @@
 <tr>
 <td align="right">34</td>
 <td><a href="https://github.com/Ismatjonov"><img src="https://avatars.githubusercontent.com/u/272197493?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ismatjonov"><b>Bakhtovar Ismatjonov</b></a><br><sub>&#64;Ismatjonov · 3 followers</sub></td>
-<td align="right"><b>458</b></td>
-<td align="right">448</td>
+<td align="right"><b>450</b></td>
+<td align="right">441</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -341,7 +341,7 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><a href="https://github.com/rustamovy9"><img src="https://avatars.githubusercontent.com/u/177996453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rustamovy9"><b>Rustamov Yusuf</b></a><br><sub>&#64;rustamovy9 · 13 followers</sub></td>
+<td><a href="https://github.com/rustamovy9"><img src="https://avatars.githubusercontent.com/u/177996453?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rustamovy9"><b>Rustamov Yusuf</b></a><br><sub>&#64;rustamovy9 · 14 followers</sub></td>
 <td align="right"><b>437</b></td>
 <td align="right">324</td>
 <td align="right">109</td>
@@ -350,12 +350,12 @@
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/flutter-dev7"><img src="https://avatars.githubusercontent.com/u/198918748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flutter-dev7"><b>Ismoil</b></a><br><sub>&#64;flutter-dev7 · 10 followers</sub></td>
-<td align="right"><b>437</b></td>
-<td align="right">319</td>
+<td><a href="https://github.com/11bit"><img src="https://avatars.githubusercontent.com/u/4057095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/11bit"><b>Ivan Buryak</b></a><br><sub>&#64;11bit · 49 followers</sub></td>
+<td align="right"><b>434</b></td>
+<td align="right">361</td>
 <td align="right">65</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td align="right">3</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -369,20 +369,20 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/sudoba222"><img src="https://avatars.githubusercontent.com/u/200580625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sudoba222"><b>Sudoba Mirzozoda</b></a><br><sub>&#64;sudoba222 · 7 followers</sub></td>
-<td align="right"><b>423</b></td>
-<td align="right">389</td>
+<td align="right"><b>418</b></td>
+<td align="right">384</td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">40</td>
-<td><a href="https://github.com/11bit"><img src="https://avatars.githubusercontent.com/u/4057095?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/11bit"><b>Ivan Buryak</b></a><br><sub>&#64;11bit · 49 followers</sub></td>
-<td align="right"><b>406</b></td>
-<td align="right">338</td>
-<td align="right">61</td>
-<td align="right">3</td>
-<td align="right">2</td>
+<td><a href="https://github.com/flutter-dev7"><img src="https://avatars.githubusercontent.com/u/198918748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/flutter-dev7"><b>Ismoil</b></a><br><sub>&#64;flutter-dev7 · 10 followers</sub></td>
+<td align="right"><b>417</b></td>
+<td align="right">308</td>
+<td align="right">65</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">41</td>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/nek-yoqubov"><img src="https://avatars.githubusercontent.com/u/217422336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nek-yoqubov"><b>NEKRUZ YOQUBOV</b></a><br><sub>&#64;nek-yoqubov · 4 followers</sub></td>
+<td><a href="https://github.com/nek-yoqubov"><img src="https://avatars.githubusercontent.com/u/217422336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nek-yoqubov"><b>NEKRUZ YOQUBOV</b></a><br><sub>&#64;nek-yoqubov · 5 followers</sub></td>
 <td align="right"><b>204</b></td>
 <td align="right">196</td>
 <td align="right">2</td>
@@ -1583,7 +1583,7 @@
 | 7 | [Ilyos Jabborov](https://github.com/jabborovilyos29) <sub>&#64;jabborovilyos29</sub> | **4** | #313 |
 | 8 | [Jamoliddin](https://github.com/beginwebdev2002) <sub>&#64;beginwebdev2002</sub> | **3** | #9 |
 | 9 | [Акбаров Акбар](https://github.com/GRUMM7506) <sub>&#64;GRUMM7506</sub> | **3** | #28 |
-| 10 | [Ivan Buryak](https://github.com/11bit) <sub>&#64;11bit</sub> | **3** | #40 |
+| 10 | [Ivan Buryak](https://github.com/11bit) <sub>&#64;11bit</sub> | **3** | #37 |
 
 </details>
 

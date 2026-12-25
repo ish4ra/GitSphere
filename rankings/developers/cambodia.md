@@ -109,7 +109,7 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/tfd-ed"><img src="https://avatars.githubusercontent.com/u/88570637?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/tfd-ed"><b>tfd-ed</b></a><br><sub>&#64;tfd-ed</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>227</b></td>
 <td align="right">22</td>
 <td><sub>Phnom Penh, Cambodia</sub></td>
 </tr>
@@ -919,9 +919,9 @@
 | 277 | [Hua-Meng14](https://github.com/Hua-Meng14) <sub>&#64;Hua-Meng14</sub> | **18** | 59 | <sub>Cambodia</sub> |
 | 278 | [Yut](https://github.com/NDarayut) <sub>&#64;NDarayut</sub> | **18** | 50 | <sub>Cambodia</sub> |
 | 279 | [Tadashi Hamada](https://github.com/Hengborann-Moul) <sub>&#64;Hengborann-Moul</sub> | **18** | 48 | <sub>Cambodia</sub> |
-| 280 | [Leap Chanvuthy](https://github.com/Leap-Chanvuthy) <sub>&#64;Leap-Chanvuthy</sub> | **18** | 42 | <sub>Phnom Penh</sub> |
-| 281 | [Sambo](https://github.com/chhsambo) <sub>&#64;chhsambo</sub> | **18** | 41 | <sub>Cambodia</sub> |
-| 282 | [Kimsea Sok](https://github.com/kimseasok) <sub>&#64;kimseasok</sub> | **18** | 40 | <sub>Cambodia</sub> |
+| 280 | [Kimsea Sok](https://github.com/kimseasok) <sub>&#64;kimseasok</sub> | **18** | 44 | <sub>Cambodia</sub> |
+| 281 | [Leap Chanvuthy](https://github.com/Leap-Chanvuthy) <sub>&#64;Leap-Chanvuthy</sub> | **18** | 42 | <sub>Phnom Penh</sub> |
+| 282 | [Sambo](https://github.com/chhsambo) <sub>&#64;chhsambo</sub> | **18** | 41 | <sub>Cambodia</sub> |
 | 283 | [Phan Kongsamrach](https://github.com/pksrach) <sub>&#64;pksrach</sub> | **18** | 40 | <sub>Phnom Penh</sub> |
 | 284 | [Vatana](https://github.com/vatana7) <sub>&#64;vatana7</sub> | **18** | 30 | <sub>Cambodia</sub> |
 | 285 | [Ye Htun Z](https://github.com/maungyehtunzaw) <sub>&#64;maungyehtunzaw</sub> | **18** | 27 | <sub>Phnom Penh, Cambodia</sub> |
@@ -1646,9 +1646,9 @@
 | 988 | [Seyha Vorn](https://github.com/seyhavorn) <sub>&#64;seyhavorn</sub> | **5** | 48 | <sub>Cambodia</sub> |
 | 989 | [DIN SEANGMENG](https://github.com/dinseangmeng) <sub>&#64;dinseangmeng</sub> | **5** | 43 | <sub>Cambodia</sub> |
 | 990 | [Sonika Tang](https://github.com/sonika-tang) <sub>&#64;sonika-tang</sub> | **5** | 42 | <sub>Phnom Penh</sub> |
-| 991 | [Sengly Sea](https://github.com/MizuLy) <sub>&#64;MizuLy</sub> | **5** | 41 | <sub>Cambodia</sub> |
-| 992 | [Buoy Sophit](https://github.com/buoysophit) <sub>&#64;buoysophit</sub> | **5** | 40 | <sub>Phnom Penh</sub> |
-| 993 | [ChhunLong](https://github.com/Chhunlong) <sub>&#64;Chhunlong</sub> | **5** | 40 | <sub>Phnom Penh, Cambodia</sub> |
+| 991 | [Buoy Sophit](https://github.com/buoysophit) <sub>&#64;buoysophit</sub> | **5** | 40 | <sub>Phnom Penh</sub> |
+| 992 | [ChhunLong](https://github.com/Chhunlong) <sub>&#64;Chhunlong</sub> | **5** | 40 | <sub>Phnom Penh, Cambodia</sub> |
+| 993 | [Sengly Sea](https://github.com/MizuLy) <sub>&#64;MizuLy</sub> | **5** | 40 | <sub>Cambodia</sub> |
 | 994 | [EM DiYA](https://github.com/emdiya) <sub>&#64;emdiya</sub> | **5** | 39 | <sub>Cambodia</sub> |
 | 995 | [Samnang Chhuon](https://github.com/SamnangChhuon) <sub>&#64;SamnangChhuon</sub> | **5** | 37 | <sub>Phnom Penh, Cambodia</sub> |
 | 996 | [SOK Piseth](https://github.com/S0KPiseth) <sub>&#64;S0KPiseth</sub> | **5** | 36 | <sub>Cambodia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,372 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,398 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 32 of 174 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

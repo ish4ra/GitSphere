@@ -72,11 +72,11 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/HotCakeX"><img src="https://avatars.githubusercontent.com/u/118815227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HotCakeX"><b>Violet Hansen</b></a><br><sub>&#64;HotCakeX · 1,320 followers</sub></td>
-<td align="right"><b>1,761</b></td>
-<td align="right">1,605</td>
-<td align="right">39</td>
-<td align="right">87</td>
-<td align="right">8</td>
+<td align="right"><b>1,760</b></td>
+<td align="right">1,610</td>
+<td align="right">35</td>
+<td align="right">85</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">7</td>
@@ -647,6 +647,15 @@
 </tr>
 <tr>
 <td align="right">70</td>
+<td><a href="https://github.com/darrylnoakes"><img src="https://avatars.githubusercontent.com/u/67335139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darrylnoakes"><b>Darryl Noakes</b></a><br><sub>&#64;darrylnoakes · 10 followers</sub></td>
+<td align="right"><b>180</b></td>
+<td align="right">160</td>
+<td align="right">17</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">71</td>
 <td><a href="https://github.com/Moya876"><img src="https://avatars.githubusercontent.com/u/93607404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Moya876"><b>Vanessa Russell</b></a><br><sub>&#64;Moya876 · 3 followers</sub></td>
 <td align="right"><b>179</b></td>
 <td align="right">175</td>
@@ -655,7 +664,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">72</td>
 <td><a href="https://github.com/raheem81kg"><img src="https://avatars.githubusercontent.com/u/104041730?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/raheem81kg"><b>Raheem Gordon</b></a><br><sub>&#64;raheem81kg · 13 followers</sub></td>
 <td align="right"><b>178</b></td>
 <td align="right">132</td>
@@ -664,7 +673,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">73</td>
 <td><a href="https://github.com/nvrkXmvshv"><img src="https://avatars.githubusercontent.com/u/166549140?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nvrkXmvshv"><b>nvrkXmvshv</b></a><br><sub>&#64;nvrkXmvshv · 1 followers</sub></td>
 <td align="right"><b>171</b></td>
 <td align="right">158</td>
@@ -673,7 +682,7 @@
 <td align="right">3</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">74</td>
 <td><a href="https://github.com/DennisWilmot"><img src="https://avatars.githubusercontent.com/u/139727822?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DennisWilmot"><b>Dennis Wilmot</b></a><br><sub>&#64;DennisWilmot · 0 followers</sub></td>
 <td align="right"><b>170</b></td>
 <td align="right">160</td>
@@ -682,7 +691,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">74</td>
+<td align="right">75</td>
 <td><a href="https://github.com/hakeem-jc"><img src="https://avatars.githubusercontent.com/u/16729206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hakeem-jc"><b>Hakeem Clarke</b></a><br><sub>&#64;hakeem-jc · 10 followers</sub></td>
 <td align="right"><b>168</b></td>
 <td align="right">161</td>
@@ -691,7 +700,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/Eccentric-jamaican"><img src="https://avatars.githubusercontent.com/u/210781630?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eccentric-jamaican"><b>Addis</b></a><br><sub>&#64;Eccentric-jamaican · 2 followers</sub></td>
 <td align="right"><b>164</b></td>
 <td align="right">58</td>
@@ -700,7 +709,7 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/IceDragon200"><img src="https://avatars.githubusercontent.com/u/1649873?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/IceDragon200"><b>Corey Powell</b></a><br><sub>&#64;IceDragon200 · 52 followers</sub></td>
 <td align="right"><b>158</b></td>
 <td align="right">139</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/jordanliu"><img src="https://avatars.githubusercontent.com/u/9423525?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jordanliu"><b>Jordan Liu</b></a><br><sub>&#64;jordanliu · 95 followers</sub></td>
 <td align="right"><b>156</b></td>
 <td align="right">145</td>
@@ -718,7 +727,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/rizzani"><img src="https://avatars.githubusercontent.com/u/152120084?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rizzani"><b>Rizzani Johnson</b></a><br><sub>&#64;rizzani · 1 followers</sub></td>
 <td align="right"><b>154</b></td>
 <td align="right">100</td>
@@ -727,7 +736,7 @@
 <td align="right">6</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><a href="https://github.com/Cruelhelp"><img src="https://avatars.githubusercontent.com/u/157725990?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Cruelhelp"><b>Ruel</b></a><br><sub>&#64;Cruelhelp · 0 followers</sub></td>
 <td align="right"><b>151</b></td>
 <td align="right">140</td>
@@ -736,7 +745,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><a href="https://github.com/fujishimak"><img src="https://avatars.githubusercontent.com/u/9831379?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/fujishimak"><b>Joshua Thomas</b></a><br><sub>&#64;fujishimak · 1 followers</sub></td>
 <td align="right"><b>142</b></td>
 <td align="right">113</td>
@@ -745,7 +754,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><a href="https://github.com/PushBoss"><img src="https://avatars.githubusercontent.com/u/58782005?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PushBoss"><b>Push Technologies Limited</b></a><br><sub>&#64;PushBoss · 0 followers</sub></td>
 <td align="right"><b>137</b></td>
 <td align="right">134</td>
@@ -754,22 +763,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><a href="https://github.com/israelandrewbrown"><img src="https://avatars.githubusercontent.com/u/177260866?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/israelandrewbrown"><b>Israel Andrew Brown</b></a><br><sub>&#64;israelandrewbrown · 9 followers</sub></td>
 <td align="right"><b>135</b></td>
 <td align="right">19</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">111</td>
-</tr>
-<tr>
-<td align="right">83</td>
-<td><a href="https://github.com/darrylnoakes"><img src="https://avatars.githubusercontent.com/u/67335139?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/darrylnoakes"><b>Darryl Noakes</b></a><br><sub>&#64;darrylnoakes · 10 followers</sub></td>
-<td align="right"><b>132</b></td>
-<td align="right">118</td>
-<td align="right">11</td>
-<td align="right">0</td>
-<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">84</td>
@@ -945,10 +945,10 @@
 | 109 | [Tahjay Ulett](https://github.com/Ikarudo) <sub>&#64;Ikarudo</sub> | **90** | 86 | 0 | 0 | 0 |
 | 110 | [Adrian Thompson](https://github.com/emperorjm) <sub>&#64;emperorjm</sub> | **90** | 63 | 19 | 3 | 1 |
 | 111 | [Shaun Davis](https://github.com/ShaunDavis1) <sub>&#64;ShaunDavis1</sub> | **89** | 80 | 1 | 0 | 0 |
-| 112 | [Andre Pothemont](https://github.com/draehalo-art) <sub>&#64;draehalo-art</sub> | **88** | 84 | 0 | 0 | 0 |
-| 113 | [Antoinne Stewart](https://github.com/AntoinneS) <sub>&#64;AntoinneS</sub> | **88** | 72 | 12 | 0 | 0 |
-| 114 | [Jonathan](https://github.com/xxJoJoxx) <sub>&#64;xxJoJoxx</sub> | **88** | 52 | 11 | 2 | 0 |
-| 115 | [David Thompson](https://github.com/dav-thompson77) <sub>&#64;dav-thompson77</sub> | **87** | 75 | 2 | 0 | 0 |
+| 112 | [David Thompson](https://github.com/dav-thompson77) <sub>&#64;dav-thompson77</sub> | **89** | 76 | 2 | 0 | 0 |
+| 113 | [Andre Pothemont](https://github.com/draehalo-art) <sub>&#64;draehalo-art</sub> | **88** | 84 | 0 | 0 | 0 |
+| 114 | [Antoinne Stewart](https://github.com/AntoinneS) <sub>&#64;AntoinneS</sub> | **88** | 72 | 12 | 0 | 0 |
+| 115 | [Jonathan](https://github.com/xxJoJoxx) <sub>&#64;xxJoJoxx</sub> | **88** | 52 | 11 | 2 | 0 |
 | 116 | [Sharlmagne Henry](https://github.com/Sharlmagne) <sub>&#64;Sharlmagne</sub> | **86** | 83 | 0 | 0 | 0 |
 | 117 | [Suneil England](https://github.com/adastra-react) <sub>&#64;adastra-react</sub> | **86** | 75 | 5 | 0 | 0 |
 | 118 | [Davyan Honeyghan](https://github.com/Davyan) <sub>&#64;Davyan</sub> | **85** | 82 | 0 | 0 | 0 |
@@ -958,8 +958,8 @@
 | 122 | [Nathan Fargo](https://github.com/ntfargo) <sub>&#64;ntfargo</sub> | **82** | 79 | 0 | 0 | 0 |
 | 123 | [Tahj-Rojae](https://github.com/r-giov) <sub>&#64;r-giov</sub> | **82** | 71 | 3 | 0 | 0 |
 | 124 | [cmdrriker](https://github.com/riker1) <sub>&#64;riker1</sub> | **81** | 78 | 0 | 0 | 0 |
-| 125 | [Ashandie Powell](https://github.com/ProductBay) <sub>&#64;ProductBay</sub> | **80** | 68 | 0 | 0 | 0 |
-| 126 | [Akeem Henry](https://github.com/OriginsPD) <sub>&#64;OriginsPD</sub> | **79** | 67 | 3 | 0 | 0 |
+| 125 | [Akeem Henry](https://github.com/OriginsPD) <sub>&#64;OriginsPD</sub> | **79** | 67 | 3 | 0 | 0 |
+| 126 | [Ashandie Powell](https://github.com/ProductBay) <sub>&#64;ProductBay</sub> | **79** | 67 | 0 | 0 | 0 |
 | 127 | [Christopher Derrell](https://github.com/StillOnMyWay) <sub>&#64;StillOnMyWay</sub> | **78** | 77 | 0 | 0 | 0 |
 | 128 | [thaze](https://github.com/thaz3) <sub>&#64;thaz3</sub> | **78** | 75 | 0 | 0 | 0 |
 | 129 | [Miguel Jackson](https://github.com/Smartbwoy) <sub>&#64;Smartbwoy</sub> | **78** | 41 | 36 | 0 | 0 |
@@ -1479,7 +1479,7 @@
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **1,545** | #1 |
 | 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **159** | #14 |
 | 🥉 | [Marc R. Hoffmann](https://github.com/marchof) <sub>&#64;marchof</sub> | **120** | #13 |
-| 4 | [Violet Hansen](https://github.com/HotCakeX) <sub>&#64;HotCakeX</sub> | **87** | #6 |
+| 4 | [Violet Hansen](https://github.com/HotCakeX) <sub>&#64;HotCakeX</sub> | **85** | #6 |
 | 5 | [Stefano Cudini](https://github.com/stefanocudini) <sub>&#64;stefanocudini</sub> | **69** | #43 |
 | 6 | [Gevaun Grant](https://github.com/gevaun) <sub>&#64;gevaun</sub> | **65** | #96 |
 | 7 | [Kevin Leyow](https://github.com/kleyow) <sub>&#64;kleyow</sub> | **28** | #47 |
@@ -1497,7 +1497,7 @@
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,793** | #1 |
 | 🥈 | [Desmond Bennett](https://github.com/desbenn) <sub>&#64;desbenn</sub> | **518** | #8 |
 | 🥉 | [Keneil Samms](https://github.com/keneil2) <sub>&#64;keneil2</sub> | **164** | #53 |
-| 4 | [Israel Andrew Brown](https://github.com/israelandrewbrown) <sub>&#64;israelandrewbrown</sub> | **111** | #82 |
+| 4 | [Israel Andrew Brown](https://github.com/israelandrewbrown) <sub>&#64;israelandrewbrown</sub> | **111** | #83 |
 | 5 | [Hugh Scott](https://github.com/HughScott2002) <sub>&#64;HughScott2002</sub> | **107** | #15 |
 | 6 | [Daniel Leith](https://github.com/elixer-prince) <sub>&#64;elixer-prince</sub> | **87** | #7 |
 | 7 | [Vantol Bennett](https://github.com/titan-65) <sub>&#64;titan-65</sub> | **46** | #20 |

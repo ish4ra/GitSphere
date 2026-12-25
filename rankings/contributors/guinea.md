@@ -1002,19 +1002,19 @@
 | 166 | [George TOKAU](https://github.com/georgetokau) <sub>&#64;georgetokau</sub> | **4** | 3 | 0 | 0 | 0 |
 | 167 | [Naby Moussa Sylla](https://github.com/nabymoussasylla) <sub>&#64;nabymoussasylla</sub> | **4** | 3 | 0 | 0 | 0 |
 | 168 | [ourydow](https://github.com/ourydow) <sub>&#64;ourydow</sub> | **4** | 3 | 0 | 0 | 0 |
-| 169 | [Amadou diallo](https://github.com/amadouboss845-stack) <sub>&#64;amadouboss845-stack</sub> | **4** | 2 | 0 | 0 | 0 |
-| 170 | [ETS H.T.S](https://github.com/md0883626-sudo) <sub>&#64;md0883626-sudo</sub> | **4** | 2 | 0 | 0 | 0 |
-| 171 | [TOUNKARA Abel](https://github.com/Conseiga) <sub>&#64;Conseiga</sub> | **4** | 0 | 0 | 0 | 0 |
-| 172 | [Haomou Alexandre Nyankoye](https://github.com/LeFaucon224) <sub>&#64;LeFaucon224</sub> | **4** | 0 | 0 | 0 | 0 |
-| 173 | [ISSIAGA CONDE](https://github.com/ISSIAGA-CONDE224) <sub>&#64;ISSIAGA-CONDE224</sub> | **3** | 3 | 0 | 0 | 0 |
-| 174 | [MAMADOU DIAN BARRY](https://github.com/dianbarry) <sub>&#64;dianbarry</sub> | **3** | 3 | 0 | 0 | 0 |
-| 175 | [Abdoul Gadiry Barry](https://github.com/GadSnow) <sub>&#64;GadSnow</sub> | **3** | 2 | 0 | 0 | 0 |
-| 176 | [ZDADA](https://github.com/Z-Dada19) <sub>&#64;Z-Dada19</sub> | **3** | 2 | 0 | 0 | 0 |
-| 177 | [Salia Camara](https://github.com/aiilasJs) <sub>&#64;aiilasJs</sub> | **3** | 2 | 0 | 0 | 0 |
-| 178 | [Hamidou Bah](https://github.com/hams94) <sub>&#64;hams94</sub> | **3** | 1 | 0 | 0 | 2 |
-| 179 | [Doumbouya Rene Lancine](https://github.com/doumbouyarene) <sub>&#64;doumbouyarene</sub> | **3** | 1 | 0 | 0 | 0 |
-| 180 | [Alphadio kouyate](https://github.com/Farough06) <sub>&#64;Farough06</sub> | **3** | 1 | 0 | 0 | 0 |
-| 181 | [Diallo Mamadou](https://github.com/Mamadou-2) <sub>&#64;Mamadou-2</sub> | **3** | 1 | 0 | 0 | 0 |
+| 169 | [Diallo Mamadou](https://github.com/Mamadou-2) <sub>&#64;Mamadou-2</sub> | **4** | 2 | 0 | 0 | 0 |
+| 170 | [Amadou diallo](https://github.com/amadouboss845-stack) <sub>&#64;amadouboss845-stack</sub> | **4** | 2 | 0 | 0 | 0 |
+| 171 | [ETS H.T.S](https://github.com/md0883626-sudo) <sub>&#64;md0883626-sudo</sub> | **4** | 2 | 0 | 0 | 0 |
+| 172 | [TOUNKARA Abel](https://github.com/Conseiga) <sub>&#64;Conseiga</sub> | **4** | 0 | 0 | 0 | 0 |
+| 173 | [Haomou Alexandre Nyankoye](https://github.com/LeFaucon224) <sub>&#64;LeFaucon224</sub> | **4** | 0 | 0 | 0 | 0 |
+| 174 | [ISSIAGA CONDE](https://github.com/ISSIAGA-CONDE224) <sub>&#64;ISSIAGA-CONDE224</sub> | **3** | 3 | 0 | 0 | 0 |
+| 175 | [MAMADOU DIAN BARRY](https://github.com/dianbarry) <sub>&#64;dianbarry</sub> | **3** | 3 | 0 | 0 | 0 |
+| 176 | [Abdoul Gadiry Barry](https://github.com/GadSnow) <sub>&#64;GadSnow</sub> | **3** | 2 | 0 | 0 | 0 |
+| 177 | [ZDADA](https://github.com/Z-Dada19) <sub>&#64;Z-Dada19</sub> | **3** | 2 | 0 | 0 | 0 |
+| 178 | [Salia Camara](https://github.com/aiilasJs) <sub>&#64;aiilasJs</sub> | **3** | 2 | 0 | 0 | 0 |
+| 179 | [Hamidou Bah](https://github.com/hams94) <sub>&#64;hams94</sub> | **3** | 1 | 0 | 0 | 2 |
+| 180 | [Doumbouya Rene Lancine](https://github.com/doumbouyarene) <sub>&#64;doumbouyarene</sub> | **3** | 1 | 0 | 0 | 0 |
+| 181 | [Alphadio kouyate](https://github.com/Farough06) <sub>&#64;Farough06</sub> | **3** | 1 | 0 | 0 | 0 |
 | 182 | [Smart sombie](https://github.com/Sombie15) <sub>&#64;Sombie15</sub> | **3** | 1 | 1 | 0 | 0 |
 | 183 | [Abdul Kargbo](https://github.com/abdul-kargbo) <sub>&#64;abdul-kargbo</sub> | **3** | 1 | 0 | 0 | 0 |
 | 184 | [Dee](https://github.com/deltamaich-Cyber) <sub>&#64;deltamaich-Cyber</sub> | **3** | 1 | 0 | 0 | 0 |
@@ -1129,7 +1129,7 @@
 | 5 | [Guy Olivier Millimouno](https://github.com/GYOM15) <sub>&#64;GYOM15</sub> | **3** | #3 |
 | 6 | [Evance Soumaoro](https://github.com/evanxg852000) <sub>&#64;evanxg852000</sub> | **3** | #95 |
 | 7 | [Ozias](https://github.com/OziasIsMe) <sub>&#64;OziasIsMe</sub> | **2** | #143 |
-| 8 | [Hamidou Bah](https://github.com/hams94) <sub>&#64;hams94</sub> | **2** | #178 |
+| 8 | [Hamidou Bah](https://github.com/hams94) <sub>&#64;hams94</sub> | **2** | #179 |
 | 9 | [Johnson Delly Enoch](https://github.com/Delly43) <sub>&#64;Delly43</sub> | **1** | #139 |
 | 10 | [NOVAR STARTUP](https://github.com/novarstartup-tech) <sub>&#64;novarstartup-tech</sub> | **1** | #151 |
 

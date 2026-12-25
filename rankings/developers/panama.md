@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 795</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 797</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/Iardo"><img src="https://avatars.githubusercontent.com/u/6209460?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Iardo"><b>Ivan Ramos</b></a><br><sub>&#64;Iardo</sub></td>
-<td align="right"><b>47</b></td>
+<td align="right"><b>46</b></td>
 <td align="right">12</td>
 <td><sub>Panama</sub></td>
 </tr>
@@ -794,21 +794,21 @@
 | 160 | [Angel Nereira](https://github.com/angelnereira) <sub>&#64;angelnereira</sub> | **11** | 17 | <sub>Panama</sub> |
 | 161 | [Alain Barrios](https://github.com/AlainBarrios) <sub>&#64;AlainBarrios</sub> | **11** | 16 | <sub>Panama</sub> |
 | 162 | [Elena](https://github.com/ElenaRevicheva) <sub>&#64;ElenaRevicheva</sub> | **11** | 14 | <sub>Panama, Panama city</sub> |
-| 163 | [Fernando Varela](https://github.com/fervarela28) <sub>&#64;fervarela28</sub> | **11** | 8 | <sub>Panama</sub> |
-| 164 | [Gustavo Bohorquez](https://github.com/gabodo) <sub>&#64;gabodo</sub> | **11** | 8 | <sub>Panama</sub> |
-| 165 | [Victor Flores](https://github.com/victorcode1) <sub>&#64;victorcode1</sub> | **11** | 8 | <sub>Panama</sub> |
-| 166 | [Jose Bordelon](https://github.com/jbordelon) <sub>&#64;jbordelon</sub> | **11** | 7 | <sub>Panama</sub> |
-| 167 | [Helene C. Muller-Landau](https://github.com/hmullerlandau) <sub>&#64;hmullerlandau</sub> | **11** | 3 | <sub>Gamboa, Panama</sub> |
-| 168 | [Miguel Escobar](https://github.com/ptyx507x) <sub>&#64;ptyx507x</sub> | **11** | 3 | <sub>Panama</sub> |
-| 169 | [Mauricio Galvez](https://github.com/mau27galvez) <sub>&#64;mau27galvez</sub> | **10** | 48 | <sub>Panama, Panama City</sub> |
-| 170 | [Frederick Roberts](https://github.com/dashboardtech) <sub>&#64;dashboardtech</sub> | **10** | 40 | <sub>Panama</sub> |
-| 171 | [Aimar Bustamante](https://github.com/AimarBustamante) <sub>&#64;AimarBustamante</sub> | **10** | 33 | <sub>Panama</sub> |
-| 172 | [Daniel Antonio Díaz Quiroz](https://github.com/dani16antonio) <sub>&#64;dani16antonio</sub> | **10** | 28 | <sub>Panama</sub> |
-| 173 | [Hjupter Cerrud](https://github.com/hjupter) <sub>&#64;hjupter</sub> | **10** | 23 | <sub>Panama</sub> |
-| 174 | [Antony García](https://github.com/AntonyGarcia) <sub>&#64;AntonyGarcia</sub> | **10** | 20 | <sub>Panama</sub> |
-| 175 | [Ramy Deeb](https://github.com/rdeeb) <sub>&#64;rdeeb</sub> | **10** | 16 | <sub>Panama</sub> |
-| 176 | [Chuck Griess](https://github.com/ChuckGriess) <sub>&#64;ChuckGriess</sub> | **10** | 15 | <sub>Panama</sub> |
-| 177 | [shercodes](https://github.com/sh3rqxs) <sub>&#64;sh3rqxs</sub> | **10** | 11 | <sub>panama</sub> |
+| 163 | [shercodes](https://github.com/sh3rqxs) <sub>&#64;sh3rqxs</sub> | **11** | 11 | <sub>panama</sub> |
+| 164 | [Fernando Varela](https://github.com/fervarela28) <sub>&#64;fervarela28</sub> | **11** | 8 | <sub>Panama</sub> |
+| 165 | [Gustavo Bohorquez](https://github.com/gabodo) <sub>&#64;gabodo</sub> | **11** | 8 | <sub>Panama</sub> |
+| 166 | [Victor Flores](https://github.com/victorcode1) <sub>&#64;victorcode1</sub> | **11** | 8 | <sub>Panama</sub> |
+| 167 | [Jose Bordelon](https://github.com/jbordelon) <sub>&#64;jbordelon</sub> | **11** | 7 | <sub>Panama</sub> |
+| 168 | [Helene C. Muller-Landau](https://github.com/hmullerlandau) <sub>&#64;hmullerlandau</sub> | **11** | 3 | <sub>Gamboa, Panama</sub> |
+| 169 | [Miguel Escobar](https://github.com/ptyx507x) <sub>&#64;ptyx507x</sub> | **11** | 3 | <sub>Panama</sub> |
+| 170 | [Mauricio Galvez](https://github.com/mau27galvez) <sub>&#64;mau27galvez</sub> | **10** | 48 | <sub>Panama, Panama City</sub> |
+| 171 | [Frederick Roberts](https://github.com/dashboardtech) <sub>&#64;dashboardtech</sub> | **10** | 40 | <sub>Panama</sub> |
+| 172 | [Aimar Bustamante](https://github.com/AimarBustamante) <sub>&#64;AimarBustamante</sub> | **10** | 33 | <sub>Panama</sub> |
+| 173 | [Daniel Antonio Díaz Quiroz](https://github.com/dani16antonio) <sub>&#64;dani16antonio</sub> | **10** | 28 | <sub>Panama</sub> |
+| 174 | [Hjupter Cerrud](https://github.com/hjupter) <sub>&#64;hjupter</sub> | **10** | 23 | <sub>Panama</sub> |
+| 175 | [Antony García](https://github.com/AntonyGarcia) <sub>&#64;AntonyGarcia</sub> | **10** | 20 | <sub>Panama</sub> |
+| 176 | [Ramy Deeb](https://github.com/rdeeb) <sub>&#64;rdeeb</sub> | **10** | 16 | <sub>Panama</sub> |
+| 177 | [Chuck Griess](https://github.com/ChuckGriess) <sub>&#64;ChuckGriess</sub> | **10** | 15 | <sub>Panama</sub> |
 | 178 | [jesus moreno](https://github.com/jezmn) <sub>&#64;jezmn</sub> | **10** | 9 | <sub>Panama</sub> |
 | 179 | [Julian Santana](https://github.com/jkamiphi) <sub>&#64;jkamiphi</sub> | **10** | 9 | <sub>Panama</sub> |
 | 180 | [Martin Castellon](https://github.com/MartinCastellon) <sub>&#64;MartinCastellon</sub> | **10** | 9 | <sub>Panama</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,477 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,474 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

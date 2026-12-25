@@ -557,19 +557,19 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/WaiTengChong"><img src="https://avatars.githubusercontent.com/u/33838602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaiTengChong"><b>Wai Teng Chong</b></a><br><sub>&#64;WaiTengChong · 1 followers</sub></td>
+<td><a href="https://github.com/cszhangtao"><img src="https://avatars.githubusercontent.com/u/33510381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cszhangtao"><b>Tao Zhang</b></a><br><sub>&#64;cszhangtao · 3 followers</sub></td>
 <td align="right"><b>194</b></td>
-<td align="right">119</td>
-<td align="right">70</td>
+<td align="right">194</td>
+<td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/cszhangtao"><img src="https://avatars.githubusercontent.com/u/33510381?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cszhangtao"><b>Tao Zhang</b></a><br><sub>&#64;cszhangtao · 4 followers</sub></td>
-<td align="right"><b>193</b></td>
-<td align="right">193</td>
-<td align="right">0</td>
+<td><a href="https://github.com/WaiTengChong"><img src="https://avatars.githubusercontent.com/u/33838602?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/WaiTengChong"><b>Wai Teng Chong</b></a><br><sub>&#64;WaiTengChong · 1 followers</sub></td>
+<td align="right"><b>194</b></td>
+<td align="right">119</td>
+<td align="right">70</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -764,7 +764,7 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/thewizardray7"><img src="https://avatars.githubusercontent.com/u/160446309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thewizardray7"><b>thewizardray</b></a><br><sub>&#64;thewizardray7 · 4 followers</sub></td>
+<td><a href="https://github.com/thewizardray7"><img src="https://avatars.githubusercontent.com/u/160446309?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thewizardray7"><b>thewizardray</b></a><br><sub>&#64;thewizardray7 · 3 followers</sub></td>
 <td align="right"><b>112</b></td>
 <td align="right">107</td>
 <td align="right">3</td>
@@ -1015,22 +1015,22 @@
 | 179 | [Harchimedes](https://github.com/cat-on-tree) <sub>&#64;cat-on-tree</sub> | **36** | 31 | 0 | 0 | 0 |
 | 180 | [liam](https://github.com/liam-pat) <sub>&#64;liam-pat</sub> | **36** | 20 | 12 | 1 | 0 |
 | 181 | [Hugo Teixeira](https://github.com/hgtx) <sub>&#64;hgtx</sub> | **35** | 35 | 0 | 0 | 0 |
-| 182 | [WU CHON TOU](https://github.com/LuMengHu) <sub>&#64;LuMengHu</sub> | **35** | 33 | 1 | 0 | 0 |
-| 183 | [徐则灵](https://github.com/xuzel) <sub>&#64;xuzel</sub> | **35** | 32 | 0 | 0 | 0 |
-| 184 | [Chengsy](https://github.com/Chengsy-design) <sub>&#64;Chengsy-design</sub> | **35** | 29 | 0 | 0 | 0 |
-| 185 | [TOM&#95;CI](https://github.com/tom-choi) <sub>&#64;tom-choi</sub> | **35** | 13 | 3 | 0 | 0 |
-| 186 | [Hou Pong (Ken) Chan](https://github.com/kenchan0226) <sub>&#64;kenchan0226</sub> | **34** | 32 | 0 | 0 | 1 |
-| 187 | [Tan Min Fai Micky](https://github.com/TAN-MIN-FAI-MICKY) <sub>&#64;TAN-MIN-FAI-MICKY</sub> | **34** | 30 | 0 | 0 | 0 |
-| 188 | [550W&#95;Plus](https://github.com/XilinGuo) <sub>&#64;XilinGuo</sub> | **34** | 26 | 2 | 0 | 1 |
-| 189 | [mk2leo](https://github.com/mk2leo) <sub>&#64;mk2leo</sub> | **34** | 12 | 0 | 0 | 9 |
-| 190 | [LAN JIANPING](https://github.com/LANJIANPING2025) <sub>&#64;LANJIANPING2025</sub> | **34** | 2 | 0 | 0 | 0 |
-| 191 | [JIONGLIN LI](https://github.com/LI-IIIJL) <sub>&#64;LI-IIIJL</sub> | **33** | 30 | 0 | 0 | 0 |
-| 192 | [Xiao Pan](https://github.com/MUST-panxiao) <sub>&#64;MUST-panxiao</sub> | **33** | 28 | 1 | 0 | 0 |
-| 193 | [BocrieM](https://github.com/BocrieM11) <sub>&#64;BocrieM11</sub> | **33** | 28 | 0 | 0 | 0 |
-| 194 | [W. Chang](https://github.com/SciImage) <sub>&#64;SciImage</sub> | **32** | 31 | 0 | 0 | 0 |
-| 195 | [ookam147](https://github.com/ookam147) <sub>&#64;ookam147</sub> | **32** | 15 | 4 | 0 | 2 |
-| 196 | [Ziyue (Julius) YU](https://github.com/ziyue-yu) <sub>&#64;ziyue-yu</sub> | **31** | 31 | 0 | 0 | 0 |
-| 197 | [yanlau](https://github.com/igarashikenshin) <sub>&#64;igarashikenshin</sub> | **31** | 29 | 0 | 0 | 0 |
+| 182 | [徐则灵](https://github.com/xuzel) <sub>&#64;xuzel</sub> | **35** | 32 | 0 | 0 | 0 |
+| 183 | [Chengsy](https://github.com/Chengsy-design) <sub>&#64;Chengsy-design</sub> | **35** | 29 | 0 | 0 | 0 |
+| 184 | [TOM&#95;CI](https://github.com/tom-choi) <sub>&#64;tom-choi</sub> | **35** | 13 | 3 | 0 | 0 |
+| 185 | [Hou Pong (Ken) Chan](https://github.com/kenchan0226) <sub>&#64;kenchan0226</sub> | **34** | 32 | 0 | 0 | 1 |
+| 186 | [Tan Min Fai Micky](https://github.com/TAN-MIN-FAI-MICKY) <sub>&#64;TAN-MIN-FAI-MICKY</sub> | **34** | 30 | 0 | 0 | 0 |
+| 187 | [550W&#95;Plus](https://github.com/XilinGuo) <sub>&#64;XilinGuo</sub> | **34** | 26 | 2 | 0 | 1 |
+| 188 | [mk2leo](https://github.com/mk2leo) <sub>&#64;mk2leo</sub> | **34** | 12 | 0 | 0 | 9 |
+| 189 | [LAN JIANPING](https://github.com/LANJIANPING2025) <sub>&#64;LANJIANPING2025</sub> | **34** | 2 | 0 | 0 | 0 |
+| 190 | [JIONGLIN LI](https://github.com/LI-IIIJL) <sub>&#64;LI-IIIJL</sub> | **33** | 30 | 0 | 0 | 0 |
+| 191 | [Xiao Pan](https://github.com/MUST-panxiao) <sub>&#64;MUST-panxiao</sub> | **33** | 28 | 1 | 0 | 0 |
+| 192 | [BocrieM](https://github.com/BocrieM11) <sub>&#64;BocrieM11</sub> | **33** | 28 | 0 | 0 | 0 |
+| 193 | [W. Chang](https://github.com/SciImage) <sub>&#64;SciImage</sub> | **32** | 31 | 0 | 0 | 0 |
+| 194 | [ookam147](https://github.com/ookam147) <sub>&#64;ookam147</sub> | **32** | 15 | 4 | 0 | 2 |
+| 195 | [Ziyue (Julius) YU](https://github.com/ziyue-yu) <sub>&#64;ziyue-yu</sub> | **31** | 31 | 0 | 0 | 0 |
+| 196 | [yanlau](https://github.com/igarashikenshin) <sub>&#64;igarashikenshin</sub> | **31** | 29 | 0 | 0 | 0 |
+| 197 | [WU CHON TOU](https://github.com/LuMengHu) <sub>&#64;LuMengHu</sub> | **31** | 29 | 1 | 0 | 0 |
 | 198 | [fjgoqk](https://github.com/fjgoqk) <sub>&#64;fjgoqk</sub> | **31** | 24 | 0 | 0 | 0 |
 | 199 | [WEI-RONG CHEN](https://github.com/WeirongChen) <sub>&#64;WeirongChen</sub> | **30** | 29 | 0 | 0 | 0 |
 | 200 | [Jianyong Zhan](https://github.com/DennisZhan1993) <sub>&#64;DennisZhan1993</sub> | **30** | 29 | 0 | 0 | 0 |
@@ -1458,7 +1458,7 @@
 | 5 | [Simon Iong](https://github.com/simoniong) <sub>&#64;simoniong</sub> | **233** | #12 |
 | 6 | [Bai Lujia](https://github.com/LumiaBlack51) <sub>&#64;LumiaBlack51</sub> | **131** | #20 |
 | 7 | [hheei](https://github.com/hheei) <sub>&#64;hheei</sub> | **72** | #9 |
-| 8 | [Wai Teng Chong](https://github.com/WaiTengChong) <sub>&#64;WaiTengChong</sub> | **70** | #60 |
+| 8 | [Wai Teng Chong](https://github.com/WaiTengChong) <sub>&#64;WaiTengChong</sub> | **70** | #61 |
 | 9 | [Bo li (李波)](https://github.com/Boom5426) <sub>&#64;Boom5426</sub> | **64** | #21 |
 | 10 | [Homing So](https://github.com/hominsu) <sub>&#64;hominsu</sub> | **52** | #47 |
 

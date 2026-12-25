@@ -269,6 +269,15 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gausoft"><b>Gauthier Eholoum</b></a><br><sub>&#64;gausoft · 75 followers</sub></td>
+<td align="right"><b>696</b></td>
+<td align="right">459</td>
+<td align="right">195</td>
+<td align="right">0</td>
+<td align="right">28</td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/johnOfGod33"><img src="https://avatars.githubusercontent.com/u/141136058?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnOfGod33"><b>jean de dieu</b></a><br><sub>&#64;johnOfGod33 · 15 followers</sub></td>
 <td align="right"><b>675</b></td>
 <td align="right">660</td>
@@ -277,47 +286,38 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">29</td>
-<td><a href="https://github.com/gausoft"><img src="https://avatars.githubusercontent.com/u/26385667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gausoft"><b>Gauthier Eholoum</b></a><br><sub>&#64;gausoft · 75 followers</sub></td>
-<td align="right"><b>668</b></td>
-<td align="right">444</td>
-<td align="right">179</td>
+<td align="right">30</td>
+<td><a href="https://github.com/dekopigold"><img src="https://avatars.githubusercontent.com/u/86350852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dekopigold"><b>Pierre Kossi DEGBOEVI</b></a><br><sub>&#64;dekopigold · 1 followers</sub></td>
+<td align="right"><b>604</b></td>
+<td align="right">476</td>
+<td align="right">105</td>
 <td align="right">0</td>
-<td align="right">28</td>
+<td align="right">0</td>
 </tr>
 <tr>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><a href="https://github.com/JOJO165556"><img src="https://avatars.githubusercontent.com/u/190205817?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JOJO165556"><b>Josué HOUNKPATI</b></a><br><sub>&#64;JOJO165556 · 29 followers</sub></td>
-<td align="right"><b>565</b></td>
-<td align="right">386</td>
-<td align="right">114</td>
+<td align="right"><b>573</b></td>
+<td align="right">391</td>
+<td align="right">116</td>
 <td align="right">24</td>
 <td align="right">15</td>
 </tr>
 <tr>
-<td align="right">31</td>
+<td align="right">32</td>
 <td><a href="https://github.com/BenKL404"><img src="https://avatars.githubusercontent.com/u/167539412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenKL404"><b>Kokou Bernard KPEDZI</b></a><br><sub>&#64;BenKL404 · 5 followers</sub></td>
-<td align="right"><b>551</b></td>
-<td align="right">430</td>
+<td align="right"><b>559</b></td>
+<td align="right">433</td>
 <td align="right">80</td>
 <td align="right">1</td>
 <td align="right">30</td>
 </tr>
 <tr>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><a href="https://github.com/kephira-07"><img src="https://avatars.githubusercontent.com/u/207541386?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kephira-07"><b>KOUASSI Ahlonkoba Arielle Kephira</b></a><br><sub>&#64;kephira-07 · 1 followers</sub></td>
 <td align="right"><b>545</b></td>
 <td align="right">514</td>
 <td align="right">8</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">33</td>
-<td><a href="https://github.com/dekopigold"><img src="https://avatars.githubusercontent.com/u/86350852?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dekopigold"><b>Pierre Kossi DEGBOEVI</b></a><br><sub>&#64;dekopigold · 1 followers</sub></td>
-<td align="right"><b>529</b></td>
-<td align="right">427</td>
-<td align="right">82</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
@@ -342,17 +342,17 @@
 <tr>
 <td align="right">36</td>
 <td><a href="https://github.com/HordRicJr"><img src="https://avatars.githubusercontent.com/u/201174849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/HordRicJr"><b>ASSOUN Akomagni</b></a><br><sub>&#64;HordRicJr · 20 followers</sub></td>
-<td align="right"><b>496</b></td>
-<td align="right">346</td>
+<td align="right"><b>498</b></td>
+<td align="right">348</td>
 <td align="right">82</td>
 <td align="right">0</td>
 <td align="right">47</td>
 </tr>
 <tr>
 <td align="right">37</td>
-<td><a href="https://github.com/MoDev228"><img src="https://avatars.githubusercontent.com/u/200148612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoDev228"><b>Mohamed BOUKARI</b></a><br><sub>&#64;MoDev228 · 54 followers</sub></td>
-<td align="right"><b>472</b></td>
-<td align="right">413</td>
+<td><a href="https://github.com/MoDev228"><img src="https://avatars.githubusercontent.com/u/200148612?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MoDev228"><b>Mohamed BOUKARI</b></a><br><sub>&#64;MoDev228 · 53 followers</sub></td>
+<td align="right"><b>478</b></td>
+<td align="right">420</td>
 <td align="right">1</td>
 <td align="right">1</td>
 <td align="right">0</td>
@@ -360,10 +360,10 @@
 <tr>
 <td align="right">38</td>
 <td><a href="https://github.com/cherif-tg"><img src="https://avatars.githubusercontent.com/u/210899117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cherif-tg"><b>Cherif Abdel Azize TENGA</b></a><br><sub>&#64;cherif-tg · 5 followers</sub></td>
-<td align="right"><b>455</b></td>
-<td align="right">410</td>
+<td align="right"><b>467</b></td>
+<td align="right">420</td>
 <td align="right">15</td>
-<td align="right">0</td>
+<td align="right">1</td>
 <td align="right">1</td>
 </tr>
 <tr>
@@ -1743,7 +1743,7 @@
 | 🥈 | [Jules Zhou](https://github.com/iruzen-dono) <sub>&#64;iruzen-dono</sub> | **39** | #15 |
 | 🥉 | [Georginio](https://github.com/Georginio-prod) <sub>&#64;Georginio-prod</sub> | **33** | #5 |
 | 4 | [Ali BARRY](https://github.com/nemesis228ux) <sub>&#64;nemesis228ux</sub> | **28** | #80 |
-| 5 | [Josué HOUNKPATI](https://github.com/JOJO165556) <sub>&#64;JOJO165556</sub> | **24** | #30 |
+| 5 | [Josué HOUNKPATI](https://github.com/JOJO165556) <sub>&#64;JOJO165556</sub> | **24** | #31 |
 | 6 | [Kodjo Touglo](https://github.com/KodjoTouglo) <sub>&#64;KodjoTouglo</sub> | **11** | #60 |
 | 7 | [paulpascal](https://github.com/paulpascal) <sub>&#64;paulpascal</sub> | **9** | #253 |
 | 8 | [WOROU Koffi Jude Prudencio](https://github.com/J-Cicero) <sub>&#64;J-Cicero</sub> | **8** | #107 |
