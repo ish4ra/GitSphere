@@ -262,22 +262,22 @@
 </tr>
 <tr>
 <td align="right">35</td>
+<td><a href="https://github.com/PrinceSanguan"><img src="https://avatars.githubusercontent.com/u/132465461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinceSanguan"><b>Prince Sanguan</b></a><br><sub>&#64;PrinceSanguan</sub></td>
+<td align="right"><b>513</b></td>
+<td align="right">102</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">36</td>
 <td><a href="https://github.com/prxncxss03"><img src="https://avatars.githubusercontent.com/u/84000523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/prxncxss03"><b>Princess Pocon</b></a><br><sub>&#64;prxncxss03</sub></td>
 <td align="right"><b>513</b></td>
 <td align="right">25</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">36</td>
-<td><a href="https://github.com/PrinceSanguan"><img src="https://avatars.githubusercontent.com/u/132465461?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PrinceSanguan"><b>Prince Sanguan</b></a><br><sub>&#64;PrinceSanguan</sub></td>
-<td align="right"><b>511</b></td>
-<td align="right">102</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
 <td align="right">37</td>
 <td><a href="https://github.com/AeolusUX"><img src="https://avatars.githubusercontent.com/u/153573107?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AeolusUX"><b>AeolusUX</b></a><br><sub>&#64;AeolusUX</sub></td>
-<td align="right"><b>505</b></td>
+<td align="right"><b>506</b></td>
 <td align="right">43</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -290,36 +290,36 @@
 </tr>
 <tr>
 <td align="right">39</td>
+<td><a href="https://github.com/XHYN-PH"><img src="https://avatars.githubusercontent.com/u/107341607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XHYN-PH"><b>XHYN</b></a><br><sub>&#64;XHYN-PH</sub></td>
+<td align="right"><b>501</b></td>
+<td align="right">24</td>
+<td><sub>Philippines</sub></td>
+</tr>
+<tr>
+<td align="right">40</td>
+<td><a href="https://github.com/devDacs"><img src="https://avatars.githubusercontent.com/u/341454856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devDacs"><b>Joshua Dacasin</b></a><br><sub>&#64;devDacs</sub></td>
+<td align="right"><b>500</b></td>
+<td align="right">5</td>
+<td><sub>Dagupan City, PH</sub></td>
+</tr>
+<tr>
+<td align="right">41</td>
 <td><a href="https://github.com/yapsharlene"><img src="https://avatars.githubusercontent.com/u/71448190?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yapsharlene"><b>Sharlene Yap</b></a><br><sub>&#64;yapsharlene</sub></td>
 <td align="right"><b>496</b></td>
 <td align="right">1</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
-<td align="right">40</td>
-<td><a href="https://github.com/devDacs"><img src="https://avatars.githubusercontent.com/u/341454856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devDacs"><b>Joshua Dacasin</b></a><br><sub>&#64;devDacs</sub></td>
-<td align="right"><b>495</b></td>
-<td align="right">5</td>
-<td><sub>Dagupan City, PH</sub></td>
-</tr>
-<tr>
-<td align="right">41</td>
-<td><a href="https://github.com/XHYN-PH"><img src="https://avatars.githubusercontent.com/u/107341607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/XHYN-PH"><b>XHYN</b></a><br><sub>&#64;XHYN-PH</sub></td>
-<td align="right"><b>491</b></td>
-<td align="right">24</td>
-<td><sub>Philippines</sub></td>
-</tr>
-<tr>
 <td align="right">42</td>
 <td><a href="https://github.com/aldrin112602"><img src="https://avatars.githubusercontent.com/u/76159577?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aldrin112602"><b>Aldrin Caballero</b></a><br><sub>&#64;aldrin112602</sub></td>
-<td align="right"><b>489</b></td>
+<td align="right"><b>490</b></td>
 <td align="right">172</td>
 <td><sub>Sampaloc, Tanay, Rizal, Philippines</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
 <td><a href="https://github.com/carl-alberto"><img src="https://avatars.githubusercontent.com/u/5098765?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/carl-alberto"><b>Carl Alberto</b></a><br><sub>&#64;carl-alberto</sub></td>
-<td align="right"><b>483</b></td>
+<td align="right"><b>482</b></td>
 <td align="right">335</td>
 <td><sub>Philippines</sub></td>
 </tr>
@@ -334,7 +334,7 @@
 <td align="right">45</td>
 <td><a href="https://github.com/marcuwynu23"><img src="https://avatars.githubusercontent.com/u/61897063?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcuwynu23"><b>Mark Wayne Menorca</b></a><br><sub>&#64;marcuwynu23</sub></td>
 <td align="right"><b>468</b></td>
-<td align="right">335</td>
+<td align="right">336</td>
 <td><sub>Philippines</sub></td>
 </tr>
 <tr>
@@ -360,17 +360,17 @@
 </tr>
 <tr>
 <td align="right">49</td>
+<td><a href="https://github.com/Danncode10"><img src="https://avatars.githubusercontent.com/u/146545698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danncode10"><b>Lester Dann Lopez</b></a><br><sub>&#64;Danncode10</sub></td>
+<td align="right"><b>442</b></td>
+<td align="right">130</td>
+<td><sub>Bayombong Nueva Vizcaya</sub></td>
+</tr>
+<tr>
+<td align="right">50</td>
 <td><a href="https://github.com/smoochiee"><img src="https://avatars.githubusercontent.com/u/30816448?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/smoochiee"><b>IAm Smoochiee</b></a><br><sub>&#64;smoochiee</sub></td>
 <td align="right"><b>441</b></td>
 <td align="right">10</td>
 <td><sub>philippines</sub></td>
-</tr>
-<tr>
-<td align="right">50</td>
-<td><a href="https://github.com/Danncode10"><img src="https://avatars.githubusercontent.com/u/146545698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Danncode10"><b>Lester Dann Lopez</b></a><br><sub>&#64;Danncode10</sub></td>
-<td align="right"><b>440</b></td>
-<td align="right">130</td>
-<td><sub>Bayombong Nueva Vizcaya</sub></td>
 </tr>
 <tr>
 <td align="right">51</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 37 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 37 followers.
 - **Location discovery:** term 0 of 210 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

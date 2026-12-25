@@ -606,7 +606,7 @@
 <tr>
 <td align="right">84</td>
 <td><a href="https://github.com/Irina-Smol"><img src="https://avatars.githubusercontent.com/u/112115002?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Irina-Smol"><b>Irina</b></a><br><sub>&#64;Irina-Smol</sub></td>
-<td align="right"><b>475</b></td>
+<td align="right"><b>476</b></td>
 <td align="right">64</td>
 <td><sub>Moscow, Russia</sub></td>
 </tr>
@@ -697,7 +697,7 @@
 <tr>
 <td align="right">97</td>
 <td><a href="https://github.com/ilyhalight"><img src="https://avatars.githubusercontent.com/u/62353659?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ilyhalight"><b>Toil</b></a><br><sub>&#64;ilyhalight</sub></td>
-<td align="right"><b>422</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">56</td>
 <td><sub>Russia</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 66 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 66 followers.
 - **Location discovery:** term 0 of 200 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

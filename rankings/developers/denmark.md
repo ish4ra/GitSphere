@@ -472,17 +472,17 @@
 </tr>
 <tr>
 <td align="right">65</td>
+<td><a href="https://github.com/LazarShockX"><img src="https://avatars.githubusercontent.com/u/119409854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LazarShockX"><b>LazarShockX</b></a><br><sub>&#64;LazarShockX</sub></td>
+<td align="right"><b>455</b></td>
+<td align="right">23</td>
+<td><sub>Copenhagen, Denmark</sub></td>
+</tr>
+<tr>
+<td align="right">66</td>
 <td><a href="https://github.com/alexanmtz"><img src="https://avatars.githubusercontent.com/u/88840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexanmtz"><b>Alexandre Magno</b></a><br><sub>&#64;alexanmtz</sub></td>
 <td align="right"><b>452</b></td>
 <td align="right">85</td>
 <td><sub>Copenhagen</sub></td>
-</tr>
-<tr>
-<td align="right">66</td>
-<td><a href="https://github.com/LazarShockX"><img src="https://avatars.githubusercontent.com/u/119409854?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LazarShockX"><b>LazarShockX</b></a><br><sub>&#64;LazarShockX</sub></td>
-<td align="right"><b>452</b></td>
-<td align="right">23</td>
-<td><sub>Copenhagen, Denmark</sub></td>
 </tr>
 <tr>
 <td align="right">67</td>
@@ -571,7 +571,7 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/AJenbo"><img src="https://avatars.githubusercontent.com/u/204594?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AJenbo"><b>Anders Jenbo</b></a><br><sub>&#64;AJenbo</sub></td>
-<td align="right"><b>406</b></td>
+<td align="right"><b>405</b></td>
 <td align="right">152</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -876,10 +876,10 @@
 | 242 | [Kenneth Skovhus](https://github.com/skovhus) <sub>&#64;skovhus</sub> | **156** | 109 | <sub>Copenhagen, Denmark</sub> |
 | 243 | [Kristian Høgsberg Kristensen](https://github.com/krh) <sub>&#64;krh</sub> | **156** | 25 | <sub>Aarhus, Denmark</sub> |
 | 244 | [Reynir Björnsson](https://github.com/reynir) <sub>&#64;reynir</sub> | **155** | 200 | <sub>Denmark</sub> |
-| 245 | [Kristian Øllegaard](https://github.com/KristianOellegaard) <sub>&#64;KristianOellegaard</sub> | **155** | 117 | <sub>Aarhus, Denmark</sub> |
-| 246 | [Niels Pilgaard Grøndahl](https://github.com/NielsPilgaard) <sub>&#64;NielsPilgaard</sub> | **155** | 92 | <sub>Denmark</sub> |
-| 247 | [Kevin McDonald](https://github.com/sudorandom) <sub>&#64;sudorandom</sub> | **155** | 77 | <sub>Copenhagen, Denmark</sub> |
-| 248 | [Nick Satterly](https://github.com/satterly) <sub>&#64;satterly</sub> | **155** | 38 | <sub>Copenhagen</sub> |
+| 245 | [Niels Pilgaard Grøndahl](https://github.com/NielsPilgaard) <sub>&#64;NielsPilgaard</sub> | **155** | 92 | <sub>Denmark</sub> |
+| 246 | [Kevin McDonald](https://github.com/sudorandom) <sub>&#64;sudorandom</sub> | **155** | 77 | <sub>Copenhagen, Denmark</sub> |
+| 247 | [Nick Satterly](https://github.com/satterly) <sub>&#64;satterly</sub> | **155** | 38 | <sub>Copenhagen</sub> |
+| 248 | [Kristian Øllegaard](https://github.com/KristianOellegaard) <sub>&#64;KristianOellegaard</sub> | **154** | 117 | <sub>Aarhus, Denmark</sub> |
 | 249 | [Patrick Kofod Mogensen](https://github.com/pkofod) <sub>&#64;pkofod</sub> | **154** | 98 | <sub>Copenhagen, Denmark</sub> |
 | 250 | [Ken Friis Larsen](https://github.com/kfl) <sub>&#64;kfl</sub> | **153** | 72 | <sub>Copenhagen</sub> |
 
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

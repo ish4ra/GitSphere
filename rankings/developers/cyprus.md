@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/protesilaos"><img src="https://avatars.githubusercontent.com/u/12828033?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/protesilaos"><b>Protesilaos</b></a><br><sub>&#64;protesilaos</sub></td>
-<td align="right"><b>1,397</b></td>
+<td align="right"><b>1,396</b></td>
 <td align="right">161</td>
 <td><sub>Cyprus</sub></td>
 </tr>
@@ -89,7 +89,7 @@
 <td align="right">10</td>
 <td><a href="https://github.com/KaterinaPetrova"><img src="https://avatars.githubusercontent.com/u/1209554?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KaterinaPetrova"><b>Ekaterina Petrova</b></a><br><sub>&#64;KaterinaPetrova</sub></td>
 <td align="right"><b>438</b></td>
-<td align="right">30</td>
+<td align="right">31</td>
 <td><sub>Nicosia, Cyprus</sub></td>
 </tr>
 <tr>
@@ -640,24 +640,24 @@
 </tr>
 <tr>
 <td align="right">89</td>
+<td><a href="https://github.com/Thunder-Blaze"><img src="https://avatars.githubusercontent.com/u/68265106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thunder-Blaze"><b>ThunderBlaze</b></a><br><sub>&#64;Thunder-Blaze</sub></td>
+<td align="right"><b>89</b></td>
+<td align="right">0</td>
+<td><sub>Terra</sub></td>
+</tr>
+<tr>
+<td align="right">90</td>
 <td><a href="https://github.com/angavrilov"><img src="https://avatars.githubusercontent.com/u/42666?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angavrilov"><b>Alexander Gavrilov</b></a><br><sub>&#64;angavrilov</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">56</td>
 <td><sub>Cyprus</sub></td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><a href="https://github.com/bjornd"><img src="https://avatars.githubusercontent.com/u/939401?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bjornd"><b>Kirill Lebedev</b></a><br><sub>&#64;bjornd</sub></td>
 <td align="right"><b>88</b></td>
 <td align="right">27</td>
 <td><sub>Cyprus</sub></td>
-</tr>
-<tr>
-<td align="right">91</td>
-<td><a href="https://github.com/Thunder-Blaze"><img src="https://avatars.githubusercontent.com/u/68265106?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Thunder-Blaze"><b>ThunderBlaze</b></a><br><sub>&#64;Thunder-Blaze</sub></td>
-<td align="right"><b>88</b></td>
-<td align="right">0</td>
-<td><sub>Terra</sub></td>
 </tr>
 <tr>
 <td align="right">92</td>
@@ -1686,8 +1686,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,222 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 23 of 105 in round 1.
+- Organizations are excluded. 2,236 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 25 of 105 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

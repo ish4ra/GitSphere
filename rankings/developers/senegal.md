@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 984</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 990</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -953,7 +953,7 @@
 | 311 | [Kala Moussa Gueye](https://github.com/gm-mozess) <sub>&#64;gm-mozess</sub> | **15** | 9 | <sub>Dakar</sub> |
 | 312 | [picojazz](https://github.com/picojazz) <sub>&#64;picojazz</sub> | **15** | 4 | <sub>Senegal , Dakar</sub> |
 | 313 | [fassane](https://github.com/fassane) <sub>&#64;fassane</sub> | **15** | 3 | <sub>Dakar, Senegal</sub> |
-| 314 | [Mouhamed El Bachir Lo](https://github.com/meblo98) <sub>&#64;meblo98</sub> | **14** | 93 | <sub>Dakar</sub> |
+| 314 | [Mouhamed El Bachir Lo](https://github.com/meblo98) <sub>&#64;meblo98</sub> | **14** | 95 | <sub>Dakar</sub> |
 | 315 | [Merphy Mademba](https://github.com/FullStackFlow-dev) <sub>&#64;FullStackFlow-dev</sub> | **14** | 89 | <sub>Dakar</sub> |
 | 316 | [Bouna Bin Abdallah Dramé](https://github.com/BounAbdallah) <sub>&#64;BounAbdallah</sub> | **14** | 73 | <sub>Dakar, SENEGAL</sub> |
 | 317 | [crossben](https://github.com/crossben) <sub>&#64;crossben</sub> | **14** | 50 | <sub>Dakar</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,866 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,857 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** term 83 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

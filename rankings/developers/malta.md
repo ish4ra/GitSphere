@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 781</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 785</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -972,14 +972,14 @@
 | 330 | [Zied Ben Othman](https://github.com/benothmen) <sub>&#64;benothmen</sub> | **9** | 23 | <sub>Malta</sub> |
 | 331 | [Dave Galea](https://github.com/davgal27) <sub>&#64;davgal27</sub> | **9** | 23 | <sub>Malta</sub> |
 | 332 | [Aiden Williams](https://github.com/AidenWilliams) <sub>&#64;AidenWilliams</sub> | **9** | 21 | <sub>Zabbar, Malta</sub> |
-| 333 | [Bruno Di Giuseppe](https://github.com/bgcc93) <sub>&#64;bgcc93</sub> | **9** | 19 | <sub>Malta</sub> |
-| 334 | [Davide](https://github.com/DavideLaManna) <sub>&#64;DavideLaManna</sub> | **9** | 19 | <sub>Sliema</sub> |
-| 335 | [firepro20](https://github.com/firepro20) <sub>&#64;firepro20</sub> | **9** | 18 | <sub>Malta</sub> |
-| 336 | [Victor Tardif](https://github.com/VictorT-GitHub) <sub>&#64;VictorT-GitHub</sub> | **9** | 18 | <sub>Pieta, Malta</sub> |
-| 337 | [Gerard Tabone](https://github.com/gertab) <sub>&#64;gertab</sub> | **9** | 17 | <sub>Malta</sub> |
-| 338 | [Joakim Koljonen](https://github.com/koljonen) <sub>&#64;koljonen</sub> | **9** | 17 | <sub>Malta</sub> |
-| 339 | [Bence Papp](https://github.com/pappbence96) <sub>&#64;pappbence96</sub> | **9** | 16 | <sub>Malta</sub> |
-| 340 | [Marcel Spatz](https://github.com/nexuslinkproductions) <sub>&#64;nexuslinkproductions</sub> | **9** | 15 | <sub>Malta</sub> |
+| 333 | [Marcel Spatz](https://github.com/nexuslinkproductions) <sub>&#64;nexuslinkproductions</sub> | **9** | 20 | <sub>Malta</sub> |
+| 334 | [Bruno Di Giuseppe](https://github.com/bgcc93) <sub>&#64;bgcc93</sub> | **9** | 19 | <sub>Malta</sub> |
+| 335 | [Davide](https://github.com/DavideLaManna) <sub>&#64;DavideLaManna</sub> | **9** | 19 | <sub>Sliema</sub> |
+| 336 | [firepro20](https://github.com/firepro20) <sub>&#64;firepro20</sub> | **9** | 18 | <sub>Malta</sub> |
+| 337 | [Victor Tardif](https://github.com/VictorT-GitHub) <sub>&#64;VictorT-GitHub</sub> | **9** | 18 | <sub>Pieta, Malta</sub> |
+| 338 | [Gerard Tabone](https://github.com/gertab) <sub>&#64;gertab</sub> | **9** | 17 | <sub>Malta</sub> |
+| 339 | [Joakim Koljonen](https://github.com/koljonen) <sub>&#64;koljonen</sub> | **9** | 17 | <sub>Malta</sub> |
+| 340 | [Bence Papp](https://github.com/pappbence96) <sub>&#64;pappbence96</sub> | **9** | 16 | <sub>Malta</sub> |
 | 341 | [Mathéo Allart](https://github.com/Mallart) <sub>&#64;Mallart</sub> | **9** | 14 | <sub>Hal-Tarxien, Malta</sub> |
 | 342 | [sasamil](https://github.com/sasamil) <sub>&#64;sasamil</sub> | **9** | 13 | <sub>Malta</sub> |
 | 343 | [Aleksandrs Antonovs](https://github.com/alex-ant) <sub>&#64;alex-ant</sub> | **9** | 12 | <sub>Malta</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,681 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,672 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

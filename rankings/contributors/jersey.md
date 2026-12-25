@@ -1039,8 +1039,8 @@
 | 203 | [Conor](https://github.com/Corgiii) <sub>&#64;Corgiii</sub> | **1** | 0 | 0 | 0 | 0 |
 | 204 | [Frank Tang](https://github.com/FT1006) <sub>&#64;FT1006</sub> | **1** | 0 | 0 | 0 | 0 |
 | 205 | [Dan](https://github.com/devdanio) <sub>&#64;devdanio</sub> | **1** | 0 | 0 | 0 | 1 |
-| 206 | [Yann](https://github.com/EpicYann10) <sub>&#64;EpicYann10</sub> | **1** | 0 | 0 | 0 | 0 |
-| 207 | [Reed Rosenberg](https://github.com/spacecoffin) <sub>&#64;spacecoffin</sub> | **1** | 0 | 0 | 0 | 1 |
+| 206 | [Reed Rosenberg](https://github.com/spacecoffin) <sub>&#64;spacecoffin</sub> | **1** | 0 | 0 | 0 | 1 |
+| 207 | [Yann](https://github.com/EpicYann10) <sub>&#64;EpicYann10</sub> | **1** | 0 | 0 | 0 | 0 |
 | 208 | [Jay Barnes](https://github.com/jaybarnes) <sub>&#64;jaybarnes</sub> | **1** | 0 | 0 | 0 | 1 |
 | 209 | [niko-frameworks](https://github.com/niko-frameworks) <sub>&#64;niko-frameworks</sub> | **1** | 0 | 0 | 0 | 0 |
 | 210 | [Oliver](https://github.com/oliverbuterbaugh) <sub>&#64;oliverbuterbaugh</sub> | **1** | 0 | 0 | 0 | 0 |

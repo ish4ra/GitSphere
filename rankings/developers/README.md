@@ -76,7 +76,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 23 | 🇨🇩 [DR Congo](./dr-congo.md) | 🟡 1,000 | 7.9k | <sub>&#64;Mardo-k12 · 701</sub> |
 | 24 | 🇨🇻 [Cape Verde](./cape-verde.md) | 🟢 443 | 7.2k | <sub>&#64;Shipow · 900</sub> |
 | 25 | 🇲🇺 [Mauritius](./mauritius.md) | 🟢 1,000 | 6.8k | <sub>&#64;Abdur-rahmaanJ · 728</sub> |
-| 26 | 🇸🇩 [Sudan](./sudan.md) | 🟢 1,000 | 5.8k | <sub>&#64;sealsoro · 439</sub> |
+| 26 | 🇸🇩 [Sudan](./sudan.md) | 🟢 1,000 | 5.8k | <sub>&#64;sealsoro · 440</sub> |
 | 27 | 🇨🇮 [Côte d&#39;Ivoire](./cote-d-ivoire.md) | 🟡 1,000 | 5.4k | <sub>&#64;Langageneo · 406</sub> |
 | 28 | 🇹🇬 [Togo](./togo.md) | 🟢 1,000 | 4.6k | <sub>&#64;bekmarc · 376</sub> |
 | 29 | 🇱🇾 [Libya](./libya.md) | 🟢 1,000 | 4.3k | <sub>&#64;tahaelfitouri · 237</sub> |
@@ -91,7 +91,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 38 | 🇲🇱 [Mali](./mali.md) | 🟢 777 | 2.0k | <sub>&#64;ibrahimkelly · 203</sub> |
 | 39 | 🇱🇷 [Liberia](./liberia.md) | 🟢 893 | 1.9k | <sub>&#64;mdsomah · 298</sub> |
 | 40 | 🇲🇷 [Mauritania](./mauritania.md) | 🟢 473 | 1.9k | <sub>&#64;AymanMady · 159</sub> |
-| 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 530 | 1.8k | <sub>&#64;SouleymaneSy7 · 469</sub> |
+| 41 | 🇬🇳 [Guinea](./guinea.md) | 🟢 530 | 1.8k | <sub>&#64;SouleymaneSy7 · 468</sub> |
 | 42 | 🇷🇪 [Réunion](./reunion.md) | 🟢 442 | 1.6k | <sub>&#64;pquentin · 191</sub> |
 | 43 | 🇬🇦 [Gabon](./gabon.md) | 🟢 362 | 1.4k | <sub>&#64;yvan-ngoahitsi · 126</sub> |
 | 44 | 🇱🇸 [Lesotho](./lesotho.md) | 🟢 567 | 1.4k | <sub>&#64;KamoheloKoali · 256</sub> |

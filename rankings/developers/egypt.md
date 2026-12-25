@@ -514,22 +514,22 @@
 </tr>
 <tr>
 <td align="right">71</td>
-<td><a href="https://github.com/moelzanaty3"><img src="https://avatars.githubusercontent.com/u/16934778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moelzanaty3"><b>Mohammed Elzanaty</b></a><br><sub>&#64;moelzanaty3</sub></td>
-<td align="right"><b>450</b></td>
-<td align="right">131</td>
-<td><sub>Cairo, Egypt</sub></td>
-</tr>
-<tr>
-<td align="right">72</td>
 <td><a href="https://github.com/amaelftah"><img src="https://avatars.githubusercontent.com/u/17250137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/amaelftah"><b>Ahmed Mohamed Abd El Ftah</b></a><br><sub>&#64;amaelftah</sub></td>
 <td align="right"><b>450</b></td>
 <td align="right">75</td>
 <td><sub>Alexandria , Egypt</sub></td>
 </tr>
 <tr>
+<td align="right">72</td>
+<td><a href="https://github.com/moelzanaty3"><img src="https://avatars.githubusercontent.com/u/16934778?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/moelzanaty3"><b>Mohammed Elzanaty</b></a><br><sub>&#64;moelzanaty3</sub></td>
+<td align="right"><b>449</b></td>
+<td align="right">131</td>
+<td><sub>Cairo, Egypt</sub></td>
+</tr>
+<tr>
 <td align="right">73</td>
 <td><a href="https://github.com/MahmoudReda11"><img src="https://avatars.githubusercontent.com/u/115508120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MahmoudReda11"><b>Mahmoud Reda</b></a><br><sub>&#64;MahmoudReda11</sub></td>
-<td align="right"><b>441</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">46</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -557,21 +557,21 @@
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/karzocode"><img src="https://avatars.githubusercontent.com/u/229534384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/karzocode"><b>Kariem Tamer</b></a><br><sub>&#64;karzocode</sub></td>
-<td align="right"><b>429</b></td>
+<td align="right"><b>431</b></td>
 <td align="right">7</td>
 <td><sub>Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/AhmedYaser-Mt"><img src="https://avatars.githubusercontent.com/u/213768356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AhmedYaser-Mt"><b>Ahmed Yaser Metwalli</b></a><br><sub>&#64;AhmedYaser-Mt</sub></td>
-<td align="right"><b>423</b></td>
+<td align="right"><b>424</b></td>
 <td align="right">50</td>
 <td><sub>Al Isma&#39;iliyah, Egypt</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/Mo7ammedd"><img src="https://avatars.githubusercontent.com/u/128194288?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mo7ammedd"><b>Mohammed Mostafa</b></a><br><sub>&#64;Mo7ammedd</sub></td>
-<td align="right"><b>421</b></td>
+<td align="right"><b>423</b></td>
 <td align="right">70</td>
 <td><sub>Egypt</sub></td>
 </tr>
@@ -584,17 +584,17 @@
 </tr>
 <tr>
 <td align="right">81</td>
+<td><a href="https://github.com/YANDERE3"><img src="https://avatars.githubusercontent.com/u/192837906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YANDERE3"><b>𝚻𝚨𝚼𝚶 𝚝𝚡 ㅤ ₊ ֹ</b></a><br><sub>&#64;YANDERE3</sub></td>
+<td align="right"><b>418</b></td>
+<td align="right">2</td>
+<td><sub>Cairo</sub></td>
+</tr>
+<tr>
+<td align="right">82</td>
 <td><a href="https://github.com/Muhammad-Magdi"><img src="https://avatars.githubusercontent.com/u/22976625?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Muhammad-Magdi"><b>Muhammad Magdi</b></a><br><sub>&#64;Muhammad-Magdi</sub></td>
 <td align="right"><b>417</b></td>
 <td align="right">27</td>
 <td><sub>Cairo, Egypt</sub></td>
-</tr>
-<tr>
-<td align="right">82</td>
-<td><a href="https://github.com/YANDERE3"><img src="https://avatars.githubusercontent.com/u/192837906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/YANDERE3"><b>𝚻𝚨𝚼𝚶 𝚝𝚡 ㅤ ₊ ֹ</b></a><br><sub>&#64;YANDERE3</sub></td>
-<td align="right"><b>417</b></td>
-<td align="right">2</td>
-<td><sub>Cairo</sub></td>
 </tr>
 <tr>
 <td align="right">83</td>
@@ -635,7 +635,7 @@
 <td align="right">88</td>
 <td><a href="https://github.com/m-abdelwahab"><img src="https://avatars.githubusercontent.com/u/27310414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-abdelwahab"><b>Mahmoud Abdelwahab</b></a><br><sub>&#64;m-abdelwahab</sub></td>
 <td align="right"><b>403</b></td>
-<td align="right">28</td>
+<td align="right">29</td>
 <td><sub>Cairo,Egypt</sub></td>
 </tr>
 <tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,477 attributed developers are tracked; the cutoff is 78 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 78 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

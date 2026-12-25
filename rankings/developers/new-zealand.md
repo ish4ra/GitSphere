@@ -348,7 +348,7 @@
 <td align="right">47</td>
 <td><a href="https://github.com/AmirulAndalib"><img src="https://avatars.githubusercontent.com/u/86344856?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmirulAndalib"><b>M Amirul</b></a><br><sub>&#64;AmirulAndalib</sub></td>
 <td align="right"><b>476</b></td>
-<td align="right">5,269</td>
+<td align="right">5,274</td>
 <td><sub>New Zealand</sub></td>
 </tr>
 <tr>
@@ -389,7 +389,7 @@
 <tr>
 <td align="right">53</td>
 <td><a href="https://github.com/minggo"><img src="https://avatars.githubusercontent.com/u/488203?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/minggo"><b>minggo</b></a><br><sub>&#64;minggo</sub></td>
-<td align="right"><b>447</b></td>
+<td align="right"><b>448</b></td>
 <td align="right">74</td>
 <td><sub>Auckland, New Zealand</sub></td>
 </tr>
@@ -837,8 +837,8 @@
 | 203 | [C. K. Young](https://github.com/cky) <sub>&#64;cky</sub> | **149** | 23 | <sub>Auckland</sub> |
 | 204 | [Cadence Ember](https://github.com/cloudrac3r) <sub>&#64;cloudrac3r</sub> | **148** | 116 | <sub>New Zealand</sub> |
 | 205 | [Sean Song](https://github.com/seanjsong) <sub>&#64;seanjsong</sub> | **148** | 30 | <sub>Christchurch, New Zealand</sub> |
-| 206 | [Olesia](https://github.com/olesiaMartushkanova) <sub>&#64;olesiaMartushkanova</sub> | **147** | 15 | <sub>Auckland, NZ</sub> |
-| 207 | [Igor Costa](https://github.com/igorcosta) <sub>&#64;igorcosta</sub> | **146** | 364 | <sub>New Zealand</sub> |
+| 206 | [Igor Costa](https://github.com/igorcosta) <sub>&#64;igorcosta</sub> | **147** | 364 | <sub>New Zealand</sub> |
+| 207 | [Olesia](https://github.com/olesiaMartushkanova) <sub>&#64;olesiaMartushkanova</sub> | **147** | 15 | <sub>Auckland, NZ</sub> |
 | 208 | [Craig Ringer](https://github.com/ringerc) <sub>&#64;ringerc</sub> | **146** | 126 | <sub>Wellington, New Zealand</sub> |
 | 209 | [Rob Bygrave](https://github.com/rbygrave) <sub>&#64;rbygrave</sub> | **146** | 48 | <sub>Aotearoa New Zealand</sub> |
 | 210 | [Sean Cassiere](https://github.com/SeanCassiere) <sub>&#64;SeanCassiere</sub> | **146** | 40 | <sub>Wellington, New Zealand</sub> |
@@ -1038,11 +1038,11 @@
 | 396 | [Rowan Savage](https://github.com/ro-savage) <sub>&#64;ro-savage</sub> | **82** | 124 | <sub>New Zealand</sub> |
 | 397 | [Patrick van der Velde](https://github.com/pvandervelde) <sub>&#64;pvandervelde</sub> | **82** | 97 | <sub>New Zealand</sub> |
 | 398 | [Finnian Anderson](https://github.com/developius) <sub>&#64;developius</sub> | **82** | 79 | <sub>New Zealand</sub> |
-| 399 | [Richard Westenra](https://github.com/richardwestenra) <sub>&#64;richardwestenra</sub> | **82** | 77 | <sub>New Zealand</sub> |
-| 400 | [Piotr Zurek](https://github.com/pzurek) <sub>&#64;pzurek</sub> | **82** | 66 | <sub>Auckland, New Zealand</sub> |
-| 401 | [Rika](https://github.com/akibarika) <sub>&#64;akibarika</sub> | **82** | 51 | <sub>AKL, New Zealand</sub> |
-| 402 | [Connor](https://github.com/vectrixdevelops) <sub>&#64;vectrixdevelops</sub> | **82** | 17 | <sub>New Zealand</sub> |
-| 403 | [Xin Zhang](https://github.com/ZhangXinNan) <sub>&#64;ZhangXinNan</sub> | **81** | 481 | <sub>Hamilton, New Zealand</sub> |
+| 399 | [Piotr Zurek](https://github.com/pzurek) <sub>&#64;pzurek</sub> | **82** | 66 | <sub>Auckland, New Zealand</sub> |
+| 400 | [Rika](https://github.com/akibarika) <sub>&#64;akibarika</sub> | **82** | 51 | <sub>AKL, New Zealand</sub> |
+| 401 | [Connor](https://github.com/vectrixdevelops) <sub>&#64;vectrixdevelops</sub> | **82** | 17 | <sub>New Zealand</sub> |
+| 402 | [Xin Zhang](https://github.com/ZhangXinNan) <sub>&#64;ZhangXinNan</sub> | **81** | 481 | <sub>Hamilton, New Zealand</sub> |
+| 403 | [Richard Westenra](https://github.com/richardwestenra) <sub>&#64;richardwestenra</sub> | **81** | 77 | <sub>New Zealand</sub> |
 | 404 | [Ethan](https://github.com/Skelmis) <sub>&#64;Skelmis</sub> | **81** | 68 | <sub>New Zealand</sub> |
 | 405 | [Neon22](https://github.com/Neon22) <sub>&#64;Neon22</sub> | **81** | 62 | <sub>New Zealand</sub> |
 | 406 | [Adam Reis](https://github.com/adamreisnz) <sub>&#64;adamreisnz</sub> | **81** | 16 | <sub>Tauranga, New Zealand</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,356 attributed developers are tracked; the cutoff is 33 followers.
+- Organizations are excluded. 2,347 attributed developers are tracked; the cutoff is 33 followers.
 - **Location discovery:** term 0 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

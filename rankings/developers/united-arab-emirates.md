@@ -305,7 +305,7 @@
 <tr>
 <td align="right">41</td>
 <td><a href="https://github.com/Mubashir12392"><img src="https://avatars.githubusercontent.com/u/120396334?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mubashir12392"><b>Muhammad Mubashir</b></a><br><sub>&#64;Mubashir12392</sub></td>
-<td align="right"><b>499</b></td>
+<td align="right"><b>500</b></td>
 <td align="right">25</td>
 <td><sub>Abu Dhabi, Abu Dhabi Emirate, United Arab Emira…</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/christyjacob4"><img src="https://avatars.githubusercontent.com/u/20852629?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/christyjacob4"><b>Christy Jacob</b></a><br><sub>&#64;christyjacob4</sub></td>
-<td align="right"><b>473</b></td>
+<td align="right"><b>472</b></td>
 <td align="right">35</td>
 <td><sub>Abu Dhabi</sub></td>
 </tr>
@@ -361,7 +361,7 @@
 <tr>
 <td align="right">49</td>
 <td><a href="https://github.com/morethanwords"><img src="https://avatars.githubusercontent.com/u/25210241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/morethanwords"><b>Eduard Kuzmenko</b></a><br><sub>&#64;morethanwords</sub></td>
-<td align="right"><b>428</b></td>
+<td align="right"><b>429</b></td>
 <td align="right">13</td>
 <td><sub>Dubai</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/FrayxRulez"><img src="https://avatars.githubusercontent.com/u/8152849?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrayxRulez"><b>Fela</b></a><br><sub>&#64;FrayxRulez</sub></td>
-<td align="right"><b>406</b></td>
+<td align="right"><b>407</b></td>
 <td align="right">33</td>
 <td><sub>Dubai, United Arab Emirates</sub></td>
 </tr>
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,052 attributed developers are tracked; the cutoff is 16 followers.
+- Organizations are excluded. 2,057 attributed developers are tracked; the cutoff is 16 followers.
 - **Location discovery:** term 0 of 98 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

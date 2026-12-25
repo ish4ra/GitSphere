@@ -782,8 +782,8 @@
 | 148 | [Kirill Zyusko](https://github.com/kirillzyusko) <sub>&#64;kirillzyusko</sub> | **460** | 44 | <sub>Poland, Warsaw</sub> |
 | 149 | [JuliuszB12](https://github.com/JuliuszB12) <sub>&#64;JuliuszB12</sub> | **458** | 37 | <sub>Warsaw, Poland</sub> |
 | 150 | [Marek Gagolewski](https://github.com/gagolews) <sub>&#64;gagolews</sub> | **454** | 44 | <sub>Warsaw, Poland</sub> |
-| 151 | [Tomasz Zawadzki](https://github.com/tomekzaw) <sub>&#64;tomekzaw</sub> | **453** | 87 | <sub>Kraków, Poland</sub> |
-| 152 | [Kamil Kucharski](https://github.com/kamil-kucharski) <sub>&#64;kamil-kucharski</sub> | **452** | 9 | <sub>Poland, Wrocław</sub> |
+| 151 | [Kamil Kucharski](https://github.com/kamil-kucharski) <sub>&#64;kamil-kucharski</sub> | **454** | 9 | <sub>Poland, Wrocław</sub> |
+| 152 | [Tomasz Zawadzki](https://github.com/tomekzaw) <sub>&#64;tomekzaw</sub> | **453** | 87 | <sub>Kraków, Poland</sub> |
 | 153 | [Jakub Andrzejewski](https://github.com/Baroshem) <sub>&#64;Baroshem</sub> | **449** | 57 | <sub>Wrocław</sub> |
 | 154 | [Przemysław Kłys](https://github.com/PrzemyslawKlys) <sub>&#64;PrzemyslawKlys</sub> | **448** | 25 | <sub>Poland, Mikolow</sub> |
 | 155 | [spatulatom](https://github.com/spatulatom) <sub>&#64;spatulatom</sub> | **444** | 39 | <sub>Warsaw, Poland</sub> |
@@ -800,8 +800,8 @@
 | 166 | [Paweł Jędrzejewski](https://github.com/pjedrzejewski) <sub>&#64;pjedrzejewski</sub> | **430** | 36 | <sub>Łódź, Poland</sub> |
 | 167 | [Jakub Nabrdalik](https://github.com/jakubnabrdalik) <sub>&#64;jakubnabrdalik</sub> | **430** | 33 | <sub>Warsaw</sub> |
 | 168 | [Bartosz](https://github.com/badamczewski) <sub>&#64;badamczewski</sub> | **429** | 34 | <sub>Poland</sub> |
-| 169 | [Ola Kaznowska](https://github.com/Ola-Kaznowska) <sub>&#64;Ola-Kaznowska</sub> | **427** | 123 | <sub>Poland</sub> |
-| 170 | [Artur Rok](https://github.com/rokartur) <sub>&#64;rokartur</sub> | **425** | 64 | <sub>Katowice, Poland</sub> |
+| 169 | [Ola Kaznowska](https://github.com/Ola-Kaznowska) <sub>&#64;Ola-Kaznowska</sub> | **428** | 123 | <sub>Poland</sub> |
+| 170 | [Artur Rok](https://github.com/rokartur) <sub>&#64;rokartur</sub> | **428** | 64 | <sub>Katowice, Poland</sub> |
 | 171 | [Bartłomiej Filipek](https://github.com/fenbf) <sub>&#64;fenbf</sub> | **425** | 51 | <sub>Poland</sub> |
 | 172 | [Kamil Trzciński](https://github.com/ayufan) <sub>&#64;ayufan</sub> | **424** | 47 | <sub>Warsaw, Poland</sub> |
 | 173 | [Michał Miszczyszyn](https://github.com/typeofweb) <sub>&#64;typeofweb</sub> | **423** | 217 | <sub>Gdańsk, Poland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 91 followers.
+- Organizations are excluded. 2,487 attributed developers are tracked; the cutoff is 91 followers.
 - **Location discovery:** term 0 of 170 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

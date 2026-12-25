@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 887</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 893</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1334,11 +1334,11 @@
 | 684 | [🪷𖡻𝐤͟𝐞͛𝐢𔘓ᵎ](https://github.com/keity-mo) <sub>&#64;keity-mo</sub> | **4** | 4 | <sub>Nicaragua</sub> |
 | 685 | [Jose Leonidas Carcamo](https://github.com/leonidasnic) <sub>&#64;leonidasnic</sub> | **4** | 4 | <sub>nicaragua</sub> |
 | 686 | [missael](https://github.com/missaeljjj) <sub>&#64;missaeljjj</sub> | **4** | 4 | <sub>NICARAGUA</sub> |
-| 687 | [Victor Lopez](https://github.com/victorlpz3293) <sub>&#64;victorlpz3293</sub> | **4** | 4 | <sub>Nicaragua</sub> |
-| 688 | [Ezequiel Urbina](https://github.com/EzequielUrbina) <sub>&#64;EzequielUrbina</sub> | **4** | 3 | <sub>Managua, Nicaragua</sub> |
-| 689 | [Luz Argentina Espinoza Valdez](https://github.com/luzespinoza2004) <sub>&#64;luzespinoza2004</sub> | **4** | 3 | <sub>Nicaragua</sub> |
-| 690 | [Jose Luis Campos](https://github.com/NSteinss) <sub>&#64;NSteinss</sub> | **4** | 3 | <sub>Nicaragua</sub> |
-| 691 | [Jerson Martínez](https://github.com/SideMasterGM) <sub>&#64;SideMasterGM</sub> | **4** | 3 | <sub>Managua, Nicaragua</sub> |
+| 687 | [Ezequiel Urbina](https://github.com/EzequielUrbina) <sub>&#64;EzequielUrbina</sub> | **4** | 3 | <sub>Managua, Nicaragua</sub> |
+| 688 | [Luz Argentina Espinoza Valdez](https://github.com/luzespinoza2004) <sub>&#64;luzespinoza2004</sub> | **4** | 3 | <sub>Nicaragua</sub> |
+| 689 | [Jose Luis Campos](https://github.com/NSteinss) <sub>&#64;NSteinss</sub> | **4** | 3 | <sub>Nicaragua</sub> |
+| 690 | [Jerson Martínez](https://github.com/SideMasterGM) <sub>&#64;SideMasterGM</sub> | **4** | 3 | <sub>Managua, Nicaragua</sub> |
+| 691 | [Victor Lopez](https://github.com/victorlpz3293) <sub>&#64;victorlpz3293</sub> | **4** | 3 | <sub>Nicaragua</sub> |
 | 692 | [Sir.Darvo](https://github.com/Aquaxetin3) <sub>&#64;Aquaxetin3</sub> | **4** | 2 | <sub>Nicaragua</sub> |
 | 693 | [Eddynson Vega](https://github.com/eddynsonvega) <sub>&#64;eddynsonvega</sub> | **4** | 2 | <sub>Nicaragua</sub> |
 | 694 | [Jorge Velásquez](https://github.com/georgevelazquez616) <sub>&#64;georgevelazquez616</sub> | **4** | 2 | <sub>Nicaragua</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,570 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,561 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

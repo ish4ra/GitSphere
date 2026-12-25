@@ -1055,7 +1055,7 @@
 | 413 | [Steadroy](https://github.com/Steadroy) <sub>&#64;Steadroy</sub> | **2** | 216 | <sub>Jamaica</sub> |
 | 414 | [Courtney Walker](https://github.com/ccwalkerjm) <sub>&#64;ccwalkerjm</sub> | **2** | 152 | <sub>Jamaica</sub> |
 | 415 | [CentrySoft](https://github.com/CentryPlan) <sub>&#64;CentryPlan</sub> | **2** | 103 | <sub>Jamaica</sub> |
-| 416 | [Addis](https://github.com/Eccentric-jamaican) <sub>&#64;Eccentric-jamaican</sub> | **2** | 91 | <sub>Kingston Jamaica</sub> |
+| 416 | [Addis](https://github.com/Eccentric-jamaican) <sub>&#64;Eccentric-jamaican</sub> | **2** | 92 | <sub>Kingston Jamaica</sub> |
 | 417 | [Kieran Jaggernauth](https://github.com/Kieranator5050) <sub>&#64;Kieranator5050</sub> | **2** | 38 | <sub>Kingston, Jamaica</sub> |
 | 418 | [Tahj Gordon](https://github.com/Tajato) <sub>&#64;Tajato</sub> | **2** | 37 | <sub>Jamaica</sub> |
 | 419 | [Chika Ibeneme](https://github.com/chikaibeneme) <sub>&#64;chikaibeneme</sub> | **2** | 35 | <sub>Jamaica</sub> |

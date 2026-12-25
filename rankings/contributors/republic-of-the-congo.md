@@ -1122,14 +1122,14 @@
 | 278 | [Arnold KAJIBWAMI](https://github.com/arnoldkajibwami) <sub>&#64;arnoldkajibwami</sub> | **13** | 10 | 0 | 0 | 0 |
 | 279 | [Grace Aoci](https://github.com/aociepili) <sub>&#64;aociepili</sub> | **13** | 9 | 0 | 0 | 0 |
 | 280 | [Aristide Ngoma](https://github.com/Fischer9624) <sub>&#64;Fischer9624</sub> | **13** | 9 | 0 | 0 | 0 |
-| 281 | [Salemond Rodel Bakouma](https://github.com/salemonrodelbakouma-commits) <sub>&#64;salemonrodelbakouma-commits</sub> | **13** | 9 | 0 | 0 | 0 |
-| 282 | [Arsene Maloba](https://github.com/Setpars) <sub>&#64;Setpars</sub> | **13** | 8 | 1 | 0 | 0 |
-| 283 | [chanaapp](https://github.com/schanazemmanuelbondo-arch) <sub>&#64;schanazemmanuelbondo-arch</sub> | **13** | 7 | 0 | 0 | 0 |
-| 284 | [jack l&#39;éventreur](https://github.com/skinuchiwa-star) <sub>&#64;skinuchiwa-star</sub> | **13** | 5 | 1 | 0 | 0 |
-| 285 | [Richard Sumuni](https://github.com/RichardSUMUNI) <sub>&#64;RichardSUMUNI</sub> | **12** | 11 | 0 | 0 | 0 |
-| 286 | [Dieuveil Mikengue](https://github.com/dieuveilmikengue) <sub>&#64;dieuveilmikengue</sub> | **12** | 10 | 0 | 0 | 0 |
-| 287 | [BM VXS](https://github.com/bryan-vxs) <sub>&#64;bryan-vxs</sub> | **12** | 10 | 0 | 0 | 0 |
-| 288 | [dany chibululanda](https://github.com/danychibox) <sub>&#64;danychibox</sub> | **12** | 9 | 0 | 0 | 0 |
+| 281 | [Arsene Maloba](https://github.com/Setpars) <sub>&#64;Setpars</sub> | **13** | 8 | 1 | 0 | 0 |
+| 282 | [chanaapp](https://github.com/schanazemmanuelbondo-arch) <sub>&#64;schanazemmanuelbondo-arch</sub> | **13** | 7 | 0 | 0 | 0 |
+| 283 | [jack l&#39;éventreur](https://github.com/skinuchiwa-star) <sub>&#64;skinuchiwa-star</sub> | **13** | 5 | 1 | 0 | 0 |
+| 284 | [Richard Sumuni](https://github.com/RichardSUMUNI) <sub>&#64;RichardSUMUNI</sub> | **12** | 11 | 0 | 0 | 0 |
+| 285 | [Dieuveil Mikengue](https://github.com/dieuveilmikengue) <sub>&#64;dieuveilmikengue</sub> | **12** | 10 | 0 | 0 | 0 |
+| 286 | [BM VXS](https://github.com/bryan-vxs) <sub>&#64;bryan-vxs</sub> | **12** | 10 | 0 | 0 | 0 |
+| 287 | [dany chibululanda](https://github.com/danychibox) <sub>&#64;danychibox</sub> | **12** | 9 | 0 | 0 | 0 |
+| 288 | [Salemond Rodel Bakouma](https://github.com/salemonrodelbakouma-commits) <sub>&#64;salemonrodelbakouma-commits</sub> | **12** | 9 | 0 | 0 | 0 |
 | 289 | [Réel Rodelvi BAKISSI](https://github.com/bakissireel-source) <sub>&#64;bakissireel-source</sub> | **12** | 8 | 1 | 0 | 0 |
 | 290 | [MESSI MBOLA](https://github.com/messimbola54-collab) <sub>&#64;messimbola54-collab</sub> | **12** | 7 | 0 | 0 | 0 |
 | 291 | [PRAKASH BISHT](https://github.com/prakashbisht1641993-byte) <sub>&#64;prakashbisht1641993-byte</sub> | **12** | 3 | 0 | 0 | 0 |

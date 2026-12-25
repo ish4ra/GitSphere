@@ -221,7 +221,7 @@
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/isarojdahal"><img src="https://avatars.githubusercontent.com/u/30316193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/isarojdahal"><b>Saroj Dahal</b></a><br><sub>&#64;isarojdahal</sub></td>
-<td align="right"><b>477</b></td>
+<td align="right"><b>478</b></td>
 <td align="right">80</td>
 <td><sub>Lokanthali, Bhaktapur</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,454 attributed developers are tracked; the cutoff is 32 followers.
+- Organizations are excluded. 2,445 attributed developers are tracked; the cutoff is 32 followers.
 - **Location discovery:** term 0 of 69 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -199,24 +199,24 @@
 </tr>
 <tr>
 <td align="right">26</td>
+<td><a href="https://github.com/Sivnerof"><img src="https://avatars.githubusercontent.com/u/86132210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sivnerof"><b>Sivnerof</b></a><br><sub>&#64;Sivnerof</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">34</td>
+<td><sub>Antarctica</sub></td>
+</tr>
+<tr>
+<td align="right">27</td>
 <td><a href="https://github.com/SSE4"><img src="https://avatars.githubusercontent.com/u/870236?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SSE4"><b>SSE4</b></a><br><sub>&#64;SSE4</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">128</td>
 <td><sub>Antarctica</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/lyricwulf"><img src="https://avatars.githubusercontent.com/u/5668217?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lyricwulf"><b>LyricWulf</b></a><br><sub>&#64;lyricwulf</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">42</td>
 <td><sub>Ecopoint, Antarctica</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/Sivnerof"><img src="https://avatars.githubusercontent.com/u/86132210?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sivnerof"><b>Sivnerof</b></a><br><sub>&#64;Sivnerof</sub></td>
-<td align="right"><b>61</b></td>
-<td align="right">34</td>
-<td><sub>Antarctica</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>

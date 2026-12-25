@@ -785,7 +785,7 @@
 | 151 | [Daniel Herinomenjanahary](https://github.com/voromahery) <sub>&#64;voromahery</sub> | **31** | 54 | <sub>Mahanoro</sub> |
 | 152 | [candriam](https://github.com/c-andriam) <sub>&#64;c-andriam</sub> | **31** | 52 | <sub>Antananarivo</sub> |
 | 153 | [Tahiry Randriamiarintsoa](https://github.com/tahiry-dev) <sub>&#64;tahiry-dev</sub> | **31** | 41 | <sub>Antananarivo, Madagascar</sub> |
-| 154 | [stephano](https://github.com/tglRazaf) <sub>&#64;tglRazaf</sub> | **31** | 25 | <sub>Madagascar</sub> |
+| 154 | [stephano](https://github.com/tglRazaf) <sub>&#64;tglRazaf</sub> | **31** | 26 | <sub>Madagascar</sub> |
 | 155 | [Dimbinirina Tefiniaina](https://github.com/dimbi23) <sub>&#64;dimbi23</sub> | **31** | 11 | <sub>Antananarivo</sub> |
 | 156 | [Abdoul Wahhaab ISMAEL](https://github.com/Abdoul-sudo) <sub>&#64;Abdoul-sudo</sub> | **31** | 6 | <sub>Madagascar</sub> |
 | 157 | [ToNy RANDRIAMANANTSOA](https://github.com/ToNyRANDRIAMANANTSOA) <sub>&#64;ToNyRANDRIAMANANTSOA</sub> | **30** | 117 | <sub>Madagascar</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,092 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,083 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 70 of 174 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -388,17 +388,17 @@
 </tr>
 <tr>
 <td align="right">53</td>
+<td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/opencode-shannon-plugin"><b>vichhka-git/opencode-shannon-plugin</b></a><br><sub>AI Penetration Testing Plugin for OpenCode — Autonomous pentesting with 600+ Kali Linux tools, Playwright browser autom…</sub></td>
+<td align="right"><b>70</b></td>
+<td align="right">11</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">54</td>
 <td><img src="https://github.com/ggonnella.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ggonnella/gfapy"><b>ggonnella/gfapy</b></a><br><sub>Gfapy: a flexible and extensible software library for handling sequence graphs in Python</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">8</td>
 <td>Python</td>
-</tr>
-<tr>
-<td align="right">54</td>
-<td><img src="https://github.com/vichhka-git.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/vichhka-git/opencode-shannon-plugin"><b>vichhka-git/opencode-shannon-plugin</b></a><br><sub>AI Penetration Testing Plugin for OpenCode — Autonomous pentesting with 600+ Kali Linux tools, Playwright browser autom…</sub></td>
-<td align="right"><b>69</b></td>
-<td align="right">11</td>
-<td>TypeScript</td>
 </tr>
 <tr>
 <td align="right">55</td>

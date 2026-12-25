@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 968</sub></a> |
+| <a href="../luxembourg.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/luxembourg.md">🔥<br><sub>Contributors</sub><br><sub>🟡 971</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -40,20 +40,20 @@
 <td align="right">🥉</td>
 <td><a href="https://github.com/b-rodrigues"><img src="https://avatars.githubusercontent.com/u/2998834?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/b-rodrigues"><b>Bruno Rodrigues</b></a><br><sub>&#64;b-rodrigues</sub></td>
 <td align="right"><b>470</b></td>
-<td align="right">225</td>
+<td align="right">226</td>
 <td><sub>Luxembourg-City, Luxembourg</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/righettod"><img src="https://avatars.githubusercontent.com/u/1573775?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/righettod"><b>Dominique RIGHETTO</b></a><br><sub>&#64;righettod</sub></td>
-<td align="right"><b>409</b></td>
+<td align="right"><b>410</b></td>
 <td align="right">66</td>
 <td><sub>Luxemburg</sub></td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/zit0cod3z"><img src="https://avatars.githubusercontent.com/u/169397314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/zit0cod3z"><b>Kizito Daka</b></a><br><sub>&#64;zit0cod3z</sub></td>
-<td align="right"><b>400</b></td>
+<td align="right"><b>401</b></td>
 <td align="right">11</td>
 <td><sub>Luxembourg</sub></td>
 </tr>
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,824 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,815 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 75 of 144 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

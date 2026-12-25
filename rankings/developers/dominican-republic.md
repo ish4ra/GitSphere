@@ -750,12 +750,12 @@
 | 116 | [Denys Almaral](https://github.com/piXelicidio) <sub>&#64;piXelicidio</sub> | **47** | 11 | <sub>Dominican Republic</sub> |
 | 117 | [Emmanuel Ramírez Fricá](https://github.com/emmanuelrf) <sub>&#64;emmanuelrf</sub> | **47** | 2 | <sub>Puerto Plata, Dominican Republic</sub> |
 | 118 | [Denis Lafontant](https://github.com/icebox827) <sub>&#64;icebox827</sub> | **46** | 119 | <sub>Santiago de los Caballeros, Dom…</sub> |
-| 119 | [Leonel A. Santiago Báez](https://github.com/LeonelSantiago) <sub>&#64;LeonelSantiago</sub> | **46** | 17 | <sub>Dominican Republic</sub> |
-| 120 | [BEcraft](https://github.com/BEcraft) <sub>&#64;BEcraft</sub> | **46** | 7 | <sub>Dominican Republic</sub> |
-| 121 | [Irving A.J. Rivas Z.](https://github.com/iajrz) <sub>&#64;iajrz</sub> | **46** | 5 | <sub>Dominican Republic</sub> |
-| 122 | [Leonardo E. Dominguez](https://github.com/focux) <sub>&#64;focux</sub> | **45** | 58 | <sub>Dominican Republic</sub> |
-| 123 | [Darlin Ruben Nina C.](https://github.com/Ruben890) <sub>&#64;Ruben890</sub> | **45** | 37 | <sub>República Dominicana, San Crist…</sub> |
-| 124 | [Junior Felix](https://github.com/juniorfelixgb) <sub>&#64;juniorfelixgb</sub> | **45** | 28 | <sub>Distrito Nacional, Republica Do…</sub> |
+| 119 | [BEcraft](https://github.com/BEcraft) <sub>&#64;BEcraft</sub> | **46** | 7 | <sub>Dominican Republic</sub> |
+| 120 | [Irving A.J. Rivas Z.](https://github.com/iajrz) <sub>&#64;iajrz</sub> | **46** | 5 | <sub>Dominican Republic</sub> |
+| 121 | [Leonardo E. Dominguez](https://github.com/focux) <sub>&#64;focux</sub> | **45** | 58 | <sub>Dominican Republic</sub> |
+| 122 | [Darlin Ruben Nina C.](https://github.com/Ruben890) <sub>&#64;Ruben890</sub> | **45** | 37 | <sub>República Dominicana, San Crist…</sub> |
+| 123 | [Junior Felix](https://github.com/juniorfelixgb) <sub>&#64;juniorfelixgb</sub> | **45** | 28 | <sub>Distrito Nacional, Republica Do…</sub> |
+| 124 | [Leonel A. Santiago Báez](https://github.com/LeonelSantiago) <sub>&#64;LeonelSantiago</sub> | **45** | 17 | <sub>Dominican Republic</sub> |
 | 125 | [git-ittechca-com](https://github.com/dev-ittechca-com) <sub>&#64;dev-ittechca-com</sub> | **44** | 544 | <sub>Dominican Republic</sub> |
 | 126 | [Luis J. Santana](https://github.com/LuisJosueSantanaPerez) <sub>&#64;LuisJosueSantanaPerez</sub> | **44** | 119 | <sub>Dominican Republic</sub> |
 | 127 | [Alberto J. Estrella](https://github.com/aflorenzan) <sub>&#64;aflorenzan</sub> | **44** | 17 | <sub>Dominican Republic</sub> |
@@ -1685,8 +1685,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,087 attributed developers are tracked; the cutoff is 7 followers.
-- **Location discovery:** term 64 of 134 in round 1.
+- Organizations are excluded. 2,081 attributed developers are tracked; the cutoff is 7 followers.
+- **Location discovery:** term 67 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

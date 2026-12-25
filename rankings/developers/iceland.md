@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 907</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 912</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/AmysBakingShow"><img src="https://avatars.githubusercontent.com/u/194652051?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AmysBakingShow"><b>★ Amy Rose 🩷</b></a><br><sub>&#64;AmysBakingShow</sub></td>
-<td align="right"><b>405</b></td>
+<td align="right"><b>406</b></td>
 <td align="right">4</td>
 <td><sub>Usually at The STH, SMB, PKMN, FNAF, Sprunki, M…</sub></td>
 </tr>
@@ -831,9 +831,9 @@
 | 197 | [𐔌 . alice ! ୧](https://github.com/Jinxstinks010) <sub>&#64;Jinxstinks010</sub> | **52** | 1 | <sub>Gigglebutt Island...</sub> |
 | 198 | [.☘︎ ݁˖](https://github.com/lilyhug) <sub>&#64;lilyhug</sub> | **52** | 0 | <sub>Usually hyv area but sometimes…</sub> |
 | 199 | [Arnar Þór Sveinsson](https://github.com/arnarthor) <sub>&#64;arnarthor</sub> | **51** | 66 | <sub>Iceland</sub> |
-| 200 | [Davíð Halldór Lúðvíksson](https://github.com/davidhalldor) <sub>&#64;davidhalldor</sub> | **51** | 14 | <sub>Iceland</sub> |
-| 201 | [☆ SWEEP&#95;SUN !](https://github.com/invertedp3nis) <sub>&#64;invertedp3nis</sub> | **51** | 0 | <sub>SKULL ISLAND.</sub> |
-| 202 | [Kryptonian](https://github.com/zaahidali) <sub>&#64;zaahidali</sub> | **50** | 32 | <sub>Reykjavík, Iceland</sub> |
+| 200 | [☆ SWEEP&#95;SUN !](https://github.com/invertedp3nis) <sub>&#64;invertedp3nis</sub> | **51** | 0 | <sub>SKULL ISLAND.</sub> |
+| 201 | [Kryptonian](https://github.com/zaahidali) <sub>&#64;zaahidali</sub> | **50** | 32 | <sub>Reykjavík, Iceland</sub> |
+| 202 | [Davíð Halldór Lúðvíksson](https://github.com/davidhalldor) <sub>&#64;davidhalldor</sub> | **50** | 14 | <sub>Iceland</sub> |
 | 203 | [Igor Klimer](https://github.com/klimeryk) <sub>&#64;klimeryk</sub> | **50** | 11 | <sub>Reykjavík, Iceland</sub> |
 | 204 | [✧ Ｅｓｐｕｒｒ！! ✦](https://github.com/cuddlebhug) <sub>&#64;cuddlebhug</sub> | **50** | 0 | <sub>P! area Sonic Area . Party isla…</sub> |
 | 205 | [Stephkitti](https://github.com/Stephkitti) <sub>&#64;Stephkitti</sub> | **50** | 0 | <sub>˖ usually just sitting around b…</sub> |
@@ -1197,32 +1197,32 @@
 | 547 | [Helga Björg Helgadóttir](https://github.com/helgsie) <sub>&#64;helgsie</sub> | **14** | 18 | <sub>Reykjavík, Iceland</sub> |
 | 548 | [Bergur Snorrason](https://github.com/Kakalinn) <sub>&#64;Kakalinn</sub> | **14** | 16 | <sub>Iceland</sub> |
 | 549 | [Pablo Anaya](https://github.com/pjanaya) <sub>&#64;pjanaya</sub> | **14** | 15 | <sub>Iceland</sub> |
-| 550 | [Magnús Skúlason](https://github.com/maggisk) <sub>&#64;maggisk</sub> | **14** | 14 | <sub>Reykjavík, Iceland</sub> |
-| 551 | [Pétur Darri Pétursson](https://github.com/PeturDarri) <sub>&#64;PeturDarri</sub> | **14** | 13 | <sub>Reykjavik, Iceland</sub> |
-| 552 | [Herbert Snorrason](https://github.com/anarchodin) <sub>&#64;anarchodin</sub> | **14** | 12 | <sub>Iceland</sub> |
-| 553 | [Elina](https://github.com/feyola) <sub>&#64;feyola</sub> | **14** | 10 | <sub>Reykjavik, Iceland</sub> |
-| 554 | [Alexander Kluge](https://github.com/naii) <sub>&#64;naii</sub> | **14** | 10 | <sub>at the coast of Paradise Island</sub> |
-| 555 | [Isabella Nightshade](https://github.com/xBelladonna) <sub>&#64;xBelladonna</sub> | **14** | 9 | <sub>Mistake Island</sub> |
-| 556 | [Árni Einarsson](https://github.com/dwg) <sub>&#64;dwg</sub> | **14** | 8 | <sub>Iceland</sub> |
-| 557 | [iZboxo](https://github.com/iZboxo) <sub>&#64;iZboxo</sub> | **14** | 7 | <sub>Garlic Island</sub> |
-| 558 | [Zach Marano](https://github.com/zmarano) <sub>&#64;zmarano</sub> | **14** | 7 | <sub>Whidbey Island, WA</sub> |
-| 559 | [Dawn Lambeth](https://github.com/dawn-stripe) <sub>&#64;dawn-stripe</sub> | **14** | 3 | <sub>Iceland</sub> |
-| 560 | [Linthour 𓆝 𓆟 𓆞 ⤷ ゛21 ˎˊ˗](https://github.com/CoryVincentGutZ) <sub>&#64;CoryVincentGutZ</sub> | **14** | 1 | <sub>Random Spots // + Or at Island!…</sub> |
-| 561 | [professor burnets beloved !!](https://github.com/professorburnetslove) <sub>&#64;professorburnetslove</sub> | **14** | 1 | <sub>pen island (no spaces, all caps)</sub> |
-| 562 | [badboyhalo !!](https://github.com/bqdhalo) <sub>&#64;bqdhalo</sub> | **14** | 0 | <sub>quesadilla Island</sub> |
-| 563 | [°˖꒰১ blue -ྀི♥︎-ྀི cobalt⠀ິ໒꒱‧₊˚](https://github.com/desperategaze) <sub>&#64;desperategaze</sub> | **14** | 0 | <sub>safe server #1: party island, b…</sub> |
-| 564 | [elli ! ✮⋆˙](https://github.com/starlliot) <sub>&#64;starlliot</sub> | **14** | 0 | <sub>island / rarely outside bakery</sub> |
-| 565 | [Skafti Sveinsson](https://github.com/skaftisveins) <sub>&#64;skaftisveins</sub> | **13** | 85 | <sub>Iceland</sub> |
-| 566 | [Darren Schmidt](https://github.com/pragmatech) <sub>&#64;pragmatech</sub> | **13** | 62 | <sub>Hawai&#39;i Island</sub> |
-| 567 | [TheGeneralist](https://github.com/thegeneralist01) <sub>&#64;thegeneralist01</sub> | **13** | 52 | <sub>alcatraz island</sub> |
-| 568 | [hydroflame](https://github.com/hydroflame521) <sub>&#64;hydroflame521</sub> | **13** | 42 | <sub>Dildo Island</sub> |
-| 569 | [Monkele Kongpi](https://github.com/michelecoppi) <sub>&#64;michelecoppi</sub> | **13** | 41 | <sub>Cocos Island</sub> |
-| 570 | [Bandit](https://github.com/woo200) <sub>&#64;woo200</sub> | **13** | 37 | <sub>Kópavogur, Iceland</sub> |
-| 571 | [Sölvi Rögnvaldsson](https://github.com/sor16) <sub>&#64;sor16</sub> | **13** | 32 | <sub>Reykjavik, Iceland</sub> |
-| 572 | [cylorun](https://github.com/cylorun) <sub>&#64;cylorun</sub> | **13** | 24 | <sub>Reykjavík, Iceland</sub> |
-| 573 | [Riccardo Pagnozzi](https://github.com/ReturnRei) <sub>&#64;ReturnRei</sub> | **13** | 20 | <sub>Null Island</sub> |
-| 574 | [Eric Gross](https://github.com/ericgross) <sub>&#64;ericgross</sub> | **13** | 17 | <sub>Whidbey Island, WA</sub> |
-| 575 | [Stigull](https://github.com/stigull) <sub>&#64;stigull</sub> | **13** | 17 | <sub>Reykjavík, Iceland</sub> |
+| 550 | [Pétur Darri Pétursson](https://github.com/PeturDarri) <sub>&#64;PeturDarri</sub> | **14** | 13 | <sub>Reykjavik, Iceland</sub> |
+| 551 | [Herbert Snorrason](https://github.com/anarchodin) <sub>&#64;anarchodin</sub> | **14** | 12 | <sub>Iceland</sub> |
+| 552 | [Elina](https://github.com/feyola) <sub>&#64;feyola</sub> | **14** | 10 | <sub>Reykjavik, Iceland</sub> |
+| 553 | [Alexander Kluge](https://github.com/naii) <sub>&#64;naii</sub> | **14** | 10 | <sub>at the coast of Paradise Island</sub> |
+| 554 | [Isabella Nightshade](https://github.com/xBelladonna) <sub>&#64;xBelladonna</sub> | **14** | 9 | <sub>Mistake Island</sub> |
+| 555 | [Árni Einarsson](https://github.com/dwg) <sub>&#64;dwg</sub> | **14** | 8 | <sub>Iceland</sub> |
+| 556 | [iZboxo](https://github.com/iZboxo) <sub>&#64;iZboxo</sub> | **14** | 7 | <sub>Garlic Island</sub> |
+| 557 | [Zach Marano](https://github.com/zmarano) <sub>&#64;zmarano</sub> | **14** | 7 | <sub>Whidbey Island, WA</sub> |
+| 558 | [Dawn Lambeth](https://github.com/dawn-stripe) <sub>&#64;dawn-stripe</sub> | **14** | 3 | <sub>Iceland</sub> |
+| 559 | [Linthour 𓆝 𓆟 𓆞 ⤷ ゛21 ˎˊ˗](https://github.com/CoryVincentGutZ) <sub>&#64;CoryVincentGutZ</sub> | **14** | 1 | <sub>Random Spots // + Or at Island!…</sub> |
+| 560 | [professor burnets beloved !!](https://github.com/professorburnetslove) <sub>&#64;professorburnetslove</sub> | **14** | 1 | <sub>pen island (no spaces, all caps)</sub> |
+| 561 | [badboyhalo !!](https://github.com/bqdhalo) <sub>&#64;bqdhalo</sub> | **14** | 0 | <sub>quesadilla Island</sub> |
+| 562 | [°˖꒰১ blue -ྀི♥︎-ྀི cobalt⠀ິ໒꒱‧₊˚](https://github.com/desperategaze) <sub>&#64;desperategaze</sub> | **14** | 0 | <sub>safe server #1: party island, b…</sub> |
+| 563 | [elli ! ✮⋆˙](https://github.com/starlliot) <sub>&#64;starlliot</sub> | **14** | 0 | <sub>island / rarely outside bakery</sub> |
+| 564 | [Skafti Sveinsson](https://github.com/skaftisveins) <sub>&#64;skaftisveins</sub> | **13** | 85 | <sub>Iceland</sub> |
+| 565 | [Darren Schmidt](https://github.com/pragmatech) <sub>&#64;pragmatech</sub> | **13** | 62 | <sub>Hawai&#39;i Island</sub> |
+| 566 | [TheGeneralist](https://github.com/thegeneralist01) <sub>&#64;thegeneralist01</sub> | **13** | 52 | <sub>alcatraz island</sub> |
+| 567 | [hydroflame](https://github.com/hydroflame521) <sub>&#64;hydroflame521</sub> | **13** | 42 | <sub>Dildo Island</sub> |
+| 568 | [Monkele Kongpi](https://github.com/michelecoppi) <sub>&#64;michelecoppi</sub> | **13** | 41 | <sub>Cocos Island</sub> |
+| 569 | [Bandit](https://github.com/woo200) <sub>&#64;woo200</sub> | **13** | 37 | <sub>Kópavogur, Iceland</sub> |
+| 570 | [Sölvi Rögnvaldsson](https://github.com/sor16) <sub>&#64;sor16</sub> | **13** | 32 | <sub>Reykjavik, Iceland</sub> |
+| 571 | [cylorun](https://github.com/cylorun) <sub>&#64;cylorun</sub> | **13** | 24 | <sub>Reykjavík, Iceland</sub> |
+| 572 | [Riccardo Pagnozzi](https://github.com/ReturnRei) <sub>&#64;ReturnRei</sub> | **13** | 20 | <sub>Null Island</sub> |
+| 573 | [Eric Gross](https://github.com/ericgross) <sub>&#64;ericgross</sub> | **13** | 17 | <sub>Whidbey Island, WA</sub> |
+| 574 | [Stigull](https://github.com/stigull) <sub>&#64;stigull</sub> | **13** | 17 | <sub>Reykjavík, Iceland</sub> |
+| 575 | [Magnús Skúlason](https://github.com/maggisk) <sub>&#64;maggisk</sub> | **13** | 14 | <sub>Reykjavík, Iceland</sub> |
 | 576 | [Gudmundur A. Thorisson](https://github.com/gthorisson) <sub>&#64;gthorisson</sub> | **13** | 9 | <sub>Reykjavík, Iceland</sub> |
 | 577 | [Ezra Morse](https://github.com/ezramorse) <sub>&#64;ezramorse</sub> | **13** | 8 | <sub>Vancouver Island, CA</sub> |
 | 578 | [Marissa Wright-LaGreca](https://github.com/MarissaLag) <sub>&#64;MarissaLag</sub> | **13** | 8 | <sub>Vancouver Island</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,273 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,264 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 13 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

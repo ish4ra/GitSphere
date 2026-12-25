@@ -853,12 +853,12 @@
 | 219 | [nzambazaMR rosine](https://github.com/gajurosine) <sub>&#64;gajurosine</sub> | **50** | 53 | <sub>Kigali, Rwanda</sub> |
 | 220 | [NDE HURICH DILAN](https://github.com/Nde-Dilan) <sub>&#64;Nde-Dilan</sub> | **49** | 136 | <sub>Kigali, Rwanda</sub> |
 | 221 | [Bahati zirimwabagabo](https://github.com/zbahati) <sub>&#64;zbahati</sub> | **49** | 120 | <sub>RWANDA, GISENYI CITY</sub> |
-| 222 | [Ephraim Mulilo](https://github.com/ephraim17) <sub>&#64;ephraim17</sub> | **49** | 39 | <sub>Kigali, Rwanda</sub> |
-| 223 | [Igor IHIMBAZWE](https://github.com/igorihimbazwe) <sub>&#64;igorihimbazwe</sub> | **49** | 12 | <sub>Rwanda</sub> |
-| 224 | [Ishema Henry Best](https://github.com/Ishemabest) <sub>&#64;Ishemabest</sub> | **49** | 6 | <sub>Rwanda-Kigali</sub> |
-| 225 | [Pacifique Nezerwa](https://github.com/pacineee) <sub>&#64;pacineee</sub> | **49** | 5 | <sub>Kigali, Rwanda</sub> |
-| 226 | [Nancy Adelice Umutoniwase](https://github.com/Adelice) <sub>&#64;Adelice</sub> | **48** | 262 | <sub>Rwanda, Kigali</sub> |
-| 227 | [Samuel Mbabhazi](https://github.com/samuelmbabhazi) <sub>&#64;samuelmbabhazi</sub> | **48** | 73 | <sub>Rwanda</sub> |
+| 222 | [Samuel Mbabhazi](https://github.com/samuelmbabhazi) <sub>&#64;samuelmbabhazi</sub> | **49** | 74 | <sub>Rwanda</sub> |
+| 223 | [Ephraim Mulilo](https://github.com/ephraim17) <sub>&#64;ephraim17</sub> | **49** | 39 | <sub>Kigali, Rwanda</sub> |
+| 224 | [Igor IHIMBAZWE](https://github.com/igorihimbazwe) <sub>&#64;igorihimbazwe</sub> | **49** | 12 | <sub>Rwanda</sub> |
+| 225 | [Ishema Henry Best](https://github.com/Ishemabest) <sub>&#64;Ishemabest</sub> | **49** | 6 | <sub>Rwanda-Kigali</sub> |
+| 226 | [Pacifique Nezerwa](https://github.com/pacineee) <sub>&#64;pacineee</sub> | **49** | 5 | <sub>Kigali, Rwanda</sub> |
+| 227 | [Nancy Adelice Umutoniwase](https://github.com/Adelice) <sub>&#64;Adelice</sub> | **48** | 262 | <sub>Rwanda, Kigali</sub> |
 | 228 | [Chael](https://github.com/Chael250) <sub>&#64;Chael250</sub> | **48** | 42 | <sub>RWANDA</sub> |
 | 229 | [Enock&#95;N](https://github.com/EnockNiyo) <sub>&#64;EnockNiyo</sub> | **48** | 23 | <sub>Kigali,Rwanda</sub> |
 | 230 | [Mamane Bello](https://github.com/mamane19) <sub>&#64;mamane19</sub> | **47** | 112 | <sub>Kigali, Rwanda</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,383 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,374 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 8 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

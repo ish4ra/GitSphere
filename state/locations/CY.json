@@ -4,11 +4,11 @@
 "round": 1,
 "roundStartedAt": "2026-11-22T22:02:09.817Z",
 "terms": {"count":105,"fingerprint":"105:a2074f74"},
-"termIndex": 23,
+"termIndex": 25,
 "specIndex": 0,
-"active": {"term":"Limassol","kind":"users","queue":[{"metric":[0,5],"created":null,"cursor":"Y3Vyc29yOjc1MA==","page":16,"retrieved":750,"attempts":0}],"unresolved":[],"cycleStartedAt":"2026-12-23T11:28:35.014Z","stats":{"splits":24,"leaves":24,"pages":43}},
+"active": null,
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":360,"pages":279,"accounts":8282},
-"updatedAt": "2026-12-23T11:28:35.014Z"
+"stats": {"requests":366,"pages":285,"accounts":8437},
+"updatedAt": "2026-12-25T18:40:36.453Z"
 }

@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/vahan-sahakyan"><img src="https://avatars.githubusercontent.com/u/52359994?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vahan-sahakyan"><b>Vahan Sahakyan</b></a><br><sub>&#64;vahan-sahakyan</sub></td>
-<td align="right"><b>478</b></td>
+<td align="right"><b>479</b></td>
 <td align="right">63</td>
 <td><sub>Yerevan, Armenia</sub></td>
 </tr>
@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/dannote"><img src="https://avatars.githubusercontent.com/u/2206583?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dannote"><b>Danila Poyarkov</b></a><br><sub>&#64;dannote</sub></td>
-<td align="right"><b>424</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">127</td>
 <td><sub>Armenia</sub></td>
 </tr>
@@ -734,8 +734,8 @@
 | --: | :-- | --: | --: | :-- |
 | 101 | [ivan zakutni](https://github.com/m0n0x41d) <sub>&#64;m0n0x41d</sub> | **70** | 82 | <sub>Armenia</sub> |
 | 102 | [Tigran Vardanyan](https://github.com/tigranv) <sub>&#64;tigranv</sub> | **70** | 27 | <sub>Yerevan, Armenia</sub> |
-| 103 | [Adolf Macro](https://github.com/AdolfMacro) <sub>&#64;AdolfMacro</sub> | **70** | 19 | <sub>Yerevan / Armenia</sub> |
-| 104 | [Arman Yeghiazaryan](https://github.com/otanim) <sub>&#64;otanim</sub> | **69** | 67 | <sub>Armenia, Yerevan</sub> |
+| 103 | [Arman Yeghiazaryan](https://github.com/otanim) <sub>&#64;otanim</sub> | **69** | 67 | <sub>Armenia, Yerevan</sub> |
+| 104 | [Adolf Macro](https://github.com/AdolfMacro) <sub>&#64;AdolfMacro</sub> | **69** | 19 | <sub>Yerevan / Armenia</sub> |
 | 105 | [Evgeny Kochetkov](https://github.com/evgenykochetkov) <sub>&#64;evgenykochetkov</sub> | **68** | 69 | <sub>Yerevan, Armenia</sub> |
 | 106 | [Sviatoslav](https://github.com/iggisv9t) <sub>&#64;iggisv9t</sub> | **68** | 25 | <sub>Yerevan, Armenia</sub> |
 | 107 | [Slava](https://github.com/tombouctou) <sub>&#64;tombouctou</sub> | **67** | 73 | <sub>Yerevan, Armenia</sub> |
@@ -1680,7 +1680,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,460 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,456 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 20 of 135 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

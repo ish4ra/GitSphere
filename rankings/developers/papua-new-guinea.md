@@ -178,44 +178,44 @@
 </tr>
 <tr>
 <td align="right">23</td>
+<td><a href="https://github.com/NiuPay-Jason"><img src="https://avatars.githubusercontent.com/u/61810842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiuPay-Jason"><b>Jaye</b></a><br><sub>&#64;NiuPay-Jason</sub></td>
+<td align="right"><b>8</b></td>
+<td align="right">0</td>
+<td><sub>Papua New Guinea</sub></td>
+</tr>
+<tr>
+<td align="right">24</td>
 <td><a href="https://github.com/Dickson-Tech"><img src="https://avatars.githubusercontent.com/u/128114861?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dickson-Tech"><b>Dickson NENGA</b></a><br><sub>&#64;Dickson-Tech</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">34</td>
 <td><sub>Port Moresby</sub></td>
 </tr>
 <tr>
-<td align="right">24</td>
+<td align="right">25</td>
 <td><a href="https://github.com/jangap411"><img src="https://avatars.githubusercontent.com/u/77943305?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jangap411"><b>JANGAP411</b></a><br><sub>&#64;jangap411</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">28</td>
 <td><sub>Lae - Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">25</td>
+<td align="right">26</td>
 <td><a href="https://github.com/lordgabriel98"><img src="https://avatars.githubusercontent.com/u/62271314?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lordgabriel98"><b>Gabriel Baje</b></a><br><sub>&#64;lordgabriel98</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">15</td>
 <td><sub>Port Moresby, Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">26</td>
+<td align="right">27</td>
 <td><a href="https://github.com/ephil2025"><img src="https://avatars.githubusercontent.com/u/218194981?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ephil2025"><b>EPHIL</b></a><br><sub>&#64;ephil2025</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">5</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>
-<td align="right">27</td>
+<td align="right">28</td>
 <td><a href="https://github.com/jeremykes"><img src="https://avatars.githubusercontent.com/u/17040336?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jeremykes"><b>Jeremy Kes Palme</b></a><br><sub>&#64;jeremykes</sub></td>
 <td align="right"><b>7</b></td>
 <td align="right">4</td>
-<td><sub>Papua New Guinea</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
-<td><a href="https://github.com/NiuPay-Jason"><img src="https://avatars.githubusercontent.com/u/61810842?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NiuPay-Jason"><b>Jaye</b></a><br><sub>&#64;NiuPay-Jason</sub></td>
-<td align="right"><b>7</b></td>
-<td align="right">0</td>
 <td><sub>Papua New Guinea</sub></td>
 </tr>
 <tr>

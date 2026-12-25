@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/elidotco"><img src="https://avatars.githubusercontent.com/u/79024328?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elidotco"><b>Ebenezer Ametepeh</b></a><br><sub>&#64;elidotco</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>513</b></td>
 <td align="right">84</td>
 <td><sub>Ghana</sub></td>
 </tr>
@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/codejoetheduke"><img src="https://avatars.githubusercontent.com/u/144701830?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/codejoetheduke"><b>Duke Kojo Kongo</b></a><br><sub>&#64;codejoetheduke</sub></td>
-<td align="right"><b>445</b></td>
+<td align="right"><b>447</b></td>
 <td align="right">103</td>
 <td><sub>Accra, Ghana</sub></td>
 </tr>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,350 attributed developers are tracked; the cutoff is 22 followers.
+- Organizations are excluded. 2,358 attributed developers are tracked; the cutoff is 22 followers.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

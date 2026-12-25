@@ -959,11 +959,11 @@
 | 123 | [palden](https://github.com/PaldenDuckpa) <sub>&#64;PaldenDuckpa</sub> | **18** | 18 | 0 | 0 | 0 |
 | 124 | [Budhi Man Gurung](https://github.com/budhi-98) <sub>&#64;budhi-98</sub> | **18** | 17 | 0 | 0 | 0 |
 | 125 | [Karma T.](https://github.com/ktyangden) <sub>&#64;ktyangden</sub> | **18** | 15 | 0 | 0 | 0 |
-| 126 | [Pema Dorji Sherpa](https://github.com/PemaRekdenDorjee) <sub>&#64;PemaRekdenDorjee</sub> | **18** | 13 | 0 | 0 | 0 |
-| 127 | [Dracula!](https://github.com/dorjithinley120-star) <sub>&#64;dorjithinley120-star</sub> | **18** | 12 | 0 | 0 | 0 |
-| 128 | [Pema Rinchen](https://github.com/PrimeRin) <sub>&#64;PrimeRin</sub> | **18** | 6 | 10 | 0 | 0 |
-| 129 | [Chokila](https://github.com/chokila) <sub>&#64;chokila</sub> | **17** | 16 | 0 | 0 | 0 |
-| 130 | [Saidpiece Architects](https://github.com/saidpiecearchitect-jpg) <sub>&#64;saidpiecearchitect-jpg</sub> | **17** | 14 | 1 | 0 | 0 |
+| 126 | [Saidpiece Architects](https://github.com/saidpiecearchitect-jpg) <sub>&#64;saidpiecearchitect-jpg</sub> | **18** | 15 | 1 | 0 | 0 |
+| 127 | [Pema Dorji Sherpa](https://github.com/PemaRekdenDorjee) <sub>&#64;PemaRekdenDorjee</sub> | **18** | 13 | 0 | 0 | 0 |
+| 128 | [Dracula!](https://github.com/dorjithinley120-star) <sub>&#64;dorjithinley120-star</sub> | **18** | 12 | 0 | 0 | 0 |
+| 129 | [Pema Rinchen](https://github.com/PrimeRin) <sub>&#64;PrimeRin</sub> | **18** | 6 | 10 | 0 | 0 |
+| 130 | [Chokila](https://github.com/chokila) <sub>&#64;chokila</sub> | **17** | 16 | 0 | 0 | 0 |
 | 131 | [Sonam Dorji](https://github.com/sonamd55solution-maker) <sub>&#64;sonamd55solution-maker</sub> | **17** | 14 | 0 | 0 | 0 |
 | 132 | [Ugyen Wangda Gyeltshen](https://github.com/ugy420) <sub>&#64;ugy420</sub> | **17** | 13 | 0 | 0 | 0 |
 | 133 | [Ugyen Tshering](https://github.com/uksrim) <sub>&#64;uksrim</sub> | **17** | 12 | 0 | 0 | 0 |

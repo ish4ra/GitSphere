@@ -296,7 +296,7 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/BenKL404"><img src="https://avatars.githubusercontent.com/u/167539412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenKL404"><b>Kokou Bernard KPEDZI</b></a><br><sub>&#64;BenKL404 · 4 followers</sub></td>
+<td><a href="https://github.com/BenKL404"><img src="https://avatars.githubusercontent.com/u/167539412?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BenKL404"><b>Kokou Bernard KPEDZI</b></a><br><sub>&#64;BenKL404 · 5 followers</sub></td>
 <td align="right"><b>551</b></td>
 <td align="right">430</td>
 <td align="right">80</td>
@@ -1530,9 +1530,9 @@
 | 678 | [DRAMTECH](https://github.com/andreletou) <sub>&#64;andreletou</sub> | **5** | 3 | 0 | 0 | 0 |
 | 679 | [Ariel](https://github.com/ghezouariel-bot) <sub>&#64;ghezouariel-bot</sub> | **5** | 3 | 0 | 0 | 0 |
 | 680 | [BEDINADE josue](https://github.com/BEDI23) <sub>&#64;BEDI23</sub> | **5** | 2 | 1 | 0 | 0 |
-| 681 | [Ablamvi M. Semanou](https://github.com/Ablamvi-Semanou) <sub>&#64;Ablamvi-Semanou</sub> | **5** | 2 | 0 | 0 | 0 |
-| 682 | [Crystal-clean-solutions](https://github.com/crystalcleansolutions) <sub>&#64;crystalcleansolutions</sub> | **5** | 2 | 0 | 0 | 0 |
-| 683 | [NONDOOU Essoronda](https://github.com/Essoronda) <sub>&#64;Essoronda</sub> | **5** | 2 | 0 | 0 | 0 |
+| 681 | [NONDOOU Essoronda](https://github.com/Essoronda) <sub>&#64;Essoronda</sub> | **5** | 2 | 0 | 0 | 0 |
+| 682 | [Ablamvi M. Semanou](https://github.com/Ablamvi-Semanou) <sub>&#64;Ablamvi-Semanou</sub> | **5** | 2 | 0 | 0 | 0 |
+| 683 | [Crystal-clean-solutions](https://github.com/crystalcleansolutions) <sub>&#64;crystalcleansolutions</sub> | **5** | 2 | 0 | 0 | 0 |
 | 684 | [Georges AGBESSI](https://github.com/Georges93-96) <sub>&#64;Georges93-96</sub> | **5** | 2 | 0 | 0 | 0 |
 | 685 | [GNONEGUE EREZAM DANIEL](https://github.com/gnonegue) <sub>&#64;gnonegue</sub> | **5** | 2 | 1 | 0 | 0 |
 | 686 | [KOUTOH Jean-Christ](https://github.com/koutohjeanchrist) <sub>&#64;koutohjeanchrist</sub> | **5** | 2 | 0 | 0 | 0 |
@@ -1774,7 +1774,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,291 of 1,304 discovered developers (13 awaiting measurement).
+- **Measured:** 1,300 of 1,304 discovered developers (4 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 19 Dec 2026.

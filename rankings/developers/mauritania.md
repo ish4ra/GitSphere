@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/ErgeibiMed"><img src="https://avatars.githubusercontent.com/u/143260950?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ErgeibiMed"><b>ErgeibiMed</b></a><br><sub>&#64;ErgeibiMed</sub></td>
-<td align="right"><b>44</b></td>
+<td align="right"><b>42</b></td>
 <td align="right">10</td>
 <td><sub>Nouakchott - Mauritanie</sub></td>
 </tr>
@@ -108,17 +108,17 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/Layito96"><img src="https://avatars.githubusercontent.com/u/50017226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Layito96"><b>Layito96</b></a><br><sub>&#64;Layito96</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">8</td>
-<td><sub>Nouakchott, Mauritania</sub></td>
-</tr>
-<tr>
-<td align="right">14</td>
 <td><a href="https://github.com/LeminEly"><img src="https://avatars.githubusercontent.com/u/208537302?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/LeminEly"><b>Lemin</b></a><br><sub>&#64;LeminEly</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">48</td>
 <td><sub>Mauritania</sub></td>
+</tr>
+<tr>
+<td align="right">14</td>
+<td><a href="https://github.com/Layito96"><img src="https://avatars.githubusercontent.com/u/50017226?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Layito96"><b>Layito96</b></a><br><sub>&#64;Layito96</sub></td>
+<td align="right"><b>32</b></td>
+<td align="right">8</td>
+<td><sub>Nouakchott, Mauritania</sub></td>
 </tr>
 <tr>
 <td align="right">15</td>

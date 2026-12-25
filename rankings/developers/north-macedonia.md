@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 813</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 820</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -828,7 +828,7 @@
 | 194 | [Christina Nastevska](https://github.com/christina1992) <sub>&#64;christina1992</sub> | **19** | 34 | <sub>Skopje</sub> |
 | 195 | [Teo](https://github.com/T-Angeleski) <sub>&#64;T-Angeleski</sub> | **19** | 26 | <sub>Skopje, Macedonia</sub> |
 | 196 | [Dimitar Stojanovski](https://github.com/Dimitar-Stojanovski) <sub>&#64;Dimitar-Stojanovski</sub> | **19** | 25 | <sub>Skopje Macedonia</sub> |
-| 197 | [Nikola Stojkovski](https://github.com/EntityPlantt) <sub>&#64;EntityPlantt</sub> | **19** | 19 | <sub>Skopje</sub> |
+| 197 | [Nikola Stojkovski](https://github.com/EntityPlantt) <sub>&#64;EntityPlantt</sub> | **19** | 20 | <sub>Skopje</sub> |
 | 198 | [Boban Radeski](https://github.com/boban-radeski) <sub>&#64;boban-radeski</sub> | **19** | 15 | <sub>Skopje</sub> |
 | 199 | [David Jordanoski](https://github.com/jordanoskidavid) <sub>&#64;jordanoskidavid</sub> | **19** | 15 | <sub>Prilep, Macedonia</sub> |
 | 200 | [DardanIseni](https://github.com/DardanIseni) <sub>&#64;DardanIseni</sub> | **19** | 13 | <sub>Tetovo,North Macedonia</sub> |
@@ -1200,8 +1200,8 @@
 | 550 | [Ivanncho](https://github.com/Ivanncho) <sub>&#64;Ivanncho</sub> | **7** | 20 | <sub>Bitola,Macedonia</sub> |
 | 551 | [Mu&#95;bloxi](https://github.com/Mubloxi) <sub>&#64;Mubloxi</sub> | **7** | 20 | <sub>North Macedonia</sub> |
 | 552 | [Boris Djotov](https://github.com/borisdz) <sub>&#64;borisdz</sub> | **7** | 19 | <sub>Macedonia</sub> |
-| 553 | [ʍօռӄɛ](https://github.com/Syfico) <sub>&#64;Syfico</sub> | **7** | 18 | <sub>Former Yugoslav Republic of Mac…</sub> |
-| 554 | [Hristijan Gajdov](https://github.com/h-gajdov) <sub>&#64;h-gajdov</sub> | **7** | 17 | <sub>Veles, Macedonia</sub> |
+| 553 | [Hristijan Gajdov](https://github.com/h-gajdov) <sub>&#64;h-gajdov</sub> | **7** | 18 | <sub>Veles, Macedonia</sub> |
+| 554 | [ʍօռӄɛ](https://github.com/Syfico) <sub>&#64;Syfico</sub> | **7** | 18 | <sub>Former Yugoslav Republic of Mac…</sub> |
 | 555 | [Hristian](https://github.com/hilioski) <sub>&#64;hilioski</sub> | **7** | 17 | <sub>Skopje, Macedonia</sub> |
 | 556 | [Ivana Trpkova](https://github.com/Ivana22) <sub>&#64;Ivana22</sub> | **7** | 17 | <sub>Skopje, Macedonia</sub> |
 | 557 | [Konstantin Bogdanoski](https://github.com/Konstantin-Bogdanoski) <sub>&#64;Konstantin-Bogdanoski</sub> | **7** | 17 | <sub>Skopje, Macedonia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,853 attributed developers are tracked; the cutoff is 3 followers.
+- Organizations are excluded. 1,844 attributed developers are tracked; the cutoff is 3 followers.
 - **Location discovery:** term 79 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -444,17 +444,17 @@
 </tr>
 <tr>
 <td align="right">61</td>
-<td><a href="https://github.com/MKiperszmid"><img src="https://avatars.githubusercontent.com/u/16141845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKiperszmid"><b>Martin Kiperszmid</b></a><br><sub>&#64;MKiperszmid</sub></td>
-<td align="right"><b>496</b></td>
-<td align="right">36</td>
-<td><sub>Argentina</sub></td>
-</tr>
-<tr>
-<td align="right">62</td>
 <td><a href="https://github.com/evaferreira"><img src="https://avatars.githubusercontent.com/u/5454742?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/evaferreira"><b>María Evangelina Ferreira</b></a><br><sub>&#64;evaferreira</sub></td>
 <td align="right"><b>495</b></td>
 <td align="right">54</td>
 <td><sub>Buenos Aires, Argentina</sub></td>
+</tr>
+<tr>
+<td align="right">62</td>
+<td><a href="https://github.com/MKiperszmid"><img src="https://avatars.githubusercontent.com/u/16141845?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MKiperszmid"><b>Martin Kiperszmid</b></a><br><sub>&#64;MKiperszmid</sub></td>
+<td align="right"><b>495</b></td>
+<td align="right">36</td>
+<td><sub>Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">63</td>
@@ -515,7 +515,7 @@
 <tr>
 <td align="right">71</td>
 <td><a href="https://github.com/kredensir"><img src="https://avatars.githubusercontent.com/u/113049901?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kredensir"><b>Boris Kredensir</b></a><br><sub>&#64;kredensir</sub></td>
-<td align="right"><b>469</b></td>
+<td align="right"><b>468</b></td>
 <td align="right">31</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -550,14 +550,14 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/Fabian-Martinez-Rincon"><img src="https://avatars.githubusercontent.com/u/55964635?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Fabian-Martinez-Rincon"><b>Fabian Martinez</b></a><br><sub>&#64;Fabian-Martinez-Rincon</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>444</b></td>
 <td align="right">104</td>
 <td><sub>La Plata, Buenos Aires, Argentina</sub></td>
 </tr>
 <tr>
 <td align="right">77</td>
 <td><a href="https://github.com/alanrios21"><img src="https://avatars.githubusercontent.com/u/58795417?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alanrios21"><b>Alan Rios</b></a><br><sub>&#64;alanrios21</sub></td>
-<td align="right"><b>443</b></td>
+<td align="right"><b>442</b></td>
 <td align="right">25</td>
 <td><sub>Cordoba, Cordoba, Argentina</sub></td>
 </tr>
@@ -599,7 +599,7 @@
 <tr>
 <td align="right">83</td>
 <td><a href="https://github.com/polsebas"><img src="https://avatars.githubusercontent.com/u/7651123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/polsebas"><b>Pol</b></a><br><sub>&#64;polsebas</sub></td>
-<td align="right"><b>419</b></td>
+<td align="right"><b>418</b></td>
 <td align="right">27</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,484 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

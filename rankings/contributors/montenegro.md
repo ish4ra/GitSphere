@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>656</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;151k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>656</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;153k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/ME.json">JSON</a>
 
 </div>
 
@@ -72,8 +72,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/lacodda"><img src="https://avatars.githubusercontent.com/u/5345329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lacodda"><b>Kirill Lakhtachev</b></a><br><sub>&#64;lacodda · 3 followers</sub></td>
-<td align="right"><b>4,855</b></td>
-<td align="right">4,825</td>
+<td align="right"><b>5,319</b></td>
+<td align="right">5,283</td>
 <td align="right">5</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -90,9 +90,9 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/KonstZiv"><img src="https://avatars.githubusercontent.com/u/69216921?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KonstZiv"><b>Константин Зивенко</b></a><br><sub>&#64;KonstZiv · 19 followers</sub></td>
-<td align="right"><b>4,300</b></td>
-<td align="right">3,163</td>
-<td align="right">820</td>
+<td align="right"><b>4,412</b></td>
+<td align="right">3,232</td>
+<td align="right">863</td>
 <td align="right">0</td>
 <td align="right">307</td>
 </tr>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/potapenko"><img src="https://avatars.githubusercontent.com/u/612926?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/potapenko"><b>Eugene Potapenko</b></a><br><sub>&#64;potapenko · 67 followers</sub></td>
-<td align="right"><b>3,447</b></td>
-<td align="right">3,420</td>
+<td align="right"><b>3,523</b></td>
+<td align="right">3,495</td>
 <td align="right">15</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -117,11 +117,11 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/stevyhacker"><img src="https://avatars.githubusercontent.com/u/6293174?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stevyhacker"><b>Stevan Bogosavljević</b></a><br><sub>&#64;stevyhacker · 83 followers</sub></td>
-<td align="right"><b>3,277</b></td>
-<td align="right">2,561</td>
-<td align="right">626</td>
-<td align="right">30</td>
-<td align="right">9</td>
+<td align="right"><b>3,412</b></td>
+<td align="right">2,656</td>
+<td align="right">654</td>
+<td align="right">33</td>
+<td align="right">10</td>
 </tr>
 <tr>
 <td align="right">12</td>
@@ -134,30 +134,30 @@
 </tr>
 <tr>
 <td align="right">13</td>
-<td><a href="https://github.com/SashaRX"><img src="https://avatars.githubusercontent.com/u/6702929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SashaRX"><b>SashaRX</b></a><br><sub>&#64;SashaRX · 4 followers</sub></td>
-<td align="right"><b>2,259</b></td>
-<td align="right">1,190</td>
-<td align="right">1,046</td>
-<td align="right">5</td>
-<td align="right">10</td>
+<td><a href="https://github.com/ffaxl"><img src="https://avatars.githubusercontent.com/u/2190907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ffaxl"><b>Evgeniy Slizevich</b></a><br><sub>&#64;ffaxl · 1 followers</sub></td>
+<td align="right"><b>2,524</b></td>
+<td align="right">1,176</td>
+<td align="right">1,309</td>
+<td align="right">0</td>
+<td align="right">34</td>
 </tr>
 <tr>
 <td align="right">14</td>
-<td><a href="https://github.com/lunochkin"><img src="https://avatars.githubusercontent.com/u/1681473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lunochkin"><b>Maksim Lunochkin</b></a><br><sub>&#64;lunochkin · 7 followers</sub></td>
-<td align="right"><b>2,099</b></td>
-<td align="right">2,094</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td><a href="https://github.com/SashaRX"><img src="https://avatars.githubusercontent.com/u/6702929?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SashaRX"><b>SashaRX</b></a><br><sub>&#64;SashaRX · 4 followers</sub></td>
+<td align="right"><b>2,460</b></td>
+<td align="right">1,280</td>
+<td align="right">1,155</td>
+<td align="right">5</td>
+<td align="right">12</td>
 </tr>
 <tr>
 <td align="right">15</td>
-<td><a href="https://github.com/ffaxl"><img src="https://avatars.githubusercontent.com/u/2190907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ffaxl"><b>Evgeniy Slizevich</b></a><br><sub>&#64;ffaxl · 1 followers</sub></td>
-<td align="right"><b>2,076</b></td>
-<td align="right">966</td>
-<td align="right">1,071</td>
+<td><a href="https://github.com/lunochkin"><img src="https://avatars.githubusercontent.com/u/1681473?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lunochkin"><b>Maksim Lunochkin</b></a><br><sub>&#64;lunochkin · 7 followers</sub></td>
+<td align="right"><b>2,136</b></td>
+<td align="right">2,131</td>
 <td align="right">0</td>
-<td align="right">34</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -1519,10 +1519,10 @@
 | 🥇 | [Aleks Petrov](https://github.com/alekspetrov) <sub>&#64;alekspetrov</sub> | **4,011** | #2 |
 | 🥈 | [Nikola Perović](https://github.com/Fooftilly) <sub>&#64;Fooftilly</sub> | **2,003** | #3 |
 | 🥉 | [Evgenii Timofeev](https://github.com/Timev) <sub>&#64;Timev</sub> | **1,601** | #7 |
-| 4 | [Evgeniy Slizevich](https://github.com/ffaxl) <sub>&#64;ffaxl</sub> | **1,071** | #15 |
-| 5 | [SashaRX](https://github.com/SashaRX) <sub>&#64;SashaRX</sub> | **1,046** | #13 |
-| 6 | [Константин Зивенко](https://github.com/KonstZiv) <sub>&#64;KonstZiv</sub> | **820** | #8 |
-| 7 | [Stevan Bogosavljević](https://github.com/stevyhacker) <sub>&#64;stevyhacker</sub> | **626** | #11 |
+| 4 | [Evgeniy Slizevich](https://github.com/ffaxl) <sub>&#64;ffaxl</sub> | **1,309** | #13 |
+| 5 | [SashaRX](https://github.com/SashaRX) <sub>&#64;SashaRX</sub> | **1,155** | #14 |
+| 6 | [Константин Зивенко](https://github.com/KonstZiv) <sub>&#64;KonstZiv</sub> | **863** | #8 |
+| 7 | [Stevan Bogosavljević](https://github.com/stevyhacker) <sub>&#64;stevyhacker</sub> | **654** | #11 |
 | 8 | [Artem Petrov](https://github.com/artempartos) <sub>&#64;artempartos</sub> | **623** | #18 |
 | 9 | [Yuriy Bakhtin](https://github.com/yurabakhtin) <sub>&#64;yurabakhtin</sub> | **623** | #22 |
 | 10 | [Yurii Motov](https://github.com/YuriiMotov) <sub>&#64;YuriiMotov</sub> | **394** | #21 |

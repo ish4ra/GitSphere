@@ -242,7 +242,7 @@
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/sachithdh"><img src="https://avatars.githubusercontent.com/u/110117965?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sachithdh"><b>Sachith</b></a><br><sub>&#64;sachithdh</sub></td>
-<td align="right"><b>514</b></td>
+<td align="right"><b>512</b></td>
 <td align="right">59</td>
 <td><sub>Colombo, Sri Lanka</sub></td>
 </tr>
@@ -291,14 +291,14 @@
 <tr>
 <td align="right">39</td>
 <td><a href="https://github.com/SAVINDU-DESHAN"><img src="https://avatars.githubusercontent.com/u/92288786?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SAVINDU-DESHAN"><b>Sανιη∂υ Dєѕнαη</b></a><br><sub>&#64;SAVINDU-DESHAN</sub></td>
-<td align="right"><b>428</b></td>
+<td align="right"><b>427</b></td>
 <td align="right">12</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">40</td>
 <td><a href="https://github.com/dilshankarunarathne"><img src="https://avatars.githubusercontent.com/u/45087212?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dilshankarunarathne"><b>Dilshan Wadutanthree</b></a><br><sub>&#64;dilshankarunarathne</sub></td>
-<td align="right"><b>425</b></td>
+<td align="right"><b>426</b></td>
 <td align="right">130</td>
 <td><sub>Nawalapitiya, Sri Lanka</sub></td>
 </tr>
@@ -318,16 +318,16 @@
 </tr>
 <tr>
 <td align="right">43</td>
-<td><a href="https://github.com/udan-insith"><img src="https://avatars.githubusercontent.com/u/217428075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/udan-insith"><b>Udan Insith</b></a><br><sub>&#64;udan-insith</sub></td>
+<td><a href="https://github.com/sirinath"><img src="https://avatars.githubusercontent.com/u/637415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirinath"><b>Suminda Sirinath Salpitikorala Dharmasena</b></a><br><sub>&#64;sirinath</sub></td>
 <td align="right"><b>403</b></td>
-<td align="right">50</td>
+<td align="right">170</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/sirinath"><img src="https://avatars.githubusercontent.com/u/637415?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sirinath"><b>Suminda Sirinath Salpitikorala Dharmasena</b></a><br><sub>&#64;sirinath</sub></td>
-<td align="right"><b>402</b></td>
-<td align="right">170</td>
+<td><a href="https://github.com/udan-insith"><img src="https://avatars.githubusercontent.com/u/217428075?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/udan-insith"><b>Udan Insith</b></a><br><sub>&#64;udan-insith</sub></td>
+<td align="right"><b>403</b></td>
+<td align="right">50</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
@@ -1526,7 +1526,7 @@
 | 868 | [Kavinda Weerasinghe](https://github.com/foverokavindz) <sub>&#64;foverokavindz</sub> | **38** | 76 | <sub>Sri lanka</sub> |
 | 869 | [Lakshan Sandaruwan](https://github.com/sandaruwan98) <sub>&#64;sandaruwan98</sub> | **38** | 76 | <sub>Kottawa - Sri Lanka</sub> |
 | 870 | [Daniru Ranathunga](https://github.com/Daniru12) <sub>&#64;Daniru12</sub> | **38** | 69 | <sub>Sri Lanka</sub> |
-| 871 | [Dewmith Mihisara](https://github.com/DewmithMihisara) <sub>&#64;DewmithMihisara</sub> | **38** | 58 | <sub>Galle, Sri Lanka</sub> |
+| 871 | [Dewmith Mihisara](https://github.com/DewmithMihisara) <sub>&#64;DewmithMihisara</sub> | **38** | 60 | <sub>Galle, Sri Lanka</sub> |
 | 872 | [Lakhini Voshadee Abeysundara](https://github.com/LakhiniVoshadee) <sub>&#64;LakhiniVoshadee</sub> | **38** | 52 | <sub>Sri Lanka</sub> |
 | 873 | [Deependra Ariyadewa](https://github.com/gnudeep) <sub>&#64;gnudeep</sub> | **38** | 49 | <sub>Colombo, Sri Lanka</sub> |
 | 874 | [Moditha Marasingha](https://github.com/ModithaM) <sub>&#64;ModithaM</sub> | **38** | 49 | <sub>Sri Lanka</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,490 attributed developers are tracked; the cutoff is 34 followers.
+- Organizations are excluded. 2,481 attributed developers are tracked; the cutoff is 34 followers.
 - **Location discovery:** term 0 of 95 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

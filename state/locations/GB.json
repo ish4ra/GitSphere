@@ -6,9 +6,9 @@
 "terms": {"count":192,"fingerprint":"192:717e0926"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"United Kingdom","kind":"users","queue":[{"metric":[6,6],"created":["2007-10-01T00:00:00Z","2017-04-27T11:03:00Z"],"cursor":"Y3Vyc29yOjM1MA==","page":8,"retrieved":350,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:06:01.767Z","stats":{"splits":41,"leaves":40,"pages":319}},
+"active": {"term":"United Kingdom","kind":"users","queue":[{"metric":[6,6],"created":["2007-10-01T00:00:00Z","2017-04-27T11:03:00Z"],"cursor":"Y3Vyc29yOjY1MA==","page":14,"retrieved":650,"attempts":0},{"metric":[0,5],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-22T22:06:01.767Z","stats":{"splits":41,"leaves":40,"pages":325}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":360,"pages":319,"accounts":14637},
+"stats": {"requests":366,"pages":325,"accounts":14937},
 "updatedAt": "2026-11-22T22:06:01.766Z"
 }
