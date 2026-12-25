@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 593</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 594</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -214,7 +214,7 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/rbramwell"><img src="https://avatars.githubusercontent.com/u/4683529?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rbramwell"><b>Rory Bramwell</b></a><br><sub>&#64;rbramwell</sub></td>
-<td align="right"><b>62</b></td>
+<td align="right"><b>61</b></td>
 <td align="right">1,524</td>
 <td><sub>Montego Bay, Jamaica</sub></td>
 </tr>
@@ -979,8 +979,8 @@
 | 337 | [curtis watts](https://github.com/jackdiamond) <sub>&#64;jackdiamond</sub> | **4** | 0 | <sub>Jamaica</sub> |
 | 338 | [Saskia J. Milson](https://github.com/SaskiaMilson) <sub>&#64;SaskiaMilson</sub> | **4** | 0 | <sub>Jamaica</sub> |
 | 339 | [stephen browne](https://github.com/yardbritishmusicnetwork) <sub>&#64;yardbritishmusicnetwork</sub> | **4** | 0 | <sub>liverpool uk &amp; ocho rios jamaica</sub> |
-| 340 | [Vantol Bennett](https://github.com/titan-65) <sub>&#64;titan-65</sub> | **3** | 123 | <sub>Jamaica</sub> |
-| 341 | [Amaztech Web Services](https://github.com/amaztechcloudservices-a11y) <sub>&#64;amaztechcloudservices-a11y</sub> | **3** | 122 | <sub>Portmore, Jamaica</sub> |
+| 340 | [Amaztech Web Services](https://github.com/amaztechcloudservices-a11y) <sub>&#64;amaztechcloudservices-a11y</sub> | **3** | 130 | <sub>Portmore, Jamaica</sub> |
+| 341 | [Vantol Bennett](https://github.com/titan-65) <sub>&#64;titan-65</sub> | **3** | 123 | <sub>Jamaica</sub> |
 | 342 | [Antonio Fuller](https://github.com/Cybertron-Ant) <sub>&#64;Cybertron-Ant</sub> | **3** | 93 | <sub>Jamaica</sub> |
 | 343 | [Cruze McFarlane](https://github.com/cruzemcfarlane) <sub>&#64;cruzemcfarlane</sub> | **3** | 59 | <sub>Kingston, Jamaica</sub> |
 | 344 | [Tommy Gooden](https://github.com/tommygooden) <sub>&#64;tommygooden</sub> | **3** | 56 | <sub>Jamaica</sub> |

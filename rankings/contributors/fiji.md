@@ -818,21 +818,21 @@
 </tr>
 <tr>
 <td align="right">89</td>
-<td><a href="https://github.com/panyy0"><img src="https://avatars.githubusercontent.com/u/22901235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panyy0"><b>Mike Wojcik</b></a><br><sub>&#64;panyy0 · 0 followers</sub></td>
-<td align="right"><b>26</b></td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">4</td>
-</tr>
-<tr>
-<td align="right">90</td>
 <td><a href="https://github.com/anuraag165"><img src="https://avatars.githubusercontent.com/u/72689442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/anuraag165"><b>Anuraag Raj</b></a><br><sub>&#64;anuraag165 · 22 followers</sub></td>
 <td align="right"><b>25</b></td>
 <td align="right">21</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">90</td>
+<td><a href="https://github.com/panyy0"><img src="https://avatars.githubusercontent.com/u/22901235?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/panyy0"><b>Mike Wojcik</b></a><br><sub>&#64;panyy0 · 0 followers</sub></td>
+<td align="right"><b>25</b></td>
+<td align="right">9</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">91</td>

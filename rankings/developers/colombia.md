@@ -1069,20 +1069,20 @@
 | 427 | [David Toca](https://github.com/DavidToca) <sub>&#64;DavidToca</sub> | **75** | 50 | <sub>Colombia</sub> |
 | 428 | [Christian Poveda Ruiz](https://github.com/pvdrz) <sub>&#64;pvdrz</sub> | **75** | 27 | <sub>Bogotá, Colombia</sub> |
 | 429 | [Santiago Vélez G.](https://github.com/svelezg) <sub>&#64;svelezg</sub> | **75** | 24 | <sub>Colombia</sub> |
-| 430 | [Santiago Espinosa Giraldo](https://github.com/espinosacodes) <sub>&#64;espinosacodes</sub> | **74** | 98 | <sub>Colombia</sub> |
-| 431 | [Jose Ferney Medina Serrato](https://github.com/Fermec28) <sub>&#64;Fermec28</sub> | **74** | 91 | <sub>Bogota - Colombia</sub> |
-| 432 | [Rami Grisales](https://github.com/orimarselasirg) <sub>&#64;orimarselasirg</sub> | **74** | 71 | <sub>Medellin, Colombia</sub> |
-| 433 | [Gabriel Lidenor](https://github.com/GabrielLidenor) <sub>&#64;GabrielLidenor</sub> | **74** | 31 | <sub>Colombia</sub> |
-| 434 | [J. Camilo G.C.](https://github.com/kmilo17pet) <sub>&#64;kmilo17pet</sub> | **74** | 26 | <sub>Medellín, Colombia</sub> |
-| 435 | [Álvaro Iván Martínez Gamba](https://github.com/nsxa) <sub>&#64;nsxa</sub> | **73** | 651 | <sub>Cundinamarca Colombia</sub> |
-| 436 | [Ricardo Enrique Cantillo Carrillo](https://github.com/recantilloSena) <sub>&#64;recantilloSena</sub> | **73** | 66 | <sub>Barranquilla, Colombia.</sub> |
-| 437 | [Osmandi Gomez](https://github.com/osmandi) <sub>&#64;osmandi</sub> | **73** | 62 | <sub>Colombia</sub> |
-| 438 | [Kevin Morales](https://github.com/iKenshu) <sub>&#64;iKenshu</sub> | **73** | 58 | <sub>Bogotá, Colombia</sub> |
-| 439 | [Javier Daza](https://github.com/pyjavo) <sub>&#64;pyjavo</sub> | **73** | 50 | <sub>Colombia</sub> |
-| 440 | [Jorge Enrique Zafra](https://github.com/jorgezafra94) <sub>&#64;jorgezafra94</sub> | **73** | 35 | <sub>Bogotá, Colombia</sub> |
-| 441 | [Carlos David Páez Ferreira](https://github.com/carlos-paezf) <sub>&#64;carlos-paezf</sub> | **72** | 102 | <sub>Santander, Colombia</sub> |
-| 442 | [Juan Batty](https://github.com/jmbl1685) <sub>&#64;jmbl1685</sub> | **72** | 66 | <sub>Cartagena, Colombia</sub> |
-| 443 | [Verónica Alcaraz](https://github.com/Lukaina) <sub>&#64;Lukaina</sub> | **72** | 37 | <sub>Colombia</sub> |
+| 430 | [Jose Ferney Medina Serrato](https://github.com/Fermec28) <sub>&#64;Fermec28</sub> | **74** | 91 | <sub>Bogota - Colombia</sub> |
+| 431 | [Rami Grisales](https://github.com/orimarselasirg) <sub>&#64;orimarselasirg</sub> | **74** | 71 | <sub>Medellin, Colombia</sub> |
+| 432 | [Gabriel Lidenor](https://github.com/GabrielLidenor) <sub>&#64;GabrielLidenor</sub> | **74** | 31 | <sub>Colombia</sub> |
+| 433 | [J. Camilo G.C.](https://github.com/kmilo17pet) <sub>&#64;kmilo17pet</sub> | **74** | 26 | <sub>Medellín, Colombia</sub> |
+| 434 | [Álvaro Iván Martínez Gamba](https://github.com/nsxa) <sub>&#64;nsxa</sub> | **73** | 651 | <sub>Cundinamarca Colombia</sub> |
+| 435 | [Ricardo Enrique Cantillo Carrillo](https://github.com/recantilloSena) <sub>&#64;recantilloSena</sub> | **73** | 66 | <sub>Barranquilla, Colombia.</sub> |
+| 436 | [Osmandi Gomez](https://github.com/osmandi) <sub>&#64;osmandi</sub> | **73** | 62 | <sub>Colombia</sub> |
+| 437 | [Kevin Morales](https://github.com/iKenshu) <sub>&#64;iKenshu</sub> | **73** | 58 | <sub>Bogotá, Colombia</sub> |
+| 438 | [Javier Daza](https://github.com/pyjavo) <sub>&#64;pyjavo</sub> | **73** | 50 | <sub>Colombia</sub> |
+| 439 | [Jorge Enrique Zafra](https://github.com/jorgezafra94) <sub>&#64;jorgezafra94</sub> | **73** | 35 | <sub>Bogotá, Colombia</sub> |
+| 440 | [Carlos David Páez Ferreira](https://github.com/carlos-paezf) <sub>&#64;carlos-paezf</sub> | **72** | 102 | <sub>Santander, Colombia</sub> |
+| 441 | [Juan Batty](https://github.com/jmbl1685) <sub>&#64;jmbl1685</sub> | **72** | 66 | <sub>Cartagena, Colombia</sub> |
+| 442 | [Verónica Alcaraz](https://github.com/Lukaina) <sub>&#64;Lukaina</sub> | **72** | 37 | <sub>Colombia</sub> |
+| 443 | [Santiago Espinosa Giraldo](https://github.com/espinosacodes) <sub>&#64;espinosacodes</sub> | **71** | 98 | <sub>Colombia</sub> |
 | 444 | [Robin Quintero](https://github.com/rohaquinlop) <sub>&#64;rohaquinlop</sub> | **71** | 90 | <sub>Palmira, Colombia</sub> |
 | 445 | [Leonardo Mezu](https://github.com/leonmezu1) <sub>&#64;leonmezu1</sub> | **71** | 74 | <sub>Popayán, Colombia</sub> |
 | 446 | [David Orejuela](https://github.com/daorejuela1) <sub>&#64;daorejuela1</sub> | **71** | 56 | <sub>Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

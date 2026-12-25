@@ -868,7 +868,7 @@
 | 234 | [Hafiz](https://github.com/fizzyOne) <sub>&#64;fizzyOne</sub> | **3** | 4 | <sub>Maldives</sub> |
 | 235 | [Rifga](https://github.com/Rifu-gif) <sub>&#64;Rifu-gif</sub> | **3** | 4 | <sub>Maldives</sub> |
 | 236 | [Nauf](https://github.com/Nauf-e) <sub>&#64;Nauf-e</sub> | **3** | 2 | <sub>Maldives</sub> |
-| 237 | [Hussain Shah Jaufar](https://github.com/shahjaufar) <sub>&#64;shahjaufar</sub> | **3** | 2 | <sub>Maldives</sub> |
+| 237 | [Shah .J](https://github.com/shahjaufar) <sub>&#64;shahjaufar</sub> | **3** | 2 | <sub>Maldives</sub> |
 | 238 | [Naseeh Sharafudheen](https://github.com/kahlhinchi) <sub>&#64;kahlhinchi</sub> | **3** | 1 | <sub>Maldives</sub> |
 | 239 | [Rafahath Ibrahim](https://github.com/rafahath-ibrahim) <sub>&#64;rafahath-ibrahim</sub> | **3** | 1 | <sub>maldives</sub> |
 | 240 | [Hussain Sadheedh](https://github.com/Sadheedh) <sub>&#64;Sadheedh</sub> | **3** | 1 | <sub>Maldives</sub> |

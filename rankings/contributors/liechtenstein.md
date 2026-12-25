@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 287</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 104</sub> |
+| <a href="../liechtenstein.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/liechtenstein.md">👥<br><sub>Developers</sub><br><sub>🟢 287</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 105</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>104</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>105</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LI.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–104
+### Ranks 101–105
 
 <details>
-<summary><b>Ranks 101–104</b></summary>
+<summary><b>Ranks 101–105</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -938,6 +938,7 @@
 | 102 | [MaGra](https://github.com/RedBlueCrown) <sub>&#64;RedBlueCrown</sub> | **1** | 0 | 0 | 0 | 0 |
 | 103 | [Kami Blues](https://github.com/stromer71-cmd) <sub>&#64;stromer71-cmd</sub> | **1** | 0 | 0 | 0 | 0 |
 | 104 | [雷喵嗷呜](https://github.com/ThunderBiltz) <sub>&#64;ThunderBiltz</sub> | **1** | 0 | 0 | 0 | 0 |
+| 105 | [Axel Wachter](https://github.com/waax71) <sub>&#64;waax71</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

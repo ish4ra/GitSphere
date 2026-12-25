@@ -1046,7 +1046,7 @@
 | 210 | [Hussain Abeer](https://github.com/hussainabeer) <sub>&#64;hussainabeer</sub> | **9** | 9 | 0 | 0 | 0 |
 | 211 | [ZedoX](https://github.com/Z3d0X) <sub>&#64;Z3d0X</sub> | **9** | 7 | 0 | 0 | 0 |
 | 212 | [Mohamed Shadhaan](https://github.com/byytelope) <sub>&#64;byytelope</sub> | **9** | 6 | 1 | 0 | 0 |
-| 213 | [Hussain Shah Jaufar](https://github.com/shahjaufar) <sub>&#64;shahjaufar</sub> | **9** | 6 | 1 | 0 | 0 |
+| 213 | [Shah .J](https://github.com/shahjaufar) <sub>&#64;shahjaufar</sub> | **9** | 6 | 1 | 0 | 0 |
 | 214 | [Mohammad Forhad Reza](https://github.com/mdforhadreza-bd) <sub>&#64;mdforhadreza-bd</sub> | **9** | 6 | 0 | 0 | 0 |
 | 215 | [Shaffan](https://github.com/shaffan09) <sub>&#64;shaffan09</sub> | **9** | 5 | 1 | 0 | 0 |
 | 216 | [Aishath Suha](https://github.com/Aisha1098) <sub>&#64;Aisha1098</sub> | **8** | 7 | 0 | 0 | 0 |

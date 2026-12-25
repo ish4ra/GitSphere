@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 937</sub></a> |
+| <a href="../cuba.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/cuba.md">🔥<br><sub>Contributors</sub><br><sub>🟡 938</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/Aran-tm"><img src="https://avatars.githubusercontent.com/u/113542332?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Aran-tm"><b>Aran</b></a><br><sub>&#64;Aran-tm</sub></td>
-<td align="right"><b>218</b></td>
+<td align="right"><b>216</b></td>
 <td align="right">32</td>
 <td><sub>Habana</sub></td>
 </tr>
@@ -206,24 +206,24 @@
 </tr>
 <tr>
 <td align="right">27</td>
-<td><a href="https://github.com/VIRUSGAMING64"><img src="https://avatars.githubusercontent.com/u/96099442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VIRUSGAMING64"><b>Roger Peña Pérez</b></a><br><sub>&#64;VIRUSGAMING64</sub></td>
-<td align="right"><b>64</b></td>
-<td align="right">15</td>
-<td><sub>Havana</sub></td>
-</tr>
-<tr>
-<td align="right">28</td>
 <td><a href="https://github.com/apierraf"><img src="https://avatars.githubusercontent.com/u/62113914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/apierraf"><b>Adrian Pierra Fuentes</b></a><br><sub>&#64;apierraf</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">38</td>
 <td><sub>Cuba</sub></td>
 </tr>
 <tr>
-<td align="right">29</td>
+<td align="right">28</td>
 <td><a href="https://github.com/kurokykun"><img src="https://avatars.githubusercontent.com/u/54726872?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kurokykun"><b>Miguel Angel Nápoles Molina</b></a><br><sub>&#64;kurokykun</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">14</td>
 <td><sub>Habana,Cuba</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
+<td><a href="https://github.com/VIRUSGAMING64"><img src="https://avatars.githubusercontent.com/u/96099442?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/VIRUSGAMING64"><b>Roger Peña Pérez</b></a><br><sub>&#64;VIRUSGAMING64</sub></td>
+<td align="right"><b>61</b></td>
+<td align="right">15</td>
+<td><sub>Havana</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,594 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,587 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

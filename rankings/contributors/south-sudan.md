@@ -638,15 +638,6 @@
 </tr>
 <tr>
 <td align="right">69</td>
-<td><a href="https://github.com/Anthony-Makur-Marial"><img src="https://avatars.githubusercontent.com/u/199776712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anthony-Makur-Marial"><b>Anthony&#95;Makur&#95;Marial</b></a><br><sub>&#64;Anthony-Makur-Marial · 0 followers</sub></td>
-<td align="right"><b>12</b></td>
-<td align="right">9</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">70</td>
 <td><a href="https://github.com/jDokish"><img src="https://avatars.githubusercontent.com/u/145141121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jDokish"><b>Dokish</b></a><br><sub>&#64;jDokish · 1 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">9</td>
@@ -655,7 +646,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Captanhissen619"><img src="https://avatars.githubusercontent.com/u/124499091?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Captanhissen619"><b>Captan</b></a><br><sub>&#64;Captanhissen619 · 1 followers</sub></td>
 <td align="right"><b>11</b></td>
 <td align="right">7</td>
@@ -664,7 +655,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/CliffLevai"><img src="https://avatars.githubusercontent.com/u/117891017?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CliffLevai"><b>Cliff Levai</b></a><br><sub>&#64;CliffLevai · 4 followers</sub></td>
 <td align="right"><b>10</b></td>
 <td align="right">9</td>
@@ -673,9 +664,18 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/cholditkur-creator"><img src="https://avatars.githubusercontent.com/u/335791703?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cholditkur-creator"><b>Chol Magook Kur</b></a><br><sub>&#64;cholditkur-creator · 1 followers</sub></td>
 <td align="right"><b>10</b></td>
+<td align="right">7</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/Anthony-Makur-Marial"><img src="https://avatars.githubusercontent.com/u/199776712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Anthony-Makur-Marial"><b>Anthony&#95;Makur&#95;Marial</b></a><br><sub>&#64;Anthony-Makur-Marial · 0 followers</sub></td>
+<td align="right"><b>9</b></td>
 <td align="right">7</td>
 <td align="right">0</td>
 <td align="right">0</td>

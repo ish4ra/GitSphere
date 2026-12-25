@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 824</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 828</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -717,10 +717,10 @@
 </tr>
 <tr>
 <td align="right">100</td>
-<td><a href="https://github.com/wesleyruiz2005"><img src="https://avatars.githubusercontent.com/u/123531906?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wesleyruiz2005"><b>Wesley</b></a><br><sub>&#64;wesleyruiz2005</sub></td>
+<td><a href="https://github.com/miaru3d"><img src="https://avatars.githubusercontent.com/u/6921914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/miaru3d"><b>Miaru3d</b></a><br><sub>&#64;miaru3d</sub></td>
 <td align="right"><b>24</b></td>
-<td align="right">28</td>
-<td><sub>Managua, Nicaragua</sub></td>
+<td align="right">21</td>
+<td><sub>Nicaragua</sub></td>
 </tr>
 </tbody>
 </table>
@@ -732,11 +732,11 @@
 
 | # | Developer | Followers | Public repos | Location |
 | --: | :-- | --: | --: | :-- |
-| 101 | [Miaru3d](https://github.com/miaru3d) <sub>&#64;miaru3d</sub> | **24** | 21 | <sub>Nicaragua</sub> |
-| 102 | [Francisco&#95;Melendez](https://github.com/FranciscoMelen10) <sub>&#64;FranciscoMelen10</sub> | **24** | 18 | <sub>Managua - Nicaragua</sub> |
-| 103 | [Enrique Muñoz](https://github.com/enriquemdev) <sub>&#64;enriquemdev</sub> | **23** | 65 | <sub>Nicaragua</sub> |
-| 104 | [Joaquín Zúñiga](https://github.com/jp-zuniga) <sub>&#64;jp-zuniga</sub> | **23** | 38 | <sub>Managua, Nicaragua</sub> |
-| 105 | [Roberto Amador](https://github.com/rjamador) <sub>&#64;rjamador</sub> | **23** | 28 | <sub>Nicaragua</sub> |
+| 101 | [Francisco&#95;Melendez](https://github.com/FranciscoMelen10) <sub>&#64;FranciscoMelen10</sub> | **24** | 18 | <sub>Managua - Nicaragua</sub> |
+| 102 | [Enrique Muñoz](https://github.com/enriquemdev) <sub>&#64;enriquemdev</sub> | **23** | 65 | <sub>Nicaragua</sub> |
+| 103 | [Joaquín Zúñiga](https://github.com/jp-zuniga) <sub>&#64;jp-zuniga</sub> | **23** | 38 | <sub>Managua, Nicaragua</sub> |
+| 104 | [Roberto Amador](https://github.com/rjamador) <sub>&#64;rjamador</sub> | **23** | 28 | <sub>Nicaragua</sub> |
+| 105 | [Wesley](https://github.com/wesleyruiz2005) <sub>&#64;wesleyruiz2005</sub> | **23** | 28 | <sub>Managua, Nicaragua</sub> |
 | 106 | [Jose Davila](https://github.com/josernestodavila) <sub>&#64;josernestodavila</sub> | **23** | 18 | <sub>Nicaragua</sub> |
 | 107 | [Carlos Alonzo Lagos](https://github.com/calonzolg) <sub>&#64;calonzolg</sub> | **23** | 12 | <sub>Managua, Nicaragua</sub> |
 | 108 | [Ernesto Chavez Sanchez](https://github.com/radyz) <sub>&#64;radyz</sub> | **23** | 8 | <sub>Managua, Nicaragua</sub> |
@@ -837,18 +837,18 @@
 | 203 | [Gabriel Alejandro García Angulo](https://github.com/THEGABOALE) <sub>&#64;THEGABOALE</sub> | **14** | 42 | <sub>Managua, Nicaragua</sub> |
 | 204 | [José Gabriel Griffin Silva](https://github.com/gabriel14silva) <sub>&#64;gabriel14silva</sub> | **14** | 36 | <sub>Nicaragua, RACS, Nueva Guinea</sub> |
 | 205 | [Ofilio Herdocia Aráuz](https://github.com/OfilioHA) <sub>&#64;OfilioHA</sub> | **14** | 34 | <sub>Nicaragua</sub> |
-| 206 | [Marvin Antonio Mejia Espinoza](https://github.com/srgmejiam) <sub>&#64;srgmejiam</sub> | **14** | 28 | <sub>Managua - Nicaragua</sub> |
-| 207 | [Cesar Augusto Tapia](https://github.com/C0d3Phys) <sub>&#64;C0d3Phys</sub> | **14** | 26 | <sub>Nicaragua</sub> |
-| 208 | [Wuelber Castillo](https://github.com/wuelcas) <sub>&#64;wuelcas</sub> | **14** | 23 | <sub>Managua, Nicaragua</sub> |
-| 209 | [Fernanda Jovel](https://github.com/ferjovel06) <sub>&#64;ferjovel06</sub> | **14** | 22 | <sub>Nicaragua</sub> |
-| 210 | [Oscar Balladares M.](https://github.com/leftdevel) <sub>&#64;leftdevel</sub> | **14** | 21 | <sub>Nicaragua</sub> |
-| 211 | [Paula Lopez](https://github.com/garcia-lopez) <sub>&#64;garcia-lopez</sub> | **14** | 17 | <sub>Managua, Nicaragua</sub> |
-| 212 | [Manuel Cáceres M.](https://github.com/mcaceresDev) <sub>&#64;mcaceresDev</sub> | **14** | 17 | <sub>Nicaragua, Carazo</sub> |
-| 213 | [Renchi Meléndez](https://github.com/frabelle) <sub>&#64;frabelle</sub> | **14** | 16 | <sub>Managua, Nicaragua</sub> |
-| 214 | [Marilla](https://github.com/marilla1) <sub>&#64;marilla1</sub> | **14** | 5 | <sub>Managua, Nicaragua</sub> |
-| 215 | [IZANAMI](https://github.com/Izanami1618) <sub>&#64;Izanami1618</sub> | **14** | 2 | <sub>Granada,Nicaragua</sub> |
-| 216 | [EddyDevv](https://github.com/EddyDevv) <sub>&#64;EddyDevv</sub> | **14** | 1 | <sub>Managua, Nicaragua</sub> |
-| 217 | [Douglas Ramos](https://github.com/dramos007) <sub>&#64;dramos007</sub> | **14** | 0 | <sub>Managua, Nicaragua</sub> |
+| 206 | [Cesar Augusto Tapia](https://github.com/C0d3Phys) <sub>&#64;C0d3Phys</sub> | **14** | 26 | <sub>Nicaragua</sub> |
+| 207 | [Wuelber Castillo](https://github.com/wuelcas) <sub>&#64;wuelcas</sub> | **14** | 23 | <sub>Managua, Nicaragua</sub> |
+| 208 | [Fernanda Jovel](https://github.com/ferjovel06) <sub>&#64;ferjovel06</sub> | **14** | 22 | <sub>Nicaragua</sub> |
+| 209 | [Oscar Balladares M.](https://github.com/leftdevel) <sub>&#64;leftdevel</sub> | **14** | 21 | <sub>Nicaragua</sub> |
+| 210 | [Paula Lopez](https://github.com/garcia-lopez) <sub>&#64;garcia-lopez</sub> | **14** | 17 | <sub>Managua, Nicaragua</sub> |
+| 211 | [Manuel Cáceres M.](https://github.com/mcaceresDev) <sub>&#64;mcaceresDev</sub> | **14** | 17 | <sub>Nicaragua, Carazo</sub> |
+| 212 | [Renchi Meléndez](https://github.com/frabelle) <sub>&#64;frabelle</sub> | **14** | 16 | <sub>Managua, Nicaragua</sub> |
+| 213 | [Marilla](https://github.com/marilla1) <sub>&#64;marilla1</sub> | **14** | 5 | <sub>Managua, Nicaragua</sub> |
+| 214 | [IZANAMI](https://github.com/Izanami1618) <sub>&#64;Izanami1618</sub> | **14** | 2 | <sub>Granada,Nicaragua</sub> |
+| 215 | [EddyDevv](https://github.com/EddyDevv) <sub>&#64;EddyDevv</sub> | **14** | 1 | <sub>Managua, Nicaragua</sub> |
+| 216 | [Douglas Ramos](https://github.com/dramos007) <sub>&#64;dramos007</sub> | **14** | 0 | <sub>Managua, Nicaragua</sub> |
+| 217 | [Marvin Antonio Mejia Espinoza](https://github.com/srgmejiam) <sub>&#64;srgmejiam</sub> | **14** | 0 | <sub>Managua - Nicaragua</sub> |
 | 218 | [Edgard Aviles](https://github.com/eavilesmejia) <sub>&#64;eavilesmejia</sub> | **13** | 75 | <sub>Nicaragua</sub> |
 | 219 | [Agustín Amaya](https://github.com/bluehat8) <sub>&#64;bluehat8</sub> | **13** | 63 | <sub>Managua, Nicaragua</sub> |
 | 220 | [Westly Meza](https://github.com/WestAMZ) <sub>&#64;WestAMZ</sub> | **13** | 63 | <sub>Nicaragua</sub> |
@@ -1668,7 +1668,7 @@
 | :-- | --: | :-- | :-- |
 | Managua | 297 | ████████ | #14 <a href="https://github.com/soyjimmysaenz">&#64;soyjimmysaenz</a> |
 | Masaya | 11 | ▎ | #70 <a href="https://github.com/Cvga">&#64;Cvga</a> |
-| Managua - Nicaragua | 9 | ▎ | #102 <a href="https://github.com/FranciscoMelen10">&#64;FranciscoMelen10</a> |
+| Managua - Nicaragua | 9 | ▎ | #101 <a href="https://github.com/FranciscoMelen10">&#64;FranciscoMelen10</a> |
 | Granada | 9 | ▎ | #131 <a href="https://github.com/Remy349">&#64;Remy349</a> |
 | Nueva Guinea | 7 | ▎ | #44 <a href="https://github.com/darwinsalinas">&#64;darwinsalinas</a> |
 | León | 7 | ▎ | #57 <a href="https://github.com/slzno">&#64;slzno</a> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,616 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 105 of 112 in round 1.
+- **Location discovery:** term 108 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Western Europe</sub>
 
-| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
+| <a href="../germany.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/germany.md">🔥<br><sub>Contributors</sub><br><sub>🟡 996</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/schacon"><img src="https://avatars.githubusercontent.com/u/70?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/schacon"><b>Scott Chacon</b></a><br><sub>&#64;schacon</sub></td>
-<td align="right"><b>14,709</b></td>
+<td align="right"><b>14,704</b></td>
 <td align="right">249</td>
 <td><sub>Berlin, Germany</sub></td>
 </tr>
@@ -641,7 +641,7 @@
 <tr>
 <td align="right">89</td>
 <td><a href="https://github.com/arn-c0de"><img src="https://avatars.githubusercontent.com/u/203662743?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/arn-c0de"><b>arn</b></a><br><sub>&#64;arn-c0de</sub></td>
-<td align="right"><b>2,221</b></td>
+<td align="right"><b>2,222</b></td>
 <td align="right">26</td>
 <td><sub>Germany</sub></td>
 </tr>
@@ -778,7 +778,7 @@
 | 144 | [Linus Henze](https://github.com/LinusHenze) <sub>&#64;LinusHenze</sub> | **1,567** | 12 | <sub>Germany</sub> |
 | 145 | [Daniel Mendler](https://github.com/minad) <sub>&#64;minad</sub> | **1,565** | 175 | <sub>Germany</sub> |
 | 146 | [Arctic Ice Studio](https://github.com/arcticicestudio) <sub>&#64;arcticicestudio</sub> | **1,553** | 7 | <sub>$HOME/Germany</sub> |
-| 147 | [Mahipal](https://github.com/mukul975) <sub>&#64;mukul975</sub> | **1,541** | 35 | <sub>Berlin</sub> |
+| 147 | [Mahipal](https://github.com/mukul975) <sub>&#64;mukul975</sub> | **1,544** | 35 | <sub>Berlin</sub> |
 | 148 | [Leah Neukirchen](https://github.com/leahneukirchen) <sub>&#64;leahneukirchen</sub> | **1,540** | 213 | <sub>Munich, Germany</sub> |
 | 149 | [Edzer Pebesma](https://github.com/edzer) <sub>&#64;edzer</sub> | **1,522** | 181 | <sub>Münster, Germany</sub> |
 | 150 | [chriseth](https://github.com/chriseth) <sub>&#64;chriseth</sub> | **1,511** | 95 | <sub>Berlin</sub> |
@@ -877,7 +877,7 @@
 | 243 | [Friedel Ziegelmayer](https://github.com/dignifiedquire) <sub>&#64;dignifiedquire</sub> | **1,042** | 552 | <sub>Germany</sub> |
 | 244 | [Lars Vogel](https://github.com/vogella) <sub>&#64;vogella</sub> | **1,041** | 127 | <sub>Hamburg</sub> |
 | 245 | [Filipe Coelho](https://github.com/falkTX) <sub>&#64;falkTX</sub> | **1,037** | 128 | <sub>Berlin, Germany</sub> |
-| 246 | [kpcyrd](https://github.com/kpcyrd) <sub>&#64;kpcyrd</sub> | **1,032** | 474 | <sub>Hamburg, Germany</sub> |
+| 246 | [kpcyrd](https://github.com/kpcyrd) <sub>&#64;kpcyrd</sub> | **1,033** | 474 | <sub>Hamburg, Germany</sub> |
 | 247 | [Gerrit Grunwald](https://github.com/HanSolo) <sub>&#64;HanSolo</sub> | **1,030** | 229 | <sub>Muenster, Germany</sub> |
 | 248 | [Vitor Alencar](https://github.com/vitormalencar) <sub>&#64;vitormalencar</sub> | **1,029** | 51 | <sub>Berlin Germany</sub> |
 | 249 | [David Chambers](https://github.com/davidchambers) <sub>&#64;davidchambers</sub> | **1,027** | 108 | <sub>Berlin</sub> |

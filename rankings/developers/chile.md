@@ -333,23 +333,23 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/Giszmo"><img src="https://avatars.githubusercontent.com/u/96378?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Giszmo"><b>Leo Wandersleb</b></a><br><sub>&#64;Giszmo</sub></td>
-<td align="right"><b>237</b></td>
+<td align="right"><b>236</b></td>
 <td align="right">98</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">46</td>
-<td><a href="https://github.com/aastroza"><img src="https://avatars.githubusercontent.com/u/8590877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aastroza"><b>Alonso Astroza Tagle</b></a><br><sub>&#64;aastroza</sub></td>
-<td align="right"><b>236</b></td>
-<td align="right">116</td>
-<td><sub>Santiago, Chile</sub></td>
-</tr>
-<tr>
-<td align="right">47</td>
 <td><a href="https://github.com/matmartinez"><img src="https://avatars.githubusercontent.com/u/2999694?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matmartinez"><b>Matías Martínez</b></a><br><sub>&#64;matmartinez</sub></td>
 <td align="right"><b>236</b></td>
 <td align="right">30</td>
 <td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">47</td>
+<td><a href="https://github.com/aastroza"><img src="https://avatars.githubusercontent.com/u/8590877?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aastroza"><b>Alonso Astroza Tagle</b></a><br><sub>&#64;aastroza</sub></td>
+<td align="right"><b>235</b></td>
+<td align="right">116</td>
+<td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
 <td align="right">48</td>
@@ -381,17 +381,17 @@
 </tr>
 <tr>
 <td align="right">52</td>
+<td><a href="https://github.com/bgm"><img src="https://avatars.githubusercontent.com/u/26081543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgm"><b>José Benavente</b></a><br><sub>&#64;bgm</sub></td>
+<td align="right"><b>227</b></td>
+<td align="right">53</td>
+<td><sub>Chile</sub></td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/lopezjurip"><img src="https://avatars.githubusercontent.com/u/7570744?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lopezjurip"><b>Patricio López Juri</b></a><br><sub>&#64;lopezjurip</sub></td>
 <td align="right"><b>226</b></td>
 <td align="right">141</td>
 <td><sub>Santiago, Chile</sub></td>
-</tr>
-<tr>
-<td align="right">53</td>
-<td><a href="https://github.com/bgm"><img src="https://avatars.githubusercontent.com/u/26081543?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bgm"><b>José Benavente</b></a><br><sub>&#64;bgm</sub></td>
-<td align="right"><b>226</b></td>
-<td align="right">53</td>
-<td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">54</td>
@@ -431,7 +431,7 @@
 <tr>
 <td align="right">59</td>
 <td><a href="https://github.com/vicenteconejerosdelacruz"><img src="https://avatars.githubusercontent.com/u/10147674?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vicenteconejerosdelacruz"><b>Vicente Conejeros de la Cruz</b></a><br><sub>&#64;vicenteconejerosdelacruz</sub></td>
-<td align="right"><b>211</b></td>
+<td align="right"><b>212</b></td>
 <td align="right">10</td>
 <td><sub>Chile</sub></td>
 </tr>
@@ -528,16 +528,16 @@
 </tr>
 <tr>
 <td align="right">73</td>
-<td><a href="https://github.com/jlobos"><img src="https://avatars.githubusercontent.com/u/11975868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlobos"><b>Lobito</b></a><br><sub>&#64;jlobos</sub></td>
+<td><a href="https://github.com/vinavfx"><img src="https://avatars.githubusercontent.com/u/40272695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinavfx"><b>Francisco Contreras</b></a><br><sub>&#64;vinavfx</sub></td>
 <td align="right"><b>192</b></td>
-<td align="right">46</td>
+<td align="right">15</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
-<td><a href="https://github.com/vinavfx"><img src="https://avatars.githubusercontent.com/u/40272695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vinavfx"><b>Francisco Contreras</b></a><br><sub>&#64;vinavfx</sub></td>
-<td align="right"><b>192</b></td>
-<td align="right">15</td>
+<td><a href="https://github.com/jlobos"><img src="https://avatars.githubusercontent.com/u/11975868?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jlobos"><b>Lobito</b></a><br><sub>&#64;jlobos</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">46</td>
 <td><sub>Chile</sub></td>
 </tr>
 <tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,492 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

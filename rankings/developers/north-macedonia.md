@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 754</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 757</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -980,10 +980,10 @@
 | 338 | [Burak Kaygusuzoglu](https://github.com/burakkaygusuzoglu) <sub>&#64;burakkaygusuzoglu</sub> | **9** | 26 | <sub>Skopje North Macedonia</sub> |
 | 339 | [Nikola Dulev](https://github.com/dulev23) <sub>&#64;dulev23</sub> | **9** | 25 | <sub>Strumica</sub> |
 | 340 | [Makedonka Tochevska](https://github.com/makedonkatochevska) <sub>&#64;makedonkatochevska</sub> | **9** | 22 | <sub>Macedonia</sub> |
-| 341 | [Stefan Vasilevski](https://github.com/Skols93) <sub>&#64;Skols93</sub> | **9** | 22 | <sub>Skopje, Macedonia</sub> |
-| 342 | [Filip Tashkoski](https://github.com/ftaskoski) <sub>&#64;ftaskoski</sub> | **9** | 21 | <sub>Macedonia,Skopje</sub> |
-| 343 | [Marko Ivanovski](https://github.com/Marko-Ivanovski) <sub>&#64;Marko-Ivanovski</sub> | **9** | 21 | <sub>North Macedonia</sub> |
-| 344 | [Nadica Dimitrovska](https://github.com/nadicadimitrovska) <sub>&#64;nadicadimitrovska</sub> | **9** | 21 | <sub>Skopje, Macedonia</sub> |
+| 341 | [Nadica Dimitrovska](https://github.com/nadicadimitrovska) <sub>&#64;nadicadimitrovska</sub> | **9** | 22 | <sub>Skopje, Macedonia</sub> |
+| 342 | [Stefan Vasilevski](https://github.com/Skols93) <sub>&#64;Skols93</sub> | **9** | 22 | <sub>Skopje, Macedonia</sub> |
+| 343 | [Filip Tashkoski](https://github.com/ftaskoski) <sub>&#64;ftaskoski</sub> | **9** | 21 | <sub>Macedonia,Skopje</sub> |
+| 344 | [Marko Ivanovski](https://github.com/Marko-Ivanovski) <sub>&#64;Marko-Ivanovski</sub> | **9** | 21 | <sub>North Macedonia</sub> |
 | 345 | [Dejan Ivkovski](https://github.com/DekoIvko) <sub>&#64;DekoIvko</sub> | **9** | 19 | <sub>Skopje, Macedonia</sub> |
 | 346 | [Stefan](https://github.com/stefantrajanov) <sub>&#64;stefantrajanov</sub> | **9** | 18 | <sub>Skopje, Macedonia</sub> |
 | 347 | [SwiftM](https://github.com/swiftmg0d) <sub>&#64;swiftmg0d</sub> | **9** | 18 | <sub>Macedonia</sub> |

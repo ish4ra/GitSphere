@@ -39,14 +39,14 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/jadijadi"><img src="https://avatars.githubusercontent.com/u/1290639?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jadijadi"><b>Jadi</b></a><br><sub>&#64;jadijadi</sub></td>
-<td align="right"><b>25,566</b></td>
+<td align="right"><b>25,568</b></td>
 <td align="right">123</td>
 <td><sub>Canada</sub></td>
 </tr>
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/developit"><img src="https://avatars.githubusercontent.com/u/105127?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/developit"><b>Jason Miller</b></a><br><sub>&#64;developit</sub></td>
-<td align="right"><b>13,583</b></td>
+<td align="right"><b>13,578</b></td>
 <td align="right">351</td>
 <td><sub>Hamilton, Ontario, Canada</sub></td>
 </tr>
@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/brentvatne"><img src="https://avatars.githubusercontent.com/u/90494?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/brentvatne"><b>Brent Vatne</b></a><br><sub>&#64;brentvatne</sub></td>
-<td align="right"><b>4,550</b></td>
+<td align="right"><b>4,553</b></td>
 <td align="right">655</td>
 <td><sub>Vancouver, Canada</sub></td>
 </tr>
@@ -333,7 +333,7 @@
 <tr>
 <td align="right">45</td>
 <td><a href="https://github.com/michaelshimeles"><img src="https://avatars.githubusercontent.com/u/69605071?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/michaelshimeles"><b>Michael Shimeles</b></a><br><sub>&#64;michaelshimeles</sub></td>
-<td align="right"><b>3,064</b></td>
+<td align="right"><b>3,065</b></td>
 <td align="right">76</td>
 <td><sub>Toronto</sub></td>
 </tr>
@@ -923,7 +923,7 @@
 | 281 | [Xinyu Chen](https://github.com/xinychen) <sub>&#64;xinychen</sub> | **735** | 33 | <sub>Montreal, Canada</sub> |
 | 282 | [.ruby](https://github.com/ruby0x1) <sub>&#64;ruby0x1</sub> | **734** | 11 | <sub>Vancouver, Canada</sub> |
 | 283 | [m0dE](https://github.com/bboym0de) <sub>&#64;bboym0de</sub> | **732** | 67 | <sub>Canada</sub> |
-| 284 | [Felicitas Pojtinger](https://github.com/pojntfx) <sub>&#64;pojntfx</sub> | **725** | 225 | <sub>Vancouver, BC</sub> |
+| 284 | [Felicitas Pojtinger](https://github.com/pojntfx) <sub>&#64;pojntfx</sub> | **726** | 225 | <sub>Vancouver, BC</sub> |
 | 285 | [Ankita Kulkarni](https://github.com/kulkarniankita) <sub>&#64;kulkarniankita</sub> | **724** | 94 | <sub>Toronto, ON</sub> |
 | 286 | [Zhmin Zhao](https://github.com/zhimin-z) <sub>&#64;zhimin-z</sub> | **724** | 36 | <sub>Canada</sub> |
 | 287 | [iH8sn0w](https://github.com/iH8sn0w) <sub>&#64;iH8sn0w</sub> | **724** | 26 | <sub>Toronto, Canada</sub> |
@@ -1036,9 +1036,9 @@
 | 394 | [Scott Schiller](https://github.com/scottschiller) <sub>&#64;scottschiller</sub> | **553** | 15 | <sub>Canada</sub> |
 | 395 | [Iuri Matias](https://github.com/iurimatias) <sub>&#64;iurimatias</sub> | **550** | 111 | <sub>Canada</sub> |
 | 396 | [Janet A. Carr](https://github.com/janetacarr) <sub>&#64;janetacarr</sub> | **547** | 58 | <sub>Toronto, ON</sub> |
-| 397 | [Charles Milette](https://github.com/sylveon) <sub>&#64;sylveon</sub> | **545** | 38 | <sub>Montreal, Canada</sub> |
-| 398 | [Caleb Bell](https://github.com/CalebBell) <sub>&#64;CalebBell</sub> | **545** | 18 | <sub>Calgary</sub> |
-| 399 | [Sadegh Hayeri](https://github.com/SadeghHayeri) <sub>&#64;SadeghHayeri</sub> | **544** | 99 | <sub>Canada</sub> |
+| 397 | [Sadegh Hayeri](https://github.com/SadeghHayeri) <sub>&#64;SadeghHayeri</sub> | **545** | 99 | <sub>Canada</sub> |
+| 398 | [Charles Milette](https://github.com/sylveon) <sub>&#64;sylveon</sub> | **545** | 38 | <sub>Montreal, Canada</sub> |
+| 399 | [Caleb Bell](https://github.com/CalebBell) <sub>&#64;CalebBell</sub> | **545** | 18 | <sub>Calgary</sub> |
 | 400 | [benui](https://github.com/benui-dev) <sub>&#64;benui-dev</sub> | **541** | 24 | <sub>Canada</sub> |
 | 401 | [Daniel Nephin](https://github.com/dnephin) <sub>&#64;dnephin</sub> | **540** | 219 | <sub>Toronto</sub> |
 | 402 | [Philippe Arteau](https://github.com/h3xstream) <sub>&#64;h3xstream</sub> | **539** | 104 | <sub>Montreal, Canada</sub> |

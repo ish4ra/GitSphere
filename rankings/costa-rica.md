@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/costa-rica.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
-<td><img src="https://github.com/Solvosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Solvosoft/djreservation"><b>Solvosoft/djreservation</b></a><br><sub>Django reservation system</sub></td>
-<td align="right"><b>111</b></td>
-<td align="right">36</td>
-<td>Python</td>
-</tr>
-<tr>
-<td align="right">57</td>
 <td><img src="https://github.com/faritvidal.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/faritvidal/Config-Traefik-2.2.X"><b>faritvidal/Config-Traefik-2.2.X</b></a><br><sub>This is a repository that you create in order to have some scenarios in which you can use Traefik efficiently, it has a…</sub></td>
 <td align="right"><b>111</b></td>
 <td align="right">17</td>
 <td>—</td>
+</tr>
+<tr>
+<td align="right">57</td>
+<td><img src="https://github.com/Solvosoft.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Solvosoft/djreservation"><b>Solvosoft/djreservation</b></a><br><sub>Django reservation system</sub></td>
+<td align="right"><b>110</b></td>
+<td align="right">36</td>
+<td>Python</td>
 </tr>
 <tr>
 <td align="right">58</td>

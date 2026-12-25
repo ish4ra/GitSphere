@@ -225,7 +225,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/Kinterious69"><img src="https://avatars.githubusercontent.com/u/188312123?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Kinterious69"><b>sulayman kinteh</b></a><br><sub>&#64;Kinterious69 · 0 followers</sub></td>
-<td align="right"><b>147</b></td>
+<td align="right"><b>148</b></td>
 <td align="right">139</td>
 <td align="right">0</td>
 <td align="right">0</td>

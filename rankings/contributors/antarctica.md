@@ -521,6 +521,15 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><a href="https://github.com/DoctorM4id"><img src="https://avatars.githubusercontent.com/u/125159516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoctorM4id"><b>DoctorM4id</b></a><br><sub>&#64;DoctorM4id · 0 followers</sub></td>
+<td align="right"><b>272</b></td>
+<td align="right">264</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">4</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><a href="https://github.com/walterwhite-69"><img src="https://avatars.githubusercontent.com/u/118616388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/walterwhite-69"><b>Walter</b></a><br><sub>&#64;walterwhite-69 · 258 followers</sub></td>
 <td align="right"><b>272</b></td>
 <td align="right">242</td>
@@ -529,7 +538,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/Archos-Audit-Origin-Sentinel-0-Sigma"><img src="https://avatars.githubusercontent.com/u/209541222?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Archos-Audit-Origin-Sentinel-0-Sigma"><b>Archos-Audit-Origin-Sentinel-0-Sigma</b></a><br><sub>&#64;Archos-Audit-Origin-Sentinel-0-Sigma · 0 followers</sub></td>
 <td align="right"><b>268</b></td>
 <td align="right">262</td>
@@ -538,7 +547,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">58</td>
+<td align="right">59</td>
 <td><a href="https://github.com/ahitagnied"><img src="https://avatars.githubusercontent.com/u/157437641?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ahitagnied"><b>Ahi</b></a><br><sub>&#64;ahitagnied · 8 followers</sub></td>
 <td align="right"><b>260</b></td>
 <td align="right">220</td>
@@ -547,22 +556,13 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">59</td>
+<td align="right">60</td>
 <td><a href="https://github.com/versecafe"><img src="https://avatars.githubusercontent.com/u/147033096?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/versecafe"><b>versecafe</b></a><br><sub>&#64;versecafe · 59 followers</sub></td>
 <td align="right"><b>258</b></td>
 <td align="right">92</td>
 <td align="right">89</td>
 <td align="right">10</td>
 <td align="right">52</td>
-</tr>
-<tr>
-<td align="right">60</td>
-<td><a href="https://github.com/DoctorM4id"><img src="https://avatars.githubusercontent.com/u/125159516?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/DoctorM4id"><b>DoctorM4id</b></a><br><sub>&#64;DoctorM4id · 0 followers</sub></td>
-<td align="right"><b>236</b></td>
-<td align="right">228</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">4</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -1410,7 +1410,7 @@
 | 4 | [Yian](https://github.com/shangyian) <sub>&#64;shangyian</sub> | **73** | #7 |
 | 5 | [Rushil](https://github.com/MntRushmore) <sub>&#64;MntRushmore</sub> | **64** | #6 |
 | 6 | [Joel Cato](https://github.com/joelcato) <sub>&#64;joelcato</sub> | **62** | #83 |
-| 7 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **52** | #59 |
+| 7 | [versecafe](https://github.com/versecafe) <sub>&#64;versecafe</sub> | **52** | #60 |
 | 8 | [Harry White](https://github.com/SM260845) <sub>&#64;SM260845</sub> | **48** | #63 |
 | 9 | [Penguin](https://github.com/PenguinDOOM) <sub>&#64;PenguinDOOM</sub> | **47** | #25 |
 | 10 | [Azad](https://github.com/ethicnology) <sub>&#64;ethicnology</sub> | **37** | #1 |

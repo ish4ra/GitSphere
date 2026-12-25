@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 905</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 909</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -304,17 +304,17 @@
 </tr>
 <tr>
 <td align="right">41</td>
-<td><a href="https://github.com/elmur0d11"><img src="https://avatars.githubusercontent.com/u/171179909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmur0d11"><b>Elmurod Torayev</b></a><br><sub>&#64;elmur0d11</sub></td>
+<td><a href="https://github.com/shoxa0707"><img src="https://avatars.githubusercontent.com/u/101471964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoxa0707"><b>Shaxboz Zohidov</b></a><br><sub>&#64;shoxa0707</sub></td>
 <td align="right"><b>236</b></td>
-<td align="right">33</td>
-<td><sub>Uzbekistan</sub></td>
+<td align="right">25</td>
+<td><sub>Tashkent and Karshi cities, Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">42</td>
-<td><a href="https://github.com/shoxa0707"><img src="https://avatars.githubusercontent.com/u/101471964?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoxa0707"><b>Shaxboz Zohidov</b></a><br><sub>&#64;shoxa0707</sub></td>
+<td><a href="https://github.com/elmur0d11"><img src="https://avatars.githubusercontent.com/u/171179909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elmur0d11"><b>Elmurod Torayev</b></a><br><sub>&#64;elmur0d11</sub></td>
 <td align="right"><b>235</b></td>
-<td align="right">25</td>
-<td><sub>Tashkent and Karshi cities, Uzbekistan</sub></td>
+<td align="right">33</td>
+<td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
 <td align="right">43</td>
@@ -327,7 +327,7 @@
 <td align="right">44</td>
 <td><a href="https://github.com/bexgboost"><img src="https://avatars.githubusercontent.com/u/56342698?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bexgboost"><b>Bex Tuychiev</b></a><br><sub>&#64;bexgboost</sub></td>
 <td align="right"><b>230</b></td>
-<td align="right">32</td>
+<td align="right">33</td>
 <td><sub>Uzbekistan</sub></td>
 </tr>
 <tr>
@@ -390,7 +390,7 @@
 <td align="right">53</td>
 <td><a href="https://github.com/aslbekDev07"><img src="https://avatars.githubusercontent.com/u/163289772?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aslbekDev07"><b>Asilbek Suvonov</b></a><br><sub>&#64;aslbekDev07</sub></td>
 <td align="right"><b>211</b></td>
-<td align="right">1</td>
+<td align="right">2</td>
 <td><sub>Karshi, Tashkent, Uzbekistan</sub></td>
 </tr>
 <tr>

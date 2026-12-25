@@ -829,8 +829,8 @@
 | 195 | [Alhagie Kebba Nyass](https://github.com/Kebba-Nyass) <sub>&#64;Kebba-Nyass</sub> | **0** | 12 | <sub>The Gambia, Banjul</sub> |
 | 196 | [Yusupha Sinjanka](https://github.com/YusuphaSinjanka) <sub>&#64;YusuphaSinjanka</sub> | **0** | 12 | <sub>Fajara, The Gambia</sub> |
 | 197 | [Bachie I Sissoko](https://github.com/bachie-star) <sub>&#64;bachie-star</sub> | **0** | 11 | <sub>Kanifing</sub> |
-| 198 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **0** | 10 | <sub>Gambia</sub> |
-| 199 | [sulayman kinteh](https://github.com/Kinterious69) <sub>&#64;Kinterious69</sub> | **0** | 10 | <sub>The Gambia</sub> |
+| 198 | [sulayman kinteh](https://github.com/Kinterious69) <sub>&#64;Kinterious69</sub> | **0** | 11 | <sub>The Gambia</sub> |
+| 199 | [Mariam](https://github.com/CisseK) <sub>&#64;CisseK</sub> | **0** | 10 | <sub>Gambia</sub> |
 | 200 | [Sarah Shuman](https://github.com/SarahShumann) <sub>&#64;SarahShumann</sub> | **0** | 10 | <sub>The Gambia</sub> |
 | 201 | [Alagie Bah](https://github.com/alas2026) <sub>&#64;alas2026</sub> | **0** | 9 | <sub>Brufut</sub> |
 | 202 | [Abubacarr Keita](https://github.com/kTron-beep) <sub>&#64;kTron-beep</sub> | **0** | 9 | <sub>Gambia</sub> |

@@ -6,9 +6,9 @@
 "terms": {"count":118,"fingerprint":"118:20a0d4d2"},
 "termIndex": 0,
 "specIndex": 1,
-"active": {"term":"Peru","kind":"organizations","queue":[{"metric":[0,50000000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-24T22:16:42.704Z","stats":{"splits":1,"leaves":1,"pages":1}},
+"active": {"term":"Peru","kind":"organizations","queue":[{"metric":[0,6250000],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-12-24T22:16:42.704Z","stats":{"splits":4,"leaves":4,"pages":4}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":330,"pages":289,"accounts":12812},
+"stats": {"requests":336,"pages":292,"accounts":12812},
 "updatedAt": "2026-12-24T22:16:42.704Z"
 }

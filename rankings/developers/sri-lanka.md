@@ -564,30 +564,30 @@
 <tr>
 <td align="right">78</td>
 <td><a href="https://github.com/Eranda724"><img src="https://avatars.githubusercontent.com/u/169965407?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Eranda724"><b>Eranda Jayasinghe</b></a><br><sub>&#64;Eranda724</sub></td>
-<td align="right"><b>226</b></td>
+<td align="right"><b>225</b></td>
 <td align="right">69</td>
 <td><sub>Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">79</td>
-<td><a href="https://github.com/thenuka99"><img src="https://avatars.githubusercontent.com/u/65975721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thenuka99"><b>Janith Thenuka Herath</b></a><br><sub>&#64;thenuka99</sub></td>
-<td align="right"><b>222</b></td>
-<td align="right">54</td>
-<td><sub>Dehiwala-Mount Lavinia ,Sri Lanka</sub></td>
-</tr>
-<tr>
-<td align="right">80</td>
 <td><a href="https://github.com/lakmalrupasinghe"><img src="https://avatars.githubusercontent.com/u/7529618?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lakmalrupasinghe"><b>Lakmal Rupasinghe</b></a><br><sub>&#64;lakmalrupasinghe</sub></td>
 <td align="right"><b>221</b></td>
 <td align="right">253</td>
 <td><sub>Malabe, Sri Lanka</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/chamithgithub"><img src="https://avatars.githubusercontent.com/u/101160440?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/chamithgithub"><b>A.C.Dilshan</b></a><br><sub>&#64;chamithgithub</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">61</td>
 <td><sub>Kalutara,Srilanka</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/thenuka99"><img src="https://avatars.githubusercontent.com/u/65975721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thenuka99"><b>Janith Thenuka Herath</b></a><br><sub>&#64;thenuka99</sub></td>
+<td align="right"><b>220</b></td>
+<td align="right">54</td>
+<td><sub>Dehiwala-Mount Lavinia ,Sri Lanka</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -1673,7 +1673,7 @@
 | Gampaha | 17 | ▋ | #17 <a href="https://github.com/lynx7843">&#64;lynx7843</a> |
 | Jaffna | 8 | ▎ | #132 <a href="https://github.com/sahithyandev">&#64;sahithyandev</a> |
 | Kurunegala | 7 | ▎ | #92 <a href="https://github.com/darkalphaxteam">&#64;darkalphaxteam</a> |
-| Kalutara | 6 | ▎ | #81 <a href="https://github.com/chamithgithub">&#64;chamithgithub</a> |
+| Kalutara | 6 | ▎ | #80 <a href="https://github.com/chamithgithub">&#64;chamithgithub</a> |
 | Panadura | 6 | ▎ | #173 <a href="https://github.com/hiranthaPeiris">&#64;hiranthaPeiris</a> |
 | Horana | 5 | ▏ | #19 <a href="https://github.com/chamodshehanka">&#64;chamodshehanka</a> |
 | Negombo | 5 | ▏ | #274 <a href="https://github.com/HarshaG2005">&#64;HarshaG2005</a> |

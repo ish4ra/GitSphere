@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 995</sub></a> |
+| <a href="../vietnam.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/vietnam.md">🔥<br><sub>Contributors</sub><br><sub>🟡 999</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -795,12 +795,12 @@
 | 161 | [Thanh Le](https://github.com/thanhlmm) <sub>&#64;thanhlmm</sub> | **234** | 120 | <sub>Viet nam</sub> |
 | 162 | [Thuy Ng](https://github.com/thuyngch) <sub>&#64;thuyngch</sub> | **234** | 57 | <sub>Ho Chi Minh city</sub> |
 | 163 | [K E N T](https://github.com/ToVinhKhang) <sub>&#64;ToVinhKhang</sub> | **230** | 28 | <sub>Ho Chi Minh, Vietnam</sub> |
-| 164 | [Nguyễn Quang Minh (NQM)](https://github.com/nqmgaming) <sub>&#64;nqmgaming</sub> | **227** | 155 | <sub>Viet Nam, Phu Tho</sub> |
+| 164 | [Nguyễn Quang Minh (NQM)](https://github.com/nqmgaming) <sub>&#64;nqmgaming</sub> | **228** | 155 | <sub>Viet Nam, Phu Tho</sub> |
 | 165 | [Cuong Ngo](https://github.com/php-cuong) <sub>&#64;php-cuong</sub> | **227** | 94 | <sub>Viet Nam</sub> |
 | 166 | [Jayden](https://github.com/jayden-dang) <sub>&#64;jayden-dang</sub> | **227** | 89 | <sub>VietNam</sub> |
 | 167 | [Lam Tran](https://github.com/tranngoclam) <sub>&#64;tranngoclam</sub> | **227** | 79 | <sub>Vietnam</sub> |
-| 168 | [Trần Hữu Đạt](https://github.com/TranHuuDat2004) <sub>&#64;TranHuuDat2004</sub> | **227** | 51 | <sub>Viet Nam</sub> |
-| 169 | [Bien Pham](https://github.com/kungfulon) <sub>&#64;kungfulon</sub> | **225** | 61 | <sub>Vietnam</sub> |
+| 168 | [Trần Hữu Đạt](https://github.com/TranHuuDat2004) <sub>&#64;TranHuuDat2004</sub> | **226** | 51 | <sub>Viet Nam</sub> |
+| 169 | [Bien Pham](https://github.com/kungfulon) <sub>&#64;kungfulon</sub> | **225** | 62 | <sub>Vietnam</sub> |
 | 170 | [Minh Monmen](https://github.com/minhpq331) <sub>&#64;minhpq331</sub> | **225** | 58 | <sub>Hanoi</sub> |
 | 171 | [Dao Minh Dam](https://github.com/daominhdam) <sub>&#64;daominhdam</sub> | **223** | 257 | <sub>DA NANG, VIETNAM</sub> |
 | 172 | [Devteria](https://github.com/devteria) <sub>&#64;devteria</sub> | **222** | 11 | <sub>Vietnam</sub> |
@@ -808,7 +808,7 @@
 | 174 | [Dong Nguyen](https://github.com/ndaidong) <sub>&#64;ndaidong</sub> | **220** | 13 | <sub>Vietnam</sub> |
 | 175 | [Matt Murahashi Kenichi](https://github.com/sanemat) <sub>&#64;sanemat</sub> | **217** | 342 | <sub>Ho Chi Minh City, Vietnam</sub> |
 | 176 | [Tuan Anh (Leo) Huynh](https://github.com/hta218) <sub>&#64;hta218</sub> | **217** | 209 | <sub>Ha Noi, Viet Nam</sub> |
-| 177 | [Sang Nguyen](https://github.com/sangnguyenplus) <sub>&#64;sangnguyenplus</sub> | **216** | 33 | <sub>Ho Chi Minh, Vietnam</sub> |
+| 177 | [Sang Nguyen](https://github.com/sangnguyenplus) <sub>&#64;sangnguyenplus</sub> | **217** | 33 | <sub>Ho Chi Minh, Vietnam</sub> |
 | 178 | [Duy Do](https://github.com/duydo) <sub>&#64;duydo</sub> | **215** | 113 | <sub>Vietnam</sub> |
 | 179 | [Tran Nguyen Thuong Truong](https://github.com/thuongtruong1009) <sub>&#64;thuongtruong1009</sub> | **213** | 42 | <sub>Ho Chi Minh City - Viet Nam</sub> |
 | 180 | [Hai Phan](https://github.com/ken107) <sub>&#64;ken107</sub> | **210** | 32 | <sub>Vung Tau, Vietnam</sub> |

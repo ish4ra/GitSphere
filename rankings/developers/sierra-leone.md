@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/mmsesay"><img src="https://avatars.githubusercontent.com/u/39523312?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mmsesay"><b>Muhammad Sesay</b></a><br><sub>&#64;mmsesay</sub></td>
-<td align="right"><b>225</b></td>
+<td align="right"><b>226</b></td>
 <td align="right">163</td>
 <td><sub>Freetown, Sierra Leone</sub></td>
 </tr>
@@ -1172,7 +1172,7 @@
 | 522 | [ALPHA BAH](https://github.com/AlphaGandorBah) <sub>&#64;AlphaGandorBah</sub> | **0** | 3 | <sub>Freetown, Sierra Leone</sub> |
 | 523 | [Abdulai Posuwa](https://github.com/aposuwa273-del) <sub>&#64;aposuwa273-del</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
 | 524 | [Abdulai Barrie](https://github.com/babae19) <sub>&#64;babae19</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
-| 525 | [Babs Johnson](https://github.com/BabsJ) <sub>&#64;BabsJ</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
+| 525 | [Charles Babs Johnson](https://github.com/BabsJ) <sub>&#64;BabsJ</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
 | 526 | [Abubakarrkargbo.com](https://github.com/bakarr-dev) <sub>&#64;bakarr-dev</sub> | **0** | 3 | <sub>Freetown,Sierra Leone</sub> |
 | 527 | [Gibrilla Bangura](https://github.com/bangura1987) <sub>&#64;bangura1987</sub> | **0** | 3 | <sub>Sierra Leone</sub> |
 | 528 | [Edward chester](https://github.com/chester-7777) <sub>&#64;chester-7777</sub> | **0** | 3 | <sub>Sierra Leone</sub> |

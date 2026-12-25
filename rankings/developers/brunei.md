@@ -917,15 +917,15 @@
 | 275 | [Kael June](https://github.com/kaeljune91) <sub>&#64;kaeljune91</sub> | **0** | 5 | <sub>Tutong, Brunei Darussalam</sub> |
 | 276 | [Effy](https://github.com/xxvfotia) <sub>&#64;xxvfotia</sub> | **0** | 5 | <sub>Brunei</sub> |
 | 277 | [Wannn](https://github.com/DnshAkml) <sub>&#64;DnshAkml</sub> | **0** | 4 | <sub>Bandar Seri Begawan</sub> |
-| 278 | [Muizzuddin&#95;RR](https://github.com/Muizzuddin75) <sub>&#64;Muizzuddin75</sub> | **0** | 4 | <sub>Brunei Muara</sub> |
-| 279 | [Sabli](https://github.com/Sablihalim) <sub>&#64;Sablihalim</sub> | **0** | 4 | <sub>Brunei</sub> |
-| 280 | [Mohamad Adi Asmawi Bin Arn](https://github.com/StarLePain) <sub>&#64;StarLePain</sub> | **0** | 4 | <sub>Bandar Seri Begawan</sub> |
-| 281 | [usheenesdeadasted](https://github.com/usheenesdeadasted) <sub>&#64;usheenesdeadasted</sub> | **0** | 4 | <sub>Brunei (BN)</sub> |
-| 282 | [weeqeelingham](https://github.com/weeqeelingham) <sub>&#64;weeqeelingham</sub> | **0** | 4 | <sub>Brunei (BN)</sub> |
-| 283 | [diroccosward](https://github.com/diroccosward) <sub>&#64;diroccosward</sub> | **0** | 3 | <sub>Brunei (BN)</sub> |
-| 284 | [anggur](https://github.com/HoJunAng) <sub>&#64;HoJunAng</sub> | **0** | 3 | <sub>Brunei</sub> |
-| 285 | [i.lec](https://github.com/ilecfrombrunei) <sub>&#64;ilecfrombrunei</sub> | **0** | 3 | <sub>Brunei Darussalam</sub> |
-| 286 | [Kadir Zaini](https://github.com/KCrossX) <sub>&#64;KCrossX</sub> | **0** | 3 | <sub>Brunei</sub> |
+| 278 | [Kadir Zaini](https://github.com/KCrossX) <sub>&#64;KCrossX</sub> | **0** | 4 | <sub>Brunei</sub> |
+| 279 | [Muizzuddin&#95;RR](https://github.com/Muizzuddin75) <sub>&#64;Muizzuddin75</sub> | **0** | 4 | <sub>Brunei Muara</sub> |
+| 280 | [Sabli](https://github.com/Sablihalim) <sub>&#64;Sablihalim</sub> | **0** | 4 | <sub>Brunei</sub> |
+| 281 | [Mohamad Adi Asmawi Bin Arn](https://github.com/StarLePain) <sub>&#64;StarLePain</sub> | **0** | 4 | <sub>Bandar Seri Begawan</sub> |
+| 282 | [usheenesdeadasted](https://github.com/usheenesdeadasted) <sub>&#64;usheenesdeadasted</sub> | **0** | 4 | <sub>Brunei (BN)</sub> |
+| 283 | [weeqeelingham](https://github.com/weeqeelingham) <sub>&#64;weeqeelingham</sub> | **0** | 4 | <sub>Brunei (BN)</sub> |
+| 284 | [diroccosward](https://github.com/diroccosward) <sub>&#64;diroccosward</sub> | **0** | 3 | <sub>Brunei (BN)</sub> |
+| 285 | [anggur](https://github.com/HoJunAng) <sub>&#64;HoJunAng</sub> | **0** | 3 | <sub>Brunei</sub> |
+| 286 | [i.lec](https://github.com/ilecfrombrunei) <sub>&#64;ilecfrombrunei</sub> | **0** | 3 | <sub>Brunei Darussalam</sub> |
 | 287 | [Nursyazwani Sani](https://github.com/nursyazwanisani) <sub>&#64;nursyazwanisani</sub> | **0** | 3 | <sub>Brunei Darussalam</sub> |
 | 288 | [Svensec](https://github.com/svensec) <sub>&#64;svensec</sub> | **0** | 3 | <sub>Brunei Darussalam</sub> |
 | 289 | [syahindah nur&#39;ain binti awg md sharol s…](https://github.com/SyahindahNurAin17) <sub>&#64;SyahindahNurAin17</sub> | **0** | 3 | <sub>Brunei</sub> |
@@ -1001,7 +1001,7 @@
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
 | Bandar Seri Begawan | 25 | ████████ | #27 <a href="https://github.com/MadHazz">&#64;MadHazz</a> |
-| Brunei (BN) | 3 | █ | #281 <a href="https://github.com/usheenesdeadasted">&#64;usheenesdeadasted</a> |
+| Brunei (BN) | 3 | █ | #282 <a href="https://github.com/usheenesdeadasted">&#64;usheenesdeadasted</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
 
