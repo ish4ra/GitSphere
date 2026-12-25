@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 879</sub></a> |
+| <a href="../india.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/india.md">🔥<br><sub>Contributors</sub><br><sub>🟡 866</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/krishnaik06"><img src="https://avatars.githubusercontent.com/u/20041231?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/krishnaik06"><b>Krish C Naik</b></a><br><sub>&#64;krishnaik06</sub></td>
-<td align="right"><b>43,610</b></td>
+<td align="right"><b>43,611</b></td>
 <td align="right">349</td>
 <td><sub>Bangalore</sub></td>
 </tr>
@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/sayakpaul"><img src="https://avatars.githubusercontent.com/u/22957388?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sayakpaul"><b>Sayak Paul</b></a><br><sub>&#64;sayakpaul</sub></td>
-<td align="right"><b>3,348</b></td>
+<td align="right"><b>3,349</b></td>
 <td align="right">183</td>
 <td><sub>India</sub></td>
 </tr>

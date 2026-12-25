@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Eastern Asia</sub>
 
-| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 713</sub></a> |
+| <a href="../mongolia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/mongolia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 718</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1162,14 +1162,14 @@
 | 512 | [ankha0109](https://github.com/ankha0109) <sub>&#64;ankha0109</sub> | **3** | 3 | <sub>Mongolia</sub> |
 | 513 | [Dorjsuren](https://github.com/dorjsuren) <sub>&#64;dorjsuren</sub> | **3** | 3 | <sub>Mongolia</sub> |
 | 514 | [Bilegsaikhan](https://github.com/hudagchin) <sub>&#64;hudagchin</sub> | **3** | 3 | <sub>Mongolia Ulaanbaatar</sub> |
-| 515 | [Munkhbayar](https://github.com/munkhbayaryo) <sub>&#64;munkhbayaryo</sub> | **3** | 3 | <sub>Mongolia</sub> |
-| 516 | [Shagj](https://github.com/Shagj) <sub>&#64;Shagj</sub> | **3** | 3 | <sub>Mongolia</sub> |
-| 517 | [Ulziibayar S](https://github.com/ulzii23) <sub>&#64;ulzii23</sub> | **3** | 3 | <sub>Mongolia, Ulaanbaatar city</sub> |
-| 518 | [AustiSeppo](https://github.com/AustiSeppo) <sub>&#64;AustiSeppo</sub> | **3** | 2 | <sub>Mongolia</sub> |
-| 519 | [DocTabs](https://github.com/doctabsapp) <sub>&#64;doctabsapp</sub> | **3** | 2 | <sub>Ulaanbaatar, Mongolia</sub> |
-| 520 | [ediree0](https://github.com/ediree0) <sub>&#64;ediree0</sub> | **3** | 2 | <sub>Mongolia</sub> |
-| 521 | [EmujinSugar](https://github.com/EmujinSugar) <sub>&#64;EmujinSugar</sub> | **3** | 2 | <sub>mongolia</sub> |
-| 522 | [Badrakh](https://github.com/Mellifluousw) <sub>&#64;Mellifluousw</sub> | **3** | 2 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 515 | [Badrakh](https://github.com/Mellifluousw) <sub>&#64;Mellifluousw</sub> | **3** | 3 | <sub>Mongolia, Ulaanbaatar</sub> |
+| 516 | [Munkhbayar](https://github.com/munkhbayaryo) <sub>&#64;munkhbayaryo</sub> | **3** | 3 | <sub>Mongolia</sub> |
+| 517 | [Shagj](https://github.com/Shagj) <sub>&#64;Shagj</sub> | **3** | 3 | <sub>Mongolia</sub> |
+| 518 | [Ulziibayar S](https://github.com/ulzii23) <sub>&#64;ulzii23</sub> | **3** | 3 | <sub>Mongolia, Ulaanbaatar city</sub> |
+| 519 | [AustiSeppo](https://github.com/AustiSeppo) <sub>&#64;AustiSeppo</sub> | **3** | 2 | <sub>Mongolia</sub> |
+| 520 | [DocTabs](https://github.com/doctabsapp) <sub>&#64;doctabsapp</sub> | **3** | 2 | <sub>Ulaanbaatar, Mongolia</sub> |
+| 521 | [ediree0](https://github.com/ediree0) <sub>&#64;ediree0</sub> | **3** | 2 | <sub>Mongolia</sub> |
+| 522 | [EmujinSugar](https://github.com/EmujinSugar) <sub>&#64;EmujinSugar</sub> | **3** | 2 | <sub>mongolia</sub> |
 | 523 | [Erdenechimeg Ulambayar](https://github.com/SochiGera247) <sub>&#64;SochiGera247</sub> | **3** | 2 | <sub>Ulaanbaatar Mongolia</sub> |
 | 524 | [aekhu](https://github.com/aekhu) <sub>&#64;aekhu</sub> | **3** | 1 | <sub>Ulaanbaatar, Mongolia</sub> |
 | 525 | [Batzaya](https://github.com/batzaya16) <sub>&#64;batzaya16</sub> | **3** | 1 | <sub>Ulaanbaatar, Mongolia</sub> |

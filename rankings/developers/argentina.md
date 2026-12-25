@@ -830,17 +830,17 @@
 | 196 | [Phosphorus Moscu](https://github.com/Phosphorus-M) <sub>&#64;Phosphorus-M</sub> | **213** | 175 | <sub>Argentina</sub> |
 | 197 | [bitwiseAr](https://github.com/bitwiseAr) <sub>&#64;bitwiseAr</sub> | **213** | 1 | <sub>Buenos Aires, Argentina</sub> |
 | 198 | [Emmanuel M](https://github.com/EmmanuelMess) <sub>&#64;EmmanuelMess</sub> | **212** | 179 | <sub>Argentina</sub> |
-| 199 | [Jonathan](https://github.com/jd-apprentice) <sub>&#64;jd-apprentice</sub> | **210** | 177 | <sub>Argentina</sub> |
-| 200 | [Mauro Vera](https://github.com/Mauro069) <sub>&#64;Mauro069</sub> | **210** | 88 | <sub>Rosario, Santa Fe, Argentina</sub> |
-| 201 | [Lucas Siles](https://github.com/lucassoliz) <sub>&#64;lucassoliz</sub> | **209** | 17 | <sub>Buenos Aires</sub> |
-| 202 | [Javier Rodriguez](https://github.com/JaviCeRodriguez) <sub>&#64;JaviCeRodriguez</sub> | **208** | 100 | <sub>San Fernando, Buenos Aires, Arg…</sub> |
-| 203 | [Matias Baldanza](https://github.com/matiasbaldanza) <sub>&#64;matiasbaldanza</sub> | **208** | 20 | <sub>Argentina</sub> |
+| 199 | [Mauro Vera](https://github.com/Mauro069) <sub>&#64;Mauro069</sub> | **210** | 88 | <sub>Rosario, Santa Fe, Argentina</sub> |
+| 200 | [Jonathan](https://github.com/jd-apprentice) <sub>&#64;jd-apprentice</sub> | **209** | 177 | <sub>Argentina</sub> |
+| 201 | [Javier Rodriguez](https://github.com/JaviCeRodriguez) <sub>&#64;JaviCeRodriguez</sub> | **208** | 100 | <sub>San Fernando, Buenos Aires, Arg…</sub> |
+| 202 | [Matias Baldanza](https://github.com/matiasbaldanza) <sub>&#64;matiasbaldanza</sub> | **208** | 20 | <sub>Argentina</sub> |
+| 203 | [Lucas Siles](https://github.com/lucassoliz) <sub>&#64;lucassoliz</sub> | **208** | 17 | <sub>Buenos Aires</sub> |
 | 204 | [Matias Gonzalez](https://github.com/matiasngf) <sub>&#64;matiasngf</sub> | **207** | 56 | <sub>Buenos Aires</sub> |
 | 205 | [Tomas Borquez](https://github.com/TomasBorquez) <sub>&#64;TomasBorquez</sub> | **207** | 15 | <sub>Argentina</sub> |
-| 206 | [francisco](https://github.com/paratustra) <sub>&#64;paratustra</sub> | **203** | 5 | <sub>Buenos Aires</sub> |
+| 206 | [francisco](https://github.com/paratustra) <sub>&#64;paratustra</sub> | **203** | 9 | <sub>Buenos Aires</sub> |
 | 207 | [Juan José Scarafía](https://github.com/jjscarafia) <sub>&#64;jjscarafia</sub> | **202** | 62 | <sub>Rosario, Argentina</sub> |
-| 208 | [feliam](https://github.com/feliam) <sub>&#64;feliam</sub> | **201** | 31 | <sub>Argentina</sub> |
-| 209 | [Bastian Greshake Tzovaras](https://github.com/gedankenstuecke) <sub>&#64;gedankenstuecke</sub> | **200** | 171 | <sub>Argentina</sub> |
+| 208 | [Bastian Greshake Tzovaras](https://github.com/gedankenstuecke) <sub>&#64;gedankenstuecke</sub> | **201** | 171 | <sub>Argentina</sub> |
+| 209 | [feliam](https://github.com/feliam) <sub>&#64;feliam</sub> | **201** | 31 | <sub>Argentina</sub> |
 | 210 | [Fer Alarcon](https://github.com/feralarcon1995) <sub>&#64;feralarcon1995</sub> | **199** | 95 | <sub>Ramos Mejia, Buenos Aires , Arg…</sub> |
 | 211 | [PH Reda](https://github.com/phreda4) <sub>&#64;phreda4</sub> | **199** | 24 | <sub>Argentina</sub> |
 | 212 | [Agustín Bergé](https://github.com/K-ballo) <sub>&#64;K-ballo</sub> | **199** | 13 | <sub>Bahía Blanca, Argentina</sub> |
@@ -848,10 +848,10 @@
 | 214 | [Jeremías](https://github.com/JerePrograma) <sub>&#64;JerePrograma</sub> | **196** | 59 | <sub>Argentina</sub> |
 | 215 | [Valentin Barco](https://github.com/ValentinBarco) <sub>&#64;ValentinBarco</sub> | **196** | 14 | <sub>Argentina, Buenos Aires</sub> |
 | 216 | [UTN-FRA. Tecnicaturas en programación](https://github.com/tecnicaturasutnfra) <sub>&#64;tecnicaturasutnfra</sub> | **196** | 2 | <sub>Argentina</sub> |
-| 217 | [David Toledo](https://github.com/DT1010) <sub>&#64;DT1010</sub> | **195** | 0 | <sub>Argentina</sub> |
-| 218 | [Ivan Litteri](https://github.com/ilitteri) <sub>&#64;ilitteri</sub> | **194** | 41 | <sub>Argentina</sub> |
-| 219 | [Alejandro Gonzalo Vera](https://github.com/AlexielArdilla) <sub>&#64;AlexielArdilla</sub> | **194** | 31 | <sub>Argentina</sub> |
-| 220 | [Johanna Palo](https://github.com/JoaPaloBael) <sub>&#64;JoaPaloBael</sub> | **194** | 10 | <sub>Argentina</sub> |
+| 217 | [David Toledo](https://github.com/DT1010) <sub>&#64;DT1010</sub> | **196** | 0 | <sub>Argentina</sub> |
+| 218 | [Alejandro Gonzalo Vera](https://github.com/AlexielArdilla) <sub>&#64;AlexielArdilla</sub> | **195** | 31 | <sub>Argentina</sub> |
+| 219 | [Johanna Palo](https://github.com/JoaPaloBael) <sub>&#64;JoaPaloBael</sub> | **194** | 10 | <sub>Argentina</sub> |
+| 220 | [Ivan Litteri](https://github.com/ilitteri) <sub>&#64;ilitteri</sub> | **193** | 41 | <sub>Argentina</sub> |
 | 221 | [~lmn](https://github.com/lvm) <sub>&#64;lvm</sub> | **192** | 196 | <sub>Argentina</sub> |
 | 222 | [Christian Villegas](https://github.com/chrisvdev) <sub>&#64;chrisvdev</sub> | **192** | 31 | <sub>Argentina</sub> |
 | 223 | [Javier Verón](https://github.com/JavierVeron) <sub>&#64;JavierVeron</sub> | **189** | 105 | <sub>Buenos Aires, Argentina</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 913</sub></a> |
+| <a href="../senegal.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/senegal.md">🔥<br><sub>Contributors</sub><br><sub>🟡 917</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -74,23 +74,23 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/PapiHack"><img src="https://avatars.githubusercontent.com/u/26209571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/PapiHack"><b>Meissa (Papi) Mbaye</b></a><br><sub>&#64;PapiHack</sub></td>
-<td align="right"><b>200</b></td>
+<td align="right"><b>199</b></td>
 <td align="right">110</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">9</td>
+<td><a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takanome-dev"><b>El Hadji Malick Seck</b></a><br><sub>&#64;takanome-dev</sub></td>
+<td align="right"><b>198</b></td>
+<td align="right">141</td>
+<td><sub>Dakar, Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">10</td>
 <td><a href="https://github.com/MedouneSGB"><img src="https://avatars.githubusercontent.com/u/40875400?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MedouneSGB"><b>Médoune Siby Georges Baldé</b></a><br><sub>&#64;MedouneSGB</sub></td>
 <td align="right"><b>198</b></td>
 <td align="right">84</td>
 <td><sub>Dakar</sub></td>
-</tr>
-<tr>
-<td align="right">10</td>
-<td><a href="https://github.com/takanome-dev"><img src="https://avatars.githubusercontent.com/u/79809121?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/takanome-dev"><b>El Hadji Malick Seck</b></a><br><sub>&#64;takanome-dev</sub></td>
-<td align="right"><b>197</b></td>
-<td align="right">141</td>
-<td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">11</td>
@@ -248,24 +248,24 @@
 </tr>
 <tr>
 <td align="right">33</td>
+<td><a href="https://github.com/khadimshiny2-beep"><img src="https://avatars.githubusercontent.com/u/254786202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadimshiny2-beep"><b>CirnoFlame221</b></a><br><sub>&#64;khadimshiny2-beep</sub></td>
+<td align="right"><b>93</b></td>
+<td align="right">12</td>
+<td><sub>Senegal</sub></td>
+</tr>
+<tr>
+<td align="right">34</td>
 <td><a href="https://github.com/aloundoye"><img src="https://avatars.githubusercontent.com/u/45608228?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/aloundoye"><b>Alassane Ndoye</b></a><br><sub>&#64;aloundoye</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">46</td>
 <td><sub>Dakar, Senegal</sub></td>
 </tr>
 <tr>
-<td align="right">34</td>
+<td align="right">35</td>
 <td><a href="https://github.com/alioukahere"><img src="https://avatars.githubusercontent.com/u/12673933?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alioukahere"><b>Mamadou Aliou Diallo</b></a><br><sub>&#64;alioukahere</sub></td>
 <td align="right"><b>90</b></td>
 <td align="right">21</td>
 <td><sub>Dakar, Senegal</sub></td>
-</tr>
-<tr>
-<td align="right">35</td>
-<td><a href="https://github.com/khadimshiny2-beep"><img src="https://avatars.githubusercontent.com/u/254786202?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/khadimshiny2-beep"><b>CirnoFlame221</b></a><br><sub>&#64;khadimshiny2-beep</sub></td>
-<td align="right"><b>90</b></td>
-<td align="right">11</td>
-<td><sub>Senegal</sub></td>
 </tr>
 <tr>
 <td align="right">36</td>
@@ -768,17 +768,17 @@
 | 134 | [Madike Yade](https://github.com/Madike10) <sub>&#64;Madike10</sub> | **33** | 24 | <sub>Dakar</sub> |
 | 135 | [Maïmouna DIALLO](https://github.com/maimounadiallo4) <sub>&#64;maimounadiallo4</sub> | **33** | 22 | <sub>Dakar, Senegal</sub> |
 | 136 | [Ismaila](https://github.com/Izebi) <sub>&#64;Izebi</sub> | **33** | 14 | <sub>Senegal</sub> |
-| 137 | [Fatoumata Binetou TOURE](https://github.com/FMBT) <sub>&#64;FMBT</sub> | **33** | 11 | <sub>Dakar</sub> |
-| 138 | [Mamadou-Faye](https://github.com/Mamadou-Faye) <sub>&#64;Mamadou-Faye</sub> | **33** | 11 | <sub>Dakar, Sénégal</sub> |
-| 139 | [Bonevy Beby](https://github.com/zoulou421) <sub>&#64;zoulou421</sub> | **32** | 212 | <sub>Dakar</sub> |
-| 140 | [Baye Cheikh Fall](https://github.com/baye94) <sub>&#64;baye94</sub> | **32** | 140 | <sub>Dakar</sub> |
-| 141 | [Elie Jean Malo](https://github.com/ElieJnr) <sub>&#64;ElieJnr</sub> | **32** | 92 | <sub>Dakar,Senegal</sub> |
-| 142 | [Matar seck](https://github.com/Matoor95) <sub>&#64;Matoor95</sub> | **32** | 86 | <sub>Senegal</sub> |
-| 143 | [THackSRT](https://github.com/THackSRT) <sub>&#64;THackSRT</sub> | **32** | 86 | <sub>Senegal</sub> |
-| 144 | [Mouhamed El Malick Hanne](https://github.com/mouhamedhanne) <sub>&#64;mouhamedhanne</sub> | **32** | 63 | <sub>Dakar</sub> |
-| 145 | [Mouhamadou Moustapha SISSOKHO](https://github.com/sissokho) <sub>&#64;sissokho</sub> | **32** | 52 | <sub>Thies, Senegal</sub> |
-| 146 | [Emmanuel Ebeh](https://github.com/manuelebeh) <sub>&#64;manuelebeh</sub> | **32** | 22 | <sub>Dakar, Sénégal</sub> |
-| 147 | [lU](https://github.com/lucien-loua) <sub>&#64;lucien-loua</sub> | **32** | 15 | <sub>Dakar, Senegal</sub> |
+| 137 | [Mamadou-Faye](https://github.com/Mamadou-Faye) <sub>&#64;Mamadou-Faye</sub> | **33** | 11 | <sub>Dakar, Sénégal</sub> |
+| 138 | [Bonevy Beby](https://github.com/zoulou421) <sub>&#64;zoulou421</sub> | **32** | 212 | <sub>Dakar</sub> |
+| 139 | [Baye Cheikh Fall](https://github.com/baye94) <sub>&#64;baye94</sub> | **32** | 140 | <sub>Dakar</sub> |
+| 140 | [Elie Jean Malo](https://github.com/ElieJnr) <sub>&#64;ElieJnr</sub> | **32** | 92 | <sub>Dakar,Senegal</sub> |
+| 141 | [Matar seck](https://github.com/Matoor95) <sub>&#64;Matoor95</sub> | **32** | 86 | <sub>Senegal</sub> |
+| 142 | [THackSRT](https://github.com/THackSRT) <sub>&#64;THackSRT</sub> | **32** | 86 | <sub>Senegal</sub> |
+| 143 | [Mouhamed El Malick Hanne](https://github.com/mouhamedhanne) <sub>&#64;mouhamedhanne</sub> | **32** | 63 | <sub>Dakar</sub> |
+| 144 | [Mouhamadou Moustapha SISSOKHO](https://github.com/sissokho) <sub>&#64;sissokho</sub> | **32** | 52 | <sub>Thies, Senegal</sub> |
+| 145 | [Emmanuel Ebeh](https://github.com/manuelebeh) <sub>&#64;manuelebeh</sub> | **32** | 22 | <sub>Dakar, Sénégal</sub> |
+| 146 | [lU](https://github.com/lucien-loua) <sub>&#64;lucien-loua</sub> | **32** | 15 | <sub>Dakar, Senegal</sub> |
+| 147 | [Fatoumata Binetou TOURE](https://github.com/FMBT) <sub>&#64;FMBT</sub> | **32** | 11 | <sub>Dakar</sub> |
 | 148 | [Ousmane BA](https://github.com/Ousmane-ba) <sub>&#64;Ousmane-ba</sub> | **32** | 11 | <sub>Dakar, Senegal</sub> |
 | 149 | [Abdou TOP](https://github.com/abdotop) <sub>&#64;abdotop</sub> | **31** | 22 | <sub>Senegal</sub> |
 | 150 | [MamDrame](https://github.com/MamDrame) <sub>&#64;MamDrame</sub> | **31** | 11 | <sub>Dakar, Sénégal</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,888 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 68 of 124 in round 1.
+- Organizations are excluded. 1,889 attributed developers are tracked; the cutoff is 2 followers.
+- **Location discovery:** term 71 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

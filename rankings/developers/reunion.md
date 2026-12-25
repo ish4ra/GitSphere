@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/pquentin"><img src="https://avatars.githubusercontent.com/u/42327?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pquentin"><b>Quentin Pradet</b></a><br><sub>&#64;pquentin</sub></td>
-<td align="right"><b>192</b></td>
+<td align="right"><b>191</b></td>
 <td align="right">205</td>
 <td><sub>La Réunion</sub></td>
 </tr>

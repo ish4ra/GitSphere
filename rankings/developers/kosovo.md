@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 703</sub></a> |
+| <a href="../kosovo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/kosovo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 704</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1465,11 +1465,11 @@
 | 807 | [doresashukaj](https://github.com/doresashukaj) <sub>&#64;doresashukaj</sub> | **1** | 11 | <sub>Pristina</sub> |
 | 808 | [Erion Bajrami](https://github.com/ErionBajrami) <sub>&#64;ErionBajrami</sub> | **1** | 11 | <sub>Gjilan</sub> |
 | 809 | [Florian Siqani](https://github.com/floriangota) <sub>&#64;floriangota</sub> | **1** | 11 | <sub>Kosova</sub> |
-| 810 | [Altin Pajaziti](https://github.com/AltinPajaziti) <sub>&#64;AltinPajaziti</sub> | **1** | 10 | <sub>Gjilan</sub> |
-| 811 | [endritgojani](https://github.com/endritgojani) <sub>&#64;endritgojani</sub> | **1** | 10 | <sub>Kosovo</sub> |
-| 812 | [Kastriot Selmani](https://github.com/kastriotselmani) <sub>&#64;kastriotselmani</sub> | **1** | 10 | <sub>Prishtine,Kosovo</sub> |
-| 813 | [Ledion Shaljani](https://github.com/ledion122) <sub>&#64;ledion122</sub> | **1** | 10 | <sub>Kosovo</sub> |
-| 814 | [Jeton](https://github.com/notej-k) <sub>&#64;notej-k</sub> | **1** | 10 | <sub>Kosova, Prishtina</sub> |
+| 810 | [Jeton](https://github.com/notej-k) <sub>&#64;notej-k</sub> | **1** | 11 | <sub>Kosova, Prishtina</sub> |
+| 811 | [Altin Pajaziti](https://github.com/AltinPajaziti) <sub>&#64;AltinPajaziti</sub> | **1** | 10 | <sub>Gjilan</sub> |
+| 812 | [endritgojani](https://github.com/endritgojani) <sub>&#64;endritgojani</sub> | **1** | 10 | <sub>Kosovo</sub> |
+| 813 | [Kastriot Selmani](https://github.com/kastriotselmani) <sub>&#64;kastriotselmani</sub> | **1** | 10 | <sub>Prishtine,Kosovo</sub> |
+| 814 | [Ledion Shaljani](https://github.com/ledion122) <sub>&#64;ledion122</sub> | **1** | 10 | <sub>Kosovo</sub> |
 | 815 | [Sejjid Gashi](https://github.com/sididev96) <sub>&#64;sididev96</sub> | **1** | 10 | <sub>Kosovo</sub> |
 | 816 | [Albert](https://github.com/AlbertBislimi) <sub>&#64;AlbertBislimi</sub> | **1** | 9 | <sub>Kosovo</sub> |
 | 817 | [Amar](https://github.com/AmarAbdurrahmani) <sub>&#64;AmarAbdurrahmani</sub> | **1** | 9 | <sub>District of Mitrovica, Kosovo</sub> |

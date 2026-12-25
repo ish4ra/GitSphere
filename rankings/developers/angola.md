@@ -1239,7 +1239,7 @@
 | 589 | [Rubém André](https://github.com/Ruben374) <sub>&#64;Ruben374</sub> | **11** | 38 | <sub>Angola/Luanda/Camama</sub> |
 | 590 | [Inácio Rodrigues](https://github.com/InacioRodrigues) <sub>&#64;InacioRodrigues</sub> | **11** | 37 | <sub>Angola,Luanda</sub> |
 | 591 | [Alberto Kitumba](https://github.com/TheKitumba) <sub>&#64;TheKitumba</sub> | **11** | 34 | <sub>Angola, Luanda</sub> |
-| 592 | [Aldair André](https://github.com/aldairandre99) <sub>&#64;aldairandre99</sub> | **11** | 31 | <sub>Angola</sub> |
+| 592 | [Aldair André](https://github.com/aldairandre99) <sub>&#64;aldairandre99</sub> | **11** | 32 | <sub>Angola</sub> |
 | 593 | [Domilson Firmino aka ( Sirius Cerstar )](https://github.com/DomilsonFirmino) <sub>&#64;DomilsonFirmino</sub> | **11** | 30 | <sub>Luanda</sub> |
 | 594 | [Welepy](https://github.com/Welepy-dev) <sub>&#64;Welepy-dev</sub> | **11** | 28 | <sub>Luanda, Angola</sub> |
 | 595 | [Alcides Tiago](https://github.com/AlcidesTiago) <sub>&#64;AlcidesTiago</sub> | **11** | 26 | <sub>Angola</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,308 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,327 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 19 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

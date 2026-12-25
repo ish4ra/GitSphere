@@ -234,22 +234,22 @@
 </tr>
 <tr>
 <td align="right">31</td>
-<td><a href="https://github.com/njosuedev"><img src="https://avatars.githubusercontent.com/u/149709646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njosuedev"><b>NIYOMWUNGERI Josue</b></a><br><sub>&#64;njosuedev</sub></td>
-<td align="right"><b>210</b></td>
-<td align="right">5</td>
-<td><sub>kigali,Rwanda</sub></td>
-</tr>
-<tr>
-<td align="right">32</td>
 <td><a href="https://github.com/pacifiquem"><img src="https://avatars.githubusercontent.com/u/96472682?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/pacifiquem"><b>Murangwa Pacifique</b></a><br><sub>&#64;pacifiquem</sub></td>
 <td align="right"><b>209</b></td>
 <td align="right">108</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
 <tr>
+<td align="right">32</td>
+<td><a href="https://github.com/njosuedev"><img src="https://avatars.githubusercontent.com/u/149709646?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/njosuedev"><b>NIYOMWUNGERI Josue</b></a><br><sub>&#64;njosuedev</sub></td>
+<td align="right"><b>209</b></td>
+<td align="right">5</td>
+<td><sub>kigali,Rwanda</sub></td>
+</tr>
+<tr>
 <td align="right">33</td>
 <td><a href="https://github.com/Elie1Z"><img src="https://avatars.githubusercontent.com/u/103949227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elie1Z"><b>Elie Mugisha</b></a><br><sub>&#64;Elie1Z</sub></td>
-<td align="right"><b>196</b></td>
+<td align="right"><b>195</b></td>
 <td align="right">37</td>
 <td><sub>Kigali, Rwanda</sub></td>
 </tr>
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,323 attributed developers are tracked; the cutoff is 12 followers.
+- Organizations are excluded. 2,332 attributed developers are tracked; the cutoff is 12 followers.
 - **Location discovery:** term 8 of 36 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

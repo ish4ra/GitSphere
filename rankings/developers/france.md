@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/atinux"><img src="https://avatars.githubusercontent.com/u/904724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atinux"><b>Sébastien Chopin</b></a><br><sub>&#64;atinux</sub></td>
-<td align="right"><b>5,546</b></td>
+<td align="right"><b>5,545</b></td>
 <td align="right">329</td>
 <td><sub>France</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/x0rz"><img src="https://avatars.githubusercontent.com/u/7819248?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/x0rz"><b>x0rz</b></a><br><sub>&#64;x0rz</sub></td>
-<td align="right"><b>3,622</b></td>
+<td align="right"><b>3,623</b></td>
 <td align="right">6</td>
 <td><sub>France</sub></td>
 </tr>
@@ -571,14 +571,14 @@
 <tr>
 <td align="right">79</td>
 <td><a href="https://github.com/Calinou"><img src="https://avatars.githubusercontent.com/u/180032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Calinou"><b>Hugo Locurcio</b></a><br><sub>&#64;Calinou</sub></td>
-<td align="right"><b>1,675</b></td>
+<td align="right"><b>1,676</b></td>
 <td align="right">701</td>
 <td><sub>Troyes, France</sub></td>
 </tr>
 <tr>
 <td align="right">80</td>
 <td><a href="https://github.com/Papillard"><img src="https://avatars.githubusercontent.com/u/2471555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Papillard"><b>Boris Paillard</b></a><br><sub>&#64;Papillard</sub></td>
-<td align="right"><b>1,673</b></td>
+<td align="right"><b>1,674</b></td>
 <td align="right">78</td>
 <td><sub>Paris</sub></td>
 </tr>

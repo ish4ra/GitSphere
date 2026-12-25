@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 990</sub></a> |
+| <a href="../estonia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/estonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 994</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -783,8 +783,8 @@
 | 149 | [Marcelo Barbosa](https://github.com/firemanxbr) <sub>&#64;firemanxbr</sub> | **71** | 108 | <sub>Järveküla - Estonia</sub> |
 | 150 | [Mike Hoolehan](https://github.com/ilikerobots) <sub>&#64;ilikerobots</sub> | **71** | 81 | <sub>Tallinn, Estonia</sub> |
 | 151 | [Harry Kodua](https://github.com/n1md7) <sub>&#64;n1md7</sub> | **71** | 78 | <sub>Estonia</sub> |
-| 152 | [Manpreet Singh](https://github.com/designviacode) <sub>&#64;designviacode</sub> | **71** | 46 | <sub>Tallinn, Estonia</sub> |
-| 153 | [Godwin Asuquo](https://github.com/godilite) <sub>&#64;godilite</sub> | **70** | 59 | <sub>Tallinn, Estonia</sub> |
+| 152 | [Godwin Asuquo](https://github.com/godilite) <sub>&#64;godilite</sub> | **71** | 59 | <sub>Tallinn, Estonia</sub> |
+| 153 | [Manpreet Singh](https://github.com/designviacode) <sub>&#64;designviacode</sub> | **71** | 46 | <sub>Tallinn, Estonia</sub> |
 | 154 | [Martin Abelson Sahlen](https://github.com/MartinSahlen) <sub>&#64;MartinSahlen</sub> | **69** | 47 | <sub>Tallinn</sub> |
 | 155 | [Nicolai Antiferov](https://github.com/Nklya) <sub>&#64;Nklya</sub> | **69** | 32 | <sub>Tallinn, Estonia</sub> |
 | 156 | [Pavel Grigorenko](https://github.com/MastaP) <sub>&#64;MastaP</sub> | **69** | 30 | <sub>Tallinn, Estonia</sub> |
@@ -1200,7 +1200,7 @@
 | 550 | [Pavel Sorokin](https://github.com/NeverwinterMoon) <sub>&#64;NeverwinterMoon</sub> | **21** | 182 | <sub>Tallinn, Estonia</sub> |
 | 551 | [Hamed Torki](https://github.com/hamedtorky) <sub>&#64;hamedtorky</sub> | **21** | 90 | <sub>Estonia</sub> |
 | 552 | [Tõnu Samuel](https://github.com/tonuonu) <sub>&#64;tonuonu</sub> | **21** | 84 | <sub>Tallinn, Estonia</sub> |
-| 553 | [O. Promise Temitope](https://github.com/topsinoty) <sub>&#64;topsinoty</sub> | **21** | 54 | <sub>Tallinn, Estonia</sub> |
+| 553 | [O. Promise Temitope](https://github.com/topsinoty) <sub>&#64;topsinoty</sub> | **21** | 62 | <sub>Tallinn, Estonia</sub> |
 | 554 | [n0umen0n](https://github.com/n0umen0n) <sub>&#64;n0umen0n</sub> | **21** | 43 | <sub>Estonia</sub> |
 | 555 | [Celal Ergun](https://github.com/celalergun) <sub>&#64;celalergun</sub> | **21** | 29 | <sub>Estonia</sub> |
 | 556 | [Onuche Idoko](https://github.com/geegog) <sub>&#64;geegog</sub> | **21** | 26 | <sub>Tallinn, Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,068 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,059 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

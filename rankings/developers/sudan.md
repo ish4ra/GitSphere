@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 567</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 569</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SD.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Developers</sub>&nbsp;<b>1,000</b> &nbsp;·&nbsp; <sub>Total&nbsp;followers</sub>&nbsp;8.5k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/developers/SD.json">JSON</a>
 
 </div>
 
@@ -60,7 +60,7 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/shoukreytom"><img src="https://avatars.githubusercontent.com/u/45360813?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shoukreytom"><b>Shoukrey Tom</b></a><br><sub>&#64;shoukreytom</sub></td>
-<td align="right"><b>189</b></td>
+<td align="right"><b>190</b></td>
 <td align="right">67</td>
 <td><sub>Sudan</sub></td>
 </tr>
@@ -1553,17 +1553,17 @@
 | 895 | [Oladele Bashir Olabayo](https://github.com/BashirOladele) <sub>&#64;BashirOladele</sub> | **0** | 12 | <sub>Khartoum</sub> |
 | 896 | [Khalid Abdelfattah](https://github.com/khdfattah) <sub>&#64;khdfattah</sub> | **0** | 12 | <sub>Sudan</sub> |
 | 897 | [Maab Mohmaed](https://github.com/Maab-Mohamed) <sub>&#64;Maab-Mohamed</sub> | **0** | 12 | <sub>River Nile, Sudan</sub> |
-| 898 | [moneebdawood](https://github.com/moneebdawood) <sub>&#64;moneebdawood</sub> | **0** | 12 | <sub>kassala, sudan</sub> |
-| 899 | [Motwkel idris](https://github.com/motwkelidris) <sub>&#64;motwkelidris</sub> | **0** | 12 | <sub>Khartoum, Sudan</sub> |
-| 900 | [Mohammed Abo ali](https://github.com/Qisar7) <sub>&#64;Qisar7</sub> | **0** | 12 | <sub>Sudan / Khartoum</sub> |
-| 901 | [Abdalrazag Mohammed El-Fatieh](https://github.com/Razogey) <sub>&#64;Razogey</sub> | **0** | 12 | <sub>Sudan</sub> |
-| 902 | [gasi-geek](https://github.com/sammyvuro) <sub>&#64;sammyvuro</sub> | **0** | 12 | <sub>Juba-South Sudan</sub> |
-| 903 | [Abdalltef Abdala](https://github.com/AbdalltefAbdalaTEFO69) <sub>&#64;AbdalltefAbdalaTEFO69</sub> | **0** | 11 | <sub>Sudan</sub> |
-| 904 | [Amin Adnan](https://github.com/amiin211) <sub>&#64;amiin211</sub> | **0** | 11 | <sub>Sudan</sub> |
-| 905 | [Mustafa Mohamed](https://github.com/ranone99) <sub>&#64;ranone99</sub> | **0** | 11 | <sub>Sudan/Khartom</sub> |
-| 906 | [ShililXIII](https://github.com/shililXIII) <sub>&#64;shililXIII</sub> | **0** | 11 | <sub>Port sudan sudan</sub> |
-| 907 | [sabah saeed](https://github.com/basic20on-sabah) <sub>&#64;basic20on-sabah</sub> | **0** | 10 | <sub>sudan</sub> |
-| 908 | [Mahmoud Mohammed](https://github.com/mahamoud199) <sub>&#64;mahamoud199</sub> | **0** | 10 | <sub>Sudan Sudan</sub> |
+| 898 | [Mahmoud Mohammed](https://github.com/mahamoud199) <sub>&#64;mahamoud199</sub> | **0** | 12 | <sub>Sudan Sudan</sub> |
+| 899 | [moneebdawood](https://github.com/moneebdawood) <sub>&#64;moneebdawood</sub> | **0** | 12 | <sub>kassala, sudan</sub> |
+| 900 | [Motwkel idris](https://github.com/motwkelidris) <sub>&#64;motwkelidris</sub> | **0** | 12 | <sub>Khartoum, Sudan</sub> |
+| 901 | [Mohammed Abo ali](https://github.com/Qisar7) <sub>&#64;Qisar7</sub> | **0** | 12 | <sub>Sudan / Khartoum</sub> |
+| 902 | [Abdalrazag Mohammed El-Fatieh](https://github.com/Razogey) <sub>&#64;Razogey</sub> | **0** | 12 | <sub>Sudan</sub> |
+| 903 | [gasi-geek](https://github.com/sammyvuro) <sub>&#64;sammyvuro</sub> | **0** | 12 | <sub>Juba-South Sudan</sub> |
+| 904 | [Abdalltef Abdala](https://github.com/AbdalltefAbdalaTEFO69) <sub>&#64;AbdalltefAbdalaTEFO69</sub> | **0** | 11 | <sub>Sudan</sub> |
+| 905 | [Amin Adnan](https://github.com/amiin211) <sub>&#64;amiin211</sub> | **0** | 11 | <sub>Sudan</sub> |
+| 906 | [Mustafa Mohamed](https://github.com/ranone99) <sub>&#64;ranone99</sub> | **0** | 11 | <sub>Sudan/Khartom</sub> |
+| 907 | [ShililXIII](https://github.com/shililXIII) <sub>&#64;shililXIII</sub> | **0** | 11 | <sub>Port sudan sudan</sub> |
+| 908 | [sabah saeed](https://github.com/basic20on-sabah) <sub>&#64;basic20on-sabah</sub> | **0** | 10 | <sub>sudan</sub> |
 | 909 | [MAYM7](https://github.com/MAYM7) <sub>&#64;MAYM7</sub> | **0** | 10 | <sub>Sudan</sub> |
 | 910 | [mohamed bashir alamin hamid](https://github.com/mystrobasheer) <sub>&#64;mystrobasheer</sub> | **0** | 10 | <sub>Sudan , Khartoum</sub> |
 | 911 | [Osman Mohammmed](https://github.com/osmanMB) <sub>&#64;osmanMB</sub> | **0** | 10 | <sub>Sudan</sub> |
@@ -1687,10 +1687,10 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Basis:** partial — discovery is still running.
+- **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
+- **Basis:** certified by complete location discovery for this country.
 - Organizations are excluded. 1,517 attributed developers are tracked; the cutoff is 0 followers.
-- **Location discovery:** term 104 of 106 in round 1.
+- **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

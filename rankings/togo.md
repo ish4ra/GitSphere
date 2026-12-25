@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 819</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/togo.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 823</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -61,7 +61,7 @@
 <td align="right">6</td>
 <td><img src="https://github.com/HackermanMe.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/HackermanMe/spring-flashapi"><b>HackermanMe/spring-flashapi</b></a><br><sub>Zero-config REST APIs from JPA entities. Annotate. Run. Done. — Spring Boot starter with CRUD, filtering, pagination, a…</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">6</td>
+<td align="right">7</td>
 <td>Java</td>
 </tr>
 <tr>

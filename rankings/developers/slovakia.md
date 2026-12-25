@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 994</sub></a> |
+| <a href="../slovakia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/slovakia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 998</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -228,7 +228,7 @@
 <tr>
 <td align="right">30</td>
 <td><a href="https://github.com/Atoryx1s"><img src="https://avatars.githubusercontent.com/u/208981253?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Atoryx1s"><b>Nazar Adamenko</b></a><br><sub>&#64;Atoryx1s</sub></td>
-<td align="right"><b>197</b></td>
+<td align="right"><b>199</b></td>
 <td align="right">7</td>
 <td><sub>Košice, Slovakia</sub></td>
 </tr>
@@ -675,17 +675,17 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/johnnypea"><img src="https://avatars.githubusercontent.com/u/169748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnnypea"><b>Ján Bočínec</b></a><br><sub>&#64;johnnypea</sub></td>
-<td align="right"><b>92</b></td>
-<td align="right">42</td>
-<td><sub>Slovakia</sub></td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/dpino"><img src="https://avatars.githubusercontent.com/u/11567?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/dpino"><b>Diego Pino</b></a><br><sub>&#64;dpino</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">95</td>
 <td><sub>Košice, Slovakia</sub></td>
+</tr>
+<tr>
+<td align="right">95</td>
+<td><a href="https://github.com/johnnypea"><img src="https://avatars.githubusercontent.com/u/169748?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/johnnypea"><b>Ján Bočínec</b></a><br><sub>&#64;johnnypea</sub></td>
+<td align="right"><b>91</b></td>
+<td align="right">42</td>
+<td><sub>Slovakia</sub></td>
 </tr>
 <tr>
 <td align="right">96</td>
@@ -823,8 +823,8 @@
 | 189 | [Lukas Mega](https://github.com/lukasMega) <sub>&#64;lukasMega</sub> | **45** | 22 | <sub>Slovakia</sub> |
 | 190 | [Dominik Paľo](https://github.com/DominikPalo) <sub>&#64;DominikPalo</sub> | **44** | 101 | <sub>Bratislava, Slovakia</sub> |
 | 191 | [Erik Bročko](https://github.com/ericek111) <sub>&#64;ericek111</sub> | **44** | 50 | <sub>Slovakia</sub> |
-| 192 | [Ján Mochňak](https://github.com/mochja) <sub>&#64;mochja</sub> | **44** | 42 | <sub>Slovakia</sub> |
-| 193 | [Anton Dmitriev](https://github.com/admtrv) <sub>&#64;admtrv</sub> | **44** | 33 | <sub>Bratislava, Slovakia</sub> |
+| 192 | [Anton Dmitriev](https://github.com/admtrv) <sub>&#64;admtrv</sub> | **44** | 33 | <sub>Bratislava, Slovakia</sub> |
+| 193 | [Ján Mochňak](https://github.com/mochja) <sub>&#64;mochja</sub> | **43** | 42 | <sub>Slovakia</sub> |
 | 194 | [Tomáš Kramár](https://github.com/kremso) <sub>&#64;kremso</sub> | **43** | 29 | <sub>Bratislava, Slovakia</sub> |
 | 195 | [Tomas Bosak](https://github.com/yojimbo87) <sub>&#64;yojimbo87</sub> | **43** | 29 | <sub>Cicmany, Slovakia</sub> |
 | 196 | [Adam Slatinský](https://github.com/slatinsky) <sub>&#64;slatinsky</sub> | **43** | 22 | <sub>Bratislava, Slovakia</sub> |
@@ -840,8 +840,8 @@
 | 206 | [Michal Zuber](https://github.com/mikaelz) <sub>&#64;mikaelz</sub> | **41** | 91 | <sub>Slovakia</sub> |
 | 207 | [Valery Kokanov](https://github.com/dehrom) <sub>&#64;dehrom</sub> | **41** | 46 | <sub>Slovakia, Bratislava</sub> |
 | 208 | [Martin Ždila](https://github.com/zdila) <sub>&#64;zdila</sub> | **41** | 44 | <sub>Košice, Slovakia</sub> |
-| 209 | [mirek](https://github.com/bletvaska) <sub>&#64;bletvaska</sub> | **41** | 42 | <sub>Slovakia</sub> |
-| 210 | [mike](https://github.com/pilot2254) <sub>&#64;pilot2254</sub> | **41** | 42 | <sub>Slovakia</sub> |
+| 209 | [mike](https://github.com/pilot2254) <sub>&#64;pilot2254</sub> | **41** | 43 | <sub>Slovakia</sub> |
+| 210 | [mirek](https://github.com/bletvaska) <sub>&#64;bletvaska</sub> | **41** | 42 | <sub>Slovakia</sub> |
 | 211 | [Adam Stipak](https://github.com/newPOPE) <sub>&#64;newPOPE</sub> | **41** | 31 | <sub>Bratislava, Slovakia</sub> |
 | 212 | [Martin Rajniak](https://github.com/MartinRajniak) <sub>&#64;MartinRajniak</sub> | **41** | 24 | <sub>Slovakia</sub> |
 | 213 | [Gergely Takács](https://github.com/gergelytakacs) <sub>&#64;gergelytakacs</sub> | **41** | 18 | <sub>Dunajska Streda, Slovakia</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,136 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 8 of 150 in round 1.
+- Organizations are excluded. 2,144 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 11 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

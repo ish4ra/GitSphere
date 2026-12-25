@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 906</sub></a> |
+| <a href="../uganda.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uganda.md">🔥<br><sub>Contributors</sub><br><sub>🟡 912</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/markocira"><img src="https://avatars.githubusercontent.com/u/284610149?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/markocira"><b>Mark Ocira</b></a><br><sub>&#64;markocira</sub></td>
-<td align="right"><b>194</b></td>
+<td align="right"><b>196</b></td>
 <td align="right">12</td>
 <td><sub>Kampala, Uganda</sub></td>
 </tr>
@@ -822,8 +822,8 @@
 | 188 | [Nnyenje Ibrahim](https://github.com/ibra56) <sub>&#64;ibra56</sub> | **44** | 46 | <sub>Uganda</sub> |
 | 189 | [Noah Tayebwa](https://github.com/Ndacyayisenga-droid) <sub>&#64;Ndacyayisenga-droid</sub> | **43** | 242 | <sub>Uganda</sub> |
 | 190 | [MAKMOT JOHNSON](https://github.com/makmot256) <sub>&#64;makmot256</sub> | **43** | 175 | <sub>Kampala, Uganda</sub> |
-| 191 | [Jean Jacques Buhendwa](https://github.com/jeanbuhendwa) <sub>&#64;jeanbuhendwa</sub> | **43** | 79 | <sub>Kampala Uganda</sub> |
-| 192 | [Luzinda Douglas](https://github.com/LDouglasOT) <sub>&#64;LDouglasOT</sub> | **43** | 79 | <sub>Kampala - Uganda</sub> |
+| 191 | [Luzinda Douglas](https://github.com/LDouglasOT) <sub>&#64;LDouglasOT</sub> | **43** | 82 | <sub>Kampala - Uganda</sub> |
+| 192 | [Jean Jacques Buhendwa](https://github.com/jeanbuhendwa) <sub>&#64;jeanbuhendwa</sub> | **43** | 79 | <sub>Kampala Uganda</sub> |
 | 193 | [Joseph M. Matembu](https://github.com/jmatembu) <sub>&#64;jmatembu</sub> | **43** | 27 | <sub>Kampala - Uganda</sub> |
 | 194 | [Dev-Inno](https://github.com/innocentodaga) <sub>&#64;innocentodaga</sub> | **43** | 19 | <sub>Uganda</sub> |
 | 195 | [BATYA BOYO](https://github.com/batyaboyo) <sub>&#64;batyaboyo</sub> | **43** | 11 | <sub>Uganda</sub> |
@@ -1688,8 +1688,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,966 attributed developers are tracked; the cutoff is 8 followers.
-- **Location discovery:** term 17 of 169 in round 1.
+- Organizations are excluded. 1,970 attributed developers are tracked; the cutoff is 8 followers.
+- **Location discovery:** term 20 of 169 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

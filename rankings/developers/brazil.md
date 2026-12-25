@@ -1154,8 +1154,8 @@
 | 504 | [Sandro AAA](https://github.com/Sandro-AAA) <sub>&#64;Sandro-AAA</sub> | **627** | 42 | <sub>Brasil</sub> |
 | 505 | [Ramon Silva](https://github.com/RamonSilva20) <sub>&#64;RamonSilva20</sub> | **627** | 23 | <sub>Uberaba - MG</sub> |
 | 506 | [Charleno Pires](https://github.com/charlenopires) <sub>&#64;charlenopires</sub> | **626** | 36 | <sub>Amarante &#124; PI &#124; Brazil</sub> |
-| 507 | [Gian Souza](https://github.com/ogiansouza) <sub>&#64;ogiansouza</sub> | **625** | 32 | <sub>Sorocaba, Brazil</sub> |
-| 508 | [Paulo Vasconcellos](https://github.com/paulozip) <sub>&#64;paulozip</sub> | **625** | 30 | <sub>Belo Horizonte, Brazil</sub> |
+| 507 | [Paulo Vasconcellos](https://github.com/paulozip) <sub>&#64;paulozip</sub> | **626** | 30 | <sub>Belo Horizonte, Brazil</sub> |
+| 508 | [Gian Souza](https://github.com/ogiansouza) <sub>&#64;ogiansouza</sub> | **625** | 32 | <sub>Sorocaba, Brazil</sub> |
 | 509 | [Talita Pagani](https://github.com/talitapagani) <sub>&#64;talitapagani</sub> | **625** | 28 | <sub>São Paulo, SP, Brasil</sub> |
 | 510 | [Vibe Coder Sensato](https://github.com/vibecodersensato) <sub>&#64;vibecodersensato</sub> | **625** | 16 | <sub>Rio de Janeiro</sub> |
 | 511 | [Walisson Silva](https://github.com/walissonsilva) <sub>&#64;walissonsilva</sub> | **622** | 107 | <sub>São Paulo - SP</sub> |

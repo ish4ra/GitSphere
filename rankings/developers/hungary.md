@@ -395,24 +395,24 @@
 </tr>
 <tr>
 <td align="right">54</td>
-<td><a href="https://github.com/konisan1111"><img src="https://avatars.githubusercontent.com/u/137056695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konisan1111"><b>Koni</b></a><br><sub>&#64;konisan1111</sub></td>
-<td align="right"><b>201</b></td>
-<td align="right">14</td>
-<td><sub>Hungary, Debrecen.</sub></td>
-</tr>
-<tr>
-<td align="right">55</td>
 <td><a href="https://github.com/gidano"><img src="https://avatars.githubusercontent.com/u/4068977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gidano"><b>gidano</b></a><br><sub>&#64;gidano</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">13</td>
 <td><sub>Hungary</sub></td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">55</td>
 <td><a href="https://github.com/NoNameProvided"><img src="https://avatars.githubusercontent.com/u/4706265?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NoNameProvided"><b>Attila Oláh</b></a><br><sub>&#64;NoNameProvided</sub></td>
 <td align="right"><b>201</b></td>
 <td align="right">11</td>
 <td><sub>Budapest, Hungary</sub></td>
+</tr>
+<tr>
+<td align="right">56</td>
+<td><a href="https://github.com/konisan1111"><img src="https://avatars.githubusercontent.com/u/137056695?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/konisan1111"><b>Koni</b></a><br><sub>&#64;konisan1111</sub></td>
+<td align="right"><b>199</b></td>
+<td align="right">14</td>
+<td><sub>Hungary, Debrecen.</sub></td>
 </tr>
 <tr>
 <td align="right">57</td>

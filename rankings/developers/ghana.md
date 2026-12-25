@@ -312,7 +312,7 @@
 <tr>
 <td align="right">42</td>
 <td><a href="https://github.com/kevin2-cyber"><img src="https://avatars.githubusercontent.com/u/73193206?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kevin2-cyber"><b>Kelvin Eduful</b></a><br><sub>&#64;kevin2-cyber</sub></td>
-<td align="right"><b>204</b></td>
+<td align="right"><b>203</b></td>
 <td align="right">77</td>
 <td><sub>Ghana</sub></td>
 </tr>
@@ -325,16 +325,16 @@
 </tr>
 <tr>
 <td align="right">44</td>
-<td><a href="https://github.com/Morkporkpor"><img src="https://avatars.githubusercontent.com/u/110994343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morkporkpor"><b>Divine</b></a><br><sub>&#64;Morkporkpor</sub></td>
+<td><a href="https://github.com/noahalorwu"><img src="https://avatars.githubusercontent.com/u/7665391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahalorwu"><b>Noah Alorwu</b></a><br><sub>&#64;noahalorwu</sub></td>
 <td align="right"><b>195</b></td>
-<td align="right">6</td>
+<td align="right">26</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/noahalorwu"><img src="https://avatars.githubusercontent.com/u/7665391?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/noahalorwu"><b>Noah Alorwu</b></a><br><sub>&#64;noahalorwu</sub></td>
-<td align="right"><b>194</b></td>
-<td align="right">26</td>
+<td><a href="https://github.com/Morkporkpor"><img src="https://avatars.githubusercontent.com/u/110994343?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Morkporkpor"><b>Divine</b></a><br><sub>&#64;Morkporkpor</sub></td>
+<td align="right"><b>195</b></td>
+<td align="right">6</td>
 <td><sub>Ghana</sub></td>
 </tr>
 <tr>
@@ -346,17 +346,17 @@
 </tr>
 <tr>
 <td align="right">47</td>
+<td><a href="https://github.com/duhowise"><img src="https://avatars.githubusercontent.com/u/17531922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duhowise"><b>Wise Duho</b></a><br><sub>&#64;duhowise</sub></td>
+<td align="right"><b>191</b></td>
+<td align="right">203</td>
+<td><sub>Tema,Ghana</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
 <td><a href="https://github.com/devkad09"><img src="https://avatars.githubusercontent.com/u/277531487?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/devkad09"><b>Kelvin Atsu Djayouri</b></a><br><sub>&#64;devkad09</sub></td>
 <td align="right"><b>191</b></td>
 <td align="right">15</td>
 <td><sub>Accra Ghana</sub></td>
-</tr>
-<tr>
-<td align="right">48</td>
-<td><a href="https://github.com/duhowise"><img src="https://avatars.githubusercontent.com/u/17531922?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/duhowise"><b>Wise Duho</b></a><br><sub>&#64;duhowise</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">203</td>
-<td><sub>Tema,Ghana</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -1671,7 +1671,7 @@
 | Accra-Ghana | 29 | ▋ | #108 <a href="https://github.com/cosbyDeveloper">&#64;cosbyDeveloper</a> |
 | Kumasi | 28 | ▌ | #9 <a href="https://github.com/Williano">&#64;Williano</a> |
 | Accra - Ghana | 23 | ▌ | #2 <a href="https://github.com/Netcode-Hub">&#64;Netcode-Hub</a> |
-| Tema | 15 | ▎ | #48 <a href="https://github.com/duhowise">&#64;duhowise</a> |
+| Tema | 15 | ▎ | #47 <a href="https://github.com/duhowise">&#64;duhowise</a> |
 | Tamale | 8 | ▏ | #194 <a href="https://github.com/blackdante101">&#64;blackdante101</a> |
 | Ghana-Accra | 7 | ▏ | #374 <a href="https://github.com/samcuxx">&#64;samcuxx</a> |
 | Kumasi - Ghana | 6 | ▏ | #294 <a href="https://github.com/ellaboevans">&#64;ellaboevans</a> |
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,378 attributed developers are tracked; the cutoff is 22 followers.
+- Organizations are excluded. 2,369 attributed developers are tracked; the cutoff is 22 followers.
 - **Location discovery:** term 0 of 108 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

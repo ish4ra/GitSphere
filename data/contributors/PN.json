@@ -5,13 +5,13 @@
 "country": {"code":"PN","name":"Pitcairn Islands","slug":"pitcairn-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":16,"measuredAccounts":16,"measurementBacklog":0,"window":{"from":"2025-12-21T18:00:00Z","to":"2026-12-21T18:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":9,"terms":18,"unresolved":0}},
+"coverage": {"basis":"measured-discovered-accounts","discoveredAccounts":16,"measuredAccounts":16,"measurementBacklog":0,"window":{"from":"2025-12-21T18:00:00Z","to":"2026-12-21T18:00:00Z"},"exhaustive":false,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":12,"terms":18,"unresolved":0}},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjYzMTE2Nzg4","login":"Hi30MC","name":"Ash Duimstra","url":"https://github.com/Hi30MC","avatarUrl":"https://avatars.githubusercontent.com/u/63116788?s=80&v=4","followers":4,"publicRepos":22,"location":"WVGX+WJQ, Adamstown PCRN 1ZZ, Pitcairn Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24","contributions":{"public":262,"commits":251,"pullRequests":1,"reviews":0,"issues":0,"repositories":10,"windowFrom":"2025-12-21T18:00:00Z","windowTo":"2026-12-21T18:00:00Z","measuredOn":"2026-12-21"}},
   {"rank":2,"id":"U_kgDOBywFBw","login":"ghost0x02","name":"enesxsec","url":"https://github.com/ghost0x02","avatarUrl":"https://avatars.githubusercontent.com/u/120325383?s=80&v=4","followers":7,"publicRepos":7,"location":"pitcairn","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24","contributions":{"public":134,"commits":131,"pullRequests":0,"reviews":0,"issues":0,"repositories":3,"windowFrom":"2025-12-22T13:00:00Z","windowTo":"2026-12-22T13:00:00Z","measuredOn":"2026-12-22"}}
 ],
-"contentHash": "bdfa86aca34d24b4",
-"updatedAt": "2026-12-24T22:37:41.357Z",
+"contentHash": "5d9452a0df81f746",
+"updatedAt": "2026-12-25T04:27:51.279Z",
 "verifiedOn": "2026-12-21",
-"generatedAt": "2026-12-24T22:37:41.357Z"
+"generatedAt": "2026-12-25T04:27:51.279Z"
 }

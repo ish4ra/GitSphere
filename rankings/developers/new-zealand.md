@@ -767,14 +767,14 @@
 | 133 | [Ralph Slooten](https://github.com/axllent) <sub>&#64;axllent</sub> | **213** | 71 | <sub>New Zealand</sub> |
 | 134 | [James](https://github.com/Taiko2k) <sub>&#64;Taiko2k</sub> | **212** | 17 | <sub>New Zealand</sub> |
 | 135 | [Yan Li](https://github.com/eyeplum) <sub>&#64;eyeplum</sub> | **211** | 40 | <sub>Auckland, New Zealand</sub> |
-| 136 | [Andrew Chilton](https://github.com/chilts) <sub>&#64;chilts</sub> | **209** | 224 | <sub>Palmerston North, New Zealand</sub> |
-| 137 | [Don Smith](https://github.com/don-smith) <sub>&#64;don-smith</sub> | **209** | 159 | <sub>Tākaka, NZ</sub> |
+| 136 | [Don Smith](https://github.com/don-smith) <sub>&#64;don-smith</sub> | **210** | 159 | <sub>Tākaka, NZ</sub> |
+| 137 | [Andrew Chilton](https://github.com/chilts) <sub>&#64;chilts</sub> | **209** | 224 | <sub>Palmerston North, New Zealand</sub> |
 | 138 | [Nicolas Fauchereau](https://github.com/nicolasfauchereau) <sub>&#64;nicolasfauchereau</sub> | **206** | 83 | <sub>Wellington, Aotearoa (New Zeala…</sub> |
 | 139 | [Rey](https://github.com/ElementZoom) <sub>&#64;ElementZoom</sub> | **206** | 6 | <sub>New Zealand</sub> |
 | 140 | [jesselau76](https://github.com/jesselau76) <sub>&#64;jesselau76</sub> | **203** | 76 | <sub>New Zealand</sub> |
 | 141 | [Chuangbo Li](https://github.com/chuangbo) <sub>&#64;chuangbo</sub> | **202** | 41 | <sub>New Zealand</sub> |
-| 142 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **198** | 21 | <sub>Auckland, New Zealand</sub> |
-| 143 | [Greg Dennis](https://github.com/gregsdennis) <sub>&#64;gregsdennis</sub> | **197** | 47 | <sub>Auckland, NZ, Earth, Sector ZZ9…</sub> |
+| 142 | [Toby Tomkinson](https://github.com/ttom795) <sub>&#64;ttom795</sub> | **202** | 22 | <sub>Auckland, New Zealand</sub> |
+| 143 | [Greg Dennis](https://github.com/gregsdennis) <sub>&#64;gregsdennis</sub> | **198** | 47 | <sub>Auckland, NZ, Earth, Sector ZZ9…</sub> |
 | 144 | [Michael Dilger](https://github.com/mikedilger) <sub>&#64;mikedilger</sub> | **196** | 89 | <sub>New Zealand</sub> |
 | 145 | [Randy Reddig](https://github.com/ydnar) <sub>&#64;ydnar</sub> | **195** | 45 | <sub>California and New Zealand</sub> |
 | 146 | [Daniel Marsh-Patrick](https://github.com/dm-p) <sub>&#64;dm-p</sub> | **194** | 45 | <sub>Canterbury, New Zealand</sub> |
@@ -1673,7 +1673,7 @@
 | Hamilton | 15 | ▍ | #37 <a href="https://github.com/Tyler-Barham">&#64;Tyler-Barham</a> |
 | NZ | 7 | ▎ | #188 <a href="https://github.com/RedCMD">&#64;RedCMD</a> |
 | Tauranga | 6 | ▏ | #23 <a href="https://github.com/tim-smart">&#64;tim-smart</a> |
-| Palmerston North | 6 | ▏ | #136 <a href="https://github.com/chilts">&#64;chilts</a> |
+| Palmerston North | 6 | ▏ | #137 <a href="https://github.com/chilts">&#64;chilts</a> |
 | Aotearoa | 5 | ▏ | #43 <a href="https://github.com/meshcollider">&#64;meshcollider</a> |
 | Ōtautahi | 4 | ▏ | #14 <a href="https://github.com/ioquatix">&#64;ioquatix</a> |
 | Aotearoa New Zealand | 4 | ▏ | #209 <a href="https://github.com/rbygrave">&#64;rbygrave</a> |

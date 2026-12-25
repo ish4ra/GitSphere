@@ -82,7 +82,7 @@
 <td align="right">9</td>
 <td><img src="https://github.com/OmniFlix.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OmniFlix/testnets"><b>OmniFlix/testnets</b></a><br><sub>OmniFlix testnet resources</sub></td>
 <td align="right"><b>69</b></td>
-<td align="right">1,222</td>
+<td align="right">1,221</td>
 <td>Shell</td>
 </tr>
 <tr>

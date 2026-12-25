@@ -810,7 +810,7 @@
 | 176 | [Mathias Hall-Andersen](https://github.com/rot256) <sub>&#64;rot256</sub> | **211** | 65 | <sub>Denmark</sub> |
 | 177 | [Guðmundur Bjarni Ólafsson](https://github.com/gudmundur) <sub>&#64;gudmundur</sub> | **210** | 51 | <sub>Copenhagen, Denmark</sub> |
 | 178 | [Greg](https://github.com/datrexora) <sub>&#64;datrexora</sub> | **210** | 49 | <sub>Denmark</sub> |
-| 179 | [Duarte O.Carmo](https://github.com/duarteocarmo) <sub>&#64;duarteocarmo</sub> | **209** | 131 | <sub>Copenhagen, Denmark</sub> |
+| 179 | [Duarte O.Carmo](https://github.com/duarteocarmo) <sub>&#64;duarteocarmo</sub> | **209** | 132 | <sub>Copenhagen, Denmark</sub> |
 | 180 | [Carl Riis](https://github.com/carltheperson) <sub>&#64;carltheperson</sub> | **207** | 46 | <sub>Copenhagen</sub> |
 | 181 | [Mads Hartmann](https://github.com/mads-hartmann) <sub>&#64;mads-hartmann</sub> | **206** | 103 | <sub>Denmark</sub> |
 | 182 | [Mark Topper](https://github.com/marktopper) <sub>&#64;marktopper</sub> | **205** | 213 | <sub>Denmark / Copenhagen</sub> |
@@ -818,9 +818,9 @@
 | 184 | [Peter Brinck](https://github.com/peterbrinck) <sub>&#64;peterbrinck</sub> | **205** | 30 | <sub>Denmark</sub> |
 | 185 | [Behzad Motaghi](https://github.com/Motaghi) <sub>&#64;Motaghi</sub> | **205** | 27 | <sub>Vejle, Denmark</sub> |
 | 186 | [Apoorva Joshi](https://github.com/ApoorvaJ) <sub>&#64;ApoorvaJ</sub> | **204** | 14 | <sub>Copenhagen</sub> |
-| 187 | [Differential Machine Learning by Brian…](https://github.com/differential-machine-learning) <sub>&#64;differential-machine-learning</sub> | **203** | 2 | <sub>Copenhagen</sub> |
-| 188 | [Kenny Levinsen](https://github.com/kennylevinsen) <sub>&#64;kennylevinsen</sub> | **202** | 134 | <sub>Copenhagen, Denmark</sub> |
-| 189 | [Ali Reza Khazali](https://github.com/khazali) <sub>&#64;khazali</sub> | **202** | 23 | <sub>Copenhagen, Denmark</sub> |
+| 187 | [Ali Reza Khazali](https://github.com/khazali) <sub>&#64;khazali</sub> | **203** | 23 | <sub>Copenhagen, Denmark</sub> |
+| 188 | [Differential Machine Learning by Brian…](https://github.com/differential-machine-learning) <sub>&#64;differential-machine-learning</sub> | **203** | 2 | <sub>Copenhagen</sub> |
+| 189 | [Kenny Levinsen](https://github.com/kennylevinsen) <sub>&#64;kennylevinsen</sub> | **202** | 134 | <sub>Copenhagen, Denmark</sub> |
 | 190 | [Henrik Brix Andersen](https://github.com/henrikbrixandersen) <sub>&#64;henrikbrixandersen</sub> | **201** | 63 | <sub>Aarhus, Denmark</sub> |
 | 191 | [Martin Gausby](https://github.com/gausby) <sub>&#64;gausby</sub> | **200** | 110 | <sub>Copenhagen, Denmark</sub> |
 | 192 | [Asif Khan Chowdhury](https://github.com/abuasifkhan) <sub>&#64;abuasifkhan</sub> | **199** | 72 | <sub>Copenhagen, Denmark</sub> |
@@ -1161,15 +1161,15 @@
 | 511 | [Rasmus Rønn Nielsen](https://github.com/raroni) <sub>&#64;raroni</sub> | **79** | 53 | <sub>Denmark</sub> |
 | 512 | [Anders Fogh Eriksen](https://github.com/Fogh) <sub>&#64;Fogh</sub> | **79** | 17 | <sub>Denmark 🇩🇰</sub> |
 | 513 | [Erik Svensen](https://github.com/donsvensen) <sub>&#64;donsvensen</sub> | **79** | 16 | <sub>Copenhagen, Denmark</sub> |
-| 514 | [Leonardo Barba Galani](https://github.com/leoGalani) <sub>&#64;leoGalani</sub> | **79** | 10 | <sub>Denmark</sub> |
-| 515 | [Sune Simonsen](https://github.com/sunesimonsen) <sub>&#64;sunesimonsen</sub> | **78** | 133 | <sub>Denmark</sub> |
-| 516 | [Sebastian Seilund](https://github.com/sebastianseilund) <sub>&#64;sebastianseilund</sub> | **78** | 93 | <sub>Copenhagen, Denmark</sub> |
-| 517 | [Pooria Atarzadeh](https://github.com/p0o) <sub>&#64;p0o</sub> | **78** | 68 | <sub>Denmark</sub> |
-| 518 | [Anders](https://github.com/andsens) <sub>&#64;andsens</sub> | **78** | 65 | <sub>Aarhus, Denmark</sub> |
-| 519 | [Esben Kran](https://github.com/esbenkc) <sub>&#64;esbenkc</sub> | **78** | 62 | <sub>Copenhagen, Denmark</sub> |
-| 520 | [Henrik Nørfjand Stengaard](https://github.com/henrikstengaard) <sub>&#64;henrikstengaard</sub> | **78** | 61 | <sub>Denmark</sub> |
-| 521 | [Michael Knudsen](https://github.com/micknudsen) <sub>&#64;micknudsen</sub> | **78** | 15 | <sub>Randers, Denmark</sub> |
-| 522 | [isoAdvector](https://github.com/isoAdvector) <sub>&#64;isoAdvector</sub> | **78** | 14 | <sub>Denmark</sub> |
+| 514 | [isoAdvector](https://github.com/isoAdvector) <sub>&#64;isoAdvector</sub> | **79** | 14 | <sub>Denmark</sub> |
+| 515 | [Leonardo Barba Galani](https://github.com/leoGalani) <sub>&#64;leoGalani</sub> | **79** | 10 | <sub>Denmark</sub> |
+| 516 | [Sune Simonsen](https://github.com/sunesimonsen) <sub>&#64;sunesimonsen</sub> | **78** | 133 | <sub>Denmark</sub> |
+| 517 | [Sebastian Seilund](https://github.com/sebastianseilund) <sub>&#64;sebastianseilund</sub> | **78** | 93 | <sub>Copenhagen, Denmark</sub> |
+| 518 | [Pooria Atarzadeh](https://github.com/p0o) <sub>&#64;p0o</sub> | **78** | 68 | <sub>Denmark</sub> |
+| 519 | [Anders](https://github.com/andsens) <sub>&#64;andsens</sub> | **78** | 65 | <sub>Aarhus, Denmark</sub> |
+| 520 | [Esben Kran](https://github.com/esbenkc) <sub>&#64;esbenkc</sub> | **78** | 62 | <sub>Copenhagen, Denmark</sub> |
+| 521 | [Henrik Nørfjand Stengaard](https://github.com/henrikstengaard) <sub>&#64;henrikstengaard</sub> | **78** | 61 | <sub>Denmark</sub> |
+| 522 | [Michael Knudsen](https://github.com/micknudsen) <sub>&#64;micknudsen</sub> | **78** | 15 | <sub>Randers, Denmark</sub> |
 | 523 | [Mattias Melkersen](https://github.com/mmelkersen) <sub>&#64;mmelkersen</sub> | **78** | 13 | <sub>Denmark</sub> |
 | 524 | [Peter Sestoft](https://github.com/sestoft) <sub>&#64;sestoft</sub> | **78** | 2 | <sub>Copenhagen, Denmark</sub> |
 | 525 | [Anders Nissen](https://github.com/anissen) <sub>&#64;anissen</sub> | **77** | 109 | <sub>Aarhus, Denmark</sub> |
@@ -1546,24 +1546,24 @@
 | 888 | [Alicia Boya García](https://github.com/ntrrgc) <sub>&#64;ntrrgc</sub> | **48** | 122 | <sub>Denmark</sub> |
 | 889 | [Simon A. F. Lund](https://github.com/safl) <sub>&#64;safl</sub> | **48** | 120 | <sub>Denmark</sub> |
 | 890 | [Toby](https://github.com/BitOfAByte) <sub>&#64;BitOfAByte</sub> | **48** | 98 | <sub>Denmark</sub> |
-| 891 | [Emil Stahl](https://github.com/emilstahl) <sub>&#64;emilstahl</sub> | **48** | 81 | <sub>Aarhus, Denmark</sub> |
-| 892 | [Riccardo Miccini](https://github.com/miccio-dk) <sub>&#64;miccio-dk</sub> | **48** | 64 | <sub>Copenhagen, Denmark</sub> |
-| 893 | [Casper Fabricius](https://github.com/RSpace) <sub>&#64;RSpace</sub> | **48** | 56 | <sub>Copenhagen</sub> |
-| 894 | [Nicklas Frahm](https://github.com/nicklasfrahm) <sub>&#64;nicklasfrahm</sub> | **48** | 55 | <sub>Denmark</sub> |
-| 895 | [zeyus](https://github.com/zeyus) <sub>&#64;zeyus</sub> | **48** | 45 | <sub>Denmark</sub> |
-| 896 | [Birkir A. Barkarson](https://github.com/birkirb) <sub>&#64;birkirb</sub> | **48** | 41 | <sub>Denmark</sub> |
-| 897 | [Daniele Piccone](https://github.com/danielepiccone) <sub>&#64;danielepiccone</sub> | **48** | 32 | <sub>Copenhagen, Denmark</sub> |
-| 898 | [Yousra Farhani](https://github.com/YousraFarhani) <sub>&#64;YousraFarhani</sub> | **48** | 30 | <sub>Denmark</sub> |
-| 899 | [Lucas Kook](https://github.com/LucasKook) <sub>&#64;LucasKook</sub> | **48** | 25 | <sub>Copenhagen, Denmark</sub> |
-| 900 | [Ronnie Salomonsen](https://github.com/RonnieSalomonsen) <sub>&#64;RonnieSalomonsen</sub> | **48** | 9 | <sub>Denmark</sub> |
-| 901 | [Roberto Agromayor](https://github.com/RoberAgro) <sub>&#64;RoberAgro</sub> | **48** | 6 | <sub>Copenhagen, Denmark</sub> |
-| 902 | [Thomas Timm Andersen](https://github.com/ThomasTimm) <sub>&#64;ThomasTimm</sub> | **48** | 3 | <sub>Denmark</sub> |
-| 903 | [Andreas Kelm](https://github.com/andreaskelm) <sub>&#64;andreaskelm</sub> | **48** | 2 | <sub>Aarhus</sub> |
-| 904 | [Jacob Ulmert](https://github.com/ulmert) <sub>&#64;ulmert</sub> | **48** | 0 | <sub>Copenhagen</sub> |
-| 905 | [Rune Juhl Jacobsen](https://github.com/runejuhl) <sub>&#64;runejuhl</sub> | **47** | 194 | <sub>Copenhagen, Denmark</sub> |
-| 906 | [Ahmed Mansour](https://github.com/amans199) <sub>&#64;amans199</sub> | **47** | 106 | <sub>Denmark</sub> |
-| 907 | [Jacob Atzen](https://github.com/jacobat) <sub>&#64;jacobat</sub> | **47** | 106 | <sub>Copenhagen, Denmark</sub> |
-| 908 | [Osman Butt](https://github.com/osman-butt) <sub>&#64;osman-butt</sub> | **47** | 88 | <sub>Copenhagen, Denmark</sub> |
+| 891 | [Riccardo Miccini](https://github.com/miccio-dk) <sub>&#64;miccio-dk</sub> | **48** | 64 | <sub>Copenhagen, Denmark</sub> |
+| 892 | [Casper Fabricius](https://github.com/RSpace) <sub>&#64;RSpace</sub> | **48** | 56 | <sub>Copenhagen</sub> |
+| 893 | [Nicklas Frahm](https://github.com/nicklasfrahm) <sub>&#64;nicklasfrahm</sub> | **48** | 55 | <sub>Denmark</sub> |
+| 894 | [zeyus](https://github.com/zeyus) <sub>&#64;zeyus</sub> | **48** | 45 | <sub>Denmark</sub> |
+| 895 | [Birkir A. Barkarson](https://github.com/birkirb) <sub>&#64;birkirb</sub> | **48** | 41 | <sub>Denmark</sub> |
+| 896 | [Daniele Piccone](https://github.com/danielepiccone) <sub>&#64;danielepiccone</sub> | **48** | 32 | <sub>Copenhagen, Denmark</sub> |
+| 897 | [Yousra Farhani](https://github.com/YousraFarhani) <sub>&#64;YousraFarhani</sub> | **48** | 30 | <sub>Denmark</sub> |
+| 898 | [Lucas Kook](https://github.com/LucasKook) <sub>&#64;LucasKook</sub> | **48** | 25 | <sub>Copenhagen, Denmark</sub> |
+| 899 | [Ronnie Salomonsen](https://github.com/RonnieSalomonsen) <sub>&#64;RonnieSalomonsen</sub> | **48** | 9 | <sub>Denmark</sub> |
+| 900 | [Roberto Agromayor](https://github.com/RoberAgro) <sub>&#64;RoberAgro</sub> | **48** | 6 | <sub>Copenhagen, Denmark</sub> |
+| 901 | [Thomas Timm Andersen](https://github.com/ThomasTimm) <sub>&#64;ThomasTimm</sub> | **48** | 3 | <sub>Denmark</sub> |
+| 902 | [Andreas Kelm](https://github.com/andreaskelm) <sub>&#64;andreaskelm</sub> | **48** | 2 | <sub>Aarhus</sub> |
+| 903 | [Jacob Ulmert](https://github.com/ulmert) <sub>&#64;ulmert</sub> | **48** | 0 | <sub>Copenhagen</sub> |
+| 904 | [Rune Juhl Jacobsen](https://github.com/runejuhl) <sub>&#64;runejuhl</sub> | **47** | 194 | <sub>Copenhagen, Denmark</sub> |
+| 905 | [Ahmed Mansour](https://github.com/amans199) <sub>&#64;amans199</sub> | **47** | 106 | <sub>Denmark</sub> |
+| 906 | [Jacob Atzen](https://github.com/jacobat) <sub>&#64;jacobat</sub> | **47** | 106 | <sub>Copenhagen, Denmark</sub> |
+| 907 | [Osman Butt](https://github.com/osman-butt) <sub>&#64;osman-butt</sub> | **47** | 88 | <sub>Copenhagen, Denmark</sub> |
+| 908 | [Emil Stahl](https://github.com/emilstahl) <sub>&#64;emilstahl</sub> | **47** | 81 | <sub>Aarhus, Denmark</sub> |
 | 909 | [Meulengracht](https://github.com/Meulengracht) <sub>&#64;Meulengracht</sub> | **47** | 68 | <sub>Copenhagen, Denmark</sub> |
 | 910 | [Martin Dilling-Hansen](https://github.com/martindilling) <sub>&#64;martindilling</sub> | **47** | 58 | <sub>Jystrup, Denmark</sub> |
 | 911 | [Peik Bech-Andersen](https://github.com/peikba) <sub>&#64;peikba</sub> | **47** | 50 | <sub>Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

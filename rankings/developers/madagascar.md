@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/GhosTHaise"><img src="https://avatars.githubusercontent.com/u/68249758?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GhosTHaise"><b>Fitiavana Sambatra</b></a><br><sub>&#64;GhosTHaise</sub></td>
-<td align="right"><b>212</b></td>
+<td align="right"><b>210</b></td>
 <td align="right">149</td>
 <td><sub>Antananarivo, Madagascar</sub></td>
 </tr>
@@ -109,8 +109,8 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/Mathieu-bot"><img src="https://avatars.githubusercontent.com/u/199898191?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mathieu-bot"><b>Tafita Mathieu</b></a><br><sub>&#64;Mathieu-bot</sub></td>
-<td align="right"><b>195</b></td>
-<td align="right">84</td>
+<td align="right"><b>194</b></td>
+<td align="right">87</td>
 <td><sub>Madagascar</sub></td>
 </tr>
 <tr>
@@ -1353,9 +1353,9 @@
 | 703 | [Steve Shanny](https://github.com/steveshanny) <sub>&#64;steveshanny</sub> | **7** | 15 | <sub>Fianarantsoa - Madagascar</sub> |
 | 704 | [zazart](https://github.com/zazart) <sub>&#64;zazart</sub> | **7** | 14 | <sub>Madagascar , Antananarivo 102</sub> |
 | 705 | [Nirina Jacques](https://github.com/nirina-jacques) <sub>&#64;nirina-jacques</sub> | **7** | 13 | <sub>Madagascar</sub> |
-| 706 | [RAFIDISON Hasin&#39;ny Aina](https://github.com/jahjuno) <sub>&#64;jahjuno</sub> | **7** | 12 | <sub>Antananarivo, Ambatoroka</sub> |
-| 707 | [RAMASY Hertino Evenau](https://github.com/RAMASY-HertinoEvenau) <sub>&#64;RAMASY-HertinoEvenau</sub> | **7** | 12 | <sub>Antananarivo</sub> |
-| 708 | [RAINIZAFINDRAKOTO Sarobidy](https://github.com/sarobidyBryan) <sub>&#64;sarobidyBryan</sub> | **7** | 12 | <sub>Madagascar</sub> |
+| 706 | [RAINIZAFINDRAKOTO Sarobidy](https://github.com/sarobidyBryan) <sub>&#64;sarobidyBryan</sub> | **7** | 13 | <sub>Madagascar</sub> |
+| 707 | [RAFIDISON Hasin&#39;ny Aina](https://github.com/jahjuno) <sub>&#64;jahjuno</sub> | **7** | 12 | <sub>Antananarivo, Ambatoroka</sub> |
+| 708 | [RAMASY Hertino Evenau](https://github.com/RAMASY-HertinoEvenau) <sub>&#64;RAMASY-HertinoEvenau</sub> | **7** | 12 | <sub>Antananarivo</sub> |
 | 709 | [ANDRIATINIAINA Salomon](https://github.com/111Salomon) <sub>&#64;111Salomon</sub> | **7** | 11 | <sub>Madagascar</sub> |
 | 710 | [Kelwin Ndrianasolo](https://github.com/KelwinZnhr) <sub>&#64;KelwinZnhr</sub> | **7** | 11 | <sub>Madagascar</sub> |
 | 711 | [Amboara](https://github.com/Amboara08) <sub>&#64;Amboara08</sub> | **7** | 10 | <sub>Antananarivo</sub> |

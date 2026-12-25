@@ -5,7 +5,7 @@
 "country": {"code":"SI","name":"Slovenia","slug":"slovenia"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"global-star-scan","cutoffStars":232,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":50,"terms":220,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"global-star-scan","cutoffStars":232,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":82,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":53,"terms":220,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"R_kgDOUpvcvQ","name":"Strata","nameWithOwner":"Niko1221/Strata","url":"https://github.com/Niko1221/Strata","description":"Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.","stars":67906,"forks":7605,"primaryLanguage":"C++","license":{"spdxId":"MIT"},"createdAt":"2026-09-24T16:40:20Z","pushedAt":"2026-12-23T00:23:53Z","archived":false,"owner":{"login":"Niko1221","name":"Niko Veit","type":"User","url":"https://github.com/Niko1221","location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"MDEwOlJlcG9zaXRvcnkxMTg4NjEyNzY=","name":"python-cheatsheet","nameWithOwner":"gto76/python-cheatsheet","url":"https://github.com/gto76/python-cheatsheet","description":"Comprehensive Python Cheatsheet","stars":39134,"forks":6688,"primaryLanguage":"Python","license":null,"createdAt":"2018-01-25T04:16:53Z","pushedAt":"2026-07-29T14:56:37Z","archived":false,"owner":{"login":"gto76","name":"Jure Šorn","type":"User","url":"https://github.com/gto76","location":"Ljubljana","attribution":{"confidence":"medium","evidence":"recognized-place"}},"verifiedOn":"2026-12-21"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"MDEwOlJlcG9zaXRvcnkxODU5NzQ0","name":"jquery-scrollintoview","nameWithOwner":"litera/jquery-scrollintoview","url":"https://github.com/litera/jquery-scrollintoview","description":"Animated scroll into view jQuery plugin","stars":232,"forks":132,"primaryLanguage":"HTML","license":null,"createdAt":"2011-06-07T12:53:17Z","pushedAt":"2021-05-19T08:01:12Z","archived":false,"owner":{"login":"litera","name":"Robert Koritnik","type":"User","url":"https://github.com/litera","location":"Slovenia","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOHLsuIg","name":"Ididit","nameWithOwner":"Jinjinov/Ididit","url":"https://github.com/Jinjinov/Ididit","description":"C# .NET 7 Blazor habit tracker application. Works on Web, Windows, Linux, Android, iOS and macOS.","stars":232,"forks":26,"primaryLanguage":"C#","license":{"spdxId":"GPL-3.0"},"createdAt":"2022-04-15T17:07:01Z","pushedAt":"2024-08-18T06:34:54Z","archived":false,"owner":{"login":"Jinjinov","name":"Urban","type":"User","url":"https://github.com/Jinjinov","location":"Ljubljana, Slovenia, Europe","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "209ae1277b2a9e5a",
-"updatedAt": "2026-12-24T23:17:18.440Z",
+"contentHash": "8b56350d53b0d905",
+"updatedAt": "2026-12-25T04:27:51.279Z",
 "verifiedOn": "2026-12-17",
-"generatedAt": "2026-12-24T23:17:18.440Z"
+"generatedAt": "2026-12-25T04:27:51.279Z"
 }

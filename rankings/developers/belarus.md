@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 735</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 741</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1279,8 +1279,8 @@
 | 629 | [Vladislav](https://github.com/MoRain666) <sub>&#64;MoRain666</sub> | **12** | 30 | <sub>Belarus</sub> |
 | 630 | [Tanusha](https://github.com/someone-is-here) <sub>&#64;someone-is-here</sub> | **12** | 29 | <sub>Minsk, Belarus</sub> |
 | 631 | [Ivan Sarokin](https://github.com/eXist-FraGGer) <sub>&#64;eXist-FraGGer</sub> | **12** | 28 | <sub>Belarus</sub> |
-| 632 | [Vladislav Mikhalchik](https://github.com/uladzyslau) <sub>&#64;uladzyslau</sub> | **12** | 27 | <sub>Minsk, Belarus</sub> |
-| 633 | [Dendil](https://github.com/DanilaParakhnevich) <sub>&#64;DanilaParakhnevich</sub> | **12** | 26 | <sub>Minsk, Belarus</sub> |
+| 632 | [Dendil](https://github.com/DanilaParakhnevich) <sub>&#64;DanilaParakhnevich</sub> | **12** | 27 | <sub>Minsk, Belarus</sub> |
+| 633 | [Vladislav Mikhalchik](https://github.com/uladzyslau) <sub>&#64;uladzyslau</sub> | **12** | 27 | <sub>Minsk, Belarus</sub> |
 | 634 | [Chimbal](https://github.com/Shedou) <sub>&#64;Shedou</sub> | **12** | 26 | <sub>Belarus</sub> |
 | 635 | [Barycheuski Anton](https://github.com/antofa) <sub>&#64;antofa</sub> | **12** | 25 | <sub>Belarus, Minsk</sub> |
 | 636 | [Vitali Tumasheuski](https://github.com/unidiag) <sub>&#64;unidiag</sub> | **12** | 25 | <sub>Belarus, Vitebsk</sub> |
@@ -1572,8 +1572,8 @@
 | 914 | [Ullian Yunakh](https://github.com/UlyanYunakh) <sub>&#64;UlyanYunakh</sub> | **9** | 29 | <sub>Batumi, Georgia \ Minsk, Belarus</sub> |
 | 915 | [Anastasia Stepuk](https://github.com/yuyuu-8) <sub>&#64;yuyuu-8</sub> | **9** | 29 | <sub>Minsk, Belarus</sub> |
 | 916 | [Uladzimir&#95;Paliukhovich](https://github.com/Vovanella95) <sub>&#64;Vovanella95</sub> | **9** | 28 | <sub>Brest, Belarus</sub> |
-| 917 | [Vladislav Nevinsky](https://github.com/newvlad2001) <sub>&#64;newvlad2001</sub> | **9** | 27 | <sub>Minsk, Belarus</sub> |
-| 918 | [Daniel Freak](https://github.com/freakdaniel) <sub>&#64;freakdaniel</sub> | **9** | 26 | <sub>Minsk, Belarus</sub> |
+| 917 | [Daniel Freak](https://github.com/freakdaniel) <sub>&#64;freakdaniel</sub> | **9** | 27 | <sub>Minsk, Belarus</sub> |
+| 918 | [Vladislav Nevinsky](https://github.com/newvlad2001) <sub>&#64;newvlad2001</sub> | **9** | 27 | <sub>Minsk, Belarus</sub> |
 | 919 | [TungusSs](https://github.com/TungusSs) <sub>&#64;TungusSs</sub> | **9** | 26 | <sub>Belarus</sub> |
 | 920 | [Alexander Gramovich](https://github.com/ggramal) <sub>&#64;ggramal</sub> | **9** | 25 | <sub>Minsk, Republic of Belarus</sub> |
 | 921 | [Anton](https://github.com/WizMager) <sub>&#64;WizMager</sub> | **9** | 25 | <sub>Belarus</sub> |

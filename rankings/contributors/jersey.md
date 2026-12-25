@@ -359,15 +359,6 @@
 </tr>
 <tr>
 <td align="right">38</td>
-<td><a href="https://github.com/boryswdev"><img src="https://avatars.githubusercontent.com/u/294254624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boryswdev"><b>borysdev</b></a><br><sub>&#64;boryswdev · 2 followers</sub></td>
-<td align="right"><b>102</b></td>
-<td align="right">95</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">39</td>
 <td><a href="https://github.com/annieeeeyxy"><img src="https://avatars.githubusercontent.com/u/160445718?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/annieeeeyxy"><b>Annie Ye</b></a><br><sub>&#64;annieeeeyxy · 8 followers</sub></td>
 <td align="right"><b>101</b></td>
 <td align="right">97</td>
@@ -376,7 +367,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">40</td>
+<td align="right">39</td>
 <td><a href="https://github.com/Induction1"><img src="https://avatars.githubusercontent.com/u/65188369?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Induction1"><b>Michael Gao</b></a><br><sub>&#64;Induction1 · 3 followers</sub></td>
 <td align="right"><b>100</b></td>
 <td align="right">90</td>
@@ -385,7 +376,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">41</td>
+<td align="right">40</td>
 <td><a href="https://github.com/garyfeltham"><img src="https://avatars.githubusercontent.com/u/4555938?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/garyfeltham"><b>Gary Feltham</b></a><br><sub>&#64;garyfeltham · 5 followers</sub></td>
 <td align="right"><b>97</b></td>
 <td align="right">86</td>
@@ -394,7 +385,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">42</td>
+<td align="right">41</td>
 <td><a href="https://github.com/nunnsy"><img src="https://avatars.githubusercontent.com/u/762488?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nunnsy"><b>Daniel Nunns</b></a><br><sub>&#64;nunnsy · 37 followers</sub></td>
 <td align="right"><b>95</b></td>
 <td align="right">41</td>
@@ -403,7 +394,7 @@
 <td align="right">9</td>
 </tr>
 <tr>
-<td align="right">43</td>
+<td align="right">42</td>
 <td><a href="https://github.com/jde"><img src="https://avatars.githubusercontent.com/u/259957?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jde"><b>David Erwin</b></a><br><sub>&#64;jde · 27 followers</sub></td>
 <td align="right"><b>93</b></td>
 <td align="right">86</td>
@@ -412,7 +403,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">44</td>
+<td align="right">43</td>
 <td><a href="https://github.com/jmclean55"><img src="https://avatars.githubusercontent.com/u/95198079?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jmclean55"><b>Jeff McLean</b></a><br><sub>&#64;jmclean55 · 2 followers</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">90</td>
@@ -421,13 +412,22 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">45</td>
+<td align="right">44</td>
 <td><a href="https://github.com/shixilun"><img src="https://avatars.githubusercontent.com/u/356708?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shixilun"><b>Theron Stanford</b></a><br><sub>&#64;shixilun · 4 followers</sub></td>
 <td align="right"><b>91</b></td>
 <td align="right">89</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">1</td>
+</tr>
+<tr>
+<td align="right">45</td>
+<td><a href="https://github.com/boryswdev"><img src="https://avatars.githubusercontent.com/u/294254624?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boryswdev"><b>borysdev</b></a><br><sub>&#64;boryswdev · 2 followers</sub></td>
+<td align="right"><b>87</b></td>
+<td align="right">81</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
 </tr>
 <tr>
 <td align="right">46</td>
@@ -1101,8 +1101,8 @@
 | 5 | [Ged Sargent](https://github.com/GedSargent) <sub>&#64;GedSargent</sub> | **12** | #60 |
 | 6 | [Phil E. Taylor](https://github.com/PhilETaylor) <sub>&#64;PhilETaylor</sub> | **11** | #7 |
 | 7 | [Michael Butler](https://github.com/michaelbutler1998) <sub>&#64;michaelbutler1998</sub> | **7** | #18 |
-| 8 | [Gary Feltham](https://github.com/garyfeltham) <sub>&#64;garyfeltham</sub> | **7** | #41 |
-| 9 | [Daniel Nunns](https://github.com/nunnsy) <sub>&#64;nunnsy</sub> | **6** | #42 |
+| 8 | [Gary Feltham](https://github.com/garyfeltham) <sub>&#64;garyfeltham</sub> | **7** | #40 |
+| 9 | [Daniel Nunns](https://github.com/nunnsy) <sub>&#64;nunnsy</sub> | **6** | #41 |
 | 10 | [Vignesh Iyer](https://github.com/vvi230714) <sub>&#64;vvi230714</sub> | **5** | #156 |
 
 </details>
@@ -1129,7 +1129,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 626 of 629 discovered developers (3 awaiting measurement).
+- **Measured:** 629 of 629 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 17 in round 1.

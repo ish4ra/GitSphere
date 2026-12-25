@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>211</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;27k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>211</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;26k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/CV.json">JSON</a>
 
 </div>
 
@@ -702,8 +702,8 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/thisisleobro"><img src="https://avatars.githubusercontent.com/u/25367871?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/thisisleobro"><b>Leo Carvalho</b></a><br><sub>&#64;thisisleobro · 18 followers</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">37</td>
+<td align="right"><b>37</b></td>
+<td align="right">35</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">2</td>
@@ -755,15 +755,6 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/wilson4lbert0"><img src="https://avatars.githubusercontent.com/u/123837590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilson4lbert0"><b>Wilson Pereira</b></a><br><sub>&#64;wilson4lbert0 · 1 followers</sub></td>
-<td align="right"><b>33</b></td>
-<td align="right">25</td>
-<td align="right">1</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">83</td>
 <td><a href="https://github.com/simonedelgadoo"><img src="https://avatars.githubusercontent.com/u/304955671?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/simonedelgadoo"><b>Simone Delgado</b></a><br><sub>&#64;simonedelgadoo · 2 followers</sub></td>
 <td align="right"><b>33</b></td>
 <td align="right">24</td>
@@ -772,7 +763,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">83</td>
 <td><a href="https://github.com/hilariaj"><img src="https://avatars.githubusercontent.com/u/49102199?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hilariaj"><b>Hilaria Jesus</b></a><br><sub>&#64;hilariaj · 0 followers</sub></td>
 <td align="right"><b>32</b></td>
 <td align="right">28</td>
@@ -781,10 +772,19 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">84</td>
 <td><a href="https://github.com/BrunoCardos"><img src="https://avatars.githubusercontent.com/u/83842353?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BrunoCardos"><b>Bruno Cardoso</b></a><br><sub>&#64;BrunoCardos · 2 followers</sub></td>
 <td align="right"><b>30</b></td>
 <td align="right">25</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">85</td>
+<td><a href="https://github.com/wilson4lbert0"><img src="https://avatars.githubusercontent.com/u/123837590?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/wilson4lbert0"><b>Wilson Pereira</b></a><br><sub>&#64;wilson4lbert0 · 1 followers</sub></td>
+<td align="right"><b>30</b></td>
+<td align="right">24</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -908,20 +908,20 @@
 </tr>
 <tr>
 <td align="right">99</td>
-<td><a href="https://github.com/R4ben"><img src="https://avatars.githubusercontent.com/u/42911754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/R4ben"><b>Ruben Brito</b></a><br><sub>&#64;R4ben · 0 followers</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">13</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">100</td>
 <td><a href="https://github.com/Shipow"><img src="https://avatars.githubusercontent.com/u/976175?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Shipow"><b>Kevin Granger</b></a><br><sub>&#64;Shipow · 899 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">8</td>
 <td align="right">7</td>
 <td align="right">3</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">100</td>
+<td><a href="https://github.com/varellacellso"><img src="https://avatars.githubusercontent.com/u/83243277?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/varellacellso"><b>Celso Varela</b></a><br><sub>&#64;varellacellso · 19 followers</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">18</td>
+<td align="right">0</td>
+<td align="right">0</td>
 <td align="right">0</td>
 </tr>
 </tbody>
@@ -934,10 +934,10 @@
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
-| 101 | [Celso Varela](https://github.com/varellacellso) <sub>&#64;varellacellso</sub> | **19** | 18 | 0 | 0 | 0 |
-| 102 | [Rafael Souza](https://github.com/Rafael2883Sousa) <sub>&#64;Rafael2883Sousa</sub> | **19** | 18 | 0 | 0 | 0 |
-| 103 | [Ângelo Vaz](https://github.com/NightNightmare) <sub>&#64;NightNightmare</sub> | **19** | 17 | 0 | 0 | 0 |
-| 104 | [William Monteiro](https://github.com/william-monteiro08) <sub>&#64;william-monteiro08</sub> | **19** | 15 | 0 | 0 | 0 |
+| 101 | [Rafael Souza](https://github.com/Rafael2883Sousa) <sub>&#64;Rafael2883Sousa</sub> | **19** | 18 | 0 | 0 | 0 |
+| 102 | [Ângelo Vaz](https://github.com/NightNightmare) <sub>&#64;NightNightmare</sub> | **19** | 17 | 0 | 0 | 0 |
+| 103 | [William Monteiro](https://github.com/william-monteiro08) <sub>&#64;william-monteiro08</sub> | **19** | 15 | 0 | 0 | 0 |
+| 104 | [Ruben Brito](https://github.com/R4ben) <sub>&#64;R4ben</sub> | **19** | 12 | 0 | 0 | 0 |
 | 105 | [Stiven Fortes](https://github.com/Stivifortes) <sub>&#64;Stivifortes</sub> | **18** | 16 | 0 | 0 | 0 |
 | 106 | [Carlos Fortes](https://github.com/cdfortes) <sub>&#64;cdfortes</sub> | **18** | 14 | 0 | 0 | 0 |
 | 107 | [Garrett Plasky](https://github.com/gplasky) <sub>&#64;gplasky</sub> | **18** | 0 | 11 | 0 | 4 |
@@ -1082,7 +1082,7 @@
 | 7 | [Maksim Soltan](https://github.com/Gonzih) <sub>&#64;Gonzih</sub> | **6** | #2 |
 | 8 | [Liedson Delgado](https://github.com/LiedsonDelgado) <sub>&#64;LiedsonDelgado</sub> | **4** | #43 |
 | 9 | [Marley](https://github.com/Marley-Jr) <sub>&#64;Marley-Jr</sub> | **4** | #109 |
-| 10 | [Kevin Granger](https://github.com/Shipow) <sub>&#64;Shipow</sub> | **3** | #100 |
+| 10 | [Kevin Granger](https://github.com/Shipow) <sub>&#64;Shipow</sub> | **3** | #99 |
 
 </details>
 

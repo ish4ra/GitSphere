@@ -13,7 +13,7 @@
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>394</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;11&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FJ.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>394</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;13k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/FJ.json">JSON</a>
 
 </div>
 
@@ -863,15 +863,6 @@
 </tr>
 <tr>
 <td align="right">94</td>
-<td><a href="https://github.com/maixiangyu666"><img src="https://avatars.githubusercontent.com/u/55644225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maixiangyu666"><b>Xiangyu Group</b></a><br><sub>&#64;maixiangyu666 · 1 followers</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">16</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">2</td>
-</tr>
-<tr>
-<td align="right">95</td>
 <td><a href="https://github.com/Launchers-FJ"><img src="https://avatars.githubusercontent.com/u/310806731?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Launchers-FJ"><b>Launch Layer Fiji</b></a><br><sub>&#64;Launchers-FJ · 1 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">19</td>
@@ -880,8 +871,8 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">96</td>
-<td><a href="https://github.com/jsjjl"><img src="https://avatars.githubusercontent.com/u/2390787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsjjl"><b>jiangjinlei</b></a><br><sub>&#64;jsjjl · 4 followers</sub></td>
+<td align="right">95</td>
+<td><a href="https://github.com/jsjjl"><img src="https://avatars.githubusercontent.com/u/2390787?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jsjjl"><b>jiangjinlei</b></a><br><sub>&#64;jsjjl · 3 followers</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">4</td>
 <td align="right">3</td>
@@ -889,13 +880,22 @@
 <td align="right">2</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">96</td>
 <td><a href="https://github.com/Issue-me"><img src="https://avatars.githubusercontent.com/u/143882358?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Issue-me"><b>Ishal Prishika Chand</b></a><br><sub>&#64;Issue-me · 1 followers</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">17</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
+</tr>
+<tr>
+<td align="right">97</td>
+<td><a href="https://github.com/maixiangyu666"><img src="https://avatars.githubusercontent.com/u/55644225?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maixiangyu666"><b>Xiangyu Group</b></a><br><sub>&#64;maixiangyu666 · 1 followers</sub></td>
+<td align="right"><b>20</b></td>
+<td align="right">15</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">98</td>
@@ -1267,7 +1267,7 @@
 | 🥇 | [Anav Chand](https://github.com/anav5704) <sub>&#64;anav5704</sub> | **15** | #2 |
 | 🥈 | [vishant chand](https://github.com/vishantchand) <sub>&#64;vishantchand</sub> | **4** | #63 |
 | 🥉 | [Alex&#95;Woo](https://github.com/alexwoo79) <sub>&#64;alexwoo79</sub> | **2** | #7 |
-| 4 | [jiangjinlei](https://github.com/jsjjl) <sub>&#64;jsjjl</sub> | **1** | #96 |
+| 4 | [jiangjinlei](https://github.com/jsjjl) <sub>&#64;jsjjl</sub> | **1** | #95 |
 | 5 | [Helping poor people](https://github.com/zub-A) <sub>&#64;zub-A</sub> | **1** | #258 |
 
 </details>

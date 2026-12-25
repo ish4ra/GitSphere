@@ -1265,8 +1265,8 @@
 | 615 | [Xavi](https://github.com/Sh4d0wC0ll3ct0r) <sub>&#64;Sh4d0wC0ll3ct0r</sub> | **12** | 111 | <sub>Guayaquil,Ecuador</sub> |
 | 616 | [Cristian Ronda](https://github.com/CrisRonda) <sub>&#64;CrisRonda</sub> | **12** | 90 | <sub>Quito - Ecuador</sub> |
 | 617 | [Daniel Unapanta](https://github.com/dunapanta) <sub>&#64;dunapanta</sub> | **12** | 78 | <sub>Quito, Ecuador</sub> |
-| 618 | [gilberto9312](https://github.com/gilberto9312) <sub>&#64;gilberto9312</sub> | **12** | 65 | <sub>Ecuador-Quito</sub> |
-| 619 | [Alejandro Anchundia](https://github.com/anchundiatech) <sub>&#64;anchundiatech</sub> | **12** | 64 | <sub>Ecuador</sub> |
+| 618 | [Alejandro Anchundia](https://github.com/anchundiatech) <sub>&#64;anchundiatech</sub> | **12** | 66 | <sub>Ecuador</sub> |
+| 619 | [gilberto9312](https://github.com/gilberto9312) <sub>&#64;gilberto9312</sub> | **12** | 65 | <sub>Ecuador-Quito</sub> |
 | 620 | [Corina Acosta](https://github.com/Corinaast) <sub>&#64;Corinaast</sub> | **12** | 56 | <sub>Quito, Ecuador</sub> |
 | 621 | [Erick Arias](https://github.com/erickariasec) <sub>&#64;erickariasec</sub> | **12** | 56 | <sub>Quito - Ecuador</sub> |
 | 622 | [Joel Veloz](https://github.com/JoelVeloz) <sub>&#64;JoelVeloz</sub> | **12** | 55 | <sub>Ecuador,Guayaquil</sub> |

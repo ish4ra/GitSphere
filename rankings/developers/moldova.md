@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 839</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -897,7 +897,7 @@
 | 255 | [grigoreme](https://github.com/grigoreme) <sub>&#64;grigoreme</sub> | **12** | 35 | <sub>Moldova</sub> |
 | 256 | [Valeriu Balan](https://github.com/aodpi) <sub>&#64;aodpi</sub> | **12** | 34 | <sub>Moldova</sub> |
 | 257 | [Stanislav Norochevskyi](https://github.com/snorochevskiy) <sub>&#64;snorochevskiy</sub> | **12** | 34 | <sub>Moldova, Chisinau</sub> |
-| 258 | [Vladislav Amza](https://github.com/vladas9) <sub>&#64;vladas9</sub> | **12** | 32 | <sub>Moldova, Chisinau</sub> |
+| 258 | [Vladislav Amza](https://github.com/vladas9) <sub>&#64;vladas9</sub> | **12** | 33 | <sub>Moldova, Chisinau</sub> |
 | 259 | [Marin Bumbac Victor](https://github.com/Marinfff) <sub>&#64;Marinfff</sub> | **12** | 29 | <sub>Moldova</sub> |
 | 260 | [Vlad Lebedev](https://github.com/vlebedeff) <sub>&#64;vlebedeff</sub> | **12** | 29 | <sub>Chisinau, Moldova</sub> |
 | 261 | [fallGamlet](https://github.com/fallGamlet) <sub>&#64;fallGamlet</sub> | **12** | 27 | <sub>Tiraspol, Moldova</sub> |

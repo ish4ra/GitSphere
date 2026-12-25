@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 738</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 743</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -556,38 +556,38 @@
 </tr>
 <tr>
 <td align="right">77</td>
-<td><a href="https://github.com/atourino"><img src="https://avatars.githubusercontent.com/u/13043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atourino"><b>Antonio Touriño</b></a><br><sub>&#64;atourino</sub></td>
-<td align="right"><b>22</b></td>
-<td align="right">2</td>
-<td><sub>Panama City, Panama</sub></td>
-</tr>
-<tr>
-<td align="right">78</td>
 <td><a href="https://github.com/abdielLopezpy"><img src="https://avatars.githubusercontent.com/u/75334241?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/abdielLopezpy"><b>abdielLopez.py</b></a><br><sub>&#64;abdielLopezpy</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">76</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">78</td>
 <td><a href="https://github.com/NaguiHW"><img src="https://avatars.githubusercontent.com/u/37708240?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NaguiHW"><b>Kalib Hackin</b></a><br><sub>&#64;NaguiHW</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">73</td>
 <td><sub>Panama, Panama</sub></td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">79</td>
 <td><a href="https://github.com/hp3icc"><img src="https://avatars.githubusercontent.com/u/49044505?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hp3icc"><b>Esteban Mackay Q.</b></a><br><sub>&#64;hp3icc</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">41</td>
 <td><sub>Panama</sub></td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">80</td>
 <td><a href="https://github.com/di3gopa"><img src="https://avatars.githubusercontent.com/u/222506?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/di3gopa"><b>Diego Tejera</b></a><br><sub>&#64;di3gopa</sub></td>
 <td align="right"><b>21</b></td>
 <td align="right">14</td>
 <td><sub>Panama</sub></td>
+</tr>
+<tr>
+<td align="right">81</td>
+<td><a href="https://github.com/atourino"><img src="https://avatars.githubusercontent.com/u/13043?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/atourino"><b>Antonio Touriño</b></a><br><sub>&#64;atourino</sub></td>
+<td align="right"><b>21</b></td>
+<td align="right">2</td>
+<td><sub>Panama City, Panama</sub></td>
 </tr>
 <tr>
 <td align="right">82</td>
@@ -791,8 +791,8 @@
 | 157 | [Ariel O. Barria](https://github.com/arielb2) <sub>&#64;arielb2</sub> | **11** | 33 | <sub>Panama</sub> |
 | 158 | [Jim Phillips](https://github.com/ergofobe) <sub>&#64;ergofobe</sub> | **11** | 28 | <sub>Panama</sub> |
 | 159 | [Erika Han](https://github.com/ehan16) <sub>&#64;ehan16</sub> | **11** | 21 | <sub>Panama</sub> |
-| 160 | [Alain Barrios](https://github.com/AlainBarrios) <sub>&#64;AlainBarrios</sub> | **11** | 16 | <sub>Panama</sub> |
-| 161 | [Angel Nereira](https://github.com/angelnereira) <sub>&#64;angelnereira</sub> | **11** | 16 | <sub>Panama</sub> |
+| 160 | [Angel Nereira](https://github.com/angelnereira) <sub>&#64;angelnereira</sub> | **11** | 17 | <sub>Panama</sub> |
+| 161 | [Alain Barrios](https://github.com/AlainBarrios) <sub>&#64;AlainBarrios</sub> | **11** | 16 | <sub>Panama</sub> |
 | 162 | [Elena](https://github.com/ElenaRevicheva) <sub>&#64;ElenaRevicheva</sub> | **11** | 14 | <sub>Panama, Panama city</sub> |
 | 163 | [Fernando Varela](https://github.com/fervarela28) <sub>&#64;fervarela28</sub> | **11** | 8 | <sub>Panama</sub> |
 | 164 | [Gustavo Bohorquez](https://github.com/gabodo) <sub>&#64;gabodo</sub> | **11** | 8 | <sub>Panama</sub> |
