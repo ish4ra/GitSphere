@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 783</sub></a> |
+| <a href="../belarus.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/belarus.md">🔥<br><sub>Contributors</sub><br><sub>🟡 786</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/boykopovar"><img src="https://avatars.githubusercontent.com/u/184076081?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boykopovar"><b>boykopovar</b></a><br><sub>&#64;boykopovar</sub></td>
-<td align="right"><b>1,806</b></td>
+<td align="right"><b>1,807</b></td>
 <td align="right">29</td>
 <td><sub>Belarus</sub></td>
 </tr>
@@ -1272,7 +1272,7 @@
 | 622 | [Artsiom Lipin](https://github.com/LipinArts) <sub>&#64;LipinArts</sub> | **12** | 51 | <sub>Minsk, Belarus</sub> |
 | 623 | [Daniil Kisel](https://github.com/KislyjKisel) <sub>&#64;KislyjKisel</sub> | **12** | 48 | <sub>Grodno, Belarus</sub> |
 | 624 | [Sergey Baleyko](https://github.com/seryozhabaleyko) <sub>&#64;seryozhabaleyko</sub> | **12** | 47 | <sub>Belarus, Minsk</sub> |
-| 625 | [Ilya Komsa](https://github.com/v1vendi) <sub>&#64;v1vendi</sub> | **12** | 39 | <sub>Minsk, Belarus</sub> |
+| 625 | [Ilya Komsa](https://github.com/v1vendi) <sub>&#64;v1vendi</sub> | **12** | 40 | <sub>Minsk, Belarus</sub> |
 | 626 | [Vladimir](https://github.com/zhitko) <sub>&#64;zhitko</sub> | **12** | 37 | <sub>Belarus</sub> |
 | 627 | [Tikhon Grek](https://github.com/Tikhon-ql) <sub>&#64;Tikhon-ql</sub> | **12** | 32 | <sub>Belarus, Minsk</sub> |
 | 628 | [Vladislav Kondrashkov](https://github.com/vkondrashkov) <sub>&#64;vkondrashkov</sub> | **12** | 31 | <sub>Belarus, Minsk</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,482 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 0 of 159 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

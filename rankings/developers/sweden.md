@@ -354,7 +354,7 @@
 <tr>
 <td align="right">48</td>
 <td><a href="https://github.com/boomray"><img src="https://avatars.githubusercontent.com/u/38088180?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/boomray"><b>anders</b></a><br><sub>&#64;boomray</sub></td>
-<td align="right"><b>1,233</b></td>
+<td align="right"><b>1,234</b></td>
 <td align="right">67</td>
 <td><sub>Stockholm, Sweden</sub></td>
 </tr>
@@ -382,7 +382,7 @@
 <tr>
 <td align="right">52</td>
 <td><a href="https://github.com/h3r2tic"><img src="https://avatars.githubusercontent.com/u/16522064?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/h3r2tic"><b>Tomasz Stachowiak</b></a><br><sub>&#64;h3r2tic</sub></td>
-<td align="right"><b>1,147</b></td>
+<td align="right"><b>1,146</b></td>
 <td align="right">88</td>
 <td><sub>Stockholm, Sweden</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/killauxy"><img src="https://avatars.githubusercontent.com/u/164388833?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/killauxy"><b>Erik</b></a><br><sub>&#64;killauxy</sub></td>
-<td align="right"><b>1,066</b></td>
+<td align="right"><b>1,095</b></td>
 <td align="right">51</td>
 <td><sub>Stockholm, Sweden</sub></td>
 </tr>
@@ -494,7 +494,7 @@
 <tr>
 <td align="right">68</td>
 <td><a href="https://github.com/koreyspace"><img src="https://avatars.githubusercontent.com/u/7462909?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/koreyspace"><b>Korey Stegared-Pace</b></a><br><sub>&#64;koreyspace</sub></td>
-<td align="right"><b>905</b></td>
+<td align="right"><b>906</b></td>
 <td align="right">88</td>
 <td><sub>Stockholm, Sweden</sub></td>
 </tr>
@@ -1463,12 +1463,12 @@
 | 805 | [Niklas Adolfsson](https://github.com/niklasad1) <sub>&#64;niklasad1</sub> | **119** | 64 | <sub>Borås, Sweden</sub> |
 | 806 | [Mohamed Ibrahim](https://github.com/MoIbrahim15) <sub>&#64;MoIbrahim15</sub> | **119** | 17 | <sub>Stockholm</sub> |
 | 807 | [Gabriel Peart](https://github.com/gabrielPeart) <sub>&#64;gabrielPeart</sub> | **118** | 912 | <sub>Stockholm</sub> |
-| 808 | [Aleksandar Puharic](https://github.com/xZero707) <sub>&#64;xZero707</sub> | **118** | 142 | <sub>Gothenburg, Sweden</sub> |
-| 809 | [Dag](https://github.com/dag) <sub>&#64;dag</sub> | **118** | 100 | <sub>Sweden</sub> |
-| 810 | [Mustafa Germeç](https://github.com/afatsumcemreg) <sub>&#64;afatsumcemreg</sub> | **118** | 68 | <sub>Sweden</sub> |
-| 811 | [Thiago Rocha](https://github.com/thiagokimo) <sub>&#64;thiagokimo</sub> | **118** | 52 | <sub>Stockholm, Sweden</sub> |
-| 812 | [Uwe Dauernheim](https://github.com/djui) <sub>&#64;djui</sub> | **117** | 280 | <sub>Stockholm, Sweden</sub> |
-| 813 | [Kazi Mehedi Hasan](https://github.com/rakibtg) <sub>&#64;rakibtg</sub> | **117** | 155 | <sub>Stockholm, Sweden</sub> |
+| 808 | [Dag](https://github.com/dag) <sub>&#64;dag</sub> | **118** | 100 | <sub>Sweden</sub> |
+| 809 | [Mustafa Germeç](https://github.com/afatsumcemreg) <sub>&#64;afatsumcemreg</sub> | **118** | 68 | <sub>Sweden</sub> |
+| 810 | [Thiago Rocha](https://github.com/thiagokimo) <sub>&#64;thiagokimo</sub> | **118** | 52 | <sub>Stockholm, Sweden</sub> |
+| 811 | [Uwe Dauernheim](https://github.com/djui) <sub>&#64;djui</sub> | **117** | 280 | <sub>Stockholm, Sweden</sub> |
+| 812 | [Kazi Mehedi Hasan](https://github.com/rakibtg) <sub>&#64;rakibtg</sub> | **117** | 155 | <sub>Stockholm, Sweden</sub> |
+| 813 | [Aleksandar Puharic](https://github.com/xZero707) <sub>&#64;xZero707</sub> | **117** | 142 | <sub>Gothenburg, Sweden</sub> |
 | 814 | [Karl Palmskog](https://github.com/palmskog) <sub>&#64;palmskog</sub> | **117** | 125 | <sub>Stockholm, Sweden</sub> |
 | 815 | [Omal Perera](https://github.com/OmalPerera) <sub>&#64;OmalPerera</sub> | **117** | 72 | <sub>Stockholm, Sweden</sub> |
 | 816 | [Uğurcan Laçın](https://github.com/ugurcanlacin) <sub>&#64;ugurcanlacin</sub> | **117** | 39 | <sub>Stockholm,Sweden</sub> |

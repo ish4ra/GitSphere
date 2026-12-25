@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 950</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 956</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -974,7 +974,7 @@
 | 332 | [Nelson](https://github.com/nelruk) <sub>&#64;nelruk</sub> | **19** | 14 | <sub>Paraguay</sub> |
 | 333 | [Matias Antonio Sosa Ramos](https://github.com/fxsosa) <sub>&#64;fxsosa</sub> | **19** | 13 | <sub>Paraguay</sub> |
 | 334 | [Ariel Estigarribia](https://github.com/arielestigarribia) <sub>&#64;arielestigarribia</sub> | **19** | 12 | <sub>Paraguay</sub> |
-| 335 | [José María](https://github.com/mbarakaja) <sub>&#64;mbarakaja</sub> | **19** | 8 | <sub>Paraguay</sub> |
+| 335 | [José María](https://github.com/mbarakaja) <sub>&#64;mbarakaja</sub> | **19** | 9 | <sub>Paraguay</sub> |
 | 336 | [Marcelo Silvero](https://github.com/chelosilvero78) <sub>&#64;chelosilvero78</sub> | **18** | 202 | <sub>Asunción-Paraguay</sub> |
 | 337 | [Guillermo Cabrera](https://github.com/gillopy) <sub>&#64;gillopy</sub> | **18** | 173 | <sub>Paraguay</sub> |
 | 338 | [vianconi](https://github.com/vianconi) <sub>&#64;vianconi</sub> | **18** | 121 | <sub>Paraguay</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,807 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 1,798 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 95 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › South-eastern Asia</sub>
 
-| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 945</sub></a> |
+| <a href="../myanmar-burma.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/myanmar-burma.md">🔥<br><sub>Contributors</sub><br><sub>🟡 949</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/sannlynnhtun-coding"><img src="https://avatars.githubusercontent.com/u/70505132?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sannlynnhtun-coding"><b>Sann Lynn Htun</b></a><br><sub>&#64;sannlynnhtun-coding</sub></td>
-<td align="right"><b>1,089</b></td>
-<td align="right">469</td>
+<td align="right"><b>1,090</b></td>
+<td align="right">470</td>
 <td><sub>Yangon, Myanmar</sub></td>
 </tr>
 <tr>
@@ -905,8 +905,8 @@
 | 263 | [Min Phone Aung](https://github.com/PeterHyperAung) <sub>&#64;PeterHyperAung</sub> | **26** | 71 | <sub>Yangon,Myanmar</sub> |
 | 264 | [Arjun](https://github.com/newarjun101) <sub>&#64;newarjun101</sub> | **26** | 61 | <sub>Yangon</sub> |
 | 265 | [Shin Thant Phyo](https://github.com/NanGyeThote) <sub>&#64;NanGyeThote</sub> | **26** | 39 | <sub>Myanmar</sub> |
-| 266 | [Khin Eaindray Htun](https://github.com/hereisamara) <sub>&#64;hereisamara</sub> | **26** | 37 | <sub>Myanmar</sub> |
-| 267 | [Htet Aung Hlaing](https://github.com/kimmichDev) <sub>&#64;kimmichDev</sub> | **26** | 36 | <sub>Hlaing Tsp, Yangon, Myanmar</sub> |
+| 266 | [Htet Aung Hlaing](https://github.com/kimmichDev) <sub>&#64;kimmichDev</sub> | **26** | 36 | <sub>Hlaing Tsp, Yangon, Myanmar</sub> |
+| 267 | [Khin Eaindray Htun](https://github.com/hereisamara) <sub>&#64;hereisamara</sub> | **26** | 34 | <sub>Myanmar</sub> |
 | 268 | [Phone Myat Pyae Sone](https://github.com/PhoneMyatPyaeSone) <sub>&#64;PhoneMyatPyaeSone</sub> | **26** | 34 | <sub>Myanmar</sub> |
 | 269 | [Delaram Poudel](https://github.com/Delarram) <sub>&#64;Delarram</sub> | **26** | 26 | <sub>Yangon</sub> |
 | 270 | [Thet Htar Yee Maung](https://github.com/its-aprilleon) <sub>&#64;its-aprilleon</sub> | **26** | 23 | <sub>Yangon, Myanmar</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,415 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,426 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 27 of 161 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,9 +6,9 @@
 "terms": {"count":95,"fingerprint":"95:51c896dc"},
 "termIndex": 0,
 "specIndex": 0,
-"active": {"term":"Sri Lanka","kind":"users","queue":[{"metric":[1,1],"created":["2024-07-02T08:09:26Z","2025-09-12T10:27:14Z"],"cursor":"Y3Vyc29yOjYwMA==","page":13,"retrieved":600,"attempts":0},{"metric":[1,1],"created":["2022-02-09T03:33:48Z","2024-07-02T08:09:25Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2017-04-27T18:22:32Z","2022-02-09T03:33:47Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T18:22:31Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:45:02.165Z","stats":{"splits":46,"leaves":42,"pages":308}},
+"active": {"term":"Sri Lanka","kind":"users","queue":[{"metric":[1,1],"created":["2023-04-22T05:51:37Z","2024-07-02T08:09:25Z"],"cursor":"Y3Vyc29yOjUw","page":2,"retrieved":50,"attempts":0},{"metric":[1,1],"created":["2022-02-09T03:33:48Z","2023-04-22T05:51:36Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2017-04-27T18:22:32Z","2022-02-09T03:33:47Z"],"cursor":null,"page":1},{"metric":[1,1],"created":["2007-10-01T00:00:00Z","2017-04-27T18:22:31Z"],"cursor":null,"page":1},{"metric":[0,0],"created":null,"cursor":null,"page":1}],"unresolved":[],"cycleStartedAt":"2026-11-23T12:45:02.165Z","stats":{"splits":47,"leaves":43,"pages":313}},
 "unresolved": [],
 "completedRounds": [],
-"stats": {"requests":354,"pages":308,"accounts":13972},
+"stats": {"requests":360,"pages":313,"accounts":14210},
 "updatedAt": "2026-11-23T12:45:02.165Z"
 }

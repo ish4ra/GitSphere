@@ -683,6 +683,15 @@
 </tr>
 <tr>
 <td align="right">74</td>
+<td><a href="https://github.com/medsabbar"><img src="https://avatars.githubusercontent.com/u/69307808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medsabbar"><b>Mohamed Sabbar</b></a><br><sub>&#64;medsabbar · 13 followers</sub></td>
+<td align="right"><b>44</b></td>
+<td align="right">20</td>
+<td align="right">13</td>
+<td align="right">0</td>
+<td align="right">2</td>
+</tr>
+<tr>
+<td align="right">75</td>
 <td><a href="https://github.com/MamadouAlySy"><img src="https://avatars.githubusercontent.com/u/80212571?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MamadouAlySy"><b>Mamadou Aly Sy</b></a><br><sub>&#64;MamadouAlySy · 78 followers</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">34</td>
@@ -691,7 +700,7 @@
 <td align="right">4</td>
 </tr>
 <tr>
-<td align="right">75</td>
+<td align="right">76</td>
 <td><a href="https://github.com/demanhamed"><img src="https://avatars.githubusercontent.com/u/99457257?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/demanhamed"><b>Abderahman Hamed</b></a><br><sub>&#64;demanhamed · 1 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">41</td>
@@ -700,7 +709,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/medballa7"><img src="https://avatars.githubusercontent.com/u/106741754?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medballa7"><b>Med Balla</b></a><br><sub>&#64;medballa7 · 12 followers</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">38</td>
@@ -709,7 +718,7 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><a href="https://github.com/7assen-coder"><img src="https://avatars.githubusercontent.com/u/86810094?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/7assen-coder"><b>Mohammed Hassen</b></a><br><sub>&#64;7assen-coder · 7 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">39</td>
@@ -718,22 +727,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><a href="https://github.com/ELybou"><img src="https://avatars.githubusercontent.com/u/250626982?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ELybou"><b>Elybou</b></a><br><sub>&#64;ELybou · 5 followers</sub></td>
 <td align="right"><b>41</b></td>
 <td align="right">24</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">0</td>
-</tr>
-<tr>
-<td align="right">79</td>
-<td><a href="https://github.com/medsabbar"><img src="https://avatars.githubusercontent.com/u/69307808?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/medsabbar"><b>Mohamed Sabbar</b></a><br><sub>&#64;medsabbar · 12 followers</sub></td>
-<td align="right"><b>41</b></td>
-<td align="right">19</td>
-<td align="right">12</td>
-<td align="right">0</td>
-<td align="right">2</td>
 </tr>
 <tr>
 <td align="right">80</td>
@@ -1149,7 +1149,7 @@
 | 5 | [Lalle Vatma Cheikh Mohamed Vadel](https://github.com/maminelalle) <sub>&#64;maminelalle</sub> | **15** | #25 |
 | 6 | [Sidi Eyel](https://github.com/SidiEyel) <sub>&#64;SidiEyel</sub> | **7** | #68 |
 | 7 | [secret-moctar](https://github.com/secret-moctar) <sub>&#64;secret-moctar</sub> | **4** | #37 |
-| 8 | [Mamadou Aly Sy](https://github.com/MamadouAlySy) <sub>&#64;MamadouAlySy</sub> | **4** | #74 |
+| 8 | [Mamadou Aly Sy](https://github.com/MamadouAlySy) <sub>&#64;MamadouAlySy</sub> | **4** | #75 |
 | 9 | [Aziz](https://github.com/aziz0x00) <sub>&#64;aziz0x00</sub> | **3** | #89 |
 | 10 | [Lhacen Med](https://github.com/LhacenMed) <sub>&#64;LhacenMed</sub> | **2** | #3 |
 

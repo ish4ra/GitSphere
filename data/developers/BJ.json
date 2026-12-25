@@ -5,7 +5,7 @@
 "country": {"code":"BJ","name":"Benin","slug":"benin"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1645,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":86,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":1643,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":86,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjI0MzIzNTgx","login":"JideGuru","name":"Festus Olusegun","url":"https://github.com/JideGuru","avatarUrl":"https://avatars.githubusercontent.com/u/24323581?s=80&v=4","followers":2195,"publicRepos":106,"location":"Cotonou, Benin.","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"U_kgDODEODbg","login":"rakviyem","name":"probably a starscream fan","url":"https://github.com/rakviyem","avatarUrl":"https://avatars.githubusercontent.com/u/205751150?s=80&v=4","followers":491,"publicRepos":1,"location":"always (semi) near the bakery or the transformers area. if im not at either im most likely dicking around with friends…","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-24"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"MDQ6VXNlcjcxODI1NzQ5","login":"GuivenM","name":"Jean-Paul Guiven PAMBOU MYVECK","url":"https://github.com/GuivenM","avatarUrl":"https://avatars.githubusercontent.com/u/71825749?s=80&v=4","followers":0,"publicRepos":13,"location":"Cotonou","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-21"},
   {"rank":1000,"id":"U_kgDOEYI4lA","login":"Marc-Edmond","name":"Marc-Edmond","url":"https://github.com/Marc-Edmond","avatarUrl":"https://avatars.githubusercontent.com/u/293746836?s=80&v=4","followers":0,"publicRepos":13,"location":"Cotonou , Benin","attribution":{"confidence":"medium","evidence":"consistent-places"},"verifiedOn":"2026-12-20"}
 ],
-"contentHash": "ad30d90db11290ca",
-"updatedAt": "2026-12-25T14:13:13.781Z",
+"contentHash": "07cc1a76b1fad4e9",
+"updatedAt": "2026-12-25T14:51:47.295Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T14:13:13.781Z"
+"generatedAt": "2026-12-25T14:51:47.295Z"
 }

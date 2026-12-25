@@ -25,8 +25,8 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/lshariprasad"><img src="https://avatars.githubusercontent.com/u/169222607?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/lshariprasad"><b>HARI PRASAD L S</b></a><br><sub>&#64;lshariprasad</sub></td>
-<td align="right"><b>1,817</b></td>
-<td align="right">65</td>
+<td align="right"><b>1,820</b></td>
+<td align="right">66</td>
 <td><sub>First Floor, 6C, CTA Garden, 1st Ave, Mangadu,…</sub></td>
 </tr>
 <tr>

@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/alexjc"><img src="https://avatars.githubusercontent.com/u/445208?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alexjc"><b>Alex J. Champandard</b></a><br><sub>&#64;alexjc</sub></td>
-<td align="right"><b>1,624</b></td>
+<td align="right"><b>1,625</b></td>
 <td align="right">24</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -110,7 +110,7 @@
 <td align="right">13</td>
 <td><a href="https://github.com/nikgraf"><img src="https://avatars.githubusercontent.com/u/223045?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nikgraf"><b>Nik Graf</b></a><br><sub>&#64;nikgraf</sub></td>
 <td align="right"><b>1,572</b></td>
-<td align="right">252</td>
+<td align="right">253</td>
 <td><sub>Vienna</sub></td>
 </tr>
 <tr>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/Empiree"><img src="https://avatars.githubusercontent.com/u/60399216?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Empiree"><b>Oleg Dubovoi</b></a><br><sub>&#64;Empiree</sub></td>
-<td align="right"><b>1,150</b></td>
+<td align="right"><b>1,151</b></td>
 <td align="right">12</td>
 <td><sub>Vienna, Austria</sub></td>
 </tr>
@@ -159,7 +159,7 @@
 <td align="right">20</td>
 <td><a href="https://github.com/rstropek"><img src="https://avatars.githubusercontent.com/u/2341573?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rstropek"><b>Rainer Stropek</b></a><br><sub>&#64;rstropek</sub></td>
 <td align="right"><b>1,124</b></td>
-<td align="right">341</td>
+<td align="right">342</td>
 <td><sub>Austria</sub></td>
 </tr>
 <tr>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><a href="https://github.com/BioPhoton"><img src="https://avatars.githubusercontent.com/u/10064416?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/BioPhoton"><b>Michael Hladky</b></a><br><sub>&#64;BioPhoton</sub></td>
-<td align="right"><b>1,025</b></td>
+<td align="right"><b>1,026</b></td>
 <td align="right">163</td>
 <td><sub>Vienna</sub></td>
 </tr>
@@ -1468,16 +1468,16 @@
 | 810 | [Edouard Maleix](https://github.com/getlarge) <sub>&#64;getlarge</sub> | **65** | 90 | <sub>Vienna, Austria</sub> |
 | 811 | [Michaela Lang](https://github.com/michaelalang) <sub>&#64;michaelalang</sub> | **65** | 79 | <sub>Austria</sub> |
 | 812 | [Robert Niederreiter](https://github.com/rnixx) <sub>&#64;rnixx</sub> | **65** | 79 | <sub>Innsbruck, Austria</sub> |
-| 813 | [Julian S.](https://github.com/Julian-AT) <sub>&#64;Julian-AT</sub> | **65** | 41 | <sub>Vienna, Austria</sub> |
-| 814 | [zRxnx](https://github.com/zRxnx) <sub>&#64;zRxnx</sub> | **65** | 18 | <sub>Austria</sub> |
-| 815 | [Stefan](https://github.com/ACoolioDude) <sub>&#64;ACoolioDude</sub> | **65** | 3 | <sub>Austria</sub> |
-| 816 | [Lukas Pühringer](https://github.com/lukpueh) <sub>&#64;lukpueh</sub> | **64** | 137 | <sub>Linz, Austria</sub> |
-| 817 | [Rene Donner](https://github.com/rened) <sub>&#64;rened</sub> | **64** | 118 | <sub>Vienna, Austria</sub> |
-| 818 | [Kailin Tong](https://github.com/KailinTong) <sub>&#64;KailinTong</sub> | **64** | 89 | <sub>Graz, Austria</sub> |
-| 819 | [Matthias &#39;Yolgie&#39; Holzinger](https://github.com/Yolgie) <sub>&#64;Yolgie</sub> | **64** | 83 | <sub>Austria</sub> |
-| 820 | [Jan Grodowski](https://github.com/grodowski) <sub>&#64;grodowski</sub> | **64** | 71 | <sub>Salzburg, Austria</sub> |
-| 821 | [Clemens](https://github.com/cbx) <sub>&#64;cbx</sub> | **64** | 50 | <sub>Austria</sub> |
-| 822 | [elftausend](https://github.com/elftausend) <sub>&#64;elftausend</sub> | **64** | 49 | <sub>Austria</sub> |
+| 813 | [zRxnx](https://github.com/zRxnx) <sub>&#64;zRxnx</sub> | **65** | 18 | <sub>Austria</sub> |
+| 814 | [Stefan](https://github.com/ACoolioDude) <sub>&#64;ACoolioDude</sub> | **65** | 3 | <sub>Austria</sub> |
+| 815 | [Lukas Pühringer](https://github.com/lukpueh) <sub>&#64;lukpueh</sub> | **64** | 137 | <sub>Linz, Austria</sub> |
+| 816 | [Rene Donner](https://github.com/rened) <sub>&#64;rened</sub> | **64** | 118 | <sub>Vienna, Austria</sub> |
+| 817 | [Kailin Tong](https://github.com/KailinTong) <sub>&#64;KailinTong</sub> | **64** | 89 | <sub>Graz, Austria</sub> |
+| 818 | [Matthias &#39;Yolgie&#39; Holzinger](https://github.com/Yolgie) <sub>&#64;Yolgie</sub> | **64** | 83 | <sub>Austria</sub> |
+| 819 | [Jan Grodowski](https://github.com/grodowski) <sub>&#64;grodowski</sub> | **64** | 71 | <sub>Salzburg, Austria</sub> |
+| 820 | [Clemens](https://github.com/cbx) <sub>&#64;cbx</sub> | **64** | 50 | <sub>Austria</sub> |
+| 821 | [elftausend](https://github.com/elftausend) <sub>&#64;elftausend</sub> | **64** | 49 | <sub>Austria</sub> |
+| 822 | [Julian S.](https://github.com/Julian-AT) <sub>&#64;Julian-AT</sub> | **64** | 41 | <sub>Vienna, Austria</sub> |
 | 823 | [Pierre TASSEL](https://github.com/ingambe) <sub>&#64;ingambe</sub> | **64** | 33 | <sub>Austria</sub> |
 | 824 | [sarah howorka](https://github.com/sh0w) <sub>&#64;sh0w</sub> | **64** | 31 | <sub>vienna, austria</sub> |
 | 825 | [Moss](https://github.com/sylviamoss) <sub>&#64;sylviamoss</sub> | **64** | 28 | <sub>Völs, Austria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 49 followers.
+- Organizations are excluded. 2,485 attributed developers are tracked; the cutoff is 49 followers.
 - **Location discovery:** term 0 of 147 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

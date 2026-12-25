@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/Ayokanmi-Adejola"><img src="https://avatars.githubusercontent.com/u/191106326?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Ayokanmi-Adejola"><b>Ayokanmi Adejola</b></a><br><sub>&#64;Ayokanmi-Adejola</sub></td>
-<td align="right"><b>1,536</b></td>
+<td align="right"><b>1,535</b></td>
 <td align="right">129</td>
 <td><sub>Ikeja, Lagos, Nigeria</sub></td>
 </tr>
@@ -109,14 +109,14 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/jojoamanie"><img src="https://avatars.githubusercontent.com/u/241281450?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jojoamanie"><b>JoJo Amanie</b></a><br><sub>&#64;jojoamanie</sub></td>
-<td align="right"><b>1,458</b></td>
+<td align="right"><b>1,457</b></td>
 <td align="right">2</td>
 <td><sub>Benin Edo State Nigeria</sub></td>
 </tr>
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/Brainydaps"><img src="https://avatars.githubusercontent.com/u/41041115?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Brainydaps"><b>Adedapo Adeniran</b></a><br><sub>&#64;Brainydaps</sub></td>
-<td align="right"><b>1,454</b></td>
+<td align="right"><b>1,455</b></td>
 <td align="right">23</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/danieledjang1-jpg"><img src="https://avatars.githubusercontent.com/u/305431150?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danieledjang1-jpg"><b>Daniel Edjang</b></a><br><sub>&#64;danieledjang1-jpg</sub></td>
-<td align="right"><b>965</b></td>
+<td align="right"><b>966</b></td>
 <td align="right">31</td>
 <td><sub>Nigeria</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 77 followers.
+- Organizations are excluded. 2,491 attributed developers are tracked; the cutoff is 77 followers.
 - **Location discovery:** term 0 of 147 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

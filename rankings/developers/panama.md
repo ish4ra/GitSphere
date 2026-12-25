@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 779</sub></a> |
+| <a href="../panama.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/panama.md">🔥<br><sub>Contributors</sub><br><sub>🟡 782</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1166,12 +1166,12 @@
 | 516 | [Eduardo Rodriguez](https://github.com/edulml98) <sub>&#64;edulml98</sub> | **3** | 2 | <sub>Panama</sub> |
 | 517 | [Kirsten Chong](https://github.com/kirstenintech) <sub>&#64;kirstenintech</sub> | **3** | 2 | <sub>Panama</sub> |
 | 518 | [Giancarlo Araujo De Pace](https://github.com/Madssimo) <sub>&#64;Madssimo</sub> | **3** | 2 | <sub>Panama</sub> |
-| 519 | [Christopher Mitchell](https://github.com/mitchellchris1) <sub>&#64;mitchellchris1</sub> | **3** | 2 | <sub>Panama</sub> |
-| 520 | [Calitovrt](https://github.com/Calitovrt) <sub>&#64;Calitovrt</sub> | **3** | 1 | <sub>Panama</sub> |
-| 521 | [Fernando Estribí](https://github.com/fernandojose21) <sub>&#64;fernandojose21</sub> | **3** | 1 | <sub>Panama</sub> |
-| 522 | [Larry Magallanes](https://github.com/larrymagallanes) <sub>&#64;larrymagallanes</sub> | **3** | 1 | <sub>Panama City, Panama</sub> |
-| 523 | [Maks](https://github.com/MaksHnidko) <sub>&#64;MaksHnidko</sub> | **3** | 1 | <sub>Panama</sub> |
-| 524 | [Abaham Tardencilla](https://github.com/MementoMori2323) <sub>&#64;MementoMori2323</sub> | **3** | 1 | <sub>Panama City, Panama</sub> |
+| 519 | [Abaham Tardencilla](https://github.com/MementoMori2323) <sub>&#64;MementoMori2323</sub> | **3** | 2 | <sub>Panama City, Panama</sub> |
+| 520 | [Christopher Mitchell](https://github.com/mitchellchris1) <sub>&#64;mitchellchris1</sub> | **3** | 2 | <sub>Panama</sub> |
+| 521 | [Calitovrt](https://github.com/Calitovrt) <sub>&#64;Calitovrt</sub> | **3** | 1 | <sub>Panama</sub> |
+| 522 | [Fernando Estribí](https://github.com/fernandojose21) <sub>&#64;fernandojose21</sub> | **3** | 1 | <sub>Panama</sub> |
+| 523 | [Larry Magallanes](https://github.com/larrymagallanes) <sub>&#64;larrymagallanes</sub> | **3** | 1 | <sub>Panama City, Panama</sub> |
+| 524 | [Maks](https://github.com/MaksHnidko) <sub>&#64;MaksHnidko</sub> | **3** | 1 | <sub>Panama</sub> |
 | 525 | [Ferrán Galindo](https://github.com/Ferrangalindo) <sub>&#64;Ferrangalindo</sub> | **3** | 0 | <sub>Panama</sub> |
 | 526 | [Gabriel Alejandro](https://github.com/Gagp27) <sub>&#64;Gagp27</sub> | **3** | 0 | <sub>Panama, Panama</sub> |
 | 527 | [Juan Carlos Cabezas B.](https://github.com/jccabezas) <sub>&#64;jccabezas</sub> | **3** | 0 | <sub>Panama</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,505 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,500 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 23 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

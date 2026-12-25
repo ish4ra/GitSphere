@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟢 416</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 117</sub> |
+| <a href="../bahamas.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/bahamas.md">👥<br><sub>Developers</sub><br><sub>🟢 416</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 118</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>117</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>118</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;7.9k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;19&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/BS.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–117
+### Ranks 101–118
 
 <details>
-<summary><b>Ranks 101–117</b></summary>
+<summary><b>Ranks 101–118</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -939,18 +939,19 @@
 | 103 | [Joey Lifaite](https://github.com/http-shade) <sub>&#64;http-shade</sub> | **1** | 0 | 0 | 0 | 0 |
 | 104 | [Avante ibogaine](https://github.com/ibogaineavante) <sub>&#64;ibogaineavante</sub> | **1** | 0 | 0 | 0 | 0 |
 | 105 | [InQueue](https://github.com/InQueueLimited) <sub>&#64;InQueueLimited</sub> | **1** | 0 | 0 | 0 | 0 |
-| 106 | [Jayuice123](https://github.com/jermainevdouglas-byte) <sub>&#64;jermainevdouglas-byte</sub> | **1** | 0 | 0 | 0 | 0 |
-| 107 | [Jose Saporito](https://github.com/jose-hirooks) <sub>&#64;jose-hirooks</sub> | **1** | 0 | 0 | 0 | 0 |
-| 108 | [Jami Hepburn](https://github.com/LizzyJami242) <sub>&#64;LizzyJami242</sub> | **1** | 0 | 0 | 0 | 0 |
-| 109 | [Lucayan Developers](https://github.com/lucayandevelopers) <sub>&#64;lucayandevelopers</sub> | **1** | 0 | 0 | 0 | 0 |
-| 110 | [McCarroll Real Estate](https://github.com/mccarrollrealestate12-afk) <sub>&#64;mccarrollrealestate12-afk</sub> | **1** | 0 | 0 | 0 | 0 |
-| 111 | [Moonflower on Eleuthera](https://github.com/moonflowerbs) <sub>&#64;moonflowerbs</sub> | **1** | 0 | 0 | 0 | 0 |
-| 112 | [Munchies](https://github.com/munchies-bs) <sub>&#64;munchies-bs</sub> | **1** | 0 | 0 | 0 | 0 |
-| 113 | [h13io](https://github.com/ruiyao918384-coder) <sub>&#64;ruiyao918384-coder</sub> | **1** | 0 | 0 | 0 | 0 |
-| 114 | [CloudCarib](https://github.com/Scott-CloudCarib) <sub>&#64;Scott-CloudCarib</sub> | **1** | 0 | 0 | 0 | 1 |
-| 115 | [Tom Vukota](https://github.com/tomvukota) <sub>&#64;tomvukota</sub> | **1** | 0 | 0 | 0 | 0 |
-| 116 | [TsarMario](https://github.com/TsarMario-bot) <sub>&#64;TsarMario-bot</sub> | **1** | 0 | 0 | 0 | 0 |
-| 117 | [Werner Gruner](https://github.com/wernergruner) <sub>&#64;wernergruner</sub> | **1** | 0 | 0 | 0 | 0 |
+| 106 | [Harley Kooper](https://github.com/ironharley) <sub>&#64;ironharley</sub> | **1** | 0 | 0 | 0 | 0 |
+| 107 | [Jayuice123](https://github.com/jermainevdouglas-byte) <sub>&#64;jermainevdouglas-byte</sub> | **1** | 0 | 0 | 0 | 0 |
+| 108 | [Jose Saporito](https://github.com/jose-hirooks) <sub>&#64;jose-hirooks</sub> | **1** | 0 | 0 | 0 | 0 |
+| 109 | [Jami Hepburn](https://github.com/LizzyJami242) <sub>&#64;LizzyJami242</sub> | **1** | 0 | 0 | 0 | 0 |
+| 110 | [Lucayan Developers](https://github.com/lucayandevelopers) <sub>&#64;lucayandevelopers</sub> | **1** | 0 | 0 | 0 | 0 |
+| 111 | [McCarroll Real Estate](https://github.com/mccarrollrealestate12-afk) <sub>&#64;mccarrollrealestate12-afk</sub> | **1** | 0 | 0 | 0 | 0 |
+| 112 | [Moonflower on Eleuthera](https://github.com/moonflowerbs) <sub>&#64;moonflowerbs</sub> | **1** | 0 | 0 | 0 | 0 |
+| 113 | [Munchies](https://github.com/munchies-bs) <sub>&#64;munchies-bs</sub> | **1** | 0 | 0 | 0 | 0 |
+| 114 | [h13io](https://github.com/ruiyao918384-coder) <sub>&#64;ruiyao918384-coder</sub> | **1** | 0 | 0 | 0 | 0 |
+| 115 | [CloudCarib](https://github.com/Scott-CloudCarib) <sub>&#64;Scott-CloudCarib</sub> | **1** | 0 | 0 | 0 | 1 |
+| 116 | [Tom Vukota](https://github.com/tomvukota) <sub>&#64;tomvukota</sub> | **1** | 0 | 0 | 0 | 0 |
+| 117 | [TsarMario](https://github.com/TsarMario-bot) <sub>&#64;TsarMario-bot</sub> | **1** | 0 | 0 | 0 | 0 |
+| 118 | [Werner Gruner](https://github.com/wernergruner) <sub>&#64;wernergruner</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

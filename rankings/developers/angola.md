@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/ismaely"><img src="https://avatars.githubusercontent.com/u/14112690?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ismaely"><b>Gunza Ismael</b></a><br><sub>&#64;ismaely</sub></td>
-<td align="right"><b>1,111</b></td>
+<td align="right"><b>1,112</b></td>
 <td align="right">29</td>
 <td><sub>Luanda - Angola</sub></td>
 </tr>
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,301 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,292 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 23 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

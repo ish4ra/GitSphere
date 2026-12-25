@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 880</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/nicaragua.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 885</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -143,17 +143,17 @@
 </tr>
 <tr>
 <td align="right">18</td>
+<td><img src="https://github.com/Izanami1618.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Izanami1618/AdultChannels"><b>Izanami1618/AdultChannels</b></a><br><sub>Free IPTV</sub></td>
+<td align="right"><b>56</b></td>
+<td align="right">17</td>
+<td>—</td>
+</tr>
+<tr>
+<td align="right">19</td>
 <td><img src="https://github.com/Drakenwolf.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Drakenwolf/Nft_Staking_System"><b>Drakenwolf/Nft&#95;Staking&#95;System</b></a><br><sub>A open source, nft staking system.</sub></td>
 <td align="right"><b>55</b></td>
 <td align="right">30</td>
 <td>Solidity</td>
-</tr>
-<tr>
-<td align="right">19</td>
-<td><img src="https://github.com/Izanami1618.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Izanami1618/AdultChannels"><b>Izanami1618/AdultChannels</b></a><br><sub>Free IPTV</sub></td>
-<td align="right"><b>55</b></td>
-<td align="right">17</td>
-<td>—</td>
 </tr>
 <tr>
 <td align="right">20</td>
@@ -736,7 +736,7 @@
 | JavaScript | 13 | ██████▌ | 332 | #11 <a href="https://github.com/paulomcnally/youtube-node">paulomcnally/youtube-node</a> |
 | Python | 10 | █████ | 1.4k | #1 <a href="https://github.com/miaru3d/FacebookBot">miaru3d/FacebookBot</a> |
 | TypeScript | 10 | █████ | 558 | #6 <a href="https://github.com/JezerM/nody-greeter">JezerM/nody-greeter</a> |
-| No language detected | 9 | ████▌ | 166 | #19 <a href="https://github.com/Izanami1618/AdultChannels">Izanami1618/AdultChannels</a> |
+| No language detected | 9 | ████▌ | 167 | #18 <a href="https://github.com/Izanami1618/AdultChannels">Izanami1618/AdultChannels</a> |
 | GDScript | 7 | ███▌ | 380 | #7 <a href="https://github.com/dannygaray60/toziuha-night-oota">dannygaray60/toziuha-night-oota</a> |
 | Dart | 4 | ██ | 143 | #20 <a href="https://github.com/NoScopeDevs/flutter_jokes">NoScopeDevs/flutter&#95;jokes</a> |
 | C# | 4 | ██ | 75 | #32 <a href="https://github.com/diegoxd12wee436/FluentWinForms">diegoxd12wee436/FluentWinForms</a> |
@@ -750,7 +750,7 @@
 | PHP | 2 | █ | 28 | #68 <a href="https://github.com/CrisLottz/workforce-management">CrisLottz/workforce-management</a> |
 | Rust | 2 | █ | 23 | #94 <a href="https://github.com/antonygiomarxdev/maverick">antonygiomarxdev/maverick</a> |
 | Kotlin | 1 | ▌ | 139 | #8 <a href="https://github.com/Crdzbird/floaty_chathead">Crdzbird/floaty&#95;chathead</a> |
-| Solidity | 1 | ▌ | 55 | #18 <a href="https://github.com/Drakenwolf/Nft_Staking_System">Drakenwolf/Nft&#95;Staking&#95;System</a> |
+| Solidity | 1 | ▌ | 55 | #19 <a href="https://github.com/Drakenwolf/Nft_Staking_System">Drakenwolf/Nft&#95;Staking&#95;System</a> |
 | C | 1 | ▌ | 32 | #29 <a href="https://github.com/JezerM/sea-greeter">JezerM/sea-greeter</a> |
 | Shell | 1 | ▌ | 19 | #46 <a href="https://github.com/UnknownDev2018/block-p2p-UDPGuard">UnknownDev2018/block-p2p-UDPGuard</a> |
 | Perl | 1 | ▌ | 17 | #57 <a href="https://github.com/altmas5/claro-wifi-pass-solver">altmas5/claro-wifi-pass-solver</a> |

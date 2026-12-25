@@ -917,11 +917,11 @@
 | 275 | [Kristiyan Velkov](https://github.com/kristiyan-velkov) <sub>&#64;kristiyan-velkov</sub> | **82** | 86 | <sub>Bulgaria, Sofia</sub> |
 | 276 | [atkuzmanov](https://github.com/atkuzmanov) <sub>&#64;atkuzmanov</sub> | **82** | 72 | <sub>Sofia, Bulgaria</sub> |
 | 277 | [Delian Delchev](https://github.com/delian) <sub>&#64;delian</sub> | **82** | 65 | <sub>Bulgaria, Luxembourg</sub> |
-| 278 | [Anton Stoychev](https://github.com/antitoxic) <sub>&#64;antitoxic</sub> | **82** | 51 | <sub>Bulgaria</sub> |
-| 279 | [Desi Tsvetkova](https://github.com/6desislava6) <sub>&#64;6desislava6</sub> | **82** | 29 | <sub>Bulgaria</sub> |
-| 280 | [Magdalena Velikova](https://github.com/magdalenavelikova) <sub>&#64;magdalenavelikova</sub> | **82** | 20 | <sub>Varna, Bulgaria</sub> |
-| 281 | [Tamer](https://github.com/TamerAnefiev) <sub>&#64;TamerAnefiev</sub> | **82** | 7 | <sub>Bulgaria</sub> |
-| 282 | [BulgPride](https://github.com/Dekryptor) <sub>&#64;Dekryptor</sub> | **81** | 469 | <sub>Bulgaria</sub> |
+| 278 | [Desi Tsvetkova](https://github.com/6desislava6) <sub>&#64;6desislava6</sub> | **82** | 29 | <sub>Bulgaria</sub> |
+| 279 | [Magdalena Velikova](https://github.com/magdalenavelikova) <sub>&#64;magdalenavelikova</sub> | **82** | 20 | <sub>Varna, Bulgaria</sub> |
+| 280 | [Tamer](https://github.com/TamerAnefiev) <sub>&#64;TamerAnefiev</sub> | **82** | 7 | <sub>Bulgaria</sub> |
+| 281 | [BulgPride](https://github.com/Dekryptor) <sub>&#64;Dekryptor</sub> | **81** | 469 | <sub>Bulgaria</sub> |
+| 282 | [Anton Stoychev](https://github.com/antitoxic) <sub>&#64;antitoxic</sub> | **81** | 51 | <sub>Bulgaria</sub> |
 | 283 | [Valentin Georgiev](https://github.com/ValGeorgiev) <sub>&#64;ValGeorgiev</sub> | **81** | 35 | <sub>Sofia, Bulgaria</sub> |
 | 284 | [Gancho Radkov](https://github.com/ganchoradkov) <sub>&#64;ganchoradkov</sub> | **81** | 15 | <sub>Plovdiv, Bulgaria</sub> |
 | 285 | [Ivo Gergov](https://github.com/igergow) <sub>&#64;igergow</sub> | **81** | 6 | <sub>Sofia, Bulgaria</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,439 attributed developers are tracked; the cutoff is 25 followers.
+- Organizations are excluded. 2,430 attributed developers are tracked; the cutoff is 25 followers.
 - **Location discovery:** term 0 of 140 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

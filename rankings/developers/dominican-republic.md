@@ -819,19 +819,19 @@
 | 185 | [Ariel Díaz](https://github.com/relztic) <sub>&#64;relztic</sub> | **32** | 6 | <sub>Dominican Republic</sub> |
 | 186 | [Ed Duran](https://github.com/Thedurancode) <sub>&#64;Thedurancode</sub> | **31** | 333 | <sub>Mao, Dominican Republic</sub> |
 | 187 | [Kaury Rosario](https://github.com/kauryrosariog) <sub>&#64;kauryrosariog</sub> | **31** | 73 | <sub>Dominican Republic</sub> |
-| 188 | [David Garcia (Deivy)](https://github.com/DeivyCode) <sub>&#64;DeivyCode</sub> | **31** | 37 | <sub>Dominican Republic</sub> |
-| 189 | [RoliverJavier](https://github.com/Roliver-Javier) <sub>&#64;Roliver-Javier</sub> | **31** | 26 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 190 | [Cirilo Bidó](https://github.com/cirilobido) <sub>&#64;cirilobido</sub> | **31** | 20 | <sub>Dominican Republic</sub> |
-| 191 | [Vladimir Curiel](https://github.com/vladimircuriel) <sub>&#64;vladimircuriel</sub> | **31** | 18 | <sub>Dominican Republic</sub> |
-| 192 | [Esteban De la Rosa](https://github.com/gabbanaesteban) <sub>&#64;gabbanaesteban</sub> | **31** | 16 | <sub>Dominican Republic</sub> |
-| 193 | [Gerar Almonte](https://github.com/Gerar1928) <sub>&#64;Gerar1928</sub> | **31** | 14 | <sub>Santo Domingo, Dominican Republ…</sub> |
-| 194 | [Waxtz](https://github.com/perronosaurio) <sub>&#64;perronosaurio</sub> | **31** | 7 | <sub>Dominican Republic</sub> |
-| 195 | [Daniel Peña Berroa](https://github.com/leinadpb) <sub>&#64;leinadpb</sub> | **30** | 81 | <sub>Dominican Republic</sub> |
-| 196 | [Ricardo A. Vargas R.](https://github.com/ricardov03) <sub>&#64;ricardov03</sub> | **30** | 72 | <sub>Dominican Republic</sub> |
-| 197 | [Jhonatan Cuesto](https://github.com/cuesto) <sub>&#64;cuesto</sub> | **30** | 64 | <sub>Dominican Republic</sub> |
-| 198 | [Misael Taveras](https://github.com/taverasmisael) <sub>&#64;taverasmisael</sub> | **30** | 62 | <sub>Dominican Republic</sub> |
-| 199 | [Bryan Florentino](https://github.com/bflorentino) <sub>&#64;bflorentino</sub> | **30** | 58 | <sub>Dominican Republic</sub> |
-| 200 | [Elias Rodriguez](https://github.com/domielias) <sub>&#64;domielias</sub> | **30** | 42 | <sub>Dominican Republic</sub> |
+| 188 | [RoliverJavier](https://github.com/Roliver-Javier) <sub>&#64;Roliver-Javier</sub> | **31** | 26 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 189 | [Cirilo Bidó](https://github.com/cirilobido) <sub>&#64;cirilobido</sub> | **31** | 20 | <sub>Dominican Republic</sub> |
+| 190 | [Vladimir Curiel](https://github.com/vladimircuriel) <sub>&#64;vladimircuriel</sub> | **31** | 18 | <sub>Dominican Republic</sub> |
+| 191 | [Esteban De la Rosa](https://github.com/gabbanaesteban) <sub>&#64;gabbanaesteban</sub> | **31** | 16 | <sub>Dominican Republic</sub> |
+| 192 | [Gerar Almonte](https://github.com/Gerar1928) <sub>&#64;Gerar1928</sub> | **31** | 14 | <sub>Santo Domingo, Dominican Republ…</sub> |
+| 193 | [Waxtz](https://github.com/perronosaurio) <sub>&#64;perronosaurio</sub> | **31** | 7 | <sub>Dominican Republic</sub> |
+| 194 | [Daniel Peña Berroa](https://github.com/leinadpb) <sub>&#64;leinadpb</sub> | **30** | 81 | <sub>Dominican Republic</sub> |
+| 195 | [Ricardo A. Vargas R.](https://github.com/ricardov03) <sub>&#64;ricardov03</sub> | **30** | 72 | <sub>Dominican Republic</sub> |
+| 196 | [Jhonatan Cuesto](https://github.com/cuesto) <sub>&#64;cuesto</sub> | **30** | 64 | <sub>Dominican Republic</sub> |
+| 197 | [Misael Taveras](https://github.com/taverasmisael) <sub>&#64;taverasmisael</sub> | **30** | 62 | <sub>Dominican Republic</sub> |
+| 198 | [Bryan Florentino](https://github.com/bflorentino) <sub>&#64;bflorentino</sub> | **30** | 58 | <sub>Dominican Republic</sub> |
+| 199 | [Elias Rodriguez](https://github.com/domielias) <sub>&#64;domielias</sub> | **30** | 42 | <sub>Dominican Republic</sub> |
+| 200 | [David Garcia (Deivy)](https://github.com/DeivyCode) <sub>&#64;DeivyCode</sub> | **30** | 39 | <sub>Dominican Republic</sub> |
 | 201 | [fdlamotte](https://github.com/fdlamotte) <sub>&#64;fdlamotte</sub> | **30** | 37 | <sub>Dominican Republic</sub> |
 | 202 | [1antares1](https://github.com/1antares1) <sub>&#64;1antares1</sub> | **30** | 29 | <sub>Dominican Republic</sub> |
 | 203 | [Joan Peralta](https://github.com/jgdev) <sub>&#64;jgdev</sub> | **30** | 8 | <sub>Santo Domingo, Dominican Republ…</sub> |
@@ -953,7 +953,7 @@
 | 311 | [Ian Pichardo](https://github.com/DevGreem) <sub>&#64;DevGreem</sub> | **21** | 46 | <sub>Dominican Republic</sub> |
 | 312 | [Cristian Perez](https://github.com/PerezCristian-dev) <sub>&#64;PerezCristian-dev</sub> | **21** | 44 | <sub>Dominican Republic</sub> |
 | 313 | [Kevin Jimenez](https://github.com/akevinieron) <sub>&#64;akevinieron</sub> | **21** | 39 | <sub>Santo Domingo, República Domini…</sub> |
-| 314 | [Ramerlin](https://github.com/Ramerlinj) <sub>&#64;Ramerlinj</sub> | **21** | 37 | <sub>Dominican Republic</sub> |
+| 314 | [Ramerlin](https://github.com/Ramerlinj) <sub>&#64;Ramerlinj</sub> | **21** | 38 | <sub>Dominican Republic</sub> |
 | 315 | [Steve Moya Cepeda](https://github.com/SteveMoya) <sub>&#64;SteveMoya</sub> | **21** | 36 | <sub>Dominican Republic</sub> |
 | 316 | [Wilowayne De La Cruz](https://github.com/wilo087) <sub>&#64;wilo087</sub> | **21** | 35 | <sub>Dominican Republic</sub> |
 | 317 | [Lorelvis Santos](https://github.com/lorelvis-santos) <sub>&#64;lorelvis-santos</sub> | **21** | 34 | <sub>Dominican Republic</sub> |
@@ -1685,7 +1685,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,101 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,092 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 64 of 134 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/Blandskron"><img src="https://avatars.githubusercontent.com/u/93203724?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Blandskron"><b>Bastian Landskron</b></a><br><sub>&#64;Blandskron</sub></td>
-<td align="right"><b>1,198</b></td>
+<td align="right"><b>1,202</b></td>
 <td align="right">22</td>
 <td><sub>Santiago Chile</sub></td>
 </tr>
@@ -60,8 +60,8 @@
 <tr>
 <td align="right">6</td>
 <td><a href="https://github.com/maria-rcks"><img src="https://avatars.githubusercontent.com/u/254055478?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/maria-rcks"><b>maria</b></a><br><sub>&#64;maria-rcks</sub></td>
-<td align="right"><b>934</b></td>
-<td align="right">50</td>
+<td align="right"><b>939</b></td>
+<td align="right">52</td>
 <td><sub>Santiago, Chile</sub></td>
 </tr>
 <tr>
@@ -851,12 +851,12 @@
 | 217 | [Eric K.](https://github.com/Nyveon) <sub>&#64;Nyveon</sub> | **87** | 36 | <sub>Santiago, Chile</sub> |
 | 218 | [Leonardo Gatica](https://github.com/lgaticaq) <sub>&#64;lgaticaq</sub> | **86** | 96 | <sub>Chiguayante, Chile</sub> |
 | 219 | [Tobias Wenzel](https://github.com/MakerTobey) <sub>&#64;MakerTobey</sub> | **86** | 37 | <sub>Santiago, Chile</sub> |
-| 220 | [Cristian Morales](https://github.com/cris-achiardi) <sub>&#64;cris-achiardi</sub> | **86** | 21 | <sub>Chile</sub> |
-| 221 | [Ian Basly](https://github.com/igbasly) <sub>&#64;igbasly</sub> | **86** | 4 | <sub>Santiago, Chile</sub> |
-| 222 | [Álex Acuña Viera](https://github.com/kyuumeitai) <sub>&#64;kyuumeitai</sub> | **85** | 159 | <sub>Santiago, Chile</sub> |
-| 223 | [Angela Lopez](https://github.com/glopzel) <sub>&#64;glopzel</sub> | **85** | 53 | <sub>Chile</sub> |
-| 224 | [madKoding](https://github.com/madkoding) <sub>&#64;madkoding</sub> | **85** | 47 | <sub>Chile</sub> |
-| 225 | [Rafael Fernández](https://github.com/rafafdz) <sub>&#64;rafafdz</sub> | **85** | 39 | <sub>Santiago, Chile</sub> |
+| 220 | [Ian Basly](https://github.com/igbasly) <sub>&#64;igbasly</sub> | **86** | 4 | <sub>Santiago, Chile</sub> |
+| 221 | [Álex Acuña Viera](https://github.com/kyuumeitai) <sub>&#64;kyuumeitai</sub> | **85** | 159 | <sub>Santiago, Chile</sub> |
+| 222 | [Angela Lopez](https://github.com/glopzel) <sub>&#64;glopzel</sub> | **85** | 53 | <sub>Chile</sub> |
+| 223 | [madKoding](https://github.com/madkoding) <sub>&#64;madkoding</sub> | **85** | 47 | <sub>Chile</sub> |
+| 224 | [Rafael Fernández](https://github.com/rafafdz) <sub>&#64;rafafdz</sub> | **85** | 39 | <sub>Santiago, Chile</sub> |
+| 225 | [Cristian Morales](https://github.com/cris-achiardi) <sub>&#64;cris-achiardi</sub> | **85** | 21 | <sub>Chile</sub> |
 | 226 | [Cristian Ruz](https://github.com/cruz) <sub>&#64;cruz</sub> | **85** | 9 | <sub>Chile</sub> |
 | 227 | [Felipe Figueroa](https://github.com/ffflabs) <sub>&#64;ffflabs</sub> | **84** | 79 | <sub>Santiago, Chile</sub> |
 | 228 | [Mario](https://github.com/marioAmauta) <sub>&#64;marioAmauta</sub> | **84** | 43 | <sub>Chile</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,466 attributed developers are tracked; the cutoff is 30 followers.
+- Organizations are excluded. 2,457 attributed developers are tracked; the cutoff is 30 followers.
 - **Location discovery:** term 0 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

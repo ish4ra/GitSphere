@@ -67,14 +67,14 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/gerMdz"><img src="https://avatars.githubusercontent.com/u/59092100?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/gerMdz"><b>gerMdz</b></a><br><sub>&#64;gerMdz</sub></td>
-<td align="right"><b>1,992</b></td>
+<td align="right"><b>1,993</b></td>
 <td align="right">92</td>
 <td><sub>Argentina / Mendoza</sub></td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/FrMahon"><img src="https://avatars.githubusercontent.com/u/169620028?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/FrMahon"><b>Fran Mahon</b></a><br><sub>&#64;FrMahon</sub></td>
-<td align="right"><b>1,827</b></td>
+<td align="right"><b>1,831</b></td>
 <td align="right">6</td>
 <td><sub>Argentina</sub></td>
 </tr>
@@ -88,7 +88,7 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/jaglux12"><img src="https://avatars.githubusercontent.com/u/83303348?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jaglux12"><b>Jaglux12</b></a><br><sub>&#64;jaglux12</sub></td>
-<td align="right"><b>1,526</b></td>
+<td align="right"><b>1,525</b></td>
 <td align="right">52</td>
 <td><sub>Tostado, Santa Fe</sub></td>
 </tr>
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 56 followers.
+- Organizations are excluded. 2,489 attributed developers are tracked; the cutoff is 56 followers.
 - **Location discovery:** term 0 of 109 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

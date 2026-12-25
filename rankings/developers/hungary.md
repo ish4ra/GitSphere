@@ -46,7 +46,7 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/andrasbacsai"><img src="https://avatars.githubusercontent.com/u/5845193?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/andrasbacsai"><b>Andras Bacsai</b></a><br><sub>&#64;andrasbacsai</sub></td>
-<td align="right"><b>2,026</b></td>
+<td align="right"><b>2,027</b></td>
 <td align="right">9</td>
 <td><sub>Székesfehérvár, Hungary</sub></td>
 </tr>
@@ -68,7 +68,7 @@
 <td align="right">7</td>
 <td><a href="https://github.com/sagikazarmark"><img src="https://avatars.githubusercontent.com/u/1226384?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sagikazarmark"><b>Márk Sági-Kazár</b></a><br><sub>&#64;sagikazarmark</sub></td>
 <td align="right"><b>1,405</b></td>
-<td align="right">389</td>
+<td align="right">392</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
@@ -96,7 +96,7 @@
 <td align="right">11</td>
 <td><a href="https://github.com/0l1v3rr"><img src="https://avatars.githubusercontent.com/u/77695356?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/0l1v3rr"><b>Olivér Mrakovics</b></a><br><sub>&#64;0l1v3rr</sub></td>
 <td align="right"><b>927</b></td>
-<td align="right">10</td>
+<td align="right">8</td>
 <td><sub>Budapest, Hungary</sub></td>
 </tr>
 <tr>
@@ -1681,7 +1681,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,429 attributed developers are tracked; the cutoff is 17 followers.
+- Organizations are excluded. 2,443 attributed developers are tracked; the cutoff is 17 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

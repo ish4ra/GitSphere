@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 762</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -59,31 +59,31 @@
 </tr>
 <tr>
 <td align="right">6</td>
+<td><img src="https://github.com/shadijhade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadijhade/glint"><b>shadijhade/glint</b></a><br><sub>A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any driv…</sub></td>
+<td align="right"><b>636</b></td>
+<td align="right">44</td>
+<td>Rust</td>
+</tr>
+<tr>
+<td align="right">7</td>
 <td><img src="https://github.com/malkouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malkouz/ListPlaceholder"><b>malkouz/ListPlaceholder</b></a><br><sub>ListPlaceholder is a swift library allows you to easily add facebook style animated loading placeholder to your tablevi…</sub></td>
 <td align="right"><b>630</b></td>
 <td align="right">70</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">7</td>
+<td align="right">8</td>
 <td><img src="https://github.com/NSAntoine.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/NSAntoine/Santander"><b>NSAntoine/Santander</b></a><br><sub>Unsandboxed File System manager for iOS devices</sub></td>
 <td align="right"><b>571</b></td>
 <td align="right">189</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">8</td>
+<td align="right">9</td>
 <td><img src="https://github.com/AlaaMezian.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AlaaMezian/NodeJs-backend-structure"><b>AlaaMezian/NodeJs-backend-structure</b></a><br><sub>This is a basic project structure for a node js project contain a full support for async/await , proper error handling,…</sub></td>
 <td align="right"><b>567</b></td>
 <td align="right">137</td>
 <td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">9</td>
-<td><img src="https://github.com/shadijhade.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/shadijhade/glint"><b>shadijhade/glint</b></a><br><sub>A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any driv…</sub></td>
-<td align="right"><b>557</b></td>
-<td align="right">41</td>
-<td>Rust</td>
 </tr>
 <tr>
 <td align="right">10</td>
@@ -166,7 +166,7 @@
 <td align="right">21</td>
 <td><img src="https://github.com/YahyaOdeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/YahyaOdeh/HealthWatcher"><b>YahyaOdeh/HealthWatcher</b></a><br><sub>Android Application that can estimate Heart rate, Blood pressure, Respiration rate and Oxygen rate from only the camera…</sub></td>
 <td align="right"><b>269</b></td>
-<td align="right">117</td>
+<td align="right">116</td>
 <td>Java</td>
 </tr>
 <tr>
@@ -586,7 +586,7 @@
 <td align="right">81</td>
 <td><img src="https://github.com/jordanopensource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jordanopensource/awesome-jordan"><b>jordanopensource/awesome-jordan</b></a><br><sub>Awesome open source projects in Jordan</sub></td>
 <td align="right"><b>76</b></td>
-<td align="right">36</td>
+<td align="right">37</td>
 <td>—</td>
 </tr>
 <tr>
@@ -735,9 +735,9 @@
 | Swift | 16 | ████████ | 4.3k | #5 <a href="https://github.com/Ahmadalsofi/SOTabBar">Ahmadalsofi/SOTabBar</a> |
 | Python | 16 | ████████ | 2.2k | #23 <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k">tamerthamoqa/facenet-pytorch-glint360k</a> |
 | TypeScript | 11 | █████▌ | 3.3k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
-| JavaScript | 10 | █████ | 1.8k | #8 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
+| JavaScript | 10 | █████ | 1.8k | #9 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
 | C# | 8 | ████ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
-| Rust | 6 | ███ | 1.5k | #9 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
+| Rust | 6 | ███ | 1.6k | #6 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
 | No language detected | 6 | ███ | 925 | #16 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
 | Java | 5 | ██▌ | 1.4k | #14 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
 | Jupyter Notebook | 4 | ██ | 295 | #65 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
@@ -762,7 +762,7 @@
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global star scan — every repository above this cutoff has been enumerated. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 60 stars; 150 attributed candidates are tracked.
-- 83 multi-repository owners are queued for expansion.
+- 82 multi-repository owners are queued for expansion.
 - **Location discovery:** term 14 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

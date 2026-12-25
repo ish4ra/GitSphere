@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/iVGeek"><img src="https://avatars.githubusercontent.com/u/48223278?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iVGeek"><b>iVGeek</b></a><br><sub>&#64;iVGeek</sub></td>
-<td align="right"><b>1,842</b></td>
+<td align="right"><b>1,843</b></td>
 <td align="right">114</td>
 <td><sub>Kenya</sub></td>
 </tr>
@@ -151,7 +151,7 @@
 <tr>
 <td align="right">19</td>
 <td><a href="https://github.com/vincentnderitu"><img src="https://avatars.githubusercontent.com/u/83536022?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vincentnderitu"><b>Vincent Nderitu</b></a><br><sub>&#64;vincentnderitu</sub></td>
-<td align="right"><b>1,429</b></td>
+<td align="right"><b>1,428</b></td>
 <td align="right">58</td>
 <td><sub>Mombasa</sub></td>
 </tr>
@@ -179,28 +179,28 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/peanutsx50"><img src="https://avatars.githubusercontent.com/u/206723935?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/peanutsx50"><b>Peanuts</b></a><br><sub>&#64;peanutsx50</sub></td>
-<td align="right"><b>1,212</b></td>
+<td align="right"><b>1,214</b></td>
 <td align="right">19</td>
 <td><sub>Nakuru, Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">24</td>
 <td><a href="https://github.com/Mulandii"><img src="https://avatars.githubusercontent.com/u/133756414?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mulandii"><b>Baraka</b></a><br><sub>&#64;Mulandii</sub></td>
-<td align="right"><b>1,159</b></td>
+<td align="right"><b>1,160</b></td>
 <td align="right">68</td>
 <td><sub>Nairobi,Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Obraims"><img src="https://avatars.githubusercontent.com/u/194851135?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Obraims"><b>Stephen Baraka</b></a><br><sub>&#64;Obraims</sub></td>
-<td align="right"><b>1,124</b></td>
+<td align="right"><b>1,125</b></td>
 <td align="right">51</td>
 <td><sub>kenya</sub></td>
 </tr>
 <tr>
 <td align="right">26</td>
 <td><a href="https://github.com/heisallaki"><img src="https://avatars.githubusercontent.com/u/170179971?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/heisallaki"><b>Alvin Langat</b></a><br><sub>&#64;heisallaki</sub></td>
-<td align="right"><b>1,078</b></td>
+<td align="right"><b>1,079</b></td>
 <td align="right">3</td>
 <td><sub>Kenya</sub></td>
 </tr>
@@ -214,14 +214,14 @@
 <tr>
 <td align="right">28</td>
 <td><a href="https://github.com/vickkie"><img src="https://avatars.githubusercontent.com/u/43224578?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vickkie"><b>Victor Kamau</b></a><br><sub>&#64;vickkie</sub></td>
-<td align="right"><b>1,040</b></td>
+<td align="right"><b>1,041</b></td>
 <td align="right">40</td>
 <td><sub>Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">29</td>
 <td><a href="https://github.com/Mach-Levi"><img src="https://avatars.githubusercontent.com/u/77607188?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Mach-Levi"><b>Lee Cotech</b></a><br><sub>&#64;Mach-Levi</sub></td>
-<td align="right"><b>985</b></td>
+<td align="right"><b>987</b></td>
 <td align="right">51</td>
 <td><sub>Kisumu, Kenya</sub></td>
 </tr>
@@ -235,14 +235,14 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/mwakidenis1"><img src="https://avatars.githubusercontent.com/u/248523423?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mwakidenis1"><b>mwakidenis1</b></a><br><sub>&#64;mwakidenis1</sub></td>
-<td align="right"><b>964</b></td>
+<td align="right"><b>980</b></td>
 <td align="right">8</td>
 <td><sub>Kenya</sub></td>
 </tr>
 <tr>
 <td align="right">32</td>
 <td><a href="https://github.com/larymak"><img src="https://avatars.githubusercontent.com/u/63947040?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/larymak"><b>Hillary Nyakundi</b></a><br><sub>&#64;larymak</sub></td>
-<td align="right"><b>951</b></td>
+<td align="right"><b>950</b></td>
 <td align="right">44</td>
 <td><sub>Kenya</sub></td>
 </tr>

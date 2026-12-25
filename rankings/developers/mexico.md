@@ -347,7 +347,7 @@
 <tr>
 <td align="right">47</td>
 <td><a href="https://github.com/Elisaelias02"><img src="https://avatars.githubusercontent.com/u/109936224?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Elisaelias02"><b>Elisa Elias</b></a><br><sub>&#64;Elisaelias02</sub></td>
-<td align="right"><b>510</b></td>
+<td align="right"><b>511</b></td>
 <td align="right">32</td>
 <td><sub>Guadalajara, Jalisco.</sub></td>
 </tr>
@@ -1188,10 +1188,10 @@
 | 538 | [Katia Guzmán Martínez](https://github.com/guzmart) <sub>&#64;guzmart</sub> | **79** | 0 | <sub>CDMX</sub> |
 | 539 | [vitalspace](https://github.com/vitalspace) <sub>&#64;vitalspace</sub> | **78** | 176 | <sub>Mexico</sub> |
 | 540 | [Carlos Araiza](https://github.com/iCharlieAraiza) <sub>&#64;iCharlieAraiza</sub> | **78** | 72 | <sub>Mexico City</sub> |
-| 541 | [Daniel García](https://github.com/danyparc) <sub>&#64;danyparc</sub> | **78** | 54 | <sub>Mexico</sub> |
-| 542 | [Kamerr Ezz](https://github.com/KamerrEzz) <sub>&#64;KamerrEzz</sub> | **78** | 21 | <sub>Mexico</sub> |
-| 543 | [Leon Palafox](https://github.com/leonpalafox) <sub>&#64;leonpalafox</sub> | **77** | 95 | <sub>Mexico</sub> |
-| 544 | [aivrar](https://github.com/aivrar) <sub>&#64;aivrar</sub> | **77** | 69 | <sub>Sinaloa, Mexico</sub> |
+| 541 | [aivrar](https://github.com/aivrar) <sub>&#64;aivrar</sub> | **78** | 69 | <sub>Sinaloa, Mexico</sub> |
+| 542 | [Daniel García](https://github.com/danyparc) <sub>&#64;danyparc</sub> | **78** | 54 | <sub>Mexico</sub> |
+| 543 | [Kamerr Ezz](https://github.com/KamerrEzz) <sub>&#64;KamerrEzz</sub> | **78** | 21 | <sub>Mexico</sub> |
+| 544 | [Leon Palafox](https://github.com/leonpalafox) <sub>&#64;leonpalafox</sub> | **77** | 95 | <sub>Mexico</sub> |
 | 545 | [Guadalupe Rangel](https://github.com/Luzaks) <sub>&#64;Luzaks</sub> | **77** | 68 | <sub>Mexico City</sub> |
 | 546 | [David Malpica](https://github.com/david-malpica) <sub>&#64;david-malpica</sub> | **77** | 53 | <sub>Mexico</sub> |
 | 547 | [José M. Gulias Lugo](https://github.com/chepetime) <sub>&#64;chepetime</sub> | **77** | 22 | <sub>Mexico City</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,473 attributed developers are tracked; the cutoff is 42 followers.
+- Organizations are excluded. 2,475 attributed developers are tracked; the cutoff is 42 followers.
 - **Location discovery:** term 0 of 153 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

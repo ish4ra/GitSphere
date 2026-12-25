@@ -5,7 +5,7 @@
 "country": {"code":"MN","name":"Mongolia","slug":"mongolia"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1917,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":84,"terms":152,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffFollowers":1,"candidates":1913,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":87,"terms":152,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"MDQ6VXNlcjkyNTcyMjc=","login":"tortuvshin","name":"Turtuvshin Byambaa","url":"https://github.com/tortuvshin","avatarUrl":"https://avatars.githubusercontent.com/u/9257227?s=80&v=4","followers":1659,"publicRepos":48,"location":"Mongolia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"MDQ6VXNlcjEyNzM4NzIx","login":"doljko","name":"Enkhbayar Doljinsuren","url":"https://github.com/doljko","avatarUrl":"https://avatars.githubusercontent.com/u/12738721?s=80&v=4","followers":507,"publicRepos":10,"location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
@@ -216,7 +216,7 @@
   {"rank":207,"id":"MDQ6VXNlcjc4MzkxMDQz","login":"TergelEnkhtur","name":"Tergel Enkhtur","url":"https://github.com/TergelEnkhtur","avatarUrl":"https://avatars.githubusercontent.com/u/78391043?s=80&v=4","followers":9,"publicRepos":18,"location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":208,"id":"MDQ6VXNlcjM5ODY5NjU0","login":"khanka0511","name":"Khantushig","url":"https://github.com/khanka0511","avatarUrl":"https://avatars.githubusercontent.com/u/39869654?s=80&v=4","followers":9,"publicRepos":16,"location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":209,"id":"MDQ6VXNlcjk5OTY3ODk=","login":"bolorshagai94","name":"E.Bolorshagai","url":"https://github.com/bolorshagai94","avatarUrl":"https://avatars.githubusercontent.com/u/9996789?s=80&v=4","followers":9,"publicRepos":13,"location":"Mongolia Ulaanbaatar","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
-  {"rank":210,"id":"MDQ6VXNlcjYzMDA0NTY=","login":"purevsurento","name":"Пүрэвсүрэн","url":"https://github.com/purevsurento","avatarUrl":"https://avatars.githubusercontent.com/u/6300456?s=80&v=4","followers":9,"publicRepos":9,"location":"Монгол Улс, Улаанбаатар хот","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-18"},
+  {"rank":210,"id":"MDQ6VXNlcjYzMDA0NTY=","login":"purevsurento","name":"Пүрэвсүрэн","url":"https://github.com/purevsurento","avatarUrl":"https://avatars.githubusercontent.com/u/6300456?s=80&v=4","followers":9,"publicRepos":9,"location":"Монгол Улс, Улаанбаатар хот","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-25"},
   {"rank":211,"id":"MDQ6VXNlcjU1ODY3Mjgz","login":"dashdemberel-mubis","name":"dashdemberel","url":"https://github.com/dashdemberel-mubis","avatarUrl":"https://avatars.githubusercontent.com/u/55867283?s=80&v=4","followers":9,"publicRepos":6,"location":"Ulaanbaatar","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":212,"id":"MDQ6VXNlcjc5NTAz","login":"Batmunkh","name":"Batmunkh Erdenesaikhan","url":"https://github.com/Batmunkh","avatarUrl":"https://avatars.githubusercontent.com/u/79503?s=80&v=4","followers":9,"publicRepos":4,"location":"Ulaanbaatar, Mongolia","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-22"},
   {"rank":213,"id":"U_kgDOBqBJew","login":"theTulgaa","name":"etuka","url":"https://github.com/theTulgaa","avatarUrl":"https://avatars.githubusercontent.com/u/111167867?s=80&v=4","followers":9,"publicRepos":2,"location":"mongolia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-23"},
@@ -1008,8 +1008,8 @@
   {"rank":999,"id":"U_kgDOB2E46w","login":"murunkami","name":"Murun","url":"https://github.com/murunkami","avatarUrl":"https://avatars.githubusercontent.com/u/123812075?s=80&v=4","followers":1,"publicRepos":1,"location":"Ulaanbaatar","attribution":{"confidence":"medium","evidence":"recognized-place"},"verifiedOn":"2026-12-22"},
   {"rank":1000,"id":"MDQ6VXNlcjM3MzU0NjQ=","login":"Myagmardorj","name":"Мягмардорж","url":"https://github.com/Myagmardorj","avatarUrl":"https://avatars.githubusercontent.com/u/3735464?s=80&v=4","followers":1,"publicRepos":1,"location":"Mongolia","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-21"}
 ],
-"contentHash": "1619b11da5ec8c82",
-"updatedAt": "2026-12-25T14:13:13.781Z",
+"contentHash": "17fdbcb7edb92df1",
+"updatedAt": "2026-12-25T14:51:47.295Z",
 "verifiedOn": "2026-12-18",
-"generatedAt": "2026-12-25T14:13:13.781Z"
+"generatedAt": "2026-12-25T14:51:47.295Z"
 }

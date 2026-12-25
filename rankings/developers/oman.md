@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 826</sub></a> |
+| <a href="../oman.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/oman.md">🔥<br><sub>Contributors</sub><br><sub>🟡 832</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -962,10 +962,10 @@
 | 320 | [Mohammed Alhadidi](https://github.com/Mohad009) <sub>&#64;Mohad009</sub> | **6** | 24 | <sub>Oman</sub> |
 | 321 | [Noor Alaamri](https://github.com/nxmrii) <sub>&#64;nxmrii</sub> | **6** | 23 | <sub>Oman</sub> |
 | 322 | [Saeed Sattari](https://github.com/SaeedSatari) <sub>&#64;SaeedSatari</sub> | **6** | 22 | <sub>Muscat - Oman</sub> |
-| 323 | [falah alshidi](https://github.com/falahalshidi) <sub>&#64;falahalshidi</sub> | **6** | 18 | <sub>oman / saham</sub> |
-| 324 | [Kefi Delafakonam AGBEKO](https://github.com/TroolKong) <sub>&#64;TroolKong</sub> | **6** | 17 | <sub>Oman</sub> |
-| 325 | [Salman KM](https://github.com/Salmankotakuth) <sub>&#64;Salmankotakuth</sub> | **6** | 16 | <sub>Muscat, Oman</sub> |
-| 326 | [Talal Al-Bulushi](https://github.com/Talal-88) <sub>&#64;Talal-88</sub> | **6** | 16 | <sub>Muscat, Oman</sub> |
+| 323 | [Talal Al-Bulushi](https://github.com/Talal-88) <sub>&#64;Talal-88</sub> | **6** | 19 | <sub>Muscat, Oman</sub> |
+| 324 | [falah alshidi](https://github.com/falahalshidi) <sub>&#64;falahalshidi</sub> | **6** | 18 | <sub>oman / saham</sub> |
+| 325 | [Kefi Delafakonam AGBEKO](https://github.com/TroolKong) <sub>&#64;TroolKong</sub> | **6** | 17 | <sub>Oman</sub> |
+| 326 | [Salman KM](https://github.com/Salmankotakuth) <sub>&#64;Salmankotakuth</sub> | **6** | 16 | <sub>Muscat, Oman</sub> |
 | 327 | [Saqer Al Shukaili](https://github.com/TOZXII) <sub>&#64;TOZXII</sub> | **6** | 16 | <sub>Oman</sub> |
 | 328 | [Al-Jolanda Al-Handhali](https://github.com/AljolandaAlhandhali) <sub>&#64;AljolandaAlhandhali</sub> | **6** | 13 | <sub>Oman / Muscat</sub> |
 | 329 | [Ammar Alsiyabi](https://github.com/ammark11) <sub>&#64;ammark11</sub> | **6** | 12 | <sub>Oman</sub> |
@@ -1153,8 +1153,8 @@
 | 503 | [Abdullah](https://github.com/DevAbdullah8) <sub>&#64;DevAbdullah8</sub> | **3** | 19 | <sub>Oman</sub> |
 | 504 | [halima](https://github.com/halimasa1997) <sub>&#64;halimasa1997</sub> | **3** | 19 | <sub>Oman</sub> |
 | 505 | [Moha src](https://github.com/mohasrc) <sub>&#64;mohasrc</sub> | **3** | 18 | <sub>Oman</sub> |
-| 506 | [MahaRafeet](https://github.com/MahaRafeet) <sub>&#64;MahaRafeet</sub> | **3** | 16 | <sub>Oman</sub> |
-| 507 | [Omar Mahmoud](https://github.com/omarmahmoud00) <sub>&#64;omarmahmoud00</sub> | **3** | 16 | <sub>Muscat, Oman</sub> |
+| 506 | [Omar Mahmoud](https://github.com/omarmahmoud00) <sub>&#64;omarmahmoud00</sub> | **3** | 17 | <sub>Muscat, Oman</sub> |
+| 507 | [MahaRafeet](https://github.com/MahaRafeet) <sub>&#64;MahaRafeet</sub> | **3** | 16 | <sub>Oman</sub> |
 | 508 | [Israa Yousuf Al Wahaibi](https://github.com/wahaibisraa) <sub>&#64;wahaibisraa</sub> | **3** | 16 | <sub>Muscat, Oman</sub> |
 | 509 | [jahad](https://github.com/alfahdi333) <sub>&#64;alfahdi333</sub> | **3** | 15 | <sub>oman muscat</sub> |
 | 510 | [Hafisa Albahri](https://github.com/HAFISAALBAHRI) <sub>&#64;HAFISAALBAHRI</sub> | **3** | 15 | <sub>Oman</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,521 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,515 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 22 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

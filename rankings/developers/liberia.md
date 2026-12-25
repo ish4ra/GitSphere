@@ -809,13 +809,13 @@
 | 175 | [pcodeboy](https://github.com/PcodeBoy) <sub>&#64;PcodeBoy</sub> | **1** | 3 | <sub>Monrovia, Liberia</sub> |
 | 176 | [Professor](https://github.com/Professor231) <sub>&#64;Professor231</sub> | **1** | 3 | <sub>Monrovia, Liberia</sub> |
 | 177 | [Mr. Vetriselvan](https://github.com/vetri-bcu-edu-lr) <sub>&#64;vetri-bcu-edu-lr</sub> | **1** | 3 | <sub>Monrovia, Liberia</sub> |
-| 178 | [Ashley Spencer](https://github.com/ashleyspencer89) <sub>&#64;ashleyspencer89</sub> | **1** | 2 | <sub>Monrovia</sub> |
-| 179 | [Benedict E Boimah](https://github.com/boimah101) <sub>&#64;boimah101</sub> | **1** | 2 | <sub>Liberia</sub> |
-| 180 | [EffTech](https://github.com/efftech-co-ltd) <sub>&#64;efftech-co-ltd</sub> | **1** | 2 | <sub>Monrovia, Liberia</sub> |
-| 181 | [Ralph D.M. Vaye](https://github.com/R-cloud-git) <sub>&#64;R-cloud-git</sub> | **1** | 2 | <sub>Monrovia, Liberia</sub> |
-| 182 | [Stanley](https://github.com/Stanleyflomo300) <sub>&#64;Stanleyflomo300</sub> | **1** | 2 | <sub>9th Street, Sinkor, Monrovia, L…</sub> |
-| 183 | [Joshua Smith](https://github.com/welickermah-glitch) <sub>&#64;welickermah-glitch</sub> | **1** | 2 | <sub>Liberia</sub> |
-| 184 | [Amasa T Nagbe](https://github.com/amasanagbe162-commits) <sub>&#64;amasanagbe162-commits</sub> | **1** | 1 | <sub>Liberia</sub> |
+| 178 | [Amasa T Nagbe](https://github.com/amasanagbe162-commits) <sub>&#64;amasanagbe162-commits</sub> | **1** | 2 | <sub>Liberia</sub> |
+| 179 | [Ashley Spencer](https://github.com/ashleyspencer89) <sub>&#64;ashleyspencer89</sub> | **1** | 2 | <sub>Monrovia</sub> |
+| 180 | [Benedict E Boimah](https://github.com/boimah101) <sub>&#64;boimah101</sub> | **1** | 2 | <sub>Liberia</sub> |
+| 181 | [EffTech](https://github.com/efftech-co-ltd) <sub>&#64;efftech-co-ltd</sub> | **1** | 2 | <sub>Monrovia, Liberia</sub> |
+| 182 | [Ralph D.M. Vaye](https://github.com/R-cloud-git) <sub>&#64;R-cloud-git</sub> | **1** | 2 | <sub>Monrovia, Liberia</sub> |
+| 183 | [Stanley](https://github.com/Stanleyflomo300) <sub>&#64;Stanleyflomo300</sub> | **1** | 2 | <sub>9th Street, Sinkor, Monrovia, L…</sub> |
+| 184 | [Joshua Smith](https://github.com/welickermah-glitch) <sub>&#64;welickermah-glitch</sub> | **1** | 2 | <sub>Liberia</sub> |
 | 185 | [Favor Tour](https://github.com/FavorTour2-coder) <sub>&#64;FavorTour2-coder</sub> | **1** | 1 | <sub>Monrovia Liberia</sub> |
 | 186 | [Geordy&#95;1ne](https://github.com/George123-toclo) <sub>&#64;George123-toclo</sub> | **1** | 1 | <sub>Liberia Monrovia, Buchanan</sub> |
 | 187 | [Joshua Paye Nessian](https://github.com/joshus-p-nessian) <sub>&#64;joshus-p-nessian</sub> | **1** | 1 | <sub>Paynesville City, Monrovia, Lib…</sub> |

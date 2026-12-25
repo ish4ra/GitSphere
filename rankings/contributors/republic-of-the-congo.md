@@ -1067,11 +1067,11 @@
 | 231 | [yanno15](https://github.com/yanno15) <sub>&#64;yanno15</sub> | **19** | 18 | 0 | 0 | 0 |
 | 232 | [Boum Mpoyo](https://github.com/umbembemushikabengabosiboummpoyo) <sub>&#64;umbembemushikabengabosiboummpoyo</sub> | **19** | 17 | 0 | 0 | 0 |
 | 233 | [Nyv](https://github.com/supernyv) <sub>&#64;supernyv</sub> | **19** | 16 | 1 | 0 | 0 |
-| 234 | [william agusha](https://github.com/marrionwilliam24-tech) <sub>&#64;marrionwilliam24-tech</sub> | **19** | 13 | 1 | 0 | 1 |
-| 235 | [Alphely Mabiala Nguimbi](https://github.com/alphelymabiala-max) <sub>&#64;alphelymabiala-max</sub> | **19** | 12 | 0 | 0 | 0 |
-| 236 | [Ariel Lema](https://github.com/narrelas) <sub>&#64;narrelas</sub> | **18** | 15 | 0 | 0 | 0 |
-| 237 | [Rabby Boussa](https://github.com/rabbyboussa) <sub>&#64;rabbyboussa</sub> | **18** | 14 | 1 | 0 | 0 |
-| 238 | [Kayembe](https://github.com/kayembejos) <sub>&#64;kayembejos</sub> | **18** | 13 | 0 | 0 | 1 |
+| 234 | [Alphely Mabiala Nguimbi](https://github.com/alphelymabiala-max) <sub>&#64;alphelymabiala-max</sub> | **19** | 12 | 0 | 0 | 0 |
+| 235 | [Ariel Lema](https://github.com/narrelas) <sub>&#64;narrelas</sub> | **18** | 15 | 0 | 0 | 0 |
+| 236 | [Rabby Boussa](https://github.com/rabbyboussa) <sub>&#64;rabbyboussa</sub> | **18** | 14 | 1 | 0 | 0 |
+| 237 | [Kayembe](https://github.com/kayembejos) <sub>&#64;kayembejos</sub> | **18** | 13 | 0 | 0 | 1 |
+| 238 | [william agusha](https://github.com/marrionwilliam24-tech) <sub>&#64;marrionwilliam24-tech</sub> | **18** | 13 | 1 | 0 | 1 |
 | 239 | [Richedman ONKOUO](https://github.com/richedmanonkouo) <sub>&#64;richedmanonkouo</sub> | **18** | 10 | 0 | 0 | 0 |
 | 240 | [Nathan B GAENA](https://github.com/NathanBGAENA) <sub>&#64;NathanBGAENA</sub> | **17** | 16 | 0 | 0 | 0 |
 | 241 | [MRSPEEDPRO](https://github.com/MRSPEEDPRO) <sub>&#64;MRSPEEDPRO</sub> | **17** | 14 | 0 | 0 | 0 |

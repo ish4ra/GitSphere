@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Eastern Africa</sub>
 
-| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 442</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 186</sub> |
+| <a href="../reunion.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/reunion.md">👥<br><sub>Developers</sub><br><sub>🟢 442</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 185</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>186</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>185</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;30k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;18&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/RE.json">JSON</a>
 
 </div>
 
@@ -927,10 +927,10 @@
 </tbody>
 </table>
 
-### Ranks 101–186
+### Ranks 101–185
 
 <details>
-<summary><b>Ranks 101–186</b></summary>
+<summary><b>Ranks 101–185</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -983,43 +983,42 @@
 | 147 | [Kirbx](https://github.com/megavolcano) <sub>&#64;megavolcano</sub> | **3** | 0 | 0 | 0 | 3 |
 | 148 | [Spartan Systems](https://github.com/spartan-systems-ai) <sub>&#64;spartan-systems-ai</sub> | **2** | 2 | 0 | 0 | 0 |
 | 149 | [Jerome Jaglale](https://github.com/jeromejaglale) <sub>&#64;jeromejaglale</sub> | **2** | 1 | 0 | 0 | 0 |
-| 150 | [Marc VADIER](https://github.com/MVAD974) <sub>&#64;MVAD974</sub> | **2** | 1 | 0 | 0 | 0 |
-| 151 | [Black Anchor](https://github.com/blackanchor974) <sub>&#64;blackanchor974</sub> | **2** | 0 | 0 | 0 | 0 |
-| 152 | [Anto](https://github.com/anto-opx) <sub>&#64;anto-opx</sub> | **2** | 0 | 1 | 0 | 1 |
-| 153 | [Nicolas](https://github.com/Chatmarron) <sub>&#64;Chatmarron</sub> | **2** | 0 | 0 | 0 | 0 |
-| 154 | [Gerard RDC](https://github.com/GerCla432) <sub>&#64;GerCla432</sub> | **2** | 0 | 0 | 0 | 1 |
-| 155 | [RIVIÈRE Thomas](https://github.com/riviere-thomas1) <sub>&#64;riviere-thomas1</sub> | **2** | 0 | 0 | 0 | 0 |
-| 156 | [Donovan R](https://github.com/Yato97) <sub>&#64;Yato97</sub> | **1** | 1 | 0 | 0 | 0 |
-| 157 | [deepcookie](https://github.com/deepcookie) <sub>&#64;deepcookie</sub> | **1** | 0 | 0 | 0 | 0 |
-| 158 | [Raccoon974](https://github.com/azimakbaraly) <sub>&#64;azimakbaraly</sub> | **1** | 0 | 0 | 0 | 0 |
-| 159 | [Emmanuel](https://github.com/emmanuel-sarpedon) <sub>&#64;emmanuel-sarpedon</sub> | **1** | 0 | 0 | 0 | 1 |
-| 160 | [Simon DOIGNEAUX](https://github.com/SDoigneaux) <sub>&#64;SDoigneaux</sub> | **1** | 0 | 0 | 0 | 0 |
-| 161 | [Cédric Gauthier](https://github.com/CedricPOI) <sub>&#64;CedricPOI</sub> | **1** | 0 | 0 | 0 | 0 |
-| 162 | [Clémenceau Lauret](https://github.com/clemenceaulauret) <sub>&#64;clemenceaulauret</sub> | **1** | 0 | 0 | 0 | 0 |
-| 163 | [Denis](https://github.com/denisbruere) <sub>&#64;denisbruere</sub> | **1** | 0 | 0 | 0 | 0 |
-| 164 | [E-girls](https://github.com/egirlsasso) <sub>&#64;egirlsasso</sub> | **1** | 0 | 0 | 0 | 0 |
-| 165 | [Gaufon497](https://github.com/Gaufon497) <sub>&#64;Gaufon497</sub> | **1** | 0 | 0 | 0 | 0 |
-| 166 | [Gaulave](https://github.com/GaulaveFR) <sub>&#64;GaulaveFR</sub> | **1** | 0 | 0 | 0 | 0 |
-| 167 | [Guillaume HOAREAU - Alvéoles](https://github.com/guillaumehoareau-sys) <sub>&#64;guillaumehoareau-sys</sub> | **1** | 0 | 0 | 0 | 0 |
-| 168 | [Janri974](https://github.com/Janri974) <sub>&#64;Janri974</sub> | **1** | 0 | 0 | 0 | 0 |
-| 169 | [Julien](https://github.com/Julien-TechOps) <sub>&#64;Julien-TechOps</sub> | **1** | 0 | 0 | 0 | 0 |
-| 170 | [Julien ETHEVE](https://github.com/mfnrun-orus) <sub>&#64;mfnrun-orus</sub> | **1** | 0 | 0 | 0 | 0 |
-| 171 | [Matthieu GURAK](https://github.com/mgurak) <sub>&#64;mgurak</sub> | **1** | 0 | 0 | 0 | 0 |
-| 172 | [Mika974](https://github.com/Mika97400) <sub>&#64;Mika97400</sub> | **1** | 0 | 0 | 0 | 1 |
-| 173 | [Damien N](https://github.com/nativeldamien47-glitch) <sub>&#64;nativeldamien47-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
-| 174 | [Niko Bachata 974](https://github.com/Niko-bachata) <sub>&#64;Niko-bachata</sub> | **1** | 0 | 0 | 0 | 0 |
-| 175 | [Louis OLIÉ](https://github.com/olouisan) <sub>&#64;olouisan</sub> | **1** | 0 | 0 | 0 | 0 |
-| 176 | [PARTAZ&#39; Lokal](https://github.com/partazlokal-tech) <sub>&#64;partazlokal-tech</sub> | **1** | 0 | 0 | 0 | 0 |
-| 177 | [Pom’Form’Péi](https://github.com/PomFormPei) <sub>&#64;PomFormPei</sub> | **1** | 0 | 0 | 0 | 0 |
-| 178 | [Ralph](https://github.com/Ralph-974) <sub>&#64;Ralph-974</sub> | **1** | 0 | 0 | 0 | 0 |
-| 179 | [Run Ti Chemin](https://github.com/runtichemin) <sub>&#64;runtichemin</sub> | **1** | 0 | 0 | 0 | 0 |
-| 180 | [Said](https://github.com/saidhassani46955-bit) <sub>&#64;saidhassani46955-bit</sub> | **1** | 0 | 0 | 0 | 0 |
-| 181 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
-| 182 | [{API} Haisen PS](https://github.com/Spectral-user) <sub>&#64;Spectral-user</sub> | **1** | 0 | 0 | 0 | 0 |
-| 183 | [Stockage-Reunion](https://github.com/stockage-reunion) <sub>&#64;stockage-reunion</sub> | **1** | 0 | 0 | 0 | 0 |
-| 184 | [M. TELISMART JEROME](https://github.com/TELISMART) <sub>&#64;TELISMART</sub> | **1** | 0 | 0 | 0 | 0 |
-| 185 | [Un P’tit Tuk en Plus](https://github.com/unptittukenplus) <sub>&#64;unptittukenplus</sub> | **1** | 0 | 0 | 0 | 0 |
-| 186 | [TheYab974](https://github.com/zhobbitone-hue) <sub>&#64;zhobbitone-hue</sub> | **1** | 0 | 0 | 0 | 0 |
+| 150 | [Black Anchor](https://github.com/blackanchor974) <sub>&#64;blackanchor974</sub> | **2** | 0 | 0 | 0 | 0 |
+| 151 | [Anto](https://github.com/anto-opx) <sub>&#64;anto-opx</sub> | **2** | 0 | 1 | 0 | 1 |
+| 152 | [Nicolas](https://github.com/Chatmarron) <sub>&#64;Chatmarron</sub> | **2** | 0 | 0 | 0 | 0 |
+| 153 | [Gerard RDC](https://github.com/GerCla432) <sub>&#64;GerCla432</sub> | **2** | 0 | 0 | 0 | 1 |
+| 154 | [RIVIÈRE Thomas](https://github.com/riviere-thomas1) <sub>&#64;riviere-thomas1</sub> | **2** | 0 | 0 | 0 | 0 |
+| 155 | [Donovan R](https://github.com/Yato97) <sub>&#64;Yato97</sub> | **1** | 1 | 0 | 0 | 0 |
+| 156 | [deepcookie](https://github.com/deepcookie) <sub>&#64;deepcookie</sub> | **1** | 0 | 0 | 0 | 0 |
+| 157 | [Raccoon974](https://github.com/azimakbaraly) <sub>&#64;azimakbaraly</sub> | **1** | 0 | 0 | 0 | 0 |
+| 158 | [Emmanuel](https://github.com/emmanuel-sarpedon) <sub>&#64;emmanuel-sarpedon</sub> | **1** | 0 | 0 | 0 | 1 |
+| 159 | [Simon DOIGNEAUX](https://github.com/SDoigneaux) <sub>&#64;SDoigneaux</sub> | **1** | 0 | 0 | 0 | 0 |
+| 160 | [Cédric Gauthier](https://github.com/CedricPOI) <sub>&#64;CedricPOI</sub> | **1** | 0 | 0 | 0 | 0 |
+| 161 | [Clémenceau Lauret](https://github.com/clemenceaulauret) <sub>&#64;clemenceaulauret</sub> | **1** | 0 | 0 | 0 | 0 |
+| 162 | [Denis](https://github.com/denisbruere) <sub>&#64;denisbruere</sub> | **1** | 0 | 0 | 0 | 0 |
+| 163 | [E-girls](https://github.com/egirlsasso) <sub>&#64;egirlsasso</sub> | **1** | 0 | 0 | 0 | 0 |
+| 164 | [Gaufon497](https://github.com/Gaufon497) <sub>&#64;Gaufon497</sub> | **1** | 0 | 0 | 0 | 0 |
+| 165 | [Gaulave](https://github.com/GaulaveFR) <sub>&#64;GaulaveFR</sub> | **1** | 0 | 0 | 0 | 0 |
+| 166 | [Guillaume HOAREAU - Alvéoles](https://github.com/guillaumehoareau-sys) <sub>&#64;guillaumehoareau-sys</sub> | **1** | 0 | 0 | 0 | 0 |
+| 167 | [Janri974](https://github.com/Janri974) <sub>&#64;Janri974</sub> | **1** | 0 | 0 | 0 | 0 |
+| 168 | [Julien](https://github.com/Julien-TechOps) <sub>&#64;Julien-TechOps</sub> | **1** | 0 | 0 | 0 | 0 |
+| 169 | [Julien ETHEVE](https://github.com/mfnrun-orus) <sub>&#64;mfnrun-orus</sub> | **1** | 0 | 0 | 0 | 0 |
+| 170 | [Matthieu GURAK](https://github.com/mgurak) <sub>&#64;mgurak</sub> | **1** | 0 | 0 | 0 | 0 |
+| 171 | [Mika974](https://github.com/Mika97400) <sub>&#64;Mika97400</sub> | **1** | 0 | 0 | 0 | 1 |
+| 172 | [Damien N](https://github.com/nativeldamien47-glitch) <sub>&#64;nativeldamien47-glitch</sub> | **1** | 0 | 0 | 0 | 0 |
+| 173 | [Niko Bachata 974](https://github.com/Niko-bachata) <sub>&#64;Niko-bachata</sub> | **1** | 0 | 0 | 0 | 0 |
+| 174 | [Louis OLIÉ](https://github.com/olouisan) <sub>&#64;olouisan</sub> | **1** | 0 | 0 | 0 | 0 |
+| 175 | [PARTAZ&#39; Lokal](https://github.com/partazlokal-tech) <sub>&#64;partazlokal-tech</sub> | **1** | 0 | 0 | 0 | 0 |
+| 176 | [Pom’Form’Péi](https://github.com/PomFormPei) <sub>&#64;PomFormPei</sub> | **1** | 0 | 0 | 0 | 0 |
+| 177 | [Ralph](https://github.com/Ralph-974) <sub>&#64;Ralph-974</sub> | **1** | 0 | 0 | 0 | 0 |
+| 178 | [Run Ti Chemin](https://github.com/runtichemin) <sub>&#64;runtichemin</sub> | **1** | 0 | 0 | 0 | 0 |
+| 179 | [Said](https://github.com/saidhassani46955-bit) <sub>&#64;saidhassani46955-bit</sub> | **1** | 0 | 0 | 0 | 0 |
+| 180 | [Kartié-Connect](https://github.com/sebtech-run) <sub>&#64;sebtech-run</sub> | **1** | 0 | 0 | 0 | 0 |
+| 181 | [{API} Haisen PS](https://github.com/Spectral-user) <sub>&#64;Spectral-user</sub> | **1** | 0 | 0 | 0 | 0 |
+| 182 | [Stockage-Reunion](https://github.com/stockage-reunion) <sub>&#64;stockage-reunion</sub> | **1** | 0 | 0 | 0 | 0 |
+| 183 | [M. TELISMART JEROME](https://github.com/TELISMART) <sub>&#64;TELISMART</sub> | **1** | 0 | 0 | 0 | 0 |
+| 184 | [Un P’tit Tuk en Plus](https://github.com/unptittukenplus) <sub>&#64;unptittukenplus</sub> | **1** | 0 | 0 | 0 | 0 |
+| 185 | [TheYab974](https://github.com/zhobbitone-hue) <sub>&#64;zhobbitone-hue</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 

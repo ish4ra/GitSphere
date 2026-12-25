@@ -137,7 +137,7 @@
 <tr>
 <td align="right">17</td>
 <td><a href="https://github.com/hebasto"><img src="https://avatars.githubusercontent.com/u/32963518?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hebasto"><b>Hennadii Stepanov</b></a><br><sub>&#64;hebasto</sub></td>
-<td align="right"><b>1,346</b></td>
+<td align="right"><b>1,347</b></td>
 <td align="right">85</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -165,7 +165,7 @@
 <tr>
 <td align="right">21</td>
 <td><a href="https://github.com/NJul"><img src="https://avatars.githubusercontent.com/u/36565595?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NJul"><b>Nina</b></a><br><sub>&#64;NJul</sub></td>
-<td align="right"><b>1,221</b></td>
+<td align="right"><b>1,222</b></td>
 <td align="right">37</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -179,7 +179,7 @@
 <tr>
 <td align="right">23</td>
 <td><a href="https://github.com/knoxryder323"><img src="https://avatars.githubusercontent.com/u/27845032?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/knoxryder323"><b>Ustym Kushnir</b></a><br><sub>&#64;knoxryder323</sub></td>
-<td align="right"><b>1,185</b></td>
+<td align="right"><b>1,186</b></td>
 <td align="right">2</td>
 <td><sub>Lviv, Ukraine</sub></td>
 </tr>
@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/Dmytro1991ua"><img src="https://avatars.githubusercontent.com/u/61331410?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Dmytro1991ua"><b>Dmytro Kurchenko</b></a><br><sub>&#64;Dmytro1991ua</sub></td>
-<td align="right"><b>1,094</b></td>
+<td align="right"><b>1,095</b></td>
 <td align="right">36</td>
 <td><sub>Ukraine</sub></td>
 </tr>
@@ -249,7 +249,7 @@
 <tr>
 <td align="right">33</td>
 <td><a href="https://github.com/NeoZorK"><img src="https://avatars.githubusercontent.com/u/63606118?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/NeoZorK"><b>Rostyslav Shcherbyna</b></a><br><sub>&#64;NeoZorK</sub></td>
-<td align="right"><b>861</b></td>
+<td align="right"><b>862</b></td>
 <td align="right">4</td>
 <td><sub>Ukraine</sub></td>
 </tr>

@@ -942,17 +942,17 @@
 | 106 | [Yipene Harold BASSOLE](https://github.com/Heathclifffs) <sub>&#64;Heathclifffs</sub> | **102** | 75 | 9 | 0 | 0 |
 | 107 | [GARANE Farida Anne Kevine](https://github.com/farida-garane) <sub>&#64;farida-garane</sub> | **100** | 86 | 0 | 0 | 0 |
 | 108 | [SOME yel-mani Benedicte Lazare](https://github.com/Lazare-tech) <sub>&#64;Lazare-tech</sub> | **97** | 89 | 0 | 0 | 0 |
-| 109 | [Tadashi&#95;Hamada](https://github.com/SergeAlain96) <sub>&#64;SergeAlain96</sub> | **95** | 84 | 0 | 0 | 0 |
-| 110 | [Mohamine GNAMBRE](https://github.com/Mohamine226) <sub>&#64;Mohamine226</sub> | **94** | 77 | 0 | 0 | 0 |
-| 111 | [Nestor COMPAORE](https://github.com/open-tech-stack) <sub>&#64;open-tech-stack</sub> | **94** | 75 | 0 | 0 | 1 |
-| 112 | [YAMBOGO Brice](https://github.com/yambogobrice-design) <sub>&#64;yambogobrice-design</sub> | **93** | 65 | 7 | 6 | 0 |
-| 113 | [ouang.E](https://github.com/OUANGRAWA226) <sub>&#64;OUANGRAWA226</sub> | **92** | 88 | 0 | 0 | 0 |
-| 114 | [Frank Baowendsom KABORE](https://github.com/KABORE-DEV) <sub>&#64;KABORE-DEV</sub> | **91** | 80 | 2 | 0 | 0 |
-| 115 | [TRAORE L.A Ségolène](https://github.com/segolenetraore) <sub>&#64;segolenetraore</sub> | **90** | 88 | 0 | 0 | 0 |
-| 116 | [Alain GANSONRE](https://github.com/Linho226) <sub>&#64;Linho226</sub> | **90** | 83 | 2 | 0 | 0 |
-| 117 | [Otniel TAMINI](https://github.com/otniel-tamini) <sub>&#64;otniel-tamini</sub> | **89** | 76 | 1 | 0 | 0 |
-| 118 | [Franck Marie Ghislain Sawadogo](https://github.com/FranckSAWADOGO099) <sub>&#64;FranckSAWADOGO099</sub> | **86** | 81 | 0 | 0 | 0 |
-| 119 | [FiberNotes](https://github.com/FiberNotes) <sub>&#64;FiberNotes</sub> | **86** | 50 | 31 | 1 | 0 |
+| 109 | [FiberNotes](https://github.com/FiberNotes) <sub>&#64;FiberNotes</sub> | **96** | 56 | 35 | 1 | 0 |
+| 110 | [Tadashi&#95;Hamada](https://github.com/SergeAlain96) <sub>&#64;SergeAlain96</sub> | **95** | 84 | 0 | 0 | 0 |
+| 111 | [Mohamine GNAMBRE](https://github.com/Mohamine226) <sub>&#64;Mohamine226</sub> | **94** | 77 | 0 | 0 | 0 |
+| 112 | [Nestor COMPAORE](https://github.com/open-tech-stack) <sub>&#64;open-tech-stack</sub> | **94** | 75 | 0 | 0 | 1 |
+| 113 | [YAMBOGO Brice](https://github.com/yambogobrice-design) <sub>&#64;yambogobrice-design</sub> | **93** | 65 | 7 | 6 | 0 |
+| 114 | [ouang.E](https://github.com/OUANGRAWA226) <sub>&#64;OUANGRAWA226</sub> | **92** | 88 | 0 | 0 | 0 |
+| 115 | [Frank Baowendsom KABORE](https://github.com/KABORE-DEV) <sub>&#64;KABORE-DEV</sub> | **91** | 80 | 2 | 0 | 0 |
+| 116 | [TRAORE L.A Ségolène](https://github.com/segolenetraore) <sub>&#64;segolenetraore</sub> | **90** | 88 | 0 | 0 | 0 |
+| 117 | [Alain GANSONRE](https://github.com/Linho226) <sub>&#64;Linho226</sub> | **90** | 83 | 2 | 0 | 0 |
+| 118 | [Otniel TAMINI](https://github.com/otniel-tamini) <sub>&#64;otniel-tamini</sub> | **89** | 76 | 1 | 0 | 0 |
+| 119 | [Franck Marie Ghislain Sawadogo](https://github.com/FranckSAWADOGO099) <sub>&#64;FranckSAWADOGO099</sub> | **86** | 81 | 0 | 0 | 0 |
 | 120 | [Nameb Pacéré](https://github.com/namebpacere) <sub>&#64;namebpacere</sub> | **85** | 80 | 0 | 0 | 0 |
 | 121 | [Relwende Paterne Latiphe KABORE](https://github.com/PaterneLatiphe) <sub>&#64;PaterneLatiphe</sub> | **85** | 78 | 0 | 0 | 0 |
 | 122 | [Relwindé](https://github.com/Relwinde) <sub>&#64;Relwinde</sub> | **84** | 82 | 1 | 0 | 0 |

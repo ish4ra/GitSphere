@@ -25,7 +25,7 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/petrozavodsky"><img src="https://avatars.githubusercontent.com/u/2689829?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/petrozavodsky"><b>Vladimir Petrozavodsky</b></a><br><sub>&#64;petrozavodsky</sub></td>
-<td align="right"><b>1,168</b></td>
+<td align="right"><b>1,169</b></td>
 <td align="right">171</td>
 <td><sub>Niger</sub></td>
 </tr>

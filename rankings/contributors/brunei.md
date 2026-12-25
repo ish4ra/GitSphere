@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td align="right">10</td>
-<td><a href="https://github.com/Zylioth"><img src="https://avatars.githubusercontent.com/u/180102364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zylioth"><b>Muhammad Amir Sabrin bin Mohamad Ali</b></a><br><sub>&#64;Zylioth · 7 followers</sub></td>
+<td><a href="https://github.com/Zylioth"><img src="https://avatars.githubusercontent.com/u/180102364?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Zylioth"><b>Muhammad Amir Sabrin bin Mohamad Ali</b></a><br><sub>&#64;Zylioth · 8 followers</sub></td>
 <td align="right"><b>180</b></td>
 <td align="right">170</td>
 <td align="right">2</td>

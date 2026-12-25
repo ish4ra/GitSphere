@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Eastern Europe</sub>
 
-| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 877</sub></a> |
+| <a href="../moldova.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/moldova.md">🔥<br><sub>Contributors</sub><br><sub>🟡 883</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -579,7 +579,7 @@
 <td align="right">80</td>
 <td><a href="https://github.com/iondodon"><img src="https://avatars.githubusercontent.com/u/10323329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/iondodon"><b>Ion Dodon</b></a><br><sub>&#64;iondodon</sub></td>
 <td align="right"><b>35</b></td>
-<td align="right">27</td>
+<td align="right">26</td>
 <td><sub>Chisinau, Moldova</sub></td>
 </tr>
 <tr>
@@ -901,30 +901,30 @@
 | 259 | [Marin Bumbac Victor](https://github.com/Marinfff) <sub>&#64;Marinfff</sub> | **12** | 29 | <sub>Moldova</sub> |
 | 260 | [Vlad Lebedev](https://github.com/vlebedeff) <sub>&#64;vlebedeff</sub> | **12** | 29 | <sub>Chisinau, Moldova</sub> |
 | 261 | [fallGamlet](https://github.com/fallGamlet) <sub>&#64;fallGamlet</sub> | **12** | 27 | <sub>Tiraspol, Moldova</sub> |
-| 262 | [Alexander](https://github.com/Mollivex) <sub>&#64;Mollivex</sub> | **12** | 27 | <sub>Republic of Moldova, Chisinau</sub> |
-| 263 | [Alex Pogodin](https://github.com/drdev) <sub>&#64;drdev</sub> | **12** | 23 | <sub>Moldova</sub> |
-| 264 | [Andrei Jechiu](https://github.com/jeqq) <sub>&#64;jeqq</sub> | **12** | 21 | <sub>Moldova</sub> |
-| 265 | [Daniela Bizgu](https://github.com/mixdanutza) <sub>&#64;mixdanutza</sub> | **12** | 21 | <sub>Chisinau, Moldova</sub> |
-| 266 | [Mihaela Chiaburu](https://github.com/mihaela-chiaburu) <sub>&#64;mihaela-chiaburu</sub> | **12** | 17 | <sub>Chisinau, Republic of Moldova</sub> |
-| 267 | [Sergiu](https://github.com/sergedbs) <sub>&#64;sergedbs</sub> | **12** | 14 | <sub>Moldova</sub> |
-| 268 | [eugencic](https://github.com/eugencic) <sub>&#64;eugencic</sub> | **12** | 12 | <sub>Chișinău, Moldova</sub> |
-| 269 | [Rafael](https://github.com/sci-barite) <sub>&#64;sci-barite</sub> | **12** | 11 | <sub>Moldova</sub> |
-| 270 | [Alexei](https://github.com/swrd1337) <sub>&#64;swrd1337</sub> | **12** | 11 | <sub>Moldova</sub> |
-| 271 | [Dan Odobescu](https://github.com/danteck2) <sub>&#64;danteck2</sub> | **12** | 10 | <sub>Chișinău, Moldova</sub> |
-| 272 | [Maxim](https://github.com/MaximBoev) <sub>&#64;MaximBoev</sub> | **12** | 10 | <sub>Moldova</sub> |
-| 273 | [Ruslan Mironcenco](https://github.com/meego47) <sub>&#64;meego47</sub> | **12** | 9 | <sub>Moldova, Chisinau</sub> |
-| 274 | [Stivusik](https://github.com/Stivusik) <sub>&#64;Stivusik</sub> | **12** | 8 | <sub>Moldova</sub> |
-| 275 | [Cristian Baciu](https://github.com/baciucristian) <sub>&#64;baciucristian</sub> | **12** | 7 | <sub>Chișinău, Moldova</sub> |
-| 276 | [Gunka Artur](https://github.com/GunkaArtur) <sub>&#64;GunkaArtur</sub> | **12** | 7 | <sub>Chisinau, Moldova</sub> |
-| 277 | [Max Tonkoglas](https://github.com/mmx003) <sub>&#64;mmx003</sub> | **12** | 7 | <sub>Tiraspol, Moldova</sub> |
-| 278 | [Dmitri Atamaniuc](https://github.com/atamaniuc) <sub>&#64;atamaniuc</sub> | **12** | 6 | <sub>Chisinau, Republic of Moldova</sub> |
-| 279 | [Fred Morozov](https://github.com/irbisdev) <sub>&#64;irbisdev</sub> | **12** | 5 | <sub>Moldova</sub> |
-| 280 | [Alex](https://github.com/asimionese) <sub>&#64;asimionese</sub> | **12** | 4 | <sub>Moldova, Chisinau</sub> |
-| 281 | [Sergiu Gordienco](https://github.com/sergiu-gordienco) <sub>&#64;sergiu-gordienco</sub> | **11** | 118 | <sub>Moldova Chisinau</sub> |
-| 282 | [RB](https://github.com/parfumix) <sub>&#64;parfumix</sub> | **11** | 62 | <sub>Moldova, Chisinau</sub> |
-| 283 | [Serghei](https://github.com/xyrolle) <sub>&#64;xyrolle</sub> | **11** | 47 | <sub>Moldova</sub> |
-| 284 | [Chirica Gheorghe](https://github.com/botzill) <sub>&#64;botzill</sub> | **11** | 46 | <sub>Moldova, Chisinau</sub> |
-| 285 | [Vladimir Railean](https://github.com/Raileanv) <sub>&#64;Raileanv</sub> | **11** | 29 | <sub>Chisinau, Moldova</sub> |
+| 262 | [Alex Pogodin](https://github.com/drdev) <sub>&#64;drdev</sub> | **12** | 23 | <sub>Moldova</sub> |
+| 263 | [Andrei Jechiu](https://github.com/jeqq) <sub>&#64;jeqq</sub> | **12** | 21 | <sub>Moldova</sub> |
+| 264 | [Daniela Bizgu](https://github.com/mixdanutza) <sub>&#64;mixdanutza</sub> | **12** | 21 | <sub>Chisinau, Moldova</sub> |
+| 265 | [Mihaela Chiaburu](https://github.com/mihaela-chiaburu) <sub>&#64;mihaela-chiaburu</sub> | **12** | 17 | <sub>Chisinau, Republic of Moldova</sub> |
+| 266 | [Sergiu](https://github.com/sergedbs) <sub>&#64;sergedbs</sub> | **12** | 14 | <sub>Moldova</sub> |
+| 267 | [eugencic](https://github.com/eugencic) <sub>&#64;eugencic</sub> | **12** | 12 | <sub>Chișinău, Moldova</sub> |
+| 268 | [Rafael](https://github.com/sci-barite) <sub>&#64;sci-barite</sub> | **12** | 11 | <sub>Moldova</sub> |
+| 269 | [Alexei](https://github.com/swrd1337) <sub>&#64;swrd1337</sub> | **12** | 11 | <sub>Moldova</sub> |
+| 270 | [Dan Odobescu](https://github.com/danteck2) <sub>&#64;danteck2</sub> | **12** | 10 | <sub>Chișinău, Moldova</sub> |
+| 271 | [Maxim](https://github.com/MaximBoev) <sub>&#64;MaximBoev</sub> | **12** | 10 | <sub>Moldova</sub> |
+| 272 | [Ruslan Mironcenco](https://github.com/meego47) <sub>&#64;meego47</sub> | **12** | 9 | <sub>Moldova, Chisinau</sub> |
+| 273 | [Stivusik](https://github.com/Stivusik) <sub>&#64;Stivusik</sub> | **12** | 8 | <sub>Moldova</sub> |
+| 274 | [Cristian Baciu](https://github.com/baciucristian) <sub>&#64;baciucristian</sub> | **12** | 7 | <sub>Chișinău, Moldova</sub> |
+| 275 | [Gunka Artur](https://github.com/GunkaArtur) <sub>&#64;GunkaArtur</sub> | **12** | 7 | <sub>Chisinau, Moldova</sub> |
+| 276 | [Max Tonkoglas](https://github.com/mmx003) <sub>&#64;mmx003</sub> | **12** | 7 | <sub>Tiraspol, Moldova</sub> |
+| 277 | [Dmitri Atamaniuc](https://github.com/atamaniuc) <sub>&#64;atamaniuc</sub> | **12** | 6 | <sub>Chisinau, Republic of Moldova</sub> |
+| 278 | [Fred Morozov](https://github.com/irbisdev) <sub>&#64;irbisdev</sub> | **12** | 5 | <sub>Moldova</sub> |
+| 279 | [Alex](https://github.com/asimionese) <sub>&#64;asimionese</sub> | **12** | 4 | <sub>Moldova, Chisinau</sub> |
+| 280 | [Sergiu Gordienco](https://github.com/sergiu-gordienco) <sub>&#64;sergiu-gordienco</sub> | **11** | 118 | <sub>Moldova Chisinau</sub> |
+| 281 | [RB](https://github.com/parfumix) <sub>&#64;parfumix</sub> | **11** | 62 | <sub>Moldova, Chisinau</sub> |
+| 282 | [Serghei](https://github.com/xyrolle) <sub>&#64;xyrolle</sub> | **11** | 47 | <sub>Moldova</sub> |
+| 283 | [Chirica Gheorghe](https://github.com/botzill) <sub>&#64;botzill</sub> | **11** | 46 | <sub>Moldova, Chisinau</sub> |
+| 284 | [Vladimir Railean](https://github.com/Raileanv) <sub>&#64;Raileanv</sub> | **11** | 29 | <sub>Chisinau, Moldova</sub> |
+| 285 | [Alexander](https://github.com/Mollivex) <sub>&#64;Mollivex</sub> | **11** | 27 | <sub>Republic of Moldova, Chisinau</sub> |
 | 286 | [radu-arama4](https://github.com/radu-arama4) <sub>&#64;radu-arama4</sub> | **11** | 27 | <sub>Moldova, Chișinău</sub> |
 | 287 | [Alexandru Sclearuc](https://github.com/asclearuc) <sub>&#64;asclearuc</sub> | **11** | 26 | <sub>Chisinau, Moldova</sub> |
 | 288 | [NOXX - Commiter](https://github.com/artickc) <sub>&#64;artickc</sub> | **11** | 25 | <sub>Moldova, Chisinau</sub> |
@@ -1689,8 +1689,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,920 attributed developers are tracked; the cutoff is 3 followers.
-- **Location discovery:** term 81 of 126 in round 2.
+- Organizations are excluded. 1,911 attributed developers are tracked; the cutoff is 3 followers.
+- **Location discovery:** term 84 of 126 in round 2.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

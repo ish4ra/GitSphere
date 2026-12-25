@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 585</sub></a> |
+| <a href="../sudan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/sudan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 589</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1108,12 +1108,12 @@
 | 466 | [&#64;lsadigHadI](https://github.com/Kcoof) <sub>&#64;Kcoof</sub> | **2** | 10 | <sub>sudan</sub> |
 | 467 | [Monzer Emad](https://github.com/MonzerElzero) <sub>&#64;MonzerElzero</sub> | **2** | 10 | <sub>السودان</sub> |
 | 468 | [AbuAlqasim](https://github.com/QShutta) <sub>&#64;QShutta</sub> | **2** | 10 | <sub>Sudan,Khartoum,Bahri,SharqAlnail</sub> |
-| 469 | [Mustafa Mohamedin](https://github.com/MustafaMohamedin) <sub>&#64;MustafaMohamedin</sub> | **2** | 9 | <sub>Khartoum / Sudan</sub> |
-| 470 | [Mustafa Yassin](https://github.com/MustafaYassinM) <sub>&#64;MustafaYassinM</sub> | **2** | 9 | <sub>Sudan/Khartoum</sub> |
-| 471 | [Mohammed Siddig Algam](https://github.com/algum) <sub>&#64;algum</sub> | **2** | 8 | <sub>sudan</sub> |
-| 472 | [Mohammed Mamoon](https://github.com/m0o01) <sub>&#64;m0o01</sub> | **2** | 8 | <sub>Sudan</sub> |
-| 473 | [Mohammed Ibrahim](https://github.com/mohdsalah) <sub>&#64;mohdsalah</sub> | **2** | 8 | <sub>khartoum, Sudan</sub> |
-| 474 | [Mohammed El Rasheed](https://github.com/Moping123) <sub>&#64;Moping123</sub> | **2** | 8 | <sub>khartoum</sub> |
+| 469 | [Mohammed El Rasheed](https://github.com/Moping123) <sub>&#64;Moping123</sub> | **2** | 9 | <sub>khartoum</sub> |
+| 470 | [Mustafa Mohamedin](https://github.com/MustafaMohamedin) <sub>&#64;MustafaMohamedin</sub> | **2** | 9 | <sub>Khartoum / Sudan</sub> |
+| 471 | [Mustafa Yassin](https://github.com/MustafaYassinM) <sub>&#64;MustafaYassinM</sub> | **2** | 9 | <sub>Sudan/Khartoum</sub> |
+| 472 | [Mohammed Siddig Algam](https://github.com/algum) <sub>&#64;algum</sub> | **2** | 8 | <sub>sudan</sub> |
+| 473 | [Mohammed Mamoon](https://github.com/m0o01) <sub>&#64;m0o01</sub> | **2** | 8 | <sub>Sudan</sub> |
+| 474 | [Mohammed Ibrahim](https://github.com/mohdsalah) <sub>&#64;mohdsalah</sub> | **2** | 8 | <sub>khartoum, Sudan</sub> |
 | 475 | [Mo Suliman](https://github.com/addsee) <sub>&#64;addsee</sub> | **2** | 7 | <sub>Sudan</sub> |
 | 476 | [Ayman Adam Dawood](https://github.com/aymanadam5) <sub>&#64;aymanadam5</sub> | **2** | 7 | <sub>Sudan</sub> |
 | 477 | [Ayman Altoum](https://github.com/AymanSD) <sub>&#64;AymanSD</sub> | **2** | 7 | <sub>Sudan</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,516 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,515 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -332,31 +332,31 @@
 </tr>
 <tr>
 <td align="right">45</td>
-<td><a href="https://github.com/RubenCordeiro"><img src="https://avatars.githubusercontent.com/u/1936924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RubenCordeiro"><b>Ruben Fernando Pinto Cordeiro</b></a><br><sub>&#64;RubenCordeiro</sub></td>
-<td align="right"><b>20</b></td>
-<td align="right">54</td>
-<td><sub>Andora</sub></td>
-</tr>
-<tr>
-<td align="right">46</td>
 <td><a href="https://github.com/GPradaT"><img src="https://avatars.githubusercontent.com/u/134978329?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/GPradaT"><b>Guillem Prada Torres</b></a><br><sub>&#64;GPradaT</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">21</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">47</td>
+<td align="right">46</td>
 <td><a href="https://github.com/marcalj"><img src="https://avatars.githubusercontent.com/u/63667?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marcalj"><b>Marçal</b></a><br><sub>&#64;marcalj</sub></td>
 <td align="right"><b>20</b></td>
 <td align="right">7</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">48</td>
+<td align="right">47</td>
 <td><a href="https://github.com/sjuanati"><img src="https://avatars.githubusercontent.com/u/43773820?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sjuanati"><b>Sergi Juanati</b></a><br><sub>&#64;sjuanati</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">66</td>
 <td><sub>Andorra</sub></td>
+</tr>
+<tr>
+<td align="right">48</td>
+<td><a href="https://github.com/RubenCordeiro"><img src="https://avatars.githubusercontent.com/u/1936924?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RubenCordeiro"><b>Ruben Fernando Pinto Cordeiro</b></a><br><sub>&#64;RubenCordeiro</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">54</td>
+<td><sub>Andora</sub></td>
 </tr>
 <tr>
 <td align="right">49</td>
@@ -458,45 +458,45 @@
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/jer0m"><img src="https://avatars.githubusercontent.com/u/15550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jer0m"><b>Blanchard Jerome</b></a><br><sub>&#64;jer0m</sub></td>
-<td align="right"><b>14</b></td>
-<td align="right">14</td>
-<td><sub>Andorra</sub></td>
-</tr>
-<tr>
-<td align="right">64</td>
 <td><a href="https://github.com/mcarmenmg"><img src="https://avatars.githubusercontent.com/u/82008?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/mcarmenmg"><b>Maria Del Carmen Martín Gómez</b></a><br><sub>&#64;mcarmenmg</sub></td>
 <td align="right"><b>14</b></td>
 <td align="right">0</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">65</td>
+<td align="right">64</td>
 <td><a href="https://github.com/ericfly02"><img src="https://avatars.githubusercontent.com/u/20001491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ericfly02"><b>Eric Gonzalez Duro</b></a><br><sub>&#64;ericfly02</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">31</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">66</td>
+<td align="right">65</td>
 <td><a href="https://github.com/seniorihor"><img src="https://avatars.githubusercontent.com/u/836117?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/seniorihor"><b>Ihor Breza</b></a><br><sub>&#64;seniorihor</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">21</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">67</td>
+<td align="right">66</td>
 <td><a href="https://github.com/trebormc"><img src="https://avatars.githubusercontent.com/u/3789323?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/trebormc"><b>Robert Menetray</b></a><br><sub>&#64;trebormc</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">21</td>
 <td><sub>Andorra</sub></td>
 </tr>
 <tr>
-<td align="right">68</td>
+<td align="right">67</td>
 <td><a href="https://github.com/francrodriguez"><img src="https://avatars.githubusercontent.com/u/2232647?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/francrodriguez"><b>Franc Rodriguez</b></a><br><sub>&#64;francrodriguez</sub></td>
 <td align="right"><b>13</b></td>
 <td align="right">15</td>
 <td><sub>Andorra la Vella, Andorra, Europe</sub></td>
+</tr>
+<tr>
+<td align="right">68</td>
+<td><a href="https://github.com/jer0m"><img src="https://avatars.githubusercontent.com/u/15550?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jer0m"><b>Blanchard Jerome</b></a><br><sub>&#64;jer0m</sub></td>
+<td align="right"><b>13</b></td>
+<td align="right">14</td>
+<td><sub>Andorra</sub></td>
 </tr>
 <tr>
 <td align="right">69</td>
@@ -1153,7 +1153,7 @@
 | Ordino | 6 | █▏ | #61 <a href="https://github.com/lluisfranco">&#64;lluisfranco</a> |
 | La Massana | 6 | █▏ | #108 <a href="https://github.com/Spiderbezno">&#64;Spiderbezno</a> |
 | Escaldes-Engordany | 5 | █ | #91 <a href="https://github.com/kapsule">&#64;kapsule</a> |
-| Andora | 3 | ▋ | #45 <a href="https://github.com/RubenCordeiro">&#64;RubenCordeiro</a> |
+| Andora | 3 | ▋ | #48 <a href="https://github.com/RubenCordeiro">&#64;RubenCordeiro</a> |
 | 安道尔 | 3 | ▋ | #83 <a href="https://github.com/josephyuen">&#64;josephyuen</a> |
 | Encamp | 3 | ▋ | #263 <a href="https://github.com/pabloosmo">&#64;pabloosmo</a> |
 | Andorra (AD) | 3 | ▋ | #265 <a href="https://github.com/whiteblackamaep">&#64;whiteblackamaep</a> |

@@ -39,8 +39,8 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,306</b></td>
-<td align="right">236</td>
+<td align="right"><b>1,307</b></td>
+<td align="right">237</td>
 <td><sub>Tallinn</sub></td>
 </tr>
 <tr>
@@ -820,12 +820,12 @@
 | 186 | [Vladimir Mikryukov](https://github.com/vmikk) <sub>&#64;vmikk</sub> | **59** | 105 | <sub>Tartu, Estonia</sub> |
 | 187 | [Jarmo Pertman](https://github.com/jarmo) <sub>&#64;jarmo</sub> | **59** | 69 | <sub>Estonia</sub> |
 | 188 | [Ragnar Rebase](https://github.com/rrebase) <sub>&#64;rrebase</sub> | **59** | 49 | <sub>Estonia</sub> |
-| 189 | [Boris Dvorkin](https://github.com/worthant) <sub>&#64;worthant</sub> | **59** | 45 | <sub>Estonia, Tallinn</sub> |
-| 190 | [Hendry Sadrak](https://github.com/hendrysadrak) <sub>&#64;hendrysadrak</sub> | **59** | 27 | <sub>Estonia, Tallinn</sub> |
-| 191 | [Tormi Tabor](https://github.com/tormi) <sub>&#64;tormi</sub> | **58** | 198 | <sub>Tallinn, Estonia</sub> |
-| 192 | [Dario Hamidi](https://github.com/dhamidi) <sub>&#64;dhamidi</sub> | **58** | 102 | <sub>Estonia</sub> |
-| 193 | [Ahmed Khaled MOhamed](https://github.com/aa-ahmed-aa) <sub>&#64;aa-ahmed-aa</sub> | **58** | 69 | <sub>Tallin Estonia</sub> |
-| 194 | [Mikk Margus Möll](https://github.com/monoidic) <sub>&#64;monoidic</sub> | **58** | 47 | <sub>Estonia</sub> |
+| 189 | [Mikk Margus Möll](https://github.com/monoidic) <sub>&#64;monoidic</sub> | **59** | 47 | <sub>Estonia</sub> |
+| 190 | [Boris Dvorkin](https://github.com/worthant) <sub>&#64;worthant</sub> | **59** | 45 | <sub>Estonia, Tallinn</sub> |
+| 191 | [Hendry Sadrak](https://github.com/hendrysadrak) <sub>&#64;hendrysadrak</sub> | **59** | 27 | <sub>Estonia, Tallinn</sub> |
+| 192 | [Tormi Tabor](https://github.com/tormi) <sub>&#64;tormi</sub> | **58** | 198 | <sub>Tallinn, Estonia</sub> |
+| 193 | [Dario Hamidi](https://github.com/dhamidi) <sub>&#64;dhamidi</sub> | **58** | 102 | <sub>Estonia</sub> |
+| 194 | [Ahmed Khaled MOhamed](https://github.com/aa-ahmed-aa) <sub>&#64;aa-ahmed-aa</sub> | **58** | 69 | <sub>Tallin Estonia</sub> |
 | 195 | [Ralf Brandenstein](https://github.com/nooitaf) <sub>&#64;nooitaf</sub> | **57** | 75 | <sub>Estonia</sub> |
 | 196 | [Karl Düüna](https://github.com/DeadAlready) <sub>&#64;DeadAlready</sub> | **57** | 40 | <sub>Estonia</sub> |
 | 197 | [Ilya Chichak](https://github.com/ilyachch) <sub>&#64;ilyachch</sub> | **57** | 11 | <sub>Estonia</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,093 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,084 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 11 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

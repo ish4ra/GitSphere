@@ -467,6 +467,15 @@
 </tr>
 <tr>
 <td align="right">50</td>
+<td><a href="https://github.com/KhriseanStewart"><img src="https://avatars.githubusercontent.com/u/260318575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhriseanStewart"><b>Khrisean Stewart</b></a><br><sub>&#64;KhriseanStewart · 3 followers</sub></td>
+<td align="right"><b>245</b></td>
+<td align="right">168</td>
+<td align="right">39</td>
+<td align="right">3</td>
+<td align="right">18</td>
+</tr>
+<tr>
+<td align="right">51</td>
 <td><a href="https://github.com/m-oniqu3"><img src="https://avatars.githubusercontent.com/u/55692227?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/m-oniqu3"><b>monique</b></a><br><sub>&#64;m-oniqu3 · 229 followers</sub></td>
 <td align="right"><b>243</b></td>
 <td align="right">222</td>
@@ -475,7 +484,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">51</td>
+<td align="right">52</td>
+<td><a href="https://github.com/bertlandh"><img src="https://avatars.githubusercontent.com/u/27841491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bertlandh"><b>learnTechFoundation</b></a><br><sub>&#64;bertlandh · 10 followers</sub></td>
+<td align="right"><b>241</b></td>
+<td align="right">240</td>
+<td align="right">0</td>
+<td align="right">0</td>
+<td align="right">0</td>
+</tr>
+<tr>
+<td align="right">53</td>
 <td><a href="https://github.com/keneil2"><img src="https://avatars.githubusercontent.com/u/151788605?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/keneil2"><b>Keneil Samms</b></a><br><sub>&#64;keneil2 · 3 followers</sub></td>
 <td align="right"><b>233</b></td>
 <td align="right">44</td>
@@ -484,16 +502,7 @@
 <td align="right">164</td>
 </tr>
 <tr>
-<td align="right">52</td>
-<td><a href="https://github.com/bertlandh"><img src="https://avatars.githubusercontent.com/u/27841491?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bertlandh"><b>learnTechFoundation</b></a><br><sub>&#64;bertlandh · 10 followers</sub></td>
-<td align="right"><b>229</b></td>
-<td align="right">228</td>
-<td align="right">0</td>
-<td align="right">0</td>
-<td align="right">0</td>
-</tr>
-<tr>
-<td align="right">53</td>
+<td align="right">54</td>
 <td><a href="https://github.com/CourtWatchJamaica"><img src="https://avatars.githubusercontent.com/u/281084962?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/CourtWatchJamaica"><b>CourtWatchJamaica</b></a><br><sub>&#64;CourtWatchJamaica · 2 followers</sub></td>
 <td align="right"><b>222</b></td>
 <td align="right">218</td>
@@ -502,7 +511,7 @@
 <td align="right">1</td>
 </tr>
 <tr>
-<td align="right">54</td>
+<td align="right">55</td>
 <td><a href="https://github.com/marlonajgayle"><img src="https://avatars.githubusercontent.com/u/6864514?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marlonajgayle"><b>Marlon Gayle</b></a><br><sub>&#64;marlonajgayle · 29 followers</sub></td>
 <td align="right"><b>220</b></td>
 <td align="right">193</td>
@@ -511,16 +520,16 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">55</td>
-<td><a href="https://github.com/KhriseanStewart"><img src="https://avatars.githubusercontent.com/u/260318575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KhriseanStewart"><b>Khrisean Stewart</b></a><br><sub>&#64;KhriseanStewart · 3 followers</sub></td>
-<td align="right"><b>219</b></td>
-<td align="right">162</td>
-<td align="right">38</td>
+<td align="right">56</td>
+<td><a href="https://github.com/upsidedly"><img src="https://avatars.githubusercontent.com/u/73066977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/upsidedly"><b>Matthew Williams</b></a><br><sub>&#64;upsidedly · 9 followers</sub></td>
+<td align="right"><b>208</b></td>
+<td align="right">183</td>
+<td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">56</td>
+<td align="right">57</td>
 <td><a href="https://github.com/JadanSpencer"><img src="https://avatars.githubusercontent.com/u/137662992?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/JadanSpencer"><b>Jadan Spencer</b></a><br><sub>&#64;JadanSpencer · 0 followers</sub></td>
 <td align="right"><b>207</b></td>
 <td align="right">193</td>
@@ -529,22 +538,13 @@
 <td align="right">0</td>
 </tr>
 <tr>
-<td align="right">57</td>
+<td align="right">58</td>
 <td><a href="https://github.com/malikbennett"><img src="https://avatars.githubusercontent.com/u/79369570?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/malikbennett"><b>Malik Bennett</b></a><br><sub>&#64;malikbennett · 0 followers</sub></td>
 <td align="right"><b>203</b></td>
 <td align="right">161</td>
 <td align="right">19</td>
 <td align="right">1</td>
 <td align="right">18</td>
-</tr>
-<tr>
-<td align="right">58</td>
-<td><a href="https://github.com/absurdprofit"><img src="https://avatars.githubusercontent.com/u/50880261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/absurdprofit"><b>Nathan Handmade</b></a><br><sub>&#64;absurdprofit · 28 followers</sub></td>
-<td align="right"><b>203</b></td>
-<td align="right">158</td>
-<td align="right">38</td>
-<td align="right">1</td>
-<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">59</td>
@@ -557,12 +557,12 @@
 </tr>
 <tr>
 <td align="right">60</td>
-<td><a href="https://github.com/upsidedly"><img src="https://avatars.githubusercontent.com/u/73066977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/upsidedly"><b>Matthew Williams</b></a><br><sub>&#64;upsidedly · 9 followers</sub></td>
-<td align="right"><b>198</b></td>
-<td align="right">174</td>
-<td align="right">4</td>
-<td align="right">0</td>
-<td align="right">0</td>
+<td><a href="https://github.com/absurdprofit"><img src="https://avatars.githubusercontent.com/u/50880261?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/absurdprofit"><b>Nathan Handmade</b></a><br><sub>&#64;absurdprofit · 28 followers</sub></td>
+<td align="right"><b>200</b></td>
+<td align="right">156</td>
+<td align="right">37</td>
+<td align="right">1</td>
+<td align="right">1</td>
 </tr>
 <tr>
 <td align="right">61</td>
@@ -577,16 +577,16 @@
 <td align="right">62</td>
 <td><a href="https://github.com/SaintChris"><img src="https://avatars.githubusercontent.com/u/50220007?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SaintChris"><b>Alex Bogle</b></a><br><sub>&#64;SaintChris · 8 followers</sub></td>
 <td align="right"><b>195</b></td>
-<td align="right">87</td>
+<td align="right">88</td>
 <td align="right">62</td>
 <td align="right">18</td>
 <td align="right">10</td>
 </tr>
 <tr>
 <td align="right">63</td>
-<td><a href="https://github.com/Patrizio-programs"><img src="https://avatars.githubusercontent.com/u/73086462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patrizio-programs"><b>PatrizioTheDev</b></a><br><sub>&#64;Patrizio-programs · 4 followers</sub></td>
-<td align="right"><b>190</b></td>
-<td align="right">181</td>
+<td><a href="https://github.com/Patrizio-programs"><img src="https://avatars.githubusercontent.com/u/73086462?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Patrizio-programs"><b>PatrizioTheDev</b></a><br><sub>&#64;Patrizio-programs · 3 followers</sub></td>
+<td align="right"><b>192</b></td>
+<td align="right">183</td>
 <td align="right">4</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -1496,7 +1496,7 @@
 | --: | :-- | --: | --: |
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,793** | #1 |
 | 🥈 | [Desmond Bennett](https://github.com/desbenn) <sub>&#64;desbenn</sub> | **518** | #8 |
-| 🥉 | [Keneil Samms](https://github.com/keneil2) <sub>&#64;keneil2</sub> | **164** | #51 |
+| 🥉 | [Keneil Samms](https://github.com/keneil2) <sub>&#64;keneil2</sub> | **164** | #53 |
 | 4 | [Israel Andrew Brown](https://github.com/israelandrewbrown) <sub>&#64;israelandrewbrown</sub> | **111** | #82 |
 | 5 | [Hugh Scott](https://github.com/HughScott2002) <sub>&#64;HughScott2002</sub> | **107** | #15 |
 | 6 | [Daniel Leith](https://github.com/elixer-prince) <sub>&#64;elixer-prince</sub> | **87** | #7 |

@@ -200,7 +200,7 @@
 <tr>
 <td align="right">26</td>
 <td><img src="https://github.com/SamuelRioTz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SamuelRioTz/SimpleDisplay"><b>SamuelRioTz/SimpleDisplay</b></a><br><sub>Lightweight macOS menu bar app to manage displays and create virtual monitors</sub></td>
-<td align="right"><b>72</b></td>
+<td align="right"><b>74</b></td>
 <td align="right">17</td>
 <td>Swift</td>
 </tr>
@@ -745,7 +745,7 @@
 | Ruby | 2 | ▊ | 1.3k | #4 <a href="https://github.com/owen2345/camaleon-cms">owen2345/camaleon-cms</a> |
 | C++ | 2 | ▊ | 552 | #6 <a href="https://github.com/alphaonex86/Ultracopier">alphaonex86/Ultracopier</a> |
 | Go | 2 | ▊ | 152 | #19 <a href="https://github.com/ron86i/go-siat">ron86i/go-siat</a> |
-| Swift | 2 | ▊ | 114 | #26 <a href="https://github.com/SamuelRioTz/SimpleDisplay">SamuelRioTz/SimpleDisplay</a> |
+| Swift | 2 | ▊ | 116 | #26 <a href="https://github.com/SamuelRioTz/SimpleDisplay">SamuelRioTz/SimpleDisplay</a> |
 | Shell | 2 | ▊ | 90 | #38 <a href="https://github.com/Pericena/Doxinfo">Pericena/Doxinfo</a> |
 | CSS | 2 | ▊ | 84 | #36 <a href="https://github.com/vicsejas/fastapi-with-tailwindcss">vicsejas/fastapi-with-tailwindcss</a> |
 | HTML | 2 | ▊ | 61 | #47 <a href="https://github.com/uabarahona/blazor-tailwindcss-template">uabarahona/blazor-tailwindcss-template</a> |

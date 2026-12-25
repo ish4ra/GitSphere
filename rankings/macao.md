@@ -403,7 +403,7 @@
 <tr>
 <td align="right">55</td>
 <td><img src="https://github.com/RyanKung.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RyanKung/stack"><b>RyanKung/stack</b></a><br><sub>The Python Tool stack (unstable)</sub></td>
-<td align="right"><b>74</b></td>
+<td align="right"><b>75</b></td>
 <td align="right">1</td>
 <td>Python</td>
 </tr>
