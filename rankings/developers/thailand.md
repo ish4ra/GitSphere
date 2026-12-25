@@ -847,27 +847,27 @@
 | 213 | [Thanee Charattrakool](https://github.com/Planxnx) <sub>&#64;Planxnx</sub> | **129** | 34 | <sub>Bangkok, Thailand</sub> |
 | 214 | [Jirawat Boonkumnerd](https://github.com/ntsd) <sub>&#64;ntsd</sub> | **128** | 231 | <sub>Thailand</sub> |
 | 215 | [Supanut Apikulvanich](https://github.com/zugarzeeker) <sub>&#64;zugarzeeker</sub> | **128** | 177 | <sub>Thailand</sub> |
-| 216 | [satanakorn](https://github.com/satanakorn) <sub>&#64;satanakorn</sub> | **127** | 55 | <sub>Bangkok , Thailand</sub> |
-| 217 | [Sakol Assawasagool](https://github.com/koobitor) <sub>&#64;koobitor</sub> | **126** | 188 | <sub>Thailand</sub> |
-| 218 | [Jakkapan A](https://github.com/Jakkapan-a) <sub>&#64;Jakkapan-a</sub> | **126** | 105 | <sub>Thailand</sub> |
-| 219 | [Withee Poositasai](https://github.com/Th1nkK1D) <sub>&#64;Th1nkK1D</sub> | **125** | 72 | <sub>Bangkok, TH</sub> |
+| 216 | [Sakol Assawasagool](https://github.com/koobitor) <sub>&#64;koobitor</sub> | **127** | 188 | <sub>Thailand</sub> |
+| 217 | [Jakkapan A](https://github.com/Jakkapan-a) <sub>&#64;Jakkapan-a</sub> | **126** | 105 | <sub>Thailand</sub> |
+| 218 | [Withee Poositasai](https://github.com/Th1nkK1D) <sub>&#64;Th1nkK1D</sub> | **125** | 72 | <sub>Bangkok, TH</sub> |
+| 219 | [satanakorn](https://github.com/satanakorn) <sub>&#64;satanakorn</sub> | **125** | 55 | <sub>Bangkok , Thailand</sub> |
 | 220 | [Oliver Eidel](https://github.com/olieidel) <sub>&#64;olieidel</sub> | **125** | 41 | <sub>Bangkok</sub> |
 | 221 | [Surachai Junphet](https://github.com/tuaPuan83) <sub>&#64;tuaPuan83</sub> | **125** | 1 | <sub>Bangkok Thailand</sub> |
-| 222 | [Ivan Blinkov](https://github.com/blinkov) <sub>&#64;blinkov</sub> | **124** | 67 | <sub>Chiang Mai, Thailand</sub> |
-| 223 | [Wittawas Nakkasem](https://github.com/vittee) <sub>&#64;vittee</sub> | **124** | 66 | <sub>Bangkok, Thailand</sub> |
-| 224 | [Nattawut Phetmak](https://github.com/neizod) <sub>&#64;neizod</sub> | **124** | 57 | <sub>Chiang Mai, Thailand</sub> |
-| 225 | [Chakrit Likitkhajorn](https://github.com/chrisza4) <sub>&#64;chrisza4</sub> | **123** | 86 | <sub>Thailand</sub> |
+| 222 | [Chakrit Likitkhajorn](https://github.com/chrisza4) <sub>&#64;chrisza4</sub> | **124** | 86 | <sub>Thailand</sub> |
+| 223 | [Ivan Blinkov](https://github.com/blinkov) <sub>&#64;blinkov</sub> | **124** | 67 | <sub>Chiang Mai, Thailand</sub> |
+| 224 | [Wittawas Nakkasem](https://github.com/vittee) <sub>&#64;vittee</sub> | **124** | 66 | <sub>Bangkok, Thailand</sub> |
+| 225 | [Nattawut Phetmak](https://github.com/neizod) <sub>&#64;neizod</sub> | **124** | 57 | <sub>Chiang Mai, Thailand</sub> |
 | 226 | [Alexey Lyakhov](https://github.com/JustFly1984) <sub>&#64;JustFly1984</sub> | **123** | 45 | <sub>Thailand</sub> |
 | 227 | [AirGradient](https://github.com/airgradienthq) <sub>&#64;airgradienthq</sub> | **123** | 6 | <sub>Chiang Mai, Thailand</sub> |
 | 228 | [Phisan Sookkhee](https://github.com/numvarn) <sub>&#64;numvarn</sub> | **122** | 128 | <sub>Sisaket, Thailand</sub> |
-| 229 | [Leo Lara](https://github.com/leolara) <sub>&#64;leolara</sub> | **122** | 53 | <sub>Chiang Mai, Thailand</sub> |
-| 230 | [CRYBOII](https://github.com/CRYBOII) <sub>&#64;CRYBOII</sub> | **122** | 37 | <sub>Uttaradit, Thailand</sub> |
-| 231 | [Karn Wong](https://github.com/kahnwong) <sub>&#64;kahnwong</sub> | **121** | 100 | <sub>Bangkok, TH</sub> |
-| 232 | [Saran Thongplong](https://github.com/lolipuru) <sub>&#64;lolipuru</sub> | **121** | 100 | <sub>Ratchaburi, Thailand</sub> |
-| 233 | [Siong-Ui Te (戴上為)](https://github.com/siongui) <sub>&#64;siongui</sub> | **121** | 97 | <sub>Ubon Ratchathani, Thailand</sub> |
-| 234 | [Kookiat Suetrong](https://github.com/kookiatsuetrong) <sub>&#64;kookiatsuetrong</sub> | **121** | 71 | <sub>Thailand</sub> |
-| 235 | [Api Phoom](https://github.com/apiphoomchu) <sub>&#64;apiphoomchu</sub> | **121** | 58 | <sub>Bangkok, Thailand</sub> |
-| 236 | [Lawrence Murray](https://github.com/lawmurray) <sub>&#64;lawmurray</sub> | **121** | 36 | <sub>Bangkok, Thailand</sub> |
+| 229 | [Saran Thongplong](https://github.com/lolipuru) <sub>&#64;lolipuru</sub> | **122** | 100 | <sub>Ratchaburi, Thailand</sub> |
+| 230 | [Leo Lara](https://github.com/leolara) <sub>&#64;leolara</sub> | **122** | 53 | <sub>Chiang Mai, Thailand</sub> |
+| 231 | [CRYBOII](https://github.com/CRYBOII) <sub>&#64;CRYBOII</sub> | **122** | 37 | <sub>Uttaradit, Thailand</sub> |
+| 232 | [Siong-Ui Te (戴上為)](https://github.com/siongui) <sub>&#64;siongui</sub> | **121** | 97 | <sub>Ubon Ratchathani, Thailand</sub> |
+| 233 | [Kookiat Suetrong](https://github.com/kookiatsuetrong) <sub>&#64;kookiatsuetrong</sub> | **121** | 71 | <sub>Thailand</sub> |
+| 234 | [Api Phoom](https://github.com/apiphoomchu) <sub>&#64;apiphoomchu</sub> | **121** | 58 | <sub>Bangkok, Thailand</sub> |
+| 235 | [Lawrence Murray](https://github.com/lawmurray) <sub>&#64;lawmurray</sub> | **121** | 36 | <sub>Bangkok, Thailand</sub> |
+| 236 | [Karn Wong](https://github.com/kahnwong) <sub>&#64;kahnwong</sub> | **120** | 100 | <sub>Bangkok, TH</sub> |
 | 237 | [Visarut Phusua](https://github.com/aofdev) <sub>&#64;aofdev</sub> | **120** | 80 | <sub>Bangkok, Thailand</sub> |
 | 238 | [Ty Chermsirivatana](https://github.com/WarpWing) <sub>&#64;WarpWing</sub> | **119** | 143 | <sub>US &#124; Thailand</sub> |
 | 239 | [Pieter Bos](https://github.com/senlin) <sub>&#64;senlin</sub> | **119** | 42 | <sub>currently working from Thailand…</sub> |
@@ -1674,7 +1674,7 @@
 | BKK | 5 | ▏ | #61 <a href="https://github.com/tee4cute">&#64;tee4cute</a> |
 | Pathum Thani | 5 | ▏ | #97 <a href="https://github.com/CSaratakij">&#64;CSaratakij</a> |
 | Nakhon Ratchasima | 3 | ▏ | #36 <a href="https://github.com/chanwit">&#64;chanwit</a> |
-| Ratchaburi | 3 | ▏ | #232 <a href="https://github.com/lolipuru">&#64;lolipuru</a> |
+| Ratchaburi | 3 | ▏ | #229 <a href="https://github.com/lolipuru">&#64;lolipuru</a> |
 | ChiangMai | 3 | ▏ | #282 <a href="https://github.com/ThibaultJanBeyer">&#64;ThibaultJanBeyer</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>

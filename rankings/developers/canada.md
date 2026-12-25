@@ -116,7 +116,7 @@
 <tr>
 <td align="right">14</td>
 <td><a href="https://github.com/rwightman"><img src="https://avatars.githubusercontent.com/u/5702664?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/rwightman"><b>Ross Wightman</b></a><br><sub>&#64;rwightman</sub></td>
-<td align="right"><b>7,187</b></td>
+<td align="right"><b>7,186</b></td>
 <td align="right">77</td>
 <td><sub>Vancouver, BC, Canada</sub></td>
 </tr>
@@ -326,7 +326,7 @@
 <tr>
 <td align="right">44</td>
 <td><a href="https://github.com/orangeduck"><img src="https://avatars.githubusercontent.com/u/177299?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/orangeduck"><b>Daniel Holden</b></a><br><sub>&#64;orangeduck</sub></td>
-<td align="right"><b>3,069</b></td>
+<td align="right"><b>3,070</b></td>
 <td align="right">40</td>
 <td><sub>Montreal</sub></td>
 </tr>
@@ -459,7 +459,7 @@
 <tr>
 <td align="right">63</td>
 <td><a href="https://github.com/behdad"><img src="https://avatars.githubusercontent.com/u/142891?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/behdad"><b>Behdad Esfahbod</b></a><br><sub>&#64;behdad</sub></td>
-<td align="right"><b>2,304</b></td>
+<td align="right"><b>2,305</b></td>
 <td align="right">95</td>
 <td><sub>Canada</sub></td>
 </tr>

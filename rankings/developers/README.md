@@ -160,7 +160,7 @@ Countries are grouped by region and sorted by the combined followers of each cou
 | 41 | 🇲🇳 [Mongolia](./mongolia.md) | 🟡 1,000 | 7.6k | <sub>&#64;tortuvshin · 1.7k</sub> |
 | 42 | 🇲🇴 [Macao](./macao.md) | 🟢 1,000 | 5.2k | <sub>&#64;ken0225 · 427</sub> |
 | 43 | 🇹🇲 [Turkmenistan](./turkmenistan.md) | 🟢 793 | 4.6k | <sub>&#64;Kemalstudio · 251</sub> |
-| 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.5k | <sub>&#64;abdullokhonz · 432</sub> |
+| 44 | 🇹🇯 [Tajikistan](./tajikistan.md) | 🟢 1,000 | 4.6k | <sub>&#64;abdullokhonz · 432</sub> |
 | 45 | 🇧🇭 [Bahrain](./bahrain.md) | 🟢 1,000 | 3.8k | <sub>&#64;walidshaari · 722</sub> |
 | 46 | 🇲🇻 [Maldives](./maldives.md) | 🟢 887 | 3.5k | <sub>&#64;CustomIcon · 208</sub> |
 | 47 | 🇱🇦 [Laos](./laos.md) | 🟢 695 | 2.0k | <sub>&#64;esticrayon · 616</sub> |

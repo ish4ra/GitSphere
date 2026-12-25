@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 597</sub></a> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/jamaica.md">🔥<br><sub>Contributors</sub><br><sub>🟢 598</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -144,7 +144,7 @@
 <tr>
 <td align="right">18</td>
 <td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin</sub></td>
-<td align="right"><b>110</b></td>
+<td align="right"><b>111</b></td>
 <td align="right">134</td>
 <td><sub>kingston, JM</sub></td>
 </tr>
@@ -1686,7 +1686,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,331 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,330 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 22 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

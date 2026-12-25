@@ -466,7 +466,7 @@
 <tr>
 <td align="right">64</td>
 <td><a href="https://github.com/Little-Podi"><img src="https://avatars.githubusercontent.com/u/96873712?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Little-Podi"><b>Shenyuan Gao</b></a><br><sub>&#64;Little-Podi</sub></td>
-<td align="right"><b>464</b></td>
+<td align="right"><b>465</b></td>
 <td align="right">15</td>
 <td><sub>Hong Kong SAR</sub></td>
 </tr>
@@ -755,8 +755,8 @@
 | 121 | [Bo Dai](https://github.com/doubledaibo) <sub>&#64;doubledaibo</sub> | **294** | 24 | <sub>Hong Kong</sub> |
 | 122 | [Mofarigano](https://github.com/ThreshoLdnnis) <sub>&#64;ThreshoLdnnis</sub> | **293** | 49 | <sub>Hong Kong</sub> |
 | 123 | [Ruibang Luo](https://github.com/aquaskyline) <sub>&#64;aquaskyline</sub> | **293** | 16 | <sub>Hong Kong</sub> |
-| 124 | [Huan Yin](https://github.com/HuanYin94) <sub>&#64;HuanYin94</sub> | **291** | 58 | <sub>Hong Kong SAR</sub> |
-| 125 | [PEMapModder](https://github.com/PEMapModder) <sub>&#64;PEMapModder</sub> | **290** | 69 | <sub>Hong Kong</sub> |
+| 124 | [PEMapModder](https://github.com/PEMapModder) <sub>&#64;PEMapModder</sub> | **290** | 69 | <sub>Hong Kong</sub> |
+| 125 | [Huan Yin](https://github.com/HuanYin94) <sub>&#64;HuanYin94</sub> | **289** | 58 | <sub>Hong Kong SAR</sub> |
 | 126 | [MakerJackie](https://github.com/makerjackie) <sub>&#64;makerjackie</sub> | **288** | 185 | <sub>Hongkong</sub> |
 | 127 | [HOU Yuenan](https://github.com/cardwing) <sub>&#64;cardwing</sub> | **283** | 16 | <sub>Hong Kong</sub> |
 | 128 | [Mart van de Ven](https://github.com/tijptjik) <sub>&#64;tijptjik</sub> | **282** | 42 | <sub>Hong Kong</sub> |
@@ -983,9 +983,9 @@
 | 341 | [G &#124; T](https://github.com/Tyne-GW) <sub>&#64;Tyne-GW</sub> | **128** | 2 | <sub>Hong Kong</sub> |
 | 342 | [Leon LAM (UmmItKin)](https://github.com/UmmItKin) <sub>&#64;UmmItKin</sub> | **127** | 92 | <sub>Hong Kong</sub> |
 | 343 | [Ching Lam Choi](https://github.com/chinglamchoi) <sub>&#64;chinglamchoi</sub> | **127** | 74 | <sub>Hong Kong</sub> |
-| 344 | [DinoChen1983](https://github.com/dinochen1983) <sub>&#64;dinochen1983</sub> | **127** | 11 | <sub>Hong Kong</sub> |
-| 345 | [DaZuiZui](https://github.com/DaZuiZui) <sub>&#64;DaZuiZui</sub> | **126** | 132 | <sub>Hong Kong</sub> |
-| 346 | [Weilin Du](https://github.com/LamentXU123) <sub>&#64;LamentXU123</sub> | **126** | 39 | <sub>Hong Kong</sub> |
+| 344 | [Weilin Du](https://github.com/LamentXU123) <sub>&#64;LamentXU123</sub> | **127** | 39 | <sub>Hong Kong</sub> |
+| 345 | [DinoChen1983](https://github.com/dinochen1983) <sub>&#64;dinochen1983</sub> | **127** | 11 | <sub>Hong Kong</sub> |
+| 346 | [DaZuiZui](https://github.com/DaZuiZui) <sub>&#64;DaZuiZui</sub> | **126** | 136 | <sub>Hong Kong</sub> |
 | 347 | [shawlyu](https://github.com/shawLyu) <sub>&#64;shawLyu</sub> | **126** | 9 | <sub>Hong Kong SAR</sub> |
 | 348 | [Zhenning Li](https://github.com/lzhenn) <sub>&#64;lzhenn</sub> | **125** | 73 | <sub>Hong Kong</sub> |
 | 349 | [Xiaojiu-z](https://github.com/Xiaojiu-z) <sub>&#64;Xiaojiu-z</sub> | **125** | 7 | <sub>Hong Kong</sub> |
@@ -1102,13 +1102,13 @@
 | 460 | [Donald Wu](https://github.com/yeukfei02) <sub>&#64;yeukfei02</sub> | **98** | 120 | <sub>Hong Kong</sub> |
 | 461 | [zhengziqiang](https://github.com/zhengziqiang) <sub>&#64;zhengziqiang</sub> | **98** | 53 | <sub>Hong Kong</sub> |
 | 462 | [kelin](https://github.com/liukelin) <sub>&#64;liukelin</sub> | **98** | 32 | <sub>hongkong</sub> |
-| 463 | [Guy Abel](https://github.com/guyabel) <sub>&#64;guyabel</sub> | **98** | 28 | <sub>Hong Kong</sub> |
-| 464 | [Sherry Lin](https://github.com/heathersherry) <sub>&#64;heathersherry</sub> | **98** | 28 | <sub>Hong Kong SAR</sub> |
-| 465 | [David Jiang](https://github.com/David200308) <sub>&#64;David200308</sub> | **98** | 19 | <sub>Hong Kong SAR China</sub> |
-| 466 | [telegram群组-TG群组-纸飞机群组-电报群组-排行榜](https://github.com/tmeseoi) <sub>&#64;tmeseoi</sub> | **98** | 1 | <sub>香港</sub> |
-| 467 | [vincentchan](https://github.com/hkvincent) <sub>&#64;hkvincent</sub> | **97** | 103 | <sub>Hong Kong</sub> |
-| 468 | [Sunny Ng](https://github.com/ngsanluk) <sub>&#64;ngsanluk</sub> | **97** | 70 | <sub>Hong Kong</sub> |
-| 469 | [Knugi](https://github.com/KnugiHK) <sub>&#64;KnugiHK</sub> | **97** | 29 | <sub>Hong Kong</sub> |
+| 463 | [Knugi](https://github.com/KnugiHK) <sub>&#64;KnugiHK</sub> | **98** | 29 | <sub>Hong Kong</sub> |
+| 464 | [Guy Abel](https://github.com/guyabel) <sub>&#64;guyabel</sub> | **98** | 28 | <sub>Hong Kong</sub> |
+| 465 | [Sherry Lin](https://github.com/heathersherry) <sub>&#64;heathersherry</sub> | **98** | 28 | <sub>Hong Kong SAR</sub> |
+| 466 | [David Jiang](https://github.com/David200308) <sub>&#64;David200308</sub> | **98** | 19 | <sub>Hong Kong SAR China</sub> |
+| 467 | [telegram群组-TG群组-纸飞机群组-电报群组-排行榜](https://github.com/tmeseoi) <sub>&#64;tmeseoi</sub> | **98** | 1 | <sub>香港</sub> |
+| 468 | [vincentchan](https://github.com/hkvincent) <sub>&#64;hkvincent</sub> | **97** | 103 | <sub>Hong Kong</sub> |
+| 469 | [Sunny Ng](https://github.com/ngsanluk) <sub>&#64;ngsanluk</sub> | **97** | 70 | <sub>Hong Kong</sub> |
 | 470 | [Jerry Lum](https://github.com/Jerrylum) <sub>&#64;Jerrylum</sub> | **96** | 111 | <sub>Hong Kong</sub> |
 | 471 | [Kyle Chen](https://github.com/kylechenoO) <sub>&#64;kylechenoO</sub> | **96** | 55 | <sub>Hong Kong</sub> |
 | 472 | [Kianoush Arshi](https://github.com/noushkia) <sub>&#64;noushkia</sub> | **96** | 49 | <sub>Hong Kong</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,470 attributed developers are tracked; the cutoff is 45 followers.
+- Organizations are excluded. 2,461 attributed developers are tracked; the cutoff is 45 followers.
 - **Location discovery:** term 0 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

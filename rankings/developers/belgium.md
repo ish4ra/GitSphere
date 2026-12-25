@@ -746,7 +746,7 @@
 | 112 | [Fabrice Niessen](https://github.com/fniessen) <sub>&#64;fniessen</sub> | **311** | 45 | <sub>Leuven, Belgium</sub> |
 | 113 | [Bram Vanbilsen](https://github.com/bramvbilsen) <sub>&#64;bramvbilsen</sub> | **307** | 43 | <sub>Belgium</sub> |
 | 114 | [Pierre-Antoine Delnatte](https://github.com/leny) <sub>&#64;leny</sub> | **301** | 249 | <sub>Liège, Belgium</sub> |
-| 115 | [Diederik Krols](https://github.com/XamlBrewer) <sub>&#64;XamlBrewer</sub> | **301** | 104 | <sub>Belgium</sub> |
+| 115 | [Diederik Krols](https://github.com/XamlBrewer) <sub>&#64;XamlBrewer</sub> | **300** | 104 | <sub>Belgium</sub> |
 | 116 | [Tom Deseyn](https://github.com/tmds) <sub>&#64;tmds</sub> | **299** | 139 | <sub>Kortrijk, Belgium</sub> |
 | 117 | [Andy Petrella](https://github.com/andypetrella) <sub>&#64;andypetrella</sub> | **298** | 49 | <sub>Liège Belgium</sub> |
 | 118 | [Stephen Karl Larroque](https://github.com/lrq3000) <sub>&#64;lrq3000</sub> | **296** | 582 | <sub>Belgium</sub> |
@@ -979,10 +979,10 @@
 | 337 | [Frank Pepermans](https://github.com/frankpepermans) <sub>&#64;frankpepermans</sub> | **129** | 39 | <sub>Antwerp, Belgium</sub> |
 | 338 | [Konstantin](https://github.com/kkostov) <sub>&#64;kkostov</sub> | **128** | 68 | <sub>Belgium</sub> |
 | 339 | [Sven Van Caekenberghe](https://github.com/svenvc) <sub>&#64;svenvc</sub> | **127** | 79 | <sub>Hasselt, Belgium</sub> |
-| 340 | [John Slegers](https://github.com/jslegers) <sub>&#64;jslegers</sub> | **125** | 173 | <sub>Belgium</sub> |
+| 340 | [John Slegers](https://github.com/jslegers) <sub>&#64;jslegers</sub> | **125** | 174 | <sub>Belgium</sub> |
 | 341 | [Frederik Carlier](https://github.com/qmfrederik) <sub>&#64;qmfrederik</sub> | **125** | 53 | <sub>Brussels, Belgium</sub> |
 | 342 | [Weihong Wang](https://github.com/podiumdesu) <sub>&#64;podiumdesu</sub> | **125** | 44 | <sub>Belgium</sub> |
-| 343 | [Aryan](https://github.com/aryxenv) <sub>&#64;aryxenv</sub> | **124** | 60 | <sub>Antwerp, Belgium</sub> |
+| 343 | [Aryan](https://github.com/aryxenv) <sub>&#64;aryxenv</sub> | **124** | 61 | <sub>Antwerp, Belgium</sub> |
 | 344 | [Frederik Jacques](https://github.com/frederik-jacques) <sub>&#64;frederik-jacques</sub> | **124** | 53 | <sub>Brussels, Belgium</sub> |
 | 345 | [Robbe Derks](https://github.com/robbederks) <sub>&#64;robbederks</sub> | **124** | 33 | <sub>Belgium</sub> |
 | 346 | [Martin André](https://github.com/Martichou) <sub>&#64;Martichou</sub> | **124** | 30 | <sub>Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,463 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,454 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

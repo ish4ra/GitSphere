@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 777</sub></a> |
+| <a href="../north-macedonia.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/north-macedonia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 780</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -858,7 +858,7 @@
 | 224 | [Vlatko Stojkoski](https://github.com/VlatkoStojkoski) <sub>&#64;VlatkoStojkoski</sub> | **15** | 43 | <sub>Macedonia</sub> |
 | 225 | [Martin Ristov](https://github.com/martinristow) <sub>&#64;martinristow</sub> | **15** | 34 | <sub>Sveti Nikole</sub> |
 | 226 | [Ljubomir Davitkov](https://github.com/LjupcheD14) <sub>&#64;LjupcheD14</sub> | **15** | 31 | <sub>Skopje, Macedonia</sub> |
-| 227 | [Dimitar Arsov](https://github.com/Dimitar-04) <sub>&#64;Dimitar-04</sub> | **15** | 19 | <sub>Skopje, Macedonia</sub> |
+| 227 | [Dimitar Arsov](https://github.com/Dimitar-04) <sub>&#64;Dimitar-04</sub> | **15** | 20 | <sub>Skopje, Macedonia</sub> |
 | 228 | [Talevski Igor](https://github.com/talevskiigor) <sub>&#64;talevskiigor</sub> | **15** | 16 | <sub>Skopje, Macedonia</sub> |
 | 229 | [Mile Jankuloski](https://github.com/Strailko) <sub>&#64;Strailko</sub> | **15** | 13 | <sub>Macedonia</sub> |
 | 230 | [Ermal Baki](https://github.com/ErmalMC) <sub>&#64;ErmalMC</sub> | **15** | 12 | <sub>North Macedonia</sub> |

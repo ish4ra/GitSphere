@@ -6,20 +6,20 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 597</sub> |
+| <a href="../jamaica.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/jamaica.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟢 598</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>597</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;73k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
+<sub>Status</sub>&nbsp;🟢&nbsp;Published &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>598</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;74k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/JM.json">JSON</a>
 
 </div>
 
 ## 🔥 Top Contributors
 
-<p align="center"><sub>Public contributions from <b>14 Dec 2025</b> to <b>14 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
+<p align="center"><sub>Public contributions from <b>25 Dec 2025</b> to <b>25 Dec 2026</b> (rolling 12 months, per account measurement time)</sub></p>
 
 <table>
 <thead><tr><th align="right">#</th><th align="left">Developer</th><th align="right">Public contributions</th><th align="right">Commits</th><th align="right">PRs</th><th align="right">Reviews</th><th align="right">Issues</th></tr></thead>
@@ -27,17 +27,17 @@
 <tr>
 <td align="right">🥇</td>
 <td><a href="https://github.com/erskingardner"><img src="https://avatars.githubusercontent.com/u/202880?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/erskingardner"><b>JeffG</b></a><br><sub>&#64;erskingardner · 289 followers</sub></td>
-<td align="right"><b>14,694</b></td>
-<td align="right">6,293</td>
-<td align="right">3,239</td>
-<td align="right">1,483</td>
-<td align="right">3,656</td>
+<td align="right"><b>15,817</b></td>
+<td align="right">6,816</td>
+<td align="right">3,638</td>
+<td align="right">1,545</td>
+<td align="right">3,793</td>
 </tr>
 <tr>
 <td align="right">🥈</td>
-<td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin · 110 followers</sub></td>
-<td align="right"><b>5,843</b></td>
-<td align="right">5,838</td>
+<td><a href="https://github.com/olusiekwin"><img src="https://avatars.githubusercontent.com/u/85841088?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/olusiekwin"><b>Gramm</b></a><br><sub>&#64;olusiekwin · 111 followers</sub></td>
+<td align="right"><b>5,400</b></td>
+<td align="right">5,395</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–597
+### Ranks 101–598
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–597</b></summary>
+<summary><b>Ranks 501–598</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1436,17 +1436,18 @@
 | 584 | [Albert Beckford](https://github.com/albertbeck) <sub>&#64;albertbeck</sub> | **1** | 0 | 0 | 1 | 0 |
 | 585 | [Chicken event Jamaica lemited](https://github.com/chiceventsja) <sub>&#64;chiceventsja</sub> | **1** | 0 | 0 | 0 | 0 |
 | 586 | [O&#39;Dane Brissett](https://github.com/Enado95) <sub>&#64;Enado95</sub> | **1** | 0 | 0 | 0 | 0 |
-| 587 | [MarcusGHub](https://github.com/MarcusGHub) <sub>&#64;MarcusGHub</sub> | **1** | 0 | 0 | 0 | 0 |
-| 588 | [MarvinM](https://github.com/Marv0204) <sub>&#64;Marv0204</sub> | **1** | 0 | 0 | 0 | 0 |
-| 589 | [Jayaka Campbell](https://github.com/Mssn-Cnqr) <sub>&#64;Mssn-Cnqr</sub> | **1** | 0 | 0 | 0 | 0 |
-| 590 | [Nicholas McKenzie](https://github.com/nickalus211) <sub>&#64;nickalus211</sub> | **1** | 0 | 0 | 0 | 0 |
-| 591 | [Davian Lounds](https://github.com/popskully) <sub>&#64;popskully</sub> | **1** | 0 | 0 | 0 | 1 |
-| 592 | [拷贝的神](https://github.com/qianduan-white) <sub>&#64;qianduan-white</sub> | **1** | 0 | 0 | 0 | 0 |
-| 593 | [Raheem Burey](https://github.com/RaheemBureyII) <sub>&#64;RaheemBureyII</sub> | **1** | 0 | 0 | 0 | 0 |
-| 594 | [Rhoan Dennis](https://github.com/rondeej) <sub>&#64;rondeej</sub> | **1** | 0 | 0 | 0 | 0 |
-| 595 | [Shanada Campbell](https://github.com/Shanada-Campbell) <sub>&#64;Shanada-Campbell</sub> | **1** | 0 | 0 | 0 | 1 |
-| 596 | [Slubbers](https://github.com/Slubbers) <sub>&#64;Slubbers</sub> | **1** | 0 | 0 | 0 | 0 |
-| 597 | [Winston Bowen](https://github.com/wintech119) <sub>&#64;wintech119</sub> | **1** | 0 | 0 | 0 | 0 |
+| 587 | [Mohammad Aldibo](https://github.com/engmohammadaldibo-dev) <sub>&#64;engmohammadaldibo-dev</sub> | **1** | 0 | 0 | 0 | 0 |
+| 588 | [MarcusGHub](https://github.com/MarcusGHub) <sub>&#64;MarcusGHub</sub> | **1** | 0 | 0 | 0 | 0 |
+| 589 | [MarvinM](https://github.com/Marv0204) <sub>&#64;Marv0204</sub> | **1** | 0 | 0 | 0 | 0 |
+| 590 | [Jayaka Campbell](https://github.com/Mssn-Cnqr) <sub>&#64;Mssn-Cnqr</sub> | **1** | 0 | 0 | 0 | 0 |
+| 591 | [Nicholas McKenzie](https://github.com/nickalus211) <sub>&#64;nickalus211</sub> | **1** | 0 | 0 | 0 | 0 |
+| 592 | [Davian Lounds](https://github.com/popskully) <sub>&#64;popskully</sub> | **1** | 0 | 0 | 0 | 1 |
+| 593 | [拷贝的神](https://github.com/qianduan-white) <sub>&#64;qianduan-white</sub> | **1** | 0 | 0 | 0 | 0 |
+| 594 | [Raheem Burey](https://github.com/RaheemBureyII) <sub>&#64;RaheemBureyII</sub> | **1** | 0 | 0 | 0 | 0 |
+| 595 | [Rhoan Dennis](https://github.com/rondeej) <sub>&#64;rondeej</sub> | **1** | 0 | 0 | 0 | 0 |
+| 596 | [Shanada Campbell](https://github.com/Shanada-Campbell) <sub>&#64;Shanada-Campbell</sub> | **1** | 0 | 0 | 0 | 1 |
+| 597 | [Slubbers](https://github.com/Slubbers) <sub>&#64;Slubbers</sub> | **1** | 0 | 0 | 0 | 0 |
+| 598 | [Winston Bowen](https://github.com/wintech119) <sub>&#64;wintech119</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1457,7 +1458,7 @@
 
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,239** | #1 |
+| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,638** | #1 |
 | 🥈 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **325** | #5 |
 | 🥉 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **289** | #15 |
 | 4 | [Khamisi Lawrence](https://github.com/khamisilawrence) <sub>&#64;khamisilawrence</sub> | **195** | #11 |
@@ -1475,7 +1476,7 @@
 
 | # | Developer | Reviews | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **1,483** | #1 |
+| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **1,545** | #1 |
 | 🥈 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **159** | #15 |
 | 🥉 | [Marc R. Hoffmann](https://github.com/marchof) <sub>&#64;marchof</sub> | **120** | #13 |
 | 4 | [Violet Hansen](https://github.com/HotCakeX) <sub>&#64;HotCakeX</sub> | **87** | #6 |
@@ -1493,7 +1494,7 @@
 
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
-| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,656** | #1 |
+| 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,793** | #1 |
 | 🥈 | [Desmond Bennett](https://github.com/desbenn) <sub>&#64;desbenn</sub> | **543** | #8 |
 | 🥉 | [Keneil Samms](https://github.com/keneil2) <sub>&#64;keneil2</sub> | **164** | #52 |
 | 4 | [Israel Andrew Brown](https://github.com/israelandrewbrown) <sub>&#64;israelandrewbrown</sub> | **111** | #82 |
@@ -1509,8 +1510,8 @@
 <details>
 <summary><b>Coverage and methodology</b></summary>
 
-- **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,324 of 1,331 discovered developers (7 awaiting measurement).
+- **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
+- **Measured:** 1,330 of 1,330 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 22 Dec 2026.

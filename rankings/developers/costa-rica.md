@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 968</sub></a> |
+| <a href="../costa-rica.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/costa-rica.md">🔥<br><sub>Contributors</sub><br><sub>🟡 976</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -834,17 +834,17 @@
 | 200 | [Kenneth P. Barquero](https://github.com/kenpb) <sub>&#64;kenpb</sub> | **28** | 41 | <sub>Cartago, Costa Rica</sub> |
 | 201 | [Keylor David Barrantes Montero](https://github.com/keylorforward-prog) <sub>&#64;keylorforward-prog</sub> | **28** | 34 | <sub>Costa Rica</sub> |
 | 202 | [José Pablo Ramírez Vargas](https://github.com/webJose) <sub>&#64;webJose</sub> | **28** | 29 | <sub>Costa Rica</sub> |
-| 203 | [Andrés Peña](https://github.com/lapc506) <sub>&#64;lapc506</sub> | **28** | 24 | <sub>Heredia, Costa Rica</sub> |
-| 204 | [Julio Arias](https://github.com/jarias) <sub>&#64;jarias</sub> | **28** | 11 | <sub>Costa Rica</sub> |
-| 205 | [Jose Vargas](https://github.com/Sleepful) <sub>&#64;Sleepful</sub> | **27** | 89 | <sub>Costa Rica</sub> |
-| 206 | [Alejandro Zamora Esquivel](https://github.com/alitoxSB) <sub>&#64;alitoxSB</sub> | **27** | 24 | <sub>Costa Rica</sub> |
-| 207 | [Robert Ramírez](https://github.com/robertram) <sub>&#64;robertram</sub> | **26** | 93 | <sub>San José, Costa Rica</sub> |
-| 208 | [Guayo Mena](https://github.com/guayom) <sub>&#64;guayom</sub> | **26** | 68 | <sub>Costa Rica</sub> |
-| 209 | [Alonso Viales Arrieta](https://github.com/aviales) <sub>&#64;aviales</sub> | **26** | 66 | <sub>Costa Rica</sub> |
-| 210 | [Andrés Díaz Soto](https://github.com/cienvaras) <sub>&#64;cienvaras</sub> | **26** | 35 | <sub>San José, Costa Rica</sub> |
-| 211 | [Andler](https://github.com/AndlerRL) <sub>&#64;AndlerRL</sub> | **26** | 34 | <sub>San José, Costa Rica</sub> |
-| 212 | [Sebastian Sanabria Diaz](https://github.com/Absulit) <sub>&#64;Absulit</sub> | **26** | 30 | <sub>Costa Rica</sub> |
-| 213 | [Alexander Sánchez Céspedes](https://github.com/ALEXUSCR-27) <sub>&#64;ALEXUSCR-27</sub> | **26** | 24 | <sub>Costa Rica</sub> |
+| 203 | [Julio Arias](https://github.com/jarias) <sub>&#64;jarias</sub> | **28** | 11 | <sub>Costa Rica</sub> |
+| 204 | [Jose Vargas](https://github.com/Sleepful) <sub>&#64;Sleepful</sub> | **27** | 89 | <sub>Costa Rica</sub> |
+| 205 | [Alejandro Zamora Esquivel](https://github.com/alitoxSB) <sub>&#64;alitoxSB</sub> | **27** | 24 | <sub>Costa Rica</sub> |
+| 206 | [Robert Ramírez](https://github.com/robertram) <sub>&#64;robertram</sub> | **26** | 93 | <sub>San José, Costa Rica</sub> |
+| 207 | [Guayo Mena](https://github.com/guayom) <sub>&#64;guayom</sub> | **26** | 68 | <sub>Costa Rica</sub> |
+| 208 | [Alonso Viales Arrieta](https://github.com/aviales) <sub>&#64;aviales</sub> | **26** | 66 | <sub>Costa Rica</sub> |
+| 209 | [Andrés Díaz Soto](https://github.com/cienvaras) <sub>&#64;cienvaras</sub> | **26** | 35 | <sub>San José, Costa Rica</sub> |
+| 210 | [Andler](https://github.com/AndlerRL) <sub>&#64;AndlerRL</sub> | **26** | 34 | <sub>San José, Costa Rica</sub> |
+| 211 | [Sebastian Sanabria Diaz](https://github.com/Absulit) <sub>&#64;Absulit</sub> | **26** | 30 | <sub>Costa Rica</sub> |
+| 212 | [Alexander Sánchez Céspedes](https://github.com/ALEXUSCR-27) <sub>&#64;ALEXUSCR-27</sub> | **26** | 24 | <sub>Costa Rica</sub> |
+| 213 | [Andrés Peña](https://github.com/lapc506) <sub>&#64;lapc506</sub> | **26** | 24 | <sub>Heredia, Costa Rica</sub> |
 | 214 | [Johan Rodríguez](https://github.com/Johanx22x) <sub>&#64;Johanx22x</sub> | **26** | 18 | <sub>Costa Rica</sub> |
 | 215 | [SebasUC](https://github.com/seulloaca) <sub>&#64;seulloaca</sub> | **26** | 15 | <sub>Costa Rica</sub> |
 | 216 | [Franklin Garcia](https://github.com/fr4gus) <sub>&#64;fr4gus</sub> | **26** | 13 | <sub>Costa Rica</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 7 followers.
+- Organizations are excluded. 2,495 attributed developers are tracked; the cutoff is 7 followers.
 - **Location discovery:** term 0 of 58 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

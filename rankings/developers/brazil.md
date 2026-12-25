@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 924</sub></a> |
+| <a href="../brazil.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/brazil.md">🔥<br><sub>Contributors</sub><br><sub>🟡 933</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -53,7 +53,7 @@
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/akitaonrails"><img src="https://avatars.githubusercontent.com/u/2840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/akitaonrails"><b>Fabio Akita</b></a><br><sub>&#64;akitaonrails</sub></td>
-<td align="right"><b>23,806</b></td>
+<td align="right"><b>23,808</b></td>
 <td align="right">225</td>
 <td><sub>Brazil</sub></td>
 </tr>
@@ -67,7 +67,7 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/matheusbattisti"><img src="https://avatars.githubusercontent.com/u/11837941?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/matheusbattisti"><b>Matheus Battisti - Hora de Codar</b></a><br><sub>&#64;matheusbattisti</sub></td>
-<td align="right"><b>15,433</b></td>
+<td align="right"><b>15,434</b></td>
 <td align="right">199</td>
 <td><sub>Floripa, Brasil</sub></td>
 </tr>
@@ -235,7 +235,7 @@
 <tr>
 <td align="right">31</td>
 <td><a href="https://github.com/MichelliBrito"><img src="https://avatars.githubusercontent.com/u/23387339?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/MichelliBrito"><b>Michelli Brito</b></a><br><sub>&#64;MichelliBrito</sub></td>
-<td align="right"><b>5,531</b></td>
+<td align="right"><b>5,532</b></td>
 <td align="right">39</td>
 <td><sub>Alphaville, SP, Brasil</sub></td>
 </tr>
@@ -809,8 +809,8 @@
 | 175 | [Afonso Pacifer](https://github.com/afonsopacifer) <sub>&#64;afonsopacifer</sub> | **1,345** | 158 | <sub>São Paulo - SP, Brazil</sub> |
 | 176 | [Simara Conceição](https://github.com/simaraconceicao) <sub>&#64;simaraconceicao</sub> | **1,337** | 204 | <sub>São Paulo</sub> |
 | 177 | [Elias Gabriel](https://github.com/EliasGcf) <sub>&#64;EliasGcf</sub> | **1,331** | 59 | <sub>Bahia - Brazil</sub> |
-| 178 | [Cassiano Scheidemantel](https://github.com/Cassianosch) <sub>&#64;Cassianosch</sub> | **1,323** | 43 | <sub>Brazil</sub> |
-| 179 | [Cibele Russo](https://github.com/cibelerusso) <sub>&#64;cibelerusso</sub> | **1,323** | 26 | <sub>São Carlos, Brazil</sub> |
+| 178 | [Cibele Russo](https://github.com/cibelerusso) <sub>&#64;cibelerusso</sub> | **1,324** | 26 | <sub>São Carlos, Brazil</sub> |
+| 179 | [Cassiano Scheidemantel](https://github.com/Cassianosch) <sub>&#64;Cassianosch</sub> | **1,323** | 43 | <sub>Brazil</sub> |
 | 180 | [Octo](https://github.com/FeynmanDaUSP) <sub>&#64;FeynmanDaUSP</sub> | **1,323** | 2 | <sub>Brazil</sub> |
 | 181 | [Rodrigo da Silva Ferreira Caneppele](https://github.com/rcaneppele) <sub>&#64;rcaneppele</sub> | **1,321** | 43 | <sub>Brasília</sub> |
 | 182 | [Pirata](https://github.com/bmorcelli) <sub>&#64;bmorcelli</sub> | **1,320** | 78 | <sub>Foz do Iguaçu - PR - Brasil</sub> |
@@ -1083,7 +1083,7 @@
 | 441 | [Walter Matsuda](https://github.com/waltereidi) <sub>&#64;waltereidi</sub> | **688** | 116 | <sub>Brazil, Marília-SP</sub> |
 | 442 | [Matheus Audibert](https://github.com/matheusaudibert) <sub>&#64;matheusaudibert</sub> | **687** | 59 | <sub>Brazil, São Paulo</sub> |
 | 443 | [Márcio Miranda](https://github.com/marciomrd) <sub>&#64;marciomrd</sub> | **687** | 7 | <sub>Fortaleza, Brasil</sub> |
-| 444 | [Maria Eduarda Cardoso](https://github.com/mari4souza) <sub>&#64;mari4souza</sub> | **683** | 27 | <sub>Sorocaba - SP &#124; Brazil</sub> |
+| 444 | [Maria Eduarda Cardoso](https://github.com/mari4souza) <sub>&#64;mari4souza</sub> | **682** | 27 | <sub>Sorocaba - SP &#124; Brazil</sub> |
 | 445 | [Erick](https://github.com/erickzanardo) <sub>&#64;erickzanardo</sub> | **679** | 133 | <sub>Brazil</sub> |
 | 446 | [Stoberton Francisco](https://github.com/Stobertonf) <sub>&#64;Stobertonf</sub> | **677** | 75 | <sub>Itapema</sub> |
 | 447 | [Thiago Barradas](https://github.com/ThiagoBarradas) <sub>&#64;ThiagoBarradas</sub> | **676** | 208 | <sub>Rio de Janeiro, Brazil</sub> |

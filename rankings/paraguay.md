@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/paraguay.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -256,7 +256,7 @@
 <tr>
 <td align="right">34</td>
 <td><img src="https://github.com/PavelDoGreat.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/PavelDoGreat/Fluid-Simulation"><b>PavelDoGreat/Fluid-Simulation</b></a><br><sub>This project will be a complete rewrite of my mobile app Fluid Simulation. It will be done in an open-source way and ho…</sub></td>
-<td align="right"><b>85</b></td>
+<td align="right"><b>86</b></td>
 <td align="right">12</td>
 <td>Zig</td>
 </tr>
@@ -750,7 +750,7 @@
 | No language detected | 2 | ▉ | 119 | #40 <a href="https://github.com/NodesBlocks/NodesBlocks">NodesBlocks/NodesBlocks</a> |
 | Roff | 1 | ▌ | 1.3k | #4 <a href="https://github.com/matiasinsaurralde/facebook-tunnel">matiasinsaurralde/facebook-tunnel</a> |
 | HLSL | 1 | ▌ | 1.1k | #5 <a href="https://github.com/PavelDoGreat/Super-Blur">PavelDoGreat/Super-Blur</a> |
-| Zig | 1 | ▌ | 85 | #34 <a href="https://github.com/PavelDoGreat/Fluid-Simulation">PavelDoGreat/Fluid-Simulation</a> |
+| Zig | 1 | ▌ | 86 | #34 <a href="https://github.com/PavelDoGreat/Fluid-Simulation">PavelDoGreat/Fluid-Simulation</a> |
 | CoffeeScript | 1 | ▌ | 84 | #35 <a href="https://github.com/softwarerero/meteor-accounts-t9n">softwarerero/meteor-accounts-t9n</a> |
 | HCL | 1 | ▌ | 62 | #50 <a href="https://github.com/NodesBlocks/testnet-examples">NodesBlocks/testnet-examples</a> |
 | CSS | 1 | ▌ | 44 | #62 <a href="https://github.com/wcs/tepid">wcs/tepid</a> |
@@ -769,7 +769,7 @@
 - **Basis:** partial — discovery is still running. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
 - **Cutoff:** the last listed repository has 22 stars; 150 attributed candidates are tracked.
 - 94 multi-repository owners are queued for expansion.
-- **Location discovery:** term 89 of 113 in round 1.
+- **Location discovery:** term 92 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

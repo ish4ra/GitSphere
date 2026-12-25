@@ -591,9 +591,9 @@
 </tr>
 <tr>
 <td align="right">82</td>
-<td><a href="https://github.com/kedyjs"><img src="https://avatars.githubusercontent.com/u/80789062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kedyjs"><b>kedy</b></a><br><sub>&#64;kedyjs</sub></td>
+<td><a href="https://github.com/kedyjs"><img src="https://avatars.githubusercontent.com/u/80789062?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/kedyjs"><b>Çelik Mert Yalçınkaya</b></a><br><sub>&#64;kedyjs</sub></td>
 <td align="right"><b>20</b></td>
-<td align="right">10</td>
+<td align="right">8</td>
 <td><sub>Montenegro</sub></td>
 </tr>
 <tr>
@@ -827,23 +827,23 @@
 | 193 | [Mihailo Obradović](https://github.com/mihailo-obradovic) <sub>&#64;mihailo-obradovic</sub> | **9** | 17 | <sub>Podgorica, Montenegro</sub> |
 | 194 | [Amin Odžić](https://github.com/amin-o) <sub>&#64;amin-o</sub> | **9** | 13 | <sub>Podgorica, Montenegro</sub> |
 | 195 | [zemf4you](https://github.com/zemf4you) <sub>&#64;zemf4you</sub> | **9** | 12 | <sub>Montenegro, Bar</sub> |
-| 196 | [Stefan Zindović](https://github.com/stefanzindovic) <sub>&#64;stefanzindovic</sub> | **9** | 8 | <sub>Bijelo Polje, Montenegro</sub> |
-| 197 | [Roman Struchev](https://github.com/roman-struchev) <sub>&#64;roman-struchev</sub> | **9** | 5 | <sub>Montenegro</sub> |
-| 198 | [Luka](https://github.com/lukasaranovic) <sub>&#64;lukasaranovic</sub> | **9** | 1 | <sub>Montenegro</sub> |
-| 199 | [SRDNVCH](https://github.com/tackadesignlab) <sub>&#64;tackadesignlab</sub> | **9** | 0 | <sub>Montenegro</sub> |
-| 200 | [Aleksej Tuzov](https://github.com/SugarF0x) <sub>&#64;SugarF0x</sub> | **8** | 79 | <sub>Montenegro, Podgorica</sub> |
-| 201 | [Slobodan](https://github.com/vido89) <sub>&#64;vido89</sub> | **8** | 67 | <sub>Nikšić</sub> |
-| 202 | [Uroš Radunović](https://github.com/UrkeNzY) <sub>&#64;UrkeNzY</sub> | **8** | 43 | <sub>Podgorica, Montenegro</sub> |
-| 203 | [Mariya](https://github.com/MariyaShusharina) <sub>&#64;MariyaShusharina</sub> | **8** | 36 | <sub>Podgorica, Montenegro</sub> |
-| 204 | [Sinisa Becic](https://github.com/sinisabecic) <sub>&#64;sinisabecic</sub> | **8** | 27 | <sub>Podgorica, Montenegro</sub> |
-| 205 | [clzola](https://github.com/clzola) <sub>&#64;clzola</sub> | **8** | 24 | <sub>Podgorica, Montenegro</sub> |
-| 206 | [Anja Andrić](https://github.com/anjaandric) <sub>&#64;anjaandric</sub> | **8** | 23 | <sub>Podgorica, Montenegro</sub> |
-| 207 | [Nikolai Guridov](https://github.com/guridovme) <sub>&#64;guridovme</sub> | **8** | 20 | <sub>Bar, Montenegro</sub> |
-| 208 | [Roman Sintsov](https://github.com/sintsov) <sub>&#64;sintsov</sub> | **8** | 18 | <sub>Montenegro</sub> |
-| 209 | [Luka Boljevic](https://github.com/lukaboljevic) <sub>&#64;lukaboljevic</sub> | **8** | 17 | <sub>Montenegro</sub> |
-| 210 | [Muhammad Ali Naeemi](https://github.com/manizm) <sub>&#64;manizm</sub> | **8** | 17 | <sub>Podgorica, Montenegro</sub> |
-| 211 | [Vladimir Kuznetsov](https://github.com/iTheLife) <sub>&#64;iTheLife</sub> | **8** | 12 | <sub>Podgorica, Montenegro</sub> |
-| 212 | [Milos Lukic](https://github.com/milukeli) <sub>&#64;milukeli</sub> | **8** | 10 | <sub>Montenegro</sub> |
+| 196 | [Milos Lukic](https://github.com/milukeli) <sub>&#64;milukeli</sub> | **9** | 10 | <sub>Montenegro</sub> |
+| 197 | [Stefan Zindović](https://github.com/stefanzindovic) <sub>&#64;stefanzindovic</sub> | **9** | 8 | <sub>Bijelo Polje, Montenegro</sub> |
+| 198 | [Roman Struchev](https://github.com/roman-struchev) <sub>&#64;roman-struchev</sub> | **9** | 5 | <sub>Montenegro</sub> |
+| 199 | [Luka](https://github.com/lukasaranovic) <sub>&#64;lukasaranovic</sub> | **9** | 1 | <sub>Montenegro</sub> |
+| 200 | [SRDNVCH](https://github.com/tackadesignlab) <sub>&#64;tackadesignlab</sub> | **9** | 0 | <sub>Montenegro</sub> |
+| 201 | [Aleksej Tuzov](https://github.com/SugarF0x) <sub>&#64;SugarF0x</sub> | **8** | 79 | <sub>Montenegro, Podgorica</sub> |
+| 202 | [Slobodan](https://github.com/vido89) <sub>&#64;vido89</sub> | **8** | 67 | <sub>Nikšić</sub> |
+| 203 | [Uroš Radunović](https://github.com/UrkeNzY) <sub>&#64;UrkeNzY</sub> | **8** | 43 | <sub>Podgorica, Montenegro</sub> |
+| 204 | [Mariya](https://github.com/MariyaShusharina) <sub>&#64;MariyaShusharina</sub> | **8** | 36 | <sub>Podgorica, Montenegro</sub> |
+| 205 | [Sinisa Becic](https://github.com/sinisabecic) <sub>&#64;sinisabecic</sub> | **8** | 27 | <sub>Podgorica, Montenegro</sub> |
+| 206 | [clzola](https://github.com/clzola) <sub>&#64;clzola</sub> | **8** | 24 | <sub>Podgorica, Montenegro</sub> |
+| 207 | [Anja Andrić](https://github.com/anjaandric) <sub>&#64;anjaandric</sub> | **8** | 23 | <sub>Podgorica, Montenegro</sub> |
+| 208 | [Nikolai Guridov](https://github.com/guridovme) <sub>&#64;guridovme</sub> | **8** | 20 | <sub>Bar, Montenegro</sub> |
+| 209 | [Roman Sintsov](https://github.com/sintsov) <sub>&#64;sintsov</sub> | **8** | 18 | <sub>Montenegro</sub> |
+| 210 | [Luka Boljevic](https://github.com/lukaboljevic) <sub>&#64;lukaboljevic</sub> | **8** | 17 | <sub>Montenegro</sub> |
+| 211 | [Muhammad Ali Naeemi](https://github.com/manizm) <sub>&#64;manizm</sub> | **8** | 17 | <sub>Podgorica, Montenegro</sub> |
+| 212 | [Vladimir Kuznetsov](https://github.com/iTheLife) <sub>&#64;iTheLife</sub> | **8** | 12 | <sub>Podgorica, Montenegro</sub> |
 | 213 | [Denis Dmitrienko](https://github.com/castasat) <sub>&#64;castasat</sub> | **8** | 9 | <sub>Herceg Novi, Montenegro</sub> |
 | 214 | [Vladislav Krot](https://github.com/krottv) <sub>&#64;krottv</sub> | **8** | 8 | <sub>Montenegro</sub> |
 | 215 | [Aleksandar Dlabač](https://github.com/adlabac) <sub>&#64;adlabac</sub> | **8** | 7 | <sub>Porgorica, Montenegro</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,349 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,347 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 20 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

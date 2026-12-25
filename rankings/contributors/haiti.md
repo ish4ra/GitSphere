@@ -764,17 +764,17 @@
 </tr>
 <tr>
 <td align="right">83</td>
-<td><a href="https://github.com/bmarcco4412-boop"><img src="https://avatars.githubusercontent.com/u/235580633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmarcco4412-boop"><b>WsMx</b></a><br><sub>&#64;bmarcco4412-boop · 1 followers</sub></td>
+<td><a href="https://github.com/Jeanfrancoisjoubert"><img src="https://avatars.githubusercontent.com/u/354024055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeanfrancoisjoubert"><b>Jean francois joubert</b></a><br><sub>&#64;Jeanfrancoisjoubert · 0 followers</sub></td>
 <td align="right"><b>42</b></td>
-<td align="right">41</td>
+<td align="right">40</td>
 <td align="right">0</td>
 <td align="right">0</td>
 <td align="right">0</td>
 </tr>
 <tr>
 <td align="right">84</td>
-<td><a href="https://github.com/Jeanfrancoisjoubert"><img src="https://avatars.githubusercontent.com/u/354024055?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jeanfrancoisjoubert"><b>Jean francois joubert</b></a><br><sub>&#64;Jeanfrancoisjoubert · 0 followers</sub></td>
-<td align="right"><b>42</b></td>
+<td><a href="https://github.com/bmarcco4412-boop"><img src="https://avatars.githubusercontent.com/u/235580633?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bmarcco4412-boop"><b>WsMx</b></a><br><sub>&#64;bmarcco4412-boop · 1 followers</sub></td>
+<td align="right"><b>40</b></td>
 <td align="right">40</td>
 <td align="right">0</td>
 <td align="right">0</td>

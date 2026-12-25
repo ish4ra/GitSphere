@@ -824,10 +824,10 @@
 | 190 | [Yossi Adi](https://github.com/adiyoss) <sub>&#64;adiyoss</sub> | **127** | 29 | <sub>Tel Aviv</sub> |
 | 191 | [Amit Davidson](https://github.com/amit-davidson) <sub>&#64;amit-davidson</sub> | **127** | 15 | <sub>Tel Aviv, Israel</sub> |
 | 192 | [Prof. Adam Kapelner](https://github.com/kapelner) <sub>&#64;kapelner</sub> | **126** | 91 | <sub>Jerusalem, Israel</sub> |
-| 193 | [Daniel Sternlicht](https://github.com/dsternlicht) <sub>&#64;dsternlicht</sub> | **126** | 42 | <sub>Israel</sub> |
-| 194 | [Tamir Dresher](https://github.com/tamirdresher) <sub>&#64;tamirdresher</sub> | **125** | 185 | <sub>Israel</sub> |
-| 195 | [Bar Hofesh](https://github.com/bararchy) <sub>&#64;bararchy</sub> | **125** | 85 | <sub>Israel</sub> |
-| 196 | [Omer BenAmram](https://github.com/omerbenamram) <sub>&#64;omerbenamram</sub> | **125** | 85 | <sub>Israel</sub> |
+| 193 | [Omer BenAmram](https://github.com/omerbenamram) <sub>&#64;omerbenamram</sub> | **126** | 85 | <sub>Israel</sub> |
+| 194 | [Daniel Sternlicht](https://github.com/dsternlicht) <sub>&#64;dsternlicht</sub> | **126** | 42 | <sub>Israel</sub> |
+| 195 | [Tamir Dresher](https://github.com/tamirdresher) <sub>&#64;tamirdresher</sub> | **125** | 185 | <sub>Israel</sub> |
+| 196 | [Bar Hofesh](https://github.com/bararchy) <sub>&#64;bararchy</sub> | **125** | 85 | <sub>Israel</sub> |
 | 197 | [Avraham Raviv](https://github.com/AvrahamRaviv) <sub>&#64;AvrahamRaviv</sub> | **125** | 24 | <sub>Israel</sub> |
 | 198 | [Paul](https://github.com/tsarpaul) <sub>&#64;tsarpaul</sub> | **124** | 66 | <sub>Israel</sub> |
 | 199 | [Ran Tavory](https://github.com/rantav) <sub>&#64;rantav</sub> | **124** | 35 | <sub>Israel</sub> |
@@ -1687,7 +1687,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,483 attributed developers are tracked; the cutoff is 28 followers.
+- Organizations are excluded. 2,474 attributed developers are tracked; the cutoff is 28 followers.
 - **Location discovery:** term 0 of 150 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

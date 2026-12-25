@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 760</sub></a> |
+| <a href="../malta.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/malta.md">🔥<br><sub>Contributors</sub><br><sub>🟡 764</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -754,12 +754,12 @@
 | 120 | [Tailor VJ](https://github.com/tailorvj) <sub>&#64;tailorvj</sub> | **26** | 47 | <sub>Valletta, Malta</sub> |
 | 121 | [Dan](https://github.com/danielefavi) <sub>&#64;danielefavi</sub> | **26** | 40 | <sub>Malta</sub> |
 | 122 | [Kashif Sohail](https://github.com/kashif-se) <sub>&#64;kashif-se</sub> | **26** | 34 | <sub>Malta</sub> |
-| 123 | [articfox62--](https://github.com/articfox62) <sub>&#64;articfox62</sub> | **26** | 2 | <sub>Malta</sub> |
-| 124 | [spyesx](https://github.com/spyesx) <sub>&#64;spyesx</sub> | **25** | 38 | <sub>Malta</sub> |
-| 125 | [orpheusohms](https://github.com/opheus2) <sub>&#64;opheus2</sub> | **25** | 26 | <sub>Zebbug, Malta</sub> |
-| 126 | [Samuel Menigat](https://github.com/SMenigat) <sub>&#64;SMenigat</sub> | **25** | 22 | <sub>Malta</sub> |
-| 127 | [Clayton Lautier](https://github.com/claylaut) <sub>&#64;claylaut</sub> | **25** | 19 | <sub>Malta</sub> |
-| 128 | [Digitelektro](https://github.com/Digitelektro) <sub>&#64;Digitelektro</sub> | **25** | 16 | <sub>Malta</sub> |
+| 123 | [Digitelektro](https://github.com/Digitelektro) <sub>&#64;Digitelektro</sub> | **26** | 16 | <sub>Malta</sub> |
+| 124 | [articfox62--](https://github.com/articfox62) <sub>&#64;articfox62</sub> | **26** | 2 | <sub>Malta</sub> |
+| 125 | [spyesx](https://github.com/spyesx) <sub>&#64;spyesx</sub> | **25** | 38 | <sub>Malta</sub> |
+| 126 | [orpheusohms](https://github.com/opheus2) <sub>&#64;opheus2</sub> | **25** | 26 | <sub>Zebbug, Malta</sub> |
+| 127 | [Samuel Menigat](https://github.com/SMenigat) <sub>&#64;SMenigat</sub> | **25** | 22 | <sub>Malta</sub> |
+| 128 | [Clayton Lautier](https://github.com/claylaut) <sub>&#64;claylaut</sub> | **25** | 19 | <sub>Malta</sub> |
 | 129 | [Sil van Diepen](https://github.com/silvandiepen) <sub>&#64;silvandiepen</sub> | **24** | 317 | <sub>Malta</sub> |
 | 130 | [Alexandr Kozhevnikov](https://github.com/onmotion) <sub>&#64;onmotion</sub> | **24** | 71 | <sub>Malta</sub> |
 | 131 | [Luyane Luiz](https://github.com/luyaneluiz) <sub>&#64;luyaneluiz</sub> | **24** | 29 | <sub>Malta</sub> |
@@ -1684,7 +1684,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,739 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,730 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

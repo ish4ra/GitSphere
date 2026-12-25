@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Western Africa</sub>
 
-| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 835</sub></a> |
+| <a href="../togo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/togo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 838</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1116,11 +1116,11 @@
 | 474 | [Tedi KAKATSI](https://github.com/byteboy14) <sub>&#64;byteboy14</sub> | **2** | 18 | <sub>Togo</sub> |
 | 475 | [Kas-set](https://github.com/Kas-set) <sub>&#64;Kas-set</sub> | **2** | 18 | <sub>Lomé</sub> |
 | 476 | [Nazifou Maza-Esso KPELAFIA](https://github.com/kpelafia28) <sub>&#64;kpelafia28</sub> | **2** | 17 | <sub>lomé, Togo</sub> |
-| 477 | [TCHAKPONOU Koudagbé Bradiouf](https://github.com/bradlab) <sub>&#64;bradlab</sub> | **2** | 16 | <sub>Lomé-Togo</sub> |
-| 478 | [Aaron KETEVI](https://github.com/brave-aaron) <sub>&#64;brave-aaron</sub> | **2** | 16 | <sub>Lomé</sub> |
-| 479 | [Josh.github.io](https://github.com/CodeByJosh-X) <sub>&#64;CodeByJosh-X</sub> | **2** | 16 | <sub>Togo</sub> |
-| 480 | [Emmanuel TCHEDIE](https://github.com/Emmanuel24-dot) <sub>&#64;Emmanuel24-dot</sub> | **2** | 16 | <sub>Lomé, Togo</sub> |
-| 481 | [AGBOFIN AHLONKO MOISE PARFAIT](https://github.com/AGBOFIN) <sub>&#64;AGBOFIN</sub> | **2** | 15 | <sub>Lomé-Togo</sub> |
+| 477 | [AGBOFIN AHLONKO MOISE PARFAIT](https://github.com/AGBOFIN) <sub>&#64;AGBOFIN</sub> | **2** | 16 | <sub>Lomé-Togo</sub> |
+| 478 | [TCHAKPONOU Koudagbé Bradiouf](https://github.com/bradlab) <sub>&#64;bradlab</sub> | **2** | 16 | <sub>Lomé-Togo</sub> |
+| 479 | [Aaron KETEVI](https://github.com/brave-aaron) <sub>&#64;brave-aaron</sub> | **2** | 16 | <sub>Lomé</sub> |
+| 480 | [Josh.github.io](https://github.com/CodeByJosh-X) <sub>&#64;CodeByJosh-X</sub> | **2** | 16 | <sub>Togo</sub> |
+| 481 | [Emmanuel TCHEDIE](https://github.com/Emmanuel24-dot) <sub>&#64;Emmanuel24-dot</sub> | **2** | 16 | <sub>Lomé, Togo</sub> |
 | 482 | [JEREMIE KOKOU AGBODJI](https://github.com/JeremieGs) <sub>&#64;JeremieGs</sub> | **2** | 15 | <sub>Lomé , TOGO</sub> |
 | 483 | [Nyuiwola](https://github.com/JosueKodeur) <sub>&#64;JosueKodeur</sub> | **2** | 15 | <sub>Togo</sub> |
 | 484 | [Achile Douti](https://github.com/Prechile) <sub>&#64;Prechile</sub> | **2** | 15 | <sub>Togo</sub> |

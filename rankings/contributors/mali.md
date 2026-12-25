@@ -954,11 +954,11 @@
 | 118 | [Sekou Ouologuem](https://github.com/Sekououolo) <sub>&#64;Sekououolo</sub> | **33** | 28 | 0 | 0 | 0 |
 | 119 | [Stonedev](https://github.com/adouflaws) <sub>&#64;adouflaws</sub> | **33** | 27 | 0 | 0 | 0 |
 | 120 | [Madani Wagué](https://github.com/Nidawa1789) <sub>&#64;Nidawa1789</sub> | **32** | 31 | 0 | 0 | 0 |
-| 121 | [Aboubacar BANE](https://github.com/aboubacarbane) <sub>&#64;aboubacarbane</sub> | **32** | 26 | 3 | 0 | 0 |
-| 122 | [LexS](https://github.com/droxo-d) <sub>&#64;droxo-d</sub> | **32** | 26 | 0 | 0 | 0 |
-| 123 | [Bourama DEMBELE](https://github.com/Bourama250) <sub>&#64;Bourama250</sub> | **32** | 23 | 6 | 0 | 0 |
-| 124 | [Mohamed Diop](https://github.com/mohdiop) <sub>&#64;mohdiop</sub> | **31** | 29 | 0 | 0 | 0 |
-| 125 | [Mariam Kayantao](https://github.com/IvinoDev) <sub>&#64;IvinoDev</sub> | **31** | 25 | 0 | 0 | 0 |
+| 121 | [LexS](https://github.com/droxo-d) <sub>&#64;droxo-d</sub> | **32** | 26 | 0 | 0 | 0 |
+| 122 | [Bourama DEMBELE](https://github.com/Bourama250) <sub>&#64;Bourama250</sub> | **32** | 23 | 6 | 0 | 0 |
+| 123 | [Mohamed Diop](https://github.com/mohdiop) <sub>&#64;mohdiop</sub> | **31** | 29 | 0 | 0 | 0 |
+| 124 | [Mariam Kayantao](https://github.com/IvinoDev) <sub>&#64;IvinoDev</sub> | **31** | 25 | 0 | 0 | 0 |
+| 125 | [Aboubacar BANE](https://github.com/aboubacarbane) <sub>&#64;aboubacarbane</sub> | **30** | 25 | 2 | 0 | 0 |
 | 126 | [Abdrahamane Sarambounou](https://github.com/AbduRahmanS) <sub>&#64;AbduRahmanS</sub> | **29** | 17 | 4 | 0 | 4 |
 | 127 | [Sekou SIDIBE](https://github.com/SuperSheykh) <sub>&#64;SuperSheykh</sub> | **27** | 25 | 0 | 0 | 0 |
 | 128 | [Klaus-Rüdiger von und zu Dosendrück](https://github.com/Dazzog) <sub>&#64;Dazzog</sub> | **26** | 25 | 0 | 0 | 0 |

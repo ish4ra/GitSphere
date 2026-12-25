@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 983</sub></a> |
+| <a href="../azerbaijan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/azerbaijan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1408,7 +1408,7 @@
 | --: | :-- | --: | --: | :-- |
 | 751 | [Elnur Akhundov](https://github.com/elnurxf) <sub>&#64;elnurxf</sub> | **18** | 26 | <sub>Baku, Azerbaijan</sub> |
 | 752 | [Efkan Isazade](https://github.com/efops) <sub>&#64;efops</sub> | **18** | 24 | <sub>Baku, Azerbaijan</sub> |
-| 753 | [Famil Gulmammadov](https://github.com/FamilFG) <sub>&#64;FamilFG</sub> | **18** | 23 | <sub>Baku, Azerbaijan</sub> |
+| 753 | [Famil Gulmammadov](https://github.com/FamilFG) <sub>&#64;FamilFG</sub> | **18** | 24 | <sub>Baku, Azerbaijan</sub> |
 | 754 | [Amin Baghiyev](https://github.com/AminBaghiyev) <sub>&#64;AminBaghiyev</sub> | **18** | 22 | <sub>Azerbaijan</sub> |
 | 755 | [Aghasalim Agharahimov](https://github.com/aagharahimov) <sub>&#64;aagharahimov</sub> | **18** | 21 | <sub>Baku, Azerbaijan</sub> |
 | 756 | [Ziya Ibrahimli](https://github.com/azerturk) <sub>&#64;azerturk</sub> | **18** | 20 | <sub>Baku / Azerbaijan</sub> |
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,017 attributed developers are tracked; the cutoff is 13 followers.
+- Organizations are excluded. 2,008 attributed developers are tracked; the cutoff is 13 followers.
 - **Location discovery:** term 66 of 185 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"PN","name":"Pitcairn Islands","slug":"pitcairn-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":16,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":15,"terms":18,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":16,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":18,"terms":18,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDOBywFBw","login":"ghost0x02","name":"enesxsec","url":"https://github.com/ghost0x02","avatarUrl":"https://avatars.githubusercontent.com/u/120325383?s=80&v=4","followers":7,"publicRepos":7,"location":"pitcairn","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":2,"id":"MDQ6VXNlcjI1NTE5MDI1","login":"MargareteJenkins","name":"Estelle Schmitt","url":"https://github.com/MargareteJenkins","avatarUrl":"https://avatars.githubusercontent.com/u/25519025?s=80&v=4","followers":5,"publicRepos":9,"location":"East Rigobertoport, Pitcairn Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
@@ -24,8 +24,8 @@
   {"rank":15,"id":"U_kgDOB5yXuA","login":"REALLYCrimson","name":"Really, and I mean REALLY Crimson.","url":"https://github.com/REALLYCrimson","avatarUrl":"https://avatars.githubusercontent.com/u/127702968?s=80&v=4","followers":0,"publicRepos":0,"location":"Adamstown, Pitcairn Island","attribution":{"confidence":"high","evidence":"explicit-country-with-place"},"verifiedOn":"2026-12-24"},
   {"rank":16,"id":"U_kgDOD6flig","login":"unluckycarrot9735","name":null,"url":"https://github.com/unluckycarrot9735","avatarUrl":"https://avatars.githubusercontent.com/u/262661514?s=80&v=4","followers":0,"publicRepos":0,"location":"Pitcairn Islands","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"}
 ],
-"contentHash": "0ee36237b172d55a",
-"updatedAt": "2026-12-25T11:03:44.649Z",
+"contentHash": "e553f4df25728b14",
+"updatedAt": "2026-12-25T11:39:54.283Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-25T11:03:44.649Z"
+"generatedAt": "2026-12-25T11:39:54.283Z"
 }

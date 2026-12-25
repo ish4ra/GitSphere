@@ -193,7 +193,7 @@
 <tr>
 <td align="right">25</td>
 <td><a href="https://github.com/slavaGanzin"><img src="https://avatars.githubusercontent.com/u/1011721?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/slavaGanzin"><b>Slava</b></a><br><sub>&#64;slavaGanzin</sub></td>
-<td align="right"><b>3,432</b></td>
+<td align="right"><b>3,431</b></td>
 <td align="right">107</td>
 <td><sub>Nice, France</sub></td>
 </tr>
@@ -396,7 +396,7 @@
 <tr>
 <td align="right">54</td>
 <td><a href="https://github.com/angristan"><img src="https://avatars.githubusercontent.com/u/11699655?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/angristan"><b>Stanislas</b></a><br><sub>&#64;angristan</sub></td>
-<td align="right"><b>2,289</b></td>
+<td align="right"><b>2,290</b></td>
 <td align="right">296</td>
 <td><sub>Paris</sub></td>
 </tr>
@@ -985,7 +985,7 @@
 | 343 | [naga](https://github.com/NaGaa95) <sub>&#64;NaGaa95</sub> | **536** | 74 | <sub>France</sub> |
 | 344 | [Alexandre Ruban](https://github.com/alexandreruban) <sub>&#64;alexandreruban</sub> | **536** | 44 | <sub>Lyon, France</sub> |
 | 345 | [François Voron](https://github.com/frankie567) <sub>&#64;frankie567</sub> | **532** | 85 | <sub>Lyon, France</sub> |
-| 346 | [Cedric Guillemet](https://github.com/CedricGuillemet) <sub>&#64;CedricGuillemet</sub> | **529** | 97 | <sub>France</sub> |
+| 346 | [Cedric Guillemet](https://github.com/CedricGuillemet) <sub>&#64;CedricGuillemet</sub> | **528** | 97 | <sub>France</sub> |
 | 347 | [Ben Younes](https://github.com/ousamabenyounes) <sub>&#64;ousamabenyounes</sub> | **522** | 206 | <sub>France / Paris</sub> |
 | 348 | [Antoine Bluchet](https://github.com/soyuka) <sub>&#64;soyuka</sub> | **520** | 443 | <sub>Nantes, France</sub> |
 | 349 | [Ruben Fiszel](https://github.com/rubenfiszel) <sub>&#64;rubenfiszel</sub> | **517** | 59 | <sub>Paris, France</sub> |
@@ -999,7 +999,7 @@
 | 357 | [Thomas](https://github.com/ajnart) <sub>&#64;ajnart</sub> | **506** | 67 | <sub>Paris, France</sub> |
 | 358 | [Jo](https://github.com/JCluzet) <sub>&#64;JCluzet</sub> | **505** | 43 | <sub>Paris</sub> |
 | 359 | [Nicolas De loof](https://github.com/ndeloof) <sub>&#64;ndeloof</sub> | **504** | 125 | <sub>Rennes, France</sub> |
-| 360 | [Matthieu Riegler](https://github.com/JeanMeche) <sub>&#64;JeanMeche</sub> | **503** | 97 | <sub>Grenoble - France</sub> |
+| 360 | [Matthieu Riegler](https://github.com/JeanMeche) <sub>&#64;JeanMeche</sub> | **504** | 97 | <sub>Grenoble - France</sub> |
 | 361 | [Marco M](https://github.com/marcomiduri) <sub>&#64;marcomiduri</sub> | **503** | 14 | <sub>Paris, FR</sub> |
 | 362 | [Julien Ponge](https://github.com/jponge) <sub>&#64;jponge</sub> | **502** | 167 | <sub>Lyon, France</sub> |
 | 363 | [domlysz](https://github.com/domlysz) <sub>&#64;domlysz</sub> | **501** | 10 | <sub>France</sub> |

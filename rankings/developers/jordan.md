@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 740</sub></a> |
+| <a href="../jordan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 745</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -831,7 +831,7 @@
 | 197 | [Leen hazaimeh](https://github.com/Leenhazaimeh) <sub>&#64;Leenhazaimeh</sub> | **38** | 107 | <sub>IRBID - JORDAN</sub> |
 | 198 | [Khaled Al-Selwady](https://github.com/khaled-alselwady) <sub>&#64;khaled-alselwady</sub> | **38** | 58 | <sub>Jordan</sub> |
 | 199 | [Mamod Mehyar](https://github.com/mamod) <sub>&#64;mamod</sub> | **38** | 56 | <sub>Amman, Jordan</sub> |
-| 200 | [Alameen Sabbah](https://github.com/ZeroNeroIV) <sub>&#64;ZeroNeroIV</sub> | **38** | 51 | <sub>Jordan</sub> |
+| 200 | [Alameen Sabbah](https://github.com/ZeroNeroIV) <sub>&#64;ZeroNeroIV</sub> | **38** | 52 | <sub>Jordan</sub> |
 | 201 | [Yazan Dabain](https://github.com/yazd) <sub>&#64;yazd</sub> | **38** | 39 | <sub>Amman, Jordan</sub> |
 | 202 | [Ahmad Abu Yahia 🇵🇸](https://github.com/software-ace) <sub>&#64;software-ace</sub> | **38** | 34 | <sub>Amman, Jordan</sub> |
 | 203 | [Sally Ammous](https://github.com/sallytareq) <sub>&#64;sallytareq</sub> | **38** | 12 | <sub>Amman, Jordan</sub> |
@@ -959,7 +959,7 @@
 | 317 | [Rami Nedal Aljaber](https://github.com/MrMoriarty04) <sub>&#64;MrMoriarty04</sub> | **27** | 5 | <sub>Amman / Jordan</sub> |
 | 318 | [Aseel Yassin](https://github.com/Aseel27Yassin) <sub>&#64;Aseel27Yassin</sub> | **27** | 2 | <sub>Amman,Jordan</sub> |
 | 319 | [Bashar Shami](https://github.com/basharbme) <sub>&#64;basharbme</sub> | **26** | 957 | <sub>Jordan/AMMAN</sub> |
-| 320 | [Eng Tasnim Ali](https://github.com/engTasneemmaq) <sub>&#64;engTasneemmaq</sub> | **26** | 72 | <sub>amman</sub> |
+| 320 | [Eng Tasnim Ali](https://github.com/engTasneemmaq) <sub>&#64;engTasneemmaq</sub> | **26** | 73 | <sub>amman</sub> |
 | 321 | [Tariq Ibrahim](https://github.com/TariqAi) <sub>&#64;TariqAi</sub> | **26** | 72 | <sub>Amman, Jordan</sub> |
 | 322 | [Anas AbuGhalieh](https://github.com/AnasAGc) <sub>&#64;AnasAGc</sub> | **26** | 69 | <sub>Amma, Jordan</sub> |
 | 323 | [Mohammad Alfayoume](https://github.com/mohammadalfayoume) <sub>&#64;mohammadalfayoume</sub> | **26** | 61 | <sub>Amman</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,158 attributed developers are tracked; the cutoff is 9 followers.
+- Organizations are excluded. 2,149 attributed developers are tracked; the cutoff is 9 followers.
 - **Location discovery:** term 14 of 106 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

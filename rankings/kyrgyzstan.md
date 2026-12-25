@@ -6,14 +6,14 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 759</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kyrgyzstan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;16&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KG.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Repositories</sub>&nbsp;<b>100</b> &nbsp;·&nbsp; <sub>Total&nbsp;stars</sub>&nbsp;★&nbsp;9.4k &nbsp;·&nbsp; <sub>Top&nbsp;language</sub>&nbsp;Python &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;17&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../data/KG.json">JSON</a>
 
 </div>
 
@@ -269,17 +269,17 @@
 </tr>
 <tr>
 <td align="right">36</td>
-<td><img src="https://github.com/xbaysal11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xbaysal11/phish-js"><b>xbaysal11/phish-js</b></a><br><sub>:tropical&#95;fish: Phish JS - Universal phishing script with Telegram bot notification</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">21</td>
-<td>JavaScript</td>
-</tr>
-<tr>
-<td align="right">37</td>
 <td><img src="https://github.com/bashu.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/bashu/django-airports"><b>bashu/django-airports</b></a><br><sub>✈️ It&#39;s like django-cities, but django-airports</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">14</td>
 <td>Python</td>
+</tr>
+<tr>
+<td align="right">37</td>
+<td><img src="https://github.com/xbaysal11.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/xbaysal11/phish-js"><b>xbaysal11/phish-js</b></a><br><sub>:tropical&#95;fish: Phish JS - Universal phishing script with Telegram bot notification</sub></td>
+<td align="right"><b>59</b></td>
+<td align="right">21</td>
+<td>JavaScript</td>
 </tr>
 <tr>
 <td align="right">38</td>
@@ -734,7 +734,7 @@
 | :-- | --: | :-- | --: | :-- |
 | Python | 31 | ████████ | 3.0k | #3 <a href="https://github.com/dontsovcmc/waterius">dontsovcmc/waterius</a> |
 | No language detected | 13 | ███▍ | 351 | #39 <a href="https://github.com/auca/com.122-119">auca/com.122-119</a> |
-| JavaScript | 9 | ██▍ | 606 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
+| JavaScript | 9 | ██▍ | 605 | #12 <a href="https://github.com/CyberLight/caninclude">CyberLight/caninclude</a> |
 | PHP | 6 | █▌ | 479 | #6 <a href="https://github.com/intelliants/subrion">intelliants/subrion</a> |
 | Dart | 5 | █▎ | 166 | #33 <a href="https://github.com/delletenebre/Yamus">delletenebre/Yamus</a> |
 | Pascal | 4 | █ | 368 | #16 <a href="https://github.com/AlexanderBagel/ProcessMemoryMap">AlexanderBagel/ProcessMemoryMap</a> |

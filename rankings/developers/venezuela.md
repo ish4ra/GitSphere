@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 956</sub></a> |
+| <a href="../venezuela.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/venezuela.md">🔥<br><sub>Contributors</sub><br><sub>🟡 962</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -849,19 +849,19 @@
 | 215 | [Jose Lopez](https://github.com/jose803196) <sub>&#64;jose803196</sub> | **37** | 9 | <sub>Caracas, Venezuela</sub> |
 | 216 | [Gabriel Hernandez](https://github.com/YV3399) <sub>&#64;YV3399</sub> | **37** | 6 | <sub>Venezuela</sub> |
 | 217 | [Brayan Esteves](https://github.com/brayanesteves) <sub>&#64;brayanesteves</sub> | **36** | 205 | <sub>Venezuela</sub> |
-| 218 | [Jawuil Pineda](https://github.com/Jawuilp) <sub>&#64;Jawuilp</sub> | **36** | 59 | <sub>Venezuela</sub> |
-| 219 | [Jesus Navas](https://github.com/JSNavas) <sub>&#64;JSNavas</sub> | **36** | 38 | <sub>Venezuela, Falcon</sub> |
-| 220 | [JustCarluX](https://github.com/justcarlux) <sub>&#64;justcarlux</sub> | **36** | 37 | <sub>Venezuela</sub> |
-| 221 | [Gregory Muñoz](https://github.com/mvgregoryj) <sub>&#64;mvgregoryj</sub> | **36** | 17 | <sub>Caracas, Venezuela</sub> |
-| 222 | [Edwin Betancourt](https://github.com/EdwinBetanc0urt) <sub>&#64;EdwinBetanc0urt</sub> | **35** | 84 | <sub>Venezuela</sub> |
-| 223 | [Danzt](https://github.com/danzt) <sub>&#64;danzt</sub> | **35** | 73 | <sub>venezuela</sub> |
-| 224 | [Eduardo](https://github.com/MrRedu) <sub>&#64;MrRedu</sub> | **35** | 30 | <sub>Maracay, Aragua - Venezuela</sub> |
-| 225 | [JosbaneyPereira](https://github.com/Josbaney) <sub>&#64;Josbaney</sub> | **35** | 26 | <sub>VENEZUELA</sub> |
-| 226 | [Katherine Hernandez](https://github.com/kathyhernndez) <sub>&#64;kathyhernndez</sub> | **35** | 13 | <sub>Venezuela</sub> |
-| 227 | [Héctor Cabrera](https://github.com/cabrerahector) <sub>&#64;cabrerahector</sub> | **35** | 6 | <sub>Caracas, Venezuela</sub> |
-| 228 | [Exabyte](https://github.com/ExaByt3s) <sub>&#64;ExaByt3s</sub> | **34** | 358 | <sub>Caracas/venezuela</sub> |
-| 229 | [Pastor Soto](https://github.com/sotoblanco) <sub>&#64;sotoblanco</sub> | **34** | 137 | <sub>Venezuela</sub> |
-| 230 | [Hendrid Gonzalez](https://github.com/hendridg) <sub>&#64;hendridg</sub> | **34** | 71 | <sub>Venezuela</sub> |
+| 218 | [Jesus Navas](https://github.com/JSNavas) <sub>&#64;JSNavas</sub> | **36** | 38 | <sub>Venezuela, Falcon</sub> |
+| 219 | [JustCarluX](https://github.com/justcarlux) <sub>&#64;justcarlux</sub> | **36** | 37 | <sub>Venezuela</sub> |
+| 220 | [Gregory Muñoz](https://github.com/mvgregoryj) <sub>&#64;mvgregoryj</sub> | **36** | 17 | <sub>Caracas, Venezuela</sub> |
+| 221 | [Edwin Betancourt](https://github.com/EdwinBetanc0urt) <sub>&#64;EdwinBetanc0urt</sub> | **35** | 84 | <sub>Venezuela</sub> |
+| 222 | [Danzt](https://github.com/danzt) <sub>&#64;danzt</sub> | **35** | 73 | <sub>venezuela</sub> |
+| 223 | [Eduardo](https://github.com/MrRedu) <sub>&#64;MrRedu</sub> | **35** | 30 | <sub>Maracay, Aragua - Venezuela</sub> |
+| 224 | [JosbaneyPereira](https://github.com/Josbaney) <sub>&#64;Josbaney</sub> | **35** | 26 | <sub>VENEZUELA</sub> |
+| 225 | [Katherine Hernandez](https://github.com/kathyhernndez) <sub>&#64;kathyhernndez</sub> | **35** | 13 | <sub>Venezuela</sub> |
+| 226 | [Héctor Cabrera](https://github.com/cabrerahector) <sub>&#64;cabrerahector</sub> | **35** | 6 | <sub>Caracas, Venezuela</sub> |
+| 227 | [Exabyte](https://github.com/ExaByt3s) <sub>&#64;ExaByt3s</sub> | **34** | 358 | <sub>Caracas/venezuela</sub> |
+| 228 | [Pastor Soto](https://github.com/sotoblanco) <sub>&#64;sotoblanco</sub> | **34** | 137 | <sub>Venezuela</sub> |
+| 229 | [Hendrid Gonzalez](https://github.com/hendridg) <sub>&#64;hendridg</sub> | **34** | 71 | <sub>Venezuela</sub> |
+| 230 | [Jawuil Pineda](https://github.com/Jawuilp) <sub>&#64;Jawuilp</sub> | **34** | 59 | <sub>Venezuela</sub> |
 | 231 | [Ronald Suez](https://github.com/ronsuez) <sub>&#64;ronsuez</sub> | **34** | 55 | <sub>Puerto Ordaz , Venezuela</sub> |
 | 232 | [Emmanuel Villegas](https://github.com/rawr-code) <sub>&#64;rawr-code</sub> | **34** | 47 | <sub>Venezuela</sub> |
 | 233 | [Dixon Martinez](https://github.com/dixonmartinez) <sub>&#64;dixonmartinez</sub> | **34** | 40 | <sub>Venezuela</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,480 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 0 of 127 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

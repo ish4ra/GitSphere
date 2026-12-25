@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 964</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 969</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -764,20 +764,20 @@
 | 130 | [ELIEZER MUNUNGA](https://github.com/Eliezermga) <sub>&#64;Eliezermga</sub> | **22** | 8 | <sub>Lubumbashi</sub> |
 | 131 | [Abel M.](https://github.com/Therighteous2) <sub>&#64;Therighteous2</sub> | **22** | 4 | <sub>Mbujimayi, DRC</sub> |
 | 132 | [fomadev-bot](https://github.com/fomadev-bot) <sub>&#64;fomadev-bot</sub> | **22** | 1 | <sub>Kinshasa, DRC</sub> |
-| 133 | [Kastin Kasende](https://github.com/uitscu) <sub>&#64;uitscu</sub> | **21** | 120 | <sub>Kinshasa</sub> |
-| 134 | [Siméon zilu](https://github.com/ExcaliburSims) <sub>&#64;ExcaliburSims</sub> | **21** | 96 | <sub>Kinshasa, CD</sub> |
-| 135 | [Aaron-KASONGO](https://github.com/Aaron-KASONGO) <sub>&#64;Aaron-KASONGO</sub> | **21** | 66 | <sub>Lubumbashi</sub> |
-| 136 | [Rooney Kalumba](https://github.com/rooneyi) <sub>&#64;rooneyi</sub> | **21** | 45 | <sub>RDC, Lubumbashi</sub> |
-| 137 | [Kevin Tshimanga Ngoy Kalolo](https://github.com/ktngoykalolo) <sub>&#64;ktngoykalolo</sub> | **21** | 33 | <sub>Kinshasa , DRC</sub> |
-| 138 | [Simon Mwepu](https://github.com/Shidory) <sub>&#64;Shidory</sub> | **21** | 33 | <sub>Lubumbashi</sub> |
-| 139 | [MogoloMG08](https://github.com/michaelmogolo) <sub>&#64;michaelmogolo</sub> | **21** | 25 | <sub>Kinshasa &#124;Drc</sub> |
-| 140 | [Louis Musole](https://github.com/LouisMusole) <sub>&#64;LouisMusole</sub> | **21** | 20 | <sub>DRC</sub> |
-| 141 | [Thibaut Tbc Bujiriri](https://github.com/thibaut-tbc-bujiriri) <sub>&#64;thibaut-tbc-bujiriri</sub> | **21** | 19 | <sub>goma , rd congo</sub> |
-| 142 | [Ebamba Kambwa Gédéon](https://github.com/gedeon-E) <sub>&#64;gedeon-E</sub> | **21** | 18 | <sub>République Démocratique du Cong…</sub> |
-| 143 | [AndrixNg1](https://github.com/AndrixNg1) <sub>&#64;AndrixNg1</sub> | **21** | 17 | <sub>DR Congo, Lubumbashi</sub> |
-| 144 | [TSHIOKUFILA MAKASHIENY Shekinah](https://github.com/ShekMak) <sub>&#64;ShekMak</sub> | **21** | 17 | <sub>Lubumbashi</sub> |
-| 145 | [o.kanangila](https://github.com/Os-humble-man) <sub>&#64;Os-humble-man</sub> | **21** | 6 | <sub>lubumbashi DRC</sub> |
-| 146 | [Bruce Mbayo](https://github.com/mbayopanda) <sub>&#64;mbayopanda</sub> | **20** | 198 | <sub>Kinshasa, DR Congo</sub> |
+| 133 | [Siméon zilu](https://github.com/ExcaliburSims) <sub>&#64;ExcaliburSims</sub> | **21** | 96 | <sub>Kinshasa, CD</sub> |
+| 134 | [Aaron-KASONGO](https://github.com/Aaron-KASONGO) <sub>&#64;Aaron-KASONGO</sub> | **21** | 66 | <sub>Lubumbashi</sub> |
+| 135 | [Rooney Kalumba](https://github.com/rooneyi) <sub>&#64;rooneyi</sub> | **21** | 45 | <sub>RDC, Lubumbashi</sub> |
+| 136 | [Kevin Tshimanga Ngoy Kalolo](https://github.com/ktngoykalolo) <sub>&#64;ktngoykalolo</sub> | **21** | 33 | <sub>Kinshasa , DRC</sub> |
+| 137 | [Simon Mwepu](https://github.com/Shidory) <sub>&#64;Shidory</sub> | **21** | 33 | <sub>Lubumbashi</sub> |
+| 138 | [MogoloMG08](https://github.com/michaelmogolo) <sub>&#64;michaelmogolo</sub> | **21** | 25 | <sub>Kinshasa &#124;Drc</sub> |
+| 139 | [Louis Musole](https://github.com/LouisMusole) <sub>&#64;LouisMusole</sub> | **21** | 20 | <sub>DRC</sub> |
+| 140 | [Thibaut Tbc Bujiriri](https://github.com/thibaut-tbc-bujiriri) <sub>&#64;thibaut-tbc-bujiriri</sub> | **21** | 19 | <sub>goma , rd congo</sub> |
+| 141 | [Ebamba Kambwa Gédéon](https://github.com/gedeon-E) <sub>&#64;gedeon-E</sub> | **21** | 18 | <sub>République Démocratique du Cong…</sub> |
+| 142 | [AndrixNg1](https://github.com/AndrixNg1) <sub>&#64;AndrixNg1</sub> | **21** | 17 | <sub>DR Congo, Lubumbashi</sub> |
+| 143 | [TSHIOKUFILA MAKASHIENY Shekinah](https://github.com/ShekMak) <sub>&#64;ShekMak</sub> | **21** | 17 | <sub>Lubumbashi</sub> |
+| 144 | [o.kanangila](https://github.com/Os-humble-man) <sub>&#64;Os-humble-man</sub> | **21** | 6 | <sub>lubumbashi DRC</sub> |
+| 145 | [Bruce Mbayo](https://github.com/mbayopanda) <sub>&#64;mbayopanda</sub> | **20** | 198 | <sub>Kinshasa, DR Congo</sub> |
+| 146 | [Kastin Kasende](https://github.com/uitscu) <sub>&#64;uitscu</sub> | **20** | 120 | <sub>Kinshasa</sub> |
 | 147 | [Jean luc kawel](https://github.com/jeanluckawel) <sub>&#64;jeanluckawel</sub> | **20** | 101 | <sub>Lubumbashi</sub> |
 | 148 | [Johnny Andedi](https://github.com/nazaawa) <sub>&#64;nazaawa</sub> | **20** | 55 | <sub>kinshasa</sub> |
 | 149 | [Marcel Senga](https://github.com/sengawasenga) <sub>&#64;sengawasenga</sub> | **20** | 49 | <sub>Kinshasa</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,937 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,930 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 101 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

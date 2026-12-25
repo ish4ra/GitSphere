@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 928</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -192,17 +192,17 @@
 </tr>
 <tr>
 <td align="right">25</td>
-<td><a href="https://github.com/juancarlosmiranda"><img src="https://avatars.githubusercontent.com/u/43625026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juancarlosmiranda"><b>Juan Carlos Miranda</b></a><br><sub>&#64;juancarlosmiranda</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">24</td>
-<td><sub>Encarnación - Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">26</td>
 <td><a href="https://github.com/ramirezsebas"><img src="https://avatars.githubusercontent.com/u/61977214?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ramirezsebas"><b>Matias Sebastian Ramirez Brizuela</b></a><br><sub>&#64;ramirezsebas</sub></td>
 <td align="right"><b>126</b></td>
 <td align="right">58</td>
 <td><sub>Fernando de la Mora, Central, Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">26</td>
+<td><a href="https://github.com/juancarlosmiranda"><img src="https://avatars.githubusercontent.com/u/43625026?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/juancarlosmiranda"><b>Juan Carlos Miranda</b></a><br><sub>&#64;juancarlosmiranda</sub></td>
+<td align="right"><b>126</b></td>
+<td align="right">24</td>
+<td><sub>Encarnación - Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">27</td>
@@ -1674,12 +1674,12 @@
 | Cosmos | 11 | ▋ | #2 <a href="https://github.com/PavelDoGreat">&#64;PavelDoGreat</a> |
 | Luque | 11 | ▋ | #151 <a href="https://github.com/MatiasLGonzalez">&#64;MatiasLGonzalez</a> |
 | Asuncion - Paraguay | 10 | ▌ | #101 <a href="https://github.com/PyCeciliaReyes">&#64;PyCeciliaReyes</a> |
-| Encarnación - Paraguay | 9 | ▌ | #25 <a href="https://github.com/juancarlosmiranda">&#64;juancarlosmiranda</a> |
+| Encarnación - Paraguay | 9 | ▌ | #26 <a href="https://github.com/juancarlosmiranda">&#64;juancarlosmiranda</a> |
 | Ciudad del Este - Paraguay | 9 | ▌ | #60 <a href="https://github.com/rorogarcete">&#64;rorogarcete</a> |
 | Asunción-Paraguay | 8 | ▍ | #36 <a href="https://github.com/deniswou">&#64;deniswou</a> |
 | San Lorenzo | 8 | ▍ | #148 <a href="https://github.com/Eldonratzlaff">&#64;Eldonratzlaff</a> |
 | Coronel Oviedo | 6 | ▍ | #492 <a href="https://github.com/rociomtz9">&#64;rociomtz9</a> |
-| Fernando de la Mora | 5 | ▎ | #26 <a href="https://github.com/ramirezsebas">&#64;ramirezsebas</a> |
+| Fernando de la Mora | 5 | ▎ | #25 <a href="https://github.com/ramirezsebas">&#64;ramirezsebas</a> |
 | Encarnacion | 5 | ▎ | #40 <a href="https://github.com/rickymaciel">&#64;rickymaciel</a> |
 
 <sub>Grouped by the first part of the free-text profile location; spellings are not merged, so counts are indicative.</sub>
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 1,829 attributed developers are tracked; the cutoff is 5 followers.
-- **Location discovery:** term 89 of 113 in round 1.
+- **Location discovery:** term 92 of 113 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

@@ -74,7 +74,7 @@
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/octonet29"><img src="https://avatars.githubusercontent.com/u/58729614?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/octonet29"><b>Gulbahar</b></a><br><sub>&#64;octonet29</sub></td>
-<td align="right"><b>102</b></td>
+<td align="right"><b>101</b></td>
 <td align="right">6</td>
 <td><sub>Ashgabat, Turkmenistan</sub></td>
 </tr>

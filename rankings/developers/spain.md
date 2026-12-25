@@ -690,7 +690,7 @@
 <tr>
 <td align="right">96</td>
 <td><a href="https://github.com/edujbarrios"><img src="https://avatars.githubusercontent.com/u/52458555?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/edujbarrios"><b>Eduardo José Barrios García</b></a><br><sub>&#64;edujbarrios</sub></td>
-<td align="right"><b>926</b></td>
+<td align="right"><b>927</b></td>
 <td align="right">82</td>
 <td><sub>Tenerife, Canary Islands, Spain</sub></td>
 </tr>
@@ -788,8 +788,8 @@
 | 154 | [Mario Vilas](https://github.com/MarioVilas) <sub>&#64;MarioVilas</sub> | **611** | 40 | <sub>Barcelona, Spain</sub> |
 | 155 | [Sergio Padrino](https://github.com/sergiou87) <sub>&#64;sergiou87</sub> | **609** | 111 | <sub>Spain</sub> |
 | 156 | [Alejandra](https://github.com/alejsdev) <sub>&#64;alejsdev</sub> | **609** | 45 | <sub>Spain</sub> |
-| 157 | [Alejandro Oviedo](https://github.com/a0viedo) <sub>&#64;a0viedo</sub> | **605** | 284 | <sub>Barcelona, Spain</sub> |
-| 158 | [Sergio Paniego Blanco](https://github.com/sergiopaniego) <sub>&#64;sergiopaniego</sub> | **605** | 82 | <sub>Madrid</sub> |
+| 157 | [Sergio Paniego Blanco](https://github.com/sergiopaniego) <sub>&#64;sergiopaniego</sub> | **607** | 82 | <sub>Madrid</sub> |
+| 158 | [Alejandro Oviedo](https://github.com/a0viedo) <sub>&#64;a0viedo</sub> | **605** | 284 | <sub>Barcelona, Spain</sub> |
 | 159 | [Jorge Baumann](https://github.com/baumannzone) <sub>&#64;baumannzone</sub> | **601** | 154 | <sub>Spain - 404</sub> |
 | 160 | [Adrián Lomas](https://github.com/glomadrian) <sub>&#64;glomadrian</sub> | **600** | 23 | <sub>Barcelona, Spain</sub> |
 | 161 | [Fabrício Carraro](https://github.com/fabriciocarraro) <sub>&#64;fabriciocarraro</sub> | **598** | 61 | <sub>Barcelona, Spain</sub> |

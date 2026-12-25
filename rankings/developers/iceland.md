@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 872</sub></a> |
+| <a href="../iceland.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/iceland.md">🔥<br><sub>Contributors</sub><br><sub>🟡 876</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -848,12 +848,12 @@
 | 214 | [Matt Mueller](https://github.com/mattmueller) <sub>&#64;mattmueller</sub> | **47** | 24 | <sub>Amelia Island, FL</sub> |
 | 215 | [AShujiao](https://github.com/AShujiao) <sub>&#64;AShujiao</sub> | **47** | 20 | <sub>China Ice Fire Island</sub> |
 | 216 | [Marks Polakovs](https://github.com/markspolakovs) <sub>&#64;markspolakovs</sub> | **46** | 56 | <sub>Null Island</sub> |
-| 217 | [Alex Couper](https://github.com/alexcouper) <sub>&#64;alexcouper</sub> | **45** | 65 | <sub>Reykjavik, Iceland</sub> |
-| 218 | [Gumeo](https://github.com/gumeo) <sub>&#64;gumeo</sub> | **45** | 40 | <sub>Reykjavík Iceland</sub> |
-| 219 | [Madeleine](https://github.com/madeleine-patience) <sub>&#64;madeleine-patience</sub> | **45** | 27 | <sub>Vancouver Island</sub> |
-| 220 | [Racoon](https://github.com/veroxsity) <sub>&#64;veroxsity</sub> | **45** | 15 | <sub>The United Kingdom of Great Bri…</sub> |
-| 221 | [Paul G](https://github.com/disegnovitruviano) <sub>&#64;disegnovitruviano</sub> | **44** | 152 | <sub>yoshi&#39;s island</sub> |
-| 222 | [Skúli Arnlaugsson](https://github.com/arnlaugsson) <sub>&#64;arnlaugsson</sub> | **44** | 68 | <sub>Reykjavík, Iceland</sub> |
+| 217 | [Gumeo](https://github.com/gumeo) <sub>&#64;gumeo</sub> | **45** | 40 | <sub>Reykjavík Iceland</sub> |
+| 218 | [Madeleine](https://github.com/madeleine-patience) <sub>&#64;madeleine-patience</sub> | **45** | 27 | <sub>Vancouver Island</sub> |
+| 219 | [Racoon](https://github.com/veroxsity) <sub>&#64;veroxsity</sub> | **45** | 15 | <sub>The United Kingdom of Great Bri…</sub> |
+| 220 | [Paul G](https://github.com/disegnovitruviano) <sub>&#64;disegnovitruviano</sub> | **44** | 152 | <sub>yoshi&#39;s island</sub> |
+| 221 | [Skúli Arnlaugsson](https://github.com/arnlaugsson) <sub>&#64;arnlaugsson</sub> | **44** | 68 | <sub>Reykjavík, Iceland</sub> |
+| 222 | [Alex Couper](https://github.com/alexcouper) <sub>&#64;alexcouper</sub> | **44** | 65 | <sub>Reykjavik, Iceland</sub> |
 | 223 | [atagen](https://github.com/atagen) <sub>&#64;atagen</sub> | **44** | 46 | <sub>Bunker Island</sub> |
 | 224 | [Kasem Shibli](https://github.com/kasem545) <sub>&#64;kasem545</sub> | **44** | 44 | <sub>Null Island</sub> |
 | 225 | [Hlynur Óskar Guðmundsson](https://github.com/Glitch-is) <sub>&#64;Glitch-is</sub> | **44** | 29 | <sub>Iceland</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,331 attributed developers are tracked; the cutoff is 6 followers.
+- Organizations are excluded. 2,322 attributed developers are tracked; the cutoff is 6 followers.
 - **Location discovery:** term 7 of 107 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

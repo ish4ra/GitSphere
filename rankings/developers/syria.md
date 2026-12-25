@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 984</sub></a> |
+| <a href="../syria.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/syria.md">🔥<br><sub>Contributors</sub><br><sub>🟡 991</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1611,13 +1611,13 @@
 | 953 | [Salman Ali](https://github.com/salman-eng1) <sub>&#64;salman-eng1</sub> | **2** | 28 | <sub>Syria</sub> |
 | 954 | [Mhamad Ibrahem](https://github.com/mhamad-ibrahem) <sub>&#64;mhamad-ibrahem</sub> | **2** | 26 | <sub>Tartous/Syria</sub> |
 | 955 | [Rahaf Jamool](https://github.com/rahaf-jamool) <sub>&#64;rahaf-jamool</sub> | **2** | 26 | <sub>syria - swaidaa</sub> |
-| 956 | [Dev.Ali Mousa](https://github.com/alimou1sa) <sub>&#64;alimou1sa</sub> | **2** | 24 | <sub>syria</sub> |
-| 957 | [Abdulrahman Mustafa](https://github.com/amworx) <sub>&#64;amworx</sub> | **2** | 24 | <sub>Syria</sub> |
-| 958 | [Hiba Allah Shakoof](https://github.com/HibaAsh) <sub>&#64;HibaAsh</sub> | **2** | 24 | <sub>syria</sub> |
-| 959 | [Huda ghazal](https://github.com/Hudaghazal) <sub>&#64;Hudaghazal</sub> | **2** | 24 | <sub>Syria</sub> |
-| 960 | [Kahtan Aldaioub](https://github.com/kahtanaldaioub) <sub>&#64;kahtanaldaioub</sub> | **2** | 24 | <sub>syria</sub> |
-| 961 | [Mohamed Mira](https://github.com/MohamadMira0) <sub>&#64;MohamadMira0</sub> | **2** | 24 | <sub>Syria - Aleppo</sub> |
-| 962 | [Abdullrahman almaghrabi](https://github.com/Abdomghrbi) <sub>&#64;Abdomghrbi</sub> | **2** | 23 | <sub>Syria</sub> |
+| 956 | [Abdullrahman almaghrabi](https://github.com/Abdomghrbi) <sub>&#64;Abdomghrbi</sub> | **2** | 24 | <sub>Syria</sub> |
+| 957 | [Dev.Ali Mousa](https://github.com/alimou1sa) <sub>&#64;alimou1sa</sub> | **2** | 24 | <sub>syria</sub> |
+| 958 | [Abdulrahman Mustafa](https://github.com/amworx) <sub>&#64;amworx</sub> | **2** | 24 | <sub>Syria</sub> |
+| 959 | [Hiba Allah Shakoof](https://github.com/HibaAsh) <sub>&#64;HibaAsh</sub> | **2** | 24 | <sub>syria</sub> |
+| 960 | [Huda ghazal](https://github.com/Hudaghazal) <sub>&#64;Hudaghazal</sub> | **2** | 24 | <sub>Syria</sub> |
+| 961 | [Kahtan Aldaioub](https://github.com/kahtanaldaioub) <sub>&#64;kahtanaldaioub</sub> | **2** | 24 | <sub>syria</sub> |
+| 962 | [Mohamed Mira](https://github.com/MohamadMira0) <sub>&#64;MohamadMira0</sub> | **2** | 24 | <sub>Syria - Aleppo</sub> |
 | 963 | [G-ALI007](https://github.com/G-ALI007) <sub>&#64;G-ALI007</sub> | **2** | 23 | <sub>Damascus</sub> |
 | 964 | [Hussam Alibrahim](https://github.com/Hussamalibrahim) <sub>&#64;Hussamalibrahim</sub> | **2** | 23 | <sub>Syria</sub> |
 | 965 | [Mohammad Molazem](https://github.com/eng-molazem) <sub>&#64;eng-molazem</sub> | **2** | 22 | <sub>Latakia, Syria</sub> |
@@ -1692,7 +1692,7 @@
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
 - Organizations are excluded. 2,112 attributed developers are tracked; the cutoff is 2 followers.
-- **Location discovery:** term 54 of 136 in round 1.
+- **Location discovery:** term 57 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>

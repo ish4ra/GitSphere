@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 966</sub></a> |
+| <a href="../kazakhstan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kazakhstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 973</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -795,12 +795,12 @@
 | 161 | [Bekbol Bolatov](https://github.com/bekbull) <sub>&#64;bekbull</sub> | **49** | 47 | <sub>Almaty, Kazakhstan</sub> |
 | 162 | [Begenov Orazali](https://github.com/begenov) <sub>&#64;begenov</sub> | **49** | 44 | <sub>Astana, Kazakhstan</sub> |
 | 163 | [Kuanysh Beisembayev](https://github.com/kuanysh-beisembayev) <sub>&#64;kuanysh-beisembayev</sub> | **49** | 3 | <sub>Almaty, Kazakhstan</sub> |
-| 164 | [Shoqan](https://github.com/shoqqan) <sub>&#64;shoqqan</sub> | **48** | 48 | <sub>Almaty, Kazakhstan</sub> |
-| 165 | [Salam Hiyali](https://github.com/hiyali) <sub>&#64;hiyali</sub> | **48** | 41 | <sub>Somewhere nearby Kazakhstan</sub> |
-| 166 | [Miras Ibrayev](https://github.com/SsToRR) <sub>&#64;SsToRR</sub> | **48** | 24 | <sub>Almaty, Kazakhstan</sub> |
-| 167 | [Catherine Edelveis](https://github.com/des-felins) <sub>&#64;des-felins</sub> | **48** | 21 | <sub>Almaty, Kazakhstan</sub> |
-| 168 | [Andrey Fedoseev](https://github.com/andreyfedoseev) <sub>&#64;andreyfedoseev</sub> | **48** | 0 | <sub>Astana</sub> |
-| 169 | [Birzhan Moldabayev](https://github.com/bizhuka) <sub>&#64;bizhuka</sub> | **48** | 0 | <sub>Astana</sub> |
+| 164 | [Salam Hiyali](https://github.com/hiyali) <sub>&#64;hiyali</sub> | **48** | 41 | <sub>Somewhere nearby Kazakhstan</sub> |
+| 165 | [Miras Ibrayev](https://github.com/SsToRR) <sub>&#64;SsToRR</sub> | **48** | 24 | <sub>Almaty, Kazakhstan</sub> |
+| 166 | [Catherine Edelveis](https://github.com/des-felins) <sub>&#64;des-felins</sub> | **48** | 21 | <sub>Almaty, Kazakhstan</sub> |
+| 167 | [Andrey Fedoseev](https://github.com/andreyfedoseev) <sub>&#64;andreyfedoseev</sub> | **48** | 0 | <sub>Astana</sub> |
+| 168 | [Birzhan Moldabayev](https://github.com/bizhuka) <sub>&#64;bizhuka</sub> | **48** | 0 | <sub>Astana</sub> |
+| 169 | [Shoqan](https://github.com/shoqqan) <sub>&#64;shoqqan</sub> | **47** | 49 | <sub>Almaty, Kazakhstan</sub> |
 | 170 | [Mukhametzhan](https://github.com/mukhametzhan-dev) <sub>&#64;mukhametzhan-dev</sub> | **47** | 46 | <sub>Almaty,Kazakhstan</sub> |
 | 171 | [Baglan Dosmagambetov](https://github.com/Baglan) <sub>&#64;Baglan</sub> | **47** | 40 | <sub>Kazakhstan</sub> |
 | 172 | [Anton Kucherov](https://github.com/idexter) <sub>&#64;idexter</sub> | **47** | 31 | <sub>Kazakhstan</sub> |

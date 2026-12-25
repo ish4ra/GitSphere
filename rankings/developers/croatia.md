@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 988</sub></a> |
+| <a href="../croatia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/croatia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 993</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1059,7 +1059,7 @@
 | 417 | [Mišo Barišić](https://github.com/misobarisic) <sub>&#64;misobarisic</sub> | **24** | 27 | <sub>Croatia</sub> |
 | 418 | [dstar55](https://github.com/dstar55) <sub>&#64;dstar55</sub> | **24** | 21 | <sub>Split, Croatia</sub> |
 | 419 | [Toni Poščić](https://github.com/tposcic) <sub>&#64;tposcic</sub> | **24** | 19 | <sub>Croatia</sub> |
-| 420 | [Adis](https://github.com/Adis) <sub>&#64;Adis</sub> | **24** | 17 | <sub>Zagreb, Croatia</sub> |
+| 420 | [Adis](https://github.com/Adis) <sub>&#64;Adis</sub> | **24** | 18 | <sub>Zagreb, Croatia</sub> |
 | 421 | [Ivan Saric](https://github.com/DorianSyruss) <sub>&#64;DorianSyruss</sub> | **24** | 11 | <sub>Croatia</sub> |
 | 422 | [Ivan Ružević](https://github.com/iruzevic) <sub>&#64;iruzevic</sub> | **24** | 10 | <sub>Zagreb, Croatia</sub> |
 | 423 | [Jakov Kovač](https://github.com/jkovsi) <sub>&#64;jkovsi</sub> | **24** | 8 | <sub>Croatia</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,245 attributed developers are tracked; the cutoff is 10 followers.
+- Organizations are excluded. 2,236 attributed developers are tracked; the cutoff is 10 followers.
 - **Location discovery:** term 8 of 145 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

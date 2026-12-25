@@ -39,7 +39,7 @@
 <tr>
 <td align="right">🥉</td>
 <td><a href="https://github.com/ersinkoc"><img src="https://avatars.githubusercontent.com/u/408479?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ersinkoc"><b>Ersin KOÇ</b></a><br><sub>&#64;ersinkoc</sub></td>
-<td align="right"><b>1,297</b></td>
+<td align="right"><b>1,304</b></td>
 <td align="right">236</td>
 <td><sub>Tallinn</sub></td>
 </tr>
@@ -542,24 +542,24 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><a href="https://github.com/yigitsadic"><img src="https://avatars.githubusercontent.com/u/727840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yigitsadic"><b>Yiğit Sadıç</b></a><br><sub>&#64;yigitsadic</sub></td>
+<td align="right"><b>122</b></td>
+<td align="right">43</td>
+<td><sub>Tallinn</sub></td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><a href="https://github.com/saadismail"><img src="https://avatars.githubusercontent.com/u/11972404?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/saadismail"><b>Saad Ismail</b></a><br><sub>&#64;saadismail</sub></td>
 <td align="right"><b>122</b></td>
 <td align="right">36</td>
 <td><sub>Tallinn, Estonia</sub></td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><a href="https://github.com/sim642"><img src="https://avatars.githubusercontent.com/u/378740?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/sim642"><b>Simmo Saan</b></a><br><sub>&#64;sim642</sub></td>
 <td align="right"><b>121</b></td>
 <td align="right">159</td>
 <td><sub>Estonia</sub></td>
-</tr>
-<tr>
-<td align="right">77</td>
-<td><a href="https://github.com/yigitsadic"><img src="https://avatars.githubusercontent.com/u/727840?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/yigitsadic"><b>Yiğit Sadıç</b></a><br><sub>&#64;yigitsadic</sub></td>
-<td align="right"><b>121</b></td>
-<td align="right">43</td>
-<td><sub>Tallinn</sub></td>
 </tr>
 <tr>
 <td align="right">78</td>
@@ -1682,7 +1682,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,128 attributed developers are tracked; the cutoff is 11 followers.
+- Organizations are excluded. 2,120 attributed developers are tracked; the cutoff is 11 followers.
 - **Location discovery:** term 5 of 142 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

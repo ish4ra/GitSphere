@@ -922,12 +922,12 @@
 | 280 | [amine louni](https://github.com/amine-louni) <sub>&#64;amine-louni</sub> | **64** | 15 | <sub>Algeria</sub> |
 | 281 | [Yasser Belatreche](https://github.com/Yasser-Belatreche) <sub>&#64;Yasser-Belatreche</sub> | **63** | 57 | <sub>Jijel, Algeria</sub> |
 | 282 | [Badreddine Zatout](https://github.com/BadreddineZatout) <sub>&#64;BadreddineZatout</sub> | **63** | 41 | <sub>Batna/Algiers - Algeria</sub> |
-| 283 | [Mohamed E. BRIKI](https://github.com/mebriki) <sub>&#64;mebriki</sub> | **63** | 22 | <sub>Algeria</sub> |
-| 284 | [Nas&#64;Dev](https://github.com/nasrokamora) <sub>&#64;nasrokamora</sub> | **63** | 10 | <sub>Algeria</sub> |
-| 285 | [Ahmed Chakhoum](https://github.com/rainxh11) <sub>&#64;rainxh11</sub> | **62** | 74 | <sub>Algeria, Laghouat</sub> |
-| 286 | [Tarek Ait Ahmed](https://github.com/tarek-ait) <sub>&#64;tarek-ait</sub> | **62** | 59 | <sub>Oued Smar, Algiers, Algeria</sub> |
-| 287 | [Omar Mokhfi](https://github.com/OmarMokhfi) <sub>&#64;OmarMokhfi</sub> | **62** | 32 | <sub>Algiers, Algeria</sub> |
-| 288 | [Achour Meguenni](https://github.com/Achour) <sub>&#64;Achour</sub> | **62** | 29 | <sub>Algeria</sub> |
+| 283 | [Achour Meguenni](https://github.com/Achour) <sub>&#64;Achour</sub> | **63** | 29 | <sub>Algeria</sub> |
+| 284 | [Mohamed E. BRIKI](https://github.com/mebriki) <sub>&#64;mebriki</sub> | **63** | 22 | <sub>Algeria</sub> |
+| 285 | [Nas&#64;Dev](https://github.com/nasrokamora) <sub>&#64;nasrokamora</sub> | **63** | 10 | <sub>Algeria</sub> |
+| 286 | [Ahmed Chakhoum](https://github.com/rainxh11) <sub>&#64;rainxh11</sub> | **62** | 74 | <sub>Algeria, Laghouat</sub> |
+| 287 | [Tarek Ait Ahmed](https://github.com/tarek-ait) <sub>&#64;tarek-ait</sub> | **62** | 59 | <sub>Oued Smar, Algiers, Algeria</sub> |
+| 288 | [Omar Mokhfi](https://github.com/OmarMokhfi) <sub>&#64;OmarMokhfi</sub> | **62** | 32 | <sub>Algiers, Algeria</sub> |
 | 289 | [${ṽïηøṧ}](https://github.com/ViNoS-ab) <sub>&#64;ViNoS-ab</sub> | **62** | 24 | <sub>Algiers, Algeria</sub> |
 | 290 | [Storm 18](https://github.com/storm8een) <sub>&#64;storm8een</sub> | **61** | 11 | <sub>Algeria</sub> |
 | 291 | [Belakhdar Abdeldjalil](https://github.com/zendyani) <sub>&#64;zendyani</sub> | **60** | 61 | <sub>Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,186 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,178 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 676</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 680</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -115,17 +115,17 @@
 </tr>
 <tr>
 <td align="right">14</td>
+<td><a href="https://github.com/SharifzodaIbrohim"><img src="https://avatars.githubusercontent.com/u/246934907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharifzodaIbrohim"><b>Sharifzoda Ibrohim</b></a><br><sub>&#64;SharifzodaIbrohim</sub></td>
+<td align="right"><b>62</b></td>
+<td align="right">9</td>
+<td><sub>Tajikistan</sub></td>
+</tr>
+<tr>
+<td align="right">15</td>
 <td><a href="https://github.com/Jacobamv"><img src="https://avatars.githubusercontent.com/u/56736396?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Jacobamv"><b>Jacob Akhmedov</b></a><br><sub>&#64;Jacobamv</sub></td>
 <td align="right"><b>57</b></td>
 <td align="right">28</td>
 <td><sub>Dushanbe/Tajikistan</sub></td>
-</tr>
-<tr>
-<td align="right">15</td>
-<td><a href="https://github.com/SharifzodaIbrohim"><img src="https://avatars.githubusercontent.com/u/246934907?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/SharifzodaIbrohim"><b>Sharifzoda Ibrohim</b></a><br><sub>&#64;SharifzodaIbrohim</sub></td>
-<td align="right"><b>57</b></td>
-<td align="right">9</td>
-<td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
 <td align="right">16</td>
@@ -619,37 +619,37 @@
 </tr>
 <tr>
 <td align="right">86</td>
+<td><a href="https://github.com/parvina88"><img src="https://avatars.githubusercontent.com/u/48753697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parvina88"><b>Parvina Zulfikarova</b></a><br><sub>&#64;parvina88</sub></td>
+<td align="right"><b>19</b></td>
+<td align="right">9</td>
+<td><sub>Tajikistan</sub></td>
+</tr>
+<tr>
+<td align="right">87</td>
 <td><a href="https://github.com/AzizAlievDevelopment"><img src="https://avatars.githubusercontent.com/u/86987889?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/AzizAlievDevelopment"><b>Aziz Aliev</b></a><br><sub>&#64;AzizAlievDevelopment</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">7</td>
 <td><sub>Khujand, Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><a href="https://github.com/Habibullo-1999"><img src="https://avatars.githubusercontent.com/u/63663696?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Habibullo-1999"><b>Habibullo</b></a><br><sub>&#64;Habibullo-1999</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">7</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><a href="https://github.com/inertmao"><img src="https://avatars.githubusercontent.com/u/113022523?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/inertmao"><b>Shahzod</b></a><br><sub>&#64;inertmao</sub></td>
 <td align="right"><b>19</b></td>
 <td align="right">7</td>
 <td><sub>Tajikistan, Khujand</sub></td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><a href="https://github.com/RamziNazarov"><img src="https://avatars.githubusercontent.com/u/62469936?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/RamziNazarov"><b>RamziNazarov</b></a><br><sub>&#64;RamziNazarov</sub></td>
 <td align="right"><b>18</b></td>
 <td align="right">47</td>
-<td><sub>Tajikistan</sub></td>
-</tr>
-<tr>
-<td align="right">90</td>
-<td><a href="https://github.com/parvina88"><img src="https://avatars.githubusercontent.com/u/48753697?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/parvina88"><b>Parvina Zulfikarova</b></a><br><sub>&#64;parvina88</sub></td>
-<td align="right"><b>18</b></td>
-<td align="right">9</td>
 <td><sub>Tajikistan</sub></td>
 </tr>
 <tr>
@@ -786,7 +786,7 @@
 | 152 | [Suhrob Gafurov](https://github.com/gafurovsuhrob) <sub>&#64;gafurovsuhrob</sub> | **13** | 12 | <sub>Dushanbe, Tajikistan</sub> |
 | 153 | [Rustamov Yusuf](https://github.com/rustamovy9) <sub>&#64;rustamovy9</sub> | **13** | 12 | <sub>Dushanbe,Tajikistan</sub> |
 | 154 | [Faridun Eshonov](https://github.com/eshonovff) <sub>&#64;eshonovff</sub> | **13** | 11 | <sub>Dushanbe</sub> |
-| 155 | [Bakhtovar Umarov](https://github.com/bakhtovar) <sub>&#64;bakhtovar</sub> | **13** | 9 | <sub>Dushanbe, Tajikistan</sub> |
+| 155 | [Bakhtovar Umarov](https://github.com/bakhtovar) <sub>&#64;bakhtovar</sub> | **13** | 10 | <sub>Dushanbe, Tajikistan</sub> |
 | 156 | [Raihana Ahmadi](https://github.com/Riyhana) <sub>&#64;Riyhana</sub> | **13** | 9 | <sub>Tajikistan</sub> |
 | 157 | [ilhoms](https://github.com/saidovv) <sub>&#64;saidovv</sub> | **13** | 8 | <sub>Dushanbe</sub> |
 | 158 | [Shahboz Shodiev](https://github.com/ShahbozHalim) <sub>&#64;ShahbozHalim</sub> | **13** | 7 | <sub>Dushanbe, Tajikistan</sub> |

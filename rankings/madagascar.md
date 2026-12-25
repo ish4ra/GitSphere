@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><img src="https://github.com/Abdoul-sudo.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Abdoul-sudo/worklog"><b>Abdoul-sudo/worklog</b></a><br><sub>A Claude Code mod that tracks time, tokens and API cost per project. It also shows when your prompt cache goes cold and…</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>87</b></td>
 <td align="right">2</td>
 <td>TypeScript</td>
 </tr>

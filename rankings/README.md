@@ -9,7 +9,7 @@ Discover the most-starred GitHub repositories by country.
 | ⭐<br><sub><b>Repositories</b></sub> | <a href="./developers/README.md">👥<br><sub>Developers</sub></a> | <a href="./contributors/README.md">🔥<br><sub>Contributors</sub></a> |
 | :---: | :---: | :---: |
 
-**250** countries and territories · **24,237** repositories ranked
+**250** countries and territories · **24,241** repositories ranked
 
 <sub>🟢 140 published · 🟡 109 provisional · 🟠 1 stale</sub>
 
@@ -269,7 +269,7 @@ Countries are grouped by region and sorted by the combined stars of each country
 | 33 | 🇻🇨 [St. Vincent &amp; Grenadines](./st-vincent-grenadines.md) | 🟢 100 | 190 | <sub>findonflow/find · ★ 33</sub> |
 | 34 | 🇹🇨 [Turks &amp; Caicos Islands](./turks-caicos-islands.md) | 🟢 100 | 159 | <sub>doobeh/Flask-S3-Uploader · ★ 97</sub> |
 | 35 | 🇩🇲 [Dominica](./dominica.md) | 🟢 100 | 137 | <sub>bigmountainideas/socializr · ★ 12</sub> |
-| 36 | 🇦🇮 [Anguilla](./anguilla.md) | 🟢 85 | 62 | <sub>datahaven-net/epp-python-client · ★ 20</sub> |
+| 36 | 🇦🇮 [Anguilla](./anguilla.md) | 🟢 89 | 67 | <sub>datahaven-net/epp-python-client · ★ 20</sub> |
 | 37 | 🇸🇽 [Sint Maarten](./sint-maarten.md) | 🟢 52 | 31 | <sub>SxMAbel/web&#95;vulnerabilities&#95;checker · ★ 7</sub> |
 | 38 | 🇲🇫 [St. Martin](./st-martin.md) | 🟢 86 | 23 | <sub>bluepnwage/yalography-website · ★ 1</sub> |
 | 39 | 🇧🇱 [St. Barthélemy](./st-barthelemy.md) | 🟢 24 | 19 | <sub>Hackteam-Red/redteam-ai-benchmark · ★ 4</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 666</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/kuwait.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | <a href="./contributors/kuwait.md">🔥<br><sub>Contributors</sub><br><sub>🟡 669</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -340,7 +340,7 @@
 <tr>
 <td align="right">46</td>
 <td><img src="https://github.com/yousefakbar.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yousefakbar/notmuch.nvim"><b>yousefakbar/notmuch.nvim</b></a><br><sub>Read/write mail offline in your favorite text editor. Notmuch interface for neovim written in Lua</sub></td>
-<td align="right"><b>86</b></td>
+<td align="right"><b>85</b></td>
 <td align="right">14</td>
 <td>Lua</td>
 </tr>
@@ -744,7 +744,7 @@
 | Kotlin | 3 | ▉ | 647 | #10 <a href="https://github.com/geniusforapp/fancyDialog">geniusforapp/fancyDialog</a> |
 | Objective-C | 2 | ▋ | 3.7k | #2 <a href="https://github.com/telly/TLYShyNavBar">telly/TLYShyNavBar</a> |
 | PHP | 2 | ▋ | 1.7k | #4 <a href="https://github.com/arabcoders/watchstate">arabcoders/watchstate</a> |
-| Lua | 2 | ▋ | 239 | #31 <a href="https://github.com/selmux/Alhasawi-ICS-OT-Security-projetcs">selmux/Alhasawi-ICS-OT-Security-projetcs</a> |
+| Lua | 2 | ▋ | 238 | #31 <a href="https://github.com/selmux/Alhasawi-ICS-OT-Security-projetcs">selmux/Alhasawi-ICS-OT-Security-projetcs</a> |
 | C++ | 2 | ▋ | 173 | #32 <a href="https://github.com/hassanyousufx/Simple-Server-and-Chat-Program">hassanyousufx/Simple-Server-and-Chat-Pr…</a> |
 | Shell | 2 | ▋ | 118 | #49 <a href="https://github.com/kutometa/carnet">kutometa/carnet</a> |
 | Elixir | 1 | ▎ | 1.4k | #5 <a href="https://github.com/aesmail/kaffy">aesmail/kaffy</a> |

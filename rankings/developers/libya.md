@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 675</sub></a> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/libya.md">🔥<br><sub>Contributors</sub><br><sub>🟡 677</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -767,13 +767,13 @@
 | 133 | [Mohamed Edrah](https://github.com/MSE99) <sub>&#64;MSE99</sub> | **18** | 46 | <sub>Libya</sub> |
 | 134 | [Ahmed Aboughosen](https://github.com/AhmedAboughosen) <sub>&#64;AhmedAboughosen</sub> | **18** | 38 | <sub>Tripoli, Libya</sub> |
 | 135 | [Mr. 1110111](https://github.com/Wesam-1110111) <sub>&#64;Wesam-1110111</sub> | **18** | 30 | <sub>Libya - Tripoli</sub> |
-| 136 | [Taha Reeh](https://github.com/TahaReeh) <sub>&#64;TahaReeh</sub> | **18** | 6 | <sub>Libya</sub> |
-| 137 | [Abobker Elaghel](https://github.com/AbobkerElaghel) <sub>&#64;AbobkerElaghel</sub> | **17** | 53 | <sub>Libya</sub> |
-| 138 | [Abdullah Habberrih](https://github.com/habberrih) <sub>&#64;habberrih</sub> | **17** | 32 | <sub>Libya</sub> |
-| 139 | [Sami Awadh](https://github.com/eng-same) <sub>&#64;eng-same</sub> | **17** | 19 | <sub>Libya ,Benghazi</sub> |
-| 140 | [Rawan Eltheni](https://github.com/rawaneltheni) <sub>&#64;rawaneltheni</sub> | **17** | 10 | <sub>Libya</sub> |
-| 141 | [Absy Inbis](https://github.com/absyinbis) <sub>&#64;absyinbis</sub> | **17** | 9 | <sub>Libya</sub> |
-| 142 | [Moayed jalal](https://github.com/moayed-jalal) <sub>&#64;moayed-jalal</sub> | **17** | 9 | <sub>Benghazi, Libya</sub> |
+| 136 | [Abobker Elaghel](https://github.com/AbobkerElaghel) <sub>&#64;AbobkerElaghel</sub> | **17** | 53 | <sub>Libya</sub> |
+| 137 | [Abdullah Habberrih](https://github.com/habberrih) <sub>&#64;habberrih</sub> | **17** | 32 | <sub>Libya</sub> |
+| 138 | [Sami Awadh](https://github.com/eng-same) <sub>&#64;eng-same</sub> | **17** | 19 | <sub>Libya ,Benghazi</sub> |
+| 139 | [Rawan Eltheni](https://github.com/rawaneltheni) <sub>&#64;rawaneltheni</sub> | **17** | 10 | <sub>Libya</sub> |
+| 140 | [Absy Inbis](https://github.com/absyinbis) <sub>&#64;absyinbis</sub> | **17** | 9 | <sub>Libya</sub> |
+| 141 | [Moayed jalal](https://github.com/moayed-jalal) <sub>&#64;moayed-jalal</sub> | **17** | 9 | <sub>Benghazi, Libya</sub> |
+| 142 | [Taha Reeh](https://github.com/TahaReeh) <sub>&#64;TahaReeh</sub> | **17** | 6 | <sub>Libya</sub> |
 | 143 | [Taha Fannoush](https://github.com/tfannoush) <sub>&#64;tfannoush</sub> | **17** | 1 | <sub>Benghazi</sub> |
 | 144 | [Speed Wagon](https://github.com/mohannad-balam) <sub>&#64;mohannad-balam</sub> | **16** | 31 | <sub>Benghazi, Libya</sub> |
 | 145 | [alzubair alojali](https://github.com/alzubair-alojali) <sub>&#64;alzubair-alojali</sub> | **16** | 28 | <sub>libya-benghazi</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,345 attributed developers are tracked; the cutoff is 0 followers.
+- Organizations are excluded. 1,340 attributed developers are tracked; the cutoff is 0 followers.
 - **Location discovery:** round completed 24 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

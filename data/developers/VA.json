@@ -5,7 +5,7 @@
 "country": {"code":"VA","name":"Vatican City","slug":"vatican-city"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the user"},
-"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":103,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":11,"terms":17,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffFollowers":0,"candidates":103,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":14,"terms":17,"unresolved":0},"exhaustive":false},
 "users": [
   {"rank":1,"id":"U_kgDODta00g","login":"xin-amen","name":"⠀⠀ ⠀⠀ 𓏢 ⠀⠀⠀ ⠀⠀august","url":"https://github.com/xin-amen","avatarUrl":"https://avatars.githubusercontent.com/u/248952018?s=80&v=4","followers":147,"publicRepos":1,"location":"⠀⠀ ⠀⠀ ⠀⠀vatican⠀⠀ ⠀⠀ !!","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-25"},
   {"rank":2,"id":"MDQ6VXNlcjU1NTQxMDcw","login":"halavah","name":"halavah","url":"https://github.com/halavah","avatarUrl":"https://avatars.githubusercontent.com/u/55541070?s=80&v=4","followers":35,"publicRepos":84,"location":"Vatican","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
@@ -111,8 +111,8 @@
   {"rank":102,"id":"U_kgDOBf8fzw","login":"the-one-and-only-me","name":"Verdigris","url":"https://github.com/the-one-and-only-me","avatarUrl":"https://avatars.githubusercontent.com/u/100605903?s=80&v=4","followers":0,"publicRepos":0,"location":"Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"},
   {"rank":103,"id":"U_kgDODNj5Vw","login":"YoungChibrax","name":"Young Chirax","url":"https://github.com/YoungChibrax","avatarUrl":"https://avatars.githubusercontent.com/u/215546199?s=80&v=4","followers":0,"publicRepos":0,"location":"Vatican City","attribution":{"confidence":"high","evidence":"explicit-country"},"verifiedOn":"2026-12-24"}
 ],
-"contentHash": "a50802284e686357",
-"updatedAt": "2026-12-25T11:03:44.649Z",
+"contentHash": "8ee5cd45cf0fb0f4",
+"updatedAt": "2026-12-25T11:39:54.283Z",
 "verifiedOn": "2026-12-24",
-"generatedAt": "2026-12-25T11:03:44.649Z"
+"generatedAt": "2026-12-25T11:39:54.283Z"
 }

@@ -829,7 +829,7 @@
 | 195 | [André Tanguy](https://github.com/vraic) <sub>&#64;vraic</sub> | **2** | 118 | <sub>Jersey</sub> |
 | 196 | [Tony Roger Wayne](https://github.com/peterparkers) <sub>&#64;peterparkers</sub> | **2** | 105 | <sub>USA New Jersey</sub> |
 | 197 | [David Martinez](https://github.com/unburied) <sub>&#64;unburied</sub> | **2** | 71 | <sub>Jersey</sub> |
-| 198 | [Sorority](https://github.com/nadoer) <sub>&#64;nadoer</sub> | **2** | 33 | <sub>Bailiwick of Jersey</sub> |
+| 198 | [Sorority](https://github.com/nadoer) <sub>&#64;nadoer</sub> | **2** | 34 | <sub>Bailiwick of Jersey</sub> |
 | 199 | [Gil](https://github.com/gilolsen1) <sub>&#64;gilolsen1</sub> | **2** | 28 | <sub>JERSEY</sub> |
 | 200 | [Reed Rosenberg](https://github.com/spacecoffin) <sub>&#64;spacecoffin</sub> | **2** | 26 | <sub>south jersey (the one in the US)</sub> |
 | 201 | [Jeff McLean](https://github.com/jmclean55) <sub>&#64;jmclean55</sub> | **2** | 23 | <sub>South Jersey</sub> |

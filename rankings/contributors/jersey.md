@@ -959,12 +959,12 @@
 | 123 | [PaulBrotherton](https://github.com/PaulBrotherton) <sub>&#64;PaulBrotherton</sub> | **11** | 0 | 0 | 0 | 0 |
 | 124 | [pollycreative](https://github.com/polly-creative) <sub>&#64;polly-creative</sub> | **10** | 8 | 1 | 0 | 0 |
 | 125 | [Gautsch](https://github.com/GrandExchanges) <sub>&#64;GrandExchanges</sub> | **10** | 3 | 0 | 0 | 0 |
-| 126 | [Matthew Angelakos](https://github.com/MattAngelakos) <sub>&#64;MattAngelakos</sub> | **9** | 9 | 0 | 0 | 0 |
-| 127 | [Pierre Antoine](https://github.com/mbefokam) <sub>&#64;mbefokam</sub> | **9** | 7 | 0 | 0 | 0 |
-| 128 | [Rich](https://github.com/rdfk) <sub>&#64;rdfk</sub> | **9** | 6 | 0 | 0 | 0 |
-| 129 | [Bill Brutzman](https://github.com/Brutzy) <sub>&#64;Brutzy</sub> | **9** | 5 | 0 | 0 | 0 |
-| 130 | [Conor worthington](https://github.com/ConorWorthington) <sub>&#64;ConorWorthington</sub> | **9** | 3 | 5 | 0 | 0 |
-| 131 | [Sorority](https://github.com/nadoer) <sub>&#64;nadoer</sub> | **9** | 0 | 0 | 0 | 0 |
+| 126 | [Sorority](https://github.com/nadoer) <sub>&#64;nadoer</sub> | **10** | 0 | 0 | 0 | 0 |
+| 127 | [Matthew Angelakos](https://github.com/MattAngelakos) <sub>&#64;MattAngelakos</sub> | **9** | 9 | 0 | 0 | 0 |
+| 128 | [Pierre Antoine](https://github.com/mbefokam) <sub>&#64;mbefokam</sub> | **9** | 7 | 0 | 0 | 0 |
+| 129 | [Rich](https://github.com/rdfk) <sub>&#64;rdfk</sub> | **9** | 6 | 0 | 0 | 0 |
+| 130 | [Bill Brutzman](https://github.com/Brutzy) <sub>&#64;Brutzy</sub> | **9** | 5 | 0 | 0 | 0 |
+| 131 | [Conor worthington](https://github.com/ConorWorthington) <sub>&#64;ConorWorthington</sub> | **9** | 3 | 5 | 0 | 0 |
 | 132 | [Mark McNally](https://github.com/oidz1234) <sub>&#64;oidz1234</sub> | **8** | 8 | 0 | 0 | 0 |
 | 133 | [Juan](https://github.com/FriendlyApparition) <sub>&#64;FriendlyApparition</sub> | **8** | 7 | 0 | 0 | 0 |
 | 134 | [inshore](https://github.com/inshore) <sub>&#64;inshore</sub> | **8** | 4 | 4 | 0 | 0 |
@@ -1127,7 +1127,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 641 of 645 discovered developers (4 awaiting measurement).
+- **Measured:** 645 of 645 discovered developers (0 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** term 0 of 17 in round 1.

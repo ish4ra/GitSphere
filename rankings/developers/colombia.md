@@ -1036,15 +1036,15 @@
 | 394 | [Diego Andrés Alvarez Marín](https://github.com/diegoandresalvarez) <sub>&#64;diegoandresalvarez</sub> | **81** | 17 | <sub>Manizales, Colombia</sub> |
 | 395 | [Andrés Pérez](https://github.com/Oxyrus) <sub>&#64;Oxyrus</sub> | **81** | 11 | <sub>Colombia</sub> |
 | 396 | [Pablo Andrés Dorado Suárez](https://github.com/pandres95) <sub>&#64;pandres95</sub> | **80** | 115 | <sub>Bogotá, Colombia</sub> |
-| 397 | [Andres Rojas](https://github.com/Rojas-Andres) <sub>&#64;Rojas-Andres</sub> | **80** | 88 | <sub>Colombia</sub> |
-| 398 | [Andres Agudelo Guzman](https://github.com/anagudelogu) <sub>&#64;anagudelogu</sub> | **80** | 51 | <sub>Medellin, Colombia</sub> |
-| 399 | [Jhoan Oswaldo Ome Vega](https://github.com/Oswe-gif) <sub>&#64;Oswe-gif</sub> | **80** | 46 | <sub>Bogotá, Colombia</sub> |
-| 400 | [Julián D. Arias-Londoño](https://github.com/jdariasl) <sub>&#64;jdariasl</sub> | **80** | 43 | <sub>Medellín, Colombia.</sub> |
-| 401 | [Francisco J. Camacho](https://github.com/pachocamacho1990) <sub>&#64;pachocamacho1990</sub> | **80** | 17 | <sub>Bogota, Colombia</sub> |
-| 402 | [Steven Medina](https://github.com/StevenMedina) <sub>&#64;StevenMedina</sub> | **80** | 12 | <sub>Bogotá, Colombia</sub> |
-| 403 | [Andres Aya](https://github.com/andresayac) <sub>&#64;andresayac</sub> | **79** | 109 | <sub>Colombia</sub> |
-| 404 | [Edwar Baron](https://github.com/ebar0n) <sub>&#64;ebar0n</sub> | **79** | 102 | <sub>Colombia</sub> |
-| 405 | [Isaac Alejandro Blanco](https://github.com/AlejandroBlanco2001) <sub>&#64;AlejandroBlanco2001</sub> | **79** | 91 | <sub>Barranquilla ,Colombia</sub> |
+| 397 | [Andres Agudelo Guzman](https://github.com/anagudelogu) <sub>&#64;anagudelogu</sub> | **80** | 51 | <sub>Medellin, Colombia</sub> |
+| 398 | [Jhoan Oswaldo Ome Vega](https://github.com/Oswe-gif) <sub>&#64;Oswe-gif</sub> | **80** | 46 | <sub>Bogotá, Colombia</sub> |
+| 399 | [Julián D. Arias-Londoño](https://github.com/jdariasl) <sub>&#64;jdariasl</sub> | **80** | 43 | <sub>Medellín, Colombia.</sub> |
+| 400 | [Francisco J. Camacho](https://github.com/pachocamacho1990) <sub>&#64;pachocamacho1990</sub> | **80** | 17 | <sub>Bogota, Colombia</sub> |
+| 401 | [Steven Medina](https://github.com/StevenMedina) <sub>&#64;StevenMedina</sub> | **80** | 12 | <sub>Bogotá, Colombia</sub> |
+| 402 | [Andres Aya](https://github.com/andresayac) <sub>&#64;andresayac</sub> | **79** | 109 | <sub>Colombia</sub> |
+| 403 | [Edwar Baron](https://github.com/ebar0n) <sub>&#64;ebar0n</sub> | **79** | 102 | <sub>Colombia</sub> |
+| 404 | [Isaac Alejandro Blanco](https://github.com/AlejandroBlanco2001) <sub>&#64;AlejandroBlanco2001</sub> | **79** | 91 | <sub>Barranquilla ,Colombia</sub> |
+| 405 | [Andres Rojas](https://github.com/Rojas-Andres) <sub>&#64;Rojas-Andres</sub> | **79** | 88 | <sub>Colombia</sub> |
 | 406 | [Rafael Laverde](https://github.com/rlaverde) <sub>&#64;rlaverde</sub> | **79** | 33 | <sub>Colombia</sub> |
 | 407 | [LeoRamirez](https://github.com/LeoRToro) <sub>&#64;LeoRToro</sub> | **79** | 15 | <sub>Pereira, Colombia</sub> |
 | 408 | [S3TO](https://github.com/setohe0909) <sub>&#64;setohe0909</sub> | **78** | 151 | <sub>Colombia</sub> |
@@ -1493,7 +1493,7 @@
 | 835 | [Andrés Julian Caro Restrepo](https://github.com/andrescaro16) <sub>&#64;andrescaro16</sub> | **44** | 69 | <sub>Colombia</sub> |
 | 836 | [David Santafe Zorrilla](https://github.com/dsantafe) <sub>&#64;dsantafe</sub> | **44** | 65 | <sub>Colombia</sub> |
 | 837 | [Jose Miguel Arrieta](https://github.com/jmarrietar) <sub>&#64;jmarrietar</sub> | **44** | 64 | <sub>Bogota-Colombia</sub> |
-| 838 | [elder sarmiento](https://github.com/esarmiem) <sub>&#64;esarmiem</sub> | **44** | 59 | <sub>Colombia</sub> |
+| 838 | [elder sarmiento](https://github.com/esarmiem) <sub>&#64;esarmiem</sub> | **44** | 55 | <sub>Colombia</sub> |
 | 839 | [Juan Esteban Camargo](https://github.com/Juanescacha) <sub>&#64;Juanescacha</sub> | **44** | 40 | <sub>Colombia</sub> |
 | 840 | [Nicolas Cardozo](https://github.com/ncardozo) <sub>&#64;ncardozo</sub> | **44** | 40 | <sub>Colombia</sub> |
 | 841 | [Taty](https://github.com/tatymoly) <sub>&#64;tatymoly</sub> | **44** | 39 | <sub>Colombia</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,488 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 0 of 119 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

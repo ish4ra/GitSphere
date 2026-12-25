@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Southern Europe</sub>
 
-| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟠 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 806</sub></a> |
+| <a href="../bosnia-herzegovina.md">⭐<br><sub>Repositories</sub><br><sub>🟠 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/bosnia-herzegovina.md">🔥<br><sub>Contributors</sub><br><sub>🟡 812</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -493,45 +493,45 @@
 </tr>
 <tr>
 <td align="right">68</td>
-<td><a href="https://github.com/alicmerjem"><img src="https://avatars.githubusercontent.com/u/183868105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alicmerjem"><b>Merjem Alić</b></a><br><sub>&#64;alicmerjem</sub></td>
-<td align="right"><b>43</b></td>
-<td align="right">17</td>
-<td><sub>Sarajevo</sub></td>
-</tr>
-<tr>
-<td align="right">69</td>
 <td><a href="https://github.com/vatri"><img src="https://avatars.githubusercontent.com/u/1230120?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/vatri"><b>Boris Trivic</b></a><br><sub>&#64;vatri</sub></td>
 <td align="right"><b>43</b></td>
 <td align="right">0</td>
 <td><sub>Banja Luka, Republic of Srpska</sub></td>
 </tr>
 <tr>
-<td align="right">70</td>
+<td align="right">69</td>
 <td><a href="https://github.com/Sulejman"><img src="https://avatars.githubusercontent.com/u/3107367?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Sulejman"><b>Sulejman Sarajlija</b></a><br><sub>&#64;Sulejman</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">41</td>
 <td><sub>Sarajevo</sub></td>
 </tr>
 <tr>
-<td align="right">71</td>
+<td align="right">70</td>
 <td><a href="https://github.com/Arqu"><img src="https://avatars.githubusercontent.com/u/1760977?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/Arqu"><b>Asmir Avdicevic</b></a><br><sub>&#64;Arqu</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">39</td>
 <td><sub>Sarajevo, Bosnia and Herzegovina</sub></td>
 </tr>
 <tr>
-<td align="right">72</td>
+<td align="right">71</td>
 <td><a href="https://github.com/nadirbad"><img src="https://avatars.githubusercontent.com/u/33620914?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/nadirbad"><b>Nadir Badnjevic</b></a><br><sub>&#64;nadirbad</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">21</td>
 <td><sub>Sarajevo</sub></td>
 </tr>
 <tr>
-<td align="right">73</td>
+<td align="right">72</td>
 <td><a href="https://github.com/viktoracoric"><img src="https://avatars.githubusercontent.com/u/75931137?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/viktoracoric"><b>Viktor-Alojzije Ćorić</b></a><br><sub>&#64;viktoracoric</sub></td>
 <td align="right"><b>42</b></td>
 <td align="right">20</td>
 <td><sub>Bosnia and Herzegovina</sub></td>
+</tr>
+<tr>
+<td align="right">73</td>
+<td><a href="https://github.com/alicmerjem"><img src="https://avatars.githubusercontent.com/u/183868105?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/alicmerjem"><b>Merjem Alić</b></a><br><sub>&#64;alicmerjem</sub></td>
+<td align="right"><b>42</b></td>
+<td align="right">17</td>
+<td><sub>Sarajevo</sub></td>
 </tr>
 <tr>
 <td align="right">74</td>
@@ -1690,7 +1690,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,368 attributed developers are tracked; the cutoff is 4 followers.
+- Organizations are excluded. 2,359 attributed developers are tracked; the cutoff is 4 followers.
 - **Location discovery:** term 19 of 123 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -5,7 +5,7 @@
 "country": {"code":"UG","name":"Uganda","slug":"uganda"},
 "status": "provisional",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":149,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":23,"terms":169,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"partial","cutoffStars":19,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":80,"candidates":150,"location":{"complete":false,"completeWithoutGaps":false,"round":1,"termIndex":26,"terms":169,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnk4OTI3NjY5Mg==","name":"plotnine","nameWithOwner":"has2k1/plotnine","url":"https://github.com/has2k1/plotnine","description":"A Grammar of Graphics for Python","stars":4793,"forks":275,"primaryLanguage":"Python","license":{"spdxId":"MIT"},"createdAt":"2017-04-24T19:00:44Z","pushedAt":"2026-11-03T12:08:34Z","archived":false,"owner":{"login":"has2k1","name":"Hassan Kibirige","type":"User","url":"https://github.com/has2k1","location":"Kampala, Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-21"},
   {"rank":2,"id":"R_kgDOLYzwrA","name":"fastapi-beyond-CRUD","nameWithOwner":"jod35/fastapi-beyond-CRUD","url":"https://github.com/jod35/fastapi-beyond-CRUD","description":"This is source code for my FastAPI Beyond CRUD course. A free course I intend on updating very often.","stars":484,"forks":186,"primaryLanguage":"Python","license":null,"createdAt":"2024-02-27T17:16:30Z","pushedAt":"2026-12-02T13:15:33Z","archived":false,"owner":{"login":"jod35","name":"Jonathan Ssali Kiggundu","type":"User","url":"https://github.com/jod35","location":"Bombo Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-22"},
@@ -108,8 +108,8 @@
   {"rank":99,"id":"R_kgDOGwnrQA","name":"flutter_google_maps","nameWithOwner":"isaacpitwa/flutter_google_maps","url":"https://github.com/isaacpitwa/flutter_google_maps","description":"Flutter google maps Example","stars":19,"forks":9,"primaryLanguage":"Dart","license":null,"createdAt":"2022-01-30T09:15:12Z","pushedAt":"2022-04-05T08:17:55Z","archived":false,"owner":{"login":"isaacpitwa","name":"Isaac Pitwa","type":"User","url":"https://github.com/isaacpitwa","location":"kampala,Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"},
   {"rank":100,"id":"R_kgDOGd0i4A","name":"Build-And-Deploy-A-REST-API-With-Flask","nameWithOwner":"jod35/Build-And-Deploy-A-REST-API-With-Flask","url":"https://github.com/jod35/Build-And-Deploy-A-REST-API-With-Flask","description":"This is a repository for a playlist of videos where I teach building RESTful API with Flask and Flask extensions.","stars":19,"forks":9,"primaryLanguage":"Python","license":null,"createdAt":"2021-12-01T17:29:55Z","pushedAt":"2021-12-12T10:09:03Z","archived":false,"owner":{"login":"jod35","name":"Jonathan Ssali Kiggundu","type":"User","url":"https://github.com/jod35","location":"Bombo Uganda","attribution":{"confidence":"high","evidence":"explicit-country-with-place"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "ca9e745361a5e1da",
-"updatedAt": "2026-12-25T11:03:44.649Z",
+"contentHash": "43f1285e88439db2",
+"updatedAt": "2026-12-25T11:39:54.283Z",
 "verifiedOn": "2026-12-20",
-"generatedAt": "2026-12-25T11:03:44.649Z"
+"generatedAt": "2026-12-25T11:39:54.283Z"
 }

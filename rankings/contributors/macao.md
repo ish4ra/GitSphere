@@ -702,8 +702,8 @@
 <tr>
 <td align="right">76</td>
 <td><a href="https://github.com/danielbennett888"><img src="https://avatars.githubusercontent.com/u/300048568?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/danielbennett888"><b>Daniel (Bennett) Bai</b></a><br><sub>&#64;danielbennett888 · 2 followers</sub></td>
-<td align="right"><b>127</b></td>
-<td align="right">115</td>
+<td align="right"><b>126</b></td>
+<td align="right">114</td>
 <td align="right">2</td>
 <td align="right">0</td>
 <td align="right">5</td>
@@ -993,8 +993,8 @@
 | 157 | [Kurt Yang](https://github.com/kurtyang66) <sub>&#64;kurtyang66</sub> | **42** | 16 | 17 | 0 | 1 |
 | 158 | [ZHANG YIXIAO](https://github.com/bosskyj86) <sub>&#64;bosskyj86</sub> | **41** | 39 | 0 | 0 | 0 |
 | 159 | [Init Iris](https://github.com/Ivyhutting) <sub>&#64;Ivyhutting</sub> | **41** | 0 | 0 | 0 | 0 |
-| 160 | [Xu xiaoyan](https://github.com/muhanx8-max) <sub>&#64;muhanx8-max</sub> | **40** | 35 | 0 | 0 | 0 |
-| 161 | [FAN](https://github.com/Ver3ce) <sub>&#64;Ver3ce</sub> | **40** | 35 | 0 | 1 | 0 |
+| 160 | [FAN](https://github.com/Ver3ce) <sub>&#64;Ver3ce</sub> | **40** | 35 | 0 | 1 | 0 |
+| 161 | [Xu xiaoyan](https://github.com/muhanx8-max) <sub>&#64;muhanx8-max</sub> | **40** | 35 | 0 | 0 | 0 |
 | 162 | [Ethan Chen](https://github.com/EthanGD) <sub>&#64;EthanGD</sub> | **40** | 31 | 0 | 0 | 0 |
 | 163 | [Xingfeng LI](https://github.com/xingfengli) <sub>&#64;xingfengli</sub> | **39** | 38 | 0 | 0 | 0 |
 | 164 | [laywang](https://github.com/lay-wang) <sub>&#64;lay-wang</sub> | **39** | 37 | 0 | 0 | 0 |

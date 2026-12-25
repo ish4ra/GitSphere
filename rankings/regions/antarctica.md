@@ -47,7 +47,7 @@
 | 7 | <img src="https://avatars.githubusercontent.com/u/15388928?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/DenzelPenzel"><b>DenzelPenzel</b></a> <sub>&#64;DenzelPenzel</sub> | <b>174</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 8 | <img src="https://avatars.githubusercontent.com/u/4181752?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/ifarbod"><b>iFarbod</b></a> <sub>&#64;ifarbod</sub> | <b>133</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 | 9 | <img src="https://avatars.githubusercontent.com/u/89796393?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/bestruirui"><b>BESTRUI</b></a> <sub>&#64;bestruirui</sub> | <b>129</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
-| 10 | <img src="https://avatars.githubusercontent.com/u/68179735?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/KrLite"><b>KrLite</b></a> <sub>&#64;KrLite</sub> | <b>122</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
+| 10 | <img src="https://avatars.githubusercontent.com/u/68179735?s=40&v=4" width="20" height="20" alt=""> <a href="https://github.com/KrLite"><b>KrLite</b></a> <sub>&#64;KrLite</sub> | <b>121</b> | 🇦🇶 <a href="../developers/antarctica.md">Antarctica</a> |
 
 ### 🔥 Top contributors in Antarctica
 
