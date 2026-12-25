@@ -95,7 +95,7 @@
 <tr>
 <td align="right">11</td>
 <td><a href="https://github.com/graydon"><img src="https://avatars.githubusercontent.com/u/14097?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/graydon"><b>Graydon Hoare</b></a><br><sub>&#64;graydon</sub></td>
-<td align="right"><b>8,149</b></td>
+<td align="right"><b>8,152</b></td>
 <td align="right">620</td>
 <td><sub>Vancouver, BC</sub></td>
 </tr>
@@ -756,7 +756,7 @@
 | 122 | [crow](https://github.com/cr-0w) <sub>&#64;cr-0w</sub> | **1,397** | 3 | <sub>Toronto, ON</sub> |
 | 123 | [chili](https://github.com/planetchili) <sub>&#64;planetchili</sub> | **1,389** | 44 | <sub>Canada</sub> |
 | 124 | [Sam Vermette](https://github.com/samvermette) <sub>&#64;samvermette</sub> | **1,389** | 9 | <sub>Montréal</sub> |
-| 125 | [Taylor Hornby](https://github.com/defuse) <sub>&#64;defuse</sub> | **1,379** | 109 | <sub>Calgary, Canada</sub> |
+| 125 | [Taylor Hornby](https://github.com/defuse) <sub>&#64;defuse</sub> | **1,380** | 109 | <sub>Calgary, Canada</sub> |
 | 126 | [Courtney Claessens](https://github.com/courtneycl) <sub>&#64;courtneycl</sub> | **1,376** | 42 | <sub>Peterborough, Ontario</sub> |
 | 127 | [Jessica Temporal](https://github.com/jtemporal) <sub>&#64;jtemporal</sub> | **1,373** | 151 | <sub>Canada</sub> |
 | 128 | [Rahul Kadyan](https://github.com/znck) <sub>&#64;znck</sub> | **1,360** | 150 | <sub>Vancouver, Canada</sub> |
@@ -1259,9 +1259,9 @@
 | 609 | [will Farrell](https://github.com/willfarrell) <sub>&#64;willfarrell</sub> | **389** | 138 | <sub>Canada</sub> |
 | 610 | [Patrick Connolly](https://github.com/patcon) <sub>&#64;patcon</sub> | **388** | 799 | <sub>Toronto, ON</sub> |
 | 611 | [Jérôme Laban](https://github.com/jeromelaban) <sub>&#64;jeromelaban</sub> | **388** | 72 | <sub>Montreal, Canada</sub> |
-| 612 | [Bereket Semagn](https://github.com/heybereket) <sub>&#64;heybereket</sub> | **388** | 34 | <sub>Toronto, Canada</sub> |
-| 613 | [Lucas Maes](https://github.com/lucas-maes) <sub>&#64;lucas-maes</sub> | **388** | 8 | <sub>Montréal</sub> |
-| 614 | [Christophe Gagnier](https://github.com/Moustachauve) <sub>&#64;Moustachauve</sub> | **387** | 42 | <sub>Quebec, Canada</sub> |
+| 612 | [Christophe Gagnier](https://github.com/Moustachauve) <sub>&#64;Moustachauve</sub> | **388** | 42 | <sub>Quebec, Canada</sub> |
+| 613 | [Bereket Semagn](https://github.com/heybereket) <sub>&#64;heybereket</sub> | **388** | 34 | <sub>Toronto, Canada</sub> |
+| 614 | [Lucas Maes](https://github.com/lucas-maes) <sub>&#64;lucas-maes</sub> | **388** | 8 | <sub>Montréal</sub> |
 | 615 | [Larry Gritz](https://github.com/lgritz) <sub>&#64;lgritz</sub> | **386** | 20 | <sub>Vancouver, BC, Canada</sub> |
 | 616 | [Jeff Morgan](https://github.com/cheezy) <sub>&#64;cheezy</sub> | **383** | 87 | <sub>Toronto, ON Canada</sub> |
 | 617 | [Ramsay](https://github.com/ramsayleung) <sub>&#64;ramsayleung</sub> | **383** | 70 | <sub>/home/ramsay</sub> |

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 765</sub></a> |
+| <a href="../kyrgyzstan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/kyrgyzstan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 773</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -772,7 +772,7 @@
 | 138 | [Nurmatov](https://github.com/Matraim) <sub>&#64;Matraim</sub> | **27** | 8 | <sub>Kyrgyzstan Bishkek</sub> |
 | 139 | [Mr.Zhavlon](https://github.com/zhavlon-khamidov) <sub>&#64;zhavlon-khamidov</sub> | **26** | 27 | <sub>Kyrgyzstan</sub> |
 | 140 | [Rauf Alibakhshov](https://github.com/Alibakhshov) <sub>&#64;Alibakhshov</sub> | **26** | 21 | <sub>Naryn, Kyrgyzstan</sub> |
-| 141 | [Nurmukhammed Kalmamatov](https://github.com/chalshik) <sub>&#64;chalshik</sub> | **26** | 17 | <sub>Kyrgyzstan</sub> |
+| 141 | [Nurmukhammed Kalmamatov](https://github.com/chalshik) <sub>&#64;chalshik</sub> | **26** | 18 | <sub>Kyrgyzstan</sub> |
 | 142 | [Arzybek](https://github.com/arzybekb) <sub>&#64;arzybekb</sub> | **26** | 14 | <sub>Bishkek, Kyrgyzstan</sub> |
 | 143 | [Omurbek Dulatov](https://github.com/oma256) <sub>&#64;oma256</sub> | **26** | 0 | <sub>Bishkek</sub> |
 | 144 | [Timmbaland](https://github.com/halzey-ilc) <sub>&#64;halzey-ilc</sub> | **25** | 56 | <sub>Bishkek</sub> |
@@ -1683,7 +1683,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,272 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,263 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 55 of 89 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

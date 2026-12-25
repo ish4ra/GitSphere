@@ -10,7 +10,7 @@
 
 <sub><a href="./africa.md">🌍 Africa</a> · <a href="./asia.md">🌏 Asia</a> · <a href="./europe.md">🌍 Europe</a> · <a href="./north-america.md">🌎 North America</a> · <b>🌎 South America</b> · <a href="./oceania.md">🌏 Oceania</a> · <a href="./antarctica.md">🧊 Antarctica</a></sub>
 
-| <a href="./south-america.md#-top-repositories-in-south-america">⭐<br><sub>Repositories</sub><br><sub>1,352 ranked · 14 countries</sub></a> | <a href="./south-america.md#-top-developers-in-south-america">👥<br><sub>Developers</sub><br><sub>10,648 ranked · 14 countries</sub></a> | <a href="./south-america.md#-top-contributors-in-south-america">🔥<br><sub>Contributors</sub><br><sub>9,945 ranked · 14 countries</sub></a> |
+| <a href="./south-america.md#-top-repositories-in-south-america">⭐<br><sub>Repositories</sub><br><sub>1,352 ranked · 14 countries</sub></a> | <a href="./south-america.md#-top-developers-in-south-america">👥<br><sub>Developers</sub><br><sub>10,648 ranked · 14 countries</sub></a> | <a href="./south-america.md#-top-contributors-in-south-america">🔥<br><sub>Contributors</sub><br><sub>9,968 ranked · 14 countries</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -70,15 +70,15 @@ Every country of South America side by side. Select a count to open that ranking
 
 | Country | ⭐ Repositories | Combined ★ | 👥 Developers | 🔥 Contributors |
 | :-- | --: | --: | --: | --: |
-| 🇧🇷 <a href="../brazil.md">Brazil</a> | 🟢 <a href="../brazil.md">100</a> | 1.2M | 🟢 <a href="../developers/brazil.md">1,000</a> | 🟡 <a href="../contributors/brazil.md">933</a> |
+| 🇧🇷 <a href="../brazil.md">Brazil</a> | 🟢 <a href="../brazil.md">100</a> | 1.2M | 🟢 <a href="../developers/brazil.md">1,000</a> | 🟡 <a href="../contributors/brazil.md">940</a> |
 | 🇦🇷 <a href="../argentina.md">Argentina</a> | 🟢 <a href="../argentina.md">100</a> | 266k | 🟡 <a href="../developers/argentina.md">1,000</a> | 🟡 <a href="../contributors/argentina.md">1,000</a> |
 | 🇨🇴 <a href="../colombia.md">Colombia</a> | 🟢 <a href="../colombia.md">100</a> | 80k | 🟡 <a href="../developers/colombia.md">1,000</a> | 🟡 <a href="../contributors/colombia.md">1,000</a> |
-| 🇵🇪 <a href="../peru.md">Peru</a> | 🟢 <a href="../peru.md">100</a> | 73k | 🟡 <a href="../developers/peru.md">1,000</a> | 🟡 <a href="../contributors/peru.md">999</a> |
-| 🇺🇾 <a href="../uruguay.md">Uruguay</a> | 🟢 <a href="../uruguay.md">100</a> | 70k | 🟡 <a href="../developers/uruguay.md">1,000</a> | 🟡 <a href="../contributors/uruguay.md">880</a> |
+| 🇵🇪 <a href="../peru.md">Peru</a> | 🟢 <a href="../peru.md">100</a> | 73k | 🟡 <a href="../developers/peru.md">1,000</a> | 🟡 <a href="../contributors/peru.md">1,000</a> |
+| 🇺🇾 <a href="../uruguay.md">Uruguay</a> | 🟢 <a href="../uruguay.md">100</a> | 70k | 🟡 <a href="../developers/uruguay.md">1,000</a> | 🟡 <a href="../contributors/uruguay.md">885</a> |
 | 🇨🇱 <a href="../chile.md">Chile</a> | 🟢 <a href="../chile.md">100</a> | 68k | 🟡 <a href="../developers/chile.md">1,000</a> | 🟡 <a href="../contributors/chile.md">1,000</a> |
 | 🇪🇨 <a href="../ecuador.md">Ecuador</a> | 🟢 <a href="../ecuador.md">100</a> | 53k | 🟡 <a href="../developers/ecuador.md">1,000</a> | 🟡 <a href="../contributors/ecuador.md">1,000</a> |
-| 🇵🇾 <a href="../paraguay.md">Paraguay</a> | 🟡 <a href="../paraguay.md">100</a> | 32k | 🟡 <a href="../developers/paraguay.md">1,000</a> | 🟡 <a href="../contributors/paraguay.md">934</a> |
-| 🇻🇪 <a href="../venezuela.md">Venezuela</a> | 🟡 <a href="../venezuela.md">100</a> | 30k | 🟡 <a href="../developers/venezuela.md">1,000</a> | 🟡 <a href="../contributors/venezuela.md">962</a> |
+| 🇵🇾 <a href="../paraguay.md">Paraguay</a> | 🟡 <a href="../paraguay.md">100</a> | 32k | 🟡 <a href="../developers/paraguay.md">1,000</a> | 🟡 <a href="../contributors/paraguay.md">938</a> |
+| 🇻🇪 <a href="../venezuela.md">Venezuela</a> | 🟡 <a href="../venezuela.md">100</a> | 30k | 🟡 <a href="../developers/venezuela.md">1,000</a> | 🟡 <a href="../contributors/venezuela.md">968</a> |
 | 🇧🇴 <a href="../bolivia.md">Bolivia</a> | 🟡 <a href="../bolivia.md">100</a> | 16k | 🟡 <a href="../developers/bolivia.md">1,000</a> | 🟡 <a href="../contributors/bolivia.md">1,000</a> |
 | 🇬🇫 <a href="../french-guiana.md">French Guiana</a> | 🟢 <a href="../french-guiana.md">100</a> | 3.4k | 🟢 <a href="../developers/french-guiana.md">80</a> | 🟢 <a href="../contributors/french-guiana.md">32</a> |
 | 🇬🇾 <a href="../guyana.md">Guyana</a> | 🟡 <a href="../guyana.md">100</a> | 1.5k | 🟢 <a href="../developers/guyana.md">282</a> | 🟢 <a href="../contributors/guyana.md">109</a> |

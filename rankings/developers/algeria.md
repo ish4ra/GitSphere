@@ -776,7 +776,7 @@
 | 142 | [Walid Lamraoui](https://github.com/dzc0d3r) <sub>&#64;dzc0d3r</sub> | **113** | 194 | <sub>Algiers, Algeria</sub> |
 | 143 | [Sami Mazouz](https://github.com/SychO9) <sub>&#64;SychO9</sub> | **113** | 62 | <sub>Algeria</sub> |
 | 144 | [Syphax Ait oubelli](https://github.com/syphh) <sub>&#64;syphh</sub> | **113** | 17 | <sub>Algiers</sub> |
-| 145 | [Amine Khalil](https://github.com/kittisaksrisuwan) <sub>&#64;kittisaksrisuwan</sub> | **112** | 15 | <sub>Algiers, Algeria</sub> |
+| 145 | [Amine Khalil](https://github.com/kittisaksrisuwan) <sub>&#64;kittisaksrisuwan</sub> | **113** | 15 | <sub>Algiers, Algeria</sub> |
 | 146 | [Ayoub Benderdouch](https://github.com/Ayoubbenderdouch) <sub>&#64;Ayoubbenderdouch</sub> | **111** | 115 | <sub>Algerien</sub> |
 | 147 | [Mouayed Keziz](https://github.com/mouayed-keziz) <sub>&#64;mouayed-keziz</sub> | **110** | 51 | <sub>Khenchela, Algeria</sub> |
 | 148 | [Tayeb](https://github.com/lumbrjx) <sub>&#64;lumbrjx</sub> | **110** | 47 | <sub>Algeria</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,178 attributed developers are tracked; the cutoff is 18 followers.
+- Organizations are excluded. 2,169 attributed developers are tracked; the cutoff is 18 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -969,9 +969,9 @@
 | 327 | [devstone](https://github.com/Nahee-Park) <sub>&#64;Nahee-Park</sub> | **302** | 77 | <sub>Seoul, Republic of South Korea</sub> |
 | 328 | [전창욱](https://github.com/changwookjun) <sub>&#64;changwookjun</sub> | **302** | 21 | <sub>Korea</sub> |
 | 329 | [YeonJuan](https://github.com/yeonjuan) <sub>&#64;yeonjuan</sub> | **301** | 44 | <sub>South Korea</sub> |
-| 330 | [Kurt](https://github.com/breath103) <sub>&#64;breath103</sub> | **301** | 43 | <sub>Seoul, Korea</sub> |
-| 331 | [Hyejin Kim](https://github.com/KellyKimHyeJin) <sub>&#64;KellyKimHyeJin</sub> | **301** | 15 | <sub>South Korea</sub> |
-| 332 | [달리는 다람쥐](https://github.com/KamaTAEWOO) <sub>&#64;KamaTAEWOO</sub> | **300** | 68 | <sub>Seoul</sub> |
+| 330 | [Hyejin Kim](https://github.com/KellyKimHyeJin) <sub>&#64;KellyKimHyeJin</sub> | **301** | 15 | <sub>South Korea</sub> |
+| 331 | [달리는 다람쥐](https://github.com/KamaTAEWOO) <sub>&#64;KamaTAEWOO</sub> | **300** | 68 | <sub>Seoul</sub> |
+| 332 | [Kurt](https://github.com/breath103) <sub>&#64;breath103</sub> | **300** | 43 | <sub>Seoul, Korea</sub> |
 | 333 | [Hyeon9mak](https://github.com/Hyeon9mak) <sub>&#64;Hyeon9mak</sub> | **299** | 98 | <sub>Seoul / South Korea</sub> |
 | 334 | [Ye-Chan Kang](https://github.com/kyechan99) <sub>&#64;kyechan99</sub> | **298** | 40 | <sub>Seoul</sub> |
 | 335 | [Hyungjin Chung](https://github.com/hyungjin-chung) <sub>&#64;hyungjin-chung</sub> | **298** | 17 | <sub>Seoul, Korea</sub> |

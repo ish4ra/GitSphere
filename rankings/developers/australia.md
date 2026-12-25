@@ -130,7 +130,7 @@
 <tr>
 <td align="right">16</td>
 <td><a href="https://github.com/hakluke"><img src="https://avatars.githubusercontent.com/u/13975395?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/hakluke"><b>Luke Stephens (hakluke)</b></a><br><sub>&#64;hakluke</sub></td>
-<td align="right"><b>3,506</b></td>
+<td align="right"><b>3,505</b></td>
 <td align="right">69</td>
 <td><sub>Australia</sub></td>
 </tr>
@@ -613,7 +613,7 @@
 <tr>
 <td align="right">85</td>
 <td><a href="https://github.com/stenzek"><img src="https://avatars.githubusercontent.com/u/11288319?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/stenzek"><b>Connor McLaughlin</b></a><br><sub>&#64;stenzek</sub></td>
-<td align="right"><b>1,162</b></td>
+<td align="right"><b>1,163</b></td>
 <td align="right">29</td>
 <td><sub>Brisbane, Australia</sub></td>
 </tr>
@@ -1354,9 +1354,9 @@
 | 704 | [Sarah Reichelt](https://github.com/trozware) <sub>&#64;trozware</sub> | **213** | 53 | <sub>Australia</sub> |
 | 705 | [James Ferguson](https://github.com/Psy-Fer) <sub>&#64;Psy-Fer</sub> | **213** | 50 | <sub>Sydney, Australia</sub> |
 | 706 | [Mehdi Khalili](https://github.com/MehdiK) <sub>&#64;MehdiK</sub> | **213** | 28 | <sub>Brisbane</sub> |
-| 707 | [Farhad Yasir](https://github.com/nutboltu) <sub>&#64;nutboltu</sub> | **212** | 59 | <sub>Sydney</sub> |
-| 708 | [Zafer Atakli](https://github.com/zaferatakli) <sub>&#64;zaferatakli</sub> | **212** | 28 | <sub>Sydney</sub> |
-| 709 | [Sam](https://github.com/SamG-Coder) <sub>&#64;SamG-Coder</sub> | **211** | 184 | <sub>Australia</sub> |
+| 707 | [Sam](https://github.com/SamG-Coder) <sub>&#64;SamG-Coder</sub> | **212** | 184 | <sub>Australia</sub> |
+| 708 | [Farhad Yasir](https://github.com/nutboltu) <sub>&#64;nutboltu</sub> | **212** | 59 | <sub>Sydney</sub> |
+| 709 | [Zafer Atakli](https://github.com/zaferatakli) <sub>&#64;zaferatakli</sub> | **212** | 28 | <sub>Sydney</sub> |
 | 710 | [Luke Lowrey](https://github.com/lukencode) <sub>&#64;lukencode</sub> | **211** | 33 | <sub>Brisbane, Australia</sub> |
 | 711 | [Lucas Cullen](https://github.com/bitcoinbrisbane) <sub>&#64;bitcoinbrisbane</sub> | **210** | 321 | <sub>Brisbane, Australia</sub> |
 | 712 | [Jaci Brunning](https://github.com/JaciBrunning) <sub>&#64;JaciBrunning</sub> | **210** | 88 | <sub>Canberra, ACT</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,479 attributed developers are tracked; the cutoff is 154 followers.
+- Organizations are excluded. 2,496 attributed developers are tracked; the cutoff is 154 followers.
 - **Location discovery:** term 0 of 124 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

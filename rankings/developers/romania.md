@@ -1643,19 +1643,19 @@
 | 985 | [Petre Radu Cătălin](https://github.com/LunaLynx12) <sub>&#64;LunaLynx12</sub> | **26** | 51 | <sub>Brașov, Romania</sub> |
 | 986 | [Gabriel C. Troia](https://github.com/GabrielCTroia) <sub>&#64;GabrielCTroia</sub> | **26** | 46 | <sub>Romania</sub> |
 | 987 | [TBog](https://github.com/TBog) <sub>&#64;TBog</sub> | **26** | 43 | <sub>Romania</sub> |
-| 988 | [Gheorghe Daniel](https://github.com/the-codepunker) <sub>&#64;the-codepunker</sub> | **26** | 36 | <sub>Targoviste, Romania</sub> |
-| 989 | [Daniela Craciun](https://github.com/danielacraciun) <sub>&#64;danielacraciun</sub> | **26** | 35 | <sub>Cluj-Napoca, Romania</sub> |
-| 990 | [Cristina Lare](https://github.com/cristinalare) <sub>&#64;cristinalare</sub> | **26** | 34 | <sub>Bucharest, Romania</sub> |
-| 991 | [Stefan Taranu](https://github.com/igniter85) <sub>&#64;igniter85</sub> | **26** | 34 | <sub>Bucharest, Romania</sub> |
-| 992 | [THEO0808](https://github.com/TeodorLepadatu) <sub>&#64;TeodorLepadatu</sub> | **26** | 33 | <sub>Bucharest, Romania</sub> |
-| 993 | [Zoltan Czako](https://github.com/CzakoZoltan08) <sub>&#64;CzakoZoltan08</sub> | **26** | 29 | <sub>Cluj-Napoca, Romania</sub> |
-| 994 | [Mircea Gabriel Dumitrescu](https://github.com/MirceaDumitrescu) <sub>&#64;MirceaDumitrescu</sub> | **26** | 27 | <sub>Romania</sub> |
-| 995 | [Balan Gheorghe](https://github.com/balangheorghe) <sub>&#64;balangheorghe</sub> | **26** | 26 | <sub>Iasi, Romania</sub> |
-| 996 | [Lorand Gombos](https://github.com/glorand) <sub>&#64;glorand</sub> | **26** | 25 | <sub>Romania</sub> |
-| 997 | [Alexandru Popa](https://github.com/zanderp) <sub>&#64;zanderp</sub> | **26** | 24 | <sub>Romania</sub> |
-| 998 | [Razvan Zamfir](https://github.com/Ajax30) <sub>&#64;Ajax30</sub> | **26** | 21 | <sub>Bucharest, Romania</sub> |
-| 999 | [Alex Burdușel](https://github.com/AlexBurdu) <sub>&#64;AlexBurdu</sub> | **26** | 21 | <sub>Bucharest, Romania</sub> |
-| 1000 | [Dan ALEXANDRU](https://github.com/xR86) <sub>&#64;xR86</sub> | **26** | 21 | <sub>Iasi, Romania</sub> |
+| 988 | [Daniela Craciun](https://github.com/danielacraciun) <sub>&#64;danielacraciun</sub> | **26** | 35 | <sub>Cluj-Napoca, Romania</sub> |
+| 989 | [Cristina Lare](https://github.com/cristinalare) <sub>&#64;cristinalare</sub> | **26** | 34 | <sub>Bucharest, Romania</sub> |
+| 990 | [Stefan Taranu](https://github.com/igniter85) <sub>&#64;igniter85</sub> | **26** | 34 | <sub>Bucharest, Romania</sub> |
+| 991 | [THEO0808](https://github.com/TeodorLepadatu) <sub>&#64;TeodorLepadatu</sub> | **26** | 33 | <sub>Bucharest, Romania</sub> |
+| 992 | [Zoltan Czako](https://github.com/CzakoZoltan08) <sub>&#64;CzakoZoltan08</sub> | **26** | 29 | <sub>Cluj-Napoca, Romania</sub> |
+| 993 | [Mircea Gabriel Dumitrescu](https://github.com/MirceaDumitrescu) <sub>&#64;MirceaDumitrescu</sub> | **26** | 27 | <sub>Romania</sub> |
+| 994 | [Balan Gheorghe](https://github.com/balangheorghe) <sub>&#64;balangheorghe</sub> | **26** | 26 | <sub>Iasi, Romania</sub> |
+| 995 | [Lorand Gombos](https://github.com/glorand) <sub>&#64;glorand</sub> | **26** | 25 | <sub>Romania</sub> |
+| 996 | [Alexandru Popa](https://github.com/zanderp) <sub>&#64;zanderp</sub> | **26** | 24 | <sub>Romania</sub> |
+| 997 | [Razvan Zamfir](https://github.com/Ajax30) <sub>&#64;Ajax30</sub> | **26** | 21 | <sub>Bucharest, Romania</sub> |
+| 998 | [Alex Burdușel](https://github.com/AlexBurdu) <sub>&#64;AlexBurdu</sub> | **26** | 21 | <sub>Bucharest, Romania</sub> |
+| 999 | [Dan ALEXANDRU](https://github.com/xR86) <sub>&#64;xR86</sub> | **26** | 21 | <sub>Iasi, Romania</sub> |
+| 1000 | [Valentin Radulescu](https://github.com/RadValentin) <sub>&#64;RadValentin</sub> | **26** | 20 | <sub>Bucharest</sub> |
 
 </details>
 
@@ -1666,7 +1666,7 @@
 
 | City | Developers | | Best ranked |
 | :-- | --: | :-- | :-- |
-| Bucharest | 325 | ████████ | #2 <a href="https://github.com/eugenp">&#64;eugenp</a> |
+| Bucharest | 326 | ████████ | #2 <a href="https://github.com/eugenp">&#64;eugenp</a> |
 | Cluj-Napoca | 93 | ██▎ | #3 <a href="https://github.com/vladmihalcea">&#64;vladmihalcea</a> |
 | Timisoara | 41 | █ | #70 <a href="https://github.com/danpdc">&#64;danpdc</a> |
 | Iasi | 40 | █ | #13 <a href="https://github.com/RomulusMirauta">&#64;RomulusMirauta</a> |

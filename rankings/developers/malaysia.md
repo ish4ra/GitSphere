@@ -796,12 +796,12 @@
 | 162 | [Josep Curto](https://github.com/josepcurto) <sub>&#64;josepcurto</sub> | **117** | 16 | <sub>Malaysia</sub> |
 | 163 | [AqFad](https://github.com/AqFad2811) <sub>&#64;AqFad2811</sub> | **117** | 11 | <sub>Malaysia</sub> |
 | 164 | [Fathul Fahmy](https://github.com/fathulfahmy) <sub>&#64;fathulfahmy</sub> | **116** | 27 | <sub>Malaysia</sub> |
-| 165 | [Abdullah](https://github.com/oalhassanqt) <sub>&#64;oalhassanqt</sub> | **115** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 165 | [Abdullah](https://github.com/oalhassanqt) <sub>&#64;oalhassanqt</sub> | **116** | 15 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 166 | [Lars Boegild Thomsen](https://github.com/lbthomsen) <sub>&#64;lbthomsen</sub> | **114** | 355 | <sub>Kuala Lumpur, Malaysia</sub> |
 | 167 | [Melvin Chia](https://github.com/melvinchia3636) <sub>&#64;melvinchia3636</sub> | **114** | 230 | <sub>Johor, Malaysia</sub> |
 | 168 | [Wan Zulkarnain](https://github.com/wzul) <sub>&#64;wzul</sub> | **114** | 122 | <sub>Malaysia</sub> |
 | 169 | [soulchild](https://github.com/cupnoodle) <sub>&#64;cupnoodle</sub> | **114** | 114 | <sub>Kuala Lumpur, Malaysia</sub> |
-| 170 | [Hafiq](https://github.com/afiqiqmal) <sub>&#64;afiqiqmal</sub> | **114** | 110 | <sub>Malaysia</sub> |
+| 170 | [Hafiq](https://github.com/afiqiqmal) <sub>&#64;afiqiqmal</sub> | **114** | 111 | <sub>Malaysia</sub> |
 | 171 | [Jawish Hameed](https://github.com/jawish) <sub>&#64;jawish</sub> | **113** | 63 | <sub>Malaysia</sub> |
 | 172 | [Sugakesshaa](https://github.com/bheatleyyy) <sub>&#64;bheatleyyy</sub> | **113** | 57 | <sub>Malaysia</sub> |
 | 173 | [Tarmizi Adam](https://github.com/tarmiziAdam2005) <sub>&#64;tarmiziAdam2005</sub> | **112** | 83 | <sub>Malaysia</sub> |
@@ -1181,8 +1181,8 @@
 | 531 | [Ray Gan Boon Kit](https://github.com/Ganthology) <sub>&#64;Ganthology</sub> | **40** | 88 | <sub>Malaysia</sub> |
 | 532 | [Francis Hor](https://github.com/onimusya) <sub>&#64;onimusya</sub> | **40** | 78 | <sub>Malaysia</sub> |
 | 533 | [Khirulnizam Abd Rahman](https://github.com/khirulnizam) <sub>&#64;khirulnizam</sub> | **40** | 53 | <sub>Bangi, Selangor, Malaysia</sub> |
-| 534 | [Fatini Nadhirah](https://github.com/FTiniNadhirah) <sub>&#64;FTiniNadhirah</sub> | **40** | 43 | <sub>Malaysia</sub> |
-| 535 | [Faiz Khairi](https://github.com/faizkhairi) <sub>&#64;faizkhairi</sub> | **40** | 39 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 534 | [Faiz Khairi](https://github.com/faizkhairi) <sub>&#64;faizkhairi</sub> | **40** | 49 | <sub>Kuala Lumpur, Malaysia</sub> |
+| 535 | [Fatini Nadhirah](https://github.com/FTiniNadhirah) <sub>&#64;FTiniNadhirah</sub> | **40** | 43 | <sub>Malaysia</sub> |
 | 536 | [Didarul Islam](https://github.com/didarul-codes) <sub>&#64;didarul-codes</sub> | **40** | 33 | <sub>Malaysia</sub> |
 | 537 | [Koh Jun Dong](https://github.com/KohGeek) <sub>&#64;KohGeek</sub> | **40** | 31 | <sub>Malaysia</sub> |
 | 538 | [LiewKuanYung](https://github.com/LiewKuanYung) <sub>&#64;LiewKuanYung</sub> | **40** | 28 | <sub>Malaysia Cyberjaya</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,397 attributed developers are tracked; the cutoff is 23 followers.
+- Organizations are excluded. 2,388 attributed developers are tracked; the cutoff is 23 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

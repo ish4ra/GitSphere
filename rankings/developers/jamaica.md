@@ -777,7 +777,7 @@
 | 143 | [Mario Dennis](https://github.com/mdennis10) <sub>&#64;mdennis10</sub> | **12** | 11 | <sub>Jamaica</sub> |
 | 144 | [Brandon](https://github.com/bfranklyn) <sub>&#64;bfranklyn</sub> | **12** | 2 | <sub>Kingston, Jamaica</sub> |
 | 145 | [KG](https://github.com/hackerrithm) <sub>&#64;hackerrithm</sub> | **11** | 72 | <sub>Jamaica</sub> |
-| 146 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **11** | 59 | <sub>Jamaica</sub> |
+| 146 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **11** | 60 | <sub>Jamaica</sub> |
 | 147 | [Raniel Brown](https://github.com/klasikcorp30) <sub>&#64;klasikcorp30</sub> | **11** | 53 | <sub>Kingston, Jamaica</sub> |
 | 148 | [RMWilson](https://github.com/Richardmwilson191) <sub>&#64;Richardmwilson191</sub> | **11** | 42 | <sub>Jamaica</sub> |
 | 149 | [Akinyele Thompson](https://github.com/akinyele) <sub>&#64;akinyele</sub> | **11** | 38 | <sub>Kinston, Jamaica</sub> |

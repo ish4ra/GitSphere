@@ -6,14 +6,14 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Contributors</a> › <a href="../regions/africa.md">🌍 Africa</a> › Northern Africa</sub>
 
-| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 677</sub> |
+| <a href="../libya.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | <a href="../developers/libya.md">👥<br><sub>Developers</sub><br><sub>🟢 1,000</sub></a> | 🔥<br><sub><b>Contributors</b></sub><br><sub>🟡 678</sub> |
 | :---: | :---: | :---: |
 
 </div>
 
 <div align="center">
 
-<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>677</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;212k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LY.json">JSON</a>
+<sub>Status</sub>&nbsp;🟡&nbsp;Provisional &nbsp;·&nbsp; <sub>Contributors</sub>&nbsp;<b>678</b> &nbsp;·&nbsp; <sub>Total&nbsp;contributions</sub>&nbsp;212k &nbsp;·&nbsp; <sub>Oldest&nbsp;verification</sub>&nbsp;12&nbsp;Dec&nbsp;2026 &nbsp;·&nbsp; <sub>Data</sub>&nbsp;<a href="../../data/contributors/LY.json">JSON</a>
 
 </div>
 
@@ -927,7 +927,7 @@
 </tbody>
 </table>
 
-### Ranks 101–677
+### Ranks 101–678
 
 <details>
 <summary><b>Ranks 101–250</b></summary>
@@ -1346,7 +1346,7 @@
 </details>
 
 <details>
-<summary><b>Ranks 501–677</b></summary>
+<summary><b>Ranks 501–678</b></summary>
 
 | # | Developer | Contributions | Commits | PRs | Reviews | Issues |
 | --: | :-- | --: | --: | --: | --: | --: |
@@ -1509,24 +1509,25 @@
 | 657 | [Marwa Bashir](https://github.com/marwa-01) <sub>&#64;marwa-01</sub> | **1** | 0 | 0 | 0 | 0 |
 | 658 | [mawadda Alwirfalli](https://github.com/mawaddaalwirfalli) <sub>&#64;mawaddaalwirfalli</sub> | **1** | 0 | 0 | 0 | 0 |
 | 659 | [saja altajory](https://github.com/saja-altajory) <sub>&#64;saja-altajory</sub> | **1** | 0 | 0 | 0 | 0 |
-| 660 | [wessamelgammoudi](https://github.com/wessam1313) <sub>&#64;wessam1313</sub> | **1** | 0 | 0 | 0 | 0 |
-| 661 | [Zayn Khalifa](https://github.com/ZaynKhalifa) <sub>&#64;ZaynKhalifa</sub> | **1** | 0 | 0 | 0 | 0 |
-| 662 | [احمد عمر معيوف](https://github.com/AhmedMayouf02) <sub>&#64;AhmedMayouf02</sub> | **1** | 0 | 0 | 0 | 0 |
-| 663 | [Ahmed Mohammed](https://github.com/ahmedpato) <sub>&#64;ahmedpato</sub> | **1** | 0 | 0 | 0 | 0 |
-| 664 | [mousa rashid](https://github.com/albajoori) <sub>&#64;albajoori</sub> | **1** | 0 | 0 | 0 | 0 |
-| 665 | [Mohammed Alshuhoubi](https://github.com/Alshuhoubi) <sub>&#64;Alshuhoubi</sub> | **1** | 0 | 0 | 0 | 0 |
-| 666 | [Home](https://github.com/hashim-aljaziri) <sub>&#64;hashim-aljaziri</sub> | **1** | 0 | 0 | 0 | 0 |
-| 667 | [xhyena](https://github.com/hatemsms) <sub>&#64;hatemsms</sub> | **1** | 0 | 0 | 0 | 1 |
-| 668 | [Hesham Buhedma](https://github.com/hbuhidma) <sub>&#64;hbuhidma</sub> | **1** | 0 | 0 | 0 | 0 |
-| 669 | [hossam alosta](https://github.com/hossamalosta4-star) <sub>&#64;hossamalosta4-star</sub> | **1** | 0 | 0 | 0 | 0 |
-| 670 | [Mahmoud hamdan](https://github.com/Matrix0day) <sub>&#64;Matrix0day</sub> | **1** | 0 | 0 | 0 | 0 |
-| 671 | [mohammedsulimany](https://github.com/MSulimany) <sub>&#64;MSulimany</sub> | **1** | 0 | 0 | 0 | 0 |
-| 672 | [muad98alarowd](https://github.com/muad98alarowd) <sub>&#64;muad98alarowd</sub> | **1** | 0 | 0 | 0 | 0 |
-| 673 | [Ali S.](https://github.com/repaste) <sub>&#64;repaste</sub> | **1** | 0 | 0 | 0 | 0 |
-| 674 | [Rokayia Abdelhamed](https://github.com/Rokayia89) <sub>&#64;Rokayia89</sub> | **1** | 0 | 0 | 0 | 0 |
-| 675 | [shaden](https://github.com/shaden361-max) <sub>&#64;shaden361-max</sub> | **1** | 0 | 0 | 0 | 0 |
-| 676 | [M&#95;key](https://github.com/TOMXTOOM) <sub>&#64;TOMXTOOM</sub> | **1** | 0 | 0 | 0 | 0 |
-| 677 | [trox](https://github.com/trox2001) <sub>&#64;trox2001</sub> | **1** | 0 | 0 | 0 | 0 |
+| 660 | [SpokenEnglish](https://github.com/SpokenEnglishly) <sub>&#64;SpokenEnglishly</sub> | **1** | 0 | 0 | 0 | 0 |
+| 661 | [wessamelgammoudi](https://github.com/wessam1313) <sub>&#64;wessam1313</sub> | **1** | 0 | 0 | 0 | 0 |
+| 662 | [Zayn Khalifa](https://github.com/ZaynKhalifa) <sub>&#64;ZaynKhalifa</sub> | **1** | 0 | 0 | 0 | 0 |
+| 663 | [احمد عمر معيوف](https://github.com/AhmedMayouf02) <sub>&#64;AhmedMayouf02</sub> | **1** | 0 | 0 | 0 | 0 |
+| 664 | [Ahmed Mohammed](https://github.com/ahmedpato) <sub>&#64;ahmedpato</sub> | **1** | 0 | 0 | 0 | 0 |
+| 665 | [mousa rashid](https://github.com/albajoori) <sub>&#64;albajoori</sub> | **1** | 0 | 0 | 0 | 0 |
+| 666 | [Mohammed Alshuhoubi](https://github.com/Alshuhoubi) <sub>&#64;Alshuhoubi</sub> | **1** | 0 | 0 | 0 | 0 |
+| 667 | [Home](https://github.com/hashim-aljaziri) <sub>&#64;hashim-aljaziri</sub> | **1** | 0 | 0 | 0 | 0 |
+| 668 | [xhyena](https://github.com/hatemsms) <sub>&#64;hatemsms</sub> | **1** | 0 | 0 | 0 | 1 |
+| 669 | [Hesham Buhedma](https://github.com/hbuhidma) <sub>&#64;hbuhidma</sub> | **1** | 0 | 0 | 0 | 0 |
+| 670 | [hossam alosta](https://github.com/hossamalosta4-star) <sub>&#64;hossamalosta4-star</sub> | **1** | 0 | 0 | 0 | 0 |
+| 671 | [Mahmoud hamdan](https://github.com/Matrix0day) <sub>&#64;Matrix0day</sub> | **1** | 0 | 0 | 0 | 0 |
+| 672 | [mohammedsulimany](https://github.com/MSulimany) <sub>&#64;MSulimany</sub> | **1** | 0 | 0 | 0 | 0 |
+| 673 | [muad98alarowd](https://github.com/muad98alarowd) <sub>&#64;muad98alarowd</sub> | **1** | 0 | 0 | 0 | 0 |
+| 674 | [Ali S.](https://github.com/repaste) <sub>&#64;repaste</sub> | **1** | 0 | 0 | 0 | 0 |
+| 675 | [Rokayia Abdelhamed](https://github.com/Rokayia89) <sub>&#64;Rokayia89</sub> | **1** | 0 | 0 | 0 | 0 |
+| 676 | [shaden](https://github.com/shaden361-max) <sub>&#64;shaden361-max</sub> | **1** | 0 | 0 | 0 | 0 |
+| 677 | [M&#95;key](https://github.com/TOMXTOOM) <sub>&#64;TOMXTOOM</sub> | **1** | 0 | 0 | 0 | 0 |
+| 678 | [trox](https://github.com/trox2001) <sub>&#64;trox2001</sub> | **1** | 0 | 0 | 0 | 0 |
 
 </details>
 
@@ -1590,7 +1591,7 @@
 <summary><b>Coverage and methodology</b></summary>
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
-- **Measured:** 1,312 of 1,340 discovered developers (28 awaiting measurement).
+- **Measured:** 1,318 of 1,337 discovered developers (19 awaiting measurement).
 - **Public contributions** = contribution-calendar total minus restricted (private) contributions, over a rolling 12-month window. This is not a lifetime count and not commits alone.
 - Candidates are discovered independently of follower counts, but GitSphere cannot enumerate every GitHub account, so this ranking is not exhaustive.
 - **Location discovery:** round completed 24 Dec 2026.

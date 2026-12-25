@@ -1214,22 +1214,22 @@
 | 370 | [LEPE MONGANZA NGAIMA](https://github.com/gina-moon) <sub>&#64;gina-moon</sub> | **5** | 2 | 0 | 0 | 1 |
 | 371 | [MOUANDZA NGOUALA Jolivier](https://github.com/Jolivier-MOUANDZA-NGOUALA) <sub>&#64;Jolivier-MOUANDZA-NGOUALA</sub> | **5** | 2 | 0 | 0 | 1 |
 | 372 | [Patient Mwepu](https://github.com/patientmwepu9-oss) <sub>&#64;patientmwepu9-oss</sub> | **5** | 2 | 0 | 0 | 0 |
-| 373 | [Yves NDINGA](https://github.com/yndinga) <sub>&#64;yndinga</sub> | **5** | 0 | 1 | 0 | 0 |
-| 374 | [DG Club Officiel](https://github.com/dgclub242) <sub>&#64;dgclub242</sub> | **5** | 0 | 0 | 0 | 0 |
-| 375 | [𝐓𝐇𝐀𝐋𝐘⚜️](https://github.com/THALY-NGORO) <sub>&#64;THALY-NGORO</sub> | **4** | 3 | 0 | 0 | 0 |
-| 376 | [MasterKash](https://github.com/kash26) <sub>&#64;kash26</sub> | **4** | 3 | 0 | 0 | 0 |
-| 377 | [Curtis Mukumba](https://github.com/CMukumba) <sub>&#64;CMukumba</sub> | **4** | 3 | 0 | 0 | 0 |
-| 378 | [daniel KB](https://github.com/Daniel-kabuyaya) <sub>&#64;Daniel-kabuyaya</sub> | **4** | 3 | 0 | 0 | 0 |
-| 379 | [Romeldy-Barlot](https://github.com/Barlot-Maker) <sub>&#64;Barlot-Maker</sub> | **4** | 2 | 0 | 0 | 0 |
-| 380 | [Celord Koumou](https://github.com/celordkoumou3-cell) <sub>&#64;celordkoumou3-cell</sub> | **4** | 2 | 0 | 0 | 0 |
-| 381 | [Thierry Exaucé Judhlain NGOUALA MBOUNGOU](https://github.com/judhlain02) <sub>&#64;judhlain02</sub> | **4** | 2 | 0 | 0 | 0 |
-| 382 | [DeeAkarl87](https://github.com/Dee-A-karl87) <sub>&#64;Dee-A-karl87</sub> | **4** | 2 | 0 | 0 | 0 |
-| 383 | [Greak Kayembe](https://github.com/GreakKayembe) <sub>&#64;GreakKayembe</sub> | **4** | 2 | 1 | 0 | 0 |
-| 384 | [norbert&#95;balisha](https://github.com/norbertbalisha0) <sub>&#64;norbertbalisha0</sub> | **4** | 2 | 0 | 0 | 0 |
-| 385 | [only humber](https://github.com/princemakita) <sub>&#64;princemakita</sub> | **4** | 2 | 0 | 0 | 0 |
-| 386 | [Albin&#95;Mp](https://github.com/yuangboy) <sub>&#64;yuangboy</sub> | **4** | 2 | 0 | 0 | 0 |
-| 387 | [Précieux Assako](https://github.com/duvoirpou) <sub>&#64;duvoirpou</sub> | **4** | 1 | 1 | 0 | 0 |
-| 388 | [Joel](https://github.com/joelkab90) <sub>&#64;joelkab90</sub> | **4** | 1 | 0 | 0 | 0 |
+| 373 | [Joel](https://github.com/joelkab90) <sub>&#64;joelkab90</sub> | **5** | 1 | 0 | 0 | 0 |
+| 374 | [Yves NDINGA](https://github.com/yndinga) <sub>&#64;yndinga</sub> | **5** | 0 | 1 | 0 | 0 |
+| 375 | [DG Club Officiel](https://github.com/dgclub242) <sub>&#64;dgclub242</sub> | **5** | 0 | 0 | 0 | 0 |
+| 376 | [𝐓𝐇𝐀𝐋𝐘⚜️](https://github.com/THALY-NGORO) <sub>&#64;THALY-NGORO</sub> | **4** | 3 | 0 | 0 | 0 |
+| 377 | [MasterKash](https://github.com/kash26) <sub>&#64;kash26</sub> | **4** | 3 | 0 | 0 | 0 |
+| 378 | [Curtis Mukumba](https://github.com/CMukumba) <sub>&#64;CMukumba</sub> | **4** | 3 | 0 | 0 | 0 |
+| 379 | [daniel KB](https://github.com/Daniel-kabuyaya) <sub>&#64;Daniel-kabuyaya</sub> | **4** | 3 | 0 | 0 | 0 |
+| 380 | [Romeldy-Barlot](https://github.com/Barlot-Maker) <sub>&#64;Barlot-Maker</sub> | **4** | 2 | 0 | 0 | 0 |
+| 381 | [Celord Koumou](https://github.com/celordkoumou3-cell) <sub>&#64;celordkoumou3-cell</sub> | **4** | 2 | 0 | 0 | 0 |
+| 382 | [Thierry Exaucé Judhlain NGOUALA MBOUNGOU](https://github.com/judhlain02) <sub>&#64;judhlain02</sub> | **4** | 2 | 0 | 0 | 0 |
+| 383 | [DeeAkarl87](https://github.com/Dee-A-karl87) <sub>&#64;Dee-A-karl87</sub> | **4** | 2 | 0 | 0 | 0 |
+| 384 | [Greak Kayembe](https://github.com/GreakKayembe) <sub>&#64;GreakKayembe</sub> | **4** | 2 | 1 | 0 | 0 |
+| 385 | [norbert&#95;balisha](https://github.com/norbertbalisha0) <sub>&#64;norbertbalisha0</sub> | **4** | 2 | 0 | 0 | 0 |
+| 386 | [only humber](https://github.com/princemakita) <sub>&#64;princemakita</sub> | **4** | 2 | 0 | 0 | 0 |
+| 387 | [Albin&#95;Mp](https://github.com/yuangboy) <sub>&#64;yuangboy</sub> | **4** | 2 | 0 | 0 | 0 |
+| 388 | [Précieux Assako](https://github.com/duvoirpou) <sub>&#64;duvoirpou</sub> | **4** | 1 | 1 | 0 | 0 |
 | 389 | [B2chii](https://github.com/bouhoyiowen-ux) <sub>&#64;bouhoyiowen-ux</sub> | **4** | 1 | 0 | 0 | 0 |
 | 390 | [Dieu-merci Koudinga](https://github.com/Dieumerci782) <sub>&#64;Dieumerci782</sub> | **4** | 1 | 0 | 0 | 0 |
 | 391 | [Ardi Gedeon NGAMI NGATA](https://github.com/TheHeadOfTheTable) <sub>&#64;TheHeadOfTheTable</sub> | **4** | 1 | 0 | 0 | 0 |

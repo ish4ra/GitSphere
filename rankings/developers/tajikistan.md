@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 680</sub></a> |
+| <a href="../tajikistan.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/tajikistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 682</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -853,8 +853,8 @@
 | 219 | [Shahrom Sharipov](https://github.com/shahrom123) <sub>&#64;shahrom123</sub> | **10** | 14 | <sub>Tajikistan, Dushanbe</sub> |
 | 220 | [azimjon-nematov](https://github.com/azimjon-nematov) <sub>&#64;azimjon-nematov</sub> | **10** | 13 | <sub>Tajikistan</sub> |
 | 221 | [George](https://github.com/OdinManiac) <sub>&#64;OdinManiac</sub> | **10** | 11 | <sub>Tajikistan</sub> |
-| 222 | [Shohrukh Ahrorzoda](https://github.com/ahrorzoda) <sub>&#64;ahrorzoda</sub> | **10** | 9 | <sub>Dushanbe</sub> |
-| 223 | [Fitrat Gulmamadov](https://github.com/fitratgulmamadov) <sub>&#64;fitratgulmamadov</sub> | **10** | 9 | <sub>Dushanbe, Tajikistan</sub> |
+| 222 | [Fitrat Gulmamadov](https://github.com/fitratgulmamadov) <sub>&#64;fitratgulmamadov</sub> | **10** | 10 | <sub>Dushanbe, Tajikistan</sub> |
+| 223 | [Shohrukh Ahrorzoda](https://github.com/ahrorzoda) <sub>&#64;ahrorzoda</sub> | **10** | 9 | <sub>Dushanbe</sub> |
 | 224 | [Shahrom Kurbonov](https://github.com/shahromako) <sub>&#64;shahromako</sub> | **10** | 9 | <sub>Tajikistan, Dushanbe</sub> |
 | 225 | [zeecher Game](https://github.com/zeecher) <sub>&#64;zeecher</sub> | **10** | 9 | <sub>Tajikistan, Dushanbe</sub> |
 | 226 | [Nurmuhammad Rabiev](https://github.com/rabievn) <sub>&#64;rabievn</sub> | **10** | 8 | <sub>Tajikistan</sub> |

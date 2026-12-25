@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Southern Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 989</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/afghanistan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/afghanistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 992</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -409,17 +409,17 @@
 </tr>
 <tr>
 <td align="right">56</td>
+<td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/YaRTC"><b>openlibrecommunity/YaRTC</b></a><br><sub>Android VPN over a Yandex Station</sub></td>
+<td align="right"><b>63</b></td>
+<td align="right">4</td>
+<td>Go</td>
+</tr>
+<tr>
+<td align="right">57</td>
 <td><img src="https://github.com/afgprogrammer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/afgprogrammer/Flutter-Custom-Carousel"><b>afgprogrammer/Flutter-Custom-Carousel</b></a><br><sub>Flutter Custom Carousel Application Design and Animation - day 18</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">20</td>
 <td>Dart</td>
-</tr>
-<tr>
-<td align="right">57</td>
-<td><img src="https://github.com/openlibrecommunity.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/openlibrecommunity/YaRTC"><b>openlibrecommunity/YaRTC</b></a><br><sub>Android VPN over a Yandex Station</sub></td>
-<td align="right"><b>59</b></td>
-<td align="right">4</td>
-<td>Go</td>
 </tr>
 <tr>
 <td align="right">58</td>
@@ -736,7 +736,7 @@
 | JavaScript | 12 | ███ | 936 | #15 <a href="https://github.com/ssahibsingh/React_E-Commerce">ssahibsingh/React&#95;E-Commerce</a> |
 | No language detected | 11 | ██▊ | 2.5k | #1 <a href="https://github.com/openlibrecommunity/olcrtc">openlibrecommunity/olcrtc</a> |
 | PHP | 10 | ██▌ | 547 | #26 <a href="https://github.com/afgprogrammer/PHP-MVC-REST-API">afgprogrammer/PHP-MVC-REST-API</a> |
-| Go | 6 | █▌ | 934 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
+| Go | 6 | █▌ | 938 | #8 <a href="https://github.com/openlibrecommunity/twl">openlibrecommunity/twl</a> |
 | Python | 6 | █▌ | 368 | #27 <a href="https://github.com/AntiCope/anticope.ml">AntiCope/anticope.ml</a> |
 | Java | 5 | █▎ | 977 | #2 <a href="https://github.com/AntiCope/meteor-rejects">AntiCope/meteor-rejects</a> |
 | TypeScript | 4 | █ | 293 | #38 <a href="https://github.com/ahmadjoya/typescript-express-mongoose-starter">ahmadjoya/typescript-express-mongoose-s…</a> |

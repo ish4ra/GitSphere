@@ -944,18 +944,18 @@
 | 302 | [Ondra Urban](https://github.com/mnmkng) <sub>&#64;mnmkng</sub> | **119** | 24 | <sub>Czech Republic</sub> |
 | 303 | [Vojtěch Dobeš](https://github.com/vojtech-dobes) <sub>&#64;vojtech-dobes</sub> | **119** | 24 | <sub>Czech Republic/Brno</sub> |
 | 304 | [Martin Vit](https://github.com/voipmonitor) <sub>&#64;voipmonitor</sub> | **119** | 17 | <sub>Česká republika</sub> |
-| 305 | [Fatih Akturk](https://github.com/fakturk) <sub>&#64;fakturk</sub> | **118** | 93 | <sub>Prague</sub> |
-| 306 | [Jakub Nešetřil](https://github.com/zzen) <sub>&#64;zzen</sub> | **118** | 33 | <sub>Prague, Czech Republic</sub> |
-| 307 | [Jakub Žitník](https://github.com/jzitnik-dev) <sub>&#64;jzitnik-dev</sub> | **118** | 22 | <sub>Ostrava, Czech Republic</sub> |
-| 308 | [BlueBits](https://github.com/bluebits-academy) <sub>&#64;bluebits-academy</sub> | **118** | 14 | <sub>Prague</sub> |
-| 309 | [milan jurkulák](https://github.com/mimoccc) <sub>&#64;mimoccc</sub> | **117** | 1,415 | <sub>Prague</sub> |
+| 305 | [milan jurkulák](https://github.com/mimoccc) <sub>&#64;mimoccc</sub> | **118** | 1,415 | <sub>Prague</sub> |
+| 306 | [Fatih Akturk](https://github.com/fakturk) <sub>&#64;fakturk</sub> | **118** | 93 | <sub>Prague</sub> |
+| 307 | [Jakub Nešetřil](https://github.com/zzen) <sub>&#64;zzen</sub> | **118** | 33 | <sub>Prague, Czech Republic</sub> |
+| 308 | [Jakub Žitník](https://github.com/jzitnik-dev) <sub>&#64;jzitnik-dev</sub> | **118** | 22 | <sub>Ostrava, Czech Republic</sub> |
+| 309 | [BlueBits](https://github.com/bluebits-academy) <sub>&#64;bluebits-academy</sub> | **118** | 14 | <sub>Prague</sub> |
 | 310 | [Robert Haken](https://github.com/hakenr) <sub>&#64;hakenr</sub> | **117** | 95 | <sub>Prague, Czech Republic</sub> |
 | 311 | [Sam](https://github.com/SamCZ) <sub>&#64;SamCZ</sub> | **117** | 85 | <sub>Czech Republic</sub> |
 | 312 | [Michal Mroček](https://github.com/mroczis) <sub>&#64;mroczis</sub> | **117** | 10 | <sub>Prague, CZ</sub> |
-| 313 | [rdk](https://github.com/rdk) <sub>&#64;rdk</sub> | **116** | 158 | <sub>Prague</sub> |
-| 314 | [Jan Till](https://github.com/honziktillu) <sub>&#64;honziktillu</sub> | **116** | 72 | <sub>Mladá Boleslav</sub> |
-| 315 | [Gülçin Yıldırım Jelinek](https://github.com/gulcin) <sub>&#64;gulcin</sub> | **116** | 28 | <sub>Prague, Czech Republic</sub> |
-| 316 | [Roman Artemiev](https://github.com/Roman-Artemiev) <sub>&#64;Roman-Artemiev</sub> | **116** | 13 | <sub>Czech Republic</sub> |
+| 313 | [Jan Till](https://github.com/honziktillu) <sub>&#64;honziktillu</sub> | **116** | 72 | <sub>Mladá Boleslav</sub> |
+| 314 | [Gülçin Yıldırım Jelinek](https://github.com/gulcin) <sub>&#64;gulcin</sub> | **116** | 28 | <sub>Prague, Czech Republic</sub> |
+| 315 | [Roman Artemiev](https://github.com/Roman-Artemiev) <sub>&#64;Roman-Artemiev</sub> | **116** | 13 | <sub>Czech Republic</sub> |
+| 316 | [rdk](https://github.com/rdk) <sub>&#64;rdk</sub> | **115** | 159 | <sub>Prague</sub> |
 | 317 | [Jan Marek](https://github.com/janmarek) <sub>&#64;janmarek</sub> | **115** | 73 | <sub>Prague, Czech Republic</sub> |
 | 318 | [Michael Tesař](https://github.com/michtesar) <sub>&#64;michtesar</sub> | **115** | 40 | <sub>Prague</sub> |
 | 319 | [Petr Houška](https://github.com/petrroll) <sub>&#64;petrroll</sub> | **114** | 102 | <sub>Brno</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,476 attributed developers are tracked; the cutoff is 38 followers.
+- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 38 followers.
 - **Location discovery:** term 1 of 178 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

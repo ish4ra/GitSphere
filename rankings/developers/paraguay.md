@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 934</sub></a> |
+| <a href="../paraguay.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/paraguay.md">🔥<br><sub>Contributors</sub><br><sub>🟡 938</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -213,17 +213,17 @@
 </tr>
 <tr>
 <td align="right">28</td>
+<td><a href="https://github.com/cardozoaldama"><img src="https://avatars.githubusercontent.com/u/43677419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cardozoaldama"><b>Fernando Cardozo</b></a><br><sub>&#64;cardozoaldama</sub></td>
+<td align="right"><b>117</b></td>
+<td align="right">11</td>
+<td><sub>Paraguay</sub></td>
+</tr>
+<tr>
+<td align="right">29</td>
 <td><a href="https://github.com/leodufer"><img src="https://avatars.githubusercontent.com/u/1529986?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/leodufer"><b>Oscar Duarte</b></a><br><sub>&#64;leodufer</sub></td>
 <td align="right"><b>116</b></td>
 <td align="right">360</td>
 <td><sub>Ciudad del Este, Paraguay</sub></td>
-</tr>
-<tr>
-<td align="right">29</td>
-<td><a href="https://github.com/cardozoaldama"><img src="https://avatars.githubusercontent.com/u/43677419?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/cardozoaldama"><b>Fernando Cardozo</b></a><br><sub>&#64;cardozoaldama</sub></td>
-<td align="right"><b>116</b></td>
-<td align="right">11</td>
-<td><sub>Paraguay</sub></td>
 </tr>
 <tr>
 <td align="right">30</td>
@@ -876,7 +876,7 @@
 | 242 | [Ever Leiva](https://github.com/EverML) <sub>&#64;EverML</sub> | **23** | 52 | <sub>CDE, PARAGUAY</sub> |
 | 243 | [Miguel Santamaria](https://github.com/twinoner) <sub>&#64;twinoner</sub> | **23** | 44 | <sub>Asunción, Paraguay</sub> |
 | 244 | [Lucas Ginard](https://github.com/LucasGinard) <sub>&#64;LucasGinard</sub> | **23** | 31 | <sub>Paraguay</sub> |
-| 245 | [Nicolas Fleitas](https://github.com/NicolasFleitas) <sub>&#64;NicolasFleitas</sub> | **23** | 29 | <sub>Paraguay</sub> |
+| 245 | [Nicolas Fleitas](https://github.com/NicolasFleitas) <sub>&#64;NicolasFleitas</sub> | **23** | 30 | <sub>Paraguay</sub> |
 | 246 | [Cesar Alejandro Reina Morinigo](https://github.com/Promipi) <sub>&#64;Promipi</sub> | **23** | 29 | <sub>Paraguay</sub> |
 | 247 | [Andrés](https://github.com/andreszorrilla) <sub>&#64;andreszorrilla</sub> | **23** | 27 | <sub>Encarnación, Paraguay</sub> |
 | 248 | [0xLuis](https://github.com/OxLuis) <sub>&#64;OxLuis</sub> | **23** | 24 | <sub>Paraguay</sub> |
@@ -1669,7 +1669,7 @@
 | Asunción | 151 | ████████ | #3 <a href="https://github.com/biagiola">&#64;biagiola</a> |
 | Asuncion | 91 | ████▉ | #31 <a href="https://github.com/replay">&#64;replay</a> |
 | Asunción - Paraguay | 31 | █▋ | #19 <a href="https://github.com/garyservin">&#64;garyservin</a> |
-| Ciudad del Este | 20 | █ | #28 <a href="https://github.com/leodufer">&#64;leodufer</a> |
+| Ciudad del Este | 20 | █ | #29 <a href="https://github.com/leodufer">&#64;leodufer</a> |
 | Encarnación | 15 | ▊ | #49 <a href="https://github.com/carloslugoo">&#64;carloslugoo</a> |
 | Cosmos | 11 | ▋ | #2 <a href="https://github.com/PavelDoGreat">&#64;PavelDoGreat</a> |
 | Luque | 11 | ▋ | #151 <a href="https://github.com/MatiasLGonzalez">&#64;MatiasLGonzalez</a> |

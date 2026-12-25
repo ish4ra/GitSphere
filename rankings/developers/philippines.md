@@ -906,8 +906,8 @@
 | 264 | [Reuel Albert](https://github.com/ReuelAlbert-Dev) <sub>&#64;ReuelAlbert-Dev</sub> | **119** | 34 | <sub>Philippines</sub> |
 | 265 | [Glenn](https://github.com/castilloglenn) <sub>&#64;castilloglenn</sub> | **119** | 29 | <sub>Philippines</sub> |
 | 266 | [Vicente Bercasio II](https://github.com/meowfu0) <sub>&#64;meowfu0</sub> | **119** | 4 | <sub>Philippines</sub> |
-| 267 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **118** | 65 | <sub>Philippines</sub> |
-| 268 | [Renz Siguenza](https://github.com/enzox0) <sub>&#64;enzox0</sub> | **118** | 36 | <sub>Philippines</sub> |
+| 267 | [Renz Siguenza](https://github.com/enzox0) <sub>&#64;enzox0</sub> | **118** | 36 | <sub>Philippines</sub> |
+| 268 | [Lyra Phasma](https://github.com/whinee) <sub>&#64;whinee</sub> | **117** | 65 | <sub>Philippines</sub> |
 | 269 | [Marc Andres](https://github.com/mrcandrs) <sub>&#64;mrcandrs</sub> | **116** | 12 | <sub>Tarlac, Philippines</sub> |
 | 270 | [Carlos Miguel (Cholo) Canonizado](https://github.com/cholocmc) <sub>&#64;cholocmc</sub> | **116** | 11 | <sub>Philippines</sub> |
 | 271 | [Al Asaad](https://github.com/alstat) <sub>&#64;alstat</sub> | **115** | 128 | <sub>Parañaque City, Philippines</sub> |
@@ -1599,7 +1599,7 @@
 | 941 | [Jay Amorin](https://github.com/jayamorin) <sub>&#64;jayamorin</sub> | **39** | 148 | <sub>Dumaguete City, Philippines</sub> |
 | 942 | [Kenn Costales](https://github.com/kennyfrc) <sub>&#64;kennyfrc</sub> | **39** | 144 | <sub>Manila, Philippines</sub> |
 | 943 | [Francis Eugene Casibu](https://github.com/fcasibu) <sub>&#64;fcasibu</sub> | **39** | 106 | <sub>Manila, Philippines</sub> |
-| 944 | [Genesis Gabiola](https://github.com/gbgabiola) <sub>&#64;gbgabiola</sub> | **39** | 87 | <sub>Philippines</sub> |
+| 944 | [Genesis Gabiola](https://github.com/gbgabiola) <sub>&#64;gbgabiola</sub> | **39** | 88 | <sub>Philippines</sub> |
 | 945 | [Vince JV](https://github.com/vincejv) <sub>&#64;vincejv</sub> | **39** | 75 | <sub>Philippines</sub> |
 | 946 | [Leander Lubguban](https://github.com/y4nder) <sub>&#64;y4nder</sub> | **39** | 74 | <sub>Cebu, Philippines</sub> |
 | 947 | [Justine Clemente](https://github.com/JstnClmnt) <sub>&#64;JstnClmnt</sub> | **39** | 64 | <sub>Philippines</sub> |

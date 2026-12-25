@@ -81,7 +81,7 @@
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/can1357"><img src="https://avatars.githubusercontent.com/u/11807264?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/can1357"><b>Can Bölük</b></a><br><sub>&#64;can1357</sub></td>
-<td align="right"><b>4,152</b></td>
+<td align="right"><b>4,154</b></td>
 <td align="right">75</td>
 <td><sub>The Netherlands</sub></td>
 </tr>
@@ -375,7 +375,7 @@
 <tr>
 <td align="right">51</td>
 <td><a href="https://github.com/djc"><img src="https://avatars.githubusercontent.com/u/158471?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/djc"><b>Dirkjan Ochtman</b></a><br><sub>&#64;djc</sub></td>
-<td align="right"><b>1,636</b></td>
+<td align="right"><b>1,637</b></td>
 <td align="right">255</td>
 <td><sub>Bilthoven</sub></td>
 </tr>
@@ -993,10 +993,10 @@
 | 351 | [Manoj M J](https://github.com/manojmj92) <sub>&#64;manojmj92</sub> | **331** | 46 | <sub>Eindhoven, Netherlands</sub> |
 | 352 | [Yadagiri Reddy](https://github.com/YadaGiriReddy) <sub>&#64;YadaGiriReddy</sub> | **331** | 10 | <sub>Amsterdam, Netherlands</sub> |
 | 353 | [Miguel Sozinho Ramalho](https://github.com/msramalho) <sub>&#64;msramalho</sub> | **330** | 73 | <sub>&#64;Netherlands</sub> |
-| 354 | [Steven](https://github.com/dotnetjunkie) <sub>&#64;dotnetjunkie</sub> | **329** | 49 | <sub>The Netherlands</sub> |
-| 355 | [Ross Tuck](https://github.com/rosstuck) <sub>&#64;rosstuck</sub> | **329** | 41 | <sub>Utrecht</sub> |
-| 356 | [Alex Vasilkov](https://github.com/alexvasilkov) <sub>&#64;alexvasilkov</sub> | **329** | 16 | <sub>Netherlands</sub> |
-| 357 | [Klaas Schoute](https://github.com/klaasnicolaas) <sub>&#64;klaasnicolaas</sub> | **328** | 89 | <sub>Amstelveen, The Netherlands</sub> |
+| 354 | [Klaas Schoute](https://github.com/klaasnicolaas) <sub>&#64;klaasnicolaas</sub> | **329** | 89 | <sub>Amstelveen, The Netherlands</sub> |
+| 355 | [Steven](https://github.com/dotnetjunkie) <sub>&#64;dotnetjunkie</sub> | **329** | 49 | <sub>The Netherlands</sub> |
+| 356 | [Ross Tuck](https://github.com/rosstuck) <sub>&#64;rosstuck</sub> | **329** | 41 | <sub>Utrecht</sub> |
+| 357 | [Alex Vasilkov](https://github.com/alexvasilkov) <sub>&#64;alexvasilkov</sub> | **329** | 16 | <sub>Netherlands</sub> |
 | 358 | [Subhaditya Mukherjee](https://github.com/SubhadityaMukherjee) <sub>&#64;SubhadityaMukherjee</sub> | **328** | 60 | <sub>Netherlands</sub> |
 | 359 | [frk1](https://github.com/frk1) <sub>&#64;frk1</sub> | **328** | 40 | <sub>Netherlands</sub> |
 | 360 | [Dion Segijn](https://github.com/DanielMartinus) <sub>&#64;DanielMartinus</sub> | **326** | 27 | <sub>The Netherlands, Amsterdam</sub> |
@@ -1678,7 +1678,7 @@
 | Leiden | 8 | ▎ | #27 <a href="https://github.com/yole">&#64;yole</a> |
 | Haarlem | 7 | ▎ | #187 <a href="https://github.com/dianaarnos">&#64;dianaarnos</a> |
 | Hilversum | 5 | ▏ | #84 <a href="https://github.com/lcobucci">&#64;lcobucci</a> |
-| Amstelveen | 5 | ▏ | #357 <a href="https://github.com/klaasnicolaas">&#64;klaasnicolaas</a> |
+| Amstelveen | 5 | ▏ | #354 <a href="https://github.com/klaasnicolaas">&#64;klaasnicolaas</a> |
 | Wageningen | 4 | ▏ | #55 <a href="https://github.com/fonsp">&#64;fonsp</a> |
 | Nijmegen | 4 | ▏ | #165 <a href="https://github.com/dannyvankooten">&#64;dannyvankooten</a> |
 
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. The global scan has verified every entry above this ranking’s cutoff.
 - **Basis:** certified by the global follower scan — every developer above this cutoff has been enumerated.
-- Organizations are excluded. 2,500 attributed developers are tracked; the cutoff is 139 followers.
+- Organizations are excluded. 2,497 attributed developers are tracked; the cutoff is 139 followers.
 - **Location discovery:** term 0 of 155 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

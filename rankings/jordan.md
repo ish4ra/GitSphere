@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 745</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/jordan.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/jordan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 750</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -542,185 +542,185 @@
 </tr>
 <tr>
 <td align="right">75</td>
+<td><img src="https://github.com/SAADX25.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/SAADX25/Cortex-DL"><b>SAADX25/Cortex-DL</b></a><br><sub>A fast, modern desktop app to download videos, audio, and playlists from various platforms.</sub></td>
+<td align="right"><b>84</b></td>
+<td align="right">4</td>
+<td>TypeScript</td>
+</tr>
+<tr>
+<td align="right">76</td>
 <td><img src="https://github.com/baselhusam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/baselhusam/daily-hub"><b>baselhusam/daily-hub</b></a><br><sub>A personal command center for projects, tasks, and daily habits. Self-hosted, single-user, Next.js + SQLite.</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">3</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">76</td>
+<td align="right">77</td>
 <td><img src="https://github.com/Mutasem-mk4.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Mutasem-mk4/procscope"><b>Mutasem-mk4/procscope</b></a><br><sub>Zero-overhead eBPF process tracer for Linux malware triage and incident response. Traces syscalls, network, and file ev…</sub></td>
 <td align="right"><b>82</b></td>
 <td align="right">0</td>
 <td>C</td>
 </tr>
 <tr>
-<td align="right">77</td>
+<td align="right">78</td>
 <td><img src="https://github.com/mamod.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mamod/ayaSlider"><b>mamod/ayaSlider</b></a><br><sub>flexible slider jQuery plugin</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">25</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">78</td>
+<td align="right">79</td>
 <td><img src="https://github.com/AliOsm.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/AliOsm/phlex-icons"><b>AliOsm/phlex-icons</b></a><br><sub>General icons extension for Phlex. Includes more than 🎨 19,250 icons.</sub></td>
 <td align="right"><b>80</b></td>
 <td align="right">9</td>
 <td>Ruby</td>
 </tr>
 <tr>
-<td align="right">79</td>
+<td align="right">80</td>
 <td><img src="https://github.com/ialbluwi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ialbluwi/psut-algorithms"><b>ialbluwi/psut-algorithms</b></a><br><sub>Material for the Design and Analysis of Algorithms course taught at Princess Sumaya University for Technology</sub></td>
 <td align="right"><b>77</b></td>
 <td align="right">6</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">80</td>
+<td align="right">81</td>
 <td><img src="https://github.com/jordanopensource.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jordanopensource/awesome-jordan"><b>jordanopensource/awesome-jordan</b></a><br><sub>Awesome open source projects in Jordan</sub></td>
 <td align="right"><b>76</b></td>
 <td align="right">36</td>
 <td>—</td>
 </tr>
 <tr>
-<td align="right">81</td>
+<td align="right">82</td>
 <td><img src="https://github.com/Ali-aqrabawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Ali-aqrabawi/gomiko"><b>Ali-aqrabawi/gomiko</b></a><br><sub>multi-vendor networking SDK.</sub></td>
 <td align="right"><b>75</b></td>
 <td align="right">14</td>
 <td>Go</td>
 </tr>
 <tr>
-<td align="right">82</td>
+<td align="right">83</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/FoursquareAngularJS"><b>tjoudeh/FoursquareAngularJS</b></a><br><sub>Tutorial for building SPA using AngularJS</sub></td>
 <td align="right"><b>70</b></td>
 <td align="right">67</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">83</td>
+<td align="right">84</td>
 <td><img src="https://github.com/arabiaweather.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/arabiaweather/athena"><b>arabiaweather/athena</b></a><br><sub>Automatic equation building and curve fitting. Runs on Tensorflow. Built for academia and research.</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">11</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">84</td>
+<td align="right">85</td>
 <td><img src="https://github.com/ZAYED-ENG-IT.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/ZAYED-ENG-IT/Genrm-Lab-Nine-Floor-Duel"><b>ZAYED-ENG-IT/Genrm-Lab-Nine-Floor-Duel</b></a><br><sub>Genrmination Fight 2026: Procedural Nine-Storey Lab Research Sim with Escort NPCs and Full Engineering Records</sub></td>
 <td align="right"><b>68</b></td>
 <td align="right">0</td>
 <td>HTML</td>
 </tr>
 <tr>
-<td align="right">85</td>
+<td align="right">86</td>
 <td><img src="https://github.com/mbanyamer.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mbanyamer/CVE-2025-30397---Windows-Server-2025-JScript-RCE-Use-After-Free-"><b>mbanyamer/CVE-2025-30397---Windows-Server-2025-JScript-RCE-Use-After-Free-</b></a><br><sub>Remote Code Execution via Use-After-Free in JScript.dll (CVE-2025-30397)</sub></td>
 <td align="right"><b>67</b></td>
 <td align="right">16</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">86</td>
+<td align="right">87</td>
 <td><img src="https://github.com/azawawi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/azawawi/SwiftyZeroMQ"><b>azawawi/SwiftyZeroMQ</b></a><br><sub>ZeroMQ Swift Bindings for iOS, macOS, tvOS and watchOS</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">43</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">87</td>
+<td align="right">88</td>
 <td><img src="https://github.com/malkouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malkouz/youtube-ios-player-helper-swift"><b>malkouz/youtube-ios-player-helper-swift</b></a><br><sub>A full swift implementation of https://github.com/youtube/youtube-ios-player-helper. Helper library for iOS developers…</sub></td>
 <td align="right"><b>66</b></td>
 <td align="right">22</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">88</td>
+<td align="right">89</td>
 <td><img src="https://github.com/msfasha.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/msfasha/Arabic-Deep-Learning-OCR"><b>msfasha/Arabic-Deep-Learning-OCR</b></a></td>
 <td align="right"><b>66</b></td>
 <td align="right">17</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">89</td>
+<td align="right">90</td>
 <td><img src="https://github.com/mr-islam.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/mr-islam/qawl"><b>mr-islam/qawl</b></a> <sub>archived</sub><br><sub>DEPRECATED: See README for new repo 📖 Read the Qurʾān on your desktop/laptop. Useful features + beautiful design.</sub></td>
 <td align="right"><b>64</b></td>
 <td align="right">12</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">90</td>
+<td align="right">91</td>
 <td><img src="https://github.com/TRoboto.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/TRoboto/Udacity"><b>TRoboto/Udacity</b></a><br><sub>This repo includes all the projects I have finished in the Udacity Nanodegree programs</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">60</td>
 <td>Jupyter Notebook</td>
 </tr>
 <tr>
-<td align="right">91</td>
+<td align="right">92</td>
 <td><img src="https://github.com/nesreensada.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/nesreensada/Python-and-Django-Full-Stack-Web-Developer-Bootcamp"><b>nesreensada/Python-and-Django-Full-Stack-Web-Developer-Bootcamp</b></a><br><sub>Python and Django Full Stack Web Developer Bootcamp udemy course</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">49</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">92</td>
+<td align="right">93</td>
 <td><img src="https://github.com/tjoudeh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/tjoudeh/AngularJSTwoFactorAuthentication"><b>tjoudeh/AngularJSTwoFactorAuthentication</b></a><br><sub>Tutorial shows how to enable Two Factor Authentication using AngularJS, ASP.NET Web API, and Google Authenticator</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">24</td>
 <td>C#</td>
 </tr>
 <tr>
-<td align="right">93</td>
+<td align="right">94</td>
 <td><img src="https://github.com/RashadSaleh.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/RashadSaleh/vuex-basement"><b>RashadSaleh/vuex-basement</b></a><br><sub>Vuex state persistance and synchronization between tabs/windows.</sub></td>
 <td align="right"><b>63</b></td>
 <td align="right">4</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">94</td>
+<td align="right">95</td>
 <td><img src="https://github.com/yazd.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/yazd/DKit"><b>yazd/DKit</b></a><br><sub>DKit is a package to aid developing D programs using Sublime Text 3.</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">22</td>
 <td>Python</td>
 </tr>
 <tr>
-<td align="right">95</td>
+<td align="right">96</td>
 <td><img src="https://github.com/omar-dulaimi.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/omar-dulaimi/orpc-shield"><b>omar-dulaimi/orpc-shield</b></a><br><sub>🛡 An oRPC tool to ease the creation of permission layer</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">0</td>
 <td>TypeScript</td>
 </tr>
 <tr>
-<td align="right">96</td>
+<td align="right">97</td>
 <td><img src="https://github.com/samertall.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/samertall/AgriEmpower"><b>samertall/AgriEmpower</b></a><br><sub>A platform to educate female farmers in Rwanda to fight food insecurity and child malnutrition.</sub></td>
 <td align="right"><b>62</b></td>
 <td align="right">0</td>
 <td>JavaScript</td>
 </tr>
 <tr>
-<td align="right">97</td>
+<td align="right">98</td>
 <td><img src="https://github.com/malkouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malkouz/MKColorPicker"><b>malkouz/MKColorPicker</b></a><br><sub>ColorPicker is a fantastic color picker 🎨 written in Swift. Developers can use our color picker as is or they can cust…</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">24</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">98</td>
+<td align="right">99</td>
 <td><img src="https://github.com/malkouz.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/malkouz/SwiftTransition"><b>malkouz/SwiftTransition</b></a><br><sub>Beautiful transition animation like bubbles.</sub></td>
 <td align="right"><b>61</b></td>
 <td align="right">5</td>
 <td>Swift</td>
 </tr>
 <tr>
-<td align="right">99</td>
+<td align="right">100</td>
 <td><img src="https://github.com/Natshah.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/Natshah/bootstrap-print"><b>Natshah/bootstrap-print</b></a><br><sub>To manage print media for Twitter Bootstrap v3.</sub></td>
 <td align="right"><b>60</b></td>
 <td align="right">23</td>
 <td>—</td>
-</tr>
-<tr>
-<td align="right">100</td>
-<td><img src="https://github.com/DominoKit.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/DominoKit/domino-jackson"><b>DominoKit/domino-jackson</b></a><br><sub>Jackson with Annotation processing</sub></td>
-<td align="right"><b>60</b></td>
-<td align="right">17</td>
-<td>Java</td>
 </tr>
 </tbody>
 </table>
@@ -734,12 +734,12 @@
 | :-- | --: | :-- | --: | :-- |
 | Swift | 16 | ████████ | 4.3k | #5 <a href="https://github.com/Ahmadalsofi/SOTabBar">Ahmadalsofi/SOTabBar</a> |
 | Python | 16 | ████████ | 2.2k | #23 <a href="https://github.com/tamerthamoqa/facenet-pytorch-glint360k">tamerthamoqa/facenet-pytorch-glint360k</a> |
-| TypeScript | 10 | █████ | 3.2k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
+| TypeScript | 11 | █████▌ | 3.3k | #2 <a href="https://github.com/omar-dulaimi/prisma-zod-generator">omar-dulaimi/prisma-zod-generator</a> |
 | JavaScript | 10 | █████ | 1.8k | #8 <a href="https://github.com/AlaaMezian/NodeJs-backend-structure">AlaaMezian/NodeJs-backend-structure</a> |
 | C# | 8 | ████ | 2.6k | #1 <a href="https://github.com/tjoudeh/AngularJSAuthentication">tjoudeh/AngularJSAuthentication</a> |
 | Rust | 6 | ███ | 1.5k | #9 <a href="https://github.com/shadijhade/glint">shadijhade/glint</a> |
-| Java | 6 | ███ | 1.5k | #14 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
 | No language detected | 6 | ███ | 925 | #16 <a href="https://github.com/DefinetlyNotAI/Solidworks-Crack">DefinetlyNotAI/Solidworks-Crack</a> |
+| Java | 5 | ██▌ | 1.4k | #14 <a href="https://github.com/Revxrsal/Lamp">Revxrsal/Lamp</a> |
 | Jupyter Notebook | 4 | ██ | 295 | #65 <a href="https://github.com/AliOsm/shakkelha">AliOsm/shakkelha</a> |
 | Go | 3 | █▌ | 455 | #32 <a href="https://github.com/m-adawi/swarm-cd">m-adawi/swarm-cd</a> |
 | C++ | 2 | █ | 273 | #51 <a href="https://github.com/AliOsm/CompetitiveProgramming">AliOsm/CompetitiveProgramming</a> |
@@ -752,7 +752,7 @@
 | Vue | 1 | ▌ | 100 | #64 <a href="https://github.com/z3by/vuepress-theme-modern-blog">z3by/vuepress-theme-modern-blog</a> |
 | VHDL | 1 | ▌ | 93 | #67 <a href="https://github.com/TheChipMaker/VHDL-100-Projects">TheChipMaker/VHDL-100-Projects</a> |
 | Shell | 1 | ▌ | 87 | #72 <a href="https://github.com/mohatb/kubectl-exec">mohatb/kubectl-exec</a> |
-| HTML | 1 | ▌ | 68 | #84 <a href="https://github.com/ZAYED-ENG-IT/Genrm-Lab-Nine-Floor-Duel">ZAYED-ENG-IT/Genrm-Lab-Nine-Floor-Duel</a> |
+| HTML | 1 | ▌ | 68 | #85 <a href="https://github.com/ZAYED-ENG-IT/Genrm-Lab-Nine-Floor-Duel">ZAYED-ENG-IT/Genrm-Lab-Nine-Floor-Duel</a> |
 
 </details>
 

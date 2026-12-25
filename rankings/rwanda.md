@@ -208,7 +208,7 @@
 <td align="right">27</td>
 <td><img src="https://github.com/pacifiquem.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/pacifiquem/awesome-go"><b>pacifiquem/awesome-go</b></a><br><sub>A curated list of awesome Go frameworks, libraries and software + implementation of algorithms and utility programs in…</sub></td>
 <td align="right"><b>77</b></td>
-<td align="right">11</td>
+<td align="right">12</td>
 <td>Go</td>
 </tr>
 <tr>

@@ -683,7 +683,7 @@
 <tr>
 <td align="right">95</td>
 <td><img src="https://github.com/jxlarrea.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/jxlarrea/voice-satellite-card-llm-tools"><b>jxlarrea/voice-satellite-card-llm-tools</b></a><br><sub>LLM tools for Home Assistant that extends Voice Satellite with weather, financial, image and video search capabilities.…</sub></td>
-<td align="right"><b>83</b></td>
+<td align="right"><b>84</b></td>
 <td align="right">11</td>
 <td>Python</td>
 </tr>

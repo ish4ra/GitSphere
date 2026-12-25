@@ -5,7 +5,7 @@
 "country": {"code":"CC","name":"Cocos (Keeling) Islands","slug":"cocos-keeling-islands"},
 "status": "published",
 "source": {"provider":"GitHub GraphQL API","countryBasis":"public profile location of the repository owner"},
-"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":66,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":0,"terms":21,"unresolved":0},"exhaustive":false},
+"coverage": {"basis":"location-discovery","cutoffStars":0,"legacyEntriesPendingRevalidation":0,"ownerExpansionBacklog":0,"candidates":66,"location":{"complete":true,"completeWithoutGaps":true,"round":2,"termIndex":3,"terms":21,"unresolved":0},"exhaustive":false},
 "repositories": [
   {"rank":1,"id":"MDEwOlJlcG9zaXRvcnkxNTQ0Nzg4ODY=","name":"auto-nvidia-cuda-driver","nameWithOwner":"rohwid/auto-nvidia-cuda-driver","url":"https://github.com/rohwid/auto-nvidia-cuda-driver","description":"Installation script to install Nvidia driver and CUDA automatically in Ubuntu","stars":6,"forks":3,"primaryLanguage":"Shell","license":{"spdxId":"MIT"},"createdAt":"2018-10-24T10:01:38Z","pushedAt":"2022-04-24T05:41:10Z","archived":false,"owner":{"login":"rohwid","name":"Rohman Widiyanto","type":"User","url":"https://github.com/rohwid","location":"Cocos (Keeling) Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":2,"id":"R_kgDOJwN0nw","name":"justct.github.io","nameWithOwner":"Justct/justct.github.io","url":"https://github.com/Justct/justct.github.io","description":"Home Page","stars":3,"forks":0,"primaryLanguage":"HTML","license":{"spdxId":"GPL-3.0"},"createdAt":"2023-06-16T10:49:36Z","pushedAt":"2024-06-09T17:47:16Z","archived":false,"owner":{"login":"Justct","name":"Just Chat","type":"Organization","url":"https://github.com/Justct","location":"Cocos (Keeling) Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
@@ -74,8 +74,8 @@
   {"rank":65,"id":"R_kgDOJix9-g","name":"zkl_v1","nameWithOwner":"zklaunch-app/zkl_v1","url":"https://github.com/zklaunch-app/zkl_v1","description":"V1 Gov Token","stars":0,"forks":0,"primaryLanguage":"Solidity","license":{"spdxId":"MIT"},"createdAt":"2023-05-14T05:59:07Z","pushedAt":"2023-05-14T06:12:00Z","archived":false,"owner":{"login":"zklaunch-app","name":"zkLaunch","type":"Organization","url":"https://github.com/zklaunch-app","location":"Cocos (Keeling) Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"},
   {"rank":66,"id":"R_kgDOJeFBEA","name":"zkl-token","nameWithOwner":"zklaunch-app/zkl-token","url":"https://github.com/zklaunch-app/zkl-token","description":"The main token for the zkLaunch platform governance.","stars":0,"forks":0,"primaryLanguage":null,"license":{"spdxId":"MIT"},"createdAt":"2023-05-02T21:46:16Z","pushedAt":"2023-05-13T17:50:22Z","archived":false,"owner":{"login":"zklaunch-app","name":"zkLaunch","type":"Organization","url":"https://github.com/zklaunch-app","location":"Cocos (Keeling) Islands","attribution":{"confidence":"high","evidence":"explicit-country"}},"verifiedOn":"2026-12-23"}
 ],
-"contentHash": "39188f366cc7de1c",
-"updatedAt": "2026-12-24T17:06:45.114Z",
+"contentHash": "3a13f2cf4e354d01",
+"updatedAt": "2026-12-25T12:18:51.968Z",
 "verifiedOn": "2026-12-23",
-"generatedAt": "2026-12-24T17:06:45.114Z"
+"generatedAt": "2026-12-25T12:18:51.968Z"
 }

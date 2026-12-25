@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/europe.md">🌍 Europe</a> › Northern Europe</sub>
 
-| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 963</sub></a> |
+| <a href="../latvia.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/latvia.md">🔥<br><sub>Contributors</sub><br><sub>🟡 969</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -755,7 +755,7 @@
 | 121 | [Oleg Oshmyan](https://github.com/astiob) <sub>&#64;astiob</sub> | **44** | 73 | <sub>Rīga, Latvia</sub> |
 | 122 | [Jānis Erdmanis](https://github.com/JanisErdmanis) <sub>&#64;JanisErdmanis</sub> | **44** | 44 | <sub>Latvia</sub> |
 | 123 | [Roberts Pumpurs](https://github.com/roberts-pumpurs) <sub>&#64;roberts-pumpurs</sub> | **43** | 72 | <sub>Latvia</sub> |
-| 124 | [Kristiāns Mūrmanis](https://github.com/Hiype) <sub>&#64;Hiype</sub> | **43** | 13 | <sub>Latvia</sub> |
+| 124 | [Kristiāns Mūrmanis](https://github.com/Hiype) <sub>&#64;Hiype</sub> | **43** | 14 | <sub>Latvia</sub> |
 | 125 | [Kristaps](https://github.com/skakri) <sub>&#64;skakri</sub> | **43** | 13 | <sub>Latvia</sub> |
 | 126 | [IOTechnology](https://github.com/SIA-IOTechnology) <sub>&#64;SIA-IOTechnology</sub> | **42** | 9 | <sub>Latvia</sub> |
 | 127 | [Dmitry Finashkin](https://github.com/DmitryFinashkin) <sub>&#64;DmitryFinashkin</sub> | **41** | 10 | <sub>Riga, Latvia</sub> |
@@ -1686,7 +1686,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,127 attributed developers are tracked; the cutoff is 5 followers.
+- Organizations are excluded. 2,118 attributed developers are tracked; the cutoff is 5 followers.
 - **Location discovery:** term 43 of 136 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

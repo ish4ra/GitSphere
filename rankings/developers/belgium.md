@@ -1016,12 +1016,12 @@
 | 374 | [Rahaf](https://github.com/rahafaljundi) <sub>&#64;rahafaljundi</sub> | **116** | 13 | <sub>Belgium</sub> |
 | 375 | [Johan Janssens](https://github.com/johanjanssens) <sub>&#64;johanjanssens</sub> | **116** | 7 | <sub>Diest, Belgium</sub> |
 | 376 | [intika](https://github.com/intika) <sub>&#64;intika</sub> | **116** | 4 | <sub>Belgium</sub> |
-| 377 | [Godefroid Chapelle](https://github.com/gotcha) <sub>&#64;gotcha</sub> | **115** | 238 | <sub>Louvain-la-Neuve Belgium</sub> |
-| 378 | [Toon Verwerft](https://github.com/veewee) <sub>&#64;veewee</sub> | **115** | 116 | <sub>Belgium</sub> |
-| 379 | [Brecht Billiet](https://github.com/brechtbilliet) <sub>&#64;brechtbilliet</sub> | **115** | 55 | <sub>Laarne</sub> |
-| 380 | [Geert Bellekens](https://github.com/GeertBellekens) <sub>&#64;GeertBellekens</sub> | **115** | 17 | <sub>Belgium</sub> |
-| 381 | [ChatDisabled](https://github.com/ChatDisabled) <sub>&#64;ChatDisabled</sub> | **115** | 2 | <sub>België</sub> |
-| 382 | [Ricardo](https://github.com/rmdes) <sub>&#64;rmdes</sub> | **114** | 276 | <sub>Brussels</sub> |
+| 377 | [Toon Verwerft](https://github.com/veewee) <sub>&#64;veewee</sub> | **115** | 116 | <sub>Belgium</sub> |
+| 378 | [Brecht Billiet](https://github.com/brechtbilliet) <sub>&#64;brechtbilliet</sub> | **115** | 55 | <sub>Laarne</sub> |
+| 379 | [Geert Bellekens](https://github.com/GeertBellekens) <sub>&#64;GeertBellekens</sub> | **115** | 17 | <sub>Belgium</sub> |
+| 380 | [ChatDisabled](https://github.com/ChatDisabled) <sub>&#64;ChatDisabled</sub> | **115** | 2 | <sub>België</sub> |
+| 381 | [Ricardo](https://github.com/rmdes) <sub>&#64;rmdes</sub> | **114** | 277 | <sub>Brussels</sub> |
+| 382 | [Godefroid Chapelle](https://github.com/gotcha) <sub>&#64;gotcha</sub> | **114** | 238 | <sub>Louvain-la-Neuve Belgium</sub> |
 | 383 | [Corentin Leruth](https://github.com/tatchi) <sub>&#64;tatchi</sub> | **114** | 191 | <sub>Belgium</sub> |
 | 384 | [iTitou](https://github.com/titouanc) <sub>&#64;titouanc</sub> | **114** | 95 | <sub>Belgium</sub> |
 | 385 | [Louis Jacomet](https://github.com/ljacomet) <sub>&#64;ljacomet</sub> | **114** | 87 | <sub>Brussels, Belgium</sub> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,454 attributed developers are tracked; the cutoff is 47 followers.
+- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 47 followers.
 - **Location discovery:** term 0 of 151 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/asia.md">🌏 Asia</a> › Central Asia</sub>
 
-| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 930</sub></a> |
+| <a href="../uzbekistan.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/uzbekistan.md">🔥<br><sub>Contributors</sub><br><sub>🟡 936</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -736,9 +736,9 @@
 | 102 | [Azizbek Nayimov](https://github.com/nayimov404) <sub>&#64;nayimov404</sub> | **120** | 1 | <sub>Bukhara, Uzbekistan</sub> |
 | 103 | [zilola](https://github.com/Zilola-Nazarova) <sub>&#64;Zilola-Nazarova</sub> | **119** | 102 | <sub>Tashkent, Uzbekistan</sub> |
 | 104 | [UMIDBEK](https://github.com/Matyoqubov2010) <sub>&#64;Matyoqubov2010</sub> | **119** | 83 | <sub>Uzbekistan</sub> |
-| 105 | [Jumabek Alikhan](https://github.com/Jumabek) <sub>&#64;Jumabek</sub> | **118** | 38 | <sub>Namangan, Uzbekistan</sub> |
-| 106 | [Keylase](https://github.com/keylase) <sub>&#64;keylase</sub> | **117** | 64 | <sub>Tashkent</sub> |
-| 107 | [Muslima](https://github.com/MyseLina) <sub>&#64;MyseLina</sub> | **117** | 6 | <sub>Uzbekistan</sub> |
+| 105 | [Muslima](https://github.com/MyseLina) <sub>&#64;MyseLina</sub> | **119** | 6 | <sub>Uzbekistan</sub> |
+| 106 | [Jumabek Alikhan](https://github.com/Jumabek) <sub>&#64;Jumabek</sub> | **118** | 38 | <sub>Namangan, Uzbekistan</sub> |
+| 107 | [Keylase](https://github.com/keylase) <sub>&#64;keylase</sub> | **117** | 64 | <sub>Tashkent</sub> |
 | 108 | [Arslan Khadjibudinov](https://github.com/arsLan4k1390) <sub>&#64;arsLan4k1390</sub> | **116** | 10 | <sub>Samarkand, Uzbekistan</sub> |
 | 109 | [asad](https://github.com/Acadbek) <sub>&#64;Acadbek</sub> | **115** | 91 | <sub>Fergana, Uzbekistan</sub> |
 | 110 | [Kamran Pulatov](https://github.com/WrldEngine) <sub>&#64;WrldEngine</sub> | **115** | 32 | <sub>Tashkent, Uzbekistan</sub> |
@@ -868,7 +868,7 @@
 | 234 | [Alisherova Madinabonu](https://github.com/MadinaBonuAlisherova) <sub>&#64;MadinaBonuAlisherova</sub> | **56** | 85 | <sub>Tashkent,Uzbekistan</sub> |
 | 235 | [Mehroj Norboyev](https://github.com/N-Mehroj) <sub>&#64;N-Mehroj</sub> | **56** | 22 | <sub>Uzbekistan</sub> |
 | 236 | [Shohruhmirzo Usmonov](https://github.com/usmonovshohruxmirzo) <sub>&#64;usmonovshohruxmirzo</sub> | **55** | 59 | <sub>Uzbekistan, Navoiy</sub> |
-| 237 | [Sherzod Artikbayev](https://github.com/sherzodartikbayev) <sub>&#64;sherzodartikbayev</sub> | **55** | 46 | <sub>Uzbekistan, Tashkent</sub> |
+| 237 | [Sherzod Artikbayev](https://github.com/sherzodartikbayev) <sub>&#64;sherzodartikbayev</sub> | **55** | 47 | <sub>Uzbekistan, Tashkent</sub> |
 | 238 | [Javlonbek Xaitboyev](https://github.com/Javlonbek1233) <sub>&#64;Javlonbek1233</sub> | **54** | 227 | <sub>99P7+R36, Khiva, Xorazm Region,…</sub> |
 | 239 | [Crystal Kate](https://github.com/crystalnyan) <sub>&#64;crystalnyan</sub> | **54** | 4 | <sub>Tashkent, Uzbekistan</sub> |
 | 240 | [Rahmatullayev Suhrob](https://github.com/sarbondev) <sub>&#64;sarbondev</sub> | **54** | 4 | <sub>Uzbekistan / Tashkent</sub> |
@@ -1675,7 +1675,7 @@
 | Bukhara | 6 | ▏ | #68 <a href="https://github.com/azykdeveloper">&#64;azykdeveloper</a> |
 | Andijan | 6 | ▏ | #84 <a href="https://github.com/Rashidov21">&#64;Rashidov21</a> |
 | Navoi | 5 | ▏ | #23 <a href="https://github.com/shahnozahaydarova">&#64;shahnozahaydarova</a> |
-| Namangan | 5 | ▏ | #105 <a href="https://github.com/Jumabek">&#64;Jumabek</a> |
+| Namangan | 5 | ▏ | #106 <a href="https://github.com/Jumabek">&#64;Jumabek</a> |
 | Uzbekistan Namangan | 5 | ▏ | #191 <a href="https://github.com/Kasimov-Muhammad7">&#64;Kasimov-Muhammad7</a> |
 | Urgench | 4 | ▏ | #338 <a href="https://github.com/amiryusupov">&#64;amiryusupov</a> |
 | Uzbekistan Toshkent | 3 | ▏ | #122 <a href="https://github.com/themusharraf">&#64;themusharraf</a> |

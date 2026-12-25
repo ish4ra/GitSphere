@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/south-america.md">🌎 South America</a> › South America</sub>
 
-| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 999</sub></a> |
+| <a href="../peru.md">⭐<br><sub>Repositories</sub><br><sub>🟢 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/peru.md">🔥<br><sub>Contributors</sub><br><sub>🟡 1,000</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -752,7 +752,7 @@
 | 118 | [Rivaldo Esteban](https://github.com/RivaldoEsteban) <sub>&#64;RivaldoEsteban</sub> | **116** | 87 | <sub>Perú</sub> |
 | 119 | [Juan Carlos Ramón Condezo](https://github.com/rcjuancarlosuwu) <sub>&#64;rcjuancarlosuwu</sub> | **116** | 37 | <sub>Perú</sub> |
 | 120 | [Carlos Eduardo Piñán Indacochea](https://github.com/cpinan) <sub>&#64;cpinan</sub> | **115** | 104 | <sub>LIMA</sub> |
-| 121 | [Moisés Cachay Tello](https://github.com/Xpktro) <sub>&#64;Xpktro</sub> | **115** | 69 | <sub>Lima - Perú</sub> |
+| 121 | [Moisés Cachay Tello](https://github.com/Xpktro) <sub>&#64;Xpktro</sub> | **115** | 70 | <sub>Lima - Perú</sub> |
 | 122 | [Erick Orlando ©](https://github.com/erickorlando) <sub>&#64;erickorlando</sub> | **114** | 78 | <sub>Peru</sub> |
 | 123 | [Codigo Cristo](https://github.com/CodigoCristo) <sub>&#64;CodigoCristo</sub> | **114** | 55 | <sub>Peru</sub> |
 | 124 | [Angel Chávez](https://github.com/angelchavez19) <sub>&#64;angelchavez19</sub> | **114** | 11 | <sub>Perú</sub> |

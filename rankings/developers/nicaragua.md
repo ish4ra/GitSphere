@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 860</sub></a> |
+| <a href="../nicaragua.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟢 1,000</sub> | <a href="../contributors/nicaragua.md">🔥<br><sub>Contributors</sub><br><sub>🟡 863</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -102,7 +102,7 @@
 <tr>
 <td align="right">12</td>
 <td><a href="https://github.com/KICKFURY"><img src="https://avatars.githubusercontent.com/u/92235575?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/KICKFURY"><b>Byron José Guzmán Duarte</b></a><br><sub>&#64;KICKFURY</sub></td>
-<td align="right"><b>115</b></td>
+<td align="right"><b>117</b></td>
 <td align="right">15</td>
 <td><sub>Matagalpa - Nicaragua</sub></td>
 </tr>
@@ -353,17 +353,17 @@
 </tr>
 <tr>
 <td align="right">48</td>
-<td><a href="https://github.com/ruckonic"><img src="https://avatars.githubusercontent.com/u/38381517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruckonic"><b>Rene Corrales</b></a><br><sub>&#64;ruckonic</sub></td>
-<td align="right"><b>39</b></td>
-<td align="right">62</td>
-<td><sub>Chinandega, Nicaragua</sub></td>
-</tr>
-<tr>
-<td align="right">49</td>
 <td><a href="https://github.com/bicepjai"><img src="https://avatars.githubusercontent.com/u/806375?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/bicepjai"><b>Jayaram Prabhu Durairaj</b></a><br><sub>&#64;bicepjai</sub></td>
 <td align="right"><b>39</b></td>
 <td align="right">0</td>
 <td><sub>Sanjose CA</sub></td>
+</tr>
+<tr>
+<td align="right">49</td>
+<td><a href="https://github.com/ruckonic"><img src="https://avatars.githubusercontent.com/u/38381517?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/ruckonic"><b>Rene Corrales</b></a><br><sub>&#64;ruckonic</sub></td>
+<td align="right"><b>38</b></td>
+<td align="right">62</td>
+<td><sub>Chinandega, Nicaragua</sub></td>
 </tr>
 <tr>
 <td align="right">50</td>
@@ -1675,7 +1675,7 @@
 | Managua Nicaragua | 7 | ▎ | #126 <a href="https://github.com/williamjmorenor">&#64;williamjmorenor</a> |
 | Leon | 6 | ▏ | #11 <a href="https://github.com/linuxmel27">&#64;linuxmel27</a> |
 | Estelí | 6 | ▏ | #18 <a href="https://github.com/felixicaza">&#64;felixicaza</a> |
-| Chinandega | 6 | ▏ | #48 <a href="https://github.com/ruckonic">&#64;ruckonic</a> |
+| Chinandega | 6 | ▏ | #49 <a href="https://github.com/ruckonic">&#64;ruckonic</a> |
 | Matagalpa | 6 | ▏ | #135 <a href="https://github.com/RochaMoran">&#64;RochaMoran</a> |
 | Juigalpa | 5 | ▏ | #34 <a href="https://github.com/eliabjselvacruz">&#64;eliabjselvacruz</a> |
 | Managua-Nicaragua | 5 | ▏ | #428 <a href="https://github.com/mreyes2017">&#64;mreyes2017</a> |
@@ -1691,7 +1691,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country.
-- Organizations are excluded. 1,617 attributed developers are tracked; the cutoff is 2 followers.
+- Organizations are excluded. 1,609 attributed developers are tracked; the cutoff is 2 followers.
 - **Location discovery:** round completed 25 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

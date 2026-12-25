@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/north-america.md">🌎 North America</a> › Caribbean</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 157</sub></a> | <a href="./contributors/aruba.md">🔥<br><sub>Contributors</sub><br><sub>🟢 50</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟢 100</sub> | <a href="./developers/aruba.md">👥<br><sub>Developers</sub><br><sub>🟢 159</sub></a> | <a href="./contributors/aruba.md">🔥<br><sub>Contributors</sub><br><sub>🟢 52</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -758,7 +758,7 @@
 
 - **Status:** Published. Every discovery term for this country was searched without unresolved partitions and the global scan has passed this ranking’s cutoff where applicable.
 - **Basis:** certified by complete location discovery for this country. The current global star-scan level is reported in [`data/summary.json`](../data/summary.json).
-- **Cutoff:** the last listed repository has 0 stars; 149 attributed candidates are tracked.
+- **Cutoff:** the last listed repository has 0 stars; 150 attributed candidates are tracked.
 - **Location discovery:** round completed 11 Dec 2026.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

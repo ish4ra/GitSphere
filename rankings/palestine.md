@@ -6,7 +6,7 @@
 
 <sub><a href="../README.md">GitSphere</a> › <a href="./README.md">Top Repositories</a> › <a href="./regions/asia.md">🌏 Asia</a> › Western Asia</sub>
 
-| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 925</sub></a> |
+| ⭐<br><sub><b>Repositories</b></sub><br><sub>🟡 100</sub> | <a href="./developers/palestine.md">👥<br><sub>Developers</sub><br><sub>🟡 1,000</sub></a> | <a href="./contributors/palestine.md">🔥<br><sub>Contributors</sub><br><sub>🟡 931</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -207,7 +207,7 @@
 <tr>
 <td align="right">27</td>
 <td><img src="https://github.com/OneDroid.png?size=40" width="20" height="20" alt=""> <a href="https://github.com/OneDroid/RadioWave"><b>OneDroid/RadioWave</b></a><br><sub>RadioWave is an internet radio player that provides access to a database of over 50,000 stations.</sub></td>
-<td align="right"><b>59</b></td>
+<td align="right"><b>58</b></td>
 <td align="right">12</td>
 <td>Kotlin</td>
 </tr>
@@ -738,7 +738,7 @@
 | No language detected | 9 | █████▏ | 409 | #14 <a href="https://github.com/MrM8BRH/CRLJ">MrM8BRH/CRLJ</a> |
 | Dart | 7 | ████ | 474 | #15 <a href="https://github.com/aqsharef/flutter_grocery_app">aqsharef/flutter&#95;grocery&#95;app</a> |
 | Jupyter Notebook | 6 | ███▍ | 309 | #8 <a href="https://github.com/obadakhalili/tinygrad-tensor-puzzles">obadakhalili/tinygrad-tensor-puzzles</a> |
-| Kotlin | 6 | ███▍ | 183 | #27 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
+| Kotlin | 6 | ███▍ | 182 | #27 <a href="https://github.com/OneDroid/RadioWave">OneDroid/RadioWave</a> |
 | PHP | 5 | ██▉ | 303 | #11 <a href="https://github.com/msafadi/laravel-eloquent-join-with">msafadi/laravel-eloquent-join-with</a> |
 | Java | 5 | ██▉ | 138 | #38 <a href="https://github.com/AhmadShubita/MVVM-with-RXJava-and-Retrofit-Users-Generated-Example-">AhmadShubita/MVVM-with-RXJava-and-Retro…</a> |
 | C# | 4 | ██▎ | 64 | #83 <a href="https://github.com/Nedal-Esrar/LMS-Backend">Nedal-Esrar/LMS-Backend</a> |

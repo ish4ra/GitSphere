@@ -32,7 +32,7 @@
 <tr>
 <td align="right">🥈</td>
 <td><a href="https://github.com/jdah"><img src="https://avatars.githubusercontent.com/u/20308439?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/jdah"><b>jdh</b></a><br><sub>&#64;jdah</sub></td>
-<td align="right"><b>7,276</b></td>
+<td align="right"><b>7,277</b></td>
 <td align="right">18</td>
 <td><sub>Denmark</sub></td>
 </tr>
@@ -981,8 +981,8 @@
 | 339 | [Simon Winther](https://github.com/simonwinther) <sub>&#64;simonwinther</sub> | **119** | 64 | <sub>Denmark</sub> |
 | 340 | [Mira wa Neko](https://github.com/MiraWaNeko) <sub>&#64;MiraWaNeko</sub> | **119** | 28 | <sub>Denmark</sub> |
 | 341 | [Jens Borrisholt](https://github.com/JensBorrisholt) <sub>&#64;JensBorrisholt</sub> | **118** | 32 | <sub>Danmark</sub> |
-| 342 | [Kristian Andersen](https://github.com/ksmandersen) <sub>&#64;ksmandersen</sub> | **117** | 85 | <sub>Remote, Denmark</sub> |
-| 343 | [Anders Steen Christensen](https://github.com/andersx) <sub>&#64;andersx</sub> | **116** | 110 | <sub>🇩🇰 Denmark</sub> |
+| 342 | [Anders Steen Christensen](https://github.com/andersx) <sub>&#64;andersx</sub> | **116** | 110 | <sub>🇩🇰 Denmark</sub> |
+| 343 | [Kristian Andersen](https://github.com/ksmandersen) <sub>&#64;ksmandersen</sub> | **116** | 85 | <sub>Remote, Denmark</sub> |
 | 344 | [Oskar Haarklou Veileborg](https://github.com/BarrensZeppelin) <sub>&#64;BarrensZeppelin</sub> | **116** | 59 | <sub>Aarhus, Denmark</sub> |
 | 345 | [Anders Rune Jensen](https://github.com/arj03) <sub>&#64;arj03</sub> | **115** | 119 | <sub>Aalborg, Denmark</sub> |
 | 346 | [Jonas Brømsø](https://github.com/jonasbn) <sub>&#64;jonasbn</sub> | **115** | 107 | <sub>Copenhagen/Denmark</sub> |
@@ -1689,7 +1689,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 2,471 attributed developers are tracked; the cutoff is 43 followers.
+- Organizations are excluded. 2,486 attributed developers are tracked; the cutoff is 43 followers.
 - **Location discovery:** term 0 of 154 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

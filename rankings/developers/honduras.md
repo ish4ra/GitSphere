@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/north-america.md">🌎 North America</a> › Central America</sub>
 
-| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 826</sub></a> |
+| <a href="../honduras.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/honduras.md">🔥<br><sub>Contributors</sub><br><sub>🟡 829</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -1449,12 +1449,12 @@
 | 791 | [Yhonny Aplicano](https://github.com/Heryweik) <sub>&#64;Heryweik</sub> | **2** | 26 | <sub>Tegucigalpa, Honduras</sub> |
 | 792 | [José Mario Ibarra](https://github.com/jmibarrad) <sub>&#64;jmibarrad</sub> | **2** | 26 | <sub>Cortés, Honduras</sub> |
 | 793 | [David Antonio Fajardo Ponce](https://github.com/dantonifa) <sub>&#64;dantonifa</sub> | **2** | 25 | <sub>San Pedro Sula, Honduras</sub> |
-| 794 | [Arnold Rodríguez](https://github.com/ArMisae) <sub>&#64;ArMisae</sub> | **2** | 24 | <sub>Tegucigalpa / Honduras</sub> |
-| 795 | [homeless-coder](https://github.com/homeless-coder) <sub>&#64;homeless-coder</sub> | **2** | 24 | <sub>Honduras</sub> |
-| 796 | [Andrés Meoñez](https://github.com/JoseanMeonez) <sub>&#64;JoseanMeonez</sub> | **2** | 24 | <sub>Puerto Cortés, Honduras</sub> |
-| 797 | [Jose Ramos](https://github.com/oxxi) <sub>&#64;oxxi</sub> | **2** | 24 | <sub>Tegucigalpa, Honduras</sub> |
-| 798 | [Eduardo](https://github.com/ArceusHN) <sub>&#64;ArceusHN</sub> | **2** | 23 | <sub>Honduras</sub> |
-| 799 | [Allan Ramiro Flores Murillo](https://github.com/arfloreshn) <sub>&#64;arfloreshn</sub> | **2** | 23 | <sub>Honduras</sub> |
+| 794 | [Allan Ramiro Flores Murillo](https://github.com/arfloreshn) <sub>&#64;arfloreshn</sub> | **2** | 24 | <sub>Honduras</sub> |
+| 795 | [Arnold Rodríguez](https://github.com/ArMisae) <sub>&#64;ArMisae</sub> | **2** | 24 | <sub>Tegucigalpa / Honduras</sub> |
+| 796 | [homeless-coder](https://github.com/homeless-coder) <sub>&#64;homeless-coder</sub> | **2** | 24 | <sub>Honduras</sub> |
+| 797 | [Andrés Meoñez](https://github.com/JoseanMeonez) <sub>&#64;JoseanMeonez</sub> | **2** | 24 | <sub>Puerto Cortés, Honduras</sub> |
+| 798 | [Jose Ramos](https://github.com/oxxi) <sub>&#64;oxxi</sub> | **2** | 24 | <sub>Tegucigalpa, Honduras</sub> |
+| 799 | [Eduardo](https://github.com/ArceusHN) <sub>&#64;ArceusHN</sub> | **2** | 23 | <sub>Honduras</sub> |
 | 800 | [Eliezer Rivera](https://github.com/ElyDeveloper) <sub>&#64;ElyDeveloper</sub> | **2** | 23 | <sub>Tegucigalpa, Honduras</sub> |
 | 801 | [Josue Ariel Flores](https://github.com/Jafmatute) <sub>&#64;Jafmatute</sub> | **2** | 23 | <sub>Honduras, Tegucigalpa</sub> |
 | 802 | [Mario Herrera](https://github.com/Mar10HT) <sub>&#64;Mar10HT</sub> | **2** | 23 | <sub>Honduras</sub> |
@@ -1688,7 +1688,7 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,718 attributed developers are tracked; the cutoff is 1 followers.
+- Organizations are excluded. 1,709 attributed developers are tracked; the cutoff is 1 followers.
 - **Location discovery:** term 103 of 111 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 

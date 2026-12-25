@@ -54,18 +54,18 @@
 <tr>
 <td align="right">4</td>
 <td><a href="https://github.com/craole-cc"><img src="https://avatars.githubusercontent.com/u/134658831?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/craole-cc"><b>Craig &quot;Craole&#39; Cole</b></a><br><sub>&#64;craole-cc · 1 followers</sub></td>
-<td align="right"><b>2,946</b></td>
-<td align="right">2,892</td>
-<td align="right">49</td>
+<td align="right"><b>2,963</b></td>
+<td align="right">2,880</td>
+<td align="right">71</td>
 <td align="right">1</td>
-<td align="right">0</td>
+<td align="right">7</td>
 </tr>
 <tr>
 <td align="right">5</td>
 <td><a href="https://github.com/shamar-morrison"><img src="https://avatars.githubusercontent.com/u/79437913?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/shamar-morrison"><b>horizon</b></a><br><sub>&#64;shamar-morrison · 11 followers</sub></td>
-<td align="right"><b>1,966</b></td>
-<td align="right">1,624</td>
-<td align="right">325</td>
+<td align="right"><b>1,874</b></td>
+<td align="right">1,556</td>
+<td align="right">301</td>
 <td align="right">0</td>
 <td align="right">3</td>
 </tr>
@@ -81,26 +81,26 @@
 <tr>
 <td align="right">7</td>
 <td><a href="https://github.com/elixer-prince"><img src="https://avatars.githubusercontent.com/u/209830530?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/elixer-prince"><b>Daniel Leith</b></a><br><sub>&#64;elixer-prince · 1 followers</sub></td>
-<td align="right"><b>1,277</b></td>
-<td align="right">1,136</td>
-<td align="right">49</td>
+<td align="right"><b>1,340</b></td>
+<td align="right">1,190</td>
+<td align="right">50</td>
 <td align="right">0</td>
-<td align="right">80</td>
+<td align="right">87</td>
 </tr>
 <tr>
 <td align="right">8</td>
 <td><a href="https://github.com/desbenn"><img src="https://avatars.githubusercontent.com/u/2454903?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/desbenn"><b>Desmond Bennett</b></a><br><sub>&#64;desbenn · 4 followers</sub></td>
-<td align="right"><b>1,138</b></td>
-<td align="right">511</td>
-<td align="right">75</td>
+<td align="right"><b>1,142</b></td>
+<td align="right">535</td>
+<td align="right">80</td>
 <td align="right">0</td>
-<td align="right">543</td>
+<td align="right">518</td>
 </tr>
 <tr>
 <td align="right">9</td>
 <td><a href="https://github.com/willylondon"><img src="https://avatars.githubusercontent.com/u/211187223?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/willylondon"><b>Willy London</b></a><br><sub>&#64;willylondon · 0 followers</sub></td>
-<td align="right"><b>1,106</b></td>
-<td align="right">951</td>
+<td align="right"><b>1,111</b></td>
+<td align="right">956</td>
 <td align="right">134</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -108,8 +108,8 @@
 <tr>
 <td align="right">10</td>
 <td><a href="https://github.com/joelxhenry"><img src="https://avatars.githubusercontent.com/u/92349557?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/joelxhenry"><b>Joel Henry</b></a><br><sub>&#64;joelxhenry · 0 followers</sub></td>
-<td align="right"><b>911</b></td>
-<td align="right">904</td>
+<td align="right"><b>917</b></td>
+<td align="right">911</td>
 <td align="right">1</td>
 <td align="right">0</td>
 <td align="right">0</td>
@@ -135,9 +135,9 @@
 <tr>
 <td align="right">13</td>
 <td><a href="https://github.com/marchof"><img src="https://avatars.githubusercontent.com/u/1936262?s=64&v=4" width="32" height="32" alt="" align="left"></a><a href="https://github.com/marchof"><b>Marc R. Hoffmann</b></a><br><sub>&#64;marchof · 158 followers</sub></td>
-<td align="right"><b>738</b></td>
-<td align="right">550</td>
-<td align="right">51</td>
+<td align="right"><b>736</b></td>
+<td align="right">549</td>
+<td align="right">50</td>
 <td align="right">120</td>
 <td align="right">13</td>
 </tr>
@@ -1459,7 +1459,7 @@
 | # | Developer | PRs | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,638** | #1 |
-| 🥈 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **325** | #5 |
+| 🥈 | [horizon](https://github.com/shamar-morrison) <sub>&#64;shamar-morrison</sub> | **301** | #5 |
 | 🥉 | [Taslan A. Graham](https://github.com/taslangraham) <sub>&#64;taslangraham</sub> | **289** | #15 |
 | 4 | [Khamisi Lawrence](https://github.com/khamisilawrence) <sub>&#64;khamisilawrence</sub> | **195** | #11 |
 | 5 | [Jobsy](https://github.com/Machell1) <sub>&#64;Machell1</sub> | **160** | #12 |
@@ -1495,11 +1495,11 @@
 | # | Developer | Issues | Overall rank |
 | --: | :-- | --: | --: |
 | 🥇 | [JeffG](https://github.com/erskingardner) <sub>&#64;erskingardner</sub> | **3,793** | #1 |
-| 🥈 | [Desmond Bennett](https://github.com/desbenn) <sub>&#64;desbenn</sub> | **543** | #8 |
+| 🥈 | [Desmond Bennett](https://github.com/desbenn) <sub>&#64;desbenn</sub> | **518** | #8 |
 | 🥉 | [Keneil Samms](https://github.com/keneil2) <sub>&#64;keneil2</sub> | **164** | #52 |
 | 4 | [Israel Andrew Brown](https://github.com/israelandrewbrown) <sub>&#64;israelandrewbrown</sub> | **111** | #82 |
 | 5 | [Hugh Scott](https://github.com/HughScott2002) <sub>&#64;HughScott2002</sub> | **107** | #14 |
-| 6 | [Daniel Leith](https://github.com/elixer-prince) <sub>&#64;elixer-prince</sub> | **80** | #7 |
+| 6 | [Daniel Leith](https://github.com/elixer-prince) <sub>&#64;elixer-prince</sub> | **87** | #7 |
 | 7 | [Vantol Bennett](https://github.com/titan-65) <sub>&#64;titan-65</sub> | **46** | #20 |
 | 8 | [Stefano Cudini](https://github.com/stefanocudini) <sub>&#64;stefanocudini</sub> | **42** | #43 |
 | 9 | [Yannick Lyn Fatt](https://github.com/ylynfatt) <sub>&#64;ylynfatt</sub> | **35** | #31 |

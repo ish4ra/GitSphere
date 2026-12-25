@@ -931,11 +931,11 @@
 | 289 | [dwertipyhappynight](https://github.com/dwertipyhappynight) <sub>&#64;dwertipyhappynight</sub> | **0** | 9 | <sub>Bahamas (BS)</sub> |
 | 290 | [attempt26](https://github.com/attempt26) <sub>&#64;attempt26</sub> | **0** | 8 | <sub>bahamas</sub> |
 | 291 | [ermingdoctor](https://github.com/ermingdoctor) <sub>&#64;ermingdoctor</sub> | **0** | 8 | <sub>Bahamas (BS)</sub> |
-| 292 | [Harley Kooper](https://github.com/ironharley) <sub>&#64;ironharley</sub> | **0** | 8 | <sub>Nassau, Bahamas</sub> |
-| 293 | [Michelle Gitgit](https://github.com/MichelleGitgit) <sub>&#64;MichelleGitgit</sub> | **0** | 8 | <sub>Abaco, Bahamas</sub> |
-| 294 | [Joel William Wilson](https://github.com/242willy) <sub>&#64;242willy</sub> | **0** | 7 | <sub>NASSAU, THE BAHAMAS</sub> |
-| 295 | [sweetcheeksbourne](https://github.com/sweetcheeksbourne) <sub>&#64;sweetcheeksbourne</sub> | **0** | 6 | <sub>Bahamas (BS)</sub> |
-| 296 | [Matthew Strachan](https://github.com/BrilliantDeveloper) <sub>&#64;BrilliantDeveloper</sub> | **0** | 5 | <sub>Nassau, Bahamas</sub> |
+| 292 | [Michelle Gitgit](https://github.com/MichelleGitgit) <sub>&#64;MichelleGitgit</sub> | **0** | 8 | <sub>Abaco, Bahamas</sub> |
+| 293 | [Joel William Wilson](https://github.com/242willy) <sub>&#64;242willy</sub> | **0** | 7 | <sub>NASSAU, THE BAHAMAS</sub> |
+| 294 | [sweetcheeksbourne](https://github.com/sweetcheeksbourne) <sub>&#64;sweetcheeksbourne</sub> | **0** | 6 | <sub>Bahamas (BS)</sub> |
+| 295 | [Matthew Strachan](https://github.com/BrilliantDeveloper) <sub>&#64;BrilliantDeveloper</sub> | **0** | 5 | <sub>Nassau, Bahamas</sub> |
+| 296 | [Harley Kooper](https://github.com/ironharley) <sub>&#64;ironharley</sub> | **0** | 5 | <sub>Nassau, Bahamas</sub> |
 | 297 | [murazorejykbtanke](https://github.com/murazorejykbtanke) <sub>&#64;murazorejykbtanke</sub> | **0** | 4 | <sub>Bahamas (BS)</sub> |
 | 298 | [leo](https://github.com/vmmie) <sub>&#64;vmmie</sub> | **0** | 4 | <sub>Cat Island</sub> |
 | 299 | [GOLD](https://github.com/CoinbaseGOLD) <sub>&#64;CoinbaseGOLD</sub> | **0** | 3 | <sub>Bahamas</sub> |

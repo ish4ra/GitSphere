@@ -6,7 +6,7 @@
 
 <sub><a href="../../README.md">GitSphere</a> › <a href="./README.md">Top Developers</a> › <a href="../regions/africa.md">🌍 Africa</a> › Middle Africa</sub>
 
-| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 969</sub></a> |
+| <a href="../dr-congo.md">⭐<br><sub>Repositories</sub><br><sub>🟡 100</sub></a> | 👥<br><sub><b>Developers</b></sub><br><sub>🟡 1,000</sub> | <a href="../contributors/dr-congo.md">🔥<br><sub>Contributors</sub><br><sub>🟡 976</sub></a> |
 | :---: | :---: | :---: |
 
 </div>
@@ -795,7 +795,7 @@
 | 161 | [ernesto lavigueur](https://github.com/Ernesto-IntControl) <sub>&#64;Ernesto-IntControl</sub> | **19** | 7 | <sub>Kolwezi, Republique Democratiqu…</sub> |
 | 162 | [Daniel Assani](https://github.com/asddaniel) <sub>&#64;asddaniel</sub> | **18** | 113 | <sub>DRC/Lubumbashi</sub> |
 | 163 | [Francis Nduba Numbi](https://github.com/francisnnumbi) <sub>&#64;francisnnumbi</sub> | **18** | 80 | <sub>Lubumbashi</sub> |
-| 164 | [justice](https://github.com/ChrisJustice600) <sub>&#64;ChrisJustice600</sub> | **18** | 60 | <sub>Kinshasa</sub> |
+| 164 | [justice](https://github.com/ChrisJustice600) <sub>&#64;ChrisJustice600</sub> | **18** | 61 | <sub>Kinshasa</sub> |
 | 165 | [Antares](https://github.com/AntaresMugisho) <sub>&#64;AntaresMugisho</sub> | **18** | 39 | <sub>Goma, DR Congo</sub> |
 | 166 | [Jordie Lutundula](https://github.com/jordie-droid) <sub>&#64;jordie-droid</sub> | **18** | 37 | <sub>RDC/KINSHASA</sub> |
 | 167 | [Onesime Mbulayi](https://github.com/Onesime243) <sub>&#64;Onesime243</sub> | **18** | 36 | <sub>Lemba-Kinshasa</sub> |
@@ -1025,7 +1025,7 @@
 | 383 | [mike muambam](https://github.com/MikeMuamba) <sub>&#64;MikeMuamba</sub> | **7** | 3 | <sub>Bukavu/RDC</sub> |
 | 384 | [Safari Bahati](https://github.com/ayasatu) <sub>&#64;ayasatu</sub> | **7** | 1 | <sub>Lubumbashi</sub> |
 | 385 | [Raphael AMISI CABWINE](https://github.com/Rapham2000) <sub>&#64;Rapham2000</sub> | **7** | 1 | <sub>Bukavu</sub> |
-| 386 | [Jonathan Kabongo](https://github.com/jnthnkabongo) <sub>&#64;jnthnkabongo</sub> | **6** | 73 | <sub>Kinshasa</sub> |
+| 386 | [Jonathan Kabongo](https://github.com/jnthnkabongo) <sub>&#64;jnthnkabongo</sub> | **6** | 75 | <sub>Kinshasa</sub> |
 | 387 | [ephraim monga ( ambassadeur 🥷)](https://github.com/Mgreat01) <sub>&#64;Mgreat01</sub> | **6** | 60 | <sub>KINSHASA / RD CONGO</sub> |
 | 388 | [Kiese D. Reagan](https://github.com/Rekidiang2) <sub>&#64;Rekidiang2</sub> | **6** | 49 | <sub>Kinshasa, DR Congo</sub> |
 | 389 | [Précieux Mudibu](https://github.com/PrecieuxMudibu) <sub>&#64;PrecieuxMudibu</sub> | **6** | 46 | <sub>Kinshasa</sub> |
@@ -1691,8 +1691,8 @@
 
 - **Status:** Provisional. These are verified results found so far; deeper discovery is still running and the list may change.
 - **Basis:** partial — discovery is still running.
-- Organizations are excluded. 1,930 attributed developers are tracked; the cutoff is 1 followers.
-- **Location discovery:** term 101 of 112 in round 1.
+- Organizations are excluded. 1,923 attributed developers are tracked; the cutoff is 1 followers.
+- **Location discovery:** term 104 of 112 in round 1.
 - Country attribution uses the public GitHub profile location only — not citizenship, nationality, IP address or legal incorporation. Ambiguous and unrecognized locations are excluded, never guessed.
 
 </details>
